@@ -185,8 +185,8 @@
        ],
        "review": false,
        "ccss_label": "K.MD.B.3",
-       "prompt": "Circle the cars.",
-       "form_prompt": "Circle the cars. How many do you circle? Type the number.",
+       "prompt": "Circle the ducks.",
+       "form_prompt": "Circle the ducks. How many do you circle? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -194,11 +194,11 @@
        "accept": [
         "3"
        ],
-       "paper_answer": "the 3 cars",
-       "answer_full": "the 3 cars. Then: “These are cars. These are not cars.”",
+       "paper_answer": "the 3 ducks. Then: “These are ducks. These are not ducks.”",
+       "answer_full": "the 3 ducks. Then: “These are ducks. These are not ducks.”",
        "points": 1,
-       "help": "Say: \"Circle the cars.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the cars.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the ducks.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the ducks.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -212,7 +212,7 @@
         "problem": "Exit ticket 1",
         "helper": "mixed"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "skill": 1,
        "step": "pk-sort-objects-to-a-type"

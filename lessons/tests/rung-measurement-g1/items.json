@@ -490,14 +490,14 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "B; A; C",
+       "answer": "C; B; A",
        "accept": [
-        "B; A; C",
-        "B, A, C",
-        "b; a; c"
+        "C; B; A",
+        "C, B, A",
+        "c; b; a"
        ],
-       "paper_answer": "B, A, C",
-       "answer_full": "B, A, C",
+       "paper_answer": "C, B, A",
+       "answer_full": "C, B, A",
        "points": 1,
        "help": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
@@ -514,7 +514,7 @@
         "problem": "Exit ticket 1",
         "helper": "lines_abc"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "skill": 2,
        "step": "g1-order-lengths-and-heights"

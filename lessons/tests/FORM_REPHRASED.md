@@ -1996,7 +1996,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-addition-subtraction-k | rung-pre 6 | Mo has 2 coins. Bilal gives Mo 6 more coins. How many coins now? | Mo has 2 coins. Bilal gives Mo 6 more coins. How many coins now? (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 2; 6; 8 |
 | rung-addition-subtraction-k | rung-pre 7 | 8 counters. 2 are taken away. Write the subtraction. | 8 counters. 2 are taken away. Write the subtraction. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 8; 2; 6 |
 | rung-addition-subtraction-k | rung-pre 8 | 10 cars in the parking lot. 2 cars leave. Write how many are left. | 10 cars in the parking lot. 2 cars leave. Write how many are left. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 10; 2; 8 |
-| rung-addition-subtraction-k | rung-post 1 | Draw counters in the whole. | Draw counters in the whole. (a) ___ is a part. (b) ___ is a part. The whole is (c) ___ . Type the answers in order, with a ; between them. | 1; 2; 3 |
+| rung-addition-subtraction-k | rung-post 1 | Draw counters in the whole. | Draw counters in the whole. (a) ___ is a part. (b) ___ is a part. The whole is (c) ___ . Type the answers in order, with a ; between them. | 3; 2; 5 |
 | rung-addition-subtraction-k | rung-post 2 | The whole is on the side. Complete it. | The whole is on the side. Complete it. (a) ___ is the whole. (b) ___ is a part. (c) ___ is a part. Type the answers in order, with a ; between them. | 8; 2; 6 |
 | rung-addition-subtraction-k | rung-post 3 | Find the bond to 10. | Find the bond to 10. (a) ___ + (b) ___ = 10 Type the answers in order, with a ; between them. | 9; 1 |
 | rung-addition-subtraction-k | rung-post 4 | Find the bond to 10. | Find the bond to 10. (a) ___ + (b) ___ = 10 Type the answers in order, with a ; between them. | 0; 10 |
@@ -2110,11 +2110,11 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-geometry-g5 | rung-pre 6 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | (0, 7); (5, 0) |
 | rung-geometry-g5 | rung-post 6 | Write the coordinates of A and B. | Write the coordinates of A and B. A ( (a) ___ , (b) ___ ) B ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | (4, 7); (8, 2) |
 | rung-geometry-pk | rung-pre 7 | Circle the dog under the bench. | Circle the dog under the bench. Which one? Type left, middle or right. | right |
-| rung-geometry-pk | rung-post 7 | Circle the dog under the bench. | Circle the dog under the bench. Which one? Type left, middle or right. | right |
+| rung-geometry-pk | rung-post 7 | Circle the dog on the bench. | Circle the dog on the bench. Which one? Type left or right. | left |
 | rung-geometry-pk | rung-postb 2 | Color the circles. | Color the circles. How many do you color? Type the number. | 3 |
 | rung-measurement-g1 | rung-pre 4 | Order the lines from longest to shortest. Write the letters. | Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | B; A; C |
 | rung-measurement-g1 | rung-pre 5 | Write the time. | Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them. | 7; 7; 30 |
-| rung-measurement-g1 | rung-post 3 | Order the lines from longest to shortest. Write the letters. | Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | B; A; C |
+| rung-measurement-g1 | rung-post 3 | Order the lines from longest to shortest. Write the letters. | Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | C; B; A |
 | rung-measurement-g1 | rung-post 4 | Order the lines from shortest to longest. Write the letters. | Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | A; C; B |
 | rung-measurement-g1 | rung-post 5 | Write the time. | Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them. | 6; 6; 30 |
 | rung-measurement-g1 | rung-postb 4 | Order the bars from longest to shortest. Write the letters. | Order the bars from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | C; A; B |
@@ -2167,14 +2167,14 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-measurement-pk | rung-pre 2 | Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” | Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which apple is bigger? Type left or right. | left |
 | rung-measurement-pk | rung-pre 7 | Which pitcher holds more? Circle it. | Which pitcher holds more? Circle it. | the big pitcher |
 | rung-measurement-pk | rung-pre 8 | Which pitcher holds more? Circle it. | Which pitcher holds more? Circle it. | the big pitcher |
-| rung-measurement-pk | rung-post 1 | Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” | Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which apple is bigger? Type left or right. | left |
+| rung-measurement-pk | rung-post 1 | Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” | Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which car is bigger? Type left or right. | right |
 | rung-multiplication-division-operations-g1 | rung-pre 2 | Count in 2s. Write the missing numbers. | Count in 2s. Write the missing numbers. Type the 2 answers in order, with a ; between them. | 8; 14 |
 | rung-multiplication-division-operations-g1 | rung-pre 5 | Find double 8. | Find double 8. 8 + 8 = (a) ___ Double 8 = (b) ___ Type the answers in order, with a ; between them. | 16; 16 |
 | rung-multiplication-division-operations-g1 | rung-post 1 | Count in 2s. Complete the track. | Count in 2s. Complete the track. Type the 3 answers in order, with a ; between them. | 12; 14; 18 |
 | rung-multiplication-division-operations-g1 | rung-post 2 | Count back in 2s. Complete the track. | Count back in 2s. Complete the track. Type the 2 answers in order, with a ; between them. | 16; 14 |
 | rung-multiplication-division-operations-g1 | rung-post 5 | Find double 7. | Find double 7. 7 + 7 = (a) ___ Double 7 = (b) ___ Type the answers in order, with a ; between them. | 14; 14 |
 | rung-multiplication-division-operations-g1 | rung-postb 2 | Count in 2s. Complete the track. | Count in 2s. Complete the track. Type the 2 answers in order, with a ; between them. | 6; 10 |
-| rung-multiplication-division-operations-g1 | rung-postb 5 | Find double 8. | Find double 8. 8 + 8 = (a) ___ Double 8 = (b) ___ Type the answers in order, with a ; between them. | 16; 16 |
+| rung-multiplication-division-operations-g1 | rung-postb 5 | Find double 9. | Find double 9. 9 + 9 = (a) ___ Double 9 = (b) ___ Type the answers in order, with a ; between them. | 18; 18 |
 | rung-multiplication-division-operations-g2 | rung-pre 1 | Count back in 5s. Fill in the missing numbers. | Count back in 5s. Fill in the missing numbers. Type the 3 answers in order, with a ; between them. | 45; 40; 30 |
 | rung-multiplication-division-operations-g2 | rung-pre 5 | 10 children stand in 2 equal lines. How many in each line? | 10 children stand in 2 equal lines. How many in each line? 10 = (a) ___ + (b) ___ Type the answers in order, with a ; between them. | 5; 5 |
 | rung-multiplication-division-operations-g2 | rung-pre 6 | Complete the doubles facts. | Complete the doubles facts. 4 = (a) ___ + (b) ___ 6 = (c) ___ + (d) ___ 20 = (e) ___ + (f) ___ Type the answers in order, with a ; between them. | 2; 2; 3; 3; 10; 10 |
@@ -2203,7 +2203,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-multiplication-division-operations-g3 | rung-post 8 | Find the answers. | Find the answers. 8 × 9 = (a) ___ 36 ÷ 9 = (b) ___ Type the answers in order, with a ; between them. | 72; 4 |
 | rung-multiplication-division-operations-g3 | rung-post 9 | A room has 3 rows of chairs. Each row has 4 chairs. How many chairs are there? | A room has 3 rows of chairs. Each row has 4 chairs. How many chairs are there? Write: (a) ___ × (b) ___ = (c) ___ Solve: There are (d) ___ chairs. Type the answers in order, with a ; between them. | 3; 4; 12; 12 |
 | rung-multiplication-division-operations-g3 | rung-post 10 | There are 3 plates. Each plate has 6 dates. How many dates in all? | There are 3 plates. Each plate has 6 dates. How many dates in all? Write: (a) ___ × (b) ___ = (c) ___ Solve: There are (d) ___ dates. Type the answers in order, with a ; between them. | 3; 6; 18; 18 |
-| rung-multiplication-division-operations-g3 | rung-post 11 | Write the factor pair. | Write the factor pair. (a) ___ × (b) ___ = 12 Type the answers in order, with a ; between them. | 3; 4 |
+| rung-multiplication-division-operations-g3 | rung-post 11 | Write the factor pair. | Write the factor pair. (a) ___ × (b) ___ = 15 Type the answers in order, with a ; between them. | 3; 5 |
 | rung-multiplication-division-operations-g3 | rung-postb 1 | Write the multiplication for the columns. | Write the multiplication for the columns. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 5; 2; 10 |
 | rung-multiplication-division-operations-g3 | rung-postb 2 | Write two multiplications for the array: 2 rows of 10. | Write two multiplications for the array: 2 rows of 10. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them. | 2; 10; 20; 10; 2; 20 |
 | rung-multiplication-division-operations-g3 | rung-postb 4 | Circle the multiples of 5: 45, 52, 70, 63. | Circle the multiples of 5: 45, 52, 70, 63. (a) ___ and (b) ___ Type the answers in order, with a ; between them. | 45; 70 |
@@ -2249,8 +2249,8 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-operations-algebra-g2 | rung-pre 4 | A red ribbon is 55 cm. A blue ribbon is 38 cm. How much longer is the red ribbon? | A red ribbon is 55 cm. A blue ribbon is 38 cm. How much longer is the red ribbon? (a) ___ − (b) ___ = ? ? = (c) ___ Type the answers in order, with a ; between them. | 55; 38; 17 |
 | rung-operations-algebra-g2 | rung-pre 5 | 21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? | 21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them. | 35; 35; 25 |
 | rung-operations-algebra-g2 | rung-pre 6 | Tariq has 18 marbles. Khadija has 9 more than Tariq. How many do they have altogether? | Tariq has 18 marbles. Khadija has 9 more than Tariq. How many do they have altogether? Show your work on paper. Type the total. | 45 |
-| rung-operations-algebra-g2 | rung-post 5 | 21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? | 21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them. | 35; 35; 25 |
-| rung-operations-algebra-g2 | rung-post 6 | Tariq has 18 marbles. Khadija has 9 more than Tariq. How many do they have altogether? | Tariq has 18 marbles. Khadija has 9 more than Tariq. How many do they have altogether? Show your work on paper. Type the total. | 45 |
+| rung-operations-algebra-g2 | rung-post 5 | 23 boys and 15 girls are in the gym. Then 12 children leave. How many are left? | 23 boys and 15 girls are in the gym. Then 12 children leave. How many are left? Step 1: 23 + 15 = (a) ___ Step 2: (b) ___ − 12 = (c) ___ Type the answers in order, with a ; between them. | 38; 38; 26 |
+| rung-operations-algebra-g2 | rung-post 6 | Ali has 16 stickers. Sara has 7 more than Ali. How many do they have altogether? | Ali has 16 stickers. Sara has 7 more than Ali. How many do they have altogether? Show your work on paper. Type the total. | 39 |
 | rung-operations-algebra-g2 | rung-postb 4 | There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. | There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. (a) ___ − (b) ___ = ? ? = (c) ___ Type the answers in order, with a ; between them. | 53; 18; 35 |
 | rung-operations-algebra-g2 | rung-postb 5 | 46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now? | 46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now? Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type + or − for the signs (b) and (f). Type the answers in order, with a ; between them. | 46; −; 18; 28; 28; +; 25; 53 |
 | rung-operations-algebra-g2 | rung-postb 6 | Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether? | Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether? Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type + or − for the signs (b) and (f). Type the answers in order, with a ; between them. | 34; +; 15; 49; 34; +; 49; 83 |
@@ -2296,7 +2296,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-statistics-data-g5 | rung-post 6 | Find how much colder London is than Doha in March. | Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them. | 25; 10; 15 |
 | rung-statistics-data-g5 | rung-postb 4 | The heart rate is 100 at minute 8 and 95 at minute 9. Find how much it falls. | The heart rate is 100 at minute 8 and 95 at minute 9. Find how much it falls. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 100; 95; 5 |
 | rung-statistics-data-pk | rung-pre 2 | Circle the cars. | Circle the cars. How many do you circle? Type the number. | 3 |
-| rung-statistics-data-pk | rung-post 1 | Circle the cars. | Circle the cars. How many do you circle? Type the number. | 3 |
+| rung-statistics-data-pk | rung-post 1 | Circle the ducks. | Circle the ducks. How many do you circle? Type the number. | 3 |
 | rung-statistics-data-pk | rung-post 2 | Circle all the acorns. | Circle all the acorns. How many do you circle? Type the number. | 3 |
 | rung-statistics-data-pk | rung-postb 1 | Circle all the star buttons. | Circle all the star buttons. How many do you circle? Type the number. | 3 |
 
@@ -3690,7 +3690,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-counting-place-value-pk | rung-pre 5 | Draw counters to show 18. | 10 counters in the first frame and 8 in the second |
 | rung-counting-place-value-pk | rung-pre 6 | Color 16 cubes. Say: “16 has 10 and ___.” | 10 cubes and 6 more: “16 has 10 and 6.” |
 | rung-counting-place-value-pk | rung-post 3 | Circle the group with more. | the balls |
-| rung-counting-place-value-pk | rung-post 5 | Color 16 cubes. Say: “16 has 10 and ___.” | 10 cubes and 6 more: “16 has 10 and 6.” |
+| rung-counting-place-value-pk | rung-post 5 | Color 17 cubes. Say: “17 has 10 and ___.” | 10 cubes and 7 more: “17 has 10 and 7.” |
 | rung-counting-place-value-pk | rung-postb 1 | Color 4 balls. | 4 balls colored, 1 ball left white |
 | rung-counting-place-value-pk | rung-postb 3 | Circle the group with more. | the balls |
 | rung-counting-place-value-pk | rung-postb 5 | Color 10 cubes yellow. Color 9 cubes blue. | the first row of 10 yellow and 9 blue: 19 |
@@ -3725,7 +3725,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-fractions-decimals-percentages-g4 | rung-postb 5 | Shade 3 2/5 on the bars. Then convert. | Shade 3 full bars and 2 fifths |
 | rung-fractions-decimals-percentages-k | rung-pre 1 | Draw 3 lines. Make 4 small triangles. | 3 lines join the dots: 4 small triangles |
 | rung-fractions-decimals-percentages-k | rung-pre 2 | Circle the 2 shapes that make the big triangle. | the red shape and a green triangle |
-| rung-fractions-decimals-percentages-k | rung-post 1 | Circle the 2 shapes that make the big triangle. | the red shape and a green triangle |
+| rung-fractions-decimals-percentages-k | rung-post 1 | Circle the 2 shapes that make the big blue shape. | the 2 green triangles (2 pieces). With real blocks: any build with no gaps, and the child counts the pieces. |
 | rung-fractions-decimals-percentages-k | rung-postb 2 | Circle the 2 shapes that make the triangle. | the red shape and the green triangle |
 | rung-fractions-decimals-percentages-k | rung-postb 4 | Draw a line to make 2 equal parts. | a line through the middle |
 | rung-fractions-decimals-percentages-pk | rung-pre 3 | Share 5 cookies between 2 plates. Circle the one left over. | 2 on each plate; 1 cookie circled |
@@ -3779,11 +3779,11 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-geometry-pk | rung-pre 4 | Circle the cylinder. | the cylinder |
 | rung-geometry-pk | rung-pre 5 | Draw 3 lines. Make 6 small triangles. | 3 lines, each from a corner to the dot across from it: 6 small triangles |
 | rung-geometry-pk | rung-pre 8 | Circle the fruit just under the bananas. | the strawberries |
-| rung-geometry-pk | rung-post 1 | Find the triangle. Say how you know. | the middle shape: “It has 3 straight sides and 3 corners.” |
+| rung-geometry-pk | rung-post 1 | Find the triangle. Say how you know. | the yellow shape on the left: “It has 3 straight sides and 3 corners.” |
 | rung-geometry-pk | rung-post 2 | Circle the triangles. | the 1st and 3rd shapes |
 | rung-geometry-pk | rung-post 3 | Circle the cylinder. | the cylinder |
 | rung-geometry-pk | rung-post 4 | Circle the cube. | the cube |
-| rung-geometry-pk | rung-post 8 | Circle the fruit just under the bananas. | the strawberries |
+| rung-geometry-pk | rung-post 8 | Circle the fruit just under the strawberries. | the pears (the bottom shelf) |
 | rung-geometry-pk | rung-postb 1 | Trace the circle. | the circle traced |
 | rung-geometry-pk | rung-postb 3 | Circle the shapes that roll. | the sphere and the cylinder |
 | rung-geometry-pk | rung-postb 5 | Circle the 2 shapes that make the triangle. | the red shape and the green triangle |
@@ -3815,9 +3815,9 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-measurement-pk | rung-pre 5 | Draw something heavier than the feather. | any heavier object |
 | rung-measurement-pk | rung-pre 6 | Circle the heavier object. | the brick; “It went down |
 | rung-measurement-pk | rung-post 2 | Circle the big ball. | the big ball |
-| rung-measurement-pk | rung-post 3 | Circle the taller one. | the tree |
+| rung-measurement-pk | rung-post 3 | Circle the taller one. | the child |
 | rung-measurement-pk | rung-post 4 | Circle the shorter tower. | the blue tower |
-| rung-measurement-pk | rung-post 5 | Circle the heavier object. | the brick; “It went down |
+| rung-measurement-pk | rung-post 5 | Circle the heavier object. | the books |
 | rung-measurement-pk | rung-post 6 | Circle the heavier object. | the bucket |
 | rung-measurement-pk | rung-post 7 | 1. Fill a real cup with stones. Count. 2. Circle the one that holds more. | The cup holds about 3 or 4 stones |
 | rung-measurement-pk | rung-post 8 | Color the water. Fill the glass to the top. | the glass colored blue right to the top |
@@ -3840,7 +3840,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-multiplication-division-operations-k | rung-postb 5 | Share 4 cookies between 2 plates. | 2 |
 | rung-multiplication-division-operations-pk | rung-pre 1 | Share 5 cookies between 2 plates. Circle the one left over. | 2 on each plate; 1 cookie circled |
 | rung-multiplication-division-operations-pk | rung-pre 3 | Draw 2 raisins on each cookie. | 2 raisins on each of the 3 cookies |
-| rung-multiplication-division-operations-pk | rung-post 3 | Draw 2 raisins on each cookie. | 2 raisins on each of the 3 cookies |
+| rung-multiplication-division-operations-pk | rung-post 3 | Draw 3 raisins on each cookie. | 3 raisins on each of the 2 cookies (6 raisins) |
 | rung-multiplication-division-operations-pk | rung-post 6 | Draw the same spots on the other wing. | 2 spots drawn; double 2 is 4 |
 | rung-multiplication-division-operations-pk | rung-postb 6 | Color the same tower. Circle how many in all. | 3 cubes colored; circle 6 |
 | rung-operations-algebra-g3 | rung-pre 3 | Complete. | 45 |

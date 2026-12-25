@@ -114991,5 +114991,47 @@
 ],
 "why": "Both lengths are in cm, so we can subtract. The answer is in cm too."
 }
+},
+"0f2165bc5602": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Solve two-step word problems identifying both operations</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">23 boys and 15 girls are in the gym. Then 12 children leave. How many are left?</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310.0 180.0\" width=\"310.0\" height=\"180.0\"><text x=\"4\" y=\"50.0\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"700\">Step 1</text><g transform=\"translate(82,0) scale(1) translate(-0,-0)\"><rect x=\"4.0\" y=\"4\" width=\"220.0\" height=\"38\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"114.0\" y=\"31.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"4.0\" y=\"42\" width=\"132.0\" height=\"38\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"70.0\" y=\"69.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">23</text><rect x=\"136.0\" y=\"42\" width=\"88.0\" height=\"38\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"180.0\" y=\"69.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">15</text></g><text x=\"4\" y=\"146.0\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"700\">Step 2</text><g transform=\"translate(82,96) scale(1) translate(-0,-0)\"><rect x=\"4.0\" y=\"4\" width=\"220.0\" height=\"38\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"4.0\" y=\"42\" width=\"62.9\" height=\"38\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"35.4\" y=\"69.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">12</text><rect x=\"66.9\" y=\"42\" width=\"157.1\" height=\"38\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"145.4\" y=\"69.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></g></svg></div><div class=\"frame\">Step 1: 23 + 15 = <span class=\"jbox\" data-an=\"38\"><span class=\"jd\"><span class=\"kd ans\">38</span></span></span> &nbsp; Step 2: <span class=\"jbox\" data-an=\"38\"><span class=\"jd\"><span class=\"kd ans\">38</span></span></span> − 12 = <span class=\"jbox\" data-an=\"26\"><span class=\"jd\"><span class=\"kd ans\">26</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 38 · 26</div></section>",
+"card": "<h4>Teaching point</h4><p>First find how many are in the gym. Then take away the 12 who leave.</p><h4>How to do it</h4><ol><li>Step 1: 23 boys and 15 girls. 23 + 15 = 38.</li><li>Step 2: 12 leave. 38 − 12 = 26.</li><li>26 children are left.</li></ol><h4>ELL access</h4><p>Students say: “23 + 15 = [38] / children *in all*. | 12 *leave*. / 38 − 12 = [26].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 23 and 15 with tens and ones. Put them together: 38.</li><li>Take away 1 ten and 2 ones. Count what is left: 26.</li></ol><h5>Visual</h5><ol><li>Bar 1 shows boys and girls together: 38.</li><li>Bar 2 starts with the same 38. Cover 12.</li></ol><h5>Teacher words</h5><p>“The answer to Step 1 is the start of Step 2.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [23, 15], &quot;answer&quot;: 38}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 23, &quot;b&quot;: 15, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 20, &quot;to&quot;: 40, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[23, 38, &quot;+15&quot;], [38, 26, &quot;−12&quot;]]}]\"></div>",
+"l": "g2-solve-two-step-word-problems-identifying-both-operations",
+"q": "youdo-0",
+"write": {
+"answer": "38, then 26. 26 children are left.",
+"goal": "We find how many children are left.",
+"say": [
+"Step 1: 23 boys and 15 girls. 23 + 15 = 38.",
+"Step 2: 12 leave. 38 − 12 = 26.",
+"26 children are left."
+],
+"steps": [
+"Step 1: 23 boys and 15 girls. 23 + 15 = 38.",
+"Step 2: 12 leave. 38 − 12 = 26.",
+"26 children are left."
+],
+"why": "38 is the whole in both bars."
+}
+},
+"49efb5852be7": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Solve two-step word problems identifying both operations</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Ali has 16 stickers. Sara has 7 more than Ali. How many do they have altogether?</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-34 0 360 102\" width=\"326\" height=\"102\"><text x=\"52\" y=\"30.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"20\" text-anchor=\"end\">Ali</text><rect x=\"60.0\" y=\"4\" width=\"173.3\" height=\"38\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"146.7\" y=\"31.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">16</text><text x=\"52\" y=\"84.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"20\" text-anchor=\"end\">Sara</text><rect x=\"60.0\" y=\"58\" width=\"260.0\" height=\"38\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"190.0\" y=\"85.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"233.3\" y=\"4\" width=\"86.7\" height=\"38\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"276.7\" y=\"31.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7</text></svg></div><div class=\"frame\">Step 1: 16 + 7 = <span class=\"jbox\" data-an=\"23\"><span class=\"jd\"><span class=\"kd ans\">23</span></span></span> &nbsp; Step 2: 16 + 23 = <span class=\"jbox\" data-an=\"39\"><span class=\"jd\"><span class=\"kd ans\">39</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: +, + · 16 + 7 = 23 · 16 + 23 = 39</div></section>",
+"card": "<h4>Teaching point</h4><p>Find how many Sara has first. Then put both together.</p><h4>How to do it</h4><ol><li>Step 1: Sara has 7 more than Ali. 16 + 7 = 23.</li><li>Step 2: Ali and Sara together. 16 + 23 = 39.</li><li>They have 39 stickers altogether.</li></ol><h4>ELL access</h4><p>Students say: “Sara has 16 + 7 = [23]. | *Altogether*: / 16 + 23 = [39].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 16 for Ali. Make the same 16 and 7 more for Sara.</li><li>Put them all together. Count tens, then ones: 39.</li></ol><h5>Visual</h5><ol><li>Point to the 7 more on the bar.</li><li>Write 23 on the bar for Sara. Add both bars.</li></ol><h5>Teacher words</h5><p>“39 is for both children. Do not stop at 23.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [16, 23], &quot;answer&quot;: 39}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 40, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[16, 23, &quot;+7&quot;], [23, 39, &quot;+16&quot;]]}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 16, &quot;b&quot;: 7, &quot;mode&quot;: &quot;steps&quot;}]\"></div>",
+"l": "g2-solve-two-step-word-problems-identifying-both-operations",
+"q": "youdo-2",
+"write": {
+"answer": "16 + 7 = 23, then 16 + 23 = 39.",
+"goal": "We find how many stickers they have altogether.",
+"say": [
+"Step 1: Sara has 7 more than Ali. 16 + 7 = 23.",
+"Step 2: Ali and Sara together. 16 + 23 = 39.",
+"They have 39 stickers altogether."
+],
+"steps": [
+"Step 1: Sara has 7 more than Ali. 16 + 7 = 23.",
+"Step 2: Ali and Sara together. 16 + 23 = 39.",
+"They have 39 stickers altogether."
+],
+"why": "We need both numbers before we can find the total."
+}
 }
 }
