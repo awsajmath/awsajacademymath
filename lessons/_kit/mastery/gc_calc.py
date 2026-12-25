@@ -182,7 +182,7 @@ def st2(title, t, st, u, f, T, y, v, bad=None, words=None):
     if min(R) <= 0 or any(o == '÷' and a % b for _, a, o, b in st): return None
     U = lambda x: f'QR {c(x)}' if u == 'QR' else f'{c(x)} {u}'; E = [ex(a, o, b) for _, a, o, b in st]; Wd = {'+': 'add', '-': 'subtract', '×': 'multiply', '÷': 'divide'}
     nm = [cap(n_) if n_ in Wd.values() or ' or ' in n_ else cap(n_) for n_, *_ in st]
-    cs = [('Read and draw', 'Color the numbers. Draw a bar model.', f[0])] + [(nm[i], (f'This story {"adds" if st[i][2] == "+" else "takes away"}: ' if ' or ' in nm[i] else '') + f'{E[i]} = {{y:{c(R[i])}}}.' + (f' The answer is {U(r)}. {{g:✓}}' if i else ''), L3(E[i], (f'= {c(R[i])}', '#111', 1)) if not i else f[1]) for i in (0, 1)]
+    cs = [('Read and draw', 'Color the numbers. Draw a bar model.', f[0])] + [(nm[i], (f'This story {"adds" if st[i][2] == "+" else "takes away"}: ' if ' or ' in nm[i] else '') + (words if words and not i else f'{E[i]} = {{y:{c(R[i])}}}.') + (f' The answer is {U(r)}. {{g:✓}}' if i else ''), L3(E[i], (f'= {c(R[i])}', '#111', 1)) if not i else f[1]) for i in (0, 1)]
     return G(title=title, e=E[-1], k=t, t=t, a=U(r), F=f'{E[-1]} = {c(r)}', A=c(r), Q=f'{st[-1][1]} {SG[st[-1][2]]} {st[-1][3]} = ?', h=['Read and draw'] + [f'{nm[i]}{"" if nm[i][-1] == "?" else ":"} {E[i]} = [[{U(r) if i else c(R[i])}]]' for i in (0, 1)], T=T, f=f, y=y, v=v, u=1, q=True, C=cs, bad=bad or f'Do not stop at {c(R[0])}. There is one more step.', si=f'“First I {Wd[st[0][2]]}. Then I {Wd[st[1][2]]}. The answer is {U(r)}.”')
 def ST(t, **k):
     """the words of a story with its numbers in color"""
@@ -206,6 +206,7 @@ def more_(i, a, b):
     t, n1, n2, _ = MR[i]; m = a - b
     if m <= 0 or m == b: return None
     big_, sm = max(b, m), min(b, m); q = (f'How many more {n1 if b > m else n2} than {n2 if b > m else n1}?' if n1 else f'How many more come {"in the morning than after lunch" if b > m else "after lunch than in the morning"}?'); u = {'A school': 'students', 'A concert': 'people', 'A shop': 'pens', 'A farm': 'trees', 'A museum': 'visitors', 'A bakery': 'rolls', 'A parking': 'cars'}[' '.join(t.split()[:2])]
+    if u == 'pens': q = f'How many more are {n1 if b > m else n2}?'
     if n1 and i < 2: u = n1 if b > m else n2
     return st2('Find how many more', ST(t, a=a, b=b) + ' {y:' + q + '}', [('the rest', a, '-', b), ('difference', big_, '-', sm)], u, (barn([b, m], a, 1, C=(LO, LB), K_=(OR, BL)), bar2(big_, sm)), [bar('-', big_, sm), col('-', big_, sm), jump('-', big_, sm)], 'First I find the other part. / Then I find the difference.', ([f'Make {c(a)} with place value counters.', f'Take away {c(b)}. This is the other part.', 'Put the 2 parts side by side. Compare.'], [f'Draw a bar: {c(a)}. Cut it in 2 parts.', 'Draw the 2 parts, one under the other.', 'The extra part is the difference.']), f'Do not stop at {c(m)}. That is only the other part.')
 KM = [('{A} has {k} bags of {a} oranges. {d} oranges are eaten.', 'How many oranges are left?', 'oranges', '-'), ('{A} has {k} packs of {a} stickers. {A} gets {d} more stickers.', 'How many stickers are there now?', 'stickers', '+'), ('{k} boxes have {a} crayons each. {d} crayons break.', 'How many good crayons are left?', 'crayons', '-'), ('{k} plates have {a} dates each. {d} more dates are in a bowl.', 'How many dates are there in all?', 'dates', '+'),
