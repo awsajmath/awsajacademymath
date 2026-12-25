@@ -5,6 +5,11 @@ const { chromium } = require('playwright'), http = require('http'), fs = require
 const KIT = path.resolve(__dirname, '..', '..', '..'), ROOT = path.resolve(KIT, '..', '..'), { judge } = require(path.join(KIT, 'tool_judge.js'));
 let ok = 0, bad = 0; const is = (c, w, x) => { if (c) ok++; else { bad++; console.log('FAIL', w, x === undefined ? '' : JSON.stringify(x)); } };
 const J = [   // [what it should be, problem words, answer key, the last words of each part, the sum on top, other steps]
+  ['fits', 'Circle all the isosceles triangles.', 'A and C (B and D have no equal sides)', ['Circle A and C.']], ['read', 'Circle the shapes with 1 fourth shaded.', 'A and D', ['Look for a shape with 1 of 4 equal parts shaded.']],
+  ['fits', 'Circle the better unit.', 'm', ['The best unit is m.']], ['fits', 'Circle all that are true.', 'a), b) and d)', ['Circle a), b) and d).']], ['fits', '12:30: a.m. or p.m.?', 'p.m.', ['Circle p.m.']],
+  ['fits', 'Which shape is below the heart?', 'the circle', ['The circle is below the heart.']],
+  ['fits', 'Write the other 2 vertices.', '(2, 4), (9, 2)', ['3 vertices: (2, 4), (9, 2).']], ['off', 'Write the other 2 vertices.', '(2, 4), (9, 2)', ['Go right. (9, 2).']],
+  ['word', 'Write in Roman numerals. 55 =', 'LV', ['5 tens and 5 ones is 55.']], ['fits', 'Write in Roman numerals. 55 =', 'LV', ['55 is LV.']],
   ['fits', '76 + 8 =', '76 + 4 = 80, 80 + 4 = 84', ['So 76 + 8 = 84.']],
   ['off', 'Use 10 × 3 = 30 to find 12 × 3.', '12 × 3 = 30 + 6 = 36', ['We land on 30. So 10 × 3 = 30.']],
   ['off', 'Reem says, “56 ÷ 4 has remainder 2.” Do you agree? 56 ÷ 4 =', 'Disagree. 56 ÷ 4 = 14, no remainder.', ['1 on each plate. 2 left over. 6 ÷ 4 = 1 r 2.']],

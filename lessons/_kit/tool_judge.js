@@ -62,6 +62,10 @@ function judge(p, tool) {
   const sums = [...core.replace(/(\d),(?=\d{3}\b)/g, '$1').matchAll(/[+−×÷*x][^=.;·]*?=\s*(?:QR\s*)?((?:\d+ )?\d+\/\d+|\d+(?:\.\d+)?)(?![\d/]|\s*[+−×÷])/g)].map(m => asked(m[1])[0]);
   const say = L => [...new Set(L)].map(x => String(+x.toFixed(4))).join(', ');
 
+  // points ("(2, 4), (2, 2)"): every one is said
+  const pts = !v && /^\W*(?:[A-Z]\W*)?\(\s*\d+(?:\.\d+)?, ?\d+(?:\.\d+)?\)/.test(key0) ? key0.match(/\(\s*\d+(?:\.\d+)?, ?\d+(?:\.\d+)?\s*\)/g).map(x => x.replace(/\s/g, '')) : [];
+  if (pts.length) { const t = all.replace(/\s/g, ''), miss = pts.filter(x => !t.includes(x)); return miss.length ? { is: 'off', why: 'never says ' + miss.map(x => x.replace(',', ', ')).join(' ') } : { is: 'fits', why: '' }; }
+
   if (v) {
     const vs = key0.replace(/\([^()]*\)/g, ' ').match(/\b(?:true|false|yes|no)\b/gi) || [], lines = vs.filter((w, i) => /^(true|false)$/i.test(w)).length;
     let miss = sums.filter(x => !has(N, x)); if (miss.length && has(N, sums[sums.length - 1])) miss = [];
@@ -130,8 +134,15 @@ function judge(p, tool) {
   }
   // only letters ("B", "A and C", "c) 1 m"): the same letters at the end
   const let0 = key0.replace(/\([^()]*\)/g, ' ').match(/^\W*([A-F](?:\s*(?:,|and|·|&)\s*[A-F])*)\b(?![’'])/) || null;
-  if (let0) { const L = let0[1].match(/[A-F]/g), g = ends.replace(/\bA(?= [a-z])/g, ' '); if (L.every(x => new RegExp('\\b' + x + '\\b').test(g))) return { is: 'fits', why: '' }; }
+  if (let0) { const L = let0[1].match(/[A-F]/g), g = ends.replace(/\bA(?= (?!and\b|or\b)[a-z])/g, ' '); if (L.every(x => new RegExp('\\b' + x + '\\b').test(g))) return { is: 'fits', why: '' }; }
+  // Roman numerals ("LV · LXXII · XLI"): each one is said
+  const rom = core.match(/\b(?=[IVXLCDM]{2,}\b|[VX]\b)[IVXLCDM]+\b/g) || []; if (rom.length && !/[a-z]{2,}/.test(core)) { const miss = rom.filter(x => !new RegExp('\\b' + x + '\\b').test(all)); return miss.length ? { is: 'word', why: 'never says ' + miss.join(', ') } : { is: 'fits', why: '' }; }
+  // a unit ("m"), or the one shape to circle ("the circle")
+  const unit = core.match(/^\W*(mm|cm|m|km|g|kg|mL|L|in|ft)\W*$/); if (unit && new RegExp('\\b(?:is|is a|unit is|unit : ?\\d*) ?' + unit[1] + '\\b|\\d ' + unit[1] + ' (?:long|tall|wide|heavy|high)|: \\d+ ' + unit[1] + '\\b', 'i').test(ends)) return { is: 'fits', why: '' };
+  if (/^\W*the circle\b/i.test(core) && /\b(?:the|a) circle\b/i.test(ends)) return { is: 'fits', why: '' };
   const k = content(core), w = content(ends), aw = content(all), hit = k.filter(x => w.includes(x));
+  // letters of any kind ("a), b) and d)", "S", "p.m."): the same ones at the end
+  if (!k.length) { const one = core.replace(/\b(?:and|circle|the|is|are|answer)\b/gi, ' ').match(/[a-z]+/gi) || []; if (one.length && one.every(x => new RegExp('\\b' + x + '\\b' + (x === 'a' ? '(?! [a-z]{3})' : '')).test(ends))) return { is: 'fits', why: '' }; }
   if (!k.length) return { is: 'read', why: 'the answer is a letter or a picture' };
   if (hit.length >= Math.max(1, k.length / 3)) return { is: 'fits', why: '' };
   return { is: 'read', why: k.some(x => aw.includes(x)) ? 'the answer is not in the last step' : 'the words of the answer are never said' };
