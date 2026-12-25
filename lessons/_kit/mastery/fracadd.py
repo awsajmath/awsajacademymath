@@ -162,7 +162,7 @@ def same_pic(n):
     """step 1 when the denominators are not the same: the change of 1 fraction with its bars, or both number lists and both changes"""
     D = n.D
     if len(n.ch) == 1:
-        x = n.ch[0][0]; c, lt, col = (BL, LB, B5) if x == n.a else (OR, LO, O5); return svg(150, change(52, (0, x[1], x[2]), D, c, lt) + parts(20, 100, 180, 18, x[2], [col] * x[1]) + parts(20, 124, 180, 18, D, [col] * (x[1] * (D // x[2]))))
+        x = n.ch[0][0]; c, lt, col = (BL, LB, B5) if x == n.a else (OR, LO, O5); return svg(164, change(66, (0, x[1], x[2]), D, c, lt) + parts(20, 114, 180, 18, x[2], [col] * x[1]) + parts(20, 138, 180, 18, D, [col] * (x[1] * (D // x[2]))))
     p, q = n.a[2], n.b[2]; rows = ''
     for i, (d, col) in enumerate(((p, BL), (q, OR))):
         ms = list(range(d, D + 1, d)); st = min(32, 186 / len(ms)); yy = 40 + i * 44

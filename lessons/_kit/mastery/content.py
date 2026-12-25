@@ -356,11 +356,11 @@ def g4_word(s, f, t, unit, done=0):
 b_ = parts
 JA = chart('Add fractions', '1/2 + 1/6', [
     ('Look', 'The denominators must be {y:the same}. 2 {r:× 3} = 6, so change 1/2.', svg(150, fr(70, 34, 1, 2, 28, BL, None, YE) + tx(110, 44, '+', 26) + fr(150, 34, 1, 6, 28, OR, None, YE) + b_(20, 80, 180, 24, 2, bl(1)) + b_(20, 112, 180, 24, 6, og(1)))),
-    ('Change', 'Multiply top <b>and</b> bottom by {r:3}. The blue amount stays the same.', svg(150, fr(58, 52, 1, 2, 26, BL) + tx(110, 61, '=', 26) + fr(162, 52, 3, 6, 26, BL, LB, YE) + arc(68, 152, 22, True, '× 3') + arc(68, 152, 82, False, '× 3') + b_(20, 126, 180, 24, 6, bl(3)))),
+    ('Change', 'Multiply top <b>and</b> bottom by {r:3}. The blue amount stays the same.', svg(164, '<g transform="translate(0 14)">' + fr(58, 52, 1, 2, 26, BL) + tx(110, 61, '=', 26) + fr(162, 52, 3, 6, 26, BL, LB, YE) + arc(68, 152, 22, True, '× 3') + arc(68, 152, 82, False, '× 3') + b_(20, 126, 180, 24, 6, bl(3)) + '</g>')),
     ('Add', '{b:3 parts} and {o:1 part} make 4 parts. They are still sixths: {y:6 stays 6}.', svg(150, fr(36, 48, 3, 6, 28, BL, LB, YE) + tx(73, 58, '+', 26) + fr(110, 48, 1, 6, 28, OR, LO, YE) + tx(147, 58, '=', 26) + fr(184, 48, 4, 6, 28, '#111', None, YE) + b_(20, 116, 180, 24, 6, bl(3) + og(1)) + tx(110, 108, '3 + 1 = 4', 17, '#0D47A1')))],
     'Do not add the denominators. 1/2 + 1/6 is <b>not</b> 2/8.', '“Make sixths. 3/6 + 1/6 = 4/6.”')
 JB = chart('Find the missing fraction', '1/4 + {o:?} = 8/12', [
-    ('Change', 'We need {y:twelfths}. 4 {r:× 3} = 12. Multiply top and bottom by 3.', svg(126, fr(58, 52, 1, 4, 26, BL) + tx(110, 61, '=', 26) + fr(162, 52, 3, 12, 26, BL, LB, YE) + arc(68, 148, 22, True, '× 3') + arc(68, 148, 82, False, '× 3'))),
+    ('Change', 'We need {y:twelfths}. 4 {r:× 3} = 12. Multiply top and bottom by 3.', svg(140, '<g transform="translate(0 14)">' + fr(58, 52, 1, 4, 26, BL) + tx(110, 61, '=', 26) + fr(162, 52, 3, 12, 26, BL, LB, YE) + arc(68, 148, 22, True, '× 3') + arc(68, 148, 82, False, '× 3') + '</g>')),
     ('Find the rest', 'The whole is 8 parts. We have {b:3 parts}. {o:5 parts} are missing.', svg(112, b_(5, 8, 210, 26, 12, bl(3) + og(5)) + tx(31, 28, '3', 17) + tx(101, 28, '?', 17) + fr(38, 72, 8, 12, 24) + tx(74, 80, M, 24) + fr(110, 72, 3, 12, 24, BL, LB) + tx(146, 80, '=', 24) + fr(182, 72, 5, 12, 24, OR, LO))),
     ('Check', 'Add the two parts. Do you get 8/12? {g:Yes ✓}', svg(112, fr(36, 56, 3, 12, 26, BL, LB) + tx(73, 65, '+', 26) + fr(110, 56, 5, 12, 26, OR, LO) + tx(147, 65, '=', 26) + fr(184, 56, 8, 12, 26)))],
     f'Do not write 8/12 {M} 1/4 = 7/8. Make the denominators the same first.', '“I have 3/12. I need 5/12 more to make 8/12.”')
@@ -371,7 +371,7 @@ JC = chart('Solve a word problem', 'Ali drinks {b:1/2 L} of water. Then Ali drin
     'Do not stop at the number. Write 3/4 <b>L</b>.', '“1/2 L and 1/4 L make 3/4 L in all.”')
 
 G4 = dict(grade='4', cls='g4', std='4.NF.B.3', title='Add fractions within 1', types=[
-    dict(name='Add', chart=JA, finish=[g4_add('1/3', '2/9', 2), g4_add('1/5', '3/10', 1)], own=[g4_add('1/2', '3/8'), g4_add('2/3', '1/12'), g4_add('4/15', '2/5'), g4_add('3/4', '3/16')]),
+    dict(name='Add', chart=JA, finish=[g4_add('1/3', '2/9', 1), g4_add('1/5', '3/10')], own=[g4_add('1/2', '3/8'), g4_add('2/3', '1/12'), g4_add('4/15', '2/5'), g4_add('3/4', '3/16')]),
     dict(name='Missing fraction', chart=JB, finish=[g4_miss('1/2', '9/10', True, 1), g4_miss('1/3', '8/9', False)], own=[g4_miss('1/4', '7/8'), g4_miss('2/5', '11/15', False), g4_miss('3/5', '14/15'), g4_miss('1/6', '11/12', False)]),
     dict(name='Solve a word problem', chart=JC, finish=[
         g4_word('Noor reads {b:{f}} of a book. Then Noor reads {o:{t}} of it. {y:How much in all?}', '1/2', '3/10', 'of the book', 1),
