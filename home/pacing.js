@@ -3,7 +3,7 @@
    - Teach: one chart, 1 Domain, 2 Unit, 3 Lessons. A tap on a domain shows its units; a tap on a unit shows its lessons and
      its assessments, in calendar order, each with its date.
    - Plan the year: Quarters, Units (each opens in place), Standards (Domain, Standard, Lessons) and Assessments (Domain, Unit,
-     then the required ones, the unit's and the weekly check-in quizzes on one pacing at a time).
+     then the required ones, the unit's and the weekly check-in quizzes on the three pacings, each named by what it tests).
    - a lesson is ONE line (Tim): week, date, name, its standards, then every button (MaPcRow). Where the chart is too narrow
      for that, PDF and Slides stay and More opens the rest under the row. pcFit() measures the chart.
    - a blue standard code (data-std-all) opens every lesson with that standard, from any row (StdDialog).
@@ -99,11 +99,10 @@
     const { grade, tab, setTab, sel, choose, A, T, WQ, pace, wkNow, AWn } = x, now = maWn(wkNow);
     const B = React.useMemo(() => build(x), [x.plan, x.YA, x.asA, pace, grade.id]);
     const fmt = iso => (iso && AWn ? AWn.nice(iso) : iso || '');
-    const [usel, setUsel] = React.useState({}), [open, setOpen] = React.useState({}), [std, setStd] = React.useState(null), [sd, setSd] = React.useState(0), [sr, setSr] = React.useState(0), [apace, setApace] = React.useState('');
+    const [usel, setUsel] = React.useState({}), [open, setOpen] = React.useState({}), [std, setStd] = React.useState(null), [sd, setSd] = React.useState(0), [sr, setSr] = React.useState(0);
     const box = React.useRef(null), [, tick] = React.useReducer(v => v + 1, 0);
     React.useEffect(() => pcFit(box.current), [tab, grade.id]);
     React.useEffect(() => { if (window.AwsajStd) AwsajStd.load().then(tick); }, []);
-    React.useEffect(() => setApace(''), [pace, grade.id]);
     React.useEffect(() => { setUsel({}); setOpen({}); setStd(null); setSd(0); setSr(0); }, [grade.id]);
     const b = B.find(q => q.c === sel) || B[0];
     // the unit shown: the one tapped, else this week's, else the first
@@ -201,20 +200,20 @@
         chart('pc-std', 'Domain', h('div', { className: 'pc-cells' }, doms.map((q, i) => h('button', { key: q.d, type: 'button', className: 'pc-cell' + (q === d ? ' on' : ''), style: { '--c': MA_TILE_COL[q.d] || '#E9E2D3' }, 'data-plan-std': q.d, 'aria-pressed': q === d, onClick: () => { setSd(i); setSr(0); } }, h('span', { className: 'k' }, q.d), h('b', null, q.name), h('small', null, plural(q.rows.length, 'standard') + ' \u00b7 ' + q.rows.filter(z => z.pw).length + ' power')))),
           'Standard', h('div', { className: 'pc-sc' }, d.rows.map((q, j) => { const L = lessonsOf(q.c); return h('button', { key: q.c, type: 'button', className: 'pc-cell' + (q === r ? ' on' : ''), 'data-std-row': q.c, 'aria-pressed': q === r, onClick: () => setSr(j) }, h('span', { className: 'cc' }, q.c), h('span', { className: 'x' }, stTxt(q.txt)), h('small', null, plural(L.mine.length + L.more.length, 'lesson') + (q.pw ? ' \u00b7 \u2605 Power' : ''))); })),
           'Lessons', h('div', { className: 'pc-le', 'data-std-open': r.c }, h('div', { className: 'pc-uh s' }, h('b', null, r.c), h('span', null, stTxt(r.txt), ee.length ? h('small', null, 'Essential Element ', ee.map(c => h('button', { key: c, type: 'button', className: 'pc-cd', 'data-std': eeKey(c), 'data-std-grade': grade.id }, String(c).replace(/^M\./, '')))) : null)), stdList(r.c, r.c)), { '--c': MA_TILE_COL[d.d] || '#E9E2D3' })); };
-    // ---------- Assessments: the required ones, the unit's and the weekly check-ins on one pacing at a time
+    // ---------- Assessments: the required ones, the unit's and the weekly check-ins on the three pacings
     const assess = () => { const id = uid(b), u = b.units.find(z => z.id === id) || b.units[0], bi = B.indexOf(b), exB = b.exE ? b : b.u.kind === 'domain' ? B.find(q => q !== b && q.u.dom === b.u.dom && q.exE) : null;
-      // one pacing at a time, opening on the page's own (Tim, 25 Dec, B): each test on one line, named by what it tests
-      const P = apace || pace, line = (k, t, s, f, o, w) => h('div', Object.assign({ key: k, className: 'pc-ag' + (s === 'this week' ? ' now' : ''), 'data-pace-col': P }, o || {}), h('div', { className: 'pc-tt' }, w ? h('span', { className: 'pc-wk' }, w) : null, h('b', null, t), s ? h('small', null, s) : null), f.length ? h(Forms, { forms: f }) : h('span', { className: 'no' }, 'None on this pacing'));
-      const pick = h('div', { className: 'pc-ap' }, h('b', null, 'Pacing'), h('div', { className: 'pc-aps', role: 'group', 'aria-label': 'Show the assessments of' }, PACES.map(v => h('button', { key: v, type: 'button', 'data-assess-pace': v, 'aria-pressed': v === P, onClick: () => setApace(v) }, v))), h('small', null, 'It opens on your pacing. Tap to see another.'));
+      // all three pacings side by side (Tim, 25 Dec, A): each quiz has its own name over its buttons, because the pacings test different lessons
+      const cols = (f, n) => PACES.map(P => { const z = f(P), t = n && z.length ? n(P) : ''; return h('div', { key: P, className: 'pc-ac' + (P === pace ? ' on' : ''), 'data-pace-col': P }, h('small', null, P), t ? h('b', { className: 'nm' }, t) : null, z.length ? h(Forms, { forms: z }) : h('span', { className: 'no' }, 'None')); });
+      const grid = (k, t, s, f, n, o) => h('div', Object.assign({ key: k, className: 'pc-ag' + (s === 'this week' ? ' now' : '') }, o || {}), h('div', { className: 'pc-tt' }, h('b', null, t), s ? h('small', null, s) : null), cols(f, n)), gh = h('div', { className: 'pc-ag h', 'aria-hidden': 'true' }, h('span', null), PACES.map(P => h('span', { key: P }, P)));
       let body; if (!u) body = h('p', { className: 'pc-note' }, b.u.kind === 'enrich' ? 'No required assessments after the last domain.' : 'No units in this block.');
-      else { const wk = []; for (let w = maWn(u.w[0]); w <= maWn(u.w[1]); w++) { const W = 'W' + String(w).padStart(2, '0'); if (quizF(P, W)) wk.push(W); }
+      else { const wk = []; for (let w = maWn(u.w[0]); w <= maWn(u.w[1]); w++) { const W = 'W' + String(w).padStart(2, '0'); if (PACES.some(P => quizF(P, W))) wk.push(W); }
         const sl = (x.UN[u.id] || {}).strand_slug, sU = b.units.find(z => z.strand === sl) || u;
         body = h('div', { className: 'pc-in' }, h('div', { className: 'pc-sec' }, 'Required', h('small', null, 'every student')),
           sl ? h(Test, { req: true, title: 'Strand assessment: ' + x.strandName(sl), date: sU.strandDay ? fmt(sU.strandDay) : 'before the strand is first taught', forms: strandF(sl), attrs: { 'data-as-strand': sl } }) : null,
           exB ? h(Test, { req: true, title: 'Domain assessment: ' + b.name, date: fmt(exB.exIso), note: 'Version B is the retake', forms: examF(exB), attrs: { 'data-as-exam': exB.c } }) : null,
-          pick, h('div', { className: 'pc-sec' }, 'Unit assessments', h('small', null, 'suggested')),
-          line('pre', 'Before the unit: ' + u.name, u.hasPre ? fmt(u.pre) : '', unitF(u.id, P, 'pre')), line('post', 'After the unit: ' + u.name, u.hasPost ? fmt(u.post) : 'optional: the domain assessment takes its place', unitF(u.id, P, 'post')),
-          h('div', { className: 'pc-sec' }, 'Weekly check-in quizzes', h('small', null, 'suggested \u00b7 end of each week')), wk.length ? wk.map(W => line(W, quizT(P, W) || 'Weekly check-in quiz', W === wkNow ? 'this week' : '', [quizF(P, W)], { 'data-as-week': W }, 'Week ' + maWn(W))) : h('p', { className: 'pc-note' }, 'No weekly quizzes in this unit on this pacing.')); }
+          h('div', { className: 'pc-sec' }, 'Unit assessments', h('small', null, 'suggested \u00b7 use your pacing')), gh,
+          grid('pre', 'Before the unit: ' + u.name, u.hasPre ? fmt(u.pre) : '', P => unitF(u.id, P, 'pre')), grid('post', 'After the unit: ' + u.name, u.hasPost ? fmt(u.post) : 'optional: the domain assessment takes its place', P => unitF(u.id, P, 'post')),
+          h('div', { className: 'pc-sec' }, 'Weekly check-in quizzes', h('small', null, 'suggested \u00b7 end of each week')), wk.length ? [gh, wk.map(W => grid(W, 'Week ' + maWn(W), W === wkNow ? 'this week' : '', P => { const f = quizF(P, W); return f ? [f] : []; }, P => quizT(P, W), { 'data-as-week': W }))] : h('p', { className: 'pc-note' }, 'No weekly quizzes in this unit.')); }
       return h(React.Fragment, null, bar('Assessments, unit by unit', 'Tap a domain, then a unit.', nowBtn),
         chart('', 'Domain', domCells, 'Unit', unitCells(b, !b.units.length), 'Assess', h('div', { className: 'pc-le', 'data-assess-unit': u ? u.id : '' }, u ? uhead(u.name, uline(u), u.rows.some(r => r.wk === wkNow), check(u)) : uhead(b.name, ''), body), vars(b))); };
     const dialog = std ? h(StdDialog, { code: std, text: SD && SD.cc ? SD.cc[std] : '', onClose: () => setStd(null) }, stdList(std)) : null;
