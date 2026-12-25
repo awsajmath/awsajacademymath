@@ -1,0 +1,334 @@
+{
+"G1.G.1": [
+"g1/shape",
+"Join 4 squares. Make different shapes."
+],
+"G1.G.2": [
+"g1/fractions",
+"Color half of the squares. Find different ways."
+],
+"G1.MD.2": [
+"g1/length",
+"Make a train 10 cubes long. Find different ways."
+],
+"G1.MD.4": [
+"g1/time",
+"It is after 2 o’clock. It is before 6 o’clock. What time can it be?"
+],
+"G1.MD.5": [
+"g1/statistics",
+"10 students pick a fruit. Apples get the most. Make different graphs."
+],
+"G1.NBT.1": [
+"g1/place-value",
+"Make 42 with tens and ones. Find different ways."
+],
+"G1.OA.1": [
+"g1/addition-subtraction",
+"Pick 3 different cards. Make 12. Find as many ways as you can."
+],
+"G2.G.1": [
+"g2/fractions-a",
+"Cut the square into 4 equal parts. Find different ways."
+],
+"G2.G.2": [
+"g2/shape",
+"Draw shapes with a right angle. Use 3, 4, 5 and 6 sides."
+],
+"G2.MD.1": [
+"g2/length",
+"A pencil is 7 cm long. Where can it start and stop on the ruler?"
+],
+"G2.MD.3": [
+"g2/money",
+"Make QR 20. Find as many ways as you can."
+],
+"G2.MD.4": [
+"g2/time",
+"Use 3 cards. Make times that end in 0 or 5."
+],
+"G2.MD.5": [
+"g2/statistics",
+"12 students pick a pet. Dogs get 3 more than cats. Make different graphs."
+],
+"G2.NBT.1": [
+"g2/place-value",
+"Use 4 blocks. What numbers can you make?"
+],
+"G2.NBT.2": [
+"g2/addition-subtraction",
+"Pick 3 different cards. Make 100. Find different ways."
+],
+"G2.OA.1": [
+"g2/multiplication",
+"Put 12 counters in equal rows. Find different ways."
+],
+"G2.OA.4": [
+"g2/operations",
+"20 people are on a bus. Some get on. Some get off. Now there are 25."
+],
+"G3.G.1": [
+"g3/shape",
+"Draw shapes with 4 sides. Make each one different."
+],
+"G3.MD.1": [
+"g3/area",
+"Draw shapes with an area of 6 squares. Make each one different."
+],
+"G3.MD.2": [
+"g3/perimeter",
+"Draw rectangles with a perimeter of 20. Find as many as you can."
+],
+"G3.MD.3": [
+"g3/money",
+"Spend exactly QR 30. Find different ways."
+],
+"G3.MD.4": [
+"g3/time",
+"A game takes 50 minutes. When can it start and end?"
+],
+"G3.MD.5": [
+"g3/statistics",
+"20 students pick a fruit. Apples get 4 more than bananas."
+],
+"G3.NBT.1": [
+"g3/place-value",
+"Find numbers that round to 300. The digits add up to 9."
+],
+"G3.NBT.2": [
+"g3/addition",
+"Use all 6 cards. Make 2 numbers. Make sums from 500 to 600."
+],
+"G3.NF.1": [
+"g3/fractions",
+"Pick 4 different cards. Make 2 equal fractions. Find different ways."
+],
+"G3.OA.1": [
+"g3/multiplication-a",
+"Put 24 dots in equal rows. Find as many ways as you can."
+],
+"G3.OA.2": [
+"g3/multiplication-b",
+"Multiply 3 numbers. Make 36."
+],
+"G3.OA.4": [
+"g3/operations",
+"3 goes in. 12 comes out. What can the rule be?"
+],
+"G4.G.1": [
+"g4/shape",
+"Make a straight line with these angles. Find different ways."
+],
+"G4.G.2": [
+"g4/position",
+"Color 8 squares. Make both sides match."
+],
+"G4.MD.1": [
+"g4/perimeter",
+"A garden has an area of 36 square meters. What size can it be?"
+],
+"G4.MD.2": [
+"g4/statistics",
+"30 students come to school. Fill in the table. Find different ways."
+],
+"G4.MD.3": [
+"g4/units",
+"Use the weights to make 1 kilogram. Find different ways."
+],
+"G4.NBT.1": [
+"g4/place-value",
+"Use all 5 cards. Make numbers that round to 50,000."
+],
+"G4.NBT.2": [
+"g4/addition",
+"Use all 8 cards. Add 2 numbers to make 9,999. Find different ways."
+],
+"G4.NBT.3": [
+"g4/multiplication-b",
+"Pick 3 cards. Multiply. Get answers between 100 and 200."
+],
+"G4.NF.1": [
+"g4/fractions-a",
+"Break 7/8 into parts. Find different ways."
+],
+"G4.NF.2": [
+"g4/fractions-b",
+"The answer is 12. What fraction of what number is it?"
+],
+"G4.NF.3": [
+"g4/decimals",
+"Pick 2 cards. Make decimals between 0.4 and 0.6."
+],
+"G4.OA.1": [
+"g4/multiplication-a",
+"Find numbers that have exactly 4 factors."
+],
+"G4.OA.3": [
+"g4/operations",
+"Start at 2. Add the same number each time. Land on 20."
+],
+"G5.G.1": [
+"g5/shape",
+"Draw different shapes with 4 sides. Write every name that fits."
+],
+"G5.G.2": [
+"g5/position",
+"Draw rectangles with an area of 12. Start at (1, 1) every time."
+],
+"G5.MD.1": [
+"g5/units",
+"Walk exactly 3 kilometers on these paths. Find different ways."
+],
+"G5.MD.2": [
+"g5/volume",
+"Use 24 cubes. Make different boxes. Find as many as you can."
+],
+"G5.NBT.1": [
+"g5/place-value",
+"Put 2 counters on the chart. What numbers can you make?"
+],
+"G5.NBT.2": [
+"g5/four-operations",
+"Use all 4 cards. Multiply 2 numbers. Find different answers."
+],
+"G5.NBT.3": [
+"g5/decimals",
+"The answer is 3.6. What can the multiplication be?"
+],
+"G5.NF.1": [
+"g5/fractions-a",
+"Use fraction tiles to make 1 whole. Use 2 or more kinds."
+],
+"G5.NF.2": [
+"g5/fractions-b",
+"Multiply 2 fractions. Make 1/4. Find different ways."
+],
+"G5.NF.3": [
+"g5/fractions-and-decimals",
+"The answer is 1.5. What can the division be?"
+],
+"G5.OA.1": [
+"g5/ratio",
+"Purple paint is 2 cups of red and 3 cups of blue. Make more of the same purple."
+],
+"G5.OA.2": [
+"g5/operations",
+"Use 2, 3 and 4 one time each. Get different answers."
+],
+"K.CC.1": [
+"k/within-10",
+"My number is more than 4. It is less than 9. What can it be?"
+],
+"K.CC.2": [
+"k/within-20",
+"Start with 10. Add some ones. What numbers can you make?"
+],
+"K.G.1": [
+"k/shape",
+"Fill the hexagon with shapes. Find different ways."
+],
+"K.G.3": [
+"k/position",
+"Draw a ball. Put it in a new place each time."
+],
+"K.MD.1": [
+"k/length",
+"Draw lines longer than blue. They must be shorter than red."
+],
+"K.MD.2": [
+"k/mass",
+"Pick a book. Find things that are lighter. Find things that are heavier."
+],
+"K.NBT.1": [
+"k/within-50",
+"Find the numbers with a 3 in them. Color them."
+],
+"K.NBT.2": [
+"k/within-100",
+"Here are 10 tens. Use 2 colors. Make 100 in different ways."
+],
+"K.OA.1": [
+"k/add-subtract-10",
+"There are 7 ducks. Some are in the water. Some are on the grass."
+],
+"K.OA.2": [
+"k/add-subtract-20",
+"The answer is 4. What can the subtraction be?"
+],
+"K.OA.3": [
+"k/multiplication",
+"Draw the same dots on both sides. Make different doubles."
+],
+"PK.CC.1": [
+"pk/sort",
+"Sort the shapes into 2 groups. Find different ways."
+],
+"PK.CC.2": [
+"pk/numbers-1-to-3",
+"Draw 3 dots in each box. Make each box look different."
+],
+"PK.CC.3": [
+"pk/numbers-4-and-5",
+"Make 5 with 2 colors. Find different ways."
+],
+"PK.CC.4": [
+"pk/numbers-0-to-5",
+"There are 5 counters. How many can hide in the cup?"
+],
+"PK.CC.5": [
+"pk/numbers-6-to-8",
+"Draw dots on 2 dice. Make 7. Find different ways."
+],
+"PK.CC.6": [
+"pk/numbers-9-and-10",
+"Fill the frame with 2 colors. Make 10 in different ways."
+],
+"PK.CC.7": [
+"pk/beyond-10",
+"Pick a number. Count 3 more. Start at a new number each time."
+],
+"PK.CC.8": [
+"pk/sharing",
+"Share 6 cookies. Every plate gets the same. How many plates can you use?"
+],
+"PK.G.1": [
+"pk/size-patterns",
+"Make a pattern with big and small. Make a new one each time."
+],
+"PK.G.2": [
+"pk/triangles",
+"Draw triangles. Make each one look different."
+],
+"PK.G.3": [
+"pk/four-sides",
+"Put squares together. Make different rectangles."
+],
+"PK.G.4": [
+"pk/3d-shapes",
+"Look around. Find things with these shapes. Draw them."
+],
+"PK.G.5": [
+"pk/compose-shapes",
+"Put 2 triangles together. Make different shapes."
+],
+"PK.G.6": [
+"pk/maps",
+"Go from the house to the school. Draw different ways to go."
+],
+"PK.G.7": [
+"pk/patterns",
+"Start with red, blue. What can come next? Make different patterns."
+],
+"PK.MD.1": [
+"pk/mass-capacity",
+"Color the water. Make each glass have more water than this one."
+],
+"PK.MD.2": [
+"pk/length-height",
+"Color 3 towers. Go from short to tall. Find different ways."
+],
+"PK.OA.1": [
+"pk/add-subtract",
+"There are 3 birds. More birds come. How many can there be?"
+]
+}

@@ -15,7 +15,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 (async () => {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1366, height: 768 } }); const errs = []; p.on('pageerror', e => errs.push(e.message));
-  await p.addInitScript(() => { window.AWSAJ_ASK_OFF = true; });   // one click a step here; the ask first clicks: ask_first_test.js
+  await p.addInitScript(() => { window.AWSAJ_ASK_OFF = window.AWSAJ_STEPS_LONG = true; });   // one click a step here; the ask first clicks: ask_first_test.js; the shorter Steps: short_steps_test.js
   const st = () => p.evaluate(() => window.AwsajSteps.state());
   const qOn = i => p.evaluate(i => { const S = window.AwsajSteps, sec = window.AwsajPlayer.slides[i]; const f = S.list().find(x => sec.contains(S._item(x.q).el)); return f && f.q; }, i);
   for (const slug of ['k-number-bonds-to-10', 'g4-round-to-the-nearest-10-100-or-1000', 'g1-add-by-making-10']) {

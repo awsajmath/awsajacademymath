@@ -86428,5 +86428,1613 @@
 ],
 "why": "Same unit: the greater number is longer."
 }
+},
+"e68c9fe3b3bd": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>1 more</small></div><b class=\"badge pb\">5</b><div class=\"prompt\">★ 1 more ball comes. How many now?</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 336 72\" width=\"336\" height=\"72\"><circle data-cell=\"0\" cx=\"36.0\" cy=\"36.0\" r=\"20.16\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M15.84,36.0 Q36.0,23.4 56.16,36.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.5\"/><circle data-cell=\"0\" cx=\"102.0\" cy=\"36.0\" r=\"20.16\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M81.84,36.0 Q102.0,23.4 122.16,36.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.5\"/><circle data-cell=\"0\" cx=\"168.0\" cy=\"36.0\" r=\"20.16\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M147.84,36.0 Q168.0,23.4 188.16,36.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.5\"/><circle data-cell=\"0\" cx=\"234.0\" cy=\"36.0\" r=\"20.16\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M213.84,36.0 Q234.0,23.4 254.16,36.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.5\"/><circle data-cell=\"0\" cx=\"300.0\" cy=\"36.0\" r=\"34.72\" fill=\"#fff3b0\" stroke=\"#e0a800\" stroke-width=\"3\"/><circle data-cell=\"0\" cx=\"300.0\" cy=\"36.0\" r=\"20.16\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M279.84,36.0 Q300.0,23.4 320.16,36.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.5\"/></svg></div><div class=\"frame\">1 more than 4 is <span class=\"jbox\" data-an=\"5\"><span class=\"jd\"><span class=\"kd ans\">5</span></span></span>.</div><div class=\"answer\" hidden=\"\">Answer: 5</div></section>",
+"card": "<h4>Teaching point</h4><p>4 balls and 1 more is 5.</p><h4>How to do it</h4><ol><li>Count 4.</li><li>1 more comes.</li><li>Write 5.</li></ol><h4>ELL access</h4><p>Students say: “4 balls and *1 more*. | 1 more than 4 / is [5].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 4 counters on a ten frame. They are the balls.</li><li>Add 1 yellow counter.</li><li>Count on from 4.</li></ol><h5>Visual</h5><ol><li>Point to the 4 balls on the slide.</li><li>Point to the 1 more ball in the yellow circle.</li><li>Count all the balls.</li></ol><h5>Teacher words</h5><p>“4 and 1 more is the next number: 5.” “How do you know?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 5}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 2, &quot;to&quot;: 9, &quot;hide&quot;: [5], &quot;marker&quot;: 4}, {&quot;k&quot;: &quot;storymat&quot;, &quot;scene&quot;: &quot;beach&quot;, &quot;item&quot;: &quot;ball&quot;, &quot;start&quot;: 4, &quot;change&quot;: 1, &quot;action&quot;: &quot;join&quot;}]\"></div>",
+"l": "k-1-more",
+"q": "youdo-5",
+"write": {
+"answer": "There are 5 balls. 1 more than 4 is 5.",
+"goal": "We find: how many balls now.",
+"say": [
+"4 balls and 1 more.",
+"1 more than 4 is 5."
+],
+"steps": [
+"Count the balls: 4.",
+"1 more ball comes.",
+"Count on: 4, 5.",
+"So 1 more than 4 is 5."
+],
+"why": "4 balls and 1 more ball make 5."
+}
+},
+"2231563a0550": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Write number sentences</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Write the sentence.</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 192 192.0\" width=\"192\" height=\"192.0\"><line x1=\"96.0\" y1=\"44\" x2=\"44\" y2=\"148.0\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"96.0\" y1=\"44\" x2=\"148\" y2=\"148.0\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"96.0\" cy=\"44\" r=\"40\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"44\" cy=\"148.0\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"44\" y=\"160.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">8</text><circle cx=\"148\" cy=\"148.0\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"148\" y=\"160.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">0</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span> + <span class=\"jbox\" data-an=\"0\"><span class=\"jd\"><span class=\"kd ans\">0</span></span></span> = <span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 8 + 0 = 8 (or 0 + 8 = 8)</div></section>",
+"card": "<h4>Teaching point</h4><p>Record part + part = whole.</p><h4>How to do it</h4><ol><li>Find the parts: 8 and 0.</li><li>Find the whole: 8.</li><li>Write 8 + 0 = 8.</li></ol><h4>ELL access</h4><p>Students say: “*Part + part* / = whole. | 8 + 0 = [8].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 8 red counters on one part circle. Leave the other empty: 0.</li><li>Slide them all up to the whole circle.</li><li>Count them all.</li></ol><h5>Visual</h5><ol><li>Point to the part-whole model on the slide: 8 and 0.</li><li>0 is nothing more. Find the whole.</li><li>Write the number sentence.</li></ol><h5>Teacher words</h5><p>“8 plus 0 is equal to 8.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [8, 0], &quot;answer&quot;: 8}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8}, {&quot;k&quot;: &quot;equationbalance&quot;, &quot;left&quot;: &quot;8 + 0&quot;, &quot;right&quot;: &quot;?&quot;, &quot;show&quot;: &quot;cubes&quot;, &quot;answer&quot;: 8}]\"></div>",
+"l": "k-write-number-sentences",
+"q": "exit-0",
+"write": {
+"answer": "8 + 0 = 8.",
+"goal": "We find: the number sentence for the parts 8 and 0.",
+"keep": [
+{
+"k": "gk",
+"p": [
+[
+"pw",
+"?",
+[
+"8",
+"0"
+]
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"pw",
+"?",
+[
+"8",
+"0"
+]
+],
+[
+"t",
+"0 more: still 8",
+"k",
+28
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"pw",
+"?",
+[
+"8",
+"0"
+]
+],
+[
+"t",
+"part + part = whole",
+"k",
+28
+],
+[
+"eq",
+"8 + 0 = [?]",
+38
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"pw",
+"8",
+[
+"8",
+"0"
+]
+],
+[
+"eq",
+"8 + 0 = {b:8}",
+38
+]
+]
+}
+],
+"say": [
+"8 and 0 are the parts.",
+"The whole is 8.",
+"8 + 0 = 8."
+],
+"steps": [
+"The parts are 8 and 0.",
+"Start at 8. Add 0 more. It is still 8.",
+"Write part + part = whole.",
+"So 8 + 0 = 8."
+],
+"why": "8 and 0 are the parts and 8 is the whole, so 8 + 0 = 8."
+}
+},
+"eca76e59ec36": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Find a part</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★★ 6 crayons. 4 are red. Find the blue crayons.</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 264.0 194\" width=\"264.0\" height=\"194\"><line x1=\"44\" y1=\"97.0\" x2=\"220.0\" y2=\"44\" stroke=\"#222\" stroke-width=\"2.5\"></line><line x1=\"44\" y1=\"97.0\" x2=\"220.0\" y2=\"150\" stroke=\"#222\" stroke-width=\"2.5\"></line><circle cx=\"44\" cy=\"97.0\" r=\"40\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"></circle><text x=\"44\" y=\"109.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">6</text><circle cx=\"220.0\" cy=\"44\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"></circle><text x=\"220.0\" y=\"56.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">4</text><circle cx=\"220.0\" cy=\"150\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"></circle></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"2\"><span class=\"jd\"><span class=\"kd ans\">2</span></span></span> + 4 = 6</div><div class=\"answer\" hidden=\"\">Answer: 2 blue crayons. 2 + 4 = 6</div></section>",
+"card": "<h4>Teaching point</h4><p>The whole is 6. One part is 4. Find the other part.</p><h4>How to do it</h4><ol><li>The whole is 6 crayons.</li><li>4 are red. That is one part.</li><li>Count on from 4 to 6: 5, 6. That is 2.</li></ol><h4>ELL access</h4><p>Students say: “6 crayons is the *whole*. / 4 red is a part. | 4 and [2] make 6. / [2] blue crayons.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 6 counters on the whole circle of a part-whole mat. They are the crayons.</li><li>Move 4 to one part.</li><li>Move the rest to the other part.</li><li>Count them.</li></ol><h5>Visual</h5><ol><li>Point to the model on the slide: 6, 4 and an empty circle.</li><li>Count on from 4 to 6.</li><li>Hold up 1 finger for each number you say.</li><li>Count your fingers.</li></ol><h5>Teacher words</h5><p>“The whole is 6. 4 is a part. 4 and 2 make 6.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 6, &quot;parts&quot;: [4, &quot;?&quot;], &quot;answer&quot;: 2}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 6, &quot;parts&quot;: [4, &quot;?&quot;], &quot;answer&quot;: 2}, {&quot;k&quot;: &quot;equationbalance&quot;, &quot;left&quot;: &quot;? + 4&quot;, &quot;right&quot;: 6, &quot;show&quot;: &quot;cubes&quot;, &quot;answer&quot;: 2}]\"></div>",
+"l": "k-find-a-part",
+"q": "youdo-1",
+"write": {
+"answer": "There are 2 blue crayons. 2 + 4 = 6.",
+"goal": "We find: 6 crayons, 4 are red. How many are blue?",
+"say": [
+"6 crayons is the whole.",
+"4 red is a part.",
+"2 and 4 make 6.",
+"2 blue crayons."
+],
+"steps": [
+"The whole is 6 crayons.",
+"4 are red. That is one part.",
+"Count on from 4 to 6. || 5, 6: that is 2.",
+"So there are 2 blue crayons. 2 + 4 = 6."
+],
+"why": "4 red and 2 blue make 6."
+}
+},
+"fcc1386c07b3": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtraction - take away cross out (How many left )</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ 4 frogs. 1 jumps away. Complete the sentence.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 272 68\" width=\"272\" height=\"68\"><ellipse cx=\"34.0\" cy=\"39.04\" rx=\"21.419999999999998\" ry=\"15.12\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.8\"></ellipse><circle cx=\"23.92\" cy=\"23.92\" r=\"7.056\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"44.08\" cy=\"23.92\" r=\"7.056\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"23.92\" cy=\"23.92\" r=\"3.024\" fill=\"#222\"></circle><circle cx=\"44.08\" cy=\"23.92\" r=\"3.024\" fill=\"#222\"></circle><path d=\"M25.18,41.56 Q34.0,47.86 42.82,41.56\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"></path><ellipse cx=\"102.0\" cy=\"39.04\" rx=\"21.419999999999998\" ry=\"15.12\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.8\"></ellipse><circle cx=\"91.92\" cy=\"23.92\" r=\"7.056\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"112.08\" cy=\"23.92\" r=\"7.056\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"91.92\" cy=\"23.92\" r=\"3.024\" fill=\"#222\"></circle><circle cx=\"112.08\" cy=\"23.92\" r=\"3.024\" fill=\"#222\"></circle><path d=\"M93.18,41.56 Q102.0,47.86 110.82,41.56\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"></path><ellipse cx=\"170.0\" cy=\"39.04\" rx=\"21.419999999999998\" ry=\"15.12\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.8\"></ellipse><circle cx=\"159.92\" cy=\"23.92\" r=\"7.056\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"180.08\" cy=\"23.92\" r=\"7.056\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"159.92\" cy=\"23.92\" r=\"3.024\" fill=\"#222\"></circle><circle cx=\"180.08\" cy=\"23.92\" r=\"3.024\" fill=\"#222\"></circle><path d=\"M161.18,41.56 Q170.0,47.86 178.82,41.56\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"></path><ellipse cx=\"238.0\" cy=\"39.04\" rx=\"21.419999999999998\" ry=\"15.12\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.8\"></ellipse><circle cx=\"227.92\" cy=\"23.92\" r=\"7.056\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"248.08\" cy=\"23.92\" r=\"7.056\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"227.92\" cy=\"23.92\" r=\"3.024\" fill=\"#222\"></circle><circle cx=\"248.08\" cy=\"23.92\" r=\"3.024\" fill=\"#222\"></circle><path d=\"M229.18,41.56 Q238.0,47.86 246.82,41.56\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"></path><line x1=\"212.24\" y1=\"8.239999999999998\" x2=\"263.76\" y2=\"59.760000000000005\" stroke=\"#222\" stroke-width=\"4.5\" stroke-linecap=\"round\"></line><line x1=\"263.76\" y1=\"8.239999999999998\" x2=\"212.24\" y2=\"59.760000000000005\" stroke=\"#222\" stroke-width=\"4.5\" stroke-linecap=\"round\"></line></svg></div><div class=\"frame\">Now there are <span class=\"jbox\" data-an=\"3\"><span class=\"jd\"><span class=\"kd ans\">3</span></span></span>.</div><div class=\"answer\" hidden=\"\">Answer: Now there are 3. (First there were 4. Then 1 was taken away.)</div></section>",
+"card": "<h4>Teaching point</h4><p>4 take away 1 is 3.</p><h4>How to do it</h4><ol><li>Start with 4 frogs.</li><li>Cross out 1.</li><li>Count what is left: 3.</li></ol><h4>ELL access</h4><p>Students say: “First 4. / Then 1 is *taken away*. | Now there are [3].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put out 4 counters. They are the frogs.</li><li>Take 1 away.</li><li>Count the counters that are left.</li></ol><h5>Visual</h5><ol><li>Point to the 4 frogs on the slide.</li><li>Find the 1 with a cross.</li><li>Count the ones with no cross.</li></ol><h5>Teacher words</h5><p>“4 take away 1 leaves 3. 4 − 1 = 3.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;storymat&quot;, &quot;scene&quot;: &quot;pond&quot;, &quot;item&quot;: &quot;frog&quot;, &quot;start&quot;: 4, &quot;change&quot;: 1, &quot;action&quot;: &quot;leave&quot;, &quot;show&quot;: &quot;sentence&quot;, &quot;answer&quot;: 3}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 4, &quot;parts&quot;: [1, &quot;?&quot;], &quot;answer&quot;: 3}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [4, {&quot;at&quot;: 3, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 3}], &quot;jumps&quot;: [[4, 3, &quot;&quot;]]}]\"></div>",
+"l": "k-subtraction-take-away-cross-out-how-many-left",
+"q": "youdo-0",
+"write": {
+"answer": "Now there are 3. 4 − 1 = 3.",
+"goal": "We find: how many frogs are left.",
+"say": [
+"First 4.",
+"Take away 1.",
+"3 are left.",
+"4 − 1 = 3."
+],
+"steps": [
+"Draw 4 dots, 1 for each frog.",
+"1 jumps away. Cross out 1 dot.",
+"Count the dots with no cross. || There are 3.",
+"So now there are 3."
+],
+"why": "We take away 1, so we count only what is left."
+}
+},
+"7d03e97e0f1e": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Find a part</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★★ 7 crayons. 5 are red. Find the blue crayons.</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 264.0 194\" width=\"264.0\" height=\"194\"><line x1=\"44\" y1=\"97.0\" x2=\"220.0\" y2=\"44\" stroke=\"#222\" stroke-width=\"2.5\"></line><line x1=\"44\" y1=\"97.0\" x2=\"220.0\" y2=\"150\" stroke=\"#222\" stroke-width=\"2.5\"></line><circle cx=\"44\" cy=\"97.0\" r=\"40\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"></circle><text x=\"44\" y=\"109.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">7</text><circle cx=\"220.0\" cy=\"44\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"></circle><text x=\"220.0\" y=\"56.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">5</text><circle cx=\"220.0\" cy=\"150\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"></circle></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"2\"><span class=\"jd\"><span class=\"kd ans\">2</span></span></span> + 5 = 7</div><div class=\"answer\" hidden=\"\">Answer: 2 blue crayons. 2 + 5 = 7</div></section>",
+"card": "<h4>Teaching point</h4><p>The whole is 7. One part is 5. Find the other part.</p><h4>How to do it</h4><ol><li>The whole is 7 crayons.</li><li>5 are red. That is one part.</li><li>Count on from 5 to 7: 6, 7. That is 2.</li></ol><h4>ELL access</h4><p>Students say: “7 crayons is the *whole*. / 5 red is a part. | 5 and [2] make 7. / [2] blue crayons.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 7 counters on the whole circle of a part-whole mat. They are the crayons.</li><li>Move 5 to one part.</li><li>Move the rest to the other part.</li><li>Count them.</li></ol><h5>Visual</h5><ol><li>Point to the model on the slide: 7, 5 and an empty circle.</li><li>Count on from 5 to 7.</li><li>Hold up 1 finger for each number you say.</li><li>Count your fingers.</li></ol><h5>Teacher words</h5><p>“The whole is 7. 5 is a part. 5 and 2 make 7.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [5, &quot;?&quot;], &quot;answer&quot;: 2}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [5, &quot;?&quot;], &quot;answer&quot;: 2}, {&quot;k&quot;: &quot;equationbalance&quot;, &quot;left&quot;: &quot;? + 5&quot;, &quot;right&quot;: 7, &quot;show&quot;: &quot;cubes&quot;, &quot;answer&quot;: 2}]\"></div>",
+"l": "k-find-a-part",
+"q": "youdo-1",
+"write": {
+"answer": "There are 2 blue crayons. 2 + 5 = 7.",
+"goal": "We find: 7 crayons, 5 are red. How many are blue?",
+"say": [
+"7 crayons is the whole.",
+"5 red is a part.",
+"2 and 5 make 7.",
+"2 blue crayons."
+],
+"steps": [
+"The whole is 7 crayons.",
+"5 are red. That is one part.",
+"Count on from 5 to 7. || 6, 7: that is 2.",
+"So there are 2 blue crayons. 2 + 5 = 7."
+],
+"why": "5 red and 2 blue make 7."
+}
+},
+"0ba510112850": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Compare groups by matching</small></div><b class=\"badge pb\">3</b><div class=\"prompt\">★★ Draw 1 worm for each bird.</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 302 260\" width=\"302\" height=\"260\"><ellipse cx=\"51.0\" cy=\"50.7\" rx=\"29.6\" ry=\"20.35\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"></ellipse><circle cx=\"71.35\" cy=\"34.05\" r=\"12.95\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"></circle><polygon points=\"82.45,30.349999999999998 91.7,35.9 82.45,39.6\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1\"></polygon><circle cx=\"73.94\" cy=\"31.46\" r=\"2.96\" fill=\"#222\"></circle><ellipse cx=\"151.0\" cy=\"50.7\" rx=\"29.6\" ry=\"20.35\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"></ellipse><circle cx=\"171.35\" cy=\"34.05\" r=\"12.95\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"></circle><polygon points=\"182.45,30.349999999999998 191.7,35.9 182.45,39.6\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1\"></polygon><circle cx=\"173.94\" cy=\"31.46\" r=\"2.96\" fill=\"#222\"></circle><ellipse cx=\"251.0\" cy=\"50.7\" rx=\"29.6\" ry=\"20.35\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"></ellipse><circle cx=\"271.35\" cy=\"34.05\" r=\"12.95\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"1.8\"></circle><polygon points=\"282.45,30.349999999999998 291.7,35.9 282.45,39.6\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"1\"></polygon><circle cx=\"273.94\" cy=\"31.46\" r=\"2.96\" fill=\"#222\"></circle></svg></div><div class=\"answer\" hidden=\"\">Answer: 3 worms, 1 under each bird</div></section>",
+"card": "<h4>Teaching point</h4><p>1 worm under each bird makes 3 worms.</p><h4>How to do it</h4><ol><li>Put a finger on a bird.</li><li>Draw 1 worm under it.</li><li>Do the same for each bird.</li><li>Count the worms: 3.</li></ol><h4>ELL access</h4><p>Students say: “I draw / *1 for each* bird. | Each bird / has a worm. / I draw [3] worms.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put a row of cubes, 1 for each bird.</li><li>Put 1 counter under each cube.</li><li>Count the counters.</li></ol><h5>Visual</h5><ol><li>Put a finger on each bird.</li><li>Draw 1 worm right under it.</li><li>Check: every bird has 1 worm.</li></ol><h5>Teacher words</h5><p>“1 worm for each bird. Not more, not fewer.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;matchline&quot;, &quot;a&quot;: 3, &quot;b&quot;: 3, &quot;kind_a&quot;: &quot;bird&quot;, &quot;kind_b&quot;: &quot;worm&quot;, &quot;mode&quot;: &quot;objects&quot;}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [3, 3]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 3, &quot;b&quot;: 3}]\"></div>",
+"l": "k-compare-groups-by-matching",
+"q": "youdo-3",
+"write": {
+"answer": "Draw 3 worms, 1 under each bird.",
+"goal": "We find: how many worms to draw.",
+"pic": {
+"make": [
+[
+"Put 3 cubes in a row for the birds.",
+{
+"crop": [
+-90,
+0,
+430,
+170
+],
+"k": "own",
+"marks": [
+[
+"fill",
+-95,
+-5,
+440,
+270,
+"w"
+],
+[
+"t",
+-45,
+46,
+"birds",
+"k",
+24
+],
+[
+"t",
+-45,
+120,
+"worms",
+"k",
+24
+],
+[
+"fill",
+40,
+26,
+40,
+40,
+"b"
+],
+[
+"fill",
+40,
+26,
+40,
+40,
+"b"
+],
+[
+"path",
+"M40,26 h40 v40 h-40 Z",
+"k"
+],
+[
+"fill",
+140,
+26,
+40,
+40,
+"b"
+],
+[
+"fill",
+140,
+26,
+40,
+40,
+"b"
+],
+[
+"path",
+"M140,26 h40 v40 h-40 Z",
+"k"
+],
+[
+"fill",
+240,
+26,
+40,
+40,
+"b"
+],
+[
+"fill",
+240,
+26,
+40,
+40,
+"b"
+],
+[
+"path",
+"M240,26 h40 v40 h-40 Z",
+"k"
+]
+]
+}
+],
+[
+"Put 1 counter under the first cube.",
+{
+"crop": [
+-90,
+0,
+430,
+170
+],
+"k": "own",
+"marks": [
+[
+"fill",
+-95,
+-5,
+440,
+270,
+"w"
+],
+[
+"t",
+-45,
+46,
+"birds",
+"k",
+24
+],
+[
+"t",
+-45,
+120,
+"worms",
+"k",
+24
+],
+[
+"fill",
+40,
+26,
+40,
+40,
+"b"
+],
+[
+"fill",
+40,
+26,
+40,
+40,
+"b"
+],
+[
+"path",
+"M40,26 h40 v40 h-40 Z",
+"k"
+],
+[
+"fill",
+140,
+26,
+40,
+40,
+"b"
+],
+[
+"fill",
+140,
+26,
+40,
+40,
+"b"
+],
+[
+"path",
+"M140,26 h40 v40 h-40 Z",
+"k"
+],
+[
+"fill",
+240,
+26,
+40,
+40,
+"b"
+],
+[
+"fill",
+240,
+26,
+40,
+40,
+"b"
+],
+[
+"path",
+"M240,26 h40 v40 h-40 Z",
+"k"
+],
+[
+"path",
+"M43,120 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0",
+"r"
+],
+[
+"path",
+"M50,120 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0",
+"r"
+],
+[
+"path",
+"M56,120 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+"r"
+]
+]
+}
+],
+[
+"Put 1 counter under each cube. Does every cube have 1?",
+{
+"crop": [
+-90,
+0,
+430,
+170
+],
+"k": "own",
+"marks": [
+[
+"fill",
+-95,
+-5,
+440,
+270,
+"w"
+],
+[
+"t",
+-45,
+46,
+"birds",
+"k",
+24
+],
+[
+"t",
+-45,
+120,
+"worms",
+"k",
+24
+],
+[
+"fill",
+40,
+26,
+40,
+40,
+"b"
+],
+[
+"fill",
+40,
+26,
+40,
+40,
+"b"
+],
+[
+"path",
+"M40,26 h40 v40 h-40 Z",
+"k"
+],
+[
+"fill",
+140,
+26,
+40,
+40,
+"b"
+],
+[
+"fill",
+140,
+26,
+40,
+40,
+"b"
+],
+[
+"path",
+"M140,26 h40 v40 h-40 Z",
+"k"
+],
+[
+"fill",
+240,
+26,
+40,
+40,
+"b"
+],
+[
+"fill",
+240,
+26,
+40,
+40,
+"b"
+],
+[
+"path",
+"M240,26 h40 v40 h-40 Z",
+"k"
+],
+[
+"path",
+"M43,120 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0",
+"r"
+],
+[
+"path",
+"M50,120 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0",
+"r"
+],
+[
+"path",
+"M56,120 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+"r"
+],
+[
+"path",
+"M143,120 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0",
+"r"
+],
+[
+"path",
+"M150,120 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0",
+"r"
+],
+[
+"path",
+"M156,120 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+"r"
+],
+[
+"path",
+"M243,120 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0",
+"r"
+],
+[
+"path",
+"M250,120 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0",
+"r"
+],
+[
+"path",
+"M256,120 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+"r"
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the birds. Each bird needs 1 worm.",
+{
+"crop": [
+-90,
+0,
+430,
+170
+],
+"k": "own",
+"marks": [
+[
+"t",
+-45,
+46,
+"birds",
+"k",
+24
+]
+]
+}
+],
+[
+"Point to the first bird. Draw 1 worm under it.",
+{
+"crop": [
+-90,
+0,
+430,
+170
+],
+"k": "own",
+"marks": [
+[
+"t",
+-45,
+46,
+"birds",
+"k",
+24
+],
+[
+"t",
+-45,
+120,
+"worms",
+"k",
+24
+],
+[
+"path",
+"M36,120 q8,-16 16,0 t16,0 t16,0",
+"r"
+],
+[
+"line",
+60,
+76,
+60,
+102,
+"k"
+]
+]
+}
+],
+[
+"Do the next bird. Draw 1 worm for each.",
+{
+"crop": [
+-90,
+0,
+430,
+170
+],
+"k": "own",
+"marks": [
+[
+"t",
+-45,
+46,
+"birds",
+"k",
+24
+],
+[
+"t",
+-45,
+120,
+"worms",
+"k",
+24
+],
+[
+"path",
+"M36,120 q8,-16 16,0 t16,0 t16,0",
+"r"
+],
+[
+"path",
+"M136,120 q8,-16 16,0 t16,0 t16,0",
+"r"
+],
+[
+"path",
+"M236,120 q8,-16 16,0 t16,0 t16,0",
+"r"
+],
+[
+"line",
+60,
+76,
+60,
+102,
+"k"
+],
+[
+"line",
+160,
+76,
+160,
+102,
+"k"
+],
+[
+"line",
+260,
+76,
+260,
+102,
+"k"
+]
+]
+}
+]
+],
+"write": [
+{
+"crop": [
+-90,
+0,
+430,
+170
+],
+"k": "own",
+"marks": [
+[
+"t",
+-45,
+46,
+"birds",
+"k",
+24
+],
+[
+"t",
+-45,
+120,
+"worms",
+"k",
+24
+],
+[
+"path",
+"M36,120 q8,-16 16,0 t16,0 t16,0",
+"r"
+],
+[
+"line",
+60,
+76,
+60,
+102,
+"k"
+]
+]
+},
+{
+"crop": [
+-90,
+0,
+430,
+170
+],
+"k": "own",
+"marks": [
+[
+"t",
+-45,
+46,
+"birds",
+"k",
+24
+],
+[
+"t",
+-45,
+120,
+"worms",
+"k",
+24
+],
+[
+"path",
+"M36,120 q8,-16 16,0 t16,0 t16,0",
+"r"
+],
+[
+"path",
+"M136,120 q8,-16 16,0 t16,0 t16,0",
+"r"
+],
+[
+"path",
+"M236,120 q8,-16 16,0 t16,0 t16,0",
+"r"
+],
+[
+"line",
+60,
+76,
+60,
+102,
+"k"
+],
+[
+"line",
+160,
+76,
+160,
+102,
+"k"
+],
+[
+"line",
+260,
+76,
+260,
+102,
+"k"
+]
+]
+},
+{
+"crop": [
+-90,
+0,
+430,
+170
+],
+"k": "own",
+"marks": [
+[
+"t",
+-45,
+46,
+"birds",
+"k",
+24
+],
+[
+"t",
+-45,
+120,
+"worms",
+"k",
+24
+],
+[
+"path",
+"M36,120 q8,-16 16,0 t16,0 t16,0",
+"r"
+],
+[
+"path",
+"M136,120 q8,-16 16,0 t16,0 t16,0",
+"r"
+],
+[
+"path",
+"M236,120 q8,-16 16,0 t16,0 t16,0",
+"r"
+],
+[
+"t",
+60,
+150,
+"1",
+"b",
+26
+],
+[
+"t",
+160,
+150,
+"2",
+"b",
+26
+],
+[
+"t",
+260,
+150,
+"3",
+"b",
+26
+]
+]
+},
+{
+"crop": [
+-90,
+0,
+430,
+170
+],
+"k": "own",
+"marks": [
+[
+"t",
+-45,
+46,
+"birds",
+"k",
+24
+],
+[
+"t",
+-45,
+120,
+"worms",
+"k",
+24
+],
+[
+"path",
+"M36,120 q8,-16 16,0 t16,0 t16,0",
+"r"
+],
+[
+"path",
+"M136,120 q8,-16 16,0 t16,0 t16,0",
+"r"
+],
+[
+"path",
+"M236,120 q8,-16 16,0 t16,0 t16,0",
+"r"
+],
+[
+"line",
+60,
+76,
+60,
+102,
+"k"
+],
+[
+"line",
+160,
+76,
+160,
+102,
+"k"
+],
+[
+"line",
+260,
+76,
+260,
+102,
+"k"
+]
+]
+}
+]
+},
+"say": [
+"1 worm for each bird.",
+"3 birds, 3 worms."
+],
+"steps": [
+"Point to the first bird. Draw 1 worm under it.",
+"Do the same for each bird.",
+"Count the worms. || There are 3.",
+"So draw 3 worms, 1 under each bird."
+],
+"why": "1 worm for each bird means the same number of worms as birds."
+}
+},
+"16f618f76c98": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>1 less</small></div><b class=\"badge pb\">8</b><div class=\"prompt\">Find 1 less than 7.</div><div class=\"frame\">1 less than 7 is <span class=\"jbox\" data-an=\"6\"><span class=\"jd\"><span class=\"kd ans\">6</span></span></span>.</div><div class=\"answer\" hidden=\"\">Answer: 6</div></section>",
+"card": "<h4>Teaching point</h4><p>1 less than 7 is the number just before 7: 6.</p><h4>How to do it</h4><ol><li>Find 7.</li><li>Say the number just before 7: 6.</li></ol><h4>ELL access</h4><p>Students say: “*1 less* is / the number before. | 1 less than 7 / is [6].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Show 7 fingers.</li><li>Put 1 finger down.</li><li>Count the fingers still up.</li></ol><h5>Visual</h5><ol><li>Draw a track 5 to 10.</li><li>Circle 7.</li><li>Jump back 1 box.</li><li>Read the number.</li></ol><h5>Teacher words</h5><p>“1 less than 7 is the number before 7: 6.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 5, &quot;to&quot;: 10, &quot;hide&quot;: [6], &quot;marker&quot;: 7}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [7, 6]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 7}]\"></div>",
+"l": "k-1-less",
+"q": "exit-1",
+"write": {
+"answer": "1 less than 7 is 6.",
+"goal": "We find: 1 less than 7.",
+"say": [
+"1 less is the number before.",
+"1 less than 7 is 6."
+],
+"steps": [
+"Find 7.",
+"Say the number just before 7.",
+"So 1 less than 7 is 6."
+],
+"why": "6 comes just before 7."
+}
+},
+"a607f4203e95": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Compare numbers</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★ Circle the words that fit.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 126 170\" width=\"126\" height=\"170\"><rect data-cell=\"0\" x=\"8\" y=\"96\" width=\"30\" height=\"30\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.8\"></rect><rect data-cell=\"0\" x=\"8\" y=\"66\" width=\"30\" height=\"30\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.8\"></rect><rect data-cell=\"0\" x=\"8\" y=\"36\" width=\"30\" height=\"30\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.8\"></rect><text x=\"23.0\" y=\"160\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\">3</text><rect data-cell=\"0\" x=\"88\" y=\"96\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"></rect><rect data-cell=\"0\" x=\"88\" y=\"66\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"></rect><rect data-cell=\"0\" x=\"88\" y=\"36\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"></rect><rect data-cell=\"0\" x=\"88\" y=\"6\" width=\"30\" height=\"30\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"></rect><text x=\"103.0\" y=\"160\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\">4</text></svg></div><div class=\"frame\">3 is  <span class=\"spick\">greater than</span>   <span class=\"spick\">less than</span>  4.</div><div class=\"answer\" hidden=\"\">Answer: 3 is less than 4.</div></section>",
+"card": "<h4>Teaching point</h4><p>4 cubes is more than 3 cubes, so 3 is less than 4.</p><h4>How to do it</h4><ol><li>Count each tower.</li><li>Which tower has fewer cubes?</li><li>Circle less than.</li></ol><h4>ELL access</h4><p>Students say: “Fewer cubes / is *less than*. | 3 is [less than] 4.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build a tower of 3 cubes and a tower of 4 cubes.</li><li>Stand them side by side on the table.</li><li>Find the taller tower.</li></ol><h5>Visual</h5><ol><li>Point to the 2 towers on the slide: 3 and 4.</li><li>Match the cubes with a finger.</li><li>Look for cubes left over.</li></ol><h5>Teacher words</h5><p>“3 is less than 4. The open side of the sign faces the greater number.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 3, &quot;b&quot;: 4}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [3, 4]}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [3, 4], &quot;work&quot;: {&quot;do&quot;: &quot;tall&quot;, &quot;names&quot;: [&quot;1st tower&quot;, &quot;2nd tower&quot;], &quot;h&quot;: [3, 4], &quot;ask&quot;: &quot;shorter&quot;}}]\"></div>",
+"l": "k-compare-numbers",
+"q": "youdo-3",
+"write": {
+"answer": "3 is less than 4.",
+"goal": "We find: the words that make it true for 3 and 4.",
+"keep": [
+0,
+1,
+1,
+2
+],
+"say": [
+"1 dot has no partner.",
+"3 has fewer dots.",
+"3 is less than 4."
+],
+"steps": [
+"Draw 3 dots in a row. Draw 4 dots under them.",
+"Match each dot with a partner.",
+"1 of the 4 dots has no partner.",
+"So 3 is less than 4. Circle less than."
+],
+"why": "The row with fewer dots has the smaller number, so 3 is less than 4."
+}
+},
+"981395eb32c4": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Number bonds to 10</small></div><b class=\"badge pb\">4</b><div class=\"prompt\">★★ 10 candies. Saad has 3. Mo has the rest. How many candies does Mo have?</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 368 114\" width=\"368\" height=\"114\"><polygon points=\"18.0,30.0 6.0,18.0 6.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"54.0,30.0 66.0,18.0 66.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"36.0\" cy=\"30.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse><polygon points=\"92.0,30.0 80.0,18.0 80.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"128.0,30.0 140.0,18.0 140.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"110.0\" cy=\"30.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse><polygon points=\"166.0,30.0 154.0,18.0 154.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"202.0,30.0 214.0,18.0 214.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"184.0\" cy=\"30.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse><polygon points=\"240.0,30.0 228.0,18.0 228.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"276.0,30.0 288.0,18.0 288.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"258.0\" cy=\"30.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse><polygon points=\"314.0,30.0 302.0,18.0 302.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"350.0,30.0 362.0,18.0 362.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"332.0\" cy=\"30.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse><polygon points=\"18.0,84.0 6.0,72.0 6.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"54.0,84.0 66.0,72.0 66.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"36.0\" cy=\"84.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse><polygon points=\"92.0,84.0 80.0,72.0 80.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"128.0,84.0 140.0,72.0 140.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"110.0\" cy=\"84.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse><polygon points=\"166.0,84.0 154.0,72.0 154.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"202.0,84.0 214.0,72.0 214.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"184.0\" cy=\"84.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse><polygon points=\"240.0,84.0 228.0,72.0 228.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"276.0,84.0 288.0,72.0 288.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"258.0\" cy=\"84.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse><polygon points=\"314.0,84.0 302.0,72.0 302.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"350.0,84.0 362.0,72.0 362.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"332.0\" cy=\"84.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse></svg></div><div class=\"frame\">Mo has <span class=\"jbox\" data-an=\"7\"><span class=\"jd\"><span class=\"kd ans\">7</span></span></span> candies.</div><div class=\"answer\" hidden=\"\">Answer: 7 candies. 3 + 7 = 10</div></section>",
+"card": "<h4>Teaching point</h4><p>10 is the whole. Saad has 3. Mo has the rest.</p><h4>How to do it</h4><ol><li>The whole is 10 candies.</li><li>Cross out 3 for Saad.</li><li>Count the rest: 7.</li></ol><h4>ELL access</h4><p>Students say: “10 candies is the *whole*. / Saad has 3. | Mo has the rest: [7]. / 3 + [7] = 10.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put out 10 counters. They are the candies.</li><li>Give 3 to Saad.</li><li>Give the rest to Mo.</li><li>Count Mo's counters.</li></ol><h5>Visual</h5><ol><li>Point to the 10 candies on the slide.</li><li>Cross out 3 candies for Saad.</li><li>Count the candies that are left. They are for Mo.</li></ol><h5>Teacher words</h5><p>“Saad has 3 of the 10 candies. The rest are for Mo: 7.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 10, &quot;parts&quot;: [3, &quot;?&quot;], &quot;answer&quot;: 7}, {&quot;k&quot;: &quot;equationbalance&quot;, &quot;left&quot;: &quot;3 + ?&quot;, &quot;right&quot;: 10, &quot;show&quot;: &quot;cubes&quot;, &quot;answer&quot;: 7}, {&quot;k&quot;: &quot;storymat&quot;, &quot;scene&quot;: &quot;plate&quot;, &quot;item&quot;: &quot;counter&quot;, &quot;start&quot;: 10, &quot;change&quot;: 3, &quot;action&quot;: &quot;leave&quot;, &quot;show&quot;: &quot;sentence&quot;, &quot;answer&quot;: 7}]\"></div>",
+"l": "k-number-bonds-to-10",
+"q": "youdo-5",
+"write": {
+"answer": "Mo has 7 candies. 3 + 7 = 10.",
+"goal": "We find: how many candies Mo has.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put out 10 counters. They are the candies.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+10,
+"r"
+]
+],
+{
+"per": 5
+}
+]
+]
+}
+],
+[
+"Give 3 to Saad. Turn them blue.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+3,
+"b"
+],
+[
+7,
+"r"
+]
+],
+{
+"per": 5
+}
+]
+]
+}
+],
+[
+"Give the rest to Mo. How many does Mo have?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+3,
+"b"
+]
+],
+{
+"lab": "Saad: 3",
+"per": 5
+}
+],
+[
+"cu",
+[
+[
+7,
+"r"
+]
+],
+{
+"lab": "Mo: ?",
+"per": 5
+}
+],
+{
+"gap": 80
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the candies. There are 10.",
+{
+"crop": [
+-4,
+-6,
+376,
+126
+],
+"k": "own"
+}
+],
+[
+"Saad has 3. Cross out 3 candies.",
+{
+"crop": [
+-4,
+-6,
+376,
+126
+],
+"k": "own",
+"marks": [
+[
+"x",
+12,
+10,
+48,
+40
+],
+[
+"x",
+86,
+10,
+48,
+40
+],
+[
+"x",
+160,
+10,
+48,
+40
+]
+]
+}
+],
+[
+"The rest are for Mo. Count them.",
+{
+"crop": [
+-4,
+-6,
+376,
+126
+],
+"k": "own",
+"marks": [
+[
+"x",
+12,
+10,
+48,
+40
+],
+[
+"x",
+86,
+10,
+48,
+40
+],
+[
+"x",
+160,
+10,
+48,
+40
+],
+[
+"t",
+258,
+30,
+"1",
+"w",
+26
+],
+[
+"t",
+332,
+30,
+"2",
+"w",
+26
+],
+[
+"t",
+36,
+84,
+"3",
+"w",
+26
+],
+[
+"t",
+110,
+84,
+"4",
+"w",
+26
+],
+[
+"t",
+184,
+84,
+"5",
+"w",
+26
+],
+[
+"t",
+258,
+84,
+"6",
+"w",
+26
+],
+[
+"t",
+332,
+84,
+"?",
+"w",
+26
+]
+]
+}
+],
+[
+"Write the parts and the whole.",
+[
+{
+"crop": [
+-4,
+-6,
+376,
+126
+],
+"h": 150,
+"k": "own",
+"marks": [
+[
+"x",
+12,
+10,
+48,
+40
+],
+[
+"x",
+86,
+10,
+48,
+40
+],
+[
+"x",
+160,
+10,
+48,
+40
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"pw",
+"10",
+[
+"3",
+"?"
+]
+]
+]
+}
+]
+],
+[
+"So write how many candies Mo has.",
+[
+{
+"crop": [
+-4,
+-6,
+376,
+126
+],
+"h": 190,
+"k": "own",
+"marks": [
+[
+"x",
+12,
+10,
+48,
+40
+],
+[
+"x",
+86,
+10,
+48,
+40
+],
+[
+"x",
+160,
+10,
+48,
+40
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"eq",
+"Mo has [?] candies.",
+38
+]
+]
+}
+]
+]
+]
+},
+"say": [
+"The whole is 10.",
+"Saad has 3.",
+"Mo has 7.",
+"3 + 7 = 10."
+],
+"steps": [
+"The whole is 10 candies.",
+"Saad has 3. Cross out 3 candies.",
+"Count the rest. || There are 7.",
+"So Mo has 7 candies. 3 + 7 = 10."
+],
+"why": "The 2 parts make 10: 3 for Saad and 7 for Mo."
+}
+},
+"707da4e77eff": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Write number sentences</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Find the whole. Complete.</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 192 192.0\" width=\"192\" height=\"192.0\"><line x1=\"96.0\" y1=\"44\" x2=\"44\" y2=\"148.0\" stroke=\"#222\" stroke-width=\"2.5\"></line><line x1=\"96.0\" y1=\"44\" x2=\"148\" y2=\"148.0\" stroke=\"#222\" stroke-width=\"2.5\"></line><circle cx=\"96.0\" cy=\"44\" r=\"40\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"></circle><circle cx=\"44\" cy=\"148.0\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"></circle><text x=\"44\" y=\"160.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">2</text><circle cx=\"148\" cy=\"148.0\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"></circle><text x=\"148\" y=\"160.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">1</text></svg></div><div class=\"frame\">2 + 1 = <span class=\"jbox\" data-an=\"3\"><span class=\"jd\"><span class=\"kd ans\">3</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 2 + 1 = 3</div></section>",
+"card": "<h4>Teaching point</h4><p>Read the model: part + part = whole.</p><h4>How to do it</h4><ol><li>Find the parts: 2 and 1.</li><li>Count on from 2: 3.</li><li>Write 3 in the top circle and in the box.</li></ol><h4>ELL access</h4><p>Students say: “*Part + part* / = whole. / I count on from 2. | 2 + 1 = [3].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 2 red counters on one part circle and 1 yellow on the other.</li><li>Slide them all up to the whole circle.</li><li>Count them all.</li></ol><h5>Visual</h5><ol><li>Point to the part-whole model on the slide: 2 and 1.</li><li>Count on from 2 to find the whole.</li><li>Write the whole in the box.</li></ol><h5>Teacher words</h5><p>“2 plus 1 is equal to 3.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [2, 1], &quot;answer&quot;: 3}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 2, &quot;count2&quot;: 1}, {&quot;k&quot;: &quot;equationbalance&quot;, &quot;left&quot;: &quot;2 + 1&quot;, &quot;right&quot;: &quot;?&quot;, &quot;show&quot;: &quot;cubes&quot;, &quot;answer&quot;: 3}]\"></div>",
+"l": "k-write-number-sentences",
+"q": "youdo-0",
+"write": {
+"answer": "2 + 1 = 3.",
+"goal": "We find: 2 + 1.",
+"say": [
+"The parts are 2 and 1.",
+"Count all the dots.",
+"The whole is 3."
+],
+"steps": [
+"The parts are 2 and 1.",
+"Draw 2 red dots and 1 blue dot.",
+"Count the red dots. Count on the blue. Say each number.",
+"So 2 + 1 = 3. Write 3 after the =."
+],
+"why": "The whole is both parts together: 2 and 1 make 3."
+}
+},
+"3ae83404be7b": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Number bonds within 10</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Count the dots. Write the number sentence.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 328 72\" width=\"328\" height=\"72\"><circle cx=\"36\" cy=\"36\" r=\"22\" fill=\"#1fa3dc\" stroke=\"#135\" stroke-width=\"1.5\"></circle><circle cx=\"90\" cy=\"36\" r=\"22\" fill=\"#1fa3dc\" stroke=\"#135\" stroke-width=\"1.5\"></circle><circle cx=\"144\" cy=\"36\" r=\"22\" fill=\"#1fa3dc\" stroke=\"#135\" stroke-width=\"1.5\"></circle><rect x=\"4\" y=\"4\" width=\"172\" height=\"64\" rx=\"12\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"></rect><circle cx=\"238\" cy=\"36\" r=\"22\" fill=\"#1fa3dc\" stroke=\"#135\" stroke-width=\"1.5\"></circle><circle cx=\"292\" cy=\"36\" r=\"22\" fill=\"#1fa3dc\" stroke=\"#135\" stroke-width=\"1.5\"></circle><rect x=\"206\" y=\"4\" width=\"118\" height=\"64\" rx=\"12\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"></rect></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"3\"><span class=\"jd\"><span class=\"kd ans\">3</span></span></span> + <span class=\"jbox\" data-an=\"2\"><span class=\"jd\"><span class=\"kd ans\">2</span></span></span> = <span class=\"jbox\" data-an=\"5\"><span class=\"jd\"><span class=\"kd ans\">5</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 3 + 2 = 5</div></section>",
+"card": "<h4>Teaching point</h4><p>3 dots and 2 dots make 5 dots.</p><h4>How to do it</h4><ol><li>Count the first box: 3.</li><li>Count the second box: 2.</li><li>Count them all: 5.</li></ol><h4>ELL access</h4><p>Students say: “3 is a *part*. 2 is a part. / The *whole* is 5. | [3] + [2] = [5]”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 3 counters on one plate and 2 on another plate.</li><li>Count each plate.</li><li>Push them together. Count them all.</li></ol><h5>Visual</h5><ol><li>Point to the first box on the slide. Count the dots.</li><li>Point to the second box. Count the dots.</li><li>Count all the dots.</li></ol><h5>Teacher words</h5><p>“3 and 2 make 5. 3 + 2 = 5.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [3, 2], &quot;answer&quot;: 5}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [3, 2]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 3, &quot;+3&quot;], [3, 5, &quot;+2&quot;]]}]\"></div>",
+"l": "k-number-bonds-within-10",
+"q": "youdo-0",
+"write": {
+"answer": "3 + 2 = 5.",
+"goal": "We find: the number sentence for the dots.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put out 3 counters for the first box.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+3,
+"r"
+]
+],
+{}
+]
+]
+}
+],
+[
+"Put out 2 counters for the second box.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+3,
+"r"
+]
+],
+{}
+],
+[
+"cu",
+[
+[
+2,
+"b"
+]
+],
+{}
+],
+{
+"gap": 60
+}
+]
+]
+}
+],
+[
+"Push them together. How many in all?",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+3,
+"r"
+],
+[
+2,
+"b"
+]
+],
+{}
+],
+[
+"eq",
+"{r:3} + {b:2} = [?]",
+42
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the 2 boxes of dots.",
+{
+"k": "own"
+}
+],
+[
+"How many dots are in the first box?",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+2,
+2,
+176,
+68
+],
+[
+"t",
+36,
+36,
+"1",
+"w",
+28
+],
+[
+"t",
+90,
+36,
+"2",
+"w",
+28
+],
+[
+"t",
+144,
+36,
+"3",
+"w",
+28
+]
+]
+}
+],
+[
+"How many dots are in the second box?",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+204,
+2,
+122,
+68
+],
+[
+"t",
+238,
+36,
+"1",
+"w",
+28
+],
+[
+"t",
+292,
+36,
+"2",
+"w",
+28
+]
+]
+}
+],
+[
+"Start at 3. Count on the other dots.",
+{
+"k": "own",
+"marks": [
+[
+"t",
+144,
+36,
+"3",
+"w",
+28
+],
+[
+"t",
+238,
+36,
+"4",
+"w",
+28
+],
+[
+"t",
+292,
+36,
+"?",
+"w",
+28
+]
+]
+}
+],
+[
+"So write the number sentence.",
+[
+{
+"h": 130,
+"k": "own"
+},
+{
+"k": "gk",
+"p": [
+[
+"eq",
+"3 + 2 = [?]",
+44
+]
+]
+}
+]
+]
+]
+},
+"say": [
+"3 is a part.",
+"2 is a part.",
+"3 + 2 = 5."
+],
+"steps": [
+"Count the first box. || There are 3 dots.",
+"Count the second box. || There are 2 dots.",
+"Put them together: 3 + 2 = 5.",
+"So the number sentence is 3 + 2 = 5."
+],
+"why": "The 2 parts, 3 and 2, make the whole, 5."
+}
 }
 }
