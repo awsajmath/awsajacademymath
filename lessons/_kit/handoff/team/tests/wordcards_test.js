@@ -8,6 +8,7 @@
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), PORT = process.argv[2] || 8841, B = `http://localhost:${PORT}/lessons/`;
 const WORDS = require('../../../../player/wordcards/words.json');
+const SOUND = (() => { try { return require('../../../../player/wordcards/audio.json'); } catch (e) { return { en: {}, ar: {} }; } })();
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL', m); } };
 const ST = () => { AwsajWords.redraw(); const st = document.getElementById('stage'), s = [...st.children].find(x => x.tagName === 'SECTION' && x.classList.contains('on')), bs = [...document.querySelectorAll('#kwLayer:not([hidden]) button')];
   const over = bs.every(b => { const r = b.getBoundingClientRect(), at = document.caretRangeFromPoint ? (b.style.pointerEvents = 'none', document.caretRangeFromPoint(r.left + r.width / 2, r.top + r.height / 2)) : null; b.style.pointerEvents = '';
@@ -31,7 +32,7 @@ const settle = p => p.evaluate(async () => { const at = () => { const r = docume
     ok(!await p.evaluate(() => !!window.AwsajWordModels), 'the 3D file waits for the first card');
     await p.click('#kwLayer [data-id=edge]'); await p.waitForFunction(() => AwsajWords.current()); await p.waitForTimeout(500);
     let t = await p.$eval('.wco', e => e.textContent); ok(/edge/.test(t) && /حرف/.test(t) && /where 2 surfaces meet/.test(t), 'the card has its words'); ok(await p.$('.wco canvas'), 'a 3D model');
-    ok((await p.$$('.wco .spk')).length === (WORDS.words.edge.audio ? 2 : 0), 'sound buttons only when there is sound');
+    ok((await p.$$('.wco .spk')).length === (SOUND.en.edge ? 1 : 0) + (SOUND.ar[WORDS.words.edge.ar] ? 1 : 0), 'sound buttons only when there is sound');
     await p.keyboard.press('ArrowRight'); await p.waitForTimeout(500); ok(/face/.test(await p.$eval('.wco .en', e => e.textContent)), 'next card'); ok((await p.evaluate(ST)).hash === h, 'the slide stays');
     await p.keyboard.press('Escape'); ok(!await p.$('.wcw'), 'Escape closes'); await p.click('#kwLayer [data-id=face]'); await p.waitForSelector('.wco'); await p.mouse.click(5, 400); ok(!await p.$('.wcw'), 'a tap outside closes');
     // the word can be read through its highlight: dark ink and yellow in the same place

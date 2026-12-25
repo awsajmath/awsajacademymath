@@ -23,6 +23,8 @@
   const SPK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg>';
   const SOLID = new Set(['vertex', 'face', 'edge', 'flat', 'curved', 'shape3d', 'solid']);   // the pictures that solid.min.js has
   let D = null, mine = [];
+  // the recorded words (wordcards/audio.json, made for hearit.js): {en: {word: file}, ar: {word: file}}. No recording, no sound button
+  let sounds = null; const loadSounds = () => sounds || (sounds = fetch(DIR + 'wordcards/audio.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})));
   const A = window.AwsajWords = { ready: null, on: [], open, close, picture, word: id => D && D.words[id], data: () => D };
 
   /* ---- a picture: {el, dur, at(t), play(), stop()}. A device with no WebGL gets the flat picture */
@@ -47,14 +49,17 @@
 
   /* ---- the open card */
   let dlg = null, cur = null, from = null, snd = null, n = 0;
+  const hush = () => { if (snd) snd.pause(); snd = null; if (window.AwsajHear) window.AwsajHear.stop(); };   // one word at a time, the slide's own sound buttons too
   async function open(id, ids) {
     const w = D && D.words[id]; if (!w) return;
     const list = ids && ids.length ? ids : mine.includes(id) ? mine : [id], i = list.indexOf(id), k = ++n;
     if (!dlg) { from = document.activeElement; dlg = el('div', 'wcw'); dlg.addEventListener('click', e => { if (e.target === dlg) close(); }); document.body.appendChild(dlg); }
     // the player's own touch, pen and key handlers stay out of an open card
-    if (cur) cur.stop(); cur = null; if (snd) snd.pause();
+    if (cur) cur.stop(); cur = null; hush();
+    const S = await loadSounds(); if (k !== n || !dlg) return;
+    const file = { en: (S.en || {})[w.w], ar: (S.ar || {})[w.ar] };
     const c = el('div', 'wco'); c.setAttribute('role', 'dialog'); c.setAttribute('aria-modal', 'true'); c.setAttribute('aria-label', w.w);
-    const spk = (l, name) => w.audio ? `<button type="button" class="spk" data-l="${l}" aria-label="Hear it in ${name}">${SPK}</button>` : '';
+    const spk = (l, name) => file[l] ? `<button type="button" class="spk" data-l="${l}" aria-label="Hear it in ${name}">${SPK}</button>` : '';
     const unit = Object.keys(D.units).find(u => D.units[u].words.includes(id)), many = list.length > 1;
     c.innerHTML = `<button type="button" class="x" aria-label="Close">×</button><div class="ph"><div class="wc-pic"></div></div>
       <div class="wd"><div class="ln"><span class="en">${esc(w.w)}</span>${spk('en', 'English')}</div>
@@ -65,12 +70,12 @@
     on('.x', close); on('.again', () => cur && cur.play());
     on('.pv', () => open(list[(i + list.length - 1) % list.length], list)); on('.nx', () => open(list[(i + 1) % list.length], list));
     on('.pr', () => window.open(DIR + 'wordwall.html?unit=' + encodeURIComponent(unit), '_blank'));
-    c.querySelectorAll('.spk').forEach(b => b.addEventListener('click', () => { if (snd) snd.pause(); snd = new Audio(DIR + `wordcards/audio/${b.dataset.l}-${id}.mp3`); snd.play().catch(() => { }); }));
+    c.querySelectorAll('.spk').forEach(b => b.addEventListener('click', () => { hush(); snd = new Audio(DIR + `wordcards/audio/${file[b.dataset.l]}.mp3`); snd.play().catch(() => { }); }));
     dlg.replaceChildren(c); q('.again').focus({ preventScroll: true });
     const p = await picture(w.pic, 800); if (k !== n || !dlg || !p) return;
     cur = p; q('.ph').replaceChildren(p.el); if (p.turns) q('.ph').append(el('div', 'tip', 'Drag to turn it')); q('.again').hidden = !p.dur; p.play();
   }
-  function close() { n++; if (cur) cur.stop(); cur = null; if (snd) snd.pause(); snd = null; if (dlg) dlg.remove(); dlg = null; if (from && from.isConnected) from.focus({ preventScroll: true }); from = null; }
+  function close() { n++; if (cur) cur.stop(); cur = null; hush(); if (dlg) dlg.remove(); dlg = null; if (from && from.isConnected) from.focus({ preventScroll: true }); from = null; }
   A.current = () => cur;
   window.addEventListener('keydown', e => { if (!dlg) return; const b = { ArrowLeft: '.pv', ArrowRight: '.nx' }[e.key];
     if (e.key === 'Tab') { const f = [...dlg.querySelectorAll('button:not([hidden])')], a = f.indexOf(document.activeElement); e.preventDefault(); f[(a + (e.shiftKey ? f.length - 1 : 1)) % f.length].focus(); }
