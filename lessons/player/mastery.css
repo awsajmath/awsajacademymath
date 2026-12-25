@@ -93,3 +93,19 @@ body.msview{margin:0;background:#fff}
 .msp.pk .ms-pg:not(.own):has(.wk):not(.ms-half *){grid-template-columns:2fr 3fr}
 .msp.pk .ms-dg h4{font-size:17pt}.msp.pk .ms-dg p{font-size:15pt}
 .msp.pk.iskey .ms-pg.own .ms-art svg,.msp.pk.iskey .ms-pg.own .ms-art.big svg,.msp.pk.iskey .ms-half .ms-c .ms-art svg{height:52mm}
+
+/* the skill page (Tim, 25 Dec): just the problems of every type, no boxes; the rows share the height of the page */
+.msk .ms-nd{padding-right:0}.msk-h{font:700 12.5pt/1.2 Lexend,sans-serif;color:#14325C;margin:2.2mm 0 1mm}
+.msk-g{display:grid;grid-auto-rows:minmax(0,1fr);min-height:0;border-top:.4mm solid #14325C;padding-top:2.6mm}
+.msk .msk-c{border:0;padding:0 3mm 1mm 0;gap:3.5mm}.msk .ms-n{width:9.5mm;height:9.5mm;font-size:13pt;line-height:9.5mm}
+.msk .ms-c .pr{font-size:19pt;line-height:1.3}.msk .ms-c .pr.q{font-weight:400;font-size:14pt;line-height:1.42}.msk .ms-c .pr.q.m{font-weight:700}
+.msk.g1 .ms-c .pr{font-size:22pt}.msk.g1 .ms-c .pr.q{font-size:15.5pt}.msk.gk .ms-c .pr{font-size:25pt}.msk.gk .ms-c .pr.q{font-size:18pt}
+.msk .say .ms-c .pr,.msk .art .ms-c .pr{font-size:14pt;line-height:1.42}.msk.g1:not(.iskey) :is(.say,.art) .pr{font-size:15.5pt}.msk.gk:not(.iskey) :is(.say,.art) .pr{font-size:18pt}
+.msk .col .pr{white-space:nowrap}.msk .pr .ms-ln{min-width:14mm}.msk .pr .ms-ask{white-space:normal}
+.msk .msk-c .bd{display:flex;flex-direction:column}.msk .ms-c .ms-art,.msk .ms-c .ms-art.big{flex:1 1 0;min-height:0;margin:1mm 0 0 -13mm;display:flex;align-items:flex-start;justify-content:center}
+.msk .ms-c .ms-art svg,.msk .ms-c .ms-art.big svg,.msp.msk.iskey .ms-c .ms-art svg,.msp.msk.iskey .ms-c .ms-art.big svg{height:100%;max-height:60mm;max-width:100%}
+.msk-col{display:inline-flex;flex-direction:column;text-align:right;font:700 21pt/1.25 Andika,sans-serif;border-bottom:.6mm solid #111;padding:0 1mm .6mm 0}.msk-col b{margin-right:4mm}.msk-col i{position:absolute;opacity:0;font-size:1px}
+.msk .ms-key{margin-top:.3mm;line-height:1.2}.msk .ms-key b,.msk.gk .ms-c .ms-key b{font-size:12pt}.msk.iskey .ms-c .pr{font-size:16pt;line-height:1.22}.msk.iskey .ms-c .pr.q{font-size:11.5pt;line-height:1.25}.msk.iskey.gk .ms-c .pr.q,.msk.iskey.g1 .ms-c .pr.q{font-size:13pt}.msk.iskey.pk .ms-c .pr.q{font-size:15pt}
+.msk.pk .msk-g{border:0;padding:0;gap:4mm 6mm}.msk.pk .msk-c{border:.5mm solid #1f4e8c;border-radius:3mm;padding:4mm}.msk.pk .ms-c .pr.q{font-size:17pt;font-weight:700;line-height:1.3}
+.msk.pk .ms-c .ms-art svg,.msk.pk .ms-c .ms-art.big svg{max-height:80mm}
+.ms-blank{display:none}@media print{.ms-blank{display:block;break-after:page;height:296mm}}

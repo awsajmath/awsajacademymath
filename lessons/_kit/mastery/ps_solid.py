@@ -93,4 +93,11 @@ def lessons():
         'Join shape and print', chJoinP(), [toprint(['cylinder', 'cube'], ['square', 'circle'], 1), toprint(['pyramid', 'cylinder', 'cube'], ['circle', 'square', 'triangle']), drawface('cylinder')], made(['cylinder', 'sphere', 'cuboid'], 'rectangle'))
     add('pk-find-2-d-shapes-within-3-d-shapes-summer', 'The flat shape on a 3D shape', chFace(), [face('cube', ['square', 'circle', 'triangle'], 1), face('cone', ['triangle', 'square', 'circle']), drawface('cuboid')],
         'Find the 3D shape', chWith(), [withf(['pyramid', 'cylinder', 'cube'], 'triangle', done=1), withf(['cone', 'cube', 'sphere', 'cylinder'], 'circle'), withf(['cube', 'cone', 'cylinder', 'sphere'], 'square', 'color')], face('cylinder', ['square', 'circle', 'triangle']))
+    # the skill page (skill.py): new problems for each type
+    m = lambda s, *T: new(O, s, *T)
+    m('pk-recognise-and-name-3-d-shapes', [fnd(['sphere', 'cube', 'cylinder', 'cube'], 'cube'), fnd(['sphere', 'cone', 'sphere'], 'sphere', 'color')], [fnd(['cylinder', 'cone', 'cube', 'cylinder'], 'cylinder'), fnd(['cone', 'cube', 'sphere'], 'cone', 'color')])
+    m('pk-3-d-shapes-in-the-environment', [around(['box', 'tin', 'orange', 'drum'], 'cylinder'), around(['ball', 'hat', 'orange'], 'sphere', 'color')], [toshape(['box', 'orange', 'tin'], ['sphere', 'cylinder', 'cube']), around(['ball', 'box', 'drum', 'plate'], 'cube')])
+    m('pk-use-3-d-shapes-for-tasks', [job(['pyramid', 'sphere', 'cube', 'cylinder'], 'roll'), job(['cylinder', 'cube', 'pyramid'], 'roll', 'color')], [topof(['sphere', 'cylinder', 'cone'], ''), drawtower(3)])
+    m('pk-find-2-d-shapes-within-3-d-shapes', [made(['cylinder', 'cube', 'sphere'], 'circle'), made(['sphere', 'pyramid', 'cylinder'], 'triangle')], [toprint(['cube', 'pyramid', 'cylinder'], ['triangle', 'circle', 'square']), drawface('cone')])
+    m('pk-find-2-d-shapes-within-3-d-shapes-summer', [face('pyramid', ['circle', 'triangle', 'rectangle']), face('cube', ['triangle', 'square', 'circle'])], [withf(['sphere', 'cylinder', 'cube'], 'circle'), withf(['cone', 'pyramid', 'sphere', 'cube'], 'square', 'color')])
     return O
