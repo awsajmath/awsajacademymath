@@ -567,18 +567,18 @@
        "review": false,
        "ccss_label": "K.MD.A.2",
        "prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”",
-       "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which apple is bigger? Type left or right.",
+       "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which car is bigger? Type left or right.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "left",
+       "answer": "right",
        "accept": [
-        "left",
-        "the left one",
-        "the left apple"
+        "right",
+        "the right one",
+        "the right car"
        ],
-       "paper_answer": "the left apple is bigger; the right apple is smaller",
-       "answer_full": "the left apple is bigger; the right apple is smaller",
+       "paper_answer": "the car on the right is bigger; the car on the left is smaller",
+       "answer_full": "the car on the right is bigger; the car on the left is smaller",
        "points": 1,
        "help": "Say: \"Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -595,7 +595,7 @@
         "problem": "Exit ticket 1",
         "helper": "two_items"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "skill": 1,
        "step": "pk-compare-size"
@@ -657,8 +657,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the tree",
-       "answer_full": "the tree",
+       "paper_answer": "the child",
+       "answer_full": "the child",
        "points": 1,
        "help": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -675,7 +675,7 @@
         "problem": "You Do 1",
         "helper": "_w"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "skill": 2,
        "step": "pk-compare-height"
@@ -737,8 +737,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the brick; “It went down",
-       "answer_full": "the brick; “It went down. It is lower.”",
+       "paper_answer": "the books",
+       "answer_full": "the books; “They went down. They are lower.”",
        "points": 1,
        "help": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -755,7 +755,7 @@
         "problem": "Exit ticket 1",
         "helper": "_w"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "skill": 3,
        "step": "pk-compare-mass-spring"
