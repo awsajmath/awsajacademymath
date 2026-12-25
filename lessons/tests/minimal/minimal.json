@@ -1,0 +1,313 @@
+{
+ "about": "Minimal help domain tests, built by lessons/_kit/minimal_tests/build.py",
+ "tests": [
+  {
+   "slug": "domain-g1-g",
+   "items": 10,
+   "pages": 2,
+   "files": {
+    "pre": "minimal/g1-g-a.pdf",
+    "pre_key": "minimal/g1-g-a-key.pdf",
+    "post": "minimal/g1-g-b.pdf",
+    "post_key": "minimal/g1-g-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g1-md",
+   "items": 12,
+   "pages": 3,
+   "files": {
+    "pre": "minimal/g1-md-a.pdf",
+    "pre_key": "minimal/g1-md-a-key.pdf",
+    "post": "minimal/g1-md-b.pdf",
+    "post_key": "minimal/g1-md-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g1-nbt",
+   "items": 20,
+   "pages": 2,
+   "files": {
+    "pre": "minimal/g1-nbt-a.pdf",
+    "pre_key": "minimal/g1-nbt-a-key.pdf",
+    "post": "minimal/g1-nbt-b.pdf",
+    "post_key": "minimal/g1-nbt-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g1-oa",
+   "items": 28,
+   "pages": 3,
+   "files": {
+    "pre": "minimal/g1-oa-a.pdf",
+    "pre_key": "minimal/g1-oa-a-key.pdf",
+    "post": "minimal/g1-oa-b.pdf",
+    "post_key": "minimal/g1-oa-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g2-g",
+   "items": 10,
+   "pages": 2,
+   "files": {
+    "pre": "minimal/g2-g-a.pdf",
+    "pre_key": "minimal/g2-g-a-key.pdf",
+    "post": "minimal/g2-g-b.pdf",
+    "post_key": "minimal/g2-g-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g2-md",
+   "items": 15,
+   "pages": 3,
+   "files": {
+    "pre": "minimal/g2-md-a.pdf",
+    "pre_key": "minimal/g2-md-a-key.pdf",
+    "post": "minimal/g2-md-b.pdf",
+    "post_key": "minimal/g2-md-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g2-nbt",
+   "items": 22,
+   "pages": 3,
+   "files": {
+    "pre": "minimal/g2-nbt-a.pdf",
+    "pre_key": "minimal/g2-nbt-a-key.pdf",
+    "post": "minimal/g2-nbt-b.pdf",
+    "post_key": "minimal/g2-nbt-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g2-oa",
+   "items": 20,
+   "pages": 2,
+   "files": {
+    "pre": "minimal/g2-oa-a.pdf",
+    "pre_key": "minimal/g2-oa-a-key.pdf",
+    "post": "minimal/g2-oa-b.pdf",
+    "post_key": "minimal/g2-oa-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g3-g",
+   "items": 11,
+   "pages": 2,
+   "files": {
+    "pre": "minimal/g3-g-a.pdf",
+    "pre_key": "minimal/g3-g-a-key.pdf",
+    "post": "minimal/g3-g-b.pdf",
+    "post_key": "minimal/g3-g-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g3-md",
+   "items": 19,
+   "pages": 4,
+   "files": {
+    "pre": "minimal/g3-md-a.pdf",
+    "pre_key": "minimal/g3-md-a-key.pdf",
+    "post": "minimal/g3-md-b.pdf",
+    "post_key": "minimal/g3-md-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g3-nbt",
+   "items": 20,
+   "pages": 3,
+   "files": {
+    "pre": "minimal/g3-nbt-a.pdf",
+    "pre_key": "minimal/g3-nbt-a-key.pdf",
+    "post": "minimal/g3-nbt-b.pdf",
+    "post_key": "minimal/g3-nbt-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g3-nf",
+   "items": 17,
+   "pages": 2,
+   "files": {
+    "pre": "minimal/g3-nf-a.pdf",
+    "pre_key": "minimal/g3-nf-a-key.pdf",
+    "post": "minimal/g3-nf-b.pdf",
+    "post_key": "minimal/g3-nf-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g3-oa",
+   "items": 26,
+   "pages": 3,
+   "files": {
+    "pre": "minimal/g3-oa-a.pdf",
+    "pre_key": "minimal/g3-oa-a-key.pdf",
+    "post": "minimal/g3-oa-b.pdf",
+    "post_key": "minimal/g3-oa-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g4-g",
+   "items": 15,
+   "pages": 2,
+   "files": {
+    "pre": "minimal/g4-g-a.pdf",
+    "pre_key": "minimal/g4-g-a-key.pdf",
+    "post": "minimal/g4-g-b.pdf",
+    "post_key": "minimal/g4-g-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g4-md",
+   "items": 17,
+   "pages": 3,
+   "files": {
+    "pre": "minimal/g4-md-a.pdf",
+    "pre_key": "minimal/g4-md-a-key.pdf",
+    "post": "minimal/g4-md-b.pdf",
+    "post_key": "minimal/g4-md-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g4-nbt",
+   "items": 19,
+   "pages": 3,
+   "files": {
+    "pre": "minimal/g4-nbt-a.pdf",
+    "pre_key": "minimal/g4-nbt-a-key.pdf",
+    "post": "minimal/g4-nbt-b.pdf",
+    "post_key": "minimal/g4-nbt-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g4-nf",
+   "items": 26,
+   "pages": 3,
+   "files": {
+    "pre": "minimal/g4-nf-a.pdf",
+    "pre_key": "minimal/g4-nf-a-key.pdf",
+    "post": "minimal/g4-nf-b.pdf",
+    "post_key": "minimal/g4-nf-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g4-oa",
+   "items": 14,
+   "pages": 2,
+   "files": {
+    "pre": "minimal/g4-oa-a.pdf",
+    "pre_key": "minimal/g4-oa-a-key.pdf",
+    "post": "minimal/g4-oa-b.pdf",
+    "post_key": "minimal/g4-oa-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g5-g",
+   "items": 13,
+   "pages": 2,
+   "files": {
+    "pre": "minimal/g5-g-a.pdf",
+    "pre_key": "minimal/g5-g-a-key.pdf",
+    "post": "minimal/g5-g-b.pdf",
+    "post_key": "minimal/g5-g-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g5-md",
+   "items": 14,
+   "pages": 2,
+   "files": {
+    "pre": "minimal/g5-md-a.pdf",
+    "pre_key": "minimal/g5-md-a-key.pdf",
+    "post": "minimal/g5-md-b.pdf",
+    "post_key": "minimal/g5-md-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g5-nbt",
+   "items": 22,
+   "pages": 3,
+   "files": {
+    "pre": "minimal/g5-nbt-a.pdf",
+    "pre_key": "minimal/g5-nbt-a-key.pdf",
+    "post": "minimal/g5-nbt-b.pdf",
+    "post_key": "minimal/g5-nbt-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g5-nf",
+   "items": 14,
+   "pages": 3,
+   "files": {
+    "pre": "minimal/g5-nf-a.pdf",
+    "pre_key": "minimal/g5-nf-a-key.pdf",
+    "post": "minimal/g5-nf-b.pdf",
+    "post_key": "minimal/g5-nf-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-g5-oa",
+   "items": 9,
+   "pages": 2,
+   "files": {
+    "pre": "minimal/g5-oa-a.pdf",
+    "pre_key": "minimal/g5-oa-a-key.pdf",
+    "post": "minimal/g5-oa-b.pdf",
+    "post_key": "minimal/g5-oa-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-k-cc",
+   "items": 12,
+   "pages": 2,
+   "files": {
+    "pre": "minimal/k-cc-a.pdf",
+    "pre_key": "minimal/k-cc-a-key.pdf",
+    "post": "minimal/k-cc-b.pdf",
+    "post_key": "minimal/k-cc-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-k-g",
+   "items": 10,
+   "pages": 2,
+   "files": {
+    "pre": "minimal/k-g-a.pdf",
+    "pre_key": "minimal/k-g-a-key.pdf",
+    "post": "minimal/k-g-b.pdf",
+    "post_key": "minimal/k-g-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-k-md",
+   "items": 8,
+   "pages": 2,
+   "files": {
+    "pre": "minimal/k-md-a.pdf",
+    "pre_key": "minimal/k-md-a-key.pdf",
+    "post": "minimal/k-md-b.pdf",
+    "post_key": "minimal/k-md-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-k-nbt",
+   "items": 10,
+   "pages": 2,
+   "files": {
+    "pre": "minimal/k-nbt-a.pdf",
+    "pre_key": "minimal/k-nbt-a-key.pdf",
+    "post": "minimal/k-nbt-b.pdf",
+    "post_key": "minimal/k-nbt-b-key.pdf"
+   }
+  },
+  {
+   "slug": "domain-k-oa",
+   "items": 15,
+   "pages": 2,
+   "files": {
+    "pre": "minimal/k-oa-a.pdf",
+    "pre_key": "minimal/k-oa-a-key.pdf",
+    "post": "minimal/k-oa-b.pdf",
+    "post_key": "minimal/k-oa-b-key.pdf"
+   }
+  }
+ ]
+}

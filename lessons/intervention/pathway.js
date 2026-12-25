@@ -683,7 +683,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       if (!f || !f.pre || !A.block3) return;
       bx.querySelector('b').textContent = 'End of the domain, test 2: ' + (GNAME[G] || G) + ' domain assessment';
       bx.querySelector('[data-end-what]').textContent = C.name + '. Intervention groups take the same test as their grade.';
-      bx.querySelector('.pc-f').innerHTML = A.block3([['Version A', f.pre, f.preKey], ['Version B', f.post, f.postKey]]); };
+      bx.querySelector('.pc-f').innerHTML = A.block3(A.domainForms(f)); };
     const draw = R => { if (el.__cdKey !== key) return;
       const open = !!el.__paceOpen, lab = mode === 'grade' ? (GNAME[G] || G) + ' calendar' : mode === 'path' ? 'The pathway itself' : 'My own dates';
       const head = `<div class="pwp-ck mono"><span>${g ? esc(g.name) + ' · ' : ''}Countdown</span><button type="button" class="pwp-pace" data-pw-pace aria-expanded="${open}" aria-haspopup="true">Pacing with: <b>${esc(lab)}</b>${ic('chevron-down', 16)}</button></div>`;

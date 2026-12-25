@@ -92,6 +92,7 @@
 .hm-alinks{display:flex;gap:4px}
 .hm-alinks a{display:inline-flex;align-items:center;min-height:48px;padding:0 12px;border-radius:10px;font-size:16px;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .hm-alinks small{font-size:14px;color:var(--ink-2)}
+.hm-alinks:has(.hm-amin){flex-wrap:wrap}.hm-amin{display:flex;flex:1 0 100%;align-items:center;gap:4px}.hm-amin small{font-weight:700;margin-right:4px;white-space:nowrap}
 .hm-cal{position:fixed;inset:0;z-index:9995;background:var(--bg);color:var(--ink);display:flex;flex-direction:column}
 .hm-cal .hm-ph{background:var(--paper);flex-wrap:wrap}
 .hm-cal .hm-ph>b{flex:0 0 auto}

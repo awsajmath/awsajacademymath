@@ -178,6 +178,16 @@ a.ab3-p:hover { filter: brightness(1.15); } a.ab3-p:focus-visible { outline: 3px
 .ab3-xb.ab3-ks { color: #5B3FA8; border-color: #5B3FA8; }
 .ab3-xb:hover { background: #FFF4DC; } .ab3-xb:focus-visible { outline: 3px solid #1F4E8C; outline-offset: 2px; }
 @media (max-width: 700px) { .ab3-blk { grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; } .ab3-p { padding: 5px 7px; } .ab3-p b { font-size: 14px; white-space: normal; } }
+/* the minimal help paper of a domain assessment (Tim, 25 Dec): a quiet second choice on its own line under the block */
+.ab3-in:has(.ab3-min) { flex-wrap: wrap; }
+.ab3-min { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; color: #1A1614; }
+.ab3-in > .ab3-min { flex: 1 0 100%; } .mt-aacts > .ab3-min { order: 9; flex: 1 0 100%; }
+.ab3-min > b { font: 700 14.5px/1.1 Archivo, "Helvetica Neue", Arial, sans-serif; }
+.ab3-min a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; box-sizing: border-box; padding: 0 14px; border: 2px solid #2E7D32; border-radius: 8px; background: #fff; color: #2E7D32;
+  font: 700 14.5px/1.1 Archivo, "Helvetica Neue", Arial, sans-serif; text-decoration: none; }
+.ab3-min a.k { border-color: #5B3FA8; color: #5B3FA8; }
+.ab3-min a:hover { background: #FFF4DC; } .ab3-min a:focus-visible { outline: 3px solid #1F4E8C; outline-offset: 2px; }
+.pc .ab3-in:has(.ab3-min) { flex-wrap: wrap; row-gap: 6px; } .pc .ab3:has(.ab3-min) { align-items: flex-start; }
 /* Key buttons are purple everywhere (Tim, 19 Dec) */
 .as-b.as-key:not(.as-print), .as-strand .as-b.as-key:not(.as-print), .as-spanel .as-b.as-key:not(.as-print), .as-stop .as-b.as-key:not(.as-print) { color: #5B3FA8 !important; }
 .al-row .as-b.as-key:not(.as-print) { color: #5B3FA8 !important; }
