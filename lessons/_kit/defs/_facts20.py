@@ -11,6 +11,7 @@ import svg
 from lessons import _gd, set_best, set_support_tools, set_nopencil
 from defs._g2_w09 import bm, cmp
 from defs._yb18 import finish_warm, guide, wq, Wm, calc, fr, frs, big, pick, TF, vis  # noqa: F401
+import re
 from defs._gapg1 import S, W, warm_guides, TF as TENF, NL, PW, BARPW, BARCMP, CNT, BUN  # noqa: F401
 
 INK, REDC, YELC = "#222", "#d62828", "#f2c300"
@@ -116,6 +117,34 @@ def rec(prob, note, sup, best, np, steps, echo, tier, g3):
     return dict(prob=prob, note=note, sup=sup, best=best, np=np, steps=steps, echo=echo, tier=tier, g3=g3)
 
 
+# ------------------------------------------------------------------ the same problem with new numbers (quizzes and tests)
+def _wholes(e):
+    """new whole and parts of the same size: within 10 stays within 10, past 10 stays between 11 and 18."""
+    big = e.whole > 10
+    return [(w, p) for w in (range(11, 19) if big else range(6, 11)) for p in range(3 if big else 2, 10)
+            if (3 if big else 2) <= w - p <= 9 and w != 2 * p and w != e.whole and p not in e.parts]
+
+
+def _remake_eq(e, rng):
+    w, p = rng.choice(_wholes(e))
+    return Eq(p, "+", w - p, w, e.k) if e.op == "+" else Eq(w, "−", p, w - p, e.k)
+
+
+def _retext(t, e, n):
+    """the story with the new numbers in the places of the old ones."""
+    m = {str(a): str(b) for a, b in zip((e.x, e.y, e.r), (n.x, n.y, n.r))}
+    return re.sub(r"\d+", lambda k: m[k.group()], t)
+
+
+def with_remake(make, own):
+    """make(rng) gives (the record with new numbers, its answer for a test: the number first, then the check).
+    own: that answer for the lesson's numbers."""
+    def deco(r):
+        r["remake"], r["test_a"] = make, own
+        return r
+    return deco
+
+
 def P(i, *a):
     """keep a problem's place readable in the defs."""
     return a[0] if len(a) == 1 else a
@@ -183,7 +212,13 @@ def missing(e, flip=False, pic="bar", prompt="Find the missing number.", intro=N
         g = g3 or (f"The whole is {w}, so find the missing part.", f"What goes with {kn} to make {w}?", None, f"Writes {w+kn}, adding the 2 numbers.")
         np = show_card(n, e.bartool(), "the missing number")
     st["pics"] = eq_pics(e, flip)
-    return rec(prob, note, sup, [e.bartool(), e.line(), e.pwtool()], np, st, echo, tier, g)
+
+    ta = lambda m: f"{m.ans} ({m.full(flip)})"
+
+    def again(rng):
+        n = _remake_eq(e, rng)
+        return missing(n, flip=flip, pic=pic, prompt=prompt, **kw), ta(n)
+    return with_remake(again, ta(e))(rec(prob, note, sup, [e.bartool(), e.line(), e.pwtool()], np, st, echo, tier, g))
 
 
 def x_first(e): return "The missing number comes first."
@@ -344,8 +379,16 @@ def story(kind, e, text, find, unit, fin, stars=None, small="", names=None, act=
     note = dict(intro=f"In this problem we find {find}.", point=point, steps=how, say=sq, student=f"“{F}”", ell=ellt, tier2=tk2, watch=watch)
     st = dict(goal=f"We find: {find}.", steps=["Read it two times. Teacher reads, class says it back.", f"Circle {shown[0]} and {shown[1]}."] + wr + [f"So {full}. {F}"], why=why, say=say, answer=f"{full}. {F}")
     if st_pics: st["pics"] = st_pics
-    return rec(prob, note, S(con, vs, sayt, [tool]), [tool, line, third], show_card(n, tool, f"{find.replace('how many', 'how many')}" if len(find) < 40 else "the answer"),
-               st, echo, f"Smaller: {small} first. Then the story.", g3 or g)
+
+
+    ta = lambda m: f"{m.full()} {unit}" if m.k == 2 else f"{m.ans} {unit} ({m.full()})"
+
+    def again(rng):
+        m = _remake_eq(e, rng)
+        r = story(kind, m, _retext(text, e, m), find, unit, fin, names=names, act=act, extra=extra, **kw)
+        return r, ta(m)
+    return with_remake(again, ta(e))(rec(prob, note, S(con, vs, sayt, [tool]), [tool, line, third], show_card(n, tool, f"{find.replace('how many', 'how many')}" if len(find) < 40 else "the answer"),
+               st, echo, f"Smaller: {small} first. Then the story.", g3 or g))
 
 
 # ------------------------------------------------------------------ open problems, true or false, check boxes
@@ -605,7 +648,18 @@ def add_fast(a, b, way, prompt=None, hint=True, intro=None, tier=None, **kw):
     note = dict(intro=intro or f"In this problem we add {a} and {b}.", **note)
     st = dict(goal=f"We find: {eq} = ?", answer=f"{eq} = {r}.", **st)
     if not hint: st["pics"]["see"][0][1] = st["pics"]["see"][0][1] if way != "near" else {"k": "gk", "p": [["col", ["cu", [[s, "r"]], {"lab": str(s)}], ["cu", [[B, "y"]], {"lab": str(B)}]]]}
-    return rec(dict(prompt=prompt or pr, svg=pic, work=work, a=a_, **kw), note, sup, best, show_card(r, best[0], eq), st, echo, tier, g)
+
+    def again(rng):
+        if way == "ten":
+            B2, s2 = rng.choice([(x, y) for x in (8, 9) for y in range(3, 8) if x + y > 10 and (x, y) != (B, s) and y != s])
+        elif way == "near":
+            s2 = rng.choice([x for x in range(4, 9) if x != s]); B2 = s2 + 1
+        else:
+            B2, s2 = rng.choice([(x, y) for x in range(6, 10) for y in (2, 3) if (x, y) != (B, s) and x != B])
+        a2, b2 = (B2, s2) if a >= b else (s2, B2)
+        r2 = add_fast(a2, b2, way, hint=hint, **kw)
+        return r2, (r2["prob"]["a"] if hint else f"{a2} + {b2} = {a2 + b2}")
+    return with_remake(again, a_ if hint else f"{eq} = {r}")(rec(dict(prompt=prompt or pr, svg=pic, work=work, a=a_, **kw), note, sup, best, show_card(r, best[0], eq), st, echo, tier, g))
 
 
 def sub_think(w, p, prompt=None, hint=True, intro=None, tier=None, **kw):
@@ -621,5 +675,14 @@ def sub_think(w, p, prompt=None, hint=True, intro=None, tier=None, **kw):
     work = fr(f"{p} + {{B}} = {w}, so {q} = {{B}}") if hint else fr(f"{q} = {{B}}")
     prob = dict(prompt=prompt or ("Think of the add fact. Then subtract." if hint else "Subtract. Think of the add fact."), svg=e.bar(W=540, h=44) if hint else None, work=work, a=f"{p} + {n} = {w} · {q} = {n}" if hint else f"{q} = {n}", **kw)
     if p == n: tier = tier or f"Prerequisite first: double {p} is {w}. Then {q}."
-    return rec(prob, note, sup, [T, e.line(), e.pwtool()], show_card(n, T, q), st, f"The *add fact* helps. / {p} and what make {w}? | {p} + [{n}] = {w}. / So {q} = [{n}].", tier or f"Smaller: {5 if p != 5 else 6} − 3 first: 3 and what make {5 if p != 5 else 6}? Then {q}.",
-               (f"Think of the add fact with {p}.", f"What goes with {p} to make {w}?", None, f"Writes {n+1} or {n-1}: loses count."))
+
+
+    ta = lambda w, p: f"{w - p} ({p} + {w - p} = {w} and {w} − {p} = {w - p})"
+
+    def again(rng):
+        w2, p2 = rng.choice([(x, y) for x, y in _wholes(e) if y != p])
+        return sub_think(w2, p2, prompt=prompt, hint=hint, **kw), ta(w2, p2)
+    r = with_remake(again, ta(w, p))(rec(prob, note, sup, [T, e.line(), e.pwtool()], show_card(n, T, q), st, f"The *add fact* helps. / {p} and what make {w}? | {p} + [{n}] = {w}. / So {q} = [{n}].", tier or f"Smaller: {5 if p != 5 else 6} − 3 first: 3 and what make {5 if p != 5 else 6}? Then {q}.",
+               (f"Think of the add fact with {p}.", f"What goes with {p} to make {w}?", None, f"Writes {n+1} or {n-1}: loses count.")))
+    if hint: r["test_work"] = fr(f"{p} + {{B}} = {w}") + fr(f"{w} − {p} = {{B}}")     # 2 lines: a test page is narrow
+    return r
