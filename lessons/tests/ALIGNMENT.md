@@ -8,8 +8,8 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 |---|---|---|---|---|---|
 | PK | 17 | 102 | 574 | 23 (4%) | 0 |
 | K | 11 | 66 | 424 | 166 (39%) | 0 |
-| G1 | 7 | 42 | 296 | 106 (35%) | 0 |
-| G2 | 10 | 60 | 342 | 152 (44%) | 0 |
+| G1 | 7 | 42 | 308 | 118 (38%) | 0 |
+| G2 | 10 | 60 | 354 | 164 (46%) | 0 |
 | G3 | 11 | 66 | 414 | 101 (24%) | 0 |
 | G4 | 13 | 74 | 487 | 146 (29%) | 0 |
 | G5 | 13 | 70 | 392 | 87 (22%) | 0 |
@@ -1481,73 +1481,89 @@ Pre Part 1 (all pacings): grades PK, K; 8 questions; thin; gate 0 FAIL, 4 WARN.
 
 | Key skill | PK | K |
 |---|---|---|
-| Add across a 10 (1.NBT.C.4, 1.OA.C.6) | `pk-bonds-to-10-2-parts` | `k-number-bonds-to-10` |
-| Fact families - addition and subtraction bonds within 20 (1.OA.B.3, 1.OA.B.4, 1.OA.C.6) | `pk-composition-to-10` | `k-fact-families-the-eight-facts` |
-| Add and subtract 1s (1.OA.C.5, 1.NBT.C.4, 1.OA.C.6) | `pk-add-more` | `k-add-by-counting-on-within-20` |
+| Bonds to 100 (tens) (1.NBT.B.2, 1.NBT.C.4) | `pk-bonds-to-10-2-parts` | `k-number-bonds-to-10` |
+| Add by making 10 (1.OA.B.3, 1.OA.C.6) | `pk-add-more` | `k-add-by-counting-on-within-20` |
+| 10 more, 10 less (1.NBT.C.5) | `pk-1-more` | `k-tens-to-100` |
 | Compare number sentences (1.OA.D.7) | `pk-compare-numbers-to-10` | `k-write-number-sentences` |
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 15 | 10 | 10 / 10 | 10 of 20 | W23 | 0 FAIL, 15 WARN |
-| Priority pacing | 15 | 10 | 10 / 10 | 10 of 20 | W23 | 0 FAIL, 15 WARN |
-| Essential pacing | 12 | 9 | 9 / 9 | 10 of 18 | W23 | 0 FAIL, 11 WARN |
+| Standard pacing | 19 | 12 | 12 / 12 | 14 of 24 | W23 | 0 FAIL, 20 WARN |
+| Priority pacing | 19 | 12 | 12 / 12 | 14 of 24 | W23 | 0 FAIL, 20 WARN |
+| Essential pacing | 16 | 11 | 11 / 11 | 14 of 22 | W24 | 0 FAIL, 15 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
+| Bonds to 10 | `G1_Bonds_to_10` | W06 | 1.OA.C.6, K.OA.A.4 | sampled | sampled |
 | Bonds to 100 (tens) | `G1_Bonds_to_100_tens` | W06 | 1.NBT.B.2, 1.NBT.C.4, K.OA.A.4 | 1 (1.NBT.B.2, 1.NBT.C.4; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
+| Add by making 10 | `G1_Add_by_making_10` | W06 | 1.OA.B.3, 1.OA.C.6 | sampled | sampled |
 | Add to the next 10 | `G1_Add_to_the_next_10` | W06 | 1.NBT.C.4, 1.OA.C.6 | sampled | sampled |
-| Add across a 10 | `G1_Add_across_a_10` | W06 | 1.NBT.C.4, 1.OA.C.6 | sampled | sampled |
-| 10 more, 10 less | `G1_10_more_10_less` | W06 | 1.NBT.C.5 | 2 (1.NBT.C.5; You Do 1; as in the lesson, no number to change) | 2 (You Do 6) |
-| Add and subtract 10s | `G1_Add_and_subtract_10s` | W07 | 1.NBT.C.4, 1.NBT.C.6 | 3 (1.NBT.C.4, 1.NBT.C.6; You Do 3; as in the lesson, no number to change) | 3 (You Do 2) |
-| Bonds to 10 | `G1_Bonds_to_10` | W19 | 1.OA.C.6, K.OA.A.4 | sampled | sampled |
-| Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W20 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 4 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 4 (You Do 2) |
+| Add across a 10 | `G1_Add_across_a_10` | W07 | 1.NBT.C.4, 1.OA.C.6 | 2 (1.NBT.C.4, 1.OA.C.6; You Do 1; as in the lesson, no number to change) | 2 (You Do 6) |
+| 10 more, 10 less | `G1_10_more_10_less` | W07 | 1.NBT.C.5 | 3 (1.NBT.C.5; You Do 1; as in the lesson, no number to change) | 3 (You Do 6) |
+| Add and subtract 10s | `G1_Add_and_subtract_10s` | W07 | 1.NBT.C.4, 1.NBT.C.6 | 4 (1.NBT.C.4, 1.NBT.C.6; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W20 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 5 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 5 (You Do 2) |
 | Related facts | `G1_Related_facts` | W20 | 1.OA.B.4, 1.NBT.C.4, 1.NBT.C.6, 1.OA.B.3 | sampled | sampled |
-| Add and subtract 1s | `G1_Add_and_subtract_1s` | W20 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 5 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 5 (You Do 3) |
-| Add by making 10 | `G1_Add_by_making_10` | W21 | 1.OA.B.3, 1.OA.C.6 | 6 (1.OA.B.3, 1.OA.C.6; You Do 1; as in the lesson, no number to change) | 6 (You Do 2) |
-| Add three 1-digit numbers | `G1_Add_three_1digit_numbers` | W22 | 1.OA.A.2, 1.OA.B.3 | 7 (1.OA.A.2, 1.OA.B.3; You Do 1; as in the lesson, no number to change) | 7 (Exit ticket 1) |
-| Subtract across 10 | `G1_Subtract_across_10` | W22 | 1.OA.C.6 | sampled | sampled |
-| Compare number sentences | `G1_Compare_number_sentences` | W23 | 1.OA.D.7 | 8 (1.OA.D.7; You Do 1; numbers changed) | 8 (You Do 1) |
-| Missing number problems | `G1_Missing_number_problems` | W23 | 1.OA.D.8 | 9 (1.OA.D.8; You Do 1; as in the lesson, no number to change) | 9 (Exit ticket 1) |
-| Solve one-step word problems within 20 using bar models | `G1_Word_problems_within_20_bar_models` | W23 | 1.OA.A.1 | 10 (1.OA.A.1; You Do 1; numbers changed) | 10 (You Do 1) |
+| Add and subtract 1s | `G1_Add_and_subtract_1s` | W20 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 6 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 6 (You Do 3) |
+| Add three 1-digit numbers | `G1_Add_three_1digit_numbers` | W21 | 1.OA.A.2, 1.OA.B.3 | 7 (1.OA.A.2, 1.OA.B.3; You Do 1; as in the lesson, no number to change) | 7 (You Do 4) |
+| Subtract across 10 | `G1_Subtract_across_10` | W21 | 1.OA.C.6 | sampled | sampled |
+| Find the missing number within 20 | `G1_Find_the_missing_number_within_20` | W22 | 1.OA.D.8 | sampled | sampled |
+| Compare number sentences | `G1_Compare_number_sentences` | W22 | 1.OA.D.7 | 8 (1.OA.D.7; You Do 1; numbers changed) | 8 (You Do 1) |
+| Missing number problems | `G1_Missing_number_problems` | W22 | 1.OA.D.8 | 9 (1.OA.D.8; You Do 1; as in the lesson, no number to change) | 9 (Exit ticket 1) |
+| Word problems: join and take away | `G1_Word_problems_join_and_take_away` | W22 | 1.OA.A.1 | 10 (1.OA.A.1; Exit ticket 1; numbers changed) | 10 (Exit ticket 1) |
+| Word problems: put together and take apart | `G1_Word_problems_put_together_and_take_apart` | W22 | 1.OA.A.1 | sampled | sampled |
+| Word problems: how many more, how many fewer | `G1_Word_problems_how_many_more_how_many_fewer` | W23 | 1.OA.A.1 | 11 (1.OA.A.1; Exit ticket 1; numbers changed) | 11 (Exit ticket 1) |
+| Solve one-step word problems within 20 using bar models | `G1_Word_problems_within_20_bar_models` | W23 | 1.OA.A.1 | 12 (1.OA.A.1; You Do 1; numbers changed) | 12 (You Do 1) |
+
+- WARN time: G1.OA.1 Standard: 12 items, about 12 minutes (aim: 8)
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
+| Bonds to 10 | `G1_Bonds_to_10` | W06 | 1.OA.C.6, K.OA.A.4 | sampled | sampled |
 | Bonds to 100 (tens) | `G1_Bonds_to_100_tens` | W06 | 1.NBT.B.2, 1.NBT.C.4, K.OA.A.4 | 1 (1.NBT.B.2, 1.NBT.C.4; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
+| Add by making 10 | `G1_Add_by_making_10` | W06 | 1.OA.B.3, 1.OA.C.6 | sampled | sampled |
 | Add to the next 10 | `G1_Add_to_the_next_10` | W06 | 1.NBT.C.4, 1.OA.C.6 | sampled | sampled |
-| Add across a 10 | `G1_Add_across_a_10` | W06 | 1.NBT.C.4, 1.OA.C.6 | sampled | sampled |
-| 10 more, 10 less | `G1_10_more_10_less` | W07 | 1.NBT.C.5 | 2 (1.NBT.C.5; You Do 1; as in the lesson, no number to change) | 2 (You Do 6) |
-| Add and subtract 10s | `G1_Add_and_subtract_10s` | W07 | 1.NBT.C.4, 1.NBT.C.6 | 3 (1.NBT.C.4, 1.NBT.C.6; You Do 2; as in the lesson, no number to change) | 3 (You Do 2) |
-| Bonds to 10 | `G1_Bonds_to_10` | W19 | 1.OA.C.6, K.OA.A.4 | sampled | sampled |
-| Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W20 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 4 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 4 (You Do 2) |
+| Add across a 10 | `G1_Add_across_a_10` | W07 | 1.NBT.C.4, 1.OA.C.6 | 2 (1.NBT.C.4, 1.OA.C.6; You Do 1; as in the lesson, no number to change) | 2 (You Do 6) |
+| 10 more, 10 less | `G1_10_more_10_less` | W07 | 1.NBT.C.5 | 3 (1.NBT.C.5; You Do 1; as in the lesson, no number to change) | 3 (You Do 6) |
+| Add and subtract 10s | `G1_Add_and_subtract_10s` | W07 | 1.NBT.C.4, 1.NBT.C.6 | 4 (1.NBT.C.4, 1.NBT.C.6; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W20 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 5 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 5 (You Do 2) |
 | Related facts | `G1_Related_facts` | W20 | 1.OA.B.4, 1.NBT.C.4, 1.NBT.C.6, 1.OA.B.3 | sampled | sampled |
-| Add and subtract 1s | `G1_Add_and_subtract_1s` | W20 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 5 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 5 (You Do 3) |
-| Add by making 10 | `G1_Add_by_making_10` | W21 | 1.OA.B.3, 1.OA.C.6 | 6 (1.OA.B.3, 1.OA.C.6; You Do 1; as in the lesson, no number to change) | 6 (You Do 2) |
-| Add three 1-digit numbers | `G1_Add_three_1digit_numbers` | W22 | 1.OA.A.2, 1.OA.B.3 | 7 (1.OA.A.2, 1.OA.B.3; You Do 1; as in the lesson, no number to change) | 7 (Exit ticket 1) |
+| Add and subtract 1s | `G1_Add_and_subtract_1s` | W20 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 6 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 6 (You Do 3) |
+| Add three 1-digit numbers | `G1_Add_three_1digit_numbers` | W21 | 1.OA.A.2, 1.OA.B.3 | 7 (1.OA.A.2, 1.OA.B.3; You Do 1; as in the lesson, no number to change) | 7 (You Do 4) |
 | Subtract across 10 | `G1_Subtract_across_10` | W22 | 1.OA.C.6 | sampled | sampled |
+| Find the missing number within 20 | `G1_Find_the_missing_number_within_20` | W22 | 1.OA.D.8 | sampled | sampled |
 | Compare number sentences | `G1_Compare_number_sentences` | W22 | 1.OA.D.7 | 8 (1.OA.D.7; You Do 1; numbers changed) | 8 (You Do 1) |
-| Missing number problems | `G1_Missing_number_problems` | W23 | 1.OA.D.8 | 9 (1.OA.D.8; You Do 1; as in the lesson, no number to change) | 9 (Exit ticket 1) |
-| Solve one-step word problems within 20 using bar models | `G1_Word_problems_within_20_bar_models` | W23 | 1.OA.A.1 | 10 (1.OA.A.1; You Do 1; numbers changed) | 10 (You Do 1) |
+| Missing number problems | `G1_Missing_number_problems` | W22 | 1.OA.D.8 | 9 (1.OA.D.8; You Do 1; as in the lesson, no number to change) | 9 (Exit ticket 1) |
+| Word problems: join and take away | `G1_Word_problems_join_and_take_away` | W23 | 1.OA.A.1 | 10 (1.OA.A.1; Exit ticket 1; numbers changed) | 10 (Exit ticket 1) |
+| Word problems: put together and take apart | `G1_Word_problems_put_together_and_take_apart` | W23 | 1.OA.A.1 | sampled | sampled |
+| Word problems: how many more, how many fewer | `G1_Word_problems_how_many_more_how_many_fewer` | W23 | 1.OA.A.1 | 11 (1.OA.A.1; Exit ticket 1; numbers changed) | 11 (Exit ticket 1) |
+| Solve one-step word problems within 20 using bar models | `G1_Word_problems_within_20_bar_models` | W23 | 1.OA.A.1 | 12 (1.OA.A.1; You Do 1; numbers changed) | 12 (You Do 1) |
+
+- WARN time: G1.OA.1 Priority: 12 items, about 12 minutes (aim: 8)
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Bonds to 100 (tens) | `G1_Bonds_to_100_tens` | W04 | 1.NBT.B.2, 1.NBT.C.4, K.OA.A.4 | 1 (1.NBT.B.2, 1.NBT.C.4; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
-| Add across a 10 | `G1_Add_across_a_10` | W05 | 1.NBT.C.4, 1.OA.C.6 | sampled | sampled |
-| 10 more, 10 less | `G1_10_more_10_less` | W05 | 1.NBT.C.5 | 2 (1.NBT.C.5; You Do 1; as in the lesson, no number to change) | 2 (You Do 6) |
-| Add and subtract 10s | `G1_Add_and_subtract_10s` | W05 | 1.NBT.C.4, 1.NBT.C.6 | 3 (1.NBT.C.4, 1.NBT.C.6; You Do 3; as in the lesson, no number to change) | 3 (You Do 2) |
-| Bonds to 10 | `G1_Bonds_to_10` | W20 | 1.OA.C.6, K.OA.A.4 | sampled | sampled |
+| Bonds to 10 | `G1_Bonds_to_10` | W05 | 1.OA.C.6, K.OA.A.4 | sampled | sampled |
+| Add by making 10 | `G1_Add_by_making_10` | W05 | 1.OA.B.3, 1.OA.C.6 | sampled | sampled |
+| Bonds to 100 (tens) | `G1_Bonds_to_100_tens` | W06 | 1.NBT.B.2, 1.NBT.C.4, K.OA.A.4 | 1 (1.NBT.B.2, 1.NBT.C.4; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
+| Add across a 10 | `G1_Add_across_a_10` | W06 | 1.NBT.C.4, 1.OA.C.6 | sampled | sampled |
+| 10 more, 10 less | `G1_10_more_10_less` | W06 | 1.NBT.C.5 | 2 (1.NBT.C.5; You Do 1; as in the lesson, no number to change) | 2 (You Do 6) |
+| Add and subtract 10s | `G1_Add_and_subtract_10s` | W06 | 1.NBT.C.4, 1.NBT.C.6 | 3 (1.NBT.C.4, 1.NBT.C.6; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 2) |
 | Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W21 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 4 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 4 (You Do 2) |
 | Add and subtract 1s | `G1_Add_and_subtract_1s` | W21 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 5 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 5 (You Do 3) |
-| Add by making 10 | `G1_Add_by_making_10` | W22 | 1.OA.B.3, 1.OA.C.6 | 6 (1.OA.B.3, 1.OA.C.6; You Do 1; as in the lesson, no number to change) | 6 (You Do 2) |
-| Subtract across 10 | `G1_Subtract_across_10` | W22 | 1.OA.C.6 | sampled | sampled |
-| Compare number sentences | `G1_Compare_number_sentences` | W23 | 1.OA.D.7 | 7 (1.OA.D.7; You Do 1; numbers changed) | 7 (You Do 1) |
-| Solve one-step word problems within 20 using bar models | `G1_Word_problems_within_20_bar_models` | W23 | 1.OA.A.1 | 8 (1.OA.A.1; You Do 1; numbers changed) | 8 (You Do 1) |
-| Missing number problems | `G1_Missing_number_problems` | W23 | 1.OA.D.8 | 9 (1.OA.D.8; You Do 1; as in the lesson, no number to change) | 9 (Exit ticket 1) |
+| Subtract across 10 | `G1_Subtract_across_10` | W22 | 1.OA.C.6 | 6 (1.OA.C.6; Exit ticket 2; as in the lesson, no number to change) | 6 (You Do 1) |
+| Find the missing number within 20 | `G1_Find_the_missing_number_within_20` | W22 | 1.OA.D.8 | sampled | sampled |
+| Compare number sentences | `G1_Compare_number_sentences` | W22 | 1.OA.D.7 | 7 (1.OA.D.7; You Do 1; numbers changed) | 7 (You Do 1) |
+| Missing number problems | `G1_Missing_number_problems` | W23 | 1.OA.D.8 | 8 (1.OA.D.8; You Do 1; as in the lesson, no number to change) | 8 (Exit ticket 1) |
+| Word problems: join and take away | `G1_Word_problems_join_and_take_away` | W23 | 1.OA.A.1 | 9 (1.OA.A.1; Exit ticket 1; numbers changed) | 9 (Exit ticket 1) |
+| Word problems: put together and take apart | `G1_Word_problems_put_together_and_take_apart` | W23 | 1.OA.A.1 | sampled | sampled |
+| Word problems: how many more, how many fewer | `G1_Word_problems_how_many_more_how_many_fewer` | W23 | 1.OA.A.1 | 10 (1.OA.A.1; Exit ticket 1; numbers changed) | 10 (Exit ticket 1) |
+| Solve one-step word problems within 20 using bar models | `G1_Word_problems_within_20_bar_models` | W24 | 1.OA.A.1 | 11 (1.OA.A.1; You Do 1; numbers changed) | 11 (You Do 1) |
 
 ## G1.NBT.1 Place Value
 
@@ -1922,85 +1938,90 @@ Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 6 WARN.
 
 ## G2.NBT.2 Addition and Subtraction
 
-Pre Part 1 (all pacings): grades PK, K, G1; 9 questions; gate 0 FAIL, 7 WARN.
+Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 8 WARN.
 
 | Key skill | PK | K | G1 |
 |---|---|---|---|
 | Add and subtract 1s (2.NBT.B.5) | `pk-add-more` | `k-add-by-counting-on-within-20` | `g1-add-and-subtract-1s` |
 | Add and subtract 100s (2.NBT.B.7, 2.NBT.B.8) | `pk-verbal-counting-patterns` | `k-tens-to-100` | `g1-add-and-subtract-10s` |
 | Add up to four two-digit numbers (2.NBT.B.6) | `pk-bonds-to-10-3-parts` | `k-addition-add-together` | `g1-add-three-1-digit-numbers` |
+| Apply number bonds within 10 (2.OA.B.2) | `pk-composition-to-10` | `k-number-bonds-within-10` | `g1-related-facts` |
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 21 | 8 | 8 / 8 | 12 of 16 | W09 | 0 FAIL, 17 WARN |
-| Priority pacing | 15 | 8 | 8 / 8 | 12 of 16 | W09 | 0 FAIL, 11 WARN |
-| Essential pacing | 13 | 8 | 8 / 8 | 12 of 16 | W09 | 0 FAIL, 10 WARN |
+| Standard pacing | 23 | 10 | 10 / 10 | 16 of 20 | W09 | 0 FAIL, 17 WARN |
+| Priority pacing | 17 | 10 | 10 / 10 | 16 of 20 | W09 | 0 FAIL, 11 WARN |
+| Essential pacing | 15 | 10 | 10 / 10 | 16 of 20 | W09 | 0 FAIL, 9 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Add and subtract 1s | `G2_Add_and_subtract_1s` | W04 | 2.NBT.B.5 | sampled | sampled |
-| Add and subtract 10s | `G2_Add_and_subtract_10s` | W04 | 2.NBT.B.5, 2.NBT.B.8 | sampled | sampled |
-| Add and subtract 100s | `G2_Add_and_subtract_100s` | W05 | 2.NBT.B.7, 2.NBT.B.8 | 1 (2.NBT.B.7, 2.NBT.B.8; You Do 1; as in the lesson, no number to change) | 1 (You Do 3) |
-| Spot the pattern | `G2_Spot_the_pattern` | W05 | 2.NBT.B.5, 2.NBT.B.8 | 2 (2.NBT.B.5, 2.NBT.B.8; Exit ticket 2; numbers changed) | 2 (Exit ticket 2) |
-| Add 1s across a 10 | `G2_Add_1s_across_a_10` | W05 | 2.NBT.B.5 | sampled | sampled |
-| Add 10s across a 100 | `G2_Add_10s_across_a_100` | W05 | 2.NBT.B.7 | sampled | sampled |
+| Add within 20: pick a fast way | `G2_Add_within_20_pick_a_fast_way` | W05 | 2.OA.B.2 | 1 (2.OA.B.2; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
+| Subtract within 20: think of the add fact | `G2_Subtract_within_20_think_of_the_add_fact` | W05 | 2.OA.B.2 | 2 (2.OA.B.2; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
+| Add and subtract 1s | `G2_Add_and_subtract_1s` | W05 | 2.NBT.B.5 | sampled | sampled |
+| Add and subtract 10s | `G2_Add_and_subtract_10s` | W05 | 2.NBT.B.5, 2.NBT.B.8 | sampled | sampled |
+| Add and subtract 100s | `G2_Add_and_subtract_100s` | W06 | 2.NBT.B.7, 2.NBT.B.8 | 3 (2.NBT.B.7, 2.NBT.B.8; You Do 1; as in the lesson, no number to change) | 3 (You Do 3) |
+| Spot the pattern | `G2_Spot_the_pattern` | W06 | 2.NBT.B.5, 2.NBT.B.8 | 4 (2.NBT.B.5, 2.NBT.B.8; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
+| Add 1s across a 10 | `G2_Add_1s_across_a_10` | W06 | 2.NBT.B.5 | sampled | sampled |
+| Add 10s across a 100 | `G2_Add_10s_across_a_100` | W06 | 2.NBT.B.7 | sampled | sampled |
 | Subtract 1s across a 10 | `G2_Subtract_1s_across_a_10` | W06 | 2.NBT.B.5 | sampled | sampled |
-| Subtract 10s across a 100 | `G2_Subtract_10s_across_a_100` | W06 | 2.NBT.B.7 | 3 (2.NBT.B.7; You Do 4; numbers changed) | 3 (You Do 4) |
-| Make connections | `G2_Make_connections` | W06 | 2.NBT.B.5, 2.NBT.B.9 | 4 (2.NBT.B.5, 2.NBT.B.9; You Do 2; numbers changed) | 4 (You Do 2) |
-| Add two numbers (no exchange) | `G2_Add_two_numbers_no_exchange` | W06 | 2.NBT.B.7 | sampled | sampled |
-| Subtract two numbers (no exchange) | `G2_Subtract_two_numbers_no_exchange` | W06 | 2.NBT.B.7 | sampled | sampled |
+| Subtract 10s across a 100 | `G2_Subtract_10s_across_a_100` | W06 | 2.NBT.B.7 | 5 (2.NBT.B.7; You Do 4; numbers changed) | 5 (You Do 4) |
+| Make connections | `G2_Make_connections` | W07 | 2.NBT.B.5, 2.NBT.B.9 | 6 (2.NBT.B.5, 2.NBT.B.9; You Do 2; numbers changed) | 6 (You Do 2) |
+| Add two numbers (no exchange) | `G2_Add_two_numbers_no_exchange` | W07 | 2.NBT.B.7 | sampled | sampled |
+| Subtract two numbers (no exchange) | `G2_Subtract_two_numbers_no_exchange` | W07 | 2.NBT.B.7 | sampled | sampled |
 | Add two numbers (across a 10) | `G2_Add_two_numbers_across_a_10` | W07 | 2.NBT.B.7 | sampled | sampled |
-| Add two numbers (across a 100) | `G2_Add_two_numbers_across_a_100` | W07 | 2.NBT.B.7 | 5 (2.NBT.B.7; You Do 1; numbers changed) | 5 (You Do 1) |
-| Subtract two numbers (across a 10) | `G2_Subtract_two_numbers_across_a_10` | W07 | 2.NBT.B.7 | sampled | sampled |
-| Subtract two numbers (across a 100) | `G2_Subtract_two_numbers_across_a_100` | W07 | 2.NBT.B.7 | sampled | sampled |
+| Add two numbers (across a 100) | `G2_Add_two_numbers_across_a_100` | W07 | 2.NBT.B.7 | 7 (2.NBT.B.7; You Do 1; numbers changed) | 7 (You Do 1) |
+| Subtract two numbers (across a 10) | `G2_Subtract_two_numbers_across_a_10` | W08 | 2.NBT.B.7 | sampled | sampled |
+| Subtract two numbers (across a 100) | `G2_Subtract_two_numbers_across_a_100` | W08 | 2.NBT.B.7 | sampled | sampled |
 | Add 2-digit and 3-digit numbers | `G2_Add_2digit_and_3digit_numbers` | W08 | 2.NBT.B.7 | sampled | sampled |
 | Subtract a 2-digit number from a 3-digit number | `G2_Subtract_2digit_from_3digit` | W08 | 2.NBT.B.7 | sampled | sampled |
-| Complements to 100 | `G2_Complements_to_100` | W08 | 2.NBT.B.5 | 6 (2.NBT.B.5; You Do 1; numbers changed) | 6 (You Do 1) |
-| Inverse operations | `G2_Inverse_operations` | W08 | 2.NBT.B.7, 3.NBT.A.2 | 7 (2.OA.B.2; You Do 1; numbers changed) | 7 (You Do 1) |
+| Complements to 100 | `G2_Complements_to_100` | W09 | 2.NBT.B.5 | 8 (2.NBT.B.5; You Do 1; numbers changed) | 8 (You Do 1) |
+| Inverse operations | `G2_Inverse_operations` | W09 | 2.NBT.B.7, 3.NBT.A.2 | 9 (2.OA.B.2; You Do 1; numbers changed) | 9 (You Do 1) |
 | Make decisions | `G2_Make_decisions` | W09 | 2.NBT.B.5, 2.NBT.B.7 | sampled | sampled |
-| Add up to four two-digit numbers | `G2_Add_up_to_four_two_digit_numbers` | W09 | 2.NBT.B.6 | 8 (2.NBT.B.6; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
+| Add up to four two-digit numbers | `G2_Add_up_to_four_two_digit_numbers` | W09 | 2.NBT.B.6 | 10 (2.NBT.B.6; You Do 1; as in the lesson, no number to change) | 10 (You Do 2) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Add and subtract 1s | `G2_Add_and_subtract_1s` | W05 | 2.NBT.B.5 | 1 (2.NBT.B.7; You Do 3; numbers changed) | 1 (You Do 3) |
-| Add and subtract 10s | `G2_Add_and_subtract_10s` | W05 | 2.NBT.B.5, 2.NBT.B.8 | sampled | sampled |
-| Add and subtract 100s | `G2_Add_and_subtract_100s` | W06 | 2.NBT.B.7, 2.NBT.B.8 | 2 (2.NBT.B.7, 2.NBT.B.8; You Do 1; as in the lesson, no number to change) | 2 (You Do 3) |
-| Spot the pattern | `G2_Spot_the_pattern` | W06 | 2.NBT.B.5, 2.NBT.B.8 | sampled | sampled |
-| Add 1s across a 10 | `G2_Add_1s_across_a_10` | W06 | 2.NBT.B.5 | sampled | sampled |
-| Subtract 1s across a 10 | `G2_Subtract_1s_across_a_10` | W06 | 2.NBT.B.5 | 3 (2.NBT.B.5; You Do 1; numbers changed) | 3 (You Do 1) |
-| Make connections | `G2_Make_connections` | W07 | 2.NBT.B.5, 2.NBT.B.9 | 4 (2.NBT.B.5, 2.NBT.B.9; You Do 2; numbers changed) | 4 (You Do 2) |
+| Add within 20: pick a fast way | `G2_Add_within_20_pick_a_fast_way` | W06 | 2.OA.B.2 | 1 (2.OA.B.2; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
+| Subtract within 20: think of the add fact | `G2_Subtract_within_20_think_of_the_add_fact` | W06 | 2.OA.B.2 | 2 (2.OA.B.2; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
+| Add and subtract 1s | `G2_Add_and_subtract_1s` | W06 | 2.NBT.B.5 | 3 (2.NBT.B.7; You Do 3; numbers changed) | 3 (You Do 3) |
+| Add and subtract 10s | `G2_Add_and_subtract_10s` | W06 | 2.NBT.B.5, 2.NBT.B.8 | sampled | sampled |
+| Add and subtract 100s | `G2_Add_and_subtract_100s` | W06 | 2.NBT.B.7, 2.NBT.B.8 | 4 (2.NBT.B.7, 2.NBT.B.8; You Do 1; as in the lesson, no number to change) | 4 (You Do 3) |
+| Spot the pattern | `G2_Spot_the_pattern` | W07 | 2.NBT.B.5, 2.NBT.B.8 | sampled | sampled |
+| Add 1s across a 10 | `G2_Add_1s_across_a_10` | W07 | 2.NBT.B.5 | sampled | sampled |
+| Subtract 1s across a 10 | `G2_Subtract_1s_across_a_10` | W07 | 2.NBT.B.5 | 5 (2.NBT.B.5; You Do 1; numbers changed) | 5 (You Do 1) |
+| Make connections | `G2_Make_connections` | W07 | 2.NBT.B.5, 2.NBT.B.9 | 6 (2.NBT.B.5, 2.NBT.B.9; You Do 2; numbers changed) | 6 (You Do 2) |
 | Add two numbers (no exchange) | `G2_Add_two_numbers_no_exchange` | W07 | 2.NBT.B.7 | sampled | sampled |
-| Subtract two numbers (no exchange) | `G2_Subtract_two_numbers_no_exchange` | W07 | 2.NBT.B.7 | 5 (2.NBT.B.7; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
-| Add two numbers (across a 10) | `G2_Add_two_numbers_across_a_10` | W07 | 2.NBT.B.7 | sampled | sampled |
-| Subtract two numbers (across a 10) | `G2_Subtract_two_numbers_across_a_10` | W08 | 2.NBT.B.7 | 6 (2.NBT.B.7; You Do 6; numbers changed) | 6 (You Do 6) |
+| Subtract two numbers (no exchange) | `G2_Subtract_two_numbers_no_exchange` | W08 | 2.NBT.B.7 | 7 (2.NBT.B.7; Exit ticket 1; numbers changed) | 7 (Exit ticket 1) |
+| Add two numbers (across a 10) | `G2_Add_two_numbers_across_a_10` | W08 | 2.NBT.B.7 | sampled | sampled |
+| Subtract two numbers (across a 10) | `G2_Subtract_two_numbers_across_a_10` | W08 | 2.NBT.B.7 | 8 (2.NBT.B.7; You Do 6; numbers changed) | 8 (You Do 6) |
 | Add 2-digit and 3-digit numbers | `G2_Add_2digit_and_3digit_numbers` | W08 | 2.NBT.B.7 | sampled | sampled |
-| Subtract a 2-digit number from a 3-digit number | `G2_Subtract_2digit_from_3digit` | W08 | 2.NBT.B.7 | sampled | sampled |
-| Inverse operations | `G2_Inverse_operations` | W09 | 2.NBT.B.7, 3.NBT.A.2 | 7 (2.OA.B.2; You Do 1; numbers changed) | 7 (You Do 1) |
-| Add up to four two-digit numbers | `G2_Add_up_to_four_two_digit_numbers` | W09 | 2.NBT.B.6 | 8 (2.NBT.B.6; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
+| Subtract a 2-digit number from a 3-digit number | `G2_Subtract_2digit_from_3digit` | W09 | 2.NBT.B.7 | sampled | sampled |
+| Inverse operations | `G2_Inverse_operations` | W09 | 2.NBT.B.7, 3.NBT.A.2 | 9 (2.OA.B.2; You Do 1; numbers changed) | 9 (You Do 1) |
+| Add up to four two-digit numbers | `G2_Add_up_to_four_two_digit_numbers` | W09 | 2.NBT.B.6 | 10 (2.NBT.B.6; You Do 1; as in the lesson, no number to change) | 10 (You Do 2) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Apply number bonds within 10 | `G2_Apply_number_bonds_within_10` | W05 | 2.OA.B.2 | sampled | sampled |
-| Add and subtract 1s | `G2_Add_and_subtract_1s` | W05 | 2.NBT.B.5 | 1 (2.NBT.B.7; You Do 3; numbers changed) | 1 (You Do 3) |
-| Add and subtract 10s | `G2_Add_and_subtract_10s` | W06 | 2.NBT.B.5, 2.NBT.B.8 | sampled | sampled |
-| Add 1s across a 10 | `G2_Add_1s_across_a_10` | W06 | 2.NBT.B.5 | sampled | sampled |
-| Subtract 1s across a 10 | `G2_Subtract_1s_across_a_10` | W06 | 2.NBT.B.5 | 2 (2.NBT.B.5; You Do 1; numbers changed) | 2 (You Do 1) |
-| Add and subtract 100s | `G2_Add_and_subtract_100s` | W07 | 2.NBT.B.7, 2.NBT.B.8 | 3 (2.NBT.B.7, 2.NBT.B.8; You Do 1; as in the lesson, no number to change) | 3 (You Do 3) |
-| Add two numbers (no exchange) | `G2_Add_two_numbers_no_exchange` | W07 | 2.NBT.B.7 | sampled | sampled |
-| Subtract two numbers (no exchange) | `G2_Subtract_two_numbers_no_exchange` | W07 | 2.NBT.B.7 | 4 (2.NBT.B.7; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
-| Add two numbers (across a 10) | `G2_Add_two_numbers_across_a_10` | W08 | 2.NBT.B.7 | 5 (2.NBT.B.7; You Do 2; numbers changed) | 5 (You Do 2) |
-| Subtract two numbers (across a 10) | `G2_Subtract_two_numbers_across_a_10` | W08 | 2.NBT.B.7 | 6 (2.NBT.B.7; You Do 6; numbers changed) | 6 (You Do 6) |
+| Add within 20: pick a fast way | `G2_Add_within_20_pick_a_fast_way` | W06 | 2.OA.B.2 | 1 (2.OA.B.2; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
+| Subtract within 20: think of the add fact | `G2_Subtract_within_20_think_of_the_add_fact` | W06 | 2.OA.B.2 | 2 (2.OA.B.2; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
+| Add and subtract 1s | `G2_Add_and_subtract_1s` | W06 | 2.NBT.B.5 | 3 (2.NBT.B.7; You Do 3; numbers changed) | 3 (You Do 3) |
+| Add and subtract 10s | `G2_Add_and_subtract_10s` | W07 | 2.NBT.B.5, 2.NBT.B.8 | sampled | sampled |
+| Add and subtract 100s | `G2_Add_and_subtract_100s` | W07 | 2.NBT.B.7, 2.NBT.B.8 | 4 (2.NBT.B.7, 2.NBT.B.8; You Do 1; as in the lesson, no number to change) | 4 (You Do 3) |
+| Add 1s across a 10 | `G2_Add_1s_across_a_10` | W07 | 2.NBT.B.5 | sampled | sampled |
+| Subtract 1s across a 10 | `G2_Subtract_1s_across_a_10` | W07 | 2.NBT.B.5 | 5 (2.NBT.B.5; You Do 1; numbers changed) | 5 (You Do 1) |
+| Add two numbers (no exchange) | `G2_Add_two_numbers_no_exchange` | W08 | 2.NBT.B.7 | sampled | sampled |
+| Subtract two numbers (no exchange) | `G2_Subtract_two_numbers_no_exchange` | W08 | 2.NBT.B.7 | 6 (2.NBT.B.7; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
+| Add two numbers (across a 10) | `G2_Add_two_numbers_across_a_10` | W08 | 2.NBT.B.7 | 7 (2.NBT.B.7; You Do 2; numbers changed) | 7 (You Do 2) |
+| Subtract two numbers (across a 10) | `G2_Subtract_two_numbers_across_a_10` | W08 | 2.NBT.B.7 | 8 (2.NBT.B.7; You Do 6; numbers changed) | 8 (You Do 6) |
 | Add two numbers (across a 100) | `G2_Add_two_numbers_across_a_100` | W09 | 2.NBT.B.7 | sampled | sampled |
-| Subtract two numbers (across a 100) | `G2_Subtract_two_numbers_across_a_100` | W09 | 2.NBT.B.7 | 7 (2.NBT.B.7; Exit ticket 2; numbers changed) | 7 (Exit ticket 2) |
-| Add up to four two-digit numbers | `G2_Add_up_to_four_two_digit_numbers` | W09 | 2.NBT.B.6 | 8 (2.NBT.B.6; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
-
-- WARN coverage: G2.NBT.2 Essential: 2.OA.B.2: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)
+| Subtract two numbers (across a 100) | `G2_Subtract_two_numbers_across_a_100` | W09 | 2.NBT.B.7 | 9 (2.NBT.B.7; Exit ticket 2; numbers changed) | 9 (Exit ticket 2) |
+| Add up to four two-digit numbers | `G2_Add_up_to_four_two_digit_numbers` | W09 | 2.NBT.B.6 | 10 (2.NBT.B.6; You Do 1; as in the lesson, no number to change) | 10 (You Do 2) |
 
 ## G2.OA.1 Multiplication and Division A
 

@@ -108254,5 +108254,4996 @@
 ],
 "why": "The long hand shows 30 minutes, and the short hand has gone past 3."
 }
+},
+"7f5f53ec6d52": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add within 20: pick a fast way</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">8 + 3: make 10 first.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 484 76\" width=\"484\" height=\"76\"><rect x=\"59\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"76.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"93\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"110.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"127\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"144.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"161\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"178.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"195\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"212.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"59\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"76.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"93\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"110.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"127\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"144.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"161\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"195\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"255\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"272.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"289\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"306.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"323\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"340.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"357\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"391\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"255\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"289\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"323\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"357\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"391\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg></div><div class=\"frame\">8 + 2 + <span class=\"jbox\" data-an=\"1\"><span class=\"jd\"><span class=\"kd ans\">1</span></span></span> = <span class=\"jbox\" data-an=\"11\"><span class=\"jd\"><span class=\"kd ans\">1</span></span><span class=\"jd\"><span class=\"kd ans\">1</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 8 + 2 + 1 = 11</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we add 8 and 3.</p><h4>Teaching point</h4><p>8 is close to 10. 8 needs 2 to make 10. 3 is 2 and 1. 10 and 1 is 11.</p><h4>How to do it</h4><ol><li>8 needs 2 to make 10.</li><li>Break 3 into 2 and 1.</li><li>8 + 2 = 10.</li><li>10 + 1 = 11.</li></ol><h4>Teacher words</h4><p>“What does 8 need to make 10?”</p><h4>ELL access</h4><p>Students say: “8 needs 2 / to *make 10*. / 3 is 2 and 1. | 8 + 2 = 10. / 10 + 1 = [11].”</p><h4>Tier 2-3 access</h4><p>Give the split: 3 is 2 and 1 is written. Student does 8 + 2, then 10 + 1.</p><h4>Watch for</h4><p>Writing 13 (adds all of 3 to 10). Response: “2 are used. How many are left?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 8 red counters on a ten frame and 3 yellow on the next.</li><li>Move 2 yellow to fill the first frame.</li><li>Read it: 10 and 1 is 11.</li></ol><h5>Visual</h5><ol><li>Draw a number line. Jump 2 from 8 to 10.</li><li>Jump 1 more to 11.</li></ol><h5>Teacher words</h5><p>“8 and 2 make 10. 10 and 1 is 11.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8, &quot;frames&quot;: 2, &quot;count2&quot;: 3}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;jumps&quot;: [[8, 10, &quot;+2&quot;], [10, 11, &quot;+1&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 3, &quot;parts&quot;: [2, 1]}]\"></div>",
+"l": "g2-add-within-20-pick-a-fast-way",
+"q": "exit-0",
+"write": {
+"goal": "We find: 8 + 3 = ?",
+"answer": "8 + 3 = 11.",
+"steps": [
+"8 is close to 10. 8 needs 2 more.",
+"3 is 2 and 1. 8 + 2 = 10.",
+"10 and 1 more.",
+"So 8 + 3 = 11."
+],
+"why": "We only moved counters, so the total is the same. 10 and 1 is easy to see.",
+"say": [
+"8 and 2 make 10.",
+"3 is 2 and 1.",
+"10 and 1 is 11."
+],
+"pic": {
+"first": true,
+"make": [
+[
+"Put 8 red counters on a ten frame. Put 3 yellow counters on the next frame.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+0,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+3,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"Fill the first frame. How many yellow counters do you move?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+0,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+3,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"Now the first frame is full. 10 and how many more?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+2,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+1,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at 8. How many more to make 10?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+0,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+3,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"Break 3 into 2 and the rest.",
+[
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+2,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+1,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"pw",
+"3",
+[
+"2",
+"?"
+]
+]
+]
+}
+]
+],
+[
+"Jump to 10. Then jump 1 more. Where do we stop?",
+{
+"k": "line",
+"lo": 7,
+"hi": 12,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+8,
+10,
+"+2"
+],
+[
+10,
+11,
+"+1"
+]
+],
+"ring": [
+8
+],
+"ask": [
+11
+]
+}
+]
+]
+},
+"keep": [
+0,
+1,
+2,
+[
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+2,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+1,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"10 + 1 = 11"
+]
+}
+]
+]
+}
+},
+"6a2b8d1b5878": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add within 20: pick a fast way</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">8 + 4: make 10 first.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 484 76\" width=\"484\" height=\"76\"><rect x=\"59\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"76.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"93\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"110.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"127\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"144.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"161\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"178.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"195\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"212.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"59\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"76.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"93\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"110.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"127\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"144.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"161\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"195\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"255\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"272.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"289\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"306.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"323\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"340.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"357\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"374.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"391\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"255\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"289\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"323\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"357\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"391\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg></div><div class=\"frame\">8 + 2 + <span class=\"jbox\" data-an=\"2\"><span class=\"jd\"><span class=\"kd ans\">2</span></span></span> = <span class=\"jbox\" data-an=\"12\"><span class=\"jd\"><span class=\"kd ans\">1</span></span><span class=\"jd\"><span class=\"kd ans\">2</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 8 + 2 + 2 = 12</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we add 8 and 4.</p><h4>Teaching point</h4><p>8 is close to 10. 8 needs 2 to make 10. 4 is 2 and 2. 10 and 2 is 12.</p><h4>How to do it</h4><ol><li>8 needs 2 to make 10.</li><li>Break 4 into 2 and 2.</li><li>8 + 2 = 10.</li><li>10 + 2 = 12.</li></ol><h4>Teacher words</h4><p>“What does 8 need to make 10?”</p><h4>ELL access</h4><p>Students say: “8 needs 2 / to *make 10*. / 4 is 2 and 2. | 8 + 2 = 10. / 10 + 2 = [12].”</p><h4>Tier 2-3 access</h4><p>Give the split: 4 is 2 and 2 is written. Student does 8 + 2, then 10 + 2.</p><h4>Watch for</h4><p>Writing 14 (adds all of 4 to 10). Response: “2 are used. How many are left?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 8 red counters on a ten frame and 4 yellow on the next.</li><li>Move 2 yellow to fill the first frame.</li><li>Read it: 10 and 2 is 12.</li></ol><h5>Visual</h5><ol><li>Draw a number line. Jump 2 from 8 to 10.</li><li>Jump 2 more to 12.</li></ol><h5>Teacher words</h5><p>“8 and 2 make 10. 10 and 2 is 12.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8, &quot;frames&quot;: 2, &quot;count2&quot;: 4}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;jumps&quot;: [[8, 10, &quot;+2&quot;], [10, 12, &quot;+2&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 4, &quot;parts&quot;: [2, 2]}]\"></div>",
+"l": "g2-add-within-20-pick-a-fast-way",
+"q": "exit-0",
+"write": {
+"goal": "We find: 8 + 4 = ?",
+"answer": "8 + 4 = 12.",
+"steps": [
+"8 is close to 10. 8 needs 2 more.",
+"4 is 2 and 2. 8 + 2 = 10.",
+"10 and 2 more.",
+"So 8 + 4 = 12."
+],
+"why": "We only moved counters, so the total is the same. 10 and 2 is easy to see.",
+"say": [
+"8 and 2 make 10.",
+"4 is 2 and 2.",
+"10 and 2 is 12."
+],
+"pic": {
+"first": true,
+"make": [
+[
+"Put 8 red counters on a ten frame. Put 4 yellow counters on the next frame.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+0,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+4,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"Fill the first frame. How many yellow counters do you move?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+0,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+4,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"Now the first frame is full. 10 and how many more?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+2,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+2,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at 8. How many more to make 10?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+0,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+4,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"Break 4 into 2 and the rest.",
+[
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+2,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+2,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"pw",
+"4",
+[
+"2",
+"?"
+]
+]
+]
+}
+]
+],
+[
+"Jump to 10. Then jump 2 more. Where do we stop?",
+{
+"k": "line",
+"lo": 7,
+"hi": 13,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+8,
+10,
+"+2"
+],
+[
+10,
+12,
+"+2"
+]
+],
+"ring": [
+8
+],
+"ask": [
+12
+]
+}
+]
+]
+},
+"keep": [
+0,
+1,
+2,
+[
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+2,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+2,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"10 + 2 = 12"
+]
+}
+]
+]
+}
+},
+"3f74183b757a": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add within 20: pick a fast way</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">5 + 6: use a double.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 456 100\" width=\"456\" height=\"100\"><circle cx=\"103\" cy=\"23\" r=\"19\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"153\" cy=\"23\" r=\"19\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"203\" cy=\"23\" r=\"19\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"253\" cy=\"23\" r=\"19\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"303\" cy=\"23\" r=\"19\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"353\" cy=\"23\" r=\"19\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"103\" cy=\"77\" r=\"19\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"153\" cy=\"77\" r=\"19\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"203\" cy=\"77\" r=\"19\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"253\" cy=\"77\" r=\"19\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"303\" cy=\"77\" r=\"19\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.4\"/></svg></div><div class=\"frame\">5 + 5 + <span class=\"jbox\" data-an=\"1\"><span class=\"jd\"><span class=\"kd ans\">1</span></span></span> = <span class=\"jbox\" data-an=\"11\"><span class=\"jd\"><span class=\"kd ans\">1</span></span><span class=\"jd\"><span class=\"kd ans\">1</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 5 + 5 + 1 = 11</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we add 5 and 6.</p><h4>Teaching point</h4><p>5 and 6 are 1 apart. Double 5 is 10. 1 more is 11.</p><h4>How to do it</h4><ol><li>5 and 6 are close: 1 apart.</li><li>Double 5 is 10.</li><li>1 more: 11.</li></ol><h4>Teacher words</h4><p>“Which double can help?”</p><h4>ELL access</h4><p>Students say: “5 and 6 are close. / I use *double 5*. | 5 + 5 = [10]. / 1 more is [11].”</p><h4>Tier 2-3 access</h4><p>Give the fact: double 5 is 10 is written. Student counts on 1.</p><h4>Watch for</h4><p>Writing 10 (forgets the 1 more). Response: “Double 5 is 10. Now add 1 more.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 2 towers of 5: 10.</li><li>Put 1 more cube on one tower.</li><li>Count on: 11.</li></ol><h5>Visual</h5><ol><li>Draw 2 rows: 5 dots and 6 dots.</li><li>Match them. Ring the extra dot.</li></ol><h5>Teacher words</h5><p>“Double 5 is 10. 1 more is 11.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;dotcards&quot;, &quot;n&quot;: 11, &quot;layout&quot;: &quot;domino&quot;, &quot;parts&quot;: [5, 6]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [10], &quot;jumps&quot;: [[10, 11, &quot;+1&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [5, 6]}]\"></div>",
+"l": "g2-add-within-20-pick-a-fast-way",
+"q": "exit-1",
+"write": {
+"goal": "We find: 5 + 6 = ?",
+"answer": "5 + 6 = 11.",
+"steps": [
+"5 and 6 are 1 apart. 5 + 5 can help.",
+"Double 5: 5 + 5 = 10.",
+"Count on 1 from 10.",
+"So 5 + 6 = 11."
+],
+"why": "6 is 1 more than 5, so the total is 1 more than double 5.",
+"say": [
+"Double 5 is 10.",
+"1 more is 11.",
+"5 + 6 = 11."
+],
+"pic": {
+"first": true,
+"make": [
+[
+"Make 2 rows of 5 counters. This is double 5.",
+{
+"k": "gk",
+"p": [
+[
+"col",
+[
+"cu",
+[
+[
+5,
+"r"
+]
+],
+{}
+],
+[
+"cu",
+[
+[
+5,
+"y"
+]
+],
+{}
+]
+]
+]
+}
+],
+[
+"Double 5 is 10. Put 1 more counter. It is green.",
+{
+"k": "gk",
+"p": [
+[
+"col",
+[
+"cu",
+[
+[
+5,
+"r"
+]
+],
+{}
+],
+[
+"cu",
+[
+[
+5,
+"y"
+],
+[
+1,
+"g"
+]
+],
+{}
+]
+]
+]
+}
+],
+[
+"Start at 10. Count on 1. How many in all?",
+{
+"k": "gk",
+"p": [
+[
+"col",
+[
+"cu",
+[
+[
+5,
+"r"
+]
+],
+{}
+],
+[
+"cu",
+[
+[
+5,
+"y"
+],
+[
+1,
+"g"
+]
+],
+{
+"lab": "?"
+}
+]
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the 2 numbers. How far apart are they?",
+{
+"k": "own"
+}
+],
+[
+"Find the double. 5 + 5 = ?",
+[
+{
+"k": "gk",
+"p": [
+[
+"col",
+[
+"cu",
+[
+[
+5,
+"r"
+]
+],
+{}
+],
+[
+"cu",
+[
+[
+5,
+"y"
+]
+],
+{}
+]
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"5 + 5 = ?"
+]
+}
+]
+],
+[
+"Double 5 is 10. Count on 1. Where do we stop?",
+{
+"k": "line",
+"lo": 7,
+"hi": 13,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+10,
+11,
+"+1"
+]
+],
+"ring": [
+10
+],
+"ask": [
+11
+]
+}
+]
+]
+},
+"keep": [
+0,
+1,
+2,
+[
+{
+"k": "gk",
+"p": [
+[
+"col",
+[
+"cu",
+[
+[
+5,
+"r"
+]
+],
+{}
+],
+[
+"cu",
+[
+[
+5,
+"y"
+],
+[
+1,
+"g"
+]
+],
+{}
+]
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"5 + 6 = 11"
+]
+}
+]
+]
+}
+},
+"095d19ae3f6a": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add within 20: pick a fast way</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">5 + 6: use a double.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 456 100\" width=\"456\" height=\"100\"><circle cx=\"103\" cy=\"23\" r=\"19\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"153\" cy=\"23\" r=\"19\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"203\" cy=\"23\" r=\"19\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"253\" cy=\"23\" r=\"19\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"303\" cy=\"23\" r=\"19\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"353\" cy=\"23\" r=\"19\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"103\" cy=\"77\" r=\"19\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"153\" cy=\"77\" r=\"19\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"203\" cy=\"77\" r=\"19\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"253\" cy=\"77\" r=\"19\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.4\"/><circle cx=\"303\" cy=\"77\" r=\"19\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.4\"/></svg></div><div class=\"frame\">5 + 5 + <span class=\"jbox\" data-an=\"1\"><span class=\"jd\"><span class=\"kd ans\">1</span></span></span> = <span class=\"jbox\" data-an=\"11\"><span class=\"jd\"><span class=\"kd ans\">1</span></span><span class=\"jd\"><span class=\"kd ans\">1</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 5 + 5 + 1 = 11</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we add 5 and 6.</p><h4>Teaching point</h4><p>5 and 6 are 1 apart. Double 5 is 10. 1 more is 11.</p><h4>How to do it</h4><ol><li>5 and 6 are close: 1 apart.</li><li>Double 5 is 10.</li><li>1 more: 11.</li></ol><h4>Teacher words</h4><p>“Which double can help?”</p><h4>ELL access</h4><p>Students say: “5 and 6 are close. / I use *double 5*. | 5 + 5 = [10]. / 1 more is [11].”</p><h4>Tier 2-3 access</h4><p>Give the fact: double 5 is 10 is written. Student counts on 1.</p><h4>Watch for</h4><p>Writing 10 (forgets the 1 more). Response: “Double 5 is 10. Now add 1 more.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 2 towers of 5: 10.</li><li>Put 1 more cube on one tower.</li><li>Count on: 11.</li></ol><h5>Visual</h5><ol><li>Draw 2 rows: 5 dots and 6 dots.</li><li>Match them. Ring the extra dot.</li></ol><h5>Teacher words</h5><p>“Double 5 is 10. 1 more is 11.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;dotcards&quot;, &quot;n&quot;: 11, &quot;layout&quot;: &quot;domino&quot;, &quot;parts&quot;: [5, 6]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [10], &quot;jumps&quot;: [[10, 11, &quot;+1&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [5, 6]}]\"></div>",
+"l": "g2-add-within-20-pick-a-fast-way",
+"q": "exit-1",
+"write": {
+"goal": "We find: 5 + 6 = ?",
+"answer": "5 + 6 = 11.",
+"steps": [
+"5 and 6 are 1 apart. 5 + 5 can help.",
+"Double 5: 5 + 5 = 10.",
+"Count on 1 from 10.",
+"So 5 + 6 = 11."
+],
+"why": "6 is 1 more than 5, so the total is 1 more than double 5.",
+"say": [
+"Double 5 is 10.",
+"1 more is 11.",
+"5 + 6 = 11."
+],
+"pic": {
+"first": true,
+"make": [
+[
+"Make 2 rows of 5 counters. This is double 5.",
+{
+"k": "gk",
+"p": [
+[
+"col",
+[
+"cu",
+[
+[
+5,
+"r"
+]
+],
+{}
+],
+[
+"cu",
+[
+[
+5,
+"y"
+]
+],
+{}
+]
+]
+]
+}
+],
+[
+"Double 5 is 10. Put 1 more counter. It is green.",
+{
+"k": "gk",
+"p": [
+[
+"col",
+[
+"cu",
+[
+[
+5,
+"r"
+]
+],
+{}
+],
+[
+"cu",
+[
+[
+5,
+"y"
+],
+[
+1,
+"g"
+]
+],
+{}
+]
+]
+]
+}
+],
+[
+"Start at 10. Count on 1. How many in all?",
+{
+"k": "gk",
+"p": [
+[
+"col",
+[
+"cu",
+[
+[
+5,
+"r"
+]
+],
+{}
+],
+[
+"cu",
+[
+[
+5,
+"y"
+],
+[
+1,
+"g"
+]
+],
+{
+"lab": "?"
+}
+]
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the 2 numbers. How far apart are they?",
+{
+"k": "own"
+}
+],
+[
+"Find the double. 5 + 5 = ?",
+[
+{
+"k": "gk",
+"p": [
+[
+"col",
+[
+"cu",
+[
+[
+5,
+"r"
+]
+],
+{}
+],
+[
+"cu",
+[
+[
+5,
+"y"
+]
+],
+{}
+]
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"5 + 5 = ?"
+]
+}
+]
+],
+[
+"Double 5 is 10. Count on 1. Where do we stop?",
+{
+"k": "line",
+"lo": 7,
+"hi": 13,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+10,
+11,
+"+1"
+]
+],
+"ring": [
+10
+],
+"ask": [
+11
+]
+}
+]
+]
+},
+"keep": [
+0,
+1,
+2,
+[
+{
+"k": "gk",
+"p": [
+[
+"col",
+[
+"cu",
+[
+[
+5,
+"r"
+]
+],
+{}
+],
+[
+"cu",
+[
+[
+5,
+"y"
+],
+[
+1,
+"g"
+]
+],
+{}
+]
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"5 + 6 = 11"
+]
+}
+]
+]
+}
+},
+"93f6704db550": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add within 20: pick a fast way</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">9 + 3: make 10 first.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 484 76\" width=\"484\" height=\"76\"><rect x=\"59\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"76.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"93\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"110.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"127\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"144.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"161\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"178.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"195\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"212.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"59\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"76.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"93\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"110.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"127\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"144.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"161\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"178.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"195\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"255\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"272.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"289\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"306.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"323\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"340.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"357\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"391\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"255\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"289\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"323\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"357\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"391\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg></div><div class=\"frame\">9 + 1 + <span class=\"jbox\" data-an=\"2\"><span class=\"jd\"><span class=\"kd ans\">2</span></span></span> = <span class=\"jbox\" data-an=\"12\"><span class=\"jd\"><span class=\"kd ans\">1</span></span><span class=\"jd\"><span class=\"kd ans\">2</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 9 + 1 + 2 = 12</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we add 9 and 3.</p><h4>Teaching point</h4><p>9 is close to 10. 9 needs 1 to make 10. 3 is 1 and 2. 10 and 2 is 12.</p><h4>How to do it</h4><ol><li>9 needs 1 to make 10.</li><li>Break 3 into 1 and 2.</li><li>9 + 1 = 10.</li><li>10 + 2 = 12.</li></ol><h4>Teacher words</h4><p>“What does 9 need to make 10?”</p><h4>ELL access</h4><p>Students say: “9 needs 1 / to *make 10*. / 3 is 1 and 2. | 9 + 1 = 10. / 10 + 2 = [12].”</p><h4>Tier 2-3 access</h4><p>Give the split: 3 is 1 and 2 is written. Student does 9 + 1, then 10 + 2.</p><h4>Watch for</h4><p>Writing 13 (adds all of 3 to 10). Response: “1 are used. How many are left?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 9 red counters on a ten frame and 3 yellow on the next.</li><li>Move 1 yellow to fill the first frame.</li><li>Read it: 10 and 2 is 12.</li></ol><h5>Visual</h5><ol><li>Draw a number line. Jump 1 from 9 to 10.</li><li>Jump 2 more to 12.</li></ol><h5>Teacher words</h5><p>“9 and 1 make 10. 10 and 2 is 12.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 9, &quot;frames&quot;: 2, &quot;count2&quot;: 3}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;jumps&quot;: [[9, 10, &quot;+1&quot;], [10, 12, &quot;+2&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 3, &quot;parts&quot;: [1, 2]}]\"></div>",
+"l": "g2-add-within-20-pick-a-fast-way",
+"q": "youdo-0",
+"write": {
+"goal": "We find: 9 + 3 = ?",
+"answer": "9 + 3 = 12.",
+"steps": [
+"9 is close to 10. 9 needs 1 more.",
+"3 is 1 and 2. 9 + 1 = 10.",
+"10 and 2 more.",
+"So 9 + 3 = 12."
+],
+"why": "We only moved counters, so the total is the same. 10 and 2 is easy to see.",
+"say": [
+"9 and 1 make 10.",
+"3 is 1 and 2.",
+"10 and 2 is 12."
+],
+"pic": {
+"first": true,
+"make": [
+[
+"Put 9 red counters on a ten frame. Put 3 yellow counters on the next frame.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+9,
+0,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+3,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"Fill the first frame. How many yellow counters do you move?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+9,
+0,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+3,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"Now the first frame is full. 10 and how many more?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+9,
+1,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+2,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at 9. How many more to make 10?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+9,
+0,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+3,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"Break 3 into 1 and the rest.",
+[
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+9,
+1,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+2,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"pw",
+"3",
+[
+"1",
+"?"
+]
+]
+]
+}
+]
+],
+[
+"Jump to 10. Then jump 2 more. Where do we stop?",
+{
+"k": "line",
+"lo": 8,
+"hi": 13,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+9,
+10,
+"+1"
+],
+[
+10,
+12,
+"+2"
+]
+],
+"ring": [
+9
+],
+"ask": [
+12
+]
+}
+]
+]
+},
+"keep": [
+0,
+1,
+2,
+[
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+9,
+1,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+2,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"10 + 2 = 12"
+]
+}
+]
+]
+}
+},
+"105a95a58ee2": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract within 20: think of the add fact</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Think of the add fact. Then subtract.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 548 96\" width=\"548\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"540.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"274.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">15</text><rect x=\"4.0\" y=\"48\" width=\"288.0\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"148.0\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">8</text><rect x=\"292.0\" y=\"48\" width=\"252.0\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"418.0\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg>, so 8 + <span class=\"jbox\" data-an=\"7\"><span class=\"jd\"><span class=\"kd ans\">7</span></span></span> = 15, so 15 − 8 = <span class=\"jbox\" data-an=\"7\"><span class=\"jd\"><span class=\"kd ans\">7</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 8 + 7 = 15 · 15 − 8 = 7</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we subtract 8 from 15.</p><h4>Teaching point</h4><p>15 is the whole and 8 is one part. 8 and 7 make 15, so 15 − 8 = 7.</p><h4>How to do it</h4><ol><li>Think: 8 and what make 15?</li><li>8 + 7 = 15.</li><li>So 15 − 8 = 7.</li></ol><h4>Teacher words</h4><p>“8 and what make 15?”</p><h4>ELL access</h4><p>Students say: “The *add fact* helps. / 8 and what make 15? | 8 + [7] = 15. / So 15 − 8 = [7].”</p><h4>Tier 2-3 access</h4><p>Smaller: 5 − 3 first: 3 and what make 5? Then 15 − 8.</p><h4>Watch for</h4><p>Writing 23 (adds). Response: “15 is the whole. The answer is a part.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 15 cubes: 8 red and the rest yellow.</li><li>Say it: 8 and 7 make 15.</li><li>Take off the 8 red cubes: 7 are left.</li></ol><h5>Visual</h5><ol><li>Draw the bar: 15 on top, 8 and ? below.</li><li>Jump from 8 to 15: 7.</li></ol><h5>Teacher words</h5><p>“8 and 7 make 15, so 15 − 8 = 7.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 15, &quot;parts&quot;: [8, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [8, 15], &quot;jumps&quot;: [[8, 15, &quot;+7&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 15, &quot;parts&quot;: [8, &quot;?&quot;]}]\"></div>",
+"l": "g2-subtract-within-20-think-of-the-add-fact",
+"q": "exit-0",
+"write": {
+"goal": "We find: 15 − 8 = ?",
+"steps": [
+"The whole is 15. One part is 8.",
+"Think of the add fact: 8 + ? = 15.",
+"8 and what make 15? Count on if you need to.",
+"So 8 + 7 = 15 and 15 − 8 = 7."
+],
+"why": "Adding and subtracting use the same whole and the same parts.",
+"say": [
+"8 and 7 make 15.",
+"So 15 − 8 = 7."
+],
+"answer": "8 + 7 = 15, so 15 − 8 = 7.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put out 15 counters. This is the whole.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+15,
+"b"
+]
+],
+{
+"lab": "15"
+}
+]
+]
+}
+],
+[
+"Take away 8. Move them to one side.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+8,
+"b"
+]
+],
+{
+"lab": "8"
+}
+],
+[
+"cu",
+[
+[
+7,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"8 and what make 15? Count the other part.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+8,
+"b"
+]
+],
+{
+"lab": "8"
+}
+],
+[
+"cu",
+[
+[
+7,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the bar. 15 is the whole. 8 is one part.",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"?",
+"y"
+]
+],
+"top": "15"
+}
+]
+}
+],
+[
+"Think of the add fact. 8 + ? = 15",
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"?",
+"y"
+]
+],
+"top": "15"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"8 + ? = 15"
+]
+}
+]
+],
+[
+"Start at 8. Jump to 15. How many jumps?",
+{
+"k": "line",
+"lo": 7,
+"hi": 16,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+8,
+9,
+""
+],
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+],
+[
+11,
+12,
+""
+],
+[
+12,
+13,
+""
+],
+[
+13,
+14,
+""
+],
+[
+14,
+15,
+""
+]
+],
+"ring": [
+8,
+15
+]
+}
+]
+]
+},
+"keep": [
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"y"
+]
+],
+"top": "15"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"8 + 7 = 15",
+"15 − 8 = 7"
+]
+}
+]
+]
+}
+},
+"5adef64e494a": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract within 20: think of the add fact</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Think of the add fact. Then subtract.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 548 96\" width=\"548\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"540.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"274.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">14</text><rect x=\"4.0\" y=\"48\" width=\"192.9\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"100.4\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">5</text><rect x=\"196.9\" y=\"48\" width=\"347.1\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"370.4\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg>, so 5 + <span class=\"jbox\" data-an=\"9\"><span class=\"jd\"><span class=\"kd ans\">9</span></span></span> = 14, so 14 − 5 = <span class=\"jbox\" data-an=\"9\"><span class=\"jd\"><span class=\"kd ans\">9</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 5 + 9 = 14 · 14 − 5 = 9</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we subtract 5 from 14.</p><h4>Teaching point</h4><p>14 is the whole and 5 is one part. 5 and 9 make 14, so 14 − 5 = 9.</p><h4>How to do it</h4><ol><li>Think: 5 and what make 14?</li><li>5 + 9 = 14.</li><li>So 14 − 5 = 9.</li></ol><h4>Teacher words</h4><p>“5 and what make 14?”</p><h4>ELL access</h4><p>Students say: “The *add fact* helps. / 5 and what make 14? | 5 + [9] = 14. / So 14 − 5 = [9].”</p><h4>Tier 2-3 access</h4><p>Smaller: 6 − 3 first: 3 and what make 6? Then 14 − 5.</p><h4>Watch for</h4><p>Writing 19 (adds). Response: “14 is the whole. The answer is a part.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 14 cubes: 5 red and the rest yellow.</li><li>Say it: 5 and 9 make 14.</li><li>Take off the 5 red cubes: 9 are left.</li></ol><h5>Visual</h5><ol><li>Draw the bar: 14 on top, 5 and ? below.</li><li>Jump from 5 to 14: 9.</li></ol><h5>Teacher words</h5><p>“5 and 9 make 14, so 14 − 5 = 9.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 14, &quot;parts&quot;: [5, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [5, 14], &quot;jumps&quot;: [[5, 14, &quot;+9&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 14, &quot;parts&quot;: [5, &quot;?&quot;]}]\"></div>",
+"l": "g2-subtract-within-20-think-of-the-add-fact",
+"q": "exit-0",
+"write": {
+"goal": "We find: 14 − 5 = ?",
+"steps": [
+"The whole is 14. One part is 5.",
+"Think of the add fact: 5 + ? = 14.",
+"5 and what make 14? Count on if you need to.",
+"So 5 + 9 = 14 and 14 − 5 = 9."
+],
+"why": "Adding and subtracting use the same whole and the same parts.",
+"say": [
+"5 and 9 make 14.",
+"So 14 − 5 = 9."
+],
+"answer": "5 + 9 = 14, so 14 − 5 = 9.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put out 14 counters. This is the whole.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+14,
+"b"
+]
+],
+{
+"lab": "14"
+}
+]
+]
+}
+],
+[
+"Take away 5. Move them to one side.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+5,
+"b"
+]
+],
+{
+"lab": "5"
+}
+],
+[
+"cu",
+[
+[
+9,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"5 and what make 14? Count the other part.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+5,
+"b"
+]
+],
+{
+"lab": "5"
+}
+],
+[
+"cu",
+[
+[
+9,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the bar. 14 is the whole. 5 is one part.",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+5,
+"5",
+"b"
+],
+[
+9,
+"?",
+"y"
+]
+],
+"top": "14"
+}
+]
+}
+],
+[
+"Think of the add fact. 5 + ? = 14",
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+5,
+"5",
+"b"
+],
+[
+9,
+"?",
+"y"
+]
+],
+"top": "14"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"5 + ? = 14"
+]
+}
+]
+],
+[
+"Start at 5. Jump to 14. How many jumps?",
+{
+"k": "line",
+"lo": 4,
+"hi": 15,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+5,
+6,
+""
+],
+[
+6,
+7,
+""
+],
+[
+7,
+8,
+""
+],
+[
+8,
+9,
+""
+],
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+],
+[
+11,
+12,
+""
+],
+[
+12,
+13,
+""
+],
+[
+13,
+14,
+""
+]
+],
+"ring": [
+5,
+14
+]
+}
+]
+]
+},
+"keep": [
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+5,
+"5",
+"b"
+],
+[
+9,
+"9",
+"y"
+]
+],
+"top": "14"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"5 + 9 = 14",
+"14 − 5 = 9"
+]
+}
+]
+]
+}
+},
+"59b950f2c07c": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract within 20: think of the add fact</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Think of the add fact. Then subtract.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 548 96\" width=\"548\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"540.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"274.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">11</text><rect x=\"4.0\" y=\"48\" width=\"147.3\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"77.6\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">3</text><rect x=\"151.3\" y=\"48\" width=\"392.7\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"347.6\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg>, so 3 + <span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span> = 11, so 11 − 3 = <span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 3 + 8 = 11 · 11 − 3 = 8</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we subtract 3 from 11.</p><h4>Teaching point</h4><p>11 is the whole and 3 is one part. 3 and 8 make 11, so 11 − 3 = 8.</p><h4>How to do it</h4><ol><li>Think: 3 and what make 11?</li><li>3 + 8 = 11.</li><li>So 11 − 3 = 8.</li></ol><h4>Teacher words</h4><p>“3 and what make 11?”</p><h4>ELL access</h4><p>Students say: “The *add fact* helps. / 3 and what make 11? | 3 + [8] = 11. / So 11 − 3 = [8].”</p><h4>Tier 2-3 access</h4><p>Smaller: 5 − 3 first: 3 and what make 5? Then 11 − 3.</p><h4>Watch for</h4><p>Writing 14 (adds). Response: “11 is the whole. The answer is a part.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 11 cubes: 3 red and the rest yellow.</li><li>Say it: 3 and 8 make 11.</li><li>Take off the 3 red cubes: 8 are left.</li></ol><h5>Visual</h5><ol><li>Draw the bar: 11 on top, 3 and ? below.</li><li>Jump from 3 to 11: 8.</li></ol><h5>Teacher words</h5><p>“3 and 8 make 11, so 11 − 3 = 8.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 11, &quot;parts&quot;: [3, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [3, 11], &quot;jumps&quot;: [[3, 11, &quot;+8&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 11, &quot;parts&quot;: [3, &quot;?&quot;]}]\"></div>",
+"l": "g2-subtract-within-20-think-of-the-add-fact",
+"q": "exit-1",
+"write": {
+"goal": "We find: 11 − 3 = ?",
+"steps": [
+"The whole is 11. One part is 3.",
+"Think of the add fact: 3 + ? = 11.",
+"3 and what make 11? Count on if you need to.",
+"So 3 + 8 = 11 and 11 − 3 = 8."
+],
+"why": "Adding and subtracting use the same whole and the same parts.",
+"say": [
+"3 and 8 make 11.",
+"So 11 − 3 = 8."
+],
+"answer": "3 + 8 = 11, so 11 − 3 = 8.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put out 11 counters. This is the whole.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+11,
+"b"
+]
+],
+{
+"lab": "11"
+}
+]
+]
+}
+],
+[
+"Take away 3. Move them to one side.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+3,
+"b"
+]
+],
+{
+"lab": "3"
+}
+],
+[
+"cu",
+[
+[
+8,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"3 and what make 11? Count the other part.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+3,
+"b"
+]
+],
+{
+"lab": "3"
+}
+],
+[
+"cu",
+[
+[
+8,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the bar. 11 is the whole. 3 is one part.",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+3,
+"3",
+"b"
+],
+[
+8,
+"?",
+"y"
+]
+],
+"top": "11"
+}
+]
+}
+],
+[
+"Think of the add fact. 3 + ? = 11",
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+3,
+"3",
+"b"
+],
+[
+8,
+"?",
+"y"
+]
+],
+"top": "11"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"3 + ? = 11"
+]
+}
+]
+],
+[
+"Start at 3. Jump to 11. How many jumps?",
+{
+"k": "line",
+"lo": 2,
+"hi": 12,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+3,
+4,
+""
+],
+[
+4,
+5,
+""
+],
+[
+5,
+6,
+""
+],
+[
+6,
+7,
+""
+],
+[
+7,
+8,
+""
+],
+[
+8,
+9,
+""
+],
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+]
+],
+"ring": [
+3,
+11
+]
+}
+]
+]
+},
+"keep": [
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+3,
+"3",
+"b"
+],
+[
+8,
+"8",
+"y"
+]
+],
+"top": "11"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"3 + 8 = 11",
+"11 − 3 = 8"
+]
+}
+]
+]
+}
+},
+"3e5b21522a01": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract within 20: think of the add fact</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Think of the add fact. Then subtract.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 548 96\" width=\"548\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"540.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"274.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">13</text><rect x=\"4.0\" y=\"48\" width=\"290.8\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"149.4\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">7</text><rect x=\"294.8\" y=\"48\" width=\"249.2\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"419.4\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg>, so 7 + <span class=\"jbox\" data-an=\"6\"><span class=\"jd\"><span class=\"kd ans\">6</span></span></span> = 13, so 13 − 7 = <span class=\"jbox\" data-an=\"6\"><span class=\"jd\"><span class=\"kd ans\">6</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 7 + 6 = 13 · 13 − 7 = 6</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we subtract 7 from 13.</p><h4>Teaching point</h4><p>13 is the whole and 7 is one part. 7 and 6 make 13, so 13 − 7 = 6.</p><h4>How to do it</h4><ol><li>Think: 7 and what make 13?</li><li>7 + 6 = 13.</li><li>So 13 − 7 = 6.</li></ol><h4>Teacher words</h4><p>“7 and what make 13?”</p><h4>ELL access</h4><p>Students say: “The *add fact* helps. / 7 and what make 13? | 7 + [6] = 13. / So 13 − 7 = [6].”</p><h4>Tier 2-3 access</h4><p>Smaller: 5 − 3 first: 3 and what make 5? Then 13 − 7.</p><h4>Watch for</h4><p>Writing 20 (adds). Response: “13 is the whole. The answer is a part.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 13 cubes: 7 red and the rest yellow.</li><li>Say it: 7 and 6 make 13.</li><li>Take off the 7 red cubes: 6 are left.</li></ol><h5>Visual</h5><ol><li>Draw the bar: 13 on top, 7 and ? below.</li><li>Jump from 7 to 13: 6.</li></ol><h5>Teacher words</h5><p>“7 and 6 make 13, so 13 − 7 = 6.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 13, &quot;parts&quot;: [7, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [7, 13], &quot;jumps&quot;: [[7, 13, &quot;+6&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 13, &quot;parts&quot;: [7, &quot;?&quot;]}]\"></div>",
+"l": "g2-subtract-within-20-think-of-the-add-fact",
+"q": "youdo-0",
+"write": {
+"goal": "We find: 13 − 7 = ?",
+"steps": [
+"The whole is 13. One part is 7.",
+"Think of the add fact: 7 + ? = 13.",
+"7 and what make 13? Count on if you need to.",
+"So 7 + 6 = 13 and 13 − 7 = 6."
+],
+"why": "Adding and subtracting use the same whole and the same parts.",
+"say": [
+"7 and 6 make 13.",
+"So 13 − 7 = 6."
+],
+"answer": "7 + 6 = 13, so 13 − 7 = 6.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put out 13 counters. This is the whole.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+13,
+"b"
+]
+],
+{
+"lab": "13"
+}
+]
+]
+}
+],
+[
+"Take away 7. Move them to one side.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+7,
+"b"
+]
+],
+{
+"lab": "7"
+}
+],
+[
+"cu",
+[
+[
+6,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"7 and what make 13? Count the other part.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+7,
+"b"
+]
+],
+{
+"lab": "7"
+}
+],
+[
+"cu",
+[
+[
+6,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the bar. 13 is the whole. 7 is one part.",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+7,
+"7",
+"b"
+],
+[
+6,
+"?",
+"y"
+]
+],
+"top": "13"
+}
+]
+}
+],
+[
+"Think of the add fact. 7 + ? = 13",
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+7,
+"7",
+"b"
+],
+[
+6,
+"?",
+"y"
+]
+],
+"top": "13"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"7 + ? = 13"
+]
+}
+]
+],
+[
+"Start at 7. Jump to 13. How many jumps?",
+{
+"k": "line",
+"lo": 6,
+"hi": 14,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+7,
+8,
+""
+],
+[
+8,
+9,
+""
+],
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+],
+[
+11,
+12,
+""
+],
+[
+12,
+13,
+""
+]
+],
+"ring": [
+7,
+13
+]
+}
+]
+]
+},
+"keep": [
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+7,
+"7",
+"b"
+],
+[
+6,
+"6",
+"y"
+]
+],
+"top": "13"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"7 + 6 = 13",
+"13 − 7 = 6"
+]
+}
+]
+]
+}
+},
+"7833b7f9a7e3": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract within 20: think of the add fact</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Think of the add fact. Then subtract.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 548 96\" width=\"548\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"540.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"274.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">15</text><rect x=\"4.0\" y=\"48\" width=\"252.0\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"130.0\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">7</text><rect x=\"256.0\" y=\"48\" width=\"288.0\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"400.0\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg>, so 7 + <span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span> = 15, so 15 − 7 = <span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 7 + 8 = 15 · 15 − 7 = 8</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we subtract 7 from 15.</p><h4>Teaching point</h4><p>15 is the whole and 7 is one part. 7 and 8 make 15, so 15 − 7 = 8.</p><h4>How to do it</h4><ol><li>Think: 7 and what make 15?</li><li>7 + 8 = 15.</li><li>So 15 − 7 = 8.</li></ol><h4>Teacher words</h4><p>“7 and what make 15?”</p><h4>ELL access</h4><p>Students say: “The *add fact* helps. / 7 and what make 15? | 7 + [8] = 15. / So 15 − 7 = [8].”</p><h4>Tier 2-3 access</h4><p>Smaller: 5 − 3 first: 3 and what make 5? Then 15 − 7.</p><h4>Watch for</h4><p>Writing 22 (adds). Response: “15 is the whole. The answer is a part.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 15 cubes: 7 red and the rest yellow.</li><li>Say it: 7 and 8 make 15.</li><li>Take off the 7 red cubes: 8 are left.</li></ol><h5>Visual</h5><ol><li>Draw the bar: 15 on top, 7 and ? below.</li><li>Jump from 7 to 15: 8.</li></ol><h5>Teacher words</h5><p>“7 and 8 make 15, so 15 − 7 = 8.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 15, &quot;parts&quot;: [7, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [7, 15], &quot;jumps&quot;: [[7, 15, &quot;+8&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 15, &quot;parts&quot;: [7, &quot;?&quot;]}]\"></div>",
+"l": "g2-subtract-within-20-think-of-the-add-fact",
+"q": "youdo-1",
+"write": {
+"goal": "We find: 15 − 7 = ?",
+"steps": [
+"The whole is 15. One part is 7.",
+"Think of the add fact: 7 + ? = 15.",
+"7 and what make 15? Count on if you need to.",
+"So 7 + 8 = 15 and 15 − 7 = 8."
+],
+"why": "Adding and subtracting use the same whole and the same parts.",
+"say": [
+"7 and 8 make 15.",
+"So 15 − 7 = 8."
+],
+"answer": "7 + 8 = 15, so 15 − 7 = 8.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put out 15 counters. This is the whole.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+15,
+"b"
+]
+],
+{
+"lab": "15"
+}
+]
+]
+}
+],
+[
+"Take away 7. Move them to one side.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+7,
+"b"
+]
+],
+{
+"lab": "7"
+}
+],
+[
+"cu",
+[
+[
+8,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"7 and what make 15? Count the other part.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+7,
+"b"
+]
+],
+{
+"lab": "7"
+}
+],
+[
+"cu",
+[
+[
+8,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the bar. 15 is the whole. 7 is one part.",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+7,
+"7",
+"b"
+],
+[
+8,
+"?",
+"y"
+]
+],
+"top": "15"
+}
+]
+}
+],
+[
+"Think of the add fact. 7 + ? = 15",
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+7,
+"7",
+"b"
+],
+[
+8,
+"?",
+"y"
+]
+],
+"top": "15"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"7 + ? = 15"
+]
+}
+]
+],
+[
+"Start at 7. Jump to 15. How many jumps?",
+{
+"k": "line",
+"lo": 6,
+"hi": 16,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+7,
+8,
+""
+],
+[
+8,
+9,
+""
+],
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+],
+[
+11,
+12,
+""
+],
+[
+12,
+13,
+""
+],
+[
+13,
+14,
+""
+],
+[
+14,
+15,
+""
+]
+],
+"ring": [
+7,
+15
+]
+}
+]
+]
+},
+"keep": [
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+7,
+"7",
+"b"
+],
+[
+8,
+"8",
+"y"
+]
+],
+"top": "15"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"7 + 8 = 15",
+"15 − 7 = 8"
+]
+}
+]
+]
+}
+},
+"8dcd2f0750cd": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract within 20: think of the add fact</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Think of the add fact. Then subtract.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 548 96\" width=\"548\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"540.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"274.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">11</text><rect x=\"4.0\" y=\"48\" width=\"147.3\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"77.6\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">3</text><rect x=\"151.3\" y=\"48\" width=\"392.7\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"347.6\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg>, so 3 + <span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span> = 11, so 11 − 3 = <span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 3 + 8 = 11 · 11 − 3 = 8</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we subtract 3 from 11.</p><h4>Teaching point</h4><p>11 is the whole and 3 is one part. 3 and 8 make 11, so 11 − 3 = 8.</p><h4>How to do it</h4><ol><li>Think: 3 and what make 11?</li><li>3 + 8 = 11.</li><li>So 11 − 3 = 8.</li></ol><h4>Teacher words</h4><p>“3 and what make 11?”</p><h4>ELL access</h4><p>Students say: “The *add fact* helps. / 3 and what make 11? | 3 + [8] = 11. / So 11 − 3 = [8].”</p><h4>Tier 2-3 access</h4><p>Smaller: 5 − 3 first: 3 and what make 5? Then 11 − 3.</p><h4>Watch for</h4><p>Writing 14 (adds). Response: “11 is the whole. The answer is a part.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 11 cubes: 3 red and the rest yellow.</li><li>Say it: 3 and 8 make 11.</li><li>Take off the 3 red cubes: 8 are left.</li></ol><h5>Visual</h5><ol><li>Draw the bar: 11 on top, 3 and ? below.</li><li>Jump from 3 to 11: 8.</li></ol><h5>Teacher words</h5><p>“3 and 8 make 11, so 11 − 3 = 8.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 11, &quot;parts&quot;: [3, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [3, 11], &quot;jumps&quot;: [[3, 11, &quot;+8&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 11, &quot;parts&quot;: [3, &quot;?&quot;]}]\"></div>",
+"l": "g2-subtract-within-20-think-of-the-add-fact",
+"q": "exit-1",
+"write": {
+"goal": "We find: 11 − 3 = ?",
+"steps": [
+"The whole is 11. One part is 3.",
+"Think of the add fact: 3 + ? = 11.",
+"3 and what make 11? Count on if you need to.",
+"So 3 + 8 = 11 and 11 − 3 = 8."
+],
+"why": "Adding and subtracting use the same whole and the same parts.",
+"say": [
+"3 and 8 make 11.",
+"So 11 − 3 = 8."
+],
+"answer": "3 + 8 = 11, so 11 − 3 = 8.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put out 11 counters. This is the whole.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+11,
+"b"
+]
+],
+{
+"lab": "11"
+}
+]
+]
+}
+],
+[
+"Take away 3. Move them to one side.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+3,
+"b"
+]
+],
+{
+"lab": "3"
+}
+],
+[
+"cu",
+[
+[
+8,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"3 and what make 11? Count the other part.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+3,
+"b"
+]
+],
+{
+"lab": "3"
+}
+],
+[
+"cu",
+[
+[
+8,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the bar. 11 is the whole. 3 is one part.",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+3,
+"3",
+"b"
+],
+[
+8,
+"?",
+"y"
+]
+],
+"top": "11"
+}
+]
+}
+],
+[
+"Think of the add fact. 3 + ? = 11",
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+3,
+"3",
+"b"
+],
+[
+8,
+"?",
+"y"
+]
+],
+"top": "11"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"3 + ? = 11"
+]
+}
+]
+],
+[
+"Start at 3. Jump to 11. How many jumps?",
+{
+"k": "line",
+"lo": 2,
+"hi": 12,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+3,
+4,
+""
+],
+[
+4,
+5,
+""
+],
+[
+5,
+6,
+""
+],
+[
+6,
+7,
+""
+],
+[
+7,
+8,
+""
+],
+[
+8,
+9,
+""
+],
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+]
+],
+"ring": [
+3,
+11
+]
+}
+]
+]
+},
+"keep": [
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+3,
+"3",
+"b"
+],
+[
+8,
+"8",
+"y"
+]
+],
+"top": "11"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"3 + 8 = 11",
+"11 − 3 = 8"
+]
+}
+]
+]
+}
+},
+"d79bb0e36648": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract within 20: think of the add fact</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Think of the add fact. Then subtract.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 548 96\" width=\"548\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"540.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"274.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">13</text><rect x=\"4.0\" y=\"48\" width=\"290.8\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"149.4\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">7</text><rect x=\"294.8\" y=\"48\" width=\"249.2\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"419.4\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg>, so 7 + <span class=\"jbox\" data-an=\"6\"><span class=\"jd\"><span class=\"kd ans\">6</span></span></span> = 13, so 13 − 7 = <span class=\"jbox\" data-an=\"6\"><span class=\"jd\"><span class=\"kd ans\">6</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 7 + 6 = 13 · 13 − 7 = 6</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we subtract 7 from 13.</p><h4>Teaching point</h4><p>13 is the whole and 7 is one part. 7 and 6 make 13, so 13 − 7 = 6.</p><h4>How to do it</h4><ol><li>Think: 7 and what make 13?</li><li>7 + 6 = 13.</li><li>So 13 − 7 = 6.</li></ol><h4>Teacher words</h4><p>“7 and what make 13?”</p><h4>ELL access</h4><p>Students say: “The *add fact* helps. / 7 and what make 13? | 7 + [6] = 13. / So 13 − 7 = [6].”</p><h4>Tier 2-3 access</h4><p>Smaller: 5 − 3 first: 3 and what make 5? Then 13 − 7.</p><h4>Watch for</h4><p>Writing 20 (adds). Response: “13 is the whole. The answer is a part.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 13 cubes: 7 red and the rest yellow.</li><li>Say it: 7 and 6 make 13.</li><li>Take off the 7 red cubes: 6 are left.</li></ol><h5>Visual</h5><ol><li>Draw the bar: 13 on top, 7 and ? below.</li><li>Jump from 7 to 13: 6.</li></ol><h5>Teacher words</h5><p>“7 and 6 make 13, so 13 − 7 = 6.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 13, &quot;parts&quot;: [7, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [7, 13], &quot;jumps&quot;: [[7, 13, &quot;+6&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 13, &quot;parts&quot;: [7, &quot;?&quot;]}]\"></div>",
+"l": "g2-subtract-within-20-think-of-the-add-fact",
+"q": "youdo-0",
+"write": {
+"goal": "We find: 13 − 7 = ?",
+"steps": [
+"The whole is 13. One part is 7.",
+"Think of the add fact: 7 + ? = 13.",
+"7 and what make 13? Count on if you need to.",
+"So 7 + 6 = 13 and 13 − 7 = 6."
+],
+"why": "Adding and subtracting use the same whole and the same parts.",
+"say": [
+"7 and 6 make 13.",
+"So 13 − 7 = 6."
+],
+"answer": "7 + 6 = 13, so 13 − 7 = 6.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put out 13 counters. This is the whole.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+13,
+"b"
+]
+],
+{
+"lab": "13"
+}
+]
+]
+}
+],
+[
+"Take away 7. Move them to one side.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+7,
+"b"
+]
+],
+{
+"lab": "7"
+}
+],
+[
+"cu",
+[
+[
+6,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"7 and what make 13? Count the other part.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+7,
+"b"
+]
+],
+{
+"lab": "7"
+}
+],
+[
+"cu",
+[
+[
+6,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the bar. 13 is the whole. 7 is one part.",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+7,
+"7",
+"b"
+],
+[
+6,
+"?",
+"y"
+]
+],
+"top": "13"
+}
+]
+}
+],
+[
+"Think of the add fact. 7 + ? = 13",
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+7,
+"7",
+"b"
+],
+[
+6,
+"?",
+"y"
+]
+],
+"top": "13"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"7 + ? = 13"
+]
+}
+]
+],
+[
+"Start at 7. Jump to 13. How many jumps?",
+{
+"k": "line",
+"lo": 6,
+"hi": 14,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+7,
+8,
+""
+],
+[
+8,
+9,
+""
+],
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+],
+[
+11,
+12,
+""
+],
+[
+12,
+13,
+""
+]
+],
+"ring": [
+7,
+13
+]
+}
+]
+]
+},
+"keep": [
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+7,
+"7",
+"b"
+],
+[
+6,
+"6",
+"y"
+]
+],
+"top": "13"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"7 + 6 = 13",
+"13 − 7 = 6"
+]
+}
+]
+]
+}
+},
+"66af04d66c2e": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Addition - add together</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">6 red. 2 yellow. Find the whole.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 208 88\" width=\"208\" height=\"88\"><rect x=\"4\" y=\"4\" width=\"40\" height=\"40\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect><circle cx=\"24.0\" cy=\"24.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"></circle><rect x=\"44\" y=\"4\" width=\"40\" height=\"40\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect><circle cx=\"64.0\" cy=\"24.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"></circle><rect x=\"84\" y=\"4\" width=\"40\" height=\"40\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect><circle cx=\"104.0\" cy=\"24.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"></circle><rect x=\"124\" y=\"4\" width=\"40\" height=\"40\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect><circle cx=\"144.0\" cy=\"24.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"></circle><rect x=\"164\" y=\"4\" width=\"40\" height=\"40\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect><circle cx=\"184.0\" cy=\"24.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"></circle><rect x=\"4\" y=\"44\" width=\"40\" height=\"40\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect><circle cx=\"24.0\" cy=\"64.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"></circle><rect x=\"44\" y=\"44\" width=\"40\" height=\"40\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect><circle cx=\"64.0\" cy=\"64.0\" r=\"14.8\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.5\"></circle><rect x=\"84\" y=\"44\" width=\"40\" height=\"40\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect><circle cx=\"104.0\" cy=\"64.0\" r=\"14.8\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.5\"></circle><rect x=\"124\" y=\"44\" width=\"40\" height=\"40\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect><rect x=\"164\" y=\"44\" width=\"40\" height=\"40\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect></svg></div><div class=\"frame\">6 + 2 = <span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 8. 6 + 2 = 8</div></section>",
+"card": "<h4>Teaching point</h4><p>Combine 2 parts and write the whole.</p><h4>How to do it</h4><ol><li>Count the red: 6.</li><li>Count on the yellow: 7, 8.</li><li>Write 8.</li></ol><h4>ELL access</h4><p>Students say: “I *count on* / from 6. | 6 + 2 = [8].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 6 counters of one color and 2 of another on a ten frame.</li><li>Count one part, then the other part.</li><li>Count them all.</li></ol><h5>Visual</h5><ol><li>Point to the 6 red counters on the slide.</li><li>Point to the 2 yellow counters.</li><li>Count all.</li></ol><h5>Teacher words</h5><p>“The parts are 6 and 2. Together they make the whole: 8 counters.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 6, &quot;count2&quot;: 2}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [6, 2], &quot;answer&quot;: 8}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [6, 2]}]\"></div>",
+"l": "k-addition-add-together",
+"q": "exit-0",
+"write": {
+"answer": "6 + 2 = 8.",
+"goal": "We find: 6 + 2.",
+"say": [
+"The parts are 6 and 2.",
+"Count on from 6.",
+"The whole is 8."
+],
+"steps": [
+"The parts are 6 and 2.",
+"Start at 6. Count on 2. || 7, 8.",
+"So 6 + 2 = 8. The whole is 8."
+],
+"why": "The whole is both parts together: 6 and 2 make 8."
+}
+},
+"0687a9a06156": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Complements to 100</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ The whole is 100. One part is 11. Find the other part.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 388 100\" width=\"388\" height=\"100\"><rect x=\"4.0\" y=\"4\" width=\"380.0\" height=\"46\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"194.0\" y=\"35.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">100</text><rect x=\"4.0\" y=\"50\" width=\"41.8\" height=\"46\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"24.9\" y=\"81.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">11</text><rect x=\"45.8\" y=\"50\" width=\"338.2\" height=\"46\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"214.9\" y=\"81.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><div class=\"frame\">11 + <span class=\"jbox\" data-an=\"89\"><span class=\"jd\"><span class=\"kd ans\">89</span></span></span> = 100</div><div class=\"answer\" hidden=\"\">Answer: 89</div></section>",
+"card": "<h4>Teaching point</h4><p>The 2 parts make 100. Jump from 11 to the next ten, then jump to 100.</p><h4>How to do it</h4><ol><li>11 to 20 is 9.</li><li>20 to 100 is 80.</li><li>9 + 80 = 89. Write 89.</li></ol><h4>ELL access</h4><p>Students say: “The *next ten* is 20. | 11 + [9] = 20. / 20 + [80] = 100. / 11 and [89] make 100.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 11: 1 rod and 1 cube.</li><li>Add cubes to make the next ten.</li><li>Add rods to make 10 rods.</li><li>Count the cubes and rods you added.</li></ol><h5>Visual</h5><ol><li>Draw a number line: 11, 20, 100.</li><li>Jump to 20, then to 100.</li><li>Add the 2 jumps.</li></ol><h5>Teacher words</h5><p>“Go to the next ten first. Then go to 100.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 11, 20, 100], &quot;jumps&quot;: [[11, 20, &quot;+9&quot;], [20, 100, &quot;+80&quot;]]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 100, &quot;b&quot;: 11, &quot;op&quot;: &quot;-&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 100, &quot;parts&quot;: [11, &quot;?&quot;], &quot;answer&quot;: 89}]\"></div>",
+"l": "g2-complements-to-100",
+"q": "youdo-0",
+"write": {
+"answer": "11 + 89 = 100.",
+"goal": "We find: the number that goes with 11 to make 100.",
+"pic": {
+"make": [
+[
+"Build 11 with base ten: 1 rod and 1 cube.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+1,
+1,
+{
+"lab": "11"
+}
+]
+]
+}
+],
+[
+"Add cubes until you have 10 cubes. How many do you add?",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+1,
+1,
+{
+"a": [
+0,
+0,
+9
+],
+"lab": "11 + ?"
+}
+]
+]
+}
+],
+[
+"You add 9. Exchange 10 cubes for 1 rod. Now you have 2 rods. That is 20.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+2,
+0,
+{
+"lab": "20"
+}
+]
+]
+}
+],
+[
+"10 rods make 100. Add rods until you have 10. Count the rods and cubes you added.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+2,
+0,
+{
+"a": [
+0,
+8,
+0
+],
+"lab": "100"
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the bar. The whole is 100. One part is 11. How big is the other part?",
+{
+"k": "own",
+"marks": [
+[
+"path",
+"M45.8,50 H384 V96 H45.8 Z",
+"r"
+]
+]
+}
+],
+[
+"Look at the line near 11. The next ten is 20. How big is the jump from 11 to 20?",
+{
+"hi": 20,
+"jumps": [
+[
+11,
+20,
+"?"
+]
+],
+"k": "line",
+"lab": [
+11,
+20
+],
+"lo": 10,
+"step": 1
+}
+],
+[
+"The jump is 9. Now draw the line up to 100. How big is the jump from 20 to 100?",
+{
+"at": [
+0,
+20,
+100
+],
+"jumps": [
+[
+0,
+1,
+"+9"
+],
+[
+1,
+2,
+"?"
+]
+],
+"k": "open",
+"stops": [
+"11",
+"20",
+"100"
+]
+}
+],
+[
+"20 to 100 is 8 tens. That is 80. So add the 2 jumps to find the other part.",
+[
+{
+"at": [
+0,
+20,
+100
+],
+"jumps": [
+[
+0,
+1,
+"+9"
+],
+[
+1,
+2,
+"+80"
+]
+],
+"k": "open",
+"stops": [
+"11",
+"20",
+"100"
+]
+},
+{
+"k": "eq",
+"rows": [
+"9 + 80 = ?"
+]
+}
+]
+]
+],
+"write": [
+{
+"at": [
+0,
+20,
+100
+],
+"jumps": [],
+"k": "open",
+"stops": [
+"11",
+"20",
+"100"
+]
+},
+{
+"at": [
+0,
+20,
+100
+],
+"jumps": [
+[
+0,
+1,
+"+9"
+]
+],
+"k": "open",
+"stops": [
+"11",
+"20",
+"100"
+]
+},
+{
+"at": [
+0,
+20,
+100
+],
+"jumps": [
+[
+0,
+1,
+"+9"
+],
+[
+1,
+2,
+"+80"
+]
+],
+"k": "open",
+"stops": [
+"11",
+"20",
+"100"
+]
+},
+[
+{
+"at": [
+0,
+20,
+100
+],
+"jumps": [
+[
+0,
+1,
+"+9"
+],
+[
+1,
+2,
+"+80"
+]
+],
+"k": "open",
+"stops": [
+"11",
+"20",
+"100"
+]
+},
+{
+"k": "eq",
+"rows": [
+"9 + 80 = 89"
+]
+}
+],
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+11,
+"11",
+"b"
+],
+[
+89,
+"89",
+"g"
+]
+],
+"top": "100"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"11 + 89 = 100"
+]
+}
+]
+]
+},
+"say": [
+"11 and 9 make 20.",
+"20 and 80 make 100.",
+"11 + 89 = 100."
+],
+"steps": [
+"Start at 11. The next ten is 20.",
+"Jump to 20: 11 + 9 = 20.",
+"Jump to 100: 20 + 80 = 100.",
+"Add the 2 jumps: 9 + 80 = 89.",
+"So 11 + 89 = 100."
+],
+"why": "Two numbers that make 100 are complements to 100. The 2 jumps together are the missing part."
+}
+},
+"69853202dd83": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract 1s across a 10</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Complete.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 440 236\" width=\"440\" height=\"236\"><line x1=\"12\" y1=\"159\" x2=\"428\" y2=\"159\" stroke=\"#222\" stroke-width=\"3.2\"></line><line x1=\"34.0\" y1=\"147\" x2=\"34.0\" y2=\"171\" stroke=\"#222\" stroke-width=\"2.6\"></line><rect x=\"6\" y=\"182\" width=\"56\" height=\"44\" rx=\"4\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"></rect><line x1=\"96.0\" y1=\"147\" x2=\"96.0\" y2=\"171\" stroke=\"#222\" stroke-width=\"2.6\"></line><text x=\"96.0\" y=\"215.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">78</text><line x1=\"158.0\" y1=\"147\" x2=\"158.0\" y2=\"171\" stroke=\"#222\" stroke-width=\"2.6\"></line><text x=\"158.0\" y=\"215.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">79</text><line x1=\"220.0\" y1=\"147\" x2=\"220.0\" y2=\"171\" stroke=\"#222\" stroke-width=\"2.6\"></line><text x=\"220.0\" y=\"215.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">80</text><line x1=\"282.0\" y1=\"147\" x2=\"282.0\" y2=\"171\" stroke=\"#222\" stroke-width=\"2.6\"></line><text x=\"282.0\" y=\"215.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">81</text><line x1=\"344.0\" y1=\"147\" x2=\"344.0\" y2=\"171\" stroke=\"#222\" stroke-width=\"2.6\"></line><text x=\"344.0\" y=\"215.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">82</text><line x1=\"406.0\" y1=\"147\" x2=\"406.0\" y2=\"171\" stroke=\"#222\" stroke-width=\"2.6\"></line><text x=\"406.0\" y=\"215.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">83</text><path d=\"M406.0,153 Q313.0,-31.0 220.0,153\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"3.4\"></path><polygon points=\"220.0,155 233.0,144 223.0,140\" fill=\"#e07b00\"></polygon><text x=\"313.0\" y=\"50.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#e07b00\" text-anchor=\"middle\">−3</text><path d=\"M220.0,153 Q127.0,-31.0 34.0,153\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"3.4\"></path><polygon points=\"34.0,155 47.0,144 37.0,140\" fill=\"#e07b00\"></polygon><text x=\"127.0\" y=\"50.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#e07b00\" text-anchor=\"middle\">−3</text></svg></div><div class=\"frame\">83 − 6 = <span class=\"jbox\" data-an=\"77\"><span class=\"jd\"><span class=\"kd ans\">77</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 77</div></section>",
+"card": "<h4>Teaching point</h4><p>6 is 3 and 3. Jump to 80, then to 77.</p><h4>How to do it</h4><ol><li>6 is 3 and 3.</li><li>83 − 3 = 80.</li><li>80 − 3 = 77.</li><li>83 − 6 = 77.</li></ol><h4>ELL access</h4><p>Students say: “I jump back / to the *ten* first. / 6 is 3 and 3. | 83 − 3 = [80]. / 80 − 3 = [77]. / 83 − 6 = [77].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 83: 8 rods and 3 cubes.</li><li>Take away 3 cubes: 80 are left.</li><li>Exchange 1 rod for 10 cubes.</li><li>Take away 3 more cubes. Count what is left.</li></ol><h5>Visual</h5><ol><li>Point to 83 on the number line.</li><li>Jump back 3 to 80.</li><li>Jump back 3 more.</li><li>Read the number where you land.</li></ol><h5>Teacher words</h5><p>“6 is 3 and 3. First jump back to 80.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 75, &quot;to&quot;: 85, &quot;step&quot;: 1, &quot;labels&quot;: [75, 80, 83], &quot;jumps&quot;: [[83, 80, &quot;−3&quot;], [80, 77, &quot;−3&quot;]]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 83, &quot;b&quot;: 6, &quot;op&quot;: &quot;-&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 83, &quot;b&quot;: 6, &quot;mode&quot;: &quot;steps&quot;}]\"></div>",
+"l": "g2-subtract-1s-across-a-10",
+"q": "youdo-0",
+"write": {
+"answer": "83 − 6 = 77.",
+"goal": "We find: 83 − 6.",
+"keep": [
+{
+"k": "own",
+"marks": [
+[
+"ring",
+373.0,
+181.0,
+66,
+46
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"6 = 3 + 3"
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"ring",
+280.0,
+16.0,
+66,
+46
+],
+[
+"ring",
+187.0,
+181.0,
+66,
+46
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"ring",
+94.0,
+16.0,
+66,
+46
+],
+[
+"t",
+34.0,
+204.0,
+"77",
+"b",
+26
+]
+]
+},
+[
+{
+"h": 190,
+"k": "own",
+"marks": [
+[
+"t",
+34.0,
+204.0,
+"77",
+"b",
+26
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"83 − 6 = 77"
+]
+}
+]
+],
+"pic": {
+"first": true,
+"make": [
+[
+"Build 83: 8 rods and 3 cubes.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+8,
+3,
+{}
+]
+]
+}
+],
+[
+"We take away 6. First take the 3 cubes. That is −3.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+8,
+3,
+{
+"x": [
+0,
+0,
+3
+]
+}
+]
+]
+}
+],
+[
+"Now there are 80. We need 3 more cubes. Exchange 1 rod for 10 cubes.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+7,
+10,
+{}
+]
+]
+}
+],
+[
+"Take away 3 more cubes. How many are left?",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+7,
+10,
+{
+"x": [
+0,
+0,
+3
+]
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Start at 83 on the number line. Look at the first jump.",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+373.0,
+181.0,
+66,
+46
+],
+[
+"ring",
+280.0,
+16.0,
+66,
+46
+]
+]
+}
+],
+[
+"It jumps back 3. Where does it land?",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+187.0,
+181.0,
+66,
+46
+]
+]
+}
+],
+[
+"83 − 3 = 80. Now look at the next jump. It is 3 more.",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+94.0,
+16.0,
+66,
+46
+]
+]
+}
+],
+[
+"3 and 3 make 6. Where do we land now?",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+3.0,
+179.0,
+62.0,
+50.0
+]
+]
+}
+]
+]
+},
+"say": [
+"6 is 3 and 3.",
+"83 − 3 = 80.",
+"80 − 3 = 77.",
+"83 − 6 = 77."
+],
+"steps": [
+"Start at 83 on the number line.",
+"Split 6. || 6 is 3 and 3.",
+"Jump back 3 to the ten: 83 − 3 = 80.",
+"Jump back 3 more: 80 − 3 = 77.",
+"So 83 − 6 = 77."
+],
+"why": "Jump to the ten first. It splits 6 into 2 easy jumps."
+}
+},
+"ef3ca60c318a": {
+"l": "g2-partition-numbers-to-100",
+"q": "youdo-7"
+},
+"77e440e953f0": {
+"l": "k-near-doubles",
+"q": "youdo-4"
+},
+"1f3b5e8ad336": {
+"l": "k-near-doubles",
+"q": "youdo-4"
+},
+"a9ef52034924": {
+"l": "g1-subtract-two-2-digit-numbers-across-a-10",
+"q": "exit-0"
+},
+"944be3f2149b": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add two numbers (no exchange)</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Work out 355 + 442.</div><div class=\"frame\">355 + 442 = <span class=\"jbox\" data-an=\"797\"><span class=\"jd\"><span class=\"kd ans\">797</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 797</div></section>",
+"card": "<h4>Teaching point</h4><p>Line up the places. Add each column, ones first. No column makes 10, so there is no exchange.</p><h4>How to do it</h4><ol><li>Ones: 5 + 2 = 7.</li><li>Tens: 5 + 4 = 9.</li><li>Hundreds: 3 + 4 = 7.</li><li>Read 797.</li></ol><h4>ELL access</h4><p>Students say: “Ones under ones, / *tens under tens*. | [7] ones, [9] tens, / [7] hundreds. / 355 + 442 = [797].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 355 and 442 with flats, rods and cubes.</li><li>Push the cubes together. Then the rods. Then the flats.</li><li>Count the flats, rods and cubes.</li></ol><h5>Visual</h5><ol><li>Draw 355 and 442 as flats, rods and cubes.</li><li>Count each column.</li></ol><h5>Teacher words</h5><p>“Each column on its own. Ones first.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 355, &quot;b&quot;: 442, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 355, &quot;b&quot;: 442}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 355}]\"></div>",
+"l": "g2-add-two-numbers-no-exchange",
+"q": "exit-0",
+"write": {
+"answer": "355 + 442 = 797.",
+"goal": "We find: 355 + 442 = ?",
+"keep": [
+{
+"ans": "",
+"heads": true,
+"k": "col",
+"op": "+",
+"rows": [
+"355",
+"442"
+]
+},
+{
+"ans": "__?",
+"heads": true,
+"hi": [
+0
+],
+"k": "col",
+"op": "+",
+"rows": [
+"355",
+"442"
+]
+},
+{
+"ans": "_?7",
+"heads": true,
+"hi": [
+1
+],
+"k": "col",
+"op": "+",
+"rows": [
+"355",
+"442"
+]
+},
+{
+"ans": "?97",
+"heads": true,
+"hi": [
+2
+],
+"k": "col",
+"op": "+",
+"rows": [
+"355",
+"442"
+]
+},
+{
+"ans": "797",
+"heads": true,
+"k": "col",
+"op": "+",
+"rows": [
+"355",
+"442"
+]
+}
+],
+"say": [
+"Ones first.",
+"Then tens, then hundreds.",
+"355 + 442 = 797."
+],
+"steps": [
+"Write 355 over 442. Line up the ones.",
+"Ones: 5 + 2 = 7.",
+"Tens: 5 + 4 = 9.",
+"Hundreds: 3 + 4 = 7.",
+"So 355 + 442 = 797."
+],
+"why": "We add ones to ones, tens to tens and hundreds to hundreds."
+}
+},
+"1230172e857a": {
+"l": "g2-add-and-subtract-10s",
+"q": "youdo-2"
+},
+"036fa63a8141": {
+"l": "g2-number-line-to-1000",
+"q": "youdo-2"
+},
+"d309db318456": {
+"l": "g2-add-2-digit-and-3-digit-numbers",
+"q": "youdo-0"
+},
+"f6d8de9e1296": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Estimate answers</small></div><b class=\"badge pb\">3</b><div class=\"prompt\">★★ Estimate 705 − 194. Then work it out exactly.</div><div class=\"frame\">Estimate:<span class=\"jbox\" data-an=\"700\"><span class=\"jd\"><span class=\"kd ans\">700</span></span></span> − <span class=\"jbox\" data-an=\"200\"><span class=\"jd\"><span class=\"kd ans\">200</span></span></span> = <span class=\"jbox\" data-an=\"500\"><span class=\"jd\"><span class=\"kd ans\">500</span></span></span><br>Exact:705 − 194 = <span class=\"jbox\" data-an=\"511\"><span class=\"jd\"><span class=\"kd ans\">511</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 700 − 200 = 500 · Exact: 511</div></section>",
+"card": "<h4>Teaching point</h4><p>Estimate with close hundreds first. Then exchange 1 hundred to work it out exactly.</p><h4>How to do it</h4><ol><li>705 is close to 700. 194 is close to 200.</li><li>700 − 200 = 500.</li><li>Exchange 1 hundred for 10 tens.</li><li>Subtract: 5 − 4 = 1, 10 − 9 = 1, 6 − 1 = 5.</li><li>511 is close to 500.</li></ol><h4>ELL access</h4><p>Students say: “705 is *close to* [700]. / 194 is close to [200]. | [700] − [200] = [500]. / Exact: 705 − 194 = [511].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 705: 7 flats and 5 cubes.</li><li>Exchange 1 flat for 10 rods.</li><li>Take away 4 cubes, 9 rods and 1 flat.</li><li>Count what is left.</li></ol><h5>Visual</h5><ol><li>Draw 2 lines: 700 to 800 and 100 to 200.</li><li>Mark 705 and 194.</li><li>Write the closest hundred for each.</li><li>Subtract the 2 hundreds.</li></ol><h5>Teacher words</h5><p>“Estimate first. Is the exact answer close to it?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;rounding&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 705, &quot;b&quot;: 194}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 705, &quot;b&quot;: 194, &quot;op&quot;: &quot;-&quot;}]\"></div>",
+"l": "g2-estimate-answers",
+"q": "youdo-2",
+"write": {
+"answer": "Estimate: 700 − 200 = 500. Exact: 705 − 194 = 511.",
+"goal": "We find: an estimate and the exact answer for 705 − 194.",
+"pic": {
+"make": [
+[
+"Build 705: 7 flats and 5 cubes. There are 0 rods.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+7,
+0,
+5,
+{
+"lab": "705"
+}
+]
+]
+}
+],
+[
+"Take away 4 cubes. How many cubes are left?",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+7,
+0,
+5,
+{
+"x": [
+0,
+0,
+4
+]
+}
+]
+]
+}
+],
+[
+"Now take away 9 rods. There are no rods! Exchange 1 flat for 10 rods.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+6,
+10,
+1
+]
+]
+}
+],
+[
+"Take away 9 rods and 1 flat. Count what is left.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+6,
+10,
+1,
+{
+"x": [
+1,
+9,
+0
+]
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Mark 705 on a line from 700 to 800. Which hundred is it closer to?",
+{
+"hi": 800,
+"k": "line",
+"lab": [
+700,
+750,
+800
+],
+"lo": 700,
+"pts": [
+[
+705,
+"705",
+"o"
+]
+],
+"step": 10
+}
+],
+[
+"705 is closer to 700. Now mark 194 on a line from 100 to 200. Which hundred is it closer to?",
+{
+"hi": 200,
+"k": "line",
+"lab": [
+100,
+150,
+200
+],
+"lo": 100,
+"pts": [
+[
+194,
+"194",
+"o"
+]
+],
+"step": 10
+}
+],
+[
+"194 is closer to 200. Subtract the 2 close hundreds. This is the estimate.",
+{
+"k": "eq",
+"rows": [
+"700 − 200 = ?"
+]
+}
+],
+[
+"Now work it out exactly. Write 705 − 194 in columns. Ones first. Are there enough tens?",
+{
+"ans": "",
+"heads": true,
+"hi": [
+1
+],
+"k": "col",
+"op": "−",
+"rows": [
+"705",
+"194"
+]
+}
+],
+[
+"0 tens is not enough. Exchange 1 hundred for 10 tens. So subtract each column.",
+{
+"ans": "???",
+"ex": {
+"1": "10",
+"2": "6"
+},
+"heads": true,
+"k": "col",
+"op": "−",
+"rows": [
+"705",
+"194"
+]
+}
+]
+],
+"write": [
+[
+{
+"hi": 800,
+"k": "line",
+"lab": [
+700,
+750,
+800
+],
+"lo": 700,
+"pts": [
+[
+705,
+"705",
+"o"
+]
+],
+"step": 10
+},
+{
+"hi": 200,
+"k": "line",
+"lab": [
+100,
+150,
+200
+],
+"lo": 100,
+"pts": [
+[
+194,
+"194",
+"o"
+]
+],
+"step": 10
+}
+],
+{
+"k": "eq",
+"rows": [
+"700 − 200 = 500"
+]
+},
+{
+"ans": "__1",
+"heads": true,
+"hi": [
+0
+],
+"k": "col",
+"op": "−",
+"rows": [
+"705",
+"194"
+]
+},
+{
+"ans": "__1",
+"ex": {
+"1": "10",
+"2": "6"
+},
+"heads": true,
+"hi": [
+1
+],
+"k": "col",
+"op": "−",
+"rows": [
+"705",
+"194"
+]
+},
+{
+"ans": "511",
+"ex": {
+"1": "10",
+"2": "6"
+},
+"heads": true,
+"k": "col",
+"op": "−",
+"rows": [
+"705",
+"194"
+]
+},
+[
+{
+"ans": "511",
+"ex": {
+"1": "10",
+"2": "6"
+},
+"heads": true,
+"k": "col",
+"op": "−",
+"rows": [
+"705",
+"194"
+]
+},
+{
+"k": "eq",
+"rows": [
+"Estimate: 500"
+]
+}
+]
+]
+},
+"say": [
+"Estimate: 700 − 200 = 500.",
+"Exact: exchange 1 hundred.",
+"705 − 194 = 511.",
+"511 is close to 500."
+],
+"steps": [
+"705 is close to 700. 194 is close to 200.",
+"Estimate: 700 − 200 = 500.",
+"Ones: 5 − 4 = 1.",
+"There are 0 tens. Exchange 1 hundred for 10 tens.",
+"Tens: 10 − 9 = 1. Hundreds: 6 − 1 = 5.",
+"So the estimate is 500. The exact answer is 511."
+],
+"why": "The estimate uses easy hundreds, so it tells us if the exact answer makes sense."
+}
+},
+"fe806a1fe95d": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add and subtract 1s</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★★ Start at 186. Count back 4. Where do you end?</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 900 190\" width=\"900\" height=\"190\"><line x1=\"24.0\" y1=\"114\" x2=\"876.0\" y2=\"114\" stroke=\"#222\" stroke-width=\"3.4\"></line><polygon points=\"884.0,114 870.0,106 870.0,122\" fill=\"#222\"></polygon><polygon points=\"16.0,114 30.0,106 30.0,122\" fill=\"#222\"></polygon><line x1=\"46.0\" y1=\"98\" x2=\"46.0\" y2=\"130\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"46.0\" y=\"176.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">180</text><line x1=\"126.8\" y1=\"98\" x2=\"126.8\" y2=\"130\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"126.8\" y=\"176.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">181</text><line x1=\"207.6\" y1=\"98\" x2=\"207.6\" y2=\"130\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"207.6\" y=\"176.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">182</text><line x1=\"288.4\" y1=\"98\" x2=\"288.4\" y2=\"130\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"288.4\" y=\"176.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">183</text><line x1=\"369.2\" y1=\"98\" x2=\"369.2\" y2=\"130\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"369.2\" y=\"176.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">184</text><line x1=\"450.0\" y1=\"98\" x2=\"450.0\" y2=\"130\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"450.0\" y=\"176.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">185</text><line x1=\"530.8\" y1=\"98\" x2=\"530.8\" y2=\"130\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"530.8\" y=\"176.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">186</text><line x1=\"611.6\" y1=\"98\" x2=\"611.6\" y2=\"130\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"611.6\" y=\"176.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">187</text><line x1=\"692.4\" y1=\"98\" x2=\"692.4\" y2=\"130\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"692.4\" y=\"176.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">188</text><line x1=\"773.2\" y1=\"98\" x2=\"773.2\" y2=\"130\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"773.2\" y=\"176.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">189</text><line x1=\"854.0\" y1=\"98\" x2=\"854.0\" y2=\"130\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"854.0\" y=\"176.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">190</text><line x1=\"530.8\" y1=\"64\" x2=\"530.8\" y2=\"102\" stroke=\"#d62828\" stroke-width=\"4\"></line><polygon points=\"530.8,108 521.8,92 539.8,92\" fill=\"#d62828\"></polygon><text x=\"530.8\" y=\"56.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">start</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"182\"><span class=\"jd\"><span class=\"kd ans\">182</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 182</div></section>",
+"card": "<h4>Teaching point</h4><p>Start at 186. Count back 4: 185, 184, 183, 182.</p><h4>How to do it</h4><ol><li>Start at 186.</li><li>Count back 4: 185, 184, 183, 182.</li><li>You end on 182.</li></ol><h4>ELL access</h4><p>Students say: “Each jump back / is *1 less*. | 185, 184, 183, [182]. / I end on [182].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 186 on your desk number line, 180 to 190.</li><li>Move the counter back 1 jump at a time.</li><li>Stop after 4 jumps.</li><li>Read the number.</li></ol><h5>Visual</h5><ol><li>Point to start at 186 on the line.</li><li>Jump back 4 times.</li><li>Write where you land.</li></ol><h5>Teacher words</h5><p>“Count back: each jump is 1 less.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 180, &quot;to&quot;: 190, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[186, 185, &quot;&quot;], [185, 184, &quot;&quot;], [184, 183, &quot;&quot;], [183, 182, &quot;&quot;]]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 186, &quot;b&quot;: 4, &quot;op&quot;: &quot;-&quot;}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 186, &quot;parts&quot;: [4, &quot;?&quot;]}]\"></div>",
+"l": "g2-add-and-subtract-1s",
+"q": "youdo-4",
+"write": {
+"answer": "I end on 182.",
+"goal": "We find: where we end if we start at 186 and count back 4.",
+"say": [
+"Each jump back is 1 less.",
+"186 − 4 = 182.",
+"I end on 182."
+],
+"steps": [
+"Start at 186.",
+"Each jump back is 1 less. Make 4 jumps.",
+"Say: 185, 184, 183, 182.",
+"So I end on 182."
+],
+"why": "4 jumps back from 186 land on 182."
+}
+},
+"8c1c29efb537": {
+"l": "k-find-and-make-number-bonds-to-20",
+"q": "youdo-0"
+},
+"32203beaa498": {
+"l": "k-find-and-make-number-bonds-to-20",
+"q": "youdo-1"
+},
+"63d6040e39d2": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract two numbers (across a 100)</small></div><b class=\"badge pb\">7</b><div class=\"prompt\">★★ Dana says 325 − 231 is more than 100. Is Dana right? Circle Yes or No.</div><div class=\"frame\">Yes / No<br>325 − 231 = <span class=\"jbox\" data-an=\"94\"><span class=\"jd\"><span class=\"kd ans\">94</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: No. 325 − 231 = 94 (0 hundreds)</div></section>",
+"card": "<h4>Teaching point</h4><p>0 hundreds are left, so 94 is less than 100. Dana is not right.</p><h4>How to do it</h4><ol><li>Ones: 5 − 1 = 4.</li><li>Tens: 2 is less than 3. Exchange 1 hundred for 10 tens.</li><li>Tens: 12 − 3 = 9.</li><li>Hundreds: 2 − 2 = 0.</li><li>So 325 − 231 = 94, less than 100. Circle No.</li></ol><h4>ELL access</h4><p>Students say: “0 hundreds are left, / so it is *less than 100*. | 325 − 231 = [94]. / Dana is [not right].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 325: 3 flats, 2 rods and 5 cubes.</li><li>Exchange 1 flat for 10 rods.</li><li>Take away 2 flats, 3 rods and 1 cube.</li><li>Count what is left.</li></ol><h5>Visual</h5><ol><li>Draw 325 with 3 squares, 2 sticks and 5 dots.</li><li>Break 1 square into 10 sticks.</li><li>Cross out 2 squares, 3 sticks and 1 dot.</li><li>Count what is left.</li></ol><h5>Teacher words</h5><p>“The hundreds: 3 becomes 2 after the exchange. How many are left?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 325, &quot;b&quot;: 231, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 325, &quot;b&quot;: 231, &quot;op&quot;: &quot;-&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 325, &quot;parts&quot;: [231, &quot;?&quot;], &quot;answer&quot;: 94}]\"></div>",
+"l": "g2-subtract-two-numbers-across-a-100",
+"q": "youdo-5",
+"write": {
+"answer": "No, Dana is not right. 325 − 231 = 94.",
+"goal": "We decide: is 325 − 231 more than 100?",
+"keep": [
+{
+"ans": "__?",
+"hi": [
+0
+],
+"k": "col",
+"op": "−",
+"rows": [
+"325",
+"231"
+]
+},
+{
+"ans": "4",
+"ex": {
+"1": "12",
+"2": "2"
+},
+"hi": [
+2,
+1
+],
+"k": "col",
+"op": "−",
+"rows": [
+"325",
+"231"
+]
+},
+{
+"ans": "_?4",
+"ex": {
+"1": "12",
+"2": "2"
+},
+"hi": [
+1
+],
+"k": "col",
+"op": "−",
+"rows": [
+"325",
+"231"
+]
+},
+{
+"ans": "?94",
+"ex": {
+"1": "12",
+"2": "2"
+},
+"hi": [
+2
+],
+"k": "col",
+"op": "−",
+"rows": [
+"325",
+"231"
+]
+},
+{
+"ans": "94",
+"ex": {
+"1": "12",
+"2": "2"
+},
+"hi": [],
+"k": "col",
+"op": "−",
+"rows": [
+"325",
+"231"
+]
+}
+],
+"pic": {
+"first": true,
+"make": [
+[
+"Build 325: 3 flats, 2 rods and 5 cubes.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+3,
+2,
+5,
+{}
+]
+]
+}
+],
+[
+"We need 3 rods. There are only 2. Exchange 1 flat for 10 rods.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+2,
+12,
+5,
+{}
+]
+]
+}
+],
+[
+"Take away 2 flats, 3 rods and 1 cube. How many are left? Are there 100 or more?",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+2,
+12,
+5,
+{
+"x": [
+2,
+3,
+1
+]
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Dana says the answer is more than 100. Let us subtract and check.",
+{
+"k": "eq",
+"rows": [
+"325 − 231 = ?"
+]
+}
+],
+[
+"Write 325 on top and 231 under it, ones under ones.",
+{
+"ans": "",
+"hi": [],
+"k": "col",
+"op": "−",
+"rows": [
+"325",
+"231"
+]
+}
+],
+[
+"Ones: 5 − 1. 5 is enough. Now the tens.",
+{
+"ans": "",
+"hi": [
+0
+],
+"k": "col",
+"op": "−",
+"rows": [
+"325",
+"231"
+]
+}
+],
+[
+"Tens: 2 − 3. Is 2 enough?",
+{
+"ans": "",
+"hi": [
+1
+],
+"k": "col",
+"op": "−",
+"rows": [
+"325",
+"231"
+]
+}
+],
+[
+"Not enough. Exchange 1 hundred for 10 tens. Now there are 12 tens.",
+{
+"ans": "",
+"ex": {
+"1": "12",
+"2": "2"
+},
+"hi": [
+2,
+1
+],
+"k": "col",
+"op": "−",
+"rows": [
+"325",
+"231"
+]
+}
+],
+[
+"Now subtract. Is the answer more than 100?",
+{
+"ans": "?",
+"ex": {
+"1": "12",
+"2": "2"
+},
+"hi": [],
+"k": "col",
+"op": "−",
+"rows": [
+"325",
+"231"
+]
+}
+]
+]
+},
+"say": [
+"Exchange 1 hundred for 10 tens.",
+"5 − 1 = 4.",
+"12 − 3 = 9.",
+"94 is less than 100."
+],
+"steps": [
+"Ones: 5 − 1 = 4.",
+"Tens: 2 is less than 3. Exchange 1 hundred for 10 tens.",
+"Tens: 12 − 3 = 9.",
+"Hundreds: 2 − 2 = 0.",
+"So 325 − 231 = 94, less than 100. Circle No."
+],
+"why": "After the exchange, no hundreds are left. So the answer is less than 100."
+}
+},
+"d43f9d7e5581": {
+"l": "g2-add-1s-across-a-10",
+"q": "youdo-1"
+},
+"f9b8ac6032d4": {
+"l": "g2-make-connections",
+"q": "exit-1"
+},
+"6c0184e86e91": {
+"l": "g2-subtract-two-numbers-across-a-10",
+"q": "exit-0"
+},
+"d06f1bf59c56": {
+"l": "g2-inverse-operations",
+"q": "youdo-2"
+},
+"a92d2330e772": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Find and make number bonds to 20</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Complete the bar model.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308 168\" width=\"308\" height=\"168\" style=\"max-height:none !important;max-width:none !important;width:529.410px;height:288.769px;margin-left:auto !important;margin-right:auto !important;min-height:38.0mm\"><rect x=\"4.0\" y=\"4.0\" width=\"300.0\" height=\"80\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"154.0\" y=\"57.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">20</text><rect x=\"4.0\" y=\"84.0\" width=\"135.0\" height=\"80\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"71.5\" y=\"137.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">9</text><rect x=\"139.0\" y=\"84.0\" width=\"165.0\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"3\"/></svg></div><div class=\"frame\">9 and <span class=\"jbox\" data-an=\"11\"><span class=\"jd\"><span class=\"kd ans\">1</span></span><span class=\"jd\"><span class=\"kd ans\">1</span></span></span> make 20.</div><div class=\"answer\" hidden=\"\">Answer: 11</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we complete a bar model.</p><h4>Teaching point</h4><p>9 + 11 = 20.</p><h4>How to do it</h4><ol><li>The whole is 20 and one part is 9.</li><li>Count on 1 to 10, then 1 more ten to 20.</li><li>1 + 10 = 11, so 9 + 11 = 20.</li></ol><h4>ELL access</h4><p>Students say: “9 needs 1 / to *make 10*. / Then 1 more ten. | 9 + [11] = 20.” Read the problem aloud.</p><h4>Watch for</h4><p>Writing 20 as the part. Response: “20 is the whole. What goes with 9?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 9 red counters on 2 ten frames, filling the top frame first.</li><li>Fill every empty box with yellow counters.</li><li>Count the yellow counters.</li></ol><h5>Visual</h5><ol><li>Point to 20, 9 and the empty box in the bar.</li><li>Draw a number line. Jump from 9 to 10, then from 10 to 20.</li><li>Add the 2 jumps: 1 and 10.</li></ol><h5>Teacher words</h5><p>“20 is 2 full ten frames. The empty boxes show how many more to make 20.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 20, &quot;parts&quot;: [9, &quot;?&quot;]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 9, &quot;frames&quot;: 2, &quot;count2&quot;: 11}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [9, 20], &quot;jumps&quot;: [[9, 10, &quot;+1&quot;], [10, 20, &quot;+10&quot;]]}]\"></div>",
+"l": "k-find-and-make-number-bonds-to-20",
+"q": "exit-1",
+"write": {
+"goal": "We find: 9 and ? make 20",
+"steps": [
+"The whole is 20. One part is 9.",
+"Count on 1 from 9 to 10.",
+"Count on 1 more ten to 20.",
+"1 and 10 make 11.",
+"So 9 and 11 make 20."
+],
+"why": "9 + 1 = 10, then 10 more makes 20. 1 + 10 = 11.",
+"say": [
+"9 needs 1 to make 10.",
+"Then 1 more ten.",
+"9 + 11 = 20."
+],
+"answer": "The missing part is 11.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put 9 red counters on 2 ten frames.",
+{
+"k": "gk",
+"p": [
+[
+"tf",
+9,
+0,
+{
+"f": 2
+}
+]
+]
+}
+],
+[
+"Fill the empty boxes with blue counters. Count them. How many?",
+{
+"k": "gk",
+"p": [
+[
+"tf",
+9,
+11,
+{
+"f": 2
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Point to 20. It is the whole. 9 is one part.",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+9,
+"9",
+"b"
+],
+[
+11,
+"?",
+"y"
+]
+],
+"top": "20"
+}
+]
+}
+],
+[
+"Start at 9. Jump to 10, then to 20. How many is that?",
+{
+"k": "line",
+"lo": 0,
+"hi": 20,
+"step": 1,
+"lab": 5,
+"jumps": [
+[
+9,
+10,
+"+1"
+],
+[
+10,
+20,
+"+10"
+]
+],
+"ring": [
+9,
+20
+]
+}
+]
+]
+}
+}
+},
+"3af43ddd3d51": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Find and make number bonds to 20</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Complete the bar model.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308 168\" width=\"308\" height=\"168\" style=\"max-height:none !important;max-width:none !important;width:536.094px;height:292.415px;margin-left:auto !important;margin-right:auto !important;min-height:38.0mm\"><rect x=\"4.0\" y=\"4.0\" width=\"300.0\" height=\"80\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"154.0\" y=\"57.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">20</text><rect x=\"4.0\" y=\"84.0\" width=\"90.0\" height=\"80\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"49.0\" y=\"137.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text><rect x=\"94.0\" y=\"84.0\" width=\"210.0\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"3\"/></svg></div><div class=\"frame\">6 and <span class=\"jbox\" data-an=\"14\"><span class=\"jd\"><span class=\"kd ans\">1</span></span><span class=\"jd\"><span class=\"kd ans\">4</span></span></span> make 20.</div><div class=\"answer\" hidden=\"\">Answer: 14</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we complete a bar model.</p><h4>Teaching point</h4><p>6 + 14 = 20.</p><h4>How to do it</h4><ol><li>The whole is 20 and one part is 6.</li><li>Count on 4 to 10, then 1 more ten to 20.</li><li>4 + 10 = 14, so 6 + 14 = 20.</li></ol><h4>ELL access</h4><p>Students say: “6 needs 4 / to *make 10*. / Then 1 more ten. | 6 + [14] = 20.” Read the problem aloud.</p><h4>Watch for</h4><p>Writing 20 as the part. Response: “20 is the whole. What goes with 6?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 6 red counters on 2 ten frames, filling the top frame first.</li><li>Fill every empty box with yellow counters.</li><li>Count the yellow counters.</li></ol><h5>Visual</h5><ol><li>Point to 20, 6 and the empty box in the bar.</li><li>Draw a number line. Jump from 6 to 10, then from 10 to 20.</li><li>Add the 2 jumps: 4 and 10.</li></ol><h5>Teacher words</h5><p>“20 is 2 full ten frames. The empty boxes show how many more to make 20.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 20, &quot;parts&quot;: [6, &quot;?&quot;]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 6, &quot;frames&quot;: 2, &quot;count2&quot;: 14}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [6, 20], &quot;jumps&quot;: [[6, 10, &quot;+4&quot;], [10, 20, &quot;+10&quot;]]}]\"></div>",
+"l": "k-find-and-make-number-bonds-to-20",
+"q": "exit-1",
+"write": {
+"goal": "We find: 6 and ? make 20",
+"steps": [
+"The whole is 20. One part is 6.",
+"Count on 4 from 6 to 10.",
+"Count on 1 more ten to 20.",
+"4 and 10 make 14.",
+"So 6 and 14 make 20."
+],
+"why": "6 + 4 = 10, then 10 more makes 20. 4 + 10 = 14.",
+"say": [
+"6 needs 4 to make 10.",
+"Then 1 more ten.",
+"6 + 14 = 20."
+],
+"answer": "The missing part is 14.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put 6 red counters on 2 ten frames.",
+{
+"k": "gk",
+"p": [
+[
+"tf",
+6,
+0,
+{
+"f": 2
+}
+]
+]
+}
+],
+[
+"Fill the empty boxes with blue counters. Count them. How many?",
+{
+"k": "gk",
+"p": [
+[
+"tf",
+6,
+14,
+{
+"f": 2
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Point to 20. It is the whole. 6 is one part.",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+6,
+"6",
+"b"
+],
+[
+14,
+"?",
+"y"
+]
+],
+"top": "20"
+}
+]
+}
+],
+[
+"Start at 6. Jump to 10, then to 20. How many is that?",
+{
+"k": "line",
+"lo": 0,
+"hi": 20,
+"step": 1,
+"lab": 5,
+"jumps": [
+[
+6,
+10,
+"+4"
+],
+[
+10,
+20,
+"+10"
+]
+],
+"ring": [
+6,
+20
+]
+}
+]
+]
+}
+}
+},
+"71573451636b": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add two numbers (no exchange)</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★ Complete the column addition.</div><div class=\"pvis\"><svg data-cell=\"0\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 240 229\" width=\"240\" height=\"229\"><rect x=\"40\" y=\"3\" width=\"54\" height=\"30\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\"></rect><text x=\"67.0\" y=\"24\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">H</text><rect x=\"94\" y=\"3\" width=\"54\" height=\"30\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"></rect><text x=\"121.0\" y=\"24\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">T</text><rect x=\"148\" y=\"3\" width=\"54\" height=\"30\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"></rect><text x=\"175.0\" y=\"24\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">O</text><rect x=\"40\" y=\"33\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"></rect><rect x=\"94\" y=\"33\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"></rect><rect x=\"148\" y=\"33\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"></rect><rect x=\"40\" y=\"87\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"></rect><rect x=\"94\" y=\"87\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"></rect><rect x=\"148\" y=\"87\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"></rect><rect x=\"40\" y=\"141\" width=\"54\" height=\"84\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"></rect><rect x=\"94\" y=\"141\" width=\"54\" height=\"84\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"></rect><rect x=\"148\" y=\"141\" width=\"54\" height=\"84\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"></rect><text x=\"67.0\" y=\"73.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">3</text><text x=\"121.0\" y=\"73.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">7</text><text x=\"175.0\" y=\"73.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">2</text><text x=\"67.0\" y=\"127.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">1</text><text x=\"121.0\" y=\"127.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">0</text><text x=\"175.0\" y=\"127.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">5</text><text x=\"22.0\" y=\"126.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">+</text><line x1=\"34\" y1=\"141\" x2=\"206\" y2=\"141\" stroke=\"#222\" stroke-width=\"3\"></line><rect x=\"48\" y=\"148\" width=\"38\" height=\"40\" rx=\"4\" fill=\"white\" data-cell=\"1\" stroke=\"#555\" stroke-width=\"1.8\"></rect><rect x=\"102\" y=\"148\" width=\"38\" height=\"40\" rx=\"4\" fill=\"white\" data-cell=\"1\" stroke=\"#555\" stroke-width=\"1.8\"></rect><rect x=\"156\" y=\"148\" width=\"38\" height=\"40\" rx=\"4\" fill=\"white\" data-cell=\"1\" stroke=\"#555\" stroke-width=\"1.8\"></rect><line x1=\"34\" y1=\"225\" x2=\"206\" y2=\"225\" stroke=\"#222\" stroke-width=\"3\"></line></svg></div><div class=\"answer\" hidden=\"\">Answer: 477</div></section>",
+"card": "<h4>Teaching point</h4><p>Line up the places. Add each column, ones first. No column makes 10, so there is no exchange.</p><h4>How to do it</h4><ol><li>Ones: 2 + 5 = 7.</li><li>Tens: 7 + 0 = 7.</li><li>Hundreds: 3 + 1 = 4.</li><li>Read 477.</li></ol><h4>ELL access</h4><p>Students say: “Ones under ones, / *tens under tens*. | [7] ones, [7] tens, / [4] hundreds. / 372 + 105 = [477].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 372 and 105 with flats, rods and cubes.</li><li>Push the cubes together. Then the rods. Then the flats.</li><li>Count the flats, rods and cubes.</li></ol><h5>Visual</h5><ol><li>Draw 372 and 105 as flats, rods and cubes.</li><li>Count each column.</li></ol><h5>Teacher words</h5><p>“Each column on its own. Ones first.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 372, &quot;b&quot;: 105, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 372, &quot;b&quot;: 105}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 372}]\"></div>",
+"l": "g2-add-two-numbers-no-exchange",
+"q": "youdo-2",
+"write": {
+"answer": "372 + 105 = 477.",
+"goal": "We find: 372 + 105 = ?",
+"pic": {
+"make": [
+[
+"Build 372 with counters. Build 105 under it.",
+{
+"cnt": [
+{
+"H": 3,
+"O": 2,
+"T": 7
+},
+{
+"H": 1,
+"O": 5
+}
+],
+"cols": "H T O",
+"k": "pv"
+}
+],
+[
+"Push the ones together. Count them.",
+{
+"cnt": [
+{
+"H": 3,
+"O": 7,
+"T": 7
+},
+{
+"H": 1
+}
+],
+"cols": "H T O",
+"hl": [
+"O"
+],
+"k": "pv"
+}
+],
+[
+"Now count the tens. Then count the hundreds. Is there an exchange?",
+{
+"cnt": [
+{
+"H": 3,
+"O": 7,
+"T": 7
+},
+{
+"H": 1
+}
+],
+"cols": "H T O",
+"hl": [
+"H",
+"T"
+],
+"k": "pv"
+}
+]
+],
+"see": [
+[
+"Start with the ones. 2 + 5 = ?",
+{
+"k": "own",
+"marks": [
+[
+"path",
+"M148.0,33.0 H202.0 V141.0 H148.0 Z",
+"r"
+],
+[
+"t",
+175.0,
+168.0,
+"?",
+"r",
+40
+]
+]
+}
+],
+[
+"2 + 5 = 7. Write 7 in the ones.",
+{
+"k": "own",
+"marks": [
+[
+"path",
+"M148.0,33.0 H202.0 V141.0 H148.0 Z",
+"r"
+],
+[
+"t",
+175.0,
+168.0,
+"7",
+"b",
+46
+]
+]
+}
+],
+[
+"Next, the tens. 7 + 0 = ?",
+{
+"k": "own",
+"marks": [
+[
+"path",
+"M94.0,33.0 H148.0 V141.0 H94.0 Z",
+"r"
+],
+[
+"t",
+175.0,
+168.0,
+"7",
+"b",
+46
+],
+[
+"t",
+121.0,
+168.0,
+"?",
+"r",
+40
+]
+]
+}
+],
+[
+"7 + 0 = 7. Write 7 in the tens.",
+{
+"k": "own",
+"marks": [
+[
+"path",
+"M94.0,33.0 H148.0 V141.0 H94.0 Z",
+"r"
+],
+[
+"t",
+175.0,
+168.0,
+"7",
+"b",
+46
+],
+[
+"t",
+121.0,
+168.0,
+"7",
+"b",
+46
+]
+]
+}
+],
+[
+"So add the hundreds. Write the digit. Read the whole number.",
+{
+"k": "own",
+"marks": [
+[
+"path",
+"M40.0,33.0 H94.0 V141.0 H40.0 Z",
+"r"
+],
+[
+"t",
+175.0,
+168.0,
+"7",
+"b",
+46
+],
+[
+"t",
+121.0,
+168.0,
+"7",
+"b",
+46
+],
+[
+"t",
+67.0,
+168.0,
+"?",
+"r",
+40
+]
+]
+}
+]
+],
+"write": [
+{
+"k": "own",
+"marks": [
+[
+"path",
+"M148.0,33.0 H202.0 V141.0 H148.0 Z",
+"r"
+],
+[
+"t",
+175.0,
+168.0,
+"?",
+"r",
+40
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"path",
+"M94.0,33.0 H148.0 V141.0 H94.0 Z",
+"r"
+],
+[
+"t",
+175.0,
+168.0,
+"7",
+"b",
+46
+],
+[
+"t",
+121.0,
+168.0,
+"?",
+"r",
+40
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"path",
+"M40.0,33.0 H94.0 V141.0 H40.0 Z",
+"r"
+],
+[
+"t",
+175.0,
+168.0,
+"7",
+"b",
+46
+],
+[
+"t",
+121.0,
+168.0,
+"7",
+"b",
+46
+],
+[
+"t",
+67.0,
+168.0,
+"?",
+"r",
+40
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"t",
+175.0,
+168.0,
+"7",
+"b",
+46
+],
+[
+"t",
+121.0,
+168.0,
+"7",
+"b",
+46
+],
+[
+"t",
+67.0,
+168.0,
+"4",
+"b",
+46
+]
+]
+}
+]
+},
+"say": [
+"Ones first.",
+"Then tens, then hundreds.",
+"372 + 105 = 477."
+],
+"steps": [
+"Ones: 2 + 5 = 7.",
+"Tens: 7 + 0 = 7.",
+"Hundreds: 3 + 1 = 4.",
+"So 372 + 105 = 477."
+],
+"why": "We add ones to ones, tens to tens and hundreds to hundreds."
+}
 }
 }
