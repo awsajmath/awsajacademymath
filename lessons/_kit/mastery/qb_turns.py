@@ -296,3 +296,22 @@ def g3turn(slug, r):
 LIST = {'k-describe-turns': kturn, 'g1-describe-turns': g1turn, 'g1-describe-movement-and-turns': g1move, 'g1-shape-patterns-with-turns': g1pat, 'g2-turns-and-angles': g2turn, 'g3-understand-angles-as-turns': g3turn}
 def lessons():
     I = index(); return {s: build(s, *f(s, random.Random(s)), I) for s, f in LIST.items()}
+
+# ------------------------------------------------------------------ the skill pages (skill.py): new problems for each type
+def skill_more():
+    A, F, H, L = 'arrow', 'flag', 'house', 'corner shape'
+    return {
+        'k-describe-turns': [[what(A, 0, 1, [1, 2]), what(A, 2, 1, [1, 2]), what(A, 1, 2, [1, 2]), draw(A, 3, 1), draw(A, 0, 2), draw(A, 3, 2), what(A, 3, 2, [1, 2])],
+                             [what(A, 1, 3, [3, 4]), what(A, 1, 4, [3, 4]), what(A, 2, 3, [3, 4]), draw(A, 1, 3), draw(A, 2, 4), draw(A, 2, 3), what(A, 3, 4, [3, 4])],
+                             [choose(F, 2, 2, [0, 1, 3]), choose(H, 0, 1, [3, 1, 2]), choose(F, 0, 3, [1, 2, 3]), draw(F, 0, 1), draw(H, 0, 2), draw(F, 2, 2)]],
+        'g1-describe-turns': [[what(A, 1, 1, [1, 2, 4]), what(F, 0, 3, [2, 3, 4]), what(H, 0, 2, [1, 2, 3]), what(A, 2, 4, [2, 3, 4]), draw(H, 0, 1), draw(F, 0, 2), draw(H, 0, 3), draw(A, 1, 2)],
+                              [direction(A, 2, 1, True), direction(A, 3, 1, False), direction(H, 0, 1, False), direction(F, 0, 1, True), path(A, 0, 1, True), path(A, 0, 1, False), path(A, 2, 1, True)],
+                              [choose(A, 3, 1, [2, 0, 1], True, True), choose(A, 2, 1, [1, 3, 0], False, True), choose(F, 0, 1, [3, 2, 1], True, True), choose(H, 0, 2, [1, 2, 0]), draw(A, 0, 1, True, True), draw(A, 3, 1, False, True), draw(A, 0, 1, False, True)]],
+        'g1-describe-movement-and-turns': [[steps(6, 3, (1, 1), 1, 'F4'), steps(6, 3, (5, 1), 1, 'B3'), steps(6, 4, (2, 3), 2, 'F2'), steps(6, 3, (4, 2), 3, 'F3', draw=True), steps(6, 4, (3, 0), 0, 'F2', draw=True), steps(6, 3, (3, 1), 1, 'B2', draw=True)],
+                                           [lr(3, 'L'), lr(1, 'L'), lr(3, 'R'), lr(0, 'R', draw=True), lr(0, 'L', draw=True), lr(2, 'L', draw=True)],
+                                           [route(6, 4, (1, 1), 1, ['F3', 'L', 'F2']), route(6, 4, (0, 0), 0, ['F2', 'R', 'F5']), route(6, 4, (0, 3), 1, ['F4', 'R', 'F3']), route(6, 4, (0, 3), 1, ['F3', 'R', 'F2'], draw=True), route(6, 4, (5, 0), 0, ['F1', 'L', 'F4'], draw=True)]],
+        'g1-shape-patterns-with-turns': [[pat(A, 2, 1), pat(A, 3, 2), pat(F, 0, 1), pat(H, 0, 2, mode='pick'), pat(A, 2, 1, False), pat(F, 0, 1, mode='pick', n=3)],
+                                         [pat(H, 0, 2, mode='what', n=3), pat(A, 0, 1, mode='what'), pat(A, 1, 2, mode='what'), pat(A, 2, 1, False, mode='what'), pat(H, 0, 1, n=1, nx=3, mode='own'), pat(A, 0, 2, n=1, nx=3, mode='own')],
+                                         [pat(A, 1, 1, n=3, nx=2), pat(A, 1, 2, n=3, nx=2), pat(F, 0, 1, n=3, nx=2), missing(A, 0, 1, True, 3), missing(A, 1, 2, True, 2), missing(F, 0, 1, True, 3)]],
+        'g2-turns-and-angles': [[what(A, 0, 1, [], True, True), what(A, 2, 1, [], False, True), what(H, 0, 1, [], True, True), what(F, 0, 3, [], True, True), draw(A, 0, 1, True, True), draw(A, 3, 1, False, True), draw(A, 0, 3, True, True), draw(A, 2, 1, True, True)], [], []],
+        'g3-understand-angles-as-turns': [[minute(6, 9), minute(6, 12), minute(3, 12), minute(9, 12), minute(12, 9, ra=True), minute(3, 9, ra=True), minute(9, 12, ra=True), minute(12, 6, draw=True), minute(3, 6, draw=True), minute(6, 3, draw=True)], [], []]}
