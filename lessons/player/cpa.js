@@ -499,8 +499,15 @@
   // the shared motion kit (tk/motion.js)
   if (!window.AwsajMotion && document.currentScript) { try { const here = document.currentScript.src, sc = document.createElement('script'); sc.src = here.slice(0, here.lastIndexOf('/') + 1) + 'tk/motion.js'; document.head.appendChild(sc); } catch (e) { } }
   // the problem types' Make it and See it (cpa_types.js), loaded beside this file; not on an MW4K sheet, which has its own steps (it is 5 MB)
-  // AwsajTypesReady: the Steps wait for it (probsteps.js resolve), so a problem opened at once still gets its type's own steps and pictures
-  if (!window.AwsajCPATypes && !(window.LESSON || {}).mwSheet && document.currentScript) { try { const here = document.currentScript.src, sc = document.createElement('script'); sc.src = here.slice(0, here.lastIndexOf('/') + 1) + 'cpa_types.js'; window.AwsajTypesReady = new Promise(ok => { sc.onload = sc.onerror = ok; }); document.head.appendChild(sc); } catch (e) { } }
+  // It is the largest file of the player (1.7 MB squeezed), so it comes after the page is ready (Tim, 25 Dec, audit number 51): on the page's
+  // load, or at once when a problem's Steps need it (AwsajTypesLoad, probsteps.js resolve). AwsajTypesReady: the Steps wait for it, so a
+  // problem opened at once still gets its type's own steps and pictures
+  if (!window.AwsajCPATypes && !(window.LESSON || {}).mwSheet && document.currentScript) { try {
+    const here = document.currentScript.src, src = here.slice(0, here.lastIndexOf('/') + 1) + 'cpa_types.js'; let done, asked = false;
+    window.AwsajTypesReady = new Promise(ok => { done = ok; });
+    window.AwsajTypesLoad = () => { if (!asked) { asked = true; const sc = document.createElement('script'); sc.src = src; sc.onload = sc.onerror = done; document.head.appendChild(sc); } return window.AwsajTypesReady; };
+    if (document.readyState === 'complete') window.AwsajTypesLoad(); else window.addEventListener('load', window.AwsajTypesLoad);
+  } catch (e) { } }
   window.AwsajCPA = { get, forProblem, mode: i => mode(i), boxes: i => boxes(i), STAGES, on: ON, pre: el => ON || /^PK/.test(GRADE) && !window.AWSAJ_CPA_OFF ? pre(el) : null /* PK: only a problem with its own keep pictures */, paintPre, paintWrite, paintKnow, sayOf, pic: null };
 
   let tries = 0;
