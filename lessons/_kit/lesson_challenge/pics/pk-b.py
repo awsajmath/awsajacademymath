@@ -1,6 +1,6 @@
-"""PK4, second half: the pictures and marks of data/pk-b.json (see ../draw.py).
+"""PK4, second half: the pictures and marks of data/pk-b.json (see ../lc_draw.py).
 Children cannot read yet: few, large things. What a child draws is made with the small mark drawings below (m_...)."""
-from draw import *
+from lc_draw import *
 P = {}
 GRASS, WOOD, GREY = '#6fb54a', '#b07a3a', '#9aa3ad'
 BL = '#4a90d9'

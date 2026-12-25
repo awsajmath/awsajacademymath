@@ -924,6 +924,7 @@ MSTEP_RE = re.compile(r"\b(find the change|change\b|altogether|in all|in total|l
 
 
 def is_multistep(p):
+    if p.get('lc'): return False                           # a challenge problem: fit_lines.js gives it its room
     """A problem that needs room to work (teacher, 24 Nov): flagged multistep=True (or work=True), or a word problem
     with 3 or more numbers, or 2 or more numbers and words such as "find the change", "altogether", "how many more"."""
     if p.get('multistep') is not None: return bool(p['multistep'])

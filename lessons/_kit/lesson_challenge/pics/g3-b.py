@@ -1,5 +1,5 @@
-"""Grade 3, second half: the pictures and marks of data/g3-b.json (see ../draw.py)"""
-from draw import *
+"""Grade 3, second half: the pictures and marks of data/g3-b.json (see ../lc_draw.py)"""
+from lc_draw import *
 P = {}
 
 

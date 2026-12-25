@@ -1,5 +1,5 @@
-"""Grade 2, first half: the pictures and marks of data/g2-a.json (see ../draw.py)"""
-from draw import *
+"""Grade 2, first half: the pictures and marks of data/g2-a.json (see ../lc_draw.py)"""
+from lc_draw import *
 P = {}
 HEAD, PALE = '#dbeafa', '#c3c9d2'
 

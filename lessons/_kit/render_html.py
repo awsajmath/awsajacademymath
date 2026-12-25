@@ -739,6 +739,7 @@ def aval_eq(w):
 
 
 def pbody(p):
+    if p.get("lc_body"): return p["lc_body"]          # a challenge problem (lesson_challenge/build.py) has its slide ready
     v = visual(p, "pvis") if (p.get("img") or p.get("svg")) else ""
     if not v and outer_svg(_wk(p)): v = f'<div class="pvis">{outer_svg(_wk(p))}</div>'   # a picture inside the work
     work = plain(mark_choices(_wk(p)))
@@ -855,6 +856,7 @@ def build(L, youdo=None, extra=None, exits=None):
     for i, p in enumerate(L["ido"]): S.append(prob("I Do", i + 1, p))
     for i, p in enumerate(L["wedo"]): S.append(prob("We Do", i + 1, p))
     def yrow(p):                            # the problem itself after the instruction (Tim, 4 Dec)
+        if p.get("lc_body"): return ""
         if p.get("big"): return f'<span class="yw">{esc(p["big"])}</span>'
         w = lines_html(plain(mark_choices(_wk(p)))).replace("<br>", " &nbsp; ")
         if w: return f'<span class="yw">{w}</span>'
@@ -879,7 +881,7 @@ def build(L, youdo=None, extra=None, exits=None):
         nt = teacher_notes(p)
         if i == 0: nt = notes_text("Now you try. Turn to page 3. Start at ★. Go as far as you can.", do="Check every student's first ★ problem within 2 minutes.") + "\n" + nt
         S.append(slide("You Do", bar("You Do", T, "You Do") + f'<b class="badge pb">{i + 1}</b>' + gside(f'<div class="prompt">{esc(st)}{pr}</div>', pbody(p)), nt, p["a"]))
-    items = "".join(f'<li{_yc(r)}><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}{r}</span><span class="a">{esc(p["a"])}</span></li>' for i, p in enumerate(ys) for r in [yrow(p)])
+    items = "".join(f'<li{_yc(r)}><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}{r}</span><span class="a">{esc(p.get("lc_row") or p["a"])}</span></li>' for i, p in enumerate(ys) for r in [yrow(p)])
     S.append(slide("You Do", bar("You Do answers", T, "You Do") + YD_CSS + f'<ol class="ylist ans">{items}</ol>', notes_text(do="Students mark their own work with a colored pen.")))
     def exit_body(p):                       # the exit slide shows the picture (img, svg, or a picture in the work) and the lines
         p = annotated(p)
@@ -912,6 +914,7 @@ def render(L):
             .replace("/*DECKID*/", json.dumps(L["id"] + ("-redrawn" if REDRAW else "")))
             .replace('/*LESSONTOOLS*/["hundred"]', json.dumps(L.get("tools", ["hundred"]))))
     return page
+
 
 if __name__ == "__main__":
     out = sys.argv[1] if len(sys.argv) > 1 else f"{B}/out"

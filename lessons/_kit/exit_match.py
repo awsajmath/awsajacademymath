@@ -199,7 +199,7 @@ def built(q, p, num, kind, wide, R2, G):
     """the printed cell of a new problem, through the same steps as a page of render_sheet2"""
     c = R2.flatten_svgs(R2._tag(R2._plain(p, num) if p.get('big') else R2._cell(p, num, kind), q))
     if wide != full(c): c = re.sub(r' full\b', '', c, count=1) if full(c) else re.sub(r'class="((?:hasgrid |chbot |sidel )?)cell\b', r'class="\1cell full', c, count=1)
-    side = R2.side_lines(c) if wide else None
+    side = R2.side_lines(c) if wide and not p.get('lc') else None        # (a challenge problem: lesson_challenge/fit_lines.js)
     c = R2._num_space(side or R2._answers(c, G, 164 if wide else 84)[0], G, avail=100 if side else 172 if wide else 84, hmax=64 if wide else 60)
     c = R2.RH.stack_fracs(R2.flatten_svgs(R2.flexcells(R2._num_space(c, G, 1, 180))))
     return R2._AB.given_points(R2.left_boxes(R2.lettered_choices(c), G))

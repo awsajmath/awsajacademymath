@@ -3,7 +3,7 @@ Each picture stands twice: empty (as the student gets it) and finished (as Show 
 picture yet, marks that leave the picture, and pictures that are too high."""
 import html as H, json, os, re, subprocess, sys
 B = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [B, os.path.dirname(B)]
-import draw
+import lc_draw as draw
 
 
 def marks_svg(M):

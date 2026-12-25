@@ -172,7 +172,7 @@ class Boxes:
 
 def card_places(a):
     """x, y, w, h of each card"""
-    w = max([64] + [sum(21 if c.isdigit() else 9 if c in ' .,' else 18.5 for c in str(x)) + 24 for x in a]); per = max(1, int(W // (w + 14))); rows = -(-len(a) // per); per = -(-len(a) // rows); o = []
+    w = max([64] + [sum(21 if c.isdigit() else 10 if c in ' .,' else 20.5 for c in str(x)) + (24 if str(x).isdigit() else 34) for x in a]); per = max(1, int(W // (w + 14))); rows = -(-len(a) // per); per = -(-len(a) // rows); o = []
     for i in range(len(a)): r, c = divmod(i, per); m = min(per, len(a) - r * per); o.append(((W - m * w - 14 * (m - 1)) / 2 + c * (w + 14), 3 + r * 96, w, 82))
     return o
 

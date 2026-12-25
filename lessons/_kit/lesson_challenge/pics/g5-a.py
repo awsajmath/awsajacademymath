@@ -1,5 +1,5 @@
-"""Grade 5, first half: the pictures and marks of data/g5-a.json (see ../draw.py)"""
-from draw import *
+"""Grade 5, first half: the pictures and marks of data/g5-a.json (see ../lc_draw.py)"""
+from lc_draw import *
 P = {}
 GRID, LIGHT, DARK = '#b9c0ca', '#a9d8a0', '#2f7d3a'
 

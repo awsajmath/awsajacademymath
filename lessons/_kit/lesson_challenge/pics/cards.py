@@ -1,5 +1,5 @@
-"""Card problems with no answer line: the right cards are ringed or colored (see ../draw.py)"""
-from draw import *
+"""Card problems with no answer line: the right cards are ringed or colored (see ../lc_draw.py)"""
+from lc_draw import *
 P = {}
 for key, a, right, how in [
     ('k-find-a-quarter-of-a-quantity.e', ['8', '10', '12', '14', '16'], ['8', '12', '16'], pick),

@@ -1,5 +1,5 @@
-"""Kindergarten, second half: the pictures and marks of data/k-b.json (see ../draw.py)"""
-from draw import *
+"""Kindergarten, second half: the pictures and marks of data/k-b.json (see ../lc_draw.py)"""
+from lc_draw import *
 P = {}
 FILL = dict(r='#D62828', b='#2F6FD1', g='#3F9B3A', y='#F2C300', o='#F28C28', p='#7C4DBC')      # the same colors as the marks
 GRAY = '#8a93a0'

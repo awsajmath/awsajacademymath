@@ -1,7 +1,7 @@
-"""PK4, first half: the pictures and marks of data/pk-a.json (see ../draw.py). Big and plain: the children are 4 and do not read.
+"""PK4, first half: the pictures and marks of data/pk-a.json (see ../lc_draw.py). Big and plain: the children are 4 and do not read.
 A drawn thing ("item") is a list of (path, kind): fill = the part to color, line = a thin line, eye = a small dot, a color letter = that color.
 art(item) puts it on the empty picture, ink(item, color) draws the same thing as marks, so both always fit."""
-from draw import *
+from lc_draw import *
 P = {}
 HEX = dict(r='#d62828', b='#2f6fd1', g='#3f9b3a', y='#f2c300', o='#f28c28', p='#7c4dbc', w='white', n='#a9713c', k=INK, s='#cfe3f5', e='#c9ccd2')
 sin, cos, pi = math.sin, math.cos, math.pi

@@ -1208,6 +1208,12 @@ _load_defs()
 import extra_new as _XN; _XN.add_items(LESSONS, globals())
 # practice that matches the exit ticket: new numbers for repeated exits, You Do problems on the exit skill (exit_match.py, Tim, 24 Dec)
 import exit_match as _EM; _EM.change(LESSONS, globals())
+# a challenge problem in every lesson, one in You Do and one in Extra Practice (lesson_challenge/build.py, Tim, 25 Dec)
+def _lesson_challenge():
+    import importlib.util, os
+    f = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lesson_challenge', 'build.py')
+    m = importlib.util.spec_from_file_location('lesson_challenge_build', f); mod = importlib.util.module_from_spec(m); m.loader.exec_module(mod); mod.change(LESSONS)
+_lesson_challenge()
 
 
 # ---------- arrowheads (check_arrows.py): every head drawn as a small triangle sits with its tip on the end of its line
