@@ -10,7 +10,7 @@
   {"n": 8, "say": "Each cm is 10 mm, so I count in 10s.", "ask": "How long is the green line in mm?", "look_for": {"right": "40 mm", "mistake": "Writes 4: reads the cm number, not the mm."}},
   {"n": 9, "say": "I count the 10s of mm, then the small marks.", "ask": "How long is the blue line in mm?", "look_for": {"right": "64 mm (60 mm and 4 more)", "mistake": "Writes 6: reads the cm number and skips the 4 small mm."}},
   {"n": 10, "say": "I count to the 10 mark, then count the small marks.", "ask": "What length does arrow A point to?", "look_for": {"right": "15 mm", "mistake": "Writing 1 cm 5 or 1.5."}},
-  {"n": 11, "say": "Find the last 10 mark, then count the small marks.", "ask": "How long is the crayon in mm?", "look_for": {"right": "55 mm", "mistake": "Writes 60: reads the next 10 mark, not the crayon's end."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How long is the crayon in mm?", "look_for": {"right": "Yousef: 55 mm", "mistake": "Aisha: reads the next number, not the end."}},
   {"n": 12, "say": "Count the 10s, then count on the small marks.", "ask": "What do arrows B and C point to?", "look_for": {"right": "B = 4 mm · C = 19 mm", "mistake": "Writes 21 for C: counts one mark past 20, not one back."}},
   {"n": 13, "say": "Look at where the line starts on the ruler.", "ask": "Is Joud right?", "look_for": {"right": "No. It starts at 10 mm, not 0. It is 52 mm long.", "mistake": "Says yes: reads the end, 62, and forgets the line starts at 10."}},
   {"n": 14, "say": "6 cm, then 8 small marks.", "ask": "How long is your line in mm?", "look_for": {"right": "a line from 0 to 68 mm (6 cm and 8 small marks)", "mistake": "Stopping at 8 cm."}},

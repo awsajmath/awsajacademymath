@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Put one X for each amount.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many X marks go above each value?",
    "look_for": {
-    "right": "1/4: 1 X",
-    "mistake": "Puts the X above the wrong fourth."
+    "right": "Aisha: 1/4: 1 X",
+    "mistake": "Saad: puts the X above 1/4."
    }
   },
   {

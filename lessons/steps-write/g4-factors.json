@@ -34,21 +34,22 @@
   "answer": "The factors of 21 are 1, 3, 7 and 21."
  },
  "ido-1": {
-  "goal": "We find: the factor pairs of 28 for the bug.",
+  "goal": "We find: the number with only 2 factors, 20 or 19.",
   "steps": [
-   "Go in order. Start at 1: 1 × 28 = 28.",
-   "Try 2: 2 × 14 = 28.",
-   "3 does not work. Try 4: 4 × 7 = 28.",
-   "5 and 6 do not work. 7 is in a pair already. Stop.",
-   "So the bug shows 1 × 28, 2 × 14 and 4 × 7."
+   "20: start at 1. 1 × 20, 2 × 10 and 4 × 5 work.",
+   "19: start at 1. 1 × 19 = 19.",
+   "Try 2 rows of 19, then 3 rows and 4 rows. Counters are left over.",
+   "No other number works for 19.",
+   "So 19 has only 2 factors: 1 and 19."
   ],
-  "why": "1 × 28, 2 × 14 and 4 × 7 each make 28. Every other number leaves a remainder.",
+  "why": "1 and the number itself are always factors. 19 makes only 1 row.",
   "say": [
-   "Go in order from 1.",
-   "Stop when the pairs repeat.",
-   "28 has 6 factors."
+   "Start at 1.",
+   "1 × 19 is the only pair.",
+   "19 has 2 factors: 1 and 19."
   ],
-  "answer": "The factors of 28 are 1, 2, 4, 7, 14 and 28."
+  "answer": "19 has only 2 factors: 1 and 19.",
+  "pic": {"first": 1, "make": [["Take 20 counters. Make equal rows. 4 rows of 5 work.", {"k": "arr", "r": 4, "c": 5, "as": "dot", "top": "5", "side": "4"}], ["2 rows of 10 work too. Now take 19 counters. Do 2 equal rows work?", {"k": "arr", "r": 2, "c": 10, "as": "dot", "on": 19}], ["No. 1 place is empty. Try 3 rows and 4 rows of 19.", [{"k": "arr", "r": 3, "c": 7, "as": "dot", "on": 19}, {"k": "arr", "r": 4, "c": 5, "as": "dot", "on": 19}]], ["They do not work. Which rows work for 19?", {"k": "arr", "r": 1, "c": 19, "as": "dot", "top": "19", "side": "1"}]], "see": [["Draw 20 dots in equal rows: 1 × 20, 2 × 10 and 4 × 5.", [{"k": "arr", "r": 1, "c": 20, "as": "dot", "top": "1 × 20"}, {"k": "arr", "r": 4, "c": 5, "as": "dot", "top": "4 × 5"}]], ["Write each pair in the bug for 20. Then draw 19 dots in 1 row.", {"k": "arr", "r": 1, "c": 19, "as": "dot", "top": "19", "side": "1"}], ["Try 2, 3 and 4 rows of 19. Are all the rows full?", [{"k": "arr", "r": 2, "c": 10, "as": "dot", "on": 19}, {"k": "arr", "r": 4, "c": 5, "as": "dot", "on": 19}]], ["No. So how many pairs go in the bug for 19?", [{"k": "arr", "r": 1, "c": 19, "as": "dot", "top": "19", "side": "1"}, {"k": "eq", "rows": ["? × ? = 19"]}]]], "write": [[{"k": "arr", "r": 2, "c": 10, "as": "dot", "top": "2 × 10"}, {"k": "arr", "r": 4, "c": 5, "as": "dot", "top": "4 × 5"}], {"k": "arr", "r": 1, "c": 19, "as": "dot", "top": "19", "side": "1"}, [{"k": "arr", "r": 2, "c": 10, "as": "dot", "on": 19}, {"k": "arr", "r": 4, "c": 5, "as": "dot", "on": 19}], [{"k": "arr", "r": 1, "c": 19, "as": "dot", "top": "19", "side": "1"}, {"k": "eq", "rows": ["19 = 1 × 19"]}], [{"k": "arr", "r": 1, "c": 19, "as": "dot", "top": "19", "side": "1"}, {"k": "eq", "rows": ["factors of 19: 1 and 19"]}]]}
  },
  "ido-2": {
   "goal": "We find: all the factors of 36, using a factor rainbow.",

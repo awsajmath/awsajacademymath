@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Let's count the cups that fill 1 pint.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many cups are in 1 pint?",
    "look_for": {
-    "right": "2 cups",
-    "mistake": "Says 4: mixes it up with quarts in a gallon."
+    "right": "Lulwa: 2 cups",
+    "mistake": "Yousef: mixes it up with quarts in a gallon."
    }
   },
   {

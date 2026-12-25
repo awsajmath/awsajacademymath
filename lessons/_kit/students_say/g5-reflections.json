@@ -25,6 +25,7 @@
   "0b5edd36e3": "In the y-axis, / *only x* changes sign. | (−3, 2) goes to [(3, 2)].",
   "1aa38c4f93": "In the x-axis, / *y changes sign*. | [(1, −1)], [(2, −1)], / [(2, −3)], [(4, −3)], / [(4, −4)], [(1, −4)].",
   "07632c2dbf": "*1 reflection* changes / the sign of / only 1 number. | y-axis: [(−2, 3)]. / x-axis: [(2, −3)].",
-  "4d083fab33": "y-axis, then x-axis: / *both signs change*. / (1, 2) to [(−1, −2)]. | [(−4, −2)], / [(−4, −5)], / [(−1, −5)]."
+  "4d083fab33": "y-axis, then x-axis: / *both signs change*. / (1, 2) to [(−1, −2)]. | [(−4, −2)], / [(−4, −5)], / [(−1, −5)].",
+  "ce88c45fb8": "*Same distance* / from the mirror, / on the other side. | C is 4 up. / Its reflection is 4 down: / [(−2, −4)]."
  }
 }

@@ -1,0 +1,11 @@
+{
+ "id": "G4_Multiply_2digit_by_2digit",
+ "module": "g4_multiply_2digit_by_2digit",
+ "gap": "The Exit needs an exchange in the ones row (23 × 4 = 92). The first I Do has no exchange. The second only checks a wrong answer and does not show the exchange.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-4"
+  ]
+ ]
+}

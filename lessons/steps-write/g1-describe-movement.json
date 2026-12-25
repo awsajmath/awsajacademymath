@@ -98,21 +98,21 @@
   "makePics": [{"k": "own", "marks": [], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M40.0,78.0 Q68.0,34.0 96.0,78.0 M95.8,69.0 L96.0,78.0 L87.9,74.1", "o"], ["t", 79.0, 45.0, "1", "k", 24], ["path", "M104.0,78.0 Q132.0,34.0 160.0,78.0 M159.8,69.0 L160.0,78.0 L151.9,74.1", "o"], ["t", 143.0, 45.0, "2", "k", 24], ["path", "M168.0,78.0 Q196.0,34.0 224.0,78.0 M223.8,69.0 L224.0,78.0 L215.9,74.1", "o"], ["t", 207.0, 45.0, "?", "r", 24]], "crop": [0, 0, 392, 264]}]
  },
  "ido-1": {
-  "goal": "We find: where the counter stops after 2 squares forward.",
+  "goal": "We find: where the counter stops after 2 moves.",
   "steps": [
-   "The counter faces up. Forward is the way it faces: up.",
-   "Put your finger on the counter.",
-   "Move 2 squares up: 1, 2.",
-   "So draw a dot 2 squares above the counter."
+   "The counter faces up. Forward is up.",
+   "Move 3 squares up: 1, 2, 3.",
+   "Then move 2 squares right: 1, 2.",
+   "So draw a dot 3 squares up and 2 squares right of the start."
   ],
-  "why": "Forward is the way the counter faces, so forward is up.",
+  "why": "We do 1 move at a time and count only the squares we move into.",
   "say": [
-   "Forward is the way it faces.",
-   "It faces up.",
-   "2 squares forward is 2 up."
+   "I do 1 move at a time.",
+   "Up: 1, 2, 3. Right: 1, 2.",
+   "The dot is 3 up, 2 right."
   ],
-  "answer": "A dot 2 squares above the counter.",
-  "keep": [{"k": "own", "marks": [["arrow", 164, 194, 164, 140], ["t", 226, 166, "forward", "b", 24]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["ring", 134, 198, 60, 60]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M186.0,224.0 Q230.0,196.0 186.0,168.0 M189.9,176.1 L186.0,168.0 L195.0,168.2", "o"], ["t", 225.0, 183.0, "1", "k", 24], ["path", "M186.0,160.0 Q230.0,132.0 186.0,104.0 M189.9,112.1 L186.0,104.0 L195.0,104.2", "o"], ["t", 225.0, 119.0, "2", "k", 24]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M186.0,224.0 Q230.0,196.0 186.0,168.0 M189.9,176.1 L186.0,168.0 L195.0,168.2", "o"], ["t", 225.0, 183.0, "1", "k", 24], ["path", "M186.0,160.0 Q230.0,132.0 186.0,104.0 M189.9,112.1 L186.0,104.0 L195.0,104.2", "o"], ["t", 225.0, 119.0, "2", "k", 24], ["dot", 164, 100, "b"]], "crop": [0, 0, 392, 264]}]
+  "answer": "A dot 3 squares up and 2 squares to the right of the start.",
+  "pic": {"make": [["Put a counter on the start square of your printed grid. Point it up.", {"k": "gk", "p": [["grid", 6, 4, {"d": [[1.5, 3.5, "r"]], "a": []}]]}], ["Slide it up 3 squares: 1, 2, 3.", {"k": "gk", "p": [["grid", 6, 4, {"d": [[1.5, 3.5, "r"]], "a": [[1.5, 3.5, 1.5, 2.5], [1.5, 2.5, 1.5, 1.5], [1.5, 1.5, 1.5, 0.5]]}]]}], ["Then slide it right 2 squares: 1, 2.", {"k": "gk", "p": [["grid", 6, 4, {"d": [[1.5, 3.5, "r"]], "a": [[1.5, 3.5, 1.5, 2.5], [1.5, 2.5, 1.5, 1.5], [1.5, 1.5, 1.5, 0.5], [1.5, 0.5, 2.5, 0.5], [2.5, 0.5, 3.5, 0.5]]}]]}]], "see": [["The arrow points up. Which way is forward?", {"k": "gk", "p": [["grid", 6, 4, {"d": [[1.5, 3.5, "r"]], "a": [[1.5, 3.5, 1.5, 2.5]]}]]}], ["Draw 3 arrows going up.", {"k": "gk", "p": [["grid", 6, 4, {"d": [[1.5, 3.5, "r"]], "a": [[1.5, 3.5, 1.5, 2.5], [1.5, 2.5, 1.5, 1.5], [1.5, 1.5, 1.5, 0.5]]}]]}], ["Draw 2 arrows going right. Where does it stop?", {"k": "gk", "p": [["grid", 6, 4, {"d": [[1.5, 3.5, "r"]], "a": [[1.5, 3.5, 1.5, 2.5], [1.5, 2.5, 1.5, 1.5], [1.5, 1.5, 1.5, 0.5], [1.5, 0.5, 2.5, 0.5], [2.5, 0.5, 3.5, 0.5]]}]]}]], "write": [{"k": "gk", "p": [["grid", 6, 4, {"d": [[1.5, 3.5, "r"]], "a": [[1.5, 3.5, 1.5, 2.5]]}]]}, {"k": "gk", "p": [["grid", 6, 4, {"d": [[1.5, 3.5, "r"]], "a": [[1.5, 3.5, 1.5, 2.5], [1.5, 2.5, 1.5, 1.5], [1.5, 1.5, 1.5, 0.5]]}]]}, {"k": "gk", "p": [["grid", 6, 4, {"d": [[1.5, 3.5, "r"]], "a": [[1.5, 3.5, 1.5, 2.5], [1.5, 2.5, 1.5, 1.5], [1.5, 1.5, 1.5, 0.5], [1.5, 0.5, 2.5, 0.5], [2.5, 0.5, 3.5, 0.5]]}]]}, {"k": "gk", "p": [["grid", 6, 4, {"d": [[1.5, 3.5, "r"], [3.5, 0.5, "b"]], "a": [[1.5, 3.5, 1.5, 2.5], [1.5, 2.5, 1.5, 1.5], [1.5, 1.5, 1.5, 0.5], [1.5, 0.5, 2.5, 0.5], [2.5, 0.5, 3.5, 0.5]]}]]}]}
  },
  "pre-0": {
   "goal": "We decide: is the circle to the left or right of the square.",

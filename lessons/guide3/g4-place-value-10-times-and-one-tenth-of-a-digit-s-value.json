@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The 4 moves from the tens to the hundreds.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many times 40 is 400?",
    "look_for": {
-    "right": "10 times",
-    "mistake": "Writes 100: counts 2 places."
+    "right": "Hamad: 10 times",
+    "mistake": "Noor: counts 2 places, not 1."
    }
   },
   {

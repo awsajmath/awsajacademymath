@@ -134,36 +134,20 @@
   "answer": "The parts are 20 and 5."
  },
  "ido-1": {
-  "goal": "We find: 6 tens = ? and 3 ones = ?",
+  "goal": "We find: the tens and ones in 93, and the number for 8 tens and 5 ones.",
   "steps": [
-   "Read the parts: 6 tens and 3 ones.",
-   "Count 6 tens: 10, 20, 30, 40, 50 ...",
-   "Write the value of the tens, not the digit 6.",
-   "So 6 tens = 60 and 3 ones = 3. 63 = 60 + 3."
+   "93: the tens digit is 9, the ones digit is 3.",
+   "Then 93 has 9 tens and 3 ones.",
+   "8 tens is 80. 80 + 5 = 85.",
+   "So 93 has 9 tens and 3 ones. 8 tens and 5 ones is 85."
   ],
-  "why": "The 6 in 63 means 6 tens, not 6 ones.",
+  "why": "The digits tell the tens and ones. 80 and 5 make 85.",
   "say": [
-   "6 tens is worth 60, not 6.",
-   "3 ones is 3.",
-   "63 = 60 + 3."
+   "The digits tell tens and ones.",
+   "93 has 9 tens and 3 ones.",
+   "8 tens and 5 ones is 85."
   ],
-  "answer": "6 tens = 60 and 3 ones = 3.",
-  "pic": {
-   "fp": "1i128wl",
-   "make": [
-    ["Build 63 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 6, 3, {"lab": "63"}]]}],
-    ["Put the rods in one part and the cubes in the other.", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 tens"}], ["b10", 0, 0, 3, {"lab": "3 ones"}], {"gap": 80}]]}],
-    ["Touch each rod. Count in tens: 10, 20, 30 ...", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 tens = ?"}], ["b10", 0, 0, 3, {"lab": "3 ones"}], {"gap": 80}]]}],
-    ["Touch each cube. Count in ones.", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 tens = ?"}], ["b10", 0, 0, 3, {"lab": "3 ones = ?"}], {"gap": 80}]]}]
-   ],
-   "see": [
-    ["Look at the whole, 63. Look at the 2 parts.", {"k": "own"}],
-    ["Look at this part. It is 6 tens. Draw 6 rods.", [{"k": "own", "marks": [["ring", 2, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "6 tens"}]]}]],
-    ["Count the rods in tens: 10, 20, 30 ...", [{"k": "own", "marks": [["ring", 2, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "6 tens = ?"}], ["trk", ["10", "20", "30", "?", "?", "?"]]]}]],
-    ["Look at the other part. It is 3 ones. Draw 3 cubes.", [{"k": "own", "marks": [["ring", 116, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 tens = ?"}], ["b10", 0, 0, 3, {"lab": "3 ones = ?"}], {"gap": 80}]]}]],
-    ["So write the 2 parts as numbers.", [{"k": "own", "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "eq", "rows": ["6 tens = ?", "3 ones = ?"]}]]
-   ]
-  }
+  "answer": "93 has 9 tens and 3 ones. The number is 85."
  },
  "wedo-0": {
   "goal": "We find: the ones part of 56.",
@@ -385,20 +369,21 @@
   "answer": "The missing part is 6."
  },
  "youdo-5": {
-  "goal": "We find: the tens and ones in 93, and the number for 8 tens and 5 ones.",
+  "goal": "We find: 6 tens = ? and 3 ones = ?",
   "steps": [
-   "93: the tens digit is 9, the ones digit is 3.",
-   "Then 93 has 9 tens and 3 ones.",
-   "8 tens is 80. 80 + 5 = 85.",
-   "So 93 has 9 tens and 3 ones. 8 tens and 5 ones is 85."
+   "Read the parts: 6 tens and 3 ones.",
+   "Count 6 tens: 10, 20, 30, 40, 50 ...",
+   "Write the value of the tens, not the digit 6.",
+   "So 6 tens = 60 and 3 ones = 3. 63 = 60 + 3."
   ],
-  "why": "The digits tell the tens and ones. 80 and 5 make 85.",
+  "why": "The 6 in 63 means 6 tens, not 6 ones.",
   "say": [
-   "The digits tell tens and ones.",
-   "93 has 9 tens and 3 ones.",
-   "8 tens and 5 ones is 85."
+   "6 tens is worth 60, not 6.",
+   "3 ones is 3.",
+   "63 = 60 + 3."
   ],
-  "answer": "93 has 9 tens and 3 ones. The number is 85."
+  "answer": "6 tens = 60 and 3 ones = 3.",
+  "pic": {"fp": "1i128wl", "make": [["Build 63 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 6, 3, {"lab": "63"}]]}], ["Put the rods in one part and the cubes in the other.", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 tens"}], ["b10", 0, 0, 3, {"lab": "3 ones"}], {"gap": 80}]]}], ["Touch each rod. Count in tens: 10, 20, 30 ...", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 tens = ?"}], ["b10", 0, 0, 3, {"lab": "3 ones"}], {"gap": 80}]]}], ["Touch each cube. Count in ones.", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 tens = ?"}], ["b10", 0, 0, 3, {"lab": "3 ones = ?"}], {"gap": 80}]]}]], "see": [["Look at the whole, 63. Look at the 2 parts.", {"k": "own"}], ["Look at this part. It is 6 tens. Draw 6 rods.", [{"k": "own", "marks": [["ring", 2, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "6 tens"}]]}]], ["Count the rods in tens: 10, 20, 30 ...", [{"k": "own", "marks": [["ring", 2, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "6 tens = ?"}], ["trk", ["10", "20", "30", "?", "?", "?"]]]}]], ["Look at the other part. It is 3 ones. Draw 3 cubes.", [{"k": "own", "marks": [["ring", 116, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 tens = ?"}], ["b10", 0, 0, 3, {"lab": "3 ones = ?"}], {"gap": 80}]]}]], ["So write the 2 parts as numbers.", [{"k": "own", "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "eq", "rows": ["6 tens = ?", "3 ones = ?"]}]]]}
  },
  "youdo-6": {
   "goal": "We find: the whole for 50 and 9.",

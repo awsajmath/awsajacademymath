@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The scale goes up in 200s.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many children visited in February?",
    "look_for": {
-    "right": "1,000",
-    "mistake": "Reading 10 or 100."
+    "right": "Lulwa: 1,000",
+    "mistake": "Talal: reads the bar for adults."
    }
   },
   {

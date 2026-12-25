@@ -172,30 +172,25 @@
   }
  },
  "ido-1": {
+  "boxes": [
+   "bananas",
+   "apples"
+  ],
   "goal": "We find: where the plums are.",
   "steps": [
-   "Find the plums. Where are they?",
-   "Point to the bananas. Now look down.",
-   "So the plums are under the bananas."
+   "Find the plums. Now look up.",
+   "They are under the bananas. Now look down.",
+   "They are above the apples. Which 2 fruits are next to them?",
+   "So they are in between the bananas and the apples."
   ],
-  "why": "Under means lower down.",
+  "why": "In between means in the middle of 2 things.",
   "say": [
-   "Point to the bananas.",
-   "The plums are lower.",
-   "They are under the bananas."
+   "Bananas above.",
+   "Apples under.",
+   "The plums are in between."
   ],
-  "answer": "The plums are under the bananas.",
-  "pic": {
-   "fp": "bnemew",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [0, 0, 360, 278]},
-    {"k": "own", "crop": [0, 0, 360, 278], "marks": [["path", "M23 14h314a10 10 0 0 1 10 10v52a10 10 0 0 1 -10 10h-314a10 10 0 0 1 -10 -10v-52a10 10 0 0 1 10 -10Z", "y"], ["arrow", 180, 88, 180, 132]]},
-    {"k": "own", "crop": [0, 0, 360, 278], "marks": [["path", "M27 102h306a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-306a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  },
-  "note": "“The plums are above the apples” is right too."
+  "answer": "The plums are in between the bananas and the apples.",
+  "keep": [{"k": "own", "crop": [0, 0, 360, 278], "marks": [["ring", 12, 98, 336, 77], ["arrow", 180, 98, 180, 58, "b"]]}, {"k": "own", "crop": [0, 0, 360, 278], "marks": [["ring", 12, 98, 336, 77], ["ring", 12, 10, 336, 77], ["arrow", 180, 176, 180, 222, "b"]]}, {"k": "own", "crop": [0, 0, 360, 278], "marks": [["ring", 12, 98, 336, 77], ["ring", 12, 10, 336, 77], ["ring", 12, 186, 336, 77]]}, {"k": "own", "crop": [0, 0, 360, 278], "marks": [["ring", 12, 10, 336, 77], ["ring", 12, 186, 336, 77], ["ring", 12, 98, 336, 77, "b"]]}]
  },
  "wedo-0": {
   "goal": "We find: where the trees are.",

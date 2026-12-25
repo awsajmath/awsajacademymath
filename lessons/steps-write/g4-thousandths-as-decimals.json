@@ -385,42 +385,22 @@
   }
  },
  "ido-1": {
-  "goal": "We find: the number at arrow A.",
+  "goal": "We find: 3 + 2/10 + 8/1000 as a decimal.",
   "steps": [
-   "The ends are 0.770 and 0.780.",
-   "There are 10 equal steps. Each step is 0.001.",
-   "A is 3 steps after 0.770.",
-   "So count on: 0.771, 0.772, 0.773. A = 0.773."
+   "3 ones: write 3 in the ones column. Put the point after it.",
+   "2/10 is 2 tenths: write 2 in the tenths column.",
+   "There are no hundredths: write 0 to hold the place.",
+   "8/1000 is 8 thousandths: write 8 in the thousandths column.",
+   "So 3 + 2/10 + 8/1000 = 3.208."
   ],
-  "why": "10 equal steps fill 10 thousandths, so each step is 1 thousandth.",
+  "why": "The 0 keeps the 8 in the thousandths place. 3.28 has 8 hundredths.",
   "say": [
-   "Each step is 1 thousandth.",
-   "Count 3 steps from 0.770.",
-   "A is 0.773."
+   "One digit in each column.",
+   "0 holds the empty place.",
+   "The number is 3.208."
   ],
-  "answer": "A = 0.773.",
-  "pic": {
-   "fp": "v5bxmt",
-   "make": [
-    ["Make a floor line with 10 equal steps. Put cards 0.770 and 0.780 at the ends.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [], "pts": [[0, "0.770", "b"], [10, "0.780", "b"]]}],
-    ["Stand on 0.770. Take 1 step. Which number is this?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [], "pts": [[0, "0.770", "b"], [10, "0.780", "b"]], "jumps": [[0, 1, "?"]]}],
-    ["1 step is 1 thousandth. You are on 0.771. Now walk on to arrow A.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [], "pts": [[0, "0.770", "b"], [1, "0.771", "r"], [3, "A", "r"], [10, "0.780", "b"]], "jumps": [[0, 1, ""]]}]
-   ],
-   "see": [
-    ["Look at the line. It starts at 0.770 and ends at 0.780. Find arrow A.", {"k": "own", "marks": [["ring", 120, 2, 62, 62]], "crop": [-10, -6, 440, 170]}],
-    ["Count the equal steps from 0.770 to 0.780. How many are there?", {"k": "own", "marks": [["path", "M41,86 Q57.0,112 73,86 M75,86 Q91.0,112 107,86 M109,86 Q125.0,112 141,86 M143,86 Q159.0,112 175,86 M177,86 Q193.0,112 209,86 M211,86 Q227.0,112 243,86 M245,86 Q261.0,112 277,86 M279,86 Q295.0,112 311,86 M313,86 Q329.0,112 345,86 M347,86 Q363.0,112 379,86", "r"], ["t", 210, 136, "? steps", "r", 22]], "crop": [-10, -6, 440, 170]}],
-    ["There are 10 steps. From 770 to 780 thousandths is 10 thousandths. How big is 1 step?", {"k": "own", "marks": [["path", "M41,86 Q57.0,112 73,86 M75,86 Q91.0,112 107,86 M109,86 Q125.0,112 141,86 M143,86 Q159.0,112 175,86 M177,86 Q193.0,112 209,86 M211,86 Q227.0,112 243,86 M245,86 Q261.0,112 277,86 M279,86 Q295.0,112 311,86 M313,86 Q329.0,112 345,86 M347,86 Q363.0,112 379,86", "r"], ["t", 210, 136, "10 steps", "r", 22], ["t", 60, 48, "?", "r", 22]], "crop": [-10, -6, 440, 170]}],
-    ["Each step is 1 thousandth, 0.001.", {"k": "own", "marks": [["path", "M41,86 Q57.0,112 73,86", "r"], ["t", 74, 40, "0.001", "r", 20]], "crop": [-10, -6, 440, 170]}],
-    ["Take 1 step from 0.770. The next number is 0.771.", {"k": "own", "marks": [["path", "M41,86 Q57.0,112 73,86", "r"], ["t", 80, 136, "0.771", "r", 20]], "crop": [-10, -6, 440, 170]}],
-    ["So count on to arrow A. Write the number.", {"k": "own", "marks": [["path", "M41,86 Q57.0,112 73,86 M75,86 Q91.0,112 107,86 M109,86 Q125.0,112 141,86", "r"], ["t", 80, 136, "0.771", "r", 20], ["t", 146, 136, "?", "r", 24]], "crop": [-10, -6, 440, 170]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["ring", 120, 2, 62, 62]], "crop": [-10, -6, 440, 170]},
-    {"k": "own", "marks": [["path", "M40,86 Q57.0,112 74,86 M74,86 Q91.0,112 108,86 M108,86 Q125.0,112 142,86 M142,86 Q159.0,112 176,86 M176,86 Q193.0,112 210,86 M210,86 Q227.0,112 244,86 M244,86 Q261.0,112 278,86 M278,86 Q295.0,112 312,86 M312,86 Q329.0,112 346,86 M346,86 Q363.0,112 380,86", "r"], ["t", 210, 136, "10 steps", "r", 22], ["t", 68, 38, "0.001", "r", 20]], "crop": [-10, -6, 440, 170]},
-    {"k": "own", "marks": [["path", "M40,86 Q57.0,112 74,86 M74,86 Q91.0,112 108,86 M108,86 Q125.0,112 142,86", "r"], ["t", 142, 138, "?", "r", 26]], "crop": [-10, -6, 440, 188]},
-    {"k": "own", "marks": [["path", "M40,86 Q57.0,112 74,86 M74,86 Q91.0,112 108,86 M108,86 Q125.0,112 142,86", "r"], ["t", 72, 138, "0.771", "n", 24], ["line", 108, 102, 108, 150, "n"], ["t", 108, 164, "0.772", "n", 24], ["t", 146, 138, "0.773", "b", 26]], "crop": [-10, -6, 440, 188]}
-   ]
-  }
+  "answer": "3 + 2/10 + 8/1000 = 3.208.",
+  "pic": {"first": 1, "make": [["Put 3 ones, 2 tenths and 8 thousandths on a chart.", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 3, "t": 2, "th": 8}]}], ["Point to the empty column. How many hundredths are there?", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 3, "t": 2, "th": 8}], "hl": ["h"]}], ["Put a 0 card in the empty column. Read the chart.", [{"k": "pv", "cols": "O . t h th", "cnt": [{"O": 3, "t": 2, "th": 8}]}, {"k": "pv", "cols": "O . t h th", "rows": ["3.20?"], "ring": [[0, "h"]]}]]], "see": [["3 is 3 ones. 2/10 is 2 tenths. Write each digit in its column.", {"k": "pv", "cols": "O . t h th", "rows": ["3.2"], "hl": ["O", "t"]}], ["8/1000 is 8 thousandths. It goes in the third place.", {"k": "pv", "cols": "O . t h th", "rows": ["3.2_8"], "hl": ["th"]}], ["So what goes in the empty hundredths place?", {"k": "pv", "cols": "O . t h th", "rows": ["3.2?8"], "ring": [[0, "h"]]}]], "write": [{"k": "pv", "cols": "O . t h th", "rows": ["3"], "hl": ["O"]}, {"k": "pv", "cols": "O . t h th", "rows": ["3.2"], "hl": ["t"]}, {"k": "pv", "cols": "O . t h th", "rows": ["3.20"], "hl": ["h"]}, {"k": "pv", "cols": "O . t h th", "rows": ["3.208"], "hl": ["th"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["3.208"]}, {"k": "eq", "rows": ["3 + 2/10 + 8/1000 = 3.208"], "size": 34}]]}
  },
  "wedo-3": {
   "goal": "We decide: is 3 ones, 5 tenths and 1 thousandth the same as 3.51?",

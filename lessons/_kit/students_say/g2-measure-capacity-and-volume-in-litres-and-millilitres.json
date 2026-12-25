@@ -31,6 +31,7 @@
   "4504c6e731": "I find *1 L*. / Each interval is 200 mL. / I count on. | 1 L, then [200]. / The volume is / [1 L 200 mL].",
   "786cd919a5": "Each *interval* / is 200 mL. | 200, 400, 600, 800. / I shade to / the [4th] mark.",
   "a609720e03": "1 L is *1,000 mL*. / 2 L is 2,000 mL. | 2 L = [2,000] mL. / 900 mL is *less*. / It is [false].",
-  "f3b849783b": "10 *intervals* / share 1,000 mL. | Each interval is [100] mL. / [100], [200], [300], [400], [500], [600], [700]. / The volume is [700] mL."
+  "f3b849783b": "10 *intervals* / share 1,000 mL. | Each interval is [100] mL. / [100], [200], [300], [400], [500], [600], [700]. / The volume is [700] mL.",
+  "ad22796965": "10 *intervals* / share 1,000 mL. | Each interval is [100] mL. / The volume is [400] mL."
  }
 }

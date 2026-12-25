@@ -75,23 +75,23 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "ido-1": {
-  "goal": "We find: the number shown.",
+  "goal": "We find: the number, and the value of the 8.",
   "steps": [
-   "Count each kind of block. Write each count in its box.",
-   "Thousands: 2. Hundreds: 0. Tens: 6. Ones: 4.",
-   "No hundreds: write 0. The 0 holds the place.",
-   "Read the digits from the left.",
-   "So the number is 2,064."
+   "Count the counters in each column.",
+   "The hundreds are empty. Write 0 there.",
+   "Read the digits from the left: 4,083.",
+   "Find the 8. It is in the tens column: 8 tens.",
+   "So the number is 4,083. The 8 is worth 80."
   ],
-  "why": "Each count is the digit in its column: 2 thousands, 0 hundreds, 6 tens and 4 ones is 2,064.",
+  "why": "The place tells the value: 8 tens is 80. The 0 holds the empty place.",
   "say": [
-   "Count each column.",
-   "The 0 holds the place.",
-   "Read the digits from the left.",
-   "The number is 2,064."
+   "Empty place: write 0.",
+   "The number is 4,083.",
+   "The 8 is worth 80."
   ],
-  "answer": "2 thousands, 0 hundreds, 6 tens and 4 ones. The number is 2,064.",
-  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+  "answer": "The number is 4,083. The 8 is worth 80.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "T": 8, "O": 3}]}, [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "T": 8, "O": 3}], "hl": ["H"]}, {"k": "pv", "cols": "Th H T O", "rows": ["?0??"]}], {"k": "pv", "cols": "Th H T O", "rows": ["4083"]}, {"k": "pv", "cols": "Th H T O", "rows": ["4083"], "hl": ["T"]}, {"k": "gk", "p": [["eq", "The number is {b:4,083}.", 36], ["eq", "The 8 is worth {b:80}.", 36]]}],
+  "pic": {"make": [["Put 4 counters of 1,000 in the thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4}]}], ["Leave the hundreds empty. Put 8 counters of 10 in the tens. Put 3 ones in the ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "T": 8, "O": 3}]}], ["Count each column. How many hundreds are there?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "T": 8, "O": 3}], "hl": ["H"]}], ["Now count only the 10 counters. Count in tens: 10, 20, 30. How much are they worth?", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 8}], "hl": ["T"]}]], "see": [["Look at the chart. Count the counters in each column.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "T": 8, "O": 3}]}], ["The hundreds are empty. Write 0 there.", {"k": "pv", "cols": "Th H T O", "rows": ["_0__"], "hl": ["H"]}], ["Write the other digits. What number is it?", [{"k": "pv", "cols": "Th H T O", "rows": ["4083"]}, {"k": "gk", "p": [["eq", "The number is [?].", 32]]}]], ["So look at the 8. Which column is it in? What is it worth?", [{"k": "pv", "cols": "Th H T O", "rows": ["4083"], "hl": ["T"]}, {"k": "gk", "p": [["eq", "The 8 is worth [?].", 32]]}]]]}
  },
  "wedo-0": {
   "goal": "We find: how to draw 1,025.",

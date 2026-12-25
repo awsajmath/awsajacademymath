@@ -25,6 +25,7 @@
   "b7fd613cb5": "*1st* is next to the flag. | [Circle] 1st, / [square] 2nd, / [triangle] 3rd.",
   "9eafcb02c1": "3rd is a *place*. / It is [1] cube. | 3rd is [not] 3 cubes. / It is [false].",
   "2b343371bf": "There are 5 stars. / The 5th is the [last]. | I color the [5th] star. / It is [last]: [Yes].",
-  "a2998bf428": "The yellow cube goes. / *Red* is 1st now. | Blue is [3rd]. / I circle [b]."
+  "a2998bf428": "The yellow cube goes. / *Red* is 1st now. | Blue is [3rd]. / I circle [b].",
+  "5cc03f7624": "The number and the word / say the *same place*. | 1st is [first]. / 2nd is [second]. / 3rd is [third]."
  }
 }

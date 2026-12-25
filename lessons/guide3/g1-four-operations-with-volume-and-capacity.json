@@ -10,7 +10,7 @@
   {"n": 8, "say": "Read each scale first.", "ask": "What is 40 + 25?", "look_for": {"right": "65 mL", "mistake": "Writes 15 mL, taking away."}},
   {"n": 9, "say": "Compare: find the gap, subtract.", "ask": "What is 40 − 25?", "look_for": {"right": "15 mL", "mistake": "Writes 65 mL, adding."}},
   {"n": 10, "say": "Each bottle has 2 L.", "ask": "What is 3 × 2?", "look_for": {"right": "6 L", "mistake": "Writes 5 L, adding 3 and 2."}},
-  {"n": 11, "say": "Put together: add.", "ask": "What is 60 + 30?", "look_for": {"right": "90 mL", "mistake": "Writes 30 mL, taking away."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 60 + 30?", "look_for": {"right": "Lulwa: 90 mL", "mistake": "Omar: takes away to find a total."}},
   {"n": 12, "say": "There are 4 bottles of 5 L.", "ask": "What is 4 × 5?", "look_for": {"right": "20 L", "mistake": "Writes 9 L, adding 4 and 5."}},
   {"n": 13, "say": "Do one step at a time.", "ask": "What is 70 + 15?", "look_for": {"right": "85 mL; 85 − 50 = 35 mL", "mistake": "Stops at 85 mL and forgets he drinks 50 mL."}},
   {"n": 14, "say": "Share equally means divide.", "ask": "What is 30 ÷ 2?", "look_for": {"right": "a) 15 mL (30 ÷ 2)", "mistake": "Circles 60 mL, doubling."}},

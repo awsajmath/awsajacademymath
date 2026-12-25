@@ -10,7 +10,7 @@
   {"n": 8, "say": "I count the jumps from A to B.", "ask": "Which way does the point go?", "look_for": {"right": "3 squares right", "mistake": "Says 3 squares left: mixes up the directions."}},
   {"n": 9, "say": "I count across first, then down.", "ask": "Does C go up or down from B?", "look_for": {"right": "3 squares left and 2 squares down", "mistake": "Writes only 3 squares left: forgets the down part."}},
   {"n": 10, "say": "I use the same corner on both triangles.", "ask": "Where does the corner at (1, 1) go?", "look_for": {"right": "4 squares right and 2 squares up", "mistake": "Counts from different corners and gets the wrong number."}},
-  {"n": 11, "say": "Count the jumps from P to Q.", "ask": "Does Q go up or down?", "look_for": {"right": "4 squares up", "mistake": "Writes 5: counts the lines, not the jumps."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Does Q go up or down?", "look_for": {"right": "Fatima: 4 squares up", "mistake": "Saad: counts the lines, not the jumps."}},
   {"n": 12, "say": "Count across first, then up or down.", "ask": "Is E higher or lower than D?", "look_for": {"right": "3 squares right and 3 squares down", "mistake": "Says 3 squares up: reads the wrong way."}},
   {"n": 13, "say": "Esraa says B to A is 3 right and 2 up.", "ask": "Starting at B, which way is A?", "look_for": {"right": "False: B to A is 3 squares left and 2 squares down.", "mistake": "Circles True: keeps the same directions for the way back."}},
   {"n": 14, "say": "Find the description that matches X to Y.", "ask": "How many squares across is Y from X?", "look_for": {"right": "a) 4 squares right and 2 squares up", "mistake": "Circles b): swaps the across and up numbers."}},

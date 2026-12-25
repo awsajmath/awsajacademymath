@@ -75,29 +75,29 @@
   },
   {
    "n": 9,
-   "say": "Colder means count down 4 from 2.",
-   "ask": "What is the temperature now?",
-   "look_for": {
-    "right": "−2 °C",
-    "mistake": "Writes 6 °C: counts up instead of down."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Count down 1 at a time and never skip 0.",
-   "ask": "What are the missing numbers?",
-   "look_for": {
-    "right": "0, −1",
-    "mistake": "Writes 0, 1: thinks the numbers go back up after 0."
-   }
-  },
-  {
-   "n": 11,
    "say": "Counting on, each number is 1 more than the one before.",
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "−3, −1, 1",
     "mistake": "Writes −5 after −4: counts the wrong way."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "Aisha: 0, −1",
+    "mistake": "Jassim: goes back up after 0."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Colder means count down 4 from 2.",
+   "ask": "What is the temperature now?",
+   "look_for": {
+    "right": "−2 °C",
+    "mistake": "Writes 6 °C: counts up instead of down."
    }
   },
   {

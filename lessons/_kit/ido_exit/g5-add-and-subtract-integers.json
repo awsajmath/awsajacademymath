@@ -1,0 +1,387 @@
+{
+ "id": "G5_Add_and_subtract_integers",
+ "module": "g5_add_and_subtract_integers",
+ "gap": "The second Exit question asks for the quick way to subtract 199,999 (take away 200,000, then add 1). No I Do shows it.",
+ "new": {
+  "ido-2": {
+   "item": "dict(wide=True, prompt=\"Subtract in columns. Then use the quick way.\", svg=colcalc(52318, 19999, \"−\", cols=COLS5, rh=44, fs=32), work=AN(fr(f\"52,318 − 20,000 + 1 = {wb(6)}\"), \"32,319\"), a=\"32,319. Quick way: 52,318 − 20,000 = 32,318, then + 1 = 32,319.\",\n notes=\"Columns: 18 − 9 = 9, 10 − 9 = 1, 12 − 9 = 3, 11 − 9 = 2, 4 − 1 = 3. Quick way: 19,999 is 1 less than 20,000. Take away 20,000, then add 1 back.\")",
+   "g": {
+    "intro": "In this problem we subtract in 2 ways: columns, then the quick way.",
+    "teach": "19,999 is 1 less than 20,000. If we take away 20,000, we take away 1 too many. So we add 1 back.",
+    "how": [
+     "Columns: every top digit but the 5 is too small. Exchange: 18 − 9, 10 − 9, 12 − 9, 11 − 9, 4 − 1.",
+     "That is 32,319.",
+     "Quick way: 52,318 − 20,000 = 32,318.",
+     "Add 1 back: 32,319. Same answer."
+    ],
+    "say": "19,999 is *1 less* than 20,000. / I take away 20,000. / Then I add 1. | 52,318 − 20,000 = [32,318]. / 32,318 + 1 = [32,319].",
+    "tier": "Smaller: 53 − 19 first. 53 − 20 = 33, then 33 + 1 = 34.",
+    "watch": "Writing 32,317 (− 1). Response: “We took away 1 too many. Give 1 back.”",
+    "concrete": [
+     "Show QR 52,318 with play money.",
+     "Pay QR 20,000 for a QR 19,999 bill. Get QR 1 back.",
+     "Count what is left: QR 32,319."
+    ],
+    "visual": [
+     "Draw a number line. Jump back 20,000 from 52,318 to 32,318.",
+     "Draw a small jump forward of 1: 32,319."
+    ],
+    "words": "19,999 is nearly 20,000. Take away the easy number, then fix it.",
+    "best": [
+     {
+      "k": "column",
+      "op": "−",
+      "a": "52318",
+      "b": "19999"
+     },
+     {
+      "k": "numberline",
+      "from": 30000,
+      "to": 55000,
+      "step": 5000,
+      "labels": "all",
+      "jumps": [
+       [
+        52318,
+        32318,
+        "− 20,000"
+       ],
+       [
+        32318,
+        32319,
+        "+ 1"
+       ]
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 52318,
+      "parts": [
+       19999,
+       "?"
+      ],
+      "answer": "32,319"
+     }
+    ]
+   },
+   "g3": {
+    "say": "19,999 is 1 less than 20,000. I take away 20,000, then add 1.",
+    "ask": "Why do we add 1 back?",
+    "right": "We took away 1 too many. 32,319",
+    "mistake": "Writes 32,317: takes away 1 more."
+   },
+   "steps": {
+    "goal": "We find: 52,318 − 19,999, in 2 ways.",
+    "steps": [
+     "Write 52,318 over 19,999, ones under ones.",
+     "8 − 9? Exchange. Do it again in each column.",
+     "The columns make 32,319.",
+     "Quick way: 52,318 − 20,000 = 32,318.",
+     "We took away 1 too many. Add 1 back.",
+     "So 52,318 − 19,999 = 32,319 both ways."
+    ],
+    "why": "19,999 is 1 less than 20,000. When we take away 20,000, we take 1 too many.",
+    "say": [
+     "19,999 is nearly 20,000.",
+     "Take away 20,000.",
+     "Add 1 back."
+    ],
+    "answer": "52,318 − 19,999 = 32,319.",
+    "pic": {
+     "make": [
+      [
+       "Start small with counters: 53 − 19. 19 is 1 less than 20.",
+       {
+        "k": "pv",
+        "cols": "T O",
+        "cnt": [
+         {
+          "T": 5,
+          "O": 3
+         }
+        ]
+       }
+      ],
+      [
+       "Take away 2 tens. That is 20. How many are left?",
+       [
+        {
+         "k": "pv",
+         "cols": "T O",
+         "cnt": [
+          {
+           "T": 5,
+           "O": 3
+          }
+         ],
+         "gone": {
+          "T": 2
+         }
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "53 − 20 = ?"
+         ],
+         "size": 36
+        }
+       ]
+      ],
+      [
+       "33 are left. We took away 1 too many. Put 1 back. How many now?",
+       [
+        {
+         "k": "pv",
+         "cols": "T O",
+         "cnt": [
+          {
+           "T": 3,
+           "O": 4
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "33 + 1 = ?"
+         ],
+         "size": 36
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "First use columns. 8 − 9? Not enough. Exchange 1 from the next column.",
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "52,318",
+         "19,999"
+        ],
+        "heads": true
+       }
+      ],
+      [
+       "Exchange in the T, H and Th columns too. Now every top number is big enough.",
+       {
+        "k": "tab",
+        "head": [
+         "TTh",
+         "Th",
+         "H",
+         "T",
+         "O"
+        ],
+        "rows": [
+         [
+          "4",
+          "11",
+          "12",
+          "10",
+          "18"
+         ],
+         [
+          "1",
+          "9",
+          "9",
+          "9",
+          "9"
+         ],
+         [
+          "?",
+          "?",
+          "?",
+          "?",
+          "?"
+         ]
+        ]
+       }
+      ],
+      [
+       "Now the quick way. 19,999 is 1 less than 20,000. Jump back 20,000.",
+       {
+        "k": "open",
+        "stops": [
+         "32,318",
+         "",
+         "52,318"
+        ],
+        "at": [
+         0,
+         1.6,
+         10
+        ],
+        "jumps": [
+         [
+          2,
+          0,
+          "− 20,000"
+         ]
+        ]
+       }
+      ],
+      [
+       "That is 1 too many. Jump forward 1. Where do we land?",
+       {
+        "k": "open",
+        "stops": [
+         "32,318",
+         "?",
+         "52,318"
+        ],
+        "at": [
+         0,
+         1.6,
+         10
+        ],
+        "jumps": [
+         [
+          2,
+          0,
+          "− 20,000"
+         ],
+         [
+          0,
+          1,
+          "+ 1",
+          "b"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "keep": [
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "52,318",
+       "19,999"
+      ],
+      "heads": true
+     },
+     {
+      "k": "tab",
+      "head": [
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "rows": [
+       [
+        "4",
+        "11",
+        "12",
+        "10",
+        "18"
+       ],
+       [
+        "1",
+        "9",
+        "9",
+        "9",
+        "9"
+       ]
+      ]
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "52,318",
+       "19,999"
+      ],
+      "heads": true,
+      "ans": "32,319"
+     },
+     {
+      "k": "open",
+      "stops": [
+       "32,318",
+       "",
+       "52,318"
+      ],
+      "at": [
+       0,
+       1.6,
+       10
+      ],
+      "jumps": [
+       [
+        2,
+        0,
+        "− 20,000"
+       ]
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "32,318",
+       "?",
+       "52,318"
+      ],
+      "at": [
+       0,
+       1.6,
+       10
+      ],
+      "jumps": [
+       [
+        2,
+        0,
+        "− 20,000"
+       ],
+       [
+        0,
+        1,
+        "+ 1",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "32,318",
+       "32,319",
+       "52,318"
+      ],
+      "at": [
+       0,
+       1.6,
+       10
+      ],
+      "jumps": [
+       [
+        2,
+        0,
+        "− 20,000"
+       ],
+       [
+        0,
+        1,
+        "+ 1",
+        "b"
+       ]
+      ]
+     }
+    ]
+   },
+   "materials": "1 place value chart, 1 number line",
+   "show": [
+    "3",
+    "2",
+    "3",
+    "1",
+    "9"
+   ]
+  }
+ }
+}

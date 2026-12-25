@@ -10,7 +10,7 @@
   {"n": 8, "say": "Count the red counters, then the yellow counters.", "ask": "What is 16 + 4?", "look_for": {"right": "10 · 20", "mistake": "Writes 10 for 16 + 4, forgetting the 1 ten."}},
   {"n": 9, "say": "43 has 3 ones, so let's find the bond to 10 for 3.", "ask": "What goes with 3 to make 10?", "look_for": {"right": "The bond to 10 for 3 is 7. 43 + 7 = 50.", "mistake": "Writes 8: counts the 43 mark as a jump."}},
   {"n": 10, "say": "57 has 7 ones, so let's find what 7 needs to make 10.", "ask": "What goes with 57 to make 60?", "look_for": {"right": "3", "mistake": "Writes 7: counts the red ones, not the ones added."}},
-  {"n": 11, "say": "Look at the ones in 84 first.", "ask": "How many ones are in 84?", "look_for": {"right": "6", "mistake": "Writes 16, finding the jump to 100."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many ones are in 84?", "look_for": {"right": "Lulwa: 6", "mistake": "Rashid: finds the jump to 100."}},
   {"n": 12, "say": "Look at the tens in 37, then find the next 10.", "ask": "What is the next 10 after 37?", "look_for": {"right": "40 · 37 + 3 = 40", "mistake": "Writes 30, the 10 before."}},
   {"n": 13, "say": "Look at the ones digit of 72.", "ask": "What goes with 2 to make 10?", "look_for": {"right": "Yes. 72 has 2 ones. 2 + 8 = 10, so 72 + 8 = 80.", "mistake": "Says No: counts the 72 mark as a jump and lands on 79."}},
   {"n": 14, "say": "The missing number comes first, so count on from 26 to 30.", "ask": "What goes with 26 to make 30?", "look_for": {"right": "4", "mistake": "Writes 56, adding 26 and 30."}},

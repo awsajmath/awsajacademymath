@@ -310,37 +310,21 @@
   "fill": ["400"]
  },
  "ido-1": {
-  "goal": "We find: about how much the bottle holds.",
+  "goal": "We find: about how much the full tank holds, in mL and in L.",
   "steps": [
-   "1 cup is 250 mL. The bottle holds 4 cups.",
-   "2 cups are 500 mL. 4 cups are 500 + 500.",
-   "1 L is the same as 1,000 mL.",
-   "So 4 × 250 = 1,000. The capacity is 1,000 mL = 1 L."
+   "A quarter of the tank holds 2,000 mL.",
+   "4 quarters make the full tank.",
+   "Multiply: 4 × 2,000.",
+   "So 4 × 2,000 = 8,000. The capacity is about 8,000 mL = 8 L."
   ],
-  "why": "We know 1 cup. We use it to estimate a bigger container.",
+  "why": "A quarter is 1 of 4 equal parts. 1,000 mL is 1 L, so 8,000 mL is 8 L.",
   "say": [
-   "1 cup is 250 milliliters.",
-   "4 cups are 1,000 milliliters.",
-   "This is 1 liter."
+   "1 quarter is 2,000 milliliters.",
+   "4 quarters make a full tank.",
+   "Full is 8 liters."
   ],
-  "answer": "The capacity is about 1,000 mL = 1 L.",
-  "pic": {
-   "fp": "1sng63d",
-   "make": [
-    ["Fill a cup with water. 1 cup holds 250 mL.", {"k": "own", "marks": [["t", 150, 310, "250 mL", "k", 25], ["ring", 14, 176, 320, 244], ["fill", 423.3, 122.2, 128.6, 8.6, "w"], ["fill", 417.9, 130.0, 139.5, 8.6, "w"], ["fill", 412.5, 137.8, 150.3, 8.6, "w"], ["fill", 408.4, 145.6, 158.3, 8.6, "w"], ["fill", 405.1, 153.4, 165.0, 8.6, "w"], ["fill", 402.4, 161.2, 170.4, 8.6, "w"], ["fill", 400.6, 169.0, 174.0, 8.6, "w"], ["fill", 399.3, 176.8, 176.6, 8.6, "w"], ["fill", 398.5, 184.6, 178.2, 8.6, "w"], ["fill", 398.7, 192.4, 177.8, 223.6, "w"]], "crop": [-10, 0, 770, 500]}],
-    ["Pour the cup into the bottle. Make a mark at 250 mL.", {"k": "own", "marks": [["t", 150, 310, "250 mL", "k", 25], ["fill", 423.3, 122.2, 128.6, 8.6, "w"], ["fill", 417.9, 130.0, 139.5, 8.6, "w"], ["fill", 412.5, 137.8, 150.3, 8.6, "w"], ["fill", 408.4, 145.6, 158.3, 8.6, "w"], ["fill", 405.1, 153.4, 165.0, 8.6, "w"], ["fill", 402.4, 161.2, 170.4, 8.6, "w"], ["fill", 400.6, 169.0, 174.0, 8.6, "w"], ["fill", 399.3, 176.8, 176.6, 8.6, "w"], ["fill", 398.5, 184.6, 178.2, 8.6, "w"], ["fill", 398.7, 192.4, 177.8, 152.4, "w"], ["line", 399.2, 344.8, 576.0, 344.8, "n"], ["t", 487.6, 380.4, "1 cup", "k", 20], ["t", 648.8, 344.8, "250 mL", "r", 22]], "crop": [-10, 0, 770, 500]}],
-    ["Pour 1 more cup. Count on: 250, 500. Make a mark.", {"k": "own", "marks": [["t", 150, 310, "250 mL", "k", 25], ["fill", 423.3, 122.2, 128.6, 8.6, "w"], ["fill", 417.9, 130.0, 139.5, 8.6, "w"], ["fill", 412.5, 137.8, 150.3, 8.6, "w"], ["fill", 408.4, 145.6, 158.3, 8.6, "w"], ["fill", 405.1, 153.4, 165.0, 8.6, "w"], ["fill", 402.4, 161.2, 170.4, 8.6, "w"], ["fill", 400.6, 169.0, 174.0, 8.6, "w"], ["fill", 399.3, 176.8, 176.6, 8.6, "w"], ["fill", 398.5, 184.6, 178.2, 8.6, "w"], ["fill", 398.7, 192.4, 177.8, 81.4, "w"], ["line", 399.2, 344.8, 576.0, 344.8, "n"], ["line", 399.2, 273.8, 576.0, 273.8, "n"], ["t", 487.6, 380.4, "1 cup", "k", 20], ["t", 487.6, 309.3, "1 cup", "k", 20], ["t", 648.8, 344.8, "250 mL", "r", 22], ["t", 648.8, 273.8, "500 mL", "r", 22]], "crop": [-10, 0, 770, 500]}],
-    ["Pour cup 3 and cup 4. That is all 4 cups. Count on in 250s.", {"k": "own", "marks": [["t", 150, 310, "250 mL", "k", 25], ["line", 399.2, 344.8, 576.0, 344.8, "n"], ["line", 399.2, 273.8, 576.0, 273.8, "n"], ["line", 399.2, 202.5, 576.0, 202.5, "n"], ["t", 487.6, 380.4, "1 cup", "k", 20], ["t", 487.6, 309.3, "1 cup", "k", 20], ["t", 487.6, 238.2, "1 cup", "k", 20], ["t", 487.6, 163.7, "1 cup", "k", 20], ["t", 648.8, 344.8, "250 mL", "r", 22], ["t", 648.8, 273.8, "500 mL", "r", 22], ["t", 648.8, 202.5, "750 mL", "r", 22], ["t", 648.8, 124.8, "? mL", "r", 22]], "crop": [-10, 0, 770, 500]}]
-   ],
-   "see": [
-    ["Look at the cup and the bottle. The cup holds 250 mL. The bottle holds 4 cups.", {"k": "own", "marks": [["t", 150, 310, "250 mL", "k", 25], ["t", 487.6, 270.4, "4 cups", "k", 25]], "crop": [-10, 0, 770, 500]}],
-    ["Split the water in the bottle into 4 equal parts. Each part is 1 cup.", {"k": "own", "marks": [["t", 150, 310, "250 mL", "k", 25], ["line", 399.2, 344.8, 576.0, 344.8, "n"], ["line", 399.2, 273.8, 576.0, 273.8, "n"], ["line", 399.2, 202.5, 576.0, 202.5, "n"], ["t", 487.6, 380.4, "1 cup", "k", 20], ["t", 487.6, 309.3, "1 cup", "k", 20], ["t", 487.6, 238.2, "1 cup", "k", 20], ["t", 487.6, 163.7, "1 cup", "k", 20]], "crop": [-10, 0, 770, 500]}],
-    ["Draw a bar with 4 cups. Each cup is 250 mL.", [{"k": "own", "marks": [["t", 150, 310, "250 mL", "k", 15], ["line", 399.2, 344.8, 576.0, 344.8, "n"], ["line", 399.2, 273.8, 576.0, 273.8, "n"], ["line", 399.2, 202.5, 576.0, 202.5, "n"]], "crop": [-10, 0, 770, 500], "h": 170}, {"k": "bar", "rows": [{"lab": "Bottle", "top": "? mL", "parts": [[250, "250", "b"], [250, "250", "b"], [250, "250", "b"], [250, "250", "b"]]}]}]],
-    ["Count on: 1 cup is 250 mL, 2 cups are 500 mL, 3 cups are 750 mL.", [{"k": "own", "marks": [["t", 150, 310, "250 mL", "k", 15], ["line", 399.2, 344.8, 576.0, 344.8, "n"], ["line", 399.2, 273.8, 576.0, 273.8, "n"], ["line", 399.2, 202.5, 576.0, 202.5, "n"]], "crop": [-10, 0, 770, 500], "h": 170}, {"k": "tab", "head": ["Cups", "1", "2", "3", "4"], "rows": [["mL", "250", "500", "750", "?"]], "first": true}]],
-    ["So write the mL for 4 cups. Then write it in liters.", [{"k": "own", "marks": [["t", 150, 310, "250 mL", "k", 15], ["line", 399.2, 344.8, 576.0, 344.8, "n"], ["line", 399.2, 273.8, 576.0, 273.8, "n"], ["line", 399.2, 202.5, 576.0, 202.5, "n"]], "crop": [-10, 0, 770, 500], "h": 170}, {"k": "eq", "rows": ["4 × 250 = ? mL", "? mL = ? L"], "size": 28}]]
-   ]
-  },
-  "fill": ["1,000", "1,000", "1"]
+  "answer": "The capacity is about 8,000 mL = 8 L.",
+  "pic": {"first": 1, "make": [["Pour 2,000 mL of water into a clear tank. It is a quarter full.", {"k": "jug", "jugs": [{"max": 4, "step": 1, "lev": 1, "unit": "of 4"}]}], ["Pour 2,000 mL more. Now it is 2 quarters full.", {"k": "jug", "jugs": [{"max": 4, "step": 1, "lev": 2, "unit": "of 4"}]}], ["Pour 2,000 mL again and again, until the tank is full. Count the parts.", {"k": "jug", "jugs": [{"max": 4, "step": 1, "lev": 4, "unit": "of 4"}]}]], "see": [["Look at the tank. The water fills 1 of 4 equal parts.", {"k": "jug", "jugs": [{"max": 4, "step": 1, "lev": 1, "unit": "of 4"}]}], ["Draw a bar for the full tank: 4 equal parts of 2,000 mL.", {"k": "bar", "rows": [{"lab": "Full", "top": "? mL", "parts": [[1, "2,000 mL", "b"], [1, "2,000 mL", "w", "d"], [1, "2,000 mL", "w", "d"], [1, "2,000 mL", "w", "d"]]}]}], ["So count 4 parts of 2,000 mL. Then write it in liters.", [{"k": "bar", "rows": [{"lab": "Full", "top": "? mL", "parts": [[1, "2,000 mL", "b"], [1, "2,000 mL", "b"], [1, "2,000 mL", "b"], [1, "2,000 mL", "b"]]}]}, {"k": "eq", "rows": ["4 × 2,000 = ? mL", "? mL = ? L"]}]]], "write": [{"k": "jug", "jugs": [{"max": 4, "step": 1, "lev": 1, "unit": "of 4"}]}, {"k": "jug", "jugs": [{"max": 4, "step": 1, "lev": 4, "unit": "of 4"}]}, {"k": "bar", "rows": [{"lab": "Full", "top": "? mL", "parts": [[1, "2,000 mL", "b"], [1, "2,000 mL", "w", "d"], [1, "2,000 mL", "w", "d"], [1, "2,000 mL", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "Full", "top": "8,000 mL", "parts": [[1, "2,000 mL", "b"], [1, "2,000 mL", "b"], [1, "2,000 mL", "b"], [1, "2,000 mL", "b"]]}]}, {"k": "eq", "rows": ["4 × 2,000 = 8,000 mL", "8,000 mL = 8 L"]}]]}
  },
  "wedo-0": {
   "goal": "We find: about how much the full pitcher holds.",

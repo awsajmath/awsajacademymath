@@ -71,21 +71,20 @@
   "answer": "The square is a quadrilateral, a parallelogram, a rectangle, a rhombus and a square."
  },
  "ido-1": {
-  "goal": "We find: where rectangle and rhombus go in the family tree.",
+  "goal": "We decide: are all rectangles squares? True or False.",
   "steps": [
-   "The top boxes are quadrilateral, then parallelogram.",
-   "One branch adds 4 right angles: rectangle.",
-   "The other branch adds 4 equal sides: rhombus.",
-   "Both branches meet at square: right angles and equal sides.",
-   "So write rectangle and rhombus in the 2 middle boxes."
+   "What makes a square? 4 right angles and 4 equal sides.",
+   "Does every rectangle have 4 equal sides? No.",
+   "A long rectangle has 2 long sides and 2 short sides.",
+   "So circle False: not every rectangle is a square."
   ],
-  "why": "Rectangles and rhombuses are both parallelograms, and a square is both, so they sit between parallelogram and square.",
+  "why": "A long rectangle does not have 4 equal sides, so it is not a square.",
   "say": [
-   "Right angles: rectangle.",
-   "Equal sides: rhombus.",
-   "Both meet at square."
+   "A square needs 4 right angles",
+   "and 4 equal sides.",
+   "All rectangles are squares: false."
   ],
-  "answer": "Rectangle and rhombus go in the 2 middle boxes, under parallelogram and above square."
+  "answer": "False: a rectangle does not always have 4 equal sides."
  },
  "pre-1": {
   "goal": "We find: the shape with 2 pairs of parallel sides, A or B.",
@@ -153,20 +152,21 @@
   "answer": "True: a square has 4 right angles, so it is a rectangle."
  },
  "wedo-2": {
-  "goal": "We decide: are all rectangles squares? True or False.",
+  "goal": "We find: where rectangle and rhombus go in the family tree.",
   "steps": [
-   "What makes a square? 4 right angles and 4 equal sides.",
-   "Does every rectangle have 4 equal sides? No.",
-   "A long rectangle has 2 long sides and 2 short sides.",
-   "So circle False: not every rectangle is a square."
+   "The top boxes are quadrilateral, then parallelogram.",
+   "One branch adds 4 right angles: rectangle.",
+   "The other branch adds 4 equal sides: rhombus.",
+   "Both branches meet at square: right angles and equal sides.",
+   "So write rectangle and rhombus in the 2 middle boxes."
   ],
-  "why": "A long rectangle does not have 4 equal sides, so it is not a square.",
+  "why": "Rectangles and rhombuses are both parallelograms, and a square is both, so they sit between parallelogram and square.",
   "say": [
-   "A square needs 4 right angles",
-   "and 4 equal sides.",
-   "All rectangles are squares: false."
+   "Right angles: rectangle.",
+   "Equal sides: rhombus.",
+   "Both meet at square."
   ],
-  "answer": "False: a rectangle does not always have 4 equal sides."
+  "answer": "Rectangle and rhombus go in the 2 middle boxes, under parallelogram and above square."
  },
  "wedo-3": {
   "goal": "We find: the property that all parallelograms have.",

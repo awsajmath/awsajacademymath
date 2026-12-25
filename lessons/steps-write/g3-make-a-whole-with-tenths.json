@@ -46,21 +46,21 @@
   "answer": "7 + 3 = 10 and 0.7 + 0.3 = 1."
  },
  "ido-1": {
-  "goal": "We find: how much is shaded and how much more fills the whole.",
+  "goal": "We find: 0.6 + ? = 1, as a decimal and as fractions.",
   "steps": [
-   "The square is 1 whole. Each column is 1 tenth.",
-   "Count the shaded columns.",
-   "Count on the white columns to 10.",
-   "So shaded 0.3 and not shaded 0.7. 0.3 + 0.7 = 1."
+   "The square is 1 whole: 10 tenths.",
+   "Count the shaded columns: 6 tenths. That is 0.6 or 6/10.",
+   "Count the white columns.",
+   "4 tenths is 0.4 or 4/10.",
+   "So 0.6 + 0.4 = 1 and 6/10 + 4/10 = 1."
   ],
-  "why": "3 tenths and 7 tenths make 10 tenths, 1 whole.",
+  "why": "6 tenths and 4 tenths make 10 tenths, 1 whole.",
   "say": [
-   "Each column is 1 tenth.",
-   "3 and 7 make 10.",
-   "0.3 and 0.7 make 1."
+   "6 and 4 make 10.",
+   "0.6 and 0.4 make 1.",
+   "6 tenths and 4 tenths make 1."
   ],
-  "answer": "Shaded 3 tenths = 0.3, not shaded 7 tenths = 0.7: 0.3 + 0.7 = 1.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "answer": "0.6 + 0.4 = 1, and 6/10 + 4/10 = 1."
  },
  "wedo-0": {
   "goal": "We find: the tenths on the left and on the right.",

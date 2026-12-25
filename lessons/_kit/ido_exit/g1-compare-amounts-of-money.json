@@ -1,0 +1,11 @@
+{
+ "id": "G1_Compare_amounts_of_money",
+ "module": "g1_compare_amounts_of_money",
+ "gap": "In the second Exit problem the riyals are the same, so students compare the dirhams. No I Do shows this, and You Do 3 asks it too.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

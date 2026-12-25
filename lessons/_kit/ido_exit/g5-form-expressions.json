@@ -1,0 +1,436 @@
+{
+ "id": "G5_Form_expressions",
+ "module": "g5_form_expressions",
+ "gap": "The Exit asks for double y and to simplify 3a + 2 + a + a. No I Do shows double or simplifying.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Write double x. Then simplify.\", svg=svg.stack(key(\"x\"), cubes(\"xx11111 x x\", \"x\"), gap=16), wide=True, work=AN(f'<p class=\"frame\">double x = {BOX}</p><p class=\"frame\">2x + 5 + x + x = {BOX}</p>', \"2x\", \"4x + 5\"), a=\"2x; 4x + 5\", notes=\"Double x is 2 cubes: 2x. 2 cubes, 1 cube and 1 cube make 4 cubes. The 5 ones stay: 4x + 5.\")",
+   "g": {
+    "intro": "In this problem we write double x and simplify an expression.",
+    "teach": "Double means 2 times, so double x is 2x. To simplify, put cubes with cubes and ones with ones.",
+    "how": [
+     "Double x is 2 cubes: 2x.",
+     "Cubes: 2x + x + x = 4x.",
+     "Ones: 5. They stay apart.",
+     "2x + 5 + x + x = 4x + 5."
+    ],
+    "say": "*Double* x is [2x]. / Cubes with cubes, / ones with ones. | 2x and x and x / make [4x]. / So it is [4x + 5].",
+    "tier": "Fewer: 2x + x + x only first. Then add the 5 ones.",
+    "watch": "Writing 9x. Response: “Is a red square a cube? Keep the ones apart.”",
+    "concrete": [
+     "Put out 2 green cubes, 5 red squares, 1 cube and 1 cube.",
+     "Slide all the cubes together: 4 cubes.",
+     "The 5 ones stay: 4x + 5."
+    ],
+    "visual": [
+     "Ring all the cubes: 4x.",
+     "Ring the ones: 5."
+    ],
+    "words": "x on its own is 1 cube. How many cubes in all? The ones stay ones.",
+    "best": [
+     {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "cube",
+        "n": 4,
+        "color": "green"
+       },
+       {
+        "kind": "cube",
+        "n": 5,
+        "color": "red",
+        "size": "small"
+       }
+      ]
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "2x",
+       "5",
+       "x",
+       "x"
+      ],
+      "groups": [
+       "x terms",
+       "numbers"
+      ],
+      "answers": [
+       0,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "parts": [
+       "2x",
+       "x",
+       "x",
+       5
+      ],
+      "whole": "?",
+      "answer": "4x + 5"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Double x is 2x. Now I count all the cubes. The ones stay apart.",
+    "ask": "What is 2x + 5 + x + x?",
+    "right": "4x + 5",
+    "mistake": "Writes 9x: counts the 5 ones as x too."
+   },
+   "steps": {
+    "goal": "We find: double x, and 2x + 5 + x + x in its simplest form.",
+    "steps": [
+     "Double means 2 times. Double x is 2 cubes: 2x.",
+     "Now simplify. Find the cubes: 2x, x and x. Find the ones: 5.",
+     "Put the cubes together: 2 + 1 + 1 = 4 cubes. Keep the ones apart.",
+     "So double x = 2x and 2x + 5 + x + x = 4x + 5."
+    ],
+    "why": "We can only put like terms together: cubes with cubes, ones with ones.",
+    "say": [
+     "Double x is 2x.",
+     "Cubes with cubes.",
+     "Ones with ones."
+    ],
+    "answer": "double x = 2x and 2x + 5 + x + x = 4x + 5.",
+    "keep": [
+     {
+      "k": "cards",
+      "items": [
+       "x",
+       "x"
+      ],
+      "w": 2
+     },
+     {
+      "k": "cards",
+      "items": [
+       "x",
+       "x",
+       "1",
+       "1",
+       "1",
+       "1",
+       "1",
+       "x",
+       "x"
+      ],
+      "w": 9,
+      "now": [
+       0,
+       1,
+       7,
+       8
+      ]
+     },
+     [
+      {
+       "k": "cards",
+       "items": [
+        "x",
+        "x",
+        "x",
+        "x"
+       ],
+       "w": 5
+      },
+      {
+       "k": "cards",
+       "items": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+       ],
+       "w": 5
+      },
+      {
+       "k": "tab",
+       "rows": [
+        [
+         "4",
+         "5"
+        ]
+       ],
+       "head": [
+        "cubes",
+        "ones"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "cards",
+       "items": [
+        "x",
+        "x",
+        "x",
+        "x"
+       ],
+       "w": 5
+      },
+      {
+       "k": "cards",
+       "items": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+       ],
+       "w": 5
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2x + 5 + x + x = 4x + 5"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "make": [
+      [
+       "Take 1 cube. Double it. How many cubes do you have now?",
+       {
+        "k": "cards",
+        "items": [
+         "x",
+         "x"
+        ],
+        "w": 2
+       }
+      ],
+      [
+       "Put out 2 cubes, 5 ones, 1 cube and 1 cube.",
+       {
+        "k": "cards",
+        "items": [
+         "x",
+         "x",
+         "1",
+         "1",
+         "1",
+         "1",
+         "1",
+         "x",
+         "x"
+        ],
+        "w": 9
+       }
+      ],
+      [
+       "Slide all the cubes together. How many cubes?",
+       [
+        {
+         "k": "cards",
+         "items": [
+          "x",
+          "x",
+          "x",
+          "x"
+         ],
+         "w": 5
+        },
+        {
+         "k": "cards",
+         "items": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+         ],
+         "w": 5
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Double means 2 times. How do we write 2 cubes?",
+       {
+        "k": "cards",
+        "items": [
+         "x",
+         "x"
+        ],
+        "w": 2
+       }
+      ],
+      [
+       "Find all the cubes. Then find the ones.",
+       {
+        "k": "cards",
+        "items": [
+         "x",
+         "x",
+         "1",
+         "1",
+         "1",
+         "1",
+         "1",
+         "x",
+         "x"
+        ],
+        "w": 9,
+        "now": [
+         0,
+         1,
+         7,
+         8
+        ]
+       }
+      ],
+      [
+       "Count the cubes. Count the ones. Keep them apart.",
+       [
+        {
+         "k": "cards",
+         "items": [
+          "x",
+          "x",
+          "x",
+          "x"
+         ],
+         "w": 5
+        },
+        {
+         "k": "cards",
+         "items": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+         ],
+         "w": 5
+        },
+        {
+         "k": "tab",
+         "rows": [
+          [
+           "?",
+           "?"
+          ]
+         ],
+         "head": [
+          "cubes",
+          "ones"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "cards",
+       "items": [
+        "x",
+        "x"
+       ],
+       "w": 2
+      },
+      {
+       "k": "cards",
+       "items": [
+        "x",
+        "x",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "x",
+        "x"
+       ],
+       "w": 9,
+       "now": [
+        0,
+        1,
+        7,
+        8
+       ]
+      },
+      [
+       {
+        "k": "cards",
+        "items": [
+         "x",
+         "x",
+         "x",
+         "x"
+        ],
+        "w": 5
+       },
+       {
+        "k": "cards",
+        "items": [
+         "1",
+         "1",
+         "1",
+         "1",
+         "1"
+        ],
+        "w": 5
+       },
+       {
+        "k": "tab",
+        "rows": [
+         [
+          "4",
+          "5"
+         ]
+        ],
+        "head": [
+         "cubes",
+         "ones"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "cards",
+        "items": [
+         "x",
+         "x",
+         "x",
+         "x"
+        ],
+        "w": 5
+       },
+       {
+        "k": "cards",
+        "items": [
+         "1",
+         "1",
+         "1",
+         "1",
+         "1"
+        ],
+        "w": 5
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "2x + 5 + x + x = 4x + 5"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "4 green cubes, 5 red counters",
+   "show": [
+    "2x",
+    "4x + 5"
+   ]
+  }
+ }
+}

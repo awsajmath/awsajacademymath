@@ -25,6 +25,8 @@
   "f6447b752e": "1 m is *1,000 mm*. / Small to big: divide. | 52,000 ÷ 1,000 = [52]. / 52,000 mm = [52] m.",
   "5c748e7608": "I check each *fact*. / 50 cm is half a meter. | 1 m = 1,000 mm: [true]. / 50 cm = 5 m: [false]. / 2 km = 2,000 m: [true].",
   "4463db08ea": "I change them all / to the *same unit*, cm. | 2 m = [200] cm. / 1,800 mm = [180] cm. / [150 cm], [1,800 mm], [2 m].",
-  "99527e3eb3": "1 m is *1,000 mm*. / × 100 is m to cm. | 1 m = [1,000] mm. / So I multiply by [1,000]."
+  "99527e3eb3": "1 m is *1,000 mm*. / × 100 is m to cm. | 1 m = [1,000] mm. / So I multiply by [1,000].",
+  "4a6a66260c": "1 cm is 10 mm. / *100 cm* is 1 m. | 8 cm = [80] mm. / 350 cm = [3] m [50] cm.",
+  "a6a9ca1a7a": "Big unit to small unit, / I *multiply* by 100. | 12.5 × 100 = [1,250]. / 12.5 m = [1,250] cm."
  }
 }

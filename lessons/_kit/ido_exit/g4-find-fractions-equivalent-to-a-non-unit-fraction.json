@@ -1,0 +1,11 @@
+{
+ "id": "G4_Equivalent_to_a_non_unit_fraction",
+ "module": "g4_equivalent_non_unit_fraction",
+ "gap": "In the Exit students must find what to multiply by (4/9 = 20/□). The I Do gives the multiplier or a picture.",
+ "swap": [
+  [
+   "ido-2",
+   "wedo-3"
+  ]
+ ]
+}

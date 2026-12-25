@@ -166,35 +166,22 @@
   "box": ["3", "1"]
  },
  "ido-1": {
-  "goal": "We find: 15/4 as a mixed number.",
+  "goal": "We decide: is 21/7 equal to a whole number?",
   "steps": [
-   "4 fourths make 1 whole bar.",
-   "Count the full bars: 4, 8, 12 fourths. That is 3 wholes.",
-   "15 − 12 = 3. 3 fourths are left.",
-   "So 15/4 = 3 3/4."
+   "7 sevenths make 1 whole bar.",
+   "Count the sevenths in the full bars: 7, 14, 21.",
+   "21 ÷ 7 = 3. No parts are left.",
+   "So circle Yes. 21/7 = 3."
   ],
-  "why": "Each full bar is 1 whole. The parts in the last bar are the fraction.",
+  "why": "All 3 bars are full. Nothing is left over.",
   "say": [
-   "4 fourths make 1 whole.",
-   "3 full bars.",
-   "3 and 3 fourths."
+   "7 sevenths make 1 whole.",
+   "21 ÷ 7 = 3.",
+   "Yes: 21/7 = 3."
   ],
-  "answer": "15/4 = 3 3/4.",
-  "pic": {
-   "fp": "99lr5t",
-   "make": [
-    ["Take 15 pieces. Each piece is 1 fourth.", {"k": "bar", "rows": [{"lab": "Pieces", "n": [15, 1, "", "o"]}]}],
-    ["Put 4 pieces together. 4 fourths make 1 whole.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [4, 1, "1/4", "o"]}, {"lab": "Left", "n": [11, 1, "1/4", "g"]}]}],
-    ["Make 1 more whole. Go on until you cannot make a whole.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [4, 1, "1/4", "o"]}, {"lab": "1 whole", "n": [4, 1, "1/4", "o"]}, {"lab": "Left", "n": [7, 1, "1/4", "g"]}]}]
-   ],
-   "see": [
-    ["Look at the bars. Each bar is 1 whole. It is cut into 4 fourths.", {"k": "own", "marks": [["ring", 2, 2, 328, 48]], "crop": [-6, -6, 720, 220]}],
-    ["Count the fourths in the full bars: 4 fourths, 8 fourths. What comes next?", {"k": "own", "marks": [["t", 360, 26, "4/4", "r", 22], ["t", 360, 78, "8/4", "r", 22], ["t", 360, 130, "?", "r", 20]], "crop": [-6, -6, 390, 166]}],
-    ["Look at the last bar. It is not full. Count only the blue parts.", {"k": "own", "marks": [["ring", 2, 158, 328, 48]], "crop": [-6, -6, 720, 220]}],
-    ["So write the number of full bars. Then write how many fourths are in the last bar.", {"k": "own"}]
-   ]
-  },
-  "box": ["3", "3"]
+  "answer": "Yes. 21/7 = 3.",
+  "keep": [{"k": "bar", "rows": [{"lab": "1 whole", "n": [7, 1, "1/7", "b"]}]}, {"k": "bar", "rows": [{"lab": "7", "n": [7, 1, "1/7", "b"]}, {"lab": "14", "n": [7, 1, "1/7", "b"]}, {"lab": "21", "n": [7, 1, "1/7", "b"]}]}, [{"k": "bar", "rows": [{"lab": "1", "n": [7, 1, "", "b"]}, {"lab": "2", "n": [7, 1, "", "b"]}, {"lab": "3", "n": [7, 1, "", "b"]}]}, {"k": "gk", "p": [["eq", "21 ÷ 7 = 3", 36]]}], [{"k": "gk", "p": [["eq", "21/7 = {b:3}", 36]]}, {"k": "gk", "p": [["opt", [["Yes", "now"], "No"], {"per": 2}]]}]],
+  "pic": {"make": [["Take 21 pieces. Each piece is 1 seventh.", {"k": "bar", "rows": [{"lab": "Pieces", "n": [21, 1, "", "o"]}]}], ["Put 7 pieces together. 7 sevenths make 1 whole.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [7, 1, "1/7", "o"]}, {"lab": "Left", "n": [14, 1, "", "g"]}]}], ["Make more wholes. Are any pieces left?", {"k": "bar", "rows": [{"lab": "1 whole", "n": [7, 1, "1/7", "o"]}, {"lab": "1 whole", "n": [7, 1, "1/7", "o"]}, {"lab": "1 whole", "n": [7, 1, "1/7", "o"]}]}]], "see": [["Look at the bars. Each bar is 1 whole. It is cut into 7 sevenths.", {"k": "bar", "rows": [{"lab": "1", "n": [7, 1, "1/7", "b"]}, {"lab": "2", "n": [7, 1, "1/7", "b"]}, {"lab": "3", "n": [7, 1, "1/7", "b"]}]}], ["Look at the last bar. Is it full? Are any parts left over?", {"k": "bar", "rows": [{"lab": "1", "n": [7, 1, "1/7", "b"]}, {"lab": "2", "n": [7, 1, "1/7", "b"]}, {"lab": "3", "n": [7, 1, "1/7", "b"]}]}], ["Every bar is full, so it is a whole number. Count the bars.", [{"k": "bar", "rows": [{"lab": "1", "n": [7, 1, "1/7", "b"]}, {"lab": "2", "n": [7, 1, "1/7", "b"]}, {"lab": "3", "n": [7, 1, "1/7", "b"]}]}, {"k": "gk", "p": [["eq", "21/7 = ?", 36]]}]]]}
  },
  "ido-2": {
   "goal": "We find: 17/5 as a mixed number.",

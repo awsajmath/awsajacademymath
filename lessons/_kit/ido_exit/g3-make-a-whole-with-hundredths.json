@@ -1,0 +1,11 @@
+{
+ "id": "G3_Make_a_whole_with_hundredths",
+ "module": "g3_make_a_whole_with_hundredths",
+ "gap": "The Exit also writes the bond as fractions (□/100 + □/100 = 1). No I Do shows hundredths as fractions.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-2"
+  ]
+ ]
+}

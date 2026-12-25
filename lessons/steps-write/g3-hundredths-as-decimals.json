@@ -58,19 +58,23 @@
   "answer": "10 hundredths = 1 tenth = 0.1."
  },
  "ido-2": {
-  "goal": "We find: 1 tenth and 3 hundredths as a decimal.",
+  "goal": "We find: 13 hundredths as a decimal, then its 2 parts.",
   "steps": [
-   "Place value chart: ones, tenths, hundredths.",
-   "Put 0 in the ones, 1 in the tenths, 3 in the hundredths.",
-   "So 1 tenth and 3 hundredths = 0.13."
+   "13 hundredths is 1 tenth and 3 hundredths.",
+   "Write the 1 in the tenths and the 3 in the hundredths.",
+   "Break it apart. One part is 0.03: the 3 in the hundredths.",
+   "The other part is the 1 in the tenths.",
+   "So 0.13 = 0.1 + 0.03."
   ],
   "why": "Each digit shows one part: 1 tenth and 3 hundredths.",
   "say": [
-   "1 tenth and 3 hundredths.",
-   "That is 13 hundredths.",
-   "It is 0.13."
+   "13 hundredths is 0.13.",
+   "Break apart: tenths and hundredths.",
+   "0.13 = 0.1 + 0.03."
   ],
-  "answer": "1 tenth and 3 hundredths = 0.13."
+  "answer": "13 hundredths = 0.13, and 0.13 = 0.1 + 0.03.",
+  "keep": [{"k": "sq100", "n": 10, "n2": 3}, {"k": "pv", "cols": "O . t h", "rows": ["0.13"], "hl": ["t", "h"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.13", "0.03"], "hl": ["h"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.13", "0.03", "0.?"], "hl": ["t"]}, [{"k": "pv", "cols": "O . t h", "rows": ["0.13", "0.03", "0.1"]}, {"k": "gk", "p": [["eq", "0.13 = {b:0.1} + 0.03", 36]]}]],
+  "pic": {"make": [["Take one 0.1 counter and three 0.01 counters. This is 13 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 1, "h": 3}]}], ["Point to the three 0.01 counters. They are 3 hundredths: 0.03.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 1, "h": 3}], "hl": ["h"]}], ["Take them away. Which counter is left?", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 1}], "hl": ["t"]}]], "see": [["Look at the hundred square. The full column is 1 tenth.", {"k": "sq100", "n": 10, "names": ["1 full column"]}], ["3 more squares are 3 hundredths.", {"k": "sq100", "n": 10, "n2": 3, "names": ["1 column and 3 squares"]}], ["Write the tenths, then the hundredths. What decimal is it?", [{"k": "sq100", "n": 10, "n2": 3}, {"k": "gk", "p": [["eq", "13 hundredths = [?]", 36]]}]], ["So break it apart. The 3 squares are 0.03. What is the full column worth?", [{"k": "sq100", "n": 10, "n2": 3}, {"k": "gk", "p": [["eq", "[?] + 0.03", 36]]}]]]}
  },
  "wedo-0": {
   "goal": "We decide: is Saad right that there are 6 hundreds?",

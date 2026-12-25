@@ -25,6 +25,7 @@
   "16dd6d4159": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "8b07d08488": "Fewer: order 5, −1 and −9 only. Then place −3.",
   "5465fbc7c0": "Choice of 2: −4 or −10? Ask, which is further left?",
-  "224175a9a1": "Fewer: find 1 number between −4 and 0 on the line. Then find 2 more."
+  "224175a9a1": "Fewer: find 1 number between −4 and 0 on the line. Then find 2 more.",
+  "fc8f75ac1f": "Fewer: do −2 and 1 only. Ask, which side of 0?"
  }
 }

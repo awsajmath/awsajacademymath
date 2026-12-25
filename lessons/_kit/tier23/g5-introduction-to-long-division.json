@@ -25,6 +25,8 @@
   "7b5aac4741": "Give the first step: stars make 31 flags is written. Student does 899 ÷ 31, then picks the smaller.",
   "fdd250bc7a": "Give the first step: the estimate, between 20 and 30, is written. Student tries 124 × 23.",
   "42708c4ce9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "7566ff4dd1": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "7566ff4dd1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f1d904230a": "Give the first step: 74 − 65 = 9 is written. Student brings down 1: 91 ÷ 13.",
+  "a10460ffa6": "Smaller: 12 ÷ ☐ = 4 first. 12 ÷ 4 = 3, so the missing number is 3."
  }
 }

@@ -1,0 +1,429 @@
+{
+ "id": "G5_Solve_multi_step_problems",
+ "module": "g5_solve_multi_step_problems",
+ "gap": "The Exit asks how many FULL boxes, so the remainder is left out. No I Do has a remainder. I Do 2 must also keep \"multiply, then subtract\".",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"There are 18 pencils in a pack. A school has 25 packs. 75 pencils are given out. The rest go in boxes of 24. How many FULL boxes?\", svg=P(3, \"full boxes\", grid=True), work=\"\",\n a=\"18 × 25 = 450; 450 − 75 = 375; 375 ÷ 24 = 15 r 15; 15 full boxes\", notes=\"Step 1: all the pencils: 18 × 25 = 450. Step 2: pencils left: 450 − 75 = 375. Step 3: boxes of 24: 24 × 15 = 360, so 375 ÷ 24 = 15 r 15. The 15 pencils left over do not fill a box. 15 full boxes.\")",
+   "g": {
+    "intro": "In this problem we find how many full boxes.",
+    "teach": "Multiply, subtract, then divide. The remainder does not fill a box, so we leave it out.",
+    "how": [
+     "Step 1: all the pencils: 18 × 25 = 450.",
+     "Step 2: pencils left: 450 − 75 = 375.",
+     "Step 3: boxes: 375 ÷ 24 = 15 r 15.",
+     "Full boxes only: 15."
+    ],
+    "say": "I do *one step* at a time. / *Full* boxes: no remainder. | 18 × 25 = [450]. / 450 − 75 = [375]. / 375 ÷ 24 = [15] r [15]. / [15] full boxes.",
+    "tier": "Partly done: 18 × 25 = 450 is written. Student subtracts 75, then divides by 24.",
+    "watch": "Writing 16 boxes. Response: “Is the last box full? 15 pencils do not fill a box of 24.”",
+    "concrete": [
+     "Use counters: 14 counters in cups of 4.",
+     "3 cups are full. 2 counters are left over.",
+     "Now the story: 375 pencils in boxes of 24. 15 full, 15 left over."
+    ],
+    "visual": [
+     "Bar 1: 450 cut into 75 and ?.",
+     "Bar 2: 375 cut into boxes of 24. The last part is too small."
+    ],
+    "words": "Is the last box full? The question asks for FULL boxes.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 25,
+      "each": 18,
+      "total": "?",
+      "unit": "pencils",
+      "answer": 450,
+      "label": "Step 1: all the pencils"
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 450,
+      "parts": [
+       75,
+       "?"
+      ],
+      "unit": "pencils",
+      "answer": 375,
+      "label": "Step 2: pencils left"
+     },
+     {
+      "k": "ratiotable",
+      "rows": [
+       "boxes",
+       "pencils"
+      ],
+      "pairs": [
+       [
+        1,
+        24
+       ],
+       [
+        10,
+        240
+       ],
+       [
+        15,
+        360
+       ],
+       [
+        16,
+        384
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Find all the pencils, subtract 75, then divide by 24.",
+    "ask": "15 pencils are left over. Do they fill a box?",
+    "right": "No. 375 ÷ 24 = 15 r 15, so 15 full boxes.",
+    "mistake": "Writes 16: counts the box that is not full."
+   },
+   "steps": {
+    "goal": "We find: how many FULL boxes.",
+    "steps": [
+     "Step 1: find all the pencils. 18 × 25 = 450.",
+     "Step 2: 75 are given out. 450 − 75 = 375.",
+     "Step 3: put 375 pencils in boxes of 24.",
+     "15 boxes hold 360. 15 pencils are left over.",
+     "So there are 15 FULL boxes. 15 pencils do not fill a box."
+    ],
+    "why": "Only full boxes count, so we leave out the remainder.",
+    "say": [
+     "450 pencils in all.",
+     "375 pencils are left.",
+     "15 full boxes."
+    ],
+    "answer": "15 full boxes",
+    "keep": [
+     [
+      {
+       "k": "tab",
+       "head": [
+        "packs",
+        "pencils"
+       ],
+       "rows": [
+        [
+         "1",
+         "18"
+        ],
+        [
+         "25",
+         "450"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "18 × 25 = 450"
+       ],
+       "size": 36
+      }
+     ],
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          75,
+          "75",
+          "y"
+         ],
+         [
+          375,
+          "375 left",
+          "b"
+         ]
+        ],
+        "top": "450 pencils"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           24,
+           "24",
+           "b"
+          ],
+          [
+           24,
+           "24",
+           "b"
+          ],
+          [
+           24,
+           "24",
+           "b"
+          ],
+          [
+           90,
+           "...",
+           "w",
+           "d"
+          ]
+         ],
+         "top": "375"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "375 ÷ 24 = ?"
+       ],
+       "size": 36
+      }
+     ],
+     {
+      "k": "tab",
+      "head": [
+       "boxes",
+       "pencils",
+       "pencils left"
+      ],
+      "rows": [
+       [
+        "10",
+        "240",
+        "135"
+       ],
+       [
+        "5 more",
+        "120",
+        "15"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "tab",
+       "head": [
+        "boxes",
+        "pencils",
+        "pencils left"
+       ],
+       "rows": [
+        [
+         "10",
+         "240",
+         "135"
+        ],
+        [
+         "5 more",
+         "120",
+         "15"
+        ]
+       ],
+       "h": 200
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "375 ÷ 24 = 15 r 15",
+         36
+        ],
+        [
+         "eq",
+         "{b:15} FULL boxes",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "make": [
+      [
+       "Try it with small numbers. Take 14 counters. Put 4 in each cup.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            14,
+            "b"
+           ]
+          ],
+          {
+           "per": 7
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "3 cups are full. 2 counters are left over. How many FULL cups?",
+       {
+        "k": "grp",
+        "n": 3,
+        "each": 4,
+        "left": 2,
+        "as": "dot"
+       }
+      ],
+      [
+       "The last 2 counters do not fill a cup. Now do the same with 375 pencils and boxes of 24.",
+       {
+        "k": "tab",
+        "head": [
+         "",
+         "full",
+         "left over"
+        ],
+        "rows": [
+         [
+          "14 in cups of 4",
+          "3 cups",
+          "2"
+         ],
+         [
+          "375 in boxes of 24",
+          "? boxes",
+          "?"
+         ]
+        ],
+        "first": true
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the story 2 times. Circle the 4 numbers. What do we find?",
+       {
+        "k": "story",
+        "nums": [
+         "18 pencils",
+         "25 packs",
+         "75 given out",
+         "boxes of 24"
+        ],
+        "q": "How many FULL boxes?"
+       }
+      ],
+      [
+       "Step 1: find all the pencils. 18 × 25 = ?",
+       {
+        "k": "area",
+        "w": [
+         20,
+         5
+        ],
+        "h": [
+         18
+        ],
+        "wl": [
+         "20",
+         "5"
+        ],
+        "hl": [
+         "18"
+        ],
+        "cells": [
+         [
+          "360",
+          "90"
+         ]
+        ]
+       }
+      ],
+      [
+       "360 + 90 = 450 pencils. Step 2: 75 are given out. How many are left?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "450 pencils",
+          "parts": [
+           [
+            75,
+            "75",
+            "y"
+           ],
+           [
+            375,
+            "? left",
+            "b"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "375 are left. Step 3: put them in boxes of 24. 10 boxes hold 240.",
+       {
+        "k": "tab",
+        "head": [
+         "boxes",
+         "pencils",
+         "pencils left"
+        ],
+        "rows": [
+         [
+          "10",
+          "240",
+          "135"
+         ],
+         [
+          "? more",
+          "?",
+          "?"
+         ]
+        ]
+       }
+      ],
+      [
+       "135 are left. 5 boxes hold 120. Do the last pencils fill a box?",
+       {
+        "k": "tab",
+        "head": [
+         "boxes",
+         "pencils",
+         "pencils left"
+        ],
+        "rows": [
+         [
+          "10",
+          "240",
+          "135"
+         ],
+         [
+          "5 more",
+          "120",
+          "?"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "14 counters, 4 cups",
+   "show": {
+    "v": [],
+    "at": {
+     "1": "18 × 25 = 450",
+     "3": "450 − 75 = 375",
+     "5": "375 ÷ 24 = 15 r 15",
+     "6": "15"
+    }
+   }
+  }
+ }
+}

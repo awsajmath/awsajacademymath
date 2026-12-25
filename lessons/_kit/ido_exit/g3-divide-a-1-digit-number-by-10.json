@@ -1,0 +1,210 @@
+{
+ "id": "G3_Divide_a_1digit_number_by_10",
+ "module": "g3_divide_a_1digit_number_by_10",
+ "gap": "The Exit asks for the missing first number (□ ÷ 10 = 0.4). Every I Do gives the first number.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Each row is 1 one. Complete.\", svg=tenths_rows(5), work=AN(fr(f\"5 ÷ 10 = {BOX}\") + fr(f\"{BOX} ÷ 10 = 0.2\"), \"0.5\", \"2\"), a=\"5 ÷ 10 = 0.5 and 2 ÷ 10 = 0.2\", notes=\"5 rows are 5 ones. 1 column is 1 of 10 equal groups: 5 tenths. 5 ÷ 10 = 0.5. Go back: 0.2 is 2 tenths, so the first number was 2 ones. 2 ÷ 10 = 0.2.\")",
+   "g": {
+    "intro": "In this problem we divide by 10. Then we go back to find the first number.",
+    "teach": "÷ 10 makes ones into tenths. To go back, multiply by 10: 2 tenths come from 2 ones.",
+    "how": [
+     "5 rows: 5 ones. Count 1 column: 5 tenths, 0.5.",
+     "? ÷ 10 = 0.2: go back. 0.2 × 10.",
+     "2 tenths become 2 ones, so 2 ÷ 10 = 0.2."
+    ],
+    "say": "5 ones divided by 10 / is [5] *tenths*. | I go back: *times 10*. / 2 tenths come from [2] ones. / [2] ÷ 10 = 0.2.",
+    "tier": "First: 5 ÷ 10 with the rows. Then cover 3 rows: 2 rows are left. What is 1 column now?",
+    "watch": "Writing 0.02 for the first number. Response: “Was the first number bigger or smaller than 0.2?”",
+    "concrete": [
+     "Put 5 one counters in the ones. ÷ 10: exchange them for 5 tenth counters.",
+     "Now put 2 tenth counters in the tenths: 0.2.",
+     "Go back: × 10. Exchange them for 2 one counters."
+    ],
+    "visual": [
+     "Point to the 5 rows, then to the ringed column: 0.5.",
+     "Write 0.2 in an ones and tenths chart.",
+     "Draw an arrow 1 place left: 2."
+    ],
+    "words": "÷ 10 moves the digit right. To go back, move it left.",
+    "best": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t"
+      ],
+      "digits": "0.2"
+     },
+     {
+      "k": "decimalgrid",
+      "grid": 10,
+      "shaded": 5
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 1,
+      "step": 0.1,
+      "labels": "ends",
+      "decimals": 1,
+      "marks": [
+       0.5,
+       0.2
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "The first number is missing, so I go back: times 10.",
+    "ask": "2 tenths come from how many ones?",
+    "right": "0.5 and 2",
+    "mistake": "Writes 0.02: divides again and does not go back."
+   },
+   "steps": {
+    "goal": "We find: the 2 missing numbers.",
+    "steps": [
+     "5 ÷ 10: write 5 in the ones.",
+     "÷ 10: the 5 moves 1 place right. Write 0 in the ones.",
+     "? ÷ 10 = 0.2. Go back: 0.2 × 10.",
+     "× 10: the 2 moves 1 place left. 2 tenths become 2 ones.",
+     "So 5 ÷ 10 = 0.5 and 2 ÷ 10 = 0.2."
+    ],
+    "why": "× 10 undoes ÷ 10. Check: 2 ones ÷ 10 is 2 tenths.",
+    "say": [
+     "÷ 10: 1 place right.",
+     "Go back: 1 place left.",
+     "2 ÷ 10 = 0.2."
+    ],
+    "answer": "5 ÷ 10 = 0.5 and 2 ÷ 10 = 0.2.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "O . t",
+      "rows": [
+       [
+        "start",
+        "5"
+       ],
+       [
+        "÷ 10",
+        ""
+       ]
+      ],
+      "same": true
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "O . t",
+       "rows": [
+        [
+         "start",
+         "5"
+        ],
+        [
+         "÷ 10",
+         "0.5"
+        ]
+       ],
+       "same": true,
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "5 ÷ 10 = [?]",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "O . t",
+       "rows": [
+        [
+         "start",
+         "0.2"
+        ],
+        [
+         "× 10",
+         ""
+        ]
+       ],
+       "same": true
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "[?] ÷ 10 = 0.2",
+         36
+        ],
+        [
+         "eq",
+         "0.2 × 10 = [?]",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "O . t",
+       "rows": [
+        [
+         "start",
+         "0.2"
+        ],
+        [
+         "× 10",
+         "2"
+        ]
+       ],
+       "same": true,
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "0.2 × 10 = [?]",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "5 ÷ 10 = {b:0.5}",
+        48
+       ],
+       [
+        "eq",
+        "{b:2} ÷ 10 = 0.2",
+        48
+       ]
+      ]
+     }
+    ]
+   },
+   "materials": "1 ones and tenths chart, 5 one counters, 5 tenth counters"
+  }
+ }
+}

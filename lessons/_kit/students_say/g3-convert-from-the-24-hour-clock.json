@@ -27,6 +27,7 @@
   "ba751a9884": "00 is *midnight*. / Midnight is 12 a.m. | 00:20 is [12:20 a.m.]",
   "89c248d02e": "*Before 12*, / I keep the hour. | 09:00 is [9:00 a.m.] / I subtract 12 only / from hour [13].",
   "e4050d69a5": "Hour 13 or more: / I *subtract 12*. / The minutes stay. | 17 − 12 = [5]. / 17:25 is [5:25 p.m.]",
-  "801e3e6a3c": "Hour 13 or more: / I *subtract 12*. | 13 − 12 = [1]. / 13:15 is [1:15 p.m.] / I circle [b]."
+  "801e3e6a3c": "Hour 13 or more: / I *subtract 12*. | 13 − 12 = [1]. / 13:15 is [1:15 p.m.] / I circle [b].",
+  "361fddacd5": "Hour 13 or more: / I *subtract 12*. / The minutes stay. | 21 − 12 = [9]. / 21:12 is [9:12 p.m.]"
  }
 }
