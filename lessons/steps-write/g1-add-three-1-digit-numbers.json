@@ -283,20 +283,21 @@
   "keep": [0, {"k": "line", "lo": 8, "hi": 15, "jumps": [[9, 10, "1"], [10, 11, "2"], [11, 12, "3"], [12, 13, "4"], [13, 14, "5"]], "pts": [[9, "start", "r"]]}, [{"k": "gk", "p": [["pw", "14", ["9", "?"]]]}, {"k": "eq", "rows": ["9 + ? = 14"]}], [{"k": "gk", "p": [["pw", "14", ["9", "5"]]]}, {"k": "eq", "rows": ["9 + 5 = 14"]}]]
  },
  "ido-1": {
-  "goal": "We find: 1 + 5 + 9 and 9 + 1 + 5.",
+  "goal": "We find: 7 + ? = 11",
   "steps": [
-   "5 + 9 + 1 = 15.",
-   "1 + 5 + 9 has the same 3 numbers. The total is the same.",
-   "Check: 9 + 1 = 10, and 10 + 5 = 15.",
-   "So 1 + 5 + 9 = 15 and 9 + 1 + 5 = 15."
+   "Look at the ten frame. There are 7. The total is 11.",
+   "Fill the frame first: 7 + 3 = 10.",
+   "Put 1 more in the next frame: 10 + 1 = 11.",
+   "We put in 3 and 1 more. 3 + 1 = 4.",
+   "So 7 + 4 = 11. The missing number is 4."
   ],
-  "why": "A new order does not add or take away any.",
+  "why": "7 and 4 make 11. Check: 11 − 7 = 4.",
   "say": [
-   "Same numbers, new order.",
-   "The total stays the same.",
-   "9 + 1 = 10. 10 + 5 = 15."
+   "7 + 3 = 10.",
+   "10 + 1 = 11.",
+   "3 + 1 = 4. 7 + 4 = 11."
   ],
-  "answer": "Both totals are 15."
+  "answer": "7 + 4 = 11. The missing number is 4."
  },
  "wedo-3": {
   "goal": "We decide: is 4 + 3 + 6 = 6 + 3 + 4 true or false?",

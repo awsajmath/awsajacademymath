@@ -1,0 +1,301 @@
+{
+ "id": "G4_Multiply_by_10_100_and_1000",
+ "module": "g4_multiply_by_10_100_and_1000",
+ "gap": "The second Exit problem is 8 × 1,000 and how the digit moves. The I Do problems only show × 100 and × 10.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Find 9 × 10, 9 × 100 and 9 × 1,000. How does the 9 move?\", svg=pvd(C, [digits(C, \"9\"), {}, {}, {}], labels={1: \"× 10\", 2: \"× 100\", 3: \"× 1,000\"}, cw=68, rh=50, fs=36), work=AN(fr(f\"× 10: {BOX}\") + fr(f\"× 100: {BOX}\") + fr(f\"× 1,000: {BOX}\"), \"90\", \"900\", \"9,000\"), a=\"90, 900 and 9,000: the 9 moves 1, 2 and 3 places left\", notes=\"SAY: “× 10: 1 place left. × 100: 2 places left. × 1,000: 3 places left. A 0 holds each empty place.” 90, 900, 9,000.\")",
+   "g": {
+    "intro": "In this problem we multiply 9 by 10, 100 and 1,000.",
+    "teach": "The 9 moves 1, 2 or 3 places to the left. A 0 holds each empty place.",
+    "how": [
+     "× 10: 1 place left. 9 tens = 90.",
+     "× 100: 2 places left. 9 hundreds = 900.",
+     "× 1,000: 3 places left. 9 thousands = 9,000."
+    ],
+    "say": "The 9 moves / *1, 2 or 3 places* left. | 9 × 10 = [90]. / 9 × 100 = [900]. / 9 × 1,000 = [9,000].",
+    "tier": "Fewer: do 9 × 10 and 9 × 100 first. Then 9 × 1,000.",
+    "watch": "Writing 900 for 9 × 1,000. Response: “× 1,000 is 3 places. Count them.”",
+    "concrete": [
+     "Put a 9 digit card in the ones.",
+     "Slide it 1 place left: 90. Go back. Slide it 2 places: 900.",
+     "Go back. Slide it 3 places: 9,000."
+    ],
+    "visual": [
+     "Draw a chart with 4 rows. Write 9 in the ones.",
+     "Draw the 9 after 1, 2 and 3 places. Fill in the 0s."
+    ],
+    "words": "Where is the 9 now? Where does it go? What holds the empty places?",
+    "best": [
+     {
+      "k": "pvslide",
+      "n": 9,
+      "op": "×",
+      "by": 1000
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": 9
+     },
+     {
+      "k": "arrowcards",
+      "n": 9000,
+      "split": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "× 10 is 1 place left, × 100 is 2 places, × 1,000 is 3 places.",
+    "ask": "How does the 9 move for × 1,000?",
+    "right": "3 places left: 9,000. 0s fill the empty places.",
+    "mistake": "Writes 900: moves the 9 only 2 places."
+   },
+   "steps": {
+    "goal": "We find: 9 × 10, 9 × 100 and 9 × 1,000.",
+    "steps": [
+     "Write 9 in the ones place.",
+     "× 10: the 9 moves 1 place left. Write 0 in the ones: 90.",
+     "× 100: the 9 moves 2 places left. Write two 0s: 900.",
+     "× 1,000: the 9 moves 3 places left. Write three 0s.",
+     "So 9 × 10 = 90, 9 × 100 = 900 and 9 × 1,000 = 9,000."
+    ],
+    "why": "Each place to the left is 10 times as much.",
+    "say": [
+     "10: 1 place. 100: 2 places.",
+     "1,000: 3 places.",
+     "90, 900, 9,000."
+    ],
+    "answer": "9 × 10 = 90. 9 × 100 = 900. 9 × 1,000 = 9,000.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Put 9 one counters in the ones column.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "O": 9
+         }
+        ]
+       }
+      ],
+      [
+       "× 10: exchange each one for a ten. The counters go 1 column left.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "O": 9
+         },
+         {
+          "T": 9
+         }
+        ]
+       }
+      ],
+      [
+       "× 100: exchange each one for a hundred. The counters go 2 columns left.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "O": 9
+         },
+         {
+          "H": 9
+         }
+        ]
+       }
+      ],
+      [
+       "× 1,000: exchange each one for a thousand. They go 3 columns left.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "O": 9
+         },
+         {
+          "Th": 9
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Write 9 in the chart. It is 9 ones.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "rows": [
+         "9"
+        ]
+       }
+      ],
+      [
+       "× 10: the 9 moves 1 place left, to the tens.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "rows": [
+         "9",
+         "9_"
+        ],
+        "move": [
+         0,
+         1
+        ]
+       }
+      ],
+      [
+       "× 100: the 9 moves 2 places left, to the hundreds.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "rows": [
+         "9",
+         "9__"
+        ],
+        "move": [
+         0,
+         1
+        ]
+       }
+      ],
+      [
+       "× 1,000: the 9 moves 3 places left, to the thousands.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "rows": [
+         "9",
+         "9___"
+        ],
+        "move": [
+         0,
+         1
+        ]
+       }
+      ],
+      [
+       "So fill the empty places with 0. Write the 3 answers.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "rows": [
+         [
+          "× 10",
+          "9?"
+         ],
+         [
+          "× 100",
+          "9??"
+         ],
+         [
+          "× 1,000",
+          "9???"
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "rows": [
+        "9"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "rows": [
+        [
+         "",
+         "9"
+        ],
+        [
+         "× 10",
+         "90"
+        ]
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "rows": [
+        [
+         "",
+         "9"
+        ],
+        [
+         "× 100",
+         "900"
+        ]
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "rows": [
+        [
+         "",
+         "9"
+        ],
+        [
+         "× 1,000",
+         "9???"
+        ]
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "rows": [
+        [
+         "× 10",
+         "90"
+        ],
+        [
+         "× 100",
+         "900"
+        ],
+        [
+         "× 1,000",
+         "9000"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "materials": "1 place value chart, 1 digit card 9, 0 cards"
+  }
+ }
+}

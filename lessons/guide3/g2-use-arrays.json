@@ -9,7 +9,7 @@
   {"n": 7, "say": "One array gives two multiplications: rows and columns.", "ask": "What two facts match 3 rows of 5?", "look_for": {"right": "3 × 5 = 15 and 5 × 3 = 15.", "mistake": "Thinks the two facts give different totals."}},
   {"n": 8, "say": "Each row has 5 counters.", "ask": "What is 3 × 5?", "look_for": {"right": "3 rows of 5. 5 + 5 + 5 = 15. 3 × 5 = 15", "mistake": "Writes 3 + 3 + 3: reads the columns."}},
   {"n": 9, "say": "Now read down: each column has 3 counters.", "ask": "What is 5 × 3?", "look_for": {"right": "5 columns of 3. 5 × 3 = 15", "mistake": "Thinks 5 × 3 is a different total."}},
-  {"n": 10, "say": "Read the rows, then read the columns.", "ask": "What two multiplications match the array?", "look_for": {"right": "3 × 4 = 12. 4 × 3 = 12", "mistake": "Writes 3 × 4 twice: reads only the rows."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What two multiplications match the array?", "look_for": {"right": "Hamad: 3 × 4 = 12. 4 × 3 = 12", "mistake": "Lulwa: reads only the rows, 2 times."}},
   {"n": 11, "say": "Every row must have the same number.", "ask": "Can you make 4 equal rows with 14?", "look_for": {"right": "No (4 rows of 3 is 12, 2 left over)", "mistake": "Says yes: makes rows of 4, 4, 3, 3."}},
   {"n": 12, "say": "The first number is the rows.", "ask": "How do we draw 2 × 6?", "look_for": {"right": "2 rows of 6. 2 × 6 = 12", "mistake": "Draws 6 rows of 2."}},
   {"n": 13, "say": "Count each row to check for 5 rows of 5.", "ask": "What mistake has Badr made?", "look_for": {"right": "The rows are not equal. 5 × 5 = 25", "mistake": "Circles Badr counted wrong: does not see the last row has 4."}},

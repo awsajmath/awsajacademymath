@@ -8,8 +8,8 @@
   {"n": 6, "say": "Check off each answer that matches.", "ask": "What is 50 + 3?", "look_for": {"right": "5: 5 tens 3 ones · 6: 53 · 7: 40", "mistake": "6: writes 503, putting the 3 after 50."}},
   {"n": 7, "say": "Write what each digit is worth, then join them with plus.", "ask": "What is the 5 in 53 worth?", "look_for": {"right": "50. 53 = 50 + 3.", "mistake": "Says the 5 is worth 5."}},
   {"n": 8, "say": "Let's find the tens and ones in 53.", "ask": "How many tens and how many ones?", "look_for": {"right": "5 tens + 3 ones; 50 + 3", "mistake": "Writes 5 + 3, using the digit for the tens."}},
-  {"n": 9, "say": "Write what each digit in 76 is worth.", "ask": "What is the 7 worth?", "look_for": {"right": "70 + 6", "mistake": "Writes 7 + 6, not 70."}},
-  {"n": 10, "say": "6 tens and 4 ones make 64.", "ask": "What are 6 tens worth?", "look_for": {"right": "60 + 4", "mistake": "Writes 6 + 4, not 60."}},
+  {"n": 9, "say": "Look at 5 + 90 and find the tens.", "ask": "Is Khalid right?", "look_for": {"right": "False. 5 + 90 = 95.", "mistake": "Says True, reading the digits in the order they are written."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What are 6 tens worth?", "look_for": {"right": "Fatima: 60 + 4", "mistake": "Rashid: writes 6, not 60."}},
   {"n": 11, "say": "Count the tens, then count the ones.", "ask": "What number do you make?", "look_for": {"right": "8 tens 1 one; 80 + 1 = 81", "mistake": "Writes 18, swapping the tens and ones."}},
   {"n": 12, "say": "Both digits are 4, but they are worth different amounts.", "ask": "What is each 4 worth?", "look_for": {"right": "40 + 4", "mistake": "Writes 4 + 4, missing that the first 4 is 40."}},
   {"n": 13, "say": "Look at 4 + 80 and find the tens.", "ask": "Is Salma right?", "look_for": {"right": "False. 4 + 80 = 84.", "mistake": "Says True, reading the digits in the order they are written."}},
@@ -25,6 +25,6 @@
   {"n": 23, "say": "Find every way that makes 58.", "ask": "Which ones equal 58?", "look_for": {"right": "50 + 8 and 8 + 50", "mistake": "Misses 8 + 50, thinking the order must be tens first."}},
   {"n": 24, "say": "Use tens and ones to explain.", "ask": "What are 4 tens worth?", "look_for": {"right": "4 tens and 5 ones; 4 tens is 40, so 45 = 40 + 5", "mistake": "Says 4 tens is 4."}},
   {"n": 25, "say": "Find the tens and the ones in 93.", "ask": "Which one equals 93?", "look_for": {"right": "b) 90 + 3", "mistake": "Circles a) 9 + 3, using the digits only."}},
-  {"n": 26, "say": "Look at 5 + 90 and find the tens.", "ask": "Is Khalid right?", "look_for": {"right": "False. 5 + 90 = 95.", "mistake": "Says True, reading the digits in the order they are written."}},
+  {"n": 26, "say": "Write what each digit in 76 is worth.", "ask": "What is the 7 worth?", "look_for": {"right": "70 + 6", "mistake": "Writes 7 + 6, not 70."}},
   {"n": 27, "say": "Both digits are 6, but they are worth different amounts.", "ask": "What is each 6 worth?", "look_for": {"right": "60 + 6", "mistake": "Writes 6 + 6, missing that the first 6 is 60."}}
  ]}

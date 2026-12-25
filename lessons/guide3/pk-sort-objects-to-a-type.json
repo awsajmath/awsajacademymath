@@ -9,7 +9,7 @@
   {"n": 7, "say": "We sort things that are the same.", "ask": "What is a group?", "look_for": {"right": "Things that are together.", "mistake": "Thinks a group is just one thing."}},
   {"n": 8, "say": "I pick one thing and ask a question.", "ask": "Is it a leaf?", "look_for": {"right": "Leaves and not leaves.", "mistake": "Uses 2 rules at once, like leaves and red."}},
   {"n": 9, "say": "I point to each hoop and say why.", "ask": "How have I sorted them?", "look_for": {"right": "3 leaves in one hoop; the rest in the other.", "mistake": "Puts a stick in the leaf hoop because it is brown."}},
-  {"n": 10, "say": "Sort the last 2 things.", "ask": "Is it a leaf?", "look_for": {"right": "The leaf in the leaf hoop; the stick in the other hoop.", "mistake": "Puts the stick with the leaves: both come from trees."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Is it a leaf?", "look_for": {"right": "Nasser: The leaf in the leaf hoop; the stick in the other hoop.", "mistake": "Reem: thinks of trees, not leaves."}},
   {"n": 11, "say": "Now the rule is brown.", "ask": "Is it brown?", "look_for": {"right": "Brown: brown leaf, acorn, stick. Not brown: green leaf, stone, red leaf.", "mistake": "Puts all the leaves together: uses the old rule."}},
   {"n": 12, "say": "Sort the buttons: red and not red.", "ask": "Is it red?", "look_for": {"right": "Red: 3 buttons. Not red: blue, yellow, green.", "mistake": "Makes a group for each color, not 2 groups."}},
   {"n": 13, "say": "Tidy up: animals in one box, cars in the other.", "ask": "Where does this go?", "look_for": {"right": "Animals: cow, sheep, cat. Cars: 3 cars.", "mistake": "Sorts by color, not by animal or car."}},

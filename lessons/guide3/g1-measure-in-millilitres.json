@@ -10,7 +10,7 @@
   {"n": 8, "say": "Find what each line is worth.", "ask": "What is each line worth?", "look_for": {"right": "80 mL", "mistake": "Writes 70 mL: reads the line under the water."}},
   {"n": 9, "say": "The water is between two numbered lines.", "ask": "Is it halfway between 40 and 50?", "look_for": {"right": "45 mL", "mistake": "Writes 40 mL, reading the line under."}},
   {"n": 10, "say": "Count the jumps from 30 to 40.", "ask": "What is each small line worth?", "look_for": {"right": "35 mL", "mistake": "Writes 23 mL: counts each line after 20 as 1."}},
-  {"n": 11, "say": "Read the water level.", "ask": "What line is the water on?", "look_for": {"right": "60 mL", "mistake": "Writes 50 mL: reads the line under the water."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What line is the water on?", "look_for": {"right": "Khalid: 60 mL", "mistake": "Reem: reads the line under the water."}},
   {"n": 12, "say": "Find what each line is worth.", "ask": "Is the water halfway between 20 and 30?", "look_for": {"right": "25 mL", "mistake": "Writes 21 mL: counts the line after 20 as 1."}},
   {"n": 13, "say": "Draw straight across the beaker.", "ask": "Where is the 70 mark?", "look_for": {"right": "A line on the 70 mark", "mistake": "Draws on the 60 or 80 mark."}},
   {"n": 14, "say": "Each spoon holds 5 mL.", "ask": "What comes after 10 in 5s?", "look_for": {"right": "15; 15 mL", "mistake": "Writes 3 mL, counting the spoons."}},

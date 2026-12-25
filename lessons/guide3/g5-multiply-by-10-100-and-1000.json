@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Draw 2 arrows to the left.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 2.3 × 100?",
    "look_for": {
-    "right": "230",
-    "mistake": "Writes 23: moves the digits only 1 place, not 2."
+    "right": "Jassim: 230",
+    "mistake": "Amna: moves the digits only 1 place."
    }
   },
   {

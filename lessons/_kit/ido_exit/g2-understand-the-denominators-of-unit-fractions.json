@@ -1,0 +1,187 @@
+{
+ "id": "G2_Understand_the_denominators_of_unit_fractions",
+ "module": "g2_understand_the_denominators_of_unit_fractions",
+ "gap": "In the Exit students draw a circle and split it into equal parts. The I Dos only count parts in a shape that is already split.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Draw a circle. Split it into 2 equal parts (halves).\", svg=blank_draw(), work=AN(DEN, \"2\"), a=\"A circle cut by 1 line through the middle into 2 equal parts. Denominator 2\", notes=\"DO: Draw a circle around the dot. Draw 1 straight line through the dot. ASK: Are the 2 parts equal? How do you know? (The line goes through the middle.) Count the parts: 2. The denominator is 2.\")",
+   "g": {
+    "intro": "In this problem we draw a circle and split it into halves.",
+    "teach": "Halves are 2 equal parts. The line goes through the middle, so the parts are equal.",
+    "how": [
+     "Draw a circle around the dot.",
+     "Draw 1 line through the middle.",
+     "Count the equal parts: 2. Write 2."
+    ],
+    "say": "*Halves* are / 2 equal parts. | 1 line goes / through the middle. / The denominator is [2].",
+    "tier": "Give a circle that is already drawn. Student draws the line.",
+    "watch": "A line that is not through the middle. Response: “Are the 2 parts the same size?”",
+    "concrete": [
+     "Fold a paper circle in half.",
+     "Open it. The fold goes through the middle.",
+     "Count the equal parts: 2."
+    ],
+    "visual": [
+     "Draw a circle around the dot.",
+     "Draw 1 line through the dot.",
+     "Count the parts: 1, 2."
+    ],
+    "words": "The line goes through the middle, so the parts are equal.",
+    "best": [
+     {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 2,
+      "unequal": true
+     },
+     {
+      "k": "fractioncircles",
+      "den": 2,
+      "shaded": 0
+     },
+     {
+      "k": "paperfold",
+      "job": "fold",
+      "items": [
+       {
+        "s": "circle",
+        "sh": [],
+        "n": 2
+       }
+      ],
+      "ask": "equal",
+      "words": "1 line through the center makes 2 equal parts.",
+      "lb": "Equal parts:",
+      "v": "2"
+     }
+    ]
+   },
+   "g3": {
+    "say": "The line goes through the middle, so the 2 parts are equal.",
+    "ask": "How many equal parts are there?",
+    "right": "1 line through the middle; 2 equal parts; denominator 2",
+    "mistake": "Draws the line near the edge: the 2 parts are not equal."
+   },
+   "steps": {
+    "goal": "We find: how to split a circle into halves.",
+    "steps": [
+     "Draw a circle.",
+     "Draw 1 straight line through the middle.",
+     "Check: the 2 parts are the same size.",
+     "So there are 2 equal parts: halves. The denominator is 2."
+    ],
+    "why": "The line goes through the middle, so both parts are the same size.",
+    "say": [
+     "Halves are 2 equal parts.",
+     "1 line through the middle.",
+     "The denominator is 2."
+    ],
+    "answer": "1 line through the middle makes 2 equal parts (halves). The denominator is 2.",
+    "keep": [
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        1
+       ]
+      ],
+      "as": "circle"
+     },
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        2
+       ]
+      ],
+      "as": "circle"
+     },
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        2,
+        "2 equal parts"
+       ]
+      ],
+      "as": "circle"
+     },
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        2,
+        "denominator: 2"
+       ]
+      ],
+      "as": "circle"
+     }
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Take a paper circle. Fold it in half.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          0,
+          1
+         ]
+        ],
+        "as": "circle"
+       }
+      ],
+      [
+       "Open it. Look at the fold. How many equal parts?",
+       {
+        "k": "frac",
+        "items": [
+         [
+          0,
+          2
+         ]
+        ],
+        "as": "circle"
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a circle.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          0,
+          1
+         ]
+        ],
+        "as": "circle"
+       }
+      ],
+      [
+       "So draw 1 line through the middle. Are the 2 parts equal?",
+       {
+        "k": "frac",
+        "items": [
+         [
+          0,
+          2
+         ]
+        ],
+        "as": "circle"
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "Paper circles, 1 ruler"
+  }
+ }
+}

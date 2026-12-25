@@ -338,10 +338,10 @@
   }
   function block3Inner(f) {
     const sl = slidesHref(f[1]), ks = slidesHref(f[2]), AS = window.AwsajAssign, at = AS && AS.testOf(f[1]), as = at && AS.on(at);   // Assign: lessons/student/assign.js
-    const gd = /(?:^|\/)strand-([a-z-]+)\/([AB])\.pdf$/.exec(f[1] || '');   // a strand assessment: also one student at a time (lessons/tests/guided/)
+    // The guided strand assessment (lessons/tests/guided/) has no button: Tim uses the paper (25 Dec). The page is kept.
     return `<span class="ab3-blk${as ? ' ab3-4' : ''}">${part3('paper', 'Print', 'Paper', f[1], 'The paper (PDF) to print for each student')}` +
       `${part3('board', 'Show', 'On the board', sl, 'The questions on the board, one at a time, no answers')}${part3('key', 'Check', 'Key', f[2], 'The answer key (PDF)')}${as ? `<button type="button" class="ab3-p ab3-assign" data-assign-test="${esc(at)}" title="Assign: send it to Seesaw or Google Classroom"><small>Send</small><b>Assign</b></button>` : ''}</span>` +
-      `<span class="ab3-x">${gd ? `<a class="ab3-xb ab3-gd" href="${esc(url('lessons/tests/guided/?strand=' + gd[1] + '&form=' + gd[2]))}" target="_blank" rel="noreferrer" title="One student, one question at a time. It stops at the right time and shows the starting grade. Nothing is saved.">Guided: one student</a>` : ''}${f[1] ? `<button type="button" class="ab3-xb" data-print-pdf="${esc(url(f[1]))}" title="Print the paper without leaving the page">Print</button>` : ''}` +
+      `<span class="ab3-x">${f[1] ? `<button type="button" class="ab3-xb" data-print-pdf="${esc(url(f[1]))}" title="Print the paper without leaving the page">Print</button>` : ''}` +
       `${ks ? `<a class="ab3-xb ab3-ks" href="${esc(url(ks))}" target="_blank" rel="noreferrer" title="Go over the key one question at a time (Show answer, step by step)">Key on the board</a>` : ''}</span>`;
   }
   function block3(forms, attrs) {

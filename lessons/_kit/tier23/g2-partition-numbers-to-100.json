@@ -29,6 +29,7 @@
   "63885ade40": "Prerequisite first: 16 ones is 1 ten and 6 ones. Then add the other ten.",
   "31194d81d0": "Fewer: do 30 + 15 only first. Then 20 + 15.",
   "23c3d7c2a9": "Prerequisite first: say 64 is 6 tens and 4 ones. Ask, what is 6 tens worth?",
-  "79816f2b0c": "Prerequisite first: 1 ten and 2 ones is 12. Then 52 = 40 + 12."
+  "79816f2b0c": "Prerequisite first: 1 ten and 2 ones is 12. Then 52 = 40 + 12.",
+  "b843b1982a": "Give the first step: 50 is written. Student counts the 7 ones."
  }
 }

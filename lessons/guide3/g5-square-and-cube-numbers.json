@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "A square number makes a full square of dots.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What times itself makes 9?",
    "look_for": {
-    "right": "Yes. 3 × 3 = 9 makes a full square.",
-    "mistake": "Saying No because 9 is odd."
+    "right": "Dana: Yes. 3 × 3 = 9 makes a full square.",
+    "mistake": "Jassim: thinks square numbers must be even."
    }
   },
   {

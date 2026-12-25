@@ -41,7 +41,11 @@ def answers(L):
         if i >= len(lst) or not isinstance(lst[i], dict): return ''
         it = lst[i]
         if 'a' not in it and isinstance(it.get('low'), dict): it = it['low']
-        return plain(it.get('a'))
+        a = plain(it.get('a'))
+        if it.get('talk'):                                # Talk first: who is right
+            import talk_first as TF
+            t = it['talk']; a += f" · {TF.right_name(t['slug'], t, TF.words_of(t['slug']))} is right"
+        return a
     return get
 
 

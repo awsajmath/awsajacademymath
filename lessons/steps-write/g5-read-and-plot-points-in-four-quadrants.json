@@ -62,21 +62,21 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
-  "goal": "We find: the coordinates of B.",
+  "goal": "We find: the quadrant of the point (−4, 5).",
   "steps": [
-   "Start at 0. Go 4 left on the x-axis. Left of 0 is negative.",
-   "Now you are right under B. The x-coordinate is −4.",
-   "Then go up 2 to B. The y-coordinate is 2.",
-   "So B is (−4, 2): across first, then up or down."
+   "x is −4. Negative x is left.",
+   "y is 5. Positive y is up.",
+   "The quadrants go: 1st right and up, 2nd left and up, 3rd left and down, 4th right and down.",
+   "So (−4, 5) is in b) the 2nd quadrant."
   ],
-  "why": "Across first, then up or down: the first number is always x.",
+  "why": "The signs of x and y tell which way to go from 0. That gives the quadrant.",
   "say": [
-   "Across first, then up or down.",
-   "Left 4, up 2.",
-   "B is at (−4, 2)."
+   "x tells left or right.",
+   "y tells up or down.",
+   "Left and up is the 2nd."
   ],
-  "answer": "(−4, 2)",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "(−4, 5) is in b) the 2nd quadrant.",
+  "pic": {"fp": "1p7smih", "make": [["Stand at 0 on a floor grid. The x-axis goes across. The y-axis goes up and down.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "pts": [[0, 0, "you"]]}], ["The first number is −4. Walk 4 steps left.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"]], "pts": [[-4, 0, ""]]}], ["The second number is 5. Walk 5 steps up. Which part of the grid are you in?", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"], [-4, 0, -4, 5, "5 up"]], "pts": [[-4, 5, "you"]]}]], "see": [["The axes cut the grid into 4 quadrants. The 1st is right and up. Count round to the left.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "polys": [{"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "c": "o", "t": "1st"}, {"p": [[0, 0], [-6, 0], [-6, 6], [0, 6]], "c": "g", "t": "2nd"}, {"p": [[0, 0], [-6, 0], [-6, -6], [0, -6]], "c": "p", "t": "3rd"}, {"p": [[0, 0], [6, 0], [6, -6], [0, -6]], "c": "y", "t": "4th"}]}], ["Now find (−4, 5). x is −4. Negative x is left of 0. Go 4 left.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"]]}], ["y is 5. Positive y is up. Go 5 up and mark the point.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"], [-4, 0, -4, 5, "5 up"]], "pts": [[-4, 5, "(−4, 5)"]]}], ["So find this part on the first grid. Circle the name of the quadrant.", {"+": 1}]]}
  },
  "ido-2": {
   "goal": "We find: the coordinates of C.",
@@ -286,34 +286,21 @@
   "fill": ["70°"]
  },
  "wedo-3": {
-  "goal": "We find: the quadrant of the point (−4, 5).",
+  "goal": "We find: the coordinates of B.",
   "steps": [
-   "x is −4. Negative x is left.",
-   "y is 5. Positive y is up.",
-   "The quadrants go: 1st right and up, 2nd left and up, 3rd left and down, 4th right and down.",
-   "So (−4, 5) is in b) the 2nd quadrant."
+   "Start at 0. Go 4 left on the x-axis. Left of 0 is negative.",
+   "Now you are right under B. The x-coordinate is −4.",
+   "Then go up 2 to B. The y-coordinate is 2.",
+   "So B is (−4, 2): across first, then up or down."
   ],
-  "why": "The signs of x and y tell which way to go from 0. That gives the quadrant.",
+  "why": "Across first, then up or down: the first number is always x.",
   "say": [
-   "x tells left or right.",
-   "y tells up or down.",
-   "Left and up is the 2nd."
+   "Across first, then up or down.",
+   "Left 4, up 2.",
+   "B is at (−4, 2)."
   ],
-  "answer": "(−4, 5) is in b) the 2nd quadrant.",
-  "pic": {
-   "fp": "1p7smih",
-   "make": [
-    ["Stand at 0 on a floor grid. The x-axis goes across. The y-axis goes up and down.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "pts": [[0, 0, "you"]]}],
-    ["The first number is −4. Walk 4 steps left.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"]], "pts": [[-4, 0, ""]]}],
-    ["The second number is 5. Walk 5 steps up. Which part of the grid are you in?", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"], [-4, 0, -4, 5, "5 up"]], "pts": [[-4, 5, "you"]]}]
-   ],
-   "see": [
-    ["The axes cut the grid into 4 quadrants. The 1st is right and up. Count round to the left.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "polys": [{"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "c": "o", "t": "1st"}, {"p": [[0, 0], [-6, 0], [-6, 6], [0, 6]], "c": "g", "t": "2nd"}, {"p": [[0, 0], [-6, 0], [-6, -6], [0, -6]], "c": "p", "t": "3rd"}, {"p": [[0, 0], [6, 0], [6, -6], [0, -6]], "c": "y", "t": "4th"}]}],
-    ["Now find (−4, 5). x is −4. Negative x is left of 0. Go 4 left.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"]]}],
-    ["y is 5. Positive y is up. Go 5 up and mark the point.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"], [-4, 0, -4, 5, "5 up"]], "pts": [[-4, 5, "(−4, 5)"]]}],
-    ["So find this part on the first grid. Circle the name of the quadrant.", {"+": 1}]
-   ]
-  }
+  "answer": "(−4, 2)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
   "goal": "We find: the quadrant of the point (−3, −2).",

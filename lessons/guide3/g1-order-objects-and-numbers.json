@@ -10,7 +10,7 @@
   {"n": 8, "say": "Count the bags first.", "ask": "Who has the most tens?", "look_for": {"right": "Omar has the most (40). Rami has the fewest (32).", "mistake": "Says Mona has the most: she has the most loose balloons."}},
   {"n": 9, "say": "The smallest is furthest left.", "ask": "Which is smallest, 64, 58 or 68?", "look_for": {"right": "58, 64, 68", "mistake": "Writes 64 first: copies the order in the question."}},
   {"n": 10, "say": "Same tens, so compare 5, 7 and 9.", "ask": "Which is smallest, 49, 45 or 47?", "look_for": {"right": "45 < 47 < 49 (greatest first: 49, 47, 45)", "mistake": "Writes 49 first: copies the order in the question."}},
-  {"n": 11, "say": "Aisha and Hamad have the same tens, so compare the ones.", "ask": "Who has the fewest?", "look_for": {"right": "Aisha has the fewest (34). Noor has the most (41).", "mistake": "Picks Hamad without comparing the ones."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Who has the fewest?", "look_for": {"right": "Reem: Aisha has the fewest (34). Noor has the most (41).", "mistake": "Jassim: does not compare the ones."}},
   {"n": 12, "say": "Write how many first.", "ask": "Which is the smallest number?", "look_for": {"right": "C is the greatest (56). B is the smallest (19). A is 54.", "mistake": "Says B is 2: counts the ten frames, not the counters."}},
   {"n": 13, "say": "Fewest tens first, then the ones.", "ask": "Which is smaller, 83 or 87?", "look_for": {"right": "78, 83, 87", "mistake": "Writes 87 before 83: compares only the tens."}},
   {"n": 14, "say": "Write the digits first.", "ask": "What is fourteen in numerals?", "look_for": {"right": "14, 48, 84", "mistake": "Writes 41 for fourteen."}},

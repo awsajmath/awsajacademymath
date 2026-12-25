@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Find 67,300 on the number line, then look at halfway.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What does 67,300 round to?",
    "look_for": {
-    "right": "70,000; 70,000",
-    "mistake": "Writes 67,000: rounds to the nearest 1,000."
+    "right": "Fatima: 70,000; 70,000",
+    "mistake": "Majid: rounds to the nearest 1,000."
    }
   },
   {

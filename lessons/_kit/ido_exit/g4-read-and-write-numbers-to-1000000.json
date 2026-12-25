@@ -1,0 +1,258 @@
+{
+ "id": "G4_Read_and_write_numbers_to_1000000",
+ "module": "g4_read_and_write_numbers_to_1000000",
+ "gap": "The Exit also asks for a number in standard form from words (with zeros). Both I Do problems only go from the number to words.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"1. Write 508,061 in expanded form.<br>2. Write four hundred two thousand, eighteen in standard form.\", svg=pvc(None, C6, mode=\"write\"), work=AN(fr(\"500,000 + {B} + 60 + 1\"), \"8,000\"), a=\"1. 8,000   2. 402,018\", notes=\"508,061: the 8 is in the thousands, so 8,000. Four hundred two thousand: 402 before the comma. Eighteen: 018 after it. 402,018.\")",
+   "g": {
+    "intro": "In this problem we write expanded form. Then we write a number from words.",
+    "teach": "The 8 in 508,061 is worth 8,000. Four hundred two thousand, eighteen is 402,018. A 0 holds each empty place.",
+    "how": [
+     "508,061: the 8 is in the thousands: 8,000.",
+     "402 goes before the comma.",
+     "Eighteen needs 3 digits: 018.",
+     "The number is 402,018."
+    ],
+    "say": "*0s hold* the places. | 402 thousand, 18 / is [402,018].",
+    "tier": "Fewer: do part 2 only. Write eighteen as 018 first.",
+    "watch": "Writing 40,218 or 402,18. Response: “How many digits come after the comma?”",
+    "concrete": [
+     "Put 4 counters in HTh, 2 in Th, 1 in T and 8 in O.",
+     "Write 0 in each empty place.",
+     "Read it: 402 thousand, 18."
+    ],
+    "visual": [
+     "Draw the chart. Write 402, then 018.",
+     "Write 400,000 + 2,000 + 10 + 8."
+    ],
+    "words": "We hear “thousand”. That is the comma. Then we need 3 digits.",
+    "best": [
+     {
+      "k": "pvchart",
+      "digits": 402018,
+      "show": "hidden",
+      "cols": [
+       "HTh",
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "arrowcards",
+      "n": 402018,
+      "split": true
+     },
+     {
+      "k": "arrowcards",
+      "n": 508061,
+      "split": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "402 goes before the comma. Eighteen needs 3 digits: 018.",
+    "ask": "How do we write four hundred two thousand, eighteen?",
+    "right": "402,018 (part 1: 8,000)",
+    "mistake": "Writes 402,18: leaves out the 0 in the hundreds."
+   },
+   "steps": {
+    "goal": "We find: the missing part, then the number from words.",
+    "steps": [
+     "508,061: the 8 is in the thousands. The missing part is 8,000.",
+     "Four hundred two thousand: write 402 before the comma.",
+     "Eighteen is 1 ten and 8 ones. What goes in the hundreds?",
+     "So write 0 in the hundreds. The number is 402,018."
+    ],
+    "why": "After the comma there are always 3 digits. A 0 holds each empty place.",
+    "say": [
+     "The 8 is worth 8,000.",
+     "402 before the comma.",
+     "018 after it."
+    ],
+    "answer": "508,061 = 500,000 + 8,000 + 60 + 1. The number is 402,018.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Put 4 counters in HTh and 2 in Th: four hundred two thousand.",
+       {
+        "k": "pv",
+        "cols": "HTh TTh Th H T O",
+        "cnt": [
+         {
+          "HTh": 4,
+          "Th": 2
+         }
+        ]
+       }
+      ],
+      [
+       "Put 1 in the tens and 8 in the ones: eighteen.",
+       {
+        "k": "pv",
+        "cols": "HTh TTh Th H T O",
+        "cnt": [
+         {
+          "HTh": 4,
+          "Th": 2,
+          "T": 1,
+          "O": 8
+         }
+        ]
+       }
+      ],
+      [
+       "Which 2 places are empty? Write 0 there.",
+       {
+        "k": "pv",
+        "cols": "HTh TTh Th H T O",
+        "cnt": [
+         {
+          "HTh": 4,
+          "Th": 2,
+          "T": 1,
+          "O": 8
+         }
+        ],
+        "hl": [
+         "TTh",
+         "H"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Part 1: write 508,061 in a chart. What is the 8 worth?",
+       {
+        "k": "pv",
+        "rows": [
+         "508,061"
+        ],
+        "cols": "HTh TTh Th H T O",
+        "ring": [
+         [
+          0,
+          "Th"
+         ]
+        ]
+       }
+      ],
+      [
+       "Part 2: read the words. “Thousand” is where the comma goes.",
+       {
+        "k": "tab",
+        "head": [
+         "before the comma",
+         "after the comma"
+        ],
+        "rows": [
+         [
+          "four hundred two thousand",
+          "eighteen"
+         ]
+        ]
+       }
+      ],
+      [
+       "Write 402 before the comma. We need 3 digits after it.",
+       {
+        "k": "pv",
+        "rows": [
+         "402,???"
+        ],
+        "cols": "HTh TTh Th H T O"
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "pv",
+        "rows": [
+         "508,061"
+        ],
+        "cols": "HTh TTh Th H T O",
+        "hl": [
+         "Th"
+        ],
+        "ring": [
+         [
+          0,
+          "Th"
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "500,000 + 8,000 + 60 + 1"
+        ],
+        "size": 30
+       }
+      ],
+      {
+       "k": "pv",
+       "rows": [
+        "402,???"
+       ],
+       "cols": "HTh TTh Th H T O",
+       "hl": [
+        "HTh",
+        "TTh",
+        "Th"
+       ]
+      },
+      {
+       "k": "pv",
+       "rows": [
+        "402,?18"
+       ],
+       "cols": "HTh TTh Th H T O",
+       "hl": [
+        "H",
+        "T",
+        "O"
+       ]
+      },
+      [
+       {
+        "k": "pv",
+        "rows": [
+         "402,018"
+        ],
+        "cols": "HTh TTh Th H T O"
+       },
+       {
+        "k": "tab",
+        "head": [
+         "four hundred two thousand",
+         "eighteen"
+        ],
+        "rows": [
+         [
+          "402",
+          "018"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "1 place value chart to 1,000,000, 15 counters",
+   "show": [
+    "4",
+    "0",
+    "2",
+    "0",
+    "1",
+    "8"
+   ]
+  }
+ }
+}

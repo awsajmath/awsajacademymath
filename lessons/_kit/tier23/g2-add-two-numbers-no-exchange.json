@@ -26,6 +26,7 @@
   "fe2fcec502": "Smaller: 3 + 2 and 2 + 3 first. Ask, same total? Then 432 + 215.",
   "342a15a109": "Choice of 2: show 524 + 373 and 524 + 376. Ask, which needs an exchange?",
   "fa45bd7287": "Give the fact: 2 + 4 = 6 is written. Student finds the hundreds digit: ? + 2 = 7.",
-  "71e3d381cf": "Partly done: 213 + 132 = 345 is filled in. Student does 132 + 421."
+  "71e3d381cf": "Partly done: 213 + 132 = 345 is filled in. Student does 132 + 421.",
+  "993c8e76e9": "Prerequisite first: say 32 is 3 tens and 2 ones. Then ask, where does the 2 go?"
  }
 }

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Estimate first, then add, then compare.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is the answer reasonable?",
    "look_for": {
-    "right": "5,000 and 4,807: reasonable.",
-    "mistake": "Writes 3,707: forgets to exchange."
+    "right": "Hessa: 5,000 and 4,807: reasonable.",
+    "mistake": "Nasser: forgets to exchange."
    }
   },
   {

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count the eighths on the bar.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 3/8 × 2?",
    "look_for": {
-    "right": "6/8",
-    "mistake": "Writes 6/16: multiplies the denominator too."
+    "right": "Rashid: 6/8",
+    "mistake": "Dana: multiplies the denominator too."
    }
   },
   {

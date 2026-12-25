@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Ones row, then the 0, then the tens row.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 214 × 32?",
    "look_for": {
-    "right": "428; 6,420; 6,848",
-    "mistake": "Writes 1,070: forgets the 0 placeholder."
+    "right": "Aisha: 428; 6,420; 6,848",
+    "mistake": "Nasser: forgets the 0 in the tens row."
    }
   },
   {

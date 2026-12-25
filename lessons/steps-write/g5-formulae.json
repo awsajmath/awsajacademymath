@@ -47,20 +47,21 @@
   "keep": [[{"k": "gk", "p": [["eq", "c = 9 × h + 3", 38], ["eq", "h = 5", 38]]}], {"k": "mach", "in": "5", "ops": ["× 9", "+ 3"], "out": "?", "mid": ["45"]}, [{"k": "mach", "in": "5", "ops": ["× 9", "+ 3"], "out": "?", "mid": ["45"]}, {"k": "gk", "p": [["eq", "45 + 3 = [?]", 38]]}], [{"k": "mach", "in": "5", "ops": ["× 9", "+ 3"], "out": "48", "mid": ["45"]}, {"k": "gk", "p": [["eq", "c = {b:48}", 38]]}]]
  },
  "ido-1": {
-  "goal": "We find: l when s = 5. The formula is l = 8s.",
+  "goal": "We find: a formula for c, then find c when v = 8.",
   "steps": [
-   "l is the legs. s is the spiders. 8s means 8 × s.",
-   "s = 5: l = 8 × 5.",
-   "Count in 8s, 5 times: 8, 16, 24, 32, 40.",
-   "So l = 40. 5 spiders have 40 legs."
+   "QR 3 for each visit: 3 × v. We write 3v.",
+   "QR 10 one time: add 10.",
+   "Put in v = 8: 3 × 8 = 24. Then add 10.",
+   "So c = 3v + 10. When v = 8, c = 24 + 10 = 34. It costs QR 34."
   ],
-  "why": "5 spiders with 8 legs each make 40 legs.",
+  "why": "The 3 comes for every visit. The 10 comes only one time.",
   "say": [
-   "s = 5.",
-   "8 × 5 = 40.",
-   "l = 40."
+   "3 for each visit is 3v.",
+   "Add 10 one time.",
+   "Then put 8 in for v."
   ],
-  "answer": "l = 8 × 5 = 40."
+  "answer": "c = 3v + 10. When v = 8, c = QR 34.",
+  "pic": {"fp": "1cdaqpz", "make": [["Pay to join one time. Put down a QR 10 note.", {"k": "money", "items": ["QR 10"]}], ["Pay for 1 visit. Put QR 3 next to it.", {"k": "money", "items": ["QR 10", "QR 1", "QR 1", "QR 1"]}], ["Pay for 2 visits, then 3. Which money stays the same? Which money grows?", [{"k": "money", "items": ["QR 10"]}, {"k": "grp", "n": 3, "each": 0, "as": "txt", "t": "QR 3", "names": ["visit 1", "visit 2", "visit 3"]}]]], "see": [["Read the story two times. Circle QR 10, QR 3 for each visit and v = 8.", {"k": "story", "nums": ["QR 10", "QR 3 for each visit", "v = 8"], "q": "What is the formula? What is c when v = 8?"}], ["Draw 1, 2 and 3 visits. The 10 comes one time. A 3 comes for each visit.", {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"]], "lab": "1 visit"}, {"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"]], "lab": "2 visits"}, {"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "lab": "3 visits"}]}], ["Look at the table. What do we always do to v to get the cost?", {"k": "tab", "head": ["visits (v)", "for the visits", "join", "cost (c)"], "rows": [["1", "3 × 1", "+ 10", "13"], ["2", "3 × 2", "+ 10", "16"], ["3", "3 × 3", "+ 10", "19"]]}], ["Now v = 8. Draw 10 one time and 8 parts of 3.", {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = ?", "under": [[0, 0, "join"], [1, 8, "8 visits"]]}]}], ["So write the formula with v. Then find c for 8 visits.", [{"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = ?", "under": [[0, 0, "join"], [1, 8, "8 visits"]]}]}, {"k": "eq", "rows": ["c = ?", "v = 8:  c = ?"], "size": 32}]]], "write": [{"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"]], "lab": "1 visit"}, {"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"]], "lab": "2 visits"}, {"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "lab": "3 visits"}]}, {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = ?", "under": [[0, 0, "join"], [1, 8, "8 visits"]]}]}, {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = ?", "under": [[0, 0, "join"], [1, 8, "3 × 8 = 24"]]}]}, [{"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = 34", "under": [[0, 0, "join"], [1, 8, "3 × 8 = 24"]]}]}, {"k": "gk", "p": [["eq", "c = {b:3v + 10}", 32], ["eq", "v = 8:  c = {b:34}", 32]]}]]}
  },
  "ido-2": {
   "goal": "We find: the cost c when h = 4. c = 9h + 3.",
@@ -375,41 +376,20 @@
   "fill": ["2d+5"]
  },
  "youdo-12": {
-  "goal": "We find: a formula for c, then find c when v = 8.",
+  "goal": "We find: l when s = 5. The formula is l = 8s.",
   "steps": [
-   "QR 3 for each visit: 3 × v. We write 3v.",
-   "QR 10 one time: add 10.",
-   "Put in v = 8: 3 × 8 = 24. Then add 10.",
-   "So c = 3v + 10. When v = 8, c = 24 + 10 = 34. It costs QR 34."
+   "l is the legs. s is the spiders. 8s means 8 × s.",
+   "s = 5: l = 8 × 5.",
+   "Count in 8s, 5 times: 8, 16, 24, 32, 40.",
+   "So l = 40. 5 spiders have 40 legs."
   ],
-  "why": "The 3 comes for every visit. The 10 comes only one time.",
+  "why": "5 spiders with 8 legs each make 40 legs.",
   "say": [
-   "3 for each visit is 3v.",
-   "Add 10 one time.",
-   "Then put 8 in for v."
+   "s = 5.",
+   "8 × 5 = 40.",
+   "l = 40."
   ],
-  "answer": "c = 3v + 10. When v = 8, c = QR 34.",
-  "pic": {
-   "fp": "1cdaqpz",
-   "make": [
-    ["Pay to join one time. Put down a QR 10 note.", {"k": "money", "items": ["QR 10"]}],
-    ["Pay for 1 visit. Put QR 3 next to it.", {"k": "money", "items": ["QR 10", "QR 1", "QR 1", "QR 1"]}],
-    ["Pay for 2 visits, then 3. Which money stays the same? Which money grows?", [{"k": "money", "items": ["QR 10"]}, {"k": "grp", "n": 3, "each": 0, "as": "txt", "t": "QR 3", "names": ["visit 1", "visit 2", "visit 3"]}]]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 10, QR 3 for each visit and v = 8.", {"k": "story", "nums": ["QR 10", "QR 3 for each visit", "v = 8"], "q": "What is the formula? What is c when v = 8?"}],
-    ["Draw 1, 2 and 3 visits. The 10 comes one time. A 3 comes for each visit.", {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"]], "lab": "1 visit"}, {"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"]], "lab": "2 visits"}, {"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "lab": "3 visits"}]}],
-    ["Look at the table. What do we always do to v to get the cost?", {"k": "tab", "head": ["visits (v)", "for the visits", "join", "cost (c)"], "rows": [["1", "3 × 1", "+ 10", "13"], ["2", "3 × 2", "+ 10", "16"], ["3", "3 × 3", "+ 10", "19"]]}],
-    ["Now v = 8. Draw 10 one time and 8 parts of 3.", {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = ?", "under": [[0, 0, "join"], [1, 8, "8 visits"]]}]}],
-    ["So write the formula with v. Then find c for 8 visits.", [{"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = ?", "under": [[0, 0, "join"], [1, 8, "8 visits"]]}]}, {"k": "eq", "rows": ["c = ?", "v = 8:  c = ?"], "size": 32}]]
-   ],
-   "write": [
-    {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"]], "lab": "1 visit"}, {"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"]], "lab": "2 visits"}, {"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "lab": "3 visits"}]},
-    {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = ?", "under": [[0, 0, "join"], [1, 8, "8 visits"]]}]},
-    {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = ?", "under": [[0, 0, "join"], [1, 8, "3 × 8 = 24"]]}]},
-    [{"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = 34", "under": [[0, 0, "join"], [1, 8, "3 × 8 = 24"]]}]}, {"k": "gk", "p": [["eq", "c = {b:3v + 10}", 32], ["eq", "v = 8:  c = {b:34}", 32]]}]
-   ]
-  }
+  "answer": "l = 8 × 5 = 40."
  },
  "youdo-10": {
   "goal": "We find: a formula for the wheels, w.",

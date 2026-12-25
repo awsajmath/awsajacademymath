@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Subtract 3 from 10 first.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What goes inside the ( )?",
    "look_for": {
-    "right": "4 × (10 − 3)",
-    "mistake": "Writing 4 × (3 − 10): swaps the order."
+    "right": "Lulwa: 4 × (10 − 3)",
+    "mistake": "Nasser: swaps the 10 and the 3."
    }
   },
   {

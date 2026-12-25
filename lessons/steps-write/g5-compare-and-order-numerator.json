@@ -98,21 +98,21 @@
   "answer": "4/9 < 4/5 (4/9 is less than 4/5)."
  },
  "ido-1": {
-  "goal": "We decide: <, > or = to compare 2/3 and 2/7.",
+  "goal": "We find: the order of the fractions, smallest first.",
   "steps": [
-   "Draw 2 bars the same length, in 3 and 7 equal parts.",
+   "Draw 3 bars the same length, in 3, 9 and 5 parts.",
    "Shade 2 parts on each bar.",
    "The more parts in a whole, the smaller each part.",
-   "Sevenths are smaller parts than thirds.",
-   "So 2/3 > 2/7."
+   "Ninths are smallest, then fifths, then thirds.",
+   "So the order is 2/9, 2/5, 2/3."
   ],
-  "why": "Both have 2 parts, and thirds are bigger parts than sevenths, so 2/3 is greater.",
+  "why": "All have 2 parts, so the fraction with the smallest parts is the smallest.",
   "say": [
+   "Same numerator.",
    "More parts means smaller parts.",
-   "Thirds are bigger parts.",
-   "2/3 is greater than 2/7."
+   "2/9, 2/5, 2/3."
   ],
-  "answer": "2/3 > 2/7 (2/3 is greater than 2/7)."
+  "answer": "Smallest first: 2/9, 2/5, 2/3."
  },
  "ido-2": {
   "goal": "We decide: <, > or = to compare 3/7 and 6/11.",
@@ -168,21 +168,21 @@
   "answer": "3/5 > 3/8 (3/5 is greater than 3/8)."
  },
  "wedo-1": {
-  "goal": "We find: the order of the fractions, smallest first.",
+  "goal": "We decide: <, > or = to compare 2/3 and 2/7.",
   "steps": [
-   "Draw 3 bars the same length, in 3, 9 and 5 parts.",
+   "Draw 2 bars the same length, in 3 and 7 equal parts.",
    "Shade 2 parts on each bar.",
    "The more parts in a whole, the smaller each part.",
-   "Ninths are smallest, then fifths, then thirds.",
-   "So the order is 2/9, 2/5, 2/3."
+   "Sevenths are smaller parts than thirds.",
+   "So 2/3 > 2/7."
   ],
-  "why": "All have 2 parts, so the fraction with the smallest parts is the smallest.",
+  "why": "Both have 2 parts, and thirds are bigger parts than sevenths, so 2/3 is greater.",
   "say": [
-   "Same numerator.",
    "More parts means smaller parts.",
-   "2/9, 2/5, 2/3."
+   "Thirds are bigger parts.",
+   "2/3 is greater than 2/7."
   ],
-  "answer": "Smallest first: 2/9, 2/5, 2/3."
+  "answer": "2/3 > 2/7 (2/3 is greater than 2/7)."
  },
  "wedo-2": {
   "goal": "We decide: <, > or = to compare 2/5 and 4/9.",

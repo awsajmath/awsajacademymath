@@ -1,0 +1,11 @@
+{
+ "id": "K_Addition_add_together",
+ "module": "k_addition_add_together",
+ "gap": "Exit question 2 asks for the whole in the top circle, with only numbers and no objects to count. No I Do shows the circles.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-5"
+  ]
+ ]
+}

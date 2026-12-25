@@ -95,23 +95,23 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "ido-1": {
-  "goal": "We find: the number shown.",
+  "goal": "We find: the number on the chart, then 2 ways to break apart 0.164.",
   "steps": [
-   "Count the counters in each column. Write each count in its box.",
-   "Ones: 3. Tenths: 1. Hundredths: 0. Thousandths: 2.",
-   "No hundredths: write 0. The 0 holds the place.",
-   "Put the decimal point after the ones.",
-   "So the number is 3.102."
+   "The chart has 5 tenths, 0 hundredths and 2 thousandths: 0.502.",
+   "0.164 is 1 tenth, 6 hundredths and 4 thousandths.",
+   "Way 1: 6 hundredths is 0.06. 4 thousandths is 0.004.",
+   "Way 2: 0.05 uses 5 of the 6 hundredths. 1 hundredth is left.",
+   "1 hundredth is 10 thousandths. 10 + 4 = 14 thousandths: 0.014.",
+   "So 0.164 = 0.1 + 0.06 + 0.004 and 0.164 = 0.1 + 0.05 + 0.014."
   ],
-  "why": "Each count is the digit in its column: 3 ones, 1 tenth, 0 hundredths and 2 thousandths is 3.102.",
+  "why": "1 hundredth is the same as 10 thousandths, so both ways make 0.164.",
   "say": [
-   "Count each column.",
-   "The 0 holds the place.",
-   "Point after the ones.",
-   "The number is 3.102."
+   "An empty column needs a 0.",
+   "1 hundredth is 10 thousandths.",
+   "14 thousandths is 0.014."
   ],
-  "answer": "The number is 3.102.",
-  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+  "answer": "The number is 0.502. 0.164 = 0.1 + 0.06 + 0.004 = 0.1 + 0.05 + 0.014.",
+  "pic": {"first": 1, "make": [["Make 0.164 with counters: 1 tenth, 6 hundredths, 4 thousandths.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 1, "h": 6, "th": 4}]}], ["Take 1 hundredth away. Exchange it for 10 thousandths.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 1, "h": 6, "th": 4}], "gone": {"h": 1}}], ["Now count the thousandths. 10 + 4 = ?", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 1, "h": 5, "th": 14}], "hl": ["h", "th"]}]], "see": [["Part 1: count each column. Which column is empty?", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 5, "th": 2}]}], ["Part 2: write 0.164 in a chart. What is each digit worth?", {"k": "pv", "rows": ["0.164"], "cols": "O . t h th", "hl": ["h", "th"]}], ["Way 2 uses only 5 hundredths. How many hundredths are left over?", [{"k": "pv", "cols": "O . t h th", "cnt": [{"t": 1, "h": 6, "th": 4}]}, {"k": "eq", "rows": ["6 − 5 = ? hundredth"]}]], ["1 hundredth. It is 10 thousandths. Put it with the 4.", [{"k": "pv", "cols": "O . t h th", "cnt": [{"t": 1, "h": 5, "th": 14}], "hl": ["h", "th"]}, {"k": "eq", "rows": ["10 + 4 = ? thousandths"]}]]], "write": [{"k": "pv", "rows": ["0.502"], "cols": "O . t h th"}, {"k": "pv", "rows": ["0.164"], "cols": "O . t h th"}, [{"k": "pv", "rows": ["0.164"], "cols": "O . t h th", "hl": ["h", "th"]}, {"k": "eq", "rows": ["0.1 + 0.06 + 0.004"], "size": 30}], [{"k": "pv", "cols": "O . t h th", "cnt": [{"t": 1, "h": 6, "th": 4}], "gone": {"h": 1}}, {"k": "eq", "rows": ["0.1 + 0.05 + ?"], "size": 30}], [{"k": "pv", "cols": "O . t h th", "cnt": [{"t": 1, "h": 5, "th": 14}], "hl": ["h", "th"]}, {"k": "eq", "rows": ["10 + 4 = 14 thousandths"]}], {"k": "eq", "rows": ["0.164 = 0.1 + 0.06 + 0.004", "0.164 = 0.1 + 0.05 + 0.014"], "size": 30}]}
  },
  "wedo-0": {
   "goal": "We find: what 10 thousandths make, and the number.",

@@ -302,37 +302,22 @@
   "fill": ["1"]
  },
  "ido-1": {
-  "goal": "We find: 3,741 + 100 and 3,711 − 10.",
+  "goal": "We find: the value of the 6, then 3,682 + 100 and 3,682 − 10.",
   "steps": [
-   "3,741 + 100: 7 hundreds and 1 more is 8 hundreds.",
-   "3,711 − 10: 1 ten take away 1 ten is 0 tens. Write 0.",
-   "So 3,741 + 100 = 3,841 and 3,711 − 10 = 3,701."
+   "Find the 6. It is in the hundreds column.",
+   "6 hundreds is 600. The 6 is worth 600.",
+   "+ 100: 6 hundreds and 1 more is 7 hundreds. 3,782.",
+   "− 10: 8 tens take away 1 ten is 7 tens. 3,672.",
+   "So the answers are 600, 3,782 and 3,672."
   ],
-  "why": "Adding 1 hundred or taking 1 ten changes only that digit here.",
+  "why": "The column of a digit gives its value. + 100 changes only the hundreds here. − 10 changes only the tens.",
   "say": [
-   "Add 1 hundred.",
-   "Take away 1 ten.",
-   "Write 0 for no tens."
+   "The 6 is 6 hundreds.",
+   "6 hundreds is 600.",
+   "Change only one place."
   ],
-  "answer": "3,741 + 100 = 3,841 and 3,711 − 10 = 3,701.",
-  "pic": {
-   "fp": "1dg1q6u",
-   "make": [
-    ["Make 3,741 with counters. Put 1 more hundred. How many hundreds now?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 8, "T": 4, "O": 1}], "add": {"H": 1}}],
-    ["There are 8 hundreds. Look at the other counters. Did they change?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 8, "T": 4, "O": 1}], "hl": ["H"]}],
-    ["They did not change. Now make 3,711 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 7, "T": 1, "O": 1}]}],
-    ["Take 1 ten away. How many tens are left?", {"+": 1, "gone": {"T": 1}}],
-    ["No tens are left. Which digit shows an empty place?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 7, "O": 1}], "hl": ["T"]}]
-   ],
-   "see": [
-    ["Look at the chart. It shows 3,741. The ring is on the hundreds.", {"k": "own", "marks": []}],
-    ["Add 100. That is 1 more hundred. 7 + 1 = ? hundreds", {"k": "own", "marks": [["t", 100, 130, "?", "r", 34]], "crop": [0, 0, 264, 156]}],
-    ["7 + 1 = 8. Write 8 hundreds. The other digits stay the same.", {"k": "own", "marks": [["t", 100, 130, "8", "r", 34]], "crop": [0, 0, 264, 156]}],
-    ["Now write 3,711 in a chart. Take 1 ten away. 1 − 1 = ? tens", {"k": "pv", "cols": "Th H T O", "rows": ["3,711", "?1"], "hl": ["T"]}],
-    ["1 − 1 = 0. Write 0 in the tens. It holds the place.", {"k": "pv", "cols": "Th H T O", "rows": ["3,711", "01"], "hl": ["T"]}],
-    ["So write the 2 new numbers.", [{"k": "own", "marks": [["t", 100, 130, "8", "r", 34]], "crop": [0, 0, 264, 156], "h": 170}, {"k": "eq", "rows": ["3,741 + 100 = ?", "3,711 − 10 = ?"]}]]
-   ]
-  }
+  "answer": "The 6 is worth 600. 3,682 + 100 = 3,782 and 3,682 − 10 = 3,672.",
+  "pic": {"first": 1, "make": [["Make 3,682 with counters. Count the hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 6, "T": 8, "O": 2}], "hl": ["H"]}], ["There are 6 hundreds. Count them: 100, 200, 300 ...", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 6}], "hl": ["H"]}], ["Now add 1 more hundred. How many hundreds?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 7, "T": 8, "O": 2}], "add": {"H": 1}}], ["Make 3,682 again. Take 1 ten away. How many tens?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 6, "T": 8, "O": 2}], "gone": {"T": 1}}]], "see": [["Look at the chart. Which column is the 6 in?", {"k": "pv", "rows": ["3,682"], "cols": "Th H T O", "ring": [[0, "H"]]}], ["The 6 is in the hundreds. 6 hundreds = ?", [{"k": "pv", "rows": ["3,682"], "cols": "Th H T O", "ring": [[0, "H"]], "hl": ["H"]}, {"k": "eq", "rows": ["6 hundreds = ?"]}]], ["Add 100: the hundreds change. 6 + 1 = ?", {"k": "pv", "rows": ["3,682", "3,?82"], "cols": "Th H T O", "hl": ["H"]}], ["Take away 10: the tens change. 8 − 1 = ?", {"k": "pv", "rows": ["3,682", "3,6?2"], "cols": "Th H T O", "hl": ["T"]}]], "write": [{"k": "pv", "rows": ["3,682"], "cols": "Th H T O", "ring": [[0, "H"]], "hl": ["H"]}, [{"k": "pv", "rows": ["3,682"], "cols": "Th H T O", "ring": [[0, "H"]], "hl": ["H"]}, {"k": "eq", "rows": ["6 hundreds = 600"]}], [{"k": "pv", "rows": ["3,682", "3,782"], "cols": "Th H T O", "hl": ["H"]}, {"k": "eq", "rows": ["+ 100"]}], [{"k": "pv", "rows": ["3,682", "3,672"], "cols": "Th H T O", "hl": ["T"]}, {"k": "eq", "rows": ["− 10"]}], {"k": "eq", "rows": ["The 6 is worth 600", "3,682 + 100 = 3,782", "3,682 − 10 = 3,672"]}]}
  },
  "wedo-3": {
   "goal": "We find: 2,950 + 100.",

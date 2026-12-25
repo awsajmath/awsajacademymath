@@ -1,0 +1,11 @@
+{
+ "id": "G5_Compare_and_order_numerator",
+ "module": "g5_compare_and_order_numerator",
+ "gap": "The Exit asks students to order 3 fractions. The I Dos only compare 2 fractions.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

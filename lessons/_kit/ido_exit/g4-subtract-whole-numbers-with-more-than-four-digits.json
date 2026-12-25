@@ -1,0 +1,356 @@
+{
+ "id": "G4_Subtract_whole_numbers_more_than_four_digits",
+ "module": "g4_subtract_whole_numbers_more_than_four_digits",
+ "gap": "Exit question 2 is 10,000 − 3,456: exchange across 4 zeros. The I Do shows only one 0, with a digit next to it to exchange.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Find 20,000 − 7,358. Exchange across the zeros.\", svg=S(20000, 7358), a=\"12,642\", notes=\"0 − 8: no ones, tens, hundreds or thousands. Exchange 1 ten thousand: 1 ten thousand, 9 thousands, 9 hundreds, 9 tens, 10 ones. 10 − 8 = 2, 9 − 5 = 4, 9 − 3 = 6, 9 − 7 = 2, 1. 12,642.\")",
+   "g": {
+    "intro": "In this problem we exchange across 4 zeros.",
+    "teach": "20,000 has only ten thousands. We exchange 1 ten thousand down to the ones: 1, 9, 9, 9, 10.",
+    "how": [
+     "Exchange 1 ten thousand. 1 is left.",
+     "The top is now 1, 9, 9, 9, 10.",
+     "Ones: 10 − 8 = 2. Tens: 9 − 5 = 4.",
+     "Hundreds: 9 − 3 = 6. Thousands: 9 − 7 = 2.",
+     "20,000 − 7,358 = 12,642."
+    ],
+    "say": "No ones to take from: / *exchange* across the zeros. | 1, 9, 9, 9, [10]. / 20,000 − 7,358 / = [12,642].",
+    "tier": "Smaller: 200 − 58 first (1, 9, 10). Then 20,000 − 7,358.",
+    "watch": "Writing 10 in every place. Response: “Each 10 gives 1 to the next place. 9 stays.”",
+    "concrete": [
+     "Put 2 ten thousands counters on the chart.",
+     "Exchange 1 for 10 thousands. Exchange 1 thousand for 10 hundreds. Go on to the ones.",
+     "The chart shows 1, 9, 9, 9, 10. Take away 7,358."
+    ],
+    "visual": [
+     "Write 20,000 over 7,358, ones under ones.",
+     "Cross out the top digits. Write 1, 9, 9, 9, 10."
+    ],
+    "words": "We exchange one place at a time until we have ones. The value stays the same.",
+    "best": [
+     {
+      "k": "column",
+      "op": "-",
+      "a": 20000,
+      "b": 7358,
+      "mode": "steps"
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "HTh",
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": "20,000"
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 20000,
+      "parts": [
+       7358,
+       "?"
+      ],
+      "answer": 12642
+     }
+    ]
+   },
+   "g3": {
+    "say": "All zeros, so I exchange 1 ten thousand down to the ones.",
+    "ask": "What is 20,000 − 7,358?",
+    "right": "12,642",
+    "mistake": "Writes 27,358: takes 0 from each bottom digit."
+   },
+   "steps": {
+    "goal": "We find: 20,000 − 7,358.",
+    "steps": [
+     "Write 20,000 over 7,358, ones under ones. We cannot take 8 from 0.",
+     "Exchange 1 ten thousand for 10 thousands. 1 ten thousand is left.",
+     "Go on, one place at a time. The top is now 1, 9, 9, 9, 10.",
+     "Ones: 10 − 8 = 2. Tens: 9 − 5 = 4.",
+     "Hundreds: 9 − 3 = 6. Thousands: 9 − 7 = 2.",
+     "So 20,000 − 7,358 = 12,642."
+    ],
+    "why": "1 ten thousand is 9 thousands, 9 hundreds, 9 tens and 10 ones. The value stays the same.",
+    "say": [
+     "No ones? Exchange.",
+     "1, 9, 9, 9, 10.",
+     "20,000 − 7,358 = 12,642."
+    ],
+    "answer": "20,000 − 7,358 = 12,642.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Put 2 ten thousands counters on the chart. Are there any ones?",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 2
+         }
+        ]
+       }
+      ],
+      [
+       "No. Exchange 1 ten thousand for 10 thousands.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 1,
+          "Th": 10
+         }
+        ]
+       }
+      ],
+      [
+       "Exchange 1 thousand for 10 hundreds. How many thousands stay?",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 1,
+          "Th": 9,
+          "H": 10
+         }
+        ]
+       }
+      ],
+      [
+       "9 stay. Go on, one place at a time, to the ones.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 1,
+          "Th": 9,
+          "H": 9,
+          "T": 9,
+          "O": 10
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the ones. Can we take 8 from 0?",
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "20,000",
+         "7,358"
+        ],
+        "ans": "?????",
+        "heads": true,
+        "hi": [
+         0
+        ]
+       }
+      ],
+      [
+       "No. All these places are 0. Go to the 2 ten thousands.",
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "20,000",
+         "7,358"
+        ],
+        "ans": "?????",
+        "heads": true,
+        "hi": [
+         4
+        ]
+       }
+      ],
+      [
+       "Exchange 1 ten thousand. 1 is left. We have 10 thousands.",
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "20,000",
+         "7,358"
+        ],
+        "ans": "?????",
+        "heads": true,
+        "hi": [
+         4,
+         3
+        ],
+        "ex": {
+         "4": "1",
+         "3": "10"
+        }
+       }
+      ],
+      [
+       "Go on to the ones: 9, 9, 9 and 10. Now subtract.",
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "20,000",
+         "7,358"
+        ],
+        "ans": "?????",
+        "heads": true,
+        "hi": [
+         3,
+         2,
+         1,
+         0
+        ],
+        "ex": {
+         "4": "1",
+         "3": "9",
+         "2": "9",
+         "1": "9",
+         "0": "10"
+        }
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "20,000",
+        "7,358"
+       ],
+       "ans": "?????",
+       "heads": true,
+       "hi": [
+        0
+       ]
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "20,000",
+        "7,358"
+       ],
+       "ans": "?????",
+       "heads": true,
+       "hi": [
+        4,
+        3
+       ],
+       "ex": {
+        "4": "1",
+        "3": "10"
+       }
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "20,000",
+        "7,358"
+       ],
+       "ans": "?????",
+       "heads": true,
+       "hi": [
+        3,
+        2,
+        1,
+        0
+       ],
+       "ex": {
+        "4": "1",
+        "3": "9",
+        "2": "9",
+        "1": "9",
+        "0": "10"
+       }
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "20,000",
+        "7,358"
+       ],
+       "ans": "???42",
+       "heads": true,
+       "hi": [
+        1,
+        0
+       ],
+       "ex": {
+        "4": "1",
+        "3": "9",
+        "2": "9",
+        "1": "9",
+        "0": "10"
+       }
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "20,000",
+        "7,358"
+       ],
+       "ans": "?2642",
+       "heads": true,
+       "hi": [
+        3,
+        2
+       ],
+       "ex": {
+        "4": "1",
+        "3": "9",
+        "2": "9",
+        "1": "9",
+        "0": "10"
+       }
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "20,000",
+        "7,358"
+       ],
+       "ans": "12,642",
+       "heads": true,
+       "ex": {
+        "4": "1",
+        "3": "9",
+        "2": "9",
+        "1": "9",
+        "0": "10"
+       }
+      }
+     ]
+    }
+   },
+   "materials": "1 place value chart, place value counters (10,000 to 1)",
+   "show": {
+    "v": [],
+    "at": {
+     "20": "1",
+     "21": "2",
+     "22": "6",
+     "23": "4",
+     "24": "2"
+    }
+   }
+  }
+ }
+}

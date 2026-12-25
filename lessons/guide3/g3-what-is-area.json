@@ -9,7 +9,7 @@
   {"n": 7, "say": "Area is the space a flat shape covers.", "ask": "Why do we use equal squares?", "look_for": {"right": "They fit with no gaps, so we can count them.", "mistake": "Covers the shape with circles and does not see the gaps."}},
   {"n": 8, "say": "I dot each square as I count.", "ask": "How many squares does the shape cover?", "look_for": {"right": "7 square units.", "mistake": "Writes 8: counts the corner square twice, once going up and once going across."}},
   {"n": 9, "say": "Each shape is made of the same 4 squares.", "ask": "Is each area the same?", "look_for": {"right": "4 square units: the areas are equal.", "mistake": "Thinks the longest shape has the most area."}},
-  {"n": 10, "say": "Count the rectangle row by row.", "ask": "How many squares in 3 rows of 5?", "look_for": {"right": "15 square units", "mistake": "Counts only the squares on the edge and gets 12."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many squares in 3 rows of 5?", "look_for": {"right": "Fatima: 15 square units", "mistake": "Majid: counts only the squares on the edge."}},
   {"n": 11, "say": "Khadija covers a rectangle with 20 counters.", "ask": "Is the area exactly 20?", "look_for": {"right": "No: circles leave gaps, so use squares.", "mistake": "Says yes: forgets the gaps between the counters."}},
   {"n": 12, "say": "Count the squares in each shape.", "ask": "Which shape has an area of 5?", "look_for": {"right": "a", "mistake": "Picks the widest shape, not the one with 5 squares."}},
   {"n": 13, "say": "Count shape A, then shape B.", "ask": "Which shape has the greater area?", "look_for": {"right": "6 and 8, so A < B", "mistake": "Writes A > B: the sign faces the wrong way."}},

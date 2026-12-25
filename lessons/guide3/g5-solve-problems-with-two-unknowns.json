@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Look at the bar model for c and d.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 16 ÷ 2?",
    "look_for": {
-    "right": "16; 8; 12",
-    "mistake": "Writing d = 12 and c = 8: swaps them."
+    "right": "Amna: 16; 8; 12",
+    "mistake": "Rashid: swaps c and d."
    }
   },
   {

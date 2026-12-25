@@ -49,21 +49,22 @@
   "answer": "1 ÷ 10 = 0.1."
  },
  "ido-1": {
-  "goal": "We find: 5 ÷ 10.",
+  "goal": "We find: the 2 missing numbers.",
   "steps": [
-   "Write 5 in a place value chart: 5 ones.",
-   "÷ 10: every digit moves 1 place to the right.",
-   "5 ones become 5 tenths.",
-   "Write 0 in the ones.",
-   "So 5 ÷ 10 = 0.5."
+   "5 ÷ 10: write 5 in the ones.",
+   "÷ 10: the 5 moves 1 place right. Write 0 in the ones.",
+   "? ÷ 10 = 0.2. Go back: 0.2 × 10.",
+   "× 10: the 2 moves 1 place left. 2 tenths become 2 ones.",
+   "So 5 ÷ 10 = 0.5 and 2 ÷ 10 = 0.2."
   ],
-  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 0.5 × 10 = 5.",
+  "why": "× 10 undoes ÷ 10. Check: 2 ones ÷ 10 is 2 tenths.",
   "say": [
    "÷ 10: 1 place right.",
-   "Write 0 in the ones.",
-   "5 ÷ 10 = 0.5."
+   "Go back: 1 place left.",
+   "2 ÷ 10 = 0.2."
   ],
-  "answer": "5 ÷ 10 = 0.5."
+  "answer": "5 ÷ 10 = 0.5 and 2 ÷ 10 = 0.2.",
+  "keep": [{"k": "pv", "cols": "O . t", "rows": [["start", "5"], ["÷ 10", ""]], "same": true}, [{"k": "pv", "cols": "O . t", "rows": [["start", "5"], ["÷ 10", "0.5"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "5 ÷ 10 = [?]", 36]]}], [{"k": "pv", "cols": "O . t", "rows": [["start", "0.2"], ["× 10", ""]], "same": true}, {"k": "gk", "p": [["eq", "[?] ÷ 10 = 0.2", 36], ["eq", "0.2 × 10 = [?]", 36]]}], [{"k": "pv", "cols": "O . t", "rows": [["start", "0.2"], ["× 10", "2"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "0.2 × 10 = [?]", 36]]}], {"k": "gk", "p": [["eq", "5 ÷ 10 = {b:0.5}", 48], ["eq", "{b:2} ÷ 10 = 0.2", 48]]}]
  },
  "wedo-0": {
   "goal": "We find: 4 ÷ 10.",

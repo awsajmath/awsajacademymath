@@ -49,9 +49,7 @@ const KIDS = [['passes all', [3, 3, 3, 3, 3, 3, 3], '', 21], ['one slip in Kinde
     const want = all.find(x => ORDER.indexOf(x) >= ORDER.indexOf(g)) || all[0]; ok(at === want && first === want, `${s} #catch=${g}: opens at ${want} (got ${at}, ${first})`);
   }
   // the button
-  await p.goto(BASE + 'lessons/intervention/geometry/'); await p.waitForSelector('.pw-start .ab3-gd'); ok(/strand=geometry&form=A$/.test(await p.getAttribute('.pw-start .ab3-gd', 'href')), 'strand page: the Guided button, Form A');
-  await p.click('.pw-start [data-ab3-i="1"]'); ok(/form=B$/.test(await p.getAttribute('.pw-start .ab3-gd', 'href')), 'strand page: Form B');
-  ok(await p.evaluate(async () => (await fetch(document.querySelector('.pw-start .ab3-gd').href)).ok), 'the Guided button opens the page');
+  await p.goto(BASE + 'lessons/intervention/geometry/'); await p.waitForSelector('.pw-start .ab3-blk'); ok(await p.locator('a[href*="tests/guided"]').count() === 0, 'strand page: no Guided button (Tim uses the paper, 25 Dec)');
   ok(!errs.length, 'no page errors ' + errs.join(' | '));
   console.log(`guided_strand_test: ${pass} passed, ${fail} failed`); await b.close(); process.exit(fail ? 1 : 0);
 })();

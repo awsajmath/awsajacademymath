@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's count the 4 groups of 3.", "ask": "What is 4 × 3?", "look_for": {"right": "12, so 12 ÷ 3 = 4 and 12 ÷ 4 = 3.", "mistake": "Says 7: adds 4 and 3."}},
   {"n": 8, "say": "4 groups of 3 make 12, so we can write 4 facts.", "ask": "What 4 facts match the array?", "look_for": {"right": "4 × 3 = 12, 3 × 4 = 12, 12 ÷ 3 = 4, 12 ÷ 4 = 3", "mistake": "Writes 3 ÷ 12 = 4: does not start with the total."}},
   {"n": 9, "say": "Use 10 × 3, then add 2 more 3s.", "ask": "What is 12 × 3?", "look_for": {"right": "10 × 3 = 30, 2 × 3 = 6, so 12 × 3 = 36", "mistake": "Counts all 12 groups one at a time and loses count."}},
-  {"n": 10, "say": "Put your finger on each box and add 3.", "ask": "What are the missing numbers?", "look_for": {"right": "9, 15, 21, 24, 30, 36", "mistake": "Writes 14 after 12: counts on in 2s, not 3s."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What are the missing numbers?", "look_for": {"right": "Saad: 9, 15, 21, 24, 30, 36", "mistake": "Fatima: counts on 2, not 3."}},
   {"n": 11, "say": "Count the groups, then count how many in each group.", "ask": "How many counters are there in all?", "look_for": {"right": "7 groups of 3. 7 × 3 = 21", "mistake": "Writes 7: the number of groups."}},
   {"n": 12, "say": "Start at 3 and count on in 3s.", "ask": "Which numbers do we shade?", "look_for": {"right": "3, 6, 9, 12, 15, 18, 21, 24, 27, 30", "mistake": "Shades 1, 4, 7: starts at 1."}},
   {"n": 13, "say": "Count how many 3s make each number.", "ask": "What number times 3 makes 27?", "look_for": {"right": "9 · 6 · 10", "mistake": "Writes 24: takes 3 from 27 instead of counting the 3s."}},

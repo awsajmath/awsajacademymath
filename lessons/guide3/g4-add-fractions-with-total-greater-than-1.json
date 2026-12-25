@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "1/2 is 2/4, so we add fourths.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 1/2 + 3/4?",
    "look_for": {
-    "right": "2/4 + 3/4 = 5/4 = 1 1/4",
-    "mistake": "Writes 4/6: adds the tops and the bottoms."
+    "right": "Ali: 2/4 + 3/4 = 5/4 = 1 1/4",
+    "mistake": "Amna: adds the tops and the bottoms."
    }
   },
   {

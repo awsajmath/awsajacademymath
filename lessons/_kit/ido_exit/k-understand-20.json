@@ -1,0 +1,75 @@
+{
+ "id": "K_Understand_20",
+ "module": "k_understand_20",
+ "gap": "The Exit asks for tens and ones left over: 2 tens and 0 ones. The I Do only says 20 is 20 ones, so a student writes 20, not 0.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Complete the sentences.\", svg=named([tf1(10, 34), frames([10, 10], cell=34)], [\"10\", \"20\"], gap=90), work=AN(frs(\"10 is {B} ten and {B} ones.\", \"20 is {B} tens.\", \"20 is {B} ones in all.\"), \"1\", \"0\", \"2\", \"20\"), a=\"10 is 1 ten and 0 ones. 20 is 2 tens. 20 is 20 ones in all.\", notes=\"1 full frame is 1 ten. No counters are left over: 0 ones. 2 full frames are 2 tens. Count every counter: 20 ones in all.\")",
+   "g": {
+    "intro": "In this problem we see 10 and 20 as tens and ones.",
+    "teach": "1 full frame is 1 ten. No counters are left over, so we write 0 ones. 2 full frames are 2 tens. 20 is also 20 ones in all.",
+    "how": [
+     "Look at 10: 1 full frame. Write 1 ten.",
+     "Are any counters left over? No. Write 0 ones.",
+     "Look at 20: 2 full frames. Write 2 tens.",
+     "Count every counter: 20 ones in all."
+    ],
+    "say": "10 is [1] *ten* / and [0] ones. | 20 is [2] tens. | 20 is [20] ones in all.",
+    "tier": "Do the first picture only: 1 full frame, 0 left over. 10 is 1 ten and 0 ones.",
+    "watch": "Writing 10 for the ones left over. Response: “All 10 are in the full ten. How many are outside? 0.”",
+    "concrete": [
+     "Fill 1 ten frame. Look for counters outside: 0.",
+     "Say: 1 ten and 0 ones.",
+     "Fill a second ten frame. Say: 2 tens. Count all: 20."
+    ],
+    "visual": [
+     "Point to the frame over 10: 1 ten. Point next to it: 0 ones.",
+     "Point to each frame over 20: 1 ten, 2 tens.",
+     "Slide a finger over all the counters: 20 ones in all."
+    ],
+    "words": "0 ones means no counters are left over.",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 10,
+      "count2": 10,
+      "frames": 2
+     },
+     {
+      "k": "bundles",
+      "tens": 1,
+      "ones": 0
+     },
+     {
+      "k": "bundles",
+      "tens": 2,
+      "ones": 0
+     }
+    ]
+   },
+   "g3": {
+    "say": "1 full frame is 1 ten. No counters are left over: 0 ones.",
+    "ask": "How many tens? How many ones are left over?",
+    "right": "10 is 1 ten and 0 ones. 20 is 2 tens.",
+    "mistake": "Writes 10 ones left over: counts the full frame again."
+   },
+   "steps": {
+    "goal": "We find: the tens and ones in 10 and in 20.",
+    "steps": [
+     "1 full frame is 1 ten.",
+     "No counters are left over: 0 ones. 10 is 1 ten and 0 ones.",
+     "2 full frames are 2 tens. 20 is 2 tens.",
+     "So 20 is 2 tens. Count every counter: 20 ones in all."
+    ],
+    "why": "A full frame is 1 ten. 0 ones means no counters are left over.",
+    "say": [
+     "10 is 1 ten and 0 ones.",
+     "20 is 2 tens.",
+     "20 is 20 ones in all."
+    ],
+    "answer": "10 is 1 ten and 0 ones. 20 is 2 tens. 20 is 20 ones in all."
+   },
+   "materials": "2 ten frames, 20 counters"
+  }
+ }
+}

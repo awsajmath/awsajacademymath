@@ -9,7 +9,7 @@
   {"n": 7, "say": "The yellow counters show how many were added.", "ask": "Which counters were added?", "look_for": {"right": "The yellow counters were added.", "mistake": "Counts all the counters, not the yellow ones."}},
   {"n": 8, "say": "First 1 marble, now 4 marbles.", "ask": "How many were added?", "look_for": {"right": "3. First there was 1. Now there are 4.", "mistake": "Says 4: that is how many now."}},
   {"n": 9, "say": "First 4 marbles, now 6; start at 4.", "ask": "How many were added?", "look_for": {"right": "2. 2 were added.", "mistake": "Counts all from 1, not on from 4."}},
-  {"n": 10, "say": "First 6, now 9.", "ask": "How many were added?", "look_for": {"right": "3", "mistake": "Says 9: that is how many now."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many were added?", "look_for": {"right": "Hessa: 3", "mistake": "Omar: says how many there are now."}},
   {"n": 11, "say": "First 9, now 10.", "ask": "How many were added?", "look_for": {"right": "1. 1 was added.", "mistake": "Says 10: that is how many now."}},
   {"n": 12, "say": "First 5 cubes, now 8; count on.", "ask": "How many did I add?", "look_for": {"right": "3. I added 3.", "mistake": "Says 8, not counting on 6, 7, 8."}},
   {"n": 13, "say": "First 3 in the boat, now 5.", "ask": "How many got in?", "look_for": {"right": "2 got in.", "mistake": "Says 5: that is everyone now."}},

@@ -31,20 +31,22 @@
   "answer": "3 minutes = 180 seconds."
  },
  "ido-1": {
-  "goal": "We find: 360 seconds in minutes.",
+  "goal": "We decide: which time is longer.",
   "steps": [
-   "1 minute is 60 seconds.",
-   "Draw a bar of 360. Cut off 60 at a time.",
-   "How many 60s make 360? 360 ÷ 60 = 6.",
-   "So 360 seconds = 6 minutes."
+   "Change to one unit: minutes.",
+   "1 minute is 60 seconds: 420 ÷ 60 = 7 minutes.",
+   "Compare 7 minutes and 6 minutes. 7 is greater.",
+   "So circle 420 seconds."
   ],
-  "why": "6 minutes is 6 × 60 = 360 seconds.",
+  "why": "420 seconds is 7 minutes. That is 1 minute longer than 6 minutes.",
   "say": [
-   "1 minute is 60 seconds.",
-   "360 ÷ 60 = 6.",
-   "It is 6 minutes."
+   "Change to one unit.",
+   "420 seconds is 7 minutes.",
+   "420 seconds is longer."
   ],
-  "answer": "360 seconds = 6 minutes."
+  "answer": "420 seconds is longer.",
+  "keep": [{"k": "tab", "head": ["time", "in minutes"], "rows": [["420 seconds", "?"], ["6 minutes", "6"]]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "420 seconds"}]}, {"k": "gk", "p": [["eq", "420 ÷ 60 = 7 minutes", 36]]}], [{"k": "bar", "rows": [{"lab": "420 s", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]], "top": "7 minutes"}, {"lab": "6 min", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]], "top": "6 minutes"}]}, {"k": "gk", "p": [["eq", "7 > 6", 36]]}], [{"k": "bar", "rows": [{"lab": "420 s", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]], "top": "7 minutes"}, {"lab": "6 min", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]], "top": "6 minutes"}]}, {"k": "gk", "p": [["opt", [["420 seconds", "now"], "6 minutes"], {"per": 4}]]}]],
+  "pic": {"first": true, "make": [["Make 1 paper strip for 1 minute. Write 60 seconds on it.", {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "60", "b"], [360, "", "w", "d"]], "top": "420 seconds"}]}], ["Add strips of 60 until you have 420. How many minutes?", {"k": "bar", "rows": [{"lab": "? minutes", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "420 seconds"}]}], ["Now make 6 minutes with 6 strips. Which row is longer?", {"k": "bar", "rows": [{"lab": "420 s", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "420 seconds"}, {"lab": "6 min", "parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"]]}]}]], "see": [["Look at the 2 times. The units are not the same.", {"k": "cards", "items": ["420 seconds", "6 minutes"]}], ["60 seconds is 1 minute. Jump in 60s to 420. How many jumps?", {"k": "line", "lo": 0, "hi": 420, "step": 60, "jumps": [[0, 60, "1 min"], [60, 120, "1 min"], [120, 180, "1 min"], [180, 240, "1 min"], [240, 300, "1 min"], [300, 360, "1 min"], [360, 420, "1 min"]]}], ["There are 7 jumps: 7 minutes. Compare 7 minutes and 6 minutes.", {"k": "bar", "rows": [{"lab": "420 s", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "7 minutes"}, {"lab": "6 min", "parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"]]}]}], ["So circle the longer time.", [{"k": "bar", "rows": [{"lab": "420 s", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "7 minutes"}, {"lab": "6 min", "parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"]]}]}, {"k": "cards", "items": ["420 seconds", "6 minutes"]}]]]}
  },
  "ido-2": {
   "goal": "We find: the time 52 minutes after 11:49.",

@@ -67,23 +67,23 @@
   "answer": "I join the bottom left vertex to the top left vertex to make a square."
  },
  "ido-1": {
-  "goal": "We find: a rectangle, with 1 side already drawn.",
+  "goal": "We find: a rectangle 6 squares long and 3 squares wide.",
   "steps": [
-   "Use a ruler. Join the dots with straight lines.",
-   "Go down 2 dots from each end of the side.",
-   "Draw the 2 short sides down to those dots.",
-   "Join the 2 new dots. This side matches the top side.",
-   "Check: 4 sides, 4 right angles, closed.",
-   "So it is a rectangle: 2 long sides and 2 short sides."
+   "Use a ruler. Start on a corner of a square.",
+   "Draw a long side, 6 squares across.",
+   "Draw 2 short sides, 3 squares down, one from each end.",
+   "Join their ends with a long side, 6 squares across.",
+   "So check: 4 sides, 4 right angles, 6 long and 3 wide."
   ],
-  "why": "Opposite sides are the same length and every angle is a right angle, so it is a rectangle.",
+  "why": "A rectangle has 4 right angles, and its opposite sides are the same length.",
   "say": [
-   "A rectangle has",
-   "2 pairs of equal sides.",
-   "2 long sides",
-   "and 2 short sides."
+   "6 squares long.",
+   "3 squares wide.",
+   "4 right angles."
   ],
-  "answer": "I drew a rectangle with 2 long sides and 2 short sides."
+  "answer": "I drew a rectangle with 2 sides of 6 squares and 2 sides of 3 squares.",
+  "keep": [{"k": "gk", "p": [["grid", 8, 5, {"d": [[1, 1]]}]]}, {"k": "gk", "p": [["grid", 8, 5, {"a": [[1, 1, 7, 1]]}]]}, {"k": "gk", "p": [["grid", 8, 5, {"a": [[1, 1, 7, 1], [1, 1, 1, 4], [7, 1, 7, 4]]}]]}, {"k": "gk", "p": [["grid", 8, 5, {"p": [[[[1, 1], [7, 1], [7, 4], [1, 4]], "r"]]}]]}, {"k": "gk", "p": [["grid", 8, 5, {"p": [[[[1, 1], [7, 1], [7, 4], [1, 4]], "b"]]}]]}],
+  "pic": {"first": true, "make": [["Put a rubber band on a geoboard. Make a side of 6.", {"k": "gk", "p": [["grid", 8, 5, {"a": [[1, 1, 7, 1]]}]]}], ["Go down 3 from each end.", {"k": "gk", "p": [["grid", 8, 5, {"a": [[1, 1, 7, 1], [1, 1, 1, 4], [7, 1, 7, 4]]}]]}], ["Close the shape. Count each side.", {"k": "gk", "p": [["grid", 8, 5, {"p": [[[[1, 1], [7, 1], [7, 4], [1, 4]], "b"]]}]]}]], "see": [["Start on a corner of a square.", {"k": "gk", "p": [["grid", 8, 5, {"d": [[1, 1]]}]]}], ["Count 6 squares across. Draw the long side.", {"k": "gk", "p": [["grid", 8, 5, {"d": [[1, 1], [7, 1]], "a": [[1, 1, 7, 1]]}]]}], ["Count 3 squares down from each end.", {"k": "gk", "p": [["grid", 8, 5, {"a": [[1, 1, 7, 1], [1, 1, 1, 4], [7, 1, 7, 4]]}]]}], ["So join the ends. How long is this side?", {"k": "gk", "p": [["grid", 8, 5, {"p": [[[[1, 1], [7, 1], [7, 4], [1, 4]], "b"]]}]]}]]}
  },
  "ido-2": {
   "goal": "We find: the shape we make when we join the 3 crosses.",

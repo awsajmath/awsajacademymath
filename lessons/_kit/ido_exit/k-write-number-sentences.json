@@ -1,0 +1,187 @@
+{
+ "id": "K_Write_number_sentences",
+ "module": "k_write_number_sentences",
+ "gap": "The Exit gives only the 2 parts, so students must find the whole. Both I Do models give the whole.",
+ "new": {
+  "ido-1": {
+   "show": {
+    "v": [],
+    "at": {
+     "0": "10"
+    }
+   },
+   "item": "dict(prompt=\"Find the whole. Write 2 sentences.\", svg=svg.side_by_side(pw(None, [6, 4], r=48, fs=40), crow(6, 4, r=17, gap=40, split=True), gap=50).replace('<svg ', '<svg data-write=\"1\" ', 1), work=AN(add_sent() + whole_sent(), \"6\", \"4\", \"10\", \"10\", \"6\", \"4\"), a=\"The whole is 10. 6 + 4 = 10 and 10 = 6 + 4\", notes=\"Count on from 6: 7, 8, 9, 10. The whole is 10. Write 6 + 4 = 10. Then put the whole first: 10 = 6 + 4.\")",
+   "g": {
+    "intro": "In this problem we know the 2 parts. We find the whole and write 2 sentences.",
+    "teach": "Put the parts together to find the whole: 6 and 4 make 10. The whole can go last or first.",
+    "how": [
+     "Point to the parts: 6 and 4.",
+     "Count on from 6: 7, 8, 9, 10. Write 10 in the whole.",
+     "Write 6 + 4 = 10.",
+     "Put the whole first: 10 = 6 + 4."
+    ],
+    "say": "The parts are 6 and 4. / The *whole* is [10]. | [6] + [4] = [10]. | [10] = [6] + [4].",
+    "tier": "Smaller: parts 2 and 2 first. The whole is 4. Write 2 + 2 = 4.",
+    "watch": "Writing 6 + 4 = 4. Response: “4 is a part. Count all the counters to find the whole.”",
+    "concrete": [
+     "Put 6 red counters in one part and 4 yellow in the other.",
+     "Slide them all into the whole.",
+     "Count them all: 10."
+    ],
+    "visual": [
+     "Point to 6 and the red counters. Point to 4 and the yellow counters.",
+     "Touch each counter and count them all: 10.",
+     "Write 10 in the whole."
+    ],
+    "words": "The whole is empty. I put the 2 parts together to find it.",
+    "best": [
+     {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       6,
+       4
+      ],
+      "answer": 10
+     },
+     {
+      "k": "tenframe",
+      "count": 6,
+      "count2": 4
+     },
+     {
+      "k": "equationbalance",
+      "left": "10",
+      "right": "6 + 4",
+      "show": "cubes"
+     }
+    ]
+   },
+   "g3": {
+    "say": "I know the parts. I count them all to find the whole.",
+    "ask": "What is the whole?",
+    "right": "10. 6 + 4 = 10 and 10 = 6 + 4",
+    "mistake": "Writes 6 + 4 = 4: uses a part as the whole."
+   },
+   "steps": {
+    "goal": "We find: the whole. Then we write 2 sentences.",
+    "steps": [
+     "The parts are 6 and 4.",
+     "Count on from 6: 7, 8, 9, 10. The whole is 10.",
+     "Write the parts, then the whole: 6 + 4 = 10.",
+     "So put the whole first: 10 = 6 + 4."
+    ],
+    "why": "6 and 4 together make 10. = means both sides are the same amount.",
+    "say": [
+     "The parts are 6 and 4.",
+     "6 + 4 = 10.",
+     "10 = 6 + 4."
+    ],
+    "answer": "The whole is 10. 6 + 4 = 10 and 10 = 6 + 4.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pw",
+        "?",
+        [
+         "6",
+         "4"
+        ]
+       ],
+       [
+        "cu",
+        [
+         [
+          6,
+          "r"
+         ],
+         [
+          4,
+          "y"
+         ]
+        ],
+        {
+         "per": 11
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pw",
+        "10",
+        [
+         "6",
+         "4"
+        ]
+       ],
+       [
+        "cu",
+        [
+         [
+          6,
+          "r"
+         ],
+         [
+          4,
+          "y"
+         ]
+        ],
+        {
+         "per": 11,
+         "lab": "10"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pw",
+        "10",
+        [
+         "6",
+         "4"
+        ]
+       ],
+       [
+        "eq",
+        "{r:6} + {b:4} = 10",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pw",
+        "10",
+        [
+         "6",
+         "4"
+        ]
+       ],
+       [
+        "eq",
+        "{r:6} + {b:4} = 10",
+        38
+       ],
+       [
+        "eq",
+        "10 = {r:6} + {b:4}",
+        38
+       ]
+      ]
+     }
+    ]
+   },
+   "materials": "6 red and 4 yellow counters, 1 part-whole mat"
+  }
+ }
+}

@@ -1,0 +1,691 @@
+{
+ "id": "G1_The_5_times_table",
+ "module": "g1_the_5_times_table",
+ "gap": "The Exit asks for the missing number in □ × 5 = 15. The I Dos only find the total.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Count the jumps of 5. Find the missing number.\", svg=nline(5, 9, unit=62), work=AN(eq(\"{B} × 5 = 45\"), \"9\"), a=\"9 · 9 × 5 = 45\", notes=\"The total is 45. Each jump is 5. Count the jumps from 0 to 45: 9 jumps. So 9 × 5 = 45.\")",
+   "g": {
+    "intro": "In this problem we know the total. We find how many 5s.",
+    "teach": "□ × 5 = 45 asks: how many groups of 5 make 45? Count the jumps, not the marks.",
+    "how": [
+     "Find the total: 45.",
+     "Start at 0. Each jump is 5.",
+     "Count the jumps to 45: 9.",
+     "Write 9. Check: 9 × 5 = 45."
+    ],
+    "say": "How many *jumps* of 5 / make 45? | I count [9] jumps. / [9] × 5 = 45.",
+    "tier": "Smaller: how many 5s make 10? Hold up hands: 5, 10. That is 2 hands. Then 45.",
+    "watch": "Writing 10: counts the marks. Response: “Start at 0. Count each jump.”",
+    "concrete": [
+     "Hold up 1 hand at a time. Count in 5s.",
+     "Stop at 45.",
+     "Count the hands: 9."
+    ],
+    "visual": [
+     "Put a finger on 0.",
+     "Trace each jump. Say 1, 2, 3 ...",
+     "Stop at 45: 9 jumps."
+    ],
+    "words": "How many 5s make 45? Count the jumps: 9.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 45,
+      "step": 5,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        5,
+        "+5"
+       ],
+       [
+        5,
+        10,
+        "+5"
+       ],
+       [
+        10,
+        15,
+        "+5"
+       ],
+       [
+        15,
+        20,
+        "+5"
+       ],
+       [
+        20,
+        25,
+        "+5"
+       ],
+       [
+        25,
+        30,
+        "+5"
+       ],
+       [
+        30,
+        35,
+        "+5"
+       ],
+       [
+        35,
+        40,
+        "+5"
+       ],
+       [
+        40,
+        45,
+        "+5"
+       ]
+      ]
+     },
+     {
+      "k": "equalgroups",
+      "groups": "?",
+      "each": 5,
+      "total": 45,
+      "answer": 9
+     },
+     {
+      "k": "array",
+      "rows": 9,
+      "cols": 5
+     }
+    ]
+   },
+   "g3": {
+    "say": "The total is 45. I count how many jumps of 5.",
+    "ask": "How many jumps of 5 make 45?",
+    "right": "9 jumps. 9 × 5 = 45.",
+    "mistake": "Writes 10: counts the marks, not the jumps."
+   },
+   "steps": {
+    "goal": "We find: the missing number in □ × 5 = 45.",
+    "steps": [
+     "□ × 5 = 45 asks: how many 5s make 45?",
+     "Start at 0. Each jump is 5.",
+     "Count the jumps to 45: 1, 2, 3, 4, 5, 6, 7, 8, 9.",
+     "So the missing number is 9. 9 × 5 = 45."
+    ],
+    "why": "9 jumps of 5 land on 45.",
+    "say": [
+     "How many 5s make 45?",
+     "Count the jumps: 9.",
+     "9 × 5 = 45."
+    ],
+    "answer": "The missing number is 9. 9 × 5 = 45.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Make 1 tower of 5 cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "arr",
+          1,
+          5
+         ]
+        ]
+       }
+      ],
+      [
+       "Make more towers of 5. Count in 5s. Stop at 45.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "arr",
+          9,
+          5
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the towers. How many 5s?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "arr",
+          9,
+          5
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Find 0 and 45 on the line. The total is 45.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          0,
+          45,
+          5,
+          {
+           "j": [
+            [
+             0,
+             5,
+             "+5",
+             0
+            ],
+            [
+             5,
+             10,
+             "+5",
+             0
+            ],
+            [
+             10,
+             15,
+             "+5",
+             0
+            ],
+            [
+             15,
+             20,
+             "+5",
+             0
+            ],
+            [
+             20,
+             25,
+             "+5",
+             0
+            ],
+            [
+             25,
+             30,
+             "+5",
+             0
+            ],
+            [
+             30,
+             35,
+             "+5",
+             0
+            ],
+            [
+             35,
+             40,
+             "+5",
+             0
+            ],
+            [
+             40,
+             45,
+             "+5",
+             0
+            ]
+           ],
+           "m": {},
+           "l": 5
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Each jump is 5. Count 1, 2, 3 ...",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          0,
+          45,
+          5,
+          {
+           "j": [
+            [
+             0,
+             5,
+             "1",
+             0
+            ],
+            [
+             5,
+             10,
+             "2",
+             0
+            ],
+            [
+             10,
+             15,
+             "3",
+             0
+            ],
+            [
+             15,
+             20,
+             "+5",
+             0
+            ],
+            [
+             20,
+             25,
+             "+5",
+             0
+            ],
+            [
+             25,
+             30,
+             "+5",
+             0
+            ],
+            [
+             30,
+             35,
+             "+5",
+             0
+            ],
+            [
+             35,
+             40,
+             "+5",
+             0
+            ],
+            [
+             40,
+             45,
+             "+5",
+             0
+            ]
+           ],
+           "m": {},
+           "l": 5
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Keep counting. Stop at 45. How many jumps?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          0,
+          45,
+          5,
+          {
+           "j": [
+            [
+             0,
+             5,
+             "1",
+             0
+            ],
+            [
+             5,
+             10,
+             "2",
+             0
+            ],
+            [
+             10,
+             15,
+             "3",
+             0
+            ],
+            [
+             15,
+             20,
+             "+5",
+             0
+            ],
+            [
+             20,
+             25,
+             "+5",
+             0
+            ],
+            [
+             25,
+             30,
+             "+5",
+             0
+            ],
+            [
+             30,
+             35,
+             "+5",
+             0
+            ],
+            [
+             35,
+             40,
+             "+5",
+             0
+            ],
+            [
+             40,
+             45,
+             "+5",
+             0
+            ]
+           ],
+           "m": {},
+           "l": 5
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        45,
+        5,
+        {
+         "j": [
+          [
+           0,
+           5,
+           "+5",
+           0
+          ],
+          [
+           5,
+           10,
+           "+5",
+           0
+          ],
+          [
+           10,
+           15,
+           "+5",
+           0
+          ],
+          [
+           15,
+           20,
+           "+5",
+           0
+          ],
+          [
+           20,
+           25,
+           "+5",
+           0
+          ],
+          [
+           25,
+           30,
+           "+5",
+           0
+          ],
+          [
+           30,
+           35,
+           "+5",
+           0
+          ],
+          [
+           35,
+           40,
+           "+5",
+           0
+          ],
+          [
+           40,
+           45,
+           "+5",
+           0
+          ]
+         ],
+         "m": {},
+         "l": 5
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        45,
+        5,
+        {
+         "j": [
+          [
+           0,
+           5,
+           "1",
+           0
+          ],
+          [
+           5,
+           10,
+           "+5",
+           0
+          ],
+          [
+           10,
+           15,
+           "+5",
+           0
+          ],
+          [
+           15,
+           20,
+           "+5",
+           0
+          ],
+          [
+           20,
+           25,
+           "+5",
+           0
+          ],
+          [
+           25,
+           30,
+           "+5",
+           0
+          ],
+          [
+           30,
+           35,
+           "+5",
+           0
+          ],
+          [
+           35,
+           40,
+           "+5",
+           0
+          ],
+          [
+           40,
+           45,
+           "+5",
+           0
+          ]
+         ],
+         "m": {},
+         "l": 5
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        45,
+        5,
+        {
+         "j": [
+          [
+           0,
+           5,
+           "1",
+           0
+          ],
+          [
+           5,
+           10,
+           "2",
+           0
+          ],
+          [
+           10,
+           15,
+           "3",
+           0
+          ],
+          [
+           15,
+           20,
+           "4",
+           0
+          ],
+          [
+           20,
+           25,
+           "5",
+           0
+          ],
+          [
+           25,
+           30,
+           "6",
+           0
+          ],
+          [
+           30,
+           35,
+           "7",
+           0
+          ],
+          [
+           35,
+           40,
+           "8",
+           0
+          ],
+          [
+           40,
+           45,
+           "9",
+           0
+          ]
+         ],
+         "m": {},
+         "l": 5
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         45,
+         5,
+         {
+          "j": [
+           [
+            0,
+            5,
+            "1",
+            0
+           ],
+           [
+            5,
+            10,
+            "2",
+            0
+           ],
+           [
+            10,
+            15,
+            "3",
+            0
+           ],
+           [
+            15,
+            20,
+            "4",
+            0
+           ],
+           [
+            20,
+            25,
+            "5",
+            0
+           ],
+           [
+            25,
+            30,
+            "6",
+            0
+           ],
+           [
+            30,
+            35,
+            "7",
+            0
+           ],
+           [
+            35,
+            40,
+            "8",
+            0
+           ],
+           [
+            40,
+            45,
+            "9",
+            0
+           ]
+          ],
+          "m": {},
+          "l": 5
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:9} × 5 = 45",
+         40
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "A number line to 50, 45 cubes in towers of 5"
+  }
+ }
+}

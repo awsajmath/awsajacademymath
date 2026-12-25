@@ -28,6 +28,7 @@
   "03a5c10da8": "3 triangles / make *1 trapezoid*. | I see [1] trapezoid / and [3] triangles.",
   "63a14b1372": "The same pieces / can make *different shapes*. | Lulwa's shape has 3 sides. / It is a [triangle]. / It is [False].",
   "66d97a0652": "I count / each cube *once*, / even the ones on top. | 2 on the bottom, / 2 on top. / I see [4] cubes.",
-  "b67bcf13cf": "A line / from *corner to corner* / makes 2 triangles. | I draw a line / [from corner to corner]. / I made [2] triangles."
+  "b67bcf13cf": "A line / from *corner to corner* / makes 2 triangles. | I draw a line / [from corner to corner]. / I made [2] triangles.",
+  "0a9393efb2": "I join / the *long sides*. / Then I count the sides. | I joined 2 trapezoids. / I made a [hexagon]. / It has [6] sides."
  }
 }

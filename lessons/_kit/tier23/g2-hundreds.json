@@ -29,6 +29,7 @@
   "9a80f36fce": "Pattern first: count 800, 900 on a 100s line. Then point to the next mark: 1,000.",
   "c9e793a2a7": "Prerequisite first: 10 tens make 100. Then 10 hundreds make 1,000.",
   "bcb987999b": "Prerequisite first: 3 + 5 = 8. Then say it as hundreds: 300 + 500.",
-  "90a2fe351a": "Smaller: count 2 boxes first (100, 200). Then all 9."
+  "90a2fe351a": "Smaller: count 2 boxes first (100, 200). Then all 9.",
+  "b452bb248c": "Smaller: count 2 flats first (100, 200). Then all 4."
  }
 }

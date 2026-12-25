@@ -24,6 +24,7 @@
   "f24504e864": "Fewer: do 500 + ? = 900 only. Give the fact 5 + 4 = 9 first.",
   "b1c63a8340": "Prerequisite first: 6 + 5 = 11. Then say 6 tens + 5 tens = 11 tens.",
   "38e5612a12": "Give the fact: 13 − 6 = 7 is written. Student says 13 tens − 6 tens.",
-  "05deb78db7": "Give the fact: 43 + 25 = 68 is written beside the columns. Student writes 430 + 250."
+  "05deb78db7": "Give the fact: 43 + 25 = 68 is written beside the columns. Student writes 430 + 250.",
+  "4a0a5c0f9e": "Fewer: do 70 + 20 only. Say 7 tens + 2 tens = 9 tens."
  }
 }

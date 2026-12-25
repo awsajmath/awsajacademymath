@@ -8,7 +8,7 @@
   {"n": 6, "say": "Check off each answer that matches.", "ask": "How many tens are in 50?", "look_for": {"right": "5: 6 · 6: 5 · 7: 5", "mistake": "6: writes 15: adds 10 and 5 instead of taking away."}},
   {"n": 7, "say": "Use the bond to 10, and there is 1 ten fewer.", "ask": "How many tens and ones are left after 20 − 4?", "look_for": {"right": "1 ten and 6 ones: 20 − 4 = 16.", "mistake": "Says 2 tens: forgets there is 1 ten fewer."}},
   {"n": 8, "say": "Only one frame changes.", "ask": "What is 10 − 4?", "look_for": {"right": "If 10 − 4 = 6, then 20 − 4 = 16.", "mistake": "Writes 24: adds 4 instead of taking away."}},
-  {"n": 9, "say": "Use 10 − 4 to help.", "ask": "What is 10 − 4?", "look_for": {"right": "If 10 − 4 = 6, then 80 − 4 = 76.", "mistake": "Writes 84: jumps on instead of back."}},
+  {"n": 9, "say": "Talk to your partner about who is right and why.", "ask": "What is 10 − 4?", "look_for": {"right": "Talal: If 10 − 4 = 6, then 80 − 4 = 76.", "mistake": "Mariam: jumps on, not back."}},
   {"n": 10, "say": "Taking away makes it smaller.", "ask": "Can 20 − 7 be more than 20?", "look_for": {"right": "Tamim forgot the tens. Take away makes it smaller: 13 and 23.", "mistake": "Agrees with Tamim that 20 − 7 = 23."}},
   {"n": 11, "say": "Find how many in all, then how many given away.", "ask": "What is 3 + 4?", "look_for": {"right": "3 + 4 = 7 given away. 60 − 7 = 53.", "mistake": "Writes 67, adding 7."}},
   {"n": 12, "say": "Take away from the full ten frames.", "ask": "What is 20 − 2?", "look_for": {"right": "18 · 12", "mistake": "Writes 22 for 20 − 2: adds, not takes away."}},

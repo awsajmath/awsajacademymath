@@ -1,0 +1,420 @@
+{
+ "id": "G1_Count_in_2s_5s_and_10s",
+ "module": "g1_count_in_2s_5s_and_10s",
+ "gap": "The Exit asks students to count back in 10s from 82, and You Do 3 counts in 10s from 37. No I Do counts back or starts at a number like 82.",
+ "new": {
+  "ido-2": {
+   "item": "dict(prompt=\"Count in 10s from 46, forward and backward.\", work=AN(eqs(\"46, {S}, {S}, {S}\", \"46, {S}, {S}, {S}\"), \"56\", \"66\", \"76\", \"36\", \"26\", \"16\"), a=\"56, 66, 76 · 36, 26, 16\", notes=\"Forward: 1 more ten each time. Backward: 1 less ten each time. The 6 ones do not change.\")",
+   "g": {
+    "intro": "In this problem we count in 10s from 46. We go forward, then backward.",
+    "teach": "10 more is 1 more ten. 10 less is 1 less ten. The ones stay 6.",
+    "how": [
+     "Forward: 46 add 10 is 56. Then 66, 76.",
+     "Backward: 46 take away 10 is 36. Then 26, 16.",
+     "Check: every number has 6 ones."
+    ],
+    "say": "10 more: 46, [56], [66], [76]. / The *ones* stay 6. | 10 less: 46, [36], [26], [16]. / The *ones* stay 6.",
+    "tier": "Fewer: 46 and 1 more rod. Say 56. Then 46 and 1 rod less. Say 36.",
+    "watch": "Writing 45, 44, 43. Response: “Take away a whole ten: 46, then 36.”",
+    "concrete": [
+     "Build 46: 4 rods and 6 cubes.",
+     "Add 1 rod each time: 56, 66, 76.",
+     "Build 46 again. Take 1 rod away each time: 36, 26, 16."
+    ],
+    "visual": [
+     "Put a finger on 46 on a 100 square.",
+     "Move down 1 row each time: 56, 66, 76.",
+     "Go back to 46. Move up 1 row each time: 36, 26, 16."
+    ],
+    "words": "Forward: 1 more ten. Backward: 1 less ten. The ones stay 6.",
+    "best": [
+     {
+      "k": "hundred",
+      "shade": [
+       16,
+       26,
+       36,
+       46,
+       56,
+       66,
+       76
+      ]
+     },
+     {
+      "k": "base10",
+      "a": 46,
+      "op": "show",
+      "cols": [
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 16,
+      "to": 76,
+      "step": 10,
+      "marks": [
+       46
+      ],
+      "jumps": [
+       [
+        46,
+        56,
+        "+10"
+       ],
+       [
+        56,
+        66,
+        "+10"
+       ],
+       [
+        66,
+        76,
+        "+10"
+       ],
+       [
+        46,
+        36,
+        "−10"
+       ],
+       [
+        36,
+        26,
+        "−10"
+       ],
+       [
+        26,
+        16,
+        "−10"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Backward: take away 1 ten each time. The ones stay 6.",
+    "ask": "What is 10 less than 46?",
+    "right": "56, 66, 76 and 36, 26, 16",
+    "mistake": "Writes 45, 44, 43: counts back in 1s."
+   },
+   "steps": {
+    "goal": "We find: the numbers. Count in 10s from 46, forward and backward.",
+    "steps": [
+     "46 is 4 tens and 6 ones.",
+     "Forward: 1 more ten each time. 56, 66, 76.",
+     "Backward: 1 less ten each time. 36, 26, 16.",
+     "So forward is 56, 66, 76. Backward is 36, 26, 16."
+    ],
+    "why": "10 more or 10 less changes the tens. The ones stay 6.",
+    "say": [
+     "The ones stay 6.",
+     "Forward: 56, 66, 76.",
+     "Backward: 36, 26, 16."
+    ],
+    "answer": "Forward: 56, 66, 76. Backward: 36, 26, 16.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        4,
+        6,
+        {
+         "lab": "46"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         0,
+         4,
+         6,
+         {
+          "lab": "46"
+         }
+        ],
+        [
+         "b10",
+         0,
+         5,
+         6,
+         {
+          "lab": "56"
+         }
+        ],
+        [
+         "b10",
+         0,
+         6,
+         6,
+         {
+          "lab": "66"
+         }
+        ],
+        [
+         "b10",
+         0,
+         7,
+         6,
+         {
+          "lab": "76"
+         }
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         0,
+         4,
+         6,
+         {
+          "lab": "46"
+         }
+        ],
+        [
+         "b10",
+         0,
+         3,
+         6,
+         {
+          "lab": "36"
+         }
+        ],
+        [
+         "b10",
+         0,
+         2,
+         6,
+         {
+          "lab": "26"
+         }
+        ],
+        [
+         "b10",
+         0,
+         1,
+         6,
+         {
+          "lab": "16"
+         }
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "46",
+         "56",
+         "66",
+         "76"
+        ],
+        {}
+       ],
+       [
+        "trk",
+        [
+         "46",
+         "36",
+         "26",
+         "16"
+        ],
+        {}
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Build 46: 4 rods and 6 cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           4,
+           6,
+           {
+            "lab": "46"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Add 1 rod. Say the number. Do it 2 more times.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           4,
+           6,
+           {
+            "lab": "46"
+           }
+          ],
+          [
+           "b10",
+           0,
+           5,
+           6,
+           {
+            "lab": "56"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Build 46 again. Take 1 rod away. Say the number. Do it 2 more times.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           4,
+           6,
+           {
+            "lab": "46"
+           }
+          ],
+          [
+           "b10",
+           0,
+           3,
+           6,
+           {
+            "lab": "36"
+           }
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Find 46 on the line. Jump on 10 each time.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          46,
+          76,
+          10,
+          {
+           "j": [
+            [
+             46,
+             56,
+             "+10",
+             0
+            ],
+            [
+             56,
+             66,
+             "+10",
+             0
+            ],
+            [
+             66,
+             76,
+             "+10",
+             0
+            ]
+           ],
+           "m": {
+            "46": "r",
+            "56": "?",
+            "66": "?",
+            "76": "?"
+           },
+           "l": 10
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Go back to 46. Jump back 10 each time.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          16,
+          46,
+          10,
+          {
+           "j": [
+            [
+             46,
+             36,
+             "−10",
+             0
+            ],
+            [
+             36,
+             26,
+             "−10",
+             0
+            ],
+            [
+             26,
+             16,
+             "−10",
+             0
+            ]
+           ],
+           "m": {
+            "46": "r",
+            "36": "?",
+            "26": "?",
+            "16": "?"
+           },
+           "l": 10
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "7 ten rods and 6 cubes, a 100 square"
+  }
+ }
+}

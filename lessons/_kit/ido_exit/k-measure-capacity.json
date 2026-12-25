@@ -1,0 +1,11 @@
+{
+ "id": "K_Measure_capacity",
+ "module": "k_measure_capacity",
+ "gap": "The Exit gives the cups for 1 glass and asks for 2 glasses. Both I Do problems only count the cups for 1 container.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-4"
+  ]
+ ]
+}

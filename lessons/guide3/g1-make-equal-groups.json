@@ -10,7 +10,7 @@
   {"n": 8, "say": "Count the groups, then how many in each.", "ask": "How many groups are there?", "look_for": {"right": "3 equal groups of 5", "mistake": "Writes 5 equal groups of 3, swapping."}},
   {"n": 9, "say": "5 groups of 3 means 5 groups with 3 in each.", "ask": "How many are in each group in B?", "look_for": {"right": "B", "mistake": "Circles A, which shows 3 groups of 5."}},
   {"n": 10, "say": "Ring 3 each time.", "ask": "How many groups of 3 are there?", "look_for": {"right": "4 equal groups of 3", "mistake": "Rings groups of different sizes."}},
-  {"n": 11, "say": "Count the dots on each dice.", "ask": "How many dice are there?", "look_for": {"right": "2 equal groups of 4", "mistake": "Writes 4 equal groups of 2, swapping."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many dice are there?", "look_for": {"right": "Nasser: 2 equal groups of 4", "mistake": "Dana: swaps the groups and how many in each."}},
   {"n": 12, "say": "Each plate gets the same number.", "ask": "How many plates do we draw?", "look_for": {"right": "4 plates with 2 counters on each", "mistake": "Draws 2 plates of 4: swaps the groups and the number in each."}},
   {"n": 13, "say": "Check every group.", "ask": "How many are in each group?", "look_for": {"right": "False. One group has 3. The groups are not equal.", "mistake": "Agrees with Lulwa without counting each group."}},
   {"n": 14, "say": "Count the groups, then how many in each.", "ask": "How many are in each group?", "look_for": {"right": "3 equal groups of 10", "mistake": "Writes 10 equal groups of 3, swapping."}},

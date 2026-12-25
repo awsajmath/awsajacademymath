@@ -9,7 +9,7 @@
   {"n": 7, "say": "The 4s are double the 2s, and the 8s are double the 4s.", "ask": "If 5 × 4 = 20, what is 5 × 8?", "look_for": {"right": "40, because double 20 is 40.", "mistake": "Writes 28: adds 8 to 20, not doubles."}},
   {"n": 8, "say": "Double the rows: 2 rows, then 4 rows, then 8 rows.", "ask": "What is 8 × 3?", "look_for": {"right": "6; 12; 24", "mistake": "Writes 18 for 8 × 3: adds 6 to 12, not doubles."}},
   {"n": 9, "say": "7 × 2 = 14, so double 14, then double again.", "ask": "What is 7 × 8?", "look_for": {"right": "28; 56", "mistake": "Writes 28 for 7 × 8: doubles only once, not twice."}},
-  {"n": 10, "say": "Use 5 × 4 to help find 5 × 8.", "ask": "What is 5 × 8?", "look_for": {"right": "20; 40", "mistake": "Writes 5 × 8 = 30: adds 10."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is 5 × 8?", "look_for": {"right": "Saad: 20; 40", "mistake": "Fatima: adds 10 and does not double 20."}},
   {"n": 11, "say": "To divide by 8, halve 3 times.", "ask": "What is 48 ÷ 8?", "look_for": {"right": "24; 12; 6. 48 ÷ 8 = 6.", "mistake": "Halves only twice and writes 12."}},
   {"n": 12, "say": "Count in 8s: 8, 16, 24, 32.", "ask": "Which numbers are multiples of 8?", "look_for": {"right": "a) 16 and c) 32", "mistake": "Circles 20: it is in the 4s, not the 8s."}},
   {"n": 13, "say": "Double 4 × 2 to get 4 × 4, then double again.", "ask": "What is 4 × 8?", "look_for": {"right": "16; 32", "mistake": "Writes 24 for 4 × 8: adds 8 to 16, not doubles."}},

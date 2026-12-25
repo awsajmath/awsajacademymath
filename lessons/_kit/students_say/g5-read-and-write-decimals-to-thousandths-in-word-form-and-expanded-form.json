@@ -28,6 +28,7 @@
   "4bfe8f6a27": "Each value goes / in its *place*. | 3 + 0.4 + 0.06 / = [3.46].",
   "e8568bd1b2": "Each digit times / its *place value*. / 0 tenths adds nothing. | 5 × 1 / + [9] × 1 hundredth / + [3] × 1 thousandth.",
   "2d125c71b9": "Each digit times / its *place value*. / The last place is thousandths. | [4] × 1 tenth, / [6] × 1 hundredth, / [2] × 1 thousandth.",
-  "3077ebea8b": "No tenths, / so I write *0* / to hold the place. | 7 + 0.05 + 0.002 / = [7.052]."
+  "3077ebea8b": "No tenths, / so I write *0* / to hold the place. | 7 + 0.05 + 0.002 / = [7.052].",
+  "6887ea089d": "The last place / is *thousandths*. | 0.384 is / [384 thousandths]."
  }
 }

@@ -24,6 +24,8 @@
   "86b211c61e": "Choice of 2: show only a and b. Ask, is the long hand on 3 or 9?",
   "b345d25707": "Fewer: check A and B only. Ask, is the long hand on 3?",
   "fb1db603b4": "Prerequisite first: say the long hand is minutes, the short hand is hours. Then read each hand.",
-  "a919b45ec0": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "a919b45ec0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ed3dfdc2f1": "Choice of 2: show only A and one other clock. Ask, which long hand is on 9?",
+  "1cdfaec17c": "Partly done: draw the long hand to 9. Student draws the short hand nearly at 6."
  }
 }

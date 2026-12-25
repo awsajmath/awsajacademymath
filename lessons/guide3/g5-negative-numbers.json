@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count on 5 from −3.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is −3 + 5?",
    "look_for": {
-    "right": "2",
-    "mistake": "Writes −8: counts 5 to the left, but adding moves right."
+    "right": "Saad: 2",
+    "mistake": "Sara: counts 5 to the left."
    }
   },
   {

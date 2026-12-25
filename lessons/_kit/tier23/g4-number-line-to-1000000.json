@@ -31,6 +31,7 @@
   "8b94c69f8a": "Give the first step: each interval is 2,000. Student counts up from 60,000.",
   "e4cae9806e": "Choice of 2: is the arrow near 60,000 or near 65,000? Find the midpoint first.",
   "88ee4d2ca4": "Smaller: the midpoint of 0 and 100 first (50). Then of 800,000 and 900,000.",
-  "bef763d5b7": "Prerequisite first: count the spaces (6), not the marks. Then 300,000 ÷ 6 = 50,000."
+  "bef763d5b7": "Prerequisite first: count the spaces (6), not the marks. Then 300,000 ÷ 6 = 50,000.",
+  "094e5ca047": "Say it first: count in 50,000s to 300,000 aloud. Then touch each space to the arrow."
  }
 }

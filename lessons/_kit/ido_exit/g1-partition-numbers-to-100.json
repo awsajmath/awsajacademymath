@@ -1,0 +1,11 @@
+{
+ "id": "G1_Partition_numbers_to_100",
+ "module": "g1_partition_numbers_to_100",
+ "gap": "The Exit gives the tens and ones and asks for the number. The I Dos only break a number apart.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-5"
+  ]
+ ]
+}

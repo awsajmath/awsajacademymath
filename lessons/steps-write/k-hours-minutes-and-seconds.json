@@ -45,20 +45,20 @@
   "answer": "The time is 3 o’clock."
  },
  "ido-1": {
-  "goal": "We find: the longer time, 1 minute or 1 hour.",
+  "goal": "We find: the longer time, 10 seconds or 1 minute.",
   "steps": [
-   "In 1 minute the long hand moves 1 small mark.",
-   "In 1 hour it goes all the way around.",
-   "1 hour is 60 minutes.",
-   "So 1 hour is the longer time. Circle 1 hour."
+   "Read the stopwatch: 60 seconds.",
+   "60 seconds is 1 minute.",
+   "60 is more than 10.",
+   "So 1 minute is the longer time. Circle 1 minute."
   ],
-  "why": "1 hour is 60 minutes, and 60 is more than 1.",
+  "why": "1 minute is 60 seconds, and 60 is more than 10.",
   "say": [
-   "1 hour is 60 minutes.",
-   "1 hour is longer.",
-   "1 minute is shorter."
+   "1 minute is 60 seconds.",
+   "60 is more than 10.",
+   "1 minute is longer."
   ],
-  "answer": "1 hour is longer than 1 minute."
+  "answer": "1 minute is longer than 10 seconds."
  },
  "pre-0": {
   "goal": "We find: which comes first, lunch or breakfast?",

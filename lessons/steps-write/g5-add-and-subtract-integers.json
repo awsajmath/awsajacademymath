@@ -99,24 +99,24 @@
   "answer": "623 + 358 = 981."
  },
  "ido-2": {
-  "goal": "We find: 52,316 − 18,245 = .",
+  "goal": "We find: 52,318 − 19,999, in 2 ways.",
   "steps": [
-   "Write 52,316 over 18,245, ones under ones.",
-   "Ones: 6 − 5 = 1. Tens: 1 − 4? Exchange 1 hundred.",
-   "Tens: 11 − 4 = 7. Hundreds: 2 − 2 = 0.",
-   "Thousands: 2 − 8? Exchange 1 ten thousand. 12 − 8 = 4.",
-   "Ten thousands: 4 − 1 = 3.",
-   "So 52,316 − 18,245 = 34,071."
+   "Write 52,318 over 19,999, ones under ones.",
+   "8 − 9? Exchange. Do it again in each column.",
+   "The columns make 32,319.",
+   "Quick way: 52,318 − 20,000 = 32,318.",
+   "We took away 1 too many. Add 1 back.",
+   "So 52,318 − 19,999 = 32,319 both ways."
   ],
-  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "why": "19,999 is 1 less than 20,000. When we take away 20,000, we take 1 too many.",
   "say": [
-   "Ones under ones.",
-   "Not enough? Exchange.",
-   "Top take away bottom.",
-   "52,316 − 18,245 = 34,071."
+   "19,999 is nearly 20,000.",
+   "Take away 20,000.",
+   "Add 1 back."
   ],
-  "answer": "52,316 − 18,245 = 34,071.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "52,318 − 19,999 = 32,319.",
+  "pic": {"make": [["Start small with counters: 53 − 19. 19 is 1 less than 20.", {"k": "pv", "cols": "T O", "cnt": [{"T": 5, "O": 3}]}], ["Take away 2 tens. That is 20. How many are left?", [{"k": "pv", "cols": "T O", "cnt": [{"T": 5, "O": 3}], "gone": {"T": 2}}, {"k": "eq", "rows": ["53 − 20 = ?"], "size": 36}]], ["33 are left. We took away 1 too many. Put 1 back. How many now?", [{"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 4}]}, {"k": "eq", "rows": ["33 + 1 = ?"], "size": 36}]]], "see": [["First use columns. 8 − 9? Not enough. Exchange 1 from the next column.", {"k": "col", "op": "−", "rows": ["52,318", "19,999"], "heads": true}], ["Exchange in the T, H and Th columns too. Now every top number is big enough.", {"k": "tab", "head": ["TTh", "Th", "H", "T", "O"], "rows": [["4", "11", "12", "10", "18"], ["1", "9", "9", "9", "9"], ["?", "?", "?", "?", "?"]]}], ["Now the quick way. 19,999 is 1 less than 20,000. Jump back 20,000.", {"k": "open", "stops": ["32,318", "", "52,318"], "at": [0, 1.6, 10], "jumps": [[2, 0, "− 20,000"]]}], ["That is 1 too many. Jump forward 1. Where do we land?", {"k": "open", "stops": ["32,318", "?", "52,318"], "at": [0, 1.6, 10], "jumps": [[2, 0, "− 20,000"], [0, 1, "+ 1", "b"]]}]]},
+  "keep": [{"k": "col", "op": "−", "rows": ["52,318", "19,999"], "heads": true}, {"k": "tab", "head": ["TTh", "Th", "H", "T", "O"], "rows": [["4", "11", "12", "10", "18"], ["1", "9", "9", "9", "9"]]}, {"k": "col", "op": "−", "rows": ["52,318", "19,999"], "heads": true, "ans": "32,319"}, {"k": "open", "stops": ["32,318", "", "52,318"], "at": [0, 1.6, 10], "jumps": [[2, 0, "− 20,000"]]}, {"k": "open", "stops": ["32,318", "?", "52,318"], "at": [0, 1.6, 10], "jumps": [[2, 0, "− 20,000"], [0, 1, "+ 1", "b"]]}, {"k": "open", "stops": ["32,318", "32,319", "52,318"], "at": [0, 1.6, 10], "jumps": [[2, 0, "− 20,000"], [0, 1, "+ 1", "b"]]}]
  },
  "warm-0": {
   "goal": "We find: 6,000 − 2,500 = .",

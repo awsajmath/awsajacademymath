@@ -169,28 +169,21 @@
   }
  },
  "ido-1": {
-  "goal": "We find: how many strawberries there are.",
+  "goal": "We find: which cards show 0.",
   "steps": [
-   "Count the top row. How many?",
-   "2 on top. Keep counting. How many?",
-   "So I can see 4 strawberries."
+   "0 means none. Look at each card.",
+   "This card is empty. Draw a line to 0.",
+   "No fingers are up. Draw a line to 0.",
+   "So 2 and 3 go to not 0."
   ],
-  "why": "The last number we say tells how many.",
+  "why": "Zero means none. An empty card and a closed hand both show none.",
   "say": [
-   "1, 2. 3, 4.",
-   "I can see 4."
+   "Empty card: 0.",
+   "Closed hand: 0.",
+   "2 and 3 are not 0."
   ],
-  "answer": "There are 4 strawberries.",
-  "pic": {
-   "fp": "xdck5g",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [0, 0, 278, 270], "marks": [["t", 74, 129, "1", "k", 30], ["t", 202, 129, "?", "k", 26]]},
-    {"k": "own", "crop": [0, 0, 278, 270], "marks": [["t", 74, 129, "1", "k", 30], ["t", 202, 129, "2", "k", 30], ["t", 74, 250, "3", "k", 30], ["t", 202, 250, "?", "k", 26]]},
-    {"k": "own", "crop": [0, 0, 278, 270], "marks": [["t", 74, 129, "1", "k", 30], ["t", 202, 129, "2", "k", 30], ["t", 74, 250, "3", "k", 30], ["t", 202, 250, "4", "b", 38]]}
-   ]
-  }
+  "answer": "The empty card and the closed hand show 0. The 2 card and the 3 fingers do not show 0.",
+  "pic": {"fp": "1hb4d0m", "first": true, "see": [], "write": [{"k": "own", "crop": [-2, -2, 592, 354]}, {"k": "own", "crop": [-2, -2, 592, 354], "marks": [["path", "M127 6h32a20 20 0 0 1 20 20v42a20 20 0 0 1 -20 20h-32a20 20 0 0 1 -20 -20v-42a20 20 0 0 1 20 -20Z", "y"], ["line", 111, 60, 58, 226, "b"]]}, {"k": "own", "crop": [-2, -2, 592, 354], "marks": [["line", 111, 60, 58, 226, "b"], ["path", "M326 28h28a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-28a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"], ["line", 336, 92, 222, 230, "b"]]}, {"k": "own", "crop": [-2, -2, 592, 354], "marks": [["line", 111, 60, 58, 226, "b"], ["line", 336, 92, 222, 230, "b"], ["line", 242, 84, 350, 228, "b"], ["path", "M470 62Q580 100 536 232", "b"]]}]}
  },
  "wedo-0": {
   "goal": "We find: how many balls there are.",
@@ -217,31 +210,19 @@
   }
  },
  "wedo-1": {
-  "goal": "We find: which cards show 0.",
+  "goal": "We find: how many strawberries there are.",
   "steps": [
-   "0 means none. Look at each card.",
-   "This card is empty. Draw a line to 0.",
-   "No fingers are up. Draw a line to 0.",
-   "So 2 and 3 go to not 0."
+   "Count the top row. How many?",
+   "2 on top. Keep counting. How many?",
+   "So I can see 4 strawberries."
   ],
-  "why": "Zero means none. An empty card and a closed hand both show none.",
+  "why": "The last number we say tells how many.",
   "say": [
-   "Empty card: 0.",
-   "Closed hand: 0.",
-   "2 and 3 are not 0."
+   "1, 2. 3, 4.",
+   "I can see 4."
   ],
-  "answer": "The empty card and the closed hand show 0. The 2 card and the 3 fingers do not show 0.",
-  "pic": {
-   "fp": "1hb4d0m",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-2, -2, 592, 354]},
-    {"k": "own", "crop": [-2, -2, 592, 354], "marks": [["path", "M127 6h32a20 20 0 0 1 20 20v42a20 20 0 0 1 -20 20h-32a20 20 0 0 1 -20 -20v-42a20 20 0 0 1 20 -20Z", "y"], ["line", 111, 60, 58, 226, "b"]]},
-    {"k": "own", "crop": [-2, -2, 592, 354], "marks": [["line", 111, 60, 58, 226, "b"], ["path", "M326 28h28a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-28a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"], ["line", 336, 92, 222, 230, "b"]]},
-    {"k": "own", "crop": [-2, -2, 592, 354], "marks": [["line", 111, 60, 58, 226, "b"], ["line", 336, 92, 222, 230, "b"], ["line", 242, 84, 350, 228, "b"], ["path", "M470 62Q580 100 536 232", "b"]]}
-   ]
-  }
+  "answer": "There are 4 strawberries.",
+  "pic": {"fp": "xdck5g", "first": true, "see": [], "write": [{"k": "own", "crop": [0, 0, 278, 270], "marks": [["t", 74, 129, "1", "k", 30], ["t", 202, 129, "?", "k", 26]]}, {"k": "own", "crop": [0, 0, 278, 270], "marks": [["t", 74, 129, "1", "k", 30], ["t", 202, 129, "2", "k", 30], ["t", 74, 250, "3", "k", 30], ["t", 202, 250, "?", "k", 26]]}, {"k": "own", "crop": [0, 0, 278, 270], "marks": [["t", 74, 129, "1", "k", 30], ["t", 202, 129, "2", "k", 30], ["t", 74, 250, "3", "k", 30], ["t", 202, 250, "4", "b", 38]]}]}
  },
  "wedo-2": {
   "goal": "We find: how many bean bags are in each bucket.",

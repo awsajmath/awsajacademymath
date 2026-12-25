@@ -147,22 +147,23 @@
   "answer": "1 × 9 = 9 and 9 × 1 = 9."
  },
  "ido-2": {
-  "goal": "We find: 7 × 6 by splitting 7 rows into 5 rows and 2 rows.",
+  "goal": "We find: (4 + 2) × 3 and (4 × 3) + (2 × 3).",
   "steps": [
-   "Split at the red line: 5 rows and 2 rows.",
-   "5 × 6 = 30.",
-   "2 × 6 = 12.",
-   "Add: 30 + 12 = 42.",
-   "So 5 × 6 = 30, 2 × 6 = 12, 7 × 6 = 42."
+   "Split at the red line: 4 rows and 2 rows.",
+   "4 × 3 = 12 and 2 × 3 = 6.",
+   "(4 + 2) × 3 is all 6 rows. Add: 12 + 6 = 18.",
+   "Look at (4 × 3) + (2 × 3). Are the dots the same?",
+   "So (4 × 3) + (2 × 3) = 18. Same dots, same answer."
   ],
-  "why": "No counters are lost: 5 rows and 2 rows make 7 rows, 30 + 12 = 42.",
+  "why": "We only split the rows. No dots are lost, so the answer does not change.",
   "say": [
-   "Split into 5 rows and 2 rows.",
-   "5 × 6 = 30.",
-   "2 × 6 = 12.",
-   "30 + 12 = 42."
+   "Split into 4 rows and 2 rows.",
+   "No dots are lost.",
+   "The answer is still 18."
   ],
-  "answer": "5 × 6 = 30, 2 × 6 = 12, 7 × 6 = 42."
+  "answer": "4 × 3 = 12, 2 × 3 = 6, (4 + 2) × 3 = 18 and (4 × 3) + (2 × 3) = 18.",
+  "keep": [[{"k": "arr", "r": 6, "c": 3, "rcuts": [4], "h": 230}, {"k": "gk", "p": [["eq", "6 = 4 + 2", 36]]}], [{"k": "arr", "r": 6, "c": 3, "rcuts": [4], "h": 230}, {"k": "gk", "p": [["eq", "4 × 3 = {b:12}", 36], ["eq", "2 × 3 = {b:6}", 36]]}], [{"k": "arr", "r": 6, "c": 3, "rcuts": [4], "h": 230}, {"k": "gk", "p": [["eq", "12 + 6 = 18", 36], ["eq", "(4 + 2) × 3 = {b:18}", 36]]}], [{"k": "arr", "r": 6, "c": 3, "rcuts": [4], "h": 230}, {"k": "gk", "p": [["eq", "(4 + 2) × 3 = 18", 30], ["eq", "(4 × 3) + (2 × 3) = [?]", 30]]}], [{"k": "arr", "r": 6, "c": 3, "rcuts": [4], "h": 230}, {"k": "gk", "p": [["eq", "(4 + 2) × 3 = 18", 30], ["eq", "(4 × 3) + (2 × 3) = {b:18}", 30]]}]],
+  "pic": {"first": 1, "make": [["Make 6 rows of 3 counters.", {"k": "arr", "r": 6, "c": 3, "top": "3", "side": "6"}], ["Lay a ruler under row 4. Now there are 4 rows and 2 rows.", [{"k": "arr", "r": 6, "c": 3, "rcuts": [4], "h": 230}, {"k": "gk", "p": [["eq", "6 = 4 + 2", 36]]}]], ["Count all the counters again. Is any counter lost?", [{"k": "arr", "r": 6, "c": 3, "rcuts": [4], "h": 230}, {"k": "gk", "p": [["eq", "(4 + 2) × 3 = ?", 36]]}]]], "see": [["Look at the 4 rows. 4 rows of 3 is 4 × 3.", [{"k": "arr", "r": 6, "c": 3, "rcuts": [4], "h": 230, "hr": [0, 1, 2, 3]}, {"k": "gk", "p": [["eq", "4 × 3 = ?", 36]]}]], ["Look at the 2 rows. 2 rows of 3 is 2 × 3.", [{"k": "arr", "r": 6, "c": 3, "rcuts": [4], "h": 230, "hr": [4, 5]}, {"k": "gk", "p": [["eq", "2 × 3 = ?", 36]]}]], ["Look at all the rows. The 2 parts make (4 + 2) rows.", [{"k": "arr", "r": 6, "c": 3, "rcuts": [4], "h": 230}, {"k": "gk", "p": [["eq", "(4 + 2) × 3 = ?", 36]]}]]]}
  },
  "wedo-0": {
   "goal": "We find: 8 × 3, using 3 × 8 = 24.",

@@ -9,7 +9,7 @@
   {"n": 7, "say": "A pattern shows the same thing again and again.", "ask": "What pattern has groups of spots?", "look_for": {"right": "A spotted pattern.", "mistake": "Says dots or lines, not the pattern word."}},
   {"n": 8, "say": "Look at this fabric with me.", "ask": "What pattern do you see?", "look_for": {"right": "A spotted pattern.", "mistake": "Says black dots, not spotted."}},
   {"n": 9, "say": "Look at this fabric with me.", "ask": "What pattern do you see?", "look_for": {"right": "A striped pattern.", "mistake": "Says lines, not striped."}},
-  {"n": 10, "say": "Look at the lines on this fabric.", "ask": "What pattern do you see?", "look_for": {"right": "A check pattern.", "mistake": "Calls it striped: misses the lines going down."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What pattern do you see?", "look_for": {"right": "Reem: A check pattern.", "mistake": "Ali: sees lines going only one way."}},
   {"n": 11, "say": "Look at this fabric with me.", "ask": "What pattern do you see?", "look_for": {"right": "A star pattern.", "mistake": "Names one star, not stars again and again."}},
   {"n": 12, "say": "Watch me: clap, jump, clap, jump.", "ask": "What do we do after clap?", "look_for": {"right": "Clap, jump, clap, jump.", "mistake": "Does clap, clap, jump."}},
   {"n": 13, "say": "Look around our classroom.", "ask": "Where do you see a pattern?", "look_for": {"right": "T-shirts 1, 3, 4 and 5. Then any pattern in the room.", "mistake": "Points to a plain wall with no repeat."}},
