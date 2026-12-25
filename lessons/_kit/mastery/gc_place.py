@@ -290,7 +290,7 @@ class Ord(K):
     def tools(s): return ctools(s.L)
     def out(s): C = dict(zip(s.L, (BL, OR, GR, RE))); g = 114 / len(s.R); return ''.join(tx(118, round(10 + g * (i + .75), 1), c(x), round(min(27, g * .8), 1), C[x]) + tx(44, round(10 + g * (i + .75), 1), f'{i + 1}.', 18, RE) for i, x in enumerate(s.R))
     def figs(s): return stack(s.L), s.out()
-    def cards(s): return [('Line up the places', 'Write the numbers one under the other. {y:Ones under ones}.', stack(s.L)), ('Number them', f'Start from the left. Write {{r:1}} on the {{y:{s.w}}}, then {{r:2}}, then {{r:3}}.', stack(s.L, rank=[s.R.index(x) + 1 for x in s.L])), ('Write them in order', f'{cap(s.w)} first: {{y:{c(s.R[0])}}}. {{g:✓}}', s.out())], 'Read the question. Is it {y:smallest} first or {y:greatest} first?', f'“The {s.w} number is {c(s.R[0])}. It comes first.”'
+    def cards(s): return [('Line up the places', 'Write the numbers one under the other. {y:Ones under ones}.', stack(s.L)), ('Number them', f'Start from the left. Write {{r:1}} on the {{y:{s.w}}}, then {{r:2}}, then {{r:3}}.', stack(s.L, rank=[s.R.index(x) + 1 for x in s.L])), ('Write them in order', f'Start with the {s.w}: {{y:{c(s.R[0])}}}. {{g:✓}}', s.out())], 'Read the question. Is it {y:smallest} first or {y:greatest} first?', f'“The {s.w} number is {c(s.R[0])}. It comes first.”'
 
 
 CS = [('{A} walks {a} steps. {B} walks {b} steps.', 'Who walks more?', 1), ('{A} saves QR {a}. {B} saves QR {b}.', 'Who saves less?', 0), ('{A} has {a} points in a game. {B} has {b} points.', 'Who has more points?', 1), ('{A} runs {a} m. {B} runs {b} m.', 'Who runs a shorter way?', 0),
@@ -302,7 +302,7 @@ class Who(Cmp):
     def __init__(s, a, b, t, who): Cmp.__init__(s, a, b); s.t, s.who = t, who; s.cmp_ = s.a; s.w = who[0] if (a > b) == bool(t[2]) else who[1]; s.a = f'{s.w}. {s.cmp_}'
     def words(s, k): A, B = (f'{{{x}:{c(v)}}}' if k else c(v) for x, v in (('b', s.A), ('o', s.B))); t = s.t[0].replace('{A}', s.who[0]).replace('{B}', s.who[1]).replace('{a}', A).replace('{b}', B); return t + ' ' + ('{y:' + s.t[1] + '}' if k else s.t[1])
     def show(s): return s.words(True)
-    def how(s): return ['Read and color the 2 numbers.', f'Compare: {c(s.A)} [[{s.S}]] {c(s.B)}', f'Answer the question: [[{s.w}]]']
+    def how(s): return ['Read and color: 2 numbers', f'Compare: {c(s.A)} [[{s.S}]] {c(s.B)}', f'Answer the question: [[{s.w}]]']
     def sa(s): return s.cmp_
     def cards(s): return [('Read and color', 'Color the {b:first number} and the {o:second number}. Line up the places.', stack([s.A, s.B])), ('Compare', f'Look at the {{y:{pn(s.p)}}}. That is the first different place.', s.sign()), ('Answer the question', f'The question asks for the {{y:{"bigger" if s.t[2] else "smaller"}}} number. {{g:✓}}', big(('' if len(s.w) > 1 else s.t[0].split()[0] + ' ') + s.w, 80, 34, lit=True))], 'Do not write only a number. The question asks <b>' + ('who' if s.t[1][:3] == 'Who' else 'which') + '</b>.', f'“{c(s.A)} is {s.l} than {c(s.B)}. The answer is {s.w}.”'
 def wprob(s, done=0, pic=False):

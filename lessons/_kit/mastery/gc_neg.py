@@ -7,7 +7,10 @@ from gc_place import cprob, Ord
 def deg(v): return f'{c(v)} °C'
 def line(lo, hi, st=1, dots=(), jumps=(), lab=None, zero=True, hide=(), y=80):
     """a number line with 0 in it; jumps = [(from, to, words)]"""
-    n = (hi - lo) // st; X = lambda v: 14 + 192 * (v - lo) / (hi - lo); z = 15 if 192 / n > 23 or lo > -2 and n < 11 else 13 if n < 11 else 11 if n < 13 else 10.5; o = f'<path d="M4 {y}H216" stroke="#222" stroke-width="2.2"/>' + (hl(X(0) - 10, y + 10, 20, 22) if zero and lo <= 0 <= hi else '')
+    n = (hi - lo) // st
+    if lab is None and 11 < n < 14 and not hide:       # too many numbers to read: every number with a dot or a jump, and the even ones that are not beside it
+        K_ = {v for v, _ in dots} | {v for j in jumps for v in j[:2]} | {0}; lab = K_ | {v for v in range(lo, hi + 1) if v % 2 == 0 and not {v - 1, v + 1} & K_}
+    X = lambda v: 14 + 192 * (v - lo) / (hi - lo); z = 15 if 192 / n > 23 or lo > -2 and n < 11 else 13 if n < 11 else 12 if lab else 11 if n < 13 else 10.5; o = f'<path d="M4 {y}H216" stroke="#222" stroke-width="2.2"/>' + (hl(X(0) - 10, y + 10, 20, 22) if zero and lo <= 0 <= hi else '')
     for v in range(lo, hi + 1, st):
         o += f'<path d="M{X(v):.1f} {y - 6}v12" stroke="#222" stroke-width="2"/>'
         if lab is None and (n < 14 or v % 2 == 0) or lab is not None and v in lab: o += tx(round(X(v), 1), y + 27, '?' if v in hide else c(v), z, RE if v < 0 and v not in hide else '#111')
@@ -27,7 +30,7 @@ class NSeq(Seq):
     def tools(s): lo, hi = scope(*s.t); return [N1(lo, hi, jumps=[[s.t[i], s.t[i + 1], s.S + '1'] for i in range(2, 4)]), dict(k='numbertrack', **{'from': s.t[0], 'to': s.t[-1]}, hide=s.t[3:]) if 0 else N1(min(-10, lo), max(10, hi), jumps=[[s.t[i], s.t[i + 1], s.S + '1'] for i in range(4)])]
     def cards(s):
         lo, hi = scope(*s.t); J = lambda k: line(lo, hi, 1, [(s.t[0], B5)], [(s.t[i], s.t[i + 1], '') for i in range(k)], hide=s.t[k + 1:])
-        return [('Find the rule', f'The numbers go {"up" if s.up else "down"} by {{o:1}}.', J(2)), ('Use the rule', f'1 {"more" if s.up else "less"} than {c(s.t[2])} is {{r:{c(s.t[3])}}}.', J(3)), ('Use it again', f'1 {"more" if s.up else "less"} than {c(s.t[3])} is {{r:{c(s.t[4])}}}. {{g:✓}}', J(4))], ('When we count back past 0, we get −1, then −2. The digit gets <b>bigger</b>.' if not s.up else 'When we count on, −3 comes before −2. The digit gets <b>smaller</b>.'), '“' + cap(", ".join(c(x).replace(M, "negative ") for x in s.t)) + '.”'
+        return [('Find the rule', f'The numbers go {"up" if s.up else "down"} by {{o:1}}.', J(2)), ('Use the rule', f'1 {"more" if s.up else "less"} than {c(s.t[2])} is {{r:{c(s.t[3])}}}.', J(3)), ('Use it again', f'1 {"more" if s.up else "less"} than {c(s.t[3])} is {{r:{c(s.t[4])}}}. {{g:✓}}', J(4))], ('When we count back past 0, we get −1, then −2. The digit gets <b>bigger</b>.' if not s.up else 'When we count on, −3 comes before −2. Up to 0, the digit gets <b>smaller</b>.'), '“' + cap(", ".join(c(x).replace(M, "negative ") for x in s.t)) + '.”'
     def figs(s): lo, hi = scope(*s.t); J = lambda k: line(lo, hi, 1, [(s.t[0], B5)], [(s.t[i], s.t[i + 1], '') for i in range(k)], hide=s.t[k + 1:]); return J(2), J(4)
 
 
@@ -64,7 +67,7 @@ class NOrd(Ord):
     def cv(s): return (['Write each number on a card.', 'Put the cards on a floor number line.', f'Read the cards from the {"left" if s.up else "right"}.'], ['Draw a number line with 0.', 'Put a dot on each number.', f'Read the dots from the {"left" if s.up else "right"}.'])
     def ln(s, q=True): lo, hi = scope(*s.L); return line(lo, hi, 1, [(x, k) for x, k in zip(s.L, (B5, O5, G5, RE))], lab=lab_(lo, hi, *s.L), y=64)
     def figs(s): return s.ln(), s.ln() + tx(110, 124, s.a, fit(s.a, 206, 21))
-    def cards(s): return [('Put dots on a line', 'Put a dot on each number.', s.ln()), ('Read the dots', f'{cap(s.w)} is on the {{y:{"left" if s.up else "right"}}}. Read to the {"right" if s.up else "left"}.', s.ln() + (arr(50, 24, 170, 24, RE) if s.up else arr(170, 24, 50, 24, RE))), ('Write them in order', f'{cap(s.w)} first: {{y:{s.d(s.R[0])}}}. {{g:✓}}', lines((s.a, '#111', 1), z=24, y=78))], (f'{c(min(s.L))} is the <b>smallest</b>. It is the most to the left.' if not s.T else f'{c(min(s.L))} is the <b>coldest</b>. It is the most below 0.'), f'“{cap(s.w)} first. I read {"left to right" if s.up else "right to left"}.”'
+    def cards(s): return [('Put dots on a line', 'Put a dot on each number.', s.ln()), ('Read the dots', f'{cap(s.w)} is on the {{y:{"left" if s.up else "right"}}}. Read to the {"right" if s.up else "left"}.', s.ln() + (arr(50, 24, 170, 24, RE) if s.up else arr(170, 24, 50, 24, RE))), ('Write them in order', f'Start with the {s.w}: {{y:{s.d(s.R[0])}}}. {{g:✓}}', lines((s.a, '#111', 1), z=24, y=78))], (f'{c(min(s.L))} is the <b>smallest</b>. It is the most to the left.' if not s.T else f'{c(min(s.L))} is the <b>coldest</b>. It is the most below 0.'), f'“{cap(s.w)} first. I read {"left to right" if s.up else "right to left"}.”'
 G5 = '#4CAF50'
 
 
