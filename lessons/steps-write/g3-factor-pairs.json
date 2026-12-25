@@ -424,5 +424,40 @@
    "90 − 36 = 54."
   ],
   "answer": "90 − 36 = 54."
+ },
+ "youdo-8": {
+  "goal": "We decide: which of 1, 2, 3, 5, 7, 14 are factors of 14?",
+  "steps": [
+   "1 and 14: 1 × 14 = 14. Yes.",
+   "2: 2 × 7 = 14. Yes.",
+   "3: 3 × 4 = 12 and 3 × 5 = 15. We do not get 14. No.",
+   "5: 5 × 2 = 10 and 5 × 3 = 15. We do not get 14. No.",
+   "7: 7 × 2 = 14. Yes.",
+   "So circle 1, 2, 7 and 14."
+  ],
+  "why": "1 × 14 = 14 and 2 × 7 = 14. 3 and 5 leave a remainder.",
+  "say": [
+   "A factor leaves no remainder.",
+   "Try each number with 14.",
+   "Circle 1, 2, 7 and 14."
+  ],
+  "answer": "1, 2, 7 and 14 are factors of 14.",
+  "pic": {"first": true, "make": [["Take 14 counters. Make 1 row.", {"k": "arr", "r": 1, "c": 14}], ["Make 2 equal rows. How many are in each row?", {"k": "arr", "r": 2, "c": 7, "top": "?"}], ["Make rows of 3. Is the last row full?", {"k": "arr", "r": 5, "c": 3, "on": 14, "top": "rows of 3"}], ["Make rows of 5. Is the last row full?", {"k": "arr", "r": 3, "c": 5, "on": 14, "top": "rows of 5"}]], "see": [["Draw 14 dots in 1 row. 1 and 14 are factors.", {"k": "arr", "r": 1, "c": 14, "top": "14"}], ["Draw 14 dots in 2 rows. How many are in each row?", {"k": "arr", "r": 2, "c": 7, "top": "?"}], ["Try rows of 3. Is the last row full?", {"k": "arr", "r": 5, "c": 3, "on": 14, "top": "rows of 3"}], ["Try rows of 5. Is the last row full?", {"k": "arr", "r": 3, "c": 5, "on": 14, "top": "rows of 5"}]], "write": [{"k": "arr", "r": 1, "c": 14, "top": "1 × 14"}, {"k": "arr", "r": 2, "c": 7, "top": "2 × 7"}, {"k": "arr", "r": 5, "c": 3, "on": 14, "top": "rows of 3"}, {"k": "arr", "r": 3, "c": 5, "on": 14, "top": "rows of 5"}, {"k": "arr", "r": 7, "c": 2, "top": "7 × 2"}, {"k": "eq", "rows": ["1 × 14 = 14", "2 × 7 = 14"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: all the factor pairs of 21.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 21 = 21.",
+   "2 does not work. Try 3: 3 × 7 = 21.",
+   "4, 5 and 6 do not work. 7 is in a pair already. Stop.",
+   "So the factor pairs of 21 are 1 × 21 and 3 × 7."
+  ],
+  "why": "1 × 21 and 3 × 7 each make 21. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "21 has 2 factor pairs."
+  ],
+  "answer": "The factor pairs of 21 are 1 × 21 and 3 × 7."
  }
 }

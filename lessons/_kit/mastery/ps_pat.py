@@ -45,7 +45,7 @@ def go(U, n, k, done=0, verb='Draw', q=''):
     return mk(q, [f'It goes [[{W_(U)}]].', f'{verb}: {w}.'], cap(w) + '.', [parts(U, n, next=k), table(U, n, k, f'Next: [{w}].', 'Next:', w)], (f'It goes {W_(U)}, again and again.', f'Next: [{w}].'), CV_(U), (a, b), a, b, w, done=done)
 def copy(U, n, done=0, verb='Draw'):
     """the same row again, under it"""
-    R = rep(U, n); w = W_(R); k = 1 if done else 0; a, b = two(R, R[:k] + [None] * (n - k)), two(R, R, len(U), len(U)); b = two(R, R, len(U), len(U))
+    R = rep(U, n); w = W_(R); k = 0; a, b = two(R, R[:k] + [None] * (n - k)), two(R, R, len(U), len(U)); b = two(R, R, len(U), len(U))
     return mk('Copy the pattern.', [f'It goes [[{W_(U)}]].', f'{verb} the same.'], cap(w) + '.', [parts(U, n, copy=1), tabtool(['Row'] + [str(i + 1) for i in range(n)] , [['the pattern'] + [f'pic {x}' for x in tl(R)], ['my copy'] + [f'pic {x}@1' for x in tl(R)]], [f'Say the pattern: [{w}].', f'Put the same ones under it: [{w}].'], ('Copy:', w), 'The same things, in the same order.', f'*{w}*.')], ('I look at 1 thing. / I put the same thing under it.', f'My copy: [{w}].'), CV_(U), (a, b), a, b, w, done=done)
 def isp(A, B, top, q='Circle the pattern.', done=0, rule=None):
     """2 rows: circle the one that is a pattern, or that has the rule"""

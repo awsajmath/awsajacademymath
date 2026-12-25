@@ -103,7 +103,7 @@ def lines_(L, R, to, k=0, h=176, zl=50, zr=50, lit=False):
     return svg(h, o)
 def join(q, L, R, to, nl, nr, how, rule, why, done=0, tl=None, tr=None, tools=(), h=176, z=50, zr=0, head=('Look at', 'Goes with')):
     """nl, nr = their names; why = a reason for each line"""
-    ans = ', '.join(f'{a} to {nr[t]}' for a, t in zip(nl, to)); T1 = tl or [toolname(n, i) for i, n in enumerate(L)]; T2 = tr or [toolname(n, i) for i, n in enumerate(R)]; k = dict(h=h, zl=z, zr=zr or z); a, b = lines_(L, R, to, 1 if done else 0, **k), lines_(L, R, to, len(L), **k)      # to finish: 1 line is there
+    ans = ', '.join(f'{a} to {nr[t]}' for a, t in zip(nl, to)); T1 = tl or [toolname(n, i) for i, n in enumerate(L)]; T2 = tr or [toolname(n, i) for i, n in enumerate(R)]; k = dict(h=h, zl=z, zr=zr or z); a, b = lines_(L, R, to, 0, **k), lines_(L, R, to, len(L), **k)      # the child joins them all
     how = how or [f'Join the {nl[0]}: [[1]] line', f'Join the {nl[1]}.' if len(nl) == 2 else 'Join the others.']
     t = list(tools) + [dict(k='matchline', a=2, b=2, kind_a='counter', kind_b='counter', work=dict(do='join', left=T1, right=T2, to=to, why=why, wh=rule.split(' / ')[0], echo=f'We match <b>{ans}</b>.', eq=ans, done=ans)),
         tabtool(head, [[n, f'{nr[to[i]]}@{i + 1}'] for i, n in enumerate(nl)], [f'Look at [{nl[0]}] first.'] + [w + '.' * (w[-1] != '.') + (f' [{ans}].' if i == len(why) - 1 else '') for i, w in enumerate(why)], ('Match:', ans), rule.split(' / ')[0], f'*{ans}*.')]

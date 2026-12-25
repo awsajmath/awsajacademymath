@@ -1,0 +1,556 @@
+{
+ "id": "G1_Minutes_in_an_hour",
+ "module": "g1_minutes_in_an_hour",
+ "more": true,
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(prompt=\"Write &lt;, &gt; or =.\", svg=None, stars=1, work=big(\"half an hour {B} 40 minutes\"), a=\"<\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 20, &quot;to&quot;: 50, &quot;marks&quot;: [30, 40]}]\"></div><h4>Introduce</h4><p>In this problem we compare 2 times.</p><h4>Teaching point</h4><p>Half an hour is 30 minutes. 30 is less than 40.</p><h4>How to do it</h4><ol><li>Change half an hour to minutes: 30.</li><li>Compare 30 and 40.</li><li>Write &lt;.</li></ol><h4>ELL access</h4><p>Students say: “*Half an hour* / is 30 minutes. | 30 is [less] than 40. / Half an hour [&lt;] 40 minutes.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: compare 30 and 40 with rods. Then say half an hour is 30 minutes.</p><h4>Watch for</h4><p>Writing &gt;. Response: “How many minutes in half an hour? Compare the minutes.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 20, &quot;to&quot;: 50, &quot;marks&quot;: [30, 40]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 3 rods for half an hour.</li><li>Make 4 rods for 40 minutes.</li><li>Line them up. Find the shorter train.</li></ol><h5>Visual</h5><ol><li>Draw a bar for half an hour: 30 minutes.</li><li>Draw a bar for 40 minutes.</li><li>Find the shorter bar.</li></ol><h5>Teacher words</h5><p>“Half an hour is 30 minutes. 30 is less than 40.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 20, &quot;to&quot;: 50, &quot;marks&quot;: [30, 40]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;half an hour&quot;, &quot;value&quot;: 30}, {&quot;label&quot;: &quot;40 minutes&quot;, &quot;value&quot;: 40}], &quot;diff&quot;: &quot;?&quot;}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 30, &quot;b&quot;: 40}]\"></div>",
+   "steps": {
+    "goal": "We decide: <, > or = for half an hour and 40 minutes.",
+    "steps": [
+     "Change half an hour to minutes: 30 minutes.",
+     "Compare 30 and 40.",
+     "30 is less than 40.",
+     "So half an hour < 40 minutes."
+    ],
+    "why": "Half an hour is 30 minutes, and 30 is less than 40.",
+    "say": [
+     "Half an hour is 30 minutes.",
+     "30 is less than 40.",
+     "Half an hour < 40 minutes."
+    ],
+    "answer": "half an hour < 40 minutes.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Make 3 rods for half an hour. How many minutes is that?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          3,
+          0,
+          {
+           "lab": "half an hour"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Make 4 rods for 40 minutes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          3,
+          0,
+          {
+           "lab": "half an hour"
+          }
+         ],
+         [
+          "b10",
+          0,
+          4,
+          0,
+          {
+           "lab": "40 minutes"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Line them up. Which is shorter?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          3,
+          0,
+          {
+           "lab": "half an hour"
+          }
+         ],
+         [
+          "b10",
+          0,
+          4,
+          0,
+          {
+           "lab": "40 minutes"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the clock. How many minutes are in half an hour?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          12,
+          0,
+          {
+           "a": [
+            0,
+            30
+           ],
+           "lab": "half an hour"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw a bar for half an hour: 30 minutes.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "half an hour",
+          "parts": [
+           [
+            30,
+            "30 minutes",
+            "r"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Draw a bar for 40 minutes. Which bar is shorter?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "half an hour",
+          "parts": [
+           [
+            30,
+            "30 minutes",
+            "r"
+           ]
+          ]
+         },
+         {
+          "lab": "40 minutes",
+          "parts": [
+           [
+            40,
+            "40 minutes",
+            "b"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "clk",
+         12,
+         0,
+         {
+          "a": [
+           0,
+           30
+          ],
+          "lab": "half an hour"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "half an hour",
+         "parts": [
+          [
+           30,
+           "30 minutes",
+           "r"
+          ]
+         ]
+        },
+        {
+         "lab": "40 minutes",
+         "parts": [
+          [
+           40,
+           "40 minutes",
+           "b"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "half an hour",
+         "parts": [
+          [
+           30,
+           "30 minutes",
+           "r"
+          ]
+         ]
+        },
+        {
+         "lab": "40 minutes",
+         "parts": [
+          [
+           40,
+           "40 minutes",
+           "b"
+          ]
+         ]
+        }
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "half an hour",
+          "parts": [
+           [
+            30,
+            "30 minutes",
+            "r"
+           ]
+          ]
+         },
+         {
+          "lab": "40 minutes",
+          "parts": [
+           [
+            40,
+            "40 minutes",
+            "b"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "half an hour < 40 minutes"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Which is less: half an hour or 40 minutes? Write the sign.",
+    "ask": "How many minutes are in half an hour?",
+    "right": "&lt;",
+    "mistake": "Compares without changing half an hour to 30 minutes."
+   },
+   "materials": "7 ten rods"
+  },
+  {
+   "for": "wedo-2",
+   "k": 1,
+   "item": "dict(prompt=\"95 minutes is 1 hour and how many minutes?\", svg=min_bar([(60, \"60\"), (35, \"?\")], whole=\"95\"), stars=2, work=MIN, a=\"35\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60, &quot;to&quot;: 100}]\"></div><h4>Introduce</h4><p>In this problem we find the missing part.</p><h4>Teaching point</h4><p>95 = 60 + 35, so 95 minutes is 1 hour and 35 minutes.</p><h4>How to do it</h4><ol><li>1 hour is 60 minutes.</li><li>Take away the hour: 95 − 60.</li><li>Write 35.</li></ol><h4>ELL access</h4><p>Students say: “1 *hour* / is 60 minutes. | 95 − 60 = [35]. / 95 minutes is / 1 hour [35] minutes.”</p><h4>Tier 2-3 access</h4><p>Give the fact: 1 hour = 60 minutes is written. Student finds 60 + ? = 95.</p><h4>Watch for</h4><p>Writing 95. Response: “What is left after 60?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60, &quot;to&quot;: 100}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 95: 9 rods and 5 cubes.</li><li>Take away 6 rods for 1 hour.</li><li>Count what is left.</li></ol><h5>Visual</h5><ol><li>Point to the bar on the slide: 95.</li><li>Point to the 60 part.</li><li>Find the missing part: 95 take away 60.</li></ol><h5>Teacher words</h5><p>“Take 60 for 1 hour. 35 minutes are left.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60, &quot;to&quot;: 100}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 95, &quot;parts&quot;: [60, &quot;?&quot;], &quot;unit&quot;: &quot;minutes&quot;}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 60, &quot;b&quot;: 35, &quot;op&quot;: &quot;+&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div>",
+   "steps": {
+    "goal": "We find: 95 minutes as 1 hour and some minutes.",
+    "steps": [
+     "1 hour is 60 minutes.",
+     "The whole is 95 minutes.",
+     "Take away 60 for the hour.",
+     "So 95 − 60 = 35. It is 1 hour and 35 minutes."
+    ],
+    "why": "60 + 35 = 95, so 95 minutes is 1 hour and 35 minutes.",
+    "say": [
+     "1 hour is 60 minutes.",
+     "95 − 60 = 35.",
+     "1 hour and 35 minutes."
+    ],
+    "answer": "95 minutes is 1 hour and 35 minutes.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Build 95 with 9 rods and 5 cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          9,
+          5,
+          {
+           "lab": "95 minutes"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "1 hour is 60 minutes. How many rods make 60?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          12,
+          0,
+          {
+           "a": [
+            0,
+            60
+           ],
+           "lab": "60 minutes"
+          }
+         ],
+         [
+          "b10",
+          0,
+          9,
+          5,
+          {
+           "lab": "95 minutes"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "6 rods make 60. Take 1 rod away. Keep going until you take 6.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          9,
+          5,
+          {
+           "lab": "95 minutes",
+           "x": [
+            0,
+            1,
+            0
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count what is left. How many minutes?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "1 hour + [?] minutes",
+          34
+         ],
+         [
+          "b10",
+          0,
+          9,
+          5,
+          {
+           "lab": "take 6 rods away",
+           "x": [
+            0,
+            6,
+            0
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the bar. The whole is 95 minutes.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M4 4H524V68H4Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "This part is 60 minutes. How many hours is that?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M4 78H332V142H4Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "clk",
+           12,
+           0,
+           {
+            "a": [
+             0,
+             60
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "60 minutes is 1 hour. Now look at the other part.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M332 78H524V142H332Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "clk",
+           12,
+           0,
+           {
+            "a": [
+             0,
+             60
+            ],
+            "lab": "1 hour"
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Start at 60. Jump to 95. How big is the jump?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M332 78H524V142H332Z",
+           "r"
+          ]
+         ],
+         "h": 130
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 100,
+         "step": 5,
+         "lab": 10,
+         "pts": [
+          [
+           60,
+           "1 hour",
+           "r"
+          ],
+          [
+           95,
+           "95",
+           "b"
+          ]
+         ],
+         "jumps": [
+          [
+           60,
+           95,
+           "?",
+           "b"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So write how many minutes are left after 1 hour.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M332 78H524V142H332Z",
+           "r"
+          ]
+         ],
+         "h": 130
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "95 − 60 = ?"
+         ]
+        }
+       ]
+      ]
+     ]
+    },
+    "fill": [
+     "35",
+     "35"
+    ]
+   },
+   "g3": {
+    "say": "95 minutes is 1 hour and some more minutes. How many more?",
+    "ask": "How many minutes are in 1 hour?",
+    "right": "35",
+    "mistake": "Writes 95: does not take away the hour."
+   },
+   "materials": "9 ten rods, 5 ones cubes"
+  }
+ ]
+}

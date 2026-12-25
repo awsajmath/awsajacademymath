@@ -1,0 +1,64 @@
+{
+ "id": "G3_Hundredths_on_a_place_value_chart",
+ "module": "g3_hundredths_on_a_place_value_chart",
+ "more": true,
+ "items": [
+  {
+   "for": "wedo-1",
+   "k": 0,
+   "item": "dict(prompt=\"Write the number.\", svg=dpv(2, 5, 1, cw=110, r=13), stars=1, work=frame(f'{BOX}'), a=\"2.51\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;], &quot;digits&quot;: &quot;2.51&quot;}]\"></div><h4>Introduce</h4><p>In this problem we write the number on the chart.</p><h4>Teaching point</h4><p>Read each column in order: 2 ones, 5 tenths, 1 hundredth is 2.51.</p><h4>How to do it</h4><ol><li>Count the ones: 2.</li><li>Count the tenths: 5.</li><li>Count the hundredths: 1.</li><li>Write 2.51.</li></ol><h4>ELL access</h4><p>Students say: “I read / each *column* / in order. | [2] ones, [5] tenths, [1] hundredth / is [2.51].”</p><h4>Tier 2-3 access</h4><p>Fewer: read the ones column only, then add the tenths, then the hundredths.</p><h4>Watch for</h4><p>Writing 251. Response: “Where is the decimal point?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;], &quot;digits&quot;: &quot;2.51&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Copy the counters into an O t h chart.</li><li>Count each column.</li><li>Write the count under each column.</li><li>Write the point after the ones.</li></ol><h5>Visual</h5><ol><li>Point to the counters in each column.</li><li>Write a digit under each column.</li></ol><h5>Teacher words</h5><p>“Ones, point, tenths, hundredths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;], &quot;digits&quot;: &quot;2.51&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 2, &quot;to&quot;: 3, &quot;decimals&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 2.51, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: &quot;2.51&quot;}]}, {&quot;k&quot;: &quot;zoomline&quot;, &quot;n&quot;: 2.51, &quot;from&quot;: 2, &quot;to&quot;: 3, &quot;levels&quot;: 2}]\"></div>",
+   "steps": {
+    "goal": "We find: the number shown.",
+    "steps": [
+     "Count the counters in each column. Write each count in its box.",
+     "Ones: 2. Tenths: 5. Hundredths: 1.",
+     "Put the decimal point after the ones.",
+     "So the number is 2.51."
+    ],
+    "why": "Each count is the digit in its column: 2 ones, 5 tenths and 1 hundredth is 2.51.",
+    "say": [
+     "Count each column.",
+     "Point after the ones.",
+     "The number is 2.51."
+    ],
+    "answer": "The number is 2.51."
+   },
+   "g3": {
+    "say": "Count the counters in each column. Write the number.",
+    "ask": "How many tenths are there?",
+    "right": "2.51",
+    "mistake": "Writes 251: leaves out the decimal point."
+   },
+   "materials": "8 decimal place value counters, 1 place value chart"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Write 5 tenths as hundredths.\", svg=None, stars=2, work=frame(f'{BOX} hundredths'), a=\"50\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 50}]\"></div><h4>Introduce</h4><p>In this problem we write 5 tenths as hundredths.</p><h4>Teaching point</h4><p>1 tenth is 10 hundredths, so 5 tenths is 50 hundredths.</p><h4>How to do it</h4><ol><li>1 tenth = 10 hundredths.</li><li>5 tenths: count 5 tens.</li><li>Write 50.</li></ol><h4>ELL access</h4><p>Students say: “Each tenth / is *10 hundredths*. | 5 × 10 = [50]. / 5 tenths = [50] hundredths.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 1 tenth = 10 hundredths. Then 2 tenths, then 5 tenths.</p><h4>Watch for</h4><p>Writing 5. Response: “How many hundredths in each tenth?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 50}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Shade 5 columns of a hundred square.</li><li>Count the small squares in 10s.</li></ol><h5>Visual</h5><ol><li>Draw 5 long strips: 5 tenths.</li><li>Draw 10 small squares in each strip.</li><li>Count the small squares in 10s.</li></ol><h5>Teacher words</h5><p>“1 tenth is 10 hundredths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 50}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0.5, &quot;to&quot;: 0.6, &quot;decimals&quot;: 2, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 0.5, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: &quot;0.50&quot;}]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;], &quot;digits&quot;: &quot;0.50&quot;}]\"></div>",
+   "steps": {
+    "goal": "We find: 5 tenths as hundredths.",
+    "steps": [
+     "Shade 5 tenths on a hundred square: 5 columns.",
+     "Each column is 10 hundredths. Count the small squares in 10s, one column at a time.",
+     "So 5 tenths = 50 hundredths."
+    ],
+    "why": "Each tenth is 10 hundredths, so 5 tenths is 50 hundredths.",
+    "say": [
+     "Each column is 10 hundredths.",
+     "Count in 10s.",
+     "It is 50 hundredths."
+    ],
+    "answer": "5 tenths = 50 hundredths."
+   },
+   "g3": {
+    "say": "How many hundredths are the same as 5 tenths?",
+    "ask": "How many hundredths are in 1 tenth?",
+    "right": "50",
+    "mistake": "Writes 5: does not exchange the tenths."
+   },
+   "materials": "1 hundred square, 1 colored pencil"
+  }
+ ]
+}
