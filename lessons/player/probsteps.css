@@ -437,6 +437,8 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new.ps-short:not(.ps-all) .ps-big{position:absolute;width:1px;height:1px;min-height:0!important;overflow:hidden;clip:rect(0 0 0 0)}
 .ps-layer.ps-new.ps-short:not(.ps-all) .ps-stepnav{grid-column:1 / -1!important;grid-row:3!important;display:flex!important;align-items:center;gap:calc(var(--psf) * .5);width:auto;justify-self:stretch;position:relative}
 .ps-layer.ps-new.ps-short:not(.ps-all) .ps-stepnav .ps-arr{width:auto;height:auto;min-height:44px;border-radius:10px;font:700 calc(var(--psf) * .82) Lexend,Andika,sans-serif;padding:.45em .9em;display:inline-flex;gap:.3em}
+/* Play again (tk/motion.js): a round button, never wider than the other buttons are high */
+.ps-layer.ps-new.ps-short:not(.ps-all) .ps-stepnav .mo-again:not([hidden]){flex:none;width:48px;min-width:48px;height:48px;min-height:0;padding:0;border-radius:50%;justify-content:center}
 .ps-layer.ps-new.ps-short:not(.ps-all) .ps-stepnav .ps-back{border:2px solid #1565C0;color:#1565C0}
 .ps-layer.ps-new.ps-short:not(.ps-all) .ps-stepnav .ps-next{padding:.5em 1.7em;font-size:calc(var(--psf) * .95);order:0}
 .ps-layer.ps-new.ps-short .ps-stepnav .ps-arr .lu{width:1.1em;height:1.1em}
