@@ -19,7 +19,7 @@
      PDF view's Regenerate pop-up */
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
-const { chromium } = require(PW);
+const { chromium } = require('./long_steps');
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8982);
 const BASE = `http://127.0.0.1:${PORT}/`;
 let passes = 0, fails = 0;
