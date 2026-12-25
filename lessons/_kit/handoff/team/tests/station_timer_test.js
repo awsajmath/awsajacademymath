@@ -69,7 +69,7 @@ async function fakeWait(p, fn, ms) { for (let i = 0; i < (ms || 30000) / 200; i+
     await p.waitForFunction(() => document.getElementById('stChip').dataset.st === 'run', null, { timeout: 10000 }).catch(() => { });
     ok(await p.evaluate(() => document.getElementById('stChip').dataset.st) === 'run', 'player: the chip shows the running round without a tap');
     const [a1, a2] = [await left(s), await left(p)];
-    ok(Math.abs(a1 - a2) < 2 && a2 < 15 * 60 - 2, `player: the same time left as the Stations page within 2 s (${a1.toFixed(1)} / ${a2.toFixed(1)})`);
+    ok(Math.abs(a1 - a2) < 2 && a2 < 13 * 60 - 2, `player: the same time left as the Stations page within 2 s (${a1.toFixed(1)} / ${a2.toFixed(1)})`);
     const stTxt = await s.evaluate(() => document.querySelector('.sx-time').textContent), cs = await chipSec(p);
     const sSec = (m => m ? +m[1] * 60 + +m[2] : -99)(/^(\d+):(\d\d)$/.exec(stTxt));
     ok(cs != null && Math.abs(cs - sSec) <= 2, `player chip shows the same time as the Stations page (${cs} s / ${stTxt})`);
@@ -103,7 +103,7 @@ async function fakeWait(p, fn, ms) { for (let i = 0; i < (ms || 30000) / 200; i+
     await p.click('#sbar [data-sb=fs], [data-pa="fs"]');   // layout C: Full screen at the foot of the pen rail
     const op = await p.evaluate(() => window.__o);
     const u = op[0] && op[0][0];
-    ok(u && /[?&]stimer=3-15-0-r-\d+-\d+-[ao]/.test(u), 'the full-screen link carries the timer in the URL ' + (u || '').split('?')[1]);
+    ok(u && /[?&]stimer=3-13-0-r-\d+-\d+-[ao]/.test(u), 'the full-screen link carries the timer in the URL ' + (u || '').split('?')[1]);
     // a fresh browser profile (nothing in localStorage): the URL alone restores the running timer
     const ctx2 = await b.newContext({ viewport: { width: 1366, height: 768 } }); const n = await newPage(ctx2, errs);
     await n.goto(u); await ready(n); await n.waitForTimeout(800);
@@ -135,7 +135,7 @@ async function fakeWait(p, fn, ms) { for (let i = 0; i < (ms || 30000) / 200; i+
     const offR = await rect(p, '#stChip');
     ok(offR && offR.w >= 44 && offR.h >= 44 && offR.w <= 52, `the Stations timer button is small and 44 px ${JSON.stringify(offR && [offR.w, offR.h])}`);
     await p.click('#stChip'); await p.clock.runFor(300);
-    ok(await p.evaluate(() => !document.getElementById('stPanel').hidden && /15:00/.test(document.querySelector('#stPanel .st-time').textContent)), 'a tap opens the panel: 15:00');
+    ok(await p.evaluate(() => !document.getElementById('stPanel').hidden && /13:00/.test(document.querySelector('#stPanel .st-time').textContent)), 'a tap opens the panel: 13:00');
     const R0 = await p.evaluate(() => [...document.querySelectorAll('#stPanel .st-rot li')].map(x => x.innerText.replace(/\s+/g, ' ')));
     await p.click('#stPanel [data-st-act=setup]'); await p.clock.runFor(300);
     const P0 = await p.evaluate(() => ({ mins: [...document.querySelectorAll('#stPanel [data-st-min]')].map(x => x.textContent + (x.getAttribute('aria-pressed') === 'true' ? '*' : '')).join(), groups: [...document.querySelectorAll('#stPanel [data-st-groups]')].map(x => x.textContent + (x.getAttribute('aria-pressed') === 'true' ? '*' : '')).join(), rot: [...document.querySelectorAll('#stPanel .st-rot li')].map(x => x.innerText.replace(/\s+/g, ' ')), text: document.getElementById('stPanel').innerText }));

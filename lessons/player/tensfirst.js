@@ -7,6 +7,8 @@
 (function () {
   'use strict';
   if (window.AwsajTensFirst) return;
+  // OFF until an Arabic reader has checked the words (Tim, 25 Dec). Then set ON = true. ?tens=1 shows it for the check.
+  const ON = false;
   // [Arabic, how to say it, English]
   const ONES = [, ['واحد', 'wahid', 'one'], ['اثنان', 'ithnan', 'two'], ['ثلاثة', 'thalatha', 'three'], ['أربعة', "arba'a", 'four'], ['خمسة', 'khamsa', 'five'],
     ['ستة', 'sitta', 'six'], ['سبعة', "sab'a", 'seven'], ['ثمانية', 'thamaniya', 'eight'], ['تسعة', "tis'a", 'nine']];
@@ -19,7 +21,7 @@
     const m = (location.search + '&' + location.hash.replace('#', '&')).match(/[?&]pw=([^&]+)/);
     return m ? m[1] !== 'grade' : get('awsaj_pathway') === 'intervention';
   }
-  const here = () => /^(k|g1|g2)-/.test(slug()) || (/^g[3-5]-/.test(slug()) && intervention());
+  const here = () => (ON || /[?&]tens=1/.test(location.search)) && (/^(k|g1|g2)-/.test(slug()) || (/^g[3-5]-/.test(slug()) && intervention()));
 
   // a two-digit number that stands alone: not part of 145, 4.5, 3:45, 3/45 or 45%
   const NUM = /(?<![\d.,:/])(?<!\d )[2-9][1-9](?![\d%])(?![.,:/]\d)(?! \d{3})/g;
