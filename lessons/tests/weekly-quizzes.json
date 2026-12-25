@@ -2,19 +2,19 @@
  "about": "Weekly quizzes: grade level (per grade, pacing and week) and pathway review-day quizzes (per strand, grade step and week). Built by lessons/_kit/render_weekly_quiz.py. Not read by assess.js yet. The site serves one student PDF and one key PDF per week (files); the HTML sources and items.json stay on GitHub (git_only).",
  "generated": "2026-12-25",
  "counts": {
-  "quizzes": 816,
-  "questions": 3897,
-  "week": 2696,
-  "as_is": 3019,
-  "same_question": 685,
-  "new_problem": 3132,
+  "quizzes": 817,
+  "questions": 3905,
+  "week": 2701,
+  "as_is": 3023,
+  "same_question": 684,
+  "new_problem": 3138,
   "gate_fail": 0,
-  "gate_warn": 4631,
+  "gate_warn": 4632,
   "layout_fail": 1,
-  "layout_warn": 1326,
-  "review": 1201,
-  "numbers": 878,
-  "same_problem": 80
+  "layout_warn": 1325,
+  "review": 1204,
+  "numbers": 882,
+  "same_problem": 83
  },
  "quizzes": [
   {
@@ -15340,8 +15340,8 @@
    "strand": null,
    "week": 1,
    "title": "Week 1 quiz",
-   "subtitle": "Counting and place value · Addition and subtraction",
-   "topic": "Add 3-digit numbers with one exchange",
+   "subtitle": "Counting and place value",
+   "topic": "Round to the nearest 10 and 100",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w01.pdf",
     "key": "lessons/tests/quiz-g3-essential/w01-key.pdf"
@@ -15352,14 +15352,14 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w01.items",
-   "questions": 1,
+   "questions": 2,
    "review": 0,
    "lessons": [
-    "g3-round-to-the-nearest-10-100-or-1000",
-    "g3-add-two-4-digit-numbers-one-exchange"
+    "g3-round-to-the-nearest-10",
+    "g3-round-to-the-nearest-100"
    ],
    "ccss": [
-    "3.NBT.A.2"
+    "3.NBT.A.1"
    ],
    "merged_weeks": [],
    "gate": {
@@ -15375,8 +15375,8 @@
    "strand": null,
    "week": 2,
    "title": "Week 2 quiz",
-   "subtitle": "Multiplication and division",
-   "topic": "Multiply by 10",
+   "subtitle": "Addition and subtraction",
+   "topic": "Add 3-digit numbers with exchanges",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w02.pdf",
     "key": "lessons/tests/quiz-g3-essential/w02-key.pdf"
@@ -15387,14 +15387,15 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w02.items",
-   "questions": 2,
-   "review": 1,
+   "questions": 4,
+   "review": 2,
    "lessons": [
-    "g3-multiply-by-10"
+    "g3-add-two-4-digit-numbers-one-exchange",
+    "g3-add-two-4-digit-numbers-more-than-one-exchange"
    ],
    "ccss": [
-    "3.NBT.A.2",
-    "3.NBT.A.3"
+    "3.NBT.A.1",
+    "3.NBT.A.2"
    ],
    "merged_weeks": [],
    "gate": {
@@ -15410,8 +15411,8 @@
    "strand": null,
    "week": 3,
    "title": "Week 3 quiz",
-   "subtitle": "Multiplication and division · Addition and subtraction",
-   "topic": "Multiply by 10; add and subtract word problems",
+   "subtitle": "Addition and subtraction",
+   "topic": "Subtract 3-digit numbers; word problems to 1,000",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w03.pdf",
     "key": "lessons/tests/quiz-g3-essential/w03-key.pdf"
@@ -15422,21 +15423,22 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w03.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
-    "g3-related-facts-multiplication-and-division",
+    "g3-subtract-two-4-digit-numbers-one-exchange",
+    "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
     "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
    ],
    "ccss": [
+    "3.NBT.A.1",
     "3.NBT.A.2",
-    "3.NBT.A.3",
     "3.OA.D.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -15448,7 +15450,7 @@
    "week": 4,
    "title": "Week 4 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "Equal groups",
+   "topic": "Equal groups and the × symbol",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w04.pdf",
     "key": "lessons/tests/quiz-g3-essential/w04-key.pdf"
@@ -15459,14 +15461,15 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w04.items",
-   "questions": 3,
+   "questions": 4,
    "review": 2,
    "lessons": [
-    "g2-multiplication-equal-groups"
+    "g2-multiplication-equal-groups",
+    "g1-introduce-the-multiplication-symbol"
    ],
    "ccss": [
+    "3.NBT.A.1",
     "3.NBT.A.2",
-    "3.NBT.A.3",
     "3.OA.A.1"
    ],
    "merged_weeks": [],
@@ -15483,8 +15486,8 @@
    "strand": null,
    "week": 5,
    "title": "Week 1 quiz",
-   "subtitle": "Operations and algebraic thinking",
-   "topic": "Divide by grouping",
+   "subtitle": "Multiplication and division",
+   "topic": "Group and share; link multiply and divide",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w05.pdf",
     "key": "lessons/tests/quiz-g3-essential/w05-key.pdf"
@@ -15495,15 +15498,19 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w05.items",
-   "questions": 3,
+   "questions": 5,
    "review": 2,
    "lessons": [
-    "g1-make-equal-groups-grouping"
+    "g1-make-equal-groups-grouping",
+    "g1-make-equal-groups-sharing",
+    "g2-link-multiplication-and-division"
    ],
    "ccss": [
-    "3.NBT.A.2",
+    "3.NBT.A.1",
     "3.OA.A.1",
-    "3.OA.A.2"
+    "3.OA.A.2",
+    "3.OA.B.6",
+    "3.OA.C.7"
    ],
    "merged_weeks": [],
    "gate": {
@@ -15519,8 +15526,8 @@
    "strand": null,
    "week": 6,
    "title": "Week 2 quiz",
-   "subtitle": "Operations and algebraic thinking",
-   "topic": "Divide by sharing; 5 and 10 times tables",
+   "subtitle": "Multiplication and division",
+   "topic": "5 and 10 times tables; multiply by 10",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w06.pdf",
     "key": "lessons/tests/quiz-g3-essential/w06-key.pdf"
@@ -15534,13 +15541,13 @@
    "questions": 4,
    "review": 2,
    "lessons": [
-    "g1-make-equal-groups-sharing",
-    "g1-the-5-and-10-times-tables"
+    "g1-the-5-and-10-times-tables",
+    "g3-multiply-by-10"
    ],
    "ccss": [
+    "3.NBT.A.2",
     "3.NBT.A.3",
     "3.OA.A.1",
-    "3.OA.A.2",
     "3.OA.C.7"
    ],
    "merged_weeks": [],
@@ -15572,13 +15579,12 @@
    "questions": 5,
    "review": 2,
    "lessons": [
+    "g2-the-4-times-table",
     "g2-the-8-times-table",
-    "g2-the-2-4-and-8-times-tables",
-    "g2-the-4-times-table"
+    "g2-the-2-4-and-8-times-tables"
    ],
    "ccss": [
     "3.NBT.A.2",
-    "3.OA.A.2",
     "3.OA.A.3",
     "3.OA.B.5",
     "3.OA.C.7",
@@ -15619,7 +15625,6 @@
    ],
    "ccss": [
     "3.OA.A.1",
-    "3.OA.A.2",
     "3.OA.B.5",
     "3.OA.C.7"
    ],
@@ -15664,7 +15669,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -15676,7 +15681,7 @@
    "week": 10,
    "title": "Week 6 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "9 and 7 times tables",
+   "topic": "7 and 9 times tables; related facts",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w10.pdf",
     "key": "lessons/tests/quiz-g3-essential/w10-key.pdf"
@@ -15687,15 +15692,52 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w10.items",
-   "questions": 5,
+   "questions": 6,
    "review": 2,
    "lessons": [
     "g3-9-times-table-and-division-facts",
     "g3-multiply-and-divide-by-7",
-    "g3-7-times-table-and-division-facts"
+    "g3-7-times-table-and-division-facts",
+    "g3-related-facts-multiplication-and-division"
    ],
    "ccss": [
-    "3.OA.A.2",
+    "3.NBT.A.3",
+    "3.OA.B.5",
+    "3.OA.B.6",
+    "3.OA.C.7"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G3",
+   "pacing": "essential",
+   "strand": null,
+   "week": 11,
+   "title": "Week 7 quiz",
+   "subtitle": "Operations and algebra",
+   "topic": "Multiply rules",
+   "files": {
+    "paper": "lessons/tests/quiz-g3-essential/w11.pdf",
+    "key": "lessons/tests/quiz-g3-essential/w11-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g3-essential/w11.html",
+    "key_html": "lessons/tests/quiz-g3-essential/w11-key.html",
+    "items": "lessons/tests/quiz-g3-essential/items.json"
+   },
+   "path": "versions.essential.forms.w11.items",
+   "questions": 3,
+   "review": 2,
+   "lessons": [
+    "g3-properties-of-multiplication-commutative-identity-and-distributive"
+   ],
+   "ccss": [
     "3.OA.B.5",
     "3.OA.B.6",
     "3.OA.C.7"
@@ -15749,9 +15791,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 13,
-   "title": "Week 8 quiz",
-   "subtitle": "Multiplication and division",
-   "topic": "Factor pairs; divide a 2-digit number",
+   "title": "Week 9 quiz",
+   "subtitle": "Operations and algebra",
+   "topic": "Two-step word problems",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w13.pdf",
     "key": "lessons/tests/quiz-g3-essential/w13-key.pdf"
@@ -15762,22 +15804,21 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w13.items",
-   "questions": 4,
+   "questions": 3,
    "review": 2,
    "lessons": [
-    "g3-factor-pairs",
-    "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+    "g3-two-step-word-problems-with-the-four-operations"
    ],
    "ccss": [
     "3.OA.A.3",
-    "3.OA.A.4",
     "3.OA.B.5",
-    "3.OA.C.7"
+    "3.OA.C.7",
+    "3.OA.D.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -15787,7 +15828,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 14,
-   "title": "Week 9 quiz",
+   "title": "Week 10 quiz",
    "subtitle": "Measurement",
    "topic": "Problems with money",
    "files": {
@@ -15814,7 +15855,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -15824,9 +15865,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 15,
-   "title": "Week 10 quiz",
+   "title": "Week 11 quiz",
    "subtitle": "Operations and algebra",
-   "topic": "Table patterns; input-output rules",
+   "topic": "Multiplication table patterns",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w15.pdf",
     "key": "lessons/tests/quiz-g3-essential/w15-key.pdf"
@@ -15837,11 +15878,10 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w15.items",
-   "questions": 4,
+   "questions": 3,
    "review": 2,
    "lessons": [
-    "g3-patterns-on-the-multiplication-table",
-    "g3-find-the-rule-in-an-input-output-table"
+    "g3-patterns-on-the-multiplication-table"
    ],
    "ccss": [
     "3.OA.B.5",
@@ -15861,10 +15901,47 @@
    "grade": "G3",
    "pacing": "essential",
    "strand": null,
-   "week": 17,
+   "week": 16,
    "title": "Week 1 quiz",
-   "subtitle": "Operations and algebra",
-   "topic": "Parts of a fraction; multiply rules; two-step problems",
+   "subtitle": "Fractions",
+   "topic": "Parts of a fraction",
+   "files": {
+    "paper": "lessons/tests/quiz-g3-essential/w16.pdf",
+    "key": "lessons/tests/quiz-g3-essential/w16-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g3-essential/w16.html",
+    "key_html": "lessons/tests/quiz-g3-essential/w16-key.html",
+    "items": "lessons/tests/quiz-g3-essential/items.json"
+   },
+   "path": "versions.essential.forms.w16.items",
+   "questions": 4,
+   "review": 2,
+   "lessons": [
+    "g2-understand-the-denominators-of-unit-fractions",
+    "g3-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "ccss": [
+    "3.NF.A.1",
+    "3.OA.A.3",
+    "3.OA.D.8"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 4,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G3",
+   "pacing": "essential",
+   "strand": null,
+   "week": 17,
+   "title": "Week 2 quiz",
+   "subtitle": "Fractions",
+   "topic": "Fractions on a number line; compare unit fractions",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w17.pdf",
     "key": "lessons/tests/quiz-g3-essential/w17-key.pdf"
@@ -15875,20 +15952,18 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w17.items",
-   "questions": 6,
+   "questions": 5,
    "review": 2,
    "lessons": [
-    "g2-understand-the-denominators-of-unit-fractions",
-    "g3-properties-of-multiplication-commutative-identity-and-distributive",
-    "g3-two-step-word-problems-with-the-four-operations",
-    "g3-understand-the-numerators-of-non-unit-fractions"
+    "g3-understand-the-whole",
+    "g2-compare-and-order-unit-fractions",
+    "g3-fractions-on-a-number-line"
    ],
    "ccss": [
     "3.NF.A.1",
-    "3.OA.B.5",
-    "3.OA.C.7",
-    "3.OA.D.8",
-    "3.OA.D.9"
+    "3.NF.A.2",
+    "3.NF.A.3.D",
+    "3.OA.D.8"
    ],
    "merged_weeks": [],
    "gate": {
@@ -15903,9 +15978,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 18,
-   "title": "Week 2 quiz",
+   "title": "Week 3 quiz",
    "subtitle": "Fractions",
-   "topic": "Compare fractions; improper and equivalent fractions",
+   "topic": "Compare fractions; equivalent fractions",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w18.pdf",
     "key": "lessons/tests/quiz-g3-essential/w18-key.pdf"
@@ -15916,11 +15991,10 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w18.items",
-   "questions": 6,
+   "questions": 5,
    "review": 2,
    "lessons": [
     "g3-compare-and-order-non-unit-fractions",
-    "g3-understand-improper-fractions",
     "g2-equivalent-fractions-as-bar-models",
     "g3-equivalent-fractions-on-a-number-line"
    ],
@@ -15929,16 +16003,13 @@
     "3.NF.A.2",
     "3.NF.A.3.A",
     "3.NF.A.3.B",
-    "3.NF.A.3.C",
     "3.NF.A.3.D",
-    "3.OA.C.7",
-    "3.OA.D.8",
-    "3.OA.D.9"
+    "3.OA.D.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -15948,7 +16019,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 19,
-   "title": "Week 3 quiz",
+   "title": "Week 4 quiz",
    "subtitle": "Fractions",
    "topic": "Equivalent fraction families",
    "files": {
@@ -15967,15 +16038,16 @@
     "g3-equivalent-fraction-families"
    ],
    "ccss": [
-    "3.NF.A.1",
+    "3.NF.A.2",
+    "3.NF.A.3.A",
     "3.NF.A.3.B",
-    "3.NF.A.3.D",
+    "3.OA.C.7",
     "3.OA.D.9"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -16007,9 +16079,8 @@
    "ccss": [
     "3.MD.C.5",
     "3.MD.C.6",
-    "3.NF.A.3.B",
-    "3.OA.C.7",
-    "3.OA.D.9"
+    "3.NF.A.1",
+    "3.NF.A.3.B"
    ],
    "merged_weeks": [],
    "gate": {
@@ -16047,12 +16118,13 @@
     "3.MD.C.5",
     "3.MD.C.6",
     "3.MD.D.8",
-    "3.OA.B.5"
+    "3.NF.A.1",
+    "3.NF.A.3.D"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -16088,12 +16160,13 @@
     "3.MD.C.7.A",
     "3.MD.C.7.C",
     "3.MD.D.8",
-    "3.NF.A.3.B"
+    "3.NF.A.2",
+    "3.NF.A.3.A"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -16105,7 +16178,7 @@
    "week": 23,
    "title": "Week 4 quiz",
    "subtitle": "Measurement",
-   "topic": "Perimeter of rectangles; mass and liquid volume",
+   "topic": "Perimeter of a rectangle; mass and liquid volume",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w23.pdf",
     "key": "lessons/tests/quiz-g3-essential/w23-key.pdf"
@@ -16116,11 +16189,12 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w23.items",
-   "questions": 5,
+   "questions": 6,
    "review": 2,
    "lessons": [
     "g3-perimeter-of-a-rectangle",
-    "g2-use-scales",
+    "g2-measure-mass-in-kilograms-and-grams",
+    "g2-measure-capacity-and-volume-in-litres-and-millilitres",
     "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
    ],
    "ccss": [
@@ -16133,7 +16207,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -16258,7 +16332,7 @@
    "week": 27,
    "title": "Week 8 quiz",
    "subtitle": "Measurement",
-   "topic": "Start and end times; 24-hour clock",
+   "topic": "Start and end times",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w27.pdf",
     "key": "lessons/tests/quiz-g3-essential/w27-key.pdf"
@@ -16269,11 +16343,10 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w27.items",
-   "questions": 4,
+   "questions": 3,
    "review": 2,
    "lessons": [
-    "g2-hours-and-minutes-use-start-and-end-times",
-    "g3-convert-to-the-24-hour-clock"
+    "g2-hours-and-minutes-use-start-and-end-times"
    ],
    "ccss": [
     "2.MD.C.7",
@@ -16283,7 +16356,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -16365,7 +16438,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 31,
-   "title": "Week 11 quiz",
+   "title": "Week 1 quiz",
    "subtitle": "Measurement",
    "topic": "Split shapes into equal areas",
    "files": {
@@ -16423,41 +16496,6 @@
    "ccss": [
     "3.G.A.1",
     "3.MD.A.1"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 7,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "G3",
-   "pacing": "essential",
-   "strand": null,
-   "week": 38,
-   "title": "Week 1 quiz",
-   "subtitle": "Fractions",
-   "topic": "Fractions on a number line",
-   "files": {
-    "paper": "lessons/tests/quiz-g3-essential/w38.pdf",
-    "key": "lessons/tests/quiz-g3-essential/w38-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-g3-essential/w38.html",
-    "key_html": "lessons/tests/quiz-g3-essential/w38-key.html",
-    "items": "lessons/tests/quiz-g3-essential/items.json"
-   },
-   "path": "versions.essential.forms.w38.items",
-   "questions": 3,
-   "review": 2,
-   "lessons": [
-    "g3-fractions-on-a-number-line"
-   ],
-   "ccss": [
-    "3.G.A.1",
-    "3.NF.A.2"
    ],
    "merged_weeks": [],
    "gate": {
