@@ -23,7 +23,7 @@ GRADES = {'PK': '00 PK4', 'K': '01 Kindergarten', 'G1': '02 Grade 1', 'G2': '03 
 SITE = 'https://awsajmath.github.io/awsajacademymath/'
 PACES = ['Standard', 'Priority', 'Essential']
 LESSON_FILES = [('slides.pdf', '1 Slides'), ('guide.pdf', '2 Teacher guide'), ('papers.pdf', '3 Student papers'), ('keys.pdf', '4 Answer keys')]
-MADE_KB = {'slides.pdf': 1300, 'guide.pdf': 310, 'papers.pdf': 480, 'keys.pdf': 500, 'fluency': 250}   # averages of sample lessons, for the size before they are made
+MADE_KB = {'slides.pdf': 1300, 'guide.pdf': 310, 'papers.pdf': 480, 'keys.pdf': 500, 'steps.pdf': 2270, 'fluency': 250}   # averages of sample lessons, for the size before they are made
 KIND = {'pre': 'Pre-assessment', 'post': 'Post-assessment', 's': 'Strand placement test'}
 
 
@@ -213,6 +213,7 @@ def plan():
         st = lists.setdefault(('2 Intervention', 'Intervention pathways.xlsx'), {}).setdefault(safe(s['name'])[:31], [])
         rows += rows_for(items, ints['L'], {}, base, missing, interv=True, steps=st, core=short_steps(k))
     rows += off_pathway(seq, ints, lists) + extras()
+    rows += step_pictures(rows)
     return rows, lists, sorted(set(missing))
 
 
@@ -246,6 +247,17 @@ def extras():
                 b, e = os.path.splitext(f)
                 rows.append((f'{src}/{f}', f"{TOP}/5 Materials, trackers and guides/{sub}/{safe(b.replace('_', ' ').replace('-', ' ')).capitalize()}{e}"))
     return rows
+
+
+def step_pictures(rows):
+    """One PDF of step pictures for each lesson (hub_steps.js, hub_steps.py), by grade, in the order the lessons are first taught."""
+    names = {x['path'].strip('/').split('/')[-1]: x for x in load('lessons/index.json')['lessons']}
+    out, n = [], {}
+    for slug in dict.fromkeys(s[5:].split('/')[0] for s, _ in rows if s.startswith('made:') and s.endswith('/slides.pdf')):
+        x = names[slug]
+        n[x['grade']] = k = n.get(x['grade'], 0) + 1
+        out.append((f'made:{slug}/steps.pdf', f"{TOP}/6 Step pictures/{GRADES[x['grade']]}/{k:03d} {short(x['title'], 60)} - Step pictures.pdf"))
+    return out
 
 
 def size_of(src, made=None):

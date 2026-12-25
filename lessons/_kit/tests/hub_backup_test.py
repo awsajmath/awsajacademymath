@@ -28,6 +28,8 @@ every = {os.path.basename(os.path.dirname(f)) for g in ('pk', 'k', 'g[1-5]') for
 have = {s[5:].split('/')[0] for s in src if s.startswith('made:') and 'fluency/' not in s}
 ok('every lesson is in, on a pathway or not', every == have, sorted(every ^ have)[:4])
 ok('every lesson has slides, guide, papers and keys', all(f'made:{s}/{f}' in src for s in every for f in ('slides.pdf', 'guide.pdf', 'papers.pdf', 'keys.pdf')))
+steps_in = [s for s, _ in rows if s.endswith('/steps.pdf')]
+ok('step pictures once for each lesson', len(steps_in) == len(every) == len(set(steps_in)))
 ways = {}
 for _, d in rows:
     if '/2 PDF copies/' not in d:
