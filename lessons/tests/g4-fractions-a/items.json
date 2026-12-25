@@ -3342,29 +3342,29 @@
        ],
        "review": false,
        "ccss_label": "4.NF.B.3",
-       "prompt": "Find 3 5/6 − 1 1/6. Circle the answer.",
-       "form_prompt": "Find 3 5/6 − 1 1/6. Circle the answer.",
+       "prompt": "Find 4 7/8 − 2 2/8 . Circle the answer.",
+       "form_prompt": "Find 4 7/8 − 2 2/8 . Circle the answer.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "4 4/6",
-        "2 4/6",
-        "2 6/6"
+        "6 5/8",
+        "2 5/8",
+        "2 9/8"
        ],
-       "answer": "2 4/6",
+       "answer": "2 5/8",
        "accept": [
-        "2 4/6"
+        "2 5/8"
        ],
-       "paper_answer": "2 4/6",
-       "answer_full": "2 4/6",
+       "paper_answer": "2 5/8",
+       "answer_full": "2 5/8",
        "points": 1,
-       "help": "Say: \"Find 3 5/6 − 1 1/6. Circle the answer.\" Point to the picture. Read the choices: \"4 4/6\", \"2 4/6\", \"2 6/6\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 3 5/6 − 1 1/6. Circle the answer.\" Point to the picture. Read the choices: \"4 4/6\", \"2 4/6\", \"2 6/6\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 4 7/8 − 2 2/8 . Circle the answer.\" Read the choices: \"6 5/8\", \"2 5/8\", \"2 9/8\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 4 7/8 − 2 2/8 . Circle the answer.\" Read the choices: \"6 5/8\", \"2 5/8\", \"2 9/8\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4 4/6 2 4/6 2 6/6",
+       "answer_line": "4 7/8 − 2 2/8 = ? 6 5/8 2 5/8 2 9/8",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-post-7.png",
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Subtract_two_mixed_numbers",
         "title": "Subtract two mixed numbers",
@@ -3373,7 +3373,7 @@
         "problem": "You Do 3",
         "helper": "E"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {

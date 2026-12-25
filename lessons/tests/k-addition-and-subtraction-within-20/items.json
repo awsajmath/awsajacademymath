@@ -1644,25 +1644,24 @@
        "id": "K_OA_2-essential-post-4",
        "n": 4,
        "ccss": [
-        "K.OA.A.2",
-        "K.OA.A.1"
+        "K.OA.A.2"
        ],
        "review": false,
-       "ccss_label": "K.OA.A.2 · K.OA.A.1",
-       "prompt": "Start at 8. Count back 5. Where do you end?",
-       "form_prompt": "Start at 8. Count back 5. Where do you end? I end on ___ .",
+       "ccss_label": "K.OA.A.2",
+       "prompt": "Start at 9. Count back 4. Where do you end?",
+       "form_prompt": "Start at 9. Count back 4. Where do you end? I end on ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "5",
        "accept": [
-        "3"
+        "5"
        ],
-       "paper_answer": "3",
-       "answer_full": "3 (8 − 5 = 3)",
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
-       "help": "Say: \"Start at 8. Count back 5. Where do you end?\" Point to the picture. Read the answer line: \"I end on blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Start at 8. Count back 5. Where do you end?\" Point to the picture. Read the answer line: \"I end on blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Start at 9. Count back 4. Where do you end?\" Point to the picture. Read the answer line: \"I end on blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Start at 9. Count back 4. Where do you end?\" Point to the picture. Read the answer line: \"I end on blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "I end on ___ .",
        "scoring": "auto",
@@ -1676,7 +1675,7 @@
         "problem": "You Do 5",
         "helper": "line"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {

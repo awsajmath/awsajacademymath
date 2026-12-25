@@ -476,8 +476,8 @@
        ],
        "review": false,
        "ccss_label": "K.G.B.6",
-       "prompt": "Circle the 2 shapes that make the big triangle.",
-       "form_prompt": "Circle the 2 shapes that make the big triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the 2 shapes that make the big blue shape.",
+       "form_prompt": "Circle the 2 shapes that make the big blue shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -485,11 +485,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the red shape and a green triangle",
-       "answer_full": "the red shape and a green triangle (2 pieces). With real blocks: any build with no gaps, and the child counts the pieces.",
+       "paper_answer": "the 2 green triangles (2 pieces). With real blocks: any build with no gaps, and the child counts the pieces.",
+       "answer_full": "the 2 green triangles (2 pieces). With real blocks: any build with no gaps, and the child counts the pieces.",
        "points": 1,
-       "help": "Say: \"Circle the 2 shapes that make the big triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the 2 shapes that make the big triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the 2 shapes that make the big blue shape.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the 2 shapes that make the big blue shape.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -503,7 +503,7 @@
         "problem": "Exit ticket 1",
         "helper": "side"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "skill": 1,
        "step": "pk-compose-shapes"
@@ -564,13 +564,13 @@
         "Yes",
         "No"
        ],
-       "answer": "Yes",
+       "answer": "No",
        "accept": [
-        "Yes",
-        "yes"
+        "No",
+        "no"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. 4 and 4.",
+       "paper_answer": "No",
+       "answer_full": "No. 5 and 3.",
        "points": 1,
        "help": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
@@ -587,7 +587,7 @@
         "problem": "Exit ticket 2",
         "helper": "plates"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "skill": 2,
        "step": "k-equal-parts"

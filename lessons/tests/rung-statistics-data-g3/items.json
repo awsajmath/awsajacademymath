@@ -630,22 +630,22 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "review": true,
-       "ccss_label": "Review · 2.MD.D.10",
-       "prompt": "Find how many ice creams were sold on Friday.",
-       "form_prompt": "Find how many ice creams were sold on Friday.",
+       "review": false,
+       "ccss_label": "2.MD.D.10",
+       "prompt": "Find how many ice creams were sold on Thursday.",
+       "form_prompt": "Find how many ice creams were sold on Thursday.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "25",
+       "answer": "15",
        "accept": [
-        "25"
+        "15"
        ],
-       "paper_answer": "25 ice creams",
-       "answer_full": "25 ice creams",
+       "paper_answer": "15 ice creams",
+       "answer_full": "15 ice creams",
        "points": 1,
-       "help": "Say: \"Find how many ice creams were sold on Friday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many ice creams were sold on Friday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find how many ice creams were sold on Thursday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many ice creams were sold on Thursday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -659,7 +659,7 @@
         "problem": "Exit ticket 1",
         "helper": "Name"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "skill": 1,
        "step": "g2-interpret-pictograms"
@@ -670,24 +670,24 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "review": true,
-       "ccss_label": "Review · 2.MD.D.10",
-       "prompt": "Find how many more white cars than red cars.",
-       "form_prompt": "Find how many more white cars than red cars. ___ more",
+       "review": false,
+       "ccss_label": "2.MD.D.10",
+       "prompt": "Find how many more red cars than blue cars.",
+       "form_prompt": "Find how many more red cars than blue cars. ___ more",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "3",
        "accept": [
-        "2",
-        "12 − 10 = 2",
-        "12 - 10 = 2"
+        "3",
+        "10 − 7 = 3",
+        "10 - 7 = 3"
        ],
-       "paper_answer": "12 − 10 = 2 more",
-       "answer_full": "12 − 10 = 2 more",
+       "paper_answer": "10 − 7 = 3 more",
+       "answer_full": "10 − 7 = 3 more",
        "points": 1,
-       "help": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find how many more red cars than blue cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more red cars than blue cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "___ more",
        "scoring": "auto",
@@ -701,7 +701,7 @@
         "problem": "You Do 2",
         "helper": "Name"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "skill": 1,
        "step": "g2-interpret-pictograms"

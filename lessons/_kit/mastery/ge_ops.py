@@ -1,6 +1,7 @@
 """Mastery Practice, Grade 1: add and subtract within 100, bonds, related facts and missing numbers. See ge_core.py."""
 from ge_core import *
 from ge_core import L as Les
+from skill import again
 
 S = lambda o: '+' if o == '+' else M
 
@@ -369,3 +370,8 @@ def mk3(L, R): return lambda S_: W3([R(2, 10), R(2, 10), R(2, 10)], S_)
 LIST = ['10-more-10-less', 'add-across-a-10', 'add-and-subtract-10s', 'add-and-subtract-1s', 'add-three-1-digit-numbers', 'add-to-the-next-10', 'add-two-2-digit-numbers-across-a-10', 'add-two-2-digit-numbers-not-across-a-10', 'bonds-to-10', 'bonds-to-100-tens', 'fact-families-addition-and-subtraction-bonds-within-20', 'missing-number-problems', 'mixed-addition-and-subtraction', 'related-facts',
         'solve-one-step-word-problems-within-20-using-bar-models', 'subtract-a-1-digit-number-from-a-2-digit-number-across-a-10', 'subtract-across-10', 'subtract-from-a-10', 'subtract-two-2-digit-numbers-across-a-10', 'subtract-two-2-digit-numbers-not-across-a-10']
 def lessons(): return {'g1-' + t: lesson('g1-' + t) for t in LIST}
+
+
+# ------------------------------------------------------------------ the skill pages (skill.py): new problems for each type
+def skill_more():
+    return {'g1-bonds-to-10': [[], again([prob(Bond(v, 10, 'ten', 3)) for v in (5, 2, 8, 6, 1, 7, 9, 4, 3)]), []]}      # all the facts there are

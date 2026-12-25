@@ -10,7 +10,7 @@ test, keeps the rules that apply to a test and adds the test rules:
                 key        the key printed on the same page plan as the test (same page count)
                 one-cell   every item is one numbered cell, numbered 1, 2, 3 ... (no item split over pages)
 """
-import os, sys
+import os, re, sys
 B = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, B)
 import check_layout as CL
@@ -26,6 +26,7 @@ def _pseudo_lesson(r):
     ys = []
     for it in r['its']:
         p = {k: v for k, v in it.items() if k in ('prompt', 'svg', 'work', 'a', 'wide', 'calc', 'multistep')}
+        if re.search(r'\(\d+, \d+\)', p.get('prompt') or ''): p.setdefault('multistep', False)     # as render_test.item_cell: points on a graph need no grid paper
         p['prompt'] = IT.strip_keys(p.get('prompt', '')); p['work'] = IT.strip_keys(p.get('work', ''))
         ys.append(p)
     return dict(grade=r['grade'], youdo=ys, wedo=[], ido=[], exit=[], prereq=[], title='', wrm='')

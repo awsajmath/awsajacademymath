@@ -970,23 +970,23 @@
        ],
        "review": false,
        "ccss_label": "1.OA.C.6",
-       "prompt": "Find double 8.",
-       "form_prompt": "Find double 8. 8 + 8 = (a) ___ Double 8 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Find double 9.",
+       "form_prompt": "Find double 9. 9 + 9 = (a) ___ Double 9 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "16; 16",
+       "answer": "18; 18",
        "accept": [
-        "16; 16",
-        "16, 16"
+        "18; 18",
+        "18, 18"
        ],
-       "paper_answer": "8 + 8 = 16, double 8 = 16",
-       "answer_full": "8 + 8 = 16, double 8 = 16",
+       "paper_answer": "9 + 9 = 18, double 9 = 18",
+       "answer_full": "9 + 9 = 18, double 9 = 18",
        "points": 1,
-       "help": "Say: \"Find double 8.\" Point to the picture. Read the answer line: \"8 + 8 = blank Double 8 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find double 8.\" Point to the picture. Read the answer line: \"8 + 8 = blank Double 8 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find double 9.\" Point to the picture. Read the answer line: \"9 + 9 = blank Double 9 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find double 9.\" Point to the picture. Read the answer line: \"9 + 9 = blank Double 9 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "8 + 8 = ___ Double 8 = ___",
+       "answer_line": "9 + 9 = ___ Double 9 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-g1/img/RUNG_multiplication-division-operations_G1-rung-postb-5.png",
@@ -998,11 +998,8 @@
         "problem": "Exit ticket 1",
         "helper": "pair"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "9": "8",
-        "18": "16"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
        "skill": 3,
        "step": "g1-doubling-and-halving"
       },
@@ -1015,21 +1012,21 @@
        "review": false,
        "ccss_label": "1.OA.C.6",
        "prompt": "Draw the double. Complete.",
-       "form_prompt": "Draw the double. Complete. 3 + 3 = ___",
+       "form_prompt": "Draw the double. Complete. 4 + 4 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "8",
        "accept": [
-        "6"
+        "8"
        ],
-       "paper_answer": "Draw 3 more cubes",
-       "answer_full": "Draw 3 more cubes (6 in all). 3 + 3 = 6",
+       "paper_answer": "Draw 4 more cubes (8 in all). 4 + 4 = 8",
+       "answer_full": "Draw 4 more cubes (8 in all). 4 + 4 = 8",
        "points": 1,
-       "help": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"3 + 3 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"3 + 3 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"4 + 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"4 + 4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 + 3 = ___",
+       "answer_line": "4 + 4 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-g1/img/RUNG_multiplication-division-operations_G1-rung-postb-6.png",
@@ -1041,11 +1038,8 @@
         "problem": "You Do 1",
         "helper": "pair"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "3",
-        "8": "6"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
        "skill": 3,
        "step": "g1-doubling-and-halving"
       }

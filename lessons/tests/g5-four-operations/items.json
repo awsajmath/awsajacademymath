@@ -58,6 +58,25 @@
      "tested": true
     },
     {
+     "id": "G4_Multiply_up_to_4digit_by_1digit",
+     "title": "Multiply up to a 4-digit number by a 1-digit number",
+     "week": "W03",
+     "codes": [
+      "5.NBT.B.5",
+      "4.NBT.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Multiply_a_3_digit_number_by_a_2_digit_number",
+     "title": "Multiply a 3-digit number by a 2-digit number",
+     "week": "W03",
+     "codes": [
+      "5.NBT.B.5"
+     ],
+     "tested": true
+    },
+    {
      "id": "G5_Division_using_factors",
      "title": "Division using factors",
      "week": "W04",
@@ -136,7 +155,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 17,
+    "warn": 21,
     "findings": [
      {
       "level": "WARN",
@@ -182,6 +201,18 @@
      },
      {
       "level": "WARN",
+      "where": "G5.NBT.2 Standard pre 9",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Multiply_up_to_4digit_by_1digit as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Standard pre 10",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Multiply_a_3_digit_number_by_a_2_digit_number as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.NBT.2 Standard post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number as the lesson has it"
@@ -224,6 +255,18 @@
      },
      {
       "level": "WARN",
+      "where": "G5.NBT.2 Standard post 9",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Multiply_up_to_4digit_by_1digit as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Standard post 10",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Multiply_a_3_digit_number_by_a_2_digit_number as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.NBT.2 Standard",
       "rule": "sampled",
       "msg": "\"Solve problems with multiplication\" (G5_Solve_problems_with_multiplication, W03) has no item: the 8-minute test samples the lessons"
@@ -248,7 +291,7 @@
      "paper": "g5-four-operations/standard-pre.pdf",
      "key": "g5-four-operations/standard-pre-key.pdf",
      "pages": 6,
-     "minutes": 8,
+     "minutes": 10,
      "items": [
       {
        "id": "G5_NBT_2-standard-pre-1",
@@ -565,17 +608,97 @@
         "64": "54",
         "6.4": "5.4"
        }
+      },
+      {
+       "id": "G5_NBT_2-standard-pre-9",
+       "n": 9,
+       "ccss": [
+        "5.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.5",
+       "prompt": "Multiply. Use the column method.",
+       "form_prompt": "Multiply. Use the column method.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8,580",
+       "accept": [
+        "8,580",
+        "8580"
+       ],
+       "paper_answer": "8,580",
+       "answer_full": "8,580",
+       "points": 1,
+       "help": "Say: \"Multiply. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Multiply. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-9.png",
+       "source_lesson": {
+        "id": "G4_Multiply_up_to_4digit_by_1digit",
+        "title": "Multiply up to a 4-digit number by a 1-digit number",
+        "url": "/lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "shortmult"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_2-standard-pre-10",
+       "n": 10,
+       "ccss": [
+        "5.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.5",
+       "prompt": "Find 231 × 13. Complete the column method.",
+       "form_prompt": "Find 231 × 13. Complete the column method. 231 × 3 = (a) ___ 231 × 10 = (b) ___ 231 × 13 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "693; 2,310; 3,003",
+       "accept": [
+        "693; 2,310; 3,003",
+        "693; 2310; 3003",
+        "693, 2,310, 3,003",
+        "693, 2310, 3003"
+       ],
+       "paper_answer": "693; 2,310; 3,003",
+       "answer_full": "693; 2,310; 3,003",
+       "points": 1,
+       "help": "Say: \"Find 231 × 13. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 231 × 13. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-10.png",
+       "source_lesson": {
+        "id": "G4_Multiply_a_3_digit_number_by_a_2_digit_number",
+        "title": "Multiply a 3-digit number by a 2-digit number",
+        "url": "/lessons/g4-multiply-a-3-digit-number-by-a-2-digit-number/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "LM"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 9,
-     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
+     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 19"
     },
     "post": {
      "name": "Version B",
      "paper": "g5-four-operations/standard-post.pdf",
      "key": "g5-four-operations/standard-post-key.pdf",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 10,
      "items": [
       {
        "id": "G5_NBT_2-standard-post-1",
@@ -898,6 +1021,86 @@
         "64": "74",
         "6.4": "7.4"
        }
+      },
+      {
+       "id": "G5_NBT_2-standard-post-9",
+       "n": 9,
+       "ccss": [
+        "5.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.5",
+       "prompt": "Multiply.",
+       "form_prompt": "Multiply.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "9,378",
+       "accept": [
+        "9,378",
+        "9378"
+       ],
+       "paper_answer": "9,378",
+       "answer_full": "9,378",
+       "points": 1,
+       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-9.png",
+       "source_lesson": {
+        "id": "G4_Multiply_up_to_4digit_by_1digit",
+        "title": "Multiply up to a 4-digit number by a 1-digit number",
+        "url": "/lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "shortmult"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_2-standard-post-10",
+       "n": 10,
+       "ccss": [
+        "5.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.5",
+       "prompt": "Find 112 × 23. Complete the column method.",
+       "form_prompt": "Find 112 × 23. Complete the column method. 112 × 3 = (a) ___ 112 × 20 = (b) ___ 112 × 23 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "336; 2,240; 2,576",
+       "accept": [
+        "336; 2,240; 2,576",
+        "336; 2240; 2576",
+        "336, 2,240, 2,576",
+        "336, 2240, 2576"
+       ],
+       "paper_answer": "336; 2,240; 2,576",
+       "answer_full": "336; 2,240; 2,576",
+       "points": 1,
+       "help": "Say: \"Find 112 × 23. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 112 × 23. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-10.png",
+       "source_lesson": {
+        "id": "G4_Multiply_a_3_digit_number_by_a_2_digit_number",
+        "title": "Multiply a 3-digit number by a 2-digit number",
+        "url": "/lessons/g4-multiply-a-3-digit-number-by-a-2-digit-number/",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "LM"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -924,6 +1127,15 @@
      "codes": [
       "5.NBT.B.5",
       "4.OA.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Multiply_a_3_digit_number_by_a_2_digit_number",
+     "title": "Multiply a 3-digit number by a 2-digit number",
+     "week": "W03",
+     "codes": [
+      "5.NBT.B.5"
      ],
      "tested": true
     },
@@ -996,7 +1208,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 21,
+    "warn": 23,
     "findings": [
      {
       "level": "WARN",
@@ -1060,6 +1272,12 @@
      },
      {
       "level": "WARN",
+      "where": "G5.NBT.2 Priority pre 9",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Multiply_a_3_digit_number_by_a_2_digit_number as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.NBT.2 Priority post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number as the lesson has it"
@@ -1120,6 +1338,12 @@
      },
      {
       "level": "WARN",
+      "where": "G5.NBT.2 Priority post 9",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Multiply_a_3_digit_number_by_a_2_digit_number as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.NBT.2 Priority",
       "rule": "sampled",
       "msg": "\"Introduction to long division\" (G5_Introduction_to_long_division, W05) has no item: the 8-minute test samples the lessons"
@@ -1132,7 +1356,7 @@
      "paper": "g5-four-operations/priority-pre.pdf",
      "key": "g5-four-operations/priority-pre-key.pdf",
      "pages": 6,
-     "minutes": 8,
+     "minutes": 9,
      "items": [
       {
        "id": "G5_NBT_2-priority-pre-1",
@@ -1445,17 +1669,58 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_2-priority-pre-9",
+       "n": 9,
+       "ccss": [
+        "5.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.5",
+       "prompt": "Find 231 × 13. Complete the column method.",
+       "form_prompt": "Find 231 × 13. Complete the column method. 231 × 3 = (a) ___ 231 × 10 = (b) ___ 231 × 13 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "693; 2,310; 3,003",
+       "accept": [
+        "693; 2,310; 3,003",
+        "693; 2310; 3003",
+        "693, 2,310, 3,003",
+        "693, 2310, 3003"
+       ],
+       "paper_answer": "693; 2,310; 3,003",
+       "answer_full": "693; 2,310; 3,003",
+       "points": 1,
+       "help": "Say: \"Find 231 × 13. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 231 × 13. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-9.png",
+       "source_lesson": {
+        "id": "G4_Multiply_a_3_digit_number_by_a_2_digit_number",
+        "title": "Multiply a 3-digit number by a 2-digit number",
+        "url": "/lessons/g4-multiply-a-3-digit-number-by-a-2-digit-number/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "LM"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 9,
-     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
+     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 18"
     },
     "post": {
      "name": "Version B",
      "paper": "g5-four-operations/priority-post.pdf",
      "key": "g5-four-operations/priority-post-key.pdf",
      "pages": 3,
-     "minutes": 8,
+     "minutes": 9,
      "items": [
       {
        "id": "G5_NBT_2-priority-post-1",
@@ -1772,6 +2037,47 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "multi": true
+      },
+      {
+       "id": "G5_NBT_2-priority-post-9",
+       "n": 9,
+       "ccss": [
+        "5.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.5",
+       "prompt": "Find 112 × 23. Complete the column method.",
+       "form_prompt": "Find 112 × 23. Complete the column method. 112 × 3 = (a) ___ 112 × 20 = (b) ___ 112 × 23 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "336; 2,240; 2,576",
+       "accept": [
+        "336; 2,240; 2,576",
+        "336; 2240; 2576",
+        "336, 2,240, 2,576",
+        "336, 2240, 2576"
+       ],
+       "paper_answer": "336; 2,240; 2,576",
+       "answer_full": "336; 2,240; 2,576",
+       "points": 1,
+       "help": "Say: \"Find 112 × 23. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 112 × 23. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-9.png",
+       "source_lesson": {
+        "id": "G4_Multiply_a_3_digit_number_by_a_2_digit_number",
+        "title": "Multiply a 3-digit number by a 2-digit number",
+        "url": "/lessons/g4-multiply-a-3-digit-number-by-a-2-digit-number/",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "LM"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -1794,10 +2100,19 @@
     {
      "id": "G5_Solve_problems_with_multiplication",
      "title": "Solve problems with multiplication",
-     "week": "W04",
+     "week": "W03",
      "codes": [
       "5.NBT.B.5",
       "4.OA.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Multiply_a_3_digit_number_by_a_2_digit_number",
+     "title": "Multiply a 3-digit number by a 2-digit number",
+     "week": "W03",
+     "codes": [
+      "5.NBT.B.5"
      ],
      "tested": true
     },
@@ -1822,7 +2137,7 @@
     {
      "id": "G5_Introduction_to_long_division",
      "title": "Introduction to long division",
-     "week": "W05",
+     "week": "W04",
      "codes": [
       "5.NBT.B.6"
      ],
@@ -1850,7 +2165,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 18,
+    "warn": 20,
     "findings": [
      {
       "level": "WARN",
@@ -1908,6 +2223,12 @@
      },
      {
       "level": "WARN",
+      "where": "G5.NBT.2 Essential pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Multiply_a_3_digit_number_by_a_2_digit_number as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.NBT.2 Essential post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number as the lesson has it"
@@ -1959,6 +2280,12 @@
       "where": "G5.NBT.2 Essential post 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G5_Solve_problems_with_division as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Essential post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Multiply_a_3_digit_number_by_a_2_digit_number as the lesson has it"
      }
     ]
    },
@@ -1968,7 +2295,7 @@
      "paper": "g5-four-operations/essential-pre.pdf",
      "key": "g5-four-operations/essential-pre-key.pdf",
      "pages": 6,
-     "minutes": 7,
+     "minutes": 8,
      "items": [
       {
        "id": "G5_NBT_2-essential-pre-1",
@@ -2043,7 +2370,7 @@
         "id": "G5_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
         "url": "/lessons/g5-solve-problems-with-multiplication/",
-        "week": "W04",
+        "week": "W03",
         "problem": "You Do 1",
         "helper": "pbar"
        },
@@ -2158,7 +2485,7 @@
         "id": "G5_Introduction_to_long_division",
         "title": "Introduction to long division",
         "url": "/lessons/g5-introduction-to-long-division/",
-        "week": "W05",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": "ldiv"
        },
@@ -2241,17 +2568,58 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_2-essential-pre-8",
+       "n": 8,
+       "ccss": [
+        "5.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.5",
+       "prompt": "Find 231 × 13. Complete the column method.",
+       "form_prompt": "Find 231 × 13. Complete the column method. 231 × 3 = (a) ___ 231 × 10 = (b) ___ 231 × 13 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "693; 2,310; 3,003",
+       "accept": [
+        "693; 2,310; 3,003",
+        "693; 2310; 3003",
+        "693, 2,310, 3,003",
+        "693, 2310, 3003"
+       ],
+       "paper_answer": "693; 2,310; 3,003",
+       "answer_full": "693; 2,310; 3,003",
+       "points": 1,
+       "help": "Say: \"Find 231 × 13. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 231 × 13. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-8.png",
+       "source_lesson": {
+        "id": "G4_Multiply_a_3_digit_number_by_a_2_digit_number",
+        "title": "Multiply a 3-digit number by a 2-digit number",
+        "url": "/lessons/g4-multiply-a-3-digit-number-by-a-2-digit-number/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "LM"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 9,
-     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 16"
+     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
      "name": "Version B",
      "paper": "g5-four-operations/essential-post.pdf",
      "key": "g5-four-operations/essential-post-key.pdf",
      "pages": 2,
-     "minutes": 7,
+     "minutes": 8,
      "items": [
       {
        "id": "G5_NBT_2-essential-post-1",
@@ -2324,7 +2692,7 @@
         "id": "G5_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
         "url": "/lessons/g5-solve-problems-with-multiplication/",
-        "week": "W04",
+        "week": "W03",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -2439,7 +2807,7 @@
         "id": "G5_Introduction_to_long_division",
         "title": "Introduction to long division",
         "url": "/lessons/g5-introduction-to-long-division/",
-        "week": "W05",
+        "week": "W04",
         "problem": "You Do 1",
         "helper": "ldiv"
        },
@@ -2519,6 +2887,47 @@
         "week": "W05",
         "problem": "You Do 2",
         "helper": "pw"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_2-essential-post-8",
+       "n": 8,
+       "ccss": [
+        "5.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.5",
+       "prompt": "Find 112 × 23. Complete the column method.",
+       "form_prompt": "Find 112 × 23. Complete the column method. 112 × 3 = (a) ___ 112 × 20 = (b) ___ 112 × 23 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "336; 2,240; 2,576",
+       "accept": [
+        "336; 2,240; 2,576",
+        "336; 2240; 2576",
+        "336, 2,240, 2,576",
+        "336, 2240, 2576"
+       ],
+       "paper_answer": "336; 2,240; 2,576",
+       "answer_full": "336; 2,240; 2,576",
+       "points": 1,
+       "help": "Say: \"Find 112 × 23. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 112 × 23. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-8.png",
+       "source_lesson": {
+        "id": "G4_Multiply_a_3_digit_number_by_a_2_digit_number",
+        "title": "Multiply a 3-digit number by a 2-digit number",
+        "url": "/lessons/g4-multiply-a-3-digit-number-by-a-2-digit-number/",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "LM"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2842,13 +3251,13 @@
     "review": false,
     "ccss_label": "3.OA.B.5",
     "prompt": "Break apart 63. Then divide by 3.",
-    "form_prompt": "Break apart 63. Then divide by 3. 63 ÷ 3 = ___",
+    "form_prompt": "Break apart 63. Then divide by 3.",
     "form": "as on paper",
-    "kind": "number",
+    "kind": "text",
     "choices": [],
-    "answer": "21",
+    "answer": "60 and 3",
     "accept": [
-     "21"
+     "60 and 3"
     ],
     "paper_answer": "60 and 3",
     "answer_full": "60 and 3. 20 + 1 = 21",

@@ -5,6 +5,8 @@
      in a lesson: it adds the slides at the end of the lesson and each problem's teacher note (its tools, Steps, supports),
        so the player, the Steps window and the Guide treat them like the lesson's other problems (keys mastery-1 ...);
      lessons/mastery/?l=<slug> (its paper; &key = the answer key) uses AwsajMastery.pages.
+   The skill page (Tim, 25 Dec) comes after the last type and before the exit ticket: explanation page, practice page, then just the
+   problems of every type on one page, minimal help (M.skill, _kit/mastery/skill.py).
    Every problem is numbered 1, 2, 3 ... through all the types, the same number on the slide and on the paper. */
 (function () {
   'use strict';
@@ -25,13 +27,17 @@
   let n = 0;
   M.types.forEach(t => t.finish.concat(t.own).forEach(p => { p.n = ++n; p.id = 'mastery-' + n; }));
   M.exit.forEach((p, i) => { p.n = i + 1; p.id = 'mastery-' + (++n); });
+  // the skill page: its numbers start at 1 again; its keys go on after the exit ticket's, so the other problems keep theirs
+  const SKILL = M.skill || [];
+  { let k = 0; SKILL.forEach(t => t.own.forEach(p => { p.n = ++k; p.id = 'mastery-' + (++n); })); }
+  const ALL = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit, ...SKILL.map(t => t.own)), byId = id => ALL.find(x => x.id === id);
 
   // the sum of a problem, for a tool that cannot read its words (player/tk/tk.js partsOf): { t: '2/5 × 3 =', a: '1 1/5', fin: a story's last line }
   // the short answer the Steps write (Show answer has the whole line): only the sign for "1/3 ___ 8/9", only Yes or No for "Is Ali right?"
-  A.sign = id => { const p = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).find(x => x.id === id), m = p && (/^Write <, > or =\. | says /.test(p.text)) && (/ ___ /.test(p.text) ? / ([<>=]) /.exec(p.atext) : /^(Yes|No)\. /.exec(p.atext)); return p && p.short || (m ? m[1] : ''); };
+  A.sign = id => { const p = byId(id), m = p && (/^Write <, > or =\. | says /.test(p.text)) && (/ ___ /.test(p.text) ? / ([<>=]) /.exec(p.atext) : /^(Yes|No)\. /.exec(p.atext)); return p && p.short || (m ? m[1] : ''); };
   // a problem's own picture for the Steps, [before, after] (percents)
-  A.fig = id => { const p = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).find(x => x.id === id); return p && p.fig || null; };
-  A.sum = id => { const p = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).find(x => x.id === id); return p && p.sum ? { t: p.sum[0], a: p.sum[1], fin: p.sum[2] } : null; };
+  A.fig = id => { const p = byId(id); return p && p.fig || null; };
+  A.sum = id => { const p = byId(id); return p && p.sum ? { t: p.sum[0], a: p.sum[1], fin: p.sum[2] } : null; };
 
   /* ---------------------------------------------------------------- the paper */
   const bar = (t, s, x) => `<div class="ms-bar${x ? ' x' : ''}">${t}<span>${s}</span></div>`;
@@ -55,11 +61,25 @@
       page(2 * i + 2, bar('Mastery Practice', `Type ${i + 1} of ${total}, back: on your own.${PK ? ' The teacher reads the words.' : ''}`) + '<div class="ms-sh">On your own<small>Use the same steps. Show your work.</small></div>' +
         `<div class="ms-pg own">${t.own.map(p => cell(p, key)).join('')}</div>`);
     });
+    if (SKILL.length) out.push(skillPage(key));
     // the exit ticket: 2 to a page (one, on the key); only the first copy carries the problem keys
     const slip = b => `<div class="ms-half">${key ? '' : NAME}${bar('Mastery exit ticket', esc(M.title) + '. On your own.', true)}<div class="ms-pg">${M.exit.map(p => { const c = cell(p, key); return b ? c.replace(/ data-q="[^"]*"/, '') : c; }).join('')}</div>` +
       (key ? '' : '<div class="ms-self"><span><i></i>I can do this.</span><span><i></i>I need more practice.</span></div>') + '</div>';
     page(N, slip(false) + (key ? '<div style="flex:1 1 0"></div>' : `<div class="ms-cut">✂ cut here: 2 tickets on 1 page</div>${slip(true)}`), true);
     return out;
+  }
+  // the skill page: name, title, then each type's problems in rows. A sum to write in columns (kind col) stands in columns.
+  const colSum = h => String(h).replace(/^\s*([\d,.]+)\s([+−×])\s([\d,.]+)\s=\s*$/, '<span class="msk-col"><span>$1</span> <span><b>$2</b> $3</span><i> =</i></span>');
+  const cut = h => /[^ ]{24,}/.test(h.replace(/<[^>]*>/g, '')) ? h.replace(/\u00a0([+−×÷=])\u00a0/g, '\u00a0$1 ') : h;      // a long sum may go on the next line, after a sign
+  function skillCell(p, t, key) {
+    let h = t.kind === 'col' ? colSum(p.prompt) : words(cut(p.prompt)); const eq = /=\s*$/.test(h); if (eq) h += key ? ` <span class="ms-ln f">${p.ans}</span>` : ' <span class="ms-ln"></span>';      // the key: the answer on its line
+    return `<div class="ms-c msk-c" data-q="${p.id}"><span class="ms-n">${p.n}</span><div class="bd"><div class="pr${cls(p)}">${h}</div>${art(p, key)}${key && !eq ? `<div class="ms-key"><b>${p.ans}</b></div>` : ''}</div></div>`;
+  }
+  function skillPage(key) {
+    return `<div class="page msp msk ${esc(M.cls)}${key ? ' iskey' : ''}">${key ? '<div class="ms-kt">TEACHER ANSWER KEY</div><div style="height:8mm;flex:none"></div>' : NAME}<div class="ms-tt">${esc(M.title)}<small>${GN}${std ? ' · ' + esc(std) : ''}</small></div>` +
+      bar('Mastery Practice', 'Skill page: just the problems. ' + (PK ? 'The teacher reads the words.' : 'Show your work.')) +
+      SKILL.map(t => { const rows = Math.ceil(t.own.length / t.cols); return `<div class="msk-h">${esc(t.name)}</div><div class="msk-g ${t.kind}" style="grid-template-columns:repeat(${t.cols},1fr);flex:${(rows * t.h).toFixed(1)} 1 0">${t.own.map(p => skillCell(p, t, key)).join('')}</div>`; }).join('') +
+      `<div class="ms-ft">Mastery Practice · ${esc(M.title)} · ${std ? 'Standard ' + esc(std) + ' · ' : ''}Skill page<div class="ms-cr">© 2027 Cultivating the Digital</div></div></div>`;
   }
   A.pages = pages;
 
@@ -84,12 +104,12 @@
   const head = (t, s, c) => `<div class="bar" style="background:${c}"><span>${t}</span><small>${esc(s)}</small></div>`;
   const NAVY = '#14325C', ans = p => `<div class="answer" hidden>Answer: ${p.ans}</div>`,
     pict = p => p.art || p.key ? `<div class="wk ms-art">${p.art || ''}${p.key ? `<span class="ms-kp">${p.key}</span>` : ''}</div>` : '';      // Show answer changes the picture to the answer's (mastery.css)
-  function problem(p, sub, t, exit) {
-    const own = t ? !t.finish.includes(p) : true; if (!own) p.first = true;
+  function problem(p, sub, t, exit, skill) {
+    const own = t && !skill ? !t.finish.includes(p) : true; if (!own) p.first = true;
     const h = head(exit ? 'Mastery exit ticket' : 'Mastery Practice', sub, exit ? '#444444' : NAVY);
     const g = note(p, t);
-    GP[p.id] = { label: exit ? `Mastery exit ${p.n}` : `Mastery Practice ${p.n}`, sec: 'You Do', html: g, intro: intro(p) };
-    add(own ? `<section data-sec="You Do" data-ms="${exit ? 'exit' : 'own'}" data-msq="${p.id}">${h}<b class="badge pb">${p.n}</b><div class="prompt${cls(p)}">${words(p.prompt)}</div>${pict(p)}${ans(p)}</section>`
+    GP[p.id] = { label: exit ? `Mastery exit ${p.n}` : skill ? `Skill page ${p.n}` : `Mastery Practice ${p.n}`, sec: 'You Do', html: g, intro: intro(p) };
+    add(own ? `<section data-sec="You Do" data-ms="${exit ? 'exit' : skill ? 'skill' : 'own'}" data-msq="${p.id}">${h}<b class="badge pb">${p.n}</b><div class="prompt${cls(p)}">${words(p.prompt)}</div>${pict(p)}${ans(p)}</section>`
       : `<section data-sec="You Do" data-ms="finish" data-msq="${p.id}">${h}<div class="ms ms-two"><div class="ms-l"><b class="badge pb">${p.n}</b><div class="prompt${cls(p)}">${words(p.prompt)}</div>${steps(p)}</div><div class="wk"><small>Work here</small>${p.pic || p.art || ''}</div></div>${ans(p)}</section>`,
       say(p), g, intro(p));
   }
@@ -104,6 +124,7 @@
     t.finish.forEach(p => problem(p, k + ' · Finish it', t));
     t.own.forEach(p => problem(p, k + ' · On your own', t));
   });
+  SKILL.forEach(t => t.own.forEach(p => problem(p, 'Skill page: ' + t.name, t, false, true)));
   M.exit.forEach(p => problem(p, 'On your own', null, true));
   stage.insertAdjacentHTML('beforeend', html.join(''));
   // lessons/<slug>/#mastery opens the lesson on its Mastery part (player.js reads the slide from the address)
