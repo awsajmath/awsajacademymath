@@ -1411,6 +1411,11 @@
       try { t[1](c || undefined); } catch (e) { console.error(e); }
     }
     A.openTool = openTool;
+    // #slide=7&slides&tool=numberline (the search box, home/search.js): the tool opens with that problem's own set-up
+    const linkTool = (/[#&]tool=([a-z0-9_-]+)/i.exec(location.hash) || [])[1];
+    if (linkTool && TOOLS[linkTool]) { let n = 0; const t = setInterval(() => { const TK = window.AwsajTK; if (!(A.ready && (TK && TK.setupFor)) && ++n < 40) return; clearInterval(t);
+      let c = null; try { c = TK.wants(linkTool) && TK.setupFor(linkTool); } catch (e) { } openTool(c || linkTool);
+      try { history.replaceState(history.state, '', location.href.replace(/&tool=[a-z0-9_-]+/i, '')); } catch (e) { } }, 250); }
     // the guide's own tool buttons (best tools, Tools row, support card) open through the player: watch for panels (adopt)
 
     /* ================================================================ the bottom bar */
