@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we compare 2 numbers in a story.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to compare 2 numbers in a story.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to find all of them, or one part, in a story with 2 parts.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

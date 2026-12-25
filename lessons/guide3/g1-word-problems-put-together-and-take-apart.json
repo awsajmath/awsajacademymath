@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: the star shows today’s lesson.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "Find all of them, or one part, in a story with 2 parts.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to solve a join or a take away story.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Today we look at 2 numbers and pick a fast way to add.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to look at 2 numbers and pick a fast way to add.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to use a double to add a near double.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

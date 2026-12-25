@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we use an add fact to subtract.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to use an add fact to subtract.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to look at 2 numbers and pick a fast way to add.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

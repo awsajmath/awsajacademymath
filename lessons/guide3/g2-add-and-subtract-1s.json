@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we add and subtract 1s: only the ones digit changes.", "ask": "What is 125 + 2?", "look_for": {"right": "127", "mistake": "Adding the 2 to the tens."}},
   {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 400 + 70 + 3?", "look_for": {"right": "1: 9 · 2: 473 · 3: 40 dirhams · 4: 17", "mistake": "Writes 40073 for box 2: writes the parts side by side, not 473."}},
   {"n": 3, "say": "Let's check each warm-up box together.", "ask": "Start at 12 and count on 5: where do you end?", "look_for": {"right": "1: 9 · 2: 473 · 3: 40 dirhams · 4: 17", "mistake": "Counting 12 as a jump and ending on 16."}},
-  {"n": 4, "say": "Look at our path: today we add and subtract 1s.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to count forward and backward in 50s.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 4, "say": "Look at our path: today we add and subtract 1s.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to use an add fact to subtract.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 34 + 2?", "look_for": {"right": "5: 36 · 6: 43 · 7: 526", "mistake": "Writes 54 for 5: adds 2 tens, not 2 ones."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What is 46 − 3?", "look_for": {"right": "5: 36 · 6: 43 · 7: 526", "mistake": "Writes 16 for 6: takes away 3 tens, not 3 ones."}},
   {"n": 7, "say": "To add or subtract 1s, change only the ones digit.", "ask": "Which column changes when we add 1s?", "look_for": {"right": "The ones column.", "mistake": "Adding the ones to the tens."}},

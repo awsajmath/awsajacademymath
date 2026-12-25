@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Today we find the missing number in an add or subtract sentence.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to find the missing number in an add or subtract sentence.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to subtract across 10.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

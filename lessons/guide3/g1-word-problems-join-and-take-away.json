@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we solve a join or a take away story.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to solve a join or a take away story.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to find a missing number so both sides of = are equal.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {
