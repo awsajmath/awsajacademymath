@@ -10,7 +10,7 @@
   {"n": 8, "say": "I split 0.73 into tenths and hundredths.", "ask": "How many hundredths are there?", "look_for": {"right": "0.73 = 0.7 + 0.03", "mistake": "Writes 0.7 + 0.3: puts the 3 in the tenths."}},
   {"n": 9, "say": "I move 1 tenth into the other group.", "ask": "What is 1 tenth and 3 hundredths?", "look_for": {"right": "0.73 = 0.6 + 0.13", "mistake": "Writes 0.6 + 0.4: counts 1 tenth and 3 hundredths as 4 tenths."}},
   {"n": 10, "say": "I move another tenth across.", "ask": "What is 2 tenths and 3 hundredths?", "look_for": {"right": "0.73 = 0.5 + 0.23", "mistake": "Writes 0.5 + 0.32: swaps the digits."}},
-  {"n": 11, "say": "Split 0.35 in 2 ways.", "ask": "What goes with 0.2 to make 0.35?", "look_for": {"right": "0.05 and 0.15", "mistake": "Writes 0.2 + 0.05: does not move the tenth."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What goes with 0.2 to make 0.35?", "look_for": {"right": "Jassim: 0.05 and 0.15", "mistake": "Reem: does not move the tenth."}},
   {"n": 12, "say": "Split 0.52 in 2 ways.", "ask": "What goes with 0.51 to make 0.52?", "look_for": {"right": "0.02 and 0.01", "mistake": "Writes 0.1: thinks 1 hundredth is 0.1."}},
   {"n": 13, "say": "Look at each place in 3.06.", "ask": "Which place is the 6 in?", "look_for": {"right": "0 (no tenths)", "mistake": "Writes 0.6: puts the 6 in the tenths."}},
   {"n": 14, "say": "Complete both part-whole models for 0.68.", "ask": "What goes with 0.15 to make 0.68?", "look_for": {"right": "0.08 and 0.53", "mistake": "Writes 0.83 for the second model: adds 0.68 + 0.15 instead of subtracting."}},

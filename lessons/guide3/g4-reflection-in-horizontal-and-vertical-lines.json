@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "A reflection flips the shape; it does not slide.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Which one is the correct reflection?",
    "look_for": {
-    "right": "A. B is a slide, not a flip.",
-    "mistake": "Circles B: that shape only slides."
+    "right": "Majid: A. B is a slide, not a flip.",
+    "mistake": "Hessa: picks the shape that only slides."
    }
   },
   {

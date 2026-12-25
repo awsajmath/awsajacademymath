@@ -9,8 +9,8 @@
   {"n": 7, "say": "× 100 is × 10, then × 10 again: each digit moves 2 places left.", "ask": "What do ones become when we × 100?", "look_for": {"right": "Ones become hundreds.", "mistake": "Says add two zeros without moving the digits."}},
   {"n": 8, "say": "I count 4 groups of 100.", "ask": "What is 4 × 100?", "look_for": {"right": "400", "mistake": "Writes 104: adds 4 + 100."}},
   {"n": 9, "say": "I move each digit of 14 two places to the left.", "ask": "What is 14 × 100?", "look_for": {"right": "1,400", "mistake": "Writes 140: moves only 1 place, which is × 10."}},
-  {"n": 10, "say": "There are 7 boxes with 100 crayons in each.", "ask": "Which ways show 7 groups of 100?", "look_for": {"right": "100 × 7 and 7 × 100 (700 crayons)", "mistake": "Circles 100 + 7: adds 7, not 7 groups."}},
-  {"n": 11, "say": "Let's multiply 5 by 1, then 10, then 100.", "ask": "What do you notice?", "look_for": {"right": "5, 50, 500", "mistake": "Writes 5,000 for 5 × 100: moves 3 places."}},
+  {"n": 10, "say": "Work out each side before you write the sign.", "ask": "Is 36 × 100 the same as 100 × 36?", "look_for": {"right": "= and =", "mistake": "Writes >: thinks the order of the numbers changes the answer."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What do you notice?", "look_for": {"right": "Reem: 5, 50, 500", "mistake": "Ali: moves the 5 one place too many."}},
   {"n": 12, "say": "Let's move every counter 2 columns to the left.", "ask": "What is 29 × 100?", "look_for": {"right": "2,900", "mistake": "Draws 2 hundreds and 9 tens: moves only 1 column."}},
   {"n": 13, "say": "Sara has 6 notes of QR 100.", "ask": "How much money does Sara have?", "look_for": {"right": "QR 600", "mistake": "Writes QR 106: adds 6 + 100."}},
   {"n": 14, "say": "Let's work out both sides, then compare.", "ask": "Which is bigger, 4,500 or 450?", "look_for": {"right": "45 × 100 > 45 × 10 (4,500 > 450)", "mistake": "Writes <: the sign faces the wrong way."}},
@@ -21,7 +21,7 @@
   {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What is 27 × 100?", "look_for": {"right": "1: 2,700 · 2: = (6,000 = 6,000)", "mistake": "Writes > because × 100 seems bigger: does not work both sides out."}},
   {"n": 20, "say": "Use the chart for 32 × 100.", "ask": "What is 32 × 100?", "look_for": {"right": "3,200", "mistake": "Writes 320."}},
   {"n": 21, "say": "8 boxes have 100 pencils each.", "ask": "How many pencils in all?", "look_for": {"right": "800 pencils", "mistake": "Writes 108: adds 8 + 100."}},
-  {"n": 22, "say": "Work out each side before you write the sign.", "ask": "Is 36 × 100 the same as 100 × 36?", "look_for": {"right": "= and =", "mistake": "Writes >: thinks the order of the numbers changes the answer."}},
+  {"n": 22, "say": "There are 7 boxes with 100 crayons in each.", "ask": "Which ways show 7 groups of 100?", "look_for": {"right": "100 × 7 and 7 × 100 (700 crayons)", "mistake": "Circles 100 + 7: adds 7, not 7 groups."}},
   {"n": 23, "say": "Move each digit 2 places to the left.", "ask": "What is 12 × 100?", "look_for": {"right": "900, 1,200", "mistake": "Writes 120 for 12 × 100: moves only 1 place."}},
   {"n": 24, "say": "Eman has 17 hundreds and Rashid has 15 hundreds and 8 tens.", "ask": "Who has the bigger number?", "look_for": {"right": "Eman: 1,700; Rashid: 1,580; Eman by 120.", "mistake": "Compares 17 and 15 only and forgets Rashid's 8 tens."}}
  ]}

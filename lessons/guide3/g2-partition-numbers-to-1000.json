@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's count the hundreds, the tens and the ones.", "ask": "What is 343 split into parts?", "look_for": {"right": "3 hundreds, 4 tens and 3 ones · 343 = 300 + 40 + 3", "mistake": "Writes 3 + 4 + 3: gives the digits, not their values."}},
   {"n": 9, "say": "Let's put the whole on top and find each part.", "ask": "What are the three parts?", "look_for": {"right": "200, 50, 7 · 257 = 200 + 50 + 7", "mistake": "Writes 257 in a part circle: mixes up the whole and the parts."}},
   {"n": 10, "say": "Let's count the hundreds, tens and ones in the chart.", "ask": "What is 406 split into parts?", "look_for": {"right": "406 = 400 + 6", "mistake": "Writes 40 + 6: puts the 4 in the tens and misses the 0 tens."}},
-  {"n": 11, "say": "Two parts are done, so find the last one by value.", "ask": "What is the missing part?", "look_for": {"right": "5 · 425 = 400 + 20 + 5", "mistake": "Writes 2 and 5: gives the digits, not 20 and 5."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the missing part?", "look_for": {"right": "Dana: 5 · 425 = 400 + 20 + 5", "mistake": "Nasser: counts the 20 two times."}},
   {"n": 12, "say": "Put the hundreds, tens and ones back together.", "ask": "What is the number?", "look_for": {"right": "261 · 261 = 200 + 60 + 1", "mistake": "Writes 216: puts the ones before the tens."}},
   {"n": 13, "say": "Find the place of the 6 first.", "ask": "What is the 6 in 462 worth?", "look_for": {"right": "60", "mistake": "Circles 6: reads the digit, not its value."}},
   {"n": 14, "say": "Find the place of the 3 first.", "ask": "What is 738 = 700 + what + 8?", "look_for": {"right": "30", "mistake": "Writes 3: gives the digit, not 3 tens."}},

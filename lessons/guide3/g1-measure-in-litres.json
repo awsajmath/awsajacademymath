@@ -10,7 +10,7 @@
   {"n": 8, "say": "Find what each line is worth.", "ask": "Which line is the water on?", "look_for": {"right": "2 L", "mistake": "Writes 3 L, reading the line above the water."}},
   {"n": 9, "say": "Count in 2s up the lines.", "ask": "What is each line worth?", "look_for": {"right": "2 L; 8 L", "mistake": "Writes 4 L, counting each line as 1."}},
   {"n": 10, "say": "Read the water level.", "ask": "The water is between which 2 lines?", "look_for": {"right": "3 L", "mistake": "Writes 2 L, reading the line under the water."}},
-  {"n": 11, "say": "Count in 5s up the lines.", "ask": "What is each line worth?", "look_for": {"right": "5 L; 15 L", "mistake": "Writes 3 L, counting each line as 1."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is each line worth?", "look_for": {"right": "Omar: 5 L; 15 L", "mistake": "Dana: counts each line as 1 L."}},
   {"n": 12, "say": "Each bottle is 2 L, so count in 2s.", "ask": "What comes after 6 in 2s?", "look_for": {"right": "8; 8 L", "mistake": "Writes 4 L, counting the bottles."}},
   {"n": 13, "say": "Think about how much juice is in a can.", "ask": "Is a can big or small?", "look_for": {"right": "small · False", "mistake": "Says True because juice is a liquid."}},
   {"n": 14, "say": "Half full means the whole holds 2 times as much.", "ask": "What is 3 + 3?", "look_for": {"right": "6 L", "mistake": "Writes 3 L, giving the water, not the capacity."}},

@@ -10,7 +10,7 @@
   {"n": 8, "say": "I, II, III, then IV is 1 before 5.", "ask": "What numbers do I to VI show?", "look_for": {"right": "1, 2, 3, 4, 5, 6", "mistake": "Writing 6 for IV."}},
   {"n": 9, "say": "IV is 5 − 1, and VI is 5 + 1.", "ask": "What is VI?", "look_for": {"right": "4 · 6", "mistake": "Mixing up IV and VI."}},
   {"n": 10, "say": "The hour hand points to III.", "ask": "What time does the clock show?", "look_for": {"right": "3 o’clock", "mistake": "Says 12 o'clock: reads the minute hand on XII as the hour."}},
-  {"n": 11, "say": "Look where the I is: before or after the X.", "ask": "What numbers do VII to XII show?", "look_for": {"right": "7, 8, 9, 10, 11, 12", "mistake": "Writes 11 for IX: adds the I instead of taking it away."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What numbers do VII to XII show?", "look_for": {"right": "Dana: 7, 8, 9, 10, 11, 12", "mistake": "Talal: adds the I, not takes it away."}},
   {"n": 12, "say": "Use I, V and X to write each number.", "ask": "How do we write 2, 3 and 10 in Roman numerals?", "look_for": {"right": "II, III, X", "mistake": "Writes IIIIIIIIII for 10: does not use X."}},
   {"n": 13, "say": "Think about whether 9 is 1 more or 1 less than 10.", "ask": "Which Roman numeral is 9?", "look_for": {"right": "IX", "mistake": "Circles XI: thinks the I can go before or after the X."}},
   {"n": 14, "say": "Look at the minute hand first, then the hour hand.", "ask": "What time does the clock show?", "look_for": {"right": "half past 7", "mistake": "Circles 7 o'clock: looks only at the hour hand."}},

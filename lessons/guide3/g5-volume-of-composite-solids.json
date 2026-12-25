@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Let's finish this one together.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How many cubes are in A?",
    "look_for": {
-    "right": "A: 12 cubes",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Majid: A: 12 cubes",
+    "mistake": "Noor: counts only the cubes at the front."
    }
   },
   {

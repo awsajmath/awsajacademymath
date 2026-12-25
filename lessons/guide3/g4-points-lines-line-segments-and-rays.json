@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count the arrows on each one.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Which one is the ray?",
    "look_for": {
-    "right": "B",
-    "mistake": "Circles C: picks the line with 2 arrows."
+    "right": "Rashid: B",
+    "mistake": "Mariam: picks the line with 2 arrows."
    }
   },
   {

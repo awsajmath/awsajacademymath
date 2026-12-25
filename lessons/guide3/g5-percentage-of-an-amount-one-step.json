@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "10% is one tenth.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 10% of QR 380?",
    "look_for": {
-    "right": "QR 38",
-    "mistake": "Writes QR 3.80: divides by 100, not 10, so finds 1%."
+    "right": "Saad: QR 38",
+    "mistake": "Noor: divides by 100, so finds 1%."
    }
   },
   {

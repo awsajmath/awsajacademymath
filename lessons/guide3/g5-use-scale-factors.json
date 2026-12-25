@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Double every side of the L shape.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is each side × 2?",
    "look_for": {
-    "right": "An L shape: each side × 2 (2, 4, 4, 2, 2, 2 squares).",
-    "mistake": "Doubling only the long sides."
+    "right": "Ali: An L shape: each side × 2 (2, 4, 4, 2, 2, 2 squares).",
+    "mistake": "Mariam: forgets to double the short sides."
    }
   },
   {

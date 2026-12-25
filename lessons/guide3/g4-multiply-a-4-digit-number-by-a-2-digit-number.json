@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Times 1, then times 20, then add.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 3,142 × 21?",
    "look_for": {
-    "right": "3,142 + 62,840 = 65,982",
-    "mistake": "Writes 9,426: forgets the 0 placeholder."
+    "right": "Amna: 3,142 + 62,840 = 65,982",
+    "mistake": "Rashid: forgets the 0 in the tens row."
    }
   },
   {

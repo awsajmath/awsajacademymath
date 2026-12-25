@@ -9,7 +9,7 @@
   {"n": 7, "say": "Find the two 10s, then find halfway.", "ask": "Is 38 closer to 30 or 40?", "look_for": {"right": "40. 38 is past halfway.", "mistake": "Says 30 because 38 starts with 3."}},
   {"n": 8, "say": "Find the two 10s that 45 is between.", "ask": "What two 10s is 45 between?", "look_for": {"right": "Halfway between 40 and 50.", "mistake": "Puts 45 near 40 or near 50."}},
   {"n": 9, "say": "Check if it is past halfway.", "ask": "Is it closer to 50 or 60?", "look_for": {"right": "Between 50 and 60. About 58 (57, 58 or 59).", "mistake": "Says about 52, reading from the wrong end."}},
-  {"n": 10, "say": "It is closer to 70.", "ask": "Is it about 72 or about 78?", "look_for": {"right": "About 72 (71 to 73).", "mistake": "Says 78, mixing up closer and further."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Is it about 72 or about 78?", "look_for": {"right": "Amna: About 72 (71 to 73).", "mistake": "Khalid: mixes up closer to 70 and closer to 80."}},
   {"n": 11, "say": "Check which 10 the arrow is closer to.", "ask": "Is the arrow closer to 20 or 30?", "look_for": {"right": "Amir. The arrow is past halfway, closer to 30.", "mistake": "Picks Noor: sees the arrow is after 20 and stops there."}},
   {"n": 12, "say": "Find the two 10s, then which is closer.", "ask": "Where does 97 go?", "look_for": {"right": "43: just past 40. 97: close to 100. 61: just past 60.", "mistake": "Puts 61 near 70, mixing up sixty and seventy."}},
   {"n": 13, "say": "This line goes from 30 to 40.", "ask": "Where is halfway between 30 and 40?", "look_for": {"right": "About 35 (halfway between 30 and 40).", "mistake": "Says 5, thinking the line starts at 0."}},

@@ -84,20 +84,20 @@
   },
   {
    "n": 10,
-   "say": "Whatever we do to the top, we do to the bottom.",
-   "ask": "What is 3/5 with both numbers times 3?",
+   "say": "Find what the numerator or denominator is multiplied by, then do the same to the other.",
+   "ask": "What are the missing numbers?",
    "look_for": {
-    "right": "3/5 = 9/15",
-    "mistake": "Writes 9/5: multiplies only the top."
+    "right": "3/7 = 6/14 and 5/8 = 30/48",
+    "mistake": "Writes 6/10: adds 3 to the top and the bottom."
    }
   },
   {
    "n": 11,
-   "say": "Each fifth is split into 2 parts.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What fraction is equal to 2/5?",
    "look_for": {
-    "right": "2/5 = 4/10",
-    "mistake": "Writes 2/10: changes only the bottom."
+    "right": "Reem: 2/5 = 4/10",
+    "mistake": "Yousef: changes only the denominator."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Find what the numerator or denominator is multiplied by, then do the same to the other.",
-   "ask": "What are the missing numbers?",
+   "say": "Whatever we do to the top, we do to the bottom.",
+   "ask": "What is 3/5 with both numbers times 3?",
    "look_for": {
-    "right": "3/7 = 6/14 and 5/8 = 30/48",
-    "mistake": "Writes 6/10: adds 3 to the top and the bottom."
+    "right": "3/5 = 9/15",
+    "mistake": "Writes 9/5: multiplies only the top."
    }
   },
   {

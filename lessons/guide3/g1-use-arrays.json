@@ -9,7 +9,7 @@
   {"n": 7, "say": "A row goes across and a column goes down.", "ask": "How many in 3 rows of 5?", "look_for": {"right": "15. 5 + 5 + 5 = 15 and 3 × 5 = 15.", "mistake": "Writes 3 + 5 = 8, adding rows and the row size."}},
   {"n": 8, "say": "Let's read the rows of apples.", "ask": "How many apples in all?", "look_for": {"right": "15 · 3 × 5 = 15", "mistake": "Writes 3 + 5 = 8: adds the rows and the apples in a row."}},
   {"n": 9, "say": "Now read the same apples by columns.", "ask": "How many apples are there in all?", "look_for": {"right": "15 · 5 × 3 = 15", "mistake": "Thinks the total changes when we read columns."}},
-  {"n": 10, "say": "Read the rows of stars.", "ask": "How many stars in all?", "look_for": {"right": "12 · 2 × 6 = 12", "mistake": "Writes 2 + 6 = 8, adding rows and stars in a row."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many stars in all?", "look_for": {"right": "Nasser: 12 · 2 × 6 = 12", "mistake": "Dana: adds the rows and one row's stars."}},
   {"n": 11, "say": "Read the rows, then read the columns.", "ask": "What 2 multiplications match the array?", "look_for": {"right": "3 × 4 = 12 · 4 × 3 = 12", "mistake": "Writes only one multiplication, not seeing the columns."}},
   {"n": 12, "say": "Draw one row for each 3.", "ask": "How many 3s are there?", "look_for": {"right": "5 rows of 3. 5 × 3 = 15.", "mistake": "Draws 3 rows of 3, counting only 3 threes."}},
   {"n": 13, "say": "Draw 7 rows with 3 in each row.", "ask": "What is 7 × 3?", "look_for": {"right": "7 rows of 3. 21.", "mistake": "Draws 7 rows of 7, using the 7 twice."}},

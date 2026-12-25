@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Multiply the 3 lengths with me.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 5 × 3 × 4?",
    "look_for": {
-    "right": "5 × 3 × 4 = 60 cm³",
-    "mistake": "Writing 12 cm³: adds."
+    "right": "Nasser: 5 × 3 × 4 = 60 cm³",
+    "mistake": "Lulwa: adds the 3 lengths."
    }
   },
   {

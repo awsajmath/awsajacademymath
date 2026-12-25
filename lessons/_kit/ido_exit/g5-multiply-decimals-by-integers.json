@@ -1,0 +1,11 @@
+{
+ "id": "G5_Multiply_decimals_by_integers",
+ "module": "g5_multiply_decimals_by_integers",
+ "gap": "The Exit uses 5 × 3 to find 0.5 × 3 and 0.05 × 3. No I Do uses a whole-number fact to find 2 decimal answers.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-8"
+  ]
+ ]
+}

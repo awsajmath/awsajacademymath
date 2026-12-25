@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Let's find the right box for each shape.",
-   "ask": "Where do rectangle and rhombus go?",
+   "say": "Let's check what makes a shape a square.",
+   "ask": "Are all rectangles squares?",
    "look_for": {
-    "right": "rectangle and rhombus in the 2 middle boxes (under parallelogram, above square)",
-    "mistake": "Writes rectangle below square: thinks a square is more general than a rectangle."
+    "right": "False: a rectangle does not always have 4 equal sides.",
+    "mistake": "Says true: flips the last fact, all squares are rectangles."
    }
   },
   {
    "n": 10,
-   "say": "A rectangle has 4 right angles and 2 pairs of parallel sides.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Is this rectangle a square?",
    "look_for": {
-    "right": "quadrilateral, parallelogram, rectangle",
-    "mistake": "Circles square too: forgets a square needs 4 equal sides."
+    "right": "Hessa: quadrilateral, parallelogram, rectangle",
+    "mistake": "Omar: forgets a square needs 4 equal sides."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Let's check what makes a shape a square.",
-   "ask": "Are all rectangles squares?",
+   "say": "Let's find the right box for each shape.",
+   "ask": "Where do rectangle and rhombus go?",
    "look_for": {
-    "right": "False: a rectangle does not always have 4 equal sides.",
-    "mistake": "Says true: flips the last fact, all squares are rectangles."
+    "right": "rectangle and rhombus in the 2 middle boxes (under parallelogram, above square)",
+    "mistake": "Writes rectangle below square: thinks a square is more general than a rectangle."
    }
   },
   {

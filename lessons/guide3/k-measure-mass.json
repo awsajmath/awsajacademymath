@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: mass, balance scale, level.", "ask": "What does “mass” mean?", "look_for": {"right": "Mass means how heavy something is.", "mistake": "Says mass means how big something is."}},
   {"n": 8, "say": "Let's measure the apple with cubes.", "ask": "How many cubes balance the apple?", "look_for": {"right": "3 cubes", "mistake": "Writes 4: counts the apple as a cube."}},
   {"n": 9, "say": "Let's measure the bottle with cubes.", "ask": "How many cubes balance the bottle?", "look_for": {"right": "9 cubes", "mistake": "Writes 8 or 10: skips a cube or counts one twice."}},
-  {"n": 10, "say": "Let's measure the book with cubes.", "ask": "How many cubes balance the book?", "look_for": {"right": "6 cubes", "mistake": "Writes 5 or 7: skips a cube or counts one twice."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many cubes balance the book?", "look_for": {"right": "Fatima: 6 cubes", "mistake": "Ali: skips a cube."}},
   {"n": 11, "say": "The scale is not level.", "ask": "Is the mass 2 cubes?", "look_for": {"right": "No. The apple is heavier than 2 cubes.", "mistake": "Says Yes: counts the cubes on a scale that is not level."}},
   {"n": 12, "say": "Let's draw 5 cubes to balance the car.", "ask": "Where do we draw the 5 cubes?", "look_for": {"right": "5 cubes drawn on the empty side.", "mistake": "Draws the cubes on the car side, not the empty side."}},
   {"n": 13, "say": "Let's compare 2 masses.", "ask": "Which is heavier: the pencil or the book?", "look_for": {"right": "the book (7 cubes is more than 2 cubes)", "mistake": "Circles the pencil: it looks longer."}},

@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Let's finish this one together.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is the answer?",
    "look_for": {
-    "right": "( ) = 10; [ ] = 30; Answer 25",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Talal: ( ) = 10; [ ] = 30; Answer 25",
+    "mistake": "Fatima: multiplies 4 × 3 first, not 6 + 4."
    }
   },
   {

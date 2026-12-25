@@ -9,7 +9,7 @@
   {"n": 7, "say": "Lines across make rows; lines down make columns.", "ask": "Which way does a column go?", "look_for": {"right": "Down.", "mistake": "Says across: mixes up rows and columns."}},
   {"n": 8, "say": "2 rows with 4 in each: 4 + 4.", "ask": "How many squares are there?", "look_for": {"right": "2 rows of 4 · 8 squares (4 + 4)", "mistake": "Writing 4 rows of 2: counting columns."}},
   {"n": 9, "say": "Use a ruler so all the squares are the same size.", "ask": "How many squares do 3 rows and 3 columns make?", "look_for": {"right": "9 squares (3 + 3 + 3)", "mistake": "Drawing freehand lines of different sizes."}},
-  {"n": 10, "say": "3 rows with 5 in each: 5 + 5 + 5.", "ask": "How many squares are there?", "look_for": {"right": "3 rows of 5 · 15 squares", "mistake": "Writes 5 rows of 3: counts the columns as rows."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many squares are there?", "look_for": {"right": "Khalid: 3 rows of 5 · 15 squares", "mistake": "Dana: counts the columns as rows."}},
   {"n": 11, "say": "Draw 1 line across and 2 lines down.", "ask": "How many squares do you get?", "look_for": {"right": "6 squares", "mistake": "Draws 3 lines across: makes 4 rows, not 2."}},
   {"n": 12, "say": "Squares must all be the same size.", "ask": "Are these same-size squares?", "look_for": {"right": "No: the parts are not the same size", "mistake": "Circles Yes: sees 4-sided parts and does not compare their sizes."}},
   {"n": 13, "say": "Draw 3 lines across to make 4 rows.", "ask": "How many squares are there?", "look_for": {"right": "8 squares (4 rows of 2)", "mistake": "Draws lines down: makes columns, not rows."}},

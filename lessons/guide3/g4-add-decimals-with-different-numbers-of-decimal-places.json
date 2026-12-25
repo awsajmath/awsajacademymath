@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Line up the points: 1.6 is 1.60.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 3.02 + 1.6?",
    "look_for": {
-    "right": "4.62",
-    "mistake": "Writes 3.18: lines up the 6 under the 2."
+    "right": "Talal: 4.62",
+    "mistake": "Dana: lines up the 6 under the 2."
    }
   },
   {

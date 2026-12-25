@@ -10,7 +10,7 @@
   {"n": 8, "say": "Read the start and the end, then count the intervals.", "ask": "How many intervals are there?", "look_for": {"right": "0, 100 · 10 intervals · 10", "mistake": "Counts the marks, 11, not the intervals, 10."}},
   {"n": 9, "say": "This line counts up in 10s.", "ask": "What comes after 20 on this line?", "look_for": {"right": "30, 40 · 60, 70, 80, 90", "mistake": "Writes 21, 22, counting in 1s."}},
   {"n": 10, "say": "Touch every mark as you count in 10s.", "ask": "What number is the arrow on?", "look_for": {"right": "60", "mistake": "Skips a mark and says 50 or 70."}},
-  {"n": 11, "say": "The 10s to 60 are done, so count on from 60.", "ask": "What comes after 60 in 10s?", "look_for": {"right": "80", "mistake": "Says 70: reads the first mark after 60, not the arrow."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What comes after 60 in 10s?", "look_for": {"right": "Dana: 80", "mistake": "Omar: reads the first mark after 60."}},
   {"n": 12, "say": "Read the start first.", "ask": "What number does this line start at?", "look_for": {"right": "40, 50 · 70, 80, 90", "mistake": "Starts at 0 and writes 10, 20 in the wrong places."}},
   {"n": 13, "say": "Use a label you can see to help.", "ask": "What number is the first arrow on?", "look_for": {"right": "30 and 80", "mistake": "Counts from 0 when the labels show a different start."}},
   {"n": 14, "say": "Check where the line starts.", "ask": "Does this line start at 0?", "look_for": {"right": "False. The line starts at 40. The arrow is on 70.", "mistake": "Agrees with Laith: thinks the middle of a line is always 50."}},

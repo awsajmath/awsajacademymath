@@ -10,7 +10,7 @@
   {"n": 8, "say": "I put each shirt with each cap in the table.", "ask": "How many combinations are in the table?", "look_for": {"right": "6", "mistake": "Writes 5: adds 3 + 2."}},
   {"n": 9, "say": "I add 1 more cap, so each shirt gets 1 more.", "ask": "What is 3 × 3?", "look_for": {"right": "9", "mistake": "Writes 7: adds just 1 to 6."}},
   {"n": 10, "say": "Each flavor goes with each sauce.", "ask": "What is 4 × 2?", "look_for": {"right": "8", "mistake": "Writes 6: adds 4 + 2."}},
-  {"n": 11, "say": "Draw a line from each cup to each juice.", "ask": "How many lines come from each cup?", "look_for": {"right": "8", "mistake": "Writes 6: adds 2 + 4."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many lines come from each cup?", "look_for": {"right": "Lulwa: 8", "mistake": "Saad: adds. It does not multiply."}},
   {"n": 12, "say": "Fill every cell of the pizza table.", "ask": "What goes with thick?", "look_for": {"right": "thick + cheese, thick + olive, thick + corn · 6", "mistake": "Leaves the thick row empty and counts 3."}},
   {"n": 13, "say": "Mo says 3 rides and 5 games make 8 choices.", "ask": "How many choices go with the first ride?", "look_for": {"right": "False · 15", "mistake": "Circles True: adds 3 + 5."}},
   {"n": 14, "say": "There are 5 shirts and 2 shorts.", "ask": "How many shorts go with each shirt?", "look_for": {"right": "5 × 2 = 10", "mistake": "Writes 7: adds 5 + 2."}},

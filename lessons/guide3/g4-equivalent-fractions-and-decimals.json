@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "4 times 25 makes 100, so multiply the top by 25 too.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 3/4 as a decimal?",
    "look_for": {
-    "right": "75/100 = 0.75",
-    "mistake": "Writes 0.34: copies the digits."
+    "right": "Sara: 75/100 = 0.75",
+    "mistake": "Ali: copies the digits 3 and 4."
    }
   },
   {

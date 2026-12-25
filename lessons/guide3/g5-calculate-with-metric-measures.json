@@ -75,29 +75,29 @@
   },
   {
    "n": 9,
-   "say": "Find the mass of 4 packages, then change grams to kilograms.",
-   "ask": "What is 1,704 g in kg?",
-   "look_for": {
-    "right": "1,704 g = 1.704 kg.",
-    "mistake": "Writes 17.04 kg: divides 1,704 by 100, not 1,000."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Change 2 L to 2,000 mL first.",
-   "ask": "How much juice is in each glass?",
-   "look_for": {
-    "right": "2,000 − 200 = 1,800 mL. 1,800 ÷ 6 = 300 mL.",
-    "mistake": "Forgetting to subtract the 200 mL: 333 mL."
-   }
-  },
-  {
-   "n": 11,
    "say": "Change both amounts into mL first.",
    "ask": "How much water is left?",
    "look_for": {
     "right": "0.5 L = 500 mL. 1,000 − 250 − 500 = 250 mL.",
     "mistake": "Subtracting 0.5 from 750 and getting 749.5 mL."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Talk to your partner first. Who is right? Why?",
+   "ask": "How much juice is in each glass?",
+   "look_for": {
+    "right": "Hamad: 2,000 − 200 = 1,800 mL. 1,800 ÷ 6 = 300 mL.",
+    "mistake": "Aisha: forgets to subtract the 200 mL."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Find the mass of 4 packages, then change grams to kilograms.",
+   "ask": "What is 1,704 g in kg?",
+   "look_for": {
+    "right": "1,704 g = 1.704 kg.",
+    "mistake": "Writes 17.04 kg: divides 1,704 by 100, not 1,000."
    }
   },
   {

@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "× 1,000 moves the digits 3 places to the left.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 314 × 1,000?",
    "look_for": {
-    "right": "314,000",
-    "mistake": "Writes 31,400: moves the digits 2 places, not 3."
+    "right": "Noor: 314,000",
+    "mistake": "Majid: moves the digits only 2 places."
    }
   },
   {

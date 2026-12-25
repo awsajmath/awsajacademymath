@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Divide by 10, then by 2.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 260 ÷ 20?",
    "look_for": {
-    "right": "26, 13. 260 ÷ 20 = 13",
-    "mistake": "Writes 26: divides by 10 and forgets to divide by 2."
+    "right": "Aisha: 26, 13. 260 ÷ 20 = 13",
+    "mistake": "Majid: forgets to divide by 2."
    }
   },
   {

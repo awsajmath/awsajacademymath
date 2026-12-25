@@ -31,6 +31,7 @@
   "0f8e24371f": "Pattern first: say the 5s to 35 and point to each last digit. Ask, is 32 said?",
   "6e0a021597": "Fewer: color the 2s in the first row only (2, 4, 6, 8, 10). Ask, what do the 2s end in?",
   "9a32b3d7d1": "Smaller: count back in 2s from 8 first: 8, 6, 4, 2. Then from 28.",
-  "2c916a2354": "Fewer: fill 45, 50, 55 only. Then keep going to 70."
+  "2c916a2354": "Fewer: fill 45, 50, 55 only. Then keep going to 70.",
+  "6cc1a7a2eb": "Give the first step: 2, 4, 6, 8, 10 is said together. Student says only 2 more: 12."
  }
 }

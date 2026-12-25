@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The digits move 2 places to the right.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 43.4 ÷ 100?",
    "look_for": {
-    "right": "0.434",
-    "mistake": "Writes 4.34: moves the digits 1 place, not 2."
+    "right": "Saad: 0.434",
+    "mistake": "Noor: moves the digits only 1 place."
    }
   },
   {

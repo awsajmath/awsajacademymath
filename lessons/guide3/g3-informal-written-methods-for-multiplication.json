@@ -9,7 +9,7 @@
   {"n": 7, "say": "Break apart the number, multiply each part, then add the parts.", "ask": "How do we break apart 24?", "look_for": {"right": "24 = 20 + 4, then 20 × 3 and 4 × 3.", "mistake": "Multiplies only the ones and forgets the tens."}},
   {"n": 8, "say": "I make 3 groups of 24 with base 10.", "ask": "How many tens and ones in all?", "look_for": {"right": "24 × 3 = 60 + 12 = 72", "mistake": "Writes 6 + 12 = 18: counts 6 tens as 6."}},
   {"n": 9, "say": "I jump 30 for each ten in 42, then 6 more.", "ask": "Where does the last jump land?", "look_for": {"right": "126: 30 + 30 + 30 + 30 + 6", "mistake": "Makes 3 jumps of 30 and gets 96: uses the 3, not the 4 tens in 42."}},
-  {"n": 10, "say": "Let's make 4 groups of 23 with base 10.", "ask": "What are 8 tens worth?", "look_for": {"right": "23 × 4 = 80 + 12 = 92", "mistake": "Writes 8 + 12 = 20: counts 8 tens as 8."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What are 8 tens worth?", "look_for": {"right": "Omar: 23 × 4 = 80 + 12 = 92", "mistake": "Fatima: counts 8 tens as 8."}},
   {"n": 11, "say": "Class 4 jumps 60 for each ten in 34.", "ask": "How many jumps of 60?", "look_for": {"right": "204", "mistake": "Makes 4 jumps of 60: uses the ones digit, not 3 tens."}},
   {"n": 12, "say": "Let's check Amna's number line for 34 × 7.", "ask": "Is Amna correct?", "look_for": {"right": "No: 34 has 3 tens, so 3 jumps of 70, then 28: 238.", "mistake": "Says yes: does not count the tens in 34."}},
   {"n": 13, "say": "Use Saad's method: multiply the tens, then the ones.", "ask": "What is 20 × 6?", "look_for": {"right": "27 × 6 = 120 + 42 = 162", "mistake": "Writes 2 × 6 = 12 for the tens: forgets it is 20 × 6."}},

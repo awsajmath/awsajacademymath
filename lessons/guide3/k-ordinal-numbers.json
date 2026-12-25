@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: 1st, last, position.", "ask": "What does “1st” mean?", "look_for": {"right": "1st means first: at the front.", "mistake": "Circles 3 cubes for “3rd”."}},
   {"n": 8, "say": "Let's find the 3rd cube.", "ask": "Which cube is 3rd?", "look_for": {"right": "the yellow cube", "mistake": "Circles 3 cubes, not the 3rd one."}},
   {"n": 9, "say": "Let's find the last car.", "ask": "Which car is last?", "look_for": {"right": "the yellow car", "mistake": "Circles the red car at the front."}},
-  {"n": 10, "say": "Let's match words and numbers.", "ask": "Which ones match?", "look_for": {"right": "1st to first, 2nd to second, 3rd to third", "mistake": "Matches by place: 1st to second, the card beside it."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which ones match?", "look_for": {"right": "Hamad: 1st to first, 2nd to second, 3rd to third", "mistake": "Sara: matches the card just below."}},
   {"n": 11, "say": "Let's find the 4th shape.", "ask": "Which shape is 4th?", "look_for": {"right": "the star", "mistake": "Circles the heart (5th)."}},
   {"n": 12, "say": "Let's color the 5th cube.", "ask": "Which cube is 5th?", "look_for": {"right": "the 5th cube from the front", "mistake": "Colors 5 cubes, not the 5th one."}},
   {"n": 13, "say": "Let's take the red cube away.", "ask": "What position is the yellow cube now?", "look_for": {"right": "b) 2nd", "mistake": "Circles 3rd: forgets the red cube is gone."}},

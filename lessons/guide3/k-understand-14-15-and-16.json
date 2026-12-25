@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: ten, ones, whole.", "ask": "What does “ten” mean?", "look_for": {"right": "Ten means a full ten frame: 10 ones.", "mistake": "Writes 41 for 14: puts the ones first."}},
   {"n": 8, "say": "Let's build 14.", "ask": "How many ones are in 14?", "look_for": {"right": "4 ones", "mistake": "Writes 14: copies the whole number."}},
   {"n": 9, "say": "Let's count the beads.", "ask": "How many beads are there?", "look_for": {"right": "15", "mistake": "Writes 14 or 16: loses count after 10."}},
-  {"n": 10, "say": "Let's finish the sentence for 15.", "ask": "How many ones are in 15?", "look_for": {"right": "5 ones", "mistake": "Writes 15: counts the ten too."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many ones are in 15?", "look_for": {"right": "Talal: 5 ones", "mistake": "Reem: counts the ten as ones too."}},
   {"n": 11, "say": "Let's find the missing number.", "ask": "What is the missing number?", "look_for": {"right": "5", "mistake": "Writes 15: copies the whole."}},
   {"n": 12, "say": "Let's check Esraa's idea.", "ask": "Is Esraa right?", "look_for": {"right": "False. It is 14.", "mistake": "Says True: writes the ones first."}},
   {"n": 13, "say": "Let's fill a part-whole model.", "ask": "What goes in the box?", "look_for": {"right": "6", "mistake": "Writes 16 in the part: copies the whole."}},

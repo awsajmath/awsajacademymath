@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Look for the angle you can find in one step.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Which fact finds b first?",
    "look_for": {
-    "right": "a) angles on a straight line (b = 55°)",
-    "mistake": "Choosing the triangle fact before b is known."
+    "right": "Khalid: a) angles on a straight line (b = 55°)",
+    "mistake": "Reem: uses the triangle before b is known."
    }
   },
   {

@@ -9,7 +9,7 @@
   {"n": 7, "say": "Touch each face, run along each edge, and tap each vertex.", "ask": "What is an edge?", "look_for": {"right": "Where 2 faces meet.", "mistake": "Counting only the faces we can see."}},
   {"n": 8, "say": "Count the hidden faces at the back too.", "ask": "How many faces, edges and vertices does a cube have?", "look_for": {"right": "6 faces, 12 edges, 8 vertices", "mistake": "Says 3 faces: counts only the faces we can see."}},
   {"n": 9, "say": "Count the hidden faces at the back too.", "ask": "How many faces does the prism have?", "look_for": {"right": "6", "mistake": "Writes 3: counts only the faces we can see."}},
-  {"n": 10, "say": "A 3D shape is solid, not flat.", "ask": "What is shape A?", "look_for": {"right": "A cube, B sphere, C cylinder", "mistake": "Writing square for A."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is shape A?", "look_for": {"right": "Noor: A cube, B sphere, C cylinder", "mistake": "Majid: names 1 face, not the solid shape."}},
   {"n": 11, "say": "Count the base as a face too.", "ask": "How many faces does the pyramid have?", "look_for": {"right": "5 faces, 8 edges, 5 vertices", "mistake": "Forgetting the base."}},
   {"n": 12, "say": "A curved surface can roll.", "ask": "Which shapes have a curved surface?", "look_for": {"right": "B, C and E", "mistake": "Missing the cone."}},
   {"n": 13, "say": "Count the edges of the cube, the hidden ones too.", "ask": "Is Eman right?", "look_for": {"right": "False. A cube has 12 edges.", "mistake": "Circles True: counts only the 9 edges we can see."}},

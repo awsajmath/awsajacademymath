@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: double, the same and add.", "ask": "What does “double” mean?", "look_for": {"right": "Double means 2 groups the same, added.", "mistake": "Calls any 2 groups a double."}},
   {"n": 8, "say": "Let's double 5 on a ten frame.", "ask": "What is double 5?", "look_for": {"right": "Double 5 is 10. 5 + 5 = 10.", "mistake": "Writes 55: writes 5 twice, not 5 + 5."}},
   {"n": 9, "say": "Let's double 4: 2 rows of 4.", "ask": "What is double 4?", "look_for": {"right": "Double 4 is 8. (4 + 4 = 8)", "mistake": "Writes 44: writes 4 twice, not 4 + 4."}},
-  {"n": 10, "say": "Let's show 2 fingers and 2 fingers.", "ask": "What is double 2?", "look_for": {"right": "Double 2 is 4. (2 + 2 = 4)", "mistake": "Writes 2: counts one hand only."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is double 2?", "look_for": {"right": "Fatima: Double 2 is 4. (2 + 2 = 4)", "mistake": "Majid: counts one hand only."}},
   {"n": 11, "say": "Let's look at a domino with 3 and 4.", "ask": "Is it a double?", "look_for": {"right": "No. 3 and 4 are not the same.", "mistake": "Circles yes: sees 2 sides and calls it a double."}},
   {"n": 12, "say": "Badr says double 4 is 44.", "ask": "Is Badr right?", "look_for": {"right": "False. Double 4 is 8.", "mistake": "Circles True: thinks double means write the 4 twice."}},
   {"n": 13, "say": "Let's draw double 3.", "ask": "What is double 3?", "look_for": {"right": "Double 3 is 6.", "mistake": "Draws 4 below."}},

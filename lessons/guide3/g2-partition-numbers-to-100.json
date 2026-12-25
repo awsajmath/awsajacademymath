@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's split 53 into tens and ones.", "ask": "What is the 5 in 53 worth?", "look_for": {"right": "50", "mistake": "Says 5: reads the digit, not its value."}},
   {"n": 8, "say": "Let's count the rods and the cubes.", "ask": "What is 32 split into tens and ones?", "look_for": {"right": "30 and 2; 32 = 30 + 2", "mistake": "Writes 3 and 2: gives the digits, not 30 and 2."}},
   {"n": 9, "say": "Let's break 1 ten into 10 ones and count again.", "ask": "What is 53 = 40 + what?", "look_for": {"right": "13", "mistake": "Writing 3: the old ones."}},
-  {"n": 10, "say": "Let's count the tens, then the ones.", "ask": "What is 57 = 50 + what?", "look_for": {"right": "7 (57 = 50 + 7)", "mistake": "Writes 5: copies the tens digit, not the 7 ones."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 57 = 50 + what?", "look_for": {"right": "Jassim: 7 (57 = 50 + 7)", "mistake": "Fatima: copies the tens digit, not the ones."}},
   {"n": 11, "say": "Let's count the tens, then the ones.", "ask": "What are the two parts?", "look_for": {"right": "60 and 5", "mistake": "Writes 6 and 5: gives the digits, not 60 and 5."}},
   {"n": 12, "say": "Let's split 78 into tens and ones.", "ask": "What is the missing tens part?", "look_for": {"right": "70; 8", "mistake": "Writes 7: gives the tens digit, not 70."}},
   {"n": 13, "say": "Break 1 ten into 10 ones, then count the cubes.", "ask": "What is 34 = 20 + what?", "look_for": {"right": "14", "mistake": "Writes 4: forgets the 10 ones from the broken ten."}},

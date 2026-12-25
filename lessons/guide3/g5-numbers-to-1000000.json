@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Read the thousands group, then the ones group.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is the number?",
    "look_for": {
-    "right": "326,158",
-    "mistake": "Writes 158,326: reads the ones group first."
+    "right": "Yousef: 326,158",
+    "mistake": "Fatima: writes the ones group first."
    }
   },
   {

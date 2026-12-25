@@ -9,7 +9,7 @@
   {"n": 7, "say": "A model puts each thing in the same place.", "ask": "Where is the cow?", "look_for": {"right": "The cow is next to the tree.", "mistake": "Puts things anywhere on the model."}},
   {"n": 8, "say": "I look at the farm map.", "ask": "What can you see on the map?", "look_for": {"right": "A tree, cow, fence, ducks in a pond and a sheep.", "mistake": "Names things but does not point to where."}},
   {"n": 9, "say": "I use the map to place the cow.", "ask": "Where does the cow go?", "look_for": {"right": "At the top, next to the tree.", "mistake": "Puts the cow below the fence, in an empty circle."}},
-  {"n": 10, "say": "Let's find the ducks on the map.", "ask": "Where are the ducks?", "look_for": {"right": "In the pond. The ducks are in the pond.", "mistake": "Says there, with no place word."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Where are the ducks?", "look_for": {"right": "Nasser: In the pond. The ducks are in the pond.", "mistake": "Sara: uses the wrong place word."}},
   {"n": 11, "say": "Let's put the sheep on the model.", "ask": "What is the sheep next to?", "look_for": {"right": "At the bottom, next to the pond.", "mistake": "Puts the sheep next to the cow."}},
   {"n": 12, "say": "Compare the model and the map.", "ask": "Does the model match the map?", "look_for": {"right": "No. The cow and the sheep are in the wrong places.", "mistake": "Says yes because the same animals are there."}},
   {"n": 13, "say": "Build a park model from the map.", "ask": "Where do the swings go?", "look_for": {"right": "The swings, the tree and the pond in the same places.", "mistake": "Builds a park without looking at the map."}},

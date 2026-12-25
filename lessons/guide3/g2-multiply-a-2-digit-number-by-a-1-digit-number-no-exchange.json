@@ -9,7 +9,7 @@
   {"n": 7, "say": "Multiply the ones, multiply the tens, then add the 2 parts.", "ask": "What is 2 × 20?", "look_for": {"right": "40", "mistake": "Says 4: does 2 × 2 and forgets the 2 is 2 tens."}},
   {"n": 8, "say": "3 tens times 3 is 9 tens.", "ask": "What is 3 × 30?", "look_for": {"right": "90", "mistake": "Writes 9: does 3 × 3 and forgets the tens."}},
   {"n": 9, "say": "2 × 4 is 8, and 2 × 20 is 40.", "ask": "What is 24 × 2?", "look_for": {"right": "8; 40; 48", "mistake": "Writes 12: adds 8 + 4 instead of 8 + 40."}},
-  {"n": 10, "say": "Multiply the ones, then the tens, then add.", "ask": "What is 31 × 3?", "look_for": {"right": "3; 90; 93", "mistake": "Writes 33: multiplies only the ones and keeps the 3 tens."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 31 × 3?", "look_for": {"right": "Fatima: 3; 90; 93", "mistake": "Nasser: does not multiply the tens."}},
   {"n": 11, "say": "Multiply the ones, then the tens, then add.", "ask": "What is 22 × 4?", "look_for": {"right": "8; 80; 88", "mistake": "Writes 16: adds 8 + 8 and forgets the second 8 is 8 tens."}},
   {"n": 12, "say": "Let's check Dawood: multiply the ones, then the tens.", "ask": "Is Dawood right?", "look_for": {"right": "False. 8 + 60 = 68.", "mistake": "Circles True: adds 8 + 6 like Dawood and forgets the 6 tens."}},
   {"n": 13, "say": "Start at the first star and go as far as you can.", "ask": "What is 32 × 3?", "look_for": {"right": "6; 90; 96", "mistake": "Writes 9 for 3 × 30: forgets the 3 is 3 tens."}},

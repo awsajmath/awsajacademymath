@@ -10,7 +10,7 @@
   {"n": 8, "say": "I add each letter: 50 + 10 + 10 + 5 + 1.", "ask": "What is LXXVI?", "look_for": {"right": "76", "mistake": "Writes 74: reads VI as 4."}},
   {"n": 9, "say": "X before L means 50 − 10.", "ask": "What is XL?", "look_for": {"right": "XL = 40 · VI = 6 · XLVI = 46", "mistake": "Writes 66: adds the X instead of subtracting."}},
   {"n": 10, "say": "I split 94 into 90 and 4.", "ask": "How do we write 90?", "look_for": {"right": "90 = XC, 4 = IV, so 94 = XCIV", "mistake": "Writes LXXXXIIII: repeats letters 4 times."}},
-  {"n": 11, "say": "Let's write the value of each letter.", "ask": "What is L worth?", "look_for": {"right": "I = 1 · V = 5 · X = 10 · L = 50 · C = 100", "mistake": "Says L is 100: mixes up L and C."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is L worth?", "look_for": {"right": "Amna: I = 1 · V = 5 · X = 10 · L = 50 · C = 100", "mistake": "Saad: mixes up L and C."}},
   {"n": 12, "say": "Let's split 59 into 50 and 9.", "ask": "How do we write 9?", "look_for": {"right": "LIX · 95", "mistake": "Writes LVIIII for 59: does not use IX."}},
   {"n": 13, "say": "XLI is 41, so let's add 2.", "ask": "What is 41 + 2?", "look_for": {"right": "XLIII (43)", "mistake": "Writes XLII: adds only 1."}},
   {"n": 14, "say": "Maha says VI + IV = X.", "ask": "Is Maha correct?", "look_for": {"right": "Yes: VI = 6, IV = 4, and 6 + 4 = 10 = X.", "mistake": "Says no: reads IV as 6."}},

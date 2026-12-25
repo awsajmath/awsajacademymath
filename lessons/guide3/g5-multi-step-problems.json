@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Change both to twentieths.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How much does Noor drink in all?",
    "look_for": {
-    "right": "1/5 + 3/4 = 4/20 + 15/20 = 19/20 cup",
-    "mistake": "Writes 4/9 cup: adds the tops and adds the bottoms."
+    "right": "Omar: 1/5 + 3/4 = 4/20 + 15/20 = 19/20 cup",
+    "mistake": "Sara: adds the tops and adds the bottoms."
    }
   },
   {

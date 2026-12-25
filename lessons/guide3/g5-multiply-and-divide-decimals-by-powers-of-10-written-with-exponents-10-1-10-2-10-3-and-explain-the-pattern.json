@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count the zeros in each number.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 1,000 as a power of 10?",
    "look_for": {
-    "right": "10², 10³, 10¹",
-    "mistake": "Writing 10² for 1,000."
+    "right": "Talal: 10², 10³, 10¹",
+    "mistake": "Sara: writes 2 zeros, not 3."
    }
   },
   {

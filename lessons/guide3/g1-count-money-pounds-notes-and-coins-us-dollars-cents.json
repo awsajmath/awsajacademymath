@@ -9,7 +9,7 @@
   {"n": 7, "say": "Count the value, and start with the note worth the most.", "ask": "How much are QR 10, QR 5 and QR 1?", "look_for": {"right": "QR 16. 10, 15, 16.", "mistake": "Says QR 3, counting the notes."}},
   {"n": 8, "say": "Count the value, not the notes.", "ask": "How much are 4 notes of QR 5?", "look_for": {"right": "QR 20", "mistake": "Writes QR 4, counting the notes."}},
   {"n": 9, "say": "Start with the note worth the most.", "ask": "Which note is worth the most?", "look_for": {"right": "QR 36", "mistake": "Writes QR 5: counts the notes, not their value."}},
-  {"n": 10, "say": "Count the value of each note.", "ask": "What is each note worth?", "look_for": {"right": "QR 30", "mistake": "Writes QR 3: counts the notes, not their value."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is each note worth?", "look_for": {"right": "Sara: QR 30", "mistake": "Talal: counts the notes, not their value."}},
   {"n": 11, "say": "Start with the note worth the most.", "ask": "Which note is worth the most?", "look_for": {"right": "QR 77", "mistake": "Starts with small notes and loses count."}},
   {"n": 12, "say": "Count on from QR 50.", "ask": "What is QR 50 + QR 10?", "look_for": {"right": "QR 71", "mistake": "Writes QR 5, counting the notes."}},
   {"n": 13, "say": "Count the value of both sets.", "ask": "What are 2 notes of QR 10 worth?", "look_for": {"right": "True. Both are QR 20.", "mistake": "Says False because 4 notes is more than 2."}},

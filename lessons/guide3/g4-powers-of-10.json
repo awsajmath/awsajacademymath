@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "× 100 moves every digit 2 places left.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 100 times the size of 361?",
    "look_for": {
-    "right": "36,100",
-    "mistake": "Writes 3,610: moves only 1 place."
+    "right": "Noor: 36,100",
+    "mistake": "Omar: moves the digits only 1 place."
    }
   },
   {

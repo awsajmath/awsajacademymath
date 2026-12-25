@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Pick one corner of A and find the same corner on B.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How far does one corner of A move to the same corner of B?",
    "look_for": {
-    "right": "No. Saad counted the gap. Corresponding vertices: 4 squares right and 4 squares up.",
-    "mistake": "Saying Yes: counts the gap between the shapes."
+    "right": "Khalid: No. Saad counted the gap. Corresponding vertices: 4 squares right and 4 squares up.",
+    "mistake": "Hessa: counts the gap between the shapes."
    }
   },
   {

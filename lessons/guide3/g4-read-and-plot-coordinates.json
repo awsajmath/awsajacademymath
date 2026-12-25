@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Every point on this line has the same y-coordinate.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What are 2 more points on the line?",
    "look_for": {
-    "right": "Any (x, 4), for example (7, 4) and (9, 4).",
-    "mistake": "Writes (4, 7): swaps x and y."
+    "right": "Sara: Any (x, 4), for example (7, 4) and (9, 4).",
+    "mistake": "Hamad: swaps x and y."
    }
   },
   {

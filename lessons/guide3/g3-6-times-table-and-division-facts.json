@@ -9,7 +9,7 @@
   {"n": 7, "say": "Count in 6s, and use each fact to divide.", "ask": "If 6 × 7 = 42, what is 42 ÷ 6?", "look_for": {"right": "7, because ÷ undoes ×.", "mistake": "Says 6: gives back the 6, not the other factor."}},
   {"n": 8, "say": "I count in 6s and shade each number.", "ask": "Are the shaded numbers odd or even?", "look_for": {"right": "They are all even.", "mistake": "Shades 13: counts on 7, not 6."}},
   {"n": 9, "say": "6 is double 3, so I double the 3s fact.", "ask": "What is double 12?", "look_for": {"right": "24", "mistake": "Writes 15: adds 3 to 12 instead of doubling."}},
-  {"n": 10, "say": "Let's count back in 6s from 60.", "ask": "What is 6 less than 54?", "look_for": {"right": "48, 42, 30", "mistake": "Writes 44: takes away 10, not 6."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 6 less than 54?", "look_for": {"right": "Hamad: 48, 42, 30", "mistake": "Dana: takes away 10, not 6."}},
   {"n": 11, "say": "We know 6 × 7 = 42.", "ask": "What is 42 ÷ 6?", "look_for": {"right": "7; 6", "mistake": "Writes 42 ÷ 6 = 6: copies the divisor."}},
   {"n": 12, "say": "Check each fact with the 6s count.", "ask": "Is 32 in the 6s count?", "look_for": {"right": "False (it is 36); True", "mistake": "Circles True for 6 × 6 = 32: does not count on to 36."}},
   {"n": 13, "say": "Sort each number: a multiple of 6 or not.", "ask": "Is 20 in the 6s count?", "look_for": {"right": "Multiple of 6: 18, 36, 6. Not: 15, 20, 63.", "mistake": "Puts 20 with the multiples because it is even."}},

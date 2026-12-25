@@ -9,7 +9,7 @@
   {"n": 7, "say": "To add 20, add 2 tens, and the ones stay the same.", "ask": "What is 42 + 20?", "look_for": {"right": "62. 4 tens and 2 tens make 6 tens, and the 2 ones stay.", "mistake": "Writes 44, adding 2 ones instead of 2 tens."}},
   {"n": 8, "say": "To add 20, we add 2 rods.", "ask": "How many rods do we add?", "look_for": {"right": "6 tens and 2 ones · 42 + 20 = 62", "mistake": "Adds 2 cubes and writes 44."}},
   {"n": 9, "say": "To take away 20, take away 2 rods.", "ask": "How many tens are left?", "look_for": {"right": "take away 2 tens · 42 − 20 = 22", "mistake": "Takes away 2 cubes and writes 40."}},
-  {"n": 10, "say": "Count the tens and ones at the end of each one.", "ask": "What is 93 − 30?", "look_for": {"right": "63 · 63. Both end with 6 tens and 3 ones.", "mistake": "Writes 90, taking 3 from the ones."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 93 − 30?", "look_for": {"right": "Talal: 63 · 63. Both end with 6 tens and 3 ones.", "mistake": "Sara: takes 3 from the ones."}},
   {"n": 11, "say": "Do the ones first, then the tens.", "ask": "What is 6 tens take away 4 tens?", "look_for": {"right": "60 − 40 = 20 · 80 − 30 = 50", "mistake": "Writes 2 for 60 − 40, forgetting the zero."}},
   {"n": 12, "say": "50 is 5 tens, so make 5 jumps of 10.", "ask": "How many jumps of 10 make 50?", "look_for": {"right": "33, 43, 53, 63, 73 · 23 + 50 = 73", "mistake": "Writes 28, adding 5 ones."}},
   {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "What is 90 − 60?", "look_for": {"right": "90 − 60 = 30 · 75 − 30 = 45", "mistake": "Writes 72 for 75 − 30, taking 3 from the ones."}},

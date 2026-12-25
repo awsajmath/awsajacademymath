@@ -9,7 +9,7 @@
   {"n": 7, "say": "To make a double, make the same again.", "ask": "What is a row?", "look_for": {"right": "A line going across.", "mistake": "Points down a column: thinks a row goes up and down."}},
   {"n": 8, "say": "I rolled 4, and I make the double.", "ask": "What is double 4?", "look_for": {"right": "I rolled 4. Double 4 is 8.", "mistake": "Puts 5 blue counters: counts one dot twice."}},
   {"n": 9, "say": "I rolled 1, and I make the double.", "ask": "What is double 1?", "look_for": {"right": "I rolled 1. Double 1 is 2.", "mistake": "Says double 1 is 1."}},
-  {"n": 10, "say": "Let's make double 4.", "ask": "How many more in the bottom row?", "look_for": {"right": "2 more in the bottom row: 4 and 4.", "mistake": "Puts 4 more blue: does not count the 2 there."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many more in the bottom row?", "look_for": {"right": "Saad: 2 more in the bottom row: 4 and 4.", "mistake": "Lulwa: does not count the 2 blue there."}},
   {"n": 11, "say": "Let's make double 3.", "ask": "What is double 3?", "look_for": {"right": "I have made double 3. Double 3 is 6.", "mistake": "Says double 3 is 3: counts only the new row."}},
   {"n": 12, "say": "Make double 2 on your frame.", "ask": "What is double 2?", "look_for": {"right": "I have made double 2. Double 2 is 4.", "mistake": "Puts the blue counters in the top row too."}},
   {"n": 13, "say": "Let's make double 5.", "ask": "What is double 5?", "look_for": {"right": "I have made double 5. Double 5 is 10.", "mistake": "Says 9: skips a counter when counting."}},

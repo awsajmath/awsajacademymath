@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Divide each digit by 3 with me.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How many 3s are in 9 thousands?",
    "look_for": {
-    "right": "3,123",
-    "mistake": "Writing 3,122: miscounts the last 3s."
+    "right": "Saad: 3,123",
+    "mistake": "Hessa: miscounts the 3s in the last 9."
    }
   },
   {

@@ -26,6 +26,7 @@
   "cb199299d1": "*Halfway* / rounds up. | QR 6 and 50 dh / rounds to [QR 7]. / It is [false].",
   "a0256c7c90": "*Halfway* / rounds up. / Before halfway rounds down. | I circle [QR 3 and 60 dh] / and [QR 4 and 45 dh].",
   "dc3d9b4e94": "I *round* the price, / then subtract. | The bag is about QR [9]. / 20 − [9] = [11]. / The change is about [QR 11].",
-  "7b836029fa": "I find the ends / and *halfway*. | 80 dh is [past] 50 dh. / QR 7 and 80 dh / is about [QR 8]."
+  "7b836029fa": "I find the ends / and *halfway*. | 80 dh is [past] 50 dh. / QR 7 and 80 dh / is about [QR 8].",
+  "4a2f3bb117": "I find the ends / and *halfway*. / Halfway is QR 8 and 50 dh. | 49 dh is before 50 dh. / It is about [QR 8]."
  }
 }

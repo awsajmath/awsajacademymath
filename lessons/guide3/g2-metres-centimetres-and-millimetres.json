@@ -10,7 +10,7 @@
   {"n": 8, "say": "A crayon is small but not tiny, so we use cm.", "ask": "What is the best unit for the crayon?", "look_for": {"right": "cm", "mistake": "Circling mm because it is small."}},
   {"n": 9, "say": "1 m is 100 cm, so it is longer.", "ask": "Which sign goes between 1 m and 1 cm?", "look_for": {"right": ">", "mistake": "Writing = because the number is the same."}},
   {"n": 10, "say": "7 cm is 70 mm, and 70 is more than 65.", "ask": "Which length is longer?", "look_for": {"right": "70 mm, so 7 cm is longer", "mistake": "Circling 65 mm because 65 > 7."}},
-  {"n": 11, "say": "A football field is very long.", "ask": "What is the best unit for the field?", "look_for": {"right": "m", "mistake": "Circles cm: does not see the field is far longer than a ruler."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the best unit for the field?", "look_for": {"right": "Lulwa: m", "mistake": "Talal: picks a unit that is too small."}},
   {"n": 12, "say": "An ant is tiny.", "ask": "What is the best unit for the ant?", "look_for": {"right": "mm", "mistake": "Circles cm: does not see the ant is shorter than 1 cm."}},
   {"n": 13, "say": "Count the small mm marks in 1 cm on a ruler.", "ask": "How many cm is 10 mm?", "look_for": {"right": "1", "mistake": "Writes 10: copies the mm number and does not change the unit."}},
   {"n": 14, "say": "Change 4 cm into mm, then compare.", "ask": "Which animal is longer?", "look_for": {"right": "40 mm, so the worm is longer", "mistake": "Circling the beetle because 6 > 4."}},

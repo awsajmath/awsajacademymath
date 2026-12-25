@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "5 palm trees is 1 part of the circle.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How many trees are there altogether?",
    "look_for": {
-    "right": "30",
-    "mistake": "Writes 5: gives the palm part, not all 6 parts (6 × 5)."
+    "right": "Mariam: 30",
+    "mistake": "Ali: counts 3 colors, not 6 equal parts."
    }
   },
   {

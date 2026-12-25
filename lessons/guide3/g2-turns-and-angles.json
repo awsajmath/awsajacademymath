@@ -9,7 +9,7 @@
   {"n": 7, "say": "Say the size of the turn, then the direction.", "ask": "What turn does the arrow make?", "look_for": {"right": "A quarter turn clockwise, from N to E.", "mistake": "Mixes up clockwise and counterclockwise."}},
   {"n": 8, "say": "N to E is one quarter, the way clock hands go.", "ask": "Which turn is it?", "look_for": {"right": "a) quarter turn clockwise", "mistake": "Circles b): thinks the turn goes the other way."}},
   {"n": 9, "say": "Counterclockwise goes against the clock hands.", "ask": "Where does Ali face now?", "look_for": {"right": "b) W", "mistake": "Circles E: turns clockwise."}},
-  {"n": 10, "say": "A half turn is 2 quarter turns.", "ask": "Where does the arrow face now?", "look_for": {"right": "S", "mistake": "Says E: makes only a quarter turn."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Where does the arrow face now?", "look_for": {"right": "Saad: S", "mistake": "Dana: makes only a quarter turn."}},
   {"n": 11, "say": "Look at how far the hand goes around the clock.", "ask": "Which turn is it?", "look_for": {"right": "a) quarter turn clockwise", "mistake": "Circles b): thinks the hand turns the other way."}},
   {"n": 12, "say": "Turn half each way and see where you face.", "ask": "Is Wafa right?", "look_for": {"right": "Yes. Both turns end facing the opposite way.", "mistake": "Says no: thinks the direction changes the end."}},
   {"n": 13, "say": "Clockwise goes the same way as the clock hands.", "ask": "Which turn does the arrow make?", "look_for": {"right": "a) quarter turn clockwise", "mistake": "Circles b): mixes up clockwise and counterclockwise."}},

@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "5 − 8 does not work, so exchange 1 one.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 7.5 − 2.8?",
    "look_for": {
-    "right": "4.7",
-    "mistake": "Writes 5.3: takes the top from the bottom."
+    "right": "Majid: 4.7",
+    "mistake": "Hessa: takes the top from the bottom."
    }
   },
   {

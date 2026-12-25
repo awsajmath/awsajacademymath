@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Link 4 and 12 in 2 ways.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "12 is how many more than 4?",
    "look_for": {
-    "right": "8 and 3",
-    "mistake": "Writing 3 for \"more than\"."
+    "right": "Nasser: 8 and 3",
+    "mistake": "Mariam: mixes up \"more than\" and \"times\"."
    }
   },
   {

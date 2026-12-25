@@ -9,7 +9,7 @@
   {"n": 7, "say": "Count the ones that went.", "ask": "How do we find how many went?", "look_for": {"right": "Count the empty ones that were taken away.", "mistake": "Counts the ones still there."}},
   {"n": 8, "say": "First Ali had 10 shells; now there are 5.", "ask": "How many were taken away?", "look_for": {"right": "5. 5 shells were taken away.", "mistake": "Says 10: says the first number, not the ones that went."}},
   {"n": 9, "say": "Sara had 8 pieces of fruit; now there are 3.", "ask": "How many were taken away?", "look_for": {"right": "5. 5 were taken away.", "mistake": "Says 3: that is how many are left."}},
-  {"n": 10, "say": "First 6 cubes, now 4.", "ask": "How many were taken away?", "look_for": {"right": "2", "mistake": "Says 4: that is how many now."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many were taken away?", "look_for": {"right": "Sara: 2", "mistake": "Rashid: says how many are left."}},
   {"n": 11, "say": "First 9, now 7.", "ask": "How many were taken away?", "look_for": {"right": "2", "mistake": "Says 7: that is how many now."}},
   {"n": 12, "say": "First 8 children at the station, now 5.", "ask": "How many got on the train?", "look_for": {"right": "3 got on the train.", "mistake": "Says 5: those are still at the station."}},
   {"n": 13, "say": "First 4 ducks, now 1.", "ask": "How many swam away?", "look_for": {"right": "3 swam away.", "mistake": "Says 1: that duck is still here."}},

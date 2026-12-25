@@ -9,7 +9,7 @@
   {"n": 7, "say": "Small shapes fit together with no gaps.", "ask": "What does fit mean?", "look_for": {"right": "The edges meet, with no gaps.", "mistake": "Thinks shapes can overlap."}},
   {"n": 8, "say": "I make the triangle.", "ask": "How many pieces?", "look_for": {"right": "2 pieces: I used 2 shapes to make a triangle.", "mistake": "Says 1: sees one big triangle, not the pieces."}},
   {"n": 9, "say": "I make the same triangle a new way.", "ask": "How many pieces now?", "look_for": {"right": "3 pieces: 2 green triangles and a blue rhombus.", "mistake": "Thinks it is a new shape."}},
-  {"n": 10, "say": "Let's make the triangle with 4 pieces.", "ask": "Which way does the middle piece point?", "look_for": {"right": "4 green triangles (one points down).", "mistake": "Says 3: misses the middle triangle."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which way does the middle piece point?", "look_for": {"right": "Lulwa: 4 green triangles (one points down).", "mistake": "Majid: misses the middle triangle."}},
   {"n": 11, "say": "Let's make a bigger triangle.", "ask": "How many pieces did you use?", "look_for": {"right": "A hexagon and 3 triangles: 4 pieces.", "mistake": "Makes a different shape, not a triangle."}},
   {"n": 12, "say": "Let's make a hexagon with 2 shapes.", "ask": "Which 2 shapes make it?", "look_for": {"right": "2 red shapes: I used 2 shapes to make a hexagon.", "mistake": "Leaves a gap between the 2 red shapes."}},
   {"n": 13, "say": "Let's make the hexagon a new way.", "ask": "How many pieces did you use?", "look_for": {"right": "3 blue shapes, or 6 green triangles.", "mistake": "Leaves gaps between the triangles."}},

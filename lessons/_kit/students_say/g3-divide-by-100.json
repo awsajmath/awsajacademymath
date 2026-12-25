@@ -25,6 +25,7 @@
   "8fa4e23f9c": "÷ 100: every digit / moves *2 places right*. | 2,500 ÷ 100 = [25].",
   "b2f6501675": "Multiply *undoes* divide. / Divide undoes multiply. | 52 × 100 = [5,200]. / 1,800 ÷ 100 = [18].",
   "043e739902": "1 gem is 100 points. / I *divide by 100*, / then add. | 4,300 ÷ 100 = [43]. / 800 ÷ 100 = [8]. / [43] + [8] = [51] gems.",
-  "d1d7369644": "Divide *undoes* multiply. | 1,900 ÷ 100 = [19]. / Hamad is [not right]."
+  "d1d7369644": "Divide *undoes* multiply. | 1,900 ÷ 100 = [19]. / Hamad is [not right].",
+  "a5c87524b4": "Boxes of 100: / I count the *hundreds*. | 900 ÷ 100 = [9]. / [9] boxes."
  }
 }

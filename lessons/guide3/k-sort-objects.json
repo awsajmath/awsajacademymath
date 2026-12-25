@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: sort, group and rule.", "ask": "What does “sort” mean?", "look_for": {"right": "Sort means put the same things together.", "mistake": "Mixes 2 rules: sorts some by color, some by shape."}},
   {"n": 8, "say": "Let's look at how the cubes are sorted.", "ask": "What is the rule?", "look_for": {"right": "color (red cubes and yellow cubes)", "mistake": "Circles shape: all the cubes are the same shape."}},
   {"n": 9, "say": "Let's find another way to sort the fruit.", "ask": "Which is another way to sort?", "look_for": {"right": "color (red: 2 red apples; green: 2 green apples and 2 pears)", "mistake": "Circles size: but all the fruit are the same size."}},
-  {"n": 10, "say": "Let's look at the shapes in each hoop.", "ask": "What is the rule?", "look_for": {"right": "shape (circles and triangles)", "mistake": "Circles color: does not look at the shapes."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the rule?", "look_for": {"right": "Lulwa: shape (circles and triangles)", "mistake": "Rashid: does not look at the shapes."}},
   {"n": 11, "say": "Let's circle each group.", "ask": "What are the 2 groups?", "look_for": {"right": "a ring around the 3 cars, a ring around the 4 balls", "mistake": "Draws one big ring around all: does not sort."}},
   {"n": 12, "say": "Let's find the rule for the shapes.", "ask": "What is the rule?", "look_for": {"right": "shape (squares, triangles, rectangles)", "mistake": "Circles color: does not look at the shapes."}},
   {"n": 13, "say": "Let's draw each shape in its group.", "ask": "Can you draw each shape in its group?", "look_for": {"right": "3 blue circles, 3 blue triangles, 2 red circles", "mistake": "Puts red circles with blue circles."}},

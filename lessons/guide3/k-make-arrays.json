@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: row, column and array.", "ask": "What does “row” mean?", "look_for": {"right": "A row goes across.", "mistake": "Mixes rows and columns."}},
   {"n": 8, "say": "Let's loop the rows of stars.", "ask": "How many rows are there?", "look_for": {"right": "3 rows of 5. 15 in all.", "mistake": "Says 5 rows: counts the columns."}},
   {"n": 9, "say": "Let's loop the columns.", "ask": "How many columns are there?", "look_for": {"right": "5 columns of 3. 15 in all.", "mistake": "Says 3 columns: counts the rows."}},
-  {"n": 10, "say": "Let's loop each column of apples.", "ask": "How many columns are there?", "look_for": {"right": "4 columns (of 3)", "mistake": "Writes 3: counts the rows."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many columns are there?", "look_for": {"right": "Noor: 4 columns (of 3)", "mistake": "Talal: counts the rows."}},
   {"n": 11, "say": "Let's decide if it is an array.", "ask": "Is it an array?", "look_for": {"right": "No. The rows are not equal (5 and 4).", "mistake": "Circles Yes: does not check the rows are equal."}},
   {"n": 12, "say": "Let's draw an array for the birds.", "ask": "Can you draw the array?", "look_for": {"right": "5 rows of 2 (or 2 rows of 5). 10 in all.", "mistake": "Draws 2 rows of 2."}},
   {"n": 13, "say": "Turn to page 4 and start at the star.", "ask": "How many rows of candies are there?", "look_for": {"right": "3 rows (of 4)", "mistake": "Writes 4 (the columns)."}},

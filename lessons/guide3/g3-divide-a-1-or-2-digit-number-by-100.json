@@ -9,7 +9,7 @@
   {"n": 7, "say": "Dividing by 100 is dividing by 10 two times.", "ask": "How many places do the digits move?", "look_for": {"right": "2 places to the right.", "mistake": "Moves the digits only 1 place."}},
   {"n": 8, "say": "I divide 8 by 10, then by 10 again.", "ask": "What is 0.8 ÷ 10?", "look_for": {"right": "8 ÷ 100 = 0.08", "mistake": "Stops at 0.8: divides by 10 only once."}},
   {"n": 9, "say": "The 3 tens become 3 tenths, and the 2 ones become 2 hundredths.", "ask": "Where does the 2 go?", "look_for": {"right": "0.32", "mistake": "Writes 3.2: moves the digits only 1 place."}},
-  {"n": 10, "say": "Ahmed says 48 ÷ 100 = 40.08.", "ask": "Did Ahmed move every digit?", "look_for": {"right": "No, every digit moves 2 places: 0.48", "mistake": "Says yes: moves only the 8."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Did Ahmed move every digit?", "look_for": {"right": "Hamad: No, every digit moves 2 places: 0.48", "mistake": "Mariam: moves only the 8."}},
   {"n": 11, "say": "Move the 9 two places to the right.", "ask": "Where do the 9 tens go?", "look_for": {"right": "0.9 (0.90)", "mistake": "Writes 9: divides by 10, not 100."}},
   {"n": 12, "say": "In this problem we find 5 ÷ 100 on the chart.", "ask": "What is 5 ÷ 100?", "look_for": {"right": "0.05", "mistake": "Writes 0.5."}},
   {"n": 13, "say": "In this problem we find the missing numbers.", "ask": "What is 29 ÷ 100?", "look_for": {"right": "50 and 29", "mistake": "Writes 5."}},

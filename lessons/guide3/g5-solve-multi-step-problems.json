@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Find the length of one tile first.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 40 ÷ 5?",
    "look_for": {
-    "right": "40 ÷ 5 = 8 cm long · 4 m = 400 cm · 400 ÷ 8 = 50 tiles",
-    "mistake": "Uses 4 m as 4 cm."
+    "right": "Rashid: 40 ÷ 5 = 8 cm long · 4 m = 400 cm · 400 ÷ 8 = 50 tiles",
+    "mistake": "Sara: changes meters to cm the wrong way."
    }
   },
   {

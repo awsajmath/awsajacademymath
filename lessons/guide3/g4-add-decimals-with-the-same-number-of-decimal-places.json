@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "7 and 8 hundredths make 15, so exchange 10 hundredths for 1 tenth.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 5.67 + 2.58?",
    "look_for": {
-    "right": "8.25",
-    "mistake": "Writes 7.1115: does not exchange."
+    "right": "Jassim: 8.25",
+    "mistake": "Dana: does not exchange."
    }
   },
   {

@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Find the pairs that make 18.",
-   "ask": "What are the factors of 18?",
+   "say": "Look at 3.5. Can a factor be a decimal?",
+   "ask": "Is 3.5 a factor of 21?",
    "look_for": {
-    "right": "1, 2, 3, 6, 9, 18",
-    "mistake": "Missing 2 and 9."
+    "right": "No. Factors are whole numbers. The factors of 21 are 1, 3, 7 and 21.",
+    "mistake": "Circles Yes: 3.5 × 6 = 21 is true, but 3.5 is not a whole number."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Complete the pairs for 20.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What are the factors of 20?",
    "look_for": {
-    "right": "2 × 10, 4 × 5. Factors: 1, 2, 4, 5, 10, 20.",
-    "mistake": "Writes 3 as a factor: 20 ÷ 3 leaves 2 over."
+    "right": "Lulwa: 2 × 10, 4 × 5. Factors: 1, 2, 4, 5, 10, 20.",
+    "mistake": "Hamad: writes 3 as a factor of 20."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Look at 3.5. Can a factor be a decimal?",
-   "ask": "Is 3.5 a factor of 21?",
+   "say": "Find the pairs that make 18.",
+   "ask": "What are the factors of 18?",
    "look_for": {
-    "right": "No. Factors are whole numbers. The factors of 21 are 1, 3, 7 and 21.",
-    "mistake": "Circles Yes: 3.5 × 6 = 21 is true, but 3.5 is not a whole number."
+    "right": "1, 2, 3, 6, 9, 18",
+    "mistake": "Missing 2 and 9."
    }
   },
   {

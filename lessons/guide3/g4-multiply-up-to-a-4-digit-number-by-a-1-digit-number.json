@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Keep the 0 in the ones.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 2,420 × 4?",
    "look_for": {
-    "right": "9,680",
-    "mistake": "Writes 968: drops the 0."
+    "right": "Aisha: 9,680",
+    "mistake": "Rashid: drops the 0 in the ones."
    }
   },
   {

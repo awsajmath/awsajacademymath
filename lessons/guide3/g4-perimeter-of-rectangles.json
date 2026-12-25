@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Label the 2 missing sides, then add all 4.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is the perimeter?",
    "look_for": {
-    "right": "24 cm",
-    "mistake": "Writes 12: adds only 10 + 2."
+    "right": "Omar: 24 cm",
+    "mistake": "Hessa: adds only 2 sides."
    }
   },
   {

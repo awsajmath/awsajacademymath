@@ -8,9 +8,9 @@
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "Which side of the balance went down?", "look_for": {"right": "5: melon · 6: 1 kg · 7: >", "mistake": "Circles the apple for 5: thinks the side that goes up is heavier."}},
   {"n": 7, "say": "Look at the unit first: kilograms are heavier than grams.", "ask": "Which is heavier, 5 g or 5 kg?", "look_for": {"right": "5 kg is heavier than 5 g: kilograms are heavier.", "mistake": "Says they are the same: looks only at the number 5."}},
   {"n": 8, "say": "The side that goes down is heavier.", "ask": "Is the book heavier or lighter than the can?", "look_for": {"right": "heavier", "mistake": "Circles lighter: thinks the side that goes down is lighter."}},
-  {"n": 9, "say": "The units are the same, so I compare the numbers.", "ask": "Which sign goes between 3 kg and 6 kg?", "look_for": {"right": "3 kg < 6 kg", "mistake": "Writes >: points the open side at 3 kg, the lighter mass."}},
+  {"n": 9, "say": "The kilograms are the same, so compare the grams.", "ask": "Which is heavier, 2 kg 400 g or 2 kg 900 g?", "look_for": {"right": "2 kg 400 g < 2 kg 900 g", "mistake": "Writes =: sees 2 kg on both sides and does not compare the grams."}},
   {"n": 10, "say": "The numbers are the same, so look at the units.", "ask": "Which sign goes between 100 g and 100 kg?", "look_for": {"right": "100 g < 100 kg", "mistake": "Writing = because the numbers match."}},
-  {"n": 11, "say": "Read the number the pointer is on.", "ask": "What is the mass?", "look_for": {"right": "400 g", "mistake": "Writes 500: reads the next number after the pointer."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the mass?", "look_for": {"right": "Amna: 400 g", "mistake": "Saad: reads the next number after the pointer."}},
   {"n": 12, "say": "Kilograms are heavier than grams.", "ask": "Which sign goes between 750 g and 50 kg?", "look_for": {"right": "750 g < 50 kg", "mistake": "Writing > because 750 is bigger."}},
   {"n": 13, "say": "The kilograms are the same, so compare the grams.", "ask": "Which is heavier, 12 kg 750 g or 12 kg 600 g?", "look_for": {"right": "12 kg 750 g > 12 kg 600 g", "mistake": "Writes =: sees 12 kg on both sides and does not compare the grams."}},
   {"n": 14, "say": "Change 1 kg to grams, then compare.", "ask": "Is Luay right?", "look_for": {"right": "False. 1 kg = 1,000 g, so 1 kg is heavier.", "mistake": "Circles True: compares 900 and 1 without changing 1 kg to 1,000 g."}},
@@ -23,6 +23,6 @@
   {"n": 21, "say": "Change 1 kg to grams, then compare.", "ask": "Is Hamad right?", "look_for": {"right": "False. 1 kg = 1,000 g, so 1 kg is heavier.", "mistake": "Circles True: compares 800 and 1 without changing 1 kg to 1,000 g."}},
   {"n": 22, "say": "Read the number where the arrow points.", "ask": "What is the mass?", "look_for": {"right": "600 g", "mistake": "Writes 700 g: reads the next mark."}},
   {"n": 23, "say": "Read both packages, then compare.", "ask": "Which package is heavier?", "look_for": {"right": "B (700 g)", "mistake": "Circles A: thinks a pointer on the right side shows more."}},
-  {"n": 24, "say": "The kilograms are the same, so compare the grams.", "ask": "Which is heavier, 2 kg 400 g or 2 kg 900 g?", "look_for": {"right": "2 kg 400 g < 2 kg 900 g", "mistake": "Writes =: sees 2 kg on both sides and does not compare the grams."}},
+  {"n": 24, "say": "The units are the same, so I compare the numbers.", "ask": "Which sign goes between 3 kg and 6 kg?", "look_for": {"right": "3 kg < 6 kg", "mistake": "Writes >: points the open side at 3 kg, the lighter mass."}},
   {"n": 25, "say": "Kilograms are heavier than grams.", "ask": "Why is Eman wrong?", "look_for": {"right": "heavier; heavier", "mistake": "Writes lighter: thinks 750 is bigger, so 750 g is heavier."}}
  ]}

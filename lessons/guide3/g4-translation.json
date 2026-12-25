@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Point to the left first, then count.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Where is the new triangle?",
    "look_for": {
-    "right": "each vertex 5 squares left",
-    "mistake": "Moves the triangle right."
+    "right": "Yousef: each vertex 5 squares left",
+    "mistake": "Noor: counts the start point as 1."
    }
   },
   {

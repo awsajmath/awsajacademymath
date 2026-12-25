@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's count the flats, the rods and the cubes.", "ask": "What is the number in expanded form?", "look_for": {"right": "246 · 200 + 40 + 6", "mistake": "Writes 2 + 4 + 6: writes the digits, not what they are worth."}},
   {"n": 9, "say": "Say the hundreds first, then the last two digits.", "ask": "How do you write 317 in words?", "look_for": {"right": "three hundred seventeen", "mistake": "Writing three hundred ten seven."}},
   {"n": 10, "say": "5 hundreds, 0 tens and 8 ones.", "ask": "What is the numeral?", "look_for": {"right": "508 · 500 + 8", "mistake": "Writes 58: leaves out the 0 that holds the tens place."}},
-  {"n": 11, "say": "Find what each digit in 351 is worth.", "ask": "What is 351 in expanded form?", "look_for": {"right": "300 + 50 + 1", "mistake": "Writing 100 or 10 for the last part."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 351 in expanded form?", "look_for": {"right": "Saad: 300 + 50 + 1", "mistake": "Fatima: writes 1 ten, not 1 one."}},
   {"n": 12, "say": "Listen for each place in the number words.", "ask": "What is four hundred twenty-three as a numeral?", "look_for": {"right": "423", "mistake": "Writes 40023: writes 400 and 23 side by side."}},
   {"n": 13, "say": "Find what each digit in 762 is worth.", "ask": "What is 762 in expanded form?", "look_for": {"right": "700 + 60 + 2", "mistake": "Writes 7 + 6 + 2: writes the digits, not what they are worth."}},
   {"n": 14, "say": "Put each part in its place: hundreds, tens and ones.", "ask": "What is the numeral for 600 + 5?", "look_for": {"right": "605", "mistake": "Writes 65: leaves out the 0 that holds the tens place."}},

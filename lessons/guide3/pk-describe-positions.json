@@ -9,7 +9,7 @@
   {"n": 7, "say": "Position words tell where a thing is.", "ask": "What does in between mean?", "look_for": {"right": "In the middle of 2 things.", "mistake": "Names only one thing, not both."}},
   {"n": 8, "say": "I look at the children.", "ask": "Where are the children?", "look_for": {"right": "The children are in front of the school.", "mistake": "Says at school, not in front of."}},
   {"n": 9, "say": "I look at the fruit shelves.", "ask": "Where are the plums?", "look_for": {"right": "The plums are under the bananas.", "mistake": "Says above: mixes up above and under."}},
-  {"n": 10, "say": "Look at the playground.", "ask": "Where are the trees?", "look_for": {"right": "The trees are behind the playground.", "mistake": "Says up, not behind."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Where are the trees?", "look_for": {"right": "Mariam: The trees are behind the playground.", "mistake": "Majid: mixes up behind and in front."}},
   {"n": 11, "say": "Look at the fruit shelves.", "ask": "Where are the apples?", "look_for": {"right": "The apples are above the strawberries.", "mistake": "Says the apples are under the strawberries: mixes up the words."}},
   {"n": 12, "say": "Look at the bird and the bus.", "ask": "Where is the bird?", "look_for": {"right": "The bird is above the bus.", "mistake": "Says on the bus."}},
   {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the picture on the right", "mistake": "Guesses without looking at the picture."}},

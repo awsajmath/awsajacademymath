@@ -1,0 +1,11 @@
+{
+ "id": "G3_Compare_and_order_angles",
+ "module": "g3_compare_and_order_angles",
+ "gap": "The Exit asks if longer lines make a greater angle. In every I Do the lines are the same length, so this idea is not taught.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-5"
+  ]
+ ]
+}

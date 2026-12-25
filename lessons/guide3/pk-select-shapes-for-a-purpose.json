@@ -9,7 +9,7 @@
   {"n": 7, "say": "We choose a shape by color, size or sides.", "ask": "Why does this one not belong?", "look_for": {"right": "It does not belong because it is a different color.", "mistake": "Points to a shape but gives no reason."}},
   {"n": 8, "say": "There are 3 squares; I find one different.", "ask": "Which one does not belong?", "look_for": {"right": "Any one with a reason: the small, orange or turned square.", "mistake": "Thinks only one answer can be right."}},
   {"n": 9, "say": "Look at color, then size, then sides.", "ask": "Can you find another?", "look_for": {"right": "The blue circle, the big circle, or the triangle (3 sides).", "mistake": "Stops after one and does not look again."}},
-  {"n": 10, "say": "Point to one and say because.", "ask": "Is there another one?", "look_for": {"right": "The red square, the turned square, or the rectangle.", "mistake": "Says the turned square is not a square."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Is there another one?", "look_for": {"right": "Reem: The red square, the turned square, or the rectangle.", "mistake": "Omar: thinks turning makes a new shape."}},
   {"n": 11, "say": "The car needs wheels.", "ask": "Which shape can roll?", "look_for": {"right": "The circle, because it can roll.", "mistake": "Picks the square: does not think about rolling."}},
   {"n": 12, "say": "The house needs a roof.", "ask": "Which shape fits the roof?", "look_for": {"right": "The triangle, because it fits the roof.", "mistake": "Picks the square for the roof."}},
   {"n": 13, "say": "Find each part of the boat.", "ask": "Which shapes will you need?", "look_for": {"right": "The red shape for the bottom, the triangle for the sail.", "mistake": "Uses the circle for the sail."}},

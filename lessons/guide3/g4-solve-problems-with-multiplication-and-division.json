@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The quotient is the boxes; the remainder is left over.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How many full boxes, and how many left over?",
    "look_for": {
-    "right": "122 full boxes, 3 pencils left over",
-    "mistake": "Swaps them: 3 boxes and 122 left over."
+    "right": "Ali: 122 full boxes, 3 pencils left over",
+    "mistake": "Sara: swaps the answer and the remainder."
    }
   },
   {

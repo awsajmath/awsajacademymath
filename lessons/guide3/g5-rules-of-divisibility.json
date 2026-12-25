@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Add the digits of each number.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Is the digit sum of 57 divisible by 9?",
    "look_for": {
-    "right": "6 + 3 = 9: 63 is divisible by 9. 5 + 7 = 12: 57 is not (57 ÷ 9 = 6 r 3).",
-    "mistake": "Says 57 is divisible by 9: guesses instead of adding the digits."
+    "right": "Nasser: 6 + 3 = 9: 63 is divisible by 9. 5 + 7 = 12: 57 is not (57 ÷ 9 = 6 r 3).",
+    "mistake": "Reem: uses the rule for 3, not for 9."
    }
   },
   {

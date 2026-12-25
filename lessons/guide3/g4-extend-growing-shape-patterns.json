@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count each step and see what is added.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How many squares are in step 4?",
    "look_for": {
-    "right": "Step 4 has 5 squares (adds 1)",
-    "mistake": "Writes 6: adds 2."
+    "right": "Fatima: Step 4 has 5 squares (adds 1)",
+    "mistake": "Ali: adds 2 squares, not 1."
    }
   },
   {

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Start at 0 on the line and count up to 40.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Is your 40° angle acute?",
    "look_for": {
-    "right": "An acute angle of 40°",
-    "mistake": "Draws 140°: reads the wrong scale."
+    "right": "Hessa: An acute angle of 40°",
+    "mistake": "Saad: reads the wrong scale and draws 140°."
    }
   },
   {

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "From −1 to 0 is 1, then 2 more.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is the difference between −1 and 2?",
    "look_for": {
-    "right": "3",
-    "mistake": "Writes 1: subtracts 2 − 1."
+    "right": "Dana: 3",
+    "mistake": "Ali: subtracts 1 and forgets it is −1."
    }
   },
   {

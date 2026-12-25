@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "More digits does not mean greater.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Is Rashid right?",
    "look_for": {
-    "right": "No. 0.2 > 0.13 (2 tenths are more than 1 tenth).",
-    "mistake": "Agrees with Rashid: thinks 13 is more than 2."
+    "right": "Hamad: No. 0.2 > 0.13 (2 tenths are more than 1 tenth).",
+    "mistake": "Fatima: reads 13 and 2 as whole numbers."
    }
   },
   {

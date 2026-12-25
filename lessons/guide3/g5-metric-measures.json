@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Think about how much water a glass holds.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What unit is best?",
    "look_for": {
-    "right": "mL (about 200 mL)",
-    "mistake": "Chooses L: thinks a glass holds a liter, but a liter fills about 5 glasses."
+    "right": "Ali: mL (about 200 mL)",
+    "mistake": "Hessa: thinks a glass holds many liters."
    }
   },
   {

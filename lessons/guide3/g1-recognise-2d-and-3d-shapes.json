@@ -9,7 +9,7 @@
   {"n": 7, "say": "Flat shapes are 2D and solid shapes are 3D.", "ask": "Is a circle 2D or 3D?", "look_for": {"right": "2D. It is flat.", "mistake": "Says a circle is 3D."}},
   {"n": 8, "say": "Check if it is flat or solid.", "ask": "Is a cube flat?", "look_for": {"right": "square: 2D · cube: 3D", "mistake": "Says a cube is 2D."}},
   {"n": 9, "say": "A turned hexagon is still a hexagon.", "ask": "How many sides does a hexagon have?", "look_for": {"right": "A, B and C (6 sides each). D is a pentagon (5 sides).", "mistake": "Leaves out C: it does not look like a usual hexagon."}},
-  {"n": 10, "say": "Sort by flat or solid.", "ask": "Is a cylinder flat or solid?", "look_for": {"right": "2D: A, E, F · 3D: B, C, D", "mistake": "Puts the cylinder under 2D."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Is a cylinder flat or solid?", "look_for": {"right": "Saad: 2D: A, E, F · 3D: B, C, D", "mistake": "Noor: sees only the flat circle."}},
   {"n": 11, "say": "A cone has a point.", "ask": "Which one has a point?", "look_for": {"right": "cylinder C · sphere A · cone B", "mistake": "Mixes up the cone and the cylinder."}},
   {"n": 12, "say": "Look for the flat one.", "ask": "Which one is flat?", "look_for": {"right": "C, the triangle. It is the only 2D shape.", "mistake": "Circles a solid shape."}},
   {"n": 13, "say": "Check if the shape is flat or solid.", "ask": "Can you hold a cube?", "look_for": {"right": "No. It is a cube, a 3D shape. Its faces are squares.", "mistake": "Agrees with Esraa that it is a square."}},

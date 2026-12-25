@@ -10,7 +10,7 @@
   {"n": 8, "say": "I go across to the triangle, then up.", "ask": "How many across is the triangle?", "look_for": {"right": "(4, 1)", "mistake": "Writes (1, 4): goes up first."}},
   {"n": 9, "say": "The y-coordinate tells how far up a point is.", "ask": "Which 2 shapes are 4 up?", "look_for": {"right": "The star (1, 4) and the hexagon (5, 4).", "mistake": "Picks the square and the triangle: both are low, but one is 2 up and one is 1 up."}},
   {"n": 10, "say": "Hamad says we cannot write the y-coordinate.", "ask": "How far up is the triangle?", "look_for": {"right": "(2, 0)", "mistake": "Writes only (2): thinks a point on the x-axis has no y-coordinate."}},
-  {"n": 11, "say": "Sara and Omar both read the hexagon.", "ask": "Which number is on the x-axis?", "look_for": {"right": "Sara: 2 across, 3 up.", "mistake": "Picks Omar: reads up first."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which number is on the x-axis?", "look_for": {"right": "Dana: 2 across, 3 up.", "mistake": "Majid: reads up first, then across."}},
   {"n": 12, "say": "Write across, then up, for each point.", "ask": "How far up is C?", "look_for": {"right": "A (1, 6), B (5, 4), C (3, 0)", "mistake": "Writes C (0, 3): swaps the numbers."}},
   {"n": 13, "say": "Read the cross and the star the same way.", "ask": "How many across is the cross?", "look_for": {"right": "cross (2, 6), star (5, 4)", "mistake": "Writes the cross as (6, 2): up first."}},
   {"n": 14, "say": "Write the coordinates of all 4 vertices.", "ask": "What are the coordinates of C?", "look_for": {"right": "A (4, 1), B (2, 4), C (4, 7), D (6, 4)", "mistake": "Swaps the order for some vertices: B (4, 2)."}},

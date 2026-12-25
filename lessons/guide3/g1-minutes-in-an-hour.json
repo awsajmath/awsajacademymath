@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "A quarter is 1 of 4 equal parts.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is a quarter of 60?",
    "look_for": {
-    "right": "15",
-    "mistake": "Writes 25, thinking of 100."
+    "right": "Sara: 15",
+    "mistake": "Yousef: thinks an hour is 100 minutes."
    }
   },
   {

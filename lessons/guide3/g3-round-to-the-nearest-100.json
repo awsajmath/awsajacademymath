@@ -10,7 +10,7 @@
   {"n": 8, "say": "I find the two hundreds around 130.", "ask": "Is 130 before or after 150?", "look_for": {"right": "130 is closer to 100: 130 rounds to 100.", "mistake": "Says 200: rounds up every time."}},
   {"n": 9, "say": "270 is between 200 and 300.", "ask": "Is 270 before or after 250?", "look_for": {"right": "270 is closer to 300: 270 rounds to 300.", "mistake": "Says 200: keeps the hundreds digit."}},
   {"n": 10, "say": "I check the tens digit of 138.", "ask": "Is 3 tens before or after halfway?", "look_for": {"right": "138 rounds to 100.", "mistake": "Says 140: rounds to the nearest 10."}},
-  {"n": 11, "say": "460 is between 400 and 500, after halfway.", "ask": "Which hundred is closer?", "look_for": {"right": "500", "mistake": "Writes 400: keeps the hundreds digit."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which hundred is closer?", "look_for": {"right": "Aisha: 500", "mistake": "Majid: keeps the hundreds digit the same."}},
   {"n": 12, "say": "Let's find the two hundreds around 384.", "ask": "Is 384 before or after 350?", "look_for": {"right": "384 rounds to 400.", "mistake": "Writes 380: rounds to the nearest 10."}},
   {"n": 13, "say": "Let's find where 650 is on the number line.", "ask": "Which way does halfway go?", "look_for": {"right": "650 is halfway, so it rounds to 700.", "mistake": "Writes 600: rounds halfway down."}},
   {"n": 14, "say": "31 is between 0 and 100.", "ask": "Is 31 before or after 50?", "look_for": {"right": "0", "mistake": "Writes 100: thinks a number cannot round to 0."}},

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Look across the crossing point from b.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Which angle is opposite the 35°?",
    "look_for": {
-    "right": "b = 35°",
-    "mistake": "Writing 145°: uses the straight line."
+    "right": "Sara: b = 35°",
+    "mistake": "Jassim: uses the straight line: 180° − 35°."
    }
   },
   {

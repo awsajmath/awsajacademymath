@@ -9,7 +9,7 @@
   {"n": 7, "say": "The ones fact tells us the tens fact.", "ask": "If 7 − 1 = 6, what is 70 − 10?", "look_for": {"right": "60.", "mistake": "Writes 6, forgetting the tens."}},
   {"n": 8, "say": "Count the cubes, then count the tens rods.", "ask": "What is 3 + 5?", "look_for": {"right": "8 · 80", "mistake": "Writes 800, putting the zeros together."}},
   {"n": 9, "say": "7 tens take away 1 ten.", "ask": "What is 7 − 1?", "look_for": {"right": "6 · 60", "mistake": "Writes 6 for 70 − 10."}},
-  {"n": 10, "say": "Ones first, then tens.", "ask": "What is 1 + 7?", "look_for": {"right": "8 · 80", "mistake": "Writes 8 for 10 + 70: forgets the tens."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 1 + 7?", "look_for": {"right": "Majid: 8 · 80", "mistake": "Lulwa: forgets the tens."}},
   {"n": 11, "say": "Use the ones fact.", "ask": "What is 9 − 1?", "look_for": {"right": "9 · 80", "mistake": "Writes 8, not 80."}},
   {"n": 12, "say": "Use the same 3 numbers.", "ask": "What goes with 7 to make 13?", "look_for": {"right": "6 · 6", "mistake": "Writes 20, adding."}},
   {"n": 13, "say": "Mo says 400, so let's count the tens.", "ask": "How many tens are there?", "look_for": {"right": "No. 3 tens + 1 ten = 4 tens = 40.", "mistake": "Agrees with Mo that it is 400."}},

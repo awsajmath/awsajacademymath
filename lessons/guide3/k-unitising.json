@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Let's match a counter to a coin.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Which coin is the same as the counter?",
    "look_for": {
-    "right": "the 10 dh coin",
-    "mistake": "Circles the 1 dh coin: counts 1 counter."
+    "right": "Ali: the 10 dh coin",
+    "mistake": "Reem: counts 1 counter, not its value."
    }
   },
   {

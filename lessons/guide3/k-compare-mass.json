@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's compare the apple and the orange.", "ask": "Is the apple heavier or lighter?", "look_for": {"right": "lighter", "mistake": "Circles heavier: thinks 5 cubes is more than 7."}},
   {"n": 9, "say": "Let's find the heavier one.", "ask": "Which one is the heavier one?", "look_for": {"right": "the pear", "mistake": "Circles the crayon: picks the side with fewer cubes."}},
   {"n": 10, "say": "Let's find how much heavier.", "ask": "How much heavier is the book?", "look_for": {"right": "6", "mistake": "Says 12: adds 9 + 3, not takes away."}},
-  {"n": 11, "say": "Let's find the heavier one.", "ask": "Which one is the heavier one?", "look_for": {"right": "the car", "mistake": "Circles the ball: picks the side with fewer cubes."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which one is the heavier one?", "look_for": {"right": "Hessa: the car", "mistake": "Yousef: picks the side with fewer cubes."}},
   {"n": 12, "say": "Bilal thinks bigger is heavier.", "ask": "Is Bilal right?", "look_for": {"right": "False. 2 cubes is fewer: the balloon is lighter.", "mistake": "Circles True: thinks bigger means heavier."}},
   {"n": 13, "say": "Let's order 3 objects.", "ask": "What order do the letters go in?", "look_for": {"right": "C, A, B", "mistake": "Writes B, A, C: starts with the heaviest."}},
   {"n": 14, "say": "Let's draw cubes for the ball.", "ask": "How many cubes can the ball have?", "look_for": {"right": "5 or more cubes (more than 4)", "mistake": "Draws 4 or fewer: forgets heavier means more cubes."}},

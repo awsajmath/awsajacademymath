@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Count the thousandths, then think about the next column.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How many hundredths, and what is the number?",
    "look_for": {
-    "right": "1; 0.01",
-    "mistake": "Writes 0.10: moves 2 columns."
+    "right": "Ali: 1; 0.01",
+    "mistake": "Mariam: moves 2 columns, not 1."
    }
   },
   {

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Add 87, 113 and 91 first.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is y?",
    "look_for": {
-    "right": "69 (87 + 113 + 91 = 291; 360 − 291 = 69)",
-    "mistake": "Adding wrong: 87 + 113 + 91 = 281, so 79°."
+    "right": "Fatima: 69 (87 + 113 + 91 = 291; 360 − 291 = 69)",
+    "mistake": "Talal: stops at the sum of 3 angles."
    }
   },
   {

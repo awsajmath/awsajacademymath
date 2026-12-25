@@ -10,7 +10,7 @@
   {"n": 8, "say": "The end is closer to 5 than to 6.", "ask": "How long is the pencil to the nearest inch?", "look_for": {"right": "about 5 inches", "mistake": "Writing 6: the mark after the end."}},
   {"n": 9, "say": "The end is closer to 8 than to 7.", "ask": "How long is the crayon to the nearest cm?", "look_for": {"right": "about 8 cm", "mistake": "Writing 7: always the mark before."}},
   {"n": 10, "say": "Follow each object's own line down to the ruler.", "ask": "How long is object A?", "look_for": {"right": "A: 3 in · B: 6 in · C: 2 in", "mistake": "B: writes 5: reads the mark before the end, not the closer 6."}},
-  {"n": 11, "say": "Look at the end, then find the closest number.", "ask": "How long is the marker to the nearest inch?", "look_for": {"right": "about 5 inches", "mistake": "Writes 4: reads the number before the end, not the closer one."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How long is the marker to the nearest inch?", "look_for": {"right": "Saad: about 5 inches", "mistake": "Hessa: reads the number before the end."}},
   {"n": 12, "say": "Look at the end, then find the closest number.", "ask": "How long is the ribbon to the nearest cm?", "look_for": {"right": "about 9 cm", "mistake": "Writes 10: rounds up because the end is past 9."}},
   {"n": 13, "say": "Follow each object's own line down to the ruler.", "ask": "How long is object B?", "look_for": {"right": "A: 4 cm · B: 7 cm · C: 8 cm", "mistake": "Writing 6 for B: the mark before."}},
   {"n": 14, "say": "Look where the pencil ends on the ruler.", "ask": "Is Yusuf right?", "look_for": {"right": "No: the end is closer to 5, so it is about 5 inches.", "mistake": "Circles Yes: thinks the end past 5 means about 6."}},

@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "4 times 25 makes 100.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 3/4 as a percentage?",
    "look_for": {
-    "right": "75/100 = 0.75 = 75%.",
-    "mistake": "Writes 34%: copies the digits."
+    "right": "Lulwa: 75/100 = 0.75 = 75%.",
+    "mistake": "Omar: copies the digits 3 and 4."
    }
   },
   {

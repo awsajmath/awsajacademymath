@@ -18,6 +18,7 @@
   "d261519939": "A door is *tall*. / 4 sides. | I circle / the [tall rectangle].",
   "7fe00fe9c2": "A turned square / is still / a *square*. | [Yes]. / Both are [squares].",
   "7464e59b2c": "All triangles. / One is a different *size*. | The [small] triangle / does not belong.",
-  "058b95b634": "The space has / 3 sides, *3 corners*. | I draw / a [triangle]."
+  "058b95b634": "The space has / 3 sides, *3 corners*. | I draw / a [triangle].",
+  "885d9be052": "It does not belong / *because* / it is different. | The [red] square, / the [turned] square, / or the [rectangle]."
  }
 }

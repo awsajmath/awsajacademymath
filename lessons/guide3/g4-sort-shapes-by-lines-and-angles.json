@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Corners choose the row, and sides choose the column.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Does shape B have a right angle?",
    "look_for": {
-    "right": "right angle: A | C; no right angle: B, E | D",
-    "mistake": "Puts A in 1 rule only: it fits both rules."
+    "right": "Aisha: right angle: A | C; no right angle: B, E | D",
+    "mistake": "Majid: checks only the right angles."
    }
   },
   {

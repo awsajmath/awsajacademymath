@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: 3D shape, flat face, curved surface.", "ask": "What does “3D shape” mean?", "look_for": {"right": "3D shape means a solid shape you can hold.", "mistake": "Says a flat square is a 3D shape."}},
   {"n": 8, "say": "Let's find the cubes.", "ask": "Which shapes are cubes?", "look_for": {"right": "A and C", "mistake": "Circles B: thinks the rectangular prism is a cube too."}},
   {"n": 9, "say": "Let's match shapes to objects.", "ask": "Which shape matches each object?", "look_for": {"right": "sphere to ball, cylinder to can, rectangular prism to box", "mistake": "Matches the cylinder to the ball: both have a curved surface."}},
-  {"n": 10, "say": "Let's find the cylinders.", "ask": "Which shapes are cylinders?", "look_for": {"right": "A and C", "mistake": "Circles the cone too: it has a curved surface."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which shapes are cylinders?", "look_for": {"right": "Amna: A and C", "mistake": "Majid: thinks the cone is a cylinder."}},
   {"n": 11, "say": "Let's choose cube or rectangular prism.", "ask": "Is it a cube or a rectangular prism?", "look_for": {"right": "rectangular prism", "mistake": "Circles cube: does not check if all faces are squares."}},
   {"n": 12, "say": "Let's find the sphere.", "ask": "Which one is the sphere?", "look_for": {"right": "B", "mistake": "Circles A, the cone: thinks round means sphere."}},
   {"n": 13, "say": "Let's color flat and solid shapes.", "ask": "Which ones are the solid shapes?", "look_for": {"right": "blue: A, C (flat) · red: B, D (solid)", "mistake": "Colors the cube blue: sees the square face, not the solid."}},

@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Find what to multiply 4 by to make 100.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 1/4 as a percent?",
    "look_for": {
-    "right": "× 25: 25 hundredths = 25%.",
-    "mistake": "Writes 14%: writes the 1 and the 4 of 1/4 as a percent."
+    "right": "Majid: × 25: 25 hundredths = 25%.",
+    "mistake": "Aisha: writes the 1 and the 4 as a percent."
    }
   },
   {

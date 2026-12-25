@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count in 3s and count in 7s.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What are the common multiples of 3 and 7?",
    "look_for": {
-    "right": "3s: 3 to 42. 7s: 7 to 42. Common multiples: 21 and 42",
-    "mistake": "Writes 10: adds 3 + 7."
+    "right": "Aisha: 3s: 3 to 42. 7s: 7 to 42. Common multiples: 21 and 42",
+    "mistake": "Yousef: adds 3 + 7."
    }
   },
   {

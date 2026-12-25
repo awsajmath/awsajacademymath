@@ -9,7 +9,7 @@
   {"n": 7, "say": "2 fives make 1 ten.", "ask": "Is 4 × 5 the same as 2 × 10?", "look_for": {"right": "Yes. Both are 20.", "mistake": "Says 4 × 5 is more because 4 is more than 2."}},
   {"n": 8, "say": "2 rows of 5 make 1 row of 10.", "ask": "What is 6 × 5?", "look_for": {"right": "30 · 30", "mistake": "Writes 11 for 6 × 5, adding."}},
   {"n": 9, "say": "Find the numbers in both tracks.", "ask": "Is 20 in the 5s and the 10s?", "look_for": {"right": "20, 25, 30 · 40, 50, 60 · both: 10, 20, 30", "mistake": "Circles 25 as in both."}},
-  {"n": 10, "say": "Look at the last digit of each number.", "ask": "Does 80 end in 0?", "look_for": {"right": "35: 5s only · 80: both · 65: 5s only. No number is in the 10s only.", "mistake": "Tick marks 80 for 10s only."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Does 80 end in 0?", "look_for": {"right": "Reem: 35: 5s only · 80: both · 65: 5s only. No number is in the 10s only.", "mistake": "Ali: forgets that 10s are also in the 5s."}},
   {"n": 11, "say": "4 fives make 2 tens.", "ask": "What is 4 × 5?", "look_for": {"right": "20 · 20: 4 fives make 2 tens.", "mistake": "Writes 9 for 4 × 5, adding."}},
   {"n": 12, "say": "Fives are smaller than tens.", "ask": "Is 6 fives less than 6 tens?", "look_for": {"right": "< (6 fives is less than 6 tens)", "mistake": "Circles =, because both have 6."}},
   {"n": 13, "say": "Find how many fives make 30.", "ask": "How many 5s make 30?", "look_for": {"right": "6", "mistake": "Writes 3, copying the 3."}},

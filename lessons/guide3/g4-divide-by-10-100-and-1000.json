@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Every digit moves 1 place to the right.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 150 ÷ 10?",
    "look_for": {
-    "right": "15",
-    "mistake": "Writes 150: does not move the digits."
+    "right": "Ali: 15",
+    "mistake": "Hessa: does not move the digits."
    }
   },
   {

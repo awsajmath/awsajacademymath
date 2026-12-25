@@ -10,7 +10,7 @@
   {"n": 8, "say": "Both are sevenths, so I compare the numerators.", "ask": "Which bar has more shaded?", "look_for": {"right": "5/7 > 2/7", "mistake": "Writes <: points the sign the wrong way."}},
   {"n": 9, "say": "Both have 5 parts, so I look at the size of the parts.", "ask": "Which bar has more shaded?", "look_for": {"right": "5/8 < 5/7", "mistake": "Writes > because 8 is greater than 7."}},
   {"n": 10, "say": "All are ninths, so I order the numerators.", "ask": "Which fraction has the fewest parts?", "look_for": {"right": "1/9, 3/9, 5/9, 8/9", "mistake": "Writes 8/9 first: orders from greatest."}},
-  {"n": 11, "say": "Let's use the bars to compare tenths.", "ask": "Which bar has more shaded?", "look_for": {"right": "3/10 < 7/10", "mistake": "Writes >: points the sign the wrong way."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which bar has more shaded?", "look_for": {"right": "Sara: 3/10 < 7/10", "mistake": "Ali: points the sign the wrong way."}},
   {"n": 12, "say": "Shade 4 parts on each bar.", "ask": "Which parts are bigger, fifths or sixths?", "look_for": {"right": "4/5 > 4/6", "mistake": "Shades 5 and 6 parts: shades the denominator."}},
   {"n": 13, "say": "Dhiyab says 5/8 is greater than 5/6 because 8 is greater.", "ask": "Which parts are bigger?", "look_for": {"right": "False. 5/8 < 5/6.", "mistake": "Agrees with Dhiyab: thinks a bigger denominator means bigger."}},
   {"n": 14, "say": "All have 2 parts, so look at the size of the parts.", "ask": "Which parts are the smallest?", "look_for": {"right": "2/9, 2/7, 2/5, 2/3", "mistake": "Writes 2/3 first: thinks thirds are small."}},

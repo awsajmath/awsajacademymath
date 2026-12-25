@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Left and down make the numbers smaller.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What are the new coordinates?",
    "look_for": {
-    "right": "(8, 4)",
-    "mistake": "Adds: writes (10, 8)."
+    "right": "Fatima: (8, 4)",
+    "mistake": "Hamad: adds for left and down."
    }
   },
   {

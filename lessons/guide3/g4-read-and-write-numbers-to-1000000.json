@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Read 352, say thousand, then read 619.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How do we write 352,619 in words?",
    "look_for": {
-    "right": "three hundred fifty-two thousand, six hundred nineteen",
-    "mistake": "Writes six hundred ninety: mixes up nineteen and ninety."
+    "right": "Fatima: three hundred fifty-two thousand, six hundred nineteen",
+    "mistake": "Rashid: mixes up nineteen and ninety."
    }
   },
   {

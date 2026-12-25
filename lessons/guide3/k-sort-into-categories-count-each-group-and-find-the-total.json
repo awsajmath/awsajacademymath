@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: sort, group and total.", "ask": "What does “sort” mean?", "look_for": {"right": "Sort means put the same things together.", "mistake": "Puts an apple with the cars: sorts by color, not kind."}},
   {"n": 8, "say": "Let's sort apples and cars.", "ask": "What is the total?", "look_for": {"right": "apples 3, cars 2, total 5", "mistake": "Writes 5 for apples: counts all the things, not one group."}},
   {"n": 9, "say": "The balls are sorted by color.", "ask": "What is the total?", "look_for": {"right": "red 4, blue 3, total 7", "mistake": "Writes 3 for the total: copies the last group, does not add."}},
-  {"n": 10, "say": "Let's sort stars by color.", "ask": "What is the total?", "look_for": {"right": "yellow 5, red 3, total 8", "mistake": "Writes yellow 3, red 5: puts the counts in the wrong rows."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the total?", "look_for": {"right": "Ali: yellow 5, red 3, total 8", "mistake": "Lulwa: writes the counts in the wrong rows."}},
   {"n": 11, "say": "Let's count cookies and balls.", "ask": "What is the total?", "look_for": {"right": "cookies 6, balls 4, total 10", "mistake": "Writes 9: loses count when counting all from 1."}},
   {"n": 12, "say": "Let's find the group with fewer.", "ask": "Which group has fewer?", "look_for": {"right": "cars (4 is fewer than 6)", "mistake": "Circles bears: mixes up fewer and more."}},
   {"n": 13, "say": "Let's find the one in the wrong group.", "ask": "Which one is in the wrong group?", "look_for": {"right": "the ball in the apples hoop", "mistake": "Circles an apple: does not see the ball is not an apple."}},

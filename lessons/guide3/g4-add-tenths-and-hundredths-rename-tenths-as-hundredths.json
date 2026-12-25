@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "2 tenths is 20 hundredths.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 2/10 + 5/100?",
    "look_for": {
-    "right": "20/100 + 5/100 = 25/100",
-    "mistake": "Writes 7/100: does not rename the tenths."
+    "right": "Amna: 20/100 + 5/100 = 25/100",
+    "mistake": "Saad: does not rename the tenths."
    }
   },
   {

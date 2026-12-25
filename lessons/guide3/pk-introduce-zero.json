@@ -9,7 +9,7 @@
   {"n": 7, "say": "Zero means none, and we write it as 0.", "ask": "How do we write zero?", "look_for": {"right": "We write zero as 0.", "mistake": "Writes 1 for an empty plate."}},
   {"n": 8, "say": "I look in each bowl for fish.", "ask": "Which bowl has zero fish?", "look_for": {"right": "The empty bowl. There are zero fish.", "mistake": "Counts the water as a thing."}},
   {"n": 9, "say": "I look on each tree for apples.", "ask": "Which tree has zero apples?", "look_for": {"right": "The tree with no apples. There are zero apples.", "mistake": "Counts the leaves, not the apples."}},
-  {"n": 10, "say": "One bowl has 2 fish.", "ask": "How many fish in the other bowl?", "look_for": {"right": "The empty bowl. There are zero fish.", "mistake": "Says nothing, but not the word zero."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many fish in the other bowl?", "look_for": {"right": "Hamad: The empty bowl. There are zero fish.", "mistake": "Lulwa: counts the empty bowl as 1."}},
   {"n": 11, "say": "Let's count back: 3, 2, 1, 0.", "ask": "How many counters are in the last frame?", "look_for": {"right": "0. The last frame has zero counters.", "mistake": "Stops at 1."}},
   {"n": 12, "say": "Count the dates on each plate.", "ask": "Which plate has zero?", "look_for": {"right": "The empty plate is zero dates. The other plate has 3.", "mistake": "Says none but does not say zero."}},
   {"n": 13, "say": "Sort: zero or not zero.", "ask": "Which ones show zero?", "look_for": {"right": "0: the empty five frame and the empty plate.", "mistake": "Puts the bowl with water and fish in 0."}},

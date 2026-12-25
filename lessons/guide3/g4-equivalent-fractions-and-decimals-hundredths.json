@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count the shaded squares.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What fraction and decimal are shaded?",
    "look_for": {
-    "right": "27/100 = 0.27",
-    "mistake": "Writes 2.7: puts the point in the wrong place."
+    "right": "Amna: 27/100 = 0.27",
+    "mistake": "Ali: puts the decimal point in the wrong place."
    }
   },
   {

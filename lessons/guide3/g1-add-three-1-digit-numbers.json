@@ -10,7 +10,7 @@
   {"n": 8, "say": "Add the bond to 10 first, then the last number.", "ask": "What is 9 + 1?", "look_for": {"right": "10, 15, 15", "mistake": "Writes 14, adding 5 + 9 first and losing count."}},
   {"n": 9, "say": "Same numbers in a different order give the same total.", "ask": "Does the order change the total?", "look_for": {"right": "15, 15", "mistake": "Adds again and gets a different total."}},
   {"n": 10, "say": "Find the two numbers that make 10.", "ask": "Which two numbers make 10?", "look_for": {"right": "6 + 5 + 4 = 15 crayons (6 + 4 = 10, 10 + 5 = 15)", "mistake": "Adds only the red and blue crayons, 11."}},
-  {"n": 11, "say": "Make 10 first.", "ask": "Which two numbers make 10?", "look_for": {"right": "16 (7 + 3 = 10, 10 + 6 = 16)", "mistake": "Adds 7 + 6 first and gets 14 or 15."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which two numbers make 10?", "look_for": {"right": "Amna: 16 (7 + 3 = 10, 10 + 6 = 16)", "mistake": "Ali: adds 7 + 6 first and counts wrong."}},
   {"n": 12, "say": "Look for the bond to 10.", "ask": "Which two numbers make 10?", "look_for": {"right": "4 + 8 + 2 = 14", "mistake": "Leaves out one number and writes 12."}},
   {"n": 13, "say": "Add all 3 things Sara has.", "ask": "Which two numbers make 10?", "look_for": {"right": "3 + 5 + 7 = 15 (3 + 7 = 10, 10 + 5 = 15)", "mistake": "Writes 8: adds only the 3 pens and 5 pencils."}},
   {"n": 14, "say": "Look at the numbers on each side of the equals sign.", "ask": "What is 4 + 3 + 6?", "look_for": {"right": "True. Same numbers, same total: 13.", "mistake": "Says False because the order is different."}},

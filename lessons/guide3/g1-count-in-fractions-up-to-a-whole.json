@@ -9,7 +9,7 @@
   {"n": 7, "say": "Count in fourths, and 4 fourths is 1 whole.", "ask": "What comes after 2 fourths?", "look_for": {"right": "3 fourths.", "mistake": "Says 3/5, changing the bottom number too."}},
   {"n": 8, "say": "The bottom number stays 4, and the top goes up by 1.", "ask": "What comes after 1 fourth?", "look_for": {"right": "1/4 , 2/4 , 3/4 , 4/4", "mistake": "Writes 1/4, 2/5, 3/6, 4/7: changes the bottom number too."}},
   {"n": 9, "say": "Count on in fourths along the line.", "ask": "What comes after 1 fourth?", "look_for": {"right": "2/4 and 3/4", "mistake": "Writes 1/2 and 1/3, changing the bottom number."}},
-  {"n": 10, "say": "Color 2 of the 3 parts.", "ask": "How many parts are colored?", "look_for": {"right": "2/3 (2 parts colored)", "mistake": "Writes 1/3: counts the part that is not colored."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many parts are colored?", "look_for": {"right": "Khalid: 2/3 (2 parts colored)", "mistake": "Noor: counts the part that is not colored."}},
   {"n": 11, "say": "Count on in fourths.", "ask": "What comes after 2 fourths?", "look_for": {"right": "3/4", "mistake": "Writes 2/5, changing the bottom number."}},
   {"n": 12, "say": "2 halves make 1 whole apple.", "ask": "How many halves make 1 apple?", "look_for": {"right": "6 halves. 3 whole apples.", "mistake": "Says 6 whole apples, counting each half as a whole."}},
   {"n": 13, "say": "All the parts shaded makes 1 whole.", "ask": "Are all 4 parts shaded?", "look_for": {"right": "True. All 4 parts are shaded.", "mistake": "Says False because 4/4 looks like a fraction, not 1."}},

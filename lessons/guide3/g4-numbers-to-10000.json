@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Count each place, then write the number.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What number is shown?",
    "look_for": {
-    "right": "3,215",
-    "mistake": "Writes 32,15: puts the comma in the wrong place."
+    "right": "Dana: 3,215",
+    "mistake": "Talal: mixes up the tens and the ones."
    }
   },
   {

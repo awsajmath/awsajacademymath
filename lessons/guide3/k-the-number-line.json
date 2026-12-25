@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's find 6 on the number line.", "ask": "Where is 6 on the line?", "look_for": {"right": "6", "mistake": "Circles 9: mixes up 6 and 9."}},
   {"n": 9, "say": "Let's find 1 more than 6.", "ask": "What is 1 more than 6?", "look_for": {"right": "7", "mistake": "Writes 5: goes back, not forward."}},
   {"n": 10, "say": "Let's count the jumps from 8 to 5.", "ask": "How many jumps from 8 to 5?", "look_for": {"right": "3", "mistake": "Says 4: counts 8 as a jump."}},
-  {"n": 11, "say": "Let's count along the line to 8.", "ask": "Where is 8 on the line?", "look_for": {"right": "8", "mistake": "Circles 9: counts a mark twice."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Where is 8 on the line?", "look_for": {"right": "Nasser: 8", "mistake": "Amna: counts a mark twice."}},
   {"n": 12, "say": "Let's fill in the number line.", "ask": "What are the missing numbers?", "look_for": {"right": "7, 8, 9, 10", "mistake": "Writes 6, 7, 8, 9: starts again at the last number."}},
   {"n": 13, "say": "Let's find 1 less than 5.", "ask": "What is 1 less than 5?", "look_for": {"right": "4", "mistake": "Circles 6: finds 1 more, not 1 less."}},
   {"n": 14, "say": "Let's check the arrow.", "ask": "Does the arrow point to 5?", "look_for": {"right": "True: 5 marks from 0.", "mistake": "Says false: counts 0 as 1."}},

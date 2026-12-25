@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Write 8 in each part of the bar.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is the whole?",
    "look_for": {
-    "right": "8, 8. The whole is 24.",
-    "mistake": "Writes 8: thinks the part is the whole."
+    "right": "Hamad: 8, 8. The whole is 24.",
+    "mistake": "Noor: thinks 1 part is the whole."
    }
   },
   {

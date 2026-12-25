@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Find 23 × 100, then take away 1 group of 23.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 23 × 99?",
    "look_for": {
-    "right": "2,277",
-    "mistake": "Takes away 1: writes 2,299."
+    "right": "Talal: 2,277",
+    "mistake": "Reem: takes away 1, not 1 group of 23."
    }
   },
   {

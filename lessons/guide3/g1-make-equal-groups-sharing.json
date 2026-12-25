@@ -9,7 +9,7 @@
   {"n": 7, "say": "Give 1 to each plate, again and again, until none are left.", "ask": "How many are on each plate?", "look_for": {"right": "5 on each plate. 15 ÷ 3 = 5.", "mistake": "Writes 3, the number of plates."}},
   {"n": 8, "say": "One for you, one for you, one for you.", "ask": "How many are in each group?", "look_for": {"right": "5 in each group; 15 ÷ 3 = 5", "mistake": "Writes 3, the number of plates."}},
   {"n": 9, "say": "Write the same number in each part.", "ask": "What is 12 shared into 4 parts?", "look_for": {"right": "3 in each part; 12 ÷ 4 = 3", "mistake": "Writes 4, the number of parts."}},
-  {"n": 10, "say": "Draw 1 in each group, then go around again.", "ask": "How many are in each group?", "look_for": {"right": "5 in each group; 20 ÷ 4 = 5", "mistake": "Writes 4, the number of groups."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many are in each group?", "look_for": {"right": "Dana: 5 in each group; 20 ÷ 4 = 5", "mistake": "Talal: gives the number of groups."}},
   {"n": 11, "say": "Share the tens like counters.", "ask": "How many tens are in each group?", "look_for": {"right": "2 tens; 60 ÷ 3 = 20", "mistake": "Writes 2 for 60 ÷ 3, forgetting they are tens."}},
   {"n": 12, "say": "Share 18 counters into 2 equal groups.", "ask": "What is 9 + 9?", "look_for": {"right": "False. 18 ÷ 2 = 9.", "mistake": "Says True: counts 8 in a row and misses one counter."}},
   {"n": 13, "say": "Share 12 dates between 3 friends.", "ask": "How many dates does each friend get?", "look_for": {"right": "4 dates each; 12 ÷ 3 = 4", "mistake": "Writes 3, the number of friends."}},

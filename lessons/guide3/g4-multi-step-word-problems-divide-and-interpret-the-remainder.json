@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Divide, then think about the pizza that is left over.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How much pizza does each person get?",
    "look_for": {
-    "right": "5 ÷ 2 = 2 r 1. Share the last pizza: 2 1/2 pizzas each.",
-    "mistake": "Writes 2 r 1: does not share the last pizza."
+    "right": "Noor: 5 ÷ 2 = 2 r 1. Share the last pizza: 2 1/2 pizzas each.",
+    "mistake": "Rashid: does not share the last pizza."
    }
   },
   {

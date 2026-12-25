@@ -10,7 +10,7 @@
   {"n": 8, "say": "I share 6 cookies into 1 group.", "ask": "How many cookies are in the 1 group?", "look_for": {"right": "6", "mistake": "Says 6 ÷ 1 = 1: gives the number of groups."}},
   {"n": 9, "say": "I share 3 apples between 3 children.", "ask": "How many apples does each child get?", "look_for": {"right": "3 ÷ 3 = 1: each child gets 1 apple.", "mistake": "Writes 3 ÷ 3 = 0: takes 3 away instead of sharing."}},
   {"n": 10, "say": "One fact gives us 4 facts with 7, 1 and 7.", "ask": "How many groups of 7 are in 7?", "look_for": {"right": "1 × 7 = 7 · 7 ÷ 1 = 7 · 7 ÷ 7 = 1", "mistake": "Writes 7 ÷ 7 = 7: mixes it up with 7 ÷ 1."}},
-  {"n": 11, "say": "Share 8 counters into 1 group.", "ask": "How many counters are in the group?", "look_for": {"right": "8 ÷ 1 = 8; there are 8 ones in 8.", "mistake": "Writes 1: gives the number of groups."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many counters are in the group?", "look_for": {"right": "Saad: 8 ÷ 1 = 8; there are 8 ones in 8.", "mistake": "Lulwa: gives the number of groups."}},
   {"n": 12, "say": "Find each division that gives 1.", "ask": "What is 9 ÷ 1?", "look_for": {"right": "5 ÷ 5 and 12 ÷ 12", "mistake": "Circles 9 ÷ 1: thinks dividing by 1 gives 1."}},
   {"n": 13, "say": "Work from the left, one step at a time.", "ask": "What is 9 ÷ 1 first?", "look_for": {"right": "True: 9 ÷ 1 = 9, then 9 ÷ 3 = 3.", "mistake": "Does 1 ÷ 3 first and says false."}},
   {"n": 14, "say": "Work out each side, then compare.", "ask": "What is 4 ÷ 1 and 4 ÷ 4?", "look_for": {"right": "> (4 is greater than 1)", "mistake": "Writes =: sees the same numbers on both sides."}},

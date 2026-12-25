@@ -25,6 +25,7 @@
   "88cb4d2b2e": "*Capacity* is / the top mark. | The capacity is [500] mL.",
   "c06d7ece27": "Same units first. / 1 L is *1,000 mL*. | 1,000 mL [>] 900 mL. / 1 L [>] 900 mL.",
   "a956f6d5a8": "Same units first. / 1 L is *1,000 mL*. | [1,000] is the greatest. / [1 L] is the greatest.",
-  "c28e622511": "Same units first. / 1 L is *1,000 mL*. | 2 L = 2,000 mL: [true]. / 4 L is [4,000] mL. / 4 L < 400 mL: [false]."
+  "c28e622511": "Same units first. / 1 L is *1,000 mL*. | 2 L = 2,000 mL: [true]. / 4 L is [4,000] mL. / 4 L < 400 mL: [false].",
+  "9c702c6423": "The water is *halfway* / between 200 and 300. | The pitcher has [250] mL."
  }
 }

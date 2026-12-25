@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count the whole squares, then the part squares.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "About what is the area?",
    "look_for": {
-    "right": "Area about 20 cm² (accept 18 to 22).",
-    "mistake": "Counts every part square as 1 whole square."
+    "right": "Rashid: Area about 20 cm² (accept 18 to 22).",
+    "mistake": "Hessa: counts every part square as 1 whole."
    }
   },
   {

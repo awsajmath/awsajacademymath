@@ -36,22 +36,22 @@
   "answer": "12.3 rounds to 12."
  },
  "ido-1": {
-  "goal": "We find: 7.9 rounded to the nearest whole number.",
+  "goal": "We find: 6.97 rounded to the nearest whole number.",
   "steps": [
-   "Circle the ones digit: 7.",
+   "Circle the ones digit: 6.",
    "Underline its neighbor: 9. The neighbor decides.",
    "Look at 9. Is it 4 or less, or 5 or more? || 9 is 5 or more. Up the score.",
-   "7 ones and 1 more is how many? || 8 ones.",
-   "The digit to the right of the ones becomes 0, so we leave it off.",
-   "So 7.9 rounds to 8."
+   "6 ones and 1 more is how many? || 7 ones.",
+   "Every digit to the right of the ones becomes 0. We leave them off.",
+   "So 6.97 rounds to 7."
   ],
-  "why": "7.9 is after halfway, 7.5, so it is nearer 8.",
+  "why": "6.97 is after halfway, 6.5, so it is nearer 7.",
   "say": [
    "9 is 5 or more.",
    "Up the score.",
-   "7.9 rounds to 8."
+   "6.97 rounds to 7."
   ],
-  "answer": "7.9 rounds to 8."
+  "answer": "6.97 rounds to 7."
  },
  "ido-2": {
   "goal": "We find: 8.5 rounded to the nearest whole number.",
@@ -90,22 +90,22 @@
   "answer": "4.6 rounds to 5."
  },
  "wedo-1": {
-  "goal": "We find: 6.97 rounded to the nearest whole number.",
+  "goal": "We find: 7.9 rounded to the nearest whole number.",
   "steps": [
-   "Circle the ones digit: 6.",
+   "Circle the ones digit: 7.",
    "Underline its neighbor: 9. The neighbor decides.",
    "Look at 9. Is it 4 or less, or 5 or more? || 9 is 5 or more. Up the score.",
-   "6 ones and 1 more is how many? || 7 ones.",
-   "Every digit to the right of the ones becomes 0. We leave them off.",
-   "So 6.97 rounds to 7."
+   "7 ones and 1 more is how many? || 8 ones.",
+   "The digit to the right of the ones becomes 0, so we leave it off.",
+   "So 7.9 rounds to 8."
   ],
-  "why": "6.97 is after halfway, 6.5, so it is nearer 7.",
+  "why": "7.9 is after halfway, 7.5, so it is nearer 8.",
   "say": [
    "9 is 5 or more.",
    "Up the score.",
-   "6.97 rounds to 7."
+   "7.9 rounds to 8."
   ],
-  "answer": "6.97 rounds to 7."
+  "answer": "7.9 rounds to 8."
  },
  "wedo-2": {
   "goal": "We decide: is Saad right that 5.2 rounds down to 4?",

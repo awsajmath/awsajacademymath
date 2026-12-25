@@ -8,7 +8,7 @@
   {"n": 6, "say": "Let's check our answers.", "ask": "What is double 3?", "look_for": {"right": "5: 6 · 6: Yes · 7: 6", "mistake": "Writes 4: adds 1, not 3."}},
   {"n": 7, "say": "Let's find half of a group.", "ask": "What does “half” mean?", "look_for": {"right": "Half means 1 of 2 equal groups.", "mistake": "Makes 2 groups that are not equal."}},
   {"n": 8, "say": "Let's find half of 8 candies.", "ask": "What is half of 8?", "look_for": {"right": "Half of 8 is 4.", "mistake": "Writes 8: counts all the candies."}},
-  {"n": 9, "say": "Let's circle half of 6 crayons.", "ask": "What is half of 6?", "look_for": {"right": "Circle 3. Half of 6 is 3.", "mistake": "Circles 4: makes 2 groups that are not equal."}},
+  {"n": 9, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is half of 6?", "look_for": {"right": "Khalid: Circle 3. Half of 6 is 3.", "mistake": "Fatima: makes 2 groups that are not equal."}},
   {"n": 10, "say": "Let's color half of 4 counters.", "ask": "What is half of 4?", "look_for": {"right": "Color 2. Half of 4 is 2.", "mistake": "Colors 3: makes 2 groups that are not equal."}},
   {"n": 11, "say": "Let's find half of 10.", "ask": "What is half of 10?", "look_for": {"right": "Half of 10 is 5.", "mistake": "Writes 10: counts all, not half."}},
   {"n": 12, "say": "Let's find the missing number.", "ask": "7 is half of what number?", "look_for": {"right": "14", "mistake": "Writes 3: halves 7 instead of doubling it."}},

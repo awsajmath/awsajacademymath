@@ -17,21 +17,22 @@
   "answer": "The next numbers are 18 and 21."
  },
  "ido-1": {
-  "goal": "We find: the missing numbers. Count in 3s on the number line.",
+  "goal": "We find: the missing numbers. Count back in 3s: 51, 48, ?, ... 27",
   "steps": [
-   "Start at 0. Each jump is +3.",
-   "Jump to 3, then to 6.",
-   "6 + 3 = 9.",
-   "Jump +3 to 12, then to 15.",
-   "So the missing numbers are 9, 12 and 15."
+   "Start at 51, then 48. Each jump is −3.",
+   "48 − 3 = 45. 45 − 3 = 42.",
+   "Keep jumping −3: 39, 36, 33, 30.",
+   "Check: 30 − 3 = 27.",
+   "So the missing numbers are 45, 42, 39, 36, 33 and 30."
   ],
-  "why": "Each jump is 3, so each number is 3 more.",
+  "why": "Each number is 3 less. 30 − 3 = 27, the last number.",
   "say": [
-   "Each jump is 3.",
-   "Count in 3s: add 3 each time.",
-   "0, 3, 6, 9, 12, 15."
+   "Count back in 3s.",
+   "Take away 3 each time.",
+   "51, 48, 45, 42, 39,",
+   "36, 33, 30, 27."
   ],
-  "answer": "The missing numbers are 9, 12 and 15."
+  "answer": "The missing numbers are 45, 42, 39, 36, 33 and 30."
  },
  "ido-2": {
   "goal": "We find: the next 3 numbers. Count in 3s: 30, 33, 36, ?, ?, ?",
@@ -547,21 +548,20 @@
   "pic": {"fp": "11y086s", "make": [["Look at Yousef's hundred square. Put a counter on 3.", {"k": "own", "marks": [["path", "M73 19A14 14 0 1 0 101 19A14 14 0 1 0 73 19Z", "r"]]}], ["Count 3 more squares each time. Put counters on 6 and 9.", {"k": "own", "marks": [["path", "M73 19A14 14 0 1 0 101 19A14 14 0 1 0 73 19Z", "r"], ["path", "M175 19A14 14 0 1 0 203 19A14 14 0 1 0 175 19Z", "r"], ["path", "M277 19A14 14 0 1 0 305 19A14 14 0 1 0 277 19Z", "r"]]}], ["Keep going to 39. Which counter has no color under it?", {"k": "own", "marks": [["path", "M73 19A14 14 0 1 0 101 19A14 14 0 1 0 73 19Z", "r"], ["path", "M175 19A14 14 0 1 0 203 19A14 14 0 1 0 175 19Z", "r"], ["path", "M277 19A14 14 0 1 0 305 19A14 14 0 1 0 277 19Z", "r"], ["path", "M39 53A14 14 0 1 0 67 53A14 14 0 1 0 39 53Z", "r"], ["path", "M141 53A14 14 0 1 0 169 53A14 14 0 1 0 141 53Z", "r"]]}]], "see": [["Look at the numbers Yousef colors.", {"k": "own"}], ["Count in 3s. Touch each number: 3, 6, 9.", {"k": "own", "marks": [["path", "M70 2H104V36H70Z", "r"], ["path", "M172 2H206V36H172Z", "r"], ["path", "M274 2H308V36H274Z", "r"]]}], ["Look at the next rows. Keep counting: 12, 15, 18, 21, 24.", {"k": "own", "marks": [["path", "M36 36H70V70H36Z", "r"], ["path", "M138 36H172V70H138Z", "r"], ["path", "M240 36H274V70H240Z", "r"], ["path", "M2 70H36V104H2Z", "r"], ["path", "M104 70H138V104H104Z", "r"]]}], ["Start at 24. Count 3 more squares. Is that square colored?", {"k": "own", "marks": [["path", "M104 70H138V104H104Z", "r"]]}], ["So write the number Yousef misses.", {"k": "own"}]]}
  },
  "youdo-13": {
-  "goal": "We find: the missing numbers. Count back in 3s: 51, 48, ?, ... 27",
+  "goal": "We find: the missing numbers. Count in 3s on the number line.",
   "steps": [
-   "Start at 51, then 48. Each jump is −3.",
-   "48 − 3 = 45. 45 − 3 = 42.",
-   "Keep jumping −3: 39, 36, 33, 30.",
-   "Check: 30 − 3 = 27.",
-   "So the missing numbers are 45, 42, 39, 36, 33 and 30."
+   "Start at 0. Each jump is +3.",
+   "Jump to 3, then to 6.",
+   "6 + 3 = 9.",
+   "Jump +3 to 12, then to 15.",
+   "So the missing numbers are 9, 12 and 15."
   ],
-  "why": "Each number is 3 less. 30 − 3 = 27, the last number.",
+  "why": "Each jump is 3, so each number is 3 more.",
   "say": [
-   "Count back in 3s.",
-   "Take away 3 each time.",
-   "51, 48, 45, 42, 39,",
-   "36, 33, 30, 27."
+   "Each jump is 3.",
+   "Count in 3s: add 3 each time.",
+   "0, 3, 6, 9, 12, 15."
   ],
-  "answer": "The missing numbers are 45, 42, 39, 36, 33 and 30."
+  "answer": "The missing numbers are 9, 12 and 15."
  }
 }

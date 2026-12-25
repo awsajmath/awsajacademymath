@@ -9,7 +9,7 @@
   {"n": 7, "say": "Sharing finds how many in each; grouping finds how many groups.", "ask": "How many groups of 5 are in 10?", "look_for": {"right": "2 groups.", "mistake": "Says 5: gives the group size, not the number of groups."}},
   {"n": 8, "say": "Give 1 to each group, again and again.", "ask": "How many are in each group?", "look_for": {"right": "15 altogether, 5 groups, 3 in each group. 15 ÷ 5 = 3.", "mistake": "Making unequal rings."}},
   {"n": 9, "say": "Make groups of 5 until all are used.", "ask": "How many groups are there?", "look_for": {"right": "15 altogether, 3 groups, 5 in each group. 15 ÷ 5 = 3.", "mistake": "Writes 5 groups: mixes up the group size and the number of groups."}},
-  {"n": 10, "say": "Give 1 to each group, again and again.", "ask": "What is 12 ÷ 3?", "look_for": {"right": "4", "mistake": "Drawing 12 in one ring."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 12 ÷ 3?", "look_for": {"right": "Mariam: 4", "mistake": "Talal: puts all 12 counters in every ring."}},
   {"n": 11, "say": "Circle 2 at a time and count the rings.", "ask": "What is 14 ÷ 2?", "look_for": {"right": "7", "mistake": "Writes 14: counts the counters, not the rings."}},
   {"n": 12, "say": "30 split into 5 equal parts.", "ask": "What is 30 ÷ 5?", "look_for": {"right": "6", "mistake": "Writing 25: 30 − 5."}},
   {"n": 13, "say": "Decide if we know the team size or the number of teams.", "ask": "How many teams are there?", "look_for": {"right": "4 teams. Grouping.", "mistake": "Writes 5 teams: mixes up the team size and the number of teams."}},

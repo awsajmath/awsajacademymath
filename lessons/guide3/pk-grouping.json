@@ -9,7 +9,7 @@
   {"n": 7, "say": "Put the same number in each group.", "ask": "What do we count at the end?", "look_for": {"right": "We count the groups.", "mistake": "Counts all the things, not the groups."}},
   {"n": 8, "say": "I put 3 raisins on each cookie.", "ask": "How many cookies?", "look_for": {"right": "2. There are 2 groups of 3.", "mistake": "Gives one to each cookie, like sharing."}},
   {"n": 9, "say": "I have 9 raisins; 3 go on each cookie.", "ask": "How many cookies?", "look_for": {"right": "3. There are 3 groups of 3.", "mistake": "Says 9: counts the raisins, not the cookies."}},
-  {"n": 10, "say": "Let's put 2 raisins on each cookie.", "ask": "How many cookies?", "look_for": {"right": "4. There are 4 groups of 2.", "mistake": "Puts 3 on some cookies."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many cookies?", "look_for": {"right": "Noor: 4. There are 4 groups of 2.", "mistake": "Khalid: puts 3 raisins on some cookies."}},
   {"n": 11, "say": "Let's make towers of 3 with 12 cubes.", "ask": "How many towers?", "look_for": {"right": "4 towers of 3.", "mistake": "Makes towers of different heights."}},
   {"n": 12, "say": "Put 3 seeds in each pot; there are 7.", "ask": "How many seeds are left over?", "look_for": {"right": "2 pots of 3. 1 seed is left over.", "mistake": "Pushes the last seed into a pot, so it has 4."}},
   {"n": 13, "say": "There are 8 children; let's make teams of 4.", "ask": "How many teams?", "look_for": {"right": "2 teams of 4.", "mistake": "Makes teams of different sizes."}},

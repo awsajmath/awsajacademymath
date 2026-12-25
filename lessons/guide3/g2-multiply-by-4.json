@@ -9,7 +9,7 @@
   {"n": 7, "say": "To multiply by 4, double, then double again.", "ask": "How many in 3 groups of 4?", "look_for": {"right": "3 × 4 = 12", "mistake": "Says 7: adds 3 and 4 instead of counting the groups."}},
   {"n": 8, "say": "I count 8 groups of 4 counters.", "ask": "What is 8 × 4?", "look_for": {"right": "8 groups of 4. 8 × 4 = 32", "mistake": "Writing 8: the number of groups."}},
   {"n": 9, "say": "Double 7 is 14, and double 14 is 28.", "ask": "What is 7 × 4?", "look_for": {"right": "7 × 2 = 14, so 7 × 4 = 28", "mistake": "Doubling once only: writing 14."}},
-  {"n": 10, "say": "Each jump is 4, so count on in 4s.", "ask": "What is 5 × 4?", "look_for": {"right": "12, 16, 20. 5 × 4 = 20", "mistake": "Writing 13 after 12: counting in 1s."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 5 × 4?", "look_for": {"right": "Omar: 12, 16, 20. 5 × 4 = 20", "mistake": "Mariam: counts in 1s after 12."}},
   {"n": 11, "say": "4 rows of 10 is the same as 10 columns of 4.", "ask": "What two facts match the array?", "look_for": {"right": "4 × 10 = 40, 10 × 4 = 40", "mistake": "Writes 4 × 4 = 16: uses the rows twice."}},
   {"n": 12, "say": "Each card is 4 dirhams, and Dana sells 9 cards.", "ask": "How much money does Dana get?", "look_for": {"right": "9 × 4 = 36. 36 dirhams", "mistake": "Writes 13 dirhams: adds 9 + 4 instead of multiplying."}},
   {"n": 13, "say": "Find how many pencils in 8 sets, then compare with 29.", "ask": "Are there enough pencils?", "look_for": {"right": "8 × 4 = 32. Yes, 32 is more than 29", "mistake": "Stopping at 32 and not answering yes or no."}},

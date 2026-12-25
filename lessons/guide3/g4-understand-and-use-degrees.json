@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "A half turn goes halfway around.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How many degrees is a half turn?",
    "look_for": {
-    "right": "180°",
-    "mistake": "Writes 50: uses 100 as the full turn."
+    "right": "Sara: 180°",
+    "mistake": "Talal: uses 100 as the full turn."
    }
   },
   {

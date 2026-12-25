@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Each whole is 8 eighths.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 3 5/8 as an improper fraction?",
    "look_for": {
-    "right": "8/8 + 8/8 + 8/8 + 5/8 = 29/8",
-    "mistake": "Writes 24/8: forgets to add the 5."
+    "right": "Amna: 8/8 + 8/8 + 8/8 + 5/8 = 29/8",
+    "mistake": "Rashid: forgets to add the 5 eighths."
    }
   },
   {

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Do the parentheses first, then multiply, then subtract.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 20 − (3 + 5) × 2?",
    "look_for": {
-    "right": "4",
-    "mistake": "Gets 24: does 20 − 8 before multiplying by 2."
+    "right": "Majid: 4",
+    "mistake": "Mariam: subtracts before multiplying."
    }
   },
   {

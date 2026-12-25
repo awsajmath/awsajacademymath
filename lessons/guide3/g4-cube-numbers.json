@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "1 layer is 3 × 3, and there are 3 layers.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 3³?",
    "look_for": {
-    "right": "9; 27",
-    "mistake": "Writes 9: stops after 1 layer."
+    "right": "Ali: 9; 27",
+    "mistake": "Reem: stops after 1 layer."
    }
   },
   {

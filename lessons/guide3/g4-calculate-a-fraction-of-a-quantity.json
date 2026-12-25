@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Find 1/3 of 12, then take 2 of those parts.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 2/3 of 12?",
    "look_for": {
-    "right": "8",
-    "mistake": "Writes 4: forgets to multiply by 2."
+    "right": "Khalid: 8",
+    "mistake": "Fatima: forgets to multiply by 2."
    }
   },
   {

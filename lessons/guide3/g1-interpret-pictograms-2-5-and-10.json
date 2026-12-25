@@ -9,7 +9,7 @@
   {"n": 7, "say": "Read the key first and skip count along the row.", "ask": "How many goals did Bilal score?", "look_for": {"right": "4 goals. 1 circle is 2 goals: 2, 4.", "mistake": "Says 2: counts each circle as 1."}},
   {"n": 8, "say": "Read the key, then count in 2s.", "ask": "How many circles does Saad have?", "look_for": {"right": "8 goals (2, 4, 6, 8)", "mistake": "Writes 4 goals, counting each circle as 1."}},
   {"n": 9, "say": "Find each total, then the gap.", "ask": "What is 10 − 4?", "look_for": {"right": "10 − 4 = 6 more", "mistake": "Writes 3, finding the gap in circles, not goals."}},
-  {"n": 10, "say": "Count in 5s along the row.", "ask": "What is each circle worth?", "look_for": {"right": "25 children", "mistake": "Writes 5: counts each triangle as 1."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is each circle worth?", "look_for": {"right": "Khalid: 25 children", "mistake": "Mariam: counts each triangle as 1."}},
   {"n": 11, "say": "The longest row is the most popular.", "ask": "Which row is the longest?", "look_for": {"right": "tuna", "mistake": "Circles the shortest row."}},
   {"n": 12, "say": "Find each total, then the gap.", "ask": "What is 25 − 10?", "look_for": {"right": "25 − 10 = 15 more", "mistake": "Writes 3: finds the gap in triangles, not children."}},
   {"n": 13, "say": "Put together: add every row.", "ask": "What is 4 + 8 + 10?", "look_for": {"right": "4 + 8 + 10 = 22 goals", "mistake": "Writes 11: adds the circles, not the goals."}},

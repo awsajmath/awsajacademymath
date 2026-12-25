@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The hour is 21, so we subtract 12.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 21 − 12?",
    "look_for": {
-    "right": "9:12 p.m.",
-    "mistake": "Writes 9:00: drops the 12 minutes."
+    "right": "Aisha: 9:12 p.m.",
+    "mistake": "Talal: drops the 12 minutes."
    }
   },
   {

@@ -9,7 +9,7 @@
   {"n": 7, "say": "10 is still 10, however we lay it out.", "ask": "How many in all?", "look_for": {"right": "I can see 5 here and 5 here. 10 in all.", "mistake": "Thinks moving them changes how many."}},
   {"n": 8, "say": "I count each tray, then all of them.", "ask": "How many in all?", "look_for": {"right": "5 here and 5 here. There are 10 in all.", "mistake": "Says 5: counts one tray only."}},
   {"n": 9, "say": "I move the same 10 pom-poms.", "ask": "Is it still 10?", "look_for": {"right": "Yes: still 10, we only moved them.", "mistake": "Thinks the circle has more."}},
-  {"n": 10, "say": "Count each tray, then count them all.", "ask": "How many in all?", "look_for": {"right": "10. 8 here and 2 here. 10 in all.", "mistake": "Says 2: counts one tray only."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many in all?", "look_for": {"right": "Yousef: 10. 8 here and 2 here. 10 in all.", "mistake": "Noor: counts only one tray."}},
   {"n": 11, "say": "Count each tray, then count them all.", "ask": "How many in all?", "look_for": {"right": "7 here and 3 here. 10 in all.", "mistake": "Counts only the big tray and says 7."}},
   {"n": 12, "say": "Count each tray, then count them all.", "ask": "How many in all?", "look_for": {"right": "6 here and 4 here. 10 in all.", "mistake": "Counts one twice and says 11."}},
   {"n": 13, "say": "Count each tray, then count them all.", "ask": "How many in all?", "look_for": {"right": "9 here and 1 here. 10 in all.", "mistake": "Thinks 10 must be 5 and 5."}},

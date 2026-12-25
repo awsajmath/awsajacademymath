@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: 2D shape, side and corner.", "ask": "What does “2D shape” mean?", "look_for": {"right": "2D shape means a flat shape.", "mistake": "Says a turned square is not a square."}},
   {"n": 8, "say": "Let's count the sides of this shape.", "ask": "What is the name of this shape?", "look_for": {"right": "3 sides · triangle", "mistake": "Says not a triangle because it points down."}},
   {"n": 9, "say": "Let's find the squares.", "ask": "Which shapes are squares?", "look_for": {"right": "A and C", "mistake": "Leaves out C: thinks a turned square is not a square."}},
-  {"n": 10, "say": "Let's find the circles.", "ask": "Which shapes are circles?", "look_for": {"right": "A and D", "mistake": "Circles B: thinks the oval is a circle."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which shapes are circles?", "look_for": {"right": "Hessa: A and D", "mistake": "Saad: thinks the oval is a circle."}},
   {"n": 11, "say": "Let's find the triangles.", "ask": "Which shapes are triangles?", "look_for": {"right": "A and C", "mistake": "Circles B or D: thinks any pointy shape is a triangle."}},
   {"n": 12, "say": "Reem says it is a triangle, so let's check.", "ask": "Is Reem right?", "look_for": {"right": "False. It has 5 sides.", "mistake": "Says true: sees a point on top and does not count sides."}},
   {"n": 13, "say": "Let's find a flat shape on a can.", "ask": "What shape is on the end?", "look_for": {"right": "circle", "mistake": "Says cylinder: names the can, not the flat end."}},

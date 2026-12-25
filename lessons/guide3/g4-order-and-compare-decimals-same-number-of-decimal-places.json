@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "The tenths match, so the hundredths decide.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Which bag has a smaller mass?",
    "look_for": {
-    "right": "sugar (0 hundredths are less than 4 hundredths)",
-    "mistake": "Picks flour: looks at the thousandths."
+    "right": "Fatima: sugar (0 hundredths are less than 4 hundredths)",
+    "mistake": "Yousef: looks at the thousandths first."
    }
   },
   {

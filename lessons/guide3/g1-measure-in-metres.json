@@ -9,7 +9,7 @@
   {"n": 7, "say": "Small things use centimeters and big things use meters.", "ask": "Should we measure a room in cm or m?", "look_for": {"right": "Meters. A room is big.", "mistake": "Picks cm for a room."}},
   {"n": 8, "say": "Count the meter sticks end to end.", "ask": "How many meter sticks long is the table?", "look_for": {"right": "2 m", "mistake": "Counts a stick twice."}},
   {"n": 9, "say": "Look at which top is higher.", "ask": "Is the stick higher than the chair?", "look_for": {"right": "shorter", "mistake": "Circles taller: tells about the stick, not the chair."}},
-  {"n": 10, "say": "Look at which top is higher.", "ask": "Is the bookcase higher than the stick?", "look_for": {"right": "taller", "mistake": "Circles shorter: tells about the stick, not the bookcase."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Is the bookcase higher than the stick?", "look_for": {"right": "Khalid: taller", "mistake": "Reem: tells about the stick, not the bookcase."}},
   {"n": 11, "say": "Start at 0 m.", "ask": "Where is 0 m?", "look_for": {"right": "2 m", "mistake": "Writes 3 m: reads the top of the ruler, not the top of the door."}},
   {"n": 12, "say": "Find the nearest meter.", "ask": "Is the end closer to 2 m or 3 m?", "look_for": {"right": "about 3 m", "mistake": "Writes 2 m, reading the mark before."}},
   {"n": 13, "say": "Picture a pencil next to a meter stick.", "ask": "Is a pencil longer than a meter?", "look_for": {"right": "cm", "mistake": "Circles m: thinks a pencil is long, so uses meters."}},

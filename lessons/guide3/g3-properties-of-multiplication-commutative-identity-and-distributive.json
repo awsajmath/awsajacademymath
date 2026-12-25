@@ -10,7 +10,7 @@
   {"n": 8, "say": "I turn the array: 4 rows of 6 become 6 rows of 4.", "ask": "Do both arrays have the same number of dots?", "look_for": {"right": "24 · 24 (commutative)", "mistake": "Thinks turning the array changes the product."}},
   {"n": 9, "say": "1 row of 9 is 9.", "ask": "What is 9 × 1?", "look_for": {"right": "9 · 9 (identity)", "mistake": "Writes 10: adds 9 + 1."}},
   {"n": 10, "say": "I split 7 rows of 6 into 5 rows and 2 rows.", "ask": "What is 30 + 12?", "look_for": {"right": "30 · 12 · 42", "mistake": "Writes 13 for 7 × 6: adds 7 + 6."}},
-  {"n": 11, "say": "3 × 8 = 24, so let's switch the factors.", "ask": "What is 8 × 3?", "look_for": {"right": "24 (commutative)", "mistake": "Writes 11: adds 8 + 3 and does not use 3 × 8 = 24."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 8 × 3?", "look_for": {"right": "Noor: 24 (commutative)", "mistake": "Rashid: adds 8 and 3."}},
   {"n": 12, "say": "Let's find the missing number in ___ × 1 = 12.", "ask": "What times 1 is 12?", "look_for": {"right": "12 (identity)", "mistake": "Writes 11: thinks × 1 adds 1."}},
   {"n": 13, "say": "Let's split 8 rows of 4 into 5 rows and 3 rows.", "ask": "What is 20 + 12?", "look_for": {"right": "20 · 12 · 32", "mistake": "Stops at 20: forgets to add the 3 rows."}},
   {"n": 14, "say": "Let's look at 6 × 9 = 9 × 6.", "ask": "Which property switches the factors?", "look_for": {"right": "commutative", "mistake": "Circles distributive: mixes up the names."}},

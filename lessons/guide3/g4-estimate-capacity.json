@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "A quarter full means the pitcher holds 4 times as much.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is the capacity of the pitcher?",
    "look_for": {
-    "right": "400 mL",
-    "mistake": "Writes 200 mL: doubles instead of multiplying by 4."
+    "right": "Noor: 400 mL",
+    "mistake": "Ali: doubles, as if it is half full."
    }
   },
   {

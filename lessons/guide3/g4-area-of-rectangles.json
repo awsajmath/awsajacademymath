@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count the rows and the squares in each row.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is the area of the rectangle?",
    "look_for": {
-    "right": "2 × 7 = 14. 14 square cm.",
-    "mistake": "Writes 9: adds 2 + 7."
+    "right": "Omar: 2 × 7 = 14. 14 square cm.",
+    "mistake": "Noor: adds the length and the width."
    }
   },
   {

@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Count the digits first.",
-   "ask": "Which sign goes between 100,001 and 64,032?",
+   "say": "Descending means greatest first, so count the digits.",
+   "ask": "What is the order from greatest to smallest?",
    "look_for": {
-    "right": ">",
-    "mistake": "Writes <: thinks 64,032 is greater because 6 is greater than 1."
+    "right": "45,985, 45,590, 45,006, 4,923",
+    "mistake": "Puts 4,923 first: does not count the digits."
    }
   },
   {
    "n": 10,
-   "say": "The thousands are the first column that is different.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Which sign goes between 382,145 and 386,145?",
    "look_for": {
-    "right": "<",
-    "mistake": "Writes >: turns the sign around."
+    "right": "Aisha: <",
+    "mistake": "Khalid: turns the sign around."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Descending means greatest first, so count the digits.",
-   "ask": "What is the order from greatest to smallest?",
+   "say": "Count the digits first.",
+   "ask": "Which sign goes between 100,001 and 64,032?",
    "look_for": {
-    "right": "45,985, 45,590, 45,006, 4,923",
-    "mistake": "Puts 4,923 first: does not count the digits."
+    "right": ">",
+    "mistake": "Writes <: thinks 64,032 is greater because 6 is greater than 1."
    }
   },
   {

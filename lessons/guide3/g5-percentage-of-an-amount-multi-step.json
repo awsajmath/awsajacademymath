@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "75% is 3 groups of 25%.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 75% of 340?",
    "look_for": {
-    "right": "85; 255",
-    "mistake": "Writes 85: finds 25% and stops, not 3 groups of 25%."
+    "right": "Hamad: 85; 255",
+    "mistake": "Fatima: finds 25% and stops."
    }
   },
   {

@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Look at the 2 cups.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Which cup is for the small bear?",
    "look_for": {
-    "right": "The small cup.",
-    "mistake": "Circles the big cup: matches it to the big bear."
+    "right": "Aisha: The small cup.",
+    "mistake": "Omar: picks the cup for the big bear."
    }
   },
   {

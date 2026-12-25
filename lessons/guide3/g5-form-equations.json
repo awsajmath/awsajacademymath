@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "3 cubes equal 18.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is the equation?",
    "look_for": {
-    "right": "3x = 18",
-    "mistake": "Writes x + 3 = 18: adds 3 instead of writing 3 groups of x."
+    "right": "Majid: 3x = 18",
+    "mistake": "Amna: adds 3, not 3 groups of x."
    }
   },
   {

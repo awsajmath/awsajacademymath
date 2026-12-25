@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "2 halves make 1 whole.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 9/2 as a mixed number?",
    "look_for": {
-    "right": "4 1/2",
-    "mistake": "Writes 4 1/9: changes the denominator to 9."
+    "right": "Reem: 4 1/2",
+    "mistake": "Rashid: changes the denominator to 9."
    }
   },
   {

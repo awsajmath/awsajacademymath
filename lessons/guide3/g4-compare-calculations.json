@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "651 is the same, so compare 286 and 283.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Which sign goes between 651 − 286 and 651 − 283?",
    "look_for": {
-    "right": "<",
-    "mistake": "Writes >: thinks taking away more leaves more."
+    "right": "Majid: <",
+    "mistake": "Hessa: thinks taking away more leaves more."
    }
   },
   {

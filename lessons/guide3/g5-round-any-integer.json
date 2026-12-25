@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Find the multiples and the midpoint with me.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Is 563,180 past 565,000?",
    "look_for": {
-    "right": "No, so it rounds down to 560,000.",
-    "mistake": "Writing 570,000: thinks 6 means round up."
+    "right": "Dana: No, so it rounds down to 560,000.",
+    "mistake": "Jassim: looks at the 6 and rounds up."
    }
   },
   {

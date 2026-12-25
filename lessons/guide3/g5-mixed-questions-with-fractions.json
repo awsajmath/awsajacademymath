@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Area is length × width.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 3/4 × 2/3?",
    "look_for": {
-    "right": "6/12 = 1/2 m²",
-    "mistake": "Adding: 1 5/12."
+    "right": "Dana: 6/12 = 1/2 m²",
+    "mistake": "Majid: adds the length and the width."
    }
   },
   {

@@ -8,7 +8,7 @@
   {"n": 6, "say": "Let's check our answers.", "ask": "How many dots in the ten frame?", "look_for": {"right": "5: 5 · 6: 30 · 7: 10", "mistake": "Says 9 for C: loses count going 1 by 1."}},
   {"n": 7, "say": "Let's count in 5s.", "ask": "What does “count in 5s” mean?", "look_for": {"right": "Count in 5s means say 5, 10, 15, 20.", "mistake": "Counts 1 by 1, not one 5 at a time."}},
   {"n": 8, "say": "Let's count hands in 5s.", "ask": "What do we say for each hand?", "look_for": {"right": "10, 15", "mistake": "Says 6 for the second hand."}},
-  {"n": 9, "say": "Let's count the ten frame rows in 5s.", "ask": "How many counters in all?", "look_for": {"right": "15", "mistake": "Says 3: counts the rows, not the counters."}},
+  {"n": 9, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many counters in all?", "look_for": {"right": "Reem: 15", "mistake": "Ali: counts the rows, not the counters."}},
   {"n": 10, "say": "Let's find the missing numbers.", "ask": "What are the missing numbers?", "look_for": {"right": "15, 25", "mistake": "Writes 11: counts on by 1 after 10."}},
   {"n": 11, "say": "Let's count back.", "ask": "What are the missing numbers?", "look_for": {"right": "20, 10", "mistake": "Writes 35: counts on, not back."}},
   {"n": 12, "say": "Let's check Jassim.", "ask": "Is Jassim right?", "look_for": {"right": "False. After 15 comes 20. 5s end in 5 or 0.", "mistake": "Circles True: thinks 21 comes after 15."}},

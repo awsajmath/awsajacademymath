@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Look at how 47 changes, then change 74 the opposite way.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 47 + 74 = 42 + □?",
    "look_for": {
-    "right": "79",
-    "mistake": "Writes 69: moves both numbers down."
+    "right": "Amna: 79",
+    "mistake": "Nasser: moves both numbers down."
    }
   },
   {

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Find all the factors of each number.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Which numbers are prime?",
    "look_for": {
-    "right": "1, 3, 9 (No)",
-    "mistake": "Says 9 is prime because it is odd."
+    "right": "Amna: 1, 3, 9 (No)",
+    "mistake": "Nasser: thinks all odd numbers are prime."
    }
   },
   {

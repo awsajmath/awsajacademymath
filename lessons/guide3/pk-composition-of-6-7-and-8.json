@@ -9,7 +9,7 @@
   {"n": 7, "say": "Move the spots: the whole stays the same.", "ask": "Does the whole change?", "look_for": {"right": "No: 2 parts still make the same whole.", "mistake": "Thinks the whole changes when spots move."}},
   {"n": 8, "say": "I put 6 spots on the ladybug.", "ask": "How many on each wing?", "look_for": {"right": "3 and 3 are the parts; the whole is 6.", "mistake": "Says the whole is 3."}},
   {"n": 9, "say": "I find another way to make 6.", "ask": "Is the whole still 6?", "look_for": {"right": "4 and 2 are the parts; the whole is 6.", "mistake": "Thinks the whole changed."}},
-  {"n": 10, "say": "6 spots, and 2 are on this wing.", "ask": "How many on the other wing?", "look_for": {"right": "4 on the other wing. The whole is 6.", "mistake": "Puts 6 spots on the other wing."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many on the other wing?", "look_for": {"right": "Yousef: 4 on the other wing. The whole is 6.", "mistake": "Aisha: puts the whole on one wing."}},
   {"n": 11, "say": "Put 8 spots on the ladybug.", "ask": "How many on each wing?", "look_for": {"right": "4 and 4 are the parts; the whole is 8.", "mistake": "Counts one wing only and says the whole is 4."}},
   {"n": 12, "say": "Find another way to make 8.", "ask": "What are the parts now?", "look_for": {"right": "5 and 3 are the parts; the whole is 8.", "mistake": "Says 4 and 4: gives the last way again."}},
   {"n": 13, "say": "Put 7 spots on the ladybug.", "ask": "How many on each wing?", "look_for": {"right": "5 and 2 are the parts; the whole is 7.", "mistake": "Says the whole is 8."}},

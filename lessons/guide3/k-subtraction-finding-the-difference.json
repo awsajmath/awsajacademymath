@@ -8,7 +8,7 @@
   {"n": 6, "say": "Let's check our answers.", "ask": "What comes after 7?", "look_for": {"right": "5: 4 · 6: B · 7: 8", "mistake": "Writes 6: counts back, not on."}},
   {"n": 7, "say": "Let's learn 3 words: difference, more and fewer.", "ask": "What does “difference” mean?", "look_for": {"right": "Difference means how many more or how many fewer.", "mistake": "Adds the 2 groups."}},
   {"n": 8, "say": "Let's find how many more apples Fatima has.", "ask": "How many more does Fatima have?", "look_for": {"right": "Fatima has 2 more than Mo", "mistake": "Writes 8: adds all the apples."}},
-  {"n": 9, "say": "Let's find how many fewer cookies Bilal has.", "ask": "How many fewer does Bilal have?", "look_for": {"right": "Bilal has 4 fewer than Joud.", "mistake": "Writes 8: gives Joud's cookies, not the difference."}},
+  {"n": 9, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many fewer does Bilal have?", "look_for": {"right": "Fatima: Bilal has 4 fewer than Joud.", "mistake": "Omar: gives Joud's cookies, not the difference."}},
   {"n": 10, "say": "Let's compare 2 towers.", "ask": "What is the difference?", "look_for": {"right": "3. 7 − 4 = 3.", "mistake": "Writes 11: adds 7 and 4."}},
   {"n": 11, "say": "Let's check a difference.", "ask": "Is it true or false?", "look_for": {"right": "True. 11 − 4 = 7.", "mistake": "Circles False: adds 11 and 4 and gets 15."}},
   {"n": 12, "say": "Hamad has 2 more than Khawla.", "ask": "How many marbles does Khawla have?", "look_for": {"right": "4. 6 − 2 = 4.", "mistake": "Writes 8: adds 2 because it says more."}},

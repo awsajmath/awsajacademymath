@@ -10,7 +10,7 @@
   {"n": 8, "say": "Khadija has 1 more apple than Mo.", "ask": "What is 4 + 1?", "look_for": {"right": "4 + 1 = 5. Khadija has 5 apples.", "mistake": "Writes 3 (1 less)."}},
   {"n": 9, "say": "Let's add 2 on the number line.", "ask": "What is 4 + 2?", "look_for": {"right": "4 + 2 = 6", "mistake": "Says 5 (counted the 4 as a jump)."}},
   {"n": 10, "say": "Let's subtract 2 on the number line.", "ask": "What is 6 − 2?", "look_for": {"right": "6 − 2 = 4", "mistake": "Jumps forward to 8."}},
-  {"n": 11, "say": "Mo has 2 fewer candies than Rashid.", "ask": "What is 7 − 2?", "look_for": {"right": "7 − 2 = 5. Mo has 5 candies.", "mistake": "Writes 9: adds 2 for fewer."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 7 − 2?", "look_for": {"right": "Aisha: 7 − 2 = 5. Mo has 5 candies.", "mistake": "Khalid: adds 2 for fewer."}},
   {"n": 12, "say": "2 different jumps land on the same number.", "ask": "What do you notice?", "look_for": {"right": "9 − 1 = 8 and 6 + 2 = 8. Both land on 8.", "mistake": "Jumps forward and writes 10 for 9 − 1."}},
   {"n": 13, "say": "Khadija says 5 − 2 = 4.", "ask": "What is 5 − 2?", "look_for": {"right": "False. 5 − 2 = 3. Khadija counted the 5.", "mistake": "Says true: counts the 5 as a jump, like Khadija."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "3 + 1 = 4", "mistake": "Guesses without looking at the picture."}},

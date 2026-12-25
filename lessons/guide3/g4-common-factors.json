@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "List the factors of 10 and of 15.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What are the common factors of 10 and 15?",
    "look_for": {
-    "right": "10: 1, 2, 5, 10. 15: 1, 3, 5, 15. Common factors: 1 and 5",
-    "mistake": "Writes 5 only: forgets 1."
+    "right": "Saad: 10: 1, 2, 5, 10. 15: 1, 3, 5, 15. Common factors: 1 and 5",
+    "mistake": "Mariam: forgets 1."
    }
   },
   {

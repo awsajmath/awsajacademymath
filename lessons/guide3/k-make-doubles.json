@@ -8,7 +8,7 @@
   {"n": 6, "say": "Let's check our answers.", "ask": "How many fingers are there?", "look_for": {"right": "5: No · 6: 4 · 7: 7", "mistake": "7: says 4: counts only one hand."}},
   {"n": 7, "say": "Let's make doubles: the same group again.", "ask": "What does “double” mean?", "look_for": {"right": "Double means the same group again, then count them all.", "mistake": "Says double 3 is 4: adds 1 more."}},
   {"n": 8, "say": "Let's make the same again with fingers.", "ask": "What is double 3?", "look_for": {"right": "Double 3 is 6.", "mistake": "Shows 4 on the second hand."}},
-  {"n": 9, "say": "Let's draw the same on a ten frame.", "ask": "What is double 4?", "look_for": {"right": "Draw 4. 4 + 4 = 8. Double 4 is 8.", "mistake": "Writes 44: puts the two 4s side by side."}},
+  {"n": 9, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is double 4?", "look_for": {"right": "Hamad: Draw 4. 4 + 4 = 8. Double 4 is 8.", "mistake": "Aisha: puts the two 4s side by side."}},
   {"n": 10, "say": "Let's match doubles to additions.", "ask": "Which ones match?", "look_for": {"right": "Double 3 → 3 + 3. Double 5 → 5 + 5. Double 2 → 2 + 2.", "mistake": "Matches Double 3 to 5 + 5: draws straight across."}},
   {"n": 11, "say": "Let's check if it is a double.", "ask": "Is it a double?", "look_for": {"right": "No. 4 and 3 are not the same.", "mistake": "Circles Yes: sees 2 plates, not 4 and 3 cookies."}},
   {"n": 12, "say": "Tamim says double 3 is 4.", "ask": "Is Tamim right?", "look_for": {"right": "False. Double 3 is 6.", "mistake": "Circles True: adds 1 more, not 3 more."}},

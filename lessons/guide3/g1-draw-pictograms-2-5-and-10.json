@@ -9,7 +9,7 @@
   {"n": 7, "say": "Read the key and skip count to find the circles.", "ask": "If 1 circle is 5 votes, how many circles show 15?", "look_for": {"right": "3 circles. 5, 10, 15.", "mistake": "Draws 15 circles: one for each vote, not one for 5."}},
   {"n": 8, "say": "Read the key first: 1 circle is 5 votes.", "ask": "How many circles show 15 votes?", "look_for": {"right": "tennis 1, rugby 3, football 4 circles", "mistake": "Draws 15 circles, one for each vote."}},
   {"n": 9, "say": "1 circle is 2 children.", "ask": "What does half a circle show?", "look_for": {"right": "apple 3, banana 1 and a half, pear 2 circles", "mistake": "Draws 3 circles for 3 bananas."}},
-  {"n": 10, "say": "Count in 2s to 10.", "ask": "How many 2s make 10?", "look_for": {"right": "5 circles (2, 4, 6, 8, 10)", "mistake": "Draws 10 circles: one for each vote, not one for 2."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many 2s make 10?", "look_for": {"right": "Aisha: 5 circles (2, 4, 6, 8, 10)", "mistake": "Yousef: draws 1 circle for each vote."}},
   {"n": 11, "say": "Count in 10s to 30.", "ask": "How many 10s make 30?", "look_for": {"right": "3 circles", "mistake": "Draws 30 circles: one for each child, not one for 10."}},
   {"n": 12, "say": "Read the key, then count in 10s.", "ask": "How many circles show 20 votes?", "look_for": {"right": "red 2, blue 4, green half a circle", "mistake": "Draws 5 circles for green."}},
   {"n": 13, "say": "Think about how many circles each key needs.", "ask": "How many circles show 20 votes with 1 circle = 5?", "look_for": {"right": "1 circle = 5 votes (fewer circles to draw)", "mistake": "Picks 1 circle = 1 vote because it is easy to count."}},

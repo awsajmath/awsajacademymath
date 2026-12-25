@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Majid catches 2 more frogs.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is the expression?",
    "look_for": {
-    "right": "f + 2",
-    "mistake": "Writes 2f: multiplies by 2 instead of adding 2 frogs."
+    "right": "Reem: f + 2",
+    "mistake": "Nasser: multiplies by 2, not adds 2."
    }
   },
   {

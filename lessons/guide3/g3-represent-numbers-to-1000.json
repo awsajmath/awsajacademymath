@@ -10,7 +10,7 @@
   {"n": 8, "say": "I count the jars of 100, the jars of 10, then the loose candies.", "ask": "How many candies are there?", "look_for": {"right": "3 hundreds, 6 tens, 4 ones: 364 candies.", "mistake": "Counts every jar as 1 and writes 13."}},
   {"n": 9, "say": "A flat is 100, a rod is 10 and a cube is 1.", "ask": "What number do the blocks show?", "look_for": {"right": "2 hundreds, 5 tens, 8 ones: 258.", "mistake": "Writes 200508: joins 200, 50 and 8."}},
   {"n": 10, "say": "There are no tens, so we write a 0 as a place holder.", "ask": "What number is shown?", "look_for": {"right": "2 hundreds, 0 tens, 4 ones: 204.", "mistake": "Writes 24 and drops the place holder."}},
-  {"n": 11, "say": "Let's write 4 hundreds, 2 tens and 5 ones as a number.", "ask": "What is the number?", "look_for": {"right": "425", "mistake": "Writes 40025: joins 400, 20 and 5."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the number?", "look_for": {"right": "Sara: 425", "mistake": "Yousef: joins the 3 numbers together."}},
   {"n": 12, "say": "The pieces are mixed up, so we sort them first.", "ask": "How many tens are there?", "look_for": {"right": "3 hundreds, 4 tens, 7 ones: 347.", "mistake": "Misses a rod or a cube when the pieces are mixed up."}},
   {"n": 13, "say": "There are no loose candies.", "ask": "What is the ones digit?", "look_for": {"right": "6 hundreds, 5 tens, 0 ones: 650.", "mistake": "Writes 65 and forgets the 0 ones."}},
   {"n": 14, "say": "Read the value on each counter.", "ask": "What is each counter worth?", "look_for": {"right": "5 hundreds, 2 tens, 3 ones: 523.", "mistake": "Counts the counters and writes 10."}},

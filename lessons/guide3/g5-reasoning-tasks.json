@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Try multiplying by 1 or by 0.5.",
-   "ask": "Is Bilal right?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "False. 6 × 1 = 6 and 6 × 0.5 = 3. 1 example shows it is not always true.",
-    "mistake": "Agreeing that multiplying always makes it bigger."
+    "right": "False. 0.3 = 0.30 and 30 hundredths is more than 25 hundredths.",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Write the first few multiples of 6.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Is a multiple of 6 always a multiple of 3?",
    "look_for": {
-    "right": "always (6 = 2 × 3, so every multiple of 6 is a multiple of 3)",
-    "mistake": "Says sometimes: does not see that 6 = 2 × 3, so 6s are always 3s."
+    "right": "Majid: always (6 = 2 × 3, so every multiple of 6 is a multiple of 3)",
+    "mistake": "Hessa: turns it around: checks 3s, not 6s."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Try multiplying by 1 or by 0.5.",
+   "ask": "Is Bilal right?",
    "look_for": {
-    "right": "False. 0.3 = 0.30 and 30 hundredths is more than 25 hundredths.",
-    "mistake": "Guesses without looking at the picture."
+    "right": "False. 6 × 1 = 6 and 6 × 0.5 = 3. 1 example shows it is not always true.",
+    "mistake": "Agreeing that multiplying always makes it bigger."
    }
   },
   {

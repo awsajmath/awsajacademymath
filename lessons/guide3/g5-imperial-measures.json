@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Each gallon is 8 pints.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 40 ÷ 8?",
    "look_for": {
-    "right": "5",
-    "mistake": "Writing 320 by multiplying."
+    "right": "Yousef: 5",
+    "mistake": "Sara: multiplies by 8, not divides."
    }
   },
   {

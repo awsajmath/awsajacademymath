@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Each interval is 200,000.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Where does the arrow point?",
    "look_for": {
-    "right": "600,000",
-    "mistake": "Reading 3 intervals as 300,000."
+    "right": "Rashid: 600,000",
+    "mistake": "Reem: counts each interval as 100,000."
    }
   },
   {

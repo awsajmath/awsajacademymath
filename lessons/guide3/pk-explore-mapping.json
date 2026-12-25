@@ -9,7 +9,7 @@
   {"n": 7, "say": "A map shows a real place from above.", "ask": "What does above mean on a map?", "look_for": {"right": "Above is higher on the map.", "mistake": "Says above means on top, not higher on the map."}},
   {"n": 8, "say": "A bird looks down on the school.", "ask": "What can you see on the map?", "look_for": {"right": "I can see a playground.", "mistake": "Names things that are not on the map."}},
   {"n": 9, "say": "I point to the school, then the playground.", "ask": "What is next to the school?", "look_for": {"right": "The playground is next to the school.", "mistake": "Says the playground is in the school."}},
-  {"n": 10, "say": "Find the small boxes on the map.", "ask": "What else can you see?", "look_for": {"right": "I can see a parking lot. It has cars in it.", "mistake": "Thinks the small boxes are toys, not cars from above."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What else can you see?", "look_for": {"right": "Amna: I can see a parking lot. It has cars in it.", "mistake": "Ali: points to the garden."}},
   {"n": 11, "say": "Find the road, then go up the page.", "ask": "Where is the parking lot?", "look_for": {"right": "The parking lot is above the road.", "mistake": "Says below: mixes up above and below."}},
   {"n": 12, "say": "Point to the palm trees.", "ask": "What is next to the garden?", "look_for": {"right": "The garden is next to the parking lot.", "mistake": "Points to a place far from the garden."}},
   {"n": 13, "say": "Follow the path from the school door.", "ask": "Where do we go first?", "look_for": {"right": "School door, along the path, over the crossing, to the garden.", "mistake": "Jumps straight to the garden and skips the path."}},

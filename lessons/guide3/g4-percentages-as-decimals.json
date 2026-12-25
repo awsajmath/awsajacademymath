@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Let's read the chart in hundredths.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 0.67 as a percent?",
    "look_for": {
-    "right": "67. 67%.",
-    "mistake": "Writes 6.7%: puts the point in the wrong place."
+    "right": "Fatima: 67. 67%.",
+    "mistake": "Omar: puts the point in the wrong place."
    }
   },
   {

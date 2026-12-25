@@ -9,7 +9,7 @@
   {"n": 7, "say": "When we subitize, we just know how many.", "ask": "What is zero?", "look_for": {"right": "Zero is none, nothing there.", "mistake": "Thinks zero is not a number."}},
   {"n": 8, "say": "Look at the cake, then show me.", "ask": "How many candles can you see?", "look_for": {"right": "3. I can subitize 3.", "mistake": "Counts 1, 2, 3 out loud and is too slow."}},
   {"n": 9, "say": "This cake has no candles.", "ask": "How many candles?", "look_for": {"right": "0. A closed hand shows zero.", "mistake": "Shows 1 finger for none."}},
-  {"n": 10, "say": "Look at the second cake, then show me.", "ask": "How many candles?", "look_for": {"right": "4. I can subitize 4.", "mistake": "Shows 2 fingers: copies the first cake."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many candles?", "look_for": {"right": "Majid: 4. I can subitize 4.", "mistake": "Sara: copies the first cake."}},
   {"n": 11, "say": "Look fast, then show your fingers.", "ask": "How do you know?", "look_for": {"right": "5 candles: I can subitize 5.", "mistake": "Says 4: misses the last candle in the row."}},
   {"n": 12, "say": "Look at both plates fast.", "ask": "Is it the same amount?", "look_for": {"right": "4 and 4: the same amount in a new pattern.", "mistake": "Says the new pattern has more."}},
   {"n": 13, "say": "Turn over 2 cards and say how many.", "ask": "Which 2 cards show the same amount?", "look_for": {"right": "3 dots and the plate of 3; blank card and empty plate.", "mistake": "Matches the 2 plates: they look alike, not the same amount."}},

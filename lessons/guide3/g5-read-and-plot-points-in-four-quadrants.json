@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Left is negative.",
-   "ask": "What are the coordinates of B?",
+   "say": "Look at the sign of each number in (−4, 5).",
+   "ask": "Which quadrant is (−4, 5) in?",
    "look_for": {
-    "right": "(−4, 2)",
-    "mistake": "Writing (4, 2) and missing the minus sign."
+    "right": "b) 2nd (x negative, y positive)",
+    "mistake": "Chooses the 4th: mixes up the signs; the 4th is right and down."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Start at 0 and go across first.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What are the coordinates of D?",
    "look_for": {
-    "right": "(4, −1)",
-    "mistake": "Writes (−1, 4): reads down first, then across."
+    "right": "Lulwa: (4, −1)",
+    "mistake": "Rashid: reads down first, then across."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Look at the sign of each number in (−4, 5).",
-   "ask": "Which quadrant is (−4, 5) in?",
+   "say": "Left is negative.",
+   "ask": "What are the coordinates of B?",
    "look_for": {
-    "right": "b) 2nd (x negative, y positive)",
-    "mistake": "Chooses the 4th: mixes up the signs; the 4th is right and down."
+    "right": "(−4, 2)",
+    "mistake": "Writing (4, 2) and missing the minus sign."
    }
   },
   {

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The denominators are the same.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Which sign goes between 3/8 and 7/8?",
    "look_for": {
-    "right": "3/8 < 7/8",
-    "mistake": "Writes >: reads the sign the wrong way."
+    "right": "Talal: 3/8 < 7/8",
+    "mistake": "Reem: reads the sign the wrong way."
    }
   },
   {

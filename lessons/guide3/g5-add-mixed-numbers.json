@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Change both parts to tenths.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 1 1/2 + 2 1/5?",
    "look_for": {
-    "right": "3 7/10",
-    "mistake": "Writes 3 2/7: adds the tops and the bottoms of 1/2 and 1/5."
+    "right": "Ali: 3 7/10",
+    "mistake": "Fatima: adds the tops and the bottoms."
    }
   },
   {

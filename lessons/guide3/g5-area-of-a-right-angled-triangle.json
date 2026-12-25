@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Find the rectangle first.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is half of 18?",
    "look_for": {
-    "right": "18. 9 square cm.",
-    "mistake": "Giving 18 for the triangle."
+    "right": "Talal: 18. 9 square cm.",
+    "mistake": "Hessa: forgets to find half of the rectangle."
    }
   },
   {

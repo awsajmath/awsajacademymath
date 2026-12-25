@@ -9,7 +9,7 @@
   {"n": 7, "say": "Touch and count; the last number tells how many.", "ask": "What does the last number tell us?", "look_for": {"right": "It tells how many there are.", "mistake": "Counts again when asked how many."}},
   {"n": 8, "say": "I touch each counter on the ten frame.", "ask": "How many can you see?", "look_for": {"right": "8. I can see 8.", "mistake": "Counts a counter twice and says 9."}},
   {"n": 9, "say": "There are 6 chicks; let's count the dots.", "ask": "Are the dots 6 too?", "look_for": {"right": "Yes: 6 chicks and 6 dots, both 6.", "mistake": "Thinks different pictures must be different numbers."}},
-  {"n": 10, "say": "The top row is 5, so we count on.", "ask": "How many can you see?", "look_for": {"right": "7. I can see 7.", "mistake": "Starts again at 1 on the bottom row."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many can you see?", "look_for": {"right": "Hessa: 7. I can see 7.", "mistake": "Majid: starts again at 1."}},
   {"n": 11, "say": "One hand is 5, so count on.", "ask": "How many fingers?", "look_for": {"right": "7. There are 7 fingers.", "mistake": "Counts the thumb twice and says 8."}},
   {"n": 12, "say": "Move each pencil as you count it.", "ask": "How many pencils?", "look_for": {"right": "8. There are 8 pencils.", "mistake": "Loses track and counts a pencil twice."}},
   {"n": 13, "say": "Count each card, then sort it.", "ask": "Which card shows 8?", "look_for": {"right": "Ten frame 7, dot card 6, chicks 8.", "mistake": "Guesses from a quick look and does not count."}},

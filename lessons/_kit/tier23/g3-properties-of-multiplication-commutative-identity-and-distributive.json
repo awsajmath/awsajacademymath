@@ -27,6 +27,7 @@
   "c0773d2e9f": "Give the first step: 4 + 5 = 9 is written. Ask, is it still 3 rows of 9?",
   "4f924feaed": "Choice of 2: identity or commutative. Ask, is there a × 1?",
   "51bf7fc06e": "Pair it: 2 × 5 and 5 × 2 first. Then 5 × 7 and 7 × 5.",
-  "cd91767122": "Give the first step: 5 × 6 = 30 is written. Student does 4 × 6, then adds."
+  "cd91767122": "Give the first step: 5 × 6 = 30 is written. Student does 4 × 6, then adds.",
+  "e4b152a30b": "Pair it: 3 × 2 and 2 × 3 first. Then 3 × 8 and 8 × 3."
  }
 }

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Take 100 from 180, then halve.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is a?",
    "look_for": {
-    "right": "40",
-    "mistake": "Writing 80°, forgetting to halve."
+    "right": "Amna: 40",
+    "mistake": "Yousef: forgets to share by 2."
    }
   },
   {

@@ -8,7 +8,7 @@
   {"n": 6, "say": "Equal parts are the same size.", "ask": "Are these 2 parts the same size?", "look_for": {"right": "Yes, the blue parts are equal.", "mistake": "Says any 2 parts are equal."}},
   {"n": 7, "say": "I lay one part on the other.", "ask": "Do the 2 parts match?", "look_for": {"right": "equal. The 2 parts are the same size.", "mistake": "Says not equal because there is a line."}},
   {"n": 8, "say": "I count each plate.", "ask": "Is 4 the same as 2?", "look_for": {"right": "not equal. 4 and 2 are different.", "mistake": "Says equal because there are 2 plates."}},
-  {"n": 9, "say": "Share 8 counters with your partner.", "ask": "Is 5 the same as 3?", "look_for": {"right": "5 and 3, not equal.", "mistake": "Says equal: there are 2 groups."}},
+  {"n": 9, "say": "Talk to your partner first. Who is right? Why?", "ask": "Is 5 the same as 3?", "look_for": {"right": "Jassim: 5 and 3, not equal.", "mistake": "Amna: counts the groups, not the dates."}},
   {"n": 10, "say": "Fold the strips to check.", "ask": "Which strip has equal parts?", "look_for": {"right": "A is cut in the middle.", "mistake": "Picks B: it has 2 parts too."}},
   {"n": 11, "say": "Count each plate with me.", "ask": "Is 3 the same as 3?", "look_for": {"right": "equal. 3 and 3.", "mistake": "Counts all 6 and says not equal."}},
   {"n": 12, "say": "Find the circle cut in the middle.", "ask": "Which circle has equal parts?", "look_for": {"right": "B, cut in the middle.", "mistake": "Picks A: counts 2 parts only."}},

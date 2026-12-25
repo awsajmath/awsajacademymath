@@ -9,7 +9,7 @@
   {"n": 7, "say": "Count in 5s around the clock to the minute hand.", "ask": "How many minutes past is the 3?", "look_for": {"right": "15 minutes past.", "mistake": "Says 3 minutes past."}},
   {"n": 8, "say": "Count in 5s to the minute hand.", "ask": "How many minutes past is the 1?", "look_for": {"right": "5 minutes past 10", "mistake": "Says 1 minute past 10."}},
   {"n": 9, "say": "The minute hand points to 4.", "ask": "How many minutes past is the 4?", "look_for": {"right": "20 minutes past 10", "mistake": "Says 4 minutes past 10."}},
-  {"n": 10, "say": "Check both hands.", "ask": "Where is the minute hand at 25 past?", "look_for": {"right": "A", "mistake": "Circles a clock with the minute hand on 3."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Where is the minute hand at 25 past?", "look_for": {"right": "Majid: A", "mistake": "Lulwa: picks the minute hand on 3."}},
   {"n": 11, "say": "Count in 5s to the minute hand.", "ask": "How many minutes past is the 2?", "look_for": {"right": "10 minutes past 7", "mistake": "Says 2 minutes past 7."}},
   {"n": 12, "say": "Count in 5s to find where the minute hand goes.", "ask": "Where does the minute hand go?", "look_for": {"right": "minute hand to 4; hour hand just past 6", "mistake": "Puts the minute hand on 6, mixing it up with the hour."}},
   {"n": 13, "say": "Each number is 5 minutes.", "ask": "How many minutes past is the 1?", "look_for": {"right": "False. It is 5 minutes past 2.", "mistake": "Agrees with Talal that it is 1 minute past."}},

@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Percent means out of 100.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 9% as a decimal?",
    "look_for": {
-    "right": "9/100 = 0.09 (not 0.9)",
-    "mistake": "Writes 0.9: puts 9 hundredths in the tenths place."
+    "right": "Fatima: 9/100 = 0.09 (not 0.9)",
+    "mistake": "Khalid: puts 9 hundredths in the tenths place."
    }
   },
   {

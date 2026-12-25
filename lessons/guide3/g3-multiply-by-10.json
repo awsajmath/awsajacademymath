@@ -10,7 +10,7 @@
   {"n": 8, "say": "I count 5 groups of 10.", "ask": "What is 5 × 10?", "look_for": {"right": "50", "mistake": "Writes 15: adds 5 + 10."}},
   {"n": 9, "say": "I move each digit of 23 one place to the left.", "ask": "What goes in the ones place?", "look_for": {"right": "230", "mistake": "Writes 203: puts the 0 in the middle, not in the ones place."}},
   {"n": 10, "say": "4 × 3 = 12, so 4 tens × 3 = 12 tens.", "ask": "What are 12 tens worth?", "look_for": {"right": "120 (12 tens)", "mistake": "Writes 12: forgets the 0 ones."}},
-  {"n": 11, "say": "Let's find 7 groups of 10.", "ask": "What is 7 × 10?", "look_for": {"right": "70", "mistake": "Writes 17: adds 7 + 10."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 7 × 10?", "look_for": {"right": "Amna: 70", "mistake": "Khalid: adds 7 + 10."}},
   {"n": 12, "say": "Let's move every counter 1 column to the left.", "ask": "What is 35 × 10?", "look_for": {"right": "350", "mistake": "Draws 3 tens and 5 ones again: does not move the counters."}},
   {"n": 13, "say": "7 × 6 = 42, so 7 tens × 6 = 42 tens.", "ask": "What are 42 tens worth?", "look_for": {"right": "420 (42 tens)", "mistake": "Writes 42: forgets the answer is tens."}},
   {"n": 14, "say": "Dalal says 45 × 10 = 4,500.", "ask": "Is Dalal right?", "look_for": {"right": "No: 45 × 10 = 450.", "mistake": "Says yes: moves the digits 2 places, which is × 100."}},

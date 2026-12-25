@@ -25,6 +25,7 @@
   "26ce2c7cd4": "Fewer: test a) and d) only. Ask, did both numbers change?",
   "c14b5aa559": "Smaller: 43 − 19 = 44 − 20 (add 1 to both). Then 834 − 309.",
   "a008b77468": "Smaller: 213 × 3 first (639). Then 4,213 × 3.",
-  "e1bfe6daa6": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "e1bfe6daa6": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6ab93e1f8c": "Prerequisite first: 48 ÷ 8 = 6 and 48 ÷ 6 = 8. Then 480."
  }
 }

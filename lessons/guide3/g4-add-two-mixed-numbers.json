@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Add the wholes, then add the fourths.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 1 1/4 + 2 2/4?",
    "look_for": {
-    "right": "1 + 2 = 3; 1/4 + 2/4 = 3/4; 3 3/4",
-    "mistake": "Writes 3 3/8: adds the denominators."
+    "right": "Sara: 1 + 2 = 3; 1/4 + 2/4 = 3/4; 3 3/4",
+    "mistake": "Khalid: adds the denominators."
    }
   },
   {

@@ -8,7 +8,7 @@
   {"n": 6, "say": "Let's check our answers.", "ask": "What is 15 + 3?", "look_for": {"right": "5: 9 · 6: 7 · 7: 18", "mistake": "C: writes 8, forgets the ten in 15."}},
   {"n": 7, "say": "Let's learn 3 words: part, whole and fact family.", "ask": "What does “part” mean?", "look_for": {"right": "Part means some of it.", "mistake": "Says a part is all of it."}},
   {"n": 8, "say": "Let's write 4 facts for 10, 4 and 14.", "ask": "What are the 4 facts?", "look_for": {"right": "10 + 4 = 14, 4 + 10 = 14, 14 − 10 = 4, 14 − 4 = 10", "mistake": "Writes 4 − 14 = 10: starts with a part, not the whole."}},
-  {"n": 9, "say": "Let's write 4 facts from a bar model.", "ask": "What are the 4 facts?", "look_for": {"right": "11 + 6 = 17, 6 + 11 = 17, 17 − 11 = 6, 17 − 6 = 11", "mistake": "Writes 11 + 17: adds the whole as a part."}},
+  {"n": 9, "say": "Talk to your partner first. Who is right? Why?", "ask": "What are the 4 facts?", "look_for": {"right": "Noor: 11 + 6 = 17, 6 + 11 = 17, 17 − 11 = 6, 17 − 6 = 11", "mistake": "Nasser: adds the whole as a part."}},
   {"n": 10, "say": "Let's circle the 2 facts that match.", "ask": "Which 2 facts match the ten frames?", "look_for": {"right": "15 + 3 = 18 and 18 − 15 = 3", "mistake": "Circles 15 − 3 = 18: misses the take-away sign."}},
   {"n": 11, "say": "Let's find the whole.", "ask": "What is 4 + 8?", "look_for": {"right": "12. 4 + 8 = 12", "mistake": "Writes 4: takes away instead of adding."}},
   {"n": 12, "say": "Let's write 2 facts.", "ask": "What are the 2 facts?", "look_for": {"right": "8 + 10 = 18, 18 − 10 = 8", "mistake": "Writes 18 + 8: adds the whole as a part."}},

@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's read an arrow.", "ask": "What number is the arrow pointing to?", "look_for": {"right": "8", "mistake": "Says 9: counts the 0 mark as 1."}},
   {"n": 9, "say": "Let's find 1 more.", "ask": "What is 1 more than 12?", "look_for": {"right": "13", "mistake": "Says 11: jumps back, not forward."}},
   {"n": 10, "say": "Let's find hidden numbers.", "ask": "What are the hidden numbers?", "look_for": {"right": "15, 16, 17", "mistake": "Writes 15, 17, 19: counts in 2s."}},
-  {"n": 11, "say": "Let's read the arrow together.", "ask": "What number is the arrow pointing to?", "look_for": {"right": "6", "mistake": "Writes 5 (counts the 4 mark again)."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What number is the arrow pointing to?", "look_for": {"right": "Talal: 6", "mistake": "Lulwa: counts the 4 mark again."}},
   {"n": 12, "say": "Let's find 1 less.", "ask": "What is 1 less than 12?", "look_for": {"right": "11", "mistake": "Writes 13: jumps forward, not back."}},
   {"n": 13, "say": "Let's read an arrow.", "ask": "What number is the arrow pointing to?", "look_for": {"right": "18", "mistake": "Counts on from 10 and loses count."}},
   {"n": 14, "say": "Let's write missing numbers.", "ask": "What are the missing numbers?", "look_for": {"right": "12, 15, 18", "mistake": "Writes 21 for 12: swaps the digits."}},

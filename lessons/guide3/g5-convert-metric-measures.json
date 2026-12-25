@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Say each fact together.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How many mL are in 1 L?",
    "look_for": {
-    "right": "1,000 g. 1,000 mL. 100 cm. 10 mm.",
-    "mistake": "Says 100 mL: mixes it up with 1 m = 100 cm."
+    "right": "Ali: 1,000 g. 1,000 mL. 100 cm. 10 mm.",
+    "mistake": "Hessa: mixes it up with 1 m = 100 cm."
    }
   },
   {

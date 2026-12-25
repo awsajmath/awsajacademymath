@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Add the numerators and keep the sevenths.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 4/7 + 5/7?",
    "look_for": {
-    "right": "4/7 + 5/7 = 9/7 = 1 2/7",
-    "mistake": "Writes 9/14: adds the denominators."
+    "right": "Majid: 4/7 + 5/7 = 9/7 = 1 2/7",
+    "mistake": "Aisha: adds the denominators too."
    }
   },
   {

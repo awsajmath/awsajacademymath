@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Subtract one part from the total.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 9,895 − 4,410?",
    "look_for": {
-    "right": "5,485 (so the addition is correct)",
-    "mistake": "Adds 9,895 + 4,410 to check."
+    "right": "Hamad: 5,485 (so the addition is correct)",
+    "mistake": "Aisha: adds again to check."
    }
   },
   {

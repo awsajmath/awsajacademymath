@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Every digit moves 1 place to the left.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 145 × 10?",
    "look_for": {
-    "right": "1,450",
-    "mistake": "Writes 14,500: moves the digits 2 places."
+    "right": "Rashid: 1,450",
+    "mistake": "Noor: moves the digits 2 places."
    }
   },
   {

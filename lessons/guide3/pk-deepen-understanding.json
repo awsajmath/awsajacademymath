@@ -9,7 +9,7 @@
   {"n": 7, "say": "We try, we count, and we try again.", "ask": "What does sink mean?", "look_for": {"right": "Go down under the water.", "mistake": "Mixes up float and sink."}},
   {"n": 8, "say": "I count the marbles in the boat.", "ask": "How many before it sank?", "look_for": {"right": "4. The boat held 4 marbles before it sank.", "mistake": "Counts the marble that made it sink: 5."}},
   {"n": 9, "say": "I want a boat that holds more.", "ask": "How can I change the boat?", "look_for": {"right": "Make it bigger or wider, with higher sides.", "mistake": "Makes the same boat again."}},
-  {"n": 10, "say": "Color a box for each leg.", "ask": "How many legs in all?", "look_for": {"right": "6 legs (2 and 4).", "mistake": "Counts the goat's legs as 2."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many legs in all?", "look_for": {"right": "Majid: 6 legs (2 and 4).", "mistake": "Noor: counts only 2 legs on the goat."}},
   {"n": 11, "say": "Let's make a number story with ducks.", "ask": "How many ducks in all?", "look_for": {"right": "5. 3 here and 2 there: 5 in all.", "mistake": "Says 3 and 2 only, not the total."}},
   {"n": 12, "say": "Look at the boats of Ali, Mona and Sara.", "ask": "Whose boat held the most?", "look_for": {"right": "Mona's boat (6 marbles). 6 is the most.", "mistake": "Picks Ali's boat: the first one, not the most."}},
   {"n": 13, "say": "Count all the legs; a fish has 0.", "ask": "How many legs in all?", "look_for": {"right": "2. The fish has 0, the hen has 2.", "mistake": "Counts the fins as legs."}},

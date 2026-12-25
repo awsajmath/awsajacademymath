@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Picture the size of each unit.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is the best estimate for the mass of an apple?",
    "look_for": {
-    "right": "5 ounces",
-    "mistake": "Picks 5 pounds: does not picture how heavy a pound is."
+    "right": "Talal: 5 ounces",
+    "mistake": "Amna: forgets how heavy 1 pound is."
    }
   },
   {

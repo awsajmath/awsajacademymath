@@ -9,7 +9,7 @@
   {"n": 7, "say": "Read the key or the scale first, then count in that number.", "ask": "What does 1 circle stand for here?", "look_for": {"right": "1 circle stands for 4 T-shirts.", "mistake": "Thinks every symbol stands for 1."}},
   {"n": 8, "say": "The key says 1 circle stands for 4 T-shirts.", "ask": "How many T-shirts on Tuesday?", "look_for": {"right": "10 T-shirts", "mistake": "Says 2 and a half: counts circles, not T-shirts."}},
   {"n": 9, "say": "The scale goes up in 2s, so I check between the lines.", "ask": "How many children chose music?", "look_for": {"right": "3 children", "mistake": "Says 2 or 4: reads the nearest gridline."}},
-  {"n": 10, "say": "Hamad says 1 circle stands for 1 child.", "ask": "Is Hamad right?", "look_for": {"right": "False: the key says 1 circle = 2 children.", "mistake": "Circles True: does not read the key."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Is Hamad right?", "look_for": {"right": "Saad: False: the key says 1 circle = 2 children.", "mistake": "Fatima: does not read the key."}},
   {"n": 11, "say": "Let's draw each bar to its number on the scale.", "ask": "Where does the bar for 5 end?", "look_for": {"right": "Bars to 8, 5 (between 4 and 6), 13 (between 12 and 14) and 12.", "mistake": "Draws 5 to the 6 line: forgets the scale goes up in 2s."}},
   {"n": 12, "say": "In this problem we read a key of 2.", "ask": "How many children chose apples?", "look_for": {"right": "8", "mistake": "Writes 4."}},
   {"n": 13, "say": "In this problem we read a scale in 5s.", "ask": "How many children walk to school?", "look_for": {"right": "15", "mistake": "Writes 3 (gridlines)."}},

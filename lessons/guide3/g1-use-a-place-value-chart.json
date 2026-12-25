@@ -10,7 +10,7 @@
   {"n": 8, "say": "Read the Tens column first.", "ask": "How many tens are there?", "look_for": {"right": "5 tens and 3 ones. 53.", "mistake": "Writes 35, swapping tens and ones."}},
   {"n": 9, "say": "Rods go in Tens and cubes go in Ones.", "ask": "How many rods show 25?", "look_for": {"right": "2 rods in Tens. 5 cubes in Ones.", "mistake": "Draws 5 rods and 2 cubes."}},
   {"n": 10, "say": "Count the rods, then look at the Ones column.", "ask": "What goes in the Ones column?", "look_for": {"right": "4 in Tens, 0 in Ones. 40.", "mistake": "Writes 4, leaving out the 0."}},
-  {"n": 11, "say": "Tens digit first.", "ask": "What is 3 tens and 8 ones?", "look_for": {"right": "3 tens and 8 ones. 38.", "mistake": "Writes 83, swapping."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 3 tens and 8 ones?", "look_for": {"right": "Noor: 3 tens and 8 ones. 38.", "mistake": "Rashid: swaps the tens and the ones."}},
   {"n": 12, "say": "Find the digit in Tens and in Ones.", "ask": "How many tens are there?", "look_for": {"right": "3 tens and 2 ones. 32.", "mistake": "Writes 23, swapping."}},
   {"n": 13, "say": "Find the tens digit and the ones digit in 47.", "ask": "How many rods show 47?", "look_for": {"right": "4 rods in Tens. 7 cubes in Ones.", "mistake": "Draws 7 rods and 4 cubes."}},
   {"n": 14, "say": "1 digit goes in each column.", "ask": "What digit goes in the Tens column?", "look_for": {"right": "No. Write 7 in Tens, not 70. The 7 means 7 tens. The number is 75.", "mistake": "Says Yes because 7 tens is 70."}},

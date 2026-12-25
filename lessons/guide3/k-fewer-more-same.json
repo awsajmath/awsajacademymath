@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's match Ali's cubes and Sara's cubes.", "ask": "Does Ali have fewer or more?", "look_for": {"right": "fewer", "mistake": "Circles more: answers for Sara, not Ali."}},
   {"n": 9, "say": "Let's match Omar's cubes and Huda's cubes.", "ask": "Is it fewer, more or the same?", "look_for": {"right": "same", "mistake": "Circles more: does not see each cube has a partner."}},
   {"n": 10, "say": "Let's draw more cubes for Khalid than Mona.", "ask": "How many cubes can Khalid have?", "look_for": {"right": "4, 5 or 6 cubes", "mistake": "Draws 3: the same as Mona, not more."}},
-  {"n": 11, "say": "Noor has 6 cubes and Rami has 4.", "ask": "Does Rami have fewer or more?", "look_for": {"right": "fewer", "mistake": "Circles more: answers for Noor, not Rami."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Does Rami have fewer or more?", "look_for": {"right": "Lulwa: fewer", "mistake": "Nasser: answers for Noor, not Rami."}},
   {"n": 12, "say": "Let's count the balls in each box.", "ask": "Which box has more balls?", "look_for": {"right": "B (8)", "mistake": "Guesses by looking and circles A without counting."}},
   {"n": 13, "say": "Let's match Noor's stars and Rami's stars.", "ask": "Is it fewer, more or the same?", "look_for": {"right": "same", "mistake": "Circles more: does not see each star has a partner."}},
   {"n": 14, "say": "Let's draw 6 counters for Yousef's candies.", "ask": "Can you draw 6 counters?", "look_for": {"right": "6 counters in the ten frame", "mistake": "Draws 7: does not stop at 6."}},

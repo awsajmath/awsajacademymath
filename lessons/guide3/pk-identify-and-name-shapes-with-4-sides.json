@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Count the sides of each shape.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Which shapes have 4 sides?",
    "look_for": {
-    "right": "The square, the tall rectangle and the wide rectangle.",
-    "mistake": "Picks shapes by color, not by sides."
+    "right": "Khalid: The square, the tall rectangle and the wide rectangle.",
+    "mistake": "Aisha: picks only the green shapes."
    }
   },
   {

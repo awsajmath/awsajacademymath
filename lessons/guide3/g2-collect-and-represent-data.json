@@ -9,7 +9,7 @@
   {"n": 7, "say": "Make 1 tally mark for each answer, then show the totals in a graph.", "ask": "How many children chose Green?", "look_for": {"right": "7: one group of 5 and 2 more.", "mistake": "Says 6: counts the 4 lines but not the line across."}},
   {"n": 8, "say": "I make 1 tally mark for each shape and cross it off.", "ask": "How many squares are there?", "look_for": {"right": "square 5, circle 3, triangle 4", "mistake": "Says 6 squares: counts one square twice."}},
   {"n": 9, "say": "I draw 1 circle for each child, all the same size.", "ask": "How many circles go in each row?", "look_for": {"right": "4, 2 and 3 circles", "mistake": "Drawing circles of different sizes far apart."}},
-  {"n": 10, "say": "Count each group of 5, then count on.", "ask": "What are the totals?", "look_for": {"right": "7, 5, 0, 3", "mistake": "Leaving Fish blank instead of writing 0."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What are the totals?", "look_for": {"right": "Sara: 7, 5, 0, 3", "mistake": "Majid: leaves a total empty."}},
   {"n": 11, "say": "Draw 1 circle for each child.", "ask": "How many circles go in each row?", "look_for": {"right": "5, 3 and 6 circles", "mistake": "Missing the key."}},
   {"n": 12, "say": "Put together to find all; compare to find how many more.", "ask": "How many children are there in all?", "look_for": {"right": "14; 3", "mistake": "Adding 6 + 3 for how many more."}},
   {"n": 13, "say": "A graph has one key for every row.", "ask": "Is Dev's sentence true or false?", "look_for": {"right": "False. One key is for the whole graph.", "mistake": "Circles True: thinks the bus row and the car row need different keys."}},

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count every mark below 0.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is the temperature?",
    "look_for": {
-    "right": "−7 °C",
-    "mistake": "Writes −6 or −8: skips a mark."
+    "right": "Nasser: −7 °C",
+    "mistake": "Noor: skips the small mark."
    }
   },
   {

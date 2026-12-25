@@ -8,9 +8,9 @@
   {"n": 6, "say": "Let's check what we know.", "ask": "Which number comes first, across or up?", "look_for": {"right": "5: across the bottom · 6: (1, 2) · 7: (3, 1)", "mistake": "Says the x-axis goes up the side."}},
   {"n": 7, "say": "To plot (3, 4), start at 0, go across 3, then up 4.", "ask": "Which way do we go first?", "look_for": {"right": "Across first, then up.", "mistake": "Goes up 3, then across 4."}},
   {"n": 8, "say": "I start at 0, go across 3, then up 7.", "ask": "Where do I draw the cross?", "look_for": {"right": "3 across, 7 up, labeled A.", "mistake": "Plots 7 across, 3 up."}},
-  {"n": 9, "say": "Rania plots (4, 3); let's check Rania's point.", "ask": "Is Rania right?", "look_for": {"right": "No: Rania went up 4 first; (4, 3) is 4 across, 3 up.", "mistake": "Says yes: does not check which way comes first."}},
+  {"n": 9, "say": "Two of these points are on an axis.", "ask": "Where is a point with 0 across?", "look_for": {"right": "G on the y-axis at 6. H on the x-axis at 7. J (5, 3).", "mistake": "Puts G on the x-axis at 6."}},
   {"n": 10, "say": "I plot (1, 8), (3, 6) and (5, 4), then join them.", "ask": "What point comes next?", "look_for": {"right": "A straight line going down; next is (7, 2).", "mistake": "Plots (8, 1) for D: swaps across and up."}},
-  {"n": 11, "say": "Let's plot points with a 0 in them.", "ask": "Where is (0, 5)?", "look_for": {"right": "G on the y-axis at 5, H on the x-axis at 5.", "mistake": "Puts G on the x-axis at 5: reads (0, 5) as 5 across."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Where is (0, 5)?", "look_for": {"right": "Lulwa: G on the y-axis at 5, H on the x-axis at 5.", "mistake": "Yousef: reads the numbers in the wrong order."}},
   {"n": 12, "say": "Let's plot the 4 points and join them.", "ask": "What stays the same each time?", "look_for": {"right": "A horizontal line: y is 3 every time.", "mistake": "Plots 3 across each time: makes a vertical line."}},
   {"n": 13, "say": "Sara and Omar talk about point P.", "ask": "Who is right?", "look_for": {"right": "Omar: P is (1, 4), 1 across.", "mistake": "Picks Sara: reads up first."}},
   {"n": 14, "say": "Let's plot (3, 4) and (4, 3).", "ask": "Are they the same point?", "look_for": {"right": "No: the order matters, so they are different points.", "mistake": "Says yes: they use the same numbers."}},
@@ -26,7 +26,7 @@
   {"n": 24, "say": "Do the exit ticket on your own.", "ask": "Where is (0, 3)?", "look_for": {"right": "1: P at 5 across, 2 up · 2: Q on the y-axis at 3", "mistake": "Puts Q on the x-axis at 3: goes across 3 first."}},
   {"n": 25, "say": "Go across first. Then go up.", "ask": "How many steps across for (2, 5)?", "look_for": {"right": "A at 2 across, 5 up", "mistake": "Plots (5, 2): goes up first."}},
   {"n": 26, "say": "Plot 1 point at a time.", "ask": "Which number is across in (1, 4)?", "look_for": {"right": "B at 1 across, 4 up. C at 5 across, 3 up.", "mistake": "Swaps the numbers and plots (4, 1)."}},
-  {"n": 27, "say": "Two of these points are on an axis.", "ask": "Where is a point with 0 across?", "look_for": {"right": "G on the y-axis at 6. H on the x-axis at 7. J (5, 3).", "mistake": "Puts G on the x-axis at 6."}},
+  {"n": 27, "say": "Rania plots (4, 3); let's check Rania's point.", "ask": "Is Rania right?", "look_for": {"right": "No: Rania went up 4 first; (4, 3) is 4 across, 3 up.", "mistake": "Says yes: does not check which way comes first."}},
   {"n": 28, "say": "Plot the 3 points. Then join them.", "ask": "How do you move from X to Y?", "look_for": {"right": "A straight line. Each point is 2 across and 1 up from the last.", "mistake": "Plots Y at (2, 3)."}},
   {"n": 29, "say": "Pick 3 points that are all 4 up.", "ask": "Which number is the y-coordinate?", "look_for": {"right": "Any 3 points with 4 second, such as (1, 4), (3, 4), (5, 4)", "mistake": "Writes 4 first, such as (4, 1)."}}
  ]}

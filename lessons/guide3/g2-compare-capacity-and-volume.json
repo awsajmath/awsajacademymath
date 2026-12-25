@@ -10,7 +10,7 @@
   {"n": 8, "say": "The top of the scale is the capacity; the water level is the volume.", "ask": "What is the volume?", "look_for": {"right": "capacity 1,000 mL; volume 600 mL", "mistake": "Writing 600 for the capacity."}},
   {"n": 9, "say": "The units are the same, so I compare the numbers.", "ask": "Which sign goes between 400 mL and 700 mL?", "look_for": {"right": "400 mL < 700 mL", "mistake": "Writes >: points the open side at 400 mL, the smaller amount."}},
   {"n": 10, "say": "3 L is 3,000 mL, so I compare 3,000 and 300.", "ask": "Which is more, 3 L or 300 mL?", "look_for": {"right": "3,000 mL. 3 L > 300 mL", "mistake": "Writing < because 3 is less than 300."}},
-  {"n": 11, "say": "Read the line the water reaches.", "ask": "How many mL are in the pitcher?", "look_for": {"right": "250 mL", "mistake": "Writes 200 mL: reads only the labeled lines, not the half mark."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many mL are in the pitcher?", "look_for": {"right": "Noor: 250 mL", "mistake": "Rashid: reads only the lines with numbers."}},
   {"n": 12, "say": "Read both pitchers, then compare.", "ask": "Which sign goes between A and B?", "look_for": {"right": "A > B (600 mL > 400 mL)", "mistake": "Writes <: B's water looks higher, but B's scale only goes to 500."}},
   {"n": 13, "say": "1 L is 1,000 mL.", "ask": "Is Tamim right?", "look_for": {"right": "False. 1 L = 1,000 mL, so 1 L is more.", "mistake": "Circles True: compares 500 and 1 without changing 1 L to 1,000 mL."}},
   {"n": 14, "say": "Change 1 L to 1,000 mL, then order the numbers.", "ask": "Which volume is the greatest?", "look_for": {"right": "1 L, 750 mL, 300 mL", "mistake": "Putting 1 L last because 1 is small."}},

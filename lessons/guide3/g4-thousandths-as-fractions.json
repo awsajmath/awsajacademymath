@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Thin parts are thousandths.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What fraction is shaded?",
    "look_for": {
-    "right": "22/1000",
-    "mistake": "Writes 22 hundredths."
+    "right": "Yousef: 22/1000",
+    "mistake": "Mariam: writes hundredths, not thousandths."
    }
   },
   {

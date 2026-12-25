@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Choose 2 actions and make a pattern.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is your pattern?",
    "look_for": {
-    "right": "Any action pattern, like clap, jump, clap, jump.",
-    "mistake": "Does two claps together."
+    "right": "Rashid: Any action pattern, like clap, jump, clap, jump.",
+    "mistake": "Amna: does 2 claps together."
    }
   },
   {

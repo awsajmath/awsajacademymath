@@ -9,7 +9,7 @@
   {"n": 7, "say": "First, then, now: the group gets smaller.", "ask": "What does left mean?", "look_for": {"right": "The ones that stay.", "mistake": "Counts the ones taken away, not the ones left."}},
   {"n": 8, "say": "First there were 10 buns; 2 are taken.", "ask": "How many are left?", "look_for": {"right": "8. Now there are 8 left.", "mistake": "Says 12: adds 2 more."}},
   {"n": 9, "say": "First there were 8 buns; 3 are taken.", "ask": "How many are left?", "look_for": {"right": "5. Now there are 5 left.", "mistake": "Says 3: counts the ones taken away."}},
-  {"n": 10, "say": "First there were 5 buns; 2 are taken.", "ask": "How many are left?", "look_for": {"right": "3 buns are left.", "mistake": "Says 2: counts the ones taken away."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many are left?", "look_for": {"right": "Khalid: 3 buns are left.", "mistake": "Sara: counts the buns taken away."}},
   {"n": 11, "say": "First there were 3 buns; 1 is taken.", "ask": "What is 1 less than 3?", "look_for": {"right": "2 buns are left.", "mistake": "Says 4: counts on, not back."}},
   {"n": 12, "say": "Build 9 on the ten frame; take away 4.", "ask": "How many are left?", "look_for": {"right": "5. Now there are 5 left.", "mistake": "Says 4: counts the counters taken away."}},
   {"n": 13, "say": "6 shells; close your eyes; 2 are taken.", "ask": "How many shells are left?", "look_for": {"right": "4 shells left.", "mistake": "Says 6: counts the shells from before."}},

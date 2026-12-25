@@ -27,6 +27,7 @@
   "c0773d2e9f": "*Splitting* a factor / does not change the product. | (3 × 4) + (3 × 5) / = [27].",
   "4f924feaed": "A number × 1 / is the *same number*. | 9 × 1 = 9 / is [identity].",
   "51bf7fc06e": "The factors change places. / The *product stays* the same. | 5 × 7 = 35, / so 7 × 5 = [35].",
-  "cd91767122": "I *split* 9 rows / into 5 rows and 4 rows. | 5 × 6 = [30]. / 4 × 6 = [24]. / 9 × 6 = [54]."
+  "cd91767122": "I *split* 9 rows / into 5 rows and 4 rows. | 5 × 6 = [30]. / 4 × 6 = [24]. / 9 × 6 = [54].",
+  "e4b152a30b": "The factors change places. / The *product stays* the same. | 3 × 8 = 24, / so 8 × 3 = [24]."
  }
 }

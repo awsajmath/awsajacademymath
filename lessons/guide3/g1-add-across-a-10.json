@@ -9,7 +9,7 @@
   {"n": 7, "say": "First make a ten, then add what is left.", "ask": "For 8 + 6, how do we split 6?", "look_for": {"right": "2 and 4. 8 + 2 = 10, then 10 + 4 = 14.", "mistake": "Splits 6 into 3 and 3, which does not make 10."}},
   {"n": 8, "say": "Let's make the ten first.", "ask": "What goes with 6 to make 10?", "look_for": {"right": "6 + 4 = 10, 10 + 1 = 11. 6 + 5 = 11", "mistake": "Writes 10 + 5 = 15: adds all 5 after making 10."}},
   {"n": 9, "say": "The bond to 10 for 8 is 2, so jump to 20.", "ask": "How many are left after we add 2?", "look_for": {"right": "18 + 2 = 20, 20 + 5 = 25", "mistake": "Writes 27: adds all 7 after reaching 20."}},
-  {"n": 10, "say": "The first frame needs 2 more counters to make 10.", "ask": "How many are left after 8 + 2?", "look_for": {"right": "8 + 2 = 10, 10 + 2 = 12", "mistake": "Writes 10 + 4 = 14, forgetting 2 were used."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many are left after 8 + 2?", "look_for": {"right": "Dana: 8 + 2 = 10, 10 + 2 = 12", "mistake": "Khalid: adds all 4 again after making 10."}},
   {"n": 11, "say": "Ones go under ones, tens under tens.", "ask": "What is 7 + 6?", "look_for": {"right": "33. 7 + 6 = 13: write 3 ones and move 1 ten.", "mistake": "Writes 213, not moving the ten to the tens column."}},
   {"n": 12, "say": "Split 7 into 5 and 2.", "ask": "What goes with 25 to make 30?", "look_for": {"right": "25 + 5 = 30, 30 + 2 = 32", "mistake": "Writes 25 + 7 = 31, counting the start number."}},
   {"n": 13, "say": "Jassim used 2 of the 6.", "ask": "How many are left to add?", "look_for": {"right": "78 + 2 = 80, 80 + 4 = 84", "mistake": "Writes 86, adding all 6 after reaching 80."}},

@@ -10,7 +10,7 @@
   {"n": 8, "say": "Count the intervals from 0 up to 1 L first.", "ask": "What is the volume?", "look_for": {"right": "200 mL; 800 mL", "mistake": "Writes 100 mL and 400 mL: counts each interval as 100 mL."}},
   {"n": 9, "say": "Find what each interval is worth first.", "ask": "What is the volume?", "look_for": {"right": "750 mL", "mistake": "Writing 300: counting each mark as 100."}},
   {"n": 10, "say": "Find 1 L, then count on in the intervals above it.", "ask": "What is the volume?", "look_for": {"right": "1 L 400 mL", "mistake": "Writes 1 L 200 mL: counts each interval as 100 mL."}},
-  {"n": 11, "say": "Find what each interval is worth, then count up.", "ask": "What is the volume?", "look_for": {"right": "400 mL", "mistake": "Writing 4: counting the marks."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the volume?", "look_for": {"right": "Majid: 400 mL", "mistake": "Noor: counts the marks, not 100 mL each."}},
   {"n": 12, "say": "Find 1 L, then count on in the intervals above it.", "ask": "What is the volume?", "look_for": {"right": "1 L 600 mL", "mistake": "Writing 1 L 300 mL: counting marks as 100."}},
   {"n": 13, "say": "Read the marks on the pitcher and find 600 mL.", "ask": "Where do you shade to?", "look_for": {"right": "Shade up to the 600 mL mark (the 3rd mark).", "mistake": "Shading to the 6th mark."}},
   {"n": 14, "say": "Change 3 L to milliliters before you choose.", "ask": "Is Dhiyab right?", "look_for": {"right": "False; 3,000", "mistake": "Circles True: thinks 300 is more than 3 and forgets the units."}},

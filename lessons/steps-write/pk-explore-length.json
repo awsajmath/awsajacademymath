@@ -175,29 +175,20 @@
   }
  },
  "ido-1": {
-  "goal": "We find: the long one.",
+  "goal": "We find: the short one.",
   "steps": [
-   "Look at the clip and the stick.",
-   "Go from end to end. Which goes far?",
-   "So the stick is long. Circle it."
+   "Look at the pencil and the crayon.",
+   "Go from end to end. Which stops first?",
+   "So the crayon is short. Circle it."
   ],
-  "why": "A long thing goes far from end to end.",
+  "why": "A short thing does not go far from end to end.",
   "say": [
-   "The clip stops first.",
-   "The stick goes far.",
-   "The stick is long."
+   "The pencil goes far.",
+   "The crayon stops first.",
+   "The crayon is short."
   ],
-  "answer": "The stick is long.",
-  "pic": {
-   "fp": "riljwc",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-12, 0, 466, 140]},
-    {"k": "own", "crop": [-12, 0, 466, 140], "marks": [["arrow", 3, 42, 88, 42], ["arrow", 3, 126, 438, 126]]},
-    {"k": "own", "crop": [-12, 0, 466, 140], "marks": [["path", "M10 69h421a14 14 0 0 1 14 14v23a14 14 0 0 1 -14 14h-421a14 14 0 0 1 -14 -14v-23a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The crayon is short.",
+  "pic": {"fp": "1fcudns", "first": true, "see": [], "write": [{"k": "own", "crop": [-10, 0, 400, 144]}, {"k": "own", "crop": [-10, 0, 400, 144], "marks": [["arrow", 4, 50, 378, 50], ["arrow", 8, 130, 118, 130]]}, {"k": "own", "crop": [-10, 0, 400, 144], "marks": [["path", "M15 83h97a14 14 0 0 1 14 14v10a14 14 0 0 1 -14 14h-97a14 14 0 0 1 -14 -14v-10a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "wedo-0": {
   "goal": "We find: the short one.",
@@ -275,29 +266,20 @@
   }
  },
  "youdo-1": {
-  "goal": "We find: the short one.",
+  "goal": "We find: the long one.",
   "steps": [
-   "Look at the pencil and the crayon.",
-   "Go from end to end. Which stops first?",
-   "So the crayon is short. Circle it."
+   "Look at the clip and the stick.",
+   "Go from end to end. Which goes far?",
+   "So the stick is long. Circle it."
   ],
-  "why": "A short thing does not go far from end to end.",
+  "why": "A long thing goes far from end to end.",
   "say": [
-   "The pencil goes far.",
-   "The crayon stops first.",
-   "The crayon is short."
+   "The clip stops first.",
+   "The stick goes far.",
+   "The stick is long."
   ],
-  "answer": "The crayon is short.",
-  "pic": {
-   "fp": "1fcudns",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10, 0, 400, 144]},
-    {"k": "own", "crop": [-10, 0, 400, 144], "marks": [["arrow", 4, 50, 378, 50], ["arrow", 8, 130, 118, 130]]},
-    {"k": "own", "crop": [-10, 0, 400, 144], "marks": [["path", "M15 83h97a14 14 0 0 1 14 14v10a14 14 0 0 1 -14 14h-97a14 14 0 0 1 -14 -14v-10a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The stick is long.",
+  "pic": {"fp": "riljwc", "first": true, "see": [], "write": [{"k": "own", "crop": [-12, 0, 466, 140]}, {"k": "own", "crop": [-12, 0, 466, 140], "marks": [["arrow", 3, 42, 88, 42], ["arrow", 3, 126, 438, 126]]}, {"k": "own", "crop": [-12, 0, 466, 140], "marks": [["path", "M10 69h421a14 14 0 0 1 14 14v23a14 14 0 0 1 -14 14h-421a14 14 0 0 1 -14 -14v-23a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "wedo-2": {
   "goal": "We find: the box for the pink straw.",

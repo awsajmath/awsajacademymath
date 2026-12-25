@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Subtract 4 each time.",
-   "ask": "What are the next numbers?",
+   "say": "Find how the numbers change.",
+   "ask": "How do we get from 35 to 31?",
    "look_for": {
-    "right": "71, 67, 63, 59, 55",
-    "mistake": "Writes 75, 79: adds 4 instead of subtracting."
+    "right": "Subtract 4. 19, 15",
+    "mistake": "Says add 4: reads the pattern backward."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Jump 8, then write the number.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What are the next numbers?",
    "look_for": {
-    "right": "18, 26, 34, 42, 50, 58",
-    "mistake": "Writes 25: adds 7, not 8."
+    "right": "Dana: 18, 26, 34, 42, 50, 58",
+    "mistake": "Jassim: adds 7, not 8."
    }
   },
   {
@@ -237,11 +237,11 @@
   },
   {
    "n": 27,
-   "say": "Find how the numbers change.",
-   "ask": "How do we get from 35 to 31?",
+   "say": "Subtract 4 each time.",
+   "ask": "What are the next numbers?",
    "look_for": {
-    "right": "Subtract 4. 19, 15",
-    "mistake": "Says add 4: reads the pattern backward."
+    "right": "71, 67, 63, 59, 55",
+    "mistake": "Writes 75, 79: adds 4 instead of subtracting."
    }
   },
   {

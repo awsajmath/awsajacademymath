@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "2 ÷ 3 is 0 groups, so exchange the 2 thousands.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 2,357 ÷ 3?",
    "look_for": {
-    "right": "2,357 ÷ 3 = 785 r 2",
-    "mistake": "Writes 1,785 r 2: counts a group in the thousands."
+    "right": "Reem: 2,357 ÷ 3 = 785 r 2",
+    "mistake": "Talal: counts a group of 3 in 2 thousands."
    }
   },
   {

@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "5² is 5 times itself.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 5²?",
    "look_for": {
-    "right": "25",
-    "mistake": "Writes 10: multiplies 5 × 2."
+    "right": "Reem: 25",
+    "mistake": "Saad: multiplies 5 by 2."
    }
   },
   {

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Look at the shape before you use length × width.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How many squares are in each part?",
    "look_for": {
-    "right": "False: the shape is not a rectangle; count: 2 + 2 + 8 = 12 cm²",
-    "mistake": "Saying True: multiplies the longest sides."
+    "right": "Majid: False: the shape is not a rectangle; count: 2 + 2 + 8 = 12 cm²",
+    "mistake": "Amna: multiplies the 2 longest sides."
    }
   },
   {

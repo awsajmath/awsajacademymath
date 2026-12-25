@@ -10,7 +10,7 @@
   {"n": 8, "say": "2 m is 200 cm, and 120 is less than 200.", "ask": "Which is longer, 120 cm or 2 m?", "look_for": {"right": "200 cm · 120 cm < 2 m", "mistake": "Saying 120 cm is longer."}},
   {"n": 9, "say": "100 mm is 10 cm, and 1 m is 100 cm.", "ask": "Which sign goes between 100 mm and 1 m?", "look_for": {"right": "10 cm · 100 mm < 1 m", "mistake": "Writing > because 100 is more than 1."}},
   {"n": 10, "say": "Change all the heights to cm first.", "ask": "Who is the shortest?", "look_for": {"right": "Sara 98 cm, Omar 109 cm, Ali 112 cm", "mistake": "Putting Ali first because 1 is small."}},
-  {"n": 11, "say": "Change 250 mm into cm first.", "ask": "Which is longer, 250 mm or 20 cm?", "look_for": {"right": "250 mm (25 cm)", "mistake": "Circling 20 cm without converting."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which is longer, 250 mm or 20 cm?", "look_for": {"right": "Rashid: 250 mm (25 cm)", "mistake": "Dana: does not change mm to cm first."}},
   {"n": 12, "say": "Change 3 m into cm first.", "ask": "Which sign goes between 3 m and 300 cm?", "look_for": {"right": "=", "mistake": "Writing < because 3 is less than 300."}},
   {"n": 13, "say": "1 m is 100 cm, so look for more than 100 cm.", "ask": "Which lengths are longer than 1 m?", "look_for": {"right": "1 m 10 cm and 150 cm", "mistake": "Misses 1 m 10 cm: does not change it to 110 cm."}},
   {"n": 14, "say": "Start the ruler at 0 and measure both sides.", "ask": "What is the difference?", "look_for": {"right": "Answers vary. Example: length 28 cm, width 21 cm, difference 7 cm", "mistake": "Starting the ruler at 1."}},

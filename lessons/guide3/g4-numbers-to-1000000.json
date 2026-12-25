@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "The comma goes between the 2 groups.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What number is shown?",
    "look_for": {
-    "right": "325,140",
-    "mistake": "Writes 32,5140: puts the comma in the wrong place."
+    "right": "Majid: 325,140",
+    "mistake": "Mariam: writes 325,000 and then 140."
    }
   },
   {

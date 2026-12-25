@@ -9,7 +9,7 @@
   {"n": 7, "say": "1 less is the number before.", "ask": "What does 1 less mean?", "look_for": {"right": "One goes away; the number before.", "mistake": "Thinks less means the next number up."}},
   {"n": 8, "say": "5 buns, and 1 is taken away.", "ask": "How many buns now?", "look_for": {"right": "4. 1 less than 5 is 4.", "mistake": "Counts all again from 1 and loses track."}},
   {"n": 9, "say": "4 buns, and 1 is taken away.", "ask": "How many buns now?", "look_for": {"right": "3. 1 less than 4 is 3.", "mistake": "Says 5: goes up, not back."}},
-  {"n": 10, "say": "5 apples, and 1 is taken away.", "ask": "How many apples now?", "look_for": {"right": "4. 1 less than 5 is 4.", "mistake": "Says 5: counts the apple that went away."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many apples now?", "look_for": {"right": "Talal: 4. 1 less than 5 is 4.", "mistake": "Aisha: counts the apple that went away."}},
   {"n": 11, "say": "3 buns, and 1 is taken away.", "ask": "How many buns now?", "look_for": {"right": "2. 1 less than 3 is 2.", "mistake": "Says 4: counts on, not back."}},
   {"n": 12, "say": "Let's count back: 5, 4, 3, 2, 1, blast off!", "ask": "What number is 1 less than 3?", "look_for": {"right": "2. 1 less than 3 is 2.", "mistake": "Says 4: gives the number after 3."}},
   {"n": 13, "say": "4 cubes are in the bag; I take 1 out.", "ask": "How many cubes in the bag now?", "look_for": {"right": "3 cubes are left in the bag.", "mistake": "Says 4: forgets one came out."}},

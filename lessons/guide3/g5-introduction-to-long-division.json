@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Finish with the multiples of 13.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 741 ÷ 13?",
    "look_for": {
-    "right": "57",
-    "mistake": "Writes 56 r 13: takes 78 from 91, not the biggest multiple, 91."
+    "right": "Saad: 57",
+    "mistake": "Sara: uses 78, not the biggest multiple, 91."
    }
   },
   {

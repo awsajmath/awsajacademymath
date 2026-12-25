@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "The angle is bigger than a right angle but less than a straight line.",
-   "ask": "Is the angle acute, right, obtuse or reflex?",
+   "say": "Look inside the shape at each corner.",
+   "ask": "What is the name of each angle?",
    "look_for": {
-    "right": "obtuse",
-    "mistake": "Says acute: mixes up acute and obtuse."
+    "right": "A right, B obtuse, C acute, D right",
+    "mistake": "Names the angle outside the shape."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The length of the lines does not change the angle.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Are angles x and y acute or obtuse?",
    "look_for": {
-    "right": "False. Both angles are 130°, so both are obtuse. The length of the lines does not change the angle.",
-    "mistake": "Agrees with Bilal: thinks shorter lines make a smaller angle."
+    "right": "Ali: False. Both angles are 130°, so both are obtuse. The length of the lines does not change the angle.",
+    "mistake": "Lulwa: looks at the lines, not the opening."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Look inside the shape at each corner.",
-   "ask": "What is the name of each angle?",
+   "say": "The angle is bigger than a right angle but less than a straight line.",
+   "ask": "Is the angle acute, right, obtuse or reflex?",
    "look_for": {
-    "right": "A right, B obtuse, C acute, D right",
-    "mistake": "Names the angle outside the shape."
+    "right": "obtuse",
+    "mistake": "Says acute: mixes up acute and obtuse."
    }
   },
   {

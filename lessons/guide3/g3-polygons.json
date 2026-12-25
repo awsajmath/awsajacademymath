@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Let's count the sides, then name the shape.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How many sides does it have?",
    "look_for": {
-    "right": "8 sides: octagon",
-    "mistake": "Says hexagon: miscounts the sides."
+    "right": "Ali: 8 sides: octagon",
+    "mistake": "Noor: does not count all the sides."
    }
   },
   {

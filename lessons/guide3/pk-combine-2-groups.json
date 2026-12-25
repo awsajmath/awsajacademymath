@@ -9,7 +9,7 @@
   {"n": 7, "say": "Count each group, then count all.", "ask": "What do we count last?", "look_for": {"right": "All of them, to find how many in all.", "mistake": "Stops after the first group."}},
   {"n": 8, "say": "I count 2 groups of fish.", "ask": "How many in all?", "look_for": {"right": "4 here and 4 here: 8 in all.", "mistake": "Says 4, the count of one group."}},
   {"n": 9, "say": "I count the shells in each group.", "ask": "How many shells in all?", "look_for": {"right": "2 here and 3 here: 5 in all.", "mistake": "Counts a shell twice and says 6."}},
-  {"n": 10, "say": "3 here and 2 here.", "ask": "How many fish in all?", "look_for": {"right": "5 in all.", "mistake": "Says 3, the first group only."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many fish in all?", "look_for": {"right": "Sara: 5 in all.", "mistake": "Omar: counts only the first group."}},
   {"n": 11, "say": "Count the flowers in each group.", "ask": "How many flowers in all?", "look_for": {"right": "2 here and 4 here: 6 in all.", "mistake": "Starts again at 1 for each group and says 4."}},
   {"n": 12, "say": "Look for new groups.", "ask": "Is it still 6?", "look_for": {"right": "3 here and 3 here: 6 in all.", "mistake": "Counts one color only and says 3."}},
   {"n": 13, "say": "Count each mat, then push them together.", "ask": "How many in all?", "look_for": {"right": "3 here and 4 here: 7 in all.", "mistake": "Says 4, the bigger mat."}},

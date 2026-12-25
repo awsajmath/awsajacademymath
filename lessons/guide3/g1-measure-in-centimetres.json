@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count from the start to the end.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How many cubes long is the crayon?",
    "look_for": {
-    "right": "6 cubes",
-    "mistake": "Counts a cube past the end."
+    "right": "Nasser: 6 cubes",
+    "mistake": "Hessa: counts one cube too many."
    }
   },
   {

@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Take x and y from each column.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What pair does column 2 make?",
    "look_for": {
-    "right": "(0, 0), (2, 1), (4, 2), (6, 3), (8, 4)",
-    "mistake": "Writes (1, 2) for column 2: puts the y term first."
+    "right": "Fatima: (0, 0), (2, 1), (4, 2), (6, 3), (8, 4)",
+    "mistake": "Omar: writes the y term first."
    }
   },
   {

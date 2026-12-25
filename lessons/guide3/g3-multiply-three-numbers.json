@@ -10,7 +10,7 @@
   {"n": 8, "say": "Each array is 3 × 2, and there are 4 arrays.", "ask": "How many dots in all?", "look_for": {"right": "3 × 2 × 4 = 24", "mistake": "Stops at 6: counts only one array."}},
   {"n": 9, "say": "I multiply the cards in two orders.", "ask": "Does the order change the product?", "look_for": {"right": "30 and 30: the order does not change the product.", "mistake": "Thinks 3 × 5 × 2 is a new product."}},
   {"n": 10, "say": "I make 10 first: 2 × 5 = 10.", "ask": "What is 10 × 9?", "look_for": {"right": "2 × 5 = 10, 10 × 9 = 90", "mistake": "Does 2 × 9 = 18, then gets stuck on 18 × 5."}},
-  {"n": 11, "say": "Each array is 2 × 4, and there are 3 arrays.", "ask": "What is 8 × 3?", "look_for": {"right": "2 × 4 = 8, 8 × 3 = 24", "mistake": "Writes 9: adds 2 + 4 + 3."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 8 × 3?", "look_for": {"right": "Amna: 2 × 4 = 8, 8 × 3 = 24", "mistake": "Ali: adds the 3 numbers."}},
   {"n": 12, "say": "Let's find the easiest pair first.", "ask": "Which pair makes 10?", "look_for": {"right": "2 × 5 = 10, 10 × 4 = 40", "mistake": "Does 2 × 4 = 8, then 8 × 5, and gets stuck."}},
   {"n": 13, "say": "Let's find 2 × 6 first.", "ask": "Is 12 × 4 the same as 2 × 6 × 4?", "look_for": {"right": "True: 2 × 6 = 12, so both sides are 12 × 4 = 48.", "mistake": "Circles False: thinks 3 numbers must make a bigger product than 2."}},
   {"n": 14, "say": "Each box has 2 rows of 3 eggs.", "ask": "How many eggs in 4 boxes?", "look_for": {"right": "2 × 3 = 6, 6 × 4 = 24 eggs", "mistake": "Writes 6: counts only one box."}},

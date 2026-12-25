@@ -10,7 +10,7 @@
   {"n": 8, "say": "Put together: add.", "ask": "What is 40 + 20?", "look_for": {"right": "60 g", "mistake": "Writes 20 g, taking away."}},
   {"n": 9, "say": "How much heavier means subtract.", "ask": "What is 40 − 20?", "look_for": {"right": "20 g", "mistake": "Writes 60 g, adding."}},
   {"n": 10, "say": "Each bag is 5 kg, so count in 5s.", "ask": "What comes after 15 in 5s?", "look_for": {"right": "20; 20 kg", "mistake": "Writes 9 kg, adding 4 and 5."}},
-  {"n": 11, "say": "Put together: add.", "ask": "What is 30 + 50?", "look_for": {"right": "80 g", "mistake": "Writes 20 g, taking away."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 30 + 50?", "look_for": {"right": "Aisha: 80 g", "mistake": "Majid: takes away to find a total."}},
   {"n": 12, "say": "How much lighter means subtract.", "ask": "What is 50 − 30?", "look_for": {"right": "20 g", "mistake": "Writes 80 g, adding."}},
   {"n": 13, "say": "Share 30 into 5 equal parts.", "ask": "What is 30 ÷ 5?", "look_for": {"right": "6 g", "mistake": "Writes 25 g, taking away 5."}},
   {"n": 14, "say": "Start with the ones.", "ask": "What is 4 − 3?", "look_for": {"right": "41 g", "mistake": "Writes 87 g, adding."}},

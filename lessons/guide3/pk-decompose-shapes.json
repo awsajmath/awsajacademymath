@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Let's find one more way.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What shape with 4 sides can we make?",
    "look_for": {
-    "right": "A shape with 4 sides that leans, or the rectangle again.",
-    "mistake": "Leaves gaps between the pieces."
+    "right": "Mariam: A shape with 4 sides that leans, or the rectangle again.",
+    "mistake": "Majid: makes the triangle again."
    }
   },
   {

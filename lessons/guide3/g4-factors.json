@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Try 1, 2, 3 and so on.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What are the factors of 22?",
    "look_for": {
-    "right": "1 × 22, 2 × 11. Factors: 1, 2, 11, 22",
-    "mistake": "Forgets 1 and 22: starts the factor bug at 2."
+    "right": "Reem: 1 × 22, 2 × 11. Factors: 1, 2, 11, 22",
+    "mistake": "Omar: forgets 1 and 22."
    }
   },
   {

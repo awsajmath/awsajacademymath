@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Divide both by 4.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 4/8 simplified?",
    "look_for": {
-    "right": "4/8 = 1/2 (÷ 4)",
-    "mistake": "Writes 2/4: divides by 2 once and stops before the simplest form."
+    "right": "Dana: 4/8 = 1/2 (÷ 4)",
+    "mistake": "Talal: divides once and stops too soon."
    }
   },
   {

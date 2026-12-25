@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Put 4 in place of a.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 3 × 4?",
    "look_for": {
-    "right": "12; 13",
-    "mistake": "Writing 35: reads 3a as 34."
+    "right": "Khalid: 12; 13",
+    "mistake": "Hessa: reads 3a as 34."
    }
   },
   {

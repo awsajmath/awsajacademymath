@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count the full squares and the half squares.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is the area?",
    "look_for": {
-    "right": "15 full and 6 half squares. 15 + 3 = 18 square cm.",
-    "mistake": "Writing 21, counting halves as wholes."
+    "right": "Majid: 15 full and 6 half squares. 15 + 3 = 18 square cm.",
+    "mistake": "Hessa: counts each half square as a full square."
    }
   },
   {

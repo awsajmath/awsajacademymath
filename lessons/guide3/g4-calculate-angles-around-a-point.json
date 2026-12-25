@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Subtract the known angle from 360°.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is angle y?",
    "look_for": {
-    "right": "285",
-    "mistake": "Writes 105: takes 75 from 180°, not from 360°."
+    "right": "Lulwa: 285",
+    "mistake": "Majid: uses 180°, not 360°."
    }
   },
   {

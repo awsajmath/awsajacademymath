@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Check if the smaller symbol is before or after the larger one.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What are CCL and XC?",
    "look_for": {
-    "right": "250; 90",
-    "mistake": "Reads XC as 110: adds instead of subtracting."
+    "right": "Noor: 250; 90",
+    "mistake": "Saad: adds when X comes first."
    }
   },
   {

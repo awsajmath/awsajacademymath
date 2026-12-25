@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Use 7 − 3 = 4 and look at the place value.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What are 700 − 300 and 70,000 − 30,000?",
    "look_for": {
-    "right": "400. 40,000.",
-    "mistake": "Writes 4,000: adds a 0 too many."
+    "right": "Talal: 400. 40,000.",
+    "mistake": "Fatima: writes one 0 too many."
    }
   },
   {

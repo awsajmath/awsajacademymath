@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Halve first, then divide by 3.",
-   "ask": "What is 138 ÷ 6?",
+   "say": "Use 18 ÷ 3 = 6 each time.",
+   "ask": "What is 1,818 ÷ 3?",
    "look_for": {
-    "right": "138 ÷ 6 = 23",
-    "mistake": "Divides by 3 twice: that is ÷ 9."
+    "right": "60",
+    "mistake": "Writes 66: forgets the 0 in the middle."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "9 is 3 times 3.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 36 ÷ 9?",
    "look_for": {
-    "right": "36 ÷ 9 = 4",
-    "mistake": "Divides by 3 only: writes 12."
+    "right": "Mariam: 36 ÷ 9 = 4",
+    "mistake": "Saad: divides by 3, not by 9."
    }
   },
   {
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Use 18 ÷ 3 = 6 each time.",
-   "ask": "What is 1,818 ÷ 3?",
+   "say": "Halve first, then divide by 3.",
+   "ask": "What is 138 ÷ 6?",
    "look_for": {
-    "right": "60",
-    "mistake": "Writes 66: forgets the 0 in the middle."
+    "right": "138 ÷ 6 = 23",
+    "mistake": "Divides by 3 twice: that is ÷ 9."
    }
   },
   {

@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Thirds are bigger than sevenths.",
-   "ask": "Is 2/3 greater than 2/7?",
+   "say": "Smaller denominators mean bigger parts.",
+   "ask": "Which is smallest?",
    "look_for": {
-    "right": "2/3 > 2/7 (thirds are bigger than sevenths)",
-    "mistake": "Writing < because 3 < 7."
+    "right": "2/9 , 2/5 , 2/3",
+    "mistake": "Writes 2/3, 2/5, 2/9: thinks a bigger denominator means a bigger fraction."
    }
   },
   {
@@ -93,20 +93,20 @@
   },
   {
    "n": 11,
-   "say": "The numerators are the same, so look at the denominators.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Which is greater, 3/5 or 3/8?",
    "look_for": {
-    "right": "3/5 > 3/8",
-    "mistake": "Writing < because 5 < 8."
+    "right": "Hamad: 3/5 > 3/8",
+    "mistake": "Lulwa: thinks a bigger denominator means a bigger fraction."
    }
   },
   {
    "n": 12,
-   "say": "Smaller denominators mean bigger parts.",
-   "ask": "Which is smallest?",
+   "say": "Thirds are bigger than sevenths.",
+   "ask": "Is 2/3 greater than 2/7?",
    "look_for": {
-    "right": "2/9 , 2/5 , 2/3",
-    "mistake": "Writes 2/3, 2/5, 2/9: thinks a bigger denominator means a bigger fraction."
+    "right": "2/3 > 2/7 (thirds are bigger than sevenths)",
+    "mistake": "Writing < because 3 < 7."
    }
   },
   {

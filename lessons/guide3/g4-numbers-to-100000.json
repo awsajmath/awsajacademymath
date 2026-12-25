@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "The comma goes before the last 3 digits.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What number is shown?",
    "look_for": {
-    "right": "21,314",
-    "mistake": "Writes 2,1314: puts the comma in the wrong place."
+    "right": "Saad: 21,314",
+    "mistake": "Aisha: writes 20 and then 1, not 21."
    }
   },
   {

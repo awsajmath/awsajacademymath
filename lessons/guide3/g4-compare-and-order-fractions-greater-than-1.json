@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The denominators are the same, so compare the numerators.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Which sign goes between 7/4 and 9/4?",
    "look_for": {
-    "right": "7/4 < 9/4",
-    "mistake": "Writes >: reads the sign the wrong way."
+    "right": "Aisha: 7/4 < 9/4",
+    "mistake": "Khalid: reads the sign the wrong way."
    }
   },
   {

@@ -10,7 +10,7 @@
   {"n": 8, "say": "I check each shape for 4 straight sides.", "ask": "Which shape is a quadrilateral?", "look_for": {"right": "A Yes; B No; C No", "mistake": "Says yes to a shape with a curved side."}},
   {"n": 9, "say": "I check the right angles and the sides.", "ask": "Are all 4 sides equal?", "look_for": {"right": "rectangle", "mistake": "Says square: does not check the sides."}},
   {"n": 10, "say": "I check the sides and the angles.", "ask": "Does it have right angles?", "look_for": {"right": "rhombus", "mistake": "Says square: 4 equal sides but no right angles."}},
-  {"n": 11, "say": "Let's count the straight sides of each shape.", "ask": "Which shapes have 4 sides?", "look_for": {"right": "A, B, D, F", "mistake": "Leaves out a slanted shape: thinks it must look like a box."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which shapes have 4 sides?", "look_for": {"right": "Mariam: A, B, D, F", "mistake": "Saad: leaves out the slanted shape."}},
   {"n": 12, "say": "Let's look for parallel sides.", "ask": "How many pairs of parallel sides?", "look_for": {"right": "trapezoid", "mistake": "Picks parallelogram: thinks 1 pair of parallel sides is enough."}},
   {"n": 13, "say": "A square has 4 right angles.", "ask": "Is a square a rectangle?", "look_for": {"right": "True: a square has 4 right angles, so it is a special rectangle.", "mistake": "Says false: thinks a rectangle must have 2 long sides."}},
   {"n": 14, "say": "Let's count the sides and the right angles.", "ask": "How many right angles?", "look_for": {"right": "4 sides; 4 right angles", "mistake": "Writes 2 right angles: counts only the bottom corners."}},

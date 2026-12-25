@@ -9,7 +9,7 @@
   {"n": 7, "say": "11 is 10 and 1, so we find 10 groups and 1 group.", "ask": "What is 11 × 4?", "look_for": {"right": "40 + 4 = 44", "mistake": "Forgets the 1 group and says 40."}},
   {"n": 8, "say": "I split each row of 11 into 10 and 1.", "ask": "What is 70 + 7?", "look_for": {"right": "70; 7; 77", "mistake": "Writes 70: forgets to add the 1 column."}},
   {"n": 9, "say": "I put 33 into groups of 11.", "ask": "How many groups of 11 are there?", "look_for": {"right": "3", "mistake": "Writes 11: says the size of a group, not the number of groups."}},
-  {"n": 10, "say": "Let's add 10 × 5 and 1 × 5.", "ask": "What is 50 + 5?", "look_for": {"right": "55", "mistake": "Writes 50: forgets to add 1 group of 5."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 50 + 5?", "look_for": {"right": "Reem: 55", "mistake": "Nasser: adds 1, not 1 more group of 5."}},
   {"n": 11, "say": "Split 11 into 10 and 1 to find 11 × 12.", "ask": "What is 120 + 12?", "look_for": {"right": "120; 12; 132", "mistake": "Writes 1212: puts the 2 parts side by side."}},
   {"n": 12, "say": "Let's count in 11s to divide.", "ask": "How many 11s make 88?", "look_for": {"right": "8; 6", "mistake": "Writes 11: copies the divisor."}},
   {"n": 13, "say": "Fatima says the 11s always have 2 digits the same.", "ask": "Does 132 have 2 digits the same?", "look_for": {"right": "False. 12 × 11 = 132. The digits 1, 3 and 2 are all different.", "mistake": "Says True: only checks 11 to 99."}},

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Let's finish this one together.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How many times the A term is each B term?",
    "look_for": {
-    "right": "0, 2, 4, 6, 8",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Majid: 0, 2, 4, 6, 8",
+    "mistake": "Sara: looks at only one column and adds 2."
    }
   },
   {

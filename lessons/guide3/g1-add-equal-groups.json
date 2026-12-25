@@ -9,7 +9,7 @@
   {"n": 7, "say": "Add the same number for each group.", "ask": "What is 4 + 4 + 4?", "look_for": {"right": "12. 3 groups of 4 make 12.", "mistake": "Writes 3 + 4 = 7, adding the groups and the size."}},
   {"n": 8, "say": "Write one 6 for each box.", "ask": "How many boxes are there?", "look_for": {"right": "3 equal groups of 6 · 6 + 6 + 6 = 18", "mistake": "Writes 3 + 6 = 9, adding the number of boxes."}},
   {"n": 9, "say": "Draw one group for each 3.", "ask": "How many 3s are there?", "look_for": {"right": "5 circles with 3 in each · 5 equal groups of 3", "mistake": "Draws 3 groups of 5, swapping groups and size."}},
-  {"n": 10, "say": "Write one 5 for each tower.", "ask": "How many towers are there?", "look_for": {"right": "5 + 5 + 5 + 5 = 20", "mistake": "Writes 5 + 5 + 5 = 15, missing a tower."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many towers are there?", "look_for": {"right": "Ali: 5 + 5 + 5 + 5 = 20", "mistake": "Dana: misses 1 tower."}},
   {"n": 11, "say": "Each hand has 5 fingers.", "ask": "How many fingers are on one hand?", "look_for": {"right": "5 + 5 + 5 = 15", "mistake": "Counts each finger by 1s and loses count."}},
   {"n": 12, "say": "Each coin is 10 dirhams, so count in 10s.", "ask": "What is 10, 20, 30, 40, 50?", "look_for": {"right": "10 + 10 + 10 + 10 + 10 = 50 · 50 dirhams", "mistake": "Writes 5 dirhams, counting the coins."}},
   {"n": 13, "say": "Count each side and check the totals.", "ask": "What is 2 + 2 + 2 + 2 + 2?", "look_for": {"right": "True. Both make 10.", "mistake": "Says False because the additions look different."}},

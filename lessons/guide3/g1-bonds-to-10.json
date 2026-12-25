@@ -9,7 +9,7 @@
   {"n": 7, "say": "Fill a ten frame with 2 colors, and the 2 parts make 10.", "ask": "What goes with 7 to make 10?", "look_for": {"right": "3. 7 + 3 = 10.", "mistake": "Writes 17, adding 7 and 10."}},
   {"n": 8, "say": "Count the red, then count the yellow.", "ask": "How many red counters are there?", "look_for": {"right": "7 + 3 = 10", "mistake": "Counts one counter twice and writes 7 + 4."}},
   {"n": 9, "say": "One part goes down and the other goes up.", "ask": "What goes with 9 to make 10?", "look_for": {"right": "1, 2, 3 (then 6 + 4, 5 + 5 ...)", "mistake": "Writes 19, adding 9 and 10."}},
-  {"n": 10, "say": "Find the number that makes each one 10.", "ask": "What goes with 8 to make 10?", "look_for": {"right": "2, 1, 5", "mistake": "Writes 18, adding 8 and 10."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What goes with 8 to make 10?", "look_for": {"right": "Saad: 2, 1, 5", "mistake": "Amna: adds 8 and 10."}},
   {"n": 11, "say": "1 + 0 is only 1, not 10.", "ask": "What goes with 1 to make 10?", "look_for": {"right": "9. 1 + 0 is 1, not 10.", "mistake": "Writes 0 like Dalal."}},
   {"n": 12, "say": "10 is the whole, and 8 is one part.", "ask": "What goes with 8 to make 10?", "look_for": {"right": "2", "mistake": "Writes 18, adding 8 and 10."}},
   {"n": 13, "say": "Use the bond to 10 to help.", "ask": "What is the answer to each one?", "look_for": {"right": "10, 7", "mistake": "Writes 13 for 10 − 3: adds when the sign says take away."}},

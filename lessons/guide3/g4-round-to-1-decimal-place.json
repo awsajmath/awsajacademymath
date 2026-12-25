@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "5.63 is between 5.60 and 5.70.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 5.63 to 1 decimal place?",
    "look_for": {
-    "right": "5.6",
-    "mistake": "Writes 6: rounds to a whole number."
+    "right": "Majid: 5.6",
+    "mistake": "Lulwa: rounds to a whole number."
    }
   },
   {

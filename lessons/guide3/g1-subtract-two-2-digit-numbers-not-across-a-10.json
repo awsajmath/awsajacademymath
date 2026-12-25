@@ -9,7 +9,7 @@
   {"n": 7, "say": "Make only the first number, then take away.", "ask": "What is 76 − 43?", "look_for": {"right": "33.", "mistake": "Makes both numbers and counts them all."}},
   {"n": 8, "say": "Build only 57, then take away 25.", "ask": "What is 7 − 5?", "look_for": {"right": "7 − 5 = 2 ones · 5 − 2 = 3 tens · 57 − 25 = 32", "mistake": "Writes 82, adding."}},
   {"n": 9, "say": "Make only the first number.", "ask": "What is 45 − 13?", "look_for": {"right": "Bilal made both numbers. Make only 45, then take away 13: 32", "mistake": "Makes both numbers and writes 58."}},
-  {"n": 10, "say": "Take away the ones first.", "ask": "What is 6 − 3?", "look_for": {"right": "3 ones · 3 tens · 76 − 43 = 33", "mistake": "Writes 119, adding."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 6 − 3?", "look_for": {"right": "Hessa: 3 ones · 3 tens · 76 − 43 = 33", "mistake": "Majid: adds the 2 numbers."}},
   {"n": 11, "say": "The whole is 68, and one part is 47.", "ask": "What is 8 − 7?", "look_for": {"right": "68 − 47 = 21", "mistake": "Writes 115, adding."}},
   {"n": 12, "say": "A part is missing, so take away.", "ask": "What is 7 − 2?", "look_for": {"right": "97 − 62 = 35", "mistake": "Writes 159, adding."}},
   {"n": 13, "say": "Tamim gives some away, so he has fewer.", "ask": "What is 7 − 6?", "look_for": {"right": "47 − 16 = 31 stickers", "mistake": "Writes 63, adding."}},

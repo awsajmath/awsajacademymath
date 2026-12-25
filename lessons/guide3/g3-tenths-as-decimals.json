@@ -10,7 +10,7 @@
   {"n": 8, "say": "1 part of 10 is shaded.", "ask": "How do we write 1 tenth as a decimal?", "look_for": {"right": "0.1", "mistake": "Writes 1.0: puts the 1 in the ones."}},
   {"n": 9, "say": "I count the shaded tenths, then write them 3 ways.", "ask": "How many tenths are shaded?", "look_for": {"right": "8 tenths, 8/10, 0.8", "mistake": "Writes 0.2: counts the parts not shaded."}},
   {"n": 10, "say": "The line from 0 to 1 has 10 equal jumps.", "ask": "How many jumps to the arrow?", "look_for": {"right": "0.3", "mistake": "Writes 3: forgets the jumps are tenths."}},
-  {"n": 11, "say": "Let's count the tenths in the chart.", "ask": "How many tenths are there?", "look_for": {"right": "0.4", "mistake": "Writes 4.0: puts the 4 in the ones."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many tenths are there?", "look_for": {"right": "Amna: 0.4", "mistake": "Nasser: puts the 4 in the ones place."}},
   {"n": 12, "say": "Let's shade 6 of the 10 parts.", "ask": "What decimal is 6 tenths?", "look_for": {"right": "0.6", "mistake": "Writes 0.06: puts the 6 in the hundredths place."}},
   {"n": 13, "say": "Rashid says 10 tenths = 0.10.", "ask": "What do 10 tenths make?", "look_for": {"right": "False: 10 tenths = 1 whole = 1.", "mistake": "Says true: writes 10 after the decimal point."}},
   {"n": 14, "say": "Let's count the tenth marks from 0.", "ask": "Which mark is 0.7?", "look_for": {"right": "Arrows at the 7th and 2nd marks after 0.", "mistake": "Counts the 0 mark as the first tenth."}},

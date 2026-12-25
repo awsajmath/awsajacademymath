@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "I try to roll each shape.",
-   "ask": "Do these shapes roll?",
+   "say": "We want to build a tower. Which shape goes at the bottom?",
+   "ask": "Which shape has a flat top?",
    "look_for": {
-    "right": "No: all these shapes have flat faces.",
-    "mistake": "Says the pyramid rolls because it has a point."
+    "right": "The cube",
+    "mistake": "Circles the cone: its bottom is flat but its top is a point."
    }
   },
   {
    "n": 10,
-   "say": "Let go of each shape on the ramp.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Which shape rolls?",
    "look_for": {
-    "right": "The sphere rolls; the cube stays or slides.",
-    "mistake": "Says the cube rolls too: it only slides."
+    "right": "Hamad: The sphere rolls; the cube stays or slides.",
+    "mistake": "Mariam: thinks sliding is rolling."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "We want to build a tower. Which shape goes at the bottom?",
-   "ask": "Which shape has a flat top?",
+   "say": "I try to roll each shape.",
+   "ask": "Do these shapes roll?",
    "look_for": {
-    "right": "The cube",
-    "mistake": "Circles the cone: its bottom is flat but its top is a point."
+    "right": "No: all these shapes have flat faces.",
+    "mistake": "Says the pyramid rolls because it has a point."
    }
   },
   {

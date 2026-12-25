@@ -9,7 +9,7 @@
   {"n": 7, "say": "I can see how many; I do not count.", "ask": "What is a dot plate?", "look_for": {"right": "A plate with dots on it.", "mistake": "Thinks dots in a new place make a new number."}},
   {"n": 8, "say": "I look fast, then show my fingers.", "ask": "How many dots are on the plate?", "look_for": {"right": "2. There are 2 dots.", "mistake": "Counts with a finger and says 1, 2."}},
   {"n": 9, "say": "I see a triangle of dots.", "ask": "How many dots can you see?", "look_for": {"right": "3. There are 3 dots.", "mistake": "Says 2: misses the dot at the top."}},
-  {"n": 10, "say": "The first plate is 1; look at the next.", "ask": "How many dots on this plate?", "look_for": {"right": "3. There are 3 dots.", "mistake": "Shows 1 finger again: copies the first plate."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many dots on this plate?", "look_for": {"right": "Talal: 3. There are 3 dots.", "mistake": "Lulwa: copies the first plate."}},
   {"n": 11, "say": "3 can look different.", "ask": "Is it still 3?", "look_for": {"right": "3 and 3. Both plates show 3.", "mistake": "Says the line of dots is more than the triangle."}},
   {"n": 12, "say": "Look at each plate, then show me.", "ask": "How many dots on each plate?", "look_for": {"right": "2, then 1.", "mistake": "Says 3: adds the 2 plates together."}},
   {"n": 13, "say": "See how many, then find the number.", "ask": "Which number goes with 3 dots?", "look_for": {"right": "2 dots to 2, 3 dots to 3, 1 dot to 1.", "mistake": "Matches 3 dots to 2."}},

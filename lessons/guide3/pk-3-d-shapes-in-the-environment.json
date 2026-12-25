@@ -9,7 +9,7 @@
   {"n": 7, "say": "Things around us are 3-D shapes.", "ask": "What shape is a can?", "look_for": {"right": "A can is a cylinder.", "mistake": "Says circle: names only the top face."}},
   {"n": 8, "say": "I look at the can and the cylinder.", "ask": "What is the same?", "look_for": {"right": "The can is a cylinder: a curved surface and circle faces.", "mistake": "Says circle for the can."}},
   {"n": 9, "say": "I look at the box and the cube.", "ask": "What is the same?", "look_for": {"right": "The box is a cube: all square faces.", "mistake": "Says square: uses a flat shape name."}},
-  {"n": 10, "say": "Let's go on a shape hunt.", "ask": "Which things are spheres?", "look_for": {"right": "Cylinders: the can and the drum; spheres: the ball and the orange.", "mistake": "Calls the ball a circle."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which things are spheres?", "look_for": {"right": "Nasser: Cylinders: the can and the drum; spheres: the ball and the orange.", "mistake": "Noor: uses the name of a flat shape."}},
   {"n": 11, "say": "Look at the ball.", "ask": "Is the ball a sphere?", "look_for": {"right": "The ball is a sphere: round all over.", "mistake": "Says circle: names a flat shape, not round all over."}},
   {"n": 12, "say": "Look at the party hat.", "ask": "Is the party hat a cone?", "look_for": {"right": "The party hat is a cone: a point and a circle face.", "mistake": "Calls it a triangle."}},
   {"n": 13, "say": "Look at the castle tower.", "ask": "Where is the cylinder?", "look_for": {"right": "The tall round part of the tower, not the bumps on top.", "mistake": "Points to the bumps on top too."}},

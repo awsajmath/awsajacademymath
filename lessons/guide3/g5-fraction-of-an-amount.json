@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Divide by 3, then multiply by 2.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 2/3 of 36?",
    "look_for": {
-    "right": "36 ÷ 3 = 12. 12 × 2 = 24.",
-    "mistake": "Writing 12, only 1 part."
+    "right": "Mariam: 36 ÷ 3 = 12. 12 × 2 = 24.",
+    "mistake": "Rashid: stops at 1 part."
    }
   },
   {

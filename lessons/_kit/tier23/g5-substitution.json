@@ -29,6 +29,7 @@
   "458cd63a0e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "26e60a3ecc": "Give the first step: 5 × 7 = 35 is written. Student takes away 8.",
   "c99014497c": "Give the first step: 4 × 3 = 12 is written. Student does 2 × 9 and adds.",
-  "fddd0245bf": "Give the first step: k = 12, so 3 × 12 = 36 is written. Student adds 5."
+  "fddd0245bf": "Give the first step: k = 12, so 3 × 12 = 36 is written. Student adds 5.",
+  "feaec93119": "Give the first step: 3 × 4 = 12 is written. Student adds 1."
  }
 }

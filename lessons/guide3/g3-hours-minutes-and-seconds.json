@@ -10,7 +10,7 @@
   {"n": 8, "say": "Each minute is 60 seconds.", "ask": "What is 3 groups of 60?", "look_for": {"right": "180", "mistake": "Writes 63: adds 60 + 3."}},
   {"n": 9, "say": "Seconds to minutes is small to big, so I divide.", "ask": "How many 60s are in 360?", "look_for": {"right": "6", "mistake": "Writes 21,600: multiplies by 60 instead of dividing."}},
   {"n": 10, "say": "I jump to 12:00 first, then add the rest.", "ask": "How many minutes from 11:49 to 12:00?", "look_for": {"right": "12:41", "mistake": "Writes 11:101: forgets 60 minutes make the next hour."}},
-  {"n": 11, "say": "Each hour is 60 minutes.", "ask": "What is 4 groups of 60?", "look_for": {"right": "240", "mistake": "Writes 64: adds 60 + 4."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 4 groups of 60?", "look_for": {"right": "Reem: 240", "mistake": "Omar: adds 4, not 4 groups of 60."}},
   {"n": 12, "say": "Change both times to minutes first.", "ask": "How many minutes are in 3 hours?", "look_for": {"right": "200 minutes (3 hours = 180 minutes)", "mistake": "Circles 3 hours: compares without changing units."}},
   {"n": 13, "say": "Find the time 52 minutes after 11:49, then draw it.", "ask": "Is the hour hand before or after 12?", "look_for": {"right": "12:41: hour hand between 12 and 1, closer to 1. Minute hand just past 8.", "mistake": "Leaves the hour hand on 11."}},
   {"n": 14, "say": "Ebtisam says 1 minute = 100 seconds.", "ask": "How many seconds are in 1 minute?", "look_for": {"right": "False: 1 minute = 60 seconds.", "mistake": "Circles True: thinks time is in 100s."}},

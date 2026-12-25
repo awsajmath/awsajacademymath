@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Let's fill a part-whole model.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 13 + 4?",
    "look_for": {
-    "right": "17",
-    "mistake": "Writes 7: adds 3 + 4 and drops the ten."
+    "right": "Noor: 17",
+    "mistake": "Rashid: forgets the ten."
    }
   },
   {

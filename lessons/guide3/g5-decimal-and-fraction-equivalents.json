@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Multiply 20 by 5 to make 100.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 7/20 as a decimal?",
    "look_for": {
-    "right": "× 5: 35/100 = 0.35",
-    "mistake": "Writes 0.7: reads 7/20 as 7 tenths without making 100 first."
+    "right": "Fatima: × 5: 35/100 = 0.35",
+    "mistake": "Nasser: reads twentieths as tenths."
    }
   },
   {

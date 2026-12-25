@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Change 3/5 into tenths.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Is 6/10 less than 7/10?",
    "look_for": {
-    "right": "6/10 < 7/10 , so 3/5 < 7/10",
-    "mistake": "Writing > because 5 < 10."
+    "right": "Hamad: 6/10 < 7/10 , so 3/5 < 7/10",
+    "mistake": "Sara: looks only at the denominators."
    }
   },
   {

@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Let's read each column of the chart.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What are the missing parts?",
    "look_for": {
-    "right": "0.03 + 0.007",
-    "mistake": "Writes 0.3 and 0.7: puts each digit in the tenths place."
+    "right": "Yousef: 0.03 + 0.007",
+    "mistake": "Fatima: puts each digit in the tenths place."
    }
   },
   {

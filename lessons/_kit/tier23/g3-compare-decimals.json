@@ -24,6 +24,7 @@
   "cfca22f29e": "Fewer: check 3.1 and 2.48 only. Ask, ones first: which is greater than 2.5?",
   "bb2ad008cd": "Fewer: do 0.5 < 0.72 only (tenths 5 and 7). Then 3.08 and 3.8.",
   "05bc6b4d9b": "Smaller: a number between 3.0 and 3.2 first (3.1). Then check it is between 3.04 and 3.19.",
-  "5f9275c240": "Prerequisite first: compare 5 tenths and 7 tenths alone. Then read 0.5 < 0.72."
+  "5f9275c240": "Prerequisite first: compare 5 tenths and 7 tenths alone. Then read 0.5 < 0.72.",
+  "13eb46aa11": "Prerequisite first: write 0.3 as 0.30. Then compare 16 hundredths and 30 hundredths."
  }
 }

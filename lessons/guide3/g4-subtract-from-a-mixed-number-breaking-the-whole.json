@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Change 2/3 into sixths, then break a whole.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 2 1/6 − 2/3?",
    "look_for": {
-    "right": "1 3/6",
-    "mistake": "Takes 1 from 4: writes 2 3/6."
+    "right": "Noor: 1 3/6",
+    "mistake": "Majid: takes 1 from 4, not 4 from 7."
    }
   },
   {

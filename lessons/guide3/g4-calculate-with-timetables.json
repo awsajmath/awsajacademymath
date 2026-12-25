@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Find the School row, then go across to Bus B.",
-   "ask": "When does Bus B get to the Park?",
+   "say": "Read the School row and find the first time after 08:20.",
+   "ask": "Which bus leaves School next after 08:20?",
    "look_for": {
-    "right": "08:37",
-    "mistake": "Writes 08:12: reads the Park time for Bus A, not Bus B."
+    "right": "Bus C; 09:20",
+    "mistake": "Picks Bus B: it left at 08:10, before Yousef got there."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count on to 12:00 first, then count the extra minutes.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is the duration from 11:56 to 12:25?",
    "look_for": {
-    "right": "4 + 25 = 29 minutes",
-    "mistake": "Writes 69 minutes: subtracts 1225 − 1156."
+    "right": "Nasser: 4 + 25 = 29 minutes",
+    "mistake": "Fatima: subtracts the times like whole numbers."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Read the School row and find the first time after 08:20.",
-   "ask": "Which bus leaves School next after 08:20?",
+   "say": "Find the School row, then go across to Bus B.",
+   "ask": "When does Bus B get to the Park?",
    "look_for": {
-    "right": "Bus C; 09:20",
-    "mistake": "Picks Bus B: it left at 08:10, before Yousef got there."
+    "right": "08:37",
+    "mistake": "Writes 08:12: reads the Park time for Bus A, not Bus B."
    }
   },
   {

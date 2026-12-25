@@ -10,7 +10,7 @@
   {"n": 8, "say": "In all means find the whole.", "ask": "What is 8 + 5?", "look_for": {"right": "8 + 5 = 13 pens", "mistake": "Writes 3, taking away."}},
   {"n": 9, "say": "15 is the whole, so take away.", "ask": "What is 15 − 6?", "look_for": {"right": "15 − 6 = 9 dates", "mistake": "Writes 21, adding."}},
   {"n": 10, "say": "The gap between the bars shows how many more.", "ask": "What is 12 − 7?", "look_for": {"right": "12 − 7 = 5 more stickers", "mistake": "Writes 19, adding."}},
-  {"n": 11, "say": "The whole is missing, so add.", "ask": "What is 9 + 7?", "look_for": {"right": "9 + 7 = 16 children", "mistake": "Writes 2, taking away."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 9 + 7?", "look_for": {"right": "Nasser: 9 + 7 = 16 children", "mistake": "Mariam: takes away the 7."}},
   {"n": 12, "say": "14 is the whole.", "ask": "What is 14 − 5?", "look_for": {"right": "14 − 5 = 9 balloons", "mistake": "Writes 19, adding."}},
   {"n": 13, "say": "11 is the whole, so find the missing part.", "ask": "What goes with 6 to make 11?", "look_for": {"right": "6 + ? = 11 · ? = 5 books", "mistake": "Writes 17, adding."}},
   {"n": 14, "say": "Saad has more, so add.", "ask": "What is 10 + 4?", "look_for": {"right": "10 + 4 = 14 cars", "mistake": "Writes 6, taking away."}},

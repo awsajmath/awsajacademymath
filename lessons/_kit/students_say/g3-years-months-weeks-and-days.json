@@ -25,6 +25,7 @@
   "16c58b0c65": "Leap years are / *4 years* apart. | 2040 − 2016 = [24]. / [24] ÷ 4 = [6]. / It is a leap year: [yes].",
   "926685d20e": "Days to weeks: / *divide* by 7. | 56 ÷ 7 = [8]. / 56 days = [8] weeks.",
   "315ca0742d": "I change to / the *same unit* first. / 2 weeks = [14] days. | 15 days [>] 2 weeks. / 2 years = [24] months, / so 20 months [<] 2 years.",
-  "0d3b8b5383": "Months have / *different* numbers of days. | 31 + 30 = [61]. / 31 + 31 = [62]. / It is [sometimes true]."
+  "0d3b8b5383": "Months have / *different* numbers of days. | 31 + 30 = [61]. / 31 + 31 = [62]. / It is [sometimes true].",
+  "a170048915": "I change to / the *same unit* first. / 1 week = 7 days. | 7 days [<] 8 days. / 12 months [=] 1 year."
  }
 }

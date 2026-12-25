@@ -21,6 +21,7 @@
   "4fa2ad3512": "Pattern first: 3 + 0 = 3, 5 + 0 = 5. Then 9 + 0.",
   "008ba89b53": "Give the first step: 2 + 5 = 7 is said. Ask, is it 8?",
   "6301243689": "Smaller: whole 3, part 2 first. Then whole 9, part 2.",
-  "7d126e1adb": "Fewer: find 1 way only. Give 5 + 1 = 6 as a start."
+  "7d126e1adb": "Fewer: find 1 way only. Give 5 + 1 = 6 as a start.",
+  "c62f82d990": "Give the first step: the whole is 5 is written. Student writes 2 + 3 = 5."
  }
 }

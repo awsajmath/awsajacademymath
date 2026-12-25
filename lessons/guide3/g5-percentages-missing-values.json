@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "10 groups of 10% make 100%.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What number has 10% equal to 342?",
    "look_for": {
-    "right": "3,420",
-    "mistake": "Writes 34.2: divides 342 by 10, but 342 is only 10% of the number."
+    "right": "Omar: 3,420",
+    "mistake": "Reem: finds 10% of 342."
    }
   },
   {

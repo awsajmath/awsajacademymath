@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The 2 parts make the whole angle.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is the whole angle?",
    "look_for": {
-    "right": "90°",
-    "mistake": "Writes 10°: subtracts 50 − 40."
+    "right": "Omar: 90°",
+    "mistake": "Reem: subtracts the parts."
    }
   },
   {

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Multiply for area and add for perimeter.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is the area of the 7 cm by 5 cm rectangle?",
    "look_for": {
-    "right": "Area: 35 square cm. Perimeter: 24 cm.",
-    "mistake": "Writes 12 cm for the perimeter: adds only 2 sides."
+    "right": "Ali: Area: 35 square cm. Perimeter: 24 cm.",
+    "mistake": "Lulwa: adds only 2 sides."
    }
   },
   {

@@ -10,7 +10,7 @@
   {"n": 8, "say": "Each tower has 2 more.", "ask": "What comes after 10 in 2s?", "look_for": {"right": "12, 14", "mistake": "Writes 11, 12, counting in 1s."}},
   {"n": 9, "say": "Each plate has 5.", "ask": "What comes after 10 in 5s?", "look_for": {"right": "15, 20, 25, 30", "mistake": "Writes 11, 12, counting in 1s."}},
   {"n": 10, "say": "Each rod is 10.", "ask": "What comes after 20 in 10s?", "look_for": {"right": "30, 40, 50", "mistake": "Writes 21, 22, counting the rods in 1s."}},
-  {"n": 11, "say": "Touch the last tower and say 2 more.", "ask": "What is 2 more than 10?", "look_for": {"right": "12", "mistake": "Writes 11, adding 1."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 2 more than 10?", "look_for": {"right": "Aisha: 12", "mistake": "Ali: adds 1, not 2."}},
   {"n": 12, "say": "Add 2 each time.", "ask": "What comes after 6 in 2s?", "look_for": {"right": "8, 10, 12, 14, 16, 18", "mistake": "Writes 7 after 6: adds 1, not 2."}},
   {"n": 13, "say": "The ones go 5, 0, 5, 0.", "ask": "What comes after 10 in 5s?", "look_for": {"right": "15, 20, 25, 30, 35, 40", "mistake": "Writes 20 after 10, counting in 10s."}},
   {"n": 14, "say": "Take away 2 each time.", "ask": "What is 2 less than 16?", "look_for": {"right": "14, 12, 10, 8, 6, 4", "mistake": "Writes 18 after 16: counts up, not back."}},

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count 1 layer, then the layers.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How many cubes are in 1 layer?",
    "look_for": {
-    "right": "10 × 2 = 20 cm³",
-    "mistake": "Writing 12: adds 10 + 2."
+    "right": "Omar: 10 × 2 = 20 cm³",
+    "mistake": "Aisha: adds and does not multiply."
    }
   },
   {

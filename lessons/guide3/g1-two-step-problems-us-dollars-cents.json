@@ -9,7 +9,7 @@
   {"n": 7, "say": "Find the first answer, then use it.", "ask": "What is QR 10 + QR 5 − QR 3?", "look_for": {"right": "QR 12.", "mistake": "Stops at QR 15."}},
   {"n": 8, "say": "Add first, then take away.", "ask": "What is 15 + 12?", "look_for": {"right": "QR 10 (15 + 12 = 27, 27 − 17 = 10)", "mistake": "Stops at QR 27."}},
   {"n": 9, "say": "Find the total first, then the change.", "ask": "What is 36 + 25?", "look_for": {"right": "39 dh (36 + 25 = 61, 100 − 61 = 39)", "mistake": "Writes 61 dh, giving the total, not the change."}},
-  {"n": 10, "say": "Find the total, then take away the cap.", "ask": "What is 10 + 10?", "look_for": {"right": "QR 20; QR 20 − QR 12 = QR 8", "mistake": "Writes QR 20, forgetting step 2."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 10 + 10?", "look_for": {"right": "Ali: QR 20; QR 20 − QR 12 = QR 8", "mistake": "Lulwa: forgets step 2."}},
   {"n": 11, "say": "75 dh is the total, not the change.", "ask": "What is 100 − 75?", "look_for": {"right": "False. 75 dh is the total cost. 100 − 75 = 25: the change is 25 dh.", "mistake": "Agrees with Dhiyab that the change is 75 dh."}},
   {"n": 12, "say": "Add 2 prices, then add the last one.", "ask": "What is 25 + 32?", "look_for": {"right": "QR 57; QR 57 + QR 19 = QR 76", "mistake": "Writes QR 57, forgetting the kite."}},
   {"n": 13, "say": "Take away in columns.", "ask": "What is 64 − 28?", "look_for": {"right": "QR 36", "mistake": "Writes QR 44, taking 4 from 8."}},

@@ -10,7 +10,7 @@
   {"n": 8, "say": "I look straight down from 1 half.", "ask": "Which fourth is in line with 1 half?", "look_for": {"right": "1/2 = 2/4", "mistake": "Reading 1 fourth: the first mark."}},
   {"n": 9, "say": "I look straight down from 1 third and 2 thirds.", "ask": "Which ninths are in line with 1 third?", "look_for": {"right": "1/3 = 3/9 and 2/3 = 6/9", "mistake": "Writes 1/9 for 1 third: reads the first mark after 0."}},
   {"n": 10, "say": "Look straight down from 1 fifth.", "ask": "Which tenths are in line with 1 fifth?", "look_for": {"right": "1/5 = 2/10", "mistake": "Writes 1/10: reads the first mark, not the one in line."}},
-  {"n": 11, "say": "Look straight down from 1 fourth.", "ask": "Which eighths are in line with 1 fourth?", "look_for": {"right": "1/4 = 2/8", "mistake": "Writes 1/8: reads the first mark, not the one in line."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which eighths are in line with 1 fourth?", "look_for": {"right": "Jassim: 1/4 = 2/8", "mistake": "Dana: reads the first mark, not the one in line."}},
   {"n": 12, "say": "Look straight down from 1 half.", "ask": "Which tenths are in line with 1 half?", "look_for": {"right": "1/2 = 5/10", "mistake": "Writes 1/10: keeps the numerator 1."}},
   {"n": 13, "say": "Look straight down from 4 tenths.", "ask": "Which fifths are in line with 4 tenths?", "look_for": {"right": "4/10 = 2/5", "mistake": "Writes 4/5: keeps the numerator 4."}},
   {"n": 14, "say": "Check if they are in line.", "ask": "Is 1 third equivalent to 2 sixths?", "look_for": {"right": "Yes. 1/3 and 2/6 are in line.", "mistake": "Circling No because the numbers are different."}},

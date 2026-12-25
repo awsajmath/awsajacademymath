@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Hold the hat and the letter.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Which is lighter?",
    "look_for": {
-    "right": "The letter is lighter than the hat.",
-    "mistake": "Mixes up the words heavy and light."
+    "right": "Nasser: The letter is lighter than the hat.",
+    "mistake": "Mariam: mixes up heavy and light."
    }
   },
   {

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The input is 27 and the rule is + 9.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is the output?",
    "look_for": {
-    "right": "36",
-    "mistake": "Writes 18: takes away 9 instead of adding 9."
+    "right": "Rashid: 36",
+    "mistake": "Reem: takes away 9 instead of adding 9."
    }
   },
   {

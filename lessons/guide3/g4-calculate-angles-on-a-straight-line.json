@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Take 135° away from 180°.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is angle a?",
    "look_for": {
-    "right": "45",
-    "mistake": "Writes 55: takes 0 from 5 in the ones instead of exchanging."
+    "right": "Hessa: 45",
+    "mistake": "Majid: forgets to exchange 1 ten."
    }
   },
   {

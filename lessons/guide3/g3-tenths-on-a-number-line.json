@@ -10,7 +10,7 @@
   {"n": 8, "say": "I count on in tenths from 0.", "ask": "What comes after 0.2?", "look_for": {"right": "0.3; 0.6; 0.8", "mistake": "Writes 0.10 at the end instead of 1."}},
   {"n": 9, "say": "This line starts at 4 and counts in tenths.", "ask": "What comes after 4.2?", "look_for": {"right": "4.3; 4.7", "mistake": "Writes 0.3: forgets the 4 ones."}},
   {"n": 10, "say": "I count 5 intervals from 0 to 1.", "ask": "What is each interval worth?", "look_for": {"right": "0.2; 0.6", "mistake": "Writes 0.3 at the arrow: counts each jump as 0.1."}},
-  {"n": 11, "say": "This line goes from 2 to 3 in tenths.", "ask": "How many jumps to the arrow?", "look_for": {"right": "2.4", "mistake": "Writes 0.4: forgets the 2 ones."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many jumps to the arrow?", "look_for": {"right": "Hamad: 2.4", "mistake": "Fatima: forgets the 2 ones."}},
   {"n": 12, "say": "Let's count on in tenths past 1.8.", "ask": "What comes after 1.9?", "look_for": {"right": "1.9; 2; 2.1", "mistake": "Writes 1.10 after 1.9."}},
   {"n": 13, "say": "Nouf says 1.10 comes after 1.9.", "ask": "What do 10 tenths make?", "look_for": {"right": "False: 10 tenths make 1 whole, so after 1.9 comes 2.", "mistake": "Says true: counts 8, 9, 10 after the point."}},
   {"n": 14, "say": "The line from 0 to 1 has 5 equal intervals.", "ask": "What is 1 ÷ 5?", "look_for": {"right": "b) 0.2", "mistake": "Picks a) 0.1: thinks every interval is a tenth."}},

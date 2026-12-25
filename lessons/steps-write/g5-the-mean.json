@@ -98,21 +98,22 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[4, "4", "r"], [8, "8", "b"], [9, "9", "g"], [3, "3", "y"]], "top": "24"}]}, [{"k": "cards", "items": ["4", "8", "9", "3"], "w": 4}, {"k": "gk", "p": [["t", "4 numbers", "k", 30]]}], [{"k": "bar", "rows": [{"parts": [[4, "4", "r"], [8, "8", "b"], [9, "9", "g"], [3, "3", "y"]], "top": "24"}]}, {"k": "bar", "rows": [{"n": [4, 6, "?", "o"], "top": "24"}]}, {"k": "eq", "rows": ["24 ÷ 4 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[4, "4", "r"], [8, "8", "b"], [9, "9", "g"], [3, "3", "y"]], "top": "24"}]}, {"k": "bar", "rows": [{"n": [4, 6, "6", "o"], "top": "24"}]}, {"k": "gk", "p": [["eq", "24 ÷ 4 = {b:6}", 36]]}]]
  },
  "ido-1": {
-  "goal": "We find: the mean of 3, 9, 6 and 10.",
+  "goal": "We find: the total of 5 numbers with a mean of 6.",
   "steps": [
-   "Add all the numbers: 3 + 9 + 6 + 10 = 28.",
-   "There are 4 numbers.",
-   "Share the total equally into 4 parts: 28 ÷ 4.",
-   "So 28 ÷ 4 = 7. The mean is 7."
+   "The mean is 6. Make the 5 numbers level: each one is 6.",
+   "The total is the same as 5 groups of 6.",
+   "Multiply: 5 × 6.",
+   "So 5 × 6 = 30. The total is 30."
   ],
-  "why": "The mean shares the total equally, like level towers.",
+  "why": "The mean is the equal share. 5 equal shares of 6 make the total.",
   "say": [
-   "The mean shares the total.",
-   "The total is 28.",
-   "28 ÷ 4 = 7.",
-   "The mean is 7."
+   "Each number is level at 6.",
+   "5 × 6 = 30.",
+   "The total is 30."
   ],
-  "answer": "3 + 9 + 6 + 10 = 28. 28 ÷ 4 = 7. The mean is 7."
+  "answer": "Total = 30.",
+  "keep": [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "5 numbers"}]}, {"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "total: ?"}]}, [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "total: ?"}]}, {"k": "eq", "rows": ["5 × 6 = ?"]}], [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "30"}]}, {"k": "eq", "rows": ["5 × 6 = 30"]}]],
+  "seePics": [-1, [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "total: ?"}]}, {"k": "eq", "rows": ["5 × 6 = ?"]}], {"k": "eq", "rows": ["total: ?"]}]
  },
  "wedo-0": {
   "goal": "We find: the mean of 2, 6 and 4.",
@@ -269,22 +270,21 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "wedo-2": {
-  "goal": "We find: the total of 5 numbers with a mean of 6.",
+  "goal": "We find: the mean of 3, 9, 6 and 10.",
   "steps": [
-   "The mean is 6. Make the 5 numbers level: each one is 6.",
-   "The total is the same as 5 groups of 6.",
-   "Multiply: 5 × 6.",
-   "So 5 × 6 = 30. The total is 30."
+   "Add all the numbers: 3 + 9 + 6 + 10 = 28.",
+   "There are 4 numbers.",
+   "Share the total equally into 4 parts: 28 ÷ 4.",
+   "So 28 ÷ 4 = 7. The mean is 7."
   ],
-  "why": "The mean is the equal share. 5 equal shares of 6 make the total.",
+  "why": "The mean shares the total equally, like level towers.",
   "say": [
-   "Each number is level at 6.",
-   "5 × 6 = 30.",
-   "The total is 30."
+   "The mean shares the total.",
+   "The total is 28.",
+   "28 ÷ 4 = 7.",
+   "The mean is 7."
   ],
-  "answer": "Total = 30.",
-  "keep": [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "5 numbers"}]}, {"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "total: ?"}]}, [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "total: ?"}]}, {"k": "eq", "rows": ["5 × 6 = ?"]}], [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "30"}]}, {"k": "eq", "rows": ["5 × 6 = 30"]}]],
-  "seePics": [-1, [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "total: ?"}]}, {"k": "eq", "rows": ["5 × 6 = ?"]}], {"k": "eq", "rows": ["total: ?"]}]
+  "answer": "3 + 9 + 6 + 10 = 28. 28 ÷ 4 = 7. The mean is 7."
  },
  "youdo-6": {
   "goal": "We find: the third number.",

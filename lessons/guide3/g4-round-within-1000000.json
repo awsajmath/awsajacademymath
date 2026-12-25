@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Look 1 column to the right: the ten thousands.",
-   "ask": "What does 350,931 round to?",
+   "say": "Look one column to the right for each place.",
+   "ask": "What is 547,639 to each place?",
    "look_for": {
-    "right": "400,000",
-    "mistake": "Looks at the 3 and writes 300,000."
+    "right": "547,600; 548,000; 550,000; 500,000",
+    "mistake": "Writes 547,000 for the nearest thousand: does not round up for the 6 hundreds."
    }
   },
   {
    "n": 10,
-   "say": "Halfway is 650,000.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What does 620,000 round to?",
    "look_for": {
-    "right": "600,000",
-    "mistake": "Writes 700,000: always rounds up."
+    "right": "Jassim: 600,000",
+    "mistake": "Reem: always rounds up."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Look one column to the right for each place.",
-   "ask": "What is 547,639 to each place?",
+   "say": "Look 1 column to the right: the ten thousands.",
+   "ask": "What does 350,931 round to?",
    "look_for": {
-    "right": "547,600; 548,000; 550,000; 500,000",
-    "mistake": "Writes 547,000 for the nearest thousand: does not round up for the 6 hundreds."
+    "right": "400,000",
+    "mistake": "Looks at the 3 and writes 300,000."
    }
   },
   {

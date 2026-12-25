@@ -26,6 +26,7 @@
   "f6373c6128": "Fewer: do 84 only. Fill 3 and 4 first, then 12.",
   "79fb33734b": "Fewer: test 78 and 94 only. Ask, even? Digit sum divisible by 3?",
   "7d68c48aff": "Fewer: test 2, 5 and 10 only (the ones digit). Then 3 and 9.",
-  "d91e9deb96": "Choice of 2: test 12 and 9 only. Ask, are both divisible by 6?"
+  "d91e9deb96": "Choice of 2: test 12 and 9 only. Ask, are both divisible by 6?",
+  "3e6206a3c8": "Fewer: test 63 only. Then 57."
  }
 }

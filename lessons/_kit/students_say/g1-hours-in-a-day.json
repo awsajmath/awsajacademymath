@@ -25,6 +25,7 @@
   "7bef72e2f0": "A school day / is *long*. / Long times are [hours]. | I circle [hours].",
   "6e73b54e09": "Midnight to noon is *one turn*. / Noon to midnight / is one more turn. | 12 + 12 = [24]. / It is [false].",
   "6fc3121d78": "The minute hand / goes *all the way around*. | 1 hour is [60] minutes.",
-  "9335629ffc": "The hour hand / goes around [2 times]. | It goes around [2] times. / 12 + 12 = [24]."
+  "9335629ffc": "The hour hand / goes around [2 times]. | It goes around [2] times. / 12 + 12 = [24].",
+  "e72d4219c1": "A new day / starts at [midnight]. | I circle [b], / [midnight]."
  }
 }

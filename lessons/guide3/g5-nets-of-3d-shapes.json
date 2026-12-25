@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count the squares and the triangles in the net.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What shape does this net make?",
    "look_for": {
-    "right": "b) square-based pyramid",
-    "mistake": "Circles triangular prism: sees triangles and does not look at the square."
+    "right": "Noor: b) square-based pyramid",
+    "mistake": "Majid: sees triangles and forgets the square."
    }
   },
   {

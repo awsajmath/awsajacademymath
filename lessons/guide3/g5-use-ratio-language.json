@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Ring equal groups with me.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How many blue go with every 2 red?",
    "look_for": {
-    "right": "For every 2 red, there are 3 blue.",
-    "mistake": "Writes for every 3 red, there are 2 blue: swaps them."
+    "right": "Noor: For every 2 red, there are 3 blue.",
+    "mistake": "Nasser: swaps red and blue."
    }
   },
   {

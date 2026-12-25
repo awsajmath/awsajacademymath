@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: join, piece and larger shape.", "ask": "What does “join” mean?", "look_for": {"right": "Join means put shapes side by side, sides touching.", "mistake": "Says join means stack shapes on top of each other."}},
   {"n": 8, "say": "2 triangles make a larger shape.", "ask": "What shape do the 2 triangles make?", "look_for": {"right": "square", "mistake": "Says triangle: names the pieces, not the new shape."}},
   {"n": 9, "say": "Let's count the pieces in a hexagon.", "ask": "How many triangles are in the hexagon?", "look_for": {"right": "6", "mistake": "Writes 5: counts around and misses the first triangle."}},
-  {"n": 10, "say": "2 squares make a larger shape.", "ask": "What shape do the 2 squares make?", "look_for": {"right": "rectangle", "mistake": "Says square: names the pieces, not the new shape."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What shape do the 2 squares make?", "look_for": {"right": "Majid: rectangle", "mistake": "Sara: names the small piece, not the new shape."}},
   {"n": 11, "say": "Let's count the squares in a rectangle.", "ask": "How many squares are in the rectangle?", "look_for": {"right": "3", "mistake": "Writes 4: counts the lines, not the squares."}},
   {"n": 12, "say": "Let's join 2 triangles and look at the new shape.", "ask": "What shape do the 2 triangles make?", "look_for": {"right": "a larger triangle", "mistake": "Says square: thinks 2 triangles always make a square."}},
   {"n": 13, "say": "Let's split a square into 2 triangles.", "ask": "Where do you draw the line?", "look_for": {"right": "a line from corner to corner", "mistake": "Draws across the middle: makes 2 rectangles, not 2 triangles."}},

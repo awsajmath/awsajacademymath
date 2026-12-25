@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: capacity, greater capacity, same cup.", "ask": "What does “capacity” mean?", "look_for": {"right": "Capacity means how much a container can hold.", "mistake": "Says the taller one always holds more."}},
   {"n": 8, "say": "Let's compare by counting cups.", "ask": "Which has the greater capacity?", "look_for": {"right": "A", "mistake": "Counts only one container."}},
   {"n": 9, "say": "Let's count the cups for A and B.", "ask": "Which has the greater capacity?", "look_for": {"right": "B", "mistake": "Circles A: picks the taller one."}},
-  {"n": 10, "say": "Let's circle the greater capacity.", "ask": "Which container has the greater capacity?", "look_for": {"right": "B", "mistake": "Circles A: looks, but does not count the cups."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which container has the greater capacity?", "look_for": {"right": "Nasser: B", "mistake": "Reem: looks at the height, not the cups."}},
   {"n": 11, "say": "Let's write a sign.", "ask": "Which sign: <, > or =?", "look_for": {"right": "4 < 6", "mistake": "Writes >: turns the sign the wrong way."}},
   {"n": 12, "say": "Let's circle the smaller capacity.", "ask": "Which container has the smaller capacity?", "look_for": {"right": "A", "mistake": "Circles B: picks the one with more cups."}},
   {"n": 13, "say": "A holds 6 marbles and B holds 4 cubes.", "ask": "Can we compare?", "look_for": {"right": "No. They did not use the same unit.", "mistake": "Circles Yes: compares 6 and 4, not the units."}},

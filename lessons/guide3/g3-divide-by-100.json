@@ -10,7 +10,7 @@
   {"n": 8, "say": "I count the counters of 100 in 700.", "ask": "How many groups of 100 make 700?", "look_for": {"right": "7 hundreds, so 700 ÷ 100 = 7.", "mistake": "Writes 70: divides by 10."}},
   {"n": 9, "say": "I exchange each thousand for 10 hundreds.", "ask": "How many hundreds are in 2,100?", "look_for": {"right": "2,100 ÷ 100 = 21", "mistake": "Writes 2: counts only the thousands."}},
   {"n": 10, "say": "Every digit of 4,300 moves 2 places right.", "ask": "How many places do the digits move?", "look_for": {"right": "43", "mistake": "Writes 430: moves only 1 place."}},
-  {"n": 11, "say": "There are 900 dates in boxes of 100.", "ask": "How many hundreds are in 900?", "look_for": {"right": "9 boxes", "mistake": "Says 90 boxes: divides by 10."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many hundreds are in 900?", "look_for": {"right": "Dana: 9 boxes", "mistake": "Khalid: divides by 10, not by 100."}},
   {"n": 12, "say": "100 dirhams make QR 1.", "ask": "How many hundreds are in 600?", "look_for": {"right": "6: Noor has QR 6.", "mistake": "Writes QR 60: divides by 10."}},
   {"n": 13, "say": "Jassim wants to multiply 1,600 by 100 to find the missing number.", "ask": "What is the inverse of × 100?", "look_for": {"right": "No, use the inverse: 1,600 ÷ 100 = 16.", "mistake": "Says yes: multiplies when the number is missing."}},
   {"n": 14, "say": "In this problem we divide 500 by 100.", "ask": "How many hundreds in 500?", "look_for": {"right": "5", "mistake": "Writes 50."}},

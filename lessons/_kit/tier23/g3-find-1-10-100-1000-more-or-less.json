@@ -24,6 +24,7 @@
   "564dd5741a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "5a1a371418": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "2527bd8efb": "Fewer: do 10 more and 100 less only. Then the rest.",
-  "9a71bd634a": "Fewer: add a 1,000 counter only and say 2,314. Then a 10 counter."
+  "9a71bd634a": "Fewer: add a 1,000 counter only and say 2,314. Then a 10 counter.",
+  "1386c19248": "Prerequisite first: 1 more than 39 is 40. Then 1,239."
  }
 }

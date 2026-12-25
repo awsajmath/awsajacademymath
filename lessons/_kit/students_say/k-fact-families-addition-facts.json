@@ -21,6 +21,7 @@
   "6227a47fea": "The *whole* goes first. / The parts change places. | [7] = 6 + 1. / [7] = 1 + 6.",
   "4927f7a808": "The *whole* is the biggest. / [9] is the whole. | 6 and 3 make [9]. / [9] = 6 + 3.",
   "fee37d61d5": "The *whole* is the biggest. | It is [not right]. / [5] = 3 + 2.",
-  "8658e13f57": "The parts are the *same*. | 4 + 4 = [8]. / [8] = 4 + 4. / Only [2] facts."
+  "8658e13f57": "The parts are the *same*. | 4 + 4 = [8]. / [8] = 4 + 4. / Only [2] facts.",
+  "d0acd1efe6": "The parts change places. / The *whole stays* 9. | 5 + 4 = 9. / So 4 + 5 = [9]."
  }
 }

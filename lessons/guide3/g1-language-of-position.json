@@ -10,7 +10,7 @@
   {"n": 8, "say": "Your left hand makes an L.", "ask": "Which shape is just to the left of the square?", "look_for": {"right": "B (the triangle)", "mistake": "Circles the shape on the right."}},
   {"n": 9, "say": "Look at where the triangle is and where the square is.", "ask": "Is the triangle higher or lower than the square?", "look_for": {"right": "above", "mistake": "Circles below, mixing up above and below."}},
   {"n": 10, "say": "Between means in the middle of 2 things.", "ask": "What is on each side of the car?", "look_for": {"right": "cup and bucket", "mistake": "Circles the car as one of the 2 words."}},
-  {"n": 11, "say": "Use your hands to find right.", "ask": "Which animal is to the right of the frog?", "look_for": {"right": "the cat", "mistake": "Circles the dog, mixing up left and right."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which animal is to the right of the frog?", "look_for": {"right": "Omar: the cat", "mistake": "Dana: mixes up left and right."}},
   {"n": 12, "say": "Look at where the book is and where the ball is.", "ask": "Is the book higher or lower than the ball?", "look_for": {"right": "above", "mistake": "Circles below: tells where the ball is, not the book."}},
   {"n": 13, "say": "Check left and right with your hands.", "ask": "Is the pear on the left or right of the ball?", "look_for": {"right": "False. The pear is to the left of the ball.", "mistake": "Agrees with Reem, mixing up left and right."}},
   {"n": 14, "say": "Above means higher up.", "ask": "Which box is above the ball?", "look_for": {"right": "a star in the box above the ball (top middle)", "mistake": "Draws the star below the ball."}},

@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Multiply the ones and the tenths.",
-   "ask": "What is 2.4 × 3?",
+   "say": "32.6 is 326 ÷ 10.",
+   "ask": "What are 32.6 × 3 and 3.26 × 3?",
    "look_for": {
-    "right": "7.2",
-    "mistake": "Writes 6.12: writes 12 tenths as .12 and does not exchange."
+    "right": "97.8 and 9.78",
+    "mistake": "Writing 978 for both."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Use 7 × 6 = 42 and think about tenths and hundredths.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What are 0.6 × 7 and 0.06 × 7?",
    "look_for": {
-    "right": "4.2 and 0.42",
-    "mistake": "Writes 42 and 4.2: forgets that 0.6 is 6 tenths."
+    "right": "Khalid: 4.2 and 0.42",
+    "mistake": "Reem: forgets that 0.6 is 6 tenths."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "32.6 is 326 ÷ 10.",
-   "ask": "What are 32.6 × 3 and 3.26 × 3?",
+   "say": "Multiply the ones and the tenths.",
+   "ask": "What is 2.4 × 3?",
    "look_for": {
-    "right": "97.8 and 9.78",
-    "mistake": "Writing 978 for both."
+    "right": "7.2",
+    "mistake": "Writes 6.12: writes 12 tenths as .12 and does not exchange."
    }
   },
   {

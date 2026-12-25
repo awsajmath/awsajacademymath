@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count how far C is from the x-axis.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What are the new coordinates?",
    "look_for": {
-    "right": "(−2, −4)",
-    "mistake": "Writes (2, 4): changes the sign of x, not y."
+    "right": "Jassim: (−2, −4)",
+    "mistake": "Mariam: changes the sign of x, not y."
    }
   },
   {

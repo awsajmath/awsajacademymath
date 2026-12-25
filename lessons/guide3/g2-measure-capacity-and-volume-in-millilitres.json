@@ -10,7 +10,7 @@
   {"n": 8, "say": "Count the equal parts, then share 1,000 mL between them.", "ask": "What is the volume?", "look_for": {"right": "100 mL; 700 mL", "mistake": "Writes 7 mL: counts the marks, not 100 mL for each."}},
   {"n": 9, "say": "Count the 4 parts, then share 1,000 mL between them.", "ask": "What is the volume?", "look_for": {"right": "250 mL; 750 mL", "mistake": "Reading 300: counting each mark as 100."}},
   {"n": 10, "say": "The liquid is halfway between two marks.", "ask": "What is the volume?", "look_for": {"right": "650 mL", "mistake": "Writes 600: reads the mark below, not halfway to 700."}},
-  {"n": 11, "say": "Find what each interval is worth first.", "ask": "What is the volume?", "look_for": {"right": "600 mL", "mistake": "Writes 300: counts each mark as 100 mL, not 200 mL."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the volume?", "look_for": {"right": "Nasser: 600 mL", "mistake": "Lulwa: thinks each mark is 100 mL."}},
   {"n": 12, "say": "This scale goes up in small steps.", "ask": "What is the volume?", "look_for": {"right": "80 mL", "mistake": "Writes 90: counts each small mark as 10 mL, not 20 mL."}},
   {"n": 13, "say": "Each mark is 100 mL, so 300 mL is the 3rd mark.", "ask": "Where do you shade to?", "look_for": {"right": "Shade up to the 3rd mark (300 mL).", "mistake": "Shades from the top down, not up from the bottom."}},
   {"n": 14, "say": "Count the parts first, then check Fatima's 100 mL.", "ask": "Is Fatima right?", "look_for": {"right": "250 · False: each interval is 250 mL, so the volume is 500 mL", "mistake": "Circles True: counts each mark as 100 mL without sharing 1,000."}},

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Write 1.2 as 1.20 and line up the points.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 5.36 − 1.2?",
    "look_for": {
-    "right": "5.36 − 1.20 = 4.16",
-    "mistake": "Writes 5.24: lines up the right edges, so takes away 0.12."
+    "right": "Talal: 5.36 − 1.20 = 4.16",
+    "mistake": "Noor: lines up the last digits, not the points."
    }
   },
   {

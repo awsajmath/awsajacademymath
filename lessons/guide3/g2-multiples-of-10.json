@@ -10,7 +10,7 @@
   {"n": 8, "say": "Each box has 10 eggs, so we count in 10s.", "ask": "How many eggs are in 3 boxes?", "look_for": {"right": "10 · 20 · 30. 10, 20 and 30 are multiples of 10", "mistake": "Counting every egg in ones."}},
   {"n": 9, "say": "10 tens and 6 tens make 16 tens.", "ask": "What is 16 × 10?", "look_for": {"right": "100 · 60 · 160", "mistake": "Writes 60: uses only the 6 tens and forgets the 10 tens."}},
   {"n": 10, "say": "A multiple of 10 ends in 0.", "ask": "Is 501 a multiple of 10?", "look_for": {"right": "Multiples of 10: 30, 200, 90. Not: 1, 501, 89", "mistake": "Putting 501 in multiples because it has a 0."}},
-  {"n": 11, "say": "Count on in 10s from the first number.", "ask": "What are the missing numbers?", "look_for": {"right": "70, 90, 110", "mistake": "Writes 200 after 100: jumps to the next hundred, not 10 more."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What are the missing numbers?", "look_for": {"right": "Saad: 70, 90, 110", "mistake": "Amna: jumps 100 more, not 10 more."}},
   {"n": 12, "say": "Each jump on this line is 10.", "ask": "What are the missing numbers?", "look_for": {"right": "100, 110, 120, 130", "mistake": "Writing 91, 92: counting in 1s."}},
   {"n": 13, "say": "10 tens and 8 tens make 18 tens.", "ask": "What is 18 × 10?", "look_for": {"right": "100 · 80 · 180", "mistake": "Writes 80: forgets to add the 10 tens."}},
   {"n": 14, "say": "Find how many 10s make 40.", "ask": "How many packs are there?", "look_for": {"right": "10 × 4 = 40. 4 packs", "mistake": "Writes 40 packs: gives the number of pencils, not packs."}},

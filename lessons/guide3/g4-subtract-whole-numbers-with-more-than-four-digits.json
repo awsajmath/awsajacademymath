@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Take the bottom digit from the top digit in each column.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 4,214 − 2,539?",
    "look_for": {
-    "right": "1,675",
-    "mistake": "Writes 2,325: takes the smaller digit from the larger."
+    "right": "Hamad: 1,675",
+    "mistake": "Sara: takes the smaller digit from the larger."
    }
   },
   {

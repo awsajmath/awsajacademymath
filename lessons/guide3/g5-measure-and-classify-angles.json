@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Read the scale that starts at 0.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is the angle?",
    "look_for": {
-    "right": "125",
-    "mistake": "Reading the wrong scale: 55°."
+    "right": "Fatima: 125",
+    "mistake": "Ali: reads the wrong scale."
    }
   },
   {

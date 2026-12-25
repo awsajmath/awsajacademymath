@@ -10,7 +10,7 @@
   {"n": 8, "say": "I add the kilograms, then I add the grams.", "ask": "What is the total mass?", "look_for": {"right": "3 kg 800 g", "mistake": "Writing 3 kg 8 g or 1,800 g."}},
   {"n": 9, "say": "The difference is how much heavier one is, so I subtract.", "ask": "What is the difference in mass?", "look_for": {"right": "300 g", "mistake": "Writing 1,100 g: adding."}},
   {"n": 10, "say": "The juice is the whole mass take away the glass.", "ask": "What is the mass of the juice?", "look_for": {"right": "300 g", "mistake": "Writing 700 g: adding."}},
-  {"n": 11, "say": "Let's add the two masses.", "ask": "What is the total mass?", "look_for": {"right": "750 g", "mistake": "Writing 480: adding 3 to the tens."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the total mass?", "look_for": {"right": "Lulwa: 750 g", "mistake": "Hamad: adds the 3 to the tens."}},
   {"n": 12, "say": "Take kilograms from kilograms and grams from grams.", "ask": "What is the difference?", "look_for": {"right": "1 kg 600 g", "mistake": "Adding and writing 3 kg 1,200 g."}},
   {"n": 13, "say": "Let's add the box and the bag, then check both answers.", "ask": "Who is correct, Tamim or Reem?", "look_for": {"right": "Both. 1,000 g = 1 kg, so 5 kg 1,000 g = 6 kg.", "mistake": "Choosing only Reem."}},
   {"n": 14, "say": "Add 300 g and 500 g.", "ask": "What is 300 g + 500 g?", "look_for": {"right": "800 g", "mistake": "Writing 8 g for 800 g."}},

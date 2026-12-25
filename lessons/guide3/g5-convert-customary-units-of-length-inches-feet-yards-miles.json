@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Each foot is 12 inches.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 5 × 12?",
    "look_for": {
-    "right": "60",
-    "mistake": "Writes 17: adds 5 + 12 instead of multiplying."
+    "right": "Saad: 60",
+    "mistake": "Fatima: adds 12 instead of multiplying."
    }
   },
   {

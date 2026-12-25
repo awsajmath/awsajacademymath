@@ -10,7 +10,7 @@
   {"n": 8, "say": "1 one is 10 tenths, so I share 10 tenths into 10 groups.", "ask": "Is each group bigger or smaller than 1?", "look_for": {"right": "0.1", "mistake": "Writes 10: multiplies by 10."}},
   {"n": 9, "say": "Each row is 1 one, so 5 rows are 50 tenths.", "ask": "How many tenths are in 1 group?", "look_for": {"right": "0.5", "mistake": "Writes 50: counts all the tenths, not 1 group."}},
   {"n": 10, "say": "In this problem we find 3 ÷ 10 on the chart.", "ask": "What is 3 ÷ 10?", "look_for": {"right": "3 tenths", "mistake": "Writes .3 or 30."}},
-  {"n": 11, "say": "4 ones are 40 tenths, shared into 10 groups.", "ask": "How many tenths are in 1 group?", "look_for": {"right": "0.4", "mistake": "Writes 40: counts all the tenths."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many tenths are in 1 group?", "look_for": {"right": "Yousef: 0.4", "mistake": "Sara: counts all the tenths."}},
   {"n": 12, "say": "Move the 7 one place to the right.", "ask": "What goes in the ones place?", "look_for": {"right": "0.7", "mistake": "Writes 70: multiplies by 10."}},
   {"n": 13, "say": "Dana shares into 10 parts, and Ahmed moves the digit.", "ask": "Do both ways give the same answer?", "look_for": {"right": "c) both", "mistake": "Circles one name: thinks only one way works."}},
   {"n": 14, "say": "Work out each side before you compare.", "ask": "What are 2 ÷ 10 and 10 ÷ 2?", "look_for": {"right": "< (0.2 is less than 5)", "mistake": "Writes =: thinks the same numbers give the same answer."}},

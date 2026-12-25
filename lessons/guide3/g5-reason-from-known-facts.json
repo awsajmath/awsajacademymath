@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Use the inverse and think in tens.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 480 ÷ 8?",
    "look_for": {
-    "right": "60; 80; 480",
-    "mistake": "Writes 6: uses 48 ÷ 8 = 6 and forgets 480 is 10 times 48."
+    "right": "Reem: 60; 80; 480",
+    "mistake": "Majid: forgets that 480 is 10 times 48."
    }
   },
   {

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Write the factor pairs of 10 from the arrays.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Is 5 × 2 a new pair?",
    "look_for": {
-    "right": "1 × 10 and 2 × 5",
-    "mistake": "Adds 5 × 2 as a new pair."
+    "right": "Reem: 1 × 10 and 2 × 5",
+    "mistake": "Nasser: counts 5 × 2 as a new pair."
    }
   },
   {

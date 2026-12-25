@@ -671,7 +671,7 @@
   // the picture rule grows them together, so the cards scale with the picture (Tim, 6 Dec)
   const FILL_INSTR = '.prompt, .etxt, .lead, .tick, .rule, .say', FILL_PIC = '.pvis, .evis, .cvis, .wvis, .avis, .lvis, .learn:has(> .lvis), .wside';
   const FILL_CELLS = '.w4grid > .wcell, .agrid > .acell, .cgrid > .ccell, .egrid > .ecell';
-  const FILL_SKIP = '.badge, .wtag, .answer, template, style, script, .fillwork, .enrbadge';
+  const FILL_SKIP = '.badge, .wtag, .answer, template, style, script, .fillwork, .enrbadge, .talkf';
   // the content's own box (text lines, pictures, answer boxes, table cells), in slide px
   function inkBox(root) {
     const t = stage.getBoundingClientRect(), k = t.width / 1600 || 1; let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
@@ -1019,7 +1019,7 @@
       fillRows(sec, cells);
       return;
     }
-    const area = fillWrap(sec, '.bar, style, script, template, .answer, .badge, .enrbadge, .rgb, .psb, .pm, .ps-layer');   // .pm: the problem's corner button (probmenu.js) stays in its corner
+    const area = fillWrap(sec, '.bar, style, script, template, .answer, .badge, .enrbadge, .rgb, .psb, .pm, .ps-layer, .talkf');   // .pm: the problem's corner button (probmenu.js) stays in its corner
     if (!area) return;
     sec.classList.add('fillsec');
     const bar = sec.querySelector(':scope > .bar');
@@ -1029,8 +1029,10 @@
     const col = btnCol(sec); if (col) side = Math.max(side, Math.ceil(1600 - col + 12));
     sec.dataset.fillcol = col ? Math.round(col) : '';
     Object.assign(area.style, { top: top + 'px', left: side + 'px', right: side + 'px' });
+    const talk = sec.querySelector(':scope > .talkf');      // Talk first (We Do 1): the problem fills the room over the two answers
+    if (talk) area.style.bottom = Math.ceil(900 - slideRect(talk).y + 16) + 'px';
     const inn = area.querySelector(':scope > .fillin');
-    const onlyPrompt = inn.querySelector(':scope > .prompt') && !inn.querySelector(':scope > :not(.prompt)');
+    const onlyPrompt = !talk && inn.querySelector(':scope > .prompt') && !inn.querySelector(':scope > :not(.prompt)');
     sec.classList.toggle('filllist', !!inn.querySelector(':scope > .ylist'));
     if (sec.classList.contains('filllist')) return fillList(area);
     if (onlyPrompt) {               // prompt large, the work space under it (grid paper or blank)

@@ -10,7 +10,7 @@
   {"n": 8, "say": "I find 3 on the scale and draw the bar up to it.", "ask": "How tall is the Green bar?", "look_for": {"right": "a bar up to 3", "mistake": "Draws the bar to 4: counts 0 as the first line."}},
   {"n": 9, "say": "I read each row of the table and draw its bar.", "ask": "How tall is the first bar?", "look_for": {"right": "bars to 5, 2 and 4", "mistake": "Mixing up the order of the bars."}},
   {"n": 10, "say": "The scale goes up in 2s, so 7 is halfway between 6 and 8.", "ask": "Where does the Car bar stop?", "look_for": {"right": "a bar halfway between 6 and 8", "mistake": "Stops at 6 or 8: does not see that 7 is halfway between."}},
-  {"n": 11, "say": "Make every bar the same width with the same gap.", "ask": "How tall is each bar?", "look_for": {"right": "bars to 3, 5 and 1", "mistake": "Drawing bars of different widths."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How tall is each bar?", "look_for": {"right": "Talal: bars to 3, 5 and 1", "mistake": "Aisha: makes the biggest bar wider too."}},
   {"n": 12, "say": "The scale goes up in 2s.", "ask": "What are the missing numbers?", "look_for": {"right": "2, 4, 6, 8, 10", "mistake": "Writes 1, 2, 3, 4, 5: counts in 1s, not 2s."}},
   {"n": 13, "say": "The scale must reach the greatest total.", "ask": "Does all the data fit?", "look_for": {"right": "False. 9 is greater than 5.", "mistake": "Circles True: does not check that a bar of 9 goes past 5."}},
   {"n": 14, "say": "Think about which part of a bar shows the total.", "ask": "Must the bars be the same width?", "look_for": {"right": "True. Only the height shows the total.", "mistake": "Circles False: thinks a bar can be wider to show more."}},

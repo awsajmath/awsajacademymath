@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Find the tens digit and add 1 to it.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 10 more than 245,163?",
    "look_for": {
-    "right": "245,173",
-    "mistake": "Writes 245,164: adds 1 to the ones."
+    "right": "Lulwa: 245,173",
+    "mistake": "Yousef: adds 1 to the ones."
    }
   },
   {

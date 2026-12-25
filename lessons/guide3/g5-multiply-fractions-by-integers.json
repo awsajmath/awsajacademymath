@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Multiply the whole, then the fraction.",
-   "ask": "What is 2 1/5 × 3?",
+   "say": "Multiply both parts.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "2 × 3 = 6; 1/5 × 3 = 3/5 ; 2 1/5 × 3 = 6 3/5",
-    "mistake": "Writing 6 1/5 by not multiplying the fraction."
+    "right": "2 × 3 = 6; 2/5 × 3 = 6/5 = 1 1/5 ; 7 1/5",
+    "mistake": "Writing 6 and 6 fifths."
    }
   },
   {
    "n": 10,
-   "say": "6/4 is more than 1.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 3/4 × 2?",
    "look_for": {
-    "right": "6/4 = 1 2/4 = 1 1/2",
-    "mistake": "Writes 6/8: multiplies the denominator by 2 as well as the numerator."
+    "right": "Sara: 6/4 = 1 2/4 = 1 1/2",
+    "mistake": "Jassim: multiplies the denominator by 2 too."
    }
   },
   {
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Multiply both parts.",
-   "ask": "What is your answer?",
+   "say": "Multiply the whole, then the fraction.",
+   "ask": "What is 2 1/5 × 3?",
    "look_for": {
-    "right": "2 × 3 = 6; 2/5 × 3 = 6/5 = 1 1/5 ; 7 1/5",
-    "mistake": "Writing 6 and 6 fifths."
+    "right": "2 × 3 = 6; 1/5 × 3 = 3/5 ; 2 1/5 × 3 = 6 3/5",
+    "mistake": "Writing 6 1/5 by not multiplying the fraction."
    }
   },
   {

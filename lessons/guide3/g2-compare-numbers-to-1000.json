@@ -9,7 +9,7 @@
   {"n": 7, "say": "Compare the hundreds first, then the tens, then the ones.", "ask": "Why is 476 greater than 467?", "look_for": {"right": "7 tens is more than 6 tens.", "mistake": "Says 467 is greater: looks at the 7 ones first."}},
   {"n": 8, "say": "3 hundreds is more than 2 hundreds.", "ask": "Which number is greater?", "look_for": {"right": "A. 324 is greater than 267: 3 hundreds is more than 2 hundreds.", "mistake": "Choosing B because it has 6 tens and 7 ones."}},
   {"n": 9, "say": "The hundreds are the same, so I compare the tens.", "ask": "Which sign goes between 401 and 426?", "look_for": {"right": "401 < 426", "mistake": "Writes >: thinks the open side points to the smaller number."}},
-  {"n": 10, "say": "The hundreds are the same, so compare the tens.", "ask": "Which sign goes between 531 and 517?", "look_for": {"right": "531 > 517", "mistake": "Writing < because of the 7 ones."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which sign goes between 531 and 517?", "look_for": {"right": "Omar: 531 > 517", "mistake": "Hessa: looks at the 7 ones first."}},
   {"n": 11, "say": "The hundreds are the same, so compare the tens.", "ask": "Which sign goes between 476 and 467?", "look_for": {"right": "476 > 467", "mistake": "Writing < because of the 7 ones."}},
   {"n": 12, "say": "Look at the hundreds, then the tens.", "ask": "Which numbers are greater than 350?", "look_for": {"right": "700, 396 and 400", "mistake": "Circles 342: sees 3 hundreds but does not compare the tens, 4 and 5."}},
   {"n": 13, "say": "The hundreds are the same, so compare the tens.", "ask": "Is 328 less than or greater than 344?", "look_for": {"right": "328 is less than 344", "mistake": "Choosing greater because of the 8 ones."}},

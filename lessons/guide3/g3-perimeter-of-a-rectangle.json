@@ -10,7 +10,7 @@
   {"n": 8, "say": "I add all 4 sides: 5 + 4 + 5 + 4.", "ask": "What is the total?", "look_for": {"right": "18 cm", "mistake": "Writes 9 cm: adds only 2 sides."}},
   {"n": 9, "say": "I double each side, then add.", "ask": "What is 2 × 8 and 2 × 4?", "look_for": {"right": "16 cm, 8 cm, 16 + 8 = 24 cm", "mistake": "Writes 32 cm: multiplies 8 × 4."}},
   {"n": 10, "say": "I add the length and the width, then double.", "ask": "What is 2 × 12?", "look_for": {"right": "12 cm, 24 cm", "mistake": "Stops at 12 cm: forgets to double."}},
-  {"n": 11, "say": "Let's double each side, then add.", "ask": "What is 2 × 7 + 2 × 5?", "look_for": {"right": "24 cm", "mistake": "Writes 12 cm: adds 7 + 5 only."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 2 × 7 + 2 × 5?", "look_for": {"right": "Fatima: 24 cm", "mistake": "Yousef: adds only 2 sides."}},
   {"n": 12, "say": "Let's add 9 and 2, then double.", "ask": "What is 2 × 11?", "look_for": {"right": "22 cm", "mistake": "Writes 13 cm: doubles only the 2."}},
   {"n": 13, "say": "Amna says 1 side is not enough to find the perimeter.", "ask": "Is Amna right?", "look_for": {"right": "False: all 4 sides are 6 m, so the perimeter is 24 m.", "mistake": "Says true: does not see the shape is a square."}},
   {"n": 14, "say": "Let's find the calculation that adds all 4 sides.", "ask": "Which calculation is the perimeter?", "look_for": {"right": "c) 2 × (10 + 3) = 26 cm", "mistake": "Picks d) 10 × 3: finds the area."}},

@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Estimate first: 30 × 40 is 1,200.",
-   "ask": "Is Saad right?",
+   "say": "Check your answer against the estimate.",
+   "ask": "What is 67 × 24?",
    "look_for": {
-    "right": "No. Estimate 30 × 40 = 1,200. Saad forgot the placeholder 0: 28 × 40 = 1,120, so 28 + 1,120 = 1,148",
-    "mistake": "Agrees with Saad: does not estimate."
+    "right": "268 + 1,340 = 1,608",
+    "mistake": "Writes 248 for 67 × 4: forgets to exchange in the ones row."
    }
   },
   {
    "n": 10,
-   "say": "5 × 3 is 15: write 5 and exchange 1.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 35 × 23?",
    "look_for": {
-    "right": "Estimate 40 × 20 = 800. 35 × 3 = 105, 35 × 20 = 700, 105 + 700 = 805",
-    "mistake": "Forgets to exchange: writes 75 for 35 × 3."
+    "right": "Nasser: Estimate 40 × 20 = 800. 35 × 3 = 105, 35 × 20 = 700, 105 + 700 = 805",
+    "mistake": "Dana: forgets the 1 ten from 5 × 3."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Check your answer against the estimate.",
-   "ask": "What is 67 × 24?",
+   "say": "Estimate first: 30 × 40 is 1,200.",
+   "ask": "Is Saad right?",
    "look_for": {
-    "right": "268 + 1,340 = 1,608",
-    "mistake": "Writes 248 for 67 × 4: forgets to exchange in the ones row."
+    "right": "No. Estimate 30 × 40 = 1,200. Saad forgot the placeholder 0: 28 × 40 = 1,120, so 28 + 1,120 = 1,148",
+    "mistake": "Agrees with Saad: does not estimate."
    }
   },
   {

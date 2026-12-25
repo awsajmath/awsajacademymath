@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Use the 8 parts of the circle.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How many degrees is 1/8?",
    "look_for": {
-    "right": "running 180° (20 children), swimming 45° (5), cycling 90° (10), rowing 45° (5)",
-    "mistake": "Saying 1/8 is 8°."
+    "right": "Mariam: running 180° (20 children), swimming 45° (5), cycling 90° (10), rowing 45° (5)",
+    "mistake": "Nasser: uses the 8 in 1/8 as degrees."
    }
   },
   {

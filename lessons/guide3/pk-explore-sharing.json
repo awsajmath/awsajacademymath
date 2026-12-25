@@ -9,7 +9,7 @@
   {"n": 7, "say": "It is fair when each one has the same.", "ask": "When is it not fair?", "look_for": {"right": "When one has more.", "mistake": "Looks at the plate size, not how many."}},
   {"n": 8, "say": "I count the strawberries on each plate.", "ask": "Is it fair?", "look_for": {"right": "Not fair. You have more than me.", "mistake": "Says fair because the plates are the same size."}},
   {"n": 9, "say": "One for you, one for me.", "ask": "How many does each one get?", "look_for": {"right": "3 each. It is fair because we have the same.", "mistake": "Puts 2 on one plate at a time."}},
-  {"n": 10, "say": "Count the shells in each hoop.", "ask": "Is it fair?", "look_for": {"right": "Fair: 4 shells and 4 shells.", "mistake": "Says not fair: the hoops are different colors."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Is it fair?", "look_for": {"right": "Nasser: Fair: 4 shells and 4 shells.", "mistake": "Fatima: looks at the hoop colors, not the shells."}},
   {"n": 11, "say": "Count the cars in each hoop.", "ask": "Is it fair?", "look_for": {"right": "Fair: 3 cars and 3 cars.", "mistake": "Says not fair: counts one car twice and says 4."}},
   {"n": 12, "say": "It is not fair, so let's fix it.", "ask": "How can we make it fair?", "look_for": {"right": "Move 1 cookie: 4 and 4.", "mistake": "Adds a new cookie instead of moving one."}},
   {"n": 13, "say": "Now we share the dates on 3 plates.", "ask": "How many dates on each plate?", "look_for": {"right": "3 dates on each plate.", "mistake": "Misses a plate when giving one each."}},

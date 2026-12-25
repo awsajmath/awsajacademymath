@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Multiply in all 4 parts, then add.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 42 × 32?",
    "look_for": {
-    "right": "1,200 + 60 + 80 + 4 = 1,344",
-    "mistake": "Writes 1,204: leaves out 2 parts."
+    "right": "Aisha: 1,200 + 60 + 80 + 4 = 1,344",
+    "mistake": "Khalid: leaves out 2 of the 4 parts."
    }
   },
   {

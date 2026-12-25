@@ -10,7 +10,7 @@
   {"n": 8, "say": "I start with the thousands.", "ask": "Which has more thousands?", "look_for": {"right": "3,400: 3 thousands is greater than 2 thousands", "mistake": "Picks 2,500 because 5 hundreds is more than 4."}},
   {"n": 9, "say": "The thousands, hundreds and tens are the same, so I look at the ones.", "ask": "Which is less, 1 or 8?", "look_for": {"right": "<: 1 one < 8 ones", "mistake": "Writes >: points the sign the wrong way."}},
   {"n": 10, "say": "Laith says 902 > 1,650 because 9 is greater than 1.", "ask": "How many thousands does 902 have?", "look_for": {"right": "Disagree. 902 < 1,650", "mistake": "Agrees with Laith: compares the first digits, not the places."}},
-  {"n": 11, "say": "The thousands are the same, so we look at the hundreds.", "ask": "Which has more hundreds?", "look_for": {"right": ">: 7 hundreds > 5 hundreds", "mistake": "Writes < because of the ones."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which has more hundreds?", "look_for": {"right": "Hamad: >: 7 hundreds > 5 hundreds", "mistake": "Dana: looks only at the ones."}},
   {"n": 12, "say": "Check each number against 4,500.", "ask": "Is 4,499 greater than 4,500?", "look_for": {"right": "7,000 and 4,526", "mistake": "Circles 4,499: sees the 9s and thinks it is bigger."}},
   {"n": 13, "say": "Read it as a sentence: 4,720 is ___ 4,635.", "ask": "Which has more hundreds?", "look_for": {"right": "is greater than", "mistake": "Circles is less than: reads the sign the wrong way."}},
   {"n": 14, "say": "Car A costs QR 4,789 and car B costs QR 4,795.", "ask": "Which has more tens?", "look_for": {"right": "Car B: 9 tens is greater than 8 tens", "mistake": "Picks car A because 9 ones is more than 5 ones."}},

@@ -84,29 +84,29 @@
   },
   {
    "n": 10,
-   "say": "Flat faces fit cubes with no gaps.",
-   "ask": "Which solid can we fill exactly with cubes?",
-   "look_for": {
-    "right": "C (the rectangular prism). Cones and spheres give only an estimate.",
-    "mistake": "Picks the cone: does not see the gaps."
-   }
-  },
-  {
-   "n": 11,
-   "say": "14 cubes in each layer, 8 layers.",
-   "ask": "About what is the volume?",
-   "look_for": {
-    "right": "about 112 (14 × 8 = 112)",
-    "mistake": "Writes 22: adds 14 + 8."
-   }
-  },
-  {
-   "n": 12,
    "say": "Think about how cubes fit in the curved part of the cone.",
    "ask": "Is the real volume greater or less?",
    "look_for": {
     "right": "greater: the cubes leave gaps in the curved part.",
     "mistake": "Says less: thinks the gaps make it smaller."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Talk to your partner first. Who is right? Why?",
+   "ask": "About what is the volume?",
+   "look_for": {
+    "right": "Amna: about 112 (14 × 8 = 112)",
+    "mistake": "Nasser: adds and does not multiply."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Flat faces fit cubes with no gaps.",
+   "ask": "Which solid can we fill exactly with cubes?",
+   "look_for": {
+    "right": "C (the rectangular prism). Cones and spheres give only an estimate.",
+    "mistake": "Picks the cone: does not see the gaps."
    }
   },
   {

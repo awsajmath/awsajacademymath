@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "2 is wholes, so take it from the wholes.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 3 4/5 − 2?",
    "look_for": {
-    "right": "1 4/5",
-    "mistake": "Writes 3 2/5: takes 2 from the numerator."
+    "right": "Hamad: 1 4/5",
+    "mistake": "Mariam: takes 2 from the numerator."
    }
   },
   {

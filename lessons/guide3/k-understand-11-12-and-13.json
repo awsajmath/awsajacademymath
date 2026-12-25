@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: ten, ones, eleven.", "ask": "What does “ten” mean?", "look_for": {"right": "Ten means a full ten frame: 10 ones.", "mistake": "Counts all 11 from 1: does not see the full ten."}},
   {"n": 8, "say": "The first frame is full.", "ask": "What goes in the boxes?", "look_for": {"right": "1 ten and 1 one", "mistake": "Writes 11 ones: does not see the full ten."}},
   {"n": 9, "say": "Let's write the number.", "ask": "What is 1 ten and 2 ones?", "look_for": {"right": "12", "mistake": "Writes 102: writes 10, then 2."}},
-  {"n": 10, "say": "Complete the sentence.", "ask": "What goes in the box?", "look_for": {"right": "2", "mistake": "Writes 12 (counts all)."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What goes in the box?", "look_for": {"right": "Aisha: 2", "mistake": "Yousef: counts all the counters as ones."}},
   {"n": 11, "say": "Let's build 13.", "ask": "What goes in the boxes?", "look_for": {"right": "1 ten and 3 ones", "mistake": "Writes 3 tens: mixes up tens and ones."}},
   {"n": 12, "say": "Let's count beads.", "ask": "How many beads?", "look_for": {"right": "2 ones. There are 12.", "mistake": "Writes 21: writes the ones first."}},
   {"n": 13, "say": "Let's match the word twelve.", "ask": "Which one is the number for twelve?", "look_for": {"right": "12", "mistake": "Circles 21: hears the 2 first in twelve."}},

@@ -9,7 +9,7 @@
   {"n": 7, "say": "Each jump on the number line is 3.", "ask": "How many equal groups of 3 make 15?", "look_for": {"right": "5", "mistake": "Says 3: mixes up the group size and the number of groups."}},
   {"n": 8, "say": "5 groups of 3: 3 + 3 + 3 + 3 + 3.", "ask": "What is 5 × 3?", "look_for": {"right": "5 groups of 3. 3 + 3 + 3 + 3 + 3 = 15. 5 × 3 = 15", "mistake": "Writing 5: the number of groups."}},
   {"n": 9, "say": "A picture, a number line and an array all show 3 × 3.", "ask": "What is 3 × 3?", "look_for": {"right": "3 × 3 = 9", "mistake": "Thinking three pictures means three answers."}},
-  {"n": 10, "say": "8 boxes with 3 in each.", "ask": "What is 8 × 3?", "look_for": {"right": "8 groups of 3. 8 × 3 = 24", "mistake": "Writes 21: loses count past 15 and misses a group of 3."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 8 × 3?", "look_for": {"right": "Dana: 8 groups of 3. 8 × 3 = 24", "mistake": "Talal: misses 1 group of 3."}},
   {"n": 11, "say": "5 rows of 3 is the same as 3 columns of 5.", "ask": "What two facts match the array?", "look_for": {"right": "5 × 3 = 15, 3 × 5 = 15", "mistake": "Thinking 5 × 3 and 3 × 5 are different."}},
   {"n": 12, "say": "Each jump is 3, so count on in 3s.", "ask": "What is 9 × 3?", "look_for": {"right": "15, 18, 21, 24, 27. 9 × 3 = 27", "mistake": "Counting in 1s: writing 13 after 12."}},
   {"n": 13, "say": "6 groups of 3 is one more 3 than 5 groups.", "ask": "What is 6 × 3?", "look_for": {"right": "6 × 3 = 15 + 3 = 18", "mistake": "Writes 21: adds 6, not one more 3."}},

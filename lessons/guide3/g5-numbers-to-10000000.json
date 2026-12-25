@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Read each group in the place value chart.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is the number?",
    "look_for": {
-    "right": "4,317,052",
-    "mistake": "Writes 4,317,52: leaves out the 0 in the tens place of the ones group."
+    "right": "Ali: 4,317,052",
+    "mistake": "Hessa: leaves out the 0."
    }
   },
   {

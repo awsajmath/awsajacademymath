@@ -84,20 +84,20 @@
   },
   {
    "n": 10,
-   "say": "The parentheses change the order.",
-   "ask": "What is 8 − 2 × 3?",
+   "say": "Use the pyramid to check Lulwa's order.",
+   "ask": "Is Lulwa correct?",
    "look_for": {
-    "right": "8 − 2 × 3 = 8 − 6 = 2 · (8 − 2) × 3 = 6 × 3 = 18",
-    "mistake": "Writes 18 for both: does 8 − 2 first even with no parentheses."
+    "right": "No. 10 + 6 × 2 = 22. (10 + 6) × 2 = 32.",
+    "mistake": "Circles Yes: works left to right, so 16 × 2 = 32."
    }
   },
   {
    "n": 11,
-   "say": "Do the parentheses first.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 3 × (2 + 1)?",
    "look_for": {
-    "right": "Step 1: 2 + 1 = 3. Step 2: 3 × 3 = 9.",
-    "mistake": "Writing 7 by multiplying first."
+    "right": "Noor: Step 1: 2 + 1 = 3. Step 2: 3 × 3 = 9.",
+    "mistake": "Talal: multiplies 3 × 2 first."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Use the pyramid to check Lulwa's order.",
-   "ask": "Is Lulwa correct?",
+   "say": "The parentheses change the order.",
+   "ask": "What is 8 − 2 × 3?",
    "look_for": {
-    "right": "No. 10 + 6 × 2 = 22. (10 + 6) × 2 = 32.",
-    "mistake": "Circles Yes: works left to right, so 16 × 2 = 32."
+    "right": "8 − 2 × 3 = 8 − 6 = 2 · (8 − 2) × 3 = 6 × 3 = 18",
+    "mistake": "Writes 18 for both: does 8 − 2 first even with no parentheses."
    }
   },
   {

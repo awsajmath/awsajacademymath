@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Check both sides of each rectangle.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Which rectangle has both sides × the same number?",
    "look_for": {
-    "right": "B",
-    "mistake": "Circles C: its length is × 2 but its width is × 3."
+    "right": "Sara: B",
+    "mistake": "Majid: does not check each side."
    }
   },
   {

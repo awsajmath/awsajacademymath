@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Finish the ones group.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 3,140,256 in words?",
    "look_for": {
-    "right": "three million, one hundred forty thousand, two hundred fifty-six",
-    "mistake": "Leaving out the word thousand."
+    "right": "Noor: three million, one hundred forty thousand, two hundred fifty-six",
+    "mistake": "Rashid: leaves out the word thousand."
    }
   },
   {

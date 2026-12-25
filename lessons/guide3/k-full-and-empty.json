@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's compare the bath and the bottle.", "ask": "Which can hold more?", "look_for": {"right": "A (the bath)", "mistake": "Circles B: thinks the tall bottle holds more."}},
   {"n": 9, "say": "Look at the water in the glass.", "ask": "Is it empty or full?", "look_for": {"right": "full", "mistake": "Circles empty: mixes up empty and full."}},
   {"n": 10, "say": "Look at the water in the glass.", "ask": "Is it nearly empty or nearly full?", "look_for": {"right": "nearly full", "mistake": "Circles nearly empty: mixes up the 2 words."}},
-  {"n": 11, "say": "Let's compare a cup and a pitcher.", "ask": "Which can hold more?", "look_for": {"right": "B (the pitcher)", "mistake": "Circles A, the cup: mixes up more and less."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which can hold more?", "look_for": {"right": "Mariam: B (the pitcher)", "mistake": "Hamad: mixes up more and less."}},
   {"n": 12, "say": "Look at the water in the glass.", "ask": "Which words tell about the water?", "look_for": {"right": "nearly empty", "mistake": "Circles empty: sees a little water as no water."}},
   {"n": 13, "say": "Faisal thinks different glasses cannot both be nearly full.", "ask": "Is Faisal right?", "look_for": {"right": "False. Both are close to the top: both are nearly full.", "mistake": "Circles True: thinks different glasses cannot match."}},
   {"n": 14, "say": "Let's draw nearly full.", "ask": "Where does the water go up to?", "look_for": {"right": "water close to the top, not to the top", "mistake": "Draws water to the top: that is full, not nearly full."}},

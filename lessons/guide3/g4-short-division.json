@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Divide the hundreds, then exchange the 1 left over.",
-   "ask": "What is 742 ÷ 2?",
+   "say": "There are no 4s in 2, so exchange to make 29 tens.",
+   "ask": "What is 296 ÷ 4?",
    "look_for": {
-    "right": "742 ÷ 2 = 371",
-    "mistake": "Writes 321: loses the 1 hundred left over."
+    "right": "296 ÷ 4 = 74",
+    "mistake": "Writes 224: writes 2 for 2 ÷ 4 and does not exchange."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Ring groups of 3 in each column.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 963 ÷ 3?",
    "look_for": {
-    "right": "321",
-    "mistake": "Rings groups of 2, not 3."
+    "right": "Ali: 321",
+    "mistake": "Sara: writes the group size, 3, each time."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "There are no 4s in 2, so exchange to make 29 tens.",
-   "ask": "What is 296 ÷ 4?",
+   "say": "Divide the hundreds, then exchange the 1 left over.",
+   "ask": "What is 742 ÷ 2?",
    "look_for": {
-    "right": "296 ÷ 4 = 74",
-    "mistake": "Writes 224: writes 2 for 2 ÷ 4 and does not exchange."
+    "right": "742 ÷ 2 = 371",
+    "mistake": "Writes 321: loses the 1 hundred left over."
    }
   },
   {

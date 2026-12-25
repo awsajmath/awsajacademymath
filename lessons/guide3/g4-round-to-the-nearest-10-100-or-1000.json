@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "86 is after 50, the halfway point.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 86 to the nearest 100?",
    "look_for": {
-    "right": "100",
-    "mistake": "Writes 0 or 90: uses the wrong place."
+    "right": "Dana: 100",
+    "mistake": "Khalid: rounds to the nearest 10 again."
    }
   },
   {

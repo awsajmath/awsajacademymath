@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Add both grades for each sport.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Which sport is the most popular?",
    "look_for": {
-    "right": "Swimming (32 + 14 = 46)",
-    "mistake": "Circles Basketball: reads only Grade 4, where 23 is the biggest."
+    "right": "Talal: Swimming (32 + 14 = 46)",
+    "mistake": "Hessa: looks only at Grade 4."
    }
   },
   {

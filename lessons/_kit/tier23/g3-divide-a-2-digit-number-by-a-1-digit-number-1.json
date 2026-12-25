@@ -25,6 +25,7 @@
   "ac19aa223b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "1d6f2e4073": "Give the split: 84 is 60 and 24 is written. Student divides each part by 6.",
   "077cdc974d": "Prerequisite first: say the 6s to 60. Ask, is 70 in the 6s? Is 60?",
-  "d970244e4e": "Give the first step: 30 ÷ 3 = 10 is written. Student finds 24 ÷ 3, then adds."
+  "d970244e4e": "Give the first step: 30 ÷ 3 = 10 is written. Student finds 24 ÷ 3, then adds.",
+  "167a24b79f": "Smaller: 33 ÷ 3 first. Then 66 ÷ 3."
  }
 }

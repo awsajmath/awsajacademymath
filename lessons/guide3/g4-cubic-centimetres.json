@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count every cube: each one is 1 cm³.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is the volume?",
    "look_for": {
-    "right": "5 cm³",
-    "mistake": "Writes 6 cm³: counts the corner cube twice, once in each arm."
+    "right": "Rashid: 5 cm³",
+    "mistake": "Mariam: counts the corner cube 2 times."
    }
   },
   {

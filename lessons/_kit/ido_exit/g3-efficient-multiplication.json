@@ -1,0 +1,11 @@
+{
+ "id": "G3_Efficient_multiplication",
+ "module": "g3_efficient_multiplication",
+ "gap": "The Exit asks for 26 × 5 by doing × 10, then halving. No I Do shows × 10 then halve.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-5"
+  ]
+ ]
+}

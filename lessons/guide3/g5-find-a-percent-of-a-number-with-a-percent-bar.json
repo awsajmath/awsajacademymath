@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Work it out with your partner.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "How many 10% parts make 20%?",
    "look_for": {
-    "right": "14",
-    "mistake": "Writes 7: stops at one part."
+    "right": "Jassim: 14",
+    "mistake": "Fatima: stops at 1 part, 10%."
    }
   },
   {

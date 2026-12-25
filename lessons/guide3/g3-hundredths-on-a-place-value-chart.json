@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Rashid says 3.50 is not the same as 3.5.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What do 0 hundredths add?",
    "look_for": {
-    "right": "Disagree: 3.50 = 3.5.",
-    "mistake": "Agrees with Rashid: thinks the end 0 changes the value."
+    "right": "Khalid: Disagree: 3.50 = 3.5.",
+    "mistake": "Fatima: thinks the end 0 adds more."
    }
   },
   {

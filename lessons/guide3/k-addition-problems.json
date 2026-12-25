@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: altogether, in total and now.", "ask": "What does “altogether” mean?", "look_for": {"right": "Altogether means all of them put together.", "mistake": "Says one part, not all of them put together."}},
   {"n": 8, "say": "Let's add Khadija's and Rashid's stickers.", "ask": "How many stickers in all?", "look_for": {"right": "2 + 4 = 6. 6 stickers in all", "mistake": "Says 4: counts only Rashid's stickers."}},
   {"n": 9, "say": "Let's add on a number line.", "ask": "How many in total?", "look_for": {"right": "4 + 3 = 7. 7 cookies in total", "mistake": "Counts the start number as a jump (lands on 6)."}},
-  {"n": 10, "say": "Let's add Amal's and Bilal's cats.", "ask": "How many cats in total?", "look_for": {"right": "3 + 2 = 5. 5 cats in total", "mistake": "Says 3: counts only Amal's cats."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many cats in total?", "look_for": {"right": "Saad: 3 + 2 = 5. 5 cats in total", "mistake": "Fatima: counts only Amal's cats."}},
   {"n": 11, "say": "Let's add in 2 steps.", "ask": "How many in total?", "look_for": {"right": "2 + 3 = 5. Then 5 + 4 = 9. 9 candies", "mistake": "Stops at the first sum (5)."}},
   {"n": 12, "say": "Let's find how many pens Dawood and Khawla have.", "ask": "How many pens in all?", "look_for": {"right": "7 + 3 = 10. 10 pens", "mistake": "Says 9: skips a pen when counting on from 7."}},
   {"n": 13, "say": "Let's find how many more Khadija needs.", "ask": "How many more?", "look_for": {"right": "5 + 2 = 7. 7 + 2 = 9. Khadija needs 2 more stickers", "mistake": "Answers 9 (the target) or 7 (what Khadija has)."}},

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Ones go under ones, not under the first digit.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Is Rashid right?",
    "look_for": {
-    "right": "False. Ones under ones: 438,742.",
-    "mistake": "Circles True: lines up the left digits, not the ones."
+    "right": "Saad: False. Ones under ones: 438,742.",
+    "mistake": "Mariam: lines up the left digits, not the ones."
    }
   },
   {

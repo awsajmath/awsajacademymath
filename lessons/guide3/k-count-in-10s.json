@@ -8,7 +8,7 @@
   {"n": 6, "say": "Let's check our answers.", "ask": "What comes after 10, 20, 30?", "look_for": {"right": "5: 10 · 6: 50 · 7: 40", "mistake": "C: says 31: counts on 1, not 10."}},
   {"n": 7, "say": "Let's learn the new words.", "ask": "What does “ten frame” mean?", "look_for": {"right": "A ten frame holds 10.", "mistake": "Says a ten frame holds 5: counts one row."}},
   {"n": 8, "say": "Let's count the bead string in 10s.", "ask": "What numbers do you say?", "look_for": {"right": "10, 20, 30, 40, 50", "mistake": "Counts every bead."}},
-  {"n": 9, "say": "Let's count in 10s on a track.", "ask": "What numbers are missing?", "look_for": {"right": "20, 30", "mistake": "Writes 11 and 12: counts on 1, not 10."}},
+  {"n": 9, "say": "Talk to your partner first. Who is right? Why?", "ask": "What numbers are missing?", "look_for": {"right": "Lulwa: 20, 30", "mistake": "Khalid: counts 1 more, not 10 more."}},
   {"n": 10, "say": "Let's count back in 10s.", "ask": "What numbers do you say?", "look_for": {"right": "20, 10", "mistake": "Writes 29 (back 1)."}},
   {"n": 11, "say": "Let's circle the numbers Ebtisam says.", "ask": "Which numbers will Ebtisam say?", "look_for": {"right": "40, 30, 20, 10, 0", "mistake": "Circles 45 and 28: circles every number under 50."}},
   {"n": 12, "say": "Now try this one on your own.", "ask": "How many muffins?", "look_for": {"right": "3 trays", "mistake": "Guesses without looking at the picture."}},

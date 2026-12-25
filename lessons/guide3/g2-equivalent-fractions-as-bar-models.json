@@ -10,7 +10,7 @@
   {"n": 8, "say": "I compare the shaded parts on bars of the same length.", "ask": "Is 1 half the same as 2 fourths?", "look_for": {"right": "Yes. 1/2 = 2/4", "mistake": "Saying 2 fourths is more because 2 is more than 1."}},
   {"n": 9, "say": "I count the eighths under the shaded half.", "ask": "How many eighths are equivalent to 1 half?", "look_for": {"right": "1/2 = 4/8", "mistake": "Writing 1 eighth: copying the 1."}},
   {"n": 10, "say": "Split every third into 3 parts, not just the shaded one.", "ask": "How many ninths are the same as 1 third?", "look_for": {"right": "1/3 = 3/9", "mistake": "Splitting only the shaded third."}},
-  {"n": 11, "say": "Shade 2 fourths and compare with 1 half.", "ask": "Is it the same amount?", "look_for": {"right": "Yes. 1/2 = 2/4", "mistake": "Shading 1 fourth: copying the 1."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Is it the same amount?", "look_for": {"right": "Jassim: Yes. 1/2 = 2/4", "mistake": "Reem: looks at the bigger numbers, not the bars."}},
   {"n": 12, "say": "Split each third into 2 equal parts.", "ask": "How many sixths are the same as 2 thirds?", "look_for": {"right": "2/3 = 4/6", "mistake": "Writes 2/6: keeps the 2 and does not count the shaded sixths."}},
   {"n": 13, "say": "Look straight down the fraction wall.", "ask": "Is 1 half equivalent to 3 fifths?", "look_for": {"right": "is not (3/5 is more than 1/2)", "mistake": "Saying is because the marks are close."}},
   {"n": 14, "say": "Compare the shaded amounts, not the numbers.", "ask": "Do you agree with Fatima?", "look_for": {"right": "I do not agree. The shaded amounts are different.", "mistake": "Agreeing because both have 2."}},

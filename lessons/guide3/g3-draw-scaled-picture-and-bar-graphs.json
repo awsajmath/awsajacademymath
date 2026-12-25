@@ -8,7 +8,7 @@
   {"n": 6, "say": "The key tells what 1 picture stands for.", "ask": "If 1 circle stands for 2, what do 3 circles show?", "look_for": {"right": "6, count in 2s.", "mistake": "Says 3: reads each circle as 1."}},
   {"n": 7, "say": "I read the key, then count in 2s.", "ask": "How many circles show 8 books?", "look_for": {"right": "4 circles. Omar 3, Mariam 5.", "mistake": "Draws 8 circles: ignores the key."}},
   {"n": 8, "say": "The scale counts in 5s.", "ask": "Where does the bar for 20 stop?", "look_for": {"right": "20, on the fourth line.", "mistake": "Stops at the fourth square from 1 in 1s."}},
-  {"n": 9, "say": "Count up the scale in 5s with your partner.", "ask": "Where does the orange bar stop?", "look_for": {"right": "20 and 10", "mistake": "Stops orange at 2 lines: counts 1, 2."}},
+  {"n": 9, "say": "Talk to your partner first. Who is right? Why?", "ask": "Where does the orange bar stop?", "look_for": {"right": "Omar: 20 and 10", "mistake": "Fatima: counts the lines 1, 2, not 5, 10."}},
   {"n": 10, "say": "Read the key: 1 circle stands for 5.", "ask": "How many circles show 20 children?", "look_for": {"right": "4 circles. Swimming 3, Running 2.", "mistake": "Draws 20 circles: one for each child."}},
   {"n": 11, "say": "The scale counts in 10s.", "ask": "Where does the blue bar stop?", "look_for": {"right": "50. Red stops at 30, white at 40.", "mistake": "Stops blue at 5: reads the squares."}},
   {"n": 12, "say": "Read the key, then draw.", "ask": "How many circles show 6 stickers?", "look_for": {"right": "3 circles. Noor 2 circles.", "mistake": "Draws 6 circles: forgets the key of 2."}},

@@ -9,7 +9,7 @@
   {"n": 7, "say": "Read the key, then count the symbols in a row.", "ask": "Which sandwich has the longest row?", "look_for": {"right": "Cheese. The longest row is the most.", "mistake": "Picks chicken: mixes up the most and the fewest."}},
   {"n": 8, "say": "Read the key first.", "ask": "How many symbols are in the cheese row?", "look_for": {"right": "7 children", "mistake": "Writes 5: counts the egg row, not the cheese row."}},
   {"n": 9, "say": "Find the gap between the two rows.", "ask": "What is 7 − 5?", "look_for": {"right": "7 − 5 = 2 more", "mistake": "Writes 12, adding the rows."}},
-  {"n": 10, "say": "The longest row is the most popular.", "ask": "Which row is the longest?", "look_for": {"right": "cheese (the longest row)", "mistake": "Circles the shortest row."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which row is the longest?", "look_for": {"right": "Dana: cheese (the longest row)", "mistake": "Omar: picks the shortest row."}},
   {"n": 11, "say": "Look at the tuna row and count the symbols.", "ask": "How many symbols are in the tuna row?", "look_for": {"right": "0 children", "mistake": "Says 1 because the row has a name."}},
   {"n": 12, "say": "Egg or chicken means add both rows.", "ask": "What is 5 + 3?", "look_for": {"right": "5 + 3 = 8 children", "mistake": "Gives only the egg row."}},
   {"n": 13, "say": "Put together: add every row.", "ask": "What is 5 + 2 + 0?", "look_for": {"right": "5 + 2 + 0 = 7 insects", "mistake": "Writes 5: counts only the butterfly row."}},

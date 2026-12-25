@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "1 cm is 10 mm, and 100 cm is 1 m.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 8 cm in mm, and 350 cm in m and cm?",
    "look_for": {
-    "right": "80 mm; 3 m 50 cm",
-    "mistake": "Writes 35 m: divides 350 by 10."
+    "right": "Omar: 80 mm; 3 m 50 cm",
+    "mistake": "Reem: divides by 10, not by 100."
    }
   },
   {

@@ -10,7 +10,7 @@
   {"n": 8, "say": "I add 2,151 + 4,312 on the place value chart.", "ask": "How many thousands, hundreds, tens and ones are there in all?", "look_for": {"right": "6,463", "mistake": "Writes the ones total under the tens."}},
   {"n": 9, "say": "I line up 358 from the ones.", "ask": "What is the total when 358 lines up from the ones?", "look_for": {"right": "5,589", "mistake": "Lines up 358 on the left, with 3 under the thousands."}},
   {"n": 10, "say": "Omar runs 3,123 m and then 3,075 m.", "ask": "How far does he run in total?", "look_for": {"right": "6,198 m", "mistake": "Leaves out the 0 in 3,075, so the digits slide over."}},
-  {"n": 11, "say": "Let's add 3,214 + 5,122 on the chart.", "ask": "How many thousands, hundreds, tens and ones are there in all?", "look_for": {"right": "8,336", "mistake": "Counts the 1,000 counters as ones."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many thousands, hundreds, tens and ones are there in all?", "look_for": {"right": "Reem: 8,336", "mistake": "Talal: counts the 1,000 counters as ones."}},
   {"n": 12, "say": "Let's add 4,122 + 2,605.", "ask": "What is 4,122 + 2,605?", "look_for": {"right": "6,727", "mistake": "Writes 0 in the tens: thinks adding 0 makes 0."}},
   {"n": 13, "say": "Nouf adds 5,702 + 125 and gets 6,952.", "ask": "Is 125 worth 1 thousand?", "look_for": {"right": "No. 5,702 + 125 = 5,827.", "mistake": "Agrees with Nouf: does not see the digits are not lined up."}},
   {"n": 14, "say": "Find the 2 missing digits.", "ask": "What do we add to 3 to make 5?", "look_for": {"right": "The missing digits are 4 and 2.", "mistake": "Writes 8: adds 3 + 5 instead of finding the missing part."}},

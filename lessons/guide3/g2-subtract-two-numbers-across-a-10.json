@@ -9,7 +9,7 @@
   {"n": 7, "say": "If there are not enough ones, exchange 1 ten for 10 ones.", "ask": "What is 451 − 325?", "look_for": {"right": "126", "mistake": "Taking the smaller digit from the bigger one."}},
   {"n": 8, "say": "1 − 5 is not enough, so exchange a ten.", "ask": "What is 451 − 325?", "look_for": {"right": "126", "mistake": "Doing 5 − 1 = 4 and writing 134."}},
   {"n": 9, "say": "4 ones take 5 is not enough, so 234 − 125 needs it.", "ask": "What is 234 − 125?", "look_for": {"right": "109", "mistake": "Writes 19: leaves out the 0 in the tens of 109."}},
-  {"n": 10, "say": "2 − 7 is not enough, so exchange a ten.", "ask": "What is 362 − 147?", "look_for": {"right": "215", "mistake": "Writes 225: takes 2 from 7 in the ones and does not exchange."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 362 − 147?", "look_for": {"right": "Fatima: 215", "mistake": "Yousef: takes 2 from 7 and does not exchange."}},
   {"n": 11, "say": "0 − 4 is not enough, so exchange a ten.", "ask": "What is 380 − 164?", "look_for": {"right": "216", "mistake": "Writes 224: does 4 − 0 = 4 in the ones and does not exchange."}},
   {"n": 12, "say": "Think about who has more marbles.", "ask": "How many marbles does Khalid have?", "look_for": {"right": "Khalid has 108 marbles (13 − 5 = 8, 3 − 3 = 0, 2 − 1 = 1)", "mistake": "Writes 378: adds because of the word more."}},
   {"n": 13, "say": "Work back from the answer to find each digit.", "ask": "What are the missing digits?", "look_for": {"right": "542 − 225 = 317", "mistake": "Writes 3 in the tens box: forgets 1 ten was exchanged."}},

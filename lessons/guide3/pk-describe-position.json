@@ -9,7 +9,7 @@
   {"n": 7, "say": "Position words tell us where something is.", "ask": "What does behind mean?", "look_for": {"right": "At the back, part hidden.", "mistake": "Mixes up behind and in front."}},
   {"n": 8, "say": "I look for teddy.", "ask": "Where is teddy?", "look_for": {"right": "Teddy is under the table.", "mistake": "Says teddy is down."}},
   {"n": 9, "say": "Teddy moves.", "ask": "Where is teddy now?", "look_for": {"right": "Teddy is between the cones.", "mistake": "Says next to, not between."}},
-  {"n": 10, "say": "Let's find teddy.", "ask": "Where is teddy?", "look_for": {"right": "Teddy is in the box.", "mistake": "Says teddy is box: misses the word in."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Where is teddy?", "look_for": {"right": "Nasser: Teddy is in the box.", "mistake": "Reem: mixes up in and on."}},
   {"n": 11, "say": "Teddy is hiding.", "ask": "Where is teddy?", "look_for": {"right": "Teddy is behind the bush.", "mistake": "Says in the bush."}},
   {"n": 12, "say": "Look at the 2 ducks.", "ask": "Which duck is on the box?", "look_for": {"right": "The duck on the right is on the box.", "mistake": "Picks the duck in the box."}},
   {"n": 13, "say": "Listen and move teddy.", "ask": "Where is teddy now?", "look_for": {"right": "In the box, behind the box, then on the box.", "mistake": "Puts teddy in front of the box, not behind."}},

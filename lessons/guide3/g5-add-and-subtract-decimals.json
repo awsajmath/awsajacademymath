@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Line up the points and subtract column by column.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "What is 6.73 − 1.3?",
    "look_for": {
-    "right": "5.43",
-    "mistake": "Lining up the 3s: 6.73 − 0.13 = 6.60."
+    "right": "Talal: 5.43",
+    "mistake": "Hessa: lines up the last digits, not the points."
    }
   },
   {

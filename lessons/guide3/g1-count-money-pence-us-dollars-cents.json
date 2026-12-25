@@ -9,7 +9,7 @@
   {"n": 7, "say": "Count the value, not the coins.", "ask": "How much are 10, 10, 10 and 5 dh?", "look_for": {"right": "35 dh. 10, 20, 30, 35.", "mistake": "Says 4 dh, counting the coins."}},
   {"n": 8, "say": "Count the value, not the coins.", "ask": "How much are 4 coins of 10 dh?", "look_for": {"right": "40 dh", "mistake": "Writes 4 dh, counting the coins."}},
   {"n": 9, "say": "Start with the coin worth the most.", "ask": "Which coin is worth the most?", "look_for": {"right": "36 dh", "mistake": "Writes 5 dh: counts the 5 coins, not their value."}},
-  {"n": 10, "say": "Count the value of each coin.", "ask": "What is each coin worth?", "look_for": {"right": "30 dh", "mistake": "Writes 6 dh: counts the 6 coins, not their value."}},
+  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is each coin worth?", "look_for": {"right": "Hessa: 30 dh", "mistake": "Rashid: counts the coins, not their value."}},
   {"n": 11, "say": "Start with the coin worth the most.", "ask": "Which coin is worth the most?", "look_for": {"right": "86 dh", "mistake": "Writes 76 dh: skips the 10 dh coin."}},
   {"n": 12, "say": "Count on from 25 dh.", "ask": "What is 25 + 25?", "look_for": {"right": "66 dh", "mistake": "Writes 5 dh, counting the coins."}},
   {"n": 13, "say": "Count the value in each box, not the coins.", "ask": "How much is in Box B?", "look_for": {"right": "False. A has 30 dh. B has 35 dh. B has more.", "mistake": "Says True because A has more coins."}},

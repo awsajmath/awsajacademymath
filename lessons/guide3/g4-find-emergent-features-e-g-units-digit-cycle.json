@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Write O or E under each number, then choose.",
+   "say": "Talk to your partner first. Who is right? Why?",
    "ask": "Are the numbers odd or even?",
    "look_for": {
-    "right": "9, 11, 13. All odd.",
-    "mistake": "Says they alternate: thinks every jump changes odd and even."
+    "right": "Sara: 9, 11, 13. All odd.",
+    "mistake": "Majid: thinks every jump changes odd and even."
    }
   },
   {

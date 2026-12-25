@@ -10,7 +10,7 @@
   {"n": 8, "say": "Count the equal parts, then the shaded parts.", "ask": "How many parts are shaded?", "look_for": {"right": "4 equal parts. 3 parts are shaded: three fourths.", "mistake": "Writes 3 equal parts."}},
   {"n": 9, "say": "The shaded parts go on top, and all the parts go below.", "ask": "How many parts are shaded?", "look_for": {"right": "3/4", "mistake": "Writes 4/3, swapping."}},
   {"n": 10, "say": "Look at the size of each part.", "ask": "Are the 4 parts equal?", "look_for": {"right": "no. The parts are not equal.", "mistake": "Says yes because 3 parts are shaded."}},
-  {"n": 11, "say": "Count the shaded parts.", "ask": "How many parts are shaded?", "look_for": {"right": "three fourths", "mistake": "Circles one fourth: counts the white part, not the shaded parts."}},
+  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many parts are shaded?", "look_for": {"right": "Aisha: three fourths", "mistake": "Jassim: counts the white part."}},
   {"n": 12, "say": "Count the equal parts, then show three fourths.", "ask": "How many parts do you color?", "look_for": {"right": "any 3 of the 4 parts colored", "mistake": "Colors 4 parts."}},
   {"n": 13, "say": "Count the shaded parts.", "ask": "How many parts are shaded?", "look_for": {"right": "False. 2 parts are shaded: two fourths.", "mistake": "Says True: does not count the 2 shaded parts."}},
   {"n": 14, "say": "Count the red cubes.", "ask": "How many cubes are red?", "look_for": {"right": "3. Three fourths of the cubes are red.", "mistake": "Writes 4, counting all the cubes."}},
