@@ -598,8 +598,8 @@
   }
   /* the Short lesson (short.js, Tim 12 Dec): a slide left out of the short path is stepped over by Next, Back and the
      arrows (a jump from Contents still opens it); the count reads "4 / 9" */
-  let skipSlide = null;
-  const nextSlide = d => { let j = cur + d; while (skipSlide && j >= 0 && j < slides.length && skipSlide(j)) j += d; return j; };
+  let skipSlide = null, stepFrom = null;   // stepFrom (short.js): where Next goes from a slide outside the group plan
+  const nextSlide = d => { const f = stepFrom && stepFrom(d); if (f != null) return f; let j = cur + d; while (skipSlide && j >= 0 && j < slides.length && skipSlide(j)) j += d; return j; };
   const stepSlide = d => { const j = nextSlide(d); if (j >= 0 && j < slides.length) show(j); };
   function countText() {
     if (!skipSlide) return (cur + 1) + ' / ' + slides.length;
@@ -3571,7 +3571,7 @@
     inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; }, current: () => inkOv, fillAt: inkFillAt }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
     answer: { has: ansHas, shown: ansShown, toggle: ansToggle, steps, sync: () => syncAns() },
     color: () => color, size: () => size, setSize, penW: curPenW, setPenW, penT: () => penT, setPenT, penRange: { w: PEN_W, t: PEN_T }, hl: HL, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
-  window.AwsajPlayer.skip = fn => { skipSlide = typeof fn === 'function' ? fn : null; $('count').textContent = countText(); };
+  window.AwsajPlayer.skip = (fn, step) => { skipSlide = typeof fn === 'function' ? fn : null; stepFrom = skipSlide && typeof step === 'function' ? step : null; $('count').textContent = countText(); };
   window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ,
     sheetGoing: () => mode === 'sheet' && sheetQ && performance.now() < goHold ? sheetQ.p : -1,   /* the page the sheet is still scrolling to, or -1 */ toast, fit,
     go: (i, n) => { if (mode === 'sheet') setMode('slides'); show(i); if (n != null && n >= 0) setPick(n); },
@@ -3611,6 +3611,8 @@
   // Make it, See it, Write it: chip row on teacher-led slides, exit-ticket pill, Make it / See it lines (cpa.js, L6, Tim 13 Dec)
   if (PLAYER_DIR && !window.AwsajCPA) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'cpa.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'cpa.js'; document.body.appendChild(sc); }
+  // the standard on the opening slide and on every slide's title bar (standard.js, Tim 25 Dec)
+  if (PLAYER_DIR && !window.AwsajStandard) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'standard.js'; document.body.appendChild(sc); }
   // the lesson part bar in the top bar (partbar.js, Tim 4 Dec, Simplify item 6, option B)
   if (PLAYER_DIR && !window.AwsajParts) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'partbar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'partbar.js'; document.body.appendChild(sc); }

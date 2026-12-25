@@ -6,7 +6,8 @@
      then the required ones, the unit's and the weekly check-in quizzes on the three pacings, each named by what it tests).
    - a lesson is ONE line (Tim): week, date, name, its standards, then every button (MaPcRow). Where the chart is too narrow
      for that, PDF and Slides stay and More opens the rest under the row. pcFit() measures the chart.
-   - a blue standard code (data-std-all) opens every lesson with that standard, from any row (StdDialog).
+   - no standard on the rows, so the name gets the room (Tim, 25 Dec); it is on the Standards tab, in More resources, on the
+     lesson's slides and on its papers.
    Dates come from the site's one calendar: a lesson's from maStepDay (as My Teaching), an assessment's from
    home/home.js yearAssessments. Look: home/pacing.css. lessons/intervention/pathway.js uses the same classes and pcFit. */
 (function () {
@@ -35,20 +36,19 @@
   const h = React.createElement;
 
   // ---------- one lesson, one line
-  function MaPcRow({ gid, st, cl, wk, date, why, whyText, attrs, now, noCodes, onStd, big: bigNow }) {
+  function MaPcRow({ gid, st, cl, wk, date, why, whyText, attrs, now, big: bigNow }) {
     const sup = useMaSup(), [mr, setMr] = useMaMrOpen(), [spop, setSpop] = React.useState(null), [open, setOpen] = React.useState(false), [bg, setBig] = React.useState(null), big = bg == null ? !!bigNow : bg;
     const sl = maSlugOf(cl), chain = (sup && sl && sup[sl]) || [], a = Object.assign({}, attrs || {}), cls = a.className || ''; delete a.className;
     const chips = chain.length ? h('span', { key: 'sup', className: 'll-sup', 'data-support-chain': sl }, h('small', null, 'Support'),
       chain.map(([g, s2, t]) => h('button', { key: s2, type: 'button', className: 'll-sc' + (spop && spop.s2 === s2 ? ' on' : ''), 'data-sup-grade': g, 'data-sup-lesson': s2, 'data-glance-pop': 1,
         style: { background: (MA_SUP_COL[g] || [])[0], color: (MA_SUP_COL[g] || [])[1] }, title: 'Support lesson, ' + (MA_SUP_NM[g] || g) + ': ' + (t || s2) + ' (opens its lesson row)',
         onClick: e => { const at = e.currentTarget; setSpop(v => (v && v.s2 === s2 ? null : { at, g, s2, t: t || s2 })); } }, g === 'PK' ? 'P' : g.replace('G', '')))) : null;
-    const more = maMrBtn(mr, () => setMr(!mr)), codes = noCodes ? [] : (st.c || []).filter(Boolean);
+    const more = maMrBtn(mr, () => setMr(!mr));
     return h(React.Fragment, null,
       h('div', Object.assign({ className: 'pc-row' + (now ? ' now' : '') + (open ? ' open' : '') + (big ? ' big' : '') + (cls ? ' ' + cls : ''), 'data-pc-row': sl || '' }, a),
         h('span', { className: 'pc-w' }, wk || ''), h('span', { className: 'pc-d' }, date || ''),
         h('div', { className: 'pc-t', title: st.n + (whyText ? ' \u00b7 ' + whyText : '') }, h('b', { role: 'button', tabIndex: 0, 'data-pc-big': 1, 'aria-expanded': big, title: big ? 'Back to one line' : 'Show this lesson big', onClick: () => setBig(!big), onKeyDown: e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setBig(!big); } } }, st.n),
-          st.g && st.g !== gid && wk ? h('span', { className: 'pc-why' }, (GN[st.g] || st.g) + ' lesson') : null, why ? h('span', { className: 'pc-why' }, why) : null,
-          codes.map(c => h('button', { key: c, type: 'button', className: 'pc-cd', 'data-std-all': c, title: 'Every lesson with ' + c, onClick: () => onStd && onStd(c) }, c))),
+          st.g && st.g !== gid && wk ? h('span', { className: 'pc-why' }, (GN[st.g] || st.g) + ' lesson') : null, why ? h('span', { className: 'pc-why' }, why) : null),
         h('div', { className: 'pc-b ll-lb ll-lb3' }, cl ? maRowGroups(cl, more, chips) : [h('span', { key: 'n', className: 'll-none' }, 'Not built yet'), h('span', { key: 'm', className: 'll-g ll-g-help' }, h('span', { className: 'll-gb' }, more, chips))]),
         h('button', { type: 'button', className: 'pc-more', 'data-pc-more': 1, 'aria-expanded': open, onClick: () => setOpen(!open) }, open ? 'Less' : 'More', h('i', { 'aria-hidden': 'true' }, '\u25be'))),
       mr ? h(MaMoreRes, { gid: st.g || gid, st, chain, sl, onClose: () => setMr(false) }) : null,
@@ -99,11 +99,11 @@
     const { grade, tab, setTab, sel, choose, A, T, WQ, pace, wkNow, AWn } = x, now = maWn(wkNow);
     const B = React.useMemo(() => build(x), [x.plan, x.YA, x.asA, pace, grade.id]);
     const fmt = iso => (iso && AWn ? AWn.nice(iso) : iso || '');
-    const [usel, setUsel] = React.useState({}), [open, setOpen] = React.useState({}), [std, setStd] = React.useState(null), [sd, setSd] = React.useState(0), [sr, setSr] = React.useState(0), [wo, setWo] = React.useState({});
+    const [usel, setUsel] = React.useState({}), [open, setOpen] = React.useState({}), [sd, setSd] = React.useState(0), [sr, setSr] = React.useState(0), [wo, setWo] = React.useState({});
     const box = React.useRef(null), [, tick] = React.useReducer(v => v + 1, 0);
     React.useEffect(() => pcFit(box.current), [tab, grade.id]);
     React.useEffect(() => { if (window.AwsajStd) AwsajStd.load().then(tick); }, []);
-    React.useEffect(() => { setUsel({}); setOpen({}); setStd(null); setSd(0); setSr(0); setWo({}); }, [grade.id]);
+    React.useEffect(() => { setUsel({}); setOpen({}); setSd(0); setSr(0); setWo({}); }, [grade.id]);
     const b = B.find(q => q.c === sel) || B[0];
     // the unit shown: the one tapped, else this week's, else the first
     const defU = q => { const t = q.rows.find(r => r.wk === wkNow && !r.other && q.units.some(u => u.id === r.id)); if (t) return t.id; const n = q.units.find(u => maWn(u.w[0]) <= now && now <= maWn(u.w[1])); return n ? n.id : q.units.length ? (q.stat === 'now' && (q.units.find(u => maWn(u.w[0]) > now) || q.units[q.units.length - 1]).id) || q.units[0].id : 'other'; };
@@ -117,7 +117,7 @@
       window.__maShowLesson = f; return () => { if (window.__maShowLesson === f) window.__maShowLesson = null; }; });
 
     // ---------- the pieces the views share
-    const row = (r, o) => h(MaPcRow, Object.assign({ key: r.c + '-' + r.j, gid: grade.id, st: r.st, cl: r.cl, wk: r.wk, date: fmt(r.iso), now: r.wk === wkNow, big: tab === 'teach' && r.wk === wkNow, onStd: setStd, why: r.other ? r.why : null, whyText: r.other ? r.whyText : '',
+    const row = (r, o) => h(MaPcRow, Object.assign({ key: r.c + '-' + r.j, gid: grade.id, st: r.st, cl: r.cl, wk: r.wk, date: fmt(r.iso), now: r.wk === wkNow, big: tab === 'teach' && r.wk === wkNow, why: r.other ? r.why : null, whyText: r.other ? r.whyText : '',
       attrs: { className: r.other ? 'o' : '', 'data-lesson-row': r.j, 'data-lesson-unit': r.other ? '' : r.id, 'data-other': r.other ? r.why || '' : undefined, 'data-week': r.wk, 'data-date': r.iso, 'data-block': r.c } }, o || {}));
     const quizO = (P, wk) => (A && A.weeklyQuiz && x.asA ? A.weeklyQuiz(WQ, grade.id, P, maWn(wk)) : null);
     const quizF = (P, wk) => { const q = quizO(P, wk); return q && q.paper ? ['PDF', q.paper, q.key] : null; };
@@ -226,18 +226,8 @@
           type('week', false, 'Weekly quizzes', 'A short check of the new lessons at the end of each week, with a little review. Tap a week to see the lessons it tests.', '', null, null, wk.length ? [h(React.Fragment, { key: 'h' }, gh), wk.map(wRow)] : h('p', { className: 'pc-note' }, 'No weekly quizzes in this unit.'))); }
       return h(React.Fragment, null, bar('Assessments, unit by unit', 'Tap a domain, then a unit.', nowBtn),
         chart('', 'Domain', domCells, 'Unit', unitCells(b, !b.units.length), 'Assess', h('div', { className: 'pc-le', 'data-assess-unit': u ? u.id : '' }, u ? uhead(u.name, uline(u), u.rows.some(r => r.wk === wkNow), check(u)) : uhead(b.name, ''), body), vars(b))); };
-    const dialog = std ? h(StdDialog, { code: std, text: SD && SD.cc ? SD.cc[std] : '', onClose: () => setStd(null) }, stdList(std)) : null;
-    return h('div', { className: 'pc', ref: box, 'data-pc-tab': tab }, !x.asA ? h('p', { className: 'pc-note' }, 'Loading the lessons\u2026') : (({ quarters, units, std: standards, assess })[tab] || teach)(), AWn && x.asA && tab !== 'std' ? AWn.Rule(h) : null, dialog);
-  }
-  // every lesson with one standard, over the page
-  function StdDialog({ code, text, onClose, children }) {
-    const at = React.useRef(document.activeElement), bt = React.useRef(null), box = React.useRef(null), shut = React.useRef(onClose); shut.current = onClose;
-    React.useEffect(() => { const u = pcFit(box.current); if (bt.current) bt.current.focus({ preventScroll: true });
-      const k = e => { if (e.key !== 'Escape' || document.querySelector('.sp-pop, .gl-pop')) return; e.stopPropagation(); shut.current(); }; document.addEventListener('keydown', k, true);
-      const o = document.documentElement.style.overflow; document.documentElement.style.overflow = 'hidden';
-      return () => { u(); document.removeEventListener('keydown', k, true); document.documentElement.style.overflow = o; const e = at.current; if (e && e.isConnected) e.focus({ preventScroll: true }); }; }, []);
-    return h('div', { className: 'pc-ov', onMouseDown: e => { if (e.target === e.currentTarget) onClose(); } }, h('div', { className: 'pc pc-dlg', ref: box, role: 'dialog', 'aria-modal': true, 'aria-label': 'Every lesson with ' + code, 'data-std-dialog': code },
-      h('header', null, h('b', null, code), h('p', null, stTxt(text)), h('button', { type: 'button', ref: bt, 'data-std-close': 1, onClick: onClose }, 'Close')), children));
+    // --hc: the Help column, as wide as this grade's support chips need (one for each grade below; a domain can hold a lesson from the next grade), so the names get the rest
+    return h('div', { className: 'pc', ref: box, 'data-pc-tab': tab, style: { '--hc': 121 + 26 * Math.max(0, GO.indexOf(grade.id), ...b.rows.map(r => GO.indexOf(r.st.g))) + 'px' } }, !x.asA ? h('p', { className: 'pc-note' }, 'Loading the lessons\u2026') : (({ quarters, units, std: standards, assess })[tab] || teach)(), AWn && x.asA && tab !== 'std' ? AWn.Rule(h) : null);
   }
   Object.assign(window, { MaPacing, MaPcRow });
 })();

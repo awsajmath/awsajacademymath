@@ -303,7 +303,6 @@
     return o;
   }
   function lessonWords(v, q, day, cap) { var o = placeOf(v, q, day); return AW() ? AW().lessonLine(o, { cap: cap }) : "Lesson " + o.i + " of " + o.n; }
-  function codeOf(x) { var L = x.L || {}, c = [].concat((L.st && L.st.c) || [], L.sub || []).filter(function (s) { return /^\d?K?\.?[A-Z]{1,3}\.[A-Z]?\.?\d/.test(String(s)) || /^[0-9K]\.[A-Z]+\./.test(String(s)); }); return c[0] || ""; }
 
   // ---------- one group's assessments: the calendar's (testsOf) plus the weekly quizzes, each with its files
   var TAGS = { strand: "Strand", strand2: "Strand", unit: "Unit", domain: "Domain", quiz: "Weekly quiz" };
@@ -448,8 +447,8 @@
     var P = props.P, p = P.pop, v = props.v, g = v.g; if (!p) return null;
     var head, body;   // look the item up again: a mark, Mark given or a new date re-renders the pop-up with fresh data
     if (p.q) {
-      var q = v.seq.find(function (y) { return y.key === p.q.key; }) || p.q, i = v.seq.indexOf(q), code = codeOf(q.x);
-      head = [[lessonWords(v, q, q.date, true), q.date ? nice(q.date) : "", code].filter(Boolean).join(" · "), h("b", null, q.x.title)];
+      var q = v.seq.find(function (y) { return y.key === p.q.key; }) || p.q, i = v.seq.indexOf(q);
+      head = [[lessonWords(v, q, q.date, true), q.date ? nice(q.date) : ""].filter(Boolean).join(" · "), h("b", null, q.x.title)];
       body = h("div", { className: "mt-poprow" }, h(Row, { q: q, g: g }));
     } else {
       var x = (props.A.all || []).find(function (y) { return y.key === p.x.key; }) || p.x;
@@ -502,7 +501,7 @@
         x ? h(React.Fragment, null, h("b", null, x.name), h(WhereL, { x: x }), h("div", { className: "mt-frow" }, h(RQ, { x: x }), h(Tag, { k: x.kind }, x.tag),
           x.files.paper ? h("a", { className: "ll-b ll-pdf mt-paper", href: x.files.paper, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print" }, Ic("play"), "Paper") : null)) : h("small", null, "None coming up in this " + (v.iv ? "window." : "domain."))),
       h("div", { className: "mt-fcol today" }, h("div", { className: "mt-fk mono" }, (tb && tb.d === t ? "Today · " : "Next · ") + (tb ? nice(tb.d) : "") + (q ? " · " + lessonWords(v, q, tb.d) : "")),
-        q ? h(React.Fragment, null, h("b", null, q.x.title), h("div", { className: "mt-frow" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open"]) : null)) : h("small", null, "No lesson left this week.")),
+        q ? h(React.Fragment, null, h("b", null, q.x.title), h("div", { className: "mt-frow" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open", "group"]) : null)) : h("small", null, "No lesson left this week.")),
       h("div", { className: "mt-facts" },
         h("button", { type: "button", className: "mt-ob", "data-mt-open": g.id, "aria-expanded": "false", onClick: function () { setOpen(g.id, true); } }, "Open ▾"),
         h("button", { type: "button", className: "mt-pin", "data-mt-pin": g.id, "aria-pressed": "false", onClick: function () { setPin(g.id, true); } }, "📌 Pin open")));
@@ -578,10 +577,10 @@
         h("div", { className: "mt-today" + (big.d === t ? "" : " next"), "data-mt-day": big.d, "data-mt-today": 1 },
           h("div", { className: "mt-tdate" }, h("em", null, big.d === t ? "Today" : "Next"), h("small", null, dParts(big.d).dw), h("b", null, dParts(big.d).n), h("small", null, dParts(big.d).m)),
           h("div", { className: "mt-tmain" }, big.items.length ? big.items.map(function (q) { var cl = clOf(q.x), m = g.marks[q.key];
-            return h("div", { key: q.key, className: "mt-dl" }, h("span", { className: "mono", "data-mt-lline": 1 }, lessonAt(q, big.d) + (codeOf(q.x) ? " · " + codeOf(q.x) : "")),
+            return h("div", { key: q.key, className: "mt-dl" }, h("span", { className: "mono", "data-mt-lline": 1 }, lessonAt(q, big.d)),
               h("button", Object.assign({ type: "button", className: "mt-tt" }, P.at({ id: "l:" + q.key, q: q })), q.x.title),
               m ? h("span", { className: "mt-tag " + (m[0] === "t" ? "taught" : "skipped") }, m[0] === "t" ? "✓ Taught" : "Skipped") : null,
-              h("div", { className: "mt-db ll-lb" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open", "print"]) : null),
+              h("div", { className: "mt-db ll-lb" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open", "group", "print"]) : null),
               h("div", { className: "mt-tsr" }, h(TS, { g: g, k: q.key }), h("small", null, "Press Taught after the lesson."))); })
             : h("p", { className: "mt-fine" }, "No lesson left. A catch-up day: reteach or catch up."),
             testsOn(big.d).length ? h("div", { className: "mt-dtests" }, testsOn(big.d).map(aChip)) : null)),
@@ -594,7 +593,7 @@
                 return h("div", { key: q.key, className: "mt-dl" }, h("span", { className: "mono" }, "Lesson " + (v.seq.indexOf(q) + 1)),
                   h("button", Object.assign({ type: "button", className: "mt-tt small" }, P.at({ id: "l:" + q.key, q: q })), q.x.title),
                   m ? h("span", { className: "mt-tag " + (m[0] === "t" ? "taught" : "skipped") }, m[0] === "t" ? "✓ Taught" : "Skipped") : null,
-                  !m ? h("span", { className: "mt-db ll-lb" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open"]) : null) : null); }),
+                  !m ? h("span", { className: "mt-db ll-lb" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open", "group"]) : null) : null); }),
               ts.length ? h("div", { className: "mt-dtests" }, ts.map(aChip)) : null,
               empty ? h("small", null, past ? "Nothing marked" : "No lesson. Catch-up day: reteach or catch up.") : null));
         }))) : h("p", { className: "mt-fine mt-pad" }, "No school days this week."),

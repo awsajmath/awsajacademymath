@@ -66,10 +66,8 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
     ok(/unit,week$/.test(Ty.types) && (g === 'PK' || /domain/.test(Ty.types)) && Ty.why && !Ty.odd && Ty.lists, `${g}: Assessments: a heading for each type, what it tests, a week opens its lessons ${JSON.stringify(Ty)}`);
     await p.click('[data-grade-tab=teach]'); await p.waitForTimeout(100);
   }
-  // a standard's code on a lesson row opens every lesson for it, over the page
-  await p.click('#maLessonList [data-std-all]'); await p.waitForSelector('[data-std-dialog]');
-  ok(await p.evaluate(() => document.querySelectorAll('[data-std-dialog] [data-std-lesson-row]').length > 0), 'a standard code on a row opens its lessons'); await p.keyboard.press('Escape'); await p.waitForTimeout(150);
-  ok(!(await p.$('[data-std-dialog]')), 'Escape closes it');
+  // no standard's code on a lesson row (Tim, 25 Dec: it is on the slides and papers)
+  ok(await p.evaluate(() => !document.querySelector('#maLessonList [data-std-all]') && !/\b(K|[1-8])\.[A-Z]+\.[A-Z]\.\d/.test(document.querySelector('#maLessonList').innerText)), 'no standard codes on the lesson rows');
   await p.click('[data-nav=home]').catch(() => { }); await p.waitForTimeout(150); await p.click('#maTiles [data-tile=G3]'); await p.waitForSelector('[data-gp-countdown]'); await p.waitForTimeout(1500);
   // G3: the countdown date is the domain assessment day the site gives everywhere (home/home.js yearAssessments)
   const C = await p.evaluate(() => new Promise(r => AwsajAssess.load('').then(as => { const cd = document.querySelector('[data-gp-countdown]').dataset.gpCountdown;

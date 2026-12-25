@@ -2,20 +2,23 @@
    options.png, assistant-pack.png, teacher-short-path.png). The full lesson is never changed: Short is a view of it.
    Groups (Tim, 13 Dec; /mnt/project-files/short-homework/PLAN.md and its mockups 1-5):
      - 2 groups: two parts, 20 minutes each at most, one after the other (one adult) or side by side (swap).
-     - 3 groups: three tables, 15 minutes each, rotate: Review (the instructional assistant, folded pages), Teach (the
-       teacher, the same 9 slides: Learn + I Do 5, We Do 5, You Do 1 3, Exit 2) and Practice (on their own: the practice
-       sheet, the warm-up paper on the front and the fluency page on the back; nothing new; Get it, Answer, Check).
+     - 3 groups (Tim, 25 Dec): three tables, 13 minutes each, so that three turns and the moving fit in 45 minutes: Review
+       (the instructional assistant, folded pages), Teach (the teacher, 7 slides: Learn + I Do 7, We Do 6) and Practice (on
+       their own: You Do 1, the exit ticket, then Extra Practice; a lesson with no Extra Practice: the practice sheet).
+   The Group lesson (Tim, 25 Dec): the Group button on every lesson row opens the lesson at #slides&group=2 or &group=3 with
+   the short lesson on; Slides opens the full lesson. The lesson parts row (partbar.js) has 2 groups, 3 groups, Who does
+   what and All slides; More has "Group lesson"; this panel (the set-up) is in the Lesson menu.
    The parts:
      - REVIEW: run by the instructional assistant at a table with no board (folded stand-up pages), or by the teacher.
      - TEACHING: the teacher at the board, the same rule in every lesson: Title, Learn, I Do 1-2, We Do 1-3, You Do 1,
-       Exit ticket (9 slides in most lessons), timed Learn + I Do 6, We Do 7, You Do 1 4, Exit 3 (3 groups: 5, 5, 3, 2).
+       Exit ticket (9 slides in most lessons), timed Learn + I Do 6, We Do 7, You Do 1 4, Exit 3 (3 groups: Learn + I Do 7, We Do 6; You Do 1 and Exit at the Practice table).
    Options (a saved setting on this device; A is the default):
-     A Review + Teach: warm-up 8 + yesterday's practice 12 (3 groups: 5 + 10).
+     A Review + Teach: warm-up 8 + yesterday's practice 12 (3 groups: 5 + 8).
      B Get ready + Teach: warm-up 8 + this lesson's Check slides 6 + 1 or 2 problems from the ladder rung 2 grades below 6
-       (3 groups: 5 + 5 + 5).
-     C Mixed: warm-up 5 + yesterday's You Do 10 + one Get ready box 5 (3 groups: 4 + 7 + 4).
+       (3 groups: 5 + 4 + 4).
+     C Mixed: warm-up 5 + yesterday's You Do 10 + one Get ready box 5 (3 groups: 4 + 6 + 3).
      D Teach + Practice: 2 groups: teaching first (with a 3 minute warm-up), then today's You Do 2-4, Extra Practice and the
-       exit ticket. 3 groups: the Review / Teach / Practice rotation (Practice = the practice sheet).
+       exit ticket. 3 groups: the Review / Teach / Practice rotation.
      My setup: a tick grid, rows = the lesson's parts, columns Review / Teach / Practice (3 groups) / Home; one tick per
        row, no tick = skip today; teaching parts (Check, Learn, I Do, We Do, Exit) are never ticked Home. Named and saved.
    Every option is one grid {row: part} (presets make it); the print labels, the homework box and the board all read it.
@@ -56,10 +59,10 @@
   const KEY = 'awsajShort';
   // minutes of each review / practice piece, per option and number of groups (Tim's decision 2, 13 Dec)
   const REVMIN = {
-    A: { 2: { warm: 8, yday: 12 }, 3: { warm: 5, yday: 10 } },
-    B: { 2: { warm: 8, check: 6, ladder: 6 }, 3: { warm: 5, check: 5, ladder: 5 } },
-    C: { 2: { warm: 5, yday: 10, ladder1: 5 }, 3: { warm: 4, yday: 7, ladder1: 4 } },
-    D: { 2: { warm3: 3, youdo: 10, xp: 6, exit: 4 }, 3: { warm: 5, yday: 10 } }
+    A: { 2: { warm: 8, yday: 12 }, 3: { warm: 5, yday: 8 } },
+    B: { 2: { warm: 8, check: 6, ladder: 6 }, 3: { warm: 5, check: 4, ladder: 4 } },
+    C: { 2: { warm: 5, yday: 10, ladder1: 5 }, 3: { warm: 4, yday: 6, ladder1: 3 } },
+    D: { 2: { warm3: 3, youdo: 10, xp: 6, exit: 4 }, 3: { warm: 5, yday: 8 } }
   };
   const OPTS = {
     A: { name: 'Review + Teach', tag: 'Default', line: 'Review looks back: the warm-up, then yesterday\'s practice. Teach is today\'s short lesson.',
@@ -69,7 +72,7 @@
     C: { name: 'Mixed', line: 'Review does a bit of both: the warm-up, yesterday\'s practice and one Get ready box.',
       res: g => [['warm', 'Warm-up', REVMIN.C[g].warm], ['yday', 'Yesterday\'s practice', REVMIN.C[g].yday], ['ladder1', 'Get ready: 1 problem from 2 grades below', REVMIN.C[g].ladder1], ['home', 'Homework: the homework paper + You Do not reached', 0]] },
     D: { name: 'Teach + Practice', line: 'Teach first, then practice today\'s lesson: You Do 2-4, Extra Practice, the exit ticket.',
-      line3: 'With 3 groups: the Review / Teach / Practice rotation. Practice is the practice sheet.',
+      line3: 'With 3 groups: the Review / Teach / Practice rotation. Practice is You Do 1, the exit ticket and Extra Practice.',
       note: 'Best one after the other, not as a swap: in a swap, one group would practice before it is taught.',
       res: g => g === 3 ? [['warm', 'Warm-up', REVMIN.D[3].warm], ['yday', 'Yesterday\'s practice', REVMIN.D[3].yday], ['home', 'Homework: the homework paper + You Do not reached', 0]]
         : [['warm3', 'Warm-up (3 min, at the start)', 3], ['youdo', 'You Do 2-4', 10], ['xp', 'Extra Practice', 6], ['exit', 'Exit ticket', 4]] },
@@ -78,15 +81,22 @@
   const COLS = ['review', 'teach', 'practice', 'home'];
   const COLNAME = { review: 'Review', teach: 'Teach', practice: 'Practice', home: 'Home', skip: 'Not today' };
   const rd = () => { try { return JSON.parse(localStorage.getItem(KEY) || 'null') || {}; } catch (e) { return {}; } };
-  let S = (() => { const s = rd(); return { on: !!s.on, opt: OPTS[s.opt] ? s.opt : 'A', res: s.res && typeof s.res === 'object' ? s.res : {},
-    groups: s.groups === 3 ? 3 : 2, lvl: s.lvl === 'support' ? 'support' : 'core', xpPages: !!s.xpPages, xpSheet: s.xpSheet !== false,
+  // the short lesson is on in THIS tab only: Group turns it on (#group), Slides opens the full lesson; a reload keeps what the
+  // teacher last picked, and so does the next lesson opened in the same tab from the unit list
+  const ONK = 'awsajShortOn', HASH = location.hash.slice(1).split('&');
+  const askGroup = (HASH.find(x => /^(group|short)(=\d)?$/.test(x)) || ''), askN = +(askGroup.split('=')[1] || 0);
+  const reloaded = (() => { try { return performance.getEntriesByType('navigation')[0].type === 'reload'; } catch (e) { return false; } })();
+  const wasOn = (() => { try { return sessionStorage.getItem(ONK); } catch (e) { return null; } })();
+  const startOn = reloaded && wasOn != null ? wasOn === '1' : askGroup ? true : HASH.includes('slides') || HASH.includes('extra') || HASH.includes('mastery') ? false : wasOn === '1';
+  let S = (() => { const s = rd(); return { on: startOn, opt: OPTS[s.opt] ? s.opt : 'A', res: s.res && typeof s.res === 'object' ? s.res : {},
+    groups: !reloaded && (askN === 2 || askN === 3) ? askN : s.groups === 3 ? 3 : 2, lvl: s.lvl === 'support' ? 'support' : 'core', xpPages: !!s.xpPages, xpSheet: s.xpSheet !== false,
     my: s.my && typeof s.my === 'object' && s.my.grid ? s.my : null, setups: s.setups && typeof s.setups === 'object' ? s.setups : {},
     reached: s.reached && typeof s.reached === 'object' ? s.reached : {},
     print: Object.assign({ slides: true, foldR: true, foldT: true, foldP: true, keys: true, note: true, dbl: false }, s.print || {}) }; })();
-  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } };
+  const save = () => { try { sessionStorage.setItem(ONK, S.on ? '1' : '0'); localStorage.setItem(KEY, JSON.stringify(Object.assign({}, S, { on: undefined }))); } catch (e) { } };
   const resOn = (o, k) => !(S.res[o] && S.res[o][k] === false);
   const G = () => S.groups;
-  const GMIN = () => S.groups === 3 ? 15 : 20;
+  const GMIN = () => S.groups === 3 ? 13 : 20;
 
   // the Extra practice sheet (lessons/player/xpsheet.js): on when this lesson has taught problem types the problem maker can
   // make (its available() answers a promise: ensureXps keeps the answer)
@@ -137,8 +147,8 @@
   /* ------------------------------------------------------------------ the rows: a lesson's parts, for every option
      row = { id, name, kind ('sheet' | 'yday' | 'paper' | 'xp' | 'xps'), keys, teachOnly, min: {2, 3}, idx (slide indexes),
      youdo (You Do number), lesson (the lesson the keys belong to) } */
-  const MIN = { warm: [8, 5], yday: [12, 10], check: [6, 5], learn: [2, 2], ido12: [4, 3], ido3: [4, 3], wedo13: [7, 5], wedo4: [4, 3],
-    youdo1: [4, 3], youdo: [3, 3], exit: [3, 2], flu: [15, 15], xp: [6, 6], xps: [10, 10] };
+  const MIN = { warm: [8, 5], yday: [12, 8], check: [6, 4], learn: [2, 3], ido12: [4, 4], ido3: [4, 3], wedo13: [7, 6], wedo4: [4, 3],
+    youdo1: [4, 3], youdo: [3, 3], exit: [3, 2], flu: [15, 8], xp: [6, 8], xps: [10, 10] };
   const mm = k => ({ 2: MIN[k][0], 3: MIN[k][1] });
   function rowsOf(M, PM) {
     const C = M.C, rows = [];
@@ -180,8 +190,10 @@
       if (look && on('yday') && has('yday')) out.yday = 'review';
       if (opt === 'B' && on('check')) out.check = 'review';
       if (on('home')) rows.filter(r => r.youdo > 1).forEach(r => { out[r.id] = 'home'; });
-      if (g === 3) out.flu = 'practice';
-      if (has('xp') && S.xpPages && on('home')) out.xp = 'home';
+      // 3 groups: the teacher keeps Learn, I Do 1-2 and We Do 1-3; You Do 1, the exit ticket and Extra Practice are done at
+      // the Practice table (no Extra Practice in this lesson: the practice sheet)
+      if (g === 3) { ['youdo:1', 'exit', 'xp'].forEach(id => { if (has(id)) out[id] = 'practice'; }); if (!has('xp')) out.flu = 'practice'; }
+      if (g !== 3 && has('xp') && S.xpPages && on('home')) out.xp = 'home';
       if (S.xpSheet && on('home')) out.xps = 'home';
     } else {                                          // D, 2 groups: teach (with the warm-up), then practice
       if (on('warm3')) out.warm = 'teach';
@@ -231,17 +243,30 @@
     const M = { slug: SLUG, L, list: live(), C: LIVE, lines: {} }, rows = rowsOf(M, null);
     const t = teachPlan(M, rows, gridFor(rows)); KEEP = new Set(t.idx); SEGS = t.segs;
   }
+  // Tim, 25 Dec: with 2 or 3 groups every part stays in the lesson parts, gray when it is outside the plan, and opens with a
+  // tap (extra time: the warm-up, the homework). There Next and Back walk that part; past its end they go back to the plan,
+  // to the slide the teacher left (in a part the plan has begun, such as You Do 2: to the next slide of the plan)
+  let left = -1;
+  const partIdx = c => { const pt = (window.AwsajParts && window.AwsajParts.plan ? window.AwsajParts.plan() : []).find(p => p.idx.includes(c)); return pt ? pt.idx : [c]; };
+  function outside(d) {
+    const c = P.nav.cur(); if (KEEP.has(c)) { left = c; return null; }
+    const pt = partIdx(c), j = pt[pt.indexOf(c) + d]; if (j != null && !KEEP.has(j)) return j;
+    if (left < 0 || pt.some(i => KEEP.has(i))) return null;
+    return left;
+  }
   function apply(jump) {
     compute();
     const on = S.on && KEEP.size > 1;
-    P.skip(on ? (i => !KEEP.has(i)) : null);
+    if (!on) left = -1;
+    P.skip(on ? (i => !KEEP.has(i)) : null, on ? outside : null);
     document.documentElement.classList.toggle('short-on', on);
     if (on && jump !== false && P.nav.mode() === 'slides' && !KEEP.has(P.nav.cur())) P.nav.go(Math.min(...KEEP));
     chip();
     try { window.AwsajAplus && window.AwsajAplus.renderPos && window.AwsajAplus.renderPos(); } catch (e) { }
     try { window.AwsajNav && window.AwsajNav.render && window.AwsajNav.render(); } catch (e) { }
+    try { window.AwsajParts && window.AwsajParts.render && window.AwsajParts.render(); } catch (e) { }
   }
-  const pos = () => { const k = [...KEEP].sort((a, b) => a - b), i = k.indexOf(P.nav.cur()); return (i >= 0 ? i + 1 : '·') + ' / ' + k.length; };
+  const pos = () => { const k = [...KEEP].sort((a, b) => a - b), i = k.indexOf(P.nav.cur()); return i >= 0 ? 'slide ' + (i + 1) + ' / ' + k.length : 'extra slide'; };
   const segOf = i => SEGS.find(s => s.idx.includes(i));
 
   /* ------------------------------------------------------------------ fetching other lessons (and this one, untouched) */
@@ -422,7 +447,9 @@
     }
     rev.min = rev.blocks.reduce((a, b) => a + b.min, 0);
     // Practice
-    const prac = { kind: 'practice', name: 'Practice', blocks: sorted('practice').map(r => block(r, 'practice')) };
+    // with 3 groups the exit ticket comes before Extra Practice: a group that has less time still does it
+    const inOrder = g => { const a = sorted(g); return G() === 3 ? a.sort((p, q) => (p.id === 'xp') - (q.id === 'xp')) : a; };
+    const prac = { kind: 'practice', name: 'Practice', blocks: inOrder('practice').map(r => block(r, 'practice')) };
     if (opt === 'D' && g === 2) prac.blocks.forEach(b => { if (b.row && b.row.youdo) b.min = 0; });
     if (opt === 'D' && g === 2) { const yd = prac.blocks.filter(b => b.row && b.row.youdo); if (yd.length) { const first = prac.blocks.indexOf(yd[0]);
       const merged = { id: 'youdo', name: 'You Do ' + range(yd[0].row.youdo, yd[yd.length - 1].row.youdo), min: rm.youdo || 10, pages: yd.flatMap(b => b.pages), fold: true, sheet: [{ M, keys: yd.flatMap(b => b.row.keys) }] };
@@ -585,7 +612,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
   }
   function chipHtml() {
     const s = segOf(P.nav.cur());
-    return s ? `<span>${s.min} min<small>${esc(s.name)}</small></span>` : '<span>Short<small>lesson</small></span>';
+    return s ? `<span>${s.min} min<small>${esc(s.name)}</small></span>` : '<span>Group<small>lesson</small></span>';
   }
   function chip() {
     furniture();
@@ -603,7 +630,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
     let mins = '';
     if (k === 'M') mins = S.my && S.my.name ? 'Now: ' + S.my.name : 'Your own grid';
     else if (k === 'D' && g === 2) mins = 'Teach 20, then Practice: ' + O.res(2).filter(r => r[2]).map(r => r[1].replace(/ \(.*\)$/, '') + ' ' + r[2]).join(' · ');
-    else mins = 'Review: ' + O.res(g).filter(r => r[2]).map(r => r[1].replace(/ \(.*\)$/, '').replace(/^Get ready: .*/, 'Get ready') + ' ' + r[2]).join(' · ') + ' · then Teach ' + GMIN() + (g === 3 ? ' · Practice 15' : '');
+    else mins = 'Review: ' + O.res(g).filter(r => r[2]).map(r => r[1].replace(/ \(.*\)$/, '').replace(/^Get ready: .*/, 'Get ready') + ' ' + r[2]).join(' · ') + ' · then Teach ' + GMIN() + (g === 3 ? ' · Practice ' + GMIN() : '');
     return `<button type="button" class="sho${on ? ' on' : ''}" data-opt="${k}" aria-pressed="${on}"><span class="oh"><span class="l">${k === 'M' ? LU('check') : k}</span><b>${esc(O.name)}</b></span>${O.tag ? `<span class="tg">${O.tag}</span>` : ''}` +
       `<p>${esc(k === 'D' && g === 3 ? O.line3 : O.line)}</p><div class="mn">${esc(mins)}</div>${O.note && !(k === 'D' && g === 3) ? `<div class="nt">${esc(O.note)}</div>` : ''}</button>`;
   }
@@ -615,7 +642,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
         part.slides.map((s, k) => `<button type="button" class="shit" data-go="${s.idx}">${thumb(s.html, s.M.url, 150)}<b>${k + 1} · ${esc(s.name)}</b><span>${s.seg ? esc(s.seg.name) + ' · ' + s.seg.min + ' min' : ''}</span></button>`).join('') + '</div></div>';
     }
     const who = part.kind === 'review' ? 'The instructional assistant at a table (folded pages), or the teacher'
-      : pl.groups === 3 && !part.blocks.some(b => !b.paper) ? 'On their own: Get it, Answer, Check. Nothing new here.' : 'Today\'s practice, after the teaching';
+      : pl.groups === 3 ? (part.blocks.some(b => !b.paper) ? 'On their own, after the teaching. A group not taught yet does yesterday\'s Mastery Practice.' : 'On their own: Get it, Answer, Check. Nothing new here.') : 'Today\'s practice, after the teaching';
     let h = `<div class="shpart ${part.kind}" data-part="${part.kind}"><b>${esc(part.name)} · ${part.min} min</b><small>${who}</small>`;
     part.blocks.forEach(b => {
       h += `<div class="shblk">${esc(b.name)}${b.min ? ' · ' + b.min + ' min' : ''}${b.sub ? ' · <span style="font-weight:400">' + esc(b.sub) + '</span>' : ''}</div>`;
@@ -681,14 +708,14 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
     h += `<div class="shtop"><div><h3>On the board</h3><div class="shsw" role="group" aria-label="On the board"><button type="button" data-on="1" class="${S.on ? 'on' : ''}">Short lesson<small>${KEEP.size} slides · ${SEGS.map(s => s.min).join(' + ')} minutes</small></button>` +
       `<button type="button" data-on="0" class="all${S.on ? '' : ' on'}">Show all<small>the full lesson · ${total} slides</small></button></div></div>` +
       `<div><h3>Groups</h3><div class="shsw" role="group" aria-label="Groups"><button type="button" data-groups="2" class="${g === 2 ? 'on' : ''}" aria-pressed="${g === 2}">2 groups<small>2 parts · 20 min each</small></button>` +
-      `<button type="button" data-groups="3" class="${g === 3 ? 'on' : ''}" aria-pressed="${g === 3}">3 groups<small>3 parts · 15 min each</small></button></div></div></div>`;
+      `<button type="button" data-groups="3" class="${g === 3 ? 'on' : ''}" aria-pressed="${g === 3}">3 groups<small>3 parts · 13 min each</small></button></div></div></div>`;
     h += `<h3>Setup · saved on this device</h3><div class="shopts" role="radiogroup" aria-label="Setup">${Object.keys(OPTS).map(optCard).join('')}</div>`;
     const res = OPTS[S.opt].res(g);
     if (res.length) h += `<h3>In option ${S.opt} · switch off what you do not need</h3><div class="shres">${res.map(([k, t, m]) => `<label><input type="checkbox" data-res="${k}" ${resOn(S.opt, k) ? 'checked' : ''}><span>${esc(t)}${m ? ' · ' + m + ' min' : ''}</span></label>`).join('')}</div>`;
     h += `<div id="shDyn"><div class="shnote">Getting the slides ready…</div></div>`;
     h += `<h3>Papers</h3><div class="shpap"><span class="shseg" role="group" aria-label="Paper level"><button type="button" data-lvl="core" class="${S.lvl === 'core' ? 'on' : ''}" aria-pressed="${S.lvl === 'core'}">Core</button><button type="button" data-lvl="support" class="${S.lvl === 'support' ? 'on' : ''}" aria-pressed="${S.lvl === 'support'}">Support</button></span>` +
       `<small>The warm-up and homework papers${xpsOn() ? ' and the Extra practice sheet' : ''}.</small>` +
-      (S.opt !== 'M' && !(S.opt === 'D' && g === 2) ? `<span class="shres"><label><input type="checkbox" data-xpp="1" ${S.xpPages ? 'checked' : ''}><span>Extra Practice pages go home</span></label>` +
+      (S.opt !== 'M' && !(S.opt === 'D' && g === 2) ? `<span class="shres">${g === 3 ? '' : `<label><input type="checkbox" data-xpp="1" ${S.xpPages ? 'checked' : ''}><span>Extra Practice pages go home</span></label>`}` +
         (xpsOn() ? `<label><input type="checkbox" data-xps="1" ${S.xpSheet ? 'checked' : ''}><span>Extra practice sheet goes home</span></label>` : '') + '</span>' : '') + '</div>';
     h += `<div class="shf"><button type="button" class="go" data-start="1">${LU('play')} Start the short lesson</button><button type="button" class="rv" data-review="1">${LU('presentation')} Show the ${S.opt === 'D' && g === 2 ? 'practice' : 'review'} on the board</button>` +
       `<button type="button" class="pr" data-print="1">${LU('printer')} Print the short set + homework</button><small>Saved on this device. Show all brings back the full lesson.</small></div></div></div>`;
@@ -699,12 +726,52 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
     if (!pl) { el.innerHTML = '<div class="shnote">This lesson could not be read again. Check the connection and open Short lesson again.</div>'; return; }
     VPI = [];
     el.innerHTML = (S.opt === 'M' ? gridHtml(pl) : '') +
-      `<h3>Today's plan${pl.groups === 3 ? ' · rotate every 15 minutes' : ''}</h3><div class="shplan${pl.parts.length > 2 ? ' g3' : ''}" id="shPlan">${pl.parts.map(p => partHtml(p, pl)).join('')}</div>` + homeHtml(pl);
+      `<h3>Today's plan${pl.groups === 3 ? ' · rotate every 13 minutes' : ''}</h3><div class="shplan${pl.parts.length > 2 ? ' g3' : ''}" id="shPlan">${pl.parts.map(p => partHtml(p, pl)).join('')}</div>` + homeHtml(pl);
     box.scrollTop = keepScroll;
   }
   function open() { furniture(); compute(); box.classList.add('open'); render(); ensureXps().then(ok => { if (ok && box.classList.contains('open')) { apply(false); render(); } }); }
   function close() { if (box) box.classList.remove('open'); }
-  function setOn(on) { S.on = !!on; save(); apply(); }
+  function setOn(on) { S.on = !!on; save(); whoClose(); apply(); }
+  // slides students do at the Practice table (3 groups: You Do 1, the exit ticket), for the parts row's "Working alone"
+  function alone() { const rows = rowsOf({ slug: SLUG, L, list: live(), C: LIVE, lines: {} }, null), g = gridFor(rows); return rows.filter(r => g[r.id] === 'practice').flatMap(r => r.idx); }
+  // Who does what: the 45 minutes, turn by turn, for the number of groups that is picked. Teach + Practice and My setup have a
+  // plan of their own: the set-up page shows it
+  function whoHtml() {
+    const g = G(), xp = LIVE.xp.length > 0, more = xp ? 'Extra Practice' : 'the practice sheet', you = S => `<td class="w-you"><b>With you</b>${S}</td>`, own = (b, s) => `<td class="w-own"><b>${b}</b>${s}</td>`;
+    const teach = segs => segs.map(s => esc(s.name.replace('Exit ticket', 'Exit'))).join(', '), T = SEGS.filter(s => s.name !== 'Exit ticket'), youDo2 = LIVE.youdo.length > 1;
+    const rev = { B: 'Warm-up, Check, then 2 Get ready problems', C: 'Warm-up, yesterday\'s You Do, 1 Get ready problem' }[S.opt] || 'Warm-up, then yesterday\'s You Do';
+    const row = (n, who, cells) => `<tr><th scope="row">Group ${n}<small>${who}</small></th>${cells}</tr>`;
+    const body = g === 2
+      ? `<tr><th></th><th>5 min</th><th>17 min</th><th>20 min</th></tr>` +
+        row(1, 'needs more help', `<td class="w-all" rowspan="2"><b>All together</b>Warm-up</td>` + you(teach(T)) + own('On their own', `Exit ticket, ${youDo2 ? 'You Do 2, ' : ''}then ${more}`)) +
+        row(2, 'works well alone', own('On their own', 'Yesterday\'s Mastery Practice, back page') + you(teach(T) + ', then the exit ticket'))
+      : `<tr><th></th><th>13 min</th><th>13 min</th><th>13 min</th></tr>` +
+        row('A', 'needs the most help', you(teach(T)) + own('Practice today', `You Do 1, exit ticket, then ${more}`) + own('Review', rev)) +
+        row('B', '', own('Review', rev) + you(teach(T)) + own('Practice today', `You Do 1, exit ticket, then ${more}`)) +
+        row('C', 'works well alone', own('Review', rev) + own('Mastery', 'Yesterday\'s Mastery Practice, back page') + you(teach(T) + '. Exit ticket at the end'));
+    return `<div class="wh-h"><b>Who does what: ${g} groups</b><button type="button" class="wh-x" data-whx="1">Close</button></div><table>${body}</table>` +
+      `<p><span class="wh-k"><i class="y"></i>With you</span><span class="wh-k"><i></i>On their own, or with the instructional assistant</span></p>` +
+      `<p>${g === 2 ? 'Fits in 45 minutes, with 3 minutes for moving.' : 'Fits in 45 minutes, with 2 minutes for moving each time. No whole-class start. Group C does You Do 1 the next day.'} Minutes are a guide.</p>`;
+  }
+  let whoAt = null;
+  function whoClose() { const w = $('#shWho'); if (w) w.remove(); if (whoAt) whoAt.removeAttribute('aria-expanded'); whoAt = null; const b = $('#partbar [data-who]'); if (b) b.removeAttribute('aria-expanded'); }
+  function who(btn) {
+    if ($('#shWho')) return whoClose();
+    if (S.opt === 'D' || S.opt === 'M') return open();
+    const w = document.createElement('div'); w.id = 'shWho'; w.setAttribute('role', 'dialog'); w.setAttribute('aria-label', 'Who does what'); w.innerHTML = whoHtml(); document.body.appendChild(w);
+    const r = btn.getBoundingClientRect(), z = w.getBoundingClientRect().width / w.offsetWidth || 1;
+    w.style.left = Math.max(8, Math.min(innerWidth - w.offsetWidth * z - 12, r.right - w.offsetWidth * z)) / z + 'px'; w.style.top = (r.bottom + 8) / z + 'px';
+    whoAt = btn; btn.setAttribute('aria-expanded', 'true'); $('[data-whx]', w).focus({ preventScroll: true });
+  }
+  addEventListener('pointerdown', e => { const w = $('#shWho'); if (w && !w.contains(e.target) && !e.target.closest('[data-who]')) whoClose(); }, true);
+  addEventListener('click', e => { if (e.target.closest && e.target.closest('[data-whx]')) whoClose(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && $('#shWho')) { e.stopPropagation(); whoClose(); } }, true);
+  // the Group lesson, from its button: the short lesson on the board, from its first slide
+  // (pressed inside the lesson, the teacher stays on the slide they are on when the plan has it)
+  function start(n) {
+    const was = S.on, c = P.nav.cur(); if (n) setGroups(n); close(); S.on = true; save(); whoClose(); apply(false); if (P.nav.mode() !== 'slides') P.setMode('slides');
+    if (KEEP.has(c)) left = c; else if (!was && KEEP.size) P.nav.go(Math.min(...KEEP));
+  }
   function setOpt(k) {
     if (!OPTS[k]) return;
     if (k === 'M' && !S.my) S.my = { name: '', grid: preset(S.opt === 'M' ? 'A' : S.opt, G(), liveRows()) };
@@ -716,7 +783,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
   function setGroups(n) {
     n = n === 3 ? 3 : 2; S.groups = n; save(); apply(false);
     const T = window.AwsajStationTimer;
-    try { if (T && !T.state().run) { const o = T.opts(), want = n === 3 ? 15 : 20; if (o.groups !== n) T.setOpt('groups', n); if (T.opts().min !== want) T.setOpt('min', want); } } catch (e) { }
+    try { if (T && !T.state().run) { const o = T.opts(), want = n === 3 ? 13 : 20; if (o.groups !== n) T.setOpt('groups', n); if (T.opts().min !== want) T.setOpt('min', want); } } catch (e) { }
   }
   // My setup: one tick per row; a teaching part never goes home; no tick = skip today
   function setCell(id, col) {
@@ -751,7 +818,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
     if (b.dataset.savesetup) { const n = ($('#shName') || {}).value; if (saveSetup(n)) { toast('Saved: ' + n.trim()); render(); } else toast('Write a name first.'); return; }
     if (b.dataset.go != null) { close(); if (!S.on) setOn(true); if (P.nav.mode() !== 'slides') P.setMode('slides'); P.nav.go(+b.dataset.go); return; }
     if (b.dataset.rv != null) return openView(VPI[+b.dataset.rv]);
-    if (b.dataset.start) { close(); setOn(true); if (P.nav.mode() !== 'slides') P.setMode('slides'); P.nav.go(Math.min(...KEEP)); return; }
+    if (b.dataset.start) return start();
     if (b.dataset.review) return openView(null);
     if (b.dataset.print) { close(); menuFlag = 1; try { window.AwsajNav && window.AwsajNav.openPrint ? window.AwsajNav.openPrint() : print('stu'); } catch (er) { print('stu'); } return; }
   }
@@ -803,11 +870,11 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
     const g = G(), name = S.opt === 'M' ? 'My setup' + (S.my && S.my.name ? ': ' + S.my.name : '') : S.opt + ' ' + OPTS[S.opt].name;
     const pl = PLAN && planFor === planKey() ? PLAN : null;
     const usesYday = pl ? !!(pl.grid.yday && pl.prev) : (S.opt === 'A' || S.opt === 'C' || (S.opt === 'D' && g === 3));
-    const prac = pl ? !!pl.grid.flu : g === 3;
-    const stu = ['Lesson sheet (labeled)', usesYday && 'yesterday\'s practice page', prac && 'practice sheet', 'homework paper', S.xpPages && 'Extra Practice pages', xpsOn() && S.xpSheet && 'Extra practice sheet'].filter(Boolean).join(', ');
+    const prac = pl ? !!pl.prac.blocks.length && g === 3 : g === 3, flu = pl ? !!pl.grid.flu : false, xpIn = pl ? !!pl.grid.xp : g === 3 || S.xpPages;
+    const stu = ['Lesson sheet (labeled)', usesYday && 'yesterday\'s practice page', flu && 'practice sheet', 'homework paper', xpIn && 'Extra Practice pages', xpsOn() && S.xpSheet && 'Extra practice sheet'].filter(Boolean).join(', ');
     return `<div class="pm-dd on" style="cursor:default"><span class="ic">${LU('clock')}</span><span><b>Short lesson · ${esc(name)} · ${g} groups</b><small>One packet: the lesson's own pages, each problem labeled Review, Teach, Practice or Homework</small></span></div>` +
       `<button class="pp-go" data-shortgo="stu">${LU('printer')} Student packet · 1 per student<small>${esc(stu)}</small></button>` +
-      (S.opt !== 'M' && !(S.opt === 'D' && g === 2) ? r('xpPages', 'plus', 'Extra Practice pages', 'In the packet, labeled Homework', S.xpPages) : '') +
+      (S.opt !== 'M' && g !== 3 && S.opt !== 'D' ? r('xpPages', 'plus', 'Extra Practice pages', 'In the packet, labeled Homework', S.xpPages) : '') +
       (xpsOn() && S.opt !== 'M' ? r('xpSheet', 'sparkles', 'Extra practice sheet', 'In the packet, labeled Homework', S.xpSheet) : '') +
       r('dbl', 'copy', 'Double-sided', 'Each paper starts on a new sheet', S.print.dbl) +
       `<button class="pp-go" data-shortgo="adult">${LU('printer')} Adult set · 1 copy<small>Teaching slides, folded pages, answer cards and keys, the homework note</small></button>` +
@@ -815,7 +882,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
       r('foldR', 'book-open', 'Folded pages: Review', 'Several problems on a page, the models face the students', S.print.foldR) +
       r('foldT', 'book-open', 'Folded pages: Teach', 'For a lesson without the board: 3 pages in teaching order', S.print.foldT) +
       (prac ? r('foldP', 'book-open', 'Folded card: Practice', 'How to run the Practice table', S.print.foldP) : '') +
-      r('keys', 'check', 'Answer cards and keys', 'Warm-up key, fluency answer card, homework key', S.print.keys) +
+      r('keys', 'check', 'Answer cards and keys', flu ? 'Warm-up key, fluency answer card, homework key' : 'The homework key', S.print.keys) +
       r('note', 'house', 'Homework note', 'Half a page: what goes home, what to say, what comes back', S.print.note) +
       `<button class="pm-build" data-shortset="1">${LU('settings')}<span><b>Change the short lesson</b><small>Groups, option, My setup, Show all</small></span></button>` +
       `<div class="pp-more" style="margin:8px 0 2px">The full lesson:</div>`;
@@ -839,7 +906,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
   }
 
   /* ------------------------------------------------------------------ start */
-  window.AwsajShort = { on: () => !!(S.on && KEEP.size > 1), open, close, setOn, setOpt, setGroups, groups: G, opt: () => S.opt, pos, plan: () => getPlan(),
+  window.AwsajShort = { on: () => !!(S.on && KEEP.size > 1), open, close, setOn, start, who, alone, groupMin: GMIN, min: MIN, setOpt, setGroups, groups: G, opt: () => S.opt, pos, plan: () => getPlan(),
     grid: () => getPlan().then(p => p && p.grid), setCell, saveSetup, useSetup, setups: () => Object.keys(S.setups), setReached,
     homework: () => getPlan().then(p => p && homework(p)), printRows, setPrint, print, menu, keep: () => [...KEEP].sort((a, b) => a - b), segs: () => SEGS,
     // the Extra practice sheet (xpsheet.js): loads it and finds out if this lesson has one
@@ -848,7 +915,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
   // the chip follows the slide; A+ builds its bar a moment later
   let tries = 0;
   (function wait() { if ($('#apNav') || $('#navPrint') || ++tries > 40) { apply(false); } else setTimeout(wait, 150); })();
-  const mo = new MutationObserver(() => { if (S.on) chip(); });
+  const mo = new MutationObserver(() => { if (S.on) { const c = P.nav.cur(); if (KEEP.has(c)) left = c; chip(); } });
   P.slides.forEach(s => mo.observe(s, { attributes: true, attributeFilter: ['class'] }));
-  if (/(^#|&)short\b/.test(location.hash)) setTimeout(open, 600);
+  if (askGroup && startOn) { save(); setTimeout(() => { if (P.nav.mode() !== 'slides') P.setMode('slides'); if (askN) setGroups(askN); }, 0); }   // #slides&group=3; an old group.html link comes in as #short
 })();
