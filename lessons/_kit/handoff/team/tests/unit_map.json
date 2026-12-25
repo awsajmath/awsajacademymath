@@ -2139,8 +2139,7 @@
    ],
    "flows_into": [
     "G4.G.2"
-   ],
-   "retired": "All Kindergarten content (K.G.A.1); its 2 Grade 1 lessons joined Shape (G1.G.1)."
+   ]
   },
   {
    "id": "G1.G.4",
@@ -3002,6 +3001,10 @@
    "pacing_unit": "Operations & Algebraic Thinking (W05-W15)",
    "domain_exam": "Operations & Algebraic Thinking test, W15",
    "exam_items": [
+    "NBT Q9: Vertical column: multiple of 10 x 1-digit (40x3, 70x6) [write under bar]",
+    "NBT Q10: Horizontal: multiple of 10 x 1-digit (80x2, 60x5, 30x9, 90x4) [fill blank]",
+    "NBT Q11: Word problem: 1-digit x multiple of 10 (7 books x 40 pages) [answer + label]",
+    "NBT Q12: Word problem: 1-digit x multiple of 10 (6 times x 30 yards) [answer + label]",
     "OA Q1: Write a multiplication equation for a repeated addition expression (4+4+4+4+4; 8 sevens) [write equation]",
     "OA Q2: Write a multiplication expression for a picture of equal groups (4 groups of 3 cubes) [write expression]",
     "OA Q3: How many groups of 6 can be made from 30 items (picture) [write number]",
@@ -3033,7 +3036,7 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W07",
+    "W11",
     "W13"
    ],
    "other_weeks": [],
@@ -3063,10 +3066,6 @@
    "pacing_unit": "Operations & Algebraic Thinking (W05-W15)",
    "domain_exam": "Operations & Algebraic Thinking test, W15",
    "exam_items": [
-    "NBT Q9: Vertical column: multiple of 10 x 1-digit (40x3, 70x6) [write under bar]",
-    "NBT Q10: Horizontal: multiple of 10 x 1-digit (80x2, 60x5, 30x9, 90x4) [fill blank]",
-    "NBT Q11: Word problem: 1-digit x multiple of 10 (7 books x 40 pages) [answer + label]",
-    "NBT Q12: Word problem: 1-digit x multiple of 10 (6 times x 30 yards) [answer + label]",
     "OA Q5: Multiplication word problem (8 rows of 4 seeds) -- NOTE key shows 5, error; correct 32 [answer + label]",
     "OA Q6: Find the unknown in any position: 3 x __ = 18; __ / 7 = 10; __ / 9 = 5 [fill blank]",
     "OA Q11: Two-step word problem: subtract then divide equally (44-16)/4 [answer + label]"
@@ -5370,8 +5369,7 @@
     "G4.MD.2",
     "G4.NBT.2"
    ],
-   "flows_into": [],
-   "retired": "Folded: The mean joined Area, Perimeter and Volume (G5.MD.2); the line graph lessons joined Shape (G5.G.1)."
+   "flows_into": []
   },
   {
    "id": "G5.MD.4",

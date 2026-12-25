@@ -16,6 +16,8 @@
    Grade 3 (Standard, Priority) meets equal groups and the x symbol before times 10 and related facts, and 4 before 8,
    Grade 4 (Standard, Priority) learns turns, degrees and measuring before it draws angles. No lesson is dropped; review
    copies make room. Grade 3 and 4 Essential change with their must-teach lists.
+4. Must-teach list for Grade 3 Essential (Tim's card, "Yes, use this list"): 11 first steps come back from Standard, 7 later
+   ones go, 7 move. Base Ten gets its strand and unit tests, and a unit's tests come before its first lesson.
 Safe to run again. even_pacing.py must not be run after it: it would trim the 4 lessons again.
 """
 import base64, copy, gzip, json, os, sys
@@ -114,6 +116,46 @@ ORDER = {
 LATER = ['Bonds to 10', 'Add by making 10']
 
 
+# Must-teach lists: {grade: {week: steps in order}} for Essential. A step the week list names but Essential does not have
+# yet is copied from Standard. OUT = the lessons Tim agreed to take off.
+TWO = 'Two-step word problems with the four operations'
+MUST = {
+    'G3': {
+        'W01': ['Round to the nearest 10', 'Round to the nearest 100'],
+        'W02': [(STRAND, 'G3.NBT.2'), (PRE, 'G3.NBT.2'), 'Add two 3-digit numbers - one exchange', 'Add two 3-digit numbers - more than one exchange'],
+        'W03': ['Subtract two 3-digit numbers - one exchange', 'Subtract two 3-digit numbers - more than one exchange',
+                'Solve addition and subtraction word problems within 1,000 using bar models', (POST, 'G3.NBT.2')],
+        'W04': [(STRAND, 'G3.OA.1'), (PRE, 'G3.OA.1'), 'Multiplication - equal groups', 'Introduce the multiplication symbol'],
+        'W05': ['Make equal groups – grouping', 'Make equal groups – sharing', 'Link multiplication and division'],
+        'W06': ['The 5 and 10 times-tables', 'Multiply by 10'],
+        'W07': ['The 4 times-table', 'The 8 times-table', 'The 2, 4 and 8 times-tables'],
+        'W10': ['9 times-table and division facts', 'Multiply and divide by 7', '7 times-table and division facts',
+                'Related facts - multiplication and division'],
+        'W11': [(POST, 'G3.OA.1'), (STRAND, 'G3.OA.4'), (PRE, 'G3.OA.4'),
+                'Properties of multiplication: commutative, identity and distributive'],
+        'W12': ['One-step multiplication and division word problems'],
+        'W13': [TWO],
+        'W14': ['Calculate with money (riyals and dirhams)'],
+        'W15': ['Patterns on the multiplication table', EXAM],
+        'W16': [EXAM, (STRAND, 'G3.NF.1'), (PRE, 'G3.NF.1'), 'Understand the denominators of unit fractions',
+                'Understand the numerators of non-unit fractions'],
+        'W17': ['Understand the whole', 'Compare and order unit fractions', 'Fractions on a number line'],
+        'W18': ['Compare and order non-unit fractions', 'Equivalent fractions as bar models', 'Equivalent fractions on a number line'],
+        'W23': ['Perimeter of a rectangle', 'Measure mass in kilograms and grams', 'Measure capacity and volume in liters and milliliters',
+                'Measure and estimate mass and liquid volume (g, kg, ml, l)'],
+        'W27': ['Hours and minutes - use start and end times'],
+        'W36': [],
+        'W38': [],
+    },
+}
+OUT = {
+    # the site gives no unit tests to a unit with fewer than 3 lessons on a pacing, so its test days go too
+    'G3': [(PRE, 'G3.OA.2'), (POST, 'G3.OA.2'), (STRAND, 'G3.NBT.1'), (PRE, 'G3.NBT.1'), (POST, 'G3.NBT.1'),
+           'Round to the nearest 10, 100 or 1,000', 'Factor pairs', '(R) Factor pairs', 'Divide a 2-digit number by a 1-digit number (1)',
+           'Find the rule in an input-output table', 'Understand improper fractions', 'Use scales', 'Convert to the 24 hour clock'],
+}
+
+
 def tag(s):
     if s.get('f') == 'test': return (s.get('k'), s.get('u'))
     if s.get('f') == 'exam': return EXAM
@@ -143,6 +185,34 @@ def first_steps_first(P, log):
                 log.append(f'{g} {tr} {wk}: review copy "{s["n"]}" makes room')
 
 
+def must_teach(P, log):
+    for g, plan in MUST.items():
+        W = {w['wk']: w for w in P['grades'][g]['weeks']}
+        if all([tag(s) for s in W[wk]['t']['essential'].get('st', [])] == v for wk, v in plan.items()): continue
+        pool, std = {}, {}
+        for wk in plan:
+            for s in W[wk]['t']['essential'].get('st', []): pool.setdefault(tag(s), []).append((wk, s))
+        for w in P['grades'][g]['weeks']:
+            for s in w['t']['standard'].get('st', []): std.setdefault(tag(s), s)
+        for wk, v in plan.items():
+            st = []
+            for x in v:
+                left = pool.get(x)
+                if left:
+                    own = next((i for i, (w0, _) in enumerate(left) if w0 == wk), None)
+                    assert own is not None or x != EXAM, (g, wk, 'an exam does not move')
+                    st.append(left.pop(own or 0)[1])
+                else:
+                    st.append(copy.deepcopy(std[x])); log.append(f'{g} essential {wk}: + "{std[x]["n"]}"')
+            n = L.days(P, wk) - len(st); assert n >= 0, (g, wk, 'too many days')
+            t = W[wk]['t']['essential']; t['st'] = st; t['sup'] = n
+            log.append(f'{g} essential {wk}: ' + ' | '.join(s['n'] for s in st) + f' (+{n} support)')
+        for x, left in pool.items():
+            for wk, s in left:
+                assert x in OUT[g], ('a lesson would be dropped', g, wk, x)
+                log.append(f'{g} essential {wk}: - "{s["n"]}"')
+
+
 def not_a_review(P, log):
     for g, G in P['grades'].items():
         for tr in L.TRACKS:
@@ -159,7 +229,7 @@ def main():
     dry = '--dry' in sys.argv
     text = open(L.SITE, encoding='utf-8').read(); m, D = L.load_site(text)
     log = []; P = D['PACING']
-    g1_essential(P, log); first_steps_first(P, log); not_a_review(P, log)
+    g1_essential(P, log); first_steps_first(P, log); must_teach(P, log); not_a_review(P, log)
     print(len(log), 'changes'); print('\n'.join('  ' + x for x in log))
     if dry or not log: return
     Pj = json.load(open(L.PJ, encoding='utf-8'))
