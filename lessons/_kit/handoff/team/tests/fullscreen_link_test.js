@@ -225,12 +225,12 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
     ok(s3.t === 'tool' && s3.st === 'all' && s3.q === 'ruler', `feedback: the new tab keeps the filters (${JSON.stringify(s3)})`);
     await f3.c.close(); await ctx.close();
   }
-  // a lesson's Group page: retired (Tim, 12 Dec), group.html opens the lesson's Short lesson (index.html#short)
+  // a lesson's Group page: retired (Tim, 12 Dec), group.html opens the Group lesson (index.html#short)
   {
     const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage();
     await p.goto(`${B}/lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/group.html`);
-    await p.waitForFunction(() => /index\.html#short$/.test(location.href) && window.AwsajShort && document.querySelector('#shBox.open'), null, { timeout: 20000 }).catch(() => { });
-    ok(await p.evaluate(() => /index\.html#short$/.test(location.href) && !!document.querySelector('#shBox.open')), 'group page: it opens the lesson with the Short lesson panel open');
+    await p.waitForFunction(() => /index\.html#short$/.test(location.href) && window.AwsajShort && AwsajShort.on(), null, { timeout: 20000 }).catch(() => { });
+    ok(await p.evaluate(() => /index\.html#short$/.test(location.href) && AwsajShort.on() && !document.querySelector('#shBox.open')), 'group page: it opens the Group lesson');
     await ctx.close();
   }
   // a tool page (the Regenerate demo): the type, example, version code and view

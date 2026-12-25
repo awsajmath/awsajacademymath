@@ -58,7 +58,7 @@ async function lesson(b, l) {
   // each with its own teacher note; Show answer writes the answer in the problem
   const gaps = await p.evaluate(async M => {
     const sl = ms => new Promise(r => setTimeout(r, ms)), q = () => (AwsajPlayer.nav.sheetQ() || {}).q, bad = [];
-    const part = [...document.querySelectorAll('#partbar .pb-name')].find(x => /Mastery/.test(x.textContent)); if (!part) return ['no Mastery part in the top bar'];
+    const part = [...document.querySelectorAll('#partbar .pb-name')].find(x => /Mastery|On my own/.test(x.textContent)); if (!part) return ['no Mastery part in the top bar'];
     part.click(); await sl(500); let n = 0;
     const want = M.types.flatMap((t, i) => ['mchart-' + (i + 1)].concat(t.finish.concat(t.own).map(() => 'mastery-' + (++n)))).concat(M.exit.map(() => 'mastery-' + (++n)));
     for (let i = 0; i < want.length; i++) {

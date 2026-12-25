@@ -82,7 +82,7 @@ async function desktop(b, g) {
       ok(!R.rows.some(r => /domain exam|^MAP\b/i.test(r.title)), `${L}: no domain exam or MAP rows`);
       const badL = R.rows.flatMap(r => r.hrefs).filter(h => !/^https:/.test(h) && !fileOk(h));
       ok(!badL.length, `${L}: every lesson button links to a real file (${badL.slice(0, 3).join(', ')})`);
-      ok(R.rows.every(r => r.none || (r.hrefs.some(h => /#slides$/.test(h)) && r.hrefs.some(h => /#print$/.test(h)) && r.hrefs.some(h => /group\.html$/.test(h)) && r.hw)), `${L}: rows keep Slides / Print / HW / Group`);
+      ok(R.rows.every(r => r.none || (r.hrefs.some(h => /#slides$/.test(h)) && r.hrefs.some(h => /#print$/.test(h)) && r.hrefs.some(h => /#slides&group$/.test(h)) && r.hw)), `${L}: rows keep Slides / Print / HW / Group`);
       ok(R.rows.every(r => r.h < 70), `${L}: one line for each lesson (tallest ${Math.max(...R.rows.map(r => r.h))})`);
       ok(R.rows.every(r => r.big === r.now), `${L}: this week's lessons are big, the rest one line`);
       ok(!/\btests?\b/i.test(R.text), `${L}: says "assessment", never "test" (${(R.text.match(/.{20}\btests?\b.{20}/i) || [''])[0]})`);

@@ -128,7 +128,7 @@
             h(React.Fragment, null, h("div", { className: "sx-mats" }, h(Btn, { k: "slides", label: "Slides", href: L.path + "#slides", pri: true }), h(Btn, { k: "sheet", label: "Sheet", href: L.path + "#sheet" }), h(Btn, { k: "print", label: "Print", href: L.path + "#print" })),
               h("p", { className: "sx-k" }, "Script"), h(Say, { lines: lessonSay }), h("p", { className: "sx-k" }, "Routine"), h(Rt, { steps: lessonRt }))),
           card("S", "Instructional assistant", P ? P.title : "Small group instruction", P ? "Taught before today. Practice only, nothing new." : "The first lesson: no lesson before it. Practice today's warm-up.",
-            h(React.Fragment, null, h("div", { className: "sx-mats" }, h(Btn, { k: "group", label: "Group page", href: P ? P.path + "group.html" : "", pri: true }), h(Btn, { k: "pslides", label: "Slides", href: P ? P.path + "#slides" : "" }), h(Btn, { k: "pprint", label: "Print", href: P ? P.path + "#print" : "" })),
+            h(React.Fragment, null, h("div", { className: "sx-mats" }, h(Btn, { k: "group", label: "Group lesson", href: P ? P.path + "#slides&group" : "", pri: true }), h(Btn, { k: "pslides", label: "Slides", href: P ? P.path + "#slides" : "" }), h(Btn, { k: "pprint", label: "Print", href: P ? P.path + "#print" : "" })),
               h("p", { className: "sx-k" }, "Script (the guide's SAY lines)"), h(Say, { lines: smallSay }), h("p", { className: "sx-k" }, "Routine"), h(Rt, { steps: smallRt }))),
           card("I", "On their own", W.label, W.sub,
             h(React.Fragment, null,
