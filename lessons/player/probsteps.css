@@ -471,3 +471,4 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-short .ps-ctight .ps-card:not(.ps-cnow) .ps-cm:has(+ .ps-cm){margin-right:.9em}
 .ps-short .ps-cbn{font-size:1.3em;font-weight:700;white-space:nowrap}
 .ps-short .ps-cards .ps-cbn b:not(.ps-r-res){color:inherit!important}
+.ps-short .ps-ctight .ps-card:not(.ps-cnow) .ps-cw:has(.ps-cbn):not(:last-child)::after{content:". "}
