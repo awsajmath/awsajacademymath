@@ -104329,5 +104329,222 @@
 ],
 "why": "The same 2 parts and whole make 2 addition facts and 2 subtraction facts."
 }
+},
+"37d5c0fcf640": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Order numbers to 1,000</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Order from smallest to greatest.</div><div class=\"pvis\"><svg data-wp=\"2\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-56 0 609 162\" width=\"609\" height=\"162\" style=\"min-height:0 !important;width:405.2px;height:107.8px;min-height:0 !important;max-width:none !important;max-height:none !important;margin-left:auto !important;margin-right:auto !important;\"><rect x=\"34\" y=\"3\" width=\"172\" height=\"30\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"120.0\" y=\"24\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">Hundreds</text><rect x=\"206\" y=\"3\" width=\"172\" height=\"30\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"292.0\" y=\"24\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">Tens</text><rect x=\"378\" y=\"3\" width=\"172\" height=\"30\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"464.0\" y=\"24\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">Ones</text><rect x=\"34\" y=\"33\" width=\"172\" height=\"42\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"120.0\" cy=\"54\" r=\"13\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"120.0\" y=\"57.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"12\" fill=\"white\" text-anchor=\"middle\">100</text><rect x=\"206\" y=\"33\" width=\"172\" height=\"42\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"277.0\" cy=\"54\" r=\"13\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"277.0\" y=\"58.4\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"12.3\" fill=\"#222\" text-anchor=\"middle\">10</text><circle cx=\"307.0\" cy=\"54\" r=\"13\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"307.0\" y=\"58.4\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"12.3\" fill=\"#222\" text-anchor=\"middle\">10</text><rect x=\"378\" y=\"33\" width=\"172\" height=\"42\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"449.0\" cy=\"54\" r=\"13\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"449.0\" y=\"58.4\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"12.3\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"479.0\" cy=\"54\" r=\"13\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"479.0\" y=\"58.4\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"12.3\" fill=\"white\" text-anchor=\"middle\">1</text><text x=\"26\" y=\"64.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"end\">122</text><rect x=\"34\" y=\"75\" width=\"172\" height=\"42\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"120.0\" cy=\"96\" r=\"13\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"120.0\" y=\"99.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"12\" fill=\"white\" text-anchor=\"middle\">100</text><rect x=\"206\" y=\"75\" width=\"172\" height=\"42\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"292.0\" cy=\"96\" r=\"13\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"292.0\" y=\"100.4\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"12.3\" fill=\"#222\" text-anchor=\"middle\">10</text><rect x=\"378\" y=\"75\" width=\"172\" height=\"42\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"404.0\" cy=\"96\" r=\"13\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"404.0\" y=\"100.4\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"12.3\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"434.0\" cy=\"96\" r=\"13\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"434.0\" y=\"100.4\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"12.3\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"464.0\" cy=\"96\" r=\"13\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"464.0\" y=\"100.4\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"12.3\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"494.0\" cy=\"96\" r=\"13\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"494.0\" y=\"100.4\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"12.3\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"524.0\" cy=\"96\" r=\"13\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"524.0\" y=\"100.4\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"12.3\" fill=\"white\" text-anchor=\"middle\">1</text><text x=\"26\" y=\"106.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"end\">115</text><rect x=\"34\" y=\"117\" width=\"172\" height=\"42\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"105.0\" cy=\"138\" r=\"13\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"105.0\" y=\"141.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"12\" fill=\"white\" text-anchor=\"middle\">100</text><circle cx=\"135.0\" cy=\"138\" r=\"13\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"135.0\" y=\"141.7\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"12\" fill=\"white\" text-anchor=\"middle\">100</text><rect x=\"206\" y=\"117\" width=\"172\" height=\"42\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"378\" y=\"117\" width=\"172\" height=\"42\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"404.0\" cy=\"138\" r=\"13\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"404.0\" y=\"142.4\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"12.3\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"434.0\" cy=\"138\" r=\"13\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"434.0\" y=\"142.4\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"12.3\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"464.0\" cy=\"138\" r=\"13\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"464.0\" y=\"142.4\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"12.3\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"494.0\" cy=\"138\" r=\"13\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"494.0\" y=\"142.4\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"12.3\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"524.0\" cy=\"138\" r=\"13\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"524.0\" y=\"142.4\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"12.3\" fill=\"white\" text-anchor=\"middle\">1</text><text x=\"26\" y=\"148.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"end\">205</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"115\"><span class=\"jd\"><span class=\"kd ans\">115</span></span></span>, <span class=\"jbox\" data-an=\"122\"><span class=\"jd\"><span class=\"kd ans\">122</span></span></span>, <span class=\"jbox\" data-an=\"205\"><span class=\"jd\"><span class=\"kd ans\">205</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 115, 122, 205</div></section>",
+"card": "<h4>Teaching point</h4><p>Compare the hundreds first. 122 and 115 have the same hundreds, so compare the tens.</p><h4>How to do it</h4><ol><li>Hundreds: 205 has 2. It is the greatest.</li><li>122 has 2 tens. 115 has 1 ten. 115 is less.</li><li>115, 122, 205.</li></ol><h4>ELL access</h4><p>Students say: “I compare the *hundreds* first, / then the *tens*. | [115], [122], [205].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 122, 115 and 205 with base 10 blocks.</li><li>Compare the flats first.</li><li>The same number of flats? Compare the rods.</li></ol><h5>Visual</h5><ol><li>Point to the hundreds digits: 1, 1 and 2.</li><li>Point to the tens digits of 122 and 115.</li><li>Write the smallest first.</li></ol><h5>Teacher words</h5><p>“Hundreds are worth the most, so they decide first. If they are the same, the tens decide.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;rows&quot;: [122, 115, 205]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 100, &quot;to&quot;: 300, &quot;step&quot;: 10, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [122, 115, 205]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 122, &quot;b&quot;: 115}]\"></div>",
+"l": "g2-order-numbers-to-1000",
+"q": "youdo-0",
+"write": {
+"answer": "From smallest to greatest: 115, 122, 205.",
+"goal": "We find: the 3 numbers in order from smallest to greatest.",
+"keep": [
+{
+"k": "own",
+"marks": [
+[
+"path",
+"M34,33 H206 V159 H34 Z"
+]
+]
+},
+{
+"cols": "H T O",
+"k": "pv",
+"ring": [
+[
+2,
+"H"
+]
+],
+"rows": [
+"122",
+"115",
+"205"
+]
+},
+{
+"cols": "H T O",
+"k": "pv",
+"ring": [
+[
+0,
+"T"
+],
+[
+1,
+"T"
+]
+],
+"rows": [
+"122",
+"115"
+]
+},
+{
+"cols": "H T O",
+"k": "pv",
+"ring": [
+[
+1,
+"T"
+]
+],
+"rows": [
+"122",
+"115"
+]
+},
+{
+"items": [
+"115",
+"122",
+"205"
+],
+"k": "cards"
+}
+],
+"pic": {
+"make": [
+[
+"Make the 3 numbers with blocks.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"b10",
+1,
+2,
+2,
+{
+"lab": "122"
+}
+],
+[
+"b10",
+1,
+1,
+5,
+{
+"lab": "115"
+}
+],
+[
+"b10",
+2,
+0,
+5,
+{
+"lab": "205"
+}
+]
+]
+]
+}
+],
+[
+"Count the flats. Which number has the most hundreds?",
+"="
+],
+[
+"122 and 115 both have 1 flat. Count their rods. Which has fewer?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"b10",
+1,
+2,
+2,
+{
+"lab": "122"
+}
+],
+[
+"b10",
+1,
+1,
+5,
+{
+"lab": "115"
+}
+]
+]
+]
+}
+]
+],
+"see": [
+[
+"Read the 3 numbers in the chart.",
+{
+"k": "own"
+}
+],
+[
+"Start with the hundreds. Which digit is the greatest?",
+{
+"k": "own",
+"marks": [
+[
+"path",
+"M34,33 H206 V159 H34 Z"
+]
+]
+}
+],
+[
+"2 hundreds is the most, so 205 is last. Now look at the tens of 122 and 115.",
+{
+"k": "own",
+"marks": [
+[
+"path",
+"M206,33 H378 V159 H206 Z"
+]
+]
+}
+],
+[
+"122 has 2 tens. 115 has 1 ten. Which is less?",
+{
+"cols": "H T O",
+"k": "pv",
+"ring": [
+[
+0,
+"T"
+],
+[
+1,
+"T"
+]
+],
+"rows": [
+"122",
+"115"
+]
+}
+]
+]
+},
+"say": [
+"Hundreds first.",
+"Same hundreds? Look at the tens.",
+"115, 122, 205."
+],
+"steps": [
+"Look at the hundreds first. || 122 has 1, 115 has 1 and 205 has 2.",
+"2 hundreds is the most. 205 is the greatest.",
+"122 and 115: look at the tens. || 122 has 2 tens. 115 has 1 ten.",
+"1 ten is less than 2 tens. 115 is less than 122.",
+"So smallest first: 115, 122, 205."
+],
+"why": "The greatest place decides first. Same digit? The next place decides."
+}
 }
 }

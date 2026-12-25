@@ -71,7 +71,7 @@
   }
 
   async function daily(slug) {
-    const NP = await engine(), g = slug.split('-')[0].toUpperCase(), D = await window.AwsajNF.loadV(g), l = D && (D.lessons || {})[slug]; if (!l) return null;
+    const NP = await engine(), g = window.AwsajClassGrade ? window.AwsajClassGrade(slug) : slug.split('-')[0].toUpperCase(), D = await window.AwsajNF.loadV(g), l = D && (D.lessons || {})[slug]; if (!l) return null;
     const P = await picks(g + '.L' + l), n = [...slug].reduce((s, c) => (s * 31 + c.charCodeAt(0)) % 9000, 7) + 1000;
     const doc = NP.doc('across', asPicks(P), opts('across', P, { count: /^P?K$/.test(g) ? 6 : 10, code: n })); return doc && { html: doc.html, sel: '.c', n: doc.n };
   }

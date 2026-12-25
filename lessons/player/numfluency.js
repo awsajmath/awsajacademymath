@@ -23,8 +23,10 @@
   // the Number Fluency home page (number-fluency.html, <html data-nf="home">): no lesson; the grade and level chosen on
   // that page stand in for the lesson's (awsajNF:home on this device)
   const HOME = !slug && document.documentElement.getAttribute('data-nf') === 'home';
+  // the grade that teaches this lesson: a calendar can borrow it from another grade's folder (classgrade.js)
+  const CG = slug && window.AwsajClassGrade && ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'].find(g => g === window.AwsajClassGrade(slug));
   let HG = null; try { HG = JSON.parse(localStorage.getItem('awsajNF:home') || 'null'); } catch (e) { }
-  let GID = (HOME && HG && HG.g) || L.grade || ({ pk: 'PK', k: 'K', g1: 'G1', g2: 'G2', g3: 'G3', g4: 'G4', g5: 'G5' })[(slug.split('-')[0] || '')] || 'G3';
+  let GID = (HOME && HG && HG.g) || CG || L.grade || ({ pk: 'PK', k: 'K', g1: 'G1', g2: 'G2', g3: 'G3', g4: 'G4', g5: 'G5' })[(slug.split('-')[0] || '')] || 'G3';
   const GRADES = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
   const GNAME = g => g === 'PK' ? 'PK4' : g === 'K' ? 'Kindergarten' : 'Grade ' + g.slice(1);
   const GSHORT = g => g === 'PK' ? 'PK4' : g === 'K' ? 'K' : g.slice(1);
@@ -126,7 +128,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
 .nf .ldiv{display:inline-flex;align-items:flex-end;vertical-align:middle}.nf .ldiv .dv{padding-right:.12em}.nf .ldiv .dd{border-top:.07em solid currentColor;border-left:.07em solid currentColor;border-top-left-radius:.35em;padding:0 .12em 0 .25em}
 .nf .dots{display:inline-grid;gap:.12em;vertical-align:middle;border:3px solid #222;border-radius:.25em;padding:.14em;background:#fff}.nf .dots i{width:.6em;height:.6em;border-radius:50%;background:#d62828;border:2px solid #222;display:block}
 .nf .tf{display:inline-grid;grid-template-columns:repeat(5,.9em);border:3px solid #222;vertical-align:middle}.nf .tf i{width:.9em;height:.9em;border:1.5px solid #222;display:flex;align-items:center;justify-content:center}.nf .tf i b{width:.6em;height:.6em;border-radius:50%;background:#d62828;border:2px solid #222}
-.nf .pic svg{height:1.6em;width:auto;vertical-align:middle}.nf .gpic{display:inline-flex;vertical-align:middle;margin-right:.35em}.nf .gpic svg.aclock{width:2.6em;height:2.6em}.nf .gpic svg.notes{height:1.7em;width:auto;max-width:9em}.nf .gpic svg.fpic{height:2.4em;width:auto}.nf .gpic svg.fpic.bar{height:auto;width:7em}.nf .frac.fab>span:first-child{padding-bottom:.08em;margin-bottom:.06em}.nf .frac .frac.fab{font-size:1em}.nf .gq{vertical-align:middle;white-space:nowrap}.nf .ab b.co{display:inline-flex;align-items:center;padding:0 .08em;font-weight:700;border-left:2px dashed #888;border-right:2px dashed #888}
+.nf .pic svg{height:1.6em;width:auto;vertical-align:middle}.nf .fgp{display:inline-flex;vertical-align:middle;margin-right:.35em}.nf .fgp svg.aclock{width:2.6em;height:2.6em}.nf .fgp svg.notes{height:1.7em;width:auto;max-width:9em}.nf .fgp svg.fpic{height:2.4em;width:auto}.nf .fgp svg.fpic.bar{height:auto;width:7em}.nf .frac.fab>span:first-child{padding-bottom:.08em;margin-bottom:.06em}.nf .frac .frac.fab{font-size:1em}.nf .fgq{vertical-align:middle;white-space:nowrap}.nf .ab b.co{display:inline-flex;align-items:center;padding:0 .08em;font-weight:700;border-left:2px dashed #888;border-right:2px dashed #888}
 .nf .seg{display:flex;background:#ECEAE4;border-radius:14px;padding:4px;gap:4px}
 .nf .seg button{flex:1;min-height:52px;border:0;border-radius:11px;background:transparent;font:700 17px Lexend;color:#38424D;padding:0 10px;white-space:nowrap}
 .nf .seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.18)}
@@ -423,7 +425,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
 .nf .rdkinds8{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .nf .rdkind{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:112px;min-width:0;padding:12px 14px;background:#fff;border:3px solid #D6CDBD;border-top:8px solid var(--kc);border-radius:12px;font-family:var(--rdf);color:var(--rdink);text-align:left}
 .nf .rdkind:hover{border-color:var(--rdink);border-top-color:var(--kc)}
-.nf .rdkx{font-size:24px;color:#1F4E8C;height:42px;max-width:100%;display:flex;align-items:center;white-space:nowrap;overflow:hidden}.nf .rdkx.lg{display:block;white-space:normal;font-size:17px;line-height:1.2}.nf .rdkx .gpic svg{max-height:1.4em}
+.nf .rdkx{font-size:24px;color:#1F4E8C;height:42px;max-width:100%;display:flex;align-items:center;white-space:nowrap;overflow:hidden}.nf .rdkx.lg{display:block;white-space:normal;font-size:17px;line-height:1.2}.nf .rdkx .fgp svg{max-height:1.4em}
 .nf .rdkind b{font:800 20px var(--rdf)}.nf .rdkind small{font:500 14px var(--rdf);color:#3B322A}
 .nf .rdkh{display:flex;align-items:center;gap:12px;margin:2px 0 10px}.nf .rdkh i{width:18px;height:18px;border-radius:4px;background:var(--kc);border:2px solid var(--rdink)}.nf .rdkh h2{font:800 28px var(--rdf);margin:0}.nf .rdkh small{font:500 16px var(--rdf);color:#3B322A}
 .nf .rdglbl{font:600 13px var(--rdmono);letter-spacing:.14em;text-transform:uppercase;color:#3B322A;margin:12px 0 6px;padding-bottom:4px;border-bottom:2px solid var(--rdink)}.nf .rdglbl small{text-transform:none;letter-spacing:0;font-family:var(--rdf);color:#6B6158;margin-left:8px}
@@ -432,7 +434,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
 .nf .rdrow:hover,.nf .rdwhole:hover{border-color:var(--rdink)}
 .nf .rdrow b{font:700 16px var(--rdf);flex:1;min-width:0}.nf .rdrow.on,.nf .rdwhole.on{background:#FFF3D6;border:3px solid var(--rdink);box-shadow:3px 3px 0 var(--rdgold)}
 .nf .rdcb{flex:none;width:28px;height:28px;border:2.5px solid var(--rdink);border-radius:6px;background:#fff;display:flex;align-items:center;justify-content:center}.nf .on>.rdcb{background:var(--rdink);color:#fff}.nf .rdcb .ic{width:18px;height:18px;stroke-width:3}
-.nf .rdex{flex:none;font-size:17px;color:#1F4E8C;max-width:190px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.nf .rdex .gpic svg{max-height:1.3em}.nf .rdex .pic svg{height:1.2em}
+.nf .rdex{flex:none;font-size:17px;color:#1F4E8C;max-width:190px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.nf .rdex .fgp svg{max-height:1.3em}.nf .rdex .pic svg{height:1.2em}
 .nf .rdg{flex:none;font:600 12px var(--rdmono);background:#EFE8D8;border-radius:4px;padding:2px 6px}
 .nf .rdnew{flex:none;font:700 12px var(--rdmono);letter-spacing:.1em;text-transform:uppercase;background:#2E7D32;color:#fff;border-radius:4px;padding:2px 6px}
 .nf .rdwhole{width:100%;background:var(--rdgold);border:3px solid var(--rdink);box-shadow:4px 4px 0 var(--rdink);margin-bottom:6px}.nf .rdwhole b{font:800 20px var(--rdf);flex:1}.nf .rdwhole small{font:600 14px var(--rdf)}
@@ -578,7 +580,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
   // show: false = the problem only; true = with its answer (in the box, or "= answer" after it)
   function factHTML(f, show) {
     let core;
-    if (f.g) return '<span class="gpic">' + gPic(f.g, '1em') + '</span><span class="gq">' + frT(esc(f.t.replace(/^[^?]*\?\s*/, ''))).split('□').join(boxHTML(f.a, show)) + '</span>';
+    if (f.g) return '<span class="fgp">' + gPic(f.g, '1em') + '</span><span class="fgq">' + frT(esc(f.t.replace(/^[^?]*\?\s*/, ''))).split('□').join(boxHTML(f.a, show)) + '</span>';
     if (f.f === 'bar' && f.x) core = '<span class="frac"><span>' + esc(f.x[0]) + '</span><span>' + esc(f.x[1]) + '</span></span>';
     else if (f.f === 'bracket' && f.x) core = '<span class="ldiv"><span class="dv">' + esc(f.x[1]) + '</span><span class="dd">' + esc(f.x[0]) + '</span></span>';
     else if (f.p) core = '<span class="pic">' + f.p + '</span>';

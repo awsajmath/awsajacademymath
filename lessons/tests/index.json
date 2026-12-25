@@ -199,7 +199,7 @@
  },
  "unit_tests": {
   "about": "Lesson-focused unit assessments, every unit PK4-G5, three versions (Standard, Priority, Essential pacing), pre and post. Built by lessons/_kit/render_unit_test.py; items from real lesson problems (tests/lesson_items.py).",
-  "generated": "2026-12-23",
+  "generated": "2026-12-25",
   "units": [
    {
     "unit": "PK.CC.1",
@@ -2932,9 +2932,7 @@
        "G1_Count_objects_to_100_by_making_10s",
        "G1_Recognise_tens_and_ones",
        "G1_Use_a_place_value_chart",
-       "G1_Partition_numbers_to_100",
        "G1_Write_numbers_to_100_in_words",
-       "G1_Flexibly_partition_numbers_to_100",
        "G1_Write_numbers_to_100_in_expanded_form",
        "G1_10s_on_the_number_line_to_100",
        "G1_10s_and_1s_on_the_number_line_to_100",
@@ -2968,9 +2966,7 @@
        "G1_Count_objects_to_100_by_making_10s",
        "G1_Recognise_tens_and_ones",
        "G1_Use_a_place_value_chart",
-       "G1_Partition_numbers_to_100",
        "G1_Write_numbers_to_100_in_words",
-       "G1_Flexibly_partition_numbers_to_100",
        "G1_Write_numbers_to_100_in_expanded_form",
        "G1_10s_on_the_number_line_to_100",
        "G1_10s_and_1s_on_the_number_line_to_100",
@@ -2998,6 +2994,9 @@
      "essential": {
       "test_week": "W05",
       "lessons": [
+       "G1_Numbers_to_20",
+       "G1_Recognise_tens_and_ones",
+       "G1_Use_a_place_value_chart",
        "G1_Write_numbers_to_100_in_words",
        "G1_10s_on_the_number_line_to_100",
        "G1_Compare_numbers",
@@ -3009,14 +3008,14 @@
        "pre": {
         "paper": "g1-place-value/essential-pre.pdf",
         "key": "g1-place-value/essential-pre-key.pdf",
-        "items": 6,
-        "pages": 5
+        "items": 8,
+        "pages": 6
        },
        "post": {
         "paper": "g1-place-value/essential-post.pdf",
         "key": "g1-place-value/essential-post-key.pdf",
-        "items": 6,
-        "pages": 2
+        "items": 8,
+        "pages": 3
        }
       }
      }

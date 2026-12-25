@@ -56,7 +56,8 @@
    "9 × 5 = 45 cm².",
    "Luay is not right."
   ],
-  "answer": "No. 6 cm is the slant side. 9 × 5 = 45 cm²."
+  "answer": "No. 6 cm is the slant side. 9 × 5 = 45 cm².",
+  "pic": {"fp": "1q7ko8g", "first": true, "make": [["Draw the parallelogram on squared paper: base 9 cm, height 5 cm.", {"k": "own", "marks": [], "crop": [0, 0, 580, 282]}], ["Put the corner of a card on the base. Where is the right angle?", {"k": "own", "marks": [["ring", 286, 146, 28, 34]], "crop": [0, 0, 580, 282]}], ["Slide the card up to the top side. Which number is the height?", {"k": "own", "marks": [["ring", 286, 146, 28, 34], ["line", 290, 176, 290, 26, "r"]], "crop": [0, 0, 580, 282]}]], "see": [["Look at the real shape. Find the base and the slanted side.", {"k": "own", "marks": [["ring", 264, 184, 82, 38], ["ring", 104, 80, 76, 40]], "crop": [0, 0, 580, 282]}], ["Luay used the 2 sides, 9 cm and 6 cm. Is 6 cm the height?", {"k": "own", "marks": [["ring", 104, 80, 76, 40], ["ring", 135.0, 222.8, 340, 54.4], ["t", 305, 250, "Luay: 9 × 6 = 54 ?", "k", 32]], "crop": [0, 0, 580, 282]}], ["The height meets the base at a right angle. Find the right-angle mark.", {"k": "own", "marks": [["ring", 286, 146, 28, 34], ["ring", 135.0, 222.8, 340, 54.4], ["t", 305, 250, "Luay: 9 × 6 = 54 ?", "k", 32]], "crop": [0, 0, 580, 282]}]], "write": [{"k": "own", "marks": [], "crop": [0, 0, 580, 282]}, {"k": "own", "marks": [["ring", 286, 146, 28, 34], ["ring", 296, 80, 76, 40]], "crop": [0, 0, 580, 282]}, {"k": "own", "marks": [["ring", 104, 80, 76, 40], ["ring", 135.0, 222.8, 340, 54.4], ["t", 305, 250, "Luay: 9 × 6 = 54 ?", "k", 32]], "crop": [0, 0, 580, 282]}, [{"k": "own", "marks": [["ring", 264, 184, 82, 38], ["ring", 296, 80, 76, 40]], "crop": [0, 0, 580, 224]}, {"k": "eq", "rows": ["9 × 5 = 45"]}]]}
  },
  "youdo-2": {
   "goal": "We decide: which calculation finds the area? We circle it.",
