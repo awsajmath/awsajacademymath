@@ -24,10 +24,10 @@
       const F = P.forms(d)[0]; if (!F || !F.items.length) return;
       // the quick facts at the level this class uses (the paper's page reads the same choice)
       const row = read('fluency-row'), g = String((F.generic || {}).grade || '').toUpperCase(); let flu = null;
-      if (row && !P.hwOffset(String(row.grade || g), slug)) {
+      if (row && String(row.grade || g).toUpperCase() === g && !P.hwOffset(g, slug)) {
         const levels = Array(row.max).fill({}); levels[row.level - 1] = row.row;
         flu = P.applyFluency(F, { grade: row.grade, levels, lessons: { [slug]: row.level }, skill_info: row.swap });
-      } else if (row) {                                   // moved to an easier or harder level: that level is in the whole ladder
+      } else if (row) {                                   // moved to an easier or harder level, or the class's grade is not the row's: that level is in the whole ladder
         const x = new XMLHttpRequest(); x.open('GET', P.site(P.ladderUrl(F)), false); x.send();
         if (x.status === 200) flu = P.applyFluency(F, JSON.parse(x.responseText));
       }

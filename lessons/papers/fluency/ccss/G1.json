@@ -387,7 +387,7 @@
     ],
     "solids": [
      "cube",
-     "cuboid",
+     "rectangular prism",
      "square-based pyramid",
      "triangular prism"
     ]
