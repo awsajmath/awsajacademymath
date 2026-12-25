@@ -1,9 +1,9 @@
-// Key word cards (Tim, 25 Dec; lessons/player/wordcards.js, wordwall.html). Checks, on lessons of the Grade 1 Shape unit:
+// Key word cards (Tim, 25 Dec; lessons/player/wordcards.js, wordwall.html). Checks, on the lessons in words.json:
 //   - at most 3 highlights on a slide, each over its own word; none on Warm-up, Where we are, Check, Exit, Mastery, Homework, answers slides
 //   - the slides' own words are not changed; Show answer still works; a word on the skip list is left alone
 //   - a tap opens the card (picture, English, Arabic, meaning); arrow keys move the cards, not the slide; Escape closes it
 //   - with the pen on, a tap on a word draws; in PDF view the highlights are gone; the highlights follow the words when the window changes
-//   - a lesson with no cards has no highlights; the word wall shows 20 cards and prints 5 pages of 4
+//   - a lesson with no cards has no highlights; each unit's word wall shows its cards and prints 4 a page
 //   node lessons/_kit/handoff/team/tests/wordcards_test.js [PORT]   (a server on the repo root; 8841)
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), PORT = process.argv[2] || 8841, B = `http://localhost:${PORT}/lessons/`;
@@ -12,7 +12,7 @@ const SOUND = (() => { try { return require('../../../../player/wordcards/audio.
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL', m); } };
 const ST = () => { AwsajWords.redraw(); const st = document.getElementById('stage'), s = [...st.children].find(x => x.tagName === 'SECTION' && x.classList.contains('on')), bs = [...document.querySelectorAll('#kwLayer:not([hidden]) button')];
   const over = bs.every(b => { const r = b.getBoundingClientRect(), at = document.caretRangeFromPoint ? (b.style.pointerEvents = 'none', document.caretRangeFromPoint(r.left + r.width / 2, r.top + r.height / 2)) : null; b.style.pointerEvents = '';
-    const w = AwsajWords.word(b.dataset.id).forms.map(f => f.toLowerCase()); return at && at.startContainer.nodeType === 3 && w.some(f => { const t = at.startContainer.data.toLowerCase(), i = t.lastIndexOf(f, at.startOffset); return i >= 0 && at.startOffset <= i + f.length; }); });
+    const re = new RegExp(AwsajWords.word(b.dataset.id).forms.join('|'), 'gi'); return at && at.startContainer.nodeType === 3 && [...at.startContainer.data.matchAll(re)].some(m => at.startOffset >= m.index && at.startOffset <= m.index + m[0].length); });
   return { sec: s.dataset.sec, bar: ((s.querySelector('.bar span') || {}).textContent || ''), on: AwsajWords.on.map(x => x.id), n: new Set(bs.map(b => b.dataset.id)).size, over, hash: location.hash }; };
 const go = async (b, slug, slide, vp) => { const p = await b.newPage({ viewport: vp || { width: 1366, height: 768 } }); p.errs = []; p.on('pageerror', e => p.errs.push(e.message));
   await p.goto(`${B}${slug}/index.html?layout=aplus&bar=simple#slide=${slide}`); await p.waitForFunction(() => window.AwsajWords && AwsajWords.ready && window.AwsajSteps); await p.evaluate(() => AwsajWords.ready); await p.waitForTimeout(1600); return p; };
@@ -44,13 +44,17 @@ const settle = p => p.evaluate(async () => { const at = () => { const r = docume
     ok(a.over && a.n === 2 && await p.evaluate(() => document.querySelector('#stage').getBoundingClientRect().width) !== w1, 'highlights follow when the window changes');
     await p.evaluate(() => document.querySelector('[data-tool=pen]').click()); await p.waitForTimeout(200); const r = await (await p.$('#kwLayer [data-id=edge]')).boundingBox(); await p.mouse.click(r.x + r.width / 2, r.y + r.height / 2); await p.waitForTimeout(300); ok(!await p.$('.wcw'), 'the pen draws over a word');
     ok(!p.errs.length, `card: ${p.errs[0]}`); await p.close(); };
+  // "How many hours in 1 day?": the day card (24 hours) is not on the slide, and Next does not reach it; Let's learn has it
+  const held = async () => { const p = await go(b, 'g1-hours-in-a-day', 15); ok((await p.evaluate(ST)).on.join() === 'hour', 'day is held back'); await p.click('#kwLayer [data-id=hour]'); await p.waitForSelector('.wco'); const seen = [];
+    for (let i = 0; i < 3; i++) { seen.push(await p.$eval('.wco .en', e => e.textContent)); await p.keyboard.press('ArrowRight'); await p.waitForTimeout(300); } ok(!seen.includes('day') && seen.includes('hour hand'), `Next: ${seen}`); await p.close();
+    const q = await go(b, 'g1-hours-in-a-day', 7); ok((await q.evaluate(ST)).on.join() === 'hour,day,hour-hand', "Let's learn has all 3"); await q.close(); };
   const skip = async () => { const p = await go(b, 'g1-count-edges-on-3d-shapes', 10); ok(!(await p.evaluate(ST)).n, 'skip list: "Which cube shows its edges?"'); await p.close();
     const q = await go(b, 'g1-add-by-making-10', 7); ok(!await q.$('#kwLayer') && !q.errs.length, 'a lesson with no cards'); await q.close(); };
-  const wall = async () => { const p = await b.newPage({ viewport: { width: 1366, height: 768 } }), errs = []; p.on('pageerror', e => errs.push(e.message)); await p.goto(B + 'player/wordwall.html?unit=G1.G.1'); await p.waitForSelector('body[data-ready]', { timeout: 60000 });
-    const n = WORDS.units['G1.G.1'].words.length; ok((await p.$$('#wordwall .card')).length === n && (await p.$$('#paper section')).length === Math.ceil(n / 4), 'word wall: 20 cards, 5 pages');
-    const pdf = (await p.pdf({ preferCSSPageSize: true, printBackground: true })).toString('latin1'); ok((pdf.match(/\/Type\s*\/Page\b/g) || []).length === Math.ceil(n / 4), 'prints 5 pages');
-    await p.emulateMedia({ media: 'print' }); ok(await p.evaluate(() => [...document.querySelectorAll('#paper .c')].every(c => c.scrollHeight <= c.clientHeight + 1 && c.scrollWidth <= c.clientWidth + 1)), 'every printed card fits'); ok(await p.evaluate(W => ['#wordwall .card', '#paper .c'].every(q => { const c = [...document.querySelectorAll(q)].map(x => x.textContent); return Object.values(W).every(w => w.tr && c.some(t => t.includes(w.ar) && t.includes(w.tr))); }), WORDS.words), 'every card, on screen and printed, has the Arabic and its English letters'); ok(!errs.length, `wall: ${errs[0]}`); await p.close(); };
-  const jobs = process.argv[3] === 'all' ? Object.keys(WORDS.lessons) : ['g1-count-edges-on-3d-shapes', 'g1-shape-patterns-with-turns', 'g1-compose-and-recompose-shapes']; const q = [card, skip, wall, ...jobs.map(s => () => walk(s))];
+  const wall = async unit => { const p = await b.newPage({ viewport: { width: 1366, height: 768 } }), errs = []; p.on('pageerror', e => errs.push(e.message)); await p.goto(B + 'player/wordwall.html?unit=' + unit); await p.waitForSelector('body[data-ready]', { timeout: 60000 });
+    const n = WORDS.units[unit].words.length; ok((await p.$$('#wordwall .card')).length === n && (await p.$$('#paper section')).length === Math.ceil(n / 4), `${unit}: ${n} cards, 4 a page`);
+    const pdf = (await p.pdf({ preferCSSPageSize: true, printBackground: true })).toString('latin1'); ok((pdf.match(/\/Type\s*\/Page\b/g) || []).length === Math.ceil(n / 4), `${unit}: printed pages`);
+    await p.emulateMedia({ media: 'print' }); ok(await p.evaluate(() => [...document.querySelectorAll('#paper .c')].every(c => c.scrollHeight <= c.clientHeight + 1 && c.scrollWidth <= c.clientWidth + 1)), 'every printed card fits'); ok(await p.evaluate(W => ['#wordwall .card', '#paper .c'].every(q => { const c = [...document.querySelectorAll(q)].map(x => x.textContent); return Object.values(W).every(w => w.tr && c.some(t => t.includes(w.ar) && t.includes(w.tr))); }), WORDS.units[unit].words.map(id => WORDS.words[id])), 'every card, on screen and printed, has the Arabic and its English letters'); ok(!errs.length, `wall: ${errs[0]}`); await p.close(); };
+  const jobs = process.argv[3] === 'all' ? Object.keys(WORDS.lessons) : ['g1-count-edges-on-3d-shapes', 'g1-shape-patterns-with-turns', 'g1-compose-and-recompose-shapes']; const q = [card, skip, held, ...Object.keys(WORDS.units).map(u => () => wall(u)), ...jobs.map(s => () => walk(s))];
   await Promise.all([0, 1, 2, 3].map(async () => { while (q.length) { const f = q.shift(); try { await f(); } catch (e) { ok(false, e.message.split('\n')[0]); } } }));
   await b.close(); console.log(`wordcards_test: ${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);
 })();

@@ -110,6 +110,103 @@ const FLAT = {
   ccw: { dur: 3.3, draw: t => clock(t, -1) },
 };
 
+// ---- measuring (Grade 1, Length and height)
+const INK2 = '#8995a1';
+// a pencil from x to x + L, its middle at y. fade 1 = a grey one that is there to compare with
+function pencil(x, y, L, h, col, o = {}) {
+  const k = o.dim, tip = h * 1.15, er = h * .55, fe = h * .3, b = x + er + fe, e = x + L - tip, s = k ? INK2 : C.ink, w = o.w || 5, q = h / 2;
+  return poly([[b, y - q], [e, y - q], [e, y + q], [b, y + q]], k ? C.pale : col, { s, w })
+    + (k ? '' : `<rect x="${r(b)}" y="${r(y - h * .17)}" width="${r(e - b)}" height="${r(h * .34)}" fill="#fff" opacity=".38"/>`)
+    + poly([[e, y - q], [x + L, y], [e, y + q]], k ? '#fff' : '#f6dfb8', { s, w }) + `<polygon points="${pts([[x + L - tip * .34, y - q * .34], [x + L, y], [x + L - tip * .34, y + q * .34]])}" fill="${s}"/>`
+    + `<path d="M${r(b - fe)} ${r(y - q)}H${r(x + er * .5)}Q${r(x)} ${r(y - q)} ${r(x)} ${r(y - q * .4)}V${r(y + q * .4)}Q${r(x)} ${r(y + q)} ${r(x + er * .5)} ${r(y + q)}H${r(b - fe)}Z" fill="${k ? '#fff' : '#f3a6b4'}" stroke="${s}" stroke-width="${w}" stroke-linejoin="round"/>`
+    + poly([[b - fe, y - q], [b, y - q], [b, y + q], [b - fe, y + q]], k ? C.pale : '#cfd6dd', { s, w });
+}
+const cube = (x, y, a, fill = C.blue, o = {}) => `<rect x="${r(x)}" y="${r(y)}" width="${a}" height="${a}" rx="5" fill="${fill}" stroke="${o.s || C.ink}" stroke-width="${o.w || 5}"${o.o != null ? ` opacity="${r(o.o)}"` : ''}/>`;
+// a line with an arrowhead at both ends, along x (v = 0) or up y (v = 1). u = how much of it is drawn, from a
+function span(a, b, at, u, v = 0) {
+  if (u <= .12) return ''; const e = lerp(a, b, u), d = Math.sign(b - a), P = (k, off) => (v ? [at + off, k] : [k, at + off]);
+  const head = (k, z) => `<polygon points="${pts([P(k, 0), P(k + z * 24, 15), P(k + z * 24, -15)])}" fill="${C.red}"/>`;
+  return `<line x1="${r(P(a + d * 20, 0)[0])}" y1="${r(P(a + d * 20, 0)[1])}" x2="${r(P(e - d * 20, 0)[0])}" y2="${r(P(e - d * 20, 0)[1])}" stroke="${C.red}" stroke-width="10"/>` + head(a, d) + head(e, -d);
+}
+const guide = (x, y0, y1, o = 1) => o <= 0 ? '' : line([x, y0], [x, y1], '#5f7488', 3.5, { d: '9 9', o });
+const START = line([70, 40], [70, 366], C.ink, 6);
+// pencils that start on one line; the word's own pencil has its color and the red line
+function bars(t, L, hit, y0, gap, h) {
+  let s = START; const n = L.length;
+  L.forEach((l, i) => { const u = ez(t, .2 + i * .5, 1 + i * .5); if (u > 0) s += G(pencil(70 + 40 * (1 - u), y0 + i * gap, l, h, C.gold, { dim: i !== hit && t > .2 + n * .5 + .5 }), { o: u }); });
+  const a = .8 + n * .5, y = y0 + hit * gap + h / 2 + 24, u = ez(t, a, a + 1.1);
+  return s + (u > 0 ? guide(70 + L[hit], y0 + hit * gap, y + 16, u) + span(70, 70 + L[hit], y, u) : '');
+}
+// a sunflower in a pot, h tall, that stands on the ground at y = 372
+function flower(x, h, dim) {
+  const g = 372, y = g - h, s = dim ? INK2 : C.ink, R = 30, top = y + R + 16; let p = line([x, g - 62], [x, top], dim ? INK2 : '#2f8f4e', 11);
+  const leaf = (yy, d) => `<path d="M${x} ${r(yy)}q${d * 20} -34 ${d * 56} -26q${d * -8} 32 ${d * -56} 26Z" fill="${dim ? C.pale : C.green}" stroke="${s}" stroke-width="4" stroke-linejoin="round"/>`;
+  if (h > 150) p += leaf(lerp(g - 62, top, .28), 1); if (h > 200) p += leaf(lerp(g - 62, top, .55), -1);
+  for (let i = 0; i < 10; i++) p += `<ellipse cx="${x}" cy="${r(top - R - 1)}" rx="11" ry="16" fill="${dim ? '#fff' : C.gold}" stroke="${s}" stroke-width="3.5" transform="rotate(${i * 36} ${x} ${r(top)})"/>`;
+  return p + circ(x, top, 21, dim ? C.pale : '#a8682f', { s, w: 4 }) + poly([[x - 38, g - 62], [x + 38, g - 62], [x + 28, g], [x - 28, g]], dim ? '#fff' : '#e59b6b', { s, w: 5 });
+}
+function flowers(t, H, X, hit) {
+  let s = line([50, 375], [590, 375], C.ink, 6); const n = H.length;
+  H.forEach((h, i) => { const u = ez(t, .2 + i * .4, 1.4 + i * .4); s += flower(X[i], lerp(116, h, u), i !== hit && t > 1.6 + n * .4); });
+  const u = ez(t, 1.3 + n * .4, 2.4 + n * .4), x = X[hit] + 84;
+  return s + (u > 0 ? line([X[hit] + 26, 372 - H[hit]], [x + 18, 372 - H[hit]], '#5f7488', 3.5, { d: '9 9', o: u }) + span(370, 372 - H[hit], x, u, 1) : '');
+}
+
+// ---- clocks (Grade 1, Time)
+// a clock face; hands = [[clock degrees, length, color, width], ...], the last one on top; under = what lies under the numbers
+function face(cx, cy, R, hands, under = '') {
+  let s = circ(cx, cy, R, '#fff', { w: 7 }) + under; const at = (a, q) => [cx + q * Math.sin(a * D), cy - q * Math.cos(a * D)];
+  for (let i = 0; i < 60; i++) s += line(at(i * 6, R - 9), at(i * 6, R - 9 - (i % 5 ? R * .045 : R * .09)), C.ink, i % 5 ? 2 : 4);
+  for (let h = 1; h <= 12; h++) s += text(...at(h * 30, R * .74).map((v, i) => v + i), h, r(R * .175));
+  hands.forEach(([a, l, col, w]) => { s += line([cx, cy], at(a, l * R), col, w); });
+  return s + circ(cx, cy, 11, C.ink, { w: 0 });
+}
+const wedge = (cx, cy, R, a0, a1, fill) => { if (a1 - a0 < .2) return ''; if (a1 - a0 >= 359.9) return circ(cx, cy, R, fill, { w: 0 }); const p = a => [cx + R * Math.sin(a * D), cy - R * Math.cos(a * D)];
+  return `<path d="M${cx} ${cy}L${pts([p(a0)])}A${R} ${R} 0 ${a1 - a0 > 180 ? 1 : 0} 1 ${pts([p(a1)])}Z" fill="${fill}"/>`; };
+const HR = .42, MN = .62, SOFT = '#b4bec8';
+const moon = (x, y, k) => G(`<path d="M12 -34A36 36 0 1 0 34 14A29 29 0 1 1 12 -34Z" fill="${C.gold}" stroke="${C.ink}" stroke-width="4" stroke-linejoin="round"/>`, { t: `translate(${r(x)} ${r(y)}) scale(${k})` });
+const star = (x, y, k = 1) => `<path d="M${x} ${y - 9 * k}L${x + 3 * k} ${y - 3 * k}L${x + 9 * k} ${y}L${x + 3 * k} ${y + 3 * k}L${x} ${y + 9 * k}L${x - 3 * k} ${y + 3 * k}L${x - 9 * k} ${y}L${x - 3 * k} ${y - 3 * k}Z" fill="#fff"/>`;
+const sun = (x, y) => { let s = ''; for (let i = 0; i < 12; i++) { const a = i * 30 * D; s += line([x + 50 * Math.sin(a), y - 50 * Math.cos(a)], [x + 66 * Math.sin(a), y - 66 * Math.cos(a)], '#e8a400', 7); } return s + circ(x, y, 38, C.gold, { w: 5 }); };
+
+Object.assign(FLAT, {
+  measure: { dur: 5, draw(t) {   // cubes go under the pencil, one at a time, and are counted
+    let s = pencil(70, 130, 500, 74, C.gold) + guide(70, 60, 330, 1) + guide(570, 60, 330, ez(t, 4.2, 4.8));
+    for (let i = 0; i < 5; i++) { const u = ez(t, .5 + i * .72, 1.1 + i * .72); if (u > 0) s += cube(70 + i * 100, 214 + 60 * (1 - u), 100, C.blue, { o: u }) + (u > .9 ? text(120 + i * 100, 266, i + 1, 44) : ''); }
+    return s; } },
+  length: { dur: 3, draw(t) {
+    const u = ez(t, .8, 2.4); return pencil(70, 150, 500, 80, C.gold) + guide(70, 80, 306, ez(t, .3, .8)) + guide(570, 80, 306, ez(t, 2.2, 2.7)) + span(70, 570, 268, u); } },
+  unit: { dur: 3.6, draw(t) {
+    let s = ''; for (let i = 1; i < 5; i++) { const u = ez(t, 1.2 + i * .35, 1.7 + i * .35); if (u > 0) s += cube(70 + i * 100, 150, 100, C.pale, { o: u, s: INK2 }); }
+    const p = ez(t, .2, .9); return s + G(cube(70, 150, 100, C.gold, { s: C.red, w: 10 }), { o: p }) + G(text(120, 296, '1 unit', 38, C.red), { o: ez(t, .8, 1.3) }); } },
+  nogaps: { dur: 4, draw(t) {
+    const u = 1 - ez(t, .6, 2), v = ez(t, 2.6, 3.2); let s = '';
+    for (let i = 0; i < 5; i++) s += cube(50 + i * 88 + i * 16 * u, 66, 88) + (v > 0 ? cube([50, 158, 260, 356, 402 + 48][i], 256, 72, C.pale, { s: INK2, o: v }) : '');
+    return s + tick(578, 110, ez(t, 2, 2.5) * 1.3) + cross(578, 292, ez(t, 3.3, 3.8) * 1.3); } },
+  longer: { dur: 3.2, draw: t => bars(t, [500, 310], 0, 110, 150, 66) },
+  shorter: { dur: 3.2, draw: t => bars(t, [500, 310], 1, 110, 150, 66) },
+  taller: { dur: 3.4, draw: t => flowers(t, [330, 210], [200, 430], 0) },
+  longest: { dur: 3.7, draw: t => bars(t, [350, 500, 230], 1, 84, 112, 52) },
+  shortest: { dur: 3.7, draw: t => bars(t, [350, 500, 230], 2, 84, 112, 52) },
+  tallest: { dur: 3.8, draw: t => flowers(t, [240, 335, 180], [120, 300, 510], 1) },
+  oclock: { dur: 3.6, draw(t) { const u = ez(t, .4, 3); return face(320, 200, 180, [[60 + 30 * u, HR, C.ink, 15], [360 * u, MN, C.red, 11]]); } },
+  halfpast: { dur: 3.4, draw(t) { const u = ez(t, .5, 2.6); return face(320, 200, 180, [[90 + 15 * u, HR, C.ink, 15], [180 * u, MN, C.red, 11]], wedge(320, 200, 162, 0, 180 * u, '#ffeebf')); } },
+  hourhand: { dur: 3.6, draw(t) { const u = ez(t, .4, 3); return face(320, 200, 180, [[360 * u, MN, SOFT, 9], [60 + 30 * u, HR, C.red, 18]]); } },
+  minutehand: { dur: 3.6, draw(t) { const u = ez(t, .4, 3); return face(320, 200, 180, [[60 + 30 * u, HR, SOFT, 14], [360 * u, MN, C.red, 13]]); } },
+  hour: { dur: 4.4, draw(t) {   // the minute hand goes around 1 time
+    const u = ez(t, .4, 3.6), m = Math.round(60 * u);
+    return face(212, 200, 160, [[60 + 30 * u, HR, C.ink, 14], [360 * u, MN, C.red, 11]], wedge(212, 200, 143, 0, 360 * u, '#ffeebf')) + arc(212, 200, 184, 0, 350 * u, C.red, 9) + text(520, 170, m, 92, C.red) + text(520, 246, 'minutes', 38); } },
+  minute: { dur: 3.8, draw(t) {   // the thin hand goes around 1 time, the minute hand moves 1 small mark
+    const u = ez(t, .4, 2.8), a = 6 * u; return face(212, 200, 172, [[90, HR, SOFT, 13], [360 * u, MN, SOFT, 4], [a, MN, C.red, 9]], wedge(212, 200, 172, 0, a, '#f59aa5'))
+      + G(text(520, 168, '1', 92, C.red) + text(520, 244, 'minute', 38), { o: ez(t, 2.6, 3.2) }); } },
+  day: { dur: 5, draw(t) {   // midnight to midnight: night, day, night. One box is one hour
+    const X = 32, w = 24, u = 24 * ez(t, .4, 4), night = '#2d4373', sky = '#cfe6fa';
+    let s = `<rect x="${X}" y="28" width="576" height="190" fill="${sky}"/><rect x="${X}" y="28" width="144" height="190" fill="${night}"/><rect x="${X + 432}" y="28" width="144" height="190" fill="${night}"/>`
+      + star(62, 62) + star(142, 82, .8) + star(70, 180, .8) + star(498, 70, .8) + star(580, 58) + star(566, 186, .8) + moon(104, 126, 1.05) + moon(536, 126, 1.05) + sun(320, 124)
+      + `<rect x="${X}" y="28" width="576" height="190" fill="none" stroke="${C.ink}" stroke-width="5"/>`;
+    for (let i = 0; i < 24; i++) s += `<rect x="${X + i * w}" y="240" width="${w}" height="46" fill="${i + .5 < u ? (i < 6 || i >= 18 ? night : C.gold) : '#fff'}" stroke="${C.ink}" stroke-width="3"/>`;
+    return s + text(320, 340, Math.round(u) + ' hours', 50, C.red); } },
+});
+
 // ---- flat 2D versions of the solid pictures, for paper. Same view as the moving models.
 const yaw = -32 * D, pit = 22 * D;
 const pr = (cx, cy, S) => ([x, y, z]) => { const x1 = x * Math.cos(yaw) + z * Math.sin(yaw), z1 = -x * Math.sin(yaw) + z * Math.cos(yaw); return [cx + S * x1, cy - S * (y * Math.cos(pit) - z1 * Math.sin(pit))]; };

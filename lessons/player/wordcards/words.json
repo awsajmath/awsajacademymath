@@ -1,5 +1,5 @@
 {
- "about": "Word cards (Tim, 25 Dec). words: one card a word (ar, tr = the lessons' own Arabic); pic = its picture in flat.js / solid.js; audio true = audio/en-<id>.mp3 and audio/ar-<id>.mp3 are there; forms = the spellings that are highlighted. units: a word wall. lessons: each lesson's own key words. skip: a word not to highlight on a slide whose words hold the given text (the card would give the answer, or the word means something else).",
+ "about": "Word cards (Tim, 25 Dec). words: one card a word (ar, tr = the lessons' own Arabic); pic = its picture in flat.js / solid.js; audio true = audio/en-<id>.mp3 and audio/ar-<id>.mp3 are there; forms = the spellings that are highlighted (pieces of a regular expression). units: a word wall. lessons: each lesson's own key words. skip: a word not to highlight on a slide whose words hold the given text (the card would give the answer, or the word means something else).",
  "words": {
   "side": {"w": "side", "ar": "ضلع", "tr": "dil'", "m": "one straight part of a 2D shape", "say": "A triangle has 3 sides.", "forms": ["side", "sides"], "pic": "side"},
   "vertex": {"w": "vertex", "ar": "رأس", "tr": "ra's", "m": "a corner point (more than one: vertices)", "say": "A triangle has 3 vertices.", "forms": ["vertex", "vertices"], "pic": "vertex"},
@@ -20,9 +20,28 @@
   "half-circle": {"w": "half circle", "ar": "نصف دائرة", "tr": "nisf da'ira", "m": "1 of 2 equal parts of a circle", "say": "2 half circles make a circle.", "forms": ["half circle", "half circles"], "pic": "half"},
   "turn": {"w": "turn", "ar": "دوران", "tr": "dawaran", "m": "spin around a point", "say": "The arrow turns around the dot.", "forms": ["turn", "turns", "turned"], "pic": "turn"},
   "clockwise": {"w": "clockwise", "ar": "في اتجاه عقارب الساعة", "tr": "fi ittijah 'aqarib as-sa'a", "m": "the way clock hands go", "say": "Turn clockwise.", "forms": ["clockwise"], "pic": "cw"},
-  "counterclockwise": {"w": "counterclockwise", "ar": "عكس اتجاه عقارب الساعة", "tr": "'aks ittijah 'aqarib as-sa'a", "m": "the other way from clock hands", "say": "Turn counterclockwise.", "forms": ["counterclockwise"], "pic": "ccw"}
+  "counterclockwise": {"w": "counterclockwise", "ar": "عكس اتجاه عقارب الساعة", "tr": "'aks ittijah 'aqarib as-sa'a", "m": "the other way from clock hands", "say": "Turn counterclockwise.", "forms": ["counterclockwise"], "pic": "ccw"},
+  "measure": {"w": "measure", "ar": "قياس", "tr": "qiyas", "m": "find how long it is", "say": "Measure the pencil with cubes.", "forms": ["measure", "measures", "measured"], "pic": "measure"},
+  "length": {"w": "length", "ar": "الطول", "tr": "at-tul", "m": "how long something is", "say": "The length is from end to end.", "forms": ["length", "lengths"], "pic": "length"},
+  "unit": {"w": "unit", "ar": "وحدة", "tr": "wahda", "m": "a same-size thing we count to measure", "say": "One cube is 1 unit.", "forms": ["unit", "units"], "pic": "unit"},
+  "no-gaps": {"w": "no gaps", "ar": "بدون فراغات", "tr": "bidun faraghat", "m": "the cubes touch, end to end", "say": "Put the cubes with no gaps.", "forms": ["no gaps"], "pic": "nogaps"},
+  "longer": {"w": "longer", "ar": "أطول", "tr": "atwal", "m": "has more length", "say": "The yellow pencil is longer.", "forms": ["longer"], "pic": "longer"},
+  "shorter": {"w": "shorter", "ar": "أقصر", "tr": "aqsar", "m": "has less length or height", "say": "The yellow pencil is shorter.", "forms": ["shorter"], "pic": "shorter"},
+  "taller": {"w": "taller", "ar": "أطول", "tr": "atwal", "m": "has more height", "say": "The yellow flower is taller.", "forms": ["taller"], "pic": "taller"},
+  "longest": {"w": "longest", "ar": "الأطول", "tr": "al-atwal", "m": "the most length", "say": "The yellow pencil is the longest.", "forms": ["longest"], "pic": "longest"},
+  "shortest": {"w": "shortest", "ar": "الأقصر", "tr": "al-aqsar", "m": "the least length", "say": "The yellow pencil is the shortest.", "forms": ["shortest"], "pic": "shortest"},
+  "tallest": {"w": "tallest", "ar": "الأطول", "tr": "al-atwal", "m": "the most height", "say": "The yellow flower is the tallest.", "forms": ["tallest"], "pic": "tallest"},
+  "o-clock": {"w": "o’clock", "ar": "تمامًا", "tr": "tamaman", "m": "the minute hand points to 12", "say": "It is 3 o’clock.", "forms": ["o[’']clock"], "pic": "oclock"},
+  "half-past": {"w": "half past", "ar": "والنصف", "tr": "wan-nisf", "m": "the minute hand points to 6", "say": "It is half past 3.", "forms": ["half past"], "pic": "halfpast"},
+  "hour-hand": {"w": "hour hand", "ar": "عقرب الساعات", "tr": "'aqrab as-sa'at", "m": "the short hand: it tells the hour", "say": "The hour hand points to 3.", "forms": ["hour hand"], "pic": "hourhand"},
+  "hour": {"w": "hour", "ar": "ساعة", "tr": "sa'a", "m": "60 minutes", "say": "The minute hand goes around in 1 hour.", "forms": ["hour(?! hand)", "hours"], "pic": "hour"},
+  "day": {"w": "day", "ar": "اليوم", "tr": "al-yawm", "m": "24 hours, the day and the night", "say": "1 day has 24 hours.", "forms": ["day", "days"], "pic": "day"},
+  "minute": {"w": "minute", "ar": "دقيقة", "tr": "daqiqa", "m": "a short unit of time", "say": "The minute hand moves 1 small mark in 1 minute.", "forms": ["minute(?! hand)", "minutes"], "pic": "minute"},
+  "minute-hand": {"w": "minute hand", "ar": "عقرب الدقائق", "tr": "'aqrab ad-daqa'iq", "m": "the long hand on a clock", "say": "The minute hand points to 12.", "forms": ["minute hand"], "pic": "minutehand"}
  },
- "units": {"G1.G.1": {"name": "Shape words", "grade": "Grade 1", "words": ["side", "vertex", "2d-shape", "straight", "face", "flat", "curved-surface", "edge", "3d-shape", "solid", "sort", "group", "rule", "odd-one-out", "compose", "composite-shape", "half-circle", "turn", "clockwise", "counterclockwise"]}},
+ "units": {"G1.G.1": {"name": "Shape words", "grade": "Grade 1", "words": ["side", "vertex", "2d-shape", "straight", "face", "flat", "curved-surface", "edge", "3d-shape", "solid", "sort", "group", "rule", "odd-one-out", "compose", "composite-shape", "half-circle", "turn", "clockwise", "counterclockwise"]},
+  "G1.MD.2": {"name": "Length and height words", "grade": "Grade 1", "words": ["measure", "length", "unit", "no-gaps", "longer", "shorter", "taller", "longest", "shortest", "tallest"]},
+  "G1.MD.4": {"name": "Time words", "grade": "Grade 1", "words": ["o-clock", "half-past", "hour-hand", "minute-hand", "hour", "minute", "day"]}},
  "lessons": {
   "g1-count-sides-on-2d-shapes": ["side", "straight", "2d-shape"],
   "g1-count-vertices-on-2d-shapes": ["vertex", "side"],
@@ -34,7 +53,14 @@
   "g1-sort-3d-shapes": ["sort", "curved-surface", "odd-one-out"],
   "g1-recognise-2d-and-3d-shapes": ["2d-shape", "3d-shape", "solid"],
   "g1-compose-and-recompose-shapes": ["compose", "composite-shape", "half-circle"],
-  "g1-shape-patterns-with-turns": ["turn", "clockwise", "counterclockwise"]
+  "g1-shape-patterns-with-turns": ["turn", "clockwise", "counterclockwise"],
+  "k-measure-length-using-objects": ["measure", "length", "unit"],
+  "g1-measure-in-centimetres": ["unit", "no-gaps", "length"],
+  "g1-compare-lengths-and-heights": ["longer", "shorter", "taller"],
+  "g1-order-lengths-and-heights": ["longest", "shortest", "tallest"],
+  "g1-o-clock-and-half-past": ["o-clock", "half-past", "hour-hand"],
+  "g1-hours-in-a-day": ["hour", "day", "hour-hand"],
+  "g1-minutes-in-an-hour": ["minute", "hour", "minute-hand"]
  },
  "skip": {
   "side": ["A triangle has"],
@@ -47,6 +73,13 @@
   "3d-shape": ["Circle the 3D shape."],
   "half-circle": ["Circle the shape the 2 half circles make.", "Circle the shape the 2 quarter circles make.", "Show 1 half circle", "Show 2 half circles"],
   "clockwise": ["the same as a quarter turn counterclockwise"],
-  "counterclockwise": ["the same as a three-quarter turn clockwise"]
+  "counterclockwise": ["the same as a three-quarter turn clockwise"],
+  "shorter": ["Jaber says"],
+  "longer": ["Jaber says"],
+  "half-past": ["the clock that shows", "all the clocks that show", "Circle the time.", "Hamad draws"],
+  "o-clock": ["Draw the hands.", "Circle the time."],
+  "hour": ["minutes in", "How many minutes", "and how many minutes", "Circle the unit.", "half an hour", "a quarter of an hour", "for 1 hour and", "1 hour is", "1 hour 50"],
+  "minute": ["Circle the unit.", "Circle the time for"],
+  "day": ["How many hours", "A day is 12 hours", "in 1 day", "24 hours in a day", "in the day", "Circle the unit."]
  }
 }

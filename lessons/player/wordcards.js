@@ -83,18 +83,20 @@
     e.stopImmediatePropagation(); }, true);
 
   /* ---- the highlights on the slide */
-  const NO_SEC = /^(Title|Warm-up|Where we are|Check|Exit|Homework)$/, NO_IN = 'svg,style,script,button,.bar,.answer,.badge,.choices,.choice,.opt,.spick,.jbox,.sbox,.pm,[hidden]';
+  const NO_SEC = /^(Title|Warm-up|Where we are|Check|Exit|Homework)$/, NO_IN = 'svg,style,script,button,.bar,.answer,.badge,.choices,.choice,.opt,.spick,.jbox,.sbox,.pm,.talkf,[hidden]';
   const flat = s => s.replace(/\s+/g, ' ').trim();
   function off(sec) {
     if (NO_SEC.test(sec.dataset.sec) || /^Mastery/.test(sec.dataset.sec)) return true;
     const b = sec.querySelector('.bar'), t = b ? flat(b.textContent) : ''; return /answers\b/i.test((b && b.querySelector('span') || b || {}).textContent || '') || /^Mastery/i.test(t);
   }
+  // a word whose card would give this slide's answer. Let's learn teaches the words, so it holds none back
+  const held = (id, txt) => (D.skip[id] || []).some(s => txt.includes(s));
   function find(sec) {   // [{id, range}]: the first place of each word
-    const out = [], txt = flat(sec.textContent), walk = document.createTreeWalker(sec, NodeFilter.SHOW_TEXT, { acceptNode: t => t.parentElement.closest(NO_IN) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT }), nodes = [];
+    const out = [], txt = sec.dataset.sec === 'Learn' ? '' : flat(sec.textContent), walk = document.createTreeWalker(sec, NodeFilter.SHOW_TEXT, { acceptNode: t => t.parentElement.closest(NO_IN) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT }), nodes = [];
     while (walk.nextNode()) if (walk.currentNode.data.trim()) nodes.push(walk.currentNode);
     const chips = nodes.filter(t => t.parentElement.matches('.chip>b'));
     mine.forEach(id => {
-      if ((D.skip[id] || []).some(s => txt.includes(s))) return;
+      if (held(id, txt)) return;
       const re = new RegExp('(?<![\\w-])(?:' + D.words[id].forms.slice().sort((a, b) => b.length - a.length).join('|') + ')(?![\\w-])', 'i');
       for (const t of chips.concat(nodes)) {   // on Let's learn: the word in its own box
          const m = re.exec(t.data); if (!m) continue; const r = document.createRange(); r.setStart(t, m.index); r.setEnd(t, m.index + m[0].length);
@@ -115,7 +117,8 @@
         const p = r.h * .1; b.style.cssText = `left:${r.x - 5}px;top:${r.y + p}px;width:${r.w + 10}px;height:${r.h - p}px`; return b; }));
       if (had) { const b = lay.querySelector(`[data-id="${had}"]`); if (b) b.focus({ preventScroll: true }); } };
     const ask = () => { if (!due) due = requestAnimationFrame(draw); };
-    lay.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; e.preventDefault(); e.stopPropagation(); open(b.dataset.id); });
+    lay.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; e.preventDefault(); e.stopPropagation();
+      const s = stage.querySelector(':scope > section.on'), txt = s && s.dataset.sec !== 'Learn' ? flat(s.textContent) : ''; open(b.dataset.id, mine.filter(id => !held(id, txt))); });   // Next does not reach a held word either
     ['pointerdown', 'pointerup', 'mousedown', 'touchstart', 'dblclick'].forEach(v => lay.addEventListener(v, e => e.stopPropagation(), { passive: true }));
     new MutationObserver(ms => { if (ms.some(m => !lay.contains(m.target) && !(m.target === stage && m.type === 'childList' && [...m.addedNodes, ...m.removedNodes].every(x => x === lay)))) ask(); }).observe(stage, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['class', 'style', 'hidden'] });
     new MutationObserver(ask).observe(document.body, { attributes: true, attributeFilter: ['class'] });
