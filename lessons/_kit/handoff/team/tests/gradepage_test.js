@@ -59,6 +59,11 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
       return { req: document.querySelectorAll('[data-as-exam]').length, pc: new Set(C.map(e => e.dataset.paceCol)).size, wk: document.querySelectorAll('[data-as-week]').length, named: Q.length > 0 && Q.every(e => ((e.querySelector('.nm') || {}).textContent || '').length > 4),
         fit: C.every(e => { const q = e.querySelector('.ab3-blk'); return !q || q.getBoundingClientRect().right <= e.getBoundingClientRect().right + 1; }) }; });
     ok((As.req === 1 || g === 'PK') && As.pc === 3 && As.wk > 0 && As.named && As.fit, `${g}: Assessments: domain assessment, three pacings, every weekly quiz named, no button under the next column ${JSON.stringify(As)}`);
+    // each type has its own heading that says what it tests; a week opens the lessons its quizzes test
+    await p.evaluate(() => document.querySelector('.pc-wb').click()); await p.waitForTimeout(80);
+    const Ty = await p.evaluate(() => { const S = [...document.querySelectorAll('[data-as-type]')], W = document.querySelector('[data-as-week]'); return { types: S.map(e => e.dataset.asType).join(), why: S.every(e => e.querySelector('.pc-th p').textContent.length > 30), odd: S.some(e => /undefined|NaN|null|\b0 (new )?question/.test(e.textContent)),
+      lists: [...W.querySelectorAll('.pc-ac')].every(c => !c.querySelector('.ab3-blk') || c.querySelectorAll('li').length > 0) }; });
+    ok(/unit,week$/.test(Ty.types) && (g === 'PK' || /domain/.test(Ty.types)) && Ty.why && !Ty.odd && Ty.lists, `${g}: Assessments: a heading for each type, what it tests, a week opens its lessons ${JSON.stringify(Ty)}`);
     await p.click('[data-grade-tab=teach]'); await p.waitForTimeout(100);
   }
   // a standard's code on a lesson row opens every lesson for it, over the page
