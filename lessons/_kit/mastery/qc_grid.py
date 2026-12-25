@@ -88,9 +88,9 @@ class L:
             if all(s.ins(p) and (all(p) if s.q4 else min(p) > 1 or not s.axes) for p in S) and (S[0], a, b) not in s.used and (_ > 2500 or S[0] not in s.used and (k, a, b) not in s.used) and ok(S): s.used |= {S[0], (S[0], a, b), (k, a, b)}; return k, S
         raise SystemExit('no shape left')
 
-def mk(q, how, ans, tools, say, cv, a, key, short, done=0, before=None):
+def mk(q, how, ans, tools, say, cv, a, key, short, done=0, before=None, st=''):          # st = the picture with step 1 done on it
     q = q.replace('-axis', '\u2011axis')      # stays on one line
-    p = P(q, how, ans, tools, say, cv, q=True, done=done); p['fig'] = [before or a, key]; return art(p, a, key, short, True)
+    p = P(q, how, ans, tools, say, cv, q=True, done=done); p['fig'] = [before or a, key]; return art(p, done and st or a, key, short, True)
 def qg(pts, **k): return dict(k='quadgrid', pts=[[*p[0], p[1]] if isinstance(p[0], tuple) else list(p) for p in pts], **k)
 def cgt(s, pts): return [] if s.q4 else [dict(k='coordgrid', xmax=s.n, ymax=s.n, points=[[*p, n] for p, n in pts], plot=True)]
 def go(p):
@@ -98,8 +98,9 @@ def go(p):
     x, y = p; return AND([w for v, w in ((x, f'{abs(x)} {lr(x)}'), (y, f'{abs(y)} {ud(y)}')) if v])
 def cvp(p, n): return (['Put a counter on 0.', f'Move it {abs(p[0])} {lr(p[0])}, then {abs(p[1])} {ud(p[1])}.' if p[0] and p[1] else f'Move it {go(p)}.', f'This is {nc(p, n)}.'], ['Draw the x-axis and the y-axis.', f'Go {go(p)} from 0.', f'Draw a dot. Label it {n}.'])
 def fromo(g, p, only=''): return g.move((0, 0), *p, only=only)
-def hx(s, x): return f'Across: [[{m(x)}]]' if not s.q4 else f'Go {abs(x)} {lr(x)}: x is [[{m(x)}]]' if x else 'On the y-axis: x is [[0]]'
-def hy(s, y): return f'Up: [[{m(y)}]]' if not s.q4 else f'Go {abs(y)} {ud(y)}: y is [[{m(y)}]]' if y else 'On the x-axis: y is [[0]]'
+def hx(s, x): return f'Go across: x is [[{m(x)}]]' if not s.q4 else f'Go across: {abs(x)} {lr(x)}, x is [[{m(x)}]]'
+def hy(s, y): return f'Go up: y is [[{m(y)}]]' if not s.q4 else f'Go up or down: {abs(y)} {ud(y)}, y is [[{m(y)}]]'
+def ring(g, p): return f'<circle cx="{g.X(0):.1f}" cy="{g.Y(0):.1f}" r="7" fill="{BL}"/>' if p == (0, 0) else f'<circle cx="{g.X(p[0]):.1f}" cy="{g.Y(p[1]):.1f}" r="13" fill="{YE}"/>'
 
 # ---------------------------------------------------------------- read and plot
 def axt(s, p, n):
@@ -111,7 +112,7 @@ def read(s, done=0, draw=False, p=None):
     if 0 in p and not draw and not s.q4: T = T[:-1] + [axt(s, p, n)]
     sy = (f'I start at 0. / I go {go(p)}.', f'{n} is at [{C(p)}].')
     if draw: return mk(f'Plot {nc(p, n)}.', [hx(s, p[0]).replace('[[', '').replace(']]', ''), hy(s, p[1]).replace('[[', '').replace(']]', ''), f'Draw a dot. Write [[{nc(p, n)}]]'], f'{n} is {go(p)} from 0.', T, sy, cvp(p, n), g.svg(), key, C(p), done)
-    return mk(f'Write the coordinates of {n}.', [hx(s, p[0]), hy(s, p[1]), f'Write: [[w|{C(p)}]]'], C(p), T, sy, cvp(p, n), g.svg(g.dot(p, n)), key, C(p), done)
+    return mk(f'Write the coordinates of {n}.', [hx(s, p[0]), hy(s, p[1]), f'Write (x, y): [[w|{C(p)}]]'], C(p), T, sy, cvp(p, n), g.svg(g.dot(p, n)), key, C(p), done, st=g.svg((fromo(g, p, 'x') if p[0] else ring(g, (0, 0))) + g.dot(p, n)))
 def chRead(s):
     p = (-2, 3) if s.q4 else (4, 3); g = s.cg(); x, y = p
     c = [('Go across', f'Start at 0. Count {{b:{abs(x)} {lr(x)}}}. x is {{b:{m(x)}}}.', g.svg(fromo(g, p, 'x') + g.dot(p, 'A'))), ('Go up' + (' or down' if s.q4 else ''), f'Now count {{o:{y} up}}. y is {{o:{y}}}.', g.svg(fromo(g, p) + g.dot(p, 'A'))),
@@ -121,20 +122,20 @@ def axisp(s, done=0, draw=False):
     v = s.r.choice([i for i in range(1, s.n) if (i, 'ax') not in s.used]); s.used.add((v, 'ax')); s.sw = not getattr(s, 'sw', False); return read(s, done, draw, (0, v) if s.sw else (v, 0))
 def chAxis(s):
     g = s.cg(); a, b = (0, 4), (5, 0)
-    c = [('On the y-axis', 'A is on the {o:y-axis}. We do not go across, so x is {b:0}.', g.svg(fromo(g, a) + g.dot(a, 'A'))), ('Count up', '{o:4 up}. A is at {y:(0, 4)}.', svg(120, hl(58, 38, 104, 42) + tx(110, 70, f'(<tspan fill="{BL}">0</tspan>, <tspan fill="{OR}">4</tspan>)', 32))), ('On the x-axis', 'B is on the {b:x-axis}. We do not go up, so y is {o:0}. B is at {y:(5, 0)}.', g.svg(fromo(g, b) + g.dot(b, 'B')))]
+    c = [('Go across', 'A is on the {o:y-axis}. We do not go across, so x is {b:0}.', g.svg(ring(g, (0, 0)) + g.dot(a, 'A'))), ('Go up', 'Count {o:4 up}. y is {o:4}.', g.svg(fromo(g, a) + g.dot(a, 'A'))), ('Write (x, y)', 'A is at {y:(0, 4)}. B goes {b:5 across} and does not go up: {y:(5, 0)}. {g:✓}', g.svg(fromo(g, b) + g.dot(a, 'A') + g.dot(b, 'B')))]
     return chart('Points on an axis', 'Where are A and B?', c, 'Write the 0. A point needs <b>2</b> numbers.', '“A is 0 across and 4 up. A is at (0, 4).”')
 
 def letter(s, done=0, draw=False):
     if draw: return plot2(s, done)
     p = s.pt(); x, y = p; g = s.g(); O = [p, (y, x)]; O += [s.pt(lambda q: q != (y, x) and min(abs(q[0] - a) + abs(q[1] - b) for a, b in O) > 1)]; O += [s.pt(lambda q: min(abs(q[0] - a) + abs(q[1] - b) for a, b in O) > 1)]
     s.r.shuffle(O); N = 'ABCD'; n = N[O.index(p)]; D = ''.join(g.dot(q, N[i]) for i, q in enumerate(O))
-    return mk(f'Which point is at {C(p)}?', [f'Across: {m(x)}', f'Up: {m(y)}', f'So the point is [[{n}]]'] if not s.q4 else [f'{abs(x)} {lr(x)}', f'{abs(y)} {ud(y)}', f'So the point is [[{n}]]'], n, [qg([(p, n)], ask='plot', fin=dict(say=f'The point at {C(p)} is [{n}].'))], (f'I start at 0. / I go {go(p)}.', f'The point is [{n}].'), cvp(p, n), g.svg(D), g.svg(D + fromo(g, p) + g.dot(p, n, GR)), n, done)
+    return mk(f'Which point is at {C(p)}?', [f'Go across: [[{m(x)}]]', f'Go up: [[{m(y)}]]', f'Read the letter: [[{n}]]'], n, [qg([(p, n)], ask='plot', fin=dict(say=f'The point at {C(p)} is [{n}].'))], (f'I start at 0. / I go {go(p)}.', f'The point is [{n}].'), cvp(p, n), g.svg(D), g.svg(D + fromo(g, p) + g.dot(p, n, GR)), n, done, st=g.svg(D + fromo(g, p, 'x')))
 def plot2(s, done=0):
     p = s.pt(); q = p[::-1]; s.used.add(q); a, b = s.ltr(2); g = s.g(); k = f'{nc(p, a)} and {nc(q, b)}'
     return mk(f'Plot {k}.', [f'{a}: go {go(p)}', f'{b}: go {go(q)}', f'Label them: [[w|{k}]]'], f'{a} is {go(p)} from 0. {b} is {go(q)}.', [qg([(p, a), (q, b)], ask='plot')], (f'{a}: I go {go(p)}. / {b}: I go {go(q)}.', f'I plot [{k}].'), cvp(p, a), g.svg(), g.svg(fromo(g, p) + g.dot(p, a, GR) + g.dot(q, b, GR)), C(q), done)
 def chLetter(s):
     g = s.cg(); p, q = (2, 4), (4, 2); D = g.dot(p, 'A') + g.dot(q, 'B') + g.dot((5, 5), 'C')
-    c = [('Start at 0', 'The first number is {b:2}. Go {b:2 across}.', g.svg(D + fromo(g, p, 'x'))), ('Go up', 'The second number is {o:4}. Go {o:4 up}.', g.svg(D + fromo(g, p))), ('Read the letter', 'You land on {y:A}. {g:✓}', g.svg(f'<circle cx="{g.X(2)}" cy="{g.Y(4)}" r="13" fill="{YE}"/>' + D))]
+    c = [('Go across', 'Start at 0. The first number is {b:2}. Go {b:2 across}.', g.svg(D + fromo(g, p, 'x'))), ('Go up', 'The second number is {o:4}. Go {o:4 up}.', g.svg(D + fromo(g, p))), ('Read the letter', 'You land on {y:A}. {g:✓}', g.svg(f'<circle cx="{g.X(2)}" cy="{g.Y(4)}" r="13" fill="{YE}"/>' + D))]
     return chart('Find the point', 'Which point is at ({b:2}, {o:4})?', c, 'B is at (4, 2). The numbers are the same, but the order is <b>not</b>.', '“2 across, 4 up. The point is A.”')
 
 def bad(s, p):
@@ -147,7 +148,7 @@ def right(s, done=0, draw=False, ok=False):
     p = s.pt(); q, why = bad(s, p); n = s.ltr(); w = s.w(); g = s.g(); key = g.svg(fromo(g, p) + g.dot(p, n, GR)); T = (cgt(s, [(p, n)]) if draw else []) + [qg([(p, n)], ask='plot' if draw else 'read')]
     if draw: return mk(f'{w} plots {nc(p, n)} in the wrong place. Plot it in the right place.', [f'Across: [[{m(p[0])}]]', f'{"Up" if p[1] > 0 else "Down"}: [[{m(p[1])}]]', f'Plot [[{nc(p, n)}]]'], f'{n} is {go(p)} from 0. {why}', T, (f'I start at 0. / I go {go(p)}.', f'{n} is at [{C(p)}].'), cvp(p, n), g.svg(g.dot(q, n)), g.svg(fromo(g, p) + g.dot(q, '', '#999') + g.dot(p, n, GR)), C(p), done)
     if ok: why = f'{w} read x first, then y.'
-    return mk(f'{w} says {n} is at {C(p if ok else q)}. Is {w} right?', [f'Read it: {n} is at [[w|{C(p)}]]', 'Same numbers, same order? [[' + ('Yes' if ok else 'No') + ']]', f'Say why: [[w|{why}]]'], f'{"Yes" if ok else "No"}. {n} is at {C(p)}. {why}', T, ('I read the point myself. / Then I compare.', f'{n} is at [{C(p)}]. / {w} is [{"right" if ok else "not right"}].'), cvp(p, n), g.svg(g.dot(p, n)), key, C(p), done)
+    return mk(f'{w} says {n} is at {C(p if ok else q)}. Is {w} right?', [f'Read it yourself: [[w|{C(p)}]]', 'Compare: the same? [[' + ('Yes' if ok else 'No') + ']]', f'Say why: [[w|{why}]]'], f'{"Yes" if ok else "No"}. {n} is at {C(p)}. {why}', T, ('I read the point myself. / Then I compare.', f'{n} is at [{C(p)}]. / {w} is [{"right" if ok else "not right"}].'), cvp(p, n), g.svg(g.dot(p, n)), key, C(p), done, st=g.svg(fromo(g, p) + g.dot(p, n)))
 right.pair = True
 def chRight(s):
     g = s.cg(); p = (-3, 2) if s.q4 else (5, 2); q = p[::-1]
@@ -157,12 +158,12 @@ def chRight(s):
 
 # ---------------------------------------------------------------- shapes on a grid
 def verts(s, done=0, draw=False, kinds=('triangle', 'rectangle', 'square')):
-    if not draw: kinds = ('triangle',)
+    draw = True          # the chart is for plotting: every problem plots and joins
     k, S = s.shape(kinds); N = 'ABCD'[:len(S)]; g = s.g(); o = mid(S); D = lambda c='#111': ''.join(g.dot(p, n, c, o) for p, n in zip(S, N)); full = AND([nc(p, n) for p, n in zip(S, N)])
     t = [qg(list(zip(S, N)), ask='plot', **(dict(shape=k, fin=dict(say=f'Join the points in order. It is a [{k}].')) if draw else {}))]; cv = cvp(S[0], 'A'); key = g.svg(g.poly(S, GR, HH) + D(BL))
     if draw:
         why = '3 sides' if k == 'triangle' else '4 right angles, 4 equal sides' if k == 'square' else '4 right angles, 2 long sides'
-        return mk(f'Plot {full}. Join them in order. Name the shape.', [f'Plot each point. Start at 0 each time.', f'Join {", ".join(N)} and back to A.', f'It has {why}: [[w|{k}]]'], f'It is a {k}.', t, ('I plot the points. / I join them in order.', f'It is a [{k}].'), cv, g.svg(), key, k, done, before=g.svg(D()))
+        return mk(f'Plot {full}. Join them in order. Name the shape.', [f'Plot each point: {", ".join(N)}', f'Join in order: {", ".join(N)}, A', f'Name the shape: [[w|{k}]]'], f'It is a {k}.', t, ('I plot the points. / I join them in order.', f'It is a [{k}].'), cv, g.svg(), key, k, done, before=g.svg(D()), st=g.svg(D()))
     return mk(f'Write the coordinates of A, B and C.', [f'{n}: [[w|{C(p)}]]' for p, n in zip(S, N)], full, t, ('I start at 0 each time. / I go across, then up' + (' or down.' if s.q4 else '.'), f'{N[-1]} is at [{C(S[-1])}].'), cv, g.svg(g.poly(S) + D()), g.svg(g.poly(S) + D(GR)), C(S[-1]), done)
 def chShape(s):
     S = [(-3, -2), (3, -2), (3, 2), (-3, 2)] if s.q4 else [(1, 2), (5, 2), (5, 5), (1, 5)]; N = 'ABCD'; g = s.cg(); o = mid(S); D = ''.join(g.dot(p, n, '#111', o) for p, n in zip(S, N))
@@ -173,10 +174,10 @@ def rectV(s):
     k, S = s.shape(('rectangle',)); a, b, c, d = S; return s.r.choice([(a, b, c, d), (b, a, d, c), (d, c, b, a), (c, d, a, b)])
 def corner(s, done=0, draw=False):
     S = rectV(s); A, B, Q, D = S; g = s.g(); o = mid(S); dt = lambda n=3, c='#111': ''.join(g.dot(p, l, c, o) for p, l in list(zip(S, 'ABCD'))[:n]); pic = g.svg(dt()); key = g.svg(g.poly(S, BL) + dt() + g.dot(D, 'D', GR, o))
-    how = [f'D is in line with A: x is [[{m(D[0])}]]', f'D is level with C: y is [[{m(D[1])}]]', f'Write: D [[w|{C(D)}]]']; t = [qg(list(zip(S, 'ABC')), ask='corner')]
+    how = ['Draw the 2 sides: AB, BC', f'Look at A and C: x [[{m(D[0])}]], y [[{m(D[1])}]]', f'Write D: [[w|{C(D)}]]']; t = [qg(list(zip(S, 'ABC')), ask='corner')]
     say = ('D has the same x as A. / D has the same y as C.', f'D is at [{C(D)}].'); cv = (['Put counters on A, B and C.', 'Make the 2 sides with straws.', 'Add 2 more straws. They meet at D.'], ['Draw A, B and C on a grid.', 'Draw the 2 sides.', 'Draw the 2 missing sides.'])
     if draw: return mk(f'Plot {AND([nc(p, l) for p, l in zip(S, "ABC")])}. Plot D to make a rectangle. Write its coordinates.', how, f'D is at {C(D)}.', t, say, cv, g.svg(), key, C(D), done, before=pic)
-    return mk('A, B and C are 3 vertices of a rectangle. Find D.', how, f'D {C(D)}', t, say, cv, pic, key, C(D), done)
+    return mk('A, B and C are 3 vertices of a rectangle. Find D.', how, f'D {C(D)}', t, say, cv, pic, key, C(D), done, st=g.svg(g.line(A, B) + g.line(B, Q) + dt()))
 def chCorner(s):
     S = [(-3, -2), (2, -2), (2, 3), (-3, 3)] if s.q4 else [(1, 2), (5, 2), (5, 5), (1, 5)]; S = S if not s.q4 else [(-3, -2), (3, -2), (3, 2), (-3, 2)]; A, B, Q, D = S; g = s.cg(); o = mid(S); d = ''.join(g.dot(p, l, '#111', o) for p, l in zip(S, 'ABC'))
     c = [('Draw the 2 sides', 'Join A to B and B to C. A rectangle needs 2 more sides.', g.svg(g.line(A, B) + g.line(B, Q) + d)), ('Look at A and C', f'D is {{b:straight above A}}: x is {{b:{m(D[0])}}}. D is {{o:level with C}}: y is {{o:{m(D[1])}}}.', g.svg(g.line(A, B) + g.line(B, Q) + g.line(A, D, BL, 3, True) + g.line(Q, D, OR, 3, True) + d)), ('Write D', f'D is at {{y:{C(D)}}}. {{g:✓}}', g.svg(g.poly(S, GR, HH) + d + g.dot(D, 'D', GR, o)))]
@@ -184,9 +185,9 @@ def chCorner(s):
 def square(s, done=0, draw=False):
     k, S = s.shape(('square',))
     A, B, Q, D = S; a = B[0] - A[0]; g = s.g(); o = mid(S); d = ''.join(g.dot(p, l, '#111', o) for p, l in zip(S, 'AB')); base = g.svg(g.line(A, B) + d); key = g.svg(g.poly(S, BL) + d + g.dot(Q, 'C', GR, o) + g.dot(D, 'D', GR, o)); full = f'C {C(Q)} and D {C(D)}'
-    how = [f'A to B: [[{a}]] units', f'{a} up from B: C [[w|{C(Q)}]]', f'{a} up from A: D [[w|{C(D)}]]']; t = [qg([(A, 'A'), (B, 'B')], ask='square')]; say = (f'The side is {a} units. / I go {a} up from A and from B.', f'C is at [{C(Q)}]. / D is at [{C(D)}].'); cv = ([f'Make a side of {a} with a straw.', 'Make 3 more straws the same.', 'Put them on a grid. Read the 2 new vertices.'], ['Draw A and B on a grid.', f'Draw a side {a} up from B.', f'Draw a side {a} up from A.'])
+    how = [f'Count the side: [[{a}]] units', f'Go up the same: [[{a}]] up from A and from B', f'Write C and D: [[w|{C(Q)}]] and [[w|{C(D)}]]']; t = [qg([(A, 'A'), (B, 'B')], ask='square')]; say = (f'The side is {a} units. / I go {a} up from A and from B.', f'C is at [{C(Q)}]. / D is at [{C(D)}].'); cv = ([f'Make a side of {a} with a straw.', 'Make 3 more straws the same.', 'Put them on a grid. Read the 2 new vertices.'], ['Draw A and B on a grid.', f'Draw a side {a} up from B.', f'Draw a side {a} up from A.'])
     if draw: return mk(f'Plot {nc(A, "A")} and {nc(B, "B")}. Draw a square above AB. Write C and D.', how, full, t, say, cv, g.svg(), key, C(D), done, before=base)
-    return mk('AB is the bottom side of a square. Find C and D.', how, full, t, say, cv, base, key, C(D), done)
+    return mk('AB is the bottom side of a square. Find C and D.', how, full, t, say, cv, base, key, C(D), done, st=g.svg(g.line(A, B, BL, 4) + d + lt(g.X(o[0]), g.Y(A[1]) - 7, a, 18, BL)))
 def chSquare(s):
     S = [(-2, -2), (2, -2), (2, 2), (-2, 2)] if s.q4 else [(1, 2), (4, 2), (4, 5), (1, 5)]; A, B, Q, D = S; a = B[0] - A[0]; g = s.cg(); o = mid(S); d = ''.join(g.dot(p, l, '#111', o) for p, l in zip(S, 'AB'))
     c = [('Count the side', f'From A to B is {{b:{a} units}}.', g.svg(g.line(A, B, BL, 4) + d + lt(g.X(o[0]) + 13, g.Y(A[1]) - 7, a, 18, BL))), ('Go up the same', f'All sides are equal. Go {{o:{a} up}} from B and {{o:{a} up}} from A.', g.svg(g.line(A, B, BL, 4) + arr(g.X(B[0]), g.Y(B[1]), g.X(Q[0]), g.Y(Q[1]), OR) + arr(g.X(A[0]), g.Y(A[1]), g.X(D[0]), g.Y(D[1]), OR) + d)), ('Write C and D', f'C {{y:{C(Q)}}} and D {{y:{C(D)}}}. {{g:✓}}', g.svg(g.poly(S, GR, HH) + d + g.dot(Q, 'C', GR, o) + g.dot(D, 'D', GR, o)))]
@@ -196,25 +197,25 @@ def length(s, done=0, draw=False):
         v = not getattr(s, 'v', False); c, a, b = s.rnd(), s.rnd(), s.rnd(); a, b = sorted((a, b))
         if not (s.q4 and a * b >= 0) and b - a > 2 and (b - a, 'len') not in s.used and (not s.q4 or -a != b) and (c, 'ln') not in s.used: break
     s.v = v; s.used |= {(b - a, 'len'), (c, 'ln')}; A, B = ((c, a), (c, b)) if v else ((a, c), (b, c)); g = s.g(); d = b - a; al = lambda q: g.dot(A, 'A', q, (A[0], A[1] - 1) if not v else (c - 1, b)) + g.dot(B, 'B', q, (A[0], A[1] - 1) if not v else (c - 1, a)); T = sq(d, 'unit')
-    if s.q4: how = [f'From {m(a)} to 0: [[{-a}]] units', f'From 0 to {b}: [[{b}]] units', f'So in all: {-a} + {b} = [[{T}]]']; say = (f'From {m(a)} to 0 is {-a}. / From 0 to {b} is {b}.', f'The line is [{T}] long.')
-    else: how = [f'Same {"x" if v else "y"}, so look at {"y" if v else "x"}: [[{a}]] and [[{b}]]', f'So take away: {b} − {a} = [[{T}]]']; say = (f'The points are at {a} and {b}. / I find {b} − {a}.', f'The line is [{T}] long.')
+    if s.q4: how = [f'Count to 0: [[{-a}]]', f'Count on from 0: [[{b}]]', f'Add the 2 parts: {-a} + {b} = [[{T}]]']; say = (f'From {m(a)} to 0 is {-a}. / From 0 to {b} is {b}.', f'The line is [{T}] long.')
+    else: how = [f'Look at the numbers: [[{"x" if v else "y"}]] is the same', f'Find the 2 ends: [[{a}]] and [[{b}]]', f'Take away: {b} − {a} = [[{T}]]']; say = (f'The points are at {a} and {b}. / I find {b} − {a}.', f'The line is [{T}] long.')
     t = [qg([(A, 'A'), (B, 'B')], ask='length')]; cv = (['Put counters on A and B.', 'Lay a string from A to B.', 'Count the squares next to the string.'], ['Draw A and B on a grid.', 'Join them.', 'Count each square on the line.']); pic = g.svg(g.line(A, B) + al('#111')); key = g.svg(g.line(A, B, BL, 4) + al(GR) + (lt(g.X(c) + (-14 if c > 0 else 14), g.Y((a + b) / 2) + 5, d, 18, RE) if v else lt(g.X((a + b) / 2), g.Y(c) + 20, d, 18, RE)))
     if draw: return mk(f'Plot {nc(A, "A")} and {nc(B, "B")}. Join them. Find the length of the line.', how, f'{T}', t, say, cv, g.svg(), key, T, done, before=pic)
-    return mk('Find the length of the line from A to B.', how, T, t, say, cv, pic, key, T, done)
+    return mk('Find the length of the line from A to B.', how, T, t, say, cv, pic, key, T, done, st=g.svg(g.line(A, B) + g.line(A, (c, 0) if v else (0, c), BL, 4) + al('#111') + (lt(g.X(c) + (-14 if c > 0 else 14), g.Y(a / 2) + 5, -a, 18, BL) if v else lt(g.X(a / 2), g.Y(c) + 20, -a, 18, BL))) if s.q4 else '')
 def chLength(s):
     g = s.cg(); a, b, y = (-3, 2, 2) if s.q4 else (1, 5, 3); A, B = (a, y), (b, y); d = g.dot(A, 'A') + g.dot(B, 'B'); N = lambda k0, k1, c: ''.join(arc(g.X(i), g.X(i + 1), g.Y(y) - 4, True, '', c) for i in range(k0, k1))
     if s.q4: c = [('Count to 0', f'From A to the y-axis is {{b:3}} units.', g.svg(g.line(A, (0, y), BL, 4) + d + lt(g.X(-1.5), g.Y(y) - 7, 3, 18, BL))), ('Count on from 0', 'From the y-axis to B is {o:2} units.', g.svg(g.line(A, (0, y), BL, 4) + g.line((0, y), B, OR, 4) + d + lt(g.X(1), g.Y(y) - 7, 2, 18, OR))), ('Add the 2 parts', '{b:3} + {o:2} = {y:5 units}. {g:✓}', svg(110, eq(54, [('3', 0, 0, BL), '+', ('2', 0, 0, OR), '=', ('5', 0, 0, '#111', None, None, YE)], 34)))]; w, z = 'The line goes past 0. Add the 2 parts. Do <b>not</b> take away.', '“3 to 0, then 2 more. The line is 5 units long.”'
-    else: c = [('Look at the numbers', 'A is at (1, 3). B is at (5, 3). y is the {y:same}.', g.svg(g.line(A, B) + d)), ('Find the 2 x numbers', 'The line goes from {b:1} to {o:5}.', g.svg(g.line(A, B, BL, 4) + g.line((a, 0), A, BL, 1.8, True) + g.line((b, 0), B, OR, 1.8, True) + d)), ('Take away', '{o:5} − {b:1} = {y:4 units}. {g:✓}', svg(110, eq(54, [('5', 0, 0, OR), '−', ('1', 0, 0, BL), '=', ('4', 0, 0, '#111', None, None, YE)], 34)))]; w, z = 'Count the <b>spaces</b>, not the points. From 1 to 5 is 4 units.', '“From 1 to 5 is 4. The line is 4 units long.”'
+    else: c = [('Look at the numbers', 'A is at (1, 3). B is at (5, 3). y is the {y:same}.', g.svg(g.line(A, B) + d)), ('Find the 2 ends', 'x is not the same. The line goes from {b:1} to {o:5}.', g.svg(g.line(A, B, BL, 4) + g.line((a, 0), A, BL, 1.8, True) + g.line((b, 0), B, OR, 1.8, True) + d)), ('Take away', '{o:5} − {b:1} = {y:4 units}. {g:✓}', svg(110, eq(54, [('5', 0, 0, OR), '−', ('1', 0, 0, BL), '=', ('4', 0, 0, '#111', None, None, YE)], 34)))]; w, z = 'Count the <b>spaces</b>, not the points. From 1 to 5 is 4 units.', '“From 1 to 5 is 4. The line is 4 units long.”'
     return chart('How long is the line?', 'Find the line from A to B.', c, w, z)
 def nextp(s, done=0, draw=False):
     while 1:
         dx, dy = s.r.choice([(1, 1), (1, 2), (2, 1), (2, 2), (1, -1), (1, -2), (2, -1), (3, 1), (1, 3), (3, 2), (2, 3), (3, -1), (2, -2)]); p = s.r.randint(0, 4), s.r.randint(0, s.n); S = [(p[0] + i * dx, p[1] + i * dy) for i in range(4)]
         if all(s.ins(q) for q in S) and ((dx, dy), 'nx') not in s.used: break
     s.used.add(((dx, dy), 'nx')); g = s.g(); D = lambda n=3: ''.join(g.dot(q, 'ABC'[i], '#111', (q[0] + 1, q[1] - .1)) if i < 3 else '' for i, q in enumerate(S[:n])); E = S[3]; pic = g.svg(D()); key = g.svg(g.line(S[0], E, '#999', 2, True) + g.move(S[2], dx, dy) + D() + g.dot(E, 'D', GR))
-    how = [f'Each time: [[{way(dx, dy).replace(" squares", "").replace(" square", "")}]]', f'From C: {S[2][0]} + {dx} = [[{E[0]}]] and {sm(S[2][1], dy)} = [[{E[1]}]]', f'Write: D [[w|{C(E)}]]']; t = [qg([(S[2], 'C', 'D')], mv='slide', dx=dx, dy=dy, wd='math')]; say = (f'Each point is {way(dx, dy)} from the last. / I do it one more time.', f'The next point is [{C(E)}].'); cv = (['Put counters on A, B and C.', f'Move from A to B: {way(dx, dy)}.', 'Do the same move from C.'], ['Draw A, B and C.', 'Join them with a ruler.', 'Go on with the line. Draw D.'])
+    how = [f'Find the move: [[{way(dx, dy).replace(" squares", "").replace(" square", "")}]]', f'Do it again: {S[2][0]} + {dx} = [[{E[0]}]], {sm(S[2][1], dy)} = [[{E[1]}]]', f'Write the point: [[w|{C(E)}]]']; t = [qg([(S[2], 'C', 'D')], mv='slide', dx=dx, dy=dy, wd='math')]; say = (f'Each point is {way(dx, dy)} from the last. / I do it one more time.', f'The next point is [{C(E)}].'); cv = (['Put counters on A, B and C.', f'Move from A to B: {way(dx, dy)}.', 'Do the same move from C.'], ['Draw A, B and C.', 'Join them with a ruler.', 'Go on with the line. Draw D.'])
     k = AND([nc(q, l) for q, l in zip(S, 'ABC')])
     if draw: return mk(f'Plot {k}. They are on a line. Plot the next point\u00a0D. Write\u00a0D.', how, f'D is at {C(E)}.', t, say, cv, g.svg(), key, C(E), done, before=pic)
-    return mk('The points make a pattern on a line. Find the next point\u00a0D.', how, f'D {C(E)}', t, say, cv, pic, key, C(E), done)
+    return mk('The points make a pattern on a line. Find the next point\u00a0D.', how, f'D {C(E)}', t, say, cv, pic, key, C(E), done, st=g.svg(g.move(S[0], dx, dy) + D()))
 def chNext(s):
     g = s.cg(); S = [(0, 1), (1, 2), (2, 3), (3, 4)]; S = [(0, 0), (1, 2), (2, 4), (3, 6)]; g = Gr(0, 6, 0, 6, True, 144); D = ''.join(g.dot(q, l, '#111', (q[0] + 1, q[1] - .1)) for q, l in zip(S, 'ABC'))
     c = [('Find the move', 'A to B: {b:1 right}, {o:2 up}. B to C is the same.', g.svg(g.move(S[0], 1, 2) + D)), ('Do it again', 'Go {b:1 right} and {o:2 up} from C.', g.svg(g.line(S[0], S[2], '#999', 2, True) + g.move(S[2], 1, 2) + D)), ('Write the point', '2 + {b:1} = 3 and 4 + {o:2} = 6. D is at {y:(3, 6)}. {g:✓}', svg(110, hl(58, 34, 104, 42) + tx(110, 66, f'(<tspan fill="{BL}">3</tspan>, <tspan fill="{OR}">6</tspan>)', 32)))]
@@ -222,21 +223,21 @@ def chNext(s):
 QN = {(1, 1): '1st', (-1, 1): '2nd', (-1, -1): '3rd', (1, -1): '4th'}
 def quad(s, done=0, draw=False):
     if not hasattr(s, 'qs'): s.qs = [k for _ in range(3) for k in QN]; s.r.shuffle(s.qs[:4])
-    k = s.qs.pop(); p = s.pt(lambda p: (p[0] > 0) == (k[0] > 0) and (p[1] > 0) == (k[1] > 0)); n = s.ltr(); a = f'{QN[k]} quadrant'; g = s.g(); key = g.svg(fromo(g, p) + g.dot(p, n, GR)); how = [f'Left or right of 0? [[{lr(p[0])}]]', f'Up or down? [[{ud(p[1])}]]', f'{lr(p[0]).capitalize()} and {ud(p[1])}: so it is the [[{a}]]']
+    k = s.qs.pop(); p = s.pt(lambda p: (p[0] > 0) == (k[0] > 0) and (p[1] > 0) == (k[1] > 0)); n = s.ltr(); a = f'{QN[k]} quadrant'; g = s.g(); key = g.svg(fromo(g, p) + g.dot(p, n, GR)); how = [f'Left or right? [[{lr(p[0])}]]', f'Up or down? [[{ud(p[1])}]]', f'Name the quadrant: [[{a}]]']
     q = f'Plot {nc(p, n)}. Write its quadrant.' if draw else f'Write the quadrant of {n}.'
-    return mk(q, how, f'{a}', [qg([(p, n)], ask='quad')], (f'{n} is {lr(p[0])} and {ud(p[1])}.', f'It is in the [{a}].'), cvp(p, n), g.svg('' if draw else g.dot(p, n)), key, a, done, before=g.svg(g.dot(p, n)))
+    return mk(q, how, f'{a}', [qg([(p, n)], ask='quad')], (f'{n} is {lr(p[0])} and {ud(p[1])}.', f'It is in the [{a}].'), cvp(p, n), g.svg('' if draw else g.dot(p, n)), key, a, done, before=g.svg(g.dot(p, n)), st=g.svg(fromo(g, p, 'x') + g.dot(p, n)))
 def chQuad(s):
     g = s.cg(); p = (-2, 3); Q = lambda lit=0: ''.join((f'<rect x="{g.X(min(0, 3 * a)):.1f}" y="{g.Y(max(0, 3 * b)):.1f}" width="{3 * g.s:.1f}" height="{3 * g.s:.1f}" fill="{YE}" opacity=".6"/>' if n == lit else '') + lt(g.X(a * 1.7), g.Y(b * 1.5) + 6, n, 20, BL) for (a, b), n in QN.items())
     c = [('Left or right?', '−2 is negative: go {b:2 left}.', g.svg(fromo(g, p, 'x') + g.dot(p, 'A'))), ('Up or down?', '3 is positive: go {o:3 up}.', g.svg(fromo(g, p) + g.dot(p, 'A'))), ('Name the quadrant', 'Left and up is the {y:2nd quadrant}. {g:✓}', g.svg(Q('2nd')))]
-    return chart('Which quadrant?', 'A (−2, 3)', c, 'The 1st quadrant is top <b>right</b>. Then go the other way from a clock.', '“Left and up. A is in the 2nd quadrant.”')
+    return chart('Which quadrant?', 'A (−2, 3)', c, 'The 1st quadrant is top <b>right</b>. Then go left, the other way from a clock.', '“Left and up. A is in the 2nd quadrant.”')
 
 # ---------------------------------------------------------------- translations
 def tcv(dx, dy): return (['Put a counter on the start point.', f'Slide it {way(dx, dy)}.', 'Say where it stops.'], ['Draw the grid and the start point.', f'Draw arrows: {way(dx, dy)}.', 'Draw the new point.'])
 def tpoint(s, done=0, draw=False):
     p = s.pt(); dx, dy = s.by(p, k=5 if s.axes and s.n > 6 else 4); q = p[0] + dx, p[1] + dy; a, b = s.ltr(2); g = s.g(); W = way(dx, dy); key = g.svg(g.move(p, dx, dy) + g.dot(p, a) + g.dot(q, b, GR))
-    how = [f'x: {sm(p[0], dx)} = [[{m(q[0])}]]', f'y: {sm(p[1], dy)} = [[{m(q[1])}]]', f'Write: {b} [[w|{C(q)}]]']; t = [qg([(p, a, b)], mv='slide', dx=dx, dy=dy, wd='math')]; say = (f'I start at {C(p)}. / I go {W}.', f'The new point is [{C(q)}].')
+    how = [f'Go left or right: {sm(p[0], dx)} = [[{m(q[0])}]]', f'Go up or down: {sm(p[1], dy)} = [[{m(q[1])}]]', f'Write the new point: {b} [[{C(q)}]]']; t = [qg([(p, a, b)], mv='slide', dx=dx, dy=dy, wd='math')]; say = (f'I start at {C(p)}. / I go {W}.', f'The new point is [{C(q)}].')
     if draw: return mk(f'Plot {nc(p, a)}. Translate it {W}. Plot the new point {b}. Write {b}.', how, f'{b} is at {C(q)}.', t, say, tcv(dx, dy), g.svg(), key, C(q), done, before=g.svg(g.dot(p, a)))
-    return mk(f'Translate {a} {W}. Write the new point {b}.', how, f'{b} {C(q)}', t, say, tcv(dx, dy), g.svg(g.dot(p, a)), key, C(q), done)
+    return mk(f'Translate {a} {W}. Write the new point {b}.', how, f'{b} {C(q)}', t, say, tcv(dx, dy), g.svg(g.dot(p, a)), key, C(q), done, st=g.svg(g.move(p, dx, dy, only='x') + g.dot(p, a)))
 def chTpoint(s):
     g = s.cg(); p, d = ((-2, 3), (4, -5)) if s.q4 else ((1, 2), (4, 3)); q = p[0] + d[0], p[1] + d[1]
     c = [('Go left or right', f'Start at A {C(p)}. Go {{b:{sq(d[0])} {lr(d[0])}}}: {sm(p[0], d[0])} = {{b:{m(q[0])}}}.', g.svg(g.move(p, *d, only='x') + g.dot(p, 'A'))), ('Go up or down', f'Go {{o:{sq(d[1])} {ud(d[1])}}}: {sm(p[1], d[1])} = {{o:{m(q[1])}}}.', g.svg(g.move(p, *d) + g.dot(p, 'A'))), ('Write the new point', f'B is at {{y:{C(q)}}}. {{g:✓}}', g.svg(g.dot(p, 'A') + g.dot(q, 'B', GR)))]
@@ -252,9 +253,9 @@ def tshape(s, done=0, draw=False, tell=False):
     (dx, dy), T = X; g = s.g(); W = way(dx, dy); o = mid(S); N = 'ABCD'[:len(S)]; let = lambda R, c, u='': ''.join(g.dot(p, n + u, c, mid(R)) for p, n in zip(R, N)); fig = g.svg(g.poly(S, '#111', '#9993') + (let(S, '#111') if s.axes else '')); key = g.svg(g.poly(S, '#111', '#9993') + g.move(S[0], dx, dy) + g.poly(T, GR, HH) + (let(S, '#111') if s.axes else ''))
     t = [qg(list(zip(S, N)), mv='slide', dx=dx, dy=dy, **(dict(wd='math') if s.axes else dict(plain=True)))]; L3 = [nc(q, 'the new ' + n) for q, n in zip(T, N)]
     if s.axes:
-        F = AND([C(q) for q in T]); how = [f'Move A: [[w|{C(T[0])}]]', f'Move B: [[w|{C(T[1])}]]', f'Move {AND(list(N[2:]))}: [[w|{AND([C(q) for q in T[2:]])}]]']; say = (f'Every vertex goes {W}.', f'The new vertices are [{F}].'); st = C(T[-1]); t[0]['fin'] = dict(say=f'Join them. The new vertices are [{F}].')
+        F = AND([C(q) for q in T]); how = [f'Move 1 corner: A [[w|{C(T[0])}]]', 'Move every corner: ' + ', '.join(N[1:]), 'Join them: ' + ', '.join(f'{n} [[{C(q)}]]' for q, n in zip(T[1:], N[1:]))]; say = (f'Every vertex goes {W}.', f'The new vertices are [{F}].'); st = C(T[-1]); t[0]['fin'] = dict(say=f'Join them. The new vertices are [{F}].')
         if draw: return mk(f'Translate the {k} {W}. Draw it. Write the new vertices.', how, F, t, say, tcv(dx, dy), fig, key, st, done)
-        return mk(f'The {k} moves {W}. Write the new vertices.', how, F, t, say, tcv(dx, dy), fig, key, st, done)
+        return mk(f'The {k} moves {W}. Write the new vertices.', how, F, t, say, tcv(dx, dy), fig, key, st, done, st=g.svg(g.poly(S, '#111', '#9993') + g.move(S[0], dx, dy) + let(S, '#111') + g.dot(T[0], '', GR)))
     how = [f'Pick 1 corner.', f'Go [[w|{W}]]', f'[[Every]] corner goes {W}']; t[0]['fin'] = dict(say=f'The new {k} is [{W}] from the start.')
     return mk(f'Translate the {k} {W}. Draw it.', how, f'Every corner is {W}.', t, (f'I start at 1 corner. / I go {W}.', f'Every corner goes [{W}].'), tcv(dx, dy), fig, key, W, done)
 def chTshape(s):
@@ -272,10 +273,11 @@ def describe(s, done=0, draw=False, both=True, shape=False):
     q = p[0] + dx, p[1] + dy; W = way(dx, dy); g = s.g(); two = dx and dy
     if shape: a, b = 'A', 'B'; pic = g.svg(o(g, '#111')); key = g.svg(o(g) + g.move(p, dx, dy)); t = [qg([(v, '') for v in S], mv='slide', dx=dx, dy=dy, **(dict(wd='math') if s.axes else dict(plain=True)), fin=dict(say=f'A moves [{W}].'))]
     else: a, b = s.ltr(2); pic = g.svg(g.dot(p, a) + g.dot(q, b)); key = g.svg(g.move(p, dx, dy) + g.dot(p, a) + g.dot(q, b, GR)); t = [qg([(p, a, b)], mv='slide', dx=dx, dy=dy, **(dict(wd='math') if s.axes else dict(plain=True)), fin=dict(say=f'{a} moves [{W}].'))]
-    hw = [f'Left or right? [[{sq(dx)} {lr(dx)}]]', f'Up or down? [[{sq(dy)} {ud(dy)}]]', f'Write: [[w|{W}]]'] if two else [f'Start at {a}.', f'{"Left or right" if dx else "Up or down"}? [[{lr(dx) if dx else ud(dy)}]]', f'So it moves [[w|{W}]]']
+    hw = ['Pick 1 corner: find it on A and B' if shape else f'Find the start: point {a}', f'Left or right first: [[{sq(dx)} {lr(dx)}]]', f'Then up or down: [[{sq(dy)} {ud(dy)}]]'] if two else [f'Find the start: point {a}', f'Count the squares: [[{abs(dx or dy)}]]', f'Say the way: [[w|{W}]]']
+    s1 = g.svg((o(g, '#111') + ''.join(f'<circle cx="{g.X(v[0]):.1f}" cy="{g.Y(v[1]):.1f}" r="7" fill="{YE}" stroke="{RE}" stroke-width="2"/>' for v in (S[0], T[0]))) if shape else ring(g, p) + g.dot(p, a) + g.dot(q, b))
     say = (f'I start at {a}. / I count the squares.', f'{a} to {b} is [{W}].')
     if draw: return mk(f'{b} is {W} from {a}. Plot {b}.' if s.axes else f'Move {a} {W}. Draw the new point. Label it {b}.', [f'Start at {a}.', f'Go [[w|{W}]]', f'Draw a dot: [[{b}]] is {W} from {a}'], f'{b} is {W} from {a}.', t, say, tcv(dx, dy), g.svg(g.dot(p, a)), key, W, done)
-    return mk(f'Describe the translation from {a} to {b}.', hw, W, t, say, tcv(dx, dy), pic, key, W, done)
+    return mk(f'Describe the translation from {a} to {b}.', hw, W, t, say, tcv(dx, dy), pic, key, W, done, st=s1)
 def describe1(s, done=0, draw=False): return describe(s, done, draw, False)
 def describeS(s, done=0, draw=False): return tshape(s, done) if draw else describe(s, done, False, True, True)
 def chDescribe(s, both=True, shape=False):
@@ -300,7 +302,7 @@ def tright(s, done=0, draw=False, ok=False):
         return mk(f'{w} moves A {W}. {w} stops in the wrong place. Draw B in the right place.', [f'Go [[{sq(dx)} {lr(dx)}]]', f'Go [[{sq(dy)} {ud(dy)}]]', f'[[B]] is {W} from A'], f'B is {W} from A.', t, (f'I start at A. / I go {W}.', f'B is [{W}] from A.'), tcv(dx, dy), g.svg(g.dot(p, a) + g.dot(v, '✗')), g.svg(g.move(p, dx, dy) + g.dot(p, a) + g.dot(v, '', '#999') + g.dot(q, b, GR)), W, done)
     X, why = ((dx + sg(dx), dy + sg(dy)), f'{w} counted the start point too.') if e else ((-dx, -dy), f'{w} went from B to A.')
     if ok: X, why = (dx, dy), 'The squares and the ways match.'
-    return mk(f'{w} says: “A to B is {way(*X)}.” Is {w} right?', [f'Count: [[{sq(dx)} {lr(dx)}]]', f'Count: [[{sq(dy)} {ud(dy)}]]', f'So, is {w} right? [[{"Yes" if ok else "No"}]].'], f'{"Yes" if ok else "No"}. A to B is {W}. {why}', t, say, tcv(dx, dy), g.svg(D), key, W, done)
+    return mk(f'{w} says: “A to B is {way(*X)}.” Is {w} right?', [f'Count it yourself: [[{abs(dx)} {lr(dx)}, {abs(dy)} {ud(dy)}]]', f'Compare: the same? [[{"Yes" if ok else "No"}]]', f'Say why: [[w|{why}]]'], f'{"Yes" if ok else "No"}. A to B is {W}. {why}', t, say, tcv(dx, dy), g.svg(D), key, W, done, st=g.svg(g.move(p, dx, dy) + D))
 tright.pair = True
 def chTright(s):
     g = s.cg(); p, q = (1, 2), (4, 4); b = g.dot(p, 'A') + g.dot(q, 'B')
@@ -317,24 +319,24 @@ def rcv(a): return (['Draw the point on squared paper.', f'Fold the paper on the
 def rrule(a): return ('The y-axis: x changes its sign.' if a == 'y' else 'The x-axis: y changes its sign.')
 def rpoint(s, done=0, draw=False):
     s.ax = 'xy'[getattr(s, 'ax', 'x') == 'x']; a = s.ax; p = s.pt(lambda p: fl(p, a) not in s.used); q = fl(p, a); s.used.add(q); n, b = s.ltr(2); g = s.g(); i = a == 'x'; d = abs(p[i])
-    how = [f'{n} is [[{d}]] from the {AX[a]}', f'Go [[{d}]] past it, on the other side', f'Write: {b} [[w|{C(q)}]]']; t = [qg([(p, n, b)], mv='flip', line=AX[a], wd='math')]; say = (f'{n} is {sq(d)} from the {AX[a]}. / I go {d} past it.', f'The new point is [{C(q)}].'); key = g.svg(mir(g, a) + hop(g, p, a) + g.dot(p, n) + g.dot(q, b, GR))
+    how = [f'Find the mirror: [[{d}]] to it', f'Go past it: [[{d}]] more', f'Write the new point: {b} [[{C(q)}]]']; t = [qg([(p, n, b)], mv='flip', line=AX[a], wd='math')]; say = (f'{n} is {sq(d)} from the {AX[a]}. / I go {d} past it.', f'The new point is [{C(q)}].'); key = g.svg(mir(g, a) + hop(g, p, a) + g.dot(p, n) + g.dot(q, b, GR))
     if draw: return mk(f'Plot {nc(p, n)}. Reflect it in the {AX[a]}. Plot the new point {b}. Write {b}.', how, f'{b} is at {C(q)}.', t, say, rcv(a), g.svg(), key, C(q), done, before=g.svg(g.dot(p, n)))
-    return mk(f'Reflect {n} in the {AX[a]}. Write the new point {b}.', how, f'{b} {C(q)}', t, say, rcv(a), g.svg(g.dot(p, n)), key, C(q), done)
+    return mk(f'Reflect {n} in the {AX[a]}. Write the new point {b}.', how, f'{b} {C(q)}', t, say, rcv(a), g.svg(g.dot(p, n)), key, C(q), done, st=g.svg(mir(g, a) + arr(g.X(p[0]), g.Y(p[1]), g.X(p[0] if i else 0), g.Y(0 if i else p[1]), BL) + g.dot(p, n)))
 def chRpoint(s):
     g = s.cg(); p = (-3, 2)
     c = [('Find the mirror', 'The {r:y-axis} is the mirror. A is {b:3 squares} from it.', g.svg(mir(g, 'y') + arr(g.X(-3), g.Y(2), g.X(0), g.Y(2), BL) + g.dot(p, 'A'))), ('Go past it', 'Go {o:3 squares} past the mirror, on the other side.', g.svg(mir(g, 'y') + hop(g, p, 'y') + g.dot(p, 'A'))), ('Write the new point', 'x changes its sign: −3 is now 3. y stays 2. B is at {y:(3, 2)}. {g:✓}', g.svg(mir(g, 'y') + g.dot(p, 'A') + g.dot((3, 2), 'B', GR)))]
     return chart('Reflect a point', 'Reflect A (−3, 2) in the y-axis.', c, 'In the y-axis, <b>x</b> changes its sign. In the x-axis, <b>y</b> changes its sign.', '“3 to the mirror, 3 past it. The new point is (3, 2).”')
 def rshape(s, done=0, draw=False):
     s.ax = 'xy'[getattr(s, 'ax', 'x') == 'x']; a = s.ax; i = a == 'x'; k, S = s.shape(('triangle', 'rectangle'), lambda S: all(p[i] * S[0][i] > 0 for p in S) and all(p[1 - i] for p in S)); T = [fl(p, a) for p in S]; N = 'ABCD'[:len(S)]; g = s.g(); F = AND([C(q) for q in T]); D = g.poly(S, '#111', '#9993') + ''.join(g.dot(p, n, '#111', mid(S)) for p, n in zip(S, N)); key = g.svg(mir(g, a) + D + g.poly(T, GR, HH) + ''.join(g.dot(q, '', GR) for q in T))
-    how = [f'Reflect A: [[w|{C(T[0])}]]', f'Reflect B: [[w|{C(T[1])}]]', f'Reflect {AND(list(N[2:]))}: [[w|{AND([C(q) for q in T[2:]])}]]']; t = [qg(list(zip(S, N)), mv='flip', line=AX[a], wd='math')]; say = (f'Every vertex goes to the other side of the {AX[a]}. / It is the same distance away.', f'The new vertices are [{F}].')
-    return mk(f'Reflect the {k} in the {AX[a]}. ' + ('Draw it. ' if draw else '') + 'Write the new vertices.', how, F, t, say, rcv(a), g.svg(D), key, C(T[-1]), done)
+    how = [f'Reflect 1 vertex: A [[w|{C(T[0])}]]', 'Do every vertex: ' + ', '.join(N[1:]), 'Join them: ' + ', '.join(f'{n} [[{C(q)}]]' for q, n in zip(T[1:], N[1:]))]; t = [qg(list(zip(S, N)), mv='flip', line=AX[a], wd='math')]; say = (f'Every vertex goes to the other side of the {AX[a]}. / It is the same distance away.', f'The new vertices are [{F}].')
+    return mk(f'Reflect the {k} in the {AX[a]}. ' + ('Draw it. ' if draw else '') + 'Write the new vertices.', how, F, t, say, rcv(a), g.svg(D), key, C(T[-1]), done, st=g.svg(mir(g, a) + D + hop(g, S[0], a) + g.dot(T[0], '', GR)))
 def chRshape(s):
     g = s.cg(); S = [(1, 1), (3, 1), (1, 3)]; T = [fl(p, 'x') for p in S]; b = mir(g, 'x') + g.poly(S, '#111', '#9993') + ''.join(g.dot(p, n, '#111', mid(S)) for p, n in zip(S, 'ABC'))
     c = [('Reflect 1 vertex', 'The {r:x-axis} is the mirror. A is {b:1} from it. Go {o:1} past it.', g.svg(b + hop(g, S[0], 'x'))), ('Do every vertex', 'C is {b:3} from the mirror. Go {o:3} past it.', g.svg(b + hop(g, S[2], 'x') + ''.join(g.dot(q, '', GR) for q in T))), ('Join them', 'New vertices: {y:(1, −1), (3, −1) and (1, −3)}. {g:✓}', g.svg(b + g.poly(T, GR, HH)))]
     return chart('Reflect a shape', 'Reflect the triangle in the x-axis.', c, 'The new shape faces the <b>other</b> way. It is a flip, not a slide.', '“Every vertex is the same distance from the mirror.”')
 def raxis(s, done=0, draw=False):
     s.ax = 'xy'[getattr(s, 'ax', 'x') == 'x']; a = s.ax; p = s.pt(lambda p: fl(p, a) not in s.used); q = fl(p, a); s.used.add(q); g = s.g(); i = a == 'x'; no = 'x' if a == 'y' else 'y'; t = [qg([(p, 'A', 'B')], mv='flip', line=AX[a], wd='math', fin=dict(say=f'A reflects to B in the [{AX[a]}].'))]
-    how = [f'A {C(p)}, B {C(q)}', f'Which number changed its sign? [[{"y" if i else "x"}]]', f'The mirror is the [[{AX[a]}]]']; say = (f'{"y" if i else "x"} changed its sign. / {"x" if i else "y"} stayed the same.', f'The mirror is the [{AX[a]}].'); D = g.dot(p, 'A') + g.dot(q, 'B')
+    how = [f'Read the points: A {C(p)}, B {C(q)}', f'What changed? The sign of [[{"y" if i else "x"}]]', f'Find the middle: the [[{AX[a]}]]']; say = (f'{"y" if i else "x"} changed its sign. / {"x" if i else "y"} stayed the same.', f'The mirror is the [{AX[a]}].'); D = g.dot(p, 'A') + g.dot(q, 'B')
     if draw: return mk(f'Plot {nc(p, "A")} and {nc(q, "B")}. Draw over the mirror line. Name the axis.', how, f'the {AX[a]}', t, say, rcv(a), g.svg(), g.svg(mir(g, a) + hop(g, p, a) + D), AX[a], done, before=g.svg(D))
     return mk('A is reflected to B. Which axis is the mirror line?', how, f'the {AX[a]}', t, say, rcv(a), g.svg(D), g.svg(mir(g, a) + hop(g, p, a) + D), AX[a], done)
 def chRaxis(s):
@@ -366,7 +368,9 @@ def make(slug, s, T, info):
     for name, ch, f in T:
         k = (lambda i, done=0, draw=False: f(s, done, draw, ok=i in (1, 2))) if hasattr(f, 'pair') else (lambda i, done=0, draw=False: f(s, done, draw))
         s.used = {u for u in s.used if u[-1] not in ('by', 'ln')}
-        B.append(dict(name=name, chart=ch(s), finish=[k(0, 1), k(1)], own=[k(2), k(3), k(4, 0, True), k(5, 0, True)]))
+        F = [k(0, 1), k(1)]
+        for p in F: p['q'] = re.sub(r' Write the new (point \w|vertices)\.$', '', p['q']); p['q'] = re.sub(r'^The (\w+) moves ', r'Move the \1 ', p['q'])          # step 3 says it
+        B.append(dict(name=name, chart=ch(s), finish=F, own=[k(2), k(3), k(4, 0, True), k(5, 0, True)]))
     a, b = T[0][2], T[1][2]; g = slug[0].upper() if slug[0] == 'k' else slug[1]
     return dict(grade=g, cls='gk' if g == 'K' else 'g' + g, std=info['ccss'].replace(', ', ' · '), title=info['title'], types=B, exit=[a(s, 0, False), b(s, 0, True)])
 def lessons(): I = index(); return {q: make(q, L(q, **o), T, I[q]) for q, (o, T) in LIST.items()}
