@@ -3,7 +3,7 @@
 // The panel is scrolled to the Steps box; every tap on next, back and a dot leaves the arrows at the same height on screen.
 // A new problem still starts at the top.
 'use strict';
-const { chromium } = require(['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } }));
+const { chromium } = require('./long_steps');
 const PORT = process.argv[2] || 8841, SHOT = process.argv[3];
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL ' + m); } };
 async function run(b, slug, view, W, H, open) {

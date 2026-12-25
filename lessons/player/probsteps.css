@@ -469,3 +469,6 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new.ps-short:not(.ps-all) .ps-parts > .ps-part.ps-cur:not(:only-child):has(svg){flex:1.4 1 0}
 .ps-layer.ps-new.ps-short:not(.ps-all) .ps-parts > .ps-part:not(:only-child) > .ps-vis > svg{min-height:0}
 .ps-short .ps-ctight .ps-card:not(.ps-cnow) .ps-cm:has(+ .ps-cm){margin-right:.9em}
+.ps-short .ps-cbn{font-size:1.3em;font-weight:700;white-space:nowrap}
+.ps-short .ps-cards .ps-cbn b:not(.ps-r-res){color:inherit!important}
+.ps-short .ps-ctight .ps-card:not(.ps-cnow) .ps-cw:has(.ps-cbn):not(:last-child)::after{content:". "}
