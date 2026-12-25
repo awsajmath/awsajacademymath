@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The extra piece of the long bar is the difference.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 13 − 8?",
    "look_for": {
-    "right": "13 − 8 = 5 fewer blue cars",
-    "mistake": "Writes 21, adding."
+    "right": "Hamad: 13 − 8 = 5 fewer blue cars",
+    "mistake": "Fatima: adds the 2 numbers."
    }
   },
   {

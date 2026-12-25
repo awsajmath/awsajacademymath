@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The whole is 14, so find the missing part.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What goes with 9 to make 14?",
    "look_for": {
-    "right": "9 + 5 = 14 · ? = 5",
-    "mistake": "Writes 23, adding the 2 numbers."
+    "right": "Amna: 9 + 5 = 14 · ? = 5",
+    "mistake": "Saad: adds 9 and 14."
    }
   },
   {

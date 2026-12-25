@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "8 is close to 10, so make 10 first.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What does 8 need to make 10?",
    "look_for": {
-    "right": "8 + 2 + 3 = 13",
-    "mistake": "Writes 15: adds all of 5 to 10."
+    "right": "Fatima: 8 + 2 + 3 = 13",
+    "mistake": "Rashid: adds all 5 again after making 10."
    }
   },
   {

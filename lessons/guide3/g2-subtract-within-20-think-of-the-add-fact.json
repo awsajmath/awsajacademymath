@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Think of the add fact with 5.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What goes with 5 to make 12?",
    "look_for": {
-    "right": "5 + 7 = 12 · 12 − 5 = 7",
-    "mistake": "Writes 8 or 6: loses count."
+    "right": "Nasser: 5 + 7 = 12 · 12 − 5 = 7",
+    "mistake": "Aisha: loses count."
    }
   },
   {

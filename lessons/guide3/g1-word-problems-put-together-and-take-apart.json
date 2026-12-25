@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The whole is missing, so add.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 9 + 3?",
    "look_for": {
-    "right": "9 + 3 = 12 shells",
-    "mistake": "Writes 6, taking away."
+    "right": "Talal: 9 + 3 = 12 shells",
+    "mistake": "Fatima: takes away the 3."
    }
   },
   {

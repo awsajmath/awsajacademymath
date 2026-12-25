@@ -84,29 +84,29 @@
   },
   {
    "n": 10,
-   "say": "14 is the whole, so find the missing part.",
-   "ask": "What goes with 5 to make 14?",
-   "look_for": {
-    "right": "? + 5 = 14 · ? = 9 birds",
-    "mistake": "Writes 19, adding."
-   }
-  },
-  {
-   "n": 11,
-   "say": "The whole is missing, so add.",
-   "ask": "What is 8 + 6?",
-   "look_for": {
-    "right": "8 + 6 = 14 children",
-    "mistake": "Writes 2, taking away."
-   }
-  },
-  {
-   "n": 12,
    "say": "Some went away, but the whole at first is missing, so add.",
    "ask": "What is 7 + 4?",
    "look_for": {
     "right": "? − 4 = 7 · ? = 11 balloons",
     "mistake": "Writes 3, taking away."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "What is 8 + 6?",
+   "look_for": {
+    "right": "Amna: 8 + 6 = 14 children",
+    "mistake": "Hamad: takes away the 6."
+   }
+  },
+  {
+   "n": 12,
+   "say": "14 is the whole, so find the missing part.",
+   "ask": "What goes with 5 to make 14?",
+   "look_for": {
+    "right": "? + 5 = 14 · ? = 9 birds",
+    "mistake": "Writes 19, adding."
    }
   },
   {
