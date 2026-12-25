@@ -57,6 +57,16 @@
      "tested": true
     },
     {
+     "id": "G2_Tell_the_time_to_the_minute",
+     "title": "Tell the time to the minute",
+     "week": "W26",
+     "codes": [
+      "3.MD.A.1",
+      "2.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
      "id": "G3_Convert_to_the_24_hour_clock",
      "title": "Convert to the 24 hour clock",
      "week": "W27",
@@ -73,11 +83,31 @@
       "3.MD.A.1"
      ],
      "tested": true
+    },
+    {
+     "id": "G2_Hours_and_minutes_use_start_and_end_times",
+     "title": "Hours and minutes - use start and end times",
+     "week": "W27",
+     "codes": [
+      "3.MD.A.1",
+      "2.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Solve_problems_with_time",
+     "title": "Solve problems with time",
+     "week": "W28",
+     "codes": [
+      "3.MD.A.1",
+      "2.MD.C.7"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -105,6 +135,18 @@
      },
      {
       "level": "WARN",
+      "where": "G3.MD.4 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Hours_and_minutes_use_start_and_end_times as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.4 Standard pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Solve_problems_with_time as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G3.MD.4 Standard post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G3_Years_months_weeks_and_days as the lesson has it"
@@ -126,6 +168,18 @@
       "where": "G3.MD.4 Standard post 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G3_Convert_from_the_24_hour_clock as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.4 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G2_Hours_and_minutes_use_start_and_end_times as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.4 Standard post 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Solve_problems_with_time as the lesson has it"
      }
     ]
    },
@@ -135,7 +189,7 @@
      "paper": "g3-time/standard-pre.pdf",
      "key": "g3-time/standard-pre-key.pdf",
      "pages": 4,
-     "minutes": 5,
+     "minutes": 8,
      "items": [
       {
        "id": "G3_MD_4-standard-pre-1",
@@ -336,17 +390,135 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_4-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "48; 7",
+       "accept": [
+        "48; 7",
+        "48, 7"
+       ],
+       "paper_answer": "48 minutes past 7",
+       "answer_full": "48 minutes past 7",
+       "points": 1,
+       "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes past ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-pre-6.png",
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_the_minute",
+        "title": "Tell the time to the minute",
+        "url": "/lessons/g2-tell-the-time-to-the-minute/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "7",
+        "18": "48"
+       }
+      },
+      {
+       "id": "G3_MD_4-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "Find the duration.",
+       "form_prompt": "Find the duration. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "30",
+       "answer_full": "30",
+       "points": 1,
+       "help": "Say: \"Find the duration.\" Point to the picture. Read the answer line: \"From 6:00 to 6:30 is blank minutes.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the duration.\" Point to the picture. Read the answer line: \"From 6:00 to 6:30 is blank minutes.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "From 6:00 to 6:30 is ___ minutes.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-pre-7.png",
+       "source_lesson": {
+        "id": "G2_Hours_and_minutes_use_start_and_end_times",
+        "title": "Hours and minutes - use start and end times",
+        "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "se_clocks"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_4-standard-pre-8",
+       "n": 8,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "A game starts at 2:15. It lasts 30 minutes. Find the end time.",
+       "form_prompt": "A game starts at 2:15. It lasts 30 minutes. Find the end time.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "2:45",
+       "accept": [
+        "2:45"
+       ],
+       "paper_answer": "2:45",
+       "answer_full": "2:45",
+       "points": 1,
+       "help": "Say: \"A game starts at 2:15. It lasts 30 minutes. Find the end time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A game starts at 2:15. It lasts 30 minutes. Find the end time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-pre-8.png",
+       "source_lesson": {
+        "id": "G2_Solve_problems_with_time",
+        "title": "Solve problems with time",
+        "url": "/lessons/g2-solve-problems-with-time/",
+        "week": "W28",
+        "problem": "You Do 3",
+        "helper": "jline"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 4,
-     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 9"
+     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 12"
     },
     "post": {
      "name": "Version B",
      "paper": "g3-time/standard-post.pdf",
      "key": "g3-time/standard-post-key.pdf",
-     "pages": 2,
-     "minutes": 5,
+     "pages": 3,
+     "minutes": 8,
      "items": [
       {
        "id": "G3_MD_4-standard-post-1",
@@ -546,6 +718,124 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_4-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "38; 4",
+       "accept": [
+        "38; 4",
+        "38, 4"
+       ],
+       "paper_answer": "38 minutes past 4",
+       "answer_full": "38 minutes past 4",
+       "points": 1,
+       "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes past ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-post-6.png",
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_the_minute",
+        "title": "Tell the time to the minute",
+        "url": "/lessons/g2-tell-the-time-to-the-minute/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "4",
+        "18": "38"
+       }
+      },
+      {
+       "id": "G3_MD_4-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "Find the duration.",
+       "form_prompt": "Find the duration. ___ minutes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "45",
+       "accept": [
+        "45"
+       ],
+       "paper_answer": "45",
+       "answer_full": "45 (15 + 30)",
+       "points": 1,
+       "help": "Say: \"Find the duration.\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the duration.\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-post-7.png",
+       "source_lesson": {
+        "id": "G2_Hours_and_minutes_use_start_and_end_times",
+        "title": "Hours and minutes - use start and end times",
+        "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
+        "week": "W27",
+        "problem": "You Do 5",
+        "helper": "se_clocks"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_4-standard-post-8",
+       "n": 8,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "A lesson starts at 9:45 a.m. It lasts 30 minutes. Find the end time.",
+       "form_prompt": "A lesson starts at 9:45 a.m. It lasts 30 minutes. Find the end time. ___ a.m.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "10:15",
+       "accept": [
+        "10:15"
+       ],
+       "paper_answer": "10:15 a.m",
+       "answer_full": "10:15 a.m.",
+       "points": 1,
+       "help": "Say: \"A lesson starts at 9:45 a.m. It lasts 30 minutes. Find the end time.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A lesson starts at 9:45 a.m. It lasts 30 minutes. Find the end time.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-post-8.png",
+       "source_lesson": {
+        "id": "G2_Solve_problems_with_time",
+        "title": "Solve problems with time",
+        "url": "/lessons/g2-solve-problems-with-time/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -584,6 +874,26 @@
      "tested": true
     },
     {
+     "id": "G2_Tell_the_time_to_the_minute",
+     "title": "Tell the time to the minute",
+     "week": "W26",
+     "codes": [
+      "3.MD.A.1",
+      "2.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Hours_and_minutes_use_start_and_end_times",
+     "title": "Hours and minutes - use start and end times",
+     "week": "W26",
+     "codes": [
+      "3.MD.A.1",
+      "2.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
      "id": "G3_Convert_to_the_24_hour_clock",
      "title": "Convert to the 24 hour clock",
      "week": "W27",
@@ -595,7 +905,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -629,6 +939,12 @@
      },
      {
       "level": "WARN",
+      "where": "G3.MD.4 Priority pre 9",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Hours_and_minutes_use_start_and_end_times as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G3.MD.4 Priority post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 7 of G3_Years_months_weeks_and_days as the lesson has it"
@@ -656,6 +972,12 @@
       "where": "G3.MD.4 Priority post 5",
       "rule": "ccss",
       "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.4 Priority post 9",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G2_Hours_and_minutes_use_start_and_end_times as the lesson has it"
      }
     ]
    },
@@ -664,8 +986,8 @@
      "name": "Version A",
      "paper": "g3-time/priority-pre.pdf",
      "key": "g3-time/priority-pre-key.pdf",
-     "pages": 3,
-     "minutes": 7,
+     "pages": 4,
+     "minutes": 9,
      "items": [
       {
        "id": "G3_MD_4-priority-pre-1",
@@ -946,17 +1268,97 @@
        "numbers_changed": {
         "9": "7"
        }
+      },
+      {
+       "id": "G3_MD_4-priority-pre-8",
+       "n": 8,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "48; 7",
+       "accept": [
+        "48; 7",
+        "48, 7"
+       ],
+       "paper_answer": "48 minutes past 7",
+       "answer_full": "48 minutes past 7",
+       "points": 1,
+       "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes past ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-8.png",
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_the_minute",
+        "title": "Tell the time to the minute",
+        "url": "/lessons/g2-tell-the-time-to-the-minute/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "7",
+        "18": "48"
+       }
+      },
+      {
+       "id": "G3_MD_4-priority-pre-9",
+       "n": 9,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "Find the duration.",
+       "form_prompt": "Find the duration. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "30",
+       "answer_full": "30",
+       "points": 1,
+       "help": "Say: \"Find the duration.\" Point to the picture. Read the answer line: \"From 6:00 to 6:30 is blank minutes.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the duration.\" Point to the picture. Read the answer line: \"From 6:00 to 6:30 is blank minutes.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "From 6:00 to 6:30 is ___ minutes.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-9.png",
+       "source_lesson": {
+        "id": "G2_Hours_and_minutes_use_start_and_end_times",
+        "title": "Hours and minutes - use start and end times",
+        "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "se_clocks"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 4,
-     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 11"
+     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 13"
     },
     "post": {
      "name": "Version B",
      "paper": "g3-time/priority-post.pdf",
      "key": "g3-time/priority-post-key.pdf",
-     "pages": 2,
-     "minutes": 7,
+     "pages": 3,
+     "minutes": 9,
      "items": [
       {
        "id": "G3_MD_4-priority-post-1",
@@ -1247,6 +1649,86 @@
        "numbers_changed": {
         "9": "8"
        }
+      },
+      {
+       "id": "G3_MD_4-priority-post-8",
+       "n": 8,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "38; 4",
+       "accept": [
+        "38; 4",
+        "38, 4"
+       ],
+       "paper_answer": "38 minutes past 4",
+       "answer_full": "38 minutes past 4",
+       "points": 1,
+       "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes past ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-8.png",
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_the_minute",
+        "title": "Tell the time to the minute",
+        "url": "/lessons/g2-tell-the-time-to-the-minute/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "4",
+        "18": "38"
+       }
+      },
+      {
+       "id": "G3_MD_4-priority-post-9",
+       "n": 9,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "Find the duration.",
+       "form_prompt": "Find the duration. ___ minutes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "45",
+       "accept": [
+        "45"
+       ],
+       "paper_answer": "45",
+       "answer_full": "45 (15 + 30)",
+       "points": 1,
+       "help": "Say: \"Find the duration.\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the duration.\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-9.png",
+       "source_lesson": {
+        "id": "G2_Hours_and_minutes_use_start_and_end_times",
+        "title": "Hours and minutes - use start and end times",
+        "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
+        "week": "W26",
+        "problem": "You Do 5",
+        "helper": "se_clocks"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -1283,11 +1765,31 @@
       "3.MD.A.1"
      ],
      "tested": true
+    },
+    {
+     "id": "G2_Tell_the_time_to_the_minute",
+     "title": "Tell the time to the minute",
+     "week": "W26",
+     "codes": [
+      "3.MD.A.1",
+      "2.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Hours_and_minutes_use_start_and_end_times",
+     "title": "Hours and minutes - use start and end times",
+     "week": "W27",
+     "codes": [
+      "3.MD.A.1",
+      "2.MD.C.7"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -1321,6 +1823,12 @@
      },
      {
       "level": "WARN",
+      "where": "G3.MD.4 Essential pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Hours_and_minutes_use_start_and_end_times as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G3.MD.4 Essential post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 7 of G3_Years_months_weeks_and_days as the lesson has it"
@@ -1348,6 +1856,12 @@
       "where": "G3.MD.4 Essential post 5",
       "rule": "ccss",
       "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.4 Essential post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G2_Hours_and_minutes_use_start_and_end_times as the lesson has it"
      }
     ]
    },
@@ -1356,8 +1870,8 @@
      "name": "Version A",
      "paper": "g3-time/essential-pre.pdf",
      "key": "g3-time/essential-pre-key.pdf",
-     "pages": 3,
-     "minutes": 5,
+     "pages": 4,
+     "minutes": 7,
      "items": [
       {
        "id": "G3_MD_4-essential-pre-1",
@@ -1558,17 +2072,97 @@
        "numbers_changed": {
         "8": "6"
        }
+      },
+      {
+       "id": "G3_MD_4-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "48; 7",
+       "accept": [
+        "48; 7",
+        "48, 7"
+       ],
+       "paper_answer": "48 minutes past 7",
+       "answer_full": "48 minutes past 7",
+       "points": 1,
+       "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes past ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-6.png",
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_the_minute",
+        "title": "Tell the time to the minute",
+        "url": "/lessons/g2-tell-the-time-to-the-minute/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "7",
+        "18": "48"
+       }
+      },
+      {
+       "id": "G3_MD_4-essential-pre-7",
+       "n": 7,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "Find the duration.",
+       "form_prompt": "Find the duration. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "30",
+       "answer_full": "30",
+       "points": 1,
+       "help": "Say: \"Find the duration.\" Point to the picture. Read the answer line: \"From 6:00 to 6:30 is blank minutes.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the duration.\" Point to the picture. Read the answer line: \"From 6:00 to 6:30 is blank minutes.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "From 6:00 to 6:30 is ___ minutes.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-7.png",
+       "source_lesson": {
+        "id": "G2_Hours_and_minutes_use_start_and_end_times",
+        "title": "Hours and minutes - use start and end times",
+        "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "se_clocks"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 4,
-     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 9"
+     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 11"
     },
     "post": {
      "name": "Version B",
      "paper": "g3-time/essential-post.pdf",
      "key": "g3-time/essential-post-key.pdf",
-     "pages": 2,
-     "minutes": 5,
+     "pages": 3,
+     "minutes": 7,
      "items": [
       {
        "id": "G3_MD_4-essential-post-1",
@@ -1779,6 +2373,86 @@
        "numbers_changed": {
         "8": "7"
        }
+      },
+      {
+       "id": "G3_MD_4-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "38; 4",
+       "accept": [
+        "38; 4",
+        "38, 4"
+       ],
+       "paper_answer": "38 minutes past 4",
+       "answer_full": "38 minutes past 4",
+       "points": 1,
+       "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes past ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-6.png",
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_the_minute",
+        "title": "Tell the time to the minute",
+        "url": "/lessons/g2-tell-the-time-to-the-minute/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "4",
+        "18": "38"
+       }
+      },
+      {
+       "id": "G3_MD_4-essential-post-7",
+       "n": 7,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "Find the duration.",
+       "form_prompt": "Find the duration. ___ minutes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "45",
+       "accept": [
+        "45"
+       ],
+       "paper_answer": "45",
+       "answer_full": "45 (15 + 30)",
+       "points": 1,
+       "help": "Say: \"Find the duration.\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the duration.\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-7.png",
+       "source_lesson": {
+        "id": "G2_Hours_and_minutes_use_start_and_end_times",
+        "title": "Hours and minutes - use start and end times",
+        "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
+        "week": "W27",
+        "problem": "You Do 5",
+        "helper": "se_clocks"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -1866,7 +2540,7 @@
      "level": "WARN",
      "where": "G3.MD.4 Part 1 4",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 2 of G2_Minutes_and_seconds as the lesson has it"
+     "msg": "no number to change: You Do 1 of G2_Minutes_and_seconds as the lesson has it"
     },
     {
      "level": "WARN",
@@ -2026,37 +2700,35 @@
     ],
     "review": false,
     "ccss_label": "2.MD.C.7",
-    "prompt": "Write the digital time for quarter past 7 in the evening.",
-    "form_prompt": "Write the digital time for quarter past 7 in the evening. ___ p.m.",
+    "prompt": "Write the seconds in 1 minute.",
+    "form_prompt": "Write the seconds in 1 minute. ___ seconds",
     "form": "as on paper",
-    "kind": "time",
+    "kind": "number",
     "choices": [],
-    "answer": "7:15",
+    "answer": "60",
     "accept": [
-     "7:15"
+     "60"
     ],
-    "paper_answer": "7:15 p.m",
-    "answer_full": "7:15 p.m.",
+    "paper_answer": "60",
+    "answer_full": "60",
     "points": 1,
-    "help": "Say: \"Write the digital time for quarter past 7 in the evening.\" Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Write the digital time for quarter past 7 in the evening.\" Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Write the seconds in 1 minute.\" Read the answer line: \"blank seconds\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Write the seconds in 1 minute.\" Read the answer line: \"blank seconds\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "___ p.m.",
+    "answer_line": "___ seconds",
     "scoring": "auto",
     "picture": false,
-    "image": null,
+    "image": "/lessons/tests/g3-time/img/G3_MD_4-part1-G2-2.png",
     "source_lesson": {
-     "id": "G3_Convert_between_analogue_and_digital_times",
-     "title": "Convert between analogue and digital times",
-     "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-     "week": "W26",
-     "problem": "You Do 5",
+     "id": "G2_Minutes_and_seconds",
+     "title": "Minutes and seconds",
+     "url": "/lessons/g2-minutes-and-seconds/",
+     "week": "W00",
+     "problem": "You Do 1",
      "helper": "Constant"
     },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "9": "7"
-    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
     "grade": "G2",
     "skill": 2,
     "rung": "g2-minutes-and-seconds"
