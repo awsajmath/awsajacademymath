@@ -3,7 +3,7 @@
  "tests": [
   {
    "slug": "domain-g1-g",
-   "items": 10,
+   "items": 11,
    "pages": 2,
    "files": {
     "pre": "minimal/g1-g-a.pdf",
@@ -36,8 +36,8 @@
   },
   {
    "slug": "domain-g1-oa",
-   "items": 28,
-   "pages": 3,
+   "items": 30,
+   "pages": 4,
    "files": {
     "pre": "minimal/g1-oa-a.pdf",
     "pre_key": "minimal/g1-oa-a-key.pdf",
@@ -58,8 +58,8 @@
   },
   {
    "slug": "domain-g2-md",
-   "items": 15,
-   "pages": 3,
+   "items": 18,
+   "pages": 4,
    "files": {
     "pre": "minimal/g2-md-a.pdf",
     "pre_key": "minimal/g2-md-a-key.pdf",
@@ -102,8 +102,8 @@
   },
   {
    "slug": "domain-g3-md",
-   "items": 19,
-   "pages": 4,
+   "items": 23,
+   "pages": 5,
    "files": {
     "pre": "minimal/g3-md-a.pdf",
     "pre_key": "minimal/g3-md-a-key.pdf",
@@ -179,8 +179,8 @@
   },
   {
    "slug": "domain-g4-nf",
-   "items": 26,
-   "pages": 3,
+   "items": 28,
+   "pages": 4,
    "files": {
     "pre": "minimal/g4-nf-a.pdf",
     "pre_key": "minimal/g4-nf-a-key.pdf",
@@ -245,7 +245,7 @@
   },
   {
    "slug": "domain-g5-oa",
-   "items": 9,
+   "items": 10,
    "pages": 2,
    "files": {
     "pre": "minimal/g5-oa-a.pdf",

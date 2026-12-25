@@ -66,6 +66,7 @@ def _g3_md():
     h = n((7, 28), (4, 43)); pg = n([('Mon', 8), ('Tue', 14), ('Wed', 12), ('Thu', 6)], [('Mon', 12), ('Tue', 6), ('Wed', 14), ('Thu', 10)]); L = n([1, 2, 3, 1, 2], [2, 1, 1, 3, 2]); r, c = n((4, 6), (5, 7))
     comp = [(y, x) for y in range(5) for x in range(5) if x < 2 or y >= n(3, 2)]
     Lsh = lambda: svg(76, 56, pol(n([(16, 4), (36, 4), (36, 24), (66, 24), (66, 46), (16, 46)], [(16, 4), (42, 4), (42, 26), (66, 26), (66, 46), (16, 46)])) + (tx(26, 3, '4 m', 4.4) + tx(14, 27, '8 m', 4.4, a='end') + tx(68, 37, '4 m', 4.4, a='start') + tx(41, 52, '10 m', 4.4) if S.v == 0 else tx(29, 3, '5 m', 4.4) + tx(14, 27, '9 m', 4.4, a='end') + tx(68, 38, '4 m', 4.4, a='start') + tx(41, 52, '10 m', 4.4)), 76)
+    ra, rb = n(((8, 2), (6, 4)), ((5, 4), (7, 2)))
     la = 4 * 8 + 6 * 4 if S.v == 0 else 5 * 9 + 5 * 4
     return [page(
         box('3.MD.A.1', 'Write the time.', [Q(clock(*h, mm=42) + '<br>' + _(f'{h[0]}:{h[1]:02}', 26))]),
@@ -83,7 +84,18 @@ def _g3_md():
         box('3.MD.B.3', 'Use the picture graph.', [T(f'How many books on {pg[1][0]}? {_(pg[1][1])}'), T(f'How many more books on {n("Wed than Mon", "Mon than Tue")}? {_(n(4, 6))}'), T(f'Friday has {n(10, 14)} books. How many circles? {_(n(5, 7))}')], full=1, side=1, art=f'<div style="font:700 12pt/1.6 Andika">Books read</div>' + pictograph(pg, 2, 'books'))),
         page(
         box('3.MD.B.4', 'Measure each line to the nearest quarter inch. Use a ruler.', [Q('<span class="row" style="gap:12mm">' + svg(z * 25.4 + 2, 8, ln(1, 4, 1 + z * 25.4, 4, INK, 1.4) + ln(1, 1.6, 1, 6.4, INK, .8) + ln(1 + z * 25.4, 1.6, 1 + z * 25.4, 6.4, INK, .8)) + '<span class="nw">' + _(frs(Fr(z)), 20) + ' inches</span></span>') for z in n([2.5, 3.25, 1.75], [3.5, 2.25, 2.75])], full=1),
-        box('3.MD.B.4', F('The shells are ' + ', '.join(frs(1 + Fr(i, 4)) if i % 4 else str(1 + i // 4) for i, k in enumerate(L) for j in range(k)) + ' inches long. Draw an X for each shell.'), [Q(lineplot([frs(1 + Fr(i, 4)) for i in range(5)], L if S.key else [4, 0, 0, 0, 0], 140, 'Length in inches', blank=1))], full=1))]
+        box('3.MD.B.4', F('The shells are ' + ', '.join(frs(1 + Fr(i, 4)) if i % 4 else str(1 + i // 4) for i, k in enumerate(L) for j in range(k)) + ' inches long. Draw an X for each shell.'), [Q(lineplot([frs(1 + Fr(i, 4)) for i in range(5)], L if S.key else [4, 0, 0, 0, 0], 140, 'Length in inches', blank=1))], full=1)),
+        page(
+        work('3.MD.C.7', n('A classroom floor is 9 m long and 7 m wide. What is the area of the floor?', 'A garden is 8 m long and 6 m wide. What is the area of the garden?'), n(63, 48), 'square m', how=n('9 × 7 = 63', '8 × 6 = 48')),
+        box('3.MD.C.7', 'Find the area of A and B. Then add.', [Q(parts2(*n((4, 10, 3), (6, 10, 2))) + '<br>' + ''.join(f'<span class="nw">{t} = {_(z, 17)} square m</span><br>' for t, z in zip(('A', 'B', 'Total'), n((40, 12, 52), (60, 12, 72)))))], fs=16),
+        box('3.MD.D.8', 'Find the perimeter and the area of each rectangle. Each square is 1 square cm.', [
+            Q('<span class="row" style="gap:7mm">' + tx_('A') + grid(ra[1], ra[0], 7) + tx_('B') + grid(rb[1], rb[0], 7) + '</span><br><br>' + table([['', 'Perimeter', 'Area'], *[[t, (f'{2 * (x + y)} cm',), (f'{x * y} square cm',)] for t, (x, y) in (('A', ra), ('B', rb))]], w=42)),
+            T('Which rectangle has the greater area? &nbsp; ' + ch(['A', 'B'], 'A' if ra[0] * ra[1] > rb[0] * rb[1] else 'B'))], full=1), rows=[1, 1.35])]
+
+
+def tx_(t): return f'<span style="color:{BL}">{t}</span>'
+def parts2(h, a, b, s=4.6):          # a rectangle cut in parts A and B
+    return svg((a + b) * s + 18, h * s + 9, rec(13, 7, a * s, h * s, SOFT) + rec(13 + a * s, 7, b * s, h * s, '#FCE9CF') + tx(13 + a * s / 2, 5.2, f'{a} m', 4.6) + tx(13 + (a + b / 2) * s, 5.2, f'{b} m', 4.6) + tx(11.4, 8.6 + h * s / 2, f'{h} m', 4.6, a='end') + tx(13 + a * s / 2, 9 + h * s / 2, 'A', 6, BL) + tx(13 + (a + b / 2) * s, 9 + h * s / 2, 'B', 6, BL))
 
 
 @dom('g3-g')
@@ -152,7 +164,10 @@ def _g4_nf():
         box('4.NF.C.5', 'Write the missing number.', [Q('<span class="row">' + F(f'{x}/10') + ' = ' + fb((x * 10,), 100) + '</span>') for x in n((3, 7), (4, 9))] + [eq(n('2/10 + 5/100 = _', '6/10 + 3/100 = _'), n('25/100', '63/100'), w=18)]),
         box('4.NF.C.6', 'Write as a decimal.', [eq(f'{x} = _', z, w=18) for x, z in n([('7/10', '0.7'), ('46/100', '0.46'), ('5/100', '0.05'), ('2 3/10', '2.3')], [('9/10', '0.9'), ('83/100', '0.83'), ('8/100', '0.08'), ('4 1/10', '4.1')])]),
         box('4.NF.C.7', CMP, [Q(cmp_(x, y)) for x, y in n([('0.4', '0.38'), ('0.06', '0.6'), ('0.7', '0.70')], [('0.52', '0.6'), ('0.9', '0.09'), ('0.30', '0.3')])]),
-        explain('4.NF.C.7', n('Reem says 0.35 is greater than 0.4 because 35 is greater than 4. Is Reem right? How do you know?', 'Khalid says 0.28 is greater than 0.5 because 28 is greater than 5. Is Khalid right? How do you know?'), n('No. 0.4 = 0.40. 40 hundredths is more than 35 hundredths.', 'No. 0.5 = 0.50. 50 hundredths is more than 28 hundredths.')))]
+        explain('4.NF.C.7', n('Reem says 0.35 is greater than 0.4 because 35 is greater than 4. Is Reem right? How do you know?', 'Khalid says 0.28 is greater than 0.5 because 28 is greater than 5. Is Khalid right? How do you know?'), n('No. 0.4 = 0.40. 40 hundredths is more than 35 hundredths.', 'No. 0.5 = 0.50. 50 hundredths is more than 28 hundredths.'))),
+        page(
+        work('4.NF.B.3', n('Omar runs 3/10 km. Then he runs 4/10 km. How far does Omar run in all?', 'Noor uses 2/12 of a box of tiles. Then she uses 5/12 of the box. What fraction of the box does Noor use in all?'), n('7/10', '7/12'), n('km', 'of the box'), full=1, how=n('3/10 + 4/10 = 7/10', '2/12 + 5/12 = 7/12')),
+        work('4.NF.B.3', n('A ribbon is 7/8 m long. Sara cuts off 3/8 m. How long is the ribbon now?', 'A bottle has 9/10 L of water. Ali drinks 4/10 L. How much water is left?'), n('4/8 (or 1/2)', '5/10 (or 1/2)'), n('m', 'L'), full=1, how=n('7/8 − 3/8 = 4/8', '9/10 − 4/10 = 5/10')))]
 
 
 @dom('g4-md')
@@ -259,11 +274,12 @@ def _g5_g():
 
 @dom('g5-oa')
 def _g5_oa():
-    a, b = n((3, 6), (2, 8))
+    a, b = n((3, 6), (2, 8)); gp = n([(1, 3), (2, 6), (3, 9)], [(3, 1), (6, 2), (9, 3)])
     return [page(
         *[work('5.OA.A.1', Q(x), z, head='Find the value. ' + SW) for x, z in n([('25 + 9 × 13', 142), ('4 × (18 − 7) + 6', 50), ('[36 ÷ (2 + 4)] × 5', 30)], [('40 + 6 × 14', 124), ('5 × (21 − 9) − 8', 52), ('[48 ÷ (3 + 5)] × 7', 42)])],
         box('5.OA.A.2', 'Write an expression.', [T(s + f'<br>{_(z, 52)}') for s, z in n([('Add 8 and 7. Then multiply by 3.', '(8 + 7) × 3'), ('Divide 40 by 5. Then subtract 2.', '40 ÷ 5 − 2')], [('Subtract 4 from 12. Then multiply by 6.', '(12 − 4) × 6'), ('Multiply 9 by 3. Then add 10.', '9 × 3 + 10')])])),
         page(
         box('5.OA.B.3', f'Both patterns start at 0. Write the numbers.', [Q(table([['x: add ' + str(a), 0, *[(a * i,) for i in (1, 2, 3, 4)]], ['y: add ' + str(b), 0, *[(b * i,) for i in (1, 2, 3, 4)]]], head=0, side=1, w=19)), Q('<span class="w">Write the ordered pairs.</span><br>' + '(0, 0) &nbsp; ' + ' &nbsp; '.join(_(f'({a * i}, {b * i})', 25) for i in (1, 2, 3)))], full=1, fs=16),
         explain('5.OA.B.3', f'Look at your 2 patterns. How does each y number compare with its x number?', f'Each y is {b // a} times its x. Adding {b} is {b // a} times as much as adding {a}.'),
-        explain('5.OA.A.2', n('Do not calculate. Look at 3 × (256 + 48). How many times as large is it as 256 + 48? How do you know?', 'Do not calculate. Look at 5 × (734 − 89). How many times as large is it as 734 − 89? How do you know?'), n('3 times as large. It is 3 groups of 256 + 48.', '5 times as large. It is 5 groups of 734 − 89.')))]
+        box('5.OA.B.3', 'Draw a dot for each ordered pair.', [Q('<span class="w">' + ', &nbsp;'.join(f'({x}, {y})' for x, y in gp) + '</span><br>' + coord(10, ap=[(x, y, '') for x, y in gp]))], fs=16),
+        explain('5.OA.A.2', n('Do not calculate. Look at 3 × (256 + 48). How many times as large is it as 256 + 48? How do you know?', 'Do not calculate. Look at 5 × (734 − 89). How many times as large is it as 734 − 89? How do you know?'), n('3 times as large. It is 3 groups of 256 + 48.', '5 times as large. It is 5 groups of 734 − 89.'), full=1, k=2), rows=[.85, 1.2, .62])]
