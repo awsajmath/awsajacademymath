@@ -9,7 +9,7 @@
   {"n": 7, "say": "Count the hundreds, then the tens, then the ones.", "ask": "What is a flat worth?", "look_for": {"right": "100", "mistake": "Counting every piece as 1."}},
   {"n": 8, "say": "Let's count the flats, the rods, then the cubes.", "ask": "What number is shown?", "look_for": {"right": "5 hundreds 4 tens 8 ones. The number is 548", "mistake": "Writing 17: counting every piece as 1."}},
   {"n": 9, "say": "Sort the pieces first: hundreds, tens, then ones.", "ask": "What number is shown?", "look_for": {"right": "3 hundreds 1 ten 6 ones. The number is 316", "mistake": "Writing the digits in picture order."}},
-  {"n": 10, "say": "3 hundreds, 6 tens and 2 ones.", "ask": "What number is shown?", "look_for": {"right": "362", "mistake": "Writing 11: counting pieces."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What number is shown?", "look_for": {"right": "Fatima: 362", "mistake": "Khalid: counts every piece as 1."}},
   {"n": 11, "say": "Count the boxes of 100, then the single dates.", "ask": "How many dates are there?", "look_for": {"right": "605 dates (6 hundreds, 0 tens, 5 ones)", "mistake": "Writes 65: leaves out the 0 that holds the tens place."}},
   {"n": 12, "say": "Use each digit of 342 to pick the boxes.", "ask": "What do you circle?", "look_for": {"right": "Circle 3 boxes of 100, 4 boxes of 10 and 2 single crayons", "mistake": "Circles 3 tens and 4 hundreds: swaps the hundreds and the tens."}},
   {"n": 13, "say": "Take what you can see away from 327.", "ask": "Which pieces are hidden?", "look_for": {"right": "1 hundred, 1 ten, 3 ones are hidden", "mistake": "Writes 2 hundreds hidden: copies the hundreds it can see."}},

@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: represent, counter and ten frame.", "ask": "What does “represent” mean?", "look_for": {"right": "Represent means show the same number another way.", "mistake": "Scatters counters on the frame."}},
   {"n": 8, "say": "Let's draw 1 counter for each bird.", "ask": "How many counters do you need?", "look_for": {"right": "4 counters (top row, from the left)", "mistake": "Draws more counters than birds."}},
   {"n": 9, "say": "Let's count cars and counters.", "ask": "How many cars are there?", "look_for": {"right": "7 cars, 7 counters", "mistake": "Says 6: misses a car."}},
-  {"n": 10, "say": "Draw 1 counter for each cookie.", "ask": "How many counters do you need?", "look_for": {"right": "7 counters: 5 on top, 2 below", "mistake": "Writes 4: counts only the new counters."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many counters do you need?", "look_for": {"right": "Reem: 7 counters: 5 on top, 2 below", "mistake": "Yousef: counts only the new counters."}},
   {"n": 11, "say": "Let's draw 1 counter for each apple.", "ask": "How many counters do you need?", "look_for": {"right": "6 counters: 5 on top, 1 below", "mistake": "Starts the bottom row first."}},
   {"n": 12, "say": "Let's count a domino.", "ask": "How many dots in all?", "look_for": {"right": "9", "mistake": "Writes 5: counts only 1 side."}},
   {"n": 13, "say": "Let's find the frame that shows 9.", "ask": "Which ten frame shows 9?", "look_for": {"right": "B", "mistake": "Circles A: A has 8, one space is still empty."}},

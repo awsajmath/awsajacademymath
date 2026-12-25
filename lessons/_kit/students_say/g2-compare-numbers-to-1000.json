@@ -26,6 +26,7 @@
   "e0f58ba537": "I put the *parts* together. / 300 + 90 + 2 is [392]. | [392] [=] 392.",
   "0235058c93": "I compare / the *hundreds* first. / Same? Then the *tens*. | [8 hundreds] is most. / 4 tens is [more] than 3 tens. / [849] is the greatest.",
   "e47b37926e": "I compare / the *hundreds* first. | 2 hundreds is [more] / than 1 hundred. / Movie [A] is longer.",
-  "e53a072bde": "Same hundreds, / so I compare the *tens*. / The tens must be *less than 2*. | The digit is / [0] or [1]."
+  "e53a072bde": "Same hundreds, / so I compare the *tens*. / The tens must be *less than 2*. | The digit is / [0] or [1].",
+  "2af6e75941": "Same hundreds, / so I compare the *tens*. | 3 tens is more / than 1 ten. / 531 [>] 517."
  }
 }

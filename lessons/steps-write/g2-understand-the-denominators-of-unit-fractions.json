@@ -97,38 +97,22 @@
   "answer": "There are 3 equal parts, the denominator is 3, and 1/3 (one third) is shaded."
  },
  "ido-1": {
-  "goal": "We find: the denominator and the fraction that is shaded.",
+  "goal": "We find: how to split a circle into halves.",
   "steps": [
-   "Check: all the parts are the same size.",
-   "1 part is shaded. Write 1 on top.",
-   "The denominator is the number of all the equal parts.",
-   "So count 6 equal parts. The denominator is 6. 1/6 is shaded."
+   "Draw a circle.",
+   "Draw 1 straight line through the middle.",
+   "Check: the 2 parts are the same size.",
+   "So there are 2 equal parts: halves. The denominator is 2."
   ],
-  "why": "The denominator counts all the equal parts in the whole, shaded and white.",
+  "why": "The line goes through the middle, so both parts are the same size.",
   "say": [
-   "Count all the equal parts.",
-   "The denominator is 6.",
-   "1 sixth is shaded."
+   "Halves are 2 equal parts.",
+   "1 line through the middle.",
+   "The denominator is 2."
   ],
-  "answer": "The denominator is 6. 1/6 (one sixth) is shaded.",
-  "pic": {
-   "fp": "1ydsk6m",
-   "make": [
-    ["Take a hexagon block. This is the whole.", {"k": "gk", "p": [["sh", "hexagon", {"z": 150, "c": "y"}]]}],
-    ["Cover it with triangle blocks. Put down the blue one first.", {"k": "own", "marks": [["path", "M82,71.8 L120,137.6 L44,137.6 Z", "r"]]}],
-    ["Put a triangle next to it. It is the same size. Leave no gaps.", {"k": "own", "marks": [["path", "M82,71.8 L120,137.6 L44,137.6 Z", "r"], ["path", "M82,71.8 L44,137.6 L6,71.8 Z", "r"]]}],
-    ["Go on until the hexagon is covered. How many equal parts are in the whole?", {"k": "own", "marks": [["t", 82.0, 115.7, "1", "b", 20], ["t", 44.0, 93.7, "2", "b", 20], ["t", 120.0, 93.7, "?", "r", 20]]}]
-   ],
-   "see": [
-    ["Look at the whole. The whole is the hexagon.", {"k": "own", "marks": [["path", "M120,137.6 L44,137.6 L6,71.8 L44,6 L120,6 L158,71.8 Z", "r"]]}],
-    ["Look at the parts. Each part is a triangle. All the triangles are the same size.", {"k": "own", "marks": [["path", "M82,71.8 L120,137.6 L44,137.6 Z", "r"], ["path", "M82,71.8 L44,6 L120,6 Z", "r"]]}],
-    ["Look for the blue part. How many parts are shaded?", [{"k": "own", "marks": [["path", "M82,71.8 L120,137.6 L44,137.6 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["?/?"]}]],
-    ["1 part is shaded. Write 1 on top.", [{"k": "own", "marks": [["path", "M82,71.8 L120,137.6 L44,137.6 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["1/?"]}]],
-    ["Now count all the equal parts, blue and white. Touch each part. Start: 1, 2.", [{"k": "own", "marks": [["t", 82.0, 115.7, "1", "b", 20], ["t", 44.0, 93.7, "2", "b", 20]], "h": 230}, {"k": "eq", "rows": ["1/?"]}]],
-    ["So count on to the last part. Write that number on the bottom. It is the denominator.", [{"k": "own", "marks": [["t", 82.0, 115.7, "1", "b", 20], ["t", 44.0, 93.7, "2", "b", 20], ["t", 120.0, 93.7, "?", "r", 20]], "h": 230}, {"k": "eq", "rows": ["1/?"]}]]
-   ]
-  },
-  "fill": ["6", "6"]
+  "answer": "1 line through the middle makes 2 equal parts (halves). The denominator is 2.",
+  "keep": [{"k": "frac", "items": [[0, 1]], "as": "circle"}, {"k": "frac", "items": [[0, 2]], "as": "circle"}, {"k": "frac", "items": [[0, 2, "2 equal parts"]], "as": "circle"}, {"k": "frac", "items": [[0, 2, "denominator: 2"]], "as": "circle"}],
+  "pic": {"first": true, "make": [["Take a paper circle. Fold it in half.", {"k": "frac", "items": [[0, 1]], "as": "circle"}], ["Open it. Look at the fold. How many equal parts?", {"k": "frac", "items": [[0, 2]], "as": "circle"}]], "see": [["Draw a circle.", {"k": "frac", "items": [[0, 1]], "as": "circle"}], ["So draw 1 line through the middle. Are the 2 parts equal?", {"k": "frac", "items": [[0, 2]], "as": "circle"}]]}
  },
  "pre-0": {
   "goal": "We find: which shape has 1/2 shaded.",

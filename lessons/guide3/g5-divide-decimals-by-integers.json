@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "There are no tenths to share.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 4.08 ÷ 4?",
    "look_for": {
-    "right": "1.02",
-    "mistake": "Writing 1.2 and missing the 0."
+    "right": "Nasser: 1.02",
+    "mistake": "Mariam: leaves out the 0 in the tenths place."
    }
   },
   {

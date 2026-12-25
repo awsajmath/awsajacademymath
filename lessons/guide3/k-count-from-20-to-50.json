@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn after, before, forward and backward.", "ask": "What does “after” mean?", "look_for": {"right": "After means the next number: 1 more.", "mistake": "Says 20 after 29: starts the tens again."}},
   {"n": 8, "say": "Let's count forward past 20.", "ask": "What numbers do you say?", "look_for": {"right": "21, 22, 23. The number after 20 is 21.", "mistake": "Writes 30 after 20: jumps a ten."}},
   {"n": 9, "say": "Let's count backward past 30.", "ask": "What numbers do you say?", "look_for": {"right": "30, 29, 28, 27. The number before 30 is 29.", "mistake": "Writes 31: counts up, not back."}},
-  {"n": 10, "say": "Let's count forward from 38.", "ask": "What number comes next?", "look_for": {"right": "42", "mistake": "Writes 50: jumps to the next ten."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What number comes next?", "look_for": {"right": "Yousef: 42", "mistake": "Aisha: jumps to the next ten."}},
   {"n": 11, "say": "Dawood counts from 24 to 40.", "ask": "Which numbers does Dawood say?", "look_for": {"right": "29, 39", "mistake": "Circles 49: does not stop at 40."}},
   {"n": 12, "say": "Let's find forty-one.", "ask": "Which number is forty-one?", "look_for": {"right": "41", "mistake": "Circles 14: mixes up forty-one and fourteen."}},
   {"n": 13, "say": "Let's start from the numbers we know.", "ask": "What numbers are missing?", "look_for": {"right": "15, 16, 17, 18 · 22, 23, 24", "mistake": "Starts at 1 and counts up."}},

@@ -9,7 +9,7 @@
   {"n": 7, "say": "After 19 comes 20; after 29 comes 30.", "ask": "What is a pattern?", "look_for": {"right": "It happens again: 1, 2, 3 then 21, 22, 23.", "mistake": "Says twenty-ten after 29."}},
   {"n": 8, "say": "I say 10; you say the next number.", "ask": "What comes after 10?", "look_for": {"right": "11. The number that comes after 10 is 11.", "mistake": "Says 9: counts back."}},
   {"n": 9, "say": "After 19 comes a new ten.", "ask": "What comes after 19?", "look_for": {"right": "20. After 19 comes 20: a new ten.", "mistake": "Says ten-teen or 100 after 19."}},
-  {"n": 10, "say": "We say 26, 27, 28, 29.", "ask": "What comes after 29?", "look_for": {"right": "30. After 29 comes 30: a new ten.", "mistake": "Says twenty-ten after 29."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What comes after 29?", "look_for": {"right": "Noor: 30. After 29 comes 30: a new ten.", "mistake": "Ali: adds ten to the word twenty."}},
   {"n": 11, "say": "After a ten, the ones start again.", "ask": "What comes after 30?", "look_for": {"right": "31. The number that comes after 30 is 31.", "mistake": "Says 40: jumps to the next ten."}},
   {"n": 12, "say": "Count along the rows to the gap.", "ask": "What is the missing number?", "look_for": {"right": "20. After 19 comes 20.", "mistake": "Says 10 for the gap after 19."}},
   {"n": 13, "say": "Point and say 1, 2, 3, then 21, 22, 23.", "ask": "What do you notice?", "look_for": {"right": "The same pattern again: 21, 22, 23 sound like 1, 2, 3.", "mistake": "Hears no pattern and says new number names."}},

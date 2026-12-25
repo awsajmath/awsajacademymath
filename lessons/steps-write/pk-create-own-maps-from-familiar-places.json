@@ -174,31 +174,21 @@
   }
  },
  "ido-1": {
-  "goal": "We find: the order of the places on the map.",
+  "goal": "We find: the way to school and what we pass first.",
   "steps": [
-   "Start at the house. It is first.",
-   "Go along the road. What is next?",
-   "Trees, then the park. What is last?",
-   "So house, trees, park, then school."
+   "Start at the house.",
+   "Draw a line along the road to the school.",
+   "Go back to the house. What do you pass first?",
+   "So the park is first. Circle the park."
   ],
-  "why": "The places on the map are in the order Sara passes them.",
+  "why": "The first place after the house is the park.",
   "say": [
-   "First the house.",
-   "Next the trees, then the park.",
-   "Last the school."
+   "Start at the house.",
+   "First, I pass the park.",
+   "Next, I pass the shop."
   ],
-  "answer": "The order is house, trees, park, school.",
-  "pic": {
-   "fp": "jfd3zk",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 648, 268], "marks": [["ring", 44, 8, 102, 96], ["t", 30, 75, "1", "k", 40]]},
-    {"k": "own", "crop": [-4, -4, 648, 268], "marks": [["t", 30, 75, "1", "k", 40], ["arrow", 30, 130, 200, 130], ["t", 155, 205, "?", "k", 40]]},
-    {"k": "own", "crop": [-4, -4, 648, 268], "marks": [["t", 30, 75, "1", "k", 40], ["t", 155, 205, "2", "k", 40], ["t", 328, 205, "3", "k", 40], ["arrow", 30, 130, 420, 130], ["t", 466, 75, "?", "k", 40]]},
-    {"k": "own", "crop": [-4, -4, 648, 268], "marks": [["t", 30, 75, "1", "k", 40], ["t", 155, 205, "2", "k", 40], ["t", 328, 205, "3", "k", 40], ["arrow", 30, 130, 590, 130], ["t", 466, 75, "4", "b", 40]]}
-   ]
-  }
+  "answer": "The line goes along the road to the school. We pass the park first.",
+  "keep": [{"k": "own", "marks": [["ring", 46, 9, 98, 98]]}, {"k": "own", "marks": [["arrow", 40, 130, 600, 130, "b"]]}, {"k": "own", "marks": [["path", "M40 130H600", "b"], ["arrow", 95, 108, 196, 108], ["t", 166, 204, "?", "k", 36]]}, {"k": "own", "marks": [["path", "M40 130H600", "b"], ["ring", 196, 154, 98, 95, "b"]]}]
  },
  "wedo-0": {
   "goal": "We find: what Sara passes first and next.",

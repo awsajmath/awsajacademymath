@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count in steps of 2.5 cm, or 5 cm for every 2 inches.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "About how many cm is 6 inches?",
    "look_for": {
-    "right": "15 cm",
-    "mistake": "Writes 8.5: adds 6 + 2.5."
+    "right": "Hessa: 15 cm",
+    "mistake": "Rashid: adds 2.5 one time."
    }
   },
   {

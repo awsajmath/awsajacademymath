@@ -18,6 +18,7 @@
   "8f0d7dc62b": "*Groups of 3*. / 1 is not enough. | [2] loops of 3. / [1] is left over.",
   "4bbb5513df": "*3 on each* cookie. / Count the cookies. | 1, 2, [3]. / [3] groups of 3.",
   "cef45c46da": "*Groups of 2*. / Count the loops. | 1, 2, [3]. / [3] groups of 2. / I circle [3].",
-  "254e69690b": "*Groups of 4*. / Count the loops. | 1, 2, [3]. / [3] teams of 4. / I circle [3]."
+  "254e69690b": "*Groups of 4*. / Count the loops. | 1, 2, [3]. / [3] teams of 4. / I circle [3].",
+  "17606e45e3": "*2 on each* cookie. / Count the cookies. | 1, 2, 3, [4]. / [4] groups of 2."
  }
 }

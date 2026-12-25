@@ -166,22 +166,21 @@
   "answer": "6, 8, 10, 12, 14, 16."
  },
  "ido-1": {
-  "goal": "We find: the pattern that starts at 71 and subtracts 4.",
+  "goal": "We find: the rule and the next 2 terms.",
   "steps": [
-   "Start at 71. The pattern has 5 numbers. 3 are missing.",
-   "The rule is subtract 4. Each number is 4 less than the number before.",
-   "Jump − 4 from 71. Then jump − 4 again from the new number, and again.",
-   "So 71, 67, 63, 59, 55."
+   "Look at 35 and 31. The numbers go down.",
+   "Find the jump from 35 to 31.",
+   "Check the other jumps: 31 to 27, 27 to 23. A rule makes the same jump every time.",
+   "Make the same jump from 23. Then again.",
+   "So the jump is 4. The rule is subtract 4. 23 − 4 = 19. 19 − 4 = 15."
   ],
-  "why": "The rule says subtract 4 each time. Each new number comes from the one before.",
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
   "say": [
-   "Start at 71.",
-   "Subtract 4 each time.",
-   "Use the new number each time."
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is subtract 4."
   ],
-  "answer": "71, 67, 63, 59, 55.",
-  "keep": [0, 1, 2, {"k": "open", "stops": ["71", "67", "63", "59", "55"], "jumps": [[0, 1, "− 4"], [1, 2, "− 4"], [2, 3, "− 4"], [3, 4, "− 4"]]}],
-  "makePics": [-1, {"k": "gk", "p": [["pvc", [10, 1], [7, 1], {}], ["t", "71 − 4: 1 one is not enough", "k", 30]]}, {"k": "gk", "p": [["pvc", [10, 1], [6, 11], {"x": [0, 4]}], ["t", "1 ten → 10 ones. Take 4 away.", "k", 30]]}, [{"k": "gk", "p": [["pvc", [10, 1], [6, 7], {}]]}, {"k": "open", "stops": ["71", "67", "?", "?", "?"], "jumps": [[0, 1, "− 4"], [1, 2, "− 4"]]}]]
+  "answer": "Rule: subtract 4. The next 2 terms are 19 and 15."
  },
  "ido-2": {
   "goal": "We find: the pattern that starts at 3 and multiplies by 2.",
@@ -270,21 +269,22 @@
   "answer": "5, 10, 15, 20, 25. The missing numbers are 15, 20 and 25."
  },
  "youdo-10": {
-  "goal": "We find: the rule and the next 2 terms.",
+  "goal": "We find: the pattern that starts at 71 and subtracts 4.",
   "steps": [
-   "Look at 35 and 31. The numbers go down.",
-   "Find the jump from 35 to 31.",
-   "Check the other jumps: 31 to 27, 27 to 23. A rule makes the same jump every time.",
-   "Make the same jump from 23. Then again.",
-   "So the jump is 4. The rule is subtract 4. 23 − 4 = 19. 19 − 4 = 15."
+   "Start at 71. The pattern has 5 numbers. 3 are missing.",
+   "The rule is subtract 4. Each number is 4 less than the number before.",
+   "Jump − 4 from 71. Then jump − 4 again from the new number, and again.",
+   "So 71, 67, 63, 59, 55."
   ],
-  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
+  "why": "The rule says subtract 4 each time. Each new number comes from the one before.",
   "say": [
-   "Find the jump.",
-   "Check every jump.",
-   "The rule is subtract 4."
+   "Start at 71.",
+   "Subtract 4 each time.",
+   "Use the new number each time."
   ],
-  "answer": "Rule: subtract 4. The next 2 terms are 19 and 15."
+  "answer": "71, 67, 63, 59, 55.",
+  "keep": [0, 1, 2, {"k": "open", "stops": ["71", "67", "63", "59", "55"], "jumps": [[0, 1, "− 4"], [1, 2, "− 4"], [2, 3, "− 4"], [3, 4, "− 4"]]}],
+  "makePics": [-1, {"k": "gk", "p": [["pvc", [10, 1], [7, 1], {}], ["t", "71 − 4: 1 one is not enough", "k", 30]]}, {"k": "gk", "p": [["pvc", [10, 1], [6, 11], {"x": [0, 4]}], ["t", "1 ten → 10 ones. Take 4 away.", "k", 30]]}, [{"k": "gk", "p": [["pvc", [10, 1], [6, 7], {}]]}, {"k": "open", "stops": ["71", "67", "?", "?", "?"], "jumps": [[0, 1, "− 4"], [1, 2, "− 4"]]}]]
  },
  "youdo-11": {
   "goal": "We find: the missing numbers in the pattern.",

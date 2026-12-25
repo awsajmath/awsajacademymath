@@ -9,8 +9,8 @@
   {"n": 7, "say": "Find the two tens, then pick the closer one.", "ask": "Where does a ones digit of 5 go?", "look_for": {"right": "To the next ten: 75 rounds to 80.", "mistake": "Sends a 5 back to the ten before."}},
   {"n": 8, "say": "I find the two tens around 73.", "ask": "Which ten is 73 closer to?", "look_for": {"right": "73 rounded to the nearest 10 is 70.", "mistake": "Says 80 because it rounds up."}},
   {"n": 9, "say": "75 is exactly halfway between 70 and 80.", "ask": "Which way does a 5 go?", "look_for": {"right": "75 rounds to 80.", "mistake": "Says 70 because 75 is halfway."}},
-  {"n": 10, "say": "I use the same steps for 144.", "ask": "Which two tens is 144 between?", "look_for": {"right": "144 rounds to 140.", "mistake": "Says 100: rounds to the nearest hundred."}},
-  {"n": 11, "say": "86 is between 80 and 90, after halfway.", "ask": "Which ten is closer?", "look_for": {"right": "90", "mistake": "Writes 80, the ten before."}},
+  {"n": 10, "say": "Check each number one at a time.", "ask": "Which numbers are closer to 620?", "look_for": {"right": "615, 617, 623", "mistake": "Circles 625: thinks a 5 in the ones rounds down to 620."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Which ten is closer?", "look_for": {"right": "Majid: 90", "mistake": "Dana: always goes to the ten before."}},
   {"n": 12, "say": "Find the two tens around 78.", "ask": "Is 78 before or after halfway?", "look_for": {"right": "78 is between 70 and 80; it rounds to 80.", "mistake": "Writes 70: looks at the tens digit only."}},
   {"n": 13, "say": "Find the two tens around 304.", "ask": "Is 300 a multiple of 10?", "look_for": {"right": "304 is between 300 and 310; it rounds to 300.", "mistake": "Writes 310: always rounds up to the next ten."}},
   {"n": 14, "say": "Check the ones digit of 153.", "ask": "Is 3 before or after halfway?", "look_for": {"right": "150", "mistake": "Writes 160 because 5 is in the tens place."}},
@@ -27,5 +27,5 @@
   {"n": 25, "say": "Check each number against 380.", "ask": "Which numbers are from 375 to 384?", "look_for": {"right": "379, 381, 375", "mistake": "Circles 385: thinks a 5 in the ones rounds down."}},
   {"n": 26, "say": "Mona says 562 rounds to 570.", "ask": "Is Mona right?", "look_for": {"right": "No, 562 is closer to 560.", "mistake": "Says yes: looks at the 6 tens, not the 2 ones."}},
   {"n": 27, "say": "Let's find the greatest number that rounds to 50.", "ask": "What do 51, 52, 53 and 54 round to?", "look_for": {"right": "False, 54 is the greatest.", "mistake": "Says true: only looks at numbers below 50."}},
-  {"n": 28, "say": "Check each number one at a time.", "ask": "Which numbers are closer to 620?", "look_for": {"right": "615, 617, 623", "mistake": "Circles 625: thinks a 5 in the ones rounds down to 620."}}
+  {"n": 28, "say": "I use the same steps for 144.", "ask": "Which two tens is 144 between?", "look_for": {"right": "144 rounds to 140.", "mistake": "Says 100: rounds to the nearest hundred."}}
  ]}

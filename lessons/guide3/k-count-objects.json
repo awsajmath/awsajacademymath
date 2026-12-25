@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: count, total, last.", "ask": "What does “count” mean?", "look_for": {"right": "Count means say 1 number for each one.", "mistake": "Skips or counts one twice."}},
   {"n": 8, "say": "Let's count the cubes and touch each one.", "ask": "How many cubes in total?", "look_for": {"right": "The last number is 6, so 6 in total.", "mistake": "Counts again to say how many: misses the last number rule."}},
   {"n": 9, "say": "Let's count the apples 2 ways.", "ask": "How many apples are there?", "look_for": {"right": "4 (the same both ways)", "mistake": "Says 5 from the right: thinks the total changes."}},
-  {"n": 10, "say": "Let's keep counting from 5.", "ask": "How many cubes are there?", "look_for": {"right": "8", "mistake": "Starts again at 1 on the next cube."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many cubes are there?", "look_for": {"right": "Jassim: 8", "mistake": "Fatima: starts again at 1 after 5."}},
   {"n": 11, "say": "Dhiyab starts counting at 0.", "ask": "Is Dhiyab right?", "look_for": {"right": "False. There are 7 apples.", "mistake": "Says true: does not see that Dhiyab starts at 0."}},
   {"n": 12, "say": "Let's count counters on a ten frame.", "ask": "How many counters are there?", "look_for": {"right": "9", "mistake": "Writes 10: counts the spaces, not the counters."}},
   {"n": 13, "say": "Let's count crayons and write the number.", "ask": "How many crayons are there?", "look_for": {"right": "8", "mistake": "Writes 7: misses a crayon."}},

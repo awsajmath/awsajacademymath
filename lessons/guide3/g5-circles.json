@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "A radius goes from the center to the edge.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which circles show a radius?",
    "look_for": {
-    "right": "A and C",
-    "mistake": "Choosing a line that does not start at the center."
+    "right": "Hessa: A and C",
+    "mistake": "Rashid: picks a line not from the center."
    }
   },
   {

@@ -1,0 +1,11 @@
+{
+ "id": "PK_Verbal_counting_beyond_20",
+ "module": "pk_verbal_counting_beyond_20",
+ "gap": "The Exit asks what number comes after 24. Both I Do problems count a group of things. None finds the next number.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}

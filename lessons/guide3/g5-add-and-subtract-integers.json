@@ -84,20 +84,20 @@
   },
   {
    "n": 10,
-   "say": "Exchange when the top digit is too small.",
-   "ask": "What is 52,316 − 18,245?",
+   "say": "19,999 is 1 less than 20,000. I take away 20,000, then add 1.",
+   "ask": "Why do we add 1 back?",
    "look_for": {
-    "right": "34,071",
-    "mistake": "Taking the smaller digit from the bigger: 46,131."
+    "right": "We took away 1 too many. 32,319",
+    "mistake": "Writes 32,317: takes away 1 more."
    }
   },
   {
    "n": 11,
-   "say": "Ones go under ones, not under the first digit.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is Rashid right?",
    "look_for": {
-    "right": "False. Ones under ones: 438,742.",
-    "mistake": "Circles True: lines up the left digits, not the ones."
+    "right": "Saad: False. Ones under ones: 438,742.",
+    "mistake": "Mariam: lines up the left digits, not the ones."
    }
   },
   {

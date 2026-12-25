@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count all the parts.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What fraction is green?",
    "look_for": {
-    "right": "5 parts; 2/5",
-    "mistake": "Writes 2/3: uses the other part as the whole, not all 5 parts."
+    "right": "Aisha: 5 parts; 2/5",
+    "mistake": "Nasser: uses the purple part as the whole."
    }
   },
   {

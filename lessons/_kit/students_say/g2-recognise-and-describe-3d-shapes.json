@@ -25,6 +25,7 @@
   "b77c2e4041": "*Only flat faces*: / no curved surface. | [A], [C] and [E] / have only flat faces.",
   "56aa73d1f6": "6 square faces, / 12 edges, 8 vertices / is a [cube]. | It is a [cube]. / I circle [a].",
   "855514a876": "1 circle face, / a curved surface, / 1 point. | It is a [cone].",
-  "08d51c6f8f": "Vertices: 4 top, / 4 bottom. / A rectangular prism has *8 vertices*. | 8, not 7. / It is [false]."
+  "08d51c6f8f": "Vertices: 4 top, / 4 bottom. / A rectangular prism has *8 vertices*. | 8, not 7. / It is [false].",
+  "46dc631dc7": "I look at / the *faces* and *curved surfaces*. | A is a [cube]. / B is a [sphere]. / C is a [cylinder]."
  }
 }

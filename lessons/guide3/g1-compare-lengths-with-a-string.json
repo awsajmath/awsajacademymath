@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Compare each one with the string.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is the crayon shorter than the string?",
    "look_for": {
-    "right": "ribbon",
-    "mistake": "Circles crayon: finds the shorter one."
+    "right": "Mariam: ribbon",
+    "mistake": "Hamad: finds the shorter one."
    }
   },
   {

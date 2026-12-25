@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Read the scale that starts at 0 on the arm.",
-   "ask": "What is the angle?",
+   "say": "I read 115°. That is more than 90° and less than 180°, so it is obtuse.",
+   "ask": "What type is 115°?",
    "look_for": {
-    "right": "35",
-    "mistake": "Reading the wrong scale: 145°."
+    "right": "obtuse",
+    "mistake": "Reads 65° and circles acute: uses the wrong scale."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Read the scale that starts at 0.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the angle?",
    "look_for": {
-    "right": "125",
-    "mistake": "Reading the wrong scale: 55°."
+    "right": "Fatima: 125",
+    "mistake": "Ali: reads the wrong scale."
    }
   },
   {

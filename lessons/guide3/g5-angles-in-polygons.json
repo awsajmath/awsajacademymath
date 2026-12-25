@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Triangles are always sides − 2.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many triangles does a heptagon make?",
    "look_for": {
-    "right": "heptagon: 5, 900°; octagon: 6, 1,080°",
-    "mistake": "Using 7 triangles for 7 sides."
+    "right": "Reem: heptagon: 5, 900°; octagon: 6, 1,080°",
+    "mistake": "Rashid: uses the sides as the triangles."
    }
   },
   {

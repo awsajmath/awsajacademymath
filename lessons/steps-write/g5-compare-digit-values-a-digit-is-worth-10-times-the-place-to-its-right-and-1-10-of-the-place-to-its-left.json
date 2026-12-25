@@ -239,35 +239,26 @@
   "fill": ["0.05"]
  },
  "youdo-7": {
-  "goal": "We find: a 6 worth 1/10 of the 6 in 236.45.",
+  "goal": "We find: how the two 4s in 0.44 compare.",
   "steps": [
-   "The 6 in 236.45 is in the ones. It is worth 6.",
-   "1/10 of 6 is 6 ÷ 10 = 0.6. We need 6 tenths.",
-   "The 6 in 6.14 is 6 ones. No.",
-   "So the 6 in 41.67 is worth 0.6. Circle 41.67."
+   "The first 4 is in the tenths place. It is worth 0.4.",
+   "The next 4 is in the hundredths place. It is worth 0.04.",
+   "The tenths place is 1 place to the left of the hundredths place.",
+   "So 0.4 is 10 times 0.04, and 0.04 is 1/10 of 0.4."
   ],
-  "why": "Each place is worth 1/10 of the place to its left.",
+  "why": "1 tenth is the same as 10 hundredths. The place on the left is always worth 10 times as much.",
   "say": [
-   "This 6 is worth 6.",
-   "1/10 of 6 is 0.6.",
-   "Find a 6 in the tenths."
+   "4 tenths are 0.4.",
+   "0.4 is 10 times 0.04.",
+   "0.04 is 1 tenth of 0.4."
   ],
-  "answer": "41.67: its 6 is worth 0.6, and 0.6 is 1/10 of 6.",
-  "pic": {
-   "fp": "p6chj0",
-   "make": [
-    ["Put 236.45 on a chart with number cards. Find the 6: 6 ones.", {"k": "pv", "cols": "H T O . t h", "rows": ["236.45"], "hl": ["O"], "ring": [[0, "O"]]}],
-    ["Take 1 one. Exchange it for 10 tenths. 1/10 of 1 is 1 tenth.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 1}, {"t": 10}]}],
-    ["Take 6 ones. 1/10 of each one is 1 tenth. That makes 6 tenths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 6}, {"t": 6}]}],
-    ["Put the 2 choices on the table. Touch the 6 on each card.", {"k": "cards", "items": ["41.67", "6.14"]}]
-   ],
-   "see": [
-    ["Find the 6 in 236.45. It is in the ones: it is worth 6.", {"k": "pv", "cols": "H T O . t h", "rows": ["236.45"], "hl": ["O"], "ring": [[0, "O"]]}],
-    ["1/10 of 6 is 6 ÷ 10 = 0.6. That is 1 place to the right: the tenths.", {"k": "pv", "cols": "H T O . t h", "rows": ["6", "0.6"], "move": [0, 1], "hl": ["t"]}],
-    ["Write each choice in the chart. Ring its 6. Read the name of the column.", {"k": "pv", "cols": "H T O . t h", "rows": ["41.67", "6.14"], "ring": [[0, "t"], [1, "O"]]}],
-    ["So circle the number with a 6 worth 0.6.", {"+": 1, "ring": []}]
-   ]
-  }
+  "answer": "0.4 is 10 times 0.04. 0.04 is 1/10 of 0.4.",
+  "pic": {"fp": "1jg5z9a", "make": [["Build 0.44 with counters: 4 tenths and 4 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 4, "h": 4}]}], ["Take a paper square of 100 small squares: 1 whole. Color 4 tenths. Color 4 hundredths on another.", {"k": "sq100", "n": [40, 4], "names": ["4 tenths", "4 hundredths"]}], ["Put strips of 4 small squares on the 4 tenths. How many strips do you need?", {"k": "bar", "rows": [{"parts": [[10, "4 tenths", "o"]]}, {"parts": [[1, "4", "g"], [1, "4", "g"], [1, "4", "g"], [7, "? strips of 4", "w", "d"]]}]}]], "see": [["Look at the 4 in the tenths. It is worth 0.4.", {"k": "own", "marks": [["ring", 132, 52, 56, 46]], "crop": [-4, 0, 328, 116]}], ["Look at the 4 in the hundredths. It is worth 0.04.", {"k": "own", "marks": [["ring", 236, 52, 56, 46]], "crop": [-4, 0, 328, 116]}], ["Color both on hundred squares. How many times does 0.04 fit into 0.4?", [{"k": "own", "marks": [["ring", 132, 52, 56, 46], ["ring", 236, 52, 56, 46]], "crop": [-4, 0, 328, 116], "h": 120}, {"k": "sq100", "n": [40, 4], "names": ["0.4", "0.04"]}]], ["Now go the other way. 0.04 is 1/10 of which number?", [{"k": "own", "marks": [["line", 160, 4, 160, -12, "r"], ["line", 160, -12, 264, -12, "r"], ["arrow", 264, -12, 264, 4, "r"], ["t", 212.0, -40, "1/10 of", "r", 24]], "crop": [-4, -66, 328, 182], "h": 165}, {"k": "bar", "rows": [{"parts": [[10, "?", "o"]]}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [7, "? parts of 0.04", "w", "d"]], "under": [[0, 0, "0.04"]]}]}]], ["So write how many times 0.04 the 0.4 is. Then finish the 1/10 sentence.", [{"k": "own", "marks": [["line", 264, 4, 264, -12, "r"], ["line", 264, -12, 160, -12, "r"], ["arrow", 160, -12, 160, 4, "r"], ["t", 212.0, -28, "× ?", "r", 24]], "crop": [-4, -46, 328, 162], "h": 165}, {"k": "eq", "rows": ["0.4 is ? times 0.04", "0.04 is 1/10 of ?"]}]]]},
+  "fill": [
+   "10",
+   "10",
+   "0.4"
+  ]
  },
  "warm-3": {
   "goal": "We find: the missing angle.",
@@ -325,36 +316,21 @@
   "fill": ["10", "30", "10"]
  },
  "ido-1": {
-  "goal": "We find: how the two 4s in 0.44 compare.",
+  "goal": "We find: a 6 worth 1/10 of the 6 in 236.45.",
   "steps": [
-   "The first 4 is in the tenths place. It is worth 0.4.",
-   "The next 4 is in the hundredths place. It is worth 0.04.",
-   "The tenths place is 1 place to the left of the hundredths place.",
-   "So 0.4 is 10 times 0.04, and 0.04 is 1/10 of 0.4."
+   "The 6 in 236.45 is in the ones. It is worth 6.",
+   "1/10 of 6 is 6 ÷ 10 = 0.6. We need 6 tenths.",
+   "The 6 in 6.14 is 6 ones. No.",
+   "So the 6 in 41.67 is worth 0.6. Circle 41.67."
   ],
-  "why": "1 tenth is the same as 10 hundredths. The place on the left is always worth 10 times as much.",
+  "why": "Each place is worth 1/10 of the place to its left.",
   "say": [
-   "4 tenths are 0.4.",
-   "0.4 is 10 times 0.04.",
-   "0.04 is 1 tenth of 0.4."
+   "This 6 is worth 6.",
+   "1/10 of 6 is 0.6.",
+   "Find a 6 in the tenths."
   ],
-  "answer": "0.4 is 10 times 0.04. 0.04 is 1/10 of 0.4.",
-  "pic": {
-   "fp": "1jg5z9a",
-   "make": [
-    ["Build 0.44 with counters: 4 tenths and 4 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 4, "h": 4}]}],
-    ["Take a paper square of 100 small squares: 1 whole. Color 4 tenths. Color 4 hundredths on another.", {"k": "sq100", "n": [40, 4], "names": ["4 tenths", "4 hundredths"]}],
-    ["Put strips of 4 small squares on the 4 tenths. How many strips do you need?", {"k": "bar", "rows": [{"parts": [[10, "4 tenths", "o"]]}, {"parts": [[1, "4", "g"], [1, "4", "g"], [1, "4", "g"], [7, "? strips of 4", "w", "d"]]}]}]
-   ],
-   "see": [
-    ["Look at the 4 in the tenths. It is worth 0.4.", {"k": "own", "marks": [["ring", 132, 52, 56, 46]], "crop": [-4, 0, 328, 116]}],
-    ["Look at the 4 in the hundredths. It is worth 0.04.", {"k": "own", "marks": [["ring", 236, 52, 56, 46]], "crop": [-4, 0, 328, 116]}],
-    ["Color both on hundred squares. How many times does 0.04 fit into 0.4?", [{"k": "own", "marks": [["ring", 132, 52, 56, 46], ["ring", 236, 52, 56, 46]], "crop": [-4, 0, 328, 116], "h": 120}, {"k": "sq100", "n": [40, 4], "names": ["0.4", "0.04"]}]],
-    ["Now go the other way. 0.04 is 1/10 of which number?", [{"k": "own", "marks": [["line", 160, 4, 160, -12, "r"], ["line", 160, -12, 264, -12, "r"], ["arrow", 264, -12, 264, 4, "r"], ["t", 212.0, -40, "1/10 of", "r", 24]], "crop": [-4, -66, 328, 182], "h": 165}, {"k": "bar", "rows": [{"parts": [[10, "?", "o"]]}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [7, "? parts of 0.04", "w", "d"]], "under": [[0, 0, "0.04"]]}]}]],
-    ["So write how many times 0.04 the 0.4 is. Then finish the 1/10 sentence.", [{"k": "own", "marks": [["line", 264, 4, 264, -12, "r"], ["line", 264, -12, 160, -12, "r"], ["arrow", 160, -12, 160, 4, "r"], ["t", 212.0, -28, "× ?", "r", 24]], "crop": [-4, -46, 328, 162], "h": 165}, {"k": "eq", "rows": ["0.4 is ? times 0.04", "0.04 is 1/10 of ?"]}]]
-   ]
-  },
-  "fill": ["10", "10", "0.4"]
+  "answer": "41.67: its 6 is worth 0.6, and 0.6 is 1/10 of 6.",
+  "pic": {"fp": "p6chj0", "make": [["Put 236.45 on a chart with number cards. Find the 6: 6 ones.", {"k": "pv", "cols": "H T O . t h", "rows": ["236.45"], "hl": ["O"], "ring": [[0, "O"]]}], ["Take 1 one. Exchange it for 10 tenths. 1/10 of 1 is 1 tenth.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 1}, {"t": 10}]}], ["Take 6 ones. 1/10 of each one is 1 tenth. That makes 6 tenths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 6}, {"t": 6}]}], ["Put the 2 choices on the table. Touch the 6 on each card.", {"k": "cards", "items": ["41.67", "6.14"]}]], "see": [["Find the 6 in 236.45. It is in the ones: it is worth 6.", {"k": "pv", "cols": "H T O . t h", "rows": ["236.45"], "hl": ["O"], "ring": [[0, "O"]]}], ["1/10 of 6 is 6 ÷ 10 = 0.6. That is 1 place to the right: the tenths.", {"k": "pv", "cols": "H T O . t h", "rows": ["6", "0.6"], "move": [0, 1], "hl": ["t"]}], ["Write each choice in the chart. Ring its 6. Read the name of the column.", {"k": "pv", "cols": "H T O . t h", "rows": ["41.67", "6.14"], "ring": [[0, "t"], [1, "O"]]}], ["So circle the number with a 6 worth 0.6.", {"+": 1, "ring": []}]]}
  },
  "ido-2": {
   "goal": "We find: how many times 50 the 500 is.",

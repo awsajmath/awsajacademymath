@@ -107,20 +107,23 @@
   "answer": "The time is 10 minutes past 2."
  },
  "ido-1": {
-  "goal": "We find: what time the clock shows.",
+  "goal": "We find: where the hands go for 2:35, and how we say it.",
   "steps": [
-   "The long hand is on the left: the “to” side.",
-   "Count back in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
-   "The short hand has gone past 4. It is going to 5. That is the hour.",
-   "So the time is 25 minutes to 5."
+   "2:35 is 35 minutes past 2.",
+   "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35. The long hand points to 7.",
+   "The short hand is past 2. Draw it between 2 and 3.",
+   "Count from 7 to 12: 5, 10, 15, 20, 25.",
+   "So the time is 25 minutes to 3."
   ],
-  "why": "The long hand is 25 minutes before 12, and the short hand is going to 5. Check: 35 + 25 = 60.",
+  "why": "35 minutes past and 25 minutes to are the same place: 35 + 25 = 60.",
   "say": [
-   "Long hand on the “to” side.",
-   "Count back from 12.",
-   "It is 25 minutes to 5."
+   "The long hand points to 7.",
+   "The short hand is past 2.",
+   "It is 25 minutes to 3."
   ],
-  "answer": "The time is 25 minutes to 5."
+  "answer": "The long hand points to 7. The short hand is between 2 and 3. It is 25 minutes to 3.",
+  "keep": [{"k": "gk", "p": [["dig", "2:35"]]}, {"k": "gk", "p": [["clk", null, null, {"r": 120, "a": [0, 35]}]]}, {"k": "gk", "p": [["clk", 2, 35, {"r": 120}]]}, {"k": "gk", "p": [["clk", 2, 35, {"r": 120, "a": [35, 60]}]]}, [{"k": "gk", "p": [["clk", 2, 35, {"r": 120, "a": [35, 60]}]]}, {"k": "eq", "rows": ["25 minutes to 3"]}]],
+  "pic": {"first": true, "make": [["Set a clock to 2:00.", {"k": "gk", "p": [["clk", 2, 0, {"r": 120}]]}], ["Move the long hand on to 35 minutes: 5, 10, 15, 20, 25, 30, 35.", {"k": "gk", "p": [["clk", 2, 35, {"r": 120}]]}], ["Look at the short hand. It moved past 2. Which number is next?", {"k": "gk", "p": [["clk", 2, 35, {"r": 120}]]}]], "see": [["Go around the clock in 5s to 35. Which number do you stop at?", {"k": "gk", "p": [["clk", null, null, {"r": 120, "a": [0, 35]}]]}], ["Draw the long hand to that number. Draw the short hand between 2 and 3.", {"k": "gk", "p": [["clk", 2, 35, {"r": 120}]]}], ["So count on from 7 to 12 in 5s. How many minutes to 3?", {"k": "gk", "p": [["clk", 2, 35, {"r": 120, "a": [35, 60]}]]}]]}
  },
  "wedo-0": {
   "goal": "We find: what time the clock shows.",

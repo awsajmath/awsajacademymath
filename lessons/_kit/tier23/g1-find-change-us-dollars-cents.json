@@ -47,6 +47,7 @@
   "e72ab21ccf": "Give the first step: 56 to 60 is 4 is written. Student counts 60 to 100.",
   "6f3cc91db4": "Give the first step: 65 to 70 is 5 is written. Student counts 70 to 100.",
   "a8d607e637": "Give the first step: 15 to 20 is 5. Student counts 20 to 100.",
-  "8d67ce15ed": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "8d67ce15ed": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4bb35bdb01": "Prerequisite first: 3 + 7 = 10. Then 30 + 70 = 100."
  }
 }

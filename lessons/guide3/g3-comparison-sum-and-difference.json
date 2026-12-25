@@ -9,7 +9,7 @@
   {"n": 7, "say": "Read the scale, read the values, then add or subtract.", "ask": "What do we do for in all?", "look_for": {"right": "We add for in all.", "mistake": "Reads the bars without checking the scale."}},
   {"n": 8, "say": "I find how many more hours on Monday than Friday.", "ask": "What is 7 − 3?", "look_for": {"right": "4", "mistake": "Writes 10: adds instead of subtracts."}},
   {"n": 9, "say": "I add the hours for every day.", "ask": "How many hours on Thursday?", "look_for": {"right": "19 hours", "mistake": "Skips Thursday because its bar is 0."}},
-  {"n": 10, "say": "Each picture shows 4 points.", "ask": "How many points does Team C have?", "look_for": {"right": "13", "mistake": "Writes 3: counts the pictures, not the points."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many points does Team C have?", "look_for": {"right": "Noor: 13", "mistake": "Hamad: counts the pictures, not the points."}},
   {"n": 11, "say": "Let's compare Team A and Team C.", "ask": "Which row is longer?", "look_for": {"right": "< (6 is less than 13)", "mistake": "Circles greater than: points the sign the wrong way."}},
   {"n": 12, "say": "Let's add the points for all 4 teams.", "ask": "How many points does each picture show?", "look_for": {"right": "6 + 6 + 13 + 7 = 32 points", "mistake": "Writes 8: adds the pictures, not the points."}},
   {"n": 13, "say": "Find how many more votes for Green than Blue.", "ask": "Is the Green bar on 12 or between 12 and 16?", "look_for": {"right": "5", "mistake": "Reads Green as 12, on the gridline below."}},

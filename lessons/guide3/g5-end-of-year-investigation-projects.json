@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Find what is left, then divide by the pizza price.",
-   "ask": "How many pizzas can we buy?",
+   "say": "6 out of 24 chose basketball.",
+   "ask": "What fraction is that?",
    "look_for": {
-    "right": "4 (200 − 60 = 140; 140 ÷ 35 = 4)",
-    "mistake": "Dividing 200 by 35."
+    "right": "1/4 (6 out of 24 is a quarter)",
+    "mistake": "Writes 6/18: puts the part over the rest, not over the whole 24."
    }
   },
   {
@@ -93,20 +93,20 @@
   },
   {
    "n": 11,
-   "say": "12 out of 24 chose football.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What fraction is that?",
    "look_for": {
-    "right": "1/2 (12 out of 24 is a half)",
-    "mistake": "Writes 12/12: puts the part over the rest, not over the whole 24."
+    "right": "Amna: 1/2 (12 out of 24 is a half)",
+    "mistake": "Saad: puts the part over the rest."
    }
   },
   {
    "n": 12,
-   "say": "6 out of 24 chose basketball.",
-   "ask": "What fraction is that?",
+   "say": "Find what is left, then divide by the pizza price.",
+   "ask": "How many pizzas can we buy?",
    "look_for": {
-    "right": "1/4 (6 out of 24 is a quarter)",
-    "mistake": "Writes 6/18: puts the part over the rest, not over the whole 24."
+    "right": "4 (200 − 60 = 140; 140 ÷ 35 = 4)",
+    "mistake": "Dividing 200 by 35."
    }
   },
   {

@@ -152,53 +152,20 @@
   }
  },
  "ido-0": {
-  "goal": "We find: how to sort the objects.",
+  "goal": "We find: the odd one out.",
   "steps": [
-   "B is a box. It has only flat faces. Write B.",
-   "C is a can. It has a curved surface. Write C.",
-   "A is a ball. It has a curved surface.",
-   "D is a die. It has only flat faces.",
-   "So only flat faces: B, D. Curved surface: A, C."
+   "A, B and C are cylinders. They have a curved surface. Write A, B, C.",
+   "D is a rectangular prism. It has only flat faces. Write D.",
+   "3 shapes are the same. 1 is different.",
+   "So D is the odd one out. Circle D."
   ],
-  "why": "The ball and the can have a curved surface. The box and the dice have only flat faces.",
+  "why": "A, B and C have a curved surface. D does not.",
   "say": [
-   "I feel each object.",
-   "Only flat faces: B, D.",
-   "Curved surface: A, C."
+   "A, B, C: curved surface.",
+   "D: only flat faces.",
+   "D is the odd one out."
   ],
-  "answer": "B and D have only flat faces, and A and C have a curved surface.",
-  "pic": {
-   "fp": "1fehmgy",
-   "make": [
-    ["Put out 2 hoops. Read the labels.", {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["path", "M0,198 h266 v51 h-266 Z", "g"], ["path", "M283,198 h252 v51 h-252 Z", "g"]]}],
-    ["Hold the box. Is any part curved?", {"k": "own", "crop": [150, 20, 146, 152]}],
-    ["No. It has only flat faces.", {"k": "own", "crop": [150, 20, 146, 152], "marks": [["path", "M168.0,98.7 L252.8,115.6 L252.8,73.6 L168.0,56.8 Z", "r"], ["path", "M278.0,97.8 L278.0,55.9 L252.8,73.6 L252.8,115.6 Z", "r"], ["path", "M193.2,39.0 L278.0,55.9 L252.8,73.6 L168.0,56.8 Z", "r"]]}],
-    ["Hold the can. Is any part curved?", {"k": "own", "crop": [300, -6, 137, 180]}],
-    ["Yes. It has a curved surface.", {"k": "own", "crop": [300, -6, 137, 180], "marks": [["path", "M330,61.0 Q368.5,88.6 407,61.0", "g"]]}]
-   ],
-   "see": [
-    ["Look at the 4 objects and the 2 hoops.", {"k": "own", "crop": [-6, -6, 582, 404]}],
-    ["Point to B. Only flat faces, or curved?", {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", 158, -3, 130, 178]]}],
-    ["B has only flat faces. Write B.", {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", 158, -3, 130, 178], ["t", 93, 305, "B", "b", 34]]}],
-    ["Point to C. Only flat faces, or curved?", {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", 320, -3, 97, 178], ["t", 93, 305, "B", "b", 34]]}],
-    ["C has a curved surface. Write C.", {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", 320, -3, 97, 178], ["path", "M330,61.0 Q368.5,88.6 407,61.0", "g"], ["t", 93, 305, "B", "b", 34], ["t", 369, 305, "C", "b", 34]]}],
-    ["So check A and D. Write them in.", {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", -3, -3, 128, 178], ["ring", 449, -3, 124, 178], ["t", 93, 305, "B", "b", 34], ["t", 369, 305, "C", "b", 34]]}]
-   ],
-   "w": [
-    2,
-    4,
-    5,
-    5,
-    5
-   ],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", 158, -3, 130, 178], ["t", 93, 305, "B", "b", 42]]},
-    {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", 320, -3, 97, 178], ["t", 93, 305, "B", "b", 42], ["t", 449, 305, "C", "b", 42]]},
-    {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", -3, -3, 128, 178], ["t", 93, 305, "B", "b", 42], ["t", 369, 305, "A", "b", 42], ["t", 449, 305, "C", "b", 42]]},
-    {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", 449, -3, 124, 178], ["t", 93, 305, "B", "b", 42], ["t", 369, 305, "A", "b", 42], ["t", 449, 305, "C", "b", 42]]},
-    {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["t", 93, 305, "B", "b", 42], ["t", 173, 305, "D", "b", 42], ["t", 369, 305, "A", "b", 42], ["t", 449, 305, "C", "b", 42]]}
-   ]
-  }
+  "answer": "D is the odd one out. It has no curved surface."
  },
  "youdo-3": {
   "goal": "We find: how to sort the shapes.",

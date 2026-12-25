@@ -26,6 +26,7 @@
   "55d1f61911": "Partly done: 85,000 rounds to 90,000 is written. Student tests 94,999 and 95,000.",
   "4448cf5c63": "Fewer: nearest 100 only (38,500). Then nearest 1,000.",
   "8d36a211d2": "Smaller: round 62 to the nearest 10 first (60). Then 62,777 to the nearest 10,000.",
-  "9cab1264be": "Fewer: test 54,999 and 55,000 only. Say: halfway rounds up."
+  "9cab1264be": "Fewer: test 54,999 and 55,000 only. Say: halfway rounds up.",
+  "2fd4ef55cc": "Choice of 2: 60,000 or 70,000. Ask, is 67,300 before or after 65,000?"
  }
 }

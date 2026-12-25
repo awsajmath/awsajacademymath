@@ -60,37 +60,23 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "ido-1": {
-  "goal": "We find: each part of a bar of 4 equal parts.",
+  "goal": "We find: the percent shaded and the percent not shaded.",
   "steps": [
-   "The whole bar is 100%.",
-   "It has 4 equal parts.",
-   "Share 100% into 4 equal parts: 100% ÷ 4.",
-   "So each part is 25%."
+   "The whole bar is 100%. It has 4 equal parts.",
+   "Find 1 part: 100% ÷ 4 = 25%.",
+   "3 parts are shaded: 3 × 25% = 75%.",
+   "The rest is not shaded: 100% − 75% = 25%.",
+   "So 75% is shaded and 25% is not shaded."
   ],
-  "why": "100 ÷ 4 = 25, and 4 × 25% = 100%.",
+  "why": "Shaded and not shaded make the whole bar: 75% + 25% = 100%.",
   "say": [
-   "The bar is 100%.",
-   "4 equal parts.",
-   "Each part is 25%."
+   "1 part is 25%.",
+   "3 parts are 75%.",
+   "The rest is 25%."
   ],
-  "answer": "Each part is 25%.",
-  "pic": {
-   "fp": "jw1e9o",
-   "make": [
-    ["Take a paper strip 100 cm long. The whole strip is 100%.", {"k": "bar", "rows": [{"parts": [[100, "100%", "y"]], "top": "100 cm"}]}],
-    ["Fold it in half. How long is each half?", {"k": "bar", "rows": [{"parts": [[50, "?", "y"], [50, "?", "y"]], "top": "100 cm"}]}],
-    ["Each half is 50 cm. That is 50%. Fold it in half again.", {"k": "bar", "rows": [{"parts": [[50, "50%", "y"], [50, "50%", "y"]], "top": "100 cm"}]}],
-    ["Open the strip. Now there are 4 equal parts. Measure 1 part.", {"k": "bar", "rows": [{"n": [4, 25, "?", "y"], "top": "100 cm"}]}]
-   ],
-   "see": [
-    ["Look at the bar. The whole bar is 100%. It has 4 equal parts.", {"k": "own", "marks": [], "crop": [-4, 0, 628, 170]}],
-    ["Cut the bar in half first. 100% ÷ 2 = ?", {"k": "own", "marks": [["path", "M310,46 V120", "r"], ["path", "M10,120 v8 H308 v-8", "o"], ["t", 159.0, 150, "?", "r", 26], ["path", "M312,120 v8 H610 v-8", "o"], ["t", 461.0, 150, "?", "r", 26]], "crop": [-4, 0, 628, 170]}],
-    ["100% ÷ 2 = 50%. Each half is 50%.", {"k": "own", "marks": [["path", "M310,46 V120", "r"], ["path", "M10,120 v8 H308 v-8", "o"], ["t", 159.0, 150, "50%", "r", 26], ["path", "M312,120 v8 H610 v-8", "o"], ["t", 461.0, 150, "50%", "r", 26]], "crop": [-4, 0, 628, 170]}],
-    ["Each half has 2 equal parts. Share 50% into 2 parts.", {"k": "own", "marks": [["path", "M310,46 V120", "r"], ["path", "M10,120 v8 H308 v-8", "o"], ["t", 159.0, 150, "50%", "r", 26], ["path", "M312,120 v8 H610 v-8", "o"], ["t", 461.0, 150, "50%", "r", 26], ["t", 83.5, 83, "?", "r", 26], ["t", 234.5, 83, "?", "r", 26]], "crop": [-4, 0, 628, 170]}],
-    ["So write the percent for 1 part in every box. All 4 parts are equal.", {"k": "own", "marks": [["path", "M10,120 v8 H308 v-8", "o"], ["t", 159.0, 150, "50%", "r", 26], ["path", "M312,120 v8 H610 v-8", "o"], ["t", 461.0, 150, "50%", "r", 26], ["t", 83.5, 83, "?", "r", 26], ["t", 234.5, 83, "?", "r", 26], ["t", 385.5, 83, "?", "r", 26], ["t", 536.5, 83, "?", "r", 26]], "crop": [-4, 0, 628, 170]}]
-   ]
-  },
-  "fill": ["25%", "25%", "25%", "25%"]
+  "answer": "1 part is 25%. Shaded: 75%. Not shaded: 25%.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[25, "", "b"], [25, "", "b"], [25, "", "b"], [25, "", "w"]], "top": "100%"}]}, {"k": "bar", "rows": [{"parts": [[25, "25%", "b"], [25, "25%", "b"], [25, "25%", "b"], [25, "25%", "w"]], "top": "100%"}]}, {"k": "bar", "rows": [{"parts": [[25, "25%", "b"], [25, "25%", "b"], [25, "25%", "b"], [25, "25%", "w"]], "top": "100%", "under": [[0, 2, "75%"]]}]}, {"k": "bar", "rows": [{"parts": [[25, "25%", "b"], [25, "25%", "b"], [25, "25%", "b"], [25, "25%", "w"]], "top": "100%", "under": [[0, 2, "75%"], [3, 3, "25%"]]}]}, {"k": "eq", "rows": ["Shaded: 75%", "Not shaded: 25%"]}],
+  "pic": {"make": [["Take a paper strip 100 cm long. It is 100%. Fold it into 4 equal parts.", {"k": "bar", "rows": [{"n": [4, 25, "", "w"], "top": "100% (100 cm)"}]}], ["Measure 1 part. How many cm? How many percent?", {"k": "bar", "rows": [{"n": [4, 25, "?", "w"], "top": "100% (100 cm)"}]}], ["Color 3 parts. Count: 25%, 50%, ...", {"k": "bar", "rows": [{"parts": [[25, "25%", "b"], [25, "50%", "b"], [25, "?", "b"], [25, "", "w"]], "top": "100%"}]}]], "see": [["Look at the bar. Find 1 part first: 100% ÷ 4 = ?", {"k": "bar", "rows": [{"parts": [[25, "?", "b"], [25, "", "b"], [25, "", "b"], [25, "", "w"]], "top": "100%"}]}], ["Each part is 25%. How much are the 3 shaded parts?", {"k": "bar", "rows": [{"parts": [[25, "25%", "b"], [25, "25%", "b"], [25, "25%", "b"], [25, "25%", "w"]], "top": "100%", "under": [[0, 2, "?"]]}]}], ["The rest is not shaded. What is 100% − 75%?", {"k": "bar", "rows": [{"parts": [[25, "25%", "b"], [25, "25%", "b"], [25, "25%", "b"], [25, "?", "w"]], "top": "100%", "under": [[0, 2, "75%"], [3, 3, "?"]]}]}]], "write": [{"k": "bar", "rows": [{"parts": [[25, "", "b"], [25, "", "b"], [25, "", "b"], [25, "", "w"]], "top": "100%"}]}, {"k": "bar", "rows": [{"parts": [[25, "25%", "b"], [25, "25%", "b"], [25, "25%", "b"], [25, "25%", "w"]], "top": "100%"}]}, {"k": "bar", "rows": [{"parts": [[25, "25%", "b"], [25, "25%", "b"], [25, "25%", "b"], [25, "25%", "w"]], "top": "100%", "under": [[0, 2, "75%"]]}]}, {"k": "bar", "rows": [{"parts": [[25, "25%", "b"], [25, "25%", "b"], [25, "25%", "b"], [25, "25%", "w"]], "top": "100%", "under": [[0, 2, "75%"], [3, 3, "25%"]]}]}, {"k": "eq", "rows": ["Shaded: 75%", "Not shaded: 25%"]}]}
  },
  "wedo-0": {
   "goal": "We decide: is Dana right that 6 parts is 6%?",

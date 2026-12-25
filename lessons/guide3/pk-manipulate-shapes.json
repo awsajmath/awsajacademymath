@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Let's make a square with 2 triangles.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which way must the triangle go?",
    "look_for": {
-    "right": "Turn it so its square corner is at the bottom right.",
-    "mistake": "Leaves a gap and says it fits."
+    "right": "Fatima: Turn it so its square corner is at the bottom right.",
+    "mistake": "Jassim: leaves a gap in the square."
    }
   },
   {

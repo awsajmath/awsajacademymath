@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Let's match small rods to the green rod.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many small rods?",
    "look_for": {
-    "right": "6. 6 small rods measure the same as 1 dark green rod.",
-    "mistake": "Counts the long rod too and says 7."
+    "right": "Jassim: 6. 6 small rods measure the same as 1 dark green rod.",
+    "mistake": "Aisha: counts the long rod too."
    }
   },
   {

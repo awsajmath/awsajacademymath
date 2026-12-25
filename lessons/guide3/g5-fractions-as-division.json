@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Exchange 1 one for 10 tenths.",
-   "ask": "What is 1 ÷ 2?",
+   "say": "Share the 22 dates equally, then share the dates that are left.",
+   "ask": "How many dates does each child get?",
    "look_for": {
-    "right": "0.5",
-    "mistake": "Writes 0.2: puts the 2 after the point, not 5 tenths."
+    "right": "5 2/4 = 5 1/2 dates. Between 5 and 6.",
+    "mistake": "Writing 5 r 2 and stopping."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The top is divided by the bottom.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 2/3 as a division?",
    "look_for": {
-    "right": "2 ÷ 3, 4 ÷ 7 and 3/5",
-    "mistake": "Writing 3 ÷ 2."
+    "right": "Rashid: 2 ÷ 3, 4 ÷ 7 and 3/5",
+    "mistake": "Lulwa: divides the denominator by the numerator."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Share the 22 dates equally, then share the dates that are left.",
-   "ask": "How many dates does each child get?",
+   "say": "Exchange 1 one for 10 tenths.",
+   "ask": "What is 1 ÷ 2?",
    "look_for": {
-    "right": "5 2/4 = 5 1/2 dates. Between 5 and 6.",
-    "mistake": "Writing 5 r 2 and stopping."
+    "right": "0.5",
+    "mistake": "Writes 0.2: puts the 2 after the point, not 5 tenths."
    }
   },
   {

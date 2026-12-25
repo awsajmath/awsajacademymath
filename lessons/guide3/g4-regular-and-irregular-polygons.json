@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "There are 2 jobs: circle and box.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which shapes have acute angles and parallel lines?",
    "look_for": {
-    "right": "acute: A, C, D; parallel: A, D",
-    "mistake": "Circles B for acute angles: the pentagon's angles are all obtuse."
+    "right": "Amna: acute: A, C, D; parallel: A, D",
+    "mistake": "Hamad: thinks the pentagon has acute angles."
    }
   },
   {

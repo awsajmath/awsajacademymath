@@ -92,21 +92,25 @@
   "answer": "There are 14 counters."
  },
  "ido-1": {
-  "goal": "We find: how many tens and ones?",
+  "goal": "We find: the number Aisha's tens and Amir's ones make.",
   "steps": [
-   "Each rod is 1 ten. Count the rods.",
-   "Each cube is 1 one. Count the cubes.",
-   "Count the tens in 10s, then count on the ones.",
-   "So there are 4 tens and 7 ones: 47."
+   "Aisha's tens: 2 full frames. Count them in 10s: 10, 20.",
+   "Amir's ones: count them.",
+   "Join the tens and the ones.",
+   "So 2 tens and 3 ones make 23."
   ],
-  "why": "The rods are the tens. The cubes are the ones.",
+  "why": "2 tens is 20. 3 more ones make 23.",
   "say": [
-   "Count the tens.",
-   "Then count the ones.",
-   "4 tens and 7 ones is 47."
+   "Aisha has 2 tens: 20.",
+   "Amir has 3 ones.",
+   "20 and 3 make 23."
   ],
-  "answer": "There are 4 tens and 7 ones: 47.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "The number is 23 (2 tens and 3 ones).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {"fp": "1efqf1o", "make": [["Make 2 tens with cubes for Aisha.", [{"k": "own", "crop": [0, -28, 166, 146], "h": 140, "marks": [["t", 64, -12, "Aisha", "n", 24]]}, {"k": "gk", "p": [["b10", 0, 2, 0]]}]], ["Count in 10s: 10, 20.", {"k": "gk", "p": [["b10", 0, 2, 0], ["trk", ["10", "20"]]]}], ["Put 1 cube for each of Amir's ones. Count on.", [{"k": "own", "h": 140, "marks": [["path", "M172,6 h144 v40 h-144 Z", "y"], ["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]], "crop": [0, -28, 320, 146]}, {"k": "gk", "p": [["b10", 0, 2, 1]]}]]], "see": [["Read it two times. Look at Aisha's tens and Amir's ones.", {"k": "own", "crop": [0, -28, 320, 146], "marks": [["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]]}], ["Each full frame is 10. Count: 10, 20.", {"k": "own", "marks": [["t", 150, 28, "10", "b", 22], ["t", 150, 90, "20", "b", 22], ["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]], "crop": [0, -28, 320, 146]}], ["Count on Amir's ones: 21, ...", {"k": "own", "marks": [["t", 150, 28, "10", "b", 22], ["t", 150, 90, "20", "b", 22], ["t", 194, 60, "21", "r", 22], ["t", 294, 60, "?", "r", 24], ["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]], "crop": [0, -28, 320, 146]}], ["So write the number they make.", [{"k": "own", "h": 150, "crop": [0, -28, 320, 146], "marks": [["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]]}, {"k": "eq", "rows": ["20 and Amir's ones make ?"], "size": 30}]]]},
+  "fill": [
+   "23"
+  ]
  },
  "wedo-1": {
   "goal": "We find: how many tens and ones?",
@@ -355,36 +359,21 @@
   "fill": ["7"]
  },
  "wedo-2": {
-  "goal": "We find: the number Aisha's tens and Amir's ones make.",
+  "goal": "We find: how many tens and ones?",
   "steps": [
-   "Aisha's tens: 2 full frames. Count them in 10s: 10, 20.",
-   "Amir's ones: count them.",
-   "Join the tens and the ones.",
-   "So 2 tens and 3 ones make 23."
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "Count the tens in 10s, then count on the ones.",
+   "So there are 4 tens and 7 ones: 47."
   ],
-  "why": "2 tens is 20. 3 more ones make 23.",
+  "why": "The rods are the tens. The cubes are the ones.",
   "say": [
-   "Aisha has 2 tens: 20.",
-   "Amir has 3 ones.",
-   "20 and 3 make 23."
+   "Count the tens.",
+   "Then count the ones.",
+   "4 tens and 7 ones is 47."
   ],
-  "answer": "The number is 23 (2 tens and 3 ones).",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "pic": {
-   "fp": "1efqf1o",
-   "make": [
-    ["Make 2 tens with cubes for Aisha.", [{"k": "own", "crop": [0, -28, 166, 146], "h": 140, "marks": [["t", 64, -12, "Aisha", "n", 24]]}, {"k": "gk", "p": [["b10", 0, 2, 0]]}]],
-    ["Count in 10s: 10, 20.", {"k": "gk", "p": [["b10", 0, 2, 0], ["trk", ["10", "20"]]]}],
-    ["Put 1 cube for each of Amir's ones. Count on.", [{"k": "own", "h": 140, "marks": [["path", "M172,6 h144 v40 h-144 Z", "y"], ["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]], "crop": [0, -28, 320, 146]}, {"k": "gk", "p": [["b10", 0, 2, 1]]}]]
-   ],
-   "see": [
-    ["Read it two times. Look at Aisha's tens and Amir's ones.", {"k": "own", "crop": [0, -28, 320, 146], "marks": [["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]]}],
-    ["Each full frame is 10. Count: 10, 20.", {"k": "own", "marks": [["t", 150, 28, "10", "b", 22], ["t", 150, 90, "20", "b", 22], ["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]], "crop": [0, -28, 320, 146]}],
-    ["Count on Amir's ones: 21, ...", {"k": "own", "marks": [["t", 150, 28, "10", "b", 22], ["t", 150, 90, "20", "b", 22], ["t", 194, 60, "21", "r", 22], ["t", 294, 60, "?", "r", 24], ["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]], "crop": [0, -28, 320, 146]}],
-    ["So write the number they make.", [{"k": "own", "h": 150, "crop": [0, -28, 320, 146], "marks": [["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]]}, {"k": "eq", "rows": ["20 and Amir's ones make ?"], "size": 30}]]
-   ]
-  },
-  "fill": ["23"]
+  "answer": "There are 4 tens and 7 ones: 47.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-6": {
   "goal": "We find: the number Fatima's tens and Rami's ones make.",

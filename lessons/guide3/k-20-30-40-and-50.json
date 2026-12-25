@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: ones, ten, tens.", "ask": "What does “ones” mean?", "look_for": {"right": "Ones means single things.", "mistake": "Says 3 tens is 3, not 30."}},
   {"n": 8, "say": "Let's put the counters in ten frames.", "ask": "How many tens, and what number?", "look_for": {"right": "3 ten frames are full, so I have made 30.", "mistake": "Says the number is 3: counts frames, not counters."}},
   {"n": 9, "say": "Let's count bundles of 10 straws.", "ask": "How many straws?", "look_for": {"right": "50 straws. 5 tens.", "mistake": "Says 5 straws: counts bundles, not straws."}},
-  {"n": 10, "say": "Let's count the full ten frames together.", "ask": "What is 5 tens?", "look_for": {"right": "There are 5 tens in 50.", "mistake": "Writes 5: gives the tens, not the number."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is 5 tens?", "look_for": {"right": "Rashid: There are 5 tens in 50.", "mistake": "Noor: counts the frames, not the counters."}},
   {"n": 11, "say": "Let's find the pictures that show 30.", "ask": "Which pictures show 30?", "look_for": {"right": "A and C. B is 21. D is 29.", "mistake": "Circles D (29)."}},
   {"n": 12, "say": "Let's complete a tens table.", "ask": "What goes in the box?", "look_for": {"right": "2 tens · 30 · 50 and 5 tens", "mistake": "Writes 3 in the number box."}},
   {"n": 13, "say": "Mona gets 10 points for each bean bag.", "ask": "How many bean bags are in the hoop?", "look_for": {"right": "5 bean bags", "mistake": "Writes 50: gives the points, not the bean bags."}},

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "6 apples is 6 groups of 1.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many oranges?",
    "look_for": {
-    "right": "18",
-    "mistake": "Writing 8 by adding 5."
+    "right": "Saad: 18",
+    "mistake": "Fatima: adds 5 and does not multiply by 6."
    }
   },
   {

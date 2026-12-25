@@ -10,7 +10,7 @@
   {"n": 8, "say": "The eraser ends right on 5.", "ask": "How long is the eraser?", "look_for": {"right": "5 cm (exact: no extra mm)", "mistake": "Writes 6 cm: reads the last number on the ruler."}},
   {"n": 9, "say": "I count the whole cm first, then the small mm.", "ask": "How long is the crayon?", "look_for": {"right": "2 cm and 8 mm", "mistake": "Writing 3 cm: the next number."}},
   {"n": 10, "say": "Let's check Esraa by reading the ruler's units.", "ask": "How long is the straw?", "look_for": {"right": "95 mm = 9 cm and 5 mm (not 95 cm)", "mistake": "Agrees with 95 cm: reads the mm marks as cm."}},
-  {"n": 11, "say": "Count the whole cm, then the extra mm.", "ask": "How long is the pencil?", "look_for": {"right": "4 cm and 5 mm", "mistake": "Writing 5 mm and 4 cm: swapping them."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How long is the pencil?", "look_for": {"right": "Ali: 4 cm and 5 mm", "mistake": "Sara: swaps the cm and the mm."}},
   {"n": 12, "say": "Count the mm on from the last whole cm.", "ask": "How long is the ribbon?", "look_for": {"right": "3 cm and 7 mm", "mistake": "Counting the mm from 0 again."}},
   {"n": 13, "say": "Start at 0 and stop 6 mm after 5 cm.", "ask": "How long is your line in mm?", "look_for": {"right": "A line 56 mm long (check with a ruler).", "mistake": "Starting the line at the edge of the ruler."}},
   {"n": 14, "say": "Change 4 cm into mm first.", "ask": "Which length is the same as 4 cm and 5 mm?", "look_for": {"right": "45 mm", "mistake": "Circles 45 cm: keeps the unit as cm."}},

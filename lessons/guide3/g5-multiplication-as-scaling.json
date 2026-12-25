@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Compare the fraction with 1 first.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is 5/4 × 10 more or less than 10?",
    "look_for": {
-    "right": "> ( 5/4 is greater than 1)",
-    "mistake": "Chooses <: thinks every fraction is less than 1, but 5/4 is more than 1."
+    "right": "Nasser: > ( 5/4 is greater than 1)",
+    "mistake": "Amna: thinks every fraction is less than 1."
    }
   },
   {

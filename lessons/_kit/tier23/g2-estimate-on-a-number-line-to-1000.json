@@ -30,6 +30,7 @@
   "2d362f1752": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "932d35bb6a": "Choice of 2: point to the left and right of 500. Ask, is 200 less or more than 500?",
   "122b80073d": "Fewer: do one arrow only. Find the two hundreds it is between, then halfway.",
-  "ee26961127": "Fewer: place 648 only, next to the 650 mark. Then 629."
+  "ee26961127": "Fewer: place 648 only, next to the 650 mark. Then 629.",
+  "d1a5c75dee": "Prerequisite first: half of 100 is 50. Then 600 + 50."
  }
 }

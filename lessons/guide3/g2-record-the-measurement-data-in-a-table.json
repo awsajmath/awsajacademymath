@@ -10,7 +10,7 @@
   {"n": 8, "say": "Measure from 0, then write it in that object's row.", "ask": "How long is the pencil?", "look_for": {"right": "A pencil 6 · B crayon 3 · C eraser 2", "mistake": "Writing the length in the Object column."}},
   {"n": 9, "say": "Look for the biggest number in the length column.", "ask": "Which object is the longest?", "look_for": {"right": "pencil (6 inches)", "mistake": "Circles eraser: picks the smallest number, not the biggest."}},
   {"n": 10, "say": "Count only the children who wrote 9.", "ask": "How many children wrote 9 inches?", "look_for": {"right": "3 children", "mistake": "Writing 4: all the children."}},
-  {"n": 11, "say": "Measure from 0, then write it in that object's row.", "ask": "How long is the stick?", "look_for": {"right": "A ribbon 8 · B stick 5 · C glue 7", "mistake": "Writing 4 for B: the mark before."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How long is the stick?", "look_for": {"right": "Mariam: A ribbon 8 · B stick 5 · C glue 7", "mistake": "Hamad: reads the mark before the end."}},
   {"n": 12, "say": "Look for the smallest number in the length column.", "ask": "Who has the shortest pencil?", "look_for": {"right": "Ali (4 inches)", "mistake": "Circling Sara: the biggest."}},
   {"n": 13, "say": "Count the rows that say 7.", "ask": "How many pencils are 7 inches long?", "look_for": {"right": "2 pencils", "mistake": "Writing 7: the length."}},
   {"n": 14, "say": "Count each length and cross it off as you go.", "ask": "How many are 6 inches?", "look_for": {"right": "4: 1 · 5: 1 · 6: 3", "mistake": "Writes 2 for 6: misses one of the three 6s."}},

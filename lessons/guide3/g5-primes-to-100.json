@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Try to make 9 counters into a rectangle.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is 9 prime?",
    "look_for": {
-    "right": "No. 9 = 3 × 3: factors 1, 3, 9. Composite.",
-    "mistake": "Saying yes because 9 is odd."
+    "right": "Hessa: No. 9 = 3 × 3: factors 1, 3, 9. Composite.",
+    "mistake": "Majid: thinks every odd number is prime."
    }
   },
   {

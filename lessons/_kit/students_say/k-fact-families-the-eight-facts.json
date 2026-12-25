@@ -27,6 +27,7 @@
   "a74b22cb7c": "In subtract, / the *whole* comes first. | 3 − 8 does not work. / It is [false].",
   "1dbcac526f": "The *whole* can go first, / on the left of =. | [9] = 2 + 7. / [7] = [9] − 2.",
   "c4cd1eebb5": "The biggest card / is the *whole*. | 10 − 4 = [6]. / 10 − [6] = [4].",
-  "e44933d0dc": "In subtract, / the *whole* comes first. | 3 − 8 does [not] work. / It is [false]."
+  "e44933d0dc": "In subtract, / the *whole* comes first. | 3 − 8 does [not] work. / It is [false].",
+  "b89932243f": "The *whole* can be / at the bottom. | 3 + 7 = [10]. / [10] − 3 = [7]."
  }
 }

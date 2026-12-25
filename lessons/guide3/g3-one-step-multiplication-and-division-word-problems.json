@@ -7,7 +7,7 @@
   {"n": 5, "say": "Let's check the answers together.", "ask": "Which sign shows sharing?", "look_for": {"right": "5: 4 × 3 · 6: 12 ÷ 3 · 7: 35", "mistake": "Circles 12 × 3 for sharing."}},
   {"n": 6, "say": "Every one-step times or divide story is equal groups.", "ask": "Is the total unknown or one group unknown?", "look_for": {"right": "Total unknown: multiply. Group unknown: divide.", "mistake": "Adds the 2 numbers in every story."}},
   {"n": 7, "say": "I read, circle, draw, write and solve.", "ask": "How many bags, and how many in each bag?", "look_for": {"right": "4 × 5 = 20 dates", "mistake": "Writes 4 + 5 = 9."}},
-  {"n": 8, "say": "Share 24 into 4 books with your partner.", "ask": "Do we know the total?", "look_for": {"right": "24 ÷ 4 = 6 stickers", "mistake": "Writes 24 × 4: multiplies the total."}},
+  {"n": 8, "say": "Talk to your partner about who is right and why.", "ask": "Do we know the total?", "look_for": {"right": "Hamad: 24 ÷ 4 = 6 stickers", "mistake": "Fatima: multiplies the total."}},
   {"n": 9, "say": "The total is 20 m and each piece is 4 m.", "ask": "How many 4 m pieces fit in 20 m?", "look_for": {"right": "20 ÷ 4 = 5 pieces", "mistake": "Writes 4 m: gives the piece length."}},
   {"n": 10, "say": "Read, circle, draw, write, solve.", "ask": "Is the total unknown?", "look_for": {"right": "3 × 6 = 18 dates", "mistake": "Writes 9: adds 3 and 6."}},
   {"n": 11, "say": "An array is equal groups.", "ask": "How many rows, and how many in each?", "look_for": {"right": "5 × 6 = 30 chairs", "mistake": "Writes 11: adds the rows and chairs."}},

@@ -169,28 +169,20 @@
   }
  },
  "ido-1": {
-  "goal": "We find: how many pine cones the pitcher holds.",
+  "goal": "We find: which holds more.",
   "steps": [
-   "Look at the top. The pitcher is full.",
-   "Count the pine cones. How many?",
-   "So the pitcher holds 5 pine cones."
+   "Look at the cup and the bucket.",
+   "Fill the cup with water.",
+   "Pour it in the bucket. Is it full?",
+   "So the bucket holds more. Circle it."
   ],
-  "why": "The pitcher is full with 5 pine cones in it.",
+  "why": "The water from the cup does not fill the bucket.",
   "say": [
-   "Fill it up. Count.",
-   "The pitcher holds 5 pine cones."
+   "The bucket is not full.",
+   "It holds more."
   ],
-  "answer": "The pitcher holds 5 pine cones.",
-  "pic": {
-   "fp": "1c6mmo6",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, 8, 228, 222], "marks": [["ring", 0, 14, 190, 17]]},
-    {"k": "own", "crop": [-4, 8, 228, 222], "marks": [["t", 60, 188, "1", "k", 28], ["t", 130, 188, "2", "k", 28], ["t", 60, 124, "3", "k", 28], ["t", 130, 124, "4", "k", 28], ["t", 95, 62, "?", "k", 28]]},
-    {"k": "own", "crop": [-4, 8, 228, 222], "marks": [["t", 60, 188, "1", "k", 28], ["t", 130, 188, "2", "k", 28], ["t", 60, 124, "3", "k", 28], ["t", 130, 124, "4", "k", 28], ["t", 95, 62, "5", "b", 36]]}
-   ]
-  }
+  "answer": "The bucket holds more than the cup.",
+  "pic": {"fp": "1wb2uuh", "first": true, "see": [], "write": [{"k": "own", "crop": [-6, -6, 384, 206]}, {"k": "own", "crop": [-6, -6, 384, 206], "marks": [["paint", "M19 72L97 72L97 139L19 139Z", "b"]]}, {"k": "own", "crop": [-6, -6, 384, 206], "marks": [["paint", "M240.5 110L335.9 110L327.1 175.6L249.2 175.6Z", "b"], ["path", "M100 50Q180 -20 262 88M248 80L263 90L265 72", "k"]]}, {"k": "own", "crop": [-6, -6, 384, 206], "marks": [["paint", "M240.5 110L335.9 110L327.1 175.6L249.2 175.6Z", "b"], ["path", "M221 -3h138a14 14 0 0 1 14 14v172a14 14 0 0 1 -14 14h-138a14 14 0 0 1 -14 -14v-172a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "wedo-0": {
   "goal": "We find: how many bricks the pitcher holds.",
@@ -242,30 +234,19 @@
   }
  },
  "wedo-2": {
-  "goal": "We find: which holds more.",
+  "goal": "We find: how many pine cones the pitcher holds.",
   "steps": [
-   "Look at the cup and the bucket.",
-   "Fill the cup with water.",
-   "Pour it in the bucket. Is it full?",
-   "So the bucket holds more. Circle it."
+   "Look at the top. The pitcher is full.",
+   "Count the pine cones. How many?",
+   "So the pitcher holds 5 pine cones."
   ],
-  "why": "The water from the cup does not fill the bucket.",
+  "why": "The pitcher is full with 5 pine cones in it.",
   "say": [
-   "The bucket is not full.",
-   "It holds more."
+   "Fill it up. Count.",
+   "The pitcher holds 5 pine cones."
   ],
-  "answer": "The bucket holds more than the cup.",
-  "pic": {
-   "fp": "1wb2uuh",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 384, 206]},
-    {"k": "own", "crop": [-6, -6, 384, 206], "marks": [["paint", "M19 72L97 72L97 139L19 139Z", "b"]]},
-    {"k": "own", "crop": [-6, -6, 384, 206], "marks": [["paint", "M240.5 110L335.9 110L327.1 175.6L249.2 175.6Z", "b"], ["path", "M100 50Q180 -20 262 88M248 80L263 90L265 72", "k"]]},
-    {"k": "own", "crop": [-6, -6, 384, 206], "marks": [["paint", "M240.5 110L335.9 110L327.1 175.6L249.2 175.6Z", "b"], ["path", "M221 -3h138a14 14 0 0 1 14 14v172a14 14 0 0 1 -14 14h-138a14 14 0 0 1 -14 -14v-172a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The pitcher holds 5 pine cones.",
+  "pic": {"fp": "1c6mmo6", "first": true, "see": [], "write": [{"k": "own", "crop": [-4, 8, 228, 222], "marks": [["ring", 0, 14, 190, 17]]}, {"k": "own", "crop": [-4, 8, 228, 222], "marks": [["t", 60, 188, "1", "k", 28], ["t", 130, 188, "2", "k", 28], ["t", 60, 124, "3", "k", 28], ["t", 130, 124, "4", "k", 28], ["t", 95, 62, "?", "k", 28]]}, {"k": "own", "crop": [-4, 8, 228, 222], "marks": [["t", 60, 188, "1", "k", 28], ["t", 130, 188, "2", "k", 28], ["t", 60, 124, "3", "k", 28], ["t", 130, 124, "4", "k", 28], ["t", 95, 62, "5", "b", 36]]}]}
  },
  "youdo-0": {
   "goal": "We find: how to make the glass full.",

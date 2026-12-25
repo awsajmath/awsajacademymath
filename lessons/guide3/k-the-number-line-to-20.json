@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Let's count on from 15.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the last number?",
    "look_for": {
-    "right": "16, 17, 18. The last number is 18.",
-    "mistake": "Writes 16 in the gap between marks."
+    "right": "Majid: 16, 17, 18. The last number is 18.",
+    "mistake": "Amna: writes 16 in the gap, not on a mark."
    }
   },
   {

@@ -9,7 +9,7 @@
   {"n": 7, "say": "None left over is even; one left over is odd.", "ask": "When is a number odd?", "look_for": {"right": "When one is left over.", "mistake": "Thinks a big number is always even."}},
   {"n": 8, "say": "I put 6 children in pairs.", "ask": "Is 6 odd or even?", "look_for": {"right": "3 pairs. 6 is even. Everyone has a partner.", "mistake": "Makes a group of 3, not a pair."}},
   {"n": 9, "say": "I put 7 children in pairs.", "ask": "Is 7 odd or even?", "look_for": {"right": "3 pairs and 1 left over. 7 is odd.", "mistake": "Says even because there are groups."}},
-  {"n": 10, "say": "Let's make pairs with 7 socks.", "ask": "Is 7 odd or even?", "look_for": {"right": "3 pairs and 1 left over: 7 is odd.", "mistake": "Says even: counts the pairs, not the one left over."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Is 7 odd or even?", "look_for": {"right": "Fatima: 3 pairs and 1 left over: 7 is odd.", "mistake": "Nasser: forgets the sock left over."}},
   {"n": 11, "say": "Let's put 8 children in pairs.", "ask": "How many pairs?", "look_for": {"right": "4 pairs. 8 is even.", "mistake": "Says 8 pairs: counts children, not pairs."}},
   {"n": 12, "say": "Let's make pairs with 5 socks.", "ask": "Is 5 odd or even?", "look_for": {"right": "2 pairs and 1 left over: 5 is odd.", "mistake": "Says even: misses the green sock with no partner."}},
   {"n": 13, "say": "Let's make pairs with 6 shoes.", "ask": "Is 6 odd or even?", "look_for": {"right": "3 pairs: 6 is even.", "mistake": "Says odd without looking for a shoe alone."}},

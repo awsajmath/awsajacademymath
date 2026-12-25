@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "50% is half and 25% is a fourth.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many chose apple and banana?",
    "look_for": {
-    "right": "20; 10; 10",
-    "mistake": "Writes 50 and 25: gives the percents, not the number of children."
+    "right": "Amna: 20; 10; 10",
+    "mistake": "Yousef: writes the percent, not the number of children."
    }
   },
   {

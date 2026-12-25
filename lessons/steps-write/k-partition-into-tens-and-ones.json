@@ -252,43 +252,21 @@
   "answer": "Draw 2 rods and 6 cubes. The parts are 20 and 6."
  },
  "ido-1": {
-  "goal": "We find: the whole when the parts are 1 and 30.",
+  "goal": "We find: the parts of 43, in tens and ones.",
   "steps": [
-   "3 rods are 30.",
-   "The other part is 1 cube.",
-   "Start at 30. Jump on 1.",
-   "So 30 and 1 make 31. 31 is the whole."
+   "43 is the whole.",
+   "Count the rods: 4 tens. 4 tens is 40.",
+   "Count the cubes: 3 ones.",
+   "So the parts are 40 and 3: 4 tens and 3 ones."
   ],
-  "why": "3 tens and 1 one is 31.",
+  "why": "4 tens is 40. 40 and 3 make 43.",
   "say": [
-   "30 is 3 tens.",
-   "1 is 1 one.",
-   "30 and 1 make 31."
+   "The whole is 43.",
+   "4 tens is 40.",
+   "3 ones is 3."
   ],
-  "answer": "31 is the whole.",
-  "pic": {
-   "fp": "okixzi",
-   "make": [
-    ["Take 3 ten rods. Count them in 10s.", {"k": "gk", "p": [["b10", 0, 3, 0]]}],
-    ["3 rods are 30. Now take 1 cube.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0], ["b10", 0, 0, 1], {"gap": 90}]]}],
-    ["Push them together. Start at 30 and count on.", {"k": "gk", "p": [["b10", 0, 3, 1]]}]
-   ],
-   "see": [
-    ["Point to the parts: 1 and 30. The whole is empty.", {"k": "own"}],
-    ["Count the rods in 10s. What number is it?", {"k": "own", "crop": [-8, -6, 480, 266], "marks": [["ring", -3, -2, 88, 192], ["t", 41, 212, "?", "r", 34]]}],
-    ["3 rods are 30. Point to 30 in the model.", {"k": "own", "crop": [-8, -6, 480, 266], "marks": [["ring", -3, -2, 88, 192], ["t", 41, 212, "30", "b", 34], ["ring", 338.0, 124.7, 124, 124]]}],
-    ["The other part is 1 cube.", {"k": "own", "crop": [-8, -6, 480, 266], "marks": [["ring", 93, 159, 32, 32], ["t", 109, 212, "1", "b", 34], ["ring", 176.0, 124.7, 124, 124]]}],
-    ["Start at 30. Jump on 1. Where do you land?", [{"k": "own", "crop": [-8, -6, 480, 266], "h": 160, "marks": [["t", 319.2, 62, "?", "r", 34]]}, {"k": "line", "lo": 28, "hi": 36, "step": 1, "lab": [30], "pts": [[30, "", "o"]], "jumps": [[30, 31, "1"]], "ask": [31]}]],
-    ["So write the whole in the top circle.", {"k": "own", "crop": [-8, -6, 480, 266], "marks": [["t", 319.2, 62, "?", "r", 34]]}]
-   ],
-   "w": [
-    2,
-    3,
-    4,
-    5
-   ]
-  },
-  "fill": ["31"]
+  "answer": "The parts are 40 and 3: 4 tens and 3 ones.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 4, 3, {"lab": "43"}], ["pw", "43", ["?", "?"]]]}, {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "4 tens"}], ["pw", "43", ["40", "?"]]]}, {"k": "gk", "p": [["b10", 0, 0, 3, {"lab": "3 ones"}], ["pw", "43", ["40", "3"]]]}, {"k": "gk", "p": [["b10", 0, 4, 3, {}], ["pw", "43", ["40", "3"]], ["eq", "{b:4} tens and {b:3} ones", 32]]}]
  },
  "wedo-3": {
   "goal": "We decide: is Talal right about the parts of 32?",

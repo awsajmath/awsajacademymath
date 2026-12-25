@@ -24,6 +24,7 @@
   "8c919719df": "The *most* cups / holds the most. | [B] has the / greatest capacity.",
   "8ea6492fd7": "The *same* capacity / means the same cups. | A holds [4] cups. / B holds [4] cups.",
   "7506d697f1": "*Tall* does [not] / always hold more. | B holds [5] cups. / It is [false].",
-  "d1f079d9fc": "The open side / faces the *greater* number. | 7 cups [>] 2 cups."
+  "d1f079d9fc": "The open side / faces the *greater* number. | 7 cups [>] 2 cups.",
+  "3b8361db6f": "More cups / means it *holds more*. | 6 is more than 3. / [B] has greater capacity."
  }
 }

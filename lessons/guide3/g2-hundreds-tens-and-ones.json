@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Count the counters in each column.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What number is shown?",
    "look_for": {
-    "right": "249",
-    "mistake": "Writes 15: adds the digits 2 + 4 + 9."
+    "right": "Amna: 249",
+    "mistake": "Jassim: adds the digits, not their values."
    }
   },
   {

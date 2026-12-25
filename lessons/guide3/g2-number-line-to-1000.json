@@ -10,7 +10,7 @@
   {"n": 8, "say": "I count the intervals from 0 to 1,000 first.", "ask": "What are the missing numbers?", "look_for": {"right": "400 and 700 · each interval is 100", "mistake": "Writes 300 and 600: counts 0 as the first jump."}},
   {"n": 9, "say": "Find the middle mark between the two hundreds.", "ask": "What number is halfway?", "look_for": {"right": "650", "mistake": "Writes 605: adds 5, not half of 100."}},
   {"n": 10, "say": "I share 500 by the 10 intervals.", "ask": "What are the missing numbers?", "look_for": {"right": "each interval is 50 · 150 and 350", "mistake": "Writing 300 and 700: counting in 100s."}},
-  {"n": 11, "say": "1,000 ÷ 10 is 100, so each interval is 100.", "ask": "What are the missing numbers?", "look_for": {"right": "300, 600", "mistake": "Writing 3 and 6: counting marks in 1s."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What are the missing numbers?", "look_for": {"right": "Noor: 300, 600", "mistake": "Nasser: counts the marks in 1s."}},
   {"n": 12, "say": "Find what each interval is worth first.", "ask": "What are the missing numbers?", "look_for": {"right": "240 and 270", "mistake": "Writes 600 and 900: counts each mark as 100, not 10."}},
   {"n": 13, "say": "Find what each interval is worth, then count from 0.", "ask": "Where does the arrow go?", "look_for": {"right": "An arrow at the 6th mark", "mistake": "Counting 0 as 100 and using the 7th mark."}},
   {"n": 14, "say": "Find the number in the middle of the two ends.", "ask": "What number is halfway?", "look_for": {"right": "700", "mistake": "Writes 600: counts one jump from 500, not to the middle."}},

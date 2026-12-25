@@ -26,6 +26,7 @@
   "931438c6a0": "[7.5] up to [8.49] / rounds to *8*. / Halfway rounds up. | I circle [a) 7.5] / and [b) 8.49].",
   "bbdeea1c9e": "The ends are 2.09 and 2.10. / *Halfway* is 2.095. / 2.094 is [before] it. | 2.094 rounds / to [2.09].",
   "a8b566e7ae": "I look at / the *next digit* / after the place. | Whole: [12]. / Tenth: [12.2]. / Hundredth: [12.21].",
-  "1ead0889ee": "The next tenth / after 4.9 / is [5.0]. | 4.96 is [past] 4.95. / It rounds to [5.0]. / It is [false]."
+  "1ead0889ee": "The next tenth / after 4.9 / is [5.0]. | 4.96 is [past] 4.95. / It rounds to [5.0]. / It is [false].",
+  "e232ad4ad6": "*Halfway* is 2.5. / 2.8 is past it. | 2.8 is closer to 3 / than 2. / It rounds to [3]."
  }
 }

@@ -8,7 +8,7 @@
   {"n": 6, "say": "Let's check our answers.", "ask": "How many groups are circled?", "look_for": {"right": "5: Yes · 6: 4 · 7: 4", "mistake": "Says 1 for C: counts the stars in one group."}},
   {"n": 7, "say": "Let's find fourths: 4 equal groups.", "ask": "What does “fourth” mean?", "look_for": {"right": "Fourth means 1 of 4 equal groups.", "mistake": "Calls 2 equal groups fourths."}},
   {"n": 8, "say": "Let's share 12 apples on 4 plates.", "ask": "What is a fourth of 12?", "look_for": {"right": "A fourth of 12 is 3.", "mistake": "Writes 4 (the plates)."}},
-  {"n": 9, "say": "Let's count the groups.", "ask": "Do the groups show fourths?", "look_for": {"right": "Yes. 4 equal groups of 2.", "mistake": "Circles No: thinks fourths need 4 in each group."}},
+  {"n": 9, "say": "Talk to your partner about who is right and why.", "ask": "Do the groups show fourths?", "look_for": {"right": "Majid: Yes. 4 equal groups of 2.", "mistake": "Fatima: thinks each group must have 4."}},
   {"n": 10, "say": "Let's find the picture with fourths.", "ask": "Which shows fourths?", "look_for": {"right": "B: 4 equal groups of 2.", "mistake": "Circles C: sees 4 groups but they are not equal."}},
   {"n": 11, "say": "Let's look at a bar of 16 in 4 parts.", "ask": "What is a fourth of 16?", "look_for": {"right": "A fourth of 16 is 4.", "mistake": "Writes 16: writes the whole, not 1 part."}},
   {"n": 12, "say": "Joud says a fourth of 20 is 4.", "ask": "Is Joud right?", "look_for": {"right": "False. A fourth of 20 is 5.", "mistake": "Circles True: counts the 4 parts, not 1 part."}},

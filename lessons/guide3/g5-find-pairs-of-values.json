@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "e is 10 or less.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "If e = 8, what is f?",
    "look_for": {
-    "right": "0, 1, 2, 3, 4",
-    "mistake": "Writing 14 by adding."
+    "right": "Yousef: 0, 1, 2, 3, 4",
+    "mistake": "Sara: adds 8 + 6."
    }
   },
   {

@@ -14,17 +14,25 @@
   "answer": "1 liter = 1,000 milliliters."
  },
  "ido-1": {
-  "goal": "We find: <, > or = for 400 mL and 700 mL.",
+  "goal": "We find: <, > or = for half a liter and 300 mL.",
   "steps": [
-   "Compare the hundreds: 4 and 7. 400 is less than 700.",
-   "So write <: 400 mL < 700 mL."
+   "1 L = 1,000 mL.",
+   "Half a liter is half of 1,000 mL: 500 mL.",
+   "Compare the hundreds: 5 and 3. 500 is more than 300.",
+   "So write >: half a liter > 300 mL."
   ],
-  "why": "The open side of the sign faces the greater amount.",
+  "why": "Half a liter is 500 mL, and 500 mL is more than 300 mL.",
   "say": [
-   "Same units, so I compare the numbers.",
-   "400 mL < 700 mL."
+   "Half a liter is 500 mL.",
+   "Half a liter > 300 mL."
   ],
-  "answer": "400 mL < 700 mL."
+  "answer": "Half a liter > 300 mL, because half a liter is 500 mL.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[1, "1,000 mL", "b"]]]], {"top": "1 L"}]]}, {"k": "gk", "p": [["bar", [["", [[1, "500 mL", "r"], [1, "500 mL", "k"]]]], {"top": "1 L = 1,000 mL"}], ["t", "half a liter = 500 mL", "k", 24]]}, {"k": "gk", "p": [["bar", [["half a liter", [[500, "500 mL", "r"]]], ["300 mL", [[300, "300 mL", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["half a liter", [[500, "500 mL", "r"]]], ["300 mL", [[300, "300 mL", "b"]]]], {}], ["cmp", "half a liter", "300 mL"]]}],
+  "fill": [
+   "500",
+   ">"
+  ],
+  "pic": {"first": true, "make": [["Fill a 1 liter pitcher with water. 1 L = 1,000 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 liter"}]}], ["Pour half into another pitcher. How many mL is half?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 500, "unit": "mL", "t": "half a liter"}, {"max": 1000, "step": 100, "lab": 500, "lev": 500, "unit": "mL", "t": "half a liter"}]}], ["Fill a pitcher to 300 mL. Stand it next to half a liter.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 500, "unit": "mL", "t": "half a liter"}, {"max": 1000, "step": 100, "lab": 500, "lev": 300, "unit": "mL", "t": "300 mL"}]}]], "see": [["Draw a bar for 1 L. Split it into 2 equal parts.", {"k": "bar", "rows": [{"top": "1 L = 1,000 mL", "parts": [[1, "?", "r"], [1, "?", "y"]]}]}], ["Find both water lines. Which one is higher?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 500, "unit": "mL", "t": "half a liter"}, {"max": 1000, "step": 100, "lab": 500, "lev": 300, "unit": "mL", "t": "300 mL"}]}], ["So compare the 2 amounts in mL.", {"k": "gk", "p": [["bar", [["half a liter", [[500, "? mL", "r"]]], ["300 mL", [[300, "300 mL", "b"]]]], {}]]}]]}
  },
  "ido-2": {
   "boxes": ["1,000", ">"],

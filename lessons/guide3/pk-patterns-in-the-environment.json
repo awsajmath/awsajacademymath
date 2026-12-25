@@ -9,7 +9,7 @@
   {"n": 7, "say": "A pattern has a part that repeats.", "ask": "What comes next?", "look_for": {"right": "A heart: heart, star comes again.", "mistake": "Says star: repeats the last one."}},
   {"n": 8, "say": "I look at the stripes on the scarf.", "ask": "What comes next?", "look_for": {"right": "This is a red, white pattern. Red comes next.", "mistake": "Says white: repeats the last stripe."}},
   {"n": 9, "say": "I look for a part that repeats.", "ask": "Which one is a pattern?", "look_for": {"right": "The hearts and stars (top) repeat: it is a pattern.", "mistake": "Circles the bottom one: it has shapes, but nothing repeats."}},
-  {"n": 10, "say": "Look at the floor tiles at school.", "ask": "What comes next?", "look_for": {"right": "Blue, then yellow.", "mistake": "Says yellow: repeats the last tile."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What comes next?", "look_for": {"right": "Rashid: Blue, then yellow.", "mistake": "Noor: says the last tile again."}},
   {"n": 11, "say": "Look at the woven band.", "ask": "What part repeats?", "look_for": {"right": "The colors red, black, white, then they repeat.", "mistake": "Loops only red and black."}},
   {"n": 12, "say": "Let's keep the pattern going around the plate.", "ask": "What comes after red?", "look_for": {"right": "Red, yellow, red, yellow.", "mistake": "Puts 2 reds side by side."}},
   {"n": 13, "say": "Let's make wrapping paper with a pattern.", "ask": "What comes next?", "look_for": {"right": "Star, heart, star, heart.", "mistake": "Draws a heart first: repeats the last one."}},

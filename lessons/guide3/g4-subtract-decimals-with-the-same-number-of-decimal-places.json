@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "2 − 7 does not work, so exchange 1 tenth.",
-   "ask": "What is 3.42 − 1.27?",
+   "say": "0 is not enough, so exchange 1 tenth. Then exchange 1 one.",
+   "ask": "How much is left?",
    "look_for": {
-    "right": "2.15",
-    "mistake": "Writes 2.25: takes 2 from 7 in the hundredths."
+    "right": "QR 3.45",
+    "mistake": "Writes QR 4.55: takes the top digit from the bottom digit."
    }
   },
   {
    "n": 10,
-   "say": "5 − 8 does not work, so exchange 1 one.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 7.5 − 2.8?",
    "look_for": {
-    "right": "4.7",
-    "mistake": "Writes 5.3: takes the top from the bottom."
+    "right": "Majid: 4.7",
+    "mistake": "Hessa: takes the top from the bottom."
    }
   },
   {

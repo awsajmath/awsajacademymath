@@ -24,6 +24,7 @@
   "0002d47024": "*Multiples of 10* / end in 0. | The answers are / [20], [40] and [60].",
   "befd5093c8": "2 fives make *1 ten*. | [1] × 10 = 2 × 5. / 5 × 10 = [10] × 5.",
   "658d6933c5": "Only *multiples of 10* / are in both. | [40] ends in 0. / I circle [b) 40].",
-  "6b4020b290": "I *check* each fact. / 10s end in 0. | 7 × 10 = 70: [true]. / Both are [50]: [true]. / 35 ends in 5: [false]."
+  "6b4020b290": "I *check* each fact. / 10s end in 0. | 7 × 10 = 70: [true]. / Both are [50]: [true]. / 35 ends in 5: [false].",
+  "55cd932fdf": "Each *10* / is 2 *fives*. | 6 tens make 60. / [12] fives make 60. / 6 × 10 = [12] × 5."
  }
 }

@@ -1,0 +1,310 @@
+{
+ "id": "G3_Measure_in_kilometres_and_metres",
+ "module": "g3_measure_in_kilometres_and_metres",
+ "gap": "The Exit asks which of 2 distances is greater, with a 0 in the hundreds. No I Do compares distances.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Which distance is greater? Change to meters. Then circle the sign.\", svg=__import__(\"svg\")._svg(760, 112, \"\".join(f'<rect x=\"{x + 172}\" y=\"6\" width=\"14\" height=\"102\" fill=\"#9aa3ad\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"{x}\" y=\"14\" width=\"358\" height=\"66\" rx=\"10\" fill=\"#dcefdc\" stroke=\"#222\" stroke-width=\"3\" data-cell=\"0\"/><text x=\"{x + 344}\" y=\"58\" font-family=\"Arial, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">{t}</text><text x=\"{x + 16}\" y=\"58\" font-family=\"Arial, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\">{p}</text>' for x, p, t in ((6, \"Souq\", \"6 km 200 m\"), (396, \"Beach\", \"6,020 m\")))), work=AN(fr(\"6 km 200 m = {B} m\"), \"6,200\"), a=\"6,200 m. 6 km 200 m (6,200 m is greater than 6,020 m)\", notes=\"6 km = 6,000 m. 6,000 + 200 = 6,200 m. Compare the hundreds: 2 hundreds is more than 0 hundreds.\")",
+   "g": {
+    "intro": "In this problem we compare 2 distances.",
+    "teach": "Make the units the same first: 6 km 200 m = 6,200 m. 6,200 m is greater than 6,020 m.",
+    "how": [
+     "6 km = 6,000 m.",
+     "Add the 200 m: 6,200 m.",
+     "Compare 6,200 and 6,020. The hundreds are 2 and 0.",
+     "Circle 6 km 200 m."
+    ],
+    "say": "I make the *units* the same. | 6 km 200 m = [6,200] m. / 6,200 is [greater] than 6,020. / I circle [6 km 200 m].",
+    "tier": "Give the first step: 6 km = 6,000 m is written. Student adds 200, then compares.",
+    "watch": "Circling 6,020 m because it looks like a long number. Response: “Change 6 km 200 m to meters first.”",
+    "concrete": [
+     "Build 6,200 with place value counters: 6 thousands, 2 hundreds.",
+     "Build 6,020 under it: 6 thousands, 2 tens.",
+     "Compare the hundreds: 2 hundreds and 0 hundreds."
+    ],
+    "visual": [
+     "Write 6,200 and 6,020 in a place value chart, one under the other.",
+     "The thousands are the same: 6.",
+     "Ring the hundreds: 2 is more than 0."
+    ],
+    "words": "Are the units the same? Change km to m first. Then compare from the left.",
+    "best": [
+     {
+      "k": "base10",
+      "a": 6200,
+      "b": 6020,
+      "op": "show"
+     },
+     {
+      "k": "partwhole",
+      "whole": 6200,
+      "parts": [
+       6000,
+       200
+      ]
+     },
+     {
+      "k": "convert",
+      "pair": "km-m"
+     }
+    ]
+   },
+   "g3": {
+    "say": "I change 6 km 200 m to 6,200 m. Now both distances are in meters.",
+    "ask": "Which place is different?",
+    "right": "The hundreds: 6,200 is greater.",
+    "mistake": "Circles 6,020 m: does not change the units first."
+   },
+   "steps": {
+    "goal": "We decide: which distance is greater.",
+    "steps": [
+     "1 km = 1,000 m, so 6 km = 6,000 m.",
+     "Add the 200 m: 6,000 + 200 = 6,200 m.",
+     "Compare 6,200 m and 6,020 m. The thousands are the same. Look at the hundreds.",
+     "So circle 6 km 200 m. 6,200 m is greater than 6,020 m."
+    ],
+    "why": "6,200 has 2 hundreds. 6,020 has 0 hundreds.",
+    "say": [
+     "Change to meters.",
+     "6 km 200 m = 6,200 m.",
+     "6,200 is greater."
+    ],
+    "answer": "6 km 200 m = 6,200 m. Circle 6 km 200 m.",
+    "keep": [
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           1000,
+           "1 km",
+           "b"
+          ],
+          [
+           200,
+           "",
+           "g"
+          ]
+         ],
+         "top": "6 km 200 m"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "6 km = 6,000 m",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "6,000 + 200 = 6,200",
+        36
+       ],
+       [
+        "eq",
+        "6 km 200 m = {b:6,200} m",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "Souq",
+        "6,200"
+       ],
+       [
+        "Beach",
+        "6,020"
+       ]
+      ],
+      "same": true,
+      "hl": [
+       "H"
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "6,200 m > 6,020 m",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "6 km 200 m",
+           "now"
+          ],
+          "6,020 m"
+         ],
+         {
+          "per": 4
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "make": [
+      [
+       "Build 6 km 200 m in meters: 6 thousands and 2 hundreds.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "rows": [
+         [
+          "6 km 200 m",
+          "6,200"
+         ]
+        ],
+        "same": true
+       }
+      ],
+      [
+       "Build 6,020 m under it: 6 thousands and 2 tens.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "rows": [
+         [
+          "6 km 200 m",
+          "6,200"
+         ],
+         [
+          "6,020 m",
+          "6,020"
+         ]
+        ],
+        "same": true
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 2 signs. The units are not the same.",
+       {
+        "k": "tab",
+        "head": [
+         "Souq",
+         "Beach"
+        ],
+        "rows": [
+         [
+          "6 km 200 m",
+          "6,020 m"
+         ]
+        ],
+        "side": []
+       }
+      ],
+      [
+       "Change 6 km 200 m to meters. 1 km is 1,000 m.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             1000,
+             "1,000",
+             "b"
+            ],
+            [
+             1000,
+             "1,000",
+             "b"
+            ],
+            [
+             1000,
+             "1,000",
+             "b"
+            ],
+            [
+             1000,
+             "1,000",
+             "b"
+            ],
+            [
+             1000,
+             "1,000",
+             "b"
+            ],
+            [
+             1000,
+             "1,000",
+             "b"
+            ],
+            [
+             200,
+             "",
+             "g"
+            ]
+           ],
+           "top": "6 km 200 m = ? m"
+          }
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "show": {
+    "v": [],
+    "ring": [
+     "6 km 200 m"
+    ]
+   },
+   "materials": "place value counters, 1 place value chart (Th H T O)"
+  }
+ }
+}

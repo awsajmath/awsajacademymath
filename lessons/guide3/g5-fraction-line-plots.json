@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count the X's above 5/8.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many ribbons are 5/8 inch?",
    "look_for": {
-    "right": "3 ribbons",
-    "mistake": "Writes 9: counts all the X's, not just the ones above 5/8."
+    "right": "Majid: 3 ribbons",
+    "mistake": "Aisha: counts all the X's."
    }
   },
   {

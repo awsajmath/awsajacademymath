@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Each square represents 3 cm.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many squares make 30 cm?",
    "look_for": {
-    "right": "10 squares by 2 squares",
-    "mistake": "Draws 30 squares by 6 squares: forgets the scale."
+    "right": "Hessa: 10 squares by 2 squares",
+    "mistake": "Khalid: draws 1 square for each cm."
    }
   },
   {

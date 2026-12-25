@@ -261,36 +261,21 @@
   }
  },
  "ido-1": {
-  "goal": "We find: the numbers 1 row up and 3 rows up.",
+  "goal": "We find: how many tens are in 3,600, and one-tenth of 3,600.",
   "steps": [
-   "Find 6 on the chart. Each row up is 10 times the size.",
-   "1 row up is 6 × 10.",
-   "3 rows up is × 10 × 10 × 10. 10 × 10 × 10 = 1,000.",
-   "So 6 × 10 = 60 and 6 × 1,000 = 6,000. Write 60 and 6,000."
+   "Break apart 3,600: 3,000 and 600.",
+   "1 hundred is 10 tens, so 600 is 60 tens.",
+   "1 thousand is 100 tens, so 3,000 is 300 tens.",
+   "One-tenth is ÷ 10: every digit moves 1 place to the right.",
+   "So there are 360 tens, and one-tenth of 3,600 is 360."
   ],
-  "why": "Each row up is × 10, so 3 rows up is × 1,000.",
+  "why": "360 tens is 360 × 10 = 3,600, so one-tenth of 3,600 is 360.",
   "say": [
-   "Each row up is × 10.",
-   "1 row up is 10 times.",
-   "3 rows up is 1,000 times."
+   "1 row down: one-tenth the size.",
+   "3,000 to 300. 600 to 60.",
+   "360."
   ],
-  "answer": "1 row up: 60. 3 rows up: 6,000.",
-  "pic": {
-   "fp": "xynt0b",
-   "make": [
-    ["Put a counter on 6 on the chart.", {"k": "own", "marks": [["fill", 204.6, 113.4, 92.8, 47.2, "w"], ["t", 251.0, 137.0, "?", "r", 25], ["fill", 204.6, 7.0, 92.8, 47.2, "w"], ["t", 251.0, 30.6, "?", "r", 25], ["dot", 228, 190, "r"]], "crop": [-6, -2, 514, 225]}],
-    ["Move the counter up 1 row. Each row up is 10 times the size. What number is under it now?", {"k": "own", "marks": [["fill", 204.6, 113.4, 92.8, 47.2, "w"], ["t", 251.0, 137.0, "?", "r", 25], ["fill", 204.6, 7.0, 92.8, 47.2, "w"], ["t", 251.0, 30.6, "?", "r", 25], ["arrow", 285.6, 185.60000000000002, 285.6, 146.40000000000003, "r"], ["dot", 228, 137, "r"]], "crop": [-6, -2, 514, 225]}],
-    ["Move it up 2 more rows. That is 3 rows up from 6. What number is under it now?", {"k": "own", "marks": [["fill", 204.6, 113.4, 92.8, 47.2, "w"], ["t", 251.0, 137.0, "?", "r", 25], ["fill", 204.6, 7.0, 92.8, 47.2, "w"], ["t", 251.0, 30.6, "?", "r", 25], ["arrow", 285.6, 185.60000000000002, 285.6, 146.40000000000003, "r"], ["arrow", 285.6, 132.4, 285.6, 93.2, "r"], ["arrow", 285.6, 79.2, 285.6, 40.0, "r"], ["dot", 228, 30.6, "r"]], "crop": [-6, -2, 514, 225]}]
-   ],
-   "see": [
-    ["Find 6. Now look at the 4s. Each row up is 10 times the size: 4, 40, 400, 4,000.", {"k": "own", "marks": [["fill", 204.6, 113.4, 92.8, 47.2, "w"], ["t", 251.0, 137.0, "?", "r", 25], ["fill", 204.6, 7.0, 92.8, 47.2, "w"], ["t", 251.0, 30.6, "?", "r", 25], ["arrow", 88.0, 185.60000000000002, 88.0, 146.40000000000003, "r"], ["arrow", 88.0, 132.4, 88.0, 93.2, "r"], ["arrow", 88.0, 79.2, 88.0, 40.0, "r"]], "crop": [-6, -2, 514, 225]}],
-    ["Go 1 row up from 6. 6 × 10 = ?", [{"k": "own", "marks": [["fill", 204.6, 113.4, 92.8, 47.2, "w"], ["t", 251.0, 137.0, "?", "r", 25], ["fill", 204.6, 7.0, 92.8, 47.2, "w"], ["t", 251.0, 30.6, "?", "r", 25], ["arrow", 285.6, 185.60000000000002, 285.6, 146.40000000000003, "r"]], "crop": [-6, -2, 514, 225], "h": 170}, {"k": "eq", "rows": ["6 × 10 = ?"]}]],
-    ["Now 3 rows up. That is × 10, × 10, × 10. 10 × 10 × 10 = ?", [{"k": "own", "marks": [["fill", 204.6, 113.4, 92.8, 47.2, "w"], ["t", 251.0, 137.0, "?", "r", 25], ["fill", 204.6, 7.0, 92.8, 47.2, "w"], ["t", 251.0, 30.6, "?", "r", 25], ["arrow", 285.6, 185.60000000000002, 285.6, 146.40000000000003, "r"], ["arrow", 285.6, 132.4, 285.6, 93.2, "r"], ["arrow", 285.6, 79.2, 285.6, 40.0, "r"]], "crop": [-6, -2, 514, 225], "h": 170}, {"k": "eq", "rows": ["10 × 10 × 10 = ?"]}]],
-    ["10 × 10 × 10 = 1,000. 3 rows up is 1,000 times the size.", [{"k": "own", "marks": [["fill", 204.6, 113.4, 92.8, 47.2, "w"], ["t", 251.0, 137.0, "?", "r", 25], ["fill", 204.6, 7.0, 92.8, 47.2, "w"], ["t", 251.0, 30.6, "?", "r", 25], ["arrow", 285.6, 185.60000000000002, 285.6, 146.40000000000003, "r"], ["arrow", 285.6, 132.4, 285.6, 93.2, "r"], ["arrow", 285.6, 79.2, 285.6, 40.0, "r"]], "crop": [-6, -2, 514, 225], "h": 170}, {"k": "eq", "rows": ["10 × 10 × 10 = 1,000"]}]],
-    ["So write 10 times the size of 6. Then write 1,000 times the size of 6.", [{"k": "own", "marks": [["fill", 204.6, 113.4, 92.8, 47.2, "w"], ["t", 251.0, 137.0, "?", "r", 25], ["fill", 204.6, 7.0, 92.8, 47.2, "w"], ["t", 251.0, 30.6, "?", "r", 25]], "crop": [-6, -2, 514, 225], "h": 170}, {"k": "eq", "rows": [["6 × 10 = ?", "1 row up"], ["6 × 1,000 = ?", "3 rows up"]]}]]
-   ]
-  },
-  "fill": ["60", "6,000", "60", "6,000"]
+  "answer": "3,600 has 360 tens. One-tenth of 3,600 is 360."
  },
  "wedo-1": {
   "goal": "We find: how many tens are in 200 and in 1,000.",

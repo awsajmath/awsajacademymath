@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Look at which way the digits moved on the chart.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which way did the digits move, and how far?",
    "look_for": {
-    "right": "divided. 1 place to the right.",
-    "mistake": "Says multiplied: mixes up left and right."
+    "right": "Rashid: divided. 1 place to the right.",
+    "mistake": "Reem: mixes up left and right."
    }
   },
   {

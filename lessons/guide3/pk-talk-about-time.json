@@ -9,7 +9,7 @@
   {"n": 7, "say": "Start the timer; stop when the sand runs out.", "ask": "What was yesterday?", "look_for": {"right": "Yesterday is the day before today.", "mistake": "Says tomorrow for a thing that already happened."}},
   {"n": 8, "say": "I jump until the sand stops.", "ask": "How many jumps did I do?", "look_for": {"right": "For example: I did 15 jumps.", "mistake": "Keeps counting after the sand stops."}},
   {"n": 9, "say": "Today is Wednesday.", "ask": "What did we do yesterday?", "look_for": {"right": "Yesterday (Tuesday) we played ball. Tomorrow (Thursday) we bake cookies.", "mistake": "Says Thursday for yesterday."}},
-  {"n": 10, "say": "Clap and count until the sand stops.", "ask": "How many claps did you do?", "look_for": {"right": "For example: I did 20 claps.", "mistake": "Stops counting before the sand runs out."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many claps did you do?", "look_for": {"right": "Yousef: For example: I did 20 claps.", "mistake": "Sara: stops before the sand stops."}},
   {"n": 11, "say": "Ali put pom poms in the box.", "ask": "How many pom poms?", "look_for": {"right": "8 pom poms.", "mistake": "Touches a pom pom twice and says 9."}},
   {"n": 12, "say": "Look at the sand in each timer.", "ask": "Which timer is just starting?", "look_for": {"right": "The middle timer (all the sand at the top).", "mistake": "Picks the timer with all the sand at the bottom."}},
   {"n": 13, "say": "A longer time makes a bigger change.", "ask": "Which toast was in for a short time?", "look_for": {"right": "The light toast: it was in for a short time.", "mistake": "Picks the dark toast."}},

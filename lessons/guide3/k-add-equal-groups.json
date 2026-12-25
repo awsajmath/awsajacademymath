@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Let's add 4 groups of 5.",
-   "ask": "What is 5 + 5 + 5 + 5?",
+   "say": "Let's write a number sentence for 3 groups of 5.",
+   "ask": "What is the number sentence?",
    "look_for": {
-    "right": "20",
-    "mistake": "Writes 4: counts the plates, not the apples."
+    "right": "5 + 5 + 5 = 15",
+    "mistake": "Writes 5 + 5 = 10: misses a group."
    }
   },
   {
    "n": 10,
-   "say": "Each rod is 10 cubes.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 10 + 10 + 10?",
    "look_for": {
-    "right": "30",
-    "mistake": "Writes 3: counts the rods, not the cubes."
+    "right": "Rashid: 30",
+    "mistake": "Reem: counts the rods, not the cubes."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Let's write a number sentence for 3 groups of 5.",
-   "ask": "What is the number sentence?",
+   "say": "Let's add 4 groups of 5.",
+   "ask": "What is 5 + 5 + 5 + 5?",
    "look_for": {
-    "right": "5 + 5 + 5 = 15",
-    "mistake": "Writes 5 + 5 = 10: misses a group."
+    "right": "20",
+    "mistake": "Writes 4: counts the plates, not the apples."
    }
   },
   {

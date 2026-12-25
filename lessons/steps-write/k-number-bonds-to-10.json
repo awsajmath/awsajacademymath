@@ -138,40 +138,21 @@
   }
  },
  "ido-1": {
-  "goal": "We find: 2 facts for the ten frame",
+  "goal": "We find: how many more cubes make 10?",
   "steps": [
-   "Count the red: 7.",
-   "Count the yellow: 3.",
-   "Say red first, then yellow.",
-   "Turn the frame around. Say yellow first, then red.",
-   "So 7 + 3 = 10 and 3 + 7 = 10."
+   "Count the cubes: 6.",
+   "A ten rod is 10 cubes.",
+   "Count on from 6 to 10: 7, 8, 9, 10.",
+   "That is 4.",
+   "So 4 more cubes make 10. 6 + 4 = 10."
   ],
-  "why": "The parts change places. The whole is still 10.",
+  "why": "6 and 4 make 10.",
   "say": [
-   "The parts change places.",
-   "The whole stays the same.",
-   "7 + 3 = 10.",
-   "3 + 7 = 10."
+   "A ten rod is 10 cubes.",
+   "I count on from 6.",
+   "6 and 4 make 10."
   ],
-  "answer": "The 2 facts are 7 + 3 = 10 and 3 + 7 = 10.",
-  "pic": {
-   "fp": "10g0j74",
-   "make": [
-    ["Match the red. Put red counters on a ten frame.", {"k": "own", "crop": [-6, -6, 170, 80], "marks": [["fill", 67, 37, 24, 24, "w"], ["fill", 97, 37, 24, 24, "w"], ["fill", 127, 37, 24, 24, "w"]]}],
-    ["Fill the empty squares with yellow.", {"k": "own", "crop": [-6, -6, 170, 80]}],
-    ["Say red first, then yellow.", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 170}, {"k": "gk", "p": [["eq", "{r:red} + yellow = 10", 40]]}]],
-    ["Turn the frame around. Say yellow first, then red.", {"k": "gk", "p": [["grid", 5, 2, {"f": [[0, 0, "y"], [1, 0, "y"], [2, 0, "y"], [3, 0, "r"], [4, 0, "r"], [0, 1, "r"], [1, 1, "r"], [2, 1, "r"], [3, 1, "r"], [4, 1, "r"]]}], ["eq", "yellow + {r:red} = 10", 40]]}]
-   ],
-   "see": [
-    ["Look at the ten frame. It is full: 10.", {"k": "own", "crop": [-6, -6, 290, 80]}],
-    ["Count the red counters. How many?", {"k": "own", "crop": [-6, -6, 290, 80], "marks": [["path", "M4,4 h150 v30 h-90 v30 h-60 Z", "r"], ["t", 218, 20, "red: ?", "r", 26]]}],
-    ["There are 7 red.", {"k": "own", "crop": [-6, -6, 290, 80], "marks": [["path", "M4,4 h150 v30 h-90 v30 h-60 Z", "r"], ["t", 218, 20, "red: 7", "r", 26]]}],
-    ["Red first. How many yellow?", [{"k": "own", "crop": [-6, -6, 290, 80], "h": 170, "marks": [["path", "M64,34 h90 v30 h-90 Z", "g"], ["t", 218, 20, "red: 7", "r", 26], ["t", 218, 50, "yellow: ?", "k", 26]]}, {"k": "gk", "p": [["eq", "{r:7} + [?] = 10", 44]]}]],
-    ["Turn the frame around. Now yellow is first.", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 150}, {"k": "gk", "p": [["grid", 5, 2, {"f": [[0, 0, "y"], [1, 0, "y"], [2, 0, "y"], [3, 0, "r"], [4, 0, "r"], [0, 1, "r"], [1, 1, "r"], [2, 1, "r"], [3, 1, "r"], [4, 1, "r"]]}], ["eq", "[?] + {r:7} = 10", 44]]}]],
-    ["So write the 2 facts.", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 170}, {"k": "gk", "p": [["eq", "[?] + [?] = 10", 36], ["eq", "[?] + [?] = 10", 36]]}]]
-   ]
-  },
-  "fill": ["7", "3", "3", "7"]
+  "answer": "4 more cubes make 10."
  },
  "wedo-0": {
   "goal": "We find: the bond to 10 on the frame",
@@ -373,21 +354,29 @@
   "answer": "The missing part is 3."
  },
  "youdo-4": {
-  "goal": "We find: how many more cubes make 10?",
+  "goal": "We find: 2 facts for the ten frame",
   "steps": [
-   "Count the cubes: 6.",
-   "A ten rod is 10 cubes.",
-   "Count on from 6 to 10: 7, 8, 9, 10.",
-   "That is 4.",
-   "So 4 more cubes make 10. 6 + 4 = 10."
+   "Count the red: 7.",
+   "Count the yellow: 3.",
+   "Say red first, then yellow.",
+   "Turn the frame around. Say yellow first, then red.",
+   "So 7 + 3 = 10 and 3 + 7 = 10."
   ],
-  "why": "6 and 4 make 10.",
+  "why": "The parts change places. The whole is still 10.",
   "say": [
-   "A ten rod is 10 cubes.",
-   "I count on from 6.",
-   "6 and 4 make 10."
+   "The parts change places.",
+   "The whole stays the same.",
+   "7 + 3 = 10.",
+   "3 + 7 = 10."
   ],
-  "answer": "4 more cubes make 10."
+  "answer": "The 2 facts are 7 + 3 = 10 and 3 + 7 = 10.",
+  "pic": {"fp": "10g0j74", "make": [["Match the red. Put red counters on a ten frame.", {"k": "own", "crop": [-6, -6, 170, 80], "marks": [["fill", 67, 37, 24, 24, "w"], ["fill", 97, 37, 24, 24, "w"], ["fill", 127, 37, 24, 24, "w"]]}], ["Fill the empty squares with yellow.", {"k": "own", "crop": [-6, -6, 170, 80]}], ["Say red first, then yellow.", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 170}, {"k": "gk", "p": [["eq", "{r:red} + yellow = 10", 40]]}]], ["Turn the frame around. Say yellow first, then red.", {"k": "gk", "p": [["grid", 5, 2, {"f": [[0, 0, "y"], [1, 0, "y"], [2, 0, "y"], [3, 0, "r"], [4, 0, "r"], [0, 1, "r"], [1, 1, "r"], [2, 1, "r"], [3, 1, "r"], [4, 1, "r"]]}], ["eq", "yellow + {r:red} = 10", 40]]}]], "see": [["Look at the ten frame. It is full: 10.", {"k": "own", "crop": [-6, -6, 290, 80]}], ["Count the red counters. How many?", {"k": "own", "crop": [-6, -6, 290, 80], "marks": [["path", "M4,4 h150 v30 h-90 v30 h-60 Z", "r"], ["t", 218, 20, "red: ?", "r", 26]]}], ["There are 7 red.", {"k": "own", "crop": [-6, -6, 290, 80], "marks": [["path", "M4,4 h150 v30 h-90 v30 h-60 Z", "r"], ["t", 218, 20, "red: 7", "r", 26]]}], ["Red first. How many yellow?", [{"k": "own", "crop": [-6, -6, 290, 80], "h": 170, "marks": [["path", "M64,34 h90 v30 h-90 Z", "g"], ["t", 218, 20, "red: 7", "r", 26], ["t", 218, 50, "yellow: ?", "k", 26]]}, {"k": "gk", "p": [["eq", "{r:7} + [?] = 10", 44]]}]], ["Turn the frame around. Now yellow is first.", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 150}, {"k": "gk", "p": [["grid", 5, 2, {"f": [[0, 0, "y"], [1, 0, "y"], [2, 0, "y"], [3, 0, "r"], [4, 0, "r"], [0, 1, "r"], [1, 1, "r"], [2, 1, "r"], [3, 1, "r"], [4, 1, "r"]]}], ["eq", "[?] + {r:7} = 10", 44]]}]], ["So write the 2 facts.", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 170}, {"k": "gk", "p": [["eq", "[?] + [?] = 10", 36], ["eq", "[?] + [?] = 10", 36]]}]]]},
+  "fill": [
+   "7",
+   "3",
+   "3",
+   "7"
+  ]
  },
  "youdo-5": {
   "goal": "We find: 10 candies. Saad has 4. How many does Mo have?",

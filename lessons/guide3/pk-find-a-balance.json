@@ -9,7 +9,7 @@
   {"n": 7, "say": "When the line is level, we count the cubes.", "ask": "When is the scale balanced?", "look_for": {"right": "When the line is level.", "mistake": "Counts the cubes while one side is still down."}},
   {"n": 8, "say": "I add cubes until the line is level.", "ask": "How many cubes?", "look_for": {"right": "3 cubes. The mass of the apple is 3 cubes.", "mistake": "Stops while the apple side is still down."}},
   {"n": 9, "say": "Look at the line on each scale.", "ask": "Which scale is balanced?", "look_for": {"right": "The second scale is balanced; the first tips.", "mistake": "Calls the tipped scale balanced."}},
-  {"n": 10, "say": "Let's balance the strawberry.", "ask": "How many cubes?", "look_for": {"right": "1 cube. The mass of the strawberry is 1 cube.", "mistake": "Adds more cubes after it is level."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many cubes?", "look_for": {"right": "Nasser: 1 cube. The mass of the strawberry is 1 cube.", "mistake": "Noor: adds more after it is level."}},
   {"n": 11, "say": "Let's balance the ball.", "ask": "How many cubes?", "look_for": {"right": "5 cubes. The mass of the ball is 5 cubes.", "mistake": "Says 3: counts only the tall stack."}},
   {"n": 12, "say": "Let's balance the big feather and the small shell.", "ask": "Which needs more cubes?", "look_for": {"right": "The small shell needs more cubes; it is heavier.", "mistake": "Says the big feather is heavier because it is big."}},
   {"n": 13, "say": "Now try this one on your own.", "ask": "How many cubes did you touch?", "look_for": {"right": "2", "mistake": "Counts one cube 2 times."}},

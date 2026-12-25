@@ -90,19 +90,20 @@
   "answer": "The pen is longer than the pencil."
  },
  "ido-1": {
-  "goal": "We decide: who is taller, Sara or Mo?",
+  "goal": "We find: all the words for the tree.",
   "steps": [
-   "They stand on the same floor.",
-   "Put your finger on the top of each one.",
-   "Sara reaches higher.",
-   "So circle Sara. Sara is taller."
+   "Look at the tree and the flower.",
+   "Tall or short? The tree is tall.",
+   "Heavy or light? The tree is heavy.",
+   "Large or small? The tree is large.",
+   "So circle tall, heavy and large."
   ],
-  "why": "On the same floor, the one whose head is higher is taller. Mo is shorter.",
+  "why": "More than 1 word can fit. Next to the flower, the tree is tall, heavy and large.",
   "say": [
-   "Same floor.",
-   "Higher is taller."
+   "More than 1 word can fit.",
+   "The tree is tall, heavy and large."
   ],
-  "answer": "Sara is taller. Mo is shorter."
+  "answer": "The tree is tall, heavy and large."
  },
  "wedo-0": {
   "goal": "We decide: which train is longer?",

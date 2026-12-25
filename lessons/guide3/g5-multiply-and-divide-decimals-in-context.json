@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Share 12.6 g into 3 equal parts.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 12.6 ÷ 3?",
    "look_for": {
-    "right": "4.2 g",
-    "mistake": "Writes 4.02 g: puts the 2 in the hundredths place, not the tenths."
+    "right": "Lulwa: 4.2 g",
+    "mistake": "Omar: puts the 2 in the hundredths place."
    }
   },
   {

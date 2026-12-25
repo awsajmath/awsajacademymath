@@ -28,6 +28,7 @@
   "726e9f116a": "0 cannot be / the *tens digit*. / The least tens digit is [2]. | [2] tens and [0] ones / is [20].",
   "697b15e662": "I *exchange* 1 ten / for 10 ones. / 53 is still 53. | 53 = 5 tens and [3] ones. / 53 = 4 tens and [13] ones.",
   "5f8e2352fb": "A line is *1 ten*. / A dot is *1 one*. | 3 tens and 6 ones / is [36], not 63. / I circle [No].",
-  "a4a59102f0": "A line is *1 ten*. / A dot is *1 one*. | 45 is [4] lines / and [5] dots."
+  "a4a59102f0": "A line is *1 ten*. / A dot is *1 one*. | 45 is [4] lines / and [5] dots.",
+  "007eef05d4": "I count the *tens*, / then the ones. | 10, 20, 30, / 31 ... 35. / 3 tens and 5 ones is [35]."
  }
 }

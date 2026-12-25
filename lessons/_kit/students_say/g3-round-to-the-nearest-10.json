@@ -30,6 +30,7 @@
   "b0d9db774e": "45 to [54] round to 50. / [55 rounds up] to [60]. | It is [false]. / The greatest is [54].",
   "7eec2a915a": "703 is between / 700 and 710. / It is *closer* to 700. | 703 rounds to [700].",
   "e8bf97ea47": "252 is between / 250 and 260. / 2 ones is *less than 5*. | 252 rounds to [250].",
-  "9d42b4b04c": "620 is the *closer* ten / for 615 to 624. | I circle [615], / [617] and [623]."
+  "9d42b4b04c": "620 is the *closer* ten / for 615 to 624. | I circle [615], / [617] and [623].",
+  "0704f679e2": "86 is between / 80 and 90. / It is *after halfway*. | 86 rounds to [90]."
  }
 }

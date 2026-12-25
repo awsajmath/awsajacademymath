@@ -9,7 +9,7 @@
   {"n": 7, "say": "Two parts make the whole.", "ask": "What is a part?", "look_for": {"right": "A part is some of the whole.", "mistake": "Thinks a part is the whole."}},
   {"n": 8, "say": "The whole is 7.", "ask": "Which 2 plates make 7?", "look_for": {"right": "4 and 3 make 7.", "mistake": "Takes the plate with 1."}},
   {"n": 9, "say": "The whole is 10.", "ask": "Which 2 plates make 10?", "look_for": {"right": "6 and 4 make 10.", "mistake": "Takes the plate with 2."}},
-  {"n": 10, "say": "The whole is 7, and one plate has 5.", "ask": "What is the other plate?", "look_for": {"right": "5 and 2 make 7.", "mistake": "Picks the plate with 1."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is the other plate?", "look_for": {"right": "Talal: 5 and 2 make 7.", "mistake": "Hessa: picks the plate with 1 dot."}},
   {"n": 11, "say": "The whole is 6.", "ask": "Which 2 plates make 6?", "look_for": {"right": "4 and 2.", "mistake": "Picks 5 and 2: that makes 7."}},
   {"n": 12, "say": "The whole is 9.", "ask": "Which 2 plates make 9?", "look_for": {"right": "5 and 4.", "mistake": "Counts from 1 each time and loses track."}},
   {"n": 13, "say": "The whole is 8.", "ask": "Which 2 plates make 8?", "look_for": {"right": "2 and 6.", "mistake": "Picks 2 and 5: that makes 7."}},

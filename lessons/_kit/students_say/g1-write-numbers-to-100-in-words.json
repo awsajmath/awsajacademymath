@@ -29,6 +29,7 @@
   "154098436f": "57 is 5 tens, 7 ones. / 5 tens is *fifty*. | 57 is [fifty-seven], / [not five-seven]. / It is [false].",
   "cfbe9edd1a": "Ninety is *9 tens*. / One is 1 one. | Ninety-one / is [91].",
   "4f4fe2a0cb": "A row is *1 ten*. / Count tens, then ones. | 10, 20, 30, 40. / Then 7 more. / There are [47] cubes.",
-  "9d0101c488": "After 49 / comes *50*. | 50 is [fifty], / not forty-ten. / It is [false]."
+  "9d0101c488": "After 49 / comes *50*. | 50 is [fifty], / not forty-ten. / It is [false].",
+  "10361b14e8": "A *hyphen* / joins the 2 words. | 54 is [fifty-four]."
  }
 }

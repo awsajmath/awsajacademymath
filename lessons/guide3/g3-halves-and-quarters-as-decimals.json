@@ -9,7 +9,7 @@
   {"n": 7, "say": "1 half is 50 hundredths and 1 fourth is 25 hundredths.", "ask": "How many squares are in 1 fourth of a hundred square?", "look_for": {"right": "25 squares: 0.25.", "mistake": "Says 1 fourth is 0.4: copies the 4."}},
   {"n": 8, "say": "Half the square is 50 squares; a fourth is 25 squares.", "ask": "How many squares are in 1 fourth?", "look_for": {"right": "1/2 = 50/100 = 0.5; 1/4 = 25/100 = 0.25", "mistake": "Writes 0.4 for 1 fourth: copies the 4."}},
   {"n": 9, "say": "3 fourths is 1 half and 1 fourth.", "ask": "What is 50 hundredths + 25 hundredths?", "look_for": {"right": "75/100; 3/4 = 0.75", "mistake": "Writes 0.34: copies the digits."}},
-  {"n": 10, "say": "Find halfway, then halfway again.", "ask": "What is halfway between 0 and 0.5?", "look_for": {"right": "A = 0.25, B = 0.5, C = 0.75", "mistake": "Writes 0.2 and 0.7 for A and C: drops the 5 hundredths."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is halfway between 0 and 0.5?", "look_for": {"right": "Lulwa: A = 0.25, B = 0.5, C = 0.75", "mistake": "Khalid: drops the 5 hundredths."}},
   {"n": 11, "say": "Jaber says 1/4 = 0.4.", "ask": "Is 4 columns 1 fourth of the square?", "look_for": {"right": "No, 1/4 is 25 hundredths: 0.25.", "mistake": "Agrees with Jaber: copies the 4."}},
   {"n": 12, "say": "Think of 3 fourths of the hundred square.", "ask": "Does 0.34 fill 3 fourths of the square?", "look_for": {"right": "b) 0.75", "mistake": "Circles a) 0.34: copies the digits."}},
   {"n": 13, "say": "Now write halves and fourths on page 4.", "ask": "How many squares make 1 fourth?", "look_for": {"right": "25 squares shaded. 0.25.", "mistake": "Shades 4 squares for 1 fourth in box 1."}},

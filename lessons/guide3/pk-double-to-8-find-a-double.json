@@ -9,7 +9,7 @@
   {"n": 7, "say": "A double is the same and the same again.", "ask": "What is double 2?", "look_for": {"right": "Double 2 is 4.", "mistake": "Says double 2 is 2."}},
   {"n": 8, "say": "I show 2 fingers, then 2 and 2.", "ask": "Double or not double?", "look_for": {"right": "Double: 2 and 2. Double 2 is 4.", "mistake": "Says double 2 is 2."}},
   {"n": 9, "say": "I see 1 banana, then 3.", "ask": "Double or not double?", "look_for": {"right": "Not double: 3 is not 1 and 1.", "mistake": "Thumbs up because there are more."}},
-  {"n": 10, "say": "2 here and 2 there.", "ask": "Double or not double?", "look_for": {"right": "Double: 2 and 2. Double 2 is 4.", "mistake": "Thumbs down: does not see both cubes show 2."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Double or not double?", "look_for": {"right": "Reem: Double: 2 and 2. Double 2 is 4.", "mistake": "Hamad: does not count the dots on both cubes."}},
   {"n": 11, "say": "A dot cube of 4, then two of 4.", "ask": "Double or not double?", "look_for": {"right": "Double. Double 4 is 8.", "mistake": "Counts one dot cube only and says 4."}},
   {"n": 12, "say": "Look at the pencil pots.", "ask": "Double or not double?", "look_for": {"right": "Not double: 3 and 2 are not the same.", "mistake": "Thumbs up because there are 2 pots."}},
   {"n": 13, "say": "A dot cube of 3, then two of 3.", "ask": "Double or not double?", "look_for": {"right": "Double. Double 3 is 6.", "mistake": "Thumbs down: misses a dot on one cube."}},

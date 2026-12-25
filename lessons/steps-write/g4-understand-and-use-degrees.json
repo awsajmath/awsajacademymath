@@ -80,20 +80,21 @@
   "answer": "A full turn = 360°."
  },
  "ido-1": {
-  "goal": "We find: how many degrees are in a quarter turn.",
+  "goal": "We find: how many degrees the minute hand turns from 3 to 6.",
   "steps": [
-   "A full turn is 360°.",
-   "A quarter turn is 1 of 4 equal parts.",
+   "A full turn goes all the way around: 360°.",
+   "From 3 to 6 is 1 of 4 equal parts: a quarter turn.",
    "Share 360° into 4 equal parts: 360 ÷ 4.",
-   "So 360 ÷ 4 = 90. A quarter turn is 90°."
+   "So 360 ÷ 4 = 90. The minute hand turns 90°."
   ],
-  "why": "4 equal quarter turns make 360°, so 1 quarter turn is 360 ÷ 4.",
+  "why": "4 quarter turns go all the way around: 90 + 90 + 90 + 90 = 360.",
   "say": [
-   "A quarter turn is 1 of 4.",
+   "3 to 6 is a quarter turn.",
    "360 ÷ 4 = 90.",
-   "A quarter turn is 90°."
+   "It turns 90°."
   ],
-  "answer": "360 ÷ 4 = 90. A quarter turn is 90°."
+  "answer": "It turns 90°.",
+  "pic": {"first": 1, "make": [["Put the minute hand on 3. Move it to 6.", {"k": "clock", "times": ["12:15", "12:30"], "names": ["start: 3", "end: 6"]}], ["Put a paper right angle on the turn. Does it fit?", {"k": "angle", "turn": 360, "parts": [[90, "", "y"]], "from": 270}], ["Yes. Go on to 9, 12 and 3. How many equal turns are there?", {"k": "angle", "turn": 360, "parts": [[90, "", "y"], [90, "", "y"], [90, "", "y"], [90, "", "y"]], "from": 0}]], "see": [["Look at the clock. The minute hand goes from 3 to 6.", {"k": "clock", "times": ["12:15", "12:30"], "names": ["start: 3", "end: 6"]}], ["Shade the turn. What part of the clock is it?", {"k": "angle", "turn": 360, "parts": [[90, "?", "y"]], "from": 270}], ["1 of 4 equal parts. All 4 parts make 360°.", {"k": "angle", "turn": 360, "parts": [[90, "?", "y"], [90, "?", "y"], [90, "?", "y"], [90, "?", "y"]], "from": 0}]], "write": [{"k": "angle", "turn": 360, "parts": [[90, "", "y"], [90, "", "y"], [90, "", "y"], [90, "", "y"]], "from": 0}, {"k": "angle", "turn": 360, "parts": [[90, "1 of 4", "y"]], "from": 270}, [{"k": "angle", "turn": 360, "parts": [[90, "?", "y"], [90, "?", "y"], [90, "?", "y"], [90, "?", "y"]], "from": 0}, {"k": "eq", "rows": ["360° ÷ 4 = ?"]}], [{"k": "angle", "turn": 360, "parts": [[90, "90°", "y"]], "from": 270}, {"k": "eq", "rows": ["360° ÷ 4 = 90°"]}]]}
  },
  "ido-2": {
   "goal": "We find: how many degrees are in a three-quarter turn.",

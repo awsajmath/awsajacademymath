@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Add 65 and 45, then subtract from 180.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is x?",
    "look_for": {
-    "right": "x = 180° − 110° = 70°",
-    "mistake": "Writing 110°, the sum, as the answer."
+    "right": "Amna: x = 180° − 110° = 70°",
+    "mistake": "Khalid: stops at the sum of 2 angles."
    }
   },
   {

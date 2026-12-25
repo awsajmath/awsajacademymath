@@ -84,20 +84,20 @@
   },
   {
    "n": 10,
-   "say": "Find 10% first.",
-   "ask": "What number has 30% equal to 210?",
+   "say": "30% is 30 groups of 1%. I divide by 30 to find 1%, then multiply by 100.",
+   "ask": "If 30% is 240, what is 1%?",
    "look_for": {
-    "right": "70; 70; 700",
-    "mistake": "Writing 63 by finding 30% of 210."
+    "right": "240 ÷ 30 = 8, so 100% is 800.",
+    "mistake": "Writes 72: finds 30% of 240."
    }
   },
   {
    "n": 11,
-   "say": "10 groups of 10% make 100%.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What number has 10% equal to 342?",
    "look_for": {
-    "right": "3,420",
-    "mistake": "Writes 34.2: divides 342 by 10, but 342 is only 10% of the number."
+    "right": "Omar: 3,420",
+    "mistake": "Reem: finds 10% of 342."
    }
   },
   {

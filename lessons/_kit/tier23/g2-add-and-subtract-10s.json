@@ -35,6 +35,7 @@
   "fb8c452e77": "Fewer: do step 1 only, 257 + 20. Then give 277 and do step 2.",
   "2646ad0bac": "Prerequisite first: 9 − 7 = 2. Then 694 − 70. Ask, which digits did not change?",
   "c0901e8adb": "Choice of 2: show only 252 and 182. Ask, which has the same hundreds and ones?",
-  "f3c472ee2a": "Fewer: do 863 + 30 only. Give the fact: 6 + 3 = 9."
+  "f3c472ee2a": "Fewer: do 863 + 30 only. Give the fact: 6 + 3 = 9.",
+  "303cf6b67b": "Prerequisite first: 5 − 5 = 0, so 50 − 50 = 0. Then 153 − 50. Ask, what goes in the tens?"
  }
 }

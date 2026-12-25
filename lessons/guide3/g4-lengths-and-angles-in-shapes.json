@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "A square has 4 equal sides.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How long is 1 side?",
    "look_for": {
-    "right": "9",
-    "mistake": "Writes 18: divides by 2."
+    "right": "Jassim: 9",
+    "mistake": "Noor: divides by 2, not by 4 sides."
    }
   },
   {

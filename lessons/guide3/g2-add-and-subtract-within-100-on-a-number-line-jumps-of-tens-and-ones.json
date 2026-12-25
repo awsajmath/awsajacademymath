@@ -9,7 +9,7 @@
   {"n": 7, "say": "Start at the first number, jump the tens first, then the ones.", "ask": "Which way do we jump to subtract?", "look_for": {"right": "Backward, to smaller numbers.", "mistake": "Jumping forward to subtract."}},
   {"n": 8, "say": "I start at 34 and jump the tens first, then the ones.", "ask": "What is 34 + 23?", "look_for": {"right": "57", "mistake": "Counting 23 jumps of 1."}},
   {"n": 9, "say": "I start at 68 and jump back the tens first, then the ones.", "ask": "What is 68 − 25?", "look_for": {"right": "43", "mistake": "Jumping forward to 93."}},
-  {"n": 10, "say": "Start at 41, jump 2 tens, then 3 ones.", "ask": "What is 41 + 23?", "look_for": {"right": "64", "mistake": "Landing on 50 and 60: jumping to the tens marks."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is 41 + 23?", "look_for": {"right": "Saad: 64", "mistake": "Lulwa: jumps to the tens marks, not 10 more."}},
   {"n": 11, "say": "Start at 74 and jump back 1 ten, then 2 ones.", "ask": "What is 74 − 12?", "look_for": {"right": "62", "mistake": "Writes 86: jumps forward from 74, not back."}},
   {"n": 12, "say": "Look at where the jumps start and which way they go.", "ask": "What number sentence do the jumps show?", "look_for": {"right": "57 − 22 = 35", "mistake": "Writes 57 + 22 = 79: misses that the jumps go back."}},
   {"n": 13, "say": "Bilal gets 2 tens, so we draw 2 jumps of 10.", "ask": "How many riyals does Bilal have now?", "look_for": {"right": "72 riyals", "mistake": "Drawing 20 small jumps."}},

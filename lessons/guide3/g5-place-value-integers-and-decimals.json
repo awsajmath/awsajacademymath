@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Start with the ones digit, then go right.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which digit goes in the tenths?",
    "look_for": {
-    "right": "7, 0, 8",
-    "mistake": "Writing 7.8 with no 0."
+    "right": "Reem: 7, 0, 8",
+    "mistake": "Talal: puts the 8 in the tenths."
    }
   },
   {

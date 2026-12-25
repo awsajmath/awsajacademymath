@@ -9,7 +9,7 @@
   {"n": 7, "say": "Make only the first number, then take away ones, tens, hundreds.", "ask": "Do we make both numbers?", "look_for": {"right": "No, we make only the first number.", "mistake": "Builds both numbers with base 10."}},
   {"n": 8, "say": "Make only 438, then take away 325.", "ask": "What is 438 − 325?", "look_for": {"right": "Ones: 3 · Tens: 1 · Hundreds: 1 · 113", "mistake": "Writes 763: builds 325 too and adds the two numbers."}},
   {"n": 9, "say": "Take away the ones first, then the tens, then the hundreds.", "ask": "What is 652 − 340?", "look_for": {"right": "Ones: 2 · Tens: 1 · Hundreds: 3 · 312", "mistake": "Writes 310: thinks 2 − 0 = 0."}},
-  {"n": 10, "say": "Start with the ones, then the tens, then the hundreds.", "ask": "What is 586 − 243?", "look_for": {"right": "343", "mistake": "Writes 829: adds the columns instead of taking away."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is 586 − 243?", "look_for": {"right": "Ali: 343", "mistake": "Sara: adds the columns."}},
   {"n": 11, "say": "Check where Maha put the 5 and the 2.", "ask": "Is Maha right?", "look_for": {"right": "No. 476 − 52 = 424", "mistake": "Says yes: puts 5 under the hundreds."}},
   {"n": 12, "say": "Work back from the answer to find each digit.", "ask": "What are the missing digits?", "look_for": {"right": "3 and 5 · 758 − 433 = 325", "mistake": "Writes 13 in one box: a digit is 0 to 9."}},
   {"n": 13, "say": "The difference is the gap, so we subtract.", "ask": "What is the difference between 365 and 142?", "look_for": {"right": "223", "mistake": "Adds: writes 507."}},

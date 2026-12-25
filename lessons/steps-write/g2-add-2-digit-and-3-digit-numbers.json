@@ -301,38 +301,24 @@
   "keep": [{"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["7", "3", "9"], ["", "6", "8"], ["", "1", ""], ["", "", "7"]], {"names": ["739", "68", "new", "total"], "hl": 2}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["7", "3", "9"], ["", "6", "8"], ["1", "1", ""], ["", "0", "7"]], {"names": ["739", "68", "new", "total"], "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["7", "3", "9"], ["", "6", "8"], ["1", "1", ""], ["?", "0", "7"]], {"names": ["739", "68", "new", "total"], "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["7", "3", "9"], ["", "6", "8"], ["1", "1", ""], ["8", "0", "7"]], {"names": ["739", "68", "new", "total"], "hl": []}], ["t", "QR 739 + QR 68 = QR 807"]]}]
  },
  "ido-1": {
-  "goal": "We find: how much Sara and Ali save altogether.",
+  "goal": "We find: 583 + 57, and how many exchanges.",
   "steps": [
-   "Ones: 5 + 7 = 12. Write 2. Exchange 10 ones for 1 ten.",
-   "Tens: 0 + 8 + 1 = 9.",
-   "Hundreds: 1.",
-   "So 105 + 87 = 192. They save QR 192 altogether."
+   "Ones: 3 + 7 = 10.",
+   "Write 0. Exchange 10 ones for 1 ten.",
+   "Tens: 8 + 5 + 1 = 14.",
+   "Write 4. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 5 + 1 = 6.",
+   "So 583 + 57 = 640. There are 2 exchanges."
   ],
-  "why": "We put both amounts together. 10 ones make 1 new ten.",
+  "why": "We exchange each time a column has 10 or more.",
   "say": [
-   "Ones first.",
-   "5 + 7 = 12 ones.",
-   "105 + 87 = 192."
+   "10 ones make 1 ten.",
+   "10 tens make 1 hundred.",
+   "I exchanged 2 times."
   ],
-  "answer": "Sara and Ali save QR 192 altogether.",
-  "pic": {
-   "fp": "m90jj2",
-   "make": [
-    ["Build QR 105 with counters. Build QR 87 under it.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "O": 5}, {"T": 8, "O": 7}]}],
-    ["Push the ones together. 5 + 7 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 8, "O": 12}]}, {"k": "eq", "rows": ["5 + 7 = ?"]}]],
-    ["5 + 7 = 12. There are 12 ones.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 8, "O": 12}]}, {"k": "eq", "rows": ["5 + 7 = 12"]}]],
-    ["Take 10 ones away. Exchange them for 1 ten. Which column does the new ten go in?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 8, "O": 12}], "gone": {"O": 10}}, {"k": "eq", "rows": ["10 ones = 1 ten"]}]]
-   ],
-   "see": [
-    ["Read the story two times. Point to 105 and 87.", {"k": "own", "marks": [["ring", 44, 36, 156, 48], ["ring", 98, 90, 102, 48], ["fill", 110, 194, 22, 18, "w"]]}],
-    ["Draw a bar. One part is 105 for Sara. One part is 87 for Ali. Find the total.", [{"k": "gk", "p": [["row", ["mon", ["n100", "n5"], {"lab": "Sara QR 105"}], ["mon", ["n50", "n10", "n10", "n10", "n5", "n1", "n1"], {"lab": "Ali QR 87"}]]]}, {"k": "bar", "rows": [{"top": "QR ?", "parts": [[105, "Sara 105", "b"], [87, "Ali 87", "o"]]}]}]],
-    ["Add the ones first: 5 + 7 = ?", {"k": "own", "marks": [["ring", 150, 35, 50, 104], ["fill", 110, 194, 22, 18, "w"], ["t", 175, 168, "?", "b", 26]]}],
-    ["5 + 7 = 12. Write 2 ones.", {"k": "own", "marks": [["ring", 150, 35, 50, 104], ["t", 175, 168, "2", "b", 26], ["fill", 110, 194, 22, 18, "w"]]}],
-    ["Exchange 10 ones for 1 ten. The small 1 is the new ten.", {"k": "own", "marks": [["t", 175, 168, "2", "b", 26], ["ring", 108, 192, 26, 26]]}],
-    ["So add the tens and the new ten. Then write the hundreds.", {"k": "own", "marks": [["t", 175, 168, "2", "b", 26], ["t", 121, 168, "?", "r", 26], ["t", 67, 168, "?", "r", 26]]}]
-   ]
-  },
-  "fill": ["9", "1"]
+  "answer": "583 + 57 = 640. There are 2 exchanges.",
+  "pic": {"fp": "livqil", "first": true, "make": [["Build 583 with counters. Build 57 under it.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 8, "O": 3}, {"T": 5, "O": 7}]}], ["Push the counters together. Look at the ones: 3 + 7 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 13, "O": 10}]}, {"k": "eq", "rows": ["3 + 7 = ?"]}]], ["3 + 7 = 10. Exchange 10 ones for 1 ten.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 13, "O": 10}], "gone": {"O": 10}}, {"k": "eq", "rows": ["3 + 7 = 10"]}]], ["Put the new ten with the other tens. Are there 10 tens or more?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 14}], "add": {"T": 1}}]], "see": [["Look at the columns. Start with the ones.", {"k": "own", "marks": [["ring", 150, 35, 50, 104]]}], ["Ones: 3 + 7 = ?", {"k": "own", "marks": [["ring", 150, 35, 50, 104], ["t", 175, 168, "?", "b", 26]]}], ["3 + 7 = 10. Write 0. Exchange 10 ones for 1 ten.", {"k": "own", "marks": [["t", 175, 168, "0", "b", 26], ["t", 121, 208, "1", "r", 20], ["ring", 150, 35, 50, 104]]}], ["Tens: add 8, 5 and the new 1. Do they make 10 or more?", {"k": "own", "marks": [["ring", 96, 35, 50, 104], ["ring", 108, 195, 26, 26], ["t", 175, 168, "0", "b", 26], ["t", 121, 208, "1", "r", 20]]}], ["So finish the tens and the hundreds. Write how many times you exchanged.", {"k": "own", "marks": [["t", 175, 168, "0", "b", 26], ["t", 121, 208, "1", "r", 20], ["t", 121, 168, "?", "r", 26], ["t", 67, 168, "?", "r", 26]]}]], "write": [{"k": "own", "marks": [["ring", 150, 35, 50, 104]]}, {"k": "own", "marks": [["t", 175, 168, "0", "b", 28], ["t", 121, 208, "1", "r", 26], ["ring", 150, 35, 50, 104]]}, {"k": "own", "marks": [["t", 175, 168, "0", "b", 28], ["t", 121, 208, "1", "r", 26], ["ring", 96, 35, 50, 104], ["ring", 108, 195, 26, 26]]}, {"k": "own", "marks": [["t", 175, 168, "0", "b", 28], ["t", 121, 168, "4", "b", 28], ["t", 121, 208, "1", "r", 26], ["t", 67, 208, "1", "r", 26], ["ring", 96, 35, 50, 104], ["ring", 108, 195, 26, 26]]}, {"k": "own", "marks": [["t", 175, 168, "0", "b", 28], ["t", 121, 168, "4", "b", 28], ["t", 67, 168, "6", "b", 28], ["t", 121, 208, "1", "r", 26], ["t", 67, 208, "1", "r", 26], ["ring", 42, 35, 50, 104], ["ring", 54, 195, 26, 26]]}, {"k": "own", "marks": [["t", 175, 168, "0", "b", 28], ["t", 121, 168, "4", "b", 28], ["t", 67, 168, "6", "b", 28], ["t", 121, 208, "1", "r", 26], ["t", 67, 208, "1", "r", 26]]}]},
+  "ask": "Work out 583 + 57. How many exchanges do you make? // 583 + 57 = [640]   Exchanges: [2]"
  },
  "wedo-0": {
   "goal": "We decide: is 341 + 52 = 861 right?",
@@ -550,23 +536,24 @@
   "answer": "346 + 40 = 386. 386 + 8 = 394. So 346 + 48 = 394."
  },
  "youdo-10": {
-  "goal": "We find: 583 + 57, and how many exchanges.",
+  "goal": "We find: how much Sara and Ali save altogether.",
   "steps": [
-   "Ones: 3 + 7 = 10.",
-   "Write 0. Exchange 10 ones for 1 ten.",
-   "Tens: 8 + 5 + 1 = 14.",
-   "Write 4. Exchange 10 tens for 1 hundred.",
-   "Hundreds: 5 + 1 = 6.",
-   "So 583 + 57 = 640. There are 2 exchanges."
+   "Ones: 5 + 7 = 12. Write 2. Exchange 10 ones for 1 ten.",
+   "Tens: 0 + 8 + 1 = 9.",
+   "Hundreds: 1.",
+   "So 105 + 87 = 192. They save QR 192 altogether."
   ],
-  "why": "We exchange each time a column has 10 or more.",
+  "why": "We put both amounts together. 10 ones make 1 new ten.",
   "say": [
-   "10 ones make 1 ten.",
-   "10 tens make 1 hundred.",
-   "I exchanged 2 times."
+   "Ones first.",
+   "5 + 7 = 12 ones.",
+   "105 + 87 = 192."
   ],
-  "answer": "583 + 57 = 640. There are 2 exchanges.",
-  "pic": {"fp": "livqil", "first": true, "make": [["Build 583 with counters. Build 57 under it.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 8, "O": 3}, {"T": 5, "O": 7}]}], ["Push the counters together. Look at the ones: 3 + 7 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 13, "O": 10}]}, {"k": "eq", "rows": ["3 + 7 = ?"]}]], ["3 + 7 = 10. Exchange 10 ones for 1 ten.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 13, "O": 10}], "gone": {"O": 10}}, {"k": "eq", "rows": ["3 + 7 = 10"]}]], ["Put the new ten with the other tens. Are there 10 tens or more?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 14}], "add": {"T": 1}}]], "see": [["Look at the columns. Start with the ones.", {"k": "own", "marks": [["ring", 150, 35, 50, 104]]}], ["Ones: 3 + 7 = ?", {"k": "own", "marks": [["ring", 150, 35, 50, 104], ["t", 175, 168, "?", "b", 26]]}], ["3 + 7 = 10. Write 0. Exchange 10 ones for 1 ten.", {"k": "own", "marks": [["t", 175, 168, "0", "b", 26], ["t", 121, 208, "1", "r", 20], ["ring", 150, 35, 50, 104]]}], ["Tens: add 8, 5 and the new 1. Do they make 10 or more?", {"k": "own", "marks": [["ring", 96, 35, 50, 104], ["ring", 108, 195, 26, 26], ["t", 175, 168, "0", "b", 26], ["t", 121, 208, "1", "r", 20]]}], ["So finish the tens and the hundreds. Write how many times you exchanged.", {"k": "own", "marks": [["t", 175, 168, "0", "b", 26], ["t", 121, 208, "1", "r", 20], ["t", 121, 168, "?", "r", 26], ["t", 67, 168, "?", "r", 26]]}]], "write": [{"k": "own", "marks": [["ring", 150, 35, 50, 104]]}, {"k": "own", "marks": [["t", 175, 168, "0", "b", 28], ["t", 121, 208, "1", "r", 26], ["ring", 150, 35, 50, 104]]}, {"k": "own", "marks": [["t", 175, 168, "0", "b", 28], ["t", 121, 208, "1", "r", 26], ["ring", 96, 35, 50, 104], ["ring", 108, 195, 26, 26]]}, {"k": "own", "marks": [["t", 175, 168, "0", "b", 28], ["t", 121, 168, "4", "b", 28], ["t", 121, 208, "1", "r", 26], ["t", 67, 208, "1", "r", 26], ["ring", 96, 35, 50, 104], ["ring", 108, 195, 26, 26]]}, {"k": "own", "marks": [["t", 175, 168, "0", "b", 28], ["t", 121, 168, "4", "b", 28], ["t", 67, 168, "6", "b", 28], ["t", 121, 208, "1", "r", 26], ["t", 67, 208, "1", "r", 26], ["ring", 42, 35, 50, 104], ["ring", 54, 195, 26, 26]]}, {"k": "own", "marks": [["t", 175, 168, "0", "b", 28], ["t", 121, 168, "4", "b", 28], ["t", 67, 168, "6", "b", 28], ["t", 121, 208, "1", "r", 26], ["t", 67, 208, "1", "r", 26]]}]},
-  "ask": "Work out 583 + 57. How many exchanges do you make? // 583 + 57 = [640]   Exchanges: [2]"
+  "answer": "Sara and Ali save QR 192 altogether.",
+  "pic": {"fp": "m90jj2", "make": [["Build QR 105 with counters. Build QR 87 under it.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "O": 5}, {"T": 8, "O": 7}]}], ["Push the ones together. 5 + 7 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 8, "O": 12}]}, {"k": "eq", "rows": ["5 + 7 = ?"]}]], ["5 + 7 = 12. There are 12 ones.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 8, "O": 12}]}, {"k": "eq", "rows": ["5 + 7 = 12"]}]], ["Take 10 ones away. Exchange them for 1 ten. Which column does the new ten go in?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 8, "O": 12}], "gone": {"O": 10}}, {"k": "eq", "rows": ["10 ones = 1 ten"]}]]], "see": [["Read the story two times. Point to 105 and 87.", {"k": "own", "marks": [["ring", 44, 36, 156, 48], ["ring", 98, 90, 102, 48], ["fill", 110, 194, 22, 18, "w"]]}], ["Draw a bar. One part is 105 for Sara. One part is 87 for Ali. Find the total.", [{"k": "gk", "p": [["row", ["mon", ["n100", "n5"], {"lab": "Sara QR 105"}], ["mon", ["n50", "n10", "n10", "n10", "n5", "n1", "n1"], {"lab": "Ali QR 87"}]]]}, {"k": "bar", "rows": [{"top": "QR ?", "parts": [[105, "Sara 105", "b"], [87, "Ali 87", "o"]]}]}]], ["Add the ones first: 5 + 7 = ?", {"k": "own", "marks": [["ring", 150, 35, 50, 104], ["fill", 110, 194, 22, 18, "w"], ["t", 175, 168, "?", "b", 26]]}], ["5 + 7 = 12. Write 2 ones.", {"k": "own", "marks": [["ring", 150, 35, 50, 104], ["t", 175, 168, "2", "b", 26], ["fill", 110, 194, 22, 18, "w"]]}], ["Exchange 10 ones for 1 ten. The small 1 is the new ten.", {"k": "own", "marks": [["t", 175, 168, "2", "b", 26], ["ring", 108, 192, 26, 26]]}], ["So add the tens and the new ten. Then write the hundreds.", {"k": "own", "marks": [["t", 175, 168, "2", "b", 26], ["t", 121, 168, "?", "r", 26], ["t", 67, 168, "?", "r", 26]]}]]},
+  "fill": [
+   "9",
+   "1"
+  ]
  }
 }

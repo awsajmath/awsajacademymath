@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Let's finish this one together.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many times the A term is each B term?",
    "look_for": {
-    "right": "0, 2, 4, 6, 8",
-    "mistake": "Compares the terms down, not across."
+    "right": "Majid: 0, 2, 4, 6, 8",
+    "mistake": "Sara: looks at only one column and adds 2."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "How many times the A term is each B term?",
    "look_for": {
     "right": "0, 1, 2, 3, 4",
-    "mistake": "Compares the terms down, not across."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -130,46 +130,46 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What do you add each time?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "15, 20",
-    "mistake": "Multiplies by 5, not adds 5."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the rule for each pattern?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "0, 4, 8, 12, 16",
-    "mistake": "Uses the same rule for both patterns."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What do you multiply A by to get B?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "2 times",
-    "mistake": "Looks at the difference, not how many times."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is added each time?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "Pattern A: Add 6",
-    "mistake": "Finds the rule from only 2 terms."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "How many times the A term is the B term?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "70, because each B term is 2 times the A term: 2 × 35 = 70.",
-    "mistake": "Adds 14 to 35, not multiplies by 2."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

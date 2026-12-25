@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Use base × height ÷ 2.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 8 × 5 ÷ 2?",
    "look_for": {
-    "right": "8 × 5 ÷ 2 = 20 square cm",
-    "mistake": "Writes 40: multiplies 8 × 5 but forgets to divide by 2."
+    "right": "Fatima: 8 × 5 ÷ 2 = 20 square cm",
+    "mistake": "Saad: forgets to divide by 2."
    }
   },
   {

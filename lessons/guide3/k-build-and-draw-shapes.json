@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: side, corner and build.", "ask": "What does “side” mean?", "look_for": {"right": "Side means a straight edge of a shape.", "mistake": "Calls the clay ball a side."}},
   {"n": 8, "say": "Let's count the sticks in a shape.", "ask": "What shape is it?", "look_for": {"right": "3 sticks · triangle", "mistake": "Writes 6 (sticks and balls)."}},
   {"n": 9, "say": "Let's finish a square.", "ask": "Where does the last side go?", "look_for": {"right": "a line along the dashed side", "mistake": "Draws a curved line, not a straight side."}},
-  {"n": 10, "say": "Let's choose a shape to build.", "ask": "Which one is the shape you can build?", "look_for": {"right": "square (4 sticks, 4 balls)", "mistake": "Circles triangle: does not count the sticks."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which one is the shape you can build?", "look_for": {"right": "Lulwa: square (4 sticks, 4 balls)", "mistake": "Khalid: does not count the sticks."}},
   {"n": 11, "say": "Let's count the sides and name the shape.", "ask": "What shape is it?", "look_for": {"right": "4 sticks · rectangle", "mistake": "Writes 3: misses a side."}},
   {"n": 12, "say": "Let's draw a square on dot paper.", "ask": "Can you draw a square?", "look_for": {"right": "any square, for example 2 dots by 2 dots", "mistake": "Draws long and short sides: makes a rectangle."}},
   {"n": 13, "say": "Let's count the sticks in a hexagon.", "ask": "How many sides are there?", "look_for": {"right": "6 sticks (a hexagon)", "mistake": "Says 7: counts the first stick twice."}},

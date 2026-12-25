@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "6 people is 3 times 2 people.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How much rice and water?",
    "look_for": {
-    "right": "450 g rice; 900 mL water",
-    "mistake": "Multiplying only the rice."
+    "right": "Hamad: 450 g rice; 900 mL water",
+    "mistake": "Hessa: multiplies only the rice."
    }
   },
   {

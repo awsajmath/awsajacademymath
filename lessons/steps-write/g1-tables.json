@@ -81,22 +81,22 @@
   "answer": "There are 7 tally marks."
  },
  "ido-1": {
-  "goal": "We find: the total for each row of tally marks.",
+  "goal": "We find: the totals, and how many more days had sun.",
   "steps": [
-   "Each gate is 5 marks: 4 marks and 1 across.",
-   "Look at one row at a time. Count the gates in 5s.",
-   "Then count on the single marks in 1s.",
-   "So sun is 9, rain is 8 and cloud is 14."
+   "Sun: count the 5s, then 1 more: 5, 10, 11.",
+   "Rain: 1, 2, 3, 4.",
+   "Draw 2 bars. Line them up. Find the extra part.",
+   "Subtract: 11 − 4.",
+   "So 11 − 4 = 7. 7 more days had sun than rain."
   ],
-  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "why": "We match the 4 with 4. The part left over is the extra part.",
   "say": [
-   "A gate is 5 marks.",
-   "Count in 5s, then count on.",
-   "Sun 9, rain 8, cloud 14."
+   "Sun is 11. Rain is 4.",
+   "I line up the 2 bars.",
+   "11 − 4 = 7. 7 more."
   ],
-  "answer": "Sun 9, rain 8, cloud 14.",
-  "keep": [{"k": "own", "h": 300, "marks": [["ring", 189.5, 59.0, 53.0, 42.0], ["ring", 195.0, 111.0, 53.0, 42.0], ["ring", 159.0, 163.0, 53.0, 42.0], ["ring", 220.0, 163.0, 53.0, 42.0]]}, {"k": "own", "h": 300, "marks": [["ring", 189.5, 59.0, 53.0, 42.0], ["ring", 195.0, 111.0, 53.0, 42.0], ["ring", 159.0, 163.0, 53.0, 42.0], ["ring", 220.0, 163.0, 53.0, 42.0], ["t", 407.0, 80.0, "5", "b", 25], ["t", 407.0, 132.0, "5", "b", 25], ["t", 407.0, 184.0, "10", "b", 25]]}, {"k": "own", "h": 300, "marks": [["t", 407.0, 80.0, "5 + 4", "b", 25], ["t", 407.0, 132.0, "5 + 3", "b", 25], ["t", 407.0, 184.0, "10 + 4", "b", 25]]}, {"k": "own", "h": 300, "marks": [["t", 407.0, 80.0, "9", "b", 25], ["t", 407.0, 132.0, "8", "b", 25], ["t", 407.0, 184.0, "14", "b", 25]]}],
-  "seePics": [{"k": "own", "h": 300, "marks": [["ring", 189.5, 59.0, 53.0, 42.0], ["ring", 195.0, 111.0, 53.0, 42.0], ["ring", 159.0, 163.0, 53.0, 42.0], ["ring", 220.0, 163.0, 53.0, 42.0]]}, {"k": "own", "h": 300, "marks": [["ring", 189.5, 59.0, 53.0, 42.0], ["ring", 195.0, 111.0, 53.0, 42.0], ["ring", 159.0, 163.0, 53.0, 42.0], ["ring", 220.0, 163.0, 53.0, 42.0], ["t", 407.0, 80.0, "5", "b", 25], ["t", 407.0, 132.0, "5", "b", 25], ["t", 407.0, 184.0, "10", "b", 25]]}, {"k": "own", "h": 300, "marks": [["t", 407.0, 80.0, "5 + 4", "b", 25], ["t", 407.0, 132.0, "5 + 3", "b", 25], ["t", 407.0, 184.0, "10 + 4", "b", 25]]}, {"k": "own", "h": 300, "marks": [["path", "M354.0 4.0L460.0 4.0L460.0 208.0L354.0 208.0z", "o"], ["t", 407.0, 80.0, "5 + 4", "b", 25], ["t", 407.0, 132.0, "5 + 3", "b", 25], ["t", 407.0, 184.0, "10 + 4", "b", 25]]}]
+  "answer": "Sun 11, rain 4. 11 − 4 = 7. 7 more days had sun.",
+  "pic": {"make": [["Make a stick of 11 cubes for sun and 4 cubes for rain.", {"k": "bar", "rows": [{"lab": "sun", "parts": [[11, "11", "y"]]}, {"lab": "rain", "parts": [[4, "4", "b"]]}]}], ["Put them side by side. How many extra cubes?", {"k": "bar", "rows": [{"lab": "sun", "parts": [[11, "11", "y"]]}, {"lab": "rain", "parts": [[4, "4", "b"], [7, "?", "d"]]}]}]], "see": [["Count the marks for sun: 5, 10, 11.", {"k": "tab", "head": ["Weather", "Total"], "rows": [["sun", "11"], ["rain", "?"]]}], ["Count the marks for rain. Write the totals.", {"k": "tab", "head": ["Weather", "Total"], "rows": [["sun", "11"], ["rain", "4"]]}], ["Draw 2 bars. Line them up. Find the extra part.", {"k": "bar", "rows": [{"lab": "sun", "parts": [[11, "11", "y"]]}, {"lab": "rain", "parts": [[4, "4", "b"], [7, "?", "d"]]}]}]], "write": [{"k": "tab", "head": ["Weather", "Total"], "rows": [["sun", "11"], ["rain", "?"]]}, {"k": "tab", "head": ["Weather", "Total"], "rows": [["sun", "11"], ["rain", "4"]]}, {"k": "bar", "rows": [{"lab": "sun", "parts": [[11, "11", "y"]]}, {"lab": "rain", "parts": [[4, "4", "b"], [7, "?", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "sun", "parts": [[11, "11", "y"]]}, {"lab": "rain", "parts": [[4, "4", "b"], [7, "?", "d"]]}]}, {"k": "gk", "p": [["eq", "11 − 4 = ?", 38]]}], [{"k": "bar", "rows": [{"lab": "sun", "parts": [[11, "11", "y"]]}, {"lab": "rain", "parts": [[4, "4", "b"], [7, "7 more", "g"]]}]}, {"k": "gk", "p": [["eq", "11 − 4 = {b:7}", 38]]}]]}
  },
  "youdo-5": {
   "goal": "We find: the total for each row of tally marks.",

@@ -174,35 +174,22 @@
   }
  },
  "ido-1": {
-  "goal": "We find: ? = 5 + 3. The whole goes first.",
+  "goal": "We find: 2 facts with the whole first.",
   "steps": [
-   "The parts are 5 and 3.",
-   "Count on 3 from 5 to find the whole.",
-   "Write the whole first.",
-   "So 8 = 5 + 3, and 8 = 3 + 5."
+   "The whole is 8. The parts are 6 and 2.",
+   "Write the whole first: 8 = 6 + 2.",
+   "Swap the parts: 8 = 2 + 6.",
+   "So 8 = 6 + 2 and 8 = 2 + 6."
   ],
-  "why": "5 and 3 make 8, and the whole can go first.",
+  "why": "6 and 2 make 8, in any order.",
   "say": [
-   "The whole can go first.",
-   "5 + 3 = 8.",
-   "8 = 5 + 3."
+   "The whole goes first.",
+   "8 = 6 + 2.",
+   "8 = 2 + 6."
   ],
-  "answer": "8 = 5 + 3.",
-  "pic": {
-   "fp": "agj7x9",
-   "make": [
-    ["Put 5 red and 3 yellow counters in a line.", {"k": "gk", "p": [["cu", [[5, "r"], [3, "y"]], {"per": 11}]]}],
-    ["Count them all. How many is the whole?", {"k": "gk", "p": [["cu", [[5, "r"], [3, "y"]], {"lab": "?", "per": 11}]]}],
-    ["Turn the line around. Is the whole the same?", {"k": "gk", "p": [["cu", [[5, "r"], [3, "y"]], {"lab": "?", "per": 11}], ["cu", [[3, "y"], [5, "r"]], {"lab": "?", "per": 11}]]}]
-   ],
-   "see": [
-    ["Point to the parts: 5 and 3.", {"k": "own", "marks": [["fill", 54, 2, 84, 84, "w"], ["path", "M56 44a40 40 0 1 0 80 0a40 40 0 1 0 -80 0M77 79.5L74 88M115 79.5L118 88", "n"], ["t", 96, 44, "?", "g", 40], ["ring", 1, 105, 86, 86], ["ring", 105, 105, 86, 86]]}],
-    ["The whole is all of it. Count on from 5.", [{"k": "own", "marks": [["fill", 54, 2, 84, 84, "w"], ["path", "M56 44a40 40 0 1 0 80 0a40 40 0 1 0 -80 0M77 79.5L74 88M115 79.5L118 88", "n"], ["t", 96, 44, "?", "g", 40]], "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 1, 2, 3, 4, 5], "pts": [[5]], "jumps": [[5, 6, "1"], [6, 7, "2"], [7, 8, "3"]], "ask": [8]}]],
-    ["The whole can go first. Then the 2 parts.", [{"k": "own", "marks": [["fill", 54, 2, 84, 84, "w"], ["path", "M56 44a40 40 0 1 0 80 0a40 40 0 1 0 -80 0M77 79.5L74 88M115 79.5L118 88", "n"], ["t", 96, 44, "?", "g", 40]], "h": 150}, {"k": "gk", "p": [["bar", [["", [[5, "5", "r"], [3, "3", "y"]]]], {"top": "?"}], ["eq", "whole = part + part", 34]]}]],
-    ["So write the whole first.", [{"k": "own", "marks": [["fill", 54, 2, 84, 84, "w"], ["path", "M56 44a40 40 0 1 0 80 0a40 40 0 1 0 -80 0M77 79.5L74 88M115 79.5L118 88", "n"], ["t", 96, 44, "?", "g", 40]], "h": 170}, {"k": "gk", "p": [["eq", "[?] = 5 + 3"]]}]]
-   ]
-  },
-  "fill": ["8", "8"]
+  "answer": "8 = 6 + 2 and 8 = 2 + 6.",
+  "keep": [{"k": "gk", "p": [["pw", "8", ["6", "2"]], ["eq", "[?] = [?] + [?]", 38]]}, {"k": "gk", "p": [["pw", "8", ["6", "2"]], ["eq", "8 = {r:6} + {b:2}", 38]]}, {"k": "gk", "p": [["pw", "8", ["2", "6"]], ["eq", "8 = {b:2} + {r:6}", 38]]}, {"k": "gk", "p": [["pw", "8", ["6", "2"]], ["eq", "8 = {r:6} + {b:2}", 38], ["eq", "8 = {b:2} + {r:6}", 38]]}],
+  "pic": {"first": true, "make": [["Put 6 red and 2 yellow counters in a line.", {"k": "gk", "p": [["cu", [[6, "r"], [2, "y"]], {"per": 11}]]}], ["Count them all. The whole is 8.", {"k": "gk", "p": [["cu", [[6, "r"], [2, "y"]], {"per": 11, "lab": "8"}]]}], ["Turn the line around. Is the whole still 8?", {"k": "gk", "p": [["cu", [[6, "r"], [2, "y"]], {"per": 11, "lab": "8"}], ["cu", [[2, "y"], [6, "r"]], {"per": 11, "lab": "?"}]]}]], "see": [["Point to the whole: 8. Point to the parts: 6 and 2.", {"k": "gk", "p": [["pw", "8", ["6", "2"]]]}], ["The whole goes first. Then the 2 parts.", {"k": "gk", "p": [["pw", "8", ["6", "2"]], ["eq", "whole = part + part", 34]]}]]}
  },
  "wedo-0": {
   "goal": "We find: 4 + 5 = ? We know 5 + 4 = 9.",

@@ -10,7 +10,7 @@
   {"n": 8, "say": "Measure them all, then order.", "ask": "Which bar is the shortest?", "look_for": {"right": "B, C, A", "mistake": "Starts with the longest bar."}},
   {"n": 9, "say": "Line them up at the start.", "ask": "Which line is the shortest?", "look_for": {"right": "B, C, A", "mistake": "Writes A, C, B: orders from longest to shortest."}},
   {"n": 10, "say": "Start with the tallest.", "ask": "Which tower is the tallest?", "look_for": {"right": "B, A, C", "mistake": "Starts with the shortest tower."}},
-  {"n": 11, "say": "Start with the shortest.", "ask": "Which bar is the shortest?", "look_for": {"right": "C, A, B", "mistake": "Starts with the longest bar."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Which bar is the shortest?", "look_for": {"right": "Mariam: C, A, B", "mistake": "Jassim: starts with the longest bar."}},
   {"n": 12, "say": "The crayon starts at 3, not 0.", "ask": "What is 9 − 3?", "look_for": {"right": "No. The crayon starts at 3: 9 − 3 = 6 cm. The pencil is 7 cm.", "mistake": "Agrees with Dawood that the crayon is 9 cm."}},
   {"n": 13, "say": "Compare the numbers.", "ask": "Which is less, 9 or 12?", "look_for": {"right": "9 cm, 12 cm, 15 cm", "mistake": "Writes 12 cm first: copies the order on the slide."}},
   {"n": 14, "say": "2 m is much longer than 12 cm.", "ask": "Is 2 m longer than 12 cm?", "look_for": {"right": "2 m", "mistake": "Circles 12 cm because 12 is more than 2."}},

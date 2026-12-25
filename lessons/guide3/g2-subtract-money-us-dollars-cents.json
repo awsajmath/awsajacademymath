@@ -10,7 +10,7 @@
   {"n": 8, "say": "QR 5 − QR 2, then 50 dh − 10 dh.", "ask": "How much is left?", "look_for": {"right": "QR 3 and 40 dh", "mistake": "Writing 60 dh: adding the dirhams."}},
   {"n": 9, "say": "20 dh − 50 dh is not enough, so exchange QR 1.", "ask": "How much is left?", "look_for": {"right": "QR 3 and 70 dh", "mistake": "Writing 30 dh: 50 − 20."}},
   {"n": 10, "say": "Count on from QR 3 and 65 dh to QR 5.", "ask": "What is the difference?", "look_for": {"right": "QR 1 and 35 dh", "mistake": "Writes QR 2 and 35 dh: counts QR 3 to QR 5 as QR 2."}},
-  {"n": 11, "say": "Count back from QR 8.", "ask": "What is QR 8 − QR 5 and 75 dh?", "look_for": {"right": "QR 2 and 25 dh", "mistake": "Writes QR 3 and 75 dh: subtracts the riyals and copies the 75 dh."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is QR 8 − QR 5 and 75 dh?", "look_for": {"right": "Fatima: QR 2 and 25 dh", "mistake": "Majid: copies the 75 dh and does not subtract it."}},
   {"n": 12, "say": "Take the price of the cap from what Omar has.", "ask": "How much money is left?", "look_for": {"right": "QR 2 and 15 dh", "mistake": "Writes QR 7 and 45 dh: adds the price, not takes it away."}},
   {"n": 13, "say": "50 dh − 60 dh is not enough, so exchange QR 1.", "ask": "Are there enough dirhams to subtract?", "look_for": {"right": "QR 1 and 90 dh", "mistake": "Writing QR 2 and 10 dh: 60 − 50."}},
   {"n": 14, "say": "Take away the riyals, then the dirhams.", "ask": "What is QR 7 and 90 dh − QR 4 and 40 dh?", "look_for": {"right": "QR 3 and 50 dh", "mistake": "Writes QR 11 and 130 dh: adds, not subtracts."}},

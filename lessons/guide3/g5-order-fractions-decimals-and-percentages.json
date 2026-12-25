@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Change each one to hundredths first.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Where does 3 fourths go?",
    "look_for": {
-    "right": "0.1 = D, 0.55 = A, 0.75 = C, 0.9 = B",
-    "mistake": "Puts B before A: reads 90% as 0.09."
+    "right": "Fatima: 0.1 = D, 0.55 = A, 0.75 = C, 0.9 = B",
+    "mistake": "Ali: reads 90% as 9 hundredths."
    }
   },
   {

@@ -10,7 +10,7 @@
   {"n": 8, "say": "Find the gap: 18 − 11.", "ask": "How much shorter is the crayon?", "look_for": {"right": "18 − 11 = ? · ? = 7 cm", "mistake": "Writing 29: adding."}},
   {"n": 9, "say": "The string is 40 take away 12.", "ask": "How long is the string?", "look_for": {"right": "40 − 12 = ? · ? = 28 inches", "mistake": "Writing 52: adding."}},
   {"n": 10, "say": "Find the gap: 8 − 3.", "ask": "How much shorter is the crayon?", "look_for": {"right": "8 − 3 = ? · ? = 5 inches", "mistake": "Writing 3: the crayon's length."}},
-  {"n": 11, "say": "Draw the two bars and find the gap.", "ask": "How much shorter is Hamad's ribbon?", "look_for": {"right": "43 − 27 = ? · ? = 16 cm", "mistake": "Writing 70: adding."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How much shorter is Hamad's ribbon?", "look_for": {"right": "Reem: 43 − 27 = ? · ? = 16 cm", "mistake": "Omar: adds the 2 lengths."}},
   {"n": 12, "say": "Draw the two bars and find the gap.", "ask": "How much shorter is the eraser?", "look_for": {"right": "7 − 3 = ? · ? = 4 inches", "mistake": "Writes 3: gives the eraser's length, not the difference."}},
   {"n": 13, "say": "The straw is shorter than the 35 cm stick.", "ask": "How long is the straw?", "look_for": {"right": "35 − 14 = ? · ? = 21 cm", "mistake": "Writing 49: adding."}},
   {"n": 14, "say": "The shorter bar is the strip, 55.", "ask": "How much shorter is the strip?", "look_for": {"right": "Bars: strip 55, board 90 · 90 − 55 = ? · ? = 35 cm", "mistake": "Writes 45: counts on from 55 to 100, not to 90."}},

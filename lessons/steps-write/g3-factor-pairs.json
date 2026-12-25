@@ -36,42 +36,23 @@
   "makePics": [-1, {"k": "arr", "r": 1, "c": 24}, -1, [{"k": "arr", "r": 3, "c": 8}, {"k": "arr", "r": 4, "c": 6}], [{"k": "arr", "r": 4, "c": 6}, {"k": "arr", "r": 6, "c": 4}]]
  },
  "ido-2": {
-  "goal": "We find: how many factor pairs and factors 18 has.",
+  "goal": "We find: the missing numbers in 2 × ? = 18 and ? ÷ 6 = 3.",
   "steps": [
-   "Each arc joins a factor pair.",
-   "The arcs join 1 and 18, 2 and 9, 3 and 6.",
-   "Count the arcs.",
-   "Count the numbers on the rainbow.",
-   "So 18 has 3 factor pairs and 6 factors."
+   "2 × ? = 18. Find 2 on the rainbow.",
+   "Follow the arc from 2. It joins 9.",
+   "? ÷ 6 = 3. Multiply to go back: 3 × 6.",
+   "3 rows of 6 make 18.",
+   "So 2 × 9 = 18 and 18 ÷ 6 = 3."
   ],
-  "why": "Each pair has 2 numbers. 3 pairs give 6 factors: 1, 2, 3, 6, 9, 18.",
+  "why": "Multiply undoes divide: 3 × 6 = 18, so 18 ÷ 6 = 3.",
   "say": [
-   "Each arc joins a factor pair.",
-   "1 and 18. 2 and 9.",
-   "3 and 6.",
-   "3 pairs, 6 factors."
+   "2 and 9 make 18.",
+   "3 × 6 = 18.",
+   "So 18 ÷ 6 = 3."
   ],
-  "answer": "18 has 3 factor pairs and 6 factors.",
-  "pic": {
-   "fp": "6jnkym",
-   "make": [
-    ["Take 18 counters. Put them in 1 row of 18.", {"k": "arr", "r": 1, "c": 18, "as": "dot"}],
-    ["Make 2 equal rows with the 18 counters. How many are in each row?", {"k": "arr", "r": 2, "c": 9, "as": "dot", "top": "?"}],
-    ["There are 9 in each row. 2 and 9 are factors of 18.", {"k": "arr", "r": 2, "c": 9, "as": "dot", "top": "9"}],
-    ["Now make 3 equal rows. How many are in each row?", {"k": "arr", "r": 3, "c": 6, "as": "dot", "top": "?"}],
-    ["There are 6 in each row. 3 and 6 are factors of 18.", {"k": "arr", "r": 3, "c": 6, "as": "dot", "top": "6"}],
-    ["Try 4 equal groups. How many counters are left over?", {"k": "grp", "n": 4, "each": 4, "left": 2, "names": "group"}],
-    ["2 counters are left over. 4 is not a factor of 18.", {"k": "grp", "n": 4, "each": 4, "left": 2, "names": "group"}]
-   ],
-   "see": [
-    ["Look at the biggest arc. It joins 1 and 18. 1 × 18 = ?", [{"k": "own", "marks": [["ring", 17, 137, 38, 36], ["ring", 337, 137, 38, 36]]}, {"k": "eq", "rows": ["1 × 18 = ?"]}]],
-    ["1 × 18 = 18. 1 and 18 are a factor pair.", [{"k": "own", "marks": [["ring", 17, 137, 38, 36], ["ring", 337, 137, 38, 36]]}, {"k": "eq", "rows": ["1 × 18 = 18"]}]],
-    ["The next arc joins 2 and 9. 2 rows of 9 make 18.", [{"k": "own", "marks": [["ring", 81, 137, 38, 36], ["ring", 273, 137, 38, 36]], "h": 170}, {"k": "arr", "r": 2, "c": 9, "as": "sq", "side": "2", "top": "9"}]],
-    ["The smallest arc joins 3 and 6. 3 rows of 6 make 18.", [{"k": "own", "marks": [["ring", 145, 137, 38, 36], ["ring", 209, 137, 38, 36]], "h": 170}, {"k": "arr", "r": 3, "c": 6, "as": "sq", "side": "3", "top": "6"}]],
-    ["So count the arcs. This is the number of factor pairs. Then count the numbers under the arcs.", [{"k": "own"}, {"k": "eq", "rows": ["Factor pairs: ?", "Factors: ?"]}]]
-   ]
-  },
-  "fill": ["3", "6"]
+  "answer": "2 × 9 = 18 and 18 ÷ 6 = 3.",
+  "keep": [[{"k": "open", "stops": ["1", "2", "3", "6", "9", "18"], "jumps": [[0, 5], [1, 4], [2, 3]]}, {"k": "gk", "p": [["eq", "2 × [?] = 18", 36]]}], [{"k": "open", "stops": ["1", "2", "3", "6", "9", "18"], "jumps": [[1, 4]]}, {"k": "gk", "p": [["eq", "2 × [?] = 18", 36]]}], [{"k": "open", "stops": ["1", "2", "3", "6", "9", "18"], "jumps": [[2, 3]]}, {"k": "gk", "p": [["eq", "[?] ÷ 6 = 3", 36], ["eq", "3 × 6 = [?]", 36]]}], [{"k": "arr", "r": 3, "c": 6, "as": "dot", "side": "3", "top": "6"}, {"k": "gk", "p": [["eq", "3 × 6 = [?]", 36]]}], {"k": "gk", "p": [["eq", "2 × {b:9} = 18", 48], ["eq", "{b:18} ÷ 6 = 3", 48]]}],
+  "pic": {"make": [["Take 18 counters. Make 2 equal rows. How many are in each row?", {"k": "arr", "r": 2, "c": 9, "as": "dot", "side": "2", "top": "?"}], ["There are 9 in each row. 2 and 9 are a factor pair.", {"k": "arr", "r": 2, "c": 9, "as": "dot", "side": "2", "top": "9"}], ["Look at ? ÷ 6 = 3. The first number makes 3 rows of 6. Make 3 rows of 6.", [{"k": "arr", "r": 3, "c": 6, "as": "dot", "side": "3", "top": "6"}, {"k": "gk", "p": [["eq", "[?] ÷ 6 = 3", 36]]}]], ["Count all the counters. How many are there?", [{"k": "arr", "r": 3, "c": 6, "as": "dot", "side": "3", "top": "6"}, {"k": "gk", "p": [["eq", "3 × 6 = [?]", 36]]}]]], "see": [["Look at 2 × ? = 18. Find 2 on the factor rainbow.", [{"k": "open", "stops": ["1", "2", "3", "6", "9", "18"], "jumps": [[0, 5], [1, 4], [2, 3]]}, {"k": "gk", "p": [["eq", "2 × [?] = 18", 36]]}]], ["Follow the arc from 2. Which number does it join?", [{"k": "open", "stops": ["1", "2", "3", "6", "9", "18"], "jumps": [[1, 4]]}, {"k": "gk", "p": [["eq", "2 × [?] = 18", 36]]}]], ["Look at ? ÷ 6 = 3. Find the arc that joins 3 and 6.", [{"k": "open", "stops": ["1", "2", "3", "6", "9", "18"], "jumps": [[2, 3]]}, {"k": "gk", "p": [["eq", "[?] ÷ 6 = 3", 36]]}]], ["So multiply 3 and 6 to find the first number. Then write the 2 missing numbers.", [{"k": "open", "stops": ["1", "2", "3", "6", "9", "18"], "jumps": [[2, 3]]}, {"k": "gk", "p": [["eq", "3 × 6 = [?]", 36]]}]]]}
  },
  "wedo-0": {
   "goal": "We find: the factor pairs of 10.",

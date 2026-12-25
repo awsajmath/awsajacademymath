@@ -84,20 +84,20 @@
   },
   {
    "n": 10,
-   "say": "Let's finish this one together.",
-   "ask": "Which layer is on the inside?",
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "( ) = 10; [ ] = 30; Answer 25",
-    "mistake": "Works from left to right, not from the inside."
+    "right": "Talal: ( ) = 10; [ ] = 30; Answer 25",
+    "mistake": "Fatima: multiplies 4 × 3 first, not 6 + 4."
    }
   },
   {
    "n": 11,
    "say": "Let's finish this one together.",
-   "ask": "Which layer is on the inside?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "( ) = 5; [ ] = 10; Answer 4",
-    "mistake": "Works from left to right, not from the inside."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -130,46 +130,46 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the value of the inside layer?",
+   "ask": "What is your answer?",
    "look_for": {
     "right": "( ) = 5; [ ] = 5; Answer 20",
-    "mistake": "Works from left to right, not from the inside."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the value of the inside layer?",
+   "ask": "What is your answer?",
    "look_for": {
     "right": "( ) = 9; [ ] = 3; Answer 6",
-    "mistake": "Works from left to right, not from the inside."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the value of the inside layer?",
+   "ask": "What is your answer?",
    "look_for": {
     "right": "( ) = 6; [ ] = 30; Answer 10",
-    "mistake": "Works from left to right, not from the inside."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "Which layer is next?",
+   "ask": "What is your answer?",
    "look_for": {
     "right": "( ) = 5; [ ] = 20; { } = 30; Answer 10",
-    "mistake": "Skips a layer."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "Which layer is next?",
+   "ask": "What is your answer?",
    "look_for": {
     "right": "( ) = 8; [ ] = 16; { } = 10; Answer 50",
-    "mistake": "Skips a layer."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

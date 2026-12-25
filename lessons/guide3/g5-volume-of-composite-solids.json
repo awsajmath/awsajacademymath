@@ -70,43 +70,43 @@
    "ask": "How many cubes are in A?",
    "look_for": {
     "right": "A: 12 cubes",
-    "mistake": "Counts A and stops."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 9,
-   "say": "Watch me solve this one.",
-   "ask": "What are the sides of A and of B?",
+   "say": "I cut the solid at the step. Now I have 2 prisms: bottom and top.",
+   "ask": "How wide is the top prism?",
    "look_for": {
-    "right": "A: 3 × 4 × 5 = 60 cm³",
-    "mistake": "Finds A and stops."
+    "right": "2 m. A = 72, B = 24, total 96 m³.",
+    "mistake": "Uses width 4 m for the top: writes B = 48."
    }
   },
   {
    "n": 10,
-   "say": "Let's finish this one together.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many cubes are in A?",
    "look_for": {
-    "right": "A: 12 cubes",
-    "mistake": "Counts A and stops."
+    "right": "Majid: A: 12 cubes",
+    "mistake": "Noor: counts only the cubes at the front."
    }
   },
   {
    "n": 11,
    "say": "Let's finish this one together.",
-   "ask": "What are the sides of A and of B?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "A: 2 × 3 × 4 = 24 cm³",
-    "mistake": "Finds A and stops."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 12,
    "say": "Let's finish this one together.",
-   "ask": "What are the sides of A and of B?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "A: 5 × 3 × 2 = 30 cm³",
-    "mistake": "Finds A and stops."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -121,55 +121,55 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "How many cubes are in A, and how many in B?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "A: 8 cubes",
-    "mistake": "Counts A and stops."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What are the sides of A and of B?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "A: 2 × 2 × 3 = 12 cm³",
-    "mistake": "Finds A and stops."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What are the sides of A and of B?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "A: 4 × 2 × 1 = 8 cm³",
-    "mistake": "Finds A and stops."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "Where can you split it?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "A: 3 × 5 × 4 = 60 cm³",
-    "mistake": "Counts the shared part 2 times."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "Where can you split it?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "A: 5 × 4 × 2 = 40 m³",
-    "mistake": "Counts the shared part 2 times."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "How tall is the top prism?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "Bottom prism: 4 × 3 × 2 = 24 cm³",
-    "mistake": "Uses 5 cm as the height of the top prism."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Work on your own now.",
-   "ask": "What are the sides of A and of B?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "1: A: 3 × 2 × 4 = 24 cm³ · 2: A: 5 × 3 × 2 = 30 cm³",
-    "mistake": "Finds A and stops."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

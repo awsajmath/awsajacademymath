@@ -31,21 +31,22 @@
   "answer": "34 × 100 = 3,400."
  },
  "ido-1": {
-  "goal": "We find: 37 × 10.",
+  "goal": "We find: 9 × 10, 9 × 100 and 9 × 1,000.",
   "steps": [
-   "Write 37 in a place value chart: 3 tens and 7 ones.",
-   "× 10: every digit moves 1 place to the left.",
-   "3 tens become 3 hundreds. 7 ones become 7 tens.",
-   "Write 0 in the empty ones place.",
-   "So 37 × 10 = 370."
+   "Write 9 in the ones place.",
+   "× 10: the 9 moves 1 place left. Write 0 in the ones: 90.",
+   "× 100: the 9 moves 2 places left. Write two 0s: 900.",
+   "× 1,000: the 9 moves 3 places left. Write three 0s.",
+   "So 9 × 10 = 90, 9 × 100 = 900 and 9 × 1,000 = 9,000."
   ],
-  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 370 ÷ 10 = 37.",
+  "why": "Each place to the left is 10 times as much.",
   "say": [
-   "× 10: 1 place left.",
-   "Write 0 in the ones.",
-   "37 × 10 = 370."
+   "10: 1 place. 100: 2 places.",
+   "1,000: 3 places.",
+   "90, 900, 9,000."
   ],
-  "answer": "37 × 10 = 370."
+  "answer": "9 × 10 = 90. 9 × 100 = 900. 9 × 1,000 = 9,000.",
+  "pic": {"first": 1, "make": [["Put 9 one counters in the ones column.", {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 9}]}], ["× 10: exchange each one for a ten. The counters go 1 column left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 9}, {"T": 9}]}], ["× 100: exchange each one for a hundred. The counters go 2 columns left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 9}, {"H": 9}]}], ["× 1,000: exchange each one for a thousand. They go 3 columns left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 9}, {"Th": 9}]}]], "see": [["Write 9 in the chart. It is 9 ones.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["9"]}], ["× 10: the 9 moves 1 place left, to the tens.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["9", "9_"], "move": [0, 1]}], ["× 100: the 9 moves 2 places left, to the hundreds.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["9", "9__"], "move": [0, 1]}], ["× 1,000: the 9 moves 3 places left, to the thousands.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["9", "9___"], "move": [0, 1]}], ["So fill the empty places with 0. Write the 3 answers.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["× 10", "9?"], ["× 100", "9??"], ["× 1,000", "9???"]]}]], "write": [{"k": "pv", "cols": "TTh Th H T O", "rows": ["9"]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "9"], ["× 10", "90"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "9"], ["× 100", "900"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "9"], ["× 1,000", "9???"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["× 10", "90"], ["× 100", "900"], ["× 1,000", "9000"]]}]}
  },
  "wedo-0": {
   "goal": "We find: 145 × 10.",

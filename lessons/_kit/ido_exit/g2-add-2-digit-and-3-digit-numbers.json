@@ -1,0 +1,11 @@
+{
+ "id": "G2_Add_2digit_and_3digit_numbers",
+ "module": "g2_add_2digit_and_3digit_numbers",
+ "gap": "The Exit exchanges 10 tens for 1 hundred. I Do 2 only exchanges 10 ones for 1 ten.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-10"
+  ]
+ ]
+}

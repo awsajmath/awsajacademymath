@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Put 5 in place of s.",
-   "ask": "What is 8 × 5?",
+   "say": "QR 10 is paid 1 time. QR 3 is paid each visit.",
+   "ask": "What is the cost of 2 visits?",
    "look_for": {
-    "right": "40",
-    "mistake": "Writes 85: puts the 8 and the 5 side by side, not 8 × 5."
+    "right": "c = 3v + 10; QR 34",
+    "mistake": "Writes 13v: adds the 10 and the 3."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Put 6 in place of t.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 4 × 6?",
    "look_for": {
-    "right": "24 cm",
-    "mistake": "Writes 10: adds 4 + 6 instead of 4 × 6."
+    "right": "Aisha: 24 cm",
+    "mistake": "Jassim: adds 4 and 6."
    }
   },
   {
@@ -255,11 +255,11 @@
   },
   {
    "n": 29,
-   "say": "QR 10 is paid 1 time. QR 3 is paid each visit.",
-   "ask": "What is the cost of 2 visits?",
+   "say": "Put 5 in place of s.",
+   "ask": "What is 8 × 5?",
    "look_for": {
-    "right": "c = 3v + 10; QR 34",
-    "mistake": "Writes 13v: adds the 10 and the 3."
+    "right": "40",
+    "mistake": "Writes 85: puts the 8 and the 5 side by side, not 8 × 5."
    }
   }
  ]

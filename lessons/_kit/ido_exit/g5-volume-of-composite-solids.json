@@ -1,0 +1,91 @@
+{
+ "id": "G5_Volume_of_composite_solids",
+ "module": "g5_volume_of_composite_solids",
+ "gap": "Exit 2 and most ★★ You Dos show 1 gray solid that students must split. The I Dos and We Dos are already split into A and B.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Split the solid into 2 prisms. Find the volume.\", svg=with_sum(stack_solid((6, 4, 3), (6, 2, 2), unit=\"m\", split=False)[0], \"m³\"), work=\"\",\n a=\"A: 6 × 4 × 3 = 72 m³; B: 6 × 2 × 2 = 24 m³; Total: 96 m³\", notes=\"Draw a line where the step is. A is the bottom prism: 6 × 4 × 3 = 72. B is the top prism: 6 × 2 × 2 = 24. 72 + 24 = 96 m³.\")",
+   "g": {
+    "intro": "In this problem we split 1 solid into 2 prisms.",
+    "teach": "We cut where the shape changes: at the step. The 2 prisms do not overlap, so we add their volumes.",
+    "how": [
+     "Draw a line at the step. Write A (bottom) and B (top).",
+     "A: 6 × 4 × 3 = 72 m³.",
+     "B: 6 × 2 × 2 = 24 m³.",
+     "Add: 72 + 24 = 96 m³."
+    ],
+    "say": "I *split* the solid / into 2 prisms. / I find each volume and add. | A is [72]. B is [24]. / [72] + [24] = [96] cubic m.",
+    "tier": "Partly done: the split line is drawn, and A = 72 is written. Student finds B, then adds.",
+    "watch": "Using width 4 m for the top. Response: “Read the width on the top prism: 2 m.”",
+    "concrete": [
+     "Build A with linking cubes: 6 by 4, 3 layers. 72 cubes.",
+     "Build B in a new color: 6 by 2, 2 layers. 24 cubes.",
+     "Put B on the back of A. Take it off again: that is the split."
+    ],
+    "visual": [
+     "Sketch the solid. Draw the split line at the step.",
+     "Color A and B. Write 6 × 4 × 3 and 6 × 2 × 2."
+    ],
+    "words": "Where does the shape change? Cut there. Now we have 2 boxes.",
+    "best": [
+     {
+      "k": "volume",
+      "l": 6,
+      "w": 4,
+      "h": 3,
+      "unit": "m³",
+      "label": "Prism A: 6 by 4 by 3"
+     },
+     {
+      "k": "volume",
+      "l": 6,
+      "w": 2,
+      "h": 2,
+      "unit": "m³",
+      "label": "Prism B: 6 by 2 by 2"
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       72,
+       24
+      ],
+      "unit": "m³",
+      "answer": 96
+     }
+    ]
+   },
+   "g3": {
+    "say": "I cut the solid at the step. Now I have 2 prisms: bottom and top.",
+    "ask": "How wide is the top prism?",
+    "right": "2 m. A = 72, B = 24, total 96 m³.",
+    "mistake": "Uses width 4 m for the top: writes B = 48."
+   },
+   "steps": {
+    "goal": "We find: the volume of the solid.",
+    "steps": [
+     "Cut at the step: bottom prism A, top prism B.",
+     "A: 6 × 4 × 3 = 72 m³.",
+     "B: 6 × 2 × 2 = 24 m³.",
+     "A and B do not overlap. Add A and B: 72 + 24.",
+     "So 72 + 24 = 96. The volume is 96 m³."
+    ],
+    "why": "The 2 prisms do not overlap. The volume of the solid is A + B.",
+    "say": [
+     "I split the solid.",
+     "I find each volume.",
+     "72 + 24 = 96 m³."
+    ],
+    "answer": "A = 72 m³, B = 24 m³. Total = 96 m³."
+   },
+   "materials": "96 linking cubes in 2 colors",
+   "show": [
+    "72",
+    "24",
+    "96"
+   ]
+  }
+ }
+}

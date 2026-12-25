@@ -25,6 +25,7 @@
   "8927766966": "Give the fact: 4 + 3 = 7 is written. Student does 400 + ? = 700 only.",
   "85480165c7": "Partly done: boys = 500 is written. Student does 400 + 500.",
   "d0b2c17875": "Prerequisite first: 3 + 5 = 8. Then ask, is 5 a ten? What should it be?",
-  "ddea5eeb0d": "Prerequisite first: 4 and ? make 10. Then 40 and ? make 100."
+  "ddea5eeb0d": "Prerequisite first: 4 and ? make 10. Then 40 and ? make 100.",
+  "bb4623d582": "Pattern first: 3 + 1, 30 + 10, then 300 + 100. Ask, what do you notice?"
  }
 }

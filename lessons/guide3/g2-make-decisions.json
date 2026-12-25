@@ -9,7 +9,7 @@
   {"n": 7, "say": "Draw the bar: know the parts, add; know the whole, subtract.", "ask": "Do we add or subtract to find the whole in this bar?", "look_for": {"right": "Add: 45 and 32 are both parts, so we add.", "mistake": "Says subtract: sees a big and a small number and takes away."}},
   {"n": 8, "say": "67 and 28 are both parts, so I add.", "ask": "What is Rashid's total score?", "look_for": {"right": "Add: 67 + 28 = 95", "mistake": "Subtracting because 28 is smaller."}},
   {"n": 9, "say": "64 is the whole and 26 is a part, so I subtract.", "ask": "How many cookies are left?", "look_for": {"right": "Subtract: 64 − 26 = 38", "mistake": "Adding 64 + 26 = 90."}},
-  {"n": 10, "say": "Draw the bar and find out who has more.", "ask": "How much does Nouf have?", "look_for": {"right": "Subtract: 56 − 18 = 38 riyals", "mistake": "Writes 74: adds because of the word more."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How much does Nouf have?", "look_for": {"right": "Jassim: Subtract: 56 − 18 = 38 riyals", "mistake": "Amna: adds because of the word more."}},
   {"n": 11, "say": "Draw a quick bar for each story first.", "ask": "Do we add or subtract for the difference?", "look_for": {"right": "add · subtract · subtract", "mistake": "Circles + for C: thinks difference means add."}},
   {"n": 12, "say": "Look at what we know: the parts or the whole.", "ask": "How many boxes altogether?", "look_for": {"right": "Add: 81", "mistake": "Writes 65: adds 37 + 28 and forgets the 16."}},
   {"n": 13, "say": "Add 30, then take away 1.", "ask": "What is 62 + 29?", "look_for": {"right": "62 → 92 → 91. 62 + 29 = 91", "mistake": "Writes 93: adds 1 back instead of taking 1 away."}},

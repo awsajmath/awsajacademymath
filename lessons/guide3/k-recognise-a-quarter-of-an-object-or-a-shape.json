@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: whole, equal parts and fourth.", "ask": "What does “whole” mean?", "look_for": {"right": "Whole means all of it.", "mistake": "Thinks any 4 parts are fourths."}},
   {"n": 8, "say": "Let's check if the orange is in fourths.", "ask": "Is the orange split into fourths?", "look_for": {"right": "Yes. The whole is split into 4 equal parts.", "mistake": "Counts only 2 parts and says halves."}},
   {"n": 9, "say": "Let's check Ahmed.", "ask": "Is Ahmed right?", "look_for": {"right": "No. There are 4 parts, but they are not equal.", "mistake": "Says yes because there are 4 parts."}},
-  {"n": 10, "say": "Let's find the squares in fourths.", "ask": "Which squares are split into fourths?", "look_for": {"right": "A and C", "mistake": "Circles B: counts 2 parts as fourths."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which squares are split into fourths?", "look_for": {"right": "Yousef: A and C", "mistake": "Lulwa: counts 2 equal parts as fourths."}},
   {"n": 11, "say": "Let's find the circle in fourths.", "ask": "Which circle is split into fourths?", "look_for": {"right": "B", "mistake": "Circles A: sees 4 parts but they are not equal."}},
   {"n": 12, "say": "Let's check if one fourth is shaded.", "ask": "Is one fourth shaded?", "look_for": {"right": "Yes. 1 of 4 equal parts is shaded.", "mistake": "Circles No: thinks a fourth means 4 parts shaded."}},
   {"n": 13, "say": "Now try this one on your own.", "ask": "Which cake has 4 equal parts?", "look_for": {"right": "A", "mistake": "Picks a cake with parts that are not equal."}},

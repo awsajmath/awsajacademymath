@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Estimate first, then use a whole-number fact.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 2.4 × 0.2?",
    "look_for": {
-    "right": "0.4. 48. 0.48.",
-    "mistake": "Writes 4.8: puts 1 decimal place, not 2; the estimate 0.4 shows it is too big."
+    "right": "Amna: 0.4. 48. 0.48.",
+    "mistake": "Omar: writes 48 tenths, not 48 hundredths."
    }
   },
   {

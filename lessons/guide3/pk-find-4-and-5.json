@@ -9,7 +9,7 @@
   {"n": 7, "say": "The last number tells how many.", "ask": "What does the last number tell us?", "look_for": {"right": "It tells how many.", "mistake": "Counts again and again, and never says how many."}},
   {"n": 8, "say": "I touch each chick and count.", "ask": "How many chicks?", "look_for": {"right": "4 chicks.", "mistake": "Says 5: touches one chick twice."}},
   {"n": 9, "say": "Count the strawberries, then the dots.", "ask": "Are they the same amount?", "look_for": {"right": "5 strawberries and 5 dots: the same amount.", "mistake": "Thinks the strawberries are more because they look bigger."}},
-  {"n": 10, "say": "3 fish are counted, so we count on.", "ask": "How many fish?", "look_for": {"right": "5 fish.", "mistake": "Starts again at 1 and loses track."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many fish?", "look_for": {"right": "Dana: 5 fish.", "mistake": "Yousef: loses track and misses 1 fish."}},
   {"n": 11, "say": "Count each one, then match.", "ask": "How many pencils are in the pot?", "look_for": {"right": "The dots go to 5; the pencil pot goes to 4.", "mistake": "Matches the big pot to 5 because it is big."}},
   {"n": 12, "say": "Count each card.", "ask": "Does this card show 4 or 5?", "look_for": {"right": "4: the cars and the frogs; 5: the birds and the bees.", "mistake": "Guesses from a quick look and does not count."}},
   {"n": 13, "say": "Count the pencils and say it all.", "ask": "How many pencils?", "look_for": {"right": "There are 5 pencils.", "mistake": "Says only 5 and not what was counted."}},

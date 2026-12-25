@@ -8,8 +8,8 @@
   {"n": 6, "say": "Let's check our answers.", "ask": "Are the 2 ribbons the same?", "look_for": {"right": "5: a circle at each end · 6: yes (thumb up): the 2 ribbons are the same", "mistake": "Circles no: the ribbons start in different places."}},
   {"n": 7, "say": "Look from one end to the other end.", "ask": "What is length?", "look_for": {"right": "How long it is, from end to end.", "mistake": "Looks at how fat it is, not end to end."}},
   {"n": 8, "say": "I run a finger along each one.", "ask": "Which object is long?", "look_for": {"right": "The ruler is long.", "mistake": "Picks the feather because it is soft and big."}},
-  {"n": 9, "say": "I look from end to end.", "ask": "Which object is long?", "look_for": {"right": "The stick is long.", "mistake": "Circles the clip: picks the top one, not the long one."}},
-  {"n": 10, "say": "Look at the stick and the ribbon.", "ask": "Which object is short?", "look_for": {"right": "The ribbon is short. The stick is long.", "mistake": "Circles the stick: thinks the wide ribbon is longer."}},
+  {"n": 9, "say": "Short is a little from end to end.", "ask": "Which one is short?", "look_for": {"right": "The crayon is short.", "mistake": "Circles the pencil: thinks the thick crayon is long."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which object is short?", "look_for": {"right": "Amna: The ribbon is short. The stick is long.", "mistake": "Khalid: looks at how wide, not how long."}},
   {"n": 11, "say": "Look at the clip and the pencil.", "ask": "Which object is short?", "look_for": {"right": "The clip is short. The pencil is long.", "mistake": "Circles the pencil: mixes up long and short."}},
   {"n": 12, "say": "Hold the straw.", "ask": "Long or short?", "look_for": {"right": "The straw goes in the long box.", "mistake": "Puts the straw in short because it is thin."}},
   {"n": 13, "say": "Hold the key.", "ask": "Long or short?", "look_for": {"right": "The key goes in the short box.", "mistake": "Puts the key in long: puts every object in one box."}},
@@ -17,6 +17,6 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "Is the train long or short?", "look_for": {"right": "the train to long", "mistake": "Mixes up long and short."}},
   {"n": 16, "say": "Let's check our answers.", "ask": "Where does the key go?", "look_for": {"right": "1: the snake · 2: the train to long; the key to short", "mistake": "Matches the key to long."}},
   {"n": 17, "say": "Point to the long one, then the short one.", "ask": "Which one is long?", "look_for": {"right": "The scarf is long. The clip is short.", "mistake": "Swaps long and short."}},
-  {"n": 18, "say": "Short is a little from end to end.", "ask": "Which one is short?", "look_for": {"right": "The crayon is short.", "mistake": "Circles the pencil: thinks the thick crayon is long."}},
+  {"n": 18, "say": "I look from end to end.", "ask": "Which object is long?", "look_for": {"right": "The stick is long.", "mistake": "Circles the clip: picks the top one, not the long one."}},
   {"n": 19, "say": "Draw a long worm and a short worm.", "ask": "Which worm is long?", "look_for": {"right": "One long worm and one short worm drawn.", "mistake": "Draws 2 worms the same length."}}
  ]}

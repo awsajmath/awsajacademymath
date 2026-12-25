@@ -84,20 +84,20 @@
   },
   {
    "n": 10,
-   "say": "Each arc of the rainbow joins a factor pair of 18.",
-   "ask": "How many arcs are there?",
+   "say": "I follow the arc from 2. To find the first number in a division, I multiply.",
+   "ask": "What is 3 × 6?",
    "look_for": {
-    "right": "3 factor pairs and 6 factors",
-    "mistake": "Says 6 pairs: counts factors, not pairs."
+    "right": "9 and 18",
+    "mistake": "Writes 2 for ? ÷ 6 = 3: divides 6 by 3 and does not multiply."
    }
   },
   {
    "n": 11,
-   "say": "Write the factor pairs of 10 from the arrays.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is 5 × 2 a new pair?",
    "look_for": {
-    "right": "1 × 10 and 2 × 5",
-    "mistake": "Adds 5 × 2 as a new pair."
+    "right": "Reem: 1 × 10 and 2 × 5",
+    "mistake": "Nasser: counts 5 × 2 as a new pair."
    }
   },
   {

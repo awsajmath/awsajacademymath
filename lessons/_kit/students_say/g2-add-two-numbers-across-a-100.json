@@ -31,6 +31,7 @@
   "855cae4319": "5 + 6 = [11]: I exchange. / 4 + 5 + 1 = [10]: / I *exchange again*. | 245 + 356 = [601]. / It is [false].",
   "dccbb95db5": "4 tens + 7 tens / = 11 tens. / I *add the new hundred*. | 3 + 2 + 1 = [6]. / 348 + 271 = [619], not 519. / I circle [No].",
   "ad575ff8b9": "I work back / from the answer. / 13 tens: I *exchange*. | 3 + [6] = 9. / [4] + 9 = 13. / 543 + 296 = 839.",
-  "e99142ff53": "8 + 6 = 14: I exchange. / 5 + 7 + 1 = 13: / I *exchange again*. | 458 + 376 = [834]. / I made [2] exchanges."
+  "e99142ff53": "8 + 6 = 14: I exchange. / 5 + 7 + 1 = 13: / I *exchange again*. | 458 + 376 = [834]. / I made [2] exchanges.",
+  "4ba705254f": "5 tens + 6 tens / = 11 tens. / I *exchange* 10 tens for 1 hundred. | 254 + 162 = [416]."
  }
 }

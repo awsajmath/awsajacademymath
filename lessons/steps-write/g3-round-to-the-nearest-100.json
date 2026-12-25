@@ -36,22 +36,22 @@
   "answer": "270 rounds to 300."
  },
  "ido-2": {
-  "goal": "We find: 138 rounded to the nearest 100.",
+  "goal": "We find: 36 and 350 rounded to the nearest 100.",
   "steps": [
-   "Circle the hundreds digit: 1.",
-   "Underline its neighbor: 3. The neighbor decides.",
-   "Look at 3. Is it 4 or less, or 5 or more? || 3 is 4 or less. Let it rest.",
-   "The hundreds digit stays the same: 1.",
-   "Every digit to the right of the hundreds becomes 0.",
-   "So 138 rounds to 100."
+   "36 is between 0 and 100. Halfway is 50.",
+   "36 is before halfway. It is closer to 0.",
+   "350 is between 300 and 400. It is exactly halfway.",
+   "Halfway goes to the next hundred: 400.",
+   "So 36 rounds to 0 and 350 rounds to 400."
   ],
-  "why": "138 is before halfway, 150, so it is closer to 100.",
+  "why": "36 is 36 away from 0 and 64 away from 100. A number that is halfway always goes to the next hundred.",
   "say": [
-   "3 is 4 or less.",
-   "Let it rest.",
-   "138 rounds to 100."
+   "36 is before halfway: 0.",
+   "350 is halfway.",
+   "Halfway goes to the next hundred."
   ],
-  "answer": "138 rounds to 100."
+  "answer": "36 rounds to 0. 350 rounds to 400.",
+  "keep": [{"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100], "half": 50, "pts": [[36, "36", "r"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100], "half": 50, "pts": [[36, "36", "r"]], "jumps": [[36, 0, ""]], "ring": [0]}, {"k": "line", "lo": 300, "hi": 400, "step": 10, "lab": [300, 400], "half": 350, "pts": [[350, "350", "r"]]}, {"k": "line", "lo": 300, "hi": 400, "step": 10, "lab": [300, 400], "half": 350, "pts": [[350, "350", "r"]], "jumps": [[350, 400, ""]], "ring": [400]}, [{"k": "gk", "p": [["eq", "36 → {b:0}", 36], ["eq", "350 → {b:400}", 36]]}]]
  },
  "wedo-0": {
   "goal": "We find: 460 rounded to the nearest 100.",

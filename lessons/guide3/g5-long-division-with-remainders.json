@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Use the multiples of 14.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 764 ÷ 14?",
    "look_for": {
-    "right": "54 r 8",
-    "mistake": "Writes 53 r 22: stops at 14 × 53 = 742, but 22 is more than 14."
+    "right": "Yousef: 54 r 8",
+    "mistake": "Aisha: stops too soon: 22 is more than 14."
    }
   },
   {

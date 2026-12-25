@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Take away the 4 loose counters first.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 16 − 4?",
    "look_for": {
-    "right": "12; 6",
-    "mistake": "Writing y = 8: halves 16 first."
+    "right": "Dana: 12; 6",
+    "mistake": "Talal: halves 16 before taking away 4."
    }
   },
   {

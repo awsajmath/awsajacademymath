@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count the color groups.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many groups of 0.12 are in 0.48?",
    "look_for": {
-    "right": "4",
-    "mistake": "Writes 0.04: finds 48 ÷ 12 = 4 but keeps it as hundredths."
+    "right": "Majid: 4",
+    "mistake": "Mariam: writes the number of groups as hundredths."
    }
   },
   {

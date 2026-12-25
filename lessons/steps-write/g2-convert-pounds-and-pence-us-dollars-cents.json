@@ -130,19 +130,23 @@
   "fill": ["72", "1", "72"]
  },
  "ido-1": {
-  "goal": "We find: QR 1 and 65 dh in dirhams.",
+  "goal": "We find: QR 1 and 38 dh in dh. Then 273 dh in QR and dh.",
   "steps": [
-   "Start with the riyal: QR 1 is 100 dh.",
-   "Add the dirhams: 100 + 65 = 165.",
-   "So QR 1 and 65 dh = 165 dh."
+   "QR 1 is 100 dh. Add 38 dh.",
+   "100 + 38 = 138, so it is 138 dh.",
+   "273 dh has 2 hundreds. Each 100 dh is QR 1.",
+   "2 hundreds make QR 2. 73 dh are left.",
+   "So 273 dh = QR 2 and 73 dh."
   ],
-  "why": "Each riyal is 100 dirhams: 1 × 100 = 100, and 65 more is 165.",
+  "why": "100 dh is the same money as QR 1. Check: 200 + 73 = 273.",
   "say": [
    "QR 1 is 100 dh.",
-   "There are 65 dh more.",
-   "Add 65: 165 dh."
+   "2 hundreds make QR 2.",
+   "273 dh is QR 2 and 73 dh."
   ],
-  "answer": "QR 1 and 65 dh = 165 dh."
+  "answer": "QR 1 and 38 dh = 138 dh. 273 dh = QR 2 and 73 dh.",
+  "keep": [{"k": "bar", "rows": [{"top": "QR 1 and 38 dh = ? dh", "parts": [[100, "100 dh", "g"], [50, "38 dh", "y"]]}]}, {"k": "eq", "rows": ["100 + 38 = 138", "QR 1 and 38 dh = 138 dh"]}, {"k": "bar", "rows": [{"top": "273 dh", "parts": [[100, "100 dh", "g"], [100, "100 dh", "g"], [73, "73 dh", "y"]]}]}, {"k": "bar", "rows": [{"top": "273 dh", "parts": [[100, "QR 1", "g"], [100, "QR 1", "g"], [73, "73 dh", "y"]]}]}, {"k": "eq", "rows": ["273 dh = QR 2 and 73 dh"]}],
+  "pic": {"first": true, "make": [["Put 2 hundreds, 7 tens and 3 ones on a chart. This is 273 dh.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 7, "O": 3}]}], ["Exchange each 100 dh for a QR 1 note. 73 dh are left in coins.", {"k": "money", "items": ["QR 1", "QR 1", "50 dh", "10 dh", "10 dh", "1 dh", "1 dh", "1 dh"]}]], "see": [["Draw a bar for QR 1 and 38 dh. How many dirhams is it?", {"k": "bar", "rows": [{"top": "? dh", "parts": [[100, "QR 1 = 100 dh", "g"], [60, "38 dh", "y"]]}]}], ["Draw a bar for 273 dh. Mark each 100 dh.", {"k": "bar", "rows": [{"top": "273 dh", "parts": [[100, "100 dh", "g"], [100, "100 dh", "g"], [73, "73 dh", "y"]]}]}], ["So each 100 dh is QR 1. What is left stays dirhams.", {"k": "bar", "rows": [{"top": "273 dh", "parts": [[100, "QR ?", "g"], [100, "QR ?", "g"], [73, "? dh", "y"]]}]}]]}
  },
  "wedo-1": {
   "goal": "We find: QR 3 and 7 dh in dirhams.",
