@@ -14,11 +14,13 @@ player then showed the slide's own tools). It goes between pre and post, which s
     python3 best_fixes_smd.py --check [slug]    # count what would change
 
 render_site.render(L) calls apply_lesson(L, slug) after best_fixes and best_topup, so a re-render keeps the changes."""
-import os, sys, json, html as H
+import os, re, sys, json, html as H
 KIT = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.abspath(os.path.join(KIT, '..'))
 sys.path.insert(0, KIT)
-from best_topup import GB_RAW, GB_ESC, _div
+from best_topup import GB_RAW, _div
+# a row inside a JSON string of a built page: some pages close their tags as </div>, others as <\\/div>
+GB_ESC = re.compile(r'<div class=\\"gbest\\"(?:(?!><\\?/div>).)*?data-best=\\"((?:[^"\\]|\\[^"])*)\\"(?:(?!><\\?/div>).)*?><\\?/div>')
 _FIX = {}
 
 
@@ -87,7 +89,9 @@ def _pass(text, F, esc):
                     else: del new[j]
             if k and new:
                 n[0] += 1; hit.add(i); d = _div(new)
-                return json.dumps(d, ensure_ascii=False)[1:-1] if esc else d
+                if not esc: return d
+                d = json.dumps(d, ensure_ascii=False)[1:-1]
+                return d.replace('</', '<\\/') if m.group(0).endswith('<\\/div>') else d
         return m.group(0)
     return (GB_ESC if esc else GB_RAW).sub(rep, text), n[0], [F[i]['q'] for i in range(len(F)) if i not in hit]
 

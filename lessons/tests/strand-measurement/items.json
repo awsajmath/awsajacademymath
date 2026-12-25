@@ -455,7 +455,7 @@
        ],
        "prompt": "Find the area of the shaded rectangle.",
        "form_prompt": "Find the area of the shaded rectangle.",
-       "help": "Each square is 1 square centimeter. What is the area of the shaded rectangle?",
+       "help": "The rectangle is 5 centimeters long and 4 centimeters wide. What is its area?",
        "kind": "measure",
        "choices": [],
        "answer": "20 cm²",
@@ -472,7 +472,7 @@
         "twenty",
         "twenty square centimeters"
        ],
-       "read_aloud": "Each square is 1 square centimeter. What is the area of the shaded rectangle?",
+       "read_aloud": "The rectangle is 5 centimeters long and 4 centimeters wide. What is its area?",
        "picture": "A grid of 1 cm squares with a shaded rectangle 5 squares long and 4 squares wide",
        "image": "/lessons/tests/strand-measurement/paper/MEA-G4-A1.png",
        "source_lesson": "g4-area-of-rectangles"
@@ -485,7 +485,7 @@
        ],
        "prompt": "Convert 3 kg 450 g to grams.",
        "form_prompt": "Convert 3 kg 450 g to grams.",
-       "help": "1 kilogram is 1,000 grams. Write 3 kilograms 450 grams in grams.",
+       "help": "Write 3 kilograms 450 grams in grams.",
        "kind": "measure",
        "choices": [],
        "answer": "3,450 g",
@@ -501,7 +501,7 @@
         "three thousand four hundred fifty",
         "three thousand four hundred fifty grams"
        ],
-       "read_aloud": "1 kilogram is 1,000 grams. Write 3 kilograms 450 grams in grams.",
+       "read_aloud": "Write 3 kilograms 450 grams in grams.",
        "picture": "A bar split into 4 parts: 1,000 g, 1,000 g, 1,000 g and 450 g, with the whole labeled 3 kg 450 g",
        "image": "/lessons/tests/strand-measurement/paper/MEA-G4-A2.png",
        "source_lesson": "g4-kilograms-and-kilometres"
@@ -609,7 +609,7 @@
        ],
        "prompt": "Convert 3,600 m to kilometers.",
        "form_prompt": "Convert 3,600 m to kilometers.",
-       "help": "1 kilometer is 1,000 meters. Write 3,600 meters in kilometers.",
+       "help": "Write 3,600 meters in kilometers.",
        "kind": "measure",
        "choices": [],
        "answer": "3.6 km",
@@ -623,7 +623,7 @@
         "3 and 6 tenths km",
         "three and six tenths kilometers"
        ],
-       "read_aloud": "1 kilometer is 1,000 meters. Write 3,600 meters in kilometers.",
+       "read_aloud": "Write 3,600 meters in kilometers.",
        "picture": "A conversion ladder: km, m, cm, mm from top to bottom, with × 1,000, × 100, × 10 going down and ÷ going up",
        "image": "/lessons/tests/strand-measurement/paper/MEA-G5-A3.png",
        "source_lesson": "g5-convert-metric-measures"
@@ -1060,7 +1060,7 @@
        ],
        "prompt": "Find the area of the shaded rectangle.",
        "form_prompt": "Find the area of the shaded rectangle.",
-       "help": "Each square is 1 square centimeter. What is the area of the shaded rectangle?",
+       "help": "The rectangle is 7 centimeters long and 3 centimeters wide. What is its area?",
        "kind": "measure",
        "choices": [],
        "answer": "21 cm²",
@@ -1078,7 +1078,7 @@
         "twenty one",
         "twenty-one square centimeters"
        ],
-       "read_aloud": "Each square is 1 square centimeter. What is the area of the shaded rectangle?",
+       "read_aloud": "The rectangle is 7 centimeters long and 3 centimeters wide. What is its area?",
        "picture": "A grid of 1 cm squares with a shaded rectangle 7 squares long and 3 squares wide",
        "image": "/lessons/tests/strand-measurement/paper/MEA-G4-B1.png",
        "source_lesson": "g4-area-of-rectangles"
@@ -1091,7 +1091,7 @@
        ],
        "prompt": "Convert 2 L 650 mL to milliliters.",
        "form_prompt": "Convert 2 L 650 mL to milliliters.",
-       "help": "1 liter is 1,000 milliliters. Write 2 liters 650 milliliters in milliliters.",
+       "help": "Write 2 liters 650 milliliters in milliliters.",
        "kind": "measure",
        "choices": [],
        "answer": "2,650 mL",
@@ -1109,7 +1109,7 @@
         "two thousand six hundred fifty",
         "two thousand six hundred fifty milliliters"
        ],
-       "read_aloud": "1 liter is 1,000 milliliters. Write 2 liters 650 milliliters in milliliters.",
+       "read_aloud": "Write 2 liters 650 milliliters in milliliters.",
        "picture": "A bar split into 3 parts: 1,000 mL, 1,000 mL and 650 mL, with the whole labeled 2 L 650 mL",
        "image": "/lessons/tests/strand-measurement/paper/MEA-G4-B2.png",
        "source_lesson": "g4-millimetres-and-millilitres"
@@ -1217,7 +1217,7 @@
        ],
        "prompt": "Convert 5,200 m to kilometers.",
        "form_prompt": "Convert 5,200 m to kilometers.",
-       "help": "1 kilometer is 1,000 meters. Write 5,200 meters in kilometers.",
+       "help": "Write 5,200 meters in kilometers.",
        "kind": "measure",
        "choices": [],
        "answer": "5.2 km",
@@ -1231,7 +1231,7 @@
         "5 and 2 tenths km",
         "five and two tenths kilometers"
        ],
-       "read_aloud": "1 kilometer is 1,000 meters. Write 5,200 meters in kilometers.",
+       "read_aloud": "Write 5,200 meters in kilometers.",
        "picture": "A conversion ladder: km, m, cm, mm from top to bottom, with × 1,000, × 100, × 10 going down and ÷ going up",
        "image": "/lessons/tests/strand-measurement/paper/MEA-G5-B3.png",
        "source_lesson": "g5-convert-metric-measures"

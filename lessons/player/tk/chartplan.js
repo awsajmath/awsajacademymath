@@ -304,7 +304,7 @@
     const isM = /\bis (\d+) (?:a multiple of|divisible by) (\d+)|\bis (\d+) in the (\d+)(?:s| times[- ]table)/i.exec(t); if (isM) return isMult(X, +(isM[1] || isM[3]), +(isM[2] || isM[4]));
     const s = asked(P, '+-'); if (s) { const p = addSub(X, s); if (p) return p; }
     const mr = /\b(\d+) (more|less) than (\d+)/i.exec(t); if (mr) { const p = moreLess(X, +mr[3], (/more/i.test(mr[2]) ? 1 : -1) * +mr[1]); if (p) return p; }
-    const nx = /\b(?:comes? |is |number )?(?:just |right )?(after|before) (\d+)\b/i.exec(t); if (nx && !/between/i.test(t) && (!P.ans.length || P.ans.length === 1)) { const p = moreLess(X, +nx[2], /after/i.test(nx[1]) ? 1 : -1, nx[1].toLowerCase()); if (p) return p; }
+    const nx = /\b(?:comes? |is |number )?(?:just |right )?(after|before) (\d+)\b/i.exec(t); if (nx && !/between/i.test(t) && (!P.ans.length || P.ans.length === 1)) { const p = moreLess(X, +nx[2], (/after/i.test(nx[1]) ? 1 : -1) * stepOf(t), nx[1].toLowerCase()); if (p) return p; }
     const ns = /you say the next number\D*(\d+)/i.exec(t); if (ns) { const p = moreLess(X, +ns[1], 1, 'after'); if (p) return p; }
     const cp = bigger(X) || place(X); if (cp) return cp;
     const oe = oddEven(X); if (oe) return oe;
@@ -330,8 +330,15 @@
     return { kind: up ? 'sub' : 'add', eq, steps };
   }
   // 10 more than 34, 1 less than 50, the number after 29
+  // Count in 5s. What comes after 20? the step is the count's own step, not 1
+  const stepOf = t => { const m = /\bcount(?:ing)?(?: on| up| back)? in (\d+)s\b|\bmultiples? of (\d+)\b/i.exec(t); return m ? +(m[1] || m[2]) : 1; };
   function moreLess(X, a, d, w) {
-    const { P, on, base, crop, jump } = X, r = a + d, n = Math.abs(d); if (!on(a) || !on(r) || ![1, 10].includes(n) || P.ans.length && !P.ans.includes(r)) return null;
+    const { P, on, base, crop, jump } = X, r = a + d, n = Math.abs(d); if (!on(a) || !on(r) || (![1, 10].includes(n) && !(w && n > 1 && n < 10)) || P.ans.length && !P.ans.includes(r)) return null;
+    const by = n > 1 && n < 10 && Array.from({ length: n }, (_, i) => a + (i + 1) * Math.sign(d));
+    if (by) { const fit = crop([a, r]), far = Math.floor((a - X.lo) / 10) !== Math.floor((r - X.lo) / 10); return { kind: 'next', eq: done => `<span class="eq-op">In ${n}s, just ${w}</span>${E.g(a)}<span class="eq-op">:</span>${E.a(r, done)}`, steps: [
+      { say: `Find ${Y(a)}. We count in ${n}s.`, run: S => { base(S); fit(S); S.sh[a] = C.y; S.hid = (S.hid || []).filter(v => v !== r).concat([r]); S.rev['q' + r] = false; }, anim: chipsIn([a]) },
+      { say: `Count ${n} squares ${d > 0 ? 'on' : 'back'}: ${O(n > 2 ? by.slice(0, -1).join(', ') + ', …' : by[0] + ', …')}`, run: S => { if (!far) jump(S, a, r); }, anim: far ? chipsIn([a]) : hopsH([0]) },
+      { say: `We land on ${A(r)}.<br>So ${A(r)} comes ${w} ${a} when we count in ${n}s.` + E.end(`Each number is ${n} ${d > 0 ? 'more' : 'less'}.`, `${E.b(n)} ${d > 0 ? 'more' : 'less'} than ${E.b(a)} is ${E.b(r)}.`), run: S => { S.sh[r] = C.a; S.rev['q' + r] = true; }, anim: chipsIn([r]) }] }; }
     const mw = `${n} ${d > 0 ? 'more' : 'less'}`, fit = crop([a, r]), edge = n === 1 && Math.floor((a - X.lo) / 10) !== Math.floor((r - X.lo) / 10);
     return { kind: w ? 'next' : 'more', eq: done => `${w ? `<span class="eq-op">Just ${w}</span>` : `<span class="eq-op">${mw} than</span>`}${E.g(a)}<span class="eq-op">:</span>${E.a(r, done)}`, steps: [
       { say: `Find ${Y(a)}.`, run: S => { base(S); fit(S); S.sh[a] = C.y; S.hid = (S.hid || []).filter(v => v !== r).concat([r]); S.rev['q' + r] = false; }, anim: chipsIn([a]) },

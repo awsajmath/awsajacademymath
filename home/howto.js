@@ -41,7 +41,7 @@
         ['Domain assessment', 'At the end of the domain. Version A for everyone, Version B to retake.']],
       next: 'Print the paper for your Upcoming assessment, or show it on the board.' },
     'assess-strand': { title: 'Assessments for one strand', sub: 'Intervention pathway',
-      steps: [['Strand assessment', 'Required: before the strand is first taught (often day 1 of a domain), Form A or Form B. It shows which step each student starts on. The domain assessment at the end is required too; the rest are suggested.'],
+      steps: [['Strand assessment', 'Required: before the strand is first taught (often day 1 of a domain), Form A or Form B. It shows which step each student starts on. At the end of the domain, the strand retest (Form B) and the grade level domain assessment are both required. The rest are suggested.'],
         ['Step check Before', 'On the first day of a grade step.'],
         ['Pathway quiz', 'On each review day. It helps you catch gaps early.'],
         ['After A and After B', 'After A on the last day. After B only for students who missed skills.'],
@@ -57,7 +57,7 @@
     strand: { title: 'The strand page', sub: 'Intervention pathway',
       steps: [['Strand assessment', 'Required: before the strand is first taught (often day 1 of a domain), Form A or Form B.'], ['Starting grade', 'Pick the grade where the group starts in 1 Grade.'],
         ['Step check Before', 'On the first day.'], ['The lessons', 'Pick a unit in 2 Unit, then teach its lessons in order. Press a lesson\u2019s name to fold it to one line. The Short path has the key lessons only.'],
-        ['Step check After', 'At the end of each grade step, then keep going up. Stop when the grade level group finishes its domain, then retake the strand assessment. If every group is on Intervention, stop when the pathway schedule ends.']],
+        ['Step check After', 'At the end of each grade step, then keep going up. Stop when the grade level group finishes its domain, then give the strand retest (Form B) and the domain assessment. If every group is on Intervention, stop when the pathway schedule ends.']],
       next: 'Intervention is for students more than 2 years behind AND who cannot access the grade level curriculum.' },
     nf: { title: 'Number Fluency', sub: '2 minutes a day',
       steps: [['Grade and level', 'Pick the class\u2019s grade and level at the top. It is kept on this device only.'],
@@ -110,7 +110,7 @@
   const FOOT = { howto: 'How we teach: the teaching routines behind every lesson.', ccss: 'Common Core coverage: which lessons teach each standard.',
     fluency: 'Fluency Up!: Fluency Bee and the Fluency Boost decks, with slides, worksheets and answers.', boost: 'Power Up!: Flashback 4 decks, reasoning banks and stretch sheets for every block.',
     assess: 'Assessments: every assessment, by pathway.', track: 'My Teaching: your groups, week by week.' };
-  const FORM = { 'Form A': 'Form A: one of two matching forms. Give either one.', 'Form B': 'Form B: the second form. Use it for a retake or a second group.',
+  const FORM = { 'Form A': 'Form A: one of two matching forms. Give either one.', 'Form B': 'Form B: the second form. Use it for the strand retest at the end of the domain.',
     Pre: 'Pre: give it on the unit\u2019s first day.', Post: 'Post: give it on the unit\u2019s last day.', 'Version A': 'Version A: for everyone, at the end of the domain.',
     'Version B': 'Version B: a retake for students who need one.', 'One form': 'One form: this assessment has one form.' };
   const LOOK = { light: 'Light: the usual look.', dark: 'Dark: a dark screen, easier on the eyes in a dim room.', lavender: 'Soft lavender: a calm, low-glare look.' };

@@ -50,7 +50,7 @@ async function tour(p, L, btn, minFound) {
   await tour(p, 'Number Fluency', '[data-do=how]', 5);
   await p.goto(B + 'guides.html#assess'); await p.waitForTimeout(800);
   ok((await p.$$('.awg-row')).length === 6, 'Guides page: 6 steps at once');
-  ok((await p.$$('.awg-row h2 .awg-rq.req')).length === 2, 'assessments guide: 2 required (strand at the start, domain at the end)');
+  ok((await p.$$('.awg-row h2 .awg-rq.req')).length === 3, 'assessments guide: 3 required (strand at the start, strand retest for Intervention groups and domain at the end)');
   await p.goto(B + 'guides.html?print=all'); await p.waitForTimeout(800);
   ok((await p.$$('.awg-land')).length === 3 && (await p.$$('.awg-port')).length === 3, 'print: a poster and a checklist for each guide');
   ok(!errs.length, 'no page errors ' + errs.join(' | '));

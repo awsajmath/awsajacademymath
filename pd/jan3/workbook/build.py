@@ -161,7 +161,7 @@ page(head('Part 2 · Pathways', 'Two pathways',
      '<h2 style="margin-top:0"><span class="sq">B</span>Intervention pathway</h2>' +
      shotp('v2-home-start.png', (45, 436, 612, 562), [(5, 214, 496)]) +
      onscreen([(5, '8 strands', 'Counting and Place Value to Operations and Algebra. Each one has steps from PK4 to Grade 5, a short path and a full path.')]) +
-     '<p>The strand assessment shows each student\'s starting grade. An Intervention group is taught until the grade level group finishes its domain. Then everyone retakes the strand assessment.</p></div></div>' +
+     '<p>The strand assessment shows each student\'s starting grade. An Intervention group is taught until the grade level group finishes its domain. Then it takes both tests: the strand retest (Form B) and the domain assessment.</p></div></div>' +
      why('Students who need more time get the same domain, with fewer new lessons.') + TRIED +
      find(2, 'Find it race. Find the Intervention pathway. Find the Fractions strand. How many lessons are in its short path?', 'RACE · 2 MIN'), 'p2')
 
@@ -201,16 +201,16 @@ page(head('Part 3 · Assessments', 'When to <i>assess</i>',
      '<div><div class="lab" style="margin-top:0">The strand assessment</div><ul>'
      '<li>One strand, PK4 to Grade 5 on one paper: 3 questions for each grade.</li>'
      '<li><b>Required</b> before a strand is first taught (often day 1 of a domain).</li>'
-     '<li>Again after the domain assessment if you want (suggested).</li>'
+     '<li><b>Intervention groups:</b> Form B again, the day before the domain assessment (required).</li>'
      '<li>The result, with your class dynamics, helps you make groups.</li></ul>'
      '<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px">'
-     '<div class="gsec" style="margin:0;border-color:var(--ink);background:#FBF7EF"><h3>' + rq(True) + 'Two each domain</h3><p style="margin:0">The <b>strand assessment</b> before a strand is first taught. The <b>domain assessment</b> at the end of each domain.</p></div>'
-     '<div class="gsec" style="margin:0"><h3>' + rq(False) + 'Use what helps</h3><p style="margin:0">Unit pre and post assessments, weekly quizzes, the strand assessment again, step checks. Skip any of them.</p></div></div>'
+     '<div class="gsec" style="margin:0;border-color:var(--ink);background:#FBF7EF"><h3>' + rq(True) + 'Two each domain</h3><p style="margin:0">The <b>strand assessment</b> before a strand is first taught. The <b>domain assessment</b> at the end of each domain. <b>Intervention groups</b> also take the strand retest (Form B) then.</p></div>'
+     '<div class="gsec" style="margin:0"><h3>' + rq(False) + 'Use what helps</h3><p style="margin:0">Unit pre and post assessments, weekly quizzes, step checks. Skip any of them.</p></div></div>'
      '<p style="margin-top:5px"><b>Every assessment has its own day.</b> It does not count as a lesson day.</p></div></div>'
      f'<div class="thumbs" style="margin-top:6px">{th}</div>'
      '<div style="display:grid;grid-template-columns:76mm 1fr;gap:12px;margin-top:6px;align-items:start">' +
      shotp('v2-assess.png', (305, 262, 1265, 830), [(1, 325, 294), (2, 325, 347), (3, 325, 405), (4, 325, 702)]) +
-     '<div>' + onscreen([(1, 'Rule', 'Required: the strand assessment and the domain assessment.'),
+     '<div>' + onscreen([(1, 'Rule', 'Required: the strand assessment and the domain assessment. Intervention groups: the strand retest too.'),
                          (2, 'Assessment names', 'Every name on one list.'),
                          (3, 'One page per grade', 'Every grade level assessment, in order.'),
                          (4, 'One page per strand', 'Below: the Intervention pathway.')]) +
@@ -352,7 +352,7 @@ mvc = ''.join(f'<div class="card"><h4 style="display:flex;gap:6px;align-items:ce
 page(head('Part 7 · Groups and My Teaching', 'Moving through units, <i>running groups</i>',
           'The same six steps for every unit. Then three ways to run a lesson.') +
      f'<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">{mvc}</div>'
-     '<div class="msg" style="margin-top:8px"><b>Intervention groups.</b> Teach the lessons in order. Teach until the grade level group finishes its domain, then everyone retakes the strand assessment. All groups on Intervention? Follow that strand\'s Intervention schedule.</div>'
+     '<div class="msg" style="margin-top:8px"><b>Intervention groups.</b> Teach the lessons in order. Teach until the grade level group finishes its domain, then give both tests: the strand retest (Form B) and the domain assessment. All groups on Intervention? Follow that strand\'s Intervention schedule.</div>'
      '<h2 style="margin-top:10px"><span class="sq">R</span>Running groups: three ways</h2>'
      '<div class="cols3">'
      '<div class="gsec" style="margin:0"><h3>' + m(1) + 'Whole class</h3><p style="margin:0">The full lesson, everyone together. The instructional assistant sits with students who need it, with Concrete tools.</p></div>'
