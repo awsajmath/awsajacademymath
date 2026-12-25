@@ -59,7 +59,8 @@
    "7 × 4 ÷ 2 = 14.",
    "Khadija is not right."
   ],
-  "answer": "No. The area is 14 square cm."
+  "answer": "No. The area is 14 square cm.",
+  "pic": {"fp": "qn8mn4", "first": true, "make": [["Draw the triangle on squared paper: base 7 cm, height 4 cm.", {"k": "own", "marks": [], "crop": [0, 0, 380, 262]}], ["Put the corner of a card on the base. Where is the right angle?", {"k": "own", "marks": [["ring", 230, 146, 32, 32]], "crop": [0, 0, 380, 262]}], ["Slide the card to the top corner. Which number is the height?", {"k": "own", "marks": [["ring", 230, 146, 32, 32], ["line", 238, 42, 238, 170, "r"]], "crop": [0, 0, 380, 262]}]], "see": [["Look at the real shape. Find the base and the slanted side.", {"k": "own", "marks": [["ring", 154, 178, 72, 34], ["ring", 276, 66, 74, 40]], "crop": [0, 0, 380, 262]}], ["Khadija used the slanted side, 6 cm. Is 6 cm the height?", {"k": "own", "marks": [["ring", 276, 66, 74, 40], ["ring", 22.0, 215.6, 336, 40.8], ["t", 190, 236, "Khadija: 7 × 6 ÷ 2 = 21 ?", "k", 24]], "crop": [0, 0, 380, 262]}], ["The height meets the base at a right angle. Find the right-angle mark.", {"k": "own", "marks": [["ring", 230, 146, 32, 32], ["ring", 22.0, 215.6, 336, 40.8], ["t", 190, 236, "Khadija: 7 × 6 ÷ 2 = 21 ?", "k", 24]], "crop": [0, 0, 380, 262]}]], "write": [{"k": "own", "marks": [["ring", 230, 146, 32, 32]], "crop": [0, 0, 380, 262]}, {"k": "own", "marks": [["ring", 230, 146, 32, 32], ["ring", 164, 106, 72, 40]], "crop": [0, 0, 380, 262]}, [{"k": "own", "marks": [["ring", 154, 178, 72, 34], ["ring", 164, 106, 72, 40]], "crop": [0, 0, 380, 212]}, {"k": "eq", "rows": ["7 × 4 = 28", "28 ÷ 2 = 14"]}], [{"k": "own", "marks": [["ring", 154, 178, 72, 34], ["ring", 164, 106, 72, 40]], "crop": [0, 0, 380, 212]}, {"k": "eq", "rows": ["7 × 4 ÷ 2 = 14"]}]]}
  },
  "pre-1": {
   "goal": "We find: 9 × 4 ÷ 2 = ?",

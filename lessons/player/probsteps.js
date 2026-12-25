@@ -4389,6 +4389,25 @@
   // question, the box and its written answer (boxKey), so a changed or regenerated problem never gets another problem's answer.
   const boxKey = (P, i, v) => { let h = 5381; for (const c of String(P || '').replace(/\s+/g, ' ').trim() + '|' + i + '|' + v) h = (h * 33 ^ c.codePointAt(0)) >>> 0; return h.toString(36); };
   const BOX_SAYS = {
+    "e11f7": "2x + 3",                                    // g5-form-equations:ido-0 box 1
+    "1m8atgj": "3a",                                      // g5-form-equations:ido-1 box 1
+    "bzj2z8": "2n + 5",                                   // g5-form-equations:ido-2 box 1
+    "1g49d3n": "3x",                                      // g5-form-equations:wedo-0 box 1
+    "1lmdcoz": "2y + 4",                                  // g5-form-equations:wedo-1 box 1
+    "wysew8": "4c",                                       // g5-form-equations:youdo-0 box 1
+    "g1lcs3": "x + 5",                                    // g5-form-equations:youdo-1 box 1
+    "ahtuhv": "4p",                                       // g5-form-equations:youdo-2 box 1
+    "5r99ux": "3n − 4",                                   // g5-form-equations:youdo-4 box 1
+    "11jxzb6": "5p + 3",                                  // g5-form-equations:youdo-5 box 1
+    "41a27n": "3x + 2",                                   // g5-form-equations:youdo-8 box 1
+    "6j5bae": "m − 8",                                    // g5-form-equations:youdo-9 box 1
+    "19252hr": "3v + 10",                                 // g5-formulae:youdo-12 box 1
+    "azz3x5": "34",                                       // g5-formulae:youdo-12 box 2
+    "u0q35j": "Yes",                                      // g5-rules-of-divisibility:ido-1 box 1
+    "1jydb5p": "Yes",                                     // g5-rules-of-divisibility:ido-1 box 2
+    "1ndr85g": "Yes",                                     // g5-rules-of-divisibility:wedo-0 box 1
+    "1ndr8bp": "No",                                      // g5-rules-of-divisibility:wedo-0 box 2
+    "js8ds8": "69",                                       // k-count-from-50-to-100:ido-2 box 1
     "12oofo1": "7⁄3",                                     // g3-convert-mixed-numbers-to-improper-fractions:wedo-2 box 1
     "u6bf1j": "30",                                       // g3-convert-mixed-numbers-to-improper-fractions:youdo-7 box 1
     "1jflrpg": "4",                                       // pk-conceptual-subitising-to-5:wedo-0 box 1
@@ -4574,7 +4593,7 @@
   // the box holds only its own answer, never the sentence said after it: "3. “There are 4 here...”" is 3, "<: the tens are the same"
   // is <, and "No: the winner has the fewest seconds" after "I know because" is the reason
   function inBox(v, P, i) {
-    const t = String(v == null ? '' : v).trim(), own = t && BOX_SAYS[boxKey(P, i, t)]; if (own) return own;
+    const t = String(v == null ? '' : v).trim(), own = BOX_SAYS[boxKey(P, i, t)]; if (own) return own;
     const at = [...String(P || '').matchAll(/□/g)][i], pre = at ? P.slice(0, at.index) : '';
     const say = /^(\d[\d,]*(?:\.\d+)?)\.\s+[“"]/.exec(t) || /^([<>=])\s*[:.]\s+\S/.exec(t); if (say && at) return say[1];
     if (/\bbecause\s*$/i.test(pre)) return t.replace(/^(?:Yes|No)\s*[:.,]\s+(?=\S)/i, '');

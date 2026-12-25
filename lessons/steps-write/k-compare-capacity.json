@@ -158,17 +158,17 @@
  "youdo-2": {
   "goal": "We decide: which has the smaller capacity?",
   "steps": [
-   "Count the cups that fill A: 4.",
-   "Count the cups that fill B: 2.",
+   "Count the cups that fill A: 2.",
+   "Count the cups that fill B: 4.",
    "2 is fewer than 4.",
-   "So circle B. It has the smaller capacity."
+   "So circle A. It has the smaller capacity."
   ],
   "why": "More cups means it holds more.",
   "say": [
-   "I count cups, not width.",
-   "B has the smaller capacity."
+   "I count cups, not height.",
+   "A has the smaller capacity."
   ],
-  "answer": "B has the smaller capacity.",
+  "answer": "A has the smaller capacity.",
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-3": {
