@@ -12014,12 +12014,6 @@
 ],
 "essential": [
 {
-"event": "Strand placement assessment \u00b7 Counting and Place Value"
-},
-{
-"event": "Unit pre-assessment \u00b7 Place Value"
-},
-{
 "slug": "g3-round-to-the-nearest-10",
 "name": "Round to the nearest 10",
 "ccss": [
@@ -12034,9 +12028,6 @@
 "3.NBT.A.1"
 ],
 "review": false
-},
-{
-"event": "Unit post-assessment \u00b7 Place Value"
 }
 ]
 },
@@ -13026,9 +13017,6 @@
 ],
 "essential": [
 {
-"event": "Unit pre-assessment \u00b7 Multiplication and Division B"
-},
-{
 "slug": "g3-one-step-multiplication-and-division-word-problems",
 "name": "One-step multiplication and division word problems",
 "ccss": [
@@ -13119,9 +13107,6 @@
 "3.OA.D.8"
 ],
 "review": false
-},
-{
-"event": "Unit post-assessment \u00b7 Multiplication and Division B"
 }
 ]
 },

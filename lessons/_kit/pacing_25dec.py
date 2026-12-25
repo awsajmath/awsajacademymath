@@ -121,7 +121,7 @@ LATER = ['Bonds to 10', 'Add by making 10']
 TWO = 'Two-step word problems with the four operations'
 MUST = {
     'G3': {
-        'W01': [(STRAND, 'G3.NBT.1'), (PRE, 'G3.NBT.1'), 'Round to the nearest 10', 'Round to the nearest 100', (POST, 'G3.NBT.1')],
+        'W01': ['Round to the nearest 10', 'Round to the nearest 100'],
         'W02': [(STRAND, 'G3.NBT.2'), (PRE, 'G3.NBT.2'), 'Add two 3-digit numbers - one exchange', 'Add two 3-digit numbers - more than one exchange'],
         'W03': ['Subtract two 3-digit numbers - one exchange', 'Subtract two 3-digit numbers - more than one exchange',
                 'Solve addition and subtraction word problems within 1,000 using bar models', (POST, 'G3.NBT.2')],
@@ -133,7 +133,8 @@ MUST = {
                 'Related facts - multiplication and division'],
         'W11': [(POST, 'G3.OA.1'), (STRAND, 'G3.OA.4'), (PRE, 'G3.OA.4'),
                 'Properties of multiplication: commutative, identity and distributive'],
-        'W13': [TWO, (POST, 'G3.OA.2')],
+        'W12': ['One-step multiplication and division word problems'],
+        'W13': [TWO],
         'W14': ['Calculate with money (riyals and dirhams)'],
         'W15': ['Patterns on the multiplication table', EXAM],
         'W16': [EXAM, (STRAND, 'G3.NF.1'), (PRE, 'G3.NF.1'), 'Understand the denominators of unit fractions',
@@ -148,7 +149,9 @@ MUST = {
     },
 }
 OUT = {
-    'G3': ['Round to the nearest 10, 100 or 1,000', 'Factor pairs', '(R) Factor pairs', 'Divide a 2-digit number by a 1-digit number (1)',
+    # the site gives no unit tests to a unit with fewer than 3 lessons on a pacing, so its test days go too
+    'G3': [(PRE, 'G3.OA.2'), (POST, 'G3.OA.2'), (STRAND, 'G3.NBT.1'), (PRE, 'G3.NBT.1'), (POST, 'G3.NBT.1'),
+           'Round to the nearest 10, 100 or 1,000', 'Factor pairs', '(R) Factor pairs', 'Divide a 2-digit number by a 1-digit number (1)',
            'Find the rule in an input-output table', 'Understand improper fractions', 'Use scales', 'Convert to the 24 hour clock'],
 }
 
