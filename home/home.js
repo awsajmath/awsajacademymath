@@ -1378,7 +1378,7 @@
       "When a unit ends, this step comes back as \u201cCheck my groups\u201d: a quick look that each group is still on the right pathway."],
     ["The site follows the school calendar: 38 school weeks, one domain at a time. This step shows the week, the domain you are in, its domain assessment day and the domain that comes next.",
       "Schedule by: the grade level pathway is highly recommended when any students are on it, because every strand is assessed at each transition."],
-    ["Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. Intervention groups also take the strand retest (Form B) at the end of the domain. The rest are suggested. Give the strand assessment to the whole class. How to read the results: stop at the grade where a student gets 0 or 1 right: that is a starting place. 0 or 1 right is a guide, not a rule: use your judgement.",
+    ["Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. Intervention groups also take the strand retest (Form B) at the end of the domain. The rest are suggested. Give the strand assessment to the whole class. How to read the results: 0 or 1 right is a missed grade. Stop after 2 missed grades in a row, and start at the first of the two. This is a guide, not a rule: use your judgement.",
       "It helps to give it before you make groups, so the groups come from what you see. You can give it later and come back to this step."],
     ["Look for natural groupings: students whose starting places sit close together. Balance scores with how your students work together.",
       "It is recommended to form 1 to 3 groups. Whole-group learning is generally best when possible: it gives the most direct teaching time.",
@@ -1648,12 +1648,12 @@
       return h("button", { key: it[0], type: "button", "aria-pressed": props.value === it[0], "data-hm2-seg": it[0], onClick: function () { props.onChange(it[0]); } }, it[1]); }));
   }
   // S05 A (23 Dec): "How to read the results" in 3 small steps (no second "rule": the RULE chip is about when to give it),
-  // and Tim's note: 0 or 1 right is a guide for the teacher's judgement, not a rule
-  var JUDGE = "0 or 1 right is a guide, not a rule. A student can get 0 or 1 right on one grade and then 2 or 3 on the next. Use your judgement: can they access grade level work? Think about class dynamics and resources too.";
+  // and Tim's note: the stop rule is a guide for the teacher's judgement, not a rule
+  var JUDGE = "The stop rule is a guide, not a rule. A student can miss one grade and then pass the next, so always try the next grade. Use your judgement: can they access grade level work? Think about class dynamics and resources too.";
   function ReadResults() {
     return h("div", { className: "hm2-read", "data-hm2-read": 1 }, h("b", { className: "hm2-readh" }, "How to read the results"),
       h("ol", { className: "hm2-read3" }, [["Give it", "Whole class, on Paper or On the board."], ["Mark it", "Use the Key. Count right answers per grade."],
-        ["Stop at 0 or 1 right", "Stop at the grade where they get 0 or 1 right: that is a starting place."]].map(function (x, k) {
+        ["Stop after 2 missed grades in a row", "Missed = 0 or 1 right. Start at the first of the two."]].map(function (x, k) {
           return h("li", { key: k, className: k === 2 ? "stop" : null }, h("span", { className: "hm2-readn" }, h("i", null, k + 1), h("b", null, x[0])), h("small", null, x[1])); })));
   }
   function Guide10c() {
@@ -1696,7 +1696,7 @@
     var bb = [
       [h("span", { className: "mono" }, "Saved on this device"), h("div", { className: "hm2-big" }, h("b", null, "0"), h("em", { className: "serif" }, "student names.")), h("p", null, "Only your name and the names you give your groups.")],
       [h("span", { className: "mono" }, G ? gradeLabel(G) + " \u00b7 today " + niceD(w.today) : "The school year"), h("div", { className: "hm2-big" }, h("b", null, wN), h("em", { className: "serif" }, "of " + nW + " weeks.")), h("p", null, "Week " + wN + (typeof maWkDate === "function" ? " \u00b7 " + maWkDate(w.wk).replace(/ \u00b7 Q\d$/, "") : "") + ". From the school calendar.")],
-      [h("span", { className: "mono" }, "How to read the results"), h("div", { className: "hm2-big" }, h("b", null, "0"), h("em", { className: "serif" }, "or"), h("b", null, "1"), h("em", { className: "serif" }, "right? Stop there.")), h("p", null, "That grade is the starting place. Give it before you make groups.")],
+      [h("span", { className: "mono" }, "How to read the results"), h("div", { className: "hm2-big" }, h("b", null, "2"), h("em", { className: "serif" }, "missed grades in a row? Stop.")), h("p", null, "Missed = 0 or 1 right. Start at the first of the two. Give it before you make groups.")],
       [h("span", { className: "mono" }, "The guide"), h("div", { className: "hm2-big" }, h("b", null, "1"), h("em", { className: "serif" }, "to"), h("b", null, "3"), h("em", { className: "serif" }, "groups.")), h("p", null, "Recommended. You can change the number of groups and their pathways at any time.")]][step];
     var titles = [["Who you are", "your name and grades."], ["Where we are", "in the year."], ["Give the assessment", "before you make groups."], ["Make 1 to 3 groups", "from what you see in your class."]][step];
     var subs = [who, "Week " + wN + " of " + nW, ss.a === "given" ? "Given" : ss.a === "later" ? "Later \u00b7 To do" : "", ""];
@@ -1742,7 +1742,7 @@
             window.AwsajWhen ? AwsajWhen.Rule(h) : null,
             h(ReadResults, null),
             h("div", { className: "hm2-ex", "aria-label": "Example" }, h("span", { className: "mono" }, "Example"),
-              [["K", "Go on", 1], ["1", "Go on", 1], ["2", "Stop \u00b7 0 or 1 right", 2], ["3", "Not given", 0], ["4", "", 0], ["5", "", 0]].map(function (x, k) {
+              [["K", "Go on", 1], ["1", "Go on", 1], ["2", "Missed \u00b7 start here", 2], ["3", "Missed \u00b7 stop", 2], ["4", "Not given", 0], ["5", "", 0]].map(function (x, k) {
                 var g = gradeOf(GRADE_IDS[k + 1]);
                 return h("span", { key: k, className: "hm2-exg s" + x[2] }, h("i", { style: { background: g.color, color: g.tone } }, x[0]), h("small", null, x[2] === 1 ? "\u2713 " + x[1] : x[1])); }),
               h("span", { className: "hm2-exr" }, h("small", null, "Starting place:"), h("b", null, "Grade 2"))),
