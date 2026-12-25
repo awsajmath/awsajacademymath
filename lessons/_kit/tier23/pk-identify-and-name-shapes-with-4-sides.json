@@ -18,6 +18,8 @@
   "345d32c85d": "Fewer: show only the square and one shape that is not 4 sides. Then all the shapes.",
   "a9c5e873ae": "Choice of 2: show only the tall rectangle and one other. Ask, 2 long and 2 short?",
   "ad54546118": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "960de875db": "Partly done: 4 dots are drawn. Child joins the dots with straight lines."
+  "960de875db": "Partly done: 4 dots are drawn. Child joins the dots with straight lines.",
+  "23ef53b84b": "Choice of 2: show only the rectangle and the circle. Ask, which has 4 sides?",
+  "ed3633b583": "Fewer: show only the triangle and the square. Then all the shapes."
  }
 }

@@ -431,5 +431,36 @@
    ]
   },
   "note": "Any picture is right. The child says how each shape moved: slid, turned or flipped."
+ },
+ "youdo-4": {
+  "goal": "We find: the slot for the circle.",
+  "steps": [
+   "Look at the circle. It is round.",
+   "Which slot is round?",
+   "So circle the slot on the left."
+  ],
+  "why": "A circle is round. It has no corners.",
+  "say": [
+   "The circle is round.",
+   "This slot is round."
+  ],
+  "answer": "The circle goes in the slot on the left.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-7.4, -7.4, 306.8, 311.6], "marks": [["ring", 98, 0, 96, 96]]}, {"k": "own", "crop": [-7.4, -7.4, 306.8, 311.6], "marks": [["ring", 30.7, 171.1, 70.6, 70.6], ["ring", 114.7, 171.1, 70.6, 70.6], ["ring", 198.7, 171.1, 70.6, 70.6]]}, {"k": "own", "crop": [-7.4, -7.4, 306.8, 311.6], "marks": [["fill", 100, 2, 92, 92, "w"], ["paint", "M36 206a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "y", 1], ["path", "M40 166h52a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-52a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "b"]]}]}
+ },
+ "youdo-5": {
+  "goal": "We find: the shape that fits the space.",
+  "steps": [
+   "Count the sides of the space. How many?",
+   "4 sides. Which shape has 4 sides?",
+   "So the square fits. Slide it in. Circle it."
+  ],
+  "why": "The space has 4 sides, so it needs a shape with 4 sides.",
+  "say": [
+   "The space has 4 sides.",
+   "The square has 4 sides.",
+   "Slide it. It fits."
+  ],
+  "answer": "The square fits the space. Slide it in.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-9, -9, 564, 336], "marks": [["path", "M232.8 88h80v80h-80Z", "r"], ["t", 272, 106, "1", "k", 26], ["t", 298, 130, "2", "k", 26], ["t", 272, 154, "3", "k", 26], ["t", 248, 130, "?", "k", 22]]}, {"k": "own", "crop": [-9, -9, 564, 336], "marks": [["path", "M232.8 88h80v80h-80Z", "r"], ["t", 272, 106, "1", "k", 26], ["t", 298, 130, "2", "k", 26], ["t", 272, 154, "3", "k", 26], ["t", 248, 130, "4", "k", 26], ["path", "M77 215h58a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "y"], ["path", "M256 215h72a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "y"], ["path", "M451 211h64a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "y"]]}, {"k": "own", "crop": [-9, -9, 564, 336], "marks": [["paint", "M232.8 88h80v80h-80Z", "o", 1], ["path", "M451 211h64a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}]}
  }
 }

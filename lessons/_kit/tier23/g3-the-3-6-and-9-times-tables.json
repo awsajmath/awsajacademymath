@@ -24,6 +24,8 @@
   "e334e15358": "Partly done: 7 × 6 = 42 is written. Student does 42 − 12.",
   "993bac4610": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "516f777db9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "2c389c7c7a": "Prerequisite first: 3 × 2 = 6, so 6 × 2 = 12, double. Then 3 × 8 and 6 × 8."
+  "2c389c7c7a": "Prerequisite first: 3 × 2 = 6, so 6 × 2 = 12, double. Then 3 × 8 and 6 × 8.",
+  "f0e1469fec": "Prerequisite first: double 9 is 9 + 9. Then triple 9 is 9 + 9 + 9.",
+  "b39e11f637": "Fewer: do 24 ÷ 6 only. Give the fact 4 × 6 = 24."
  }
 }

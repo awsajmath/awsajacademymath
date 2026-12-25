@@ -1,0 +1,249 @@
+{
+ "id": "PK_Identify_and_name_shapes_with_4_sides",
+ "module": "pk_identify_and_name_shapes_with_4_sides",
+ "more": true,
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(prompt=\"Circle the rectangle.\", svg=opts(shape(\"rect\", 100), shape(\"circle\", 80), shape(\"tri\", 100), write=True), stars=1, a=\"the wide rectangle (on the left)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rectangle&quot;, &quot;circle&quot;, &quot;triangle&quot;], &quot;show&quot;: [&quot;sides&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we find the rectangle.</p><h4>Teaching point</h4><p>A rectangle has 4 sides: 2 long sides and 2 short sides.</p><h4>How to do it</h4><ol><li>Count the sides of each shape.</li><li>Find 2 long sides and 2 short sides.</li><li>Circle the rectangle.</li></ol><h4>ELL access</h4><p>Students say: “A *rectangle* / has 2 long sides, / 2 short sides. | The [green] shape / is a rectangle.”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only the rectangle and the circle. Ask, which has 4 sides?</p><h4>Watch for</h4><p>Circling the triangle. Response: “Count the sides. A triangle has 3. A rectangle has 4.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rectangle&quot;, &quot;circle&quot;, &quot;triangle&quot;], &quot;show&quot;: [&quot;sides&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take a rectangle tile.</li><li>Run a finger along each side. Count: 1, 2, 3, 4.</li></ol><h5>Visual</h5><ol><li>Find 2 long sides and 2 short sides.</li><li>Circle that shape.</li></ol><h5>Teacher words</h5><p>“2 long sides, 2 short sides. It is a rectangle.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rectangle&quot;, &quot;circle&quot;, &quot;triangle&quot;], &quot;show&quot;: [&quot;sides&quot;]}, {&quot;k&quot;: &quot;geoboard&quot;, &quot;size&quot;: 5, &quot;shapes&quot;: [[[0, 1], [4, 1], [4, 3], [0, 3]]], &quot;show&quot;: [&quot;sides&quot;]}, {&quot;k&quot;: &quot;shapehunt&quot;, &quot;mode&quot;: &quot;2d&quot;, &quot;shapes&quot;: [&quot;rectangle&quot;, &quot;circle&quot;, &quot;triangle&quot;], &quot;objects&quot;: [&quot;door&quot;, &quot;book&quot;, &quot;plate&quot;, &quot;pizza slice&quot;], &quot;ask&quot;: &quot;rectangle&quot;}]\"></div>",
+   "steps": {
+    "goal": "We find: the rectangle.",
+    "steps": [
+     "Look at A, B and C.",
+     "Count the sides of each shape.",
+     "So A has 4 sides. It is the rectangle. Circle it."
+    ],
+    "why": "A rectangle has 2 long sides and 2 short sides.",
+    "say": [
+     "2 long, 2 short.",
+     "A is the rectangle."
+    ],
+    "answer": "A, the wide shape on the left, is the rectangle.",
+    "pic": {
+     "first": true,
+     "see": [],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -8,
+        -8,
+        630,
+        184
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -8,
+        -8,
+        630,
+        184
+       ],
+       "marks": [
+        [
+         "t",
+         128,
+         148,
+         "?",
+         "k",
+         30
+        ],
+        [
+         "t",
+         343,
+         148,
+         "0",
+         "k",
+         30
+        ],
+        [
+         "t",
+         546,
+         148,
+         "3",
+         "k",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -8,
+        -8,
+        630,
+        184
+       ],
+       "marks": [
+        [
+         "t",
+         128,
+         148,
+         "4",
+         "b",
+         36
+        ],
+        [
+         "t",
+         343,
+         148,
+         "0",
+         "k",
+         30
+        ],
+        [
+         "t",
+         546,
+         148,
+         "3",
+         "k",
+         30
+        ],
+        [
+         "path",
+         "M69 17h119a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-119a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z",
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Count the sides. Circle the rectangle.",
+    "ask": "Which shape has 2 long sides and 2 short sides?",
+    "right": "The wide rectangle (on the left)",
+    "mistake": "Circles the triangle: does not count the sides."
+   },
+   "materials": "1 rectangle tile"
+  },
+  {
+   "for": "wedo-1",
+   "k": 1,
+   "item": "dict(prompt=\"Color the shapes with 4 sides.\", svg=opts(shape(\"tri\", 96, col=\"white\"), shape(\"square\", 96, fill=False), shape(\"tall\", 96, fill=False), write=True), stars=2, a=\"the square and the tall rectangle\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;, &quot;square&quot;, {&quot;name&quot;: &quot;rectangle&quot;, &quot;rotate&quot;: 90}], &quot;show&quot;: [&quot;sides&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we color the shapes with 4 sides.</p><h4>Teaching point</h4><p>The square and the tall rectangle have 4 straight sides. The triangle has 3.</p><h4>How to do it</h4><ol><li>Count the sides of each shape.</li><li>Color the shapes with 4 sides.</li></ol><h4>ELL access</h4><p>Students say: “*Count* the sides. | The [square] / and the [rectangle] / have 4 sides.”</p><h4>Tier 2-3 access</h4><p>Fewer: show only the triangle and the square. Then all the shapes.</p><h4>Watch for</h4><p>Coloring only the square. Response: “Count the tall shape's sides. 4, so color it too.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;, &quot;square&quot;, {&quot;name&quot;: &quot;rectangle&quot;, &quot;rotate&quot;: 90}], &quot;show&quot;: [&quot;sides&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on each side of a shape.</li><li>4 counters? Color it.</li></ol><h5>Visual</h5><ol><li>Count the sides of each shape.</li><li>Color the ones with 4.</li></ol><h5>Teacher words</h5><p>“The square has 4 sides. The tall rectangle has 4 sides.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;, &quot;square&quot;, {&quot;name&quot;: &quot;rectangle&quot;, &quot;rotate&quot;: 90}], &quot;show&quot;: [&quot;sides&quot;]}, {&quot;k&quot;: &quot;geoboard&quot;, &quot;size&quot;: 6, &quot;shapes&quot;: [[[0, 0], [2, 0], [2, 2], [0, 2]], [[3, 0], [5, 0], [5, 4], [3, 4]]], &quot;show&quot;: [&quot;sides&quot;]}, {&quot;k&quot;: &quot;venn&quot;, &quot;rules&quot;: [&quot;4 sides&quot;], &quot;items&quot;: [&quot;triangle&quot;, &quot;square&quot;, &quot;rectangle&quot;], &quot;type&quot;: &quot;venn&quot;}]\"></div>",
+   "steps": {
+    "goal": "We find: the shapes with 4 sides to color.",
+    "steps": [
+     "Look at A, B and C.",
+     "Count the sides of each shape.",
+     "So color B and C."
+    ],
+    "why": "A square and a rectangle have 4 sides.",
+    "say": [
+     "B has 4 sides.",
+     "C has 4 sides.",
+     "Color B and C."
+    ],
+    "answer": "Color B (the square) and C (the tall rectangle).",
+    "pic": {
+     "first": true,
+     "see": [],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -8,
+        -8,
+        546,
+        184
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -8,
+        -8,
+        546,
+        184
+       ],
+       "marks": [
+        [
+         "t",
+         118,
+         148,
+         "3",
+         "k",
+         30
+        ],
+        [
+         "t",
+         313,
+         148,
+         "4",
+         "k",
+         30
+        ],
+        [
+         "t",
+         488,
+         148,
+         "?",
+         "k",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -8,
+        -8,
+        546,
+        184
+       ],
+       "marks": [
+        [
+         "t",
+         118,
+         148,
+         "3",
+         "k",
+         30
+        ],
+        [
+         "t",
+         313,
+         148,
+         "4",
+         "k",
+         30
+        ],
+        [
+         "t",
+         488,
+         148,
+         "4",
+         "b",
+         36
+        ],
+        [
+         "paint",
+         "M274.5 23h77v77h-77Z",
+         "g",
+         1
+        ],
+        [
+         "paint",
+         "M464 17h48v88h-48Z",
+         "b",
+         1
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Count the sides. Color each shape with 4 sides.",
+    "ask": "How many sides does the tall shape have?",
+    "right": "The square and the tall rectangle",
+    "mistake": "Colors only the square."
+   },
+   "materials": "4 counters, 1 crayon"
+  }
+ ]
+}

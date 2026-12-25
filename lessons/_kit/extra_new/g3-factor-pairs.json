@@ -1,0 +1,190 @@
+{
+ "id": "G3_Factor_pairs",
+ "module": "g3_factor_pairs",
+ "more": true,
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(prompt=\"Circle all the factors of 14.\", svg=None, stars=1, work=choices([\"1\", \"2\", \"3\", \"5\", \"7\", \"14\"]), a=\"1, 2, 7 and 14\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we circle all the factors of 14.</p><h4>Teaching point</h4><p>1 × 14 and 2 × 7 make 14, so 1, 2, 7 and 14 are factors. 3 and 5 leave counters over.</p><h4>How to do it</h4><ol><li>Try each number: does it make equal rows of 14?</li><li>Circle 1, 2, 7 and 14.</li><li>Check: 3 and 5 leave counters over.</li></ol><h4>ELL access</h4><p>Students say: “A *factor* / leaves none over. | [1] × [14] = 14. / [2] × [7] = 14. / Factors: [1, 2, 7 and 14].”</p><h4>Tier 2-3 access</h4><p>Fewer: check 2 and 3 only with 14 counters. Ask, any left over?</p><h4>Watch for</h4><p>Circling only 2 and 7. Response: “Is 1 row of 14 an array?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take 14 counters.</li><li>Try 1, 2, 3, 5 and 7 rows.</li><li>Circle the ones with none left over.</li></ol><h5>Visual</h5><ol><li>Draw 14 dots in 1 row, then 2 rows.</li><li>Circle the numbers of rows with none left over.</li></ol><h5>Teacher words</h5><p>“1, 2, 7 and 14 make equal rows.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;factorpairs&quot;, &quot;n&quot;: 14}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 7}]\"></div>",
+   "steps": {
+    "goal": "We decide: which of 1, 2, 3, 5, 7, 14 are factors of 14?",
+    "steps": [
+     "1 and 14: 1 × 14 = 14. Yes.",
+     "2: 2 × 7 = 14. Yes.",
+     "3: 3 × 4 = 12 and 3 × 5 = 15. We do not get 14. No.",
+     "5: 5 × 2 = 10 and 5 × 3 = 15. We do not get 14. No.",
+     "7: 7 × 2 = 14. Yes.",
+     "So circle 1, 2, 7 and 14."
+    ],
+    "why": "1 × 14 = 14 and 2 × 7 = 14. 3 and 5 leave a remainder.",
+    "say": [
+     "A factor leaves no remainder.",
+     "Try each number with 14.",
+     "Circle 1, 2, 7 and 14."
+    ],
+    "answer": "1, 2, 7 and 14 are factors of 14.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Take 14 counters. Make 1 row.",
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 14
+       }
+      ],
+      [
+       "Make 2 equal rows. How many are in each row?",
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 7,
+        "top": "?"
+       }
+      ],
+      [
+       "Make rows of 3. Is the last row full?",
+       {
+        "k": "arr",
+        "r": 5,
+        "c": 3,
+        "on": 14,
+        "top": "rows of 3"
+       }
+      ],
+      [
+       "Make rows of 5. Is the last row full?",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 5,
+        "on": 14,
+        "top": "rows of 5"
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw 14 dots in 1 row. 1 and 14 are factors.",
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 14,
+        "top": "14"
+       }
+      ],
+      [
+       "Draw 14 dots in 2 rows. How many are in each row?",
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 7,
+        "top": "?"
+       }
+      ],
+      [
+       "Try rows of 3. Is the last row full?",
+       {
+        "k": "arr",
+        "r": 5,
+        "c": 3,
+        "on": 14,
+        "top": "rows of 3"
+       }
+      ],
+      [
+       "Try rows of 5. Is the last row full?",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 5,
+        "on": 14,
+        "top": "rows of 5"
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 14,
+       "top": "1 × 14"
+      },
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 7,
+       "top": "2 × 7"
+      },
+      {
+       "k": "arr",
+       "r": 5,
+       "c": 3,
+       "on": 14,
+       "top": "rows of 3"
+      },
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 5,
+       "on": 14,
+       "top": "rows of 5"
+      },
+      {
+       "k": "arr",
+       "r": 7,
+       "c": 2,
+       "top": "7 × 2"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1 × 14 = 14",
+        "2 × 7 = 14"
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Which numbers are factors of 14? Circle all of them.",
+    "ask": "Can we make 3 equal rows with 14 counters?",
+    "right": "1, 2, 7 and 14",
+    "mistake": "Forgets 1 and 14."
+   },
+   "materials": "14 counters"
+  },
+  {
+   "for": "wedo-1",
+   "k": 1,
+   "item": "dict(prompt=\"Find all the factor pairs of 21.\", svg=rainbow(21, blanks=(3, 7, 21)), stars=2, a=\"1 and 21, 3 and 7\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we find all the factor pairs of 21.</p><h4>Teaching point</h4><p>1 × 21 and 3 × 7. 2, 4, 5 and 6 leave counters over.</p><h4>How to do it</h4><ol><li>Start with 1: 1 × 21.</li><li>Try 2: no. Try 3: 3 × 7.</li><li>Try 4, 5 and 6: no. 7 is found: stop.</li><li>Write 3, 7 and 21 in the boxes.</li></ol><h4>ELL access</h4><p>Students say: “I try 1, 2, 3 / *in order*. | [1 and 21]. / [3 and 7].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 1 × 21 is written. Student tries 2, then 3.</p><h4>Watch for</h4><p>Writing 2 in a box. Response: “2 rows of 10 is 20. Is 2 a factor?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take 21 counters.</li><li>Try 1 row, 2 rows, 3 rows ... in order.</li><li>Keep each way with none left over.</li></ol><h5>Visual</h5><ol><li>Point to the factor rainbow for 21.</li><li>Draw each array of 21 on squared paper.</li><li>Write each factor in a box.</li></ol><h5>Teacher words</h5><p>“Each array with none left over is a factor pair of 21.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;factorpairs&quot;, &quot;n&quot;: 21}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 7, &quot;hit&quot;: [3, 7]}]\"></div>",
+   "steps": {
+    "goal": "We find: all the factor pairs of 21.",
+    "steps": [
+     "Go in order. Start at 1: 1 × 21 = 21.",
+     "2 does not work. Try 3: 3 × 7 = 21.",
+     "4, 5 and 6 do not work. 7 is in a pair already. Stop.",
+     "So the factor pairs of 21 are 1 × 21 and 3 × 7."
+    ],
+    "why": "1 × 21 and 3 × 7 each make 21. Every other number leaves a remainder.",
+    "say": [
+     "Go in order from 1.",
+     "Stop when the pairs repeat.",
+     "21 has 2 factor pairs."
+    ],
+    "answer": "The factor pairs of 21 are 1 × 21 and 3 × 7."
+   },
+   "g3": {
+    "say": "Find all the pairs of numbers that make 21. Go in order.",
+    "ask": "Does 2 work? Does 3 work?",
+    "right": "1 and 21, 3 and 7",
+    "mistake": "Skips numbers and misses 3 × 7."
+   },
+   "materials": "21 counters"
+  }
+ ]
+}
