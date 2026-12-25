@@ -344,14 +344,13 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const cnt = (r, w) => `<span class="pwl-nc">${plural(nLes(r, true), w)}</span><span class="pwl-nf">${plural(nLes(r, false), w)}</span>`;
     // a lesson row: the grade level row (MA_ROW_BTNS in index.html) plus Parts and the paperclip
     const lb = (h, n, label, title, cls, data) => `<a class="ll-b${cls ? ' ' + cls : ''}" href="${esc(h)}" target="_blank" rel="noreferrer" title="${title}"${data || ''}>${ic(n, 18)}${label}</a>`;
-    // one line (Tim, 23 Dec): its place in the grade's order, the name, its standards (each opens the lessons with that standard),
+    // one line (Tim, 23 Dec): its place in the grade's order, the name (no standard on the row, Tim 25 Dec),
     // what it builds on or is needed for (a small chip that opens the list), then every button. Less room: PDF, Slides and More
     const num = (c, f) => (c === f ? c : `<span class="pwl-nc">${c}</span><span class="pwl-nf">${f}</span>`);
     const row = (st, id, r, nc, nf) => {
       const l = by[id], many = st.lessons.length > 1, name = US(many && l ? l.title : st.title), nl = (st.builds_on || []).length + (st.needed_for || []).length;
-      const codes = String(st.ccss || '').replace(/ \(readiness\)/g, '').split(/[,;]\s*/).filter(c => /^(K|\d)\.[A-Z]+\./.test(c)).map(c => `<button type="button" class="pc-cd" data-std="${esc(c)}" data-std-grade="${esc(r.grade)}" aria-haspopup="dialog" aria-expanded="false" title="Every lesson with ${esc(c)}">${esc(c)}</button>`).join('');
       const t = `<div class="pc-t t" title="${esc(name)}"><b role="button" tabindex="0" data-pc-big="1" aria-expanded="true" title="Back to one line">${esc(name)}</b>` +
-        (st.critical ? `<span class="pwl-tag c pwl-nf" title="${st.critical_from ? 'Essential pacing step (no power standards are marked for this grade)' : 'Power standard on the pacing guide'}">Critical</span>` : '') + codes +
+        (st.critical ? `<span class="pwl-tag c pwl-nf" title="${st.critical_from ? 'Essential pacing step (no power standards are marked for this grade)' : 'Power standard on the pacing guide'}">Critical</span>` : '') +
         (nl ? `<button type="button" class="pc-lk${(st.needed_for || []).length ? '' : ' bo'}" data-pw-links="${esc(st.step)}" aria-haspopup="dialog" aria-expanded="false" title="What this lesson builds on, and what it is needed for">Links</button>` : '') + ((st.builds_on || []).length ? `<div class="pc-bo">${links('Builds on:', st.builds_on)}</div>` : '') + '</div>';
       const k = l ? slugOf(l.path) : '';
       return `<div class="pc-row pc-iv big" data-lesson-row="${esc(id)}"><span class="pc-w">${num(nc || '', nf)}</span><span class="pc-d"></span>${t}<div class="pc-b ll-lb ll-lb3">${l ? btns(l, r.grade, '&pw=' + encodeURIComponent(s.id), id, supChips(k)) : `<span class="ll-none">Not built yet</span>`}</div>` +
@@ -372,7 +371,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         SLIDES = lb(p + '#slides' + pw, 'play', 'Slides', 'The lesson slides, with pens, tools and teacher notes', 'pri', ` data-lesson="${esc(id)}" data-open-lesson="${esc(l.path)}"`),
         PRINT = lb(p + '#print', 'print', 'Print', 'Print: check off the parts you want, then print or save as PDF', '', ` data-print-lesson="${esc(l.path)}"`),
         NF = (ctx.nf && ctx.nf[k] ? '' : `<a class="ll-b ll-nf" href="${esc(p + '?nf=1#slides' + pw)}" target="_blank" rel="noreferrer" title="Number Fluency: a 2 minute class round of this lesson's facts (This lesson's mix)" data-nf-lesson="${esc(l.path)}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="${NF_ZAP}"/></svg>Fluency</a>`),
-        GROUP = lb(p + 'group.html', 'group', 'Group', 'Group view: one page for the adult leading one group', '', ` data-group-view="${esc(l.path)}"`),
+        GROUP = lb(p + '#slides&group' + pw, 'group', 'Group', 'Group lesson: opens the short lesson for small groups (2 or 3 groups)', 'll-grp', ` data-group-view="${esc(l.path)}"`),
         HW = (hw ? lb(root + 'lessons/paper/?src=' + encodeURIComponent(hw) + '&print=sheet.html', 'sheet', 'HW', "Homework: this lesson's homework paper, ready to print or save as PDF", '', ` data-hw-lesson="${esc(l.path)}"`)
           : `<span class="ll-b ll-off" data-hw-lesson="${esc(l.path)}" aria-disabled="true" title="Homework: coming">${ic('sheet', 18)}HW${SOON}</span>`),
         // Extra Practice (S03 A): opens the lesson at its first Extra Practice slide (lessons/<slug>/#extra, lessons/player/nav.js)
@@ -385,10 +384,10 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
           : `<span class="ll-b ll-off" data-mastery-lesson="${esc(l.path)}" aria-disabled="true" title="Mastery Practice: coming">${ic('sheet', 18)}Mastery<small class="ll-soon keep"> · coming</small></span>`),
         MR = `<button type="button" class="ll-mr" data-mr-btn="${esc(k)}" data-mr-grade="${esc(grade)}" aria-expanded="false" title="More resources: White Rose files, Twinkl, IXL and MW4K sheets">${CLIP_SVG}More resources</button>`;
       // the standard lesson row in three labeled groups (Tim, 19 Dec, mockup 07 B; the same as index.html maRowGroups):
-      // TEACH (PDF, Slides, Fluency) · PRACTICE (Print, HW, Extra Practice, Mastery Practice) · HELP (Group, More resources, support chips)
+      // TEACH (PDF, Slides, Group, Fluency) · PRACTICE (Print, HW, Extra Practice, Mastery Practice) · HELP (More resources, support chips)
       const G = (k, label, html) => `<span class="ll-g ll-g-${k}" role="group" aria-label="${label}"><small class="ll-gl" aria-hidden="true">${label.toUpperCase()}</small><span class="ll-gb">${html}</span></span>`;
-      const teach = PDF + SLIDES + NF, ASG = asg ? `<button type="button" class="ll-b ll-asg" data-assign-lesson="${esc(l.path)}" title="Assign: check off the parts, then send them to Seesaw or Google Classroom">Assign</button>` : '',
-        practice = PRINT + HW + XP + MS + ASG, help = GROUP + MR + (sup || '');
+      const teach = PDF + SLIDES + GROUP + NF, ASG = asg ? `<button type="button" class="ll-b ll-asg" data-assign-lesson="${esc(l.path)}" title="Assign: check off the parts, then send them to Seesaw or Google Classroom">Assign</button>` : '',
+        practice = PRINT + HW + XP + MS + ASG, help = MR + (sup || '');
       return G('teach', 'Teach', teach) + G('practice', 'Practice', practice) + G('help', 'Help', help);
     };
     ctx.supRow = (s2, g, t) => { const l = Object.values(by).find(x => slugOf(x.path) === s2);

@@ -131,6 +131,8 @@
     { id: 'np', g: 'Lesson', label: 'No writing access', ic: 'hand', el: pick('#apNp', '#npBtn'), title: 'No writing access: answer this problem on the board (W)' },
     { id: 'lesson', g: 'Lesson', label: 'Lesson menu', ic: 'menu', el: () => AP() ? $('#apLesson') : null, title: 'Lesson menu: this slide, the side deck, tools, print' },
     { id: 'tools', g: 'Lesson', label: 'Tools', ic: 'toolbox', el: pick('#apAll', '#moreBtn'), avail: () => !!pick('#apAll', '#moreBtn')(), title: 'Math tools for this problem and the tool library' },
+    // Tim, 25 Dec: the Group lesson has its own button (short.js); pressed again, the full lesson is back
+    { id: 'group', g: 'Lesson', label: 'Group lesson', ic: 'users', run: () => { const S = window.AwsajShort; if (S.on()) S.setOn(false); else S.start(); }, avail: () => !!window.AwsajShort && !!(window.LESSON || {}).id && !window.LESSON.paper, active: () => !!(window.AwsajShort && window.AwsajShort.on()), title: 'Group lesson: the short lesson for 2 or 3 groups. Tap again for all slides' },
     { id: 'tidy', g: 'Lesson', label: 'Tidy tools', ic: 'shrink', el: () => AP() ? $('#apbar [data-tidy]') : null, title: 'Bring every tool back into its tab' },
     // Other
     { id: 'print', g: 'Other', label: 'Print', ic: 'printer', el: () => AP() ? $('#apHdrPrint') : $('#navPrint') || $(mode() === 'sheet' ? '#printBtn' : '#prtBtn'), title: 'Print: the student sheet, Extra Practice, cards, the teacher wording' },
@@ -160,7 +162,7 @@
   /* ---------------------------------------------------------------- build */
   let bar, menu;
   let pinRail = [];
-  const RAILW = { pkup: 'Back', pkdn: 'Next', colors: 'Colors', mgans: 'Answer', big: 'Big', xp: 'Extra', lesson: 'Menu', stimer: 'Timer', ican: 'I can', sayit: 'Echo', regen: 'Buttons', settings: 'Settings', fb: 'Feedback', tour: 'Tour', np: 'No writing' };   // short rail words (the rail is 72 px)
+  const RAILW = { pkup: 'Back', pkdn: 'Next', colors: 'Colors', mgans: 'Answer', big: 'Big', xp: 'Extra', lesson: 'Menu', stimer: 'Timer', ican: 'I can', sayit: 'Echo', regen: 'Buttons', settings: 'Settings', fb: 'Feedback', tour: 'Tour', np: 'No writing', group: 'Group' };   // short rail words (the rail is 72 px)
   // the pinned buttons as rail buttons (word under the icon, like Pointer and Pen); aplus.js puts them under Undo / Redo
   const railPin = it => `<button type="button" class="ap-ib ap-rb sb-rp" data-sb="${it.id}" data-w="${esc(RAILW[it.id] || it.short || it.label)}" title="${esc(it.title || it.label)}" aria-label="${esc(it.label)}">${it.svg || icon(it.ic)}</button>`;
   const railPinList = () => pinRail.map(it => ({ id: it.id, html: railPin(it) }));      // one by one: a teacher can put them in another order (aplus.js Arrange)

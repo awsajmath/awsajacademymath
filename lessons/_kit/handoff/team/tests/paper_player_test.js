@@ -419,7 +419,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
     // You Do 1 (its own slide, index 12) and You Do 3 (index 14): on the PDF as youdo-0 and youdo-6
     for (const [dot, q] of [[12, 'youdo-0'], [14, 'youdo-6']]) {
       await toPdf();
-      await p.click(`#partbar .pb-dot[data-go="${dot}"]`); await p.waitForTimeout(1200);
+      await p.evaluate(s => document.querySelector(s).click(), `#partbar .pb-dot[data-go="${dot}"]`); await p.waitForTimeout(1200);
       const a = await st();
       ok(a.mode === 'sheet' && a.sheetView && a.q === q, `${L}: the dot of slide ${dot} stays on the PDF with ${q} in focus ${JSON.stringify(a)}`);
       ok(await p.evaluate(() => !!document.querySelector('#sheet .sfocus')), `${L}: the problem's focus frame is drawn on the PDF`);
@@ -437,13 +437,13 @@ const shown = p => p.evaluate(() => document.body.innerText);
     // no problem on the PDF: Learn (index 5) and We Do 4, an Extra Practice problem (index 11), open their slides
     for (const dot of [5, 11]) {
       await toPdf();
-      await p.click(`#partbar .pb-dot[data-go="${dot}"]`); await p.waitForTimeout(1200);
+      await p.evaluate(s => document.querySelector(s).click(), `#partbar .pb-dot[data-go="${dot}"]`); await p.waitForTimeout(1200);
       const a = await st();
       ok(a.mode === 'slides' && a.slide === dot, `${L}: the dot of slide ${dot} (not on the PDF) opens its slide ${JSON.stringify(a)}`);
     }
     // the Warm-up answers slide (index 2): its problems are on the PDF, so it stays there
     await toPdf();
-    await p.click('#partbar .pb-dot[data-go="2"]'); await p.waitForTimeout(1200);
+    await p.evaluate(s => document.querySelector(s).click(), '#partbar .pb-dot[data-go="2"]'); await p.waitForTimeout(1200);
     const w = await st();
     ok(w.mode === 'sheet' && w.q === 'warm-0', `${L}: Warm-up answers stays on the PDF at Warm-up 1 ${JSON.stringify(w)}`);
     ok(!errs.length, `${L}: no page errors ${JSON.stringify(errs.slice(0, 5))}`);

@@ -35,7 +35,7 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
     await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple`); await p.waitForTimeout(2800);
     const st = await p.evaluate(() => {
       const secs = window.AwsajPlayer.slides.map(s => ({ sec: s.dataset.sec, part: s.dataset.part, xp: /Extra Practice/i.test((s.querySelector('.bar') || {}).textContent || '') }));
-      const parts = [...document.querySelectorAll('#partbar .pb-part')].map(x => ({ n: x.querySelector('.pb-name').textContent, dots: x.querySelectorAll('.pb-dot').length }));
+      const parts = [...document.querySelectorAll('#partbar .pb-part')].map(x => ({ n: x.dataset.name, dots: x.querySelectorAll('.pb-dot').length }));
       const r = document.querySelector('#partbar').getBoundingClientRect(), hdr = document.querySelector(document.querySelector('#coachRow #partbar') ? '#coachRow' : document.documentElement.classList.contains('aplus') ? '#aphdr' : '#navbar').getBoundingClientRect();   // A+: the Coach layout's row under the top bar
       const kids = [...document.querySelectorAll('#partbar .pb-part, #partbar .pb-pill')].map(x => x.getBoundingClientRect());
       const toc = document.querySelector('#navToc'), ctab = [...document.querySelectorAll('#apTabs .ap-tab')].filter(t => /Contents/.test(t.textContent) && t.offsetParent);

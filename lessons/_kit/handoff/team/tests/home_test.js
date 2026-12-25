@@ -303,9 +303,9 @@ async function teachParts(b) {
   await p.click('#maTiles [data-tile=G3]'); await p.waitForSelector('#maLessonList [data-hw-lesson]'); await p.waitForTimeout(800);
   const L = await p.evaluate(() => [...document.querySelectorAll('#maLessonList [data-lesson-row]')].filter(r => r.querySelector('.ll-lb') && !r.querySelector('.ll-none')).map(r => [...r.querySelectorAll('.ll-lb > .awp-t, .ll-lb .ll-gb > *:not(.ll-sup)')].map(e => e.textContent.trim()).join('|')));
   // 19 Dec (mockup 07 B): the shared row in three groups, TEACH · PRACTICE · HELP
-  const ROW = /^Taught\|(PDF\|)?Slides\|(Fluency\|)?Print\|HW( \u00B7 coming)?\|(Extra( Practice)?( \u00B7 coming)?\|)?(Mastery( Practice)?( \u00B7 coming)?\|)?(Assign\|)?Group\|More resources$/u;   // u flag: the "·" of "HW · coming" (W3 Fixes)
+  const ROW = /^Taught\|(PDF\|)?Slides\|Group\|(Fluency\|)?Print\|HW( \u00B7 coming)?\|(Extra( Practice)?( \u00B7 coming)?\|)?(Mastery( Practice)?( \u00B7 coming)?\|)?(Assign\|)?More resources$/u;   // u flag: the "·" of "HW · coming" (W3 Fixes)
   ok(ROW.test('Taught|PDF|Slides|Print|HW \u00B7 coming|Extra Practice \u00B7 coming|Mastery \u00B7 coming|Group|More resources'), 'the lesson-row pattern reads "HW · coming"');
-  ok(L.length > 5 && L.every(x => ROW.test(x)), 'lesson rows: Taught | PDF | Slides | Fluency | Print | HW | Extra Practice | Mastery Practice | Group | More resources (Taught: the class Progress store, progress_store.js) ' + L[0]);
+  ok(L.length > 5 && L.every(x => ROW.test(x)), 'lesson rows: Taught | PDF | Slides | Group | Fluency | Print | HW | Extra Practice | Mastery Practice | More resources (Taught: the class Progress store, progress_store.js) ' + L[0]);
   const hw = await p.evaluate(() => { const a = document.querySelector('#maLessonList a[data-hw-lesson]'); return a ? a.getAttribute('href') : ''; });
   ok(/^lessons\/paper\/\?src=lessons%2Fpapers%2F.+homework-core\.json$/.test(hw) && real(hw), 'HW opens the homework paper in the player ' + hw);
   ok(await p.evaluate(() => [...document.querySelectorAll('#maLessonList [data-hw-lesson]')].every(e => e.tagName === 'A' || /coming/.test(e.textContent))), 'a lesson without homework: HW coming');
@@ -455,7 +455,7 @@ async function stations(b) {
   ok(['L', 'S', 'I'].every(k => /SCRIPT/i.test(S[k].text) && /ROUTINE/i.test(S[k].text) && /“[^”]{5,}”/.test(S[k].text)), 'each station has a script with real words and a routine');
   ok(!/carry the 1|borrow/i.test(S.L.text), 'the script leaves out the words the guide says to avoid');
   ok(S.flow.join('|') === '1. Get it|2. Answer|3. Check', 'independent flow: the same 3 steps (get it, answer, check) ' + S.flow.join(', '));
-  ok(S.mins.join() === '1,3,5,10,15*,18,20,30,45' && S.time === '15:00', 'minutes 1 to 45 (Tim 11 Dec), 15 by default ' + S.mins.join());
+  ok(S.mins.join() === '1,3,5,10,13,15*,18,20,30,45' && S.time === '15:00', 'minutes 1 to 45 (Tim 11 Dec), 15 by default ' + S.mins.join());
   ok(S.rows.length === 3 && S.rows.every(r => r.length === 3) && S.rows.map(r => r[0]).sort().join() === 'Independent practice,Lesson,Small group instruction', '3 groups: each group meets each station once ' + JSON.stringify(S.rows));
   const real = h => { const m = /^lessons\/paper\/\?src=([^&]+)/.exec(h); return m ? fs.existsSync(path.join(ROOT, decodeURIComponent(m[1]))) : fs.existsSync(path.join(ROOT, h.split('#')[0], /\/$/.test(h.split('#')[0]) ? 'index.html' : '')); };
   const links = [].concat(S.L.mats, S.S.mats, S.I.mats).filter(([, h]) => h && h !== 'button');

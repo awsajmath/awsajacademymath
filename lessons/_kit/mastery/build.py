@@ -27,8 +27,13 @@ def prob(p):
     return d
 
 
+def own_std(slug):      # a lesson whose generator has no standard: the one on the lesson's page
+    m = re.search(r'"ccss": *"([^"]*)"', open(os.path.join(ROOT, 'lessons', slug, 'index.html'), encoding='utf-8').read())
+    return m[1].replace(', ', ' · ') if m and re.match(r'[K1-8]\.[A-Z]+\.', m[1]) else ''
+
+
 def data(slug, l):
-    return dict(slug=slug, grade=l['grade'], cls=l['cls'], std=l['std'], title=l['title'],
+    return dict(slug=slug, grade=l['grade'], cls=l['cls'], std=l['std'] or own_std(slug), title=l['title'],
                 types=[dict(name=t['name'], chart=t['chart'], finish=[prob(p) for p in t['finish']], own=[prob(p) for p in t['own']]) for t in l['types']],
                 exit=[prob(p) for p in l['exit']])
 
