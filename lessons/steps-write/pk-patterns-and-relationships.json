@@ -419,5 +419,35 @@
     {"k": "own", "crop": [-10, -8, 292, 130], "marks": [["paint", "M92 67.6h88v39.6h-88Z", "r", 1], ["paint", "M180 67.6h88v39.6h-88Z", "r", 1], ["line", 268, -5, 268, 116, "g"], ["t", 48, 87, "1", "k", 36], ["t", 136, 87, "2", "k", 36], ["t", 224, 87, "3", "b", 44]]}
    ]
   }
+ },
+ "youdo-4": {
+  "goal": "We find: how many small rods match the red rod.",
+  "steps": [
+   "Look at the red rod.",
+   "The ends match. Count the small rods.",
+   "So 2 small rods match. Circle 2."
+  ],
+  "why": "The rods start together and the ends match.",
+  "say": [
+   "1, 2.",
+   "2 small rods match."
+  ],
+  "answer": "2 small rods measure the same as the red rod.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-60, -8, 380, 284], "marks": [["path", "M58 -3h144a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-144a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"]]}, {"k": "own", "crop": [-60, -8, 380, 284], "marks": [["line", 210, -4, 210, 172, "g"], ["t", 90, 128, "1", "k", 34], ["t", 170, 128, "?", "k", 34]]}, {"k": "own", "crop": [-60, -8, 380, 284], "marks": [["line", 210, -4, 210, 172, "g"], ["t", 90, 128, "1", "k", 34], ["t", 170, 128, "2", "b", 42], ["path", "M105 183h50a14 14 0 0 1 14 14v62a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-62a14 14 0 0 1 14 -14Z", "b"]]}]}
+ },
+ "youdo-5": {
+  "goal": "We find: the small rods that match the long rod.",
+  "steps": [
+   "Look at the long rod.",
+   "Look at the ends. Which row matches?",
+   "So the 3 small rods match. Circle them."
+  ],
+  "why": "The rods match when both ends are the same.",
+  "say": [
+   "2 rods are too short.",
+   "3 rods match."
+  ],
+  "answer": "The middle row matches. It has 3 small rods.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-40, -8, 298, 274], "marks": [["path", "M11 -4h196a14 14 0 0 1 14 14v51a14 14 0 0 1 -14 14h-196a14 14 0 0 1 -14 -14v-51a14 14 0 0 1 14 -14Z", "y"]]}, {"k": "own", "crop": [-40, -8, 298, 274], "marks": [["line", 214, -5, 214, 262, "g"], ["oval", 202, 90, 24, 76], ["oval", 132, 183, 24, 76]]}, {"k": "own", "crop": [-40, -8, 298, 274], "marks": [["line", 214, -5, 214, 262, "g"], ["t", 39, 128, "1", "k", 32], ["t", 109, 128, "2", "k", 32], ["t", 179, 128, "3", "k", 32], ["path", "M11 89h196a14 14 0 0 1 14 14v51a14 14 0 0 1 -14 14h-196a14 14 0 0 1 -14 -14v-51a14 14 0 0 1 14 -14Z", "b"]]}]}
  }
 }

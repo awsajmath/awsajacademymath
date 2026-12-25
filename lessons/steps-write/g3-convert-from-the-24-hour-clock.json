@@ -460,5 +460,40 @@
   ],
   "answer": "3:15 p.m. is 15:15 on the 24-hour clock.",
   "keep": [{"k": "gk", "p": [["dig", "3:15 p.m."], ["nl", 0, 24, 1, {"j": [[12, 15.25, "after noon"]], "m": {}, "l": [0, 6, 18, 24], "n": {"12": "12 noon"}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"j": [[12, 15, "+3"]], "m": {"15": "b"}, "l": [0, 6, 18, 24], "n": {"12": "12 noon"}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["eq", "3 + 12 = {b:15}", 32]]}, 1, {"k": "gk", "p": [["nl", 0, 24, 1, {"j": [[12, 15, "+3"]], "m": {"15": "b"}, "l": [0, 6, 18, 24], "n": {"12": "12 noon"}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["dig", "3:15 p.m."], ["t", "=", "k", 40], ["dig", "15:15"], {"gap": 40}]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: 17:25 as a 12-hour time.",
+  "steps": [
+   "Find 17 on the day line. It is after 12 noon.",
+   "17 is 13 or more. Jump back 12 hours: 17 − 12 = 5.",
+   "The minutes stay 25.",
+   "So 17:25 is 5:25 p.m."
+  ],
+  "why": "17 − 12 = 5, and a time after 12 noon is p.m.",
+  "say": [
+   "17 is 13 or more.",
+   "17 − 12 = 5.",
+   "It is 5:25 p.m."
+  ],
+  "answer": "17:25 is 5:25 p.m.",
+  "keep": [0, 1, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["24-hour", "17", "25", ""], ["12-hour", "5", "?", ""]], "first": true}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["24-hour", "17", "25", ""], ["12-hour", "5", "25", "p.m."]], "first": true}],
+  "ask": "Write 17:25 as a 12-hour time. // [5:25] p.m."
+ },
+ "youdo-9": {
+  "goal": "We decide: which time is the same as 13:15.",
+  "steps": [
+   "13 is 13 or more. Jump back 12 hours: 13 − 12 = 1.",
+   "The minutes stay 15. It is after noon: p.m.",
+   "a) 3:15 p.m. c) 1:15 a.m. d) 11:15 p.m. do not match.",
+   "So circle b) 1:15 p.m."
+  ],
+  "why": "13 − 12 = 1, and hours after 12 noon are p.m.",
+  "say": [
+   "13 is 13 or more.",
+   "13 − 12 = 1.",
+   "13:15 is 1:15 p.m."
+  ],
+  "answer": "13:15 is b) 1:15 p.m.",
+  "pic": {"first": true, "make": [["Put a counter on 13 on the day line. Is it before or after noon?", {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 6, 12, 18, 24], "pts": [[12, "noon", "r"], [13, "13", "b"]]}], ["Move the counter back 12 hours. Where does it land?", {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 6, 12, 18, 24], "pts": [[13, "13", "b"]], "jumps": [[13, 1, "− 12"]]}], ["The minutes stay 15. Cross out each choice that does not match.", {"k": "cards", "items": ["a) 3:15 p.m.", "b) 1:15 p.m.", "c) 1:15 a.m.", "d) 11:15 p.m."]}]], "see": [["Draw the day line. Mark 13. Is it before or after noon?", {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 6, 12, 18, 24], "pts": [[12, "noon", "r"], [13, "13", "b"]]}], ["Draw a jump back of 12. Where do you land?", {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 6, 12, 18, 24], "pts": [[13, "13", "b"]], "jumps": [[13, 1, "− 12"]]}], ["The minutes stay 15. Which choice matches?", {"k": "cards", "items": ["a) 3:15 p.m.", "b) 1:15 p.m.", "c) 1:15 a.m.", "d) 11:15 p.m."]}]], "write": [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 6, 12, 18, 24], "pts": [[1, "1", "g"], [13, "13", "b"]], "jumps": [[13, 1, "− 12"]]}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 6, 12, 18, 24], "pts": [[12, "noon", "r"], [13, "13", "b"]]}, {"k": "gk", "p": [["opt", [["a) 3:15 p.m.", "dim"], ["b) 1:15 p.m.", ""], ["c) 1:15 a.m.", "dim"], ["d) 11:15 p.m.", "dim"]], {"per": 2}]]}, {"k": "gk", "p": [["eq", "13 − 12 = {b:1}", 34], ["opt", [["a) 3:15 p.m.", "dim"], ["b) 1:15 p.m.", "now"], ["c) 1:15 a.m.", "dim"], ["d) 11:15 p.m.", "dim"]], {"per": 2}]]}]}
  }
 }
