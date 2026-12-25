@@ -32,19 +32,19 @@
   "answer": "2 km = 2,000 m and 3 km = 3,000 m."
  },
  "ido-1": {
-  "goal": "We find: 5 km = ? m.",
+  "goal": "We find: 3,500 m = ? km ? m.",
   "steps": [
-   "1 km = 1,000 m.",
-   "5 km is 5 groups of 1,000 m.",
-   "So 5 km = 5 × 1,000 = 5,000 m."
+   "Split 3,500: 3,000 and 500.",
+   "3,000 m = 3 km. 500 m are left.",
+   "So 3,500 m = 3 km 500 m."
   ],
-  "why": "Each km is 1,000 m. Check: 5,000 ÷ 1,000 = 5.",
+  "why": "3 km is 3,000 m, and 3,000 + 500 = 3,500.",
   "say": [
-   "1 km = 1,000 m.",
-   "5 groups of 1,000.",
-   "5 km = 5,000 m."
+   "Split 3,500.",
+   "3,000 m = 3 km.",
+   "3 km 500 m."
   ],
-  "answer": "5 km = 5,000 m."
+  "answer": "3,500 m = 3 km 500 m."
  },
  "ido-2": {
   "goal": "We find: 2 km 400 m = ? m.",
@@ -92,19 +92,19 @@
   "answer": "4 km = 4,000 m and 8,000 m = 8 km."
  },
  "wedo-2": {
-  "goal": "We find: 3,500 m = ? km ? m.",
+  "goal": "We find: 5 km = ? m.",
   "steps": [
-   "Split 3,500: 3,000 and 500.",
-   "3,000 m = 3 km. 500 m are left.",
-   "So 3,500 m = 3 km 500 m."
+   "1 km = 1,000 m.",
+   "5 km is 5 groups of 1,000 m.",
+   "So 5 km = 5 × 1,000 = 5,000 m."
   ],
-  "why": "3 km is 3,000 m, and 3,000 + 500 = 3,500.",
+  "why": "Each km is 1,000 m. Check: 5,000 ÷ 1,000 = 5.",
   "say": [
-   "Split 3,500.",
-   "3,000 m = 3 km.",
-   "3 km 500 m."
+   "1 km = 1,000 m.",
+   "5 groups of 1,000.",
+   "5 km = 5,000 m."
   ],
-  "answer": "3,500 m = 3 km 500 m."
+  "answer": "5 km = 5,000 m."
  },
  "youdo-0": {
   "goal": "We find: 3 km = ? m.",

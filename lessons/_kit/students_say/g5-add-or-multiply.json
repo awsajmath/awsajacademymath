@@ -29,6 +29,7 @@
   "492d3dfcd9": "A rule uses the *same step* again. / 7 to 21 is / + 14 or × 3. | 21 + 14 = [35]. / 21 × 3 = [63].",
   "8d32ede3b4": "*Times the size* / means multiply. | 5 × [6] = 30. / 30 is [6] times / the size of 5.",
   "0b2169caf6": "The step is [+ 4] / every time. | 12 + [4] = [16].",
-  "df1f6d9904": "One pair, *two links*. / 3 + [6] = 9. / 3 × [3] = 9. | 9 is [6] more than 3. / 9 is [3] times / the size of 3."
+  "df1f6d9904": "One pair, *two links*. / 3 + [6] = 9. / 3 × [3] = 9. | 9 is [6] more than 3. / 9 is [3] times / the size of 3.",
+  "6f4649f551": "One pair, *two links*. / 4 + 8 = 12. / 4 × 3 = 12. | 12 is [8] more than 4. / 12 is [3] times / the size of 4."
  }
 }

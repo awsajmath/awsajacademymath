@@ -1,0 +1,11 @@
+{
+ "id": "PK_Double_to_8_make_a_double",
+ "module": "pk_double_to_8_make_a_double",
+ "gap": "The Exit makes the double on a ten frame by filling the bottom row. Both I Do problems use only the doubling pot.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-3"
+  ]
+ ]
+}

@@ -1,0 +1,665 @@
+{
+ "id": "G3_Years_months_weeks_and_days",
+ "module": "g3_years_months_weeks_and_days",
+ "gap": "The Exit changes months to years, and checks a leap year many years later (gap ÷ 4). The I Dos only change years to months and add one 4.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Complete.\", svg=__import__(\"svg\")._svg(396, 170, '<text x=\"198\" y=\"36\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">1 year = 12 months</text>' + \"\".join(f'<rect x=\"{3 + 65 * (i % 6)}\" y=\"{52 + 57 * (i // 6)}\" width=\"65\" height=\"57\" fill=\"#d9ecf9\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"{35.5 + 65 * (i % 6)}\" y=\"{91 + 57 * (i // 6)}\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">{i + 1}</text>' for i in range(12))), work=AN(frs(*(f'<span style=\"white-space:nowrap\">{x}</span>' for x in (\"4 years = {B} months\", \"36 months = {B} years\"))), \"48\", \"3\"), a=\"48; 3\", notes=\"1 year = 12 months. 4 years: 4 × 12 = 48 months. 36 months: 36 ÷ 12 = 3 years.\")",
+   "g": {
+    "intro": "In this problem we change years to months. Then we change months to years.",
+    "teach": "1 year = 12 months. Years to months: multiply by 12. Months to years: divide by 12.",
+    "how": [
+     "4 years: 4 groups of 12. 4 × 12 = 48 months.",
+     "36 months: how many 12s make 36? 12, 24, 36.",
+     "That is 3 twelves, so 36 ÷ 12 = 3 years."
+    ],
+    "say": "1 year = 12 months. / 4 years: *multiply*. / 4 × 12 = [48] months. | Months to years: *divide*. / 36 ÷ 12 = [3] years.",
+    "tier": "First: count in 12s together and write them: 12, 24, 36, 48. Then use the list.",
+    "watch": "Writing 432 for 36 months (multiplies). Response: “12 months make only 1 year. Will the number of years be big or small?”",
+    "concrete": [
+     "Put 12 cubes in a stick: 1 year.",
+     "Make 4 sticks: 48 cubes, 48 months.",
+     "Take 36 cubes. Make sticks of 12: 3 sticks, 3 years."
+    ],
+    "visual": [
+     "Draw a line. Jump in 12s: 12, 24, 36, 48.",
+     "4 jumps land on 48.",
+     "Count the jumps to 36: 3."
+    ],
+    "words": "How many months in 1 year? Do we multiply or divide?",
+    "best": [
+     {
+      "k": "convert",
+      "from": "years",
+      "to": "months",
+      "factor": 12,
+      "rows": [
+       1,
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "k": "doublenumberline",
+      "top": {
+       "from": 0,
+       "to": 4,
+       "step": 1,
+       "label": "years"
+      },
+      "bottom": {
+       "from": 0,
+       "to": 48,
+       "step": 12,
+       "label": "months"
+      }
+     },
+     {
+      "k": "countingstick",
+      "step": 12
+     }
+    ]
+   },
+   "g3": {
+    "say": "Years to months, I multiply by 12. Months to years, I divide by 12.",
+    "ask": "How many 12s make 36?",
+    "right": "48 and 3",
+    "mistake": "Multiplies 36 by 12: does not divide."
+   },
+   "steps": {
+    "goal": "We find: 4 years in months, and 36 months in years.",
+    "steps": [
+     "1 year is 12 months.",
+     "4 years: 4 groups of 12. 4 × 12 = 48.",
+     "36 months: how many 12s make 36? 36 ÷ 12 = 3.",
+     "So 4 years = 48 months. 36 months = 3 years."
+    ],
+    "why": "Each year is 12 months. Multiply to find months. Divide to find years.",
+    "say": [
+     "1 year is 12 months.",
+     "4 × 12 = 48.",
+     "36 ÷ 12 = 3."
+    ],
+    "answer": "4 years = 48 months. 36 months = 3 years.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         12,
+         1,
+         "",
+         "b"
+        ],
+        "top": "1 year = 12 months"
+       }
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 48,
+       "step": 12,
+       "lab": [
+        0,
+        12,
+        24,
+        36,
+        48
+       ],
+       "jumps": [
+        [
+         0,
+         12,
+         "+12"
+        ],
+        [
+         12,
+         24,
+         "+12"
+        ],
+        [
+         24,
+         36,
+         "+12"
+        ],
+        [
+         36,
+         48,
+         "+12"
+        ],
+        [
+         0,
+         12,
+         "1",
+         "b"
+        ],
+        [
+         12,
+         24,
+         "2",
+         "b"
+        ],
+        [
+         24,
+         36,
+         "3",
+         "b"
+        ],
+        [
+         36,
+         48,
+         "4",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 × 12 = 48 months"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 36,
+       "step": 12,
+       "lab": [
+        0,
+        12,
+        24,
+        36
+       ],
+       "jumps": [
+        [
+         0,
+         12,
+         "+12"
+        ],
+        [
+         12,
+         24,
+         "+12"
+        ],
+        [
+         24,
+         36,
+         "+12"
+        ],
+        [
+         0,
+         12,
+         "1",
+         "b"
+        ],
+        [
+         12,
+         24,
+         "2",
+         "b"
+        ],
+        [
+         24,
+         36,
+         "3",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "36 ÷ 12 = 3 years"
+       ]
+      }
+     ],
+     {
+      "k": "eq",
+      "rows": [
+       "4 years = 48 months",
+       "36 months = 3 years"
+      ]
+     }
+    ]
+   },
+   "materials": "48 cubes"
+  },
+  "ido-2": {
+   "item": "dict(prompt=\"2012 was a leap year. Is 2028 a leap year? Circle Yes or No.\", svg=__import__(\"svg\")._svg(560, 90, '<path d=\"M60,56 Q280,-46 500,56\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"4\"/><text x=\"280\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">? years</text><line x1=\"20\" y1=\"56\" x2=\"540\" y2=\"56\" stroke=\"#222\" stroke-width=\"3\"/>' + \"\".join(f'<line x1=\"{x}\" y1=\"48\" x2=\"{x}\" y2=\"64\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"{x}\" y=\"86\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">{y}</text>' for x, y in ((60, 2012), (500, 2028)))).replace('viewBox=\"0 0 560 90\"', 'viewBox=\"0 -12 560 102\"').replace('width=\"560\"', 'width=\"450\"').replace('height=\"90\"', 'height=\"82\"'), work=AN(frs(\"2028 − 2012 = {B} years &emsp; {B} ÷ 4 = {B}\"), \"16\", \"16\", \"4\") + fr(pick(\"Yes\", \"No\")), a=\"Yes. 2028 − 2012 = 16 and 16 ÷ 4 = 4\", notes=\"Leap years come every 4 years. The gap is 16 years. 16 ÷ 4 = 4 with nothing left over, so 2028 is a leap year.\")",
+   "g": {
+    "intro": "In this problem we check if a year far away is a leap year.",
+    "teach": "Leap years come every 4 years. Find the gap. If the gap divides by 4 with none left over, it is a leap year.",
+    "how": [
+     "Find the gap: 2028 − 2012 = 16 years.",
+     "Divide by 4: 16 ÷ 4 = 4. None left over.",
+     "It is 4 jumps of 4 years. Circle Yes."
+    ],
+    "say": "A *leap year* comes / every 4 years. | The gap is [16] years. / 16 ÷ 4 = [4]. / 2028 is a leap year: [yes].",
+    "tier": "Smaller: count on in 4s from 12: 16, 20, 24, 28. Then use the years.",
+    "watch": "Circling No because 2028 is not 4 years after 2012. Response: “Keep jumping in 4s. Do you land on 2028?”",
+    "concrete": [
+     "Write 2012, 2016, 2020, 2024 and 2028 on 5 cards. Lay them in a line.",
+     "Step from card to card: 4 years each time.",
+     "Count the steps: 4."
+    ],
+    "visual": [
+     "Draw a line from 2012 to 2028.",
+     "Draw jumps of 4 years.",
+     "The last jump lands on 2028: a leap year."
+    ],
+    "words": "How many years are between them? Can we make jumps of 4?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 2012,
+      "to": 2028,
+      "step": 4,
+      "labels": "all",
+      "jumps": [
+       [
+        2012,
+        2016,
+        "+4"
+       ],
+       [
+        2016,
+        2020,
+        "+4"
+       ],
+       [
+        2020,
+        2024,
+        "+4"
+       ],
+       [
+        2024,
+        2028,
+        "+4"
+       ]
+      ]
+     },
+     {
+      "k": "countingstick",
+      "step": 4,
+      "ask": [
+       4
+      ]
+     },
+     {
+      "k": "multchart",
+      "col": 4,
+      "hit": [
+       4,
+       4
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I find the gap. Then I check: does it divide by 4?",
+    "ask": "How many years from 2012 to 2028?",
+    "right": "16 years; 16 ÷ 4 = 4; yes",
+    "mistake": "Circles No: thinks only the next leap year, 2016, counts."
+   },
+   "steps": {
+    "goal": "We decide: is 2028 a leap year?",
+    "steps": [
+     "Leap years are 4 years apart.",
+     "Find the gap: 2028 − 2012 = 16 years.",
+     "How many 4s make 16? 16 ÷ 4 = 4. None left over.",
+     "So 2028 is a leap year. Circle Yes."
+    ],
+    "why": "16 years is 4 jumps of 4 years, so we land on a leap year.",
+    "say": [
+     "Find the gap: 16 years.",
+     "16 ÷ 4 = 4.",
+     "2028 is a leap year."
+    ],
+    "answer": "2028 − 2012 = 16 and 16 ÷ 4 = 4. Yes, 2028 is a leap year.",
+    "keep": [
+     {
+      "k": "open",
+      "stops": [
+       "2012",
+       "2016",
+       "2020",
+       "2024",
+       "2028"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+4"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "open",
+       "stops": [
+        "2012",
+        "2016",
+        "2020",
+        "2024",
+        "2028"
+       ],
+       "jumps": [
+        [
+         0,
+         4,
+         "16 years"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2028 − 2012 = 16"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "open",
+       "stops": [
+        "2012",
+        "2016",
+        "2020",
+        "2024",
+        "2028"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "+4"
+        ],
+        [
+         1,
+         2,
+         "+4"
+        ],
+        [
+         2,
+         3,
+         "+4"
+        ],
+        [
+         3,
+         4,
+         "+4"
+        ],
+        [
+         0,
+         1,
+         "1",
+         "b"
+        ],
+        [
+         1,
+         2,
+         "2",
+         "b"
+        ],
+        [
+         2,
+         3,
+         "3",
+         "b"
+        ],
+        [
+         3,
+         4,
+         "4",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "16 ÷ 4 = 4"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "open",
+       "stops": [
+        "2012",
+        "2016",
+        "2020",
+        "2024",
+        "2028"
+       ],
+       "jumps": [
+        [
+         0,
+         4,
+         "16 years"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "Yes",
+           "now"
+          ],
+          "No"
+         ],
+         {
+          "per": 2
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "make": [
+      [
+       "Write 2012 on a card. Leap years are 4 years apart. Write the next card: 2016.",
+       {
+        "k": "cards",
+        "items": [
+         "2012",
+         "2016"
+        ],
+        "now": [
+         1
+        ]
+       }
+      ],
+      [
+       "Go on in 4s: 2020, 2024 and 1 more card.",
+       {
+        "k": "cards",
+        "items": [
+         "2012",
+         "2016",
+         "2020",
+         "2024",
+         "?"
+        ],
+        "now": [
+         4
+        ],
+        "w": 5
+       }
+      ],
+      [
+       "Step from card to card. Each step is 4 years. How many steps are there?",
+       {
+        "k": "cards",
+        "items": [
+         "2012",
+         "2016",
+         "2020",
+         "2024",
+         "2028"
+        ],
+        "now": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "w": 5
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a line from 2012 to 2028.",
+       {
+        "k": "open",
+        "stops": [
+         "2012",
+         "2028"
+        ],
+        "jumps": [
+         [
+          0,
+          1,
+          "? years"
+         ]
+        ]
+       }
+      ],
+      [
+       "Find the gap: take away 2012 from 2028.",
+       [
+        {
+         "k": "open",
+         "stops": [
+          "2012",
+          "2028"
+         ],
+         "jumps": [
+          [
+           0,
+           1,
+           "? years"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "2028 − 2012 = [?]",
+           36
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Draw jumps of 4 years. How many jumps are there?",
+       {
+        "k": "open",
+        "stops": [
+         "2012",
+         "2016",
+         "2020",
+         "2024",
+         "2028"
+        ],
+        "jumps": [
+         [
+          0,
+          1,
+          "+4"
+         ],
+         [
+          1,
+          2,
+          "+4"
+         ],
+         [
+          2,
+          3,
+          "+4"
+         ],
+         [
+          3,
+          4,
+          "+4"
+         ]
+        ]
+       }
+      ],
+      [
+       "So divide the gap by 4. Is anything left over? Circle Yes or No.",
+       [
+        {
+         "k": "open",
+         "stops": [
+          "2012",
+          "2016",
+          "2020",
+          "2024",
+          "2028"
+         ],
+         "jumps": [
+          [
+           0,
+           1,
+           "+4"
+          ],
+          [
+           1,
+           2,
+           "+4"
+          ],
+          [
+           2,
+           3,
+           "+4"
+          ],
+          [
+           3,
+           4,
+           "+4"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "[?] ÷ 4 = [?]",
+           36
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "materials": "5 year cards (2012, 2016, 2020, 2024, 2028)",
+   "show": {
+    "v": [],
+    "pick": [
+     0
+    ]
+   }
+  }
+ }
+}

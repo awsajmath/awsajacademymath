@@ -1,0 +1,11 @@
+{
+ "id": "PK_Create_sorting_rules",
+ "module": "pk_create_sorting_rules",
+ "gap": "The Exit and both You Do problems ask for the odd one out. In both I Do problems every button belongs.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}

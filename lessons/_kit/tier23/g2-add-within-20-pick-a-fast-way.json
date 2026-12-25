@@ -1,0 +1,32 @@
+{
+ "slug": "g2-add-within-20-pick-a-fast-way",
+ "lines": {
+  "93a9ff3abe": "Prerequisite first: 5 and 5 make 10. Then 8 and 2.",
+  "742b0364ba": "Smaller: 1 ten and 4 ones first. Then 7 tens and 4 ones.",
+  "ac7eb74fcf": "Smaller: count 5, 10, 15 first. Then start at 35.",
+  "9ff1f329a6": "Smaller: compare 6 and 3 first. Then compare 6 tens and 3 tens.",
+  "8d54a59c5f": "Smaller: whole 5, one part 4 first. Then whole 7, one part 2.",
+  "bff4299908": "Smaller: 10 + 1 first. Then 10 + 6.",
+  "8e21991861": "Smaller: double 3 first. Then double 7.",
+  "b3e91d354c": "Fewer: teach only make 10 first. Add doubles and counting on another day.",
+  "c384d43af1": "Give the split: 5 is 1 and 4 is written. Student does 9 + 1, then 10 + 4.",
+  "308bbbc5a9": "Give the fact: double 6 is 12 is written. Student counts on 1.",
+  "aedfb055b5": "Smaller: 9 + 1 first. Then 9 + 2.",
+  "2b582e259d": "Give the split: 5 is 2 and 3 is written. Student does 8 + 2, then 10 + 3.",
+  "3963868b59": "Give the fact: double 7 is 14 is written. Student counts on 1.",
+  "893877ec0b": "Give the split: 7 is 1 and 6 is written. Student does 9 + 1, then 10 + 6.",
+  "2fdf03d248": "Give the split: 6 is 2 and 4 is written. Ask, how many are left after we make 10?",
+  "b231f7aae1": "Give the split: 4 is 1 and 3 is written. Student does 9 + 1, then 10 + 3.",
+  "ed6a128cc9": "Smaller: 9 + 1 first. Then 9 + 3.",
+  "7298c98336": "Give the first step: 4 is written. Student writes the next number and adds.",
+  "ac8d5d35b7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "600cc9fd2a": "Give the fact: double 5 is 10 is written. Student counts on 1.",
+  "ecb0b40b48": "Give the split: 3 is 2 and 1 is written. Student does 8 + 2, then 10 + 1.",
+  "9fcb900215": "Smaller: 7 + 1 first. Then 7 + 2.",
+  "650490dfad": "Give the split: 5 is 2 and 3 is written. Student does 8 + 2, then 10 + 3.",
+  "4e22689d32": "Fewer: choose between 9 + 3 and 2 + 3 first. Then look at the other 2.",
+  "c98944545f": "Give the first step: 9 + 2 is written. Student makes 10 and adds. Then student picks a number.",
+  "d2a8acb6a6": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "22af571f32": "Give the split: 5 is 2 and 3 is written. Student does 8 + 2, then 10 + 3."
+ }
+}

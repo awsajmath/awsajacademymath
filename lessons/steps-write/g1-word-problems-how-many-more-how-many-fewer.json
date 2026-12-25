@@ -1,0 +1,3808 @@
+{
+ "warm-0": {
+  "goal": "We find: 7 + 7 = ?",
+  "steps": [
+   "7 + 7 is a double.",
+   "Start at 7. Count on 7.",
+   "So 7 + 7 = 14."
+  ],
+  "why": "Both parts are the same.",
+  "say": [
+   "7 and 7 is a double.",
+   "Double 7 is 14."
+  ],
+  "answer": "7 + 7 = 14."
+ },
+ "warm-1": {
+  "goal": "We decide: <, > or = for 64 and 46.",
+  "steps": [
+   "64 has 6 tens. 46 has 4 tens.",
+   "6 tens is more than 4 tens.",
+   "So 64 > 46."
+  ],
+  "why": "The number with more tens is greater.",
+  "say": [
+   "Compare the tens first.",
+   "64 is greater than 46."
+  ],
+  "answer": "64 > 46."
+ },
+ "warm-2": {
+  "goal": "We find: 5 tens and 2 ones.",
+  "steps": [
+   "5 tens is 50.",
+   "Count on 2 ones.",
+   "So 5 tens and 2 ones is 52."
+  ],
+  "why": "We write the tens first, then the ones.",
+  "say": [
+   "5 tens is 50.",
+   "5 tens and 2 ones is 52."
+  ],
+  "answer": "5 tens and 2 ones is 52."
+ },
+ "warm-3": {
+  "goal": "We find: 3 + 6 + 7 = ?",
+  "steps": [
+   "Make 10 first: 3 + 7 = 10.",
+   "Count on 6: 11, 12, 13, 14, 15, 16.",
+   "So 3 + 6 + 7 = 16."
+  ],
+  "why": "We can add in any order. 3 and 7 make 10.",
+  "say": [
+   "3 + 7 = 10.",
+   "10 and 6 is 16."
+  ],
+  "answer": "3 + 6 + 7 = 16."
+ },
+ "pre-0": {
+  "goal": "We find: how many more red dots there are.",
+  "steps": [
+   "Match 1 red dot with 1 yellow dot.",
+   "The dots with no partner are the extra dots.",
+   "So there are 2 more red dots."
+  ],
+  "why": "6 is 2 more than 4.",
+  "say": [
+   "Match 1 with 1.",
+   "2 red dots are extra."
+  ],
+  "answer": "There are 2 more red dots."
+ },
+ "pre-1": {
+  "goal": "We find: 11 − 4 = ?",
+  "steps": [
+   "Start at 11.",
+   "4 is 1 and 3. Jump back 1 to 10.",
+   "Jump back 3 more.",
+   "So 11 − 4 = 7."
+  ],
+  "why": "We got to 10 first. Check: 7 + 4 = 11.",
+  "say": [
+   "Back 1 to 10.",
+   "Back 3 more is 7.",
+   "11 − 4 = 7."
+  ],
+  "answer": "11 − 4 = 7."
+ },
+ "pre-2": {
+  "goal": "We find: 8 + 5 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 5 is 2 and 3.",
+   "10 and 3 more is 13.",
+   "So 8 + 5 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "8 and 2 make 10.",
+   "5 is 2 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "8 + 5 = 13."
+ },
+ "ido-0": {
+  "goal": "We find: how many more stickers Sara has than Ali.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9 and 5.",
+   "Draw a Compare bar: 2 bars that start together. Sara: 9. Ali: 5. The extra piece of the long bar is the ? box.",
+   "Find the difference: 9 − 5.",
+   "So 9 − 5 = 4. Sara has 4 more stickers than Ali."
+  ],
+  "why": "The extra piece of the long bar is the difference. Check: 5 + 4 = 9.",
+  "say": [
+   "I find the extra piece.",
+   "9 − 5 = 4.",
+   "Sara has 4 more stickers than Ali."
+  ],
+  "answer": "9 − 5 = 4. Sara has 4 more stickers than Ali.",
+  "pic": {
+   "fp": "h7ak74",
+   "first": true,
+   "make": [
+    [
+     "Put 9 cubes in a row for Sara.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Sara 9",
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put 5 cubes under them for Ali. Start at the same place.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Sara 9",
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "Ali 5",
+        "parts": [
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Match them 1 with 1. How many cubes have no partner?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Sara",
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ]
+        ]
+       },
+       {
+        "lab": "Ali",
+        "parts": [
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+     {
+      "k": "story",
+      "nums": [
+       "9",
+       "5"
+      ],
+      "q": "Find how many more stickers Sara has than Ali."
+     }
+    ],
+    [
+     "Draw 2 bars that start together. The extra piece is the ?.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Sara",
+        "parts": [
+         [
+          9,
+          "9",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "Ali",
+        "parts": [
+         [
+          5,
+          "5",
+          "g"
+         ],
+         [
+          4,
+          "?",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Count on from 5 to 9. How many jumps?",
+     {
+      "k": "line",
+      "lo": 4,
+      "hi": 10,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        5,
+        6,
+        ""
+       ],
+       [
+        6,
+        7,
+        ""
+       ],
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ]
+      ],
+      "ring": [
+       5,
+       9
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "Sara",
+       "parts": [
+        [
+         9,
+         "9",
+         "b"
+        ]
+       ]
+      },
+      {
+       "lab": "Ali",
+       "parts": [
+        [
+         5,
+         "5",
+         "g"
+        ],
+        [
+         4,
+         "4",
+         "y"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 − 5 = 4"
+     ]
+    }
+   ]
+  ]
+ },
+ "ido-1": {
+  "goal": "We find: how many shells Omar has.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 8 and 3.",
+   "Draw a Compare bar: 2 bars that start together. Lulwa: 8. Omar: 8 and 3 more. The long bar is the ? box.",
+   "Add the extra piece: 8 + 3.",
+   "So 8 + 3 = 11. Omar has 11 shells."
+  ],
+  "why": "Omar has the same as Lulwa and 3 more. We add. Check: 11 − 3 = 8.",
+  "say": [
+   "The same as 8 and 3 more.",
+   "8 + 3 = 11.",
+   "Omar has 11 shells."
+  ],
+  "answer": "8 + 3 = 11. Omar has 11 shells."
+ },
+ "ido-2": {
+  "goal": "We find: how many beads Hamad has.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 12 and 4.",
+   "Draw a Compare bar: 2 bars that start together. Fatima: 12. The extra piece is 4. The short bar is the ? box.",
+   "Take away the extra piece: 12 − 4.",
+   "So 12 − 4 = 8. Hamad has 8 beads."
+  ],
+  "why": "Hamad has 4 fewer. We take away the extra piece. Check: 8 + 4 = 12.",
+  "say": [
+   "4 fewer than 12.",
+   "12 − 4 = 8.",
+   "Hamad has 8 beads."
+  ],
+  "answer": "12 − 4 = 8. Hamad has 8 beads."
+ },
+ "wedo-0": {
+  "goal": "We find: how many fewer blue cars there are.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 13 and 8.",
+   "Draw a Compare bar: 2 bars that start together. Red cars: 13. Blue cars: 8. The extra piece of the long bar is the ? box.",
+   "Find the difference: 13 − 8.",
+   "So 13 − 8 = 5. There are 5 fewer blue cars than red cars."
+  ],
+  "why": "The extra piece of the long bar is the difference. Check: 8 + 5 = 13.",
+  "say": [
+   "I find the extra piece.",
+   "13 − 8 = 5.",
+   "There are 5 fewer blue cars than red cars."
+  ],
+  "answer": "13 − 8 = 5. There are 5 fewer blue cars than red cars.",
+  "pic": {
+   "fp": "bcg8og",
+   "first": true,
+   "make": [
+    [
+     "Put 13 cubes in a row for the red cars.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Red cars 13",
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put 8 cubes under them for the blue cars. Start at the same place.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Red cars 13",
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "Blue cars 8",
+        "parts": [
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Match them 1 with 1. How many cubes have no partner?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Red cars",
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ]
+        ]
+       },
+       {
+        "lab": "Blue cars",
+        "parts": [
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+     {
+      "k": "story",
+      "nums": [
+       "13",
+       "8"
+      ],
+      "q": "Find how many fewer blue cars there are."
+     }
+    ],
+    [
+     "Draw 2 bars that start together. The extra piece is the ?.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Red cars",
+        "parts": [
+         [
+          13,
+          "13",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "Blue cars",
+        "parts": [
+         [
+          8,
+          "8",
+          "g"
+         ],
+         [
+          5,
+          "?",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Count on from 8 to 13. How many jumps?",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 14,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ]
+      ],
+      "ring": [
+       8,
+       13
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "Red cars",
+       "parts": [
+        [
+         13,
+         "13",
+         "b"
+        ]
+       ]
+      },
+      {
+       "lab": "Blue cars",
+       "parts": [
+        [
+         8,
+         "8",
+         "g"
+        ],
+        [
+         5,
+         "5",
+         "y"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "13 − 8 = 5"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many books Adam has.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 11 and 5.",
+   "Draw a Compare bar: 2 bars that start together. Noor: 11. Adam: 11 and 5 more. The long bar is the ? box.",
+   "Add the extra piece: 11 + 5.",
+   "So 11 + 5 = 16. Adam has 16 books."
+  ],
+  "why": "Adam has the same as Noor and 5 more. We add. Check: 16 − 5 = 11.",
+  "say": [
+   "The same as 11 and 5 more.",
+   "11 + 5 = 16.",
+   "Adam has 16 books."
+  ],
+  "answer": "11 + 5 = 16. Adam has 16 books."
+ },
+ "wedo-2": {
+  "goal": "We find: how many grapes Rashid has.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 15 and 6.",
+   "Draw a Compare bar: 2 bars that start together. Dana: 15. The extra piece is 6. The short bar is the ? box.",
+   "Take away the extra piece: 15 − 6.",
+   "So 15 − 6 = 9. Rashid has 9 grapes."
+  ],
+  "why": "Rashid has 6 fewer. We take away the extra piece. Check: 9 + 6 = 15.",
+  "say": [
+   "6 fewer than 15.",
+   "15 − 6 = 9.",
+   "Rashid has 9 grapes."
+  ],
+  "answer": "15 − 6 = 9. Rashid has 9 grapes."
+ },
+ "wedo-3": {
+  "goal": "We find: how many more girls there are than boys.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 14 and 7.",
+   "Draw a Compare bar: 2 bars that start together. Girls: 14. Boys: 7. The extra piece of the long bar is the ? box.",
+   "Find the difference: 14 − 7.",
+   "So 14 − 7 = 7. There are 7 more girls than boys."
+  ],
+  "why": "The extra piece of the long bar is the difference. Check: 7 + 7 = 14.",
+  "say": [
+   "I find the extra piece.",
+   "14 − 7 = 7.",
+   "There are 7 more girls than boys."
+  ],
+  "answer": "14 − 7 = 7. There are 7 more girls than boys.",
+  "pic": {
+   "fp": "vf4dco",
+   "first": true,
+   "make": [
+    [
+     "Put 14 cubes in a row for the girls.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Girls 14",
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put 7 cubes under them for the boys. Start at the same place.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Girls 14",
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "Boys 7",
+        "parts": [
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Match them 1 with 1. How many cubes have no partner?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Girls",
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ]
+        ]
+       },
+       {
+        "lab": "Boys",
+        "parts": [
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+     {
+      "k": "story",
+      "nums": [
+       "14",
+       "7"
+      ],
+      "q": "Find how many more girls there are than boys."
+     }
+    ],
+    [
+     "Draw 2 bars that start together. The extra piece is the ?.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Girls",
+        "parts": [
+         [
+          14,
+          "14",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "Boys",
+        "parts": [
+         [
+          7,
+          "7",
+          "g"
+         ],
+         [
+          7,
+          "?",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Count on from 7 to 14. How many jumps?",
+     {
+      "k": "line",
+      "lo": 6,
+      "hi": 15,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ],
+       [
+        13,
+        14,
+        ""
+       ]
+      ],
+      "ring": [
+       7,
+       14
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "Girls",
+       "parts": [
+        [
+         14,
+         "14",
+         "b"
+        ]
+       ]
+      },
+      {
+       "lab": "Boys",
+       "parts": [
+        [
+         7,
+         "7",
+         "g"
+        ],
+        [
+         7,
+         "7",
+         "y"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "14 − 7 = 7"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many more pens Huda has than Saad.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 10 and 7.",
+   "Draw a Compare bar: 2 bars that start together. Huda: 10. Saad: 7. The extra piece of the long bar is the ? box.",
+   "Find the difference: 10 − 7.",
+   "So 10 − 7 = 3. Huda has 3 more pens than Saad."
+  ],
+  "why": "The extra piece of the long bar is the difference. Check: 7 + 3 = 10.",
+  "say": [
+   "I find the extra piece.",
+   "10 − 7 = 3.",
+   "Huda has 3 more pens than Saad."
+  ],
+  "answer": "10 − 7 = 3. Huda has 3 more pens than Saad.",
+  "pic": {
+   "fp": "t36iyn",
+   "first": true,
+   "make": [
+    [
+     "Put 10 cubes in a row for Huda.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Huda 10",
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put 7 cubes under them for Saad. Start at the same place.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Huda 10",
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "Saad 7",
+        "parts": [
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Match them 1 with 1. How many cubes have no partner?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Huda",
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ]
+        ]
+       },
+       {
+        "lab": "Saad",
+        "parts": [
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+     {
+      "k": "story",
+      "nums": [
+       "10",
+       "7"
+      ],
+      "q": "Find how many more pens Huda has than Saad."
+     }
+    ],
+    [
+     "Draw 2 bars that start together. The extra piece is the ?.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Huda",
+        "parts": [
+         [
+          10,
+          "10",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "Saad",
+        "parts": [
+         [
+          7,
+          "7",
+          "g"
+         ],
+         [
+          3,
+          "?",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Count on from 7 to 10. How many jumps?",
+     {
+      "k": "line",
+      "lo": 6,
+      "hi": 11,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ]
+      ],
+      "ring": [
+       7,
+       10
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "Huda",
+       "parts": [
+        [
+         10,
+         "10",
+         "b"
+        ]
+       ]
+      },
+      {
+       "lab": "Saad",
+       "parts": [
+        [
+         7,
+         "7",
+         "g"
+        ],
+        [
+         3,
+         "3",
+         "y"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 − 7 = 3"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many cars Bilal has.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 6 and 2.",
+   "Draw a Compare bar: 2 bars that start together. Mona: 6. Bilal: 6 and 2 more. The long bar is the ? box.",
+   "Add the extra piece: 6 + 2.",
+   "So 6 + 2 = 8. Bilal has 8 cars."
+  ],
+  "why": "Bilal has the same as Mona and 2 more. We add. Check: 8 − 2 = 6.",
+  "say": [
+   "The same as 6 and 2 more.",
+   "6 + 2 = 8.",
+   "Bilal has 8 cars."
+  ],
+  "answer": "6 + 2 = 8. Bilal has 8 cars."
+ },
+ "youdo-2": {
+  "goal": "We find: how many dates Khalid has.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 14 and 5.",
+   "Draw a Compare bar: 2 bars that start together. Asma: 14. The extra piece is 5. The short bar is the ? box.",
+   "Take away the extra piece: 14 − 5.",
+   "So 14 − 5 = 9. Khalid has 9 dates."
+  ],
+  "why": "Khalid has 5 fewer. We take away the extra piece. Check: 9 + 5 = 14.",
+  "say": [
+   "5 fewer than 14.",
+   "14 − 5 = 9.",
+   "Khalid has 9 dates."
+  ],
+  "answer": "14 − 5 = 9. Khalid has 9 dates."
+ },
+ "youdo-3": {
+  "goal": "We find: how many Sara and Omar could have.",
+  "steps": [
+   "Sara has 3 more than Omar.",
+   "Pick a number for Omar.",
+   "Add 3 to find Sara's number.",
+   "So one way is Sara 7 and Omar 4. There are more ways."
+  ],
+  "why": "The difference is always 3.",
+  "say": [
+   "Sara has 3 more.",
+   "4 and 3 more is 7.",
+   "There is more than one way."
+  ],
+  "answer": "One way: Sara 7, Omar 4. Another way: Sara 8, Omar 5.",
+  "pic": {
+   "fp": "85qssg",
+   "first": true,
+   "make": [
+    [
+     "Put out 4 blue counters for Omar. You can pick any number.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          4,
+          "b"
+         ]
+        ],
+        {
+         "lab": "Omar"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Give Sara the same. Then put 3 more.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           4,
+           "b"
+          ],
+          [
+           3,
+           "y"
+          ]
+         ],
+         {
+          "lab": "Sara"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           4,
+           "b"
+          ]
+         ],
+         {
+          "lab": "Omar"
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Can you find a new way? Put 1 more in each row.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           5,
+           "b"
+          ],
+          [
+           3,
+           "y"
+          ]
+         ],
+         {
+          "lab": "Sara"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "b"
+          ]
+         ],
+         {
+          "lab": "Omar"
+         }
+        ]
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Sara's bar is 3 longer. The numbers are missing.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Sara",
+        "parts": [
+         [
+          4,
+          "?",
+          "b"
+         ],
+         [
+          3,
+          "3",
+          "y"
+         ]
+        ]
+       },
+       {
+        "lab": "Omar",
+        "parts": [
+         [
+          4,
+          "?",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Pick a number for Omar. We pick 4.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Sara",
+        "parts": [
+         [
+          4,
+          "4",
+          "b"
+         ],
+         [
+          3,
+          "3",
+          "y"
+         ]
+        ]
+       },
+       {
+        "lab": "Omar",
+        "parts": [
+         [
+          4,
+          "4",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "4 and 3 more. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 3,
+      "hi": 8,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        4,
+        5,
+        "1"
+       ],
+       [
+        5,
+        6,
+        "2"
+       ],
+       [
+        6,
+        7,
+        "3"
+       ]
+      ],
+      "ring": [
+       4
+      ],
+      "ask": [
+       7
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "Sara",
+       "parts": [
+        [
+         4,
+         "4",
+         "b"
+        ],
+        [
+         3,
+         "3",
+         "y"
+        ]
+       ]
+      },
+      {
+       "lab": "Omar",
+       "parts": [
+        [
+         4,
+         "4",
+         "b"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + 3 = 7"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-4": {
+  "goal": "We find: how many stamps Rami has.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9 and 8.",
+   "Draw a Compare bar: 2 bars that start together. Maha: 9. Rami: 9 and 8 more. The long bar is the ? box.",
+   "Add the extra piece: 9 + 8.",
+   "So 9 + 8 = 17. Rami has 17 stamps."
+  ],
+  "why": "Rami has the same as Maha and 8 more. We add. Check: 17 − 8 = 9.",
+  "say": [
+   "The same as 9 and 8 more.",
+   "9 + 8 = 17.",
+   "Rami has 17 stamps."
+  ],
+  "answer": "9 + 8 = 17. Rami has 17 stamps."
+ },
+ "youdo-5": {
+  "goal": "We find: how many fewer oranges there are than apples.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 16 and 9.",
+   "Draw a Compare bar: 2 bars that start together. Apples: 16. Oranges: 9. The extra piece of the long bar is the ? box.",
+   "Find the difference: 16 − 9.",
+   "So 16 − 9 = 7. There are 7 fewer oranges than apples."
+  ],
+  "why": "The extra piece of the long bar is the difference. Check: 9 + 7 = 16.",
+  "say": [
+   "I find the extra piece.",
+   "16 − 9 = 7.",
+   "There are 7 fewer oranges than apples."
+  ],
+  "answer": "16 − 9 = 7. There are 7 fewer oranges than apples.",
+  "pic": {
+   "fp": "fl19vr",
+   "first": true,
+   "make": [
+    [
+     "Put 16 cubes in a row for the apples.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Apples 16",
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put 9 cubes under them for the oranges. Start at the same place.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Apples 16",
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "Oranges 9",
+        "parts": [
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Match them 1 with 1. How many cubes have no partner?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Apples",
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ]
+        ]
+       },
+       {
+        "lab": "Oranges",
+        "parts": [
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+     {
+      "k": "story",
+      "nums": [
+       "16",
+       "9"
+      ],
+      "q": "Find how many fewer oranges there are than apples."
+     }
+    ],
+    [
+     "Draw 2 bars that start together. The extra piece is the ?.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Apples",
+        "parts": [
+         [
+          16,
+          "16",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "Oranges",
+        "parts": [
+         [
+          9,
+          "9",
+          "g"
+         ],
+         [
+          7,
+          "?",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Count on from 9 to 16. How many jumps?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 17,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ],
+       [
+        13,
+        14,
+        ""
+       ],
+       [
+        14,
+        15,
+        ""
+       ],
+       [
+        15,
+        16,
+        ""
+       ]
+      ],
+      "ring": [
+       9,
+       16
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "Apples",
+       "parts": [
+        [
+         16,
+         "16",
+         "b"
+        ]
+       ]
+      },
+      {
+       "lab": "Oranges",
+       "parts": [
+        [
+         9,
+         "9",
+         "g"
+        ],
+        [
+         7,
+         "7",
+         "y"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "16 − 9 = 7"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-6": {
+  "goal": "We decide: is Huda right?",
+  "steps": [
+   "Lina has more. Lina's bar is longer.",
+   "Zain has 4 fewer than Lina.",
+   "Take away the extra piece: 11 − 4.",
+   "So circle False. 11 − 4 = 7. Zain has 7 shells."
+  ],
+  "why": "Zain's bar is the short bar, so it is less than 11.",
+  "say": [
+   "Lina has more.",
+   "11 − 4 = 7.",
+   "Huda is not right."
+  ],
+  "answer": "False. 11 − 4 = 7. Zain has 7 shells.",
+  "pic": {
+   "fp": "1n8g5qx",
+   "first": true,
+   "make": [
+    [
+     "Put 11 blue counters for Lina.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          11,
+          "b"
+         ]
+        ],
+        {
+         "lab": "Lina 11"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Lina has 4 more than Zain. Show the 4 extra in yellow.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          7,
+          "b"
+         ],
+         [
+          4,
+          "y"
+         ]
+        ],
+        {
+         "lab": "Lina 11"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Zain has the same as the blue counters. How many?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           7,
+           "b"
+          ],
+          [
+           4,
+           "y"
+          ]
+         ],
+         {
+          "lab": "Lina 11"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           7,
+           "b"
+          ]
+         ],
+         {
+          "lab": "Zain ?"
+         }
+        ]
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read it two times. Teacher reads, class says it back. Whose bar is longer?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Lina",
+        "parts": [
+         [
+          11,
+          "11",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "Zain",
+        "parts": [
+         [
+          7,
+          "?",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "The extra piece is 4. Can Zain have 15?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Lina",
+        "parts": [
+         [
+          7,
+          "",
+          "b"
+         ],
+         [
+          4,
+          "4",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "Zain",
+        "parts": [
+         [
+          7,
+          "?",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Take away the extra piece. 11 − 4 = ?",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Lina",
+         "parts": [
+          [
+           7,
+           "",
+           "b"
+          ],
+          [
+           4,
+           "4",
+           "g"
+          ]
+         ]
+        },
+        {
+         "lab": "Zain",
+         "parts": [
+          [
+           7,
+           "?",
+           "y"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "11 − 4 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "Lina",
+       "parts": [
+        [
+         7,
+         "",
+         "b"
+        ],
+        [
+         4,
+         "4",
+         "g"
+        ]
+       ]
+      },
+      {
+       "lab": "Zain",
+       "parts": [
+        [
+         7,
+         "7",
+         "y"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "11 − 4 = 7"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-7": {
+  "goal": "We find: how many Noor and Hamad could have.",
+  "steps": [
+   "Noor has 5 more than Hamad.",
+   "Pick a number for Hamad.",
+   "Add 5 to find Noor's number.",
+   "So one way is Noor 11 and Hamad 6. There are more ways."
+  ],
+  "why": "The difference is always 5.",
+  "say": [
+   "Noor has 5 more.",
+   "6 and 5 more is 11.",
+   "There is more than one way."
+  ],
+  "answer": "One way: Noor 11, Hamad 6. Another way: Noor 12, Hamad 7.",
+  "pic": {
+   "fp": "wgoha0",
+   "first": true,
+   "make": [
+    [
+     "Put out 6 blue counters for Hamad. You can pick any number.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          6,
+          "b"
+         ]
+        ],
+        {
+         "lab": "Hamad"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Give Noor the same. Then put 5 more.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           6,
+           "b"
+          ],
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "lab": "Noor"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           6,
+           "b"
+          ]
+         ],
+         {
+          "lab": "Hamad"
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Can you find a new way? Put 1 more in each row.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           7,
+           "b"
+          ],
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "lab": "Noor"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           7,
+           "b"
+          ]
+         ],
+         {
+          "lab": "Hamad"
+         }
+        ]
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Noor's bar is 5 longer. The numbers are missing.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Noor",
+        "parts": [
+         [
+          6,
+          "?",
+          "b"
+         ],
+         [
+          5,
+          "5",
+          "y"
+         ]
+        ]
+       },
+       {
+        "lab": "Hamad",
+        "parts": [
+         [
+          6,
+          "?",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Pick a number for Hamad. We pick 6.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Noor",
+        "parts": [
+         [
+          6,
+          "6",
+          "b"
+         ],
+         [
+          5,
+          "5",
+          "y"
+         ]
+        ]
+       },
+       {
+        "lab": "Hamad",
+        "parts": [
+         [
+          6,
+          "6",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "6 and 5 more. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 5,
+      "hi": 12,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        6,
+        7,
+        "1"
+       ],
+       [
+        7,
+        8,
+        "2"
+       ],
+       [
+        8,
+        9,
+        "3"
+       ],
+       [
+        9,
+        10,
+        "4"
+       ],
+       [
+        10,
+        11,
+        "5"
+       ]
+      ],
+      "ring": [
+       6
+      ],
+      "ask": [
+       11
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "Noor",
+       "parts": [
+        [
+         6,
+         "6",
+         "b"
+        ],
+        [
+         5,
+         "5",
+         "y"
+        ]
+       ]
+      },
+      {
+       "lab": "Hamad",
+       "parts": [
+        [
+         6,
+         "6",
+         "b"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + 5 = 11"
+     ]
+    }
+   ]
+  ]
+ },
+ "exit-0": {
+  "goal": "We find: how many more marbles Ali has than Maryam.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 13 and 6.",
+   "Draw a Compare bar: 2 bars that start together. Ali: 13. Maryam: 6. The extra piece of the long bar is the ? box.",
+   "Find the difference: 13 − 6.",
+   "So 13 − 6 = 7. Ali has 7 more marbles than Maryam."
+  ],
+  "why": "The extra piece of the long bar is the difference. Check: 6 + 7 = 13.",
+  "say": [
+   "I find the extra piece.",
+   "13 − 6 = 7.",
+   "Ali has 7 more marbles than Maryam."
+  ],
+  "answer": "13 − 6 = 7. Ali has 7 more marbles than Maryam.",
+  "pic": {
+   "fp": "haumrt",
+   "first": true,
+   "make": [
+    [
+     "Put 13 cubes in a row for Ali.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Ali 13",
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put 6 cubes under them for Maryam. Start at the same place.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Ali 13",
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "Maryam 6",
+        "parts": [
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Match them 1 with 1. How many cubes have no partner?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Ali",
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ]
+        ]
+       },
+       {
+        "lab": "Maryam",
+        "parts": [
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+     {
+      "k": "story",
+      "nums": [
+       "13",
+       "6"
+      ],
+      "q": "Find how many more marbles Ali has than Maryam."
+     }
+    ],
+    [
+     "Draw 2 bars that start together. The extra piece is the ?.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Ali",
+        "parts": [
+         [
+          13,
+          "13",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "Maryam",
+        "parts": [
+         [
+          6,
+          "6",
+          "g"
+         ],
+         [
+          7,
+          "?",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Count on from 6 to 13. How many jumps?",
+     {
+      "k": "line",
+      "lo": 5,
+      "hi": 14,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        6,
+        7,
+        ""
+       ],
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ]
+      ],
+      "ring": [
+       6,
+       13
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "Ali",
+       "parts": [
+        [
+         13,
+         "13",
+         "b"
+        ]
+       ]
+      },
+      {
+       "lab": "Maryam",
+       "parts": [
+        [
+         6,
+         "6",
+         "g"
+        ],
+        [
+         7,
+         "7",
+         "y"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "13 − 6 = 7"
+     ]
+    }
+   ]
+  ]
+ },
+ "exit-1": {
+  "goal": "We find: how many beads Omar has.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 8 and 4.",
+   "Draw a Compare bar: 2 bars that start together. Dana: 8. Omar: 8 and 4 more. The long bar is the ? box.",
+   "Add the extra piece: 8 + 4.",
+   "So 8 + 4 = 12. Omar has 12 beads."
+  ],
+  "why": "Omar has the same as Dana and 4 more. We add. Check: 12 − 4 = 8.",
+  "say": [
+   "The same as 8 and 4 more.",
+   "8 + 4 = 12.",
+   "Omar has 12 beads."
+  ],
+  "answer": "8 + 4 = 12. Omar has 12 beads."
+ }
+}

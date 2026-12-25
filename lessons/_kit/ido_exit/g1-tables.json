@@ -1,0 +1,390 @@
+{
+ "id": "G1_Tables",
+ "module": "g1_tables",
+ "gap": "The Exit asks how many more. The I Dos only count and write totals.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Count the tally marks. Write the totals. How many more days had sun than rain?\", svg=svg.side_by_side(dtable([\"Weather\", \"Tally\", \"Total\"], [[\"sun\", (\"t\", 11), None], [\"rain\", (\"t\", 4), None]], widths=[150, 200, 110]), svg._svg(190, 90, '<rect x=\"4\" y=\"16\" width=\"76\" height=\"58\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"92\" y=\"56\" font-family=\"Andika, sans-serif\" font-size=\"32\">more</text>'), gap=36).replace(\"<svg \", '<svg data-write=\"1\" ', 1), work=\"\", a=\"sun 11, rain 4; 11 − 4 = 7 more\", notes=\"Sun: 5, 10, 11. Rain: 4. Line up 11 and 4. How many more means find the extra part: 11 − 4 = 7. 7 more days had sun.\")",
+   "g": {
+    "intro": "In this problem we count tally marks and find how many more.",
+    "teach": "“How many more” means compare: we take 4 from 11.",
+    "how": [
+     "Sun: 5, 10, 11. Write 11.",
+     "Rain: 4. Write 4.",
+     "How many more? 11 − 4 = 7.",
+     "Write 7."
+    ],
+    "say": "Sun is 11. Rain is 4. / *How many more?* | 11 − 4 = [7]. / [7] more days had sun.",
+    "tier": "Fewer: write the 2 totals first. Then line up 11 cubes and 4 cubes.",
+    "watch": "Writing 15 (adding). Response: “How many MORE? Find the extra part.”",
+    "concrete": [
+     "Make a stick of 11 cubes for sun and 4 cubes for rain.",
+     "Put them side by side.",
+     "Count the extra cubes: 7."
+    ],
+    "visual": [
+     "Draw a bar of 11 for sun and a bar of 4 under it for rain.",
+     "Shade the extra part.",
+     "11 − 4 = 7."
+    ],
+    "words": "Line up the 2 numbers. How many extra days had sun?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "sun",
+        "value": 11
+       },
+       {
+        "label": "rain",
+        "value": 4
+       }
+      ],
+      "diff": "?",
+      "answer": 7
+     },
+     {
+      "k": "cube",
+      "towers": [
+       11,
+       4
+      ]
+     },
+     {
+      "k": "tally",
+      "cats": [
+       "sun",
+       "rain"
+      ],
+      "counts": [
+       11,
+       4
+      ],
+      "hide": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count the 5s first. Then find the extra days: 11 − 4.",
+    "ask": "How many more days had sun?",
+    "right": "sun 11, rain 4; 11 − 4 = 7 more",
+    "mistake": "Writes 11 more: gives the sun total, not the extra part."
+   },
+   "steps": {
+    "goal": "We find: the totals, and how many more days had sun.",
+    "steps": [
+     "Sun: count the 5s, then 1 more: 5, 10, 11.",
+     "Rain: 1, 2, 3, 4.",
+     "Draw 2 bars. Line them up. Find the extra part.",
+     "Subtract: 11 − 4.",
+     "So 11 − 4 = 7. 7 more days had sun than rain."
+    ],
+    "why": "We match the 4 with 4. The part left over is the extra part.",
+    "say": [
+     "Sun is 11. Rain is 4.",
+     "I line up the 2 bars.",
+     "11 − 4 = 7. 7 more."
+    ],
+    "answer": "Sun 11, rain 4. 11 − 4 = 7. 7 more days had sun.",
+    "pic": {
+     "make": [
+      [
+       "Make a stick of 11 cubes for sun and 4 cubes for rain.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "sun",
+          "parts": [
+           [
+            11,
+            "11",
+            "y"
+           ]
+          ]
+         },
+         {
+          "lab": "rain",
+          "parts": [
+           [
+            4,
+            "4",
+            "b"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Put them side by side. How many extra cubes?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "sun",
+          "parts": [
+           [
+            11,
+            "11",
+            "y"
+           ]
+          ]
+         },
+         {
+          "lab": "rain",
+          "parts": [
+           [
+            4,
+            "4",
+            "b"
+           ],
+           [
+            7,
+            "?",
+            "d"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Count the marks for sun: 5, 10, 11.",
+       {
+        "k": "tab",
+        "head": [
+         "Weather",
+         "Total"
+        ],
+        "rows": [
+         [
+          "sun",
+          "11"
+         ],
+         [
+          "rain",
+          "?"
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the marks for rain. Write the totals.",
+       {
+        "k": "tab",
+        "head": [
+         "Weather",
+         "Total"
+        ],
+        "rows": [
+         [
+          "sun",
+          "11"
+         ],
+         [
+          "rain",
+          "4"
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw 2 bars. Line them up. Find the extra part.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "sun",
+          "parts": [
+           [
+            11,
+            "11",
+            "y"
+           ]
+          ]
+         },
+         {
+          "lab": "rain",
+          "parts": [
+           [
+            4,
+            "4",
+            "b"
+           ],
+           [
+            7,
+            "?",
+            "d"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "tab",
+       "head": [
+        "Weather",
+        "Total"
+       ],
+       "rows": [
+        [
+         "sun",
+         "11"
+        ],
+        [
+         "rain",
+         "?"
+        ]
+       ]
+      },
+      {
+       "k": "tab",
+       "head": [
+        "Weather",
+        "Total"
+       ],
+       "rows": [
+        [
+         "sun",
+         "11"
+        ],
+        [
+         "rain",
+         "4"
+        ]
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "sun",
+         "parts": [
+          [
+           11,
+           "11",
+           "y"
+          ]
+         ]
+        },
+        {
+         "lab": "rain",
+         "parts": [
+          [
+           4,
+           "4",
+           "b"
+          ],
+          [
+           7,
+           "?",
+           "d"
+          ]
+         ]
+        }
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "sun",
+          "parts": [
+           [
+            11,
+            "11",
+            "y"
+           ]
+          ]
+         },
+         {
+          "lab": "rain",
+          "parts": [
+           [
+            4,
+            "4",
+            "b"
+           ],
+           [
+            7,
+            "?",
+            "d"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "11 − 4 = ?",
+          38
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "sun",
+          "parts": [
+           [
+            11,
+            "11",
+            "y"
+           ]
+          ]
+         },
+         {
+          "lab": "rain",
+          "parts": [
+           [
+            4,
+            "4",
+            "b"
+           ],
+           [
+            7,
+            "7 more",
+            "g"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "11 − 4 = {b:7}",
+          38
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "15 cubes (11 yellow, 4 blue)",
+   "show": [
+    "7",
+    "11",
+    "4"
+   ]
+  }
+ }
+}

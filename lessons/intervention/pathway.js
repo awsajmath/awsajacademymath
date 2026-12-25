@@ -351,7 +351,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const num = (c, f) => (c === f ? c : `<span class="pwl-nc">${c}</span><span class="pwl-nf">${f}</span>`);
     const row = (st, id, r, nc, nf) => {
       const l = by[id], many = st.lessons.length > 1, name = US(many && l ? l.title : st.title), nl = (st.builds_on || []).length + (st.needed_for || []).length;
-      const t = `<div class="pc-t t" title="${esc(name)}"><b role="button" tabindex="0" data-pc-big="1" aria-expanded="true" title="Back to one line">${esc(name)}</b>` +
+      const t = `<div class="pc-t t" title="${esc(name)}"><b role="button" tabindex="0" data-pc-big="1" aria-expanded="true" title="Back to one line">${esc(name)}</b>` + (l && window.AwsajTwoDays ? window.AwsajTwoDays.chip(slugOf(l.path)) : '') +
         (st.critical ? `<span class="pwl-tag c pwl-nf" title="${st.critical_from ? 'Essential pacing step (no power standards are marked for this grade)' : 'Power standard on the pacing guide'}">Critical</span>` : '') +
         (nl ? `<button type="button" class="pc-lk${(st.needed_for || []).length ? '' : ' bo'}" data-pw-links="${esc(st.step)}" aria-haspopup="dialog" aria-expanded="false" title="What this lesson builds on, and what it is needed for">Links</button>` : '') + ((st.builds_on || []).length ? `<div class="pc-bo">${links('Builds on:', st.builds_on)}</div>` : '') + '</div>';
       const k = l ? slugOf(l.path) : '';
@@ -913,7 +913,9 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   { const sb = document.createElement('script'); sb.src = up + 'strandbar.js'; sb.onload = () => window.AwsajStrandBar && window.AwsajStrandBar.mount({ root: ROOT, up, slug }); document.head.appendChild(sb); }
   // lessons/tests/assess.js: which assessment when, and the test files that exist (lessons/tests/index.json)
   const assess = new Promise(res => { const sc = document.createElement('script'); sc.src = ROOT + 'lessons/tests/assess.js'; sc.onload = () => res(window.AwsajAssess.load(ROOT)); sc.onerror = () => res({ T: {}, IU: {} }); document.head.appendChild(sc); });
-  Promise.all([fetch(up + 'pathways.json').then(r => r.json()), fetch(ROOT + 'lessons/index.json').then(r => (r.ok ? r.json() : { lessons: [] })).catch(() => ({ lessons: [] })), assess, calLoad(ROOT)]).then(([pw, ix, AT]) => {   // calLoad: home/when.js + home/calendar.js first (re-audit 20 Dec)
+  // lessons/player/twodays.js: the "1 or 2 days" chip on the longest lessons
+  const twoDays = new Promise(res => { if (window.AwsajTwoDays) return res(); const sc = document.createElement('script'); sc.src = ROOT + 'lessons/player/twodays.js'; sc.onload = sc.onerror = () => res(); document.head.appendChild(sc); });
+  Promise.all([fetch(up + 'pathways.json').then(r => r.json()), fetch(ROOT + 'lessons/index.json').then(r => (r.ok ? r.json() : { lessons: [] })).catch(() => ({ lessons: [] })), assess, calLoad(ROOT), twoDays]).then(([pw, ix, AT]) => {   // calLoad: home/when.js + home/calendar.js first (re-audit 20 Dec)
     const by = {}; (ix.lessons || []).forEach(l => { by[l.id] = l; });
     const banner = `<p class="pw-banner">${ic('info')}<span><b>Give the strand assessment once per strand${slug ? '' : ' (on each strand page)'}.</b> The result tells you where to start each student.${slug ? ' <a href="#pw-when">When to give each assessment</a>' : ''}</span></p>`;
     const s = slug && pw.strands.find(x => x.id === slug);

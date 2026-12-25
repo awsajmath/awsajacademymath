@@ -9,7 +9,7 @@
   {"n": 7, "say": "We join or fold shapes to make new shapes.", "ask": "What does fold mean?", "look_for": {"right": "Bend the paper so the edges meet.", "mistake": "Thinks fold means cut."}},
   {"n": 8, "say": "I join 2 rectangles.", "ask": "What shape do they make?", "look_for": {"right": "A square. The shapes make a square.", "mistake": "Lets the shapes overlap."}},
   {"n": 9, "say": "I fold the square.", "ask": "What shape do you see?", "look_for": {"right": "A rectangle.", "mistake": "Still calls it a square."}},
-  {"n": 10, "say": "Let's join 2 squares.", "ask": "What shape do they make?", "look_for": {"right": "A rectangle (2 long sides, 2 short sides).", "mistake": "Says 2 squares, not one new shape."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What shape do they make?", "look_for": {"right": "Mariam: A rectangle (2 long sides, 2 short sides).", "mistake": "Khalid: does not look at the long sides."}},
   {"n": 11, "say": "Let's fold the rectangle.", "ask": "What shape do you see?", "look_for": {"right": "A square.", "mistake": "Folds the wrong way and gets a thin rectangle."}},
   {"n": 12, "say": "Fold the square 2 times.", "ask": "How many small shapes?", "look_for": {"right": "4 small squares inside.", "mistake": "Counts the fold lines, not the shapes."}},
   {"n": 13, "say": "Fill the big square with shapes.", "ask": "Are there any gaps?", "look_for": {"right": "Like 1 rectangle and 2 squares, with no gaps.", "mistake": "Leaves gaps between the shapes."}},

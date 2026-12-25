@@ -213,38 +213,21 @@
   "fill": ["2"]
  },
  "ido-1": {
-  "goal": "We find: how many cups fill the bucket.",
+  "goal": "We find: how many cups fill 2 bottles.",
   "steps": [
-   "Look at the cups. Each cup is full.",
-   "The top row is 5 cups.",
-   "Start at 5. Count on.",
-   "So 6 cups fill the bucket. The capacity is 6 cups."
+   "3 cups fill the first bottle.",
+   "3 more cups fill the next bottle.",
+   "Start at 3. Count on 3.",
+   "So 3 + 3 = 6. 6 cups fill 2 bottles."
   ],
-  "why": "Capacity is how much the bucket holds. We count full cups.",
+  "why": "Each bottle needs the same number of cups. 2 bottles need 3 and 3 more.",
   "say": [
-   "Each cup is full.",
-   "6 cups fill the bucket.",
-   "The capacity is 6 cups."
+   "3 cups for 1 bottle.",
+   "3 more for the next bottle.",
+   "6 cups in all."
   ],
-  "answer": "The capacity of the bucket is 6 cups.",
-  "pic": {
-   "fp": "1vma6np",
-   "make": [
-    ["Fill 1 cup to the top. The bucket is empty.", {"k": "own", "marks": [["fill", 4, 55.6, 142, 116.4, "w"], ["path", "M10,57.6 L29.5,172 H120.5 L140,57.6 Z", "k"], ["fill", 321, -20, 810, 246, "w"], ["fill", 166, -20, 44, 246, "w"], ["fill", 206, 82, 810, 186, "w"], ["line", 217, 20, 299, 20, "r"]]}],
-    ["Pour it into the bucket. Put down 1 cube.", {"k": "own", "marks": [["fill", 4, 55.6, 142, 97.33333333333334, "w"], ["path", "M10,57.6 L29.5,172 H120.5 L140,57.6 Z", "k"], ["fill", 151, -20, 810, 246, "w"], ["fill", 206, 69.0, 48, 48, "y"], ["fill", 206, 69.0, 48, 48, "y"], ["path", "M206,69.0 h48 v48 h-48 Z", "k"]]}],
-    ["Pour 1 more full cup. Put down 1 more cube.", {"k": "own", "marks": [["fill", 4, 55.6, 142, 78.26666666666668, "w"], ["path", "M10,57.6 L29.5,172 H120.5 L140,57.6 Z", "k"], ["fill", 151, -20, 810, 246, "w"], ["fill", 206, 69.0, 48, 48, "y"], ["fill", 206, 69.0, 48, 48, "y"], ["path", "M206,69.0 h48 v48 h-48 Z", "k"], ["fill", 264, 69.0, 48, 48, "y"], ["fill", 264, 69.0, 48, 48, "y"], ["path", "M264,69.0 h48 v48 h-48 Z", "k"]]}],
-    ["Pour until the bucket is full. Count the cubes.", {"k": "own", "marks": [["fill", 151, -20, 810, 246, "w"], ["fill", 206, 69.0, 48, 48, "y"], ["fill", 206, 69.0, 48, 48, "y"], ["path", "M206,69.0 h48 v48 h-48 Z", "k"], ["fill", 264, 69.0, 48, 48, "y"], ["fill", 264, 69.0, 48, 48, "y"], ["path", "M264,69.0 h48 v48 h-48 Z", "k"], ["t", 352, 93.0, "?", "b", 34]]}]
-   ],
-   "see": [
-    ["Point to the bucket. Point to the cups.", {"k": "own", "crop": [0, -4, 810, 194]}],
-    ["Look at the red lines. Is each cup full?", {"k": "own", "crop": [0, -4, 810, 194], "marks": [["line", 217, 20, 299, 20, "r"], ["line", 335, 20, 417, 20, "r"], ["line", 453, 20, 535, 20, "r"], ["line", 571, 20, 653, 20, "r"], ["line", 689, 20, 771, 20, "r"], ["line", 217, 110, 299, 110, "r"]]}],
-    ["Count the top row.", {"k": "own", "crop": [0, -4, 810, 194], "marks": [["path", "M218,6 h574 v76 h-574 Z", "b"]]}],
-    ["The top row is 5.", {"k": "own", "crop": [0, -4, 810, 194], "marks": [["path", "M218,6 h574 v76 h-574 Z", "b"], ["t", 730.0, 48.0, "5", "k", 28]]}],
-    ["Start at 5. Count on.", {"k": "own", "crop": [0, -4, 810, 194], "marks": [["t", 730.0, 48.0, "5", "k", 28], ["t", 258.0, 138.0, "?", "k", 28]]}],
-    ["So write how many cups fill the bucket.", {"k": "own", "crop": [0, -4, 810, 194], "marks": [["t", 75.0, 114.80000000000001, "?", "b", 34]]}]
-   ]
-  },
-  "fill": ["6"]
+  "answer": "6 cups fill 2 bottles.",
+  "pic": {"fp": "10drce", "make": [["Put 3 full cups by 1 bottle.", {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26]]}], ["Get bottle 2. Put 3 more cups by it.", [{"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26]]}, {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26]]}]], ["Put 1 cube in each cup. Then count the cubes.", [{"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["fill", 183, 128, 22, 22, "y"], ["fill", 183, 128, 22, 22, "y"], ["path", "M183,128 h22 v22 h-22 Z", "k"], ["fill", 289, 128, 22, 22, "y"], ["fill", 289, 128, 22, 22, "y"], ["path", "M289,128 h22 v22 h-22 Z", "k"], ["fill", 395, 128, 22, 22, "y"], ["fill", 395, 128, 22, 22, "y"], ["path", "M395,128 h22 v22 h-22 Z", "k"]]}, {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26], ["fill", 183, 128, 22, 22, "y"], ["fill", 183, 128, 22, 22, "y"], ["path", "M183,128 h22 v22 h-22 Z", "k"], ["fill", 289, 128, 22, 22, "y"], ["fill", 289, 128, 22, 22, "y"], ["path", "M289,128 h22 v22 h-22 Z", "k"], ["fill", 395, 128, 22, 22, "y"], ["fill", 395, 128, 22, 22, "y"], ["path", "M395,128 h22 v22 h-22 Z", "k"]]}]]], "see": [["Point to the bottle. Point to the cups that fill it.", {"k": "own"}], ["3 cups fill bottle 1.", {"k": "own", "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["path", "M158,100 h306 v66 h-306 Z", "b"]]}], ["Now fill bottle 2. It needs 3 more cups.", [{"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["path", "M158,100 h306 v66 h-306 Z", "b"]]}, {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26], ["path", "M158,100 h306 v66 h-306 Z", "b"]]}]], ["Start at 3. Count on the cups for bottle 2.", [{"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["t", 406.0, 138.0, "3", "k", 28]]}, {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26], ["t", 194.0, 138.0, "4", "k", 28], ["t", 300.0, 138.0, "5", "k", 28], ["t", 406.0, 138.0, "?", "k", 28]]}]], ["So write how many cups fill 2 bottles.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "{b:3} + {b:3} = [?]", 44]]}]]], "write": [{"k": "own", "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["path", "M158,100 h306 v66 h-306 Z", "b"]]}, [{"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["path", "M158,100 h306 v66 h-306 Z", "b"]]}, {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26], ["path", "M158,100 h306 v66 h-306 Z", "b"]]}], [{"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["t", 406.0, 138.0, "3", "k", 28]]}, {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26], ["t", 194.0, 138.0, "4", "k", 28], ["t", 300.0, 138.0, "5", "k", 28], ["t", 406.0, 138.0, "?", "k", 28]]}], [{"k": "own", "h": 150, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["t", 406.0, 138.0, "3", "k", 28]]}, {"k": "own", "h": 150, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26], ["t", 194.0, 138.0, "4", "k", 28], ["t", 300.0, 138.0, "5", "k", 28], ["t", 406.0, 138.0, "6", "b", 28]]}, {"k": "gk", "p": [["eq", "3 + 3 = {b:6}", 44]]}]]}
  },
  "youdo-2": {
   "goal": "We find: how many cups fill the bucket.",
@@ -414,41 +397,24 @@
   }
  },
  "youdo-4": {
-  "goal": "We find: how many cups fill 2 bottles.",
+  "goal": "We find: how many cups fill the bucket.",
   "steps": [
-   "3 cups fill the first bottle.",
-   "3 more cups fill the next bottle.",
-   "Start at 3. Count on 3.",
-   "So 3 + 3 = 6. 6 cups fill 2 bottles."
+   "Look at the cups. Each cup is full.",
+   "The top row is 5 cups.",
+   "Start at 5. Count on.",
+   "So 6 cups fill the bucket. The capacity is 6 cups."
   ],
-  "why": "Each bottle needs the same number of cups. 2 bottles need 3 and 3 more.",
+  "why": "Capacity is how much the bucket holds. We count full cups.",
   "say": [
-   "3 cups for 1 bottle.",
-   "3 more for the next bottle.",
-   "6 cups in all."
+   "Each cup is full.",
+   "6 cups fill the bucket.",
+   "The capacity is 6 cups."
   ],
-  "answer": "6 cups fill 2 bottles.",
-  "pic": {
-   "fp": "10drce",
-   "make": [
-    ["Put 3 full cups by 1 bottle.", {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26]]}],
-    ["Get bottle 2. Put 3 more cups by it.", [{"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26]]}, {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26]]}]],
-    ["Put 1 cube in each cup. Then count the cubes.", [{"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["fill", 183, 128, 22, 22, "y"], ["fill", 183, 128, 22, 22, "y"], ["path", "M183,128 h22 v22 h-22 Z", "k"], ["fill", 289, 128, 22, 22, "y"], ["fill", 289, 128, 22, 22, "y"], ["path", "M289,128 h22 v22 h-22 Z", "k"], ["fill", 395, 128, 22, 22, "y"], ["fill", 395, 128, 22, 22, "y"], ["path", "M395,128 h22 v22 h-22 Z", "k"]]}, {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26], ["fill", 183, 128, 22, 22, "y"], ["fill", 183, 128, 22, 22, "y"], ["path", "M183,128 h22 v22 h-22 Z", "k"], ["fill", 289, 128, 22, 22, "y"], ["fill", 289, 128, 22, 22, "y"], ["path", "M289,128 h22 v22 h-22 Z", "k"], ["fill", 395, 128, 22, 22, "y"], ["fill", 395, 128, 22, 22, "y"], ["path", "M395,128 h22 v22 h-22 Z", "k"]]}]]
-   ],
-   "see": [
-    ["Point to the bottle. Point to the cups that fill it.", {"k": "own"}],
-    ["3 cups fill bottle 1.", {"k": "own", "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["path", "M158,100 h306 v66 h-306 Z", "b"]]}],
-    ["Now fill bottle 2. It needs 3 more cups.", [{"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["path", "M158,100 h306 v66 h-306 Z", "b"]]}, {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26], ["path", "M158,100 h306 v66 h-306 Z", "b"]]}]],
-    ["Start at 3. Count on the cups for bottle 2.", [{"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["t", 406.0, 138.0, "3", "k", 28]]}, {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26], ["t", 194.0, 138.0, "4", "k", 28], ["t", 300.0, 138.0, "5", "k", 28], ["t", 406.0, 138.0, "?", "k", 28]]}]],
-    ["So write how many cups fill 2 bottles.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "{b:3} + {b:3} = [?]", 44]]}]]
-   ],
-   "write": [
-    {"k": "own", "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["path", "M158,100 h306 v66 h-306 Z", "b"]]},
-    [{"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["path", "M158,100 h306 v66 h-306 Z", "b"]]}, {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26], ["path", "M158,100 h306 v66 h-306 Z", "b"]]}],
-    [{"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["t", 406.0, 138.0, "3", "k", 28]]}, {"k": "own", "h": 170, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26], ["t", 194.0, 138.0, "4", "k", 28], ["t", 300.0, 138.0, "5", "k", 28], ["t", 406.0, 138.0, "?", "k", 28]]}],
-    [{"k": "own", "h": 150, "marks": [["t", 45.0, 111.30000000000001, "1", "k", 26], ["t", 406.0, 138.0, "3", "k", 28]]}, {"k": "own", "h": 150, "marks": [["t", 45.0, 111.30000000000001, "2", "k", 26], ["t", 194.0, 138.0, "4", "k", 28], ["t", 300.0, 138.0, "5", "k", 28], ["t", 406.0, 138.0, "6", "b", 28]]}, {"k": "gk", "p": [["eq", "3 + 3 = {b:6}", 44]]}]
-   ]
-  }
+  "answer": "The capacity of the bucket is 6 cups.",
+  "pic": {"fp": "1vma6np", "make": [["Fill 1 cup to the top. The bucket is empty.", {"k": "own", "marks": [["fill", 4, 55.6, 142, 116.4, "w"], ["path", "M10,57.6 L29.5,172 H120.5 L140,57.6 Z", "k"], ["fill", 321, -20, 810, 246, "w"], ["fill", 166, -20, 44, 246, "w"], ["fill", 206, 82, 810, 186, "w"], ["line", 217, 20, 299, 20, "r"]]}], ["Pour it into the bucket. Put down 1 cube.", {"k": "own", "marks": [["fill", 4, 55.6, 142, 97.33333333333334, "w"], ["path", "M10,57.6 L29.5,172 H120.5 L140,57.6 Z", "k"], ["fill", 151, -20, 810, 246, "w"], ["fill", 206, 69.0, 48, 48, "y"], ["fill", 206, 69.0, 48, 48, "y"], ["path", "M206,69.0 h48 v48 h-48 Z", "k"]]}], ["Pour 1 more full cup. Put down 1 more cube.", {"k": "own", "marks": [["fill", 4, 55.6, 142, 78.26666666666668, "w"], ["path", "M10,57.6 L29.5,172 H120.5 L140,57.6 Z", "k"], ["fill", 151, -20, 810, 246, "w"], ["fill", 206, 69.0, 48, 48, "y"], ["fill", 206, 69.0, 48, 48, "y"], ["path", "M206,69.0 h48 v48 h-48 Z", "k"], ["fill", 264, 69.0, 48, 48, "y"], ["fill", 264, 69.0, 48, 48, "y"], ["path", "M264,69.0 h48 v48 h-48 Z", "k"]]}], ["Pour until the bucket is full. Count the cubes.", {"k": "own", "marks": [["fill", 151, -20, 810, 246, "w"], ["fill", 206, 69.0, 48, 48, "y"], ["fill", 206, 69.0, 48, 48, "y"], ["path", "M206,69.0 h48 v48 h-48 Z", "k"], ["fill", 264, 69.0, 48, 48, "y"], ["fill", 264, 69.0, 48, 48, "y"], ["path", "M264,69.0 h48 v48 h-48 Z", "k"], ["t", 352, 93.0, "?", "b", 34]]}]], "see": [["Point to the bucket. Point to the cups.", {"k": "own", "crop": [0, -4, 810, 194]}], ["Look at the red lines. Is each cup full?", {"k": "own", "crop": [0, -4, 810, 194], "marks": [["line", 217, 20, 299, 20, "r"], ["line", 335, 20, 417, 20, "r"], ["line", 453, 20, 535, 20, "r"], ["line", 571, 20, 653, 20, "r"], ["line", 689, 20, 771, 20, "r"], ["line", 217, 110, 299, 110, "r"]]}], ["Count the top row.", {"k": "own", "crop": [0, -4, 810, 194], "marks": [["path", "M218,6 h574 v76 h-574 Z", "b"]]}], ["The top row is 5.", {"k": "own", "crop": [0, -4, 810, 194], "marks": [["path", "M218,6 h574 v76 h-574 Z", "b"], ["t", 730.0, 48.0, "5", "k", 28]]}], ["Start at 5. Count on.", {"k": "own", "crop": [0, -4, 810, 194], "marks": [["t", 730.0, 48.0, "5", "k", 28], ["t", 258.0, 138.0, "?", "k", 28]]}], ["So write how many cups fill the bucket.", {"k": "own", "crop": [0, -4, 810, 194], "marks": [["t", 75.0, 114.80000000000001, "?", "b", 34]]}]]},
+  "fill": [
+   "6"
+  ]
  },
  "warm-1": {
   "goal": "We find: how many cubes have the same mass as the apple.",

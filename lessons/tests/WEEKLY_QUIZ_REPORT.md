@@ -4,10 +4,10 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 
 ## Totals
 
-- **818 quizzes, 3918 questions** (2709 on the week's lessons, 1209 review).
-- Numbers changed: 881; the lesson problem as printed (no number to change): 3037.
-- Problem source: 3146 use a lesson problem no other assessment uses; 89 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 683 the same question as another assessment (the lesson had nothing else).
-- Gate: 0 FAIL, 4639 WARN. Layout (check_test_layout.py): 1 FAIL, 1361 WARN.
+- **819 quizzes, 3944 questions** (2733 on the week's lessons, 1211 review).
+- Numbers changed: 910; the lesson problem as printed (no number to change): 3034.
+- Problem source: 3172 use a lesson problem no other assessment uses; 89 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 683 the same question as another assessment (the lesson had nothing else).
+- Gate: 0 FAIL, 4624 WARN. Layout (check_test_layout.py): 1 FAIL, 1365 WARN.
 
 ## Grade level (one folder per grade and pacing)
 
@@ -15,8 +15,8 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 |---|---|---|---|
 | PK | 33 quizzes, 146 q | 32 quizzes, 131 q | 28 quizzes, 106 q |
 | K | 29 quizzes, 142 q | 27 quizzes, 126 q | 29 quizzes, 118 q |
-| G1 | 20 quizzes, 101 q | 24 quizzes, 106 q | 22 quizzes, 87 q |
-| G2 | 30 quizzes, 144 q | 33 quizzes, 138 q | 29 quizzes, 116 q |
+| G1 | 20 quizzes, 105 q | 24 quizzes, 110 q | 23 quizzes, 93 q |
+| G2 | 30 quizzes, 149 q | 33 quizzes, 141 q | 29 quizzes, 120 q |
 | G3 | 30 quizzes, 156 q | 32 quizzes, 134 q | 31 quizzes, 125 q |
 | G4 | 36 quizzes, 192 q | 38 quizzes, 168 q | 35 quizzes, 144 q |
 | G5 | 30 quizzes, 147 q | 32 quizzes, 136 q | 27 quizzes, 111 q |
@@ -52,7 +52,7 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 - `quiz-g1-standard` w16: took in week(s) 17
 - `quiz-g1-standard` w23: took in week(s) 32, 35
 - `quiz-g1-priority` w32: took in week(s) 33, 35
-- `quiz-g1-essential` w23: took in week(s) 32
+- `quiz-g1-essential` w24: took in week(s) 32
 - `quiz-g5-standard` w30: took in week(s) 31
 - `quiz-g5-priority` w29: took in week(s) 30, 31
 - `quiz-g5-essential` w30: took in week(s) 33, 36
@@ -81,7 +81,6 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 
 ## Lessons and steps left out
 
-- `quiz-g2-priority`: g2-partition-numbers-to-100 (no lesson def or not published); g2-partition-numbers-to-1000 (no lesson def or not published); g2-flexible-partitioning-of-numbers-to-1000 (no lesson def or not published)
 - `quiz-path-counting-place-value-pk`: optional steps not used: 29
 - `quiz-path-counting-place-value-k`: k-count-backwards-within-10 (no problem that makes a quiz item); k-the-number-line (no problem that makes a quiz item)
 - `quiz-path-counting-place-value-k`: optional steps not used: 13

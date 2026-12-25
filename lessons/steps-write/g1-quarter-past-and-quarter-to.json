@@ -78,19 +78,19 @@
   "answer": "The time is quarter past 4."
  },
  "ido-1": {
-  "goal": "We find: what time the clock shows.",
+  "goal": "We find: where the hands go for quarter to 6.",
   "steps": [
-   "The long hand points to 9. It has a quarter of the way to go to 12: quarter to.",
-   "The short hand is nearly at 5. That is the hour it is going to.",
-   "So the time is quarter to 5."
+   "Quarter to: draw the long hand to 9.",
+   "It is not 6 o’clock yet. The short hand is not at 6 yet.",
+   "So draw the short hand between 5 and 6, nearly at 6."
   ],
-  "why": "A quarter of the way to go is 15 minutes, so it is 15 minutes to 5. Check: 45 + 15 = 60.",
+  "why": "Quarter to is 15 minutes before 6 o’clock.",
   "say": [
-   "The long hand is on 9.",
-   "That means quarter to.",
-   "It is quarter to 5."
+   "The long hand points to 9.",
+   "The short hand is nearly at 6.",
+   "It is quarter to 6."
   ],
-  "answer": "The time is quarter to 5."
+  "answer": "The long hand points to 9. The short hand is nearly at 6."
  },
  "wedo-1": {
   "goal": "We find: what time the clock shows.",

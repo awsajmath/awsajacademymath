@@ -24,6 +24,7 @@
   "800dceb002": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "55070c4294": "Fewer: do the first sentence only. Then the scale 0, 5, 10, 20.",
   "816991bc18": "Fewer: do 3 hours only. Count in 10s: 10, 20, 30.",
-  "01ad7ddbdc": "Partly done: (1, 3) is plotted. Student plots the rest and joins."
+  "01ad7ddbdc": "Partly done: (1, 3) is plotted. Student plots the rest and joins.",
+  "415999f9f8": "Prerequisite first: count in 10s from 0 to 70 aloud. Then fill the gaps."
  }
 }

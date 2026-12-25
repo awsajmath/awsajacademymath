@@ -10,7 +10,7 @@
   {"n": 8, "say": "Twice as many as 3 is 2 × 3.", "ask": "How many snowballs does Ahmed have?", "look_for": {"right": "2 × 3 = 6 snowballs", "mistake": "Writing 5: adding 2."}},
   {"n": 9, "say": "3 times as many as 10 is 3 × 10.", "ask": "How many stickers does Rashid have?", "look_for": {"right": "3 × 10 = 30 stickers", "mistake": "Writing 13: adding 3."}},
   {"n": 10, "say": "9 is 3 groups of 3.", "ask": "How many times as many red are there?", "look_for": {"right": "3 yellow, 9 red: 3 times as many red as yellow.", "mistake": "Writing 6: 9 − 3."}},
-  {"n": 11, "say": "See how many spotted ribbons fit along the plain ribbon.", "ask": "How many times as long is the plain ribbon?", "look_for": {"right": "4 (16 = 4 × 4)", "mistake": "Says 3: guesses by eye and does not fit the spotted ribbon along."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many times as long is the plain ribbon?", "look_for": {"right": "Rashid: 4 (16 = 4 × 4)", "mistake": "Amna: guesses and does not measure."}},
   {"n": 12, "say": "Draw 4 bars of 3 for the pink balloons.", "ask": "How many pink balloons are there?", "look_for": {"right": "12 pink balloons", "mistake": "Writing 7: adding."}},
   {"n": 13, "say": "Count the boys' bars and compare them with the girls' bar.", "ask": "Which bar model shows 3 times as many boys?", "look_for": {"right": "B", "mistake": "Circles A: does not count the bars; A shows 4 times as many."}},
   {"n": 14, "say": "Check Bilal's answer with the bar model.", "ask": "Is Bilal right?", "look_for": {"right": "No. 2 × 6 = 12. Bilal added 2.", "mistake": "Says yes: thinks twice as many means add 2."}},

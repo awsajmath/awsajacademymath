@@ -1,0 +1,272 @@
+{
+ "id": "G3_Hundredths_on_a_place_value_chart",
+ "module": "g3_hundredths_on_a_place_value_chart",
+ "gap": "The Exit gives tenths and hundredths and asks for hundredths. The I Do only goes the other way, from hundredths to tenths.",
+ "new": {
+  "ido-2": {
+   "item": "dict(wide=True, prompt=\"Write 6 tenths and 3 hundredths as hundredths.\", svg=dpv(0, 6, 3, cw=130, r=14), work=AN(frame(f\"6 tenths = {BOX} hundredths\") + frame(f\"In all: {BOX} hundredths\"), \"60\", \"63\"), a=\"60 hundredths. In all: 63 hundredths.\", notes=\"1 tenth is 10 hundredths. Count the tenths in 10s: 10, 20, 30, 40, 50, 60. Then add 3 more hundredths: 63.\")",
+   "g": {
+    "intro": "In this problem we write tenths and hundredths as hundredths.",
+    "teach": "1 tenth is 10 hundredths. So 6 tenths is 60 hundredths. 3 more makes 63 hundredths.",
+    "how": [
+     "1 tenth = 10 hundredths.",
+     "6 tenths = 60 hundredths.",
+     "60 + 3 = 63 hundredths."
+    ],
+    "say": "Each tenth / is *10 hundredths*. | 6 tenths = [60] hundredths. / [60] + 3 = [63] hundredths.",
+    "tier": "Smaller: 2 tenths = 20 hundredths first. Then 6 tenths.",
+    "watch": "Writing 9 (6 + 3). Response: “How many hundredths are in 1 tenth?”",
+    "concrete": [
+     "Take 6 rods and 3 cubes. A rod is 1 tenth. A cube is 1 hundredth.",
+     "Lay 10 cubes on a rod: 1 tenth is 10 hundredths.",
+     "Count: 10, 20, 30, 40, 50, 60, 61, 62, 63."
+    ],
+    "visual": [
+     "Write 10 under each 0.1 counter.",
+     "Count in 10s to 60. Count on 3."
+    ],
+    "words": "1 tenth is 10 hundredths. Count in 10s, then in 1s.",
+    "best": [
+     {
+      "k": "decimalgrid",
+      "shaded": 63
+     },
+     {
+      "k": "numberline",
+      "from": 0.6,
+      "to": 0.7,
+      "decimals": 2,
+      "labels": "ends",
+      "marks": [
+       {
+        "at": 0.63,
+        "show": "?",
+        "answer": "0.63"
+       }
+      ]
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ],
+      "digits": "0.63"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Each tenth is 10 hundredths. I count the tenths in 10s.",
+    "ask": "How many hundredths are in 6 tenths?",
+    "right": "60, then 63 hundredths",
+    "mistake": "Writes 9: adds 6 + 3 and does not exchange the tenths."
+   },
+   "steps": {
+    "goal": "We find: 6 tenths and 3 hundredths as hundredths.",
+    "steps": [
+     "Shade 6 tenths and 3 hundredths: 6 columns and 3 small squares.",
+     "Each column is 10 hundredths. Count in 10s: 6 tenths is 60 hundredths.",
+     "Then count on the 3 small squares.",
+     "So 6 tenths and 3 hundredths = 63 hundredths."
+    ],
+    "why": "Each tenth is 10 hundredths. 60 hundredths and 3 hundredths is 63 hundredths.",
+    "say": [
+     "Each tenth is 10 hundredths.",
+     "Count in 10s, then in 1s.",
+     "It is 63 hundredths."
+    ],
+    "answer": "6 tenths = 60 hundredths. In all: 63 hundredths.",
+    "keep": [
+     {
+      "k": "sq100",
+      "n": 60,
+      "n2": 3
+     },
+     [
+      {
+       "k": "sq100",
+       "n": 60,
+       "n2": 3
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "10, 20, 30, 40, 50, 60",
+         34
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "sq100",
+       "n": 60,
+       "n2": 3
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "60,  61,  62,  [?]",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "sq100",
+       "n": 60,
+       "n2": 3
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "60 + 3 = {b:63} hundredths",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Take 6 ten rods and 3 small cubes. A rod is 1 tenth. A cube is 1 hundredth.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          6,
+          3,
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Lay 10 cubes on 1 rod. 1 tenth is 10 hundredths.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          1,
+          0,
+          {}
+         ],
+         [
+          "t",
+          "1 tenth = 10 hundredths",
+          "b",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the rods in 10s. Then count the cubes. How many hundredths?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          6,
+          3,
+          {}
+         ],
+         [
+          "t",
+          "10, 20, 30 ...",
+          "k",
+          28
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Shade 1 tenth of a hundred square. How many small squares is that?",
+       {
+        "k": "sq100",
+        "n": 10
+       }
+      ],
+      [
+       "1 tenth is 10 hundredths. Shade 6 tenths. Count in 10s.",
+       [
+        {
+         "k": "sq100",
+         "n": 60
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "6 tenths = [?] hundredths",
+           32
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "6 tenths is 60 hundredths. Shade 3 more small squares.",
+       [
+        {
+         "k": "sq100",
+         "n": 60,
+         "n2": 3
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "60 + 3 = [?]",
+           34
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So write how many hundredths in all.",
+       [
+        {
+         "k": "sq100",
+         "n": 60,
+         "n2": 3
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "In all: [?] hundredths",
+           32
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "materials": "6 ten rods, 13 small cubes, 1 hundred square"
+  }
+ }
+}

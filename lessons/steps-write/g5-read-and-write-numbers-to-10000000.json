@@ -142,20 +142,23 @@
   "answer": "one million, two hundred fifty thousand, three hundred forty-one"
  },
  "ido-1": {
-  "goal": "We find: two million, forty-six thousand, one hundred forty-three in digits.",
+  "goal": "We find: 2 numbers in digits.",
   "steps": [
-   "Two million: write 2.",
-   "Forty-six thousand needs 3 digits: 0, 4, 6.",
-   "One hundred forty-three: write 143.",
-   "So the number is 2,046,143."
+   "Three million: write 3 in the millions.",
+   "Fifty-two thousand needs 3 digits: 0, 5, 2.",
+   "Eighteen needs 3 digits: 0, 1, 8. The number is 3,052,018.",
+   "Half a million is half of 1,000,000: 500,000.",
+   "So one and a half million is 1,000,000 + 500,000 = 1,500,000."
   ],
-  "why": "Each group after a comma has 3 digits.",
+  "why": "Each part after a comma has 3 digits. 0 holds the empty places.",
   "say": [
-   "Millions: 2.",
-   "Then 046.",
-   "Then 143."
+   "3 digits in each part.",
+   "Half a million is 500,000.",
+   "Add it to 1,000,000."
   ],
-  "answer": "2,046,143"
+  "answer": "3,052,018 and 1,500,000",
+  "keep": [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["3,???,???"], "hl": ["M"]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["3,052,???"], "hl": ["HTh", "TTh", "Th"]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["3,052,018"], "hl": ["H", "T", "O"]}, {"k": "bar", "rows": [{"n": [2, 500000, "500,000", "b"], "top": "1,000,000"}]}, {"k": "bar", "rows": [{"parts": [[1000000, "1,000,000", "o"], [500000, "500,000", "b"]], "top": "1,500,000"}]}],
+  "pic": {"make": [["Three million: put 3 counters in the millions.", {"k": "pv", "cols": "M HTh TTh Th H T O", "cnt": [{"M": 3}]}], ["Fifty-two thousand: put 5 ten thousands and 2 thousands.", {"k": "pv", "cols": "M HTh TTh Th H T O", "cnt": [{"M": 3, "TTh": 5, "Th": 2}]}], ["Eighteen: put 1 ten and 8 ones. Which columns are empty?", {"k": "pv", "cols": "M HTh TTh Th H T O", "cnt": [{"M": 3, "TTh": 5, "Th": 2, "T": 1, "O": 8}]}], ["Half a million: exchange 1 million for 10 hundred thousands. Take half. How many?", [{"k": "pv", "cols": "M HTh TTh Th H T O", "cnt": [{"HTh": 10}]}, {"k": "eq", "rows": ["half of 10 hundred thousands = ?"], "size": 30}]]], "see": [["Read the number in 3 parts: millions, thousands, ones.", {"k": "tab", "head": ["millions", "thousands", "ones"], "rows": [["three", "fifty-two", "eighteen"], ["?", "?", "?"]]}], ["Write 3 for the millions. The next parts need 3 digits each.", {"k": "tab", "head": ["millions", "thousands", "ones"], "rows": [["three", "fifty-two", "eighteen"], ["3", "_ _ _", "_ _ _"]]}], ["Fifty-two has 2 digits. Put a 0 first: 052. Now do eighteen.", {"k": "tab", "head": ["millions", "thousands", "ones"], "rows": [["three", "fifty-two", "eighteen"], ["3", "052", "?"]]}], ["Half a million is halfway from 0 to 1,000,000: 500,000.", {"k": "line", "lo": 0, "hi": 2000000, "step": 500000, "lab": [0, 1000000, 2000000], "pts": [[500000, "half a million"]]}], ["One and a half million is halfway from 1,000,000 to 2,000,000. What number is it?", {"k": "line", "lo": 0, "hi": 2000000, "step": 500000, "lab": [0, 1000000, 2000000], "ask": [1500000]}]]}
  },
  "pre-2": {
   "goal": "We find: the value of the 2 in 2,046,143.",

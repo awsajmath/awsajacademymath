@@ -15,20 +15,23 @@
   "answer": "The number after 9 is 10."
  },
  "ido-0": {
-  "goal": "We find: 10 and 4 more is ?",
+  "goal": "We find: the missing numbers. 10, ?, ?, ?",
   "steps": [
-   "The full frame is 10.",
-   "Do not count from 1. Start at 10.",
-   "Count on 4: 11, 12, 13, 14.",
-   "So 10 and 4 more is 14."
+   "The full frame is 10. Start at 10.",
+   "1 more counter: 11. Write 11.",
+   "1 more: 12. Write 12.",
+   "1 more: 13. Write 13.",
+   "So the track is 10, 11, 12, 13. 10 and 3 more is 13."
   ],
-  "why": "10 counters and 4 more counters make 14.",
+  "why": "Each counter is 1 more. Each box on the track is 1 more.",
   "say": [
    "The full frame is 10.",
-   "I count on: 11, 12, 13, 14.",
-   "10 and 4 more is 14."
+   "I count on: 11, 12, 13.",
+   "10 and 3 more is 13."
   ],
-  "answer": "10 and 4 more is 14."
+  "answer": "The missing numbers are 11, 12 and 13. 10 and 3 more is 13.",
+  "keep": [{"k": "gk", "p": [["tf", 10, 3], ["trk", ["10", "?", "?", "?"], {"per": 4}]]}, {"k": "gk", "p": [["tf", 10, 3], ["trk", ["10", "11", "?", "?"], {"per": 4, "now": 1}]]}, {"k": "gk", "p": [["tf", 10, 3], ["trk", ["10", "11", "12", "?"], {"per": 4, "now": 2}]]}, {"k": "gk", "p": [["tf", 10, 3], ["trk", ["10", "11", "12", "13"], {"per": 4, "now": 3}]]}, {"k": "gk", "p": [["tf", 10, 3], ["trk", ["10", "11", "12", "13"], {"per": 4}], ["eq", "10 and 3 more is 13", 34]]}],
+  "pic": {"first": true, "make": [["Fill 1 ten frame. Put 3 counters in the next frame.", {"k": "gk", "p": [["tf", 10, 3]]}], ["The full frame is 10. Put down number card 10.", {"k": "gk", "p": [["tf", 10, 3], ["trk", ["10", "?", "?", "?"], {"per": 4}]]}]], "see": [["Point to the full frame. Point to 10 on the track.", {"k": "gk", "p": [["tf", 10, 3], ["trk", ["10", "?", "?", "?"], {"per": 4}]]}], ["Each counter is 1 more. Each box is 1 more. What comes after 10?", {"k": "gk", "p": [["tf", 10, 3], ["trk", ["10", "?", "?", "?"], {"per": 4, "now": 1}]]}]]}
  },
  "wedo-0": {
   "goal": "We find: 10 and 6 more is ?",

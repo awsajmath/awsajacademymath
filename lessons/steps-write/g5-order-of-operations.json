@@ -117,21 +117,27 @@
   "answer": "24."
  },
  "wedo-2": {
-  "goal": "We decide: is Lulwa right that 10 + 6 × 2 = 32? We add parentheses to make 32.",
+  "goal": "We find: both answers, and why they are different.",
   "steps": [
-   "× has priority: 6 × 2 = 12.",
-   "Then 10 + 12 = 22, not 32.",
-   "Lulwa added first. Parentheses do that: (10 + 6) × 2.",
-   "16 × 2 = 32.",
-   "So circle No. 10 + 6 × 2 = 22, and (10 + 6) × 2 = 32."
+   "Top: × is first. 2 × 3 = 6.",
+   "Then subtract. 8 − 6 = 2.",
+   "Bottom: the parentheses are first. 8 − 2 = 6.",
+   "So 6 × 3 = 18. The answers are 2 and 18, because the parentheses change the order."
   ],
-  "why": "Parentheses change the order, so they change the value.",
+  "why": "We do × before −. Parentheses tell us to do − first.",
   "say": [
-   "6 × 2 = 12.",
-   "10 + 12 = 22, not 32.",
-   "Lulwa is not right."
+   "No parentheses: multiply first.",
+   "Parentheses: do them first.",
+   "The order changes the answer."
   ],
-  "answer": "No. 10 + 6 × 2 = 22. (10 + 6) × 2 = 32."
+  "answer": "8 − 2 × 3 = 2 and (8 − 2) × 3 = 18. The parentheses change the order.",
+  "pic": {"fp": "1jz31bh", "make": [["Top: 2 × 3 is 2 rows of 3 cubes. How many cubes?", {"k": "arr", "r": 2, "c": 3, "as": "cube"}], ["2 × 3 = 6. Now take 8 cubes. You must take 6 away from the 8. What will be left?", [{"k": "arr", "r": 1, "c": 8, "as": "cube"}, {"k": "eq", "rows": ["8 − 6 = ?"]}]], ["Bottom: take 8 cubes. This time take 2 away first. How many are left?", {"k": "arr", "r": 1, "c": 8, "as": "cube", "xo": 2}], ["8 − 2 = 6. Now make 3 groups of 6. Is it the same as the top answer?", [{"k": "grp", "n": 3, "each": 6, "as": "cube", "done": 1}, {"k": "eq", "rows": ["6 × 3 = ?"]}]]], "see": [["Look at the two rows. The numbers are the same. Circles 1 and 2 show the order.", {"k": "own", "marks": []}], ["Top row: there are no parentheses, so × is first. 2 × 3 = ?", {"k": "own", "marks": [["path", "M98,14 H206 V64 H98 Z", "r"]]}], ["2 × 3 = 6. Then take the 6 away from 8.", [{"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["path", "M98,14 H206 V64 H98 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[2, "?", "w"], [6, "6", "n", "x"]], "top": "8"}]}]], ["Bottom row: the parentheses are first. 8 − 2 = ?", {"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["path", "M8,136 H148 V188 H8 Z", "r"]]}], ["8 − 2 = 6. Then make 3 groups of 6.", [{"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["t", 311, 164, "?", "r", 34], ["path", "M8,136 H148 V188 H8 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"n": [3, 6, "6"], "top": "?"}]}]], ["So write both answers. Say what the parentheses change.", [{"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["t", 311, 164, "?", "r", 34]], "h": 170}, {"k": "eq", "rows": ["8 − 6 = ?", "6 × 3 = ?"]}]]]},
+  "fill": [
+   "2",
+   "18",
+   "2",
+   "18"
+  ]
  },
  "youdo-4": {
   "goal": "We decide: is 18 − 2 × 6 = 96 true or false?",
@@ -433,38 +439,21 @@
   }
  },
  "ido-2": {
-  "goal": "We find: both answers, and why they are different.",
+  "goal": "We decide: is Lulwa right that 10 + 6 × 2 = 32? We add parentheses to make 32.",
   "steps": [
-   "Top: × is first. 2 × 3 = 6.",
-   "Then subtract. 8 − 6 = 2.",
-   "Bottom: the parentheses are first. 8 − 2 = 6.",
-   "So 6 × 3 = 18. The answers are 2 and 18, because the parentheses change the order."
+   "× has priority: 6 × 2 = 12.",
+   "Then 10 + 12 = 22, not 32.",
+   "Lulwa added first. Parentheses do that: (10 + 6) × 2.",
+   "16 × 2 = 32.",
+   "So circle No. 10 + 6 × 2 = 22, and (10 + 6) × 2 = 32."
   ],
-  "why": "We do × before −. Parentheses tell us to do − first.",
+  "why": "Parentheses change the order, so they change the value.",
   "say": [
-   "No parentheses: multiply first.",
-   "Parentheses: do them first.",
-   "The order changes the answer."
+   "6 × 2 = 12.",
+   "10 + 12 = 22, not 32.",
+   "Lulwa is not right."
   ],
-  "answer": "8 − 2 × 3 = 2 and (8 − 2) × 3 = 18. The parentheses change the order.",
-  "pic": {
-   "fp": "1jz31bh",
-   "make": [
-    ["Top: 2 × 3 is 2 rows of 3 cubes. How many cubes?", {"k": "arr", "r": 2, "c": 3, "as": "cube"}],
-    ["2 × 3 = 6. Now take 8 cubes. You must take 6 away from the 8. What will be left?", [{"k": "arr", "r": 1, "c": 8, "as": "cube"}, {"k": "eq", "rows": ["8 − 6 = ?"]}]],
-    ["Bottom: take 8 cubes. This time take 2 away first. How many are left?", {"k": "arr", "r": 1, "c": 8, "as": "cube", "xo": 2}],
-    ["8 − 2 = 6. Now make 3 groups of 6. Is it the same as the top answer?", [{"k": "grp", "n": 3, "each": 6, "as": "cube", "done": 1}, {"k": "eq", "rows": ["6 × 3 = ?"]}]]
-   ],
-   "see": [
-    ["Look at the two rows. The numbers are the same. Circles 1 and 2 show the order.", {"k": "own", "marks": []}],
-    ["Top row: there are no parentheses, so × is first. 2 × 3 = ?", {"k": "own", "marks": [["path", "M98,14 H206 V64 H98 Z", "r"]]}],
-    ["2 × 3 = 6. Then take the 6 away from 8.", [{"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["path", "M98,14 H206 V64 H98 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[2, "?", "w"], [6, "6", "n", "x"]], "top": "8"}]}]],
-    ["Bottom row: the parentheses are first. 8 − 2 = ?", {"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["path", "M8,136 H148 V188 H8 Z", "r"]]}],
-    ["8 − 2 = 6. Then make 3 groups of 6.", [{"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["t", 311, 164, "?", "r", 34], ["path", "M8,136 H148 V188 H8 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"n": [3, 6, "6"], "top": "?"}]}]],
-    ["So write both answers. Say what the parentheses change.", [{"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["t", 311, 164, "?", "r", 34]], "h": 170}, {"k": "eq", "rows": ["8 − 6 = ?", "6 × 3 = ?"]}]]
-   ]
-  },
-  "fill": ["2", "18", "2", "18"]
+  "answer": "No. 10 + 6 × 2 = 22. (10 + 6) × 2 = 32."
  },
  "youdo-3": {
   "goal": "We find: where the parentheses go.",

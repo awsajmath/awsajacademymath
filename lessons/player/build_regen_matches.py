@@ -119,7 +119,7 @@ def collect():
     k = [i for i, it in enumerate(out) if "key" in it[5] or "n" in it[5]]
     for i, Q in zip(k, cs.tiers_for([(out[i][4], out[i][5]) for i in k])):
         out[i] = out[i][:5] + (Q,) + out[i][6:]
-    return wp_tagged(out), skipped
+    return hand_tagged(wp_tagged(out)), skipped
 
 
 def wp_tagged(out):
@@ -132,6 +132,22 @@ def wp_tagged(out):
         l, part, n = key.split("|")
         g = "K" if l.startswith("K_") else l.split("_")[0]
         row = (g, l, part, int(n), tg["type"], {"grade": g, "tier": tg["band"], "unknown": tg["unknown"]}, tg["q"])
+        i = at.get((l, part, int(n)))
+        if i is None:
+            out.append(row)
+        else:
+            out[i] = row
+    return out
+
+
+def hand_tagged(out):
+    """number problems matched BY HAND in lessons/regen/banks/hand_tags.json (the wording rules do not know their words):
+    the engine type and its params as written there; the tag replaces any match the wording rules made."""
+    tags = json.loads((REGEN / "banks" / "hand_tags.json").read_text(encoding="utf-8"))["tags"]
+    at = {(it[1], it[2], it[3]): i for i, it in enumerate(out)}
+    for key, tg in tags.items():
+        l, part, n = key.split("|")
+        row = (tg["params"]["grade"], l, part, int(n), tg["type"], dict(tg["params"]), tg["q"])
         i = at.get((l, part, int(n)))
         if i is None:
             out.append(row)

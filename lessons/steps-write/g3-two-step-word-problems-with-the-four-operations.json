@@ -30,20 +30,23 @@
   "answer": "6 × 4 = 24."
  },
  "ido-0": {
-  "goal": "We find: how many dates are left. 3 bags of 5 dates. Sara eats 4.",
+  "goal": "We find: how many dates are left and how much money is left.",
   "steps": [
-   "Find all the dates first: 3 bags of 5.",
-   "Count in 5s, 3 times: 5, 10, 15. 3 × 5 = 15.",
-   "Take away the 4 she eats: 15 − 4 = 11.",
-   "So 11 dates are left."
+   "Dates: 3 bags of 5. 3 × 5 = 15.",
+   "Take away the 2 she eats: 15 − 2 = 13.",
+   "Money: Sara starts with QR 20. 3 bags cost 3 × 4 = 12.",
+   "Take away the cost: 20 − 12 = 8.",
+   "So 13 dates are left and QR 8 is left."
   ],
-  "why": "3 × 5 = 15 dates, and 15 − 4 = 11.",
+  "why": "We find all the dates, or all the cost, first. Then we can subtract.",
   "say": [
-   "3 × 5 = 15.",
-   "15 − 4 = 11.",
-   "11 dates are left."
+   "First multiply. Then subtract.",
+   "15 − 2 = 13 dates.",
+   "20 − 12 = 8 riyals."
   ],
-  "answer": "3 × 5 = 15. 15 − 4 = 11. 11 dates are left."
+  "answer": "3 × 5 = 15. 15 − 2 = 13 dates. 3 × 4 = 12. 20 − 12 = 8. QR 8 is left.",
+  "keep": [[{"k": "bar", "rows": [{"lab": "Dates", "parts": [[5, "5", "o"], [5, "5", "o"], [5, "5", "o"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "3 × 5 = {b:15}", 36]]}], [{"k": "bar", "rows": [{"lab": "Dates", "parts": [[13, "?", "o"], [2, "2", "g"]], "top": "15"}]}, {"k": "gk", "p": [["eq", "15 − 2 = {b:13}", 36]]}], [{"k": "bar", "rows": [{"lab": "Money", "parts": [[4, "QR 4", "r"], [4, "QR 4", "r"], [4, "QR 4", "r"], [8, "?", "b"]], "top": "QR 20", "under": [[0, 2, "QR ?"]]}]}, {"k": "gk", "p": [["eq", "3 × 4 = {b:12}", 36]]}], [{"k": "bar", "rows": [{"lab": "Money", "parts": [[12, "QR 12", "r"], [8, "?", "b"]], "top": "QR 20"}]}, {"k": "gk", "p": [["eq", "20 − 12 = {b:8}", 36]]}], [{"k": "gk", "p": [["eq", "15 − 2 = {b:13} dates", 36], ["eq", "20 − 12 = {b:8} riyals", 36]]}]],
+  "pic": {"first": 1, "make": [["Put 5 counters in each of 3 cups. These are the dates.", {"k": "bar", "rows": [{"lab": "Dates", "parts": [[5, "5", "o"], [5, "5", "o"], [5, "5", "o"]], "top": "3 × 5"}]}], ["Take away 2 counters. Sara eats 2 dates.", {"k": "bar", "rows": [{"lab": "Dates", "parts": [[13, "?", "o"], [2, "2", "g"]], "top": "3 × 5"}]}], ["Put out QR 20. Pay QR 4 for each bag. How much is left?", {"k": "bar", "rows": [{"lab": "Money", "parts": [[4, "QR 4", "r"], [4, "QR 4", "r"], [4, "QR 4", "r"], [8, "?", "b"]], "top": "QR 20"}]}]], "see": [["Look at the dates bar. The whole is 3 bags of 5. She eats 2.", {"k": "bar", "rows": [{"lab": "Dates", "parts": [[13, "?", "o"], [2, "2", "g"]], "top": "3 × 5"}]}], ["Look at the money bar. The whole is QR 20. Each bag is QR 4.", {"k": "bar", "rows": [{"lab": "Money", "parts": [[4, "QR 4", "r"], [4, "QR 4", "r"], [4, "QR 4", "r"], [8, "?", "b"]], "top": "QR 20"}]}]]}
  },
  "wedo-0": {
   "goal": "We find: how many chairs have a student. 4 rows of 6 chairs. 5 are empty.",

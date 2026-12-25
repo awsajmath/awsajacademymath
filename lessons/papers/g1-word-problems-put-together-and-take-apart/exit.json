@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Word problems: put together and take apart",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Word_problems_put_together_and_take_apart-exit-1",
+   "n": 1,
+   "prompt": "There are 8 spoons and 7 forks. Find how many spoons and forks there are in all.",
+   "kind": "text",
+   "answer_line": "? = ___",
+   "read_aloud": "Say: \"There are 8 spoons and 7 forks. Find how many spoons and forks there are in all.\" Point to the picture.",
+   "ccss": "1.OA.A.1",
+   "source_lesson": {
+    "title": "Word problems: put together and take apart",
+    "url": "lessons/g1-word-problems-put-together-and-take-apart/",
+    "problem": "Exit 1"
+   },
+   "answer": "8 + 7 = 15 things",
+   "answer_full": "8 + 7 = 15 things",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 96\" width=\"508\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"500.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"254.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"4.0\" y=\"48\" width=\"266.7\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"137.3\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">8</text><rect x=\"270.7\" y=\"48\" width=\"233.3\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"387.3\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">7</text></svg>",
+   "work": "<p class=\"frame\">? = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find how many spoons and forks there are in all.",
+    "say": "“Is the ? on the whole or on a part?”",
+    "ell": "Act out the story. Frame: “There are 15 spoons and forks in all.”",
+    "tier2": "Read it aloud. Allow cubes. No prompting."
+   }
+  },
+  {
+   "id": "G1_Word_problems_put_together_and_take_apart-exit-2",
+   "n": 2,
+   "prompt": "There are 12 chairs. 5 chairs are red. The rest are black. Find how many chairs are black.",
+   "kind": "text",
+   "answer_line": "? = ___",
+   "read_aloud": "Say: \"There are 12 chairs. 5 chairs are red. The rest are black. Find how many chairs are black.\" Point to the picture.",
+   "ccss": "1.OA.A.1",
+   "source_lesson": {
+    "title": "Word problems: put together and take apart",
+    "url": "lessons/g1-word-problems-put-together-and-take-apart/",
+    "problem": "Exit 2"
+   },
+   "answer": "5 + ? = 12 · ? = 7 black chairs",
+   "answer_full": "5 + ? = 12 · ? = 7 black chairs",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 96\" width=\"508\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"500.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"254.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">12</text><rect x=\"4.0\" y=\"48\" width=\"208.3\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"108.2\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">5</text><rect x=\"212.3\" y=\"48\" width=\"291.7\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"358.2\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg>",
+   "work": "<p class=\"frame\">? = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find how many chairs are black.",
+    "say": "“Is the ? on the whole or on a part?”",
+    "ell": "Act out the story. Frame: “7 chairs are black.”",
+    "tier2": "Read it aloud. Allow cubes. No prompting."
+   }
+  }
+ ]
+}

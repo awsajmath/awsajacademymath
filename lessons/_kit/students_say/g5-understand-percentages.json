@@ -25,6 +25,8 @@
   "d16a6679e1": "The bar has *10 parts*. / 100 ÷ 10 = [10]. | 1 part is [10%], [not] 1%. / I circle [No].",
   "34c6f655f2": "I work out *each one*. / Is it 80%? | [4 × 20%], [100% − 20%] / and [50% + 30%] are [80%]. / 8 × 1% is [8%].",
   "620e3d1d56": "I start from a *friendly* %: / 50% or 100%. | 65% = 50% + [15%]. / 65% = 100% − [35%].",
-  "b11884d021": "I work out *each side*. / Is it 60%? | [True], [false], [true]. / 100 − 30 is [70], not 60."
+  "b11884d021": "I work out *each side*. / Is it 60%? | [True], [false], [true]. / 100 − 30 is [70], not 60.",
+  "88ac092d06": "The bar has 10 parts. / Each part is *10%*. | 6 parts is [60%], not 6%. / Dana is [not right].",
+  "3621980029": "The whole bar is *100%*. / 1 part is [25]%. | 3 parts are shaded: [75]%. / Not shaded: / 100% − 75% = [25]%."
  }
 }

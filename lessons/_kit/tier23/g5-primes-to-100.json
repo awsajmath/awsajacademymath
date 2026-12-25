@@ -27,6 +27,7 @@
   "e02df5551d": "Fewer: find 1 pair. Give the primes to 30 and start with 7.",
   "36f17dc65b": "Give the split: 30 = 2 × 15 is written. Student splits 15.",
   "77270bbabc": "Give the fact: 6 + 9 = 15 and 15 is in the 3s is written. Student finds 69 ÷ 3.",
-  "261e0ddd1e": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "261e0ddd1e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f637130bb2": "Smaller: test 5 first (prime). Then 9: can it make 3 rows of 3?"
  }
 }

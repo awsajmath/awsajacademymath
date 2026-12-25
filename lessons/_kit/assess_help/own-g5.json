@@ -56451,5 +56451,49 @@ null,
 ],
 "why": "The opposite operation takes us back to the number that went in."
 }
+},
+"db23c7c48117": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Mixed questions with fractions</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">One bag holds <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">5</span></span> kg of rice. How much rice do 3 bags hold?</div><div class=\"frame\">2/5 × 3 = <span class=\"jbox\" data-an=\"1 1/5\"><span class=\"jd\"><span class=\"kd ans\">1 1/5</span></span></span> kg</div><div class=\"answer\" hidden=\"\">Answer: 1 1/5 (or 6/5)</div></section>",
+"card": "<h4>Teaching point</h4><p>3 bags of 2/5 is 3 groups of 2/5. Multiply the numerator.</p><h4>How to do it</h4><ol><li>3 bags hold 2/5 kg each: 2/5 × 3.</li><li>2 × 3 = 6. The parts are still fifths: 6/5.</li><li>6/5 = 5/5 + 1/5 = 1 1/5 kg.</li></ol><h4>ELL access</h4><p>Students say: “I multiply the *numerator*. / 2 × 3 = [6]. / 6/5 is [1 1/5].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take 3 paper strips folded into fifths.</li><li>Color 2 fifths on each strip.</li><li>Put the colored parts together: 6 fifths.</li></ol><h5>Visual</h5><ol><li>Draw 3 bars with 5 parts. Shade 2 on each.</li><li>Count the shaded fifths.</li></ol><h5>Teacher words</h5><p>“3 groups of 2 fifths. How many fifths?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 2}, {&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 1, &quot;num&quot;: 1, &quot;den&quot;: 5}, {&quot;k&quot;: &quot;fractionlines&quot;}]\"></div>",
+"l": "g5-mixed-questions-with-fractions",
+"q": "youdo-0",
+"write": {
+"answer": "2/5 × 3 = 6/5 = 1 1/5 kg.",
+"goal": "We find: how much rice 3 bags hold.",
+"say": [
+"3 bags hold 2/5 kg each: 2/5 × 3.",
+"2 × 3 = 6. The parts are still fifths: 6/5.",
+"6/5 = 5/5 + 1/5 = 1 1/5 kg."
+],
+"steps": [
+"3 bags hold 2/5 kg each: 2/5 × 3.",
+"2 × 3 = 6. The parts are still fifths: 6/5.",
+"6/5 = 5/5 + 1/5 = 1 1/5 kg."
+],
+"why": "The size of the parts stays the same. Only the count changes."
+}
+},
+"e8bc9997c3d2": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Multi-step problems</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">A rope is 3 <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span> m long. Huda cuts off 1 <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span> m. How much rope is left?</div><div class=\"frame\">3 1/2 − 1 1/4 = <span class=\"jbox\" data-an=\"2 1/4\"><span class=\"jd\"><span class=\"kd ans\">2 1/4</span></span></span> m</div><div class=\"answer\" hidden=\"\">Answer: 2 1/4 (or 9/4)</div></section>",
+"card": "<h4>Teaching point</h4><p>“Cuts off” means subtract. Make the denominators the same first.</p><h4>How to do it</h4><ol><li>Subtract: 3 1/2 − 1 1/4.</li><li>Make fourths: 1/2 = 2/4. So 3 1/2 = 3 2/4.</li><li>3 − 1 = 2 and 2/4 − 1/4 = 1/4.</li><li>2 1/4 m is left.</li></ol><h4>ELL access</h4><p>Students say: “1/2 is the same as [2/4]. / 3 − 1 = [2]. / 2/4 − 1/4 = [1/4]. / [2 1/4] m is left.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Use 3 whole strips and 1 half strip.</li><li>Fold the half strip into 2 fourths.</li><li>Take away 1 whole and 1 fourth.</li></ol><h5>Visual</h5><ol><li>Draw a line from 0 to 4 with fourths.</li><li>Start at 3 2/4. Jump back 1 1/4.</li></ol><h5>Teacher words</h5><p>“Can we subtract fourths from halves? Make fourths first.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [2, 4]}, {&quot;k&quot;: &quot;fractionlines&quot;}, {&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 3, &quot;num&quot;: 1, &quot;den&quot;: 2}]\"></div>",
+"l": "g5-multi-step-problems",
+"q": "youdo-0",
+"write": {
+"answer": "3 1/2 − 1 1/4 = 2 1/4 m.",
+"goal": "We find: how much rope is left.",
+"say": [
+"Subtract: 3 1/2 − 1 1/4.",
+"Make fourths: 1/2 = 2/4. So 3 1/2 = 3 2/4.",
+"3 − 1 = 2 and 2/4 − 1/4 = 1/4.",
+"2 1/4 m is left."
+],
+"steps": [
+"Subtract: 3 1/2 − 1 1/4.",
+"Make fourths: 1/2 = 2/4. So 3 1/2 = 3 2/4.",
+"3 − 1 = 2 and 2/4 − 1/4 = 1/4.",
+"2 1/4 m is left."
+],
+"why": "We can subtract only parts of the same size."
+}
 }
 }

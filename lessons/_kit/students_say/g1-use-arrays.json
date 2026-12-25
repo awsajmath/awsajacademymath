@@ -26,6 +26,7 @@
   "8a47b7d6b9": "One array, / *two* multiplications. | 4 × 5 = [20]. / 5 × 4 = [20]. / I circle [Yes].",
   "36cba1f1e9": "*Multiply* is equal groups. / I check with an array. | [True], [true]. / 3 × 3 = [9], / so [false].",
   "41768d6f63": "Each 2 / is one *row* of 2. | I draw [7] rows of 2. / [7] × 2 = [14].",
-  "6f890bf112": "6 × 4 is / 6 *rows* of 4. | I draw [6] rows of 4. / 6 × 4 = [24]."
+  "6f890bf112": "6 × 4 is / 6 *rows* of 4. | I draw [6] rows of 4. / 6 × 4 = [24].",
+  "02fa1f6d9c": "Each *row* / is a group of 6. | 6 + 6 = [12]. / 2 × 6 = [12]."
  }
 }

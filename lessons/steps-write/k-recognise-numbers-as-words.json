@@ -1438,61 +1438,21 @@
   "answer": "The number is 9, nine."
  },
  "wedo-2": {
-  "goal": "We find: the number for seven and for zero.",
+  "goal": "We find: the word for the number of counters.",
   "steps": [
-   "Count seven dots: 1, 2, 3, 4, 5, 6, 7.",
-   "Zero means no dots.",
-   "So write 7 for seven and 0 for zero."
+   "Touch each counter: 1, 2, 3, 4.",
+   "Read the words. four and five start with f.",
+   "Next, four has o. five has i.",
+   "So 4 is four. Circle four."
   ],
-  "why": "Seven is 5 and 2 more. Zero is none.",
+  "why": "The word tells how many counters.",
   "say": [
-   "Seven is 7.",
-   "Zero is 0."
+   "There are 4 counters.",
+   "I read the words.",
+   "4 is four."
   ],
-  "answer": "Seven is 7. Zero is 0.",
-  "keep": [
-   0,
-   1,
-   {
-    "k": "gk",
-    "p": [
-     [
-      "row",
-      [
-       "col",
-       [
-        "tf",
-        7,
-        0,
-        {}
-       ],
-       [
-        "eq",
-        "seven {b:7}",
-        38
-       ]
-      ],
-      [
-       "col",
-       [
-        "tf",
-        0,
-        0,
-        {}
-       ],
-       [
-        "eq",
-        "zero {b:0}",
-        38
-       ]
-      ],
-      {
-       "gap": 50
-      }
-     ]
-    ]
-   }
-  ]
+  "answer": "There are 4 counters. The word is four.",
+  "pic": {"fp": "jeo54t", "make": [["Put 1 counter on each red dot.", {"k": "own", "marks": [["path", "M4,4 h240 v60 h-240 Z", "b"]]}], ["Move your counters to a new ten frame. Count.", {"k": "gk", "p": [["tf", 4, 0], ["eq", "[?]", 36]]}], ["There are 4 counters. Read the word cards.", {"k": "gk", "p": [["tf", 4, 0], ["opt", ["four", "five", "six"], {}]]}], ["Put the right word card under the counters.", {"k": "gk", "p": [["tf", 4, 0], ["eq", "[?]", 36], ["opt", ["four", "five", "six"], {}]]}]], "see": [["Touch each counter. Count.", {"k": "own"}], ["There are 4 counters.", {"k": "own", "marks": [["t", 34, 34, "1", "w", 30], ["t", 94, 34, "2", "w", 30], ["t", 154, 34, "3", "w", 30], ["t", 214, 34, "4", "w", 30]]}], ["Read the 3 words. Which 2 start with f?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["opt", ["four", "five", "six"], {}]]}]], ["four and five start with f. Look at the next letter.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "f{r:o}ur     f{b:i}ve", 52]]}]], ["So circle the word for 4.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["opt", ["four", "five", "six"], {}]]}]]]}
  },
  "youdo-0": {
   "goal": "We find: the number for one and for ten.",
@@ -6777,218 +6737,19 @@
   }
  },
  "ido-1": {
-  "goal": "We find: the word for the number of counters.",
+  "goal": "We find: the number for seven and for zero.",
   "steps": [
-   "Touch each counter: 1, 2, 3, 4.",
-   "Read the words. four and five start with f.",
-   "Next, four has o. five has i.",
-   "So 4 is four. Circle four."
+   "Count seven dots: 1, 2, 3, 4, 5, 6, 7.",
+   "Zero means no dots.",
+   "So write 7 for seven and 0 for zero."
   ],
-  "why": "The word tells how many counters.",
+  "why": "Seven is 5 and 2 more. Zero is none.",
   "say": [
-   "There are 4 counters.",
-   "I read the words.",
-   "4 is four."
+   "Seven is 7.",
+   "Zero is 0."
   ],
-  "answer": "There are 4 counters. The word is four.",
-  "pic": {
-   "fp": "jeo54t",
-   "make": [
-    [
-     "Put 1 counter on each red dot.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "path",
-        "M4,4 h240 v60 h-240 Z",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "Move your counters to a new ten frame. Count.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "tf",
-        4,
-        0
-       ],
-       [
-        "eq",
-        "[?]",
-        36
-       ]
-      ]
-     }
-    ],
-    [
-     "There are 4 counters. Read the word cards.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "tf",
-        4,
-        0
-       ],
-       [
-        "opt",
-        [
-         "four",
-         "five",
-         "six"
-        ],
-        {}
-       ]
-      ]
-     }
-    ],
-    [
-     "Put the right word card under the counters.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "tf",
-        4,
-        0
-       ],
-       [
-        "eq",
-        "[?]",
-        36
-       ],
-       [
-        "opt",
-        [
-         "four",
-         "five",
-         "six"
-        ],
-        {}
-       ]
-      ]
-     }
-    ]
-   ],
-   "see": [
-    [
-     "Touch each counter. Count.",
-     {
-      "k": "own"
-     }
-    ],
-    [
-     "There are 4 counters.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "t",
-        34,
-        34,
-        "1",
-        "w",
-        30
-       ],
-       [
-        "t",
-        94,
-        34,
-        "2",
-        "w",
-        30
-       ],
-       [
-        "t",
-        154,
-        34,
-        "3",
-        "w",
-        30
-       ],
-       [
-        "t",
-        214,
-        34,
-        "4",
-        "w",
-        30
-       ]
-      ]
-     }
-    ],
-    [
-     "Read the 3 words. Which 2 start with f?",
-     [
-      {
-       "k": "own",
-       "h": 150
-      },
-      {
-       "k": "gk",
-       "p": [
-        [
-         "opt",
-         [
-          "four",
-          "five",
-          "six"
-         ],
-         {}
-        ]
-       ]
-      }
-     ]
-    ],
-    [
-     "four and five start with f. Look at the next letter.",
-     [
-      {
-       "k": "own",
-       "h": 150
-      },
-      {
-       "k": "gk",
-       "p": [
-        [
-         "eq",
-         "f{r:o}ur     f{b:i}ve",
-         52
-        ]
-       ]
-      }
-     ]
-    ],
-    [
-     "So circle the word for 4.",
-     [
-      {
-       "k": "own",
-       "h": 150
-      },
-      {
-       "k": "gk",
-       "p": [
-        [
-         "opt",
-         [
-          "four",
-          "five",
-          "six"
-         ],
-         {}
-        ]
-       ]
-      }
-     ]
-    ]
-   ]
-  }
+  "answer": "Seven is 7. Zero is 0.",
+  "keep": [0, 1, {"k": "gk", "p": [["row", ["col", ["tf", 7, 0, {}], ["eq", "seven {b:7}", 38]], ["col", ["tf", 0, 0, {}], ["eq", "zero {b:0}", 38]], {"gap": 50}]]}]
  },
  "wedo-3": {
   "goal": "We find: how to draw nine counters.",

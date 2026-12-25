@@ -25,6 +25,7 @@
   "8c2c00cf6b": "Smaller: 62 ÷ 5 first (12 r 2). Then 5,862 ÷ 5.",
   "40ead499b3": "Fewer: look at B only. Ask, can the remainder be 5 when you divide by 3?",
   "fffcb07c74": "Prerequisite first: 6 ÷ 5 and 11 ÷ 5 both leave 1. Then look at the ones digits.",
-  "71fd1da7f1": "Give the fact: 7 × 43 = 301 is written. Student adds 2 and checks."
+  "71fd1da7f1": "Give the fact: 7 × 43 = 301 is written. Student adds 2 and checks.",
+  "639ac6f6cc": "Give the first step: 23 ÷ 3 = 7 r 2 is written. Student does the tens and ones."
  }
 }

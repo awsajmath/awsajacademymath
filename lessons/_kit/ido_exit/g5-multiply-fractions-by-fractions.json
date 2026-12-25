@@ -1,0 +1,1054 @@
+{
+ "id": "G5_Multiply_fractions_by_fractions",
+ "module": "g5_multiply_fractions_by_fractions",
+ "gap": "The Exit asks for the product in simplest form. No I Do simplifies a product.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Use the grid. Find the product. Write it in simplest form.\", svg=AR(3, 2, 5, 3), work=V((3, 5), \"×\", (2, 3), \"=\", FB_, \"=\", FB_), a=\"6/15 = 2/5\")",
+   "g": {
+    "intro": "We find 3 fifths × 2 thirds on a grid. Then we simplify.",
+    "teach": "5 columns and 3 rows make 15 parts. The overlap is 3 × 2 = 6 parts: 6 fifteenths. 3 divides 6 and 15, so 6 fifteenths = 2 fifths.",
+    "how": [
+     "5 columns × 3 rows = 15 parts.",
+     "The overlap: 3 columns × 2 rows = 6.",
+     "Write 6 over 15.",
+     "Divide the top and the bottom by 3: 2 over 5."
+    ],
+    "say": "Multiply the tops. / Multiply the bottoms. / Then *simplify*. | 3 × 2 = [6]. 5 × 3 = [15]. / 6 ÷ 3 = [2]. 15 ÷ 3 = [5]. / 6 fifteenths = [2 fifths].",
+    "tier": "Give the first step: 6 over 15 is written. Student divides the top and the bottom by 3.",
+    "watch": "Stopping at 6 over 15. Response: “Can the same number divide 6 and 15?”",
+    "concrete": [
+     "Fold a paper square into 5 columns. Shade 3.",
+     "Fold it into 3 rows. Shade 2 with a new color.",
+     "6 of 15 parts are shaded twice. Cut them out: they fill 2 of 5 columns."
+    ],
+    "visual": [
+     "Draw a 5 by 3 grid in a square. The overlap is 6 of 15.",
+     "Ring the parts in 3s: 2 groups of 5 groups."
+    ],
+    "words": "Multiply first. Then ask: what number divides the top and the bottom?",
+    "best": [
+     {
+      "k": "areamodel",
+      "mode": "fraction",
+      "a": "3/5",
+      "b": "2/3"
+     },
+     {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       5,
+       15
+      ],
+      "shade": {
+       "15": 6,
+       "5": 2
+      },
+      "line": "2/5"
+     },
+     {
+      "k": "fractionbar",
+      "den": 15,
+      "shaded": 6
+     }
+    ]
+   },
+   "g3": {
+    "say": "Multiply the tops and the bottoms. Then divide both by the same number.",
+    "ask": "What number divides 6 and 15?",
+    "right": "3. So 6/15 = 2/5.",
+    "mistake": "Stops at 6/15: does not simplify."
+   },
+   "steps": {
+    "goal": "We find: 3/5 × 2/3 in simplest form.",
+    "steps": [
+     "Split 1 whole into 5 equal columns. Shade 3 columns.",
+     "Split it into 3 equal rows. Shade 2 rows.",
+     "Count all the parts: 5 × 3. Count the parts with both colors: 3 × 2.",
+     "That is 6/15. Divide the top and the bottom by 3.",
+     "So 3/5 × 2/3 = 6/15 = 2/5."
+    ],
+    "why": "3 divides 6 and 15. 6 of 15 parts is the same amount as 2 of 5 columns.",
+    "say": [
+     "Multiply the tops.",
+     "Multiply the bottoms.",
+     "Then simplify."
+    ],
+    "answer": "3/5 × 2/3 = 6/15 = 2/5.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "grid",
+        5,
+        3,
+        {
+         "f": [
+          [
+           0,
+           0,
+           "o"
+          ],
+          [
+           0,
+           1,
+           "o"
+          ],
+          [
+           0,
+           2,
+           "o"
+          ],
+          [
+           1,
+           0,
+           "o"
+          ],
+          [
+           1,
+           1,
+           "o"
+          ],
+          [
+           1,
+           2,
+           "o"
+          ],
+          [
+           2,
+           0,
+           "o"
+          ],
+          [
+           2,
+           1,
+           "o"
+          ],
+          [
+           2,
+           2,
+           "o"
+          ]
+         ]
+        }
+       ],
+       [
+        "t",
+        "3/5",
+        "o",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "grid",
+        5,
+        3,
+        {
+         "f": [
+          [
+           0,
+           0,
+           "o"
+          ],
+          [
+           0,
+           1,
+           "o"
+          ],
+          [
+           0,
+           2,
+           "o"
+          ],
+          [
+           1,
+           0,
+           "o"
+          ],
+          [
+           1,
+           1,
+           "o"
+          ],
+          [
+           1,
+           2,
+           "o"
+          ],
+          [
+           2,
+           0,
+           "o"
+          ],
+          [
+           2,
+           1,
+           "o"
+          ],
+          [
+           2,
+           2,
+           "o"
+          ],
+          [
+           3,
+           1,
+           "g"
+          ],
+          [
+           3,
+           2,
+           "g"
+          ],
+          [
+           4,
+           1,
+           "g"
+          ],
+          [
+           4,
+           2,
+           "g"
+          ]
+         ]
+        }
+       ],
+       [
+        "t",
+        "3/5 and 2/3",
+        "k",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "grid",
+        5,
+        3,
+        {
+         "f": [
+          [
+           0,
+           0,
+           "o"
+          ],
+          [
+           0,
+           1,
+           "b"
+          ],
+          [
+           0,
+           2,
+           "b"
+          ],
+          [
+           1,
+           0,
+           "o"
+          ],
+          [
+           1,
+           1,
+           "b"
+          ],
+          [
+           1,
+           2,
+           "b"
+          ],
+          [
+           2,
+           0,
+           "o"
+          ],
+          [
+           2,
+           1,
+           "b"
+          ],
+          [
+           2,
+           2,
+           "b"
+          ],
+          [
+           3,
+           1,
+           "g"
+          ],
+          [
+           3,
+           2,
+           "g"
+          ],
+          [
+           4,
+           1,
+           "g"
+          ],
+          [
+           4,
+           2,
+           "g"
+          ]
+         ]
+        }
+       ],
+       [
+        "eq",
+        "5 × 3 = ? parts,  3 × 2 = ? with both",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "grid",
+        5,
+        3,
+        {
+         "f": [
+          [
+           0,
+           0,
+           "o"
+          ],
+          [
+           0,
+           1,
+           "b"
+          ],
+          [
+           0,
+           2,
+           "b"
+          ],
+          [
+           1,
+           0,
+           "o"
+          ],
+          [
+           1,
+           1,
+           "b"
+          ],
+          [
+           1,
+           2,
+           "b"
+          ],
+          [
+           2,
+           0,
+           "o"
+          ],
+          [
+           2,
+           1,
+           "b"
+          ],
+          [
+           2,
+           2,
+           "b"
+          ],
+          [
+           3,
+           1,
+           "g"
+          ],
+          [
+           3,
+           2,
+           "g"
+          ],
+          [
+           4,
+           1,
+           "g"
+          ],
+          [
+           4,
+           2,
+           "g"
+          ]
+         ]
+        }
+       ],
+       [
+        "eq",
+        "6 ÷ 3 = ?    15 ÷ 3 = ?",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "grid",
+        5,
+        3,
+        {
+         "f": [
+          [
+           0,
+           0,
+           "o"
+          ],
+          [
+           0,
+           1,
+           "b"
+          ],
+          [
+           0,
+           2,
+           "b"
+          ],
+          [
+           1,
+           0,
+           "o"
+          ],
+          [
+           1,
+           1,
+           "b"
+          ],
+          [
+           1,
+           2,
+           "b"
+          ],
+          [
+           2,
+           0,
+           "o"
+          ],
+          [
+           2,
+           1,
+           "b"
+          ],
+          [
+           2,
+           2,
+           "b"
+          ],
+          [
+           3,
+           1,
+           "g"
+          ],
+          [
+           3,
+           2,
+           "g"
+          ],
+          [
+           4,
+           1,
+           "g"
+          ],
+          [
+           4,
+           2,
+           "g"
+          ]
+         ]
+        }
+       ],
+       [
+        "eq",
+        "3/5 × 2/3 = 6/15 = {b:2/5}",
+        34
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "make": [
+      [
+       "Fold a paper square into 5 equal columns. Shade 3 columns: 3/5.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          5,
+          1,
+          {
+           "f": [
+            [
+             0,
+             0,
+             "o"
+            ],
+            [
+             1,
+             0,
+             "o"
+            ],
+            [
+             2,
+             0,
+             "o"
+            ]
+           ]
+          }
+         ],
+         [
+          "t",
+          "3/5",
+          "o",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "Fold it into 3 equal rows. Shade 2 rows in a new color: 2/3.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          5,
+          3,
+          {
+           "f": [
+            [
+             0,
+             0,
+             "o"
+            ],
+            [
+             0,
+             1,
+             "o"
+            ],
+            [
+             0,
+             2,
+             "o"
+            ],
+            [
+             1,
+             0,
+             "o"
+            ],
+            [
+             1,
+             1,
+             "o"
+            ],
+            [
+             1,
+             2,
+             "o"
+            ],
+            [
+             2,
+             0,
+             "o"
+            ],
+            [
+             2,
+             1,
+             "o"
+            ],
+            [
+             2,
+             2,
+             "o"
+            ],
+            [
+             3,
+             1,
+             "g"
+            ],
+            [
+             3,
+             2,
+             "g"
+            ],
+            [
+             4,
+             1,
+             "g"
+            ],
+            [
+             4,
+             2,
+             "g"
+            ]
+           ]
+          }
+         ],
+         [
+          "t",
+          "3/5 and 2/3",
+          "k",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the parts with both colors. How many of the 15 parts?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          5,
+          3,
+          {
+           "f": [
+            [
+             0,
+             0,
+             "o"
+            ],
+            [
+             0,
+             1,
+             "b"
+            ],
+            [
+             0,
+             2,
+             "b"
+            ],
+            [
+             1,
+             0,
+             "o"
+            ],
+            [
+             1,
+             1,
+             "b"
+            ],
+            [
+             1,
+             2,
+             "b"
+            ],
+            [
+             2,
+             0,
+             "o"
+            ],
+            [
+             2,
+             1,
+             "b"
+            ],
+            [
+             2,
+             2,
+             "b"
+            ],
+            [
+             3,
+             1,
+             "g"
+            ],
+            [
+             3,
+             2,
+             "g"
+            ],
+            [
+             4,
+             1,
+             "g"
+            ],
+            [
+             4,
+             2,
+             "g"
+            ]
+           ]
+          }
+         ],
+         [
+          "eq",
+          "? of 15 parts",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Move the 6 parts into full columns. 1 column has 3 parts. How many columns do they fill?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          5,
+          3,
+          {
+           "f": [
+            [
+             0,
+             0,
+             "b"
+            ],
+            [
+             0,
+             1,
+             "b"
+            ],
+            [
+             0,
+             2,
+             "b"
+            ],
+            [
+             1,
+             0,
+             "b"
+            ],
+            [
+             1,
+             1,
+             "b"
+            ],
+            [
+             1,
+             2,
+             "b"
+            ]
+           ]
+          }
+         ],
+         [
+          "eq",
+          "6 parts = ? of 5 columns",
+          30
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a square. Split it into 5 columns and 3 rows. How many small parts?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          5,
+          3,
+          {}
+         ],
+         [
+          "eq",
+          "5 × 3 = ?",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "15 parts. Shade 3 columns and 2 rows. How many parts have both colors?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          5,
+          3,
+          {
+           "f": [
+            [
+             0,
+             0,
+             "o"
+            ],
+            [
+             0,
+             1,
+             "b"
+            ],
+            [
+             0,
+             2,
+             "b"
+            ],
+            [
+             1,
+             0,
+             "o"
+            ],
+            [
+             1,
+             1,
+             "b"
+            ],
+            [
+             1,
+             2,
+             "b"
+            ],
+            [
+             2,
+             0,
+             "o"
+            ],
+            [
+             2,
+             1,
+             "b"
+            ],
+            [
+             2,
+             2,
+             "b"
+            ],
+            [
+             3,
+             1,
+             "g"
+            ],
+            [
+             3,
+             2,
+             "g"
+            ],
+            [
+             4,
+             1,
+             "g"
+            ],
+            [
+             4,
+             2,
+             "g"
+            ]
+           ]
+          }
+         ],
+         [
+          "eq",
+          "3 × 2 = ?",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "6 parts have both colors: 6/15. What number divides 6 and 15?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          5,
+          3,
+          {
+           "f": [
+            [
+             0,
+             0,
+             "o"
+            ],
+            [
+             0,
+             1,
+             "b"
+            ],
+            [
+             0,
+             2,
+             "b"
+            ],
+            [
+             1,
+             0,
+             "o"
+            ],
+            [
+             1,
+             1,
+             "b"
+            ],
+            [
+             1,
+             2,
+             "b"
+            ],
+            [
+             2,
+             0,
+             "o"
+            ],
+            [
+             2,
+             1,
+             "b"
+            ],
+            [
+             2,
+             2,
+             "b"
+            ],
+            [
+             3,
+             1,
+             "g"
+            ],
+            [
+             3,
+             2,
+             "g"
+            ],
+            [
+             4,
+             1,
+             "g"
+            ],
+            [
+             4,
+             2,
+             "g"
+            ]
+           ]
+          }
+         ],
+         [
+          "eq",
+          "6/15",
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "3 divides 6 and 15. Divide the top and the bottom by 3.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "grid",
+           5,
+           3,
+           {
+            "f": [
+             [
+              0,
+              0,
+              "o"
+             ],
+             [
+              0,
+              1,
+              "b"
+             ],
+             [
+              0,
+              2,
+              "b"
+             ],
+             [
+              1,
+              0,
+              "o"
+             ],
+             [
+              1,
+              1,
+              "b"
+             ],
+             [
+              1,
+              2,
+              "b"
+             ],
+             [
+              2,
+              0,
+              "o"
+             ],
+             [
+              2,
+              1,
+              "b"
+             ],
+             [
+              2,
+              2,
+              "b"
+             ],
+             [
+              3,
+              1,
+              "g"
+             ],
+             [
+              3,
+              2,
+              "g"
+             ],
+             [
+              4,
+              1,
+              "g"
+             ],
+             [
+              4,
+              2,
+              "g"
+             ]
+            ]
+           }
+          ],
+          [
+           "eq",
+           "6/15",
+           32
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "6 ÷ 3 = ?",
+          "15 ÷ 3 = ?"
+         ],
+         "size": 36
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "materials": "paper squares, 2 colored pencils",
+   "show": [
+    "6",
+    "2",
+    "15",
+    "5"
+   ]
+  }
+ }
+}

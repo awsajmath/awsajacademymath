@@ -1,0 +1,84 @@
+{
+ "id": "K_Hours_minutes_and_seconds",
+ "module": "k_hours_minutes_and_seconds",
+ "gap": "Exit 2 asks if 1 minute is 60 seconds. No I Do, Learn or We Do shows this fact.",
+ "new": {
+  "ido-1": {
+   "show": {
+    "v": [],
+    "pick": [
+     1
+    ]
+   },
+   "item": "dict(wide=True, prompt=\"60 seconds is 1 minute. Circle the longer time.\", svg=stopwatch(\"00:60\").replace('height=\"102.6\"', 'height=\"118\"'), work=choices([\"10 seconds\", \"1 minute\"]), a=\"1 minute\", notes=\"The stopwatch counts 60 seconds. That is 1 minute. 60 is more than 10, so 1 minute is longer.\")",
+   "g": {
+    "intro": "In this problem we learn that 1 minute is 60 seconds.",
+    "teach": "60 seconds is 1 minute. 60 is more than 10, so 1 minute is longer than 10 seconds.",
+    "how": [
+     "Read the stopwatch: 60 seconds.",
+     "Say it: 60 seconds is 1 minute.",
+     "Compare 60 and 10. 60 is more.",
+     "Circle 1 minute."
+    ],
+    "say": "1 *minute* is / [60] seconds. | 60 is more than 10. | [1 minute] is longer.",
+    "tier": "Feel it first: clap 10 times for 10 seconds. Then sit still for 1 minute. Which took longer?",
+    "watch": "Circling 10 seconds. Response: “10 is more than 1, but look at the word. 1 minute is 60 seconds.”",
+    "concrete": [
+     "Start a real stopwatch. Stop at 10 seconds.",
+     "Start again. Sit still and watch it go to 60 seconds.",
+     "Say: 60 seconds is 1 minute."
+    ],
+    "visual": [
+     "Point to the s on the stopwatch. Read the number above it: 60.",
+     "Read the 2 choices: 10 seconds, 1 minute.",
+     "Say 60 seconds for 1 minute. Which is more, 60 or 10?"
+    ],
+    "words": "I read the word, not only the number. 1 minute is 60 seconds.",
+    "best": [
+     {
+      "k": "timer",
+      "minutes": 1
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 60,
+      "step": 10,
+      "marks": [
+       10,
+       60
+      ]
+     },
+     {
+      "k": "compare",
+      "a": 60,
+      "b": 10
+     }
+    ]
+   },
+   "g3": {
+    "say": "60 seconds is 1 minute. I compare 60 and 10.",
+    "ask": "Which is longer, 10 seconds or 1 minute?",
+    "right": "1 minute. It is 60 seconds.",
+    "mistake": "Circles 10 seconds: sees 10 is more than 1."
+   },
+   "steps": {
+    "goal": "We find: the longer time, 10 seconds or 1 minute.",
+    "steps": [
+     "Read the stopwatch: 60 seconds.",
+     "60 seconds is 1 minute.",
+     "60 is more than 10.",
+     "So 1 minute is the longer time. Circle 1 minute."
+    ],
+    "why": "1 minute is 60 seconds, and 60 is more than 10.",
+    "say": [
+     "1 minute is 60 seconds.",
+     "60 is more than 10.",
+     "1 minute is longer."
+    ],
+    "answer": "1 minute is longer than 10 seconds."
+   },
+   "materials": "1 stopwatch or timer"
+  }
+ }
+}

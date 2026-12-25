@@ -8,9 +8,9 @@
   {"n": 6, "say": "Let's check what we know.", "ask": "How many sides does a hexagon have?", "look_for": {"right": "5: 30 · 6: 6 sides · 7: 14 cm", "mistake": "Says 8 sides: mixes up hexagon and octagon."}},
   {"n": 7, "say": "A regular polygon has equal sides, so perimeter = number of sides × 1 side.", "ask": "How many 6 cm sides do we add?", "look_for": {"right": "One for each side: sides × 6 cm.", "mistake": "Gives one side as the perimeter."}},
   {"n": 8, "say": "The triangle is regular, so all 3 sides are 5 cm.", "ask": "What is 5 + 5 + 5?", "look_for": {"right": "15 cm", "mistake": "Writes 5 cm: gives one side only."}},
-  {"n": 9, "say": "I add 4 five times, then check with 5 × 4.", "ask": "What is 5 × 4?", "look_for": {"right": "20 m", "mistake": "Writes 16 m: uses 4 sides, not 5."}},
+  {"n": 9, "say": "Share 35 cm between the 5 sides.", "ask": "What is 35 ÷ 5?", "look_for": {"right": "7 cm", "mistake": "Writes 30 cm: subtracts 5."}},
   {"n": 10, "say": "I count the sides of the hexagon first.", "ask": "How many sides does the hexagon have?", "look_for": {"right": "6 sides; 6 × 4 = 24 cm", "mistake": "Writes 20 cm: counts 5 sides."}},
-  {"n": 11, "say": "An octagon has 8 equal sides.", "ask": "What is 8 × 3?", "look_for": {"right": "24 cm", "mistake": "Writes 11 cm: adds 8 + 3."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 8 × 3?", "look_for": {"right": "Talal: 24 cm", "mistake": "Lulwa: adds 8 and 3."}},
   {"n": 12, "say": "Let's check the sides and the angles of each shape.", "ask": "Which shapes are regular?", "look_for": {"right": "A and C", "mistake": "Circles B: all its angles are right angles, but its sides are not equal."}},
   {"n": 13, "say": "Let's share 24 cm between the 6 sides.", "ask": "What is 24 ÷ 6?", "look_for": {"right": "4 cm", "mistake": "Writes 144 cm: multiplies 24 × 6."}},
   {"n": 14, "say": "Jassim says 4 equal sides make a regular polygon.", "ask": "Are the angles equal?", "look_for": {"right": "False: the sides are equal, but the angles are not.", "mistake": "Says true: checks only the sides."}},
@@ -23,6 +23,6 @@
   {"n": 21, "say": "A square has 4 equal sides.", "ask": "What is 4 × 9?", "look_for": {"right": "36 cm", "mistake": "Writes 13 cm: adds 4 + 9."}},
   {"n": 22, "say": "A regular pentagon has 5 equal sides.", "ask": "What is 5 × 8?", "look_for": {"right": "40 cm", "mistake": "Writes 32 cm: uses 4 sides."}},
   {"n": 23, "say": "A regular hexagon has 6 sides of 5 cm.", "ask": "What is 6 × 5?", "look_for": {"right": "c) 30 cm", "mistake": "Picks b) 25 cm: uses 5 sides."}},
-  {"n": 24, "say": "Share 35 cm between the 5 sides.", "ask": "What is 35 ÷ 5?", "look_for": {"right": "7 cm", "mistake": "Writes 30 cm: subtracts 5."}},
+  {"n": 24, "say": "I add 4 five times, then check with 5 × 4.", "ask": "What is 5 × 4?", "look_for": {"right": "20 m", "mistake": "Writes 16 m: uses 4 sides, not 5."}},
   {"n": 25, "say": "Find both perimeters, then compare.", "ask": "What is 8 × 2 and 4 × 5?", "look_for": {"right": "Octagon 16 cm, square 20 cm; the square is greater.", "mistake": "Agrees with Asma: more sides must mean more perimeter."}}
  ]}

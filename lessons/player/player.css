@@ -569,3 +569,8 @@ html body section b.gdp{display:inline!important;transform:none!important;font-s
 body.fill .filllist .fillin.filltight .ylist li.ypic,body.fill .filllist .fillin.filltight .ylist li.ypicw{flex-basis:3.4em}
 body.fill .filllist .fillin.filltight .ylist.ans .a{font-size:42px;width:600px;line-height:1.08}
 body.fill .filllist .fillin.filltight .ylist .jbox{--js:86px!important}
+/* Talk first (Tim, 25 Dec): We Do 1 asks which of two students is right (lessons/_kit/talk_first.py); its inside is a shadow root (player.js TALK_CSS) */
+section:has(.talkf) .bar span::after{content:"\00a0\00b7\00a0 Talk first"}
+.talkf{position:absolute;left:60px;right:60px;bottom:22px;font-family:inherit}
+section:has(.answer:not([hidden])) .talkf{--tfok:9px solid #c62828}
+section.tfone .frame{display:none!important}

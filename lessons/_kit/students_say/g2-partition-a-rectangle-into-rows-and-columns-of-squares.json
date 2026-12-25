@@ -25,6 +25,7 @@
   "8a9806775d": "Lines down make / *3 columns*. / Each row has 3 squares. | 4 rows of 3. / 3 + 3 + 3 + 3 / = [12] squares.",
   "85c3b28ce9": "I add *every* row. | 4 + 4 + 4 + 4 / = [16], [not 8]. / Hamad is [not right].",
   "606a1a5137": "Every *row* has 3 squares. / I add the 4 rows. | [4] rows, [3] in each row. / 3 + 3 + 3 + 3 / = [12] squares.",
-  "4f67b18cad": "Every *row* has [3] squares. / I add the [4] rows. | [4] rows, [3] in each row. / [3] + [3] + [3] + [3] / = [12] squares."
+  "4f67b18cad": "Every *row* has [3] squares. / I add the [4] rows. | [4] rows, [3] in each row. / [3] + [3] + [3] + [3] / = [12] squares.",
+  "77b0e6ec7a": "Every *row* has 5 squares. / I add the rows. | [3] rows of [5]. / 5 + 5 + 5 = [15]."
  }
 }

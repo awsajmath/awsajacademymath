@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Find 2.8 between 2 and 3.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is 2.8 closer to 2 or 3?",
    "look_for": {
-    "right": "3 (2.8 is closer to 3 than 2)",
-    "mistake": "Writing 2: just drops the tenths."
+    "right": "Hessa: 3 (2.8 is closer to 3 than 2)",
+    "mistake": "Hamad: just drops the tenths."
    }
   },
   {

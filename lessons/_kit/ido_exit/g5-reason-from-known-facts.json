@@ -1,0 +1,445 @@
+{
+ "id": "G5_Reason_from_known_facts",
+ "module": "g5_reason_from_known_facts",
+ "gap": "The Exit uses a × fact to do ÷ (720 ÷ 9). The I Do facts only make new × facts. I Do 2 must also keep \"1 more group\".",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Use 7 × 8 = 56 to divide. Then use the bar: 35 × 5 = 175.\", svg=bar_more(5, 35, total=\"175\"), work=AN(frs(\"560 ÷ 8 = {B}\", \"560 ÷ 7 = {B}\", \"35 × 6 = 175 + {B} = {B}\"), \"70\", \"80\", \"35\", \"210\"), a=\"70; 80; 35; 210\", notes=\"56 tens ÷ 8 = 7 tens. 56 tens ÷ 7 = 8 tens. 6 groups of 35 is 5 groups and 1 more group: 175 + 35 = 210.\")",
+   "g": {
+    "intro": "In this problem we use facts we know to divide and to add 1 more group.",
+    "teach": "7 × 8 = 56, so 56 tens ÷ 8 = 7 tens and 56 tens ÷ 7 = 8 tens. 35 × 6 is 1 more group of 35.",
+    "how": [
+     "56 ÷ 8 = 7, so 560 ÷ 8 = 70.",
+     "56 ÷ 7 = 8, so 560 ÷ 7 = 80.",
+     "35 × 6 is 5 groups and 1 more group.",
+     "175 + 35 = 210."
+    ],
+    "say": "*Divide undoes multiply*. / I think in tens. | 560 ÷ 8 = [70]. / 560 ÷ 7 = [80]. / 1 more group of 35: / 175 + 35 = [210].",
+    "tier": "Smaller: 56 ÷ 8 = 7 and 56 ÷ 7 = 8 first. Then say it in tens: 7 tens, 8 tens.",
+    "watch": "Writing 7 for 560 ÷ 8. Response: “560 is 56 tens. So 7 what? 7 tens.”",
+    "concrete": [
+     "Make 7 rows of 8 tens counters: 56 tens = 560.",
+     "Share into 8 groups: 7 tens each. Share into 7 groups: 8 tens each.",
+     "Make 5 groups of 35: 175. Add 1 more group: 210."
+    ],
+    "visual": [
+     "Draw an array of 7 rows of 8 dots. Each dot is worth 10.",
+     "Draw a bar of 5 boxes of 35. Add 1 box."
+    ],
+    "words": "What fact do you know? What changed? By how much?",
+    "best": [
+     {
+      "k": "array",
+      "rows": 7,
+      "cols": 8,
+      "showTotal": true
+     },
+     {
+      "k": "areamodel",
+      "mode": "divide",
+      "a": "?",
+      "b": 8,
+      "area": 560,
+      "answer": 70
+     },
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 6,
+      "each": 35,
+      "total": 210
+     }
+    ]
+   },
+   "g3": {
+    "say": "I know 7 × 8 = 56. So 56 tens ÷ 8 is 7 tens.",
+    "ask": "What is 560 ÷ 8?",
+    "right": "70, and 560 ÷ 7 = 80.",
+    "mistake": "Writes 7: forgets that 560 is 56 tens."
+   },
+   "steps": {
+    "goal": "We find: 560 ÷ 8, 560 ÷ 7 and 35 × 6.",
+    "steps": [
+     "Start with the fact: 7 × 8 = 56. So 56 ÷ 8 = 7 and 56 ÷ 7 = 8.",
+     "560 is 56 tens. 56 tens ÷ 8 = 7 tens = 70.",
+     "56 tens ÷ 7 = 8 tens = 80.",
+     "35 × 6 is 5 groups of 35 and 1 more group. Add 35 to 175.",
+     "So 560 ÷ 8 = 70, 560 ÷ 7 = 80 and 35 × 6 = 175 + 35 = 210."
+    ],
+    "why": "Division undoes multiplication. 560 is 10 times 56, so each answer is 10 times as big too.",
+    "say": [
+     "7 × 8 = 56.",
+     "560 is 56 tens.",
+     "1 more group of 35."
+    ],
+    "answer": "560 ÷ 8 = 70, 560 ÷ 7 = 80 and 35 × 6 = 175 + 35 = 210.",
+    "keep": [
+     [
+      {
+       "k": "arr",
+       "r": 7,
+       "c": 8,
+       "as": "dot",
+       "top": "8",
+       "side": "7",
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "56 ÷ 8 = 7",
+        "56 ÷ 7 = 8"
+       ],
+       "size": 36
+      }
+     ],
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         8,
+         7,
+         "7 tens",
+         "b"
+        ],
+        "top": "56 tens"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         7,
+         8,
+         "8 tens",
+         "g"
+        ],
+        "top": "56 tens"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          35,
+          "35",
+          "b"
+         ],
+         [
+          35,
+          "35",
+          "b"
+         ],
+         [
+          35,
+          "35",
+          "b"
+         ],
+         [
+          35,
+          "35",
+          "b"
+         ],
+         [
+          35,
+          "35",
+          "b"
+         ],
+         [
+          35,
+          "35",
+          "y"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          4,
+          "175"
+         ],
+         [
+          5,
+          5,
+          "+ 35"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "560 ÷ 8 = 70",
+       "560 ÷ 7 = 80",
+       "35 × 6 = 210"
+      ]
+     }
+    ],
+    "pic": {
+     "make": [
+      [
+       "Put down 7 rows of 8 tens counters. That is 56 tens = 560.",
+       [
+        {
+         "k": "arr",
+         "r": 7,
+         "c": 8,
+         "as": "dot",
+         "top": "8",
+         "side": "7",
+         "h": 230
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "56 tens = 560"
+         ],
+         "size": 30
+        }
+       ]
+      ],
+      [
+       "Share 56 tens into 8 equal groups. How many tens in 1 group?",
+       [
+        {
+         "k": "arr",
+         "r": 7,
+         "c": 8,
+         "as": "dot",
+         "hc": [
+          0
+         ],
+         "top": "8 groups",
+         "h": 230
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "56 tens ÷ 8 = ? tens"
+         ],
+         "size": 30
+        }
+       ]
+      ],
+      [
+       "Now share 56 tens into 7 equal groups. How many tens in 1 group?",
+       [
+        {
+         "k": "arr",
+         "r": 7,
+         "c": 8,
+         "as": "dot",
+         "hr": [
+          0
+         ],
+         "side": "7",
+         "h": 230
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "56 tens ÷ 7 = ? tens"
+         ],
+         "size": 30
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Use the fact to divide. 56 ÷ 8 = ? and 56 ÷ 7 = ?",
+       [
+        {
+         "k": "arr",
+         "r": 7,
+         "c": 8,
+         "as": "dot",
+         "top": "8",
+         "side": "7",
+         "h": 230
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "56 ÷ 8 = ?",
+          "56 ÷ 7 = ?"
+         ],
+         "size": 30
+        }
+       ]
+      ],
+      [
+       "Now look at the bar. 5 boxes make 175. How much is 1 more box?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            35,
+            "35",
+            "b"
+           ],
+           [
+            35,
+            "35",
+            "b"
+           ],
+           [
+            35,
+            "35",
+            "b"
+           ],
+           [
+            35,
+            "35",
+            "b"
+           ],
+           [
+            35,
+            "35",
+            "b"
+           ],
+           [
+            35,
+            "35",
+            "y"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            4,
+            "175"
+           ],
+           [
+            5,
+            5,
+            "+ ?"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "arr",
+        "r": 7,
+        "c": 8,
+        "as": "dot",
+        "top": "8",
+        "side": "7",
+        "h": 230
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "56 ÷ 8 = 7",
+         "56 ÷ 7 = 8"
+        ],
+        "size": 36
+       }
+      ],
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          8,
+          7,
+          "7 tens",
+          "b"
+         ],
+         "top": "56 tens"
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          7,
+          8,
+          "8 tens",
+          "g"
+         ],
+         "top": "56 tens"
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           35,
+           "35",
+           "b"
+          ],
+          [
+           35,
+           "35",
+           "b"
+          ],
+          [
+           35,
+           "35",
+           "b"
+          ],
+          [
+           35,
+           "35",
+           "b"
+          ],
+          [
+           35,
+           "35",
+           "b"
+          ],
+          [
+           35,
+           "35",
+           "y"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           4,
+           "175"
+          ],
+          [
+           5,
+           5,
+           "+ 35"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "560 ÷ 8 = 70",
+        "560 ÷ 7 = 80",
+        "35 × 6 = 210"
+       ]
+      }
+     ]
+    }
+   },
+   "materials": "56 tens counters, 6 bar strips of 35"
+  }
+ }
+}

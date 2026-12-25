@@ -95,43 +95,23 @@
   }
  },
  "ido-1": {
-  "goal": "We find: how many 5 dh coins are worth one 25 dh coin.",
+  "goal": "We find: another way to make 35 dh.",
   "steps": [
-   "Each small coin is 5 dh.",
-   "Count in 5s and stop at 25: 5, 10, 15, 20, 25.",
-   "Count the numbers you said.",
-   "So one 25 dh coin is worth 5 coins of 5 dh."
+   "25 dh and 10 dh make 35 dh.",
+   "Count in 5s to 25: 5, 10, 15, 20, 25. That is 5 coins.",
+   "Exchange the 25 dh coin for the 5 coins. The 10 dh coin stays.",
+   "Check: 5, 10, 15, 20, 25, 35.",
+   "So 5 coins of 5 dh and a 10 dh coin also make 35 dh."
   ],
-  "why": "Many small coins can be worth the same as 1 big coin.",
+  "why": "The 5 small coins are worth the same as the 25 dh coin, so the total does not change.",
   "say": [
-   "Count in 5s.",
-   "Stop at 25.",
-   "It is 5 coins."
+   "Count in 5s to 25: 5 coins.",
+   "The 10 dh coin stays.",
+   "It is still 35 dh."
   ],
-  "answer": "One 25 dh coin is worth the same as 5 coins of 5 dh.",
-  "pic": {
-   "fp": "m9mzx1",
-   "make": [
-    ["Put one 25 dh coin on the table.", {"k": "gk", "p": [["mon", ["c25"]]]}],
-    ["Put a 5 dh coin under it. Say 5.", {"k": "gk", "p": [["mon", ["c25"]], ["mon", ["c5"], {"q": 1}]]}],
-    ["Put 1 more coin. 5 + 5 = ?", {"k": "gk", "p": [["mon", ["c25"]], ["mon", ["c5", "c5"], {"q": 1}]]}],
-    ["5 + 5 = 10. Say 10. Put 1 more coin each time.", {"k": "gk", "p": [["mon", ["c25"]], ["mon", ["c5", "c5"], {"q": 1, "lab": "10 dh"}]]}],
-    ["Stop when you say 25. How many coins did you put?", {"k": "gk", "p": [["mon", ["c25"]], ["mon", ["c5", "c5", "c5"], {"q": 1, "lab": "5, 10, 15 ..."}]]}]
-   ],
-   "see": [
-    ["Look at the 25 dh coin. We need 25.", {"k": "own", "crop": [0, 85, 115, 115]}],
-    ["Find 25 on the line. Each 5 dh coin is a jump of 5.", [{"k": "own", "h": 120, "crop": [0, 85, 115, 115]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"]]}]],
-    ["Jump 5 more. Where are you now?", [{"k": "own", "h": 120, "crop": [0, 85, 115, 115]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"], [5, 10, "5 dh"]], "ask": [10]}]],
-    ["You are at 10. Keep jumping. Stop at 25.", [{"k": "own", "h": 120, "crop": [0, 85, 115, 115]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"], [5, 10, "5 dh"]]}]],
-    ["So count all your jumps to 25. Write how many coins.", [{"k": "own", "h": 120, "crop": [0, 85, 115, 115]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"], [5, 10, "5 dh"]]}]]
-   ],
-   "write": [
-    [{"k": "own", "crop": [0, 85, 115, 115], "h": 120}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"]]}],
-    [{"k": "own", "crop": [0, 85, 115, 115], "h": 120}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"], [5, 10, "5 dh"], [10, 15, "5 dh"], [15, 20, "5 dh"], [20, 25, "5 dh"]]}],
-    [{"k": "own", "crop": [0, 85, 115, 115], "h": 120}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"], [5, 10, "5 dh"], [10, 15, "5 dh"], [15, 20, "5 dh"], [20, 25, "5 dh"]]}, {"k": "gk", "p": [["eq", "? coins", 32]]}],
-    [{"k": "own", "crop": [0, 85, 115, 115], "h": 120}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"], [5, 10, "5 dh"], [10, 15, "5 dh"], [15, 20, "5 dh"], [20, 25, "5 dh"]]}, {"k": "gk", "p": [["eq", "25 dh = {b:5} coins of 5 dh", 32]]}]
-   ]
-  }
+  "answer": "5 dh, 5 dh, 5 dh, 5 dh, 5 dh and 10 dh make 35 dh.",
+  "keep": [{"k": "gk", "p": [["mon", ["c25", "c10"], {}], ["eq", "25 + 10 = 35 dh", 34]]}, {"k": "gk", "p": [["mon", ["c25"], {}], ["mon", ["c5", "c5", "c5", "c5", "c5"], {}], ["trk", ["5", "10", "15", "20", "25"], {}]]}, {"k": "gk", "p": [["mon", ["c5", "c5", "c5", "c5", "c5", "c10"], {}]]}, {"k": "gk", "p": [["mon", ["c5", "c5", "c5", "c5", "c5", "c10"], {}], ["trk", ["5", "10", "15", "20", "25", "35"], {}]]}, {"k": "gk", "p": [["mon", ["c25", "c10"], {}], ["eq", "25 + 10 = 35 dh", 30], ["mon", ["c5", "c5", "c5", "c5", "c5", "c10"], {}], ["eq", "5 + 5 + 5 + 5 + 5 + 10 = {b:35} dh", 30]]}],
+  "pic": {"first": true, "make": [["Put out a 25 dh coin and a 10 dh coin.", {"k": "gk", "p": [["mon", ["c25", "c10"], {}]]}], ["Put 5 dh coins under the 25 dh coin. Count in 5s. Stop at 25.", {"k": "gk", "p": [["mon", ["c25"], {}], ["mon", ["c5", "c5"], {"q": 1, "lab": "5, 10 ..."}]]}], ["Take the 25 dh coin away. Keep the 10 dh coin.", {"k": "gk", "p": [["mon", ["c5", "c5", "c5", "c5", "c5", "c10"], {}]]}], ["Count all the coins. Is it still 35 dh?", {"k": "gk", "p": [["mon", ["c5", "c5", "c5", "c5", "c5", "c10"], {}]]}]], "see": [["Draw a bar of 35. The parts are 25 and 10.", {"k": "bar", "rows": [{"lab": "35 dh", "parts": [[25, "25", "r"], [10, "10", "b"]]}]}], ["Split 25 into parts of 5. How many parts?", {"k": "bar", "rows": [{"lab": "35 dh", "parts": [[25, "25", "r"], [10, "10", "b"]]}, {"lab": "35 dh", "parts": [[5, "5", "r"], [5, "5", "r"], [5, "5", "r"], [5, "5", "r"], [5, "5", "r"], [10, "10", "b"]]}]}]]}
  },
  "wedo-0": {
   "goal": "We find: the set worth 30 dh.",

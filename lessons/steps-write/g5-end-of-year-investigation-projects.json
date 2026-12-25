@@ -209,37 +209,23 @@
   }
  },
  "ido-1": {
-  "goal": "We find: how many pizzas we can buy with QR 140.",
+  "goal": "We find: the fraction of the 24 students who chose basketball.",
   "steps": [
-   "1 pizza is QR 35. How many 35s are in 140?",
-   "2 pizzas: 35 + 35 = 70.",
-   "140 is 70 + 70. That is 2 groups of 2 pizzas.",
-   "So 140 ÷ 35 = 4. We can buy 4 pizzas."
+   "6 of the 24 students chose basketball.",
+   "How many equal parts of 6 make 24? Divide 24 by 6.",
+   "So 24 ÷ 6 = 4. Basketball is 1 of 4 equal parts. The fraction is 1/4."
   ],
-  "why": "We divide to find how many groups of 35 fit in 140.",
+  "why": "The whole is all 24 students. The fraction tells how much of the whole one sport is.",
   "say": [
-   "1 pizza is QR 35.",
-   "How many 35s in 140?",
-   "2 pizzas are QR 70."
+   "The whole is 24 students.",
+   "6 out of 24.",
+   "6 is one fourth of 24."
   ],
-  "answer": "We can buy 4 pizzas.",
-  "pic": {
-   "fp": "frk4qn",
-   "make": [
-    ["Take QR 140: 1 note of QR 100 and 4 notes of QR 10.", {"k": "money", "items": ["QR 100", "QR 10", "QR 10", "QR 10", "QR 10"]}],
-    ["Exchange the money for small notes: 12 notes of QR 10 and 4 notes of QR 5.", {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 5", "QR 5", "QR 5"]}],
-    ["Make a pile of QR 35 for 1 pizza: 10, 10, 10 and 5. Put the pile to the side.", [{"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 5"]}, {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 5", "QR 5"]}]],
-    ["Make a second pile of QR 35. Keep going until no money is left. Count the piles.", [{"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 5", "QR 10", "QR 10", "QR 10", "QR 5"]}, {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 5"]}]]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 140 and QR 35.", {"k": "story", "nums": ["QR 140 left", "1 pizza is QR 35"], "q": "How many pizzas can we buy?"}],
-    ["Draw a bar for QR 140. Cut off 35 for 1 pizza.", {"k": "bar", "rows": [{"top": "QR 140", "parts": [[35, "35", "o"], [105, "105", "w"]]}]}],
-    ["Cut off 35 again. 2 pizzas are QR 70.", {"k": "bar", "rows": [{"top": "QR 140", "parts": [[35, "35", "o"], [35, "35", "o"], [70, "70", "w"]]}]}],
-    ["QR 70 is left. That is the same as the first 70. How many more pizzas is that?", {"k": "bar", "rows": [{"top": "QR 140", "parts": [[35, "35", "o"], [35, "35", "o"], [70, "70", "w"]], "under": [[0, 1, "2 pizzas"], [2, 2, "?"]]}]}],
-    ["So write how many 35s are in 140.", [{"k": "bar", "rows": [{"top": "QR 140", "parts": [[35, "35", "o"], [35, "35", "o"], [70, "70", "w"]], "under": [[0, 1, "2 pizzas"], [2, 2, "?"]]}]}, {"k": "eq", "rows": ["140 ÷ 35 = ?"]}]]
-   ]
-  },
-  "fill": ["2", "4"]
+  "answer": "1/4 of the students chose basketball.",
+  "pic": {"fp": "16igwsz", "make": [["Take 24 counters. 1 counter is 1 student. Put them in rows of 6.", {"k": "arr", "r": 4, "c": 6, "as": "dot", "on": 0}], ["6 students chose basketball. Color 6 counters red.", {"k": "arr", "r": 4, "c": 6, "as": "dot", "on": 6}], ["Every row is the same. Count the rows. How many of the rows are red?", {"k": "arr", "r": 4, "c": 6, "as": "dot", "on": 6, "side": "?", "hr": [0]}]], "see": [["Look at the table. Find basketball. 6 students chose it.", {"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]]}], ["Draw a bar for all the students. Add all 4 sports: 12 + 6 + 4 + 2 = ?", [{"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]], "h": 190}, {"k": "bar", "rows": [{"parts": [[6, "Basketball 6", "g"], [12, "Football 12"], [4, "4", "p"], [2, "2", "w"]], "top": "? students"}]}]], ["12 + 6 + 4 + 2 = 24. The whole bar is 24 students.", [{"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]], "h": 190}, {"k": "bar", "rows": [{"parts": [[6, "Basketball 6", "g"], [12, "Football 12"], [4, "4", "p"], [2, "2", "w"]], "top": "24 students"}]}]], ["Basketball is 6. Cut the bar of 24 into equal parts of 6.", [{"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]], "h": 160, "crop": [0, 0, 428, 180]}, {"k": "bar", "rows": [{"top": "24 students", "n": [4, 6, "6", "g"], "shade": 1}]}]], ["So write 1 for the basketball part on top. Write the number of equal parts under it.", [{"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]], "h": 160, "crop": [0, 0, 428, 180]}, {"k": "bar", "rows": [{"top": "24 students", "n": [4, 6, "6", "g"], "shade": 1, "under": [[0, 0, "?"]]}]}]]]},
+  "fill": [
+   "1/4"
+  ]
  },
  "ido-2": {
   "goal": "We find: 2 different boxes with a volume of 24 cm³.",
@@ -525,35 +511,25 @@
   "fill": ["1/2"]
  },
  "wedo-1": {
-  "goal": "We find: the fraction of the 24 students who chose basketball.",
+  "goal": "We find: how many pizzas we can buy with QR 140.",
   "steps": [
-   "6 of the 24 students chose basketball.",
-   "How many equal parts of 6 make 24? Divide 24 by 6.",
-   "So 24 ÷ 6 = 4. Basketball is 1 of 4 equal parts. The fraction is 1/4."
+   "1 pizza is QR 35. How many 35s are in 140?",
+   "2 pizzas: 35 + 35 = 70.",
+   "140 is 70 + 70. That is 2 groups of 2 pizzas.",
+   "So 140 ÷ 35 = 4. We can buy 4 pizzas."
   ],
-  "why": "The whole is all 24 students. The fraction tells how much of the whole one sport is.",
+  "why": "We divide to find how many groups of 35 fit in 140.",
   "say": [
-   "The whole is 24 students.",
-   "6 out of 24.",
-   "6 is one fourth of 24."
+   "1 pizza is QR 35.",
+   "How many 35s in 140?",
+   "2 pizzas are QR 70."
   ],
-  "answer": "1/4 of the students chose basketball.",
-  "pic": {
-   "fp": "16igwsz",
-   "make": [
-    ["Take 24 counters. 1 counter is 1 student. Put them in rows of 6.", {"k": "arr", "r": 4, "c": 6, "as": "dot", "on": 0}],
-    ["6 students chose basketball. Color 6 counters red.", {"k": "arr", "r": 4, "c": 6, "as": "dot", "on": 6}],
-    ["Every row is the same. Count the rows. How many of the rows are red?", {"k": "arr", "r": 4, "c": 6, "as": "dot", "on": 6, "side": "?", "hr": [0]}]
-   ],
-   "see": [
-    ["Look at the table. Find basketball. 6 students chose it.", {"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]]}],
-    ["Draw a bar for all the students. Add all 4 sports: 12 + 6 + 4 + 2 = ?", [{"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]], "h": 190}, {"k": "bar", "rows": [{"parts": [[6, "Basketball 6", "g"], [12, "Football 12"], [4, "4", "p"], [2, "2", "w"]], "top": "? students"}]}]],
-    ["12 + 6 + 4 + 2 = 24. The whole bar is 24 students.", [{"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]], "h": 190}, {"k": "bar", "rows": [{"parts": [[6, "Basketball 6", "g"], [12, "Football 12"], [4, "4", "p"], [2, "2", "w"]], "top": "24 students"}]}]],
-    ["Basketball is 6. Cut the bar of 24 into equal parts of 6.", [{"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]], "h": 160, "crop": [0, 0, 428, 180]}, {"k": "bar", "rows": [{"top": "24 students", "n": [4, 6, "6", "g"], "shade": 1}]}]],
-    ["So write 1 for the basketball part on top. Write the number of equal parts under it.", [{"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]], "h": 160, "crop": [0, 0, 428, 180]}, {"k": "bar", "rows": [{"top": "24 students", "n": [4, 6, "6", "g"], "shade": 1, "under": [[0, 0, "?"]]}]}]]
-   ]
-  },
-  "fill": ["1/4"]
+  "answer": "We can buy 4 pizzas.",
+  "pic": {"fp": "frk4qn", "make": [["Take QR 140: 1 note of QR 100 and 4 notes of QR 10.", {"k": "money", "items": ["QR 100", "QR 10", "QR 10", "QR 10", "QR 10"]}], ["Exchange the money for small notes: 12 notes of QR 10 and 4 notes of QR 5.", {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 5", "QR 5", "QR 5"]}], ["Make a pile of QR 35 for 1 pizza: 10, 10, 10 and 5. Put the pile to the side.", [{"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 5"]}, {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 5", "QR 5"]}]], ["Make a second pile of QR 35. Keep going until no money is left. Count the piles.", [{"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 5", "QR 10", "QR 10", "QR 10", "QR 5"]}, {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 5"]}]]], "see": [["Read the story two times. Circle QR 140 and QR 35.", {"k": "story", "nums": ["QR 140 left", "1 pizza is QR 35"], "q": "How many pizzas can we buy?"}], ["Draw a bar for QR 140. Cut off 35 for 1 pizza.", {"k": "bar", "rows": [{"top": "QR 140", "parts": [[35, "35", "o"], [105, "105", "w"]]}]}], ["Cut off 35 again. 2 pizzas are QR 70.", {"k": "bar", "rows": [{"top": "QR 140", "parts": [[35, "35", "o"], [35, "35", "o"], [70, "70", "w"]]}]}], ["QR 70 is left. That is the same as the first 70. How many more pizzas is that?", {"k": "bar", "rows": [{"top": "QR 140", "parts": [[35, "35", "o"], [35, "35", "o"], [70, "70", "w"]], "under": [[0, 1, "2 pizzas"], [2, 2, "?"]]}]}], ["So write how many 35s are in 140.", [{"k": "bar", "rows": [{"top": "QR 140", "parts": [[35, "35", "o"], [35, "35", "o"], [70, "70", "w"]], "under": [[0, 1, "2 pizzas"], [2, 2, "?"]]}]}, {"k": "eq", "rows": ["140 ÷ 35 = ?"]}]]]},
+  "fill": [
+   "2",
+   "4"
+  ]
  },
  "wedo-3": {
   "goal": "We find: how much taller the tallest seedling is than the shortest.",

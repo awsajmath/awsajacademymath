@@ -46,20 +46,20 @@
   "answer": "1/2 = 50/100 = 0.5."
  },
  "ido-1": {
-  "goal": "We find: 1/4 as hundredths and as a decimal.",
+  "goal": "We find: 1/4 and 11/20 as decimals.",
   "steps": [
-   "1/4 is 1 fourth.",
-   "Make the denominator 100: 4 × 25 = 100.",
-   "Multiply the top by 25 too.",
-   "So 1/4 = 25/100 = 0.25."
+   "Make each denominator 100.",
+   "1/4: 4 × 25 = 100. Multiply the top by 25 too.",
+   "11/20: 20 × 5 = 100. Multiply the top by 5 too.",
+   "So 1/4 = 25/100 = 0.25 and 11/20 = 55/100 = 0.55."
   ],
-  "why": "4 × 25 = 100, so 1 fourth = 25 hundredths.",
+  "why": "The top and the bottom are multiplied by the same number, so the value stays the same.",
   "say": [
-   "Make the denominator 100.",
-   "1/4 is 25/100.",
-   "That is 0.25."
+   "Make hundredths first.",
+   "1/4 is 0.25.",
+   "11/20 is 0.55."
   ],
-  "answer": "1/4 = 25/100 = 0.25."
+  "answer": "1/4 = 0.25 and 11/20 = 0.55."
  },
  "ido-2": {
   "goal": "We find: 3/5 as a decimal, from 1/5 = 0.2.",

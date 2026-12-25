@@ -10,7 +10,7 @@
   {"n": 8, "say": "I say the size first, then the direction.", "ask": "Which way did the arrow turn?", "look_for": {"right": "A quarter turn clockwise", "mistake": "Says counterclockwise: mixes up the directions."}},
   {"n": 9, "say": "The arrow ends facing the opposite way.", "ask": "How big is the turn?", "look_for": {"right": "A half turn counterclockwise", "mistake": "Says a quarter turn: counts only the first part."}},
   {"n": 10, "say": "Mo faces north and turns a quarter turn clockwise.", "ask": "Which way does Mo face now?", "look_for": {"right": "East", "mistake": "Says west: turns counterclockwise."}},
-  {"n": 11, "say": "Let's count the quarter turns.", "ask": "How many quarter turns is it?", "look_for": {"right": "Three-quarter turn (clockwise)", "mistake": "Says a quarter turn: looks at the gap, not the turn."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many quarter turns is it?", "look_for": {"right": "Majid: Three-quarter turn (clockwise)", "mistake": "Mariam: looks at the gap, not the turn."}},
   {"n": 12, "say": "Let's follow the arrow.", "ask": "Does it turn like clock hands?", "look_for": {"right": "Counterclockwise (a quarter turn)", "mistake": "Circles clockwise: mixes up the directions."}},
   {"n": 13, "say": "The minute hand turns from 12 to 6.", "ask": "How big is that turn?", "look_for": {"right": "b) half turn", "mistake": "Picks a) quarter turn: counts 12 to 3 only."}},
   {"n": 14, "say": "Saad says both half turns end in the same place.", "ask": "Is Saad right?", "look_for": {"right": "True: both end facing the opposite way.", "mistake": "Says false: thinks different directions must end in different places."}},

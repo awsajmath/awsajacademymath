@@ -1110,6 +1110,234 @@
    "unknown": "product",
    "band": 1,
    "q": "A machine packs 1,010 boxes in 1 day. There are 32 machines. How many boxes in 1 day?"
+  },
+  "G1_Word_problems_join_and_take_away|ido|0": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_join_and_take_away|wedo|2": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_join_and_take_away|youdo|2": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_join_and_take_away|exit|0": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_join_and_take_away|ido|1": {
+   "type": "wp_takeaway",
+   "unknown": "change",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_join_and_take_away|youdo|6": {
+   "type": "wp_takeaway",
+   "unknown": "change",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_join_and_take_away|wedo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": ""
+  },
+  "G1_Word_problems_join_and_take_away|youdo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": ""
+  },
+  "G1_Word_problems_join_and_take_away|wedo|1": {
+   "type": "wp_takeaway",
+   "unknown": "start",
+   "band": 2,
+   "q": ""
+  },
+  "G1_Word_problems_join_and_take_away|youdo|4": {
+   "type": "wp_takeaway",
+   "unknown": "start",
+   "band": 2,
+   "q": ""
+  },
+  "G1_Word_problems_join_and_take_away|exit|1": {
+   "type": "wp_takeaway",
+   "unknown": "start",
+   "band": 2,
+   "q": ""
+  },
+  "G1_Word_problems_join_and_take_away|wedo|3": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_join_and_take_away|youdo|1": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_put_together_and_take_apart|ido|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": ""
+  },
+  "G1_Word_problems_put_together_and_take_apart|wedo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": ""
+  },
+  "G1_Word_problems_put_together_and_take_apart|youdo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": ""
+  },
+  "G1_Word_problems_put_together_and_take_apart|youdo|4": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": ""
+  },
+  "G1_Word_problems_put_together_and_take_apart|exit|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": ""
+  },
+  "G1_Word_problems_put_together_and_take_apart|ido|1": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_put_together_and_take_apart|wedo|1": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_put_together_and_take_apart|youdo|1": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_put_together_and_take_apart|youdo|2": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_put_together_and_take_apart|youdo|6": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_put_together_and_take_apart|exit|1": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|ido|0": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 0,
+   "q": ""
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|wedo|0": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 0,
+   "q": ""
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|youdo|0": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 0,
+   "q": ""
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|exit|0": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 0,
+   "q": ""
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|wedo|3": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|youdo|5": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|ido|1": {
+   "type": "wp_compare",
+   "unknown": "bigger",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|wedo|1": {
+   "type": "wp_compare",
+   "unknown": "bigger",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|youdo|1": {
+   "type": "wp_compare",
+   "unknown": "bigger",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|youdo|4": {
+   "type": "wp_compare",
+   "unknown": "bigger",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|exit|1": {
+   "type": "wp_compare",
+   "unknown": "bigger",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|ido|2": {
+   "type": "wp_compare",
+   "unknown": "smaller",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|wedo|2": {
+   "type": "wp_compare",
+   "unknown": "smaller",
+   "band": 1,
+   "q": ""
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|youdo|2": {
+   "type": "wp_compare",
+   "unknown": "smaller",
+   "band": 1,
+   "q": ""
   }
  }
 }

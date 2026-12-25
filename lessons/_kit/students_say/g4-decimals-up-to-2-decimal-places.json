@@ -24,6 +24,7 @@
   "b1b357782d": "I put each digit / in its *column*. | 3 tenths, 5 hundredths is [0.35]. / 8 tenths, 6 hundredths is [0.86].",
   "87a012c6cf": "The digit's *place* / gives its value. | In 14.8: [4 ones]. / In 8.04: [4 hundredths]. / In 42.03: [4 tens].",
   "f0d3220b31": "5 tenths is / [50 hundredths]. / 3 tenths is [0.3]. | 0.5 = 0.50 is [true]. / 3 tenths = 0.03 is [false]. / 1.07 is [true].",
-  "7a98436a1d": "The digit's *place* / gives its value. / The 8 is in the [hundredths]. | 5.08 has [0] tenths. / Hamad is [not right]."
+  "7a98436a1d": "The digit's *place* / gives its value. / The 8 is in the [hundredths]. | 5.08 has [0] tenths. / Hamad is [not right].",
+  "1a9b488422": "An empty column / needs a 0: [2.09]. | The 9 is / in the *hundredths*. / Its value is [0.09]."
  }
 }

@@ -26,6 +26,7 @@
   "78c808165d": "This frame has / only [8 spaces]. | There are [8] cars. / Rami is [not right].",
   "6c7cb4b5e0": "I count the *counters*, / not the spaces. | There are [9] counters.",
   "b129ccf19c": "I draw *1 for each* number. / I stop at 6. | I drew [6] counters.",
-  "94297917b1": "I count the *cars*, / not the spaces. | There are [7] cars. / Noor is [not right]."
+  "94297917b1": "I count the *cars*, / not the spaces. | There are [7] cars. / Noor is [not right].",
+  "78a5ccb9c5": "1 to 5 are done. / I *go on*: 6, 7, 8. | The last number is [8], / so 8 in total."
  }
 }

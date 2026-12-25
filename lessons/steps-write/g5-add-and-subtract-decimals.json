@@ -135,23 +135,24 @@
   "answer": "2.5 + 3.16 = 5.66."
  },
  "ido-1": {
-  "goal": "We find: 3.18 − 1.6.",
+  "goal": "We find: 4.38 + 2.45 and 3.18 − 1.6.",
   "steps": [
-   "Write 3.18 over 1.6. Line up the decimal points.",
-   "1.6 has no hundredths. Write 0 there.",
-   "Hundredths: 8 − 0 = 8.",
+   "Line up the points. Hundredths: 8 + 5 = 13. Write 3. Exchange 10 hundredths for 1 tenth.",
+   "Tenths: 3 + 4 + 1 = 8. Ones: 4 + 2 = 6. The sum is 6.83.",
+   "Now subtract. 1.6 is 1.60. Hundredths: 8 − 0 = 8.",
    "Tenths: 1 is less than 6. Exchange 1 one for 10 tenths: 11 − 6 = 5.",
    "Ones: 2 − 1 = 1.",
-   "So 3.18 − 1.6 = 1.58."
+   "So 4.38 + 2.45 = 6.83 and 3.18 − 1.6 = 1.58."
   ],
-  "why": "1 of a place makes 10 of the place to its right. The number stays the same.",
+  "why": "10 of one place make 1 of the next place. The number stays the same.",
   "say": [
    "Points under points.",
-   "1.6 is the same as 1.60.",
-   "Not enough here: I exchange.",
-   "3.18 − 1.6 = 1.58."
+   "10 hundredths make 1 tenth.",
+   "1 one makes 10 tenths."
   ],
-  "answer": "3.18 − 1.6 = 1.58."
+  "answer": "4.38 + 2.45 = 6.83 and 3.18 − 1.6 = 1.58.",
+  "keep": [{"k": "col", "op": "+", "rows": ["4.38", "2.45"], "ans": "?.?3", "heads": true, "hi": [-2], "carry": {"-1": "1"}}, {"k": "col", "op": "+", "rows": ["4.38", "2.45"], "ans": "6.83", "heads": true, "hi": [-1, 0], "carry": {"-1": "1"}}, {"k": "col", "op": "−", "rows": ["3.18", "1.60"], "ans": "?.?8", "heads": true, "hi": [-2]}, {"k": "col", "op": "−", "rows": ["3.18", "1.60"], "ans": "?.58", "heads": true, "hi": [-1], "ex": {"0": "2", "-1": "11"}}, {"k": "col", "op": "−", "rows": ["3.18", "1.60"], "ans": "1.58", "heads": true, "hi": [0], "ex": {"0": "2", "-1": "11"}}, {"k": "eq", "rows": ["4.38 + 2.45 = 6.83", "3.18 − 1.6 = 1.58"]}],
+  "pic": {"make": [["Build 4.38 and 2.45. Put the hundredths together. How many are there?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 4, "t": 3, "h": 8}, {"O": 2, "t": 4, "h": 5}]}], ["There are 13 hundredths. Exchange 10 hundredths for 1 tenth. Count each column.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 6, "t": 8, "h": 3}], "add": {"t": 1}}], ["Now build 3.18. You need to take away 6 tenths. Exchange 1 one for 10 tenths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "t": 11, "h": 8}], "add": {"t": 10}}], ["Take away 1 one and 6 tenths. What is left?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "t": 11, "h": 8}], "gone": {"O": 1, "t": 6}}]], "see": [["Look at the hundredths: 8 + 5. Is it 10 or more?", {"k": "col", "op": "+", "rows": ["4.38", "2.45"], "ans": "", "heads": true, "hi": [-2]}], ["Yes. Write a small 1 in the tenths. Now add the tenths.", {"k": "col", "op": "+", "rows": ["4.38", "2.45"], "ans": "?.?3", "heads": true, "hi": [-1], "carry": {"-1": "1"}}], ["Now subtract. Look at the tenths: 1 − 6. Is it enough?", {"k": "col", "op": "−", "rows": ["3.18", "1.60"], "ans": "?.?8", "heads": true, "hi": [-1]}], ["No. Exchange 1 one for 10 tenths. Now take away.", {"k": "col", "op": "−", "rows": ["3.18", "1.60"], "ans": "?.?8", "heads": true, "hi": [-1], "ex": {"0": "2", "-1": "11"}}]], "write": [{"k": "col", "op": "+", "rows": ["4.38", "2.45"], "ans": "?.?3", "heads": true, "hi": [-2], "carry": {"-1": "1"}}, {"k": "col", "op": "+", "rows": ["4.38", "2.45"], "ans": "6.83", "heads": true, "hi": [-1, 0], "carry": {"-1": "1"}}, {"k": "col", "op": "−", "rows": ["3.18", "1.60"], "ans": "?.?8", "heads": true, "hi": [-2]}, {"k": "col", "op": "−", "rows": ["3.18", "1.60"], "ans": "?.58", "heads": true, "hi": [-1], "ex": {"0": "2", "-1": "11"}}, {"k": "col", "op": "−", "rows": ["3.18", "1.60"], "ans": "1.58", "heads": true, "hi": [0], "ex": {"0": "2", "-1": "11"}}, {"k": "eq", "rows": ["4.38 + 2.45 = 6.83", "3.18 − 1.6 = 1.58"]}]}
  },
  "wedo-0": {
   "goal": "We find: 6.73 − 1.3.",

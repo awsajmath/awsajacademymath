@@ -47,21 +47,19 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "ido-1": {
-  "goal": "We find: how much is shaded and how much more fills the whole.",
+  "goal": "We find: 40/100 + ?/100 = 1.",
   "steps": [
-   "The square is 1 whole: 100 small squares.",
-   "Count the shaded columns in 10s, then the squares in 1s.",
-   "Count on the white squares to 100.",
-   "So shaded 0.23, not shaded 0.77. 0.23 + 0.77 = 1."
+   "1 whole is 100/100.",
+   "40/100 is 40 hundredths.",
+   "Count on in 10s from 40 to 100.",
+   "So 40/100 + 60/100 = 1."
   ],
-  "why": "23 hundredths and 77 hundredths make 100 hundredths, 1 whole.",
+  "why": "40 hundredths and 60 hundredths make 100 hundredths.",
   "say": [
-   "The whole is 100 hundredths.",
-   "23 and 77 make 100.",
-   "0.23 and 0.77 make 1."
+   "1 whole is 100 hundredths.",
+   "40 and 60 make 100."
   ],
-  "answer": "Shaded 0.23, not shaded 0.77: 0.23 + 0.77 = 1.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "answer": "40/100 + 60/100 = 1."
  },
  "wedo-0": {
   "goal": "We find: the hundredths on the left and on the right.",
@@ -213,19 +211,21 @@
   "keep": [{"k": "sq100", "n": 34, "names": ["0.34"]}, {"k": "sq100", "n": 34, "names": ["100 squares"]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": 1, "pts": [[34, "34", "r"]], "jumps": [[34, 40, "+6"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"], [90, 100, "+10"]]}, [{"k": "sq100", "n": 34, "n2": 66}, {"k": "eq", "rows": ["0.34 + 0.66 = 1", "34/100 + 66/100 = 1"], "size": 30}]]
  },
  "youdo-2": {
-  "goal": "We find: 40/100 + ?/100 = 1.",
+  "goal": "We find: how much is shaded and how much more fills the whole.",
   "steps": [
-   "1 whole is 100/100.",
-   "40/100 is 40 hundredths.",
-   "Count on in 10s from 40 to 100.",
-   "So 40/100 + 60/100 = 1."
+   "The square is 1 whole: 100 small squares.",
+   "Count the shaded columns in 10s, then the squares in 1s.",
+   "Count on the white squares to 100.",
+   "So shaded 0.23, not shaded 0.77. 0.23 + 0.77 = 1."
   ],
-  "why": "40 hundredths and 60 hundredths make 100 hundredths.",
+  "why": "23 hundredths and 77 hundredths make 100 hundredths, 1 whole.",
   "say": [
-   "1 whole is 100 hundredths.",
-   "40 and 60 make 100."
+   "The whole is 100 hundredths.",
+   "23 and 77 make 100.",
+   "0.23 and 0.77 make 1."
   ],
-  "answer": "40/100 + 60/100 = 1."
+  "answer": "Shaded 0.23, not shaded 0.77: 0.23 + 0.77 = 1.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-4": {
   "goal": "We find: the beads on each side as decimals that make 1.",
