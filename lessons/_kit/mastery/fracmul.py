@@ -6,7 +6,7 @@ its stories (WP) and a picture of itself (bar)."""
 import random, re
 from math import gcd
 from draw import *
-from content import P, M, bl, og, F
+from content import Pn as P, M, bl, og, F
 from column import WHO, two, index
 from fracadd import PN, S, top, mixed
 
@@ -42,7 +42,7 @@ class Mul(K):
     def ok(s): return s.a < s.b and gcd(s.a, s.b) == 1 and s.R[1] and gcd(s.t, s.b) == 1 and s.t < 5 * s.b
     def neat(s): return s.b < s.t < 3 * s.b and s.n <= (4 if s.a > 1 else 7) and s.b <= 8
     def tools(s): W = -(-s.t // s.b); return [dict(k='fractionbar', den=s.b, shaded=s.t, bars=W), dict(k='mixedfrac', num=s.t, den=s.b) if s.t > s.b else dict(k='fractionstrips', dens=[1, s.b], shade={str(s.b): s.t}), dict(k='numberline', **{'from': 0}, to=W, den=s.b)]
-    def how(s): t = f'{s.t}/{s.b}'; return [f'Top: {s.a} × {s.n} = [[{s.t}]]', f'The parts stay {PN[s.b]}: [[{t}]]', f'Make wholes: {t} = [[{s.r}]]' if s.t > s.b else f'Check: is {t} less than 1? [[Yes]]']
+    def how(s): t = f'{s.t}/{s.b}'; return [f'See the groups: draw {s.n} groups of {s.a}/{s.b}', f'Multiply the top: {s.a} × {s.n} = [[{s.t}]] {PN[s.b]}', f'Make the wholes: {t} = [[{s.r}]]' if s.t > s.b else f'Make the wholes: {t} [[<]] 1, so stop']
     def say(s): return f'{s.n} groups of {s.a}/{s.b}. / The parts stay {PN[s.b]}.'
     def cv(s): return ([f'Make {s.n} strips with {s.b} equal parts.', f'Color {s.a}/{s.b} on each strip.', f'Put the colored parts together. Count the {PN[s.b]}.'], [f'Draw {s.n} groups of {s.a}/{s.b}.', f'Count all the {PN[s.b]}: {s.t}.', 'Circle the wholes.'])
     def bar(s, y=70, h=36): W = -(-s.t // s.b); return wholes(y, h, s.b, s.cols(), W)
@@ -67,7 +67,7 @@ class FxF(K):
     def ok(s): return s.a < s.b and s.c < s.d and gcd(s.a, s.b) == gcd(s.c, s.d) == 1 and s.q <= 48 and (s.a, s.b) != (s.c, s.d) and s.p > 1
     def neat(s): return s.b in (3, 4, 5) and s.d in (3, 4, 5) and s.a > 1 and s.c > 1 and gcd(s.p, s.q) > 1 and s.b != s.d
     def tools(s): return [dict(k='areamodel', mode='fraction', a=f'{s.a}/{s.b}', b=f'{s.c}/{s.d}'), dict(k='paperfold', shape='square', cols=s.b, shadeCols=s.a, rows=s.d, shadeRows=s.c), dict(k='fractionbar', den=s.b, shaded=s.a)]
-    def how(s): t = f'{s.p}/{s.q}'; return [f'Tops: {s.a} × {s.c} = [[{s.p}]]', f'Bottoms: {s.b} × {s.d} = [[{s.q}]]', f'Simplify: {t} = [[{s.r}]]' if s.r != t else f'Write: {s.e} = [[{s.r}]]']
+    def how(s): t = f'{s.p}/{s.q}'; return [f'Color the first: {s.a}/{s.b}', f'Color the second: [[{s.p}]] parts have both colors', f'Multiply: [[{t}]] = [[{s.r}]]' if s.r != t else f'Multiply: {s.e} = [[{s.r}]]']
     def say(s): return 'I multiply the tops. / I multiply the bottoms.'
     def cv(s): return ([f'Fold a square into {s.b} columns. Color {s.a}.', f'Fold it into {s.d} rows. Color {s.c} in a new color.', 'Count the parts with both colors.'], [f'Draw a square with {s.b} columns. Shade {s.a}.', f'Cut it into {s.d} rows. Shade {s.c}.', f'Count the parts shaded 2 times: {s.p} of {s.q}.'])
     def sq(s, x, y, z, k=2, w=None):
@@ -81,8 +81,8 @@ class FxF(K):
     def bar(s, y=30, h=84): return s.sq(50, y, h, 2, 100)
     def cards(s):
         a, b, c, d, p, q = s.a, s.b, s.c, s.d, s.p, s.q; g = gcd(p, q)
-        return ([('Draw the first fraction', f'Cut a square into {{b:{b} columns}}. Color {{b:{a}}}. This is {{b:{a}/{b}}}.', svg(150, s.sq(48, 26, 116, 1))),
-                 ('Cut the other way', f'Cut it into {{o:{d} rows}}. Color {{o:{c}}}. The answer is where the colors {{y:meet}}: {{y:{p} parts}}.', svg(150, s.sq(48, 26, 116, 2))),
+        return ([('Color the first', f'Cut a square into {{b:{b} columns}}. Color {{b:{a}}}. This is {{b:{a}/{b}}}.', svg(150, s.sq(48, 26, 116, 1))),
+                 ('Color the second', f'Cut it into {{o:{d} rows}}. Color {{o:{c}}}: {{o:{c}/{d}}}. Count the parts with both colors: {{y:{p}}}.', svg(150, s.sq(48, 26, 116, 2))),
                  ('Multiply', f'Top × top = {{y:{p}}}. Bottom × bottom = {{y:{q}}}. Divide both by {{r:{g}}}: {p}/{q} = {{y:{s.r}}}. {{g:✓}}', svg(150, eq(36, [(0, a, b, BL), '×', (0, c, d, OR), '=', (0, p, q)], 25) + eq(108, [(0, p, q), '=', (0, *s.R[1:], '#111', YE, YE)], 25, 110) + tx(110, 82, f'÷ {g}', 15, RE) + tx(110, 146, f'÷ {g}', 15, RE)))],
                 f'{s.e} is <b>not</b> {a + c}/{b + d}. Multiply, do not add.', '“Top times top. Bottom times bottom. Then I simplify.”')
     def wrong(s): return (0, s.a + s.c, s.b + s.d), 'added the tops and the bottoms', 'Multiply, do not add.'
@@ -98,7 +98,7 @@ class DivA(K):
     def ok(s): return s.a < s.b and s.a % s.n == 0 and gcd(s.k, s.b) == 1 and gcd(s.a, s.b) == 1
     def neat(s): return s.k > 1 and s.b <= 10
     def tools(s): return [dict(k='barmodel', mode='share', total=f'{s.a}/{s.b}', groups=s.n, each='?', answer=s.r), dict(k='fractionbar', den=s.b, shaded=s.a), dict(k='paperfold', shape='strip', parts=s.b, shade=s.a)]
-    def how(s): return [f'Share the parts: {s.a} ÷ {s.n} = [[{s.k}]]', f'The parts stay {PN[s.b]}: [[{s.r}]]', f'Check: {s.r} × {s.n} = [[{s.a}/{s.b}]]']
+    def how(s): return [f'Look at the parts: color {s.a}/{s.b}', f'Share the parts: {s.a} ÷ {s.n} = [[{s.k}]]', f'Keep the size: {s.k} {PN[s.b] if s.k > 1 else NM[s.b]} = [[{s.r}]]']
     def say(s): return f'I share {s.a} parts between {s.n}. / The parts stay {PN[s.b]}.'
     def cv(s): return ([f'Make a strip with {s.b} equal parts. Color {s.a}.', f'Share the {s.a} parts between {s.n} groups.', 'Count the parts in 1 group.'], [f'Draw a bar with {s.b} equal parts. Shade {s.a}.', f'Circle {s.n} equal groups.', 'Count the parts in 1 group.'])
     def cols(s): return [(B5, O5)[(i // s.k) % 2] for i in range(s.a)]
@@ -123,7 +123,7 @@ class DivB(K):
     def neat(s): return s.b <= 6 and s.n <= 4 and s.q <= 20 and (s.a > 1 or s.unit)
     unit = False
     def tools(s): return [dict(k='barmodel', mode='share', total=f'{s.a}/{s.b}', groups=s.n, each='?', answer=s.r), dict(k='fractionbar', den=s.b, shaded=s.a), dict(k='paperfold', shape='strip', parts=s.b, shade=s.a)]
-    def how(s): return [f'New parts: {s.b} × {s.n} = [[{s.q}]]', f'Take 1 share: {s.e} = [[{s.r}]]', f'Check: {s.r} × {s.n} = {s.a * s.n}/{s.q} = [[{s.a}/{s.b}]]']
+    def how(s): return [f'Look at the parts: color {s.a}/{s.b}', f'Cut the parts smaller: {s.b} × {s.n} = [[{s.q}]]', f'Take 1 share: {s.e} = [[{s.r}]]']
     def say(s): return f'I cut each part into {s.n}. / Now the whole has {s.q} parts.'
     def cv(s): return ([f'Make a strip with {s.b} equal parts. Color {s.a}.', f'Fold each part into {s.n}.', f'Count all the small parts: {s.q}. Take 1 share.'], [f'Draw a bar with {s.b} equal parts. Shade {s.a}.', f'Cut each part into {s.n}.', f'Color 1 small part in each: {s.a} of {s.q}.'])
     def bar(s, y=70, h=36): return parts(10, y, 200, h, s.b, bl(s.a))
@@ -152,7 +152,7 @@ class WdU(K):
     def okw(s): return s.n % s.b == 0 or gcd(s.n, s.b) == 1
     def neat(s): return s.n in (2, 3, 4) and s.b in (2, 3, 4, 5, 6) and s.n != s.b
     def tools(s): return [dict(k='barmodel', mode='group', total=s.n, each=f'1/{s.b}', groups='?', unit='', answer=s.n * s.b), dict(k='fractionbar', den=s.b, shaded=s.b), dict(k='numberline', **{'from': 0}, to=s.n, den=s.b) if s.n * s.b <= 12 else dict(k='paperfold', shape='strip', parts=s.b)]
-    def how(s): return [f'1 whole has [[{s.b}]] {PN[s.b]}.', f'{s.n} wholes: {s.n} × {s.b} = [[{s.r}]]', f'Check: {s.r} × 1/{s.b} = [[{s.n}]]']
+    def how(s): return [f'Ask the question: how many {PN[s.b]} are in {s.n}?', f'Cut 1 whole: [[{s.b}]] {PN[s.b]}', f'Count all the parts: {s.n} × {s.b} = [[{s.r}]]']
     def say(s): return f'How many {PN[s.b]} are in {s.n}? / 1 whole has {s.b} {PN[s.b]}.'
     def cv(s): return ([f'Make {s.n} strips. Each strip is 1 whole.', f'Fold each strip into {s.b} equal parts.', f'Count all the {PN[s.b]}.'], [f'Draw {s.n} bars.', f'Cut each bar into {s.b} equal parts.', f'Count all the {PN[s.b]}: {s.r}.'])
     def bar(s, y=70, h=36): return wholes(y, h, 1, bl(s.n), s.n)
@@ -160,7 +160,7 @@ class WdU(K):
         n, b = s.n, s.b; w = ww(n)
         return ([('Ask the question', f'{{b:{n}}} ÷ {{o:1/{b}}} asks: {{y:how many {PN[b]}}} are in {{b:{n}}}?', svg(150, eq(38, s.items, 32) + wholes(92, 36, 1, bl(n), n) + ''.join(tx(10 + i * (w + 8) + w / 2, 117, 1, 20) for i in range(n)))),
                  ('Cut 1 whole', f'Cut 1 whole into {PN[b]}. There are {{o:{b} {PN[b]}}} in 1 whole.', svg(150, eq(38, [I(1, BL), '=', (0, b, b, OR, LO)], 30) + parts(10, 92, 200, 36, b, og(b)) + lab(list(range(1, b + 1)), 10, 92, 200, 36, b, 20))),
-                 ('Count in all the wholes', f'{{b:{n} wholes}} × {{o:{b}}} = {{y:{s.r}}}. So {s.e} = {{y:{s.r}}}. {{g:✓}}', svg(150, eq(38, [I(n, BL, None, None, LB), '×', I(b, OR, None, None, LO), '=', I(n * b, '#111', None, None, YE)], 30) + wholes(92, 36, b, og(n * b), n) + ''.join(tx(10 + i * (w + 8) + w / 2, 147, (i + 1) * b, 17, RE) for i in range(n))))],
+                 ('Count all the parts', f'{{b:{n} wholes}} × {{o:{b}}} = {{y:{s.r}}}. So {s.e} = {{y:{s.r}}}. {{g:✓}}', svg(150, eq(38, [I(n, BL, None, None, LB), '×', I(b, OR, None, None, LO), '=', I(n * b, '#111', None, None, YE)], 30) + wholes(92, 36, b, og(n * b), n) + ''.join(tx(10 + i * (w + 8) + w / 2, 147, (i + 1) * b, 17, RE) for i in range(n))))],
                 f'{s.e} is <b>not</b> {S(s.wrong()[0])}. The parts are small, so we get many.', f'“1 whole has {b} {PN[b]}. {n} wholes have {s.r}.”')
     def wrong(s): x, y = simple(s.n % s.b, s.b); return (s.n // s.b, x, y), f'divided by {s.b}', f'Ask: how many {PN[s.b]} are in {s.n}?'
 
@@ -175,7 +175,7 @@ class Of(K):
     def ok(s): return gcd(s.a, s.b) == 1 and s.n <= 400 and s.k != s.b
     def neat(s): return s.b in (3, 4, 5) and s.a > 1 and s.k <= 20
     def tools(s): return [dict(k='barmodel', mode='share', total=s.n, groups=s.b, each='?'), dict(k='fractionofset', total=s.n, num=s.a, den=s.b), dict(k='fractionbar', den=s.b, shaded=s.a)]
-    def how(s): rest = s.n - s.k * s.a; return [f'Make {s.b} parts: {s.n} ÷ {s.b} = [[{s.k}]]', f'Take {s.a} part{"s" if s.a > 1 else ""}: {s.k} × {s.a} = [[{s.r}]]', f'Check: {s.r} + {rest} = [[{s.n}]]']
+    def how(s): rest = s.n - s.k * s.a; return [f'Share the whole: {s.n} ÷ {s.b} = [[{s.k}]]', f'Take the part{"s" if s.a > 1 else ""}: {s.k} × {s.a} = [[{s.r}]]', f'Check: {s.r} + {rest} = [[{s.n}]]']
     def say(s): return ('Times means of. / ' if s.x else '') + f'I divide by {s.b} to find 1 part. / I multiply by {s.a}.'
     def cv(s): return ([f'Take {s.n} counters, or 10s and 1s blocks.', f'Share them into {s.b} equal groups.', f'Take {s.a} group{"s" if s.a > 1 else ""}. Count.'], [f'Draw a bar with {s.b} equal parts.', f'Write {s.k} in each part.', f'Shade {s.a}. Count the shaded parts.'])
     def bar(s, y=70, h=36, done=1): return numbar(y, h, s.b, og(s.a), [s.k] * s.b if done else [''])
@@ -204,7 +204,7 @@ class Whole(K):
     def neat(s): return s.b in (3, 4, 5) and s.a > 1 and s.k <= 20
     def ask(s): return s.e + '. What is the number?'
     def tools(s): return [dict(k='fractionofset', total='?', num=s.a, den=s.b, unknown='whole', answer=s.R[0]), dict(k='barmodel', mode='equal', groups=s.b, each=s.k, total='?', answer=s.R[0]), dict(k='fractionbar', den=s.b, shaded=s.a)]
-    def how(s): return [f'Find 1 part: {s.p} ÷ {s.a} = [[{s.k}]]', f'Find {s.b} parts: {s.k} × {s.b} = [[{s.r}]]', f'Check: {s.a}/{s.b} of {s.r} = [[{s.p}]]']
+    def how(s): return [f'Draw what we know: {s.a} part{"s are" if s.a > 1 else " is"} {s.p}', f'Find 1 part: {s.p} ÷ {s.a} = [[{s.k}]]', f'Find the whole: {s.k} × {s.b} = [[{s.r}]]']
     def say(s): return (f'{s.a} parts are {s.p}. / ' if s.a > 1 else f'1 part is {s.p}. / ') + f'The whole is {s.b} parts.'
     def cv(s): return ([f'Put {s.p} counters into {s.a} equal group{"s" if s.a > 1 else ""}.', f'Make {s.b} groups of the same size.', 'Count all the counters.'], [f'Draw a bar with {s.b} equal parts. Shade {s.a}.', f'The shaded part is {s.p}. Write {s.k} in each part.', 'Add all the parts.'])
     def bar(s, y=70, h=36): return parts(10, y, 200, h, s.b, og(s.a)) + over(12, 8 + s.a * 200 / s.b, y - 6, s.p, 18, OR)
@@ -229,7 +229,7 @@ class Imp(K):
     def ask(s): return f'Change {s.e} to a mixed number.'
     def neat(s): return s.w in (2, 3) and s.d <= 6 and s.n not in (s.w,) and s.w < s.d
     def tools(s): W = s.w + 1; return [dict(k='mixedfrac', num=s.t, den=s.d), dict(k='numberline', **{'from': 0}, to=W, den=s.d, marks=[s.e]), dict(k='fractionbar', den=s.d, shaded=s.t, bars=W)]
-    def how(s): return [f'1 whole is [[{s.d}/{s.d}]]', f'Wholes: {s.t} ÷ {s.d} = [[{s.w}]] r [[{s.n}]]', f'Write: {s.e} = [[{s.r}]]']
+    def how(s): return [f'Look at the bottom: [[{s.d}]] {PN[s.d]} make 1 whole', f'Make the wholes: {s.t} ÷ {s.d} = [[{s.w}]] r [[{s.n}]]', f'Write the number: {s.e} = [[{s.r}]]']
     def say(s): return f'{s.d} {PN[s.d]} make 1 whole. / I count the wholes, / then the parts left.'
     def cv(s): return ([f'Take {s.t} parts. Each part is 1/{s.d}.', f'Put {s.d} parts together to make 1 whole.', 'Count the wholes. Count the parts left.'], [f'Draw bars with {s.d} equal parts.', f'Shade {s.t} parts.', 'Count the full bars and the parts left.'])
     def bar(s, y=70, h=36): return wholes(y, h, s.d, bl(s.t), s.w + 1)
@@ -254,13 +254,13 @@ class Mix(K):
     def ask(s): return f'Change {s.e} to an improper fraction.'
     def neat(s): return s.w in (2, 3) and s.d <= 6 and s.n > 1
     def tools(s): return [dict(k='mixedfrac', whole=s.w, num=s.n, den=s.d, show='improper'), dict(k='fractionbar', den=s.d, shaded=s.t, bars=s.w + 1), dict(k='numberline', **{'from': 0}, to=s.w + 1, den=s.d, marks=[s.e])]
-    def how(s): return [f'Wholes: {s.w} × {s.d} = [[{s.w * s.d}]] {PN[s.d]}', f'Add the parts: {s.w * s.d} + {s.n} = [[{s.t}]]', f'Write: {s.e} = [[{s.r}]]']
+    def how(s): return [f'Cut the wholes: {s.w} × {s.d} = [[{s.w * s.d}]] {PN[s.d]}', f'Add the parts: {s.w * s.d} + {s.n} = [[{s.t}]]', f'Write the fraction: {s.e} = [[{s.r}]]']
     def say(s): return f'1 whole is {s.d} {PN[s.d]}. / I count all the {PN[s.d]}.'
     def cv(s): return ([f'Make {s.w} whole strip{"s" if s.w > 1 else ""} and {s.n}/{s.d} more.', f'Cut each whole into {s.d} equal parts.', f'Count all the {PN[s.d]}.'], [f'Draw {s.w} full bar{"s" if s.w > 1 else ""} and {s.n}/{s.d}.', f'Cut each bar into {s.d} equal parts.', f'Count all the shaded parts: {s.t}.'])
     def bar(s, y=70, h=36): return wholes(y, h, s.d, bl(s.w * s.d) + og(s.n), s.w + 1)
     def cards(s):
         t, d, w, n = s.t, s.d, s.w, s.n; W = w + 1; k = ww(W); at = lambda i: 10 + i * (k + 8)
-        solid = ''.join(parts(at(i), 96, k, 34, 1, [B5]) + tx(at(i) + k / 2, 120, 1, 20) for i in range(w)) + parts(at(w), 96, k, 34, d, og(n))
+        solid = wholes(96, 34, d, bl(w * d) + og(n), W)
         return ([('Cut the wholes', f'1 whole is {{y:{d} {PN[d]}}}. {{b:{w} wholes}} × {{y:{d}}} = {{b:{w * d} {PN[d]}}}.', svg(150, eq(38, [(w, n, d, BL, None, YE, LB)], 32, 44) + eq(38, [I(w, BL, None, None, LB), '×', I(d, '#111', None, None, YE), '=', I(w * d, BL)], 24, 146, 140) + solid)),
                  ('Add the parts', f'{{b:{w * d}}} and {{o:{n} more}} make {{y:{t} {PN[d]}}}.', svg(150, eq(34, [I(w * d, BL, None, None, LB), '+', I(n, OR, None, None, LO), '=', I(t, '#111', None, None, YE)], 28) + wholes(92, 34, d, bl(w * d) + og(n), W) + ''.join(tx(at(i) + k / 2, 146, (i + 1) * d, 17, RE) for i in range(w)) + tx(at(w) + k / 2, 146, t, 17, RE))),
                  ('Write the fraction', f'All the parts go on top. The bottom {{y:stays {d}}}. {s.e} = {{y:{t}/{d}}}. {{g:✓}}', svg(150, eq(38, [(w, n, d, BL, None, YE), '=', (0, t, d, '#111', YE, YE)], 32) + wholes(96, 34, d, bl(w * d) + og(n), W)))],
@@ -274,18 +274,25 @@ def summed(p, n, fin=''):
     p['sum'] = [n.ask().replace('Change', 'Write').replace(' to a', ' as a') if isinstance(n, (Imp, Mix)) else n.ask().replace(' × ', ' of ') if isinstance(n, OfX) else n.ask(), n.r, fin]; return p
 
 
-def calc(n, done=0, pic=False):
-    return summed(P(n.ask(), n.how(), n.r, n.tools(), (n.say(), f'{n.e} = [{n.r}].' if not n.num else f'The number is [{n.r}].'), n.cv(), q=n.num or n.ask()[0].isalpha(), done=done, pic=svg(100 if isinstance(n, FxF) else 70, n.bar(20, 74) if isinstance(n, FxF) else n.bar(28, 36, 0) if isinstance(n, Of) and not done else n.bar(28, 36)) if pic else ''), n)
+def calc(n, done=0):
+    """done: step 1 is the first card's own picture, with the numbers of this problem"""
+    return summed(P(n.ask(), n.how(), n.r, n.tools(), (n.say(), f'{n.e} = [{n.r}].' if not n.num else f'The number is [{n.r}].'), n.cv(), q=n.num or n.ask()[0].isalpha(), done=done, pic=n.cards()[0][0][2] if done else ''), n)
 
 
 def said(n, v): return f'{n.e} = {v}' if not n.num else f'{n.e}. The number is {v}'
 
 
+def solved(n):
+    """the sum worked out, as on the chart"""
+    eqr = ['=', (*n.R, '#111', YE, YE, YE)] if not n.num else ['=', I(n.R[0], '#111', None, None, YE)]
+    return eq(40, n.items, 28 - 2 * n.num) + eq(108, (['?'] if n.num else []) + eqr, 28)
+
+
 def right(n, who, ok, done=0):
     v, why, _ = n.wrong(); C = n.r if ok else S(v); y = 'My answer is the same.' if ok else f'{who} {why}.'
     eqn = f'{n.e} = {n.r}' if not n.num else f'The number is {n.r}'
-    return summed(P(f'{who} says {said(n, C)}. Is {who} right?', [f'Solve: {n.e} = [[{n.r}]]' if not n.num else f'Solve: the number is [[{n.r}]]', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'],
-             f'Yes. {eqn}.' if ok else f'No. {eqn}. {y}', n.tools(), ('I solve it myself. / Then I compare.', (f'{n.e} = [{n.r}]' if not n.num else f'The number is [{n.r}]') + f'. / {who} is [{"right" if ok else "not right"}].'), n.cv(), q=True, done=done), n, f'{who} is {"right" if ok else "not right"}.')
+    return summed(P(f'{who} says {said(n, C)}. Is {who} right?', [f'Solve it: {n.e} = [[{n.r}]]' if not n.num else f'Solve it: the number is [[{n.r}]]', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'],
+             f'Yes. {eqn}.' if ok else f'No. {eqn}. {y}', n.tools(), ('I solve it myself. / Then I compare.', (f'{n.e} = [{n.r}]' if not n.num else f'The number is [{n.r}]') + f'. / {who} is [{"right" if ok else "not right"}].'), n.cv(), q=True, done=done, pic=svg(150, solved(n)) if done else ''), n, f'{who} is {"right" if ok else "not right"}.')
 
 
 # ------------------------------------------------------------------ word problems: <b:...> the first number, <o:...> the second, then the question and the unit
@@ -295,7 +302,7 @@ WP = {
             ('A box of dates is <b:{a}/{b} kg>. Reem buys <o:{n} boxes>.', 'How many kilograms in all?', 'kg'), ('A cat eats <b:{a}/{b} kg> of food each week.', 'How much food in <o:{n} weeks>?', 'kg'),
             ('A lap is <b:{a}/{b} km>. Khalid runs <o:{n} laps>.', 'How far does Khalid run?', 'km'), ('One ribbon is <b:{a}/{b} m> long. Sara uses <o:{n} ribbons>.', 'How many meters in all?', 'm')],
     'FxF': [('<b:{a}/{b}> of a garden is vegetables. <o:{c}/{d}> of the vegetables are carrots.', 'What fraction of the garden is carrots?', 'of the garden'), ('<b:{a}/{b}> of a class walk to school. <o:{c}/{d}> of them walk with a friend.', 'What fraction of the class is this?', 'of the class'),
-            ('A jug has <b:{a}/{b} L> of juice. Mariam drinks <o:{c}/{d}> of it.', 'How much does Mariam drink?', 'L'), ('A path is <b:{a}/{b} km> long. Yusuf walks <o:{c}/{d}> of it.', 'How far does Yusuf walk?', 'km'),
+            ('A pitcher has <b:{a}/{b} L> of juice. Mariam drinks <o:{c}/{d}> of it.', 'How much does Mariam drink?', 'L'), ('A path is <b:{a}/{b} km> long. Yusuf walks <o:{c}/{d}> of it.', 'How far does Yusuf walk?', 'km'),
             ('A bag has <b:{a}/{b} kg> of rice. A cook uses <o:{c}/{d}> of it.', 'How much rice is used?', 'kg'), ('A rope is <b:{a}/{b} m> long. Omar cuts off <o:{c}/{d}> of it.', 'How long is the piece?', 'm'),
             ('<b:{a}/{b}> of a wall is painted. <o:{c}/{d}> of the paint is blue.', 'What fraction of the wall is blue?', 'of the wall'), ('<b:{a}/{b}> of a book is stories. Huda reads <o:{c}/{d}> of the stories.', 'What fraction of the book is this?', 'of the book')],
     'Div': [('<o:{n} friends> share <b:{a}/{b} L> of juice equally.', 'How much does each friend get?', 'L'), ('A rope is <b:{a}/{b} m> long. Ali cuts it into <o:{n} equal pieces>.', 'How long is each piece?', 'm'),
@@ -316,11 +323,11 @@ WP = {
               ('Yusuf gives away <o:{a}/{b}> of the stickers. That is <o:{p} stickers>.', 'How many stickers did Yusuf have?', 'stickers'), ('<o:{a}/{b}> of the loaves are sold. That is <o:{p} loaves>.', 'How many loaves were there?', 'loaves')],
     'Imp': [('One pizza has <o:{d} slices>. There are <b:{t} slices>.', 'How many pizzas is that?', 'pizzas'), ('One bar has <o:{d} pieces>. Ali has <b:{t} pieces>.', 'How many bars is that?', 'bars'),
             ('One tray holds <o:{d} cakes>. A baker makes <b:{t} cakes>.', 'How many trays do they fill?', 'trays'), ('One box holds <o:{d} pens>. Noor has <b:{t} pens>.', 'How many boxes do they fill?', 'boxes'),
-            ('One jug fills <o:{d} cups>. Sara fills <b:{t} cups>.', 'How many jugs is that?', 'jugs'), ('One page holds <o:{d} photos>. Reem has <b:{t} photos>.', 'How many pages do they fill?', 'pages'),
+            ('One pitcher fills <o:{d} cups>. Sara fills <b:{t} cups>.', 'How many pitchers is that?', 'pitchers'), ('One page holds <o:{d} photos>. Reem has <b:{t} photos>.', 'How many pages do they fill?', 'pages'),
             ('One pack has <o:{d} rolls>. Hamad eats <b:{t} rolls> in a month.', 'How many packs is that?', 'packs'), ('One lap has <o:{d} equal parts>. Khalid runs <b:{t} parts>.', 'How many laps is that?', 'laps')],
     'Mix': [('There are <b:{e} pizzas>. One pizza has <o:{d} slices>.', 'How many slices are there?', 'slices'), ('Ali has <b:{e} bars>. One bar has <o:{d} pieces>.', 'How many pieces are there?', 'pieces'),
             ('A baker fills <b:{e} trays>. One tray holds <o:{d} cakes>.', 'How many cakes are there?', 'cakes'), ('Noor fills <b:{e} boxes>. One box holds <o:{d} pens>.', 'How many pens are there?', 'pens'),
-            ('Sara has <b:{e} jugs> of juice. One jug fills <o:{d} cups>.', 'How many cups can Sara fill?', 'cups'), ('Reem fills <b:{e} pages>. One page holds <o:{d} photos>.', 'How many photos are there?', 'photos'),
+            ('Sara has <b:{e} pitchers> of juice. One pitcher fills <o:{d} cups>.', 'How many cups can Sara fill?', 'cups'), ('Reem fills <b:{e} pages>. One page holds <o:{d} photos>.', 'How many photos are there?', 'photos'),
             ('Hamad has <b:{e} packs>. One pack has <o:{d} rolls>.', 'How many rolls are there?', 'rolls'), ('Khalid runs <b:{e} laps>. One lap has <o:{d} equal parts>.', 'How many parts is that?', 'parts')]}
 WP['DivA'] = WP['DivB'] = WP['DivU'] = WP['Div']; WP['OfX'] = WP['Of']
 UN = {'km': 'kilometers (km)', 'm': 'meters (m)', 'kg': 'kilograms (kg)', 'L': 'liters (L)'}
@@ -337,15 +344,22 @@ def story(n, s_, done):
     return re.sub(r'<[bo]:([^>]*)>', r'\1', t).replace('\x01', '').replace('\x02', '')
 
 
-def eqn(n): return {'Whole': f'the whole = [[{n.r}]]'}.get(kind(n), f'{n.e} = [[{n.r}]]')
+VERB = {'Whole': 'Find the whole', 'Of': 'Find the part', 'Imp': 'Make the wholes', 'Mix': 'Count the parts'}
+def verb(n): return VERB.get(kind(n), n.verb)
+def shape(n): return 'square' if kind(n) == 'FxF' else 'line' if getattr(n, 'ln', False) else 'bar'
+def story_bar(n):
+    """the picture of a story, before anything is worked out"""
+    k = kind(n)
+    if k == 'FxF': return n.bar(26, 88)
+    return (eq(26, n.items, 24) if k not in ('Whole', 'Imp', 'Mix', 'Eqv', 'Simp') else '') + (n.bar(66, 40, 0) if k == 'Of' else n.bar(66 if k != 'Whole' else 60, 40))
 
 
 def word(n, s_, done=0):
-    k = kind(n); r = str(n.cnt) if n.cnt is not None else n.r; ans = f'{r} {s_[2][:-1] if r == "1" and s_[2].endswith("s") else s_[2]}'; v = {'Whole': 'Find', 'Of': 'Find', 'Imp': 'Change', 'Mix': 'Count'}.get(k, n.verb)
+    k = kind(n); r = str(n.cnt) if n.cnt is not None else n.r; ans = f'{r} {s_[2][:-1] if r == "1" and s_[2].endswith("s") else s_[2]}'; v = verb(n)
     if k == 'Of': e = f'{n.a}/{n.b} of {n.n}'
-    line = f'{v}: ' + (f'{e} = [[{n.r}]]' if k == 'Of' else f'{n.w} × {n.d} + {n.n} = [[{n.t}]]' if k == 'Mix' else eqn(n))
+    line = f'{v}: ' + (f'{e} = [[{n.r}]]' if k == 'Of' else f'{n.w} × {n.d} + {n.n} = [[{n.t}]]' if k == 'Mix' else f'{n.p}' + (f' ÷ {n.a}' if n.a > 1 else '') + f' × {n.b} = [[{n.r}]]' if k == 'Whole' else f'{n.t} ÷ {n.d} = [[{n.r}]]' if k == 'Imp' else f'{n.e} = [[{n.r}]]')
     say2 = f'The whole is [{n.r}]' if k == 'Whole' else f'{n.w} × {n.d} + {n.n} = [{n.t}]' if k == 'Mix' else f'{e if k == "Of" else n.e} = [{n.r}]'
-    return summed(P(story(n, s_, done), ['Read and color.', line, f'Unit: [[{ans}]]'], ans, n.tools(), (SAY[k], f'{say2}. / The answer is [{ans}].'), n.cv(), q=True, done=done), n, f'The answer is {ans}.')
+    return summed(P(story(n, s_, done), ['Read and color a square' if k == 'FxF' else f'Read and color: draw a {shape(n)}', line, f'Write the unit: [[{ans}]]'], ans, n.tools(), (SAY[k], f'{say2}. / The answer is [{ans}].'), n.cv(), q=True, done=done, pic=svg(120, story_bar(n)) if done else ''), n, f'The answer is {ans}.')
 
 
 # ------------------------------------------------------------------ the charts
@@ -353,11 +367,10 @@ def chartA(n): c, bad, sy = n.cards(); return chart(n.title, n.e if isinstance(n
 
 
 def chartB(n):
-    v, why, fix = n.wrong(); eqr = ['=', (*n.R, '#111', YE, YE, YE)] if not n.num else ['=', I(n.R[0], '#111', None, None, YE)]
-    p1 = (eq(40, n.items, 28) + eq(108, eqr, 28)) if not n.num else eq(40, n.items, 26) + eq(108, ['?'] + eqr, 28)
+    v, why, fix = n.wrong(); p1 = solved(n)
     p2 = tx(30, 48, 'Omar', 17) + mx(94, 42, *v, 24, RE, TT, TT, TT) + tx(30, 112, 'Me', 17) + mx(94, 106, *n.R, 24, BL, TT, TT, TT) + tx(176, 86, '✗', 34, RE)
     it = [(*i[:3], '#0D47A1') if not isinstance(i, str) else i for i in n.items]; it = it + ['=', (*n.R, '#0D47A1')] if not n.num else [it[0], 'of', I(n.R[0], '#0D47A1'), '=', it[-1]]
-    c = [('Solve it yourself', 'Use the steps. Do not look at Omar’s answer first.', svg(150, p1)),
+    c = [('Solve it', 'Use the steps. Do not look at Omar’s answer first.', svg(150, p1)),
          ('Compare', 'Look at each number. The {y:answers} do not match.', svg(150, p2)),
          ('Say why', f'Find the step that went wrong. {{r:Omar {why}.}} {fix}', svg(150 if len(why + fix) < 46 else 122, '<rect x="4" y="16" width="212" height="96" rx="8" fill="#FFF8DC" stroke="#999"/>' + tx(28, 50, 'No.', 18, '#0D47A1') + eq(44, it, 19, 128, 168) + ''.join(tx(110, 84 + 20 * i, t, 15, '#0D47A1') for i, t in enumerate(two('', f'Omar {why}.')[1:]))))]
     return chart('Is it right?', f'Omar says {said(n, S(v))}.' + (' Is Omar right?' if n.num else ''), c, 'Do not only write “no”. Show the right answer and say why.', f'“Omar is not right. Omar {why}.”')
@@ -365,9 +378,9 @@ def chartB(n):
 
 def chartC(n, s_):
     x = word(n, s_, 1); k = kind(n); un = s_[2]; R = n.R
-    bar = n.bar(26, 88) if k == 'FxF' else (eq(26, n.items, 24) if k not in ('Whole', 'Imp', 'Mix', 'Eqv', 'Simp') else '') + n.bar(66 if k != 'Whole' else 60, 40)
+    bar = story_bar(n)
     what = {'Mul': 'Color the {b:size of 1 group} and {o:how many groups}.', 'FxF': 'Color the {b:first fraction} and the {o:part of it}.', 'Div': 'Color the {b:amount} and {o:how many shares}.', 'WdU': 'Color the {b:whole amount} and the {o:size of 1 part}.',
-            'Of': 'Color the {b:whole} and the {o:fraction}.', 'Whole': 'Color the {o:fraction} and {o:how many} that is.', 'Imp': 'Color {b:how many parts} and {o:how many make 1 whole}.', 'Mix': 'Color the {b:wholes and parts} and {o:how many make 1 whole}.', 'Eqv': 'Color the {b:fraction} and {o:how many parts} in all.', 'Simp': 'Color the {b:part} and the {o:whole}.'}[k] + (' Draw a square.' if k == 'FxF' else ' Draw a line.' if getattr(n, 'ln', False) else ' Draw a bar.')
+            'Of': 'Color the {b:whole} and the {o:fraction}.', 'Whole': 'Color the {o:fraction} and {o:how many} that is.', 'Imp': 'Color {b:how many parts} and {o:how many make 1 whole}.', 'Mix': 'Color the {b:wholes and parts} and {o:how many make 1 whole}.', 'Eqv': 'Color the {b:fraction} and {o:how many parts} in all.', 'Simp': 'Color the {b:part} and the {o:whole}.'}[k] + f' Draw a {shape(n)}.'
     if k == 'Whole': lines = [[I(n.p, OR), '÷', I(n.a), '=', I(n.k)], [I(n.k), '×', I(n.b), '=', I(R[0], '#111', None, None, YE)]]
     elif k == 'Of': lines = [[I(n.n, BL), '÷', I(n.b), '=', I(n.k)], [I(n.k), '×', I(n.a, OR), '=', I(R[0], '#111', None, None, YE)]]
     elif k == 'Imp': lines = [[I(n.t, BL), '÷', I(n.d, OR), '=', I(n.w), 'r', I(n.n)], ['=', (*R, '#111', YE, YE, YE)]]
@@ -377,7 +390,7 @@ def chartC(n, s_):
     H = 130; st = (H - 8) / 2; pic = ''.join(eq(4 + st * (i + .5), l, 25) for i, l in enumerate(lines))
     r = S(R); z = 27 if len(un) < 9 else 21; kw = mxw(*R, 32); uw = len(un) * z * .56 + 12; x0 = 110 - (kw + uw + 6) / 2
     unit = svg(120, mx(x0 + kw / 2, 60, *R, 32) + hl(x0 + kw + 6, 42, uw, 36) + tx(x0 + kw + 6 + uw / 2, 60 + z * .36, un, z))
-    v = {'Whole': 'Find the whole', 'Of': 'Find the part', 'Imp': 'Make the wholes', 'Mix': 'Count the parts'}.get(k, n.verb)
+    v = verb(n)
     return chart('Solve a word problem', x['prompt'], [('Read and color', what, svg(120, bar)), (v, WHY[k], svg(H, pic)), ('Write the unit', f'The question asks for {{y:{UN.get(un, un)}}}. {{g:✓}}' if not un.startswith('of') else f'The answer is a fraction {{y:{un}}}. {{g:✓}}', unit)],
                  f'Do not stop at the number. Write {r} <b>{un}</b>.', f'“The answer is {r} {un}.”')
 
@@ -433,7 +446,7 @@ def lesson(slug, C, L, info):
     w = lambda d=0, c=None: word(nx(neat if d else lambda n: True, c), st.pop(), d)
     ty = []
     for c, ch in zip(Cs, first):
-        f0, f1 = nx(neat, c), nx(neat, c); ty.append(dict(name=c.title, chart=ch, finish=[calc(f0, 1, True), calc(f1, 0, True)], own=[calc(nx(c=c)) for _ in range(4)]))
+        f0, f1 = nx(neat, c), nx(neat, c); ty.append(dict(name=c.title, chart=ch, finish=[calc(f0, 1), calc(f1)], own=[calc(nx(c=c)) for _ in range(4)]))
     if len(Cs) == 1:
         oks = [False, True, False, True, True, False]; tail = oks[2:]; rng.shuffle(tail); oks = oks[:2] + tail; rs = [nx(lambda n: n.okw()) for _ in range(6)]
         ty.append(dict(name='Is it right?', chart=chartB(B), finish=[right(rs[i], who[i], oks[i], 1 - i) for i in range(2)], own=[right(rs[i], who[i], oks[i]) for i in range(2, 6)]))

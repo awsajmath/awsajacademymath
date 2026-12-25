@@ -1,6 +1,17 @@
 """Mastery Practice: rounding to the nearest 10, 100, 1,000 and whole number, Grades 3 and 4 (7 lessons), made with place.py's rounding."""
-from place import R, rnd, rch, rright, rchR
+from place import R as R0, rnd, rch, rright, rchR, pl
+from draw import chart
 from gc_base import Mk
+
+
+class R(R0):
+    """place.py's rounding; the steps have the names of the cards"""
+    def how(s): return [f'Find the place: the {pl(s.e)} digit is [[{s.d}]]', f'Look at the next digit: [[{s.nx}]], so [[{"go up" if s.up else "stay"}]]', f'Write the answer: [[{s.a}]]']
+    def cards(s): (_, w, v), *z = R0.cards(s); return [('Find the place', w, v), *z]
+def rch(s, name): return chart(name, s.ask()[:-1], s.cards(), f'{s.q} is between {s.L} and {s.H}. It is <b>not</b> {s.bad}: {s.a} is nearer.', f'“The next digit is {s.nx}, so I {"go up" if s.up else "stay"}. {s.q} rounds to {s.a}.”')
+def fin1(s, done):                             # the ticked step: the digit is circled, the next digit is underlined
+    p = rnd(s, done); p['pic'] = s.cards()[0][2] if done else ''; return p
+def solved(p): p['how'][0] = p['how'][0].replace('Solve: ', 'Solve it yourself: '); return p
 
 
 def whole(lo, hi, e, st=1): return lambda r: (r.randrange(lo // st, hi // st) * st, 0, e)
@@ -34,8 +45,8 @@ def lesson(slug, T):
             if s.up == w and s.q not in seen and f(s): seen.add(s.q); return s
         raise SystemExit('no numbers for ' + slug)
     c = lambda s: s.d < 9 and .15 < s.f < .85 and abs(s.f - .5) > .08 and len(set(str(s.x[0]))) > 1
-    ty = [dict(name=t[0], chart=rch(nx(i, c), t[0]), finish=[rnd(nx(i), 1 - j, True) for j in range(2)], own=[rnd(nx(i, (lambda s: True) if j == 3 else lambda s: s.d < 9)) for j in range(4)]) for i, t in enumerate(T)]
-    ty.append(dict(name='Is it right?', chart=rchR(nx(1, c)), finish=[noh(rright(nx(i), m.who[i], m.oks[i], 1 - i)) for i in range(2)], own=[noh(rright(nx(i % 2), m.who[i], m.oks[i])) for i in range(2, 6)]))
+    ty = [dict(name=t[0], chart=rch(nx(i, c), t[0]), finish=[fin1(nx(i), 1 - j) for j in range(2)], own=[rnd(nx(i, (lambda s: True) if j == 3 else lambda s: s.d < 9)) for j in range(4)]) for i, t in enumerate(T)]
+    ty.append(dict(name='Is it right?', chart=rchR(nx(1, c)), finish=[solved(noh(rright(nx(i), m.who[i], m.oks[i], 1 - i))) for i in range(2)], own=[solved(noh(rright(nx(i % 2), m.who[i], m.oks[i]))) for i in range(2, 6)]))
     return m.out(ty, [rnd(nx(0)), rnd(nx(1))])
 
 

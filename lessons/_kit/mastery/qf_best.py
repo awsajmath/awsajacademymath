@@ -11,7 +11,7 @@ U = {
     'g': dict(q='About how heavy is {a}?', small=('g', '1 g is about 1 paper clip.', 'light'), big=('kg', '1 kg is about 1 big bag of sugar.', 'heavy'), k='scale', nm='g or kg?',
         S=[('an apple', 150), ('a pencil', 5), ('an egg', 60), ('a spoon', 40), ('a key', 10), ('a banana', 120), ('a tennis ball', 58)], B=[('a cat', 4), ('a bike', 12), ('a chair', 5), ('a melon', 3), ('a big bag of rice', 10), ('a child', 25)]),
     'mL': dict(q='About how much does {a} hold?', small=('mL', '1 mL is about 20 drops.', 'small'), big=('L', '1 L is about 1 big water bottle.', 'big'), k='jug', nm='mL or L?',
-        S=[('a spoon', 5), ('a glass', 250), ('a mug', 300), ('a juice can', 330), ('a medicine cup', 20), ('a tea cup', 150)], B=[('a bucket', 10), ('a bath', 150), ('a fish tank', 60), ('a kitchen sink', 15), ('a big pot', 5), ('a water tank', 1000)]),
+        S=[('a spoon', 5), ('a glass', 250), ('a mug', 300), ('a juice can', 330), ('a medicine cup', 20), ('a tea cup', 150)], B=[('a bucket', 10), ('a bathtub', 150), ('a fish tank', 60), ('a kitchen sink', 15), ('a big pot', 5), ('a water tank', 1000)]),
 }
 def cards(o, on=None, y=20, z=22):
     n = len(o); w = min(200 / n, 190); s = ''
@@ -41,7 +41,7 @@ def unitT(u, r):
     def cir(done=0):
         x = len(S) >= len(B) if abs(len(S) - len(B)) > 0 else r.random() < .5; t, n = (S if x else B).pop(); ok, no = one(n, sm[0] if x else bg[0]), one(n, bg[0] if x else sm[0]); o = [ok, no]; r.shuffle(o); w = sm if x else bg; q = D['q'].format(a=t)
         big_ = {'short': 'long', 'light': 'heavy', 'small': 'big'}[sm[2]]; pic, key = cards(o), cards(o, o.index(ok))
-        return make(q + ' Circle.', [f'{cap(t)} is [[{w[2]}]]', f'For {w[2]} things we use [[{w[0]}]]', f'Circle: [[{ok}]]'], ok, [tool([(t, ok)], ok, cap(bare(t)) + ':')], (f'I think of a real {bare(t)}. / {w[1]}', f'{cap(t)} is about [{ok}].' if u != 'mL' else f'{cap(t)} holds about [{ok}].'), cv(), done, pic, key, ok, [pic, key])
+        return make(q + ' Circle.', [f'Think of the thing: [[{w[2]}]]', f'Pick the unit: [[{w[0]}]]', f'Circle the size: [[{ok}]]'], ok, [tool([(t, ok)], ok, cap(bare(t)) + ':')], (f'I think of a real {bare(t)}. / {w[1]}', f'{cap(t)} is about [{ok}].' if u != 'mL' else f'{cap(t)} holds about [{ok}].'), cv(), done, pic, key, ok, [pic, key])
     def mat(done=0):
         L = [S.pop() + (sm[0],), B.pop() + (bg[0],)]; z = S if len(S) >= len(B) else B; far = lambda p: all(max(p[1], q[1]) >= 2.5 * min(p[1], q[1]) for q in L if q[2] == (sm if z is S else bg)[0])
         if not any(map(far, z)): z = B if z is S else S
@@ -52,7 +52,7 @@ def unitT(u, r):
         rk = lambda z: (z[1].split(' ')[-1] != sm[0], int(z[1].split(' ')[0].replace(',', '')))
         return make(f'Draw a line from each thing to its {dict(inches="length", cm="length", g="mass", mL="capacity")[u]}.', [f'Find the {sm[2]} things. Use [[{sm[0]}]]', f'Find the {bg[2]} things. Use [[{bg[0]}]]', f'Check: [[{left[0]}: {T_[0][1]}]]'], A, [tool(sorted(T_, key=rk), A, 'Match:')], (f'I think of the real things. / {cap(sm[0])} for {sm[2]} things. {cap(bg[0])} for {bg[2]} things.' if len(sm[0]) > 2 else f'I think of the real things. / {sm[1]}', f'The {left[0]} goes with [{T_[0][1]}].'), cv(), done, pic, key, f'{left[0]}: {T_[0][1]}', [pic, key])
     t, n = S.pop(); t2, n2 = B.pop(); ok, no = one(n, sm[0]), one(n, bg[0]); big_ = bg[2]
-    ch = chart(D['nm'], D['q'].format(a=t), [(f'{cap(sm[2])} things', f'For {sm[2]} things use {{b:{sm[0]}}}. {sm[1]}', svg(130, tx(110, 58, bare(t), 22) + big(ok, 26, 74, BL))), (f'{cap(bg[2])} things', f'For {bg[2]} things use {{o:{bg[0]}}}. {bg[1]}', svg(130, tx(110, 58, bare(t2), min(22, round(200 / len(bare(t2)) / .54, 1))) + big(one(n2, bg[0]), 26, 74, OR))), ('Pick the size', f'Think of a real {bare(t)}. It is {{b:{sm[2]}}}. {{y:{ok}}} {{g:✓}}', cards([ok, no], 0, 34))], f'The number is the same, but the unit is not. {cap(no)} is much too {dict(short="long", light="heavy", small="big")[sm[2]]} for {t}.', f'“{cap(t)} is {sm[2]}, so I use {sm[0]}.”')
+    ch = chart(D['nm'], D['q'].format(a=t), [('Think of the thing', f'Think of a real {bare(t)}. It is {{b:{sm[2]}}}.', svg(130, tx(110, 58, bare(t), 24) + big(sm[2], 26, 74, BL))), ('Pick the unit', f'{sm[1]} {bg[1]}', svg(130, hl(14, 24, 192, 40) + tx(110, 52, f'{sm[2]}: {sm[0]}', 25, BL) + tx(110, 104, f'{bg[2]}: {bg[0]}', 25, OR))), ('Circle the size', f'{cap(t)} is {{b:{sm[2]}}}, so use {{b:{sm[0]}}}: {{y:{ok}}}. {{g:✓}}', cards([ok, no], 0, 34))], f'The number is the same, but the unit is not. {cap(no)} is much too {dict(short="long", light="heavy", small="big")[sm[2]]} for {t}.', f'“{cap(t)} is {sm[2]}, so I use {sm[0]}.”')
     m2 = [mat(), mat()]          # first: they need sizes that are far apart
     return typ(D['nm'], ch, [cir(1), cir(), cir(), cir()] + m2, [])
 

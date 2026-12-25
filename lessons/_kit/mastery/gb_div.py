@@ -2,7 +2,7 @@
 Grades 4 and 5 (13 lessons). A class = one kind of problem; lesson() at the end says each lesson's 3 kinds."""
 from gb_base import *
 from gb_num import First
-from gb_mul import Two, T2
+from gb_mul import Two, T2, Pick, prob
 
 
 # ------------------------------------------------------------------ the steps and the pictures
@@ -47,20 +47,15 @@ class Sh(Q):
     def ok(s): return s.y > 1 and s.q_ > 10 and s.x % 10 and any(r for _, _, _, r in s.S[:-1]) and str(s.q_).count('0') < 2 and s.q_ % 111
     def draw(s, k=9, lit=False): return sd(s.x, s.y, k, lit)
     def sum(s): return [f'{s.e} = ?', s.v, s.fin()]
-    def rows(s, m):
-        T_ = [f'{c} ÷ {s.y} = [[{qr(q, r)}]]' for c, _, q, r in s.S]
-        while len(T_) > m: j = min(range(len(T_) - 1), key=lambda j: len(T_[j]) + len(T_[j + 1])); T_[j:j + 2] = [T_[j] + ', ' + T_[j + 1]]
-        return T_
-    def how(s): return s.rows(3) + [f'Write: {s.e} = [[{s.v}]]']
+    def how(s): f = lambda j: f'{s.S[j][0]} ÷ {s.y} = [[{qr(s.S[j][2], s.S[j][3])}]]'; return [f'Divide the first part: {f(0)}', f'Use the next digit: {f(1)}', f'Finish and check: {s.e} = [[{s.v}]]']
     def say(s): return f'I start at the left. / {s.S[0][0]} divided by {s.y} is {s.S[0][2]}. / What is left goes in front of the next digit.', f'{s.e} = [{s.v}].'
     def cv(s): return ([f'Make {N(s.x)} with place value counters.', f'Share the biggest counters into {s.y} groups. Exchange what is left.', 'Go on to the ones.'], [f'Write the {s.y} times table.', 'Divide 1 digit at a time.', f'Check: multiply your answer by {s.y}.'])
     def tools(s): return [TL('column', op='÷', a=s.x, b=s.y, layout=s.lay), TL('areamodel', mode='divide', area=s.x, b=s.y, a='?', answer=s.q_)] + ([TL('barmodel', mode='share', total=s.x, groups=s.y, each='?', answer=s.q_)] if not s.r and s.y < 13 else [])
     def figs(s): return s.draw(0), s.draw()
     def cards(s):
         c, _, q, r = s.S[0]; c2, _, q2, r2 = s.S[1]; Z = '0' in str(s.q_)
-        return [('Divide the first part', f'{{b:{c}}} ÷ {{o:{s.y}}} = {q}' + (f'. {{r:{r}}} is left.' if r else '. None left.'), s.draw(1)), ('Use what is left', (f'Write {{r:{r}}} in front of the next digit. ' if r and s.lay == 'short' else 'Bring down the next digit. ') + f'{{b:{c2}}} ÷ {{o:{s.y}}} = {q2}' + (f' r {r2}.' if r2 else '.'), s.draw(2)),
-                ('Go on to the end', f'{s.e} = {{y:{s.v}}}. {{g:✓}}', s.draw(9)) if len(s.S) > 2 else ('Check', f'{{o:{s.y}}} × {s.q_} = {N(s.x - s.r)}. ' + (f'{N(s.x - s.r)} + {{r:{s.r}}} = {{b:{N(s.x)}}}. ' if s.r else '') + f'So {s.e} = {{y:{s.v}}}. {{g:✓}}', lines((f'{s.y} × {s.q_} = {N(s.x - s.r)}', OR), *([(f'+ {s.r} = {N(s.x)}', RE)] if s.r else []), (s.v, '#111', 1), z=25, y=40 if s.r else 56, g=42))], (f'{s.y} does not go into a small number like {next(c for c, _, q, _ in s.S if q == 0)}. Write <b>0</b> in the answer.' if Z else f'The remainder must be <b>smaller</b> than {s.y}.' if s.r else 'What is left goes with the <b>next</b> digit. Do not lose it.'), f'“{c} divided by {s.y} is {q}' + (f', {r} left over' if r else '') + '. Then I go on.”'
-    def solve(s): return s.rows(2)
+        return [('Divide the first part', f'{{b:{c}}} ÷ {{o:{s.y}}} = {q}' + (f'. {{r:{r}}} is left.' if r else '. None left.'), s.draw(1)), ('Use the next digit', (f'Write {{r:{r}}} in front of the next digit. ' if r and s.lay == 'short' else 'Bring down the next digit. ' if s.lay == 'long' else 'Go to the next digit. ') + f'{{b:{c2}}} ÷ {{o:{s.y}}} = {q2}' + (f' r {r2}.' if r2 else '.'), s.draw(2)),
+                ('Finish and check', f'Do every digit. {s.e} = {{y:{s.v}}}. Check with ×. {{g:✓}}', s.draw(9)) if len(s.S) > 2 else ('Finish and check', f'{{o:{s.y}}} × {s.q_} = {N(s.x - s.r)}. ' + (f'{N(s.x - s.r)} + {{r:{s.r}}} = {{b:{N(s.x)}}}. ' if s.r else '') + f'So {s.e} = {{y:{s.v}}}. {{g:✓}}', lines((f'{s.y} × {s.q_} = {N(s.x - s.r)}', OR), *([(f'+ {s.r} = {N(s.x)}', RE)] if s.r else []), (s.v, '#111', 1), z=25, y=40 if s.r else 56, g=42))], (f'{s.y} does not go into a small number like {next(c for c, _, q, _ in s.S if q == 0)}. Write <b>0</b> in the answer.' if Z else f'The remainder must be <b>smaller</b> than {s.y}.' if s.r else 'What is left goes with the <b>next</b> digit. Do not lose it.'), f'“{c} divided by {s.y} is {q}' + (f', {r} left over' if r else '') + '. Then I go on.”'
     def wrong(s):
         q = str(s.q_)
         if '0' in q[1:]: return qr(int(q.replace('0', '')), s.r), 'forgot the 0 in the answer'
@@ -79,6 +74,8 @@ class Lo(Sh):
     def cards(s): c, bad, y = Sh.cards(s); q, p = s.S[0][2], s.S[0][0] - s.S[0][3]; c[0] = (c[0][0], f'{s.S[0][0]} ÷ {{o:{s.y}}} = {q}. {{o:{s.y}}} × {q} = {{o:{p}}}. {s.S[0][0]} {M} {p} = {s.S[0][3]}.', c[0][2]); return c, (bad if s.r else f'Write the multiples of {s.y} first. Then you do not have to guess.'), y
 class Lst(First):
     title = 'Write the multiples you need'
+    def how(s): k = s.k; return [f'Start here: 1 × {k} = [[{k}]]', f'Add {k} each time: {k} + {k} = [[{2 * k}]]', f'Write 5 multiples: {k}, {2 * k}, [[{3 * k}]], [[{4 * k}]], [[{5 * k}]]']
+    def cards(s): c, bad, _ = First.cards(s); return c, bad, f'“I count by {s.k}s: {s.a}.”'
     def tools(s): return [TL('hundred', multiples=s.k)] * (s.k * 5 <= 100) + [TL('countingstick', step=s.k, ask=[1, 2, 3, 4, 5]), TL('numberline', **{'from': 0}, to=5 * s.k, step=s.k, labels='all', jumps=[[v - s.k, v, f'+{s.k}'] for v in s.L])]
 
 
@@ -88,7 +85,7 @@ class ShS(St, Sh):
     def __init__(s, a, b, st): Sh.__init__(s, a, b); s.st = st; s.a = unit(N(s.q_), st[2]); s.nums = {'a': ('b', N(a)), 'b': ('o', str(b))}
     def key(s): return 'DS', s.x
     def sum(s): return [f'{s.e} = ?', N(s.q_), f'The answer is {s.a}.']
-    def how(s): return ['Is the total known? [[Yes]]', f'Divide: {s.e} = [[{N(s.q_)}]]', f'Unit: [[{s.a}]]']
+    def how(s): return [f'Read and color: the total is [[{N(s.x)}]]', f'Divide: {s.e} = [[{N(s.q_)}]]', f'Write the unit: [[{s.a}]]']
     def say(s): return 'I know the total. / I make equal groups, so I divide.', f'{s.e} = [{N(s.q_)}]. / The answer is [{s.a}].'
     def cards(s): return [('Read and color', f'The total is {{b:{N(s.x)}}}. Make equal groups with {{o:{s.y}}}.', lines((N(s.x), BL), (f'÷ {s.y}', OR), z=36, y=56, g=50)), ('Divide', f'{{b:{N(s.x)}}} ÷ {{o:{s.y}}} = {{y:{N(s.q_)}}}.', s.draw()), ('Write the unit', f'Look at the question again. The answer is {{y:{s.a}}}. {{g:✓}}', lines((s.a, '#111', 1), z=32, y=82))], f'Do not multiply. {N(s.x)} is the <b>total</b>.', f'“{N(s.x)} divided by {s.y} is {N(s.q_)}. The answer is {s.a}.”'
 class LoS(ShS, Lo):
@@ -107,8 +104,7 @@ class Rem(ShS):
     def key(s): return 'DR', s.x, s.y
     def ok(s): return s.r > 1 and s.q_ > 5 and s.y > 2 and s.q_ != s.r and s.z not in (s.x, s.y)
     def sum(s): return [f'{s.e} = ?', s.v, f'The answer is {s.a}.']
-    def ask(s): g, o = s.st[4]; return {'up': f'{s.r} left: 1 more {g}? [[Yes]]', 'down': f'{s.r} left: 1 more {g}? [[No]]', 'left': f'What is left over? [[{s.r}]]'}[s.w]
-    def how(s): return [f'Divide: {s.e} = [[{s.v}]]', s.ask(), f'Answer: [[{s.a}]]']
+    def how(s): return [f'Divide: {s.e} = [[{s.v}]]', f'Say what it means: [[{N(s.q_)}]] full, [[{s.r}]] left', f'Answer the question: [[{s.a}]]']
     def say(s): g, o = s.st[4]; return f'{s.v}: {N(s.q_)} full, {s.r} left over. / ' + {'up': f'Nobody can be left out. / I add 1 {g}.' if o in ('people', 'children') else f'All of them need a place. / I add 1 {g}.', 'down': 'I count only the full ones.', 'left': 'The question asks for what is left.'}[s.w], f'The answer is [{s.a}].'
     def cv(s): return ([f'Take {s.x} counters or draw them.' if s.x < 60 else f'Write the {s.y} times table.', f'Make groups of {s.y}.', 'What is left? Read the question again.'], [f'Divide {N(s.x)} by {s.y}.', 'Circle the remainder.', 'Read the question again. What does it ask?'])
     def tools(s): return [TL('column', op='÷', a=s.x, b=s.y, layout='short' if s.y < 13 else 'long'), TL('areamodel', mode='divide', area=s.x, b=s.y, a='?', answer=s.q_)]
@@ -132,7 +128,7 @@ class Rem2(Rem):
     """first + or ×, then a division with a remainder"""
     def __init__(s, c, d, b, st): s.c, s.d, s.o = c, d, st[5]; a = c + d if s.o == '+' else c * d; Rem.__init__(s, a, b, st); s.nums = {'c': ('b', N(c)), 'd': ('b', str(d)), 'b': ('o', str(b))}; s.f = f'{N(c)} {s.o} {d}'; s.title = 'Solve a story with 2 steps'
     def ok(s): return Rem.ok(s) and s.c != s.d and s.c % 10 and s.x < 900 and (s.o == '+' or s.c * s.d % 10)
-    def how(s): return [f'First: {s.f} = [[{N(s.x)}]]', f'Divide: {s.e} = [[{s.v}]]', f'Answer: [[{s.a}]]']
+    def how(s): return [f'Find the total: {s.f} = [[{N(s.x)}]]', f'Divide: {s.e} = [[{s.v}]]', f'Answer the question: [[{s.a}]]']
     def say(s): return ('I add first. / ' if s.o == '+' else 'I multiply first. / ') + f'Then I divide. / {s.v}: what does {s.r} mean?', f'The answer is [{s.a}].'
     def cards(s): c, bad, sy = Rem.cards(s); return [('Find the total', f'{{b:{s.f}}} = {{b:{N(s.x)}}}.', lines((s.f, BL), (f'= {N(s.x)}', BL), z=34, y=56, g=50)), ('Divide', f'{{b:{N(s.x)}}} ÷ {{o:{s.y}}} = {s.v}.', s.draw()), c[2]], bad, sy
 R2 = [('{c} boys and {d} girls go on a trip. A van holds {b} children.', 'How many vans do they need?', 'vans', 'up', ('van', 'children'), '+'), ('{c} men and {d} women come. A table seats {b} people.', 'How many tables do they need?', 'tables', 'up', ('table', 'people'), '+'), ('Ali has {d} packs of {c} pens. Ali puts them in boxes of {b}.', 'How many pens are left over?', 'pens', 'left', ('box', 'pens'), '×'),
@@ -148,13 +144,12 @@ class Spl(Sh):
     def tools(s): return [TL('areamodel', mode='divide', area=s.x, b=s.y, a='?', answer=s.q_), TL('column', op='÷', a=s.x, b=s.y, layout='short' if s.y < 13 else 'long')] + ([TL('barmodel', mode='share', total=s.x, groups=s.y, each='?', answer=s.q_)] if s.y < 13 else [])
 class PW(Spl):
     title = 'Split the total'
-    def how(s): return [f'Split: {N(s.x)} = {N(s.p)} + [[{N(s.z)}]]', f'{N(s.p)} ÷ {s.y} = [[{s.A}]]', f'{N(s.z)} ÷ {s.y} = [[{s.B}]]', f'Add: {s.A} + {s.B} = [[{s.a}]]']
+    def how(s): return [f'Split the total: {N(s.p)} and [[{N(s.z)}]]', f'Divide each part: [[{s.A}]] and [[{s.B}]]', f'Add: {s.A} + {s.B} = [[{s.a}]]']
     def say(s): return f'I split {N(s.x)} into 2 easy parts. / I divide each part by {s.y}. / Then I add.', f'{s.e} = [{s.a}].'
     def cv(s): return ([f'Write {N(s.p)} and {N(s.z)} on 2 cards.', f'Share each card into {s.y} equal parts.', 'Add the 2 answers.'], [f'Draw {N(s.x)} with 2 parts under it.', f'Divide each part by {s.y}.', 'Add.'])
     def pic(s, two): return bond(110, 30, N(s.x), N(s.p), N(s.z), d=60, r=25, z=17) .replace('', '') + (tx(50, 124, f'÷ {s.y} = {s.A}', 16, BL) + tx(170, 124, f'÷ {s.y} = {s.B}', 16, OR) if two else '')
     def figs(s): return lines((s.e, '#111'), z=32, y=76), s.pic(1)
     def cards(s): return [('Split the total', f'{N(s.x)} = {{b:{N(s.p)}}} + {{o:{N(s.z)}}}. Both parts are easy to divide by {s.y}.', s.pic(0)), ('Divide each part', f'{{b:{N(s.p)}}} ÷ {s.y} = {{b:{s.A}}}. {{o:{N(s.z)}}} ÷ {s.y} = {{o:{s.B}}}.', lines((f'{N(s.p)} ÷ {s.y} = {s.A}', BL), (f'{N(s.z)} ÷ {s.y} = {s.B}', OR), z=25, y=56, g=48)), ('Add', f'{{b:{s.A}}} + {{o:{s.B}}} = {{y:{s.a}}}. {{g:✓}}', lines((f'{s.A} + {s.B}', '#111'), (f'= {s.a}', '#111', 1), z=32, y=56, g=50))], f'Divide <b>both</b> parts. Do not stop at {s.A}.', f'“{s.A} and {s.B} make {s.a}.”'
-    def solve(s): return [f'{N(s.p)} ÷ {s.y} = [[{s.A}]], {N(s.z)} ÷ {s.y} = [[{s.B}]]', f'Add: [[{s.a}]]']
     def wrong(s): return (N(s.A), f'forgot to divide {N(s.z)}') if s.x // s.y % 2 else (N(int(f'{s.A}{s.B}')), f'wrote {s.A} and {s.B} next to each other and did not add')
 class AD(Spl):
     title = 'Divide with an area model'
@@ -164,12 +159,11 @@ class AD(Spl):
         if k == 0: return o + rect(X, 44, W, 54, LB, N(s.x), '#111', 22) + tx(X + W / 2, 34, '?', 24, RE)
         o += rect(X, 44, w, 54, LB, N(s.p), '#111', 20) + rect(X + w, 44, W - w, 54, LO if k > 1 else '#fff', N(s.z) if k > 1 else '?', '#111' if k > 1 else RE, 18)
         return o + tx(X + w / 2, 34, s.A, 20, BL) + (tx(X + w + (W - w) / 2, 34, s.B, 20, BL) if k > 1 else '') + (tx(X + w, 34, '+', 18) if k > 1 else '') + (lines((f'{s.A} + {s.B} = {s.a}', '#111', 1), z=20, y=122) if k > 2 else '')
-    def how(s): return [f'{s.y} × {s.A} = [[{N(s.p)}]]', f'Left: {N(s.x)} {M} {N(s.p)} = [[{N(s.z)}]]', f'{s.y} × [[{s.B}]] = {N(s.z)}', f'Add: {s.A} + {s.B} = [[{s.a}]]']
+    def how(s): return [f'Draw the box: [[{s.y}]] at the side', f'Fill the first part: {s.y} × {s.A} = [[{N(s.p)}]]', f'Fill the rest: {s.y} × [[{s.B}]] = {N(s.z)}. {s.A} + {s.B} = [[{s.a}]]']
     def say(s): return f'I fill the box with groups of {s.y}. / First {s.A} groups. Then {s.B} groups.', f'{s.e} = [{s.a}].'
     def cv(s): return ([f'Write {N(s.x)} on a strip of paper.', f'Cut off {s.y} × {s.A}. How much is left?', 'Fill the rest. Add the tops.'], ['Draw a box. ' + f'Write {s.y} at the side.', f'Write {N(s.p)} in the first part.', 'Write what is left in the next part.'])
     def figs(s): return s.box_(0), s.box_(3)
     def cards(s): return [('Draw the box', f'The side is {{o:{s.y}}}. The inside is {{b:{N(s.x)}}}. The top is {{r:?}}.', s.box_(0)), ('Fill the first part', f'{{o:{s.y}}} × {{b:{s.A}}} = {N(s.p)}. {N(s.x)} {M} {N(s.p)} = {{r:{N(s.z)}}} left.', s.box_(1)), ('Fill the rest', f'{{o:{s.y}}} × {{b:{s.B}}} = {N(s.z)}. {s.A} + {s.B} = {{y:{s.a}}}. {{g:✓}}', s.box_(3))], f'The answer is on the <b>top</b>: {s.A} + {s.B}. It is not {s.A}.', f'“{s.A} groups, then {s.B} groups. That is {s.a} groups of {s.y}.”'
-    def solve(s): return [f'{s.y} × {s.A} = [[{N(s.p)}]], {s.y} × {s.B} = [[{N(s.z)}]]', f'Add: [[{s.a}]]']
     def wrong(s): return (N(s.A), f'forgot the {N(s.z)} that was left') if s.q_ % 2 else (N(int(f'{s.A}{s.B}')), f'wrote {s.A} and {s.B} next to each other and did not add')
 class PtD(AD):
     """252 ÷ 6 = 40 + ___"""
@@ -177,11 +171,11 @@ class PtD(AD):
     def __init__(s, a, b): AD.__init__(s, a, b); s.a = str(s.B); s.t = f'{s.e} = {s.A} + ___'
     def key(s): return 'Sq', s.x
     def sum(s): return [f'{N(s.z)} ÷ {s.y} = ?', s.a, f'The missing number is {s.a}.']
-    def how(s): return [f'{s.y} × {s.A} = [[{N(s.p)}]]', f'Left: {N(s.x)} {M} {N(s.p)} = [[{N(s.z)}]]', f'{N(s.z)} ÷ {s.y} = [[{s.B}]]']
+    def how(s): return [f'Fill the known part: {s.y} × {s.A} = [[{N(s.p)}]]', f'Find what is left: {N(s.x)} {M} {N(s.p)} = [[{N(s.z)}]]', f'Divide what is left: {N(s.z)} ÷ {s.y} = [[{s.B}]]']
     def say(s): return f'I find how much {s.A} groups use. / Then I divide what is left.', f'The missing number is [{s.a}].'
     def tools(s): return [TL('areamodel', mode='divide', area=s.z, b=s.y, a='?', answer=s.B), TL('column', op='÷', a=s.z, b=s.y, layout='short' if s.y < 13 else 'long')]
     def figs(s): return s.box_(1), s.box_(2)
-    def cards(s): return [('Fill the part you know', f'{{o:{s.y}}} × {{b:{s.A}}} = {{b:{N(s.p)}}}.', s.box_(1)), ('Find what is left', f'{N(s.x)} {M} {{b:{N(s.p)}}} = {{o:{N(s.z)}}}.', lines((f'{N(s.x)} {M} {N(s.p)}', '#111'), (f'= {N(s.z)}', OR), z=30, y=56, g=48)), ('Divide what is left', f'{{o:{N(s.z)}}} ÷ {{o:{s.y}}} = {{y:{s.a}}}. {{g:✓}}', s.box_(2))], f'The missing number is not {N(s.q_)}. It is only the <b>second</b> part.', f'“{N(s.z)} is left. {N(s.z)} divided by {s.y} is {s.a}.”'
+    def cards(s): return [('Fill the known part', f'{{o:{s.y}}} × {{b:{s.A}}} = {{b:{N(s.p)}}}.', s.box_(1)), ('Find what is left', f'{N(s.x)} {M} {{b:{N(s.p)}}} = {{o:{N(s.z)}}}.', lines((f'{N(s.x)} {M} {N(s.p)}', '#111'), (f'= {N(s.z)}', OR), z=30, y=56, g=48)), ('Divide what is left', f'{{o:{N(s.z)}}} ÷ {{o:{s.y}}} = {{y:{s.a}}}. {{g:✓}}', s.box_(2))], f'The missing number is not {N(s.q_)}. It is only the <b>second</b> part.', f'“{N(s.z)} is left. {N(s.z)} divided by {s.y} is {s.a}.”'
 
 
 # ------------------------------------------------------------------ divide by factors
@@ -191,14 +185,13 @@ class DF(Sh):
     def __init__(s, a, b, f): Sh.__init__(s, a, b); s.f, s.g = f, b // f; s.m = a // f
     def key(s): return ('Sp', s.x) if s.y < 10 else ('F', s.y, s.f)
     def ok(s): return s.r == 0 and s.f > 1 and s.g > 1 and s.f <= 10 and s.g <= 10 and s.f * s.g == s.y and s.q_ > 10 and (s.y % 10 == 0 or s.x % 10)
-    def how(s): return [f'Split {s.y}: {s.f} × [[{s.g}]]', f'First: {N(s.x)} ÷ {s.f} = [[{N(s.m)}]]', f'Then: {N(s.m)} ÷ {s.g} = [[{s.a}]]']
+    def how(s): return [f'Split the divisor: {s.y} = {s.f} × [[{s.g}]]', f'Divide by {s.f}: {N(s.x)} ÷ {s.f} = [[{N(s.m)}]]', f'Divide by {s.g}: {N(s.m)} ÷ {s.g} = [[{s.a}]]']
     def say(s): return f'{s.y} is {s.f} times {s.g}. / I divide by {s.f}. / Then I divide by {s.g}.', f'{s.e} = [{s.a}].'
     def cv(s): return ([f'Write {s.y} as {s.f} × {s.g} on cards.', f'Share {N(s.x)} into {s.f} equal parts.', f'Share 1 part into {s.g} equal parts.'], [f'Draw a bar for {N(s.x)}. Cut it into {s.f} parts.', f'Cut 1 part into {s.g} parts.', 'Write the size of 1 small part.'])
     def tools(s): return [TL('functionmachine', input=s.x, rules=[f'÷ {s.f}', f'÷ {s.g}'], output='?', answer=s.q_), TL('column', op='÷', a=s.x, b=s.y, layout='short' if s.y < 13 else 'long'), TL('areamodel', mode='divide', area=s.x, b=s.y, a='?', answer=s.q_)]
     def pic(s, two): return tx(110, 28, N(s.x), 26, BL) + arr(110, 34, 110, 54) + tx(146, 50, f'÷ {s.f}', 17, OR) + tx(110, 76, N(s.m) if two else '?', 26) + arr(110, 82, 110, 102) + tx(146, 98, f'÷ {s.g}', 17, OR) + (hl(68, 103, 84, 25) if two else '') + tx(110, 122, N(s.q_) if two else '?', 21)
     def figs(s): return s.pic(0), s.pic(1)
     def cards(s): return [('Split the divisor', f'{{o:{s.y}}} = {{o:{s.f}}} × {{o:{s.g}}}. This is a factor pair.', bond(110, 42, str(s.y), str(s.f), str(s.g), d=40, r=20, z=22)), (f'Divide by {s.f}', f'{{b:{N(s.x)}}} ÷ {{o:{s.f}}} = {N(s.m)}.', lines((f'{N(s.x)} ÷ {s.f}', BL), (f'= {N(s.m)}', '#111'), z=30, y=56, g=48)), (f'Divide by {s.g}', f'{N(s.m)} ÷ {{o:{s.g}}} = {{y:{N(s.q_)}}}. {{g:✓}}', s.pic(1))], f'Split with ×, not with +. {s.y} is {s.f} <b>×</b> {s.g}.', f'“Divide by {s.f}, then by {s.g}. The answer is {N(s.q_)}.”'
-    def solve(s): return [f'First: {N(s.x)} ÷ {s.f} = [[{N(s.m)}]]', f'Then: {N(s.m)} ÷ {s.g} = [[{s.a}]]']
     def wrong(s): return N(s.m), f'only divided by {s.f}'
 class Know(DF):
     """840 ÷ 2 = 420. What is 840 ÷ 4?"""
@@ -207,7 +200,7 @@ class Know(DF):
     def key(s): return 'K', s.y, s.f
     def ok(s): return DF.ok(s) and s.f < 10 and s.g < 6
     def fin(s): return f'{s.e} = {s.a}.'
-    def how(s): return [f'{s.y} is {s.f} × [[{s.g}]]', f'So divide {N(s.m)} by [[{s.g}]]', f'{N(s.m)} ÷ {s.g} = [[{s.a}]]']
+    def how(s): return [f'Look at the fact: {N(s.x)} ÷ {s.f} = {N(s.m)}', f'Look at {s.y}: it is {s.f} × [[{s.g}]]', f'Divide by {s.g}: {N(s.m)} ÷ {s.g} = [[{s.a}]]']
     def say(s): return f'I know {N(s.x)} divided by {s.f}. / {s.y} is {s.f} times {s.g}, / so I divide by {s.g} again.' if s.f == s.g else f'I know {N(s.x)} divided by {s.f}. / {s.y} is {s.f} times {s.g}, / so I divide by {s.g} too.', f'{s.e} = [{s.a}].'
     def cards(s): c, _, sy = DF.cards(s); return [('Look at the fact', f'{{b:{N(s.x)}}} ÷ {{o:{s.f}}} = {{b:{N(s.m)}}}. This is done for you.', s.pic(0).replace('>?<', f'>{N(s.m)}<', 1)), (f'Look at {s.y}', f'{{o:{s.y}}} = {{o:{s.f}}} × {{o:{s.g}}}. So divide by {{o:{s.g}}} too.', bond(110, 42, str(s.y), str(s.f), str(s.g), d=40, r=20, z=22)), (f'Divide by {s.g}', f'{N(s.m)} ÷ {{o:{s.g}}} = {{y:{N(s.q_)}}}. {{g:✓}}', s.pic(1))], f'The answer gets <b>smaller</b>. {s.y} groups are more than {s.f} groups.', f'“{s.y} is {s.f} times {s.g}. So I divide {N(s.m)} by {s.g}.”'
 
@@ -220,7 +213,7 @@ class One(St, Sh):
     def key(s): return 'O', s.x
     def ok(s): return s.r == 0 and s.y > 2 and s.c != s.y and s.q_ > 4 and s.c > 1 and s.c != s.q_
     def sum(s): return [f'{N(s.q_)} × {s.c} = ?', N(s.z), f'The answer is {s.a}.']
-    def how(s): return [f'Find 1: {N(s.x)} ÷ {s.y} = [[{N(s.q_)}]]', f'Find {s.c}: {N(s.q_)} × {s.c} = [[{N(s.z)}]]', f'Unit: [[{s.a}]]']
+    def how(s): return [f'Read and color: you know [[{s.y}]]', f'Find 1: {N(s.x)} ÷ {s.y} = [[{N(s.q_)}]]', f'Find {s.c}: {N(s.q_)} × {s.c} = [[{s.a}]]']
     def say(s): return f'I find 1 first. I divide by {s.y}. / Then I multiply by {s.c}.', f'{N(s.q_)} × {s.c} = [{N(s.z)}]. / The answer is [{s.a}].'
     def cv(s): return ([f'Draw {s.y} boxes. Share {N(s.x)} into them.', 'Look at 1 box.', f'Now make {s.c} boxes like it.'], [f'Draw a bar with {s.y} equal parts.', 'Find 1 part.', f'Draw {s.c} parts.'])
     def tools(s): return [TL('functionmachine', input=s.x, rules=[f'÷ {s.y}', f'× {s.c}'], output='?', answer=s.z), TL('barmodel', mode='equal', groups=s.c, each=s.q_, total='?', answer=s.z)] + [TL('areamodel', a=s.q_, b=s.c, split='place')] * (s.q_ > 10)
@@ -237,13 +230,13 @@ class MD(St, Sh):
     def key(s): return 'MD', s.g, s.y
     def ok(s): return s.g > 11 and s.g % 10 and s.y > 2
     def sum(s): return [f'{s.e} = ?', N(s.w), f'The answer is {s.a}.']
-    def how(s): return [f'Do I know the total? [[{"Yes" if s.d else "No"}]]', f'So I [[w|{"divide" if s.d else "multiply"}]]', f'{s.e} = [[{N(s.w)}]]', f'Unit: [[{s.a}]]']
+    def how(s): return [f'Look for the total: known? [[{"Yes" if s.d else "No"}]]', f'Choose × or ÷: [[{"÷" if s.d else "×"}]]', f'Work it out: {s.e} = [[{s.a}]]']
     def say(s): return ('I know the total. / I find 1 group or how many groups. / So I divide.' if s.d else 'I know the groups. / I do not know the total. / So I multiply.'), f'{s.e} = [{N(s.w)}]. / The answer is [{s.a}].'
     def cv(s): return (['Act it out with cards.', 'Is the total on a card?', 'Total known: divide. Total not known: multiply.'], ['Draw a bar with equal parts.', 'Write what you know. Write ? for what you do not know.', 'Choose × or ÷.'])
     def tools(s): return ([TL('column', op='÷', a=s.x, b=s.y, layout='short'), TL('barmodel', mode='share', total=s.x, groups=s.y, each='?', answer=s.g), TL('areamodel', mode='divide', area=s.x, b=s.y, a='?', answer=s.g)] if s.d else [TL('column', op='×', a=s.g, b=s.y, mode='steps'), TL('barmodel', mode='equal', groups=s.y, each=s.g, total='?', answer=s.x), TL('areamodel', a=s.g, b=s.y, split='place')])
     def pic(s, two): T_ = top(10, 210, 42, N(s.x) if s.d or two else '?', q=two and not s.d); return T_ + ''.join(rect(10 + 200 / 4 * i, 50, 50, 40, YE if two and s.d else LB, '...' if i == 2 else (N(s.g) if not s.d or two else '?'), '#111', 18) for i in range(4)) + tx(110, 116, f'{s.y} equal groups', 17, OR)
     def figs(s): return s.pic(0), s.pic(1)
-    def cards(s): return [('Find the total', ('The total is {b:' + N(s.x) + '}. You {y:know} it.' if s.d else 'The total is {r:?}. You do {y:not} know it.'), s.pic(0)), ('Choose × or ÷', 'Total known: {y:divide}. Total not known: {y:multiply}.', lines(('total known: ÷', '#111', *([1] if s.d else [])), ('total ?: ×', '#111', *([1] if not s.d else [])), z=24, y=56, g=48)), ('Work it out', f'{s.e} = {{y:{N(s.w)}}}. The answer is {{y:{s.a}}}. {{g:✓}}', s.pic(1))], 'Do not look only for a word. Ask: do I know the <b>total</b>?', f'“I {"know" if s.d else "do not know"} the total. So I {"divide" if s.d else "multiply"}.”'
+    def cards(s): return [('Look for the total', ('The total is {b:' + N(s.x) + '}. You {y:know} it.' if s.d else 'The total is {r:?}. You do {y:not} know it.'), s.pic(0)), ('Choose × or ÷', 'Total known: {y:divide}. Total not known: {y:multiply}.', lines(('total known: ÷', '#111', *([1] if s.d else [])), ('total ?: ×', '#111', *([1] if not s.d else [])), z=24, y=56, g=48)), ('Work it out', f'{s.e} = {{y:{N(s.w)}}}. The answer is {{y:{s.a}}}. {{g:✓}}', s.pic(1))], 'Do not look only for a word. Ask: do I know the <b>total</b>?', f'“I {"know" if s.d else "do not know"} the total. So I {"divide" if s.d else "multiply"}.”'
 MDS = [('A box has {a} pens. A shop has {b} boxes.', 'How many pens are there?', 'pens', '×'), ('{b} friends share QR {a}. Each friend gets the same.', 'How much does each friend get?', 'QR', '÷'), ('A bus holds {a} people. {b} buses are full.', 'How many people are there?', 'people', '×'), ('A farm puts {a} eggs in {b} equal boxes.', 'How many eggs are in each box?', 'eggs', '÷'),
        ('A book costs QR {a}. A class buys {b} books.', 'How much does the class pay?', 'QR', '×'), ('A teacher puts {a} pencils in {b} equal packs.', 'How many pencils are in each pack?', 'pencils', '÷'), ('A hall has {a} chairs in {b} equal rows.', 'How many chairs are in each row?', 'chairs', '÷')]
 

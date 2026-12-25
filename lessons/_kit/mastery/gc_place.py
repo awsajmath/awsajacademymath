@@ -31,10 +31,11 @@ class Make(Num):
     title = 'Write the number'; fix = 'Write 0 in an empty place.'
     def text(s): return f'Write the number: {s.e}.'
     def sq(s): return ' + '.join(str(d * 10 ** e) for e, d in bits(s.n)) + ' = ?'
-    def solve(s): return f'Write the number: [[{s.a}]]'
+    def solve(s): return f'Solve it yourself: [[{s.a}]]'
     def show(s): return s.e
     def Z(s): return [e for e, d in digs(s.n) if not d]
-    def how(s): return ['Is a place empty? [[' + ('Yes, the ' + ' and '.join(pn(e) for e in s.Z()) if s.Z() else 'No') + ']]', f'How many digits? [[{len(str(s.n))}]]', f'Write: [[{s.a}]]']
+    def how(s): return [f'Draw the places: draw [[{len(str(s.n))}]]', f'Put the digits in: [[{len(str(s.n))}]] digits' if len(str(s.n)) > 5 else 'Put the digits in: any empty? [[' + ('Yes, the ' + ' and '.join(pn(e) for e in s.Z()) if s.Z() else 'No') + ']]', f'Write the number: [[{s.a}]]']
+    def drawn(s): return row(s.n, 50, 50, blank=range(9))
     def say(s): return 'I put each digit in its place. / I write 0 in an empty place.'
     def tools(s): return [pv(s.n), pw('?', [d * 10 ** e for e, d in bits(s.n)], s.n), dict(k='base10', a=s.n) if s.n < 1000 else cards(s.n)]
     def figs(s): return row(s.n, 46, 50, blank=range(9)), row(s.n, 46, 50, {e: RE if e in s.Z() else BL for e in range(7)}, s.Z())
@@ -44,7 +45,7 @@ class Make(Num):
     def cards(s):
         Z = s.Z(); w = s.wrong()[0]
         return [('Draw the places', f'The first part is {pn(len(str(s.n)) - 1)}, so draw {{y:{len(str(s.n))} places}}.', row(s.n, 50, 50, blank=range(9))), ('Put the digits in', 'Each {b:digit} goes under its name.', row(s.n, 50, 50, {e: BL for e in range(7)}, blank=Z)),
-                ('Fill the empty places', f'No {" and no ".join(pn(e) for e in Z)}: write {{r:0}}. The number is {{y:{s.a}}}. {{g:✓}}', row(s.n, 24, 46, {e: RE if e in Z else BL for e in range(7)}, Z) + big(s.a, 124, 32))], f'It is <b>not</b> {w}. Keep the {pn(Z[0])} place.', f'“No {pn(Z[0])}, so I write 0.”'
+                ('Write the number', f'No {" and no ".join(pn(e) for e in Z)}: write {{r:0}}. The number is {{y:{s.a}}}. {{g:✓}}', row(s.n, 24, 46, {e: RE if e in Z else BL for e in range(7)}, Z) + big(s.a, 124, 32))], f'It is <b>not</b> {w}. Keep the {pn(Z[0])} place.', f'“There are no {pn(Z[0])}, so I write 0.”'
 
 
 class Many(Num):
@@ -56,11 +57,11 @@ class Many(Num):
     def fill(s, v): L = [f'{v if e == s.p else d} {pn(e, d)}' for e, d in bits(s.n)]; return f'{c(s.n)} = ' + ', '.join(L[:-1]) + ' and ' + L[-1]
     def text(s): return s.fill('___')
     def sq(s): return f'How many {pn(s.p)} are in the {pn(s.p)} place of {c(s.n)}?'
-    def how(s): return [f'Find the {pn(s.p)} place: count [[{s.p + 1}]] from the right', f'Read the digit: [[{s.d}]]', f'It is worth [[{val(s.p, s.d)}]]']
+    def how(s): return [f'Put the digits in places: {s.e}', f'Find the place: count [[{s.p + 1}]] from the right', f'Read the digit: [[{s.d}]]']
     def say(s): return 'I put each digit in its place. / I read the place.'
     def tools(s): return [pv(s.n), dict(k='base10', a=s.n) if s.n < 1000 else cards(s.n)]
     def figs(s): return row(s.n, 46, 50), row(s.n, 28, 48, {s.p: BL}, (s.p,)) + tx(110, 112, f'{s.d} {pn(s.p, s.d)}', 22, BL)
-    def cards(s): return [('Put the digits in places', f'{c(s.n)} has {len(str(s.n))} digits. Write one in each place.', row(s.n, 50, 50)), (f'Find the {pn(s.p)}', f'Look under {{y:{SH[s.p]}}}.', row(s.n, 50, 50, {s.p: BL}, (s.p,))), ('Read the digit', f'There are {{b:{s.d} {pn(s.p, s.d)}}}. {{g:✓}}', row(s.n, 24, 46, {s.p: BL}, (s.p,)) + tx(110, 122, f'{s.d} {pn(s.p, s.d)} = {val(s.p, s.d)}', 21, BL))], f'Count the places from the <b>right</b>. The ones are the last digit.', f'“The {s.d} is in the {pn(s.p)} place.”'
+    def cards(s): return [('Put the digits in places', f'{c(s.n)} has {len(str(s.n))} digits. Write one in each place.', row(s.n, 50, 50)), ('Find the place', f'Look for the {pn(s.p)}. Look under {{y:{SH[s.p]}}}.', row(s.n, 50, 50, {s.p: BL}, (s.p,))), ('Read the digit', f'There are {{b:{s.d} {pn(s.p, s.d)}}}. {{g:✓}}', row(s.n, 24, 46, {s.p: BL}, (s.p,)) + tx(110, 122, f'{s.d} {pn(s.p, s.d)} = {val(s.p, s.d)}', 21, BL))], f'Count the places from the <b>right</b>. The ones are the last digit.', f'“The {s.d} is in the {pn(s.p)} place.”'
 
 
 class Val(Num):
@@ -74,7 +75,7 @@ class Val(Num):
     def fin(s): return cap(s.fill(s.a))
     def right_(s): return f'The number is {s.a}'
     def show(s): return f'the {s.d} in {c(s.n)}'
-    def how(s): return [f'Place of the {s.d}: [[{pn(s.p)}]]', f'Say it: [[{s.d} {pn(s.p, s.d)}]]', f'Write: [[{s.a}]]']
+    def how(s): return [f'Put the digits in places: {c(s.n)}', f'Name the place: [[{s.d} {pn(s.p, s.d)}]]', f'Write the value: [[{s.a}]]']
     def say(s): return 'I put each digit in its place. / I read the name of the place.'
     def tools(s): return [pv(s.n), pw(s.n, [d * 10 ** e if e != s.p else '?' for e, d in bits(s.n)], s.d * 10 ** s.p), cards(s.n)]
     def figs(s): return row(s.n, 46, 50), row(s.n, 28, 48, {s.p: BL}, (s.p,)) + tx(110, 114, f'{s.d} {pn(s.p, s.d)} = {s.a}', 18, BL)
@@ -91,9 +92,7 @@ class Exp(Num):
     def sq(s): return s.text()
     def Z(s): return [e for e, d in digs(s.n) if not d]
     def how(s):
-        L = [f'{d} {pn(e, d)} = [[{val(e, d)}]]' for e, d in bits(s.n)]
-        if len(L) > 3: L = [', '.join(x.split(' = ')[0] for x in L[:2]) + ': ' + ' and '.join('[[' + x.split('[[')[1] for x in L[:2]), ', '.join(x.split(' = ')[0] for x in L[2:]) + ': ' + ' and '.join('[[' + x.split('[[')[1] for x in L[2:])] if len(L) == 4 else [f'How many parts? One for each digit that is not 0: [[{len(L)}]]', f'First part: {L[0]}', f'Next part: {L[1]}']
-        return L + [f'Write: [[{s.a}]]']
+        B = bits(s.n); return ['Read each place: [[w|' + (say_parts(s.n) if len(B) < 4 else ', '.join(f'{d} {SH[e]}' for e, d in B)) + ']]', 'Write each value: [[w|' + ' and '.join(val(e, d) for e, d in B) + ']]', f'Add the values: [[w|{s.a}]]']
     def say(s): return 'Each digit has its own value. / I add the values.'
     def tools(s): return [pv(s.n), pw(s.n, [d * 10 ** e for e, d in bits(s.n)], s.n), dict(k='base10', a=s.n) if s.n < 1000 else cards(s.n)]
     def two(s, y, k=1):
@@ -108,7 +107,7 @@ class Exp(Num):
     def cards(s):
         B = bits(s.n); h = min(33, 118 / len(B)); Z = s.Z(); C = {e: COL[e] for e in range(7)}
         return [('Read each place', 'Name the place of every digit.', row(s.n, 50, 50, C)), ('Write each value', 'One value for each digit.' + (' {y:0 has no part.}' if Z else ''), ''.join(tx(112, round(6 + h * (i + .72), 1), f'{d} {pn(e, d)}', 14 if len(B) < 6 and e < 4 else 11.5, COL[e], 'end') + tx(122, round(6 + h * (i + .72), 1), '=', 15) + tx(172, round(6 + h * (i + .72), 1), val(e, d), 18, COL[e]) for i, (e, d) in enumerate(B))),
-                ('Add the values', 'Put {r:+} between the values. {g:✓}', big(c(s.n), 40, 30) + tx(110, 70, '=', 24) + s.two(100))], f'Do not forget the 0 in {c(s.n)}. There is no {pn(Z[0])} part.' if Z else f'The first {B[0][1]} is <b>not</b> worth {B[0][1]}. It is {val(*B[0])}.', '“' + ', '.join(f'{d} {pn(e, d)}' for e, d in B) + '.”'
+                ('Add the values', 'Put {r:+} between the values. This is the expanded form. {g:✓}', big(c(s.n), 40, 30) + tx(110, 70, '=', 24) + s.two(100))], f'Do not forget the 0 in {c(s.n)}. There is no {pn(Z[0])} part.' if Z else f'The first {B[0][1]} is <b>not</b> worth {B[0][1]}. It is {val(*B[0])}.', f'“{c(s.n)} is ' + ', '.join(f'{d} {pn(e, d)}' for e, d in B[:-1]) + f' and {B[-1][1]} {pn(*B[-1])}.”'
     def wrong(s):
         B = bits(s.n); z = s.Z(); i = next((i for i in range(1, len(B)) if any(q > B[i][0] for q in z)), 1); e, d = B[i]
         return ' + '.join(val(f + (1 if i == j else 0), q) for j, (f, q) in enumerate(B)), f'did not write {d} {pn(e, d)}'
@@ -124,11 +123,11 @@ class Gap(Num):
     def show(s): return s.fill('?')
     def rest(s): return s.n - s.d * 10 ** s.p
     def sq(s): return f'{s.n} − {s.rest()} = ?'
-    def how(s): return [f'Which place is missing? [[{pn(s.p)}]]', f'Digit in that place: [[{s.d}]]', f'Its value: [[{s.a}]]']
+    def how(s): return ['Match the parts and the digits.', f'Find the empty one: the [[{pn(s.p)}]]', f'Write its value: [[{s.a}]]']
     def say(s): return 'I check each place. / One place has no part yet.'
     def tools(s): return [pw(s.n, [d * 10 ** e if e != s.p else '?' for e, d in bits(s.n)], s.d * 10 ** s.p), pv(s.n), cards(s.n)]
     def figs(s): return row(s.n, 46, 50), row(s.n, 28, 48, {s.p: BL}, (s.p,)) + tx(110, 114, f'{s.d} {pn(s.p, s.d)} = {s.a}', 18, BL)
-    def cards(s): return [('Match the parts', 'Point to each part and its {o:digit}.', row(s.n, 50, 50, {e: OR for e, d in bits(s.n) if e != s.p})), ('Find the empty one', f'The {{y:{pn(s.p)}}} have no part. The digit is {{b:{s.d}}}.', row(s.n, 50, 50, {s.p: BL} | {e: OR for e, d in bits(s.n) if e != s.p}, (s.p,))), ('Write its value', f'{s.d} {pn(s.p, s.d)} is {{y:{s.a}}}. {{g:✓}}', tx(110, 50, f'{s.d} {pn(s.p, s.d)}', 22, BL) + arr(110, 60, 110, 84) + big(s.a, 120, 34, BL))], f'Do not write only {s.d}. The {s.d} is worth {s.a}.', f'“The {pn(s.p)} are missing. {s.d} {pn(s.p, s.d)} is {s.a}.”'
+    def cards(s): return [('Match the parts', 'Match each part with its {o:digit}. Color the digit.', row(s.n, 50, 50, {e: OR for e, d in bits(s.n) if e != s.p})), ('Find the empty one', f'The {{y:{pn(s.p)}}} have no part. The digit is {{b:{s.d}}}.', row(s.n, 50, 50, {s.p: BL} | {e: OR for e, d in bits(s.n) if e != s.p}, (s.p,))), ('Write its value', f'{s.d} {pn(s.p, s.d)} is {{y:{s.a}}}. {{g:✓}}', tx(110, 50, f'{s.d} {pn(s.p, s.d)}', 22, BL) + arr(110, 60, 110, 84) + big(s.a, 120, 34, BL))], f'Do not write only {s.d}. The {s.d} is worth {s.a}.', f'“The {pn(s.p)} are missing. {s.d} {pn(s.p, s.d)} is {s.a}.”'
     def wrong(s): return (val(s.p - 1, s.d), f'did not see that the {s.d} is in the {pn(s.p)} place') if s.p else (val(1, s.d), f'did not see that the {s.d} is in the ones place')
 
 
@@ -140,7 +139,7 @@ class Add(Num):
     def text(s): return brk(s.e + ' =')
     def sq(s): return s.e + ' = ?'
     def Z(s): return [e for e, d in digs(s.n) if not d]
-    def how(s): b = max(s.L); return [f'Biggest part: [[{c(b)}]]', 'Is a place empty? [[' + ('Yes, the ' + ' and '.join(pn(e) for e in s.Z()) if s.Z() else 'No') + ']]', f'Add the parts: [[{s.a}]]']
+    def how(s): b = max(s.L); return [f'Start with the biggest: [[{c(b)}]]', 'Put them in places: any empty? [[' + ('Yes, the ' + ' and '.join(pn(e) for e in s.Z()) if s.Z() else 'No') + ']]', f'Write the number: [[{s.a}]]']
     def say(s): return 'I start with the biggest part. / I put each part in its place.'
     def tools(s): return [pw('?', s.L, s.n), pv(s.n), dict(k='base10', a=s.n) if s.n < 1000 else cards(s.n)]
     def figs(s): return row(s.n, 46, 50, blank=range(9)), row(s.n, 28, 48, {e: RE if e in s.Z() else COL[e] for e in range(7)}, s.Z()) + big(s.a, 120, 26)
@@ -162,7 +161,7 @@ class Flex(K):
     def text(s): return s.fill('___')
     def show(s): return s.fill('?')
     def sq(s): return f'{s.n} − {s.k} = ?'
-    def how(s): return ([f'Add the parts we know: {" + ".join(map(c, s.o))} = [[{c(s.k)}]]'] if len(s.o) > 1 else [f'The part we know: [[{c(s.k)}]]']) + [f'Subtract: {s.e} {M} {c(s.k)} = [[{s.a}]]', f'Check: {s.a} + {c(s.k)} = [[{s.e}]]']
+    def how(s): return ([f'Look at the parts: {" + ".join(map(c, s.o))} = [[{c(s.k)}]]'] if len(s.o) > 1 else [f'Look at the parts: we know [[{c(s.k)}]]']) + [f'Subtract what we know: {s.e} {M} {c(s.k)} = [[{s.a}]]', f'Add to check: {s.a} + {c(s.k)} = [[{s.e}]]']
     def say(s): return 'I can split a number in many ways. / The parts must add to the whole.'
     def cv(s): return ([f'Make {s.e} with base ten blocks.', f'Move {c(s.k)} away.', 'Count the blocks that are left. Exchange if you need to.'], [f'Draw a part-whole model with {s.e} on top.', f'Write {" and ".join(map(c, s.o))} in the parts.', 'Find the part that is left.'])
     def tools(s): return [pw(s.n, [x if j != s.i else '?' for j, x in enumerate(s.L)], s.v), bar('-', s.n, s.k), col('-', s.n, s.k)]
@@ -173,7 +172,7 @@ class Flex(K):
         for j, x in enumerate(X): w = 33 if N < 4 else 25; o += f'<rect x="{x - w}" y="80" width="{2 * w}" height="34" rx="10" fill="{YE if j == s.i else LO}" stroke="#222" stroke-width="1.6"/>' + tx(x, 103, '?' if q and j == s.i else c(s.L[j]), z + 3 if q and j == s.i else z, '#111' if j == s.i else OR)
         return o
     def figs(s): return s.pic(True), s.pic(False)
-    def cards(s): return [('Look at the parts', 'The {y:whole} is on top. One part is missing.', s.pic(True)), ('Subtract what we know', f'We know {{o:{c(s.k)}}}. {s.e} {M} {{o:{c(s.k)}}} = {{y:{s.a}}}.', lines((s.e, '#111'), (f'{M} {c(s.k)}', OR), (s.a, BL, 1), z=26, y=38, g=42)), ('Add to check', f'All the parts make {{b:{s.e}}}. {{g:✓}}', s.pic(False))], 'The parts can be bigger than one digit. They must still add to the whole.', f'“I took {c(s.k)}. {s.a} is left.”'
+    def cards(s): return [('Look at the parts', 'One part is {y:missing}. The parts we know: ' + ' + '.join(map(c, s.o)) + (f' = {{o:{c(s.k)}}}.' if len(s.o) > 1 else '.'), s.pic(True)), ('Subtract what we know', f'{s.e} {M} {{o:{c(s.k)}}} = {{y:{s.a}}}.', lines((s.e, '#111'), (f'{M} {c(s.k)}', OR), (s.a, BL, 1), z=26, y=38, g=42)), ('Add to check', f'All the parts make {{b:{s.e}}}. {{g:✓}}', s.pic(False))], f'Do not look only at the digits. All the parts must add to {s.e}.', f'“{s.e} take away {c(s.k)} is {s.a}.”'
     def wrong(s): d = s.v; e = len(str(d)) - 1; return c(d - 10 ** e) if d - 10 ** e > 0 else c(d * 10), 'lost 1 ' + pn(e, 1)
 
 
@@ -187,12 +186,12 @@ class Units(K):
     def text(s): return s.fill('___')
     def show(s): return s.fill('?')
     def sq(s): return f'{s.n} ÷ {s.t} = ?'
-    def how(s): h, l = divmod(s.k, 10); u_ = 10 ** (s.p + 1); return [f'{c(h * u_)} = [[{h * 10}]] {pn(s.p)}', f'{c(l * s.t)} = [[{l}]] {pn(s.p, l)}', f'Add: {h * 10} + {l} = [[{s.k}]] {pn(s.p)}']
+    def how(s): h, l = divmod(s.k, 10); u_ = 10 ** (s.p + 1); return [f'Split the number: {c(h * u_)} + [[{c(l * s.t)}]]', f'Change both parts: [[{h * 10}]] and [[{l}]] {pn(s.p)}', f'Add: {h * 10} + {l} = [[{s.k}]] {pn(s.p)}']
     def say(s): return f'10 {pn(s.p)} make 1 {pn(s.p + 1, 1)}. / I count all the {pn(s.p)}.'
     def cv(s): return ([f'Make {s.e} with base ten blocks.', f'Exchange each {pn(s.p + 1, 1)} for 10 {pn(s.p)}.', f'Count the {pn(s.p)}.'], ['Draw a place value chart.', f'Write {s.e}.', f'Cover the places after the {pn(s.p)}. Read what is left.'])
     def tools(s): return [pv(s.n), dict(k='barmodel', mode='group', total=s.n, each=s.t, groups='?', answer=s.k), dict(k='pvslide', n=str(s.n), op='÷', by=s.t)]
     def figs(s): return row(s.n, 46, 50), row(s.n, 28, 48, {e: BL if e >= s.p else '#999' for e in range(7)}, range(s.p, 7) if len(str(s.n)) > 6 else [e for e, _ in digs(s.n) if e >= s.p]) + tx(110, 114, f'{c(s.k)} {pn(s.p)}', 21, BL)
-    def cards(s): h, l = divmod(s.k, 10); u_ = 10 ** (s.p + 1); return [('Split the number', f'{s.e} is {{b:{c(h * u_)}}} and {{o:{c(l * s.t)}}}.', bond(110, 36, s.e, c(h * u_), c(l * s.t), d=48, r=29, z=17)), (f'Change to {pn(s.p)}', f'10 {pn(s.p)} make 1 {pn(s.p + 1, 1)}. So {{b:{c(h * u_)}}} is {{b:{h * 10} {pn(s.p)}}}.', lines((f'{c(h * u_)} = {h * 10} {pn(s.p)}', BL), (f'{c(l * s.t)} = {l} {pn(s.p, l)}', OR), z=22, y=54, g=48)), ('Add', f'{{b:{h * 10}}} + {{o:{l}}} = {{y:{s.k} {pn(s.p)}}}. {{g:✓}}', s.figs()[1])], f'It is <b>not</b> {l} {pn(s.p)}. The {pn(s.p + 1)} have {pn(s.p)} in them too.', f'“{s.k} {pn(s.p)} is {s.e}.”'
+    def cards(s): h, l = divmod(s.k, 10); u_ = 10 ** (s.p + 1); return [('Split the number', f'{s.e} is {{b:{c(h * u_)}}} and {{o:{c(l * s.t)}}}.', bond(110, 36, s.e, c(h * u_), c(l * s.t), d=48, r=29, z=17)), ('Change both parts', f'10 {pn(s.p)} make 1 {pn(s.p + 1, 1)}. So {{b:{c(h * u_)}}} is {{b:{h * 10}}}, and {{o:{c(l * s.t)}}} is {{o:{l}}}.', lines((f'{c(h * u_)} = {h * 10} {pn(s.p)}', BL), (f'{c(l * s.t)} = {l} {pn(s.p, l)}', OR), z=22, y=54, g=48)), ('Add', f'{{b:{h * 10}}} + {{o:{l}}} = {{y:{s.k} {pn(s.p)}}}. {{g:✓}}', s.figs()[1])], f'It is <b>not</b> {l} {pn(s.p)}. The {pn(s.p + 1)} have {pn(s.p)} in them too.', f'“{s.k} {pn(s.p)} is {s.e}.”'
     def wrong(s): return str(s.k % 10), f'did not count the {pn(s.p)} in the {pn(s.p + 1)}'
 
 
@@ -204,9 +203,9 @@ class Tot(Units):
     def fill(s, v): return f'{s.e} = {v}'
     def text(s): return s.e + ' = ___'
     def sq(s): return f'{s.k} × {s.t} = ?'
-    def how(s): h, l = divmod(s.k, 10); u_ = 10 ** (s.p + 1); return [f'10 {pn(s.p)} = 1 [[{pn(s.p + 1, 1)}]]', *([f'{h * 10} {pn(s.p)} = [[{c(h * u_)}]]', f'Add {l} more {pn(s.p, l)}: [[{s.a}]]'] if l else [f'{s.k} {pn(s.p)} = [[{h}]] {pn(s.p + 1, h)}', f'Write: [[{s.a}]]'])]
+    def how(s): h, l = divmod(s.k, 10); u_ = 10 ** (s.p + 1); return [f'Think of 10: 10 {pn(s.p)} is 1 [[{pn(s.p + 1, 1)}]]', f'Change them: {s.k} {pn(s.p)} = [[{h}]] {pn(s.p + 1, h)}' + (f' and [[{l}]] {pn(s.p, l)}' if l else ''), f'Write the number: [[{s.a}]]']
     def tools(s): return [pv(s.n), dict(k='pvslide', n=str(s.k), op='×', by=s.t), dict(k='barmodel', mode='equal', groups=s.k, each=s.t, total='?', answer=s.n)]
-    def cards(s): h, l = divmod(s.k, 10); u_ = 10 ** (s.p + 1); N = pn(s.p); return [(f'Make groups of 10', f'{{y:10 {N}}} make {{b:1 {pn(s.p + 1, 1)}}}.', ''.join(rect(20 + 18 * i, 18, 40, 40, LB) for i in range(10)) + top(20, 200, 36, f'1 {pn(s.p + 1, 1)}', 17, BL) + tx(110, 108, f'10 {N}', 19)), ('Change them', f'{{b:{h * 10} {N}}} is {{b:{c(h * u_)}}}.' + (f' {l} more is {{o:{c(l * s.t)}}}.' if l else ''), lines((f'{h * 10} {N} = {c(h * u_)}', BL), *([(f'{l} {pn(s.p, l)} = {c(l * s.t)}', OR)] if l else []), z=20, y=58 if l else 78, g=48)), ('Write the number', f'{s.e} = {{y:{s.a}}}. {{g:✓}}', row(s.n, 34, 50, {e: BL for e in range(s.p, 7)}) + tx(110, 116, s.a, 26))], f'{s.e} is <b>not</b> {c(s.wrong_())}. Look at the unit.', f'“10 {N} make 1 {pn(s.p + 1, 1)}. {s.e} is {s.a}.”'
+    def cards(s): h, l = divmod(s.k, 10); u_ = 10 ** (s.p + 1); N = pn(s.p); return [('Think of 10', f'{{y:10 {N}}} make {{b:1 {pn(s.p + 1, 1)}}}.', ''.join(rect(20 + 18 * i, 18, 40, 40, LB) for i in range(10)) + top(20, 200, 36, f'1 {pn(s.p + 1, 1)}', 17, BL) + tx(110, 108, f'10 {N}', 19)), ('Change them', f'{{b:{h * 10} {N}}} is {h} {pn(s.p + 1, h)}: {{b:{c(h * u_)}}}.' + (f' {l} more is {{o:{c(l * s.t)}}}.' if l else ''), lines((f'{h * 10} {N} = {c(h * u_)}', BL), *([(f'{l} {pn(s.p, l)} = {c(l * s.t)}', OR)] if l else []), z=20, y=58 if l else 78, g=48)), ('Write the number', f'{s.e} = {{y:{s.a}}}. ' + ('' if l else f'The other way: {s.a} = {s.e}. ') + '{g:✓}', row(s.n, 34, 50, {e: BL for e in range(s.p, 7)}) + tx(110, 116, s.a, 26))], f'{s.e} is <b>not</b> {c(s.wrong_())}. Look at the unit.', f'“10 {N} make 1 {pn(s.p + 1, 1)}. {s.e} is {s.a}.”'
     def wrong_(s): return s.n // 10 if s.p > 1 or s.n % 100 == 0 else s.n * 10
     def wrong(s): w = s.wrong_(); return c(w), f'wrote {s.k} {pn(len(str(w // s.k)) - 1)}, not {s.k} {pn(s.p)}'
     def figs(s): return row(s.n, 46, 50, blank=range(9)), Units.figs(s)[1]
@@ -216,7 +215,7 @@ class Ten(Units):
     """7,000 = ___ hundreds"""
     title = 'Hundreds in a thousand'
     def ok(s): return s.k % 10 == 0 and s.p
-    def how(s): h = s.k // 10; N = pn(s.p); return [f'1 {pn(s.p + 1, 1)} = [[10]] {N}', f'{h} {pn(s.p + 1, h)}: {h} × 10 = [[{s.k}]] {N}', f'Check: {s.k} {N} = [[{s.e}]]']
+    def how(s): h = s.k // 10; N = pn(s.p); return [f'Think of 10: 1 {pn(s.p + 1, 1)} = [[10]] {N}', f'Change them: {h} × 10 = [[{s.k}]] {N}', f'Check: {s.k} {N} = [[{s.e}]]']
     def wrong(s): return str(s.k // 10), f'counted the {pn(s.p + 1)}, not the {pn(s.p)}'
 
 
@@ -232,7 +231,7 @@ class More(K):
     def right_(s): return f'The number is {s.a}'
     def sq(s): return f'{s.n} {s.S} {s.t} = ?'
     def r2(s): return s.r // s.t
-    def how(s): return [f'Look at the [[{pn(s.p)}]] place', f'{c(s.q_)} {pn(s.p, s.q_)} {s.S} 1 = [[{c(s.r2())}]]', f'Write: [[{s.a}]]']
+    def how(s): return [f'Find the place: the [[{pn(s.p)}]]', f'Count 1 {s.w}: {c(s.q_)} {pn(s.p, s.q_)} {s.S} 1 = [[{c(s.r2())}]]', f'Write the number: [[{s.a}]]']
     def say(s): return f'{cap(s.w)} means I {"add" if s.up else "take away"} {c(s.t)}. / I look at the {pn(s.p)}.'
     def cv(s): return ([f'Make {c(s.n)} with place value counters.', f'{"Add" if s.up else "Take away"} 1 counter of {c(s.t)}.' + (' Exchange if you need to.' if s.cross() else ''), 'Read the new number.'], ['Draw a place value chart.', f'Write {c(s.n)}.', f'Change the {pn(s.p)}.'])
     def tools(s): o = '+' if s.up else '-'; return [pv(s.n), jump(o, s.n, s.t), col(o, s.n, s.t)]
@@ -266,8 +265,8 @@ class Cmp(K):
     def fill(s, v): return v
     def sq(s): return f'Compare {s.e}.'
     def how(s):
-        if len(str(s.A)) != len(str(s.B)): return [f'{c(s.A)} has [[{len(str(s.A))}]] digits', f'{c(s.B)} has [[{len(str(s.B))}]] digits', f'Write: {c(s.A)} [[{s.S}]] {c(s.B)}']
-        return [f'First different place: [[{pn(s.p)}]]', f'{cap(pn(s.p))}: {dg(s.A, s.p)} [[{s.S}]] {dg(s.B, s.p)}', f'Write: {c(s.A)} [[{s.S}]] {c(s.B)}']
+        if len(str(s.A)) != len(str(s.B)): return [f'Line up the places: {c(s.A)} and {c(s.B)}', f'Find the different place: only {c(max(s.A, s.B))} has [[{pn(s.p)}]]', f'Write the sign: {c(s.A)} [[{s.S}]] {c(s.B)}']
+        return [f'Line up the places: {c(s.A)} and {c(s.B)}', f'Find the different place: the [[{pn(s.p)}]]', f'Write the sign: {c(s.A)} [[{s.S}]] {c(s.B)}']
     def say(s): return 'I start from the left. / I find the first different place.'
     def cv(s): return ccv([s.A, s.B])
     def tools(s): return ctools([s.A, s.B])
@@ -285,13 +284,13 @@ class Ord(K):
     def text(s): return f'Put in order, {s.w} first: {s.e}'
     def fill(s, v): return f'In order: {v}'
     def sq(s): return f'Order from {"smallest to greatest" if s.up else "greatest to smallest"}: {s.e}.'
-    def how(s): return [f'{cap(s.w)} number: [[{c(s.R[0])}]]', f'Next number: [[{c(s.R[1])}]]', f'Write: [[{s.a}]]']
+    def how(s): return ['Line up the places: ones under ones', f'Number them: 1 is [[{c(s.R[0])}]], 2 is [[{c(s.R[1])}]]', f'Write them in order: [[{s.a}]]']
     def say(s): return 'I line up the places. / I start from the left.'
     def cv(s): return ccv(s.L)
     def tools(s): return ctools(s.L)
     def out(s): C = dict(zip(s.L, (BL, OR, GR, RE))); g = 114 / len(s.R); return ''.join(tx(118, round(10 + g * (i + .75), 1), c(x), round(min(27, g * .8), 1), C[x]) + tx(44, round(10 + g * (i + .75), 1), f'{i + 1}.', 18, RE) for i, x in enumerate(s.R))
     def figs(s): return stack(s.L), s.out()
-    def cards(s): return [('Line up the places', 'Write the numbers one under the other. {y:Ones under ones}.', stack(s.L)), ('Number them', f'Start from the left. Write {{r:1}} on the {{y:{s.w}}}, then {{r:2}}, then {{r:3}}.', stack(s.L, rank=[s.R.index(x) + 1 for x in s.L])), ('Write them in order', f'{cap(s.w)} first: {{y:{c(s.R[0])}}}. {{g:✓}}', s.out())], 'Read the question. Is it {y:smallest} first or {y:greatest} first?', f'“{cap(s.w)} first. 1, 2, 3.”'
+    def cards(s): return [('Line up the places', 'Write the numbers one under the other. {y:Ones under ones}.', stack(s.L)), ('Number them', f'Start from the left. Write {{r:1}} on the {{y:{s.w}}}, then {{r:2}}, then {{r:3}}.', stack(s.L, rank=[s.R.index(x) + 1 for x in s.L])), ('Write them in order', f'Start with the {s.w}: {{y:{c(s.R[0])}}}. {{g:✓}}', s.out())], 'Read the question. Is it {y:smallest} first or {y:greatest} first?', f'“The {s.w} number is {c(s.R[0])}. It comes first.”'
 
 
 CS = [('{A} walks {a} steps. {B} walks {b} steps.', 'Who walks more?', 1), ('{A} saves QR {a}. {B} saves QR {b}.', 'Who saves less?', 0), ('{A} has {a} points in a game. {B} has {b} points.', 'Who has more points?', 1), ('{A} runs {a} m. {B} runs {b} m.', 'Who runs a shorter way?', 0),
@@ -303,7 +302,7 @@ class Who(Cmp):
     def __init__(s, a, b, t, who): Cmp.__init__(s, a, b); s.t, s.who = t, who; s.cmp_ = s.a; s.w = who[0] if (a > b) == bool(t[2]) else who[1]; s.a = f'{s.w}. {s.cmp_}'
     def words(s, k): A, B = (f'{{{x}:{c(v)}}}' if k else c(v) for x, v in (('b', s.A), ('o', s.B))); t = s.t[0].replace('{A}', s.who[0]).replace('{B}', s.who[1]).replace('{a}', A).replace('{b}', B); return t + ' ' + ('{y:' + s.t[1] + '}' if k else s.t[1])
     def show(s): return s.words(True)
-    def how(s): return ['Read and color.', f'Compare: {c(s.A)} [[{s.S}]] {c(s.B)}', f'Answer: [[{s.w}]]']
+    def how(s): return ['Read and color: 2 numbers', f'Compare: {c(s.A)} [[{s.S}]] {c(s.B)}', f'Answer the question: [[{s.w}]]']
     def sa(s): return s.cmp_
     def cards(s): return [('Read and color', 'Color the {b:first number} and the {o:second number}. Line up the places.', stack([s.A, s.B])), ('Compare', f'Look at the {{y:{pn(s.p)}}}. That is the first different place.', s.sign()), ('Answer the question', f'The question asks for the {{y:{"bigger" if s.t[2] else "smaller"}}} number. {{g:✓}}', big(('' if len(s.w) > 1 else s.t[0].split()[0] + ' ') + s.w, 80, 34, lit=True))], 'Do not write only a number. The question asks <b>' + ('who' if s.t[1][:3] == 'Who' else 'which') + '</b>.', f'“{c(s.A)} is {s.l} than {c(s.B)}. The answer is {s.w}.”'
 def wprob(s, done=0, pic=False):
@@ -323,7 +322,7 @@ class Words(Num):
     def ok(s): return s.T and s.O
     def text(s): return f'Write {s.e} in words.'
     def sq(s): return s.text()
-    def how(s): return [f'Before the comma, {s.T}: [[w|{w3(s.T)} thousand]]', f'After the comma, {s.O:03d}: [[w|{w3(s.O)}]]', 'Put a comma between them.']
+    def how(s): return [f'Cut at the comma: {s.T} and [[{s.O:03d}]]', f'Read the thousands: [[w|{w3(s.T)} thousand]]', f'Read the rest: [[w|{w3(s.O)}]]']
     def say(s): return 'I read the thousands first. / Then I read the rest.'
     def tools(s): return [pv(s.n), cards(s.n)]
     def spl(s, q=False): return big(s.e, 46, 38).replace(f'>{s.e}<', f'><tspan fill="{BL}">{s.T}</tspan>,<tspan fill="{OR}">{s.O:03d}</tspan><') + ('' if q else ''.join(tx(110, y, t, round(min(17, 212 / len(t) / .5), 1), k) for y, t, k in ((86, w3(s.T) + ' thousand,', BL), (114, w3(s.O), OR))))
@@ -337,13 +336,13 @@ class FromW(Words):
     def fill(s, v): return f'{s.e} = {v}'
     def fin(s): return f'The number is {s.a}'
     def right_(s): return s.fin()
-    def how(s): return [f'Before the comma: [[{s.T}]]', f'After the comma, 3 digits: [[{s.O:03d}]]', f'Write: [[{s.a}]]']
+    def how(s): return ['Find “thousand”: it is the [[comma]]', f'Write the thousands: [[{s.T}]]', f'Write 3 digits after it: [[{s.O:03d}]]']
     def sq(s): return f'{s.T * 1000} + {s.O} = ?'
-    def solve(s): return f'Write the number: [[{s.a}]]'
+    def solve(s): return f'Solve it yourself: [[{s.a}]]'
     def say(s): return 'Thousand is the comma. / Then I need 3 digits.'
     def bx(s, a, b): return ''.join(f'<rect x="{12 + 33 * i + (10 if i > 2 else 0)}" y="{70}" width="31" height="42" fill="#fff" stroke="#444" stroke-width="1.6"/>' + tx(27.5 + 33 * i + (10 if i > 2 else 0), 102, t, 27, RE if i > 2 and t == '0' and int((b or '1')[:i - 2] or 0) == 0 else BL if i < 3 else OR) for i, t in enumerate((a or '').rjust(3) + (b or '').rjust(3))) + tx(115.5, 112, ',', 30) + tx(60, 58, 'thousands', 14, BL) + tx(168, 58, 'the rest', 14, OR)
     def figs(s): return s.bx('', ''), s.bx(str(s.T), f'{s.O:03d}') 
-    def cards(s): return [('Find “thousand”', 'The word {y:thousand} is the comma.', tx(110, 44, w3(s.T), round(min(18, 212 / len(w3(s.T)) / .5), 1), BL) + hl(62, 58, 96, 28) + tx(110, 79, 'thousand,', 20) + tx(110, 114, w3(s.O), round(min(18, 212 / len(w3(s.O)) / .5), 1), OR)), ('Write the thousands', f'{cap(w3(s.T))} is {{b:{s.T}}}.', s.bx(str(s.T), '')), ('Write 3 digits', f'{cap(w3(s.O))} is {{o:{s.O}}}. Use 3 digits: {{y:{s.O:03d}}}. {{g:✓}}', s.bx(str(s.T), f'{s.O:03d}'))], f'It is <b>not</b> {c(int(f"{s.T}{s.O}"))}. Use 3 digits after the comma.' if s.O < 100 else 'Always write 3 digits after the comma.', '“Thousand is the comma. Then 3 digits.”'
+    def cards(s): return [('Find “thousand”', 'The word {y:thousand} is the comma.', tx(110, 44, w3(s.T), round(min(18, 212 / len(w3(s.T)) / .5), 1), BL) + hl(62, 58, 96, 28) + tx(110, 79, 'thousand,', 20) + tx(110, 114, w3(s.O), round(min(18, 212 / len(w3(s.O)) / .5), 1), OR)), ('Write the thousands', f'{cap(w3(s.T))} is {{b:{s.T}}}.', s.bx(str(s.T), '')), ('Write 3 digits', f'{cap(w3(s.O))} is {{o:{s.O}}}. Use 3 digits: {{y:{s.O:03d}}}. {{g:✓}}', s.bx(str(s.T), f'{s.O:03d}'))], f'It is <b>not</b> {c(int(f"{s.T}{s.O}"))}. Use 3 digits after the comma.' if s.O < 100 else 'Always write 3 digits after the comma.', '“I write a comma for thousand. Then I write 3 digits.”'
     def wrong(s): t = f'{s.T}{s.O}' if s.O < 100 else f'{s.T}{str(s.O)[0]}{str(s.O)[2]}{str(s.O)[1]}'; return c(int(t)), 'did not use 3 digits after the comma' if s.O < 100 else 'mixed up the tens and the ones'
 
 
@@ -382,7 +381,7 @@ def lesson(slug):
     if 'thousands' in slug:
         from gc_line import Seq
         sq = lambda up: lambda: Seq(1000 * R(1, 6) if up else 1000 * R(7, 11), 1000, up); w = lambda: Boxes(R(2, 10), r.choice(BX))
-        t = [m.three([sq(1), sq(0), sq(0), sq(1), sq(0), sq(1)] , name='Count in 1,000s'), m.three([lambda: Tot(10 * R(2, 10), 2)] * 3 + [lambda: Ten(10 * R(2, 10), 2)] * 3, lambda s: 1, name='Hundreds in a thousand'), None]
+        t = [m.three([sq(1), sq(0), sq(0), sq(1), sq(0), sq(1)] , name='Count by 1,000s'), m.three([lambda: Tot(10 * R(2, 10), 2)] * 3 + [lambda: Ten(10 * R(2, 10), 2)] * 3, lambda s: 1, name='Hundreds in a thousand'), None]
         L = BX[:]; r.shuffle(L); it = iter(L); z = [m.pick(lambda x=x: Boxes(R(2, 10), x)) for x in it]
         t[2] = dict(name='Solve a word problem', chart=chA(z[0]), finish=[bprob(z[1], 1), bprob(z[2])], own=[bprob(z[i]) for i in range(3, 7)]); return m.out(t, [prob(m.pick(sq(0))), prob(m.pick(lambda: Tot(10 * R(2, 10), 2)))])
     if slug.startswith('g4-numbers-to'):
@@ -434,7 +433,7 @@ def lesson(slug):
 
 
 def three_make(m, n_): return m.three([lambda: Make(n_(0)), lambda: Make(n_(1)), lambda: Make(n_(0)), lambda: Make(n_(1)), lambda: Make(n_(0)), lambda: Make(n_(1))], lambda s: len(s.Z()) == 1 and s.n % 10)
-BX = [('A box has 1,000 pins.', '{k} boxes', 'pins'), ('A jar has 1,000 beads.', '{k} jars', 'beads'), ('A bag has 1,000 dates.', '{k} bags', 'dates'), ('A pack has 1,000 sheets of paper.', '{k} packs', 'sheets'), ('A roll has 1,000 stickers.', '{k} rolls', 'stickers'), ('A tin has 1,000 buttons.', '{k} tins', 'buttons'), ('A truck carries 1,000 bricks.', '{k} trucks', 'bricks')]
+BX = [('A box has 1,000 pins.', '{k} boxes', 'pins'), ('A jar has 1,000 beads.', '{k} jars', 'beads'), ('A bag has 1,000 dates.', '{k} bags', 'dates'), ('A pack has 1,000 sheets of paper.', '{k} packs', 'sheets'), ('A roll has 1,000 stickers.', '{k} rolls', 'stickers'), ('A can has 1,000 buttons.', '{k} cans', 'buttons'), ('A truck carries 1,000 bricks.', '{k} trucks', 'bricks')]
 class Boxes(K):
     title = 'Solve a word problem'
     def __init__(s, k, t): s.k, s.t = k, t; s.r = k * 1000; s.u = t[2]; s.a = f'{c(s.r)} {s.u}'; s.e = f'{k} × 1,000'
@@ -444,14 +443,14 @@ class Boxes(K):
     def show(s): return s.words(1)
     def fin(s): return f'{s.e} = {c(s.r)}'
     def sa(s): return c(s.r)
-    def how(s): return ['Read and color.', f'Count in 1,000s, {s.k} times: [[{c(s.r)}]]', f'Unit: [[{s.a}]]']
-    def say(s): return 'Each one has 1,000. / I count in thousands.'
-    def cv(s): return ([f'Put out {s.k} cards. Write 1,000 on each card.', 'Touch each card. Count in thousands.', 'Say the last number.'], [f'Draw {s.k} boxes.', 'Write 1,000 in each box.', 'Count in thousands.'])
+    def how(s): return [f'Read and draw {s.k} boxes of 1,000.', f'Count by 1,000s, {s.k} times: [[{c(s.r)}]]', f'Write the unit: [[{s.a}]]']
+    def say(s): return 'Each one has 1,000. / I count by thousands.'
+    def cv(s): return ([f'Put out {s.k} cards. Write 1,000 on each card.', 'Touch each card. Count by thousands.', 'Say the last number.'], [f'Draw {s.k} boxes.', 'Write 1,000 in each box.', 'Count by thousands.'])
     def tools(s): return [dict(k='barmodel', mode='equal', groups=s.k, each=1000, total='?', answer=s.r), nl(0, s.r, 1000, jumps=[[i * 1000, i * 1000 + 1000, '+1,000'] for i in range(s.k)]) if s.k < 6 else nl(0, s.r, 1000, jumps=[[0, s.r, f'{s.k} × 1,000']]), dict(k='pvslide', n=str(s.k), op='×', by=1000)]
     def pc(s, q): return equal_bar(s.k, 1000, s.r, 54, 'w' if q else None).replace('1,000<', '1,000<').replace('equal parts', 'groups of 1,000')
     def figs(s): return s.pc(True), s.pc(False)
-    def cards(s): return [('Read and draw', f'Draw {{b:{s.k}}} boxes. Each one is {{o:1,000}}.', s.pc(True)), ('Count in 1,000s', 'Say one number for each box: ' + ', '.join(c(1000 * i) for i in range(1, s.k + 1)) + '.', lines((s.e, '#111'), (f'= {c(s.r)}', '#111', 1), z=28, y=54, g=52)), ('Write the unit', f'The question asks for {{y:{s.u}}}. {{g:✓}}', big(s.a, 80, 30, lit=True))], f'Do not write {s.k}00. Each one has 1,000.', f'“{s.k} thousands is {c(s.r)}.”'
-def bprob(s, done=0): p = prob(s, done); p['prompt'] = s.words(bool(done)); p['say'] = (s.say(), f'{s.e} = [{c(s.r)}]. / The answer is [{s.a}].'); return p
+    def cards(s): return [('Read and draw', f'Draw {{b:{s.k}}} boxes. Each one is {{o:1,000}}.', s.pc(True)), ('Count by 1,000s', 'Say one number for each box: ' + ', '.join(c(1000 * i) for i in range(1, s.k + 1)) + '.', lines((s.e, '#111'), (f'= {c(s.r)}', '#111', 1), z=28, y=54, g=52)), ('Write the unit', f'The question asks for {{y:{s.u}}}. {{g:✓}}', big(s.a, 80, 30, lit=True))], f'Do not write {s.k}00. Each one has 1,000.', f'“{s.k} thousands is {c(s.r)}.”'
+def bprob(s, done=0): p = prob(s, done, True); p['prompt'] = s.words(bool(done)); p['say'] = (s.say(), f'{s.e} = [{c(s.r)}]. / The answer is [{s.a}].'); return p
 
 
 LIST = ['g3-represent-numbers-to-1000', 'g3-represent-numbers-to-10000', 'g3-partition-numbers-to-1000', 'g3-partition-numbers-to-10000', 'g4-partition-numbers-to-1000000', 'g3-flexible-partitioning-of-numbers-to-10000', 'g4-numbers-to-10000', 'g4-numbers-to-100000', 'g4-numbers-to-1000000', 'g4-read-and-write-numbers-to-1000000',

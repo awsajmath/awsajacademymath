@@ -3,6 +3,7 @@ from qf_base import *
 from qf_best import unitT
 from qf_base import Dial, Jug
 
+us = lambda n: 'pitcher' if n == 'jug' else n      # the word; the drawing keeps its code name
 cnt = lambda n: ', '.join(map(str, range(1, n + 1))) if n < 7 else f'1, 2, 3 ... {n}'
 def cup(x, y, w=18, h=20, full=True, col=False): return (f'<path d="M{f1(x + 2)} {f1(y + 5)}h{f1(w - 4)}l-2 {f1(h - 6)}h{f1(8 - w)}z" fill="{W5 if col else WA}"/>' if full else '') + f'<path d="M{f1(x)} {f1(y)}l3 {h}h{f1(w - 6)}l3 -{h}" fill="none" stroke="#222" stroke-width="1.9" stroke-linejoin="round"/>'
 def vessel(k, cx, base, s=1, lev=0, col=False):
@@ -47,9 +48,9 @@ class Count(Dev):
     def ref(s): return 'The capacity' if s.t == 'cups' else 'The mass' if s.t == 'mass' else 'The height' if s.t == 'tall' else 'The length'
     def say(s, v): return f'{v} m' if s.unit == 'm' else pl(v, s.unit)
     def ask(s, v):
-        n = s.n(v); return {'cups': f'How many cups fill the {n}?', 'mass': f'How many cubes balance the {n}?', 'tall': f'How many cubes tall is the {n}?', 'stick': f'How many meters long is the {n}?', 'clip': f'How many paper clips long is the {n}?'}.get(s.t, f'How many cubes long is the {n}?')
+        n = us(s.n(v)); return {'cups': f'How many cups fill the {n}?', 'mass': f'How many cubes balance the {n}?', 'tall': f'How many cubes tall is the {n}?', 'stick': f'How many meters long is the {n}?', 'clip': f'How many paper clips long is the {n}?'}.get(s.t, f'How many cubes long is the {n}?')
     def askd(s, v):
-        n = s.n(v); return {'cups': f'{v} cups fill the {n}. Color the cups.', 'mass': f'The mass of the {n} is {pl(v, "cube")}. Draw the cubes.', 'tall': f'Color a tower that is {pl(v, "cube")} tall.', 'stick': f'Draw a line {v} m long. Each stick is 1 m.'}.get(s.t, f'Draw a line {s.say(v)} long.')
+        n = us(s.n(v)); return {'cups': f'{v} cups fill the {n}. Color the cups.', 'mass': f'The mass of the {n} is {pl(v, "cube")}. Draw the cubes.', 'tall': f'Color a tower that is {pl(v, "cube")} tall.', 'stick': f'Draw a line {v} m long. Each stick is 1 m.'}.get(s.t, f'Draw a line {s.say(v)} long.')
     def pic(s, v, col=False, hint=False, k=None):
         n = k or s.n(v)
         if s.t in ('cube', 'clip', 'stick'):
@@ -68,7 +69,13 @@ class Count(Dev):
     def draw(s, v, done=0):
         p = super().draw(v, done); b = s.blank(v); k = s.keyd(v); p['art'] = b; p['key'] = k; p['fig'] = [b, k]; return p
     def keyd(s, v): return cubes(s.top, [(v, 'line', '')], col=True, on=v, nums=True, clip=s.t == 'clip', L=s.top) if s.t in ('cube', 'clip') else sticks(v, 'line', True, s.top, True) if s.t == 'stick' else towers([v], True, slots=s.top, H=150) if s.t == 'tall' else cupsP(s.n(v), v, True, slots=s.top) if s.t == 'cups' else balance(s.n(v), v, 0, True)
-    def how(s, v): return [f'Count: [[{cnt(v)}]]', f'Write: [[{s.say(v)}]]']
+    self_ = 'Count it yourself'
+    def beside(s, v): return us(s.n(v))
+    def how(s, v): return [{'cups': 'Is it full? [[Yes]]', 'mass': 'Is it level? [[Yes]]'}.get(s.t, 'Start together? [[Yes]]'), f'Count the {s.w1()}s: [[{cnt(v)}]]', f'Write the number: [[{s.say(v)}]]']
+    def right(s, v, who, ok, done=0):
+        p = super().right(v, who, ok, done)
+        if done: p['art'] = s.pic(v, False, True)
+        return p
     def howd(s, v): return [f'Count to {v}: [[{cnt(v)}]]', {'cups': 'Color', 'tall': 'Color', 'mass': 'Draw'}.get(s.t, 'Draw the line above') + f' [[{s.say(v)}]]']
     def first(s, v): return f'I touch each {s.w1()} and count. / {cnt(v)}.'
     def firstd(s, v): return f'I count to {v}. / {cnt(v)}.'
@@ -78,10 +85,10 @@ class Count(Dev):
     def cv(s, v): return ({'cups': ['Take a cup and a container.', f'Pour in 1 cup at a time. Count: {cnt(v)}.', 'Stop when it is full.'], 'mass': ['Put the thing on a balance.', f'Put on 1 cube at a time. Count: {cnt(v)}.', 'Stop when it is level.']}.get(s.t, ['Take the real things.', f'Put them in a row with no gaps. Count: {cnt(v)}.', 'Say the last number.']), [f'Point to each {s.w1()}.', f'Count: {cnt(v)}.', f'Write {v}.'])
     def wrong(s, v): return (s.say(v + 1), f'WHO counted 1 {s.w1()} two times.') if v % 2 and v < s.top else (s.say(v - 1), f'WHO missed 1 {s.w1()}.') if v > 2 else None
     def good(s, v): return f'I also count {v}.'
-    def claim(s, v, who, said): n = s.n(v); return f'{who} says ' + {'cups': f'{said} fill the {n}', 'mass': f'{said} balance the {n}', 'tall': f'the {n} is {said} tall'}.get(s.t, f'the {n} is {said} long') + f'. Is {who} right?'
+    def claim(s, v, who, said): n = us(s.n(v)); return f'{who} says ' + {'cups': f'{said} fill the {n}', 'mass': f'{said} balance the {n}', 'tall': f'the {n} is {said} tall'}.get(s.t, f'the {n} is {said} long') + f'. Is {who} right?'
     def fix(s, v, who, done=0):
         w = v + 1 if v < s.top and v % 2 or v < 3 else v - 1; n = s.n(v); p = s.draw(v, done); t = s.t
-        q = {'cups': f'{v} cups fill the {n}. {who} colors {w}. Color the right cups.', 'mass': f'The mass of the {n} is {pl(v, "cube")}. {who} draws {w}. Draw the right cubes.', 'tall': f'{who} wants a tower {pl(v, "cube")} tall. This tower is wrong. Color the right tower.'}.get(t, f'{who} wants a line {s.say(v)} long. This line is wrong. Draw the right line.')
+        q = {'cups': f'{v} cups fill the {us(n)}. {who} colors {w}. Color the right cups.', 'mass': f'The mass of the {n} is {pl(v, "cube")}. {who} draws {w}. Draw the right cubes.', 'tall': f'{who} wants a tower {pl(v, "cube")} tall. This tower is wrong. Color the right tower.'}.get(t, f'{who} wants a line {s.say(v)} long. This line is wrong. Draw the right line.')
         p['prompt'] = q
         if t == 'tall': p['art'] = towers([w, None], slots=s.top, H=150, names=('wrong', 'right')); p['art'] = twoT(w, None, s.top); p['key'] = twoT(w, v, s.top, True)
         elif t == 'cups': p['art'] = cupsP(n, w, False, slots=s.top, row2=True); p['key'] = cupsP(n, w, True, slots=s.top, row2=v)
@@ -91,7 +98,7 @@ class Count(Dev):
         p['fig'] = [p['art'], p['key']]; return p
     def whypic(s, v): return s.pic(v, True, True)
     def chart(s, v):
-        A = s.say(v); n = s.n(v); w = s.w1(); T0 = {'cups': ('Pour in cups', f'Fill the {n} with {{b:cups}} of water. Stop when it is full.'), 'mass': ('Make it level', f'Put {{b:cubes}} on until the 2 sides are {{y:level}}.'), 'tall': ('Start at the bottom', f'The cubes start at the ground. There are {{b:no gaps}}.')}.get(s.t, ('Line up the start', f'The {w}s and the {n} {{b:start together}}. There are no gaps.'))
+        A = s.say(v); n = s.n(v); w = s.w1(); T0 = {'cups': ('Is it full?', f'Fill the {us(n)} with {{b:cups}} of water. Stop when it is {{b:full}}.'), 'mass': ('Is it level?', f'Put {{b:cubes}} on until the 2 sides are {{y:level}}.'), 'tall': ('Start together?', f'Yes. Both start at the {{b:ground}}. There are {{b:no gaps}}.')}.get(s.t, ('Start together?', f'Yes. The {w}s and the {s.beside(v)} {{b:start together}}. There are no gaps.'))
         c = [(*T0, s.pic(v, True)), (f'Count the {w}s', f'Touch each one. Count: {{o:{cnt(v)}}}.', s.pic(v, True, True)), ('Write the number', f'The last number is {{y:{v}}}. It is {{y:{A}}}. {{g:✓}}', svg(130, big(A, 34, 44)))]
         return chart({'cups': 'Count the cups', 'mass': 'Count the cubes on the scale', 'tall': 'How tall is it?', 'stick': 'Count the meter sticks'}.get(s.t, 'How long is it?'), s.ask(v), c, f'Count each {w} 1 time only.' if s.t in ('cups', 'mass') else f'The {w}s must touch. A gap makes the answer wrong.', f'“{cnt(v)}. It is {A}.”')
 def twoT(w, v, top, col=False):
@@ -122,10 +129,10 @@ def two(t, a, b, col=False, B=True, nums=False, top=10):
         for i, (v, nm) in enumerate(((a, 'A'), (b if B else 0, 'B'))):
             y = 4 + i * 60; o += tx(11, y + 19, nm, 18)
             if v: o += thing('ribbon', 26, y, v * u, 22, col)
-            for j in range(v or 0): o += rect_(26 + j * u, y + 26, u, u, (B5, O5)[i] if col else '#fff', k=1.6) + (tx(round(26 + (j + .5) * u, 1), y + 40, str(j + 1), 12) if nums else '')
+            for j in range(v or 0): o += rect_(26 + j * u, y + 26, u, u, (B5, O5)[i] if col else '#fff', k=1.6) + (tx(round(26 + (j + .5) * u, 1), y + 40, str(j + 1), 12) if nums in (True, nm) else '')
             if not v: o += ''.join(rect_(26 + j * u, y + 26, u, u, '#fff', '#999', 1.2) for j in range(top))
         return svg(116, o)
-    if t == 'tall': return towers([a, b if B else None], col, nums, 150, u=12 if top > 9 else 14) if B else towers([a, None], col, nums, 150, u=12 if top > 9 else 14)
+    if t == 'tall': return towers([a, b if B else None], col, nums is True, 150, u=12 if top > 9 else 14) if B else towers([a, None], col, nums is True, 150, u=12 if top > 9 else 14)
     if t == 'cups':
         o = ''
         for i, (v, nm) in enumerate(((a, 'A'), (b if B else 0, 'B'))):
@@ -135,7 +142,7 @@ def two(t, a, b, col=False, B=True, nums=False, top=10):
     o = ''                          # mass: 2 low balances, 1 above the other, each level
     for i, (v, nm) in enumerate(((a, 'A'), (b if B else 0, 'B'))):
         y = 38 + i * 68; o += f'<path d="M100 {y + 20}L110 {y + 3}L120 {y + 20}z" fill="#ddd" stroke="#222" stroke-width="2"/>' + ln(14, y + 2, 206, y + 2, '#222', 5, 'stroke-linecap="round"') + rect_(34, y - 31, 32, 30, O5 if col else '#fff') + tx(50, y - 9, nm, 18)
-        for j in range(v or 0): x = 120 + (j % 5) * 15; o += rect_(x, y - 1 - 15 * (j // 5 + 1), 15, 15, B5 if col else '#fff', k=1.7) + (tx(x + 7.5, y - 4 - 15 * (j // 5), str(j + 1), 10) if nums else '')
+        for j in range(v or 0): x = 120 + (j % 5) * 15; o += rect_(x, y - 1 - 15 * (j // 5 + 1), 15, 15, B5 if col else '#fff', k=1.7) + (tx(x + 7.5, y - 4 - 15 * (j // 5), str(j + 1), 10) if nums in (True, nm) else '')
     return svg(130, o)
 def cmpT(t, r, vals, which=True, name=None, top=10, unit=None):
     U = set(); q = []; more, less = W_[t]; un = lambda n: f'{n} m' if t == 'stick' else pl(n, unit or dict(cups='cup', clip='paper clip').get(t, 'cube')); ph = lambda v: un(v)
@@ -148,16 +155,16 @@ def cmpT(t, r, vals, which=True, name=None, top=10, unit=None):
     def nl(a, b, A, h): m, n = max(a, b), min(a, b); x, y = ('A', 'B') if a > b else ('B', 'A'); return nline(0, 10 if m <= 10 else m, 1, [[n, str(n), y, 'y'], [m, str(m), x, 'g']], [[n, m, f'{m - n} more', 'o']], [(f'{y} is [y:{ph(n)}].', 1, 0), (f'{x} is [g:{ph(m)}]. It is farther on the line.', 2, 0), (f'The answer is [a:{A}].', 2, 1, f'{m} is more than {n}.', f'*{A}*.')], A, h)
     def wh(a, b, w, done=0):
         x = ('A' if a > b else 'B') if w == more else ('A' if a < b else 'B'); A = f'{x} {hv} {w}'
-        return make({'cups': f'Which holds {w}, A or B?'}.get(t, f'Which is {w}, A or B?'), [f'A is [[{ph(a)}]]', f'B is [[{ph(b)}]]', f'[[{x}]] {hv} {w}'], A, [nl(a, b, A, cap(w) + ':')], (f'I count A. I count B. / I compare {a} and {b}.', f'[{A}].'), cv(a, b), done, two(t, a, b, top=top), two(t, a, b, True, nums=True, top=top), A, [two(t, a, b, top=top), two(t, a, b, True, nums=True, top=top)], t == 'tall')
+        return make({'cups': f'Which holds {w}, A or B?'}.get(t, f'Which is {w}, A or B?'), [f'Count A: [[{ph(a)}]]', f'Count B: [[{ph(b)}]]', f'Compare: [[{x}]] {hv} {w}'], A, [nl(a, b, A, cap(w) + ':')], (f'I count A. I count B. / I compare {a} and {b}.', f'[{A}].'), cv(a, b), done, two(t, a, b, top=top), two(t, a, b, True, nums=True, top=top), A, [two(t, a, b, top=top), two(t, a, b, True, nums=True, top=top)], t == 'tall') | (dict(art=two(t, a, b, nums='A', top=top)) if done else {})
     def hm(a, b, done=0):
         m, n = max(a, b), min(a, b); x, y = ('A', 'B') if a > b else ('B', 'A'); A = un(m - n); q_ = f'How many more cups does {x} hold than {y}?' if t == 'cups' else f'How many cubes {more} is {x} than {y}?' if t != 'stick' else f'How much longer is {x} than {y}?'
-        return make(q_, [f'A is [[{ph(a)}]]. B is [[{ph(b)}]]', f'Subtract: {m} − {n} = [[{m - n}]]', f'Write: [[{A}]]'], A, [nl(a, b, A, 'How many more:')], (f'I count A. I count B. / I find the extra ones.', f'{m} − {n} = {m - n}. It is [{A}].'), cv(a, b), done, two(t, a, b, top=top), two(t, a, b, True, nums=True, top=top), A, [two(t, a, b, top=top), two(t, a, b, True, nums=True, top=top)], t == 'tall')
+        return make(q_, [f'Count A: [[{ph(a)}]]', f'Count B: [[{ph(b)}]]', f'Subtract: {m} − {n} = [[{A}]]'], A, [nl(a, b, A, 'How many more:')], (f'I count A. I count B. / I find the extra ones.', f'{m} − {n} = {m - n}. It is [{A}].'), cv(a, b), done, two(t, a, b, top=top), two(t, a, b, True, nums=True, top=top), A, [two(t, a, b, top=top), two(t, a, b, True, nums=True, top=top)], t == 'tall') | (dict(art=two(t, a, b, nums='A', top=top)) if done else {})
     def dr(a, b, done=0):
         d = b - a; w = more if d > 0 else less; A = ph(b); D = un(abs(d)); q_ = f'B holds {D} {w} than A. Draw the cups for B.'.replace(f'{D} {w}', f'{abs(d)} {"more" if d > 0 else "fewer"} cup' + ('s' if abs(d) > 1 else '')) if t == 'cups' else f'B is {D} {w} than A. Draw ' + {'mass': 'the cubes for B.', 'tall': 'B.'}.get(t, 'B.')
         return make(q_, [f'A is [[{ph(a)}]]', f'{"Add" if d > 0 else "Subtract"}: {a} {"+" if d > 0 else "−"} {abs(d)} = [[{b}]]', f'Draw B: [[{A}]]'], A, [nl(a, b, A, 'B:')], (f'I count A. / I go {"on" if d > 0 else "back"} {abs(d)}.', f'B is [{A}].'), cv(a, b), done, two(t, a, b, B=False, top=top), two(t, a, b, True, nums=True, top=top), A, [two(t, a, b, B=False, top=top), two(t, a, b, True, nums=True, top=top)], t == 'tall')
     a, b = q[0]; m, n = max(a, b), min(a, b); x, y = ('A', 'B') if a > b else ('B', 'A')
     ch = chart(name or ('Which one ' + ('holds more?' if t == 'cups' else f'is {more}?')), (f'Which holds more, A or B?' if t == 'cups' else f'Which is {more}, A or B?') if which else (f'How many more cups does {x} hold than {y}?' if t == 'cups' else f'How many cubes {more} is {x} than {y}?'),
-        [('Count A', f'A is {{b:{ph(a)}}}.', two(t, a, b, True, nums=True, top=top)), ('Count B', f'B is {{o:{ph(b)}}}.', two(t, a, b, True, nums=True, top=top)), ('Compare', f'{m} is more than {n}. {{y:{x} {hv} {more}}}. {{g:✓}}' if which else f'{m} − {n} = {{y:{m - n}}}. {x} {hv} {{y:{un(m - n) if t != "cups" else str(m - n)}}} {more}. {{g:✓}}', svg(130, tx(110, 50, f'{m} > {n}' if which else f'{m} − {n}', 32) + big(f'{x}' if which else f'= {m - n}', 34, 66)))],
+        [('Count A', f'A is {{b:{ph(a)}}}.', two(t, a, b, True, nums='A', top=top)), ('Count B', f'B is {{o:{ph(b)}}}.', two(t, a, b, True, nums='B', top=top)), ('Compare' if which else 'Subtract', f'{m} is more than {n}. {{y:{x} {hv} {more}}}. {{g:✓}}' if which else f'{m} − {n} = {{y:{m - n}}}. {x} {hv} {{y:{un(m - n) if t != "cups" else str(m - n)}}} {more}. {{g:✓}}', svg(130, tx(110, 50, f'{m} > {n}' if which else f'{m} − {n}', 32) + big(f'{x}' if which else f'= {m - n}', 34, 66)))],
         {'cups': 'A tall container does not always hold more. Count the cups.', 'mass': 'A big thing is not always heavier. Count the cubes.', 'tall': 'Both must start at the ground.'}.get(t, 'Both must start at the same place.'), f'“{x} is {ph(m)}. {y} is {ph(n)}. {x} {hv} {more}.”')
     f = (lambda i, w, d=0: wh(*q[i], w, d)) if which else (lambda i, w, d=0: hm(*q[i], d))
     return typ(name or 'Compare 2', ch, [f(1, more, 1), f(2, less), f(3, less), f(4, more), dr(*q[5]), dr(*q[6])], [f(7, more), dr(*q[8])])
@@ -198,9 +205,9 @@ def ordT(t, r, vals, name='Put 3 in order', un='cube'):
         q = (f'A is {say(L[0])}. B is {say(L[1])}. C is {say(L[2])}. ' + ('Find the order of A, B and C. Write the name and the number of each one.' if t in ('mass', 'cups') else 'Draw them in order.') + f' Start with the {s1}.' if draw else f'Find the order of A, B and C. Start with the {s1}.')
         P_ = sorted(range(3), key=lambda i: L[i]); tl = nline(0, max(L) + 1 if max(L) < 21 else (max(L) // 10 + 1) * 10, 1 if max(L) < 21 else 10, [[L[i], str(L[i]), 'ABC'[i], 'yog'[k]] for k, i in enumerate(P_)], [], [(f'The smallest number is [y:{L[P_[0]]}]. It is {"ABC"[P_[0]]}.', 1, 0), (f'Then [o:{L[P_[1]]}]. Then [g:{L[P_[2]]}].', 3, 0), (f'Start with the {s1}: [a:{A}].', 3, 0, f'The {s1} is first. The {s3} is last.', f'The order is *{A}*.')], A, 'In order:')
         k = pic(L, True, O if draw else None)
-        return make(q, [f'The {s1} is [[{"ABC"[O[0]]}]]', f'The {s3} is [[{"ABC"[O[2]]}]]', ('Draw' if draw and t not in ('mass', 'cups') else 'Write') + f': [[{A}]]'], A, [tl], (f'I look for the {s1}. / Then I look for the {s3}.', f'The order is [{A}].'), ((['Write each number on a card.', 'Put the 3 cards in order.', f'Start with the {s1}.'] if t in ('mass', 'cups') else ['Cut 3 strips of paper.', 'Start them at the same line.', f'Find the {s1} first.']), ['Look at all 3.', f'Point to the {s1}. Then to the {s3}.', 'The other one goes in the middle.']), done, pic(L, blank=True) if draw else pic(L), k, A, [pic(L), pic(L, True, O)], t == 'tall')
+        return make(q, [f'The first: [[{"ABC"[O[0]]}]], the {s1}', f'The last: [[{"ABC"[O[2]]}]], the {s3}', ('Draw' if draw and t not in ('mass', 'cups') else 'Write') + f' the order: [[{A}]]'], A, [tl], (f'I look for the {s1}. / Then I look for the {s3}.', f'The order is [{A}].'), ((['Write each number on a card.', 'Put the 3 cards in order.', f'Start with the {s1}.'] if t in ('mass', 'cups') else ['Cut 3 strips of paper.', 'Start them at the same line.', f'Find the {s1} first.']), ['Look at all 3.', f'Point to the {s1}. Then to the {s3}.', 'The other one goes in the middle.']), done, pic(L, blank=True) if draw else pic(L), k, A, [pic(L), pic(L, True, O)], t == 'tall')
     L = tr(); O = sorted(range(3), key=lambda i: L[i]); A = ', '.join('ABC'[i] for i in O); s1, s3 = sup[less], sup[more]
-    ch = chart(name, f'Find the order of A, B and C. Start with the {s1}.', [(f'Find the {s1}', f'{{b:{"ABC"[O[0]]}}} is the {s1}. It goes first.', pic(L, True)), (f'Find the {s3}', f'{{o:{"ABC"[O[2]]}}} is the {s3}. It goes last.', pic(L, True)), ('Put the other in the middle', f'The order is {{y:{A}}}. {{g:✓}}', pic(L, True, O))], f'Read the question again. Do you start with the {s1} or with the {s3}?', f'“{"ABC"[O[0]]} is the {s1}. {"ABC"[O[2]]} is the {s3}.”')
+    ch = chart(name, f'Find the order of A, B and C. Start with the {s1}.', [('The first', f'{{b:{"ABC"[O[0]]}}} is the {s1}. It goes first.', pic(L, True)), ('The last', f'{{o:{"ABC"[O[2]]}}} is the {s3}. It goes last.', pic(L, True)), ('Write the order', f'{"ABC"[O[1]]} goes in the middle. The order is {{y:{A}}}. {{g:✓}}', pic(L, True, O))], f'Read the question again. Do you start with the {s1} or with the {s3}?', f'“{"ABC"[O[0]]} is the {s1}. {"ABC"[O[2]]} is the {s3}.”')
     return typ('Put 3 in order', ch, [one(less, 1), one(more), one(more), one(less), one(less, draw=True), one(more, draw=True)], [one(less), one(more, draw=True)])
 
 # ------------------------------------------------------------------ how full
@@ -211,18 +218,18 @@ def lv(L, col=False, names='ABC', k='glass', win=None):
         cx = 10 + g * (i + .5); o += vessel(k, cx, 118, 1.5 if n < 3 else 1.3, {'full': .97}.get(q, LV.get(q, 0)) if isinstance(q, str) else q or 0, col) + (tx(round(cx, 1), 143, names[i], 18) if n > 1 else '')
     return svg(150 if n > 1 else 126, o)
 class Level(Dev):
-    big = True; ref = 'The glass'
+    big = True; ref = 'The glass'; self_ = 'Look at it yourself'
     def __init__(s, words): s.W = words
     def say(s, v): return s.W[v[0]]
     def k(s, v): return ('glass', 'jug', 'bucket')[v[1]]
-    def ask(s, v): return f'How full is the {s.k(v)}? Write 1: ' + ', '.join(s.W) + '.'
-    def askd(s, v): w = s.say(v); return f'Draw the water. The {s.k(v)} is {w}.' if w != 'empty' else f'Draw an empty {s.k(v)}. Is there water in it?'
+    def ask(s, v): return f'How full is the {us(s.k(v))}? Write 1: ' + ', '.join(s.W) + '.'
+    def askd(s, v): w = s.say(v); return f'Draw the water. The {us(s.k(v))} is {w}.' if w != 'empty' else f'Draw an empty {us(s.k(v))}. Is there water in it?'
     def pic(s, v, col=False, hint=False):
         p = lv([s.say(v)], col, k=s.k(v))
         return p
     def draw(s, v, done=0): p = super().draw(v, done); p['art'] = lv([0], k=s.k(v)); p['fig'] = [p['art'], s.pic(v, True)]; return p
     def blank(s): return lv([0])
-    def how(s, v): w = s.say(v); return [f'Look at the [[top]] of the water', f'It is [[{s.wh(w)}]]', f'Write: [[{w}]]']
+    def how(s, v): w = s.say(v); return [f'The 2 ends: full, [[empty]]', f'Look at the water: [[{s.wh(w)}]]', f'Write the word: [[{w}]]']
     def wh(s, w): return {'full': 'at the top', 'empty': 'not there', 'nearly full': 'close to the top', 'nearly empty': 'close to the bottom', 'half full': 'in the middle'}[w]
     def howd(s, v): w = s.say(v); return [f'The water line goes [[{s.wh(w)}]]', f'Color the water. It is [[{w}]]']
     def first(s, v): return 'I look at the top of the water. / ' + ('There is no water.' if s.say(v) == 'empty' else f'It is {s.wh(s.say(v))}.')
@@ -233,14 +240,14 @@ class Level(Dev):
     def wrong(s, v):
         i = v[0]; j = {'full': 'nearly full', 'nearly full': 'full', 'nearly empty': 'empty', 'empty': 'nearly empty', 'half full': 'full'}[s.W[i]]
         return j, {'full': 'WHO is close, but no more water fits.', 'nearly full': 'There is still a little space at the top.', 'nearly empty': 'There is still a little water.', 'empty': 'There is no water at all.', 'half full': 'The water is only in the middle.'}[s.W[i]]
-    def claim(s, v, who, said): return f'{who} says the {s.k(v)} is {said}. Is {who} right?'
-    def right(s, v, *a, **k): s.ref = f'The {s.k(v)}'; return super().right(v, *a, **k)
+    def claim(s, v, who, said): return f'{who} says the {us(s.k(v))} is {said}. Is {who} right?'
+    def right(s, v, *a, **k): s.ref = f'The {us(s.k(v))}'; return super().right(v, *a, **k)
     def good(s, v): return f'I also say {s.say(v)}.'
     def fix(s, v, who, done=0):
-        w = s.wrong(v)[0]; p = s.draw(v, done); p['prompt'] = f'{who} wants a {s.k(v)} that is {s.say(v)}. Glass A is wrong. Draw the water in B.'.replace('Glass A', f'{cap(s.k(v))} A'); p['art'] = lv([w, 0], k=s.k(v)); p['key'] = lv([w, s.say(v)], True, k=s.k(v)); p['fig'] = [p['art'], p['key']]; return p
+        w = s.wrong(v)[0]; p = s.draw(v, done); p['prompt'] = f'{who} wants a {us(s.k(v))} that is {s.say(v)}. Glass A is wrong. Draw the water in B.'.replace('Glass A', f'{cap(us(s.k(v)))} A'); p['art'] = lv([w, 0], k=s.k(v)); p['key'] = lv([w, s.say(v)], True, k=s.k(v)); p['fig'] = [p['art'], p['key']]; return p
     def whypic(s, v): return s.pic(v, True)
     def chart(s, v):
-        w = s.say(v); return chart('How full is it?', f'How full is the {s.k(v)}?', [('Know the 2 ends', '{b:Full}: no more water fits. {o:Empty}: no water.', lv(['full', 'empty'], True, names=('full', 'empty'))), ('Look at the top of the water', f'The water is {{y:{s.wh(w)}}}.', s.pic(v, True)), ('Say the word', f'The {s.k(v)} is {{y:{w}}}. {{g:✓}}', svg(130, big(w, 32, 44)))], 'Look at the water, not at the size of the glass.', f'“The water is {s.wh(w)}. It is {w}.”')
+        w = s.say(v); return chart('How full is it?', f'How full is the {us(s.k(v))}?', [('The 2 ends', '{b:Full}: no more water fits. {o:Empty}: no water.', lv(['full', 'empty'], True, names=('full', 'empty'))), ('Look at the water', f'The top of the water is {{y:{s.wh(w)}}}.', s.pic(v, True)), ('Write the word', f'The {us(s.k(v))} is {{y:{w}}}. {{g:✓}}', svg(130, big(w, 32, 44)))], 'Look at the water, not at the size of the glass.', f'“The water is {s.wh(w)}. It is {w}.”')
 
 def moreT(r, three=False):
     """2 or 3 glasses of the same size: which has more"""
@@ -253,14 +260,14 @@ def moreT(r, three=False):
     cv = (['Fill 2 glasses of the same size.', 'Put them side by side.', 'Look at the tops of the water.'], ['Look at the water in each glass.', 'Find the highest water. That is more.', 'Find the lowest water. That is less.'])
     def wh(w, done=0):
         L = pick(); hi = w in ('more', 'the most'); i = (max if hi else min)(range(n), key=lambda i: L[i]); A = nm[i]; p, k = lv(L), lv(L, True)
-        return make(f'Which glass has {w} water?', [f'Look at the [[top]] of the water', f'Find the [[{"highest" if hi else "lowest"}]] water', f'Write: [[{A}]]'], f'Glass {A}', [tl(L, A, w)], ('The glasses are the same size. / I look at the water.', f'Glass [{A}] has {w} water.'), cv, done, p, k, A, [p, k], True)
+        return make(f'Which glass has {w} water?', ['Same size? [[Yes]]', f'Look at the water: the {"highest" if hi else "lowest"} is in [[{A}]]', f'Write the letter: [[{A}]]'], f'Glass {A}', [tl(L, A, w)], ('The glasses are the same size. / I look at the water.', f'Glass [{A}] has {w} water.'), cv, done, p, k, A, [p, k], True)
     def dr(w, done=0):
         L = list(pick()); hi = w == 'more'
         while not (.3 <= L[0] <= .75): L = list(pick())
         x = L[0] + .22 if hi else L[0] - .2; p, k = lv([L[0], 0]), lv([L[0], x], True); A = 'higher' if hi else 'lower'
         return make(f'Draw water in B. B has {w} water than A.', [f'Look at the water in [[A]]', f'{cap(w)} water means the line is [[{A}]]', f'Draw the line in B [[{A}]] than in A'], f'Any water line that is {A} than in A is right.', [tl([L[0], x] + ([0] if three else []) if not three else [L[0], x, .02], A, w) if False else nline(0, 10, 10, [[L[0] * 10, 'A', None, 'y'], [x * 10, 'B', None, 'g']], [], [('The water in A is here: [y:A].', 1, 0), (f'{cap(w)} water means [o:{A}].', 1, 0), (f'Draw the line in B [a:{A}] than in A. This is 1 way.', 2, 0, 'The glasses are the same size.', f'B has *{w}* water.')], A, 'The line in B is:')], (f'I look at A. / {cap(w)} means {A}.', f'I draw the line [{A}] than in A.'), cv, done, p, k, A, [p, k], True)
     L = pick(); O = sorted(range(n), key=lambda i: L[i]); a, b = ('the least', 'the most') if three else ('less', 'more'); w4 = [b, a, b, a]
-    ch = chart('More or less?' if not three else 'Find the most and the least', f'Which glass has {b} water?', [('Look at the size', 'The glasses are the {b:same size}. Good.', lv(L, True)), ('Look at the water', f'The highest water is in {{o:{nm[O[-1]]}}}. The lowest is in {{o:{nm[O[0]]}}}.', lv(L, True)), ('Answer', f'Glass {{y:{nm[O[-1]]}}} has {{y:{b}}} water. {{g:✓}}', svg(130, big(nm[O[-1]], 40, 36)))], f'“{cap(b)}” is the highest water. “{cap(a)}” is the lowest water.', f'“The water in {nm[O[-1]]} is higher. {nm[O[-1]]} has {b}.”')
+    ch = chart('More or less?' if not three else 'Find the most and the least', f'Which glass has {b} water?', [('Same size?', 'Yes. The glasses are the {b:same size}.', lv(L, True)), ('Look at the water', f'The highest water is in {{o:{nm[O[-1]]}}}. The lowest is in {{o:{nm[O[0]]}}}.', lv(L, True)), ('Write the letter', f'Glass {{y:{nm[O[-1]]}}} has {{y:{b}}} water. {{g:✓}}', svg(130, big(nm[O[-1]], 40, 36)))], f'“{cap(b)}” is the highest water. “{cap(a)}” is the lowest water.', f'“The water in {nm[O[-1]]} is higher. {nm[O[-1]]} has {b}.”')
     return typ('Which has more?', ch, [wh(b, 1), wh(a), wh(a), wh(b), dr('more'), dr('less')], [wh(b), dr('less')])
 
 K_ = ('pencil', 'crayon', 'ribbon')
@@ -278,7 +285,7 @@ L_ = {
     'g1-compare-mass': lambda r, w: [cmpT('mass', r, range(2, 11)), cmpT('mass', r, range(2, 11), False, 'How many cubes heavier?'), ordT('mass', r, range(4, 13), un='cube')],
     'g1-measure-in-grams': lambda r, w: [readT(Dial(100, 10, 'g', 1, things=('key', 'egg', 'pencil', 'spoon', 'eraser')), supply(r, range(10, 100, 10)), 'Read the scale'), readT(Dial(50, 10, 'g', 10, things=('key', 'egg', 'pencil', 'spoon', 'eraser')), supply(r, [v for v in range(11, 50) if v % 10]), 'Read the small spaces'), rightT(Dial(100, 10, 'g', 2, things=('key', 'egg', 'spoon')), supply(r, range(15, 96, 10)), w, r)],
     'g1-measure-in-kilograms': lambda r, w: [readT(Dial(10, 1, 'kg', 1, things=('bag', 'box', 'chair', 'melon')), supply(r, range(1, 10)), 'Read the scale'), readT(Dial(20, 5, 'kg', 5), supply(r, [v for v in range(1, 20) if v % 5]), 'Read the small spaces'), changeT(Dial(20, 5, 'kg', 5), r, w, range(1, 20), [2, 3, 4, 5])],
-    'g1-measure-in-litres': lambda r, w: [readT(Jug(10, 1, 'L', lab=2), supply(r, range(1, 11)), 'Read the jug'), readT(Jug(20, 2, 'L', lab=4), supply(r, range(2, 21, 2)), 'Each line is 2 L'), changeT(Jug(10, 1, 'L', lab=2), r, w, range(1, 11), [1, 2, 3, 4])],
+    'g1-measure-in-litres': lambda r, w: [readT(Jug(10, 1, 'L', lab=2), supply(r, range(1, 11)), 'Read the pitcher'), readT(Jug(20, 2, 'L', lab=4), supply(r, range(2, 21, 2)), 'Each line is 2 L'), changeT(Jug(10, 1, 'L', lab=2), r, w, range(1, 11), [1, 2, 3, 4])],
     'g1-measure-in-millilitres': lambda r, w: [readT(Jug(100, 10, 'mL', lab=20), supply(r, range(10, 101, 10)), 'Read the beaker'), readT(Jug(100, 20, 'mL', 4), supply(r, [v for v in range(5, 100, 5) if v % 20]), 'Read the small lines'), diffT(Jug(100, 10, 'mL', lab=20), r, range(10, 101, 10))],
 }
 def lessons():

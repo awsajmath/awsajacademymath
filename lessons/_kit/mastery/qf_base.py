@@ -104,8 +104,9 @@ class Dev:
     def draw(s, v, done=0): return make(s.askd(v), s.howd(v), s.fulld(v), s.toold(v), s.saidd(v), s.cvd(v), done, s.blank(), s.key(v), s.say(v), s.figd(v), s.big)
     def right(s, v, who, ok, done=0):
         w, why = s.wrong(v); a = s.say(v); said = s.say(v) if ok else w; y = s.good(v) if ok else why
-        return make(s.claim(v, who, said), [f'Read it: [[{a}]]', 'Same? [[' + ('Yes' if ok else 'No') + ']]', f'Say why: [[w|{y}]]'], f'{"Yes" if ok else "No"}. {s.ref} is {a}. {y}', s.tools(v),
+        return make(s.claim(v, who, said), [f'{s.self_}: [[{a}]]', f'Compare: {said} and [[{a}]]', f'Is {who} right? [[' + ('Yes' if ok else 'No') + ']]'], f'{"Yes" if ok else "No"}. {s.ref} is {a}. {y}', s.tools(v),
                     (f'I read it myself. / Then I compare.', f'It is [{a}]. / {who} is [{"right" if ok else "not right"}].'), s.cv(v), done, s.pic(v), s.key(v), a, s.figs(v), s.big)
+    self_ = 'Read it yourself'
     def good(s, v): return f'I also get {s.say(v)}.'
     def claim(s, v, who, said): return f'{who} says {s.ref[0].lower() + s.ref[1:]} is {said}. Is {who} right?'
     def fix(s, v, who, done=0):
@@ -113,7 +114,7 @@ class Dev:
     def chR(s, v):
         w, why = s.wrong(v); a = s.say(v); z = lambda t: min(24, 108 / len(t) / .57); w_, a_ = vf(w), vf(a); dt = lambda t: t if t.endswith('.') else t + '.'
         cmp = tx(30, 48, 'Omar', 17) + hl(60, 24, 118, 34) + two_l(w_, 119, 49, z(w_), RE) + tx(30, 112, 'Me', 17) + hl(60, 88, 118, 34) + two_l(a_, 119, 113, z(a_), BL) + tx(198, 86, '✗', 34, RE)
-        return chart('Is it right?', s.claim(v, 'Omar', w).split('. Is')[0] + '.', [('Read it yourself', 'Use the steps. Do not look at Omar’s answer first.', s.pic(v, True)), ('Compare', 'Look at the 2 {y:answers}. They do not match.', svg(150, cmp)), ('Say why', f'{{r:{why.replace("WHO", "Omar")}}}', s.whypic(v))], 'Read it first. Then say yes or no.', f'“It is {dt(a)} Omar is not right.”')
+        return chart('Is it right?', s.claim(v, 'Omar', w).split('. Is')[0] + '.', [(s.self_, 'Use the steps. Do not look at Omar’s answer first.', s.pic(v, True)), ('Compare', 'Look at the 2 {y:answers}. They do not match.', svg(150, cmp)), ('Is Omar right?', f'No. {{r:{why.replace("WHO", "Omar")}}}', s.whypic(v))], 'Read it first. Then say yes or no.', f'“It is {dt(a)} Omar is not right.”')
     def whypic(s, v): return svg(130, tx(110, 46, 'No.', 30, RE) + big(s.say(v), 26, 70))
 
 def supply(r, L):
@@ -127,7 +128,14 @@ def supply(r, L):
         raise ValueError('no value')
     return nx
 def typ(name, ch, L, ex=()): return dict(name=name, chart=ch, finish=L[:2], own=L[2:6], ex=list(ex))
-def readT(d, nx, name): return typ(name, d.chart(nx()), [d.read(nx(), 1), d.read(nx()), d.read(nx()), d.read(nx()), d.draw(nx()), d.draw(nx())], [d.read(nx()), d.draw(nx())])
+def readT(d, nx, name):
+    """the 2 Finish it problems are read the same way as the chart's: between 2 numbers if the lesson has that, or on a number"""
+    k = getattr(d, 'on', None); c = nx()
+    if k and k(c):
+        try: c = nx(lambda v: not k(v))
+        except ValueError: pass
+    ok = (lambda v: k(v) == k(c)) if k else (lambda v: True)
+    return typ(name, d.chart(c), [d.read(nx(ok), 1), d.read(nx(ok)), d.read(nx()), d.read(nx()), d.draw(nx()), d.draw(nx())], [d.read(nx()), d.draw(nx())])
 def rightT(d, nx, who, r):
     ok = lambda v: d.wrong(v) is not None; w = lambda: who.pop(); c = nx(ok)
     def rt(v, o, done=0):
@@ -158,7 +166,7 @@ ASK = [(re.compile(a), b) for a, b in [
     (r'How long is line B\?', 'Write how long line B is.'),
     (r'About how much water is in it\?', 'Find about how much water is in it.'),
     (r'About how many glasses can you fill from the full (\w+)\?', r'Find about how many glasses the full \1 fills.'),
-    (r'How much water is in the jug now\?', 'Find how much water is in the jug now.'),
+    (r'How much water is in the pitcher now\?', 'Find how much water is in the pitcher now.'),
     (r'How much more water is in (\w) than in (\w)\?', r'Find how much more water is in \1 than in \2.'),
     (r'What day (is|was) (tomorrow|yesterday)\?', r'Which day \1 \2?'),
     (r'What day of the week is the gray date\?', 'Find the day of the week for the gray date.'),
@@ -211,9 +219,9 @@ class Scale(Dev):
         n = v // s.step; L = [s.nm(i * s.step) for i in range(1, n + 1)]; return ', '.join(L) if n < 5 else f'{L[0]}, {L[1]} ... {L[-1]}'
     def how(s, v):
         lo, hi = s.lohi(v); A = s.say(v)
-        if s.half(v): return [f'It is between {co(lo)} and [[{co(hi)}]]', f'Halfway: [[{co(v) if isinstance(v, int) else v}]]', f'Write: [[{A}]]']
-        if s.on(v): return [f'Each mark is [[{s.say(s.step)}]]' if s.lab != s.step else f'The numbers go up by [[{s.nm(s.step)}]]' if s.step > 1 and not s.two else 'Look at the ' + s.eye, f'It is at [[{s.nm(v)}]]', f'Write: [[{A}]]']
-        return [f'It is past [[{s.nm(lo)}]]', f'1 small space is [[{s.small()}]]', f'Write: [[{A}]]']
+        if s.half(v): return [f'Find the 2 numbers: {co(lo)} and [[{co(hi)}]]', f'Look at the middle: [[{co(v) if isinstance(v, int) else v}]]', f'Write the unit: [[{A}]]']
+        if s.on(v): return ['Look at the numbers: ' + (f'each mark is [[{s.say(s.step)}]]' if s.lab != s.step else f'they go up by [[{s.nm(s.step)}]]'), f'Find the {s.eye2}: [[{s.nm(v)}]]', f'Write the unit: [[{A}]]']
+        return [f'Number before: [[{s.nm(lo)}]]', f'1 small space: [[{s.small()}]]', f'Count on: [[{A}]]']
     def small(s): return f'{s.sp} {s.two[1] if s.two else s.un}'
     def howd(s, v):
         lo, hi = s.lohi(v); A = s.say(v)
@@ -224,7 +232,7 @@ class Scale(Dev):
     def firstd(s, v): return f'I find {s.say(v)} on the {s.nam}. / I use the small spaces.' if not s.on(v) else f'I find {s.nm(v)} on the {s.nam}.'
     def nl(s, v, h='It shows:'):
         lo, hi = s.lohi(v); A = s.say(v); n = s.nm
-        if s.on(v): return nline(0, s.top, s.step, [[0, '0', None, 'y'], [v, n(v), None, 'g']], [[0, v, A, 'o']], [(f'The {s.nam} starts at [y:0]. ' + (f'Each mark is [y:{s.say(s.step)}].' if s.lab != s.step else f'The numbers go up in [y:{s.say(s.step) if s.two else co(s.step) + "s"}].'), 1, 0), (f'Count up: [o:{s.cnt(v)}].', 2, 1), (f'It is [a:{A}].', 2, 1, 'We read the number and the unit.', f'It shows *{A}*.')], A, h)
+        if s.on(v): return nline(0, s.top, s.step, [[0, '0', None, 'y'], [v, n(v), None, 'g']], [[0, v, A, 'o']], [(f'The {s.nam} starts at [y:0]. ' + (f'Each mark is [y:{s.say(s.step)}].' if s.lab != s.step else f'The numbers go up by [y:{s.say(s.step) if s.two else co(s.step)}].'), 1, 0), (f'Count up: [o:{s.cnt(v)}].', 2, 1), (f'It is [a:{A}].', 2, 1, 'We read the number and the unit.', f'It shows *{A}*.')], A, h)
         k = round((v - lo) / s.sp) if s.mi > 1 else 0; sp = s.sp if s.mi > 1 else s.step / 2
         return nline(lo, hi, sp, [[lo, n(lo), None, 'y'], [hi, n(hi), None, 'y'], [v, vf(A), None, 'g']], [[lo, v, 'halfway' if s.half(v) else f'{k} space{"s" if k > 1 else ""}', 'o']], [(f'It is between [y:{n(lo)}] and [y:{n(hi)}].', 2, 0), (f'It is [o:halfway].' if s.half(v) else f'There are {s.mi} small spaces. Each one is [o:{s.small()}].', 2, 0), (f'It is [a:{A}].', 3, 1, 'We look at the small spaces between the 2 numbers.', f'It shows *{A}*.')], A, h)
     def tools(s, v): return [s.nl(v)]
@@ -236,19 +244,19 @@ class Scale(Dev):
         # a jump past the next whole one: say it with the units
         sm = f'{s.say(v)} {"+" if d > 0 else "−"} {D} = '
         tl = nline(max(0, min(v, u) - s.step), min(s.top, max(v, u) + s.step), s.sp if s.mi > 1 else s.step, [[v, vf(s.say(v)), 'before', 'y'], [u, vf(A), 'now', 'g']], [[v, u, f'{"+" if d > 0 else "−"} {D}', 'o']], [(f'It shows [y:{s.say(v)}].', 1, 0), (f'{"More" if d > 0 else "Less"}: go {"on" if d > 0 else "back"} [o:{D}].', 2, 1), (f'{sm}[a:{A}].', 2, 1, f'{"More" if d > 0 else "Less"} means the number goes {"up" if d > 0 else "down"}.', f'Now it is *{A}*.')], A, 'Now:')
-        return make(f'{t} {s.qnd if draw else s.qn}', [f'Now it shows [[{s.say(v)}]]', f'{"Add" if d > 0 else "Subtract"}: {sm}[[{A}]]', s.end(A) if draw else f'Write: [[{A}]]'], A, [tl], (f'It shows {s.say(v)}. / I {"add" if d > 0 else "take away"} {D}.', f'Now it is [{A}].'), s.cv(u), done, s.pic(v), s.pic(u, True), A, [s.pic(v, True), s.pic(u, True)], s.big)
+        return make(f'{t} {s.qnd if draw else s.qn}', [f'Read it first: [[{s.say(v)}]]', f'{"Add" if d > 0 else "Subtract"}: {sm}[[{A}]]', s.end(A) if draw else f'The new amount: [[{A}]]'], A, [tl], (f'It shows {s.say(v)}. / I {"add" if d > 0 else "take away"} {D}.', f'Now it is [{A}].'), s.cv(u), done, s.pic(v), s.pic(u, True), A, [s.pic(v, True), s.pic(u, True)], s.big)
     def chC(s, v, d):
         u = v + d; A = s.say(u); D = s.say(abs(d)); sm = f'{{b:{s.say(v)}}} {"+" if d > 0 else "−"} {{o:{D}}} = '
-        return chart(f'{"More" if d > 0 else "Less"}: what now?', (s.more if d > 0 else s.less).format(who='Omar', d='{o:' + D + '}'), [('Read it first', f'It shows {{b:{s.say(v)}}}.', s.pic(v, True)), ('Add' if d > 0 else 'Subtract', f'{sm}{{y:{A}}}', svg(150, eqv(s, v, d))), ('Show the new amount', f'Now it shows {{y:{A}}}. {{g:✓}}', s.pic(u, True))], f'Do not stop at {D}. That is only the {"new" if d > 0 else "taken away"} part.', f'“It was {s.say(v)}. Now it is {A}.”')
+        return chart(f'{"More" if d > 0 else "Less"}: what now?', (s.more if d > 0 else s.less).format(who='Omar', d='{o:' + D + '}'), [('Read it first', f'It shows {{b:{s.say(v)}}}.', s.pic(v, True)), ('Add' if d > 0 else 'Subtract', f'{sm}{{y:{A}}}', svg(150, eqv(s, v, d))), ('The new amount', f'Now it shows {{y:{A}}}. {{g:✓}}', s.pic(u, True))], f'Do not stop at {D}. ' + (f'If Omar {s.lessw}, subtract.' if d > 0 else f'If Omar {s.morew}, add.'), f'“It was {s.say(v)}. Now it is {A}.”')
     # ---- 2 of them
     def nl2(s, a, b, A): m, n = max(a, b), min(a, b); x, y = ('A', 'B') if a > b else ('B', 'A'); return nline(max(0, n - s.step), min(s.top, m + s.step), s.sp if s.mi > 1 else s.step, [[n, vf(s.say(n)), y, 'y'], [m, vf(s.say(m)), x, 'g']], [[n, m, s.say(m - n), 'o']], [(f'{y} is at [y:{s.say(n)}].', 1, 0), (f'{x} is at [g:{s.say(m)}].', 2, 0), (f'From {s.say(n)} to {s.say(m)} is [o:{s.say(m - n)}]. The answer is [a:{A}].', 2, 1, 'The jump from one to the other is the difference.', f'The answer is *{A}*.')], A)
     def diff(s, a, b, done=0):
-        m, n = max(a, b), min(a, b); x, y = ('A', 'B') if a > b else ('B', 'A'); A = s.say(m - n); return make(s.qdiff.format(x=x, y=y), [f'A shows [[{s.say(a)}]]. B shows [[{s.say(b)}]]', f'Subtract: {s.say(m)} − {s.say(n)} = [[{A}]]', f'Write: [[{A}]] {s.cmpw}'], f'{A} {s.cmpw}', [s.nl2(a, b, A)], ('I read both. / I take the small one from the big one.', f'{x} is [{A}] {s.cmpw}.' if s.nam == 'scale' else f'{x} has [{A}] {s.cmpw}.'), s.cv(m), done, s.two_(a, b), s.two_(a, b, True), A, [s.two_(a, b), s.two_(a, b, True)], s.big)
+        m, n = max(a, b), min(a, b); x, y = ('A', 'B') if a > b else ('B', 'A'); A = s.say(m - n); return make(s.qdiff.format(x=x, y=y), [f'Read both: A [[{s.say(a)}]], B [[{s.say(b)}]]', f'Subtract: {s.say(m)} − {s.say(n)} = [[{A}]]', f'Write the answer: [[{A}]] {s.cmpw}'], f'{A} {s.cmpw}', [s.nl2(a, b, A)], ('I read both. / I take the small one from the big one.', f'{x} is [{A}] {s.cmpw}.' if s.nam == 'scale' else f'{x} has [{A}] {s.cmpw}.'), s.cv(m), done, s.two_(a, b), s.two_(a, b, True), A, [s.two_(a, b), s.two_(a, b, True)], s.big)
     def diffd(s, a, b, done=0):
         d = b - a; A = s.say(b); D = s.say(abs(d)); return make(s.qdiffd.format(d=D, w=(s.cmpw if d > 0 else s.cmpl)), [f'A shows [[{s.say(a)}]]', f'{"Add" if d > 0 else "Subtract"}: {s.say(a)} {"+" if d > 0 else "−"} {D} = [[{A}]]', s.end(A)], A, [s.nl2(a, b, A)], (f'I read A. / I go {"up" if d > 0 else "down"} {D}.', f'B shows [{A}].'), s.cv(b), done, s.two_(a, b, B=False), s.two_(a, b, True), A, [s.two_(a, b, B=False), s.two_(a, b, True)], s.big)
     def chD(s, a, b):
         m, n = max(a, b), min(a, b); x, y = ('A', 'B') if a > b else ('B', 'A'); A = s.say(m - n)
-        return chart(s.nd, s.qdiff.format(x=x, y=y), [('Read both', f'A shows {{b:{s.say(a)}}}. B shows {{o:{s.say(b)}}}.', s.two_(a, b, True)), ('Subtract', f'Take the small number from the big one: {{y:{A}}}', svg(150, tx(110, 56, f'{s.say(m)} − {s.say(n)}', round(min(26, 200 / len(f"{s.say(m)} − {s.say(n)}") / .54), 1)) + big('= ' + A, 26, 76))), ('Say which one', f'{x} is {{y:{A}}} {s.cmpw}. {{g:✓}}' if s.nam == 'scale' else f'{x} has {{y:{A}}} {s.cmpw}. {{g:✓}}', svg(150, tx(110, 60, x, 40, BL) + big(f'{A} {s.cmpw}', 24, 78)))], 'Read each one with its own numbers. Do not guess from the picture.', f'“{x} has {s.say(m)}. {y} has {s.say(n)}. The difference is {A}.”')
+        return chart(s.nd, s.qdiff.format(x=x, y=y), [('Read both', f'A shows {{b:{s.say(a)}}}. B shows {{o:{s.say(b)}}}.', s.two_(a, b, True)), ('Subtract', f'Take the small number from the big one: {{y:{A}}}', svg(150, tx(110, 56, f'{s.say(m)} − {s.say(n)}', round(min(26, 200 / len(f"{s.say(m)} − {s.say(n)}") / .54), 1)) + big('= ' + A, 26, 76))), ('Write the answer', f'{x} is {{y:{A}}} {s.cmpw}. {{g:✓}}' if s.nam == 'scale' else f'{x} has {{y:{A}}} {s.cmpw}. {{g:✓}}', svg(150, tx(110, 60, x, 40, BL) + big(f'{A} {s.cmpw}', 24, 78)))], 'Read each one with its own numbers. Do not guess from the picture.', f'“{x} has {s.say(m)}. {y} has {s.say(n)}. The difference is {A}.”')
     # ---- is it right
     def wrong(s, v):
         lo, hi = s.lohi(v)
@@ -263,11 +271,11 @@ class Scale(Dev):
     # ---- how to read it
     def chart(s, v):
         lo, hi = s.lohi(v); A = s.say(v); e = s.eye
-        if s.on(v): c = [('Look at the numbers', (f'Start at 0. Each mark is {{b:{s.say(s.step)}}}.' if s.lab != s.step else f'They start at 0 and go up in {{b:{s.say(s.step) if s.two else co(s.step) + "s"}}}.'), svg(150, s.inner(None, col=True, lit=[0, s.lab]))), (f'Find the {e}', f'The {{o:{e}}} is at {{o:{s.nm(v)}}}.', svg(150, s.inner(v, col=True, lit=[v]))), ('Write the unit too', f'It is {{y:{A}}}. {{g:✓}}', svg(150, big(A, 34, 52)))]
-        elif s.half(v): c = [('Find the 2 numbers', f'It is between {{b:{co(lo)}}} and {{b:{co(hi)}}}.', svg(150, s.inner(v, col=True, lit=[lo, hi]))), ('Look at the middle', f'The {{o:{e}}} is {{o:halfway}}.', svg(150, half_(co(lo), co(hi), co(v) if isinstance(v, int) else v))), ('Write the unit too', f'It is {{y:{A}}}. {{g:✓}}', svg(150, big(A, 32, 52)))]
+        if s.on(v): c = [('Look at the numbers', (f'Go up by {{y:{co(s.lab)}}}. Each mark is {{b:{s.say(s.step)}}}.' if s.lab != s.step else f'They start at 0 and go up by {{b:{s.say(s.step) if s.two else co(s.step)}}}.'), svg(150, s.inner(None, col=True, lit=[0, s.lab]))), (f'Find the {s.eye2}', f'The {{o:{e}}} is at {{o:{s.nm(v)}}}.', svg(150, s.inner(v, col=True, lit=[v]))), ('Write the unit', f'It is {{y:{A}}}. {{g:✓}}', svg(150, big(A, 34, 52)))]
+        elif s.half(v): c = [('Find the 2 numbers', f'It is between {{b:{co(lo)}}} and {{b:{co(hi)}}}.', svg(150, s.inner(v, col=True, lit=[lo, hi]))), ('Look at the middle', f'The {{o:{e}}} is {{o:halfway}}.', svg(150, half_(co(lo), co(hi), co(v) if isinstance(v, int) else v))), ('Write the unit', f'It is {{y:{A}}}. {{g:✓}}', svg(150, big(A, 32, 52)))]
         else:
             k = round((v - lo) / s.sp); T_ = f'{co(s.step)} {s.un if not s.two else s.two[1]}'
-            c = [('Read the number before', f'The {{o:{e}}} is past {{b:{s.nm(lo)}}}, not at {s.nm(hi)} yet.', svg(150, s.inner(v, col=True, lit=[lo]))), ('What is 1 small space?', f'{{b:{T_}}} has {s.mi} small spaces. Each one is {{o:{s.small()}}}.', svg(150, spaces(s.nm(lo), s.nm(hi), s.mi, k, s.sp))), ('Count on', f'{{b:{s.say(lo)}}} and {{o:{co((v - lo))} {s.two[1] if s.two else s.un}}}. It is {{y:{A}}}. {{g:✓}}' if lo else f'Count {k} spaces: {{y:{A}}}. {{g:✓}}', svg(150, big(A, 32, 52)))]
+            c = [('Number before', f'The {{o:{e}}} is past {{b:{s.nm(lo)}}}, not at {s.nm(hi)} yet.', svg(150, s.inner(v, col=True, lit=[lo]))), ('1 small space', f'{{b:{T_}}} has {s.mi} small spaces. Each one is {{o:{s.small()}}}.', svg(150, spaces(s.nm(lo), s.nm(hi), s.mi, k, s.sp))), ('Count on', f'{{b:{s.say(lo)}}} and {{o:{co((v - lo))} {s.two[1] if s.two else s.un}}}. It is {{y:{A}}}. {{g:✓}}' if lo else f'Count {k} spaces: {{y:{A}}}. {{g:✓}}', svg(150, big(A, 32, 52)))]
         bad = f'Do not read the next number. Look where the {e} really is.' if s.on(v) else f'It is past {s.nm(lo)}, but it is not {s.nm(hi)}. Look between the numbers.' if s.half(v) else f'1 small space is not always 1. Here it is {s.small()}.' if s.sp != 1 else 'Count the spaces, not the marks.'
         return chart(s.nr, s.ask(v), c, bad, f'“It is at {s.nm(v)}. It is {A}.”' if s.on(v) else f'“It is between {s.nm(lo)} and {s.nm(hi)}. It is {A}.”')
 def eqv(s, v, d): A, B, C = s.say(v), s.say(abs(d)), s.say(v + d); t = f'{"+" if d > 0 else "−"} {B}'; return tx(110, 44, A, 24, BL) + tx(110, 78, t, 24, OR) + ln(40, 88, 180, 88) + big(C, 25, 98)
@@ -280,9 +288,9 @@ def spaces(a, b, n, k, sp):
 
 class Dial(Scale):
     """a round scale: 0 is at the bottom left, the numbers go around like a clock"""
-    nam, eye, ref, cmpw, cmpl = 'scale', 'arrow', 'The mass', 'heavier', 'lighter'; nr = 'Read the scale'; nd = 'How much heavier?'
+    nam, eye, ref, cmpw, cmpl = 'scale', 'arrow', 'The mass', 'heavier', 'lighter'; eye2, morew, lessw = 'arrow', 'puts on more', 'takes some off'; nr = 'Read the scale'; nd = 'How much heavier?'
     more, less, qn, qnd = '{who} puts on {d} more.', '{who} takes off {d}.', 'What is the mass now?', 'Draw the new arrow.'; qdiff = 'How much heavier is {x} than {y}?'; qdiffd = 'B is {d} {w} than A. Draw the arrow on B.'
-    def __init__(s, *a, things=('box', 'bag', 'book', 'parcel'), **k): super().__init__(*a, **k); s.things = things
+    def __init__(s, *a, things=('box', 'bag', 'book', 'package'), **k): super().__init__(*a, **k); s.things = things
     def ask(s, v): return f'What is the mass of the {s.things[int(v * 7 // max(1, s.sp)) % len(s.things)]}?'
     def askd(s, v): return f'Draw an arrow to show {s.say(v)}.'
     def askf(s, v, who): return f'{who} wants to show {s.say(v)}. The arrow is wrong. Draw it right on the second scale.'
@@ -315,11 +323,11 @@ class Dial(Scale):
     def fix(s, v, who, done=0): p = super().fix(v, who, done); p['tools'] = p['tools'][1:]; return p
 
 class Jug(Scale):
-    nam, eye, ref, cmpw, cmpl = 'jug', 'top of the water', 'The volume', 'more', 'less'; nr = 'Read the jug'; nd = 'How much more water?'
-    more, less, qn, qnd = '{who} pours in {d} more.', '{who} pours out {d}.', 'How much water is in the jug now?', 'Draw the new water line.'; qdiff = 'How much more water is in {x} than in {y}?'; qdiffd = 'B has {d} {w} water than A. Draw the water in B.'
+    nam, eye, ref, cmpw, cmpl = 'pitcher', 'top of the water', 'The volume', 'more', 'less'; eye2, morew, lessw = 'water', 'pours in more', 'pours some out'; nr = 'Read the pitcher'; nd = 'How much more water?'
+    more, less, qn, qnd = '{who} pours in {d} more.', '{who} pours out {d}.', 'How much water is in the pitcher now?', 'Draw the new water line.'; qdiff = 'How much more water is in {x} than in {y}?'; qdiffd = 'B has {d} {w} water than A. Draw the water in B.'
     def ask(s, v): return 'What is the volume of the water?'
     def askd(s, v): return f'Draw the water. The volume is {s.say(v)}.'
-    def askf(s, v, who): return f'{who} wants {s.say(v)} of water. The first jug is wrong. Draw the water in the second jug.'
+    def askf(s, v, who): return f'{who} wants {s.say(v)} of water. The first pitcher is wrong. Draw the water in the second pitcher.'
     def end(s, A): return f'Draw the water line at [[{A}]]'
     def inner(s, v, col=False, hint=False, r=1, lit=()):
         W, H = (82, 118) if r == 1 else (52, 106); x, y = 110 - W / 2 + (8 if r == 1 else 12), 12 if r == 1 else 10; b = y + H; h = lambda q: b - (H - 8) * q / s.top; o = ''; n = round(s.top / s.step)
@@ -342,7 +350,7 @@ class Jug(Scale):
         j = dict(k='jug', value=v, max=s.top, step=s.sp if s.mi > 1 else s.step, unit=s.un); on = v % (s.sp if s.mi > 1 else s.step / 2) == 0
         return ([j] if on and s.nm(s.top) and not s.two else []) + [s.nl(v, 'Volume:')]
     def toold(s, v): return [s.nl(v, 'Volume:')]
-    def cv(s, v): return (['Pour water into a real jug.', 'Put your eyes at the top of the water.', f'Read it: {s.say(v)}.'], ['Look at the numbers on the jug.', 'Find the top of the water.', f'Write {s.say(v)}.'])
+    def cv(s, v): return (['Pour water into a real pitcher.', 'Put your eyes at the top of the water.', f'Read it: {s.say(v)}.'], ['Look at the numbers on the pitcher.', 'Find the top of the water.', f'Write {s.say(v)}.'])
     def right(s, v, who, ok, done=0): p = super().right(v, who, ok, done); p['tools'] = p['tools'][-1:]; return p
 
 def changeT(d, r, w, vals, steps, name=None):

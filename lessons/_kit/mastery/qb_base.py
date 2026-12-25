@@ -127,15 +127,16 @@ def boxed(rows, h=150, z=20, W=220):
         sp = re.sub(r'\{([borg]):([^{}]*)\}', lambda q: f'<tspan fill="{dict(b=BL, o=OR, r=RE, g=GR)[q[1]]}">{q[2]}</tspan>', L); o += tx(W / 2, round(y + g * i + s * .36, 1), sp, round(s, 1))
     return svg(h, o, W)
 
-def mk(q, how, ans, short, tools, say, cv, a='', key='', fig=None, s=None, done=0, big=False, pic='', story=True):
-    """a problem with its pictures. s = the words the tools read"""
+def mk(q, how, ans, short, tools, say, cv, a='', key='', fig=None, s=None, done=0, big=False, pic='', story=True, did=''):
+    """a problem with its pictures. s = the words the tools read;
+    did = the picture with step 1 done on it (when step 1 is ticked)"""
     says = lambda h: re.search(r'(^|[^\d.,/|] ?)' + re.escape(short) + r'(?![\d/]|[.,]\d)', ' ' + re.sub(r'\[\[(?:w\|)?|\]\]', '', ' | '.join(h)))      # the test's own rule: the Steps end on the answer
     how = list(how)
     if not says(how) and how[-1].endswith(f'[[{short[:-1]}]]') and short[-1] == '°': how[-1] = how[-1][:-2] + '°]]'
-    if not says(how): how = how + [f'So [[w|{short}]]'] if len(how) < 4 else how[:-1] + [how[-1] + f'. So [[w|{short}]]']
+    if not says(how): how = how + [f'So [[w|{short}]]'] if len(how) < 3 else how[:-1] + [how[-1] + f'. So [[w|{short}]]']
     assert says(how), (q, short, how)
     p = P(q, how, ans, tools, say, cv, q=story, done=done, pic=pic); p['fig'] = list(fig or (a, key)); assert p['fig'][0] and p['fig'][1], q
-    p['sum'] = [s or q, short, ('So the' if short in ('Yes', 'No') and any(t['k'] in ('turns', 'angle') for t in tools) else 'The') + f' answer is {short}.']; return art(p, a, key, short, big)
+    p['sum'] = [s or q, short, ('So the' if short in ('Yes', 'No') and any(t['k'] in ('turns', 'angle') for t in tools) else 'The') + f' answer is {short}.']; return art(p, done and did or a, key, short, big)
 def fin(p, t):
     """the tools' closing sentence, when their own plan says the answer too early"""
     p['sum'][2] = t; return p

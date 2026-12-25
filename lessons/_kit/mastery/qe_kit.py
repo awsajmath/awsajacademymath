@@ -100,8 +100,17 @@ def mk(q, how, ans, short, tools, say, cv, a='', k='', fig=None, done=0, big=Tru
     if sm: p['sum'] = list(sm)
     return art(p, a, k, str(short), big)
 def yn(ok): return 'Yes' if ok else 'No'
+def inn(v): return re.sub(r'^<svg[^>]*>|</svg>$', '', v)
+def put_(v, x, y, k=1): return f'<g transform="translate({x:g} {y:g})' + (f' scale({k:g})' if k != 1 else '') + f'">{inn(v)}</g>'
+def work(fin, own=()):
+    """w = (picture with nothing done, picture with the ticked step on it): what Work here shows in a Finish it problem. None = the question's own picture"""
+    for p in list(fin) + list(own):
+        w = p.pop('w', None)
+        if w and any(p is q for q in fin) and w[min(p['done'], 1)]: p['art'] = w[min(p['done'], 1)]
 def lesson(slug, types, ex, info):
     g = slug[0].upper() if slug[0] == 'k' else slug[1]
+    for n, c, f, o in types: work(f, o)
+    work((), ex)
     return dict(grade=g, cls='gk' if g == 'K' else 'g' + g, std=info['ccss'].replace(', ', ' · '), title=info['title'], types=[dict(name=n, chart=c, finish=f, own=o) for n, c, f, o in types], exit=ex)
 
 def lessons(): return {}

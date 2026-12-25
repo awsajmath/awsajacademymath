@@ -13,7 +13,7 @@ class Tf(G):
     def key(s): return 'x', s.n, s.k
     def how(s):
         a, b = s.n * s.p, s.n * s.q_
-        return [f'{s.n} × 10 = [[{a}]]', f'{f"Take away {s.n}" if s.n < 10 else "Subtract"}: {a} {M} {s.n} = [[{s.t}]]', f'Write: {s.e} = [[{s.t}]]'] if s.k == 9 else [f'{s.n} × {s.p} = [[{a}]]', f'{s.n} × {s.q_} = [[{b}]]', f'Add: {a} + {b} = [[{s.t}]]']
+        return [f'Use × 10: {s.n} × 10 = [[{a}]]', f'Take away 1 group: {a} {M} {s.n} = [[{s.t}]]', f'Write the answer: {s.e} = [[{s.t}]]'] if s.k == 9 else [f'Split the {s.k}: {s.p} and [[{s.q_}]]', f'Find the 2 parts: [[{a}]] and [[{b}]]', f'Add the parts: {a} + {b} = [[{s.t}]]']
     def say(s): return f'9 is 1 less than 10. / I find {s.n} × 10. / Then I take away {s.n}.' if s.k == 9 else f'{s.k} is {s.p} and {s.q_}. / I multiply by {s.p} and by {s.q_}. / Then I add.'
     def cv(s): return ([f'Make {s.n} rows of 10 counters.', 'Take 1 counter away from each row.', 'Count what is left.'], [f'Draw {s.n} rows of 10 dots.', 'Cross out the last dot in each row.', f'Subtract: {s.n * 10} {M} {s.n}.']) if s.k == 9 else ([f'Make {s.n} rows of {s.k} counters.', f'Use 1 color for {s.p} in each row and a new color for {s.q_}.', 'Count each color. Add.'], [f'Draw {s.n} rows of {s.k} dots.', f'Draw a line after {s.p} dots.', 'Find the 2 parts. Add.'])
     def tools(s): return fact_tools(s.n, s.k)
@@ -34,7 +34,7 @@ class Dv(G):
     def __init__(s, n, k): s.n, s.k = n, k; s.t = n * k; s.a = str(n); s.e = f'{s.t} ÷ {k}'; s.b = 10 if n > 10 else 5 if n > 5 else 2; s.m = n - s.b; s.title = f'Divide by {k}'
     def key(s): return 'd', s.n, s.k
     def ok(s): return s.n > 2
-    def how(s): b, k = s.b, s.k; return [f'{b} groups: {b} × {k} = [[{b * k}]]', f'What is left? {s.t} {M} {b * k} = [[{s.m * k}]]', f'{s.m * k} is [[{s.m}]] more group{s_(s.m)} of {k}', f'Add the groups: {b} + {s.m} = [[{s.n}]]']
+    def how(s): b, k = s.b, s.k; return [f'Use a fact: {b} × {k} = [[{b * k}]]', f'Find what is left: {s.t} {M} {b * k} = [[{s.m * k}]]', f'Count the groups: {b} + [[{s.m}]] = [[{s.n}]]']
     def say(s): return f'I know {s.b} groups of {s.k}. / I see how many more groups / make {s.t}.'
     def cv(s): return ([f'Take {s.t} counters.', f'Make groups of {s.k}.', 'Count the groups.'], [f'Draw a number line from 0 to {s.t}.', f'Jump {s.b} groups of {s.k}.', f'Jump more groups of {s.k} to get to {s.t}.'])
     def tools(s): return div_tools(s.t, s.k, s.n)
@@ -59,7 +59,7 @@ class Mi(G):
     def sq(s): return f'{s.n} × {s.k} = ?' if s.f == 2 else f'{s.t} ÷ {s.k} = ?'
     def how(s):
         n, k, t = s.n, s.k, s.t
-        return [f'The whole is [[{t}]].', f'Divide: {t} ÷ {k} = [[{n}]]', f'Check: {s.F.format(f"[[{n}]]")}'] if s.f != 2 else ['What is missing? [[the whole]]', f'Multiply: {n} × {k} = [[{t}]]', f'Check: {t} ÷ {k} = [[{n}]]']
+        return [f'Find the whole: put [[{t}]] on top', f'Divide or multiply: {t} ÷ {k} = [[{n}]]', f'Check: {s.F.format(f"[[{n}]]")}'] if s.f != 2 else ['Find the whole: put [[?]] on top', f'Divide or multiply: {n} × {k} = [[{t}]]', f'Check: {t} ÷ {k} = [[{n}]]']
     def say(s): return 'The whole is missing, / so I multiply the 2 parts.' if s.f == 2 else 'I know the whole and 1 number, / so I divide.'
     def cv(s):
         if s.f == 2: return ([f'Make {s.n} groups of {s.k} counters.', 'Put them together.', 'Count the whole.'], ['Draw a triangle. The whole goes on top.', f'Write {s.n} and {s.k} under it.', 'Multiply to find the whole.'])
@@ -70,8 +70,8 @@ class Mi(G):
     def figs(s): return s.T(), s.T(False)
     def cards(s):
         n, k, t = s.n, s.k, s.t; L = eqs((s.F.format('?'), '#111'), (s.fin(), '#111', 1), y=56, g=50)
-        if s.f == 2: return [('Find the whole', f'In {s.F.format("?")}, the {{y:first number}} is the whole.', s.T()), ('Multiply', f'Multiply the other 2 numbers: {{b:{n}}} × {{o:{k}}} = {{y:{t}}}.', s.T(False)), ('Check', f'Put {{y:{t}}} in the blank. {{g:✓}}', L)], 'The whole is the biggest number here.', f'“The whole is missing, so I multiply. It is {t}.”'
-        return [('Find the whole', f'{t} is the {{y:whole}}. It goes on top.', s.T()), ('Divide', f'{t} ÷ {{o:{k}}} = {{b:{n}}}.', s.T(False)), ('Check', f'Put {{y:{n}}} in the blank. Is it true? {{g:✓}}', L)], f'Do not multiply {k} and {t}. {t} is the whole.' if s.f < 2 else f'Do not multiply {t} and {k}. {t} is the whole.', f'“The whole is {t}. {t} divided by {k} is {n}.”'
+        if s.f == 2: return [('Find the whole', f'In {s.F.format("?")}, the {{y:first number}} is the whole.', s.T()), ('Divide or multiply', f'The whole is missing, so multiply: {{b:{n}}} × {{o:{k}}} = {{y:{t}}}.', s.T(False)), ('Check', f'Put {{y:{t}}} in the blank. {{g:✓}}', L)], 'The whole is the biggest number here.', f'“The whole is missing, so I multiply. It is {t}.”'
+        return [('Find the whole', f'{t} is the {{y:whole}}. It goes on top.', s.T()), ('Divide or multiply', f'We know the whole, so divide: {t} ÷ {{o:{k}}} = {{b:{n}}}. Is the whole missing? Multiply.', s.T(False)), ('Check', f'Put {{y:{n}}} in the blank. Is it true? {{g:✓}}', L)], f'Do not multiply {k} and {t}. {t} is the whole.' if s.f < 2 else f'Do not multiply {t} and {k}. {t} is the whole.', f'“The whole is {t}. {t} divided by {k} is {n}.”'
 
 
 class Fam(G):
@@ -84,7 +84,7 @@ class Fam(G):
     def sq(s): return f'{s.t} ÷ {s.k} = ?'
     def fin(s): return s.a
     def said(s): return f'{s.t} ÷ {s.k} = [{s.n}]. / {s.t} ÷ {s.n} = [{s.k}].'
-    def how(s): return [f'The whole goes first: [[{s.t}]]', f'Divide by {s.k}: {s.t} ÷ {s.k} = [[{s.n}]]', f'Divide by {s.n}: {s.t} ÷ {s.n} = [[{s.k}]]']
+    def how(s): return [f'Find the whole: [[{s.t}]]', f'Divide by {s.k}: {s.t} ÷ {s.k} = [[{s.n}]]', f'Divide by {s.n}: {s.t} ÷ {s.n} = [[{s.k}]]']
     def say(s): return f'The whole is {s.t}. / I divide it by each number.'
     def cv(s): return ([f'Make {s.n} rows of {s.k} counters.', f'Count the rows: {s.t} ÷ {s.k}.', f'Count the counters in 1 row: {s.t} ÷ {s.n}.'], ['Draw a triangle.', f'Write {s.t} on top. Write {s.n} and {s.k} under it.', 'Start with the top number. Divide by each other number.'])
     def tools(s): return [dict(k='factfamily', whole=s.t, parts=[s.n, s.k]), dict(k='multchart', hit=[s.n, s.k]), dict(k='array', rows=s.n, cols=s.k)]
@@ -103,9 +103,9 @@ class Mul(G):
     def fin(s): return f'Yes. {s.lo + 1} × {s.k} = {s.t}' if s.yes else f'No. {s.t} is between {s.L} and {s.H}'
     def ans(s): return s.end()
     def said(s): return f'{s.t} is [{"" if s.yes else "not "}a multiple of {s.k}].'
-    def how(s): return [f'{s.lo} × {s.k} = [[{s.L}]]', f'{s.lo + 1} × {s.k} = [[{s.H}]]', f'Did we say {s.t}? [[{s.a}]]']
-    def say(s): return f'I count in {s.k}s. / I look for {s.t}.'
-    def cv(s): return ([f'Take {s.t} counters.', f'Make groups of {s.k}.', 'Are some counters left over?'], [f'Count in {s.k}s on a number line.', f'Stop near {s.t}.', f'Did you land on {s.t}?'])
+    def how(s): return [f'Count by {s.k}s: {s.k}, {2 * s.k}, [[{3 * s.k}]]', f'Go near {s.t}: [[{s.L}]] and [[{s.H}]]', f'Look for {s.t}: did we say it? [[{s.a}]]']
+    def say(s): return f'I count by {s.k}s. / I look for {s.t}.'
+    def cv(s): return ([f'Take {s.t} counters.', f'Make groups of {s.k}.', 'Are some counters left over?'], [f'Count by {s.k}s on a number line.', f'Stop near {s.t}.', f'Did you land on {s.t}?'])
     def tools(s): return [dict(k='hundred', multiples=s.k), dict(k='multchart', col=s.k)]
     def nl(s, m=True, y=74):
         L = [s.L - s.k, s.L, s.H]; o = oline(L, [f'+{s.k}'] * 2, y)
@@ -113,7 +113,7 @@ class Mul(G):
         x = 110 + 84 * (s.t - s.L) / s.k; return o + (f'<path d="M{x:.1f} {y - 9}v18" stroke="{RE}" stroke-width="3"/>' + tx(round(x, 1), y + 50, s.t, 19, RE) + arr(x, y + 34, x, y + 12, RE) if m else '')
     def figs(s): return s.nl(False, 60), s.nl(True, 60)
     def pic0(s): return oline([s.L - s.k, '', ''], [f'+{s.k}'] * 2, 54)
-    def cards(s): return [(f'Count in {s.k}s', f'Every number you say is a {{o:multiple of {s.k}}}.', oline([0, s.k, 2 * s.k, 3 * s.k], [f'+{s.k}'] * 3, 82)), (f'Go near {s.t}', f'{s.lo} × {s.k} = {{b:{s.L}}} and {s.lo + 1} × {s.k} = {{b:{s.H}}}.', eqs((f'{s.lo} × {s.k} = {s.L}', BL), (f'{s.lo + 1} × {s.k} = {s.H}', BL), y=56, g=50)), (f'Look for {s.t}', f'We jump over {{r:{s.t}}}. {{y:No}}, it is not a multiple of {s.k}. {{g:✓}}', s.nl(True, 62))], f'Do not look only at the last digit. Count in {s.k}s.', f'“{s.L}, {s.H}. I did not say {s.t}, so it is not a multiple of {s.k}.”'
+    def cards(s): return [(f'Count by {s.k}s', f'Every number you say is a {{o:multiple of {s.k}}}.', oline([0, s.k, 2 * s.k, 3 * s.k], [f'+{s.k}'] * 3, 82)), (f'Go near {s.t}', f'{s.lo} × {s.k} = {{b:{s.L}}} and {s.lo + 1} × {s.k} = {{b:{s.H}}}.', eqs((f'{s.lo} × {s.k} = {s.L}', BL), (f'{s.lo + 1} × {s.k} = {s.H}', BL), y=56, g=50)), (f'Look for {s.t}', f'We jump over {{r:{s.t}}}. {{y:No}}, it is not a multiple of {s.k}. {{g:✓}}', s.nl(True, 62))], f'Do not look only at the last digit. Count by {s.k}s.', f'“{s.L}, {s.H}. I did not say {s.t}, so it is not a multiple of {s.k}.”'
 
 
 class From3(G):
@@ -124,7 +124,7 @@ class From3(G):
     def show(s): return f'{s.g}. Find {s.e}.'
     def text(s): return f'{s.g}<br>Find {s.e}.'
     def sum(s): return ' + '.join([str(s.f)] * s.m)
-    def how(s): return [f'{s.b} is [[{s.m}]] × {s.b0}', f'{"Double" if s.m == 2 else "Add"}: {s.sum()} = [[{s.t}]]', f'Write: {s.e} = [[{s.t}]]']
+    def how(s): return [f'Start with the fact: {s.g}', f'Make {s.b}: it is [[{s.m}]] × {s.b0}', f'{"Double it" if s.m == 2 else "Add 3 times"}: {s.sum()} = [[{s.t}]]']
     def say(s): return f'{s.b} is {"double" if s.m == 2 else "3 times"} {s.b0}. / So the answer is {"double" if s.m == 2 else "3 times"} {s.f}.'
     def cv(s): return ([f'Make {s.n} rows of {s.b0} counters.', f'Make it {s.m} times.', 'Put them side by side. Count.'], [f'Draw a box for {s.g}.', f'Draw {s.m} boxes side by side.', 'Add the boxes.'])
     def tools(s): return [dict(k='areamodel', a=s.n, b=s.b, split=[[s.n], [s.b0] * s.m]), dict(k='multchart', hit=[s.n, s.b]), dict(k='array', rows=s.n, cols=s.b)]
@@ -137,7 +137,7 @@ class From3(G):
 class Join(G):
     def __init__(s, p, q, k): s.p, s.q_, s.k = p, q, k; s.n = p + q; s.t = s.n * k; s.a = str(s.t); s.e = f'{p} × {k} + {q} × {k}'; s.title = f'Put groups of {k} together'
     def key(s): return 'j', *sorted((s.p, s.q_))
-    def how(s): return [f'Groups: {s.p} + {s.q_} = [[{s.n}]]', f'{s.n} groups of {s.k}: {s.n} × {s.k} = [[{s.t}]]', f'Check: {s.p * s.k} + {s.q_ * s.k} = [[{s.t}]]']
+    def how(s): return [f'See the groups: draw {s.p} and {s.q_}', f'Add the groups: {s.p} + {s.q_} = [[{s.n}]]', f'Multiply by {s.k}: {s.n} × {s.k} = [[{s.t}]]']
     def say(s): return f'{s.p} groups and {s.q_} group{s_(s.q_)} make {s.n} groups. / Every group has {s.k}.'
     def cv(s): return ([f'Make {s.p} groups of {s.k} counters.', f'Make {s.q_} more group{s_(s.q_)} of {s.k}.', 'Count all the groups.'], [f'Draw {s.p} blue rows of {s.k} dots.', f'Draw {s.q_} orange row{s_(s.q_)} of {s.k} dots.', 'Count all the rows.'])
     def tools(s): return [dict(k='expression', expr=s.e), dict(k='equalgroups', groups=s.n, each=s.k, total='?'), dict(k='barmodel', mode='partwhole', whole='?', parts=[s.p * s.k, s.q_ * s.k], answer=s.t)]
@@ -153,7 +153,8 @@ class One(G):
     def __init__(s, n, z, back=False): s.n, s.z, s.back = n, z, back; s.g, s.h = (z, n) if back else (n, z); s.t = n * z; s.a = str(s.t); s.e = f'{s.g} × {s.h}'; s.title = f'Multiply by {z}'
     def key(s): return 'o', s.n, s.z
     def show(s): return s.e
-    def how(s): return [f'How many groups? [[{s.g}]]', f'In each group: [[{s.h}]]', f'So {s.e} = [[{s.t}]]']
+    def how(s): return [f'Make the groups: [[{s.g}]] group{s_(s.g)}', f'Look in the groups: [[{s.h}]] in each', f'Write the answer: {s.e} = [[{s.t}]]']
+    def card1(s): return s.plates(22, 100) if s.n < 22 else eqs((f'{s.g} group{s_(s.g)}', BL), (f'{s.h} in each', OR), y=56)
     def say(s): return ('1 group stays the same.' if s.back else 'There is 1 in each group.') + f' / {s.n} times 1 is {s.n}.' if s.z else ('There are no groups.' if s.back else 'Every group is empty.') + ' / So the answer is 0.'
     def cv(s): p = f'Put {s.h} counter{s_(s.h)} on each plate.' if s.h else 'Put nothing on the plates.'; return ([f'Take {s.g} plate{s_(s.g)}.' if s.g else 'Take no plates.', p, 'Count all the counters.'], [f'Draw {s.g} circle{s_(s.g)}.' if s.g else 'Draw no circles.', f'Draw {s.h} dot{s_(s.h)} in each circle.' if s.h else 'Leave the circles empty.', 'Count all the dots.'])
     def tools(s):
@@ -179,7 +180,7 @@ class OneMi(G):
     def show(s): return s.F.format('{y:?}')
     def fill(s, v): return s.F.format(v)
     def sq(s): return f'{s.n} × {s.z} = ?'
-    def how(s): return ['Is the answer 0? [[' + ('No' if s.z else 'Yes') + ']]'] + ([f'Is it still {s.n}? [[Yes]]'] if s.z else []) + [f'Missing number: [[{s.z}]]', f'Check: ' + s.fill(f'[[{s.z}]]')]
+    def how(s): return [f'Look at the answer: it is [[{s.t}]]', f'Ask: 0 or 1? [[{s.z}]]', 'Write it: ' + s.fill(f'[[{s.z}]]')]
     def say(s): return f'The answer is {"still " + str(s.n) if s.z else "0"}. / So I multiply by {s.z}.'
     def cv(s): return ([f'Think of {s.n} plates.', f'The answer is {s.t} in all.', f'What is on each plate? {s.z}.'], [f'Write {s.show().replace("{y:?}", "?")}.', 'Look at the answer first.', 'Try 0. Try 1.'])
     def tools(s): return [dict(k='column', op='×', a=str(s.n), b=str(s.z), mode='steps')] * (not s.bk) + [dict(k='areamodel', a=s.n, b=s.z)] * s.z
@@ -190,7 +191,7 @@ class By1(G):
     """n ÷ 1 or n ÷ n"""
     def __init__(s, n, self_): s.n, s.self = n, self_; s.d = n if self_ else 1; s.r = 1 if self_ else n; s.a = str(s.r); s.e = f'{n} ÷ {s.d}'; s.title = 'Divide a number by itself' if self_ else 'Divide by 1'
     def key(s): return 'b1', s.n, s.d
-    def how(s): return [f'{s.n} in {s.n} groups: [[1]] in each', f'So {s.e} = [[1]]', f'Check: [[1]] × {s.n} = {s.n}'] if s.self else [f'{s.n} in 1 group: [[{s.n}]] in it', f'So {s.e} = [[{s.n}]]', f'Check: [[{s.n}]] × 1 = {s.n}']
+    def how(s): return [f'See the whole: [[{s.n}]] in {s.d} group{s_(s.d)}', f'Share: [[{s.r}]] in ' + ('each group' if s.self else 'the 1 group'), f'Write and check: {s.e} = [[{s.r}]]']
     def say(s): return f'Every group gets 1. / A number divided by itself is 1.' if s.self else 'There is only 1 group. / It gets all of them.'
     def cv(s): return ([f'Take {s.n} counters.', f'Share them between {s.d} plate{s_(s.d)}.', 'Count the counters on 1 plate.'], [f'Draw {s.d} circle{s_(s.d)}.', f'Share {s.n} dots.', 'Count the dots in 1 circle.'])
     def tools(s): return [dict(k='sharemat', total=s.n, groups=s.d, mode='share', answer=s.r)] * (s.n < 21) + [dict(k='barmodel', mode='share', total=s.n, groups=s.d, each='?', answer=s.r)] * (s.d < 25) + [dict(k='column', op='÷', a=s.n, b=s.d, layout='short')]
@@ -205,7 +206,7 @@ class By2(G):
     title = 'Divide 2 times'
     def __init__(s, t, d, first): s.t, s.d, s.first = t, d, first; s.r = t // d; s.x, s.y = (1, d) if first else (d, 1); s.m = t // s.x; s.a = str(s.r); s.e = f'{t} ÷ {s.x} ÷ {s.y}'
     def key(s): return 'b2', s.t, s.d
-    def how(s): return [f'First: {s.t} ÷ {s.x} = [[{s.m}]]', f'Then: {s.m} ÷ {s.y} = [[{s.r}]]', f'Write: {s.e} = [[{s.r}]]']
+    def how(s): return [f'Start on the left: {s.t} ÷ {s.x}', f'Write what you get: [[{s.m}]]', f'Divide again: {s.m} ÷ {s.y} = [[{s.r}]]']
     def say(s): return 'I go from left to right. / Dividing by 1 changes nothing.'
     def cv(s): return ([f'Take {s.t} counters.', f'Share them between {s.x}.', f'Share 1 group between {s.y}.'], ['Go from left to right.', f'Write the answer to {s.t} ÷ {s.x}.', f'Divide that by {s.y}.'])
     def tools(s): return [dict(k='expression', expr=s.e), dict(k='barmodel', mode='share', total=s.t, groups=s.d, each='?', answer=s.r)]
@@ -229,7 +230,7 @@ class Ar(G):
     def fin(s): return f'{s.e} = {s.a}'
     def sq(s): return f'{s.e} = ?'
     def said(s): return f'{s.e} = [{s.t}]. / The area is [{s.a}].'
-    def how(s): return [f'How many rows? [[{s.x}]]', f'Squares in each row: [[{s.y}]]', f'Multiply: {s.e} = [[{s.t}]]', f'Unit: [[{s.a}]]'] if s.u == 'units' else [f'Sides: [[{s.x} {s.u}]] and [[{s.y} {s.u}]]', f'Multiply: {s.e} = [[{s.t}]]', f'Unit: [[{s.a}]]']
+    def how(s): return [f'Find the 2 numbers: ' + (f'[[{s.x}]] rows of [[{s.y}]]' if s.u == 'units' else f'[[{s.x} {s.u}]] and [[{s.y} {s.u}]]'), f'Multiply: {s.e} = [[{s.t}]]', f'Write the unit: [[{s.a}]]']
     def say(s): return 'The rows are equal, / so I multiply.' if s.u == 'units' else 'Area is the squares inside. / I multiply the 2 sides.'
     def cv(s): return ([f'Make {s.x} rows of {s.y} square tiles.', 'Leave no gaps.', 'Count the tiles.'], [f'Draw a rectangle. Label the sides {s.x} and {s.y}.', f'Draw {s.x} rows of {s.y} squares.', 'Multiply.'])
     def tools(s): return [dict(k='grid', cols=s.y, rows=s.x), dict(k='areamodel', a=s.x, b=s.y, units=True), dict(k='multchart', hit=[s.x, s.y])]
@@ -245,7 +246,7 @@ class ArM(G):
     def show(s): i = s.t_.index('Find'); return s.t_[:i].format(t=f'{{b:{s.t}', a=f'{{o:{s.x}', u=s.u).replace(f'square {s.u}', f'square {s.u}}}').replace(f'{{o:{s.x} {s.u}', f'{{o:{s.x} {s.u}}}') + '{y:' + s.t_[i:] + '}'
     def fin(s): return f'{s.e} = {s.a}'
     def said(s): return f'{s.x} × [{s.y}] = {s.t}. / The side is [{s.a}].'
-    def how(s): return [f'Write: {s.x} × ? = [[{s.t}]]', f'Divide: {s.e} = [[{s.y}]]', f'Unit: [[{s.a}]]']
+    def how(s): return [f'Draw and label: {s.x} × ? = [[{s.t}]]', f'Divide: {s.e} = [[{s.y}]]', f'Write the unit: [[{s.a}]]']
     def say(s): return 'I know the area and 1 side, / so I divide.'
     def cv(s): return ([f'Take {s.t} square tiles.', f'Make rows. Put {s.x} tiles in each row.', 'Count the rows.'], [f'Draw a rectangle. Write {s.t} inside.', f'Label one side {s.x}.', 'Divide to find the other side.'])
     def tools(s): return [dict(k='areamodel', a=s.x, b=s.y), dict(k='array', rows=s.y, cols=s.x), dict(k='multchart', hit=[s.y, s.x])]
@@ -267,7 +268,7 @@ def lesson(slug, info):
     def two(k): L = TWO[:]; r.shuffle(L); return m.words('Solve in 2 steps', L[:7], lambda t: Two(*ab(k), R(3, 13), t))
     xw = lambda k: lambda t: X(*ab(k), '×', t); sw = lambda k: lambda t: (lambda n: X(n * k, *([k] if r.random() < .5 else [n]), '÷', t))(R(3, 11)); gw = lambda k: lambda t: (lambda n: Gr(n * k, *([k] if r.random() < .5 else [n]), '÷', t))(R(3, 11))
     def mixw(k, name='Solve a word problem'):
-        L = [(MUL[0], xw), (MUL[1], xw), (GROUP[0], gw), (MUL[2], xw), (SHARE[0], sw), (MUL[6], xw), (GROUP[1], gw)]; q = [pick(lambda: f(k)(t)) for t, f in L]; return m.type(name, q[0].chart(name), lambda i: word(q[1 + i], 1 - i), lambda i: word(q[3 + i]))
+        L = [(MUL[0], xw), (MUL[1], xw), (GROUP[0], gw), (MUL[2], xw), (SHARE[0], sw), (MUL[6], xw), (GROUP[1], gw)]; q = [pick(lambda: f(k)(t)) for t, f in L]; [setattr(x, 'mixed', True) for x in q]; return m.type(name, q[0].chart(name), lambda i: word(q[1 + i], 1 - i), lambda i: word(q[3 + i]))
     if slug == 'g3-the-3-6-and-9-times-tables':
         d3 = lambda b: m.three(lambda: From3(R(3, 13), 3, b), c=lambda x: 3 < x.n < 9, order=big); ty = [d3(6), d3(9), m.three(lambda: Dv(R(3, 11), r.choice([3, 6, 9])), c=lambda x: x.n > 5, name='Divide by 3, 6 or 9', order=lambda x: x.t)]
         ex = [prob(pick(lambda: From3(R(3, 11), 3, 9))), prob(pick(lambda: Dv(R(3, 11), r.choice([6, 9]))))]

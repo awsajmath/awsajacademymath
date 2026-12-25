@@ -24,7 +24,7 @@ class Unit(fracmul.Of):
     def ok(s): return s.n <= 50
     def neat(s): return s.b in (3, 4, 5) and s.k in range(3, 9)
     def okw(s): return s.n - s.b != s.k
-    def how(s): return [f'The bottom number is {s.b}. Make [[{s.b}]] equal parts.', f'Divide: {s.n} ÷ {s.b} = [[{s.k}]]', f'Check: {s.b} × {s.k} = [[{s.n}]]']
+    def how(s): return [f'Make equal parts: [[{s.b}]] parts', f'Take 1 part: {s.n} ÷ {s.b} = [[{s.k}]]', f'Check: {s.b} × {s.k} = [[{s.n}]]']
     def say(s): return f'I make {s.b} equal parts. / 1 part is the answer.'
     def cv(s): return ([f'Take {s.n} counters.', f'Share them into {s.b} equal groups.', 'Count 1 group.'], [f'Draw a bar with {s.b} equal parts.', f'Share {s.n} into the parts.', 'Read 1 part.'])
     def cards(s):

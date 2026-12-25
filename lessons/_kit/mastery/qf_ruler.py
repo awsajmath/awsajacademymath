@@ -34,12 +34,12 @@ class Ruler(Dev):
     def ends(s, v): a = s.st(v); b = a + F(v, s.sub); return a, (f'{int(b)} {b - int(b)}' if int(b) and b != int(b) else str(b))
     def how(s, v):
         a, b = s.ends(v); A = s.say(v); n = s.n(v); w = v // 10
-        if s.fmt == 'mm': return [f'Big marks: {w} cm = [[{w * 10}]] mm', f'Small marks after {w}: [[{v % 10}]]', f'Write: [[{A}]]']
-        if s.fmt == 'both': return [f'Big marks: [[{w}]] cm', f'Small marks after {w}: [[{v % 10}]]', f'Write: [[{A}]]']
-        if s.fmt == 'near': l = v // s.sub; return [f'The end is between {l} and [[{l + 1}]]', f'It is closer to [[{round(v / s.sub)}]]', f'Write: [[{A}]]']
-        if s.fmt == 'frac': l = v // s.sub; k = s.sub; return [f'The {n} ends after [[{l}]]', f'Each inch has [[{k}]] equal parts', f'Write: [[{A}]]']
-        if a: return [f'It starts at {a} and ends at [[{b}]]', f'Subtract: {b} − {a} = [[{s.num(v)}]]', f'Write: [[{A}]]']
-        return [f'The {n} starts at [[0]]', f'The {n} ends at [[{b}]]', f'Write: [[{A}]]']
+        if s.fmt == 'mm': return [f'Read the big marks: {w} cm = [[{w * 10}]] mm', f'Count the small marks: [[{v % 10}]] mm', f'Put them together: [[{A}]]']
+        if s.fmt == 'both': return [f'Read the big marks: [[{w}]] cm', f'Count the small marks: [[{v % 10}]] mm', f'Put them together: [[{A}]]']
+        if s.fmt == 'near': l = v // s.sub; return ['Start at 0', f'Look at the end: between {l} and [[{l + 1}]]', f'Pick the closer one: [[{A}]]']
+        if s.fmt == 'frac': l = v // s.sub; k = s.sub; return [f'Read the whole inches: [[{l}]]', f'Look at 1 inch: [[{k}]] equal parts', f'Count the parts: [[{v % k}]]. It is [[{A}]]']
+        if a: return [f'Find the start: [[{a}]]', f'Find the end: [[{b}]]', f'Find the spaces: {b} − {a} = [[{A}]]']
+        return ['Start at 0', f'Look at the end: [[{b}]]', f'Write the length: [[{A}]]']
     def howd(s, v):
         a, b = s.ends(v); A = s.say(v)
         if s.fmt == 'near': q = round(v / s.sub); return [f'Put your pencil at [[0]]', f'Draw to [[{q}]]', f'Check: it is [[{A}]] long']
@@ -124,7 +124,7 @@ class Two:
     def tools(s, a, b, lab='−'): D = s.d; m, n = max(a, b), min(a, b); return [dict(k='barmodel', mode='partwhole', whole=m, parts=[n, '?'], answer=m - n) if lab == '−' else dict(k='barmodel', mode='partwhole', whole='?', parts=[n, m - n], answer=m), dict(k='numberline', **{'from': 0}, to=(m // 10 + 1) * 10 if m > 12 else 12, step=10 if m > 20 else 1, jumps=[[n, m, '?', m - n]] if lab == '−' else [[0, n, str(n)], [n, m, f'+{m - n}']])]
     def diff(s, a, b, done=0):
         D = s.d; u = D.say(max(a, b)).split(' ')[-1]; x, y = ('A', 'B') if a > b else ('B', 'A'); m, n = max(a, b), min(a, b); A = D.say(m - n); w = lambda v: str(v) if D.fmt == 'mm' else D.num(v)
-        return make(f'How much longer is line {x} than line {y}?' + (' Write mm.' if D.fmt == 'mm' else ''), [f'A is [[{D.say(a)}]]. B is [[{D.say(b)}]]', f'Subtract: {w(m)} − {w(n)} = [[{w(m - n)}]]', f'Write: [[{A}]] longer'], f'{A} longer', s.tools(a, b), (f'I read both lines. / I take the short one from the long one.', f'Line {x} is [{A}] longer.'), s.cv(), done, s.pic(a, b), s.pic(a, b, True, hint=True), A, [s.pic(a, b, True), s.pic(a, b, True, hint=True)], sum=(f'{w(m)} − {w(n)} =', w(m - n), f'Line {x} is {A} longer.'))
+        return make(f'How much longer is line {x} than line {y}?' + (' Write mm.' if D.fmt == 'mm' else ''), [f'Read both lines: A is [[{D.say(a)}]], B is [[{D.say(b)}]]', f'Find the extra part: from {w(n)} to [[{w(m)}]]', f'Subtract: {w(m)} − {w(n)} = [[{A}]]'], f'{A} longer', s.tools(a, b), (f'I read both lines. / I take the short one from the long one.', f'Line {x} is [{A}] longer.'), s.cv(), done, s.pic(a, b), s.pic(a, b, True, hint=True), A, [s.pic(a, b, True), s.pic(a, b, True, hint=True)], sum=(f'{w(m)} − {w(n)} =', w(m - n), f'Line {x} is {A} longer.'))
     def draw(s, a, b, done=0):
         D = s.d; more = b > a; k = abs(a - b); A = D.say(b); w = lambda v: str(v) if D.fmt == 'mm' else D.num(v)
         p = make(f'Draw line B under line A. Line B is {D.say(k)} {"longer" if more else "shorter"} than line A. How long is line B?', [f'Line A is [[{D.say(a)}]]', f'{"Add" if more else "Subtract"}: {w(a)} {"+" if more else "−"} {w(k)} = [[{w(b)}]]', f'Draw line B. It is [[{A}]]'], A, s.tools(a, b, '+' if more else '−')[:0] or s.t2(a, b), (f'I read line A. / Then I go {"on" if more else "back"} {D.say(k)}.', f'Line B is [{A}].'), s.cv(), done, s.pic(a, b, one=True), s.pic(a, b, True), A, [s.pic(a, b, True, one=True), s.pic(a, b, True, hint=True)], sum=(f'{w(a)} {"+" if more else "−"} {w(k)} =', w(b), f'Line B is {A} long.'))
@@ -149,21 +149,21 @@ class Tape(Ruler):
     def say(s, v): return f'{v // 10} m and {v % 10 * 10} cm'
     def ask(s, v): return f'How long is the {s.n(v)}? Write m and cm.'
     def r(s, objs=(), **k): return ruler('m', s.L, objs, 10, **k)
-    def how(s, v): return [f'Whole meters: [[{v // 10}]] m', f'Each small space is 10 cm. Count: [[{v % 10 * 10}]] cm', f'Write: [[{s.say(v)}]]']
+    def how(s, v): return [f'Read the whole meters: [[{v // 10}]] m', f'Count by 10s: [[{v % 10 * 10}]] cm', f'Write both units: [[{s.say(v)}]]']
     def howd(s, v): return [f'Draw from 0 to [[{v // 10}]] m', f'Go on {v % 10 * 10} cm. That is [[{v % 10}]] small spaces', f'Check: it is [[{s.say(v)}]] long']
     def tools(s, v, draw=False, right=False): return [dict(k='convert', pair='m-cm', rows=[1, 2, 3], job=dict(t='measure', u=['m', 'cm'], v=v * 10, want='both', th='line' if draw else s.n(v)))]
-    def cv(s, v): return ['Take a meter stick or a tape.', 'Count the whole meters first.', 'Then count on in 10s of centimeters.'], ['Draw a long bar. Mark 1 m.', 'Mark every 10 cm.', f'Count to {s.say(v)}.']
+    def cv(s, v): return ['Take a meter stick or a tape.', 'Count the whole meters first.', 'Then count on by 10s for the centimeters.'], ['Draw a long bar. Mark 1 m.', 'Mark every 10 cm.', f'Count to {s.say(v)}.']
     def chart(s, v):
         m, c = v // 10, v % 10; P_ = lambda lit, h=None: s.r([(0, v / 10, s.n(v), '')], col=True, lit=lit, hops=h)
-        return chart('Read m and cm', f'How long is the {s.n(v)}?', [('Read the whole meters', f'It goes past {{b:{pl(m, "meter")}}}.', P_([m])), ('Count in 10s', f'Each small space is {{o:10 cm}}. Count: {{o:{", ".join(str(i * 10) for i in range(1, c + 1)) if c < 6 else "10, 20 ... " + str(c * 10)}}}.', P_([m], [(m, v / 10, f'{c * 10} cm')])), ('Write both units', f'{{b:{m} m}} and {{o:{c * 10} cm}}. {{g:✓}}', svg(130, big(s.say(v), 28, 44)))], f'Count the <b>small spaces</b> in 10s: {c} spaces is {c * 10} cm, not {c} cm.', f'“{m} meter{"s" if m > 1 else ""} and {c * 10} centimeters.”')
+        return chart('Read m and cm', f'How long is the {s.n(v)}?', [('Read the whole meters', f'It goes past {{b:{pl(m, "meter")}}}.', P_([m])), ('Count by 10s', f'Each small space is {{o:10 cm}}. Count: {{o:{", ".join(str(i * 10) for i in range(1, c + 1)) if c < 6 else "10, 20 ... " + str(c * 10)}}}.', P_([m], [(m, v / 10, f'{c * 10} cm')])), ('Write both units', f'{{b:{m} m}} and {{o:{c * 10} cm}}. {{g:✓}}', svg(130, big(s.say(v), 28, 44)))], f'Count the <b>small spaces</b> by 10s: {c} spaces is {c * 10} cm, not {c} cm.', f'“{m} meter{"s" if m > 1 else ""} and {c * 10} centimeters.”')
 
 # ------------------------------------------------------------------ a rectangle on 1 cm squares
 def rectP(l, w, draw, done=0):
     G = 12; H_ = 7; sq = lambda col, on: svg(130, squares(G, H_, H=130, s=17) + (f'<rect x="{8 + 17}" y="{5.5 + 17}" width="{l * 17}" height="{w * 17}" fill="{LB if col else "#fff"}" fill-opacity=".5" stroke="{BL if col else "#111"}" stroke-width="3.5"/>' if on else '') + (tx(25 + l * 8.5, 19, f'{l} cm', 15, BL) + tx(29 + l * 17, 26 + w * 8.5, f'{w} cm', 15, OR, 'start') if on and col else ''))
     A = f'{l} cm long and {w} cm wide'; cv = (['Take squared paper. Each square is 1 cm.', f'Count {l} squares along and {w} squares down.', 'Draw the 4 straight sides.'], ['Look at the long side. Count the squares.', 'Look at the short side. Count the squares.', f'Write {A}.'])
     T_ = [nline(0, 12, 1, [[l, str(l), None, 'o', 0, 0], [w, str(w), None, 'g', 0, 1]], [[0, l, f'{l} cm', 'o', 0], [0, w, f'{w} cm', 'g', 1]], [(f'The long side: count [o:{l}] squares. It is [o:{l} cm].', 1, 1), (f'The short side: count [g:{w}] squares. It is [g:{w} cm].', 2, 2), (f'The rectangle is [a:{A}].', 2, 2, 'Each square is 1 cm.', f'*{l} cm* and *{w} cm*.')], A, 'Rectangle:', rows=['long', 'wide'])]
-    if draw: return make(f'Draw a rectangle {A}. Each square is 1 cm.', [f'Draw a line [[{l}]] squares long', f'Go down [[{w}]] squares', 'Draw the last 2 sides: [[' + A + ']]'], A, T_, ('I count the squares. / I draw straight sides.', f'My rectangle is [{A}].'), cv, done, sq(0, 0), sq(1, 1), A, [sq(0, 0), sq(1, 1)])
-    return make('How long and how wide is the rectangle? Each square is 1 cm.', [f'Long side: [[{l}]] squares', f'Short side: [[{w}]] squares', f'Write: [[{A}]]'], A, T_, ('I count the squares on the long side. / Then I count the short side.', f'The rectangle is [{A}].'), cv, done, sq(0, 1), sq(1, 1), A, [sq(0, 1), sq(1, 1)])
+    if draw: return make(f'Draw a rectangle {A}. Each square is 1 cm.', [f'Count the long side: [[{l}]] squares', f'Count the short side: [[{w}]] squares', f'Draw all 4 sides: [[{A}]]'], A, T_, ('I count the squares. / I draw straight sides.', f'My rectangle is [{A}].'), cv, done, sq(0, 0), sq(1, 1), A, [sq(0, 0), sq(1, 1)])
+    return make('How long and how wide is the rectangle? Each square is 1 cm.', [f'Count the long side: [[{l}]] squares', f'Count the short side: [[{w}]] squares', f'Write both: [[{A}]]'], A, T_, ('I count the squares on the long side. / Then I count the short side.', f'The rectangle is [{A}].'), cv, done, sq(0, 1), sq(1, 1), A, [sq(0, 1), sq(1, 1)])
 
 L_ = {
     'k-measure-length-in-centimetres': lambda r, w: [readT(Ruler(L=10), supply(r, range(2, 11)), 'Read the ruler'), twoT(Ruler(L=8), r, list(range(2, 9))), rightT(Ruler(L=10), supply(r, range(3, 9)), w, r)],
@@ -185,8 +185,8 @@ class Near(Ruler):
     def toold(s, v): w = round(v / 10); return [dict(k='ruler', unit=s.u, length=8, start=0, end=w, object='stick')] if s.u == 'cm' else [Ruler('in', 8, 'in').nl(w, True)]
 def rectT(r):
     L = [(l, w) for l in range(3, 10) for w in range(2, 6) if l > w]; r.shuffle(L); q = L[:9]; l, w = q[0]
-    sq = lambda t: svg(130, squares(12, 7, H=130, s=17) + ln(25, 22.5, 25 + l * 17, 22.5, BL, 5) + (ln(25 + l * 17, 22.5, 25 + l * 17, 22.5 + w * 17, OR, 5) if t else '') + (ln(25, 22.5 + w * 17, 25 + l * 17, 22.5 + w * 17, BL, 5) + ln(25, 22.5, 25, 22.5 + w * 17, OR, 5) if t > 1 else ''))
-    ch = chart('Draw a rectangle', f'Draw a rectangle {{b:{l} cm}} long and {{o:{w} cm}} wide.', [('Draw the long side', f'Each square is 1 cm. Count {{b:{l} squares}}. Draw a straight line.', sq(0)), ('Draw the short side', f'Go down {{o:{w} squares}}.', sq(1)), ('Close the shape', f'Draw the last 2 sides: {{b:{l} cm}} and {{o:{w} cm}}. {{g:✓}}', sq(2))], 'Count the <b>squares</b>, not the lines.', f'“It is {l} centimeters long and {w} centimeters wide.”')
+    sq = lambda t: svg(130, squares(12, 7, H=130, s=17) + f'<rect x="25" y="22.5" width="{l * 17}" height="{w * 17}" fill="{LB}" fill-opacity=".5" stroke="#111" stroke-width="2.5"/>' + ln(25, 22.5, 25 + l * 17, 22.5, BL, 5) + f'<rect x="{l * 8.5 + 3}" y="6" width="44" height="14" fill="#fff"/>' + tx(25 + l * 8.5, 19, f'{l} cm', 15, BL) + (ln(25 + l * 17, 22.5, 25 + l * 17, 22.5 + w * 17, OR, 5) + f'<rect x="{28 + l * 17}" y="{13 + w * 8.5}" width="38" height="16" fill="#fff"/>' + tx(29 + l * 17, 26 + w * 8.5, f'{w} cm', 15, OR, 'start') if t else ''))
+    ch = chart('The sides of a rectangle', 'How long and how wide is the rectangle? Each square is 1 cm.', [('Count the long side', f'Count {{b:{l} squares}}. It is {{b:{l} cm}} long.', sq(0)), ('Count the short side', f'Count {{o:{w} squares}}. It is {{o:{w} cm}} wide.', sq(1)), ('Write both', f'It is {{y:{l} cm long}} and {{y:{w} cm wide}}. {{g:✓}}', svg(130, big(f'{l} cm long', 26, 22) + big(f'{w} cm wide', 26, 72)))], 'Count the <b>squares</b>, not the lines. Do the same when you draw.', f'“It is {l} centimeters long and {w} centimeters wide.”')
     return typ('Rectangles', ch, [rectP(*q[1], 0, 1), rectP(*q[2], 0), rectP(*q[3], 0), rectP(*q[4], 0), rectP(*q[5], 1), rectP(*q[6], 1)], [rectP(*q[7], 0), rectP(*q[8], 1)])
 def lplot(C, lo, hi, u, col=False, marks=True, lit=None):
     s = 180 / (hi - lo); o = ln(12, 100, 208, 100, '#111', 2.5)
@@ -202,12 +202,12 @@ def plotT(r):
     tl = lambda C, a: [dict(k='tally', items=[[str(v), C.count(v)] for v in sorted(set(C))])] if 0 else [dict(k='lineplot', **{'from': min(C) - 1}, to=max(C) + 1, den=1, data=C)]
     def rd(done=0):
         lo, C = D(); m = mode(C); A = f'{m} inches'; pic = lplot(C, lo, lo + 4, 'length of the pencils in ' + U); k = lplot(C, lo, lo + 4, 'length of the pencils in ' + U, True, lit=m)
-        return make('What is the most common length in inches?', [f'Find the tallest tower. It has [[{C.count(m)}]] Xs', f'Read the number under it: [[{m}]]', f'Write: [[{A}]]'], A, tl(C, A), ('Each X is 1 pencil. / I look for the most Xs.', f'The most common length is [{A}].'), tb(C), done, pic, k, A, [pic, k])
+        return make('What is the most common length in inches?', [f'1 X for each: [[{len(C)}]] pencils', f'Find the tallest tower: [[{C.count(m)}]] Xs', f'Read the number: [[{A}]]'], A, tl(C, A), ('Each X is 1 pencil. / I look for the most Xs.', f'The most common length is [{A}].'), tb(C), done, pic, k, A, [pic, k])
     def dr(done=0):
         lo, C = D(); m = mode(C); A = f'{m} inches'; pic = lplot(C, lo, lo + 4, 'length of the crayons in ' + U, marks=False); k = lplot(C, lo, lo + 4, 'length of the crayons in ' + U, True)
-        return make(f'The crayons are {", ".join(map(str, C))} inches long. Make 1 X for each crayon. What is the most common length?', ['Cross off each length when you draw its X', f'Count your Xs: [[{len(C)}]]', f'The most Xs are at [[{A}]]'], A, tl(C, A), ('I draw 1 X for each crayon. / I count my Xs.', f'The most common length is [{A}].'), tb(C), done, pic, k, A, [pic, k])
+        return make(f'The crayons are {", ".join(map(str, C))} inches long. Make 1 X for each crayon. What is the most common length?', [f'1 X for each: draw [[{len(C)}]] Xs', f'Find the tallest tower: [[{C.count(m)}]] Xs', f'Read the number: [[{A}]]'], A, tl(C, A), ('I draw 1 X for each crayon. / I count my Xs.', f'The most common length is [{A}].'), tb(C), done, pic, k, A, [pic, k])
     lo, C = D(); m = mode(C); srt = sorted(C); cap_ = 'length of the pencils in ' + U
-    ch = chart('Show lengths on a line plot', f'The pencils are {", ".join(map(str, C))} inches long.', [('Find the number', f'The first pencil is {{b:{C[0]} inches}}. Find {{b:{C[0]}}}.', lplot(C[:1], lo, lo + 4, cap_, True, False, C[0])), ('Draw 1 X for each', f'Put 1 {{b:X}} above the number for each pencil. {len(C)} pencils, {len(C)} Xs.', lplot(C, lo, lo + 4, cap_, True)), ('Look for the most', f'The {{o:tallest tower}} is at {{o:{m}}}. The most pencils are {{y:{m} inches}}. {{g:✓}}', lplot(C, lo, lo + 4, cap_, True, lit=m))], 'Same length again? Draw <b>another</b> X on top. Do not skip it.', f'“Each X is 1 pencil. The most pencils are {m} inches long.”')
+    ch = chart('Show lengths on a line plot', f'The pencils are {", ".join(map(str, C))} inches long. What is the most common length?', [('1 X for each', f'Put 1 {{b:X}} above the number for each pencil. {len(C)} pencils, {{b:{len(C)} Xs}}.', lplot(C, lo, lo + 4, cap_, True)), ('Find the tallest tower', f'This tower has {{o:{C.count(m)} Xs}}. It has the most.', lplot(C, lo, lo + 4, cap_, True, lit=m)), ('Read the number', f'Look under the tower: {{y:{m} inches}}. {{g:✓}}', svg(144, big(f'{m} inches', 30, 48)))], 'Same length again? Draw <b>another</b> X on top. Do not skip it.', f'“Each X is 1 pencil. The most pencils are {m} inches long.”')
     return typ('Line plots', ch, [rd(1), rd(), rd(), rd(), dr(), dr()], [rd(), dr()])
 
 def feetT(r): return None
