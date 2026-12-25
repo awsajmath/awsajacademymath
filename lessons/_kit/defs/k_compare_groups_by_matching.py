@@ -16,7 +16,7 @@ CT = lambda n: {"k": "counters", "n": n, "rows": 5}
 WARM4 = [
     Wm(wq("Count the dots.", nc(svg.dots(9, per_row=5, r=16, gap=42)), "{B}"), "9", "Count the dots.", "Counting", "fluency"),
     calc("4 + 3 =", "7", "Addition", "last term"),
-    Wm(wq("How many cups fill the jug?", holds("jug", 4, per=4), "{B} cups"), "4", "Count the cups.", "Capacity", "last week"),
+    Wm(wq("How many cups fill the pitcher?", holds("jug", 4, per=4), "{B} cups"), "4", "Count the cups.", "Capacity", "last week"),
     Wm(wq("Write the number.", frames_v([10, 4], cell=40), "{B}"), "14", "1 full ten frame and 4. Write the number.", "Place value", "last month"),
 ]
 
@@ -235,11 +235,11 @@ L["warm4_guides"] = [
         tools=[{"k": "numberline", "from": 0, "to": 10, "jumps": [[4, 5, "+1"], [5, 6, "+1"], [6, 7, "+1"]]}],
         support=S(["Put 4 red and 3 yellow counters on a ten frame.", "Count them all: 7."], ["Draw 4 dots and 3 dots.", "Count all the dots: 7."],
                   "“4 and 3 more.”", [{"k": "tenframe", "count": 7}, {"k": "fingers", "n": 7}])),
-    _gd(intro="How many cups fill the jug?", steps=["Look at the cups under the jug.", "Count them: 4.", "Write 4."],
-        point="We measure how much a jug holds by counting the cups.", ell="Frame: “4 cups fill the jug.”", tier2="Pour real cups of water (or rice) into a jug.",
-        watch="Writing 1 (one jug). Response: “Count the cups.”", tools=[{"k": "jug", "scale": False, "jugs": [1, 0.25]}],
-        support=S(["Pour 4 small cups of rice into a jug.", "Count each cup as you pour: 1, 2, 3, 4."], ["Point to each cup in the picture and count."],
-                  "“Each cup goes in the jug. How many cups?”", [{"k": "jug", "scale": False, "jugs": [1, 0.25]}])),
+    _gd(intro="How many cups fill the pitcher?", steps=["Look at the cups under the pitcher.", "Count them: 4.", "Write 4."],
+        point="We measure how much a pitcher holds by counting the cups.", ell="Frame: “4 cups fill the pitcher.”", tier2="Pour real cups of water (or rice) into a pitcher.",
+        watch="Writing 1 (one pitcher). Response: “Count the cups.”", tools=[{"k": "jug", "scale": False, "jugs": [1, 0.25]}],
+        support=S(["Pour 4 small cups of rice into a pitcher.", "Count each cup as you pour: 1, 2, 3, 4."], ["Point to each cup in the picture and count."],
+                  "“Each cup goes in the pitcher. How many cups?”", [{"k": "jug", "scale": False, "jugs": [1, 0.25]}])),
     _gd(intro="Write the number.", steps=["A full ten frame is 10.", "Count on the other frame: 11, 12, 13, 14.", "Write 14."],
         point="A full ten frame is 10. 10 and 4 make 14.", ell="Frame: “10 and 4 is 14.”", tier2="Fill 2 real ten frames.",
         watch="Writing 4 or 41. Response: “The full frame is 10. Count on.”", tools=[{"k": "tenframe", "count": 10, "count2": 4, "frames": 2}],

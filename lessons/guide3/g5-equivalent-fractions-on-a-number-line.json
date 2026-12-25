@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is 4/10 in its simplest form?",
    "look_for": {
     "right": "5: 6 · 6: 3/9 · 7: 2/5",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 6/10 in its simplest form?",
    "look_for": {
     "right": "1: 6/9 = 2/3 · 2: 3/5 (÷ 2)",

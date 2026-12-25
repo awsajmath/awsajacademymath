@@ -1,5 +1,5 @@
 """Kindergarten · Recognise a quarter of a quantity.
-Sources: WRM Y1 Summer Block 2 (Fractions) Step 7 teaching slides, worksheet (8 strawberries: tick the group that shows
+Sources: WRM Y1 Summer Block 2 (Fractions) Step 7 teaching slides, worksheet (8 strawberries: check off the group that shows
 quarters; a quarter of 12 apples on 4 plates; a quarter of 16 on a bar model; Joud, Majid and Dawood on a quarter of 20),
 TA pre-teach, true or false and its Guide D teaching guide (Curriculum Hub). Kindergarten support-block lesson: 4
 EQUAL groups are quarters; each group is a quarter of the whole. Finding a quarter by sharing is the next step.
@@ -244,7 +244,7 @@ add_support(L, {
 L["warm4_guides"] = [
     WG("In this box we count cubes.", ["Touch each cube.", "Say one number for each.", "Write 6."], "The last number we say is how many: 6.",
        "Frame: “There are 6 cubes.”", "Use a real tower of 6 cubes.", "Counting a cube twice. Response: “Touch each one once.”", [{"k": "objects", "kind": "cube", "n": 6}],
-       S(["Build a tower of 6 cubes.", "Move each cube as you count."], ["Draw 6 squares.", "Tick each one."], "“The last number tells how many.”", [{"k": "tenframe", "count": 6}])),
+       S(["Build a tower of 6 cubes.", "Move each cube as you count."], ["Draw 6 squares.", "Check off each one."], "“The last number tells how many.”", [{"k": "tenframe", "count": 6}])),
     WG("In this box we find the circle.", ["Look at the 3 shapes.", "Find the round shape.", "Circle it."], "A circle is round. It has no sides and no corners.",
        "Frame: “This is a circle.”", "Trace each shape with a finger.", "Circling the rectangle. Response: “Does it have corners?”",
        [{"k": "shapes2d", "shapes": ["triangle", "circle", "rectangle"], "hideNames": True}],

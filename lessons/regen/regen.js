@@ -632,7 +632,7 @@
 
   // ---- 4. partition into place value parts
   T.partition = {
-    label: 'Partition (expanded form)', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
+    label: 'Break apart (expanded form)', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
     defaults: { K: 1, G1: 2, G2: { D: 3, zero: false }, G3: { D: 3, zero: true }, G4: { D: 6, zero: false }, G5: { D: 7, zero: false } },
     tiers: function () {
       var list = [{ D: 2, lo: 11, hi: 15, simple: 1 }, { D: 2, lo: 16, hi: 19, simple: 1 }, { D: 2, lo: 21, hi: 99, simple: 1 }, { D: 3, zero: false, pic: true, simple: 1 }, { D: 3, zero: true }];
@@ -667,7 +667,7 @@
       steps.push({ text: 'Write the parts with +.', change: parts.join(' + '), say: fmt(v.n) + ' = ' + parts.join(' + ') + '.' });
       var r = mulberry(v.ctx || 1);
       return {
-        prompt: 'Partition ' + fmt(v.n) + '.', frame: fmt(v.n) + ' = ' + parts.map(function () { return '[]'; }).join(' + '),
+        prompt: 'Break apart ' + fmt(v.n) + '.', frame: fmt(v.n) + ' = ' + parts.map(function () { return '[]'; }).join(' + '),
         story: P.story ? storyName(r) + ' makes ' + fmt(v.n) + ' with ' + (v.n <= 999 ? 'blocks' : 'counters') + '.' : '',
         picture: v.pic ? numPicture(v.n) : '', ans: parts, join: ' + ', steps: steps,
         mistake: 'Writing the digits (' + String(v.n).split('').filter(function (c) { return c !== '0'; }).join(' + ') + ') = place values missed.',

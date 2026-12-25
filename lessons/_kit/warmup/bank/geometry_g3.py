@@ -118,7 +118,7 @@ def make(skill, grade, level, rng, title=''):
 
 # ================================================================ drawings
 def mshape(pts, W=240, H=190, fill=None, pad=26, rot=0.0, ticks=True, ra=True, par=False, labels=None, fs=26):
-    """A polygon (class shp) with the lessons' marks: ticks on equal sides, a small square in each right angle, arrows
+    """A polygon (class shp) with the lessons' marks: tick marks on equal sides, a small square in each right angle, arrows
     on parallel sides (par=True), side labels (labels: one text per side, side i from corner i to corner i + 1)."""
     if rot: pts = rot_pts(pts, rot)
     P, k, _ = D.fit(pts, W, H, pad + (fs * 2.1 if labels else 0))

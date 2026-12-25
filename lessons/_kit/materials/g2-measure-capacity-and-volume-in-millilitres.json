@@ -60,7 +60,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Measuring jugs and beakers, water or rice, a vertical number line, sticky notes to label marks.",
+   "example": "Measuring pitchers and beakers, water or rice, a vertical number line, sticky notes to label marks.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -92,7 +92,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Tape a paper strip up the side of a 1,000 mL jug.",
+   "example": "Tape a paper strip up the side of a 1,000 mL pitcher.",
    "sources": [
     "I Do (slide 8)",
     "I Do (slide 9)",
@@ -106,15 +106,15 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "4 per group of 3 or 4 (16 for the class with the teacher set)",
    "per": "group",
    "per_amount": 4,
    "class_total": 16,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "lesson",
-   "example": "Tape a paper strip up the side of a 1,000 mL jug.",
+   "example": "Tape a paper strip up the side of a 1,000 mL pitcher.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
@@ -137,7 +137,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Measuring jugs and beakers, water or rice, a vertical number line, sticky notes to label marks.",
+   "example": "Measuring pitchers and beakers, water or rice, a vertical number line, sticky notes to label marks.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -242,7 +242,7 @@
  "screen_tools": [
   {
    "id": "jug",
-   "name": "Measuring jug"
+   "name": "Measuring pitcher"
   },
   {
    "id": "numberline",
@@ -253,6 +253,6 @@
    "name": "Convert units"
   }
  ],
- "support_line": "Measuring jugs and beakers, water or rice, a vertical number line, sticky notes to label marks.",
+ "support_line": "Measuring pitchers and beakers, water or rice, a vertical number line, sticky notes to label marks.",
  "problems_scanned": 36
 }

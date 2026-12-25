@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "How many cubes are there?",
    "look_for": {
     "right": "5: 4 cubes · 6: 12 · 7: 6 cm²",

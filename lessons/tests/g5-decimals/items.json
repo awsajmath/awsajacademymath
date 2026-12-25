@@ -2601,7 +2601,7 @@
      "G2": {
       "slug": "g2-partition-numbers-to-1000",
       "lesson": "G2_Partition_numbers_to_1000",
-      "title": "Partition numbers to 1,000"
+      "title": "Break apart numbers to 1,000"
      },
      "G3": {
       "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
@@ -2752,8 +2752,8 @@
     ],
     "review": false,
     "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-    "prompt": "Partition 518.",
-    "form_prompt": "Partition 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
+    "prompt": "Break apart 518.",
+    "form_prompt": "Break apart 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
     "form": "rephrased",
     "kind": "text",
     "choices": [],
@@ -2765,8 +2765,8 @@
     "paper_answer": "518 = 500 + 10 + 8",
     "answer_full": "518 = 500 + 10 + 8",
     "points": 1,
-    "help": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Break apart 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Break apart 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "518 = ___ + ___ + ___",
     "scoring": "auto",
@@ -2774,7 +2774,7 @@
     "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G2-2.png",
     "source_lesson": {
      "id": "G2_Partition_numbers_to_1000",
-     "title": "Partition numbers to 1,000",
+     "title": "Break apart numbers to 1,000",
      "url": "/lessons/g2-partition-numbers-to-1000/",
      "week": "W00",
      "problem": "Exit ticket 1",

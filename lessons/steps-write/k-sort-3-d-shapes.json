@@ -48,7 +48,7 @@
  "warm-2": {
   "goal": "We find: the cube.",
   "steps": [
-   "A cube has flat square faces, like a dice.",
+   "A cube has flat square faces, like a die.",
    "A is round all over. Not a cube.",
    "C has a point and a curved surface. Not a cube.",
    "So B has square faces. B is the cube. Circle B."
@@ -56,7 +56,7 @@
   "why": "A cube has 6 flat square faces.",
   "say": [
    "A cube has square faces.",
-   "It is like a dice.",
+   "It is like a die.",
    "B is the cube."
   ],
   "answer": "B is the cube.",
@@ -158,7 +158,7 @@
    "B is a box. It has only flat faces. Write B.",
    "C is a can. It has a curved surface. Write C.",
    "A is a ball. It has a curved surface.",
-   "D is a dice. It has only flat faces.",
+   "D is a die. It has only flat faces.",
    "So only flat faces: B, D. Curved surface: A, C."
   ],
   "why": "The ball and the can have a curved surface. The box and the dice have only flat faces.",
@@ -296,7 +296,7 @@
    "Flat faces stack.",
    "A is a box. It has flat faces. It stacks.",
    "B is a ball. It rolls off.",
-   "C is a dice. It has flat faces. It stacks.",
+   "C is a die. It has flat faces. It stacks.",
    "So A and C stack. Circle A and C."
   ],
   "why": "Objects with flat faces stack. A ball has no flat faces.",
@@ -392,16 +392,16 @@
   "steps": [
    "A has circle faces. It is a cylinder.",
    "C is a cylinder too.",
-   "B has only flat faces. It is a cuboid.",
+   "B has only flat faces. It is a rectangular prism.",
    "So B is the odd one out. Circle B."
   ],
-  "why": "2 shapes are cylinders. The cuboid has no curved surface.",
+  "why": "2 shapes are cylinders. The rectangular prism has no curved surface.",
   "say": [
    "2 shapes are cylinders.",
-   "1 shape is a cuboid.",
+   "1 shape is a rectangular prism.",
    "B is the odd one out."
   ],
-  "answer": "The odd one out is B, the cuboid.",
+  "answer": "The odd one out is B, the rectangular prism.",
   "pic": {
    "fp": "t0j5e",
    "make": [
@@ -458,7 +458,7 @@
   "steps": [
    "A curved surface rolls.",
    "A is a ball. It has a curved surface. It rolls.",
-   "B is a dice. It has only flat faces. It does not roll.",
+   "B is a die. It has only flat faces. It does not roll.",
    "C is a can. It has a curved surface. It rolls.",
    "So A and C roll. Circle A and C."
   ],
@@ -648,7 +648,7 @@
   "steps": [
    "A is a ball. It is round all over: a sphere.",
    "D is a can. It has a flat top. Not a sphere.",
-   "B is a dice. It has flat faces. Not a sphere.",
+   "B is a die. It has flat faces. Not a sphere.",
    "C is a ball. It is round all over.",
    "So A and C are spheres. Ring A and C."
   ],

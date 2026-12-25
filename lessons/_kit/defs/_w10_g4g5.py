@@ -241,7 +241,7 @@ def factor_tree(tree, leaf_w=78, lh=82, bw=62, bh=46, fs=26, write=None):
 
 
 def tick_table(nums, divs, cw=96, nw=130, rh=50, fs=24):
-    """a tick table as a picture: one row per number, an empty box per divisor (students tick or cross)."""
+    """a check mark table as a picture: one row per number, an empty box per divisor (students check or X)."""
     body = ""
     W = nw + cw * len(divs)
     body += f'<rect x="4" y="4" width="{W}" height="{rh}" fill="#eef5fb" stroke="#555" stroke-width="2"/>'

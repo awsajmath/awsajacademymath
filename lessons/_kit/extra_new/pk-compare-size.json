@@ -1,0 +1,165 @@
+{
+ "id": "PK_Compare_size",
+ "module": "pk_compare_size",
+ "more": true,
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(prompt=\"Circle the small star.\", svg=_w(two_items(\"star\", 150, 70, swap=True)), stars=1, a=\"the small star (left)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;star&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;yellow&quot;, &quot;size&quot;: &quot;small&quot;}, {&quot;kind&quot;: &quot;star&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;yellow&quot;}], &quot;label&quot;: &quot;Picture counters: small star, big star&quot;}]\"></div><h4>Introduce</h4><p>Look at the 2 stars. Find the small star.</p><h4>Teaching point</h4><p>The small star takes up less space.</p><h4>How to do it</h4><ol><li>Look at both stars.</li><li>Find the small one.</li><li>Circle it.</li></ol><h4>ELL access</h4><p>Students say: “*Small* takes up / less space. | The star / on the [left] / is small.”</p><h4>Tier 2-3 access</h4><p>Act it out: hands close for small. Child shows small, then circles the small star.</p><h4>Watch for</h4><p>Circling the big star. Response: “Small or big? Which takes up less space?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;star&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;yellow&quot;, &quot;size&quot;: &quot;small&quot;}, {&quot;kind&quot;: &quot;star&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;yellow&quot;}], &quot;label&quot;: &quot;Picture counters: small star, big star&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a big star and a small star side by side.</li><li>Put the small one on top of the big one. Touch the small one.</li></ol><h5>Visual</h5><ol><li>Draw around both.</li><li>Circle the smaller drawing.</li></ol><h5>Teacher words</h5><p>“The small star takes up less space.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;star&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;yellow&quot;, &quot;size&quot;: &quot;small&quot;}, {&quot;kind&quot;: &quot;star&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;yellow&quot;}], &quot;label&quot;: &quot;Picture counters: small star, big star&quot;}, {&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;height&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;small star&quot;, &quot;len&quot;: 3, &quot;color&quot;: &quot;yellow&quot;}, {&quot;name&quot;: &quot;big star&quot;, &quot;len&quot;: 6, &quot;color&quot;: &quot;yellow&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true}, {&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [&quot;small star&quot;, &quot;big star&quot;], &quot;groups&quot;: [&quot;big&quot;, &quot;small&quot;], &quot;answers&quot;: [&quot;small&quot;, &quot;big&quot;]}]\"></div>",
+   "steps": {
+    "goal": "We find: the small star.",
+    "steps": [
+     "Look at the 2 stars.",
+     "Which star takes up less space?",
+     "So the small star is here. Circle it."
+    ],
+    "why": "Small means it takes up less space.",
+    "say": [
+     "This star is big.",
+     "This star is small."
+    ],
+    "answer": "The small star is on the left.",
+    "pic": {
+     "first": true,
+     "see": [],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -10,
+        0,
+        316,
+        162
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -10,
+        0,
+        316,
+        162
+       ],
+       "marks": [
+        [
+         "path",
+         "M15 78h50a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z",
+         "y"
+        ],
+        [
+         "path",
+         "M156 2h122a14 14 0 0 1 14 14v116a14 14 0 0 1 -14 14h-122a14 14 0 0 1 -14 -14v-116a14 14 0 0 1 14 -14Z",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -10,
+        0,
+        316,
+        162
+       ],
+       "marks": [
+        [
+         "path",
+         "M15 78h50a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z",
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Find the small star. Circle it.",
+    "ask": "Which star takes up less space?",
+    "right": "The small star (left)",
+    "mistake": "Circles the big star: mixes up small and big."
+   },
+   "materials": "1 big paper star, 1 small paper star"
+  },
+  {
+   "for": "wedo-1",
+   "k": 1,
+   "item": "dict(prompt=\"Circle the big fish.\", svg=_w(two_items(\"fish\", 160, 80)), stars=2, a=\"the big fish (left)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;fish&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;orange&quot;}, {&quot;kind&quot;: &quot;fish&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;orange&quot;, &quot;size&quot;: &quot;small&quot;}], &quot;label&quot;: &quot;Picture counters: big fish, small fish&quot;}]\"></div><h4>Introduce</h4><p>Look at the 2 fish. Find the big fish.</p><h4>Teaching point</h4><p>The big fish takes up more space.</p><h4>How to do it</h4><ol><li>Look at both fish.</li><li>Find the big one.</li><li>Circle it.</li></ol><h4>ELL access</h4><p>Students say: “Big takes up / *more space*. | The fish / on the [left] / is big.”</p><h4>Tier 2-3 access</h4><p>Act it out: arms wide for big. Child shows big, then circles the big fish.</p><h4>Watch for</h4><p>Circling the small fish. Response: “Big or small? Which takes up more space?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;fish&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;orange&quot;}, {&quot;kind&quot;: &quot;fish&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;orange&quot;, &quot;size&quot;: &quot;small&quot;}], &quot;label&quot;: &quot;Picture counters: big fish, small fish&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a big toy and a small toy side by side.</li><li>Touch the one that takes up more space.</li></ol><h5>Visual</h5><ol><li>Draw around both.</li><li>Circle the bigger drawing.</li></ol><h5>Teacher words</h5><p>“The big fish takes up more space.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;fish&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;orange&quot;}, {&quot;kind&quot;: &quot;fish&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;orange&quot;, &quot;size&quot;: &quot;small&quot;}], &quot;label&quot;: &quot;Picture counters: big fish, small fish&quot;}, {&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;height&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;big fish&quot;, &quot;len&quot;: 6, &quot;color&quot;: &quot;orange&quot;}, {&quot;name&quot;: &quot;small fish&quot;, &quot;len&quot;: 3, &quot;color&quot;: &quot;orange&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true}, {&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [&quot;big fish&quot;, &quot;small fish&quot;], &quot;groups&quot;: [&quot;big&quot;, &quot;small&quot;], &quot;answers&quot;: [&quot;big&quot;, &quot;small&quot;]}]\"></div>",
+   "steps": {
+    "goal": "We find: the big fish.",
+    "steps": [
+     "Look at the 2 fish.",
+     "Which fish takes up more space?",
+     "So the big fish is here. Circle it."
+    ],
+    "why": "Big means it takes up more space.",
+    "say": [
+     "This fish is small.",
+     "This fish is big."
+    ],
+    "answer": "The big fish is on the left.",
+    "pic": {
+     "first": true,
+     "see": [],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -2,
+        328,
+        172
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -2,
+        328,
+        172
+       ],
+       "marks": [
+        [
+         "path",
+         "M14 38h130a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-130a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z",
+         "y"
+        ],
+        [
+         "path",
+         "M242 97h56a14 14 0 0 1 14 14v26a14 14 0 0 1 -14 14h-56a14 14 0 0 1 -14 -14v-26a14 14 0 0 1 14 -14Z",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -2,
+        328,
+        172
+       ],
+       "marks": [
+        [
+         "path",
+         "M14 38h130a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-130a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z",
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Find the big fish. Circle it.",
+    "ask": "Which fish takes up more space?",
+    "right": "The big fish (left)",
+    "mistake": "Circles the small fish: mixes up big and small."
+   },
+   "materials": "1 big toy, 1 small toy"
+  }
+ ]
+}

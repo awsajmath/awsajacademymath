@@ -332,7 +332,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count apples.", steps=["Touch each apple once.", "Count: 1 to 5.", "Circle 5."],
           point="The last number we say is how many: 5.", ell="Frame: “There are 5 apples.”", tier2="Put a counter on each apple.",
           watch="Circling 6. Response: “Touch each apple once. Count again.”", tools=[{"k": "objects", "kind": "apple", "n": 5}, {"k": "numcards", "from": 4, "to": 6}],
-          support=_S(["Put a counter on each apple.", "Move them to a five frame: full, 5."], ["Point to each apple.", "Tick each as you count."],
+          support=_S(["Put a counter on each apple.", "Move them to a five frame: full, 5."], ["Point to each apple.", "Check off each as you count."],
                      "“5 apples fill a five frame.”", [{"k": "tenframe", "count": 5, "frames": 1}, {"k": "numcards", "from": 4, "to": 6}])),
     _gd26(intro="In this box we find what comes next.", steps=["Say: star, ball, star, ball.", "Say what comes next.", "Circle the star."],
           point="Star, ball repeats. After ball comes star.", ell="Frame: “Star comes next.”", tier2="Lay star and ball cards in a row.",

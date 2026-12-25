@@ -24,7 +24,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Routine picture cards, a class visual timetable, a number track.",
+   "example": "Routine picture cards, a class visual schedule, a number track.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -108,7 +108,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "warm-up or check only",
-   "example": "Fill a jug with water from small cups.",
+   "example": "Fill a pitcher with water from small cups.",
    "sources": [
     "Warm-up 2"
    ]
@@ -131,15 +131,15 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
    "per": "group",
    "per_amount": 2,
    "class_total": 8,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "warm-up or check only",
-   "example": "Fill a jug with water from small cups.",
+   "example": "Fill a pitcher with water from small cups.",
    "sources": [
     "Warm-up 2"
    ]
@@ -176,6 +176,6 @@
    "name": "Timer"
   }
  ],
- "support_line": "Routine picture cards, a class visual timetable, a number track.",
+ "support_line": "Routine picture cards, a class visual schedule, a number track.",
  "problems_scanned": 34
 }

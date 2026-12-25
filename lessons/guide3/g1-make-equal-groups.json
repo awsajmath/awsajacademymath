@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What comes after 15 in 5s?", "look_for": {"right": "1: 17 · 2: 25 · 3: 20 · 4: 12", "mistake": "Box 1: writes 107, putting 10 and 7 side by side."}},
   {"n": 4, "say": "Look at our path: today we make equal groups.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to make and describe equal groups.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about groups.", "ask": "How many counters are there?", "look_for": {"right": "5: yes · 6: 10 · 7: 8, 10", "mistake": "6: writes 9: miscounts the counters."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "What comes after 6 in 2s?", "look_for": {"right": "5: yes · 6: 10 · 7: 8, 10", "mistake": "7: writes 7 and 8, counting in 1s."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "What comes after 6 in 2s?", "look_for": {"right": "5: yes · 6: 10 · 7: 8, 10", "mistake": "7: writes 7 and 8, counting in 1s."}},
   {"n": 7, "say": "Count the groups first, then how many in 1 group.", "ask": "What are 3 equal groups of 4?", "look_for": {"right": "3 groups with 4 in each group.", "mistake": "Says 4 groups of 3, swapping."}},
   {"n": 8, "say": "Count the groups, then how many in each.", "ask": "How many groups are there?", "look_for": {"right": "3 equal groups of 5", "mistake": "Writes 5 equal groups of 3, swapping."}},
   {"n": 9, "say": "5 groups of 3 means 5 groups with 3 in each.", "ask": "How many are in each group in B?", "look_for": {"right": "B", "mistake": "Circles A, which shows 3 groups of 5."}},

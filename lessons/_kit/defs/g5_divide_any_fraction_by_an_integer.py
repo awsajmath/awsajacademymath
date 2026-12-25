@@ -248,7 +248,7 @@ SUP = {
                  "“Divide: the answer is smaller.”", [_FB(20, 2), _FB(4, 1), _FB(12, 1)]),
               _S(["Lay 3 strips of 1/12 (3 groups of 1/12): 3/12 = 1/4.", "2/5 folded into 15 parts: each fifth is folded into 3, so the integer is 3."], ["Draw 1/12 three times: 3/12.", "5 × ? = 15."],
                  "“Multiply to undo the divide.”", [{"k": "fractionlines", "dens": [4, 12], "marks": ["1/4", "3/12"]}, {"k": "multchart", "col": 5, "hit": [3, 5]}]),
-              _S(["Pour 1/3 and 1/3 of a jug: 2/3 of a liter.", "Fold the 3rds strip into 12: 8/12. Share into 4 glasses: 2/12 each.", "2/12 = 1/6 of a liter."],
+              _S(["Pour 1/3 and 1/3 of a pitcher: 2/3 of a liter.", "Fold the 3rds strip into 12: 8/12. Share into 4 glasses: 2/12 each.", "2/12 = 1/6 of a liter."],
                  ["Draw a bar of 3, shade 2.", "Split every part into 4. Ring 4 equal shares: 2 small parts each."], "“First add. Then share.”",
                  [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": ["1/3", "1/3"], "answer": "2/3"}, _FB(12, 8), {"k": "jug", "value": 667, "max": 1000, "step": 100, "unit": "ml"}]),
               _S(["Shade 3/7 on a strip. Fold every seventh in 2: 3/14 is 1 small part of each.", "Lay 3/14 next to 3/7: shorter."], ["Draw a bar of 7 and a bar of 14. Shade 3 on each."],

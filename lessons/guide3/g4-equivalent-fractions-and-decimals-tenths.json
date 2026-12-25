@@ -33,7 +33,7 @@
    "say": "Look at our path: today we write tenths as fractions and as decimals.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to read, write and partition numbers with tenths and hundredths.",
+    "right": "We learned to read, write and break apart numbers with tenths and hundredths.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "0.6 is how many tenths?",
    "look_for": {
     "right": "5: 1 · 6: 4/10 · 7: 6 tenths",

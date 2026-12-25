@@ -4246,8 +4246,8 @@
        "ccss": [
         "K.MD.A.1"
        ],
-       "prompt": "Count the shells in the jug. Circle the number.",
-       "form_prompt": "Count the shells in the jug. Circle the number.",
+       "prompt": "Count the shells in the pitcher. Circle the number.",
+       "form_prompt": "Count the shells in the pitcher. Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -4258,8 +4258,8 @@
        "paper_answer": "4",
        "answer_full": "4",
        "points": 1,
-       "help": "Count the shells in the jug. Circle the number.",
-       "read_aloud": "Count the shells in the jug. Circle the number.",
+       "help": "Count the shells in the pitcher. Circle the number.",
+       "read_aloud": "Count the shells in the pitcher. Circle the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",

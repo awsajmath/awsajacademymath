@@ -604,7 +604,7 @@
     const hx = lines.filter(l => dark(l) && Math.abs(num(l, 'y1') - num(l, 'y2')) < 0.5 && Math.abs(num(l, 'x2') - num(l, 'x1')) > 60);
     const vy = lines.filter(l => dark(l) && Math.abs(num(l, 'x1') - num(l, 'x2')) < 0.5 && Math.abs(num(l, 'y2') - num(l, 'y1')) > 60);
     const light = lines.filter(l => /#c9d3de|#ccc|#ddd|#d0d7e1/i.test(l.getAttribute('stroke') || '')).length;
-    const bars = root.querySelectorAll('rect').length, about = /graph|chart|chose|pictogram|tally|table/i.test(prompt || '') && !/place.value/i.test(prompt || '');
+    const bars = root.querySelectorAll('rect').length, about = /graph|chart|chose|(?:pictogram|picture graph)|tally|table/i.test(prompt || '') && !/place.value/i.test(prompt || '');
     // a table chart (tally, pictogram) has no axes: the same layout, nothing to colour
     if (!hx.length || !vy.length) return about && bars >= 2 ? new XMLSerializer().serializeToString(root) : null;
     const isGrid = light >= 6, isChart = bars >= 2 || about;

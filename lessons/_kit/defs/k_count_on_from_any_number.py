@@ -95,7 +95,7 @@ L["guide"] = guide(
     exits=["3, 4, 5, 6. Shows: starts at 2, not 0.", "4, 5, 6, 7: ends at 7. Shows: counts on a given amount."],
     show="“Start at 6. Count on to 10.” Children say 7, 8, 9, 10. “Which numbers did we not need?” (0 to 5.)",
     stems="“I start at ___.” “The number after ___ is ___.” “I end at ___.”",
-    support="A 0 to 10 number track, ten frames, counters, a dice for starting numbers.",
+    support="A 0 to 10 number track, ten frames, counters, a die for starting numbers.",
 )
 finish_warm(L, WARM4, "Touch each counter; trace the circle; show each number with counters; read the 3 words aloud and show 5 fingers.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: count on, start and the number after.",
@@ -187,7 +187,7 @@ def WG(intro, steps, point, ell, tier2, watch, tools, support):
 CUB = lambda n: {"k": "objects", "kind": "cube", "n": n}
 add_support(L, {
     "prereq": [
-        S(["Put 3 counters on a ten frame.", "Touch each one: 1, 2, 3."], ["Draw 3 dots.", "Tick each dot as you count."], "“The last number tells how many: 3.”", [TF_T(3)]),
+        S(["Put 3 counters on a ten frame.", "Touch each one: 1, 2, 3."], ["Draw 3 dots.", "Check off each dot as you count."], "“The last number tells how many: 3.”", [TF_T(3)]),
         S(["Make cube towers of 1, 2, 3.", "Build the next tower: 4."], ["Draw the track 1, 2, 3, ___.", "Jump 1 box: 4."], "“The next number is 1 more: 4.”", [NT(1, 4, hide=[4])]),
         S(["Lay number cards 1, 7, 4.", "Put 7 counters next to the 7 card."], ["Trace 7 in the air.", "Draw 7 dots under the 7."], "“7 has a line on top and a line going down.”", [NT(0, 10, marker=7), {"k": "numcards", "from": 1, "to": 7}]),
     ],
@@ -221,7 +221,7 @@ add_support(L, {
 L["warm4_guides"] = [
     WG("In this box we count counters.", ["Touch each counter.", "Say one number for each.", "Write 5."], "The last number we say is how many: 5.",
        "Frame: “There are 5 counters.”", "Put real counters on a ten frame.", "Counting the empty boxes. Response: “Count only the counters.”", [TF_T(5)],
-       S(["Put 5 counters on a ten frame.", "Touch each one: 1 to 5."], ["Draw 5 dots in a row.", "Tick each dot."], "“The top row is full: 5.”", [TF_T(5)])),
+       S(["Put 5 counters on a ten frame.", "Touch each one: 1 to 5."], ["Draw 5 dots in a row.", "Check off each dot."], "“The top row is full: 5.”", [TF_T(5)])),
     WG("In this box we find the circle.", ["Look at the 3 shapes.", "Find the round shape.", "Circle it."], "A circle is round. It has no straight sides and no corners.",
        "Frame: “This is a circle. It is round.”", "Trace each shape with a finger.", "Circling the square. Response: “Does it have corners?”",
        [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}],

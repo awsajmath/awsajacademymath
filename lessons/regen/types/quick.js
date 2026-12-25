@@ -135,7 +135,7 @@
         steps: [find, st('Read the digit in the ' + pl + ' place.', 'the ' + pl + ' digit is ' + d, fmt(n) + ' has ' + d + ' in the ' + pl + ' place.'), last], mistake: wrong, meta: { n: n, k: k } };
     },
     demo: [
-      { label: 'G4, In 45,627 the 4 is worth', params: { grade: 'G4', form: 'worth', tier: 10 }, values: { n: 45627, k: 4 }, src: 'Grade 4 · Partition numbers to 100,000 · You Do 5: "Complete. In 45,627 the 4 is worth ___."' },
+      { label: 'G4, In 45,627 the 4 is worth', params: { grade: 'G4', form: 'worth', tier: 10 }, values: { n: 45627, k: 4 }, src: 'Grade 4 · Break apart numbers to 100,000 · You Do 5: "Complete. In 45,627 the 4 is worth ___."' },
       { label: 'G3, the tens digit in 384', params: { grade: 'G3', form: 'digit', tier: 3 }, values: { n: 384, k: 1 }, src: 'Grade 3 · Round to the nearest 100 · Check 2: "What is the tens digit in 384?"' },
       { label: 'G2, 209 has [] tens', params: { grade: 'G2', form: 'has2', tier: 2 }, values: { lines: [{ n: 209, k: 1 }, { n: 73, k: 2 }] }, src: 'Grade 2 · Hundreds, tens and ones · You Do 6: "Complete. 209 has ___ tens. 73 has ___ hundreds."' }]
   });
@@ -318,7 +318,7 @@
     build: function (v, P) {
       var s = P.step || (P.form === 'track' ? 1 : 10), ans, steps;
       if (P.form === 'track') {
-        var cells = v.seq.map(function (x, i) { return i < 3 ? x : null; }), way = v.back ? 'backwards' : 'forwards';
+        var cells = v.seq.map(function (x, i) { return i < 3 ? x : null; }), way = v.back ? 'backward' : 'forward';
         ans = v.seq.slice(3).map(String);
         var q = P.q === 'name' ? v.name + ' counts ' + way + ' from ' + v.seq[0] + '. Fill the 3 empty boxes.' : P.q === 'track' ? 'Count ' + way + '. Complete the track.' : 'Count ' + way + ' from ' + v.seq[0] + '.';
         steps = [st('Read the numbers.', v.seq.slice(0, 3).join(', '), 'The numbers get ' + (v.back ? 'smaller' : 'bigger') + ': 1 ' + (v.back ? 'less' : 'more') + ' each time.'),
@@ -331,15 +331,15 @@
             mistake: 'Writing ' + (tenAt - 10) + ' after ' + (tenAt + 1) + ': the tens digit stays ' + (tenAt / 10) + ' down to ' + tenAt + '.', meta: { seq: v.seq, back: v.back } };
         }
         return { prompt: q, frame: '', picture: K.track(cells), ans: ans, join: ', ', steps: steps,
-          mistake: tenB != null ? (v.back ? 'Writing ' + (tenB + 10) + ' after ' + (tenB + 1) + ': before a ten comes 9 ones.' : 'Writing ' + (tenB - 10) + ' or ' + (tenB - 1) + '0 after ' + (tenB - 1) + ': after 9 comes the next ten.') : 'Counting the wrong way: ' + (v.back ? 'backwards is 1 less each time.' : 'forwards is 1 more each time.'),
+          mistake: tenB != null ? (v.back ? 'Writing ' + (tenB + 10) + ' after ' + (tenB + 1) + ': before a ten comes 9 ones.' : 'Writing ' + (tenB - 10) + ' or ' + (tenB - 1) + '0 after ' + (tenB - 1) + ': after 9 comes the next ten.') : 'Counting the wrong way: ' + (v.back ? 'backward is 1 less each time.' : 'forward is 1 more each time.'),
           meta: { seq: v.seq, back: v.back } };
       }
       if (P.form === 'both') {
         ans = v.up.slice(1).concat(v.down.slice(1)).map(fmt);
-        steps = [st('Forwards: add ' + fmt(s) + ' each time.', v.up.map(fmt).join(', '), 'Only the ' + PLACE[nd(s) - 1] + ' digit goes up.'),
-          st('Backwards: take away ' + fmt(s) + ' each time.', v.down.map(fmt).join(', '), 'Now the ' + PLACE[nd(s) - 1] + ' digit goes down.'),
+        steps = [st('Forward: add ' + fmt(s) + ' each time.', v.up.map(fmt).join(', '), 'Only the ' + PLACE[nd(s) - 1] + ' digit goes up.'),
+          st('Backward: take away ' + fmt(s) + ' each time.', v.down.map(fmt).join(', '), 'Now the ' + PLACE[nd(s) - 1] + ' digit goes down.'),
           st('Write the numbers.', ans.join(', '), 'The ' + PLACE[0] + ' digit stays the same.')];
-        return { prompt: 'Count in ' + fmt(s) + 's from ' + fmt(v.start) + ', forwards and backwards.', frame: fmt(v.start) + ', [], [], []\n' + fmt(v.start) + ', [], [], []', picture: '', ans: ans, join: ', ', steps: steps,
+        return { prompt: 'Count in ' + fmt(s) + 's from ' + fmt(v.start) + ', forward and backward.', frame: fmt(v.start) + ', [], [], []\n' + fmt(v.start) + ', [], [], []', picture: '', ans: ans, join: ', ', steps: steps,
           mistake: 'Counting in 1s (' + fmt(v.start + 1) + ', ' + fmt(v.start + 2) + '), not in ' + fmt(s) + 's.', meta: { up: v.up, down: v.down, s: s } };
       }
       var sep = P.sep || ', ', shown = v.seq.slice(0, v.given).map(fmt);
@@ -355,7 +355,7 @@
     demo: [
       { label: 'G1, count in tens', params: { grade: 'G1', form: 'list', step: 10, q: 'tens', tier: 0 }, values: { seq: [10, 20, 30, 40, 50], given: 3 }, src: 'Grade 1 · Recognise tens and ones · Check 2: "Count in tens. 10, 20, 30, ___, ___"' },
       { label: 'G4, up by 100', params: { grade: 'G4', form: 'list', step: 100, q: 'up', sep: ' · ', given: 2, tier: 2 }, values: { seq: [45320, 45420, 45520, 45620], given: 2 }, src: 'Grade 4 · 10, 100, 1,000 more or less · We Do 2: "The numbers go up by 100. Complete. 45,320 · 45,420 · ___ · ___"' },
-      { label: 'G1, 10s from 37 both ways', params: { grade: 'G1', form: 'both', step: 10, tier: 2 }, values: { start: 37, up: [37, 47, 57, 67], down: [37, 27, 17, 7] }, src: 'Grade 1 · Count in 2s, 5s and 10s · You Do 9: "Count in 10s from 37, forwards and backwards."' }]
+      { label: 'G1, 10s from 37 both ways', params: { grade: 'G1', form: 'both', step: 10, tier: 2 }, values: { start: 37, up: [37, 47, 57, 67], down: [37, 27, 17, 7] }, src: 'Grade 1 · Count in 2s, 5s and 10s · You Do 9: "Count in 10s from 37, forward and backward."' }]
   };
   // the list forms (boxes in the line) and the track (a picture, boxes below) are 2 types: they are drawn 2 ways
   function withForm(def, form, extra) {
@@ -366,8 +366,8 @@
   }
   reg('qk_count', withForm(countDef, 'list', {}));
   reg('qk_track', withForm(countDef, 'track', { label: 'Count on or back: fill the number track', grades: ['K', 'G1'],
-    demo: [{ label: 'K, count backwards from 85', params: { grade: 'K', dir: 'back', q: 'name', tier: 2 }, values: { seq: [85, 84, 83, 82, 81, 80], back: true, name: 'Aisha' }, src: 'KG · Count from 50 to 100 · You Do 2: "Aisha counts backwards from 85. Fill the 3 empty boxes."' },
-      { label: 'K, count forwards from 50', params: { grade: 'K', dir: 'on', q: 'name', tier: 1 }, values: { seq: [50, 51, 52, 53, 54, 55], back: false, name: 'Amir' }, src: 'KG · Count from 50 to 100 · You Do 1: "Amir counts forwards from 50. Fill the 3 empty boxes."' }] }));
+    demo: [{ label: 'K, count backward from 85', params: { grade: 'K', dir: 'back', q: 'name', tier: 2 }, values: { seq: [85, 84, 83, 82, 81, 80], back: true, name: 'Aisha' }, src: 'KG · Count from 50 to 100 · You Do 2: "Aisha counts backward from 85. Fill the 3 empty boxes."' },
+      { label: 'K, count forward from 50', params: { grade: 'K', dir: 'on', q: 'name', tier: 1 }, values: { seq: [50, 51, 52, 53, 54, 55], back: false, name: 'Amir' }, src: 'KG · Count from 50 to 100 · You Do 1: "Amir counts forward from 50. Fill the 3 empty boxes."' }] }));
 
   // ======================================================================== qk_between
   // exactly 2 whole numbers fit between a and a + 3. params.q 'riddle' ("I am greater than 32 and less than 35."),

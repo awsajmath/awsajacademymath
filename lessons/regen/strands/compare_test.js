@@ -81,7 +81,7 @@ function choose(H, p, what, objs, vals, dir, margin, rows) {
   if (L.length) H.ok(L.join('') === 'ABC'.slice(0, n) && ch.items.join('') === L.join(''), what + ': the letters by the pictures are the choices');
   else ch.items.forEach((it, i) => {
     const pos = (rows ? POS[n].rows : POS[n].cols)[i];
-    H.ok(it.endsWith('(' + pos + ')') && it.indexOf(objs[i].name) >= 0, what + ': each choice names its picture and where it is');
+    H.ok(it.endsWith('(' + pos + ')') && it.indexOf(objs[i].name.replace('jug', 'pitcher')) >= 0, what + ': each choice names its picture and where it is');
   });
   return { best, ratio, answer: [ch.items[best]] };
 }

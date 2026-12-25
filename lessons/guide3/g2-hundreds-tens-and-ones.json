@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Work alone, then tick how you feel.",
+   "say": "Work alone, then check how you feel.",
    "ask": "What number is shown?",
    "look_for": {
     "right": "5 hundreds 2 tens 8 ones. The number is 528",

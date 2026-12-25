@@ -44,7 +44,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fact card, bar model frames, a time number line, play money (QR notes, dh coins), a measuring jug.",
+   "example": "Fact card, bar model frames, a time number line, play money (QR notes, dh coins), a measuring pitcher.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -59,7 +59,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Fill a 250 mL cup from a 1 L jug: 4 cups empty it.",
+   "example": "Fill a 250 mL cup from a 1 L pitcher: 4 cups empty it.",
    "sources": [
     "We Do (slide 12)",
     "You Do (slide 18)",
@@ -120,15 +120,15 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
    "per": "group",
    "per_amount": 2,
    "class_total": 8,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "lesson",
-   "example": "2 L is 2 jugs: 4 + 4 = 8 cups.",
+   "example": "2 L is 2 pitchers: 4 + 4 = 8 cups.",
    "sources": [
     "Check 5",
     "We Do (slide 12)",
@@ -247,6 +247,6 @@
    "name": "Convert units"
   }
  ],
- "support_line": "Fact card, bar model frames, a time number line, play money (QR notes, dh coins), a measuring jug.",
+ "support_line": "Fact card, bar model frames, a time number line, play money (QR notes, dh coins), a measuring pitcher.",
  "problems_scanned": 35
 }

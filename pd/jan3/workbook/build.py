@@ -259,7 +259,7 @@ page(head('Part 5 · How to teach a lesson', 'Watch, <i>spot it</i>, try it',
                (3, 'Watch for', 'The common mistake, and what to say.'),
                (4, 'ELL access', 'The sentence the class echoes.'),
                (5, 'Tier 2-3 access', 'A smaller step for students who need it.')]) +
-     '<div class="lab">Spot it: tick what you see Tim do</div>'
+     '<div class="lab">Spot it: check what you see Tim do</div>'
      '<div class="check"><span></span><span></span><span class="mono">I DO</span><span class="mono">WE DO</span>'
      '<span>' + m('S') + '</span><span><b>Say</b> the teacher words</span><i></i><i></i>'
      '<span>' + m('A') + '</span><span><b>Ask</b> one question</span><i></i><i></i>'
@@ -412,7 +412,7 @@ gpage('guide-lesson', 'Lesson structure', 'Every lesson, every grade: the same f
       '<tr><td>1-2</td><td>5</td><td>8</td><td>10</td><td>12</td><td>5</td><td>40</td></tr><tr><td>3-5</td><td>5</td><td>10</td><td>10</td><td>15</td><td>5</td><td>45</td></tr></table>'
       '<p class="cap">The Lesson clock\'s plan. Tap the clock (end of the lesson parts row) for Pause and Plan.</p></div>'
       '<div class="gsec"><h3>' + m(2) + 'The extras</h3><ul><li><b>Extra Practice:</b> more problems for early finishers or another day. After the Exit in the lesson parts row.</li><li><b>Homework:</b> its own slides (lesson parts row), and a sheet to take home.</li><li><b>More resources:</b> White Rose files, pre-teach for the instructional assistant, Twinkl, MW4K, IXL, PD videos (Resources, top bar).</li></ul></div></div>'
-      '<div class="gsec"><h3>' + m(3) + 'Printing</h3><p><b>Home:</b> Lesson, then PDF or Print, for each group today. <b>My Teaching:</b> the same, and Print Paper for each Upcoming assessment. <b>In the player:</b> Print (top bar) opens the print checklist: for students (student sheet, cards and manipulatives) or for the teacher (teacher wording, materials list). Print what is ticked opens one document.</p></div>' +
+      '<div class="gsec"><h3>' + m(3) + 'Printing</h3><p><b>Home:</b> Lesson, then PDF or Print, for each group today. <b>My Teaching:</b> the same, and Print Paper for each Upcoming assessment. <b>In the player:</b> Print (top bar) opens the print checklist: for students (student sheet, cards and manipulatives) or for the teacher (teacher wording, materials list). Print what is checked opens one document.</p></div>' +
       tip('Keep the Exit, every day. If time is short, cut You Do problems, not the Exit.'))
 
 gpage('guide-player', 'The player', 'The screen you teach from. Every button, by place.',
@@ -469,7 +469,7 @@ gpage('guide-run', 'Running groups', 'Three ways to run a lesson. When you use g
       shotp('v2-short.png', (165, 95, 880, 175)) + '</div>'
       '<div class="gsec"><h3>' + m(5) + 'What Review does</h3><ul>'
       '<li><b>A Review + Teach</b> (default): warm-up, then yesterday\'s practice.</li><li><b>B Get ready + Teach:</b> warm-up, Check slides, problems from 2 grades below.</li>'
-      '<li><b>C Mixed:</b> a bit of both.</li><li><b>D Teach + Practice:</b> teach first, then practice today\'s lesson.</li><li><b>My setup:</b> tick each part yourself and save it.</li></ul></div></div>'
+      '<li><b>C Mixed:</b> a bit of both.</li><li><b>D Teach + Practice:</b> teach first, then practice today\'s lesson.</li><li><b>My setup:</b> check off each part yourself and save it.</li></ul></div></div>'
       '<div class="gsec" style="background:#F6F8FC;border-color:var(--blue)"><h3>' + m('!') + 'Who goes in which group</h3><p style="margin:0">Give the strand assessment first. Look for natural groups and think about class dynamics. Make 1 to 3 groups in My Teaching, <b>My groups</b>, and change them any time. Intervention is a good fit for students more than 2 years behind <b>and</b> who cannot access grade level.</p></div>' +
       tip('What you do not reach goes home as homework and comes back in tomorrow\'s Review. Only what was taught goes home.'))
 

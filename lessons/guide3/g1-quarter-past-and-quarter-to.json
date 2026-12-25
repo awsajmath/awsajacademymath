@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 70 − 30?", "look_for": {"right": "1: 15 · 2: 5 · 3: 4 · 4: 40", "mistake": "Box 2: writes half past 6, reading the next number."}},
   {"n": 4, "say": "Look at our path: today we read and draw quarter past and quarter to.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to read and draw o’clock and half past times.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about clocks.", "ask": "What number is on the right side?", "look_for": {"right": "5: 7 (half past 7) · 6: yes · 7: 3", "mistake": "5: writes half past 8, reading the next number."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "How many quarters make a whole?", "look_for": {"right": "5: 7 (half past 7) · 6: yes · 7: 3", "mistake": "7: says 9 is on the right side."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "How many quarters make a whole?", "look_for": {"right": "5: 7 (half past 7) · 6: yes · 7: 3", "mistake": "7: says 9 is on the right side."}},
   {"n": 7, "say": "Look where the minute hand points on each clock.", "ask": "Where is the minute hand at quarter to?", "look_for": {"right": "At 9.", "mistake": "Says at 3, mixing up past and to."}},
   {"n": 8, "say": "The minute hand has moved a quarter of the way.", "ask": "Which hour has the hour hand just passed?", "look_for": {"right": "4", "mistake": "Says quarter past 3: reads the minute hand as the hour."}},
   {"n": 9, "say": "The minute hand points to 9.", "ask": "What hour comes next?", "look_for": {"right": "5", "mistake": "Says quarter to 4, reading the hour it passed."}},

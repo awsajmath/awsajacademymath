@@ -61,26 +61,26 @@
   "answer": "There are 8 stars."
  },
  "warm-1": {
-  "goal": "We find: how many cups fill the jug.",
+  "goal": "We find: how many cups fill the pitcher.",
   "steps": [
-   "The jug is full of water.",
+   "The pitcher is full of water.",
    "Touch each cup: 1, 2 ...",
    "Count the last cup too.",
-   "So 3 cups fill the jug."
+   "So 3 cups fill the pitcher."
   ],
-  "why": "We can use a small cup to measure a big jug.",
+  "why": "We can use a small cup to measure a big pitcher.",
   "say": [
-   "The jug is full.",
+   "The pitcher is full.",
    "Count the cups.",
-   "3 cups fill the jug."
+   "3 cups fill the pitcher."
   ],
-  "answer": "3 cups fill the jug.",
+  "answer": "3 cups fill the pitcher.",
   "pic": {
-   "fp": "45as35",
+   "fp": "1mhcrjw",
    "see": [
-    ["The jug is full. Point to it.", {"k": "own", "marks": [["ring", 4, 6, 110, 102]]}],
+    ["The pitcher is full. Point to it.", {"k": "own", "marks": [["ring", 4, 6, 110, 102]]}],
     ["This water fills the cups. Touch and count them.", {"k": "own", "marks": [["t", 222, 80, "1", "b", 30], ["t", 306, 80, "2", "b", 30], ["t", 390, 80, "?", "b", 30]]}],
-    ["So write how many cups fill the jug.", {"k": "own"}]
+    ["So write how many cups fill the pitcher.", {"k": "own"}]
    ]
   }
  },

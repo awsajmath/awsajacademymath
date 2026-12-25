@@ -712,7 +712,7 @@
   ],
   "answer": "The next number is 47.",
   "pic": {
-   "fp": "bdjezy",
+   "fp": "g31tzt",
    "see": [
     ["Point to 50, 49, 48. Say them.", {"k": "own", "crop": [0, -42, 256, 110], "marks": [["ring", 4, 4, 186, 58]]}],
     ["We count back. Each jump is 1 less.", {"k": "own", "crop": [0, -42, 256, 110], "marks": [["path", "M38,0 Q66.0,-26 93,-2 M85,-2.5 L93,-1.5 L91.5,-10", "g"], ["t", 66.0, -26, "1 less", "g", 20], ["path", "M100,0 Q128.0,-26 155,-2 M147,-2.5 L155,-1.5 L153.5,-10", "g"], ["t", 128.0, -26, "1 less", "g", 20]]}],

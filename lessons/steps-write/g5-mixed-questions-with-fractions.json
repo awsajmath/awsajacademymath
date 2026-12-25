@@ -207,7 +207,7 @@
  "ido-1": {
   "goal": "We find: the 2 answers, in the right order.",
   "steps": [
-   "Line 1: brackets first. 2/3 + 2/3 = 4/3.",
+   "Line 1: parentheses first. 2/3 + 2/3 = 4/3.",
    "Then multiply by 3: 4/3 × 3 = 12/3. 3 thirds make 1 whole.",
    "Line 2: × first. 2/3 × 3 = 6/3 = 2.",
    "Then add 2/3 to 2.",
@@ -215,20 +215,20 @@
   ],
   "why": "The numbers are the same, but the order is different.",
   "say": [
-   "Brackets first.",
+   "Parentheses first.",
    "Then × before +."
   ],
   "answer": "(2/3 + 2/3) × 3 = 4. 2/3 + 2/3 × 3 = 2 2/3.",
   "pic": {
    "fp": "1cyjlq6",
    "make": [
-    ["Line 1: do the brackets first. Put 2/3 and 2/3 together: 4 thirds.", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[3, "", "n"]]}, {"lab": "2/3 + 2/3", "parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "g"], [1, "1/3", "g"]]}]}],
+    ["Line 1: do the parentheses first. Put 2/3 and 2/3 together: 4 thirds.", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[3, "", "n"]]}, {"lab": "2/3 + 2/3", "parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "g"], [1, "1/3", "g"]]}]}],
     ["Then × 3. Make 3 groups of 4 thirds. Count the thirds. How many wholes is it?", {"k": "frac", "items": [[4, 3], [4, 3], [4, 3]]}],
-    ["Line 2: no brackets, × goes first. Make 3 groups of 2 thirds. That is 6 thirds: 2 wholes.", {"k": "frac", "items": [[2, 3], [2, 3], [2, 3]]}],
+    ["Line 2: no parentheses, × goes first. Make 3 groups of 2 thirds. That is 6 thirds: 2 wholes.", {"k": "frac", "items": [[2, 3], [2, 3], [2, 3]]}],
     ["Then add. Put 1 more 2/3 with the 2 wholes. Count again.", {"k": "frac", "items": [[6, 3], [2, 3, null, "g"]]}]
    ],
    "see": [
-    ["Ring the part to do first. Brackets go first. If there are no brackets, × goes before +.", {"k": "eq", "rows": ["[(2/3 + 2/3)] × 3", "2/3 + [2/3 × 3]"]}],
+    ["Ring the part to do first. Parentheses go first. If there are no parentheses, × goes before +.", {"k": "eq", "rows": ["[(2/3 + 2/3)] × 3", "2/3 + [2/3 × 3]"]}],
     ["Line 1: 2/3 + 2/3 = 4/3. Then × 3: make 3 jumps of 4/3.", {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 1.3333333333333333, "+ 4/3"], [1.3333333333333333, 2.6666666666666665, "+ 4/3"], [2.6666666666666665, 4.0, "+ 4/3"]], "ask": [4]}],
     ["Line 2: × first. Make 3 jumps of 2/3. They land on 2.", {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 0.6666666666666666, "+ 2/3"], [0.6666666666666666, 1.3333333333333333, "+ 2/3"], [1.3333333333333333, 2.0, "+ 2/3"]]}],
     ["Then add the other 2/3. Make 1 more jump from 2. Count the small marks after 2.", {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 0.6666666666666666, "+ 2/3"], [0.6666666666666666, 1.3333333333333333, "+ 2/3"], [1.3333333333333333, 2.0, "+ 2/3"], [2.0, 2.6666666666666665, "+ 2/3"]]}],
@@ -294,14 +294,14 @@
  "wedo-2": {
   "goal": "We find: (2/3 + 2/3) ÷ 3.",
   "steps": [
-   "Brackets first: 2/3 + 2/3 = 4/3.",
+   "Parentheses first: 2/3 + 2/3 = 4/3.",
    "Then divide by 3. Cut each third into 3: 4/3 = 12/9.",
    "Share 12 ninths into 3 equal groups.",
    "So 12/9 ÷ 3 = 4/9."
   ],
   "why": "12 ninths can be shared into 3 equal groups.",
   "say": [
-   "Brackets first.",
+   "Parentheses first.",
    "4 thirds is 12 ninths.",
    "Share 12 ninths into 3."
   ],
@@ -309,12 +309,12 @@
   "pic": {
    "fp": "17soday",
    "make": [
-    ["Do the brackets first. Put 2/3 and 2/3 together: 4 thirds.", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[3, "", "n"]]}, {"lab": "4/3", "parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "g"], [1, "1/3", "g"]]}]}],
+    ["Do the parentheses first. Put 2/3 and 2/3 together: 4 thirds.", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[3, "", "n"]]}, {"lab": "4/3", "parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "g"], [1, "1/3", "g"]]}]}],
     ["We must share 4 thirds into 3 equal groups. Cut every third into 3 small parts.", {"k": "frac", "items": [[4, 3, null, "o", 3]]}],
     ["Each small part is 1 ninth. Share the 12 ninths into 3 groups. Count 1 group.", {"k": "grp", "n": 3, "each": 4, "ring": [0], "as": "cube", "c": "o", "names": "1 group"}]
    ],
    "see": [
-    ["Ring the brackets. We do them first.", {"k": "eq", "rows": ["[(2/3 + 2/3)] ÷ 3"]}],
+    ["Ring the parentheses. We do them first.", {"k": "eq", "rows": ["[(2/3 + 2/3)] ÷ 3"]}],
     ["2/3 + 2/3 = 4/3. Draw it under 1 whole.", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[9, "", "n"]]}, {"lab": "4/3", "parts": [[3, "1/3", "o"], [3, "1/3", "o"], [3, "1/3", "o"], [3, "1/3", "o"]]}]}],
     ["Now ÷ 3. Cut every third into 3 equal parts. The whole has 9 parts now: ninths.", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[9, "", "n"]]}, {"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"]], "lab": "4/3"}]}],
     ["Share the 12 ninths into 3 equal groups. Shade 1 group.", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[9, "", "n"]]}, {"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"]], "lab": "4/3", "under": [[0, 3, "group 1"], [4, 7, "group 2"], [8, 11, "group 3"]]}]}],
@@ -423,19 +423,19 @@
  "youdo-6": {
   "goal": "We decide: true or false for each one.",
   "steps": [
-   "No brackets, × first: 2/3 × 3 = 2. 2/3 + 2 = 2 2/3, not 4: false.",
-   "Brackets first: 4/3 × 3 = 12/3 = 4. Same: true.",
+   "No parentheses, × first: 2/3 × 3 = 2. 2/3 + 2 = 2 2/3, not 4: false.",
+   "Parentheses first: 4/3 × 3 = 12/3 = 4. Same: true.",
    "Ninths are bigger parts than twelfths. 1/9 > 1/12: true.",
    "So the answers are False, True, True."
   ],
-  "why": "Brackets go first. If there are none, × goes before +.",
+  "why": "Parentheses go first. If there are none, × goes before +.",
   "say": [
-   "Brackets first.",
+   "Parentheses first.",
    "Then × before +.",
    "More parts means smaller parts."
   ],
   "answer": "2/3 + 2/3 × 3 = 4: False (it is 2 2/3). (2/3 + 2/3) × 3 = 4: True. 1/9 > 1/12: True.",
-  "pic": {"fp": "5azdic", "make": [["Line 1 has no brackets. × goes first. Make 3 groups of 2/3: 2 wholes.", {"k": "frac", "items": [[2, 3], [2, 3], [2, 3]]}], ["Then add 1 more 2/3. Put it with the 2 wholes. Is it 4 wholes?", {"k": "frac", "items": [[6, 3], [2, 3, null, "g"]]}], ["Line 2 has brackets. 2/3 + 2/3 is 4 thirds. Make 3 groups. Count the thirds. Is it 4 wholes?", {"k": "frac", "items": [[4, 3], [4, 3], [4, 3]]}], ["Line 3: put a 1/9 strip over a 1/12 strip. Which part is longer?", {"k": "frac", "items": [[1, 9, "1/9"], [1, 12, "1/12", "g"]]}]], "see": [["Lines 1 and 2: ring what goes first. Brackets go first. Then × goes before +.", {"k": "eq", "rows": ["2/3 + [2/3 × 3]", "[(2/3 + 2/3)] × 3"]}], ["Line 1: 3 jumps of 2/3 land on 2. Then 1 more jump of 2/3. Look at 4.", {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 0.6666666666666666, "+ 2/3"], [0.6666666666666666, 1.3333333333333333, "+ 2/3"], [1.3333333333333333, 2.0, "+ 2/3"], [2.0, 2.6666666666666665, "+ 2/3"]], "ring": [4]}], ["Line 2: 2/3 + 2/3 = 4/3. Make 3 jumps of 4/3. Look at 4.", {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 1.3333333333333333, "+ 4/3"], [1.3333333333333333, 2.6666666666666665, "+ 4/3"], [2.6666666666666665, 4.0, "+ 4/3"]], "ring": [4]}], ["Line 3: cut one whole into 9 parts and one into 12 parts. Compare 1 part of each.", {"k": "frac", "items": [[1, 9, "1/9"], [1, 12, "1/12", "g"]]}], ["So answer the question in each row. Circle True or False.", {"k": "tab", "head": ["line", "look at"], "rows": [["2/3 + 2/3 × 3 = 4", "Does it make 4?"], ["(2/3 + 2/3) × 3 = 4", "Does it make 4?"], ["1/9 > 1/12", "Is 1/9 greater?"]]}]], "write": [{"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 0.6666666666666666, "+ 2/3"], [0.6666666666666666, 1.3333333333333333, "+ 2/3"], [1.3333333333333333, 2.0, "+ 2/3"], [2.0, 2.6666666666666665, "+ 2/3"]], "ring": [4]}, {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 1.3333333333333333, "+ 4/3"], [1.3333333333333333, 2.6666666666666665, "+ 4/3"], [2.6666666666666665, 4.0, "+ 4/3"]], "ring": [4]}, {"k": "frac", "items": [[1, 9, "1/9"], [1, 12, "1/12", "g"]]}, {"k": "tab", "head": ["line", "check", "answer"], "rows": [["2/3 + 2/3 × 3 = 4", "It makes 2 2/3", "False"], ["(2/3 + 2/3) × 3 = 4", "It makes 4", "True"], ["1/9 > 1/12", "1/9 is greater", "True"]], "hc": [2]}]}
+  "pic": {"fp": "5azdic", "make": [["Line 1 has no parentheses. × goes first. Make 3 groups of 2/3: 2 wholes.", {"k": "frac", "items": [[2, 3], [2, 3], [2, 3]]}], ["Then add 1 more 2/3. Put it with the 2 wholes. Is it 4 wholes?", {"k": "frac", "items": [[6, 3], [2, 3, null, "g"]]}], ["Line 2 has parentheses. 2/3 + 2/3 is 4 thirds. Make 3 groups. Count the thirds. Is it 4 wholes?", {"k": "frac", "items": [[4, 3], [4, 3], [4, 3]]}], ["Line 3: put a 1/9 strip over a 1/12 strip. Which part is longer?", {"k": "frac", "items": [[1, 9, "1/9"], [1, 12, "1/12", "g"]]}]], "see": [["Lines 1 and 2: ring what goes first. Parentheses go first. Then × goes before +.", {"k": "eq", "rows": ["2/3 + [2/3 × 3]", "[(2/3 + 2/3)] × 3"]}], ["Line 1: 3 jumps of 2/3 land on 2. Then 1 more jump of 2/3. Look at 4.", {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 0.6666666666666666, "+ 2/3"], [0.6666666666666666, 1.3333333333333333, "+ 2/3"], [1.3333333333333333, 2.0, "+ 2/3"], [2.0, 2.6666666666666665, "+ 2/3"]], "ring": [4]}], ["Line 2: 2/3 + 2/3 = 4/3. Make 3 jumps of 4/3. Look at 4.", {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 1.3333333333333333, "+ 4/3"], [1.3333333333333333, 2.6666666666666665, "+ 4/3"], [2.6666666666666665, 4.0, "+ 4/3"]], "ring": [4]}], ["Line 3: cut one whole into 9 parts and one into 12 parts. Compare 1 part of each.", {"k": "frac", "items": [[1, 9, "1/9"], [1, 12, "1/12", "g"]]}], ["So answer the question in each row. Circle True or False.", {"k": "tab", "head": ["line", "look at"], "rows": [["2/3 + 2/3 × 3 = 4", "Does it make 4?"], ["(2/3 + 2/3) × 3 = 4", "Does it make 4?"], ["1/9 > 1/12", "Is 1/9 greater?"]]}]], "write": [{"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 0.6666666666666666, "+ 2/3"], [0.6666666666666666, 1.3333333333333333, "+ 2/3"], [1.3333333333333333, 2.0, "+ 2/3"], [2.0, 2.6666666666666665, "+ 2/3"]], "ring": [4]}, {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 1.3333333333333333, "+ 4/3"], [1.3333333333333333, 2.6666666666666665, "+ 4/3"], [2.6666666666666665, 4.0, "+ 4/3"]], "ring": [4]}, {"k": "frac", "items": [[1, 9, "1/9"], [1, 12, "1/12", "g"]]}, {"k": "tab", "head": ["line", "check", "answer"], "rows": [["2/3 + 2/3 × 3 = 4", "It makes 2 2/3", "False"], ["(2/3 + 2/3) × 3 = 4", "It makes 4", "True"], ["1/9 > 1/12", "1/9 is greater", "True"]], "hc": [2]}]}
  },
  "youdo-7": {
   "goal": "We find: how many boys wear glasses.",
@@ -498,7 +498,7 @@
    "Now add: 3/4 + 3.",
    "So 3/4 + 3/4 × 4 = 3 3/4."
   ],
-  "why": "There are no brackets, so × comes before +.",
+  "why": "There are no parentheses, so × comes before +.",
   "say": [
    "× before +.",
    "3/4 × 4 = 3.",

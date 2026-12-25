@@ -554,7 +554,7 @@ def _np_pics(e):
     for x, y in e.get('pairs') or []: names += [str(x), str(y)]
     for items in (e.get('groups') or {}).values(): names += [str(x) for x in items]
     pics = dict(e.get('pics') or {})                  # a def may give its own picture for a name (picture fixes, 4 Dec): it wins
-    if e.get('card') in ('word', 'picture'):           # G2: clocks, fraction bars, coins, tick / cross (nopencil_pics.py)
+    if e.get('card') in ('word', 'picture'):           # G2: clocks, fraction bars, coins, check / cross (nopencil_pics.py)
         import nopencil_pics as _npp
         for w in [str(x) for x in e.get('choices') or []] + [str(x) for t in e.get('steps') or [] for x in t['choices']]:
             if w in pics: continue
@@ -776,7 +776,7 @@ for p, g in zip(G1["youdo"], [
         steps="1. Count the tens: 10, 20… 80. 2. Count on the single balloons: 81, 82, 83. 3. Write 8 tens 3 ones = 83.",
         tell="“Keep counting in tens past 50. Touch each ten as you count.”",
         ell="Choral count in tens to 100 first. Frame: “There are ___ tens and ___ ones.”",
-        tier2="Tick each ten as you count it; use the count-in-tens strip.",
+        tier2="Check off each ten as you count it; use the count-in-tens strip.",
         watch="Losing the count past 50. Response: “Touch each ten on the strip: 50, 60, 70, 80.”"),
     _gd(point="★★ 9 tens is 90, then the ones.",
         steps="1. Count the tens: 90. 2. Count on the ones: 91, 92, 93, 94. 3. Tens digit first: 94.",
@@ -879,7 +879,7 @@ for p, g in zip(G4["ido"], [
         steps=["Read down the 7s column.", "Test each number: 7 × ___ = ?", "Find 35 (7 × 5), 70 (7 × 10) and 84 (7 × 12).", "Circle 35, 70 and 84."],
         tools=[{"k": "multchart", "col": 7}, {"k": "numberline", "from": 0, "to": 84, "step": 7, "labels": "all"}],
         point="Test each number against the times table, with a reason.", say="Think aloud: “Is 35 in the 7 times table? 7 × 5 = 35. Yes.” For 84, count on from 70: 77, 84.", ell="Use the stem for one number aloud, students repeat it.",
-        tier2="Give a list of the 7 times table to tick against; test one number at a time.",
+        tier2="Give a list of the 7 times table to check mark against; test one number at a time.",
         watch="Thinking 5 is a multiple of 7 because it is in 35: 7 is the first multiple."),
 ]): p["guide"] = g
 for p, g in zip(G4["wedo"], [
@@ -999,7 +999,7 @@ for p, g in zip(G4["youdo"], [
         point="★★ A multiple of 8 is made of whole groups of 8. 6 is less than 1 group of 8, so it is not a multiple of 8.",
         tell="“Look out: you circle the one that is not a multiple.”",
         ell="Pre-teach “not”. Frame: “___ is not a multiple of 8.”",
-        tier2="Give the 8 times table list to tick against.",
+        tier2="Give the 8 times table list to check mark against.",
         watch="Choosing 56 because it is big. Response: “Check: 8 × 7 = 56. So 56 is a multiple.”"),
     _gd(intro="In this problem we find the multiples of 15 between 100 and 160.",
         support=dict(concrete=["Build 15 with 1 ten rod and 5 cubes.", "10 groups of 15 is 150 (10 tens and 10 fives).", "Take away 1 group at a time: 135, 120, 105.", "1 more group is 165: more than 160. Stop."],

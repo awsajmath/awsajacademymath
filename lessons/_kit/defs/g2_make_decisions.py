@@ -28,7 +28,7 @@ L = dict(
         dict(low=dict(q=f'<p class="big">10 × 4 = {SBOX}</p>', a="40", slide="10 × 4 = ___"),
              high=dict(q=f'<p class="big">5 × 9 = {SBOX}</p>', a="45", slide="5 × 9 = ___")),
         dict(low=dict(q=f'A pentagon has {SBOX} sides.', a="5", slide="A pentagon has ___ sides."),
-             high=dict(q=f'A cuboid has {SBOX} faces.', a="6", slide="A cuboid has ___ faces.")),
+             high=dict(q=f'A rectangular prism has {SBOX} faces.', a="6", slide="A rectangular prism has ___ faces.")),
     ],
     prereq=[
         dict(q=f'Circle add or subtract. “How many altogether?”<p class="frame">{pick("add", "subtract")}</p>', a="add", slide="How many altogether? Add or subtract?"),

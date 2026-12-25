@@ -1,7 +1,7 @@
 """The lesson's own chart, as params for the chart types (lessons/regen/strands/charts.js): chart_bar, chart_pict, chart_tally.
 
 Tim, 12 Dec: a regenerated chart COPIES THE LESSON'S OWN CHART (its colors, bars standing up or lying down, scale steps,
-title and labels; a pictogram keeps its icon and key; a tally chart keeps its tally look). So the params carry the
+title and labels; a picture graph keeps its icon and key; a tally chart keeps its tally look). So the params carry the
 lesson's chart style, read here from the lesson problem's own SVG (the picture the lesson's Python helper drew), and the
 lesson's own question as a template ({a}, {b}, {c} stand for the categories it names).
 
@@ -365,7 +365,7 @@ def _dbar_params(q, work, raw, S, V):
     return P
 
 
-# ---------------------------------------------------------------- pictograms
+# ---------------------------------------------------------------- picture graphs
 def _icon_shapes(svg):
     """the icons: (kind, cx, cy, size, fill, area) for squares, circles, stars, triangles and their parts"""
     out = []

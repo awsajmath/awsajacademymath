@@ -3,8 +3,8 @@
 The skills follow the G5 lessons' own pages (lessons/_kit/defs/g5_*.py; WRM Y5 and Y6 blocks; CCSS 5.MD.A.1,
 5.MD.C.3 to 5.MD.C.5, with 3.MD, 4.MD.A.3 and 6.G.A.1 where a lesson reaches them): area and perimeter, the area of a
 parallelogram, of a right triangle, of any triangle and of a triangle by counting squares, shapes with the same area,
-volume by counting cubes, of a cuboid and of composite solids, metric units (the best unit, converting with decimals,
-calculating), imperial and customary units, and miles and kilometers (5 miles ≈ 8 km).
+volume by counting cubes, of a rectangular prism and of composite solids, metric units (the best unit, converting with decimals,
+calculating), customary and customary units, and miles and kilometers (5 miles ≈ 8 km).
 Core and Support (Support: smaller numbers, a picture that shows the numbers, fewer words, 2 choices).
 
 Pictures are our own SVG (measure_grade_g4_draw.py). Areas and volumes are worked out again in solve() from the
@@ -276,7 +276,7 @@ def g5_vol_cuboid(g, lv, rng, title=''):
     l, w, h = rng.randint(3, 12), rng.randint(2, 6), rng.randint(2, 8)
     pic = D.box(l, w, h, unit=u_)
     V = l * w * h
-    p = 'Find the volume of the cuboid.'
+    p = 'Find the volume of the rectangular prism.'
     return mk('g5_vol_cuboid', g, lv, p, dg(V, f'{u_}³'), pic, calc=dict(), read=spoken(p),
               mistakes=f'{l + w + h}: added the 3 lengths. {l * w}: found only 1 layer.', say='Volume = length × width × height.',
               stuck='Length × width is 1 layer. The height is the number of layers.', ell='Say: "length times width times height".',
@@ -307,7 +307,7 @@ def g5_vol_comp(g, lv, rng, title=''):
     p = 'Blue + orange. Find the volume.' if sup(lv) else 'Find the volume of the solid.'
     return mk('g5_vol_comp', g, lv, p, dg(va + vb, 'cm³'), pic, calc=dict(), read=spoken(p),
               mistakes=f'{va}: counted only the blue part. {max(va, vb)}: counted only 1 part.',
-              say='Split the solid into 2 cuboids. Find each volume. Add.', stuck=f'Blue: {la} × {w} × {ha}. Orange: {lb} × {w} × {hb}.',
+              say='Split the solid into 2 rectangular prisms. Find each volume. Add.', stuck=f'Blue: {la} × {w} × {ha}. Orange: {lb} × {w} × {hb}.',
               ell='Say: "part A plus part B".', tier2='Build the 2 parts in 2 colors.',
               steps=[('Blue part.', f'{la} × {w} × {ha} = {va}'), ('Orange part.', f'{lb} × {w} × {hb} = {vb}'), ('Add.', f'{va} + {vb} = {va + vb} cm³')], min_h=30)
 
@@ -385,7 +385,7 @@ def g5_calc_metric(g, lv, rng, title=''):
             return mk('g5_calc_metric', g, lv, p, dg(whole - used, 'mL'), pic, calc=dict(kind='left', a=1, au='L', b=used, bu='mL', to='mL'),
                       read=spoken(p), mistakes=f'{1 - used}: did not change 1 L to 1,000 mL. {whole + used}: added.',
                       say='Same unit first: 1 L = 1,000 mL. Then subtract.', stuck=f'1,000 − {used}', ell='Say: "left means take away".',
-                      tier2='Use a measuring jug.', steps=[('1 L = 1,000 mL.', '1,000'), ('Subtract.', f'1,000 − {used} = {whole - used}'), ('Write the unit.', f'{whole - used} mL')], min_h=24)
+                      tier2='Use a measuring pitcher.', steps=[('1 L = 1,000 mL.', '1,000'), ('Subtract.', f'1,000 − {used} = {whole - used}'), ('Write the unit.', f'{whole - used} mL')], min_h=24)
         each, n = rng.choice([(200, 4), (250, 4), (500, 2), (200, 3), (250, 3), (300, 3)])
         p = f'{n} bags of {each} g. Find the mass.'
         pic = G4.MD.bars([(each, f'{each} g')] * n, '?', W=420)
@@ -400,7 +400,7 @@ def g5_calc_metric(g, lv, rng, title=''):
                    f'{lap * n:,}: did not change m to km.', [(f'{n} × {lap} m.', f'{lap * n:,} m'), ('m to km: ÷ 1,000.', f'{lap * n:,} ÷ 1,000 = {nf(Fraction(lap * n, 1000))}')])
     if kind == 'parcels':
         m, n = rng.choice([125, 250, 300, 450, 600, 750]), rng.randint(3, 6)
-        p = f'A parcel has a mass of {m} g. Find the mass of {n} parcels in kg.'
+        p = f'A package has a mass of {m} g. Find the mass of {n} packages in kg.'
         return _cm(g, lv, p, Fraction(m * n, 1000), 'kg', dict(kind='times', a=m, au='g', n=n, to='kg'),
                    f'{m * n:,}: did not change g to kg.', [(f'{n} × {m} g.', f'{m * n:,} g'), ('g to kg: ÷ 1,000.', f'= {nf(Fraction(m * n, 1000))} kg')])
     if kind == 'share':
@@ -435,7 +435,7 @@ def _cm(g, lv, p, ans, unit, calc, mis, steps):
               steps=steps + [('Write the unit.', f'{nf(ans)} {unit}')])
 
 
-# ---------------------------------------------------------------- imperial and customary
+# ---------------------------------------------------------------- customary and customary
 IMP = [('ft', 'in', 12), ('lb', 'oz', 16), ('gal', 'pt', 8)]
 CUST_LEN = [('ft', 'in', 12), ('yd', 'ft', 3), ('yd', 'in', 36), ('mi', 'yd', 1760), ('mi', 'ft', 5280)]
 
@@ -527,19 +527,19 @@ SKILLS = {
     'g5_tri_any': 'area of any triangle: base × perpendicular height ÷ 2; the height from the area',
     'g5_same_area': 'shapes with the same area: circle the shape with a given area (counting squares)',
     'g5_vol_count': 'volume by counting cubes in layers (hidden cubes; cm³ or cubic inches)',
-    'g5_vol_cuboid': 'volume of a cuboid: length × width × height; the height from the volume',
-    'g5_vol_comp': 'volume of a solid made of 2 cuboids (count or calculate each part, add)',
+    'g5_vol_cuboid': 'volume of a rectangular prism: length × width × height; the height from the volume',
+    'g5_vol_comp': 'volume of a solid made of 2 rectangular prisms (count or calculate each part, add)',
     'g5_metric': 'metric units: the best unit (length, mass, capacity); the best estimate',
     'g5_conv_metric': 'convert metric measures with decimals (× and ÷ 10, 100, 1,000)',
     'g5_calc_metric': 'word problems with metric measures: the same unit first, answer in the unit asked for',
-    'g5_imperial': 'imperial measures: feet and inches, ounces and lb, gallons and pints; 1 inch ≈ 2.5 cm',
+    'g5_imperial': 'customary measures: feet and inches, ounces and lb, gallons and pints; 1 inch ≈ 2.5 cm',
     'g5_miles_km': 'miles and kilometers: 5 miles ≈ 8 km; which is longer',
     'g5_cust_len': 'convert inches, feet, yards and miles',
     'g5_cust_wc': 'convert ounces and pounds, cups, pints, quarts and gallons',
     'g5_rv_time': 'review: convert units of time',
     'g5_rv_money': 'review: money problems in riyals',
 }
-RULES = [('area and perimeter', 'g5_area_perim'), ('parallelogram', 'g5_para'), ('right-angled triangle', 'g5_rtri'),
+RULES = [('area and perimeter', 'g5_area_perim'), ('parallelogram', 'g5_para'), ('right triangle', 'g5_rtri'),
          ('counting squares', 'g5_tri_count'), ('any triangle', 'g5_tri_any'), ('same area', 'g5_same_area'),
          ('counting cubes', 'g5_vol_count'), ('cuboid', 'g5_vol_cuboid'), ('composite', 'g5_vol_comp'),
          ('calculate with metric', 'g5_calc_metric'), ('convert metric', 'g5_conv_metric'), ('metric measures', 'g5_metric'),

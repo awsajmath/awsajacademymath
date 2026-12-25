@@ -87,22 +87,22 @@
   "answer": "9,743 ÷ 6 = 1,623 r 5."
  },
  "wedo-3": {
-  "goal": "We find: how many minibuses are needed for 254 students.",
+  "goal": "We find: how many vans are needed for 254 students.",
   "steps": [
    "Write 254 under the bar and 8 in front.",
    "Hundreds: 2 is less than 8. Leave its box empty. Start with 25.",
    "Tens: 25 ÷ 8 = 3 r 1. Write 3 above. Exchange: 1 small before the next digit.",
    "Ones: 14 ÷ 8 = 1 r 6. Write 1 above. 6 is left: write r 6.",
-   "Do the students left over need a minibus? Yes. Add 1 more minibus.",
-   "So 254 ÷ 8 = 31 r 6. 32 minibuses are needed."
+   "Do the students left over need a van? Yes. Add 1 more van.",
+   "So 254 ÷ 8 = 31 r 6. 32 vans are needed."
   ],
   "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
   "say": [
    "Divide each place from the left.",
    "Write what is left small.",
-   "32 minibuses are needed."
+   "32 vans are needed."
   ],
-  "answer": "254 ÷ 8 = 31 r 6. 32 minibuses are needed."
+  "answer": "254 ÷ 8 = 31 r 6. 32 vans are needed."
  },
  "youdo-0": {
   "goal": "We find: 27 ÷ 4 = ? r ?",

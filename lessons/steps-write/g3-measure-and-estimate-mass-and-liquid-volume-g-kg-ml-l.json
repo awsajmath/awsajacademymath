@@ -223,7 +223,7 @@
   ],
   "answer": "900 mL − 350 mL = 550 mL. 550 mL is left.",
   "seePics": [-1, {"k": "col", "op": "−", "rows": ["900", "350"], "ans": "???", "heads": true, "ex": {"1": "10", "2": "8"}}, {"k": "eq", "rows": ["900 mL − 350 mL = ? mL"]}],
-  "makePics": [{"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "unit": "mL", "lev": 900, "t": "900 mL"}]}, {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "unit": "mL", "lev": 550, "t": "jug"}, {"max": 1000, "step": 50, "lab": 100, "unit": "mL", "lev": 350, "t": "350 mL poured out"}]}, {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "unit": "mL", "lev": 550, "t": "?"}]}]
+  "makePics": [{"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "unit": "mL", "lev": 900, "t": "900 mL"}]}, {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "unit": "mL", "lev": 550, "t": "pitcher"}, {"max": 1000, "step": 50, "lab": 100, "unit": "mL", "lev": 350, "t": "350 mL poured out"}]}, {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "unit": "mL", "lev": 550, "t": "?"}]}]
  },
  "youdo-6": {
   "goal": "We find: how much flour is left.",

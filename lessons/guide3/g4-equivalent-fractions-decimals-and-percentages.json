@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is 30% as a decimal?",
    "look_for": {
     "right": "5: 0.3 · 6: 20/100 · 7: 30%",

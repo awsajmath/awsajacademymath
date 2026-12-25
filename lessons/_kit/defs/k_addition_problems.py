@@ -361,7 +361,7 @@ L["warm4_guides"] = [
         point="The last number we say tells how many: 9.", ell="Frame: “There are 9 balls.”",
         tier2="Count the row of 5, then count on: 6, 7, 8, 9.", watch="Counting a ball twice. Response: “Touch each ball once.”",
         tools=[{"k": "objects", "kind": "ball", "n": 9}],
-        support=S(["Put 9 balls or counters in a line.", "Move each one as you count: 1 to 9."], ["Draw 9 dots on a ten frame.", "Tick each dot as you count."],
+        support=S(["Put 9 balls or counters in a line.", "Move each one as you count: 1 to 9."], ["Draw 9 dots on a ten frame.", "Check off each dot as you count."],
                   "“The last number tells how many: 9.”", [{"k": "tenframe", "count": 9}])),
     _gd(intro="In this box we find the triangle.", steps=["Look at each shape.", "Count the sides.", "Circle the shape with 3 sides."],
         point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”",

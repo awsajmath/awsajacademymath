@@ -221,8 +221,8 @@ def pvd(cols, vals, mode="counters", cw=150, r=19, frac=False, point=True, write
 
 # ---------------------------------------------------------------- number line (fractions above, decimals below)
 def fline(steps, top=None, bot=None, w=620, fs=26, arrows=(), big_at=None, write=None):
-    """One number line with `steps` equal intervals. top / bot: {tick: label} above / below the line; a label None
-    is a write-in box, (n, d) a stacked fraction, ('m', w, n, d) a mixed number, else text. arrows: ticks (may be
+    """One number line with `steps` equal intervals. top / bot: {check: label} above / below the line; a label None
+    is a write-in box, (n, d) a stacked fraction, ('m', w, n, d) a mixed number, else text. arrows: tick marks (may be
     halfway, e.g. 2.5) with an orange arrow down onto the line."""
     top, bot = top or {}, bot or {}
     x0 = 44

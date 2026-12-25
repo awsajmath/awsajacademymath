@@ -202,8 +202,8 @@
   "pic": {
    "fp": "17rbcz4",
    "make": [
-    ["Fill a jug with 2 L of water. Read the scale: 2 L is 2,000 mL.", {"k": "jug", "jugs": [{"max": 2000, "step": 200, "lab": 1000, "lev": 2000, "unit": "mL", "t": "2 L"}]}],
-    ["Pour out the 200 mL that Mo drinks. Now the jug shows 1,800 mL.", {"k": "jug", "jugs": [{"max": 2000, "step": 200, "lab": 1000, "lev": 1800, "unit": "mL", "t": "1,800 mL"}]}],
+    ["Fill a pitcher with 2 L of water. Read the scale: 2 L is 2,000 mL.", {"k": "jug", "jugs": [{"max": 2000, "step": 200, "lab": 1000, "lev": 2000, "unit": "mL", "t": "2 L"}]}],
+    ["Pour out the 200 mL that Mo drinks. Now the pitcher shows 1,800 mL.", {"k": "jug", "jugs": [{"max": 2000, "step": 200, "lab": 1000, "lev": 1800, "unit": "mL", "t": "1,800 mL"}]}],
     ["Pour the rest equally into 6 glasses. Measure 1 glass.", {"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "?", "names": "glass"}]
    ],
    "see": [
@@ -234,9 +234,9 @@
   "pic": {
    "fp": "f126dt",
    "make": [
-    ["Fill a jug with 1 L of water. 1 L is 1,000 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L"}]}],
-    ["Pour out 250 mL. Now the jug shows 750 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 500, "lev": 750, "unit": "mL", "t": "750 mL"}]}],
-    ["0.5 L is 500 mL. Pour out 500 mL more. Read the jug.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 500, "lev": 250, "unit": "mL", "t": "?"}]}]
+    ["Fill a pitcher with 1 L of water. 1 L is 1,000 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L"}]}],
+    ["Pour out 250 mL. Now the pitcher shows 750 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 500, "lev": 750, "unit": "mL", "t": "750 mL"}]}],
+    ["0.5 L is 500 mL. Pour out 500 mL more. Read the pitcher.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 500, "lev": 250, "unit": "mL", "t": "?"}]}]
    ],
    "see": [
     ["Read the story two times. Circle 1 L, 250 mL and 0.5 L.", {"k": "story", "nums": ["1 L", "250 mL", "0.5 L"], "q": "How much water is left, in mL?"}],
@@ -267,7 +267,7 @@
    "make": [
     ["Lay down 1.5 m of string: 150 cm. Add 50 cm more. Where does it end?", {"k": "line", "lo": 0, "hi": 250, "step": 10, "lab": 50, "u": " cm", "pts": [[100, "1 m"], [200, "2 m"]], "jumps": [[0, 150, "150 cm", "b"], [150, 200, "50 cm", "b"]]}],
     ["Put 2 kg of rice on a scale: 2,000 g. Take off 500 g. Read the scale.", {"k": "dial", "max": 3000, "step": 100, "lab": 500, "val": 1500, "unit": "g"}],
-    ["Pour 3 L into a big jug: 3,000 mL. Add 200 mL. Is the water at 203 mL?", {"k": "jug", "jugs": [{"max": 4000, "step": 200, "lab": 1000, "lev": 3200, "unit": "mL", "t": "3 L + 200 mL"}]}]
+    ["Pour 3 L into a big pitcher: 3,000 mL. Add 200 mL. Is the water at 203 mL?", {"k": "jug", "jugs": [{"max": 4000, "step": 200, "lab": 1000, "lev": 3200, "unit": "mL", "t": "3 L + 200 mL"}]}]
    ],
    "see": [
     ["The units are different. Change each sentence to one unit first.", {"k": "tab", "head": ["Big unit", "Small unit"], "rows": [["1.5 m", "150 cm"], ["2 kg", "2,000 g"], ["3 L", "3,000 mL"]]}],
@@ -280,29 +280,29 @@
   "fill": ["✓", "✓", "✗"]
  },
  "youdo-1": {
-  "goal": "We find: how much water is in 3 jugs, in mL.",
+  "goal": "We find: how much water is in 3 pitchers, in mL.",
   "steps": [
    "Change liters to mL: 1.5 L = 1,500 mL.",
-   "There are 3 equal jugs. Multiply by 3.",
+   "There are 3 equal pitchers. Multiply by 3.",
    "So 3 × 1,500 = 4,500. That is 4,500 mL of water."
   ],
-  "why": "1 L is 1,000 mL. The 3 jugs hold equal amounts, and we multiply.",
+  "why": "1 L is 1,000 mL. The 3 pitchers hold equal amounts, and we multiply.",
   "say": [
    "1.5 L is 1,500 mL.",
    "3 equal parts: multiply by 3."
   ],
   "answer": "There are 4,500 mL of water.",
   "pic": {
-   "fp": "zrxjm8",
+   "fp": "wu1o6k",
    "make": [
-    ["Fill 1 jug to 1.5 L. The scale shows 1,500 mL.", {"k": "jug", "jugs": [{"max": 2000, "step": 500, "lab": 500, "lev": 1500, "unit": "mL", "t": "1.5 L"}]}],
-    ["Fill 2 more jugs the same way. Now there are 3 equal jugs.", {"k": "jug", "jugs": [{"max": 2000, "step": 500, "lab": 1000, "lev": 1500, "unit": "mL", "t": "1.5 L"}, {"max": 2000, "step": 500, "lab": 1000, "lev": 1500, "unit": "mL", "t": "1.5 L"}, {"max": 2000, "step": 500, "lab": 1000, "lev": 1500, "unit": "mL", "t": "1.5 L"}]}],
-    ["Count the water jug by jug: 1,500, then 3,000. Add the last jug.", {"k": "line", "lo": 0, "hi": 4500, "step": 500, "lab": [0, 1500, 3000], "ask": [4500], "jumps": [[0, 1500, "jug 1"], [1500, 3000, "jug 2"], [3000, 4500, "jug 3"]]}]
+    ["Fill 1 pitcher to 1.5 L. The scale shows 1,500 mL.", {"k": "jug", "jugs": [{"max": 2000, "step": 500, "lab": 500, "lev": 1500, "unit": "mL", "t": "1.5 L"}]}],
+    ["Fill 2 more pitchers the same way. Now there are 3 equal pitchers.", {"k": "jug", "jugs": [{"max": 2000, "step": 500, "lab": 1000, "lev": 1500, "unit": "mL", "t": "1.5 L"}, {"max": 2000, "step": 500, "lab": 1000, "lev": 1500, "unit": "mL", "t": "1.5 L"}, {"max": 2000, "step": 500, "lab": 1000, "lev": 1500, "unit": "mL", "t": "1.5 L"}]}],
+    ["Count the water pitcher by pitcher: 1,500, then 3,000. Add the last pitcher.", {"k": "line", "lo": 0, "hi": 4500, "step": 500, "lab": [0, 1500, 3000], "ask": [4500], "jumps": [[0, 1500, "pitcher 1"], [1500, 3000, "pitcher 2"], [3000, 4500, "pitcher 3"]]}]
    ],
    "see": [
-    ["Read the story two times. Circle 1.5 L and 3 jugs.", {"k": "story", "nums": ["1.5 L", "3 jugs"], "q": "How much water is that, in mL?"}],
+    ["Read the story two times. Circle 1.5 L and 3 pitchers.", {"k": "story", "nums": ["1.5 L", "3 pitchers"], "q": "How much water is that, in mL?"}],
     ["Change 1.5 L to mL. 1 L is 1,000 mL and 0.5 L is 500 mL. That is 1,500 mL.", {"k": "dline", "top": ["L", 0, "0.5", "1", "1.5"], "bot": ["mL", 0, "500", "1,000", "1,500"], "at": [0, 0.5, 1, 1.5]}],
-    ["Draw a bar with 3 equal parts. Each part is 1 jug: 1,500 mL.", {"k": "bar", "rows": [{"top": "?", "n": [3, 1500, "1,500 mL", "o"]}]}],
+    ["Draw a bar with 3 equal parts. Each part is 1 pitcher: 1,500 mL.", {"k": "bar", "rows": [{"top": "?", "n": [3, 1500, "1,500 mL", "o"]}]}],
     ["So multiply 1,500 by 3. Write the answer in mL.", "="]
    ],
    "write": [
@@ -360,9 +360,9 @@
   "pic": {
    "fp": "14wsdj3",
    "make": [
-    ["Take a 1 L jug: 1,000 mL. Mark 4 equal parts. Fill 1 part: 250 mL. This is Tuesday.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "lev": 250, "unit": "mL", "t": "Tuesday: 1/4 L"}]}],
-    ["Measure 220 mL in another jug. This is Monday.", {"k": "jug", "jugs": [{"max": 500, "step": 20, "lab": 100, "lev": 220, "unit": "mL", "t": "Monday"}, {"max": 500, "step": 50, "lab": 100, "lev": 250, "unit": "mL", "t": "Tuesday"}]}],
-    ["Pour both into one jug. Read the scale.", {"k": "jug", "jugs": [{"max": 500, "step": 10, "lab": 100, "lev": 470, "unit": "mL", "t": "?"}]}]
+    ["Take a 1 L pitcher: 1,000 mL. Mark 4 equal parts. Fill 1 part: 250 mL. This is Tuesday.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "lev": 250, "unit": "mL", "t": "Tuesday: 1/4 L"}]}],
+    ["Measure 220 mL in another pitcher. This is Monday.", {"k": "jug", "jugs": [{"max": 500, "step": 20, "lab": 100, "lev": 220, "unit": "mL", "t": "Monday"}, {"max": 500, "step": 50, "lab": 100, "lev": 250, "unit": "mL", "t": "Tuesday"}]}],
+    ["Pour both into one pitcher. Read the scale.", {"k": "jug", "jugs": [{"max": 500, "step": 10, "lab": 100, "lev": 470, "unit": "mL", "t": "?"}]}]
    ],
    "see": [
     ["Read the story two times. Circle 220 mL and 1 fourth of a liter.", {"k": "story", "nums": ["220 mL", "1/4 L"], "q": "How much rain does Dalal collect in all?"}],
@@ -472,10 +472,10 @@
   "fill": ["0", "3", "6", "0"]
  },
  "ido-1": {
-  "goal": "We find: the mass of 4 parcels in kilograms.",
+  "goal": "We find: the mass of 4 packages in kilograms.",
   "steps": [
-   "There are 4 equal parcels. Each is 426 g.",
-   "4 × 426 = 1,704. The parcels are 1,704 g.",
+   "There are 4 equal packages. Each is 426 g.",
+   "4 × 426 = 1,704. The packages are 1,704 g.",
    "1,000 g = 1 kg. Divide the grams by 1,000.",
    "So 1,704 ÷ 1,000 = 1.704. The mass is 1.704 kg."
   ],
@@ -485,22 +485,22 @@
    "1,000 grams is 1 kilogram.",
    "The mass is 1.704 kilograms."
   ],
-  "answer": "The mass of 4 parcels is 1,704 g = 1.704 kg.",
+  "answer": "The mass of 4 packages is 1,704 g = 1.704 kg.",
   "pic": {
-   "fp": "1nvw382",
+   "fp": "162vv9y",
    "make": [
-    ["Put 1 parcel on a scale. It shows 426 g.", {"k": "dial", "max": 500, "step": 10, "lab": 100, "val": 426, "unit": "g"}],
-    ["Build 426 with counters for each of the 4 parcels: 4 hundreds, 2 tens, 6 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 4, "T": 2, "O": 6}, {"H": 4, "T": 2, "O": 6}, {"H": 4, "T": 2, "O": 6}, {"H": 4, "T": 2, "O": 6}]}],
+    ["Put 1 package on a scale. It shows 426 g.", {"k": "dial", "max": 500, "step": 10, "lab": 100, "val": 426, "unit": "g"}],
+    ["Build 426 with counters for each of the 4 packages: 4 hundreds, 2 tens, 6 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 4, "T": 2, "O": 6}, {"H": 4, "T": 2, "O": 6}, {"H": 4, "T": 2, "O": 6}, {"H": 4, "T": 2, "O": 6}]}],
     ["Push the counters together in each column. How many hundreds now?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 16, "T": 8, "O": 24}]}, {"k": "eq", "rows": ["4 × 4 hundreds = ? hundreds"]}]],
     ["Now there are 16 hundreds.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 16, "T": 8, "O": 24}]}, {"k": "eq", "rows": ["4 × 4 hundreds = 16 hundreds"]}]],
     ["Exchange 10 hundreds for 1 thousand. 1,000 g is 1 kg. Do the same with the ones and the tens.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 16, "T": 8, "O": 24}], "add": {"Th": 1}, "gone": {"H": 10}}, {"k": "eq", "rows": ["1,000 g = 1 kg"]}]]
    ],
    "see": [
-    ["Look at the 4 parcels. Each one is 426 g. We want the whole bar.", {"k": "own", "marks": [["t", 280, 24, "? g", "b", 24]]}],
+    ["Look at the 4 packages. Each one is 426 g. We want the whole bar.", {"k": "own", "marks": [["t", 280, 24, "? g", "b", 24]]}],
     ["Split 426 into 400, 20 and 6. Multiply each part by 4.", [{"k": "own", "marks": [["ring", 8, 54, 139, 72], ["t", 280, 24, "? g", "b", 24]], "h": 120}, {"k": "area", "w": [400, 20, 6], "h": [4], "cells": [["?", "?", "?"]]}]],
     ["4 × 400 = 1,600. 4 × 20 = 80. 4 × 6 = 24.", [{"k": "own", "marks": [["ring", 8, 54, 139, 72], ["t", 280, 24, "? g", "b", 24]], "h": 120}, {"k": "area", "w": [400, 20, 6], "h": [4], "cells": [["1,600", "80", "24"]]}]],
     ["Add the 3 parts to find the grams.", [{"k": "own", "marks": [["t", 280, 24, "? g", "b", 24]], "h": 120}, {"k": "eq", "rows": ["1,600 + 80 + 24 = ? g"]}]],
-    ["1,600 + 80 + 24 = 1,704. The 4 parcels are 1,704 g.", [{"k": "own", "marks": [["t", 280, 24, "1,704 g", "b", 24]], "h": 120}, {"k": "eq", "rows": ["1,600 + 80 + 24 = 1,704 g"]}]],
+    ["1,600 + 80 + 24 = 1,704. The 4 packages are 1,704 g.", [{"k": "own", "marks": [["t", 280, 24, "1,704 g", "b", 24]], "h": 120}, {"k": "eq", "rows": ["1,600 + 80 + 24 = 1,704 g"]}]],
     ["Find 1,000 g in the bar. 1,000 g is 1 kg.", [{"k": "own", "marks": [["t", 280, 24, "1,704 g", "b", 24]], "h": 120}, {"k": "bar", "rows": [{"top": "1,704 g", "parts": [[1000, "1,000 g", "g"], [704, "704 g", "y"]], "under": [[0, 0, "1 kg"], [1, 1, "part of 1 kg"]]}]}]],
     ["So divide the grams by 1,000. Write the kilograms with a decimal point.", [{"k": "own", "marks": [["t", 280, 24, "1,704 g", "b", 24]], "h": 120}, {"k": "eq", "rows": ["1,704 g ÷ 1,000 = ? kg"]}]]
    ]
@@ -540,12 +540,12 @@
   "fill": ["228 cm", "2.28"]
  },
  "exit-0": {
-  "goal": "We find: the mass of 3 parcels in kg.",
+  "goal": "We find: the mass of 3 packages in kg.",
   "steps": [
-   "1 parcel has a mass of 440 g. There are 3 parcels.",
+   "1 package has a mass of 440 g. There are 3 packages.",
    "Multiply to find the grams: 3 × 440.",
    "3 × 440 = 1,320 g. 1,000 g = 1 kg, so divide by 1,000.",
-   "So 1,320 ÷ 1,000 = 1.32. The mass of 3 parcels is 1.32 kg."
+   "So 1,320 ÷ 1,000 = 1.32. The mass of 3 packages is 1.32 kg."
   ],
   "why": "1,000 g make 1 kg. ÷ 1,000 moves every digit 3 places to the right.",
   "say": [
@@ -553,8 +553,8 @@
    "1,000 g = 1 kg.",
    "1,320 g = 1.32 kg."
   ],
-  "answer": "The mass of 3 parcels is 1.32 kg.",
-  "keep": [{"k": "bar", "rows": [{"lab": "", "n": [3, 440, "440 g", "b"], "top": "3 parcels"}]}, [{"k": "bar", "rows": [{"lab": "", "n": [3, 440, "440 g", "b"], "top": "? g"}]}, {"k": "gk", "p": [["eq", "3 × 440 = [?]", 38]]}], [{"k": "bar", "rows": [{"lab": "", "n": [3, 440, "440 g", "b"], "top": "1,320 g"}]}, {"k": "pv", "cols": "Th H T O . t h", "rows": [["g", "1,320"], ["kg", "?.??"]], "same": true, "move": [0, 1]}], [{"k": "bar", "rows": [{"lab": "", "n": [3, 440, "440 g", "b"], "top": "1,320 g"}]}, {"k": "gk", "p": [["eq", "1,320 g = {b:1.32} kg", 38]]}]]
+  "answer": "The mass of 3 packages is 1.32 kg.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "n": [3, 440, "440 g", "b"], "top": "3 packages"}]}, [{"k": "bar", "rows": [{"lab": "", "n": [3, 440, "440 g", "b"], "top": "? g"}]}, {"k": "gk", "p": [["eq", "3 × 440 = [?]", 38]]}], [{"k": "bar", "rows": [{"lab": "", "n": [3, 440, "440 g", "b"], "top": "1,320 g"}]}, {"k": "pv", "cols": "Th H T O . t h", "rows": [["g", "1,320"], ["kg", "?.??"]], "same": true, "move": [0, 1]}], [{"k": "bar", "rows": [{"lab": "", "n": [3, 440, "440 g", "b"], "top": "1,320 g"}]}, {"k": "gk", "p": [["eq", "1,320 g = {b:1.32} kg", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: how long the piece that is left is, in cm.",
@@ -605,7 +605,7 @@
    "Then add or take away."
   ],
   "answer": "The answers are True, False, True.",
-  "pic": {"fp": "1n4t9b0", "make": [["Lay down 1.2 m of string: 120 cm. Add 80 cm more. Where does it end?", {"k": "line", "lo": 0, "hi": 250, "step": 10, "lab": 50, "u": " cm", "pts": [[100, "1 m"], [200, "2 m"]], "jumps": [[0, 120, "120 cm", "b"], [120, 200, "80 cm", "b"]]}], ["Pour 2 L into a big jug: 2,000 mL. Add 600 mL. Is the water at 602 mL?", {"k": "jug", "jugs": [{"max": 4000, "step": 200, "lab": 1000, "lev": 2600, "unit": "mL", "t": "2 L + 600 mL"}]}], ["Put 3 kg of rice on a scale: 3,000 g. Take off 800 g. Read the scale.", {"k": "dial", "max": 4000, "step": 100, "lab": 500, "val": 2200, "unit": "g"}]], "see": [["The units are different. Change each sentence to one unit first.", {"k": "tab", "head": ["Big unit", "Small unit"], "rows": [["1.2 m", "120 cm"], ["2 L", "2,000 mL"], ["3 kg", "3,000 g"]]}], ["Sentence 1: 120 cm + 80 cm. Put the bar under 2 m. Are they equal?", {"k": "bar", "rows": [{"top": "2 m = 200 cm", "parts": [[200, "200 cm", "n"]]}, {"parts": [[120, "120 cm", "o"], [80, "80 cm", "g"]]}]}], ["Sentence 2: 2,000 mL + 600 mL = 2,600 mL. Is that the same as 602 mL?", {"k": "bar", "rows": [{"top": "2,600 mL", "parts": [[2000, "2,000 mL", "o"], [600, "600", "g"]]}, {"parts": [[602, "602", "n"]]}]}], ["Sentence 3: 3,000 g − 800 g = 2,200 g. Is that the same as 2.2 kg?", {"k": "bar", "rows": [{"top": "3 kg = 3,000 g", "parts": [[2200, "2,200 g", "o"], [800, "800 g", "g", "x"]]}]}], ["So decide for each sentence. Circle True or False.", {"k": "tab", "head": ["Sentence", "True or False"], "rows": [["1.2 m + 80 cm = 2 m", "?"], ["2 L + 600 mL = 602 mL", "?"], ["3 kg − 800 g = 2.2 kg", "?"]]}]]},
+  "pic": {"fp": "1n4t9b0", "make": [["Lay down 1.2 m of string: 120 cm. Add 80 cm more. Where does it end?", {"k": "line", "lo": 0, "hi": 250, "step": 10, "lab": 50, "u": " cm", "pts": [[100, "1 m"], [200, "2 m"]], "jumps": [[0, 120, "120 cm", "b"], [120, 200, "80 cm", "b"]]}], ["Pour 2 L into a big pitcher: 2,000 mL. Add 600 mL. Is the water at 602 mL?", {"k": "jug", "jugs": [{"max": 4000, "step": 200, "lab": 1000, "lev": 2600, "unit": "mL", "t": "2 L + 600 mL"}]}], ["Put 3 kg of rice on a scale: 3,000 g. Take off 800 g. Read the scale.", {"k": "dial", "max": 4000, "step": 100, "lab": 500, "val": 2200, "unit": "g"}]], "see": [["The units are different. Change each sentence to one unit first.", {"k": "tab", "head": ["Big unit", "Small unit"], "rows": [["1.2 m", "120 cm"], ["2 L", "2,000 mL"], ["3 kg", "3,000 g"]]}], ["Sentence 1: 120 cm + 80 cm. Put the bar under 2 m. Are they equal?", {"k": "bar", "rows": [{"top": "2 m = 200 cm", "parts": [[200, "200 cm", "n"]]}, {"parts": [[120, "120 cm", "o"], [80, "80 cm", "g"]]}]}], ["Sentence 2: 2,000 mL + 600 mL = 2,600 mL. Is that the same as 602 mL?", {"k": "bar", "rows": [{"top": "2,600 mL", "parts": [[2000, "2,000 mL", "o"], [600, "600", "g"]]}, {"parts": [[602, "602", "n"]]}]}], ["Sentence 3: 3,000 g − 800 g = 2,200 g. Is that the same as 2.2 kg?", {"k": "bar", "rows": [{"top": "3 kg = 3,000 g", "parts": [[2200, "2,200 g", "o"], [800, "800 g", "g", "x"]]}]}], ["So decide for each sentence. Circle True or False.", {"k": "tab", "head": ["Sentence", "True or False"], "rows": [["1.2 m + 80 cm = 2 m", "?"], ["2 L + 600 mL = 602 mL", "?"], ["3 kg − 800 g = 2.2 kg", "?"]]}]]},
   "fill": [
    "✓",
    "✗",

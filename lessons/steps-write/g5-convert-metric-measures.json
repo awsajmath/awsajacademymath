@@ -223,7 +223,7 @@
    "fp": "1r7q8nv",
    "make": [
     ["Lay a meter stick and half of one: 1.5 m. Put a 15 cm strip under it.", {"k": "bar", "rows": [{"lab": "1.5 m", "parts": [[100, "1 m", "o"], [50, "half a meter", "o"]]}, {"lab": "15 cm", "parts": [[15, "", "g"]]}]}],
-    ["Fill 5 liter jugs and a bit more: 5.1 L. Each liter is 1,000 mL. The small part is 100 mL.", {"k": "bar", "rows": [{"top": "5.1 L", "parts": [[1000, "1,000", "o"], [1000, "1,000", "o"], [1000, "1,000", "o"], [1000, "1,000", "o"], [1000, "1,000", "o"], [100, "", "g"]]}]}],
+    ["Fill 5 liter pitchers and a bit more: 5.1 L. Each liter is 1,000 mL. The small part is 100 mL.", {"k": "bar", "rows": [{"top": "5.1 L", "parts": [[1000, "1,000", "o"], [1000, "1,000", "o"], [1000, "1,000", "o"], [1000, "1,000", "o"], [1000, "1,000", "o"], [100, "", "g"]]}]}],
     ["Lay 101 cm of string next to a meter stick. Look at the end.", {"k": "rule", "lo": 95, "hi": 102.5, "unit": "cm", "mark": [[100, "1 m"], [101, "string"]]}]
    ],
    "see": [

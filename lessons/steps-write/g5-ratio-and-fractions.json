@@ -353,7 +353,7 @@
    "fp": "unwl70",
    "make": [
     ["Put out 4 equal cups: 1 cup of juice and 3 cups of water. This is 1 : 3.", {"k": "cards", "items": ["juice", "water", "water", "water"], "now": [0]}],
-    ["Pour all the cups into one jug. The drink is 400 ml.", {"k": "jug", "jugs": [{"max": 400, "step": 100, "lev": 400, "unit": "ml", "t": "drink"}]}],
+    ["Pour all the cups into one pitcher. The drink is 400 ml.", {"k": "jug", "jugs": [{"max": 400, "step": 100, "lev": 400, "unit": "ml", "t": "drink"}]}],
     ["Share the 400 ml back into 4 equal cups. How much is in the juice cup?", {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "? ml", "names": ["juice", "water", "water", "water"], "ring": [0]}]
    ],
    "see": [

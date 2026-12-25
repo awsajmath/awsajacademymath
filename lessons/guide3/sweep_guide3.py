@@ -20,7 +20,7 @@ import check_guide3 as C  # noqa: E402
 ROOT = C.ROOT
 SINGLE = ("I Do", "We Do", "Exit", "You Do")
 BARE = re.compile(r"^(?:[A-Z0-9]{1,2}:\s*)?(Writes|Writing|Circles|Circling|Says|Saying|Draws|Drawing|Picks|Picking|"
-                  r"Chooses|Choosing|Colors|Coloring|Points to|Puts|Answers|Ticks)\s+(?:the\s+)?[^\s:;,]+(?:\s+(?:or|and)\s+[^\s:;,]+)?\.?$")
+                  r"Chooses|Choosing|Colors|Coloring|Points to|Puts|Answers|Tick marks)\s+(?:the\s+)?[^\s:;,]+(?:\s+(?:or|and)\s+[^\s:;,]+)?\.?$")
 
 
 def question_text(slug):

@@ -386,5 +386,40 @@
   ],
   "answer": "18 ÷ 6 = 3 and 72 ÷ 9 = 8.",
   "keep": [{"k": "line", "lo": 0, "hi": 18, "step": 6, "lab": [0, 6, 12, 18], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [0, 6, "1", "b"], [6, 12, "2", "b"], [12, 18, "3", "b"]]}, {"k": "line", "lo": 0, "hi": 72, "step": 9, "lab": [0, 9, 18, 27, 36, 45, 54, 63, 72], "jumps": [[0, 9, "9"], [9, 18, "9"], [18, 27, "9"], [27, 36, "9"], [36, 45, "9"], [45, 54, "9"], [54, 63, "9"], [63, 72, "9"]]}, {"k": "line", "lo": 0, "hi": 72, "step": 9, "lab": [0, 9, 18, 27, 36, 45, 54, 63, 72], "jumps": [[0, 9, "9"], [9, 18, "9"], [18, 27, "9"], [27, 36, "9"], [36, 45, "9"], [45, 54, "9"], [54, 63, "9"], [63, 72, "9"], [0, 9, "1", "b"]]}, [{"k": "line", "lo": 0, "hi": 72, "step": 9, "lab": [0, 9, 18, 27, 36, 45, 54, 63, 72], "jumps": [[0, 9, "9"], [9, 18, "9"], [18, 27, "9"], [27, 36, "9"], [36, 45, "9"], [45, 54, "9"], [54, 63, "9"], [63, 72, "9"], [0, 9, "1", "b"], [9, 18, "2", "b"], [18, 27, "3", "b"], [27, 36, "4", "b"], [36, 45, "5", "b"], [45, 54, "6", "b"], [54, 63, "7", "b"], [63, 72, "8", "b"]], "h": 120}, {"k": "eq", "rows": ["18 ÷ 6 = 3", "72 ÷ 9 = 8"], "h": 90}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 × 6 = ? and 3 × 9 = ? (use 3 × 3 = 9)",
+  "steps": [
+   "3 × 3 = 9.",
+   "6 is double 3, so double 9: 18.",
+   "9 is 3 threes, so triple 9: 27.",
+   "So 3 × 6 = 18 and 3 × 9 = 27."
+  ],
+  "why": "3 × 6 is double 9, and 3 × 9 is 9 + 9 + 9.",
+  "say": [
+   "3 × 3 = 9.",
+   "Double 9 is 18.",
+   "Triple 9 is 27."
+  ],
+  "answer": "3 × 6 = 18 and 3 × 9 = 27.",
+  "pic": {"first": true, "make": [["Make 3 rows of 3 counters: 9.", {"k": "arr", "r": 3, "c": 3}], ["Make the same again beside it. Now it is 3 rows of 6. How many?", {"k": "arr", "r": 3, "c": 6, "cuts": [3]}], ["Make it a third time. Now it is 3 rows of 9. How many?", {"k": "arr", "r": 3, "c": 9, "cuts": [3, 6]}]], "see": [["Draw 3 rows of 3 dots. That is 9.", {"k": "arr", "r": 3, "c": 3, "top": "3 × 3 = 9"}], ["Draw the same again. 3 rows of 6 is double 9. How many?", {"k": "arr", "r": 3, "c": 6, "cuts": [3], "top": "3 × 6 = ?"}], ["Draw it a third time. 3 rows of 9 is triple 9. How many?", {"k": "arr", "r": 3, "c": 9, "cuts": [3, 6], "top": "3 × 9 = ?"}]], "write": [{"k": "arr", "r": 3, "c": 3, "top": "3 × 3 = 9"}, {"k": "arr", "r": 3, "c": 6, "cuts": [3], "top": "3 × 6 = 18"}, {"k": "arr", "r": 3, "c": 9, "cuts": [3, 6], "top": "3 × 9 = 27"}, {"k": "eq", "rows": ["3 × 6 = 18", "3 × 9 = 27"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 24 ÷ 6 = ? and 45 ÷ 9 = ?",
+  "steps": [
+   "Count up in 6s to 24: 6, 12, 18, 24.",
+   "That is 4 jumps.",
+   "Count up in 9s to 45: 9, 18, 27, 36, 45.",
+   "That is 5 jumps.",
+   "So 24 ÷ 6 = 4 and 45 ÷ 9 = 5."
+  ],
+  "why": "4 × 6 = 24 and 5 × 9 = 45.",
+  "say": [
+   "Count up in 6s.",
+   "To 24 is 4 jumps.",
+   "Count up in 9s.",
+   "To 45 is 5 jumps."
+  ],
+  "answer": "24 ÷ 6 = 4 and 45 ÷ 9 = 5."
  }
 }

@@ -29,7 +29,7 @@ L = dict(
     tools=["bundles", "numberline", "partwhole", "pvchart"],
     grade="Grade 3",
     title="Informal written methods for multiplication",
-    ican="I can multiply a 2-digit number by a 1-digit number: partition, multiply each part, add the parts.",
+    ican="I can multiply a 2-digit number by a 1-digit number: break apart, multiply each part, add the parts.",
     ccss="3.OA.B.5, 4.NBT.B.5",
     wrm="WRM Year 4 · Spring Block 1 · Step 8",
     warm4=[
@@ -48,7 +48,7 @@ L = dict(
         vocab=[("partition", "split a number into tens and ones"), ("multiply", "make equal groups: 24 × 3 is 3 groups of 24"),
                ("total", "all the parts added together")],
         svg=split_mult(24, 3, show=True),
-        rule="Partition the number into tens and ones. Multiply each part. Add the parts.",
+        rule="Break apart the number into tens and ones. Multiply each part. Add the parts.",
         stem="___ × ___ = ___ + ___ = ___",
     ),
     ido=[
@@ -70,19 +70,19 @@ L = dict(
         dict(wide=True, prompt="Amna works out 34 × 7. Is Amna correct?", svg=line_for(34, 7, wrong_tens=2),
              work=choices(["Yes", "No"]) + fr(f"34 × 7 = {BOX}"), a="No. 34 has 3 tens, so 3 jumps of 70. 70 + 70 + 70 + 28 = 238.",
              notes="ASK: 'How many tens in 34?' (3.) 'How many jumps of 10 × 7 did Amna make?' (2.) Add the missing jump: 210 + 28 = 238."),
-        dict(calc=False, prompt="Saad partitions 43 × 5: 40 × 5 = 200, 3 × 5 = 15, total 215. Use Saad's method for 27 × 6.",
+        dict(calc=False, prompt="Saad breaks apart 43 × 5: 40 × 5 = 200, 3 × 5 = 15, total 215. Use Saad's method for 27 × 6.",
              work=eqs("27 × 6 = [] + [] = []"), a="27 × 6 = 120 + 42 = 162",
-             notes="SAY: 'Saad partitions 43 into 40 and 3, multiplies each part, then adds.' Do 27 × 6 together: 120 + 42 = 162."),
+             notes="SAY: 'Saad breaks apart 43 into 40 and 3, multiplies each part, then adds.' Do 27 × 6 together: 120 + 42 = 162."),
     ],
     youdo=[
         dict(stars=1, prompt="Find 32 × 3 with the part-whole model.", svg=split_mult(32, 3), work=eqs("32 × 3 = [] + [] = []"), a="90 + 6 = 96"),
         dict(stars=1, prompt="Find 13 × 4 with base 10.", svg=b10_rows(1, 3, 4),
              work=eqs("13 × 4 = [] + [] = []"), a="40 and 12. 13 × 4 = 40 + 12 = 52."),
-        dict(calc=False, stars=1, prompt="Partition 21. Multiply each part by 4. Add the parts.", work=eqs("21 × 4 = [] + [] = []"), a="21 × 4 = 80 + 4 = 84"),
+        dict(calc=False, stars=1, prompt="Break apart 21. Multiply each part by 4. Add the parts.", work=eqs("21 × 4 = [] + [] = []"), a="21 × 4 = 80 + 4 = 84"),
         dict(stars=2, wide=True, prompt="Find 32 × 5 on the number line. Write the numbers.", svg=line_for(32, 5, write=True),
              work=fr(f"32 × 5 = {BOX}"), a="50, 100, 150, 160. 32 × 5 = 160."),
         dict(stars=2, prompt="Find 31 × 7 with the part-whole model.", svg=split_mult(31, 7), work=eqs("31 × 7 = [] + [] = []"), a="210 + 7 = 217"),
-        dict(calc=False, stars=2, prompt="Partition 36. Multiply each part by 3. Add the parts.",
+        dict(calc=False, stars=2, prompt="Break apart 36. Multiply each part by 3. Add the parts.",
              work=eqs("36 × 3 = [] + [] = []"), a="36 × 3 = 90 + 18 = 108"),
         dict(stars=3, multistep=True, prompt="There are 6 buses. Each bus has 35 seats. Find the seats.", work=eqs("35 × 6 = [] + [] = []") + fr(f"{BOX} seats"),
              a="35 × 6 = 180 + 30 = 210 seats"),
@@ -90,44 +90,44 @@ L = dict(
              a="No. 35 is 30 and 5. 30 × 4 = 120, 5 × 4 = 20. 35 × 4 = 140."),
     ],
     exit=[
-        dict(prompt="Find 28 × 3. Partition 28 first.", work=eqs("28 × 3 = [] + [] = []"), a="60 + 24 = 84"),
+        dict(prompt="Find 28 × 3. Break apart 28 first.", work=eqs("28 × 3 = [] + [] = []"), a="60 + 24 = 84"),
         dict(prompt="A box has 46 pens. Find the pens in 3 boxes.", work=eqs("46 × 3 = [] + [] = []") + fr(f"{BOX} pens"), a="46 × 3 = 120 + 18 = 138 pens"),
     ],
 )
 
 L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 1 · Step 8 · Informal written methods for multiplication"
 L["guide_url"] = "https://drive.google.com/file/d/1Ne0jV416ica40IH2hEvJRWDz4zC3jNDk/view"
-L["student_intro"] = "In this lesson we will multiply a 2-digit number. We partition it, multiply each part, then add the parts."
+L["student_intro"] = "In this lesson we will multiply a 2-digit number. We break it apart, multiply each part, then add the parts."
 L["guide"] = guide(
-    one="To multiply a 2-digit number by a 1-digit number, partition it into tens and ones, multiply each part, then add the parts: “24 × 3 = 60 + 12 = 72.”",
+    one="To multiply a 2-digit number by a 1-digit number, break it apart into tens and ones, multiply each part, then add the parts: “24 × 3 = 60 + 12 = 72.”",
     dnm="the tens digit is worth tens: 35 is 30 and 5, not 3 and 5. Always add the parts at the end.",
     model="Base 10 (the number once for each group), then a number line (one jump of 10 × 3 for each ten), then a part-whole tree.",
     avoid="The formal column method (Steps 9 and 10). “Multiply the 3 by 4” for the tens: say “30 × 4”.",
     strands=["add and subtract", "fractions", "time", "money"],
-    checks=["Partition 24: 24 = 20 + 4.", "Multiply a multiple of 10: 20 × 3 = 60.", "Add the parts: 60 + 12 = 72."],
-    gate="if partitioning or 20 × 3 = 60 are not secure, students will multiply tens as ones. Secure “2 tens × 3 = 6 tens = 60” with base 10 first.",
+    checks=["Break apart 24: 24 = 20 + 4.", "Multiply a multiple of 10: 20 × 3 = 60.", "Add the parts: 60 + 12 = 72."],
+    gate="if breaking apart or 20 × 3 = 60 are not secure, students will multiply tens as ones. Secure “2 tens × 3 = 6 tens = 60” with base 10 first.",
     vocab=[("partition", "split a number into tens and ones"), ("multiply", "make equal groups: 24 × 3 is 3 groups of 24"),
            ("total", "all the parts added together")],
-    words=["“Partition 24 into tens and ones.”", "“How many tens altogether? What are they worth?”", "“Now the ones. Then what do we do?”",
+    words=["“Break apart 24 into tens and ones.”", "“How many tens altogether? What are they worth?”", "“Now the ones. Then what do we do?”",
            "“Is it 3 × 8, or 30 × 8?”"],
-    routine="Partition, multiply each part, add the parts, check. Rehearse the stem: choral, partner, alone.",
+    routine="Break apart, multiply each part, add the parts, check. Rehearse the stem: choral, partner, alone.",
     route=["Base 10: 24 three times. 6 tens = 60, 12 ones = 12, 60 + 12 = 72.", "Number line: 42 × 3, four jumps of 30, one jump of 6.",
-           "Part-whole (Learn box and You Do): partition, multiply each part, add."],
+           "Part-whole (Learn box and You Do): break apart, multiply each part, add."],
     ido_watch=["<b>Multiplies tens as ones:</b> “Is it 2 or 20? Show 20 with rods.”", "<b>Forgets to add the parts:</b> “You found both parts. Now add them.”"],
     talk="Partner A multiplies the tens, partner B multiplies the ones; together they add the parts and say the stem.",
     wedo_watch=["<b>Too few ten-jumps (Amna):</b> “How many tens in 34? Count the jumps.”", "<b>Adds instead of multiplies a part:</b> “× first, + at the end.”"],
     stuck="Use smaller numbers (13 × 2) with base 10, then come back.",
     indep="Check every student's first ★ problem within 2 minutes. Keep base 10 and a multiplication chart on the tables.",
     skip="Protect: one method (part-whole or base 10) done right, with the parts added. Leave the ★★★ problems until that is secure.",
-    exits=["28 × 3 = 60 + 24 = 84. Shows: partition, multiply each part, add.", "46 × 3 = 138 pens. Shows: the method in a word problem."],
+    exits=["28 × 3 = 60 + 24 = 84. Shows: break apart, multiply each part, add.", "46 × 3 = 138 pens. Shows: the method in a word problem."],
     show="Show Amna's 35 × 8 with 35 split into 3 and 5. “Is this right? What should the parts be?” (30 and 5: 240 + 40 = 280.)",
-    stems="“___ × ___ = ___ + ___ = ___.” “I partition ___ into ___ and ___.” “I multiply each part, then add the parts.”",
+    stems="“___ × ___ = ___ + ___ = ___.” “I break apart ___ into ___ and ___.” “I multiply each part, then add the parts.”",
     support="Base 10 (rods and cubes), a multiplication chart, and a part-whole mat.")
 L["warm_guide"] = warm_guide(["add and subtract", "fractions", "time", "money"],
                              "Read the boxes aloud. Have a 100 square, fraction strips, a clock, and play dirham coins.")
 L["learn_guide"] = gd(intro="In this lesson we will multiply a 2-digit number by a 1-digit number.",
                       point="24 × 3 is 3 groups of 24. Each group has 2 tens and 4 ones, so we multiply the tens and the ones, then add.",
-                      ell="Pre-teach 3 words: partition, multiply, total. Gesture: split hands apart for partition, bring together for total.",
+                      ell="Pre-teach 3 words: break apart, multiply, total. Gesture: split hands apart for break apart, bring together for total.",
                       student="“___ × ___ = ___ + ___ = ___.” Rehearse: choral, partner, alone.",
                       tier2="Build 24 three times with base 10. Push the rods together, then the cubes together.")
 
@@ -140,7 +140,7 @@ EG = lambda g, e: {"k": "equalgroups", "groups": g, "each": e}
 
 finish(L, {
     "prereq": [
-        N("In this problem we partition 24.", "24 is 2 tens and 4 ones, so 24 = 20 + 4.",
+        N("In this problem we break apart 24.", "24 is 2 tens and 4 ones, so 24 = 20 + 4.",
           ["Say: “24 is 2 tens and 4 ones.”", "2 tens = 20.", "Write 20."],
           "Frame: “24 is ___ and ___.”", "Build 24 with 2 rods and 4 cubes.",
           "Writing 2 and 4. Response: “What is the 2 worth?”", tools=[PWT(24), BU(2, 4)]),
@@ -178,13 +178,13 @@ finish(L, {
           ["Count the tens in 34: 3.", "Count Amna's jumps of 70: 2.", "Add one more jump: 70, 140, 210.", "Add 28: 238."],
           "Frame: “Amna is not correct because ___.”", "Draw the missing jump.",
           "Agreeing with Amna. Response: “How many tens in 34? How many jumps?”", tools=[NL(34, 7)]),
-        N("In this problem we use Saad's method for 27 × 6.", "Saad partitions, multiplies each part, then adds: 120 + 42 = 162.",
-          ["Partition 27: 20 and 7.", "20 × 6 = 120.", "7 × 6 = 42.", "Add: 162."],
-          "Frame: “I partition 27 into ___ and ___.”", "Use the multiplication chart for 7 × 6.",
+        N("In this problem we use Saad's method for 27 × 6.", "Saad breaks apart, multiplies each part, then adds: 120 + 42 = 162.",
+          ["Break apart 27: 20 and 7.", "20 × 6 = 120.", "7 × 6 = 42.", "Add: 162."],
+          "Frame: “I break apart 27 into ___ and ___.”", "Use the multiplication chart for 7 × 6.",
           "Writing 2 × 6 = 12 for the tens. Response: “It is 20 × 6.”", tools=[PWT(27), {"k": "multchart", "col": 7, "row": 6}]),
     ],
     "youdo": [
-        N("In this problem we find 32 × 3.", "Partition 32 into 30 and 2. 90 + 6 = 96.",
+        N("In this problem we find 32 × 3.", "Break apart 32 into 30 and 2. 90 + 6 = 96.",
           ["Write 30 × 3 = 90.", "Write 2 × 3 = 6.", "Add: 96."], "Frame: “30 × 3 = ___.”", "Use 3 rods three times.",
           "Writing 9 + 6. Response: “3 tens × 3 = 9 tens = 90.”", tell="“Multiply each part. Then add.”", tools=[PWT(32), BU(9, 6)]),
         N("In this problem we find 13 × 4 with base 10.", "4 groups of 13: 4 tens = 40, 12 ones. 40 + 12 = 52.",
@@ -197,27 +197,27 @@ finish(L, {
           ["Jump 50 three times: 50, 100, 150.", "Jump 10 more: 160.", "Write the numbers under the line."],
           "Frame: “3 jumps of 50 is ___.”", "Count in 50s with a finger on the line.",
           "Writing 15 or 105. Response: “Count on in 50s.”", tell="“Write a number under each jump.”", tools=[NL(32, 5)]),
-        N("In this problem we find 31 × 7.", "Partition 31: 30 and 1. 210 + 7 = 217.",
+        N("In this problem we find 31 × 7.", "Break apart 31: 30 and 1. 210 + 7 = 217.",
           ["30 × 7 = 210.", "1 × 7 = 7.", "Add: 217."], "Frame: “30 × 7 = ___.”", "3 tens × 7 = 21 tens.",
           "Writing 21 + 7 = 28. Response: “21 tens is 210.”", tell="“30 × 7 is 3 × 7 tens.”", tools=[PWT(31), {"k": "multchart", "col": 7, "row": 3}]),
-        N("In this problem we find 36 × 3 in steps.", "Partition 36: 30 and 6. 90 + 18 = 108.",
-          ["30 × 3 = 90.", "6 × 3 = 18.", "Add: 108."], "Frame: “I partition 36 into ___ and ___.”", "Use the multiplication chart for 6 × 3.",
+        N("In this problem we find 36 × 3 in steps.", "Break apart 36: 30 and 6. 90 + 18 = 108.",
+          ["30 × 3 = 90.", "6 × 3 = 18.", "Add: 108."], "Frame: “I break apart 36 into ___ and ___.”", "Use the multiplication chart for 6 × 3.",
           "Adding 90 + 18 = 98. Response: “Add the tens, then the ones.”", tell="“Check your adding at the end.”", tools=[PWT(36)]),
-        N("In this problem we find the seats on 6 buses.", "6 buses × 35 seats. Partition 35: 30 × 6 = 180, 5 × 6 = 30. 180 + 30 = 210.",
+        N("In this problem we find the seats on 6 buses.", "6 buses × 35 seats. Break apart 35: 30 × 6 = 180, 5 × 6 = 30. 180 + 30 = 210.",
           ["Write 35 × 6.", "30 × 6 = 180.", "5 × 6 = 30.", "Add: 210 seats."],
           "Pre-teach “bus” and “seat”. Frame: “Each bus has ___ seats.”", "Draw 6 buses with 35 in each.",
           "Adding 35 + 6 = 41. Response: “6 groups of 35. Multiply.”", tell="“How many groups? How many in each?”",
           tools=[EG(6, 35), PWT(35)], reveals="Uses the method in a word problem."),
         N("In this problem we check Omar: 35 × 4 = 12 + 20 = 32.", "Omar multiplied 3 × 4. The 3 is 3 tens, so 30 × 4 = 120. 120 + 20 = 140.",
-          ["Partition 35: 30 and 5.", "30 × 4 = 120.", "5 × 4 = 20.", "Add: 140."],
+          ["Break apart 35: 30 and 5.", "30 × 4 = 120.", "5 × 4 = 20.", "Add: 140."],
           "Frame: “Omar is not correct because ___.”", "Show 35 with rods: 3 rods are 30.",
           "Agreeing with Omar. Response: “Is it 3 or 30?”", tell="“Look at what the tens digit is worth.”", tools=[PWT(35), BU(12, 20)],
           reveals="Sees the tens digit as tens."),
     ],
     "exit": [
-        N("In this problem we find 28 × 3.", "Partition 28: 60 + 24 = 84.", ["20 × 3 = 60.", "8 × 3 = 24.", "Add: 84."],
+        N("In this problem we find 28 × 3.", "Break apart 28: 60 + 24 = 84.", ["20 × 3 = 60.", "8 × 3 = 24.", "Add: 84."],
           "Read it aloud once.", "Allow base 10.", "Writing 6 + 24. Response: note who multiplies tens as ones.", tools=[PWT(28)],
-          reveals="Partition, multiply each part, add."),
+          reveals="Break apart, multiply each part, add."),
         N("In this problem we find the pens in 3 boxes of 46.", "46 × 3 = 120 + 18 = 138.", ["40 × 3 = 120.", "6 × 3 = 18.", "Add: 138 pens."],
           "Point to “each box”.", "No adult prompting.", "Adding 46 + 3. Response: note it; reteach groups of tomorrow.",
           tools=[EG(3, 46), PWT(46)], reveals="Applies the method in context."),
@@ -230,7 +230,7 @@ S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=v
 
 
 def PM(n, m, ideas=None):
-    """support for n × m by partitioning: base 10 groups, then the part-whole picture."""
+    """support for n × m by breaking apart: base 10 groups, then the part-whole picture."""
     t, o = n // 10 * 10, n % 10
     return S([f"Build {n} with {t // 10} ten rods and {o} ones cubes.", f"Build it {m} times: {m} groups of {n}.",
               f"Push the rods together: {t // 10 * m} tens = {t * m}.", f"Push the cubes together: {o * m}.", f"Add the parts: {t * m} + {o * m} = {n * m}."],
@@ -260,7 +260,7 @@ _SUP = {
               S(["Make 3 jumps of 50 on a floor line: 50, 100, 150.", "Make 1 jump of 10: 160."], ["Draw the number line from 0.", "Write 50, 100, 150, 160 under the jumps."],
                 "“32 has 3 tens, so 3 jumps of 50. Then 2 × 5 = 10.”", "Count in 50s on fingers.", [NL(32, 5), PWT(32)]),
               PM(31, 7, "Use the multiplication chart for 3 × 7, then make it tens."), PM(36, 3),
-              S(["Draw 6 buses. Write 35 in each.", "Partition 35: 30 and 5.", "6 × 30 = 180. 6 × 5 = 30.", "Add: 210 seats."], ["Draw a bar with 6 equal parts of 35.", "Write 30 + 5 in each part.", "Add the 30s, then the 5s."],
+              S(["Draw 6 buses. Write 35 in each.", "Break apart 35: 30 and 5.", "6 × 30 = 180. 6 × 5 = 30.", "Add: 210 seats."], ["Draw a bar with 6 equal parts of 35.", "Write 30 + 5 in each part.", "Add the 30s, then the 5s."],
                 "“6 groups of 35. Multiply each part, then add.”", "Try 2 buses first: 35 + 35 = 70.", [EG(6, 35), PWT(35)]),
               S(["Build 35 with 3 rods and 5 cubes, 4 times.", "Count the rods: 12 tens = 120.", "Count the cubes: 20. Add: 140."], ["Draw 35 split into 30 and 5.", "Write 30 × 4 = 120 and 5 × 4 = 20."],
                 "“The 3 in 35 is 3 tens, so 30 × 4, not 3 × 4.”", "Ask: is it 3 or 30?", [PWT(35), BU(12, 20)])],

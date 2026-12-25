@@ -92,7 +92,7 @@ def table_svg(head, rows, cw=None, rh=46, fs=24, hfill="#fdeebd", lfill="#e6f0fa
 
 
 def rline(lo, hi, val, w=360, fs=30, step=None):
-    """a rounding number line lo..hi (10 equal steps, halfway tick longer) with an orange arrow and label at val.
+    """a rounding number line lo..hi (10 equal steps, halfway tick mark longer) with an orange arrow and label at val.
     Wide side margins so the end labels never clip (svg.round_line clips big labels)."""
     m = fs * 1.9
     X = lambda v: m + w * (v - lo) / (hi - lo)
@@ -125,7 +125,7 @@ def kbar(a, b, unit=30, h=70, fs=34, write=False):
 
 
 def pad(s, px=30):
-    """widen a picture's canvas by px on each side (a write-in box on the last tick of a line is not clipped)."""
+    """widen a picture's canvas by px on each side (a write-in box on the last check of a line is not clipped)."""
     import re as _re
     head = _re.match(r"<svg[^>]*>", s).group(0)
     m = _re.search(r'viewBox="0 0 ([0-9.]+) ([0-9.]+)"', head)

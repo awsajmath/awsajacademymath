@@ -369,7 +369,7 @@
   }
   // odd or even: the ones digit tells, and the ones digit is the column
   function oddEven(X) {
-    const { P, t, on, rowOf, base, crop, S0 } = X, m = /\bis (\d+) (?:an )?(?:odd or (?:an )?even|even or (?:an )?odd)/i.exec(t), all = /\b(?:circle|find|which|color|colour|shade|tick|write)\b[^.?!]*\b(odd|even)\b numbers?/i.exec(t);
+    const { P, t, on, rowOf, base, crop, S0 } = X, m = /\bis (\d+) (?:an )?(?:odd or (?:an )?even|even or (?:an )?odd)/i.exec(t), all = /\b(?:circle|find|which|color|colour|shade|(?:tick|check(?: off)?)|write)\b[^.?!]*\b(odd|even)\b numbers?/i.exec(t);
     const L = m ? [+m[1]] : all && !/not|true or false|sum|add|between|less|greater/i.test(t) ? P.lead : []; if (!L.length || L.length > 10 || !L.every(on)) return null;
     const ev = L[0] % 2 === 0, w = ev ? 'even' : 'odd'; if (!L.every(v => (v % 2 === 0) === ev) || all && !m && all[1].toLowerCase() !== w) return null;
     if (m && P.at && !new RegExp('^\\W*' + w, 'i').test(P.at)) return null;
@@ -382,7 +382,7 @@
   // circle / sort / write the multiples of 6
   function multiplesH(X) {
     const { P, t, on, base, crop, S0, hi } = X, m = /multiples? of (\d+)(?!\s*(?:and|or|,)\s*\d)|numbers you say when you count in (\d+)s|(?:shade|circle|color) the (\d+) times[- ]table|numbers divisible by (\d+)/i.exec(t), k = m && +(m[1] || m[2] || m[3] || m[4]);
-    if (!k || k < 2 || k > 25 || (t.match(/multiples? of \d+/gi) || []).length > 1 || !/circle|which|sort|write|find|tick|choose|color|colour|shade|cross/i.test(t) || /true or false|always|\bodd\b|less than|greater than|between|\bnot a\b|\bnot multiples?/i.test(t)) return null;
+    if (!k || k < 2 || k > 25 || (t.match(/multiples? of \d+/gi) || []).length > 1 || !/circle|which|sort|write|find|(?:tick|check(?: off)?)|choose|color|colour|shade|cross/i.test(t) || /true or false|always|\bodd\b|less than|greater than|between|\bnot a\b|\bnot multiples?/i.test(t)) return null;
     // the numbers to look at: the ones listed after "multiples of 3:", else the ones in the answer
     const lm = /multiples? of \d+\s*[:.]\s*(\d{1,3}(?:\s*,\s*(?:and |or )?\d{1,3})+)/i.exec(t), L0 = lm ? uniq(lm[1].match(/\d+/g).map(Number)) : P.lead;
     if (!L0.length || !L0.every(on)) return null;
@@ -415,7 +415,7 @@
   }
   // the primes: cross off the 2s, the 3s, the 5s and the 7s (not 2, 3, 5 and 7 themselves); what is left has 2 factors
   function primes(X) {
-    const { P, t, on, base, crop } = X, an = sorted(uniq(P.lead)); if (!an.length || !an.every(v => on(v) && isPrime(v)) || /factor|composite|product/i.test(t) || !/which|circle|find|write|list|shade|color|colour|tick/i.test(t)) return null;
+    const { P, t, on, base, crop } = X, an = sorted(uniq(P.lead)); if (!an.length || !an.every(v => on(v) && isPrime(v)) || /factor|composite|product/i.test(t) || !/which|circle|find|write|list|shade|color|colour|(?:tick|check(?: off)?)/i.test(t)) return null;
     // crossed off up to the next ten; "to 30" is said only when every prime up to there is in the answer
     const lim = Math.min(X.hi, Math.ceil(an[an.length - 1] / 10) * 10), all = mults(1, lim).filter(isPrime), ks = [2, 3, 5, 7].filter(k => k * k <= lim), done = {}, f2 = crop([1, lim]), steps = [];
     const full = all.length === an.length; if (!full && !P.nums.length) return null;

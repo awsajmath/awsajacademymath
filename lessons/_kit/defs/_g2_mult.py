@@ -19,7 +19,7 @@ _POS = {
 
 
 def groups(n, per, r=10, color=BLUE, per_row=6, gap=14, shape="plate"):
-    """n equal groups (plates or pots), each holding `per` counters in a dice pattern (per = 1..6 or 10)."""
+    """n equal groups (plates or pots), each holding `per` counters in a die pattern (per = 1..6 or 10)."""
     S = 4.6 * r + 12 if per <= 4 else 5 * r + 16
     if per == 10:
         W, H = 5 * 2.3 * r + 16, 2 * 2.3 * r + 16
@@ -46,7 +46,7 @@ def groups(n, per, r=10, color=BLUE, per_row=6, gap=14, shape="plate"):
 
 
 def jumps(step, n, blanks=(), unit=None, show=None, arcs=True, start=0):
-    """number line from `start` with a tick at every multiple of `step` up to n jumps, arcs labeled +step.
+    """number line from `start` with a tick mark at every multiple of `step` up to n jumps, arcs labeled +step.
     blanks = jump numbers (1..n) whose label is an empty box to write in. show = how many arcs to draw (default n)."""
     unit = unit or (64 if n <= 6 else 52)
     show = n if show is None else show

@@ -60,11 +60,11 @@
    "answer_full": "4,000 and 800",
    "work": "<p class=\"frame\">604,821 = 600,000 + <span class=\"box\"></span> + <span class=\"box\"></span> + 20 + 1</p>",
    "teacher": {
-    "introduce": "In this problem we partition.",
+    "introduce": "In this problem we break apart.",
     "say": "“Read it yourself. Write the value of each digit.”",
     "ell": "Read aloud.",
     "tier2": "Read aloud.",
-    "if_stuck": "Reteach the prerequisite: partition a 5-digit number. Write 42,305 in a chart and write the value under each digit."
+    "if_stuck": "Reteach the prerequisite: break apart a 5-digit number. Write 42,305 in a chart and write the value under each digit."
    }
   }
  ]

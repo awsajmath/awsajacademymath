@@ -112,7 +112,7 @@ L["guide"] = {
     "Check": """<h4>Prerequisite check</h4><ul><li>Horizontal line.</li><li>Vertical line.</li><li>Read a number line.</li></ul>
 <div class="dnm"><b>Gate:</b> if horizontal and vertical are not secure, use the instructional assistant pre-teach: arms out flat (horizontal), arms up (vertical).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>coordinates</b> = 2 numbers that tell where a point is</li><li><b>x-axis</b> = the number line across the bottom</li><li><b>y-axis</b> = the number line up the side</li></ul>
-<h4>Teacher words</h4><ul><li>“Along the corridor, then up the stairs.”</li><li>“Across first. How many across? Then how many up?”</li></ul>
+<h4>Teacher words</h4><ul><li>“Along the hallway, then up the stairs.”</li><li>“Across first. How many across? Then how many up?”</li></ul>
 <h4>Routine</h4><p>Finger on 0, move across, say the x number, move up, say the y number, write (x, y).</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>The triangle at (4, 1): across, then up.</li><li>Same y-coordinate: a horizontal line.</li><li>On the x-axis: (2, 0).</li></ol>
 <h4>Watch for</h4><ul><li><b>Up first:</b> “Across first, then up.”</li></ul>""",
@@ -132,7 +132,7 @@ L["learn_guide"] = _gd(
     ell="Pre-teach coordinates, x-axis, y-axis. Gesture: hand flat moving across, then up. Frame: “The coordinates of the ___ are (___, ___).”",
     student="“4 across, 1 up. The coordinates are (4, 1).” Choral, partner, alone.",
     tier2="Use a big floor grid or a ruler: slide along the x-axis, then up. Say each number as you stop.",
-    watch="Going up first. Response: “Along the corridor, then up the stairs. Across first.”")
+    watch="Going up first. Response: “Along the hallway, then up the stairs. Across first.”")
 
 P = lambda x, y: {"k": "grid", "cols": 10, "rows": 10, "label": f"Grid: ({x}, {y})"}
 finish(L, {
@@ -145,7 +145,7 @@ finish(L, {
              tier2="Hold a pencil straight up.", watch="Choosing C. Response: “Is it straight up, or slanted?”",
              stuck="Gate: if horizontal and vertical are mixed up, practice with arm gestures first."),
         dict(intro="In this problem we read a number line.", steps=["Put a finger on 0.", "Count the jumps to the arrow.", "Write 5."], point="Count the jumps from 0: the arrow is at 5.", ell="Frame: “The arrow is at ___.”", tier2="Count the jumps with a finger.",
-             watch="Counting the tick at 0 as 1. Response: “Start at 0. Count the jumps.”", tools=[{"k": "numberline", "from": 0, "to": 8, "marks": [5]}]),
+             watch="Counting the tick mark at 0 as 1. Response: “Start at 0. Count the jumps.”", tools=[{"k": "numberline", "from": 0, "to": 8, "marks": [5]}]),
     ],
     "ido": [
         dict(intro="We find the coordinates of the triangle.", point="4 across, 1 up: (4, 1).", steps=["Finger on 0.", "Go across to 4.", "Go up to 1.", "Write (4, 1)."],
@@ -170,7 +170,7 @@ finish(L, {
              ell="Frame: “The coordinates of the ___ are (___, ___).”", tier2="Color the x box blue, the y box red.",
              watch="Writing (6, 2). Response: “Blue first: the x-axis.”", tools=[{"k": "gridmap", "coords": True, "cols": 8, "rows": 8, "items": [[2, 6, "cross"], [5, 4, "star"]], "start": [0, 0]}]),
         dict(intro="We write the coordinates of each vertex.", point="A (4, 1), B (2, 4), C (4, 7), D (6, 4).", steps=["Start with A.", "Across, then up, for each vertex.", "What do you notice? A and C have the same x; B and D have the same y."],
-             say="“What do you notice?”", ell="Frame: “A and C both have x = ___.”", tier2="Tick each vertex when done.",
+             say="“What do you notice?”", ell="Frame: “A and C both have x = ___.”", tier2="Check off each vertex when done.",
              watch="Mixing up the order. Response: “Across first every time.”", tools=[{"k": "gridmap", "coords": True, "cols": 8, "rows": 8, "items": [[4, 1, "A"], [2, 4, "B"], [4, 7, "C"], [6, 4, "D"]], "start": [0, 0]}]),
     ],
     "youdo": [
@@ -183,7 +183,7 @@ finish(L, {
         dict(intro="Circle the right word.", point="The first number is the x-coordinate: across.", steps=["1. Read (5, 2).", "2. The first number tells across.", "3. Circle x-coordinate."],
              tell="“x comes first, like in the alphabet: x, then y.”", ell="Point to the blue x box.", tier2="Forced choice: across or up?",
              watch="Circling y. Response: “Which way do we go first?”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 6, "points": [[5, 2, "(5, 2)"]]}]),
-        dict(intro="Write the coordinates of 4 points.", point="A (6, 9), B (2, 7), C (2, 1), D (8, 1).", steps=["1. One point at a time.", "2. Across, then up.", "3. Tick each point when done."],
+        dict(intro="Write the coordinates of 4 points.", point="A (6, 9), B (2, 7), C (2, 1), D (8, 1).", steps=["1. One point at a time.", "2. Across, then up.", "3. Check off each point when done."],
              tell="“B and C have the same x-coordinate. Check yours.”", ell="Frame: “___ is at (___, ___).”", tier2="Give a ruler to read across and up.",
              watch="Counting squares, not lines. Response: “The numbers are on the lines.”", tools=[{"k": "gridmap", "coords": True, "cols": 10, "rows": 10, "items": [[6, 9, "A"], [2, 7, "B"], [2, 1, "C"], [8, 1, "D"]], "start": [0, 0]}]),
         dict(intro="Write the coordinates of G and H.", point="G (0, 5), H (4, 0).", steps=["1. G is on the y-axis: 0 across.", "2. H is on the x-axis: 0 up.", "3. Write both numbers."],
@@ -212,7 +212,7 @@ S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=v
 CG = lambda n, *pts: {"k": "coordgrid", "xmax": n, "ymax": n, "points": [list(p) for p in pts]}
 RD = lambda x, y, what: S([f"Put a finger on 0.", f"Slide {x} lines across the x-axis.", f"Slide {y} lines up. You are on the {what}."],
                           ["Draw an orange arrow across to " + str(x) + ".", "Draw a green arrow up to " + str(y) + ".", f"Write ({x}, {y})."],
-                          "“Across first, then up. Along the corridor, then up the stairs.”", "Use a ruler: slide it across, then up.", None)
+                          "“Across first, then up. Along the hallway, then up the stairs.”", "Use a ruler: slide it across, then up.", None)
 
 
 def _rd(x, y, what, n, lab=""):
@@ -244,7 +244,7 @@ _SUP = {
           "“Across, then up, for every point.”", "Do one point at a time. Cover the others.", [CG(8, [1, 6, "A"], [5, 4, "B"], [3, 0, "C"])]),
         S(["Follow the blue dashed line down to the x-axis: that is x.", "Follow the red dashed line across to the y-axis: that is y.", "Do the cross, then the star."], ["Color the x box blue and the y box red.", "Write (x, y) for each shape."],
           "“Blue first: the x-axis. Then red: the y-axis.”", "Say the pair aloud before writing it.", [CG(8, [2, 6, "cross"], [5, 4, "star"])]),
-        S(["Put a counter on each vertex.", "Read each one: across, then up.", "Tick each vertex when done."], ["Draw the arrows for A.", "Write A, B, C, D with their pairs.", "Look: A and C have the same x."],
+        S(["Put a counter on each vertex.", "Read each one: across, then up.", "Check off each vertex when done."], ["Draw the arrows for A.", "Write A, B, C, D with their pairs.", "Look: A and C have the same x."],
           "“A vertex is a corner. Read each corner the same way.”", "Do A with the student, then B alone.", [CG(8, [4, 1, "A"], [2, 4, "B"], [4, 7, "C"], [6, 4, "D"])]),
     ],
     "youdo": [
@@ -253,7 +253,7 @@ _SUP = {
           "“The x box is blue. The y box is red.”", "Cover B while you do A.", [CG(6, [2, 4, "A"], [5, 1, "B"])]),
         S(["Walk a floor grid: 5 steps across, then 2 steps up.", "The first number was the steps across."], ["Write (5, 2).", "Color the 5 blue: x. Color the 2 red: y."],
           "“x comes first, like in the alphabet: x, then y.”", "Ask: which way did we go first?", [CG(6, [5, 2, "(5, 2)"])]),
-        S(["Put a counter on each point.", "Read each one: across, then up.", "Tick each point when done."], ["Draw the arrows for each point.", "Write the 4 pairs."],
+        S(["Put a counter on each point.", "Read each one: across, then up.", "Check off each point when done."], ["Draw the arrows for each point.", "Write the 4 pairs."],
           "“Count the lines, not the squares.”", "Do 2 points, then check, then the next 2.", [CG(10, [6, 9, "A"], [2, 7, "B"], [2, 1, "C"], [8, 1, "D"])]),
         S(["Put a counter on G: it is on the y-axis. 0 across.", "Put a counter on H: it is on the x-axis. 0 up."], ["Draw G: no across arrow, 5 up.", "Draw H: 4 across, no up arrow."],
           "“On an axis, one number is 0.”", "Point to the axis each point sits on.", [CG(6, [0, 5, "G"], [4, 0, "H"])]),

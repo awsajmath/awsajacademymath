@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 15 − 6?", "look_for": {"right": "1: 10 · 2: 74 · 3: 16 · 4: 9", "mistake": "Box 4: says 11, adding instead of taking away."}},
   {"n": 4, "say": "Look at our path: today we add and subtract 10s.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find 10 more and 10 less than a number.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about tens.", "ask": "What is 10 less than 76?", "look_for": {"right": "5: 3 · 6: 50 · 7: 66", "mistake": "7: picks 75, taking away 1, not 10."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "How many are in 5 packs of 10?", "look_for": {"right": "5: 3 · 6: 50 · 7: 66", "mistake": "6: writes 15, adding 10 and 5."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "How many are in 5 packs of 10?", "look_for": {"right": "5: 3 · 6: 50 · 7: 66", "mistake": "6: writes 15, adding 10 and 5."}},
   {"n": 7, "say": "To add 20, add 2 tens, and the ones stay the same.", "ask": "What is 42 + 20?", "look_for": {"right": "62. 4 tens and 2 tens make 6 tens, and the 2 ones stay.", "mistake": "Writes 44, adding 2 ones instead of 2 tens."}},
   {"n": 8, "say": "To add 20, we add 2 rods.", "ask": "How many rods do we add?", "look_for": {"right": "6 tens and 2 ones · 42 + 20 = 62", "mistake": "Adds 2 cubes and writes 44."}},
   {"n": 9, "say": "To take away 20, take away 2 rods.", "ask": "How many tens are left?", "look_for": {"right": "take away 2 tens · 42 − 20 = 22", "mistake": "Takes away 2 cubes and writes 40."}},

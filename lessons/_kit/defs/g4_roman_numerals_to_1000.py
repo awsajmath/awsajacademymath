@@ -2,7 +2,7 @@
 Sources: WRM Year 5 Autumn Block 1 (Place value) Step 1 teaching slides, worksheet, answers and its Guide D teaching
 guide (Curriculum Hub). Roman numerals are a symbol system: I 1, V 5, X 10, L 50, C 100, D 500, M 1,000. A smaller
 symbol AFTER a larger one adds (DC = 600); a smaller symbol BEFORE a larger one subtracts (CD = 400, CM = 900,
-XC = 90, XL = 40, IV = 4). To write a number, partition it (974 = 900 + 70 + 4 = CM LXX IV). No CCSS code on the site
+XC = 90, XL = 40, IV = 4). To write a number, break it apart (974 = 900 + 70 + 4 = CM LXX IV). No CCSS code on the site
 for this step. Simplified for Grade 4 (SPED / ELL). Test formats practised: 3-4 option multiple choice, True / False,
 compare with &lt; &gt; =, a 2-step word problem with its own working grid, "Explain". Year build yb64."""
 from defs._yb64 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, tf_rows, vis, table, PW_T, PV_T, BOX)
@@ -31,7 +31,7 @@ L = dict(
     wrm="WRM Year 5 · Autumn Block 1 · Step 1",
     prereq=[
         dict(q=f'Circle the number for XV.{mc(["15", "51", "105"])}', a="a) 15", slide="Circle the number for XV: 15, 51 or 105."),
-        dict(q=wq("Partition 346.", None, "346 = {B} + {B} + {B}"), a="300 + 40 + 6", slide="346 = ___ + ___ + ___"),
+        dict(q=wq("Break apart 346.", None, "346 = {B} + {B} + {B}"), a="300 + 40 + 6", slide="346 = ___ + ___ + ___"),
         dict(q=f'Circle the number for IX.{mc(["9", "11", "4"])}', a="a) 9", slide="Circle the number for IX: 9, 11 or 4."),
     ],
     intro=dict(
@@ -44,7 +44,7 @@ L = dict(
     ido=[
         dict(wide=True, prompt="Write the numbers. Use the key.", svg=KEY, work=P2("DC = {B}", "CD = {B}"), a="600; 400",
              notes="DC: C (100) is after D (500), so add: 600. CD: C is before D, so subtract: 500 − 100 = 400."),
-        dict(prompt="Write 974 in Roman numerals. Partition first.", work=P2(*map(R, ("900 = {R}", "70 = {R}", "4 = {R}"))) + fr(R("974 = {R}")),
+        dict(prompt="Write 974 in Roman numerals. Break apart first.", work=P2(*map(R, ("900 = {R}", "70 = {R}", "4 = {R}"))) + fr(R("974 = {R}")),
              a="CM; LXX; IV; CMLXXIV", notes="974 = 900 + 70 + 4. 900 = CM (1,000 − 100). 70 = LXX (50 + 10 + 10). 4 = IV. Write them in order: CMLXXIV."),
     ],
     wedo=[
@@ -69,12 +69,12 @@ L = dict(
         dict(wide=True, prompt="Write the numbers.", work=P2("DCX = {B}", "CDX = {B}"), a="610; 410"),
     ],
 )
-L["student_intro"] = "In this lesson we will read and write Roman numerals to 1,000. We use the symbols and partition."
+L["student_intro"] = "In this lesson we will read and write Roman numerals to 1,000. We use the symbols and break apart."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, a conversion card for box 2, a paper right angle for box 3 and grid paper for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Autumn · Block 1 · Step 1 · Roman numerals to 1,000"
 L["guide"] = guide(
-    one="Roman numerals use 7 symbols (I, V, X, L, C, D, M); a smaller symbol after a larger one adds and before it subtracts, and we partition to write a number: “974 = 900 + 70 + 4 = CM LXX IV.”",
+    one="Roman numerals use 7 symbols (I, V, X, L, C, D, M); a smaller symbol after a larger one adds and before it subtracts, and we break apart to write a number: “974 = 900 + 70 + 4 = CM LXX IV.”",
     dnm="order matters: CD = 400 but DC = 600. Never write the same symbol 4 times (40 = XL, not XXXX). Only I, X, C go before to subtract.",
     model="A symbol key (I 1 to M 1,000) and a part-whole split of the number into hundreds, tens and ones.",
     avoid="Treating the letters as place value digits; subtracting with any symbol (IC for 99, use XCIX).",
@@ -82,21 +82,21 @@ L["guide"] = guide(
     checks=["XV = 15.", "346 = 300 + 40 + 6.", "IX = 9."],
     gate="if I to XII is not secure (clock numbers), review them first with a clock face.",
     vocab=[("Roman numerals", "letters for numbers"), ("symbol", "a letter that stands for a number"), ("partition", "split into hundreds, tens and ones")],
-    words=["“Is the smaller symbol before or after?”", "“Partition first: hundreds, tens, ones.”", "“Write each part, then join them.”"],
-    routine="Partition, write each part with the key, join the parts in order, check by reading it back.",
+    words=["“Is the smaller symbol before or after?”", "“Break apart first: hundreds, tens, ones.”", "“Write each part, then join them.”"],
+    routine="Break apart, write each part with the key, join the parts in order, check by reading it back.",
     route=["The key: I, V, X, L, C, D, M.", "Add: DC = 600. Subtract: CD = 400.", "974 = CM + LXX + IV.", "238 = CC + XXX + VIII.", "99 = XCIX, not IC."],
     ido_watch=["<b>Reads CD as 600:</b> “C is before D. Before means subtract.”", "<b>Writes DCCCC for 900:</b> “Never 4 of the same. 900 is CM.”"],
     talk="Partner A writes a number in Roman numerals; partner B reads it back. Swap.",
-    wedo_watch=["<b>Agrees with Nouf (IC):</b> “Partition 99: 90 and 9.”", "<b>Writes CCXXXIIX for 238:</b> “8 is VIII: 5 + 3.”"],
+    wedo_watch=["<b>Agrees with Nouf (IC):</b> “Break apart 99: 90 and 9.”", "<b>Writes CCXXXIIX for 238:</b> “8 is VIII: 5 + 3.”"],
     stuck="Give the key and a part-whole: hundreds, tens, ones. Write each part on its own card, then join.",
     indep="Check every student's first ★ problem within 2 minutes. Keys on the tables.",
     skip="Protect: reading and writing hundreds and tens (★). Leave the word problem and Explain until the rules are secure.",
-    exits=["DCLXXXIII (600 + 80 + 3). Shows: partitions and writes each part.", "610 and 410. Shows: order matters."],
+    exits=["DCLXXXIII (600 + 80 + 3). Shows: breaks apart and writes each part.", "610 and 410. Shows: order matters."],
     show="Display CD and DC side by side. “Which is 400 and which is 600? How do you know?” (C before D subtracts; C after D adds.)",
     stems="“C is before D, so I subtract: 400.” “C is after D, so I add: 600.” “974 is 900, 70 and 4.”",
     support="A symbol key card, part-whole mats, a place value chart, number cards.",
 )
-L["learn_guide"] = gd(intro="In this part we learn 3 words: Roman numerals, symbol, partition.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: Roman numerals, symbol, break apart.",
                       point="Each symbol has a value; the order tells us to add or subtract, so CD and DC use the same symbols but are different numbers.",
                       ell="Point to each symbol on the key; students say its value. Gesture “before” and “after” with 2 hands.",
                       student="“C is before D, so I subtract.” Rehearse: choral, partner, on your own.",
@@ -107,7 +107,7 @@ attach(L, {
     "prereq": [
         N("In this problem we read a Roman numeral.", "X = 10, V = 5: 10 + 5 = 15.", ["X is 10.", "V is 5.", "Add: 15."], "Frame: “XV = ___.”", "Clock face.",
           "Circling 51. Response: “X is first: 10.”", stuck="Gate: if I to XII is not secure, review with a clock face.", tools=[RT]),
-        N("In this problem we partition 346.", "300 + 40 + 6.", ["Hundreds, tens, ones."], "Frame: “346 = ___ + ___ + ___.”", "Place value chart.",
+        N("In this problem we break apart 346.", "300 + 40 + 6.", ["Hundreds, tens, ones."], "Frame: “346 = ___ + ___ + ___.”", "Place value chart.",
           "Writing 3 + 4 + 6. Response: “3 hundreds is 300.”", tools=[PW_T(346, [300, 40, 6])]),
         N("In this problem we read IX.", "I is before X, so subtract: 10 − 1 = 9.", ["I before X.", "10 − 1 = 9."], "Frame: “I is before X, so ___.”", "Clock face.",
           "Circling 11. Response: “Before means subtract.”", tools=[RT]),
@@ -116,17 +116,17 @@ attach(L, {
         N("In this problem the order changes the number.", "DC: 500 then 100, add: 600. CD: 100 before 500, subtract: 400. Same symbols, different order.",
           ["DC: C after D: 500 + 100.", "CD: C before D: 500 − 100."], "Gesture before / after. Frame: “C is ___ D, so I ___.”", "Symbol cards D and C.",
           "Reading CD as 600. Response: “C is before D.”", say="“Is the smaller symbol before or after?”", tools=[RT]),
-        N("In this problem we partition 974.", "974 = 900 + 70 + 4; each part has its own Roman numeral; we join them in order.",
+        N("In this problem we break apart 974.", "974 = 900 + 70 + 4; each part has its own Roman numeral; we join them in order.",
           ["900 = CM.", "70 = LXX.", "4 = IV.", "974 = CMLXXIV."], "Frame: “974 is 900, 70 and 4.”", "Part-whole and the key.",
-          "Writing DCCCC for 900. Response: “Never 4 of the same.”", student="“I partition first.”", tools=[PW_T(974, [900, 70, 4])]),
+          "Writing DCCCC for 900. Response: “Never 4 of the same.”", student="“I break apart first.”", tools=[PW_T(974, [900, 70, 4])]),
     ],
     "wedo": [
         N("In this problem we read 2 numerals.", "CCL = 100 + 100 + 50 = 250; XC = 100 − 10 = 90.", ["CCL: add.", "XC: X before C: subtract."],
           "Partners say “before” or “after”.", "Key card.", "Reading XC as 110. Response: “X is before C.”", tools=[RT]),
-        N("In this problem we write 238.", "200 = CC, 30 = XXX, 8 = VIII: CCXXXVIII.", ["Partition.", "Write each part.", "Join."],
+        N("In this problem we write 238.", "200 = CC, 30 = XXX, 8 = VIII: CCXXXVIII.", ["Break apart.", "Write each part.", "Join."],
           "Frame: “238 is 200, 30 and 8.”", "Part-whole.", "Writing IIX for 8. Response: “8 is 5 + 3.”", tools=[PW_T(238, [200, 30, 8])]),
-        N("In this problem we check Nouf.", "Partition 99 = 90 + 9 = XC + IX = XCIX. IC is not allowed: I only goes before V and X.",
-          ["90 = XC.", "9 = IX.", "99 = XCIX. Circle False."], "Frame: “I disagree because ___.”", "Part-whole.", "Agreeing. Response: “Partition 99 first.”",
+        N("In this problem we check Nouf.", "Break apart 99 = 90 + 9 = XC + IX = XCIX. IC is not allowed: I only goes before V and X.",
+          ["90 = XC.", "9 = IX.", "99 = XCIX. Circle False."], "Frame: “I disagree because ___.”", "Part-whole.", "Agreeing. Response: “Break apart 99 first.”",
           tools=[PW_T(99, [90, 9])]),
     ],
     "youdo": [
@@ -136,8 +136,8 @@ attach(L, {
           "Writing CCCCC for 500. Response: “Use D.”", tell="“Use the key.”", tools=[RT]),
         N("In this problem we read 2 numerals.", "DCC = 700; CM = 900.", ["DCC: add.", "CM: subtract."], "Frame: “C is ___ M.”", "Key card.",
           "Writing 1,100 for CM. Response: “C is before M.”", tell="“Look at the order.”", tools=[RT]),
-        N("In this problem we choose 444.", "400 = CD, 40 = XL, 4 = IV: CDXLIV.", ["Partition 444.", "Write each part.", "Circle b)."],
-          "Frame: “444 is 400, 40 and 4.”", "Part-whole.", "Circling CCCCXXXXIIII. Response: “Never 4 of the same.”", tell="“Partition first.”",
+        N("In this problem we choose 444.", "400 = CD, 40 = XL, 4 = IV: CDXLIV.", ["Break apart 444.", "Write each part.", "Circle b)."],
+          "Frame: “444 is 400, 40 and 4.”", "Part-whole.", "Circling CCCCXXXXIIII. Response: “Never 4 of the same.”", tell="“Break apart first.”",
           tools=[PW_T(444, [400, 40, 4])]),
         N("In this problem we check 3 facts.", "CDL = 400 + 50 = 450 (True); LXX = 70 (True); MC = 1,100, not 900 (False).", ["Read each one.", "Circle."],
           "Frame: “This is false because ___.”", "Key card.", "Circling True for MC = 900. Response: “C is after M.”", tell="“Check the order.”", tools=[RT]),
@@ -151,8 +151,8 @@ attach(L, {
           reveals="Explains the subtract rule. Skip if overloaded.", tools=[RT]),
     ],
     "exit": [
-        N("In this problem we write 683.", "683 = 600 + 80 + 3 = DC + LXXX + III = DCLXXXIII.", ["Partition, write, join."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing DCLLXXXIII or CCCCCC for 600. Note it.", reveals="Partitions and writes each part."),
+        N("In this problem we write 683.", "683 = 600 + 80 + 3 = DC + LXXX + III = DCLXXXIII.", ["Break apart, write, join."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Writing DCLLXXXIII or CCCCCC for 600. Note it.", reveals="Breaks apart and writes each part."),
         N("In this problem we read DCX and CDX.", "DCX = 500 + 100 + 10 = 610. CDX = 400 + 10 = 410.", ["Before: subtract. After: add."], "Read the question aloud.", "Read aloud.",
           "Swapping them. Note it.", reveals="Order matters."),
     ],
@@ -216,14 +216,14 @@ def WRITER(p, n, parts, ans):
           "3. Put the symbol cards for each part on top. Read them left to right."],
          [f"1. Draw a part-whole model: {n} in the whole, {', '.join(str(x) for x in parts)} in the parts.", "2. Write each part with the key.",
           f"3. Join them in order: {ans}."],
-         "“We partition first, then write each part. The hundreds come first, like in our numbers.”")
+         "“We break apart first, then write each part. The hundreds come first, like in our numbers.”")
 
 
 L["wedo"].append(dict(prompt="Write 456 in Roman numerals.", work=P2(*map(R, ("400 = {R}", "50 = {R}", "6 = {R}"))) + fr(R("456 = {R}")), a="CD; L; VI; CDLVI",
                       guide=gd(intro="In this problem we write 456 in Roman numerals.", point="456 = 400 + 50 + 6; 400 is C before D (500 − 100), 50 is L, 6 is V and I after it.",
-                               steps=["Partition: 400 + 50 + 6.", "400 = CD.", "50 = L. 6 = VI.", "Join: CDLVI."], ell="Frame: “456 is 400, 50 and 6.”",
+                               steps=["Break apart: 400 + 50 + 6.", "400 = CD.", "50 = L. 6 = VI.", "Join: CDLVI."], ell="Frame: “456 is 400, 50 and 6.”",
                                tier2="Part-whole mat and the key card.", watch="Writing CCCC for 400. Response: “Never 4 of the same: 400 is CD.”",
-                               say="“Partition first, then write each part.”")))
+                               say="“Break apart first, then write each part.”")))
 READR(L["prereq"][0], [("XV", 15, "10 + 5")], "“V is after X, so we add: 15.”")
 _sup(L["prereq"][1], [PW_T(346, [300, 40, 6]), PV_T(346, ["H", "T", "O"])],
      ["1. Make 346 with 3 flats, 4 rods and 6 cubes.", "2. Count each kind: 300, 40, 6."], ["1. Draw a part-whole model with 3 parts.", "2. Write 300, 40 and 6."],

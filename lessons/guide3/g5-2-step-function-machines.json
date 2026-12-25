@@ -3,7 +3,7 @@
  "slides": [
   {
    "n": 1,
-   "say": "Today we use a machine with 2 steps and work backwards to find the input.",
+   "say": "Today we use a machine with 2 steps and work backward to find the input.",
    "ask": "What do we do first in a 2-step machine?",
    "look_for": {
     "right": "Do the first box, then put that number into the next box.",
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "Why is the input 10 when − 8 gives 2?",
    "look_for": {
     "right": "5: 15 · 6: ÷ 5 · 7: 10 (2 + 8)",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 3 × 5 + 4?",
    "look_for": {
     "right": "3 × 5 = 15, 15 + 4 = 19",

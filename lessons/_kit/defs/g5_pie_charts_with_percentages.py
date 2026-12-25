@@ -2,7 +2,7 @@
 Sources: WRM Y6 Spring Block 6 (Statistics) Step 4 teaching slides, worksheet, answers, true or false, TA pre-teach and
 its Guide D teaching guide (Curriculum Hub). The whole pie chart is 100% of the data, half is 50%, a quarter is 25%.
 Find a part: find 10% (or 25%, 50%) of the total first, then build the percent you need. Find the total from a part:
-work backwards (25% is worth 30, so 100% is 4 × 30 = 120). Two pie charts only compare parts when the totals match.
+work backward (25% is worth 30, so 100% is 4 × 30 = 120). Two pie charts only compare parts when the totals match.
 Pictures are our own: pie charts with percent labels and a color key. Test formats practised: multiple choice,
 "circle all that apply", True / False with "Explain", multi-step problems with their own working grid. Year build yb71."""
 from defs._yb71 import N, attach, finish_warm, guide, gd, fr, frs, TF, wq, Wm, calc, mc, choices, piechart, raw_row
@@ -50,7 +50,7 @@ L = dict(
              work=fr("{B} more children"), a="30 (football 40, dancing 10)", multistep=True,
              notes="10% of 200 is 20. 20% is 40. 5% is half of 10%: 10. 40 − 10 = 30 more."),
         dict(wide=True, prompt="The blue part is 25%. It is worth 30. Find the total.", svg=piechart([("Blue", 25), ("Yellow", 75, "")], r=110),
-             work=fr("Total = {B}"), a="120", notes="4 quarters make 100%. 25% is worth 30, so 100% is 4 × 30 = 120. Work backwards."),
+             work=fr("Total = {B}"), a="120", notes="4 quarters make 100%. 25% is worth 30, so 100% is 4 × 30 = 120. Work backward."),
     ],
     wedo=[
         dict(wide=True, prompt="40 children chose a fruit. Find how many chose each fruit.", svg=piechart([("Apple", 50), ("Banana", 25), ("Orange", 25)], r=130),
@@ -88,7 +88,7 @@ L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 6 · Step 4 · Pie charts
 L["guide_url"] = "https://drive.google.com/file/d/1plOtJh_6Ysg-6yl7a3W5jljiKVlBLkjd/view"
 L["guide"] = guide(
     one="The whole pie chart is 100%, so a part is a percent of the total: “If the total is 150, then the part for 40% is worth 60.”",
-    dnm="Find 10% first and build from it. From a part to the total, work backwards (25% × 4 = 100%). 2 pie charts are only the same size of data if the totals are the same.",
+    dnm="Find 10% first and build from it. From a part to the total, work backward (25% × 4 = 100%). 2 pie charts are only the same size of data if the totals are the same.",
     model="A pie chart with percent labels and a key, beside a 10 by 10 grid (1 square = 1%).",
     avoid="Reading a percent as a number of people (25% = 25 people). Finding a percent of the part when the total is asked for.",
     strands=["multiplication facts (fluency)", "perimeter (last week)", "equations (last month)", "angles (last term)"],

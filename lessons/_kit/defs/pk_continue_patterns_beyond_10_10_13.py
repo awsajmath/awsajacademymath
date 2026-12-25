@@ -270,9 +270,9 @@ _add26(L, {
 
 L["warm4_guides"] = [
     _gd26(intro="In this box we find the cube.", steps=["Look at the 3 shapes.", "Find the shape with flat square faces.", "Circle the cube."],
-          point="A cube has 6 flat square faces. A sphere is round all over.", ell="Frame: “This is a cube. It has flat faces.”", tier2="Hold a real cube, ball and tin.",
+          point="A cube has 6 flat square faces. A sphere is round all over.", ell="Frame: “This is a cube. It has flat faces.”", tier2="Hold a real cube, ball and can.",
           watch="Circling the cylinder. Response: “Does it have square faces all around?”", tools=[{"k": "shapes3d", "shapes": ["sphere", "cube", "cylinder"]}],
-          support=_S(["Hold a real cube, ball and tin.", "Feel the flat faces. The cube has squares on every side."], ["Point to a square face on each shape.", "Circle the cube."],
+          support=_S(["Hold a real cube, ball and can.", "Feel the flat faces. The cube has squares on every side."], ["Point to a square face on each shape.", "Circle the cube."],
                      "“A cube has flat square faces.”", [{"k": "shapes3d", "shapes": ["sphere", "cube", "cylinder"], "show": ["faces2d"]}])),
     _gd26(intro="In this box we find the full glass.", steps=["Look at both glasses.", "Find the glass filled to the top.", "Circle it."],
           point="Full means filled to the top. Nearly empty has only a little.", ell="Frame: “This glass is full.”", tier2="Pour water into a real glass.",

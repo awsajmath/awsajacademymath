@@ -432,7 +432,7 @@ FALLBACK = {  # when the chain has no Prerequisite that can be made: (type, para
 NEXT = {  # PK to Grade 3, when the chain has no harder lesson: the same strand in the next grades (type, params, label); one of each type
     "cpv": [("compare", {}, "Compare numbers"), ("moreless", {"delta": 1, "dir": "more"}, "1 more"), ("order", {"dir": "up"}, "Order numbers"),
             ("moreless", {"delta": 10, "dir": "more"}, "10 more"), ("digitvalue", {}, "The value of a digit"), ("tiny_compare", {}, "Find the mistake: compare"),
-            ("tiny_partition", {}, "Find the mistake: partition")],
+            ("tiny_partition", {}, "Find the mistake: break apart")],
     "addsub": [("addsub_missing", {}, "Find the missing number"), ("addsub_three", {}, "Add three numbers"), ("check_addsub", {}, "Is it right?"), ("addsub_balance", {}, "Make both sides equal")],
     "multdiv": [("multdiv_missing", {}, "Find the missing number"), ("check_multdiv", {}, "Is it right?"), ("multdiv_three", {}, "Multiply three numbers"), ("multdiv_remainder", {}, "Divide with a remainder")],
     "fractions": [("fractions_compare", {}, "Compare fractions"), ("check_fraction", {}, "Is it right?"), ("fractions_of_amount", {}, "A fraction of an amount"), ("fractions_order", {}, "Order fractions"), ("check_decimal", {}, "Is it right?")],

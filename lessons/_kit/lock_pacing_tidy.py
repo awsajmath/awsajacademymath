@@ -63,7 +63,7 @@ UNIT = {
         'G2.NBT.2': ['Subtract two 2-digit numbers (across a 10)'],
         'G2.OA.1': ['Make equal groups', 'Add equal groups', 'Make arrays'],
         'G2.MD.3': ['Count money - dirhams'],
-        'G2.MD.5': ['Interpret pictograms (1-1)', 'Draw pictograms (1-1)'],
+        'G2.MD.5': ['Interpret picture graphs (1-1)', 'Draw picture graphs (1-1)'],
     },
     'G3': {
         'G3.OA.1': ['Multiplication - equal groups', 'Introduce the multiplication symbol', 'Make equal groups – grouping',
@@ -79,7 +79,7 @@ UNIT = {
                     'Four operations with volume and capacity'],
         'G3.MD.3': ['Estimate with money (riyals and dirhams)', 'Calculate with money (riyals and dirhams)'],
         'G3.MD.4': ['Tell the time to the minute', 'Hours and minutes - use start and end times', 'Solve problems with time'],
-        'G3.MD.5': ['Draw bar charts', 'Draw pictograms', 'Interpret pictograms', 'Draw scaled picture and bar graphs'],
+        'G3.MD.5': ['Draw bar charts', 'Draw picture graphs', 'Interpret picture graphs', 'Draw scaled picture and bar graphs'],
     },
     'G4': {
         'G4.NBT.1': ['Thousands'],

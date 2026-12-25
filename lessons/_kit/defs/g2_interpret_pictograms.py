@@ -1,9 +1,9 @@
-"""Grade 2 · Interpret pictograms.
+"""Grade 2 · Interpret picture graphs.
 Sources: WRM Y3 Summer Block 5 (Statistics) Step 1 teaching slides, worksheet, answers, true or false, TA pre-teach and
-its Guide D teaching guide (Curriculum Hub). Read pictograms with keys of 1, 2, 5 and 10 (half symbols): find a value,
-the most and least, the difference, the total, and check a claim. Two pictograms with different keys can look the same
+its Guide D teaching guide (Curriculum Hub). Read picture graphs with keys of 1, 2, 5 and 10 (half symbols): find a value,
+the most and least, the difference, the total, and check a claim. Two picture graphs with different keys can look the same
 and show different amounts. Test formats added (2.MD.D.10): true or false, circle all that apply, explain why, multi-step
-total and difference. Pictures are our own pictograms with a key. Year build yb52 (24 Nov)."""
+total and difference. Pictures are our own picture graphs with a key. Year build yb52 (24 Nov)."""
 from lessons import yes_no
 from defs._yb52 import (N, attach, finish_warm, guide, gd, finish, big, fr, wq, Wm, calc, choices, TF, pictogram, labeled, CT, CMP)
 
@@ -100,7 +100,7 @@ L["guide"] = guide(
     ido_watch=["<b>Says 4 for Wednesday:</b> “Read the key: 1 star is 10.”", "<b>Reads half a star as 1:</b> “Half of the key: half of 10.”"],
     talk="Partner A reads the key and one row. Partner B checks by skip counting. Then they ask each other a how many more question.",
     wedo_watch=["<b>Compares stars, not values:</b> “Write the value at the end of each row first.”",
-                "<b>Adds only some days for the total:</b> “Tick each day as you add it.”"],
+                "<b>Adds only some days for the total:</b> “Check off each day as you add it.”"],
     stuck="Write the key's skip count above each symbol (10, 20, 30 ...) and read the last number.",
     indep="Check every student's first ★ problem within 2 minutes. Number tracks in 2s, 5s and 10s on the tables. Read each key aloud.",
     skip="Protect: read a row with the key, the difference. Leave the 2-pictogram claim and the total until reading rows is secure.",
@@ -142,7 +142,7 @@ attach(L, {
           "Frame: “True. 50 is more than 40.”", "Write each value at the end of its row.", "Comparing stars only. Response: “Find the values first.”",
           tools=[CMP(50, 40, "Mon + Tue", "Wed")]),
         N("In this problem we find the total.", "Put together every day: add all 5 values: 130.", ["Write 30, 20, 40, 15, 25.", "30 + 20 + 40 = 90.", "15 + 25 = 40.", "90 + 40 = 130."],
-          "Frame: “In total 130 ice creams were sold.”", "Pair numbers that make tens.", "Missing a day. Response: “Tick each day.”",
+          "Frame: “In total 130 ice creams were sold.”", "Pair numbers that make tens.", "Missing a day. Response: “Check off each day.”",
           tools=[PT([30, 20, 40, 15, 25])]),
     ],
     "youdo": [
@@ -270,7 +270,7 @@ L["warm4_guides"] = [
 finish(L)
 
 # ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
-# The pictogram with its key first, then a bar model to compare, then counting in steps.
+# The picture graph with its key first, then a bar model to compare, then counting in steps.
 from lessons import set_best, set_support_tools  # noqa: E402
 set_best(L, {
     "warm": [

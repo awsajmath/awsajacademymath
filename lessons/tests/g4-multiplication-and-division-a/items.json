@@ -2251,7 +2251,7 @@
      "G1": {
       "slug": "g1-flexibly-partition-numbers-to-100",
       "lesson": "G1_Flexibly_partition_numbers_to_100",
-      "title": "Flexibly partition numbers to 100"
+      "title": "Break apart numbers to 100 in different ways"
      },
      "G2": {
       "slug": "g2-reasoning-about-multiplication",
@@ -2469,7 +2469,7 @@
     "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-part1-G1-4.png",
     "source_lesson": {
      "id": "G1_Flexibly_partition_numbers_to_100",
-     "title": "Flexibly partition numbers to 100",
+     "title": "Break apart numbers to 100 in different ways",
      "url": "/lessons/g1-flexibly-partition-numbers-to-100/",
      "week": "W00",
      "problem": "Exit ticket 2",

@@ -53,12 +53,12 @@ def wording(t, text, answer="", pic=()):
         if re.search(r"to the nearest", text):
             P["near"] = 1
     elif t == "rj_jug":
-        if "1,000 mL" in " ".join(pic or ()) or (ns and set(ns) <= {500.0, 1000.0} and len(ns) == 2) or re.search(r"Read the jug", text):
+        if "1,000 mL" in " ".join(pic or ()) or (ns and set(ns) <= {500.0, 1000.0} and len(ns) == 2) or re.search(r"Read the pitcher", text):
             P["style"] = "g4"
         else:
             P["max"] = 500 if ns and max(ns) <= 500 else 1000
             P["every"] = int(_step(ns) or 200)
-        P["ask"] = "full" if re.search(r"when full", text) else "jug" if re.search(r"Read the jug\.", text) else "liquid"
+        P["ask"] = "full" if re.search(r"when full", text) else "jug" if re.search(r"Read the pitcher\.", text) else "liquid"
     elif t == "rj_scale":
         st = _step(ns) or 100
         if re.search(r"\bkg\b", text):

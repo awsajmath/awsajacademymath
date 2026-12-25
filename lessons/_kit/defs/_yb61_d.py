@@ -1,4 +1,4 @@
-"""Builder D helpers for year batch yb61 (G3 W30: partition numbers to 10,000 and flexible partitioning of numbers to
+"""Builder D helpers for year batch yb61 (G3 W30: break apart numbers to 10,000 and breaking apart numbers in different ways to
 10,000). Not a lesson (leading underscore). A Th | H | T | O chart that holds more than 9 counters in a column (for
 exchanged numbers such as 1,000 + 1,100 + 120 + 19), with an optional value line under each column, and a red
 exchange arrow; part-whole models with a 4-digit whole. Every picture uses svg._svg."""

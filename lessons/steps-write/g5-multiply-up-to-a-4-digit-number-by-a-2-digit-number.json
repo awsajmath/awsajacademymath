@@ -367,7 +367,7 @@
   ],
   "answer": "230 × 17 = 3,910. There are 2,660 empty spaces.",
   "pic": {
-   "fp": "vimxld",
+   "fp": "pqlrz5",
    "make": [
     ["Find all the spaces. Make 230 × 10 = 2,300 and 230 × 7 = 1,610 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 3}, {"Th": 1, "H": 6, "T": 1}]}],
     ["Push the rows together. There are 3,910 spaces.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 9, "T": 1}]}],

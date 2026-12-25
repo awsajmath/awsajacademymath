@@ -1,6 +1,6 @@
 """Grade 4 · Multiply a 2-digit number by a 2-digit number (area model).
 Sources: WRM Y5 Spring Block 1 (Multiplication and division B) Step 2 teaching slides, worksheet and its Guide D
-teaching guide (Curriculum Hub). Partition both numbers into tens and ones, find the 4 partial products in an area
+teaching guide (Curriculum Hub). Break apart both numbers into tens and ones, find the 4 partial products in an area
 model grid (tens × tens, tens × ones, ones × tens, ones × ones), then add all 4. A rectangle of squares split at the
 tens shows why (area). Pictures are our own. CCSS test item (4.NBT.B.5): a 2-digit × 2-digit word problem. Test
 formats: multiple choice, True / False with "Explain", missing number, a multi-step QR money problem with a working
@@ -100,7 +100,7 @@ L = dict(
         vocab=[("partition", "split a number into tens and ones: 26 = 20 + 6"), ("partial product", "the answer in 1 part of the area model"),
                ("area model", "a grid with 4 parts: we multiply in each part, then add")],
         svg=agrid(26, 15),
-        rule="Partition both numbers. Multiply in all 4 parts. Add the 4 partial products.",
+        rule="Break apart both numbers. Multiply in all 4 parts. Add the 4 partial products.",
         stem="The partial products are ___, ___, ___ and ___. The total is ___.",
     ),
     ido=[
@@ -148,7 +148,7 @@ finish_warm(L, WARM4, "Give a multiplication chart for box 1, base 10 for box 2,
 L["guide_src"] = "Guide D · WRM Y5 · Spring · Block 1 · Step 2 · Multiply a 2-digit number by a 2-digit number (area model)"
 L["guide_url"] = "https://drive.google.com/file/d/1d2gczFqG4OH6IQYOlVFtzjgj7TBsh7id/view"
 L["guide"] = guide(
-    one="We multiply 2 two-digit numbers: partition both into tens and ones, find the 4 partial products in an area model, then add all 4.",
+    one="We multiply 2 two-digit numbers: break apart both into tens and ones, find the 4 partial products in an area model, then add all 4.",
     dnm="there are always 4 partial products (tens × tens, tens × ones, ones × tens, ones × ones). Add every part.",
     model="An area model grid headed with the tens and ones of each number; a rectangle of squares split at the tens shows why.",
     avoid="The formal column method (a later step). Only 2 products (tens × tens and ones × ones). 30 × 40 = 120.",
@@ -157,9 +157,9 @@ L["guide"] = guide(
     gate="if 30 × 40 = 1,200 is not secure, stop. Build 3 × 4 = 12, then 3 tens × 4 tens = 12 hundreds.",
     vocab=[("partition", "split a number into tens and ones: 26 = 20 + 6"), ("partial product", "the answer in 1 part of the area model"),
            ("area model", "a grid with 4 parts: we multiply in each part, then add")],
-    words=["“How can we partition each number?”", "“What multiplications can you see in the grid?”",
+    words=["“How can we break apart each number?”", "“What multiplications can you see in the grid?”",
            "“Did you fill all 4 parts?”", "“What do we do to find the total?”"],
-    routine="Partition both numbers, draw the grid, multiply in each part (say it), add all 4, check.",
+    routine="Break apart both numbers, draw the grid, multiply in each part (say it), add all 4, check.",
     route=["Connect: 12 × 5 = 10 × 5 + 2 × 5 on a rectangle of squares.", "26 × 15: the rectangle splits into 4 parts.",
            "Name each part as a product: 200, 60, 100, 30.", "Add all 4: 390.", "14 × 21 and 42 × 32 in the grid (numbers only).",
            "Reason: Eman missed 2 parts."],
@@ -169,13 +169,13 @@ L["guide"] = guide(
                 "<b>Adds wrongly:</b> “Add the 4 parts in a column, ones under ones.”"],
     stuck="Give a pre-drawn grid with the headings. Ask “Which part is 20 × 7?” before open work.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Word problems have grid paper to work on.",
-    skip="Protect: partition, 4 parts, add. Leave the ★★★ problems until the grid is secure.",
+    skip="Protect: break apart, 4 parts, add. Leave the ★★★ problems until the grid is secure.",
     exits=["26 × 31 = 806.", "Fatima missed 30 × 6 and 4 × 20 (34 × 26)."],
     show="Show Eman's 23 × 57 = 20 × 50 + 3 × 7. “What has Eman missed? Show it in the grid.”",
     stems="“I split ___ into ___ and ___.” “The partial products are ___, ___, ___ and ___.” “I add all 4 parts: ___.”",
     support="Pre-drawn area model grids, squared paper, base 10, a multiplication chart, the array tool.",
 )
-L["learn_guide"] = gd(intro="In this part we learn 3 words: partition, partial product and area model.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: break apart, partial product and area model.",
                       point="26 × 15 is the area of a rectangle 26 by 15. Split it at the tens: 4 parts. Each part is a small multiplication. The parts add to the whole area.",
                       ell="Point to each part and say its multiplication: “20 × 10”. Students echo. Then say “partial product”.",
                       student="“The partial products are 200, 60, 100 and 30. The total is 390.” Choral, partner, alone.",
@@ -189,7 +189,7 @@ attach(L, {
         N("In this problem we multiply tens by tens.", "30 × 40 is 3 tens × 4 tens = 12 hundreds = 1,200.", ["3 × 4 = 12.", "Tens × tens = hundreds.", "1,200."],
           "Frame: “3 tens × 4 tens = ___ hundreds.”", "Show 3 × 4, then × 10, then × 10.", "Writing 120. Response: “Tens × tens gives hundreds.”",
           tools=[{"k": "multchart", "col": 3, "hit": [4, 3]}]),
-        N("In this problem we partition 26.", "26 is 2 tens and 6 ones: 20 + 6.", ["Read the tens: 20.", "Read the ones: 6."], "Frame: “26 = 20 + ___.”",
+        N("In this problem we break apart 26.", "26 is 2 tens and 6 ones: 20 + 6.", ["Read the tens: 20.", "Read the ones: 6."], "Frame: “26 = 20 + ___.”",
           "Base 10: 2 rods and 6 cubes.", "Writing 26 = 20 + 60. Response: “6 ones, not 6 tens.”"),
     ],
     "ido": [
@@ -320,7 +320,7 @@ L["warm4_guides"] = [
          watch="Writing 48 or 36. Response: “5 × 7 = 35. Add 7.”", tools=[{"k": "multchart", "col": 6, "hit": [7, 6]}],
          support=SP(["Make 6 rows of 7 counters.", "Count 5 rows (35), then 1 more row: 42."], ["Draw a 6 by 7 array split after 5 rows."], "“5 sevens and 1 more seven.”", [{"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}])),
     _gd0(intro="In this box we multiply 46 × 3.", steps=["Split 46 into 40 and 6.", "40 × 3 = 120 and 6 × 3 = 18.", "120 + 18 = 138."],
-         point="Partitioning works because 3 groups of 46 are 3 groups of 40 and 3 groups of 6.", ell="Frame: “46 times 3 is ___.”", tier2="Build 3 groups of 46 with base 10.",
+         point="Breaking apart works because 3 groups of 46 are 3 groups of 40 and 3 groups of 6.", ell="Frame: “46 times 3 is ___.”", tier2="Build 3 groups of 46 with base 10.",
          watch="Writing 128 (no exchange). Response: “18 ones: exchange 10 ones for 1 ten.”", tools=[{"k": "column", "op": "x", "a": 46, "b": 3}],
          support=SP(["Build 46 three times with rods and cubes.", "Put the rods together: 12 tens = 120. The cubes: 18.", "120 + 18 = 138."], ["Draw an area model: 40 and 6 on top, 3 at the side.", "120 + 18 = 138."],
                     "“3 groups of 40 and 3 groups of 6.”", [{"k": "array", "rows": 3, "cols": 46, "split": 40, "showTotal": True}])),

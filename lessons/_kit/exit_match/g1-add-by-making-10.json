@@ -20,7 +20,7 @@
     "right": "1: 2; 5; 15 · 2: 5",
     "mistake": "Writes 10 + 7 = 17, forgetting 2 were used."
    },
-   "line": "8 + 7: 2, 5, 15. Shows: partitions to make 10, then adds the rest.",
+   "line": "8 + 7: 2, 5, 15. Shows: breaks apart to make 10, then adds the rest.",
    "materials": "15 counters, 2 ten frames"
   },
   "exit-1": {

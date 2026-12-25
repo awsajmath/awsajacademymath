@@ -53,15 +53,15 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
    "per": "group",
    "per_amount": 2,
    "class_total": 8,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "lesson",
-   "example": "Pour   1  3   and   1  3   of a jug:   2  3   of a liter.",
+   "example": "Pour   1  3   and   1  3   of a pitcher:   2  3   of a liter.",
    "sources": [
     "You Do (slide 17)",
     "3 · ★★★"

@@ -369,7 +369,7 @@
   ],
   "answer": "The next number is 40.",
   "pic": {
-   "fp": "1304evc",
+   "fp": "bhso0t",
    "see": [
     ["Point to 37, 38, 39. Say them.", {"k": "own", "marks": [["ring", 4, 4, 186, 58]]}],
     ["39 is 3 tens and 9 ones. Add 1 more.", {"k": "gk", "p": [["b10", 0, 3, 9, {"a": [0, 0, 1], "lab": "?"}]]}],
@@ -379,14 +379,14 @@
   "box": ["40"]
  },
  "pre-1": {
-  "goal": "We find: the next number when we count backwards.",
+  "goal": "We find: the next number when we count backward.",
   "steps": [
    "Say 8, 7, 6.",
    "Each number is 1 less.",
    "The next number is 1 less than 6.",
    "So the next number is 5."
   ],
-  "why": "Counting backwards means 1 less each time.",
+  "why": "Counting backward means 1 less each time.",
   "say": [
    "8, 7, 6 ...",
    "1 less than 6.",
@@ -394,7 +394,7 @@
   ],
   "answer": "The next number is 5.",
   "pic": {
-   "fp": "j0e166",
+   "fp": "1g8f34z",
    "see": [
     ["Point to 8, 7, 6. Say them.", {"k": "own", "marks": [["ring", 4, 4, 186, 58]]}],
     ["Start at 8. Jump back 1 each time.", {"k": "own", "crop": [0, -50, 256, 116], "marks": [["fill", 196.0, 8.0, 50, 50, "w"], ["t", 221, 33, "?", "b", 26], ["path", "M39 0 Q66.0 -40 93 0 M82 -5 L93 0 L92 -12", "r"], ["t", 66.0, -34, "1 less", "r", 16], ["path", "M101 0 Q128.0 -40 155 0 M144 -5 L155 0 L154 -12", "r"], ["t", 128.0, -34, "1 less", "r", 16], ["path", "M163 0 Q190.0 -40 217 0 M206 -5 L217 0 L216 -12", "r"], ["t", 190.0, -34, "1 less", "r", 16]]}],

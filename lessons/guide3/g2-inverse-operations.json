@@ -15,7 +15,7 @@
   {"n": 13, "say": "Subtraction undoes addition.", "ask": "What is 36 − 10?", "look_for": {"right": "26", "mistake": "Writes 46: adds 10 again, not subtracts."}},
   {"n": 14, "say": "Add the answer and the part to check.", "ask": "What is 33 + 23?", "look_for": {"right": "56. Yes, correct", "mistake": "Adds 56 + 23: adds to the whole, not to 33."}},
   {"n": 15, "say": "Let's check your You Do answers.", "ask": "Is 56 − 23 = 33 correct?", "look_for": {"right": "1: 9 + 8 = 17 · 8 + 9 = 17 · 17 − 9 = 8 · 17 − 8 = 9 · 2: 26 · 3: 56. Yes, correct", "mistake": "Adds 56 + 23 for 3: adds the whole, not 33 + 23."}},
-  {"n": 16, "say": "Work alone, then tick how you feel.", "ask": "What are the two subtractions for the bar?", "look_for": {"right": "45 − 32 = 13 · 45 − 13 = 32", "mistake": "Writing 32 − 13: taking the whole from a part."}},
+  {"n": 16, "say": "Work alone, then check how you feel.", "ask": "What are the two subtractions for the bar?", "look_for": {"right": "45 − 32 = 13 · 45 − 13 = 32", "mistake": "Writing 32 − 13: taking the whole from a part."}},
   {"n": 17, "say": "Add the answer and the part to check the whole.", "ask": "Is Saad correct?", "look_for": {"right": "63 + 32 = 95, so No. 85 − 32 = 53", "mistake": "Says Yes: does not add 63 + 32 to check the whole."}},
   {"n": 18, "say": "Take 46 from 74 and see if you get 38.", "ask": "Is Talal correct?", "look_for": {"right": "74 − 46 = 28, not 38. No. (46 + 38 = 84)", "mistake": "Writes 74 − 46 = 32: takes 4 from 6 in the ones, not 6 from 4."}},
   {"n": 19, "say": "Add 22 and 28 to check.", "ask": "Is Laith correct?", "look_for": {"right": "22 + 28 = 50. Yes", "mistake": "Writes 50 − 28 = 22 again: repeats the subtraction, not an addition."}},

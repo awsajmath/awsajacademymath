@@ -17,7 +17,7 @@
   {"n": 15, "say": "Use 15 − 8 = 7 to help you.", "ask": "What is 150 − 80?", "look_for": {"right": "70. 7 tens.", "mistake": "Writes 142: takes away 8 ones, not 8 tens."}},
   {"n": 16, "say": "Say the value of each digit in 325.", "ask": "What is the value of the 2 in 325?", "look_for": {"right": "3 hundreds, 2 tens, 5 ones. The same number (the same value).", "mistake": "Writing 3, 2, 5 without the values."}},
   {"n": 17, "say": "Let's check your You Do answers.", "ask": "What is 150 − 80?", "look_for": {"right": "1: 90. 900. · 2: 70. 7 tens. · 3: 3 hundreds, 2 tens, 5 ones. The same number (the same value).", "mistake": "Writing 3, 2, 5 without the values."}},
-  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 60 + 40?", "look_for": {"right": "100. 1,000.", "mistake": "Writes 1,000 for 60 + 40: mixes it up with 600 + 400."}},
+  {"n": 18, "say": "Work alone, then check how you feel.", "ask": "What is 60 + 40?", "look_for": {"right": "100. 1,000.", "mistake": "Writes 1,000 for 60 + 40: mixes it up with 600 + 400."}},
   {"n": 19, "say": "The whole is 70, and the parts are 40 and 30.", "ask": "What is 70 − 40?", "look_for": {"right": "30. 40.", "mistake": "Writing 110: adding."}},
   {"n": 20, "say": "Add the tens, then say what they are worth.", "ask": "What is 8 tens + 5 tens?", "look_for": {"right": "b) 130 (13 tens)", "mistake": "Circles 13: forgets that 13 tens is worth 130."}},
   {"n": 21, "say": "Think of the ones fact first, then use hundreds.", "ask": "What is 500 + ___ = 900?", "look_for": {"right": "400. 700.", "mistake": "Writes 1,400 for 500 + ___ = 900: adds 500 and 900."}},

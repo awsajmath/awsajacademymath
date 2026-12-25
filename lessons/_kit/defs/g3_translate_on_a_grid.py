@@ -111,7 +111,7 @@ L["guide"] = guide(
            "Describe a move from A to B."],
     ido_watch=["<b>Counts the start point as 1:</b> “Count the jumps between the lines.”", "<b>Changes the wrong number:</b> “Right is across: the first number.”"],
     talk="Partner A says the move (“2 right, 3 down”); partner B moves a counter on the grid and says the new coordinates. Swap.",
-    wedo_watch=["<b>Moves only one vertex of the triangle:</b> “Every vertex moves. Tick each one.”",
+    wedo_watch=["<b>Moves only one vertex of the triangle:</b> “Every vertex moves. Check off each one.”",
                 "<b>Agrees with Amal:</b> “Is the yellow shape the same size as the blue one?”"],
     stuck="Use a counter on the grid map tool; say each jump aloud; do one direction at a time.",
     indep="Check every student's first ★ problem within 2 minutes. Read each question aloud. Tracing paper on every desk.",
@@ -155,7 +155,7 @@ _NOTES = {
           "Frame: “B moved 2 right and 3 down. It is at (4, 1).”", "Draw the path in red first.", "Going up. Response: “Down is toward the x-axis.”",
           tools=[GM((2, 4), "2 right, 3 down")]),
         N("In this problem we slide a triangle.", "Each vertex moves 4 right, so the triangle stays the same.", ["Move each vertex 4 right.", "Mark the new vertices.", "Join them."],
-          "Frame: “Each vertex moved 4 squares right.”", "Tick each vertex after it moves.", "Drawing it bigger. Response: “Count 4 from every vertex.”", tools=[CG(TRI, 8, 5)]),
+          "Frame: “Each vertex moved 4 squares right.”", "Check off each vertex after it moves.", "Drawing it bigger. Response: “Count 4 from every vertex.”", tools=[CG(TRI, 8, 5)]),
         N("In this problem we describe a move.", "From A: 5 jumps right, then 3 jumps up to B.", ["Count across from A: 5.", "Count up to B: 3."],
           "Frame: “A has been translated 5 squares right and 3 squares up.”", "Trace the path with a finger: across, then up.",
           "Writing 3 right, 5 up. Response: “Across first.”", tools=[GM((1, 2), "5 right, 3 up")]),
@@ -212,10 +212,10 @@ def PT(start, route, end):
 def SH(pts, route):
     return S(["Cut out the shape from grid paper.", f"Slide it {route}. Do not turn it.", "Draw around it."],
              ["Mark each vertex.", f"Move each vertex {route}.", "Join the new vertices."],
-             "“Every vertex moves the same way. The shape does not change.”", "Tick each vertex after it moves.", [CG(pts, 8, 7)])
+             "“Every vertex moves the same way. The shape does not change.”", "Check off each vertex after it moves.", [CG(pts, 8, 7)])
 _SUP = {
     "prereq": [
-        S(["Walk on a floor grid: 4 steps across, 3 steps up.", "Stand on A."], ["Trace across from 0 to under A, then up."], "“Across first, then up: (4, 3).”", "Across number goes first in the brackets.", [CG([(4, 3, "A")], 6, 5)]),
+        S(["Walk on a floor grid: 4 steps across, 3 steps up.", "Stand on A."], ["Trace across from 0 to under A, then up."], "“Across first, then up: (4, 3).”", "Across number goes first in the parentheses.", [CG([(4, 3, "A")], 6, 5)]),
         S(["Put a counter on A.", "Jump it to B. Count each hop: 5."], ["Draw the jumps as arcs.", "Count the arcs."], "“Count the jumps, not the lines.”", "Start counting after A.", [GM((1, 2), "5 right")]),
         S(["Slide a book across the desk.", "Turn a book. Flip a book.", "Which one is a slide?"], ["Draw a shape and the same shape moved along."], "“Translate means slide: no turn, no flip.”", "Use hand actions for each word.", [{"k": "shapes2d", "shape": "triangle"}]),
     ],

@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What number makes 1/2 = 3/6?",
    "look_for": {
     "right": "5: 3 · 6: 1, 2, 4 · 7: Yes. 1/2 = 2/4",

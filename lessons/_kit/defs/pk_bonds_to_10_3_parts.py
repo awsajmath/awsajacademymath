@@ -3,7 +3,7 @@ Sources: WRM Reception Spring Block 5 (Building 9 and 10) Step 10: the teaching 
 on the grass: 4, 5 and 1; 2, 5 and 3; 3, 3 and 4; 0, 8 and 2; "There are ___ here, ___ there and ___ there. There are
 ___ in all."), the step page (notes and guidance, key questions, sentence stems, adult-led activities: beans in 3
 colors, a ten frame or egg box in 3 colors, a 10-piece number shape, the duck pond, a dice-sticker train with 3
-carriages) and its Guide D teaching guide. All pictures are redrawn."""
+train cars) and its Guide D teaching guide. All pictures are redrawn."""
 from lessons import _gd
 from defs._pk_a import side, stack, frame, pos
 from defs._pk_b6 import scene, train, tenframe, pombox, rows_of, numcards
@@ -60,10 +60,10 @@ L = dict(
              a="2 blue. “5 red, 3 yellow and 2 blue. 10 in all.”",
              notes="Children shake 10 beans or counters in 3 colors and drop them. On the class ten frame: 5 red, 3 yellow. "
                    "ASK: 'How many gaps?' (2) A child fills them with blue. Count all: 10."),
-        dict(prompt="Find the dots for the last carriage. Make 10.", svg=train([4, 3, None], s=110),
+        dict(prompt="Find the dots for the last train car. Make 10.", svg=train([4, 3, None], s=110),
              a="3 dots. “4, 3 and 3 make 10.”",
-             notes="Count the dots on carriage 1 (4) and carriage 2 (3): 7 so far. Count on with fingers to 10: 8, 9, 10. "
-                   "ASK: 'How many dots on the last carriage?' (3) Children build it with counters, then check: 10 dots."),
+             notes="Count the dots on train car 1 (4) and train car 2 (3): 7 so far. Count on with fingers to 10: 8, 9, 10. "
+                   "ASK: 'How many dots on the last train car?' (3) Children build it with counters, then check: 10 dots."),
     ],
     youdo=[
         dict(stars=1, prompt="Count the ducks in each place. Circle how many in all.",
@@ -105,7 +105,7 @@ L["guide"] = {
 <div class="dnm"><b>Gate:</b> if a child cannot say “6 and 4 make 10” on a ten frame, go back to bonds to 10 in 2 parts before 3 parts.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of them (point to one place)</li><li><b>in all</b> = all of them (sweep all 3 places)</li><li><b>none</b> = not any: 0</li></ul>
 <h4>Teacher words</h4><ul><li>“What do you see? How do you see it?”</li><li>“How many here? How many there? And there?”</li><li>“Is it still 10? How do you know?”</li></ul>
-<h4>Resources</h4><p>10 toy ducks and a small-world pond with a log and grass, beans or counters in 3 colors, ten frames or egg boxes, dice-pattern stickers on toy train carriages.</p>""",
+<h4>Resources</h4><p>10 toy ducks and a small-world pond with a log and grass, beans or counters in 3 colors, ten frames or egg boxes, dice-pattern stickers on toy train train cars.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Recap: 6 and 4 make 10.</li><li>Ducks 4, 5 and 1: say the stem.</li><li>Move the ducks: 2, 5 and 3, still 10.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts only 2 places:</b> “And here? Count all 3 parts.”</li></ul>""",
     "We Do": """<h4>Whole-class activities</h4><p>Ducks 3, 3 and 4; ducks 0, 8 and 2 (a part of 0); beans in 3 colors on a ten frame; the dice-sticker train.</p>
@@ -177,10 +177,10 @@ for p, g in zip(L["wedo"], [
         student="“5 red, 3 yellow and 2 blue. 10 in all.”",
         ell="Name the colors: red, yellow, blue.", tier2="Fill the gaps with real blue counters.",
         watch="Counting all the boxes again (10). Response: “10 is the whole. The blue part is only the empty boxes.”"),
-    _gd(intro="In this problem we find the dots for the last carriage.",
-        steps=["Count carriage 1: 4.", "Count carriage 2: 3.", "Count on to 10: 8, 9, 10.", "3 dots on the last carriage."],
+    _gd(intro="In this problem we find the dots for the last train car.",
+        steps=["Count train car 1: 4.", "Count train car 2: 3.", "Count on to 10: 8, 9, 10.", "3 dots on the last train car."],
         tools=[{"k": "tenframe", "count": 7}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 7}],
-        point="4 and 3 dots are 7. 3 more make 10, so the last carriage needs 3.", say="“We have 7 dots. How many more to make 10? How do you know?”",
+        point="4 and 3 dots are 7. 3 more make 10, so the last train car needs 3.", say="“We have 7 dots. How many more to make 10? How do you know?”",
         student="“4, 3 and 3 make 10.”",
         ell="Count on with fingers: 8, 9, 10.", tier2="Put counters on each dot, then add counters to 10.",
         watch="Starting again from 1 and losing count. Response: “We know there are 7. Start at 7: 8, 9, 10. 3 more.”"),
@@ -279,7 +279,7 @@ _add26(L, {
                         ["Fill a ten frame: 8 yellow, 2 blue. No red.", "It is full: 10."], "“None on the log is 0. 0, 8 and 2: still 10.”", [PW3(0, 8, 2), TF(10)])),
         (None, None, _S(["Put 5 red and 3 yellow counters on a ten frame.", "Fill the empty boxes with blue: 2.", "Count all: 10."],
                         ["Point to each empty box: 2.", "Color them blue."], "“The empty boxes are the blue part: 2.”", [TF(8), PW3(5, 3, "?", answer=2)])),
-        (None, None, _S(["Make carriage 1 with 4 counters and carriage 2 with 3.", "Count on to 10 with new counters: 8, 9, 10.", "The new counters go on carriage 3: 3."],
+        (None, None, _S(["Make train car 1 with 4 counters and train car 2 with 3.", "Count on to 10 with new counters: 8, 9, 10.", "The new counters go on train car 3: 3."],
                         ["Point to 7 on a number track.", "Step on to 10: 3 steps."], "“4 and 3 is 7. 3 more make 10.”", [NT(7), PW3(4, 3, "?", answer=3)])),
     ],
     "youdo": [
@@ -298,9 +298,9 @@ _add26(L, {
 
 L["warm4_guides"] = [
     _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 4."],
-          point="We see 4 dots like a dice: one in each corner.", ell="Frame: “There are 4 dots.”", tier2="Put a counter on each dot.",
+          point="We see 4 dots like a die: one in each corner.", ell="Frame: “There are 4 dots.”", tier2="Put a counter on each dot.",
           watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 4}],
-          support=_S(["Put 4 counters on the dots.", "Move each one as you count: 1 to 4."], ["Draw the 4 dots.", "Tick each one as you count."],
+          support=_S(["Put 4 counters on the dots.", "Move each one as you count: 1 to 4."], ["Draw the 4 dots.", "Check off each one as you count."],
                      "“The last number tells how many: 4.”", [{"k": "dotcards", "n": 4}, {"k": "fingers", "n": 4}])),
     _gd26(intro="In this box we find the cat under the table.", steps=["Look at each picture.", "Find the cat below the table top.", "Circle picture 2."],
           point="Under means below something: the table top is over the cat.", ell="Frame: “The cat is under the table.” Point down for “under”.",

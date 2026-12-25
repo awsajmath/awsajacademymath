@@ -24,10 +24,10 @@ U = dict(
         dict(id="S8", name="Halfway rounds up (the 5 rule)", steps=["Round to the nearest 10"], ccss="3.NBT.A.1", type="write rounded number"),
         dict(id="S9", name="Explain rounding", steps=["Round to the nearest 100"], ccss="3.NBT.A.1", type="written explanation"),
     ],
-    not_tested=[("Thousands; represent, partition, compare and order numbers to 10,000; 1,000 more or less", "4.NBT.A.2 (Grade 4)"),
+    not_tested=[("Thousands; represent, break apart, compare and order numbers to 10,000; 1,000 more or less", "4.NBT.A.2 (Grade 4)"),
                 ("Round to the nearest 1,000", "4.NBT.A.3 (Grade 4)"), ("Roman numerals", "not in CCSS"),
                 ("Negative numbers", "6.NS.C.5-7 (Grade 6)"),
-                ("Represent, partition and number line to 1,000", "2.NBT (Grade 2): in the Ready part")],
+                ("Represent, break apart and number line to 1,000", "2.NBT (Grade 2): in the Ready part")],
 )
 
 RL = lambda lo, hi, v: round_line(lo, hi, v, fs=26)

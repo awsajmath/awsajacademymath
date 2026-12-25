@@ -198,7 +198,7 @@ def _ones(a, op, b):
 def _hops(start, d, n):
     end = start + d * n
     return dict(concrete=[f"Put a counter on {start} on a 0 to 20 number track.", f"Move it {n} times {'on' if d > 0 else 'back'}. Count each move.", f"Read where it stops: {end}."],
-                visual=[f"Draw {n} jumps {'forwards' if d > 0 else 'back'} from {start}.", "Tick a tally mark for each jump.", f"Write where you end: {end}."],
+                visual=[f"Draw {n} jumps {'forward' if d > 0 else 'back'} from {start}.", "Check a tally mark for each jump.", f"Write where you end: {end}."],
                 say="“Count the jumps, not the numbers. The start is not a jump.”",
                 tools=[NL_T(0, 20, 1, jumps=[[start + i * d, start + (i + 1) * d, ("+1" if d > 0 else "−1")] for i in range(n)], marks=[start]),
                        NT_T(0, 20, marker=start)])

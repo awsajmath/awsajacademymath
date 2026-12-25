@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Interpret pictograms (2, 5 and 10)",
+  "subtitle": "Interpret picture graphs (2, 5 and 10)",
   "grade": "G1",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"Find how many children chose cheese.\" Point to the picture.",
    "ccss": "1.MD.C.4, 2.MD.D.10",
    "source_lesson": {
-    "title": "Interpret pictograms (2, 5 and 10)",
+    "title": "Interpret picture graphs (2, 5 and 10)",
     "url": "lessons/g1-interpret-pictograms-2-5-and-10/",
     "problem": "Exit 1"
    },
@@ -51,7 +51,7 @@
    "read_aloud": "Say: \"Find how many more chose tuna than cheese.\" Point to the picture.",
    "ccss": "1.MD.C.4, 2.MD.D.10",
    "source_lesson": {
-    "title": "Interpret pictograms (2, 5 and 10)",
+    "title": "Interpret picture graphs (2, 5 and 10)",
     "url": "lessons/g1-interpret-pictograms-2-5-and-10/",
     "problem": "Exit 2"
    },

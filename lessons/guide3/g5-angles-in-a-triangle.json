@@ -33,7 +33,7 @@
    "say": "Today we find a missing angle in a triangle because the angles add to 180°.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to find vertically opposite angles and give the reason.",
+    "right": "We learned to find vertical angles and give the reason.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "Why is a = 55° on the straight line?",
    "look_for": {
     "right": "5: 139 · 6: 41 · 7: 55°",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is x?",
    "look_for": {
     "right": "x = 85°",

@@ -2,7 +2,7 @@
 Sources: WRM Reception Autumn Block 2 Step 4: the teaching slides ("What pattern do you see?" fabric photos: "This is a
 spotty / flower / stripy / check / star pattern."; display a range of patterns and talk about them), the step page (key
 questions, sentence stems, adult-led activities: pattern books, action patterns jump, clap; hands up, hands down; In and
-Out the Dusty Bluebells; a Bear Hunt journey) and its Guide D teaching guide. All pictures are redrawn as plain
+Out the Dusty Bluebells; a Bear Hunt trip) and its Guide D teaching guide. All pictures are redrawn as plain
 fabric squares and T-shirts."""
 from lessons import _gd
 from defs._pk_b1 import (one, choose, frame, side, stack, row, match, swatch, scarf, _w, V, RED, BLU, YEL, GRN)
@@ -295,7 +295,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 2."],
           point="The last number we say tells how many: 2.", ell="Frame: “There are 2 dots.”", tier2="Put a counter on each dot as you count.",
           watch="Saying 1, 2, 3. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 2}],
-          support=_S(["Put a counter on each dot.", "Move each one off as you count: 1, 2."], ["Draw the 2 dots.", "Tick each dot as you count."],
+          support=_S(["Put a counter on each dot.", "Move each one off as you count: 1, 2."], ["Draw the 2 dots.", "Check off each dot as you count."],
                      "“The last number tells how many: 2.”", [{"k": "dotcards", "n": 2}, {"k": "fingers", "n": 2}])),
     _gd26(intro="In this box we find the one that is the same.", steps=["Look at the sock at the top.", "Look at each picture below.", "Circle the sock."],
           point="The same means it matches: a sock and a sock.", ell="Frame: “This is the same. It is a sock.”", tier2="Match real socks.",

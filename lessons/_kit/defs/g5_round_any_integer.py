@@ -163,7 +163,7 @@ attach(L, {
           "Frame: “512,300 rounds to 500,000.”", "Line 400,000 to 600,000.", "Circling 550,000. Response: “Halfway rounds up.”", tell="“Check each one.”", tools=[NL(400000, 600000, 50000)]),
         N("In this problem we find missing digits.", "★★★ 14,_00 rounds to 14,000 when the hundreds are 0 to 4.", ["Multiples: 14,000 and 15,000.", "Midpoint 14,500.", "Digits 0 to 4."],
           "Frame: “The hundreds digit must be less than 5.”", "Number line.", "Including 5. Response: “14,500 is halfway: it rounds up.”", tell="“Find every digit.”",
-          reveals="Reasons backwards from a rounded value. Skip if overloaded.", tools=[NL(14000, 15000, 100)]),
+          reveals="Reasons backward from a rounded value. Skip if overloaded.", tools=[NL(14000, 15000, 100)]),
         N("In this problem we find the greatest number.", "★★★ 75,000 rounds up to 80,000, so the greatest is 74,999.", ["Midpoint of 70,000 and 80,000: 75,000.", "75,000 rounds up.", "So 74,999."],
           "Frame: “74,999 is just before the midpoint.”", "Number line.", "Writing 75,000. Response: “Halfway rounds up.”", tell="“Think about the midpoint.”",
           reveals="Uses the halfway rule. Skip if overloaded.", tools=[NL(70000, 80000, 1000)]),

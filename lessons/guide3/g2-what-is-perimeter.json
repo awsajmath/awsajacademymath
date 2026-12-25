@@ -17,7 +17,7 @@
   {"n": 15, "say": "Add all 3 sides.", "ask": "What is 4 + 3 + 5?", "look_for": {"right": "12 cm (4 + 3 + 5)", "mistake": "Writes 7 cm: adds only 2 sides."}},
   {"n": 16, "say": "A rectangle has 2 long sides and 2 short sides.", "ask": "How far does Sara walk?", "look_for": {"right": "6 + 4 + 6 + 4 = 20 m", "mistake": "Writes 10 m: adds 6 + 4 only."}},
   {"n": 17, "say": "Let's check your You Do answers.", "ask": "How far does Sara walk in problem 3?", "look_for": {"right": "1: 12 cm · 2: 12 cm · 3: 20 m", "mistake": "Writes 10 m for problem 3: adds 6 + 4 only."}},
-  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is the perimeter?", "look_for": {"right": "16 cm (4 + 4 + 4 + 4)", "mistake": "Writes 8 cm: adds 2 sides."}},
+  {"n": 18, "say": "Work alone, then check how you feel.", "ask": "What is the perimeter?", "look_for": {"right": "16 cm (4 + 4 + 4 + 4)", "mistake": "Writes 8 cm: adds 2 sides."}},
   {"n": 19, "say": "Count the edge, not the squares.", "ask": "What is the perimeter?", "look_for": {"right": "8 cm", "mistake": "Writes 4: counts the squares."}},
   {"n": 20, "say": "Look for a gap in each shape.", "ask": "Which shape is closed?", "look_for": {"right": "B", "mistake": "Circles A: misses the gap."}},
   {"n": 21, "say": "Count the sides on the edge.", "ask": "What is the perimeter?", "look_for": {"right": "12 cm (4 + 2 + 4 + 2)", "mistake": "Writes 8: counts the squares."}},

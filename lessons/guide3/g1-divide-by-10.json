@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "Which is smaller, 38 or 83?", "look_for": {"right": "1: 15 · 2: 30 · 3: 38 · 4: 20, 25", "mistake": "Box 4: writes 16, 17, counting in 1s."}},
   {"n": 4, "say": "Today we divide by 10 to find how many groups of 10.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to divide by 5.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about 10s.", "ask": "What is 4 × 10?", "look_for": {"right": "5: 40 · 6: 30 · 7: 6", "mistake": "5: circles 410, writing 4 and 10 side by side."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "How many tens are in 60?", "look_for": {"right": "5: 40 · 6: 30 · 7: 6", "mistake": "6: writes 21 after 20."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "How many tens are in 60?", "look_for": {"right": "5: 40 · 6: 30 · 7: 6", "mistake": "6: writes 21 after 20."}},
   {"n": 7, "say": "Count the groups of 10.", "ask": "How many groups of 10 are in 40?", "look_for": {"right": "4 groups. 40 ÷ 10 = 4.", "mistake": "Says 10, the size of each group."}},
   {"n": 8, "say": "Let's put 10 candies in each jar and count the jars.", "ask": "How many jars are there?", "look_for": {"right": "4 groups of 10 · 40 ÷ 10 = 4 jars", "mistake": "Writes 10, the number in each jar."}},
   {"n": 9, "say": "Give one to each plate, again and again.", "ask": "How many are on each plate?", "look_for": {"right": "3 on each plate · 30 ÷ 10 = 3", "mistake": "Writes 10, the number of plates."}},

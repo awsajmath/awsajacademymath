@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the size and direction of the turn?",
    "look_for": {
     "right": "5: quarter turn clockwise · 6: 180 · 7: C",

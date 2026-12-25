@@ -1,7 +1,7 @@
 """Kindergarten · Sort 3D shapes (support-block lesson).
 Sources: WRM Y1 Autumn Block 3 (Shape) Step 2 "Sort 3-D shapes": teaching slides, worksheet, TA pre-teach, answers,
 true or false, and its Guide D teaching guide (Curriculum Hub). Solids are redrawn with defs/_g1_shapes.solid():
-cube, cuboid, cylinder, cone, sphere and square-based pyramid. Sorting by name, by flat faces or a curved surface,
+cube, rectangular prism, cylinder, cone, sphere and square-based pyramid. Sorting by name, by flat faces or a curved surface,
 and by roll or stack."""
 from lessons import yes_no, _gd
 from defs._cc_b1 import w4, big, choices, vis, fr, row
@@ -54,17 +54,17 @@ L = dict(
     ),
     ido=[
         dict(wide=True, prompt="Circle the odd one out.", svg=row3([("cuboid", "blue"), ("cuboid", "blue"), ("cylinder", "blue"), ("cuboid", "blue")], size=96), a="C, the cylinder. It has a curved surface.",
-             notes="SAY: “3 are cuboids. They have only flat faces.” Touch the cylinder: “This one has a curved surface. It is the odd one out.” ASK: “Can color help us? No, they are all blue.”"),
+             notes="SAY: “3 are rectangular prisms. They have only flat faces.” Touch the cylinder: “This one has a curved surface. It is the odd one out.” ASK: “Can color help us? No, they are all blue.”"),
         dict(wide=True, prompt="Sort the shapes. " + LET, svg=sortq([("cube", "yellow"), ("sphere", "red"), ("pyramid", "orange"), ("cylinder", "purple")], [FLAT, CURVED]),
              a=f"{FLAT}: A, C · {CURVED}: B, D",
              notes="DO: Run a finger over each shape. SAY: “Flat or curved?” Write the letter in the hoop that matches. SAY: “The sphere goes here because it has a curved surface.”"),
     ],
     wedo=[
-        dict(prompt="Which shapes roll? Tick them.", svg=row3([("sphere", "green"), ("cube", "blue"), ("cylinder", "orange"), ("pyramid", "purple")], per=2, size=88, box=True, ticks=True),
+        dict(prompt="Which shapes roll? Check them off.", svg=row3([("sphere", "green"), ("cube", "blue"), ("cylinder", "orange"), ("pyramid", "purple")], per=2, size=88, box=True, ticks=True),
              a="A (sphere) and C (cylinder)",
              notes="Roll real shapes on the table. ASK: “Did it roll? Why?” SAY: “It rolls because it has a curved surface.”"),
-        dict(prompt="Which shapes stack? Tick them.", svg=row3([("cube", "yellow"), ("sphere", "red"), ("cuboid", "teal"), ("cone", "green")], per=2, size=88, box=True, ticks=True),
-             a="A (cube) and C (cuboid)",
+        dict(prompt="Which shapes stack? Check them off.", svg=row3([("cube", "yellow"), ("sphere", "red"), ("cuboid", "teal"), ("cone", "green")], per=2, size=88, box=True, ticks=True),
+             a="A (cube) and C (rectangular prism)",
              notes="Build a tower with real shapes. ASK: “Can I put one on top? Does it stay?” SAY: “Flat faces stack. The sphere rolls off.”"),
         dict(prompt="How are the shapes sorted? Circle.",
              svg=hoops3([[("sphere", "red"), ("sphere", "blue", 0.75), ("sphere", "yellow", 0.9)], [("cylinder", "green"), ("cylinder", "red", 0.8), ("cylinder", "blue", 0.9)]],
@@ -79,10 +79,10 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Circle the odd one out.", svg=row3([("cylinder", "teal"), ("cylinder", "teal"), ("cone", "teal"), ("cylinder", "teal")], per=2, size=84), a="C, the cone"),
         dict(stars=1, prompt="Circle the odd one out.", svg=row3([("sphere", "red"), ("cube", "red"), ("sphere", "red"), ("sphere", "red")], per=2, size=84), a="B, the cube"),
-        dict(stars=1, prompt="Which shapes roll? Tick them.", svg=row3([("cuboid", "blue"), ("sphere", "yellow"), ("pyramid", "green"), ("cylinder", "pink")], per=2, size=84, box=True, ticks=True),
+        dict(stars=1, prompt="Which shapes roll? Check them off.", svg=row3([("cuboid", "blue"), ("sphere", "yellow"), ("pyramid", "green"), ("cylinder", "pink")], per=2, size=84, box=True, ticks=True),
              a="B (sphere) and D (cylinder)"),
-        dict(stars=2, prompt="Which shapes stack? Tick them.", svg=row3([("sphere", "orange"), ("cube", "green"), ("cone", "purple"), ("cuboid", "red")], per=2, size=74, box=True, ticks=True),
-             a="B (cube) and D (cuboid)"),
+        dict(stars=2, prompt="Which shapes stack? Check them off.", svg=row3([("sphere", "orange"), ("cube", "green"), ("cone", "purple"), ("cuboid", "red")], per=2, size=74, box=True, ticks=True),
+             a="B (cube) and D (rectangular prism)"),
         dict(stars=2, wide=True, prompt="Sort the shapes. " + LET,
              svg=sortq([("cylinder", "blue"), ("sphere", "green"), ("cylinder", "orange"), ("sphere", "yellow"), ("sphere", "purple"), ("cylinder", "red")], ["cylinders", "spheres"], size=76, per=3),
              a="cylinders: A, C, F · spheres: B, D, E"),
@@ -119,14 +119,14 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>sort</b> = put things that are the same in a group</li><li><b>flat face</b> = a flat surface; it does not roll</li><li><b>curved surface</b> = a round surface; it can roll</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the same in this group?”</li><li>“Flat face or curved surface? Show me.”</li><li>“Which one is the odd one out? Why?”</li><li>“Can you sort them a different way?”</li></ul>
 <h4>Routine</h4><p>Feel it, name it, choose the group, say the rule. Choral, partner, alone.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Odd one out: 3 cuboids and a cylinder (all one color, so color cannot help).</li><li>Sort 4 shapes into flat faces and curved surface; say why for each.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Odd one out: 3 rectangular prisms and a cylinder (all one color, so color cannot help).</li><li>Sort 4 shapes into flat faces and curved surface; say why for each.</li></ol>
 <h4>Watch for</h4><ul><li><b>Sorts by color:</b> “Color is one way. Now feel it: flat or curved?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A pulls a shape from a feely bag and says “flat” or “curved”. B puts it in the hoop and says the stem. Swap.</p>
 <h4>Watch for</h4><ul><li><b>A cone counted as stacking:</b> “Put one on top. Does it stay?”</li><li><b>No clear rule:</b> “Choose your rule first. What is the same?”</li></ul>""",
-    "You Do": """<h4>Independent work</h4><p>Real solids on every table: cube, cuboid, cylinder, cone, sphere, pyramid. Check every student's first ★ problem within 2 minutes. Read each question aloud.</p>
+    "You Do": """<h4>Independent work</h4><p>Real solids on every table: cube, rectangular prism, cylinder, cone, sphere, pyramid. Check every student's first ★ problem within 2 minutes. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: odd one out and sorting by name. Leave “sort a new way” until sorting by one rule is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Cube, cube, cube, cylinder: the cylinder, it has a curved surface. Shows: finds the odd one out by a property.</li><li>Spheres A, C; cylinders B, D. Shows: sorts by name.</li></ul>
-<h4>Show call</h4><p>Show two hoops: sphere, cone and cylinder; cube and pyramid. “What is my rule? Where does this cuboid go?” (Only flat faces.)</p>""",
+<h4>Show call</h4><p>Show two hoops: sphere, cone and cylinder; cube and pyramid. “What is my rule? Where does this rectangular prism go?” (Only flat faces.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The ___ goes in this group because it has ___.” “The ___ is the odd one out because ___.”</p><h4>Support</h4><p>Real solids, two hoops, a feely bag.</p>""",
 }
@@ -153,22 +153,22 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: sort, flat face and
                        student="“The ___ goes in this group because it has ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: put real solids in two hoops. Feel, name, choose the group, say the rule.")
 for p, g in zip(L["ido"], [
-    _gd(intro="In this problem we find the odd one out.", steps=["Name each shape: cuboid, cuboid, cylinder, cuboid.", "Feel: flat or curved?", "The cylinder has a curved surface.", "Circle C."],
+    _gd(intro="In this problem we find the odd one out.", steps=["Name each shape: rectangular prism, rectangular prism, cylinder, rectangular prism.", "Feel: flat or curved?", "The cylinder has a curved surface.", "Circle C."],
         tools=SH3("cuboid", "cylinder"), point="Odd one out: it does not match the rule.", say="“Which one does not match? Why?”",
         student="“The cylinder is the odd one out because it has a curved surface.”", ell="Point first, then say the stem.",
-        tier2="Real cuboids and a can on the table.", watch="Choosing by color or size. Response: “They are all blue. Feel it: flat or curved?”"),
+        tier2="Real rectangular prisms and a can on the table.", watch="Choosing by color or size. Response: “They are all blue. Feel it: flat or curved?”"),
     _gd(intro="In this problem we sort by flat faces or a curved surface.", steps=["Look at shape A, the cube.", "Flat faces: write A in that hoop.", "Do B, C and D the same way.", "Say why for each one."],
         tools=SH3("cube", "sphere", "square pyramid", "cylinder"), point="Sort by one rule: curved surface or only flat faces.", say="“Flat or curved? Which hoop?”",
         student="“The sphere goes in this group because it has a curved surface.”", ell="Point to the hoop label as you read it.",
         tier2="Real solids into real hoops before the letters.", watch="Putting the cylinder with flat faces (it has flat faces too). Response: “Does it have a curved surface? Then it goes here.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we find the shapes that roll.", steps=["Roll each real shape.", "The sphere rolls. Tick A.", "The cylinder rolls. Tick C.", "The cube and pyramid do not roll."],
+    _gd(intro="In this problem we find the shapes that roll.", steps=["Roll each real shape.", "The sphere rolls. Check A.", "The cylinder rolls. Check C.", "The cube and pyramid do not roll."],
         tools=SH3("sphere", "cube", "cylinder", "square pyramid"), point="A curved surface can roll.", say="“Did it roll? Why?”", student="“It rolls because it has a curved surface.”",
-        ell="Act it out: roll your hands.", tier2="Roll real shapes on a tray.", watch="Ticking the cube. Response: “Push it. Does it roll or slide?”"),
-    _gd(intro="In this problem we find the shapes that stack.", steps=["Try to put one shape on another.", "The cube stacks. Tick A.", "The cuboid stacks. Tick C.", "The sphere and cone do not."],
+        ell="Act it out: roll your hands.", tier2="Roll real shapes on a tray.", watch="Checking off the cube. Response: “Push it. Does it roll or slide?”"),
+    _gd(intro="In this problem we find the shapes that stack.", steps=["Try to put one shape on another.", "The cube stacks. Check A.", "The rectangular prism stacks. Check C.", "The sphere and cone do not."],
         tools=SH3("cube", "sphere", "cuboid", "cone"), point="Flat faces stack.", say="“Does it stay on top?”", student="“It stacks because it has flat faces.”",
-        ell="Teach “stack” with blocks: one on top.", tier2="Build a real tower.", watch="Ticking the cone. Response: “Put one on top of the cone. Does it stay?”"),
+        ell="Teach “stack” with blocks: one on top.", tier2="Build a real tower.", watch="Checking off the cone. Response: “Put one on top of the cone. Does it stay?”"),
     _gd(intro="In this problem we find the rule.", steps=["Look at one hoop.", "Say the names: sphere, sphere, sphere.", "The colors are mixed.", "Circle “by name”."],
         tools=SH3("sphere", "cylinder"), point="Find the rule: what is the same in each hoop?", say="“What is the same in this hoop?”", student="“They are sorted by name.”",
         ell="Frame: “These are all ___.”", tier2="Forced choice: name or color?", watch="Circling color. Response: “Is this hoop all one color? No. What is the same?”"),
@@ -183,11 +183,11 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find the odd one out.", steps=["Name each shape.", "3 are spheres.", "Circle B, the cube."], tools=SH3("sphere", "cube"),
         point="★ Odd one out: flat faces among curved.", tell="“Same color. Look at the shape.”", ell="Frame: “The cube is the odd one out because it has flat faces.”",
         tier2="Feel a real cube and a ball.", watch="No answer because the colors match. Response: “Color cannot help. Feel it.”"),
-    _gd(intro="In this problem we find the shapes that roll.", steps=["Look for a curved surface.", "Tick B, the sphere.", "Tick D, the cylinder."], tools=SH3("cuboid", "sphere", "square pyramid", "cylinder"),
-        point="★ Roll: a curved surface.", tell="“A curved surface can roll.”", ell="Act out roll.", tier2="Roll real shapes.", watch="Ticking the pyramid. Response: “Is it curved? Push it.”"),
-    _gd(intro="In this problem we find the shapes that stack.", steps=["Look for flat faces top and bottom.", "Tick B, the cube.", "Tick D, the cuboid."], tools=SH3("sphere", "cube", "cone", "cuboid"),
+    _gd(intro="In this problem we find the shapes that roll.", steps=["Look for a curved surface.", "Check B, the sphere.", "Check D, the cylinder."], tools=SH3("cuboid", "sphere", "square pyramid", "cylinder"),
+        point="★ Roll: a curved surface.", tell="“A curved surface can roll.”", ell="Act out roll.", tier2="Roll real shapes.", watch="Checking off the pyramid. Response: “Is it curved? Push it.”"),
+    _gd(intro="In this problem we find the shapes that stack.", steps=["Look for flat faces top and bottom.", "Check B, the cube.", "Check D, the rectangular prism."], tools=SH3("sphere", "cube", "cone", "cuboid"),
         point="★★ Stack: flat faces.", tell="“Can another shape sit on top?”", ell="Frame: “It stacks because it has flat faces.”",
-        tier2="Build with real blocks.", watch="Ticking the cone. Response: “Nothing stays on the point.”"),
+        tier2="Build with real blocks.", watch="Checking off the cone. Response: “Nothing stays on the point.”"),
     _gd(intro="In this problem we sort cylinders and spheres.", steps=["Say the name of shape A.", "Write A in its hoop.", "Do every letter.", "Check: 3 in each hoop."], tools=SH3("cylinder", "sphere"),
         point="★★ Sort by name.", tell="“Cross off each shape when you sort it.”", ell="Read the hoop labels together.",
         tier2="Cover the row; show one shape at a time.", watch="Sorting by color. Response: “Read the label: cylinders.”"),
@@ -222,7 +222,7 @@ def _odd(many, one, n=3):
 def _roll(shapes, yes, verb="roll"):
     return dict(concrete=[f"Put real {', '.join(shapes)} on a tray.", f"Try to {verb} each one." if verb == "roll" else "Try to put a cube on top of each one.",
                           f"These {verb}: {' and '.join(yes)}."],
-                visual=["Look at each shape: curved surface or flat faces?", f"Tick the ones that {verb}: {' and '.join(yes)}."],
+                visual=["Look at each shape: curved surface or flat faces?", f"Check the ones that {verb}: {' and '.join(yes)}."],
                 say=("“It rolls because it has a curved surface.”" if verb == "roll" else "“It stacks because it has flat faces top and bottom.”"),
                 tools=[SOL(*shapes)])
 
@@ -251,7 +251,7 @@ _SUP = {
     "youdo": [_odd("cylinder", "cone"), _odd("sphere", "cube"), _roll(["cuboid", "sphere", "square pyramid", "cylinder"], ["sphere", "cylinder"]),
               _roll(["sphere", "cube", "cone", "cuboid"], ["cube", "cuboid"], "stack"),
               _sort(("cylinders: A, C, F", "spheres: B, D, E"), "cylinders and spheres"),
-              dict(concrete=["Make 2 hoops: sphere, cylinder, cone in one; cube, cuboid, pyramid in the other.", "Feel each one: the first hoop all have a curved surface."],
+              dict(concrete=["Make 2 hoops: sphere, cylinder, cone in one; cube, rectangular prism, pyramid in the other.", "Feel each one: the first hoop all have a curved surface."],
                    visual=["Ring the curved part of each shape in hoop 1.", "Hoop 2 has only flat faces."], say="“The colors are mixed. The rule is curved or flat.”",
                    tools=[SOL("sphere", "cylinder", "cone", "cube", "cuboid", "square pyramid")]),
               dict(concrete=["Roll a real can: it rolls.", "Stand it up. Put a block on top: it stays.", "So it can roll and stack."], visual=["Ring the round side: it rolls.", "Ring the flat top: it stacks."],
@@ -283,9 +283,9 @@ L["warm4_guides"] = [
         support=dict(concrete=["Build towers of 7 and 9 cubes.", "Stand them side by side: 9 is taller."], visual=["Draw 7 dots and 9 dots in rows.", "Match them: 9 has 2 left over."],
                      say="“9 has more. 9 is bigger than 7.”", tools=[{"k": "compare", "a": 7, "b": 9}, {"k": "numbertrack", "from": 1, "to": 10}])),
     _gd(intro="In this box we find the cube.", steps=["Name each shape.", "A cube has 6 square faces.", "Circle B."],
-        point="A cube has only flat faces, all squares.", ell="Frame: “This is a cube.”", tier2="Hold a real cube and a cuboid.",
-        watch="Circling the cuboid. Say: “Are all the faces squares?”", tools=[SOL("cuboid", "cube", "cylinder")],
-        support=dict(concrete=["Give a real cuboid, cube and can.", "Feel each face of the cube: all squares, all the same."], visual=["Look at the faces you can see.", "All squares: the cube, B."],
+        point="A cube has only flat faces, all squares.", ell="Frame: “This is a cube.”", tier2="Hold a real cube and a rectangular prism.",
+        watch="Circling the rectangular prism. Say: “Are all the faces squares?”", tools=[SOL("cuboid", "cube", "cylinder")],
+        support=dict(concrete=["Give a real rectangular prism, cube and can.", "Feel each face of the cube: all squares, all the same."], visual=["Look at the faces you can see.", "All squares: the cube, B."],
                      say="“A cube has square faces, all the same size.”", tools=[{"k": "shapes3d", "shapes": ["cuboid", "cube", "cylinder"], "show": ["faces"]}])),
 ]
 
@@ -374,12 +374,12 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the one that is a different color.', at=3, correct_when='Points to C', tool={'k': 'objects', 'items': [{'kind': 'ball', 'n': 3, 'color': 'red'}, {'kind': 'ball', 'n': 1, 'color': 'blue'}]}),
     ],
     "ido": [
-        dict(mode='point', prompt='Point to the odd one out.', at=3, correct_when='Points to C, the cylinder. It has a curved surface.', tool={'k': 'sorter', 'items': ['cuboid', 'cuboid', 'cylinder', 'cuboid'], 'groups': ['cuboids', 'odd one out']}),
+        dict(mode='point', prompt='Point to the odd one out.', at=3, correct_when='Points to C, the cylinder. It has a curved surface.', tool={'k': 'sorter', 'items': ['cuboid', 'cuboid', 'cylinder', 'cuboid'], 'groups': ['rectangular prisms', 'odd one out']}),
         dict(mode='sort', prompt='Move each one to its group.', groups={'flat faces': ['A', 'C'], 'curved surface': ['B', 'D']}, correct_when='Sorts them: flat faces: A, C · curved surface: B, D', tool={'k': 'sorter', 'items': ['A cube', 'B sphere', 'C pyramid', 'D cylinder'], 'groups': ['flat faces', 'curved surface']}),
     ],
     "wedo": [
         dict(mode='point', prompt='Point to the shapes that roll.', at=1, correct_when='Points to A (sphere) and C (cylinder)', tool={'k': 'sorter', 'items': ['sphere', 'cube', 'cylinder', 'square pyramid'], 'groups': ['rolls', 'does not roll']}),
-        dict(mode='point', prompt='Point to the shapes that stack.', at=1, correct_when='Points to A (cube) and C (cuboid)', tool={'k': 'sorter', 'items': ['cube', 'sphere', 'cuboid', 'cone'], 'groups': ['stacks', 'does not stack']}),
+        dict(mode='point', prompt='Point to the shapes that stack.', at=1, correct_when='Points to A (cube) and C (rectangular prism)', tool={'k': 'sorter', 'items': ['cube', 'sphere', 'cuboid', 'cone'], 'groups': ['stacks', 'does not stack']}),
         dict(mode='say', prompt='Tell me: how are the shapes sorted?', frame='by name: spheres and ___.', correct_when='Says it (or points while the adult says it): by name: spheres and cylinders', tool={'k': 'sorter', 'items': ['red sphere', 'blue sphere', 'green sphere', 'red cylinder', 'blue cylinder', 'green cylinder'], 'groups': ['spheres', 'cylinders']}),
         dict(mode='point', prompt='Point to the shape in the wrong group.', correct_when='Points to the sphere in the cones hoop', tool={'k': 'sorter', 'items': ['cone', 'cone', 'sphere'], 'groups': ['cones', 'not a cone']}),
     ],
@@ -387,7 +387,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the odd one out.', at=3, correct_when='Points to C, the cone', tool={'k': 'sorter', 'items': ['cylinder', 'cylinder', 'cone', 'cylinder'], 'groups': ['cylinders', 'odd one out']}),
         dict(mode='point', prompt='Point to the odd one out.', at=2, correct_when='Points to B, the cube', tool={'k': 'sorter', 'items': ['sphere', 'sphere', 'cube', 'sphere'], 'groups': ['spheres', 'odd one out']}),
         dict(mode='point', prompt='Point to the shapes that roll.', at=2, correct_when='Points to B (sphere) and D (cylinder)', tool={'k': 'sorter', 'items': ['cuboid', 'sphere', 'square pyramid', 'cylinder'], 'groups': ['rolls', 'does not roll']}),
-        dict(mode='point', prompt='Point to the shapes that stack.', at=2, correct_when='Points to B (cube) and D (cuboid)', tool={'k': 'sorter', 'items': ['sphere', 'cube', 'cone', 'cuboid'], 'groups': ['stacks', 'does not stack']}),
+        dict(mode='point', prompt='Point to the shapes that stack.', at=2, correct_when='Points to B (cube) and D (rectangular prism)', tool={'k': 'sorter', 'items': ['sphere', 'cube', 'cone', 'cuboid'], 'groups': ['stacks', 'does not stack']}),
         dict(mode='sort', prompt='Move each one to its group.', groups={'cylinders': ['A', 'C', 'F'], 'spheres': ['B', 'D', 'E']}, correct_when='Sorts them: cylinders: A, C, F · spheres: B, D, E', tool={'k': 'sorter', 'items': ['A cylinder', 'B sphere', 'C cylinder', 'D sphere', 'E sphere', 'F cylinder'], 'groups': ['cylinders', 'spheres']}),
         dict(mode='say', prompt='Tell me: how are the shapes sorted?', frame='curved or flat: curved surface, then only flat ___.', correct_when='Says it (or points while the adult says it): curved or flat: curved surface, then only flat faces', tool={'k': 'sorter', 'items': ['sphere', 'cylinder', 'cone', 'cube', 'cuboid', 'pyramid'], 'groups': ['curved surface', 'only flat faces']}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: can it stack too?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. It has 2 flat faces, so it can stack.', tool={'k': 'shapes3d', 'shapes': ['cylinder'], 'show': ['faces']}),

@@ -130,7 +130,7 @@ finish(L, {
         N("In this problem we divide 40 by 10.", "40 is 4 tens. Dividing by 10 moves the 4 to the ones: 4.",
           ["Say 40 as 4 tens.", "4 tens ÷ 10 = 4 ones.", "Write 4."], "Frame: “40 divided by 10 is ___.”", "Use 4 ten rods: 4 groups of 10.",
           "Writing 400. Response: “Dividing makes it smaller.”", tools=[PV(40)]),
-        N("In this problem we partition 37 into tens and ones.", "37 is 3 tens and 7 ones: 30 + 7.",
+        N("In this problem we break apart 37 into tens and ones.", "37 is 3 tens and 7 ones: 30 + 7.",
           ["The whole is 37.", "One part is 30.", "The other part is 7."], "Frame: “37 is 30 and ___.”", "Build 37 with 3 rods and 7 cubes.",
           "Writing 3. Response: “30 is the tens part. What is left?”", tools=[PW(37, [30, "?"])]),
         N("In this problem we find how many tenths make 1 one.", "1 one split into 10 equal parts: each part is 1 tenth, so 10 tenths = 1.",

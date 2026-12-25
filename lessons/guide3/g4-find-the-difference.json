@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What number goes between −4 and −2?",
    "look_for": {
     "right": "5: −3 · 6: 4 · 7: 7",

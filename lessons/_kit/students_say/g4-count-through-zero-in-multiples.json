@@ -13,7 +13,7 @@
   "92a6c8dc07": "I find the *step* first. / 4 equal gaps from 0 to 20. | 20 ÷ 4 = [5]. / 0, [−5], [−10].",
   "b7a2657d15": "I *split* 5 into 2 and 3. / 2 back lands on 0. | 3 more is [−3]. / Then [−8], [−13].",
   "6d98eedaef": "*Left* of 0 is negative. / Keep the jump of 3. | 6, 3, 0, [−3], / [−6], [−9], [−12].",
-  "206ac731cf": "The numbers are *decreasing* by 2, / so I count back. | [−28], [−30], [−32]. / I circle [backwards].",
+  "206ac731cf": "The numbers are *decreasing* by 2, / so I count back. | [−28], [−30], [−32]. / I circle [backward].",
   "16915143f7": "I find the jump / between each pair, / *through 0* too. | −7, −4, −1, / 2, 5: [+3] each time. / It is [true].",
   "75e7bf5444": "*Up* 3 m every minute. / 1 jump is 1 minute. | −15, −12, −9, / −6, −3, 0. / It takes [5] minutes.",
   "80e148c3c7": "Keep the *same jump* / of 2 through 0. | 6, 4, 2, [0], / [−2], [−4], [−6].",
@@ -27,7 +27,7 @@
   "9525999743": "I count back in *5s* / from 15. | 15, [10], 5, 0, / [−5], [−10].",
   "f7eff0deaf": "2 is *2 away* from 0. / 2 back lands on 0, / then 3 more. | 2, [−3], [−8].",
   "690e6a858a": "*Left* of 0 is negative. / Keep the jump of 3. | 6, 3, 0, [−3], / [−6], [−9], [−12].",
-  "3f541631ed": "The numbers are *decreasing* by 2, / so I count back. | [−28], [−30], [−32]. / I circle [backwards].",
+  "3f541631ed": "The numbers are *decreasing* by 2, / so I count back. | [−28], [−30], [−32]. / I circle [backward].",
   "bda8a2a6eb": "The step is *6*. / The numbers go down. | 24, 18, 12, / [6], [0], [−6].",
   "bac1874f39": "The jump is *4* every time, / also through 0. | 1 − 4 = [−3]. / −3 − 4 = [−7]. / Tariq jumped only [2].",
   "4c6eccc309": "2 is *2 away* from 0. / 2 back lands on 0, / then 3 more. | 2, [−3], [−8]."

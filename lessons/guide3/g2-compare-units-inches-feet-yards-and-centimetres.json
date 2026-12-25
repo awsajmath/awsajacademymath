@@ -19,7 +19,7 @@
   {"n": 17, "say": "Start at 0 on each ruler.", "ask": "How long is the glue stick in inches?", "look_for": {"right": "3 inches · about 8 cm", "mistake": "Writes 8 inches: reads the cm ruler for inches."}},
   {"n": 18, "say": "12 inches make 1 foot.", "ask": "How long is Mariam's ribbon in feet?", "look_for": {"right": "1 foot", "mistake": "Writes 12 feet: keeps the number but changes the unit."}},
   {"n": 19, "say": "Let's check your You Do answers.", "ask": "How long is Mariam's ribbon in feet?", "look_for": {"right": "1: 2 inches · about 5 cm · 2: 6 small cubes · 3 big cubes · 3: 3 inches · about 8 cm · 4: 1 foot", "mistake": "2: writes 3 small cubes and 6 big cubes."}},
-  {"n": 20, "say": "Work alone, then tick how you feel.", "ask": "How long is the brush in inches?", "look_for": {"right": "5 inches · about 13 cm", "mistake": "Writes 13 inches: reads the cm ruler for inches."}},
+  {"n": 20, "say": "Work alone, then check how you feel.", "ask": "How long is the brush in inches?", "look_for": {"right": "5 inches · about 13 cm", "mistake": "Writes 13 inches: reads the cm ruler for inches."}},
   {"n": 21, "say": "A ruler is 1 foot long.", "ask": "How many inches make 1 foot?", "look_for": {"right": "12", "mistake": "Writes 10: thinks 1 foot is 10 inches."}},
   {"n": 22, "say": "Each foot is 12 inches.", "ask": "How many inches are 2 feet?", "look_for": {"right": "24", "mistake": "Writes 12: counts only 1 foot."}},
   {"n": 23, "say": "Think about how many feet fit in 1 yard.", "ask": "Is the number in feet bigger or smaller?", "look_for": {"right": "bigger (2 yards = 6 feet)", "mistake": "Circles smaller: thinks a smaller unit gives a smaller number."}},

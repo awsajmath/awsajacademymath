@@ -33,7 +33,7 @@
    "say": "Look at our path: today we read a line graph and find differences.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to read a timetable and find how long a trip takes.",
+    "right": "We learned to read a schedule and find how long a trip takes.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What comes next after 0, 500, 1,000?",
    "look_for": {
     "right": "5: 1,500, 2,000 · 6: 1,500 · 7: 60 cm",

@@ -19,7 +19,7 @@
   {"n": 17, "say": "Count on from 17 to 54 on the line.", "ask": "How far does Ali run?", "look_for": {"right": "17 + ? = 54 · 54 − 17 = 37 · Ali runs 37 m", "mistake": "Writes 71 m: adds 17 + 54, not finding the gap."}},
   {"n": 18, "say": "Fatima's ribbon is longer, so Yusuf's is 9 cm less.", "ask": "How long is Yusuf's ribbon?", "look_for": {"right": "47 − 9 = ? · ? = 38 cm", "mistake": "Writes 56 cm: adds 9 because of the word longer."}},
   {"n": 19, "say": "Let's check your You Do answers.", "ask": "How long is Yusuf's ribbon?", "look_for": {"right": "1: 15 − 8 = ? · ? = 7 cm · 2: 6 − 2 = ? · ? = 4 inches · 3: 17 + ? = 54 · 54 − 17 = 37 · Ali runs 37 m · 4: 47 − 9 = ? · ? = 38 cm", "mistake": "Writing 56: adding."}},
-  {"n": 20, "say": "Work alone, then tick how you feel.", "ask": "How much longer is the black ribbon?", "look_for": {"right": "64 − 29 = ? · ? = 35 cm", "mistake": "Writing 93: adding."}},
+  {"n": 20, "say": "Work alone, then check how you feel.", "ask": "How much longer is the black ribbon?", "look_for": {"right": "64 − 29 = ? · ? = 35 cm", "mistake": "Writing 93: adding."}},
   {"n": 21, "say": "Find the gap: 50 − 20.", "ask": "How much longer is the red ribbon?", "look_for": {"right": "50 − 20 = ? · ? = 30 cm", "mistake": "Writing 70: adding."}},
   {"n": 22, "say": "Find the gap: 61 − 34.", "ask": "How much longer is Noor's rope?", "look_for": {"right": "61 − 34 = ? · ? = 27 inches", "mistake": "Writing 33: taking the smaller digit each time."}},
   {"n": 23, "say": "The red rope is 56 and 17 more.", "ask": "How long is the red rope?", "look_for": {"right": "56 + 17 = ? · ? = 73 inches", "mistake": "Writing 39: subtracting."}},

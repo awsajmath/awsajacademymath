@@ -209,7 +209,7 @@ SUP = {
               SP(["Hold the paper corner: the angle is a tiny gap."], ["Compare with a 45° drawing: much smaller."], "“A tiny turn: about 10.”", [AN(10), AN(45)]),
               SP([PC, "The angle fits inside with a small gap."], ["Draw the 90° line. The gap is small."], "“Just less than 90: about 80.”", [AN(80), AN(90)]),
               SP(["Lay a paper corner and a half corner (135°).", "The angle is a bit wider."], ["Draw 135° and 180° lines. It is between."], "“Between 135 and 180: about 150.”", [AN(150), AN(135, split=90)]),
-              SP(["Hold the paper corner on A, B, C and D.", "A and C nearly match the corner."], ["Draw a 90° line on each angle.", "Tick the ones that nearly match."], "“About 90 means nearly the same as the corner.”", [AN(85), AN(95), AN(30), AN(150)]),
+              SP(["Hold the paper corner on A, B, C and D.", "A and C nearly match the corner."], ["Draw a 90° line on each angle.", "Check the ones that nearly match."], "“About 90 means nearly the same as the corner.”", [AN(85), AN(95), AN(30), AN(150)]),
               SP(["Lay 2 paper corners for a straight line.", "Lift one arm a little: about 170°."], ["Draw a straight line, then a second arm just above it.", "Mark the arc."], "“170 is a bit less than a straight line.”", [AN(170), AN(180)]),
               SP([PC, "The angle is wider than the corner: more than 90."], ["Draw the 90° line inside it.", "60° would fit inside the corner."], "“It is obtuse, so it cannot be 60.”", [AN(120), AN(60)])],
     "exit": [SP(["Lay a paper corner and a half corner (135°).", "The angle is just a bit wider."], ["Draw the 135° line. It is very close."], "“A bit more than 135: about 140.”", [AN(140), AN(135, split=90)]),

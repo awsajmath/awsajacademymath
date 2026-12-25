@@ -49,7 +49,7 @@ L = dict(
              notes="THINK ALOUD: 'X is 10, L is 50. The smaller value comes BEFORE the bigger one, so I subtract: 50 − 10 = 40. VI: the smaller comes after, so I add: 6. 40 + 6 = 46.'"),
         dict(prompt="Write 94 in Roman numerals.", svg=roman_key(),
              work=f'<p class="frame">90 = {BOX} &nbsp; 4 = {BOX}</p><p class="frame">94 = {BOX}</p>', a="90 = XC · 4 = IV · 94 = XCIV",
-             notes="SAY: 'Partition first: 94 = 90 + 4.' '90 is 10 less than 100: X before C, XC.' '4 is 1 less than 5: IV.' Write XCIV. Watch for LXXXXIIII or IC."),
+             notes="SAY: 'Break apart first: 94 = 90 + 4.' '90 is 10 less than 100: X before C, XC.' '4 is 1 less than 5: IV.' Write XCIV. Watch for LXXXXIIII or IC."),
     ],
     wedo=[
         dict(prompt="Write the value of each letter.", svg=roman_key(hide=(1, 5, 10, 50, 100)), work="", a="I = 1 · V = 5 · X = 10 · L = 50 · C = 100",
@@ -94,7 +94,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Numbers over 100, D and M. Reading IX as “one, ten”.</p>
 <h4>CCSS note</h4><p>Not in CCSS K-5. Teach as enrichment, or use the day for extra place value practice.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, money, times, shapes.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Roman numerals to XII on a clock.</li><li>4 is IV, not IIII (one before five).</li><li>Partition into tens and ones: 72 = 70 + 2.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Roman numerals to XII on a clock.</li><li>4 is IV, not IIII (one before five).</li><li>Break apart into tens and ones: 72 = 70 + 2.</li></ul>
 <div class="dnm"><b>Gate:</b> if IV and IX (subtract) are not secure, stop and rebuild them before L and C. XL and XC are the same idea one place up.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>symbol</b> = the letter</li><li><b>value</b> = what it is worth</li><li><b>represents</b> = stands for</li></ul>
 <h4>Teacher words</h4><ul><li>“What does each letter represent?”</li><li>“Is the smaller value before or after the larger one?”</li><li>“So do we add or subtract here?”</li><li>“What is the same and different from our number system?”</li></ul>
@@ -118,7 +118,7 @@ for p, g in zip(L["prereq"], [
         stuck="Gate: if IV and IX are not secure, rebuild them before L and C."),
     _gd(point="9 is IX: one before ten.", say="“One before ten is…?”", ell="Frame: “I is before X, so I subtract.”", tier2="Use the clock: IX is next to X.",
         watch="Choosing 11. Response: “XI would be 11. The I is after.”"),
-    _gd(point="Partition into tens and ones: 72 = 70 + 2.", say="“72 is 7 tens and 2 ones. 70 + ___?”", ell="Frame: “72 = ___ tens and ___ ones.”", tier2="Build 72 with tens and ones in a place value chart.",
+    _gd(point="Break apart into tens and ones: 72 = 70 + 2.", say="“72 is 7 tens and 2 ones. 70 + ___?”", ell="Frame: “72 = ___ tens and ___ ones.”", tier2="Build 72 with tens and ones in a place value chart.",
         watch="Writing 72 or 7. Response: “70 is the tens. What is left in the ones?”"),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Five symbols, I V X L C. Read left to right and add, unless a smaller value comes first, then subtract.",
@@ -130,14 +130,14 @@ for p, g in zip(L["ido"], [
         steps="1. Write the value under each letter. 2. Before or after a bigger one? 3. Add. 4. Write the number.", student="“The letter L represents 50.”",
         ell="Point to each card, then its value on the key.", tier2="Give letter cards with the value on the back.", watch="Writing 50101051. Response: “Add the values.”"),
     _gd(point="A smaller value before a bigger one: subtract. XL = 40, so XLVI = 46.", say="“X is before L, so subtract: 50 − 10 = 40.”", student="“It comes before, so I subtract.”",
-        ell="Gesture: point backwards for “before”.", tier2="Group the letters: XL | VI.", watch="Adding (XL = 60). Response: “Is the smaller value before or after?”"),
-    _gd(point="Number to numeral: partition, tens first, then ones. 94 = XC + IV.", say="“90 = XC. 4 = IV. 94 = XCIV.”", ell="Frame: “___ = ___ + ___.”",
+        ell="Gesture: point backward for “before”.", tier2="Group the letters: XL | VI.", watch="Adding (XL = 60). Response: “Is the smaller value before or after?”"),
+    _gd(point="Number to numeral: break apart, tens first, then ones. 94 = XC + IV.", say="“90 = XC. 4 = IV. 94 = XCIV.”", ell="Frame: “___ = ___ + ___.”",
         tier2="Write 90 and 4 on separate cards first.", watch="IC or LXXXXIIII. Response: “Tens then ones: 90 is XC.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Know the five values.", say="“I is 1, V is 5, X is 10, L is 50, C is 100.”", ell="Choral chant, then partners quiz each other.", tier2="Give a hand gesture for each: I one finger, V a hand.",
         watch="Mixing L and C. Response: “C for century: 100 years.”"),
-    _gd(point="Convert both ways: 59 = LIX, XCV = 95.", say="“59 = 50 + 9.”", ell="Read the words aloud together.", tier2="Partition first on a whiteboard.",
+    _gd(point="Convert both ways: 59 = LIX, XCV = 95.", say="“59 = 50 + 9.”", ell="Read the words aloud together.", tier2="Break apart first on a whiteboard.",
         watch="59 as LVIIII. Response: “9 is IX.”"),
     _gd(point="Function machine: change to a number, do the sum, change back.", say="“XLI is 41. 41 + 2 = 43.”", ell="Frame: “___ + 2 = ___.”", tier2="Write the number under the Roman numeral first.",
         watch="Writing XLI2. Response: “Make the number first.”"),
@@ -145,23 +145,23 @@ for p, g in zip(L["wedo"], [
         ell="Frame: “Maha is ___ because ___.”", tier2="Place letter cards and turn them over to show values.", watch="Thinking VI and IV are both 6. Response: “Before or after?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="Small numbers to Roman numerals.", steps="1. Partition: 23 = 20 + 3. 2. 20 = XX, 3 = III. 3. Write them together: XXIII.",
+    _gd(point="Small numbers to Roman numerals.", steps="1. Break apart: 23 = 20 + 3. 2. 20 = XX, 3 = III. 3. Write them together: XXIII.",
         tell="“Tens first, then ones.”", ell="Say the number, then the letters.", tier2="Use the key card.", watch="IIIIIII for 7. Response: “5 is V. 7 = V and II.”"),
     _gd(point="Read a numeral: XXIV = 24.", steps="1. XX = 20. 2. IV = 4 (I before V). 3. 20 + 4 = 24.", tell="“Look for a small letter before a big one.”",
         ell="Frame: “Eman lives at number ___.”", tier2="Group the cards: XX | IV.", watch="Answering 26. Response: “I is before V, so subtract.”"),
     _gd(point="Read numerals by adding values.", steps="1. Write the value under each letter. 2. All after? Add. 3. Write the number.", tell="“Values that go down: add them.”",
         ell="Point to each letter and say its value.", tier2="Cover all but one letter at a time.", watch="Reading LXXI as 61 (missing an X). Response: “Count the X's: 2.”"),
-    _gd(point="★★ Number to numeral, including 40s.", steps="1. Partition. 2. Write the tens: 50 = L, 70 = LXX, 40 = XL. 3. Write the ones. 4. Join.",
-        tell="“40 is 10 less than 50: XL.”", ell="Frame: “___ = ___ and ___.”", tier2="Partition on the whiteboard first.", watch="XXXXI for 41. Response: “Never 4 of the same letter.”"),
+    _gd(point="★★ Number to numeral, including 40s.", steps="1. Break apart. 2. Write the tens: 50 = L, 70 = LXX, 40 = XL. 3. Write the ones. 4. Join.",
+        tell="“40 is 10 less than 50: XL.”", ell="Frame: “___ = ___ and ___.”", tier2="Break apart on the whiteboard first.", watch="XXXXI for 41. Response: “Never 4 of the same letter.”"),
     _gd(point="★★ Machines: +10 adds an X, −1 changes the ones.", steps="1. Change to a number. 2. Do the sum. 3. Change back to Roman numerals.",
         tell="“LXXV − 1 is 74. 4 is IV.”", ell="Read each machine aloud.", tier2="Write the number above each Roman numeral.", watch="LXXVI for LXXV − 1. Response: “Minus means less.”"),
     _gd(point="★★ The same number three ways.", steps="1. Read the number you are given. 2. Write it in words. 3. Write it in Roman numerals.", tell="“All three boxes in a row show the same number.”",
         ell="Read the words aloud with a partner.", tier2="Do the number column first.", watch="XIII read as 3. Response: “X is 10. 10 + 3.”"),
     _gd(point="★★★ False: 49 is XLIX, never 4 of a letter.", steps="1. 49 = 40 + 9. 2. 40 = XL, 9 = IX. 3. XLIX.", tell="“You never write 4 of the same letter.”",
-        ell="Frame: “It is false because ___.”", tier2="Partition 49 on a whiteboard.", watch="Saying true because the letters add to 49. Response: “Roman numerals use subtract for 4 and 9.”",
+        ell="Frame: “It is false because ___.”", tier2="Break apart 49 on a whiteboard.", watch="Saying true because the letters add to 49. Response: “Roman numerals use subtract for 4 and 9.”",
         reveals="Uses the subtract rule, not just adding."),
     _gd(point="★★★ Same total: V + II = VII, so 7.", steps="1. V + II = 5 + 2 = 7. 2. Find two different dice numbers that make 7. 3. Write them in Roman numerals.",
-        tell="“Dice only go up to 6 (VI).”", ell="Frame: “Ahmed rolled ___ and ___.”", tier2="Give a list of I to VI.", watch="Choosing VII and 0. Response: “A dice has 1 to 6.”",
+        tell="“Dice only go up to 6 (VI).”", ell="Frame: “Ahmed rolled ___ and ___.”", tier2="Give a list of I to VI.", watch="Choosing VII and 0. Response: “A die has 1 to 6.”",
         reveals="Converts both ways and reasons. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -173,7 +173,7 @@ for p, g in zip(L["exit"], [
 
 # ---------- Year build upgrade (yb12, 24 Nov rules): spaced 4-box warm-up, student line, Introduce / How to do it /
 # Tools on every note, Qatari money. The notes above stay; upgrade() adds the new parts in the _gd format.
-# (There is no Roman numeral tool yet: the notes use the place value chart to partition the number first.)
+# (There is no Roman numeral tool yet: the notes use the place value chart to break apart the number first.)
 from lessons import coins_svg
 from defs._yb12 import upgrade_all, polygon
 from defs._g4_fractions_b import fbars, R as FR_
@@ -204,11 +204,11 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     tier2="Read the boxes aloud. Have counters, shape cards, play coins and fraction strips ready.")
 L["learn_guide"] = L["learn_guide"].replace("<h4>Teaching point</h4>", "<h4>Introduce</h4><p>In this part we learn the value of each Roman numeral letter.</p><h4>Teaching point</h4>", 1)
 SR = ["Write the value under each letter.", "Smaller before bigger? Subtract that pair.", "Add the values from left to right."]
-SW = ["Partition the number: tens and ones.", "Write the tens in Roman numerals.", "Write the ones in Roman numerals.", "Put them together."]
+SW = ["Break apart the number: tens and ones.", "Write the tens in Roman numerals.", "Write the ones in Roman numerals.", "Put them together."]
 upgrade_all(L, "prereq", [
     ("In this problem we read IV.", ["I is 1. V is 5.", "I comes before V: subtract.", "5 − 1 = 4."], _pv(4)),
     ("In this problem we read IX.", ["I is 1. X is 10.", "I comes before X: subtract.", "10 − 1 = 9."], _pv(9)),
-    ("In this problem we partition 72.", ["72 is 7 tens and 2 ones.", "7 tens is 70.", "Write 2."], _pv(72)),
+    ("In this problem we break apart 72.", ["72 is 7 tens and 2 ones.", "7 tens is 70.", "Write 2."], _pv(72)),
 ])
 upgrade_all(L, "ido", [
     ("In this problem we read LXXVI.", SR, _pv(76)),
@@ -274,7 +274,7 @@ _SUP = {
         RD("LXXI", 71, "Make LXI with cards. Add an X card: LXXI. For LXXV − 1, change V to IV."), WR(26, "XX VI"),
         WR(49, "XL IX", "Show XXXX: 4 of the same letter is not allowed."),
         SP(["Make V and II with cards: 5 + 2 = 7.", "Find 2 dice numbers that make 7: 6 and 1, 4 and 3.", "Write them: VI and I, IV and III."], ["Draw a number line from 0 to 7.", "Jump 5, then 2. Find other jumps to 7."],
-           "“A dice shows 1 to 6: I to VI.”", "List I to VI on a card first.", [{"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [7]}]),
+           "“A die shows 1 to 6: I to VI.”", "List I to VI on a card first.", [{"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [7]}]),
     ],
     "exit": [WR(64, "LX IV", "Exit ticket: support only after the student tries alone."), RD("XCVII", 97, "Exit ticket: support only after the student tries alone.")],
 }

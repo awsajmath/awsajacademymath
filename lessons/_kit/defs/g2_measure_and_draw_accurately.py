@@ -82,7 +82,7 @@ L["guide"] = guide(
     dnm="start at 0, not at the end of the ruler or at 1. If a line starts at another number, count the spaces (or subtract). 40 mm = 4 cm.",
     model="A real ruler on the line; a dashed line down from each end to the scale.",
     avoid="Measuring from the edge of the ruler; mixing cm and mm in one answer.",
-    strands=["multiply by 10 (fluency)", "pictograms (last week)", "subtract tens (last month)", "time (last month)"],
+    strands=["multiply by 10 (fluency)", "picture graphs (last week)", "subtract tens (last month)", "time (last month)"],
     checks=["A 5 cm line starting at 0.", "1 cm = 10 mm.", "40 + 6 = 46."],
     gate="if students start counting at 1 or at the edge of the ruler, stop: practice lining up with 0 using a real ruler and strips of paper.",
     vocab=[("ruler", "a tool to measure length"), ("centimeter (cm)", "a unit of length"), ("millimeter (mm)", "a small unit: 10 mm = 1 cm")],

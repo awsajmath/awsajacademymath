@@ -153,7 +153,7 @@ attach(L, {
         N("In this problem we find all the ways.", "47 to 4,700 is 2 places left: × 100. × 10 × 10 is also 2 places. × 1,000 ÷ 10 is 3 left, 1 right. × 20 gives 940.",
           ["Work out each one.", "Is it 4,700?", "Circle all."], "Frame: “This makes ___.”", "Digit cards.", "Circling × 20. Response: “47 × 20 = 940.”",
           tell="“There is more than 1.”", tools=[PVT(4700, C6)]),
-        N("In this problem we work backwards.", "? × 100 = 52,000: move 2 places right: 520. ? ÷ 10 = 306: move 1 place left: 3,060.",
+        N("In this problem we work backward.", "? × 100 = 52,000: move 2 places right: 520. ? ÷ 10 = 306: move 1 place left: 3,060.",
           ["Use the inverse.", "Move the digits back.", "Check."], "Frame: “The inverse of × 100 is ___.”", "Digit cards.",
           "Writing 5,200,000. Response: “Use the inverse.”", tell="“Undo it.”", tools=[PVT(52000, C6)]),
         N("In this problem the bus drives each week.", "1,200 ÷ 10 = 120 km in 1 week. 120 × 100 = 12,000 km in 100 weeks.",

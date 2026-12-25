@@ -117,7 +117,7 @@ def skill_of(title, grade):
              ('compare angles', 'acuteobtuse'), ('turns and angles', 'turns'), ('turn', 'turns'), ('measure and draw', 'ruler'),
              ('make 3d', 'make3d'), ('polygon', 'polygon'), ('edges', 'fev'), ('faces', 'fev'), ('vertices on 3d', 'fev'),
              ('3d', 'fev'), ('3-d', 'fev'), ('position', 'position'), ('movement', 'position'), ('above', 'position'),
-             ('left and right', 'position'), ('forwards', 'position'), ('2d', 'sides2d'), ('2-d', 'sides2d'),
+             ('left and right', 'position'), ('forward', 'position'), ('2d', 'sides2d'), ('2-d', 'sides2d'),
              ('sides', 'sides2d'), ('circles and triangles', 'sides2d'), ('4 sides', 'sides2d'), ('shapes', 'sides2d')]
     for k, v in rules:
         if k in t:

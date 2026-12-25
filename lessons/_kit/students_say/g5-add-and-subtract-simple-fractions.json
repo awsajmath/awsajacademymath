@@ -2,7 +2,7 @@
  "slug": "g5-add-and-subtract-simple-fractions",
  "scripts": {
   "9f6646ea45": "9 groups of 8 / is 10 groups *take away 1 group*. | 80 − 8 = [72]. / 9 × 8 = [72].",
-  "45df6fac9e": "I do the *brackets* first. | 5 + 3 = [8]. / [8] × 2 = [16].",
+  "45df6fac9e": "I do the *parentheses* first. | 5 + 3 = [8]. / [8] × 2 = [16].",
   "db977514fa": "I go *across* first, / then *up*. | Across [2], up [4]. / C is at [(2, 4)].",
   "d9c418f784": "The top digit is too small. / I *exchange* 1 / from the next place. | 7,500 − 2,368 = [5,132].",
   "9c03964a97": "Same denominator: / I subtract the *numerators*. / The denominator stays. | 7 ninths − 4 ninths / = [3 ninths].",

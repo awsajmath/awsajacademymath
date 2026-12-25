@@ -55,7 +55,7 @@
    "Jump on 1 hour to 7:45 p.m.",
    "Jump on 15 minutes to 8:00 p.m.",
    "Jump on 8 more minutes. Where do you land?",
-   "So the film ends at 8:08 p.m."
+   "So the movie ends at 8:08 p.m."
   ],
   "why": "From 6:45 p.m. to 8:08 p.m. is 1 hour and 23 minutes.",
   "say": [
@@ -63,7 +63,7 @@
    "Jump the hours first.",
    "It ends at 8:08 p.m."
   ],
-  "answer": "The film ends at 8:08 p.m.",
+  "answer": "The movie ends at 8:08 p.m.",
   "keep": [{"k": "open", "stops": ["6:45", "", "", "?"], "at": [0.0, 60.1, 80.0, 100.0]}, {"k": "open", "stops": ["6:45", "7:45", "", "?"], "at": [0.0, 60.1, 80.0, 100.0], "jumps": [[0, 1, "+1 h"]]}, {"k": "open", "stops": ["6:45", "7:45", "8:00", "?"], "at": [0.0, 60.1, 80.0, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"]]}, {"k": "open", "stops": ["6:45", "7:45", "8:00", "?"], "at": [0.0, 60.1, 80.0, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"], [2, 3, "+8 min"]]}, {"k": "open", "stops": ["6:45", "7:45", "8:00", "8:08"], "at": [0.0, 60.1, 80.0, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"], [2, 3, "+8 min"]]}],
   "makePics": [-1, -1, -1, {"k": "gk", "p": [["row", ["clk", 8, 0, {"a": [0, 8]}], ["t", "8 minutes later: ?", "k", 26], {"gap": 40}]]}]
  },

@@ -4,7 +4,7 @@ The skills follow the G4 lessons' own pages (lessons/_kit/defs/g4_*.py; WRM Y4 a
 4.MD.A.3, 3.MD.C and 3.MD.D, with 5.MD.C where a lesson reaches volume): area of rectangles and compound shapes,
 estimating area (whole and half squares, curved shapes), perimeter of rectangles, polygons and rectilinear shapes,
 converting length, mass, capacity and time, customary units (cups to gallons; inches, feet, yards; ounces and lb),
-metric and imperial facts, cubic centimeters, comparing and estimating volume and capacity, timetables and
+metric and customary facts, cubic centimeters, comparing and estimating volume and capacity, schedules and
 measurement word problems. Core and Support (Support: smaller numbers, a picture that shows the numbers, fewer words,
 2 choices).
 
@@ -222,7 +222,7 @@ def g4_cust_lw(g, lv, rng, title=''):
     return conv('g4_cust_lw', g, lv, rng, big, small, f, form, k=rng.randint(2, 9) if f != 36 else rng.randint(2, 4))
 
 
-# ---------------------------------------------------------------- metric and imperial (about)
+# ---------------------------------------------------------------- metric and customary (about)
 APPROX = [('in', 'cm', '2.5'), ('kg', 'lb', '2.2'), ('mi', 'km', '1.6')]
 
 
@@ -415,7 +415,7 @@ def g4_perim_rect(g, lv, rng, title=''):
         p = 'Find the perimeter.'
         return mk('g4_perim_rect', g, lv, p, dg(P, 'cm'), pic, calc=dict(w=w, h=h), read=p,
                   mistakes=f'{w + h}: added only 2 sides. {w * h}: multiplied (that is the area).', say='Perimeter is the distance around. Add all 4 sides.',
-                  stuck='Tick each side as you add it.', ell='Say: "around, add all the sides".', tier2='Walk a finger around the edge.',
+                  stuck='Check off each side as you add it.', ell='Say: "around, add all the sides".', tier2='Walk a finger around the edge.',
                   steps=[('Add all 4 sides.', f'{w} + {h} + {w} + {h}'), ('Add.', f'= {P}'), (f'The perimeter is {P} cm.', f'{P} cm')], min_h=28)
     form = rng.choice(['two', 'two', 'square', 'width'])
     u_ = rng.choice(['cm', 'cm', 'm'])
@@ -466,7 +466,7 @@ def g4_perim_poly(g, lv, rng, title=''):
         pic = D.shape(P, u, [a, b, c])
         p = 'Find the perimeter of the triangle.'
         return mk('g4_perim_poly', g, lv, p, dg(a + b + c, 'cm'), pic, calc=dict(sides=[a, b, c]), read=p,
-                  mistakes=f'{a + b}: missed a side.', say='Add every side once.', stuck='Tick each side as you add it.',
+                  mistakes=f'{a + b}: missed a side.', say='Add every side once.', stuck='Check off each side as you add it.',
                   ell='Point to each side and say its length.', tier2='Trace each side with a finger.',
                   steps=[('Add every side.', f'{a} + {b} + {c}'), ('Add.', f'= {a + b + c}'), ('Write the unit.', f'{a + b + c} cm')], min_h=28)
     if form == 'trap':
@@ -479,7 +479,7 @@ def g4_perim_poly(g, lv, rng, title=''):
         p = 'Find the perimeter of the shape.'
         S = sum(sides)
         return mk('g4_perim_poly', g, lv, p, dg(S, 'cm'), pic, calc=dict(sides=sides), read=p,
-                  mistakes=f'{S - sides[1]}: missed the slanted side.', say='Add every side once.', stuck='Tick each side as you add it.',
+                  mistakes=f'{S - sides[1]}: missed the slanted side.', say='Add every side once.', stuck='Check off each side as you add it.',
                   ell='Point to each side and say its length.', tier2='Add 2 sides at a time.',
                   steps=[('Add every side.', ' + '.join(map(str, sides))), ('Add.', f'= {S}'), ('Write the unit.', f'{S} cm')], min_h=28)
     n = rng.choice([5, 6, 8])
@@ -534,7 +534,7 @@ def g4_perim_rectil(g, lv, rng, title=''):
         return mk('g4_perim_rectil', g, lv, p, dg(Pm, u_), pic, calc=dict(q='per'), read=p,
                   mistakes=f'{W + H + (W - cw) + (H - ch)}: added only the 4 labeled sides. {W * H - cw * ch}: found the area.',
                   say='Find the 2 missing sides first. Then add all 6 sides.', stuck=f'{W} − {W - cw} = {cw}. {H} − {H - ch} = {ch}.',
-                  ell='Say: "find the missing sides, then add".', tier2='Write the length on every side, then tick each as you add.',
+                  ell='Say: "find the missing sides, then add".', tier2='Write the length on every side, then check off each as you add.',
                   steps=[('Find the missing sides.', f'{cw} and {ch}'), ('Add all 6 sides.', f'{W - cw} + {ch} + {cw} + {H - ch} + {W} + {H}'),
                          ('Add.', f'= {Pm} {u_}')], min_h=30)
     which = rng.choice([1, 2])
@@ -686,7 +686,7 @@ def g4_est_cap(g, lv, rng, title=''):
               steps=[('mL: small amounts. L: big amounts.', ''), ('The best estimate.', v)])
 
 
-# ---------------------------------------------------------------- timetables
+# ---------------------------------------------------------------- schedules
 STOPS = ['School', 'Souq', 'Park', 'Museum', 'Library', 'Mall']
 
 
@@ -728,7 +728,7 @@ def g4_timetable(g, lv, rng, title=''):
     if au: a_['unit'] = au
     return mk('g4_timetable', g, lv, p, a_, pic, calc=dict(rows=rows, buses=buses, bus=bi, a=a, b=b, q=q), read=p, mistakes=mis,
               say='Find the bus column. Find the 2 stops. Count on from the first time.', stuck='Count on to the next o\'clock, then the extra minutes.',
-              ell='Say: "leaves, gets to, timetable".', tier2='Use a time line marked in 5 minutes.', steps=steps, min_h=28 if not sup(lv) else 26)
+              ell='Say: "leaves, gets to, schedule".', tier2='Use a time line marked in 5 minutes.', steps=steps, min_h=28 if not sup(lv) else 26)
 
 
 # ---------------------------------------------------------------- word problems
@@ -776,7 +776,7 @@ def g4_wp(g, lv, rng, title=''):
                    [('Paid − cost.', f'{paid} − {price}'), ('Change:', f'QR {paid - price}')], prefix='QR')
     if kind == 'cups':
         L = rng.randint(1, 3); cup = rng.choice([200, 250, 500])
-        p = f'A jug holds {L} L. Each cup holds {cup} mL. How many cups can you fill?'
+        p = f'A pitcher holds {L} L. Each cup holds {cup} mL. How many cups can you fill?'
         return _wp(g, lv, p, L * 1000 // cup, 'cups', dict(kind='cups', a=L * 1000, b=cup), f'{L * cup}: multiplied.',
                    [(f'{L} L = {L * 1000:,} mL.', f'{L * 1000:,}'), (f'How many {cup}s?', f'{L * 1000:,} ÷ {cup} = {L * 1000 // cup}')])
     if kind == 'end':
@@ -785,7 +785,7 @@ def g4_wp(g, lv, rng, title=''):
         e = (h * 60 + m + dh * 60 + dm)
         eh, em = divmod(e, 60)
         dur = f'{dh} hour{"s" if dh != 1 else ""} {dm} minutes' if dh else f'{dm} minutes'
-        p = f'A film starts at {h}:{m:02d} p.m. It lasts {dur}. When does it end?'
+        p = f'A movie starts at {h}:{m:02d} p.m. It lasts {dur}. When does it end?'
         return mk('g4_wp', g, lv, p, {'type': 'digits', 'value': f'{eh}:{em:02d}', 'unit': 'p.m.'},
                   calc=dict(kind='end', start=[h, m], d=dh * 60 + dm), read=p,
                   mistakes=f'{h + dh}:{m + dm}: added the minutes past 60.', say='Add the hours, then the minutes. 60 minutes make 1 hour.',
@@ -813,20 +813,20 @@ SKILLS = {
     'g4_perim_rectil': 'perimeter of a rectilinear shape: on a grid, missing sides first, a missing side',
     'g4_conv_len': 'convert mm, cm, m and km (× and ÷ 10, 100, 1,000)',
     'g4_conv_time': 'convert seconds, minutes, hours, days, weeks, months and years',
-    'g4_timetable': 'read a bus timetable: when a bus gets to a stop; how long a journey takes',
+    'g4_timetable': 'read a bus schedule: when a bus gets to a stop; how long a trip takes',
     'g4_cmp_vol': 'compare the volumes of cube shapes (circle the greater or smaller)',
-    'g4_cubic_cm': 'volume in cm³ by counting cubes (hidden cubes in a cuboid)',
+    'g4_cubic_cm': 'volume in cm³ by counting cubes (hidden cubes in a rectangular prism)',
     'g4_est_vol': 'estimate volume: cubes in 1 layer × layers; the best estimate for a real object',
     'g4_est_cap': 'estimate capacity from how full a glass is; cups in a bottle; the best estimate',
     'g4_kg_km': 'convert kg and g, km and m (× and ÷ 1,000)',
     'g4_mm_ml': 'convert m and mm, L and mL (× and ÷ 1,000)',
     'g4_cust_cap': 'customary capacity: cups, pints, quarts and gallons',
     'g4_cust_lw': 'customary length and weight: inches, feet, yards; ounces and lb',
-    'g4_met_imp': 'metric and imperial: 1 inch ≈ 2.5 cm, 1 kg ≈ 2.2 lb, 1 mile ≈ 1.6 km; feet and inches',
+    'g4_met_imp': 'metric and customary: 1 inch ≈ 2.5 cm, 1 kg ≈ 2.2 lb, 1 mile ≈ 1.6 km; feet and inches',
     'g4_wp': 'measurement word problems: distance, time, mass, money and capacity',
 }
 RULES = [('compound', 'g4_area_comp'), ('area of rectangles', 'g4_area_rect'), ('estimate area', 'g4_est_area'),
-         ('timetable', 'g4_timetable'), ('compare volume', 'g4_cmp_vol'), ('metric and imperial', 'g4_met_imp'),
+         ('timetable', 'g4_timetable'), ('compare volume', 'g4_cmp_vol'), ('metric and customary', 'g4_met_imp'),
          ('units of length', 'g4_conv_len'), ('units of time', 'g4_conv_time'), ('cubic', 'g4_cubic_cm'),
          ('customary capacity', 'g4_cust_cap'), ('customary length', 'g4_cust_lw'), ('estimate capacity', 'g4_est_cap'),
          ('estimate volume', 'g4_est_vol'), ('kilograms and kilomet', 'g4_kg_km'), ('word problems', 'g4_wp'),

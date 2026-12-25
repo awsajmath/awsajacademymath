@@ -10,9 +10,9 @@
   "af395ee59f": "A *curved surface* rolls. | [The sphere], B, / rolls.",
   "e5ecd4e774": "Flat faces stack. / A *curved surface* rolls. | 3D shape means / [a solid shape you can hold].",
   "3e98da606f": "A *cube* has / only square faces. / Size and color do not matter. | [A] and [C] / are cubes.",
-  "12eec83bc2": "Objects have *3D shapes*. | A ball is a [sphere]. / A can is a [cylinder]. / A box is a [cuboid].",
+  "12eec83bc2": "Objects have *3D shapes*. | A ball is a [sphere]. / A can is a [cylinder]. / A box is a [rectangular prism].",
   "b7dd59e7c7": "A *cylinder* has / 2 flat circle faces / and a curved surface. | [A] and [C] / are cylinders.",
-  "da864a7e37": "Not all faces / are squares: *cuboid*. | Some faces are long. / It is a [cuboid].",
+  "da864a7e37": "Not all faces / are squares: *rectangular prism*. | Some faces are long. / It is a [rectangular prism].",
   "ad4f2555a3": "A *sphere* is round / all over, like a ball. | The sphere / is [B].",
   "f50837640c": "Can I hold it? / Then it is *solid*. | [A] and [C] are flat: blue. / [B] and [D] are solid: red.",
   "fd0abc974b": "A *cube* has / only square faces. | [A] and [C] / are cubes.",
@@ -21,10 +21,10 @@
   "cc506645a0": "Can I hold it? / Then it is *solid*. | [A], [C], [E] are flat: blue. / [B], [D], [F] are solid: red.",
   "d496dffa3e": "A *cylinder* is / like a can. | The cylinder / is [B].",
   "16caeb5ad0": "A *pyramid* has a point / and flat triangle faces. | [A] and [C] / are pyramids.",
-  "90936ba845": "Objects have *3D shapes*. | A dice is a [cube]. / A hat is a [cone]. / A ball is a [sphere].",
-  "f6e65a6590": "A cube has / *only* square faces. | Some faces are [long]. / It is a [cuboid]. / Rania is [not right].",
+  "90936ba845": "Objects have *3D shapes*. | A die is a [cube]. / A hat is a [cone]. / A ball is a [sphere].",
+  "f6e65a6590": "A cube has / *only* square faces. | Some faces are [long]. / It is a [rectangular prism]. / Rania is [not right].",
   "f535ae4501": "A *curved surface* rolls. / A [cylinder] has / 2 flat faces. | [B] rolls / and has 2 flat faces. / It is [a cylinder].",
-  "9d1281fcc7": "Not all faces / are squares: [cuboid]. | It is a [cuboid].",
+  "9d1281fcc7": "Not all faces / are squares: [rectangular prism]. | It is a [rectangular prism].",
   "205ba0c52d": "Can I hold it? / Then it is *solid*. | [B] and [C] are flat: blue. / [A] and [D] are solid: red."
  }
 }

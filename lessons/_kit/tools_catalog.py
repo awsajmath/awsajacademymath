@@ -67,7 +67,7 @@ T('tenframe', 'Ten frame', PJ, 'Ten frame (five frame, double, or one frame per 
 T('rekenrek', 'Rekenrek (bead string)', T1, '20 or 100 beads in fives (red/white); tap to slide.',
   'groups of 5 and 10, doubles and near doubles, counting on, making 10', 'K.OA, 1.OA.C.6, 2.OA.B.2', 'K-2',
   'beads (20|100), show (beads slid across)', {'beads': 20, 'show': 13})
-T('numbertrack', 'Number track', T1, 'Boxes with one number each (forwards or back), blanks, a marker.',
+T('numbertrack', 'Number track', T1, 'Boxes with one number each (forward or back), blanks, a marker.',
   'counting forwards/back, 1 more/1 less, before/after (before the number line)', 'K.CC.A.2, 1.NBT.A.1', 'PK-1',
   'from, to (from > to counts back), hide [values], marker', {'from': 0, 'to': 10, 'hide': [7], 'marker': 4})
 T('numcards', 'Number cards', T2, 'Cards from..to to drag into order and turn over.',
@@ -101,15 +101,15 @@ T('pvchart', 'Place value chart (with counters / disks)', T1,
   {'digits': '3,045.27'})
 T('arrowcards', 'Place value arrow cards', 'tk/pb_arrowcards.js',
   'Arrow cards for each place stacked into one number (347) and pulled apart (300, 40, 7): the zeros hide under the digits; a zero digit is an empty slot; expanded form and words "?" to tap.',
-  'value of a digit, partitioning, expanded form, numbers with zeros, reading and writing numbers', 'K.NBT.A.1, 1.NBT.B.2, 2.NBT.A.1, 2.NBT.A.3, 4.NBT.A.2', 'K-4',
+  'value of a digit, breaking apart, expanded form, numbers with zeros, reading and writing numbers', 'K.NBT.A.1, 1.NBT.B.2, 2.NBT.A.1, 2.NBT.A.3, 4.NBT.A.2', 'K-4',
   'n (the number, up to 9,999,999 and 3 decimal places; "?" takes answer), split (true: start apart), words (true), cols ["H","T","O",...], target (build mode), blocks (true: base-ten pictures, up to 999), ask (a place shown "?"), answer',
   {'n': 347, 'split': True})
 T('partwhole', 'Part-whole model (number bond)', T1, 'Whole circle and 2-4 part circles ("?" to tap); optional fact family.',
-  'number bonds, addition and subtraction as one structure, partitioning', 'K.OA.A.3, 1.OA.B.4, 1.OA.C.6, 2.NBT.B.5', 'K-3',
+  'number bonds, addition and subtraction as one structure, breaking apart', 'K.OA.A.3, 1.OA.B.4, 1.OA.C.6, 2.NBT.B.5', 'K-3',
   'whole, parts [2 to 4], answer / answers, facts (true: the fact family)', {'whole': 10, 'parts': [7, '?'], 'answer': 3})
 T('partmat', 'Part-whole mat with counters', 'tk/pb_partmat.js',
   'Three joined circles; counters (or pictures, or tens and ones) start in the whole and are dragged into the parts and slid back; a part can hide under a cup; the facts are written from the mat.',
-  'number bonds, put together and take apart, missing part, fact families, partitioning into tens and ones', 'K.OA.A.1-5, 1.OA.B.3-4, 1.OA.C.6, 2.OA.B.2', 'PK-2',
+  'number bonds, put together and take apart, missing part, fact families, breaking apart into tens and ones', 'K.OA.A.1-5, 1.OA.B.3-4, 1.OA.C.6, 2.OA.B.2', 'PK-2',
   'whole, parts [a, b] ("?" allowed), kind ("counter"|picture kind|"ten"), start ("whole"|"parts"), side ("top"|"left"|"right"|"bottom"), hide ("part": a cup over the second part; "whole"), facts (true), answer',
   {'whole': 6, 'parts': [5, 1], 'start': 'whole'})
 T('factfamily', 'Fact family', T1, 'The part-whole model with its 4 (or 8) facts, each "?" to tap.',
@@ -117,9 +117,9 @@ T('factfamily', 'Fact family', T1, 'The part-whole model with its 4 (or 8) facts
   {'whole': 12, 'parts': [8, 4]}, variant_of='partwhole')
 # --- addition and subtraction
 T('numberline', 'Number line (open, fractions, decimals, jumps)', PJ,
-  'A number line from..to with ticks, labels, marks ("?" boxes), jumps shown one by one (Show all); open number line; fraction or decimal ticks.',
+  'A number line from..to with tick marks, labels, marks ("?" boxes), jumps shown one by one (Show all); open number line; fraction or decimal tick marks.',
   'counting on/back, adding/subtracting in jumps, rounding, fractions and decimals as numbers, elapsed time', 'K.CC, 1.OA, 2.MD.B.6, 2.NBT, 3.NBT.A.1, 3.NF.A.2, 4.NF, 5.NBT.A.4', 'K-5',
-  'from, to, step ("1/4" for fraction ticks), den, decimals (places), labels ("all"|"ends"|"none"|[values]), marks ([6, {at, show:"?", answer}]), jumps ([[from, to, "+10"]]), open (true)',
+  'from, to, step ("1/4" for fraction tick marks), den, decimals (places), labels ("all"|"ends"|"none"|[values]), marks ([6, {at, show:"?", answer}]), jumps ([[from, to, "+10"]]), open (true)',
   {'from': 0, 'to': 1, 'den': 4, 'labels': 'ends', 'marks': [{'at': '3/4', 'show': '?'}]})
 T('areamodel', 'Area model (grid method)', 'tk/pa_areamodel.js', 'A rectangle split by place value into parts (30 × 20, 30 × 4 ...): tap a part for its product, drag a split, add the parts; divide by chunks; fractions × fractions on a unit square.',
   'multiplying by partial products, the distributive property, area, partial quotients, fraction × fraction', '3.OA.B.5, 3.MD.C.7c-d, 4.NBT.B.5-6, 5.NBT.B.6, 5.NF.B.4b', '3-5',
@@ -195,7 +195,7 @@ T('decimalgrid', 'Decimal grid', T2, '10 × 10 (or 1 × 10) grid shaded in two c
 T('patternblocks', 'Pattern blocks', T2, 'Hexagon, trapezoid, rhombus, triangle, square pieces; fill an outline; snap.',
   'composing shapes, fractions of a hexagon, symmetry, angles', 'K.G.B.6, 1.G.A.2, 2.G, 3.NF', 'PK-3',
   'set ("blocks"|"tangram"), pieces [...], outline ("hexagon"|...), big', {'outline': 'hexagon', 'pieces': ['trapezoid', 'triangle']})
-T('tangram', 'Tangram', 'tk/tangram.js', 'Only the tangram pieces the problem needs, in the classic bright colours (thick dark outlines, true proportions: small triangle legs = square side; medium legs ×√2; large legs ×2; parallelogram sides 1 and √2), and a dashed outline to fill. Show me slides, turns and flips each piece into the outline one at a time (a chip and a curved arrow for each move, a tick on each piece that lands): 2 small triangles make a big triangle (3 sides) or a shape with 4 sides that leans, 2 large triangles make the square (count 2 pieces; or turn the second one until its square corner fits), the house (slide, turn), the boat (the bottom piece only fits after a flip), which piece fits the space (count its sides; the triangle turns in; the blue-green piece flips in), turn the sail (a half turn), cut a rectangle into 2 triangles, your own picture with 4 pieces. Try it: drag pieces into the outline (they snap when close and the right way round), tap a piece to turn it, Flip where the problem needs it, a gentle hint ("Point it up. Tap the triangle to turn it."), then how many or what shape.',
+T('tangram', 'Tangram', 'tk/tangram.js', 'Only the tangram pieces the problem needs, in the classic bright colours (thick dark outlines, true proportions: small triangle legs = square side; medium legs ×√2; large legs ×2; parallelogram sides 1 and √2), and a dashed outline to fill. Show me slides, turns and flips each piece into the outline one at a time (a chip and a curved arrow for each move, a tick mark on each piece that lands): 2 small triangles make a big triangle (3 sides) or a shape with 4 sides that leans, 2 large triangles make the square (count 2 pieces; or turn the second one until its square corner fits), the house (slide, turn), the boat (the bottom piece only fits after a flip), which piece fits the space (count its sides; the triangle turns in; the blue-green piece flips in), turn the sail (a half turn), cut a rectangle into 2 triangles, your own picture with 4 pieces. Try it: drag pieces into the outline (they snap when close and the right way round), tap a piece to turn it, Flip where the problem needs it, a gentle hint ("Point it up. Tap the triangle to turn it."), then how many or what shape.',
   'composing and decomposing shapes, slide / turn / flip, which shape fits a space', 'K.G.B.6, 1.G.A.2', 'PK-2',
   'target ("triangle"|"square"|"parallelogram"|"rectangle"|"house"|"boat"|"space"|"sail"|"picture"), ask ("pieces"|"shape"|"sides"|"moves"|"fit"|"cut"|"free"), pieces (list: "small triangle", "medium triangle", "large triangle", "square", "parallelogram"), move (list: "slide", "turn", "flip"); with only {k} the problem\'s words choose the plan',
   {'target': 'house', 'ask': 'moves', 'pieces': ['square', 'small triangle'], 'move': ['slide', 'turn']})
@@ -209,9 +209,9 @@ T('unitmeasure', 'Measure with units', T2, 'Ribbons or cube towers to line up an
 T('scale', 'Weighing scale', T2, 'Balance (objects) or dial scale (value, max, step, unit).',
   'mass: comparing, reading scales with intervals', 'K.MD.A.2, 2.MD, 3.MD.A.2, 4.MD.A.1-2', 'PK-5',
   'mode ("balance": left, right | "dial": value, max, step, minor, unit)', {'mode': 'dial', 'value': 750, 'max': 1000, 'step': 100, 'unit': 'g'})
-T('jug', 'Measuring jug', T2, 'A measuring jug with a scale, or 2-3 plain containers to compare.',
+T('jug', 'Measuring pitcher', T2, 'A measuring pitcher with a scale, or 2-3 plain containers to compare.',
   'capacity: comparing, reading scales, ml and l', 'K.MD.A.2, 3.MD.A.2, 4.MD.A.1-2', 'PK-5',
-  'value, max, step, minor, unit; or scale false with jugs [0.9, 0.4]', {'value': 400, 'max': 1000, 'step': 100, 'unit': 'ml'})
+  'value, max, step, minor, unit; or scale false with pitchers [0.9, 0.4]', {'value': 400, 'max': 1000, 'step': 100, 'unit': 'ml'})
 T('convert', 'Convert units', T2, 'Two-column conversion table ("1 gallon = 4 quarts"), answers tap-to-show.',
   'unit conversion as multiplication, measurement tables', '4.MD.A.1-2, 5.MD.A.1', '4-5',
   'pair ("m-cm", "kg-g", "l-ml", "ft-in", "h-min" ...) or from, to, factor; rows [1, 2, 3]', {'pair': 'm-cm', 'rows': [1, 2, 3, 4]})
@@ -222,14 +222,14 @@ T('rounding', 'Rounding', 'tk/rounding.js', 'The number written big: the digit i
   'rounding whole numbers and decimals to any place, several numbers or places, "which numbers round to", true/false rounding, estimating a sum, difference, product or quotient', '3.NBT.A.1, 4.NBT.A.3, 5.NBT.A.4, 3.OA.D.8, 4.OA.A.3', '2-5',
   'n ("6,482" or "3.75"), to (10, 100 ... | "tenth" ...), table (true), est ("34 + 44"); with no keys it reads the problem on screen', {'n': '6,482', 'to': 100})
 T('timeline', 'Time line (elapsed time)', 'tk/timeline.js', 'A bold time line from the start time to the end time: jumps to the next o\'clock, then hours, then minutes (animated); a.m./p.m. and 24-hour labels, small clocks; Show me step by step and Try it (tap where each jump lands, pick the total).',
-  'elapsed time (how long), end time, start time (count back), crossing 12:00 and noon, 24-hour timetables, reading a clock', '2.MD.C.7, 3.MD.A.1, 4.MD.A.2', '1-4',
-  'start ("9:40"), end ("11:15"), ticks (5|10|30), clock (true: small clocks), jumps (list of times to hop through)',
+  'elapsed time (how long), end time, start time (count back), crossing 12:00 and noon, 24-hour schedules, reading a clock', '2.MD.C.7, 3.MD.A.1, 4.MD.A.2', '1-4',
+  'start ("9:40"), end ("11:15"), tick marks (5|10|30), clock (true: small clocks), jumps (list of times to hop through)',
   {'start': '9:40', 'end': '11:15', 'ticks': 5})
 T('thermometer', 'Thermometer', 'tk/thermometer.js', 'An upright clip-art thermometer (°C): a glass tube with red liquid, chunky marks, bold labels, a blue band below 0; Show me finds what one mark is worth (count the jumps between two labels), counts up from a label, colours to a temperature, goes up for warmer and down for colder, counts on to the next ten for a difference, compares 2 or 3 thermometers with a level line; Try it: drag the top of the red line (it stops on each mark), pick the mark value and the temperature, tap the warmer one.',
   'reading a scale whose marks are worth 1, 2, 5 or 10, temperature, warmer / colder (change), difference, comparing temperatures, below zero', '2.MD.B.6 (readiness), 3.MD (readiness), 6.NS.C (readiness)', '1-5',
   'min, max, step (one mark), value, value2 (the change: + warmer, − colder; or the difference), lab (a label every lab degrees), unit ("°C")',
   {'min': 0, 'max': 20, 'step': 2, 'value': 14, 'unit': '°C'})
-T('symmetry', 'Symmetry (fold and grid)', 'tk/symmetry.js', 'Big bright shapes with thick outlines and a thick dashed mirror line; Show me folds the half over the line (it lifts, shows its paler back, then lands): a match turns green with a tick, a mismatch shows the corner that sticks out (solid orange) and the gap (orange stripes); counts lines of symmetry one by one with numbered chips and small trial folds (up-down, side to side, corner to corner), the circle (4 lines … and more), sorting 3-5 shapes (has a line, more than 1, a line on each); grid mode copies the given orange half square by square, counting from the line, for vertical, horizontal and diagonal lines. Try it: tap the line that folds into matching halves, tap the shapes, tap squares to complete the other half (a wrong square gets a hint counting from the line).',
+T('symmetry', 'Symmetry (fold and grid)', 'tk/symmetry.js', 'Big bright shapes with thick outlines and a thick dashed mirror line; Show me folds the half over the line (it lifts, shows its paler back, then lands): a match turns green with a tick mark, a mismatch shows the corner that sticks out (solid orange) and the gap (orange stripes); counts lines of symmetry one by one with numbered chips and small trial folds (up-down, side to side, corner to corner), the circle (4 lines … and more), sorting 3-5 shapes (has a line, more than 1, a line on each); grid mode copies the given orange half square by square, counting from the line, for vertical, horizontal and diagonal lines. Try it: tap the line that folds into matching halves, tap the shapes, tap squares to complete the other half (a wrong square gets a hint counting from the line).',
   'lines of symmetry, is this a line of symmetry, how many lines, drawing the line, completing a symmetric figure on squared paper, reflection in a mirror line', '4.G.A.3, 1.G (readiness), 3.G (readiness)', '1-5',
   'shape ("square", "right triangle", "kite" …) and line ("vertical"|"horizontal"|"diagonal"|"slant"); or shapes (list, A, B, C …); or grid {cols, rows}, line ("v"|"h"|"d"), at (the line: columns or rows before it), cells [[col, row], …] (the given half)',
   {'grid': {'cols': 8, 'rows': 6}, 'line': 'v', 'at': 4, 'cells': [[1, 1], [2, 1], [3, 2]]})
@@ -241,7 +241,7 @@ T('coins', 'Money (QR notes, dh coins)', T1, 'Generic Qatari coins (dh) and note
   'counting money, making amounts, change', '1.MD (readiness), 2.MD.C.8, 4.MD.A.2', 'K-4',
   'coins [50, 25, 10, 5, 1], bills / notes [1, 5, 10, ...], price ("45 dh", "QR 4.50"), total, grade', {'coins': [25, 25, 10, 5], 'price': '65 dh'})
 T('money', 'Money', T1, 'Same as coins.', 'as coins', '2.MD.C.8', 'K-4', 'as coins', {'bills': [5, 1], 'coins': [50]}, variant_of='coins')
-T('volume', 'Volume explorer', T3D, 'A cuboid of unit cubes in 3D, built layer by layer; l × w × h.',
+T('volume', 'Volume explorer', T3D, 'A rectangular prism of unit cubes in 3D, built layer by layer; l × w × h.',
   'volume as packing unit cubes, layers, l × w × h', '5.MD.C.3-5', '4-5', 'l, w, h (any "?"), volume, layers, built, unit',
   {'l': 4, 'w': 3, 'h': 2, 'layers': True})
 T('areatiles', 'Area tiles', PJ, 'A grid of square tiles to shade (cols × rows).', 'area by counting unit squares, rectangles, area as rows',
@@ -340,7 +340,7 @@ T('base10', 'Base-ten blocks mat (regroup)', TK1 + 'base10.js',
   'Flats, rods and cubes (and thousands cubes) on a place value mat: the top row a, the row below b; exchange 10 for 1 '
   '(ring 10, drag up a column, or Exchange), break 1 into 10 (tap or drag down); the written column method fills in '
   'beside the mat step by step (Next step, ones first). Decimal mode: a flat (or the thousands cube) is 1 whole.',
-  'tens and ones, regrouping in + and -, partitioning, comparing, decimals as blocks', 'K.NBT.A.1, 1.NBT.B.2-C.4, 2.NBT.A.1, 2.NBT.B.5-9, 3.NBT.A.2, 4.NBT.B.4, 4.NF.C.6, 5.NBT.B.7', 'K-5',
+  'tens and ones, regrouping in + and -, breaking apart, comparing, decimals as blocks', 'K.NBT.A.1, 1.NBT.B.2-C.4, 2.NBT.A.1, 2.NBT.B.5-9, 3.NBT.A.2, 4.NBT.B.4, 4.NF.C.6, 5.NBT.B.7', 'K-5',
   'a, b (whole numbers to 4 digits or decimals; any "?"), op ("show" | "+" | "-"; show with b = compare), cols (the least places: '
   '["T","O"], ["H","T","O"], ["Th","H","T","O"], ["O","t","h"], ["T","O","t","h"]; a place a number or the sum needs is added), '
   'whole ("cube" | "flat": flat = 1; 3 decimal places or cube with decimals: the thousands cube = 1), answer, steps, column, start ("empty"), words',
@@ -494,14 +494,14 @@ P('numeralwrite', 'Write the number (formation)', 31, 150, 'PK-K', 'K.CC.A.3',
   near='numcards, tenframe')
 P('pour', 'Pour and compare (capacity)', 33, 120, 'PK-1', 'K.MD.A.1, K.MD.A.2, 1.MD.A.2 (readiness)',
   'Fill one container, pour it into another: does it overflow, fit exactly or leave space? Holds more, holds less, full, half full, empty.',
-  'Two or three containers (cup, bottle, jug, bucket, bowl, a tall thin and a short wide one). Tap a tap to fill one; drag it '
-  'over another to pour, with the water level rising and an overflow splash when the second is too small ("The jug holds '
+  'Two or three containers (cup, bottle, pitcher, bucket, bowl, a tall thin and a short wide one). Tap a tap to fill one; drag it '
+  'over another to pour, with the water level rising and an overflow splash when the second is too small ("The pitcher holds '
   'more"). Fill-with-scoops mode counts cups of water (or sand) into each container to compare by a unit. Tall-thin vs '
   'short-wide pairs show that the taller one does not always hold more. The virtual twin of the water tray.',
-  'containers (["cup", "jug"] kinds: cup, bottle, jug, bucket, bowl, tall, wide), levels ([1, 0]: fractions full), mode ("pour"|"scoops"), scoop ("cup"), holds ([2, 2, 3]: scoops each container holds, scoops mode), ask ("more"|"less"|"full"|"empty")',
+  'containers (["cup", "jug"] kinds: cup, bottle, pitcher, bucket, bowl, tall, wide), levels ([1, 0]: fractions full), mode ("pour"|"scoops"), scoop ("cup"), holds ([2, 2, 3]: scoops each container holds, scoops mode), ask ("more"|"less"|"full"|"empty")',
   {'containers': ['jug', 'cup'], 'levels': [1, 0], 'mode': 'pour'},
   'Pouring water between real containers at the water tray -> pouring on screen -> "holds more / holds less" and counting scoops.',
-  near='jug (scale false, jugs), volume (capacity)')
+  near='pitcher (scale false, pitchers), volume (capacity)')
 P('placescene', 'Position scene (where is it?)', 34, 120, 'PK-1', 'K.G.A.1, 1.G (readiness)',
   'A picture scene (bedroom, park, classroom, farm) with toys to drag on, under, next to, between, behind, in front of, inside; the position sentence is read.',
   'Pick a scene and 2-4 movable objects; dragging one reads "The cat is under the bed" (or "between the tree and the house"). '
@@ -513,14 +513,14 @@ P('placescene', 'Position scene (where is it?)', 34, 120, 'PK-1', 'K.G.A.1, 1.G 
   'Moving real toys in a small-world tray -> dragging them in the scene -> saying the sentence, then the scene from above as a map.',
   near='position, gridmap (items)')
 P('shapehunt', 'Shape hunt (everyday objects)', 35, 110, 'PK-2', 'K.G.A.1, K.G.A.2, K.G.B.4, 1.G.A.1',
-  'Pictures of everyday things (tin, ball, box, party hat, clock, door, pizza slice) to sort by the shape inside them: tap one to see the 2D or 3D shape over it.',
-  'A shelf or a room of everyday objects. Drag each into a shape hoop (cylinder, sphere, cube, cuboid, cone, pyramid; or '
-  'circle, triangle, square, rectangle); tapping an object lays its shape over the picture (the tin becomes a cylinder with '
+  'Pictures of everyday things (can, ball, box, party hat, clock, door, pizza slice) to sort by the shape inside them: tap one to see the 2D or 3D shape over it.',
+  'A shelf or a room of everyday objects. Drag each into a shape hoop (cylinder, sphere, cube, rectangular prism, cone, pyramid; or '
+  'circle, triangle, square, rectangle); tapping an object lays its shape over the picture (the can becomes a cylinder with '
   'its circle faces lit). "Almost" objects (a castle tower with bumps, a rounded box) show what is the same and what is not. '
   'Bridges real shape hunts in the classroom to the shape names and their faces, sides and corners.',
   'mode ("3d"|"2d"), shapes (the hoops: ["cylinder", "sphere"]), objects (["tin", "drum", "ball", "orange", "box", "party hat", "book", "dice", "clock", "door", "pizza slice", "window", "plate", "sign"]), overlay (true: shape drawn over), ask (a shape name to find)',
   {'mode': '3d', 'shapes': ['cylinder', 'sphere'], 'objects': ['tin', 'ball', 'drum', 'orange', 'box']},
-  'Finding shapes in the room and holding a real tin next to a cylinder -> the picture hunt with the shape laid over -> naming the shape and its faces.',
+  'Finding shapes in the room and holding a real can next to a cylinder -> the picture hunt with the shape laid over -> naming the shape and its faces.',
   near='shapes3d, shapes2d, objects (sorting hoops)')
 P('sequence', 'Sequence cards (first, then, next; day and night)', 36, 100, 'PK-1', 'K.MD (readiness), 1.MD.B.3 (readiness)',
   'Picture cards of a familiar sequence (seed, sprout, plant, flower; wake, eat, school, sleep; day and night) to put in order and say "first, then, next, last".',
@@ -588,20 +588,20 @@ P('numrods', 'Number rods (Cuisenaire-style, lengths 1 to 10)', 35, 200, 'PK-2',
   'Real number rods lined up on the table -> rods snapping into trains on screen -> "4 is double 2" and number bonds.',
   near='unitmeasure, cube, numbertrack')
 P('pourfill', 'Fill and count (capacity with cups)', 33, 120, 'PK-2', 'K.MD.A.1, K.MD.A.2, 1.MD.A.2 (readiness), 2.MD.A.1 (readiness)',
-  'Pour full cups (scoops, spoons) one at a time into a jug, bucket or bottle until it is full, and count the pours: "4 cups fill the jug".',
+  'Pour full cups (scoops, spoons) one at a time into a pitcher, bucket or bottle until it is full, and count the pours: "4 cups fill the pitcher".',
   'A container with a fill line at the top and a cup beside it. Tap Pour: the cup fills to its top line, tips into the '
   'container and a cube drops into the tally pot, so each pour is counted once; the level rises in equal steps. Half mode '
   '(the find-the-mistake problem): the cup is poured only half full, the container is not full after that many pours, and "Is each cup '
   'full?" is asked. Compare mode: two containers side by side filled with the same cup; the pour counts become two cube '
-  'towers to compare (more cups = greater capacity). Repeat mode: "4 cups fill 1 jug, 2 jugs?" shows the jugs with their '
+  'towers to compare (more cups = greater capacity). Repeat mode: "4 cups fill 1 pitcher, 2 pitchers?" shows the pitchers with their '
   'cups in equal groups. Overflow is shown if one pour too many is made.',
   'container ("jug"|"bucket"|"bottle"|"glass"|"pot"|"tank"|"cup"), cups (pours that fill it), unit ("cup"|"scoop"|"spoon"), '
   'half (true: half-full pours, the non-example), compare ({container, cups}: a second container), repeat (number of '
   'containers), answer',
   {'container': 'jug', 'cups': 4, 'unit': 'cup', 'answer': 4},
   'Pouring real cups of rice or water and dropping a cube for each -> pouring on screen with the tally -> "the capacity '
-  'is 4 cups" and the measuring jug scale later.',
-  near='jug, objects, cube')
+  'is 4 cups" and the measuring pitcher scale later.',
+  near='pitcher, objects, cube')
 P('seqcards', 'Sequence cards (days, months, events, line-ups)', 34, 200, 'PK-2', 'K.CC.A.1 (readiness), K.CC.A.2, K.CC.B.4 (ordinal readiness), 1.MD.B.3 (readiness), 2.MD.C.7 (readiness)',
   'Cards in order (the days of the week, the 12 months, the seasons, a day\'s events, or a line-up of pictures with 1st, 2nd, 3rd ... last) to line up, chant, turn over and find before, after, between, missing or the position.',
   'A row of big word cards (with a small picture and the order number, 1st to 12th, tap-to-show) that the class drags into '
@@ -624,11 +624,11 @@ P('estimateline', 'Estimate on a number line (place it, then check)', 34, 150, '
   'A line with only its ends (and halfway) labeled: drag the arrow to where a number goes, or read an arrow; then reveal the true position.',
   'Shows a line such as 10 to 20 or 0 to 50 with only the end numbers. Step 1: find halfway (a fold line or a tap on '
   '"Halfway" marks 15). Step 2: students drag an arrow to where 17 goes, or say what number an arrow shows. Step 3: '
-  'Check reveals all the ticks, the true place and how far off the estimate was ("1 too far"), with "closer to 10 or to '
+  'Check reveals all the tick marks, the true place and how far off the estimate was ("1 too far"), with "closer to 10 or to '
   '20?" shading each half. A bead-string strip under the line (10 beads per ten) links the line to counting. Rounds of '
   'several numbers build the sense of where numbers live on a line.',
   'from, to, n (the number to place, or "?" when reading an arrow at), at (where the arrow points), half (true: show '
-  'the halfway mark), ticks ("none"|"tens"|"fives"|"all"), reveal (false), beads (true: bead strip under the line)',
+  'the halfway mark), tick marks ("none"|"tens"|"fives"|"all"), reveal (false), beads (true: bead strip under the line)',
   {'from': 10, 'to': 20, 'n': 17, 'half': True, 'ticks': 'none'},
   'Placing a peg on a real bead string or a washing line -> dragging the arrow on an unmarked line and checking -> '
   'reading and estimating numbers on number lines and scales.',

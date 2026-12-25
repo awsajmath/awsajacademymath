@@ -3,7 +3,7 @@ mass in kg and g, equivalent masses, capacity in L and mL, equivalent capacities
 of rectilinear shapes). Not a lesson (the leading underscore keeps it from auto-loading).
 Re-exports the yb38 / yb23 / yb18 note and sheet helpers and adds big, plain pictures: analog and digital clocks, a
 day time line, a month calendar and a months chart, dot paper and square grids with polygons, number-line scales,
-kg dials, balances with labeled weights, measuring jugs in L and mL, a 1,000 bar model and labeled rectilinear shapes.
+kg dials, balances with labeled weights, measuring pitchers in L and mL, a 1,000 bar model and labeled rectilinear shapes.
 Every picture uses svg._svg."""
 import math
 import svg
@@ -340,7 +340,7 @@ def bal(left, right, tip="level", W_=400, fs=24, caps=(None, None)):
 
 # ---------------------------------------------------------------- capacity
 def jug(value, maxv=1000, n=10, labels=None, unit="mL", h=300, w=150, fs=32, write=False, lab=None, level_lab=False):
-    """a measuring jug: a scale from 0 to maxv with n equal intervals on the left; water up to value (None / 0 = empty).
+    """a measuring pitcher: a scale from 0 to maxv with n equal intervals on the left; water up to value (None / 0 = empty).
     labels: mark indexes to number ('all' = every mark, default: the top mark and the middle when it is whole).
     lab: a function value -> text (default '500 mL'; for liters use L_lab)."""
     lab = lab or (lambda v: f"{v:,g} {unit}")

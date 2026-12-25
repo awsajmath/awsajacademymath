@@ -90,18 +90,18 @@
       if (/^draw (?:brackets|parentheses)/i.test(String((P && P.text) || '').trim())) return null;      // the brackets are the answer: this line has none yet
       const D = s0.sol.did, ans = D.length ? D[D.length - 1].v : s0.sol.lines[0][0].v, hasBr = s0.T.some(x => x.t === '('), mixed = D.some(d => !d.inBr && (d.op === '×' || d.op === '÷')) && D.some(d => d.op === '+' || d.op === '−');
       const addLeft = i => s0.sol.lines[i].some(x => x.t === 'o' && (x.v === '+' || x.v === '−'));
-      const lead = (d, i) => d.inBr ? 'Brackets first' : (d.op === '×' || d.op === '÷') && addLeft(i) ? (d.op === '×' ? 'Multiply before you add or subtract' : 'Divide before you add or subtract') : d.op === '+' ? 'Now add' : d.op === '−' ? 'Now subtract' : d.op === '×' ? 'Now multiply' : 'Now divide';
-      const steps = [{ say: hasBr ? 'Look for brackets. Do the inside ones first.' : mixed ? 'No brackets. Multiply and divide first, left to right.' : 'Work left to right.', run: S => { S.lit = 0; }, anim: c => def.line(c, 0) }];
+      const lead = (d, i) => d.inBr ? 'Parentheses first' : (d.op === '×' || d.op === '÷') && addLeft(i) ? (d.op === '×' ? 'Multiply before you add or subtract' : 'Divide before you add or subtract') : d.op === '+' ? 'Now add' : d.op === '−' ? 'Now subtract' : d.op === '×' ? 'Now multiply' : 'Now divide';
+      const steps = [{ say: hasBr ? 'Look for parentheses. Do the inside ones first.' : mixed ? 'No parentheses. Multiply and divide first, left to right.' : 'Work left to right.', run: S => { S.lit = 0; }, anim: c => def.line(c, 0) }];
       D.forEach((d, i) => {
         const last = i === D.length - 1, eqs = `${fmt(d.a)} ${d.op} ${fmt(d.b)} = ${last ? SP('a', fmt(d.v)) : SP('o', fmt(d.v))}`;
-        const why = hasBr ? 'We work from the inside brackets out.' : mixed ? 'We multiply and divide before we add and subtract.' : 'The same kind of step goes left to right.';
-        const echo = (hasBr ? 'Brackets first. Then the rest. ' : mixed ? 'Multiply first. Then add or subtract. ' : 'Left to right. ') + `The answer is ${B(fmt(ans))}.`;
+        const why = hasBr ? 'We work from the inside parentheses out.' : mixed ? 'We multiply and divide before we add and subtract.' : 'The same kind of step goes left to right.';
+        const echo = (hasBr ? 'Parentheses first. Then the rest. ' : mixed ? 'Multiply first. Then add or subtract. ' : 'Left to right. ') + `The answer is ${B(fmt(ans))}.`;
         steps.push({ say: `${lead(d, i)}: ${eqs}.` + (last ? TK.EQ.end(why, echo) : ''), run: S => { S.k = i + 1; S.lit = i + 1 < D.length ? i + 1 : -1; }, anim: c => def.line(c, i + 1) });
       });
       // Try it: the student taps the sign of the part to do first; then each step's value is a box
       if (D.length > 1) steps[0].try = { move: true, ask: 'Which part do we do first? Tap its sign.', start: S => { S.lit = -1; S.k = 0; S.cm = { t: 'sign', pk: -1 }; },
         check: S => { const i = S.cm.pk; if (i < 0) return 'Tap a sign.'; const d = D[0], L = s0.sol.lines[0]; if (i === d.k) return true; let n = 0; for (let j = 0; j < i; j++) n += L[j].t === '(' ? 1 : L[j].t === ')' ? -1 : 0;
-          return d.inBr && !n ? 'Look for brackets.' : d.inBr && n && L.slice(0, d.k).filter(x => x.t === '(').length - L.slice(0, d.k).filter(x => x.t === ')').length > n ? 'Look at the inside brackets.' : (d.op === '×' || d.op === '÷') && (L[i].v === '+' || L[i].v === '−') ? '× and ÷ come before + and −.' : 'Work left to right.'; } };
+          return d.inBr && !n ? 'Look for parentheses.' : d.inBr && n && L.slice(0, d.k).filter(x => x.t === '(').length - L.slice(0, d.k).filter(x => x.t === ')').length > n ? 'Look at the inside parentheses.' : (d.op === '×' || d.op === '÷') && (L[i].v === '+' || L[i].v === '−') ? '× and ÷ come before + and −.' : 'Work left to right.'; } };
       return { eq: dn => `<span class="eq-op">${esc(s0.expr)} =</span>${TK.EQ.a(fmt(ans), dn)}`, steps, hint: 'Tap the sign of the step to do first.', hidden: true };
     },
     // Show me: the 2 numbers of this step slide down and become 1 number; the rest of the line comes down with them
@@ -158,7 +158,7 @@
       const i = +o.dataset.op;
       if (i === D.k) return ctx.act(() => { s.k++; s.bad = -1; });
       const L = s.sol.lines[s.k], tk = L[i], inBr = (() => { let d = 0; for (let j = 0; j < i; j++) { if (L[j].t === '(') d++; if (L[j].t === ')') d--; } return d > 0; })();
-      const hint = D.inBr && !inBr ? 'Brackets first.' : (D.op === '×' || D.op === '÷') && (tk.v === '+' || tk.v === '−') ? 'Multiply or divide first.' : 'Left to right.';
+      const hint = D.inBr && !inBr ? 'Parentheses first.' : (D.op === '×' || D.op === '÷') && (tk.v === '+' || tk.v === '−') ? 'Multiply or divide first.' : 'Left to right.';
       s.bad = i; ctx.draw(); ctx.toast(hint); setTimeout(() => { if (s.bad === i) { s.bad = -1; ctx.draw(); } }, 900);
     },
     summary: ctx => ({ expr: ctx.s.expr, k: ctx.s.k }),

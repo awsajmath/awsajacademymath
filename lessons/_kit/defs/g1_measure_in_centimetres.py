@@ -450,7 +450,7 @@ def DRAWL(n):
 
 add_support(L, {
     "prereq": [
-        SUP(["Lay real cubes along a pencil, touching, no gaps.", "Count the cubes: 4."], ["Tick each cube in the picture as you count."], "“Cubes must touch, so each one is 1 unit.”", [CUBES(4)]),
+        SUP(["Lay real cubes along a pencil, touching, no gaps.", "Count the cubes: 4."], ["Check off each cube in the picture as you count."], "“Cubes must touch, so each one is 1 unit.”", [CUBES(4)]),
         SUP(["Hold a bottle. Run a finger from the bottom to the top: height.", "Run a finger across a table: length."], ["Point to the arrow: it goes up. Up is height."],
             "“Across is length. Up from the bottom is height.”", [{"k": "unitmeasure", "mode": "height", "items": [{"name": "bottle", "len": 6, "color": "blue"}]}]),
         SUP(["Lay 7 cubes in a row.", "Touch and count: 1, 2, 3, 4, 5, 6, 7."], ["Write the numbers on a strip: 1 to 7.", "Find the gap after 4: 5."],

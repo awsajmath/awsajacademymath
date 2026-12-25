@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the value of the 4 in 3,482?",
    "look_for": {
     "right": "5: 400 · 6: 10 tens · 7: 70",

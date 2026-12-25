@@ -267,7 +267,7 @@ def poly_pic(pts, W=280, H=220, fill=None, labels=None, fs=22, ra=True, ticks=Fa
              pad=16, rot=0.0):
     """A polygon (class shp) drawn to scale from abstract corners (y up).
     labels: one text per side (side i from corner i to corner i + 1), outside the shape; '' for none.
-    ra: the small square in every 90° corner. ticks: marks on equal sides.
+    ra: the small square in every 90° corner. tick marks: marks on equal sides.
     angles: {corner: (text, unknown)} inside the shape on the corner's middle line, with an arc (red for an unknown);
             text None at a 90° corner: the square only.
     ext: (corner, text): the side into that corner carried on past it (class ext) and the angle outside labeled.

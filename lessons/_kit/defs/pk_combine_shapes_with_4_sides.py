@@ -94,7 +94,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We join shapes with 4 sides to make new shapes, and fold them to see shapes inside: “The shapes make a ___.” “I can fold this shape to make a ___.”</p>
 <div class="dnm"><b>Do not miss:</b> shapes join edge to edge: no gaps, no overlaps.</div>
 <h4>Key model</h4><p>Flat paper squares and rectangles that children can push together and fold.</p>
-<h4>Avoid</h4><p>The word “half” and fractions. 3-D words (cube, cuboid).</p>""",
+<h4>Avoid</h4><p>The word “half” and fractions. 3-D words (cube, rectangular prism).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes, 3 minutes. Read each question aloud; children point first, then circle. Review: position, heavier.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Point to the square.</li><li>Point to the rectangle.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot name a square and a rectangle, trace and count 4 sides on real tiles first (Step 1).</div>""",
@@ -266,9 +266,9 @@ _add26(L, {
 
 L["warm4_guides"] = [
     _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 5."],
-          point="We see 5 dots like a dice: 4 corners and 1 in the middle.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot.",
+          point="We see 5 dots like a die: 4 corners and 1 in the middle.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot.",
           watch="Counting the middle dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 5}],
-          support=_S(["Put 5 counters on the dots.", "Move each one as you count: 1 to 5."], ["Draw the 5 dots.", "Tick each one as you count."],
+          support=_S(["Put 5 counters on the dots.", "Move each one as you count: 1 to 5."], ["Draw the 5 dots.", "Check off each one as you count."],
                      "“The last number tells how many: 5.”", [{"k": "dotcards", "n": 5}, {"k": "fingers", "n": 5}])),
     _gd26(intro="In this box we count the ducks.", steps=["Touch each duck.", "Count: 1, 2, 3, 4.", "Circle 4."],
           point="One number for each duck. The last number tells how many: 4.", ell="Frame: “There are 4 ducks.”", tier2="Put a counter on each duck.",

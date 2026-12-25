@@ -45,7 +45,7 @@ def kind(text, answer):
     if _EXPLAIN.search(text) and not core:
         return "explain"
     # many right answers (a filled-in frame "0.235 = 0.2 + 0.03 + []" has one; a True / False or Yes / No answer has one;
-    # "Partition 0.35 in 2 ways" with half-filled models has one per model)
+    # "Break apart 0.35 in 2 ways" with half-filled models has one per model)
     yn = re.match(r"\s*(?:True|False|Yes|No)\b", answer or "", re.I)
     if (_OPEN_A.search(answer or "") and not yn) or (_OPEN_Q.search(text) and "=" not in frame and re.search(r"\bor\b", answer or "")):
         return "open"

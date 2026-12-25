@@ -347,10 +347,10 @@
   "pic": {
    "fp": "idbxyt",
    "make": [
-    ["Use a jug drawing for the tank. At 0 minutes, color it up to 50 liters.", [{"k": "own", "marks": [["ring", 104, 48, 28, 28]], "h": 170}, {"k": "jug", "jugs": [{"max": 50, "step": 10, "lev": 50, "unit": "L", "t": "0 min"}]}]],
-    ["Read the graph at 1 minute. Color the next jug up to 40 liters.", [{"k": "own", "marks": [["ring", 184, 82, 28, 28]], "h": 170}, {"k": "jug", "jugs": [{"max": 50, "step": 10, "lev": 50, "unit": "L", "t": "0 min"}, {"max": 50, "step": 10, "lev": 40, "unit": "L", "t": "1 min"}]}]],
-    ["Read the graph at 2 minutes. Color the next jug up to 30 liters.", [{"k": "own", "marks": [["ring", 264, 116, 28, 28]], "h": 170}, {"k": "jug", "jugs": [{"max": 50, "step": 10, "lev": 50, "unit": "L", "t": "0 min"}, {"max": 50, "step": 10, "lev": 40, "unit": "L", "t": "1 min"}, {"max": 50, "step": 10, "lev": 30, "unit": "L", "t": "2 min"}]}]],
-    ["Now read the graph at 3 minutes. How high do you color the last jug?", [{"k": "own", "marks": [["ring", 344, 116, 28, 28]], "h": 170}, {"k": "jug", "jugs": [{"max": 50, "step": 10, "lev": 50, "unit": "L", "t": "0 min"}, {"max": 50, "step": 10, "lev": 40, "unit": "L", "t": "1 min"}, {"max": 50, "step": 10, "lev": 30, "unit": "L", "t": "2 min"}, {"max": 50, "step": 10, "lev": 0, "unit": "L", "t": "3 min"}]}]]
+    ["Use a pitcher drawing for the tank. At 0 minutes, color it up to 50 liters.", [{"k": "own", "marks": [["ring", 104, 48, 28, 28]], "h": 170}, {"k": "jug", "jugs": [{"max": 50, "step": 10, "lev": 50, "unit": "L", "t": "0 min"}]}]],
+    ["Read the graph at 1 minute. Color the next pitcher up to 40 liters.", [{"k": "own", "marks": [["ring", 184, 82, 28, 28]], "h": 170}, {"k": "jug", "jugs": [{"max": 50, "step": 10, "lev": 50, "unit": "L", "t": "0 min"}, {"max": 50, "step": 10, "lev": 40, "unit": "L", "t": "1 min"}]}]],
+    ["Read the graph at 2 minutes. Color the next pitcher up to 30 liters.", [{"k": "own", "marks": [["ring", 264, 116, 28, 28]], "h": 170}, {"k": "jug", "jugs": [{"max": 50, "step": 10, "lev": 50, "unit": "L", "t": "0 min"}, {"max": 50, "step": 10, "lev": 40, "unit": "L", "t": "1 min"}, {"max": 50, "step": 10, "lev": 30, "unit": "L", "t": "2 min"}]}]],
+    ["Now read the graph at 3 minutes. How high do you color the last pitcher?", [{"k": "own", "marks": [["ring", 344, 116, 28, 28]], "h": 170}, {"k": "jug", "jugs": [{"max": 50, "step": 10, "lev": 50, "unit": "L", "t": "0 min"}, {"max": 50, "step": 10, "lev": 40, "unit": "L", "t": "1 min"}, {"max": 50, "step": 10, "lev": 30, "unit": "L", "t": "2 min"}, {"max": 50, "step": 10, "lev": 0, "unit": "L", "t": "3 min"}]}]]
    ],
    "see": [
     ["Look at the graph. Saad talks about 3 minutes. Find 3 at the bottom.", {"k": "own", "marks": [["ring", 340, 242, 36, 34]]}],

@@ -27,11 +27,11 @@ sys.path.insert(0, str(HERE / "strands"))
 import multdiv_params  # noqa: E402  (the Multiplication and Division types' own wording and size-class params)
 import measure_params  # noqa: E402  (the Measurement types' and the mean's own wording and size-class params)
 import clockmoney_params  # noqa: E402  (clock_read and money_count: the lesson's own question, frame and size)
-import rulerjug_params  # noqa: E402  (the Measurement picture types: the lesson's wording and its ruler, jug, dial or thermometer style)
+import rulerjug_params  # noqa: E402  (the Measurement picture types: the lesson's wording and its ruler, pitcher, dial or thermometer style)
 import compare_params  # noqa: E402  (the PK / K picture comparisons: the lesson's words, objects and Harder kind)
 import charts_params  # noqa: E402  (the chart types' params, read from the lesson problem's own picture and words)
 import balance_params  # noqa: E402  (the balance types: the lesson's own balance, read from its picture; heavier / lighter, cubes)
-import timetable_params  # noqa: E402  (the timetable types: the lesson's own timetable or time line, its question and answer form)
+import timetable_params  # noqa: E402  (the schedule types: the lesson's own schedule or time line, its question and answer form)
 import heavy_params  # noqa: E402  (heavier / lighter without a balance: two pictures or a child's hands; the lesson's look and words)
 import addsub_params  # noqa: E402  (the Addition and Subtraction round 3 types: the lesson's operation, form, kind and its own instruction)
 import fractions_params  # noqa: E402  (the Fractions types: the lesson's lettered choices, its order and kind)
@@ -293,7 +293,7 @@ def _chart_ok(t, text, pic):
     if t.startswith("bal_"):
         return balance_params.ok(t, text, getattr(pic, "svg", ""))  # one tipped (or level) balance of the lesson's own kind
     if t.startswith("tt_"):
-        return timetable_params.ok(t, text, getattr(pic, "svg", ""))  # one of the lessons' timetables, or a time line
+        return timetable_params.ok(t, text, getattr(pic, "svg", ""))  # one of the lessons' schedules, or a time line
     if t.startswith("hv_"):
         return heavy_params.ok(t, text, getattr(pic, "svg", ""))  # no balance; hv_hands: the child holding two things
     return not t.startswith("chart_") or bool(charts_params.wording(t, text, getattr(pic, "svg", "")))
@@ -535,13 +535,13 @@ def params_for(t, text, grade, answer="", pic=()):
     if t in ("clock_read", "money_count", "clock_match", "time_words", "time_digital", "time_ampm"):
         P.update(clockmoney_params.wording(t, text, answer, pic))  # the lesson's question, answer frame and size (s, af)
     if t.startswith("rj_"):
-        P.update(rulerjug_params.wording(t, text, answer, pic))  # the lesson's ruler, jug, dial or thermometer style; af, st
+        P.update(rulerjug_params.wording(t, text, answer, pic))  # the lesson's ruler, pitcher, dial or thermometer style; af, st
     if t.startswith("bal_"):
         P.update(balance_params.wording(t, text, answer, pic, grade))  # the lesson's balance style, question and tier
         P["key"] = None  # the tier is set here (no numbers to size it by)
         return P
     if t.startswith("tt_"):
-        P.update(timetable_params.wording(t, text, answer, pic, grade))  # the lesson's timetable or time line, question, form tier
+        P.update(timetable_params.wording(t, text, answer, pic, grade))  # the lesson's schedule or time line, question, form tier
         P["key"] = None
         return P
     if t.startswith("hv_"):

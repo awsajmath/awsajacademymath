@@ -40,7 +40,7 @@ def dgrid(shade=0, shade2=0, s=200, tenths=False, write=False, label=None, fs=26
 # ---------------------------------------------------------------- bars of 10 equal parts
 def bar10(k=0, k2=0, w=520, h=64, ticks=False, fs=24, write=False, unequal=False, brace=False):
     """A bar that is 1 whole, cut into 10 equal parts; k parts shaded yellow, then k2 in blue.
-    ticks: label every part boundary 0/10 ... 10/10 under the bar. unequal: 10 parts of different sizes (NOT tenths).
+    tick marks: label every part boundary 0/10 ... 10/10 under the bar. unequal: 10 parts of different sizes (NOT tenths).
     brace: '1 whole' written above the bar."""
     top = 40 if brace else 6
     x0 = 24 if ticks else 6

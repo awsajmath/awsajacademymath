@@ -46,16 +46,16 @@
  "wedo-0": {
   "goal": "We decide: which can hold more?",
   "steps": [
-   "Think: fill A. Pour it into B, the jug.",
-   "It does not fill the jug.",
-   "So circle B, the jug. It can hold more."
+   "Think: fill A. Pour it into B, the pitcher.",
+   "It does not fill the pitcher.",
+   "So circle B, the pitcher. It can hold more."
   ],
-  "why": "The jug can hold more: it has a greater capacity.",
+  "why": "The pitcher can hold more: it has a greater capacity.",
   "say": [
-   "The jug can hold more.",
+   "The pitcher can hold more.",
    "It has a greater capacity."
   ],
-  "answer": "B, the jug, can hold more."
+  "answer": "B, the pitcher, can hold more."
  },
  "youdo-0": {
   "goal": "We decide: which can hold more?",
@@ -103,7 +103,7 @@
   "pic": {
    "fp": "o8ure6",
    "make": [
-    ["Take a clear cup and a jug of water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 12, 122, 192, "w"]]}],
+    ["Take a clear cup and a pitcher of water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 12, 122, 192, "w"]]}],
     ["Pour. Make your cup look like the picture.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 193.3, 160, 8.699999999999989, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"]]}],
     ["Touch the top of the cup. Touch the water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 193.3, 160, 8.699999999999989, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["line", 6, 14, 140, 14, "r"]]}]
    ],
@@ -132,7 +132,7 @@
   "pic": {
    "fp": "yxvkv4",
    "make": [
-    ["Take a clear cup and a jug of water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 12, 122, 192, "w"]]}],
+    ["Take a clear cup and a pitcher of water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 12, 122, 192, "w"]]}],
     ["Pour. Make your cup look like the picture.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 167.3, 160, 34.69999999999999, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"]]}],
     ["Touch the top of the cup. Touch the water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 167.3, 160, 34.69999999999999, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["line", 6, 14, 140, 14, "r"], ["line", 12, 50.2, 134, 50.2, "b"]]}]
    ],
@@ -160,7 +160,7 @@
   "pic": {
    "fp": "1elw662",
    "make": [
-    ["Take a clear cup and a jug of water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 12, 122, 192, "w"]]}],
+    ["Take a clear cup and a pitcher of water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 12, 122, 192, "w"]]}],
     ["Pour. Make your cup look like the picture.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 70.2, 160, 131.8, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"]]}],
     ["Touch the top of the cup. Touch the water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 70.2, 160, 131.8, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["line", 6, 14, 140, 14, "r"], ["line", 12, 177.5, 134, 177.5, "b"]]}]
    ],
@@ -219,7 +219,7 @@
   "pic": {
    "fp": "dmgv9q",
    "make": [
-    ["Take a clear cup and a jug of water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"]]}],
+    ["Take a clear cup and a pitcher of water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"]]}],
     ["Pour some water. Is it close to the top yet?", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 106.4, 160, 95.6, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 130, 122, 74, "b"]]}],
     ["Pour more, slowly. Leave a small gap at the top.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 106.4, 160, 95.6, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 130, 122, 74, "b"], ["line", 6, 14, 140, 14, "r"], ["arrow", 73, 122, 73, 62, "b"], ["t", 73, 38, "?", "r", 34]]}]
    ],
@@ -253,7 +253,7 @@
   "pic": {
    "fp": "o8ure6",
    "make": [
-    ["Take a clear cup and a jug of water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"]]}],
+    ["Take a clear cup and a pitcher of water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"]]}],
     ["Do not pour. Look at the picture: match it.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"]]}],
     ["Put your finger in the cup. Is it wet?", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["arrow", 73.0, 2, 73.0, 174, "r"]]}]
    ],
@@ -286,7 +286,7 @@
   "pic": {
    "fp": "189jxy7",
    "make": [
-    ["Take a clear cup and a jug of water.", {"k": "own", "crop": [-240, -8, 330, 220], "marks": [["fill", -192, 44, 160, 152, "b"], ["path", "M-194,18 V198 H-30 V34 L-16,18", "n"], ["path", "M-194,58 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 12, 56, 186, "w"]]}],
+    ["Take a clear cup and a pitcher of water.", {"k": "own", "crop": [-240, -8, 330, 220], "marks": [["fill", -192, 44, 160, 152, "b"], ["path", "M-194,18 V198 H-30 V34 L-16,18", "n"], ["path", "M-194,58 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 12, 56, 186, "w"]]}],
     ["Pour. Make your cup look like the picture.", {"k": "own", "crop": [-240, -8, 330, 220], "marks": [["fill", -192, 107.7, 160, 88.3, "b"], ["path", "M-194,18 V198 H-30 V34 L-16,18", "n"], ["path", "M-194,58 q-36,0 -36,36 t36,36", "n"]]}],
     ["Touch the top of the cup. Touch the water.", {"k": "own", "crop": [-240, -8, 330, 220], "marks": [["fill", -192, 107.7, 160, 88.3, "b"], ["path", "M-194,18 V198 H-30 V34 L-16,18", "n"], ["path", "M-194,58 q-36,0 -36,36 t36,36", "n"], ["line", 6, 14, 74, 14, "r"]]}]
    ],
@@ -314,13 +314,13 @@
   "pic": {
    "fp": "1elw662",
    "make": [
-    ["Take a clear jug. It has no water yet.", {"k": "own", "crop": [-6, -6, 240, 208], "marks": [["fill", 12, 30, 128, 158, "w"]]}],
+    ["Take a clear pitcher. It has no water yet.", {"k": "own", "crop": [-6, -6, 240, 208], "marks": [["fill", 12, 30, 128, 158, "w"]]}],
     ["Pour in water. Make it look like the picture.", {"k": "own", "crop": [-6, -6, 240, 208]}],
-    ["Touch the top of the jug. Touch the water.", {"k": "own", "crop": [-6, -6, 240, 208], "marks": [["line", 4, 28, 146, 28, "r"], ["line", 12, 52.3, 140, 52.3, "b"]]}]
+    ["Touch the top of the pitcher. Touch the water.", {"k": "own", "crop": [-6, -6, 240, 208], "marks": [["line", 4, 28, 146, 28, "r"], ["line", 12, 52.3, 140, 52.3, "b"]]}]
    ],
    "see": [
-    ["Look at the jug. Find the water.", {"k": "own"}],
-    ["Point to the top of the jug.", {"k": "own", "crop": [-6, -6, 240, 208], "marks": [["line", 4, 28, 146, 28, "r"]]}],
+    ["Look at the pitcher. Find the water.", {"k": "own"}],
+    ["Point to the top of the pitcher.", {"k": "own", "crop": [-6, -6, 240, 208], "marks": [["line", 4, 28, 146, 28, "r"]]}],
     ["Point to the water. Is there a gap at the top?", {"k": "own", "crop": [-6, -6, 240, 208], "marks": [["line", 4, 28, 146, 28, "r"], ["line", 12, 52.3, 140, 52.3, "b"]]}],
     ["So circle the words that fit.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["empty", "nearly empty", "nearly full", "full"]}]]
    ]
@@ -357,30 +357,30 @@
   }
  },
  "youdo-5": {
-  "goal": "We decide: is Lulwa right that the jug has more water?",
+  "goal": "We decide: is Lulwa right that the pitcher has more water?",
   "steps": [
-   "Look inside the jug. It is empty.",
+   "Look inside the pitcher. It is empty.",
    "Look inside the glass. It has water.",
-   "A big jug can be empty.",
+   "A big pitcher can be empty.",
    "So circle False. The glass has more water."
   ],
-  "why": "Look inside, not at the size. The jug is empty.",
+  "why": "Look inside, not at the size. The pitcher is empty.",
   "say": [
-   "A big jug can be empty.",
+   "A big pitcher can be empty.",
    "I look inside."
   ],
-  "answer": "False. The jug is empty, so the glass has more water.",
+  "answer": "False. The pitcher is empty, so the glass has more water.",
   "pic": {
-   "fp": "142un14",
+   "fp": "622v54",
    "make": [
-    ["Take a big jug and a small glass.", {"k": "own", "crop": [-6, -6, 370, 222], "marks": [["fill", 256, 20, 86, 128, "w"]]}],
+    ["Take a big pitcher and a small glass.", {"k": "own", "crop": [-6, -6, 370, 222], "marks": [["fill", 256, 20, 86, 128, "w"]]}],
     ["Pour water in the glass only.", {"k": "own", "crop": [-6, -6, 370, 222]}],
-    ["Put your hand in the jug. Is there any water?", {"k": "own", "crop": [-6, -6, 370, 222], "marks": [["arrow", 65, 24, 65, 130, "r"], ["t", 97, 90, "?", "r", 34]]}]
+    ["Put your hand in the pitcher. Is there any water?", {"k": "own", "crop": [-6, -6, 370, 222], "marks": [["arrow", 65, 24, 65, 130, "r"], ["t", 97, 90, "?", "r", 34]]}]
    ],
    "see": [
-    ["Read it two times. Look at the jug and glass.", {"k": "own"}],
-    ["The jug is bigger. Trace it.", {"k": "own", "crop": [-6, -6, 370, 222], "marks": [["path", "M0,10 L10,25 V160 H120 V10", "g"]]}],
-    ["Look inside the jug. Do you see water?", {"k": "own", "crop": [-6, -6, 370, 222], "marks": [["arrow", 65, 0, 65, 130, "r"]]}],
+    ["Read it two times. Look at the pitcher and glass.", {"k": "own"}],
+    ["The pitcher is bigger. Trace it.", {"k": "own", "crop": [-6, -6, 370, 222], "marks": [["path", "M0,10 L10,25 V160 H120 V10", "g"]]}],
+    ["Look inside the pitcher. Do you see water?", {"k": "own", "crop": [-6, -6, 370, 222], "marks": [["arrow", 65, 0, 65, 130, "r"]]}],
     ["Look inside the glass. Do you see water?", {"k": "own", "crop": [-6, -6, 370, 222], "marks": [["arrow", 65, 0, 65, 130, "r"], ["arrow", 301, 0, 301, 66, "r"]]}],
     ["So is Lulwa right? Circle True or False.", [{"k": "own", "h": 165}, {"k": "cards", "items": ["True", "False"]}]]
    ]
@@ -404,7 +404,7 @@
   "pic": {
    "fp": "ndwuug",
    "make": [
-    ["Take a clear cup and a jug of water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"]]}],
+    ["Take a clear cup and a pitcher of water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"]]}],
     ["Touch the bottom of the cup. The water goes here.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["arrow", 73, 60, 73, 196, "r"]]}],
     ["Pour very slowly. Stop when you have a little.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["path", "M-14,18 Q14,-4 44,12", "b"], ["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["arrow", 44, 12, 62, 60, "b"], ["t", 73, 180, "?", "r", 34]]}]
    ],
@@ -599,6 +599,6 @@
   ],
   "answer": "Draw water close to the top, but not to the top.",
   "note": "Any water line close to the top, but not at the top, is right.",
-  "pic": {"fp": "3dhqux", "make": [["Take a clear cup and a jug of water.", {"k": "own", "marks": [["fill", -192, 8, 160, 152, "b"], ["path", "M-194,-18 V162 H-30 V-2 L-16,-18", "n"], ["path", "M-194,22 q-36,0 -36,36 t36,36", "n"]], "crop": [-240, -30, 476, 206]}], ["Pour some water. Is it close to the top yet?", {"k": "own", "marks": [["fill", -192, 64.4, 160, 95.6, "b"], ["path", "M-194,-18 V162 H-30 V-2 L-16,-18", "n"], ["path", "M-194,22 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 97, 148, 63, "b"]], "crop": [-240, -30, 476, 206]}], ["Pour more, slowly. Leave a small gap at the top.", {"k": "own", "marks": [["fill", -192, 64.4, 160, 95.6, "b"], ["path", "M-194,-18 V162 H-30 V-2 L-16,-18", "n"], ["path", "M-194,22 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 97, 148, 63, "b"], ["line", 4, 12, 168, 12, "r"], ["arrow", 86, 90, 86, 56, "b"], ["t", 86, 34, "?", "r", 34]], "crop": [-240, -30, 476, 206]}]], "see": [["Look at the cup. It has no water.", {"k": "own"}], ["Point to the top of the cup.", {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"]], "crop": [-4, -8, 240, 184]}], ["Go down a little. Leave a small gap.", {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"], ["arrow", 86, 12, 86, 40, "b"]], "crop": [-4, -8, 240, 184]}], ["So draw a line there. Color the water under it.", {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"], ["arrow", 86, 12, 86, 40, "b"], ["t", 86, 104, "?", "b", 50]], "crop": [-4, -8, 240, 184]}]], "write": [{"k": "own", "marks": [["line", 4, 12, 168, 12, "r"]], "crop": [-4, -8, 240, 184]}, {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"], ["arrow", 86, 12, 86, 40, "b"]], "crop": [-4, -8, 240, 184]}, {"k": "own", "marks": [["line", 12, 40, 160, 40, "b"], ["t", 86, 104, "?", "b", 50]], "crop": [-4, -8, 240, 184]}, {"k": "own", "marks": [["fill", 12, 40, 148, 120, "b"], ["line", 12, 40, 160, 40, "b"]], "crop": [-4, -8, 240, 184]}]}
+  "pic": {"fp": "3dhqux", "make": [["Take a clear cup and a pitcher of water.", {"k": "own", "marks": [["fill", -192, 8, 160, 152, "b"], ["path", "M-194,-18 V162 H-30 V-2 L-16,-18", "n"], ["path", "M-194,22 q-36,0 -36,36 t36,36", "n"]], "crop": [-240, -30, 476, 206]}], ["Pour some water. Is it close to the top yet?", {"k": "own", "marks": [["fill", -192, 64.4, 160, 95.6, "b"], ["path", "M-194,-18 V162 H-30 V-2 L-16,-18", "n"], ["path", "M-194,22 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 97, 148, 63, "b"]], "crop": [-240, -30, 476, 206]}], ["Pour more, slowly. Leave a small gap at the top.", {"k": "own", "marks": [["fill", -192, 64.4, 160, 95.6, "b"], ["path", "M-194,-18 V162 H-30 V-2 L-16,-18", "n"], ["path", "M-194,22 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 97, 148, 63, "b"], ["line", 4, 12, 168, 12, "r"], ["arrow", 86, 90, 86, 56, "b"], ["t", 86, 34, "?", "r", 34]], "crop": [-240, -30, 476, 206]}]], "see": [["Look at the cup. It has no water.", {"k": "own"}], ["Point to the top of the cup.", {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"]], "crop": [-4, -8, 240, 184]}], ["Go down a little. Leave a small gap.", {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"], ["arrow", 86, 12, 86, 40, "b"]], "crop": [-4, -8, 240, 184]}], ["So draw a line there. Color the water under it.", {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"], ["arrow", 86, 12, 86, 40, "b"], ["t", 86, 104, "?", "b", 50]], "crop": [-4, -8, 240, 184]}]], "write": [{"k": "own", "marks": [["line", 4, 12, 168, 12, "r"]], "crop": [-4, -8, 240, 184]}, {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"], ["arrow", 86, 12, 86, 40, "b"]], "crop": [-4, -8, 240, 184]}, {"k": "own", "marks": [["line", 12, 40, 160, 40, "b"], ["t", 86, 104, "?", "b", 50]], "crop": [-4, -8, 240, 184]}, {"k": "own", "marks": [["fill", 12, 40, 148, 120, "b"], ["line", 12, 40, 160, 40, "b"]], "crop": [-4, -8, 240, 184]}]}
  }
 }

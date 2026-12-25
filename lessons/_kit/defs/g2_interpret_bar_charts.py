@@ -188,7 +188,7 @@ attach(L, {
           "Frame: “Jassim is not right because the scale goes up in ___.”", "Count up the scale in 10s.", "Agreeing with Jassim. Response: “Each mark is 10.”",
           tell="“Check the scale first.”", reveals="Reads the scale. Skip if overloaded.", tools=[{"k": "barchart", "cats": ["Mon", "Tue", "Wed", "Thu"], "vals": [40, 30, 50, 45], "step": 10, "max": 60, "title": "After-school club", "axis": "children"}, NL(0, 60, 10)]),
         N("In this problem we find the total.", "★★★ Add every bar: 8 + 6 + 4 + 3 = 21 children.", ["Read each bar.", "Write the 4 numbers.", "Add: 8 + 6 = 14, + 4 = 18, + 3 = 21."],
-          "Frame: “There are 21 children in the class.”", "Add 2 at a time on the grid.", "Missing a bar. Response: “Tick each bar as you add it.”",
+          "Frame: “There are 21 children in the class.”", "Add 2 at a time on the grid.", "Missing a bar. Response: “Check off each bar as you add it.”",
           tell="“Step 1: read every bar. Step 2: add.”", reveals="Totals the data. Skip if overloaded.", tools=[{"k": "barchart", "cats": ["apple", "banana", "grapes", "orange"], "vals": [8, 6, 4, 3], "step": 1, "max": 10, "title": "Our favorite fruit", "axis": "children"}, NL(0, 25)]),
     ],
     "exit": [

@@ -1,7 +1,7 @@
 """Shared drawings for the custom CCSS lessons of batch 6 (G5 volume of composite solids, G5 fraction line plots,
 G5 classify two-dimensional figures in a hierarchy). Not a lesson (the leading underscore keeps it from auto-loading).
 Pictures: solids made of unit cubes and labelled rectangular prisms (oblique view), fraction line plots with X marks,
-quadrilaterals with equal-side ticks, right-angle marks and parallel arrows, a quadrilateral family tree, a triangle with
+quadrilaterals with equal-side tick marks, right-angle marks and parallel arrows, a quadrilateral family tree, a triangle with
 angles. Every picture uses svg._svg (width, height, viewBox)."""
 from fractions import Fraction
 import svg
@@ -210,7 +210,7 @@ def _frac_txt(x, y, v, fs=19, col=INK, bold=False, den=None):
 
 def fplot(lo, hi, den, data=(), ppu=None, rows=None, blank=False, unit="inches", what="Length", label_all=True,
           ring=None, W=400, fixed=False):
-    """a fraction line plot from lo to hi (Fractions or numbers), ticks every 1/den, each tick labelled (label_all) or
+    """a fraction line plot from lo to hi (Fractions or numbers), tick marks every 1/den, each tick mark labelled (label_all) or
     only the whole numbers. data: values (one X each). blank: an empty plot students fill (data-write). ring: a value
     whose column gets a red dashed ring (count it). Label under the line: what (unit)."""
     lo, hi = Fr(lo), Fr(hi)
@@ -311,7 +311,7 @@ def _right(p, q, r, s=13):
 
 
 QUADS = {
-    # name: (points, equal-side ticks per side, parallel arrows per side, right angles at vertices)
+    # name: (points, equal-side tick marks per side, parallel arrows per side, right angles at vertices)
     "square": ([(0, 0), (110, 0), (110, 110), (0, 110)], [1, 1, 1, 1], [1, 2, 1, 2], [0, 1, 2, 3]),
     "rectangle": ([(0, 0), (170, 0), (170, 96), (0, 96)], [1, 2, 1, 2], [1, 2, 1, 2], [0, 1, 2, 3]),
     "rhombus": ([(70, 0), (140, 58), (70, 116), (0, 58)], [1, 1, 1, 1], [1, 2, 1, 2], []),
@@ -323,7 +323,7 @@ QUADS = {
 
 
 def quad(kind, marks=True, fill="#cfe3f5", rot=0, scale=1.0, label=None, tag=None):
-    """one quadrilateral with its marks (equal-side ticks, parallel arrows, right angles). rot: turn (degrees), so a
+    """one quadrilateral with its marks (equal-side tick marks, parallel arrows, right angles). rot: turn (degrees), so a
     square can stand on a corner. label: a name under it. tag: a letter (A, B ...) in its corner."""
     import math
     pts, ticks, arr, rights = QUADS[kind]

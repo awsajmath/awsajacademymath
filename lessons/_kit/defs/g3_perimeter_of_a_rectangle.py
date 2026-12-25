@@ -159,7 +159,7 @@ attach(L, {
     ],
     "youdo": [
         N("In this problem we add all 4 sides.", "All 4 sides are labeled; add each once: 16.", ["Add 6 + 2 + 6 + 2.", "Write 16 cm."],
-          "Frame: “The perimeter is 16 cm.”", "Tick each side as you add it.", "Writing 8. Response: “Add all 4 sides.”",
+          "Frame: “The perimeter is 16 cm.”", "Check off each side as you add it.", "Writing 8. Response: “Add all 4 sides.”",
           tell="“Add every side once.”", tools=[G(6, 2)]),
         N("In this problem we double and add.", "2 × 9 + 2 × 4 = 18 + 8 = 26.", ["2 × 9 = 18.", "2 × 4 = 8.", "18 + 8 = 26 cm."],
           "Frame: “2 × 9 + 2 × 4 = 26 cm.”", "Label all 4 sides first.", "Writing 13. Response: “Double it.”",
@@ -208,7 +208,7 @@ def per(l, w, unit="cm", extra=None):
     """support card: perimeter of an l by w rectangle."""
     p = 2 * (l + w)
     return S([f"Make the rectangle with straws or strips: 2 of {l} {unit} and 2 of {w} {unit}.", f"Lay them end to end in a line: {l} + {w} + {l} + {w}.", f"Measure the line: {p} {unit}."],
-             [f"Draw the rectangle on grid paper. Write {l}, {w}, {l}, {w} on the sides.", f"Tick each side as you add. Or: {l} + {w} = {l + w}, double it: {p}."],
+             [f"Draw the rectangle on grid paper. Write {l}, {w}, {l}, {w} on the sides.", f"Check off each side as you add. Or: {l} + {w} = {l + w}, double it: {p}."],
              "“Perimeter is all the way around. Opposite sides are equal.”", [GRID(l, w) if l <= 20 else BAR([l, w, l, w], unit=unit), BAR([l, w, l, w], unit=unit)], extra)
 
 
@@ -225,7 +225,7 @@ done(L, warm=[
       "Area: count the squares. Rows × squares in a row.", "Frame: “3 rows of 4 is ___ squares.”", "Cover a 4 by 3 rectangle with square tiles.",
       "Writing 7 (3 + 4). Response: “Count every square. 3 rows of 4.”", [ARR(3, 4, showTotal=True), GRID(4, 3)],
       S(["Make 3 rows of 4 square tiles.", "Count in 4s: 4, 8, 12."], ["Draw the grid. Number each square.", "The last number is 12."], "“3 rows of 4 squares is 12 squares.”", [GRID(4, 3)])),
-    W("In this box we multiply 43 × 3.", ["Partition 43 into 40 and 3.", "40 × 3 = 120. 3 × 3 = 9.", "120 + 9 = 129."],
+    W("In this box we multiply 43 × 3.", ["Break apart 43 into 40 and 3.", "40 × 3 = 120. 3 × 3 = 9.", "120 + 9 = 129."],
       "Multiply the tens and the ones, then add.", "Frame: “43 × 3 is 3 groups of 43.”", "Build 3 groups of 43 with base 10 blocks.",
       "Writing 49 or 1,209. Response: “40 × 3 is 120. Then add 9.”", [COL("x", 43, 3)],
       S(["Build 43 three times with base 10 blocks.", "Tens: 12 tens = 120. Ones: 9. 129."], ["Draw 3 rows: 4 tens and 3 ones in each.", "120 + 9 = 129."], "“3 groups of 43. Tens, then ones.”", [COL("x", 43, 3), PV(129, ["H", "T", "O"])])),
@@ -236,8 +236,8 @@ done(L, warm=[
 ], sup={
     "prereq": [
         per(5, 3),
-        S(["Make 2 towers of 14 cubes.", "Count: 10 + 10 + 4 + 4 = 28."], ["Partition 14 into 10 and 4.", "Double each: 20 + 8 = 28."], "“Double 14 is 28.”", [COL("x", 14, 2), ARR(2, 14, showTotal=True)]),
-        S(["Make the rectangle with straws. Lay the 2 long straws side by side.", "They are the same length: 5 cm."], ["Draw the rectangle. Mark the 2 long sides with a tick.", "Same tick, same length."], "“Opposite sides of a rectangle are equal.”", [SH("rectangle"), GRID(5, 3)]),
+        S(["Make 2 towers of 14 cubes.", "Count: 10 + 10 + 4 + 4 = 28."], ["Break apart 14 into 10 and 4.", "Double each: 20 + 8 = 28."], "“Double 14 is 28.”", [COL("x", 14, 2), ARR(2, 14, showTotal=True)]),
+        S(["Make the rectangle with straws. Lay the 2 long straws side by side.", "They are the same length: 5 cm."], ["Draw the rectangle. Mark the 2 long sides with a tick mark.", "Same tick mark, same length."], "“Opposite sides of a rectangle are equal.”", [SH("rectangle"), GRID(5, 3)]),
     ],
     "ido": [per(5, 4), per(8, 4, extra="Double each side: 16 and 8. Then add: 24."), per(8, 4, extra="Add the length and the width: 12. Double: 24.")],
     "wedo": [

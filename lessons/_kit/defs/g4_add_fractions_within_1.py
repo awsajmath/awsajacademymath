@@ -1,5 +1,5 @@
 """G4 · Add fractions within 1. WRM Y5 Autumn Block 4 (Fractions A) Step 10.
-Sources: the step's Guide D teaching guide (lesson journey, teaching points, misconceptions, exit ticket), teaching slides
+Sources: the step's Guide D teaching guide (lesson trip, teaching points, misconceptions, exit ticket), teaching slides
 (fraction wall 1/4 + 3/8, worked examples 1/3 + 1/6, 3/4 + 1/12, abstract 7/20 + 2/5) and worksheet (bars, part-whole,
 missing numerators). One denominator is a multiple of the other; totals stay within 1 (Step 11 crosses 1).
 Pictures are our own: fraction bars of the same length that line up, and × arrows top and bottom."""
@@ -61,7 +61,7 @@ L = dict(
         P((2, 3), (1, 6), stars=1, total=False, a="4/6 + 1/6 = 5/6"),
         P((3, 8), (1, 4), stars=2, bars=False, a="3/8 + 2/8 = 5/8"),
         P((1, 6), (1, 2), stars=2, bars=False, a="1/6 + 3/6 = 4/6"),
-        dict(stars=2, prompt="A jug has 1/4 liter. Ali adds 5/8 liter. Find the total.",
+        dict(stars=2, prompt="A pitcher has 1/4 liter. Ali adds 5/8 liter. Find the total.",
              work=vis(eqa((1, 4), (5, 8))), a="2/8 + 5/8 = 7/8 liter"),
         dict(stars=3, prompt="Find the missing numerator.", svg=E((1, 3), "+", (None, 12), "=", (11, 12), fs=48),
              a="7 (1/3 = 4/12; 4/12 + 7/12 = 11/12)"),
@@ -149,8 +149,8 @@ finish(L, {
         n_add((2, 3), (1, 6)),
         n_add((3, 8), (1, 4), tell="“Which fraction changes? Only the quarters.”"),
         n_add((1, 6), (1, 2), tell="“The second fraction changes. Change it first.”"),
-        n_add((1, 4), (5, 8), intro="We find the total in the jug.", tell="“Add the two amounts. Write liter.”",
-              ell="Frame: “The jug has ___ liter.” Point to “adds”: we add."),
+        n_add((1, 4), (5, 8), intro="We find the total in the pitcher.", tell="“Add the two amounts. Write liter.”",
+              ell="Frame: “The pitcher has ___ liter.” Point to “adds”: we add."),
         n_gen("We find the missing numerator.", "1/3 = 4/12. 4/12 + ___/12 = 11/12, so the missing numerator is 7 (4 + 7 = 11).",
               ["Change 1/3 to twelfths: 4/12.", "4 + ___ = 11.", "Write 7."], "Frame: “4 + ___ = 11.”",
               "Bar of 12: shade 4, then count on to 11.", "Writing 10 (11 − 1). Response: “Change 1/3 first.”",
@@ -232,8 +232,8 @@ _add_support(L, {
                   ["Draw 2 bars: shade 1/2 and 1/4.", "Cut the half into quarters: 3 quarters shaded.", "Shade 2/6 on a third bar: smaller than 3/4."],
                   "“Adding makes more. 2/6 is less than 1/2, so it cannot be the total.”", [tools_fl([2, 4, 6], marks=["3/4", "2/6"]), tools_fb(4, 3)])],
     "youdo": [_sa((1, 2), (1, 4)), _sa((1, 5), (2, 10)), _sa((2, 3), (1, 6)), _sa((3, 8), (1, 4)), _sa((1, 6), (1, 2)),
-              _sup(["Fill a 1 liter jug to 1/4 liter (2 eighths) with water.", "Pour in 5/8 liter more.", "Read the jug: 7/8 liter."],
-                   ["Draw a jug marked in eighths.", "Shade 2 eighths, then 5 eighths: 7/8."],
+              _sup(["Fill a 1 liter pitcher to 1/4 liter (2 eighths) with water.", "Pour in 5/8 liter more.", "Read the pitcher: 7/8 liter."],
+                   ["Draw a pitcher marked in eighths.", "Shade 2 eighths, then 5 eighths: 7/8."],
                    "“1/4 liter is 2/8 liter. 2 eighths + 5 eighths = 7 eighths.”", [tools_fl([4, 8], marks=["2/8", "7/8"]), tools_fb(8, 7)]),
               _sup(["Take a strip of 12 twelfths. Lay 1/3 over it: 4 twelfths.", "Count on from 4 to 11: 7 twelfths.", "The missing numerator is 7."],
                    ["Draw a bar of 12. Shade 4 (1/3).", "Shade on to 11. Count the new ones: 7."],

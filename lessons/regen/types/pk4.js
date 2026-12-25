@@ -340,7 +340,7 @@
   // params.start 1: the first line has a ten moved already (63 = 50 + [] / 63 = 40 + []).
   var WY_TIERS = [{ lo: 21, hi: 39 }, { lo: 41, hi: 69 }, { lo: 71, hi: 99 }];
   Regen.register('pv_ways', {
-    label: 'Partition a number 2 or 3 ways (move a ten)', grades: ['G1', 'G2'], defaults: {},
+    label: 'Break apart a number 2 or 3 ways (move a ten)', grades: ['G1', 'G2'], defaults: {},
     tiers: function () { return WY_TIERS; },
     defaultTier: function (P, list) { for (var i = 0; i < list.length; i++) if (P.num >= list[i].lo && P.num <= list[i].hi) return i; return 1; },
     pick: function (r, t, P) {
@@ -358,8 +358,8 @@
         lines.push(tens ? n + ' = ' + (t - i) + ' ' + (t - i === 1 ? 'ten' : 'tens') + ' and [] ' + (o + 10 * i === 1 ? 'one' : 'ones') : n + ' = ' + (10 * (t - i)) + ' + []');
         ans.push(String(o + 10 * i));
       }
-      var prompt = P.say === 'exch' ? 'Exchange 1 ten for 10 ones. Complete.' : P.say === 'find' ? 'Find ' + w + ' ways to partition ' + n + '.' : 'Partition ' + n + ' in ' + w + ' ways.';
-      var steps = [{ text: 'Partition by place first.', change: n + ' = ' + (10 * t) + ' + ' + o, say: n + ' is ' + t + ' tens and ' + o + (o === 1 ? ' one.' : ' ones.') },
+      var prompt = P.say === 'exch' ? 'Exchange 1 ten for 10 ones. Complete.' : P.say === 'find' ? 'Find ' + w + ' ways to break apart ' + n + '.' : 'Break apart ' + n + ' in ' + w + ' ways.';
+      var steps = [{ text: 'Break apart by place first.', change: n + ' = ' + (10 * t) + ' + ' + o, say: n + ' is ' + t + ' tens and ' + o + (o === 1 ? ' one.' : ' ones.') },
         { text: '1 ten less means 10 more ones.', change: (10 * (t - 1)) + ' + ' + (o + 10), say: 'Move 1 ten to the ones.' },
         { text: 'Fill each line.', change: ans.join(', '), say: 'The parts still make ' + n + '.' }];
       return { prompt: prompt, frame: lines.join('\n'), picture: '', ans: ans, steps: steps,

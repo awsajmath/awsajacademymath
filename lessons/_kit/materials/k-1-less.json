@@ -82,7 +82,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Cubes, a 0 to 10 number track, ten frames, a dice.",
+   "example": "Cubes, a 0 to 10 number track, ten frames, a die.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -155,6 +155,6 @@
    "name": "Fingers"
   }
  ],
- "support_line": "Cubes, a 0 to 10 number track, ten frames, a dice.",
+ "support_line": "Cubes, a 0 to 10 number track, ten frames, a die.",
  "problems_scanned": 36
 }

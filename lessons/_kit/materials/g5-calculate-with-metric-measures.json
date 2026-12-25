@@ -26,7 +26,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Share 1,800 mL into 6 cups with a measuring jug.",
+   "example": "Share 1,800 mL into 6 cups with a measuring pitcher.",
    "sources": [
     "Warm-up 3",
     "We Do (slide 10)"
@@ -92,7 +92,7 @@
    "type": "real",
    "print_instead": "picture card of the scale (no real weighing)",
    "used_in": "lesson",
-   "example": "Put 3 parcels of 440 g on a scale: 1,320 g.",
+   "example": "Put 3 packages of 440 g on a scale: 1,320 g.",
    "sources": [
     "Check 6",
     "I Do (slide 9)",
@@ -104,15 +104,15 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "3 per group of 3 or 4 (12 for the class with the teacher set)",
    "per": "group",
    "per_amount": 3,
    "class_total": 12,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "lesson",
-   "example": "Fill 3 jugs to 1.5 L (1,500 mL) each.",
+   "example": "Fill 3 pitchers to 1.5 L (1,500 mL) each.",
    "sources": [
     "Warm-up 3",
     "Check 7",
@@ -135,7 +135,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Conversion ladder, bar model strips, grid paper, a 1 L jug, a meter stick.",
+   "example": "Conversion ladder, bar model strips, grid paper, a 1 L pitcher, a meter stick.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -214,13 +214,13 @@
   },
   {
    "id": "jug",
-   "name": "Measuring jug"
+   "name": "Measuring pitcher"
   },
   {
    "id": "grid",
    "name": "Grid paper"
   }
  ],
- "support_line": "Conversion ladder, bar model strips, grid paper, a 1 L jug, a meter stick.",
+ "support_line": "Conversion ladder, bar model strips, grid paper, a 1 L pitcher, a meter stick.",
  "problems_scanned": 35
 }

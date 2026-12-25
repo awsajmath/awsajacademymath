@@ -1,6 +1,6 @@
 """Grade 1 · Add by making 10 (G1 W04, support block).
 Sources: WRM Year 2 Autumn Block 2 (Addition and subtraction) Step 6 teaching slides and its Guide D teaching guide
-(Curriculum Hub). Add two 1-digit numbers by making 10 first: partition one number to fill the other up to 10, then
+(Curriculum Hub). Add two 1-digit numbers by making 10 first: break apart one number to fill the other up to 10, then
 add the rest (8 + 5 = 8 + 2 + 3 = 10 + 3 = 13). Models: two ten frames, a number line with 2 jumps, a part-whole split.
 CCSS test type added (OA test Q9): “9 + 7 is the same as 10 + ___”. Test formats practised: column addition, 4-option
 multiple choice, "circle all that apply", True / False, "Explain". Simplified for Grade 1 (SPED / ELL). Year build yb73."""
@@ -35,7 +35,7 @@ L = dict(
                ("partition", "split a number into parts")],
         svg=frames(8, 5),
         rule="Fill the ten frame first. Then add the rest.",
-        stem="I partition ___ into ___ and ___. ___ + ___ = 10. 10 + ___ = ___.",
+        stem="I break apart ___ into ___ and ___. ___ + ___ = 10. 10 + ___ = ___.",
     ),
     ido=[
         dict(prompt="Find 8 + 5. Fill the ten frame first.", svg=frames(8, 5), work=mk(8), a="2; 3; 13",
@@ -70,7 +70,7 @@ L["student_intro"] = "In this lesson we will add by making 10 first. Then we add
 L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 2 · Step 6 · Add by making 10"
 L["guide_url"] = "https://drive.google.com/file/d/1f2hOHspCZuDQe3CxXYari9x7wMxaC7_m/view"
 L["guide"] = guide(
-    one="Add two 1-digit numbers by making 10 first: fill one number up to 10, then add what is left: “I partition ___ into ___ and ___ to make 10, then add the rest.”",
+    one="Add two 1-digit numbers by making 10 first: fill one number up to 10, then add what is left: “I break apart ___ into ___ and ___ to make 10, then add the rest.”",
     dnm="10 + 5 is easier than 8 + 7, and they are the same. Split the SECOND number to fill the first up to 10.",
     model="Two ten frames: fill the first frame, the rest go in the second. Then a number line with a jump to 10.",
     avoid="Counting on in 1s on fingers; splitting the number the wrong way (8 + 5 as 4 + 1).",
@@ -89,15 +89,15 @@ L["guide"] = guide(
     stuck="Go back to real ten frames and counters. Move the counters one at a time to fill the frame.",
     indep="Check every student's first ★ problem within 2 minutes. Ten frames and counters on the tables.",
     skip="Protect: the ten frame problems (★) and the “same as 10 + ___” sentences. Leave the Explain problem if needed.",
-    exits=["2, 3, 13. Shows: partitions to make 10, then adds the rest.", "6. Shows: knows 9 + 7 is the same as 10 + 6."],
+    exits=["2, 3, 13. Shows: breaks apart to make 10, then adds the rest.", "6. Shows: knows 9 + 7 is the same as 10 + 6."],
     show="True or false: 8 + 6 = 10 + 5. “How do you know?” (False: 8 + 6 = 10 + 4.)",
     stems="“___ needs ___ to make 10.” “___ are left.” “___ + ___ is the same as 10 + ___.”",
     support="Ten frames (2 per student), 2 colors of counters, a 0 to 20 number line, a part-whole mat.",
 )
 finish_warm(L, WARM4, "Counters for box 1; a ten frame for box 2; rods and cubes for box 3; a number line for box 4.")
-L["learn_guide"] = gd(intro="In this part we learn 3 words: make 10, number bond, partition.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: make 10, number bond, break apart.",
                       point="A full ten frame is 10. When we fill it first, the rest is easy to add: 10 + 3 is 13. So 8 + 5 is the same as 10 + 3.",
-                      ell="Point to the full frame: “make 10”. Split 5 counters into 2 and 3: “partition”. Choral, partner, alone.",
+                      ell="Point to the full frame: “make 10”. Split 5 counters into 2 and 3: “break apart”. Choral, partner, alone.",
                       student="“8 needs 2 to make 10. 3 are left. 10 + 3 = 13.”",
                       tier2="Real ten frames and 2 colors of counters. Move 1 counter at a time into the first frame.",
                       watch="Students who count all from 1. Response: “The frame is full: 10. Count on from 10.”")
@@ -108,7 +108,7 @@ attach(L, {
           "Frame: “6 and ___ make 10.”", "Ten frame with 6 counters.", "Writing 16. Response: “Count the empty spaces.”", tools=[TF_T(6)]),
         N("In this problem we add 10 and ones.", "10 + 3 is 1 ten and 3 ones: 13.", ["Say 10.", "Count on 3: 11, 12, 13.", "Write 13."],
           "Frame: “10 + 3 = ___.”", "A full frame and 3 more.", "Writing 103. Response: “10 and 3 is 13.”", tools=[TF_T(10, 3)]),
-        N("In this problem we partition 5.", "5 is 2 and 3: the parts make the whole.", ["Start at 2.", "Count on to 5: 3.", "Write 3."],
+        N("In this problem we break apart 5.", "5 is 2 and 3: the parts make the whole.", ["Start at 2.", "Count on to 5: 3.", "Write 3."],
           "Frame: “5 is 2 and ___.”", "5 cubes; break off 2.", "Writing 7. Response: “The parts make 5.”",
           stuck="Gate: if bonds to 10 are not secure, run the instructional assistant pre-teach.", tools=[PW_T(5, [2, "?"])]),
     ],
@@ -159,7 +159,7 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we make 10 to add.", "8 needs 2, 3 are left: 13.", ["8 + 2 = 10, 10 + 3 = 13."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 10 + 5. Note it.", reveals="Partitions to make 10."),
+          "Read aloud; no prompting.", "Writing 10 + 5. Note it.", reveals="Breaks apart to make 10."),
         N("In this problem we fill in the blank.", "1 fills the 10, 6 are left: 10 + 6.", ["9 + 1 = 10, 6 left."], "Read the question aloud.",
           "Read aloud.", "Writing 7. Note it.", reveals="Knows 9 + 7 is the same as 10 + 6."),
     ],

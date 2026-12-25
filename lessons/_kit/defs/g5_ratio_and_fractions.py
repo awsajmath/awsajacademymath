@@ -235,7 +235,7 @@ _add_support(L, {
               RS(["first", "second"], [3, 5], "8 cubes: first 3 eighths, second 5 eighths.", "“3 : 5 has 8 parts.”"),
               _S(["Build towers for 2 : 3, 1 : 1 and 1 : 2 : 3.", "Count each tower: 5, 2, 6.", "Check each fraction against its tower."], ["Draw 3 bars: 5, 2 and 6 parts."],
                  "“Find the whole each time: 1 : 2 : 3 has 6 parts.”", [BAR(2, 3), BAR(1, 2, 3)]),
-              _S(["Pour 1 cup of juice and 3 cups of water into a jug: 4 cups.", "Juice is 1 of 4 cups: 1 quarter.", "Share 400 ml into 4 equal parts: 100 ml."],
+              _S(["Pour 1 cup of juice and 3 cups of water into a pitcher: 4 cups.", "Juice is 1 of 4 cups: 1 quarter.", "Share 400 ml into 4 equal parts: 100 ml."],
                  ["Bar of 400 ml in 4 parts: 1 part juice."], "“1 : 3 has 4 parts. 1 quarter of 400 is 100.”",
                  [{"k": "barmodel", "mode": "share", "total": 400, "groups": 4, "each": "?", "unit": "ml", "answer": 100}, FB(4, 1)])],
     "exit": [RS(["blue", "green"], [2, 3], "5 cubes; blue is 2 fifths.", "“Add the parts: 5.”"), RS(["red", "blue"], [1, 2], "3 cubes; red is 1 third.", "“1 : 2 is not 1 half: 3 parts.”")],

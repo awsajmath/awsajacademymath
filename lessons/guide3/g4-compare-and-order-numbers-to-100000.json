@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "Which sign goes between 3,562 and 3,526?",
    "look_for": {
     "right": "5: > · 6: 7,345 · 7: 5,000",

@@ -1,6 +1,6 @@
-"""Grade 4 · Read and interpret timetables.
+"""Grade 4 · Read and interpret schedules.
 Sources: WRM Y5 Spring Block 5 (Statistics) Step 5 teaching slides, worksheet, answers, true / false and its Guide D
-teaching guide (Curriculum Hub). A timetable is a table of times: each row is a stop, each column is one bus or
+teaching guide (Curriculum Hub). A schedule is a table of times: each row is a stop, each column is one bus or
 train. To follow one bus, read DOWN its column; to find when a bus is at a stop, finger on the stop and slide across.
 A dash (–) means the train does not stop there. How long a trip takes = count on from the start time to the end
 time on a time line (to the next o'clock first, then the minutes left). Times are 24-hour (13:20). CCSS 4.MD.A.2
@@ -27,8 +27,8 @@ L = dict(
     id="G4_Read_and_interpret_timetables", warm_h=30, check_h=46,
     tools=["clock", "numberline", "grid"],
     grade="Grade 4",
-    title="Read and interpret timetables",
-    ican="I can read a timetable and find how long a trip takes.",
+    title="Read and interpret schedules",
+    ican="I can read a schedule and find how long a trip takes.",
     ccss="4.MD.A.2",
     wrm="WRM Year 5 · Spring Block 5 · Step 5",
     prereq=[
@@ -92,21 +92,21 @@ L = dict(
              work=frs("{B} hours", "{B} minutes"), a="2 hours 16 minutes"),
     ],
 )
-L["student_intro"] = "In this lesson we will read timetables. We find when a bus arrives and how long a trip takes."
+L["student_intro"] = "In this lesson we will read schedules. We find when a bus arrives and how long a trip takes."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, a square on cm grid paper for box 2, an angle card with a right angle "
                       "for box 3 and a 24-hour clock card for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y5 · Spring · Block 5 · Step 5 · Read and interpret timetables"
+L["guide_src"] = "Guide D · WRM Y5 · Spring · Block 5 · Step 5 · Read and interpret schedules"
 L["guide_url"] = "https://drive.google.com/file/d/1qAtzaIkZXfkpOmuWNijCM8Oryz7CjZXx/view"
 L["guide"] = guide(
-    one="A timetable shows when each bus or train is at each stop: “one column is one bus, read down to follow it”, and we count on "
+    one="A schedule shows when each bus or train is at each stop: “one column is one bus, read down to follow it”, and we count on "
         "from the start time to the end time to find how long a trip takes.",
     dnm="stay in ONE column to follow one bus; count on to the next o'clock first, then add the minutes left (time is not base 10).",
-    model="A big timetable with one column highlighted and the times ringed. A time line with jumps: to the o'clock, then the minutes.",
-    avoid="Subtracting times in columns (14:37 from 15:35 like whole numbers); 12-hour a.m. / p.m. in the timetables.",
+    model="A big schedule with one column highlighted and the times ringed. A time line with jumps: to the o'clock, then the minutes.",
+    avoid="Subtracting times in columns (14:37 from 15:35 like whole numbers); 12-hour a.m. / p.m. in the schedules.",
     strands=["multiplication facts (fluency)", "perimeter (last week)", "angles (last month)", "24-hour clock (last term)"],
     checks=["Knows 1 hour = 60 minutes.", "Finds a short duration within one hour.", "Reads one cell of a table."],
-    gate="if counting on within the hour is not secure, practice on a clock or time line before the timetables.",
+    gate="if counting on within the hour is not secure, practice on a clock or time line before the schedules.",
     vocab=[("timetable", "a table of times"), ("leave", "go from a stop"), ("arrive", "get to a stop")],
     words=["“One column is one bus. Read down.”", "“Finger on the stop. Slide across to the time.”",
            "“Count on to the o'clock first, then the minutes.”"],
@@ -122,15 +122,15 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Give a ruler to keep in one column.",
     skip="Protect: read down a column, find a time at a stop, one trip within the hour. Leave the latest-bus and the compare items until it is secure.",
     exits=["14:20.", "2 hours 16 minutes (12:15 to 14:15, then 16 minutes)."],
-    show="Show the train timetable. “Which train does not stop at Souq Road? How do you know?” (The 08:30: it has a dash.)",
+    show="Show the train schedule. “Which train does not stop at Souq Road? How do you know?” (The 08:30: it has a dash.)",
     stems="“The ___ bus leaves ___ at ___. It arrives at ___ at ___.” “The trip takes ___ hour ___ minutes.”",
     support="A ruler or paper strip to cover columns, a geared clock, a time line frame, grid paper for the working.",
 )
-L["learn_guide"] = gd(intro="In this part we learn 3 words: timetable, leave, arrive.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: schedule, leave, arrive.",
                       point="Each column follows one bus through time, so the times get later as we read down the column.",
                       ell="Walk from the door to the board: “I leave the door. I arrive at the board.” Point down a column: “one bus”.",
                       student="“The 12:30 bus leaves the bus station at 12:30. It arrives at the Pool at 13:03.” Rehearse: choral, partner, on your own.",
-                      tier2="Give the timetable with one column cut out as a strip: one strip is one bus.",
+                      tier2="Give the schedule with one column cut out as a strip: one strip is one bus.",
                       watch="Students who read across a row. Response: “Across is one stop. Down is one bus.”")
 
 attach(L, {
@@ -141,7 +141,7 @@ attach(L, {
         N("In this problem we find how long.", "8:15 to 8:50: count on in 5s and 10s: 35 minutes.", ["Start at 8:15.", "Count on to 8:50."],
           "Frame: “The trip is 35 minutes.”", "Move the minute hand on a clock.", "Writing 50 − 15 = 35 without checking. Response: “Count on to check.”",
           tools=[CLK("8:15", "8:50")]),
-        N("In this problem we read a timetable.", "Find 09:40 in the Time column, slide across: Break.", ["Find 09:40.", "Slide across.", "Read the lesson."],
+        N("In this problem we read a schedule.", "Find 09:40 in the Time column, slide across: Break.", ["Find 09:40.", "Slide across.", "Read the lesson."],
           "Frame: “Break starts at 09:40.”", "Use a ruler under the row.", "Reading English (08:50). Response: “Finger on 09:40.”", tools=[{"k": "grid"}]),
     ],
     "ido": [
@@ -194,12 +194,12 @@ attach(L, {
           tools=[{"k": "grid"}]),
         N("In this problem the trip is over 1 hour.", "09:10 to 10:10 is 1 hour, 10:10 to 10:31 is 21 minutes.", ["1. Jump 1 hour.", "2. Count the minutes."],
           "Frame: “The trip takes 1 hour 21 minutes.”", "Draw a time line on the grid.", "Writing 121 minutes. Response: “Say hours and minutes.”",
-          tell="“The times are in the train timetable.”", reveals="Finds a duration over 1 hour. Skip if overloaded.",
+          tell="“The times are in the train schedule.”", reveals="Finds a duration over 1 hour. Skip if overloaded.",
           tools=[CLK("09:10", "10:31")]),
         N("In this problem we explain.", "The 08:30 train skips 2 stations (dashes), so it takes 1 hour 19 minutes, not 1 hour 23 minutes.",
           ["1. Find the 08:30 column.", "2. Count the dashes (no stop)."], "Frame: “It is faster because it does not stop at 2 stations.”",
           "Trace both columns with a finger.", "Saying “it leaves later”. Response: “Is that why it is faster?”",
-          tell="“Look for the dashes.”", reveals="Explains with the timetable. Skip if overloaded.", tools=[TL]),
+          tell="“Look for the dashes.”", reveals="Explains with the schedule. Skip if overloaded.", tools=[TL]),
     ],
     "exit": [
         N("In this problem we follow one bus.", "13:30 column, read down to Health center: 14:20.", ["Read down the column."], "Read the question aloud.",
@@ -247,8 +247,8 @@ def _warm(L, guides):
 
 
 def _tt(rows):
-    """a timetable as a data table: one row per stop, one column per bus."""
-    return {"k": "datatable", "title": "Timetable", "cols": [f"Bus {i + 1}" for i in range(len(rows[0]) - 1)],
+    """a schedule as a data table: one row per stop, one column per bus."""
+    return {"k": "datatable", "title": "Schedule", "cols": [f"Bus {i + 1}" for i in range(len(rows[0]) - 1)],
             "rows": [r[0] for r in rows], "data": [r[1:] for r in rows]}
 
 
@@ -353,28 +353,28 @@ _sb(L, {
         [{"k": "datatable", "cols": ["Lesson"], "rows": ["08:00", "08:50", "09:40", "10:00"], "data": [["Math"], ["English"], ["Break"], ["Science"]], "highlight": [[2, 0]]}, {"k": "timeline", "start": "08:00", "end": "10:00", "ticks": 10, "jumps": ["08:50", "09:40"]}, {"k": "clock", "time": "9:40"}],
     ],
     "ido": [
-        [{"k": "datatable", "title": "Timetable", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Bus station", "School", "Pool", "Health center", "Library"], "data": [["12:30", "13:30", "14:30"], ["12:37", "13:37", "14:37"], ["13:03", "14:03", "15:03"], ["13:20", "14:20", "15:20"], ["13:35", "14:35", "15:35"]]}, {"k": "timeline", "start": "12:30", "end": "13:03", "ticks": 5}, {"k": "clock", "time": "12:30", "to": "13:03"}],
-        [{"k": "datatable", "title": "Timetable", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Bus station", "School", "Pool", "Health center", "Library"], "data": [["12:30", "13:30", "14:30"], ["12:37", "13:37", "14:37"], ["13:03", "14:03", "15:03"], ["13:20", "14:20", "15:20"], ["13:35", "14:35", "15:35"]]}, {"k": "timeline", "start": "13:55", "end": "14:20", "ticks": 5}, {"k": "clock", "time": "13:55", "to": "14:20"}],
-        [{"k": "datatable", "title": "Timetable", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Bus station", "School", "Pool", "Health center", "Library"], "data": [["12:30", "13:30", "14:30"], ["12:37", "13:37", "14:37"], ["13:03", "14:03", "15:03"], ["13:20", "14:20", "15:20"], ["13:35", "14:35", "15:35"]]}, {"k": "timeline", "start": "14:37", "end": "15:35", "ticks": 5}, {"k": "clock", "time": "14:37", "to": "15:35", "label": "Clock: 14:37 to 15:35"}],
+        [{"k": "datatable", "title": "Schedule", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Bus station", "School", "Pool", "Health center", "Library"], "data": [["12:30", "13:30", "14:30"], ["12:37", "13:37", "14:37"], ["13:03", "14:03", "15:03"], ["13:20", "14:20", "15:20"], ["13:35", "14:35", "15:35"]]}, {"k": "timeline", "start": "12:30", "end": "13:03", "ticks": 5}, {"k": "clock", "time": "12:30", "to": "13:03"}],
+        [{"k": "datatable", "title": "Schedule", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Bus station", "School", "Pool", "Health center", "Library"], "data": [["12:30", "13:30", "14:30"], ["12:37", "13:37", "14:37"], ["13:03", "14:03", "15:03"], ["13:20", "14:20", "15:20"], ["13:35", "14:35", "15:35"]]}, {"k": "timeline", "start": "13:55", "end": "14:20", "ticks": 5}, {"k": "clock", "time": "13:55", "to": "14:20"}],
+        [{"k": "datatable", "title": "Schedule", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Bus station", "School", "Pool", "Health center", "Library"], "data": [["12:30", "13:30", "14:30"], ["12:37", "13:37", "14:37"], ["13:03", "14:03", "15:03"], ["13:20", "14:20", "15:20"], ["13:35", "14:35", "15:35"]]}, {"k": "timeline", "start": "14:37", "end": "15:35", "ticks": 5}, {"k": "clock", "time": "14:37", "to": "15:35", "label": "Clock: 14:37 to 15:35"}],
     ],
     "wedo": [
-        [{"k": "datatable", "title": "Timetable", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "timeline", "start": "08:10", "end": "09:30", "ticks": 10, "jumps": ["08:30", "09:10"]}, {"k": "clock", "time": "8:30", "to": "9:20"}],
-        [{"k": "datatable", "title": "Timetable", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "timeline", "start": "10:01", "end": "10:36", "ticks": 5}, {"k": "clock", "time": "10:01", "to": "10:36"}],
-        [{"k": "datatable", "title": "Timetable", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "timeline", "start": "08:10", "end": "09:16", "ticks": 5}, {"k": "clock", "time": "08:10", "to": "09:16", "label": "Clock: 08:10 to 09:16"}],
-        [{"k": "datatable", "title": "Timetable", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "timeline", "start": "08:30", "end": "09:30", "ticks": 5}, {"k": "clock", "time": "08:30", "to": "09:49", "label": "Clock: 08:30 to 09:49"}],
+        [{"k": "datatable", "title": "Schedule", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "timeline", "start": "08:10", "end": "09:30", "ticks": 10, "jumps": ["08:30", "09:10"]}, {"k": "clock", "time": "8:30", "to": "9:20"}],
+        [{"k": "datatable", "title": "Schedule", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "timeline", "start": "10:01", "end": "10:36", "ticks": 5}, {"k": "clock", "time": "10:01", "to": "10:36"}],
+        [{"k": "datatable", "title": "Schedule", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "timeline", "start": "08:10", "end": "09:16", "ticks": 5}, {"k": "clock", "time": "08:10", "to": "09:16", "label": "Clock: 08:10 to 09:16"}],
+        [{"k": "datatable", "title": "Schedule", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "timeline", "start": "08:30", "end": "09:30", "ticks": 5}, {"k": "clock", "time": "08:30", "to": "09:49", "label": "Clock: 08:30 to 09:49"}],
     ],
     "youdo": [
-        [{"k": "datatable", "title": "Timetable", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Palm Street", "Sports Club", "Market", "School"], "data": [["06:40", "07:00", "07:20"], ["06:52", "07:12", "07:32"], ["07:05", "07:25", "07:45"], ["07:15", "07:35", "07:55"]]}, {"k": "timeline", "start": "07:00", "end": "07:35", "ticks": 5}, {"k": "clock", "time": "07:00", "to": "07:35"}],
-        [{"k": "datatable", "title": "Timetable", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Palm Street", "Sports Club", "Market", "School"], "data": [["06:40", "07:00", "07:20"], ["06:52", "07:12", "07:32"], ["07:05", "07:25", "07:45"], ["07:15", "07:35", "07:55"]]}, {"k": "timeline", "start": "06:40", "end": "07:05", "ticks": 5}, {"k": "clock", "time": "06:40", "to": "07:05"}],
-        [{"k": "datatable", "title": "Timetable", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Palm Street", "Sports Club", "Market", "School"], "data": [["06:40", "07:00", "07:20"], ["06:52", "07:12", "07:32"], ["07:05", "07:25", "07:45"], ["07:15", "07:35", "07:55"]]}, {"k": "timeline", "start": "07:20", "end": "07:55", "ticks": 5}, {"k": "clock", "time": "07:20", "to": "07:55", "label": "Clock: 07:20 to 07:55"}],
-        [{"k": "datatable", "title": "Timetable", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Palm Street", "Sports Club", "Market", "School"], "data": [["06:40", "07:00", "07:20"], ["06:52", "07:12", "07:32"], ["07:05", "07:25", "07:45"], ["07:15", "07:35", "07:55"]]}, {"k": "timeline", "start": "07:35", "end": "07:40", "ticks": 5}, {"k": "clock", "time": "07:35", "to": "07:40", "label": "Clock: 07:35 to 07:40"}],
-        [{"k": "datatable", "title": "Timetable", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "timeline", "start": "09:30", "end": "10:22", "ticks": 5}, {"k": "clock", "time": "10:22", "to": "10:53", "label": "Clock: 10:22 to 10:53"}],
-        [{"k": "datatable", "title": "Timetable", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "clock", "time": "8:10", "to": "9:33"}, {"k": "timeline", "start": "08:10", "end": "09:33", "ticks": 10}],
-        [{"k": "datatable", "title": "Timetable", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "timeline", "start": "09:10", "end": "10:31", "ticks": 5}, {"k": "clock", "time": "09:10", "to": "10:31", "label": "Clock: 09:10 to 10:31"}],
-        [{"k": "datatable", "title": "Timetable", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "timeline", "start": "08:30", "end": "08:10", "ticks": 5}, {"k": "clock", "time": "08:10", "to": "09:33", "label": "Clock: 08:10 to 09:33"}],
+        [{"k": "datatable", "title": "Schedule", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Palm Street", "Sports Club", "Market", "School"], "data": [["06:40", "07:00", "07:20"], ["06:52", "07:12", "07:32"], ["07:05", "07:25", "07:45"], ["07:15", "07:35", "07:55"]]}, {"k": "timeline", "start": "07:00", "end": "07:35", "ticks": 5}, {"k": "clock", "time": "07:00", "to": "07:35"}],
+        [{"k": "datatable", "title": "Schedule", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Palm Street", "Sports Club", "Market", "School"], "data": [["06:40", "07:00", "07:20"], ["06:52", "07:12", "07:32"], ["07:05", "07:25", "07:45"], ["07:15", "07:35", "07:55"]]}, {"k": "timeline", "start": "06:40", "end": "07:05", "ticks": 5}, {"k": "clock", "time": "06:40", "to": "07:05"}],
+        [{"k": "datatable", "title": "Schedule", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Palm Street", "Sports Club", "Market", "School"], "data": [["06:40", "07:00", "07:20"], ["06:52", "07:12", "07:32"], ["07:05", "07:25", "07:45"], ["07:15", "07:35", "07:55"]]}, {"k": "timeline", "start": "07:20", "end": "07:55", "ticks": 5}, {"k": "clock", "time": "07:20", "to": "07:55", "label": "Clock: 07:20 to 07:55"}],
+        [{"k": "datatable", "title": "Schedule", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Palm Street", "Sports Club", "Market", "School"], "data": [["06:40", "07:00", "07:20"], ["06:52", "07:12", "07:32"], ["07:05", "07:25", "07:45"], ["07:15", "07:35", "07:55"]]}, {"k": "timeline", "start": "07:35", "end": "07:40", "ticks": 5}, {"k": "clock", "time": "07:35", "to": "07:40", "label": "Clock: 07:35 to 07:40"}],
+        [{"k": "datatable", "title": "Schedule", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "timeline", "start": "09:30", "end": "10:22", "ticks": 5}, {"k": "clock", "time": "10:22", "to": "10:53", "label": "Clock: 10:22 to 10:53"}],
+        [{"k": "datatable", "title": "Schedule", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "clock", "time": "8:10", "to": "9:33"}, {"k": "timeline", "start": "08:10", "end": "09:33", "ticks": 10}],
+        [{"k": "datatable", "title": "Schedule", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "timeline", "start": "09:10", "end": "10:31", "ticks": 5}, {"k": "clock", "time": "09:10", "to": "10:31", "label": "Clock: 09:10 to 10:31"}],
+        [{"k": "datatable", "title": "Schedule", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "timeline", "start": "08:30", "end": "08:10", "ticks": 5}, {"k": "clock", "time": "08:10", "to": "09:33", "label": "Clock: 08:10 to 09:33"}],
     ],
     "exit": [
-        [{"k": "datatable", "title": "Timetable", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Bus station", "School", "Pool", "Health center", "Library"], "data": [["12:30", "13:30", "14:30"], ["12:37", "13:37", "14:37"], ["13:03", "14:03", "15:03"], ["13:20", "14:20", "15:20"], ["13:35", "14:35", "15:35"]]}, {"k": "timeline", "start": "13:30", "end": "14:20", "ticks": 5}, {"k": "clock", "time": "13:30", "to": "14:20"}],
+        [{"k": "datatable", "title": "Schedule", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Bus station", "School", "Pool", "Health center", "Library"], "data": [["12:30", "13:30", "14:30"], ["12:37", "13:37", "14:37"], ["13:03", "14:03", "15:03"], ["13:20", "14:20", "15:20"], ["13:35", "14:35", "15:35"]]}, {"k": "timeline", "start": "13:30", "end": "14:20", "ticks": 5}, {"k": "clock", "time": "13:30", "to": "14:20"}],
         [{"k": "clock", "time": "12:15", "to": "14:31", "label": "Clock: 12:15 to 14:31"}, {"k": "timeline", "start": "12:15", "end": "14:31", "ticks": 5}],
     ],
 })
@@ -391,28 +391,28 @@ _sst(L, {
         ({"k": "datatable", "cols": ["Lesson"], "rows": ["08:00", "08:50", "09:40", "10:00"], "data": [["Math"], ["English"], ["Break"], ["Science"]], "highlight": [[2, 0]]}, {"k": "datatable", "cols": ["Lesson"], "rows": ["08:00", "08:50", "09:40", "10:00"], "data": [["Math"], ["English"], ["Break"], ["Science"]], "highlight": [[2, 0]]}),
     ],
     "ido": [
-        ({"k": "datatable", "title": "Timetable", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Bus station", "School", "Pool", "Health center", "Library"], "data": [["12:30", "13:30", "14:30"], ["12:37", "13:37", "14:37"], ["13:03", "14:03", "15:03"], ["13:20", "14:20", "15:20"], ["13:35", "14:35", "15:35"]]}, {"k": "clock", "time": "12:30", "to": "13:03"}),
+        ({"k": "datatable", "title": "Schedule", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Bus station", "School", "Pool", "Health center", "Library"], "data": [["12:30", "13:30", "14:30"], ["12:37", "13:37", "14:37"], ["13:03", "14:03", "15:03"], ["13:20", "14:20", "15:20"], ["13:35", "14:35", "15:35"]]}, {"k": "clock", "time": "12:30", "to": "13:03"}),
         ({"k": "clock", "time": "13:55", "to": "14:20"}, [{"k": "timeline", "start": "13:55", "end": "14:20", "ticks": 5}, {"k": "clock", "time": "13:55", "to": "14:20"}]),
         ({"k": "clock", "time": "14:37", "to": "15:35", "label": "Clock: 14:37 to 15:35"}, [{"k": "timeline", "start": "14:37", "end": "15:35", "ticks": 5}, {"k": "clock", "time": "14:37", "to": "15:35", "label": "Clock: 14:37 to 15:35"}]),
     ],
     "wedo": [
-        ({"k": "datatable", "title": "Timetable", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "datatable", "title": "Timetable", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}),
-        ({"k": "datatable", "title": "Timetable", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "clock", "time": "10:01", "to": "10:36"}),
+        ({"k": "datatable", "title": "Schedule", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "datatable", "title": "Schedule", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}),
+        ({"k": "datatable", "title": "Schedule", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "clock", "time": "10:01", "to": "10:36"}),
         ({"k": "clock", "time": "08:10", "to": "09:16", "label": "Clock: 08:10 to 09:16"}, [{"k": "timeline", "start": "08:10", "end": "09:16", "ticks": 5}, {"k": "clock", "time": "08:10", "to": "09:16", "label": "Clock: 08:10 to 09:16"}]),
         ({"k": "clock", "time": "08:30", "to": "09:49", "label": "Clock: 08:30 to 09:49"}, [{"k": "timeline", "start": "08:30", "end": "09:30", "ticks": 5}, {"k": "clock", "time": "08:30", "to": "09:49", "label": "Clock: 08:30 to 09:49"}]),
     ],
     "youdo": [
-        ({"k": "datatable", "title": "Timetable", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Palm Street", "Sports Club", "Market", "School"], "data": [["06:40", "07:00", "07:20"], ["06:52", "07:12", "07:32"], ["07:05", "07:25", "07:45"], ["07:15", "07:35", "07:55"]]}, {"k": "clock", "time": "07:00", "to": "07:35"}),
-        ({"k": "datatable", "title": "Timetable", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Palm Street", "Sports Club", "Market", "School"], "data": [["06:40", "07:00", "07:20"], ["06:52", "07:12", "07:32"], ["07:05", "07:25", "07:45"], ["07:15", "07:35", "07:55"]]}, {"k": "clock", "time": "06:40", "to": "07:05"}),
+        ({"k": "datatable", "title": "Schedule", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Palm Street", "Sports Club", "Market", "School"], "data": [["06:40", "07:00", "07:20"], ["06:52", "07:12", "07:32"], ["07:05", "07:25", "07:45"], ["07:15", "07:35", "07:55"]]}, {"k": "clock", "time": "07:00", "to": "07:35"}),
+        ({"k": "datatable", "title": "Schedule", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Palm Street", "Sports Club", "Market", "School"], "data": [["06:40", "07:00", "07:20"], ["06:52", "07:12", "07:32"], ["07:05", "07:25", "07:45"], ["07:15", "07:35", "07:55"]]}, {"k": "clock", "time": "06:40", "to": "07:05"}),
         ({"k": "clock", "time": "07:20", "to": "07:55", "label": "Clock: 07:20 to 07:55"}, [{"k": "timeline", "start": "07:20", "end": "07:55", "ticks": 5}, {"k": "clock", "time": "07:20", "to": "07:55", "label": "Clock: 07:20 to 07:55"}]),
-        ({"k": "datatable", "title": "Timetable", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Palm Street", "Sports Club", "Market", "School"], "data": [["06:40", "07:00", "07:20"], ["06:52", "07:12", "07:32"], ["07:05", "07:25", "07:45"], ["07:15", "07:35", "07:55"]]}, [{"k": "timeline", "start": "07:35", "end": "07:40", "ticks": 5}, {"k": "clock", "time": "07:35", "to": "07:40", "label": "Clock: 07:35 to 07:40"}]),
+        ({"k": "datatable", "title": "Schedule", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Palm Street", "Sports Club", "Market", "School"], "data": [["06:40", "07:00", "07:20"], ["06:52", "07:12", "07:32"], ["07:05", "07:25", "07:45"], ["07:15", "07:35", "07:55"]]}, [{"k": "timeline", "start": "07:35", "end": "07:40", "ticks": 5}, {"k": "clock", "time": "07:35", "to": "07:40", "label": "Clock: 07:35 to 07:40"}]),
         ({"k": "clock", "time": "10:22", "to": "10:53", "label": "Clock: 10:22 to 10:53"}, [{"k": "timeline", "start": "09:30", "end": "10:22", "ticks": 5}, {"k": "clock", "time": "10:22", "to": "10:53", "label": "Clock: 10:22 to 10:53"}]),
-        ({"k": "datatable", "title": "Timetable", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "datatable", "title": "Timetable", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}),
+        ({"k": "datatable", "title": "Schedule", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, {"k": "datatable", "title": "Schedule", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}),
         ({"k": "clock", "time": "09:10", "to": "10:31", "label": "Clock: 09:10 to 10:31"}, [{"k": "timeline", "start": "09:10", "end": "10:31", "ticks": 5}, {"k": "clock", "time": "09:10", "to": "10:31", "label": "Clock: 09:10 to 10:31"}]),
-        ({"k": "datatable", "title": "Timetable", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, [{"k": "timeline", "start": "08:30", "end": "08:10", "ticks": 5}, {"k": "clock", "time": "08:10", "to": "09:33", "label": "Clock: 08:10 to 09:33"}]),
+        ({"k": "datatable", "title": "Schedule", "cols": ["Train 1", "Train 2", "Train 3", "Train 4"], "rows": ["Al Bahar", "Souq Road", "Park", "Museum", "City Center"], "data": [["08:10", "08:30", "09:10", "09:30"], ["08:41", "–", "09:41", "10:01"], ["09:02", "09:20", "10:02", "10:22"], ["09:16", "–", "–", "10:36"], ["09:33", "09:49", "10:31", "10:53"]]}, [{"k": "timeline", "start": "08:30", "end": "08:10", "ticks": 5}, {"k": "clock", "time": "08:10", "to": "09:33", "label": "Clock: 08:10 to 09:33"}]),
     ],
     "exit": [
-        ({"k": "datatable", "title": "Timetable", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Bus station", "School", "Pool", "Health center", "Library"], "data": [["12:30", "13:30", "14:30"], ["12:37", "13:37", "14:37"], ["13:03", "14:03", "15:03"], ["13:20", "14:20", "15:20"], ["13:35", "14:35", "15:35"]]}, {"k": "clock", "time": "13:30", "to": "14:20"}),
+        ({"k": "datatable", "title": "Schedule", "cols": ["Bus 1", "Bus 2", "Bus 3"], "rows": ["Bus station", "School", "Pool", "Health center", "Library"], "data": [["12:30", "13:30", "14:30"], ["12:37", "13:37", "14:37"], ["13:03", "14:03", "15:03"], ["13:20", "14:20", "15:20"], ["13:35", "14:35", "15:35"]]}, {"k": "clock", "time": "13:30", "to": "14:20"}),
         ({"k": "clock", "time": "12:15", "to": "14:31", "label": "Clock: 12:15 to 14:31"}, [{"k": "timeline", "start": "12:15", "end": "14:31", "ticks": 5}, {"k": "clock", "time": "12:15", "to": "14:31", "label": "Clock: 12:15 to 14:31"}]),
     ],
 })

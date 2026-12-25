@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is 13 × 40?",
    "look_for": {
     "right": "5: 52, 65, 78, 91, 104 · 6: 520 · 7: 282",
@@ -210,7 +210,7 @@
   },
   {
    "n": 24,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 714 ÷ 42?",
    "look_for": {
     "right": "1: 17 · 2: 18 (360 × 18 = 6,480)",

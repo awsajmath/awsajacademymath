@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 2 × 3?", "look_for": {"right": "1: 10 · 2: 20 dirhams · 3: 75 · 4: 6", "mistake": "Box 2: writes 2 dirhams, counting the coins."}},
   {"n": 4, "say": "Look at our path: today we use the 5 times-table.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to solve a money problem with 2 steps.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about 5s.", "ask": "What comes after 15 in 5s?", "look_for": {"right": "5: 20 · 6: 10 · 7: 15", "mistake": "C: writes 3, counting the 5s."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "What is 5 + 5?", "look_for": {"right": "5: 20 · 6: 10 · 7: 15", "mistake": "B: writes 7, adding 2 and 5."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "What is 5 + 5?", "look_for": {"right": "5: 20 · 6: 10 · 7: 15", "mistake": "B: writes 7, adding 2 and 5."}},
   {"n": 7, "say": "Count in 5s for each hand.", "ask": "What is 3 × 5?", "look_for": {"right": "15.", "mistake": "Writes 8, adding."}},
   {"n": 8, "say": "Count the fingers in 5s.", "ask": "What is 5 + 5 + 5?", "look_for": {"right": "15 · 3 × 5 = 15", "mistake": "Writes 8, adding 3 and 5."}},
   {"n": 9, "say": "Count the jumps, not the marks.", "ask": "What is 7 × 5?", "look_for": {"right": "10, 20, 30 · 7 × 5 = 35", "mistake": "Counts the 8 marks, not the 7 jumps, and writes 40."}},

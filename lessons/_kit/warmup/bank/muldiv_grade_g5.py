@@ -30,13 +30,13 @@ NBSP = ' '
 NAMES = ['Mariam', 'Ahmed', 'Fatima', 'Khalid', 'Noor', 'Hamad', 'Aisha', 'Omar', 'Salma', 'Yousef', 'Huda', 'Ali']
 
 SKILLS = {
-    'g5fm1': '1-step function machines: the output, the input (work backwards) or the rule',
+    'g5fm1': '1-step function machines: the output, the input (work backward) or the rule',
     'g5fm2': '2-step function machines: the output or the input (undo the last box first)',
     'g5bigadd': 'add or subtract big whole numbers with the column method (45,326 + 18,457)',
     'g5addmul': 'add or multiply: link two numbers by + and by ×, continue a pattern, which link is true',
     'g5cfac': 'common factors: circle the common factor, the greatest common factor',
     'g5cmul': 'common multiples: circle the common multiple, the first common multiple',
-    'g5order': 'the order of operations: × and ÷ before + and −, brackets first (6 + 4 × 5)',
+    'g5order': 'the order of operations: × and ÷ before + and −, parentheses first (6 + 4 × 5)',
     'g5div10': 'divide by 10, 100 and 1,000 (43.4 ÷ 100), with a place value chart on Support',
     'g5mul10': 'multiply by 10, 100 and 1,000 (3.12 × 100), with a place value chart on Support',
     'g5divfac': 'divide by a 2-digit number using a factor pair (390 ÷ 30: ÷ 10, then ÷ 3)',
@@ -190,7 +190,7 @@ def distinct(right, cands, n):
 
 
 def ev(expr):
-    """the value of a printed expression (× ÷ + − and brackets) by Python's own order of operations."""
+    """the value of a printed expression (× ÷ + − and parentheses) by Python's own order of operations."""
     src = plain(expr).replace('×', '*').replace('÷', '/').replace('−', '-').replace(',', '')
     tree = ast.parse(src, mode='eval')
     def e(n):
@@ -251,11 +251,11 @@ def g_fm1(grade, level, sup, rng):
         x = _input_for(rng, sup, op, k)
         y = whole(OPS[op](x, k))
         u = UNDO[op]
-        return mk('g5fm1', grade, level, 'Find the input. Work backwards.', dig(x), P.machine(['?', fmt(y)], [f'{op} {k}']),
+        return mk('g5fm1', grade, level, 'Find the input. Work backward.', dig(x), P.machine(['?', fmt(y)], [f'{op} {k}']),
                   read=f'The machine does {op} {k}. The output is {fmt(y)}. Find the input.',
                   mistakes=(f'{fmt(OPS[op](y, k))}: ' if OPS[op](y, k).denominator == 1 else '') + f'did {op} {k} again instead of the inverse ({u} {k}).',
-                  say=f'Go backwards: the inverse of {op} {k} is {u} {k}.', stuck=f'Start at the output, {fmt(y)}, and undo the machine: {fmt(y)} {u} {k} (inverse operations).',
-                  ell='Say "backwards". Move your finger from the output back to the input.',
+                  say=f'Go backward: the inverse of {op} {k} is {u} {k}.', stuck=f'Start at the output, {fmt(y)}, and undo the machine: {fmt(y)} {u} {k} (inverse operations).',
+                  ell='Say "backward". Move your finger from the output back to the input.',
                   steps=[('Start at the output.', fmt(y)), (f'Undo {op} {k}: do {u} {k}.', f'{fmt(y)} {u} {k}'), (f'The input is {fmt(x)}.', fmt(x))],
                   calc=dict(v='inv', y=y, ops=[[op, k]]))
     # the rule: two inputs and outputs, which rule fits both?
@@ -308,11 +308,11 @@ def g_fm2(grade, level, sup, rng):
                   steps=[(f'1st box: {o1} {k1}.', f'{x} {o1} {k1} = {m}'), (f'2nd box: {o2} {k2}.', f'{m} {o2} {k2} = {y}'), (f'The output is {y}.', y)],
                   calc=dict(v='ap', x=x, ops=[[o1, k1], [o2, k2]]))
     u1, u2 = UNDO[o1], UNDO[o2]
-    return mk('g5fm2', grade, level, 'Work backwards. Find the input.', dig(x), P.machine(['?', None, fmt(y)], ops),
+    return mk('g5fm2', grade, level, 'Work backward. Find the input.', dig(x), P.machine(['?', None, fmt(y)], ops),
               read=f'The machine does {o1} {k1}, then {o2} {k2}. The output is {y}. Find the input. Undo the last box first.',
               mistakes=f'Undid the 1st box first, or did the boxes again instead of the inverse.',
-              say=f'Start at {y}. Undo {o2} {k2} first, then undo {o1} {k1}.', stuck=f'Work backwards one box at a time: {y} {u2} {k2}, then {u1} {k1} (inverse operations).',
-              ell='Say "backwards". Move your finger from the output to the input.',
+              say=f'Start at {y}. Undo {o2} {k2} first, then undo {o1} {k1}.', stuck=f'Work backward one box at a time: {y} {u2} {k2}, then {u1} {k1} (inverse operations).',
+              ell='Say "backward". Move your finger from the output to the input.',
               steps=[(f'Undo the 2nd box: {u2} {k2}.', f'{y} {u2} {k2} = {m}'), (f'Undo the 1st box: {u1} {k1}.', f'{m} {u1} {k1} = {x}'), (f'The input is {x}.', x)],
               calc=dict(v='inv', y=y, ops=[[o1, k1], [o2, k2]]))
 
@@ -512,7 +512,7 @@ def g_order(grade, level, sup, rng):
         break
     right, ltr = int(right), int(ltr)
     first = re.search(r'\(([^)]*)\)', e).group(1) if '(' in e else re.search(r'\d+ [×÷] \d+', e).group(0)
-    steps = [(f'Do {"the brackets" if "(" in e else "× or ÷"} first.', f'{first} = {fmt(ev(first))}'), ('Then do the rest.', f'{e} = {right}'), (f'The answer is {right}.', right)]
+    steps = [(f'Do {"the parentheses" if "(" in e else "× or ÷"} first.', f'{first} = {fmt(ev(first))}'), ('Then do the rest.', f'{e} = {right}'), (f'The answer is {right}.', right)]
     if sup or rng.random() < .4:
         slips = [right + s * c for s in rng.sample([-2, -1, 1, 2], 4)] + [right + 10, right + 20]
         wrong = distinct(str(right), [str(ltr)] + [str(s) for s in slips if s > 0], 1 if sup else 2)
@@ -520,19 +520,19 @@ def g_order(grade, level, sup, rng):
         return mk('g5order', grade, level, ns(f'{e} =') + ' Circle the answer.', choice(opts, ri), _ring_expr(e, first) if sup else '',
                   read=f'{e}. Which is the answer?',
                   mistakes=f'{ltr}: worked from left to right; {"brackets" if "(" in e else "× and ÷"} come first.',
-                  say=f'{"Brackets first." if "(" in e else "Multiply or divide first, then add or subtract."}',
+                  say=f'{"Parentheses first." if "(" in e else "Multiply or divide first, then add or subtract."}',
                   stuck='Ring the part to do first, work it out, and write the new, shorter number sentence (the order of operations).',
                   ell='Say "first" and "then". Point to the part we do first.',
                   steps=steps, calc=dict(v='expr_c', e=e, opts=opts), focus=False)
     return mk('g5order', grade, level, ns(f'{e} ='), dig(right), read=f'{e} equals what?',
               mistakes=f'{ltr}: worked from left to right; {"brackets" if "(" in e else "× and ÷"} come first.',
-              say=f'{"Brackets first." if "(" in e else "Multiply or divide first, then add or subtract."}',
+              say=f'{"Parentheses first." if "(" in e else "Multiply or divide first, then add or subtract."}',
               stuck='Ring the part to do first and work it out, then do the rest (the order of operations).',
               steps=steps, calc=dict(v='expr', e=e), focus=False)
 
 
 def _ring_expr(e, first):
-    """the number sentence in cells, the part to do first ringed in red (brackets, or the × or ÷)."""
+    """the number sentence in cells, the part to do first ringed in red (parentheses, or the × or ÷)."""
     toks = re.findall(r'\d+|[()+−×÷]', e)
     ftoks = re.findall(r'\d+|[()+−×÷]', first)
     if '(' in e: ftoks = ['('] + ftoks + [')']
@@ -772,7 +772,7 @@ def g_mental(grade, level, sup, rng):
                       calc=dict(v='expr', e=f'{a} × 5'), focus=False)
         a, b = rng.choice([(15, 14), (25, 16), (35, 12), (45, 14), (15, 18), (25, 24), (12, 25), (35, 16)])
         return mk('g5mental', grade, level, ns(f'{a} × {b} ='), dig(a * b), read=f'{a} times {b} equals what? Double and halve.',
-                  mistakes=f'{a * 10 + b}: a slip when partitioning.', say=f'Double {a}, halve {b}: {a * 2} × {b // 2}.',
+                  mistakes=f'{a * 10 + b}: a slip when breaking apart.', say=f'Double {a}, halve {b}: {a * 2} × {b // 2}.',
                   stuck=f'Write {a * 2} × {b // 2} and work it out (double and halve).',
                   steps=[(f'Double {a}, halve {b}.', f'{a * 2} × {b // 2}'), (f'{a * 2} × {b // 2} = {a * b}.', a * b), (f'{a} × {b} = {a * b}.', a * b)],
                   calc=dict(v='expr', e=f'{a} × {b}'), focus=False)
@@ -1189,7 +1189,7 @@ def g_mulprob(grade, level, sup, rng):
         t, o = k // 10 * 10, k % 10
         return mk('g5mulprob', grade, level, ns(f'{a} × {k} ='), dig(a * k), read=f'{a} times {k} equals what? Split {k} into {t} and {o}.',
                   mistakes=f'{fmt(a * t)}: did only the {t}.', say=f'{a} × {t}, then {a} × {o}, then add.',
-                  stuck=f'Split {k} into {t} and {o} and multiply each part (partitioning).',
+                  stuck=f'Split {k} into {t} and {o} and multiply each part (breaking apart).',
                   steps=[(f'{a} × {t} = {fmt(a * t)}.', fmt(a * t)), (f'{a} × {o} = {fmt(a * o)}.', fmt(a * o)), ('Add.', f'{fmt(a * t)} + {fmt(a * o)} = {fmt(a * k)}')],
                   calc=dict(v='expr', e=f'{a} × {k}'), focus=False)
     c, n = rng.choice([24, 36, 48, 18, 32]), rng.choice([19, 29, 39, 21, 31])
@@ -1226,7 +1226,7 @@ def g_mixed(grade, level, sup, rng):
                   calc=dict(v='perim' if what == 'perimeter' else 'area', l=l, w=w, pic='rect'))
     if v < .25:
         L, c = rng.choice([1, 2, 3, 4, 5]), rng.choice([100, 200, 250, 500])
-        return mk('g5mixed', grade, level, f'A {L} liter jug fills cups of {c} ml. How many cups?', dig(L * 1000 // c),
+        return mk('g5mixed', grade, level, f'A {L} liter pitcher fills cups of {c} ml. How many cups?', dig(L * 1000 // c),
                   mistakes=f'{L * 100 // c if L * 100 >= c else L}: used 1 liter = 100 ml. 1 liter = 1,000 ml.', say='Change liters to ml first: 1 liter = 1,000 ml.',
                   stuck=f'{L} liters = {fmt(L * 1000)} ml. How many {c}s make {fmt(L * 1000)}? (converting units).',
                   steps=[(f'{L} liters = {fmt(L * 1000)} ml.', fmt(L * 1000)), (f'{fmt(L * 1000)} ÷ {c}.', L * 1000 // c), (f'{L * 1000 // c} cups.', L * 1000 // c)],

@@ -18,7 +18,7 @@ L = dict(
     tools=["decimalgrid", "pvchart", "numberline", "counters", "grid"],
     grade="Grade 4",
     title="Decimals up to 2 decimal places",
-    ican="I can read, write and partition numbers with tenths and hundredths.",
+    ican="I can read, write and break apart numbers with tenths and hundredths.",
     ccss="4.NF.C.6",
     wrm="WRM Year 5 · Spring Block 3 · Step 1",
     student_intro="In this lesson we will read and write numbers with tenths and hundredths.",
@@ -49,7 +49,7 @@ L = dict(
     wedo=[
         dict(prompt="Complete. Use the chart.", svg=pvd([0, 8, 3], cw=120, r=16),
              work=frs("83 hundredths = 80 hundredths + {B} hundredths", "0.83 = {B} tenths and {B} hundredths"), a="3. 8 tenths and 3 hundredths."),
-        dict(prompt="Partition 0.83 another way. Complete.", work=frs("83 hundredths = 70 hundredths + {B} hundredths", "0.83 = 7 tenths and {B} hundredths"),
+        dict(prompt="Break apart 0.83 another way. Complete.", work=frs("83 hundredths = 70 hundredths + {B} hundredths", "0.83 = 7 tenths and {B} hundredths"),
              a="13. 13 hundredths."),
         dict(prompt="Asma says: “7 ones and 2 hundredths is 7.2.” Is Asma right?", svg=svg.speech("Asma", "7 ones and 2 hundredths is 7.2", 300),
              work=yes_no() + fr("The number is {B}"), a="No. There are 0 tenths: 7.02."),
@@ -136,10 +136,10 @@ for p, g in zip(L["ido"], [
         watch="Writing 4.6. Response: “4.6 has 6 tenths. Where are our 6 counters?”", tools=[PV("4.06")]),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we partition 0.83.", point="0.83 is 8 tenths and 3 hundredths: 80 hundredths and 3 hundredths.", say="“What are the tenths worth? The hundredths?”",
+    _gd(intro="In this problem we break apart 0.83.", point="0.83 is 8 tenths and 3 hundredths: 80 hundredths and 3 hundredths.", say="“What are the tenths worth? The hundredths?”",
         ell="Frame: “0.83 is ___ tenths and ___ hundredths.”", tier2="Move the counters into 2 groups.",
         watch="Writing 30. Response: “Count the hundredths counters: 3.”", tools=[PV("0.83")]),
-    _gd(intro="In this problem we partition 0.83 another way.", point="Take 1 tenth from 8 tenths and change it to 10 hundredths: 7 tenths and 13 hundredths.",
+    _gd(intro="In this problem we break apart 0.83 another way.", point="Take 1 tenth from 8 tenths and change it to 10 hundredths: 7 tenths and 13 hundredths.",
         say="“We only have 7 tenths. Where did the other tenth go?”", ell="Frame: “1 tenth is 10 hundredths.”",
         tier2="Exchange a real 0.1 counter for 10 counters of 0.01.", watch="Writing 3. Response: “Check: 7 tenths and 3 hundredths is 0.73, not 0.83.”",
         tools=[DG(83)]),

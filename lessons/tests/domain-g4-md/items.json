@@ -195,7 +195,7 @@
     },
     {
      "id": "G4_Read_and_interpret_timetables",
-     "title": "Read and interpret timetables",
+     "title": "Read and interpret schedules",
      "week": "W28",
      "codes": [
       "4.MD.A.2"
@@ -322,7 +322,7 @@
     },
     {
      "id": "G4_Convert_between_metric_and_imperial_units",
-     "title": "Convert between metric and imperial units",
+     "title": "Convert between metric and customary units",
      "week": "W31",
      "codes": [
       "4.MD.A.1"
@@ -335,7 +335,7 @@
     },
     {
      "id": "G4_Calculate_with_timetables",
-     "title": "Calculate with timetables",
+     "title": "Calculate with schedules",
      "week": "W31",
      "codes": [
       "4.MD.A.2"
@@ -571,13 +571,13 @@
       "level": "WARN",
       "where": "DOMAIN.G4.MD Domain",
       "rule": "sampled",
-      "msg": "\"Convert between metric and imperial units\" (G4_Convert_between_metric_and_imperial_units, W31) has no item: the exam samples the lessons"
+      "msg": "\"Convert between metric and customary units\" (G4_Convert_between_metric_and_imperial_units, W31) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G4.MD Domain",
       "rule": "sampled",
-      "msg": "\"Calculate with timetables\" (G4_Calculate_with_timetables, W31) has no item: the exam samples the lessons"
+      "msg": "\"Calculate with schedules\" (G4_Calculate_with_timetables, W31) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -1048,7 +1048,7 @@
        "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-9.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W28",
         "problem": "Exit ticket 2",
@@ -1793,7 +1793,7 @@
        "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-9.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W28",
         "problem": "You Do 1",

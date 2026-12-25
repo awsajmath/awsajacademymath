@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is 12 − 6 ÷ 2?",
    "look_for": {
     "right": "5: 11 · 6: 14 · 7: 9",
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is ( 8 + 2 ) × 3?",
    "look_for": {
     "right": "1: ( ) = 10 · [ ] = 30 · Answer 26 · 2: ( ) = 3 · [ ] = 6 · { } = 4 · Answer 9",

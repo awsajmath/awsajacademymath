@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is 6 × 6?",
    "look_for": {
     "right": "5: 36 · 6: 9 · 7: 16",

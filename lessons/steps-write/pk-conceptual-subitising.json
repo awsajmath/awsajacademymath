@@ -56,7 +56,7 @@
    "4 and 2. How many in all?",
    "So 4 and 2 make 6, the whole."
   ],
-  "why": "4 looks like a dice. 2 is a pair. 4 and 2 make 6.",
+  "why": "4 looks like a die. 2 is a pair. 4 and 2 make 6.",
   "say": [
    "4 is a part.",
    "2 is a part.",
@@ -164,7 +164,7 @@
    "5 and 3. How many in all?",
    "So 5 and 3 make 8, the whole."
   ],
-  "why": "5 looks like a dice. 3 is a line. 5 and 3 make 8.",
+  "why": "5 looks like a die. 3 is a line. 5 and 3 make 8.",
   "say": [
    "5 is a part.",
    "3 is a part.",
@@ -191,7 +191,7 @@
    "5 and 2. How many in all?",
    "So 5 and 2 make 7, the whole."
   ],
-  "why": "5 looks like a dice. 2 is a pair. 5 and 2 make 7.",
+  "why": "5 looks like a die. 2 is a pair. 5 and 2 make 7.",
   "say": [
    "5 is a part.",
    "2 is a part.",
@@ -218,7 +218,7 @@
    "4 and 3. How many in all?",
    "So 4 and 3 make 7, the whole."
   ],
-  "why": "4 looks like a dice. 3 looks like a triangle. 4 and 3 make 7.",
+  "why": "4 looks like a die. 3 looks like a triangle. 4 and 3 make 7.",
   "say": [
    "4 is a part.",
    "3 is a part.",
@@ -245,7 +245,7 @@
    "5 and 1. How many in all?",
    "So 5 and 1 make 6. Circle 6."
   ],
-  "why": "5 looks like a dice. 1 is just 1 dot. 5 and 1 make 6.",
+  "why": "5 looks like a die. 1 is just 1 dot. 5 and 1 make 6.",
   "say": [
    "5 is a part.",
    "1 is a part.",
@@ -272,7 +272,7 @@
    "5 and 2. How many in all?",
    "So 5 and 2 make 7. Circle 7."
   ],
-  "why": "5 looks like a dice. 2 is a pair. 5 and 2 make 7.",
+  "why": "5 looks like a die. 2 is a pair. 5 and 2 make 7.",
   "say": [
    "5 is a part.",
    "2 is a part.",
@@ -393,12 +393,12 @@
  "youdo-3": {
   "goal": "We find: the 2 parts.",
   "steps": [
-   "Find the part like a dice.",
+   "Find the part like a die.",
    "Draw a loop around the 4 dots.",
    "Now find the other part.",
    "So 4 and 2 are the parts."
   ],
-  "why": "4 looks like a dice. 2 is a pair.",
+  "why": "4 looks like a die. 2 is a pair.",
   "say": [
    "4 is a part.",
    "2 is a part.",

@@ -212,9 +212,9 @@
    "per": "group"
   },
   "containers": {
-   "name": "Jugs, cups and containers with water or rice",
+   "name": "Pitchers, cups and containers with water or rice",
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "per": "group"
   },
   "thermometer": {
@@ -954,7 +954,7 @@
    ]
   },
   "g1-draw-pictograms-1-1": {
-   "title": "Draw pictograms (1-1)",
+   "title": "Draw picture graphs (1-1)",
    "grade": "G1",
    "manipulatives": [
     "counters",
@@ -968,7 +968,7 @@
    ]
   },
   "g1-draw-pictograms-2-5-and-10": {
-   "title": "Draw pictograms (2, 5 and 10)",
+   "title": "Draw picture graphs (2, 5 and 10)",
    "grade": "G1",
    "manipulatives": [
     "base10_rods",
@@ -1112,7 +1112,7 @@
    ]
   },
   "g1-flexibly-partition-numbers-to-100": {
-   "title": "Flexibly partition numbers to 100",
+   "title": "Break apart numbers to 100 in different ways",
    "grade": "G1",
    "manipulatives": [
     "base10_rods",
@@ -1188,7 +1188,7 @@
    ]
   },
   "g1-interpret-pictograms-1-1": {
-   "title": "Interpret pictograms (1-1)",
+   "title": "Interpret picture graphs (1-1)",
    "grade": "G1",
    "manipulatives": [
     "cubes",
@@ -1202,7 +1202,7 @@
    ]
   },
   "g1-interpret-pictograms-2-5-and-10": {
-   "title": "Interpret pictograms (2, 5 and 10)",
+   "title": "Interpret picture graphs (2, 5 and 10)",
    "grade": "G1",
    "manipulatives": [
     "base10_rods",
@@ -1617,7 +1617,7 @@
    ]
   },
   "g1-partition-numbers-to-100": {
-   "title": "Partition numbers to 100",
+   "title": "Break apart numbers to 100",
    "grade": "G1",
    "manipulatives": [
     "base10_rods",
@@ -2622,7 +2622,7 @@
    ]
   },
   "g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning": {
-   "title": "Divide a 2-digit number by a 1-digit number - flexible partitioning",
+   "title": "Divide a 2-digit number by a 1-digit number - breaking apart in different ways",
    "grade": "G2",
    "manipulatives": [
     "base10_rods",
@@ -2734,7 +2734,7 @@
    ]
   },
   "g2-draw-pictograms": {
-   "title": "Draw pictograms",
+   "title": "Draw picture graphs",
    "grade": "G2",
    "manipulatives": [
     "base10_rods",
@@ -2915,7 +2915,7 @@
    ]
   },
   "g2-flexible-partitioning-of-numbers-to-1000": {
-   "title": "Flexible partitioning of numbers to 1,000",
+   "title": "Break apart numbers to 1,000 in different ways",
    "grade": "G2",
    "manipulatives": [
     "base10_flats",
@@ -3061,7 +3061,7 @@
    ]
   },
   "g2-interpret-pictograms": {
-   "title": "Interpret pictograms",
+   "title": "Interpret picture graphs",
    "grade": "G2",
    "manipulatives": [
     "base10_rods",
@@ -3594,7 +3594,7 @@
    ]
   },
   "g2-partition-numbers-to-100": {
-   "title": "Partition numbers to 100",
+   "title": "Break apart numbers to 100",
    "grade": "G2",
    "manipulatives": [
     "base10_rods",
@@ -3607,7 +3607,7 @@
    ]
   },
   "g2-partition-numbers-to-1000": {
-   "title": "Partition numbers to 1,000",
+   "title": "Break apart numbers to 1,000",
    "grade": "G2",
    "manipulatives": [
     "pv_counters",
@@ -3624,7 +3624,7 @@
    ]
   },
   "g2-partition-the-whole": {
-   "title": "Partition the whole",
+   "title": "Break apart the whole",
    "grade": "G2",
    "manipulatives": [
     "cubes",
@@ -5206,7 +5206,7 @@
    ]
   },
   "g3-flexible-partitioning-of-numbers-to-10000": {
-   "title": "Flexible partitioning of numbers to 10,000",
+   "title": "Break apart numbers to 10,000 in different ways",
    "grade": "G3",
    "manipulatives": [
     "pv_counters",
@@ -5223,7 +5223,7 @@
    ]
   },
   "g3-flexibly-partition-decimals": {
-   "title": "Flexibly partition decimals",
+   "title": "Break apart decimals in different ways",
    "grade": "G3",
    "manipulatives": [
     "pv_counters",
@@ -5727,7 +5727,7 @@
    ]
   },
   "g3-partition-a-mixed-number": {
-   "title": "Partition a mixed number",
+   "title": "Break apart a mixed number",
    "grade": "G3",
    "manipulatives": [
     "part_whole_mat",
@@ -5740,7 +5740,7 @@
    ]
   },
   "g3-partition-decimals": {
-   "title": "Partition decimals",
+   "title": "Break apart decimals",
    "grade": "G3",
    "manipulatives": [
     "pv_counters",
@@ -5752,7 +5752,7 @@
    ]
   },
   "g3-partition-numbers-to-1000": {
-   "title": "Partition numbers to 1,000",
+   "title": "Break apart numbers to 1,000",
    "grade": "G3",
    "manipulatives": [
     "pv_counters",
@@ -5768,7 +5768,7 @@
    ]
   },
   "g3-partition-numbers-to-10000": {
-   "title": "Partition numbers to 10,000",
+   "title": "Break apart numbers to 10,000",
    "grade": "G3",
    "manipulatives": [
     "pv_counters",
@@ -6673,7 +6673,7 @@
    ]
   },
   "g4-calculate-with-timetables": {
-   "title": "Calculate with timetables",
+   "title": "Calculate with schedules",
    "grade": "G4",
    "manipulatives": [
     "number_line",
@@ -6834,7 +6834,7 @@
    ]
   },
   "g4-convert-between-metric-and-imperial-units": {
-   "title": "Convert between metric and imperial units",
+   "title": "Convert between metric and customary units",
    "grade": "G4",
    "manipulatives": [
     "number_line",
@@ -7824,7 +7824,7 @@
    ]
   },
   "g4-partition-numbers-to-1000000": {
-   "title": "Partition numbers to 1,000,000",
+   "title": "Break apart numbers to 1,000,000",
    "grade": "G4",
    "manipulatives": [
     "pv_counters",
@@ -7998,7 +7998,7 @@
    ]
   },
   "g4-read-and-interpret-timetables": {
-   "title": "Read and interpret timetables",
+   "title": "Read and interpret schedules",
    "grade": "G4",
    "manipulatives": [
     "counters",
@@ -8654,7 +8654,7 @@
    ]
   },
   "g5-area-of-a-right-angled-triangle": {
-   "title": "Area of a right-angled triangle",
+   "title": "Area of a right triangle",
    "grade": "G5",
    "manipulatives": [
     "mult_chart",
@@ -9187,7 +9187,7 @@
    ]
   },
   "g5-formulae": {
-   "title": "Formulae",
+   "title": "Formulas",
    "grade": "G5",
    "manipulatives": [
     "counters",
@@ -9289,7 +9289,7 @@
    ]
   },
   "g5-imperial-measures": {
-   "title": "Imperial measures",
+   "title": "Customary measures",
    "grade": "G5",
    "manipulatives": [
     "counters",
@@ -10247,7 +10247,7 @@
    ]
   },
   "g5-vertically-opposite-angles": {
-   "title": "Vertically opposite angles",
+   "title": "Vertical angles",
    "grade": "G5",
    "manipulatives": [
     "straws",
@@ -10276,7 +10276,7 @@
    ]
   },
   "g5-volume-of-a-cuboid": {
-   "title": "Volume of a cuboid",
+   "title": "Volume of a rectangular prism",
    "grade": "G5",
    "manipulatives": [
     "cm_cubes",
@@ -10638,7 +10638,7 @@
    ]
   },
   "k-count-backwards-within-10": {
-   "title": "Count backwards within 10",
+   "title": "Count backward within 10",
    "grade": "K",
    "manipulatives": [
     "counters",
@@ -10819,7 +10819,7 @@
    ]
   },
   "k-describe-position-forwards-and-backwards": {
-   "title": "Describe position - forwards and backwards",
+   "title": "Describe position - forward and backward",
    "grade": "K",
    "manipulatives": [
     "counters",
@@ -11296,7 +11296,7 @@
    ]
   },
   "k-partition-into-tens-and-ones": {
-   "title": "Partition into tens and ones",
+   "title": "Break apart into tens and ones",
    "grade": "K",
    "manipulatives": [
     "base10_rods",

@@ -505,7 +505,7 @@
       const inM = p => { const G = geo(ctx.s); for (let i = 0; i < G.n; i++) { const x = G.mx(i); if (p[0] > x - 20 && p[0] < x + G.MW + 20 && p[1] > G.cy - G.MH / 2 - 20 && p[1] < G.cy + G.MH / 2 + 20) return true; } return false; };
       W1.gestures(ctx, {
         grab: el => { const b = el.closest && el.closest('[data-box]'); return b && !this.hid(ctx, b.dataset.box) ? { k: b.dataset.box } : null; },
-        over: (ref, p) => inM(p) ? { text: ref.k === 'in' ? 'Put it in' : 'Run it backwards', go: true } : { text: 'Drag into a machine' },
+        over: (ref, p) => inM(p) ? { text: ref.k === 'in' ? 'Put it in' : 'Run it backward', go: true } : { text: 'Drag into a machine' },
         drop: (ref, p) => { if (!inM(p)) return ctx.draw(); ctx.act(() => this.run(ctx, ref.k === 'out')); },
         noRing: () => true,
       });
@@ -520,7 +520,7 @@
     ],
     tips: ['Predict first: "4 goes in, × 3 then + 2. What comes out?" Then drag In into the machine.',
       'Hide the rule (tap the machine, then Hide) and show In and Out: students find the rule.',
-      'Run it backwards: tap Out and use Out − / +; In becomes a ? to find (the inverse operations).',
+      'Run it backward: tap Out and use Out − / +; In becomes a ? to find (the inverse operations).',
       'The gear adds a machine for two-step rules, or hides every rule.'],
     coach: [
       { at: ctx => { const G = geo(ctx.s); return R2S(ctx, 20, G.cy - G.BH / 2, BW, G.BH); }, say: 'Drag the In number into the machine.', side: 'below' },

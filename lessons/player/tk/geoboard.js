@@ -398,7 +398,7 @@
       if (!nm || !nameOk(nm) || !NAMEPLAN[nm]) return null;
       if (/\bbest name\b/i.test(t) && nm !== I.best) return null;
       if (!okNums(t, [I.n, I.ra])) return null;
-      return { kind: 'name', p: I.p, n, info: I, name: nm, word: nm === 'right' ? (/right[- ]angled/i.test(at + ' ' + t) ? 'right-angled triangle' : 'right triangle') : nm, cw };
+      return { kind: 'name', p: I.p, n, info: I, name: nm, word: nm === 'right' ? (/right[- ]angled/i.test(at + ' ' + t) ? 'right triangle' : 'right triangle') : nm, cw };
     }
     // how many sides / corners
     const askS = /\bhow many (?:straight )?sides\b|\bcount the (?:straight )?sides\b|\bnumber of sides\b|\bsides and (?:corners|vertices)\b|\bsticks\b/i.test(t);

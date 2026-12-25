@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"A taxi costs QR 3. Then it costs QR 2 for each km (k). Write a formula for the cost (c).\"",
    "ccss": "5.OA.A.2, 6.EE.A.2.C",
    "source_lesson": {
-    "title": "Formulae",
+    "title": "Formulas",
     "url": "lessons/g5-formulae/",
     "problem": "Exit 1"
    },
@@ -49,7 +49,7 @@
    "read_aloud": "Say: \"c = 9h + 3. Find c when h = 5.\"",
    "ccss": "5.OA.A.2, 6.EE.A.2.C",
    "source_lesson": {
-    "title": "Formulae",
+    "title": "Formulas",
     "url": "lessons/g5-formulae/",
     "problem": "Exit 2"
    },

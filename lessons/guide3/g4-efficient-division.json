@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is 852 ÷ 4?",
    "look_for": {
     "right": "5: 20 · 6: 4 · 7: 213",

@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What undoes × 100?",
    "look_for": {
     "right": "5: 2 · 6: right · 7: ÷ 100",

@@ -683,12 +683,12 @@
   }
  },
  "youdo-9": {
-  "goal": "We find: how much water is in the jug now.",
+  "goal": "We find: how much water is in the pitcher now.",
   "steps": [
    "Make eighths: 2 1/4 = 18/8 and 1/2 = 4/8.",
    "Pour out 3 eighths: 18 − 3 = 15.",
-   "Add 4 eighths: 15 + 4 = 19. The jug has 19/8 L.",
-   "So 19/8 = 2 3/8. There is 2 3/8 L of water in the jug now."
+   "Add 4 eighths: 15 + 4 = 19. The pitcher has 19/8 L.",
+   "So 19/8 = 2 3/8. There is 2 3/8 L of water in the pitcher now."
   ],
   "why": "Pour out means less water. Add means more water. Do them in order.",
   "say": [
@@ -696,11 +696,11 @@
    "Pour out: subtract.",
    "Then add."
   ],
-  "answer": "There is 2 3/8 L of water in the jug now.",
+  "answer": "There is 2 3/8 L of water in the pitcher now.",
   "pic": {
-   "fp": "1xrbrmu",
+   "fp": "2qgfk2",
    "make": [
-    ["Fill a jug to 2 1/4 L. Each small mark is 1/8 L.", {"k": "jug", "jugs": [{"max": 3, "step": 0.125, "lab": 1, "lev": 2.25, "unit": "L", "t": "2 1/4 L"}]}],
+    ["Fill a pitcher to 2 1/4 L. Each small mark is 1/8 L.", {"k": "jug", "jugs": [{"max": 3, "step": 0.125, "lab": 1, "lev": 2.25, "unit": "L", "t": "2 1/4 L"}]}],
     ["Pour out 3/8 L. Go down 3 small marks.", {"k": "jug", "jugs": [{"max": 3, "step": 0.125, "lab": 1, "lev": 2.25, "unit": "L", "t": "start"}, {"max": 3, "step": 0.125, "lab": 1, "lev": 1.875, "unit": "L", "t": "after pouring"}]}],
     ["Now add 1/2 L. How many small marks is that?", {"k": "jug", "jugs": [{"max": 3, "step": 0.125, "lab": 1, "lev": 1.875, "unit": "L", "t": "add 1/2 L = ?/8"}]}],
     ["1/2 L is 4 small marks. Go up 4 marks. Where is the water now?", {"k": "jug", "jugs": [{"max": 3, "step": 0.125, "lab": 1, "lev": 1.875, "unit": "L", "t": "add 1/2 L = 4/8"}]}]
@@ -710,8 +710,8 @@
     ["Make eighths. 2 1/4 = ?/8 and 1/2 = ?/8", [{"k": "own", "marks": [["ring", 180, 8, 70, 76], ["ring", 236, 186, 38, 76]], "h": 140}, {"k": "frac", "items": [[9, 4, "2 1/4 = ?/8", "o", 2], [1, 2, "1/2 = ?/8", "g", 4]]}]],
     ["2 1/4 = 18/8 and 1/2 = 4/8. Now all the parts are eighths.", [{"k": "own", "marks": [["ring", 180, 8, 70, 76], ["ring", 236, 186, 38, 76]], "h": 140}, {"k": "frac", "items": [[9, 4, "2 1/4 = 18/8", "o", 2], [1, 2, "1/2 = 4/8", "g", 4]]}]],
     ["Mo pours out 3 eighths. 18 − 3 = ?", [{"k": "own", "marks": [["ring", 236, 98, 38, 76]], "h": 140}, {"k": "bar", "rows": [{"parts": [[15, "?", "w", "d"], [3, "3", "p", "x"]], "top": "18 eighths"}]}]],
-    ["18 − 3 = 15. 15 eighths are left in the jug.", [{"k": "own", "marks": [["ring", 236, 98, 38, 76]], "h": 140}, {"k": "bar", "rows": [{"parts": [[15, "15", "o"], [3, "3", "p", "x"]], "top": "18 eighths"}]}]],
-    ["So add 4 eighths. Write the water in the jug as a mixed number.", [{"k": "own", "marks": [["ring", 236, 186, 38, 76]], "h": 140}, {"k": "bar", "rows": [{"parts": [[15, "15", "o"], [4, "4", "g"]], "top": "? eighths"}]}]]
+    ["18 − 3 = 15. 15 eighths are left in the pitcher.", [{"k": "own", "marks": [["ring", 236, 98, 38, 76]], "h": 140}, {"k": "bar", "rows": [{"parts": [[15, "15", "o"], [3, "3", "p", "x"]], "top": "18 eighths"}]}]],
+    ["So add 4 eighths. Write the water in the pitcher as a mixed number.", [{"k": "own", "marks": [["ring", 236, 186, 38, 76]], "h": 140}, {"k": "bar", "rows": [{"parts": [[15, "15", "o"], [4, "4", "g"]], "top": "? eighths"}]}]]
    ],
    "write": [
     [{"k": "own", "marks": [["ring", 180, 8, 70, 76], ["ring", 236, 186, 38, 76]], "h": 140}, {"k": "frac", "items": [[9, 4, "2 1/4 = 18/8", "o", 2], [1, 2, "1/2 = 4/8", "g", 4]]}],

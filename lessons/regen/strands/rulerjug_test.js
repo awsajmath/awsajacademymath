@@ -134,8 +134,8 @@ Object.assign(solve, {
     const lv = +/<g data-part="level">.*?<line x1="[-\d.]+" y1="([-\d.]+)"/.exec(p.picture)[1];
     H.ok(ticks.some((y) => near(y, lv, 0.6)), what + ': the water is on a mark');
     const v = Math.round(at(lv));
-    H.ok(v > 0 && v < Math.max(...pts.map((q) => q.v)), what + ': the water is inside the jug, below the top');
-    H.ok(/^Read the (liquid volume|jug)\./.test(p.prompt), what + ': the lesson\'s words');
+    H.ok(v > 0 && v < Math.max(...pts.map((q) => q.v)), what + ': the water is inside the pitcher, below the top');
+    H.ok(/^Read the (liquid volume|(?:jug|pitcher))\./.test(p.prompt), what + ': the lesson\'s words');
     if (formOf(p) === 'box') H.ok(/\[\] mL$/.test(p.frame), what + ': the frame prints mL');
     return readingAnswer(p, H, what, v, 'mL', formOf(p));
   },

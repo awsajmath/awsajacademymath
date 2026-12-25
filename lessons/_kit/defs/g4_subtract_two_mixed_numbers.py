@@ -1,5 +1,5 @@
 """G4 · Subtract two mixed numbers. WRM Y5 Autumn Block 4 (Fractions A) Step 17.
-Sources: the step's Guide D teaching guide, teaching slides (3 3/5 − 1 8/15 by partition: wholes, then parts;
+Sources: the step's Guide D teaching guide, teaching slides (3 3/5 − 1 8/15 by break apart: wholes, then parts;
 5 9/14 − 3 2/7 and 2 1/2 − 1 1/6; Khadija's wrong-order error 4 3/7 − 2 11/14; 2 1/4 − 1 5/8 breaking a whole) and
 worksheet (methods, dog food, ribbon). CCSS test item added: 3 1/4 − 2 3/4 (mixed minus mixed with a break), and a
 "circle all that apply" item. Pictures are our own: bars of the first number cut into the common denominator; the
@@ -38,7 +38,7 @@ L = dict(
                ("difference", "how much more one number is than another: the answer to a subtraction")],
         svg=col(take_bars(M(3, 4, 5), M(1, 1, 5)), E("3", "−", "1", "=", "2", fs=30), E((4, 5), "−", (1, 5), "=", (3, 5), fs=30),
                 E(M(3, 4, 5), "−", M(1, 1, 5), "=", M(2, 3, 5), fs=30), gap=6),
-        rule="Partition both mixed numbers. Subtract the wholes. Subtract the parts. If the parts are not enough, break 1 whole first.",
+        rule="Break apart both mixed numbers. Subtract the wholes. Subtract the parts. If the parts are not enough, break 1 whole first.",
         stem="I subtract the wholes: ___. I subtract the parts: ___. The answer is ___.",
     ),
     ido=[
@@ -79,7 +79,7 @@ markall(L)
 L["guide_src"] = "Guide D · WRM Y5 · Autumn · Block 4 · Step 17 · Subtract two mixed numbers"
 L["guide_url"] = gurl("G4", 4, 17)
 L["guide"] = guide(
-    one="Partition both mixed numbers: subtract the wholes, then the parts in the same denominator, and break a whole only if the parts are not enough: “Wholes, then parts.”",
+    one="Break apart both mixed numbers: subtract the wholes, then the parts in the same denominator, and break a whole only if the parts are not enough: “Wholes, then parts.”",
     dnm="check before subtracting the parts: is the first fraction big enough? If not, break 1 whole of the first number (2 2/8 = 1 10/8). Never take the parts in the wrong order (Khadija).",
     model="Bars of the first number cut into the common denominator; cross out the second number: whole bars with an X, then the parts from the right.",
     avoid="Always changing to improper fractions (big numbers, more mistakes). Subtracting the denominators.",
@@ -98,7 +98,7 @@ L["guide"] = guide(
     stuck="Forced choice: “Break a whole: yes or no?” Then cross out on the bar one part at a time.",
     indep="Check every student's first ★ problem within 2 minutes. Fraction strips and the Mixed numbers tool ready.",
     skip="Protect: no-break subtraction with the same denominator, then one break on bars. Leave the ribbon and “circle all” (★★★) for later.",
-    exits=["3 3/5 − 1 8/15 = 2 1/15. Shows: partitions and makes the same denominator, no break.",
+    exits=["3 3/5 − 1 8/15 = 2 1/15. Shows: breaks apart and makes the same denominator, no break.",
            "3 1/4 − 2 3/4 = 2/4. Shows: breaks a whole (assessment format: mixed minus mixed with a break)."],
     show="Show Khadija's work: 4 3/7 − 2 11/14 = 2 5/14. “What mistake has Khadija made?” (She took the parts the wrong way. Break a whole: 1 9/14.)",
     stems="“I subtract the wholes: ___. I subtract the parts: ___.” · “There are not enough ___, so I break 1 whole.”",
@@ -109,7 +109,7 @@ L["warm_guide"] = warm_guide(["multiply facts", "subtract facts", "area", "multi
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will subtract two mixed numbers.",
     point="3 4/5 − 1 1/5: wholes 3 − 1 = 2, parts 4/5 − 1/5 = 3/5, so 2 3/5. We can split the subtraction because 3 4/5 is 3 + 4/5 and 1 1/5 is 1 + 1/5.",
-    ell="Pre-teach mixed number, partition, difference. Point to the crossed whole bar (“1 whole”) and the crossed part (“1 fifth”). Frame: “I subtract the wholes: ___.”",
+    ell="Pre-teach mixed number, break apart, difference. Point to the crossed whole bar (“1 whole”) and the crossed part (“1 fifth”). Frame: “I subtract the wholes: ___.”",
     student="“3 − 1 = 2. 4/5 − 1/5 = 3/5. The answer is 2 3/5.” Choral, partner, alone.",
     tier2="Real fraction strips: build 3 4/5, take away 1 whole strip and 1 fifth, read what is left.",
     watch="Students who add instead of subtract the parts. Response: “Point to the minus sign. Take away.”")
@@ -161,7 +161,7 @@ finish(L, {
               tell="“There can be more than 1 answer.”", reveals="Decides when to break the whole (assessment format: circle all that apply)."),
     ],
     "exit": [
-        n_sub(M(3, 3, 5), M(1, 8, 15), you=False, reveals="Partitions and makes the same denominator, no break."),
+        n_sub(M(3, 3, 5), M(1, 8, 15), you=False, reveals="Breaks apart and makes the same denominator, no break."),
         n_sub(M(3, 1, 4), M(2, 3, 4), you=False, reveals="Breaks a whole (CCSS assessment format): 2/4."),
     ],
 })
@@ -197,7 +197,7 @@ def _ms_tools(a, b):
 
 
 def sup_sub(a, b, ctx=None):
-    """the Visual / concrete support card for a − b (a mixed, b whole / fraction / mixed), worked by partitioning."""
+    """the Visual / concrete support card for a − b (a mixed, b whole / fraction / mixed), worked by breaking apart."""
     r = _mcalc(a, b); D = r["D"]
     w1, n1, d1 = _parts(a); w2, n2, d2 = _parts(b)
     A, B = _ft(a), _ft(b)

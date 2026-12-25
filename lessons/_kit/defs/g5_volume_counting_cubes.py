@@ -1,7 +1,7 @@
 """G5 · Volume - counting cubes. Lesson (G5 W23), CCSS 5.MD.C.3, 5.MD.C.4.
 Sources: WRM Y6 Spring Block 5 (Area, perimeter and volume) Step 7 teaching slides, worksheet, TA pre-teach, answers,
 true or false and its Guide D teaching guide (Curriculum Hub). Pictures are our own: solids of unit cubes (oblique view,
-every cube drawn; some hidden behind or under others), cuboids pulled apart into layers. CCSS test formats added: count
+every cube drawn; some hidden behind or under others), rectangular prisms pulled apart into layers. CCSS test formats added: count
 the cubes in a stacked solid with hidden cubes; a prism of cubes in cubic inches. Year build yb54 (24 Nov)."""
 from lessons import yes_no, lines
 from defs._yb54 import (solid, cuboid, layers, lettered, para_lab, fr, frs, big, calc, Wm, vis, W, choices, tf_rows, big_boxes, finish,
@@ -161,7 +161,7 @@ attach(L, {
           "Frame: “1 layer has ___ cubes. The box holds ___ cubes.”", "Draw 1 layer on the grid.", "Writing 12 (4 + 5 + 3). Response: “1 layer first: 4 rows of 5.”",
           tell="“Step 1: 1 layer. Step 2: times the layers.”", reveals="Plans 2 steps. Skip if overloaded.", tools=[V(5, 4, 3)]),
         N("In this problem we build a cuboid from 24 cubes.", "★★★ Any 3 numbers that multiply to 24: 4 × 3 × 2.", ["Choose 1 layer, e.g. 4 by 3 = 12.", "How many layers make 24? 2.", "Write 4 × 3 × 2 = 24."],
-          "Frame: “My cuboid is ___ by ___ by ___.”", "Build it with 24 cubes.", "Writing 3 numbers that add to 24. Response: “Multiply to check.”",
+          "Frame: “My rectangular prism is ___ by ___ by ___.”", "Build it with 24 cubes.", "Writing 3 numbers that add to 24. Response: “Multiply to check.”",
           tell="“Multiply your 3 numbers. Do you get 24?”", reveals="Links layers to 3 lengths. Skip if overloaded.", tools=[V(4, 3, 2)]),
     ],
     "exit": [
@@ -196,7 +196,7 @@ def _add_support(L, S):
 
 
 def CS(l, w, h, unit="cm³"):
-    """a cuboid l × w × h: build 1 layer of cubes, stack the layers."""
+    """a rectangular prism l × w × h: build 1 layer of cubes, stack the layers."""
     lay = l * w
     return _S([f"Build 1 layer: {w} rows of {l} cubes = {lay} cubes.", f"Build {h} layer{'s' if h > 1 else ''} the same and stack them.", f"Count: {lay} × {h} = {lay * h}."],
               [f"Draw 1 layer on squared paper: {w} rows of {l}.", f"Write {lay} for each of the {h} layer{'s' if h > 1 else ''}."],

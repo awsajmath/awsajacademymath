@@ -856,7 +856,7 @@
       var x = M(v.w, v.n, v.d), N = (v.w * v.d + v.n) * v.k, res = toMixed(N, v.d), a = res.w ? ansMixed(res.w, res.n, res.d) : ansFrac(res.n, res.d);
       var expr = v.first ? v.k + ' × ' + x : x + ' × ' + v.k, steps = [];
       if (v.w) {
-        steps.push({ text: 'Multiply the whole.', change: v.w + ' × ' + v.k + ' = ' + v.w * v.k, say: 'Partition the mixed number. Multiply the whole first.' });
+        steps.push({ text: 'Multiply the whole.', change: v.w + ' × ' + v.k + ' = ' + v.w * v.k, say: 'Break apart the mixed number. Multiply the whole first.' });
         steps.push({ text: 'Multiply the fraction.', change: F(v.n, v.d) + ' × ' + v.k + ' = ' + F(v.n * v.k, v.d), say: 'Multiply the numerator. The denominator stays the same.' });
       } else steps.push({ text: 'Multiply the numerator by ' + v.k + '.', change: v.n + ' × ' + v.k + ' = ' + v.n * v.k, say: v.k + ' groups of ' + F(v.n, v.d) + '. The denominator stays ' + v.d + '.' });
       if (N > v.d) steps.push({ text: 'Change to a mixed number.', change: F(N, v.d) + ' = ' + a.text, say: v.d + ' ' + denWord(v.d) + ' make 1 whole.' });
@@ -1487,7 +1487,7 @@
 
   // ================================================================ 28. partition decimals
   reg('fractions_dec_partition', {
-    label: 'Partition decimals', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 2, G5: 2 },
+    label: 'Break apart decimals', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 2, G5: 2 },
     tiers: function () { return [{ wd: 1, dp: 1, zero: 0, simple: 1 }, { wd: 1, dp: 2, zero: 0, simple: 1 }, { wd: 2, dp: 2, zero: 1 }, { wd: 1, dp: 3, zero: 0 }]; },
     pick: function (r, t) {
       for (var tries = 0; tries < 500; tries++) {
@@ -1503,7 +1503,7 @@
       for (var i = 0; i < w.length; i++) if (w[i] !== '0') parts.push(String(+w[i] * Math.pow(10, w.length - 1 - i)));
       for (i = 0; i < f.length; i++) if (f[i] !== '0') parts.push(dstr(+f[i], i + 1));
       return {
-        prompt: 'Partition ' + v.s + '.', frame: v.s + ' = ' + parts.map(function () { return '[]'; }).join(' + '),
+        prompt: 'Break apart ' + v.s + '.', frame: v.s + ' = ' + parts.map(function () { return '[]'; }).join(' + '),
         ans: parts, join: ' + ',
         steps: [{ text: 'Say the value of each digit.', change: parts.join(', '), say: 'Go from the biggest place to the smallest.' },
           /0/.test(v.s.replace('.', '')) ? { text: 'A 0 has no part.', change: 'skip the 0', say: 'Zero: we do not write a part.' } : null,
@@ -2150,7 +2150,7 @@
   demo('fractions_dec_compare', [{ label: 'G3, 3.42 and 3.27', params: { grade: 'G3', tier: 1 }, values: { x: '3.42', y: '3.27' }, src: 'G3 Compare decimals · I Do 2 (exact)' }]);
   demo('fractions_dec_addsub', [{ label: 'G4, 0.85 + 0.26', params: { grade: 'G4', op: '+', tier: 3 }, values: { x: '0.85', y: '0.26', op: '+' }, src: 'G4 Add decimals with the same number of decimal places · I Do 2 (exact)' }]);
   demo('fractions_dec_shift', [{ label: 'G3, 32 ÷ 100', params: { grade: 'G3', op: '÷', power: 2, tier: 1 }, values: { a: '32', ans: '0.32' }, src: 'G3 Divide a 1 or 2-digit number by 100 · I Do 2 (exact)' }]);
-  demo('fractions_dec_digit', [{ label: 'G3, the 3 in 6.31', params: { grade: 'G3', tier: 1 }, values: { num: '6.31', d: 3, pl: -1, pic: 1 }, src: 'G3 Partition decimals · You Do 3 (exact)' },
+  demo('fractions_dec_digit', [{ label: 'G3, the 3 in 6.31', params: { grade: 'G3', tier: 1 }, values: { num: '6.31', d: 3, pl: -1, pic: 1 }, src: 'G3 Break apart decimals · You Do 3 (exact)' },
     { label: 'G4, the 7 in 3.07', params: { grade: 'G4', tier: 2 }, values: { num: '3.07', d: 7, pl: -2, pic: 0 }, src: 'G4 Decimals up to 2 decimal places · Exit ticket 2 (exact)' },
     { label: 'G5, the two 4s in 0.44', params: { grade: 'G5', ask: 'times', tier: 1 }, values: { num: '0.44', d: 4, p1: -1, p2: -2, pic: 0 }, src: 'G5 Compare digit values · I Do 2 (exact)' }]);
   demo('fractions_dec_units', [{ label: 'G3, 6.7 in tenths', params: { grade: 'G3', tier: 2 }, values: { U: 67, dp: 1, u: 1, pic: 0, words: false }, src: 'G3 Round to the nearest whole number · Warm-up 3 (exact)' },
@@ -2167,9 +2167,9 @@
   demo('fractions_make_whole', [{ label: 'G2, 3 quarters and ? more', params: { grade: 'G2', tier: 1 }, values: { kind: 'words', d: 4, k: 3 }, src: 'G2 Understand the whole · You Do 4 (like)' },
     { label: 'G3, 2/7 + ? = 1', params: { grade: 'G3', tier: 3 }, values: { kind: 'frac', d: 7, parts: [2, 5], miss: 1, pic: 0, front: false }, src: 'G3 Understand the whole · You Do 5 (exact)' },
     { label: 'G3, 40/100 + ? = 1', params: { grade: 'G3', tier: 5 }, values: { kind: 'frac', d: 100, parts: [40, 60], miss: 1, pic: 0, front: false }, src: 'G3 Make a whole with hundredths · You Do 3 (exact)' }]);
-  demo('fractions_dec_partwhole', [{ label: 'G3, 0.65 = 0.6 + ?', params: { grade: 'G3', tier: 2 }, values: { U: 65, parts: [60, 5], miss: 1, pic: 'pw', front: false }, src: 'G3 Partition decimals · We Do (exact)' },
-    { label: 'G3, 0.91 = 0.7 + ?', params: { grade: 'G3', tier: 3 }, values: { U: 91, parts: [70, 21], miss: 1, pic: '', front: false }, src: 'G3 Flexibly partition decimals · Exit ticket (exact)' },
-    { label: 'G3, 1.53 = 1.1 + ? + 0.03', params: { grade: 'G3', tier: 4 }, values: { U: 153, parts: [110, 40, 3], miss: 1, pic: '', front: false }, src: 'G3 Flexibly partition decimals · You Do (exact)' }]);
+  demo('fractions_dec_partwhole', [{ label: 'G3, 0.65 = 0.6 + ?', params: { grade: 'G3', tier: 2 }, values: { U: 65, parts: [60, 5], miss: 1, pic: 'pw', front: false }, src: 'G3 Break apart decimals · We Do (exact)' },
+    { label: 'G3, 0.91 = 0.7 + ?', params: { grade: 'G3', tier: 3 }, values: { U: 91, parts: [70, 21], miss: 1, pic: '', front: false }, src: 'G3 Break apart decimals in different ways · Exit ticket (exact)' },
+    { label: 'G3, 1.53 = 1.1 + ? + 0.03', params: { grade: 'G3', tier: 4 }, values: { U: 153, parts: [110, 40, 3], miss: 1, pic: '', front: false }, src: 'G3 Break apart decimals in different ways · You Do (exact)' }]);
   demo('fractions_as_division', [{ label: 'G5, 3 pizzas between 4', params: { grade: 'G5', tier: 0 }, values: { form: 'share', a: 3, b: 4, pic: 1, ctx: 1 }, src: 'G5 Fractions as division · I Do 1 (exact)' },
     { label: 'G5, 1/8 as a division', params: { grade: 'G5', tier: 2 }, values: { form: 'todiv', a: 1, b: 8 }, src: 'G5 Fractions as division · Exit ticket 1 (first part)' },
     { label: 'G5, 3/8 by short division', params: { grade: 'G5', tier: 4 }, values: { form: 'dec', a: 3, b: 8 }, src: 'G5 Fractions as division · You Do 4 (exact)' }]);
@@ -3139,12 +3139,12 @@
   // the stories: {A} {B} names, {x} {y} the numbers as text, {n} {k} whole numbers, {u} the unit
   var TX6 = {
     add: [['{A} walks {x} km to school. Then {A} walks {y} km to the park.', 'How far does {A} walk in all?', '[] km'],
-      ['A jug has {x} L of juice. {A} adds {y} L of juice.', 'How much juice is in the jug now?', '[] L'],
+      ['A pitcher has {x} L of juice. {A} adds {y} L of juice.', 'How much juice is in the pitcher now?', '[] L'],
       ['{A} has a red ribbon {x} m long and a blue ribbon {y} m long.', 'Find the total length.', '[] m'],
       ['{A} drinks {x} L of milk and {y} L of water.', 'How much does {A} drink in all?', '[] L'],
       ['{A} has {x} kg of rice and {y} kg of flour.', 'Find the total mass.', '[] kg']],
     sub: [['A bag has {x} kg of rice. {A} uses {y} kg.', 'How much rice is left?', '[] kg'],
-      ['A jug has {x} L of juice. {A} drinks {y} L.', 'How much juice is left?', '[] L'],
+      ['A pitcher has {x} L of juice. {A} drinks {y} L.', 'How much juice is left?', '[] L'],
       ['{A} has {x} m of ribbon. {A} cuts off {y} m.', 'How much ribbon is left?', '[] m'],
       ['{A} has {x} kg of flour. {A} uses {y} kg to make bread.', 'How much flour is left?', '[] kg']],
     diff: [['{A} walks {x} km. {B} walks {y} km.', 'How much farther does {A} walk?', '[] km'],
@@ -3602,7 +3602,7 @@
   }
   function decStr7(w, a) { return (w ? K.fmt(w) : '0') + '.' + a.join(''); }
   reg5('fractions_frames', {
-    label: 'Decimal and fraction frames: partition, expanded form, word form, equal fractions', grades: ['G3', 'G4', 'G5'],
+    label: 'Decimal and fraction frames: break apart, expanded form, word form, equal fractions', grades: ['G3', 'G4', 'G5'],
     tiers: function (P) { return FT7[P.form] || FT7.fdec; },
     defaultTier: function (P, list) { var g = (DEF7[P.form] || {})[P.grade]; return g != null ? Math.min(g, list.length - 1) : Math.min(1, list.length - 1); },
     pick: function (r, t, P) { return pick7(r, t, P); },
@@ -3621,7 +3621,7 @@
         if (f === 'part') {
           s.push({ text: 'Read each digit and its place.', change: v.a.map(function (x, j) { return x + ' ' + DW7[j + 1]; }).join(', '), say: 'Each digit has a place.' });
           s.push({ text: 'Write each part as a fraction.', change: fr2 + ' = ' + v.a.map(function (x, j) { return x + '/' + String(dens7[j]); }).join(' + '), say: 'Tenths, hundredths, thousandths.' });
-          return { prompt: 'Partition ' + fr2 + (v.k === 2 ? ' into tenths and hundredths.' : '.'), frame: fr2 + ' = ' + dens7.map(function (d) { return '[]/' + d; }).join(' + '), picture: '',
+          return { prompt: 'Break apart ' + fr2 + (v.k === 2 ? ' into tenths and hundredths.' : '.'), frame: fr2 + ' = ' + dens7.map(function (d) { return '[]/' + d; }).join(' + '), picture: '',
             ans: v.a.map(String), join: ', ', leak: 'joined', steps: s, mistake: 'Put the digits in the wrong places.', meta: { format: 'number', answerText: v.a.join(', ') } };
         }
         var last = v.k === 2 ? 10 + v.a[1] : 10 + v.a[2], given = v.k === 2 ? [v.a[0] - 1] : [v.a[0], v.a[1] - 1];
@@ -3630,12 +3630,12 @@
           if (gd.length > 1) s.push({ text: 'Add the parts you know.', change: gd.join(' + ') + ' = ' + trim0(dstr(N - last, v.k)), say: 'Find what is there.' });
           else s.push({ text: 'Look at the part you know.', change: gd[0], say: 'Find what is there.' });
           s.push({ text: 'Find the missing part.', change: x0 + ' − ' + trim0(dstr(N - last, v.k)) + ' = ' + ans, say: 'The parts make the whole number.' });
-          return out({ prompt: 'Partition ' + x0 + ' another way. Complete.', frame: x0 + ' = ' + gd.join(' + ') + ' + []', picture: '', steps: s, mistake: trim0(dstr(v.a[v.k - 1], v.k)) + ' = forgot the broken part.' }, ansNum(ans));
+          return out({ prompt: 'Break apart ' + x0 + ' another way. Complete.', frame: x0 + ' = ' + gd.join(' + ') + ' + []', picture: '', steps: s, mistake: trim0(dstr(v.a[v.k - 1], v.k)) + ' = forgot the broken part.' }, ansNum(ans));
         }
         var gtxt = given.map(function (x, j) { return x + '/' + String(dens7[j]); }).join(' + ');
         s.push({ text: 'One ' + (v.k === 2 ? 'tenth' : 'hundredth') + ' less is given.', change: '1/' + (v.k === 2 ? 10 : 100) + ' = 10/' + String(den), say: 'Break it into 10 smaller parts.' });
         s.push({ text: 'Add the 10 to the last digit.', change: '10 + ' + v.a[v.k - 1] + ' = ' + last, say: 'Write the missing numerator.' });
-        return out({ prompt: 'Partition ' + fr2 + ' another way. Complete.', frame: fr2 + ' = ' + gtxt + ' + []/' + String(den), picture: '', steps: s, mistake: v.a[v.k - 1] + ' = forgot the broken part.' }, ansNum(String(last)));
+        return out({ prompt: 'Break apart ' + fr2 + ' another way. Complete.', frame: fr2 + ' = ' + gtxt + ' + []/' + String(den), picture: '', steps: s, mistake: v.a[v.k - 1] + ' = forgot the broken part.' }, ansNum(String(last)));
       }
       if (f === 'sumdec') {
         var terms = v.w ? [String(v.w)] : [];
@@ -3711,7 +3711,7 @@
     { label: 'G5, a whole divided by a unit fraction', params: { grade: 'G5', kind: 'divunit', tier: 1 }, values: { kind: 'divunit', ctx: 269748631, x: { n: 1, d: 4 }, n: 4, R: { n: 16, d: 1 } }, src: 'G5 Divide a whole number by a unit fraction · We Do 2 (close)' },
     { label: 'G4, add two fractions, related denominators', params: { grade: 'G4', kind: 'add', tier: 3, w1: 1 }, values: { kind: 'add', ctx: 81554445, x: { n: 1, d: 4 }, y: { n: 9, d: 16 }, R: { n: 13, d: 16 } }, src: 'G4 Add fractions within 1 · You Do 5 (close)' }]);
   demo('fractions_frames', [
-    { label: 'G4, partition thousandths', params: { grade: 'G4', form: 'part', tier: 1 }, values: { form: 'part', k: 3, a: [1, 4, 3], dec: false }, src: 'G4 Thousandths as fractions · I Do 2 (exact)' },
+    { label: 'G4, break apart thousandths', params: { grade: 'G4', form: 'part', tier: 1 }, values: { form: 'part', k: 3, a: [1, 4, 3], dec: false }, src: 'G4 Thousandths as fractions · I Do 2 (exact)' },
     { label: 'G5, a digit worth 10 times', params: { grade: 'G5', form: 'digpick', tier: 1, nch: 4 }, values: { form: 'digpick', dg: 4, src: '86.43', opts: ['54.66', '77.48', '68.54', '43.89'], rel: 'ten', tgt: 0, base: -1 }, src: 'G5 Compare digit values · You Do 3 (close)' }]);
   // ======================================================================== END ROUND 7
 

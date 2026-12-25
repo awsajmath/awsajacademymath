@@ -37,9 +37,9 @@ def cmp(a, b, fs=42, sym=None):
 
 def nl(d, lo, hi, w=600, fs=24, marks=None, boxes=(), arrows=None, top=None, write=False, label_all=False):
     """A number line from lo to hi (whole numbers) cut into d equal steps per whole.
-    marks = {step: token} labels under ticks; boxes = steps with a write-in box under them;
-    arrows = {step: token or None} an arrow down onto the tick from a label above (None = a write-in box);
-    top = {step: token} labels above the line (for a double number line); label_all = every tick as n/d."""
+    marks = {step: token} labels under check marks; boxes = steps with a write-in box under them;
+    arrows = {step: token or None} an arrow down onto the check mark from a label above (None = a write-in box);
+    top = {step: token} labels above the line (for a double number line); label_all = every tick mark as n/d."""
     n = (hi - lo) * d
     x0 = 30
     X = lambda i: x0 + w * i / n
@@ -129,7 +129,7 @@ def _auto(i, d, lo, mode):
 
 def dnl(d1, d2, lo=0, hi=1, top="mixed", bot="mixed", ring=(), w=600, fs=24, gap=46, box_top=(), box_bot=(), write=None, only_top=None, only_bot=None):
     """A double number line: two lines of the same length from lo to hi, the top cut into d1 equal steps per whole,
-    the bottom into d2. top / bot: 'mixed' (whole numbers and mixed numbers), 'improper' (every tick as n/d),
+    the bottom into d2. top / bot: 'mixed' (whole numbers and mixed numbers), 'improper' (every tick mark as n/d),
     'wholes' (whole numbers only) or 'none'. box_top / box_bot: steps with a write-in box instead of a label.
     ring = top steps to frame in red, straight down through both lines (the matching points).
     only_top / only_bot: label only these steps (whole numbers are always labeled)."""
@@ -250,7 +250,7 @@ def strack(cells, rule=None, cw=78, ch=64, fs=30, gap=14, rules=None, units=Fals
 
 
 def hopline(lo, hi, step=1, start=None, jump=0, hops=0, label_every=1, w=620, fs=20, write=True):
-    """A number line from lo to hi with a tick every `step`, labeled every `label_every` ticks.
+    """A number line from lo to hi with a check off every `step`, labeled every `label_every` tick marks.
     Draws `hops` jumps of size `jump` from `start` (negative jump = back) for students to continue."""
     n = (hi - lo) // step
     x0 = 20

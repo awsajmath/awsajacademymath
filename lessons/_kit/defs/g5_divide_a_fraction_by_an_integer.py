@@ -64,7 +64,7 @@ L = dict(
         dict(stars=3, prompt="Ali has 5/9 of a pizza. He cuts it into 3 equal pieces. What fraction of the whole pizza is each piece?",
              work=fr("{F} of the pizza"), a="5/27 (5/9 ÷ 3: split every ninth into 3)"),
         dict(stars=3, wide=True, work=True, multistep=True,
-             prompt="A jug has 8/10 of a liter of juice. Omar drinks 2/10 of a liter. He shares the rest equally into 3 cups. How much juice is in each cup?",
+             prompt="A pitcher has 8/10 of a liter of juice. Omar drinks 2/10 of a liter. He shares the rest equally into 3 cups. How much juice is in each cup?",
              a="8/10 − 2/10 = 6/10. 6/10 ÷ 3 = 2/10 of a liter in each cup."),
     ],
     exit=[
@@ -185,7 +185,7 @@ for p, g in zip(L["youdo"], [
         reveals="Divides any fraction by splitting every part.", tools=[{"k": "fractionbar", "den": 27, "shaded": 5}]),
     _gd(intro="In this problem we solve a 2-step juice problem.", point="★★★ Step 1: 8/10 − 2/10 = 6/10 left. Step 2: 6/10 ÷ 3 = 2/10 of a liter in each cup.",
         steps="1. Find what is left: subtract. 2. Share it into 3 cups: divide the numerator. 3. Write the unit: liter.",
-        tell="“There are 2 steps. Write each step on the grid.”", ell="Pre-teach “jug”, “cup”, “the rest”. Frame: “First I ___. Then I ___.”",
+        tell="“There are 2 steps. Write each step on the grid.”", ell="Pre-teach “pitcher”, “cup”, “the rest”. Frame: “First I ___. Then I ___.”",
         tier2="Bar of 10 on the grid: shade 8, cross out 2, ring the rest into 3.", watch="Dividing 8/10 by 3. Response: “Omar drank some first. What is left?”",
         reveals="Plans 2 steps. Skip if overloaded.", tools=[{"k": "barmodel", "mode": "share", "total": "6/10", "groups": 3, "each": "?"}]),
 ]): p["guide"] = g

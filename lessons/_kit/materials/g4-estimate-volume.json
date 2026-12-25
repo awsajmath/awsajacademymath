@@ -84,15 +84,15 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "3 per group of 3 or 4 (12 for the class with the teacher set)",
    "per": "group",
    "per_amount": 3,
    "class_total": 12,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "lesson",
-   "example": "3 jugs into the bucket: 3,000.",
+   "example": "3 pitchers into the bucket: 3,000.",
    "sources": [
     "We Do (slide 12)",
     "You Do (slide 19)",

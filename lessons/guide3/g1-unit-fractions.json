@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What number is the arrow on?", "look_for": {"right": "1: 14 · 2: 6 · 3: 62 · 4: 90", "mistake": "Box 2: counts a side twice and writes 7."}},
   {"n": 4, "say": "Look at our path: today we name and write a unit fraction.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find the whole when we know 1 equal part.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about parts.", "ask": "How many equal parts are there?", "look_for": {"right": "5: 4 · 6: 5 · 7: no", "mistake": "7: says yes without checking the sizes."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "What is half of 10?", "look_for": {"right": "5: 4 · 6: 5 · 7: no", "mistake": "6: writes 2, the number of parts."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "What is half of 10?", "look_for": {"right": "5: 4 · 6: 5 · 7: no", "mistake": "6: writes 2, the number of parts."}},
   {"n": 7, "say": "The bottom number is all the equal parts.", "ask": "What is 1 of 3 equal parts?", "look_for": {"right": "1/3.", "mistake": "Writes 3/1, swapping."}},
   {"n": 8, "say": "Count all the equal parts.", "ask": "How many equal parts are there?", "look_for": {"right": "4 equal parts. 1 part shaded. 1/4 is shaded.", "mistake": "Writes 4/1, swapping."}},
   {"n": 9, "say": "Count all the equal parts.", "ask": "How many equal parts are there?", "look_for": {"right": "3 equal parts. 1 part shaded. 1/3 is shaded.", "mistake": "Writes 3/1, swapping."}},

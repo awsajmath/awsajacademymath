@@ -1,8 +1,8 @@
 """PK4 · Order and sequence time (Spring Block 4, Step 6).
 Sources: WRM Reception Spring Block 4 (Length, height and time) Step 6: the teaching slides (sing a days of the week song;
-a week timetable: on Thursday Joud bakes cakes, on Saturday Joud plays football, on Sunday Joud goes to the park; order key
+a week schedule: on Thursday Joud bakes cakes, on Saturday Joud plays football, on Sunday Joud goes to the park; order key
 events in a school week), the step page (key questions, sentence stems, adult-led ideas: Mr Wolf's Week and Jasper's
-Beanstalk, sequence pictures of making a sandwich, a class timetable, first / next / then / after / finally) and its
+Beanstalk, sequence pictures of making a sandwich, a class schedule, first / next / then / after / finally) and its
 Guide D teaching guide. Our week strip starts on Sunday, as the school week does in Qatar. All pictures are redrawn."""
 from lessons import _gd
 from defs._pk_b4 import arrow
@@ -63,7 +63,7 @@ L = dict(
                    "Children act it: curl up small (egg), wiggle (crack), stand up (chick)."),
         dict(prompt="Find Tuesday. Show the ball for P.E.", svg=week({}, s=96, qmark=2),
              a="on Tuesday",
-             notes="Make a class timetable. Sing the days and point. ASK: 'When do we have P.E.?' (Tuesday) "
+             notes="Make a class schedule. Sing the days and point. ASK: 'When do we have P.E.?' (Tuesday) "
                    "A child sticks the ball picture on Tuesday. Add other events: library, swimming, a special day."),
     ],
     youdo=[
@@ -104,7 +104,7 @@ L["guide"] = {
 <h4>Resources</h4><p>A class week strip (Sunday to Saturday) with movable pictures, sequence cards (sandwich, plant, chick), bread and cheese, Mr Wolf's Week or Jasper's Beanstalk.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Make a sandwich: first, then, finally.</li><li>The week: on Thursday Joud bakes cookies.</li></ol>
 <h4>Watch for</h4><ul><li><b>Says “and then, and then”:</b> “Use first, then, finally.”</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>The day after Friday, a plant in order, a chick in order, then P.E. on the class timetable.</p>
+    "We Do": """<h4>Whole-class activities</h4><p>The day after Friday, a plant in order, a chick in order, then P.E. on the class schedule.</p>
 <h4>Watch for</h4><ul><li><b>Orders left to right as shown:</b> “Is that what happens first? Think about it.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Picture cards to move on the tables. Check every child's first ★ problem within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: what comes first and next. Leave numbering three (★★) and drawing the end (★★★) until ordering two is secure.</p>""",
@@ -112,7 +112,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Muddle the sandwich pictures. “Put these in order and tell me: first, then, finally.”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“First ___, then ___, finally ___.” “Tomorrow is ___.” “Yesterday was ___.”</p>
-<h4>Resources</h4><p>WRM Reception Spring Block 4 Step 6 slides and adult-led ideas (days of the week stories, a sandwich in pictures, a class timetable), redrawn.</p>""",
+<h4>Resources</h4><p>WRM Reception Spring Block 4 Step 6 slides and adult-led ideas (days of the week stories, a sandwich in pictures, a class schedule), redrawn.</p>""",
 }
 L["warm_guide"] = _gd(intro="We look back at shapes and taller towers.", point="Warm-up is review, not new learning.",
                       tier2="Read each box aloud. Trace the shapes with a finger. Build the towers with cubes.")

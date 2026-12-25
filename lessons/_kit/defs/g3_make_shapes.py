@@ -238,7 +238,7 @@ def make(n, cols, rows, start=0, extra=None):
 
 done(L, warm=[
     wmul(9, 3),
-    W("In this box we multiply 34 × 2.", ["Partition 34 into 30 and 4.", "30 × 2 = 60. 4 × 2 = 8.", "60 + 8 = 68."],
+    W("In this box we multiply 34 × 2.", ["Break apart 34 into 30 and 4.", "30 × 2 = 60. 4 × 2 = 8.", "60 + 8 = 68."],
       "Multiply the tens and the ones, then add.", "Frame: “34 × 2 is 2 groups of 34.”", "Build 2 groups of 34 with base 10 blocks.",
       "Writing 38 or 608. Response: “Multiply both parts. Then add 60 and 8.”", [COL("x", 34, 2)],
       S(["Build 34 twice with base 10 blocks.", "Push the tens together: 6 tens. Push the ones together: 8 ones. 68."], ["Draw 2 rows: 3 tens and 4 ones in each.", "Count: 60 + 8 = 68."],

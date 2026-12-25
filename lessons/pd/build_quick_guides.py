@@ -139,15 +139,15 @@ G.append(('a', 'Quick guide a - Navigating a lesson on the board', '🖥️', 'N
 </div>"""))
 
 G.append(('d', 'Quick guide d - Printing', '🖨️', 'Printing',
- 'Tick the parts you want; they open as one document in a new tab, ready to print or save as a PDF.', """
+ 'Check off the parts you want; they open as one document in a new tab, ready to print or save as a PDF.', """
 <div class="cols">
 <h2>1. Four steps</h2>
 <ol><li>Open the print checklist: <b>Print</b> on the lesson's row on the website, or in the lesson: Lesson menu, <b>Print checklist</b> (<kbd>Shift</kbd>+<kbd>P</kbd>).</li>
-<li>Pick a preset: <b>Lesson only</b>, <b>Everything</b>, or <b>Clear</b> and tick your own.</li>
+<li>Pick a preset: <b>Lesson only</b>, <b>Everything</b>, or <b>Clear</b> and check your own.</li>
 <li>Teacher wording layout: <b>Cards</b> (2 per row, portrait) or <b>Table</b> (a row per problem, landscape).</li>
 <li><b>Open in new tab</b>, then print or save as a PDF there.</li></ol>
-<h2>2. What each tick prints</h2>
-<table class="grid"><tr><th>Tick</th><th>What you get</th></tr>
+<h2>2. What each check prints</h2>
+<table class="grid"><tr><th>Check</th><th>What you get</th></tr>
 <tr><td><b>Warm-up / prerequisites</b></td><td>The 4 warm-up boxes and the check.</td></tr>
 <tr><td><b>Lesson (student sheet)</b></td><td>I Do, We Do, You Do and the exit ticket.</td></tr>
 <tr><td><b>Extra Practice</b></td><td>More problems for early finishers or another day.</td></tr>

@@ -87,7 +87,7 @@ def fnl(d, wholes=1, start=None, jump=0, w=560, labels="wholes", fs=20, write_en
     start = step index where the jumps begin (e.g. 4 for 4/9); jump = number of unit steps (+ forward, − back),
     drawn as arcs. write_end = an empty box above where the jumps land.
     lo = the whole number at the left end (a line from 2 to 4: lo=2, wholes=2).
-    marks = {step index: token} extra labels under ticks, e.g. {6: ('m', 2, 6, 8)} for 2 6/8."""
+    marks = {step index: token} extra labels under tick marks, e.g. {6: ('m', 2, 6, 8)} for 2 6/8."""
     steps = d * wholes
     x0, y = 30, (96 if (jump or write_end) else 34)
     X = lambda i: x0 + w * i / steps

@@ -1,0 +1,175 @@
+{
+ "id": "PK_Compare_mass",
+ "module": "pk_compare_mass",
+ "more": true,
+ "items": [
+  {
+   "for": "wedo-1",
+   "k": 0,
+   "item": "dict(prompt=\"Circle the heavier one.\", svg=_w(bal(\"leaf\", \"brick\", heavy=\"right\", s=100)), stars=1, a=\"the brick (its side is down)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;balance&quot;, &quot;left&quot;: [&quot;leaf&quot;], &quot;right&quot;: [&quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;], &quot;label&quot;: &quot;Balance: leaf and brick&quot;}]\"></div><h4>Introduce</h4><p>Look at the balance.</p><h4>Teaching point</h4><p>The brick's side is down, so the brick is heavier.</p><h4>How to do it</h4><ol><li>Find the side that is down.</li><li>Circle the thing on that side.</li></ol><h4>ELL access</h4><p>Students say: “The side that is *down* / is heavier. | The [brick] / is heavier.”</p><h4>Tier 2-3 access</h4><p>Point: teacher points to the down side. Child circles what is on it.</p><h4>Watch for</h4><p>Circling the leaf (up). Response: “Which side is down? The heavier one pulls its side down.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;balance&quot;, &quot;left&quot;: [&quot;leaf&quot;], &quot;right&quot;: [&quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;], &quot;label&quot;: &quot;Balance: leaf and brick&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a block and a leaf on a balance.</li><li>Watch which side goes down: the block.</li></ol><h5>Visual</h5><ol><li>Point to the low side.</li><li>Circle what is on it.</li></ol><h5>Teacher words</h5><p>“The brick pulls its side down. It is heavier.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;balance&quot;, &quot;left&quot;: [&quot;leaf&quot;], &quot;right&quot;: [&quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;], &quot;label&quot;: &quot;Balance: leaf and brick&quot;}, {&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [&quot;leaf&quot;, &quot;brick&quot;], &quot;groups&quot;: [&quot;heavier&quot;, &quot;lighter&quot;], &quot;answers&quot;: [&quot;lighter&quot;, &quot;heavier&quot;]}, {&quot;k&quot;: &quot;matchline&quot;, &quot;a&quot;: 2, &quot;b&quot;: 2, &quot;kind_a&quot;: &quot;counter&quot;, &quot;kind_b&quot;: &quot;counter&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;join&quot;, &quot;left&quot;: [&quot;up leaf&quot;, &quot;down brick&quot;], &quot;right&quot;: [&quot;word heavier&quot;, &quot;word lighter&quot;], &quot;to&quot;: [1, 0], &quot;ask&quot;: &quot;The arrow shows how each side moves: down or up.&quot;, &quot;why&quot;: [&quot;The leaf goes up. Up means lighter.&quot;, &quot;The brick goes down. Down means heavier.&quot;], &quot;wh&quot;: &quot;Down means heavier.&quot;, &quot;echo&quot;: &quot;The &lt;b&gt;brick&lt;/b&gt; is &lt;b&gt;heavier&lt;/b&gt;.&quot;, &quot;eq&quot;: &quot;the brick is heavier&quot;, &quot;done&quot;: &quot;The brick is heavier&quot;}}]\"></div>",
+   "steps": {
+    "goal": "We find: which one is heavier.",
+    "steps": [
+     "Look at the leaf and the brick.",
+     "Look at the balance. Which side is down?",
+     "So the brick is heavier. Circle it."
+    ],
+    "why": "The heavier side goes down.",
+    "say": [
+     "Look at the balance.",
+     "The brick side is down.",
+     "The brick is heavier."
+    ],
+    "answer": "The brick is heavier than the leaf.",
+    "pic": {
+     "first": true,
+     "see": [],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -4.3,
+        0,
+        338.6,
+        187
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -4.3,
+        0,
+        338.6,
+        187
+       ],
+       "marks": [
+        [
+         "oval",
+         0,
+         97,
+         136,
+         26
+        ],
+        [
+         "oval",
+         194,
+         137,
+         136,
+         26
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -4.3,
+        0,
+        338.6,
+        187
+       ],
+       "marks": [
+        [
+         "path",
+         "M224 100h76a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z",
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Look at the balance. Circle the heavier one.",
+    "ask": "Which side is down?",
+    "right": "The brick",
+    "mistake": "Circles the leaf: thinks up means heavier."
+   },
+   "materials": "1 balance, 1 block, 1 leaf"
+  },
+  {
+   "for": "wedo-2",
+   "k": 1,
+   "item": "dict(prompt=\"Circle the lighter one.\", svg=_w(bal(\"flower\", \"melon\", heavy=\"right\", s=100)), stars=2, a=\"the flower (its side is up)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;balance&quot;, &quot;left&quot;: [&quot;leaf&quot;], &quot;right&quot;: [&quot;apple&quot;, &quot;apple&quot;], &quot;label&quot;: &quot;Balance: flower and melon&quot;}]\"></div><h4>Introduce</h4><p>Look at the balance.</p><h4>Teaching point</h4><p>The flower's side is up, so the flower is lighter.</p><h4>How to do it</h4><ol><li>Find the side that is up.</li><li>Circle the thing on that side.</li></ol><h4>ELL access</h4><p>Students say: “The side that is *up* / is lighter. | The [flower] / is lighter.”</p><h4>Tier 2-3 access</h4><p>Act it out: arm down for heavy, arm up for light. Then point to the up side.</p><h4>Watch for</h4><p>Circling the melon. Response: “Light is easy to lift. Which side is up?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;balance&quot;, &quot;left&quot;: [&quot;leaf&quot;], &quot;right&quot;: [&quot;apple&quot;, &quot;apple&quot;], &quot;label&quot;: &quot;Balance: flower and melon&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a melon and a flower on a balance.</li><li>Watch which side goes up: the flower.</li></ol><h5>Visual</h5><ol><li>Point to the high side.</li><li>Circle what is on it.</li></ol><h5>Teacher words</h5><p>“The flower stays up. It is lighter.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;balance&quot;, &quot;left&quot;: [&quot;leaf&quot;], &quot;right&quot;: [&quot;apple&quot;, &quot;apple&quot;], &quot;label&quot;: &quot;Balance: flower and melon&quot;}, {&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [&quot;flower&quot;, &quot;melon&quot;], &quot;groups&quot;: [&quot;heavier&quot;, &quot;lighter&quot;], &quot;answers&quot;: [&quot;lighter&quot;, &quot;heavier&quot;]}, {&quot;k&quot;: &quot;matchline&quot;, &quot;a&quot;: 2, &quot;b&quot;: 2, &quot;kind_a&quot;: &quot;counter&quot;, &quot;kind_b&quot;: &quot;counter&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;join&quot;, &quot;left&quot;: [&quot;up flower&quot;, &quot;down melon&quot;], &quot;right&quot;: [&quot;word heavier&quot;, &quot;word lighter&quot;], &quot;to&quot;: [1, 0], &quot;ask&quot;: &quot;The arrow shows how each side moves: down or up.&quot;, &quot;why&quot;: [&quot;The flower goes up. Up means lighter.&quot;, &quot;The melon goes down. Down means heavier.&quot;], &quot;wh&quot;: &quot;Up means lighter.&quot;, &quot;echo&quot;: &quot;The &lt;b&gt;flower&lt;/b&gt; is &lt;b&gt;lighter&lt;/b&gt;.&quot;, &quot;eq&quot;: &quot;the flower is lighter&quot;, &quot;done&quot;: &quot;The flower is lighter&quot;}}]\"></div>",
+   "steps": {
+    "goal": "We find: which one is lighter.",
+    "steps": [
+     "Look at the flower and the melon.",
+     "Look at the balance. Which side is up?",
+     "So the flower is lighter. Circle it."
+    ],
+    "why": "The lighter side goes up.",
+    "say": [
+     "Look at the balance.",
+     "The flower side is up.",
+     "The flower is lighter."
+    ],
+    "answer": "The flower is lighter than the melon.",
+    "pic": {
+     "first": true,
+     "see": [],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -4.3,
+        0,
+        338.6,
+        187
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -4.3,
+        0,
+        338.6,
+        187
+       ],
+       "marks": [
+        [
+         "oval",
+         0,
+         97,
+         136,
+         26
+        ],
+        [
+         "oval",
+         194,
+         137,
+         136,
+         26
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -4.3,
+        0,
+        338.6,
+        187
+       ],
+       "marks": [
+        [
+         "path",
+         "M34 26h68a14 14 0 0 1 14 14v62a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-62a14 14 0 0 1 14 -14Z",
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Look at the balance. Circle the lighter one.",
+    "ask": "Which side is up?",
+    "right": "The flower",
+    "mistake": "Circles the melon: mixes up lighter and heavier."
+   },
+   "materials": "1 balance, 1 melon, 1 flower"
+  }
+ ]
+}

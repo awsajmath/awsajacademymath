@@ -1,8 +1,8 @@
-"""G3 · Partition decimals.
+"""G3 · Break apart decimals.
 Sources: WRM Y4 Summer Block 1 (Decimals B) Step 3 teaching slides, worksheet, TA pre-teach, answers, true or false
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: an Ones | Tenths | Hundredths chart with
 place value counters (ones red, tenths yellow, hundredths green), a big decimal point, and part-whole models.
-Standard partition only (ones + tenths + hundredths); flexible partition is the next step."""
+Standard way to break apart only (ones + tenths + hundredths); different ways to break apart is the next step."""
 from lessons import choices
 from defs._yb13 import dpv, pw, eqs, bubble, finish, sheet_guide, warm_guide, _gd
 from defs._g4_fractions_b import col
@@ -17,7 +17,7 @@ L = dict(
     id="G3_Partition_decimals", warm_h=30, check_h=48,
     tools=["pvchart", "partwhole", "decimalgrid", "counters"],
     grade="Grade 3",
-    title="Partition decimals",
+    title="Break apart decimals",
     ican="I can split a decimal into ones, tenths and hundredths.",
     ccss="4.NF.C.6, 5.NBT.A.3.A",
     wrm="WRM Year 4 · Summer Block 1 · Step 3",
@@ -57,7 +57,7 @@ L = dict(
              work=choices(["Yes", "No"]), a="No. The 3 is in the tenths column: 3 tenths (0.3)."),
         dict(prompt="Write the number. Use a zero.", svg=col(dpv([3, 0, 4]), NUM(), gap=12), a="3.04"),
         dict(prompt="Complete the part-whole model.", svg=col(pw(None, ["0.2", "0.09"]), eqs("{B} = 0.2 + 0.09", fs=40), gap=12), a="0.29"),
-        dict(prompt="Partition 8.75 into 3 parts.", svg=col(pw("8.75", [None, None, None], r=50, gap=34), eqs("8.75 = {B} + {B} + {B}", fs=34), gap=12),
+        dict(prompt="Break apart 8.75 into 3 parts.", svg=col(pw("8.75", [None, None, None], r=50, gap=34), eqs("8.75 = {B} + {B} + {B}", fs=34), gap=12),
              a="8.75 = 8 + 0.7 + 0.05"),
     ],
     youdo=[
@@ -74,25 +74,25 @@ L = dict(
              work=choices(["Yes", "No"]) + f'<div class="vis">{eqs("The number is {B}", fs=34)}</div>', a="No. 0 tenths, 4 hundredths: 3.04."),
     ],
     exit=[
-        dict(wide=True, prompt="Partition 3.45 into ones, tenths and hundredths.",
+        dict(wide=True, prompt="Break apart 3.45 into ones, tenths and hundredths.",
              svg=col(pw("3.45", [None, None, None], r=48, gap=34), eqs("3.45 = {B} + {B} + {B}", fs=34), gap=10), a="3.45 = 3 + 0.4 + 0.05"),
         dict(wide=True, prompt="Write the number: 3 ones, 0 tenths, 4 hundredths.", svg=eqs("The number is {B}", fs=40), a="3.04"),
     ],
 )
 
-L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 1 · Step 3 · Partition decimals"
+L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 1 · Step 3 · Break apart decimals"
 L["guide_url"] = "https://drive.google.com/file/d/1AvfZCdwpT9s076BsNIDta_Hbl7KmFleM/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A decimal is built from ones, tenths and hundredths, and we can split it into those parts: “There are ___ ones, ___ tenths and ___ hundredths. The number is ___.”</p>
 <div class="dnm"><b>Do not miss:</b> 3.45 = 3 + 0.4 + 0.05: the column sets the value of each digit. A 0 holds an empty column: 3.04 is not 3.4.</div>
 <h4>Key model</h4><p>An Ones | Tenths | Hundredths chart with counters, then a part-whole model.</p>
-<h4>Avoid</h4><p>Flexible partition (2 + 1.45): that is the next step.</p>""",
+<h4>Avoid</h4><p>Different ways to break apart (2 + 1.45): that is the next step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, tenths, rounding, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name the columns: ones, tenths, hundredths.</li><li>In 0.06 the 6 is 6 hundredths.</li><li>10 hundredths = 1 tenth.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot tell a tenth from a hundredth column, run the instructional assistant pre-teach: build 12, then 1.2, then 0.12 on the chart and ask what is the same and what is different.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tenth</b> = 1 of 10 equal parts: 0.1</li><li><b>hundredth</b> = 1 of 100 equal parts: 0.01</li><li><b>partition</b> = split into parts</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tenth</b> = 1 of 10 equal parts: 0.1</li><li><b>hundredth</b> = 1 of 100 equal parts: 0.01</li><li><b>break apart</b> = split into parts</li></ul>
 <h4>Teacher words</h4><ul><li>“How many ones? How many tenths? How many hundredths?”</li><li>“Which column is it in? What is it worth?”</li><li>“Do we need a zero to hold that column?”</li></ul>
-<h4>Routine</h4><p>Build it, count each column, say the stem, write it, partition it.</p>""",
+<h4>Routine</h4><p>Build it, count each column, say the stem, write it, break it apart.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Read a chart: 2.35.</li><li>A 0 at the end: 4.20 = 4.2.</li><li>Part-whole: 0.65 = 0.6 + 0.05.</li></ol>
 <h4>Watch for</h4><ul><li><b>Reading tenths as hundredths:</b> “Point to the column. Say its name.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A builds with counters, B says the stem; then swap.</p>
@@ -100,7 +100,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>One-place numbers first (0.6, 0.06), then back to two places.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value charts and counters on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read a chart, the placeholder zero, one part-whole model. Leave the ★★★ problems for later.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3.45 = 3 + 0.4 + 0.05. Shows: standard partition.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3.45 = 3 + 0.4 + 0.05. Shows: standard way to break apart.</li></ul>
 <h4>Show call</h4><p>Show 3.04 and 3.4 on two charts. “Are these the same? Where is the placeholder?”</p>""",
     "Sheet": sheet_guide("“There are ___ ones, ___ tenths and ___ hundredths. The number is ___.” “The 6 is worth 6 hundredths because it is in the hundredths column.”",
                          "Place value charts (ones, tenths, hundredths), place value counters, hundred grids."),
@@ -109,7 +109,7 @@ L["warm_guide"] = warm_guide(["multiply facts", "tenths", "rounding", "money"], 
 L["learn_guide"] = _gd(
     intro="In this lesson we will split decimals into ones, tenths and hundredths.",
     point="Each column has a value: 1, 0.1, 0.01. 3.45 is 3 ones, 4 tenths and 5 hundredths, so 3.45 = 3 + 0.4 + 0.05.",
-    ell="Pre-teach tenth, hundredth, partition. Point to each column and say its full name. Frame: “There are ___ ones, ___ tenths and ___ hundredths.”",
+    ell="Pre-teach tenth, hundredth, break apart. Point to each column and say its full name. Frame: “There are ___ ones, ___ tenths and ___ hundredths.”",
     student="“There are 3 ones, 4 tenths and 5 hundredths. The number is 3.45.” Choral, partner, alone.",
     tier2="Build the number with real counters on a chart first. Then write it. Keep the chart in view.",
     watch="Saying “tens” for “tenths”. Response: “Tenths are after the point. Say the whole word: tenths.”")
@@ -158,7 +158,7 @@ finish(L, {
              steps=["Parts: 2 tenths and 9 hundredths.", "Put them together.", "Write 0.29."],
              ell="Partners: A says the parts, B says the whole.", tier2="Build both parts with counters, then join them.",
              watch="Writing 0.11 (adding 2 + 9). Response: “Tenths and hundredths are different columns.”", tools=[PW(0.29, [0.2, 0.09])]),
-        dict(intro="We partition 8.75 into 3 parts.", point="8 ones, 7 tenths, 5 hundredths: 8.75 = 8 + 0.7 + 0.05.",
+        dict(intro="We break apart 8.75 into 3 parts.", point="8 ones, 7 tenths, 5 hundredths: 8.75 = 8 + 0.7 + 0.05.",
              steps=["Ones: 8.", "Tenths: 0.7.", "Hundredths: 0.05."],
              ell="Frame: “8.75 = ___ + ___ + ___.”", tier2="Write 8.75 in a chart. Cover all but one column at a time.",
              watch="Writing 8 + 7 + 5. Response: “What is each digit worth?”", tools=[PW(8.75, [8, 0.7, 0.05]), PV("8.75")]),
@@ -184,14 +184,14 @@ finish(L, {
              watch="Writing 0.08. Response: “The 8 is in the tenths column.”", tools=[PW(0.81, [0.8, 0.01])]),
         dict(intro="Find the two missing parts.", point="8.75 = 8 + 0.7 + 0.05.", steps=["1. The middle part is the tenths: 0.7.", "2. The ones part: 8.", "3. The hundredths part: 0.05."],
              tell="“One part for each column.”", ell="Frame: “8.75 = ___ + 0.7 + ___.”", tier2="Write 8.75 in a chart first.",
-             watch="Writing 0.5 for the hundredths. Response: “The 5 is in the hundredths: 0.05.”", tools=[PW(8.75, [8, 0.7, 0.05])], reveals="Partitions into 3 parts with a missing ones part."),
+             watch="Writing 0.5 for the hundredths. Response: “The 5 is in the hundredths: 0.05.”", tools=[PW(8.75, [8, 0.7, 0.05])], reveals="Breaks apart into 3 parts with a missing ones part."),
         dict(intro="Check what Laith says.", point="3 ones, 0 tenths, 4 hundredths: 3.04, not 3.4.", steps=["1. Count each column.", "2. Tenths: 0. Write a 0.", "3. Write 3.04. Circle No."],
              tell="“Look for the empty column.”", ell="Frame: “Laith is not right because ___.”", tier2="Compare 3.04 and 3.4 on two charts.",
              watch="Agreeing with Laith. Response: “Which column has the 4 counters?”", tools=[PV("3.04")], reveals="Uses the placeholder zero and explains."),
     ],
     "exit": [
-        dict(intro="Partition 3.45.", point="3.45 = 3 + 0.4 + 0.05.", ell="Read aloud. Frame: “3.45 = ___ + ___ + ___.”", tier2="Allow a place value chart.",
-             watch="Writing 3 + 4 + 5. Response: “What is each digit worth?”", reveals="Standard partition to 2 decimal places.", tools=[PW(3.45, [3, 0.4, 0.05])]),
+        dict(intro="Break apart 3.45.", point="3.45 = 3 + 0.4 + 0.05.", ell="Read aloud. Frame: “3.45 = ___ + ___ + ___.”", tier2="Allow a place value chart.",
+             watch="Writing 3 + 4 + 5. Response: “What is each digit worth?”", reveals="Standard way to break apart to 2 decimal places.", tools=[PW(3.45, [3, 0.4, 0.05])]),
         dict(intro="Write the number.", point="3.04.", ell="Read the parts aloud.", tier2="Allow a place value chart and counters.",
              watch="Writing 3.4. Response: “0 tenths: put a 0 there.”", reveals="Uses the 0 placeholder correctly.", tools=[PV("3.04")]),
     ],

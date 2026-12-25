@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the perimeter of the 6 cm by 4 cm rectangle?",
    "look_for": {
     "right": "5: 20 cm · 6: 8 · 7: 28",

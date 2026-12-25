@@ -4,9 +4,9 @@ PER-GRADE MODULES): skill_of, make and solve for all G1 measure lessons.
 bank/measure.py already makes the G1 measure items (money, mass, capacity, length, time), so skill_of, make and solve
 hand every lesson to it exactly as before (same skill, same item, same paper), EXCEPT 4 lessons whose base question did
 not match the lesson:
-  g1picto_draw  Draw pictograms (2, 5 and 10) (the catalog files it under measure; base gave a kilogram scale):
+  g1picto_draw  Draw picture graphs (2, 5 and 10) (the catalog files it under measure; base gave a kilogram scale):
                 1 circle = 2, 5 or 10: how many circles show a number, or circle the row that shows it
-  g1picto_read  Interpret pictograms (2, 5 and 10) (base gave a kilogram scale): a pictogram with a key of 2, 5 or 10:
+  g1picto_read  Interpret picture graphs (2, 5 and 10) (base gave a kilogram scale): a picture graph with a key of 2, 5 or 10:
                 how many, how many more, how many in all, the most (bank/stats_draw.py drawings and readers)
   g1meters      Measure in meters (base gave a cm ruler): count the meter sticks under an object, the length to the
                 nearest meter on a meter tape, the better unit (cm or m)
@@ -28,12 +28,12 @@ from . import measure_grade_g1_draw as P
 S = ST.S
 
 SKILLS = {
-    'g1picto_draw': 'pictograms with a key of 2, 5 or 10: how many circles show a number, or circle the right row',
-    'g1picto_read': 'read a pictogram with a key of 2, 5 or 10: how many, how many more, in all, the most',
+    'g1picto_draw': 'picture graphs with a key of 2, 5 or 10: how many circles show a number, or circle the right row',
+    'g1picto_read': 'read a picture graph with a key of 2, 5 or 10: how many, how many more, in all, the most',
     'g1meters': 'measure in meters: count the meter sticks, nearest meter on a tape, cm or m',
     'g1thermo': 'read a thermometer in °C, or circle the warmer or colder one',
 }
-NEW = {'draw pictograms (2, 5 and 10)': 'g1picto_draw', 'interpret pictograms (2, 5 and 10)': 'g1picto_read',
+NEW = {'draw picture graphs (2, 5 and 10)': 'g1picto_draw', 'interpret picture graphs (2, 5 and 10)': 'g1picto_read',
        'measure in meters': 'g1meters', 'temperature': 'g1thermo'}
 
 
@@ -55,7 +55,7 @@ def mk(skill, g, lv, prompt, answer, pic='', **kw):
 def dig(v, unit=None): return base.dig(v, unit)
 
 
-# ---------------------------------------------------------------- pictograms with a key of 2, 5 or 10
+# ---------------------------------------------------------------- picture graphs with a key of 2, 5 or 10
 def picto_read(grade, level, rng):
     sup = level == 'Support'
     n = 3 if sup else 4

@@ -1,4 +1,4 @@
-"""Shared helpers for year batch yb07 (G1 Odd and even numbers; G2 Partition numbers to 1,000, Flexible partitioning,
+"""Shared helpers for year batch yb07 (G1 Odd and even numbers; G2 Break apart numbers to 1,000, Breaking apart in different ways,
 Find 1, 10 or 100 more or less, Number line to 1,000, Roman numerals to 12; G3 Correspondence problems; and the
 upgraded G2 Odd and even numbers, Reasoning about multiplication, The 4 times-table).
 Not a lesson (name starts with _). Big, simple, uncluttered pictures for SPED / ELL students."""

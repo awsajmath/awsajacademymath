@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "Which holds more: a gallon or a cup?",
    "look_for": {
     "right": "5: 20 · 6: 60 minutes · 7: gallon",

@@ -56,7 +56,7 @@
       if (NF) title = NF.title();
       const w = want(), ok = nf ? !!req() : !!test || w.length, link = ok ? P.link(req()) : '', T = title, days = ok && nf && req().d > 1;
       c.querySelectorAll('[data-go]').forEach(b => { if (b.tagName === 'A') ok ? b.setAttribute('href', b.dataset.go === 'page' ? link : 'https://classroom.google.com/share?' + new URLSearchParams({ url: link, title: T, itemtype: 'assignment', body: 'Open the link. ' + (days ? 'Choose the day. ' : '') + 'Do the problems. Tap Save my work. Add your PDF here, then turn it in.' })) : b.removeAttribute('href'); else b.disabled = !ok; });
-      const k = c.querySelector('.asg-k'); if (k) { const m = parts.filter(p => w.includes(p[0])).reduce((a, p) => a + p[3], 0); k.textContent = ok ? plural(w.length, 'part') + (m && !w.some(x => /mastery|hw/.test(x)) ? ' · ' + plural(m, 'problem') : '') : 'Tick a part'; }
+      const k = c.querySelector('.asg-k'); if (k) { const m = parts.filter(p => w.includes(p[0])).reduce((a, p) => a + p[3], 0); k.textContent = ok ? plural(w.length, 'part') + (m && !w.some(x => /mastery|hw/.test(x)) ? ' · ' + plural(m, 'problem') : '') : 'Check a part'; }
       msg.innerHTML = '';
     };
     if (!nf) c.onchange = () => { try { localStorage.setItem(KEEP, JSON.stringify(want())); } catch (e) { } sync(); };
@@ -79,7 +79,10 @@
       try {
         const f = await G.make(test, title, t => { if (my === job) msg.innerHTML = `<p>${esc(t)}</p>`; }), p = f.paper, last = p.length > 1 ? p.slice(0, -1).join(', ') + ' and ' + p[p.length - 1] : p[0];
         h = `<p><b>Your Form is ready.</b> It is in your Google Drive.</p>` + (p.length ? `<p>${p.length > 1 ? 'Questions' : 'Question'} ${last} ${p.length > 1 ? 'stay' : 'stays'} on paper, because students draw or explain.</p>` : '') +
-          `<ol><li>In Google Classroom, press <b>Create</b>, then <b>Assignment</b>.</li><li>Press <b>Drive</b> and choose this Form. Add nothing else.</li><li>Turn on <b>Grade importing</b>, then <b>Assign</b>.</li></ol><div class="asg-os"><a class="asg-open" href="${esc(f.edit)}" target="_blank" rel="noreferrer">Open the Form</a>${f.view ? `<a class="asg-open lt" href="${esc(f.view)}" target="_blank" rel="noreferrer">See it as a student</a>` : ''}<a class="asg-open lt" href="https://classroom.google.com/" target="_blank" rel="noreferrer">Open Classroom</a></div>`;
+          // the teacher ticks the students in Google Classroom: no names on our site (Tim, 24 Dec). Grades come back only from a Form added from Drive, not from a link
+          `<div class="asg-s asg-s3">${n(3)}<b>Give it to students</b></div><div class="asg-g asg-two"><div><a class="asg-go goo" href="${esc('https://classroom.google.com/share?' + new URLSearchParams({ url: f.view, title, itemtype: 'assignment', body: 'Open the Form. Answer every question, then press Submit.' }))}" target="_blank" rel="noreferrer"><b>Fast</b><small>Scores stay in the Form</small></a><ol><li>Choose your class.</li><li>Press <b>All students</b> and check who gets it.</li><li>Press <b>Assign</b>.</li></ol></div>` +
+          `<div><a class="asg-go see" href="https://classroom.google.com/" target="_blank" rel="noreferrer"><b>With grades</b><small>Grades can go to Classroom</small></a><ol><li>Open your class. Press <b>Create</b>, then <b>Assignment</b>.</li><li>Press <b>Drive</b> and choose this Form. Add nothing else.</li><li>Press <b>All students</b> and check who gets it.</li><li>Turn on <b>Grade importing</b>, then <b>Assign</b>.</li></ol></div></div>` +
+          `<div class="asg-l"><a href="${esc(f.edit)}" target="_blank" rel="noreferrer">Open the Form</a><a href="${esc(f.view)}" target="_blank" rel="noreferrer">See it as a student</a></div>`;
       } catch (e) { console.error(e); h = `<p class="bad">${esc(G.why(e))}</p>`; }
       if (my !== job) return; bs.forEach(b => { b.disabled = false; }); msg.innerHTML = h; msg.scrollIntoView({ block: 'nearest' }); const o = msg.querySelector('a'); if (o) o.focus();
     }

@@ -98,7 +98,7 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“What is the difference between the start and the end?”</li><li>“How many intervals? Count the gaps.”</li><li>“Whole ÷ intervals: what is each step worth?”</li><li>“Halfway between these two: what is the midpoint?”</li></ul>
 <h4>Routine</h4><p>Find the whole, count the gaps, divide, count on or halve. Rehearse the stem: choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Find the whole: end − start.</li><li>Count the intervals (gaps, not marks).</li><li>Divide: whole ÷ intervals = interval value.</li><li>Count on from the start to reach the arrow.</li><li>For a point between marks, halve the interval (midpoint).</li></ol>
-<h4>Watch for</h4><ul><li><b>Counting 11 marks:</b> point to each gap. “Count the jumps, not the ticks.”</li><li><b>Midpoint = a whole interval:</b> “Half of one interval: 100 ÷ 2 = 50.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Counting 11 marks:</b> point to each gap. “Count the jumps, not the tick marks.”</li><li><b>Midpoint = a whole interval:</b> “Half of one interval: 100 ÷ 2 = 50.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to each gap and counts; partner B says the stem; swap.</p>
 <h4>Watch for</h4><ul><li><b>“Lines always go up in 10s, 20s or 100s”:</b> “Count the gaps and divide. Here it is 50s.”</li><li><b>Assuming each step is 100:</b> always do end − start, then ÷ intervals first.</li></ul>
 <h4>If stuck</h4><p>Start on a 0 to 100 line with 10 gaps (each is 10), then scale up to 1,000.</p>""",
@@ -125,7 +125,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Count intervals (gaps), not marks.", say="“Point to each gap. How many gaps?”",
         ell="Teach: “interval = gap”. Students point and say “gap” for each one.",
         tier2="Students draw a small arc over each gap and count the arcs.",
-        watch="Counting 6 marks instead of 5 gaps. Response: “Count the jumps, not the ticks.”"),
+        watch="Counting 6 marks instead of 5 gaps. Response: “Count the jumps, not the tick marks.”"),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
     _gd(point="Find the whole, count the gaps, divide: 1,000 ÷ 10 = 100.", say="“The difference is 1,000. There are 10 intervals. 1,000 ÷ 10 = 100 each.”", student="Students echo the full stem.",

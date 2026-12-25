@@ -5,23 +5,23 @@
   {
    "for": "wedo-3",
    "k": 6,
-   "item": "dict(prompt=\"Hamad says: “Backwards is always to the left.” Circle True or False.\", svg=car_pic(\"left\", \"bus\", s=120), work=TF,\n a=\"False. The bus faces left, so backwards is to the right.\",\n notes=\"Backwards is the other way from the way it faces. This bus faces left, so backwards is to the right.\")",
-   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check Hamad's idea.</p><h4>Teaching point</h4><p>Backwards is the other way from the way it faces. This bus faces left, so backwards is right.</p><h4>How to do it</h4><ol><li>Look at the arrow: ←.</li><li>Backwards is the other way: →.</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Students say: “*Backwards* is the other way / from the way it faces. | The bus faces left. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: point to the bus front and say forwards is that way, backwards is the other way. Then true or false.</p><h4>Watch for</h4><p>Circling True. Response: “Which way does this bus face?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;}, {&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;left&quot;, &quot;char&quot;: &quot;car&quot;, &quot;turn&quot;: &quot;half&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay a pencil with the tip ← for the bus.</li><li>Pull it backwards.</li><li>Turn it around.</li><li>Pull it backwards again.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;left&quot;, &quot;char&quot;: &quot;car&quot;, &quot;turn&quot;: &quot;half&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the bus and its green arrow on the slide.</li><li>Move your finger 1 jump backwards.</li><li>Say which way your finger moved.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;}]\"></div><h5>Teacher words</h5><p>“Backwards is the other way from the arrow. This bus faces ←, so backwards is →. Hamad is wrong.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;}, {&quot;k&quot;: &quot;turns&quot;, &quot;job&quot;: &quot;walk&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;at&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;moves&quot;: [&quot;B1&quot;], &quot;ask&quot;: &quot;dir&quot;, &quot;thing&quot;: &quot;bus&quot;, &quot;also&quot;: &quot;*False*: backwards is not always to the left.&quot;}, {&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [&quot;\\u2192&quot;, &quot;\\u2190&quot;], &quot;groups&quot;: [&quot;backwards is left&quot;, &quot;backwards is right&quot;], &quot;answers&quot;: [0, 1], &quot;work&quot;: {&quot;do&quot;: &quot;boxes&quot;, &quot;items&quot;: [[&quot;word \\u2192&quot;, 0, &quot;It faces right. Backwards is left&quot;], [&quot;word \\u2190&quot;, 1, &quot;Our bus faces left. Backwards is right&quot;]], &quot;boxes&quot;: [&quot;backwards is left&quot;, &quot;backwards is right&quot;], &quot;ask&quot;: &quot;Backwards is [the other way from the front]. Look at 2 buses.&quot;, &quot;fin&quot;: &quot;Our bus goes back to the right, not left: [False].&quot;, &quot;why&quot;: &quot;Backwards is the other way from the way it faces.&quot;, &quot;echo&quot;: &quot;Right can be &lt;b&gt;backwards&lt;/b&gt;. It is &lt;b&gt;false&lt;/b&gt;.&quot;, &quot;eq&quot;: [&quot;Always left?&quot;, &quot;False&quot;], &quot;hot&quot;: 1, &quot;ans&quot;: &quot;False&quot;}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Hamad right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. The bus faces left, so backwards is to the right.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "item": "dict(prompt=\"Hamad says: “Backward is always to the left.” Circle True or False.\", svg=car_pic(\"left\", \"bus\", s=120), work=TF,\n a=\"False. The bus faces left, so backward is to the right.\",\n notes=\"Backward is the other way from the way it faces. This bus faces left, so backward is to the right.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check Hamad's idea.</p><h4>Teaching point</h4><p>Backward is the other way from the way it faces. This bus faces left, so backward is right.</p><h4>How to do it</h4><ol><li>Look at the arrow: ←.</li><li>Backward is the other way: →.</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Students say: “*Backward* is the other way / from the way it faces. | The bus faces left. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: point to the bus front and say forward is that way, backward is the other way. Then true or false.</p><h4>Watch for</h4><p>Circling True. Response: “Which way does this bus face?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;}, {&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;left&quot;, &quot;char&quot;: &quot;car&quot;, &quot;turn&quot;: &quot;half&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay a pencil with the tip ← for the bus.</li><li>Pull it backward.</li><li>Turn it around.</li><li>Pull it backward again.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;left&quot;, &quot;char&quot;: &quot;car&quot;, &quot;turn&quot;: &quot;half&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the bus and its green arrow on the slide.</li><li>Move your finger 1 jump backward.</li><li>Say which way your finger moved.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;}]\"></div><h5>Teacher words</h5><p>“Backward is the other way from the arrow. This bus faces ←, so backward is →. Hamad is wrong.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;}, {&quot;k&quot;: &quot;turns&quot;, &quot;job&quot;: &quot;walk&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;at&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;moves&quot;: [&quot;B1&quot;], &quot;ask&quot;: &quot;dir&quot;, &quot;thing&quot;: &quot;bus&quot;, &quot;also&quot;: &quot;*False*: backward is not always to the left.&quot;}, {&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [&quot;\\u2192&quot;, &quot;\\u2190&quot;], &quot;groups&quot;: [&quot;backward is left&quot;, &quot;backward is right&quot;], &quot;answers&quot;: [0, 1], &quot;work&quot;: {&quot;do&quot;: &quot;boxes&quot;, &quot;items&quot;: [[&quot;word \\u2192&quot;, 0, &quot;It faces right. Backward is left&quot;], [&quot;word \\u2190&quot;, 1, &quot;Our bus faces left. Backward is right&quot;]], &quot;boxes&quot;: [&quot;backward is left&quot;, &quot;backward is right&quot;], &quot;ask&quot;: &quot;Backward is [the other way from the front]. Look at 2 buses.&quot;, &quot;fin&quot;: &quot;Our bus goes back to the right, not left: [False].&quot;, &quot;why&quot;: &quot;Backward is the other way from the way it faces.&quot;, &quot;echo&quot;: &quot;Right can be &lt;b&gt;backward&lt;/b&gt;. It is &lt;b&gt;false&lt;/b&gt;.&quot;, &quot;eq&quot;: [&quot;Always left?&quot;, &quot;False&quot;], &quot;hot&quot;: 1, &quot;ans&quot;: &quot;False&quot;}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Hamad right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. The bus faces left, so backward is to the right.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
    "steps": {
-    "goal": "We decide: is backwards always to the left?",
+    "goal": "We decide: is backward always to the left?",
     "steps": [
      "Find the front of the bus. It has a light.",
-     "Backwards is the other way from the front.",
-     "This bus faces left. Its backwards is to the right.",
-     "So backwards is not always to the left. Circle False."
+     "Backward is the other way from the front.",
+     "This bus faces left. Its backward is to the right.",
+     "So backward is not always to the left. Circle False."
     ],
-    "why": "Backwards is the other way from the front. It can be left or right.",
+    "why": "Backward is the other way from the front. It can be left or right.",
     "say": [
      "Find the front.",
-     "This bus goes backwards to the right.",
-     "Backwards is not always left."
+     "This bus goes backward to the right.",
+     "Backward is not always left."
     ],
-    "answer": "False. The bus faces left, so backwards is to the right.",
+    "answer": "False. The bus faces left, so backward is to the right.",
     "pic": {
      "make": [
       [
@@ -31,7 +31,7 @@
        }
       ],
       [
-       "Pull it backwards. The back goes first.",
+       "Pull it backward. The back goes first.",
        {
         "k": "own",
         "crop": [
@@ -60,7 +60,7 @@
        }
       ],
       [
-       "Turn the bus round. Pull it backwards. Which way does it go now?",
+       "Turn the bus round. Pull it backward. Which way does it go now?",
        {
         "k": "own",
         "crop": [
@@ -265,7 +265,7 @@
        }
       ],
       [
-       "The arrow shows forwards. Backwards is the other way.",
+       "The arrow shows forward. Backward is the other way.",
        {
         "k": "own",
         "marks": [
@@ -285,7 +285,7 @@
        }
       ],
       [
-       "Is backwards to the left? Look at the words.",
+       "Is backward to the left? Look at the words.",
        {
         "k": "own",
         "crop": [
@@ -337,16 +337,16 @@
    "g3": {
     "say": "Let's check Hamad's idea.",
     "ask": "Is Hamad right?",
-    "right": "False. The bus faces left, so backwards is to the right.",
-    "mistake": "Thinks backwards is always to the left."
+    "right": "False. The bus faces left, so backward is to the right.",
+    "mistake": "Thinks backward is always to the left."
    },
    "materials": "1 pencil"
   },
   {
    "for": "wedo-2",
    "k": 7,
-   "item": "dict(wide=True, prompt=\"The car moves 2 squares backwards. Draw a dot where it stops.\", svg=track(6, [(2, \"car-l\")], write=True),\n a=\"a dot in the 5th square\", notes=\"The car faces left. Backwards is to the right. Count 1, 2.\")",
-   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;}]\"></div><h4>Introduce</h4><p>In this problem the car moves backwards.</p><h4>Teaching point</h4><p>The car faces left, so backwards is to the right. 2 squares.</p><h4>How to do it</h4><ol><li>Arrow: ←.</li><li>Backwards is →.</li><li>Count: 1, 2.</li><li>Draw a dot.</li></ol><h4>ELL access</h4><p>Students say: “The car faces left, / so *backwards* is right. | 1, 2. / The dot is in / the [5th square].”</p><h4>Tier 2-3 access</h4><p>Smaller: move 1 square backwards first. Then 2.</p><h4>Watch for</h4><p>Dot to the left. Response: “Backwards is the other way.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;, &quot;goal&quot;: [4, 0]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on square 3 of a 6-square track. It is the car, facing ←.</li><li>Slide it back 2 squares: 1, 2.</li><li>Put a cube where it stops.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the car on the slide. It faces ←.</li><li>Move your finger 2 squares →: 1, 2.</li><li>Draw the dot in that square.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 1, &quot;to&quot;: 6, &quot;marker&quot;: 3}]\"></div><h5>Teacher words</h5><p>“Backwards is the other way from the arrow: →. 2 squares.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 1, &quot;to&quot;: 6, &quot;hide&quot;: [5], &quot;marker&quot;: 3}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 6, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [2], &quot;jumps&quot;: [[2, 3, &quot;+1&quot;], [3, 4, &quot;+1&quot;]]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Put a counter where it stops.&quot;, &quot;correct_when&quot;: &quot;Builds it: a dot in the 5th square&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "item": "dict(wide=True, prompt=\"The car moves 2 squares backward. Draw a dot where it stops.\", svg=track(6, [(2, \"car-l\")], write=True),\n a=\"a dot in the 5th square\", notes=\"The car faces left. Backward is to the right. Count 1, 2.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;}]\"></div><h4>Introduce</h4><p>In this problem the car moves backward.</p><h4>Teaching point</h4><p>The car faces left, so backward is to the right. 2 squares.</p><h4>How to do it</h4><ol><li>Arrow: ←.</li><li>Backward is →.</li><li>Count: 1, 2.</li><li>Draw a dot.</li></ol><h4>ELL access</h4><p>Students say: “The car faces left, / so *backward* is right. | 1, 2. / The dot is in / the [5th square].”</p><h4>Tier 2-3 access</h4><p>Smaller: move 1 square backward first. Then 2.</p><h4>Watch for</h4><p>Dot to the left. Response: “Backward is the other way.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;, &quot;goal&quot;: [4, 0]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on square 3 of a 6-square track. It is the car, facing ←.</li><li>Slide it back 2 squares: 1, 2.</li><li>Put a cube where it stops.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the car on the slide. It faces ←.</li><li>Move your finger 2 squares →: 1, 2.</li><li>Draw the dot in that square.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 1, &quot;to&quot;: 6, &quot;marker&quot;: 3}]\"></div><h5>Teacher words</h5><p>“Backward is the other way from the arrow: →. 2 squares.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 1, &quot;to&quot;: 6, &quot;hide&quot;: [5], &quot;marker&quot;: 3}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 6, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [2], &quot;jumps&quot;: [[2, 3, &quot;+1&quot;], [3, 4, &quot;+1&quot;]]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Put a counter where it stops.&quot;, &quot;correct_when&quot;: &quot;Builds it: a dot in the 5th square&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 1, &quot;start&quot;: [2, 0], &quot;face&quot;: &quot;left&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;car&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
    "steps": {
     "goal": "We find: where the car stops after 2 squares backward.",
     "steps": [
@@ -386,7 +386,7 @@
         "t",
         86,
         -42,
-        "forwards",
+        "forward",
         "b",
         26
        ],
@@ -402,7 +402,7 @@
         "t",
         242,
         -42,
-        "backwards",
+        "backward",
         "r",
         26
        ]
@@ -543,7 +543,7 @@
         "t",
         86,
         -42,
-        "forwards",
+        "forward",
         "b",
         26
        ],
@@ -559,7 +559,7 @@
         "t",
         242,
         -42,
-        "backwards",
+        "backward",
         "r",
         26
        ]
@@ -652,7 +652,7 @@
         "t",
         86,
         -42,
-        "forwards",
+        "forward",
         "b",
         26
        ],
@@ -668,7 +668,7 @@
         "t",
         242,
         -42,
-        "backwards",
+        "backward",
         "r",
         26
        ]
@@ -744,7 +744,7 @@
     ]
    },
    "g3": {
-    "say": "The car moves backwards.",
+    "say": "The car moves backward.",
     "ask": "Where does the car stop?",
     "right": "a dot in the 5th square",
     "mistake": "Draws the dot to the left: goes the way the car faces."

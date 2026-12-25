@@ -1,6 +1,6 @@
 """Grade 2 · Multiply a 2-digit number by a 1-digit number - no exchange (G2 W32).
 Sources: WRM Year 3 Spring Block 1 (Multiplication and division B) Step 4 teaching slides, worksheet, TA pre-teach,
-answers and its Guide D teaching guide (Curriculum Hub). Multiply a multiple of 10 first (3 × 30 = 90), then partition
+answers and its Guide D teaching guide (Curriculum Hub). Multiply a multiple of 10 first (3 × 30 = 90), then break apart
 a 2-digit number into tens and ones, multiply each part and add the parts (24 × 2 = 40 + 8 = 48). No exchange.
 Pictures: a Tens | Ones chart with one row of counters for each group, a part-whole split, and a column grid with
 the 2 partial products labeled. Simplified for Grade 2 (SPED / ELL). Test formats practised: a column grid, 4-option
@@ -30,7 +30,7 @@ L = dict(
     wrm="WRM Year 3 · Spring Block 1 · Step 4",
     prereq=[
         calc("3 × 30 =", "90", "Multiply tens", "check"),
-        dict(q=wq("Partition 24.", pwb(24, [None, None], r=44), None), a="20 and 4", slide="24 = ___ + ___"),
+        dict(q=wq("Break apart 24.", pwb(24, [None, None], r=44), None), a="20 and 4", slide="24 = ___ + ___"),
         calc("2 × 4 =", "8", "Multiply", "check"),
     ],
     intro=dict(
@@ -66,7 +66,7 @@ L = dict(
              multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="Find 23 × 2. Partition.", work=fr(SP.join(["2 × 20 = {B}", "2 × 3 = {B}", "23 × 2 = {B}"])), a="40; 6; 46"),
+        dict(wide=True, prompt="Find 23 × 2. Break apart.", work=fr(SP.join(["2 × 20 = {B}", "2 × 3 = {B}", "23 × 2 = {B}"])), a="40; 6; 46"),
         dict(wide=True, prompt="Find the answer.", work=fr("14 × 2 = {B}"), a="28"),
     ],
 )
@@ -75,7 +75,7 @@ finish_warm(L, WARM4, "Count in 5s for box 1, in 10s for box 2, a Roman numerals
 
 L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 1 · Step 4 · Multiply a 2-digit number by a 1-digit number - no exchange"
 L["guide"] = guide(
-    one="Multiply a 2-digit number by partitioning it into tens and ones, multiplying each part and adding: “___ ones × ___ = ___ ones, ___ tens × ___ = ___ tens, so ___ × ___ = ___.”",
+    one="Multiply a 2-digit number by breaking apart it into tens and ones, multiplying each part and adding: “___ ones × ___ = ___ ones, ___ tens × ___ = ___ tens, so ___ × ___ = ___.”",
     dnm="the tens digit is TENS: 3 tens × 2 = 6 tens = 60, not 6. Multiply BOTH parts, then add.",
     model="Place value counters in a Tens | Ones chart (one row per group), then the column method with the 2 partial products.",
     avoid="Exchange (next lesson); the short method before the parts make sense; “add a zero” (say “tens”).",
@@ -92,12 +92,12 @@ L["guide"] = guide(
     stuck="Go back to the chart: build each group, count the ones, count the tens.",
     indep="Check every student's first ★ problem within 2 minutes. Counters, charts and a multiplication chart on the tables.",
     skip="Protect: the chart and column ★ problems. Leave the word problem and missing digit until the method is secure.",
-    exits=["40, 6, 46. Shows: partitions and multiplies each part.", "28. Shows: the method without a picture."],
+    exits=["40, 6, 46. Shows: breaks apart and multiplies each part.", "28. Shows: the method without a picture."],
     show="Show Dawood: 34 × 2 = 14. “What did Dawood forget about the 3?” (The 3 is 30: 30 × 2 = 60; 60 + 8 = 68.)",
     stems="“24 is 2 tens and 4 ones.” “4 ones × 2 = 8 ones.” “2 tens × 2 = 4 tens.” “40 + 8 = 48.”",
     support="Place value counters, a Tens | Ones chart, base 10 blocks, a multiplication chart.",
 )
-L["learn_guide"] = gd(intro="In this part we learn 3 words: multiply, partition, partial product.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: multiply, break apart, partial product.",
                       point="24 × 2 is 2 groups of 24. Each group has 2 tens and 4 ones, so we multiply the tens and the ones and add them.",
                       ell="Point to the tens column, then the ones column. Students echo “2 tens and 4 ones”.",
                       student="“4 ones × 2 = 8 ones. 2 tens × 2 = 4 tens.” Rehearse: choral, partner, on your own.",
@@ -108,7 +108,7 @@ attach(L, {
     "prereq": [
         N("In this problem we multiply tens.", "3 × 3 tens = 9 tens = 90.", ["3 × 3 = 9.", "9 tens = 90."], "Frame: “3 × 3 tens = ___ tens.”",
           "3 rows of 3 tens rods.", "Writing 9. Response: “9 tens.”", stuck="Gate: if this is not secure, run the instructional assistant pre-teach.", tools=[PV_T(90, ["T", "O"])]),
-        N("In this problem we partition 24.", "24 = 2 tens and 4 ones = 20 + 4.", ["Tens: 20.", "Ones: 4."], "Frame: “24 is ___ and ___.”",
+        N("In this problem we break apart 24.", "24 = 2 tens and 4 ones = 20 + 4.", ["Tens: 20.", "Ones: 4."], "Frame: “24 is ___ and ___.”",
           "Build 24 with base 10 blocks.", "Writing 2 and 4. Response: “2 tens is 20.”", tools=[PW_T(24, [20, 4])]),
         N("In this problem we recall a fact.", "2 × 4 = 8.", ["Count in 4s: 4, 8."], "Frame: “2 × 4 = ___.”", "Use the multiplication chart.",
           "Writing 6. Response: “× means groups of.”", tools=[MC_T(2)]),
@@ -138,7 +138,7 @@ attach(L, {
         N("In this problem we use the column method.", "1 × 4 = 4; 20 × 4 = 80; 84.", ["1 × 4 = 4.", "20 × 4 = 80.", "Add: 84."],
           "Frame: “20 × 4 = ___.”", "Build 21 four times.", "Writing 8 for 20 × 4. Response: “2 tens × 4 = 8 tens.”", tell="“Ones first.”",
           tools=[COL_T("×", "21", "4")]),
-        N("In this problem we multiply 2 numbers.", "43 × 2: 6 + 80 = 86. 12 × 4: 8 + 40 = 48.", ["Partition.", "Multiply each part.", "Add."],
+        N("In this problem we multiply 2 numbers.", "43 × 2: 6 + 80 = 86. 12 × 4: 8 + 40 = 48.", ["Break apart.", "Multiply each part.", "Add."],
           "Frame: “___ × ___ = ___.”", "Draw the chart.", "Writing 46 or 16. Response: “Multiply the tens too.”", tell="“Write the 2 parts.”",
           tools=[COL_T("×", "43", "2"), COL_T("×", "12", "4")]),
         N("In this problem we choose the answer.", "3 × 3 = 9 ones; 30 × 3 = 90; 99.", ["Ones: 9.", "Tens: 90.", "Circle b)."],
@@ -155,8 +155,8 @@ attach(L, {
           tell="“Do the tens first.”", reveals="Reasons with partial products. Skip if overloaded.", tools=[MC_T(3)]),
     ],
     "exit": [
-        N("In this problem we partition 23.", "40 + 6 = 46.", ["Tens, ones, add."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing 4 for 2 × 20. Note it.", reveals="Partitions and multiplies each part."),
+        N("In this problem we break apart 23.", "40 + 6 = 46.", ["Tens, ones, add."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Writing 4 for 2 × 20. Note it.", reveals="Breaks apart and multiplies each part."),
         N("In this problem we multiply.", "8 + 20 = 28.", ["Ones, tens, add."], "Read the question aloud.", "Read aloud.",
           "Writing 18 or 16. Note it.", reveals="The method without a picture."),
     ],

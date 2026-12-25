@@ -46,7 +46,7 @@ L = dict(
     ido=[
         dict(prompt="Dana buys 2 books. How much does she spend?", svg=shop([("book", "QR 2 and 20 dh"), ("book", "QR 2 and 15 dh")], s=60),
              work=QD2, a="QR 4 and 35 dh",
-             notes="Partition each price into riyals and dirhams. Riyals: 2 + 2 = 4. Dirhams: 20 + 15 = 35. Put them together: QR 4 and 35 dh."),
+             notes="Break apart each price into riyals and dirhams. Riyals: 2 + 2 = 4. Dirhams: 20 + 15 = 35. Put them together: QR 4 and 35 dh."),
         dict(prompt="Add the money.", work=sumq("QR 2 and 50 dh", "QR 7 and 50 dh"), a="QR 10 and 0 dh (QR 10)",
              notes="Riyals: 2 + 7 = 9. Dirhams: 50 + 50 = 100. 100 dh is QR 1, so exchange: QR 9 + QR 1 = QR 10."),
     ],
@@ -83,7 +83,7 @@ finish_warm(L, WARM4, "Use rods for 60 + 30; compare with counters in a chart; c
 L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 2 · Step 3 · Add money"
 L["guide_url"] = "https://drive.google.com/file/d/1TjSwFfL73QvBXz9zxhcrvF2BAZkURKzm/view"
 L["guide"] = guide(
-    one="To add money we partition each amount into riyals and dirhams, add each part, then put them together: “The total is QR ___ and ___ dh.”",
+    one="To add money we break apart each amount into riyals and dirhams, add each part, then put them together: “The total is QR ___ and ___ dh.”",
     dnm="riyals add to riyals and dirhams to dirhams. When the dirhams make 100 or more, exchange 100 dh for QR 1.",
     model="Plain QR notes and dirham coins in a part-whole model, then the written form “QR 3 and 20 dh”.",
     avoid="Adding riyals to dirhams (QR 3 + 20 dh = 23). Writing QR 9 and 100 dh as the answer. Decimal points (QR 3.20 is for Grade 3).",
@@ -91,9 +91,9 @@ L["guide"] = guide(
     checks=["50 dh, 25 dh and 10 dh = 85 dh.", "50 dh + 30 dh = 80 dh.", "QR 4 + QR 3 = QR 7."],
     gate="if a student cannot count a mix of notes and coins, stop: run the instructional assistant pre-teach (sort notes and coins, count the notes, then the coins).",
     vocab=[("riyal", "QR: 100 dirhams"), ("dirham", "dh: the coins"), ("total", "all added together")],
-    words=["“Partition each amount: riyals and dirhams.”", "“Add the riyals. Add the dirhams.”", "“Is it 100 dirhams or more? Exchange.”", "“What is the total?”"],
-    routine="Partition, add the riyals, add the dirhams, exchange if 100 dh or more, say the total.",
-    route=["Read both prices.", "Partition: QR 2 and 20 dh, QR 2 and 15 dh.", "Riyals: 4. Dirhams: 35.", "Say “QR 4 and 35 dh”.",
+    words=["“Break apart each amount: riyals and dirhams.”", "“Add the riyals. Add the dirhams.”", "“Is it 100 dirhams or more? Exchange.”", "“What is the total?”"],
+    routine="Break apart, add the riyals, add the dirhams, exchange if 100 dh or more, say the total.",
+    route=["Read both prices.", "Break apart: QR 2 and 20 dh, QR 2 and 15 dh.", "Riyals: 4. Dirhams: 35.", "Say “QR 4 and 35 dh”.",
            "Then 50 dh + 50 dh = 100 dh: exchange for QR 1."],
     ido_watch=["<b>Writes QR 9 and 100 dh:</b> “100 dirhams is 1 riyal. Exchange.”", "<b>Adds 2 + 20:</b> “Riyals with riyals.”"],
     talk="Partner A adds the riyals, partner B adds the dirhams. Together say the total. Swap.",
@@ -125,7 +125,7 @@ attach(L, {
           "Count on with fingers.", "Writing 43. Response: “Add them.”", stuck="Gate: if counting money is not secure, run the instructional assistant pre-teach first.", tools=[C((1, 1, 1, 1, 1, 1, 1))]),
     ],
     "ido": [
-        N("In this problem Dana buys 2 books.", "Partition each price; add riyals, then dirhams.", ["Riyals: 2 + 2 = 4.", "Dirhams: 20 + 15 = 35.", "Total: QR 4 and 35 dh."],
+        N("In this problem Dana buys 2 books.", "Break apart each price; add riyals, then dirhams.", ["Riyals: 2 + 2 = 4.", "Dirhams: 20 + 15 = 35.", "Total: QR 4 and 35 dh."],
           "Point to “QR” and “dh” in each price.", "Make each price with notes and coins on a mat.", "Writing QR 37 (2 + 20 + 15). Response: “Riyals with riyals.”",
           say="“Add the riyals. Add the dirhams.”", student="“The total is QR 4 and 35 dh.”", tools=[C((2, 2), (10, 10, 10, 5)), PW("QR 2 and 20 dh", "QR 2 and 15 dh")]),
         N("In this problem the dirhams make 100.", "100 dh is QR 1, so we exchange: QR 9 + QR 1 = QR 10.", ["Riyals: 2 + 7 = 9.", "Dirhams: 50 + 50 = 100.", "Exchange 100 dh for QR 1.", "QR 10."],

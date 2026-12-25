@@ -35,7 +35,7 @@
     if (/hour|minute|second|day|week|month|year/.test(t)) return 'Time facts';
     if (/\d (cm|mm|m|km|g|kg|mL|L)\b/.test(t)) return 'Convert units';
     if (/\./.test(t + f.a)) return 'Decimals';
-    if (/□/.test(t)) { const m = /= (\d[\d,]*)$/.exec(t); if (m && /\+/.test(t) && /^(10|20|100)$/.test(m[1])) return 'Bonds to ' + m[1]; return /^[\d,]+ = /.test(t) ? 'Partition' : 'Missing number'; }
+    if (/□/.test(t)) { const m = /= (\d[\d,]*)$/.exec(t); if (m && /\+/.test(t) && /^(10|20|100)$/.test(m[1])) return 'Bonds to ' + m[1]; return /^[\d,]+ = /.test(t) ? 'Break apart' : 'Missing number'; }
     if (/÷/.test(t) || f.f) return 'Division facts';
     if (/×/.test(t)) { const n = (t.match(/\d[\d,]*/g) || []).map(s => +s.replace(/,/g, '')); return n.every(x => x <= 12) ? 'Times tables' : 'Multiply'; }
     if ((t.match(/\+/g) || []).length > 1) return 'Add';
@@ -185,6 +185,7 @@
     id: 'hwhalf', name: 'Half-page homework', what: '10 or 12 problems, two copies on each A4 to cut apart. "An adult at home saw this." No timer.',
     sketch: '<i style="width:9px;height:5px"></i>'.repeat(6) + '<b style="height:0;background:none;border-top:1.5px dashed #1F4E8C"></b>' + '<i style="width:9px;height:5px"></i>'.repeat(6),
     css: `.sheet.halves{padding:7mm 12mm 6mm}
+.sheet.halves:after{content:none}.sheet.halves .half:after{content:'© 2027 Cultivating the Digital';flex:none;text-align:center;font:400 6pt/2.2mm Lexend,sans-serif;color:#666;padding-top:.6mm}
 .sheet.halves .half{flex:1 1 0;display:flex;flex-direction:column;min-height:0}
 .half .top{height:10mm}.half .nd{padding-top:3mm}.half .pg{width:10mm;height:10mm;line-height:10mm;font-size:13pt}
 .half h1{font-size:16pt;margin:.5mm 0 1.2mm}.half .head{padding:1mm 0 2mm}

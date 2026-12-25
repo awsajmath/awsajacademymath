@@ -216,7 +216,7 @@ _SUP = {
     "ido": [
         S(TRACE + ["10 o'clock: the line is halfway between 20 and 30: 25 °C."], ["Draw an L from 10 o'clock up to the line and across.", "Write 25 where the L meets the scale."],
           "“From a time, go up to the line, then across.”", "Cover the other times with sticky notes.", [TT]),
-        S(TRACE_T + ["35 °C meets the line at 12 o'clock."], ["Draw a backwards L from 35 across to the line and down.", "Ring the time: 12."],
+        S(TRACE_T + ["35 °C meets the line at 12 o'clock."], ["Draw a backward L from 35 across to the line and down.", "Ring the time: 12."],
           "“From a value, go across to the line, then down.”", "Act it: hand flat across, then finger down.", [TT]),
     ],
     "wedo": [

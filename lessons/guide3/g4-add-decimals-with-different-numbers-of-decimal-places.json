@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "Is 2.5 the same as 2.50?",
    "look_for": {
     "right": "5: Yes · 6: 4.87 · 7: 1 one",

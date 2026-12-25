@@ -21,10 +21,10 @@
   {
    "id": "G4_Measurement_word_problems-exit-1",
    "n": 1,
-   "prompt": "A jug has 1 L of juice. Sara pours 3 cups. Each cup is 200 mL. Find the juice left.",
+   "prompt": "A pitcher has 1 L of juice. Sara pours 3 cups. Each cup is 200 mL. Find the juice left.",
    "kind": "number",
    "answer_line": "___ mL",
-   "read_aloud": "Say: \"A jug has 1 L of juice. Sara pours 3 cups. Each cup is 200 mL. Find the juice left.\"",
+   "read_aloud": "Say: \"A pitcher has 1 L of juice. Sara pours 3 cups. Each cup is 200 mL. Find the juice left.\"",
    "ccss": "4.MD.A.2",
    "source_lesson": {
     "title": "Measurement word problems: distance, time, mass, money and capacity",

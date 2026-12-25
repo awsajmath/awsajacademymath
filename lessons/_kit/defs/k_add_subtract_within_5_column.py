@@ -26,7 +26,7 @@ W4, WARM = w4([
          strand="Compare", when="last term"),
     dict(q=f'Count the dots.{vis(svg.dots(8, per_row=4, r=10, gap=28))}{big("{B}")}', a="8", slide="Count the dots. How many?",
          strand="Counting", when="fluency"),
-    dict(q=f'Count forwards.{vis(trk([47, 48, 49, None], cell=56, h=56, fs=30))}', a="50", slide="Count forwards: 47, 48, 49, ___",
+    dict(q=f'Count forward.{vis(trk([47, 48, 49, None], cell=56, h=56, fs=30))}', a="50", slide="Count forward: 47, 48, 49, ___",
          strand="Number order", when="last month"),
 ])
 
@@ -118,7 +118,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Let students point first. Help: trace the shapes; find 4 and 7 on a number track; touch each counter; count forwards on a track.")
+    tier2="Read every box aloud. Let students point first. Help: trace the shapes; find 4 and 7 on a number track; touch each counter; count forward on a track.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we add 1 more apple.",
         steps=["Count the 2 apples.", "Count on 1 more: 3.", "Write 3."],
@@ -308,9 +308,9 @@ L["warm4_guides"] = [
         point="The last number we say tells how many: 8.", ell="Frame: “There are 8 dots.”",
         tier2="Put a counter on each dot as you count.", watch="Missing a dot. Response: “Count the top row, then the bottom row.”",
         tools=[{"k": "dotcards", "n": 8, "layout": "frame"}],
-        support=S(["Put 8 counters in 2 rows of 4.", "Move each one as you count."], ["Draw 8 dots on a ten frame.", "Tick each dot as you count: 8."],
+        support=S(["Put 8 counters in 2 rows of 4.", "Move each one as you count."], ["Draw 8 dots on a ten frame.", "Check off each dot as you count: 8."],
                   "“The last number tells how many: 8.”", [{"k": "tenframe", "count": 8}])),
-    _gd(intro="In this box we count forwards from 47.", steps=["Say 47, 48, 49.", "Say the next number: 50.", "Write 50."],
+    _gd(intro="In this box we count forward from 47.", steps=["Say 47, 48, 49.", "Say the next number: 50.", "Write 50."],
         point="After 49 we start a new ten: 50.", ell="Frame: “47, 48, 49, 50.”",
         tier2="Point along a hundred square row.", watch="Writing 40 or 410. Response: “After 49 comes a new ten: 50.”",
         tools=[{"k": "hundred", "window": [41, 60], "hide": [50]}],

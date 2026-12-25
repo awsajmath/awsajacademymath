@@ -475,7 +475,7 @@ def teacher(kind, P, slug):
              + line('DO', 'Give each student Core or Support (your choice per student).')
              + '<h2>Quick facts (2 minutes)</h2>'
              + line('SAY', '“Ready, go!” Stop at 2 minutes: “Pencils down.”')
-             + line('DO', 'Read the answers. Students tick each fact, count the ticks and write the score in the ✓ box.')
+             + line('DO', 'Read the answers. Students check off each fact, count the check marks and write the score in the ✓ box.')
              + line('SAY', '“Beat your own score.” No ranking, no race. Accuracy first, then speed.')
              + line('ELL / TIER 2', f'Support has {nf_s} facts with pictures that show the numbers. Fix a wrong fact with the strategy: '
                     '“Make 10”, “Double”, “Count on”.')
@@ -487,7 +487,7 @@ def teacher(kind, P, slug):
                      f'<td>{esc(c["teacher"]["stuck"])} Reteach: <i>{esc(c["reteach"])}</i>.</td></tr>')
         t = f'<table><tr><th>Box (Core / Support)</th><th>Part</th><th>SAY</th><th>WATCH FOR: if stuck, say or show … (reteach)</th></tr>{rows}</table>'
         last = len(C['cards'])
-        e = ('<h2>Go over (1 minute)</h2>' + line('DO', 'Answer slides; Show steps for anyone who missed one. Students tick or fix in the box.')
+        e = ('<h2>Go over (1 minute)</h2>' + line('DO', 'Answer slides; Show steps for anyone who missed one. Students check or fix in the box.')
              + line('DO', f'Box {nf_c + last} (Support {nf_s + last}) is today’s prerequisite. If 3 or more miss it, teach its reteach page before the lesson.')
              + line('DO', 'Record nothing. The warm-up is practice; the Weekly quiz is the assessment.'))
         body = head + b + t + e
@@ -498,7 +498,7 @@ def teacher(kind, P, slug):
              + line('DO', 'Family strip: 👀 look, ✏️ write, 👫 together. Answers upside down at the bottom; fold them under. '
                     'The QR code opens the read-aloud page only when the high-quality voice is ready.')
              + '<h2>When it comes back (next lesson, 3 minutes)</h2>'
-             + line('DO', 'Students check part 1 with the answer slide and count their ticks (“beat your own score”).')
+             + line('DO', 'Students check part 1 with the answer slide and count their tick marks (“beat your own score”).')
              + line('WATCH FOR', 'A missed prerequisite (part 2): reteach it in the next warm-up. A missed part 3: note the domain.')
              + line('DO', 'Record nothing. Homework is optional; nothing core depends on it.'))
         rows = ''
@@ -684,7 +684,7 @@ def paper_json(kind, X, slug):
         sections.append({'title': title, 'color': col, 'items': out})
     base = f'handoff/warmup-audit/pilot/papers/{slug}/{"warmup" if kind == "warm-up" else "homework"}.html'
     teacher = ({'launch': ['Say: "Warm-up time. Pencils ready."', 'Say: "Top row: quick facts. Then the big boxes."'],
-                'routine': ['Quick facts: "Ready, go!" 2 minutes. Students tick and write their score: beat your own score.',
+                'routine': ['Quick facts: "Ready, go!" 2 minutes. Students check and write their score: beat your own score.',
                             'Then the review cards: 2 minutes.'],
                 'access': 'Point, say or write: every answer counts.',
                 'going_over': 'Show answer, one step at a time. The last card is today\'s prerequisite: if 3 or more miss it, reteach it first.',

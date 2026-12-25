@@ -148,13 +148,13 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
    "per": "group",
    "per_amount": 1,
    "class_total": 4,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "lesson",
    "example": "1 t is 1,000 kg: think of 1,000 bags of 1 kg rice.",
    "sources": [
@@ -249,9 +249,9 @@
   },
   {
    "id": "jug",
-   "name": "Measuring jug"
+   "name": "Measuring pitcher"
   }
  ],
- "support_line": "Conversion ladder, a place value chart, a meter stick (cm and mm), a 1 L jug, a 1 kg bag.",
+ "support_line": "Conversion ladder, a place value chart, a meter stick (cm and mm), a 1 L pitcher, a 1 kg bag.",
  "problems_scanned": 34
 }

@@ -205,7 +205,7 @@ PWT = lambda w, *parts: {"k": "partwhole", "whole": w, "parts": list(parts)}
 DC = lambda *parts: {"k": "dotcards", "n": sum(parts), "layout": "line", "parts": list(parts)}
 _add26(L, {
     "prereq": [
-        (None, _S(["Line up 3 cubes.", "Move each cube as you count: 1, 2, 3."], ["Draw 3 dots.", "Tick each dot as you count."], "“One touch, one number. The last number is 3.”",
+        (None, _S(["Line up 3 cubes.", "Move each cube as you count: 1, 2, 3."], ["Draw 3 dots.", "Check off each dot as you count."], "“One touch, one number. The last number is 3.”",
                   [{"k": "counters", "n": 3, "color": "red"}, {"k": "fingers", "n": 3}])),
         (None, _S(["Flash a plate with 2 dots.", "Show 1 finger for each dot: 2."], ["Draw the 2 dots.", "Draw a finger under each dot."], "“I can see 2. 2 fingers.”",
                   [{"k": "dotcards", "n": 2, "flash": 1.5}, {"k": "fingers", "n": 2}])),
@@ -246,7 +246,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count the fingers.", steps=["Touch each finger.", "Count: 1, 2, 3.", "Say 3."],
         point="One number for each finger. The last number is how many: 3.", ell="Frame: “There are 3 fingers.”", tier2="Show 3 fingers and count them together.",
         watch="Counting a finger twice. Response: “Touch each finger once.”", tools=[{"k": "fingers", "n": 3, "hide": True}],
-        support=_S(["Hold up 3 fingers.", "Touch each one and count: 1, 2, 3."], ["Draw 3 dots.", "Tick each dot as you count."],
+        support=_S(["Hold up 3 fingers.", "Touch each one and count: 1, 2, 3."], ["Draw 3 dots.", "Check off each dot as you count."],
                    "“The last number tells how many: 3.”", [{"k": "fingers", "n": 3}, {"k": "dotcards", "n": 3}])),
     _gd(intro="In this box we find the small teddy.", steps=["Look at both teddies.", "Find the one that takes less space.", "Circle it."],
         point="Small takes up less space than big.", ell="Frame: “This teddy is small.” Hands close for “small”.", tier2="Hold a big and a small teddy.",
@@ -256,7 +256,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count the chicks.", steps=["Touch each chick.", "Count: 1, 2, 3.", "Circle 3."],
         point="One number for each chick. The last number is how many: 3.", ell="Frame: “There are 3 chicks.”", tier2="Put a counter on each chick.",
         watch="Counting a chick twice. Response: “Touch each chick once.”", tools=[{"k": "counters", "n": 3, "color": "yellow"}],
-        support=_S(["Put a counter on each chick.", "Move each one as you count: 1, 2, 3."], ["Draw 3 dots.", "Tick each dot as you count."],
+        support=_S(["Put a counter on each chick.", "Move each one as you count: 1, 2, 3."], ["Draw 3 dots.", "Check off each dot as you count."],
                    "“The last number tells how many: 3.”", [{"k": "counters", "n": 3, "color": "yellow"}, {"k": "numcards", "from": 1, "to": 3}])),
     _gd(intro="In this box we find the plate with more.", steps=["Count each plate: 3 and 1.", "Find the plate with a bigger number.", "Circle the plate with 3."],
         point="More means a bigger number. Match the apples one to one: the plate with some left over has more.", ell="Frame: “3 is more than 1.”", tier2="Line up counters for each plate.",

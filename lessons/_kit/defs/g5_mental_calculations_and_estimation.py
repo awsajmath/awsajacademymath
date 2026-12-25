@@ -1,6 +1,6 @@
 """G5 · Mental calculations and estimation.
 Sources: WRM Y6 Autumn Block 2 Step 16 teaching slides, worksheet, TA pre-teach, true or false and its Guide D
-teaching guide (Curriculum Hub). Pictures are redrawn: a strategy card (partition, round and adjust, same
+teaching guide (Curriculum Hub). Pictures are redrawn: a strategy card (break apart, round and adjust, same
 difference, double and halve, factors), rounding number lines, and a price list in Qatari riyals (QR)."""
 from lessons import BOX, SBOX, choices, yes_no, lines, _gd
 from defs._g4_problems import S
@@ -44,7 +44,7 @@ L = dict(
         dict(prompt="Work out 39 + 13 in your head. Two ways.",
              svg=card(STRAT[:2], hi="Round and adjust"),
              work=S("39 + 13 = □"), a="52",
-             notes="THINK ALOUD: “Partition: 30 + 10 = 40, 9 + 3 = 12, 40 + 12 = 52.” Then: “39 is 1 less than 40. 40 + 13 = 53. I added 1 too many, so take 1 off: 52.” ASK: “Which was quicker?”"),
+             notes="THINK ALOUD: “Break apart: 30 + 10 = 40, 9 + 3 = 12, 40 + 12 = 52.” Then: “39 is 1 less than 40. 40 + 13 = 53. I added 1 too many, so take 1 off: 52.” ASK: “Which was quicker?”"),
         dict(prompt="Work out 34 − 29 in your head.",
              svg=card(STRAT[2:3], hi="Same difference"),
              work=S('<span class="nw">34 − 29 = 35 − 30 = □</span>'), a="5",  # picture fixes (G5): one line
@@ -70,7 +70,7 @@ L = dict(
              notes="ASK: “Which can we halve? 14 → 7. Double 15 → 30. 30 × 7 = 210.” Or factors: 3 × 5 × 2 × 7 = 21 × 10."),
     ],
     youdo=[
-        dict(stars=1, prompt="Partition to add.",
+        dict(stars=1, prompt="Break apart to add.",
              work=S("25 + 48", "20 + 40 = □ &nbsp; 5 + 8 = □", "25 + 48 = □"), a="60, 13, 73"),
         dict(stars=1, prompt="Round and adjust: QR 49 + QR 79",
              work=S("QR 50 + QR 80 = □", "QR 49 + QR 79 = □"), a="QR 130. QR 130 − QR 2 = QR 128."),
@@ -101,7 +101,7 @@ L = dict(
 L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 2 · Step 16 · Mental calculations and estimation"
 L["guide_url"] = "https://drive.google.com/file/d/1G22JKi24jP6sYbettoGa70rlHQFPRUKa/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>Look at the numbers first, choose the quickest mental strategy (partition, round and adjust, same difference, double and halve), and round to estimate and check. “I used ___ because ___.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>Look at the numbers first, choose the quickest mental strategy (break apart, round and adjust, same difference, double and halve), and round to estimate and check. “I used ___ because ___.”</p>
 <div class="dnm"><b>Do not miss:</b> after rounding, adjust back (39 + 13: 40 + 13 = 53, then − 1). Round to the right place for the size of the number.</div>
 <h4>Key model</h4><p>The strategy card and a rounding number line.</p>
 <h4>Avoid</h4><p>A column method for everything. Forcing one strategy on every question.</p>""",
@@ -110,11 +110,11 @@ L["guide"] = {
 <div class="dnm"><b>Gate:</b> students must round to the nearest 10 and add a multiple of 10 mentally. If not, run the instructional assistant Pre-teach with a number line first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mental</b> = in your head</li><li><b>estimate</b> = a close answer (≈)</li><li><b>round</b> = change to a near, easy number</li></ul>
 <h4>Routine</h4><p>Look at the numbers → pick a strategy from the card → work it out → estimate to check → say the stem.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>39 + 13: partition, then round and adjust.</li><li>34 − 29: same difference (35 − 30).</li><li>36 × 5: double and halve (18 × 10).</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>39 + 13: break apart, then round and adjust.</li><li>34 − 29: same difference (35 − 30).</li><li>36 × 5: double and halve (18 × 10).</li></ol>
 <h4>Watch for</h4><ul><li><b>Forgets to adjust:</b> “You added 1 to round. Take it back off.”</li><li><b>Doubles both:</b> “Halve one, double the other.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A names a strategy. Partner B says why it fits the numbers. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Column method for 3,001 − 2,999:</b> “The numbers are close. Count on.”</li><li><b>Leaves 680 as 680:</b> “Nearest 100: 600 or 700?”</li></ul>
-<h4>If stuck</h4><p>Forced choice: “Partition or round and adjust?” then “Why?”</p>""",
+<h4>If stuck</h4><p>Forced choice: “Break apart or round and adjust?” then “Why?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Strategy card and a number line on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: one addition strategy and rounding to estimate. Leave ★★★ until those are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>57 + 35 = 92 with a named strategy. Shows: chooses a mental strategy.</li></ul>
@@ -130,7 +130,7 @@ for p, g in zip(L["prereq"], [
         watch="Writing 30. “Which ten is closer?”",
         stuck="Gate: if rounding is weak, run the instructional assistant Pre-teach first."),
     _gd(point="Double mentally.", say="“Double 18: double 10, double 8.”",
-        ell="Teach “double” = two lots of.", tier2="Partition 18 into 10 and 8.",
+        ell="Teach “double” = two lots of.", tier2="Break apart 18 into 10 and 8.",
         watch="Writing 28. “Double 8 is 16, not 8.”"),
     _gd(point="Add a multiple of 10.", say="“40 and 10 is 50, add 3.”",
         ell="Frame: “40 plus 13 is 53.”", tier2="Hundred square: jump down 1 row from 40.",
@@ -172,7 +172,7 @@ for p, g in zip(L["wedo"], [
         watch="Halving 15 (7.5). “Halve the even number.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="Partition: tens, then ones, then add.",
+    _gd(point="Break apart: tens, then ones, then add.",
         steps=["Ones: 5 + 8 = 13.", "Tens: 20 + 40 = 60.", "60 + 13 = 73."],
         tell="“Tens with tens, ones with ones.”",
         ell="Frame: “20 plus 40 is 60.”", tier2="Base 10 blocks for 25 and 48.",
@@ -263,7 +263,7 @@ upgrade28(L,
              "In this problem we find 36 × 5 by doubling and halving."],
         wedo=["In this problem we choose a strategy for 38 + 21.", "In this problem we find 3,001 − 2,999 in our heads.",
               "In this problem we estimate 680 − 410.", "In this problem we find 15 × 14 with factors."],
-        youdo=["In this problem we partition to add 25 + 48.", "In this problem we round and adjust to add prices.", "",
+        youdo=["In this problem we break apart to add 25 + 48.", "In this problem we round and adjust to add prices.", "",
                "In this problem we count on to find QR 10 − QR 5.99.", "", "In this problem we estimate the total cost.",
                "In this problem we choose the best order for 4 × 23 × 5.", "In this problem we explain if 29 × 59 is more or less than 1,800."],
         exit=["In this problem we add 57 + 35 and say our strategy.", "In this problem we estimate 790 − 210."]),

@@ -86,7 +86,7 @@
     },
     {
      "id": "G4_Partition_numbers_to_1000000",
-     "title": "Partition numbers to 1,000,000",
+     "title": "Break apart numbers to 1,000,000",
      "week": "W02",
      "codes": [
       "4.NBT.A.2"
@@ -213,7 +213,7 @@
       "level": "WARN",
       "where": "G4.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Partition numbers to 1,000,000\" (G4_Partition_numbers_to_1000000, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Break apart numbers to 1,000,000\" (G4_Partition_numbers_to_1000000, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -995,7 +995,7 @@
     },
     {
      "id": "G4_Partition_numbers_to_1000000",
-     "title": "Partition numbers to 1,000,000",
+     "title": "Break apart numbers to 1,000,000",
      "week": "W03",
      "codes": [
       "4.NBT.A.2"
@@ -1122,7 +1122,7 @@
       "level": "WARN",
       "where": "G4.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Partition numbers to 1,000,000\" (G4_Partition_numbers_to_1000000, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Break apart numbers to 1,000,000\" (G4_Partition_numbers_to_1000000, W03) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1895,7 +1895,7 @@
     },
     {
      "id": "G4_Partition_numbers_to_1000000",
-     "title": "Partition numbers to 1,000,000",
+     "title": "Break apart numbers to 1,000,000",
      "week": "W03",
      "codes": [
       "4.NBT.A.2"
@@ -2143,7 +2143,7 @@
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Partition_numbers_to_1000000",
-        "title": "Partition numbers to 1,000,000",
+        "title": "Break apart numbers to 1,000,000",
         "url": "/lessons/g4-partition-numbers-to-1000000/",
         "week": "W03",
         "problem": "Exit ticket 2",
@@ -2494,7 +2494,7 @@
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Partition_numbers_to_1000000",
-        "title": "Partition numbers to 1,000,000",
+        "title": "Break apart numbers to 1,000,000",
         "url": "/lessons/g4-partition-numbers-to-1000000/",
         "week": "W03",
         "problem": "Exit ticket 2",
@@ -2733,7 +2733,7 @@
   "stop_rule": "Stop rule: start at Section A (Grade 1) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 1; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
   "thin": true,
   "notes": [
-   "Skill 2 (Partition numbers to 1,000,000): no G3 item of a G3 CCSS standard on its ladder, so G3 is skipped for it"
+   "Skill 2 (Break apart numbers to 1,000,000): no G3 item of a G3 CCSS standard on its ladder, so G3 is skipped for it"
   ],
   "none_why": null,
   "skills": [
@@ -2766,7 +2766,7 @@
    {
     "n": 2,
     "key_lesson": "G4_Partition_numbers_to_1000000",
-    "key_title": "Partition numbers to 1,000,000",
+    "key_title": "Break apart numbers to 1,000,000",
     "key_slug": "g4-partition-numbers-to-1000000",
     "ccss": [
      "4.NBT.A.2"
@@ -2775,12 +2775,12 @@
      "G1": {
       "slug": "g1-partition-numbers-to-100",
       "lesson": "G1_Partition_numbers_to_100",
-      "title": "Partition numbers to 100"
+      "title": "Break apart numbers to 100"
      },
      "G2": {
       "slug": "g2-partition-numbers-to-1000",
       "lesson": "G2_Partition_numbers_to_1000",
-      "title": "Partition numbers to 1,000"
+      "title": "Break apart numbers to 1,000"
      },
      "G3": null
     }
@@ -2826,7 +2826,7 @@
      "level": "WARN",
      "where": "G4.NBT.1 Part 1",
      "rule": "thin",
-     "msg": "Skill 2 (Partition numbers to 1,000,000): no G3 item of a G3 CCSS standard on its ladder, so G3 is skipped for it"
+     "msg": "Skill 2 (Break apart numbers to 1,000,000): no G3 item of a G3 CCSS standard on its ladder, so G3 is skipped for it"
     }
    ]
   },
@@ -2904,7 +2904,7 @@
     "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-part1-G1-2.png",
     "source_lesson": {
      "id": "G1_Partition_numbers_to_100",
-     "title": "Partition numbers to 100",
+     "title": "Break apart numbers to 100",
      "url": "/lessons/g1-partition-numbers-to-100/",
      "week": "W00",
      "problem": "You Do 7",
@@ -3019,8 +3019,8 @@
     ],
     "review": false,
     "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-    "prompt": "Partition 518.",
-    "form_prompt": "Partition 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
+    "prompt": "Break apart 518.",
+    "form_prompt": "Break apart 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
     "form": "rephrased",
     "kind": "text",
     "choices": [],
@@ -3032,8 +3032,8 @@
     "paper_answer": "518 = 500 + 10 + 8",
     "answer_full": "518 = 500 + 10 + 8",
     "points": 1,
-    "help": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Break apart 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Break apart 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "518 = ___ + ___ + ___",
     "scoring": "auto",
@@ -3041,7 +3041,7 @@
     "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-part1-G2-2.png",
     "source_lesson": {
      "id": "G2_Partition_numbers_to_1000",
-     "title": "Partition numbers to 1,000",
+     "title": "Break apart numbers to 1,000",
      "url": "/lessons/g2-partition-numbers-to-1000/",
      "week": "W00",
      "problem": "Exit ticket 1",

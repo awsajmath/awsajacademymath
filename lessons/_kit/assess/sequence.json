@@ -2982,7 +2982,7 @@
 "standard": [
 {
 "slug": "k-count-backwards-within-10",
-"name": "Count backwards within 10",
+"name": "Count backward within 10",
 "ccss": [
 "K.CC.A.1"
 ],
@@ -3024,7 +3024,7 @@
 },
 {
 "slug": "k-count-backwards-within-10",
-"name": "Count backwards within 10",
+"name": "Count backward within 10",
 "ccss": [
 "K.CC.A.1"
 ],
@@ -3136,7 +3136,7 @@
 "essential": [
 {
 "slug": "k-count-backwards-within-10",
-"name": "Count backwards within 10",
+"name": "Count backward within 10",
 "ccss": [
 "K.CC.A.1"
 ],
@@ -3805,7 +3805,7 @@
 },
 {
 "slug": "k-partition-into-tens-and-ones",
-"name": "Partition into tens and ones",
+"name": "Break apart into tens and ones",
 "ccss": [
 "K.NBT.A.1",
 "1.NBT.B.2"
@@ -3857,7 +3857,7 @@
 "standard": [
 {
 "slug": "k-partition-into-tens-and-ones",
-"name": "Partition into tens and ones",
+"name": "Break apart into tens and ones",
 "ccss": [
 "K.NBT.A.1",
 "1.NBT.B.2"
@@ -3882,7 +3882,7 @@
 "priority": [
 {
 "slug": "k-partition-into-tens-and-ones",
-"name": "Partition into tens and ones",
+"name": "Break apart into tens and ones",
 "ccss": [
 "K.NBT.A.1",
 "1.NBT.B.2"
@@ -4282,7 +4282,7 @@
 "standard": [
 {
 "slug": "k-describe-position-forwards-and-backwards",
-"name": "Describe position - forwards and backwards",
+"name": "Describe position - forward and backward",
 "ccss": [
 "K.G.A.1"
 ],
@@ -4321,7 +4321,7 @@
 "priority": [
 {
 "slug": "k-describe-position-forwards-and-backwards",
-"name": "Describe position - forwards and backwards",
+"name": "Describe position - forward and backward",
 "ccss": [
 "K.G.A.1"
 ],
@@ -4353,7 +4353,7 @@
 },
 {
 "slug": "k-describe-position-forwards-and-backwards",
-"name": "Describe position - forwards and backwards",
+"name": "Describe position - forward and backward",
 "ccss": [
 "K.G.A.1"
 ],
@@ -5445,7 +5445,7 @@
 },
 {
 "slug": "k-describe-position-forwards-and-backwards",
-"name": "Describe position - forwards and backwards",
+"name": "Describe position - forward and backward",
 "ccss": [
 "K.G.A.1"
 ],
@@ -5463,7 +5463,7 @@
 },
 {
 "slug": "k-describe-position-forwards-and-backwards",
-"name": "Describe position - forwards and backwards",
+"name": "Describe position - forward and backward",
 "ccss": [
 "K.G.A.1"
 ],
@@ -5917,7 +5917,7 @@
 },
 {
 "slug": "g1-partition-numbers-to-100",
-"name": "Partition numbers to 100",
+"name": "Break apart numbers to 100",
 "ccss": [
 "1.NBT.B.2"
 ],
@@ -5934,7 +5934,7 @@
 },
 {
 "slug": "g1-flexibly-partition-numbers-to-100",
-"name": "Flexibly partition numbers to 100",
+"name": "Break apart numbers to 100 in different ways",
 "ccss": [
 "1.NBT.B.2"
 ],
@@ -5969,7 +5969,7 @@
 },
 {
 "slug": "g1-partition-numbers-to-100",
-"name": "Partition numbers to 100",
+"name": "Break apart numbers to 100",
 "ccss": [
 "1.NBT.B.2"
 ],
@@ -6065,7 +6065,7 @@
 "priority": [
 {
 "slug": "g1-flexibly-partition-numbers-to-100",
-"name": "Flexibly partition numbers to 100",
+"name": "Break apart numbers to 100 in different ways",
 "ccss": [
 "1.NBT.B.2"
 ],
@@ -6430,7 +6430,7 @@
 "standard": [
 {
 "slug": "g1-partition-numbers-to-100",
-"name": "Partition numbers to 100",
+"name": "Break apart numbers to 100",
 "ccss": [
 "1.NBT.B.2"
 ],
@@ -7298,7 +7298,7 @@
 },
 {
 "slug": "g1-draw-pictograms-1-1",
-"name": "Draw pictograms (1-1)",
+"name": "Draw picture graphs (1-1)",
 "ccss": [
 "1.MD.C.4",
 "2.MD.D.10"
@@ -7307,7 +7307,7 @@
 },
 {
 "slug": "g1-interpret-pictograms-1-1",
-"name": "Interpret pictograms (1-1)",
+"name": "Interpret picture graphs (1-1)",
 "ccss": [
 "1.MD.C.4",
 "2.MD.D.10"
@@ -7335,7 +7335,7 @@
 },
 {
 "slug": "g1-draw-pictograms-1-1",
-"name": "Draw pictograms (1-1)",
+"name": "Draw picture graphs (1-1)",
 "ccss": [
 "1.MD.C.4",
 "2.MD.D.10"
@@ -7344,7 +7344,7 @@
 },
 {
 "slug": "g1-interpret-pictograms-1-1",
-"name": "Interpret pictograms (1-1)",
+"name": "Interpret picture graphs (1-1)",
 "ccss": [
 "1.MD.C.4",
 "2.MD.D.10"
@@ -7424,7 +7424,7 @@
 },
 {
 "slug": "g1-draw-pictograms-1-1",
-"name": "Draw pictograms (1-1)",
+"name": "Draw picture graphs (1-1)",
 "ccss": [
 "1.MD.C.4",
 "2.MD.D.10"
@@ -7433,7 +7433,7 @@
 },
 {
 "slug": "g1-interpret-pictograms-1-1",
-"name": "Interpret pictograms (1-1)",
+"name": "Interpret picture graphs (1-1)",
 "ccss": [
 "1.MD.C.4",
 "2.MD.D.10"
@@ -7971,7 +7971,7 @@
 },
 {
 "slug": "g1-flexibly-partition-numbers-to-100",
-"name": "Flexibly partition numbers to 100",
+"name": "Break apart numbers to 100 in different ways",
 "ccss": [
 "1.NBT.B.2"
 ],
@@ -8220,7 +8220,7 @@
 "priority": [
 {
 "slug": "g1-flexibly-partition-numbers-to-100",
-"name": "Flexibly partition numbers to 100",
+"name": "Break apart numbers to 100 in different ways",
 "ccss": [
 "1.NBT.B.2"
 ],
@@ -8548,7 +8548,7 @@
 },
 {
 "slug": "g1-partition-numbers-to-100",
-"name": "Partition numbers to 100",
+"name": "Break apart numbers to 100",
 "ccss": [
 "1.NBT.B.2"
 ],
@@ -8644,7 +8644,7 @@
 },
 {
 "slug": "g2-partition-numbers-to-100",
-"name": "Partition numbers to 100",
+"name": "Break apart numbers to 100",
 "ccss": [
 "2.NBT.A.1",
 "1.NBT.B.2"
@@ -8677,7 +8677,7 @@
 },
 {
 "slug": "g2-partition-numbers-to-100",
-"name": "Partition numbers to 100",
+"name": "Break apart numbers to 100",
 "ccss": [
 "2.NBT.A.1",
 "1.NBT.B.2"
@@ -8717,7 +8717,7 @@
 },
 {
 "slug": "g2-partition-numbers-to-1000",
-"name": "Partition numbers to 1,000",
+"name": "Break apart numbers to 1,000",
 "ccss": [
 "2.NBT.A.1",
 "2.NBT.A.3"
@@ -8726,7 +8726,7 @@
 },
 {
 "slug": "g2-flexible-partitioning-of-numbers-to-1000",
-"name": "Flexible partitioning of numbers to 1,000",
+"name": "Break apart numbers to 1,000 in different ways",
 "ccss": [
 "2.NBT.A.3"
 ],
@@ -8769,7 +8769,7 @@
 },
 {
 "slug": "g2-partition-numbers-to-1000",
-"name": "Partition numbers to 1,000",
+"name": "Break apart numbers to 1,000",
 "ccss": [
 "2.NBT.A.1",
 "2.NBT.A.3"
@@ -8786,7 +8786,7 @@
 },
 {
 "slug": "g2-flexible-partitioning-of-numbers-to-1000",
-"name": "Flexible partitioning of numbers to 1,000",
+"name": "Break apart numbers to 1,000 in different ways",
 "ccss": [
 "2.NBT.A.3"
 ],
@@ -8796,7 +8796,7 @@
 "essential": [
 {
 "slug": "g2-partition-numbers-to-100",
-"name": "Partition numbers to 100",
+"name": "Break apart numbers to 100",
 "ccss": [
 "2.NBT.A.1",
 "1.NBT.B.2"
@@ -8915,7 +8915,7 @@
 "essential": [
 {
 "slug": "g2-partition-numbers-to-1000",
-"name": "Partition numbers to 1,000",
+"name": "Break apart numbers to 1,000",
 "ccss": [
 "2.NBT.A.1",
 "2.NBT.A.3"
@@ -9466,7 +9466,7 @@
 },
 {
 "slug": "g2-partition-numbers-to-100",
-"name": "Partition numbers to 100",
+"name": "Break apart numbers to 100",
 "ccss": [
 "2.NBT.A.1",
 "1.NBT.B.2"
@@ -10473,7 +10473,7 @@
 },
 {
 "slug": "g1-interpret-pictograms-1-1",
-"name": "Interpret pictograms (1-1)",
+"name": "Interpret picture graphs (1-1)",
 "ccss": [
 "2.MD.D.10"
 ],
@@ -10521,7 +10521,7 @@
 "standard": [
 {
 "slug": "g1-interpret-pictograms-1-1",
-"name": "Interpret pictograms (1-1)",
+"name": "Interpret picture graphs (1-1)",
 "ccss": [
 "2.MD.D.10"
 ],
@@ -10529,7 +10529,7 @@
 },
 {
 "slug": "g1-draw-pictograms-1-1",
-"name": "Draw pictograms (1-1)",
+"name": "Draw picture graphs (1-1)",
 "ccss": [
 "2.MD.D.10"
 ],
@@ -10571,7 +10571,7 @@
 },
 {
 "slug": "g1-draw-pictograms-1-1",
-"name": "Draw pictograms (1-1)",
+"name": "Draw picture graphs (1-1)",
 "ccss": [
 "2.MD.D.10"
 ],
@@ -10662,7 +10662,7 @@
 "essential": [
 {
 "slug": "g1-interpret-pictograms-1-1",
-"name": "Interpret pictograms (1-1)",
+"name": "Interpret picture graphs (1-1)",
 "ccss": [
 "2.MD.D.10"
 ],
@@ -11276,7 +11276,7 @@
 },
 {
 "slug": "g2-partition-numbers-to-100",
-"name": "Partition numbers to 100",
+"name": "Break apart numbers to 100",
 "ccss": [
 "2.NBT.A.1",
 "1.NBT.B.2"
@@ -11328,7 +11328,7 @@
 },
 {
 "slug": "g2-flexible-partitioning-of-numbers-to-1000",
-"name": "Flexible partitioning of numbers to 1,000",
+"name": "Break apart numbers to 1,000 in different ways",
 "ccss": [
 "2.NBT.A.3"
 ],
@@ -11344,7 +11344,7 @@
 },
 {
 "slug": "g2-partition-numbers-to-1000",
-"name": "Partition numbers to 1,000",
+"name": "Break apart numbers to 1,000",
 "ccss": [
 "2.NBT.A.1",
 "2.NBT.A.3"
@@ -11388,7 +11388,7 @@
 },
 {
 "slug": "g2-flexible-partitioning-of-numbers-to-1000",
-"name": "Flexible partitioning of numbers to 1,000",
+"name": "Break apart numbers to 1,000 in different ways",
 "ccss": [
 "2.NBT.A.3"
 ],
@@ -11464,7 +11464,7 @@
 },
 {
 "slug": "g2-partition-numbers-to-1000",
-"name": "Partition numbers to 1,000",
+"name": "Break apart numbers to 1,000",
 "ccss": [
 "2.NBT.A.1",
 "2.NBT.A.3"
@@ -11586,7 +11586,7 @@
 },
 {
 "slug": "g1-draw-pictograms-1-1",
-"name": "Draw pictograms (1-1)",
+"name": "Draw picture graphs (1-1)",
 "ccss": [
 "2.MD.D.10"
 ],
@@ -11635,7 +11635,7 @@
 "standard": [
 {
 "slug": "g1-interpret-pictograms-1-1",
-"name": "Interpret pictograms (1-1)",
+"name": "Interpret picture graphs (1-1)",
 "ccss": [
 "2.MD.D.10"
 ],
@@ -11693,7 +11693,7 @@
 },
 {
 "slug": "g1-draw-pictograms-1-1",
-"name": "Draw pictograms (1-1)",
+"name": "Draw picture graphs (1-1)",
 "ccss": [
 "2.MD.D.10"
 ],
@@ -11751,7 +11751,7 @@
 "priority": [
 {
 "slug": "g1-interpret-pictograms-1-1",
-"name": "Interpret pictograms (1-1)",
+"name": "Interpret picture graphs (1-1)",
 "ccss": [
 "2.MD.D.10"
 ],
@@ -14264,7 +14264,7 @@
 "standard": [
 {
 "slug": "g2-draw-pictograms",
-"name": "Draw pictograms",
+"name": "Draw picture graphs",
 "ccss": [
 "3.MD.B.3"
 ],
@@ -14272,7 +14272,7 @@
 },
 {
 "slug": "g2-interpret-pictograms",
-"name": "Interpret pictograms",
+"name": "Interpret picture graphs",
 "ccss": [
 "3.MD.B.3"
 ],
@@ -15304,7 +15304,7 @@
 },
 {
 "slug": "g4-partition-numbers-to-1000000",
-"name": "Partition numbers to 1,000,000",
+"name": "Break apart numbers to 1,000,000",
 "ccss": [
 "4.NBT.A.2"
 ],
@@ -15429,7 +15429,7 @@
 "priority": [
 {
 "slug": "g4-partition-numbers-to-1000000",
-"name": "Partition numbers to 1,000,000",
+"name": "Break apart numbers to 1,000,000",
 "ccss": [
 "4.NBT.A.2"
 ],
@@ -15480,7 +15480,7 @@
 },
 {
 "slug": "g4-partition-numbers-to-1000000",
-"name": "Partition numbers to 1,000,000",
+"name": "Break apart numbers to 1,000,000",
 "ccss": [
 "4.NBT.A.2"
 ],
@@ -17555,7 +17555,7 @@
 },
 {
 "slug": "g4-read-and-interpret-timetables",
-"name": "Read and interpret timetables",
+"name": "Read and interpret schedules",
 "ccss": [
 "4.MD.A.2"
 ],
@@ -17596,7 +17596,7 @@
 },
 {
 "slug": "g4-read-and-interpret-timetables",
-"name": "Read and interpret timetables",
+"name": "Read and interpret schedules",
 "ccss": [
 "4.MD.A.2"
 ],
@@ -17797,7 +17797,7 @@
 },
 {
 "slug": "g4-convert-between-metric-and-imperial-units",
-"name": "Convert between metric and imperial units",
+"name": "Convert between metric and customary units",
 "ccss": [
 "4.MD.A.1"
 ],
@@ -17813,7 +17813,7 @@
 },
 {
 "slug": "g4-calculate-with-timetables",
-"name": "Calculate with timetables",
+"name": "Calculate with schedules",
 "ccss": [
 "4.MD.A.2"
 ],
@@ -17839,7 +17839,7 @@
 },
 {
 "slug": "g4-convert-between-metric-and-imperial-units",
-"name": "Convert between metric and imperial units",
+"name": "Convert between metric and customary units",
 "ccss": [
 "4.MD.A.1"
 ],
@@ -17918,7 +17918,7 @@
 },
 {
 "slug": "g4-calculate-with-timetables",
-"name": "Calculate with timetables",
+"name": "Calculate with schedules",
 "ccss": [
 "4.MD.A.2"
 ],
@@ -17945,7 +17945,7 @@
 },
 {
 "slug": "g4-read-and-interpret-timetables",
-"name": "Read and interpret timetables",
+"name": "Read and interpret schedules",
 "ccss": [
 "4.MD.A.2"
 ],
@@ -20352,7 +20352,7 @@
 },
 {
 "slug": "g5-volume-of-a-cuboid",
-"name": "Volume of a cuboid",
+"name": "Volume of a rectangular prism",
 "ccss": [
 "5.MD.C.5"
 ],
@@ -20378,7 +20378,7 @@
 },
 {
 "slug": "g5-volume-of-a-cuboid",
-"name": "Volume of a cuboid",
+"name": "Volume of a rectangular prism",
 "ccss": [
 "5.MD.C.5"
 ],
@@ -20421,7 +20421,7 @@
 },
 {
 "slug": "g5-volume-of-a-cuboid",
-"name": "Volume of a cuboid",
+"name": "Volume of a rectangular prism",
 "ccss": [
 "5.MD.C.5"
 ],
@@ -20533,7 +20533,7 @@
 },
 {
 "slug": "g5-volume-of-a-cuboid",
-"name": "Volume of a cuboid",
+"name": "Volume of a rectangular prism",
 "ccss": [
 "5.MD.C.5"
 ],
@@ -22100,7 +22100,7 @@
 },
 {
 "slug": "k-count-backwards-within-10",
-"title": "Count backwards within 10",
+"title": "Count backward within 10",
 "kind": "core",
 "critical": false,
 "short": true,
@@ -22353,7 +22353,7 @@
 },
 {
 "slug": "k-partition-into-tens-and-ones",
-"title": "Partition into tens and ones",
+"title": "Break apart into tens and ones",
 "kind": "core",
 "critical": false,
 "short": true,
@@ -22385,7 +22385,7 @@
 },
 {
 "slug": "g1-partition-numbers-to-100",
-"title": "Partition numbers to 100",
+"title": "Break apart numbers to 100",
 "kind": "core",
 "critical": true,
 "short": true,
@@ -22393,7 +22393,7 @@
 },
 {
 "slug": "g1-flexibly-partition-numbers-to-100",
-"title": "Flexibly partition numbers to 100",
+"title": "Break apart numbers to 100 in different ways",
 "kind": "core",
 "critical": false,
 "short": true,
@@ -22494,7 +22494,7 @@
 },
 {
 "slug": "g2-partition-numbers-to-100",
-"title": "Partition numbers to 100",
+"title": "Break apart numbers to 100",
 "kind": "core",
 "critical": false,
 "short": false,
@@ -22526,7 +22526,7 @@
 },
 {
 "slug": "g2-partition-numbers-to-1000",
-"title": "Partition numbers to 1,000",
+"title": "Break apart numbers to 1,000",
 "kind": "core",
 "critical": true,
 "short": true,
@@ -22542,7 +22542,7 @@
 },
 {
 "slug": "g2-flexible-partitioning-of-numbers-to-1000",
-"title": "Flexible partitioning of numbers to 1,000",
+"title": "Break apart numbers to 1,000 in different ways",
 "kind": "optional",
 "critical": false,
 "short": true,
@@ -22627,7 +22627,7 @@
 },
 {
 "slug": "g3-partition-numbers-to-1000",
-"title": "Partition numbers to 1,000",
+"title": "Break apart numbers to 1,000",
 "kind": "core",
 "critical": false,
 "short": true,
@@ -22712,7 +22712,7 @@
 },
 {
 "slug": "g4-partition-numbers-to-1000000",
-"title": "Partition numbers to 1,000,000",
+"title": "Break apart numbers to 1,000,000",
 "kind": "core",
 "critical": true,
 "short": true,
@@ -24913,7 +24913,7 @@
 },
 {
 "slug": "g3-partition-decimals",
-"title": "Partition decimals",
+"title": "Break apart decimals",
 "kind": "optional",
 "critical": false,
 "short": false,
@@ -24921,7 +24921,7 @@
 },
 {
 "slug": "g3-flexibly-partition-decimals",
-"title": "Flexibly partition decimals",
+"title": "Break apart decimals in different ways",
 "kind": "optional",
 "critical": false,
 "short": false,
@@ -26879,7 +26879,7 @@
 },
 {
 "slug": "g4-convert-between-metric-and-imperial-units",
-"title": "Convert between metric and imperial units",
+"title": "Convert between metric and customary units",
 "kind": "optional",
 "critical": false,
 "short": false,
@@ -26887,7 +26887,7 @@
 },
 {
 "slug": "g4-calculate-with-timetables",
-"title": "Calculate with timetables",
+"title": "Calculate with schedules",
 "kind": "core",
 "critical": false,
 "short": false,
@@ -26988,7 +26988,7 @@
 },
 {
 "slug": "g5-volume-of-a-cuboid",
-"title": "Volume of a cuboid",
+"title": "Volume of a rectangular prism",
 "kind": "core",
 "critical": true,
 "short": true,
@@ -27380,7 +27380,7 @@
 },
 {
 "slug": "k-describe-position-forwards-and-backwards",
-"title": "Describe position - forwards and backwards",
+"title": "Describe position - forward and backward",
 "kind": "core",
 "critical": false,
 "short": true,
@@ -27898,7 +27898,7 @@
 },
 {
 "slug": "g1-draw-pictograms-1-1",
-"title": "Draw pictograms (1-1)",
+"title": "Draw picture graphs (1-1)",
 "kind": "core",
 "critical": true,
 "short": true,
@@ -27906,7 +27906,7 @@
 },
 {
 "slug": "g1-interpret-pictograms-1-1",
-"title": "Interpret pictograms (1-1)",
+"title": "Interpret picture graphs (1-1)",
 "kind": "core",
 "critical": true,
 "short": true,
@@ -27919,7 +27919,7 @@
 "steps": [
 {
 "slug": "g2-draw-pictograms",
-"title": "Draw pictograms",
+"title": "Draw picture graphs",
 "kind": "optional",
 "critical": false,
 "short": false,
@@ -27956,7 +27956,7 @@
 "steps": [
 {
 "slug": "g2-interpret-pictograms",
-"title": "Interpret pictograms",
+"title": "Interpret picture graphs",
 "kind": "core",
 "critical": true,
 "short": true,
@@ -28017,7 +28017,7 @@
 },
 {
 "slug": "g4-read-and-interpret-timetables",
-"title": "Read and interpret timetables",
+"title": "Read and interpret schedules",
 "kind": "core",
 "critical": true,
 "short": true,

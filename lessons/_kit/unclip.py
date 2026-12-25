@@ -132,7 +132,7 @@ def _style(el, k, inh):
 
 # advance widths (em) of the Andika regular / bold glyphs the lessons use (fonts/andika-latin-*.woff, read with
 # fontTools, pictures2 Nov 2026). The old guess (0.5 em a digit, 0.32 for "1") was short: "1,000 mL" came out
-# 3.7 em for 4.4 em of ink, so labels on jugs and scales were still cut at the left edge.
+# 3.7 em for 4.4 em of ink, so labels on pitchers and scales were still cut at the left edge.
 _CH = ' !"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~×÷−–—°£€¢½¼¾·’“”‘é'
 _AW4 = dict(zip(_CH, (int(v) / 1000 for v in '''269 373 500 586 586 745 597 295 388 388 502 586 317 420 312 488 586 586 586 586 586
 586 586 586 586 586 312 317 586 586 586 513 831 681 627 662 701 566 562 693 720 476 471 640 527 876 732 713 583 720 637 574 618

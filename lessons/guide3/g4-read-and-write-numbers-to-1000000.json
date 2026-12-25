@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the value of the first 2 in 214,254?",
    "look_for": {
     "right": "5: three hundred eighty-four · 6: 200,000 · 7: 4,010",

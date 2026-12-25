@@ -98,13 +98,13 @@
   "goal": "We find: how many sides a hexagon has.",
   "steps": [
    "Put a finger on one side. Mark it.",
-   "Tick each side once: 1, 2, 3, 4, 5, 6.",
+   "Check off each side once: 1, 2, 3, 4, 5, 6.",
    "Stop when you get back to the mark.",
    "So a hexagon has 6 sides."
   ],
   "why": "A hexagon is a shape with 6 straight sides.",
   "say": [
-   "I tick each side.",
+   "I check off each side.",
    "A hexagon has 6 sides."
   ],
   "answer": "A hexagon has 6 sides."
@@ -525,5 +525,39 @@
    "20 + 6 = 26."
   ],
   "answer": "The total of 12, 8 and 6 is 26."
+ },
+ "youdo-8": {
+  "goal": "We find: the name of the shape.",
+  "steps": [
+   "Start at the top. Number the sides: 1, 2, 3.",
+   "Go on around the shape: 4, 5.",
+   "Look at the table. The number of sides tells the name.",
+   "So 5 straight sides: it is a pentagon."
+  ],
+  "why": "It has 5 straight sides. The sides are not equal, but it is still a pentagon.",
+  "say": [
+   "I count the sides.",
+   "5 straight sides.",
+   "It is a pentagon."
+  ],
+  "answer": "It is a pentagon.",
+  "pic": {"first": true, "make": [["Make this shape on a geoboard with a rubber band.", {"k": "own", "crop": [0, 0, 164, 136], "marks": [["dot", 62, 18, "g"], ["dot", 146, 34, "g"], ["dot", 126, 114, "g"], ["dot", 38, 118, "g"], ["dot", 18, 62, "g"], ["path", "M62 18L146 34L126 114L38 118L18 62Z", "g"]]}], ["Put a counter on one side. Go around. One counter on each side.", {"k": "own", "crop": [0, 0, 164, 136], "marks": [["dot", 104.0, 26.0, "r"], ["dot", 136.0, 74.0, "r"], ["dot", 82.0, 116.0, "r"]]}], ["Keep going to the start. Then count the counters.", {"k": "own", "crop": [0, 0, 164, 136], "marks": [["dot", 104.0, 26.0, "r"], ["dot", 136.0, 74.0, "r"], ["dot", 82.0, 116.0, "r"], ["dot", 28.0, 90.0, "r"], ["dot", 40.0, 40.0, "r"], ["t", 82, 70, "?", "r", 24]]}]], "see": [["Look at the shape. All its sides are straight.", {"k": "own", "crop": [0, 0, 164, 136]}], ["Start at the top. Number each side.", {"k": "own", "crop": [0, 0, 164, 136], "marks": [["t", 96.2, 39.0, "1", "r", 22], ["t", 118.6, 72.6, "2", "r", 22]]}], ["Go on around the shape.", {"k": "own", "crop": [0, 0, 164, 136], "marks": [["t", 96.2, 39.0, "1", "r", 22], ["t", 118.6, 72.6, "2", "r", 22], ["t", 80.8, 102.0, "3", "r", 22], ["t", 43.0, 83.8, "4", "r", 22], ["t", 51.4, 48.8, "?", "r", 22]]}], ["So count all the sides. Find the number in the table. Write the name.", [{"k": "own", "crop": [0, 0, 164, 136], "marks": [["t", 96.2, 39.0, "1", "r", 22], ["t", 118.6, 72.6, "2", "r", 22], ["t", 80.8, 102.0, "3", "r", 22], ["t", 43.0, 83.8, "4", "r", 22]], "h": 165}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["4", "quadrilateral"], ["5", "pentagon"], ["6", "hexagon"]]}]]], "write": [{"k": "own", "crop": [0, 0, 164, 136], "marks": [["t", 96.2, 39.0, "1", "r", 22], ["t", 118.6, 72.6, "2", "r", 22], ["t", 80.8, 102.0, "3", "r", 22]]}, {"k": "own", "crop": [0, 0, 164, 136], "marks": [["t", 96.2, 39.0, "1", "r", 22], ["t", 118.6, 72.6, "2", "r", 22], ["t", 80.8, 102.0, "3", "r", 22], ["t", 43.0, 83.8, "4", "r", 22], ["t", 51.4, 48.8, "5", "r", 22]]}, [{"k": "own", "crop": [0, 0, 164, 136], "marks": [["t", 96.2, 39.0, "1", "r", 22], ["t", 118.6, 72.6, "2", "r", 22], ["t", 80.8, 102.0, "3", "r", 22], ["t", 43.0, 83.8, "4", "r", 22], ["t", 51.4, 48.8, "5", "r", 22]], "h": 165}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["4", "quadrilateral"], ["5", "pentagon"], ["6", "hexagon"]], "hc": [0]}], [{"k": "own", "crop": [0, 0, 164, 136], "marks": [["t", 96.2, 39.0, "1", "r", 22], ["t", 118.6, 72.6, "2", "r", 22], ["t", 80.8, 102.0, "3", "r", 22], ["t", 43.0, 83.8, "4", "r", 22], ["t", 51.4, 48.8, "5", "r", 22]], "h": 165}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["4", "quadrilateral"], ["5", "pentagon"], ["6", "hexagon"]], "hc": [0]}]]},
+  "ask": "Count the sides. Write the name. // It is a [pentagon]"
+ },
+ "youdo-9": {
+  "goal": "We find: the perimeter of the triangle.",
+  "steps": [
+   "It is regular, so all 3 sides are 7 cm.",
+   "3 sides of 7 cm: 3 × 7.",
+   "Count in 7s, 3 jumps: 7, 14, 21.",
+   "So 3 × 7 = 21. The perimeter is 21 cm."
+  ],
+  "why": "All 3 sides are the same length. 3 sides of 7 is 3 × 7.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 7s, 3 jumps.",
+   "The perimeter is 21 cm."
+  ],
+  "answer": "The perimeter is 21 cm."
  }
 }

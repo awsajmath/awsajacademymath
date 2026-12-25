@@ -18,7 +18,7 @@
   {"n": 16, "say": "Each 3 is one row of the array.", "ask": "How many rows of 3 do you draw?", "look_for": {"right": "5 rows of 3. 5 × 3 = 15", "mistake": "Draws 3 rows of 3: uses the 3, not five 3s."}},
   {"n": 17, "say": "Look at the middle of Asma's array.", "ask": "What is 4 × 5?", "look_for": {"right": "The middle is empty, so it is not an array. 4 × 5 = 20", "mistake": "Circles The rows are equal: does not see the empty middle."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "What is Asma's mistake in problem 4?", "look_for": {"right": "1: 4 × 6 = 24 · 2: 4 × 3 = 12 · 3: 5 × 3 = 15 · 4: Not an array. 4 × 5 = 20", "mistake": "4: circles The rows are equal: does not see the empty middle."}},
-  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What two facts match 4 rows of 10?", "look_for": {"right": "4 × 10 = 40 and 10 × 4 = 40", "mistake": "Writes 4 × 10 twice."}},
+  {"n": 19, "say": "Work alone, then check how you feel.", "ask": "What two facts match 4 rows of 10?", "look_for": {"right": "4 × 10 = 40 and 10 × 4 = 40", "mistake": "Writes 4 × 10 twice."}},
   {"n": 20, "say": "Count each row to check for 3 rows of 7.", "ask": "What mistake has Hamad made?", "look_for": {"right": "The rows are not equal. 3 × 7 = 21", "mistake": "Circles Hamad missed some dots: does not see the last row has 6."}},
   {"n": 21, "say": "Read the rows, then read the columns.", "ask": "What two facts match the array?", "look_for": {"right": "2 × 4 = 8 and 4 × 2 = 8", "mistake": "Writes 2 × 4 = 6: adds the numbers."}},
   {"n": 22, "say": "Draw 3 rows with 10 in each row.", "ask": "What two facts match the array?", "look_for": {"right": "3 × 10 = 30 and 10 × 3 = 30", "mistake": "Writes 10 × 3 = 13: adds."}},

@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is 34 hundredths as a decimal?",
    "look_for": {
     "right": "5: 0.1 · 6: 0.34 · 7: 0.01",

@@ -29,7 +29,7 @@
    "g3": {
     "ask": "What is 9 × 10?",
     "right": "1: 90 · 2: 60 years old",
-    "mistake": "Writes 16 for Gran, adding."
+    "mistake": "Writes 16 for Grandma, adding."
    },
    "keep": [
     {

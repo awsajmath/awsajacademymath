@@ -36,7 +36,7 @@
   "steps": [
    "Count the square sides on each side: 3, 2, 2, 2, 5, 4.",
    "Count the sides as you go around. Write how many.",
-   "Tick each side as you add it: 3 + 2 = 5. 5 + 2 = 7.",
+   "Check off each side as you add it: 3 + 2 = 5. 5 + 2 = 7.",
    "Keep going: 7 + 2 = 9. 9 + 5 = 14.",
    "So 14 + 4 = 18. The shape has 6 sides. The perimeter is 18 cm."
   ],
@@ -86,7 +86,7 @@
   "goal": "We find: the perimeter of the shape.",
   "steps": [
    "Count the square sides on each side: 2, 2, 2, 2, 4, 4.",
-   "Tick each side as you add it: 2 + 2 = 4. 4 + 2 = 6.",
+   "Check off each side as you add it: 2 + 2 = 4. 4 + 2 = 6.",
    "Keep going: 6 + 2 = 8. 8 + 4 = 12.",
    "So 12 + 4 = 16. The perimeter is 16 cm."
   ],
@@ -134,7 +134,7 @@
   "goal": "We find: the perimeter of the shape.",
   "steps": [
    "Count the square sides on each side: 3, 1, 1, 2, 4, 3.",
-   "Tick each side as you add it: 3 + 1 = 4. 4 + 1 = 5.",
+   "Check off each side as you add it: 3 + 1 = 4. 4 + 1 = 5.",
    "Keep going: 5 + 2 = 7. 7 + 4 = 11.",
    "So 11 + 3 = 14. The perimeter is 14 cm."
   ],

@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is 480 ÷ 4?",
    "look_for": {
     "right": "5: 120 · 6: 282 · 7: 10",
@@ -97,7 +97,7 @@
    "ask": "What is 4,862 ÷ 2?",
    "look_for": {
     "right": "2,431",
-    "mistake": "Starts with the ones and writes the digits backwards."
+    "mistake": "Starts with the ones and writes the digits backward."
    }
   },
   {

@@ -207,7 +207,7 @@ def fit(q, g):
     if not svgs and len(re.findall(r'[A-Za-z]{2,}', t)) < 2 and not is_calc(q):
         return False, 'no instruction to read', 0
     answerable = 'class="box' in q or 'class="ch"' in q or 'class="pick"' in q or (svgs and svg_info(svgs[0])[3]) or \
-        re.match(r'(circle|color|colour|tick|match|ring)\b', t, re.I)
+        re.match(r'(circle|color|colour|check|match|ring)\b', t, re.I)
     if not answerable: return False, 'no place to answer', 0
     return True, '', ph
 

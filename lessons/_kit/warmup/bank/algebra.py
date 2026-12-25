@@ -27,7 +27,7 @@ SKILLS = {
     'rule': 'follow a rule (add, subtract, multiply) to find a term of a number pattern',
     'brackets': 'work out an expression with ( ), [ ] and { } from the inside out',
     'orderops': 'order of operations: × and ÷ before + and −',
-    'writeexpr': 'match words to a numerical expression; compare an expression with brackets',
+    'writeexpr': 'match words to a numerical expression; compare an expression with parentheses',
     'pairs': 'pairs of values for a + b = n or a × b = n',
     'formeq': 'pick the equation for a bar model, cubes and counters, or a think-of-a-number story',
     'formexpr': 'pick the expression for a story or for cubes and counters; simplify',
@@ -90,8 +90,8 @@ def n_(v):
 def spoken(s):
     s = re.sub(r'(\d)([a-z])\b', r'\1 \2', s)
     for a, b in (('×', ' times '), ('÷', ' divided by '), ('+', ' plus '), ('−', ' minus '), ('=', ' equals '),
-                 ('?', ' what '), (' : ', ' to '), ('(', ' bracket '), (')', ' close bracket '), ('[', ' bracket '),
-                 (']', ' close bracket '), ('{', ' brace '), ('}', ' close brace ')):
+                 ('?', ' what '), (' : ', ' to '), ('(', ' bracket '), (')', ' close parenthesis '), ('[', ' bracket '),
+                 (']', ' close parenthesis '), ('{', ' brace '), ('}', ' close brace ')):
         s = s.replace(a, b)
     return re.sub(r'\s+', ' ', s).strip()
 
@@ -207,8 +207,8 @@ def g_brackets(grade, level, rng):
         a, b, c = rng.randint(2, 6), rng.randint(1, 5), rng.randint(2, 4)
         e = f'({a} + {b}) × {c}'
         v1 = a + b; v = v1 * c
-        st = [('Brackets first.', f'{a} + {b} = {v1}'), ('Then multiply.', f'{v1} × {c} = {v}'), (f'The answer is {v}.', str(v))]
-        mis = f'{a + b * c}: multiplied first and did not use the brackets.'
+        st = [('Parentheses first.', f'{a} + {b} = {v1}'), ('Then multiply.', f'{v1} × {c} = {v}'), (f'The answer is {v}.', str(v))]
+        mis = f'{a + b * c}: multiplied first and did not use the parentheses.'
     else:
         t = rng.choice(['sq', 'sq', 'brace'])
         if t == 'sq':
@@ -234,7 +234,7 @@ def g_brackets(grade, level, rng):
     return mk('brackets', grade, level, f'{e} =', dig(v), calc=dict(expr=e), steps=st, mistakes=mis,
               say='Start with the inside ( ). Then [ ]. Then { }. Rewrite the line after each step.',
               stuck='Cover everything but the ( ) with your hand. Work that out first.',
-              ell='Point to each pair of brackets: "this first".', tier2='Write the value of each layer above it.')
+              ell='Point to each pair of parentheses: "this first".', tier2='Write the value of each layer above it.')
 
 
 def g_orderops(grade, level, rng):
@@ -280,7 +280,7 @@ def g_writeexpr(grade, level, rng):
         v = (a + b) * m
         return mk('writeexpr', grade, level, f'Add {a} and {b}, then multiply by {m}.', dig(v),
                   P.groups_sum(m, a, b), calc=dict(form='addmul_v', a=a, b=b, m=m),
-                  steps=[(f'Add {a} and {b} first: brackets.', f'({a} + {b}) = {a + b}'), (f'Then multiply by {m}.', f'{m} × {a + b} = {v}'),
+                  steps=[(f'Add {a} and {b} first: parentheses.', f'({a} + {b}) = {a + b}'), (f'Then multiply by {m}.', f'{m} × {a + b} = {v}'),
                          (f'{m} × ({a} + {b}) = {v}.', str(v))],
                   mistakes=f'{a + b * m}: multiplied only the {b}. {a * m + b}: multiplied only the {a}.',
                   say=f'{m} groups. Each group has {a} red and {b} blue.', stuck='Circle one group. Count it. Then count the groups.',
@@ -293,7 +293,7 @@ def g_writeexpr(grade, level, rng):
                   steps=[(f'Both have ({x:,} + {y}).', f'{x:,} + {y}'), (f'The first one is that, {m} times.', f'{m} × ( )'),
                          (f'It is {m} times as large.', str(m))],
                   mistakes='A very big number: worked it out instead of looking at the expression.',
-                  say='Do not work it out. What is the same? What is different?', stuck='Put a hand over the brackets: "this part". How many of them?',
+                  say='Do not work it out. What is the same? What is different?', stuck='Put a hand over the parentheses: "this part". How many of them?',
                   ell='Say "times as large" together.', tier2='Use small numbers: 2 × (3 + 1) and 3 + 1.')
     a, b = rng.randint(4, 20), rng.randint(2, 15)
     m = rng.randint(2, 9)
@@ -308,11 +308,11 @@ def g_writeexpr(grade, level, rng):
         wrong = [f'{m} × ({b} − {a})', f'{m} × {a} − {b}', f'{a} − {b} × {m}']
     a_ = choice(rng, right, wrong[:2])
     return mk('writeexpr', grade, level, f'Which expression means: {words}?', a_, calc=dict(form=t, a=a, b=b, m=m, opts=a_['options']),
-              steps=[('Find the first step in the words.', words.split(',')[0]), ('Put it in brackets.', right.split(' × ')[1]),
+              steps=[('Find the first step in the words.', words.split(',')[0]), ('Put it in parentheses.', right.split(' × ')[1]),
                      (f'Then multiply by {m}.', right), (f'The answer is {right}.', right)],
-              mistakes=f'No brackets: the × happens first. {"The numbers in the wrong order: subtract " + str(b) + " from " + str(a) + " is " + str(a) + " − " + str(b) + "." if t == "submul" else ""}'.strip(),
-              say='What do we do first? That part goes in brackets.', stuck='Underline "then". The part before it goes in brackets.',
-              ell='Read the words with the student, one part at a time.', tier2='Use the Support paper: the groups show the brackets.')
+              mistakes=f'No parentheses: the × happens first. {"The numbers in the wrong order: subtract " + str(b) + " from " + str(a) + " is " + str(a) + " − " + str(b) + "." if t == "submul" else ""}'.strip(),
+              say='What do we do first? That part goes in parentheses.', stuck='Underline "then". The part before it goes in parentheses.',
+              ell='Read the words with the student, one part at a time.', tier2='Use the Support paper: the groups show the parentheses.')
 
 
 def g_pairs(grade, level, rng):
@@ -1066,8 +1066,8 @@ def r_expressions(grade, level, rng):
     e = f'({a} + {b}) × {c}'
     v = (a + b) * c
     return mk('expressions', grade, level, f'{e} =', dig(v), calc=dict(expr=e),
-              steps=[('Brackets first.', f'{a} + {b} = {a + b}'), ('Then multiply.', f'{a + b} × {c} = {v}'), (f'The answer is {v}.', str(v))],
-              mistakes=f'{a + b * c}: did not do the brackets first.', say='Brackets first.', stuck='Cover everything but the brackets.')
+              steps=[('Parentheses first.', f'{a} + {b} = {a + b}'), ('Then multiply.', f'{a + b} × {c} = {v}'), (f'The answer is {v}.', str(v))],
+              mistakes=f'{a + b * c}: did not do the parentheses first.', say='Parentheses first.', stuck='Cover everything but the parentheses.')
 
 
 RGEN = {'patterns': r_patterns, 'missing': r_missing, 'sequences': r_sequences, 'expressions': r_expressions}

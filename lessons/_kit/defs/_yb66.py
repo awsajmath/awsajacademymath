@@ -1,9 +1,9 @@
 """Shared helpers for year batch yb66 (G2 W33: divide a 2-digit number by a 1-digit number - no exchange, flexible
-partitioning, with remainders; add and subtract capacity and volume; G4 W33: cube numbers, multiply a 4-digit number
+breaking apart, with remainders; add and subtract capacity and volume; G4 W33: cube numbers, multiply a 4-digit number
 by a 2-digit number, round to the nearest whole number, round to 1 decimal place, understand negative numbers;
 G5 W33: form equations). Not a lesson (the leading underscore keeps it from auto-loading).
 Re-exports the yb65 / yb58 note and sheet helpers, the yb08 sharing pictures (Tens | Ones chart with one row per group,
-part-whole division) and the yb47 measuring jug, and adds big, plain pictures: equal groups with the remainder left
+part-whole division) and the yb47 measuring pitcher, and adds big, plain pictures: equal groups with the remainder left
 outside, number-line jumps, a general number line (decimals and negative numbers written with a true minus sign),
 a thermometer below zero, a solid cube built from small cubes, a flat square of squares, long multiplication laid out
 in place value columns, and cubes-and-counters for letters (1 cube = x). Every picture uses svg._svg."""
@@ -337,7 +337,7 @@ def ebar(parts, whole, unit=None, h=92, fs=46, w=480, fills=("#cfe6fa", "#ffe3a3
 
 
 def jugw(value, maxv=1000, n=10, labels=None, fs=30, h=280, w=140, pad=40, name=None):
-    """the yb47 measuring jug in mL with room on the left so "1,000 mL" never crosses the edge; name: a letter under it."""
+    """the yb47 measuring pitcher in mL with room on the left so "1,000 mL" never crosses the edge; name: a letter under it."""
     s = jug(value, maxv=maxv, n=n, labels=labels, fs=fs, h=h, w=w)
     w_, h_ = _wh(s)
     body = s[s.index('>') + 1:s.rindex('</svg>')]

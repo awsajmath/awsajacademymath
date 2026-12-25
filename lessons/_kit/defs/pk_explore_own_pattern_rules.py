@@ -273,7 +273,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Say one number for each finger.", "The last number is how many: 4."],
           point="The last number we say tells how many fingers: 4.", ell="Frame: “There are 4 fingers.”", tier2="Children hold up the same fingers and count them.",
           watch="Counting the thumb that is down. Response: “Count only the fingers that are up.”", tools=[{"k": "fingers", "n": 4}],
-          support=_S(["Hold up 4 fingers.", "Touch each one as you count: 1, 2, 3, 4."], ["Draw 4 lines for the fingers.", "Tick each line as you count."],
+          support=_S(["Hold up 4 fingers.", "Touch each one as you count: 1, 2, 3, 4."], ["Draw 4 lines for the fingers.", "Check off each line as you count."],
                      "“The last number tells how many: 4.”", [{"k": "fingers", "n": 4, "hide": True}, {"k": "counters", "n": 4, "color": "red"}])),
     _gd26(intro="In this box we find the full cup.", steps=["Look at the water in each cup.", "Find the cup with water to the top.", "Circle it."],
           point="Full means the water is at the top.", ell="Frame: “This cup is full.” Hand flat at the top: full.", tier2="Fill a real cup to the top.",

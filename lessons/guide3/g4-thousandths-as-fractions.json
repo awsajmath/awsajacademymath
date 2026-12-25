@@ -3,7 +3,7 @@
  "slides": [
   {
    "n": 1,
-   "say": "Today we read, write and partition thousandths as fractions.",
+   "say": "Today we read, write and break apart thousandths as fractions.",
    "ask": "How many thousandths make 1 whole?",
    "look_for": {
     "right": "1,000 thousandths.",
@@ -30,7 +30,7 @@
   },
   {
    "n": 4,
-   "say": "Look at our path: today we read, write and partition thousandths as fractions.",
+   "say": "Look at our path: today we read, write and break apart thousandths as fractions.",
    "ask": "What did we learn last lesson?",
    "look_for": {
     "right": "We learned to write halves, fourths (quarters) and fifths as decimals.",
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What do 10 hundredths make?",
    "look_for": {
     "right": "5: 1 tenth · 6: 3/10 · 7: 10/100",
@@ -85,7 +85,7 @@
   {
    "n": 10,
    "say": "Look at which column each counter is in.",
-   "ask": "How do we partition 143/1000?",
+   "ask": "How do we break apart 143/1000?",
    "look_for": {
     "right": "1/10 + 4/100 + 3/1000",
     "mistake": "Writes 143 tenths."
@@ -103,7 +103,7 @@
   {
    "n": 12,
    "say": "The 0 holds the hundredths.",
-   "ask": "What is the fraction, partitioned?",
+   "ask": "What is the fraction, broken apart?",
    "look_for": {
     "right": "206/1000 = 2/10 + 0/100 + 6/1000",
     "mistake": "Writes 26 thousandths: forgets the 0."
@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "Work alone and show me what you learned today.",
-   "ask": "How do we partition 243/1000?",
+   "ask": "How do we break apart 243/1000?",
    "look_for": {
     "right": "2/10 + 4/100 + 3/1000",
     "mistake": "Writes 243 tenths or puts digits in the wrong parts."
@@ -184,7 +184,7 @@
   {
    "n": 21,
    "say": "Count the counters in each column.",
-   "ask": "What is the fraction, partitioned?",
+   "ask": "What is the fraction, broken apart?",
    "look_for": {
     "right": "352/1000 = 3/10 + 5/100 + 2/1000",
     "mistake": "Writes 352 tenths."

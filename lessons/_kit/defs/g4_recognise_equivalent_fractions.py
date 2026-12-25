@@ -118,7 +118,7 @@ def _op(cx, cy, op, fs=30):
 
 def arrows(a, b, top, bot, mark=None, fs=44, ask=True):
     """Two fractions a = (n, d), b = (n, d) with '=' between, an arrow over the numerators labeled top and an arrow
-    under the denominators labeled bot. top / bot = ('×', 4), ('÷', None) ... mark = 'yes' / 'no' adds a tick or cross."""
+    under the denominators labeled bot. top / bot = ('×', 4), ('÷', None) ... mark = 'yes' / 'no' adds a check or X."""
     x1, x2, cy = 80, 250, 118
     body = ""
     ty, by = cy - fs - 12, cy + fs + 16

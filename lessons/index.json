@@ -538,7 +538,7 @@
   {
    "id": "G1_Draw_pictograms_1_1",
    "grade": "G1",
-   "title": "Draw pictograms (1-1)",
+   "title": "Draw picture graphs (1-1)",
    "path": "lessons/g1-draw-pictograms-1-1/",
    "sheet": "lessons/g1-draw-pictograms-1-1/sheet.pdf",
    "extra": "lessons/g1-draw-pictograms-1-1/extra.pdf",
@@ -549,7 +549,7 @@
   {
    "id": "G1_Draw_pictograms_2_5_and_10",
    "grade": "G1",
-   "title": "Draw pictograms (2, 5 and 10)",
+   "title": "Draw picture graphs (2, 5 and 10)",
    "path": "lessons/g1-draw-pictograms-2-5-and-10/",
    "sheet": "lessons/g1-draw-pictograms-2-5-and-10/sheet.pdf",
    "extra": "lessons/g1-draw-pictograms-2-5-and-10/extra.pdf",
@@ -662,7 +662,7 @@
   {
    "id": "G1_Flexibly_partition_numbers_to_100",
    "grade": "G1",
-   "title": "Flexibly partition numbers to 100",
+   "title": "Break apart numbers to 100 in different ways",
    "path": "lessons/g1-flexibly-partition-numbers-to-100/",
    "sheet": "lessons/g1-flexibly-partition-numbers-to-100/sheet.pdf",
    "extra": "lessons/g1-flexibly-partition-numbers-to-100/extra.pdf",
@@ -720,7 +720,7 @@
   {
    "id": "G1_Interpret_pictograms_1_1",
    "grade": "G1",
-   "title": "Interpret pictograms (1-1)",
+   "title": "Interpret picture graphs (1-1)",
    "path": "lessons/g1-interpret-pictograms-1-1/",
    "sheet": "lessons/g1-interpret-pictograms-1-1/sheet.pdf",
    "extra": "lessons/g1-interpret-pictograms-1-1/extra.pdf",
@@ -731,7 +731,7 @@
   {
    "id": "G1_Interpret_pictograms_2_5_and_10",
    "grade": "G1",
-   "title": "Interpret pictograms (2, 5 and 10)",
+   "title": "Interpret picture graphs (2, 5 and 10)",
    "path": "lessons/g1-interpret-pictograms-2-5-and-10/",
    "sheet": "lessons/g1-interpret-pictograms-2-5-and-10/sheet.pdf",
    "extra": "lessons/g1-interpret-pictograms-2-5-and-10/extra.pdf",
@@ -1054,7 +1054,7 @@
   {
    "id": "G1_Partition_numbers_to_100",
    "grade": "G1",
-   "title": "Partition numbers to 100",
+   "title": "Break apart numbers to 100",
    "path": "lessons/g1-partition-numbers-to-100/",
    "sheet": "lessons/g1-partition-numbers-to-100/sheet.pdf",
    "extra": "lessons/g1-partition-numbers-to-100/extra.pdf",
@@ -1829,7 +1829,7 @@
   {
    "id": "G2_Divide_2digit_by_1digit_flexible_partitioning",
    "grade": "G2",
-   "title": "Divide a 2-digit number by a 1-digit number - flexible partitioning",
+   "title": "Divide a 2-digit number by a 1-digit number - breaking apart in different ways",
    "path": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning/",
    "sheet": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning/sheet.pdf",
    "extra": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning/extra.pdf",
@@ -1922,7 +1922,7 @@
   {
    "id": "G2_Draw_pictograms",
    "grade": "G2",
-   "title": "Draw pictograms",
+   "title": "Draw picture graphs",
    "path": "lessons/g2-draw-pictograms/",
    "sheet": "lessons/g2-draw-pictograms/sheet.pdf",
    "extra": "lessons/g2-draw-pictograms/extra.pdf",
@@ -2060,7 +2060,7 @@
   {
    "id": "G2_Flexible_partitioning_of_numbers_to_1000",
    "grade": "G2",
-   "title": "Flexible partitioning of numbers to 1,000",
+   "title": "Break apart numbers to 1,000 in different ways",
    "path": "lessons/g2-flexible-partitioning-of-numbers-to-1000/",
    "sheet": "lessons/g2-flexible-partitioning-of-numbers-to-1000/sheet.pdf",
    "extra": "lessons/g2-flexible-partitioning-of-numbers-to-1000/extra.pdf",
@@ -2176,7 +2176,7 @@
   {
    "id": "G2_Interpret_pictograms",
    "grade": "G2",
-   "title": "Interpret pictograms",
+   "title": "Interpret picture graphs",
    "path": "lessons/g2-interpret-pictograms/",
    "sheet": "lessons/g2-interpret-pictograms/sheet.pdf",
    "extra": "lessons/g2-interpret-pictograms/extra.pdf",
@@ -2568,7 +2568,7 @@
   {
    "id": "G2_Partition_numbers_to_1000",
    "grade": "G2",
-   "title": "Partition numbers to 1,000",
+   "title": "Break apart numbers to 1,000",
    "path": "lessons/g2-partition-numbers-to-1000/",
    "sheet": "lessons/g2-partition-numbers-to-1000/sheet.pdf",
    "extra": "lessons/g2-partition-numbers-to-1000/extra.pdf",
@@ -2579,7 +2579,7 @@
   {
    "id": "G2_Partition_numbers_to_100",
    "grade": "G2",
-   "title": "Partition numbers to 100",
+   "title": "Break apart numbers to 100",
    "path": "lessons/g2-partition-numbers-to-100/",
    "sheet": "lessons/g2-partition-numbers-to-100/sheet.pdf",
    "extra": "lessons/g2-partition-numbers-to-100/extra.pdf",
@@ -2590,7 +2590,7 @@
   {
    "id": "G2_Partition_the_whole",
    "grade": "G2",
-   "title": "Partition the whole",
+   "title": "Break apart the whole",
    "path": "lessons/g2-partition-the-whole/",
    "sheet": "lessons/g2-partition-the-whole/sheet.pdf",
    "extra": "lessons/g2-partition-the-whole/extra.pdf",
@@ -3842,7 +3842,7 @@
   {
    "id": "G3_Flexible_partitioning_of_numbers_to_10000",
    "grade": "G3",
-   "title": "Flexible partitioning of numbers to 10,000",
+   "title": "Break apart numbers to 10,000 in different ways",
    "path": "lessons/g3-flexible-partitioning-of-numbers-to-10000/",
    "sheet": "lessons/g3-flexible-partitioning-of-numbers-to-10000/sheet.pdf",
    "extra": "lessons/g3-flexible-partitioning-of-numbers-to-10000/extra.pdf",
@@ -3854,7 +3854,7 @@
   {
    "id": "G3_Flexibly_partition_decimals",
    "grade": "G3",
-   "title": "Flexibly partition decimals",
+   "title": "Break apart decimals in different ways",
    "path": "lessons/g3-flexibly-partition-decimals/",
    "sheet": "lessons/g3-flexibly-partition-decimals/sheet.pdf",
    "extra": "lessons/g3-flexibly-partition-decimals/extra.pdf",
@@ -4238,7 +4238,7 @@
   {
    "id": "G3_Partition_a_mixed_number",
    "grade": "G3",
-   "title": "Partition a mixed number",
+   "title": "Break apart a mixed number",
    "path": "lessons/g3-partition-a-mixed-number/",
    "sheet": "lessons/g3-partition-a-mixed-number/sheet.pdf",
    "extra": "lessons/g3-partition-a-mixed-number/extra.pdf",
@@ -4250,7 +4250,7 @@
   {
    "id": "G3_Partition_decimals",
    "grade": "G3",
-   "title": "Partition decimals",
+   "title": "Break apart decimals",
    "path": "lessons/g3-partition-decimals/",
    "sheet": "lessons/g3-partition-decimals/sheet.pdf",
    "extra": "lessons/g3-partition-decimals/extra.pdf",
@@ -4261,7 +4261,7 @@
   {
    "id": "G3_Partition_numbers_to_1000",
    "grade": "G3",
-   "title": "Partition numbers to 1,000",
+   "title": "Break apart numbers to 1,000",
    "path": "lessons/g3-partition-numbers-to-1000/",
    "sheet": "lessons/g3-partition-numbers-to-1000/sheet.pdf",
    "extra": "lessons/g3-partition-numbers-to-1000/extra.pdf",
@@ -4272,7 +4272,7 @@
   {
    "id": "G3_Partition_numbers_to_10000",
    "grade": "G3",
-   "title": "Partition numbers to 10,000",
+   "title": "Break apart numbers to 10,000",
    "path": "lessons/g3-partition-numbers-to-10000/",
    "sheet": "lessons/g3-partition-numbers-to-10000/sheet.pdf",
    "extra": "lessons/g3-partition-numbers-to-10000/extra.pdf",
@@ -4991,7 +4991,7 @@
   {
    "id": "G4_Calculate_with_timetables",
    "grade": "G4",
-   "title": "Calculate with timetables",
+   "title": "Calculate with schedules",
    "path": "lessons/g4-calculate-with-timetables/",
    "sheet": "lessons/g4-calculate-with-timetables/sheet.pdf",
    "extra": "lessons/g4-calculate-with-timetables/extra.pdf",
@@ -5125,7 +5125,7 @@
   {
    "id": "G4_Convert_between_metric_and_imperial_units",
    "grade": "G4",
-   "title": "Convert between metric and imperial units",
+   "title": "Convert between metric and customary units",
    "path": "lessons/g4-convert-between-metric-and-imperial-units/",
    "sheet": "lessons/g4-convert-between-metric-and-imperial-units/sheet.pdf",
    "extra": "lessons/g4-convert-between-metric-and-imperial-units/extra.pdf",
@@ -5926,7 +5926,7 @@
   {
    "id": "G4_Partition_numbers_to_1000000",
    "grade": "G4",
-   "title": "Partition numbers to 1,000,000",
+   "title": "Break apart numbers to 1,000,000",
    "path": "lessons/g4-partition-numbers-to-1000000/",
    "sheet": "lessons/g4-partition-numbers-to-1000000/sheet.pdf",
    "extra": "lessons/g4-partition-numbers-to-1000000/extra.pdf",
@@ -6072,7 +6072,7 @@
   {
    "id": "G4_Read_and_interpret_timetables",
    "grade": "G4",
-   "title": "Read and interpret timetables",
+   "title": "Read and interpret schedules",
    "path": "lessons/g4-read-and-interpret-timetables/",
    "sheet": "lessons/g4-read-and-interpret-timetables/sheet.pdf",
    "extra": "lessons/g4-read-and-interpret-timetables/extra.pdf",
@@ -6643,7 +6643,7 @@
   {
    "id": "G5_Area_of_a_right_angled_triangle",
    "grade": "G5",
-   "title": "Area of a right-angled triangle",
+   "title": "Area of a right triangle",
    "path": "lessons/g5-area-of-a-right-angled-triangle/",
    "sheet": "lessons/g5-area-of-a-right-angled-triangle/sheet.pdf",
    "extra": "lessons/g5-area-of-a-right-angled-triangle/extra.pdf",
@@ -7099,7 +7099,7 @@
   {
    "id": "G5_Formulae",
    "grade": "G5",
-   "title": "Formulae",
+   "title": "Formulas",
    "path": "lessons/g5-formulae/",
    "sheet": "lessons/g5-formulae/sheet.pdf",
    "extra": "lessons/g5-formulae/extra.pdf",
@@ -7177,7 +7177,7 @@
   {
    "id": "G5_Imperial_measures",
    "grade": "G5",
-   "title": "Imperial measures",
+   "title": "Customary measures",
    "path": "lessons/g5-imperial-measures/",
    "sheet": "lessons/g5-imperial-measures/sheet.pdf",
    "extra": "lessons/g5-imperial-measures/extra.pdf",
@@ -7990,7 +7990,7 @@
   {
    "id": "G5_Vertically_opposite_angles",
    "grade": "G5",
-   "title": "Vertically opposite angles",
+   "title": "Vertical angles",
    "path": "lessons/g5-vertically-opposite-angles/",
    "sheet": "lessons/g5-vertically-opposite-angles/sheet.pdf",
    "extra": "lessons/g5-vertically-opposite-angles/extra.pdf",
@@ -8013,7 +8013,7 @@
   {
    "id": "G5_Volume_of_a_cuboid",
    "grade": "G5",
-   "title": "Volume of a cuboid",
+   "title": "Volume of a rectangular prism",
    "path": "lessons/g5-volume-of-a-cuboid/",
    "sheet": "lessons/g5-volume-of-a-cuboid/sheet.pdf",
    "extra": "lessons/g5-volume-of-a-cuboid/extra.pdf",
@@ -8324,7 +8324,7 @@
   {
    "id": "K_Count_backwards_within_10",
    "grade": "K",
-   "title": "Count backwards within 10",
+   "title": "Count backward within 10",
    "path": "lessons/k-count-backwards-within-10/",
    "sheet": "lessons/k-count-backwards-within-10/sheet.pdf",
    "extra": "lessons/k-count-backwards-within-10/extra.pdf",
@@ -8481,7 +8481,7 @@
   {
    "id": "K_Describe_position_forwards_and_backwards",
    "grade": "K",
-   "title": "Describe position - forwards and backwards",
+   "title": "Describe position - forward and backward",
    "path": "lessons/k-describe-position-forwards-and-backwards/",
    "sheet": "lessons/k-describe-position-forwards-and-backwards/sheet.pdf",
    "extra": "lessons/k-describe-position-forwards-and-backwards/extra.pdf",
@@ -8923,7 +8923,7 @@
   {
    "id": "K_Partition_into_tens_and_ones",
    "grade": "K",
-   "title": "Partition into tens and ones",
+   "title": "Break apart into tens and ones",
    "path": "lessons/k-partition-into-tens-and-ones/",
    "sheet": "lessons/k-partition-into-tens-and-ones/sheet.pdf",
    "extra": "lessons/k-partition-into-tens-and-ones/extra.pdf",

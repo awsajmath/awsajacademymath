@@ -2,8 +2,8 @@
 third; G2 W26: fractions and scales, recognise and describe 2D and 3D shapes; G3 W26: interpret charts, comparison sum
 and difference, polygons; G4 W26: perimeter of polygons). Not a lesson (the leading underscore keeps it from
 auto-loading). Big, plain pictures: groups in red rings (K), cube towers that level out to the mean (G5), shapes cut
-into 3 parts (G1), 0 to 1 scales, rulers, jugs and kg dials marked in fractions with stacked labels (G2), pictograms
-with a key and part symbols, bar graphs with a scale in 2s, 5s or 10s (G3), labeled polygons with equal-side ticks
+into 3 parts (G1), 0 to 1 scales, rulers, pitchers and kg dials marked in fractions with stacked labels (G2), picture graphs
+with a key and part symbols, bar graphs with a scale in 2s, 5s or 10s (G3), labeled polygons with equal-side tick marks
 (G3, G4). Every picture uses svg._svg."""
 import math
 import re
@@ -162,7 +162,7 @@ def ruler1(d, upto, w=400, fs=36, ribbon="#e64b8b", labels="ends", boxes=()):
 
 
 def jug1(d, k, wd=170, ht=260, fs=28, label="1 liter", marks=True, name=None):
-    """a measuring jug: the top line is 1 liter, d equal parts marked on the side, water up to mark k."""
+    """a measuring pitcher: the top line is 1 liter, d equal parts marked on the side, water up to mark k."""
     x0, y0 = 30, 70
     bot = y0 + ht
     lvl = bot - ht * k / d
@@ -264,7 +264,7 @@ def _tick(x1, y1, x2, y2, k=1, L=11):
 def pshape(kind, s=110, fill=None, ticks=False, labels=None, unit="cm", fs=30, sw=4, write=False, i=0, pad=None, out=None, inner=()):
     """one polygon: kind = a PTS name, 'pentagon' / 'hexagon' / 'heptagon' / 'octagon' (regular), 'curved_tri'
     (2 straight sides and 1 curved side), 'open' (not closed) or a list of points. s = pixels per unit.
-    ticks: equal-side marks on every side (regular shapes). labels: one length per side (None = no label) written
+    tick marks: equal-side marks on every side (regular shapes). labels: one length per side (None = no label) written
     outside the side with the unit ('7 cm'); out: point the labels away from this center (default the middle)."""
     fill = fill or PFILL[i % len(PFILL)]
     if kind == "curved_tri":

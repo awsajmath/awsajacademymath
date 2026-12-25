@@ -133,7 +133,7 @@ for p, g in zip(L["wedo"], [
         watch="Taking from the ones (1,301) or saying impossible. Response: “Exchange 1 hundred for 10 tens. Now take 1 ten.”"),
     _gd(intro='In this problem we complete a more or less table.', steps=['Read each heading.', 'Find the place that changes.', 'Add or take away 1 in that place.', 'Write the number.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 3567}], point="The more or less table: one place changes for each heading.", say="“10 less: which place?”", ell="Partner A says it, partner B writes it, then swap. Read the headings together first.",
         tier2="Give a chart with counters to move for each box; do one box at a time.", watch="Mixing up more and less boxes. Response: “Blue is less, green is more. Point to the heading.”"),
-    _gd(intro='In this problem we check Wafa. 3,562 is 1,000 more than a number.', steps=['The missing number is smaller.', 'Take 1,000 away from 3,562.', 'Write 2,562.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 3562}, {'k': 'numberline', 'from': 2000, 'to': 4000, 'step': 1000, 'labels': 'all', 'marks': [2562, 3562]}], point="The inverse: ___ is 1,000 more than ? Work backwards: take 1,000 away.", say="“Which number is bigger? So the missing number is 1,000 less.”",
+    _gd(intro='In this problem we check Wafa. 3,562 is 1,000 more than a number.', steps=['The missing number is smaller.', 'Take 1,000 away from 3,562.', 'Write 2,562.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 3562}, {'k': 'numberline', 'from': 2000, 'to': 4000, 'step': 1000, 'labels': 'all', 'marks': [2562, 3562]}], point="The inverse: ___ is 1,000 more than ? Work backward: take 1,000 away.", say="“Which number is bigger? So the missing number is 1,000 less.”",
         ell="Partners say: “3,562 is the bigger number. The missing number is 1,000 less.”", tier2="Build 3,562; remove one thousand counter to find the answer.",
         watch="Wafa's 4,562 (adding instead of subtracting). Response: “If 3,562 is bigger, the other is 1,000 LESS.”"),
 ]): p["guide"] = g
@@ -168,7 +168,7 @@ for p, g in zip(L["exit"], [
     _gd(intro='In this problem we find 100 more than 3,904.', steps=['100 lives in the hundreds: 9 hundreds.', 'Add 1: 10 hundreds.', 'Exchange for 1 thousand.', 'Write 4,004.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 3904}], point="100 more than 3,904 is 4,004: hundreds and thousands changed.", ell="Read the question aloud; students point to the hundreds place.", tier2="Allow counters and a chart.",
         watch="Writing 3,1004. Response: “Ten hundreds is one thousand.”", reveals="Crossing a boundary and the 0 placeholder. Students who write 3,1004 need the instructional assistant pre-teach tomorrow."),
     _gd(intro="In this problem we find Rashid's number.", steps=["Rashid's number is 1,000 less.", 'Take 1 thousand from 3,942.', 'Write 2,942.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 3942}], point="Inverse: Rashid's number is 2,942.", ell="Say: “Rashid's number is the smaller number.”", tier2="Allow counters: build 3,942 and take one thousand away.",
-        watch="Writing 4,942 (adding). Response: “3,942 is bigger, so Rashid's number is 1,000 less.”", reveals="Works backwards."),
+        watch="Writing 4,942 (adding). Response: “3,942 is bigger, so Rashid's number is 1,000 less.”", reveals="Works backward."),
 ]): p["guide"] = g
 
 # ---------- Spaced warm-up: 4 large boxes, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov).

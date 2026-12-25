@@ -44,14 +44,14 @@
   "answer": "9 × 6 = 54."
  },
  "exit-0": {
-  "goal": "We find: the amounts for 5 flapjacks.",
+  "goal": "We find: the amounts for 5 oat bars.",
   "steps": [
-   "Ratio table: 10 flapjacks, 200 g butter, 360 g oats.",
-   "10 flapjacks to 5 flapjacks: 10 ÷ 2 = 5. Write ÷ 2.",
+   "Ratio table: 10 oat bars, 200 g butter, 360 g oats.",
+   "10 oat bars to 5 oat bars: 10 ÷ 2 = 5. Write ÷ 2.",
    "Do the same to every ingredient: ÷ 2.",
    "So butter: 200 ÷ 2 = 100 g. Oats: 360 ÷ 2 = 180 g."
   ],
-  "why": "Half the flapjacks need half of every ingredient.",
+  "why": "Half the oat bars need half of every ingredient.",
   "say": [
    "10 to 5 is ÷ 2.",
    "÷ 2 on every ingredient.",
@@ -59,7 +59,7 @@
   ],
   "answer": "100 g butter; 180 g oats",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "tab", "head": ["flapjacks", "10", ""], "rows": [["butter", "200 g", ""], ["oats", "360 g", ""]], "first": true}, {"k": "tab", "head": ["flapjacks", "10", "5"], "rows": [["butter", "200 g", "?"], ["oats", "360 g", "?"]], "first": true, "top": [[1, 2, "÷ 2"]]}, [{"k": "tab", "head": ["flapjacks", "10", "5"], "rows": [["butter", "200 g", "?"], ["oats", "360 g", "?"]], "first": true, "top": [[1, 2, "÷ 2"]], "hc": [2], "h": 250}, {"k": "eq", "rows": ["200 ÷ 2 = ?", "360 ÷ 2 = ?"], "size": 32}], [{"k": "tab", "head": ["flapjacks", "10", "5"], "rows": [["butter", "200 g", "100 g"], ["oats", "360 g", "180 g"]], "first": true, "top": [[1, 2, "÷ 2"]], "hc": [2], "h": 250}, {"k": "gk", "p": [["eq", "200 ÷ 2 = {b:100}", 32], ["eq", "360 ÷ 2 = {b:180}", 32]]}]]
+  "keep": [{"k": "tab", "head": ["oat bars", "10", ""], "rows": [["butter", "200 g", ""], ["oats", "360 g", ""]], "first": true}, {"k": "tab", "head": ["oat bars", "10", "5"], "rows": [["butter", "200 g", "?"], ["oats", "360 g", "?"]], "first": true, "top": [[1, 2, "÷ 2"]]}, [{"k": "tab", "head": ["oat bars", "10", "5"], "rows": [["butter", "200 g", "?"], ["oats", "360 g", "?"]], "first": true, "top": [[1, 2, "÷ 2"]], "hc": [2], "h": 250}, {"k": "eq", "rows": ["200 ÷ 2 = ?", "360 ÷ 2 = ?"], "size": 32}], [{"k": "tab", "head": ["oat bars", "10", "5"], "rows": [["butter", "200 g", "100 g"], ["oats", "360 g", "180 g"]], "first": true, "top": [[1, 2, "÷ 2"]], "hc": [2], "h": 250}, {"k": "gk", "p": [["eq", "200 ÷ 2 = {b:100}", 32], ["eq", "360 ÷ 2 = {b:180}", 32]]}]]
  },
  "exit-1": {
   "goal": "We find: the greatest number of cookies.",
@@ -378,9 +378,9 @@
   "pic": {
    "fp": "1thb8vj",
    "make": [
-    ["Take a jug with 200 mL of milk. That is the milk for 8 waffles.", {"k": "jug", "jugs": [{"max": 200, "step": 10, "lev": 200, "unit": "mL", "t": "8 waffles", "lab": 200}]}],
-    ["4 waffles is half of 8. Pour the milk into 2 jugs, the same in each.", {"k": "jug", "jugs": [{"max": 200, "step": 10, "lev": 100, "unit": "mL", "t": "4 waffles", "lab": 200}, {"max": 200, "step": 10, "lev": 100, "unit": "mL", "t": "4 waffles", "lab": 200}]}],
-    ["Pour Mo's 70 mL into a jug. Put it beside the milk for 4 waffles. Compare.", {"k": "jug", "jugs": [{"max": 200, "step": 10, "lev": 100, "unit": "mL", "t": "4 waffles", "lab": 200}, {"max": 200, "step": 10, "lev": 70, "unit": "mL", "t": "Mo has 70 mL", "lab": 200}]}]
+    ["Take a pitcher with 200 mL of milk. That is the milk for 8 waffles.", {"k": "jug", "jugs": [{"max": 200, "step": 10, "lev": 200, "unit": "mL", "t": "8 waffles", "lab": 200}]}],
+    ["4 waffles is half of 8. Pour the milk into 2 pitchers, the same in each.", {"k": "jug", "jugs": [{"max": 200, "step": 10, "lev": 100, "unit": "mL", "t": "4 waffles", "lab": 200}, {"max": 200, "step": 10, "lev": 100, "unit": "mL", "t": "4 waffles", "lab": 200}]}],
+    ["Pour Mo's 70 mL into a pitcher. Put it beside the milk for 4 waffles. Compare.", {"k": "jug", "jugs": [{"max": 200, "step": 10, "lev": 100, "unit": "mL", "t": "4 waffles", "lab": 200}, {"max": 200, "step": 10, "lev": 70, "unit": "mL", "t": "Mo has 70 mL", "lab": 200}]}]
    ],
    "see": [
     ["Read the story two times. Circle the amounts for 8 waffles and the amounts Mo has.", [{"k": "story", "nums": ["8 waffles", "140 g", "4 eggs", "200 mL"], "q": ""}, {"k": "story", "nums": ["100 g", "2 eggs", "70 mL"], "q": "Mo has these. Can Mo make 4 waffles?"}]],
@@ -411,8 +411,8 @@
    "fp": "qowmv5",
    "make": [
     ["Take the recipe for 4 people: 300 mL of milk and 2 eggs (the orange counters).", [{"k": "jug", "jugs": [{"max": 400, "step": 100, "lev": 300, "unit": "mL", "t": "4 people"}]}, {"k": "gk", "p": [["cu", [[2, "o"]], {"per": 11}]]}]],
-    ["8 people is 2 recipes. Put out the second jug and 2 more eggs. How much milk altogether?", [{"k": "jug", "jugs": [{"max": 400, "step": 100, "lev": 300, "unit": "mL", "t": "recipe 1"}, {"max": 400, "step": 100, "lev": 300, "unit": "mL", "t": "recipe 2"}]}, {"k": "gk", "p": [["cu", [[4, "o"]], {"per": 11}]]}]],
-    ["Ali has 4 eggs but only 1 jug of milk. Is there milk for recipe 2?", [{"k": "jug", "jugs": [{"max": 400, "step": 100, "lev": 300, "unit": "mL", "t": "recipe 1"}, {"max": 400, "step": 100, "lev": 0, "unit": "mL", "t": "recipe 2"}]}, {"k": "gk", "p": [["cu", [[4, "o"]], {"per": 11}]]}]]
+    ["8 people is 2 recipes. Put out the second pitcher and 2 more eggs. How much milk altogether?", [{"k": "jug", "jugs": [{"max": 400, "step": 100, "lev": 300, "unit": "mL", "t": "recipe 1"}, {"max": 400, "step": 100, "lev": 300, "unit": "mL", "t": "recipe 2"}]}, {"k": "gk", "p": [["cu", [[4, "o"]], {"per": 11}]]}]],
+    ["Ali has 4 eggs but only 1 pitcher of milk. Is there milk for recipe 2?", [{"k": "jug", "jugs": [{"max": 400, "step": 100, "lev": 300, "unit": "mL", "t": "recipe 1"}, {"max": 400, "step": 100, "lev": 0, "unit": "mL", "t": "recipe 2"}]}, {"k": "gk", "p": [["cu", [[4, "o"]], {"per": 11}]]}]]
    ],
    "see": [
     ["Look at the recipe. It is for 4 people. Find the eggs and the milk.", {"k": "own", "marks": [["path", "M22,121 H322 V163 H22 Z", "r"], ["path", "M22,167 H322 V209 H22 Z", "r"]]}],

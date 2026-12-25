@@ -44,9 +44,9 @@ RULES = [
  {"type": "multdiv_steps10", "grades": "G4", "note": "round 7: show the 2 steps for 13 × 300 and 4,200 ÷ 70",
   "pattern": r"^Show the 2 steps for " + N + r" [×÷] " + N + r"\. \|$"},
  # ---- mental + and − (G5)
- {"type": "multdiv_mental", "grades": "G5", "note": "round 7: mental + and − (in your head, same difference, count on, partition, round and adjust)",
+ {"type": "multdiv_mental", "grades": "G5", "note": "round 7: mental + and − (in your head, same difference, count on, break apart, round and adjust)",
   "pattern": r"^(?:Work out \d+ \+ \d+ in your head\. (?:Two ways\.|Say your strategy\.) \| \d+ \+ \d+ =(?: I used)?|Work out \d+ − \d+ in your head\. \| \d+ − \d+ = \d+ − \d+ ="
-             r"|Work out " + N + r" − " + N + r"\. \| " + N + r" − " + N + r" =|Partition to add\. \| \d+ \+ \d+ \d+ \+ \d+ = \d+ \+ \d+ = \d+ \+ \d+ ="
+             r"|Work out " + N + r" − " + N + r"\. \| " + N + r" − " + N + r" =|Break apart to add\. \| \d+ \+ \d+ \d+ \+ \d+ = \d+ \+ \d+ = \d+ \+ \d+ ="
              r"|Round and adjust: QR \d+ \+ QR \d+ \| QR \d+ \+ QR \d+ = QR \d+ \+ QR \d+ =)$"},
  # ---- use a factor pair
  {"type": "multdiv_usefactors", "grades": "G3 G5", "note": "round 7: use factors (16 × 6 = 8 × 2 × 6, 36 × 4 = 12 × [], 15 × 8 = 15 × 2 × [])",

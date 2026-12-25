@@ -1,6 +1,6 @@
 {
  "strand": "statistics-data",
- "about": "The timetable types' rules for G4_Read_and_interpret_timetables (its lesson sits in the statistics-data strand): the same types and picture check as timetable_rules.part.json (strand measurement), with the Read lesson's own questions.",
+ "about": "The schedule types' rules for G4_Read_and_interpret_timetables (its lesson sits in the statistics-data strand): the same types and picture check as timetable_rules.part.json (strand measurement), with the Read lesson's own questions.",
  "rules": [
   {
    "type": "tt_read",
@@ -65,8 +65,8 @@
   {
    "type": "tt_line",
    "grades": "G4",
-   "pattern": "^A train leaves at \\d\\d:\\d\\d\\. It arrives at \\d\\d:\\d\\d\\. Find how long the (?:trip takes|journey is)\\. \\|",
-   "note": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. | The journey is h min."
+   "pattern": "^A train leaves at \\d\\d:\\d\\d\\. It arrives at \\d\\d:\\d\\d\\. Find how long the (?:trip takes|trip is)\\. \\|",
+   "note": "A train leaves at 10:48. It arrives at 12:05. Find how long the trip is. | The trip is h min."
   }
  ]
 }

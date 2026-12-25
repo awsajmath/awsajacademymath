@@ -320,7 +320,7 @@ const TOOLS = {
   timer: ['⏱ Timer', () => panel('p-timer', 'Timer', b => {
     b.innerHTML = '<div class="timer">0:00</div><div class="tbtns"><button data-m="1">1 min</button><button data-m="2">2</button><button data-m="3">3</button><button data-m="5">5</button><button class="stop">Stop</button></div>';
     let left = 0, iv = null; const out = b.querySelector('.timer');
-    const tick = () => { out.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0'); out.classList.toggle('done', left === 0 && iv === null); };
+    const check = () => { out.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0'); out.classList.toggle('done', left === 0 && iv === null); };
     b.querySelectorAll('[data-m]').forEach(x => x.onclick = () => { clearInterval(iv); left = 60 * x.dataset.m; tick(); iv = setInterval(() => { left--; if (left <= 0) { left = 0; clearInterval(iv); iv = null; } tick(); }, 1000); });
     b.querySelector('.stop').onclick = () => { clearInterval(iv); iv = null; };
   }, window.innerWidth - 360, 60)],

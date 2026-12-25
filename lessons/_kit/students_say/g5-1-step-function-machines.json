@@ -23,7 +23,7 @@
   "8a80428ea9": "To find the *output*, / I do the rule. | 50 × 2 = [100]. / The output is [100].",
   "deaba74a2c": "1 bicycle has 2 wheels. / The *rule* is × 2. / Divide undoes multiply. | The wheels are [4] and [10]. / 18 ÷ 2 = [9]. / 16 × 2 = [32].",
   "29ce3fb950": "To find the *input*, / I do the inverse. / Divide undoes multiply. | 350 ÷ 10 = [35]. / Check: [35] × 10 = 350.",
-  "77544f508e": "One *rule* for every row. / Forwards I add 10. / Backwards I subtract 10. | 8 + 10 = [18]. / 14 − 10 = [4]. / The others are [35] and [30].",
+  "77544f508e": "One *rule* for every row. / Forward I add 10. / Backward I subtract 10. | 8 + 10 = [18]. / 14 − 10 = [4]. / The others are [35] and [30].",
   "6a2b5b48f4": "One pair can fit / *more than one rule*. | 6 + 9 = [15]. / 6 × 2.5 = [15]. / [Both] are correct.",
   "a5173640e9": "To find the *input*, / I do the inverse. / Subtract undoes add. | 45 − 9 = [36]. / The input is [36].",
   "a271c8c1f8": "9 is 1 less than 10. / I *take away 10*, / then add 1 back. | 45 − 10 = [35]. / 45 − 9 = [36].",

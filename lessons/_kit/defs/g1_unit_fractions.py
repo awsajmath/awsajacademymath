@@ -333,7 +333,7 @@ for _p, _s in zip(L["youdo"], [
      ["Draw a bar of 5 equal parts.", "Shade 1.", "Write 1 over 5."],
      "“5 equal parts. 1 shaded. One fifth.”", [FB(5)]),
     (["Cut out the parts of each paper shape.", "Lay the parts on top of each other.", "Match: equal. Do not match: not equal."],
-     ["Draw each shape.", "Put a tick on the shapes with equal parts.", "Circle A and C."],
+     ["Draw each shape.", "Put a tick mark on the shapes with equal parts.", "Circle A and C."],
      "“B has 1 part shaded, but the parts are not equal, so it is not a unit fraction.”", [{"k": "shapes2d", "shapes": ["rectangle", "triangle", "circle"]}, FB(2), FB(4)]),
     (["Make fraction cards with paper strips: 1/2, 2/3, 3/4, 1/4, 1/3.", "Count the shaded parts on each.", "1 shaded: a unit fraction."],
      ["Draw a bar for each card.", "Shade the top number of parts.", "Circle the bars with 1 part shaded."],

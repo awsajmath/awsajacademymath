@@ -145,7 +145,7 @@
     ['[data-fold-all=close]', () => 'Close all: fold every unit back to one line.'],
     ['.ll-strandchip', e => lab(e) + ': the Intervention strand that matches this unit.'],
     ['[data-gp-thisweek]', () => 'This week: jump to this week\u2019s lessons.'],
-    ['.as-ck', () => 'Checklist: what to do before, during and after this assessment. Ticks are saved on this device.'],
+    ['.as-ck', () => 'Checklist: what to do before, during and after this assessment. Check marks are saved on this device.'],
     ['.ab3-f', e => FORM[lab(e)] || lab(e) + ': choose this form for Paper, On the board and Key.'],
     ['[data-ngroups]', e => (e.dataset.ngroups === '1' ? 'Whole class' : e.dataset.ngroups + ' groups') + ': plan the lesson for this many groups.'],
     ['[data-act=copyplan]', () => 'Copy the plan: copy the group plan to paste it in your notes.'],
@@ -163,7 +163,7 @@
     ['.mt-ob', e => /fold all/i.test(lab(e)) ? 'Fold all: every group folds to one short band. Pinned groups stay open.' : /open all/i.test(lab(e)) ? 'Open all: open every group.' : /^open/i.test(lab(e)) ? 'Open: show this group\u2019s week.' : /^fold/i.test(lab(e)) ? 'Fold: fold this group to one short band.' : ''],
     ['.mt-link', e => /how this works/i.test(lab(e)) ? 'How this works: grouping guidance.' : /date/i.test(lab(e)) ? 'Change the date: move this assessment for this group only.' : /^change/i.test(lab(e)) ? 'Change: this group\u2019s pathway and starting place.' : ''],
     ['.mt-pin', () => 'Pin open: this group stays open when you fold all.'],
-    ['.mt-given', () => 'Mark given: tick it when the class has done this assessment.'],
+    ['.mt-given', () => 'Mark given: check it off when the class has done this assessment.'],
     ['.mt-pastb', () => 'Past assessments: the ones already given or with a past date.'],
     ['.mt-fold', e => lab(e) + ': show or hide the rest of the week.'], ['.mt-allb', e => lab(e).replace(/\s*\(\d+\)$/, '') + ': the whole list, in order.'],
     // strand page

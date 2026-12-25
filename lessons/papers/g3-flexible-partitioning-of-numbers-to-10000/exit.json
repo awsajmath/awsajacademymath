@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Flexible partitioning of numbers to 10,000",
+  "subtitle": "Break apart numbers to 10,000 in different ways",
   "grade": "G3",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"Complete.\"",
    "ccss": "4.NBT.A.2",
    "source_lesson": {
-    "title": "Flexible partitioning of numbers to 10,000",
+    "title": "Break apart numbers to 10,000 in different ways",
     "url": "lessons/g3-flexible-partitioning-of-numbers-to-10000/",
     "problem": "Exit 1"
    },
@@ -50,7 +50,7 @@
    "read_aloud": "Say: \"True or false? Explain.\"",
    "ccss": "4.NBT.A.2",
    "source_lesson": {
-    "title": "Flexible partitioning of numbers to 10,000",
+    "title": "Break apart numbers to 10,000 in different ways",
     "url": "lessons/g3-flexible-partitioning-of-numbers-to-10000/",
     "problem": "Exit 2"
    },

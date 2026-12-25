@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is 8/9 ÷ 4?",
    "look_for": {
     "right": "5: 2/9 · 6: 4 · 7: 1/12",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 5/6 ÷ 3?",
    "look_for": {
     "right": "5/18",
@@ -201,7 +201,7 @@
   },
   {
    "n": 23,
-   "say": "Work backwards from the answer.",
+   "say": "Work backward from the answer.",
    "ask": "What fraction ÷ 3 makes 1/12?",
    "look_for": {
     "right": "1/4 (or 3/12 ). 3.",

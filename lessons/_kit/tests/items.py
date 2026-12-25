@@ -215,7 +215,7 @@ def ten_frames(full, extra, cell=34, gap=22):
 
 
 def nline(lo, hi, step, labels=None, arrow=None, unit=None, fs=24, W=560, fmt="{:,}", minor=None):
-    """a number line lo..hi with a tick every `step` (and every `minor`), labels at `labels` (default: the ends),
+    """a number line lo..hi with a check off every `step` (and every `minor`), labels at `labels` (default: the ends),
     an orange arrow pointing down to `arrow`."""
     n = round((hi - lo) / step)
     labels = [lo, hi] if labels is None else labels

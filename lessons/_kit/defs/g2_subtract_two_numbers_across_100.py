@@ -243,7 +243,7 @@ WARM4 = [
 ]
 L["youdo"][7]["multistep"] = True
 upgrade(L, {
-    "prereq": [E("In this problem we subtract tens.", {"k": "bundles", "tens": 13, "ones": 0}), E("In this problem we partition 537.", pvx(537)),
+    "prereq": [E("In this problem we subtract tens.", {"k": "bundles", "tens": 13, "ones": 0}), E("In this problem we break apart 537.", pvx(537)),
                E("In this problem we subtract with an exchange in the tens.", col("-", 451, 325))],
     "ido": [E("In this problem we exchange 1 hundred for 10 tens.", pvx(326), col("-", 326, 134)), E("In this problem we count the exchanges.", col("-", 537, 252), col("-", 531, 252)),
             E("In this problem we check Tamim's answer.", col("-", 627, 354))],
@@ -284,7 +284,7 @@ def SUB(a, b):
 
 
 SORT = lambda pairs: _S(["Make the first number with counters.", "Check the ones: enough? Check the tens: enough?", "Put the card in its row."],
-                        ["Cover all but the ones column. Then all but the tens.", "Write a tick (enough) or an E (exchange) above each column."],
+                        ["Cover all but the ones column. Then all but the tens.", "Write a check mark (enough) or an E (exchange) above each column."],
                         "“Check the ones, then the tens.”", [col("-", a, b) for a, b in pairs])
 _add_support(L, {
     "prereq": [

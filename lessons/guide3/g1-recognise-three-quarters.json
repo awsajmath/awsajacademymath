@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What comes after 8 in 2s?", "look_for": {"right": "1: 8 · 2: 44 · 3: 6 faces · 4: 10", "mistake": "Box 3: writes 4, counting only the faces we see."}},
   {"n": 4, "say": "Look at our path: today we find and shade three fourths.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to sort 3D shapes into groups and say the rule.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about fourths.", "ask": "Which circle has 1 fourth shaded?", "look_for": {"right": "5: A · 6: A · 7: 2", "mistake": "C: writes 4, counting all the parts."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "How many fourths are shaded?", "look_for": {"right": "5: A · 6: A · 7: 2", "mistake": "A: picks a shape with unequal parts."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "How many fourths are shaded?", "look_for": {"right": "5: A · 6: A · 7: 2", "mistake": "A: picks a shape with unequal parts."}},
   {"n": 7, "say": "4 equal parts and 3 shaded is three fourths.", "ask": "What is 3 of 4 equal parts?", "look_for": {"right": "Three fourths, 3/4.", "mistake": "Writes 4/3, swapping."}},
   {"n": 8, "say": "Count the equal parts, then the shaded parts.", "ask": "How many parts are shaded?", "look_for": {"right": "4 equal parts. 3 parts are shaded: three fourths.", "mistake": "Writes 3 equal parts."}},
   {"n": 9, "say": "The shaded parts go on top, and all the parts go below.", "ask": "How many parts are shaded?", "look_for": {"right": "3/4", "mistake": "Writes 4/3, swapping."}},

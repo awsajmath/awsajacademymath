@@ -118,7 +118,7 @@ attach(L, {
           ["2 × 3 = 6.", "Double the rows: 4 × 3 = 12.", "Double again: 8 × 3 = 24."], "Point to the 2 rows, then the 4 rows.",
           "Cubes: build 2 rows, copy them.", "Writing 4 × 3 = 7. Response: “Double 6 is 12.”", say="“Double ___ is ___.”", tools=[ARR_T(4, 3)]),
         N("In this problem we use 7 × 2 = 14.", "7 × 4 is double 7 × 2: 28. 7 × 8 is double 7 × 4: 56.", ["7 × 2 = 14.", "Double 14 = 28.", "Double 28 = 56."],
-          "Frame: “Double ___ is ___.”", "Partition to double: 20 + 8, double each part.", "Doubling 7 instead of 14. Response: “Double the answer.”",
+          "Frame: “Double ___ is ___.”", "Break apart to double: 20 + 8, double each part.", "Doubling 7 instead of 14. Response: “Double the answer.”",
           student="“7 × 8 is double, double, double.”", tools=[MC_T(8)]),
     ],
     "wedo": [

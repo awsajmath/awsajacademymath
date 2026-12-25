@@ -207,7 +207,7 @@ FG = lambda n: {"k": "fingers", "n": n}
 NC5 = {"k": "numcards", "from": 0, "to": 5}
 _add26(L, {
     "prereq": [
-        _S(["Put a counter on each duck.", "Move each counter as you count: 1, 2, 3."], ["Point to each duck.", "Tick each one as you count."],
+        _S(["Put a counter on each duck.", "Move each counter as you count: 1, 2, 3."], ["Point to each duck.", "Check off each one as you count."],
            "“One number for each duck. The last number is how many: 3.”", [{"k": "objects", "kind": "fish", "n": 3, "color": "yellow"}, FG(3)]),
         _S(["Hold up number cards 2, 0, 4.", "Show a closed hand: 0 means none."], ["Point to each card and say its name.", "Find the round 0."],
            "“0 means none. This is the numeral 0.”", [NC5, FG(0)]),
@@ -260,10 +260,10 @@ L["warm4_guides"] = [
           tools=[{"k": "scale", "mode": "balance", "left": ["cube", "cube", "cube"], "right": ["leaf"]}],
           support=_S(["Put 3 cubes on one pan and a leaf on the other.", "Watch the cube side go down."], ["Point to the low side: heavier.", "Circle what is on it."],
                      "“Down is heavier.”", [{"k": "scale", "mode": "balance", "left": ["cube", "cube", "cube"], "right": ["leaf"]}])),
-    _gd26(intro="In this box we see how many dots without counting.", steps=["Look at the dots for a moment.", "See the pattern: like a dice.", "Say 5."],
-          point="We know some dot patterns at once, like the 5 on a dice.", ell="Frame: “I see 5.”", tier2="Flash a 5 dice card again and again.",
+    _gd26(intro="In this box we see how many dots without counting.", steps=["Look at the dots for a moment.", "See the pattern: like a die.", "Say 5."],
+          point="We know some dot patterns at once, like the 5 on a die.", ell="Frame: “I see 5.”", tier2="Flash a 5 dice card again and again.",
           watch="Counting 1 by 1. Response: “Look at the pattern. Where have you seen it?”", tools=[{"k": "dotcards", "n": 5, "flash": 1.5}],
-          support=_S(["Show a dice with 5 face up.", "Cover it, then show it again quickly."], ["Point to the 4 corners and the middle.", "4 and 1 more: 5."],
+          support=_S(["Show a die with 5 face up.", "Cover it, then show it again quickly."], ["Point to the 4 corners and the middle.", "4 and 1 more: 5."],
                      "“4 corners and 1 in the middle make 5.”", [{"k": "dotcards", "n": 5, "flash": 1.5}, {"k": "dice", "n": 1, "value": 5}])),
 ]
 

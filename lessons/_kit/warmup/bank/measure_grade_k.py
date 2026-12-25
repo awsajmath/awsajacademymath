@@ -299,7 +299,7 @@ def k_cups(lv, rng):
     return mk('k_cups', lv, f'How many cups fill the {kind}?', base.dig(n), pic, calc=dict(n=n), min_h=30,
               mistakes=f'{n - 1} or {n + 1}: missed a cup or counted one twice.',
               say='Count the full cups.', stuck='Touch each cup as you count.',
-              ell=f'Say: "{n} cups fill the {kind}."', tier2='Fill a real jug with cups of water or sand.',
+              ell=f'Say: "{n} cups fill the {kind}."', tier2='Fill a real pitcher with cups of water or sand.',
               steps=[('Touch and count each cup.', f'1 … {n}'), (f'{n} cups fill the {kind}.', str(n))])
 
 

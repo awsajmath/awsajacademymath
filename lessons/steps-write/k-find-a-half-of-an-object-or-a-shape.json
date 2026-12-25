@@ -490,7 +490,7 @@
   ],
   "answer": "The next number is 17.",
   "pic": {
-   "fp": "9fkojp",
+   "fp": "e533jk",
    "see": [
     ["Point to each number. Say 20, 19, 18.", {"k": "own"}],
     ["Each jump is 1 less. Jump back from 18.", {"k": "own", "crop": [-4, -34, 264, 102], "marks": [["path", "M39 2Q66.0 -26 93 2", "g"], ["path", "M84 -4L93 2L92 -9", "g"], ["t", 66.0, -22, "1 less", "g", 20], ["path", "M101 2Q128.0 -26 155 2", "g"], ["path", "M146 -4L155 2L154 -9", "g"], ["t", 128.0, -22, "1 less", "g", 20], ["path", "M163 2Q190.0 -26 217 2", "g"], ["path", "M208 -4L217 2L216 -9", "g"], ["t", 190.0, -22, "1 less", "g", 20], ["t", 221, 33, "?", "b", 30]]}],

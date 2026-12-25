@@ -186,8 +186,8 @@ def hgrid(n, cell=22, fill=BLUE, write=False, cols_first=True, c2=None, tenths=N
 
 
 def dline(lo, hi, steps=10, labels=None, boxes=(), arrows=(), w=640, fs=24, dp=2):
-    """A number line from lo to hi with `steps` equal intervals. labels: {i: text} under ticks (None: both ends);
-    boxes: tick indexes with a write-in box under them; arrows: tick indexes (or fractions of a tick) with an arrow."""
+    """A number line from lo to hi with `steps` equal intervals. labels: {i: text} under tick marks (None: both ends);
+    boxes: check indexes with a write-in box under them; arrows: check indexes (or fractions of a check mark) with an arrow."""
     x0, y = 40, 56
     X = lambda i: x0 + w * i / steps
     labels = labels if labels is not None else {0: f"{lo}", steps: f"{hi}"}

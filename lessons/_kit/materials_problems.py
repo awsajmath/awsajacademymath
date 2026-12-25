@@ -60,7 +60,7 @@ SHORT = {
     'nonstandard_units': ('paper clip or block', 'paper clips or blocks'),
     'balance': ('balance scale', 'balance scales'),
     'weights': ('set of weights', 'sets of weights'),
-    'containers': ('jug or container', 'jugs or containers'),
+    'containers': ('pitcher or container', 'pitchers or containers'),
     'thermometer': ('thermometer', 'thermometers'),
     'shapes_2d': ('2D shape', '2D shapes'),
     'shapes_3d': ('3D shape', '3D shapes'),
@@ -202,7 +202,7 @@ def counts_up(raw, found):
 
 SINGLE = {'counters': 'counter', 'cubes': 'cube', 'tiles': 'tile', 'plates': 'plate|cup|hoop|bowl', 'objects': 'toy|ball|teddy',
           'nonstandard_units': 'paper ?clip|block|hand ?span|pencil', 'straws': 'straw', 'shapes_2d': 'shape|pattern block',
-          'shapes_3d': 'solid|cube|cone|cylinder|sphere|pyramid|prism', 'containers': 'jug|container|bottle|cup|tank'}
+          'shapes_3d': 'solid|cube|cone|cylinder|sphere|pyramid|prism', 'containers': 'pitcher|container|bottle|cup|tank'}
 
 
 def adjust(raw, found):
@@ -220,9 +220,9 @@ def adjust(raw, found):
         cs = [c for c in cs if c <= 30]
         if cs:
             found['coins_notes']['need'] = sum(cs)
-    if 'shapes_3d' in found and 'cubes' in found and re.search(r'cubes?(?:,| and| or) (?:a |an )?(?:pyramid|cylinder|sphere|cone|cuboid|prism)|(?:pyramid|cylinder|sphere|cone|cuboid|prism)s?(?:,| and| or) (?:a |an )?cubes?', low):
+    if 'shapes_3d' in found and 'cubes' in found and re.search(r'cubes?(?:,| and| or) (?:a |an )?(?:pyramid|cylinder|sphere|cone|rectangular prism|prism)|(?:pyramid|cylinder|sphere|cone|rectangular prism|prism)s?(?:,| and| or) (?:a |an )?cubes?', low):
         found.pop('cubes')               # "Hold a cube, a pyramid and a cylinder": 3D shapes, not linking cubes
-        found['shapes_3d']['need'] = max(found['shapes_3d']['need'] or 0, len(re.findall(r'\b(?:cube|pyramid|cylinder|sphere|cone|cuboid|prism)s?\b', low)))
+        found['shapes_3d']['need'] = max(found['shapes_3d']['need'] or 0, len(re.findall(r'\b(?:cube|pyramid|cylinder|sphere|cone|rectangular prism|prism)s?\b', low)))
     if 'straws' in found and not found['straws']['need']:
         k = [int(x) for x in re.findall(r'(\d+) of \d+ ?cm', low)]   # "2 of 8 cm and 2 of 3 cm"
         if k:

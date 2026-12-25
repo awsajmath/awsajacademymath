@@ -3,10 +3,10 @@
  "slides": [
   {
    "n": 1,
-   "say": "Today we learn to count forwards and backwards through zero in 1s.",
+   "say": "Today we learn to count forward and backward through zero in 1s.",
    "ask": "What will we learn today?",
    "look_for": {
-    "right": "We learn to count forwards and backwards through zero in 1s.",
+    "right": "We learn to count forward and backward through zero in 1s.",
     "mistake": "Skips 0 when counting back: says 2, 1, −1."
    }
   },
@@ -30,7 +30,7 @@
   },
   {
    "n": 4,
-   "say": "Look at our path: today we count forwards and backwards through zero in 1s.",
+   "say": "Look at our path: today we count forward and backward through zero in 1s.",
    "ask": "What did we learn last lesson?",
    "look_for": {
     "right": "We learned to read and write negative numbers.",
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the missing number in 1 less than 1 is ___?",
    "look_for": {
     "right": "5: 1 · 6: 2 · 7: 0",

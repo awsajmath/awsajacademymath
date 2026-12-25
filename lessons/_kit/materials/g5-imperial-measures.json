@@ -1,6 +1,6 @@
 {
  "slug": "g5-imperial-measures",
- "title": "Imperial measures",
+ "title": "Customary measures",
  "grade": "G5",
  "class_size": 10,
  "manipulatives": [
@@ -66,7 +66,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "A fact box, ratio tables, a ruler in inches and cm, a measuring jug, a multiplication chart.",
+   "example": "A fact box, ratio tables, a ruler in inches and cm, a measuring pitcher, a multiplication chart.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -81,7 +81,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Use a 1-pint cup and a gallon jug (8 cups fill it).",
+   "example": "Use a 1-pint cup and a gallon pitcher (8 cups fill it).",
    "sources": [
     "We Do (slide 11)",
     "You Do (slide 17)",
@@ -150,13 +150,13 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
    "per": "group",
    "per_amount": 2,
    "class_total": 8,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "lesson",
    "example": "Show real things: a scale in pounds, a ruler in inches, a liter bottle, a gram weight.",
    "sources": [
@@ -233,6 +233,6 @@
    "name": "Grid paper"
   }
  ],
- "support_line": "A fact box, ratio tables, a ruler in inches and cm, a measuring jug, a multiplication chart.",
+ "support_line": "A fact box, ratio tables, a ruler in inches and cm, a measuring pitcher, a multiplication chart.",
  "problems_scanned": 41
 }

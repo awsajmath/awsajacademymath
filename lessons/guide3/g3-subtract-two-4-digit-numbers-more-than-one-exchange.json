@@ -18,7 +18,7 @@
   {"n": 16, "say": "In this problem we subtract 712 − 398.", "ask": "What is 712 − 398?", "look_for": {"right": "314", "mistake": "Lining up 398 on the left."}},
   {"n": 17, "say": "In this problem we subtract 654 − 178 with counters.", "ask": "What is 654 − 178?", "look_for": {"right": "476", "mistake": "Writes 486 (forgets the tens is 4)."}},
   {"n": 18, "say": "In this problem we subtract 502 − 263 on the grid.", "ask": "What is 502 − 263?", "look_for": {"right": "239", "mistake": "Writes 361 (smaller from bigger)."}},
-  {"n": 19, "say": "In this problem we find the juice left in the jug.", "ask": "How much juice is left in the jug?", "look_for": {"right": "384 ml (258 + 258 = 516; 900 − 516 = 384)", "mistake": "Doing only 900 − 258."}},
+  {"n": 19, "say": "In this problem we find the juice left in the pitcher.", "ask": "How much juice is left in the pitcher?", "look_for": {"right": "384 ml (258 + 258 = 516; 900 − 516 = 384)", "mistake": "Doing only 900 − 258."}},
   {"n": 20, "say": "Let's check your answers.", "ask": "How did you find the juice left?", "look_for": {"right": "1: 289 · 2: 314 · 3: 476 · 4: 239 · 5: 384 ml", "mistake": "Writes 642 ml for 5: takes away only 1 glass."}},
   {"n": 21, "say": "Do the exit ticket on your own.", "ask": "What is 634 − 275?", "look_for": {"right": "1: 359 · 2: 574", "mistake": "Writes 626 for 702 − 128: takes 2 from 8."}},
   {"n": 22, "say": "Start with the ones: 0 is not enough to take 6.", "ask": "What is 910 − 456?", "look_for": {"right": "454", "mistake": "Writes 546: takes the smaller digit from the bigger."}},

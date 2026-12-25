@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "Which is smaller, 68 or 86?", "look_for": {"right": "1: 10 · 2: 30 dirhams · 3: 68 · 4: 70", "mistake": "Box 3: circles 86, looking at the 6 ones first."}},
   {"n": 4, "say": "Look at our path: today we use an array to write additions and multiplications.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to make the same amount of money in different ways.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about groups and rows.", "ask": "What is 5 + 5 + 5?", "look_for": {"right": "5: 15 · 6: 6 · 7: row", "mistake": "7: says column, mixing up across and down."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "Does a row go across or down?", "look_for": {"right": "5: 15 · 6: 6 · 7: row", "mistake": "6: writes 5, adding 3 + 2."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "Does a row go across or down?", "look_for": {"right": "5: 15 · 6: 6 · 7: row", "mistake": "6: writes 5, adding 3 + 2."}},
   {"n": 7, "say": "A row goes across and a column goes down.", "ask": "How many in 3 rows of 5?", "look_for": {"right": "15. 5 + 5 + 5 = 15 and 3 × 5 = 15.", "mistake": "Writes 3 + 5 = 8, adding rows and the row size."}},
   {"n": 8, "say": "Let's read the rows of apples.", "ask": "How many apples in all?", "look_for": {"right": "15 · 3 × 5 = 15", "mistake": "Writes 3 + 5 = 8: adds the rows and the apples in a row."}},
   {"n": 9, "say": "Now read the same apples by columns.", "ask": "How many apples are there in all?", "look_for": {"right": "15 · 5 × 3 = 15", "mistake": "Thinks the total changes when we read columns."}},

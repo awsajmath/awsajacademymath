@@ -33,7 +33,7 @@
    "say": "Look at our path: today we read and plot coordinates on a grid.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to find the volume of a cuboid.",
+    "right": "We learned to find the volume of a rectangular prism.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the y-coordinate of (5, 7)?",
    "look_for": {
     "right": "5: (0, 0) · 6: 7 · 7: (6, 8)",

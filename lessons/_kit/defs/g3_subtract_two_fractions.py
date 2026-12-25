@@ -175,8 +175,8 @@ for p, g in zip(L["ido"], [
     _gd(point="Count back on the number line: start at 7 sixths, 5 jumps back, land on 2 sixths.",
         say="“Start at 7 sixths. Count back: 6, 5, 4, 3, 2 sixths.”", student="“7 sixths subtract 5 sixths is 2 sixths.”",
         steps=["Put a finger on 7 sixths.", "Jump back 5 sixths.", "Read where you land: 2 sixths."],
-        ell="Count back together with a finger on each tick.", tier2="Draw each jump; count the arcs aloud.",
-        watch="Counting the start tick as a jump (3 sixths). Response: “A jump goes from tick to tick.”"),
+        ell="Count back together with a finger on each tick mark.", tier2="Draw each jump; count the arcs aloud.",
+        watch="Counting the start check as a jump (3 sixths). Response: “A jump goes from tick mark to tick mark.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="4 fifths, cross out 2 fifths, 2 fifths left.", say="“Cross out 2. What is left?”",
@@ -216,7 +216,7 @@ for p, g in zip(L["youdo"], [
         watch="Circling c (adding). Response: “Difference: subtract.”"),
     _gd(point="★★ Count back 6 eighths from 13 eighths: land on 7 eighths.",
         steps=["Put a finger on 13 eighths.", "Jump back 6 eighths.", "Read where you land: 7 eighths."],
-        tell="“Count the jumps, not the ticks.”", ell="Count back aloud: 12, 11, 10, 9, 8, 7 eighths.",
+        tell="“Count the jumps, not the tick marks.”", ell="Count back aloud: 12, 11, 10, 9, 8, 7 eighths.",
         tier2="Mark each jump with a pencil arc.", watch="Landing on 8 eighths. Response: “Start counting with the first jump.”"),
     _gd(point="★★★ 2 steps: children = 12 twelfths − 7 twelfths = 5 twelfths; no glasses = 5 twelfths − 2 twelfths = 3 twelfths.",
         steps=["All the people are 12 twelfths.", "Subtract the adults: 5 twelfths are children.", "Subtract the children with glasses: 3 twelfths."],
@@ -263,7 +263,7 @@ TK = lambda d, a, b: S([f"Fold a paper strip into {d} equal parts ({W_[d]}).", f
                        f"“{a} {W_[d]} subtract {b} {W_[d]} is {a - b} {W_[d]}. The parts are still {W_[d]}.”", "Say the unit every time: “fifths”, not just numbers.", [fbar(d, a)])
 NLB = lambda d, a, b: S([f"Make a floor number line in {W_[d]} with tape.", f"Stand on {a} {W_[d]}.", f"Step back {b} times: {a - b} {W_[d]}."],
                         [f"Draw a number line from 0 to 2 in {W_[d]}.", f"Draw {b} jumps back from {a} {W_[d]}."],
-                        f"“Each jump back is 1 {W_[d][:-1]}. Count the jumps, not the ticks.”", "Use fraction strips under the number line.", [ntool(d, 0, 2, a, [(a / d, (a - b) / d)])])
+                        f"“Each jump back is 1 {W_[d][:-1]}. Count the jumps, not the tick marks.”", "Use fraction strips under the number line.", [ntool(d, 0, 2, a, [(a / d, (a - b) / d)])])
 SUP = {
     "prereq": [S(["Color 3 parts of a sevenths strip.", "Color 2 more: 5 sevenths."], ["Draw a bar of 7 parts. Shade 3, then 2."], "“Add the numerators. The parts stay sevenths.”",
                  "Say: 3 sevenths and 2 more sevenths.", [fbar(7, 5)]),

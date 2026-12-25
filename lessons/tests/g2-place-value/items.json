@@ -40,7 +40,7 @@
     },
     {
      "id": "G2_Partition_numbers_to_100",
-     "title": "Partition numbers to 100",
+     "title": "Break apart numbers to 100",
      "week": "W01",
      "codes": [
       "2.NBT.A.1",
@@ -70,7 +70,7 @@
     },
     {
      "id": "G2_Partition_numbers_to_1000",
-     "title": "Partition numbers to 1,000",
+     "title": "Break apart numbers to 1,000",
      "week": "W02",
      "codes": [
       "2.NBT.A.1",
@@ -80,7 +80,7 @@
     },
     {
      "id": "G2_Flexible_partitioning_of_numbers_to_1000",
-     "title": "Flexible partitioning of numbers to 1,000",
+     "title": "Break apart numbers to 1,000 in different ways",
      "week": "W02",
      "codes": [
       "2.NBT.A.3"
@@ -216,7 +216,7 @@
       "level": "WARN",
       "where": "G2.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Partition numbers to 100\" (G2_Partition_numbers_to_100, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Break apart numbers to 100\" (G2_Partition_numbers_to_100, W01) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -228,7 +228,7 @@
       "level": "WARN",
       "where": "G2.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Flexible partitioning of numbers to 1,000\" (G2_Flexible_partitioning_of_numbers_to_1000, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Break apart numbers to 1,000 in different ways\" (G2_Flexible_partitioning_of_numbers_to_1000, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -308,8 +308,8 @@
        ],
        "review": false,
        "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-       "prompt": "Partition 518.",
-       "form_prompt": "Partition 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Break apart 518.",
+       "form_prompt": "Break apart 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -321,8 +321,8 @@
        "paper_answer": "518 = 500 + 10 + 8",
        "answer_full": "518 = 500 + 10 + 8",
        "points": 1,
-       "help": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Break apart 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Break apart 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "518 = ___ + ___ + ___",
        "scoring": "auto",
@@ -330,7 +330,7 @@
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
-        "title": "Partition numbers to 1,000",
+        "title": "Break apart numbers to 1,000",
         "url": "/lessons/g2-partition-numbers-to-1000/",
         "week": "W02",
         "problem": "Exit ticket 1",
@@ -670,7 +670,7 @@
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
-        "title": "Partition numbers to 1,000",
+        "title": "Break apart numbers to 1,000",
         "url": "/lessons/g2-partition-numbers-to-1000/",
         "week": "W02",
         "problem": "You Do 1",
@@ -954,7 +954,7 @@
     },
     {
      "id": "G2_Partition_numbers_to_100",
-     "title": "Partition numbers to 100",
+     "title": "Break apart numbers to 100",
      "week": "W01",
      "codes": [
       "2.NBT.A.1",
@@ -984,7 +984,7 @@
     },
     {
      "id": "G2_Partition_numbers_to_1000",
-     "title": "Partition numbers to 1,000",
+     "title": "Break apart numbers to 1,000",
      "week": "W02",
      "codes": [
       "2.NBT.A.1",
@@ -1003,7 +1003,7 @@
     },
     {
      "id": "G2_Flexible_partitioning_of_numbers_to_1000",
-     "title": "Flexible partitioning of numbers to 1,000",
+     "title": "Break apart numbers to 1,000 in different ways",
      "week": "W02",
      "codes": [
       "2.NBT.A.3"
@@ -1097,13 +1097,13 @@
       "level": "WARN",
       "where": "G2.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Partition numbers to 100\" (G2_Partition_numbers_to_100, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Break apart numbers to 100\" (G2_Partition_numbers_to_100, W01) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Flexible partitioning of numbers to 1,000\" (G2_Flexible_partitioning_of_numbers_to_1000, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Break apart numbers to 1,000 in different ways\" (G2_Flexible_partitioning_of_numbers_to_1000, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1215,8 +1215,8 @@
        ],
        "review": false,
        "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-       "prompt": "Partition 518.",
-       "form_prompt": "Partition 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Break apart 518.",
+       "form_prompt": "Break apart 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -1228,8 +1228,8 @@
        "paper_answer": "518 = 500 + 10 + 8",
        "answer_full": "518 = 500 + 10 + 8",
        "points": 1,
-       "help": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Break apart 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Break apart 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "518 = ___ + ___ + ___",
        "scoring": "auto",
@@ -1237,7 +1237,7 @@
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
-        "title": "Partition numbers to 1,000",
+        "title": "Break apart numbers to 1,000",
         "url": "/lessons/g2-partition-numbers-to-1000/",
         "week": "W02",
         "problem": "Exit ticket 1",
@@ -1582,7 +1582,7 @@
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
-        "title": "Partition numbers to 1,000",
+        "title": "Break apart numbers to 1,000",
         "url": "/lessons/g2-partition-numbers-to-1000/",
         "week": "W02",
         "problem": "You Do 1",
@@ -1827,7 +1827,7 @@
     },
     {
      "id": "G2_Partition_numbers_to_100",
-     "title": "Partition numbers to 100",
+     "title": "Break apart numbers to 100",
      "week": "W02",
      "codes": [
       "2.NBT.A.1",
@@ -1866,7 +1866,7 @@
     },
     {
      "id": "G2_Partition_numbers_to_1000",
-     "title": "Partition numbers to 1,000",
+     "title": "Break apart numbers to 1,000",
      "week": "W03",
      "codes": [
       "2.NBT.A.1",
@@ -1945,7 +1945,7 @@
       "level": "WARN",
       "where": "G2.NBT.1 Essential",
       "rule": "sampled",
-      "msg": "\"Partition numbers to 100\" (G2_Partition_numbers_to_100, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Break apart numbers to 100\" (G2_Partition_numbers_to_100, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -2138,8 +2138,8 @@
        ],
        "review": false,
        "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-       "prompt": "Partition 518.",
-       "form_prompt": "Partition 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Break apart 518.",
+       "form_prompt": "Break apart 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -2151,8 +2151,8 @@
        "paper_answer": "518 = 500 + 10 + 8",
        "answer_full": "518 = 500 + 10 + 8",
        "points": 1,
-       "help": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Break apart 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Break apart 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "518 = ___ + ___ + ___",
        "scoring": "auto",
@@ -2160,7 +2160,7 @@
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
-        "title": "Partition numbers to 1,000",
+        "title": "Break apart numbers to 1,000",
         "url": "/lessons/g2-partition-numbers-to-1000/",
         "week": "W03",
         "problem": "Exit ticket 1",
@@ -2504,7 +2504,7 @@
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-5.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
-        "title": "Partition numbers to 1,000",
+        "title": "Break apart numbers to 1,000",
         "url": "/lessons/g2-partition-numbers-to-1000/",
         "week": "W03",
         "problem": "You Do 1",

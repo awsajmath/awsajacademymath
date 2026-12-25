@@ -2,7 +2,7 @@
 Sources: WRM Y3 Autumn Block 2 Step 4 teaching slides, worksheet and answers, and its Guide D teaching guide
 (Curriculum Hub). Pictures are redrawn for SPED/ELL: base 10 and place value counters in a compact Hundreds / Tens /
 Ones chart (hundreds added sit in a dashed blue ring, hundreds taken away are crossed out), part-whole models for
-partitioning, base 10 to cross out. A mental step: no column method, never crosses 1,000."""
+breaking apart, base 10 to cross out. A mental step: no column method, never crosses 1,000."""
 import svg
 from lessons import BOX, SBOX, yes_no, choices, _gd, coins_svg
 from defs._yb15 import fh, plus_flats, roomy, fr, frs, big, vis, w4, pvs, groups, poly, PV
@@ -49,7 +49,7 @@ L = dict(
              notes="THINK ALOUD: “400 is 4 hundreds. I cross out 4 flats.” “I know 6 − 4 = 2, so 6 hundreds minus 4 hundreds is 2 hundreds. 634 − 400 = 234.” Point: the 3 tens and 4 ones did not move."),
     ],
     wedo=[
-        dict(prompt="Partition 523. 1. Work out 500 + 200. 2. Work out 523 + 200.", svg=svg.part_whole(523, [500, 20, 3], r=34),
+        dict(prompt="Break apart 523. 1. Work out 500 + 200. 2. Work out 523 + 200.", svg=svg.part_whole(523, [500, 20, 3], r=34),
              work=fr("1. {B}") + fr("2. {B}"), a="700 · 723",
              notes="SAY: “523 is 500, 20 and 3.” ASK: “Add 200 to which part?” (the 500). “500 + 200 = 700. Put the parts back: 700, 20 and 3 is 723.” Partners say the stem."),
         dict(prompt="Complete the part-whole model.", svg=svg.part_whole(412, [300, None], r=46), work="", a="112 · 412 − 300 = 112",
@@ -87,7 +87,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1WDxaC6vsRcGcD0axXYK92EdF6fI_0
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Adding or subtracting 100s changes only the hundreds digit; the tens and ones stay the same: “I know 8 − 5 = 3, so 8 hundreds minus 5 hundreds is 3 hundreds.”</p>
 <div class="dnm"><b>Do not miss:</b> say the amount as hundreds (“200 is 2 hundreds”) and use the fact you know. No 0 in front: 736 − 700 = 36, not 036.</div>
-<h4>Key model</h4><p>Hundred flats (or 100 counters) on a Hundreds / Tens / Ones chart; part-whole models to partition.</p>
+<h4>Key model</h4><p>Hundred flats (or 100 counters) on a Hundreds / Tens / Ones chart; part-whole models to break apart.</p>
 <h4>Avoid</h4><p>The column method, crossing 1,000, and “just add a zero”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract facts, shapes, money, multiply.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Facts within 10: 8 − 5.</li><li>The hundreds digit of 461.</li><li>Read place value counters: 520.</li></ul>
@@ -154,10 +154,10 @@ for p, g in zip(L["ido"], [
         watch="Writing 594 or 630 (wrong place). Response: “Which place has the hundreds? Take flats.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we partition 523 and add 200.",
-        steps=["Partition: 523 is 500, 20 and 3.", "Add 200 to the 500: 700.", "Put it back together: 700, 20 and 3.", "Write 723."],
+    _gd(intro="In this problem we break apart 523 and add 200.",
+        steps=["Break apart: 523 is 500, 20 and 3.", "Add 200 to the 500: 700.", "Put it back together: 700, 20 and 3.", "Write 723."],
         tools=[PW(523, [500, 20, 3]), PV(523)],
-        point="Partition to see the hundreds; add 100s to the hundreds part only.", say="“Which part do we add 200 to? Why?”",
+        point="Break apart to see the hundreds; add 100s to the hundreds part only.", say="“Which part do we add 200 to? Why?”",
         student="“500 + 200 = 700, so 523 + 200 = 723.”",
         ell="Point to each circle: “part, part, part, whole”. Frame: “I add 200 to ___.”",
         tier2="Build 523 with flats, rods and cubes in 3 piles, one for each part.",

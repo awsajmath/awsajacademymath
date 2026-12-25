@@ -36,7 +36,7 @@ def group_bars(d, groups, per, w=420, h=42, cols=("#5b9bd5", "#f4a940")):
 
 def timeline(t0, t1, marks=(), w=560, fs=26):
     """an open time number line from t0 to t1 ("2:45", "3:30") drawn to scale, with the times in marks (for example
-    the next hour, "3:00") marked as well, to count on along. Replaces the sheet's bare line with 2 end ticks."""
+    the next hour, "3:00") marked as well, to count on along. Replaces the sheet's bare line with 2 end tick marks."""
     def mins(t):
         h, m = t.split(":")
         return int(h) * 60 + int(m)

@@ -5,27 +5,27 @@
   {
    "for": "wedo-3",
    "k": 0,
-   "item": "dict(prompt=\"The jug is half full. It has 4 L of water. Find the capacity of the jug.\", svg=jug(4, maxv=8, n=8, labels=[4], unit=\"L\", fs=34, w=148),\n work=fr(\"The capacity is {B} L.\"), a=\"8 L\")",
-   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 4, &quot;max&quot;: 8, &quot;step&quot;: 1, &quot;minor&quot;: 1, &quot;unit&quot;: &quot;l&quot;}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 4, &quot;max&quot;: 8, &quot;step&quot;: 1, &quot;minor&quot;: 1, &quot;unit&quot;: &quot;l&quot;}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [4, 4], &quot;answer&quot;: 8}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;jumps&quot;: [[0, 4, &quot;+4&quot;], [4, 8, &quot;+4&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we find capacity.</p><h4>Teaching point</h4><p>Half full is 4 L. Full is 2 halves: 4 + 4 = 8 L. That is the capacity.</p><h4>How to do it</h4><ol><li>The water is half: 4 L.</li><li>Full is 2 halves.</li><li>4 + 4 = 8 L.</li></ol><h4>ELL access</h4><p>Students say: “Half full is 4 L. / *Full* is 2 halves. | 4 + 4 = [8]. / The capacity is [8] L.”</p><h4>Tier 2-3 access</h4><p>Give the first step: half is 4 L, full is 2 halves is written. Student does 4 + 4.</p><h4>Watch for</h4><p>Writing 4. Response: “Is the jug full? What is the most it holds?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 4, &quot;max&quot;: 8, &quot;step&quot;: 1, &quot;minor&quot;: 1, &quot;unit&quot;: &quot;l&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [4, 4], &quot;answer&quot;: 8}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Pour 4 L into an empty jug: half full.</li><li>Pour 4 L more: full.</li><li>Add the two amounts.</li></ol><h5>Visual</h5><ol><li>Point to the water at 4 L: half full.</li><li>Point to the top of the jug.</li><li>Add the two halves.</li></ol><h5>Teacher words</h5><p>“Half full is 4 L. Full is 2 halves, so the capacity is 8 L.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the answer on your fingers or a card.&quot;, &quot;choices&quot;: [7, 8, 9], &quot;answer&quot;: 8, &quot;correct_when&quot;: &quot;Shows 8 (fingers or the 8 card): 8 L&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 4, &quot;max&quot;: 8, &quot;step&quot;: 1, &quot;minor&quot;: 1, &quot;unit&quot;: &quot;l&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "item": "dict(prompt=\"The pitcher is half full. It has 4 L of water. Find the capacity of the pitcher.\", svg=jug(4, maxv=8, n=8, labels=[4], unit=\"L\", fs=34, w=148),\n work=fr(\"The capacity is {B} L.\"), a=\"8 L\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 4, &quot;max&quot;: 8, &quot;step&quot;: 1, &quot;minor&quot;: 1, &quot;unit&quot;: &quot;l&quot;}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 4, &quot;max&quot;: 8, &quot;step&quot;: 1, &quot;minor&quot;: 1, &quot;unit&quot;: &quot;l&quot;}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [4, 4], &quot;answer&quot;: 8}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;jumps&quot;: [[0, 4, &quot;+4&quot;], [4, 8, &quot;+4&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we find capacity.</p><h4>Teaching point</h4><p>Half full is 4 L. Full is 2 halves: 4 + 4 = 8 L. That is the capacity.</p><h4>How to do it</h4><ol><li>The water is half: 4 L.</li><li>Full is 2 halves.</li><li>4 + 4 = 8 L.</li></ol><h4>ELL access</h4><p>Students say: “Half full is 4 L. / *Full* is 2 halves. | 4 + 4 = [8]. / The capacity is [8] L.”</p><h4>Tier 2-3 access</h4><p>Give the first step: half is 4 L, full is 2 halves is written. Student does 4 + 4.</p><h4>Watch for</h4><p>Writing 4. Response: “Is the pitcher full? What is the most it holds?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 4, &quot;max&quot;: 8, &quot;step&quot;: 1, &quot;minor&quot;: 1, &quot;unit&quot;: &quot;l&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [4, 4], &quot;answer&quot;: 8}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Pour 4 L into an empty pitcher: half full.</li><li>Pour 4 L more: full.</li><li>Add the two amounts.</li></ol><h5>Visual</h5><ol><li>Point to the water at 4 L: half full.</li><li>Point to the top of the pitcher.</li><li>Add the two halves.</li></ol><h5>Teacher words</h5><p>“Half full is 4 L. Full is 2 halves, so the capacity is 8 L.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the answer on your fingers or a card.&quot;, &quot;choices&quot;: [7, 8, 9], &quot;answer&quot;: 8, &quot;correct_when&quot;: &quot;Shows 8 (fingers or the 8 card): 8 L&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 4, &quot;max&quot;: 8, &quot;step&quot;: 1, &quot;minor&quot;: 1, &quot;unit&quot;: &quot;l&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
    "steps": {
-    "goal": "We find: the capacity of the jug.",
+    "goal": "We find: the capacity of the pitcher.",
     "steps": [
-     "Half of the jug holds 4 L.",
+     "Half of the pitcher holds 4 L.",
      "The other half holds 4 L too.",
-     "Capacity is how much a full jug holds.",
+     "Capacity is how much a full pitcher holds.",
      "So 4 + 4 = 8. The capacity is 8 L."
     ],
-    "why": "2 equal halves make the whole jug.",
+    "why": "2 equal halves make the whole pitcher.",
     "say": [
      "Half is 4 L.",
      "4 and 4 make 8.",
      "The capacity is 8 L."
     ],
-    "answer": "The capacity of the jug is 8 L.",
+    "answer": "The capacity of the pitcher is 8 L.",
     "pic": {
      "make": [
       [
-       "Pour 4 L of water in a jug. It is half full.",
+       "Pour 4 L of water in a pitcher. It is half full.",
        {
         "k": "own",
         "crop": [
@@ -86,7 +86,7 @@
      ],
      "see": [
       [
-       "Look at the jug. The water is 4 L. It is half full.",
+       "Look at the pitcher. The water is 4 L. It is half full.",
        {
         "k": "own",
         "marks": [
@@ -281,7 +281,7 @@
     "right": "8 L",
     "mistake": "Writes 4 L, giving the water, not the capacity."
    },
-   "materials": "1 jug (8 L) per group, 1 jug (4 L) per group"
+   "materials": "1 pitcher (8 L) per group, 1 pitcher (4 L) per group"
   }
  ]
 }

@@ -310,11 +310,11 @@ add_support(L, {
 })
 
 L["warm4_guides"] = [
-    _gd(intro="In this box we count the dots on a dice.", steps=["Look at the dots.", "Say how many without counting.", "Count to check. Write 5."],
+    _gd(intro="In this box we count the dots on a die.", steps=["Look at the dots.", "Say how many without counting.", "Count to check. Write 5."],
         point="The 5 pattern is 4 corners and 1 in the middle. We can see 5 at once.", ell="Frame: “There are 5 dots.”",
         tier2="Touch each dot as you count.", watch="Counting the middle dot twice. Response: “Touch each dot once.”",
         tools=[{"k": "dotcards", "n": 5, "layout": "dice"}],
-        support=S(["Put 5 counters in the dice pattern.", "Touch and count: 1, 2, 3, 4, 5."], ["Draw the 5 dots.", "Tick each dot as you count."],
+        support=S(["Put 5 counters in the dice pattern.", "Touch and count: 1, 2, 3, 4, 5."], ["Draw the 5 dots.", "Check off each dot as you count."],
                   "“4 corners and 1 in the middle make 5.”", [{"k": "dice", "n": 1, "value": 5}, {"k": "tenframe", "count": 5}])),
     _gd(intro="In this box we compare 2 ribbons.", steps=["Look at the left ends: they line up.", "Look at the right ends.", "Circle the ribbon that goes further: the bottom one."],
         point="When the ends line up, the longer ribbon goes further at the other end.", ell="Frame: “The bottom ribbon is longer.”",
@@ -330,13 +330,13 @@ L["warm4_guides"] = [
         tools=[{"k": "numbertrack", "from": 10, "to": 7, "hide": [7]}],
         support=S(["Build cube towers of 10, 9 and 8.", "Lift 1 cube off 8: 7."], ["Draw the track 10, 9, 8, ___.", "Jump back 1 box: 7."],
                   "“Back 1 is 1 less: 7.”", [{"k": "numbertrack", "from": 10, "to": 7, "hide": [7]}, {"k": "fingers", "n": 7, "hide": True}])),
-    _gd(intro="In this box we read a number line.", steps=["Find 10 at the start.", "Count on along the ticks: 11, 12 ... 17.", "Write 17."],
-        point="Each tick is 1 more. We count the ticks from 10 to the arrow.", ell="Frame: “The arrow is on 17.”",
-        tier2="Put a finger on 10 and jump along the ticks.", watch="Writing 16 or 18. Response: “Count each tick once.”",
+    _gd(intro="In this box we read a number line.", steps=["Find 10 at the start.", "Count on along the tick marks: 11, 12 ... 17.", "Write 17."],
+        point="Each tick mark is 1 more. We count the tick marks from 10 to the arrow.", ell="Frame: “The arrow is on 17.”",
+        tier2="Put a finger on 10 and jump along the tick marks.", watch="Writing 16 or 18. Response: “Count each tick mark once.”",
         tools=[{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [{"at": 17, "show": "?"}], "answer": 17}],
         support=S(["Make a floor line 10 to 20 with tape.", "Start on 10. Jump and count: 11, 12 ... 17."],
-                  ["Draw a line 10 to 20 with ticks.", "Jump from 10 to the arrow, counting each tick."],
-                  "“Each tick is 1 more. 7 jumps after 10 is 17.”",
+                  ["Draw a line 10 to 20 with tick marks.", "Jump from 10 to the arrow, counting each tick mark."],
+                  "“Each tick mark is 1 more. 7 jumps after 10 is 17.”",
                   [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [{"at": 17, "show": "?"}], "answer": 17},
                    {"k": "tenframe", "count": 17, "frames": 2}])),
 ]

@@ -209,7 +209,7 @@ _add26(L, {
     "prereq": [
         (None, _S(["Put 3 red and 2 yellow counters on a five frame.", "Count only the red: 3."], ["Color 3 dots red and 2 dots yellow.", "Count the red dots: 3."],
                   "“The red counters are one part: 3.”", [{"k": "dotcards", "n": 5, "layout": "frame", "parts": [3, 2]}, PWT(5, 3, 2)])),
-        (None, _S(["Line up 4 beanbags.", "Move each one as you count: 1, 2, 3, 4."], ["Draw 4 dots.", "Tick each dot as you count."], "“One touch, one number: 4.”",
+        (None, _S(["Line up 4 beanbags.", "Move each one as you count: 1, 2, 3, 4."], ["Draw 4 dots.", "Check off each dot as you count."], "“One touch, one number: 4.”",
                   [{"k": "counters", "n": 4, "color": "red"}, {"k": "fingers", "n": 4}])),
     ],
     "ido": [(None, HOOP(3, 2)), (None, HOOP(4, 1))],
@@ -244,7 +244,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count the balls.", steps=["Touch each ball.", "Count: 1, 2, 3, 4.", "Circle 4."],
         point="One number for each ball. The last number is how many: 4.", ell="Frame: “There are 4 balls.”", tier2="Put a counter on each ball.",
         watch="Counting a ball twice. Response: “Touch each ball once.”", tools=[{"k": "objects", "kind": "ball", "n": 4, "color": "red"}],
-        support=_S(["Put a counter on each ball.", "Move each one as you count: 1 to 4."], ["Draw 4 dots.", "Tick each dot as you count."],
+        support=_S(["Put a counter on each ball.", "Move each one as you count: 1 to 4."], ["Draw 4 dots.", "Check off each dot as you count."],
                    "“The last number tells how many: 4.”", [{"k": "counters", "n": 4, "color": "red"}, {"k": "numcards", "from": 3, "to": 5}])),
     _gd(intro="In this box we find the shape with no corners.", steps=["Look at the 3 shapes.", "Count the corners of each.", "Circle the circle: 0 corners."],
         point="A circle is round: it has no corners. Triangles have 3 corners.", ell="Frame: “The circle has no corners.”", tier2="Trace each shape with a finger.",

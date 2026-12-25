@@ -233,7 +233,7 @@ for p, g in zip(L["youdo"], [
         tier2="Forced choice: “Is 43 quarters about 4 wholes or about 10 wholes?” Then divide with a times table square.",
         watch="Agreeing with Dhiyab because the digits look right. “Divide 43 by 4. What do you get?”",
         reveals="Whether students divide or read digits. Skip if overloaded."),
-    _gd(point="★★★ Work backwards: 27 ÷ 5 = 5 r 2, so the number is 5.",
+    _gd(point="★★★ Work backward: 27 ÷ 5 = 5 r 2, so the number is 5.",
         steps="1. The box is the whole and the denominator. 2. Try a number: 27 ÷ it. 3. Check the answer is the same number and the remainder is 2. 4. 27 ÷ 5 = 5 r 2, so 5.",
         tell="“The same number goes in every box. Try a number and check it.”",
         ell="Frame: “I tried ___. 27 ÷ ___ = ___ r ___. It works / does not work.”",

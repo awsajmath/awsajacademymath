@@ -46,7 +46,7 @@
  "wedo-0": {
   "goal": "We find: 1 pint = ? cups.",
   "steps": [
-   "Pour cups into a pint jug until it is full.",
+   "Pour cups into a pint pitcher until it is full.",
    "Count the cups.",
    "So 1 pint = 2 cups."
   ],
@@ -75,7 +75,7 @@
  "youdo-0": {
   "goal": "We find: 1 quart = ? pints.",
   "steps": [
-   "Pour pints into a quart jug until it is full.",
+   "Pour pints into a quart pitcher until it is full.",
    "Count the pints.",
    "So 1 quart = 2 pints."
   ],
@@ -379,7 +379,7 @@
  "pre-2": {
   "goal": "We decide: which holds more?",
   "steps": [
-   "Think: fill the cup. Pour it into the gallon jug.",
+   "Think: fill the cup. Pour it into the gallon pitcher.",
    "It takes many cups to fill a gallon.",
    "So circle the gallon. It holds more."
   ],
@@ -393,8 +393,8 @@
    "fp": "df0q1y",
    "see": [
     ["Look at the cup. Think: we fill it with water.", {"k": "own", "marks": [["ring", 132, 95, 64, 60]]}],
-    ["Pour 1 cup of water into the gallon jug. It fills only a small part.", {"k": "own", "marks": [["fill", 11, 140, 106, 7, "b"], ["path", "M160,96 C160,-20 100,-30 78,-14", "r"], ["arrow", 82, -17, 66, 6, "r"], ["path", "M10,140 H117", "b"]], "crop": [0, -34, 206, 218]}],
-    ["So think: can the cup hold all the water from the jug? Circle the one that holds more.", {"k": "own", "marks": [["path", "M66,6 C70,-34 150,-30 158,60", "r"], ["arrow", 157, 56, 160, 96, "r"]], "crop": [0, -34, 206, 218]}]
+    ["Pour 1 cup of water into the gallon pitcher. It fills only a small part.", {"k": "own", "marks": [["fill", 11, 140, 106, 7, "b"], ["path", "M160,96 C160,-20 100,-30 78,-14", "r"], ["arrow", 82, -17, 66, 6, "r"], ["path", "M10,140 H117", "b"]], "crop": [0, -34, 206, 218]}],
+    ["So think: can the cup hold all the water from the pitcher? Circle the one that holds more.", {"k": "own", "marks": [["path", "M66,6 C70,-34 150,-30 158,60", "r"], ["arrow", 157, 56, 160, 96, "r"]], "crop": [0, -34, 206, 218]}]
    ]
   }
  },

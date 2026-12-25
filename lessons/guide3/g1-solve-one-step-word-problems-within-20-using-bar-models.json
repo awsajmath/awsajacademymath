@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 2 + 3 + 5?", "look_for": {"right": "1: 10 · 2: 14 · 3: 3 · 4: 10", "mistake": "Box 3: counts a side twice and writes 4."}},
   {"n": 4, "say": "Today we draw a bar model to solve a word problem within 20.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find a missing number so both sides of = are equal.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about parts.", "ask": "What goes with 5 to make 9?", "look_for": {"right": "5: 4 · 6: 13 · 7: 8", "mistake": "5: writes 14, adding."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "What is 12 − 4?", "look_for": {"right": "5: 4 · 6: 13 · 7: 8", "mistake": "6: writes 12, counting 8 again."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "What is 12 − 4?", "look_for": {"right": "5: 4 · 6: 13 · 7: 8", "mistake": "6: writes 12, counting 8 again."}},
   {"n": 7, "say": "Mark the missing number with a question mark.", "ask": "If a part is missing, do we add or take away?", "look_for": {"right": "We take away.", "mistake": "Adds when a part is missing."}},
   {"n": 8, "say": "In all means find the whole.", "ask": "What is 8 + 5?", "look_for": {"right": "8 + 5 = 13 pens", "mistake": "Writes 3, taking away."}},
   {"n": 9, "say": "15 is the whole, so take away.", "ask": "What is 15 − 6?", "look_for": {"right": "15 − 6 = 9 dates", "mistake": "Writes 21, adding."}},

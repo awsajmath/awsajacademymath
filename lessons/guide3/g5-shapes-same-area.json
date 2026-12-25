@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is 3 × 3?",
    "look_for": {
     "right": "5: 6 · 6: 24 · 7: 1 × 8 and 2 × 4",
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 7 × 3?",
    "look_for": {
     "right": "1: 21 cm² · 2: 2 of: 1 by 12, 2 by 6, 3 by 4",

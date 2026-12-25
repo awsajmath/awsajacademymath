@@ -2662,7 +2662,7 @@
     "swap array: L-shape 9,3,4,3,5,6 m; area 42 and perimeter 30 hidden as ?; no split line.",
     "fix numbers: Planned tool (not built, not loadable): sides 9, 3, 4, 3, 5, 6; area 42, perimeter 30."
    ],
-   "ctx": "8}]\"></div><h5>Visual</h5><ol><li>Draw a split line on the shape.</li><li>Write each area: 27 + 15 = 42.</li><li>Tick each side as you add: 9 + 3 + 4 + 3 + 5 + 6 = 30.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 8}]\"></div><h5>Teacher words</h5><p>“Split for area. Tick every side for perimeter.”</p></details>"
+   "ctx": "8}]\"></div><h5>Visual</h5><ol><li>Draw a split line on the shape.</li><li>Write each area: 27 + 15 = 42.</li><li>Check off each side as you add: 9 + 3 + 4 + 3 + 5 + 6 = 30.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 8}]\"></div><h5>Teacher words</h5><p>“Split for area. Check off every side for perimeter.”</p></details>"
   },
   {
    "q": "pre-2",
@@ -3877,7 +3877,7 @@
     }
    ],
    "why": [
-    "drop numberline: Partitioning 36.205 and 8.47; chart shows it, a 30-36 jump does not.",
+    "drop numberline: Breaking apart 36.205 and 8.47; chart shows it, a 30-36 jump does not.",
     "drop base10: 30 + 6 blocks miss the decimal parts; chart covers 0.2 and 0.4 + 0.07."
    ]
   },
@@ -4566,7 +4566,7 @@
     }
    ],
    "why": [
-    "drop numbertrack: Grid map shows facing left and moving right = backwards 2.",
+    "drop numbertrack: Grid map shows facing left and moving right = backward 2.",
     "drop numberline: Facing vs moving direction; grid map with the bus facing left covers it."
    ]
   },
@@ -4631,8 +4631,8 @@
     }
    ],
    "why": [
-    "drop numbertrack: Grid map shows the bus facing left: forwards is left.",
-    "drop numberline: Forwards depends on facing; grid map covers it, number line does not."
+    "drop numbertrack: Grid map shows the bus facing left: forward is left.",
+    "drop numberline: Forward depends on facing; grid map covers it, number line does not."
    ]
   },
   {
@@ -4699,7 +4699,7 @@
     }
    ],
    "why": [
-    "drop numbertrack: Grid map shows the car facing left, moving right: backwards.",
+    "drop numbertrack: Grid map shows the car facing left, moving right: backward.",
     "drop numberline: Facing vs moving direction; grid map covers it, number line does not."
    ]
   },
@@ -4895,7 +4895,7 @@
    ],
    "why": [
     "drop numbertrack: Only direction asked; gridmap with the car shows it.",
-    "drop numberline: Grid map and number track already show forwards."
+    "drop numberline: Grid map and number track already show forward."
    ]
   },
   {
@@ -4981,7 +4981,7 @@
     }
    ],
    "why": [
-    "drop numberline: Grid map and number track already show forwards 3."
+    "drop numberline: Grid map and number track already show forward 3."
    ]
   },
   {
@@ -5062,7 +5062,7 @@
     }
    ],
    "why": [
-    "drop numberline: Grid map and number track already show backwards 2."
+    "drop numberline: Grid map and number track already show backward 2."
    ]
   },
   {
@@ -13229,7 +13229,7 @@
     }
    ],
    "why": [
-    "drop numberline: Partition 0.648 by place; chart covers it, number line adds little."
+    "drop numberline: Break apart 0.648 by place; chart covers it, number line adds little."
    ]
   }
  ],
@@ -14716,7 +14716,7 @@
     }
    ],
    "why": [
-    "drop numbertrack: Direction idea; grid map and turns already show forwards = facing way."
+    "drop numbertrack: Direction idea; grid map and turns already show forward = facing way."
    ]
   },
   {
@@ -16897,7 +16897,7 @@
    "why": [
     "Counting sides, faces or vertices; shape hunt does not count them."
    ],
-   "ctx": "t;vertices&quot;]}]\"></div><h5>Teacher words</h5><p>“Cuboid 8. Cylinder 0.”</p></details>"
+   "ctx": "t;vertices&quot;]}]\"></div><h5>Teacher words</h5><p>“Rectangular prism 8. Cylinder 0.”</p></details>"
   },
   {
    "q": "fit-18dec-all g1-count-vertices-on-3d-shapes#15",
@@ -19488,7 +19488,7 @@
    "why": [
     "This problem counts edges (or faces); matching real things to shapes does not count them, and 3D shapes already does."
    ],
-   "ctx": "></div><h5>Teacher words</h5><p>“A face is a flat surface. A cuboid has 6.”</p></details>"
+   "ctx": "></div><h5>Teacher words</h5><p>“A face is a flat surface. A rectangular prism has 6.”</p></details>"
   },
   {
    "q": "fit-18dec g1-count-edges-on-3d-shapes#4",
@@ -20462,7 +20462,7 @@
     }
    ],
    "why": [
-    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+    "Same glasses with the problem's levels; a pitcher, cup and bucket are different sizes, so the higher water was not always more."
    ],
    "ctx": "he same, so higher water is more water. Glass A has more. Glass B has less.”</p></details>"
   },
@@ -20545,7 +20545,7 @@
     }
    ],
    "why": [
-    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+    "Same glasses with the problem's levels; a pitcher, cup and bucket are different sizes, so the higher water was not always more."
    ],
    "ctx": "he same, so higher water is more water. Glass B has more. Glass A has less.”</p></details>"
   },
@@ -20602,7 +20602,7 @@
     }
    ],
    "why": [
-    "This problem is about half full; pour cannot ask for half and the set-up did not show it (the jug tool does)."
+    "This problem is about half full; pour cannot ask for half and the set-up did not show it (the pitcher tool does)."
    ],
    "ctx": "/h5><p>“Half full: the water stops halfway up. Not the top, not the bottom.”</p></details>"
   },
@@ -20685,7 +20685,7 @@
     }
    ],
    "why": [
-    "Two same bottles with the problem's levels; a jug and a cup are different sizes, so the level did not show which has more."
+    "Two same bottles with the problem's levels; a pitcher and a cup are different sizes, so the level did not show which has more."
    ],
    "ctx": " same, so higher water is more water. Bottle B has more. Bottle A has less.”</p></details>"
   },
@@ -20784,7 +20784,7 @@
     }
    ],
    "why": [
-    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+    "Same glasses with the problem's levels; a pitcher, cup and bucket are different sizes, so the higher water was not always more."
    ],
    "ctx": "h5>Teacher words</h5><p>“Same glasses: the highest water is the most water.”</p></details>"
   },
@@ -20849,7 +20849,7 @@
     }
    ],
    "why": [
-    "Same height but B is wider, as the problem says; a jug and a cup did not show that."
+    "Same height but B is wider, as the problem says; a pitcher and a cup did not show that."
    ],
    "ctx": ">Teacher words</h5><p>“Same height, but B is wider. Wider holds more water.”</p></details>"
   },
@@ -20932,7 +20932,7 @@
     }
    ],
    "why": [
-    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+    "Same glasses with the problem's levels; a pitcher, cup and bucket are different sizes, so the higher water was not always more."
    ],
    "ctx": "</div><h5>Teacher words</h5><p>“B has less, so its water is lower than A's.”</p></details>"
   },
@@ -21015,7 +21015,7 @@
     }
    ],
    "why": [
-    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+    "Same glasses with the problem's levels; a pitcher, cup and bucket are different sizes, so the higher water was not always more."
    ],
    "ctx": "he same, so higher water is more water. Glass A has more. Glass B has less.”</p></details>"
   },
@@ -21098,7 +21098,7 @@
     }
    ],
    "why": [
-    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+    "Same glasses with the problem's levels; a pitcher, cup and bucket are different sizes, so the higher water was not always more."
    ],
    "ctx": "he same, so higher water is more water. Glass B has more. Glass A has less.”</p></details>"
   },
@@ -21155,7 +21155,7 @@
     }
    ],
    "why": [
-    "This problem is about half full; pour cannot ask for half and the set-up did not show it (the jug tool does)."
+    "This problem is about half full; pour cannot ask for half and the set-up did not show it (the pitcher tool does)."
    ],
    "ctx": "/h5><p>“Half full: the water stops halfway up. Not the top, not the bottom.”</p></details>"
   },
@@ -21254,7 +21254,7 @@
     }
    ],
    "why": [
-    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+    "Same glasses with the problem's levels; a pitcher, cup and bucket are different sizes, so the higher water was not always more."
    ],
    "ctx": "h5>Teacher words</h5><p>“Same glasses: the lowest water is the least water.”</p></details>"
   },
@@ -21337,7 +21337,7 @@
     }
    ],
    "why": [
-    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+    "Same glasses with the problem's levels; a pitcher, cup and bucket are different sizes, so the higher water was not always more."
    ],
    "ctx": "he same, so higher water is more water. Glass A has more. Glass B has less.”</p></details>"
   },
@@ -21420,9 +21420,9 @@
     }
    ],
    "why": [
-    "Two same jugs with the problem's levels; a jug and a cup are different sizes, so the level did not show which has more."
+    "Two same pitchers with the problem's levels; a pitcher and a cup are different sizes, so the level did not show which has more."
    ],
-   "ctx": "re the same, so higher water is more water. Jug A has more. Jug B has less.”</p></details>"
+   "ctx": "re the same, so higher water is more water. Pitcher A has more. Pitcher B has less.”</p></details>"
   },
   {
    "q": "fit-18dec k-compare-volume#17",
@@ -21519,7 +21519,7 @@
     }
    ],
    "why": [
-    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+    "Same glasses with the problem's levels; a pitcher, cup and bucket are different sizes, so the higher water was not always more."
    ],
    "ctx": "2, 0.9]}]\"></div><h5>Teacher words</h5><p>“Least first: B, then A, then C.”</p></details>"
   },
@@ -21584,7 +21584,7 @@
     }
    ],
    "why": [
-    "Same height but A is wider, as the problem says; a jug and a cup did not show that."
+    "Same height but A is wider, as the problem says; a pitcher and a cup did not show that."
    ],
    "ctx": ">Teacher words</h5><p>“Same height, but A is wider. Wider holds more water.”</p></details>"
   },
@@ -21667,7 +21667,7 @@
     }
    ],
    "why": [
-    "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
+    "Same glasses with the problem's levels; a pitcher, cup and bucket are different sizes, so the higher water was not always more."
    ],
    "ctx": "</div><h5>Teacher words</h5><p>“A has less, so its water is lower than B's.”</p></details>"
   },
@@ -21720,7 +21720,7 @@
     }
    ],
    "why": [
-    "This problem is about half full; pour cannot ask for half and the set-up did not show it (the jug tool does)."
+    "This problem is about half full; pour cannot ask for half and the set-up did not show it (the pitcher tool does)."
    ],
    "ctx": "0.5]}]\"></div><h5>Teacher words</h5><p>“Half full: water up to the middle.”</p></details>"
   }
@@ -27026,7 +27026,7 @@
    "why": [
     "Counting sides, faces or vertices; shape hunt does not count them."
    ],
-   "ctx": "/div><h5>Teacher words</h5><p>“Each tin has 2 circle faces. 5 twos make 10.”</p></details>"
+   "ctx": "/div><h5>Teacher words</h5><p>“Each can has 2 circle faces. 5 twos make 10.”</p></details>"
   },
   {
    "q": "fit-18dec-all g1-count-faces-on-3d-shapes#6",
@@ -27097,7 +27097,7 @@
    "why": [
     "Counting sides, faces or vertices; shape hunt does not count them."
    ],
-   "ctx": "></div><h5>Teacher words</h5><p>“Tin: 2 circle faces. Cone: 1. Ball: none.”</p></details>"
+   "ctx": "></div><h5>Teacher words</h5><p>“Can: 2 circle faces. Cone: 1. Ball: none.”</p></details>"
   }
  ],
  "g1-count-vertices-on-2d-shapes": [
@@ -29416,7 +29416,7 @@
    "why": [
     "This problem sorts or counts by faces, vertices or curved surface, which the shape hunt does not do."
    ],
-   "ctx": "cher words</h5><p>“3 have a curved surface. The cuboid has only flat faces.”</p></details>"
+   "ctx": "cher words</h5><p>“3 have a curved surface. The rectangular prism has only flat faces.”</p></details>"
   },
   {
    "q": "fit-18dec-all g1-sort-3d-shapes#6",
@@ -33085,9 +33085,9 @@
     }
    ],
    "why": [
-    "The problem compares a cup and a jug."
+    "The problem compares a cup and a pitcher."
    ],
-   "ctx": "<h5>Teacher words</h5><p>“The jug can hold more. It has a greater capacity.”</p></details>"
+   "ctx": "<h5>Teacher words</h5><p>“The pitcher can hold more. It has a greater capacity.”</p></details>"
   },
   {
    "q": "fit-18dec-all k-full-and-empty#7",
@@ -36010,9 +36010,9 @@
     }
    ],
    "why": [
-    "One jug that 3 stones fill, as in the problem."
+    "One pitcher that 3 stones fill, as in the problem."
    ],
-   "ctx": "&quot;n&quot;: 3}]\"></div><h5>Teacher words</h5><p>“3 stones fill the jug.”</p></details>"
+   "ctx": "&quot;n&quot;: 3}]\"></div><h5>Teacher words</h5><p>“3 stones fill the pitcher.”</p></details>"
   }
  ],
  "pk-compare-capacity": [
@@ -36710,7 +36710,7 @@
    "why": [
     "Problem is about a flat face to stack on; party hat has no flat face."
    ],
-   "ctx": ">Teacher words</h5><p>“Flat faces stack. The cuboid is best for the bottom.”</p></details>"
+   "ctx": ">Teacher words</h5><p>“Flat faces stack. The rectangular prism is best for the bottom.”</p></details>"
   }
  ],
  "pk-describe-positions": [
@@ -37833,7 +37833,7 @@
     }
    ],
    "why": [
-    "One empty glass with nothing to pour does not show full; the jug tool shows it."
+    "One empty glass with nothing to pour does not show full; the pitcher tool shows it."
    ],
    "ctx": "t;: [0, 1]}]\"></div><h5>Teacher words</h5><p>“Full means right to the top.”</p></details>"
   },
@@ -37929,8 +37929,8 @@
     {
      "k": "pour",
      "containers": [
-      "small jug",
-      "big jug"
+      "small pitcher",
+      "big pitcher"
      ],
      "mode": "scoops",
      "scoop": "stone",
@@ -37954,9 +37954,9 @@
     }
    ],
    "why": [
-    "The problem has a small jug and a big jug; they now draw at two sizes."
+    "The problem has a small pitcher and a big pitcher; they now draw at two sizes."
    ],
-   "ctx": "<h5>Teacher words</h5><p>“More stones fit in the big jug, so it holds more.”</p></details>"
+   "ctx": "<h5>Teacher words</h5><p>“More stones fit in the big pitcher, so it holds more.”</p></details>"
   }
  ],
  "pk-explore-own-pattern-rules": [

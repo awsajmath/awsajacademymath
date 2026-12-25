@@ -79,7 +79,7 @@
  "ido-2": {
   "goal": "We decide: the name of the shape.",
   "steps": [
-   "Look at the ticks: all 4 sides are equal.",
+   "Look at the tick marks: all 4 sides are equal.",
    "Test the angles with a paper corner: no right angles.",
    "4 equal sides, no right angles: a rhombus.",
    "So circle rhombus."
@@ -179,7 +179,7 @@
  "youdo-0": {
   "goal": "We decide: the best name for the shape.",
   "steps": [
-   "Look at the ticks: all 4 sides are equal.",
+   "Look at the tick marks: all 4 sides are equal.",
    "Test the angles with a paper corner: 4 right angles.",
    "4 equal sides and 4 right angles: a square.",
    "So circle square."

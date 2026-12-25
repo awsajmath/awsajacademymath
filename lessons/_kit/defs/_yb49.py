@@ -1,4 +1,4 @@
-"""Shared helpers for year batch yb49 (G5 W21: imperial measures, miles and kilometres, shapes - same area; K W22:
+"""Shared helpers for year batch yb49 (G5 W21: customary measures, miles and kilometres, shapes - same area; K W22:
 hours, minutes and seconds; G1 W22: compare mass, compare amounts of money; G2 W22: hours and minutes (start and end
 times, durations), days and hours, minutes and seconds). Not a lesson (the leading underscore keeps it from auto-loading).
 Re-exports the yb47 / yb38 note and sheet helpers and adds big, plain pictures: a stopwatch with a digital face,

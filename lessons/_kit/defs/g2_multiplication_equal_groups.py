@@ -219,7 +219,7 @@ finish(L, {
         dict(intro="In this problem we describe 4 bags of 3 apples.",
              point="Same picture as an addition: one 3 for each bag, because each bag is a group of 3.", say="“Write one 3 for each bag.”",
              student="“4 equal groups of 3. 3 + 3 + 3 + 3 = 12.”", ell="Frame: “There are ___ bags. Each bag has ___ apples.”",
-             tier2="Tick each bag as a 3 is written.",
+             tier2="Check off each bag as a 3 is written.",
              watch="Writing 3 + 4 = 7 (adding the two numbers). Response: “4 groups with 3 in each. Count in 3s: 3, 6, 9, 12.”", tools=[EG(4, 3, "apples")]),
     ],
     "youdo": [
@@ -296,7 +296,7 @@ def _sup(p, concrete, visual, say, tools, ideas=None):
     p["guide"] = str(p.get("guide", "")) + _gd(support=s)
 CUPS = lambda g, e: [f"Put out {g} paper plates.", f"Put {e} counters on each plate.", f"Count in {e}s for altogether: {g * e}."]
 for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
-    (["Put 6 counters on a plate.", "Move each one off as you count: 1 to 6."], ["Draw 6 dots.", "Tick each dot as you count."], "“Touch, move, count: 6.”", [CT(6)]),
+    (["Put 6 counters on a plate.", "Move each one off as you count: 1 to 6."], ["Draw 6 dots.", "Check off each dot as you count."], "“Touch, move, count: 6.”", [CT(6)]),
     (["Put 4, 4 and 3 counters on 3 plates.", "Line each plate up as a tower of cubes.", "One tower is shorter: not equal."], ["Write the number under each plate: 4, 4, 3."], "“Equal means every group has the same number.”", [CT(11), EG(3, 4)]),
     (["Build 2 towers of 4 cubes: the same.", "Build towers of 4 and 2: different."], ["Draw 2 bars the same length.", "Write = between them."], "“Equal means the same.”", [{"k": "compare", "a": 4, "b": 4}]),
     (CUPS(3, 5), ["Draw 3 circles with 5 dots in each.", "Write 5 under each: 5, 10, 15."], "“3 equal groups of 5 is 15 altogether.”", [EG(3, 5, "counters"), {"k": "array", "rows": 3, "cols": 5}]),

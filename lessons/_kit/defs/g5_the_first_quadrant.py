@@ -215,7 +215,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we plot 3 points. Then we join them.", tools=[CG([(7, 1, "A"), (7, 4, "B"), (10, 1, "C")], True)],
         steps=["Read the pair.", "Go across, then up.", "Dot and label.", "Join with a ruler.", "Name the shape."],
         point="Plot pairs, then join them to make a shape.", say="“Partner A reads: across 7, up 1. Partner B marks the dot and labels it.”", student="“I go across 7, then up 1.”",
-        ell="Students say each pair aloud with “across” and “up” before plotting.", tier2="Tick each pair in the list once it is plotted. Use a counter first, then a dot.",
+        ell="Students say each pair aloud with “across” and “up” before plotting.", tier2="Check off each pair in the list once it is plotted. Use a counter first, then a dot.",
         watch="Plotting (1, 7) for A. Response: “Say the first number: 7. That is across.”"),
     _gd(intro="In this problem we find the 4th corner of a rectangle.", tools=[CG([(3, 5, ""), (9, 5, ""), (3, 1, "")])],
         steps=["Name the 3 corners.", "The new corner is below (9, 5): x is 9.", "It is across from (3, 1): y is 1.", "Plot (9, 1) and join."],
@@ -299,7 +299,7 @@ def _RD(pts):
 def _PL(pts, extra=""):
     names = ", ".join(f"{n} ({x}, {y})" for x, y, n in pts)
     return _S([FLOOR, "Read the first number: walk across. Read the second: walk up.", f"Put a counter on each point: {names}." + extra],
-              ["Finger on the origin, across, then up. Draw a dot and its letter.", "Tick each pair when it is plotted."],
+              ["Finger on the origin, across, then up. Draw a dot and its letter.", "Check off each pair when it is plotted."],
               "“The first number is across.”", [CG([(x, y, n) for x, y, n in pts], True)])
 _SUP = {
     "prereq": [

@@ -1,7 +1,7 @@
 """Grade 5 · Place value within 1 (G5 W05).
 Sources: WRM Year 6 Spring Block 3 (Decimals) Step 1 teaching slides and its Guide D teaching guide (Curriculum Hub).
 A decimal less than 1 is made of tenths, hundredths and thousandths; 10 of one place make 1 of the place to its left.
-Read and write numbers from a place value chart (counters and digits), use 0 as a placeholder, partition to
+Read and write numbers from a place value chart (counters and digits), use 0 as a placeholder, break apart to
 thousandths, give the value of a digit. Test formats practised: 4-option multiple choice, "circle all that apply",
 True / False, "Explain". Simplified for Grade 5 (SPED / ELL). Year build yb73."""
 from defs._yb73 import (N, attach, finish_warm, guide, gd, big, fr, frs, Wm, calc, mc, tf_rows, dchart, yes_no, lines,
@@ -52,7 +52,7 @@ L = dict(
     wedo=[
         dict(wide=True, prompt="Write the number. Why do we write a 0?", svg=ch(0, 0, 6, 3), work=fr("The number is {B}.") + lines(1),
              a="0.063. There are no tenths, so we write 0 in the tenths."),
-        dict(prompt="Partition 0.381.", work=big("0.381 = {B} + {B} + {B}"), a="0.3 + 0.08 + 0.001"),
+        dict(prompt="Break apart 0.381.", work=big("0.381 = {B} + {B} + {B}"), a="0.3 + 0.08 + 0.001"),
         dict(prompt="Write 0.208 in the chart.", svg=dg(None, None, None, None), a="0, 2, 0, 8"),
     ],
     youdo=[
@@ -71,7 +71,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Write the number.", svg=ch(0, 4, 6, 3), work=fr("The number is {B}."), a="0.463"),
-        dict(wide=True, prompt="Partition 0.573.", work=big("0.573 = {B} + {B} + {B}"), a="0.5 + 0.07 + 0.003"),
+        dict(wide=True, prompt="Break apart 0.573.", work=big("0.573 = {B} + {B} + {B}"), a="0.5 + 0.07 + 0.003"),
     ],
 )
 L["student_intro"] = "In this lesson we will read and write numbers less than 1. We use tenths, hundredths and thousandths."
@@ -89,15 +89,15 @@ L["guide"] = guide(
     words=["“Which column is it in?”", "“What is it worth?”", "“Why do we need the 0?”"],
     routine="Point to each column → say its name → count the counters → write 1 digit per column → read the number.",
     route=["Exchange: 10 thousandths = 1 hundredth, 10 hundredths = 1 tenth.", "Read counters into the stem: 0.352.",
-           "An empty column: write 0 (0.063).", "Partition: 0.381 = 0.3 + 0.08 + 0.001.", "Value of a digit: the 9 in 0.392 is 0.09."],
+           "An empty column: write 0 (0.063).", "Break apart: 0.381 = 0.3 + 0.08 + 0.001.", "Value of a digit: the 9 in 0.392 is 0.09."],
     ido_watch=["<b>Writes 0.35 2 or 352:</b> “1 digit in each column, then the decimal point after the ones.”",
                "<b>Says 10 thousandths = 10 hundredths:</b> “10 small counters make 1 counter to the left.”"],
     talk="Partner A points to a column and says its name. Partner B says the digit and its value: “6 hundredths: 0.06.” Swap.",
-    wedo_watch=["<b>Writes 0.63 for 0.063:</b> “How many tenths? Write that 0.”", "<b>Partitions 0.381 as 0.3 + 0.8 + 0.1:</b> “Which column is the 8 in?”"],
+    wedo_watch=["<b>Writes 0.63 for 0.063:</b> “How many tenths? Write that 0.”", "<b>Breaks apart 0.381 as 0.3 + 0.8 + 0.1:</b> “Which column is the 8 in?”"],
     stuck="Go back to real counters on a chart mat. Say each column name before writing.",
     indep="Check every student's first ★ problem within 2 minutes. Chart mats and counters on the tables.",
     skip="Protect: read a chart and the value of a digit (★). Leave the ★★★ problems if needed.",
-    exits=["0.463. Shows: reads a chart to thousandths.", "0.5 + 0.07 + 0.003. Shows: partitions to thousandths."],
+    exits=["0.463. Shows: reads a chart to thousandths.", "0.5 + 0.07 + 0.003. Shows: breaks apart to thousandths."],
     show="A chart with 0 tenths, 6 hundredths, 3 thousandths. “What is the number, and why do we need the 0?”",
     stems="“There are ___ tenths, ___ hundredths and ___ thousandths.” “The ___ is worth ___.” “We write 0 because ___.”",
     support="Place value chart mats, place value counters (1, 0.1, 0.01, 0.001), a hundred square, digit cards.",
@@ -135,7 +135,7 @@ attach(L, {
           ["Ones: 0. Tenths: 0.", "Hundredths: 6. Thousandths: 3.", "Write 0.063.", "Say why the 0 is needed."],
           "Frame: “We write 0 because there are no tenths.”", "Point to the empty column.", "Writing 0.63. Response: “Then the 6 is in the tenths. Is that right?”",
           tools=[PVD("0.063")]),
-        N("In this problem we partition.", "0.381 is 3 tenths, 8 hundredths, 1 thousandth: 0.3 + 0.08 + 0.001.", ["3 tenths = 0.3.", "8 hundredths = 0.08.", "1 thousandth = 0.001."],
+        N("In this problem we break apart.", "0.381 is 3 tenths, 8 hundredths, 1 thousandth: 0.3 + 0.08 + 0.001.", ["3 tenths = 0.3.", "8 hundredths = 0.08.", "1 thousandth = 0.001."],
           "Frame: “0.381 = ___ + ___ + ___.”", "Digit cards in a chart.", "Writing 0.3 + 0.8 + 0.1. Response: “Which column is the 8 in?”", tools=[PVD("0.381")]),
         N("In this problem we write digits in a chart.", "0.208: 0 ones, 2 tenths, 0 hundredths, 8 thousandths.", ["Say each digit and its column.", "Write 1 digit per box."],
           "Frame: “The 2 is in the tenths.”", "Read the number aloud digit by digit.", "Leaving hundredths empty. Response: “Write the 0.”", tools=[PVD("0.208")]),
@@ -149,7 +149,7 @@ attach(L, {
         N("In this problem we find a digit's value.", "The 9 is in the hundredths column, so it is worth 9 hundredths: 0.09.", ["Find the 9.", "Say the column: hundredths.", "0.09."],
           "Frame: “The 9 is worth ___.”", "Write 0.392 in a chart.", "Writing 9 or 0.9. Response: “Which column is it in?”",
           tell="“Look at the column, not just the digit.”", tools=[PVD("0.392")]),
-        N("In this problem we complete partitions.", "0.648 = 0.6 + 0.04 + 0.008. 0.405 = 0.4 + 0.005 (0 hundredths).", ["Find the missing column.", "Write its value."],
+        N("In this problem we complete ways to break apart.", "0.648 = 0.6 + 0.04 + 0.008. 0.405 = 0.4 + 0.005 (0 hundredths).", ["Find the missing column.", "Write its value."],
           "Frame: “The 4 is worth ___.”", "Chart and digit cards.", "Writing 0.4 for the first. Response: “The 4 is in the hundredths.”",
           tell="“Check which column is missing.”", tools=[PVD("0.648")]),
         N("In this problem we circle all with 3 hundredths.", "0.135 and 0.03 have 3 in the hundredths column. 0.3 is tenths; 0.703 is thousandths.",
@@ -170,7 +170,7 @@ attach(L, {
     "exit": [
         N("In this problem we read a chart.", "4 tenths, 6 hundredths, 3 thousandths: 0.463.", ["Count each column."], "Read the question aloud.",
           "Read aloud; no prompting.", "Writing 463. Note it.", reveals="Reads a chart to thousandths."),
-        N("In this problem we partition.", "0.573 = 0.5 + 0.07 + 0.003.", ["Say each column."], "Read the question aloud.",
+        N("In this problem we break apart.", "0.573 = 0.5 + 0.07 + 0.003.", ["Say each column."], "Read the question aloud.",
           "Read aloud.", "Writing 0.5 + 0.7 + 0.3. Note it.", reveals="Knows the value of each digit."),
     ],
 })
@@ -209,7 +209,7 @@ def _pv(num):
               "“Each counter's column gives its value. 10 of a place make 1 of the place to its left.”", [PVD(num), DG(int(t) * 10 + int(h))])
 _support(L, {
     "prereq": [SC(["Put 10 tenth counters in the tenths column.", "Swap them for 1 one counter."], ["Bar of 1 whole cut into 10 tenths."], "“10 tenths make 1 whole.”", [{"k": "fractionbar", "den": 10, "shaded": 10}, PVD("1")]),
-               SC(["Shade 5 parts of a 10-part strip.", "5 tenths is half the strip: 0.5."], ["Number line 0 to 1 in tenths: 0.5 is the 5th tick."], "“0.5 is 5 tenths.”", [{"k": "fractionbar", "den": 10, "shaded": 5}, PVD("0.5")]),
+               SC(["Shade 5 parts of a 10-part strip.", "5 tenths is half the strip: 0.5."], ["Number line 0 to 1 in tenths: 0.5 is the 5th tick mark."], "“0.5 is 5 tenths.”", [{"k": "fractionbar", "den": 10, "shaded": 5}, PVD("0.5")]),
                SC(["Shade 34 squares on a hundred grid: 3 full columns and 4 more.", "3 columns = 3 tenths; 4 squares = 4 hundredths."], ["Place value chart: 3 tenths, 4 hundredths."], "“A column of the grid is 1 tenth = 10 hundredths.”", [DG(34), PVD("0.34")])],
     "ido": [_pv("0.352"),
             SC(["Put 10 thousandth counters together; swap for 1 hundredth.", "10 hundredths: swap for 1 tenth. 10 tenths: swap for 1 one."], ["Draw the chart with arrows: × 10 to the left each time."],

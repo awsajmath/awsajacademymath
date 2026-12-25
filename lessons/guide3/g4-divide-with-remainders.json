@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is 13 ÷ 4, with the remainder?",
    "look_for": {
     "right": "5: 3 remainder 1 · 6: True · 7: 5",
@@ -121,9 +121,9 @@
   {
    "n": 14,
    "say": "Let's divide, then think about the students left over.",
-   "ask": "How many minibuses are needed?",
+   "ask": "How many vans are needed?",
    "look_for": {
-    "right": "254 ÷ 8 = 31 r 6, so 32 minibuses",
+    "right": "254 ÷ 8 = 31 r 6, so 32 vans",
     "mistake": "Writes 31: forgets the 6 students left."
    }
   },

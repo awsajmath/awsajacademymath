@@ -312,20 +312,20 @@
   }
  },
  "warm-1": {
-  "goal": "We find: the angle vertically opposite 40°.",
+  "goal": "We find: the angle opposite 40°.",
   "steps": [
    "The angle next to 40° is 180 − 40 = 140.",
    "140° and the opposite angle make a straight line too.",
    "So 180 − 140 = 40. The opposite angle is 40°."
   ],
-  "why": "Vertically opposite angles are equal.",
+  "why": "Vertical angles are equal.",
   "say": [
    "Opposite angles are across the cross.",
    "Opposite angles are equal."
   ],
-  "answer": "The vertically opposite angle is 40°.",
+  "answer": "The vertical angle is 40°.",
   "pic": {
-   "fp": "101lfyk",
+   "fp": "tlxmqe",
    "see": [
     ["Draw 2 lines that cross. One angle is 40°. Find the angle across from it.", {"k": "angle", "parts": [[40, "40°", "o"], [140, "", "w"], [40, "?", "o"], [140, "", "w"]]}],
     ["Look at the angle next to 40°. They make a straight line: 180 − 40 = 140.", {"k": "angle", "parts": [[40, "40°", "o"], [140, "140°", "g"], [40, "?", "o"], [140, "", "w"]]}],

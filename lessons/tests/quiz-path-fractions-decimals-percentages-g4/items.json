@@ -2610,8 +2610,8 @@
        "ccss": [
         "4.NF.C.5"
        ],
-       "prompt": "Partition 57/100 into tenths and hundredths.",
-       "form_prompt": "Partition 57/100 into tenths and hundredths. 57/100 = (a) ___ /10 + (b) ___ /100 Type the answers in order, with a ; between them.",
+       "prompt": "Break apart 57/100 into tenths and hundredths.",
+       "form_prompt": "Break apart 57/100 into tenths and hundredths. 57/100 = (a) ___ /10 + (b) ___ /100 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -2623,8 +2623,8 @@
        "paper_answer": "57/100 = 5/10 + 7/100",
        "answer_full": "57/100 = 5/10 + 7/100",
        "points": 1,
-       "help": "Partition 57/100 into tenths and hundredths. What numbers are missing in the number sentence?",
-       "read_aloud": "Partition 57/100 into tenths and hundredths. What numbers are missing in the number sentence?",
+       "help": "Break apart 57/100 into tenths and hundredths. What numbers are missing in the number sentence?",
+       "read_aloud": "Break apart 57/100 into tenths and hundredths. What numbers are missing in the number sentence?",
        "model_boxes": false,
        "answer_line": "57/100 = ___ /10 + ___ /100",
        "scoring": "auto",

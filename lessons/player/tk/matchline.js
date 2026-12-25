@@ -19,7 +19,7 @@
   const MAX = 20, TB = 540, CUBE = ['#e5484d', '#3b7dd8'], X0 = 150;
   const KW = { cups: 'cup', saucers: 'saucer', buns: 'bun', apples: 'apple', cubes: 'cube', counters: 'counter' };
   const kindOf = k => { const t = String(k || 'counter').toLowerCase().trim().replace(/ (card|shadow|box)$/, ''), n = noun1(t); if (n && drawable(n)) return n; const x = KW[t] || t; return PC.hasKind(x) ? x : PC.hasKind(x.replace(/s$/, '')) ? x.replace(/s$/, '') : 'counter'; };
-  const plural = (n, k) => W2.plural(n, k, k === 'teddy' ? 'teddies' : k === 'fish' ? 'fish' : k === 'sweet' ? 'sweets' : /(sh|ch|x|s)$/.test(k) ? k + 'es' : k + 's');
+  const plural = (n, k) => W2.plural(n, k, k === 'teddy' ? 'teddies' : k === 'fish' ? 'fish' : k === 'sweet' ? 'candies' : /(sh|ch|x|s)$/.test(k) ? k + 'es' : k + 's');
   const WORDS = { objects: ['Top row', 'Bottom row', 'Which has more?', 'more', 'fewer'], lengths: ['Top row', 'Bottom row', 'Which is longer?', 'longer', 'shorter'], towers: ['Left tower', 'Right tower', 'Which is taller?', 'taller', 'shorter'] };
   /* the rows' geometry (objects, lengths): few pictures draw big, and the drawing is only as wide as the rows need
      (no empty margin): { W, z (picture size), even (spacing), YA, YB (the rows' middles), H } */

@@ -53,7 +53,7 @@ def unit(kind, cx, cy, s, col=None):
 
 
 def jug(n=0, kind="stone", w=170, h=210, per=None, us=None, water=0):
-    """a big clear jug (handle on the right) filled from the bottom with n loose parts, or with water (0..1)."""
+    """a big clear pitcher (handle on the right) filled from the bottom with n loose parts, or with water (0..1)."""
     x0, x1, top, bot = 10, w - 10, 26, h - 6
     body = f'<path d="M{x0},{top} L{x0+6},{bot} L{x1-6},{bot} L{x1},{top} Z" fill="{GLASS}"/>'
     if water:
@@ -78,7 +78,7 @@ def jug(n=0, kind="stone", w=170, h=210, per=None, us=None, water=0):
 
 def vessel(shape, level=0.0, s=1.0, col=None):
     """a container drawn with a water level (0 empty .. 1 full): glass, tall (thin vase), bowl, bucket, bottle,
-    jug, mug, pot (big pan), eggcup, tub, flask (wide at the bottom)."""
+    pitcher, mug, pot (big pan), eggcup, tub, flask (wide at the bottom)."""
     S = {"glass": (90, 120), "tall": (56, 190), "bowl": (190, 90), "bucket": (130, 140), "bottle": (80, 180),
          "jug": (120, 150), "mug": (90, 96), "pot": (200, 130), "eggcup": (54, 60), "tub": (150, 100), "flask": (140, 150)}
     W, H = S[shape]
@@ -96,7 +96,7 @@ def vessel(shape, level=0.0, s=1.0, col=None):
     elif shape in ("glass", "bucket", "tub", "eggcup"):
         k = 0.12 if shape != "tub" else 0.06
         outline = f'M{pad},{pad+H*0.08} L{W-pad},{pad+H*0.08} L{W-pad-W*k},{H-pad} L{pad+W*k},{H-pad} Z'
-    else:                                         # tall, jug, mug, pot: straight sides
+    else:                                         # tall, pitcher, mug, pot: straight sides
         outline = f'M{pad},{pad+H*0.06} L{W-pad},{pad+H*0.06} L{W-pad},{H-pad} L{pad},{H-pad} Z'
     cid = f"v{shape}{int(level*100)}{int(W)}{int(H)}"
     body = f'<clipPath id="{cid}"><path d="{outline}"/></clipPath><path d="{outline}" fill="{GLASS}"/>'
@@ -549,7 +549,7 @@ def rings(n, per=5, s=60, gap=16):
 
 
 def die(n, s=120):
-    """a dice face (near-white, not a write-in box)."""
+    """a die face (near-white, not a write-in box)."""
     from defs._pk_a import dice
     return dice(n, s=s, face=PAPER)
 

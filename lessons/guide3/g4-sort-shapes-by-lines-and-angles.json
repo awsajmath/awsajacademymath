@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer that matches, and fix the others.",
+   "say": "Check off each answer that matches, and fix the others.",
    "ask": "Does the paper corner fit?",
    "look_for": {
     "right": "5: yes · 6: yes · 7: no",

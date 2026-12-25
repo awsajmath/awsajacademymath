@@ -31,7 +31,7 @@ ARROW_H = [(4, 1), (4, 6), (3, 6), (3, 3.5), (1, 3.5)]     # half of an arrow
 W4, WARM = w4([
     dict(q='<p class="big">6 + 4 =</p>', a="10", slide="6 + 4 = ___", strand="Add", when="fluency", calc=True),
     dict(q=f'Circle the <b>longer</b> line.{vis(wlines(200, 120))}', a="the top line", slide="Circle the longer line.", strand="Length", when="last month"),
-    dict(q=f'Count backwards.{vis(trk([20, 19, 18, None], cell=62, h=58, fs=27))}', a="17", slide="Count backwards: 20, 19, 18, ___", strand="Counting", when="last term"),
+    dict(q=f'Count backward.{vis(trk([20, 19, 18, None], cell=62, h=58, fs=27))}', a="17", slide="Count backward: 20, 19, 18, ___", strand="Counting", when="last term"),
     dict(q=f'Circle the <b>bigger</b> number.{choices([6, 9])}', a="9", slide="Circle the bigger number: 6 or 9.", strand="Compare", when="last week"),   # qw7: within 10 (was 23 or 32)
 ])
 
@@ -119,7 +119,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Let students point first. Help: count on fingers; put a finger at the start of each line; count backwards on a number track.")
+    tier2="Read every box aloud. Let students point first. Help: count on fingers; put a finger at the start of each line; count backward on a number track.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we check if the circle is cut in half.",
         steps=["Look at the 2 parts.", "Are they the same size?", "Circle yes or no."], tools=[tool("circle")],
@@ -301,7 +301,7 @@ L["warm4_guides"] = [
         tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "top line", "len": 10, "color": "red"}, {"name": "bottom line", "len": 6, "color": "blue"}], "unit": "cubes"}],
         support=S(["Cut 2 paper strips like the lines.", "Line up the left ends.", "Touch the end that sticks out: longer."], ["Draw 2 lines from one start line.", "Ring the one that goes further."],
                   "“Line up the ends. The longer one goes further.”", [{"k": "unitmeasure", "mode": "length", "items": [{"name": "top line", "len": 10, "color": "red"}, {"name": "bottom line", "len": 6, "color": "blue"}], "unit": "cubes", "units": True}])),
-    _gd(intro="In this box we count backwards from 20.", steps=["Say 20, 19, 18.", "Say the next number back.", "Write 17."],
+    _gd(intro="In this box we count backward from 20.", steps=["Say 20, 19, 18.", "Say the next number back.", "Write 17."],
         point="Counting back, each number is 1 less: after 18 comes 17.", ell="Frame: “20, 19, 18, 17.”", tier2="Point back along a number track.",
         watch="Writing 19 or 81. Response: “Back means 1 less each time.”", tools=[{"k": "numbertrack", "from": 20, "to": 15, "hide": [17]}],
         support=S(["Build towers of 20, 19 and 18 cubes, or use a bead string.", "Take 1 off each time.", "18, then 1 less: 17."], ["Draw the track 20 to 15.", "Jump back 1 box each time."],

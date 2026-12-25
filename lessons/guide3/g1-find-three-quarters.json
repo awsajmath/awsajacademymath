@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 45 + 10?", "look_for": {"right": "1: 14 · 2: 5 · 3: 55 · 4: 13", "mistake": "Box 3: writes 46, adding 1 instead of 10."}},
   {"n": 4, "say": "Look at our path: today we find three fourths of an amount.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find and shade three fourths.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about fourths.", "ask": "How many fourths are shaded?", "look_for": {"right": "5: 2 · 6: 3 fourths · 7: no", "mistake": "5: writes 4, finding half."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "Are the 4 groups equal?", "look_for": {"right": "5: 2 · 6: 3 fourths · 7: no", "mistake": "6: counts the white part and says 1 fourth."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "Are the 4 groups equal?", "look_for": {"right": "5: 2 · 6: 3 fourths · 7: no", "mistake": "6: counts the white part and says 1 fourth."}},
   {"n": 7, "say": "Share into 4 equal groups, and 3 groups are 3 fourths.", "ask": "What is three fourths of 8?", "look_for": {"right": "6. A fourth is 2, and 2 + 2 + 2 = 6.", "mistake": "Says 2, giving only 1 fourth."}},
   {"n": 8, "say": "Find 1 fourth, then add 3 of them.", "ask": "What is a fourth of 8?", "look_for": {"right": "2. 6 (2 + 2 + 2).", "mistake": "Writes 2 for three fourths, stopping at 1 fourth."}},
   {"n": 9, "say": "Count 3 groups, not 1.", "ask": "How many groups do we count?", "look_for": {"right": "9 (3 + 3 + 3)", "mistake": "Writes 3, giving only 1 fourth."}},

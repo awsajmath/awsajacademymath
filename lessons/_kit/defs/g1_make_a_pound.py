@@ -15,7 +15,7 @@ C = lambda *v: coins_svg(list(v))
 def jline(lo, hi, stops, labels=None, unit=None, fs=24, W=560):
     """a number line from lo to hi with tick marks at `stops` (between lo and hi) and an orange jump arc between each
     pair of marks. labels: one per jump ("+2", "+40", None = an empty box to write in); a stop given as None in
-    `stops` is shown as an empty box under its tick (to write the number)."""
+    `stops` is shown as an empty box under its check mark (to write the number)."""
     pts = [lo] + list(stops) + [hi]
     vals = [p for p in pts if p is not None]
     span = hi - lo

@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is 4 + 4 + 4 as 3 × something?",
    "look_for": {
     "right": "5: 17 · 6: 13 · 7: 4",
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 3a + a + a?",
    "look_for": {
     "right": "1: y + 5 · 2y · 2: 5a + 2",

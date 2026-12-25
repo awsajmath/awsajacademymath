@@ -236,7 +236,7 @@ def add_support(L, cards):
 def CO(n, what, kind, extra=None):
     """count n objects: move each one, then draw dots on a ten frame"""
     return S([f"Put {n} real {what} (or counters) in a line.", "Touch and move each one to the side as you say a number.", f"The last number is the total: {n}."],
-             [f"Draw a dot for each of the {n} {what} on a ten frame.", "Tick each dot as you count."],
+             [f"Draw a dot for each of the {n} {what} on a ten frame.", "Check off each dot as you count."],
              f"“One touch, one number. The last number I said was {n}, so there are {n} in total.”", [OB(kind, n), TFR(n)] + (extra or []))
 
 
@@ -246,7 +246,7 @@ add_support(L, {
     "prereq": [
         S(["Build cube towers of 6, 7 and 8 in a row.", "Build the next tower: 1 more cube. Count: 9."], ["Draw the track 6, 7, 8, ___.", "Jump on 1 box: 9."],
           "“After 8 comes 9: 1 more.”", [{"k": "numbertrack", "from": 6, "to": 9, "hide": [9]}]),
-        S(["Put a counter on each dot.", "Move each counter off as you count: 1 to 5."], ["Draw the 5 dots.", "Tick each dot as you count."], "“One touch, one number: 5.”",
+        S(["Put a counter on each dot.", "Move each counter off as you count: 1 to 5."], ["Draw the 5 dots.", "Check off each dot as you count."], "“One touch, one number: 5.”",
           [{"k": "dotcards", "n": 5, "layout": "line"}, CT(5)]),
         CO(4, "cubes", "cube"),
     ],
@@ -258,27 +258,27 @@ add_support(L, {
     "wedo": [
         S(["Put 7 counters in a line.", "Count from 1: the first counter is 1.", "The last counter is 7."], ["Draw 7 dots.", "Write 1 under the first dot. Number them to 7."],
           "“We start at 1, not 0. There are 7 apples, so Dhiyab is wrong.”", [OB("apple", 7), {"k": "numbertrack", "from": 0, "to": 10, "marker": 1}]),
-        S(["Put 9 counters on a ten frame.", "Count the top row: 1 to 5. Go on: 6 to 9.", "Point to the empty space: no counter, no number."], ["Draw a ten frame with 9 dots.", "Tick each dot as you count."],
+        S(["Put 9 counters on a ten frame.", "Count the top row: 1 to 5. Go on: 6 to 9.", "Point to the empty space: no counter, no number."], ["Draw a ten frame with 9 dots.", "Check off each dot as you count."],
           "“We count the counters, not the spaces: 9.”", [TFR(9)]),
         CO(8, "crayons", "crayon"),
-        S(["Put a toy car on 9 spaces of a ten frame.", "Count the cars: 1 to 9.", "Point to the empty space."], ["Draw the frame with 9 cars as dots.", "Tick each dot. 1 space has no dot."],
+        S(["Put a toy car on 9 spaces of a ten frame.", "Count the cars: 1 to 9.", "Point to the empty space."], ["Draw the frame with 9 cars as dots.", "Check off each dot. 1 space has no dot."],
           "“10 spaces, but only 9 cars. We count the cars: 9. Noor is wrong.”", [TFR(9), OB("car", 9)]),
     ],
     "youdo": [
         CO(5, "balls", "ball"),
         CO(7, "bears", "teddy"),
-        S(["Put 10 counters on a ten frame.", "Count the top row: 1 to 5. Go on: 6 to 10."], ["Draw a full ten frame.", "Tick each dot as you count."], "“Both rows are full: 10.”", [TFR(10)]),
+        S(["Put 10 counters on a ten frame.", "Count the top row: 1 to 5. Go on: 6 to 10."], ["Draw a full ten frame.", "Check off each dot as you count."], "“Both rows are full: 10.”", [TFR(10)]),
         CO(8, "frogs", "frog"),
         S(["Put down 6 counters, saying a number for each.", "Stop at 6.", "Then draw them one at a time."], ["Draw a ten frame.", "Draw 1 dot for each number: 1 to 6. Stop."],
           "“Say a number each time you draw. Stop at 6.”", [CT(6), TFR(6)]),
         S(["Put counters on each star in group A, then B, then C.", "Count each group: 6, 7, 8."], ["Ring each group.", "Write how many under each ring."],
           "“B has 7. Count every group, do not guess from the look.”", [OB("star", 7), TFR(7)]),
-        S(["Put a toy car in each space of a frame of 8.", "Count the cars: 1 to 8."], ["Draw 2 rows of 4 boxes with a dot in each.", "Tick each dot as you count: 8."],
+        S(["Put a toy car in each space of a frame of 8.", "Count the cars: 1 to 8."], ["Draw 2 rows of 4 boxes with a dot in each.", "Check off each dot as you count: 8."],
           "“The frame is full, but it has only 8 spaces. Count it: 8, not 10.”", [CT(8), OB("car", 8)]),
     ],
     "exit": [
         CO(7, "crayons", "crayon"),
-        S(["Put 9 counters on a ten frame.", "Count the counters: 1 to 9."], ["Draw a frame with 9 dots.", "Tick each dot as you count."], "“1 space is empty, so it is 9, not 10.”", [TFR(9)]),
+        S(["Put 9 counters on a ten frame.", "Count the counters: 1 to 9."], ["Draw a frame with 9 dots.", "Check off each dot as you count."], "“1 space is empty, so it is 9, not 10.”", [TFR(9)]),
     ],
 })
 
@@ -287,7 +287,7 @@ L["warm4_guides"] = [
        point="The last number we say tells how many: 5.", ell="Frame: “There are 5 stars.”",
        tier2="Put a counter on each star as you count.", watch="Counting a star twice. Response: “Touch each star once.”",
        tools=[OB("star", 5)],
-       support=S(["Put 5 counters in a line.", "Move each one as you count: 1 to 5."], ["Draw 5 dots.", "Tick each dot as you count."],
+       support=S(["Put 5 counters in a line.", "Move each one as you count: 1 to 5."], ["Draw 5 dots.", "Check off each dot as you count."],
                  "“The last number tells how many: 5.”", [OB("star", 5), TFR(5)])),
     gd(intro="In this box we count the corners of a triangle.", steps=["Touch each corner.", "Count: 1, 2, 3.", "Write 3."],
        point="A corner is where 2 sides meet. A triangle has 3 corners.", ell="Frame: “A triangle has 3 corners.”",

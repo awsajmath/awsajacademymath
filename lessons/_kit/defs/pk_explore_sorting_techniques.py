@@ -264,7 +264,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Say one number for each finger.", "The last number is how many: 2."],
           point="The last number we say tells how many fingers: 2.", ell="Frame: “There are 2 fingers.”", tier2="Children hold up the same fingers and count them.",
           watch="Saying 1, 2, 3. Response: “Touch each finger once.”", tools=[{"k": "fingers", "n": 2}],
-          support=_S(["Hold up 2 fingers.", "Touch each one as you count: 1, 2."], ["Draw 2 lines for the fingers.", "Tick each line as you count."],
+          support=_S(["Hold up 2 fingers.", "Touch each one as you count: 1, 2."], ["Draw 2 lines for the fingers.", "Check off each line as you count."],
                      "“The last number tells how many: 2.”", [{"k": "fingers", "n": 2, "hide": True}, {"k": "dotcards", "n": 2}])),
     _gd26(intro="In this box we find the card that matches.", steps=["Look at the cat at the top.", "Look at each card: dog, cat, cow.", "Circle the cat."],
           point="Match means find the same: a cat and a cat.", ell="Frame: “This matches. It is a cat.”", tier2="Match real picture cards.",

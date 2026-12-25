@@ -37,7 +37,7 @@ L = dict(
     wrm="WRM Year 6 · Spring Block 5 · Step 5",
     prereq=[
         dict(q=wq("Find the area.", tri([(0, 3), (4, 3), (0, 0)], base="4 cm", sides={2: "3 cm"}, unit=34, fs=30), "{B} square&nbsp;cm"), a="6",
-             slide="Area of a right-angled triangle: base 4 cm, height 3 cm"),
+             slide="Area of a right triangle: base 4 cm, height 3 cm"),
         dict(q='<p class="big">9 × 4 ÷ 2 =</p>', calc=True, a="18", slide="9 × 4 ÷ 2 = ___"),
         dict(q=big("Half of 42 = {B}"), a="21", slide="Half of 42 = ___"),
     ],
@@ -99,13 +99,13 @@ L["guide"] = guide(
     model="A triangle with a dashed perpendicular height and a right-angle mark; the rectangle around it drawn lightly.",
     avoid="Using the slanted side. Parallelograms and compound shapes (later).",
     strands=["multiplication (fluency)", "area (last week)", "decimals (last month)", "fractions (last term)"],
-    checks=["Right-angled triangle: 6 square cm.", "9 × 4 ÷ 2 = 18.", "Half of 42 is 21."],
-    gate="if students cannot halve a rectangle to find a right-angled triangle, stop: re-teach yesterday's paper-cutting first.",
+    checks=["Right triangle: 6 square cm.", "9 × 4 ÷ 2 = 18.", "Half of 42 is 21."],
+    gate="if students cannot halve a rectangle to find a right triangle, stop: re-teach yesterday's paper-cutting first.",
     vocab=[("base", "the side the triangle sits on"), ("perpendicular height", "the straight-up distance from the base to the top, at a right angle"), ("formula", "a rule for working something out")],
     words=["“Find the right-angle mark.”", "“Which line goes straight up from the base?”", "“Do we use the slanted side?”", "“Base times height. Now halve.”"],
     routine="Find the right-angle mark → base and height → multiply → ÷ 2 → square units.",
     route=["Draw the rectangle around a triangle: the triangle is half.", "Base 6, height 3: 9.", "Khadija uses the slanted side: wrong.",
-           "Name the base and the height first.", "Work backwards: area to height.", "Height outside the triangle (★★★)."],
+           "Name the base and the height first.", "Work backward: area to height.", "Height outside the triangle (★★★)."],
     ido_watch=["<b>Uses a slanted side:</b> “Is it at a right angle to the base?”", "<b>Forgets ÷ 2:</b> “Triangle or rectangle?”"],
     talk="Partner A traces the base; partner B traces the height and says the calculation. Swap.",
     wedo_watch=["<b>Chooses 9 × 5:</b> “Where is the right-angle mark?”", "<b>Halves the area to find the height:</b> “Double it: the rectangle.”"],
@@ -126,7 +126,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: base, perpendicular 
 
 attach(L, {
     "prereq": [
-        N("In this problem we recall a right-angled triangle.", "4 × 3 ÷ 2 = 6.", ["4 × 3 = 12.", "Half: 6."], "Frame: “4 × 3 ÷ 2 = 6.”", "Draw the rectangle.",
+        N("In this problem we recall a right triangle.", "4 × 3 ÷ 2 = 6.", ["4 × 3 = 12.", "Half: 6."], "Frame: “4 × 3 ÷ 2 = 6.”", "Draw the rectangle.",
           "Writing 12. Response: “Halve it.”", tools=[AR(3, 4)]),
         N("In this problem we multiply and halve.", "9 × 4 = 36; half: 18.", ["9 × 4 = 36.", "36 ÷ 2 = 18."], "Frame: “36 ÷ 2 = 18.”", "Multiplication chart.",
           "Writing 36. Response: “÷ 2 too.”", tools=[AR(4, 9)]),
@@ -150,7 +150,7 @@ attach(L, {
           "Writing square cm. Response: “Check the unit.”", tools=[AR(6, 10)]),
         N("In this problem we choose the calculation.", "Base 9 × height 4 ÷ 2; 5 cm is slanted.", ["Height: 4.", "Circle a)."], "Read the choices aloud.", "Sketch it.",
           "Choosing c). Response: “Did you halve?”", tools=[AR(4, 9)]),
-        N("In this problem we work backwards.", "Double the area for the rectangle (24); 24 ÷ 8 = 3 cm.", ["12 × 2 = 24.", "8 × ___ = 24.", "3 cm."],
+        N("In this problem we work backward.", "Double the area for the rectangle (24); 24 ÷ 8 = 3 cm.", ["12 × 2 = 24.", "8 × ___ = 24.", "3 cm."],
           "Frame: “The rectangle is 24 square cm.”", "Array of 24 in rows of 8.", "Writing 1.5 (12 ÷ 8). Response: “Double first.”", reveals="Reverses the formula.", tools=[AR(3, 8)]),
     ],
     "youdo": [
@@ -166,7 +166,7 @@ attach(L, {
           "Writing 72. Response: “Halve it.”", tell="“Check the unit.”", tools=[AR(8, 9)]),
         N("In this problem we decide true or false.", "24 is the rectangle; the triangle is 12.", ["6 × 4 = 24.", "Half: 12."], "Read each line aloud.",
           "Draw the rectangle.", "Marking 24 true. Response: “Rectangle or triangle?”", tell="“Did you halve?”", tools=[AR(4, 6)]),
-        N("In this problem we work backwards.", "The rectangle is 48; 12 × 4 = 48, height 4 cm.", ["24 × 2 = 48.", "12 × ___ = 48.", "4 cm."],
+        N("In this problem we work backward.", "The rectangle is 48; 12 × 4 = 48, height 4 cm.", ["24 × 2 = 48.", "12 × ___ = 48.", "4 cm."],
           "Frame: “The rectangle is ___ square cm.”", "Array in rows of 12.", "Writing 2. Response: “Double first.”", tell="“Find the rectangle first.”",
           reveals="Reverses the formula. Skip if overloaded.", tools=[AR(4, 12)]),
         N("In this problem the height is outside.", "The height still meets the line of the base at a right angle: 4 × 6 ÷ 2 = 12.",

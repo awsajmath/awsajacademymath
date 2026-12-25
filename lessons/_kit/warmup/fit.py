@@ -305,7 +305,7 @@ _COL = re.compile(r'^\s*(\d{1,3}(?:,\d{3})+|\d{3,})\s*([+\-\u2212\u2013])\s*(\d{
 
 def is_chart(sv, prompt):
     """paper.js chartSvg(): a chart or a grid drawn beside the question (.pp-side): two long dark axes and bars, light grid
-    lines or a prompt about a graph or chart; or, with no axes, a table chart (tally, pictogram) the prompt is about."""
+    lines or a prompt about a graph or chart; or, with no axes, a table chart (tally, picture graph) the prompt is about."""
     if not CAL['chart'] or not re.match(r'^\s*<svg[\s>]', sv or '', re.I) or is_clock(sv): return False
     def num(t, k):
         m = re.search(rf'\b{k}="(-?[\d.]+)', t); return float(m.group(1)) if m else float('nan')
@@ -317,7 +317,7 @@ def is_chart(sv, prompt):
     vy = [t for t in dark if abs(num(t, 'x1') - num(t, 'x2')) < .5 and abs(num(t, 'y2') - num(t, 'y1')) > 60]
     light = sum(1 for t in ls if re.search(r'#c9d3de|#ccc|#ddd|#d0d7e1', stroke(t), re.I))
     bars = len(re.findall(r'<rect\b', sv))
-    about = bool(re.search(r'graph|chart|chose|pictogram|tally|table', prompt or '', re.I)) and not re.search(r'place.value', prompt or '', re.I)
+    about = bool(re.search(r'graph|chart|chose|picture graph|tally|table', prompt or '', re.I)) and not re.search(r'place.value', prompt or '', re.I)
     if not hx or not vy: return about and bars >= 2
     return light >= 6 or bars >= 2 or about
 

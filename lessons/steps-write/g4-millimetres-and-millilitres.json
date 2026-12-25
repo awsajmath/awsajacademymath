@@ -212,9 +212,9 @@
   "pic": {
    "fp": "1hfys3u",
    "make": [
-    ["Take 1 L jugs. Pour 1.5 L: 1 full jug and half a jug. 1 L is 1,000 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 1000, "t": "1 L"}, {"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 500, "t": "half a liter"}]}],
-    ["Now pour 1,400 mL: 1 full jug and 400 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 1000, "t": "1,000 mL"}, {"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 400, "t": "400 mL"}]}],
-    ["Both have 1 full jug. Put the other 2 jugs side by side. Which has more water?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 500, "t": "from 1.5 L"}, {"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 400, "t": "from 1,400 mL"}]}]
+    ["Take 1 L pitchers. Pour 1.5 L: 1 full pitcher and half a pitcher. 1 L is 1,000 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 1000, "t": "1 L"}, {"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 500, "t": "half a liter"}]}],
+    ["Now pour 1,400 mL: 1 full pitcher and 400 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 1000, "t": "1,000 mL"}, {"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 400, "t": "400 mL"}]}],
+    ["Both have 1 full pitcher. Put the other 2 pitchers side by side. Which has more water?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 500, "t": "from 1.5 L"}, {"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 400, "t": "from 1,400 mL"}]}]
    ],
    "see": [
     ["Use the same unit. 1 L is 1,000 mL. Jump 1 L.", {"k": "line", "lo": 0, "hi": 1600, "step": 100, "lab": [0, 1000], "jumps": [[0, 1000, "1 L"]]}],
@@ -272,9 +272,9 @@
   "pic": {
    "fp": "91y57q",
    "make": [
-    ["Fill 5 jugs. Each one holds 1 L: 1,000 mL. Is that 500 mL?", {"k": "jug", "jugs": [{"max": 1000, "step": 500, "lab": 1000, "lev": 1000, "t": "1 L"}, {"max": 1000, "step": 500, "lab": 1000, "lev": 1000, "t": "1 L"}, {"max": 1000, "step": 500, "lab": 1000, "lev": 1000, "t": "1 L"}, {"max": 1000, "step": 500, "lab": 1000, "lev": 1000, "t": "1 L"}, {"max": 1000, "step": 500, "lab": 1000, "lev": 1000, "t": "1 L"}]}],
+    ["Fill 5 pitchers. Each one holds 1 L: 1,000 mL. Is that 500 mL?", {"k": "jug", "jugs": [{"max": 1000, "step": 500, "lab": 1000, "lev": 1000, "t": "1 L"}, {"max": 1000, "step": 500, "lab": 1000, "lev": 1000, "t": "1 L"}, {"max": 1000, "step": 500, "lab": 1000, "lev": 1000, "t": "1 L"}, {"max": 1000, "step": 500, "lab": 1000, "lev": 1000, "t": "1 L"}, {"max": 1000, "step": 500, "lab": 1000, "lev": 1000, "t": "1 L"}]}],
     ["Put 2 meter sticks end to end. Each one is 1,000 mm.", {"k": "bar", "rows": [{"n": [2, 1000, "1,000 mm", "o"], "under": [[0, 0, "1 m"], [1, 1, "1 m"]]}]}],
-    ["Fill 1 jug. Pour 250 mL into another jug. Count all the mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L"}, {"max": 1000, "step": 250, "lab": 500, "lev": 250, "unit": "mL", "t": "250 mL"}]}]
+    ["Fill 1 pitcher. Pour 250 mL into another pitcher. Count all the mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L"}, {"max": 1000, "step": 250, "lab": 500, "lev": 250, "unit": "mL", "t": "250 mL"}]}]
    ],
    "see": [
     ["Check 5 L = 500 mL. Each 1 L is 1,000 mL. Draw 500 mL under 5 L.", {"k": "bar", "rows": [{"lab": "5 L", "n": [5, 1000, "1,000 mL", "o"]}, {"lab": "500 mL", "parts": [[500, "", "g"]]}]}],
@@ -321,9 +321,9 @@
   "pic": {
    "fp": "1iittwd",
    "make": [
-    ["Take an empty 1 L jug. It holds 1,000 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 1000, "lev": 0, "unit": "mL", "t": "empty"}]}],
-    ["Fill a cup with water. Pour it into the jug. Look how high the water is.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 1000, "lev": 0, "unit": "mL", "t": "empty"}, {"max": 1000, "step": 250, "lab": 1000, "lev": 250, "unit": "mL", "t": "1 cup"}]}],
-    ["Pour more cups until the jug is full. Count the cups. It takes about 4.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 1000, "lev": 250, "unit": "mL", "t": "1 cup"}, {"max": 1000, "step": 250, "lab": 1000, "lev": 500, "unit": "mL", "t": "2 cups"}, {"max": 1000, "step": 250, "lab": 1000, "lev": 750, "unit": "mL", "t": "3 cups"}, {"max": 1000, "step": 250, "lab": 1000, "lev": 1000, "unit": "mL", "t": "4 cups"}]}]
+    ["Take an empty 1 L pitcher. It holds 1,000 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 1000, "lev": 0, "unit": "mL", "t": "empty"}]}],
+    ["Fill a cup with water. Pour it into the pitcher. Look how high the water is.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 1000, "lev": 0, "unit": "mL", "t": "empty"}, {"max": 1000, "step": 250, "lab": 1000, "lev": 250, "unit": "mL", "t": "1 cup"}]}],
+    ["Pour more cups until the pitcher is full. Count the cups. It takes about 4.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 1000, "lev": 250, "unit": "mL", "t": "1 cup"}, {"max": 1000, "step": 250, "lab": 1000, "lev": 500, "unit": "mL", "t": "2 cups"}, {"max": 1000, "step": 250, "lab": 1000, "lev": 750, "unit": "mL", "t": "3 cups"}, {"max": 1000, "step": 250, "lab": 1000, "lev": 1000, "unit": "mL", "t": "4 cups"}]}]
    ],
    "see": [
     ["Draw 1 L. It is a big bottle: 1,000 mL.", {"k": "bar", "rows": [{"lab": "1 L", "parts": [[1000, "1,000 mL", "w"]]}]}],

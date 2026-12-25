@@ -308,7 +308,7 @@
   // ======================================================================== tf_partition: 538 = 500 + 30 + 8.
   function pvParts(n) { var out = []; for (var k = nd(n) - 1; k >= 0; k--) { var d = digitAt(n, k); if (d) out.push(d * P10(k)); } return out; }
   Regen.register('tf_partition', {
-    label: 'True or False: partition (expanded form)', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
+    label: 'True or False: break apart (expanded form)', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
     defaults: {},
     tiers: function (P) {
       var all = [{ D: 2, kind: 'plain', lo: 11, hi: 15, simple: 1 }, { D: 2, kind: 'plain', lo: 16, simple: 1 }, { D: 2, kind: 'order' }, { D: 2, kind: 'flex' }];
@@ -405,8 +405,8 @@
     },
     demo: [
       { label: 'G1, 7 + 60 = 76', params: { grade: 'G1', tier: 2 }, values: { form: 'sum', parts: [7, 60], c: 76, ctx: 3 }, src: 'Grade 1 · Write numbers to 100 in expanded form · Exit ticket: "Is 7 + 60 = 76? Circle True or False." (exact)' },
-      { label: 'G1, 56 = 40 + 6', params: { grade: 'G1', tier: 3 }, values: { form: 'eq', n: 56, parts: [40, 6], ctx: 5 }, src: 'Grade 1 · Flexibly partition numbers to 100 · We Do: "Bilal says: 56 = 40 + 6." (exact)' },
-      { label: 'G2, 538 = 500 + 3 + 8', params: { grade: 'G2' }, values: { form: 'eq', n: 538, parts: [500, 3, 8], ctx: 2 }, src: 'Grade 2 · Partition numbers to 1,000 · You Do: "538 = 500 + 3 + 8. Circle True or False." (exact)' },
+      { label: 'G1, 56 = 40 + 6', params: { grade: 'G1', tier: 3 }, values: { form: 'eq', n: 56, parts: [40, 6], ctx: 5 }, src: 'Grade 1 · Break apart numbers to 100 in different ways · We Do: "Bilal says: 56 = 40 + 6." (exact)' },
+      { label: 'G2, 538 = 500 + 3 + 8', params: { grade: 'G2' }, values: { form: 'eq', n: 538, parts: [500, 3, 8], ctx: 2 }, src: 'Grade 2 · Break apart numbers to 1,000 · You Do: "538 = 500 + 3 + 8. Circle True or False." (exact)' },
       { label: 'G4, 900,000 + 4,000 + 6', params: { grade: 'G4', tier: 18 }, values: { form: 'sum', parts: [900000, 4000, 6], c: 904600, ctx: 6 }, src: 'Grade 4 · Read and write numbers to 1,000,000 · You Do: "900,000 + 4,000 + 6 = 904,600." (exact)' }
     ]
   });

@@ -137,7 +137,7 @@ def check_answer_slide(prs, S, L):
         vp = visual_path(p)
         if vp: picture(s, vp, x + 0.2, 2.6, 3.7, 2.4)
         text(s, x, 5.4, 3.9, 1.4, p["a"], 30, True, ANS, PP_ALIGN.CENTER)
-    notes(s, "Students tick their Check answers. Anyone who missed one works with you during the I Do.")
+    notes(s, "Students check their Check answers. Anyone who missed one works with you during the I Do.")
 
 def youdo_answer_slide(prs, S, L):
     s = prs.slides.add_slide(prs.slide_layouts[6]); header(s, S, "You Do answers", L["title"])
@@ -277,7 +277,7 @@ def build(L, key):
         vp = visual_path(p) if p.get("img") else None
         if vp: picture(s, vp, x, 2.6, 6.0, 2.8)
         else: text(s, x + 0.2, 2.5, 6.0, 3.4, plain(p["work"]).split("\n"), 40, False, "333333", align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
-    text(s, 0.5, 6.4, 12.3, 0.6, "Then tick:  ☐ I can do this.    ☐ I need one more day.", 22, False, "333333")
+    text(s, 0.5, 6.4, 12.3, 0.6, "Then check:  ☐ I can do this.    ☐ I need one more day.", 22, False, "333333")
     notes(s, "DO: Students do page 4 alone, in silence. Collect. Sort into 'got it' / 'one more day' for tomorrow's groups.\nANSWERS: " +
           " | ".join(f'{i+1}: {p["a"]}' for i, p in enumerate(L["exit"])))
     return prs

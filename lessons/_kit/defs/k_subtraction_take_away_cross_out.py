@@ -318,7 +318,7 @@ def X(whole, gone, say, thing="counters"):
 
 add_support(L, {
     "prereq": [
-        S(["Put 6 apples (or counters) in a line.", "Move each one as you count: 1 to 6."], ["Draw 6 dots.", "Tick each dot as you count."], "“The last number tells how many: 6.”", [OB("apple", 6, "red")]),
+        S(["Put 6 apples (or counters) in a line.", "Move each one as you count: 1 to 6."], ["Draw 6 dots.", "Check off each dot as you count."], "“The last number tells how many: 6.”", [OB("apple", 6, "red")]),
         S(["Put 3 red and 2 blue counters on the 2 parts of a mat.", "Push them all up to the whole. Count: 5."], ["Draw 3 dots and 2 dots.", "Ring them all. Count: 5."], "“The whole is all of them: 3 and 2 is 5.”",
           [{"k": "partwhole", "whole": "?", "parts": [3, 2], "answer": 5}, {"k": "dotcards", "n": 5, "layout": "frame", "parts": [3, 2]}]),
         S(["Hold 4 counters.", "Hide 3 in your hand. Count what you still see: 1."], ["Draw 4 dots. Ring 3.", "Count the dot not ringed: 1."], "“3 and 1 make 4. The other part is 1.”",
@@ -355,7 +355,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count stars.", steps=["Touch each star.", "Say one number for each star.", "Write 7."],
         point="The last number we say tells how many: 7.", ell="Frame: “There are 7 stars.”", tier2="Put a counter on each star.",
         watch="Counting a star twice. Response: “Touch each star once.”", tools=[OB("star", 7, "yellow")],
-        support=S(["Put 7 counters in a line.", "Move each one as you count: 1 to 7."], ["Draw 7 dots.", "Tick each dot as you count."], "“The last number tells how many.”", [OB("star", 7, "yellow"), TFK(7)])),
+        support=S(["Put 7 counters in a line.", "Move each one as you count: 1 to 7."], ["Draw 7 dots.", "Check off each dot as you count."], "“The last number tells how many.”", [OB("star", 7, "yellow"), TFK(7)])),
     _gd(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Count the sides: 3 is a triangle.", "Circle it."],
         point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”", tier2="Trace each shape with a finger.",
         watch="Circling the square. Response: “Count the sides: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"], "hideNames": True}],

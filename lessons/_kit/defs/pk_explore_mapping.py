@@ -1,11 +1,11 @@
 """PK4 · Explore mapping (Summer Block 5).
 Sources: WRM Reception Summer Block 5 (Visualise, build and map) Step 8: the teaching slides (a map of a school seen from
-above: "What can you see on the map?", "I can see a playground / school / car park.", "The playground is next to the
-school.", "The playground is below the car park.", "The car park is above the road."; Your turn: explore aerial maps of
+above: "What can you see on the map?", "I can see a playground / school / parking lot.", "The playground is next to the
+school.", "The playground is below the parking lot.", "The parking lot is above the road."; Your turn: explore aerial maps of
 the local area and find the school), the step page (notes and guidance, key questions "What can you see on the map?",
 "Where is ___?", "Can you follow my map to ___?", stem "I can see ___.", adult-led activities: story maps (What the
-Ladybird Heard, Me on the Map), maze maps (The Secret Path), aerial maps of the local area, a world map with small-world
-animals) and its Guide D teaching guide. The map is redrawn as a school in Qatar (car park, road, school, playground,
+Ladybug Heard, Me on the Map), maze maps (The Secret Path), aerial maps of the local area, a world map with small-world
+animals) and its Guide D teaching guide. The map is redrawn as a school in Qatar (parking lot, road, school, playground,
 football pitch, a garden with palm trees)."""
 import svg
 from lessons import _gd
@@ -64,11 +64,11 @@ L = dict(
                    "Children put 2 hands side by side: next to. All say the sentence."),
     ],
     wedo=[
-        dict(prompt="Find the parking lot.", svg=M(hand="car park"),
+        dict(prompt="Find the parking lot.", svg=M(hand="parking lot"),
              a="“I can see a parking lot.” It has cars in it.",
              notes="ASK: 'What else can you see?' Take answers: road, cars, trees, soccer field. A child comes and points to the parking lot. "
                    "Count the cars together. All say: 'I can see a parking lot.'"),
-        dict(prompt="Explain where the parking lot is.", svg=M(rings=["car park", "road"]),
+        dict(prompt="Explain where the parking lot is.", svg=M(rings=["parking lot", "road"]),
              a="“The parking lot is above the road.”",
              notes="Trace from the road up to the parking lot with a finger. SAY: 'On the map, above means higher on the page.' "
                    "ASK: 'Where is the parking lot?' Children answer: 'The parking lot is above the road.'"),
@@ -127,7 +127,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Show the school map again. “Point to the playground. What is next to it? What can you see above the road?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“I can see a ___.” “The ___ is next to the ___.” “The ___ is above the ___.”</p><h4>Support</h4><p>Show a photo of your own school grounds beside the map.</p>
-<h4>Resources</h4><p>WRM Reception Summer Block 5 Step 8 slides and adult-led ideas (story maps in What the Ladybird Heard and Me on the Map, maze maps from The Secret Path, aerial maps of the local area, a world map with small-world animals). Materials: a printed school map, an aerial photo or online map of your own school, small-world toys.</p>""",
+<h4>Resources</h4><p>WRM Reception Summer Block 5 Step 8 slides and adult-led ideas (story maps in What the Ladybug Heard and Me on the Map, maze maps from The Secret Path, aerial maps of the local area, a world map with small-world animals). Materials: a printed school map, an aerial photo or online map of your own school, small-world toys.</p>""",
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
@@ -350,7 +350,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the flowers.", steps=["Touch each flower.", "Say one number for each flower.", "The last number is how many: 7."],
           point="The last number we say tells how many: 7.", ell="Frame: “There are 7 flowers.”", tier2="Put a counter on each flower as you count.",
           watch="Counting a flower twice. Response: “Touch each flower once.”", tools=[{"k": "objects", "kind": "flower", "n": 7}],
-          support=_S(["Put a counter on each flower.", "Move the counters onto a ten frame as you count: 7."], ["Tick each flower as you count.", "Say the last number: 7."],
+          support=_S(["Put a counter on each flower.", "Move the counters onto a ten frame as you count: 7."], ["Check off each flower as you count.", "Say the last number: 7."],
                      "“The last number tells how many: 7.”", [{"k": "tenframe", "count": 7}, {"k": "objects", "kind": "flower", "n": 7}])),
     _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
           point="The heavier one pushes its side of the balance down.", ell="Frame: “The brick is heavier.” Push a hand down for heavier.", tier2="Hold a ball in one hand and a brick in the other.",

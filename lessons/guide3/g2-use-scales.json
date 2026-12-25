@@ -18,7 +18,7 @@
   {"n": 16, "say": "Find what each interval is worth, then count on.", "ask": "What number does the arrow point to?", "look_for": {"right": "75", "mistake": "Writes 3: counts the marks, not what each is worth."}},
   {"n": 17, "say": "The end number is 200, not 100.", "ask": "What number does the arrow point to?", "look_for": {"right": "150", "mistake": "Writes 75: uses 100 as the end."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "What number does the arrow point to in problem 3?", "look_for": {"right": "1: 50 · 2: 75 · 3: 150", "mistake": "Writes 75 for 3: uses 100 as the end."}},
-  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is each interval worth?", "look_for": {"right": "20", "mistake": "Writes 5 or 25: counts the gaps or marks only."}},
+  {"n": 19, "say": "Work alone, then check how you feel.", "ask": "What is each interval worth?", "look_for": {"right": "20", "mistake": "Writes 5 or 25: counts the gaps or marks only."}},
   {"n": 20, "say": "Find what each interval is worth, then count on.", "ask": "What number does the arrow point to?", "look_for": {"right": "40", "mistake": "Writes 4: counts the marks, not what each is worth."}},
   {"n": 21, "say": "Find what each interval is worth, then count on.", "ask": "What numbers go on the marks?", "look_for": {"right": "20, 40, 60, 80", "mistake": "Writes 10, 20, 30: counts in 10s."}},
   {"n": 22, "say": "The end number is 200.", "ask": "What number does the arrow point to?", "look_for": {"right": "120", "mistake": "Writes 60: uses 100 as the end."}},

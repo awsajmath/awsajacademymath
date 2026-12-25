@@ -7,8 +7,8 @@ Slots (handoff L8/build3 README, recommended answers):
   G3  One-step multiplication and division word problems (3.OA.A.3): OA block, just before Factor pairs, every pacing.
   G3  Draw scaled picture and bar graphs (3.MD.B.3): MD block, right after Interpret charts, every pacing.
   G5  Convert customary units of weight and capacity (5.MD.A.1): MD block, right after Convert customary units of
-      length, every pacing. It replaces the UK lesson Imperial measures, which leaves the calendar (its folder stays);
-      a review copy of Imperial measures (rv) becomes a review copy of the new lesson.
+      length, every pacing. It replaces the UK lesson Customary measures, which leaves the calendar (its folder stays);
+      a review copy of Customary measures (rv) becomes a review copy of the new lesson.
   K   Equal parts (pre-teaches 1.G.A.3; choice 2a): not on the K calendar. A K support pill in the G1 week that teaches
       Equal and unequal parts, and a card in the K "Enrichment (beyond CCSS)" list (window.ENRICH).
 Units tab (CURRICULUM): the G3 and G5 lessons join their units as Awsaj-authored (committee) steps. CCSS map (CCSSMAP):
@@ -27,7 +27,7 @@ WP = 'One-step multiplication and division word problems'
 GR = 'Draw scaled picture and bar graphs'
 CU = 'Convert customary units of weight and capacity'
 EP = 'Equal parts'
-IMP = 'Imperial measures'
+IMP = 'Customary measures'
 LEN = 'Convert customary units of length (inches, feet, yards, miles)'
 
 

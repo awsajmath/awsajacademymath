@@ -164,7 +164,7 @@
 
   // a job that has the lesson's numbers but not its question (a list to choose from, 3 parts, a comparison ...): no plan
   function off(J, R) {
-    const q = String(R.q || '').replace(/[−–]/g, '-').replace(/\s+/g, ' '), at = String(R.at || ''), k = J.kind, u = /\b(?:odd|even|prime|bigger|smaller|greater|larger|fewer|always|order|arrow|tally chart|pictogram|value|numerators?|factors?|missing|fix|comes next|number line|number track|halv|not circled|jumps?|minutes|hundreds|greatest first|middle|spends?|which picture|what shapes|other field|fold|no partner|partner)\b/i;
+    const q = String(R.q || '').replace(/[−–]/g, '-').replace(/\s+/g, ' '), at = String(R.at || ''), k = J.kind, u = /\b(?:odd|even|prime|bigger|smaller|greater|larger|fewer|always|order|arrow|tally chart|(?:pictogram|picture graph)|value|numerators?|factors?|missing|fix|comes next|number line|number track|halv|not circled|jumps?|minutes|hundreds|greatest first|middle|spends?|which picture|what shapes|other field|fold|no partner|partner)\b/i;
     if (/[a-z] : [a-z]|circle the one that is not|on the bottom|circle all\b.* make \d|which one\?/i.test(q) && k !== 'more' && k !== 'ord') return true;
     if (/\bexchange\b|\b3 dice\b|\bthirds?\b.*remaining|\broman\b/i.test(q) || /\d there\b.*\d there\b/i.test(at)) return true;
     if (k === 'even') { const v = numsOf(q); return v.length > 0 && !v.includes(J.n); }

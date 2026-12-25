@@ -156,7 +156,7 @@ def place_part(text, answer):
 
 
 def flex_part(text, answer):
-    """'53 = 40 + ': a partition that is not the place-value one (one part took a ten or a hundred)"""
+    """'53 = 40 + ': a way to break apart that is not the place-value one (one part took a ten or a hundred)"""
     m = _missing(text, answer)
     if not m:
         return False
@@ -314,7 +314,7 @@ def key_number(t, text, answer):
     elif t == "digitvalue":
         m = re.search(r" in ([\d,]+)", text)
     elif t == "partition":
-        m = re.search(r"(?:Partition|Write) ([\d,]+)", text)
+        m = re.search(r"(?:Break apart|Write) ([\d,]+)", text)
     elif t == "times10":  # the start number of the first ask, decimals too: 4.7 in "4.7 × 100" (regen.js T.times10.tierOf reads it)
         N = r"([\d,]+(?:\.\d+)?)"
         m = re.search(r"\b(?:10|100|1,000) × " + N + "|(?:times|tenth|hundredth) the size of " + N + "|one[- ]tenth of " + N + "|" + N + r" ?[×÷] ?(?:10|100|1,000)\b", text, re.I)
@@ -477,11 +477,11 @@ def wording_params(t, text, answer=None):
 # The lesson's own instruction (round 2, 11 Dec): a type whose own prompt is a general one ("Complete.", "Find the missing
 # part.", "Use the number line.") takes the lesson's instruction when it is one of these (params.lead; regen.js leadText).
 # (lesson instruction, the lead): None keeps the lesson's words as they are; a template puts the regenerated problem's
-# own numbers in ({w} the whole, {a} a part ...: the type's meta), so "Partition 67 a different way." regenerates as
-# "Partition 37 a different way.". "op" limits a lead to the lesson's own operation.
+# own numbers in ({w} the whole, {a} a part ...: the type's meta), so "Break apart 67 a different way." regenerates as
+# "Break apart 37 a different way.". "op" limits a lead to the lesson's own operation.
 LEADS = {
-    "pv_missing": [(r"Partition [\d,]+ a different way\.", "Partition {n} a different way."),
-                   (r"Partition [\d,]+ a new way\.", "Partition {n} a new way.")],
+    "pv_missing": [(r"Break apart [\d,]+ a different way\.", "Break apart {n} a different way."),
+                   (r"Break apart [\d,]+ a new way\.", "Break apart {n} a new way.")],
     "addsub_bond": [(r"Find the other part\.", None), (r"Find the part\.", None), (r"Complete the part-whole model\.", None),
                     (r"The whole is \d+\. One part is \d+\. Find the other part\.", "The whole is {w}. One part is {a}. Find the other part."),
                     (r"The whole is \d+\. \d+ is a part\. Find the other part\.", "The whole is {w}. {a} is a part. Find the other part."),

@@ -95,7 +95,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Place value counters in groups of the divisor next to short division on squared paper. The DMSB card stays on the board.</p>
 <h4>Avoid</h4><p>Starting from the ones. Writing the exchanged digit as a full-size digit.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: measure, fractions, time, money.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>A division fact: 24 ÷ 3 = 8.</li><li>Exchange: 1 hundred = 10 tens.</li><li>Divide by partitioning: 93 ÷ 3 = 31.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>A division fact: 24 ÷ 3 = 8.</li><li>Exchange: 1 hundred = 10 tens.</li><li>Divide by breaking apart: 93 ÷ 3 = 31.</li></ul>
 <div class="dnm"><b>Gate:</b> if division facts are not secure, give a multiplication chart (read down the column).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>short division</b> = divide one place at a time</li><li><b>greatest place</b> = start on the left</li><li><b>exchange</b> = what is left moves to the next place</li></ul>
 <h4>Teacher words</h4><ul><li>“How many groups of 3 tens?”</li><li>“What is left? Where does it go?”</li><li>“D, M, S, B. Say it with me.”</li></ul>
@@ -152,7 +152,7 @@ for p, g in zip(L["wedo"], [
         ell="Partner A rings, partner B counts aloud.", tier2="Real counters.",
         watch="Ringing groups of 2. Response: “We divide by 3: groups of 3.”"),
     _gd(point="Exchange twice.", say="“D, M, S, B for each column.”", student="“756 divided by 6 is 126.”",
-        ell="Partner A says D and M, B says S and B.", tier2="DMSB card: tick each step.",
+        ell="Partner A says D and M, B says S and B.", tier2="DMSB card: check off each step.",
         watch="Forgetting the 3 left after 15 ÷ 6. Response: “What is left? Write it small.”"),
     _gd(point="0 in the hundreds: the first digit is smaller than the divisor.", say="“How many 4s in 2 hundreds?”", student="“There are no 4s in 2, so I write 0 and exchange 2 hundreds for 20 tens.”",
         ell="Frame: “There are ___ fours in ___.”", tier2="Counters: 2 hundreds cannot make 4. Swap them for 20 tens.",
@@ -230,7 +230,7 @@ L["youdo"][5] = dict(stars=2, prompt="Circle all the divisions that equal 104.",
 L["youdo"][5]["guide"] = _gd(point="★★ Circle all that apply: work out each one, there can be more than one answer.",
     steps=["Divide each one with short division.", "Is the answer 104?", "Circle every one that is."],
     tell="“More than one can be right. Check all 4.”", ell="Frame: “___ ÷ ___ = 104, so I circle it.”",
-    tier2="Do them on squared paper, one at a time. Tick or cross each card.",
+    tier2="Do them on squared paper, one at a time. Check or X each card.",
     watch="Stopping after the first one. Response: “Circle ALL. Check every card.”")
 # You Do 8: hidden divisor (Noor and 4 friends = 5 people)
 L["youdo"][7] = dict(stars=3, prompt="Noor and 4 friends share 145 stickers equally. How many stickers does each person get?",
@@ -356,7 +356,7 @@ _SUP = {
          "“2 tens cannot make 9 groups, so we write 0 and exchange.”"),
         ([_dv(624, 6), _dv(832, 8), _dv(525, 5)],
          ["Make 104 with counters.", "Make 3 groups of 104: is it 312?", "Do the same with 6 groups and 8 groups.", "5 groups of 104 is 520, not 525."],
-         ["Write each card on squared paper.", "Do the short division.", "Tick each answer that is 104."],
+         ["Write each card on squared paper.", "Do the short division.", "Check off each answer that is 104."],
          "“Check every card. More than one card can be right.”"),
         ([_pv(618), _dv(618, 3)],
          ["Make 618 with counters.", "6 hundreds into 3: 2 each.", "1 ten: no group of 3. Write 0, exchange: 18 ones.", "18 ones into 3: 6 each."],

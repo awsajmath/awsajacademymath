@@ -1,6 +1,6 @@
-"""Grade 4 · Convert between metric and imperial units.
+"""Grade 4 · Convert between metric and customary units.
 Sources: WRM Y5 Summer Block 5 (Converting units) Step 4 teaching slides, worksheet, TA pre-teach and its Guide D
-teaching guide (Curriculum Hub). Imperial (US customary) and metric units are linked by facts that are about right:
+teaching guide (Curriculum Hub). Customary (US customary) and metric units are linked by facts that are about right:
 1 inch ≈ 2.5 cm, 1 kg ≈ 2.2 lb, 1 mile ≈ 1.6 km. Use the fact and a double number line: count up the same number of
 steps on both lines (2 inches ≈ 5 cm). Feet and inches (12 inches in 1 foot) for heights. UK pints and stones are
 left out (not used in the US or Qatar). Pictures are our own: double number lines (two aligned lines) and fact cards.
@@ -25,7 +25,7 @@ L = dict(
     id="G4_Convert_between_metric_and_imperial_units", warm_h=30, check_h=46,
     tools=["convert", "numberline", "ruler"],
     grade="Grade 4",
-    title="Convert between metric and imperial units",
+    title="Convert between metric and customary units",
     ican="I can use a fact to convert between inches and cm, pounds and kg, miles and km.",
     ccss="4.MD.A.1, 4.MD.A.2",
     wrm="WRM Year 5 · Summer Block 5 · Step 4",
@@ -79,10 +79,10 @@ L = dict(
 L["student_intro"] = "In this lesson we will change inches to cm, kg to pounds and miles to km. We use a fact and a double number line."
 finish_warm(L, WARM4, "Multiplication chart for box 1; squared paper to draw the rectangle for box 2; fraction strips for box 3; base 10 for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 5 · Step 4 · Convert between metric and imperial units"
+L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 5 · Step 4 · Convert between metric and customary units"
 L["guide_url"] = "https://drive.google.com/file/d/1TBnXytIlEF7ZOMaen2zlx98AJpCzTTWh/view"
 L["guide"] = guide(
-    one="A conversion fact links an imperial unit to a metric unit; count the same number of steps on both lines of a double number line: “4 inches is about 10 cm because each inch is about 2.5 cm.”",
+    one="A conversion fact links a customary unit to a metric unit; count the same number of steps on both lines of a double number line: “4 inches is about 10 cm because each inch is about 2.5 cm.”",
     dnm="≈ means about: the facts are close, not exact. Feet and inches (12 in 1 foot) are exact. Keep both lines lined up step for step.",
     model="A double number line: inches on top, cm below, the same steps lined up.",
     avoid="UK pints and stones. Exact conversions within one system beyond feet and inches (other lessons).",
@@ -99,13 +99,13 @@ L["guide"] = guide(
     wedo_watch=["<b>Multiplies when going back:</b> “Read across from cm to inches.”", "<b>Forgets the 8 inches:</b> “4 feet AND 8 inches.”"],
     stuck="Give the double number line with the first 2 steps filled; count on.",
     indep="Check every student's first ★ problem within 2 minutes. Fact cards on desks; ★★★ problems have grid paper.",
-    skip="Protect: one fact, forward on a double number line. Leave going backwards and the 2-step problems (★★★) until counting on is secure.",
+    skip="Protect: one fact, forward on a double number line. Leave going backward and the 2-step problems (★★★) until counting on is secure.",
     exits=["8 inches ≈ 20 cm: counts in 2.5s.", "2 kg ≈ 4.4 lb: doubles 2.2."],
     show="Show “3 inches ≈ 3 cm”. “Hold up an inch ruler and a cm ruler. Are they the same?”",
     stems="“___ inches is about ___ cm.” “Each inch is about 2.5 cm.” “___ kg is about ___ pounds.”",
     support="Inch and cm ruler, fact cards, number line in 2.5s, calculators for checking.",
 )
-L["learn_guide"] = gd(intro="In this part we learn 3 words: metric, imperial, about.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: metric, customary, about.",
                       point="The facts are about right, not exact, so we write ≈. Each inch matches about 2.5 cm, so more inches always means 2.5 times as many cm.",
                       ell="Hold a ruler with inches and cm: point to 1 inch and to 2.5 cm. Say “about the same”. Students echo.",
                       student="“4 inches is about 10 cm because each inch is about 2.5 cm.” Choral, partner, alone.",
@@ -156,7 +156,7 @@ attach(L, {
           "Read each line aloud.", "Fact cards.", "Marking the last true. Response: “1 inch is about 2.5 cm.”", tell="“Use the fact cards.”", tools=[CV("miles", "km", 1.6, [10])]),
         N("In this problem we convert a big amount.", "Split 25 kg into 20 and 5: 44 + 11 = 55 lb.", ["20 kg ≈ 44 lb.", "5 kg ≈ 11 lb.", "44 + 11 = 55."],
           "Frame: “The dog is about 55 pounds.”", "Table: 1, 5, 10, 20 kg.", "Writing 27.2. Response: “25 lots of 2.2.”", tell="“Split the kg into easy parts.”",
-          reveals="Partitions to convert. Skip if overloaded.", tools=[CV("kg", "lb", 2.2, [5, 10, 20, 25])]),
+          reveals="Breaks apart to convert. Skip if overloaded.", tools=[CV("kg", "lb", 2.2, [5, 10, 20, 25])]),
         N("In this problem we do 2 steps.", "Feet to inches is exact (54); inches to cm is about (135).", ["4 × 12 + 6 = 54.", "54 × 2.5: 50 × 2.5 = 125, 4 × 2.5 = 10.", "135 cm."],
           "Number the 2 steps.", "Bar model for step 1.", "Forgetting the 6 inches. Response: “4 feet AND 6 inches.”", tell="“Step 1 inches, step 2 cm.”",
           reveals="Chains 2 conversions. Skip if overloaded.", tools=[CV("inches", "cm", 2.5, [10, 50, 54])]),

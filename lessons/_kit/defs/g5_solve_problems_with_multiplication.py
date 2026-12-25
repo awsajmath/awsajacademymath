@@ -2,7 +2,7 @@
 Sources: WRM Year 6 Autumn Block 2 (Addition, subtraction, multiplication and division) Step 8 teaching slides,
 worksheet, answers and its Guide D teaching guide (Curriculum Hub). Choose a quick way to multiply instead of long
 multiplication: split the multiplier (342 × 12 = 342 × 10 + 342 × 2), adjust (63 × 99 = 6,300 − 63), multiply by 10 and
-halve for × 5 (628 × 5 = 6,280 ÷ 2), or use factors (16 × 6 = 8 × 12). Pictures: partition bars with "× 10" and "× 2" over
+halve for × 5 (628 × 5 = 6,280 ÷ 2), or use factors (16 × 6 = 8 × 12). Pictures: break apart bars with "× 10" and "× 2" over
 the parts, and an area bar for × 99 (× 100, then take 1 group away). Simplified for Grade 5 (SPED / ELL). Test formats
 practised: 4-option multiple choice, True / False rows, 2-step money and word problems with their own working grid,
 "Explain why". Money in QR. Year build yb76."""

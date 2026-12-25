@@ -137,7 +137,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Does the bottom number change, yes or no?” (No.) Then combine the tops.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and bars on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: add or subtract two fractions on a bar, then convert to a mixed number. Leave three-fraction strings and ★★★ until the two-fraction method is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7/9 + 8/9 = 15/9 = 1 6/9. Shows: adds numerators and converts.</li><li>3 − 5/7 = 2 2/7. Shows: partitions one whole to subtract.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7/9 + 8/9 = 15/9 = 1 6/9. Shows: adds numerators and converts.</li><li>3 − 5/7 = 2 2/7. Shows: breaks apart one whole to subtract.</li></ul>
 <h4>Show call</h4><p>True or false: 2/7 + 4/7 = 6/14. “Prove it on a bar.” (False: 6/7.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“When the denominators are the same, I just add (subtract) the numerators.”</p><h4>Support</h4><p>Fraction strips and bar models.</p>""",
@@ -209,7 +209,7 @@ for p, g in zip(L["exit"], [
     _gd(intro="Add 7/9 and 8/9.", point="7/9 + 8/9 = 15/9 = 1 6/9.", ell="Read the answer aloud as a mixed number.", tier2="Allow a bar in ninths.",
         watch="Writing 15/18. “The bottom stays 9.”", reveals="Adds numerators and converts to a mixed number."),
     _gd(intro="Find 3 − 5/7.", point="3 − 5/7 = 2 2/7: split one whole into sevenths.", ell="Frame: “1 whole is 7 sevenths.”", tier2="Point to the crossed-out parts in the last bar.",
-        watch="Writing 3 − 5/7 = 2/7 or 2 5/7. “2 whole bars are left, and 2 sevenths.”", reveals="Partitions one whole. Students who miss this need the whole-minus-fraction pre-teach tomorrow."),
+        watch="Writing 3 − 5/7 = 2/7 or 2 5/7. “2 whole bars are left, and 2 sevenths.”", reveals="Breaks apart one whole. Students who miss this need the whole-minus-fraction pre-teach tomorrow."),
 ]): p["guide"] = g
 
 

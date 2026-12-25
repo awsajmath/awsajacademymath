@@ -407,7 +407,7 @@
  "wedo-3": {
   "goal": "We find: the point where the move started.",
   "steps": [
-   "Work backwards. Undo 5 right: go 5 left. 8 − 5 = 3.",
+   "Work backward. Undo 5 right: go 5 left. 8 − 5 = 3.",
    "Undo 2 up: go 2 down.",
    "So y is 9 − 2 = 7. The point started at (3, 7)."
   ],
@@ -425,7 +425,7 @@
     ["The move was 2 up. Undo it: slide the counter 2 down. This is the start.", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[8, 9, "(8, 9)"], [3, 9, "", "g"], [3, 7, "?"]], "arrows": [[8, 9, 3.3, 9, "5 left"], [3, 9, 3, 7.4, "2 down"]]}]
    ],
    "see": [
-    ["We know the end, not the start. Go backwards: do the opposite of each move.", {"k": "tab", "head": ["The move", "Go back"], "rows": [["5 right", "5 left"], ["2 up", "2 down"]]}],
+    ["We know the end, not the start. Go backward: do the opposite of each move.", {"k": "tab", "head": ["The move", "Go back"], "rows": [["5 right", "5 left"], ["2 up", "2 down"]]}],
     ["Draw (8, 9). Go 5 left. x is now 8 − 5 = 3.", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[8, 9, "(8, 9)"]], "arrows": [[8, 9, 3, 9, "5 left"]]}],
     ["Then go 2 down. Now only y changes.", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[8, 9, "(8, 9)"], [3, 7, "?"]], "arrows": [[8, 9, 3, 9, "5 left"], [3, 9, 3, 7.4, "2 down"]]}],
     ["Check: go forward from the ? box. 5 right and 2 up must end at (8, 9).", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[8, 9, "(8, 9)"], [3, 7, "?"]], "arrows": [[3.4, 7, 8, 7, "5 right"], [8, 7, 8, 8.7, "2 up"]]}],

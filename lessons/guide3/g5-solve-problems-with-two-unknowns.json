@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "If a is 5 more than b, which bar is longer?",
    "look_for": {
     "right": "5: 6 · 6: a · 7: 10",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 13 − 5?",
    "look_for": {
     "right": "b = 4; a = 9",

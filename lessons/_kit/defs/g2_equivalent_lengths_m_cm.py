@@ -1,6 +1,6 @@
 """G2 · Equivalent lengths (metres and centimetres). WRM Y3 Spring Block 2 (Length and perimeter) Step 5.
 Sources: the step's teaching slides (double number line m and cm, 1 m = 100 cm bar models, 150 cm = 1 m 50 cm,
-partition 316 cm = 300 cm + 16 cm) and worksheet, plus its Guide D teaching guide. Pictures (defs/_yb32.py): a
+break apart 316 cm = 300 cm + 16 cm) and worksheet, plus its Guide D teaching guide. Pictures (defs/_yb32.py): a
 double number line (m above, cm below), 1 m bars each marked 100 cm, part-whole models. Title keeps the site's
 spelling; student text uses US spelling (meter, centimeter). CCSS test formats: true or false, circle all that apply,
 a 2-step word problem with a working grid."""
@@ -50,7 +50,7 @@ L = dict(
         dict(prompt="Use the double number line. Find 700 cm in m.", wide=True,
              svg=dnl([str(i) for i in range(8)], [str(100 * i) for i in range(8)], "m", "cm"), work=fr(f"700 cm = {BOX} m"), a="7 m",
              notes="Meters above, centimeters below: the same length. Find 700 cm on the bottom; read the top: 7 m. ÷ 100."),
-        dict(prompt="Partition 316 cm. Write it in m and cm.", svg=svg.part_whole(316, [300, 16], r=36),
+        dict(prompt="Break apart 316 cm. Write it in m and cm.", svg=svg.part_whole(316, [300, 16], r=36),
              work=fr(f"316 cm = {BOX} m {BOX} cm"), a="3 m 16 cm",
              notes="316 is 300 and 16. 300 cm = 3 m. So 316 cm = 3 m 16 cm. SAY: “Split off the hundreds, not 100 + 10 + 6.”"),
     ],
@@ -87,11 +87,11 @@ L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 5 · Equivalent
 L["guide_url"] = "https://drive.google.com/file/d/1HbEpmUyxp9VPuz8IpUA4Vx8soM-oiaXC/view"
 L["guide"] = guide(
     one="Equivalent means the same length; 1 m = 100 cm lets us change meters to centimeters (× 100) and back (÷ 100): “1 m is equivalent to 100 cm, so ___ m = ___ cm.”",
-    dnm="partition into the hundreds and the rest (316 = 300 + 16 = 3 m 16 cm), not 300 + 10 + 6. Half a meter is 50 cm, not 5 cm.",
+    dnm="break apart into the hundreds and the rest (316 = 300 + 16 = 3 m 16 cm), not 300 + 10 + 6. Half a meter is 50 cm, not 5 cm.",
     model="1 m bars each marked 100 cm, a double number line (m above, cm below) and a part-whole model.",
     avoid="Millimeters (next lesson). A “move the decimal point” trick. Decimals (1.5 m).",
     strands=["subtract facts", "length facts", "add 10s", "count in 100s"],
-    checks=["1 m = 100 cm.", "Partition into 100 and the rest: 145 = 100 + 45.", "4 × 100 = 400."],
+    checks=["1 m = 100 cm.", "Break apart into 100 and the rest: 145 = 100 + 45.", "4 × 100 = 400."],
     gate="if 1 m = 100 cm is not automatic, stay here: lay a meter stick beside 100 cm on a tape. Count in 100s first (instructional assistant pre-teach).",
     vocab=[("equivalent", "the same length, written another way"), ("meter", "a long unit: 1 m = 100 cm"), ("centimeter", "a small unit (cm)")],
     words=["“How many cm in 1 m?”", "“Equivalent means equal.”", "“Split off the hundreds. How many meters is that?”", "“Half of 100 cm?”"],
@@ -103,7 +103,7 @@ L["guide"] = guide(
     stuck="Give a 100 cm strip for each meter. Count the strips, then count in 100s.",
     indep="Check every student's first ★ problem within 2 minutes. Meter sticks and 100 cm strips on the tables.",
     skip="Protect: whole meters to cm and back. Leave the circle-all and rope problems until 1 m = 100 cm is secure.",
-    exits=["9 m = 900 cm. Shows: × 100 for whole meters.", "265 cm = 2 m 65 cm. Shows: partitions into the hundreds and the rest."],
+    exits=["9 m = 900 cm. Shows: × 100 for whole meters.", "265 cm = 2 m 65 cm. Shows: breaks apart into the hundreds and the rest."],
     show="“Ali says 2 m 5 cm = 250 cm. Is Ali right?” (No: 200 + 5 = 205 cm.)",
     stems="“1 m is equivalent to 100 cm, so ___ m = ___ cm.” · “___ cm is ___ m and ___ cm.”",
     support="Meter sticks, 100 cm paper strips, a double number line, part-whole mats.")
@@ -121,7 +121,7 @@ finish(L, {
         N("In this problem we write 1 m in cm.", "1 m = 100 cm: the meter stick has 100 cm marks.", ["Look at a meter stick.", "It ends at 100 cm.", "Write 100."],
           "Frame: “1 m is ___ cm.”", "Show a meter stick and a 1 cm cube.", "Writing 10. Response: “Look at the end of the meter stick.”", tools=[MS],
           stuck="Gate: if this is not secure, stay here with a meter stick."),
-        N("In this problem we partition 145 into 100 and the rest.", "145 is 100 and 45. This split gives meters and centimeters.",
+        N("In this problem we break apart 145 into 100 and the rest.", "145 is 100 and 45. This split gives meters and centimeters.",
           ["The whole is 145.", "One part is 100.", "145 − 100 = 45."], "Frame: “145 is 100 and ___.”", "Base 10: 1 flat and 4 rods 5 cubes.",
           "Writing 40 and 5. Response: “The other part is all the rest: 45.”", tools=[PW(145, [100, "?"])]),
         N("In this problem we find 4 × 100.", "4 hundreds = 400. 4 m will be 400 cm.", ["Count in 100s 4 times.", "100, 200, 300, 400.", "Write 400."],
@@ -134,7 +134,7 @@ finish(L, {
         N("In this problem we find 700 cm in m on a double number line.", "Each mark is the same length in m (top) and cm (bottom): 700 cm = 7 m.",
           ["Find 700 cm on the bottom.", "Read the top: 7.", "Write 7 m."], "Frame: “700 cm is ___ m.”", "Point and slide a finger up from 700 to 7.",
           "Writing 70. Response: “How many 100s in 700?”", tools=[CV([7])], student="“700 cm = 7 m.”"),
-        N("In this problem we partition 316 cm into m and cm.", "316 = 300 + 16. 300 cm = 3 m, so 316 cm = 3 m 16 cm.",
+        N("In this problem we break apart 316 cm into m and cm.", "316 = 300 + 16. 300 cm = 3 m, so 316 cm = 3 m 16 cm.",
           ["Split 316 into 300 and 16.", "300 cm = 3 m.", "Write 3 m 16 cm."], "Frame: “316 cm is ___ m and ___ cm.”",
           "Base 10: 3 flats are 3 m.", "Writing 31 m 6 cm. Response: “How many full hundreds?”", tools=[PW(316, [300, 16])]),
     ],
@@ -175,7 +175,7 @@ finish(L, {
         N("In this problem we write 9 m in cm.", "9 × 100 = 900 cm.", ["9 m = 900 cm."], "Read the prompt aloud once.", "No help: this is the check.",
           "Writing 90. Note it.", tools=[CV([9])], reveals="Whole meters to cm."),
         N("In this problem we write 265 cm in m and cm.", "265 = 200 + 65: 2 m 65 cm.", ["Split 265: 200 and 65.", "2 m 65 cm."], "Frame: “265 cm is ___ m and ___ cm.”",
-          "Part-whole mat allowed.", "Writing 26 m 5 cm. Note it: reteach partitioning.", tools=[PW(265, [200, 65])], reveals="Partitions into m and cm."),
+          "Part-whole mat allowed.", "Writing 26 m 5 cm. Note it: reteach breaking apart.", tools=[PW(265, [200, 65])], reveals="Breaks apart into m and cm."),
     ],
 })
 

@@ -112,7 +112,7 @@ L["guide"] = guide(
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: percent, fraction and simplify.",
                       point="Percent means out of 100, so 35% is 35 of the 100 parts: the fraction 35 hundredths. The picture is the same; only the way we write it changes.",
-                      ell="Say “per cent” and point to 100 squares: “cent means 100”. Students echo “35 percent, 35 hundredths”.",
+                      ell="Say “percent” and point to 100 squares: “cent means 100”. Students echo “35 percent, 35 hundredths”.",
                       student="“35% = 35 out of 100 = 35 hundredths.” Choral, partner, alone.",
                       tier2="Shade on a hundred square first, then write the fraction under it.",
                       watch="Students who write % after any top number. Response: “Is the denominator 100?”")

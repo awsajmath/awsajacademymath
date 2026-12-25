@@ -36,15 +36,15 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "4 per group of 3 or 4 (16 for the class with the teacher set)",
    "per": "group",
    "per_amount": 4,
    "class_total": 16,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "lesson",
-   "example": "Share the water equally into 4 measuring jugs.",
+   "example": "Share the water equally into 4 measuring pitchers.",
    "sources": [
     "Check 5",
     "Check 7",
@@ -200,7 +200,7 @@
  "screen_tools": [
   {
    "id": "jug",
-   "name": "Measuring jug"
+   "name": "Measuring pitcher"
   },
   {
    "id": "convert",
@@ -215,6 +215,6 @@
    "name": "Grid paper"
   }
  ],
- "support_line": "Measuring jugs, water, 100 mL cups, a 1,000 bar, a jug scale strip.",
+ "support_line": "Measuring pitchers, water, 100 mL cups, a 1,000 bar, a pitcher scale strip.",
  "problems_scanned": 36
 }

@@ -77,15 +77,15 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
    "per": "group",
    "per_amount": 2,
    "class_total": 8,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "lesson",
-   "example": "Take away 3 more for each of the other 2 jugs.",
+   "example": "Take away 3 more for each of the other 2 pitchers.",
    "sources": [
     "You Do (slide 18)",
     "4 · ★★★"

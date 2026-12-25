@@ -7,11 +7,11 @@
 (function () {
   'use strict';
   if (window.AwsajFormGoogle) return;
-  const ON = ['g5-fractions-b/standard-pre'];   // one assessment for Tim to try first; '*' = everything
+  const ON = ['*'], NOT = /^diagnostic\//;   // everything (or a list of assessments), but not a paper that has no list of questions
   const CLIENT = '721119858166-kug2hobh1dm6flrbipccnh5h9bk7h9v3.apps.googleusercontent.com', SCOPE = 'https://www.googleapis.com/auth/drive.file';
   const HERE = document.currentScript.src.replace(/form-google\.js.*$/, ''), ROOT = new URL('../../', HERE).href, PICS = 'https://raw.githubusercontent.com/awsajmath/awsajacademymath/main';
   const FORMS = 'https://forms.googleapis.com/v1/forms', DRIVE = 'https://www.googleapis.com/drive/v3/files/';
-  const on = k => ON.includes('*') || ON.includes(k), script = u => new Promise((ok, no) => { const s = document.createElement('script'); s.src = u; s.onload = ok; s.onerror = () => no(new Error('load')); document.head.append(s); });
+  const on = k => !NOT.test(k) && (ON.includes('*') || ON.includes(k)), script = u => new Promise((ok, no) => { const s = document.createElement('script'); s.src = u; s.onload = ok; s.onerror = () => no(new Error('load')); document.head.append(s); });
   const oops = (code, m) => Object.assign(new Error(m || code), { code }), wait = ms => new Promise(r => setTimeout(r, ms));
   let libs, token = '', until = 0;
   function ready() {
@@ -42,6 +42,7 @@
   }
 
   async function questions(key) {
+    if (/^quiz-/.test(key)) await script(ROOT + 'lessons/player/databundles.js');   // the weekly quizzes' questions are packed on the site
     const [dir, form] = key.split('/'), get = u => fetch(ROOT + 'lessons/tests/' + u).then(r => { if (!r.ok) throw oops('load'); return r.json(); });
     const [d, own, pics] = await Promise.all([get(dir + '/items.json'), get('form-own.json'), get('form-pictures/pictures.json')]);
     return { own, pics, items: window.AwsajForms.papers(d)[form] };
@@ -67,7 +68,7 @@
       await call('POST', `${FORMS}/${id}:setPublishSettings`, { publishSettings: { publishState: { isPublished: true, isAcceptingResponses: true } } });
       // students with the link can answer; a school that does not allow that keeps it to its own accounts
       let who = 'link'; try { await call('POST', DRIVE + id + '/permissions', { type: 'anyone', view: 'published', role: 'reader' }); } catch (e) { who = 'school'; }
-      return { id, who, edit: `https://docs.google.com/forms/d/${id}/edit`, view: F.responderUri, boxes: f.on.length, paper: f.paper };
+      return { id, who, edit: `https://docs.google.com/forms/d/${id}/edit`, view: F.responderUri || `https://docs.google.com/forms/d/${id}/viewform`, boxes: f.on.length, paper: f.paper };
     } catch (e) {
       if (id) await call('PATCH', DRIVE + id, { trashed: true }).catch(() => 0);   // half a Form is no use: put it in the bin
       throw e;

@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "Which digit of 19.08 is in the hundredths place: 0, 8 or 9?",
    "look_for": {
     "right": "5: 0.4 · 6: 100 · 7: 8",

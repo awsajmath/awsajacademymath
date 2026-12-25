@@ -48,7 +48,7 @@
     },
     {
      "id": "G4_Read_and_interpret_timetables",
-     "title": "Read and interpret timetables",
+     "title": "Read and interpret schedules",
      "week": "W00",
      "codes": [
       "4.MD.A.2"
@@ -434,7 +434,7 @@
        "image": "/lessons/tests/rung-statistics-data-g4/img/RUNG_statistics-data_G4-rung-pre-5.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W00",
         "problem": "You Do 6",
@@ -474,7 +474,7 @@
        "image": "/lessons/tests/rung-statistics-data-g4/img/RUNG_statistics-data_G4-rung-pre-6.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W00",
         "problem": "Exit ticket 1",
@@ -691,7 +691,7 @@
        "image": "/lessons/tests/rung-statistics-data-g4/img/RUNG_statistics-data_G4-rung-post-5.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W00",
         "problem": "Exit ticket 2",
@@ -732,7 +732,7 @@
        "image": "/lessons/tests/rung-statistics-data-g4/img/RUNG_statistics-data_G4-rung-post-6.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W00",
         "problem": "You Do 1",
@@ -957,7 +957,7 @@
        "image": "/lessons/tests/rung-statistics-data-g4/img/RUNG_statistics-data_G4-rung-postb-5.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W00",
         "problem": "You Do 2",
@@ -997,7 +997,7 @@
        "image": "/lessons/tests/rung-statistics-data-g4/img/RUNG_statistics-data_G4-rung-postb-6.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W00",
         "problem": "You Do 3",
@@ -1045,7 +1045,7 @@
   {
    "skill": 3,
    "step": "g4-read-and-interpret-timetables",
-   "title": "Read and interpret timetables",
+   "title": "Read and interpret schedules",
    "ccss": "4.MD.A.2",
    "role": "key skill",
    "lessons": [

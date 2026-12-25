@@ -87,7 +87,7 @@ def shape(kind, W=220, H=170, fill=None, pad=12, rot=0.0, marks=False):
 
 
 def right_marks(P, s=16):
-    """The small square in every right-angled corner of polygon P (screen points)."""
+    """The small square in every right corner of polygon P (screen points)."""
     out, n = '', len(P)
     for i in range(n):
         a, b, c = P[i - 1], P[i], P[(i + 1) % n]

@@ -2,7 +2,7 @@
 Sources: the teaching slides (the class sings "Catch, catch, catch a fish" and catches sea creatures in a net: How
 many fish did we catch? 27 fish, 18 crabs, 21 starfish), the step page (notes and guidance, key questions, sentence
 stems "___ comes after ___", "___ comes before ___", "I will start counting from ___"; adult-led learning: number
-ping pong, the fishing rhyme, tap-a-leg to 30, a dice game taking objects from three ten frames) and its Guide D
+ping pong, the fishing rhyme, tap-a-leg to 30, a die game taking objects from three ten frames) and its Guide D
 teaching guide. Sea creatures are drawn in rows of 5 so children can touch and count. All pictures are redrawn."""
 from defs._pk_a import side, stack, caption
 from defs._pk_b7 import (wb, V, W4, finish, attach, warm_guide, gdict, _gd, rows5, net, ntrack, cards, teacher_kids)
@@ -107,7 +107,7 @@ L["guide"] = gdict(
     showcall="Show one caught set. “Count them with me. How many in all?” Then: “What comes after 23?”",
     stems=["“___ comes after ___.”", "“___ comes before ___.”", "“I will start counting from ___.”"],
     support="Play number ping pong and tap-a-leg every day for extra counting past 20.",
-    resources="WRM Reception Summer Block 1 Step 5 slides and adult-led ideas (the Catch a Fish rhyme, ping pong, tap-a-leg, three ten frames and a dice). Materials: toy sea creatures, a net or hoop, a number track 1 to 30, counters, three ten frames.",
+    resources="WRM Reception Summer Block 1 Step 5 slides and adult-led ideas (the Catch a Fish rhyme, ping pong, tap-a-leg, three ten frames and a die). Materials: toy sea creatures, a net or hoop, a number track 1 to 30, counters, three ten frames.",
 )
 L["warm_guide"] = warm_guide("Read each box aloud. Help: touch each counter; trace the sides; lay real ribbons side by side.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: count on, after, in all.", point="After 20 we keep counting.",

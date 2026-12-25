@@ -288,7 +288,7 @@
       { label: 'Grade 2, 58', params: { grade: 'G2', tier: 1 }, values: { n: 58, seed: 1, wrong: ['5 + 8', '80 + 5'], at: 1 },
         src: 'Grade 2 · Partition numbers to 100 · You Do 6: "Circle the one that is the same as 58." (3 of its 4 choices)' },
       { label: 'Grade 4, 63,205', params: { grade: 'G4', tier: 7 }, values: { n: 63205, seed: 1, wrong: ['60,000 + 300 + 20 + 5', '6,000 + 3,000 + 200 + 5'], at: 0 },
-        src: 'Grade 4 · Partition numbers to 1,000,000 · You Do 9: "Which is equal to 63,205?" (exact)' }
+        src: 'Grade 4 · Break apart numbers to 1,000,000 · You Do 9: "Which is equal to 63,205?" (exact)' }
     ]
   });
 

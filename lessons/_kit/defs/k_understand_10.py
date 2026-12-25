@@ -97,7 +97,7 @@ L["guide"] = guide(
     model="A ten frame filled cube by cube, next to the same 10 counters scattered on the table (see it vs count it).",
     avoid="Teen numbers, tens and ones columns, “1 ten and some ones” (next steps).",
     strands=["add within 5 (fluency)", "compare (last term)", "subtract (last term)", "shape (last term)"],
-    checks=["Subitize 5 on a dice.", "Count 8 counters on a ten frame.", "Count 9 stars, touching each once."],
+    checks=["Subitize 5 on a die.", "Count 8 counters on a ten frame.", "Count 9 stars, touching each once."],
     gate="if counting to 10 is not reliable, run the pre-teach: 1 cube in each space, count to 10, “The ten frame is full, so I have made 10.”",
     vocab=[("ten frame", "a frame with 10 spaces"), ("full", "no empty spaces"), ("ten", "10 ones together")],
     words=["“Is the ten frame full? So how many have we made?”", "“How many ones are there? How many full tens?”",
@@ -231,12 +231,12 @@ add_support(L, {
     "prereq": [
         S(["Put 5 counters in the dice pattern.", "Cover it, then show it: “5”."], ["Draw the dice 5 pattern.", "Say 5 without counting."], "“4 corners and 1 in the middle: 5.”", [{"k": "dice", "n": 1, "value": 5}, {"k": "dotcards", "n": 5}]),
         S(["Put 8 counters on a ten frame.", "Top row 5, then 6, 7, 8."], ["Draw 8 dots on a ten frame.", "Cross the 2 empty spaces."], "“2 spaces are empty, so it is 8, not 10.”", [TF_(8)]),
-        S(["Put a counter on each star.", "Move each one as you count: 9."], ["Draw 9 stars.", "Tick each one."], "“Touch each once. The last number is 9.”", [{"k": "objects", "kind": "star", "n": 9}]),
+        S(["Put a counter on each star.", "Move each one as you count: 9."], ["Draw 9 stars.", "Check off each one."], "“Touch each once. The last number is 9.”", [{"k": "objects", "kind": "star", "n": 9}]),
     ],
     "ido": [
         S(["Put 1 cube in each space of a ten frame.", "No empty spaces: full.", "Snap the 10 cubes into 1 rod."], ["Draw a ten frame.", "Draw a dot in every space. Write 10."], "“The ten frame is full, so I have made 10.”", [TF_(10), ROD]),
         S(FILLC(4), FILLV(4), "“Two colors, still full: 4 and 6 make 10.”", [TF_(4, 6), {"k": "partwhole", "whole": 10, "parts": [4, 6]}]),
-        S(["Spill 10 counters on the table.", "Move each one into a ten frame as you count.", "The frame is full: 10."], ["Draw the loose dots.", "Tick each dot as you count: 10."], "“Loose counters must be counted. In the frame we can see 10.”", [CT(10), TF_(10)]),
+        S(["Spill 10 counters on the table.", "Move each one into a ten frame as you count.", "The frame is full: 10."], ["Draw the loose dots.", "Check off each dot as you count: 10."], "“Loose counters must be counted. In the frame we can see 10.”", [CT(10), TF_(10)]),
     ],
     "wedo": [
         S(["Put 9 cubes on a ten frame.", "Find the empty space. Add 1 cube: 10."], ["Draw 9 dots on a ten frame.", "Draw 1 more dot in the gap."], "“9 is not full. 1 more makes 10.”", [TF_(9)]),
@@ -410,7 +410,7 @@ _E = "Reteach the prerequisite: full and empty. Fill a real ten frame with cubes
 _M = "Reteach the prerequisite: make 10 on a ten frame. Put 6 red cubes on it, fill the gaps with yellow and count all: 10."
 _T = "Reteach the prerequisite: 10 ones make 1 ten. Snap 10 cubes into 1 rod and count the cubes: 10."
 fill_teacher(L, {
-    "prereq": [("“How many dots? Say it without counting.”", "Reteach the prerequisite: dice patterns to 5. Show 1 to 5 on a dice and say each one."),
+    "prereq": [("“How many dots? Say it without counting.”", "Reteach the prerequisite: dice patterns to 5. Show 1 to 5 on a die and say each one."),
                ("“Count the counters. Touch each one.”", _C), ("“Touch each star once. How many?”", _C)],
     "ido": [(None, _E), ("“4 red and 6 yellow. Is the frame full? How many?”", _M), (None, _C)],
     "wedo": [(None, None), ("“Is every space full? How many more make 10?”", _E), ("“5 on top, 5 below. How many?”", _M),

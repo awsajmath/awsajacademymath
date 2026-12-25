@@ -1,8 +1,8 @@
 {"slug": "pk-verbal-counting-patterns",
  "slides": [
   {"n": 1, "say": "Today we say what comes after 19 and 29.", "ask": "What comes after 29?", "look_for": {"right": "30 comes after 29.", "mistake": "Says twenty-ten after 29."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many counters are there?", "look_for": {"right": "1: 6 · 2: the dark sky · 3: the empty jug · 4: 16", "mistake": "Counts a counter twice and says 7."}},
-  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which jug is empty?", "look_for": {"right": "1: 6 · 2: the dark sky · 3: the empty jug · 4: 16", "mistake": "Circles 6 for the cubes: counts only the blue ones."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many counters are there?", "look_for": {"right": "1: 6 · 2: the dark sky · 3: the empty pitcher · 4: 16", "mistake": "Counts a counter twice and says 7."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which pitcher is empty?", "look_for": {"right": "1: 6 · 2: the dark sky · 3: the empty pitcher · 4: 16", "mistake": "Circles 6 for the cubes: counts only the blue ones."}},
   {"n": 4, "say": "Today we say what comes after 19 and 29.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to count past 20.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "What comes after 20?", "look_for": {"right": "5: 21 · 6: 10", "mistake": "Circles 30 after 20."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "What comes after 9?", "look_for": {"right": "5: 21 · 6: 10", "mistake": "Circles 8: goes back one."}},

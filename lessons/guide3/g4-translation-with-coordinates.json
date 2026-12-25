@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What are the coordinates of A?",
    "look_for": {
     "right": "5: (4, 3) · 6: slide · 7: 4",
@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "Work backwards: 5 left and 2 down.",
+   "say": "Work backward: 5 left and 2 down.",
    "ask": "Where did the point start?",
    "look_for": {
     "right": "It started at (3, 7).",

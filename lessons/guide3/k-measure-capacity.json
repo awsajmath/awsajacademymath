@@ -7,11 +7,11 @@
   {"n": 5, "say": "Let's see what we already know.", "ask": "Is the glass full?", "look_for": {"right": "5: Yes · 6: 5 · 7: the bucket", "mistake": "Circles No: thinks full means spilling over the top."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "Which holds more: the bucket or the cup?", "look_for": {"right": "5: Yes · 6: 5 · 7: the bucket", "mistake": "Circles the cup: mixes up holds more and holds less."}},
   {"n": 7, "say": "Let's learn 3 words: capacity, full and unit.", "ask": "What does “capacity” mean?", "look_for": {"right": "Capacity means how much a container holds when it is full.", "mistake": "Counts cups that are not full."}},
-  {"n": 8, "say": "Let's count the full cups that fill the jug.", "ask": "How many cups fill the jug?", "look_for": {"right": "4", "mistake": "Counts the jug too and says 5."}},
+  {"n": 8, "say": "Let's count the full cups that fill the pitcher.", "ask": "How many cups fill the pitcher?", "look_for": {"right": "4", "mistake": "Counts the pitcher too and says 5."}},
   {"n": 9, "say": "Let's count the full cups that fill the bucket.", "ask": "How many cups fill the bucket?", "look_for": {"right": "6", "mistake": "Writes 5: misses a cup."}},
   {"n": 10, "say": "Let's count the cups that fill the bottle.", "ask": "How many cups fill the bottle?", "look_for": {"right": "3", "mistake": "Writes 4: counts the bottle too."}},
   {"n": 11, "say": "Let's check Rashid.", "ask": "Is Rashid right?", "look_for": {"right": "False. The cups are not full.", "mistake": "Circles True: counts cups that are not full."}},
-  {"n": 12, "say": "Let's fill 2 jugs.", "ask": "How many cups fill 2 jugs?", "look_for": {"right": "8 (4 and 4 more)", "mistake": "Says 4: counts only 1 jug."}},
+  {"n": 12, "say": "Let's fill 2 pitchers.", "ask": "How many cups fill 2 pitchers?", "look_for": {"right": "8 (4 and 4 more)", "mistake": "Says 4: counts only 1 pitcher."}},
   {"n": 13, "say": "Let's compare capacity.", "ask": "Which has the greater capacity?", "look_for": {"right": "A (4 cups is more than 2 cups)", "mistake": "Circles B: picks the taller bottle."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "How many full cups are there?", "look_for": {"right": "5", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "False. The cups are not full.", "mistake": "Guesses without looking at the picture."}},
@@ -24,6 +24,6 @@
   {"n": 22, "say": "Let's check Rashid.", "ask": "Is Rashid right?", "look_for": {"right": "No. Each cup must be full.", "mistake": "Says Yes: counts cups that are not full."}},
   {"n": 23, "say": "Let's compare capacity.", "ask": "Which has the greater capacity?", "look_for": {"right": "B (5 cups is more than 3 cups)", "mistake": "Circles A: picks the taller bottle."}},
   {"n": 24, "say": "Let's fill 2 buckets.", "ask": "How many cups fill 2 buckets?", "look_for": {"right": "10 (5 and 5 more)", "mistake": "Says 5: counts only 1 bucket."}},
-  {"n": 25, "say": "Let's fill a bucket with jugs.", "ask": "How many cups fill the bucket?", "look_for": {"right": "15 (5, 10, 15)", "mistake": "Writes 8 (5 + 3)."}},
-  {"n": 26, "say": "Let's compare capacity.", "ask": "Which has the greater capacity?", "look_for": {"right": "A (9 cups)", "mistake": "Circles B: picks the taller jug."}}
+  {"n": 25, "say": "Let's fill a bucket with pitchers.", "ask": "How many cups fill the bucket?", "look_for": {"right": "15 (5, 10, 15)", "mistake": "Writes 8 (5 + 3)."}},
+  {"n": 26, "say": "Let's compare capacity.", "ask": "Which has the greater capacity?", "look_for": {"right": "A (9 cups)", "mistake": "Circles B: picks the taller pitcher."}}
  ]}

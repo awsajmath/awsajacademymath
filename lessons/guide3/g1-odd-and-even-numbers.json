@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 15 − 7?", "look_for": {"right": "1: 30 · 2: half past 6 · 3: 26 dirhams · 4: 8", "mistake": "Box 3: writes 4, counting the coins."}},
   {"n": 4, "say": "Look at our path: today we tell if a number is odd or even.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to double a number (× 2) and halve a number (÷ 2).", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 2 + 2 + 2?", "look_for": {"right": "5: 6 · 6: 8 · 7: 7", "mistake": "7: says 4 is the ones digit."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "What is 4 + 4?", "look_for": {"right": "5: 6 · 6: 8 · 7: 7", "mistake": "5: writes 8, adding 2 + 2 + 2 + 2."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "What is 4 + 4?", "look_for": {"right": "5: 6 · 6: 8 · 7: 7", "mistake": "5: writes 8, adding 2 + 2 + 2 + 2."}},
   {"n": 7, "say": "Make groups of 2 and look for one left over.", "ask": "Is 7 odd or even?", "look_for": {"right": "Odd. 1 is left over.", "mistake": "Says even because there are groups of 2."}},
   {"n": 8, "say": "Make groups of 2.", "ask": "Is 1 left over?", "look_for": {"right": "even", "mistake": "Says odd because 12 has a 1."}},
   {"n": 9, "say": "Give every counter a partner.", "ask": "Is 1 left over?", "look_for": {"right": "odd", "mistake": "Says even because 13 has a 3."}},

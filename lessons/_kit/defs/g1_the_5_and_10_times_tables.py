@@ -48,9 +48,9 @@ L = dict(
              notes="Fill both tracks together. ASK: 'Which numbers are in both?' (10, 20, 30.) SAY: 'Every multiple of 10 is in the 5s too. They end in 0.' ASK: 'Is 25 in the 10s?' (No: it ends in 5.)"),
     ],
     wedo=[
-        dict(prompt="Tick the right box for each number.", svg=vtab(["Number", "5s only", "10s only", "Both"], [["35", None, None, None], ["80", None, None, None], ["65", None, None, None]], cw=100, rh=48, fs=22),
+        dict(prompt="Check off the right box for each number.", svg=vtab(["Number", "5s only", "10s only", "Both"], [["35", None, None, None], ["80", None, None, None], ["65", None, None, None]], cw=100, rh=48, fs=22),
              a="35: 5s only · 80: both · 65: 5s only. No number is in the 10s only.",
-             notes="ASK: 'Does it end in 0 or 5?' Partner A reads the number, B ticks. ASK: 'Why is the 10s only column empty?' (Every multiple of 10 is a multiple of 5.)"),
+             notes="ASK: 'Does it end in 0 or 5?' Partner A reads the number, B tick marks. ASK: 'Why is the 10s only column empty?' (Every multiple of 10 is a multiple of 5.)"),
         dict(prompt="Find both. What do you notice?", work=eqs("2 × 10 = {B}", "4 × 5 = {B}"), a="20 · 20: 4 fives make 2 tens.",
              notes="ASK: 'What do you notice?' (Same answer.) SAY: '2 fives make 1 ten, so 4 fives make 2 tens.'"),
         dict(prompt="Compare. Circle <, > or =.", work=big("6 × 5 &nbsp;?&nbsp; 6 × 10") + choices(["<", ">", "="]), a="< (6 fives is less than 6 tens)",
@@ -91,7 +91,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Rows of 5 and rows of 10: same counters, 6 × 5 = 3 × 10.</li><li>Two tracks: circle the numbers in both.</li><li>Last digit: 0 for 10s; 0 or 5 for 5s.</li></ol>
 <h4>Watch for</h4><ul><li><b>Says 25 is in the 10s:</b> “Does it end in 0?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A reads a number, B says 5s, 10s or both and why. Swap.</p>
-<h4>Watch for</h4><ul><li><b>Ticks 10s only for 80:</b> “Is 80 in the 5s too? 16 fives.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Tick marks 10s only for 80:</b> “Is 80 in the 5s too? 16 fives.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a hundred square and the multiplication chart (read down the 5 and 10 columns) on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: facts to 10 × 10 and multiples of 5 and 10. Leave the missing-number links and the pens story until secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 × 5 = 35, 7 × 10 = 70. Shows: both tables.</li><li>4 × 10 = 8 × 5. Shows: the link (double).</li></ul>
@@ -123,9 +123,9 @@ for p, g in zip(L["ido"], [
         ell="Teach “both”: in the 5s and in the 10s.", tier2="Hundred square: shade 5s yellow, ring 10s.", watch="Circling 25. Response: “Is 25 in the 10s track?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we sort numbers: 5s only, 10s only or both.", steps=["Read the number.", "Ends in 0: both.", "Ends in 5: 5s only.", "Tick the box."], tools=[H5],
+    _gd(intro="In this problem we sort numbers: 5s only, 10s only or both.", steps=["Read the number.", "Ends in 0: both.", "Ends in 5: 5s only.", "Check the box."], tools=[H5],
         point="Every multiple of 10 is a multiple of 5, so “10s only” stays empty.", say="“Does it end in 0 or 5?”", student="“80 is in both. It ends in 0.”",
-        ell="Read the column heads aloud.", tier2="Check each number on a shaded hundred square.", watch="Ticking 10s only for 80. Response: “Is 80 in the 5s?”"),
+        ell="Read the column heads aloud.", tier2="Check each number on a shaded hundred square.", watch="Checking off 10s only for 80. Response: “Is 80 in the 5s?”"),
     _gd(intro="In this problem we find 2 × 10 and 4 × 5.", steps=["2 × 10 = 20.", "4 × 5 = 20.", "Same answer: 4 fives make 2 tens."], tools=[MC(5), MC(10)],
         point="4 fives = 2 tens.", say="“What do you notice?”", student="“They are the same. 4 fives make 2 tens.”", ell="Frame: “I notice ___.”",
         tier2="Hands: 4 hands is 2 pairs.", watch="Writing 9 for 4 × 5. Response: “4 groups OF 5.”"),

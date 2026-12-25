@@ -17,7 +17,7 @@
   {"n": 15, "say": "Ascending means smallest to greatest.", "ask": "Which list is in ascending order?", "look_for": {"right": "a) 123, 132, 213", "mistake": "Circles b): mixes up ascending and descending."}},
   {"n": 16, "say": "Start at the first star and go as far as you can.", "ask": "Which number is smallest?", "look_for": {"right": "125, 152, 215", "mistake": "Puts 152 before 125: does not compare the tens."}},
   {"n": 17, "say": "Mark your own work with a colored pen.", "ask": "Which number is smallest?", "look_for": {"right": "1: 125, 152, 215", "mistake": "Puts 152 before 125: does not compare the tens."}},
-  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is the order, smallest first?", "look_for": {"right": "405, 412, 429, 718", "mistake": "Ordering by the ones."}},
+  {"n": 18, "say": "Work alone, then check how you feel.", "ask": "What is the order, smallest first?", "look_for": {"right": "405, 412, 429, 718", "mistake": "Ordering by the ones."}},
   {"n": 19, "say": "Compare the hundreds first, then the tens.", "ask": "What is the order, smallest first?", "look_for": {"right": "607, 670, 760", "mistake": "Puts 670 before 607: forgets 0 tens is less than 7 tens."}},
   {"n": 20, "say": "Compare the hundreds, then the tens.", "ask": "What is the order, smallest first?", "look_for": {"right": "156, 165, 516, 561", "mistake": "Puts 165 before 156: compares the ones, not the tens."}},
   {"n": 21, "say": "Same hundreds for 384 and 348, so compare the tens.", "ask": "What is the order, greatest first?", "look_for": {"right": "438, 384, 348", "mistake": "Writing the smallest first."}},

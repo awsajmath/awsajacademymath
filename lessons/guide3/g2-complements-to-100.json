@@ -18,7 +18,7 @@
   {"n": 16, "say": "Jump to the next ten, then jump to 100.", "ask": "What is the complement of 58?", "look_for": {"right": "58 + 2 = 60 · 60 + 40 = 100 · 42", "mistake": "Writes 52: makes the tens add to 10, not 9."}},
   {"n": 17, "say": "Add each pair and check if it makes 100.", "ask": "Which pairs are NOT complements to 100?", "look_for": {"right": "86 + 16 (102) · 47 + 43 (90) · 55 + 55 (110)", "mistake": "Misses 86 + 16, which makes 102."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "What is the other part if one part is 41?", "look_for": {"right": "1: 59 · 2: 58 + 2 = 60 · 60 + 40 = 100 · 42 · 3: 86 + 16 (102) · 47 + 43 (90) · 55 + 55 (110)", "mistake": "Writing 69: making the tens add to 10."}},
-  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is 46 + ___ = 100?", "look_for": {"right": "1: 54 · 2: No (18 + 92 = 110) · 18 + 82 = 100", "mistake": "Writing 64: making the tens add to 10."}},
+  {"n": 19, "say": "Work alone, then check how you feel.", "ask": "What is 46 + ___ = 100?", "look_for": {"right": "1: 54 · 2: No (18 + 92 = 110) · 18 + 82 = 100", "mistake": "Writing 64: making the tens add to 10."}},
   {"n": 20, "say": "Count on to the next ten, then to 100.", "ask": "What is 28 + ___ = 100?", "look_for": {"right": "72", "mistake": "Writing 82: making the tens add to 10."}},
   {"n": 21, "say": "Count on to the next ten, then to 100.", "ask": "What is 65 + ___ = 100?", "look_for": {"right": "35 · 83", "mistake": "Writes 45 for 65: makes the tens add to 10, not 9."}},
   {"n": 22, "say": "Count on from 73 to 100.", "ask": "How many seats are empty?", "look_for": {"right": "27 seats", "mistake": "Writing 37: making the tens add to 10."}},

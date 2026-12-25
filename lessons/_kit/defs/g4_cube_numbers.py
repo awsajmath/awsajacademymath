@@ -118,7 +118,7 @@ attach(L, {
         N("In this problem we multiply.", "6 rows of 6 = 36.", ["Count in 6s 6 times.", "36."], "Frame: “6 × 6 = 36.”", "Multiplication chart: the 6 column.",
           "Writing 12. Response: “× means groups of.”", tools=[MCH(6), {"k": "array", "rows": 6, "cols": 6, "showTotal": True}]),
         N("In this problem we multiply a 2-digit number.", "16 × 4: 10 × 4 = 40 and 6 × 4 = 24. 40 + 24 = 64.", ["10 × 4 = 40.", "6 × 4 = 24.", "64."],
-          "Frame: “16 × 4 = 64.”", "Partition 16 into 10 and 6.", "Writing 44. Response: “6 × 4 is 24.”", tools=[COL(16, 4)]),
+          "Frame: “16 × 4 = 64.”", "Break apart 16 into 10 and 6.", "Writing 44. Response: “6 × 4 is 24.”", tools=[COL(16, 4)]),
     ],
     "ido": [
         N("In this problem we build cubes.", "6 small cubes make a flat block. 8 make 2 long, 2 wide, 2 high: a cube. 2 × 2 × 2 = 8.",
@@ -165,7 +165,7 @@ attach(L, {
           tell="“Check both numbers.”", reveals="Separates square and cube.", tools=[V(3)]),
         N("In this problem we find the missing number.", "10 × 10 = 100. 100 × 10 = 1,000. So 10³ = 1,000.", ["Try 10.", "10 × 10 × 10 = 1,000."],
           "Frame: “___ cubed is 1,000.”", "List cube numbers: 1, 8, 27 ... try 10.", "Writing 100. Response: “Test it: 100 × 100 × 100 is too big.”",
-          tell="“Guess, then check.”", reveals="Works backwards from a cube number.", tools=[V(10)]),
+          tell="“Guess, then check.”", reveals="Works backward from a cube number.", tools=[V(10)]),
     ],
     "exit": [
         N("In this problem we find 7 cubed and use the stem.", "7 × 7 = 49 is 1 layer; 7 layers: 49 × 7 = 343, so 343 is a cube number.", ["7 × 7 = 49.", "49 × 7 = 343."], "Read the stem aloud.",

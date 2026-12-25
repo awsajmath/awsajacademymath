@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "Which fractions are unit fractions?",
    "look_for": {
     "right": "5: 1/4 and 1/7 · 6: 1/6 · 7: Yes",

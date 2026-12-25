@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "Which operation finds the eggs in 4 boxes?",
    "look_for": {
     "right": "5: 330 · 6: × (4 × 6 = 24) · 7: 400",
@@ -76,7 +76,7 @@
   {
    "n": 9,
    "say": "Find all the seats first, then subtract the people.",
-   "ask": "How many seats are on 6 coaches?",
+   "ask": "How many seats are on 6 buses?",
    "look_for": {
     "right": "55 × 6 = 330 · 17 × 8 = 136 · 330 + 136 = 466 · 466 − 431 = 35 spare seats",
     "mistake": "Stops at 466 seats: answers a different question."
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "Do they eat 9 candies or 9 bags?",
    "look_for": {
     "right": "1: 12 × 16 = 192 · 192 − 9 = 183 candies · 2: 561 − 45 = 516 · 516 ÷ 24 = 21 r 12, so 21 full boxes",

@@ -27,7 +27,7 @@ def _lab(x, y, t, fs, col=INK):
 
 
 def _tick(x1, y1, x2, y2, n=1, L=14, col=INK):
-    """n small equal-side ticks across the middle of the segment."""
+    """n small equal-side tick marks across the middle of the segment."""
     mx, my = (x1 + x2) / 2, (y1 + y2) / 2
     dx, dy = x2 - x1, y2 - y1
     d = math.hypot(dx, dy) or 1
@@ -46,7 +46,7 @@ def _tick(x1, y1, x2, y2, n=1, L=14, col=INK):
 def poly(pts, labels=None, unit="cm", scale=40, fs=30, fill=FILL, grid=False, ticks=None, right=False, write=False, pad=None):
     """a polygon from integer (or real) points (x right, y down), scaled by `scale` px per unit. labels: one per side
     (side i goes from pts[i] to pts[i+1]): a string, a number (gets the unit), None (no label) or "auto" for all sides
-    (the true length with the unit). grid=True draws a square grid (1 square = 1 unit) behind it. ticks: list of tick
+    (the true length with the unit). grid=True draws a square grid (1 square = 1 unit) behind it. tick marks: list of check
     counts per side (equal-side marks). right=True marks every corner with a small right-angle square."""
     n = len(pts)
     P = [(x * scale, y * scale) for x, y in pts]
@@ -163,7 +163,7 @@ def gridshape(pts, scale=44, fill=FILL):
 
 # ---------------------------------------------------------------- regular polygons
 def regpoly(n, side=None, unit="cm", R=100, fs=40, ticks=True, fill=FILL, labels=None, irregular=None):
-    """a regular polygon with n sides, flat bottom; `side` labels the bottom side; ticks marks every side as equal.
+    """a regular polygon with n sides, flat bottom; `side` labels the bottom side; tick marks marks every side as equal.
     irregular: list of n radii factors to draw a NOT regular polygon (non-example)."""
     pts = []
     rot = math.pi / 2 - math.pi / n

@@ -128,7 +128,7 @@ RENAME = {
     ('G1', 7): f'Mass, capacity and temperature ({DNG})',
     ('G1', 8): 'Fractions (skip the thirds, three quarters and counting in fractions questions)',
     ('G1', 9): 'Time (skip the quarter past, quarter to and 5-minute questions: Grade 2)',
-    ('G1', 10): 'Statistics (skip the pictograms with 2, 5 and 10: Grade 3)',
+    ('G1', 10): 'Statistics (skip the picture graphs with 2, 5 and 10: Grade 3)',
     ('G2', 4): f'Multiplication and division B ({DNG})',
     ('G2', 5): 'Length and perimeter (skip the perimeter and conversion questions: Grade 3-4)',
     ('G2', 6): f'Fractions A ({DNG})',

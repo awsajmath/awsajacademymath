@@ -115,7 +115,7 @@
    "type": "real",
    "print_instead": "nets printed on card",
    "used_in": "warm-up or check only",
-   "example": "Give a tin, a cone and a cube.",
+   "example": "Give a can, a cone and a cube.",
    "sources": [
     "Warm-up 3"
    ]

@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is 8.4 ÷ 4?",
    "look_for": {
     "right": "5: 1.8 · 6: 2.1 · 7: × (the whole is unknown)",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "How long is one rod?",
    "look_for": {
     "right": "1: 0.84 ÷ 7 = 0.12 m · 2: QR 1.09 × 5 = QR 5.45",

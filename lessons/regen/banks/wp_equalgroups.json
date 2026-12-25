@@ -72,7 +72,7 @@
     {"id": "g1-eg-pic-5", "grade": "G1", "edge": "pic", "band": 0, "unknown": "product", "text": "{A} sees {g} ponds at the farm. Each pond has {e} ducks. How many ducks in all?", "unit": "ducks", "nums": {"g": [2, 3], "e": [2, 5]}, "max": 10, "obj": "duck"},
     {"id": "g1-eg-pic-6", "grade": "G1", "edge": "pic", "band": 0, "unknown": "product", "text": "{A} has {g} jars. Each jar has {e} shells. How many shells in all?", "unit": "shells", "nums": {"g": [2, 3], "e": [2, 5]}, "max": 10, "obj": "shell"},
 
-    {"id": "g2-eg-small-1", "grade": "G2", "edge": "small", "band": 0, "unknown": "product", "text": "{A} has {g} jars. Each jar has {e} sweets. How many sweets in all?", "unit": "sweets", "nums": {"g": [2, 4], "e": [2, 4]}, "max": 12},
+    {"id": "g2-eg-small-1", "grade": "G2", "edge": "small", "band": 0, "unknown": "product", "text": "{A} has {g} jars. Each jar has {e} candies. How many candies in all?", "unit": "candies", "nums": {"g": [2, 4], "e": [2, 4]}, "max": 12},
     {"id": "g2-eg-small-2", "grade": "G2", "edge": "small", "band": 0, "unknown": "product", "text": "{g} cars wait at the souq. Each car has {e} people. How many people in all?", "unit": "people", "nums": {"g": [2, 4], "e": [2, 4]}, "max": 12},
     {"id": "g2-eg-small-3", "grade": "G2", "edge": "small", "band": 0, "unknown": "product", "text": "{A} sets {g} tables for iftar. Each table has {e} cups. How many cups in all?", "unit": "cups", "nums": {"g": [2, 4], "e": [2, 4]}, "max": 12},
     {"id": "g2-eg-small-4", "grade": "G2", "edge": "small", "band": 0, "unknown": "share", "text": "{A} shares {t} cookies equally on {g} plates. How many cookies are on each plate?", "unit": "cookies", "nums": {"g": [2, 4], "e": [2, 4]}, "max": 12},

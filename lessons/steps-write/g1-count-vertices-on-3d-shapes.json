@@ -334,29 +334,29 @@
   "fill": ["8", "5", "6"]
  },
  "wedo-3": {
-  "goal": "We decide: is Esraa right that a cuboid has 8 vertices?",
+  "goal": "We decide: is Esraa right that a rectangular prism has 8 vertices?",
   "steps": [
    "Count the top vertices: 4.",
    "Count the bottom vertices: 4.",
    "A cube has 4 on the top and 4 on the bottom too.",
-   "So 4 + 4 = 8. Esraa is right. Circle Yes. A cuboid has 8 vertices."
+   "So 4 + 4 = 8. Esraa is right. Circle Yes. A rectangular prism has 8 vertices."
   ],
-  "why": "A cuboid and a cube both have 4 vertices on the top and 4 on the bottom.",
+  "why": "A rectangular prism and a cube both have 4 vertices on the top and 4 on the bottom.",
   "say": [
    "4 on the top.",
    "4 on the bottom.",
    "4 and 4 make 8."
   ],
-  "answer": "Yes. A cuboid has 8 vertices, like a cube.",
+  "answer": "Yes. A rectangular prism has 8 vertices, like a cube.",
   "pic": {
-   "fp": "1j6x6ug",
+   "fp": "4y75hp",
    "make": [
-    ["Hold a box (a cuboid). Put a sticker on each top vertex.", {"k": "own", "marks": [["path", "M16 45L57.2 16L196 43.6L154.8 72.7Z", "b"]], "crop": [-28, -22, 268, 198]}],
+    ["Hold a box (a rectangular prism). Put a sticker on each top vertex.", {"k": "own", "marks": [["path", "M16 45L57.2 16L196 43.6L154.8 72.7Z", "b"]], "crop": [-28, -22, 268, 198]}],
     ["Turn the box over. Put a sticker on each bottom vertex.", {"k": "own", "marks": [["path", "M16 113.6L154.8 141.3L196 112.2L57.2 84.6Z", "b"]], "crop": [-28, -22, 268, 198]}],
     ["Do the same with a cube. Do you use the same number of stickers?", [{"k": "own", "crop": [-28, -22, 268, 198], "h": 200}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"]]]}]]
    ],
    "see": [
-    ["Read what Esraa says. Look at the cuboid.", [{"k": "own", "crop": [-28, -22, 268, 198], "h": 280}, {"k": "eq", "rows": ["“A cuboid has 8 vertices.”"], "size": 30}]],
+    ["Read what Esraa says. Look at the rectangular prism.", [{"k": "own", "crop": [-28, -22, 268, 198], "h": 280}, {"k": "eq", "rows": ["“A rectangular prism has 8 vertices.”"], "size": 30}]],
     ["Look at the top. Count its vertices.", {"k": "own", "marks": [["path", "M16 45L57.2 16L196 43.6L154.8 72.7Z", "b"], ["t", -6, 38, "1", "b", 28], ["t", 57, -6, "2", "b", 28], ["t", 217, 36, "3", "b", 28], ["t", 150, 54, "4", "b", 28]], "crop": [-28, -22, 268, 198]}],
     ["Look at the bottom. Count its vertices. 1 is at the back.", {"k": "own", "marks": [["path", "M16 113.6L154.8 141.3L196 112.2L57.2 84.6Z", "r"], ["t", -6, 120, "1", "r", 28], ["t", 155, 163, "2", "r", 28]], "crop": [-28, -22, 268, 198]}],
     ["Look at a cube. Its top and bottom have vertices too.", [{"k": "own", "crop": [-28, -22, 268, 198], "h": 190}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"]]]}]],

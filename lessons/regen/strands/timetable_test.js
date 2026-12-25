@@ -18,7 +18,7 @@ const FORM = (p) => (p.line ? 2 : p.choices ? 0 : 1);
 // ---------------------------------------------------------------- the table
 function readTable(H, svg, what) {
   const g = H.part(svg, 'ttable');
-  if (!H.ok(!!g, what + ': a timetable')) return null;
+  if (!H.ok(!!g, what + ': a schedule')) return null;
   const look = attr(g.slice(0, 60), 'data-look');
   const rects = [...g.matchAll(/<rect [^>]*data-cell="0"[^>]*\/>/g)].map((m) => ({ x: +attr(m[0], 'x'), y: +attr(m[0], 'y'), w: +attr(m[0], 'width'), h: +attr(m[0], 'height'), fill: attr(m[0], 'fill') }));
   const texts = [...g.matchAll(/<text ([^>]*)>([^<]*)<\/text>/g)].map((m) => ({ x: +attr(' ' + m[1], 'x'), y: +attr(' ' + m[1], 'y'), t: m[2] }));
@@ -69,7 +69,7 @@ function readLine(H, svg, what) {
     const t = new RegExp('<text [^>]*data-tl="' + i + '"[^>]*>([^<]*)</text>').exec(g);
     lab.push(t ? t[1] : null);
     blank.push(new RegExp('data-tb="' + i + '"').test(g));
-    H.ok(!!t !== blank[i], what + ': each tick has a time or a box');
+    H.ok(!!t !== blank[i], what + ': each check mark has a time or a box');
   }
   const jl = [], jb = [];
   for (let i = 0; i + 1 < n; i++) {
@@ -143,7 +143,7 @@ const solve = {
   tt_read(p, H) {
     const what = 'tt_read', T = readTable(H, p.picture, what);
     if (!T) return { answer: [], score: [0] };
-    const q = p.prompt.replace(/^Use the (?:metro|bus) timetable\. /, '');
+    const q = p.prompt.replace(/^Use the (?:metro|bus) (?:timetable|schedule)\. /, '');
     let m, ans = null;
     if ((m = /^Find when ((?:Train|Bus) \w) gets to (.+?)\.(?: Circle the answer\.)?$/.exec(q))) {
       const c = colByName(H, T, m[1], what); ans = T.tm[c][stopIdx(H, T, m[2], what)];
@@ -181,7 +181,7 @@ const solve = {
   tt_long(p, H) {
     const what = 'tt_long', T = readTable(H, p.picture, what);
     if (!T) return { answer: [], score: [0] };
-    const q = p.prompt.replace(/^Use the (?:metro|bus) timetable\. /, '').replace(/ Circle the answer\.$/, '');
+    const q = p.prompt.replace(/^Use the (?:metro|bus) (?:timetable|schedule)\. /, '').replace(/ Circle the answer\.$/, '');
     let m, c = -1, a = -1, b = -1;
     if ((m = /^Find how long ((?:Train|Bus) \w) takes from (.+?) to (.+?)\.$/.exec(q))) { c = colByName(H, T, m[1], what); a = stopIdx(H, T, m[2], what); b = stopIdx(H, T, m[3], what); }
     else if ((m = /^Find how long the (\d\d:\d\d) (?:bus|train) takes from (.+?) to (.+?)\.$/.exec(q))) { a = stopIdx(H, T, m[2], what); c = colByTime(H, T, a, m[1], what); b = stopIdx(H, T, m[3], what); }
@@ -212,14 +212,14 @@ const solve = {
     const mids = L.lab.slice(1, -1).map((x) => (x == null ? null : M(x)));
     mids.forEach((v) => {
       if (v == null) return;
-      if (v % 60 === 0) H.ok(v > s && v < e, what + ': honest: a middle tick is an o\'clock between the ends');
-      else H.ok(L.n === 3 && (v - s) % 60 === 0 && v > s && e - v < 60 && e > v, what + ': honest: the middle tick is the start plus whole hours');
+      if (v % 60 === 0) H.ok(v > s && v < e, what + ': honest: a middle tick mark is an o\'clock between the ends');
+      else H.ok(L.n === 3 && (v - s) % 60 === 0 && v > s && e - v < 60 && e > v, what + ': honest: the middle tick mark is the start plus whole hours');
     });
-    if (mids.length && mids.every((v) => v != null && v % 60 === 0)) H.ok(mids.length === Math.floor(e / 60) - Math.ceil(s / 60) + 1, what + ': one tick for each o\'clock between the ends');
+    if (mids.length && mids.every((v) => v != null && v % 60 === 0)) H.ok(mids.length === Math.floor(e / 60) - Math.ceil(s / 60) + 1, what + ': one tick mark for each o\'clock between the ends');
     const shown = L.jl.filter((x) => x != null && x !== '?').map(durMin);
     if (shown.length) H.ok(shown.length === L.n - 1 && shown.reduce((a, x) => a + x, 0) === d, what + ': the jumps shown add up to the trip');
-    if (FORM(p) === 2) H.ok(L.n === 2 || L.blank.slice(1, -1).every(Boolean), what + ': Harder leaves the middle ticks blank');
-    if (FORM(p) === 0) H.ok(L.blank.every((x) => !x), what + ': Easier shows every tick');
+    if (FORM(p) === 2) H.ok(L.n === 2 || L.blank.slice(1, -1).every(Boolean), what + ': Harder leaves the middle tick marks blank');
+    if (FORM(p) === 0) H.ok(L.blank.every((x) => !x), what + ': Easier shows every tick mark');
     if (p.frame && /\d+ min \+/.test(p.frame)) {
       const parts = p.frame.split('=')[0].split('+').map((x) => durMin(x.trim()));
       H.ok(parts.length === L.n - 1 && parts.reduce((a, x) => a + x, 0) === d, what + ': the frame\'s jumps add up to the trip');
@@ -235,7 +235,7 @@ const solve = {
     H.ok(L.n === 3 && L.lab[0] != null && L.blank[2], what + ': start, o\'clock, and a box at the end');
     const s = labMin(L.lab[0], pm);
     H.ok(m && labMin(m[1], pm) === s, what + ': the question\'s time is the start of the time line');
-    if (L.lab[1] != null) H.ok(labMin(L.lab[1], pm) === Math.ceil(s / 60) * 60, what + ': honest: the middle tick is the next o\'clock');
+    if (L.lab[1] != null) H.ok(labMin(L.lab[1], pm) === Math.ceil(s / 60) * 60, what + ': honest: the middle tick mark is the next o\'clock');
     const shown = L.jl.filter((x) => x != null).map(durMin);
     if (shown.length) H.ok(shown.length === 2 && shown[0] === Math.ceil(s / 60) * 60 - s && shown[0] + shown[1] === n, what + ': the jumps go to the o\'clock, then the rest');
     if (FORM(p) === 2) H.ok(L.blank[1] && L.jb.every(Boolean), what + ': Harder leaves the o\'clock and the jumps blank');
@@ -254,7 +254,7 @@ const params = {
   tt_long: [{ net: 'metro', q: 'col' }, { net: 'bus', q: 'col' }, { net: 'rsbus', q: 'first' }, { net: 'rtrain', q: 'at' }, { net: 'rtrain', q: 'takes', span: 'hm', fw: 'hour' }],
   tt_line: [{ st: 'or', strat: 'oc', span: 'min' }, { st: 'or', strat: 'oc', span: 'hm', fr: 'The duration is [] h [] min.' },
     { st: 'or', strat: 'oc', span: 'hm', labs: 'show', fr: '6 min + 1 h + 12 min = [] h [] min' }, { st: 'or', strat: 'one', q: 'Find how long Bus B takes from School to the Park.' },
-    { st: 'or', strat: 'oc', span: 'hm', q: 'A train leaves at {s}. It arrives at {e}. Find how long the journey is.', fr: 'The journey is [] h [] min.' },
+    { st: 'or', strat: 'oc', span: 'hm', q: 'A train leaves at {s}. It arrives at {e}. Find how long the trip is.', fr: 'The trip is [] h [] min.' },
     { st: 'bl', strat: 'oc', span: 'min', labs: 'show', q: 'Find how long the {s} bus takes from School to the Library.', fr: '[] minutes' },
     { st: 'bl', strat: 'hr', span: 'hm', labs: 'box', mid: 'blank', fw: 'hour', q: 'The {s} train leaves Al Bahar. Find how long the trip to the Museum takes.', fr: '[] hour [] minutes' },
     { st: 'bl', strat: 'hr', span: 'hm', labs: 'box', mid: 'blank', fw: 'hour', q: 'A train leaves at {s}. It arrives at {e}. Find how long the trip takes.', fr: '[] hours [] minutes' }],

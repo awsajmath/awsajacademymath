@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "How many is 2 tens and 5 ones?", "look_for": {"right": "1: 15 · 2: 25 · 3: 45, 50 · 4: <", "mistake": "Box 2: writes 52, swapping the digits."}},
   {"n": 4, "say": "Today we use a balance to find which is heavier or lighter.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to order lengths and heights.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "Which word means harder to lift?", "look_for": {"right": "5: 7 · 6: 8 · 7: heavy", "mistake": "7: circles light, mixing up heavy and light."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "What is 5 + 3?", "look_for": {"right": "5: 7 · 6: 8 · 7: heavy", "mistake": "5: circles 4, the smaller number."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "What is 5 + 3?", "look_for": {"right": "5: 7 · 6: 8 · 7: heavy", "mistake": "5: circles 4, the smaller number."}},
   {"n": 7, "say": "The heavier side goes down and the lighter side goes up.", "ask": "What does level mean?", "look_for": {"right": "The same mass.", "mistake": "Thinks the bigger object is always heavier."}},
   {"n": 8, "say": "Look at which side is down.", "ask": "Which side is down?", "look_for": {"right": "melon", "mistake": "Circles the apple because it is up high."}},
   {"n": 9, "say": "Touch each cube as you count.", "ask": "How many cubes balance the book?", "look_for": {"right": "5", "mistake": "Counts a cube twice and writes 6."}},

@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "Which angle goes with 70° on a straight line?",
    "look_for": {
     "right": "5: 360 · 6: 110 · 7: 230",

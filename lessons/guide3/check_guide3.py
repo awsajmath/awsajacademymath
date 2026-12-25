@@ -35,7 +35,7 @@ UK_WORDS = r"""colour colours coloured colouring flavour favour favourite honour
 centre centres centred metre metres kilometre kilometres centimetre centimetres millimetre millimetres litre litres
 millilitre millilitres theatre fibre maths grey analogue catalogue programme cheque tyre aluminium whilst amongst
 learnt spelt enrol travelled travelling labelled labelling modelled modelling cancelled totalled totalling fulfil
-anticlockwise nought noughts rubber jumper trainers sweets biscuit biscuits pupil pupils mum""".split()
+counterclockwise nought noughts eraser jumper trainers candies cookie cookies pupil pupils mum""".split()
 ISE_OK = set("""rise rises arise arises wise otherwise likewise clockwise counterclockwise exercise exercises surprise
 surprised precise promise promised noise raise raised praise praised advise revise compromise supervise devise
 televise despise concise expertise merchandise franchise paradise premise enterprise lise denise louise""".split())
@@ -181,7 +181,7 @@ def match_exact(r, a):
     extra = [x for x in R if x not in Aall]
     if extra:
         return f"number(s) {extra} are not in the slide answer"
-    # numbers only inside brackets ("the circle (3rd)", "the 2 fish (bottom)") are hints, not the answer
+    # numbers only inside parentheses ("the circle (3rd)", "the 2 fish (bottom)") are hints, not the answer
     A = nums(re.sub(r"\([^)]*\)", " ", a))
     # the core of the answer: before any "(", ". " or "; " (what follows is often the reason, and may name
     # the other object or other numbers, e.g. "the letter. The letter is lighter than the hat.")

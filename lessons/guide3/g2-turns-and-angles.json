@@ -16,7 +16,7 @@
   {"n": 14, "say": "Count 3 quarter turns counterclockwise from N.", "ask": "Where does the arrow face now?", "look_for": {"right": "E", "mistake": "Circles W: turns clockwise, not counterclockwise."}},
   {"n": 15, "say": "Do the quarter turn first, then the half turn.", "ask": "Where does Sara face now?", "look_for": {"right": "W, quarter turn clockwise: N. Half turn: S. She faces S.", "mistake": "Writes N: does only the first turn."}},
   {"n": 16, "say": "Let's check your You Do answers.", "ask": "Where does Sara face in problem 3?", "look_for": {"right": "1: a) quarter turn clockwise · 2: E · 3: W, quarter turn clockwise: N. Half turn: S. She faces S.", "mistake": "Writes N for 3: does only the first turn."}},
-  {"n": 17, "say": "Work alone, then tick how you feel.", "ask": "Where does Aisha face now?", "look_for": {"right": "E", "mistake": "Writes W: turns counterclockwise."}},
+  {"n": 17, "say": "Work alone, then check how you feel.", "ask": "Where does Aisha face now?", "look_for": {"right": "E", "mistake": "Writes W: turns counterclockwise."}},
   {"n": 18, "say": "Count the quarter turns from the start to the end.", "ask": "What size is the turn?", "look_for": {"right": "b) half turn", "mistake": "Circles a) quarter turn: counts only one quarter."}},
   {"n": 19, "say": "Turn the way the clock hands go.", "ask": "Where does the arrow face now?", "look_for": {"right": "S", "mistake": "Circles N: turns counterclockwise."}},
   {"n": 20, "say": "Look at how far the hand goes around the clock.", "ask": "Which turn is it?", "look_for": {"right": "b) half turn clockwise", "mistake": "Circles a): counts only from 12 to 3."}},

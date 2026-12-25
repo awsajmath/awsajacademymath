@@ -22,7 +22,7 @@
   {
    "n": 3,
    "say": "Check each box and fix any mistake.",
-   "ask": "What is the volume of a 4 by 3 by 2 cuboid?",
+   "ask": "What is the volume of a 4 by 3 by 2 rectangular prism?",
    "look_for": {
     "right": "1: 72 · 2: b) 0.4 · 3: 1,058 · 4: 24 cm³",
     "mistake": "Writes 9 cm³ for 4: adds 4 + 3 + 2 instead of multiplying."
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is 0.6 × 10?",
    "look_for": {
     "right": "5: 5 · 6: 6 · 7: 24",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 24 ÷ 3?",
    "look_for": {
     "right": "1: 24 ÷ 3 = 8 · 2: 3 (6 tenths ÷ 2 tenths = 3)",

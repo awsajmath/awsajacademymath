@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "Is a translation a slide, a flip or a turn?",
    "look_for": {
     "right": "5: (2, −3) · 6: −1 · 7: slide",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 4 − 6?",
    "look_for": {
     "right": "1: (4, −2) · 2: 4 squares right and 3 squares down",
@@ -210,10 +210,10 @@
   },
   {
    "n": 24,
-   "say": "Work backwards: do the opposite moves.",
+   "say": "Work backward: do the opposite moves.",
    "ask": "What is −1 + 4?",
    "look_for": {
-    "right": "Work backwards: 4 right, 2 down. −1 + 4 = 3, 3 − 2 = 1. It started at (3, 1).",
+    "right": "Work backward: 4 right, 2 down. −1 + 4 = 3, 3 − 2 = 1. It started at (3, 1).",
     "mistake": "Writing (−5, 5): moves the same way again."
    }
   }

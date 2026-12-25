@@ -1,8 +1,8 @@
-"""Grade 1 · Draw pictograms (2, 5 and 10).
+"""Grade 1 · Draw picture graphs (2, 5 and 10).
 Sources: WRM Y2 Summer Block 3 (Statistics) Step 6 teaching slides, worksheet, answers, true or false, TA pre-teach and
 its Guide D teaching guide (Curriculum Hub). One symbol can stand for 2, 5 or 10 (read from the key), so big data is
 quick to draw: skip count to find how many symbols, and half a symbol shows half the key. Choose a sensible key. No
-multiplication sign. Test formats added: multiple choice, explain why. Pictures are our own pictograms with a key and
+multiplication sign. Test formats added: multiple choice, explain why. Pictures are our own picture graphs with a key and
 a data column. Year build yb52 (24 Nov)."""
 from lessons import yes_no
 from defs._yb52 import (N, attach, finish_warm, guide, gd, finish, big, fr, wq, Wm, calc, choices, balance, pictogram, CT, NT, HALF)
@@ -218,7 +218,7 @@ def KEY(n, key, extra=None):
 
 
 def ROWS(cats, vals, key, unit="votes"):
-    """support card: complete a pictogram whose key is 2, 5 or 10."""
+    """support card: complete a picture graph whose key is 2, 5 or 10."""
     return S([f"Make towers of {key} cubes for each row: " + ", ".join(f"{c} {v}" for c, v in zip(cats, vals)) + ".", "Swap each tower for a circle.",
               f"A tower with only {key // 2} is half a circle."],
              [f"Skip count in {key}s along a number line for each row.", "Draw a circle at each jump.", "Write the count above each circle."],

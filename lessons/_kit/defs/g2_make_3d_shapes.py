@@ -3,7 +3,7 @@ Sources: WRM Y3 Summer Block 4 (Shape) Step 10 teaching slides, worksheet, answe
 teaching guide (Curriculum Hub). A 3D shape can be made from small cubes, or as a frame: the straws are the edges and the
 clay balls are the vertices, so the number of straws = edges and the number of balls = vertices. Count the edges first
 to know the kit. A turned shape is the same shape. Cubes only make flat faces and straight edges. WRM's marshmallows are
-clay balls here. "Rectangular prism" from Grade 2 (WRM: cuboid). Simplified for Grade 2 (SPED / ELL). Test formats:
+clay balls here. "Rectangular prism" from Grade 2 (WRM: rectangular prism). Simplified for Grade 2 (SPED / ELL). Test formats:
 3-option multiple choice, True / False, "Explain", a 2-step problem with a working grid (multistep=True). Year build
 yb55. Support-block lesson in G2 W25 (no CCSS code on the site; 2.G.A.1)."""
 import svg
@@ -99,7 +99,7 @@ L["guide"] = guide(
     ido_watch=["<b>Misses the back edges:</b> “Turn it. Touch and mark each edge.”", "<b>Forgets the hidden cube:</b> “Count the bottom layer, then the top.”"],
     talk="Partner A touches each straw; partner B counts aloud. Swap for the clay balls.",
     wedo_watch=["<b>Agrees with Tariq:</b> “Count the edges. That is the number of straws.”", "<b>Thinks cubes make a cone:</b> “Can a cube make a curve?”"],
-    stuck="Build the frame with real straws and clay; tick each part on the picture as it is counted.",
+    stuck="Build the frame with real straws and clay; check off each part on the picture as it is counted.",
     indep="Check every student's first ★ problem within 2 minutes. Real straws, clay and cubes on the table.",
     skip="Protect: count straws and clay balls for a cube and a pyramid. Leave the Explain items until it is secure.",
     exits=["8 straws, 5 clay balls.", "True: 12 edges."],
@@ -137,7 +137,7 @@ attach(L, {
     ],
     "wedo": [
         N("In this problem we count a rectangular prism frame.", "Like a cube: 12 edges, 8 vertices.", ["Touch each straw.", "Touch each ball.", "Write both."],
-          "Frame: “It needs 12 straws and 8 clay balls.”", "Mark each straw with a tick.", "Missing back edges. Response: “Turn it.”", tools=[S3("cuboid")]),
+          "Frame: “It needs 12 straws and 8 clay balls.”", "Mark each straw with a tick mark.", "Missing back edges. Response: “Turn it.”", tools=[S3("cuboid")]),
         N("In this problem we count cubes.", "2 layers of 3: 6.", ["Count the top row.", "Count the bottom row.", "Add."], "Frame: “6 cubes make the shape.”",
           "Build it.", "Writing 5. Response: “Count each layer.”", tools=[VC]),
         N("In this problem we check Tariq's idea.", "We can count the edges first: straws = edges.", ["Count the pyramid's edges: 8.", "So 8 straws.", "Circle False."],
@@ -148,7 +148,7 @@ attach(L, {
     ],
     "youdo": [
         N("In this problem we count a frame.", "A triangle-based pyramid: 6 straws, 4 balls.", ["1. Touch each straw.", "2. Touch each ball.", "3. Write both."],
-          "Frame: “It needs 6 straws and 4 clay balls.”", "Tick each part.", "Counting a straw twice. Response: “Tick as you count.”", tell="“Tick each straw.”",
+          "Frame: “It needs 6 straws and 4 clay balls.”", "Check off each part.", "Counting a straw twice. Response: “Check off as you count.”", tell="“Check off each straw.”",
           tools=[S3("triangular pyramid")]),
         N("In this problem we count cubes.", "2 layers of 2: 4.", ["1. Count each layer.", "2. Add."], "Frame: “4 cubes make the shape.”", "Build it.",
           "Writing 2. Response: “Count both layers.”", tell="“Count layer by layer.”", tools=[VC]),
@@ -193,7 +193,7 @@ def _cubes(n):
 
 def _kit(name, word, e, v):
     return S([f"Build a {word} with straws and clay balls (or use the 3D tool).", f"Mark each straw as you count it: {e}. Each ball: {v}."],
-             [f"Draw the {word}. Tick each edge as you count it.", "Dot each corner as you count it."],
+             [f"Draw the {word}. Check off each edge as you count it.", "Dot each corner as you count it."],
              "“1 straw for each edge. 1 clay ball for each vertex.”", [_3d(name)])
 
 
@@ -203,7 +203,7 @@ def _count(n):
 
 close_gaps(L, {
     "prereq": [
-        S(["Hold a cube (a dice). Feel the flat faces and straight edges."], ["Draw a cube: 2 squares joined at the corners."], "“6 square faces: a cube.”", [_3d("cube", ("faces",))]),
+        S(["Hold a cube (a die). Feel the flat faces and straight edges."], ["Draw a cube: 2 squares joined at the corners."], "“6 square faces: a cube.”", [_3d("cube", ("faces",))]),
         S(["Hold a cube. Put a sticker on each face as you count: 6."], ["Draw the net of a cube: 6 squares."], "“A cube has 6 faces.”", [_3d("cube", ("faces", "net"))]),
         S(["Hold a box. Feel the flat faces: some long rectangles."], ["Draw the box: 2 rectangles joined at the corners."], "“Rectangle faces: a rectangular prism.”", [_3d("cuboid", ("faces",))]),
     ],
@@ -212,12 +212,12 @@ close_gaps(L, {
     ],
     "wedo": [
         _kit("cuboid", "rectangular prism", 12, 8), _count(6),
-        S(["Hold a pyramid. Count its edges with a finger: 8.", "We did not build it to know."], ["Draw the pyramid. Tick each edge."], "“Straws = edges. Count the edges.”", [_3d("square pyramid")]),
+        S(["Hold a pyramid. Count its edges with a finger: 8.", "We did not build it to know."], ["Draw the pyramid. Check off each edge."], "“Straws = edges. Count the edges.”", [_3d("square pyramid")]),
         S(["Try to build a cone with cubes. The cubes make steps, not a smooth curve."], ["Draw a cone. Ring the curved surface."], "“Cubes are flat. A cone is curved.”", [_3d("cone", ("faces",)), _cubes(6)]),
     ],
     "youdo": [
         _kit("triangular pyramid", "triangular pyramid", 6, 4), _count(4),
-        S(["Build a cube with straws and balls.", "Count: 12 straws, 8 balls. Find that kit."], ["Draw a cube. Tick the edges, dot the corners."], "“Match the kit to the edges and vertices.”", [_3d("cube")]),
+        S(["Build a cube with straws and balls.", "Count: 12 straws, 8 balls. Find that kit."], ["Draw a cube. Check off the edges, dot the corners."], "“Match the kit to the edges and vertices.”", [_3d("cube")]),
         _kit("triangular prism", "triangular prism", 9, 6), _count(5),
         S(["Build a rectangular prism: 12 straws.", "Build a second one: 12 more. 12 + 12 = 24."], ["Draw 2 prisms. Write 12 on each."], "“Double 12 is 24.”", [_3d("cuboid"), COL("+", 12, 12)]),
         S(["Build a square-based pyramid: 8 straws, 5 balls.", "Ali has 10 and 6: enough, with some left."], ["Draw the pyramid. Count edges and corners. Compare with 10 and 6."], "“Enough means the same or more.”", [_3d("square pyramid")]),

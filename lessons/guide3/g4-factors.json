@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "Which is a factor pair of 14?",
    "look_for": {
     "right": "5: 27 · 6: a) 2 × 7 · 7: Yes: 18 ÷ 4 = 4 r 2",

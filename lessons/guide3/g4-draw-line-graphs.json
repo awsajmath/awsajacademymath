@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "Where do you plot (3, 4)?",
    "look_for": {
     "right": "5: 20, 25 · 6: 3 across, 4 up. · 7: 51",
