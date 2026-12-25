@@ -202,3 +202,6 @@ a.ab3-p:hover { filter: brightness(1.15); } a.ab3-p:focus-visible { outline: 3px
 .al-q > summary em { flex: none; font-style: normal; font-weight: 800; background: #00695C; color: #fff; border-radius: 7px; padding: 6px 9px; font-size: 14px; white-space: nowrap; }
 .al-q > summary small { margin-left: auto; }
 .al-main .al-q[open] > summary, .al-main .al-q[open] > summary small { color: #fff; } .al-q[open] > summary em { background: #fff; color: #00695C; }
+.ab3-xb.ab3-gd { background: #F6C96A; border-color: #1A1614; }
+.pc .ab3-x:has(.ab3-gd) { display: inline-flex; margin-left: 8px; } .pc .ab3-x .ab3-xb:not(.ab3-gd) { display: none; } .pc .ab3-gd { white-space: nowrap; }
+@media (max-width: 1000px) { .pc .pc-f:has(.ab3-gd) { max-width: 330px; } .pc .ab3:has(.ab3-gd), .pc .ab3-in:has(.ab3-gd) { flex-wrap: wrap; gap: 8px; } .pc .ab3-x:has(.ab3-gd) { margin-left: 0; } }

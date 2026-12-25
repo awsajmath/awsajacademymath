@@ -2254,6 +2254,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'lvl') { const D = cache[GID].v, cur = picks.length === 1 && picks[0].k === 'L' && picks[0].g === GID ? picks[0].id : lessonLevel; picks = [{ g: GID, k: 'L', id: Math.max(1, Math.min(D.levels.length, cur + +d.d)) }]; return render(); }
     if (a === 'mix') { picks = [{ g: GID, k: 'L', id: lessonLevel }]; tab = 'mix'; return render(); }
     if (a === 'topic') { picks = d.id.split(' ').map(id => ({ g: GID, k: 'S', id })); return render(); }
+    if (a === 'only') { picks = [{ g: d.g, k: 'S', id: d.id }]; ptab = 'grade'; bgrade = d.g; tab = 'pick'; loadIndex().then(render).then(() => { const on = root.querySelector('.row.on'); if (on) on.scrollIntoView({ block: 'center' }); }); return; }   // the search box: this one skill
     if (a === 'lgrade') { lgrade = d.g; return render(); }
     if (a === 'bgrade') { bgrade = d.g; return render(); }
     if (a === 'tog') {

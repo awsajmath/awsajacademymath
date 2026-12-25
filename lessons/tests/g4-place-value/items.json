@@ -1845,12 +1845,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W06",
+   "test_week": "W04",
    "lessons": [
     {
      "id": "G4_Numbers_to_10000",
      "title": "Numbers to 10,000",
-     "week": "W02",
+     "week": "W01",
      "codes": [
       "4.NBT.A.2"
      ],
@@ -1859,11 +1859,11 @@
     {
      "id": "G4_Numbers_to_100000",
      "title": "Numbers to 100,000",
-     "week": "W02",
+     "week": "W01",
      "codes": [
       "4.NBT.A.2"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G4_Numbers_to_1000000",
@@ -1875,74 +1875,37 @@
      "tested": false
     },
     {
-     "id": "G4_Powers_of_10",
-     "title": "Powers of 10",
-     "week": "W03",
-     "codes": [
-      "4.NBT.A.1",
-      "5.NBT.A.2"
-     ],
-     "tested": false
-    },
-    {
-     "id": "G4_10_100_1000_10000_100000_more_or_less",
-     "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
-     "week": "W03",
-     "codes": [
-      "4.NBT.A.1"
-     ],
-     "tested": true
-    },
-    {
      "id": "G4_Partition_numbers_to_1000000",
      "title": "Break apart numbers to 1,000,000",
-     "week": "W03",
+     "week": "W02",
      "codes": [
       "4.NBT.A.2"
      ],
      "tested": true
     },
     {
-     "id": "G4_Number_line_to_1000000",
-     "title": "Number line to 1,000,000",
-     "week": "W04",
+     "id": "G4_Place_value_10_times_and_one_tenth",
+     "title": "Place value: 10 times and one tenth of a digit's value",
+     "week": "W02",
      "codes": [
-      "4.NBT.A.2"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_Compare_and_order_numbers_to_100000",
-     "title": "Compare and order numbers to 100,000",
-     "week": "W04",
-     "codes": [
-      "4.NBT.A.2"
+      "4.NBT.A.1",
+      "5.NBT.A.1"
      ],
      "tested": true
     },
     {
      "id": "G4_Compare_and_order_numbers_to_1000000",
      "title": "Compare and order numbers to 1,000,000",
-     "week": "W05",
+     "week": "W03",
      "codes": [
       "4.NBT.A.2"
      ],
-     "tested": false
-    },
-    {
-     "id": "G4_Place_value_10_times_and_one_tenth",
-     "title": "Place value: 10 times and one tenth of a digit's value",
-     "week": "W05",
-     "codes": [
-      "4.NBT.A.1",
-      "5.NBT.A.1"
-     ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G4_Round_to_nearest_10_100_or_1000",
      "title": "Round to the nearest 10, 100 or 1,000",
-     "week": "W06",
+     "week": "W03",
      "codes": [
       "4.NBT.A.3"
      ],
@@ -1951,7 +1914,7 @@
     {
      "id": "G4_Round_within_1000000",
      "title": "Round within 1,000,000",
-     "week": "W06",
+     "week": "W03",
      "codes": [
       "4.NBT.A.3"
      ],
@@ -1960,7 +1923,7 @@
     {
      "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
      "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
-     "week": "W06",
+     "week": "W04",
      "codes": [
       "4.NBT.A.1",
       "4.NBT.B.5",
@@ -1975,9 +1938,33 @@
     "findings": [
      {
       "level": "WARN",
+      "where": "G4.NBT.1 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Numbers_to_100000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.1 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Place_value_10_times_and_one_tenth as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G4.NBT.1 Essential pre 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Multiply_divide_multiples_of_10_basic_facts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.1 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Numbers_to_100000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.1 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G4_Place_value_10_times_and_one_tenth as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1989,31 +1976,7 @@
       "level": "WARN",
       "where": "G4.NBT.1 Essential",
       "rule": "sampled",
-      "msg": "\"Numbers to 100,000\" (G4_Numbers_to_100000, W02) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NBT.1 Essential",
-      "rule": "sampled",
       "msg": "\"Numbers to 1,000,000\" (G4_Numbers_to_1000000, W02) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NBT.1 Essential",
-      "rule": "sampled",
-      "msg": "\"Powers of 10\" (G4_Powers_of_10, W03) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NBT.1 Essential",
-      "rule": "sampled",
-      "msg": "\"Compare and order numbers to 1,000,000\" (G4_Compare_and_order_numbers_to_1000000, W05) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NBT.1 Essential",
-      "rule": "sampled",
-      "msg": "\"Place value: 10 times and one tenth of a digit's value\" (G4_Place_value_10_times_and_one_tenth, W05) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -2022,7 +1985,7 @@
      "name": "Version A",
      "paper": "g4-place-value/essential-pre.pdf",
      "key": "g4-place-value/essential-pre-key.pdf",
-     "pages": 5,
+     "pages": 6,
      "minutes": 8,
      "items": [
       {
@@ -2058,7 +2021,7 @@
         "id": "G4_Numbers_to_10000",
         "title": "Numbers to 10,000",
         "url": "/lessons/g4-numbers-to-10000/",
-        "week": "W02",
+        "week": "W01",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -2073,45 +2036,44 @@
        "id": "G4_NBT_1-essential-pre-2",
        "n": 2,
        "ccss": [
-        "4.NBT.A.1"
+        "4.NBT.A.2"
        ],
        "review": false,
-       "ccss_label": "4.NBT.A.1",
+       "ccss_label": "4.NBT.A.2",
        "prompt": "Complete.",
-       "form_prompt": "Complete. 1,000 less than 40,417 is (a) ___ . (b) ___ is 10 less than 40,417. Type the answers in order, with a ; between them.",
+       "form_prompt": "Complete. 70,300 = (a) ___ + (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "39,417; 40,407",
+       "answer": "70,000; 300",
        "accept": [
-        "39,417; 40,407",
-        "39417; 40407",
-        "39,417, 40,407"
+        "70,000; 300",
+        "70000, 300",
+        "300; 70,000",
+        "300, 70000",
+        "70,000 + 300",
+        "300 + 70,000"
        ],
-       "paper_answer": "40,407",
-       "answer_full": "39,417; 40,407",
+       "paper_answer": "70,000 + 300",
+       "answer_full": "70,000 + 300",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"1,000 less than 40,417 is blank . blank is 10 less than 40,417.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1,000 less than 40,417 is blank . blank is 10 less than 40,417.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"70,300 = blank + blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"70,300 = blank + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1,000 less than 40,417 is ___ . ___ is 10 less than 40,417.",
+       "answer_line": "70,300 = ___ + ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-pre-2.png",
        "source_lesson": {
-        "id": "G4_10_100_1000_10000_100000_more_or_less",
-        "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
-        "url": "/lessons/g4-10-100-1000-10000-100000-more-or-less/",
-        "week": "W03",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "id": "G4_Numbers_to_100000",
+        "title": "Numbers to 100,000",
+        "url": "/lessons/g4-numbers-to-100000/",
+        "week": "W01",
+        "problem": "Exit ticket 2",
+        "helper": "pwl"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "20417": "40417",
-        "19417": "39417",
-        "20407": "40407"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_1-essential-pre-3",
@@ -2145,7 +2107,7 @@
         "id": "G4_Partition_numbers_to_1000000",
         "title": "Break apart numbers to 1,000,000",
         "url": "/lessons/g4-partition-numbers-to-1000000/",
-        "week": "W03",
+        "week": "W02",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -2161,42 +2123,44 @@
        "id": "G4_NBT_1-essential-pre-4",
        "n": 4,
        "ccss": [
-        "4.NBT.A.2"
+        "4.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "4.NBT.A.2",
-       "prompt": "Write the number at the arrow.",
-       "form_prompt": "Write the number at the arrow. The arrow points to ___ .",
+       "ccss_label": "4.NBT.A.1",
+       "prompt": "Which number has a 5 worth one tenth of the 5 in 5,280? Circle it.",
+       "form_prompt": "Which number has a 5 worth one tenth of the 5 in 5,280? Circle it.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "52,000",
-       "accept": [
-        "52,000",
-        "52000"
+       "kind": "choice",
+       "choices": [
+        "1,452",
+        "3,507",
+        "5,013"
        ],
-       "paper_answer": "52,000",
-       "answer_full": "52,000",
+       "answer": "3,507",
+       "accept": [
+        "3,507",
+        "3507"
+       ],
+       "paper_answer": "3,507",
+       "answer_full": "3,507 (its 5 is 500, one tenth of 5,000)",
        "points": 1,
-       "help": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which number has a 5 worth one tenth of the 5 in 5,280? Circle it.\" Point to the picture. Read the choices: \"1,452\", \"3,507\", \"5,013\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which number has a 5 worth one tenth of the 5 in 5,280? Circle it.\" Point to the picture. Read the choices: \"1,452\", \"3,507\", \"5,013\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The arrow points to ___ .",
+       "answer_line": "1,452 3,507 5,013",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-pre-4.png",
        "source_lesson": {
-        "id": "G4_Number_line_to_1000000",
-        "title": "Number line to 1,000,000",
-        "url": "/lessons/g4-number-line-to-1000000/",
-        "week": "W04",
+        "id": "G4_Place_value_10_times_and_one_tenth",
+        "title": "Place value: 10 times and one tenth of a digit's value",
+        "url": "/lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
+        "week": "W02",
         "problem": "Exit ticket 2",
-        "helper": "nl"
+        "helper": "pvchart"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "53000": "52000"
-       }
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_1-essential-pre-5",
@@ -2206,38 +2170,40 @@
        ],
        "review": false,
        "ccss_label": "4.NBT.A.2",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 2,000 + 10,000 ___ 11,000",
-       "form": "as on paper",
+       "prompt": "Order from smallest to greatest: 80,500 · 5,530 · 85,000",
+       "form_prompt": "Order from smallest to greatest: 80,500 · 5,530 · 85,000 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": ">",
+       "answer": "5,530; 80,500; 85,000",
        "accept": [
-        ">"
+        "5,530; 80,500; 85,000",
+        "5530; 80500; 85000",
+        "5,530, 80,500, 85,000"
        ],
-       "paper_answer": ">",
-       "answer_full": "> (12,000 > 11,000)",
+       "paper_answer": "5,530, 80,500, 85,000",
+       "answer_full": "5,530, 80,500, 85,000",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"2,000 + 10,000 blank 11,000\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"2,000 + 10,000 blank 11,000\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Order from smallest to greatest: 80,500 · 5,530 · 85,000\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest: 80,500 · 5,530 · 85,000\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2,000 + 10,000 ___ 11,000",
+       "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-pre-5.png",
+       "image": null,
        "source_lesson": {
-        "id": "G4_Compare_and_order_numbers_to_100000",
-        "title": "Compare and order numbers to 100,000",
-        "url": "/lessons/g4-compare-and-order-numbers-to-100000/",
-        "week": "W04",
-        "problem": "You Do 5",
+        "id": "G4_Compare_and_order_numbers_to_1000000",
+        "title": "Compare and order numbers to 1,000,000",
+        "url": "/lessons/g4-compare-and-order-numbers-to-1000000/",
+        "week": "W03",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4000": "2000",
-        "13000": "11000",
-        "14000": "12000"
+        "5550": "5530",
+        "50500": "80500",
+        "55000": "85000"
        }
       },
       {
@@ -2272,7 +2238,7 @@
         "id": "G4_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
         "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
-        "week": "W06",
+        "week": "W03",
         "problem": "You Do 2",
         "helper": "rline"
        },
@@ -2315,7 +2281,7 @@
         "id": "G4_Round_within_1000000",
         "title": "Round within 1,000,000",
         "url": "/lessons/g4-round-within-1000000/",
-        "week": "W06",
+        "week": "W03",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -2358,7 +2324,7 @@
         "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
         "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
-        "week": "W06",
+        "week": "W04",
         "problem": "You Do 1",
         "helper": "counters"
        },
@@ -2409,7 +2375,7 @@
         "id": "G4_Numbers_to_10000",
         "title": "Numbers to 10,000",
         "url": "/lessons/g4-numbers-to-10000/",
-        "week": "W02",
+        "week": "W01",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -2424,45 +2390,40 @@
        "id": "G4_NBT_1-essential-post-2",
        "n": 2,
        "ccss": [
-        "4.NBT.A.1"
+        "4.NBT.A.2"
        ],
        "review": false,
-       "ccss_label": "4.NBT.A.1",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1,000 less than 30,417 is (a) ___ . (b) ___ is 10 less than 30,417. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "What number is shown?",
+       "form_prompt": "What number is shown?",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "29,417; 30,407",
+       "answer": "24,153",
        "accept": [
-        "29,417; 30,407",
-        "29417; 30407",
-        "29,417, 30,407"
+        "24,153",
+        "24153"
        ],
-       "paper_answer": "30,407",
-       "answer_full": "29,417; 30,407",
+       "paper_answer": "24,153",
+       "answer_full": "24,153",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"1,000 less than 30,417 is blank . blank is 10 less than 30,417.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1,000 less than 30,417 is blank . blank is 10 less than 30,417.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What number is shown?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What number is shown?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1,000 less than 30,417 is ___ . ___ is 10 less than 30,417.",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-post-2.png",
        "source_lesson": {
-        "id": "G4_10_100_1000_10000_100000_more_or_less",
-        "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
-        "url": "/lessons/g4-10-100-1000-10000-100000-more-or-less/",
-        "week": "W03",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "id": "G4_Numbers_to_100000",
+        "title": "Numbers to 100,000",
+        "url": "/lessons/g4-numbers-to-100000/",
+        "week": "W01",
+        "problem": "You Do 1",
+        "helper": "pvc"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "20417": "30417",
-        "19417": "29417",
-        "20407": "30407"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_1-essential-post-3",
@@ -2496,7 +2457,7 @@
         "id": "G4_Partition_numbers_to_1000000",
         "title": "Break apart numbers to 1,000,000",
         "url": "/lessons/g4-partition-numbers-to-1000000/",
-        "week": "W03",
+        "week": "W02",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -2512,42 +2473,39 @@
        "id": "G4_NBT_1-essential-post-4",
        "n": 4,
        "ccss": [
-        "4.NBT.A.2"
+        "4.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "4.NBT.A.2",
-       "prompt": "Write the number at the arrow.",
-       "form_prompt": "Write the number at the arrow. The arrow points to ___ .",
+       "ccss_label": "4.NBT.A.1",
+       "prompt": "What is 10 times 80?",
+       "form_prompt": "What is 10 times 80? 10 × 80 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "55,000",
+       "answer": "800",
        "accept": [
-        "55,000",
-        "55000"
+        "800"
        ],
-       "paper_answer": "55,000",
-       "answer_full": "55,000",
+       "paper_answer": "800",
+       "answer_full": "800",
        "points": 1,
-       "help": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What is 10 times 80?\" Point to the picture. Read the answer line: \"10 × 80 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is 10 times 80?\" Point to the picture. Read the answer line: \"10 × 80 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The arrow points to ___ .",
+       "answer_line": "10 × 80 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-post-4.png",
        "source_lesson": {
-        "id": "G4_Number_line_to_1000000",
-        "title": "Number line to 1,000,000",
-        "url": "/lessons/g4-number-line-to-1000000/",
-        "week": "W04",
-        "problem": "Exit ticket 2",
-        "helper": "nl"
+        "id": "G4_Place_value_10_times_and_one_tenth",
+        "title": "Place value: 10 times and one tenth of a digit's value",
+        "url": "/lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
+        "week": "W02",
+        "problem": "You Do 4",
+        "helper": "pvchart"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "53000": "55000"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_1-essential-post-5",
@@ -2557,38 +2515,40 @@
        ],
        "review": false,
        "ccss_label": "4.NBT.A.2",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 3,000 + 10,000 ___ 11,000",
-       "form": "as on paper",
+       "prompt": "Order from smallest to greatest: 70,500 · 5,520 · 75,000",
+       "form_prompt": "Order from smallest to greatest: 70,500 · 5,520 · 75,000 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": ">",
+       "answer": "5,520; 70,500; 75,000",
        "accept": [
-        ">"
+        "5,520; 70,500; 75,000",
+        "5520; 70500; 75000",
+        "5,520, 70,500, 75,000"
        ],
-       "paper_answer": ">",
-       "answer_full": "> (13,000 > 11,000)",
+       "paper_answer": "5,520, 70,500, 75,000",
+       "answer_full": "5,520, 70,500, 75,000",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"3,000 + 10,000 blank 11,000\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"3,000 + 10,000 blank 11,000\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Order from smallest to greatest: 70,500 · 5,520 · 75,000\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest: 70,500 · 5,520 · 75,000\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3,000 + 10,000 ___ 11,000",
+       "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-post-5.png",
+       "image": null,
        "source_lesson": {
-        "id": "G4_Compare_and_order_numbers_to_100000",
-        "title": "Compare and order numbers to 100,000",
-        "url": "/lessons/g4-compare-and-order-numbers-to-100000/",
-        "week": "W04",
-        "problem": "You Do 5",
+        "id": "G4_Compare_and_order_numbers_to_1000000",
+        "title": "Compare and order numbers to 1,000,000",
+        "url": "/lessons/g4-compare-and-order-numbers-to-1000000/",
+        "week": "W03",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4000": "3000",
-        "13000": "11000",
-        "14000": "13000"
+        "5550": "5520",
+        "50500": "70500",
+        "55000": "75000"
        }
       },
       {
@@ -2623,7 +2583,7 @@
         "id": "G4_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
         "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
-        "week": "W06",
+        "week": "W03",
         "problem": "You Do 2",
         "helper": "rline"
        },
@@ -2666,7 +2626,7 @@
         "id": "G4_Round_within_1000000",
         "title": "Round within 1,000,000",
         "url": "/lessons/g4-round-within-1000000/",
-        "week": "W06",
+        "week": "W03",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -2710,7 +2670,7 @@
         "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
         "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
-        "week": "W06",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": ""
        },
