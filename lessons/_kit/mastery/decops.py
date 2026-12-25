@@ -374,7 +374,8 @@ def qr(v, u): return f'{D(v):,.2f}' if u == 'QR' and pt(v) else n(v)
 class W(K):
     """one step: a op b"""
     q = True; name = 'Solve a word problem'; mixed = False          # mixed: some stories of this type add and some subtract
-    def verb(s): return 'Add or subtract' if s.mixed else s.N
+    def verb(s): return ('Add or subtract' if s.o in '+-' else 'Multiply or divide') if s.mixed else s.N
+    col = reason = ''          # other words for the first and the second card of the chart
     def __init__(s, a, b, o, t):
         s.A, s.B, s.o, s.t = D(a), D(b), o, t; s.r = {'+': s.A + s.B, '-': s.A - s.B, '×': s.A * s.B, '÷': s.A / s.B}[o]; s.u = t[2]; s.a = un(s.r, s.u); s.S = M if o == '-' else o; F_ = lambda v: qr(v, s.u if o != '×' or v is s.A else ''); s.e = f'{qr(s.A, s.u)} {s.S} {qr(s.B, s.u) if o in "+-" else n(s.B)}'
         s.N = {'+': 'Add', '-': 'Subtract', '×': 'Multiply', '÷': 'Divide'}[o]
@@ -414,7 +415,7 @@ class W(K):
     def chart(s, name):
         R = s.a; col = {'+': 'the {b:first amount} and the {o:second amount}. Draw a bar with 2 parts.', '-': 'both {b:amo}{o:unts}. Draw 2 bars and line them up.' if s.more() else 'the {b:whole amount} and the {o:part} we know. Draw a bar.', '×': 'the {o:groups} and {b:how m@ in each}. Draw equal parts.', '÷': 'the {b:whole} and the {o:groups}. Draw equal parts.'}[s.o].replace('how m@', 'how many' if s.u.islower() and len(s.u) > 2 and not pt(s.A) else 'how much').replace('{b:amo}{o:unts}', 'the {b:bigger} and the {o:smaller} amount')
         why = {'+': 'We put 2 amounts together, so we {y:add}.', '-': 'We want the {y:difference}, so we subtract.' if s.more() else 'We know the whole and one part, so we {y:subtract}.', '×': 'The groups are equal, so we {y:multiply}.', '÷': 'We share equally, so we {y:divide}.'}[s.o]
-        return chart(name, s.words(True), [('Read and color', 'Color ' + col, svg(130, s.bar())), (s.verb(), why + (' A part taken away: {y:subtract}.' if s.o == '+' else ' 2 amounts together: {y:add}.') * s.mixed, svg(130, lines((s.e, '#111'), (f'= {qr(s.r, s.u)}', '#111', 1), z=28, y=50, g=50))), ('Write the unit', f'Look at the question again. The answer is {{y:{R}}}. {{g:✓}}', svg(130, s.bar(q=False)))], f'Do not stop at the number. Write the unit: {R}.', f'“{s.e} = {qr(s.r, s.u)}. The answer is {R}.”')
+        return chart(name, s.words(True), [('Read and color', s.col or 'Color ' + col, svg(130, s.bar())), (s.verb(), s.reason or why + {'+': ' A part taken away: {y:subtract}.', '-': ' 2 amounts together: {y:add}.', '×': ' We know the whole and make groups: {y:divide}.', '÷': ' Equal groups put together: {y:multiply}.'}[s.o] * s.mixed, svg(130, lines((s.e, '#111'), (f'= {qr(s.r, s.u)}', '#111', 1), z=28, y=50, g=50))), ('Write the unit', f'Look at the question again. The answer is {{y:{R}}}. {{g:✓}}', svg(130, s.bar(q=False)))], f'Do not stop at the number. Write the unit: {R}.', f'“{s.e} = {qr(s.r, s.u)}. The answer is {R}.”')
 def word(s, done=0):
     p = P(s.words(bool(done)), s.how(), s.a, s.tools(), (s.why(), f'{s.e} = [{qr(s.r, s.u)}]. / The answer is [{s.a}].'), s.cv(), q=True, done=done, pic=svg(130, s.bar()) if done else ''); return fig(summed(p, s.sq(), n(s.r), f'{s.fin()}.'), *s.figs())
 
