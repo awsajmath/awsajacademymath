@@ -4495,22 +4495,25 @@
        "ccss": [
         "3.NF.A.1"
        ],
-       "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "How much of the bar is shaded? Write the fraction.",
+       "form_prompt": "How much of the bar is shaded? Write the fraction.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "6/6",
        "accept": [
-        "1"
+        "6/6",
+        "1",
+        "1 whole",
+        "6/6 = 1"
        ],
-       "paper_answer": "5/10",
-       "answer_full": "5/10",
+       "paper_answer": "6/6",
+       "answer_full": "6/6 = 1 whole",
        "points": 1,
-       "help": "Complete the part-whole model.",
-       "read_aloud": "Complete the part-whole model.",
+       "help": "How much of the bar is shaded? Write the fraction.",
+       "read_aloud": "How much of the bar is shaded? Write the fraction.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4524,11 +4527,11 @@
         "url": "/lessons/g3-understand-the-whole/",
         "slug": "g3-understand-the-whole",
         "week": "W17",
-        "problem": "You Do 6",
-        "helper": "pw"
+        "problem": "You Do 1",
+        "helper": "BAR"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "how": "a lesson problem with new numbers",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

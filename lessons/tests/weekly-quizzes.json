@@ -2,19 +2,19 @@
  "about": "Weekly quizzes: grade level (per grade, pacing and week) and pathway review-day quizzes (per strand, grade step and week). Built by lessons/_kit/render_weekly_quiz.py. Not read by assess.js yet. The site serves one student PDF and one key PDF per week (files); the HTML sources and items.json stay on GitHub (git_only).",
  "generated": "2026-12-25",
  "counts": {
-  "quizzes": 814,
-  "questions": 3904,
-  "week": 2704,
-  "as_is": 3024,
-  "same_question": 682,
-  "new_problem": 3137,
+  "quizzes": 818,
+  "questions": 3918,
+  "week": 2709,
+  "as_is": 3037,
+  "same_question": 683,
+  "new_problem": 3146,
   "gate_fail": 0,
-  "gate_warn": 4621,
+  "gate_warn": 4639,
   "layout_fail": 1,
-  "layout_warn": 1339,
-  "review": 1200,
-  "numbers": 880,
-  "same_problem": 85
+  "layout_warn": 1361,
+  "review": 1209,
+  "numbers": 881,
+  "same_problem": 89
  },
  "quizzes": [
   {
@@ -5889,10 +5889,11 @@
     "items": "lessons/tests/quiz-k-essential/items.json"
    },
    "path": "versions.essential.forms.w01.items",
-   "questions": 1,
+   "questions": 2,
    "review": 0,
    "lessons": [
-    "k-count-objects"
+    "k-count-objects",
+    "k-count-objects-from-a-larger-group"
    ],
    "ccss": [
     "K.CC.B.4",
@@ -5913,7 +5914,7 @@
    "week": 2,
    "title": "Week 2 quiz",
    "subtitle": "Counting and place value",
-   "topic": "Count and show numbers of objects",
+   "topic": "Show numbers; number words; count on",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w02.pdf",
     "key": "lessons/tests/quiz-k-essential/w02-key.pdf"
@@ -5924,49 +5925,12 @@
     "items": "lessons/tests/quiz-k-essential/items.json"
    },
    "path": "versions.essential.forms.w02.items",
-   "questions": 3,
-   "review": 1,
-   "lessons": [
-    "k-count-objects-from-a-larger-group",
-    "k-represent-objects"
-   ],
-   "ccss": [
-    "K.CC.A.3",
-    "K.CC.B.4",
-    "K.CC.B.5"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 3,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "K",
-   "pacing": "essential",
-   "strand": null,
-   "week": 3,
-   "title": "Week 3 quiz",
-   "subtitle": "Counting and place value",
-   "topic": "Number words; count on; 1 more",
-   "files": {
-    "paper": "lessons/tests/quiz-k-essential/w03.pdf",
-    "key": "lessons/tests/quiz-k-essential/w03-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-k-essential/w03.html",
-    "key_html": "lessons/tests/quiz-k-essential/w03-key.html",
-    "items": "lessons/tests/quiz-k-essential/items.json"
-   },
-   "path": "versions.essential.forms.w03.items",
    "questions": 5,
    "review": 2,
    "lessons": [
+    "k-represent-objects",
     "k-recognise-numbers-as-words",
-    "k-count-on-from-any-number",
-    "k-1-more"
+    "k-count-on-from-any-number"
    ],
    "ccss": [
     "K.CC.A.2",
@@ -5986,10 +5950,49 @@
    "grade": "K",
    "pacing": "essential",
    "strand": null,
+   "week": 3,
+   "title": "Week 3 quiz",
+   "subtitle": "Counting and place value",
+   "topic": "1 more, 1 less; count back",
+   "files": {
+    "paper": "lessons/tests/quiz-k-essential/w03.pdf",
+    "key": "lessons/tests/quiz-k-essential/w03-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-k-essential/w03.html",
+    "key_html": "lessons/tests/quiz-k-essential/w03-key.html",
+    "items": "lessons/tests/quiz-k-essential/items.json"
+   },
+   "path": "versions.essential.forms.w03.items",
+   "questions": 5,
+   "review": 2,
+   "lessons": [
+    "k-1-more",
+    "k-count-backwards-within-10",
+    "k-1-less"
+   ],
+   "ccss": [
+    "K.CC.A.1",
+    "K.CC.A.3",
+    "K.CC.B.4",
+    "K.CC.B.5"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 3,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "K",
+   "pacing": "essential",
+   "strand": null,
    "week": 4,
    "title": "Week 4 quiz",
    "subtitle": "Counting and place value",
-   "topic": "Count back; 1 less",
+   "topic": "Match groups; fewer, more, same",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w04.pdf",
     "key": "lessons/tests/quiz-k-essential/w04-key.pdf"
@@ -6003,18 +6006,19 @@
    "questions": 4,
    "review": 2,
    "lessons": [
-    "k-count-backwards-within-10",
-    "k-1-less"
+    "k-compare-groups-by-matching",
+    "k-fewer-more-same"
    ],
    "ccss": [
-    "K.CC.A.1",
+    "K.CC.A.3",
     "K.CC.B.4",
-    "K.CC.B.5"
+    "K.CC.B.5",
+    "K.CC.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 3,
+    "warn": 2,
     "layout_fail": 0
    }
   },
@@ -6044,8 +6048,6 @@
     "k-compare-numbers"
    ],
    "ccss": [
-    "K.CC.A.1",
-    "K.CC.B.4",
     "K.CC.B.5",
     "K.CC.C.6",
     "K.CC.C.7"
@@ -6053,7 +6055,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -6065,7 +6067,7 @@
    "week": 6,
    "title": "Week 6 quiz",
    "subtitle": "Counting and place value",
-   "topic": "Count to 20",
+   "topic": "Count to 20; 1 more, 1 less",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w06.pdf",
     "key": "lessons/tests/quiz-k-essential/w06-key.pdf"
@@ -6076,20 +6078,23 @@
     "items": "lessons/tests/quiz-k-essential/items.json"
    },
    "path": "versions.essential.forms.w06.items",
-   "questions": 3,
+   "questions": 4,
    "review": 2,
    "lessons": [
-    "k-count-within-20"
+    "k-count-within-20",
+    "k-1-more-and-1-less"
    ],
    "ccss": [
     "K.CC.A.1",
     "K.CC.A.2",
-    "K.CC.B.5"
+    "K.CC.A.3",
+    "K.CC.B.4",
+    "K.CC.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -6101,7 +6106,7 @@
    "week": 7,
    "title": "Week 7 quiz",
    "subtitle": "Counting and place value",
-   "topic": "1 more, 1 less; compare numbers to 20",
+   "topic": "Compare numbers to 10",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w07.pdf",
     "key": "lessons/tests/quiz-k-essential/w07-key.pdf"
@@ -6112,10 +6117,9 @@
     "items": "lessons/tests/quiz-k-essential/items.json"
    },
    "path": "versions.essential.forms.w07.items",
-   "questions": 5,
+   "questions": 4,
    "review": 2,
    "lessons": [
-    "k-1-more-and-1-less",
     "k-compare-numbers-to-20",
     "k-order-numbers-to-20"
    ],
@@ -6161,6 +6165,7 @@
     "K.CC.A.1",
     "K.CC.A.2",
     "K.CC.A.3",
+    "K.CC.C.6",
     "K.NBT.A.1"
    ],
    "merged_weeks": [],
@@ -6256,7 +6261,7 @@
    "week": 11,
    "title": "Week 1 quiz",
    "subtitle": "Counting and place value",
-   "topic": "Numbers 11 to 19",
+   "topic": "Numbers 10 to 19",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w11.pdf",
     "key": "lessons/tests/quiz-k-essential/w11-key.pdf"
@@ -6267,16 +6272,17 @@
     "items": "lessons/tests/quiz-k-essential/items.json"
    },
    "path": "versions.essential.forms.w11.items",
-   "questions": 5,
+   "questions": 6,
    "review": 2,
    "lessons": [
+    "k-understand-10",
     "k-understand-11-12-and-13",
     "k-understand-14-15-and-16",
     "k-understand-17-18-and-19"
    ],
    "ccss": [
     "K.CC.A.1",
-    "K.CC.B.4",
+    "K.CC.C.7",
     "K.NBT.A.1"
    ],
    "merged_weeks": [],
@@ -6294,7 +6300,7 @@
    "week": 12,
    "title": "Week 2 quiz",
    "subtitle": "Counting and place value",
-   "topic": "Numbers 17, 18 and 19",
+   "topic": "All about 20",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w12.pdf",
     "key": "lessons/tests/quiz-k-essential/w12-key.pdf"
@@ -6388,6 +6394,7 @@
    ],
    "ccss": [
     "K.CC.A.1",
+    "K.CC.A.3",
     "K.MD.A.1",
     "K.MD.A.2",
     "K.NBT.A.1"
@@ -6444,7 +6451,7 @@
    "week": 16,
    "title": "Week 3 quiz",
    "subtitle": "Measurement",
-   "topic": "Measure and compare capacity",
+   "topic": "Full and empty; measure and compare capacity",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w16.pdf",
     "key": "lessons/tests/quiz-k-essential/w16-key.pdf"
@@ -6455,14 +6462,14 @@
     "items": "lessons/tests/quiz-k-essential/items.json"
    },
    "path": "versions.essential.forms.w16.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
+    "k-full-and-empty",
     "k-measure-capacity",
     "k-compare-capacity"
    ],
    "ccss": [
-    "K.CC.A.3",
     "K.MD.A.1",
     "K.MD.A.2",
     "K.NBT.A.1"
@@ -6470,7 +6477,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -6480,9 +6487,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 17,
-   "title": "Week 4 quiz",
+   "title": "Week 1 quiz",
    "subtitle": "Geometry",
-   "topic": "Compare capacity",
+   "topic": "Above and below",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w17.pdf",
     "key": "lessons/tests/quiz-k-essential/w17-key.pdf"
@@ -6496,12 +6503,49 @@
    "questions": 3,
    "review": 2,
    "lessons": [
-    "k-describe-turns"
+    "k-describe-position-above-and-below"
    ],
    "ccss": [
+    "K.G.A.1",
     "K.MD.A.1",
-    "K.MD.A.2",
     "K.NBT.A.1"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "K",
+   "pacing": "essential",
+   "strand": null,
+   "week": 18,
+   "title": "Week 2 quiz",
+   "subtitle": "Geometry",
+   "topic": "Left and right; forward and backward",
+   "files": {
+    "paper": "lessons/tests/quiz-k-essential/w18.pdf",
+    "key": "lessons/tests/quiz-k-essential/w18-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-k-essential/w18.html",
+    "key_html": "lessons/tests/quiz-k-essential/w18-key.html",
+    "items": "lessons/tests/quiz-k-essential/items.json"
+   },
+   "path": "versions.essential.forms.w18.items",
+   "questions": 4,
+   "review": 2,
+   "lessons": [
+    "k-describe-position-left-and-right",
+    "k-describe-position-forwards-and-backwards"
+   ],
+   "ccss": [
+    "K.G.A.1",
+    "K.MD.A.1",
+    "K.MD.A.2"
    ],
    "merged_weeks": [],
    "gate": {
@@ -6515,48 +6559,10 @@
    "grade": "K",
    "pacing": "essential",
    "strand": null,
-   "week": 18,
-   "title": "Week 1 quiz",
-   "subtitle": "Geometry",
-   "topic": "Position words",
-   "files": {
-    "paper": "lessons/tests/quiz-k-essential/w18.pdf",
-    "key": "lessons/tests/quiz-k-essential/w18-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-k-essential/w18.html",
-    "key_html": "lessons/tests/quiz-k-essential/w18-key.html",
-    "items": "lessons/tests/quiz-k-essential/items.json"
-   },
-   "path": "versions.essential.forms.w18.items",
-   "questions": 5,
-   "review": 2,
-   "lessons": [
-    "k-describe-position-left-and-right",
-    "k-describe-position-forwards-and-backwards",
-    "k-describe-position-above-and-below"
-   ],
-   "ccss": [
-    "K.G.A.1",
-    "K.MD.A.1",
-    "K.MD.A.2"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 6,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "K",
-   "pacing": "essential",
-   "strand": null,
    "week": 19,
-   "title": "Week 2 quiz",
-   "subtitle": "Geometry · Addition and subtraction",
-   "topic": "2D and 3D shapes; part-whole; number sentences",
+   "title": "Week 3 quiz",
+   "subtitle": "Geometry",
+   "topic": "Name 2D and 3D shapes; count sides",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w19.pdf",
     "key": "lessons/tests/quiz-k-essential/w19-key.pdf"
@@ -6567,27 +6573,24 @@
     "items": "lessons/tests/quiz-k-essential/items.json"
    },
    "path": "versions.essential.forms.w19.items",
-   "questions": 6,
+   "questions": 5,
    "review": 2,
    "lessons": [
-    "k-recognise-and-name-3d-shapes",
+    "k-recognise-and-name-2d-shapes",
     "g1-count-sides-on-2d-shapes",
-    "k-part-whole-model",
-    "k-write-number-sentences"
+    "k-recognise-and-name-3d-shapes"
    ],
    "ccss": [
     "K.G.A.1",
     "K.G.A.2",
     "K.G.A.3",
     "K.G.B.4",
-    "K.MD.A.2",
-    "K.OA.A.1",
-    "K.OA.A.3"
+    "K.MD.A.2"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -6597,8 +6600,8 @@
    "pacing": "essential",
    "strand": null,
    "week": 20,
-   "title": "Week 3 quiz",
-   "subtitle": "Geometry",
+   "title": "Week 4 quiz",
+   "subtitle": "Geometry · Fractions",
    "topic": "Build and put together shapes",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w20.pdf",
@@ -6620,13 +6623,50 @@
     "K.G.A.1",
     "K.G.B.5",
     "K.G.B.6",
-    "K.MD.A.1",
-    "K.MD.A.2"
+    "K.MD.A.1"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 7,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "K",
+   "pacing": "essential",
+   "strand": null,
+   "week": 21,
+   "title": "Week 1 quiz",
+   "subtitle": "Addition and subtraction",
+   "topic": "Parts and wholes",
+   "files": {
+    "paper": "lessons/tests/quiz-k-essential/w21.pdf",
+    "key": "lessons/tests/quiz-k-essential/w21-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-k-essential/w21.html",
+    "key_html": "lessons/tests/quiz-k-essential/w21-key.html",
+    "items": "lessons/tests/quiz-k-essential/items.json"
+   },
+   "path": "versions.essential.forms.w21.items",
+   "questions": 4,
+   "review": 2,
+   "lessons": [
+    "k-introduce-parts-and-wholes",
+    "k-part-whole-model"
+   ],
+   "ccss": [
+    "K.G.A.1",
+    "K.G.B.5",
+    "K.OA.A.1",
+    "K.OA.A.3"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -6636,9 +6676,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 22,
-   "title": "Week 1 quiz",
+   "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Number bonds to 10",
+   "topic": "Number sentences; number bonds to 10",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w22.pdf",
     "key": "lessons/tests/quiz-k-essential/w22-key.pdf"
@@ -6652,13 +6692,14 @@
    "questions": 5,
    "review": 2,
    "lessons": [
+    "k-write-number-sentences",
     "k-fact-families-addition-facts",
-    "k-number-bonds-within-10",
-    "k-systematic-number-bonds-within-10"
+    "k-number-bonds-within-10"
    ],
    "ccss": [
     "K.G.A.1",
     "K.G.B.5",
+    "K.OA.A.1",
     "K.OA.A.3"
    ],
    "merged_weeks": [],
@@ -6674,7 +6715,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 23,
-   "title": "Week 2 quiz",
+   "title": "Week 3 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Number bonds to 10; add together",
    "files": {
@@ -6694,8 +6735,9 @@
     "k-addition-add-together"
    ],
    "ccss": [
+    "K.G.A.2",
+    "K.G.A.3",
     "K.OA.A.1",
-    "K.OA.A.3",
     "K.OA.A.4"
    ],
    "merged_weeks": [],
@@ -6711,7 +6753,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 24,
-   "title": "Week 3 quiz",
+   "title": "Week 4 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Add more",
    "files": {
@@ -6737,7 +6779,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -6747,7 +6789,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 25,
-   "title": "Week 4 quiz",
+   "title": "Week 5 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Addition problems; find a part",
    "files": {
@@ -6767,44 +6809,6 @@
     "k-find-a-part"
    ],
    "ccss": [
-    "K.G.B.6",
-    "K.OA.A.2",
-    "K.OA.A.3"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 4,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "K",
-   "pacing": "essential",
-   "strand": null,
-   "week": 26,
-   "title": "Week 5 quiz",
-   "subtitle": "Addition and subtraction",
-   "topic": "Fact families; find a part",
-   "files": {
-    "paper": "lessons/tests/quiz-k-essential/w26.pdf",
-    "key": "lessons/tests/quiz-k-essential/w26-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-k-essential/w26.html",
-    "key_html": "lessons/tests/quiz-k-essential/w26-key.html",
-    "items": "lessons/tests/quiz-k-essential/items.json"
-   },
-   "path": "versions.essential.forms.w26.items",
-   "questions": 4,
-   "review": 2,
-   "lessons": [
-    "k-fact-families-the-eight-facts",
-    "k-subtraction-find-a-part"
-   ],
-   "ccss": [
-    "K.OA.A.1",
     "K.OA.A.2",
     "K.OA.A.3"
    ],
@@ -6820,10 +6824,46 @@
    "grade": "K",
    "pacing": "essential",
    "strand": null,
-   "week": 27,
+   "week": 26,
    "title": "Week 6 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Take away; add or subtract 1 or 2",
+   "topic": "Subtract: find a part and take away",
+   "files": {
+    "paper": "lessons/tests/quiz-k-essential/w26.pdf",
+    "key": "lessons/tests/quiz-k-essential/w26-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-k-essential/w26.html",
+    "key_html": "lessons/tests/quiz-k-essential/w26-key.html",
+    "items": "lessons/tests/quiz-k-essential/items.json"
+   },
+   "path": "versions.essential.forms.w26.items",
+   "questions": 4,
+   "review": 2,
+   "lessons": [
+    "k-subtraction-find-a-part",
+    "k-subtraction-take-away-cross-out-how-many-left"
+   ],
+   "ccss": [
+    "K.OA.A.1",
+    "K.OA.A.2"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 4,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "K",
+   "pacing": "essential",
+   "strand": null,
+   "week": 27,
+   "title": "Week 7 quiz",
+   "subtitle": "Addition and subtraction",
+   "topic": "Fact families; add or subtract 1 or 2",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w27.pdf",
     "key": "lessons/tests/quiz-k-essential/w27-key.pdf"
@@ -6837,7 +6877,7 @@
    "questions": 4,
    "review": 2,
    "lessons": [
-    "k-subtraction-take-away-cross-out-how-many-left",
+    "k-fact-families-the-eight-facts",
     "k-add-or-subtract-1-or-2"
    ],
    "ccss": [
@@ -6847,7 +6887,42 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 2,
+    "warn": 3,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "K",
+   "pacing": "essential",
+   "strand": null,
+   "week": 28,
+   "title": "Week 8 quiz",
+   "subtitle": "Addition and subtraction",
+   "topic": "Add by counting on",
+   "files": {
+    "paper": "lessons/tests/quiz-k-essential/w28.pdf",
+    "key": "lessons/tests/quiz-k-essential/w28-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-k-essential/w28.html",
+    "key_html": "lessons/tests/quiz-k-essential/w28-key.html",
+    "items": "lessons/tests/quiz-k-essential/items.json"
+   },
+   "path": "versions.essential.forms.w28.items",
+   "questions": 3,
+   "review": 2,
+   "lessons": [
+    "k-add-by-counting-on-within-20"
+   ],
+   "ccss": [
+    "K.OA.A.1",
+    "K.OA.A.2"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -6857,9 +6932,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 29,
-   "title": "Week 7 quiz",
-   "subtitle": "Addition and subtraction",
-   "topic": "Add and subtract within 5; count on and back",
+   "title": "Week 9 quiz",
+   "subtitle": "Addition and subtraction · Measurement",
+   "topic": "Count back; missing numbers",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w29.pdf",
     "key": "lessons/tests/quiz-k-essential/w29-key.pdf"
@@ -6870,20 +6945,18 @@
     "items": "lessons/tests/quiz-k-essential/items.json"
    },
    "path": "versions.essential.forms.w29.items",
-   "questions": 5,
+   "questions": 4,
    "review": 2,
    "lessons": [
-    "k-add-and-subtract-within-5-written-vertically-column-form",
-    "k-add-by-counting-on-within-20",
     "k-subtraction-counting-back",
+    "k-missing-number-problems",
     "k-before-and-after",
     "k-days-of-the-week"
    ],
    "ccss": [
     "K.OA.A.1",
     "K.OA.A.2",
-    "K.OA.A.3",
-    "K.OA.A.5"
+    "K.OA.A.3"
    ],
    "merged_weeks": [
     37,
@@ -6891,7 +6964,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -23122,7 +23195,7 @@
    "week": 2,
    "title": "Week 2 quiz",
    "subtitle": "Counting and place value",
-   "topic": "Read, write and place numbers to 10,000,000",
+   "topic": "Read and write to 10,000,000; powers of 10",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w02.pdf",
     "key": "lessons/tests/quiz-g5-essential/w02-key.pdf"
@@ -23133,12 +23206,11 @@
     "items": "lessons/tests/quiz-g5-essential/items.json"
    },
    "path": "versions.essential.forms.w02.items",
-   "questions": 5,
+   "questions": 4,
    "review": 2,
    "lessons": [
     "g5-read-and-write-numbers-to-10000000",
-    "g5-powers-of-10",
-    "g5-number-line-to-10000000"
+    "g5-powers-of-10"
    ],
    "ccss": [
     "4.NBT.A.2",
@@ -23148,7 +23220,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -23171,20 +23243,21 @@
     "items": "lessons/tests/quiz-g5-essential/items.json"
    },
    "path": "versions.essential.forms.w03.items",
-   "questions": 3,
+   "questions": 5,
    "review": 2,
    "lessons": [
-    "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number"
+    "g4-multiply-a-3-digit-number-by-a-2-digit-number",
+    "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
+    "g5-solve-problems-with-multiplication"
    ],
    "ccss": [
     "4.NBT.A.2",
-    "5.NBT.A.2",
     "5.NBT.B.5"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -23196,7 +23269,7 @@
    "week": 4,
    "title": "Week 4 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "Multiplication problems and short division",
+   "topic": "Short division; start long division",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w04.pdf",
     "key": "lessons/tests/quiz-g5-essential/w04-key.pdf"
@@ -23210,14 +23283,13 @@
    "questions": 5,
    "review": 2,
    "lessons": [
-    "g5-solve-problems-with-multiplication",
     "g5-short-division",
-    "g5-divide-by-a-2-digit-number-with-an-area-model"
+    "g5-divide-by-a-2-digit-number-with-an-area-model",
+    "g5-introduction-to-long-division"
    ],
    "ccss": [
     "4.NBT.A.2",
     "4.NBT.B.6",
-    "5.NBT.B.5",
     "5.NBT.B.6"
    ],
    "merged_weeks": [],
@@ -23235,7 +23307,7 @@
    "week": 5,
    "title": "Week 5 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "Long division",
+   "topic": "Long division with remainders; division problems",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w05.pdf",
     "key": "lessons/tests/quiz-g5-essential/w05-key.pdf"
@@ -23246,101 +23318,16 @@
     "items": "lessons/tests/quiz-g5-essential/items.json"
    },
    "path": "versions.essential.forms.w05.items",
-   "questions": 5,
+   "questions": 4,
    "review": 2,
    "lessons": [
-    "g5-introduction-to-long-division",
     "g5-long-division-with-remainders",
     "g5-solve-problems-with-division"
    ],
    "ccss": [
     "4.NBT.A.2",
-    "4.NBT.B.5",
     "4.NBT.B.6",
     "5.NBT.B.6"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 7,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "G5",
-   "pacing": "essential",
-   "strand": null,
-   "week": 7,
-   "title": "Week 6 quiz",
-   "subtitle": "Fractions and decimals",
-   "topic": "Decimal place value to thousandths",
-   "files": {
-    "paper": "lessons/tests/quiz-g5-essential/w07.pdf",
-    "key": "lessons/tests/quiz-g5-essential/w07-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-g5-essential/w07.html",
-    "key_html": "lessons/tests/quiz-g5-essential/w07-key.html",
-    "items": "lessons/tests/quiz-g5-essential/items.json"
-   },
-   "path": "versions.essential.forms.w07.items",
-   "questions": 6,
-   "review": 2,
-   "lessons": [
-    "g5-place-value-within-1",
-    "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
-    "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
-    "g5-place-value-integers-and-decimals"
-   ],
-   "ccss": [
-    "4.NBT.B.6",
-    "5.NBT.A.1",
-    "5.NBT.A.3",
-    "5.NBT.A.3.A",
-    "5.NBT.B.5"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 8,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "G5",
-   "pacing": "essential",
-   "strand": null,
-   "week": 8,
-   "title": "Week 7 quiz",
-   "subtitle": "Fractions and decimals",
-   "topic": "Compare, round and add decimals; powers of 10",
-   "files": {
-    "paper": "lessons/tests/quiz-g5-essential/w08.pdf",
-    "key": "lessons/tests/quiz-g5-essential/w08-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-g5-essential/w08.html",
-    "key_html": "lessons/tests/quiz-g5-essential/w08-key.html",
-    "items": "lessons/tests/quiz-g5-essential/items.json"
-   },
-   "path": "versions.essential.forms.w08.items",
-   "questions": 6,
-   "review": 2,
-   "lessons": [
-    "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
-    "g5-round-decimals",
-    "g4-add-decimals-with-the-same-number-of-decimal-places",
-    "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
-   ],
-   "ccss": [
-    "4.NBT.B.5",
-    "5.NBT.A.2",
-    "5.NBT.A.3",
-    "5.NBT.A.4",
-    "5.NBT.B.6",
-    "5.NBT.B.7"
    ],
    "merged_weeks": [],
    "gate": {
@@ -23354,10 +23341,127 @@
    "grade": "G5",
    "pacing": "essential",
    "strand": null,
-   "week": 9,
+   "week": 6,
+   "title": "Week 6 quiz",
+   "subtitle": "Fractions and decimals",
+   "topic": "Decimal place value",
+   "files": {
+    "paper": "lessons/tests/quiz-g5-essential/w06.pdf",
+    "key": "lessons/tests/quiz-g5-essential/w06-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g5-essential/w06.html",
+    "key_html": "lessons/tests/quiz-g5-essential/w06-key.html",
+    "items": "lessons/tests/quiz-g5-essential/items.json"
+   },
+   "path": "versions.essential.forms.w06.items",
+   "questions": 4,
+   "review": 2,
+   "lessons": [
+    "g5-place-value-within-1",
+    "g5-place-value-integers-and-decimals"
+   ],
+   "ccss": [
+    "4.NBT.A.2",
+    "5.NBT.A.1",
+    "5.NBT.A.3",
+    "5.NBT.B.6"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G5",
+   "pacing": "essential",
+   "strand": null,
+   "week": 7,
+   "title": "Week 7 quiz",
+   "subtitle": "Fractions and decimals",
+   "topic": "Read, write, order and compare decimals",
+   "files": {
+    "paper": "lessons/tests/quiz-g5-essential/w07.pdf",
+    "key": "lessons/tests/quiz-g5-essential/w07-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g5-essential/w07.html",
+    "key_html": "lessons/tests/quiz-g5-essential/w07-key.html",
+    "items": "lessons/tests/quiz-g5-essential/items.json"
+   },
+   "path": "versions.essential.forms.w07.items",
+   "questions": 5,
+   "review": 2,
+   "lessons": [
+    "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
+    "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
+    "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places"
+   ],
+   "ccss": [
+    "4.NBT.B.5",
+    "5.NBT.A.1",
+    "5.NBT.A.3",
+    "5.NBT.A.3.A"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G5",
+   "pacing": "essential",
+   "strand": null,
+   "week": 8,
    "title": "Week 8 quiz",
    "subtitle": "Fractions and decimals",
-   "topic": "Multiply and subtract decimals; add fractions",
+   "topic": "Round, add and subtract decimals",
+   "files": {
+    "paper": "lessons/tests/quiz-g5-essential/w08.pdf",
+    "key": "lessons/tests/quiz-g5-essential/w08-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g5-essential/w08.html",
+    "key_html": "lessons/tests/quiz-g5-essential/w08-key.html",
+    "items": "lessons/tests/quiz-g5-essential/items.json"
+   },
+   "path": "versions.essential.forms.w08.items",
+   "questions": 5,
+   "review": 2,
+   "lessons": [
+    "g5-round-decimals",
+    "g4-add-decimals-with-the-same-number-of-decimal-places",
+    "g4-subtract-decimals-with-the-same-number-of-decimal-places"
+   ],
+   "ccss": [
+    "4.NBT.B.6",
+    "5.NBT.A.1",
+    "5.NBT.A.3",
+    "5.NBT.A.4",
+    "5.NBT.B.7"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 4,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G5",
+   "pacing": "essential",
+   "strand": null,
+   "week": 9,
+   "title": "Week 9 quiz",
+   "subtitle": "Fractions and decimals",
+   "topic": "Multiply decimals; powers of 10",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w09.pdf",
     "key": "lessons/tests/quiz-g5-essential/w09-key.pdf"
@@ -23371,14 +23475,52 @@
    "questions": 5,
    "review": 2,
    "lessons": [
-    "g5-multiply-decimals-by-decimals",
-    "g4-subtract-decimals-with-the-same-number-of-decimal-places",
-    "g5-add-and-subtract-simple-fractions"
+    "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
+    "g5-multiply-decimals-by-integers",
+    "g5-multiply-decimals-by-decimals"
    ],
    "ccss": [
-    "5.NBT.B.6",
-    "5.NBT.B.7",
-    "5.NF.A.1"
+    "4.NBT.B.6",
+    "5.NBT.A.2",
+    "5.NBT.B.7"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 4,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G5",
+   "pacing": "essential",
+   "strand": null,
+   "week": 10,
+   "title": "Week 10 quiz",
+   "subtitle": "Fractions and decimals",
+   "topic": "Divide decimals",
+   "files": {
+    "paper": "lessons/tests/quiz-g5-essential/w10.pdf",
+    "key": "lessons/tests/quiz-g5-essential/w10-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g5-essential/w10.html",
+    "key_html": "lessons/tests/quiz-g5-essential/w10-key.html",
+    "items": "lessons/tests/quiz-g5-essential/items.json"
+   },
+   "path": "versions.essential.forms.w10.items",
+   "questions": 4,
+   "review": 2,
+   "lessons": [
+    "g5-divide-decimals-by-integers",
+    "g5-divide-by-a-decimal"
+   ],
+   "ccss": [
+    "5.NBT.A.1",
+    "5.NBT.A.3",
+    "5.NBT.A.4",
+    "5.NBT.B.7"
    ],
    "merged_weeks": [],
    "gate": {
@@ -23392,46 +23534,10 @@
    "grade": "G5",
    "pacing": "essential",
    "strand": null,
-   "week": 10,
-   "title": "Week 9 quiz",
-   "subtitle": "Fractions and decimals",
-   "topic": "Divide by a decimal",
-   "files": {
-    "paper": "lessons/tests/quiz-g5-essential/w10.pdf",
-    "key": "lessons/tests/quiz-g5-essential/w10-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-g5-essential/w10.html",
-    "key_html": "lessons/tests/quiz-g5-essential/w10-key.html",
-    "items": "lessons/tests/quiz-g5-essential/items.json"
-   },
-   "path": "versions.essential.forms.w10.items",
-   "questions": 3,
-   "review": 2,
-   "lessons": [
-    "g5-divide-by-a-decimal"
-   ],
-   "ccss": [
-    "4.NBT.B.6",
-    "5.NBT.A.3",
-    "5.NBT.B.7"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 7,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "G5",
-   "pacing": "essential",
-   "strand": null,
    "week": 11,
    "title": "Week 1 quiz",
    "subtitle": "Fractions and decimals",
-   "topic": "Add and subtract fractions and mixed numbers",
+   "topic": "Add and subtract fractions; add mixed numbers",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w11.pdf",
     "key": "lessons/tests/quiz-g5-essential/w11-key.pdf"
@@ -23445,13 +23551,12 @@
    "questions": 5,
    "review": 2,
    "lessons": [
+    "g5-add-and-subtract-simple-fractions",
     "g5-add-and-subtract-any-two-fractions",
-    "g5-add-mixed-numbers",
-    "g5-subtract-mixed-numbers"
+    "g5-add-mixed-numbers"
    ],
    "ccss": [
     "5.NBT.A.1",
-    "5.NBT.A.3",
     "5.NBT.B.7",
     "5.NF.A.1"
    ],
@@ -23467,10 +23572,47 @@
    "grade": "G5",
    "pacing": "essential",
    "strand": null,
-   "week": 13,
+   "week": 12,
    "title": "Week 2 quiz",
    "subtitle": "Fractions and decimals",
-   "topic": "Multiply fractions; divide a fraction",
+   "topic": "Subtract mixed numbers; multi-step fraction problems",
+   "files": {
+    "paper": "lessons/tests/quiz-g5-essential/w12.pdf",
+    "key": "lessons/tests/quiz-g5-essential/w12-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g5-essential/w12.html",
+    "key_html": "lessons/tests/quiz-g5-essential/w12-key.html",
+    "items": "lessons/tests/quiz-g5-essential/items.json"
+   },
+   "path": "versions.essential.forms.w12.items",
+   "questions": 4,
+   "review": 2,
+   "lessons": [
+    "g5-subtract-mixed-numbers",
+    "g5-multi-step-problems"
+   ],
+   "ccss": [
+    "5.NBT.B.7",
+    "5.NF.A.1",
+    "5.NF.A.2"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 4,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G5",
+   "pacing": "essential",
+   "strand": null,
+   "week": 13,
+   "title": "Week 3 quiz",
+   "subtitle": "Fractions and decimals",
+   "topic": "Multiply fractions; scaling",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w13.pdf",
     "key": "lessons/tests/quiz-g5-essential/w13-key.pdf"
@@ -23481,26 +23623,25 @@
     "items": "lessons/tests/quiz-g5-essential/items.json"
    },
    "path": "versions.essential.forms.w13.items",
-   "questions": 6,
+   "questions": 5,
    "review": 2,
    "lessons": [
     "g5-multiply-fractions-by-integers",
-    "g5-multiplication-as-scaling",
     "g5-multiply-fractions-by-fractions",
-    "g5-divide-a-fraction-by-an-integer"
+    "g5-multiplication-as-scaling"
    ],
    "ccss": [
     "4.NF.B.4",
+    "5.NBT.B.7",
     "5.NF.A.1",
     "5.NF.B.4",
     "5.NF.B.5",
-    "5.NF.B.5.A",
-    "5.NF.B.7"
+    "5.NF.B.5.A"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -23510,9 +23651,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 14,
-   "title": "Week 3 quiz",
+   "title": "Week 4 quiz",
    "subtitle": "Fractions and decimals",
-   "topic": "Area with fractions; fraction of an amount; decimals",
+   "topic": "Area with fractions; fraction of an amount; fractions as division",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w14.pdf",
     "key": "lessons/tests/quiz-g5-essential/w14-key.pdf"
@@ -23528,12 +23669,12 @@
    "lessons": [
     "g5-find-the-area-of-a-rectangle-with-fractional-side-lengths",
     "g5-fraction-of-an-amount",
-    "g5-decimal-and-fraction-equivalents"
+    "g5-fractions-as-division"
    ],
    "ccss": [
-    "4.NF.C.6",
     "5.NBT.B.7",
     "5.NF.A.1",
+    "5.NF.B.3",
     "5.NF.B.4",
     "5.NF.B.4.B"
    ],
@@ -23550,9 +23691,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 15,
-   "title": "Week 4 quiz",
+   "title": "Week 5 quiz",
    "subtitle": "Fractions and decimals",
-   "topic": "Divide by a unit fraction; fractions as division",
+   "topic": "Divide with fractions; mixed fraction problems",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w15.pdf",
     "key": "lessons/tests/quiz-g5-essential/w15-key.pdf"
@@ -23563,23 +23704,24 @@
     "items": "lessons/tests/quiz-g5-essential/items.json"
    },
    "path": "versions.essential.forms.w15.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
+    "g5-divide-a-fraction-by-an-integer",
     "g5-divide-a-whole-number-by-a-unit-fraction",
-    "g5-fractions-as-division"
+    "g5-mixed-questions-with-fractions"
    ],
    "ccss": [
     "5.NF.A.1",
-    "5.NF.B.3",
     "5.NF.B.4",
+    "5.NF.B.6",
     "5.NF.B.7",
     "5.NF.B.7.B"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -23589,9 +23731,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 16,
-   "title": "Week 5 quiz",
+   "title": "Week 6 quiz",
    "subtitle": "Measurement",
-   "topic": "Convert and calculate metric measures",
+   "topic": "Convert metric measures",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w16.pdf",
     "key": "lessons/tests/quiz-g5-essential/w16-key.pdf"
@@ -23602,17 +23744,52 @@
     "items": "lessons/tests/quiz-g5-essential/items.json"
    },
    "path": "versions.essential.forms.w16.items",
-   "questions": 4,
+   "questions": 3,
    "review": 2,
    "lessons": [
-    "g5-convert-metric-measures",
-    "g5-calculate-with-metric-measures"
+    "g5-convert-metric-measures"
    ],
    "ccss": [
     "4.MD.A.1",
-    "5.MD.A.1",
     "5.NF.A.1",
     "5.NF.B.4.B"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G5",
+   "pacing": "essential",
+   "strand": null,
+   "week": 17,
+   "title": "Week 1 quiz",
+   "subtitle": "Measurement",
+   "topic": "Metric measure problems; customary units of length",
+   "files": {
+    "paper": "lessons/tests/quiz-g5-essential/w17.pdf",
+    "key": "lessons/tests/quiz-g5-essential/w17-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g5-essential/w17.html",
+    "key_html": "lessons/tests/quiz-g5-essential/w17-key.html",
+    "items": "lessons/tests/quiz-g5-essential/items.json"
+   },
+   "path": "versions.essential.forms.w17.items",
+   "questions": 4,
+   "review": 2,
+   "lessons": [
+    "g5-calculate-with-metric-measures",
+    "g5-convert-customary-units-of-length-inches-feet-yards-miles"
+   ],
+   "ccss": [
+    "4.MD.A.1",
+    "4.NF.B.4",
+    "5.MD.A.1"
    ],
    "merged_weeks": [],
    "gate": {
@@ -23627,9 +23804,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 18,
-   "title": "Week 1 quiz",
+   "title": "Week 2 quiz",
    "subtitle": "Measurement",
-   "topic": "Convert customary units; cubic centimeters",
+   "topic": "Customary weight and capacity; count cubes",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w18.pdf",
     "key": "lessons/tests/quiz-g5-essential/w18-key.pdf"
@@ -23643,9 +23820,9 @@
    "questions": 5,
    "review": 2,
    "lessons": [
-    "g5-convert-customary-units-of-length-inches-feet-yards-miles",
     "g5-convert-customary-units-of-weight-and-capacity",
-    "g4-cubic-centimetres"
+    "g4-cubic-centimetres",
+    "g5-volume-counting-cubes"
    ],
    "ccss": [
     "4.MD.A.1",
@@ -23667,9 +23844,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 19,
-   "title": "Week 2 quiz",
+   "title": "Week 3 quiz",
    "subtitle": "Measurement",
-   "topic": "Volume of rectangular prisms",
+   "topic": "Volume of prisms and composite solids",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w19.pdf",
     "key": "lessons/tests/quiz-g5-essential/w19-key.pdf"
@@ -23683,16 +23860,16 @@
    "questions": 4,
    "review": 2,
    "lessons": [
-    "g5-volume-counting-cubes",
     "g5-volume-of-a-cuboid",
-    "g5-the-mean"
+    "g5-volume-of-composite-solids"
    ],
    "ccss": [
     "5.MD.C.3",
     "5.MD.C.4",
     "5.MD.C.5",
     "5.MD.C.5.A",
-    "5.NF.B.3"
+    "5.MD.C.5.C",
+    "5.NF.B.6"
    ],
    "merged_weeks": [],
    "gate": {
@@ -23707,9 +23884,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 20,
-   "title": "Week 3 quiz",
+   "title": "Week 4 quiz",
    "subtitle": "Measurement",
-   "topic": "Volume of joined solids; fraction line plots",
+   "topic": "Fraction line plots",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w20.pdf",
     "key": "lessons/tests/quiz-g5-essential/w20-key.pdf"
@@ -23720,23 +23897,21 @@
     "items": "lessons/tests/quiz-g5-essential/items.json"
    },
    "path": "versions.essential.forms.w20.items",
-   "questions": 4,
+   "questions": 3,
    "review": 2,
    "lessons": [
-    "g5-volume-of-composite-solids",
     "g5-fraction-line-plots"
    ],
    "ccss": [
-    "2.MD.D.9",
     "4.MD.A.1",
-    "5.MD.A.1",
-    "5.MD.C.5",
-    "5.MD.C.5.C"
+    "4.MD.B.4",
+    "5.MD.C.3",
+    "5.MD.C.4"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -23746,8 +23921,8 @@
    "pacing": "essential",
    "strand": null,
    "week": 22,
-   "title": "Week 4 quiz",
-   "subtitle": "Measurement and data",
+   "title": "Week 1 quiz",
+   "subtitle": "Geometry",
    "topic": "Read and plot coordinates",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w22.pdf",
@@ -23765,11 +23940,10 @@
     "g4-read-and-plot-coordinates"
    ],
    "ccss": [
+    "2.MD.D.9",
     "5.G.A.1",
     "5.MD.C.3",
-    "5.MD.C.4",
-    "5.MD.C.5",
-    "5.MD.C.5.C"
+    "5.MD.C.4"
    ],
    "merged_weeks": [],
    "gate": {
@@ -23797,16 +23971,17 @@
     "items": "lessons/tests/quiz-g5-essential/items.json"
    },
    "path": "versions.essential.forms.w23.items",
-   "questions": 3,
+   "questions": 4,
    "review": 2,
    "lessons": [
-    "g5-the-first-quadrant"
+    "g5-the-first-quadrant",
+    "g4-problem-solving-with-coordinates"
    ],
    "ccss": [
     "5.G.A.1",
     "5.G.A.2",
     "5.MD.C.5",
-    "5.MD.C.5.A"
+    "5.MD.C.5.C"
    ],
    "merged_weeks": [],
    "gate": {
@@ -23840,11 +24015,10 @@
     "g5-classify-two-dimensional-figures-in-a-hierarchy"
    ],
    "ccss": [
+    "2.MD.D.9",
     "5.G.A.1",
     "5.G.B.3",
-    "5.G.B.4",
-    "5.MD.C.5",
-    "5.MD.C.5.C"
+    "5.G.B.4"
    ],
    "merged_weeks": [],
    "gate": {
@@ -23858,47 +24032,10 @@
    "grade": "G5",
    "pacing": "essential",
    "strand": null,
-   "week": 25,
-   "title": "Week 3 quiz",
-   "subtitle": "Operations and algebra",
-   "topic": "Order of operations",
-   "files": {
-    "paper": "lessons/tests/quiz-g5-essential/w25.pdf",
-    "key": "lessons/tests/quiz-g5-essential/w25-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-g5-essential/w25.html",
-    "key_html": "lessons/tests/quiz-g5-essential/w25-key.html",
-    "items": "lessons/tests/quiz-g5-essential/items.json"
-   },
-   "path": "versions.essential.forms.w25.items",
-   "questions": 3,
-   "review": 2,
-   "lessons": [
-    "g5-order-of-operations"
-   ],
-   "ccss": [
-    "4.MD.B.4",
-    "5.G.B.3",
-    "5.G.B.4",
-    "5.OA.A.1"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 7,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "G5",
-   "pacing": "essential",
-   "strand": null,
    "week": 27,
    "title": "Week 1 quiz",
    "subtitle": "Operations and algebra",
-   "topic": "One-step function machines",
+   "topic": "Order of operations",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w27.pdf",
     "key": "lessons/tests/quiz-g5-essential/w27-key.pdf"
@@ -23912,12 +24049,13 @@
    "questions": 3,
    "review": 2,
    "lessons": [
-    "g5-1-step-function-machines"
+    "g5-order-of-operations"
    ],
    "ccss": [
-    "2.OA.A.1",
     "5.G.A.1",
     "5.G.A.2",
+    "5.G.B.3",
+    "5.G.B.4",
     "5.OA.A.1"
    ],
    "merged_weeks": [],
@@ -23935,7 +24073,7 @@
    "week": 28,
    "title": "Week 2 quiz",
    "subtitle": "Operations and algebra",
-   "topic": "Expressions, function machines and integers",
+   "topic": "Evaluate and write expressions; 1-step function machines",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w28.pdf",
     "key": "lessons/tests/quiz-g5-essential/w28-key.pdf"
@@ -23946,16 +24084,17 @@
     "items": "lessons/tests/quiz-g5-essential/items.json"
    },
    "path": "versions.essential.forms.w28.items",
-   "questions": 6,
+   "questions": 5,
    "review": 2,
    "lessons": [
     "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
-    "g5-2-step-function-machines",
-    "g5-compare-and-order-any-integers",
-    "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words"
+    "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+    "g5-1-step-function-machines"
    ],
    "ccss": [
-    "4.NBT.A.2",
+    "2.OA.A.1",
+    "5.G.A.1",
+    "5.G.A.2",
     "5.G.B.3",
     "5.G.B.4",
     "5.OA.A.1",
@@ -23964,7 +24103,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -23976,7 +24115,7 @@
    "week": 29,
    "title": "Week 3 quiz",
    "subtitle": "Operations and algebra",
-   "topic": "Number patterns and ordered pairs; round integers",
+   "topic": "Number patterns and ordered pairs",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w29.pdf",
     "key": "lessons/tests/quiz-g5-essential/w29-key.pdf"
@@ -23987,30 +24126,22 @@
     "items": "lessons/tests/quiz-g5-essential/items.json"
    },
    "path": "versions.essential.forms.w29.items",
-   "questions": 5,
+   "questions": 4,
    "review": 2,
    "lessons": [
     "g5-form-ordered-pairs-from-corresponding-terms",
-    "g5-round-any-integer",
-    "g5-generate-two-sequences-using-two-different-rules",
-    "g5-solve-ratio-problems-with-a-ratio-table",
-    "g5-find-a-percent-of-a-number-with-a-percent-bar",
-    "g5-solve-one-step-equations-with-a-bar-model"
+    "g5-generate-two-sequences-using-two-different-rules"
    ],
    "ccss": [
-    "4.NBT.A.2",
-    "4.NBT.A.3",
+    "5.G.B.3",
+    "5.G.B.4",
     "5.OA.A.1",
     "5.OA.B.3"
    ],
-   "merged_weeks": [
-    30,
-    33,
-    36
-   ],
+   "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -24019,31 +24150,38 @@
    "grade": "G5",
    "pacing": "essential",
    "strand": null,
-   "week": 38,
+   "week": 30,
    "title": "Week 1 quiz",
-   "subtitle": "Fractions and decimals",
-   "topic": "Add and subtract decimals within 1",
+   "subtitle": "Counting and place value · Fractions and decimals",
+   "topic": "Compare and order integers",
    "files": {
-    "paper": "lessons/tests/quiz-g5-essential/w38.pdf",
-    "key": "lessons/tests/quiz-g5-essential/w38-key.pdf"
+    "paper": "lessons/tests/quiz-g5-essential/w30.pdf",
+    "key": "lessons/tests/quiz-g5-essential/w30-key.pdf"
    },
    "git_only": {
-    "html": "lessons/tests/quiz-g5-essential/w38.html",
-    "key_html": "lessons/tests/quiz-g5-essential/w38-key.html",
+    "html": "lessons/tests/quiz-g5-essential/w30.html",
+    "key_html": "lessons/tests/quiz-g5-essential/w30-key.html",
     "items": "lessons/tests/quiz-g5-essential/items.json"
    },
-   "path": "versions.essential.forms.w38.items",
+   "path": "versions.essential.forms.w30.items",
    "questions": 3,
    "review": 2,
    "lessons": [
-    "g4-use-known-facts-to-add-and-subtract-decimals-within-1"
+    "g5-compare-and-order-any-integers",
+    "g5-solve-ratio-problems-with-a-ratio-table",
+    "g5-find-a-percent-of-a-number-with-a-percent-bar",
+    "g5-solve-one-step-equations-with-a-bar-model"
    ],
    "ccss": [
-    "4.NBT.A.3",
-    "5.NBT.B.7",
-    "5.OA.B.3"
+    "1.OA.D.8",
+    "4.NBT.A.2",
+    "5.G.B.3",
+    "5.G.B.4"
    ],
-   "merged_weeks": [],
+   "merged_weeks": [
+    33,
+    36
+   ],
    "gate": {
     "fail": 0,
     "warn": 4,
