@@ -9,9 +9,9 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 | PK | 17 | 102 | 574 | 23 (4%) | 0 |
 | K | 11 | 66 | 421 | 164 (38%) | 0 |
 | G1 | 7 | 42 | 296 | 106 (35%) | 0 |
-| G2 | 10 | 60 | 334 | 154 (46%) | 0 |
+| G2 | 10 | 60 | 342 | 152 (44%) | 0 |
 | G3 | 11 | 66 | 414 | 101 (24%) | 0 |
-| G4 | 13 | 74 | 487 | 142 (29%) | 0 |
+| G4 | 13 | 74 | 487 | 146 (29%) | 0 |
 | G5 | 13 | 70 | 392 | 87 (22%) | 0 |
 
 No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Patterns & Relationships, K.MD.4 Time, G1.G.3 Position and Direction, G1.MD.3 Mass, Capacity and Temperature, G1.OA.2 Multiplication and Division, G2.OA.2 Multiplication and Division B, G3.MD.3 Money, G4.MD.4 Volume, G5.MD.3 Statistics.
@@ -1861,7 +1861,7 @@ Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 6 WARN.
 |---|---|---|---|---|---|---|
 | Standard pacing | 15 | 8 | 8 / 8 | 12 of 16 | W11 | 0 FAIL, 12 WARN |
 | Priority pacing | 12 | 8 | 8 / 8 | 12 of 16 | W11 | 0 FAIL, 8 WARN |
-| Essential pacing | 10 | 8 | 8 / 8 | 12 of 16 | W11 | 0 FAIL, 6 WARN |
+| Essential pacing | 9 | 8 | 8 / 8 | 8 of 16 | W11 | 0 FAIL, 9 WARN |
 
 ### Standard pacing
 
@@ -1907,15 +1907,14 @@ Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 6 WARN.
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Represent numbers to 100 | `G2_Represent_numbers_to_100` | W01 | 2.NBT.A.1 | 1 (2.NBT.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 5) |
-| Break apart numbers to 100 | `G2_Partition_numbers_to_100` | W02 | 2.NBT.A.1, 2.NBT.A.3, 1.NBT.B.2 | sampled | sampled |
-| Hundreds | `G2_Hundreds` | W02 | 2.NBT.A.1 | 2 (2.NBT.A.1; You Do 1; numbers changed) | 2 (You Do 1) |
+| Break apart numbers to 100 | `G2_Partition_numbers_to_100` | W01 | 2.NBT.A.1, 2.NBT.A.3, 1.NBT.B.2 | 2 (2.NBT.A.1, 2.NBT.A.3; You Do 4; as in the lesson, no number to change) | 2 (Exit ticket 2) |
+| Hundreds | `G2_Hundreds` | W02 | 2.NBT.A.1 | sampled | sampled |
 | Represent numbers to 1,000 | `G2_Represent_numbers_to_1000` | W02 | 2.NBT.A.1, 2.NBT.A.3 | 3 (2.NBT.A.1, 2.NBT.A.3; You Do 4; numbers changed) | 3 (You Do 4) |
-| Read and write numbers to 1,000 in words, numerals and expanded form | `G2_Read_write_numbers_to_1000` | W02 | 2.NBT.A.3 | 4 (2.NBT.A.3; You Do 7; numbers changed) | 4 (You Do 7) |
-| Break apart numbers to 1,000 | `G2_Partition_numbers_to_1000` | W03 | 2.NBT.A.1, 2.NBT.A.3 | 5 (2.NBT.A.1, 2.NBT.A.3; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
-| Hundreds, tens and ones | `G2_Hundreds_tens_and_ones` | W03 | 2.NBT.A.1 | sampled | sampled |
-| Compare numbers to 1,000 | `G2_Compare_numbers_to_1000` | W03 | 2.NBT.A.4 | 6 (2.NBT.A.4; You Do 1; numbers changed) | 6 (You Do 1) |
-| Number line to 1,000 | `G2_Number_line_to_1000` | W04 | 2.MD.B.6, 2.NBT.A.1 | 7 (2.MD.B.6, 2.NBT.A.1; You Do 4; numbers changed) | 7 (You Do 4) |
-| Estimate on a number line to 1,000 | `G2_Estimate_on_a_number_line_to_1000` | W04 | 2.MD.B.6, 2.NBT.A.1 | 8 (2.MD.B.6, 2.NBT.A.1; You Do 1; numbers changed) | 8 (You Do 1) |
+| Break apart numbers to 1,000 | `G2_Partition_numbers_to_1000` | W02 | 2.NBT.A.1, 2.NBT.A.3 | 4 (2.NBT.A.1, 2.NBT.A.3; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Hundreds, tens and ones | `G2_Hundreds_tens_and_ones` | W03 | 2.NBT.A.1 | 5 (2.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| Read and write numbers to 1,000 in words, numerals and expanded form | `G2_Read_write_numbers_to_1000` | W03 | 2.NBT.A.3 | 6 (2.NBT.A.3; You Do 7; numbers changed) | 6 (You Do 7) |
+| Compare numbers to 1,000 | `G2_Compare_numbers_to_1000` | W03 | 2.NBT.A.4 | 7 (2.NBT.A.4; You Do 1; numbers changed) | 7 (You Do 1) |
+| Number line to 1,000 | `G2_Number_line_to_1000` | W04 | 2.MD.B.6, 2.NBT.A.1 | 8 (2.MD.B.6, 2.NBT.A.1; You Do 4; numbers changed) | 8 (You Do 4) |
 
 ## G2.NBT.2 Addition and Subtraction
 
@@ -1931,7 +1930,7 @@ Pre Part 1 (all pacings): grades PK, K, G1; 9 questions; gate 0 FAIL, 7 WARN.
 |---|---|---|---|---|---|---|
 | Standard pacing | 21 | 8 | 8 / 8 | 12 of 16 | W09 | 0 FAIL, 17 WARN |
 | Priority pacing | 15 | 8 | 8 / 8 | 12 of 16 | W09 | 0 FAIL, 11 WARN |
-| Essential pacing | 10 | 8 | 8 / 8 | 12 of 16 | W09 | 0 FAIL, 6 WARN |
+| Essential pacing | 13 | 8 | 8 / 8 | 12 of 16 | W09 | 0 FAIL, 10 WARN |
 
 ### Standard pacing
 
@@ -1983,16 +1982,21 @@ Pre Part 1 (all pacings): grades PK, K, G1; 9 questions; gate 0 FAIL, 7 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Add and subtract 1s | `G2_Add_and_subtract_1s` | W06 | 2.NBT.B.5 | 1 (2.NBT.B.7; You Do 3; numbers changed) | 1 (You Do 3) |
+| Apply number bonds within 10 | `G2_Apply_number_bonds_within_10` | W05 | 2.OA.B.2 | sampled | sampled |
+| Add and subtract 1s | `G2_Add_and_subtract_1s` | W05 | 2.NBT.B.5 | 1 (2.NBT.B.7; You Do 3; numbers changed) | 1 (You Do 3) |
 | Add and subtract 10s | `G2_Add_and_subtract_10s` | W06 | 2.NBT.B.5, 2.NBT.B.8 | sampled | sampled |
-| Add and subtract 100s | `G2_Add_and_subtract_100s` | W07 | 2.NBT.B.7, 2.NBT.B.8 | 2 (2.NBT.B.7, 2.NBT.B.8; You Do 1; as in the lesson, no number to change) | 2 (You Do 3) |
-| Add 1s across a 10 | `G2_Add_1s_across_a_10` | W07 | 2.NBT.B.5 | sampled | sampled |
-| Subtract 1s across a 10 | `G2_Subtract_1s_across_a_10` | W07 | 2.NBT.B.5 | 3 (2.NBT.B.5; You Do 1; numbers changed) | 3 (You Do 1) |
-| Add two numbers (no exchange) | `G2_Add_two_numbers_no_exchange` | W07 | 2.NBT.B.7 | 4 (2.NBT.B.7; You Do 3; numbers changed) | 4 (You Do 3) |
-| Subtract two numbers (no exchange) | `G2_Subtract_two_numbers_no_exchange` | W08 | 2.NBT.B.7 | 5 (2.NBT.B.7; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
-| Add two numbers (across a 10) | `G2_Add_two_numbers_across_a_10` | W08 | 2.NBT.B.7 | 6 (2.NBT.B.7; You Do 2; numbers changed) | 6 (You Do 2) |
-| Inverse operations | `G2_Inverse_operations` | W08 | 2.NBT.B.7, 3.NBT.A.2 | 7 (2.OA.B.2; You Do 1; numbers changed) | 7 (You Do 1) |
+| Add 1s across a 10 | `G2_Add_1s_across_a_10` | W06 | 2.NBT.B.5 | sampled | sampled |
+| Subtract 1s across a 10 | `G2_Subtract_1s_across_a_10` | W06 | 2.NBT.B.5 | 2 (2.NBT.B.5; You Do 1; numbers changed) | 2 (You Do 1) |
+| Add and subtract 100s | `G2_Add_and_subtract_100s` | W07 | 2.NBT.B.7, 2.NBT.B.8 | 3 (2.NBT.B.7, 2.NBT.B.8; You Do 1; as in the lesson, no number to change) | 3 (You Do 3) |
+| Add two numbers (no exchange) | `G2_Add_two_numbers_no_exchange` | W07 | 2.NBT.B.7 | sampled | sampled |
+| Subtract two numbers (no exchange) | `G2_Subtract_two_numbers_no_exchange` | W07 | 2.NBT.B.7 | 4 (2.NBT.B.7; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
+| Add two numbers (across a 10) | `G2_Add_two_numbers_across_a_10` | W08 | 2.NBT.B.7 | 5 (2.NBT.B.7; You Do 2; numbers changed) | 5 (You Do 2) |
+| Subtract two numbers (across a 10) | `G2_Subtract_two_numbers_across_a_10` | W08 | 2.NBT.B.7 | 6 (2.NBT.B.7; You Do 6; numbers changed) | 6 (You Do 6) |
+| Add two numbers (across a 100) | `G2_Add_two_numbers_across_a_100` | W09 | 2.NBT.B.7 | sampled | sampled |
+| Subtract two numbers (across a 100) | `G2_Subtract_two_numbers_across_a_100` | W09 | 2.NBT.B.7 | 7 (2.NBT.B.7; Exit ticket 2; numbers changed) | 7 (Exit ticket 2) |
 | Add up to four two-digit numbers | `G2_Add_up_to_four_two_digit_numbers` | W09 | 2.NBT.B.6 | 8 (2.NBT.B.6; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
+
+- WARN coverage: G2.NBT.2 Essential: 2.OA.B.2: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)
 
 ## G2.OA.1 Multiplication and Division A
 
@@ -2045,7 +2049,7 @@ Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 8 WARN.
 |---|---|---|---|---|---|---|
 | Standard pacing | 15 | 8 | 8 / 8 | 6 of 16 | W16 | 0 FAIL, 17 WARN |
 | Priority pacing | 14 | 8 | 8 / 8 | 6 of 16 | W16 | 0 FAIL, 16 WARN |
-| Essential pacing | 14 | 8 | 8 / 8 | 6 of 16 | W16 | 0 FAIL, 16 WARN |
+| Essential pacing | 12 | 8 | 8 / 8 | 6 of 16 | W16 | 0 FAIL, 14 WARN |
 
 ### Standard pacing
 
@@ -2061,7 +2065,7 @@ Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 8 WARN.
 | Subtract lengths | `G2_Subtract_lengths` | W14 | 2.MD.B.5 | 4 (2.MD.B.5; You Do 2; numbers changed) | 4 (You Do 2) |
 | Measure and estimate in inches and feet | `G2_Measure_estimate_inches_feet` | W15 | 2.MD.A.3 | sampled | sampled |
 | Compare units: inches, feet, yards and centimeters | `G2_Compare_units_inches_feet_yards_cm` | W15 | 2.MD.A.2, 2.MD.A.3 | 5 (2.MD.A.2, 2.MD.A.3; You Do 1; as in the lesson, no number to change) | 5 (You Do 4) |
-| Measure lengths of a set of objects to the nearest whole unit | `G2_Measure_set_of_objects_nearest_unit` | W15 | 2.MD.D.9 | 6 (2.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
+| Measure lengths of a set of objects to the nearest whole unit | `G2_Measure_set_of_objects_nearest_unit` | W15 | 2.MD.D.9 | 6 (2.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 | Record the measurement data in a table | `G2_Record_measurement_data_in_a_table` | W15 | 2.MD.D.9 | sampled | sampled |
 | Show measurement data on a line plot | `G2_Show_measurement_data_on_a_line_plot` | W16 | 2.MD.D.9 | 7 (2.MD.D.9; You Do 1; as in the lesson, no number to change) | 7 (You Do 2) |
 | Solve 'longer by' problems using bar models | `G2_Solve_longer_by_problems_bar_models` | W16 | 2.MD.B.5 | 8 (2.MD.B.5; Exit ticket 2; numbers changed) | 8 (Exit ticket 2) |
@@ -2080,7 +2084,7 @@ Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 8 WARN.
 | Subtract lengths | `G2_Subtract_lengths` | W13 | 2.MD.B.5 | 4 (2.MD.B.5; You Do 2; numbers changed) | 4 (You Do 2) |
 | Measure and estimate in inches and feet | `G2_Measure_estimate_inches_feet` | W13 | 2.MD.A.3 | sampled | sampled |
 | Compare units: inches, feet, yards and centimeters | `G2_Compare_units_inches_feet_yards_cm` | W14 | 2.MD.A.2, 2.MD.A.3 | 5 (2.MD.A.2, 2.MD.A.3; You Do 1; as in the lesson, no number to change) | 5 (You Do 4) |
-| Measure lengths of a set of objects to the nearest whole unit | `G2_Measure_set_of_objects_nearest_unit` | W14 | 2.MD.D.9 | 6 (2.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
+| Measure lengths of a set of objects to the nearest whole unit | `G2_Measure_set_of_objects_nearest_unit` | W14 | 2.MD.D.9 | 6 (2.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 | Record the measurement data in a table | `G2_Record_measurement_data_in_a_table` | W14 | 2.MD.D.9 | sampled | sampled |
 | Show measurement data on a line plot | `G2_Show_measurement_data_on_a_line_plot` | W14 | 2.MD.D.9 | 7 (2.MD.D.9; You Do 1; as in the lesson, no number to change) | 7 (You Do 2) |
 | Solve 'longer by' problems using bar models | `G2_Solve_longer_by_problems_bar_models` | W15 | 2.MD.B.5 | 8 (2.MD.B.5; Exit ticket 2; numbers changed) | 8 (Exit ticket 2) |
@@ -2090,16 +2094,14 @@ Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 8 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Measure in meters and centimeters | `G2_Measure_in_metres_and_centimetres` | W09 | 2.MD.A.1, 2.MD.A.2, 4.MD.A.1 | sampled | sampled |
 | Add and subtract within 100 on a number line (jumps of tens and ones) | `G2_Add_and_subtract_on_a_number_line` | W10 | 2.MD.B.6, 2.NBT.B.5 | 1 (2.MD.B.6, 2.NBT.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2) |
-| Measure in millimeters | `G2_Measure_in_millimetres` | W11 | 2.MD.A.1 | sampled | sampled |
-| Measure in centimeters and millimeters | `G2_Measure_in_centimetres_and_millimetres` | W11 | 2.MD.A.1, 2.MD.A.2, 4.MD.A.1 | sampled | sampled |
+| Measure in meters and centimeters | `G2_Measure_in_metres_and_centimetres` | W11 | 2.MD.A.1, 2.MD.A.2, 4.MD.A.1 | sampled | sampled |
 | Compare lengths | `G2_Compare_lengths` | W12 | 2.MD.A.4 | 2 (2.MD.A.4; You Do 6; as in the lesson, no number to change) | 2 (You Do 6) |
 | Add lengths | `G2_Add_lengths` | W12 | 2.MD.B.5 | 3 (2.MD.B.5; You Do 2; numbers changed) | 3 (You Do 2) |
 | Measure and estimate in inches and feet | `G2_Measure_estimate_inches_feet` | W13 | 2.MD.A.3 | sampled | sampled |
 | Subtract lengths | `G2_Subtract_lengths` | W13 | 2.MD.B.5 | 4 (2.MD.B.5; You Do 2; numbers changed) | 4 (You Do 2) |
 | Compare units: inches, feet, yards and centimeters | `G2_Compare_units_inches_feet_yards_cm` | W13 | 2.MD.A.2, 2.MD.A.3 | 5 (2.MD.A.2, 2.MD.A.3; You Do 1; as in the lesson, no number to change) | 5 (You Do 4) |
-| Measure lengths of a set of objects to the nearest whole unit | `G2_Measure_set_of_objects_nearest_unit` | W14 | 2.MD.D.9 | 6 (2.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
+| Measure lengths of a set of objects to the nearest whole unit | `G2_Measure_set_of_objects_nearest_unit` | W14 | 2.MD.D.9 | 6 (2.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 | Record the measurement data in a table | `G2_Record_measurement_data_in_a_table` | W14 | 2.MD.D.9 | sampled | sampled |
 | Show measurement data on a line plot | `G2_Show_measurement_data_on_a_line_plot` | W15 | 2.MD.D.9 | 7 (2.MD.D.9; You Do 1; as in the lesson, no number to change) | 7 (You Do 2) |
 | Solve 'longer by' problems using bar models | `G2_Solve_longer_by_problems_bar_models` | W15 | 2.MD.B.5 | 8 (2.MD.B.5; Exit ticket 2; numbers changed) | 8 (Exit ticket 2) |
@@ -2157,7 +2159,7 @@ Pre Part 1 (all pacings): grades PK, K, G1; 3 questions; thin; gate 0 FAIL, 3 WA
 |---|---|---|---|---|---|---|
 | Standard pacing | 7 | 7 | 7 / 7 | 6 of 14 | W20 | 0 FAIL, 8 WARN |
 | Priority pacing | 5 | 5 | 5 / 5 | 8 of 10 | W20 | 0 FAIL, 4 WARN |
-| Essential pacing | 5 | 5 | 5 / 5 | 8 of 10 | W22 | 0 FAIL, 4 WARN |
+| Essential pacing | 4 | 4 | 8 / 8 | 10 of 16 | W21 | 0 FAIL, 6 WARN |
 
 ### Standard pacing
 
@@ -2185,11 +2187,10 @@ Pre Part 1 (all pacings): grades PK, K, G1; 3 questions; thin; gate 0 FAIL, 3 WA
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Tell the time to 5 minutes | `G2_Tell_the_time_to_5_minutes` | W20 | 2.MD.C.7 | 1 (2.MD.C.7; Exit ticket 2; numbers changed) | 1 (Exit ticket 2); 5 (Exit ticket 2) |
-| Read time on a digital clock | `G2_Read_time_on_a_digital_clock` | W21 | 2.MD.C.7 | 2 (2.MD.C.7; Exit ticket 1; numbers changed); 5 (2.MD.C.7; You Do 2; numbers changed) | 2 (Exit ticket 1) |
-| Use am and pm | `G2_Use_am_and_pm` | W21 | 2.MD.C.7 | 3 (2.MD.C.7; You Do 6; numbers changed) | 3 (You Do 6) |
-| Years, months and days | `G2_Years_months_and_days` | W21 | 2.MD.C.7 | 4 (2.MD.C.7; You Do 5; as in the lesson, no number to change) | 4 (You Do 1) |
-| Minutes and seconds | `G2_Minutes_and_seconds` | W22 | 2.MD.C.7 | sampled | sampled |
+| Tell the time to 5 minutes | `G2_Tell_the_time_to_5_minutes` | W20 | 2.MD.C.7 | 1 (2.MD.C.7; Exit ticket 2; numbers changed); 2 (2.MD.C.7; You Do 1; numbers changed) | 1 (Exit ticket 2); 2 (You Do 1) |
+| Read time on a digital clock | `G2_Read_time_on_a_digital_clock` | W21 | 2.MD.C.7 | 3 (2.MD.C.7; Exit ticket 1; numbers changed); 4 (2.MD.C.7; You Do 2; numbers changed) | 3 (Exit ticket 1); 4 (You Do 2) |
+| Use am and pm | `G2_Use_am_and_pm` | W21 | 2.MD.C.7 | 5 (2.MD.C.7; You Do 6; numbers changed); 6 (2.MD.C.7; You Do 2; as in the lesson, no number to change, choices in a new order) | 5 (You Do 6); 6 (You Do 3) |
+| Years, months and days | `G2_Years_months_and_days` | W21 | 2.MD.C.7 | 7 (2.MD.C.7; You Do 5; as in the lesson, no number to change); 8 (2.MD.C.7; You Do 1; as in the lesson, no number to change) | 7 (You Do 2); 8 (You Do 4) |
 
 ## G2.MD.5 Statistics
 
@@ -2204,7 +2205,7 @@ Pre Part 1 (all pacings): grades PK, K, G1; 6 questions; gate 0 FAIL, 4 WARN.
 |---|---|---|---|---|---|---|
 | Standard pacing | 4 | 4 | 7 / 7 | 4 of 14 | W23 | 0 FAIL, 12 WARN |
 | Priority pacing | 2 | 2 | 4 / 4 | 0 of 8 | W23 | 0 FAIL, 8 WARN |
-| Essential pacing | 1 | 1 | 3 / 3 | 0 of 6 | W23 | 0 FAIL, 6 WARN |
+| Essential pacing | 2 | 2 | 4 / 4 | 0 of 8 | W23 | 0 FAIL, 8 WARN |
 
 ### Standard pacing
 
@@ -2229,7 +2230,8 @@ Pre Part 1 (all pacings): grades PK, K, G1; 6 questions; gate 0 FAIL, 4 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Interpret bar charts | `G2_Interpret_bar_charts` | W23 | 2.MD.D.10 | 1 (2.MD.D.10; You Do 2; as in the lesson, no number to change); 2 (2.MD.D.10; You Do 1; as in the lesson, no number to change); 3 (2.MD.D.10; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3); 3 (You Do 3) |
+| Interpret bar charts | `G2_Interpret_bar_charts` | W23 | 2.MD.D.10 | 1 (2.MD.D.10; Exit ticket 2; as in the lesson, no number to change); 2 (2.MD.D.10; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Draw bar charts | `G2_Draw_bar_charts` | W23 | 2.MD.D.10 | 3 (2.MD.D.10; Exit ticket 2; as in the lesson, no number to change); 4 (2.MD.D.10; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
 
 ## G2.G.1 Fractions A
 
@@ -2264,7 +2266,7 @@ Pre Part 1 (all pacings): grades PK, K, G1; 6 questions; gate 0 FAIL, 6 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Partition a rectangle into rows and columns of squares | `G2_Partition_rectangle_rows_columns_squares` | W23 | 2.G.A.2 | 1 (2.G.A.2; You Do 1; as in the lesson, no number to change); 2 (2.G.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (Exit ticket 1) |
+| Partition a rectangle into rows and columns of squares | `G2_Partition_rectangle_rows_columns_squares` | W24 | 2.G.A.2 | 1 (2.G.A.2; You Do 1; as in the lesson, no number to change); 2 (2.G.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (Exit ticket 1) |
 | Understand the whole | `G2_Understand_the_whole` | W25 | 2.G.A.3, 3.NF.A.1 | 3 (2.G.A.3; Exit ticket 1; as in the lesson, no number to change); 4 (2.G.A.3; Exit ticket 2; as in the lesson, no number to change, choices in a new order) | 3 (You Do 1); 4 (You Do 2) |
 
 ## G2.G.2 Shape
@@ -2934,8 +2936,8 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 6 questions; gate 0 FAIL, 2 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 7 | 7 | 7 / 7 | 6 of 14 | W07 | 0 FAIL, 9 WARN |
-| Priority pacing | 7 | 7 | 7 / 7 | 6 of 14 | W07 | 0 FAIL, 9 WARN |
+| Standard pacing | 7 | 7 | 7 / 7 | 8 of 14 | W07 | 0 FAIL, 7 WARN |
+| Priority pacing | 7 | 7 | 7 / 7 | 8 of 14 | W07 | 0 FAIL, 7 WARN |
 | Essential pacing | 3 | 3 | 6 / 6 | 0 of 12 | W07 | 0 FAIL, 13 WARN |
 
 ### Standard pacing
@@ -2945,7 +2947,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 6 questions; gate 0 FAIL, 2 WARN.
 | Mental strategies | `G4_Mental_strategies` | W05 | 4.NBT.B.4, 3.NBT.A.2 | 1 (4.NBT.B.4; You Do 1; numbers changed) | 1 (You Do 1) |
 | Add whole numbers with more than four digits | `G4_Add_whole_numbers_more_than_four_digits` | W05 | 4.NBT.B.4 | 2 (4.NBT.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Subtract whole numbers with more than four digits | `G4_Subtract_whole_numbers_more_than_four_digits` | W06 | 4.NBT.B.4 | 3 (4.NBT.B.4; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
-| Round to check answers | `G4_Round_to_check_answers` | W06 | 4.NBT.A.3, 4.NBT.B.4 | 4 (4.NBT.A.3, 4.NBT.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
+| Round to check answers | `G4_Round_to_check_answers` | W06 | 4.NBT.A.3, 4.NBT.B.4 | 4 (4.NBT.A.3, 4.NBT.B.4; You Do 5; numbers changed) | 4 (You Do 5) |
 | Inverse operations (addition and subtraction) | `G4_Inverse_operations_add_sub` | W06 | 4.NBT.B.4 | 5 (4.NBT.B.4; You Do 2; numbers changed) | 5 (You Do 2) |
 | Multi-step addition and subtraction problems | `G4_Multi_step_addition_and_subtraction_problems` | W06 | 4.NBT.B.4, 4.OA.A.3 | 6 (4.NBT.B.4, 4.OA.A.3; You Do 3; as in the lesson, no number to change) | 6 (You Do 1) |
 | Compare calculations | `G4_Compare_calculations` | W07 | 4.NBT.B.4 | 7 (4.NBT.B.4; Exit ticket 1; numbers changed) | 7 (Exit ticket 1) |
@@ -2957,7 +2959,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 6 questions; gate 0 FAIL, 2 WARN.
 | Mental strategies | `G4_Mental_strategies` | W06 | 4.NBT.B.4, 3.NBT.A.2 | 1 (4.NBT.B.4; You Do 1; numbers changed) | 1 (You Do 1) |
 | Add whole numbers with more than four digits | `G4_Add_whole_numbers_more_than_four_digits` | W06 | 4.NBT.B.4 | 2 (4.NBT.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Subtract whole numbers with more than four digits | `G4_Subtract_whole_numbers_more_than_four_digits` | W06 | 4.NBT.B.4 | 3 (4.NBT.B.4; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
-| Round to check answers | `G4_Round_to_check_answers` | W07 | 4.NBT.A.3, 4.NBT.B.4 | 4 (4.NBT.A.3, 4.NBT.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
+| Round to check answers | `G4_Round_to_check_answers` | W07 | 4.NBT.A.3, 4.NBT.B.4 | 4 (4.NBT.A.3, 4.NBT.B.4; You Do 5; numbers changed) | 4 (You Do 5) |
 | Inverse operations (addition and subtraction) | `G4_Inverse_operations_add_sub` | W07 | 4.NBT.B.4 | 5 (4.NBT.B.4; You Do 2; numbers changed) | 5 (You Do 2) |
 | Multi-step addition and subtraction problems | `G4_Multi_step_addition_and_subtraction_problems` | W07 | 4.NBT.B.4, 4.OA.A.3 | 6 (4.NBT.B.4, 4.OA.A.3; You Do 3; as in the lesson, no number to change) | 6 (You Do 1) |
 | Compare calculations | `G4_Compare_calculations` | W07 | 4.NBT.B.4 | 7 (4.NBT.B.4; Exit ticket 1; numbers changed) | 7 (Exit ticket 1) |
