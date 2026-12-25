@@ -8806,10 +8806,470 @@
       }
      ],
      "topic": "Quadrilaterals"
+    },
+    "w36": {
+     "name": "Week 1 quiz",
+     "week": 36,
+     "unit_week": 1,
+     "block": "Enrichment lessons",
+     "subtitle": "Fractions",
+     "paper": "quiz-g3-priority/w36.pdf",
+     "key": "quiz-g3-priority/w36-key.pdf",
+     "html": "quiz-g3-priority/w36.html",
+     "key_html": "quiz-g3-priority/w36-key.html",
+     "pages": 2,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-fractions-on-a-number-line",
+       "id": "G3_Fractions_on_a_number_line",
+       "title": "Fractions on a number line"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W36",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W36",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W36",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W36 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W36 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W36 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 4
+     },
+     "items": [
+      {
+       "id": "quiz-g3-priority-w36-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.2"
+       ],
+       "prompt": "How many marks do you draw between 0 and 1?",
+       "form_prompt": "How many marks do you draw between 0 and 1? 8 equal intervals: (a) ___ marks 10 equal intervals: (b) ___ marks Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 9",
+       "accept": [
+        "7; 9",
+        "7, 9"
+       ],
+       "paper_answer": "7 marks and 9 marks",
+       "answer_full": "7 marks and 9 marks",
+       "points": 1,
+       "help": "How many marks do you draw between 0 and 1?",
+       "read_aloud": "How many marks do you draw between 0 and 1?",
+       "model_boxes": false,
+       "answer_line": "8 equal intervals: ___ marks 10 equal intervals: ___ marks",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Fractions_on_a_number_line",
+        "title": "Fractions on a number line",
+        "url": "/lessons/g3-fractions-on-a-number-line/",
+        "slug": "g3-fractions-on-a-number-line",
+        "week": "W36",
+        "problem": "You Do 5",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-priority-w36-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 32,
+        "gap": 4,
+        "lesson": "G3_Quadrilaterals"
+       },
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
+       "form_prompt": "Luay says: “It has 4 equal sides, so it is a square.” True or False? (a) ___ Explain. It is a (b) ___. It has no right angles. Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "False; rhombus",
+       "accept": [
+        "False; rhombus",
+        "false; rhombus",
+        "F; rhombus",
+        "False; parallelogram",
+        "false; parallelogram",
+        "False, rhombus",
+        "false, rhombus",
+        "F, rhombus",
+        "False, parallelogram",
+        "false, parallelogram"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. It is a rhombus.",
+       "points": 1,
+       "help": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
+       "read_aloud": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
+       "model_boxes": false,
+       "answer_line": "True False It is a ___ . It has no right angles.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-priority/w36.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G3_Quadrilaterals",
+        "title": "Quadrilaterals",
+        "url": "/lessons/g3-quadrilaterals/",
+        "slug": "g3-quadrilaterals",
+        "week": "W32",
+        "problem": "You Do 6",
+        "helper": "qshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-priority-w36-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 31,
+        "gap": 5,
+        "lesson": "G3_Partition_shapes_into_equal_areas"
+       },
+       "ccss": [
+        "3.G.A.2"
+       ],
+       "prompt": "Rashid says, “This shape is split into thirds because it has 3 parts.” Is Rashid right?",
+       "form_prompt": "Rashid says, “This shape is split into thirds because it has 3 parts.” Is Rashid right?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "No",
+        "Yes"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. The parts have 2, 2 and 4 squares. They are not equal.",
+       "points": 1,
+       "help": "Rashid says, “This shape is split into thirds because it has 3 parts.” Is Rashid right? Is it No or Yes?",
+       "read_aloud": "Rashid says, “This shape is split into thirds because it has 3 parts.” Is Rashid right? Is it No or Yes?",
+       "model_boxes": false,
+       "answer_line": "No Yes",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-priority/w36.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G3_Partition_shapes_into_equal_areas",
+        "title": "Partition shapes into equal areas",
+        "url": "/lessons/g3-partition-shapes-into-equal-areas/",
+        "slug": "g3-partition-shapes-into-equal-areas",
+        "week": "W31",
+        "problem": "You Do 6",
+        "helper": "G"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Fractions on a number line"
+    },
+    "w38": {
+     "name": "Week 2 quiz",
+     "week": 38,
+     "unit_week": 2,
+     "block": "Enrichment lessons",
+     "subtitle": "Measurement",
+     "paper": "quiz-g3-priority/w38.pdf",
+     "key": "quiz-g3-priority/w38-key.pdf",
+     "html": "quiz-g3-priority/w38.html",
+     "key_html": "quiz-g3-priority/w38-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-find-missing-lengths-in-rectilinear-shapes",
+       "id": "G3_Find_missing_lengths_in_rectilinear_shapes",
+       "title": "Find missing lengths in rectilinear shapes"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W38",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W38",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W38",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W38 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W38 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W38 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-g3-priority-w38-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "Find the missing side.",
+       "form_prompt": "Find the missing side. ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2 cm",
+       "answer_full": "2 cm (6 − 4)",
+       "points": 1,
+       "help": "Find the missing side. How many cm?",
+       "read_aloud": "Find the missing side. How many cm?",
+       "model_boxes": false,
+       "answer_line": "___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-priority/w38.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G3_Find_missing_lengths_in_rectilinear_shapes",
+        "title": "Find missing lengths in rectilinear shapes",
+        "url": "/lessons/g3-find-missing-lengths-in-rectilinear-shapes/",
+        "slug": "g3-find-missing-lengths-in-rectilinear-shapes",
+        "week": "W38",
+        "problem": "Exit ticket 1",
+        "helper": "lsh"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-priority-w38-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 36,
+        "gap": 2,
+        "lesson": "G3_Fractions_on_a_number_line"
+       },
+       "ccss": [
+        "3.NF.A.2"
+       ],
+       "prompt": "How many marks do you draw between 0 and 1?",
+       "form_prompt": "How many marks do you draw between 0 and 1? 8 equal intervals: (a) ___ marks 10 equal intervals: (b) ___ marks Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 9",
+       "accept": [
+        "7; 9",
+        "7, 9"
+       ],
+       "paper_answer": "7 marks and 9 marks",
+       "answer_full": "7 marks and 9 marks",
+       "points": 1,
+       "help": "How many marks do you draw between 0 and 1?",
+       "read_aloud": "How many marks do you draw between 0 and 1?",
+       "model_boxes": false,
+       "answer_line": "8 equal intervals: ___ marks 10 equal intervals: ___ marks",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Fractions_on_a_number_line",
+        "title": "Fractions on a number line",
+        "url": "/lessons/g3-fractions-on-a-number-line/",
+        "slug": "g3-fractions-on-a-number-line",
+        "week": "W36",
+        "problem": "You Do 5",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-priority-w38-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 32,
+        "gap": 6,
+        "lesson": "G3_Quadrilaterals"
+       },
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Write 2 attributes of this shape.",
+       "form_prompt": "Write 2 attributes of this shape. It has (a) ___ sides. It has (b) ___ pair of parallel sides. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 1",
+       "accept": [
+        "4; 1",
+        "4, 1"
+       ],
+       "paper_answer": "4 sides; 1 pair of parallel sides",
+       "answer_full": "4 sides; 1 pair of parallel sides",
+       "points": 1,
+       "help": "Write 2 attributes of this shape.",
+       "read_aloud": "Write 2 attributes of this shape.",
+       "model_boxes": false,
+       "answer_line": "It has ___ sides. It has ___ pair of parallel sides.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-priority/w38.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G3_Quadrilaterals",
+        "title": "Quadrilaterals",
+        "url": "/lessons/g3-quadrilaterals/",
+        "slug": "g3-quadrilaterals",
+        "week": "W32",
+        "problem": "You Do 5",
+        "helper": "qshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Missing side lengths"
     }
    }
   }
  },
  "pacing": "priority",
- "left_out": []
+ "left_out": [
+  {
+   "lesson": "g3-calculate-with-money-us-dollars-cents",
+   "week": 13,
+   "why": "no lesson def or not published"
+  }
+ ]
 }

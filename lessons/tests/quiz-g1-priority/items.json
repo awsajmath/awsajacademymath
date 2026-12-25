@@ -6546,17 +6546,9 @@
      "key_html": "quiz-g1-priority/w23-key.html",
      "pages": 2,
      "minutes": 6,
-     "merged_weeks": [
-      33
-     ],
+     "merged_weeks": [],
      "sampled_out": [],
-     "left_out": [
-      {
-       "slug": "g1-doubling-and-halving",
-       "title": "Doubling and halving",
-       "why": "Its CCSS code (2.OA.C.3, 3.OA.A.1) is above Grade 1, so a quiz question would be off grade."
-      }
-     ],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-missing-number-problems",
@@ -6567,11 +6559,6 @@
        "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
        "id": "G1_Word_problems_within_20_bar_models",
        "title": "Solve one-step word problems within 20 using bar models"
-      },
-      {
-       "slug": "g1-doubling-and-halving",
-       "id": "G1_Doubling_and_halving",
-       "title": "Doubling and halving"
       }
      ],
      "gate": {
@@ -6809,10 +6796,704 @@
       }
      ],
      "topic": "Missing numbers; word problems to 20"
+    },
+    "w32": {
+     "name": "Week 1 quiz",
+     "week": 32,
+     "unit_week": 1,
+     "block": "Enrichment lessons",
+     "subtitle": "Counting and place value · Multiplication and division",
+     "paper": "quiz-g1-priority/w32.pdf",
+     "key": "quiz-g1-priority/w32-key.pdf",
+     "html": "quiz-g1-priority/w32.html",
+     "key_html": "quiz-g1-priority/w32-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [
+      33,
+      35
+     ],
+     "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "g1-doubling-and-halving",
+       "title": "Doubling and halving",
+       "why": "Its CCSS code (2.OA.C.3, 3.OA.A.1) is above Grade 1, so a quiz question would be off grade."
+      },
+      {
+       "slug": "g1-find-the-whole",
+       "title": "Find the whole",
+       "why": "None of its lesson problems works as a written quiz question."
+      }
+     ],
+     "lessons": [
+      {
+       "slug": "g1-count-in-3s",
+       "id": "G1_Count_in_3s",
+       "title": "Count in 3s"
+      },
+      {
+       "slug": "g1-doubling-and-halving",
+       "id": "G1_Doubling_and_halving",
+       "title": "Doubling and halving"
+      },
+      {
+       "slug": "g1-find-the-whole",
+       "id": "G1_Find_the_whole",
+       "title": "Find the whole"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 5,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W32",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W32",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W32",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W32 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W32 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-g1-priority-w32-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Circle the numbers you say when you count in 3s from 0.",
+       "form_prompt": "Circle the numbers you say when you count in 3s from 0. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3, 6, 9, 12, 15 (0 is right too)",
+       "answer_full": "3, 6, 9, 12, 15 (0 is right too)",
+       "points": 1,
+       "help": "Circle the numbers you say when you count in 3s from 0.",
+       "read_aloud": "Circle the numbers you say when you count in 3s from 0.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-priority/w32.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G1_Count_in_3s",
+        "title": "Count in 3s",
+        "url": "/lessons/g1-count-in-3s/",
+        "slug": "g1-count-in-3s",
+        "week": "W32",
+        "problem": "You Do 5",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-priority-w32-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 23,
+        "gap": 9,
+        "lesson": "G1_Missing_number_problems"
+       },
+       "ccss": [
+        "1.OA.D.8"
+       ],
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 17 − ___ = 10 + 2",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Find the missing number. What number is missing in 17 minus box equals 10 plus 2?",
+       "read_aloud": "Find the missing number. What number is missing in 17 minus box equals 10 plus 2?",
+       "model_boxes": false,
+       "answer_line": "17 − ___ = 10 + 2",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G1_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/g1-missing-number-problems/",
+        "slug": "g1-missing-number-problems",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-priority-w32-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 23,
+        "gap": 9,
+        "lesson": "G1_Word_problems_within_20_bar_models"
+       },
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "prompt": "Write the numbers in the bar model. There are 6 red cars and 9 blue cars. Find how many cars in all.",
+       "form_prompt": "Write the numbers in the bar model. There are 6 red cars and 9 blue cars. Find how many cars in all. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "whole ?, parts 6 and 9",
+       "answer_full": "whole ?, parts 6 and 9 · 6 + 9 = 15 cars",
+       "points": 1,
+       "help": "Write the numbers in the bar model. There are 6 red cars and 9 blue cars. Find how many cars in all.",
+       "read_aloud": "Write the numbers in the bar model. There are 6 red cars and 9 blue cars. Find how many cars in all.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-priority/w32.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+        "week": "W23",
+        "problem": "You Do 6",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "7": "6",
+        "8": "9"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Count in 3s"
+    },
+    "w36": {
+     "name": "Week 2 quiz",
+     "week": 36,
+     "unit_week": 2,
+     "block": "Enrichment lessons",
+     "subtitle": "Fractions",
+     "paper": "quiz-g1-priority/w36.pdf",
+     "key": "quiz-g1-priority/w36-key.pdf",
+     "html": "quiz-g1-priority/w36.html",
+     "key_html": "quiz-g1-priority/w36-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g1-recognise-three-quarters",
+       "id": "G1_Recognise_three_quarters",
+       "title": "Recognize three quarters"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W36",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W36",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W36",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W36 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W36 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W36 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-g1-priority-w36-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "prompt": "Color three quarters of the square.",
+       "form_prompt": "Color three quarters of the square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "any 3 of the 4 parts colored",
+       "answer_full": "any 3 of the 4 parts colored",
+       "points": 1,
+       "help": "Color three quarters of the square.",
+       "read_aloud": "Color three quarters of the square.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-priority/w36.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G1_Recognise_three_quarters",
+        "title": "Recognize three quarters",
+        "url": "/lessons/g1-recognise-three-quarters/",
+        "slug": "g1-recognise-three-quarters",
+        "week": "W36",
+        "problem": "You Do 2",
+        "helper": "W"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-priority-w36-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 32,
+        "gap": 4,
+        "lesson": "G1_Count_in_3s"
+       },
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Count back in 3s from 90.",
+       "form_prompt": "Count back in 3s from 90. 90, (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "87; 84; 81",
+       "accept": [
+        "87; 84; 81",
+        "87, 84, 81"
+       ],
+       "paper_answer": "87, 84, 81",
+       "answer_full": "87, 84, 81",
+       "points": 1,
+       "help": "Count back in 3s from 90. What numbers are missing in the number sentence?",
+       "read_aloud": "Count back in 3s from 90. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "90, ___ , ___ , ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G1_Count_in_3s",
+        "title": "Count in 3s",
+        "url": "/lessons/g1-count-in-3s/",
+        "slug": "g1-count-in-3s",
+        "week": "W32",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-priority-w36-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 23,
+        "gap": 13,
+        "lesson": "G1_Missing_number_problems"
+       },
+       "ccss": [
+        "1.OA.D.8"
+       ],
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 17 − ___ = 10 + 2",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Find the missing number. What number is missing in 17 minus box equals 10 plus 2?",
+       "read_aloud": "Find the missing number. What number is missing in 17 minus box equals 10 plus 2?",
+       "model_boxes": false,
+       "answer_line": "17 − ___ = 10 + 2",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G1_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/g1-missing-number-problems/",
+        "slug": "g1-missing-number-problems",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Three quarters"
+    },
+    "w38": {
+     "name": "Week 3 quiz",
+     "week": 38,
+     "unit_week": 3,
+     "block": "Enrichment lessons",
+     "subtitle": "Counting and place value",
+     "paper": "quiz-g1-priority/w38.pdf",
+     "key": "quiz-g1-priority/w38-key.pdf",
+     "html": "quiz-g1-priority/w38.html",
+     "key_html": "quiz-g1-priority/w38-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g1-compare-objects",
+       "id": "G1_Compare_objects",
+       "title": "Compare objects"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 5,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W38",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W38",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W38",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W38 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W38 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-g1-priority-w38-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.3"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 10 ___ 8",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": "10 > 8",
+       "answer_full": "10 > 8",
+       "points": 1,
+       "help": "Write <, > or =. Which sign goes between 10 and 8: greater than, less than or equal to?",
+       "read_aloud": "Write <, > or =. Which sign goes between 10 and 8: greater than, less than or equal to?",
+       "model_boxes": false,
+       "answer_line": "10 ___ 8",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-priority/w38.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G1_Compare_objects",
+        "title": "Compare objects",
+        "url": "/lessons/g1-compare-objects/",
+        "slug": "g1-compare-objects",
+        "week": "W38",
+        "problem": "You Do 1",
+        "helper": "row_lab"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "7": "8"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-priority-w38-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 36,
+        "gap": 2,
+        "lesson": "G1_Recognise_three_quarters"
+       },
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "prompt": "How much is shaded? Circle it.",
+       "form_prompt": "How much is shaded? Circle it.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) one quarter",
+        "b) two quarters",
+        "c) three quarters",
+        "d) one whole"
+       ],
+       "answer": "d) one whole",
+       "accept": [
+        "d) one whole",
+        "d",
+        "one whole"
+       ],
+       "paper_answer": "d) one whole",
+       "answer_full": "d) one whole",
+       "points": 1,
+       "help": "How much is shaded? Circle it.",
+       "read_aloud": "How much is shaded? Circle it.",
+       "model_boxes": false,
+       "answer_line": "a) one quarter b) two quarters c) three quarters d) one whole",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-priority/w38.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G1_Recognise_three_quarters",
+        "title": "Recognize three quarters",
+        "url": "/lessons/g1-recognise-three-quarters/",
+        "slug": "g1-recognise-three-quarters",
+        "week": "W36",
+        "problem": "You Do 3",
+        "helper": "bar4"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-priority-w38-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 32,
+        "gap": 6,
+        "lesson": "G1_Count_in_3s"
+       },
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Count in 3s. Fill in the missing numbers.",
+       "form_prompt": "Count in 3s. Fill in the missing numbers. Type the 4 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 9; 15; 18",
+       "accept": [
+        "6; 9; 15; 18",
+        "6, 9, 15, 18"
+       ],
+       "paper_answer": "6, 9, 15, 18",
+       "answer_full": "6, 9, 15, 18",
+       "points": 1,
+       "help": "Count in 3s. Fill in the missing numbers.",
+       "read_aloud": "Count in 3s. Fill in the missing numbers.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-priority/w38.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G1_Count_in_3s",
+        "title": "Count in 3s",
+        "url": "/lessons/g1-count-in-3s/",
+        "slug": "g1-count-in-3s",
+        "week": "W32",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Compare objects"
     }
    }
   }
  },
  "pacing": "priority",
- "left_out": []
+ "left_out": [
+  {
+   "lesson": "g1-partition-numbers-to-100",
+   "week": 2,
+   "why": "no lesson def or not published"
+  },
+  {
+   "lesson": "g1-flexibly-partition-numbers-to-100",
+   "week": 3,
+   "why": "no lesson def or not published"
+  }
+ ]
 }
