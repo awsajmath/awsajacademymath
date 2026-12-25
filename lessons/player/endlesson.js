@@ -131,6 +131,7 @@
     place();
   }
   function open(isEarly) {
+    if (window.AwsajCatch && window.AwsajCatch.on && window.AwsajCatch.finish) return window.AwsajCatch.finish();   // the Catch-up lesson has its own card
     early = !!isEarly;
     if (!card) {
       card = document.createElement('div'); card.id = 'flEnd'; card.className = 'fl-end ap-ui';

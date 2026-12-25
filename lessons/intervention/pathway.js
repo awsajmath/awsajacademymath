@@ -334,6 +334,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const sname = id => (pw.strands.find(q => q.id === id) || {}).name || id;
     const links = (lab, l) => (l && l.length ? `<small class="pwl-bo">${lab} ${l.map(x => `<a href="${esc(href(x))}">${esc(x.title)}${x.strand !== s.id ? ` (${esc(sname(x.strand))})` : ''}</a>`).join(', ')}</small>` : '');
     const full = store.get('awsajPathway:view', 'crit') === 'full';
+    // the Catch-up path (catchup.js; Tim, 25 Dec): a third view, when its data is here
+    const nCU = ctx.cu ? window.AwsajCatchup.count(ctx.cu, s.id) : 0, cuOn = !!nCU && store.get('awsajPathway:view', 'crit') === 'catch';
     const isC = st => !!st.short;       // on the Short path (short_path.json, put in pathways.json by install_short_path.py)
     // a grade's lessons in chain order ({st: its step, id: the lesson}); crit: the Critical path view's lessons only
     const lessonsOf = (r, crit) => { const out = []; r.steps.forEach(st => { if (crit && !isC(st)) return; (st.lessons.length ? st.lessons : [st.step]).forEach(id => out.push({ st, id })); }); return out; };
@@ -574,7 +576,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     // re-audit 20 Dec (R07): the grades this strand's ladder really covers (from its rungs), e.g. "PK4 to Grade 4", "K to Grade 5"
     const spanNm = g => (g === 'PK' ? 'PK4' : g === 'K' ? 'K' : GNAME[g] || g), rg = (s.rungs || []).map(r => r.grade).filter(Boolean);
     const span = rg.length ? (rg.length === 1 ? spanNm(rg[0]) : spanNm(rg[0]) + ' to ' + spanNm(rg[rg.length - 1])) : 'PK4 to Grade 5';
-    const views = `<div class="pw-views" role="group" aria-label="Which lessons"><button type="button" data-view="crit" aria-pressed="${!full}"><b>Short path</b><span>${plural(nLP, 'key lesson')}</span></button><button type="button" data-view="full" aria-pressed="${full}"><b>Full path</b><span>all ${plural(nLA, 'lesson')}</span></button></div>`;
+    const views = `<div class="pw-views" role="group" aria-label="Which lessons">${nCU ? `<button type="button" data-view="catch" aria-pressed="${cuOn}"><b>Catch-up path</b><span>${plural(nCU, 'short lesson')}</span></button>` : ''}<button type="button" data-view="crit" aria-pressed="${!full && !cuOn}"><b>Short path</b><span>${plural(nLP, 'key lesson')}</span></button><button type="button" data-view="full" aria-pressed="${full}"><b>Full path</b><span>all ${plural(nLA, 'lesson')}</span></button></div>`;
     const poster = `<header class="pwp" data-pw-poster="${esc(s.id)}" style="--sc:${COLP[0]};--sc-ink:${COLP[1]}"><div class="pwp-l">` +
       `<div class="pwp-k mono" data-pw-span>Intervention pathway · ${esc(span)}</div><h2 class="pwp-t" data-strand-name="${esc(s.id)}"><b>${esc(nm[0])}</b>${nm.length > 1 ? `<i>${esc(nm.slice(1).join(' ').toLowerCase())}.</i>` : ''}</h2>` +
       (s.about ? `<p class="pwp-ab">${esc(US(s.about))}</p>` : '') +
@@ -582,10 +584,10 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       `<div class="pwp-r" data-pw-count="${esc(s.id)}" aria-live="polite"><div class="pwp-ck mono"><span>Countdown</span></div><p class="pwp-wait">Counting the school days…</p></div></header>`;
     const how = `<section class="pwp-howp" id="pw-when" data-pw-how-panel hidden><div class="pwl-hb"><span class="pwl-n">?</span><span class="pwl-hbt"><b>How this works</b></span><button type="button" class="pwp-x" data-pw-how aria-label="Close How this works">×</button></div><div class="pwp-hows">` +
       `<div><h3>One chart, three rows</h3><p>Give the <b>strand assessment</b> once, Form A or Form B: it shows where to start. Then <b>1</b> tap that grade, <b>2</b> tap a unit, and <b>3</b> teach its lessons. The number of a lesson is its place in the grade; <b>All lessons</b> shows them in that order. The step check Before is for the first day and After A for the last day of each grade.</p><p><b>When to stop:</b> when the grade level group finishes its domain. Then give both tests: the strand retest (Form B) and the grade level domain assessment. If every group is on the Intervention pathway, stop when the pathway's schedule for this strand ends.</p>` +
-      `<p>The Short path has the key lessons only. The Full path has every lesson. A weekly quiz on each review day can help you catch gaps early.</p></div>` +
+      `<p>The Short path has the key lessons only. The Full path has every lesson.${nCU ? ' The Catch-up path has only the most important lessons, about 15 minutes each: if the group does not pass the 2 question check, open the full lesson.' : ''} A weekly quiz on each review day can help you catch gaps early.</p></div>` +
       `<div><h3>The countdown</h3><p>The black block counts the school days left before the stop. <b>Pacing with</b> chooses what sets the stop: a grade's calendar (it is generally best to follow the grade the group's class follows), the pathway itself (the 8 strands in order through the 38 school weeks, each in its own weeks by its key lessons), or your own dates. It is saved on this device.</p></div>` +
       (A && A.WHEN ? `<div><h3>When to give the assessments</h3><p><b>Intervention pathway</b> (this page): ${A.WHEN.intervention.map(esc).join(' ')}</p><p><b>Grade level pathway</b>: ${A.WHEN.grade.map(esc).join(' ')}</p></div>` : '') + `</div></section>`;
-    return poster + how + `<div class="pc pw-ladder" style="--sh:${COLP[0]}">${before}<div class="pc-bar"><h2>The strand, in order</h2><span>Tap a grade, then a unit.</span></div><div class="pc-one">${grades}${s.rungs.map(card).join('')}</div>${after}${ruleLine()}</div>` + map;
+    return poster + how + `<div class="pc pw-ladder" style="--sh:${COLP[0]}">${before}<div class="cu" data-cu="${esc(s.id)}"></div><div class="pc-bar"><h2>The strand, in order</h2><span>Tap a grade, then a unit.</span></div><div class="pc-one">${grades}${s.rungs.map(card).join('')}</div>${after}${ruleLine()}</div>` + map;
   }
 
   // ---- wave 2 (Tim, 20 Dec): one grade per screen, and the countdown in the poster's black block
@@ -776,7 +778,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   function wire(el, ctx) {
     globalWire();
     const s = ctx.s;
-    el.classList.add('pwl'); el.dataset.view = store.get('awsajPathway:view', 'crit') === 'full' ? 'full' : 'crit';
+    el.classList.add('pwl'); { const v = store.get('awsajPathway:view', 'crit'); el.dataset.view = v === 'full' || (v === 'catch' && el.querySelector('.pw-views [data-view=catch]')) ? v : 'crit'; }
+    { const cb = el.querySelector('[data-cu]'); if (cb && ctx.cu) window.AwsajCatchup.draw(cb, { s, by: ctx.by, root: ctx.root, data: ctx.cu }); }
     if (el.__fit) el.__fit(); el.__fit = window.AwsajPcFit ? window.AwsajPcFit(el.querySelector('.pw-ladder')) : null;   // home/pacing.js: how much room the chart has
     // the screen: the grade picked last on this device, else the group's starting grade, else the first grade
     { const sv = store.get(STEPK(s.id), ''); setMode(el, (sv !== 'all' && sv) || ctx.startG || ''); }
@@ -805,8 +808,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       if (hw && el.contains(hw)) { const P0 = el.querySelector('[data-pw-how-panel]'); if (!P0) return; P0.hidden = !P0.hidden;
         el.querySelectorAll('.pwp-how').forEach(b => b.setAttribute('aria-expanded', String(!P0.hidden))); if (!P0.hidden) P0.scrollIntoView({ block: 'nearest' }); return; }
       const v = e.target.closest('[data-view]');
-      if (v && el.contains(v) && v.closest('.pw-views')) { const f = v.dataset.view === 'full'; el.dataset.view = f ? 'full' : 'crit';
-        el.querySelectorAll('.pw-views [data-view]').forEach(x => x.setAttribute('aria-pressed', String(x === v))); store.set('awsajPathway:view', f ? 'full' : 'crit'); setMode(el, el.dataset.grade); return; }
+      if (v && el.contains(v) && v.closest('.pw-views')) { const f = v.dataset.view; el.dataset.view = f;
+        el.querySelectorAll('.pw-views [data-view]').forEach(x => x.setAttribute('aria-pressed', String(x === v))); store.set('awsajPathway:view', f); setMode(el, el.dataset.grade); return; }
       const pu = e.target.closest('[data-pw-unit]'); if (pu && el.contains(pu)) { setUnit(pu.closest('.pw-rung'), pu.dataset.pwUnit, el.dataset.view); return; }
       const bg = e.target.closest('[data-pc-big]'); if (bg && el.contains(bg)) { const w = bg.closest('.pc-row'); bigRow(w, !w.classList.contains('big')); return; }
       const mo = e.target.closest('[data-pc-more]'); if (mo && el.contains(mo)) { const on = mo.closest('.pc-row').classList.toggle('open'); mo.setAttribute('aria-expanded', String(on)); mo.firstChild.textContent = on ? 'Less' : 'More'; return; }
@@ -872,17 +875,26 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     setTimeout(() => st.scrollIntoView({ block: 'center' }), 50);
   }
   // mount a strand's ladder in el (the home app); returns a promise
+  // the Catch-up path: its data, its code and the group's ticks (../player/catchstore.js)
+  const cuP = {};
+  const cuOf = root => cuP[root] || (cuP[root] = Promise.all([getJson(root + 'lessons/intervention/catchup.json'), ...['lessons/player/catchstore.js', 'lessons/intervention/catchup.js'].map(f => new Promise(res => { const sc = document.createElement('script'); sc.src = root + f; sc.onload = sc.onerror = res; document.head.appendChild(sc); })),
+    new Promise(res => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = root + 'lessons/intervention/catchup.css'; l.onload = l.onerror = res; document.head.appendChild(l); })])
+    .then(([d]) => (d && d.strands && window.AwsajCatchStore && window.AwsajCatchup ? d : null)));
   // drawn at once (with the paperclips and HW already loaded, or without them), then again when they arrive
   const got = {};
   function mount(el, ctx) {
     const root = ctx.root || '', key = el.__pwlKey = {};
-    const draw = () => { const c = Object.assign({ root, clips: got['c' + root] || {}, hw: got['h' + root] || {}, xp: got['x' + root] || {}, nf: got['n' + root] || {}, ms: got['m' + root] || {}, sup: got['s' + root] || {}, strandHref: id => root + 'lessons/intervention/' + id + '/',
+    const draw = () => { const c = Object.assign({ root, clips: got['c' + root] || {}, hw: got['h' + root] || {}, xp: got['x' + root] || {}, nf: got['n' + root] || {}, ms: got['m' + root] || {}, sup: got['s' + root] || {}, cu: got['u' + root] || null, strandHref: id => root + 'lessons/intervention/' + id + '/',
         startG: (groupOf(ctx.s.id) || {}).start || startOf(ctx.s.id) || '' }, ctx);
       el.__pwlCtx = c; el.innerHTML = ladder(c); wire(el, c); paint(el); countdown(el, c); };
-    const had = !!(got['c' + root] && got['h' + root] && got['x' + root] && got['s' + root] && got['n' + root] && got['m' + root]);
+    const had = !!(got['c' + root] && got['h' + root] && got['x' + root] && got['s' + root] && got['n' + root] && got['m' + root] && got['u' + root] !== undefined);
     draw();
-    return Promise.all([clipsOf(root), hwOf(root), xpOf(root), supOf(root), nfOf(root), msOf(root)]).then(([clips, hw, xp, sup, nf, ms]) => {
-      got['c' + root] = clips; got['h' + root] = hw; got['x' + root] = xp; got['s' + root] = sup; got['n' + root] = nf; got['m' + root] = ms;
+    return Promise.all([clipsOf(root), hwOf(root), xpOf(root), supOf(root), nfOf(root), msOf(root), cuOf(root)]).then(([clips, hw, xp, sup, nf, ms, cu]) => {
+      got['c' + root] = clips; got['h' + root] = hw; got['x' + root] = xp; got['s' + root] = sup; got['n' + root] = nf; got['m' + root] = ms; got['u' + root] = cu;
+      // the strand assessment's link to this page, #catch=<grade>: the Catch-up path from that grade
+      const ask = cu && el.__cuAsked !== location.hash && window.AwsajCatchup.asked();
+      if (cu && /^#catchup$/.test(location.hash) && el.dataset.view !== 'catch') { store.set('awsajPathway:view', 'catch'); if (had && el.__pwlKey === key) draw(); }   // Back to the Catch-up path, from a lesson
+      if (ask) { el.__cuAsked = location.hash; window.AwsajCatchStore.setStart(ctx.s.id, ask); store.set('awsajPathway:view', 'catch'); if (had && el.__pwlKey === key) draw(); }
       if (!had && el.__pwlKey === key) draw();
       goStep(el);
       return el;
