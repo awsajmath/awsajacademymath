@@ -26,7 +26,8 @@ def key(q, a):
 
 
 def slides(slug):
-    """[(slide number, its answer line, [(directions, the rest of the problem's words)])]"""
+    """[(slide number, its answer line, [(directions, the rest of the problem's words)])]. A Talk first slide has no problem here: it asks
+    "I think ___ is right because ___" already"""
     deck = open(os.path.join(LES, slug, 'index.html'), encoding='utf-8').read().split('id="deck"')[-1]
     out = []
     for n, s in enumerate(re.split(r'(?=<section)', deck)[1:], 1):
@@ -34,6 +35,7 @@ def slides(slug):
         m = re.search(r'<div class="answer[^>]*>(.*?)</div>', s, re.S); a = m[1] if m else ''
         body = re.split(r'<div class="answer', s)[0]
         ps = [(m[1], body[m.end():]) for m in re.finditer(r'<div class="(?:prompt|etxt)[^"]*"[^>]*>(.*?)</div>', body, re.S)]
+        if 'class="talkf"' in s: ps = []
         out.append((n, a, [(q, re.split(r'<div class="ecell', r)[0]) for q, r in ps]))
     return out
 
