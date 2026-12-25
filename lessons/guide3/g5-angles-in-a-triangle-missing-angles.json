@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "Angle a is vertical to 50°.",
+   "say": "Angle a is opposite 50°.",
    "ask": "What is a?",
    "look_for": {
     "right": "a = 50° (vertical angles); b = 180 − 90 − 50 = 40° (triangle)",

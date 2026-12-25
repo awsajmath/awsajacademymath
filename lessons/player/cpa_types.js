@@ -15938,7 +15938,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     // a list to circle from: "Circle the size of angle a. a) 25° b) 155° c) 335°" is read as "Find angle a.", with a last step to find it in the list
     let circ = false;
     w = w.replace(/Circle the size of angle ([a-z])\.\s*a\)\s?\d.*$/, (_, L) => { circ = true; return `Find angle ${L}.`; });
-    if (/True|False|\bsays?\b|Explain|Circle|Which|choose|wrong|correct|times|Then find|\bthen\b|both|Estimate|Measure|Draw|Complete|table|vertically|opposite|cuts|half|diagonal|equilateral triangles make|made of|reason goes|Find [a-z],|Find [a-z] and [a-z]|Find (?:angles )?[a-z] and [a-z]|2 different/i.test(w.replace(/Find (?:angle )?[a-z]\. Write the reason\./, 'Find a.'))) return null;
+    if (/True|False|\bsays?\b|Explain|Circle|Which|choose|wrong|correct|times|Then find|\bthen\b|both|Estimate|Measure|Draw|Complete|table|vertical|opposite|cuts|half|diagonal|equilateral triangles make|made of|reason goes|Find [a-z],|Find [a-z] and [a-z]|Find (?:angles )?[a-z] and [a-z]|2 different/i.test(w.replace(/Find (?:angle )?[a-z]\. Write the reason\./, 'Find a.'))) return null;
     const LET = String.raw`([a-z]|\?)`;
     let kind = null, tot = 0, know = [], name = null, nU = 1, D = null, gold = null, iso = null, poly = 0, rect = false, fan = null, textOnly = false;
     let sqN = 0, chainVals = null, s0Card = 0, baseI = null, eqTri = false;   // square marks with no number; the angles in the card's order; the card's first line

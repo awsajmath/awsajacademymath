@@ -124,7 +124,7 @@
       return fan([{ say: `The 2 angles ${y(n)} face each other. They are equal.`, D: C(n, z), mo: ['rays', 'sec:0', 'sec:2'] }, { say: `Together they are ${y(S0 + '°')}. ${S0} ÷ 2 = ${o(h + '°')}. So ${n} = ${h}°.`, D: C(dg(h), z, 'o'), mo: ['lab:0', 'lab:2'] }, { say: `${n} and ${z} make a straight line: 180 − ${h} = ${f}. So ${a(`${n} = ${h}°, ${z} = ${f}°`)}.` + SM.end('Vertical angles are equal.', 'Facing: equal. Next to: add to <b>180</b>.'), D: C(dg(h), dg(f), 'o'), mo: ['sec:1'] }], 'crossing lines', eqT(`${n}, ${z}`, `${h}°, ${f}°`));
     } }
     /* crossing lines */
-    if (/vertically opposite|vertical|opposite angles/.test(title + Q) && !/triangle|parallelogram|quadrilateral/.test(Q + title) || /^\D*\d+°[a-z]{2,3}\s*$/.test(L) && /find [a-z](,| and)/.test(Q)) {
+    if (/vertically opposite|vertical|opposite angles|(angle|is) opposite \d/.test(title + Q) && !/triangle|parallelogram|quadrilateral/.test(Q + (/(angle|is) opposite \d/.test(Q) ? '' : title)) || /^\D*\d+°[a-z]{2,3}\s*$/.test(L) && /find [a-z](,| and)/.test(Q)) {
       const k = K0[0]; if (k && (K0.length === 1 || /opposite \d+°/.test(Q)) && !/straight line/.test(Q)) {
         const nm = (L.match(/°\s*([a-z]{2,3})\s*$/) || ['', ''])[1].split(''), f = 180 - k, one = !nm.length, X = [k, f, k, f], ask = one ? [2] : nm.map((_, i) => i + 1).filter(i => new RegExp(`\\b${nm[i - 1]}\\b`).test(Q.split('find')[1] || ''));
         if (!ask.length || ask.some(i => !has(X[i]))) return null;
@@ -143,7 +143,7 @@
       const m = L.match(/(?:(\d+)°)?\s*(bc|ba)(\d+)°/); if (m) {
         const ext = +m[3], cr = m[2] === 'ba', v1 = cr ? ext : 180 - ext, k = m[1] ? +m[1] : 90, v2 = 180 - v1 - k, n1 = cr ? 'a' : 'b', n2 = cr ? 'b' : 'c', only1 = !/find c|then find b|c = °/.test(Q) || /which fact|says: “b/.test(Q);
         const T = o1 => ({ tri: [k, v1, v2], ext: cr ? 'x' : 'l', el: dg(ext), tl: [dg(k), n1, n2], tc: ['y', 'w', 'w'], ...o1 });
-        if (cr && !/vertically|opposite/.test(I.answer + H) || !has(v1) || !only1 && !has(v2)) return null;
+        if (cr && !/vertical|opposite/.test(I.answer + H) || !has(v1) || !only1 && !has(v2)) return null;
         let ver = ''; if (cl.length || /says/.test(Q)) { if (/says: “b/.test(Q)) return null; ver = verdict(I, cl[0] === v2); }
         const S = [{ say: `Look at ${n1} first. It is ${cr ? 'across from' : 'next to'} ${y(dg(ext))}.`, D: T({}), mo: ['shape'] },
           { say: cr ? `${n1} faces ${ext}°. Vertical angles are equal: ${n1} = ${only1 ? a(dg(v1)) : o(dg(v1))}.` : `They make a straight line. 180 − ${ext} = ${only1 ? a(dg(v1)) : o(dg(v1))}. So ${n1} = ${v1}°.`, D: T({ tl: [dg(k), dg(v1), n2], tc: ['y', only1 ? 'b' : 'o', 'w'] }), mo: ['tri:1'] }];

@@ -32,7 +32,7 @@ L = dict(
     wrm="WRM Year 6 · Summer Block 1 · Step 6",
     prereq=[
         dict(q=wq("Find d.", on_line([137], ["137°", "d"], R=160)) + big("d = {B} °"), a="43°", slide="137° and d are on a straight line. Find d."),
-        dict(q=wq("Find a.", cross(71, ["71°", None, "a", None], R=130)) + big("a = {B} °"), a="71°", slide="a is vertical to 71°. Find a."),
+        dict(q=wq("Find a.", cross(71, ["71°", None, "a", None], R=130)) + big("a = {B} °"), a="71°", slide="a is opposite 71°. Find a."),
         dict(q=wq("Find x.", tri(50, 70, ["50°", "70°", "x"], base=420)) + big("x = {B} °"), a="60°", slide="A triangle has 50° and 70°. Find x."),
     ],
     intro=dict(

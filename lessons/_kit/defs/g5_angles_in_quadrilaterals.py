@@ -14,7 +14,7 @@ Q = lambda ang, lens, labels, s=155, **k: poly(ang, lens, labels=labels, s=s, **
 
 WARM4 = [
     calc("12 × 8 =", "96", "Multiplication facts", "fluency"),
-    Wm(wq("2 lines cross. One angle is 40°. Find the vertical angle.", None, "{B}°"), "40", "Find the angle vertical to 40°.",
+    Wm(wq("2 lines cross. One angle is 40°. Find the vertical angle.", None, "{B}°"), "40", "Find the angle opposite 40°.",
        "Angles", "last week"),
     Wm(wq("Find the volume. The rectangular prism is 5 cm by 3 cm by 2 cm.", None, "{B} cm³"), "30", "Find the volume: 5 cm × 3 cm × 2 cm.", "Volume", "last month"),
     Wm(wq("Find 3/4 of 20.", None, "{B}"), "15", "Find 3 quarters of 20.", "Fractions of an amount", "last term"),

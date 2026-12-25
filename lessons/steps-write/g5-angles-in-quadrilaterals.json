@@ -312,7 +312,7 @@
   }
  },
  "warm-1": {
-  "goal": "We find: the angle vertical to 40°.",
+  "goal": "We find: the angle opposite 40°.",
   "steps": [
    "The angle next to 40° is 180 − 40 = 140.",
    "140° and the opposite angle make a straight line too.",
