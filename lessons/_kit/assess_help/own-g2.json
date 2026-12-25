@@ -113329,5 +113329,1057 @@
 ],
 "why": "We add ones to ones, tens to tens and hundreds to hundreds."
 }
+},
+"f76c71c33227": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract 1s across a 10</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Complete.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 236\" width=\"440\" height=\"236\"><line x1=\"12\" y1=\"159\" x2=\"428\" y2=\"159\" stroke=\"#222\" stroke-width=\"3.2\"/><line x1=\"34.0\" y1=\"147\" x2=\"34.0\" y2=\"171\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"6\" y=\"182\" width=\"56\" height=\"44\" rx=\"4\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"127.0\" y1=\"147\" x2=\"127.0\" y2=\"171\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"127.0\" y=\"215.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">90</text><line x1=\"220.0\" y1=\"147\" x2=\"220.0\" y2=\"171\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"220.0\" y=\"215.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">91</text><line x1=\"313.0\" y1=\"147\" x2=\"313.0\" y2=\"171\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"313.0\" y=\"215.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">92</text><line x1=\"406.0\" y1=\"147\" x2=\"406.0\" y2=\"171\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"406.0\" y=\"215.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">93</text><path d=\"M406.0,153 Q266.5,-31.0 127.0,153\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"3.4\"/><polygon points=\"127.0,153.0 130.2,137.4 141.5,146.2\" fill=\"#e07b00\"/><text x=\"266.5\" y=\"50.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#e07b00\" text-anchor=\"middle\">−3</text><path d=\"M127.0,153 Q80.5,28.9 34.0,153\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"3.4\"/><polygon points=\"34.0,153.0 32.7,137.1 45.9,142.4\" fill=\"#e07b00\"/><text x=\"80.5\" y=\"79.9\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#e07b00\" text-anchor=\"middle\">−1</text></svg></div><div class=\"frame\">93 − 4 = <span class=\"jbox\" data-an=\"89\"><span class=\"jd\"><span class=\"kd ans\">89</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 89</div></section>",
+"card": "<h4>Teaching point</h4><p>4 is 3 and 1. Jump to 90, then to 89.</p><h4>How to do it</h4><ol><li>4 is 3 and 1.</li><li>93 − 3 = 90.</li><li>90 − 1 = 89.</li><li>93 − 4 = 89.</li></ol><h4>ELL access</h4><p>Students say: “I jump back / to the *ten* first. / 4 is 3 and 1. | 93 − 3 = [90]. / 90 − 1 = [89]. / 93 − 4 = [89].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 93: 9 rods and 3 cubes.</li><li>Take away 3 cubes: 90 are left.</li><li>Exchange 1 rod for 10 cubes.</li><li>Take away 1 more cube. Count what is left.</li></ol><h5>Visual</h5><ol><li>Point to 93 on the number line.</li><li>Jump back 3 to 90.</li><li>Jump back 1 more.</li><li>Read the number where you land.</li></ol><h5>Teacher words</h5><p>“4 is 3 and 1. First jump back to 90.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 85, &quot;to&quot;: 95, &quot;step&quot;: 1, &quot;labels&quot;: [85, 90, 93], &quot;jumps&quot;: [[93, 90, &quot;−3&quot;], [90, 89, &quot;−1&quot;]]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 93, &quot;b&quot;: 4, &quot;op&quot;: &quot;-&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 93, &quot;b&quot;: 4, &quot;mode&quot;: &quot;steps&quot;}]\"></div>",
+"l": "g2-subtract-1s-across-a-10",
+"q": "youdo-0",
+"write": {
+"answer": "93 − 4 = 89.",
+"goal": "We find: 93 − 4.",
+"keep": [
+{
+"k": "own",
+"marks": [
+[
+"ring",
+373.0,
+181.0,
+66,
+46
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"4 = 3 + 1"
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"ring",
+233.5,
+16.0,
+66,
+46
+],
+[
+"ring",
+94.0,
+181.0,
+66,
+46
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"ring",
+47.5,
+45.9,
+66,
+46
+],
+[
+"t",
+34.0,
+204.0,
+"89",
+"b",
+26
+]
+]
+},
+[
+{
+"h": 190,
+"k": "own",
+"marks": [
+[
+"t",
+34.0,
+204.0,
+"89",
+"b",
+26
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"93 − 4 = 89"
+]
+}
+]
+],
+"pic": {
+"first": true,
+"make": [
+[
+"Build 93: 9 rods and 3 cubes.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+9,
+3,
+{}
+]
+]
+}
+],
+[
+"We take away 4. First take the 3 cubes. That is −3.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+9,
+3,
+{
+"x": [
+0,
+0,
+3
+]
+}
+]
+]
+}
+],
+[
+"Now there are 90. We need 1 more cube. Exchange 1 rod for 10 cubes.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+8,
+10,
+{}
+]
+]
+}
+],
+[
+"Take away 1 more cube. How many are left?",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+8,
+10,
+{
+"x": [
+0,
+0,
+1
+]
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Start at 93 on the number line. Look at the first jump.",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+373.0,
+181.0,
+66,
+46
+],
+[
+"ring",
+233.5,
+16.0,
+66,
+46
+]
+]
+}
+],
+[
+"It jumps back 3. Where does it land?",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+94.0,
+181.0,
+66,
+46
+]
+]
+}
+],
+[
+"93 − 3 = 90. Now look at the next jump. It is 1 more.",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+47.5,
+45.9,
+66,
+46
+]
+]
+}
+],
+[
+"3 and 1 make 4. Where do we land now?",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+3.0,
+179.0,
+62.0,
+50.0
+]
+]
+}
+]
+]
+},
+"say": [
+"4 is 3 and 1.",
+"93 − 3 = 90.",
+"90 − 1 = 89.",
+"93 − 4 = 89."
+],
+"steps": [
+"Start at 93 on the number line.",
+"Split 4. || 4 is 3 and 1.",
+"Jump back 3 to the ten: 93 − 3 = 90.",
+"Jump back 1 more: 90 − 1 = 89.",
+"So 93 − 4 = 89."
+],
+"why": "Jump to the ten first. It splits 4 into 2 easy jumps."
+}
+},
+"a671edc60e4b": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract 1s across a 10</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★ Complete the jumps.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 247\" width=\"640\" height=\"247\"><line x1=\"12\" y1=\"179\" x2=\"628\" y2=\"179\" stroke=\"#222\" stroke-width=\"3.2\"/><line x1=\"34.0\" y1=\"167\" x2=\"34.0\" y2=\"191\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"3\" y=\"200\" width=\"62\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"148.4\" y1=\"167\" x2=\"148.4\" y2=\"191\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"148.4\" y=\"229.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">267</text><line x1=\"262.8\" y1=\"167\" x2=\"262.8\" y2=\"191\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"262.8\" y=\"229.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">268</text><line x1=\"377.2\" y1=\"167\" x2=\"377.2\" y2=\"191\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"377.2\" y=\"229.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">269</text><line x1=\"491.6\" y1=\"167\" x2=\"491.6\" y2=\"191\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"491.6\" y=\"229.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">270</text><line x1=\"606.0\" y1=\"167\" x2=\"606.0\" y2=\"191\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"606.0\" y=\"229.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">271</text><path d=\"M606.0,173 Q548.8,30.9 491.6,173\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"3.4\"/><polygon points=\"491.6,173.0 490.7,157.1 503.8,162.7\" fill=\"#e07b00\"/><rect x=\"512.8\" y=\"53.0\" width=\"72.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><path d=\"M491.6,173 Q262.8,-11.0 34.0,173\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"3.4\"/><polygon points=\"34.0,173.0 40.9,158.6 49.7,169.9\" fill=\"#e07b00\"/><rect x=\"226.8\" y=\"32.0\" width=\"72.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/></svg></div><div class=\"frame\">271 − 5 = <span class=\"jbox\" data-an=\"266\"><span class=\"jd\"><span class=\"kd ans\">266</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: Jumps: −1, then −4. 271 − 5 = 266</div></section>",
+"card": "<h4>Teaching point</h4><p>5 is 1 and 4. Jump to 270, then to 266.</p><h4>How to do it</h4><ol><li>5 is 1 and 4.</li><li>271 − 1 = 270.</li><li>270 − 4 = 266.</li><li>271 − 5 = 266.</li></ol><h4>ELL access</h4><p>Students say: “I jump back / to the *ten* first. / 5 is 1 and 4. | 271 − 1 = [270]. / 270 − 4 = [266]. / 271 − 5 = [266].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 271: 2 flats, 7 rods and 1 cube.</li><li>Take away 1 cube: 270 are left.</li><li>Exchange 1 rod for 10 cubes.</li><li>Take away 4 more cubes. Count what is left.</li></ol><h5>Visual</h5><ol><li>Point to 271 on the number line.</li><li>Jump back 1 to 270.</li><li>Jump back 4 more.</li><li>Read the number where you land.</li></ol><h5>Teacher words</h5><p>“5 is 1 and 4. First jump back to 270.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 265, &quot;to&quot;: 275, &quot;step&quot;: 1, &quot;labels&quot;: [265, 270, 271], &quot;jumps&quot;: [[271, 270, &quot;−1&quot;], [270, 266, &quot;−4&quot;]]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 271, &quot;b&quot;: 5, &quot;op&quot;: &quot;-&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 271, &quot;b&quot;: 5, &quot;mode&quot;: &quot;steps&quot;}]\"></div>",
+"l": "g2-subtract-1s-across-a-10",
+"q": "youdo-2",
+"write": {
+"answer": "−1, then −4. 271 − 5 = 266.",
+"goal": "We find: 271 − 5.",
+"keep": [
+{
+"k": "own"
+},
+{
+"k": "eq",
+"rows": [
+"5 = 1 + 4"
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"ring",
+509.8,
+50.0,
+78.0,
+56.0
+],
+[
+"t",
+548.8,
+78.0,
+"−1",
+"b",
+30
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"t",
+548.8,
+78.0,
+"−1",
+"b",
+30
+],
+[
+"t",
+262.8,
+57.0,
+"−4",
+"b",
+30
+],
+[
+"ring",
+0.0,
+197.0,
+68.0,
+46.0
+]
+]
+},
+[
+{
+"h": 200,
+"k": "own",
+"marks": [
+[
+"t",
+548.8,
+78.0,
+"−1",
+"b",
+30
+],
+[
+"t",
+262.8,
+57.0,
+"−4",
+"b",
+30
+],
+[
+"t",
+34.0,
+220.0,
+"266",
+"b",
+26
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"271 − 5 = 266"
+]
+}
+]
+],
+"pic": {
+"first": true,
+"make": [
+[
+"Build 271: 2 flats, 7 rods and 1 cube.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+2,
+7,
+1,
+{}
+]
+]
+}
+],
+[
+"We take away 5. First take the 1 cube. That is −1.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+2,
+7,
+1,
+{
+"x": [
+0,
+0,
+1
+]
+}
+]
+]
+}
+],
+[
+"Now there are 270. We need 4 more cubes. Exchange 1 rod for 10 cubes.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+2,
+6,
+10,
+{}
+]
+]
+}
+],
+[
+"Take away 4 more cubes. How many are left?",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+2,
+6,
+10,
+{
+"x": [
+0,
+0,
+4
+]
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the number line. Start at 271. We jump back.",
+{
+"k": "own"
+}
+],
+[
+"The first jump goes from 271 to the ten. How far is it?",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+509.8,
+50.0,
+78.0,
+56.0
+]
+]
+}
+],
+[
+"271 − 1 = 270. We jumped 1. We need to jump 5. How much more?",
+{
+"k": "own",
+"marks": [
+[
+"t",
+548.8,
+78.0,
+"−1",
+"b",
+30
+],
+[
+"ring",
+223.8,
+29.0,
+78.0,
+56.0
+]
+]
+}
+],
+[
+"5 is 1 and 4. Jump back 4 more. Where do we land?",
+{
+"k": "own",
+"marks": [
+[
+"t",
+548.8,
+78.0,
+"−1",
+"b",
+30
+],
+[
+"t",
+262.8,
+57.0,
+"−4",
+"b",
+30
+],
+[
+"ring",
+0.0,
+197.0,
+68.0,
+46.0
+]
+]
+}
+]
+]
+},
+"say": [
+"5 is 1 and 4.",
+"271 − 1 = 270.",
+"270 − 4 = 266.",
+"271 − 5 = 266."
+],
+"steps": [
+"Start at 271 on the number line.",
+"Split 5. || 5 is 1 and 4.",
+"Jump back 1 to the ten: 271 − 1 = 270.",
+"Jump back 4 more: 270 − 4 = 266.",
+"So jump −1, then −4. 271 − 5 = 266."
+],
+"why": "Jump to the ten first. It splits 5 into 2 easy jumps."
+}
+},
+"85130bacfe0a": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract 1s across a 10</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Complete.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 236\" width=\"440\" height=\"236\"><line x1=\"12\" y1=\"159\" x2=\"428\" y2=\"159\" stroke=\"#222\" stroke-width=\"3.2\"/><line x1=\"34.0\" y1=\"147\" x2=\"34.0\" y2=\"171\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"6\" y=\"182\" width=\"56\" height=\"44\" rx=\"4\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"127.0\" y1=\"147\" x2=\"127.0\" y2=\"171\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"127.0\" y=\"215.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">70</text><line x1=\"220.0\" y1=\"147\" x2=\"220.0\" y2=\"171\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"220.0\" y=\"215.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">71</text><line x1=\"313.0\" y1=\"147\" x2=\"313.0\" y2=\"171\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"313.0\" y=\"215.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">72</text><line x1=\"406.0\" y1=\"147\" x2=\"406.0\" y2=\"171\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"406.0\" y=\"215.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">73</text><path d=\"M406.0,153 Q266.5,-31.0 127.0,153\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"3.4\"/><polygon points=\"127.0,153.0 130.2,137.4 141.5,146.2\" fill=\"#e07b00\"/><text x=\"266.5\" y=\"50.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#e07b00\" text-anchor=\"middle\">−3</text><path d=\"M127.0,153 Q80.5,28.9 34.0,153\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"3.4\"/><polygon points=\"34.0,153.0 32.7,137.1 45.9,142.4\" fill=\"#e07b00\"/><text x=\"80.5\" y=\"79.9\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#e07b00\" text-anchor=\"middle\">−1</text></svg></div><div class=\"frame\">73 − 4 = <span class=\"jbox\" data-an=\"69\"><span class=\"jd\"><span class=\"kd ans\">69</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 69</div></section>",
+"card": "<h4>Teaching point</h4><p>4 is 3 and 1. Jump to 70, then to 69.</p><h4>How to do it</h4><ol><li>4 is 3 and 1.</li><li>73 − 3 = 70.</li><li>70 − 1 = 69.</li><li>73 − 4 = 69.</li></ol><h4>ELL access</h4><p>Students say: “I jump back / to the *ten* first. / 4 is 3 and 1. | 73 − 3 = [70]. / 70 − 1 = [69]. / 73 − 4 = [69].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 73: 7 rods and 3 cubes.</li><li>Take away 3 cubes: 70 are left.</li><li>Exchange 1 rod for 10 cubes.</li><li>Take away 1 more cube. Count what is left.</li></ol><h5>Visual</h5><ol><li>Point to 73 on the number line.</li><li>Jump back 3 to 70.</li><li>Jump back 1 more.</li><li>Read the number where you land.</li></ol><h5>Teacher words</h5><p>“4 is 3 and 1. First jump back to 70.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 65, &quot;to&quot;: 75, &quot;step&quot;: 1, &quot;labels&quot;: [65, 70, 73], &quot;jumps&quot;: [[73, 70, &quot;−3&quot;], [70, 69, &quot;−1&quot;]]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 73, &quot;b&quot;: 4, &quot;op&quot;: &quot;-&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 73, &quot;b&quot;: 4, &quot;mode&quot;: &quot;steps&quot;}]\"></div>",
+"l": "g2-subtract-1s-across-a-10",
+"q": "youdo-0",
+"write": {
+"answer": "73 − 4 = 69.",
+"goal": "We find: 73 − 4.",
+"keep": [
+{
+"k": "own",
+"marks": [
+[
+"ring",
+373.0,
+181.0,
+66,
+46
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"4 = 3 + 1"
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"ring",
+233.5,
+16.0,
+66,
+46
+],
+[
+"ring",
+94.0,
+181.0,
+66,
+46
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"ring",
+47.5,
+45.9,
+66,
+46
+],
+[
+"t",
+34.0,
+204.0,
+"69",
+"b",
+26
+]
+]
+},
+[
+{
+"h": 190,
+"k": "own",
+"marks": [
+[
+"t",
+34.0,
+204.0,
+"69",
+"b",
+26
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"73 − 4 = 69"
+]
+}
+]
+],
+"pic": {
+"first": true,
+"make": [
+[
+"Build 73: 7 rods and 3 cubes.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+7,
+3,
+{}
+]
+]
+}
+],
+[
+"We take away 4. First take the 3 cubes. That is −3.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+7,
+3,
+{
+"x": [
+0,
+0,
+3
+]
+}
+]
+]
+}
+],
+[
+"Now there are 70. We need 1 more cube. Exchange 1 rod for 10 cubes.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+6,
+10,
+{}
+]
+]
+}
+],
+[
+"Take away 1 more cube. How many are left?",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+6,
+10,
+{
+"x": [
+0,
+0,
+1
+]
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Start at 73 on the number line. Look at the first jump.",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+373.0,
+181.0,
+66,
+46
+],
+[
+"ring",
+233.5,
+16.0,
+66,
+46
+]
+]
+}
+],
+[
+"It jumps back 3. Where does it land?",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+94.0,
+181.0,
+66,
+46
+]
+]
+}
+],
+[
+"73 − 3 = 70. Now look at the next jump. It is 1 more.",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+47.5,
+45.9,
+66,
+46
+]
+]
+}
+],
+[
+"3 and 1 make 4. Where do we land now?",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+3.0,
+179.0,
+62.0,
+50.0
+]
+]
+}
+]
+]
+},
+"say": [
+"4 is 3 and 1.",
+"73 − 3 = 70.",
+"70 − 1 = 69.",
+"73 − 4 = 69."
+],
+"steps": [
+"Start at 73 on the number line.",
+"Split 4. || 4 is 3 and 1.",
+"Jump back 3 to the ten: 73 − 3 = 70.",
+"Jump back 1 more: 70 − 1 = 69.",
+"So 73 − 4 = 69."
+],
+"why": "Jump to the ten first. It splits 4 into 2 easy jumps."
+}
+},
+"ef68ddf42530": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract 1s across a 10</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★ Complete the jumps.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 247\" width=\"640\" height=\"247\"><line x1=\"12\" y1=\"179\" x2=\"628\" y2=\"179\" stroke=\"#222\" stroke-width=\"3.2\"/><line x1=\"34.0\" y1=\"167\" x2=\"34.0\" y2=\"191\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"3\" y=\"200\" width=\"62\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"148.4\" y1=\"167\" x2=\"148.4\" y2=\"191\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"148.4\" y=\"229.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">377</text><line x1=\"262.8\" y1=\"167\" x2=\"262.8\" y2=\"191\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"262.8\" y=\"229.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">378</text><line x1=\"377.2\" y1=\"167\" x2=\"377.2\" y2=\"191\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"377.2\" y=\"229.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">379</text><line x1=\"491.6\" y1=\"167\" x2=\"491.6\" y2=\"191\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"491.6\" y=\"229.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">380</text><line x1=\"606.0\" y1=\"167\" x2=\"606.0\" y2=\"191\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"606.0\" y=\"229.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">381</text><path d=\"M606.0,173 Q548.8,30.9 491.6,173\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"3.4\"/><polygon points=\"491.6,173.0 490.7,157.1 503.8,162.7\" fill=\"#e07b00\"/><rect x=\"512.8\" y=\"53.0\" width=\"72.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><path d=\"M491.6,173 Q262.8,-11.0 34.0,173\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"3.4\"/><polygon points=\"34.0,173.0 40.9,158.6 49.7,169.9\" fill=\"#e07b00\"/><rect x=\"226.8\" y=\"32.0\" width=\"72.0\" height=\"50.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/></svg></div><div class=\"frame\">381 − 5 = <span class=\"jbox\" data-an=\"376\"><span class=\"jd\"><span class=\"kd ans\">376</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: Jumps: −1, then −4. 381 − 5 = 376</div></section>",
+"card": "<h4>Teaching point</h4><p>5 is 1 and 4. Jump to 380, then to 376.</p><h4>How to do it</h4><ol><li>5 is 1 and 4.</li><li>381 − 1 = 380.</li><li>380 − 4 = 376.</li><li>381 − 5 = 376.</li></ol><h4>ELL access</h4><p>Students say: “I jump back / to the *ten* first. / 5 is 1 and 4. | 381 − 1 = [380]. / 380 − 4 = [376]. / 381 − 5 = [376].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 381: 3 flats, 8 rods and 1 cube.</li><li>Take away 1 cube: 380 are left.</li><li>Exchange 1 rod for 10 cubes.</li><li>Take away 4 more cubes. Count what is left.</li></ol><h5>Visual</h5><ol><li>Point to 381 on the number line.</li><li>Jump back 1 to 380.</li><li>Jump back 4 more.</li><li>Read the number where you land.</li></ol><h5>Teacher words</h5><p>“5 is 1 and 4. First jump back to 380.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 375, &quot;to&quot;: 385, &quot;step&quot;: 1, &quot;labels&quot;: [375, 380, 381], &quot;jumps&quot;: [[381, 380, &quot;−1&quot;], [380, 376, &quot;−4&quot;]]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 381, &quot;b&quot;: 5, &quot;op&quot;: &quot;-&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 381, &quot;b&quot;: 5, &quot;mode&quot;: &quot;steps&quot;}]\"></div>",
+"l": "g2-subtract-1s-across-a-10",
+"q": "youdo-2",
+"write": {
+"answer": "−1, then −4. 381 − 5 = 376.",
+"goal": "We find: 381 − 5.",
+"keep": [
+{
+"k": "own"
+},
+{
+"k": "eq",
+"rows": [
+"5 = 1 + 4"
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"ring",
+509.8,
+50.0,
+78.0,
+56.0
+],
+[
+"t",
+548.8,
+78.0,
+"−1",
+"b",
+30
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"t",
+548.8,
+78.0,
+"−1",
+"b",
+30
+],
+[
+"t",
+262.8,
+57.0,
+"−4",
+"b",
+30
+],
+[
+"ring",
+0.0,
+197.0,
+68.0,
+46.0
+]
+]
+},
+[
+{
+"h": 200,
+"k": "own",
+"marks": [
+[
+"t",
+548.8,
+78.0,
+"−1",
+"b",
+30
+],
+[
+"t",
+262.8,
+57.0,
+"−4",
+"b",
+30
+],
+[
+"t",
+34.0,
+220.0,
+"376",
+"b",
+26
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"381 − 5 = 376"
+]
+}
+]
+],
+"pic": {
+"first": true,
+"make": [
+[
+"Build 381: 3 flats, 8 rods and 1 cube.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+3,
+8,
+1,
+{}
+]
+]
+}
+],
+[
+"We take away 5. First take the 1 cube. That is −1.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+3,
+8,
+1,
+{
+"x": [
+0,
+0,
+1
+]
+}
+]
+]
+}
+],
+[
+"Now there are 380. We need 4 more cubes. Exchange 1 rod for 10 cubes.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+3,
+7,
+10,
+{}
+]
+]
+}
+],
+[
+"Take away 4 more cubes. How many are left?",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+3,
+7,
+10,
+{
+"x": [
+0,
+0,
+4
+]
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the number line. Start at 381. We jump back.",
+{
+"k": "own"
+}
+],
+[
+"The first jump goes from 381 to the ten. How far is it?",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+509.8,
+50.0,
+78.0,
+56.0
+]
+]
+}
+],
+[
+"381 − 1 = 380. We jumped 1. We need to jump 5. How much more?",
+{
+"k": "own",
+"marks": [
+[
+"t",
+548.8,
+78.0,
+"−1",
+"b",
+30
+],
+[
+"ring",
+223.8,
+29.0,
+78.0,
+56.0
+]
+]
+}
+],
+[
+"5 is 1 and 4. Jump back 4 more. Where do we land?",
+{
+"k": "own",
+"marks": [
+[
+"t",
+548.8,
+78.0,
+"−1",
+"b",
+30
+],
+[
+"t",
+262.8,
+57.0,
+"−4",
+"b",
+30
+],
+[
+"ring",
+0.0,
+197.0,
+68.0,
+46.0
+]
+]
+}
+]
+]
+},
+"say": [
+"5 is 1 and 4.",
+"381 − 1 = 380.",
+"380 − 4 = 376.",
+"381 − 5 = 376."
+],
+"steps": [
+"Start at 381 on the number line.",
+"Split 5. || 5 is 1 and 4.",
+"Jump back 1 to the ten: 381 − 1 = 380.",
+"Jump back 4 more: 380 − 4 = 376.",
+"So jump −1, then −4. 381 − 5 = 376."
+],
+"why": "Jump to the ten first. It splits 5 into 2 easy jumps."
+}
 }
 }
