@@ -347,7 +347,7 @@
         const A = L.items[ar[0]], Bi = L.items[ar[1]], ya = A.base - A.h - 14, yb = Bi.base - Bi.h - 14, ym = Math.min(ya, yb) - 60, dir = Bi.cx > A.cx ? 1 : -1;
         const fade = !s.arrow ? `<animate attributeName="opacity" values="1;1;0" keyTimes="0;.6;1" dur="1.6s" fill="freeze"/>` : '';
         g += `<g pointer-events="none">${fade}<path data-pa="1" d="M${A.cx} ${ya} Q${(A.cx + Bi.cx) / 2} ${ym} ${Bi.cx - dir * 10} ${yb - 6}" fill="none" stroke="${C_OB}" stroke-width="7" stroke-linecap="round"/>` +
-          `<path d="M${Bi.cx} ${yb + 4} l${-dir * 6 - 12} -20 l${dir * 26} 2z" fill="${C_OB}"/></g>`;
+          `<path d="${TK.util.jumpHead(A.cx, ya, (A.cx + Bi.cx) / 2, ym, Bi.cx - dir * 10, yb - 6, 7, 12)}" fill="${C_OB}"/></g>`;
       }
       ctx._arrow = null;
       // the scoop (scoops mode): on the left, tap or drag it

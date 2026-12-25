@@ -3,6 +3,11 @@
 what the picture actually shows. Sizes: about 300 to 520 units wide, labels 20 or more, aspect about 1.5 to 3 so a
 picture fills both a warm-up card (about 1.45 : 1) and a homework card (about 2.5 : 1)."""
 import math
+import os
+import sys
+
+sys.path.append(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+import jump_heads  # noqa: E402
 
 from ..items import svg
 
@@ -76,7 +81,7 @@ def jump_track(cells, jump='', cw=None, ch=56, qmark=True):
             x1, x2 = x + cw * .55, x + cw + gap + cw * .45
             mx = (x1 + x2) / 2
             b += (f'<path d="M{x1:.1f},{top - 4} Q{mx:.1f},{top - 30} {x2:.1f},{top - 4}" fill="none" stroke="{BLUE_T}" stroke-width="2.6"/>'
-                  f'<polygon points="{x2 - 9:.1f},{top - 13} {x2 + 2:.1f},{top - 2} {x2 + 4:.1f},{top - 15}" fill="{BLUE_T}"/>')
+                  f'<polygon points="{jump_heads.points(x1, top - 4, mx, top - 30, x2, top - 4, 2.6)}" fill="{BLUE_T}"/>')
             b += T(mx, top - 28, jump, fs=21, fill=BLUE_T)
     return wrap(W, top + ch + 6, b)
 

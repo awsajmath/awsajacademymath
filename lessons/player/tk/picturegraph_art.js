@@ -127,7 +127,7 @@
     let o = '', prev = startX == null ? xs[0] - 40 : startX;
     xs.forEach(x => {
       const mid = (prev + x) / 2, top = y - Math.min(26, Math.abs(x - prev) * 0.4) - 4;
-      o += `<path d="M${f2(prev + 5)} ${f2(y)}Q${f2(mid)} ${f2(top - 14)} ${f2(x - 5)} ${f2(y)}" fill="none" stroke="${c}" stroke-width="3.5" stroke-linecap="round"/><path d="M${f2(x - 5)} ${f2(y)}l-9 -5l2 9z" fill="${c}" stroke="${c}" stroke-width="2" stroke-linejoin="round"/>`;
+      o += `<path d="M${f2(prev + 5)} ${f2(y)}Q${f2(mid)} ${f2(top - 14)} ${f2(x - 5)} ${f2(y)}" fill="none" stroke="${c}" stroke-width="3.5" stroke-linecap="round"/><path d="${window.AwsajTK.util.jumpHead(prev + 5, y, mid, top - 14, x - 5, y, 3)}" fill="${c}" stroke="${c}" stroke-width="2" stroke-linejoin="round"/>`;
       prev = x;
     });
     return o;
