@@ -1,7 +1,9 @@
 """Mastery Practice, Pre-K: sort, match, day and night, the order of time."""
 from po_kit import *
 from po_num import seqt
-from qg_sort import ev, DAY, SAY
+from qg_sort import ev as ev0, DAY, SAY
+def ev(k, *a, **q):
+    s = ev0(k, *a, **q); return re.sub(r'font-size="([\d.]+)"', lambda m: f'font-size="{float(m[1]) * .84:g}"', s) if k == 'breakfast' else s      # the long word stays inside its card
 from qf_count import vessel
 g_ = lambda x, y, s, o: f'<g transform="translate({x:g} {y:g}) scale({s:g})" stroke="#111" stroke-width="{2.4 / s:.2f}" stroke-linejoin="round" stroke-linecap="round">{o}</g>'
 STAR = 'M0 -19L5 -6H18L8 3L12 17L0 9L-12 17L-8 3L-18 -6H-5Z'
@@ -74,12 +76,13 @@ def when(q, L, j, w, ask, why, fin, color=False, done=0, H=110):
 def Pl(n): return ((lambda x, y, f: plant(n, x, y, f)), f'word {("seed", "small plant", "flower")[n]}', ('the seed', 'the small plant', 'the flower')[n])
 def Tw(n): return ((lambda x, y, f: tower(n, x, y, f)), f'word {n} blocks'.replace('1 blocks', '1 block'), f'{n} blocks' if n > 1 else '1 block')
 def Gl(v): w = {.95: 'full', .5: 'half full', 0: 'empty'}[v]; return ((lambda x, y, f: glass(v, x, y, f)), f'cup {round(v / .95 * 100)}%', w)
+body_ = lambda s: s.split('>', 1)[1].rsplit('</svg>', 1)[0]
 def order3(q, L, rk, say, done=0):
     """write 1, 2, 3 under the 3 pictures. rk = the right number for each"""
     H = 146; f = lambda c: svg(H, ''.join(t[0](37 + 73 * i, 54, '#fff') + RB(37 + 73 * i - 15, 110, 30, 32, r=4) + (tx(37 + 73 * i, 135, rk[i], 24, RE) if c else '') for i, t in enumerate(L))); S = sorted(range(3), key=lambda i: rk[i]); N = [cap(L[i][2]) for i in S]
     T = [boxtool([(L[i][1], a, ('It is first', 'It is next', 'It is last')[a], L[i][2]) for a, i in enumerate(S)], ['1', '2', '3'], 'What is [first]?', f'{N[0]} is 1. {N[1]} is 2. {N[2]} is [3].', say, f'<b>{N[2]}</b> is last.', ('The last one is', '3'))]
     if all(L[i][2] in DAY for i in S): T.append(dict(k='sequencecards', cards=[SAY[L[i][2]] for i in range(3)], slots=['1', '2', '3'], order=S))
-    return mk(q, [f'{N[0]} is [[1]].', f'{N[1]} is [[2]].', f'{N[2]} is [[3]].'] if not done else [f'{N[0]} is [[1]].', 'Find what is next: [[2]]', 'The last one is [[3]].'], f'{N[0]} 1, {L[S[1]][2]} 2, {L[S[2]][2]} 3', T[:1], ('I find what is first. / Then I find what is next.', f'{N[0]} is 1. {N[1]} is 2. {N[2]} is [3].'), (['Act it out.', 'What is first?', 'Say: first, next, last.'], ['Find what is first.', 'Find what is next.', 'The other one is last.']), (f(0), f(1)), f(0), f(1), '3', done=done)
+    return begun(mk(q, [f'{N[0]} is [[1]].', f'{N[1]} is [[2]].', f'{N[2]} is [[3]].'] if not done else [f'{N[0]} is [[1]].', 'Find what is next: [[2]]', 'The last one is [[3]].'], f'{N[0]} 1, {L[S[1]][2]} 2, {L[S[2]][2]} 3', T[:1], ('I find what is first. / Then I find what is next.', f'{N[0]} is 1. {N[1]} is 2. {N[2]} is [3].'), (['Act it out.', 'What is first?', 'Say: first, next, last.'], ['Find what is first.', 'Find what is next.', 'The other one is last.']), (f(0), f(1)), f(0), f(1), '3', done=done), svg(H, body_(f(0)) + tx(37 + 73 * S[0], 135, 1, 24, RE)), done)
 def nextone(A, L, j, done=0):
     """2 cards in order, then ?; pick what is next"""
     H = 172; f = lambda c: svg(H, ''.join(ev(k, 34 + 76 * i, 2, 66, 76) for i, k in enumerate(A)) + ''.join(f'<path d="M{69 + 76 * i} 40h6" stroke="#222" stroke-width="2.6"/>' for i in (0, 1)) + RB(153, 2, 66, 76, r=8) + tx(186, 54, '?', 40) + ''.join((RB(54 + 112 * i - 39, 90, 78, 80, GR, YE, 12, 3) if c and i == j else '') + ev(k, 54 + 112 * i, 92, 68, 76) for i, k in enumerate(L)))
@@ -114,10 +117,10 @@ def lessons():
         [allof([small('hat'), big('hat'), small('hat')], [0, 2], 'small', 'small hats', done=1, rule='small')], [allof([T3('car'), T3('apple'), T3('car'), T3('car')], [0, 2, 3], 'a car', 'cars', rule='cars'), one_more('star', 3)])], [oddone([T3('apple'), T3('apple'), T3('hat'), T3('apple')], 2, 'The others are apples.', '3 are apples.')])
     s = 'pk-explore-sorting-techniques'; O[s] = pk(s, [T_('Sort by size', chpick('Sort by size', 'Which cups are big?', [big('cup'), small('cup'), big('cup'), small('cup')], [0, 2], ('Look', 'Look at the size.'), ('Big or small?', 'Find the {b:big} ones.'), ('Circle', '{y:2} cups are big.'), 'Look at the <b>size</b> of each one.', '“This one is big.”'),
         [allof([big('star'), small('star'), big('star')], [0, 2], 'big', 'big stars', done=1)], [allof([small('fish'), big('fish'), small('fish'), small('fish')], [0, 2, 3], 'small', 'small fish'), allof([small('leaf'), big('leaf'), big('leaf'), small('leaf')], [1, 2], 'big', 'big leaves', True)]),
-        T_('Sort by shape', chpick('Sort by shape', 'Which buttons are round?', [Bt('round'), Bt('star'), Bt('round'), Bt('square')], [0, 2], ('Look', 'Look at the shape.'), ('Find round', '{b:Round} has no corners.'), ('Circle', '{y:2} buttons are round.'), 'Look at the <b>shape</b>, not at the holes.', '“This button is round.”'),
+        T_('Sort by shape', chpick('Sort by shape', 'Which buttons are round?', [Bt('round'), Bt('star'), Bt('round'), Bt('square')], [0, 2], ('Look', 'Look at the shape.'), ('Say the shape', '{b:Round} has no corners.'), ('Circle', '{y:2} buttons are round.'), 'Look at the <b>shape</b>, not at the holes.', '“This button is round.”'),
         [allof([Bt('square'), Bt('heart'), Bt('square')], [0, 2], 'square', 'square buttons', done=1)], [allof([Bt('heart'), Bt('star'), Bt('star'), Bt('star')], [1, 2, 3], 'a star', 'star buttons'), togroup('Match each button to its group.', [((lambda x, y, k=k, z=z: but(k, x, y, z)), f'red {k} button', f'{w} button', k) for k, z, w in (('round', 46, 'first'), ('square', 28, 'next'), ('round', 28, 'last'))], ['square', 'round'], 'The {n} is {g}.')])], [allof([Bt('heart'), Bt('round'), Bt('heart'), Bt('square')], [0, 2], 'a heart', 'heart buttons')])
     A_ = lambda k, g, z=44: (D2(k, z), PN.get(k, k), k, g)
-    s = 'pk-sort-objects-to-a-type'; O[s] = pk(s, [T_('Find 1 type', chpick('Find 1 type', 'Find all the balls.', [T3('ball'), T3('leaf'), T3('ball'), T3('ball')], [0, 2, 3], ('Look', 'What is a ball?'), ('Is it a ball?', 'Say {b:yes} or no.'), ('Circle', 'There are {y:3} balls.'), 'Look at <b>every</b> one.', '“This is a ball. This is not a ball.”'),
+    s = 'pk-sort-objects-to-a-type'; O[s] = pk(s, [T_('Find 1 type', chpick('Find 1 type', 'Find all the balls.', [T3('ball'), T3('leaf'), T3('ball'), T3('ball')], [0, 2, 3], ('Look', 'What is a ball?'), ('Yes or no?', 'Is it a {b:ball}?'), ('Circle', 'There are {y:3} balls.'), 'Look at <b>every</b> one.', '“This is a ball. This is not a ball.”'),
         [allof([T3('car'), T3('car'), T3('flower')], [0, 1], 'a car', 'cars', done=1)], [allof([T3('hat'), T3('apple'), T3('apple'), T3('apple')], [1, 2, 3], 'an apple', 'apples'), allof([T3('cup'), T3('spoon'), T3('spoon'), T3('cup')], [0, 3], 'a cup', 'cups', True)]),
         T_('Animals and toys', chjoin('Animals or toys?', 'Where does each one go?', [D2('cat', 48), D2('car', 48)], ['toys', 'animals'], [1, 0], ('Look', 'A cat and a car.'), ('Animals', 'A cat is an {b:animal}.'), ('Toys', 'A car is a {o:toy}.'), 'Each one goes to <b>1</b> group.', '“A cat is an animal.”'),
         [togroup('Match each one to its group.', [A_('fish', 'animals'), A_('ball', 'toys')], ['toys', 'animals'], '{N}: with the {g}.', 1)], [allof([T3('cat'), T3('cup'), T3('bird'), T3('fish')], [0, 2, 3], 'an animal', 'animals'), togroup('Match each one to its group.', [A_('bird', 'animals', 40), A_('car', 'toys', 40), A_('cat', 'animals', 40)], ['animals', 'toys'], '{N}: with the {g}.')])], [allof([T3('fish'), T3('spoon'), T3('cat')], [0, 2], 'an animal', 'animals')])

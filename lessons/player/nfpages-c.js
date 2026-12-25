@@ -140,6 +140,7 @@ html,body{background:#E9E6DF}
 body{font-family:Andika,'DejaVu Sans',sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
 @page{size:A4;margin:0}
 .tools{padding:10px;font:15px Lexend,system-ui;text-align:center}.tools button{font:700 16px Lexend,system-ui;padding:10px 18px;border-radius:10px;border:2px solid #1F4E8C;background:#1F4E8C;color:#fff;cursor:pointer}
+.sheet:after{content:'© 2027 Cultivating the Digital';position:absolute;left:0;right:0;bottom:4.2mm;text-align:center;font:400 6pt/2.2mm Lexend,sans-serif;color:#666}
 .sheet{width:210mm;height:297mm;margin:0 auto 10px;padding:9mm 12mm 7mm;display:flex;flex-direction:column;page-break-after:always;break-after:page;overflow:hidden;position:relative;background:#fff}
 @media print{html,body{background:#fff}.tools{display:none}.sheet{margin:0}}
 .top{display:flex;justify-content:space-between;align-items:flex-start;height:11mm}

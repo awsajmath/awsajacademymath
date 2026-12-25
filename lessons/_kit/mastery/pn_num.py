@@ -9,7 +9,7 @@ def dotsup(a, b, n=None, done=0):
 def two_col(k, a, b, done=0):
     """color a in red and b in blue"""
     n = a + b; per = 5 if n > 8 else n if n < 6 else -(-n // 2); sp = rows([k] * n, 0, 118, per=per, x0=6, y0=4, W=208); f = lambda c: things([k] * n, sp, z=38, col={i: '#F29B94' if i < a else B5 for i in range(n)} if c else None)
-    return dr(f'Color {a} red. Color {b} blue.', f(0), f(1), n, k, [f'Color [[{a}]] red and [[{b}]] blue.', f'In all: [[{n}]]'], (f'I color {a} red and {b} blue.', f'{a} and {b} make [{n}].'), [dict(k='partwhole', whole='?', parts=[a, b], answer=n), dict(k='tenframe', count=a, count2=b)], done, f'{a} red and {b} blue. That is {n} in all.', (f'{a} + {b} = ?', str(n), f'{a} and {b} make {n}.'))
+    return begun(dr(f'Color {a} red. Color {b} blue.', f(0), f(1), n, k, [f'Color [[{a}]] red and [[{b}]] blue.', f'In all: [[{n}]]'], (f'I color {a} red and {b} blue.', f'{a} and {b} make [{n}].'), [dict(k='partwhole', whole='?', parts=[a, b], answer=n), dict(k='tenframe', count=a, count2=b)], done, f'{a} red and {b} blue. That is {n} in all.', (f'{a} + {b} = ?', str(n), f'{a} and {b} make {n}.')), things([k] * n, sp, z=38, col={i: '#F29B94' for i in range(a)}), done)
 def chTwo(k, a, b):
     n = a + b; sp = rows([k] * n, 0, 118, per=5 if n > 8 else n if n < 6 else -(-n // 2), x0=6, y0=4, W=208); f = lambda p, q: things([k] * n, sp, z=38, col={i: '#F29B94' if i < p else B5 for i in range(q)})
     return chart('Color 2 parts', f'Color {a} red. Color {b} blue.', [('Color red', f'{{r:{a} red}}', f(a, a)), ('Color blue', f'{{b:{b} blue}}', f(a, n)), ('Say how many', f'{{y:{n}}} in all.', svg(130, choose([n], n, 65)))], 'Color <b>all</b> of them.', f'“{a} and {b} make {n}.”')
@@ -37,7 +37,7 @@ def lessons():
     # show a number
     N = [1, 2, 3]
     L('pk-represent-1-2-and-3', ('Count and circle the number', chPick(('t', 'cup', 2), N), [pick(('t', 'banana', 3), N, done=1)], [pick(('f', 2), N), color('spoon', 3, 4)]),
-      ('Show 1, 2 and 3', chDraw('ball', 3), [draw1('apple', 1, 1)], [ring('Circle 3 counters.', [('f', 2), ('f', 3), ('f', 1)], 3, True), drawn('spoon', 2)]), frame_(3, 'f'))
+      ('Show 1, 2 and 3', chDraw('ball', 3), [draw1('apple', 2, 1)], [ring('Circle 3 counters.', [('f', 2), ('f', 3), ('f', 1)], 3, True), draw1('spoon', 1)]), frame_(3, 'f'))
     N = [3, 4, 5]
     L('pk-represent-4-and-5', ('Count and circle the number', chPick(('t', 'leaf', 5), N), [pick(('t', 'fish', 4), N, done=1)], [pick(('f', 5), N), color('box', 4, 5)]),
       ('Show 4 and 5', chFill(5, 'f'), [frame_(4, 'f', done=1)], [match_([('p', 5, 1), ('p', 4, 1)], [('f', 4), ('f', 5)]), drawn('ball', 5)]), plate(4))
@@ -68,8 +68,8 @@ def lessons():
     L('pk-conceptual-subitising-to-10', ('See 2 parts', chPick(('d', 5, 3), [7, 8, 9], 'Find the parts'), [pick(('d', 3, 3), [5, 6, 7], Q, 1)], [pick(('d', 4, 5), N, Q), dotsup(5, 5)]),
       ('Make 2 parts', chTwo('circle', 5, 4), [two_col('ball', 5, 2, 1)], [ring('Circle 8 dots.', [('d', 6, 1), ('d', 6, 2)], 8, True), two_col('star', 6, 4)]), pick(('d', 6, 3), N, Q))
     # 1 more, 1 less
-    L('pk-1-more', ('1 more', chOne('apple', 3, 1), [one('fish', 2, 1, done=1)], [oneof(3, 1, [2, 4, 5]), one('ball', 4, 1)]), ('Draw 1 more', chOne('star', 2, 1, '1 more.'), [onedots(1, 1, 1)], [track_([1, 2, 3, 4, 5], 5, q='What is 1 more than 4?'), onedots(2, 1)]), one('flower', 1, 1))
-    L('pk-1-less', ('1 less', chOne('fish', 4, -1, '1 swims away.'), [one('car', 3, -1, '1 drives away.', 1)], [oneof(2, -1, [3, 1, 4]), one('ball', 5, -1)]), ('Draw 1 less', chOne('apple', 3, -1), [onedots(4, -1, 1)], [oneof(5, -1, [4, 2, 3]), onedots(3, -1)]), one('bird', 2, -1, '1 flies away.'))
+    L('pk-1-more', ('1 more', chOne('apple', 3, 1), [one('fish', 2, 1, done=1)], [oneof(3, 1, [2, 4, 5]), one('ball', 4, 1)]), ('Draw 1 more', chDots(2, 1), [onedots(1, 1, 1)], [track_([1, 2, 3, 4, 5], 5, q='What is 1 more than 4?'), onedots(2, 1)]), one('flower', 1, 1))
+    L('pk-1-less', ('1 less', chOne('fish', 4, -1, '1 swims away.'), [one('car', 3, -1, '1 drives away.', 1)], [oneof(2, -1, [3, 1, 4]), one('ball', 5, -1)]), ('Draw 1 less', chDots(3, -1), [onedots(4, -1, 1)], [oneof(5, -1, [4, 2, 3]), onedots(3, -1)]), one('bird', 2, -1, '1 flies away.'))
     # beyond 10
     N = [11, 12, 13]
     L('pk-build-numbers-beyond-10-10-13', ('Count 10 and more', chPick(('G', 12), N, '10 and some more'), [pick(('G', 11), N, done=1)], [pick(('G', 13), N), match_([('G', 12), ('G', 10)], [10, 12])]),
@@ -80,7 +80,7 @@ def lessons():
     O['pk-build-numbers-beyond-10-14-20']['types'][0]['own'][1] = colc(14)
     P13 = [10, 11, 12, 13]
     L('pk-continue-patterns-beyond-10-10-13', ('What comes next?', chTrack([9, 10, 11], 11), [track_([10, 11, 12], 12, done=1)], [track_([8, 9, 10], 10), track_(P13, 13, q='Color the number after 12.', col=True)]),
-      ('Find the missing number', chTrack(P13, 12), [track_(P13, 11, done=1)], [track_([11, 12, 13], 12, [13, 11, 12]), frame_(12, 'G', 10, q='What comes after 11? Draw it.')]), track_([11, 12, 13], 13, [11, 12, 13]))
+      ('Find the missing number', chTrack(P13, 12), [track_(P13, 11, done=1)], [track_([11, 12, 13], 12, [13, 11, 12]), frame_(12, 'G', 11, q='What comes after 11? Draw it.')]), track_([11, 12, 13], 13, [11, 12, 13]))
     L('pk-continue-patterns-beyond-10-14-20', ('What comes next?', chTrack([14, 15, 16], 16), [track_([13, 14, 15], 15, done=1)], [track_([17, 18, 19], 19), track_([14, 15, 16, 17], 17, q='Color the number after 16.', col=True)]),
       ('Find the missing number', chTrack([15, 16, 17, 18], 17), [track_([17, 18, 19, 20], 18, done=1)], [track_([13, 14, 15, 16], 14), frame_(16, 'G', 15, q='What comes after 15? Draw it.')]), track_([18, 19, 20], 20, [18, 19, 20]))
     L('pk-verbal-counting-beyond-20', ('What comes next?', chTrack([21, 22, 23], 23), [track_([20, 21, 22], 22, done=1)], [track_([24, 25, 26], 26), track_([23, 24, 25, 26], 24, q='Color the number after 23.', col=True)]),

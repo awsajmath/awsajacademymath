@@ -18,6 +18,8 @@
   "12d9e4dec8": "Choice of 2: cover one slot. Show the square slot and the triangle slot. Count the sides.",
   "b35a4c9e0d": "Give the first step: point to the roof and say triangle. Child finds the bottom shape.",
   "b1f3ccd660": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "9fcb73f393": "Act it out: give the real blue-green piece. Child flips it over on the space until it fits."
+  "9fcb73f393": "Act it out: give the real blue-green piece. Child flips it over on the space until it fits.",
+  "5886c2e159": "Choice of 2: cover one slot. Show the circle slot and the square slot. Ask, which is round?",
+  "7e489f2d46": "Choice of 2: show only the square and the circle. Count the sides of the space first."
  }
 }

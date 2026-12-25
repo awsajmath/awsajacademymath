@@ -427,5 +427,36 @@
    ]
   },
   "note": "A line between the other 2 corners is right too."
+ },
+ "youdo-4": {
+  "goal": "We find: the shapes we make when we cut.",
+  "steps": [
+   "Look at the line on the square.",
+   "Trace 1 piece. Count the sides. How many?",
+   "So we make 2 rectangles. Circle them."
+  ],
+  "why": "Each piece has 2 long sides and 2 short sides.",
+  "say": [
+   "I cut on the line.",
+   "1, 2, 3, 4 sides.",
+   "I made 2 rectangles."
+  ],
+  "answer": "We make 2 rectangles.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-6, -6, 516, 490], "marks": [["ring", 210, 0, 33, 184]]}, {"k": "own", "crop": [-6, -6, 516, 490], "marks": [["path", "M141.5 10h85v170h-85Z", "r"], ["t", 184, 26, "1", "k", 30], ["t", 210, 95, "2", "k", 30], ["t", 184, 164, "3", "k", 30], ["t", 158, 95, "?", "k", 30]]}, {"k": "own", "crop": [-6, -6, 516, 490], "marks": [["line", 226.5, 10, 226.5, 180, "r"], ["path", "M16 221h129a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-129a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "b"]]}]}
+ },
+ "youdo-5": {
+  "goal": "We find: the shape the 2 rectangles make.",
+  "steps": [
+   "Look at the 2 rectangles on top.",
+   "Put the red sides together. What shape?",
+   "So they make a square. Circle it."
+  ],
+  "why": "2 rectangles can join to make 1 square.",
+  "say": [
+   "I join 2 rectangles.",
+   "I made a square."
+  ],
+  "answer": "The 2 rectangles make the square.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-6, -6, 371, 546], "marks": [["path", "M100 1h50a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z", "y"], ["path", "M207 1h50a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z", "y"]]}, {"k": "own", "crop": [-6, -6, 371, 546], "marks": [["line", 158, 8, 158, 138, "r"], ["line", 200, 8, 200, 138, "r"]]}, {"k": "own", "crop": [-6, -6, 371, 546], "marks": [["line", 272, 191, 272, 321, "r"], ["path", "M204 173h137a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-137a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "b"]]}]}
  }
 }

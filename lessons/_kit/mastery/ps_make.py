@@ -119,6 +119,6 @@ def lessons():
     add('pk-decompose-shapes', 'Cut on the line', chCut(), [cut('sq', ['2 triangles', '2 squares'], 1), cut('rdiag', ['2 squares', '2 circles', '2 triangles']), cutline('diag')],
         'How many parts?', chParts(), [parts_('two', (1, 2, 3), 1), parts_('three', (2, 3, 4)), cutline('tri')], parts_('circ4', (3, 4, 5)))
     add('pk-copy-2-d-shape-pictures', 'Find the same picture', chSame3(), [same('house', 1, 1, 1), same('rocket', 2), missing('boat', 1)],
-        'What is missing?', chMiss(), [part('tree', 0, ['circle', 'rectangle', 'triangle'], 1), part('boat', 2, ['triangle', 'circle', 'square']), missing('house', 2)], same('face', 0))
+        'What is missing?', chMiss(), [missing('tree', 0, 1), part('boat', 2, ['triangle', 'circle', 'square']), missing('house', 2)], same('face', 0))
     return O
 def chWhich2(): f = lambda c: svg(110, pict('lollipop', 110, 55, 104, col={0: LB, 1: LO} if c else {})); L = ['circle', 'triangle', 'rectangle@90']; return ch('Which 2 shapes?', 'Look at the lollipop.', [('Look', 'It has 2 shapes.', f(0)), ('Find', 'A {b:circle} and a {o:rectangle}.', f(1)), ('Circle', 'Put a {g:ring} on them.', show(L, [0, 2], col={0: LB, 2: LO}))], 'Look at the <b>sides</b> of each shape.', 'A circle and a rectangle make a lollipop.')
