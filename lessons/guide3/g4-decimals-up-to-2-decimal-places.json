@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "The tenths column is empty, so we write 0.",
-   "ask": "What is the number?",
+   "say": "The 9 is in the hundredths column, so it is 9 hundredths.",
+   "ask": "What is the value of the 9?",
    "look_for": {
-    "right": "4, 0, 6. 4.06.",
-    "mistake": "Writes 4.6: leaves out the 0."
+    "right": "0.09 (9 hundredths)",
+    "mistake": "Writes 9 or 0.9: does not look at the column."
    }
   },
   {
    "n": 10,
-   "say": "Let's change 80 hundredths into tenths.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many tenths and hundredths are in 0.83?",
    "look_for": {
-    "right": "3. 8 tenths and 3 hundredths.",
-    "mistake": "Writes 80 tenths: does not change 80 hundredths into 8 tenths."
+    "right": "Dana: 3. 8 tenths and 3 hundredths.",
+    "mistake": "Yousef: does not change 80 hundredths into 8 tenths."
    }
   },
   {

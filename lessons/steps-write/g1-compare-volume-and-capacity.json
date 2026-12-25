@@ -63,19 +63,19 @@
   "answer": "B has more."
  },
  "ido-1": {
-  "goal": "We decide: is the volume in A more or less than in B?",
+  "goal": "We find: <, > or = for the water in A and B.",
   "steps": [
    "The glasses are the same.",
    "Find the water line in A and in B.",
-   "The water in A is higher.",
-   "So circle more. The volume in A is more than in B."
+   "A has less water. B has more.",
+   "So write <: A < B."
   ],
-  "why": "In the same glasses, the higher water is more volume.",
+  "why": "The open side of the sign faces the one with more water.",
   "say": [
    "Same glasses:",
    "higher water is more volume."
   ],
-  "answer": "The volume in A is more than the volume in B."
+  "answer": "A < B."
  },
  "ido-2": {
   "goal": "We decide: which has the greater capacity?",
@@ -93,19 +93,19 @@
   "answer": "B, the bucket, has the greater capacity."
  },
  "wedo-1": {
-  "goal": "We find: <, > or = for the water in A and B.",
+  "goal": "We decide: is the volume in A more or less than in B?",
   "steps": [
    "The glasses are the same.",
    "Find the water line in A and in B.",
-   "A has less water. B has more.",
-   "So write <: A < B."
+   "The water in A is higher.",
+   "So circle more. The volume in A is more than in B."
   ],
-  "why": "The open side of the sign faces the one with more water.",
+  "why": "In the same glasses, the higher water is more volume.",
   "say": [
    "Same glasses:",
    "higher water is more volume."
   ],
-  "answer": "A < B."
+  "answer": "The volume in A is more than the volume in B."
  },
  "wedo-3": {
   "goal": "We find: the glasses in order, least water first.",

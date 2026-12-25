@@ -1,0 +1,11 @@
+{
+ "id": "G4_Multiples",
+ "module": "lessons",
+ "gap": "The Exit asks if a number is a multiple and how you know. No I Do gives a reason why a number is not a multiple.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-4"
+  ]
+ ]
+}

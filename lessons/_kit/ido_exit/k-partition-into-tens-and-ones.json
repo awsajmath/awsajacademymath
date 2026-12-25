@@ -1,0 +1,181 @@
+{
+ "id": "K_Partition_into_tens_and_ones",
+ "module": "k_partition_into_tens_and_ones",
+ "gap": "The Exit asks how many tens and how many ones are in 35. The I Do problems write only the parts, like 40 and 7, not \"4 tens and 7 ones\".",
+ "new": {
+  "ido-1": {
+   "show": [
+    "40",
+    "3"
+   ],
+   "item": "dict(wide=True, prompt=\"Break apart 43 into tens and ones.\", svg=W(svg.side_by_side(TO(4, 3), pwm(43, None, None, orient=\"down\", r=58, fs=40, write=True), gap=50)), work=AN(fr(\"{B} tens and {B} ones\"), \"4\", \"3\"), a=\"40 and 3; 4 tens and 3 ones\", notes=\"4 rods are 4 tens. That is 40. 3 cubes are 3 ones. The parts are 40 and 3.\")",
+   "g": {
+    "intro": "In this problem we break apart 43. We say how many tens and how many ones.",
+    "teach": "4 rods are 4 tens. 4 tens is 40. 3 cubes are 3 ones. 43 is 40 and 3.",
+    "how": [
+     "Count the rods: 4 tens.",
+     "Count in 10s: 10, 20, 30, 40. Write 40 in a part.",
+     "Count the cubes: 3. Write 3 in the other part.",
+     "Write 4 tens and 3 ones."
+    ],
+    "say": "[4] *tens* is [40]. / [3] ones is [3]. | 43 is [40] and [3]. | [4] tens and [3] ones.",
+    "tier": "Smaller: 13 first. 1 ten and 3 ones. The parts are 10 and 3. Then 43.",
+    "watch": "Writing 4 in the part. Response: “4 rods. Count in 10s: 10, 20, 30, 40.”",
+    "concrete": [
+     "Build 43 with 4 rods and 3 cubes.",
+     "Slide the rods to one part. Count: 10, 20, 30, 40.",
+     "Slide the cubes to the other part. Count: 1, 2, 3."
+    ],
+    "visual": [
+     "Point to the rods. Say 4 tens. Write 40.",
+     "Point to the cubes. Say 3 ones. Write 3.",
+     "Write 4 tens and 3 ones."
+    ],
+    "words": "How many rods? What are they worth? How many cubes?",
+    "best": [
+     {
+      "k": "partwhole",
+      "whole": 43,
+      "parts": [
+       "?",
+       "?"
+      ],
+      "answers": [
+       40,
+       3
+      ]
+     },
+     {
+      "k": "bundles",
+      "tens": 4,
+      "ones": 3
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "T",
+       "O"
+      ],
+      "digits": 43
+     }
+    ]
+   },
+   "g3": {
+    "say": "I count the rods. 4 tens is 40. I count the cubes: 3 ones.",
+    "ask": "How many tens? How many ones?",
+    "right": "40 and 3. 4 tens and 3 ones",
+    "mistake": "Writes 4 in the part: forgets 4 tens is 40."
+   },
+   "steps": {
+    "goal": "We find: the parts of 43, in tens and ones.",
+    "steps": [
+     "43 is the whole.",
+     "Count the rods: 4 tens. 4 tens is 40.",
+     "Count the cubes: 3 ones.",
+     "So the parts are 40 and 3: 4 tens and 3 ones."
+    ],
+    "why": "4 tens is 40. 40 and 3 make 43.",
+    "say": [
+     "The whole is 43.",
+     "4 tens is 40.",
+     "3 ones is 3."
+    ],
+    "answer": "The parts are 40 and 3: 4 tens and 3 ones.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        4,
+        3,
+        {
+         "lab": "43"
+        }
+       ],
+       [
+        "pw",
+        "43",
+        [
+         "?",
+         "?"
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        4,
+        0,
+        {
+         "lab": "4 tens"
+        }
+       ],
+       [
+        "pw",
+        "43",
+        [
+         "40",
+         "?"
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        0,
+        3,
+        {
+         "lab": "3 ones"
+        }
+       ],
+       [
+        "pw",
+        "43",
+        [
+         "40",
+         "3"
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        4,
+        3,
+        {}
+       ],
+       [
+        "pw",
+        "43",
+        [
+         "40",
+         "3"
+        ]
+       ],
+       [
+        "eq",
+        "{b:4} tens and {b:3} ones",
+        32
+       ]
+      ]
+     }
+    ]
+   },
+   "materials": "4 ten rods, 3 ones cubes, 1 part-whole mat"
+  }
+ }
+}

@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "1 m is 100 cm, so multiply by 100.",
-   "ask": "What is 6 m in cm?",
+   "say": "1 m is 100 cm, so multiply by 100. The digits move 2 places left.",
+   "ask": "What is 12.5 m in cm?",
    "look_for": {
-    "right": "600 cm",
-    "mistake": "Writes 60: multiplies by 10."
+    "right": "1,250 cm",
+    "mistake": "Writes 125: moves the digits only 1 place."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "1 cm is 10 mm, and 100 cm is 1 m.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 8 cm in mm, and 350 cm in m and cm?",
    "look_for": {
-    "right": "80 mm; 3 m 50 cm",
-    "mistake": "Writes 35 m: divides 350 by 10."
+    "right": "Omar: 80 mm; 3 m 50 cm",
+    "mistake": "Reem: divides by 10, not by 100."
    }
   },
   {

@@ -25,6 +25,7 @@
   "10a7346b81": "The 3 means [15 minutes]. / Evening is p.m. | It is [5:15 p.m.]",
   "6f53350b42": "Just after *midnight* / is a.m. | [5] minutes past 12 / is [12:05 a.m.]",
   "4bb9d2c385": "The hour hand goes around / [2 times] a day. | 7:00 happens [2] times. / a.m. is the [morning] one.",
-  "32c50bc2ee": "5 to 8 / is *before 8*. | 5 to 8 is [7:55], / not 8:05."
+  "32c50bc2ee": "5 to 8 / is *before 8*. | 5 to 8 is [7:55], / not 8:05.",
+  "cda1dda6c4": "Night before *midnight* / is p.m. | 40 minutes past 11 / is [11:40 p.m.]"
  }
 }

@@ -31,21 +31,21 @@
   "answer": "The factors of 6 are 1, 2, 3 and 6."
  },
  "ido-1": {
-  "goal": "We find: all the factor pairs and factors of 18.",
+  "goal": "We decide: is Noor right that 3.5 is a factor of 21?",
   "steps": [
-   "Go in order. Start at 1: 1 × 18 = 18.",
-   "Try 2: 2 × 9 = 18.",
-   "Try 3: 3 × 6 = 18.",
-   "4 and 5 do not work. 6 is in a pair already. Stop.",
-   "So the factors of 18 are 1, 2, 3, 6, 9 and 18."
+   "Factors are whole numbers.",
+   "3.5 is not a whole number.",
+   "The factors of 21: 1 × 21 and 3 × 7.",
+   "So circle No. The factors of 21 are 1, 3, 7 and 21."
   ],
-  "why": "1 × 18, 2 × 9 and 3 × 6 each make 18. Every other number leaves a remainder.",
+  "why": "3.5 × 6 = 21 is true, but factors must be whole numbers.",
   "say": [
-   "Go in order from 1.",
-   "Stop when the pairs repeat.",
-   "18 has 6 factors."
+   "Factors are whole numbers.",
+   "3.5 is not a factor.",
+   "The factors are 1, 3, 7, 21."
   ],
-  "answer": "The factors of 18 are 1, 2, 3, 6, 9 and 18."
+  "answer": "No. Factors are whole numbers. The factors of 21 are 1, 3, 7 and 21.",
+  "pic": {"fp": "1wu0bv3", "make": [["Take 21 counters. Make 3 equal rows of 7. 3 and 7 are factors of 21.", {"k": "arr", "r": 3, "c": 7}], ["Make 1 row of 21. 1 and 21 are factors of 21.", {"k": "arr", "r": 1, "c": 21}], ["Try 3.5 rows of 6. The last row is only half a row. Is it a whole row?", {"k": "arr", "r": 4, "c": 6, "on": 21, "hr": [3]}]], "see": [["6 jumps of 3.5 land on 21. The multiplication 3.5 × 6 = 21 is true.", {"k": "line", "lo": 0, "hi": 21, "step": 0.5, "lab": 7, "jumps": [[0.0, 3.5, "3.5"], [3.5, 7.0, "3.5"], [7.0, 10.5, "3.5"], [10.5, 14.0, "3.5"], [14.0, 17.5, "3.5"], [17.5, 21.0, "3.5"]]}], ["Now look at 3.5. It is between 3 and 4. Is it a whole number?", {"k": "line", "lo": 0, "hi": 5, "step": 0.5, "lab": 1, "pts": [[3.5, "3.5", "r"]]}], ["Factors are whole numbers. Draw all the full rows of 21 squares. Look at the side numbers.", {"k": "shape", "shapes": [{"p": [[0, 0], [21, 0], [21, 1], [0, 1]], "grid": true, "t": "1 × 21"}, {"p": [[0, 0], [7, 0], [7, 3], [0, 3]], "grid": true, "t": "3 × 7"}]}], ["So circle Yes or No for Noor. Write why. List the factors of 21.", [{"k": "eq", "rows": ["3.5 is a factor of 21."]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
  },
  "ido-2": {
   "goal": "We find: all the factors of 24, working in order.",
@@ -562,20 +562,20 @@
   "ask": "Circle Yes or No: 7 is a factor of 28. {*Yes|No} // [7] is a factor of [28] because [7] × [4] = [28]."
  },
  "youdo-9": {
-  "goal": "We decide: is Noor right that 3.5 is a factor of 21?",
+  "goal": "We find: all the factor pairs and factors of 18.",
   "steps": [
-   "Factors are whole numbers.",
-   "3.5 is not a whole number.",
-   "The factors of 21: 1 × 21 and 3 × 7.",
-   "So circle No. The factors of 21 are 1, 3, 7 and 21."
+   "Go in order. Start at 1: 1 × 18 = 18.",
+   "Try 2: 2 × 9 = 18.",
+   "Try 3: 3 × 6 = 18.",
+   "4 and 5 do not work. 6 is in a pair already. Stop.",
+   "So the factors of 18 are 1, 2, 3, 6, 9 and 18."
   ],
-  "why": "3.5 × 6 = 21 is true, but factors must be whole numbers.",
+  "why": "1 × 18, 2 × 9 and 3 × 6 each make 18. Every other number leaves a remainder.",
   "say": [
-   "Factors are whole numbers.",
-   "3.5 is not a factor.",
-   "The factors are 1, 3, 7, 21."
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "18 has 6 factors."
   ],
-  "answer": "No. Factors are whole numbers. The factors of 21 are 1, 3, 7 and 21.",
-  "pic": {"fp": "1wu0bv3", "make": [["Take 21 counters. Make 3 equal rows of 7. 3 and 7 are factors of 21.", {"k": "arr", "r": 3, "c": 7}], ["Make 1 row of 21. 1 and 21 are factors of 21.", {"k": "arr", "r": 1, "c": 21}], ["Try 3.5 rows of 6. The last row is only half a row. Is it a whole row?", {"k": "arr", "r": 4, "c": 6, "on": 21, "hr": [3]}]], "see": [["6 jumps of 3.5 land on 21. The multiplication 3.5 × 6 = 21 is true.", {"k": "line", "lo": 0, "hi": 21, "step": 0.5, "lab": 7, "jumps": [[0.0, 3.5, "3.5"], [3.5, 7.0, "3.5"], [7.0, 10.5, "3.5"], [10.5, 14.0, "3.5"], [14.0, 17.5, "3.5"], [17.5, 21.0, "3.5"]]}], ["Now look at 3.5. It is between 3 and 4. Is it a whole number?", {"k": "line", "lo": 0, "hi": 5, "step": 0.5, "lab": 1, "pts": [[3.5, "3.5", "r"]]}], ["Factors are whole numbers. Draw all the full rows of 21 squares. Look at the side numbers.", {"k": "shape", "shapes": [{"p": [[0, 0], [21, 0], [21, 1], [0, 1]], "grid": true, "t": "1 × 21"}, {"p": [[0, 0], [7, 0], [7, 3], [0, 3]], "grid": true, "t": "3 × 7"}]}], ["So circle Yes or No for Noor. Write why. List the factors of 21.", [{"k": "eq", "rows": ["3.5 is a factor of 21."]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
+  "answer": "The factors of 18 are 1, 2, 3, 6, 9 and 18."
  }
 }

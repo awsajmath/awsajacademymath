@@ -80,24 +80,22 @@
   "answer": "A rectangular prism has 6 faces."
  },
  "ido-1": {
-  "goal": "We find: how many faces a pyramid has.",
+  "goal": "We find: how many faces each shape has.",
   "steps": [
-   "A face is a flat surface. Count the face on the bottom too.",
-   "Count the square face on the bottom: 1.",
-   "Count the triangle faces around the sides: 4.",
-   "Add the 2 numbers.",
-   "So 1 + 4 = 5. The pyramid has 5 faces: 1 square and 4 triangles."
+   "A face is flat.",
+   "The pyramid: 1 square face on the bottom.",
+   "Count the 4 triangle faces. 1 + 4 = 5.",
+   "The cone: 1 flat circle on the bottom. The side is curved. It is not a face.",
+   "So A has 5 faces. B has 1 face."
   ],
-  "why": "Counting in parts, hidden faces too, counts each face once.",
+  "why": "A face is a flat surface.",
   "say": [
-   "1 square and 4 triangles.",
-   "1 + 4 = 5.",
-   "The pyramid has 5 faces."
+   "A face is flat.",
+   "The pyramid has 5 faces.",
+   "The cone has 1 face."
   ],
-  "answer": "A square-based pyramid has 5 faces: 1 square and 4 triangles.",
-  "keep": [{"k": "own", "marks": [], "crop": [0.0, 0.0, 368.0, 162.0]}, {"k": "own", "marks": [["ring", 268, 50, 50, 50]], "crop": [0.0, 0.0, 368.0, 162.0]}, {"k": "own", "marks": [["ring", 276, 21, 34, 34], ["ring", 318, 58, 34, 34], ["ring", 276, 95, 34, 34], ["ring", 233, 58, 34, 34]], "crop": [0.0, 0.0, 368.0, 162.0]}, [{"k": "own", "marks": [], "crop": [0.0, 0.0, 368.0, 162.0], "h": 200}, {"k": "eq", "rows": ["1 + 4 = ?"]}], [{"k": "own", "marks": [], "crop": [0.0, 0.0, 368.0, 162.0], "h": 200}, {"k": "eq", "rows": ["1 + 4 = 5"]}]],
-  "seePics": [-1, -1, -1, -1, -1, {"k": "eq", "rows": ["1 + 4 = ?"]}, {"k": "eq", "rows": ["faces: ?", "squares: ?", "triangles: ?"]}],
-  "makePics": [{"k": "own", "marks": [], "crop": [0, 0, 178, 162]}, {"k": "own", "marks": [["dot", 293, 75, "r"], ["dot", 293, 34, "r"], ["dot", 334, 75, "r"]], "crop": [0.0, 0.0, 368.0, 162.0]}, {"k": "own", "marks": [["dot", 293, 75, "r"], ["dot", 293, 34, "r"], ["dot", 334, 75, "r"], ["dot", 293, 116, "r"], ["dot", 252, 75, "r"]], "crop": [0.0, 0.0, 368.0, 162.0]}]
+  "answer": "A has 5 faces. B has 1 face and 1 curved surface.",
+  "pic": {"make": [["Hold a square-based pyramid. Touch the face on the bottom. What shape is it?", {"k": "gk", "p": [["row", ["sol", "pyramid", "A"], ["sh", "square", {"z": 80}], {"gap": 30}]]}], ["Put a dot on each side face. How many triangles?", {"k": "gk", "p": [["row", ["sol", "pyramid", "A"], ["sh", "square", {"z": 80}], {"gap": 30}], ["row", ["sh", "triangle", {"z": 80}], ["sh", "triangle", {"z": 80}], ["sh", "triangle", {"z": 80}], ["sh", "triangle", {"z": 80}], {"gap": 20}]]}], ["Hold a cone. Slide your hand around the side. Is it flat?", {"k": "gk", "p": [["sol", "cone", "B"]]}], ["Stand the cone on paper. Draw around it.", {"k": "gk", "p": [["row", ["sol", "cone", "B"], ["sh", "circle", {"z": 80}], {"gap": 30}]]}]], "see": [["Look at the pyramid. Count all its faces.", {"k": "gk", "p": [["row", ["sol", "pyramid", "A"], ["sh", "square", {"z": 80}], {"gap": 30}], ["row", ["sh", "triangle", {"z": 80}], ["sh", "triangle", {"z": 80}], ["sh", "triangle", {"z": 80}], ["sh", "triangle", {"z": 80}], {"gap": 20}]]}], ["Look at the cone. Find its flat face.", {"k": "gk", "p": [["row", ["sol", "cone", "B"], ["sh", "circle", {"z": 80}], {"gap": 30}]]}]], "write": [{"k": "gk", "p": [["row", ["sol", "pyramid", "A"], ["sol", "cone", "B"], {"gap": 70}]]}, {"k": "gk", "p": [["row", ["sol", "pyramid", "A"], ["sh", "square", {"z": 80, "lab": "1"}], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["sol", "pyramid", "A"], ["sh", "square", {"z": 80, "lab": "1"}], {"gap": 30}], ["row", ["sh", "triangle", {"z": 80, "lab": "2"}], ["sh", "triangle", {"z": 80, "lab": "3"}], ["sh", "triangle", {"z": 80, "lab": "4"}], ["sh", "triangle", {"z": 80, "lab": "5"}], {"gap": 20}]]}, {"k": "gk", "p": [["row", ["sol", "cone", "B"], ["sh", "circle", {"z": 80, "lab": "flat"}], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["sol", "pyramid", "A"], ["sol", "cone", "B"], {"gap": 70}], ["eq", "A {b:5} faces", 34], ["eq", "B {b:1} face", 34]]}]}
  },
  "youdo-0": {
   "goal": "We find: how many faces the cube has.",

@@ -68,22 +68,22 @@
   "keep": [{"k": "own"}, {"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, [{"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, {"k": "gk", "p": [["trk", ["7 ?", "8 ?", "9 ?", "10 ?"], {}]]}], [{"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, {"k": "gk", "p": [["row", ["sol", "cone", "7"], ["sol", "cuboid", "8"], ["sol", "pyramid", "9"], ["trk", ["?"], {}]]]}], [{"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, {"k": "gk", "p": [["row", ["sol", "cone", "7"], ["sol", "cuboid", "8"], ["sol", "pyramid", "9"], ["sol", "cone", "10"]]]}, {"k": "gk", "p": [["opt", [["cone", "now"], "rectangular prism", "pyramid"], {"per": 4}]]}]]
  },
  "ido-1": {
-  "goal": "We find: the next shape in the pattern.",
+  "goal": "We find: the 8th shape in the pattern.",
   "steps": [
    "Touch each solid and say its name.",
-   "The part that repeats is cone, rectangular prism, pyramid. Ring each part.",
-   "Look at the last ring. Say the part from its start. Keep going past the end of the row.",
-   "So the next shape is a rectangular prism. Circle rectangular prism."
+   "The part that repeats is cylinder, cone, cube.",
+   "6 shapes are 2 parts. Start the part again: the 7th is a cylinder.",
+   "Go 1 more. What comes after a cylinder?",
+   "So the 8th shape is a cone. Circle cone."
   ],
   "why": "The same 3 solids repeat in the same order.",
   "say": [
-   "Cone, rectangular prism, pyramid repeats.",
-   "Say the part from the start.",
-   "Next comes a rectangular prism."
+   "Cylinder, cone, cube repeats.",
+   "The 7th is a cylinder.",
+   "The 8th is a cone."
   ],
-  "answer": "rectangular prism",
-  "note": "The shapes are only in the card's picture; they are taken from the key and guide.",
-  "keep": [0, 1, 2, [{"k": "own", "marks": [["fill", 594, 8, 75, 75, "w"], ["path", "M661.6 65.5L661.6 41.4L647.1 51.6L647.1 75.7Z", "b"], ["path", "M598.4 66.0L647.1 75.7L647.1 51.6L598.4 41.9Z", "b"], ["path", "M612.9 31.7L661.6 41.4L647.1 51.6L598.4 41.9Z", "b"]]}, {"k": "gk", "p": [["opt", [["cone", "dim"], ["rectangular prism", "now"], ["pyramid", "dim"]]]]}]]
+  "answer": "cone",
+  "pic": {"make": [["Lay out cylinder, cone, cube, cylinder, cone, cube.", {"k": "gk", "p": [["row", ["sol", "cylinder", "1"], ["sol", "cone", "2"], ["sol", "cube", "3"], ["sol", "cylinder", "4"], ["sol", "cone", "5"], ["sol", "cube", "6"], {"gap": 4}]]}], ["Start again. Put a cylinder next. It is number 7.", [{"k": "gk", "p": [["row", ["sol", "cylinder", "1"], ["sol", "cone", "2"], ["sol", "cube", "3"], ["sol", "cylinder", "4"], ["sol", "cone", "5"], ["sol", "cube", "6"], {"gap": 4}]]}, {"k": "gk", "p": [["row", ["sol", "cylinder", "7"], ["trk", ["8 ?"], {}], {"gap": 30}]]}]], ["What comes after the cylinder? Put it next.", [{"k": "gk", "p": [["row", ["sol", "cylinder", "1"], ["sol", "cone", "2"], ["sol", "cube", "3"], ["sol", "cylinder", "4"], ["sol", "cone", "5"], ["sol", "cube", "6"], {"gap": 4}]]}, {"k": "gk", "p": [["row", ["sol", "cylinder", "7"], ["trk", ["8 ?"], {}], {"gap": 30}]]}]]], "see": [["Touch each shape. Say its name.", {"k": "gk", "p": [["row", ["sol", "cylinder", "1"], ["sol", "cone", "2"], ["sol", "cube", "3"], ["sol", "cylinder", "4"], ["sol", "cone", "5"], ["sol", "cube", "6"], {"gap": 4}]]}], ["What part repeats? Say it.", {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "cone", "cone"], ["sol", "cube", "cube"], {"gap": 30}]]}], ["Say the part again from the start. Go on to 7, then 8.", [{"k": "gk", "p": [["row", ["sol", "cylinder", "1"], ["sol", "cone", "2"], ["sol", "cube", "3"], ["sol", "cylinder", "4"], ["sol", "cone", "5"], ["sol", "cube", "6"], {"gap": 4}]]}, {"k": "gk", "p": [["row", ["trk", ["7 ?"], {}], ["trk", ["8 ?"], {}], {"gap": 30}]]}]]], "write": [{"k": "gk", "p": [["row", ["sol", "cylinder", "1"], ["sol", "cone", "2"], ["sol", "cube", "3"], ["sol", "cylinder", "4"], ["sol", "cone", "5"], ["sol", "cube", "6"], {"gap": 4}]]}, {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "cone", "cone"], ["sol", "cube", "cube"], {"gap": 30}]]}, [{"k": "gk", "p": [["row", ["sol", "cylinder", "1"], ["sol", "cone", "2"], ["sol", "cube", "3"], ["sol", "cylinder", "4"], ["sol", "cone", "5"], ["sol", "cube", "6"], {"gap": 4}]]}, {"k": "gk", "p": [["row", ["sol", "cylinder", "7"], ["trk", ["8 ?"], {}], {"gap": 30}]]}], [{"k": "gk", "p": [["row", ["sol", "cylinder", "1"], ["sol", "cone", "2"], ["sol", "cube", "3"], ["sol", "cylinder", "4"], ["sol", "cone", "5"], ["sol", "cube", "6"], {"gap": 4}]]}, {"k": "gk", "p": [["row", ["sol", "cylinder", "7"], ["trk", ["8 ?"], {}], {"gap": 30}]]}], [{"k": "gk", "p": [["row", ["sol", "cylinder", "1"], ["sol", "cone", "2"], ["sol", "cube", "3"], ["sol", "cylinder", "4"], ["sol", "cone", "5"], ["sol", "cube", "6"], {"gap": 4}]]}, {"k": "gk", "p": [["row", ["sol", "cylinder", "7"], ["sol", "cone", "8"], {"gap": 30}]]}, {"k": "gk", "p": [["opt", ["cylinder", ["cone", "now"], "cube"], {}]]}]]}
  },
  "wedo-1": {
   "goal": "We find: the next 2 shapes in the pattern.",

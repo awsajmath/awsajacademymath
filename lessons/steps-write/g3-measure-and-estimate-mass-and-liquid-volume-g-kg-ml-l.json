@@ -96,17 +96,19 @@
  "ido-1": {
   "goal": "We find: the volume of water.",
   "steps": [
-   "Find the top of the water.",
-   "The top of the water is right on a labeled mark.",
-   "So read the label. The volume is 600 mL."
+   "Find 2 labeled marks: 300 mL and 400 mL. There are 2 small steps between them.",
+   "100 ÷ 2 = 50. Each step is 50 mL.",
+   "Start at 300 mL. Count on 1 step of 50 mL.",
+   "So 300 + 50 = 350. The volume is 350 mL."
   ],
-  "why": "When the top of the water is on a label, the label is the reading.",
+  "why": "The 2 equal steps share 100 mL. We count on from the last label.",
   "say": [
-   "The water is on a label.",
-   "I read the label.",
-   "The volume is 600 mL."
+   "Each step is 50 mL.",
+   "I start at 300.",
+   "I count on 1 step.",
+   "The volume is 350 mL."
   ],
-  "answer": "600 mL"
+  "answer": "350 mL"
  },
  "wedo-0": {
   "goal": "We find: the mass on the scale.",
@@ -126,19 +128,17 @@
  "wedo-1": {
   "goal": "We find: the volume of water.",
   "steps": [
-   "Find 2 labeled marks: 300 mL and 400 mL. There are 2 small steps between them.",
-   "100 ÷ 2 = 50. Each step is 50 mL.",
-   "Start at 300 mL. Count on 1 step of 50 mL.",
-   "So 300 + 50 = 350. The volume is 350 mL."
+   "Find the top of the water.",
+   "The top of the water is right on a labeled mark.",
+   "So read the label. The volume is 600 mL."
   ],
-  "why": "The 2 equal steps share 100 mL. We count on from the last label.",
+  "why": "When the top of the water is on a label, the label is the reading.",
   "say": [
-   "Each step is 50 mL.",
-   "I start at 300.",
-   "I count on 1 step.",
-   "The volume is 350 mL."
+   "The water is on a label.",
+   "I read the label.",
+   "The volume is 600 mL."
   ],
-  "answer": "350 mL"
+  "answer": "600 mL"
  },
  "youdo-0": {
   "goal": "We find: the mass on the scale.",

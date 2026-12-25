@@ -68,37 +68,23 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
-  "goal": "We find: where the comma goes in 367842.",
+  "goal": "We find: the numeral and the value of the 3.",
   "steps": [
-   "Start at the ones, on the right.",
-   "Count 3 digits: 842.",
-   "The digits 367 are left. They are the thousands.",
-   "So put 1 comma: 367,842."
+   "Millions: six. Write 6.",
+   "Thousands: three hundred five. Write 3, 0, 5.",
+   "Ones: seventy-two. No hundreds. Write 0, 7, 2.",
+   "Now ring the 3. It is in the hundred thousands place.",
+   "So the numeral is 6,305,072 and the 3 is worth 300,000."
   ],
-  "why": "We count 3 digits from the ones, not from the left.",
+  "why": "Each group after a comma has 3 digits. A 0 holds each empty place.",
   "say": [
-   "Start at the ones.",
-   "Count 3 digits.",
-   "Then write a comma."
+   "Millions: 6.",
+   "Thousands: 305.",
+   "Ones: 072."
   ],
-  "answer": "367,842.",
-  "pic": {
-   "fp": "14byuk4",
-   "make": [
-    ["Make 367842 with 6 digit cards.", {"k": "cards", "items": ["3", "6", "7", "8", "4", "2"], "w": 6}],
-    ["Amir makes these groups. Start on the right. How many digits are in the last group?", {"k": "cards", "items": ["3", "678", ["42", "? digits"]], "now": [2]}],
-    ["The last group has only 2 digits. Every group on the right needs 3 digits.", {"k": "cards", "items": ["3", "678", ["42", "2 digits"]], "now": [2]}],
-    ["Put the cards together again. Start at the ones. Slide 3 cards to the right.", {"k": "cards", "items": ["3", "6", "7", "8", "4", "2"], "w": 6, "now": [3, 4, 5]}]
-   ],
-   "see": [
-    ["Look at the 6 digits in the chart. There is no comma yet.", {"k": "own", "marks": []}],
-    ["Find the ones on the right. Count 3 digits to the left. Which 3 digits?", {"k": "own", "marks": [["path", "M324,38 H388 V100 H324 Z", "r"], ["arrow", 380, 112, 200, 112, "r"]], "crop": [-10, -8, 412, 120]}],
-    ["The 3 digits are 842. This group is complete.", {"k": "own", "marks": [["path", "M196,38 H388 V100 H196 Z", "r"]], "crop": [-10, -8, 412, 120]}],
-    ["Which digits are left? They are the thousands.", {"k": "own", "marks": [["path", "M196,38 H388 V100 H196 Z", "r"], ["path", "M4,38 H194 V100 H4 Z", "p"]], "crop": [-10, -8, 412, 120]}],
-    ["So put a comma between the two groups. Write the number.", [{"k": "own", "marks": [["path", "M196,38 H388 V100 H196 Z", "r"], ["path", "M4,38 H194 V100 H4 Z", "p"]], "crop": [-10, -8, 412, 120], "h": 170}, {"k": "cards", "items": [["3,678,42", "Amir's commas"], ["?", "your comma"]]}]]
-   ]
-  },
-  "fill": ["367,842"]
+  "answer": "6,305,072. The 3 is worth 300,000.",
+  "keep": [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,???,???"], "same": true}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,???"], "same": true}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,072"], "same": true}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,072"], "same": true, "ring": [[0, "HTh"]]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,072", "300,000"], "same": true, "ring": [[0, "HTh"]]}],
+  "pic": {"make": [["Lay a 6 card in the millions.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,???,???"], "same": true}], ["Lay 3, 0 and 5 in the thousands group. No ten thousands: use a 0 card.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,???"], "same": true}], ["Seventy-two has no hundreds. What card goes in the hundreds place?", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,?72"], "same": true}]], "see": [["Read one group at a time. Write 1 digit in each place.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,072"], "same": true}], ["Find the 3. What place is it in?", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,072"], "same": true, "ring": [[0, "HTh"]]}]], "write": [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,???,???"], "same": true}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,???"], "same": true}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,072"], "same": true}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,072"], "same": true, "ring": [[0, "HTh"]]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,072", "300,000"], "same": true, "ring": [[0, "HTh"]]}]}
  },
  "pre-0": {
   "goal": "We find: the value of the 4 in 415,208.",

@@ -1,0 +1,11 @@
+{
+ "id": "G1_Multiplication_sentences",
+ "module": "g1_multiplication_sentences",
+ "gap": "The Exit gives the answer, 12, and asks for a multiplication. Both I Dos only go from a picture to the total.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-7"
+  ]
+ ]
+}

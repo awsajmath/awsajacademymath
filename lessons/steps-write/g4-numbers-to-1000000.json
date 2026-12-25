@@ -127,36 +127,22 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
-  "goal": "We find: the number after adding 3 counters to the ten thousands of 406,320.",
+  "goal": "We find: the numeral, then the value of the 2.",
   "steps": [
-   "The ten thousands digit is 0.",
-   "Add 3 counters: 0 becomes 3.",
-   "So the number is 436,320."
+   "Four hundred twenty thousand: write 420 before the comma.",
+   "Thirty-six is 3 tens and 6 ones. There are no hundreds: write 0.",
+   "The numeral is 420,036.",
+   "Find the 2. It is in the ten thousands column.",
+   "So the 2 is worth 2 ten thousands: 20,000."
   ],
-  "why": "Adding 3 ten thousands changes only that digit here.",
+  "why": "After the comma there are always 3 digits. The column of a digit gives its value.",
   "say": [
-   "Find ten thousands.",
-   "0 becomes 3.",
-   "436,320."
+   "420 before the comma.",
+   "036 after it.",
+   "The 2 is worth 20,000."
   ],
-  "answer": "436,320",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "pic": {
-   "fp": "ik8uc5",
-   "make": [
-    ["Make 406,320 with counters. How many ten thousands are there?", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "Th": 6, "H": 3, "T": 2}], "hl": ["TTh"]}],
-    ["There are 0 ten thousands. Take 3 more counters. Put them in the ten thousands.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "TTh": 3, "Th": 6, "H": 3, "T": 2}], "add": {"TTh": 3}}],
-    ["Count each column again. Read the new number.", {"+": 1, "add": {}, "hl": ["TTh"]}]
-   ],
-   "see": [
-    ["Look at the chart. The red ring is on the ten thousands.", {"k": "own", "marks": []}],
-    ["Count the counters in each column. How many are in the ten thousands?", {"k": "own", "marks": [["t", 37, 232, "4", "r", 32], ["t", 103, 232, "?", "r", 32], ["t", 169, 232, "6", "r", 32], ["t", 235, 232, "3", "r", 32], ["t", 301, 232, "2", "r", 32], ["t", 367, 232, "0", "r", 32]], "crop": [0, 0, 404, 254]}],
-    ["There are none. The number is 406,320.", {"k": "own", "marks": [["t", 37, 232, "4", "r", 32], ["t", 103, 232, "0", "r", 32], ["t", 169, 232, "6", "r", 32], ["t", 235, 232, "3", "r", 32], ["t", 301, 232, "2", "r", 32], ["t", 367, 232, "0", "r", 32]], "crop": [0, 0, 404, 254]}],
-    ["Add 3 counters to the ten thousands. 0 + 3 = ?", {"k": "own", "marks": [["path", "M80.5,90 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z", "r"], ["path", "M105.5,90 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z", "r"], ["path", "M93,115 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z", "r"], ["t", 37, 232, "4", "r", 32], ["t", 103, 232, "?", "r", 32], ["t", 169, 232, "6", "r", 32], ["t", 235, 232, "3", "r", 32], ["t", 301, 232, "2", "r", 32], ["t", 367, 232, "0", "r", 32]], "crop": [0, 0, 404, 254]}],
-    ["So write the new number. Only the ten thousands digit changes.", {"k": "own", "marks": [["path", "M80.5,90 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z", "r"], ["path", "M105.5,90 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z", "r"], ["path", "M93,115 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z", "r"], ["t", 37, 232, "4", "r", 32], ["t", 103, 232, "?", "r", 32], ["t", 169, 232, "6", "r", 32], ["t", 235, 232, "3", "r", 32], ["t", 301, 232, "2", "r", 32], ["t", 367, 232, "0", "r", 32]], "crop": [0, 0, 404, 254]}]
-   ]
-  },
-  "fill": ["3"]
+  "answer": "420,036. The 2 is worth 20,000.",
+  "pic": {"first": 1, "make": [["Put 4 counters in HTh and 2 in TTh: four hundred twenty thousand.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "TTh": 2}]}], ["Put 3 in the tens and 6 in the ones: thirty-six.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "TTh": 2, "T": 3, "O": 6}]}], ["Which 2 places are empty? Write 0 there.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "TTh": 2, "T": 3, "O": 6}], "hl": ["Th", "H"]}]], "see": [["Read the words. “Thousand” is where the comma goes.", {"k": "tab", "head": ["before the comma", "after the comma"], "rows": [["four hundred twenty thousand", "thirty-six"]]}], ["Write 420 before the comma. How many digits come after it?", {"k": "pv", "rows": ["420,???"], "cols": "HTh TTh Th H T O"}], ["Always 3 digits. Thirty-six is 036.", {"k": "pv", "rows": ["420,036"], "cols": "HTh TTh Th H T O", "hl": ["H", "T", "O"]}], ["Now ring the 2. Which column is it in?", {"k": "pv", "rows": ["420,036"], "cols": "HTh TTh Th H T O", "ring": [[0, "TTh"]]}]], "write": [{"k": "pv", "rows": ["420,???"], "cols": "HTh TTh Th H T O", "hl": ["HTh", "TTh", "Th"]}, {"k": "pv", "rows": ["420,036"], "cols": "HTh TTh Th H T O", "hl": ["H", "T", "O"]}, [{"k": "pv", "rows": ["420,036"], "cols": "HTh TTh Th H T O"}, {"k": "tab", "head": ["four hundred twenty thousand", "thirty-six"], "rows": [["420", "036"]]}], {"k": "pv", "rows": ["420,036"], "cols": "HTh TTh Th H T O", "hl": ["TTh"], "ring": [[0, "TTh"]]}, [{"k": "pv", "rows": ["420,036", "20,000"], "cols": "HTh TTh Th H T O", "hl": ["TTh"]}, {"k": "eq", "rows": ["2 ten thousands = 20,000"]}]]}
  },
  "pre-2": {
   "goal": "We find: 60,000 + 20 = ?",

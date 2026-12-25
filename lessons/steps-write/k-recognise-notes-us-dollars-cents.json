@@ -168,36 +168,20 @@
   "fill": ["10"]
  },
  "ido-1": {
-  "goal": "We find: how many QR 5 notes there are.",
+  "goal": "We decide: which is worth more, A or B?",
   "steps": [
-   "Look for 5 on each note.",
-   "Do not count QR 10 and QR 1.",
-   "So count the QR 5 notes: 1, 2, 3. There are 3 QR 5 notes."
+   "A has 4 QR 1 notes. Count: 1, 2, 3, 4. A is 4 riyals.",
+   "B is 1 note. It says 5. B is 5 riyals.",
+   "5 is greater than 4.",
+   "So B is worth more. Circle B."
   ],
-  "why": "Read the number on each note. Count only one kind.",
+  "why": "4 notes can be worth less than 1 note. Count the riyals.",
   "say": [
-   "I look for 5.",
-   "I count each one once.",
-   "There are 3 QR 5 notes."
+   "A is 4 riyals.",
+   "B is 5 riyals.",
+   "B is worth more."
   ],
-  "answer": "There are 3 QR 5 notes.",
-  "pic": {
-   "fp": "q3olyt",
-   "make": [
-    ["Put out play notes like this.", {"k": "own", "crop": [-48, 0, 362, 236]}],
-    ["Make a pile for QR 5. Put one note in it.", [{"k": "own", "crop": [-48, 0, 362, 236], "h": 170, "marks": [["path", "M4,4 h120 v64 h-120 Z", "b"]]}, {"k": "gk", "p": [["col", ["row", ["t", "QR 5 pile", "k", 24], ["mon", ["n5"], {"q": 1}]]]]}]],
-    ["Find each QR 5 note. Put it in the pile.", [{"k": "own", "crop": [-48, 0, 362, 236], "h": 170}, {"k": "gk", "p": [["col", ["row", ["t", "QR 5 pile", "k", 24], ["mon", ["n5", "n5"], {"q": 1}]]]]}]],
-    ["Count the notes in the QR 5 pile.", {"k": "gk", "p": [["col", ["row", ["t", "QR 5 pile", "k", 24], ["mon", ["n5", "n5"], {"q": 1}]], ["row", ["t", "How many?", "k", 24], ["eq", "[?]", 32]]]]}]
-   ],
-   "see": [
-    ["Point to each note. Read the number.", {"k": "own", "crop": [-48, 0, 362, 236]}],
-    ["Which notes are not QR 5?", {"k": "own", "crop": [-48, 0, 362, 236], "h": 300}],
-    ["QR 10 and QR 1 are not QR 5. Cross them out.", {"k": "own", "crop": [-48, 0, 362, 236], "h": 300, "marks": [["x", 142, 4, 120, 64], ["x", 142, 86, 120, 64]]}],
-    ["Count only the QR 5 notes: 1, 2 ...", {"k": "own", "crop": [-48, 0, 362, 236], "h": 300, "marks": [["x", 142, 4, 120, 64], ["x", 142, 86, 120, 64], ["t", -24, 36, "1", "b", 28], ["t", -24, 118, "2", "b", 28], ["t", -24, 200, "?", "b", 28]]}],
-    ["So write how many in the sentence.", [{"k": "own", "crop": [-48, 0, 362, 236], "h": 230, "marks": [["x", 142, 4, 120, 64], ["x", 142, 86, 120, 64]]}, {"k": "gk", "p": [["t", "There are ? QR 5 notes.", "k", 32]]}]]
-   ]
-  },
-  "fill": ["3"]
+  "answer": "B is worth more. A is 4 riyals and B is 5 riyals."
  },
  "ido-2": {
   "goal": "We find: which note is worth more.",

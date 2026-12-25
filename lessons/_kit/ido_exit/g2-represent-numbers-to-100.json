@@ -1,0 +1,11 @@
+{
+ "id": "G2_Represent_numbers_to_100",
+ "module": "g2_represent_numbers_to_100",
+ "gap": "The Exit asks students to draw a number with lines and dots. No I Do shows how to draw it.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-10"
+  ]
+ ]
+}

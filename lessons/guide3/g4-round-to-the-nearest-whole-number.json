@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "7.9 is just before 8.",
-   "ask": "What is 7.9 to the nearest whole number?",
+   "say": "Look at the tenths digit: 9 tenths.",
+   "ask": "What is 6.97 to the nearest whole number?",
    "look_for": {
-    "right": "8",
-    "mistake": "Writes 7: cuts off the tenths."
+    "right": "7",
+    "mistake": "Writes 6: drops the decimal part instead of rounding."
    }
   },
   {
@@ -93,20 +93,20 @@
   },
   {
    "n": 11,
-   "say": "Check if 4.6 is before or after 4.5.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 4.6 to the nearest whole number?",
    "look_for": {
-    "right": "5",
-    "mistake": "Writes 4: cuts off the tenths."
+    "right": "Ali: 5",
+    "mistake": "Dana: cuts off the tenths."
    }
   },
   {
    "n": 12,
-   "say": "Look at the tenths digit: 9 tenths.",
-   "ask": "What is 6.97 to the nearest whole number?",
+   "say": "7.9 is just before 8.",
+   "ask": "What is 7.9 to the nearest whole number?",
    "look_for": {
-    "right": "7",
-    "mistake": "Writes 6: drops the decimal part instead of rounding."
+    "right": "8",
+    "mistake": "Writes 7: cuts off the tenths."
    }
   },
   {

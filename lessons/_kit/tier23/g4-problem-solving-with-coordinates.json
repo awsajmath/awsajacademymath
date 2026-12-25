@@ -25,6 +25,7 @@
   "c60b4db95d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "aede27cc4c": "Give the first step: width 2, length 9 is written. Student does 3 + 9.",
   "e7dd698b85": "Choice of 2: show only (8, 8) and (8, 2). Ask, which has y = 8?",
-  "1f2217090a": "Smaller: side 1 from (2, 2) first: (3, 3). Then side 4."
+  "1f2217090a": "Smaller: side 1 from (2, 2) first: (3, 3). Then side 4.",
+  "93ae4bb685": "Fewer: find A only. Give the first step: x = 12 is written."
  }
 }

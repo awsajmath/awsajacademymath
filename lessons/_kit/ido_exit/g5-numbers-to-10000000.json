@@ -1,0 +1,273 @@
+{
+ "id": "G5_Numbers_to_10000000",
+ "module": "g5_numbers_to_10000000",
+ "gap": "The Exit asks for a numeral from words and for the value of a digit. No I Do shows either one.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Write the numeral: six million, three hundred five thousand, seventy-two. Then find the value of the 3.\", svg=pvc(None, C7, mode=\"write\", group=True), work=AN(fr(\"The 3 is worth {B}\"), \"300,000\"), a=\"6,305,072; 300,000\", notes=\"Millions: 6. Thousands group: 305. Ones group: 072. The 3 is in the hundred thousands place: 300,000.\")",
+   "g": {
+    "intro": "In this problem we write a numeral from words. Then we find the value of a digit.",
+    "teach": "6 millions, 305 thousands, 072 ones: 6,305,072. The 3 is in the hundred thousands place: 300,000.",
+    "how": [
+     "Millions: six. Write 6.",
+     "Thousands: three hundred five. Write 3, 0, 5.",
+     "Ones: seventy-two. Write 0, 7, 2.",
+     "The 3 is in the hundred thousands: 300,000."
+    ],
+    "say": "I read millions, / then the *thousands group*, / then the ones group. | The number is [6,305,072]. / The 3 is worth [300,000].",
+    "tier": "Smaller: write three hundred five thousand, seventy-two first (305,072). Then add six million.",
+    "watch": "Writing 6,305,72. Response: “Every group after a comma has 3 digits. Write 0 hundreds.”",
+    "concrete": [
+     "Lay digit cards on a grouped chart: 6, then 305, then 072.",
+     "Put a 0 card in every empty place.",
+     "Point to the 3. Read its place: hundred thousands."
+    ],
+    "visual": [
+     "Write 1 digit in each box of the chart.",
+     "Ring the 3. Write 0 in each place after it: 300,000."
+    ],
+    "words": "One group at a time. No hundreds? Write 0. Which place is the 3 in?",
+    "best": [
+     {
+      "k": "pvchart",
+      "digits": 6305072,
+      "show": "hidden",
+      "cols": [
+       "M",
+       "HTh",
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "arrowcards",
+      "n": "6305072"
+     },
+     {
+      "k": "numberline",
+      "from": 6000000,
+      "to": 7000000,
+      "step": 100000,
+      "labels": "ends",
+      "marks": [
+       6305072
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I write one group at a time. Seventy-two has no hundreds, so I write 0.",
+    "ask": "What is the 3 worth?",
+    "right": "300,000",
+    "mistake": "Writes 6,305,72: leaves out the 0 in the hundreds place."
+   },
+   "steps": {
+    "goal": "We find: the numeral and the value of the 3.",
+    "steps": [
+     "Millions: six. Write 6.",
+     "Thousands: three hundred five. Write 3, 0, 5.",
+     "Ones: seventy-two. No hundreds. Write 0, 7, 2.",
+     "Now ring the 3. It is in the hundred thousands place.",
+     "So the numeral is 6,305,072 and the 3 is worth 300,000."
+    ],
+    "why": "Each group after a comma has 3 digits. A 0 holds each empty place.",
+    "say": [
+     "Millions: 6.",
+     "Thousands: 305.",
+     "Ones: 072."
+    ],
+    "answer": "6,305,072. The 3 is worth 300,000.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "rows": [
+       "6,???,???"
+      ],
+      "same": true
+     },
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "rows": [
+       "6,305,???"
+      ],
+      "same": true
+     },
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "rows": [
+       "6,305,072"
+      ],
+      "same": true
+     },
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "rows": [
+       "6,305,072"
+      ],
+      "same": true,
+      "ring": [
+       [
+        0,
+        "HTh"
+       ]
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "rows": [
+       "6,305,072",
+       "300,000"
+      ],
+      "same": true,
+      "ring": [
+       [
+        0,
+        "HTh"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "make": [
+      [
+       "Lay a 6 card in the millions.",
+       {
+        "k": "pv",
+        "cols": "M HTh TTh Th H T O",
+        "rows": [
+         "6,???,???"
+        ],
+        "same": true
+       }
+      ],
+      [
+       "Lay 3, 0 and 5 in the thousands group. No ten thousands: use a 0 card.",
+       {
+        "k": "pv",
+        "cols": "M HTh TTh Th H T O",
+        "rows": [
+         "6,305,???"
+        ],
+        "same": true
+       }
+      ],
+      [
+       "Seventy-two has no hundreds. What card goes in the hundreds place?",
+       {
+        "k": "pv",
+        "cols": "M HTh TTh Th H T O",
+        "rows": [
+         "6,305,?72"
+        ],
+        "same": true
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read one group at a time. Write 1 digit in each place.",
+       {
+        "k": "pv",
+        "cols": "M HTh TTh Th H T O",
+        "rows": [
+         "6,305,072"
+        ],
+        "same": true
+       }
+      ],
+      [
+       "Find the 3. What place is it in?",
+       {
+        "k": "pv",
+        "cols": "M HTh TTh Th H T O",
+        "rows": [
+         "6,305,072"
+        ],
+        "same": true,
+        "ring": [
+         [
+          0,
+          "HTh"
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "pv",
+       "cols": "M HTh TTh Th H T O",
+       "rows": [
+        "6,???,???"
+       ],
+       "same": true
+      },
+      {
+       "k": "pv",
+       "cols": "M HTh TTh Th H T O",
+       "rows": [
+        "6,305,???"
+       ],
+       "same": true
+      },
+      {
+       "k": "pv",
+       "cols": "M HTh TTh Th H T O",
+       "rows": [
+        "6,305,072"
+       ],
+       "same": true
+      },
+      {
+       "k": "pv",
+       "cols": "M HTh TTh Th H T O",
+       "rows": [
+        "6,305,072"
+       ],
+       "same": true,
+       "ring": [
+        [
+         0,
+         "HTh"
+        ]
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "M HTh TTh Th H T O",
+       "rows": [
+        "6,305,072",
+        "300,000"
+       ],
+       "same": true,
+       "ring": [
+        [
+         0,
+         "HTh"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "materials": "1 place value chart to millions, digit cards 0 to 9 (three 0 cards)",
+   "show": [
+    "6",
+    "3",
+    "0",
+    "5",
+    "0",
+    "7",
+    "2"
+   ]
+  }
+ }
+}

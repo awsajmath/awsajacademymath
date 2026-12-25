@@ -1,0 +1,295 @@
+{
+ "id": "G4_Understand_and_use_degrees",
+ "module": "g4_understand_and_use_degrees",
+ "gap": "The Exit asks how far a clock's minute hand turns. No I Do uses a clock.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"The minute hand turns from 3 to 6: a quarter turn. Find the degrees.\", svg=clock_turn(3, 6).replace(\"</svg>\", \"<path d=\\\"M172,132 A53 53 0 0 1 136,170\\\" fill=\\\"none\\\" stroke=\\\"#1f6fb2\\\" stroke-width=\\\"5\\\"/><polygon points=\\\"124,173 139,161 142,177\\\" fill=\\\"#1f6fb2\\\"/></svg>\"), work=AN(frs(\"360 ÷ 4 = {B}\", \"It turns {B}°.\"), \"90\", \"90\"), a=\"360 ÷ 4 = 90. It turns 90°.\", notes=\"A full turn is 360°. 3 to 6 is a quarter of the clock: 1 of 4 equal parts. 360 ÷ 4 = 90°.\")",
+   "g": {
+    "intro": "In this problem the minute hand of a clock turns.",
+    "teach": "3 to 6 is a quarter turn: 1 of 4 equal parts of a full turn. 360 ÷ 4 = 90°.",
+    "how": [
+     "A full turn is 360°.",
+     "3 to 6 is 1 of 4 equal parts.",
+     "360 ÷ 4 = 90.",
+     "It turns 90°."
+    ],
+    "say": "3 to 6 is a / *quarter turn*. | 360 ÷ 4 = [90]. / It turns [90]°.",
+    "tier": "Act it out: move a clock hand from 3 to 6. Ask, what part of a full turn? Then 36 ÷ 4 = 9.",
+    "watch": "Writing 3 or 15. Response: “We want degrees. How many degrees in a full turn?”",
+    "concrete": [
+     "Hold a teaching clock. Put the minute hand on 3.",
+     "Move it to 6. Put a paper right angle on it: 90°.",
+     "Go on: 6 to 9, 9 to 12, 12 to 3. 4 quarter turns."
+    ],
+    "visual": [
+     "Draw a clock. Draw lines to 12, 3, 6 and 9: 4 equal parts.",
+     "Shade from 3 to 6. Write 90°."
+    ],
+    "words": "3 to 6 is a quarter of the clock, so it is a quarter of 360°.",
+    "best": [
+     {
+      "k": "clock",
+      "time": "12:15",
+      "to": "12:30"
+     },
+     {
+      "k": "turns",
+      "start": "right",
+      "turn": "quarter",
+      "dir": "clockwise",
+      "end": true
+     },
+     {
+      "k": "angle",
+      "deg": 90
+     }
+    ]
+   },
+   "g3": {
+    "say": "3 to 6 is 1 of 4 equal parts of the clock: a quarter turn.",
+    "ask": "How many degrees does it turn?",
+    "right": "90°",
+    "mistake": "Writes 15: gives minutes, not degrees."
+   },
+   "steps": {
+    "goal": "We find: how many degrees the minute hand turns from 3 to 6.",
+    "steps": [
+     "A full turn goes all the way around: 360°.",
+     "From 3 to 6 is 1 of 4 equal parts: a quarter turn.",
+     "Share 360° into 4 equal parts: 360 ÷ 4.",
+     "So 360 ÷ 4 = 90. The minute hand turns 90°."
+    ],
+    "why": "4 quarter turns go all the way around: 90 + 90 + 90 + 90 = 360.",
+    "say": [
+     "3 to 6 is a quarter turn.",
+     "360 ÷ 4 = 90.",
+     "It turns 90°."
+    ],
+    "answer": "It turns 90°.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Put the minute hand on 3. Move it to 6.",
+       {
+        "k": "clock",
+        "times": [
+         "12:15",
+         "12:30"
+        ],
+        "names": [
+         "start: 3",
+         "end: 6"
+        ]
+       }
+      ],
+      [
+       "Put a paper right angle on the turn. Does it fit?",
+       {
+        "k": "angle",
+        "turn": 360,
+        "parts": [
+         [
+          90,
+          "",
+          "y"
+         ]
+        ],
+        "from": 270
+       }
+      ],
+      [
+       "Yes. Go on to 9, 12 and 3. How many equal turns are there?",
+       {
+        "k": "angle",
+        "turn": 360,
+        "parts": [
+         [
+          90,
+          "",
+          "y"
+         ],
+         [
+          90,
+          "",
+          "y"
+         ],
+         [
+          90,
+          "",
+          "y"
+         ],
+         [
+          90,
+          "",
+          "y"
+         ]
+        ],
+        "from": 0
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the clock. The minute hand goes from 3 to 6.",
+       {
+        "k": "clock",
+        "times": [
+         "12:15",
+         "12:30"
+        ],
+        "names": [
+         "start: 3",
+         "end: 6"
+        ]
+       }
+      ],
+      [
+       "Shade the turn. What part of the clock is it?",
+       {
+        "k": "angle",
+        "turn": 360,
+        "parts": [
+         [
+          90,
+          "?",
+          "y"
+         ]
+        ],
+        "from": 270
+       }
+      ],
+      [
+       "1 of 4 equal parts. All 4 parts make 360°.",
+       {
+        "k": "angle",
+        "turn": 360,
+        "parts": [
+         [
+          90,
+          "?",
+          "y"
+         ],
+         [
+          90,
+          "?",
+          "y"
+         ],
+         [
+          90,
+          "?",
+          "y"
+         ],
+         [
+          90,
+          "?",
+          "y"
+         ]
+        ],
+        "from": 0
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "angle",
+       "turn": 360,
+       "parts": [
+        [
+         90,
+         "",
+         "y"
+        ],
+        [
+         90,
+         "",
+         "y"
+        ],
+        [
+         90,
+         "",
+         "y"
+        ],
+        [
+         90,
+         "",
+         "y"
+        ]
+       ],
+       "from": 0
+      },
+      {
+       "k": "angle",
+       "turn": 360,
+       "parts": [
+        [
+         90,
+         "1 of 4",
+         "y"
+        ]
+       ],
+       "from": 270
+      },
+      [
+       {
+        "k": "angle",
+        "turn": 360,
+        "parts": [
+         [
+          90,
+          "?",
+          "y"
+         ],
+         [
+          90,
+          "?",
+          "y"
+         ],
+         [
+          90,
+          "?",
+          "y"
+         ],
+         [
+          90,
+          "?",
+          "y"
+         ]
+        ],
+        "from": 0
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "360° ÷ 4 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "angle",
+        "turn": 360,
+        "parts": [
+         [
+          90,
+          "90°",
+          "y"
+         ]
+        ],
+        "from": 270
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "360° ÷ 4 = 90°"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "1 teaching clock, 1 paper right angle"
+  }
+ }
+}

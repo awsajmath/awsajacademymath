@@ -10,7 +10,7 @@
   {"n": 8, "say": "Jump 4, then 30, then 5 minutes.", "ask": "How long does Eman walk?", "look_for": {"right": "39 minutes", "mistake": "Writes 34: adds 4 + 30 and forgets the last 5 minutes."}},
   {"n": 9, "say": "70 minutes is 1 hour and 10 minutes.", "ask": "When does the movie end?", "look_for": {"right": "5:20", "mistake": "Writes 4:80: adds 70 to the minutes, not 1 hour 10 minutes."}},
   {"n": 10, "say": "Let's think how long each one really lasts.", "ask": "Which time is the shortest?", "look_for": {"right": "45 seconds, 1 minute, quarter of an hour, 1 hour", "mistake": "Putting 45 seconds last because 45 is big."}},
-  {"n": 11, "say": "Count on 25 minutes from 12:25.", "ask": "When does the lesson end?", "look_for": {"right": "12:50 p.m.", "mistake": "Writes 12:45: counts on 20, not 25."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "When does the lesson end?", "look_for": {"right": "Reem: 12:50 p.m.", "mistake": "Khalid: counts on 20 minutes, not 25."}},
   {"n": 12, "say": "Count on from 10:20 to 10:55.", "ask": "How long does the lesson last?", "look_for": {"right": "35 minutes", "mistake": "Writing 10:55: an end time, not a duration."}},
   {"n": 13, "say": "Find when the homework ends, then count on to 5:15.", "ask": "How long does Saad watch TV?", "look_for": {"right": "40 minutes", "mistake": "Writes 4:35: finds when homework ends, not how long the TV is on."}},
   {"n": 14, "say": "30 minutes later, the hour hand has moved too.", "ask": "When does the cake come out?", "look_for": {"right": "3:50", "mistake": "Putting the short hand exactly on 3."}},

@@ -171,28 +171,19 @@
   }
  },
  "ido-1": {
-  "goal": "We find: what comes next.",
+  "goal": "We find: how to make the same pattern.",
   "steps": [
-   "Point and say each color.",
-   "Blue, blue, yellow goes again. Next?",
-   "So blue comes next."
+   "Point and say each color on top.",
+   "Color the first 3. Look up. Match.",
+   "So color the rest. The 2 rows match."
   ],
-  "why": "The part that goes again is: blue, blue, yellow.",
+  "why": "Each cube is the same color as the one on top.",
   "say": [
-   "Blue, blue, yellow.",
-   "Blue comes next."
+   "Red, yellow, yellow.",
+   "Red, yellow, yellow."
   ],
-  "answer": "The pattern is blue, blue, yellow. Blue comes next.",
-  "pic": {
-   "fp": "1487r36",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -6, 736, 136]},
-    {"k": "own", "crop": [-4, -6, 736, 136], "marks": [["ring", 3, 1, 194, 115], ["ring", 201, 1, 194, 115], ["ring", 399, 1, 194, 115]]},
-    {"k": "own", "crop": [-4, -6, 736, 136], "marks": [["paint", "M600 84.4a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z", "b", 1], ["paint", "M622.4 84.4a5.6000000000000005 5.6000000000000005 0 1 0 11.200000000000001 0a5.6000000000000005 5.6000000000000005 0 1 0 -11.200000000000001 0Z", "w"], ["oval", 592, 48.400000000000006, 72, 72, "b"]]}
-   ]
-  }
+  "answer": "The cubes are red, yellow, yellow, red, yellow, yellow.",
+  "pic": {"fp": "wj8s41", "first": true, "see": [], "write": [{"k": "own", "crop": [-4, -4, 376, 164]}, {"k": "own", "crop": [-4, -4, 376, 164], "marks": [["paint", "M4 92h60v60h-60Z", "r", 1], ["paint", "M22.0 110.0h24.0v24.0h-24.0Z", "r", 1], ["paint", "M64 92h60v60h-60Z", "y", 1], ["paint", "M82.0 110.0h24.0v24.0h-24.0Z", "y", 1], ["paint", "M124 92h60v60h-60Z", "y", 1], ["paint", "M142.0 110.0h24.0v24.0h-24.0Z", "y", 1]]}, {"k": "own", "crop": [-4, -4, 376, 164], "marks": [["paint", "M4 92h60v60h-60Z", "r", 1], ["paint", "M22.0 110.0h24.0v24.0h-24.0Z", "r", 1], ["paint", "M64 92h60v60h-60Z", "y", 1], ["paint", "M82.0 110.0h24.0v24.0h-24.0Z", "y", 1], ["paint", "M124 92h60v60h-60Z", "y", 1], ["paint", "M142.0 110.0h24.0v24.0h-24.0Z", "y", 1], ["paint", "M184 92h60v60h-60Z", "r", 1], ["paint", "M202.0 110.0h24.0v24.0h-24.0Z", "r", 1], ["paint", "M244 92h60v60h-60Z", "y", 1], ["paint", "M262.0 110.0h24.0v24.0h-24.0Z", "y", 1], ["paint", "M304 92h60v60h-60Z", "y", 1], ["paint", "M322.0 110.0h24.0v24.0h-24.0Z", "y", 1]]}]}
  },
  "wedo-0": {
   "goal": "We find: what comes next.",
@@ -267,28 +258,19 @@
   }
  },
  "youdo-1": {
-  "goal": "We find: how to make the same pattern.",
+  "goal": "We find: what comes next.",
   "steps": [
-   "Point and say each color on top.",
-   "Color the first 3. Look up. Match.",
-   "So color the rest. The 2 rows match."
+   "Point and say each color.",
+   "Blue, blue, yellow goes again. Next?",
+   "So blue comes next."
   ],
-  "why": "Each cube is the same color as the one on top.",
+  "why": "The part that goes again is: blue, blue, yellow.",
   "say": [
-   "Red, yellow, yellow.",
-   "Red, yellow, yellow."
+   "Blue, blue, yellow.",
+   "Blue comes next."
   ],
-  "answer": "The cubes are red, yellow, yellow, red, yellow, yellow.",
-  "pic": {
-   "fp": "wj8s41",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 376, 164]},
-    {"k": "own", "crop": [-4, -4, 376, 164], "marks": [["paint", "M4 92h60v60h-60Z", "r", 1], ["paint", "M22.0 110.0h24.0v24.0h-24.0Z", "r", 1], ["paint", "M64 92h60v60h-60Z", "y", 1], ["paint", "M82.0 110.0h24.0v24.0h-24.0Z", "y", 1], ["paint", "M124 92h60v60h-60Z", "y", 1], ["paint", "M142.0 110.0h24.0v24.0h-24.0Z", "y", 1]]},
-    {"k": "own", "crop": [-4, -4, 376, 164], "marks": [["paint", "M4 92h60v60h-60Z", "r", 1], ["paint", "M22.0 110.0h24.0v24.0h-24.0Z", "r", 1], ["paint", "M64 92h60v60h-60Z", "y", 1], ["paint", "M82.0 110.0h24.0v24.0h-24.0Z", "y", 1], ["paint", "M124 92h60v60h-60Z", "y", 1], ["paint", "M142.0 110.0h24.0v24.0h-24.0Z", "y", 1], ["paint", "M184 92h60v60h-60Z", "r", 1], ["paint", "M202.0 110.0h24.0v24.0h-24.0Z", "r", 1], ["paint", "M244 92h60v60h-60Z", "y", 1], ["paint", "M262.0 110.0h24.0v24.0h-24.0Z", "y", 1], ["paint", "M304 92h60v60h-60Z", "y", 1], ["paint", "M322.0 110.0h24.0v24.0h-24.0Z", "y", 1]]}
-   ]
-  }
+  "answer": "The pattern is blue, blue, yellow. Blue comes next.",
+  "pic": {"fp": "1487r36", "first": true, "see": [], "write": [{"k": "own", "crop": [-4, -6, 736, 136]}, {"k": "own", "crop": [-4, -6, 736, 136], "marks": [["ring", 3, 1, 194, 115], ["ring", 201, 1, 194, 115], ["ring", 399, 1, 194, 115]]}, {"k": "own", "crop": [-4, -6, 736, 136], "marks": [["paint", "M600 84.4a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z", "b", 1], ["paint", "M622.4 84.4a5.6000000000000005 5.6000000000000005 0 1 0 11.200000000000001 0a5.6000000000000005 5.6000000000000005 0 1 0 -11.200000000000001 0Z", "w"], ["oval", 592, 48.400000000000006, 72, 72, "b"]]}]}
  },
  "wedo-2": {
   "goal": "We find: what comes next.",

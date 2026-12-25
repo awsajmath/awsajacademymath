@@ -1,0 +1,11 @@
+{
+ "id": "G4_Short_division",
+ "module": "g4_short_division",
+ "gap": "In the Exit the first digit is smaller than the divisor (236 ÷ 4), so we exchange the hundreds first. No I Do shows this.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}

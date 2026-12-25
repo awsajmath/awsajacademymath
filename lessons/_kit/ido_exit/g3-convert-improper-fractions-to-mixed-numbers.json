@@ -1,0 +1,411 @@
+{
+ "id": "G3_Convert_improper_fractions_to_mixed_numbers",
+ "module": "g3_convert_improper_fractions_to_mixed_numbers",
+ "gap": "The Exit asks if 24/6 is equal to a whole number. Every I Do has some parts left over, so none shows a whole number answer.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Each bar is 1 whole. Is it equal to a whole number? Circle. Then write it.\", work='<div class=\"vis\" style=\"display:flex;align-items:center;justify-content:center;gap:28px\">' + BARS(7, [21], w=330, h=40) + yes_no() + EQ((21, 7), \"=\", None) + \"</div>\", a=\"Yes. 21 ÷ 7 = 3 with no remainder, so it is 3.\", notes=\"7 sevenths make 1 whole bar. 21 ÷ 7 = 3 with no remainder: 3 full bars, nothing left.\")",
+   "g": {
+    "intro": "In this problem we decide if a fraction is equal to a whole number.",
+    "teach": "7 sevenths make 1 whole. 21 ÷ 7 = 3 with no remainder, so 21 sevenths is the whole number 3.",
+    "how": [
+     "Look at the bottom number: 7 sevenths make 1 whole.",
+     "Count the full bars: 3.",
+     "Look for parts left over: none.",
+     "Circle Yes. Write 3."
+    ],
+    "say": "*No remainder* means / a whole number. | 21 ÷ 7 = [3]. / 21 sevenths = [3]. / I circle [Yes].",
+    "tier": "Smaller: 7 sevenths = 1 and 14 sevenths = 2 first. Then 21 sevenths.",
+    "watch": "Writing 21 as the whole number. Response: “Each part is 1 seventh. How many parts make 1 whole?”",
+    "concrete": [
+     "Take 21 fraction pieces, each 1 out of 7 equal parts.",
+     "Put 7 pieces together to make 1 whole. Do it again.",
+     "Count the wholes: 3. No pieces are left."
+    ],
+    "visual": [
+     "Point to each bar and count: 7, 14, 21 sevenths.",
+     "Look for a bar that is not full. There is none.",
+     "Write 21 ÷ 7 = 3."
+    ],
+    "words": "How many full bars? Are any parts left? No parts left means a whole number.",
+    "best": [
+     {
+      "k": "fractionbar",
+      "den": 7,
+      "shaded": 21,
+      "bars": 3
+     },
+     {
+      "k": "multchart",
+      "col": 7,
+      "hit": [
+       3,
+       7
+      ]
+     },
+     {
+      "k": "sharemat",
+      "total": 21,
+      "each": 7,
+      "mode": "group",
+      "answer": 3
+     }
+    ]
+   },
+   "g3": {
+    "say": "7 sevenths fill 1 bar. I count the full bars and look for parts left over.",
+    "ask": "Are any parts left over?",
+    "right": "Yes. No parts are left, so it equals 3.",
+    "mistake": "Circles No: thinks every fraction has a part left over."
+   },
+   "steps": {
+    "goal": "We decide: is 21/7 equal to a whole number?",
+    "steps": [
+     "7 sevenths make 1 whole bar.",
+     "Count the sevenths in the full bars: 7, 14, 21.",
+     "21 ÷ 7 = 3. No parts are left.",
+     "So circle Yes. 21/7 = 3."
+    ],
+    "why": "All 3 bars are full. Nothing is left over.",
+    "say": [
+     "7 sevenths make 1 whole.",
+     "21 ÷ 7 = 3.",
+     "Yes: 21/7 = 3."
+    ],
+    "answer": "Yes. 21/7 = 3.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 whole",
+        "n": [
+         7,
+         1,
+         "1/7",
+         "b"
+        ]
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "7",
+        "n": [
+         7,
+         1,
+         "1/7",
+         "b"
+        ]
+       },
+       {
+        "lab": "14",
+        "n": [
+         7,
+         1,
+         "1/7",
+         "b"
+        ]
+       },
+       {
+        "lab": "21",
+        "n": [
+         7,
+         1,
+         "1/7",
+         "b"
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "1",
+         "n": [
+          7,
+          1,
+          "",
+          "b"
+         ]
+        },
+        {
+         "lab": "2",
+         "n": [
+          7,
+          1,
+          "",
+          "b"
+         ]
+        },
+        {
+         "lab": "3",
+         "n": [
+          7,
+          1,
+          "",
+          "b"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "21 ÷ 7 = 3",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "21/7 = {b:3}",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "Yes",
+           "now"
+          ],
+          "No"
+         ],
+         {
+          "per": 2
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "make": [
+      [
+       "Take 21 pieces. Each piece is 1 seventh.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Pieces",
+          "n": [
+           21,
+           1,
+           "",
+           "o"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Put 7 pieces together. 7 sevenths make 1 whole.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "1 whole",
+          "n": [
+           7,
+           1,
+           "1/7",
+           "o"
+          ]
+         },
+         {
+          "lab": "Left",
+          "n": [
+           14,
+           1,
+           "",
+           "g"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Make more wholes. Are any pieces left?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "1 whole",
+          "n": [
+           7,
+           1,
+           "1/7",
+           "o"
+          ]
+         },
+         {
+          "lab": "1 whole",
+          "n": [
+           7,
+           1,
+           "1/7",
+           "o"
+          ]
+         },
+         {
+          "lab": "1 whole",
+          "n": [
+           7,
+           1,
+           "1/7",
+           "o"
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the bars. Each bar is 1 whole. It is cut into 7 sevenths.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "1",
+          "n": [
+           7,
+           1,
+           "1/7",
+           "b"
+          ]
+         },
+         {
+          "lab": "2",
+          "n": [
+           7,
+           1,
+           "1/7",
+           "b"
+          ]
+         },
+         {
+          "lab": "3",
+          "n": [
+           7,
+           1,
+           "1/7",
+           "b"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Look at the last bar. Is it full? Are any parts left over?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "1",
+          "n": [
+           7,
+           1,
+           "1/7",
+           "b"
+          ]
+         },
+         {
+          "lab": "2",
+          "n": [
+           7,
+           1,
+           "1/7",
+           "b"
+          ]
+         },
+         {
+          "lab": "3",
+          "n": [
+           7,
+           1,
+           "1/7",
+           "b"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Every bar is full, so it is a whole number. Count the bars.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "1",
+           "n": [
+            7,
+            1,
+            "1/7",
+            "b"
+           ]
+          },
+          {
+           "lab": "2",
+           "n": [
+            7,
+            1,
+            "1/7",
+            "b"
+           ]
+          },
+          {
+           "lab": "3",
+           "n": [
+            7,
+            1,
+            "1/7",
+            "b"
+           ]
+          }
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "21/7 = ?",
+           36
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "show": {
+    "v": [
+     "3"
+    ],
+    "pick": [
+     0
+    ]
+   },
+   "materials": "3 paper strips folded into 7 equal parts"
+  }
+ }
+}

@@ -9,7 +9,7 @@
   {"n": 7, "say": "Touch and count; the last number is how many.", "ask": "What is 1 less than 10?", "look_for": {"right": "9 is 1 less than 10.", "mistake": "Says 11: counts on, not back."}},
   {"n": 8, "say": "I count the counters on the ten frame.", "ask": "How many counters?", "look_for": {"right": "9. There are 9 in all.", "mistake": "Says 10: misses the empty box."}},
   {"n": 9, "say": "Look at the ten frame.", "ask": "Is it 9 or 10?", "look_for": {"right": "10: the ten frame is full.", "mistake": "Says 9: does not check for an empty box."}},
-  {"n": 10, "say": "The top row is 5, so we count on.", "ask": "How many counters?", "look_for": {"right": "10. There are 10 in all.", "mistake": "Starts again at 1 on the bottom row."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many counters?", "look_for": {"right": "Nasser: 10. There are 10 in all.", "mistake": "Aisha: starts again at 1."}},
   {"n": 11, "say": "Some cards show 9 and some do not.", "ask": "Which cards show 9?", "look_for": {"right": "9: the ten frame, the apples and the domino.", "mistake": "Calls 8 fingers 9."}},
   {"n": 12, "say": "Some cards show 10 and some do not.", "ask": "Which cards show 10?", "look_for": {"right": "10: the hands, the cars and the domino.", "mistake": "Calls the frame with 9 a 10."}},
   {"n": 13, "say": "Put a counter on each duck as you count.", "ask": "How many ducks in all?", "look_for": {"right": "10 ducks.", "mistake": "Counts a duck twice: the ducks are not in rows."}},

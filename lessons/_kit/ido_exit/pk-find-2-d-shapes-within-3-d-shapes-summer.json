@@ -1,0 +1,11 @@
+{
+ "id": "PK_Find_2_D_shapes_within_3_D_shapes_summer",
+ "module": "pk_find_2_d_shapes_within_3_d_shapes_summer",
+ "gap": "The Exit gives the 3-D shape and asks for the shape of its face. Both I Do problems go the other way, from a clue to the 3-D shape.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-3"
+  ]
+ ]
+}

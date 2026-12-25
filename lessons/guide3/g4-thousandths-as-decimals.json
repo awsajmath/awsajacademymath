@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Count on from 0.770 in thousandths.",
-   "ask": "What number is at the arrow?",
+   "say": "One digit in each column. No hundredths, so write 0.",
+   "ask": "What is 3 ones, 2 tenths and 8 thousandths?",
    "look_for": {
-    "right": "0.773",
-    "mistake": "Writes 0.8: counts each step as 1 hundredth (0.77 + 0.03)."
+    "right": "3.208",
+    "mistake": "Writes 3.28: puts 8 in the hundredths place."
    }
   },
   {
    "n": 10,
-   "say": "Let's read each column of the chart.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are the missing parts?",
    "look_for": {
-    "right": "0.03 + 0.007",
-    "mistake": "Writes 0.3 and 0.7: puts each digit in the tenths place."
+    "right": "Yousef: 0.03 + 0.007",
+    "mistake": "Fatima: puts each digit in the tenths place."
    }
   },
   {

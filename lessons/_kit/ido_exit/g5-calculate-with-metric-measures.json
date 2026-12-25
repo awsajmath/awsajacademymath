@@ -1,0 +1,11 @@
+{
+ "id": "G5_Calculate_with_metric_measures",
+ "module": "g5_calculate_with_metric_measures",
+ "gap": "The second Exit question changes a measure to the same unit first, then subtracts. No I Do does this; both I Dos multiply and then convert.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

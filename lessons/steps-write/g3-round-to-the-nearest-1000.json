@@ -53,22 +53,21 @@
   "answer": "2,400 is closer to 2,000. It rounds to 2,000."
  },
  "ido-1": {
-  "goal": "We find: 5,750 rounded to the nearest 1,000.",
+  "goal": "We find: 5,768 rounded to the nearest 10, 100 and 1,000.",
   "steps": [
-   "Circle the thousands digit: 5.",
-   "Underline its neighbor: 7. The neighbor decides.",
-   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
-   "5 thousands and 1 more is how many? || 6 thousands.",
-   "Every digit to the right of the thousands becomes 0.",
-   "So 5,750 is closer to 6,000. It rounds to 6,000."
+   "Nearest 10: circle the tens digit, 6. Its neighbor is 8.",
+   "8 is 5 or more. Up the score. The digit to the right becomes 0: 5,770.",
+   "Nearest 100: circle the hundreds digit, 7. Its neighbor is 6.",
+   "6 is 5 or more. Up the score. The digits to the right become 0: 5,800.",
+   "Nearest 1,000: circle the thousands digit, 5. Its neighbor is 7. 7 is 5 or more: 6,000.",
+   "So 5,768 rounds to 5,770 (nearest 10), 5,800 (nearest 100) and 6,000 (nearest 1,000)."
   ],
-  "why": "5,750 is after halfway, 5,500, so it is closer to 6,000.",
+  "why": "Each time, 5,768 is after halfway, so it is closer to the next one.",
   "say": [
-   "7 is 5 or more.",
-   "Up the score.",
-   "5,750 rounds to 6,000."
+   "Circle the place.",
+   "The neighbor decides."
   ],
-  "answer": "5,750 is closer to 6,000. It rounds to 6,000."
+  "answer": "5,768 rounds to 5,770 (nearest 10), 5,800 (nearest 100) and 6,000 (nearest 1,000)."
  },
  "ido-2": {
   "goal": "We find: 4,351 rounded to the nearest 1,000.",

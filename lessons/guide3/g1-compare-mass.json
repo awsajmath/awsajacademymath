@@ -10,7 +10,7 @@
   {"n": 8, "say": "Look at which side is down.", "ask": "Which side is down?", "look_for": {"right": "melon", "mistake": "Circles the apple because it is up high."}},
   {"n": 9, "say": "Touch each cube as you count.", "ask": "How many cubes balance the book?", "look_for": {"right": "5", "mistake": "Counts a cube twice and writes 6."}},
   {"n": 10, "say": "More cubes means heavier.", "ask": "Which balances more cubes?", "look_for": {"right": "can", "mistake": "Circles the cup because it is bigger."}},
-  {"n": 11, "say": "The lighter side goes up.", "ask": "Which side is up?", "look_for": {"right": "lighter", "mistake": "Circles heavier because the pencil is long."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Which side is up?", "look_for": {"right": "Ali: lighter", "mistake": "Hessa: thinks long means heavy."}},
   {"n": 12, "say": "Touch each cube as you count.", "ask": "How many cubes balance the cup?", "look_for": {"right": "4", "mistake": "Misses a cube and writes 3."}},
   {"n": 13, "say": "Look at which side is down.", "ask": "Which side is down, the can or the cubes?", "look_for": {"right": "False (the cubes go down)", "mistake": "Says True because a can looks heavy."}},
   {"n": 14, "say": "Fewer cubes means lighter.", "ask": "Which balances fewer cubes?", "look_for": {"right": "apple", "mistake": "Circles the ball because it is smaller."}},

@@ -1,0 +1,291 @@
+{
+ "id": "G1_Describe_turns",
+ "module": "g1_describe_turns",
+ "gap": "The Exit gives a half turn and asks where the arrow points after. The I Do problems only name a turn that is shown, and none is a half turn.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"The arrow points left. Circle the arrow after each turn.\", svg=nc(row_of([turned(\"arrow\", \"left\", 80, 104, \"Start\", 26), facing_row([\"up\", \"right\", \"down\", \"left\"], s=80)], gap=60)), wide=True, work=fr(\"1. a quarter turn clockwise\") + fr(pick(\"A\", \"B\", \"C\", \"D\")) + fr(\"2. a half turn\") + fr(pick(\"A\", \"B\", \"C\", \"D\")), a=\"1. A (up) 2. B (right)\", notes=\"Start at left each time.\")",
+   "g": {
+    "intro": "In this problem the arrow starts at left. We find where it points after a turn.",
+    "teach": "A quarter turn goes 1 quarter of the way around. A half turn goes 2 quarters, so the arrow points the opposite way.",
+    "how": [
+     "Turn 1: left, 1 quarter clockwise. Stop at up. Circle A.",
+     "Go back to the start: left.",
+     "Turn 2: a half turn is 2 quarters. Stop at right. Circle B."
+    ],
+    "say": "A quarter turn clockwise: / left turns to [up]. | A *half turn* / faces the *opposite* way. / Left turns to [right].",
+    "tier": "Fewer: the half turn only. Stand up, point left, turn 2 quarters. Where do you point?",
+    "watch": "Circling A for the half turn. Response: “A half turn is 2 quarters. Turn 1 more.”",
+    "concrete": [
+     "Put a paper arrow on a clock face. Point it at 9: left.",
+     "Turn it 1 quarter clockwise. It points at 12: up.",
+     "Start at 9 again. Turn 2 quarters. It points at 3: right."
+    ],
+    "visual": [
+     "Point to the start arrow. It points left.",
+     "Draw a circle. Mark left, up, right.",
+     "Draw 1 jump for a quarter turn. Draw 2 jumps for a half turn."
+    ],
+    "words": "How far does it turn: 1 quarter or 2 quarters? Where does it stop?",
+    "best": [
+     {
+      "k": "turns",
+      "start": "left",
+      "turn": "half",
+      "dir": "clockwise"
+     },
+     {
+      "k": "turns",
+      "start": "left",
+      "turn": "quarter",
+      "dir": "clockwise"
+     },
+     {
+      "k": "fractioncircles",
+      "den": 4,
+      "shaded": 2
+     }
+    ]
+   },
+   "g3": {
+    "say": "A half turn is 2 quarter turns. It points the opposite way.",
+    "ask": "Where does the arrow point after a half turn?",
+    "right": "1. A (up). 2. B (right).",
+    "mistake": "Circles A for the half turn: turns only 1 quarter."
+   },
+   "steps": {
+    "goal": "We find: the arrow after a quarter turn, then after a half turn.",
+    "steps": [
+     "The arrow starts at left.",
+     "Turn 1 quarter clockwise. It points up: A.",
+     "Go back to left. A half turn is 2 quarters.",
+     "Turn 2 quarters. It points right: B.",
+     "So circle A for the quarter turn and B for the half turn."
+    ],
+    "why": "A half turn goes halfway around, so left turns to right.",
+    "say": [
+     "Left. 1 quarter clockwise: up.",
+     "Left. 2 quarters: right.",
+     "A half turn faces the opposite way."
+    ],
+    "answer": "1. A: the arrow points up. 2. B: the arrow points right.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "turn",
+        270,
+        0,
+        "start: left"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "turn",
+        270,
+        90,
+        "quarter turn: up"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "turn",
+         270,
+         90,
+         "quarter turn 1"
+        ],
+        [
+         "turn",
+         0,
+         90,
+         "quarter turn 2"
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "turn",
+        270,
+        180,
+        "half turn: right"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "turn",
+         270,
+         90,
+         "quarter turn: A"
+        ],
+        [
+         "turn",
+         270,
+         180,
+         "half turn: B"
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Hold a paper arrow. Point it left.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "turn",
+          270,
+          0,
+          "start"
+         ]
+        ]
+       }
+      ],
+      [
+       "Turn it 1 quarter, the way clock hands go. Where does it point?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "turn",
+          270,
+          90,
+          "1 quarter"
+         ]
+        ]
+       }
+      ],
+      [
+       "Point it left again. Turn 2 quarters. Where does it point?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "turn",
+          270,
+          180,
+          "2 quarters"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the start arrow. It points left.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "turn",
+          270,
+          0,
+          "start"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the 4 choices: up, right, down, left.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "turn",
+           0,
+           0,
+           "A"
+          ],
+          [
+           "turn",
+           90,
+           0,
+           "B"
+          ],
+          [
+           "turn",
+           180,
+           0,
+           "C"
+          ],
+          [
+           "turn",
+           270,
+           0,
+           "D"
+          ],
+          {
+           "gap": 20
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Turn 1 is 1 quarter. Turn 2 is 2 quarters. Which arrow is it each time?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "turn",
+           270,
+           90,
+           "1 quarter"
+          ],
+          [
+           "turn",
+           270,
+           180,
+           "2 quarters"
+          ],
+          {
+           "gap": 50
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "1 paper arrow, 1 clock face",
+   "show": {
+    "v": [],
+    "pick": [
+     0,
+     5
+    ]
+   }
+  }
+ }
+}

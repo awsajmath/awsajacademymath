@@ -10,7 +10,7 @@
   {"n": 8, "say": "There is 1 strawberry on each of 4 plates.", "ask": "How many strawberries in all?", "look_for": {"right": "4 and 4", "mistake": "Writes 5: adds 4 + 1."}},
   {"n": 9, "say": "There are 0 strawberries on each of 4 plates.", "ask": "How many strawberries in all?", "look_for": {"right": "0", "mistake": "Writes 4: counts the plates."}},
   {"n": 10, "say": "The 1 does not change the number, so 5 × 1 = 5.", "ask": "What is 5 × 3?", "look_for": {"right": "5; 5 × 3 = 15", "mistake": "Writes 6 for 5 × 1: adds 5 + 1."}},
-  {"n": 11, "say": "Let's count the plates and the strawberries on each.", "ask": "How many on each plate?", "look_for": {"right": "6 × 1 = 6", "mistake": "Writes 6 × 6: uses the plates twice."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many on each plate?", "look_for": {"right": "Rashid: 6 × 1 = 6", "mistake": "Hessa: uses the plates twice."}},
   {"n": 12, "say": "There are 0 flowers in each of 8 vases.", "ask": "How many flowers in all?", "look_for": {"right": "8 × 0 = 0", "mistake": "Writes 8 × 0 = 8: counts the vases."}},
   {"n": 13, "say": "Faisal says 9 × 0 = 9.", "ask": "Is Faisal right?", "look_for": {"right": "False: 9 groups of 0 = 0.", "mistake": "Circles True: mixes up × 0 and × 1."}},
   {"n": 14, "say": "Let's find each product, then compare.", "ask": "What is 379 × 0?", "look_for": {"right": "b) 1 × 7 = 7", "mistake": "Picks 379 × 0: thinks the big number makes a big product."}},

@@ -25,6 +25,7 @@
   "8c2c00cf6b": "I *exchange* in each place. / The remainder is / less than 5. | 12 ÷ 5 = [2] r [2]. / 5,862 ÷ 5 = [1,172] r [2].",
   "40ead499b3": "The *remainder* must be / less than the divisor. | [5] is too big for ÷ [3]. / [B] is wrong.",
   "fffcb07c74": "*Multiples of 5* end / in 0 or 5. / Ones of 1 or 6 leave 1. | [4,326], [6,781] / and [3,551].",
-  "71fd1da7f1": "I work *backward*. / 7 × 43 = 301. / I add 2. | 301 + 2 = [303]. / [303] ÷ 7 = 43 r [2]."
+  "71fd1da7f1": "I work *backward*. / 7 × 43 = 301. / I add 2. | 301 + 2 = [303]. / [303] ÷ 7 = 43 r [2].",
+  "639ac6f6cc": "No groups of 3 / in 2 thousands. / I *exchange*. | 2,357 ÷ 3 = [785] r [2]."
  }
 }

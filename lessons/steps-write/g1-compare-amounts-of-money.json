@@ -126,21 +126,24 @@
   "keep": [{"k": "gk", "p": [["row", ["mon", ["n5"], {"lab": "riyals"}], ["mon", ["c5"], {"lab": "dirhams"}], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["mon", ["n5"], {"lab": "paper note"}], ["mon", ["c5"], {"lab": "coin"}], {"gap": 40}]]}, {"k": "cards", "items": [["QR 5", "paper note"], ["5 dh", "coin"]]}]
  },
  "wedo-1": {
-  "goal": "We find: <, > or = for the two amounts.",
+  "goal": "We decide: which sign goes between QR 6 and QR 10?",
   "steps": [
-   "Riyals first: QR 10 and QR 10. They are the same.",
-   "Now the dirhams: 9 and 20.",
-   "9 is less than 20.",
-   "So write <: QR 10 and 9 dh < QR 10 and 20 dh."
+   "Count A: 5 and 1 more. A is QR 6.",
+   "Read B: QR 10.",
+   "6 comes before 10 when we count.",
+   "So 6 is less than 10. Write QR 6 < QR 10."
   ],
-  "why": "The riyals are the same, and the dirhams decide.",
+  "why": "The wide side of the sign is next to the greater number.",
   "say": [
-   "The riyals are the same.",
-   "9 is less than 20.",
-   "Write the sign <."
+   "A is QR 6.",
+   "B is QR 10.",
+   "6 is less than 10."
   ],
-  "answer": "QR 10 and 9 dh < QR 10 and 20 dh.",
-  "keep": [1, 2, 2, {"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["A", "10", "9"], ["B", "10", "20"]], {"hl": [[1, 2], [2, 2]]}], ["eq", "{r:QR 10 and 9 dh}  <  {b:QR 10 and 20 dh}", 32]]}]
+  "answer": "QR 6 < QR 10",
+  "pic": {"fp": "18g0y24", "make": [["Put the notes for A and B in 2 trays.", {"k": "gk", "p": [["mon", ["n5", "n1"], {"lab": "A"}], ["mon", ["n10"], {"lab": "B"}]]}], ["Use 1 counter for each riyal: 6 for A, 10 for B.", {"k": "gk", "p": [["cu", [[5, "r"], [1, "b"], [4, "e"]], {"per": 10, "lab": "A: 6"}], ["cu", [[10, "r"]], {"per": 10, "lab": "B: 10"}]]}], ["Put out 3 sign cards. Which card fits between 6 and 10?", {"k": "gk", "p": [["cmp", "6", "10"], ["opt", ["<", ">", "="], {}]]}]], "see": [["Count A. Start at 5. Count on 1.", {"k": "own", "marks": [["ring", 0, -4, 332, 96]], "crop": [-8, -8, 566, 152]}], ["Read B. It is QR 10.", {"k": "own", "marks": [["ring", 384, -4, 166, 96]], "crop": [-8, -8, 566, 152]}], ["Draw 2 bars: 6 and 10. Which bar is longer?", [{"k": "own", "h": 140, "crop": [-8, -8, 566, 152]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[6, "QR 6"]]}, {"lab": "B", "parts": [[10, "QR 10", "g"]]}]}]], ["So write the sign: <, > or =.", [{"k": "own", "h": 140, "marks": [["t", 320, 121, "?", "r", 32]], "crop": [-8, -8, 566, 152]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[6, "QR 6"]]}, {"lab": "B", "parts": [[10, "QR 10", "g"]]}]}]]]},
+  "fill": [
+   "<"
+  ]
  },
  "youdo-3": {
   "goal": "We find: <, > or = for the two amounts.",
@@ -307,35 +310,21 @@
   }
  },
  "ido-1": {
-  "goal": "We decide: which sign goes between QR 6 and QR 10?",
+  "goal": "We find: <, > or = for the two amounts.",
   "steps": [
-   "Count A: 5 and 1 more. A is QR 6.",
-   "Read B: QR 10.",
-   "6 comes before 10 when we count.",
-   "So 6 is less than 10. Write QR 6 < QR 10."
+   "Riyals first: QR 10 and QR 10. They are the same.",
+   "Now the dirhams: 9 and 20.",
+   "9 is less than 20.",
+   "So write <: QR 10 and 9 dh < QR 10 and 20 dh."
   ],
-  "why": "The wide side of the sign is next to the greater number.",
+  "why": "The riyals are the same, and the dirhams decide.",
   "say": [
-   "A is QR 6.",
-   "B is QR 10.",
-   "6 is less than 10."
+   "The riyals are the same.",
+   "9 is less than 20.",
+   "Write the sign <."
   ],
-  "answer": "QR 6 < QR 10",
-  "pic": {
-   "fp": "18g0y24",
-   "make": [
-    ["Put the notes for A and B in 2 trays.", {"k": "gk", "p": [["mon", ["n5", "n1"], {"lab": "A"}], ["mon", ["n10"], {"lab": "B"}]]}],
-    ["Use 1 counter for each riyal: 6 for A, 10 for B.", {"k": "gk", "p": [["cu", [[5, "r"], [1, "b"], [4, "e"]], {"per": 10, "lab": "A: 6"}], ["cu", [[10, "r"]], {"per": 10, "lab": "B: 10"}]]}],
-    ["Put out 3 sign cards. Which card fits between 6 and 10?", {"k": "gk", "p": [["cmp", "6", "10"], ["opt", ["<", ">", "="], {}]]}]
-   ],
-   "see": [
-    ["Count A. Start at 5. Count on 1.", {"k": "own", "marks": [["ring", 0, -4, 332, 96]], "crop": [-8, -8, 566, 152]}],
-    ["Read B. It is QR 10.", {"k": "own", "marks": [["ring", 384, -4, 166, 96]], "crop": [-8, -8, 566, 152]}],
-    ["Draw 2 bars: 6 and 10. Which bar is longer?", [{"k": "own", "h": 140, "crop": [-8, -8, 566, 152]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[6, "QR 6"]]}, {"lab": "B", "parts": [[10, "QR 10", "g"]]}]}]],
-    ["So write the sign: <, > or =.", [{"k": "own", "h": 140, "marks": [["t", 320, 121, "?", "r", 32]], "crop": [-8, -8, 566, 152]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[6, "QR 6"]]}, {"lab": "B", "parts": [[10, "QR 10", "g"]]}]}]]
-   ]
-  },
-  "fill": ["<"]
+  "answer": "QR 10 and 9 dh < QR 10 and 20 dh.",
+  "keep": [1, 2, 2, {"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["A", "10", "9"], ["B", "10", "20"]], {"hl": [[1, 2], [2, 2]]}], ["eq", "{r:QR 10 and 9 dh}  <  {b:QR 10 and 20 dh}", 32]]}]
  },
  "wedo-0": {
   "goal": "We decide: which sign goes between A and B?",

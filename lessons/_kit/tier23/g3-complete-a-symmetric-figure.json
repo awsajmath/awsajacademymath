@@ -25,6 +25,7 @@
   "314f008435": "Choice of 2: hexagon or pentagon? Reflect, then count the vertices.",
   "ef63fd925c": "Fewer: check only A and B first. Ask, same distance from the line?",
   "6ae92863ab": "Smaller: a dot 1 square from the line first. Ask, how far is its partner?",
-  "608e7bc347": "Fewer: reflect 1 vertex first, 2 squares right. Then the other vertex."
+  "608e7bc347": "Fewer: reflect 1 vertex first, 2 squares right. Then the other vertex.",
+  "815e44d7ac": "Fewer: reflect 1 square first, then the other 3."
  }
 }

@@ -360,6 +360,10 @@
   const PLAYER = new URL('../player/', DIR).href;
   const Q = new URLSearchParams(location.search);
   const esc = x => String(x == null ? '' : x).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  // a paper's choice in words: its fractions stay "3 4/5" (their digits alone would read 345), and are drawn as fractions again
+  const chText = x => { const c = x.cloneNode(true); c.querySelectorAll('.sfrac').forEach(f => { const n = f.querySelector('.fn'), d = f.querySelector('.fd');
+    if (n && d) f.replaceWith((f.previousSibling && /\d$/.test(f.previousSibling.textContent) ? ' ' : '') + n.textContent.trim() + '/' + d.textContent.trim()); }); return c.textContent.replace(/\s+/g, ' ').trim(); };
+  const chLine = x => esc(x).replace(/(?:(\d+) )?(\d+)\/(\d+)/g, (m, w, n, d) => `<span class="pp-fr">${w || ''}<span class="frac"><i>${n}</i><u>${d}</u></span></span>`);
   const site = p => (!p ? '' : /^https?:/.test(p) ? p : ROOT + String(p).replace(/^\/+/, ''));
   // the same address as RAW_BASE in lessons/_kit/publish.py: the Form cut-outs are not on the live site
   const RAW_BASE = 'https://raw.githubusercontent.com/timjmills/awsajacademymath/main/';
@@ -506,7 +510,7 @@
           cl.querySelectorAll('svg').forEach(x => x.remove());
           cl.querySelectorAll('*').forEach(x => { x.removeAttribute('style'); x.removeAttribute('data-an'); });
           parts.push({ t: 'ans', h: cl.innerHTML });
-        } else parts.push({ t: 'chs', list: [...el.querySelectorAll('.ch')].map(x => x.textContent.trim()) });
+        } else parts.push({ t: 'chs', list: [...el.querySelectorAll('.ch')].map(chText) });
       });
       return { num: numOf(c), parts };
     });
@@ -564,7 +568,7 @@
       a.appendChild(doc.createTextNode(' ')); while (b.firstChild) a.appendChild(b.firstChild); a.normalize(); blocks.splice(i + 1, 1); }
     blocks.forEach(el => {
       if (el.matches('.vis') || el.matches('svg')) { (el.matches('svg') ? [el] : [...el.querySelectorAll('svg')].filter(sv => !sv.parentElement.closest('svg'))).forEach(sv => { const f = fitSvg(sv); if (f) parts.push(f); }); return; }
-      if (el.matches('.choices')) { parts.push({ t: 'chs', list: [...el.querySelectorAll('.ch')].map(x => x.textContent.trim()) }); return; }
+      if (el.matches('.choices')) { parts.push({ t: 'chs', list: [...el.querySelectorAll('.ch')].map(chText) }); return; }
       if (el.matches('.wline')) { parts.push({ t: 'wl' }); return; }
       const cl = el.cloneNode(true);
       seqWrapDom(cl, '.box');                       // M13: a sequence and its box in the missing place stay on one line
@@ -855,7 +859,7 @@
     if (o.parts) {                                      // the paper's own question: drawings, answer lines, choices, in order
       const body = o.parts.map(pt => pt.t === 'fig' ? `<div class="pp-fig vis">${pt.h}</div>` : pt.t === 'ans' ? `<div class="pp-aline">${pt.h}</div>`
         : pt.t === 'wl' ? '<div class="pp-wline"></div>'
-        : `<div class="pp-circle pp-chs">${pt.list.map(c => `<span${right(c)}>${esc(c)}</span>`).join('')}</div>`).join('');
+        : `<div class="pp-circle pp-chs">${pt.list.map(c => `<span${right(c)}>${chLine(c)}</span>`).join('')}</div>`).join('');
       const figs = o.parts.filter(pt => pt.t === 'fig').length, hasAns = o.parts.some(pt => pt.t !== 'fig');
       // the answer is written in the picture (or nowhere on the paper): the key gives it under the picture
       const ka = key && !hasAns ? (kd ? digitBox(0, kd, true) : wideBox(String(o.paper_answer || o.answer || ''))) : '';

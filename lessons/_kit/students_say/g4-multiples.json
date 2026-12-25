@@ -24,6 +24,7 @@
   "57e1776b4a": "The *step* is 8. / Before 8 comes / 0 groups of 8. | [0], 8, 16, [24], [32], 40, / [48], [56], [64], [72], [80].",
   "57b38bd520": "*Multiples of 4* / are even. / 47 is [odd]. | 4 × 11 = [44], / 4 × 12 = [48]. / 47 is a multiple of 4: [No].",
   "be62fae4d2": "A *multiple* of 8 / is whole groups of 8. / [6] is less than 8. | [6] is not / a multiple of 8.",
-  "2f2a524506": "A number can be / in *two* times tables. / It must work for both. | [Yes]. / They could both / think of [30]."
+  "2f2a524506": "A number can be / in *two* times tables. / It must work for both. | [Yes]. / They could both / think of [30].",
+  "efbb5d30c7": "Each row is / 1 more *group of 5*. | [5], [10], [15], [20]. / These are all / multiples of [5]."
  }
 }

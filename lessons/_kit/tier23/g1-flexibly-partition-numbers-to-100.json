@@ -29,6 +29,7 @@
   "fb2326bb9d": "Prerequisite first: 20 + 13 = 33 alone. Then ask, true or false, it is 213?",
   "531567af51": "Prerequisite first: 60 + 3 = 63 alone. Then ask, true or false, 73 = 60 + 3?",
   "a47250fae8": "Give the first step: 85 = 80 + 5 is written. Student moves 1 ten: 10 + 5 = 15.",
-  "bc542de3cf": "Smaller: 1 ten and 14 ones first (24). Then 4 tens and 14 ones."
+  "bc542de3cf": "Smaller: 1 ten and 14 ones first (24). Then 4 tens and 14 ones.",
+  "d4f0735a92": "Prerequisite first: 10 + 7 = 17. Then 47 = 30 + 17."
  }
 }

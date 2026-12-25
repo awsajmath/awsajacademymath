@@ -10,7 +10,7 @@
   {"n": 8, "say": "Each bar is 1 m, which is 100 cm.", "ask": "How many cm is 3 m?", "look_for": {"right": "300 cm", "mistake": "Writes 30: thinks 1 m is 10 cm, not 100 cm."}},
   {"n": 9, "say": "100 cm make 1 m, so let's count the 100s to 700 cm.", "ask": "How many m is 700 cm?", "look_for": {"right": "7 m", "mistake": "Writes 70: divides 700 by 10, not by 100."}},
   {"n": 10, "say": "Let's split 316 cm into 300 cm and 16 cm.", "ask": "What is 316 cm in m and cm?", "look_for": {"right": "3 m 16 cm", "mistake": "Writes 31 m 6 cm: splits after the tens, not the hundreds."}},
-  {"n": 11, "say": "Each bar is 1 m, which is 100 cm.", "ask": "How many cm is 4 m?", "look_for": {"right": "400 cm", "mistake": "Writes 40: thinks 1 m is 10 cm, not 100 cm."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many cm is 4 m?", "look_for": {"right": "Hamad: 400 cm", "mistake": "Hessa: thinks 1 m is 10 cm."}},
   {"n": 12, "say": "Half a meter is 50 cm.", "ask": "How many cm is 1 m 50 cm?", "look_for": {"right": "150 cm", "mistake": "Writes 105: writes half a meter as 5 cm, not 50 cm."}},
   {"n": 13, "say": "2 m is 200 cm, then add 45 cm.", "ask": "How many cm is 2 m 45 cm?", "look_for": {"right": "245 cm", "mistake": "Writes 2,045: puts 2 and 45 side by side with a 0 between."}},
   {"n": 14, "say": "1 m is 100 cm.", "ask": "Is Dana right?", "look_for": {"right": "No. 5 m = 500 cm", "mistake": "Says Yes: thinks 1 m is 10 cm, so 5 m is 50 cm."}},

@@ -189,20 +189,24 @@
   "answer": "B at 1 across, 4 up. C at 5 across, 3 up."
  },
  "youdo-10": {
-  "goal": "We find: where to plot G, H and J.",
+  "goal": "We decide: is Rania right?",
   "steps": [
-   "G (0, 6): the x-coordinate is 0. Stay on the y-axis. Go 6 up.",
-   "H (7, 0): go 7 across. The y-coordinate is 0. Stay on the x-axis.",
-   "J (5, 3): go 5 across, then 3 up.",
-   "So G is on the y-axis, H is on the x-axis, J is (5, 3)."
+   "Read the cross. It is 3 across and 4 up.",
+   "The cross is at (3, 4).",
+   "(4, 3) means 4 across, then 3 up. Rania went up 4 first.",
+   "So the cross is not at (4, 3). Write No."
   ],
-  "why": "A coordinate of 0 means do not move that way, so the point is on an axis.",
+  "why": "The order matters. The first number is across and the second number is up.",
   "say": [
-   "0 means do not move.",
-   "Across first, then up."
+   "The cross is at (3, 4).",
+   "(4, 3) is 4 across, 3 up.",
+   "Rania is not right."
   ],
-  "answer": "G on the y-axis at 6, H on the x-axis at 7, J (5, 3).",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "No. Rania went up 4 first. (4, 3) is 4 across, 3 up.",
+  "pic": {"fp": "1vjozz0", "make": [["Make a floor grid with tape. Stand at 0.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[0, 0, "start", "r"]]}], ["Walk (4, 3). The first number is across. Walk 4 across.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[4, 0, "", "r"]], "arrows": [[0, 0, 4, 0, "4 across"]]}], ["The second number is up. Walk 3 up. Put a green counter there.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[4, 3, "", "g"]], "arrows": [[0, 0, 4, 0, "4 across"], [4, 0, 4, 3, "3 up"]]}], ["Put a red counter at Rania's cross. Are the 2 counters at the same place?", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[4, 3, "", "g"], [3, 4, "Rania", "r"]]}]], "see": [["Look at Rania's cross. Rania says: \"This is (4, 3).\"", {"k": "own", "marks": [["ring", 157, 100, 48, 48]]}], ["Start at 0. How far across is the cross?", {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "g"], ["t", 121.6, 267.8, "? across", "g", 20]]}], ["The cross is 3 across.", {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "g"], ["t", 121.6, 267.8, "3 across", "g", 20]]}], ["Now go up to the cross. How far up is it?", {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "g"], ["t", 121.6, 267.8, "3 across", "g", 20], ["arrow", 181.6, 284.8, 181.6, 124.8, "g"], ["t", 213.6, 204.8, "? up", "g", 20]]}], ["The cross is 4 up.", {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "g"], ["t", 121.6, 267.8, "3 across", "g", 20], ["arrow", 181.6, 284.8, 181.6, 124.8, "g"], ["t", 213.6, 204.8, "4 up", "g", 20]]}], ["So compare with (4, 3): 4 across, 3 up. Write Yes or No.", {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "g"], ["t", 121.6, 267.8, "3 across", "g", 20], ["arrow", 181.6, 284.8, 181.6, 124.8, "g"], ["t", 213.6, 204.8, "4 up", "g", 20], ["ring", 404, 81, 284, 74]]}]]},
+  "box": [
+   "No"
+  ]
  },
  "youdo-3": {
   "goal": "We find: where to plot G, H and J.",
@@ -383,38 +387,20 @@
   }
  },
  "ido-1": {
-  "goal": "We decide: is Rania right?",
+  "goal": "We find: where to plot G, H and J.",
   "steps": [
-   "Read the cross. It is 3 across and 4 up.",
-   "The cross is at (3, 4).",
-   "(4, 3) means 4 across, then 3 up. Rania went up 4 first.",
-   "So the cross is not at (4, 3). Write No."
+   "G (0, 6): the x-coordinate is 0. Stay on the y-axis. Go 6 up.",
+   "H (7, 0): go 7 across. The y-coordinate is 0. Stay on the x-axis.",
+   "J (5, 3): go 5 across, then 3 up.",
+   "So G is on the y-axis, H is on the x-axis, J is (5, 3)."
   ],
-  "why": "The order matters. The first number is across and the second number is up.",
+  "why": "A coordinate of 0 means do not move that way, so the point is on an axis.",
   "say": [
-   "The cross is at (3, 4).",
-   "(4, 3) is 4 across, 3 up.",
-   "Rania is not right."
+   "0 means do not move.",
+   "Across first, then up."
   ],
-  "answer": "No. Rania went up 4 first. (4, 3) is 4 across, 3 up.",
-  "pic": {
-   "fp": "1vjozz0",
-   "make": [
-    ["Make a floor grid with tape. Stand at 0.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[0, 0, "start", "r"]]}],
-    ["Walk (4, 3). The first number is across. Walk 4 across.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[4, 0, "", "r"]], "arrows": [[0, 0, 4, 0, "4 across"]]}],
-    ["The second number is up. Walk 3 up. Put a green counter there.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[4, 3, "", "g"]], "arrows": [[0, 0, 4, 0, "4 across"], [4, 0, 4, 3, "3 up"]]}],
-    ["Put a red counter at Rania's cross. Are the 2 counters at the same place?", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[4, 3, "", "g"], [3, 4, "Rania", "r"]]}]
-   ],
-   "see": [
-    ["Look at Rania's cross. Rania says: \"This is (4, 3).\"", {"k": "own", "marks": [["ring", 157, 100, 48, 48]]}],
-    ["Start at 0. How far across is the cross?", {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "g"], ["t", 121.6, 267.8, "? across", "g", 20]]}],
-    ["The cross is 3 across.", {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "g"], ["t", 121.6, 267.8, "3 across", "g", 20]]}],
-    ["Now go up to the cross. How far up is it?", {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "g"], ["t", 121.6, 267.8, "3 across", "g", 20], ["arrow", 181.6, 284.8, 181.6, 124.8, "g"], ["t", 213.6, 204.8, "? up", "g", 20]]}],
-    ["The cross is 4 up.", {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "g"], ["t", 121.6, 267.8, "3 across", "g", 20], ["arrow", 181.6, 284.8, 181.6, 124.8, "g"], ["t", 213.6, 204.8, "4 up", "g", 20]]}],
-    ["So compare with (4, 3): 4 across, 3 up. Write Yes or No.", {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "g"], ["t", 121.6, 267.8, "3 across", "g", 20], ["arrow", 181.6, 284.8, 181.6, 124.8, "g"], ["t", 213.6, 204.8, "4 up", "g", 20], ["ring", 404, 81, 284, 74]]}]
-   ]
-  },
-  "box": ["No"]
+  "answer": "G on the y-axis at 6, H on the x-axis at 7, J (5, 3).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-2": {
   "goal": "We decide: who is right, Sara or Omar?",

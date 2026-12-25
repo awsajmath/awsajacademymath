@@ -63,21 +63,20 @@
   "answer": "4,745 + 500 = 5,245."
  },
  "ido-2": {
-  "goal": "We find: 8,039 − 30.",
+  "goal": "We find: 4,745 − 70. Split the jump.",
   "steps": [
-   "Point to the tens: 3.",
-   "30 is 3 tens. Take away 3 tens.",
-   "3 tens − 3 tens = 0 tens. Write 0.",
-   "The other digits stay the same.",
-   "So 8,039 − 30 = 8,009."
+   "4,745 has 4 tens. Split 70 into 40 and 30.",
+   "Jump − 40: 4,745 − 40 = 4,705.",
+   "Jump − 30: 4,705 − 30 = 4,675.",
+   "So 4,745 − 70 = 4,675."
   ],
-  "why": "Only the tens digit changes: it goes down by 3 to 0.",
+  "why": "40 and 30 make 70, and the jumps go 4,745, 4,705, 4,675.",
   "say": [
-   "I take away 3 tens.",
-   "The tens digit goes down 3.",
-   "8,039 − 30 = 8,009."
+   "I split 70.",
+   "40 and 30.",
+   "4,745 − 70 = 4,675."
   ],
-  "answer": "8,039 − 30 = 8,009."
+  "answer": "4,745 − 70 = 4,675."
  },
  "wedo-0": {
   "goal": "We find: 5,378 + 200.",
@@ -112,20 +111,21 @@
   "answer": "6,058 + 30 = 6,088 and 6,058 + 50 = 6,108."
  },
  "wedo-2": {
-  "goal": "We find: 4,745 − 70. Split the jump.",
+  "goal": "We find: 8,039 − 30.",
   "steps": [
-   "4,745 has 4 tens. Split 70 into 40 and 30.",
-   "Jump − 40: 4,745 − 40 = 4,705.",
-   "Jump − 30: 4,705 − 30 = 4,675.",
-   "So 4,745 − 70 = 4,675."
+   "Point to the tens: 3.",
+   "30 is 3 tens. Take away 3 tens.",
+   "3 tens − 3 tens = 0 tens. Write 0.",
+   "The other digits stay the same.",
+   "So 8,039 − 30 = 8,009."
   ],
-  "why": "40 and 30 make 70, and the jumps go 4,745, 4,705, 4,675.",
+  "why": "Only the tens digit changes: it goes down by 3 to 0.",
   "say": [
-   "I split 70.",
-   "40 and 30.",
-   "4,745 − 70 = 4,675."
+   "I take away 3 tens.",
+   "The tens digit goes down 3.",
+   "8,039 − 30 = 8,009."
   ],
-  "answer": "4,745 − 70 = 4,675."
+  "answer": "8,039 − 30 = 8,009."
  },
  "wedo-3": {
   "goal": "We decide: is Noor correct that only the tens digit changes?",

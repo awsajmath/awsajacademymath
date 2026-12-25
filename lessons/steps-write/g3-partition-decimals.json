@@ -97,20 +97,21 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "ido-2": {
-  "goal": "We find: the missing part of 0.65.",
+  "goal": "We find: 7.26 split into 3 parts.",
   "steps": [
-   "Write 0.65 in a place value chart.",
-   "One part is 0.6: the 6 in the tenths.",
-   "The 5 is in the hundredths: write 0, the point, a 0 for the tenths, then the digit.",
-   "So 0.65 = 0.6 + 0.05."
+   "Write 7.26 in a place value chart.",
+   "The 7 is in the ones: write just the digit.",
+   "The 2 is in the tenths: write 0, the point, then the digit.",
+   "The 6 is in the hundredths: write 0, the point, a 0 for the tenths, then the digit.",
+   "So 7.26 = 7 + 0.2 + 0.06."
   ],
-  "why": "Each digit is worth that many of its column: 0.65 = 0.6 + 0.05.",
+  "why": "Each digit is worth that many of its column: 7.26 = 7 + 0.2 + 0.06.",
   "say": [
-   "Find the part you know.",
-   "Find the digit left.",
-   "0.65 = 0.6 + 0.05."
+   "Find each digit's column.",
+   "Write each value.",
+   "7.26 = 7 + 0.2 + 0.06."
   ],
-  "answer": "0.65 = 0.6 + 0.05."
+  "answer": "7.26 = 7 + 0.2 + 0.06."
  },
  "wedo-1": {
   "goal": "We find: the number shown.",
@@ -433,20 +434,19 @@
   "fill": ["0"]
  },
  "youdo-8": {
-  "goal": "We find: 7.26 split into 3 parts.",
+  "goal": "We find: the missing part of 0.65.",
   "steps": [
-   "Write 7.26 in a place value chart.",
-   "The 7 is in the ones: write just the digit.",
-   "The 2 is in the tenths: write 0, the point, then the digit.",
-   "The 6 is in the hundredths: write 0, the point, a 0 for the tenths, then the digit.",
-   "So 7.26 = 7 + 0.2 + 0.06."
+   "Write 0.65 in a place value chart.",
+   "One part is 0.6: the 6 in the tenths.",
+   "The 5 is in the hundredths: write 0, the point, a 0 for the tenths, then the digit.",
+   "So 0.65 = 0.6 + 0.05."
   ],
-  "why": "Each digit is worth that many of its column: 7.26 = 7 + 0.2 + 0.06.",
+  "why": "Each digit is worth that many of its column: 0.65 = 0.6 + 0.05.",
   "say": [
-   "Find each digit's column.",
-   "Write each value.",
-   "7.26 = 7 + 0.2 + 0.06."
+   "Find the part you know.",
+   "Find the digit left.",
+   "0.65 = 0.6 + 0.05."
   ],
-  "answer": "7.26 = 7 + 0.2 + 0.06."
+  "answer": "0.65 = 0.6 + 0.05."
  }
 }
