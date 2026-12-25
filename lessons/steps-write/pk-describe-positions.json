@@ -325,6 +325,7 @@
   "note": "The ball can be at any place on the grass in front of the school."
  },
  "exit-0": {
+  "boxes": ["slide", "swing"],
   "goal": "We find: where the ball is.",
   "steps": [
    "Find the ball. Where is it?",

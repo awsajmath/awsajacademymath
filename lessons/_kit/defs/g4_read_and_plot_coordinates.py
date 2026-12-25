@@ -28,7 +28,7 @@ L = dict(
              strand="Place value", when="last term"),
     ],
     prereq=[
-        dict(q=f'Circle the origin.{choices(["(0, 0)", "(1, 1)"])}', a="(0, 0)", slide="Circle the origin: (0, 0) or (1, 1)."),
+        dict(q=f'Circle the origin.{choices(["(0, 0)", "(1, 1)"])}', a="(0, 0)", slide=f'Circle the origin.{choices(["(0, 0)", "(1, 1)"])}'),
         dict(q=f'Write the y-coordinate of (5, 7).<div class="vis">{eqs("y = {B}", fs=40)}</div>', a="7", slide="Write the y-coordinate of (5, 7)."),
         dict(q=f'Write the coordinates. 6 across, 8 up.<div class="vis">{pbox("", bh=60, fs=30)}</div>', a="(6, 8)", slide="6 across, 8 up: write the coordinates."),
     ],

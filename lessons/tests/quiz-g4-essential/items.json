@@ -128,7 +128,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Thousands"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -405,7 +406,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Numbers to 1,000,000"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -737,7 +739,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Powers of 10; more and less; break apart numbers"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1009,7 +1012,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Number lines to 1,000,000; compare to 100,000"
     },
     "w05": {
      "name": "Week 5 quiz",
@@ -1278,7 +1282,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Compare to 1,000,000; 10 times and one tenth"
     },
     "w06": {
      "name": "Week 6 quiz",
@@ -1609,7 +1614,8 @@
        },
        "multi": true
       }
-     ]
+     ],
+     "topic": "Round to 1,000,000; multiply and divide tens"
     },
     "w07": {
      "name": "Week 7 quiz",
@@ -1886,7 +1892,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Mental math; add large numbers"
     },
     "w08": {
      "name": "Week 8 quiz",
@@ -2112,7 +2119,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Divide with an area model"
     },
     "w09": {
      "name": "Week 9 quiz",
@@ -2394,7 +2402,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multiply 2-digit numbers; divide with remainders"
     },
     "w10": {
      "name": "Week 10 quiz",
@@ -2676,7 +2685,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Find equivalent fractions"
     },
     "w11": {
      "name": "Week 1 quiz",
@@ -2910,7 +2920,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Spot equivalent fractions"
     },
     "w12": {
      "name": "Week 2 quiz",
@@ -3141,7 +3152,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Improper fractions to mixed numbers"
     },
     "w13": {
      "name": "Week 3 quiz",
@@ -3476,7 +3488,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Mixed numbers; compare and break apart fractions"
     },
     "w14": {
      "name": "Week 4 quiz",
@@ -3758,7 +3771,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Order, add and subtract fractions"
     },
     "w15": {
      "name": "Week 5 quiz",
@@ -3994,7 +4008,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Subtract fractions"
     },
     "w16": {
      "name": "Week 6 quiz",
@@ -4275,7 +4290,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multiply a unit fraction; add tenths and hundredths"
     },
     "w17": {
      "name": "Week 7 quiz",
@@ -4496,7 +4512,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Tenths on a number line"
     },
     "w18": {
      "name": "Week 8 quiz",
@@ -4791,7 +4808,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Hundredths and decimals to 2 places"
     },
     "w19": {
      "name": "Week 9 quiz",
@@ -5079,7 +5097,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Tenths and hundredths as fractions and decimals"
     },
     "w20": {
      "name": "Week 10 quiz",
@@ -5367,7 +5386,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Fractions as decimals; compare decimals"
     },
     "w21": {
      "name": "Week 11 quiz",
@@ -5594,7 +5614,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Types of angles"
     },
     "w22": {
      "name": "Week 1 quiz",
@@ -5821,7 +5842,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Points, lines, line segments and rays"
     },
     "w23": {
      "name": "Week 2 quiz",
@@ -6195,7 +6217,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Draw angles; parallel and perpendicular; polygons"
     },
     "w24": {
      "name": "Week 3 quiz",
@@ -6428,7 +6451,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Lines of symmetry"
     },
     "w25": {
      "name": "Week 4 quiz",
@@ -6665,7 +6689,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Lengths and angles in shapes"
     },
     "w26": {
      "name": "Week 1 quiz",
@@ -7054,7 +7079,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Money as decimals; angles and degrees"
     },
     "w27": {
      "name": "Week 2 quiz",
@@ -7283,7 +7309,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Perimeter of rectangles"
     },
     "w28": {
      "name": "Week 3 quiz",
@@ -7567,7 +7594,8 @@
        },
        "multi": true
       }
-     ]
+     ],
+     "topic": "Line plots with fractions; kilograms and kilometers"
     },
     "w29": {
      "name": "Week 4 quiz",
@@ -7952,7 +7980,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Area of rectangles; convert length and capacity"
     },
     "w30": {
      "name": "Week 5 quiz",
@@ -8296,7 +8325,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Feet, pounds and time units; measurement problems"
     },
     "w31": {
      "name": "Week 6 quiz",
@@ -8525,7 +8555,8 @@
        },
        "multi": true
       }
-     ]
+     ],
+     "topic": "Add angles to find a missing angle"
     },
     "w32": {
      "name": "Week 7 quiz",
@@ -8765,7 +8796,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Read schedules"
     },
     "w33": {
      "name": "Week 1 quiz",
@@ -9040,7 +9072,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Factors and prime numbers"
     },
     "w34": {
      "name": "Week 2 quiz",
@@ -9388,7 +9421,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multiply and divide problems; times as many"
     },
     "w35": {
      "name": "Week 3 quiz",
@@ -9658,7 +9692,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Read tables; “how many times as many?”"
     },
     "w36": {
      "name": "Week 4 quiz",
@@ -10044,7 +10079,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Number and shape patterns"
     },
     "w37": {
      "name": "Week 5 quiz",
@@ -10315,11 +10351,246 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multi-step problems with remainders"
+    },
+    "w38": {
+     "name": "Week 1 quiz",
+     "week": 38,
+     "unit_week": 1,
+     "block": "Enrichment lessons",
+     "subtitle": "Addition and subtraction",
+     "paper": "quiz-g4-essential/w38.pdf",
+     "key": "quiz-g4-essential/w38-key.pdf",
+     "html": "quiz-g4-essential/w38.html",
+     "key_html": "quiz-g4-essential/w38-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g4-subtract-whole-numbers-with-more-than-four-digits",
+       "id": "G4_Subtract_whole_numbers_more_than_four_digits",
+       "title": "Subtract whole numbers with more than four digits"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 5,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W38",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W38",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W38",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W38 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W38 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-g4-essential-w38-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "Subtract. Is there an exchange?",
+       "form_prompt": "Subtract. Is there an exchange?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "27,808",
+       "accept": [
+        "27,808",
+        "27808"
+       ],
+       "paper_answer": "27,808",
+       "answer_full": "27,808. Yes: exchange in the ones and in the thousands.",
+       "points": 1,
+       "help": "Subtract. Is there an exchange?",
+       "read_aloud": "Subtract. Is there an exchange?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-essential/w38.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G4_Subtract_whole_numbers_more_than_four_digits",
+        "title": "Subtract whole numbers with more than four digits",
+        "url": "/lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
+        "slug": "g4-subtract-whole-numbers-with-more-than-four-digits",
+        "week": "W38",
+        "problem": "You Do 2",
+        "helper": "S"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-essential-w38-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 36,
+        "gap": 2,
+        "lesson": "G4_Find_emergent_features"
+       },
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "prompt": "Start at 6. Add 4. Write the units digits. What units digit comes next?",
+       "form_prompt": "Start at 6. Add 4. Write the units digits. What units digit comes next? Next units digit: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0",
+       "accept": [
+        "0"
+       ],
+       "paper_answer": "18, 22, 26",
+       "answer_full": "18, 22, 26. Units 6, 0, 4, 8, 2, 6. Next: 0 (30).",
+       "points": 1,
+       "help": "Start at 6. Add 4. Write the units digits. What units digit comes next?",
+       "read_aloud": "Start at 6. Add 4. Write the units digits. What units digit comes next?",
+       "model_boxes": false,
+       "answer_line": "Next units digit: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-essential/w38.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G4_Find_emergent_features",
+        "title": "Find emergent features (e.g., units digit cycle)",
+        "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
+        "slug": "g4-find-emergent-features-e-g-units-digit-cycle",
+        "week": "W36",
+        "problem": "You Do 6",
+        "helper": "two"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-essential-w38-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 34,
+        "gap": 4,
+        "lesson": "G4_Solve_problems_with_multiplication"
+       },
+       "ccss": [
+        "4.NBT.B.5"
+       ],
+       "prompt": "Find 21 × 99. Use 21 × 100 first.",
+       "form_prompt": "Find 21 × 99. Use 21 × 100 first. 21 × 100 = (a) ___ (b) ___ − 21 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2,100; 2,100; 2,079",
+       "accept": [
+        "2,100; 2,100; 2,079",
+        "2100; 2100; 2079",
+        "2,100, 2,100, 2,079"
+       ],
+       "paper_answer": "2,100 and 2,100 − 21 = 2,079",
+       "answer_full": "2,100 and 2,100 − 21 = 2,079",
+       "points": 1,
+       "help": "Find 21 × 99. Use 21 × 100 first. What is 21 times 100? What numbers are missing in the number sentence?",
+       "read_aloud": "Find 21 × 99. Use 21 × 100 first. What is 21 times 100? What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "21 × 100 = ___ ___ − 21 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-essential/w38.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G4_Solve_problems_with_multiplication",
+        "title": "Solve problems with multiplication",
+        "url": "/lessons/g4-solve-problems-with-multiplication/",
+        "slug": "g4-solve-problems-with-multiplication",
+        "week": "W34",
+        "problem": "You Do 1",
+        "helper": "adjust_bar"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "41": "21",
+        "4100": "2100",
+        "4059": "2079"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Subtract large numbers"
     }
    }
   }
  },
  "pacing": "essential",
- "left_out": []
+ "left_out": [
+  {
+   "lesson": "g4-partition-numbers-to-1000000",
+   "week": 3,
+   "why": "no lesson def or not published"
+  },
+  {
+   "lesson": "g4-read-and-interpret-timetables",
+   "week": 32,
+   "why": "no lesson def or not published"
+  }
+ ]
 }

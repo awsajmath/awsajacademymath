@@ -93,8 +93,8 @@ class K_:
     # ---- read
     def count(s, g, done=0):
         k = g['x']; n = g['c'][k]; t = g['th']
-        p = P(f'Find how many {t.many} {s.are(g, k)}.', [f'Find {V(g, k)} on the line', f'Count the X marks above it: [[{n}]]', f'Write: [[{n} {t.many if n > 1 else t.one}]]'], f'{n} {t.many if n > 1 else t.one}', [s.tool(g), s.tly(g, k, n)], (f'I find {V(g, k)}. / Each X is 1 {t.one}.', f'I count [{n}].'), s.cv(g), q=True, done=done)
-        A = plot(g); Z = plot(g, col={k: OR}, lit=(k,), lab=(k,)); p['fig'] = [plot(g, lit=(k,)), Z]; return art(p, A, Z, str(n), True)
+        p = P(f'Find how many {t.many} {s.are(g, k)}.', [f'Find the number: {V(g, k)}', f'Count the X marks: [[{n}]]', f'Write how many: [[{n} {t.many if n > 1 else t.one}]]'], f'{n} {t.many if n > 1 else t.one}', [s.tool(g), s.tly(g, k, n)], (f'I find {V(g, k)}. / Each X is 1 {t.one}.', f'I count [{n}].'), s.cv(g), q=True, done=done)
+        A = plot(g); Z = plot(g, col={k: OR}, lit=(k,), lab=(k,)); p['st'] = plot(g, lit=(k,)); p['fig'] = [plot(g, lit=(k,)), Z]; return art(p, A, Z, str(n), True)
     def most(s, g, done=0):
         t = g['th']; m = max(g['c'].values()); k = next(k for k in g['c'] if g['c'][k] == m); a = s.U(g, k)
         p = P(f'Find the most common {t.x.lower()}.', ['Look for the tallest stack of X marks', f'It has [[{m}]] X marks', f'Read the number under it: [[{a}]]'], a, [s.tool(g), dict(k='datatable', cols=[t.many.capitalize()], rows=[V(g, q) for q in sorted(g['c'])], data=[[g['c'][q]] for q in sorted(g['c'])], corner=t.x)][:1], ('I look for the most X marks. / I read the number under them.', f'It is [{a}].'), s.cv(g), q=True, done=done)
@@ -111,9 +111,9 @@ class K_:
         A = plot(g); Z = plot(g, col={q: OR if q in I else '#B8BEC7' for q in g['c']}, lit=(k,), lab=I); p['fig'] = [plot(g, lit=(k,)), Z]; return art(p, A, Z, str(n), True)
     def more(s, g, done=0):
         a, b = g['x']; x, y = g['c'][a], g['c'][b]; t = g['th']; d = x - y
-        p = P(f'Find how many more {t.many} are {s.U(g, a)} than {s.U(g, b)}.', [f'{V(g, a)}: [[{s.XS(x)}]]', f'{V(g, b)}: [[{s.XS(y)}]]', f'Subtract: {x} − {y} = [[{d}]]'], f'{x} − {y} = {d}', [s.tool(g)], (f'{V(g, a)} has {s.XS(x)}. / {V(g, b)} has {s.XS(y)}.', f'{x} − {y} = [{d}].'), s.cv(g), q=True, done=done)
+        p = P(f'Find how many more {t.many} are {s.U(g, a)} than {s.U(g, b)}.', [f'Count the first stack: {V(g, a)} has [[{x}]]', f'Count the second stack: {V(g, b)} has [[{y}]]', f'Subtract: {x} − {y} = [[{d}]]'], f'{x} − {y} = {d}', [s.tool(g)], (f'{V(g, a)} has {s.XS(x)}. / {V(g, b)} has {s.XS(y)}.', f'{x} − {y} = [{d}].'), s.cv(g), q=True, done=done)
         summed(p, f'{x} − {y} =', str(d)); p['tools'] += [dict(k='barmodel', mode='compare', a=x, b=y)]
-        A = plot(g); Z = plot(g, col={a: BL, b: OR, **{q: '#B8BEC7' for q in g['c'] if q not in (a, b)}}, lit=(a, b), lab=(a, b)); p['fig'] = [plot(g, lit=(a, b)), Z]; return art(p, A, Z, str(d), True)
+        A = plot(g); Z = plot(g, col={a: BL, b: OR, **{q: '#B8BEC7' for q in g['c'] if q not in (a, b)}}, lit=(a, b), lab=(a, b)); p['st'] = plot(g, col={a: BL, **{q: '#B8BEC7' for q in g['c'] if q != a}}, lit=(a,), lab=(a,)); p['fig'] = [plot(g, lit=(a, b)), Z]; return art(p, A, Z, str(d), True)
     # ---- draw
     def rest(s, g, k): return {q: n for q, n in g['c'].items() if q != k}
     def dfig(s, p, g, k, short, big=True):
@@ -134,17 +134,18 @@ class K_:
         return s.dfig(p, g, k, str(n))
     def all_(s, g, how='table', done=0):
         t = g['th']; ks = sorted(g['c']); T = sum(g['c'].values()); L = ', '.join(f'{V(g, k)} has {s.XS(g["c"][k])}' for k in ks)
-        p = P(f'Draw an X for each {t.one}. Use the {how}.', ([f'Above {V(g, ks[0])}: [[{s.XS(g["c"][ks[0]])}]]', 'Do every number'] if how == 'table' else ['Cross out a number. Draw its X', 'Do every number']) + [f'Check: [[{T}]] Xs in all'], f'{L}. That is {T} in all.', [s.tool(g)], (f'1 X is 1 {t.one}. / I draw it above the number.', f'I check. There are [{T}] X marks.'), s.cv(g), q=True, done=done)
+        p = P(f'Draw an X for each {t.one}. Use the {how}.', [f'Read the numbers: {V(g, ks[0])} has [[{g["c"][ks[0]]}]]', 'Draw the X marks: do every number', f'Check: [[{T}]] Xs in all'], f'{L}. {T} in all.', [s.tool(g)], (f'1 X is 1 {t.one}. / I draw it above the number.', f'I check. There are [{T}] X marks.'), s.cv(g), q=True, done=done)
         L = [g['c'][k] for k in ks]; summed(p, ' + '.join(map(str, L)) + ' =', str(T)); p['tools'] += [dict(k='barmodel', mode='partwhole', whole='?', parts=L, answer=T)]
-        A = plot(g, {}, over=how); Z = plot(g, col={}, lab=tuple(ks), over=how); p['fig'] = [A, Z]; return art(p, A, Z, str(T), True)
+        A = plot(g, {}, over=how); A = low(A) if g['den'] == 1 else A; Z = plot(g, col={}, lab=tuple(ks), over=how); p['fig'] = [A, Z]; return art(p, A, Z, str(T), True)
     # ---- measure with a ruler (Grade 3)
-    def meas(s, d, draw=False, done=0):
+    def meas(s, d, draw=False, done=0, k0=0):
         r = s.r; o = r.choice(['crayon', 'pencil', 'ribbon']); Lr = 5
         while True:
-            k = r.randint(d + 1, 5 * d - 1)
-            if k % d and (d == 2 or k % 2 or r.random() < .3) and ('m', F(k, d)) not in s.seen: s.seen.add(('m', F(k, d))); break
+            k = k0 or r.randint(d + 1, 5 * d - 1)
+            if k % d and (d == 2 or k % 2 or r.random() < .3) and (k0 or ('m', F(k, d)) not in s.seen): s.seen.add(('m', F(k, d))); break
         v = vt(k, d); w = k // d; a = f'{v} inches'; T = [dict(k='ruler', unit='in', length=6, start=0, end=k / d, object=o, marks=d), dict(k='numberline', **{'from': 0}, to=5, den=F(k, d).denominator, labels='ends', marks=[dict(at=w)], jumps=[[str(w), str(F(k, d)), f'+{F(k % d, d)}']])]
         cv = ([f'Get an inch ruler and a {o}.', 'Put the end of it at 0.', 'Read the mark at the other end.'], ['Put your finger at 0.', f'Move along the {o} to the end.', 'Read the ruler there.'])
+        if draw: h2 = ['Start at 0: the end is at 0', f'Read the end: [[{v}]] inches', f'Draw an X above [[{v}]]']
         h1 = ['Start at 0. Go to the end', f'The whole inches: [[{w}]]', f'Count the {"half" if d == 2 else "quarter"} inch marks after {w}: [[{k % d}]]', f'Write: [[{a}]]']
         g1 = f'The {o} starts at 0. / It ends at {v}.'
         if not draw:
@@ -154,16 +155,16 @@ class K_:
             c = {q: r.randint(1, 3) for q in r.sample(range(lo, hi + 1), 4)}; c[k] = c.get(k, 0) + 1
             if len(c) > 3 and max(c.values()) < 4 and sum(c.values()) > 5: break
         g = dict(th=next((t for t in IN if t.one == o), W_('ribbons', 'ribbon', 'Length', 'inch', 'inches', 'long', '', '')), lo=lo, hi=hi, den=d, c=c, raw=False); b = dict(c); b[k] -= 1
-        def two(rc, c_, **q): a_ = plot(g, c_, rows=3, **q); h = hgt(a_); return svg(round(94 + h), rule(k, d, Lr, o, col=rc) + shift(inner(a_), 95))
-        p = P(f'Measure the {o}. Draw an X for it.', h1[:-1] + [f'Draw 1 X above [[{v}]]'], f'It is {a} long. Draw 1 X there.', T, (g1, f'I draw 1 X above [{v}].'), cv, q=True, done=done)
-        A, Z = two(None, b), two(O5, c, col={k: OR}, lit=(k,)); p['fig'] = [A, Z]; return art(p, A, Z, v, True)
+        def two(rc, c_, box='', **q): a_ = plot(g, c_, rows=3, **q); h = hgt(a_); return svg(round(94 + h), rule(k, d, Lr, o, col=rc) + box + shift(inner(a_), 95))
+        p = P(f'Measure the {o}. Draw an X for it.', h2, f'It is {a} long. Draw 1 X there.', T, (g1, f'I draw 1 X above [{v}].'), cv, q=True, done=done)
+        A, Z = two(None, b), two(O5, c, col={k: OR}, lit=(k,)); p['st'] = two(None, b, bx(5, 32, 14, 42, 'none', BL, 2.4)); p['fig'] = [A, Z]; return art(p, A, Z, v, True)
     # ---- the difference
     def fl(s, g, a, b, t): d = g['den']; return dict(k='numberline', **{'from': 0}, to=-(-g['hi'] // d), den=d, labels='ends', marks=[dict(at=str(F(a, d)))], jumps=[[str(F(a, d)), str(F(b, d)), t]])
     def diff(s, g, done=0):
         a, b = min(g['c']), max(g['c']); t = g['th']; d = V(g, b - a); u = s.U(g, b - a)
-        p = P(f'What is the difference between the {t.big} and the {t.small} {t.one}?', [f'The {t.big} is the last X: [[{V(g, b)}]]', f'The {t.small} is the first X: [[{V(g, a)}]]', f'Subtract: {V(g, b)} − {V(g, a)} = [[{d}]]'], f'{V(g, b)} − {V(g, a)} = {u}', [s.tool(g)], (f'The last X is {V(g, b)}. / The first X is {V(g, a)}.', f'{V(g, b)} − {V(g, a)} = [{d}].'), s.cv(g), q=True, done=done)
+        p = P(f'What is the difference between the {t.big} and the {t.small} {t.one}?', [f'Find the last X: [[{V(g, b)}]]', f'Find the first X: [[{V(g, a)}]]', f'Subtract: {V(g, b)} − {V(g, a)} = [[{d}]]'], f'{V(g, b)} − {V(g, a)} = {u}', [s.tool(g)], (f'The last X is {V(g, b)}. / The first X is {V(g, a)}.', f'{V(g, b)} − {V(g, a)} = [{d}].'), s.cv(g), q=True, done=done)
         summed(p, f'{V(g, b)} − {V(g, a)} =', d); p['tools'] += [s.fl(g, a, b, f'+{d}')]
-        A = plot(g); Z = plot(g, col={a: OR, b: BL, **{q: '#B8BEC7' for q in g['c'] if q not in (a, b)}}, lit=(a, b)); p['fig'] = [plot(g, lit=(a, b)), Z]; return art(p, A, Z, d, True)
+        A = plot(g); Z = plot(g, col={a: OR, b: BL, **{q: '#B8BEC7' for q in g['c'] if q not in (a, b)}}, lit=(a, b)); p['st'] = plot(g, col={b: BL, **{q: '#B8BEC7' for q in g['c'] if q != b}}, lit=(b,)); p['fig'] = [plot(g, lit=(a, b)), Z]; return art(p, A, Z, d, True)
     def ddiff(s, g, done=0):
         a, b = min(g['c']), max(g['c']); t = g['th']; d = V(g, b - a); u = s.U(g, b - a)
         p = P(f'The {t.big} {t.one} is {u} {"longer" if t.adj else "more"} than the {t.small}. Draw its X.', [f'The {t.small} is the first X: [[{V(g, a)}]]', f'Add: {V(g, a)} + {d} = [[{V(g, b)}]]', f'Draw 1 X above [[{V(g, b)}]]'], f'{V(g, a)} + {d} = {s.U(g, b)}. 1 X above {V(g, b)}', [], (f'The {t.small} is {V(g, a)}. / I add {d}.', f'I draw the X at [{V(g, b)}].'), s.cv(g), q=True, done=done)
@@ -174,9 +175,9 @@ class K_:
     def stack(s, g, done=0):
         k = g['x']; n = g['c'][k]; t = g['th']; T = n * k; d = g['den']; z = s.mix(g, T) if not s.fin(T, d) else s.fin(T, d); im = f'{T}/{d}'; u = t.u if T <= d else t.us; fz = f'{im}' + (f' = {z}' if z != im else '')
         ad = ' + '.join([V(g, k)] * n)
-        p = P(f'Find the total {t.x.lower()} in the {V(g, k)} {t.u} {t.many}.', [f'Count the X marks above {V(g, k)}: [[{n}]]', f'Add: {ad} = [[{im}]]'] + ([f'Write it another way: [[{z} {u}]]'] if z != im else [f'Write: [[{im} {u}]]']), f'{ad} = {fz} {u}', [s.tool(g)], (f'There are {n} X marks above {V(g, k)}. / I add {V(g, k)} {n} times.', f'The total is [{z}] {u}.'), s.cv(g), q=True, done=done)
+        p = P(f'Find the total {t.x.lower()} in the {V(g, k)} {t.u} {t.many}.', [f'Count the X marks: [[{n}]]', f'Multiply: {n} × {V(g, k)} = [[{im}]]', f'Write it another way: [[{z} {u}]]'], f'{ad} = {fz} {u}', [s.tool(g)], (f'There are {n} X marks above {V(g, k)}. / I add {V(g, k)} {n} times.', f'The total is [{z}] {u}.'), s.cv(g), q=True, done=done)
         summed(p, f'{n} × {V(g, k)} =', z); p['tools'] += [dict(k='numberline', **{'from': 0}, to=-(-T // d), den=d, labels='ends', jumps=[[str(F(k * j, d)), str(F(k * j + k, d)), f'+{V(g, k)}'] for j in range(n)])] if T > d else [dict(k='fractionbar', den=d, shaded=T)]
-        A = plot(g); Z = plot(g, col={k: OR, **{q: '#B8BEC7' for q in g['c'] if q != k}}, lit=(k,), lab=(k,)); p['fig'] = [plot(g, lit=(k,)), Z]; return art(p, A, Z, z, True)
+        A = plot(g); Z = plot(g, col={k: OR, **{q: '#B8BEC7' for q in g['c'] if q != k}}, lit=(k,), lab=(k,)); p['st'] = Z; p['fig'] = [plot(g, lit=(k,)), Z]; return art(p, A, Z, z, True)
     def fin(s, T, d): f = F(T, d); w, r = divmod(f.numerator, f.denominator); return (f'{w} ' if w and r else str(w) if w else '') + (f'{r}/{f.denominator}' if r else '')
     def dstack(s, g, done=0):
         k = g['x']; n = g['c'][k]; t = g['th']; T = n * k; d = g['den']; im = f'{T}/{d}'; v = V(g, k); w = dict(kg='weigh the same', liter='have the same amount').get(t.u, 'have the same length')
@@ -186,8 +187,8 @@ class K_:
     # ---- the total of all, and equal shares (Grade 5)
     def every(s, g, done=0):
         t = g['th']; d = g['den']; L = [k for k in sorted(g['c']) for _ in range(g['c'][k])]; T = sum(L); z = s.fin(T, d); im = f'{T}/{d}'; u = t.u if T <= d else t.us
-        p = P(f'What is the total {t.x.lower()} in all the {t.many}?', [f'Add each X: {" + ".join(map(str, L))} = [[{T}]]', f'That is [[{im}]]', f'Write it another way: [[{z} {u}]]'], f'{im} = {z} {u}', [s.tool(g)], (f'Each X is 1 {t.one}. / I add every amount.', f'The total is [{z}] {u}.'), s.cv(g), q=True, done=done)
-        A = plot(g); Z = plot(g, col={}, lab=tuple(g['c'])); p['fig'] = [A, Z]; return art(p, A, Z, z, True)
+        p = P(f'What is the total {t.x.lower()} in all the {t.many}?', [f'Read every X: [[w|{", ".join(V(g, k) for k in L)}]]', f'Add the top numbers: {" + ".join(map(str, L))} = [[{T}]]', f'Write it another way: {im} = [[{z}]]'], f'{im} = {z} {u}', [s.tool(g)], (f'Each X is 1 {t.one}. / I add every amount.', f'The total is [{z}] {u}.'), s.cv(g), q=True, done=done)
+        A = plot(g); Z = plot(g, col={}, lab=tuple(g['c'])); p['st'] = Z; p['fig'] = [A, Z]; return art(p, A, Z, z, True)
     def devery(s, g, done=0):
         t = g['th']; d = g['den']; k = g['x']; R = [q for q in sorted(g['c']) for _ in range(g['c'][q] if q != k else 0)]; T = sum(R) + k; w = T // d; v = V(g, k); q = sum(R)
         p = P(f'The total in all the {t.many} is {w} {t.u if w == 1 else t.us}. Draw the X that is missing.', [f'Add: {" + ".join(map(str, R))} = [[{q}]]. That is [[{q}/{d}]]', f'{w} is {T}/{d}. {T}/{d} − {q}/{d} = [[{v}]]', f'Draw 1 X above [[{v}]]'], f'{T}/{d} − {q}/{d} = {v} {t.u}. 1 X above {v}', [], (f'The X marks have {q}/{d} in all. / I need {T}/{d}.', f'I draw the X at [{v}].'), s.cv(g), q=True, done=done)
@@ -196,7 +197,7 @@ class K_:
     def share(s, g, draw=False, done=0):
         t = g['th']; d = g['den']; L = [k for k in sorted(g['c']) for _ in range(g['c'][k])]; T = sum(L); n = len(L); k = T // n; v = V(g, k); im = f'{T}/{d}'
         q = f'Find the total. Then share it equally between the {n} {t.many}. ' + (f'Draw an X for each one.' if draw else f'How much is in each {t.one}?')
-        p = P(q, [f'Add: {" + ".join(map(str, L))} = [[{T}]]. That is [[{im}]]', f'Share: {im} ÷ {n} = [[{v}]]'] + ([f'Draw {n} Xs above [[{v}]]'] if draw else [f'Write: [[{v} {t.u}]]']), f'{n} Xs above {v}' if draw else f'{im} ÷ {n} = {v} {t.u}', [s.tool(g)], (f'The total is {im}. / I share it by {n}.', f'Each one has [{v}] {t.u}.'), s.cv(g), q=True, done=done)
+        p = P(q, [f'Find the total: {" + ".join(map(str, L))} = [[{T}]], so [[{im}]]', f'Share it: {im} ÷ {n} = [[{v}]]'] + ([f'Draw it: {n} Xs above [[{v}]]'] if draw else [f'Write: [[{v} {t.u}]]']), f'{n} Xs above {v}' if draw else f'{im} ÷ {n} = {v} {t.u}', [s.tool(g)], (f'The total is {im}. / I share it by {n}.', f'Each one has [{v}] {t.u}.'), s.cv(g), q=True, done=done)
         summed(p, f'{im} ÷ {n} =', v); p['tools'] = [s.tool(g)][:not draw] + [dict(k='barmodel', mode='equal', total=im, groups=n, each='?', answer=v)]; g2 = dict(g, c={k: n}, x=k)
         A = plot(g, rows=n if draw else None) if not draw else two2(plot(g, tight=True), plot(g2, {}, rows=n, tight=True, title=False)); Z0 = plot(g2, col={k: OR}, lit=(k,), lab=(k,), rows=n, tight=draw, title=not draw); Z = Z0 if not draw else two2(plot(g, col={}, tight=True), Z0); p['fig'] = [A, Z]; return art(p, A, Z, v, True)
     # ---- what a plot must be good for
@@ -239,7 +240,7 @@ class K_:
             k = g['x']; n = g['c'][k]; cd = [('Find the number', f'Find {{y:{V(g, k)}}} on the line.', plot(g, lit=(k,))), ('Count the X marks', f'Go up. Count: {{o:{", ".join(map(str, range(1, n + 1)))}}}.', plot(g, col={**O, k: OR}, lit=(k,))), ('Write how many', f'1 X is 1 {t.one}. {{o:{n}}} X marks are {{o:{n}}} {t.many}. {{g:✓}}', eqp([[(s.XS(n), OR)], [('=', B), (f'{n} {t.many}', OR, 1)]]))]
             return chart('Read a line plot', f'Find how many {t.many} {s.are(g, k)}.', cd, f'{V(g, k)} is the {t.x.lower()}. The answer is how many X marks.', f'“{n} {t.many} {s.are(g, k)}.”')
         if kind == 'draw':
-            a, b = ks[:2]; na = g['c'][a]; T = sum(g['c'].values()); cd = [('Read the table', f'The table says {{y:{V(g, a)}}}: {{o:{na}}}.', (lambda q: svg(q[1] + 2, q[0]))(data(g, 'table'))), ('Draw the X marks', f'Draw {{o:{s.XS(na)}}} above {{y:{V(g, a)}}}. Do the same for every number.', plot(g, {a: na}, col={a: OR}, lit=(a,))), ('Check', f'Count every X. There are {{o:{T}}} {t.many} and {{o:{T}}} X marks. {{g:✓}}', plot(g, col={}, lab=ks))]
+            a, b = ks[:2]; na = g['c'][a]; T = sum(g['c'].values()); cd = [('Read the numbers', f'The table says {{y:{V(g, a)}}}: {{o:{na}}} {t.many if na > 1 else t.one}.', (lambda q: svg(q[1] + 2, q[0]))(data(g, 'table'))), ('Draw the X marks', f'Draw {{o:{s.XS(na)}}} above {{y:{V(g, a)}}}. Do the same for every number.', plot(g, {a: na}, col={a: OR}, lit=(a,))), ('Check', f'Count every X. There are {{o:{T}}} {t.many} and {{o:{T}}} X marks. {{g:✓}}', plot(g, col={}, lab=ks))]
             return chart('Draw a line plot', f'{V(g, a)}: {na}, {V(g, b)}: {g["c"][b]} ...', cd, f'Draw 1 X for each {t.one}. Do not write the number.', f'“{na} {t.many if na > 1 else t.one} {s.are(g, a) if na > 1 else s.are(g, a).replace("are", "is", 1)}.”')
         if kind == 'more':
             a, b = g['x']; x, y = g['c'][a], g['c'][b]; cd = [('Count the first stack', f'{{b:{V(g, a)}}} has {{b:{s.XS(x)}}}.', plot(g, col={**O, a: BL}, lab=(a,), lit=(a,))), ('Count the second stack', f'{{o:{V(g, b)}}} has {{o:{s.XS(y)}}}.', plot(g, col={**O, a: BL, b: OR}, lab=(a, b), lit=(b,))), ('Subtract', f'{{b:{x}}} − {{o:{y}}} = {{y:{x - y}}}. {{g:✓}}', eqp([[(x, BL), ('−', B), (y, OR)], [('=', B), (x - y, B, 1)]]))]
@@ -249,7 +250,7 @@ class K_:
             return chart('Find the difference', f'What is the difference between the {t.big} and the {t.small} {t.one}?', cd, f'Read the numbers under the X marks. Do not count the X marks.', f'“The difference is {s.U(g, b - a)}.”')
         d = g['den']
         if kind == 'stack':
-            k = g['x']; n = g['c'][k]; T = n * k; z = s.fin(T, d); v = V(g, k); cd = [('Count the X marks', f'There are {{o:{n}}} X marks above {{y:{v}}}.', plot(g, col={**O, k: OR}, lit=(k,), lab=(k,))), ('Add that many times', f'{{o:{n}}} × {{b:{k}}} eighths = {{b:{T}}} eighths, so the total is {{b:{T}/{d}}}.', eqf(f'{T}/{d}', '', '', '', top=f'{n} × {k} = {T}')), ('Write it another way', f'{d}/{d} is 1. So {{b:{T}/{d}}} = {{y:{z}}}. {{g:✓}}', eqf(f'{T}/{d}', '', '', z))]
+            k = g['x']; n = g['c'][k]; T = n * k; z = s.fin(T, d); v = V(g, k); cd = [('Count the X marks', f'There are {{o:{n}}} X marks above {{y:{v}}}.', plot(g, col={**O, k: OR}, lit=(k,), lab=(k,))), ('Multiply', f'{{o:{n}}} × {{b:{k}}} eighths = {{b:{T}}} eighths, so the total is {{b:{T}/{d}}}.', eqf(f'{T}/{d}', '', '', '', top=f'{n} × {k} = {T}')), ('Write it another way', f'{d}/{d} is 1. So {{b:{T}/{d}}} = {{y:{z}}}. {{g:✓}}', eqf(f'{T}/{d}', '', '', z))]
             return chart('The total of 1 stack', f'Find the total {t.x.lower()} in the {v} {t.u} {t.many}.', cd, f'The answer is not {n}. Each X is {v} {t.u}.', f'“{n} times {v} is {T}/{d}.”')
         L = [k for k in ks for _ in range(g['c'][k])]; T = sum(L); n = len(L)
         if kind == 'every':
@@ -257,9 +258,16 @@ class K_:
             return chart('The total of all', f'What is the total {t.x.lower()} in all the {t.many}?', cd, 'A number with 2 X marks is added 2 times.', f'“The total is {z} {t.us}.”')
         k = T // n; v = V(g, k); g2 = dict(g, c={k: n}); cd = [('Find the total', f'{" + ".join(map(str, L))} = {{o:{T}}}. The total is {{o:{T}/{d}}}.', plot(g, col={}, lab=ks)), ('Share it', f'{{o:{T}/{d}}} ÷ {{b:{n}}} = {{y:{v}}}. Each {t.one} gets {{y:{v}}}.', eqf(f'{T}/{d}', '÷', str(n), v)), ('Draw it', f'Now all {{b:{n}}} X marks are above {{y:{v}}}. {{g:✓}}', plot(g2, col={k: OR}, lit=(k,)))]
         return chart('Share it equally', f'Share the water equally between the {n} {t.many}.', cd, f'Divide by {n} because there are {n} X marks, not by {len(ks)}.', f'“Each {t.one} has {v} {t.u}.”')
+    FRONT = {'count': ('count', 'count'), 'more': ('more', 'more'), 'diff': ('diff', 'diff'), 'stack': ('stack', 'stack'), 'every': ('every', 'every'), 'share': ('sharedraw', 'sharedraw'), 'measure': ('d2', 'd2')}
+    def ends(s, T):
+        E = [s.do(s.ex[0], 2), s.do(s.ex[1])]
+        for t, (_, ch, F_, _) in zip(T, s.kinds):          # both problems to finish are the kind on the chart
+            for i, k in enumerate(s.FRONT.get(ch, ('all', F_[1]))):
+                if F_[i] != k: t['finish'][i] = s.meas(2, True, 1 - i, round(t['finish'][i]['tools'][0]['end'] * 2)) if k == 'd2' else s.do(k, 1 - i)
+        ticked(T); return E
     def lesson(s, slug, info):
         s.start(slug); T = [dict(name=nm, chart=s.chart(ch), finish=[s.do(F_[0], 1), s.do(F_[1])], own=[s.do(k) for k in O]) for nm, ch, F_, O in s.kinds]
-        return dict(grade=str(s.grade), cls=f'g{s.grade}', std=info['ccss'].replace(', ', ' · '), title=info['title'], types=T, exit=[s.do(s.ex[0], 2), s.do(s.ex[1])])
+        return dict(grade=str(s.grade), cls=f'g{s.grade}', std=info['ccss'].replace(', ', ' · '), title=info['title'], types=T, exit=s.ends(T))
 def two2(a, b): h = hgt(a); return svg(round(h + hgt(b) + 4), inner(a) + shift(inner(b), h + 4))
 def eqf(a, op, b, c, top=''):
     """a big sum with fractions: a op b = c"""

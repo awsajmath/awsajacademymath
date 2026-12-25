@@ -497,6 +497,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["B"],
   "goal": "We find: a shape with parallel sides and no right angles.",
   "steps": [
    "A and B have parallel sides. C does not.",

@@ -36,7 +36,7 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
     const ak = document.querySelector('#maLessonList .ab3-blk .ab3-p:last-child');
     return { cur: !!document.querySelector('#maTop [data-grade=G3].ma-cur'), crumb: document.querySelector('.ma-crumbs').innerText.replace(/\n/g, ' > '),
       labels, rows: rows.length, teach: [...r0.querySelectorAll('.ll-g-teach .ll-b')].map(e => e.textContent.trim()), prac: [...r0.querySelectorAll('.ll-g-practice .ll-b')].map(e => e.textContent.trim()),
-      help: !!r0.querySelector('.ll-g-help [data-group-view]') && !!r0.querySelector('.ll-g-help [data-more-res]'), akey: ak ? getComputedStyle(ak).backgroundColor : '' }; });
+      help: !!r0.querySelector('.ll-g-teach [data-group-view]') && !!r0.querySelector('.ll-g-help [data-more-res]'), akey: ak ? getComputedStyle(ak).backgroundColor : '' }; });
   ok(G.cur, 'Grade 3 pill underlined');
   ok(/^Home > Grade 3 > .+/.test(G.crumb), 'breadcrumb: ' + G.crumb);
   ok(G.rows > 2 && /TEACH,PRACTICE,HELP/i.test(G.labels.join()), 'lesson rows in TEACH / PRACTICE / HELP ' + G.labels);

@@ -1848,6 +1848,7 @@
   ]
  },
  "youdo-7": {
+  "boxes": ["5", "60", "15", "50"],
   "goal": "We find: two pairs that add to 65.",
   "steps": [
    "Pick a multiple of 10: 60. Find the other part: 65 − 60.",
@@ -3956,6 +3957,7 @@
   ]
  },
  "youdo-3": {
+  "boxes": ["40", "90"],
   "goal": "We decide: which numbers are multiples of 5, and which are also multiples of 10?",
   "steps": [
    "Multiples of 5 end in 5 or 0: 15, 40, 65, 90.",

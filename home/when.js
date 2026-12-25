@@ -11,7 +11,9 @@
    - REQUIRED vs SUGGESTED (Tim's rule, corrected 20 Dec): required = each strand's assessment BEFORE that strand is first
      taught (the first day of its first lesson in the domain: often day 1 of the domain, not always: G3 Operations & Algebraic
      Thinking teaches Multiplication and Division from W05 and Operations and Algebra from W14) and the domain assessment at
-     the END of each domain. Everything else (unit pre/post, weekly quizzes, strand assessment again, step checks) is suggested.
+     the END of each domain. Intervention groups take BOTH tests at the end of a domain (Tim, 25 Dec): the strand retest (Form B, kind
+     strand2) on the school day before, then the grade level domain assessment. Everything else (unit pre/post, weekly quizzes,
+     strand assessment again for grade level groups, step checks) is suggested.
      strandDay(grade, block, slug) finds a strand's day in home/calendar.js (home/teaching.js does the same from its lists).
    - the spread (a display rule: PACING and the assessment files do not change): a unit (post) assessment goes to its last
      lesson day when that is before the domain assessment day, else to the school day before it; a weekly quiz in a week with a
@@ -22,7 +24,7 @@
 (function () {
   'use strict';
   if (window.AwsajWhen) return;
-  var RULE = 'Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. The rest are suggested.';
+  var RULE = 'Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. Intervention groups also take the strand retest (Form B) at the end of the domain. The rest are suggested.';
   var WHEN_STRAND = 'Before the strand is first taught';   // the short label (was "Day 1 of each domain")
   var DAY = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   var GN = { PK: 'PK4', K: 'Kindergarten', G1: 'Grade 1', G2: 'Grade 2', G3: 'Grade 3', G4: 'Grade 4', G5: 'Grade 5' };
@@ -118,18 +120,20 @@
 
   // ---------- required or suggested, and the spread
   var REQ = { strand: 1, domain: 1 };
-  function isReq(kind) { return !!REQ[kind]; }
+  function isReq(kind, iv) { return !!REQ[kind] || (!!iv && kind === 'strand2'); }
   /* arrange(items, o): items are one domain's assessments, each {kind, key, cal (its calendar day), unitLast (unit: its last
      lesson day)}; o = {domainDay, busy (days with a required assessment after it: the next domain's strand days), nextStart
-     (old callers: the next domain's day 1, or '')}. Sets x.req and moves x.cal by the spread rule;
+     (old callers: the next domain's day 1, or ''), iv (an Intervention group: its strand retest is required, on the school day
+     before the domain assessment)}. Sets x.req and moves x.cal by the spread rule;
      keeps x.cal0 (the day before the rule). The caller then puts the teacher's own moved day on top. */
   function arrange(items, o) {
     o = o || {}; var dd = o.domainDay || '';
     items.forEach(function (x) {
-      x.req = isReq(x.kind); if (x.cal0 == null) x.cal0 = x.cal;
+      x.req = isReq(x.kind, o.iv); if (x.cal0 == null) x.cal0 = x.cal;
       if (x.kind === 'unit' && dd && x.cal >= dd) x.cal = prevSchoolDay(dd);
     });
     var again = items.filter(function (x) { return x.kind === 'strand2'; });
+    if (o.iv && dd) { again.forEach(function (x) { x.cal = prevSchoolDay(dd); }); again = []; }
     if (again.length && dd) {
       // one a day after the domain assessment, never on a day with a required assessment (this domain's or the next one's)
       var busy = {}; (o.busy || []).concat(o.nextStart ? [o.nextStart] : []).forEach(function (d) { if (okDay(d)) busy[d] = 1; });
@@ -139,10 +143,10 @@
     }
     return items;
   }
-  // a weekly quiz in a school week with a unit or domain assessment (not skipped) is skipped there: x.wkSkip
+  // a weekly quiz in a school week with a unit or domain assessment, or a required strand retest (not skipped) is skipped there: x.wkSkip
   function quizWeeks(all) {
     var busy = {};
-    all.forEach(function (x) { if ((x.kind === 'unit' || x.kind === 'domain') && x.state !== 'x' && x.date) busy[weekOf(x.date)] = 1; });
+    all.forEach(function (x) { if ((x.kind === 'unit' || x.kind === 'domain' || (x.kind === 'strand2' && x.req)) && x.state !== 'x' && x.date) busy[weekOf(x.date)] = 1; });
     all.forEach(function (x) { if (x.kind === 'quiz') x.wkSkip = !!(x.date && busy[weekOf(x.date)]) && x.state !== 'g'; });
     return all;
   }

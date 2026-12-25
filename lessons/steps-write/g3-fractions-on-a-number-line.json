@@ -96,6 +96,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
+  "boxes": ["4", "5"],
   "goal": "We find: how many marks and how many intervals.",
   "steps": [
    "Count the marks between 0 and 1. Do not count the marks at 0 and 1.",

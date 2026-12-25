@@ -344,14 +344,13 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const cnt = (r, w) => `<span class="pwl-nc">${plural(nLes(r, true), w)}</span><span class="pwl-nf">${plural(nLes(r, false), w)}</span>`;
     // a lesson row: the grade level row (MA_ROW_BTNS in index.html) plus Parts and the paperclip
     const lb = (h, n, label, title, cls, data) => `<a class="ll-b${cls ? ' ' + cls : ''}" href="${esc(h)}" target="_blank" rel="noreferrer" title="${title}"${data || ''}>${ic(n, 18)}${label}</a>`;
-    // one line (Tim, 23 Dec): its place in the grade's order, the name, its standards (each opens the lessons with that standard),
+    // one line (Tim, 23 Dec): its place in the grade's order, the name (no standard on the row, Tim 25 Dec),
     // what it builds on or is needed for (a small chip that opens the list), then every button. Less room: PDF, Slides and More
     const num = (c, f) => (c === f ? c : `<span class="pwl-nc">${c}</span><span class="pwl-nf">${f}</span>`);
     const row = (st, id, r, nc, nf) => {
       const l = by[id], many = st.lessons.length > 1, name = US(many && l ? l.title : st.title), nl = (st.builds_on || []).length + (st.needed_for || []).length;
-      const codes = String(st.ccss || '').replace(/ \(readiness\)/g, '').split(/[,;]\s*/).filter(c => /^(K|\d)\.[A-Z]+\./.test(c)).map(c => `<button type="button" class="pc-cd" data-std="${esc(c)}" data-std-grade="${esc(r.grade)}" aria-haspopup="dialog" aria-expanded="false" title="Every lesson with ${esc(c)}">${esc(c)}</button>`).join('');
       const t = `<div class="pc-t t" title="${esc(name)}"><b role="button" tabindex="0" data-pc-big="1" aria-expanded="true" title="Back to one line">${esc(name)}</b>` +
-        (st.critical ? `<span class="pwl-tag c pwl-nf" title="${st.critical_from ? 'Essential pacing step (no power standards are marked for this grade)' : 'Power standard on the pacing guide'}">Critical</span>` : '') + codes +
+        (st.critical ? `<span class="pwl-tag c pwl-nf" title="${st.critical_from ? 'Essential pacing step (no power standards are marked for this grade)' : 'Power standard on the pacing guide'}">Critical</span>` : '') +
         (nl ? `<button type="button" class="pc-lk${(st.needed_for || []).length ? '' : ' bo'}" data-pw-links="${esc(st.step)}" aria-haspopup="dialog" aria-expanded="false" title="What this lesson builds on, and what it is needed for">Links</button>` : '') + ((st.builds_on || []).length ? `<div class="pc-bo">${links('Builds on:', st.builds_on)}</div>` : '') + '</div>';
       const k = l ? slugOf(l.path) : '';
       return `<div class="pc-row pc-iv big" data-lesson-row="${esc(id)}"><span class="pc-w">${num(nc || '', nf)}</span><span class="pc-d"></span>${t}<div class="pc-b ll-lb ll-lb3">${l ? btns(l, r.grade, '&pw=' + encodeURIComponent(s.id), id, supChips(k)) : `<span class="ll-none">Not built yet</span>`}</div>` +
@@ -372,7 +371,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         SLIDES = lb(p + '#slides' + pw, 'play', 'Slides', 'The lesson slides, with pens, tools and teacher notes', 'pri', ` data-lesson="${esc(id)}" data-open-lesson="${esc(l.path)}"`),
         PRINT = lb(p + '#print', 'print', 'Print', 'Print: check off the parts you want, then print or save as PDF', '', ` data-print-lesson="${esc(l.path)}"`),
         NF = (ctx.nf && ctx.nf[k] ? '' : `<a class="ll-b ll-nf" href="${esc(p + '?nf=1#slides' + pw)}" target="_blank" rel="noreferrer" title="Number Fluency: a 2 minute class round of this lesson's facts (This lesson's mix)" data-nf-lesson="${esc(l.path)}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="${NF_ZAP}"/></svg>Fluency</a>`),
-        GROUP = lb(p + 'group.html', 'group', 'Group', 'Group view: one page for the adult leading one group', '', ` data-group-view="${esc(l.path)}"`),
+        GROUP = lb(p + '#slides&group' + pw, 'group', 'Group', 'Group lesson: opens the short lesson for small groups (2 or 3 groups)', 'll-grp', ` data-group-view="${esc(l.path)}"`),
         HW = (hw ? lb(root + 'lessons/paper/?src=' + encodeURIComponent(hw) + '&print=sheet.html', 'sheet', 'HW', "Homework: this lesson's homework paper, ready to print or save as PDF", '', ` data-hw-lesson="${esc(l.path)}"`)
           : `<span class="ll-b ll-off" data-hw-lesson="${esc(l.path)}" aria-disabled="true" title="Homework: coming">${ic('sheet', 18)}HW${SOON}</span>`),
         // Extra Practice (S03 A): opens the lesson at its first Extra Practice slide (lessons/<slug>/#extra, lessons/player/nav.js)
@@ -385,10 +384,10 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
           : `<span class="ll-b ll-off" data-mastery-lesson="${esc(l.path)}" aria-disabled="true" title="Mastery Practice: coming">${ic('sheet', 18)}Mastery<small class="ll-soon keep"> · coming</small></span>`),
         MR = `<button type="button" class="ll-mr" data-mr-btn="${esc(k)}" data-mr-grade="${esc(grade)}" aria-expanded="false" title="More resources: White Rose files, Twinkl, IXL and MW4K sheets">${CLIP_SVG}More resources</button>`;
       // the standard lesson row in three labeled groups (Tim, 19 Dec, mockup 07 B; the same as index.html maRowGroups):
-      // TEACH (PDF, Slides, Fluency) · PRACTICE (Print, HW, Extra Practice, Mastery Practice) · HELP (Group, More resources, support chips)
+      // TEACH (PDF, Slides, Group, Fluency) · PRACTICE (Print, HW, Extra Practice, Mastery Practice) · HELP (More resources, support chips)
       const G = (k, label, html) => `<span class="ll-g ll-g-${k}" role="group" aria-label="${label}"><small class="ll-gl" aria-hidden="true">${label.toUpperCase()}</small><span class="ll-gb">${html}</span></span>`;
-      const teach = PDF + SLIDES + NF, ASG = asg ? `<button type="button" class="ll-b ll-asg" data-assign-lesson="${esc(l.path)}" title="Assign: check off the parts, then send them to Seesaw or Google Classroom">Assign</button>` : '',
-        practice = PRINT + HW + XP + MS + ASG, help = GROUP + MR + (sup || '');
+      const teach = PDF + SLIDES + GROUP + NF, ASG = asg ? `<button type="button" class="ll-b ll-asg" data-assign-lesson="${esc(l.path)}" title="Assign: check off the parts, then send them to Seesaw or Google Classroom">Assign</button>` : '',
+        practice = PRINT + HW + XP + MS + ASG, help = MR + (sup || '');
       return G('teach', 'Teach', teach) + G('practice', 'Practice', practice) + G('help', 'Help', help);
     };
     ctx.supRow = (s2, g, t) => { const l = Object.values(by).find(x => slugOf(x.path) === s2);
@@ -417,7 +416,11 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const sf = A && A.pick ? A.pick(A.strandTest(T, s.id)) : {};
     const sHtml = sf.A || sf.B ? (A.block3 ? A.block3([['Form A', sf.A, sf.AKey], ['Form B', sf.B, sf.BKey]]) : A.btn('Form A', sf.A, 'as-v') + A.btn('Form B', sf.B, 'as-v') + A.keys([['Form A key', sf.AKey], ['Form B key', sf.BKey]])) : '';
     const before = `<section class="pc-one pw-start pwl-strand" data-before="${esc(s.id)}" data-strand-test="${esc(s.id)}">` +
-      test(true, 'Start here: strand assessment', 'before the strand is first taught', 'Stop after the grade where the student gets 0 or 1 right. Start there. Use teacher judgement too.', [['Form A', sf.A, sf.AKey], ['Form B', sf.B, sf.BKey]]) + '</section>';
+      test(true, 'Start here: strand assessment', 'before the strand is first taught', 'Stop after 2 missed grades in a row (0 or 1 right). Start at the first of the two. Use teacher judgement too.', [['Form A', sf.A, sf.AKey], ['Form B', sf.B, sf.BKey]]) + '</section>';
+    // Tim, 25 Dec ("Both tests"): at the end of a domain an Intervention group takes the strand retest AND the grade level test
+    const after = `<section class="pc-one pw-end pwl-strand" data-after="${esc(s.id)}">` +
+      test(true, 'End of the domain, test 1: strand retest', '<span data-end-day="1">the school day before the domain assessment</span>', 'Compare it with the first strand assessment to see growth.', [['Form B', sf.B, sf.BKey]]) +
+      `<div class="pc-test req" data-domain-test><span class="pc-tag" data-aw-req="1">Required</span><div class="pc-tt"><b>End of the domain, test 2: grade level domain assessment</b><small><span data-end-day="2">the last school day of the domain</span></small><small class="nt" data-end-what>Print it from your grade's page in Assessments.</small></div><div class="pc-f"></div></div></section>`;
     const TOPICS = [[/\bgrams\b|\bmass\b|litre|liter|capacity|\bscales\b/i, 'Mass and Capacity'], [/\bratio|proportion/i, 'Ratio'], [/percent/i, 'Percents'], [/\bcoins?\b|money/i, 'Money'], [/equations?\b|expression|substitution/i, 'Expressions and Equations'],
       [/decimal|\btenths|hundredths|by 100?\b|complements to 1|nearest whole/i, 'Decimals']];
     // a rung's units, by part, in the order they are first taught. 
@@ -452,7 +455,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       const head = `<div class="pc-row pc-lh pc-iv" aria-hidden="true"><span class="pc-w">No.</span><span class="pc-d"></span><span class="pc-t">Lesson</span><div class="pc-b ll-lb"><span class="ll-g ll-g-teach">Teach</span><span class="ll-g ll-g-practice">Practice</span><span class="ll-g ll-g-help">Help</span></div></div>`;
       // the quizzes: after the last lesson each covers, in the Short path's list and in the Full path's (one row when they agree)
       const Lc = lessonsOf(r, true), Lf = lessonsOf(r, false), QC = quizAfter(r, Lc), QF = quizAfter(r, Lf), qAt = (x, crit) => { const L = crit ? Lc : Lf, i = L.findIndex(y => y.id === x.id && y.st === x.st); return i < 0 ? [] : ((crit ? QC : QF)[i] || []).concat(i === 0 ? (crit ? QC : QF)[-1] || [] : []); };
-      const qRow = (q, u, cls) => test(false, 'Weekly check-in quiz', 'week ' + q.week + ' · review day', '', [['PDF', q.paper, q.key]], ` data-u="${u} all" data-review-quiz="${r.grade}:${q.week}"`, cls);
+      const qRow = (q, u, cls) => test(false, 'Weekly check-in quiz' + (q.topic ? ': ' + esc(q.topic) : ''), 'week ' + q.week + ' · review day', '', [['PDF', q.paper, q.key]], ` data-u="${u} all" data-review-quiz="${r.grade}:${q.week}"`, cls);
       const parts = Object.keys(PARTS).filter(k => r.steps.some(x => x.part === k)), two = parts.length > 1, P = two ? parts : [null];
       let nc = 0, nf = 0;
       const body = P.map((part, k) => { const idx = r.steps.map((st, i) => i).filter(i => !part || r.steps[i].part === part), cr = idx.filter(i => isC(r.steps[i])), c = (two ? C[k] : c0) || {}, first = uniq([of[idx[0]], cr.length ? of[cr[0]] : -1]), last = uniq([of[idx[idx.length - 1]], cr.length ? of[cr[cr.length - 1]] : -1]);
@@ -487,7 +490,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const quizAfter = (r, L) => { const at = {}, pos = {}; lessonsOf(r, false).forEach((x, n) => { const k = keyOf(x.id) || x.id; if (!(k in pos)) pos[k] = n; });
       quizzesOf(r).forEach(q => { const qp = Math.max(-1, ...q.lessons.map(l => (l in pos ? pos[l] : -1))); let k = -1;
         L.forEach((x, n) => { const p0 = pos[keyOf(x.id) || x.id]; if (p0 != null && p0 <= qp) k = n; }); if (qp < 0) k = L.length - 1; (at[k] = at[k] || []).push(q); }); return at; };
-    const qCell = (r, q) => { const al = GSHORT(r.grade) + ' weekly quiz, week ' + q.week + ' (review day)';
+    const qCell = (r, q) => { const al = GSHORT(r.grade) + ' weekly quiz, week ' + q.week + (q.topic ? ': ' + q.topic : '') + ' (review day)';
       return `<button type="button" class="pwg-sq gb-c gb-qz" data-glance-pop data-glance-assess="quiz:${r.grade}:${q.week}" data-qal="${esc(al)}" aria-haspopup="dialog" aria-expanded="false" aria-label="${esc(al)}"><i class="gb-qb" aria-hidden="true">Q</i></button>`; };
     const glance = crit => { const cols = (m => (m <= 24 ? m : 20))(Math.max(1, ...s.rungs.map(r => lessonsOf(r, crit).length + quizzesOf(r).length)));
       return `<div class="pwg pwg-${crit ? 'crit' : 'full'}" data-glance-view="${crit ? 'crit' : 'full'}" style="--gb-n:${cols}">` +
@@ -555,7 +558,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         if (r && q.which === 'quiz') { const Q = quizzesOf(r).find(x => String(x.week) === String(q.n));
           return { cls: 'pwl gl-k-quiz pwl-g' + r.grade, label: 'Weekly quiz, week ' + q.n,
             html: head((GNAME[r.grade] || r.grade) + ' · Review day · week ' + q.n, 'Weekly quiz · Week ' + q.n) + `<div class="pwl-pb"><div class="as-strip"><div class="as-step as-quiz"><div class="as-when"><i class="gb-qb" aria-hidden="true">Q</i> Review day</div>` +
-              `<div class="as-what">${Q ? esc(Q.sub || 'Pathway quiz') + (Q.questions ? ' · ' + plural(Q.questions, 'question') : '') : 'Pathway quiz'}</div>` +
+              `<div class="as-what">${Q ? esc(Q.topic || Q.sub || 'Pathway quiz') + (Q.questions ? ' · ' + plural(Q.questions, 'question') : '') : 'Pathway quiz'}</div>` +
               (Q && Q.ccss.length ? `<p class="gl-ccss">CCSS <b>${Q.ccss.map(esc).join(' · ')}</b></p>` : '') + `<div class="as-btns">${paperBtns('Quiz', Q && Q.paper, Q && Q.key)}</div></div></div>` +
               `<div class="gb-mark" data-give-box="${esc(giveKey(s.id, 'quiz:' + r.grade + ':' + q.n))}"></div></div>` }; }
         if (r) { const w = WN[q.which] || WN.pre;
@@ -578,11 +581,11 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       `<div class="pwp-tools">${views}<button type="button" class="pwp-how" data-pw-how aria-expanded="false" aria-controls="pw-when">${ic('info', 20)} How this works</button></div></div>` +
       `<div class="pwp-r" data-pw-count="${esc(s.id)}" aria-live="polite"><div class="pwp-ck mono"><span>Countdown</span></div><p class="pwp-wait">Counting the school days…</p></div></header>`;
     const how = `<section class="pwp-howp" id="pw-when" data-pw-how-panel hidden><div class="pwl-hb"><span class="pwl-n">?</span><span class="pwl-hbt"><b>How this works</b></span><button type="button" class="pwp-x" data-pw-how aria-label="Close How this works">×</button></div><div class="pwp-hows">` +
-      `<div><h3>One chart, three rows</h3><p>Give the <b>strand assessment</b> once, Form A or Form B: it shows where to start. Then <b>1</b> tap that grade, <b>2</b> tap a unit, and <b>3</b> teach its lessons. The number of a lesson is its place in the grade; <b>All lessons</b> shows them in that order. The step check Before is for the first day and After A for the last day of each grade.</p><p><b>When to stop:</b> when the grade level group finishes its domain, then retest. If every group is on the Intervention pathway, stop when the pathway's schedule for this strand ends.</p>` +
+      `<div><h3>One chart, three rows</h3><p>Give the <b>strand assessment</b> once, Form A or Form B: it shows where to start. Then <b>1</b> tap that grade, <b>2</b> tap a unit, and <b>3</b> teach its lessons. The number of a lesson is its place in the grade; <b>All lessons</b> shows them in that order. The step check Before is for the first day and After A for the last day of each grade.</p><p><b>When to stop:</b> when the grade level group finishes its domain. Then give both tests: the strand retest (Form B) and the grade level domain assessment. If every group is on the Intervention pathway, stop when the pathway's schedule for this strand ends.</p>` +
       `<p>The Short path has the key lessons only. The Full path has every lesson. A weekly quiz on each review day can help you catch gaps early.</p></div>` +
       `<div><h3>The countdown</h3><p>The black block counts the school days left before the stop. <b>Pacing with</b> chooses what sets the stop: a grade's calendar (it is generally best to follow the grade the group's class follows), the pathway itself (the 8 strands in order through the 38 school weeks, each in its own weeks by its key lessons), or your own dates. It is saved on this device.</p></div>` +
       (A && A.WHEN ? `<div><h3>When to give the assessments</h3><p><b>Intervention pathway</b> (this page): ${A.WHEN.intervention.map(esc).join(' ')}</p><p><b>Grade level pathway</b>: ${A.WHEN.grade.map(esc).join(' ')}</p></div>` : '') + `</div></section>`;
-    return poster + how + `<div class="pc pw-ladder" style="--sh:${COLP[0]}">${before}<div class="pc-bar"><h2>The strand, in order</h2><span>Tap a grade, then a unit.</span></div><div class="pc-one">${grades}${s.rungs.map(card).join('')}</div>${ruleLine()}</div>` + map;
+    return poster + how + `<div class="pc pw-ladder" style="--sh:${COLP[0]}">${before}<div class="pc-bar"><h2>The strand, in order</h2><span>Tap a grade, then a unit.</span></div><div class="pc-one">${grades}${s.rungs.map(card).join('')}</div>${after}${ruleLine()}</div>` + map;
   }
 
   // ---- wave 2 (Tim, 20 Dec): one grade per screen, and the countdown in the poster's black block
@@ -634,7 +637,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const cal = () => (siteWeeks() || window.AWSAJ_CAL ? (calDone = true, sdMemo = null, res()) : add('home/calendar.js', () => { calDone = true; sdMemo = null; res(); }));
     if (window.AwsajWhen) cal(); else add('home/when.js', cal); }));
   // R03: the one rule line (home/when.js), and the strand page's own stop rule after it
-  const ruleLine = () => (window.AwsajWhen ? window.AwsajWhen.ruleHtml() : '<p class="aw-rule" data-aw-rule="1"><b>Rule</b><span>Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. The rest are suggested.</span></p>');
+  const ruleLine = () => (window.AwsajWhen ? window.AwsajWhen.ruleHtml() : '<p class="aw-rule" data-aw-rule="1"><b>Rule</b><span>Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. Intervention groups also take the strand retest (Form B) at the end of the domain. The rest are suggested.</span></p>');
   let sdMemo = null;
   function schoolDays() {
     if (sdMemo) return sdMemo; const W = siteWeeks() || (calFile() || {}).weekDates; if (!W || !Object.keys(W).length) return null;
@@ -667,6 +670,18 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const G = ORDER.includes(st.grade) ? st.grade : g && ORDER.includes(g.follow) ? g.follow : ((Array.isArray(my.grades) ? my.grades : []).find(x => ORDER.includes(x)) || 'G3');
     const strands = (ctx.pw && ctx.pw.strands) || [s], all = strands.reduce((a, x) => a + keyN(x), 0), share = all ? keyN(s) / all * PATH_WEEKS : 0;
     const key = (el.__cdKey = {});
+    // Tim, 25 Dec ("Both tests"): the two tests at the end of the domain (under the chart) show the days and the paper of the
+    // domain the countdown counts to: the strand retest on the school day before, then the grade's domain assessment
+    const retestDay = stop => (window.AwsajWhen && okDay(stop) ? window.AwsajWhen.prevSchoolDay(stop) : '');
+    const endTests = (C, stop) => {
+      const bx = el.querySelector('[data-domain-test]'), A = window.AwsajAssess, E = (((ctx.AT || {}).D || {}).exams) || []; if (!bx || !A || !A.domainExam) return;
+      const nm = x => String(x || '').toLowerCase().replace(/&/g, 'and').replace(/[^a-z]+/g, ''), m = E.find(x => x.grade === G && (C.dom ? String(x.domain).toUpperCase() === String(C.dom).toUpperCase() : nm(x.name) === nm(C.name)));
+      const f = m ? A.domainExam(ctx.AT.D, G, m.domain) : null, d1 = el.querySelector('[data-end-day="1"]'), d2 = bx.querySelector('[data-end-day="2"]');
+      if (d1 && retestDay(stop)) d1.textContent = niceD(retestDay(stop)); if (d2) d2.textContent = niceD(stop);
+      if (!f || !f.pre || !A.block3) return;
+      bx.querySelector('b').textContent = 'End of the domain, test 2: ' + (GNAME[G] || G) + ' domain assessment';
+      bx.querySelector('[data-end-what]').textContent = C.name + '. Intervention groups take the same test as their grade.';
+      bx.querySelector('.pc-f').innerHTML = A.block3([['Version A', f.pre, f.preKey], ['Version B', f.post, f.postKey]]); };
     const draw = R => { if (el.__cdKey !== key) return;
       const open = !!el.__paceOpen, lab = mode === 'grade' ? (GNAME[G] || G) + ' calendar' : mode === 'path' ? 'The pathway itself' : 'My own dates';
       const head = `<div class="pwp-ck mono"><span>${g ? esc(g.name) + ' · ' : ''}Countdown</span><button type="button" class="pwp-pace" data-pw-pace aria-expanded="${open}" aria-haspopup="true">Pacing with: <b>${esc(lab)}</b>${ic('chevron-down', 16)}</button></div>`;
@@ -678,7 +693,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         // re-audit 20 Dec: "3 school days before the domain assessment"; each assessment dot says REQUIRED and its domain and unit
         const AW = window.AwsajWhen, tg = rq => (AW && rq != null ? AW.tagHtml(rq) : ''), wl = x => (AW && x ? AW.whereHtml(x) : '');
         big = `<div class="pwp-big"><b class="pwp-n" data-pw-days="${n}">${n}</b><span><i>${n === 1 ? 'school day' : 'school days'} ${R.before ? 'before ' + esc(R.before) : 'left'}.</i><small>${R.sub}${n > 5 ? ` · about ${plural(w, 'week')}${d ? ' and ' + plural(d, 'day') : ''}` : ''}</small></span></div>` +
-          `<ol class="pwp-line aw-dark"><li class="now"><b>Today</b><small>${niceD(t)}</small></li><li class="stop"><b>${esc(R.stopLab)}</b>${tg(R.stopReq)}<small>${niceD(R.stop)}</small>${wl(R.stopWhere)}</li>` +
+          `<ol class="pwp-line aw-dark"><li class="now"><b>Today</b><small>${niceD(t)}</small></li>${R.retest ? `<li class="rt"><b>Strand retest (Form B)</b>${tg(true)}<small>${niceD(R.retest)}</small></li>` : ''}<li class="stop"><b>${esc(R.stopLab)}</b>${tg(R.stopReq)}<small>${niceD(R.stop)}</small>${wl(R.stopWhere)}</li>` +
           (R.nextLab ? `<li class="nx"><b>${esc(R.nextLab)}</b>${tg(R.nextReq)}<small>${R.next ? niceD(R.next) : esc(R.nextSub || '')}</small>${wl(R.nextWhere)}</li>` : '') + '</ol>'; }
       const opt = (m, title, sub, extra) => `<div class="pwp-opt${mode === m ? ' on' : ''}"><label><input type="radio" name="pwpace-${esc(s.id)}" value="${m}" data-pw-pace-opt${mode === m ? ' checked' : ''}><b>${title}</b></label><small>${sub}</small>${extra || ''}</div>`;
       const menu = `<div class="pwp-menu" data-pw-pace-menu${open ? '' : ' hidden'}><div class="pwp-mk mono">${g ? 'This group is paced with' : 'This strand is paced with'}</div>` +
@@ -733,7 +748,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       const nDay = N ? nDays[0] || N.a : '';
       if (!ek) return draw({ n: daysTo(t, stop), stop, stopLab: 'Stop: last lesson day', stopWhere: wh({ dom: C.name, strand: s.name }), before: 'the end of these weeks', sub: 'No domain assessment here: stop on the last lesson day, ' + niceD(stop) + ' · ' + esc(GNAME[G] || G) + ', ' + esc(C.name),
         nextLab: N ? 'Next block' : 'End of the year', next: N ? N.a : '', nextSub: N ? N.name : '' });
-      draw({ n: daysTo(t, stop), stop, stopLab: 'Stop: domain assessment', stopReq: true, stopWhere: wh({ dom: C.name, strand: s.name }), before: 'the domain assessment', sub: 'Stop for the domain assessment, ' + niceD(stop) + ' · ' + esc(GNAME[G] || G) + ', ' + esc(C.name),
+      endTests(C, stop);
+      draw({ n: daysTo(t, stop), stop, retest: retestDay(stop) >= t ? retestDay(stop) : '', stopLab: 'Stop: domain assessment', stopReq: true, stopWhere: wh({ dom: C.name, strand: s.name }), before: 'the domain assessment', sub: 'Stop for the domain assessment, ' + niceD(stop) + ' · ' + esc(GNAME[G] || G) + ', ' + esc(C.name),
         nextLab: 'New strand assessment', nextReq: N ? true : null, nextWhere: N ? wh({ dom: N.name, unit: u1 }) : '', next: nDay, nextSub: (AW && AW.WHEN_STRAND ? AW.WHEN_STRAND : 'Before the strand is first taught').toLowerCase() }); };
     const CF = calFile();
     if ((!TT || !TT.view || !PP || !PP.loadAll) && CF && CF.grades && schoolDays()) {

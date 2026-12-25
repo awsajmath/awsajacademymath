@@ -153,6 +153,7 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["col", ["row", ["t", "37 + 6", "k", 28], ["nl", 36, 45, 1, {"j": [[37, 40, "+3", 0], [40, 43, "+3", 1]], "m": {"37": "r", "40": "k", "43": "b"}, "w": 500}]], ["row", ["t", "44 − 7", "k", 28], ["nl", 36, 45, 1, {"j": [[44, 40, "−4", 0], [40, 37, "−3", 1]], "m": {"44": "r", "40": "k", "37": "b"}, "w": 500}]]]]}]
  },
  "wedo-3": {
+  "boxes": ["+", "37"],
   "goal": "We find: how many goals Omar scored.",
   "steps": [
    "Read it two times. Teacher reads, class says it back.",
@@ -173,6 +174,7 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many goals Omar scored.", "k", 26]}, {"k": "story", "nums": ["23", "14"], "q": "Find how many goals Omar scored."}, {"k": "bar", "rows": [{"lab": "Mariam", "parts": [[23, "23", "r"]]}, {"lab": "Omar", "parts": [[23, "23", "r"], [14, "14", "b"]], "under": [[0, 1, "?"]]}]}, [{"k": "bar", "rows": [{"lab": "Mariam", "parts": [[23, "23", "r"]]}, {"lab": "Omar", "parts": [[23, "23", "r"], [14, "14", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["23 _ 14"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "col", "op": "", "rows": ["23", "14"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"lab": "Mariam", "parts": [[23, "23", "r"]]}, {"lab": "Omar", "parts": [[23, "23", "r"], [14, "14", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["23 _ 14 = ?"]}]]
  },
  "youdo-5": {
+  "boxes": ["−", "17"],
   "goal": "We find: how many counters are green.",
   "steps": [
    "Read it two times. Teacher reads, class says it back.",
@@ -222,6 +224,7 @@
   "answer": "63 − 21 means subtract."
  },
  "youdo-7": {
+  "boxes": ["19", "19", "47"],
   "goal": "We find: Noor's number, then Huda's number.",
   "steps": [
    "Noor has 16 less than 35: 35 − 16.",
@@ -344,6 +347,7 @@
   }
  },
  "youdo-3": {
+  "boxes": ["−", "33"],
   "goal": "We find: the sign and the missing part.",
   "steps": [
    "The whole is 56. One part is 23. Write −.",
@@ -425,6 +429,7 @@
   }
  },
  "youdo-6": {
+  "boxes": ["+", "51"],
   "goal": "We find: how many green.",
   "steps": [
    "Green is 34 and 17 more. Write +.",
@@ -460,6 +465,7 @@
   }
  },
  "youdo-4": {
+  "boxes": ["−", "46"],
   "goal": "We find: the sign and the missing part.",
   "steps": [
    "The whole is 82. One part is 36. Write −.",
@@ -503,6 +509,7 @@
   }
  },
  "exit-1": {
+  "boxes": ["−", "57"],
   "goal": "We find: Fatima's number.",
   "steps": [
    "68 is the whole. 11 is a part. Write −.",

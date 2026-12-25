@@ -388,6 +388,7 @@
   "keep": [{"k": "gk", "p": [["nl", 0, 64, 4, {"l": 4}], ["t", "multiples of 4", "k", 24]]}, 0, 1, 2, 3, {"k": "gk", "p": [["opt", ["a) 54 and 10", "b) 40 and 24", "c) 32 and 32", "d) 50 and 14"], {"per": 2, "z": 26}], ["eq", "40 ÷ 4 + 24 ÷ 4 = 10 + 6 = {b:16}", 26], ["eq", "32 ÷ 4 + 32 ÷ 4 = 8 + 8 = {b:16}", 26]]}]
  },
  "youdo-7": {
+  "boxes": ["60", "15", "25"],
   "goal": "We find: a better way to split 75 for ÷ 3.",
   "steps": [
    "70 and 5 are not multiples of 3.",

@@ -44,7 +44,7 @@ EXCLUDE = [
     # per-lesson data: the site serves one file per lesson from lessons/bundles/ instead (10 files become 1) (Tim, 13 Dec, file limit;
     # made by bundle() below, read through lessons/player/databundles.js). The per-lesson files stay on GitHub.
     'lessons/papers/pk-*', 'lessons/papers/k-*', 'lessons/papers/g[1-5]-*',
-    'lessons/guide3', 'lessons/player/res', 'lessons/player/paper_matches',
+    'lessons/guide3', 'lessons/player/res', 'lessons/player/paper_matches', 'lessons/steps-write',
     # build scripts, tests, notes and review pages nothing on the site links to (Tim, 13 Dec)
     '*.py', '*_test.js', 'lessons/HANDOFF.md', 'lessons/player/PROBSTEPS.md', 'lessons/tests/FORM_REPHRASED.md',
     'tracker/DEPLOY.md', 'tracker/test', 'lessons/draft-check.html', 'lessons/player/xpsheet_preview.html', 'lessons/tests/pilot.html',
@@ -87,14 +87,16 @@ def excluded(path):
 
 # per-lesson data folders served as ONE file per lesson (lessons/bundles/<slug>.z, deflated): (folder, how a lesson's files sit in it, bundle folder)
 BUNDLES = [('lessons/papers', 'dir', 'papers'), ('lessons/guide3', 'file', 'guide3'),
-           ('lessons/player/res', 'file', 'res'), ('lessons/player/paper_matches', 'file', 'paper_matches')]
+           ('lessons/player/res', 'file', 'res'), ('lessons/player/paper_matches', 'file', 'paper_matches'),
+           ('lessons/steps-write', 'file', 'steps-write')]
 BUNDLE_DIR = 'lessons/bundles'
 GRADE_RE = re.compile(r'^(pk|k|g[1-5])-')
 
 
 def bundle_files():
     """{path under lessons/bundles: JSON text} from the per-lesson files git tracks: one file per lesson,
-    {"papers/<kind>": ..., "guide3": ..., "res": ..., "paper_matches": ...} (only the parts the lesson has)."""
+    {"papers/<kind>": ..., "guide3": ..., "res": ..., "paper_matches": ...,
+    "steps-write": ...} (only the parts the lesson has)."""
     tracked = subprocess.run(['git', 'ls-files'] + [b[0] for b in BUNDLES], cwd=ROOT, capture_output=True, text=True,
                              check=True).stdout.split('\n')
     out = {}
@@ -124,10 +126,15 @@ def bundle_files():
     # the homework's quick facts come from its grade's fluency ladder (0.5 MB). A lesson shows its homework as its last part
     # (lessons/player/homework.js), so its own level of the ladder goes in its file: no lesson downloads the whole ladder.
     # The level is chosen as in lessons/paper/paper.js applyFluency
+    from build_classgrade import borrowed
+    borrow = borrowed()
     ladders = {}
     for k, v in out.items():
         p = (v.get('papers/homework-core') or {}).get('paper') or {}
         g = str(p.get('grade') or '').upper()
+        cg = borrow.get(k[:-2])                          # borrowed by one other grade's calendar: that grade's facts
+        if isinstance(cg, str) and g:
+            g = cg; p = dict(p, fluency=None, fluency_week=0)
         if g not in ladders:
             f = os.path.join(ROOT, 'lessons/papers/fluency', g + '.json')
             ladders[g] = json.load(open(f, encoding='utf-8')) if g and os.path.isfile(f) else None
@@ -284,14 +291,15 @@ def write():
     print('wrote _config.yml and .assetsignore')
     n = share_styles(write=True)
     print(f'moved the style of {len(n)} sheet, extra and assessment pages to {STYLE_DIR}/' if n else f'{STYLE_DIR}/ already up to date')
-    n = bundle(write=True)
-    print(f'wrote {len(n)} changed lesson files in {BUNDLE_DIR}/' if n else f'{BUNDLE_DIR}/ already up to date')
     if calendar_fresh():
         print(f'{CALENDAR} already up to date')
     else:
         r = subprocess.run(['node', os.path.join(ROOT, 'lessons/_kit/build_calendar.js')], cwd=ROOT)
         if r.returncode:
             print(f'{CALENDAR}: could not rebuild it here (needs Node and Playwright): run node lessons/_kit/build_calendar.js')
+    subprocess.run([sys.executable, os.path.join(ROOT, 'lessons/_kit/build_classgrade.py')], cwd=ROOT)   # from the calendar; the bundles use it
+    n = bundle(write=True)
+    print(f'wrote {len(n)} changed lesson files in {BUNDLE_DIR}/' if n else f'{BUNDLE_DIR}/ already up to date')
     import build_xp_index
     print(f'wrote {build_xp_index.OUT}' if build_xp_index.write() else f'{build_xp_index.OUT} already up to date')
 
@@ -331,6 +339,8 @@ def check():
     ok &= r
     r = calendar_fresh()
     print(f"{CALENDAR}: {'up to date' if r else 'OUT OF DATE (the pacing calendar in index.html changed): run node lessons/_kit/build_calendar.js (or publish.py --write) and commit'}")
+    ok &= r
+    r = subprocess.run([sys.executable, os.path.join(ROOT, 'lessons/_kit/build_classgrade.py'), '--check'], cwd=ROOT).returncode == 0
     ok &= r
     import build_xp_index
     r = build_xp_index.fresh()

@@ -338,6 +338,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["star, moon"],
   "goal": "We find: the pattern.",
   "steps": [
    "Look at the 3 pictures.",

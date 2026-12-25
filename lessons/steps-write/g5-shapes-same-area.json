@@ -203,7 +203,8 @@
    "2 + 2 + 8 = 12.",
    "It is false."
   ],
-  "answer": "False. The area is 12 cm²."
+  "answer": "False. The area is 12 cm².",
+  "pic": {"fp": "tamc4d", "first": true, "make": [["Build the shape with square tiles. Each tile is 1 cm².", {"k": "own", "marks": [], "crop": [0, 0, 426, 228]}], ["Try to make a full 3 by 8 rectangle. Where do more tiles go?", {"k": "own", "marks": [["path", "M171.44 52H387.44V124H171.44Z", "r"]], "crop": [0, 0, 426, 228]}]], "see": [["Look at the real shape: the blue squares.", {"k": "own", "marks": [], "crop": [0, 0, 426, 228]}], ["Huda thinks of 3 rows of 8. Does every row have 8 blue squares?", {"k": "own", "marks": [["ring", 98.0, 175.05, 290, 45.9], ["t", 243, 198, "Huda: 3 × 8 = 24 ?", "k", 27]], "crop": [0, 0, 426, 228]}], ["Look at the top 2 rows. What is missing?", {"k": "own", "marks": [["path", "M171.44 52H387.44V124H171.44Z", "r"], ["ring", 98.0, 175.05, 290, 45.9], ["t", 243, 198, "Huda: 3 × 8 = 24 ?", "k", 27]], "crop": [0, 0, 426, 228]}], ["Count the blue squares in each row.", {"k": "own", "marks": [["ring", 97, 50, 293, 40], ["ring", 97, 86, 293, 40], ["ring", 97, 122, 293, 40]], "crop": [0, 0, 426, 228]}]], "write": [{"k": "own", "marks": [["ring", 98.0, 175.05, 290, 45.9], ["t", 243, 198, "Huda: 3 × 8 = 24 ?", "k", 27]], "crop": [0, 0, 426, 228]}, {"k": "own", "marks": [["path", "M171.44 52H387.44V124H171.44Z", "r"], ["ring", 98.0, 175.05, 290, 45.9], ["t", 243, 198, "Huda: 3 × 8 = 24 ?", "k", 27]], "crop": [0, 0, 426, 228]}, [{"k": "own", "marks": [["t", 408, 70, "2", "b", 24], ["t", 408, 106, "2", "b", 24], ["t", 408, 142, "8", "b", 24]], "crop": [0, 0, 426, 172]}, {"k": "eq", "rows": ["2 + 2 + 8 = 12"]}], [{"k": "own", "marks": [["t", 408, 70, "2", "b", 24], ["t", 408, 106, "2", "b", 24], ["t", 408, 142, "8", "b", 24]], "crop": [0, 0, 426, 172]}, {"k": "eq", "rows": ["2 + 2 + 8 = 12"]}]]}
  },
  "youdo-2": {
   "goal": "We find: the area of a rectangle 7 cm by 2 cm.",

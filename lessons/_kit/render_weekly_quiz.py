@@ -956,6 +956,7 @@ def run_folder(Q, weeks, check_only, fc, report):
             d['versions'][Q['tr']]['forms'] = dict(sorted(forms.items()))
             json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         import fix_test_keys as TK; TK.fix_built(os.path.join(OUT, Q['folder']))     # corrections found when every question was solved fresh (22 Dec)
+        import quiz_names as QN; print(*QN.main([Q['folder']], pool=False)[0], sep='\n')     # what the quiz tests, under its title (25 Dec)
     return res
 
 
@@ -1091,7 +1092,7 @@ def write_page():
                 if f.get('sampled_out'): sampled.append((d['slug'], fk, f['sampled_out']))
                 links.append(f'<a href="{f["paper"]}">{f["week"]}</a><a class="k" href="{f["key"]}">key</a>')
                 idx.append(dict(kind=d['quiz_of'], grade=d['grade'], pacing=tr if d['quiz_of'] == 'grade' else 'pathway',
-                                strand=d.get('strand'), week=f['week'], title=f['name'], subtitle=f.get('subtitle'),
+                                strand=d.get('strand'), week=f['week'], title=f['name'], subtitle=f.get('subtitle'), **({'topic': f['topic']} if f.get('topic') else {}),
                                 files=dict(paper=f'lessons/tests/{f["paper"]}', key=f'lessons/tests/{f["key"]}'),
                                 # on GitHub only (the site serves the two PDFs per week: Tim, 13 Dec)
                                 git_only=dict(html=f'lessons/tests/{f["html"]}', key_html=f'lessons/tests/{f["key_html"]}',

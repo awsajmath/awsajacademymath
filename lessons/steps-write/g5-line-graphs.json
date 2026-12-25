@@ -361,91 +361,42 @@
   }
  },
  "wedo-3": {
-  "goal": "We find: where each row of the table goes on a line graph.",
+  "goal": "We find: the missing number in the table and the last 2 points on the graph.",
   "steps": [
-   "Draw the axes. Write Day across and Distance (km) up.",
-   "Number the days 1 to 5. Number the km in 2s, from 0 to 10.",
-   "Put points at (1, 8) and (2, 6).",
-   "7, 9 and 5 are halfway between two lines. Put points at (3, 7), (4, 9) and (5, 5).",
-   "So join the 5 points in order with a ruler. The line graph is finished."
+   "Find Day 3 on the graph. Go up to the point, then across. It is 7 km.",
+   "Write 7 in the table.",
+   "Day 4 is 9 km. Go up from Day 4 to 9. Draw a point.",
+   "Day 5 is 5 km. Go up from Day 5 to 5. Draw a point.",
+   "So join the last 2 points in order with a ruler. The graph shows the whole table."
   ],
-  "why": "Each row of the table is 1 point. The line shows how the distance changes from day to day.",
+  "why": "Each row of the table is 1 point on the graph.",
   "say": [
-   "Across is the day.",
-   "Up is the distance.",
+   "Day 3 is 7 km.",
+   "Each row is 1 point.",
    "Join the points in order."
   ],
-  "answer": "Points at (1, 8), (2, 6), (3, 7), (4, 9) and (5, 5), joined in order. The x axis is Day. The y axis is Distance (km).",
-  "pic": {
-   "fp": "hvhqci",
-   "make": [
-    ["Make 1 card for each row of the table: (day, km).", [{"k": "own", "marks": [], "h": 160}, {"k": "cards", "items": ["(1, 8)", "(2, 6)", "(3, 7)", "(4, 9)", "(5, 5)"]}]],
-    ["Take card (1, 8). Go 1 across and 8 up. Put a counter there.", [{"k": "cards", "items": ["(1, 8)", "(2, 6)", "(3, 7)", "(4, 9)", "(5, 5)"], "now": [0]}, {"k": "grid", "x": [0, 6], "y": [0, 10], "step": 1, "pts": [[1, 8, "", "r"]], "arrows": [[0, 0, 1, 0, ""], [1, 0, 1, 8, ""]]}]],
-    ["Take card (2, 6). Put a counter there. Join the 2 counters with string.", [{"k": "cards", "items": ["(1, 8)", "(2, 6)", "(3, 7)", "(4, 9)", "(5, 5)"], "now": [1]}, {"k": "grid", "x": [0, 6], "y": [0, 10], "step": 1, "pts": [[1, 8, "", "r"], [2, 6, "", "r"]], "polys": [{"p": [[1, 8], [2, 6]], "c": "o"}]}]],
-    ["Do the same with the last 3 cards. Keep the order of the days.", [{"k": "cards", "items": ["(1, 8)", "(2, 6)", "(3, 7)", "(4, 9)", "(5, 5)"], "now": [2, 3, 4]}, {"k": "grid", "x": [0, 6], "y": [0, 10], "step": 1, "pts": [[1, 8, "", "r"], [2, 6, "", "r"]], "polys": [{"p": [[1, 8], [2, 6]], "c": "o"}]}]]
-   ],
-   "see": [
-    ["Look at the table. Each row is 1 point: a day and a distance.", {"k": "own", "marks": []}],
-    ["Draw the axes. Write days 1 to 5 across. Write 0 to 10 up, in 2s.", [{"k": "own", "marks": [], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [null, null, null, null, null], "max": 10, "step": 2, "xl": "?", "yl": "?"}]],
-    ["Write the axis titles. Which title goes across? Which goes up?", [{"k": "own", "marks": [["ring", 6, 6, 306, 52]], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [null, null, null, null, null], "max": 10, "step": 2, "xl": "?", "yl": "?"}]],
-    ["Day goes across. Distance (km) goes up. Where does day 1 go?", [{"k": "own", "marks": [["ring", 6, 63, 306, 50]], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [null, null, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}]],
-    ["Day 1 is 8 km. Put a point above 1, at 8.", [{"k": "own", "marks": [["ring", 6, 63, 306, 50]], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [8, null, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}]],
-    ["Day 2 is 6 km. Put a point. Join the 2 points with a ruler.", [{"k": "own", "marks": [["ring", 6, 119, 306, 50]], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [8, 6, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}]],
-    ["So put the points for days 3, 4 and 5. Join them in order.", [{"k": "own", "marks": [["ring", 6, 175, 306, 166]], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [8, 6, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}]]
-   ],
-   "write": [
-    [{"k": "own", "marks": [["ring", 6, 6, 306, 52]], "h": 165}, {"k": "chart", "as": "line", "cats": ["", "", "", "", ""], "vals": [null, null, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}],
-    [{"k": "own", "marks": [], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [null, null, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}],
-    [{"k": "own", "marks": [["ring", 6, 63, 306, 106]], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [8, 6, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}],
-    [{"k": "own", "marks": [["ring", 6, 175, 306, 166]], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [8, 6, 7, 9, 5], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}],
-    [{"k": "own", "marks": [], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [8, 6, 7, 9, 5], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}]
-   ]
-  }
+  "answer": "Day 3 is 7 km. Points at (4, 9) and (5, 5), joined in order.",
+  "pic": {"fp": "fy0kfb", "first": true, "make": [["Put a counter on each point you see on the graph.", {"k": "own", "marks": [["dot", 407.0, 63.999999999999986, "r"], ["dot", 493.0, 114.0, "r"], ["dot", 579.0, 89.00000000000001, "r"]]}], ["Put your finger on Day 3. Move up to the counter. Then move across. What number do you reach?", {"k": "own", "marks": [["line", 579.0, 264, 579.0, 89.00000000000001, "o"], ["arrow", 579.0, 89.00000000000001, 368, 89.00000000000001], ["dot", 579.0, 89.00000000000001, "r"], ["t", 168.0, 183, "?", "k", 28]]}], ["Put 2 more counters on the graph for Day 4 and Day 5. Where do they go?", {"k": "own", "marks": [["ring", 0, 202, 262, 54], ["ring", 0, 248, 262, 54]]}]], "see": [["Look at the table. One number is missing. Which one?", {"k": "own", "marks": [["ring", 0, 156, 262, 54]]}], ["Find Day 3 on the graph. Go up to the point, then across. What number is it?", {"k": "own", "marks": [["line", 579.0, 264, 579.0, 89.00000000000001, "o"], ["arrow", 579.0, 89.00000000000001, 368, 89.00000000000001], ["dot", 579.0, 89.00000000000001, "r"], ["t", 168.0, 183, "?", "k", 28]]}], ["Day 4 is 9 km. Where does the point go?", {"k": "own", "marks": [["t", 168.0, 183, "7", "b", 28], ["ring", 0, 202, 262, 54], ["line", 665.0, 264, 665.0, 38.99999999999999, "o"], ["line", 364, 38.99999999999999, 665.0, 38.99999999999999, "o"], ["t", 687.0, 24.999999999999993, "?", "k", 28]]}], ["Day 5 is 5 km. Where does the point go?", {"k": "own", "marks": [["t", 168.0, 183, "7", "b", 28], ["dot", 665.0, 38.99999999999999, "r"], ["ring", 0, 248, 262, 54], ["line", 751.0, 264, 751.0, 139.0, "o"], ["line", 364, 139.0, 751.0, 139.0, "o"], ["t", 773.0, 125.0, "?", "k", 28]]}]], "write": [{"k": "own", "marks": [["line", 579.0, 264, 579.0, 89.00000000000001, "o"], ["arrow", 579.0, 89.00000000000001, 368, 89.00000000000001], ["dot", 579.0, 89.00000000000001, "r"]]}, {"k": "own", "marks": [["line", 579.0, 264, 579.0, 89.00000000000001, "o"], ["arrow", 579.0, 89.00000000000001, 368, 89.00000000000001], ["dot", 579.0, 89.00000000000001, "r"], ["t", 168.0, 183, "7", "b", 28]]}, {"k": "own", "marks": [["t", 168.0, 183, "7", "b", 28], ["ring", 0, 202, 262, 54], ["line", 665.0, 264, 665.0, 38.99999999999999, "o"], ["line", 364, 38.99999999999999, 665.0, 38.99999999999999, "o"], ["dot", 665.0, 38.99999999999999, "r"]]}, {"k": "own", "marks": [["t", 168.0, 183, "7", "b", 28], ["dot", 665.0, 38.99999999999999, "r"], ["ring", 0, 248, 262, 54], ["line", 751.0, 264, 751.0, 139.0, "o"], ["line", 364, 139.0, 751.0, 139.0, "o"], ["dot", 751.0, 139.0, "r"]]}, {"k": "own", "marks": [["t", 168.0, 183, "7", "b", 28], ["line", 579.0, 89.00000000000001, 665.0, 38.99999999999999, "r"], ["line", 665.0, 38.99999999999999, 751.0, 139.0, "r"], ["dot", 665.0, 38.99999999999999, "r"], ["dot", 751.0, 139.0, "r"]]}]},
+  "ask": "Read the graph. Fill in the table. Draw the last 2 points. Join them in order."
  },
  "youdo-6": {
-  "goal": "We find: where each row of the table goes on a line graph.",
+  "goal": "We find: the missing number in the table and the last 2 points on the graph.",
   "steps": [
-   "Draw the axes. Write Time across and Temperature (°C) up.",
-   "Number the temperatures in 4s, from 0 to 40.",
-   "At 8:00 put a point at 20. At 10:00 put a point at 24.",
-   "30 is halfway between 28 and 32. At 12:00 put a point at 30.",
-   "At 14:00 put a point at 32. At 16:00 put a point at 28.",
-   "So join the 5 points in order with a ruler. The line graph is finished."
+   "Find 10:00 on the graph. Go up to the point, then across. It is 24°C.",
+   "Write 24 in the table.",
+   "14:00 is 32°C. Go up from 14:00 to 32. Draw a point.",
+   "16:00 is 28°C. Go up from 16:00 to 28. Draw a point.",
+   "So join the last 2 points in order with a ruler. The graph shows the whole table."
   ],
-  "why": "Each row of the table is 1 point. The line shows how the temperature goes up and down.",
+  "why": "Each row of the table is 1 point on the graph.",
   "say": [
-   "Across is the time.",
-   "Up is the temperature.",
+   "10:00 is 24°C.",
+   "Each row is 1 point.",
    "Join the points in order."
   ],
-  "answer": "Points at 20, 24, 30, 32 and 28, joined in order. The x axis is Time. The y axis is Temperature (°C).",
-  "pic": {
-   "fp": "hvhqci",
-   "make": [
-    ["Make 1 card for each row of the table: time and temperature.", [{"k": "own", "marks": [], "h": 160}, {"k": "cards", "items": ["8:00, 20°C", "10:00, 24°C", "12:00, 30°C", "14:00, 32°C", "16:00, 28°C"], "w": 3}]],
-    ["Cut a paper strip for 8:00. Make it 20 high on the grid.", [{"k": "own", "marks": [["ring", 6, 63, 286, 50]], "h": 140}, {"k": "chart", "as": "bar", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, null, null, null, null], "max": 40, "step": 4, "xl": "", "yl": ""}]],
-    ["Cut a strip for 10:00. Make it 24 high.", [{"k": "own", "marks": [["ring", 6, 119, 286, 50]], "h": 140}, {"k": "chart", "as": "bar", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, null, null, null], "max": 40, "step": 4, "xl": "", "yl": ""}]],
-    ["Cut the last 3 strips. Then put a string over the tops, in order.", [{"k": "own", "marks": [["ring", 6, 175, 286, 166]], "h": 140}, {"k": "chart", "as": "bar", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, null, null, null], "max": 40, "step": 4, "xl": "", "yl": ""}]]
-   ],
-   "see": [
-    ["Look at the table. Each row is 1 point: a time and a temperature.", {"k": "own", "marks": []}],
-    ["Draw the axes. Write the times across. Write 0 to 40 up, in 4s.", [{"k": "own", "marks": [], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [null, null, null, null, null], "max": 40, "step": 4, "xl": "?", "yl": "?"}]],
-    ["Write the axis titles. Which title goes across? Which goes up?", [{"k": "own", "marks": [["ring", 6, 6, 286, 52]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [null, null, null, null, null], "max": 40, "step": 4, "xl": "?", "yl": "?"}]],
-    ["Time goes across. Temperature (°C) goes up. Where does 8:00 go?", [{"k": "own", "marks": [["ring", 6, 63, 286, 50]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [null, null, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}]],
-    ["At 8:00 it is 20°C. Put a point above 8:00, at 20.", [{"k": "own", "marks": [["ring", 6, 63, 286, 50]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, null, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}]],
-    ["At 10:00 it is 24°C. Put a point. Join the 2 points with a ruler.", [{"k": "own", "marks": [["ring", 6, 119, 286, 50]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}]],
-    ["So put the points for 12:00, 14:00 and 16:00. Join them in order.", [{"k": "own", "marks": [["ring", 6, 175, 286, 166]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}]]
-   ],
-   "write": [
-    [{"k": "own", "marks": [["ring", 6, 6, 286, 52]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [null, null, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}],
-    [{"k": "own", "marks": [], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [null, null, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}],
-    [{"k": "own", "marks": [["ring", 6, 63, 286, 106]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}],
-    [{"k": "own", "marks": [["ring", 6, 175, 286, 50]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, 30, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}],
-    [{"k": "own", "marks": [["ring", 6, 231, 286, 110]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, 30, 32, 28], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}],
-    [{"k": "own", "marks": [], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, 30, 32, 28], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}]
-   ]
-  },
-  "note": "Other scales are fine too, for example 0 to 40 in 5s."
+  "answer": "10:00 is 24°C. Points at 14:00, 32°C and 16:00, 28°C, joined in order.",
+  "pic": {"fp": "fy0kfb", "first": true, "make": [["Put a counter on each point you see on the graph.", {"k": "own", "marks": [["dot", 403.0, 125.1111111111111, "r"], ["dot", 489.0, 97.33333333333334, "r"], ["dot", 575.0, 55.66666666666666, "r"]]}], ["Put your finger on 10:00. Move up to the counter. Then move across. What number do you reach?", {"k": "own", "marks": [["line", 489.0, 264, 489.0, 97.33333333333334, "o"], ["arrow", 489.0, 97.33333333333334, 364, 97.33333333333334], ["dot", 489.0, 97.33333333333334, "r"], ["t", 179.0, 137, "?", "k", 28]]}], ["Put 2 more counters on the graph for 14:00 and 16:00. Where do they go?", {"k": "own", "marks": [["ring", 0, 202, 258, 54], ["ring", 0, 248, 258, 54]]}]], "see": [["Look at the table. One number is missing. Which one?", {"k": "own", "marks": [["ring", 0, 110, 258, 54]]}], ["Find 10:00 on the graph. Go up to the point, then across. What number is it?", {"k": "own", "marks": [["line", 489.0, 264, 489.0, 97.33333333333334, "o"], ["arrow", 489.0, 97.33333333333334, 364, 97.33333333333334], ["dot", 489.0, 97.33333333333334, "r"], ["t", 179.0, 137, "?", "k", 28]]}], ["14:00 is 32°C. Where does the point go?", {"k": "own", "marks": [["t", 179.0, 137, "24", "b", 28], ["ring", 0, 202, 258, 54], ["line", 661.0, 264, 661.0, 41.777777777777786, "o"], ["line", 360, 41.777777777777786, 661.0, 41.777777777777786, "o"], ["t", 683.0, 27.777777777777786, "?", "k", 28]]}], ["16:00 is 28°C. Where does the point go?", {"k": "own", "marks": [["t", 179.0, 137, "24", "b", 28], ["dot", 661.0, 41.777777777777786, "r"], ["ring", 0, 248, 258, 54], ["line", 747.0, 264, 747.0, 69.55555555555554, "o"], ["line", 360, 69.55555555555554, 747.0, 69.55555555555554, "o"], ["t", 769.0, 55.55555555555554, "?", "k", 28]]}]], "write": [{"k": "own", "marks": [["line", 489.0, 264, 489.0, 97.33333333333334, "o"], ["arrow", 489.0, 97.33333333333334, 364, 97.33333333333334], ["dot", 489.0, 97.33333333333334, "r"]]}, {"k": "own", "marks": [["line", 489.0, 264, 489.0, 97.33333333333334, "o"], ["arrow", 489.0, 97.33333333333334, 364, 97.33333333333334], ["dot", 489.0, 97.33333333333334, "r"], ["t", 179.0, 137, "24", "b", 28]]}, {"k": "own", "marks": [["t", 179.0, 137, "24", "b", 28], ["ring", 0, 202, 258, 54], ["line", 661.0, 264, 661.0, 41.777777777777786, "o"], ["line", 360, 41.777777777777786, 661.0, 41.777777777777786, "o"], ["dot", 661.0, 41.777777777777786, "r"]]}, {"k": "own", "marks": [["t", 179.0, 137, "24", "b", 28], ["dot", 661.0, 41.777777777777786, "r"], ["ring", 0, 248, 258, 54], ["line", 747.0, 264, 747.0, 69.55555555555554, "o"], ["line", 360, 69.55555555555554, 747.0, 69.55555555555554, "o"], ["dot", 747.0, 69.55555555555554, "r"]]}, {"k": "own", "marks": [["t", 179.0, 137, "24", "b", 28], ["line", 575.0, 55.66666666666666, 661.0, 41.777777777777786, "r"], ["line", 661.0, 41.777777777777786, 747.0, 69.55555555555554, "r"], ["dot", 661.0, 41.777777777777786, "r"], ["dot", 747.0, 69.55555555555554, "r"]]}]},
+  "ask": "Read the graph. Fill in the table. Draw the last 2 points. Join them in order."
  },
  "youdo-4": {
   "goal": "We decide: when does the tank stop losing water?",

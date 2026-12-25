@@ -246,6 +246,7 @@
   }
  },
  "wedo-1": {
+  "boxes": ["8", "4"],
   "goal": "We find: a new point on the same line as A and B.",
   "steps": [
    "A is (1, 4). B is (5, 4).",
@@ -521,6 +522,7 @@
   }
  },
  "youdo-6": {
+  "boxes": ["4", "9"],
   "goal": "We find: a new point on the same line as J and K.",
   "steps": [
    "J is (4, 2). K is (4, 7).",
@@ -562,6 +564,7 @@
   }
  },
  "youdo-8": {
+  "boxes": ["12", "6"],
   "goal": "We find: the pair for the red corner.",
   "steps": [
    "The red corner is straight below (12, 10). The first number stays the same: x is 12.",

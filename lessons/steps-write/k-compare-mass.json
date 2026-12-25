@@ -158,6 +158,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "exit-0": {
+  "boxes": ["lighter"],
   "goal": "We decide: is the ball heavier or lighter than the book?",
   "steps": [
    "Count the ball cubes: 4.",

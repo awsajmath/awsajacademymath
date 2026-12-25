@@ -52,7 +52,7 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
     ok(chk.some(c => c[3]), `${L}: After B, for students who missed skills`);
     const rows = await p.evaluate(() => [...document.querySelectorAll('.pw-rung .pc-row.pc-iv:not(.pc-lh)')].map(r => ({ id: r.dataset.lessonRow, none: !!r.querySelector('.ll-none'), mr: !!r.querySelector('[data-mr-btn]'), parts: !!r.querySelector('[data-parts]'),
       btns: [...r.querySelectorAll('.ll-lb .ll-gb > *:not(.awp-t):not(.ll-sup)')].map(x => (x.dataset.mrBtn !== undefined ? 'More' : x.textContent.trim().replace(/ \u00b7 coming$/, ''))), hrefs: [...r.querySelectorAll('.ll-lb a')].map(a => a.href) })));
-    const built = rows.filter(r => !r.none), want = t => /^(PDF,)?Slides,(Fluency,)?Print,HW,Extra Practice,Mastery( Practice)?,Group,More$/.test(t.join());
+    const built = rows.filter(r => !r.none), want = t => /^(PDF,)?Slides,Group,(Fluency,)?Print,HW,Extra Practice,Mastery( Practice)?,More$/.test(t.join());
     ok(built.length > 10 && built.every(r => want(r.btns)), `${L}: every row's buttons in order (${built.filter(r => !want(r.btns)).slice(0, 2).map(r => r.id + ':' + r.btns.join('|')).join('; ')})`);
     ok(rows.every(r => !r.parts) && built.every(r => r.mr), `${L}: no Parts; every lesson has More resources`);
     const hrefs = [...new Set(await p.$$eval('#pw a[href]', A => A.map(a => a.href)))], badL = [];

@@ -348,6 +348,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["inside"],
   "goal": "We find: a place for the sheep and the hen.",
   "steps": [
    "Look at the sheep. Where can it go?",

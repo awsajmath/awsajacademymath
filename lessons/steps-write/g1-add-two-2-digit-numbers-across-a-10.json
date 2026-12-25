@@ -251,6 +251,7 @@
   "answer": "6 tens and 3 ones is 63."
  },
  "youdo-0": {
+  "boxes": ["1", "2"],
   "goal": "We find: what 10 ones make.",
   "steps": [
    "Count the ones: 12.",
@@ -301,6 +302,7 @@
   "keep": [{"k": "gk", "p": [["tf", 6, 7], ["eq", "6 + 7 = [?]", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", ""], ["1", "6"], ["4", "7"], ["6", "3"]], {"names": ["new ten", "16", "+ 47", "="], "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", ""], ["4", "6"], ["1", "7"], ["6", "3"]], {"names": ["new ten", "46", "+ 17", "="], "hl": 0}]]}, {"k": "gk", "p": [["row", ["pv", ["Tens", "Ones"], [["1", "6"], ["4", "7"], ["6", "3"]], {"names": ["16", "+ 47", "="]}], ["pv", ["Tens", "Ones"], [["4", "6"], ["1", "7"], ["6", "3"]], {"names": ["46", "+ 17", "="]}], {"gap": 40}], ["row", ["eq", "16 + 47 = {b:63}", 32], ["eq", "46 + 17 = {b:63}", 32], {"gap": 60}]]}]
  },
  "youdo-6": {
+  "boxes": ["2", "3"],
   "goal": "We find the missing tens digits: ?9 + ?3 = 62.",
   "steps": [
    "Ones: 9 + 3 = 12. That is 1 ten and 2 ones.",
@@ -319,6 +321,7 @@
   "keep": [1, 2, {"k": "gk", "p": [["b10", 0, 5, 0], ["eq", "[] + [] = 5"]]}, {"k": "gk", "p": [["pw", "5 tens", ["?", "?"]]]}, {"k": "eq", "rows": ["29 + 33 = 62", "19 + 43 = 62", "39 + 23 = 62", "49 + 13 = 62"]}]
  },
  "youdo-7": {
+  "boxes": ["7", "3"],
   "goal": "We decide: is Reem right that 46 + 2_ = 7_ will not work?",
   "steps": [
    "Tens: 4 + 2 = 6. We need 7 tens.",

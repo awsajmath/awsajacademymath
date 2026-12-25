@@ -46,7 +46,7 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
   // the OA block, Tim 15 Dec), Fractions strand assessment Tue 12
   ok(H.jan.some(x => /2027-01-06 domain REQ/.test(x)) && H.jan.some(x => /2027-01-10 domain REQ/.test(x)) && !H.jan.some(x => / unit /.test(x)), 'S01 B (23 Dec): OA domain assessment Wed 6, the last day of its domain, in place of the unit assessment; Base Ten Sun 10 (required): ' + H.jan.join(', '));
   ok(H.jan.some(x => /2027-01-12 strand REQ/.test(x)) && H.jan.filter(x => / strand2 sug/.test(x)).length === 4, 'next strand assessment Tue 12 (required), strand again (OA and Base Ten strands) on the next free days: ' + H.jan.join(', '));
-  ok(H.rule === 'Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. The rest are suggested.', 'the rule line (20 Dec): ' + H.rule);
+  ok(H.rule === 'Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. Intervention groups also take the strand retest (Form B) at the end of the domain. The rest are suggested.', 'the rule line (20 Dec): ' + H.rule);
   ok(H.oa === '2026-12-15', 'the Operations and Algebra strand assessment is on its own day in W14, Tue 15 Dec, before its first lesson, not the domain\'s day 1: ' + H.oa);
   ok(H.quizSkip >= 1, 'the weekly quiz in the assessment week is skipped there');
   ok(H.req.every(k => k === 'strand' || k === 'domain') && H.sug.every(k => k !== 'domain'), 'required = strand + domain only');
@@ -72,7 +72,7 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
       req: t ? t.querySelectorAll('[data-aw-req="1"]').length : 0, sug: t ? t.querySelectorAll('[data-aw-req="0"]').length : 0, where: t ? t.querySelectorAll('[data-aw-where]').length : 0,
       skip: t ? t.querySelectorAll('[data-mt-skip]').length : 0, rule: !!document.querySelector('.mt-coming [data-aw-rule]') }; });
   ok((MT.l || '').indexOf(LINE) === 0, 'My Teaching: today tile says "' + LINE + '": ' + MT.l);
-  ok(/in 3 school days/.test(MT.fw || ''), 'My Teaching: Falcons domain assessment in 3 school days (Wed 6 Jan): ' + MT.fw);
+  ok(/in 2 school days/.test(MT.fw || ''), 'My Teaching: Falcons strand retest in 2 school days (Tue 5 Jan), before the domain assessment on Wed 6 Jan (Tim, 25 Dec: both tests): ' + MT.fw);
   ok(MT.req >= 1 && MT.sug >= 1, 'My Teaching: REQUIRED and SUGGESTED tags: ' + MT.req + ' / ' + MT.sug);
   ok(MT.where >= 3, 'My Teaching: unit and domain lines: ' + MT.where);
   ok(MT.skip >= 1, 'My Teaching: Skip on a suggested one (S02: the small suggested line under the required Upcoming assessment)');
@@ -111,7 +111,7 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
   await p.goto(BASE + 'lessons/intervention/multiplication-division-operations/'); await p.waitForSelector('[data-pw-count] [data-pw-days]', { timeout: 30000 }); await p.waitForTimeout(500);
   const SP = await p.evaluate(() => ({ days: document.querySelector('[data-pw-days]').textContent, txt: document.querySelector('[data-pw-count] .pwp-big').textContent,
     req: document.querySelectorAll('[data-pw-count] [data-aw-req="1"]').length, where: document.querySelectorAll('[data-pw-count] [data-aw-where]').length,
-    rule: !!document.querySelector('[data-strand-test] [data-aw-req="1"]'), stop: /Stop after the grade where the student gets 0 or 1 right\. Start there\./.test(document.body.innerText),
+    rule: !!document.querySelector('[data-strand-test] [data-aw-req="1"]'), stop: /Stop after 2 missed grades in a row \(0 or 1 right\)\. Start at the first of the two\./.test(document.body.innerText),
     old: /Give it once, before the first lesson of this strand/.test(document.body.innerText) }));
   ok(SP.days === '3' && /before the domain assessment/.test(SP.txt), 'strand page: 3 school days before the domain assessment: ' + SP.days + ' · ' + SP.txt);
   ok(SP.req >= 2 && SP.where >= 2, 'strand page: REQUIRED tags and unit and domain lines on the countdown: ' + SP.req + ' / ' + SP.where);

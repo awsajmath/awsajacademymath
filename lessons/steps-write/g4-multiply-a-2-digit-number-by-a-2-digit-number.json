@@ -317,39 +317,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: 356 × 47.",
+  "goal": "We find: 56 × 47.",
   "steps": [
-   "Ones row: 356 × 7 = 2,492.",
-   "Tens row: write the placeholder 0 first.",
-   "356 × 40 = 14,240.",
-   "Add the 2 rows.",
-   "So 2,492 + 14,240 = 16,732. 356 × 47 = 16,732."
+   "Write 56 with 47 under it. Line up the ones.",
+   "Ones row: 56 × 7 = 392. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 56 × 40 = 2,240. Exchange when you get 10 or more.",
+   "Add the 2 rows: 392 + 2,240.",
+   "So 392 + 2,240 = 2,632. 56 × 47 = 2,632."
   ],
-  "why": "47 is 40 and 7. We multiply by each part and add.",
+  "why": "47 is 40 and 7. 56 × 47 is 56 × 7 plus 56 × 40.",
   "say": [
-   "Multiply by 7 ones.",
-   "Multiply by 4 tens.",
+   "Ones row first.",
+   "Then a 0 and the tens.",
    "Add the 2 rows."
   ],
-  "answer": "356 × 47 = 16,732.",
-  "pic": {
-   "fp": "19771v7",
-   "make": [
-    ["Make 356 with counters: 3 hundreds, 5 tens, 6 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 5, "O": 6}]}],
-    ["Cut a paper rectangle: 356 across, 47 down. Fold it at 300, 50 and 6, and at 40 and 7.", {"k": "area", "w": [300, 50, 6], "h": [40, 7]}],
-    ["Write the size of the 3 parts in the row for 7.", {"k": "area", "w": [300, 50, 6], "h": [40, 7], "cells": [["", "", ""], ["2,100", "350", "42"]], "hi": [[1, 0], [1, 1], [1, 2]]}],
-    ["Write the size of the 3 parts in the row for 40.", {"k": "area", "w": [300, 50, 6], "h": [40, 7], "cells": [["12,000", "2,000", "240"], ["2,100", "350", "42"]], "hi": [[0, 0], [0, 1], [0, 2]]}]
-   ],
-   "see": [
-    ["Estimate first. 356 is about 400. 47 is about 50. 400 × 50 = 20,000.", {"k": "line", "lo": 0, "hi": 25000, "step": 5000, "pts": [[20000, "400 × 50"]]}],
-    ["Write 356 × 47. First multiply by 7 ones: 356 × 7 = 2,492.", {"k": "col", "op": "×", "rows": ["356", "47"], "more": ["2,492"], "ans": "?"}],
-    ["Now multiply by 4 tens. Write 0 in the ones place first.", {"k": "col", "op": "×", "rows": ["356", "47"], "more": ["2,492", "____0"], "ans": "?", "hi": [0]}],
-    ["356 × 4 = 1,424. In the tens row it is 14,240.", {"k": "col", "op": "×", "rows": ["356", "47"], "more": ["2,492", "14,240"], "ans": "?"}],
-    ["So add the 2 rows. Compare your answer with 20,000.", {"k": "col", "op": "+", "rows": ["2,492", "14,240"], "ans": "?"}]
-   ]
-  },
-  "note": "The lesson text of this card does not show the numbers. 356 × 47 is read from the guide and the key.",
-  "fill": ["16,732"]
+  "answer": "56 × 47 = 2,632."
  },
  "warm-3": {
   "goal": "We find: the total of the 4 coins.",
@@ -449,6 +431,7 @@
   "fill": ["3"]
  },
  "youdo-5": {
+  "boxes": ["36 × 4 = 124", "864"],
   "goal": "We find: Majid's mistake and the right answer.",
   "steps": [
    "Check the first row. The ones: 6 × 4 = 24.",

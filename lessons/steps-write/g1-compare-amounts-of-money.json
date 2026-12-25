@@ -500,6 +500,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["<", ">"],
   "goal": "We find: <, > or = for 2 pairs of amounts.",
   "steps": [
    "Look at the first pair. Compare the riyals: 4 and 7.",

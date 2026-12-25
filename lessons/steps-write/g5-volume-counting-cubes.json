@@ -365,6 +365,7 @@
   "fill": [" ✓", " ✗", " ✓"]
  },
  "youdo-7": {
+  "boxes": ["4", "3", "2"],
   "goal": "We find: a length, width and height that make 24.",
   "steps": [
    "Choose one layer: 4 long and 3 wide.",

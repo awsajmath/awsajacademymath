@@ -288,6 +288,7 @@
   }
  },
  "youdo-3": {
+  "boxes": ["2, 4, 6, 8, 10, 12, 14, …", "7, 14, 21, 28, 35, 42", "14", "28", "42"],
   "goal": "We find: the first three common multiples of 2 and 7.",
   "steps": [
    "Write the multiples of 7 in a row: 7, 14, 21, 28, 35, 42.",

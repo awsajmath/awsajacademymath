@@ -3869,6 +3869,7 @@
   ]
  },
  "youdo-3": {
+  "boxes": ["795", "735", "A", "60"],
   "goal": "We find: which family has more money left, and how much more.",
   "steps": [
    "Family A spends 465 + 420 + 120 = 1,005.",

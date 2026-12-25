@@ -38,9 +38,12 @@ class TestPlacement(unittest.TestCase):
         self.assertEqual(P.grades_gained('G2', P.start_at({'G2': 3, 'G3': 1})), 1)
 
     def test_stop_rule(self):
-        self.assertEqual(P.given_by_stop_rule({'PK': 3, 'K': 2, 'G1': 1, 'G2': 3, 'G3': 3}), {'PK': 3, 'K': 2, 'G1': 1})
-        self.assertEqual(P.given_by_stop_rule({'PK': 0, 'K': 3}), {'PK': 0})
-        self.assertEqual(P.start_at(P.given_by_stop_rule({'PK': 3, 'K': 2, 'G1': 1, 'G2': 3})), 'G1')
+        self.assertEqual(P.given_by_stop_rule({'PK': 3, 'K': 2, 'G1': 1, 'G2': 1, 'G3': 3}), {'PK': 3, 'K': 2, 'G1': 1, 'G2': 1})
+        self.assertEqual(P.given_by_stop_rule({'PK': 0, 'K': 3, 'G1': 0, 'G2': 0, 'G3': 3}), {'PK': 0, 'K': 3, 'G1': 0, 'G2': 0})
+        self.assertEqual(P.start_at({'PK': 3, 'K': 2, 'G1': 1, 'G2': 1}), 'G1')                                    # the first of the two
+        self.assertEqual(P.start_at({'PK': 3, 'K': 1, 'G1': 3, 'G2': 3, 'G3': 1, 'G4': 0}), 'G3')                   # one slip does not count
+        self.assertEqual(P.start_at(dict(PK=3, K=3, G1=3, G2=3, G3=3, G4=3, G5=1)), 'G5')                          # only Grade 5 missed
+        self.assertEqual(P.start_at(dict(PK=3, K=3, G1=3, G2=3, G3=3, G4=1, G5=3)), 'Beyond G5')
 
     def test_blank(self):
         self.assertEqual(P.secure_at({}), '')

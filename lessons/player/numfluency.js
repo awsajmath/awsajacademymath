@@ -23,8 +23,10 @@
   // the Number Fluency home page (number-fluency.html, <html data-nf="home">): no lesson; the grade and level chosen on
   // that page stand in for the lesson's (awsajNF:home on this device)
   const HOME = !slug && document.documentElement.getAttribute('data-nf') === 'home';
+  // the grade that teaches this lesson: a calendar can borrow it from another grade's folder (classgrade.js)
+  const CG = slug && window.AwsajClassGrade && ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'].find(g => g === window.AwsajClassGrade(slug));
   let HG = null; try { HG = JSON.parse(localStorage.getItem('awsajNF:home') || 'null'); } catch (e) { }
-  let GID = (HOME && HG && HG.g) || L.grade || ({ pk: 'PK', k: 'K', g1: 'G1', g2: 'G2', g3: 'G3', g4: 'G4', g5: 'G5' })[(slug.split('-')[0] || '')] || 'G3';
+  let GID = (HOME && HG && HG.g) || CG || L.grade || ({ pk: 'PK', k: 'K', g1: 'G1', g2: 'G2', g3: 'G3', g4: 'G4', g5: 'G5' })[(slug.split('-')[0] || '')] || 'G3';
   const GRADES = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
   const GNAME = g => g === 'PK' ? 'PK4' : g === 'K' ? 'Kindergarten' : 'Grade ' + g.slice(1);
   const GSHORT = g => g === 'PK' ? 'PK4' : g === 'K' ? 'K' : g.slice(1);
@@ -126,7 +128,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
 .nf .ldiv{display:inline-flex;align-items:flex-end;vertical-align:middle}.nf .ldiv .dv{padding-right:.12em}.nf .ldiv .dd{border-top:.07em solid currentColor;border-left:.07em solid currentColor;border-top-left-radius:.35em;padding:0 .12em 0 .25em}
 .nf .dots{display:inline-grid;gap:.12em;vertical-align:middle;border:3px solid #222;border-radius:.25em;padding:.14em;background:#fff}.nf .dots i{width:.6em;height:.6em;border-radius:50%;background:#d62828;border:2px solid #222;display:block}
 .nf .tf{display:inline-grid;grid-template-columns:repeat(5,.9em);border:3px solid #222;vertical-align:middle}.nf .tf i{width:.9em;height:.9em;border:1.5px solid #222;display:flex;align-items:center;justify-content:center}.nf .tf i b{width:.6em;height:.6em;border-radius:50%;background:#d62828;border:2px solid #222}
-.nf .pic svg{height:1.6em;width:auto;vertical-align:middle}.nf .gpic{display:inline-flex;vertical-align:middle;margin-right:.35em}.nf .gpic svg.aclock{width:2.6em;height:2.6em}.nf .gpic svg.notes{height:1.7em;width:auto;max-width:9em}.nf .gpic svg.fpic{height:2.4em;width:auto}.nf .gpic svg.fpic.bar{height:auto;width:7em}.nf .frac.fab>span:first-child{padding-bottom:.08em;margin-bottom:.06em}.nf .frac .frac.fab{font-size:1em}.nf .gq{vertical-align:middle;white-space:nowrap}.nf .ab b.co{display:inline-flex;align-items:center;padding:0 .08em;font-weight:700;border-left:2px dashed #888;border-right:2px dashed #888}
+.nf .pic svg{height:1.6em;width:auto;vertical-align:middle}.nf .fgp{display:inline-flex;vertical-align:middle;margin-right:.35em}.nf .fgp svg.aclock{width:2.6em;height:2.6em}.nf .fgp svg.notes{height:1.7em;width:auto;max-width:9em}.nf .fgp svg.fpic{height:2.4em;width:auto}.nf .fgp svg.fpic.bar{height:auto;width:7em}.nf .frac.fab>span:first-child{padding-bottom:.08em;margin-bottom:.06em}.nf .frac .frac.fab{font-size:1em}.nf .fgq{vertical-align:middle;white-space:nowrap}.nf .ab b.co{display:inline-flex;align-items:center;padding:0 .08em;font-weight:700;border-left:2px dashed #888;border-right:2px dashed #888}
 .nf .seg{display:flex;background:#ECEAE4;border-radius:14px;padding:4px;gap:4px}
 .nf .seg button{flex:1;min-height:52px;border:0;border-radius:11px;background:transparent;font:700 17px Lexend;color:#38424D;padding:0 10px;white-space:nowrap}
 .nf .seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.18)}
@@ -292,6 +294,12 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
 .nf .scard{display:flex;flex-direction:column;align-items:center;gap:clamp(10px,2.4vh,24px);padding:20px;max-width:100%}.nf .scard .kick{font:700 clamp(17px,2.4vh,22px) Lexend;letter-spacing:.12em;color:#1F4E8C}
 .nf .snm{font:700 clamp(54px,9vh,92px)/1 Lexend;color:#1C2733}.nf .srow{display:flex;align-items:center;gap:clamp(20px,2.6vw,40px);font:400 64px Andika,Lexend;color:#1C2733;white-space:nowrap}.nf .srow b{color:#1F4E8C}.nf .srow .spic{zoom:1.6}.nf .srow .notes{height:1.4em}.nf .srow .fpic{height:1.6em}
 .nf .sln{font:400 clamp(22px,3.3vh,30px) Lexend;color:#38424D;text-align:center}.nf .scard .go{width:auto;padding:10px 54px;min-height:72px}
+.nf .skd{flex:1;min-height:0;display:flex;flex-direction:column;gap:clamp(10px,1.8vh,20px)}.nf .skh{flex:none;font:700 clamp(34px,5.6vh,60px)/1.15 Lexend;color:#1C2733;white-space:nowrap;padding:2px 6px}
+.nf .sk3{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.3vw,24px)}.nf .skc{min-width:0;min-height:0;display:flex;flex-direction:column;gap:8px;background:#fff;border:3px solid #1F4E8C;border-radius:14px;padding:clamp(12px,1.8vh,22px) 14px}
+.nf .skw{flex:none;display:flex;gap:12px;align-items:center;min-height:2.4em;font:700 clamp(22px,3.3vh,36px)/1.2 Lexend;color:#1C2733}.nf .skw .n{flex:none;width:1.8em;height:1.8em;border-radius:50%;background:#1F4E8C;color:#fff;display:flex;align-items:center;justify-content:center;font-size:.95em}
+.nf .skp{flex:1;min-height:0;background:#FEFEFE;border-radius:8px;display:flex;align-items:center;justify-content:center;overflow:hidden}.nf .ski{width:max-content;display:flex;flex-direction:column;align-items:center;gap:12px;color:#14202B}.nf .cpic{display:block}
+.nf .ceq{font:700 32px/1.35 Lexend;white-space:nowrap;text-align:center;color:#14202B}.nf .ceq small{font-size:24px}.nf .ceq em{font-style:normal;color:#0D47A2}.nf .cfr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.12;margin:0 3px}.nf .cfr i{font-style:normal;padding:0 5px}.nf .cfr i:first-child{border-bottom:3px solid currentColor}
+.nf .skf{flex:none;display:flex;justify-content:space-between;align-items:center;gap:20px}.nf .sky{display:flex;align-items:center;gap:12px;background:#E3F1E4;border-radius:12px;padding:14px 22px;font:400 clamp(22px,3.2vh,34px)/1.25 Lexend;color:#14202B}.nf .skf .go{width:auto;padding:10px 44px;min-height:72px}
 .nf .n.back{background:#FFF1C9;color:#8A5A00;box-shadow:inset 0 0 0 2px #F6C96A}.nf .n.back .ic{width:18px;height:18px;stroke-width:2.6;transform:scaleX(-1)}
 .nf .again{position:absolute;left:50%;transform:translateX(-50%);top:18px;display:flex;align-items:center;gap:10px;background:#FFF4DC;color:#5A3D00;border:2px solid #F0D59A;border-radius:999px;padding:8px 26px;font:700 clamp(20px,2.7vh,26px) Lexend;white-space:nowrap}.nf .again .ic{width:1.1em;height:1.1em;stroke-width:2.6;transform:scaleX(-1)}.nf .again.low{top:70px}
 .nf .bigov{position:absolute;inset:0;z-index:20;background:rgba(28,39,51,.35);display:flex;align-items:center;justify-content:center;cursor:pointer}
@@ -423,7 +431,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
 .nf .rdkinds8{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .nf .rdkind{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:112px;min-width:0;padding:12px 14px;background:#fff;border:3px solid #D6CDBD;border-top:8px solid var(--kc);border-radius:12px;font-family:var(--rdf);color:var(--rdink);text-align:left}
 .nf .rdkind:hover{border-color:var(--rdink);border-top-color:var(--kc)}
-.nf .rdkx{font-size:24px;color:#1F4E8C;height:42px;max-width:100%;display:flex;align-items:center;white-space:nowrap;overflow:hidden}.nf .rdkx.lg{display:block;white-space:normal;font-size:17px;line-height:1.2}.nf .rdkx .gpic svg{max-height:1.4em}
+.nf .rdkx{font-size:24px;color:#1F4E8C;height:42px;max-width:100%;display:flex;align-items:center;white-space:nowrap;overflow:hidden}.nf .rdkx.lg{display:block;white-space:normal;font-size:17px;line-height:1.2}.nf .rdkx .fgp svg{max-height:1.4em}
 .nf .rdkind b{font:800 20px var(--rdf)}.nf .rdkind small{font:500 14px var(--rdf);color:#3B322A}
 .nf .rdkh{display:flex;align-items:center;gap:12px;margin:2px 0 10px}.nf .rdkh i{width:18px;height:18px;border-radius:4px;background:var(--kc);border:2px solid var(--rdink)}.nf .rdkh h2{font:800 28px var(--rdf);margin:0}.nf .rdkh small{font:500 16px var(--rdf);color:#3B322A}
 .nf .rdglbl{font:600 13px var(--rdmono);letter-spacing:.14em;text-transform:uppercase;color:#3B322A;margin:12px 0 6px;padding-bottom:4px;border-bottom:2px solid var(--rdink)}.nf .rdglbl small{text-transform:none;letter-spacing:0;font-family:var(--rdf);color:#6B6158;margin-left:8px}
@@ -432,7 +440,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
 .nf .rdrow:hover,.nf .rdwhole:hover{border-color:var(--rdink)}
 .nf .rdrow b{font:700 16px var(--rdf);flex:1;min-width:0}.nf .rdrow.on,.nf .rdwhole.on{background:#FFF3D6;border:3px solid var(--rdink);box-shadow:3px 3px 0 var(--rdgold)}
 .nf .rdcb{flex:none;width:28px;height:28px;border:2.5px solid var(--rdink);border-radius:6px;background:#fff;display:flex;align-items:center;justify-content:center}.nf .on>.rdcb{background:var(--rdink);color:#fff}.nf .rdcb .ic{width:18px;height:18px;stroke-width:3}
-.nf .rdex{flex:none;font-size:17px;color:#1F4E8C;max-width:190px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.nf .rdex .gpic svg{max-height:1.3em}.nf .rdex .pic svg{height:1.2em}
+.nf .rdex{flex:none;font-size:17px;color:#1F4E8C;max-width:190px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.nf .rdex .fgp svg{max-height:1.3em}.nf .rdex .pic svg{height:1.2em}
 .nf .rdg{flex:none;font:600 12px var(--rdmono);background:#EFE8D8;border-radius:4px;padding:2px 6px}
 .nf .rdnew{flex:none;font:700 12px var(--rdmono);letter-spacing:.1em;text-transform:uppercase;background:#2E7D32;color:#fff;border-radius:4px;padding:2px 6px}
 .nf .rdwhole{width:100%;background:var(--rdgold);border:3px solid var(--rdink);box-shadow:4px 4px 0 var(--rdink);margin-bottom:6px}.nf .rdwhole b{font:800 20px var(--rdf);flex:1}.nf .rdwhole small{font:600 14px var(--rdf)}
@@ -578,7 +586,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
   // show: false = the problem only; true = with its answer (in the box, or "= answer" after it)
   function factHTML(f, show) {
     let core;
-    if (f.g) return '<span class="gpic">' + gPic(f.g, '1em') + '</span><span class="gq">' + frT(esc(f.t.replace(/^[^?]*\?\s*/, ''))).split('□').join(boxHTML(f.a, show)) + '</span>';
+    if (f.g) return '<span class="fgp">' + gPic(f.g, '1em') + '</span><span class="fgq">' + frT(esc(f.t.replace(/^[^?]*\?\s*/, ''))).split('□').join(boxHTML(f.a, show)) + '</span>';
     if (f.f === 'bar' && f.x) core = '<span class="frac"><span>' + esc(f.x[0]) + '</span><span>' + esc(f.x[1]) + '</span></span>';
     else if (f.f === 'bracket' && f.x) core = '<span class="ldiv"><span class="dv">' + esc(f.x[1]) + '</span><span class="dd">' + esc(f.x[0]) + '</span></span>';
     else if (f.p) core = '<span class="pic">' + f.p + '</span>';
@@ -796,7 +804,7 @@ ${picks.length ? `<div class="prw"><div class="rdside prs">${shHTML('paper', I('
        ${SET.answer === 'say' ? `<div class="lab">Seats</div>${seg('seats', [[6, '6'], [8, '8'], [10, '10'], [12, '12']])}` : ''}` : who === 'class' ? `<div class="sub" style="margin-top:8px">Print the answer sheet: Print, Recording paper, More answer sheets (${rd === 'four' ? 'four boxes' : 'chains'}).</div>` : `<div class="sub" style="margin-top:12px">The student says the answer out loud. You tap Right or Wrong (or press R, W, S to skip). When time runs out the problem counts as not yet.</div>`}</div>
       <div style="flex:1;min-width:380px"><div class="lab">Sounds</div>${seg('sound', [['loud', 'Loud'], ['soft', 'Soft'], ['off', 'Off']])}
        ${sw('beeps3', '3 beeps before it starts', 'Beep 3, beep 2, beep 1, then problem 1.')}${sw('beepEach', 'Beep on each new problem', 'A loud beep when the next problem comes.')}${sw('rw', 'Right and Wrong sounds', 'A happy sound for thumbs up, a low sound for thumbs down.')}
-       ${who === 'class' ? sw('cgoal', 'Class goal', 'After a round, count the hands and try to beat the class’s best. Kept only while this page is open.') : ''}${who === 'class' && rd === 'one' ? sw('scard', 'Strategy card before the round', 'A worked example of the round’s main strategy.') + sw('echoEnd', 'Class echo at the end', 'Say the strategy and a fact together, then the answers.') : ''}
+       ${who === 'class' ? sw('cgoal', 'Class goal', 'After a round, count the hands and try to beat the class’s best. Kept only while this page is open.') : ''}${who === 'class' && rd === 'one' ? sw('scard', 'Strategy card before the round', 'Three steps with pictures: how to do this level’s new skill.') + sw('echoEnd', 'Class echo at the end', 'Say the strategy and a fact together, then the answers.') : ''}
        ${who === 'class' && rd === 'one' && SET.answer === 'paper' ? `<div class="lab">At the end</div>${seg('end', [['boxes', 'Problems as boxes'], ['all', 'Show every answer']])}` : ''}</div></div>
       </div><div style="display:flex;gap:12px;margin-top:12px"><button class="b" style="min-height:76px" data-tab="mix">${I('left')} Back</button><button class="go" style="flex:1;min-height:76px" data-act="play" data-who="${who}"><span>${I('play')} ${goT}</span><small>${goS}</small></button></div></div>`;
   }
@@ -1444,7 +1452,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (G.mode === 'four') { fourSets().forEach((s, k) => { if (k >= G.set) G.sets[k] = s; }); G.list = G.sets[G.set]; G.shown = G.list.map(() => false); G.last = null; }
     else if (G.mode === 'chain') { const C = makeChains(); C.forEach((c, k) => { if (k >= G.c) G.chains[k] = c; }); if (C.length < 3) G.chains = []; G.k = 0; if (C[G.c]) G.shown = C[G.c].steps.map(() => false); }
     else { const at = []; G.list.forEach((f, i) => { if (i === G.i || (i > G.i && f.back == null)) at.push(i); });   // a missed problem still comes back
-      facts(picks, at.length).forEach((f, k) => { G.list[at[k]] = f; }); if (G.st) G.st = mainStrat(G.list); }
+      facts(picks, at.length).forEach((f, k) => { G.list[at[k]] = f; }); if (G.st) G.st = mainStrat(G.list); if (G.cd) G.cd = cardOf(G.list.slice()); }
     redraw();
   }
   // draw the same problem again: the clock keeps its time, or starts again when G.left was cleared
@@ -1479,19 +1487,42 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   function title() { return G && G.ttl ? G.ttl : isMix() ? 'This lesson’s mix' : picks.length === 1 ? pickName(picks[0]).t : picks.length + ' skills, mixed'; }
   function startPlay(who) {
     if (!picks.length) return;
-    nearLoad().then(() => {
+    Promise.all([nearLoad(), loadCards()]).then(() => {
       if (who === 'class' && SET.round !== 'one') return startBoard();
       const list = facts(picks, +SET.count);
       if (!list.length) return;
       stopPlay();
       const mode = who === 'one' ? 'one' : SET.answer === 'say' ? 'say' : 'paper';
-      G = { who, mode, list, i: 0, marks: list.map(() => null), paused: false, showAns: true, seat0: 0, st: who === 'class' ? mainStrat(list) : null };
+      G = { who, mode, list, i: 0, marks: list.map(() => null), paused: false, showAns: true, seat0: 0, st: who === 'class' ? mainStrat(list) : null, cd: who === 'class' ? cardOf(list) : null };
       root.classList.add('full'); root.style.top = fullTop();
-      if (G.st && SET.scard) stratCard(); else cardGo();
+      if ((G.cd || G.st) && SET.scard) stratCard(); else cardGo();
     });
+  }
+  // the round's skill for the card (nfcards.js): a level's new skill, else the skill most of the round is about
+  const loadCards = () => window.AwsajNFCards ? Promise.resolve() : new Promise(ok => { const sc = document.createElement('script'); sc.src = DIR + 'nfcards.js'; sc.onload = sc.onerror = ok; document.body.appendChild(sc); });
+  function cardOf(list) {
+    const C = window.AwsajNFCards, p = picks[0], D = p && cache[p.g] && cache[p.g].v; if (!C || !D) return null;
+    const n = {}; list.forEach(f => { n[f.s] = (n[f.s] || 0) + 1; });
+    let id = Object.keys(n).sort((a, b) => n[b] - n[a]).find(k => C.ids.includes(k));
+    if (picks.length === 1) { const lv = p.k === 'L' && levelOf(D, p.id), nw = p.k === 'S' ? p.id : lv && lv.skills.find(x => !D.levels.some(L => L.l < lv.l && L.skills.includes(x))); if (nw && C.ids.includes(nw)) id = nw; }
+    const c = id && C.get(id, list), nt = t => String(t).replace(/[\s□]|=\s*□?$/g, '');
+    // every example is already a problem of the round: that problem changes, so the answer is never shown before it is asked
+    if (c && c.t && !/^How m|^What /.test(c.t)) list.forEach((f, i) => { for (let k = 0; k < 30 && nt(list[i].t) === nt(c.t); k++) { const n = facts(picks, 1)[0]; if (n && !list.some(x => x.t === n.t)) list[i] = n; } });
+    return c && Object.assign({ id, name: (picks.map(x => skillOf(cache[x.g].v, id)).find(Boolean) || {}).name || '' }, c);
+  }
+  // the card (Tim 25 Dec, choice A): three steps on one screen, each with its picture, a Class echo, Start
+  function stepCard() {
+    const c = G.cd; G.ttl = c.name; G.card = 1;
+    root.innerHTML = top(subOf()) + `<div class="stage"><div class="skd"><div class="skh"><span class="skl">How we do it:</span> <span class="skq">${c.q}</span></div>
+      <div class="sk3">${c.steps.map((x, i) => `<div class="skc"><div class="skw"><span class="n">${i + 1}</span><span>${x[0]}</span></div><div class="skp"><div class="ski">${x[1]}</div></div></div>`).join('')}</div>
+      <div class="skf"><div class="sky">${I('vol')} <span><b>Class echo:</b> ${esc(c.echo)}</span></div><button class="go" data-act="cardgo"><span>Start the round</span><small>${SET.beeps3 ? '3 beeps, then problem 1' : 'Problem 1 comes next'}</small></button></div></div></div>`;
+    root.querySelectorAll('.ski').forEach(e => { const b = e.parentNode, z = Math.min((b.clientWidth - 12) / e.offsetWidth, (b.clientHeight - 8) / e.offsetHeight, 2.1 * Math.max(1, innerHeight / 768)); e.style.zoom = z; });
+    const q = root.querySelector('.skh'); for (let fs = parseFloat(getComputedStyle(q).fontSize); q.scrollWidth > q.clientWidth && fs > 22; ) q.style.fontSize = (fs -= 2) + 'px';
+    keyFn = e => { if (e.key === 'Escape') return stopToPanel(); if (e.key === 'Enter' || e.key === ' ') cardGo(); };
   }
   // idea 1a: TODAY'S STRATEGY card before a class round (setting "Strategy card before the round")
   function stratCard() {
+    if (G.cd) return stepCard();
     const S = ST[G.st.k], e = G.st.e; G.ttl = 'Strategy: ' + S.name; G.card = 1;
     root.innerHTML = top(subOf()) + `<div class="stage"><div class="pc"><div class="scard"><div class="kick">Today’s strategy</div><div class="snm">${esc(S.name)}</div>
       <div class="srow"><span class="sq">${e.q}</span>${e.pic || ''}<span class="sq">${e.w}</span></div><div class="sln">${esc(S.line)}</div>
@@ -1581,8 +1612,8 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     G.end = true; cancelAnimationFrame(G.raf); SND.done();
     // idea 4: Class echo at the end of a class round: the strategy, one fact (a missed one first) and its partner fact
     if (G.who === 'class' && SET.echoEnd) { const st = G.st, ok = x => sayOf(x).replace(/<[^>]+>/g, '').split(' ').length <= 10, miss = G.list.find((x, i) => (G.marks[i] === 'w' || G.marks[i] === 't') && ok(x)),
-        f = miss || (st && (G.list.find(x => stratOf(x) === st.k && x !== st.f && ok(x)) || st.f)) || G.list.find(ok) || G.list[0];
-      G.echo = { k: 0, why: miss ? 'a fact we missed' : 'say it back', lines: [st && esc(ST[st.k].echo), sayOf(f), partner(f)].filter(Boolean) }; }
+        f = miss || (G.cd && G.list.find(x => x.s === G.cd.id && ok(x))) || (st && (G.list.find(x => stratOf(x) === st.k && x !== st.f && ok(x)) || st.f)) || G.list.find(ok) || G.list[0];
+      G.echo = { k: 0, why: miss ? 'a fact we missed' : 'say it back', lines: [G.cd ? esc(G.cd.echo.replace(' / ', ' ')) : st && esc(ST[st.k].echo), sayOf(f), partner(f)].filter(Boolean) }; }
     endView();
   }
   const endView = () => { if (G.mode === 'paper') boxes(SET.end === 'all'); else result(); if (G.echo) echoView(); };

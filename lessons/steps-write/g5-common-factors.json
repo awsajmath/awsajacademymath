@@ -180,6 +180,7 @@
   }
  },
  "wedo-1": {
+  "boxes": ["1", "2", "4"],
   "goal": "We find: the common factors of 12 and 20.",
   "steps": [
    "Find the pairs of 12: 1 × 12, 2 × 6, 3 × 4.",
@@ -198,6 +199,7 @@
   "answer": "The common factors of 12 and 20 are 1, 2 and 4."
  },
  "wedo-2": {
+  "boxes": ["5", "7", "5"],
   "goal": "We find: how many party bags Ahmed can make.",
   "steps": [
    "The number of bags must divide 35 and 25.",

@@ -32,6 +32,7 @@
   "answer": "367 rounds to 370."
  },
  "exit-0": {
+  "boxes": ["2", "right"],
   "goal": "We find: how A moves to B.",
   "steps": [
    "Start at A. Go right until you reach B.",
@@ -48,6 +49,7 @@
   "keep": [[{"k": "grid", "x": [0, 6], "y": [0, 3], "pts": [[1, 1, "A", "r"], [3, 1, "B", "b"]], "arrows": [], "h": 190}], [{"k": "grid", "x": [0, 6], "y": [0, 3], "pts": [[1, 1, "A", "r"], [3, 1, "B", "b"]], "arrows": [[1, 1, 2, 1, ""], [2, 1, 3, 1, ""]], "h": 190}, {"k": "gk", "p": [["t", "jumps right: 1, ?", "k", 30]], "h": 50}], [{"k": "grid", "x": [0, 6], "y": [0, 3], "pts": [[1, 1, "A", "r"], [3, 1, "B", "b"]], "arrows": [[1, 1, 2, 1, ""], [2, 1, 3, 1, ""]], "h": 190}, {"k": "gk", "p": [["t", "jumps right: 1, 2", "k", 30]], "h": 50}]]
  },
  "exit-1": {
+  "boxes": ["2", "right", "5", "up"],
   "goal": "We find: how X moves to Y.",
   "steps": [
    "Start at X. Count the squares right until you are right under Y.",
@@ -65,6 +67,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-0": {
+  "boxes": ["3", "right"],
   "goal": "We find: how A moves to B.",
   "steps": [
    "Start at A. Count the squares right until you reach B.",
@@ -81,6 +84,7 @@
   "keep": [0, {"k": "own", "marks": [["path", "M99.8,131.4 Q118.8,149.4 137.8,131.4 M129.0,133.3 L137.8,131.4 L135.5,140.1", "o"], ["t", 118.8, 160.4, "1", "k", 30], ["path", "M143.8,131.4 Q162.8,149.4 181.8,131.4 M173.0,133.3 L181.8,131.4 L179.5,140.1", "o"], ["t", 162.8, 160.4, "2", "k", 30], ["path", "M187.8,131.4 Q206.8,149.4 225.8,131.4 M217.0,133.3 L225.8,131.4 L223.5,140.1", "o"], ["t", 206.8, 160.4, "3", "k", 30]]}, {"k": "own", "marks": [["path", "M99.8,131.4 Q118.8,149.4 137.8,131.4 M129.0,133.3 L137.8,131.4 L135.5,140.1", "o"], ["t", 118.8, 160.4, "1", "k", 30], ["path", "M143.8,131.4 Q162.8,149.4 181.8,131.4 M173.0,133.3 L181.8,131.4 L179.5,140.1", "o"], ["t", 162.8, 160.4, "2", "k", 30], ["path", "M187.8,131.4 Q206.8,149.4 225.8,131.4 M217.0,133.3 L225.8,131.4 L223.5,140.1", "o"], ["t", 206.8, 160.4, "3", "k", 30], ["t", 229.3, 378.2, "3 squares right", "b", 30]], "crop": [-4.0, -21.8, 466.7, 423.7]}]
  },
  "ido-1": {
+  "boxes": ["3", "left", "2", "down"],
   "goal": "We find: how B moves to C.",
   "steps": [
    "Start at B. Count the squares left until you are right above C.",
@@ -146,6 +150,7 @@
   "keep": [0, {"k": "own", "marks": [["path", "M99.8,219.4 Q118.8,237.4 137.8,219.4 M129.0,221.3 L137.8,219.4 L135.5,228.1", "o"], ["t", 118.8, 248.4, "1", "k", 30], ["path", "M143.8,219.4 Q162.8,237.4 181.8,219.4 M173.0,221.3 L181.8,219.4 L179.5,228.1", "o"], ["t", 162.8, 248.4, "2", "k", 30], ["path", "M187.8,219.4 Q206.8,237.4 225.8,219.4 M217.0,221.3 L225.8,219.4 L223.5,228.1", "o"], ["t", 206.8, 248.4, "3", "k", 30], ["path", "M231.8,219.4 Q250.8,237.4 269.8,219.4 M261.0,221.3 L269.8,219.4 L267.5,228.1", "o"], ["t", 250.8, 248.4, "4", "k", 30]]}, {"k": "own", "marks": [["path", "M99.8,219.4 Q118.8,237.4 137.8,219.4 M129.0,221.3 L137.8,219.4 L135.5,228.1", "o"], ["t", 118.8, 248.4, "1", "k", 30], ["path", "M143.8,219.4 Q162.8,237.4 181.8,219.4 M173.0,221.3 L181.8,219.4 L179.5,228.1", "o"], ["t", 162.8, 248.4, "2", "k", 30], ["path", "M187.8,219.4 Q206.8,237.4 225.8,219.4 M217.0,221.3 L225.8,219.4 L223.5,228.1", "o"], ["t", 206.8, 248.4, "3", "k", 30], ["path", "M231.8,219.4 Q250.8,237.4 269.8,219.4 M261.0,221.3 L269.8,219.4 L267.5,228.1", "o"], ["t", 250.8, 248.4, "4", "k", 30], ["t", 225.2, 373.0, "4 squares", "b", 30]], "crop": [0.0, -6.9, 450.4, 402.4]}]
  },
  "wedo-0": {
+  "boxes": ["4", "up"],
   "goal": "We find: how P moves to Q.",
   "steps": [
    "Start at P. Any squares right or left? No.",
@@ -161,6 +166,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-1": {
+  "boxes": ["3", "right", "3", "down"],
   "goal": "We find: how D moves to E.",
   "steps": [
    "Start at D. Count the squares right until you are right above E.",
@@ -178,6 +184,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
+  "boxes": ["4", "right"],
   "goal": "We find: how A moves to B.",
   "steps": [
    "Start at A. Count the squares right until you reach B.",
@@ -194,6 +201,7 @@
   "keep": [0, {"k": "own", "marks": [["path", "M143.8,175.4 Q162.8,193.4 181.8,175.4 M173.0,177.3 L181.8,175.4 L179.5,184.1", "o"], ["t", 162.8, 204.4, "1", "k", 30], ["path", "M187.8,175.4 Q206.8,193.4 225.8,175.4 M217.0,177.3 L225.8,175.4 L223.5,184.1", "o"], ["t", 206.8, 204.4, "2", "k", 30], ["path", "M231.8,175.4 Q250.8,193.4 269.8,175.4 M261.0,177.3 L269.8,175.4 L267.5,184.1", "o"], ["t", 250.8, 204.4, "3", "k", 30], ["path", "M275.8,175.4 Q294.8,193.4 313.8,175.4 M305.0,177.3 L313.8,175.4 L311.5,184.1", "o"], ["t", 294.8, 204.4, "4", "k", 30]]}, {"k": "own", "marks": [["path", "M143.8,175.4 Q162.8,193.4 181.8,175.4 M173.0,177.3 L181.8,175.4 L179.5,184.1", "o"], ["t", 162.8, 204.4, "1", "k", 30], ["path", "M187.8,175.4 Q206.8,193.4 225.8,175.4 M217.0,177.3 L225.8,175.4 L223.5,184.1", "o"], ["t", 206.8, 204.4, "2", "k", 30], ["path", "M231.8,175.4 Q250.8,193.4 269.8,175.4 M261.0,177.3 L269.8,175.4 L267.5,184.1", "o"], ["t", 250.8, 204.4, "3", "k", 30], ["path", "M275.8,175.4 Q294.8,193.4 313.8,175.4 M305.0,177.3 L313.8,175.4 L311.5,184.1", "o"], ["t", 294.8, 204.4, "4", "k", 30], ["t", 207.3, 378.2, "4 squares right", "b", 30]], "crop": [-4.0, -21.8, 422.7, 423.7]}]
  },
  "youdo-1": {
+  "boxes": ["3", "down"],
   "goal": "We find: how C moves to D.",
   "steps": [
    "Start at C. Any squares right or left? No.",
@@ -209,6 +217,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
+  "boxes": ["2", "right", "3", "up"],
   "goal": "We find: how E moves to F.",
   "steps": [
    "Start at E. Count the squares right until you are right under F.",
@@ -226,6 +235,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-3": {
+  "boxes": ["4", "left", "2", "down"],
   "goal": "We find: how G moves to H.",
   "steps": [
    "Start at G. Count the squares left until you are right above H.",
@@ -261,6 +271,7 @@
   "keep": [0, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["2", "5", "0"], ["1", "2", "5"], ["", "", "5"]], {"names": ["", "+", "="], "hl": 2}], ["eq", "0 + 5 = [5]", 34]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["2", "5", "0"], ["1", "2", "5"], ["", "7", "5"]], {"names": ["", "+", "="], "hl": 1}], ["eq", "5 + 2 = [7]", 34]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["2", "5", "0"], ["1", "2", "5"], ["?", "7", "5"]], {"names": ["", "+", "="], "hl": 0}], ["eq", "2 + 1 = [?]", 34]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["2", "5", "0"], ["1", "2", "5"], ["3", "7", "5"]], {"names": ["", "+", "="], "hl": []}], ["eq", "250 + 125 = [375]", 34]]}]
  },
  "ido-2": {
+  "boxes": ["4", "right", "2", "up"],
   "goal": "We find: how triangle A moves to triangle B.",
   "steps": [
    "Pick the ringed corner of triangle A. Find the same corner of triangle B.",
@@ -300,6 +311,7 @@
   }
  },
  "youdo-4": {
+  "boxes": ["4", "left", "3", "down"],
   "goal": "We find: how rectangle A moves to rectangle B.",
   "steps": [
    "Pick the top left corner of rectangle A. Find the same corner of rectangle B.",
@@ -462,6 +474,7 @@
   }
  },
  "youdo-7": {
+  "boxes": ["3", "right", "2", "up"],
   "goal": "We find: the translation and the new triangle.",
   "steps": [
    "M is at (2, 1). It goes to (5, 3).",

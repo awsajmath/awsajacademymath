@@ -28,7 +28,7 @@
     if (its.some(function (x) { return x.state === "g"; })) return [];
     return its.filter(function (x) { return !x.date || x.date <= td; });
   }
-  function stepName(step, ended) { return step === 0 && ended ? "Check my groups" : step === 5 ? "Give the unit and domain assessments" : STEPS[step]; }
+  function stepName(step, ended, iv) { return step === 0 && ended ? "Check my groups" : step === 5 ? (iv ? "Give the strand retest and the domain assessment" : "Give the unit and domain assessments") : STEPS[step]; }
   function info(g, v, A, s) {
     s = s || setup();
     var td = today(), left = v.seq.filter(function (x) { return !g.marks[x.key] && !x.pre; }).length;
@@ -41,9 +41,9 @@
     var step = ended ? 0 : (due && /unit|domain|strand2/.test(f1.kind)) || (!left && v.C) ? 5 : 4;
     var next = step === 0 ? "Next: where we are in the year, then the strand assessment"
       : step === 5 ? "Next: a new domain. Back to step 2."
-      : up ? "Next: " + up.name + " \u00b7 " + nice(up.date) : "Next: the unit and domain assessments";
+      : up ? "Next: " + up.name + " \u00b7 " + nice(up.date) : v.iv ? "Next: the strand retest and the domain assessment" : "Next: the unit and domain assessments";
     var todo = laterOf(g, A, s);
-    return { step: step, next: next, due: due, ended: ended, ckey: ckey, left: left, later: todo.length > 0, todo: todo, name: stepName(step, ended) };
+    return { step: step, next: next, due: due, ended: ended, ckey: ckey, left: left, later: todo.length > 0, todo: todo, name: stepName(step, ended, v.iv) };
   }
 
   function Dots(h, props) {

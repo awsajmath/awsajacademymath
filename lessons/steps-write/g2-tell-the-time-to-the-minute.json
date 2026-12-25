@@ -121,6 +121,7 @@
   "answer": "The time is 13 minutes to 12."
  },
  "wedo-2": {
+  "boxes": ["19", "19"],
   "goal": "We find: 41 minutes past 1 as minutes to 2.",
   "steps": [
    "1 hour is 60 minutes. The long hand is at 41 minutes.",

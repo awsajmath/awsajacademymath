@@ -377,7 +377,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "× and ÷ by 10, 100, 1,000; multiply 2-digit numbers"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -760,7 +761,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multiply by a 1-digit number"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1127,7 +1129,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multiply by 2-digit numbers; multiply and divide tens"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1488,7 +1491,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Times as many"
     },
     "w05": {
      "name": "Week 5 quiz",
@@ -1852,7 +1856,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Divide 2-digit and 3-digit numbers"
     },
     "w06": {
      "name": "Week 6 quiz",
@@ -2231,7 +2236,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Area model and short division"
     },
     "w07": {
      "name": "Week 7 quiz",
@@ -2618,7 +2624,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Divide with remainders; factors"
     },
     "w08": {
      "name": "Week 8 quiz",
@@ -3005,7 +3012,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Prime numbers; multiply and divide problems"
     }
    }
   }

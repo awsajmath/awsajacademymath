@@ -187,7 +187,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Numbers to 10,000,000"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -513,7 +514,8 @@
        },
        "multi": true
       }
-     ]
+     ],
+     "topic": "Read, write and place numbers to 10,000,000"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -862,7 +864,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multiply by 2-digit numbers"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1194,7 +1197,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Short division, and dividing by 2-digit numbers"
     },
     "w05": {
      "name": "Week 5 quiz",
@@ -1532,7 +1536,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Long division"
     },
     "w06": {
      "name": "Week 6 quiz",
@@ -1807,7 +1812,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Use known facts; compare digit values"
     },
     "w07": {
      "name": "Week 7 quiz",
@@ -2190,7 +2196,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Read, write and compare decimals to thousandths"
     },
     "w08": {
      "name": "Week 8 quiz",
@@ -2573,7 +2580,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Round, add and subtract decimals; powers of 10"
     },
     "w09": {
      "name": "Week 9 quiz",
@@ -2847,7 +2855,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add, subtract and multiply decimals"
     },
     "w10": {
      "name": "Week 10 quiz",
@@ -3064,7 +3073,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Divide by a decimal"
     },
     "w11": {
      "name": "Week 1 quiz",
@@ -3464,7 +3474,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add and subtract fractions and mixed numbers"
     },
     "w12": {
      "name": "Week 2 quiz",
@@ -3733,7 +3744,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multiply fractions by whole numbers; scaling"
     },
     "w13": {
      "name": "Week 3 quiz",
@@ -4114,7 +4126,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multiply fractions; area; divide a fraction"
     },
     "w14": {
      "name": "Week 4 quiz",
@@ -4481,7 +4494,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Fraction of an amount; fractions, decimals and division"
     },
     "w16": {
      "name": "Week 5 quiz",
@@ -4817,7 +4831,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Metric measures"
     },
     "w17": {
      "name": "Week 1 quiz",
@@ -5047,7 +5062,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Cubic centimeters"
     },
     "w18": {
      "name": "Week 2 quiz",
@@ -5334,7 +5350,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Convert customary units"
     },
     "w19": {
      "name": "Week 3 quiz",
@@ -5669,7 +5686,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Volume of prisms and joined solids"
     },
     "w20": {
      "name": "Week 4 quiz",
@@ -5894,7 +5912,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Fraction line plots"
     },
     "w21": {
      "name": "Week 5 quiz",
@@ -6126,7 +6145,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Read and plot coordinates"
     },
     "w23": {
      "name": "Week 1 quiz",
@@ -6491,7 +6511,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Coordinates in the first quadrant"
     },
     "w24": {
      "name": "Week 2 quiz",
@@ -6791,7 +6812,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Line graphs"
     },
     "w25": {
      "name": "Week 3 quiz",
@@ -7137,7 +7159,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Draw line graphs; order of operations; sort 2D shapes"
     },
     "w27": {
      "name": "Week 1 quiz",
@@ -7375,7 +7398,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "One-step function machines"
     },
     "w28": {
      "name": "Week 2 quiz",
@@ -7766,7 +7790,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Expressions, function machines and integers"
     },
     "w29": {
      "name": "Week 3 quiz",
@@ -8133,7 +8158,225 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Number patterns and ordered pairs; round integers"
+    },
+    "w32": {
+     "name": "Week 1 quiz",
+     "week": 32,
+     "unit_week": 1,
+     "block": "Enrichment lessons",
+     "subtitle": "Multiplication and division",
+     "paper": "quiz-g5-priority/w32.pdf",
+     "key": "quiz-g5-priority/w32-key.pdf",
+     "html": "quiz-g5-priority/w32.html",
+     "key_html": "quiz-g5-priority/w32-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g5-mental-calculations-and-estimation",
+       "id": "G5_Mental_calculations_and_estimation",
+       "title": "Mental calculations and estimation"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g5-priority W32",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-priority W32",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-priority W32",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-priority W32 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-g5-priority-w32-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "prompt": "Work out QR 10 − QR 6.99. Count on.",
+       "form_prompt": "Work out QR 10 − QR 6.99. Count on. QR 6.99 → QR 7 is (a) ___ QR 7 → QR 10 is (b) ___ QR 10 − QR 6.99 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.01; 3; 3.01",
+       "accept": [
+        "0.01; 3; 3.01",
+        "0.01, 3, 3.01"
+       ],
+       "paper_answer": "QR 0.01 + QR 3 = QR 3.01",
+       "answer_full": "QR 0.01 + QR 3 = QR 3.01",
+       "points": 1,
+       "help": "Work out QR 10 − QR 6.99. Count on. What is QR 6.99 → QR 7? What is QR 7 → QR 10?",
+       "read_aloud": "Work out QR 10 − QR 6.99. Count on. What is QR 6.99 → QR 7? What is QR 7 → QR 10?",
+       "model_boxes": false,
+       "answer_line": "QR 6.99 → QR 7 is ___ QR 7 → QR 10 is ___ QR 10 − QR 6.99 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_Mental_calculations_and_estimation",
+        "title": "Mental calculations and estimation",
+        "url": "/lessons/g5-mental-calculations-and-estimation/",
+        "slug": "g5-mental-calculations-and-estimation",
+        "week": "W32",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5.99": "6.99",
+        "6": "7",
+        "4.01": "3.01",
+        "4": "3"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-priority-w32-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 29,
+        "gap": 3,
+        "lesson": "G5_Round_any_integer"
+       },
+       "ccss": [
+        "4.NBT.A.3"
+       ],
+       "prompt": "Round 32,682.",
+       "form_prompt": "Round 32,682. To the nearest 1,000: (a) ___ To the nearest 10,000: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "33,000; 30,000",
+       "accept": [
+        "33,000; 30,000",
+        "33000; 30000",
+        "33,000, 30,000"
+       ],
+       "paper_answer": "30,000",
+       "answer_full": "33,000; 30,000",
+       "points": 1,
+       "help": "Round 32,682.",
+       "read_aloud": "Round 32,682.",
+       "model_boxes": false,
+       "answer_line": "To the nearest 1,000: ___ To the nearest 10,000: ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_Round_any_integer",
+        "title": "Round any integer",
+        "url": "/lessons/g5-round-any-integer/",
+        "slug": "g5-round-any-integer",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "34682": "32682",
+        "35000": "33000"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-priority-w32-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 28,
+        "gap": 4,
+        "lesson": "G5_Evaluate_expressions_with_brackets"
+       },
+       "ccss": [
+        "5.OA.A.1"
+       ],
+       "prompt": "Three layers. Work from the inside out.",
+       "form_prompt": "Find {50 − [4 × (2 + 3)]} ÷ 3. Work from the inside out. ( ) = (a) ___ [ ] = (b) ___ { } = (c) ___ Answer = (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 20; 30; 10",
+       "accept": [
+        "5; 20; 30; 10",
+        "5;20;30;10",
+        "5, 20, 30, 10"
+       ],
+       "paper_answer": "( ) = 5; [ ] = 20; { } = 30; Answer 10",
+       "answer_full": "( ) = 5; [ ] = 20; { } = 30; Answer 10",
+       "points": 1,
+       "help": "Three layers. Work from the inside out.",
+       "read_aloud": "Three layers. Work from the inside out.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-priority/w32.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G5_Evaluate_expressions_with_brackets",
+        "title": "Evaluate expressions with parentheses, brackets and braces",
+        "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
+        "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+        "week": "W28",
+        "problem": "You Do 5",
+        "helper": "LAD"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Mental math and estimation"
     },
     "w34": {
      "name": "Week 1 quiz",
@@ -8351,7 +8594,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add and subtract decimals within 1"
     },
     "w35": {
      "name": "Week 2 quiz",
@@ -8569,7 +8813,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Decimals that make 1"
     },
     "w36": {
      "name": "Week 3 quiz",
@@ -8838,7 +9083,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add and subtract decimals across 1"
     },
     "w37": {
      "name": "Week 4 quiz",
@@ -9104,7 +9350,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Subtract decimals; quick ways to add and subtract"
     },
     "w38": {
      "name": "Week 5 quiz",
@@ -9333,7 +9580,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Decimal patterns"
     }
    }
   }

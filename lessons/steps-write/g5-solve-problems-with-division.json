@@ -163,6 +163,7 @@
   "keep": [{"k": "gk", "p": [["pw", "868", ["800", "68"]]]}, [{"k": "grp", "n": 4, "each": 2, "as": "txt", "t": "100"}, {"k": "eq", "rows": ["800 ÷ 4 = 200"], "size": 36}], [{"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "10"}, {"k": "eq", "rows": ["68 = 40 + 28", "40 ÷ 4 = 10"], "size": 32}], [{"k": "grp", "n": 4, "each": 7, "as": "dot"}, {"k": "eq", "rows": ["28 ÷ 4 = 7"], "size": 36}], [{"k": "gk", "p": [["pw", "868", ["800", "68"]]]}, {"k": "gk", "p": [["eq", "800 ÷ 4 = 200", 30], ["eq", "68 ÷ 4 = 17", 30], ["eq", "868 ÷ 4 = 200 + 17 = {b:217}", 30]]}]]
  },
  "youdo-5": {
+  "boxes": ["42", "3", "42"],
   "goal": "We find: how many boxes 255 eggs can fill.",
   "steps": [
    "Write 255 under the bar and 6 in front.",
@@ -247,6 +248,7 @@
   "answer": "5,000 − 1,236 = 3,764."
  },
  "exit-1": {
+  "boxes": ["32", "32"],
   "goal": "We find: how many buses are needed.",
   "steps": [
    "Find how many 24s are in 768.",
@@ -309,6 +311,7 @@
   "fill": ["120", "120"]
  },
  "ido-2": {
+  "boxes": ["3", "10", "4"],
   "goal": "We find: how many buses are needed.",
   "steps": [
    "3 × 40 = 120. 3 buses are full.",
@@ -438,6 +441,7 @@
   }
  },
  "youdo-6": {
+  "boxes": ["120", "120", "600"],
   "goal": "We find: the cost of 5 footballs.",
   "steps": [
    "8 footballs cost QR 960.",
@@ -470,6 +474,7 @@
   "fill": ["600"]
  },
  "youdo-7": {
+  "boxes": ["528", "528", "4", "23"],
   "goal": "We find: why 22 buses are not enough.",
   "steps": [
    "22 × 24 = 528. 22 buses take 528 people.",

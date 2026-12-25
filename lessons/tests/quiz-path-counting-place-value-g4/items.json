@@ -390,7 +390,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Numbers to 100,000"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -763,7 +764,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Read, write and break apart numbers to 1,000,000"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1143,7 +1145,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "10 times and one tenth; powers of 10"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1498,7 +1501,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Number lines and comparing to 1,000,000"
     },
     "w05": {
      "name": "Week 5 quiz",
@@ -1979,7 +1983,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Round to 1,000,000; multiply and divide tens"
     }
    }
   }

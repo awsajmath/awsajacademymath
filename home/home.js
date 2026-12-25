@@ -11,6 +11,7 @@
     [new RegExp('/lessons/guide3/' + G + '\\.json$'), function () { return 'guide3'; }],
     [new RegExp('/lessons/player/res/' + G + '\\.json$'), function () { return 'res'; }],
     [new RegExp('/lessons/player/paper_matches/' + G + '\\.json$'), function () { return 'paper_matches'; }],
+    [new RegExp('/lessons/steps-write/' + G + '\\.json$'), function () { return 'steps-write'; }],
     // assessments (lessons/_kit/publish.py bundle_files): the help of a folder's questions; a weekly quiz folder's question list and pages
     [new RegExp('/lessons/tests/help/([^/]+)\\.json$'), function () { return 'help'; }, 'help-'],
     [new RegExp('/lessons/tests/(quiz-[^/]+)/(items\\.json|(?!.*-key\\.html)[^/]+\\.html)$'), function (m) { return m[2]; }]
@@ -685,7 +686,7 @@
       B.rows.forEach(function (r) {
         if (r.wk !== w.wk) return;
         var st = r.st, cl = typeof customLesson === "function" ? customLesson(st.g || c.grade, st.n, u.kind ? (st.b == null ? undefined : st.b) : b, st.s, st.wk) : null;
-        var bits = []; if (r.id) bits.push("Unit: " + ((UN[r.id] || {}).name || r.id)); (st.c || []).forEach(function (x) { bits.push(x); }); if (st.rv) bits.push("Review"); if (u.n) bits.push(u.n);
+        var bits = []; if (r.id) bits.push("Unit: " + ((UN[r.id] || {}).name || r.id)); if (st.rv && r.why !== "New lesson") bits.push("Review"); if (u.n) bits.push(u.n);
         out.push({ st: st, d: typeof maStepDay === "function" ? maStepDay(c.grade, c.pace, w.wk, st.si, weekInfo(w.wk).days) : -1, kind: "grade", wk: w.wk, grade: c.grade, title: st.n, sub: bits, unitName: r.id ? (UN[r.id] || {}).name || "" : "", path: cl ? cl.path : "", sheet: cl ? cl.sheet : "", extra: cl ? cl.extra : "", why: r.other ? r.why : st.rv ? "Review" : "", other: !!r.other, unit: r.id || "", block: b });
       });
     });
@@ -701,7 +702,7 @@
     var wks = weeks(), n = Math.max(1, wks.indexOf(w.wk) - Math.max(0, wks.indexOf(c.iv.start || w.wk)) + 1);
     var list = steps.slice((n - 1) * RUNG_PER_WEEK, n * RUNG_PER_WEEK).map(function (st) {
       var L = (st.lessons || []).map(function (id) { return ix[id]; }).filter(Boolean)[0] || {};
-      return { wk: w.wk, kind: "intervention", grade: c.iv.rung, title: st.title, sub: [st.unit_name ? "Unit: " + st.unit_name : "", st.ccss || ""].filter(Boolean), path: L.path || "", sheet: L.sheet || "", extra: L.extra || "", step: st.step };
+      return { wk: w.wk, kind: "intervention", grade: c.iv.rung, title: st.title, sub: [st.unit_name ? "Unit: " + st.unit_name : ""].filter(Boolean), path: L.path || "", sheet: L.sheet || "", extra: L.extra || "", step: st.step };
     });
     return { n: n, of: Math.ceil(steps.length / RUNG_PER_WEEK), list: list, strand: S.name, rung: gradeOf(R.grade).name };
   }
@@ -799,7 +800,7 @@
             var pr = (e.links[0] || {}).href, D = dayOf(e.wk, e.day), on = givenBy(e.key).length;
             // the weekly quiz sits with the lessons (v4): a chip like a lesson chip, marked by the black circled Q, never by colour alone
             return h("div", { key: "q" + k, className: "hm-chipw hm-qchip", "data-week-quiz": e.key },
-              pr ? h("a", { className: "hm-chip", href: pr, target: "_blank", rel: "noreferrer", title: e.name + " (" + e.type + ")" }, h(QBadge), props.id === "intervention" ? "Review day · " : "", h("b", null, "Weekly quiz"), " · " + D.label, on ? " ✓" : "")
+              pr ? h("a", { className: "hm-chip", href: pr, target: "_blank", rel: "noreferrer", title: e.name + " (" + e.type + ")" }, h(QBadge), props.id === "intervention" ? "Review day · " : "", h("b", null, "Weekly quiz"), (e.topic ? ": " + e.topic : "") + " · " + D.label, on ? " ✓" : "")
                 : h("span", { className: "hm-chip" }, h(QBadge), h("b", null, "Weekly quiz"), " · " + D.label + " · not built yet"));
           }))) : null,
         props.after || null));
@@ -1072,7 +1073,7 @@
       });
       if (inc.quiz && A.weeklyQuiz) Object.keys(byWk).sort().forEach(function (wk) {
         var q = A.weeklyQuiz(W, c.grade, pace, parseInt(wk.slice(1), 10));
-        add({ wk: wk, day: weekInfo(wk).days - 1, path: "grade", kind: "quiz", type: "Weekly quiz · " + pace, name: "Week " + parseInt(wk.slice(1), 10) + " quiz", order: 3, key: "wq:" + c.grade + ":" + wk,
+        add({ wk: wk, day: weekInfo(wk).days - 1, path: "grade", kind: "quiz", type: "Weekly quiz · " + pace, name: "Week " + parseInt(wk.slice(1), 10) + " quiz" + (q && q.topic ? ": " + q.topic : ""), topic: q ? q.topic : "", order: 3, key: "wq:" + c.grade + ":" + wk,
           ccss: q ? q.ccss : [], links: q ? lk("Print", q.paper, "Key", q.key) : [] });
       });
     }
@@ -1084,7 +1085,12 @@
       var wEnd = wks[Math.min(wks.length - 1, i0 + nW - 1)], wB = wks[Math.min(wks.length - 1, i0 + nW)];
       if (inc.strand) { var sf2 = A.pick(A.strandTest(T, S.id));
         add({ wk: wks[i0], day: 0, path: "intervention", kind: "placement", type: "Strand assessment · once per strand · Form A or Form B", name: S.name + " (where each student starts)", order: 0, key: "strand:" + S.id,
-          links: [{ label: "Form A", href: sf2.A }, { label: "Form B", href: sf2.B }, { label: "Key A", href: sf2.AKey }, { label: "Key B", href: sf2.BKey }] }); }
+          links: [{ label: "Form A", href: sf2.A }, { label: "Form B", href: sf2.B }, { label: "Key A", href: sf2.AKey }, { label: "Key B", href: sf2.BKey }] });
+        // Tim, 25 Dec ("Both tests"): the strand retest (Form B), on the school day before the grade's domain assessment that ends this work
+        var ex2 = out.filter(function (e) { return e.kind === "exam" && e.wk >= wks[i0]; }).sort(function (a, b) { return a.wk < b.wk ? -1 : a.wk > b.wk ? 1 : a.day - b.day; })[0];
+        if (ex2) { var w2 = ex2.wk, d2 = ex2.day - 1; if (d2 < 0) { var j2 = wks.indexOf(w2) - 1; while (j2 >= 0 && !(weekInfo(wks[j2]).days > 0)) j2--; if (j2 >= 0) { w2 = wks[j2]; d2 = weekInfo(w2).days - 1; } else d2 = 0; }
+          add({ wk: w2, day: d2, path: "intervention", kind: "placement", type: "Strand retest · Form B · the school day before the domain assessment", name: S.name + " (growth)", order: 4.8, key: "strand2:" + S.id + ":" + ex2.key,
+            links: [{ label: "Form B", href: sf2.B }, { label: "Key B", href: sf2.BKey }] }); } }
       if (inc.intervention) {
         var parts = A.stepChecks ? A.stepChecks(T, S.id, R.grade) : [];
         if (!parts.length) parts = [{ slug: S.id, name: S.name }];
@@ -1097,7 +1103,7 @@
       }
       if (inc.quiz && A.pathQuizzes) A.pathQuizzes(W, S.id, R.grade).forEach(function (q) {
         var wk = wks[i0 + Math.min(nW - 1, Math.floor((q.week * WQ_LESSONS - 1) / RUNG_PER_WEEK))]; if (!wk) return;
-        add({ wk: wk, day: weekInfo(wk).days - 1, path: "intervention", kind: "quiz", type: "Weekly quiz · Pathway · review day", name: gn + ", week " + q.week + " quiz", order: 3, key: "quiz:" + S.id + ":" + R.grade + ":" + q.week,
+        add({ wk: wk, day: weekInfo(wk).days - 1, path: "intervention", kind: "quiz", type: "Weekly quiz · Pathway · review day", name: gn + ", week " + q.week + " quiz" + (q.topic ? ": " + q.topic : ""), topic: q.topic, order: 3, key: "quiz:" + S.id + ":" + R.grade + ":" + q.week,
           ccss: q.ccss, links: lk("Print", q.paper, "Key", q.key) });
       });
     }
@@ -1373,16 +1379,16 @@
       "When a unit ends, this step comes back as \u201cCheck my groups\u201d: a quick look that each group is still on the right pathway."],
     ["The site follows the school calendar: 38 school weeks, one domain at a time. This step shows the week, the domain you are in, its domain assessment day and the domain that comes next.",
       "Schedule by: the grade level pathway is highly recommended when any students are on it, because every strand is assessed at each transition."],
-    ["Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. The rest are suggested. Give the strand assessment to the whole class. How to read the results: stop at the grade where a student gets 0 or 1 right: that is a starting place. 0 or 1 right is a guide, not a rule: use your judgement.",
+    ["Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. Intervention groups also take the strand retest (Form B) at the end of the domain. The rest are suggested. Give the strand assessment to the whole class. How to read the results: 0 or 1 right is a missed grade. Stop after 2 missed grades in a row, and start at the first of the two. This is a guide, not a rule: use your judgement.",
       "It helps to give it before you make groups, so the groups come from what you see. You can give it later and come back to this step."],
     ["Look for natural groupings: students whose starting places sit close together. Balance scores with how your students work together.",
       "It is recommended to form 1 to 3 groups. Whole-group learning is generally best when possible: it gives the most direct teaching time.",
       "The Intervention pathway is for students who are more than 2 years behind AND cannot access the grade level curriculum. Students who are low but can access it generally stay on grade level.",
       "This is guidance, not a rule. You can change the number of groups and their pathways at any time."],
     ["Teach each group's lessons day by day. My Teaching shows each group's week; mark lessons Taught or Skip there and the site keeps your place.",
-      "Intervention groups: teach the strand's lessons in order until the grade level group finishes its domain, then retake the strand assessment. If every group is on the Intervention pathway, teach until the pathway's schedule for that strand ends.",
+      "Intervention groups: teach the strand's lessons in order until the grade level group finishes its domain, then give the strand retest (Form B) and the domain assessment: both are required. If every group is on the Intervention pathway, teach until the pathway's schedule for that strand ends.",
       "When a group falls behind, My Teaching suggests ways to catch up."],
-    ["Give the unit assessments and, on the domain's last school day, the domain assessment. Mark each one given in My Teaching.",
+    ["Give the unit assessments and, on the domain's last school day, the domain assessment. Intervention groups take the strand retest (Form B) the school day before. Mark each one given in My Teaching.",
       "Then a new domain starts: the path loops back to step 2. Where are we in the year, give the next strand assessment, check your groups."]];
 
   // ---------- one group, as Home shows it: its block, today's lesson, the upcoming assessment and its step on Your path
@@ -1482,7 +1488,7 @@
           q ? h(React.Fragment, null, h("b", { className: "hm2-at", "data-hm2-lesson": 1 }, q.x.title),
               // re-audit 20 Dec (R01): the same numbers as My Teaching, the grade page and the lesson player (home/when.js)
               t.placeOf && window.AwsajWhen ? h("small", { className: "hm2-lline", "data-hm2-lline": 1 }, AwsajWhen.lessonLine(t.placeOf(v, q, I.qday), { noWeek: true, cap: true, inDomain: !v.iv })) : null,
-              h("div", { className: "hm2-abtns" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open"]) : null))
+              h("div", { className: "hm2-abtns" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open", "group"]) : null))
             : h("small", null, v.C ? "No lesson left this week." : "This group's pathway is not set yet.")),
       h("div", { className: "hm2-asec up", "data-hm2-up": 1 },
         h("p", { className: "mono hm2-ak" }, "Upcoming assessment"),
@@ -1643,12 +1649,12 @@
       return h("button", { key: it[0], type: "button", "aria-pressed": props.value === it[0], "data-hm2-seg": it[0], onClick: function () { props.onChange(it[0]); } }, it[1]); }));
   }
   // S05 A (23 Dec): "How to read the results" in 3 small steps (no second "rule": the RULE chip is about when to give it),
-  // and Tim's note: 0 or 1 right is a guide for the teacher's judgement, not a rule
-  var JUDGE = "0 or 1 right is a guide, not a rule. A student can get 0 or 1 right on one grade and then 2 or 3 on the next. Use your judgement: can they access grade level work? Think about class dynamics and resources too.";
+  // and Tim's note: the stop rule is a guide for the teacher's judgement, not a rule
+  var JUDGE = "The stop rule is a guide, not a rule. A student can miss one grade and then pass the next, so always try the next grade. Use your judgement: can they access grade level work? Think about class dynamics and resources too.";
   function ReadResults() {
     return h("div", { className: "hm2-read", "data-hm2-read": 1 }, h("b", { className: "hm2-readh" }, "How to read the results"),
       h("ol", { className: "hm2-read3" }, [["Give it", "Whole class, on Paper or On the board."], ["Mark it", "Use the Key. Count right answers per grade."],
-        ["Stop at 0 or 1 right", "Stop at the grade where they get 0 or 1 right: that is a starting place."]].map(function (x, k) {
+        ["Stop after 2 missed grades in a row", "Missed = 0 or 1 right. Start at the first of the two."]].map(function (x, k) {
           return h("li", { key: k, className: k === 2 ? "stop" : null }, h("span", { className: "hm2-readn" }, h("i", null, k + 1), h("b", null, x[0])), h("small", null, x[1])); })));
   }
   function Guide10c() {
@@ -1691,7 +1697,7 @@
     var bb = [
       [h("span", { className: "mono" }, "Saved on this device"), h("div", { className: "hm2-big" }, h("b", null, "0"), h("em", { className: "serif" }, "student names.")), h("p", null, "Only your name and the names you give your groups.")],
       [h("span", { className: "mono" }, G ? gradeLabel(G) + " \u00b7 today " + niceD(w.today) : "The school year"), h("div", { className: "hm2-big" }, h("b", null, wN), h("em", { className: "serif" }, "of " + nW + " weeks.")), h("p", null, "Week " + wN + (typeof maWkDate === "function" ? " \u00b7 " + maWkDate(w.wk).replace(/ \u00b7 Q\d$/, "") : "") + ". From the school calendar.")],
-      [h("span", { className: "mono" }, "How to read the results"), h("div", { className: "hm2-big" }, h("b", null, "0"), h("em", { className: "serif" }, "or"), h("b", null, "1"), h("em", { className: "serif" }, "right? Stop there.")), h("p", null, "That grade is the starting place. Give it before you make groups.")],
+      [h("span", { className: "mono" }, "How to read the results"), h("div", { className: "hm2-big" }, h("b", null, "2"), h("em", { className: "serif" }, "missed grades in a row? Stop.")), h("p", null, "Missed = 0 or 1 right. Start at the first of the two. Give it before you make groups.")],
       [h("span", { className: "mono" }, "The guide"), h("div", { className: "hm2-big" }, h("b", null, "1"), h("em", { className: "serif" }, "to"), h("b", null, "3"), h("em", { className: "serif" }, "groups.")), h("p", null, "Recommended. You can change the number of groups and their pathways at any time.")]][step];
     var titles = [["Who you are", "your name and grades."], ["Where we are", "in the year."], ["Give the assessment", "before you make groups."], ["Make 1 to 3 groups", "from what you see in your class."]][step];
     var subs = [who, "Week " + wN + " of " + nW, ss.a === "given" ? "Given" : ss.a === "later" ? "Later \u00b7 To do" : "", ""];
@@ -1737,7 +1743,7 @@
             window.AwsajWhen ? AwsajWhen.Rule(h) : null,
             h(ReadResults, null),
             h("div", { className: "hm2-ex", "aria-label": "Example" }, h("span", { className: "mono" }, "Example"),
-              [["K", "Go on", 1], ["1", "Go on", 1], ["2", "Stop \u00b7 0 or 1 right", 2], ["3", "Not given", 0], ["4", "", 0], ["5", "", 0]].map(function (x, k) {
+              [["K", "Go on", 1], ["1", "Go on", 1], ["2", "Missed \u00b7 start here", 2], ["3", "Missed \u00b7 stop", 2], ["4", "Not given", 0], ["5", "", 0]].map(function (x, k) {
                 var g = gradeOf(GRADE_IDS[k + 1]);
                 return h("span", { key: k, className: "hm2-exg s" + x[2] }, h("i", { style: { background: g.color, color: g.tone } }, x[0]), h("small", null, x[2] === 1 ? "\u2713 " + x[1] : x[1])); }),
               h("span", { className: "hm2-exr" }, h("small", null, "Starting place:"), h("b", null, "Grade 2"))),

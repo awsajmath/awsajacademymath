@@ -61,14 +61,14 @@
     const g = normG(grade);
     return ((W && W.quizzes) || []).filter(x => x.kind === 'pathway' && x.strand === strand && normG(x.grade) === g).sort((a, b) => a.week - b.week).map(quizOut);
   }
-  const quizOut = q => ({ week: +q.week, title: q.title || 'Week ' + q.week + ' quiz', sub: q.subtitle || '', paper: sRel((q.files || {}).paper), key: sRel((q.files || {}).key || keyOfPdf((q.files || {}).paper)),
-    ccss: (q.ccss || []).filter((c, i, a) => a.findIndex(y => y.toUpperCase() === c.toUpperCase()) === i), lessons: q.lessons || [], questions: q.questions || 0 });
+  const quizOut = q => ({ week: +q.week, title: q.title || 'Week ' + q.week + ' quiz', sub: q.subtitle || '', topic: q.topic || '', paper: sRel((q.files || {}).paper), key: sRel((q.files || {}).key || keyOfPdf((q.files || {}).paper)),
+    ccss: (q.ccss || []).filter((c, i, a) => a.findIndex(y => y.toUpperCase() === c.toUpperCase()) === i), lessons: q.lessons || [], questions: q.questions || 0, review: q.review || 0 });
   // the CCSS domain exam of one grade and domain (CC, OA, NBT, NF, MD, G), or null
   function domainExam(D, grade, dom) {
     const g = normG(grade), e = ((D && D.exams) || []).find(x => normG(x.grade) === g && String(x.domain).toUpperCase() === String(dom || '').toUpperCase());
     if (!e) return null;
     const f = e.files || {};
-    return { name: e.name, slug: e.slug, pre: sRel(f.pre), preKey: sRel(f.pre_key), post: sRel(f.post), postKey: sRel(f.post_key), ccss: e.standards_covered || e.standards_taught || [], minutes: e.minutes || 0, preWeek: e.pre_week, postWeek: e.post_week };
+    return { name: e.name, slug: e.slug, pre: sRel(f.pre), preKey: sRel(f.pre_key), post: sRel(f.post), postKey: sRel(f.post_key), ccss: e.standards_covered || e.standards_taught || [], minutes: e.minutes || 0, items: e.items || 0, preWeek: e.pre_week, postWeek: e.post_week };
   }
   // the placement check of a strand: {A, AKey, B, BKey}
   const placement = (T, slug) => pick(strandTest(T, slug));
@@ -116,6 +116,12 @@
 
   // the Strand Map unit ids of one strand and grade
   function unitIds(T, slug, grade) { return (((T.strand_tests || {}).units || {})[slug] || {})[grade] || []; }
+
+  // what a unit's assessment asks on one pacing: {n: questions on the unit, lessons: how many lessons they come from, early: questions on earlier grades (Before only)}, or null
+  function unitAbout(T, id, pacing, k) {
+    const e = ((T.unit_tests || {}).units || []).find(u => u.unit === id), v = e && e.versions && e.versions[String(pacing || '').toLowerCase()], f = v && (v.files || {})[k];
+    return f ? { n: f.items || 0, lessons: (v.lessons || []).length, early: k === 'pre' ? (e.part1 || {}).items || 0 : 0 } : null;
+  }
 
   // a unit's lesson tests: [{version, label, links}] (every version, or only `only`)
   function unitTests(T, id, only) {
@@ -167,7 +173,8 @@
     grade: ['Start of each strand\'s first unit in a domain: the strand assessment (Form A or Form B). The unit pre-assessment on the unit\'s first day (day 2 when the strand assessment is on day 1), in the version that matches the pacing (Standard, Priority or Essential).',
             'End of each week: the weekly quiz. Last day of the unit: the unit post-assessment. End of the domain: the domain assessment, Version A for everyone and Version B to retake.'],
     intervention: ['Once per strand, at the start: the strand assessment (Form A or Form B). It shows the grade where each student starts.',
-                   'Each grade: the step check Before on the first day, a weekly quiz on each review day, After A on the last day, and After B only for students who missed After A.']
+                   'Each grade: the step check Before on the first day, a weekly quiz on each review day, After A on the last day, and After B only for students who missed After A.',
+                   'End of the domain, both required: the strand retest (Form B), then the grade level domain assessment.']
   };
 
   /* ---------- one look for every assessment on the site (Tim, 30 Nov: layout E with F's checklist) ----------
@@ -298,7 +305,7 @@
   /* ---------- one name per assessment (Tim, 19 Dec, mockup 05 B): a coloured chip with a black hover tip (gold title),
      and one "Assessment names" key card. Teacher words: "Strand assessment", never "strand test" or "placement test". */
   const NAMES = {
-    strand: ['Strand assessment', 'STRAND ASSESSMENT', "First day of a strand's first unit. Form A or Form B.", 'Use the score to place each student on the right step.'],
+    strand: ['Strand assessment', 'STRAND ASSESSMENT', "First day of a strand's first unit. Form A or Form B.", 'Use the score to place each student on the right step. Intervention groups take Form B again at the end of the domain.'],
     unit: ['Unit pre/post', 'UNIT PRE/POST', "Pre on the unit's first day, post on its last day.", 'Reteach the gaps, then see the growth.'],
     quiz: ['Weekly quiz', 'WEEKLY QUIZ', 'End of each week, 4 questions.', 'Catch gaps early.'],
     domain: ['Domain assessment', 'DOMAIN ASSESSMENT', 'End of the domain. Version A for everyone, Version B to retake.', 'See what each student kept from the domain.'],
@@ -352,5 +359,5 @@
   });
 
   window.AwsajAssess = { load, weeklyQuiz, pathQuizzes, domainExam, placement, stepChecks, ccssOf, strandTest, unitIds, unitTests, rungTests, siteUnits, links, gname, WHEN,
-    pick, url, strip, NAMES, chip, namesKey, block3, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
+    pick, url, strip, unitAbout, NAMES, chip, namesKey, block3, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
 })();

@@ -443,6 +443,7 @@
   "fill": ["6", "5", "6", "5"]
  },
  "youdo-5": {
+  "boxes": ["C", "A", "B"],
   "goal": "We find: the letter for each card.",
   "steps": [
    "A has 2 circle faces.",
@@ -542,6 +543,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["6", "2"],
   "goal": "We find: how many faces each shape has.",
   "steps": [
    "A face is flat.",

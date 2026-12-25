@@ -267,6 +267,7 @@
   "answer": "3 + 0.4 + 0.06 = 3.46."
  },
  "youdo-4": {
+  "boxes": ["4", "6", "2", "462"],
   "goal": "We find: 7.462 in expanded form with fractions, then in words.",
   "steps": [
    "Write 7.462 in a place value chart.",

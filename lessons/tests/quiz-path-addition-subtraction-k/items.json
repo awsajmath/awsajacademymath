@@ -397,7 +397,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Part-whole; number sentences; number bonds to 10"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -756,7 +757,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Number bonds to 10; addition"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1129,7 +1131,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Addition problems; find a part"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1500,7 +1503,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Take away; doubles; count on"
     },
     "w05": {
      "name": "Week 5 quiz",
@@ -1835,7 +1839,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Count back; add or subtract 1 or 2"
     }
    }
   }

@@ -1,7 +1,7 @@
 {
-"00bd59cb569d": {
+"25e4f5cf26f9": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Convert between analogue and digital times</small></div><b class=\"badge pb\">3</b><div class=\"prompt\">Find the time 40 minutes after 4:35 p.m.</div><div class=\"pvis\"><svg data-wide=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 744 202\" width=\"744\" height=\"202\"><line x1=\"52\" y1=\"120\" x2=\"692\" y2=\"120\" stroke=\"#222\" stroke-width=\"3\"></line><line x1=\"72.0\" y1=\"106\" x2=\"72.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"72.0\" y=\"165.6\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4:35</text><line x1=\"450.0\" y1=\"106\" x2=\"450.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"450.0\" y=\"165.6\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5:00</text><line x1=\"672.0\" y1=\"106\" x2=\"672.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"672.0\" y=\"165.6\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">?</text><path d=\"M72.0,114 Q261.0,2.0 446.0,112\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"></path><polygon points=\"450.0,114 436.0,106 441.0,98\" fill=\"#2f6fd1\" data-cell=\"0\"></polygon><text x=\"261.0\" y=\"44.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">+25 min</text><path d=\"M450.0,114 Q561.0,2.0 668.0,112\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"></path><polygon points=\"672.0,114 658.0,106 663.0,98\" fill=\"#2f6fd1\" data-cell=\"0\"></polygon><text x=\"561.0\" y=\"44.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">+15 min</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"5:15\"><span class=\"jd\"><span class=\"kd ans\">5:15</span></span></span> p.m.</div><div class=\"answer\" hidden=\"\">Answer: 5:15 p.m.</div></section>",
-"card": "<h4>Teaching point</h4><p>Jump to the next o’clock first (25 minutes to 5:00), then 15 more: 5:15 p.m.</p><h4>How to do it</h4><ol><li>4:35 to 5:00 is 25 minutes.</li><li>40 − 25 = 15 minutes left.</li><li>5:00 and 15 minutes is 5:15 p.m.</li></ol><h4>ELL access</h4><p>Students say: “*Jump to* 5:00 first, / then the rest. | 4:35 to 5:00 is [25]. / 40 − 25 = [15]. / It ends at [5:15 p.m.]”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Set a clock to 4:35.</li><li>Move the long hand to the next o’clock: 25 minutes.</li><li>Move on the rest: 15 minutes. Read the clock.</li></ol><h5>Visual</h5><ol><li>Point to the number line on the page.</li><li>Point to the jump of 25 minutes from 4:35 to 5:00.</li><li>Point to the jump of 15 more minutes.</li><li>Write the end time.</li></ol><h5>Teacher words</h5><p>“Jump to the o'clock first.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;4:35&quot;, &quot;to&quot;: &quot;5:15&quot;}, {&quot;k&quot;: &quot;timeline&quot;, &quot;start&quot;: &quot;4:35&quot;, &quot;end&quot;: &quot;5:15&quot;, &quot;ticks&quot;: 5, &quot;task&quot;: {&quot;t&quot;: &quot;line&quot;, &quot;a&quot;: 0, &quot;b&quot;: 40, &quot;tick&quot;: 5, &quot;pts&quot;: [[0, &quot;4:35&quot;, &quot;&quot;], [40, &quot;5:15&quot;, &quot;&quot;, &quot;g&quot;], [25, &quot;5:00&quot;, &quot;&quot;]], &quot;hops&quot;: [[0, 25, &quot;25 min&quot;, &quot;o&quot;], [25, 40, &quot;15 min&quot;, &quot;g&quot;]], &quot;steps&quot;: [{&quot;say&quot;: &quot;Start at [y:4:35 p.m.].&quot;, &quot;p&quot;: 1, &quot;j&quot;: 0}, {&quot;say&quot;: &quot;Jump to the next o’clock: [o:25 minutes] to 5:00.&quot;, &quot;p&quot;: 1, &quot;j&quot;: 1}, {&quot;say&quot;: &quot;40 − 25 = 15. Jump on [g:15 minutes] more. It is [a:5:15 p.m.]&quot;, &quot;p&quot;: 3, &quot;j&quot;: 2, &quot;on&quot;: 1, &quot;why&quot;: &quot;25 + 15 = 40.&quot;, &quot;echo&quot;: &quot;40 minutes later it is *5:15 p.m.*&quot;}], &quot;ans&quot;: [15], &quot;h&quot;: &quot;The time:&quot;, &quot;show&quot;: &quot;5:15 p.m.&quot;}}, {&quot;k&quot;: &quot;datatable&quot;, &quot;corner&quot;: &quot;Jump&quot;, &quot;cols&quot;: [&quot;Minutes&quot;, &quot;Time&quot;], &quot;rows&quot;: [&quot;Start&quot;, &quot;1&quot;, &quot;2&quot;], &quot;data&quot;: [[&quot;0&quot;, &quot;4:35&quot;], [&quot;25&quot;, &quot;5:00&quot;], [&quot;15&quot;, &quot;?&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Jump&quot;, &quot;Minutes&quot;, &quot;Time&quot;], &quot;rows&quot;: [[&quot;start&quot;, &quot;0&quot;, &quot;4:35&quot;], [&quot;1&quot;, &quot;25@1&quot;, &quot;5:00@1&quot;], [&quot;2&quot;, &quot;15@2&quot;, &quot;5:15@2&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;Start at {4:35 p.m.}&quot;, &quot;Jump to the next o’clock: |25 minutes|. It is 5:00.&quot;, &quot;40 − 25 = 15. Jump 15 more minutes. It is [5:15 p.m.] // 25 + 15 = 40. // It is *5:15* p.m.&quot;], &quot;eq&quot;: [&quot;The time:&quot;, &quot;5:15 p.m.&quot;]}}]\"></div>",
+"card": "<h4>Teaching point</h4><p>Jump to the next o’clock first (25 minutes to 5:00), then 15 more: 5:15 p.m.</p><h4>How to do it</h4><ol><li>4:35 to 5:00 is 25 minutes.</li><li>40 − 25 = 15 minutes left.</li><li>5:00 and 15 minutes is 5:15 p.m.</li></ol><h4>ELL access</h4><p>Students say: “*Jump to* 5:00 first, / then the rest. | 4:35 to 5:00 is [25]. / 40 − 25 = [15]. / It ends at [5:15 p.m.]”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Set a clock to 4:35.</li><li>Move the long hand to the next o’clock: 25 minutes.</li><li>Move on the rest: 15 minutes. Read the clock.</li></ol><h5>Visual</h5><ol><li>Point to 4:35 on the number line on the page.</li><li>Draw a jump of 25 minutes from 4:35 to 5:00.</li><li>Draw a jump of 15 more minutes.</li><li>Write the end time.</li></ol><h5>Teacher words</h5><p>“Jump to the o'clock first.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;4:35&quot;, &quot;to&quot;: &quot;5:15&quot;}, {&quot;k&quot;: &quot;timeline&quot;, &quot;start&quot;: &quot;4:35&quot;, &quot;end&quot;: &quot;5:15&quot;, &quot;ticks&quot;: 5, &quot;task&quot;: {&quot;t&quot;: &quot;line&quot;, &quot;a&quot;: 0, &quot;b&quot;: 40, &quot;tick&quot;: 5, &quot;pts&quot;: [[0, &quot;4:35&quot;, &quot;&quot;], [40, &quot;5:15&quot;, &quot;&quot;, &quot;g&quot;], [25, &quot;5:00&quot;, &quot;&quot;]], &quot;hops&quot;: [[0, 25, &quot;25 min&quot;, &quot;o&quot;], [25, 40, &quot;15 min&quot;, &quot;g&quot;]], &quot;steps&quot;: [{&quot;say&quot;: &quot;Start at [y:4:35 p.m.].&quot;, &quot;p&quot;: 1, &quot;j&quot;: 0}, {&quot;say&quot;: &quot;Jump to the next o’clock: [o:25 minutes] to 5:00.&quot;, &quot;p&quot;: 1, &quot;j&quot;: 1}, {&quot;say&quot;: &quot;40 − 25 = 15. Jump on [g:15 minutes] more. It is [a:5:15 p.m.]&quot;, &quot;p&quot;: 3, &quot;j&quot;: 2, &quot;on&quot;: 1, &quot;why&quot;: &quot;25 + 15 = 40.&quot;, &quot;echo&quot;: &quot;40 minutes later it is *5:15 p.m.*&quot;}], &quot;ans&quot;: [15], &quot;h&quot;: &quot;The time:&quot;, &quot;show&quot;: &quot;5:15 p.m.&quot;}}, {&quot;k&quot;: &quot;datatable&quot;, &quot;corner&quot;: &quot;Jump&quot;, &quot;cols&quot;: [&quot;Minutes&quot;, &quot;Time&quot;], &quot;rows&quot;: [&quot;Start&quot;, &quot;1&quot;, &quot;2&quot;], &quot;data&quot;: [[&quot;0&quot;, &quot;4:35&quot;], [&quot;25&quot;, &quot;5:00&quot;], [&quot;15&quot;, &quot;?&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Jump&quot;, &quot;Minutes&quot;, &quot;Time&quot;], &quot;rows&quot;: [[&quot;start&quot;, &quot;0&quot;, &quot;4:35&quot;], [&quot;1&quot;, &quot;25@1&quot;, &quot;5:00@1&quot;], [&quot;2&quot;, &quot;15@2&quot;, &quot;5:15@2&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;Start at {4:35 p.m.}&quot;, &quot;Jump to the next o’clock: |25 minutes|. It is 5:00.&quot;, &quot;40 − 25 = 15. Jump 15 more minutes. It is [5:15 p.m.] // 25 + 15 = 40. // It is *5:15* p.m.&quot;], &quot;eq&quot;: [&quot;The time:&quot;, &quot;5:15 p.m.&quot;]}}]\"></div>",
 "l": "g3-convert-between-analogue-and-digital-times",
 "q": "ido-2",
 "write": {
@@ -5576,9 +5576,9 @@
 "why": "10 equal intervals make 1 whole, so each interval is 1 tenth. We count on in tenths."
 }
 },
-"19b2b686b797": {
+"ea90f89bdc49": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Equivalent fraction families</small></div><b class=\"badge pb\">7</b><div class=\"prompt\">Find the missing number in <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span> = ___/10.</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 342 118\" width=\"342\" height=\"118\"><rect x=\"6.0\" y=\"6\" width=\"165.0\" height=\"46\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.5\"></rect><rect x=\"171.0\" y=\"6\" width=\"165.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"></rect><rect x=\"6.0\" y=\"66\" width=\"165.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"></rect><line x1=\"39.0\" y1=\"66\" x2=\"39.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line><line x1=\"72.0\" y1=\"66\" x2=\"72.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line><line x1=\"105.0\" y1=\"66\" x2=\"105.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line><line x1=\"138.0\" y1=\"66\" x2=\"138.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line><rect x=\"171.0\" y=\"66\" width=\"165.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"></rect><line x1=\"204.0\" y1=\"66\" x2=\"204.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line><line x1=\"237.0\" y1=\"66\" x2=\"237.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line><line x1=\"270.0\" y1=\"66\" x2=\"270.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line><line x1=\"303.0\" y1=\"66\" x2=\"303.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line></svg></div><div class=\"frame\"><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span> = <span class=\"sfrac\"><span class=\"fn\"><span class=\"box dstrip\" data-an=\"5\" data-nd=\"1\"><span class=\"dc\"></span></span></span><span class=\"fd\">10</span></span></div><div class=\"answer\" hidden=\"\">Answer: 5</div></section>",
-"card": "<h4>Teaching point</h4><p>Each half is 5 tenths, so 1/2 = 5/10.</p><h4>How to do it</h4><ol><li>Each half splits into 5 equal parts.</li><li>10 parts in all: tenths.</li><li>1 × 5 = 5. Write 5.</li></ol><h4>ELL access</h4><p>Students say: “*Same length*, same value. / Each half is 5 tenths. | 1 half = [5] tenths.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Fold 2 strips the same length: one into halves, one into tenths.</li><li>Shade 1 half.</li><li>Line up the strips.</li><li>Count the tenths under the shading.</li></ol><h5>Visual</h5><ol><li>Point to the shaded part of the top bar.</li><li>Draw a line straight down from its end.</li><li>Count the small parts up to the line.</li></ol><h5>Teacher words</h5><p>“Same length, more parts, smaller parts: the fractions are equal.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionstrips&quot;}, {&quot;k&quot;: &quot;fractionlines&quot;}, {&quot;k&quot;: &quot;fractioncircles&quot;}]\"></div>",
+"card": "<h4>Teaching point</h4><p>Each half is 5 tenths, so 1/2 = 5/10.</p><h4>How to do it</h4><ol><li>Each half splits into 5 equal parts.</li><li>10 parts in all: tenths.</li><li>1 × 5 = 5. Write 5.</li></ol><h4>ELL access</h4><p>Students say: “*Same length*, same value. / Each half is 5 tenths. | 1 half = [5] tenths.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Fold 2 strips the same length: one into halves, one into tenths.</li><li>Shade 1 half.</li><li>Line up the strips.</li><li>Count the tenths under the shading.</li></ol><h5>Visual</h5><ol><li>Point to the shaded part of the top bar.</li><li>Draw a line straight down from its end.</li><li>Cut the bottom bar into 10 equal parts. Count the small parts up to the line.</li></ol><h5>Teacher words</h5><p>“Same length, more parts, smaller parts: the fractions are equal.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionstrips&quot;}, {&quot;k&quot;: &quot;fractionlines&quot;}, {&quot;k&quot;: &quot;fractioncircles&quot;}]\"></div>",
 "l": "g3-equivalent-fraction-families",
 "q": "pre-2",
 "write": {
@@ -9629,9 +9629,9 @@
 "why": "The 2 equal steps share 100 g, so 1 step is 50 g."
 }
 },
-"295623c7e059": {
+"5280abc7b233": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Convert between analogue and digital times</small></div><b class=\"badge pb\">3</b><div class=\"prompt\">Find the time 35 minutes after 2:45 p.m.</div><div class=\"pvis\"><svg data-wide=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 744 202\" width=\"744\" height=\"202\"><line x1=\"52\" y1=\"120\" x2=\"692\" y2=\"120\" stroke=\"#222\" stroke-width=\"3\"></line><line x1=\"72.0\" y1=\"106\" x2=\"72.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"72.0\" y=\"165.6\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2:45</text><line x1=\"330.0\" y1=\"106\" x2=\"330.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"330.0\" y=\"165.6\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3:00</text><line x1=\"672.0\" y1=\"106\" x2=\"672.0\" y2=\"134\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"672.0\" y=\"165.6\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">?</text><path d=\"M72.0,114 Q201.0,2.0 326.0,112\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"></path><polygon points=\"330.0,114 316.0,106 321.0,98\" fill=\"#2f6fd1\" data-cell=\"0\"></polygon><text x=\"201.0\" y=\"44.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">+15 min</text><path d=\"M330.0,114 Q501.0,2.0 668.0,112\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"></path><polygon points=\"672.0,114 658.0,106 663.0,98\" fill=\"#2f6fd1\" data-cell=\"0\"></polygon><text x=\"501.0\" y=\"44.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"middle\">+20 min</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"3:20\"><span class=\"jd\"><span class=\"kd ans\">3:20</span></span></span> p.m.</div><div class=\"answer\" hidden=\"\">Answer: 3:20 p.m.</div></section>",
-"card": "<h4>Teaching point</h4><p>Jump to the next o’clock first (15 minutes to 3:00), then 20 more: 3:20 p.m.</p><h4>How to do it</h4><ol><li>2:45 to 3:00 is 15 minutes.</li><li>35 − 15 = 20 minutes left.</li><li>3:00 and 20 minutes is 3:20 p.m.</li></ol><h4>ELL access</h4><p>Students say: “*Jump to* 3:00 first, / then the rest. | 2:45 to 3:00 is [15]. / 35 − 15 = [20]. / It ends at [3:20 p.m.]”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Set a clock to 2:45.</li><li>Move the long hand to the next o’clock: 15 minutes.</li><li>Move on the rest: 20 minutes. Read the clock.</li></ol><h5>Visual</h5><ol><li>Point to the number line on the page.</li><li>Point to the jump of 15 minutes from 2:45 to 3:00.</li><li>Point to the jump of 20 more minutes.</li><li>Write the end time.</li></ol><h5>Teacher words</h5><p>“Jump to the o'clock first.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;2:45&quot;, &quot;to&quot;: &quot;3:20&quot;}, {&quot;k&quot;: &quot;timeline&quot;, &quot;start&quot;: &quot;2:45&quot;, &quot;end&quot;: &quot;3:20&quot;, &quot;ticks&quot;: 5, &quot;task&quot;: {&quot;t&quot;: &quot;line&quot;, &quot;a&quot;: 0, &quot;b&quot;: 35, &quot;tick&quot;: 5, &quot;pts&quot;: [[0, &quot;2:45&quot;, &quot;&quot;], [35, &quot;3:20&quot;, &quot;&quot;, &quot;g&quot;], [15, &quot;3:00&quot;, &quot;&quot;]], &quot;hops&quot;: [[0, 15, &quot;15 min&quot;, &quot;o&quot;], [15, 35, &quot;20 min&quot;, &quot;g&quot;]], &quot;steps&quot;: [{&quot;say&quot;: &quot;Start at [y:2:45 p.m.].&quot;, &quot;p&quot;: 1, &quot;j&quot;: 0}, {&quot;say&quot;: &quot;Jump to the next o’clock: [o:15 minutes] to 3:00.&quot;, &quot;p&quot;: 1, &quot;j&quot;: 1}, {&quot;say&quot;: &quot;35 − 15 = 20. Jump on [g:20 minutes] more. It is [a:3:20 p.m.]&quot;, &quot;p&quot;: 3, &quot;j&quot;: 2, &quot;on&quot;: 1, &quot;why&quot;: &quot;15 + 20 = 35.&quot;, &quot;echo&quot;: &quot;35 minutes later it is *3:20 p.m.*&quot;}], &quot;ans&quot;: [20], &quot;h&quot;: &quot;The time:&quot;, &quot;show&quot;: &quot;3:20 p.m.&quot;}}, {&quot;k&quot;: &quot;datatable&quot;, &quot;corner&quot;: &quot;Jump&quot;, &quot;cols&quot;: [&quot;Minutes&quot;, &quot;Time&quot;], &quot;rows&quot;: [&quot;Start&quot;, &quot;1&quot;, &quot;2&quot;], &quot;data&quot;: [[&quot;0&quot;, &quot;2:45&quot;], [&quot;15&quot;, &quot;3:00&quot;], [&quot;20&quot;, &quot;?&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Jump&quot;, &quot;Minutes&quot;, &quot;Time&quot;], &quot;rows&quot;: [[&quot;start&quot;, &quot;0&quot;, &quot;2:45&quot;], [&quot;1&quot;, &quot;15@1&quot;, &quot;3:00@1&quot;], [&quot;2&quot;, &quot;20@2&quot;, &quot;3:20@2&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;Start at {2:45 p.m.}&quot;, &quot;Jump to the next o’clock: |15 minutes|. It is 3:00.&quot;, &quot;35 − 15 = 20. Jump 20 more minutes. It is [3:20 p.m.] // 15 + 20 = 35. // It is *3:20* p.m.&quot;], &quot;eq&quot;: [&quot;The time:&quot;, &quot;3:20 p.m.&quot;]}}]\"></div>",
+"card": "<h4>Teaching point</h4><p>Jump to the next o’clock first (15 minutes to 3:00), then 20 more: 3:20 p.m.</p><h4>How to do it</h4><ol><li>2:45 to 3:00 is 15 minutes.</li><li>35 − 15 = 20 minutes left.</li><li>3:00 and 20 minutes is 3:20 p.m.</li></ol><h4>ELL access</h4><p>Students say: “*Jump to* 3:00 first, / then the rest. | 2:45 to 3:00 is [15]. / 35 − 15 = [20]. / It ends at [3:20 p.m.]”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Set a clock to 2:45.</li><li>Move the long hand to the next o’clock: 15 minutes.</li><li>Move on the rest: 20 minutes. Read the clock.</li></ol><h5>Visual</h5><ol><li>Point to 2:45 on the number line on the page.</li><li>Draw a jump of 15 minutes from 2:45 to 3:00.</li><li>Draw a jump of 20 more minutes.</li><li>Write the end time.</li></ol><h5>Teacher words</h5><p>“Jump to the o'clock first.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;2:45&quot;, &quot;to&quot;: &quot;3:20&quot;}, {&quot;k&quot;: &quot;timeline&quot;, &quot;start&quot;: &quot;2:45&quot;, &quot;end&quot;: &quot;3:20&quot;, &quot;ticks&quot;: 5, &quot;task&quot;: {&quot;t&quot;: &quot;line&quot;, &quot;a&quot;: 0, &quot;b&quot;: 35, &quot;tick&quot;: 5, &quot;pts&quot;: [[0, &quot;2:45&quot;, &quot;&quot;], [35, &quot;3:20&quot;, &quot;&quot;, &quot;g&quot;], [15, &quot;3:00&quot;, &quot;&quot;]], &quot;hops&quot;: [[0, 15, &quot;15 min&quot;, &quot;o&quot;], [15, 35, &quot;20 min&quot;, &quot;g&quot;]], &quot;steps&quot;: [{&quot;say&quot;: &quot;Start at [y:2:45 p.m.].&quot;, &quot;p&quot;: 1, &quot;j&quot;: 0}, {&quot;say&quot;: &quot;Jump to the next o’clock: [o:15 minutes] to 3:00.&quot;, &quot;p&quot;: 1, &quot;j&quot;: 1}, {&quot;say&quot;: &quot;35 − 15 = 20. Jump on [g:20 minutes] more. It is [a:3:20 p.m.]&quot;, &quot;p&quot;: 3, &quot;j&quot;: 2, &quot;on&quot;: 1, &quot;why&quot;: &quot;15 + 20 = 35.&quot;, &quot;echo&quot;: &quot;35 minutes later it is *3:20 p.m.*&quot;}], &quot;ans&quot;: [20], &quot;h&quot;: &quot;The time:&quot;, &quot;show&quot;: &quot;3:20 p.m.&quot;}}, {&quot;k&quot;: &quot;datatable&quot;, &quot;corner&quot;: &quot;Jump&quot;, &quot;cols&quot;: [&quot;Minutes&quot;, &quot;Time&quot;], &quot;rows&quot;: [&quot;Start&quot;, &quot;1&quot;, &quot;2&quot;], &quot;data&quot;: [[&quot;0&quot;, &quot;2:45&quot;], [&quot;15&quot;, &quot;3:00&quot;], [&quot;20&quot;, &quot;?&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Jump&quot;, &quot;Minutes&quot;, &quot;Time&quot;], &quot;rows&quot;: [[&quot;start&quot;, &quot;0&quot;, &quot;2:45&quot;], [&quot;1&quot;, &quot;15@1&quot;, &quot;3:00@1&quot;], [&quot;2&quot;, &quot;20@2&quot;, &quot;3:20@2&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;Start at {2:45 p.m.}&quot;, &quot;Jump to the next o’clock: |15 minutes|. It is 3:00.&quot;, &quot;35 − 15 = 20. Jump 20 more minutes. It is [3:20 p.m.] // 15 + 20 = 35. // It is *3:20* p.m.&quot;], &quot;eq&quot;: [&quot;The time:&quot;, &quot;3:20 p.m.&quot;]}}]\"></div>",
 "l": "g3-convert-between-analogue-and-digital-times",
 "q": "ido-2",
 "write": {
@@ -21572,9 +21572,9 @@
 "why": "7 × 6 = 42, so 7 tens × 6 = 42 tens, which is 420."
 }
 },
-"5d64a78a3d73": {
+"807677d70ddd": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Understand the whole</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ How many fifths make 1 whole?</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 280 130\" width=\"280\" height=\"130\"><rect data-cell=\"0\" x=\"10.0\" y=\"10\" width=\"52.0\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect data-cell=\"0\" x=\"62.0\" y=\"10\" width=\"52.0\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect data-cell=\"0\" x=\"114.0\" y=\"10\" width=\"52.0\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect data-cell=\"0\" x=\"166.0\" y=\"10\" width=\"52.0\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect data-cell=\"0\" x=\"218.0\" y=\"10\" width=\"52.0\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"5\"><span class=\"jd\"><span class=\"kd ans\">5</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 5</div></section>",
-"card": "<h4>Teaching point</h4><p>5 equal parts make 1 whole. Each part is 1/5.</p><h4>How to do it</h4><ol><li>Count the equal parts in the bar.</li><li>1 of the 5 equal parts is 1/5.</li></ol><h4>ELL access</h4><p>Students say: “Each equal part is *1 fifth*. / I count the parts. | [5] fifths make 1 whole.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take a paper strip. It is 1 whole. Fold it into 5 equal parts.</li><li>Color 1 part. It is 1 fifth.</li><li>Color every part. How many fifths fill the whole?</li></ol><h5>Visual</h5><ol><li>This bar is 1 whole. Are all the parts equal?</li><li>Yes, all the parts are equal. Count them. How many parts are there?</li><li>Each part is 1 fifth. Write 1/5 in each part. How many fifths fill the bar?</li></ol><h5>Teacher words</h5><p>“The whole is cut into 5 equal parts, so 1 part is 1 fifth of the whole.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 5}, {&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;parts&quot;: 5, &quot;shade&quot;: 5}, {&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;parts&quot;: 5, &quot;shade&quot;: 5}]\"></div>",
+"card": "<h4>Teaching point</h4><p>5 equal parts make 1 whole. Each part is 1/5.</p><h4>How to do it</h4><ol><li>Count the equal parts in the bar.</li><li>1 of the 5 equal parts is 1/5.</li></ol><h4>ELL access</h4><p>Students say: “Each equal part is *1 fifth*. / I count the parts. | [5] fifths make 1 whole.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take a paper strip. It is 1 whole. Fold it into 5 equal parts.</li><li>Color 1 part. It is 1 fifth.</li><li>Color every part. How many fifths fill the whole?</li></ol><h5>Visual</h5><ol><li>This bar is 1 whole. Draw lines to cut it into 5 equal parts.</li><li>Are all the parts equal? Count them. How many parts are there?</li><li>Each part is 1 fifth. Write 1/5 in each part. How many fifths fill the bar?</li></ol><h5>Teacher words</h5><p>“The whole is cut into 5 equal parts, so 1 part is 1 fifth of the whole.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 5}, {&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;parts&quot;: 5, &quot;shade&quot;: 5}, {&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;parts&quot;: 5, &quot;shade&quot;: 5}]\"></div>",
 "l": "g3-understand-the-whole",
 "q": "youdo-0",
 "write": {
@@ -23433,9 +23433,9 @@
 "why": "The whole is cut into 4 equal parts, so 1 part is 1 fourth of the whole."
 }
 },
-"60a828a5964e": {
+"2b1965272600": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Understand the whole</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ How many eighths make 1 whole?</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 280 130\" width=\"280\" height=\"130\"><rect data-cell=\"0\" x=\"10.0\" y=\"10\" width=\"32.5\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect data-cell=\"0\" x=\"42.5\" y=\"10\" width=\"32.5\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect data-cell=\"0\" x=\"75.0\" y=\"10\" width=\"32.5\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect data-cell=\"0\" x=\"107.5\" y=\"10\" width=\"32.5\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect data-cell=\"0\" x=\"140.0\" y=\"10\" width=\"32.5\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect data-cell=\"0\" x=\"172.5\" y=\"10\" width=\"32.5\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect data-cell=\"0\" x=\"205.0\" y=\"10\" width=\"32.5\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect data-cell=\"0\" x=\"237.5\" y=\"10\" width=\"32.5\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 8</div></section>",
-"card": "<h4>Teaching point</h4><p>8 equal parts make 1 whole. Each part is 1/8.</p><h4>How to do it</h4><ol><li>Count the equal parts in the bar.</li><li>1 of the 8 equal parts is 1/8.</li></ol><h4>ELL access</h4><p>Students say: “Each equal part is *1 eighth*. / I count the parts. | [8] eighths make 1 whole.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take a paper strip. It is 1 whole. Fold it into 8 equal parts.</li><li>Color 1 part. It is 1 eighth.</li><li>Color every part. How many eighths fill the whole?</li></ol><h5>Visual</h5><ol><li>This bar is 1 whole. Are all the parts equal?</li><li>Yes, all the parts are equal. Count them. How many parts are there?</li><li>Each part is 1 eighth. Write 1/8 in each part. How many eighths fill the bar?</li></ol><h5>Teacher words</h5><p>“The whole is cut into 8 equal parts, so 1 part is 1 eighth of the whole.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 8}, {&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;parts&quot;: 8, &quot;shade&quot;: 8}, {&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;parts&quot;: 8, &quot;shade&quot;: 8}]\"></div>",
+"card": "<h4>Teaching point</h4><p>8 equal parts make 1 whole. Each part is 1/8.</p><h4>How to do it</h4><ol><li>Count the equal parts in the bar.</li><li>1 of the 8 equal parts is 1/8.</li></ol><h4>ELL access</h4><p>Students say: “Each equal part is *1 eighth*. / I count the parts. | [8] eighths make 1 whole.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take a paper strip. It is 1 whole. Fold it into 8 equal parts.</li><li>Color 1 part. It is 1 eighth.</li><li>Color every part. How many eighths fill the whole?</li></ol><h5>Visual</h5><ol><li>This bar is 1 whole. Draw lines to cut it into 8 equal parts.</li><li>Are all the parts equal? Count them. How many parts are there?</li><li>Each part is 1 eighth. Write 1/8 in each part. How many eighths fill the bar?</li></ol><h5>Teacher words</h5><p>“The whole is cut into 8 equal parts, so 1 part is 1 eighth of the whole.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 8}, {&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;parts&quot;: 8, &quot;shade&quot;: 8}, {&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;parts&quot;: 8, &quot;shade&quot;: 8}]\"></div>",
 "l": "g3-understand-the-whole",
 "q": "youdo-0",
 "write": {
@@ -30848,7 +30848,7 @@
 "why": "9 is 1 less than 10, so 8 × 9 is 8 less than 8 × 10."
 }
 },
-"820c486d4b8d": {
+"70aa4fb3e1c0": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Round to the nearest 100</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Round 640 to the nearest 100.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 440 166\" width=\"440\" height=\"166\"><line x1=\"36\" y1=\"80\" x2=\"404\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"></line><line x1=\"54.0\" y1=\"63\" x2=\"54.0\" y2=\"97\" stroke=\"#222\" stroke-width=\"3\"></line><line x1=\"87.2\" y1=\"68\" x2=\"87.2\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"120.4\" y1=\"68\" x2=\"120.4\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"153.6\" y1=\"68\" x2=\"153.6\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"186.8\" y1=\"68\" x2=\"186.8\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"253.2\" y1=\"68\" x2=\"253.2\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"286.4\" y1=\"68\" x2=\"286.4\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"319.6\" y1=\"68\" x2=\"319.6\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"352.8\" y1=\"68\" x2=\"352.8\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"386.0\" y1=\"63\" x2=\"386.0\" y2=\"97\" stroke=\"#222\" stroke-width=\"3\"></line><line x1=\"220.0\" y1=\"56\" x2=\"220.0\" y2=\"104\" stroke=\"#c0392b\" stroke-width=\"4\"></line><text x=\"54.0\" y=\"128\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">600</text><text x=\"220.0\" y=\"128\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#c0392b\" text-anchor=\"middle\">650</text><text x=\"386.0\" y=\"128\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">700</text><text x=\"220.0\" y=\"156\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#c0392b\" text-anchor=\"middle\">halfway</text><rect x=\"140.8\" y=\"4\" width=\"92\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"></rect><text x=\"186.8\" y=\"31\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\" text-anchor=\"middle\">640</text><line x1=\"186.8\" y1=\"44\" x2=\"186.8\" y2=\"68\" stroke=\"#e07b00\" stroke-width=\"3.4\"></line><polygon points=\"178.8,60 194.8,60 186.8,74\" fill=\"#e07b00\"></polygon></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"600\"><span class=\"jd\"><span class=\"kd ans\">600</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 600</div></section>",
 "card": "<h4>Teaching point</h4><p>640 is before halfway (650), so it rounds to 600.</p><h4>How to do it</h4><ol><li>640 is between 600 and 700.</li><li>Halfway is 650.</li><li>640 is before halfway: 600.</li></ol><h4>ELL access</h4><p>Students say: “640 is between / 600 and 700. / It is *closer* to [600]. | 640 rounds to [600].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a paper strip from 600 to 700.</li><li>Fold it in half. The fold is halfway: 650.</li><li>Put a counter on 640. Is it before or after the fold?</li></ol><h5>Visual</h5><ol><li>Draw a number line from 600 to 700.</li><li>Mark halfway: 650.</li><li>Mark 640. Is it nearer 600 or 700?</li></ol><h5>Teacher words</h5><p>“640 is before halfway, so it is nearer 600.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;rounding&quot;}, {&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;640 to 600&quot;, &quot;640 to 700&quot;], &quot;vals&quot;: [40, 60], &quot;step&quot;: 10, &quot;max&quot;: 100, &quot;work&quot;: {&quot;do&quot;: &quot;bars&quot;, &quot;bars&quot;: [[&quot;640 to 600&quot;, [[40, &quot;o&quot;, 1, &quot;40&quot;]]], [&quot;640 to 700&quot;, [[60, &quot;b&quot;, 1, &quot;60&quot;]]]], &quot;max&quot;: 100, &quot;step&quot;: 10, &quot;say&quot;: [&quot;{640} is between 600 and 700. How far is it from each one?&quot;, &quot;640 − 600 = |40|. 700 − 640 = |60|.&quot;, &quot;The shorter bar is to 600. 640 rounds to [600]. // Go to the nearer hundred. // 640 rounds to *600*.&quot;], &quot;eq&quot;: [&quot;640 rounds to&quot;, &quot;600&quot;]}}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;How far&quot;], &quot;rows&quot;: [&quot;to 600&quot;, &quot;to 700&quot;], &quot;data&quot;: [[&quot;?&quot;], [&quot;?&quot;]], &quot;corner&quot;: &quot;From 640&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;From 640&quot;, &quot;How far&quot;], &quot;rows&quot;: [[&quot;to 600&quot;, &quot;40@1&quot;], [&quot;to 700&quot;, &quot;60@1&quot;]], &quot;hl&quot;: [-1, [0, 1], 0], &quot;say&quot;: [&quot;{640} is between 600 and 700.&quot;, &quot;640 − 600 = |40|. 700 − 640 = |60|.&quot;, &quot;40 is less, so 640 rounds to [600]. // Go to the nearer hundred. // 640 rounds to *600*.&quot;], &quot;eq&quot;: [&quot;640 rounds to&quot;, &quot;600&quot;]}}]\"></div>",
 "l": "g3-round-to-the-nearest-100",
@@ -45973,7 +45973,7 @@
 "why": "The long hand shows 50 minutes, and the short hand has gone past 11."
 }
 },
-"ce37114f3ad5": {
+"688d3d1b18e2": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Round to the nearest 100</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Round 370 to the nearest 100.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 440 166\" width=\"440\" height=\"166\"><line x1=\"36\" y1=\"80\" x2=\"404\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"></line><line x1=\"54.0\" y1=\"63\" x2=\"54.0\" y2=\"97\" stroke=\"#222\" stroke-width=\"3\"></line><line x1=\"87.2\" y1=\"68\" x2=\"87.2\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"120.4\" y1=\"68\" x2=\"120.4\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"153.6\" y1=\"68\" x2=\"153.6\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"186.8\" y1=\"68\" x2=\"186.8\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"253.2\" y1=\"68\" x2=\"253.2\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"286.4\" y1=\"68\" x2=\"286.4\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"319.6\" y1=\"68\" x2=\"319.6\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"352.8\" y1=\"68\" x2=\"352.8\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"386.0\" y1=\"63\" x2=\"386.0\" y2=\"97\" stroke=\"#222\" stroke-width=\"3\"></line><line x1=\"220.0\" y1=\"56\" x2=\"220.0\" y2=\"104\" stroke=\"#c0392b\" stroke-width=\"4\"></line><text x=\"54.0\" y=\"128\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">300</text><text x=\"220.0\" y=\"128\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#c0392b\" text-anchor=\"middle\">350</text><text x=\"386.0\" y=\"128\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">400</text><text x=\"220.0\" y=\"156\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#c0392b\" text-anchor=\"middle\">halfway</text><rect x=\"240.4\" y=\"4\" width=\"92\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"></rect><text x=\"286.4\" y=\"31\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\" text-anchor=\"middle\">370</text><line x1=\"286.4\" y1=\"44\" x2=\"286.4\" y2=\"68\" stroke=\"#e07b00\" stroke-width=\"3.4\"></line><polygon points=\"278.4,60 294.4,60 286.4,74\" fill=\"#e07b00\"></polygon></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"400\"><span class=\"jd\"><span class=\"kd ans\">400</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 400</div></section>",
 "card": "<h4>Teaching point</h4><p>370 is after halfway (350), so it rounds to 400.</p><h4>How to do it</h4><ol><li>370 is between 300 and 400.</li><li>Halfway is 350.</li><li>370 is after halfway: 400.</li></ol><h4>ELL access</h4><p>Students say: “370 is between / 300 and 400. / It is *closer* to [400]. | 370 rounds to [400].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a paper strip from 300 to 400.</li><li>Fold it in half. The fold is halfway: 350.</li><li>Put a counter on 370. Is it before or after the fold?</li></ol><h5>Visual</h5><ol><li>Draw a number line from 300 to 400.</li><li>Mark halfway: 350.</li><li>Mark 370. Is it nearer 300 or 400?</li></ol><h5>Teacher words</h5><p>“370 is after halfway, so it is nearer 400.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;rounding&quot;}, {&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;370 to 300&quot;, &quot;370 to 400&quot;], &quot;vals&quot;: [70, 30], &quot;step&quot;: 10, &quot;max&quot;: 100, &quot;work&quot;: {&quot;do&quot;: &quot;bars&quot;, &quot;bars&quot;: [[&quot;370 to 300&quot;, [[70, &quot;o&quot;, 1, &quot;70&quot;]]], [&quot;370 to 400&quot;, [[30, &quot;b&quot;, 1, &quot;30&quot;]]]], &quot;max&quot;: 100, &quot;step&quot;: 10, &quot;say&quot;: [&quot;{370} is between 300 and 400. How far is it from each one?&quot;, &quot;370 − 300 = |70|. 400 − 370 = |30|.&quot;, &quot;The shorter bar is to 400. 370 rounds to [400]. // Go to the nearer hundred. // 370 rounds to *400*.&quot;], &quot;eq&quot;: [&quot;370 rounds to&quot;, &quot;400&quot;]}}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;How far&quot;], &quot;rows&quot;: [&quot;to 300&quot;, &quot;to 400&quot;], &quot;data&quot;: [[&quot;?&quot;], [&quot;?&quot;]], &quot;corner&quot;: &quot;From 370&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;From 370&quot;, &quot;How far&quot;], &quot;rows&quot;: [[&quot;to 300&quot;, &quot;70@1&quot;], [&quot;to 400&quot;, &quot;30@1&quot;]], &quot;hl&quot;: [-1, [0, 1], 1], &quot;say&quot;: [&quot;{370} is between 300 and 400.&quot;, &quot;370 − 300 = |70|. 400 − 370 = |30|.&quot;, &quot;30 is less, so 370 rounds to [400]. // Go to the nearer hundred. // 370 rounds to *400*.&quot;], &quot;eq&quot;: [&quot;370 rounds to&quot;, &quot;400&quot;]}}]\"></div>",
 "l": "g3-round-to-the-nearest-100",
@@ -49738,9 +49738,9 @@
 "why": "Each part is 1 fourth. 7 fourths is more than 1 whole, because 1 whole is 4 fourths."
 }
 },
-"e0b2082f8932": {
+"fffdd4a79a3c": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Equivalent fraction families</small></div><b class=\"badge pb\">7</b><div class=\"prompt\">Find the missing number in <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span> = ___/15.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 342 118\" width=\"342\" height=\"118\"><rect x=\"6.0\" y=\"6\" width=\"110.0\" height=\"46\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.5\"></rect><rect x=\"116.0\" y=\"6\" width=\"110.0\" height=\"46\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.5\"></rect><rect x=\"226.0\" y=\"6\" width=\"110.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"></rect><rect x=\"6.0\" y=\"66\" width=\"110.0\" height=\"46\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.5\"></rect><line x1=\"28.0\" y1=\"66\" x2=\"28.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line><line x1=\"50.0\" y1=\"66\" x2=\"50.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line><line x1=\"72.0\" y1=\"66\" x2=\"72.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line><line x1=\"94.0\" y1=\"66\" x2=\"94.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line><rect x=\"116.0\" y=\"66\" width=\"110.0\" height=\"46\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.5\"></rect><line x1=\"138.0\" y1=\"66\" x2=\"138.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line><line x1=\"160.0\" y1=\"66\" x2=\"160.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line><line x1=\"182.0\" y1=\"66\" x2=\"182.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line><line x1=\"204.0\" y1=\"66\" x2=\"204.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line><rect x=\"226.0\" y=\"66\" width=\"110.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"></rect><line x1=\"248.0\" y1=\"66\" x2=\"248.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line><line x1=\"270.0\" y1=\"66\" x2=\"270.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line><line x1=\"292.0\" y1=\"66\" x2=\"292.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line><line x1=\"314.0\" y1=\"66\" x2=\"314.0\" y2=\"112\" stroke=\"#222\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"></line></svg></div><div class=\"frame\"><span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span> = <span class=\"sfrac\"><span class=\"fn\"><span class=\"box dstrip\" data-an=\"10\" data-nd=\"2\"><span class=\"dc\"></span><span class=\"dc\"></span></span></span><span class=\"fd\">15</span></span></div><div class=\"answer\" hidden=\"\">Answer: 10</div></section>",
-"card": "<h4>Teaching point</h4><p>Each third is 5 fifteenths, so 2/3 = 10/15.</p><h4>How to do it</h4><ol><li>Each third splits into 5 equal parts.</li><li>15 parts in all: fifteenths.</li><li>2 × 5 = 10. Write 10.</li></ol><h4>ELL access</h4><p>Students say: “*Same length*, same value. / Each third is 5 fifteenths. | 2 thirds = [10] fifteenths.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Fold 2 strips the same length: one into thirds, one into fifteenths.</li><li>Shade 2 thirds.</li><li>Line up the strips.</li><li>Count the fifteenths under the shading.</li></ol><h5>Visual</h5><ol><li>Point to the shaded part of the top bar.</li><li>Draw a line straight down from its end.</li><li>Count the small parts up to the line.</li></ol><h5>Teacher words</h5><p>“Same length, more parts, smaller parts: the fractions are equal.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;}, {&quot;k&quot;: &quot;fractionlines&quot;}, {&quot;k&quot;: &quot;fractioncircles&quot;}]\"></div>",
+"card": "<h4>Teaching point</h4><p>Each third is 5 fifteenths, so 2/3 = 10/15.</p><h4>How to do it</h4><ol><li>Each third splits into 5 equal parts.</li><li>15 parts in all: fifteenths.</li><li>2 × 5 = 10. Write 10.</li></ol><h4>ELL access</h4><p>Students say: “*Same length*, same value. / Each third is 5 fifteenths. | 2 thirds = [10] fifteenths.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Fold 2 strips the same length: one into thirds, one into fifteenths.</li><li>Shade 2 thirds.</li><li>Line up the strips.</li><li>Count the fifteenths under the shading.</li></ol><h5>Visual</h5><ol><li>Point to the shaded part of the top bar.</li><li>Draw a line straight down from its end.</li><li>Cut the bottom bar into 15 equal parts. Count the small parts up to the line.</li></ol><h5>Teacher words</h5><p>“Same length, more parts, smaller parts: the fractions are equal.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;}, {&quot;k&quot;: &quot;fractionlines&quot;}, {&quot;k&quot;: &quot;fractioncircles&quot;}]\"></div>",
 "l": "g3-equivalent-fraction-families",
 "q": "pre-2",
 "write": {
@@ -58791,6 +58791,4652 @@
 "So G is (0, 7) and H is (6, 0)."
 ],
 "why": "If we do not go across, or do not go up, that number is 0."
+}
+},
+"ec9047d50038": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>One-step multiplication and division word problems</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★★ A room has 4 rows of chairs. Each row has 5 chairs. How many chairs are there?</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 696.0 168.0\" width=\"696.0\" height=\"168.0\"><g transform=\"translate(60,0) scale(1) translate(-0,-0)\"><rect x=\"6\" y=\"6\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"48\" y=\"6\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"90\" y=\"6\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"132\" y=\"6\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"174\" y=\"6\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"6\" y=\"48\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"48\" y=\"48\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"90\" y=\"48\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"132\" y=\"48\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"174\" y=\"48\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"6\" y=\"90\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"48\" y=\"90\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"90\" y=\"90\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"132\" y=\"90\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"174\" y=\"90\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"6\" y=\"132\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"48\" y=\"132\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"90\" y=\"132\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"132\" y=\"132\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"174\" y=\"132\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect></g><g transform=\"translate(366,0) scale(1) translate(-0,-0)\"><rect x=\"3\" y=\"3\" width=\"324\" height=\"104\" rx=\"10\" fill=\"white\" stroke=\"#9aa5b1\" stroke-width=\"2.4\" stroke-dasharray=\"10 7\"></rect><text x=\"18.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"400\" fill=\"#6b7785\" text-anchor=\"start\">Draw your bar here.</text></g></svg></div><div class=\"frame\">Write:<span class=\"jbox\" data-an=\"4\"><span class=\"jd\"><span class=\"kd ans\">4</span></span></span> × <span class=\"jbox\" data-an=\"5\"><span class=\"jd\"><span class=\"kd ans\">5</span></span></span> = <span class=\"jbox\" data-an=\"20\"><span class=\"jd\"><span class=\"kd ans\">20</span></span></span><br>Solve:There are <span class=\"jbox\" data-an=\"20\"><span class=\"jd\"><span class=\"kd ans\">20</span></span></span> chairs.</div><div class=\"answer\" hidden=\"\">Answer: Bar: 4 equal parts, 5 in each part. 4 × 5 = 20. There are 20 chairs.</div></section>",
+"card": "<h4>Teaching point</h4><p>4 rows of 5 chairs: 4 × 5 = 20.</p><h4>How to do it</h4><ol><li>Read it two times.</li><li>Draw a bar: 4 equal parts, 5 in each part.</li><li>Write 4 × 5 = ?</li><li>Count in 5s: 20.</li></ol><h4>ELL access</h4><p>Students say: “4 rows of 5: / equal *groups*, so I multiply. | 4 × 5 = [20]. / There are [20] chairs.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Use cubes for chairs. Make 1 row of 5.</li><li>Make 4 equal rows. Each row has 5 cubes.</li><li>Touch each row and count in 5s. How many cubes in all?</li></ol><h5>Visual</h5><ol><li>Read it two times. How many rows? How many chairs in each row?</li><li>There are 4 rows. Each row has 5 chairs.</li><li>Draw the bar: 1 part for each row. Write 5 in each part.</li><li>Count in 5s, 1 row at a time. What do we say at the last row?</li></ol><h5>Teacher words</h5><p>“The rows are equal groups. We multiply the number of rows by the chairs in each row.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 5, &quot;total&quot;: &quot;?&quot;, &quot;unit&quot;: &quot;chairs&quot;}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Chairs&quot;], &quot;rows&quot;: [&quot;1 row&quot;, &quot;2 rows&quot;, &quot;4 rows&quot;], &quot;data&quot;: [[&quot;5&quot;], [&quot;10&quot;], [&quot;?&quot;]], &quot;corner&quot;: &quot;Rows&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Rows&quot;, &quot;Chairs&quot;], &quot;rows&quot;: [[&quot;1 row&quot;, &quot;5&quot;], [&quot;2 rows&quot;, &quot;10&quot;], [&quot;4 rows&quot;, &quot;20@2&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;1 row has {5} chairs.&quot;, &quot;Add 5 for each row. 2 rows have |10| chairs.&quot;, &quot;4 rows: 4 × 5 = [20] chairs. // The rows are equal groups. // 4 × 5 = *20*.&quot;], &quot;eq&quot;: [&quot;4 × 5 =&quot;, &quot;20&quot;]}}, {&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;4 rows&quot;], &quot;vals&quot;: [20], &quot;step&quot;: 5, &quot;max&quot;: 25, &quot;work&quot;: {&quot;do&quot;: &quot;bars&quot;, &quot;bars&quot;: [[&quot;4 rows&quot;, [[5, &quot;o&quot;, 0, &quot;5&quot;], [5, &quot;b&quot;, 1, &quot;5&quot;], [5, &quot;o&quot;, 1, &quot;5&quot;], [5, &quot;b&quot;, 1, &quot;5&quot;]]]], &quot;max&quot;: 25, &quot;step&quot;: 5, &quot;say&quot;: [&quot;Draw {1 row}: 5 chairs.&quot;, &quot;Draw all 4 rows. Each part is |5|.&quot;, &quot;Read the end of the bar: 4 × 5 = [20]. // 4 equal parts of 5. // *20* chairs.&quot;], &quot;eq&quot;: [&quot;4 × 5 =&quot;, &quot;20&quot;]}}]\"></div>",
+"l": "g3-one-step-multiplication-and-division-word-problems",
+"q": "youdo-3",
+"write": {
+"answer": "Bar: 4 equal parts, 5 in each part. 4 × 5 = 20. There are 20 chairs.",
+"goal": "We find: how many chairs there are.",
+"keep": [
+{
+"crop": [
+46,
+-6,
+280,
+180
+],
+"k": "own",
+"marks": [
+[
+"ring",
+60,
+1,
+210,
+40
+],
+[
+"t",
+298,
+22,
+"1",
+"r",
+30
+],
+[
+"t",
+298,
+64,
+"2",
+"r",
+30
+],
+[
+"t",
+298,
+106,
+"3",
+"r",
+30
+],
+[
+"t",
+298,
+148,
+"4",
+"r",
+30
+]
+]
+},
+[
+{
+"crop": [
+46,
+-6,
+280,
+180
+],
+"h": 170,
+"k": "own"
+},
+{
+"k": "bar",
+"rows": [
+{
+"n": [
+4,
+5,
+"5",
+"o"
+],
+"top": "?"
+}
+]
+}
+],
+[
+{
+"crop": [
+46,
+-6,
+280,
+180
+],
+"h": 170,
+"k": "own"
+},
+{
+"k": "eq",
+"rows": [
+"4 × 5 = ?"
+]
+}
+],
+{
+"crop": [
+46,
+-6,
+280,
+180
+],
+"k": "own",
+"marks": [
+[
+"t",
+298,
+22,
+"5",
+"b",
+30
+],
+[
+"t",
+298,
+64,
+"10",
+"b",
+30
+],
+[
+"t",
+298,
+106,
+"15",
+"b",
+30
+],
+[
+"t",
+298,
+148,
+"20",
+"b",
+30
+]
+]
+},
+[
+{
+"k": "bar",
+"rows": [
+{
+"n": [
+4,
+5,
+"5",
+"o"
+],
+"top": "20"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"4 × 5 = 20"
+]
+}
+]
+],
+"pic": {
+"make": [
+[
+"Use cubes for chairs. Make 1 row of 5.",
+{
+"as": "cube",
+"c": 5,
+"k": "arr",
+"on": 5,
+"r": 4
+}
+],
+[
+"Make 4 equal rows. Each row has 5 cubes.",
+{
+"as": "cube",
+"c": 5,
+"k": "arr",
+"r": 4,
+"side": "4",
+"top": "5"
+}
+],
+[
+"Touch each row and count in 5s. How many cubes in all?",
+[
+{
+"as": "cube",
+"c": 5,
+"k": "arr",
+"r": 4,
+"side": "4",
+"top": "5"
+},
+{
+"k": "eq",
+"rows": [
+"4 × 5 = ?"
+]
+}
+]
+]
+],
+"see": [
+[
+"Read it two times. How many rows? How many chairs in each row?",
+{
+"crop": [
+46,
+-6,
+280,
+180
+],
+"k": "own"
+}
+],
+[
+"There are 4 rows. Each row has 5 chairs.",
+{
+"crop": [
+46,
+-6,
+280,
+180
+],
+"k": "own",
+"marks": [
+[
+"ring",
+60,
+1,
+210,
+40
+],
+[
+"t",
+298,
+22,
+"1",
+"r",
+30
+],
+[
+"t",
+298,
+64,
+"2",
+"r",
+30
+],
+[
+"t",
+298,
+106,
+"3",
+"r",
+30
+],
+[
+"t",
+298,
+148,
+"4",
+"r",
+30
+]
+]
+}
+],
+[
+"Draw the bar: 1 part for each row. Write 5 in each part.",
+[
+{
+"crop": [
+46,
+-6,
+280,
+180
+],
+"h": 180,
+"k": "own",
+"marks": [
+[
+"ring",
+60,
+1,
+210,
+40
+]
+]
+},
+{
+"k": "bar",
+"rows": [
+{
+"n": [
+4,
+5,
+"5",
+"o"
+],
+"top": "?"
+}
+]
+}
+]
+],
+[
+"Count in 5s, 1 row at a time. What do we say at the last row?",
+[
+{
+"crop": [
+46,
+-6,
+280,
+180
+],
+"h": 200,
+"k": "own",
+"marks": [
+[
+"t",
+298,
+22,
+"5",
+"b",
+30
+],
+[
+"t",
+298,
+64,
+"10",
+"b",
+30
+],
+[
+"t",
+298,
+106,
+"15",
+"b",
+30
+],
+[
+"t",
+298,
+148,
+"?",
+"b",
+30
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"4 × 5 = ?"
+]
+}
+]
+]
+]
+},
+"say": [
+"4 rows of 5 chairs.",
+"We multiply: 4 × 5.",
+"4 × 5 = 20."
+],
+"steps": [
+"There are 4 rows. Each row has 5 chairs.",
+"Draw a bar with 4 equal parts. Write 5 in each part.",
+"4 equal groups of 5. We write 4 × 5.",
+"Count in 5s, 4 times: 5, 10, 15, || 20.",
+"So 4 × 5 = 20. There are 20 chairs."
+],
+"why": "The rows are equal groups. We multiply the number of rows by the chairs in each row."
+}
+},
+"cd2b54643835": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Correspondence problems</small></div><b class=\"badge pb\">3</b><div class=\"prompt\">★ 5 shirts. 2 caps. How many combinations?</div><div class=\"frame\">5 × 2 = <span class=\"jbox\" data-an=\"10\"><span class=\"jd\"><span class=\"kd ans\">10</span></span></span> combinations</div><div class=\"answer\" hidden=\"\">Answer: 10</div></section>",
+"card": "<h4>Teaching point</h4><p>For each shirt, 2 caps: 5 equal groups of 2.</p><h4>How to do it</h4><ol><li>For each shirt: 2 caps.</li><li>5 × 2 = 10.</li></ol><h4>ELL access</h4><p>Students say: “For each shirt / there are *2 caps*. / Equal groups: multiply. | 5 × 2 = [10]. / There are [10] combinations.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 5 red cubes in a column. They are the shirts.</li><li>Put 2 blue cubes in a row. They are the caps.</li><li>Put a counter for each pair: 5 rows of 2.</li><li>Count the counters.</li></ol><h5>Visual</h5><ol><li>Draw a table: 5 rows, 2 columns.</li><li>Put a dot in each cell.</li><li>Count the dots.</li></ol><h5>Teacher words</h5><p>“For each shirt, 2 caps: 5 groups of 2.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 2, &quot;hit&quot;: [5, 2]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: &quot;?&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 2, &quot;answer&quot;: 10}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 2, &quot;showTotal&quot;: true}]\"></div>",
+"l": "g3-correspondence-problems",
+"q": "youdo-2",
+"write": {
+"answer": "5 × 2 = 10. There are 10 combinations.",
+"goal": "We find: how many combinations.",
+"keep": [
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"",
+""
+],
+[
+"shirt 2",
+"",
+""
+],
+[
+"shirt 3",
+"",
+""
+],
+[
+"shirt 4",
+"",
+""
+],
+[
+"shirt 5",
+"",
+""
+]
+]
+},
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2"
+],
+"hr": [
+0
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"✓"
+],
+[
+"shirt 2",
+"",
+""
+],
+[
+"shirt 3",
+"",
+""
+],
+[
+"shirt 4",
+"",
+""
+],
+[
+"shirt 5",
+"",
+""
+]
+]
+},
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"2"
+],
+[
+"shirt 2",
+"✓",
+"4"
+],
+[
+"shirt 3",
+"✓",
+"6"
+],
+[
+"shirt 4",
+"✓",
+"8"
+],
+[
+"shirt 5",
+"✓",
+"10"
+]
+]
+},
+[
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"✓"
+],
+[
+"shirt 2",
+"✓",
+"✓"
+],
+[
+"shirt 3",
+"✓",
+"✓"
+],
+[
+"shirt 4",
+"✓",
+"✓"
+],
+[
+"shirt 5",
+"✓",
+"✓"
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"5 × 2 = 10"
+]
+}
+]
+],
+"pic": {
+"first": true,
+"make": [
+[
+"Put 5 red counters in a column. They are the shirts. Put 2 blue counters in a row. They are the caps.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"col",
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+]
+],
+[
+"cu",
+[
+[
+2,
+"b"
+]
+]
+],
+{
+"gap": 40
+}
+]
+]
+}
+],
+[
+"Put the first red counter with each blue counter. How many pairs do you make?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 30
+}
+]
+]
+}
+],
+[
+"Do the same for every red counter. 5 rows of 2 pairs. How many pairs?",
+{
+"k": "gk",
+"p": [
+[
+"col",
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 30
+}
+],
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 30
+}
+],
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 30
+}
+],
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 30
+}
+],
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 30
+}
+]
+]
+]
+}
+]
+],
+"see": [
+[
+"Draw a table. Put the shirts down the side and the caps across the top.",
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"",
+""
+],
+[
+"shirt 2",
+"",
+""
+],
+[
+"shirt 3",
+"",
+""
+],
+[
+"shirt 4",
+"",
+""
+],
+[
+"shirt 5",
+"",
+""
+]
+]
+}
+],
+[
+"Each box is 1 way to wear a shirt and a cap. How many ways are in row 1?",
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2"
+],
+"hr": [
+0
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"✓"
+],
+[
+"shirt 2",
+"",
+""
+],
+[
+"shirt 3",
+"",
+""
+],
+[
+"shirt 4",
+"",
+""
+],
+[
+"shirt 5",
+"",
+""
+]
+]
+}
+],
+[
+"Each row has 2 ways. There are 5 rows. 5 × 2 = ?",
+[
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"✓"
+],
+[
+"shirt 2",
+"✓",
+"✓"
+],
+[
+"shirt 3",
+"✓",
+"✓"
+],
+[
+"shirt 4",
+"✓",
+"✓"
+],
+[
+"shirt 5",
+"✓",
+"✓"
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"5 × 2 = ?"
+]
+}
+]
+]
+]
+},
+"say": [
+"For each shirt, 2 caps.",
+"5 × 2 = 10.",
+"There are 10 combinations."
+],
+"steps": [
+"Draw a table: 5 shirts down the side, 2 caps across.",
+"1 shirt goes with every cap. Each row has 2 ways.",
+"Count in 2s, row by row: 2, 4, 6, 8, 10.",
+"So 5 × 2 = 10. There are 10 combinations."
+],
+"why": "For each one of the 5 shirts, there are 2 caps."
+}
+},
+"dfedffb14d43": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Multiply by 10</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">Work out 20 × 5.</div><div class=\"frame\">20 × 5 = <span class=\"jbox\" data-an=\"100\"><span class=\"jd\"><span class=\"kd ans\">100</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 100</div></section>",
+"card": "<h4>Teaching point</h4><p>20 is 2 tens. 2 tens × 5 = 10 tens = 100.</p><h4>How to do it</h4><ol><li>20 is 2 tens.</li><li>2 × 5 = 10. We have 10 tens.</li><li>10 tens is 100.</li></ol><h4>ELL access</h4><p>Students say: “20 is 2 *tens*. / 2 × 5 = [10]. / 2 tens × 5 = [10] tens. | 20 × 5 = [100].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 20 with ten rods. 20 is 2 tens.</li><li>Make 5 groups of 2 rods. How many tens in all?</li><li>2 × 5 = 10. There are 10 tens. Exchange 10 tens for 1 hundred. What number is it?</li></ol><h5>Visual</h5><ol><li>Draw a bar with 5 equal parts. Each part is 20.</li><li>20 is 2 tens. Each dot is 1 ten. 5 groups of 2 tens: 2 × 5 = ?</li><li>2 × 5 = 10. It is 10 tens. What number is 10 tens?</li></ol><h5>Teacher words</h5><p>“2 × 5 = 10, so 2 tens × 5 = 10 tens, which is 100.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 20, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 100}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;x&quot;, &quot;a&quot;: &quot;20&quot;, &quot;b&quot;: &quot;5&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;areamodel&quot;, &quot;a&quot;: 20, &quot;b&quot;: 5, &quot;split&quot;: &quot;place&quot;}]\"></div>",
+"l": "g3-multiply-by-10",
+"q": "exit-1",
+"write": {
+"answer": "20 × 5 = 100.",
+"goal": "We find: 20 × 5 = ?",
+"keep": [
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+2,
+0,
+{
+"lab": "20 = 2 tens"
+}
+]
+]
+},
+[
+{
+"each": 2,
+"k": "grp",
+"n": 5,
+"names": "2 tens"
+},
+{
+"k": "eq",
+"rows": [
+"2 tens × 5 = 10 tens"
+]
+}
+],
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"b10",
+0,
+10,
+0,
+{
+"lab": "10 tens"
+}
+]
+]
+]
+},
+[
+{
+"k": "bar",
+"rows": [
+{
+"n": [
+5,
+20,
+"20",
+"o"
+],
+"top": "100"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"20 × 5 = 100"
+]
+}
+]
+],
+"pic": {
+"make": [
+[
+"Make 20 with ten rods. 20 is 2 tens.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+2,
+0,
+{
+"lab": "2 tens"
+}
+]
+]
+}
+],
+[
+"Make 5 groups of 2 rods. How many tens in all?",
+{
+"k": "gk",
+"p": [
+[
+"col",
+[
+"row",
+[
+"b10",
+0,
+2,
+0,
+{
+"lab": "2 tens"
+}
+],
+[
+"b10",
+0,
+2,
+0,
+{
+"lab": "2 tens"
+}
+],
+[
+"b10",
+0,
+2,
+0,
+{
+"lab": "2 tens"
+}
+]
+],
+[
+"row",
+[
+"b10",
+0,
+2,
+0,
+{
+"lab": "2 tens"
+}
+],
+[
+"b10",
+0,
+2,
+0,
+{
+"lab": "2 tens"
+}
+]
+]
+]
+]
+}
+],
+[
+"2 × 5 = 10. There are 10 tens. Exchange 10 tens for 1 hundred. What number is it?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"b10",
+0,
+10,
+0,
+{
+"lab": "10 tens"
+}
+]
+]
+]
+}
+]
+],
+"see": [
+[
+"Draw a bar with 5 equal parts. Each part is 20.",
+{
+"k": "bar",
+"rows": [
+{
+"n": [
+5,
+20,
+"20",
+"o"
+],
+"top": "?"
+}
+]
+}
+],
+[
+"20 is 2 tens. Each dot is 1 ten. 5 groups of 2 tens: 2 × 5 = ?",
+[
+{
+"each": 2,
+"k": "grp",
+"n": 5,
+"names": "2 tens"
+},
+{
+"k": "eq",
+"rows": [
+"2 × 5 = ?"
+]
+}
+]
+],
+[
+"2 × 5 = 10. It is 10 tens. What number is 10 tens?",
+[
+{
+"each": 2,
+"k": "grp",
+"n": 5,
+"names": "2 tens"
+},
+{
+"k": "eq",
+"rows": [
+"10 tens = ?"
+]
+}
+]
+]
+]
+},
+"say": [
+"20 is 2 tens.",
+"2 × 5 = 10.",
+"10 tens is 100."
+],
+"steps": [
+"20 is 2 tens.",
+"Multiply the tens: 2 × 5 = 10. That is 10 tens.",
+"10 tens is 1 hundred: 100.",
+"So 20 × 5 = 100."
+],
+"why": "2 × 5 = 10, so 2 tens × 5 = 10 tens, which is 100."
+}
+},
+"07bd7df5ea80": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Multiply by 1 and 0</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Write a multiplication for the strawberries.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 972 180\" width=\"972\" height=\"180\"><ellipse cx=\"76\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"76\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M63.0,60 Q76.0,52 89.0,60 Q88.0,80 76.0,86 Q64.0,80 63.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M68.0,56 L76.0,48 L84.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"240\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"240\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M227.0,60 Q240.0,52 253.0,60 Q252.0,80 240.0,86 Q228.0,80 227.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M232.0,56 L240.0,48 L248.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"404\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"404\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M391.0,60 Q404.0,52 417.0,60 Q416.0,80 404.0,86 Q392.0,80 391.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M396.0,56 L404.0,48 L412.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"568\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"568\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M555.0,60 Q568.0,52 581.0,60 Q580.0,80 568.0,86 Q556.0,80 555.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M560.0,56 L568.0,48 L576.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"732\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"732\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M719.0,60 Q732.0,52 745.0,60 Q744.0,80 732.0,86 Q720.0,80 719.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M724.0,56 L732.0,48 L740.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"896\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"896\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M883.0,60 Q896.0,52 909.0,60 Q908.0,80 896.0,86 Q884.0,80 883.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M888.0,56 L896.0,48 L904.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"6\"><span class=\"jd\"><span class=\"kd ans\">6</span></span></span> × <span class=\"jbox\" data-an=\"1\"><span class=\"jd\"><span class=\"kd ans\">1</span></span></span> = <span class=\"jbox\" data-an=\"6\"><span class=\"jd\"><span class=\"kd ans\">6</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 6 × 1 = 6</div></section>",
+"card": "<h4>Teaching point</h4><p>6 plates, 1 on each: 6 × 1 = 6.</p><h4>How to do it</h4><ol><li>Count the plates: 6.</li><li>Count on 1 plate: 1.</li><li>Write 6 × 1 = 6.</li></ol><h4>ELL access</h4><p>Students say: “6 plates, *1* on each. / It is 6 *groups* of 1. / × 1 keeps the number. | 6 × 1 = [6].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take 6 paper plates.</li><li>Put 1 red counter on each plate. It is a strawberry.</li><li>Say it: 6 groups of 1. How many counters in all?</li></ol><h5>Visual</h5><ol><li>Look at the plates. How many plates are there?</li><li>Count the plates: 1, 2, 3, 4, 5, 6. There are 6 groups.</li><li>Now look at 1 plate. How many strawberries are on it?</li><li>1 strawberry on each plate. We write 6 × 1 = ?</li></ol><h5>Teacher words</h5><p>“6 groups of 1 is 6. × 1 keeps the number the same.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Strawberries&quot;], &quot;rows&quot;: [&quot;1 plate&quot;, &quot;2 plates&quot;, &quot;3 plates&quot;, &quot;4 plates&quot;, &quot;5 plates&quot;, &quot;6 plates&quot;], &quot;data&quot;: [[&quot;1&quot;], [&quot;2&quot;], [&quot;3&quot;], [&quot;4&quot;], [&quot;5&quot;], [&quot;?&quot;]], &quot;corner&quot;: &quot;Plates&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Plates&quot;, &quot;Strawberries&quot;], &quot;rows&quot;: [[&quot;1 plate&quot;, &quot;1&quot;], [&quot;2 plates&quot;, &quot;2&quot;], [&quot;3 plates&quot;, &quot;3&quot;], [&quot;4 plates&quot;, &quot;4&quot;], [&quot;5 plates&quot;, &quot;5&quot;], [&quot;6 plates&quot;, &quot;6@2&quot;]], &quot;hl&quot;: [0, 1, 5], &quot;say&quot;: [&quot;1 plate has {1} strawberry.&quot;, &quot;2 plates have |2| strawberries.&quot;, &quot;6 plates have 6 strawberries. 6 × 1 = [6]. // 6 groups of 1 is 6. // *6 × 1 = 6*.&quot;], &quot;eq&quot;: [&quot;6 × 1 =&quot;, &quot;6&quot;]}}, {&quot;k&quot;: &quot;functionmachine&quot;, &quot;input&quot;: 6, &quot;rules&quot;: [&quot;× 1&quot;], &quot;output&quot;: &quot;?&quot;, &quot;answer&quot;: 6}]\"></div>",
+"l": "g3-multiply-by-1-and-0",
+"q": "youdo-0",
+"write": {
+"answer": "6 × 1 = 6.",
+"goal": "We find: a multiplication for the strawberries.",
+"keep": [
+{
+"k": "own",
+"marks": [
+[
+"t",
+76.0,
+130.0,
+"1",
+"b",
+30
+],
+[
+"t",
+240.0,
+130.0,
+"2",
+"b",
+30
+],
+[
+"t",
+404.0,
+130.0,
+"3",
+"b",
+30
+],
+[
+"t",
+568.0,
+130.0,
+"4",
+"b",
+30
+],
+[
+"t",
+732.0,
+130.0,
+"5",
+"b",
+30
+],
+[
+"t",
+896.0,
+130.0,
+"6",
+"b",
+30
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"ring",
+46.0,
+38.0,
+60,
+60
+]
+]
+},
+[
+{
+"k": "own",
+"marks": [
+[
+"ring",
+46.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+210.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+374.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+538.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+702.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+866.0,
+38.0,
+60,
+60
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"6 × 1 = ?"
+]
+}
+],
+[
+{
+"k": "own",
+"marks": [
+[
+"t",
+76.0,
+130.0,
+"1",
+"b",
+30
+],
+[
+"t",
+240.0,
+130.0,
+"2",
+"b",
+30
+],
+[
+"t",
+404.0,
+130.0,
+"3",
+"b",
+30
+],
+[
+"t",
+568.0,
+130.0,
+"4",
+"b",
+30
+],
+[
+"t",
+732.0,
+130.0,
+"5",
+"b",
+30
+],
+[
+"t",
+896.0,
+130.0,
+"6",
+"b",
+30
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"6 × 1 = 6"
+]
+}
+]
+],
+"pic": {
+"make": [
+[
+"Take 6 paper plates.",
+{
+"k": "gk",
+"p": [
+[
+"grp",
+6,
+0,
+{
+"k": "ring"
+}
+]
+]
+}
+],
+[
+"Put 1 red counter on each plate. It is a strawberry.",
+{
+"k": "gk",
+"p": [
+[
+"grp",
+6,
+1,
+{
+"c": [
+"r"
+],
+"k": "ring",
+"lab": "1"
+}
+]
+]
+}
+],
+[
+"Say it: 6 groups of 1. How many counters in all?",
+{
+"k": "gk",
+"p": [
+[
+"grp",
+6,
+1,
+{
+"c": [
+"r"
+],
+"k": "ring",
+"lab": "1"
+}
+],
+[
+"eq",
+"6 groups of 1 = [?]",
+30
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the plates. How many plates are there?",
+{
+"k": "own"
+}
+],
+[
+"Count the plates: 1, 2, 3, 4, 5, 6. There are 6 groups.",
+{
+"k": "own",
+"marks": [
+[
+"t",
+76.0,
+130.0,
+"1",
+"b",
+30
+],
+[
+"t",
+240.0,
+130.0,
+"2",
+"b",
+30
+],
+[
+"t",
+404.0,
+130.0,
+"3",
+"b",
+30
+],
+[
+"t",
+568.0,
+130.0,
+"4",
+"b",
+30
+],
+[
+"t",
+732.0,
+130.0,
+"5",
+"b",
+30
+],
+[
+"t",
+896.0,
+130.0,
+"6",
+"b",
+30
+]
+]
+}
+],
+[
+"Now look at 1 plate. How many strawberries are on it?",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+46.0,
+38.0,
+60,
+60
+]
+]
+}
+],
+[
+"1 strawberry on each plate. We write 6 × 1 = ?",
+[
+{
+"k": "own",
+"marks": [
+[
+"ring",
+46.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+210.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+374.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+538.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+702.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+866.0,
+38.0,
+60,
+60
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"6 × 1 = ?"
+]
+}
+]
+]
+]
+},
+"say": [
+"6 plates, 1 on each.",
+"6 groups of 1.",
+"6 × 1 = 6."
+],
+"steps": [
+"Count the plates. || There are 6 plates.",
+"Look at 1 plate. || It has 1 strawberry.",
+"This is 6 groups of 1. We write 6 × 1.",
+"So 6 × 1 = 6."
+],
+"why": "6 groups of 1 is 6. × 1 keeps the number the same."
+}
+},
+"67283094a161": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Multiply by 1 and 0</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Write a multiplication for the strawberries.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 972 304\" width=\"972\" height=\"304\"><ellipse cx=\"76\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"76\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M63.0,60 Q76.0,52 89.0,60 Q88.0,80 76.0,86 Q64.0,80 63.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M68.0,56 L76.0,48 L84.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"240\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"240\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M227.0,60 Q240.0,52 253.0,60 Q252.0,80 240.0,86 Q228.0,80 227.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M232.0,56 L240.0,48 L248.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"404\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"404\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M391.0,60 Q404.0,52 417.0,60 Q416.0,80 404.0,86 Q392.0,80 391.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M396.0,56 L404.0,48 L412.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"568\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"568\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M555.0,60 Q568.0,52 581.0,60 Q580.0,80 568.0,86 Q556.0,80 555.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M560.0,56 L568.0,48 L576.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"732\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"732\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M719.0,60 Q732.0,52 745.0,60 Q744.0,80 732.0,86 Q720.0,80 719.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M724.0,56 L732.0,48 L740.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"896\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"896\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M883.0,60 Q896.0,52 909.0,60 Q908.0,80 896.0,86 Q884.0,80 883.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M888.0,56 L896.0,48 L904.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"76\" cy=\"202\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"76\" cy=\"202\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M63.0,184 Q76.0,176 89.0,184 Q88.0,204 76.0,210 Q64.0,204 63.0,184Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M68.0,180 L76.0,172 L84.0,180\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"7\"><span class=\"jd\"><span class=\"kd ans\">7</span></span></span> × <span class=\"jbox\" data-an=\"1\"><span class=\"jd\"><span class=\"kd ans\">1</span></span></span> = <span class=\"jbox\" data-an=\"7\"><span class=\"jd\"><span class=\"kd ans\">7</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 7 × 1 = 7</div></section>",
+"card": "<h4>Teaching point</h4><p>7 plates, 1 on each: 7 × 1 = 7.</p><h4>How to do it</h4><ol><li>Count the plates: 7.</li><li>Count on 1 plate: 1.</li><li>Write 7 × 1 = 7.</li></ol><h4>ELL access</h4><p>Students say: “7 plates, *1* on each. / It is 7 *groups* of 1. / × 1 keeps the number. | 7 × 1 = [7].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take 7 paper plates.</li><li>Put 1 red counter on each plate. It is a strawberry.</li><li>Say it: 7 groups of 1. How many counters in all?</li></ol><h5>Visual</h5><ol><li>Look at the plates. How many plates are there?</li><li>Count the plates: 1, 2, 3, 4, 5, 6, 7. There are 7 groups.</li><li>Now look at 1 plate. How many strawberries are on it?</li><li>1 strawberry on each plate. We write 7 × 1 = ?</li></ol><h5>Teacher words</h5><p>“7 groups of 1 is 7. × 1 keeps the number the same.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Strawberries&quot;], &quot;rows&quot;: [&quot;1 plate&quot;, &quot;2 plates&quot;, &quot;3 plates&quot;, &quot;4 plates&quot;, &quot;5 plates&quot;, &quot;6 plates&quot;, &quot;7 plates&quot;], &quot;data&quot;: [[&quot;1&quot;], [&quot;2&quot;], [&quot;3&quot;], [&quot;4&quot;], [&quot;5&quot;], [&quot;6&quot;], [&quot;?&quot;]], &quot;corner&quot;: &quot;Plates&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Plates&quot;, &quot;Strawberries&quot;], &quot;rows&quot;: [[&quot;1 plate&quot;, &quot;1&quot;], [&quot;2 plates&quot;, &quot;2&quot;], [&quot;3 plates&quot;, &quot;3&quot;], [&quot;4 plates&quot;, &quot;4&quot;], [&quot;5 plates&quot;, &quot;5&quot;], [&quot;6 plates&quot;, &quot;6&quot;], [&quot;7 plates&quot;, &quot;7@2&quot;]], &quot;hl&quot;: [0, 1, 6], &quot;say&quot;: [&quot;1 plate has {1} strawberry.&quot;, &quot;2 plates have |2| strawberries.&quot;, &quot;7 plates have 7 strawberries. 7 × 1 = [7]. // 7 groups of 1 is 7. // *7 × 1 = 7*.&quot;], &quot;eq&quot;: [&quot;7 × 1 =&quot;, &quot;7&quot;]}}, {&quot;k&quot;: &quot;functionmachine&quot;, &quot;input&quot;: 7, &quot;rules&quot;: [&quot;× 1&quot;], &quot;output&quot;: &quot;?&quot;, &quot;answer&quot;: 7}]\"></div>",
+"l": "g3-multiply-by-1-and-0",
+"q": "youdo-0",
+"write": {
+"answer": "7 × 1 = 7.",
+"goal": "We find: a multiplication for the strawberries.",
+"keep": [
+{
+"k": "own",
+"marks": [
+[
+"t",
+76.0,
+130.0,
+"1",
+"b",
+30
+],
+[
+"t",
+240.0,
+130.0,
+"2",
+"b",
+30
+],
+[
+"t",
+404.0,
+130.0,
+"3",
+"b",
+30
+],
+[
+"t",
+568.0,
+130.0,
+"4",
+"b",
+30
+],
+[
+"t",
+732.0,
+130.0,
+"5",
+"b",
+30
+],
+[
+"t",
+896.0,
+130.0,
+"6",
+"b",
+30
+],
+[
+"t",
+76.0,
+254.0,
+"7",
+"b",
+30
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"ring",
+46.0,
+38.0,
+60,
+60
+]
+]
+},
+[
+{
+"k": "own",
+"marks": [
+[
+"ring",
+46.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+210.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+374.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+538.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+702.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+866.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+46.0,
+162.0,
+60,
+60
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"7 × 1 = ?"
+]
+}
+],
+[
+{
+"k": "own",
+"marks": [
+[
+"t",
+76.0,
+130.0,
+"1",
+"b",
+30
+],
+[
+"t",
+240.0,
+130.0,
+"2",
+"b",
+30
+],
+[
+"t",
+404.0,
+130.0,
+"3",
+"b",
+30
+],
+[
+"t",
+568.0,
+130.0,
+"4",
+"b",
+30
+],
+[
+"t",
+732.0,
+130.0,
+"5",
+"b",
+30
+],
+[
+"t",
+896.0,
+130.0,
+"6",
+"b",
+30
+],
+[
+"t",
+76.0,
+254.0,
+"7",
+"b",
+30
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"7 × 1 = 7"
+]
+}
+]
+],
+"pic": {
+"make": [
+[
+"Take 7 paper plates.",
+{
+"k": "gk",
+"p": [
+[
+"grp",
+7,
+0,
+{
+"k": "ring"
+}
+]
+]
+}
+],
+[
+"Put 1 red counter on each plate. It is a strawberry.",
+{
+"k": "gk",
+"p": [
+[
+"grp",
+7,
+1,
+{
+"c": [
+"r"
+],
+"k": "ring",
+"lab": "1"
+}
+]
+]
+}
+],
+[
+"Say it: 7 groups of 1. How many counters in all?",
+{
+"k": "gk",
+"p": [
+[
+"grp",
+7,
+1,
+{
+"c": [
+"r"
+],
+"k": "ring",
+"lab": "1"
+}
+],
+[
+"eq",
+"7 groups of 1 = [?]",
+30
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the plates. How many plates are there?",
+{
+"k": "own"
+}
+],
+[
+"Count the plates: 1, 2, 3, 4, 5, 6, 7. There are 7 groups.",
+{
+"k": "own",
+"marks": [
+[
+"t",
+76.0,
+130.0,
+"1",
+"b",
+30
+],
+[
+"t",
+240.0,
+130.0,
+"2",
+"b",
+30
+],
+[
+"t",
+404.0,
+130.0,
+"3",
+"b",
+30
+],
+[
+"t",
+568.0,
+130.0,
+"4",
+"b",
+30
+],
+[
+"t",
+732.0,
+130.0,
+"5",
+"b",
+30
+],
+[
+"t",
+896.0,
+130.0,
+"6",
+"b",
+30
+],
+[
+"t",
+76.0,
+254.0,
+"7",
+"b",
+30
+]
+]
+}
+],
+[
+"Now look at 1 plate. How many strawberries are on it?",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+46.0,
+38.0,
+60,
+60
+]
+]
+}
+],
+[
+"1 strawberry on each plate. We write 7 × 1 = ?",
+[
+{
+"k": "own",
+"marks": [
+[
+"ring",
+46.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+210.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+374.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+538.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+702.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+866.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+46.0,
+162.0,
+60,
+60
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"7 × 1 = ?"
+]
+}
+]
+]
+]
+},
+"say": [
+"7 plates, 1 on each.",
+"7 groups of 1.",
+"7 × 1 = 7."
+],
+"steps": [
+"Count the plates. || There are 7 plates.",
+"Look at 1 plate. || It has 1 strawberry.",
+"This is 7 groups of 1. We write 7 × 1.",
+"So 7 × 1 = 7."
+],
+"why": "7 groups of 1 is 7. × 1 keeps the number the same."
+}
+},
+"bedb74729102": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Correspondence problems</small></div><b class=\"badge pb\">3</b><div class=\"prompt\">★ 6 shirts. 5 caps. How many combinations?</div><div class=\"frame\">5 × 2 = <span class=\"jbox\" data-an=\"30\"><span class=\"jd\"><span class=\"kd ans\">30</span></span></span> combinations</div><div class=\"answer\" hidden=\"\">Answer: 30</div></section>",
+"card": "<h4>Teaching point</h4><p>For each shirt, 5 caps: 6 equal groups of 5.</p><h4>How to do it</h4><ol><li>For each shirt: 5 caps.</li><li>6 × 5 = 30.</li></ol><h4>ELL access</h4><p>Students say: “For each shirt / there are *5 caps*. / Equal groups: multiply. | 6 × 5 = [30]. / There are [30] combinations.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 6 red cubes in a column. They are the shirts.</li><li>Put 5 blue cubes in a row. They are the caps.</li><li>Put a counter for each pair: 6 rows of 5.</li><li>Count the counters.</li></ol><h5>Visual</h5><ol><li>Draw a table: 6 rows, 5 columns.</li><li>Put a dot in each cell.</li><li>Count the dots.</li></ol><h5>Teacher words</h5><p>“For each shirt, 5 caps: 6 groups of 5.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 5, &quot;hit&quot;: [6, 5]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: &quot;?&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 5, &quot;answer&quot;: 30}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 6, &quot;cols&quot;: 5, &quot;showTotal&quot;: true}]\"></div>",
+"l": "g3-correspondence-problems",
+"q": "youdo-2",
+"write": {
+"answer": "6 × 5 = 30. There are 30 combinations.",
+"goal": "We find: how many combinations.",
+"keep": [
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2",
+"cap 3",
+"cap 4",
+"cap 5"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 2",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 3",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 4",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 5",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 6",
+"",
+"",
+"",
+"",
+""
+]
+]
+},
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2",
+"cap 3",
+"cap 4",
+"cap 5"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 2",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 3",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 4",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 5",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 6",
+"",
+"",
+"",
+"",
+""
+]
+],
+"hr": [
+0
+]
+},
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2",
+"cap 3",
+"cap 4",
+"cap 5"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"✓",
+"✓",
+"✓",
+"5"
+],
+[
+"shirt 2",
+"✓",
+"✓",
+"✓",
+"✓",
+"10"
+],
+[
+"shirt 3",
+"✓",
+"✓",
+"✓",
+"✓",
+"15"
+],
+[
+"shirt 4",
+"✓",
+"✓",
+"✓",
+"✓",
+"20"
+],
+[
+"shirt 5",
+"✓",
+"✓",
+"✓",
+"✓",
+"25"
+],
+[
+"shirt 6",
+"✓",
+"✓",
+"✓",
+"✓",
+"30"
+]
+]
+},
+[
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2",
+"cap 3",
+"cap 4",
+"cap 5"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 2",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 3",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 4",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 5",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 6",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"6 × 5 = 30"
+]
+}
+]
+],
+"pic": {
+"first": true,
+"make": [
+[
+"Put 6 red counters in a column. They are the shirts. Put 5 blue counters in a row. They are the caps.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"col",
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+]
+],
+[
+"cu",
+[
+[
+5,
+"b"
+]
+]
+],
+{
+"gap": 40
+}
+]
+]
+}
+],
+[
+"Put the first red counter with each blue counter. How many pairs do you make?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 16
+}
+]
+]
+}
+],
+[
+"Do the same for every red counter. 6 rows of 5 pairs. How many pairs?",
+{
+"k": "gk",
+"p": [
+[
+"col",
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 16
+}
+],
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 16
+}
+],
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 16
+}
+],
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 16
+}
+],
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 16
+}
+],
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 16
+}
+]
+]
+]
+}
+]
+],
+"see": [
+[
+"Draw a table. Put the shirts down the side and the caps across the top.",
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2",
+"cap 3",
+"cap 4",
+"cap 5"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 2",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 3",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 4",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 5",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 6",
+"",
+"",
+"",
+"",
+""
+]
+]
+}
+],
+[
+"Each box is 1 way to wear a shirt and a cap. How many ways are in row 1?",
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2",
+"cap 3",
+"cap 4",
+"cap 5"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 2",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 3",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 4",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 5",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 6",
+"",
+"",
+"",
+"",
+""
+]
+],
+"hr": [
+0
+]
+}
+],
+[
+"Each row has 5 ways. There are 6 rows. 6 × 5 = ?",
+[
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2",
+"cap 3",
+"cap 4",
+"cap 5"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 2",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 3",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 4",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 5",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 6",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"6 × 5 = ?"
+]
+}
+]
+]
+]
+},
+"say": [
+"For each shirt, 5 caps.",
+"6 × 5 = 30.",
+"There are 30 combinations."
+],
+"steps": [
+"Draw a table: 6 shirts down the side, 5 caps across.",
+"1 shirt goes with every cap. Each row has 5 ways.",
+"Count in 5s, row by row: 5, 10, 15, 20, 25, 30.",
+"So 6 × 5 = 30. There are 30 combinations."
+],
+"why": "For each one of the 6 shirts, there are 5 caps."
+}
+},
+"8eb147f1d213": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Convert between analogue and digital times</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Write the digital time.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 200 200\" width=\"236\" height=\"236\" role=\"img\" aria-label=\"clock showing 5:40\" class=\"aclock\"><circle data-cell=\"0\" cx=\"100\" cy=\"100\" r=\"94\" fill=\"white\" stroke=\"#222\" stroke-width=\"5\"></circle><line x1=\"100.00\" y1=\"10.00\" x2=\"100.00\" y2=\"20.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"109.41\" y1=\"10.49\" x2=\"108.88\" y2=\"15.47\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"118.71\" y1=\"11.97\" x2=\"117.67\" y2=\"16.86\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"127.81\" y1=\"14.40\" x2=\"126.27\" y2=\"19.16\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"136.61\" y1=\"17.78\" x2=\"134.57\" y2=\"22.35\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"145.00\" y1=\"22.06\" x2=\"140.00\" y2=\"30.72\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"152.90\" y1=\"27.19\" x2=\"149.96\" y2=\"31.23\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"160.22\" y1=\"33.12\" x2=\"156.88\" y2=\"36.83\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"166.88\" y1=\"39.78\" x2=\"163.17\" y2=\"43.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"172.81\" y1=\"47.10\" x2=\"168.77\" y2=\"50.04\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"177.94\" y1=\"55.00\" x2=\"169.28\" y2=\"60.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"182.22\" y1=\"63.39\" x2=\"177.65\" y2=\"65.43\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"185.60\" y1=\"72.19\" x2=\"180.84\" y2=\"73.73\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"188.03\" y1=\"81.29\" x2=\"183.14\" y2=\"82.33\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"189.51\" y1=\"90.59\" x2=\"184.53\" y2=\"91.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"190.00\" y1=\"100.00\" x2=\"180.00\" y2=\"100.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"189.51\" y1=\"109.41\" x2=\"184.53\" y2=\"108.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"188.03\" y1=\"118.71\" x2=\"183.14\" y2=\"117.67\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"185.60\" y1=\"127.81\" x2=\"180.84\" y2=\"126.27\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"182.22\" y1=\"136.61\" x2=\"177.65\" y2=\"134.57\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"177.94\" y1=\"145.00\" x2=\"169.28\" y2=\"140.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"172.81\" y1=\"152.90\" x2=\"168.77\" y2=\"149.96\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"166.88\" y1=\"160.22\" x2=\"163.17\" y2=\"156.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"160.22\" y1=\"166.88\" x2=\"156.88\" y2=\"163.17\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"152.90\" y1=\"172.81\" x2=\"149.96\" y2=\"168.77\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"145.00\" y1=\"177.94\" x2=\"140.00\" y2=\"169.28\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"136.61\" y1=\"182.22\" x2=\"134.57\" y2=\"177.65\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"127.81\" y1=\"185.60\" x2=\"126.27\" y2=\"180.84\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"118.71\" y1=\"188.03\" x2=\"117.67\" y2=\"183.14\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"109.41\" y1=\"189.51\" x2=\"108.88\" y2=\"184.53\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"100.00\" y1=\"190.00\" x2=\"100.00\" y2=\"180.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"90.59\" y1=\"189.51\" x2=\"91.12\" y2=\"184.53\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"81.29\" y1=\"188.03\" x2=\"82.33\" y2=\"183.14\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"72.19\" y1=\"185.60\" x2=\"73.73\" y2=\"180.84\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"63.39\" y1=\"182.22\" x2=\"65.43\" y2=\"177.65\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"55.00\" y1=\"177.94\" x2=\"60.00\" y2=\"169.28\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"47.10\" y1=\"172.81\" x2=\"50.04\" y2=\"168.77\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"39.78\" y1=\"166.88\" x2=\"43.12\" y2=\"163.17\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"33.12\" y1=\"160.22\" x2=\"36.83\" y2=\"156.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"27.19\" y1=\"152.90\" x2=\"31.23\" y2=\"149.96\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"22.06\" y1=\"145.00\" x2=\"30.72\" y2=\"140.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"17.78\" y1=\"136.61\" x2=\"22.35\" y2=\"134.57\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"14.40\" y1=\"127.81\" x2=\"19.16\" y2=\"126.27\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"11.97\" y1=\"118.71\" x2=\"16.86\" y2=\"117.67\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"10.49\" y1=\"109.41\" x2=\"15.47\" y2=\"108.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"10.00\" y1=\"100.00\" x2=\"20.00\" y2=\"100.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"10.49\" y1=\"90.59\" x2=\"15.47\" y2=\"91.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"11.97\" y1=\"81.29\" x2=\"16.86\" y2=\"82.33\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"14.40\" y1=\"72.19\" x2=\"19.16\" y2=\"73.73\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"17.78\" y1=\"63.39\" x2=\"22.35\" y2=\"65.43\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"22.06\" y1=\"55.00\" x2=\"30.72\" y2=\"60.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"27.19\" y1=\"47.10\" x2=\"31.23\" y2=\"50.04\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"33.12\" y1=\"39.78\" x2=\"36.83\" y2=\"43.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"39.78\" y1=\"33.12\" x2=\"43.12\" y2=\"36.83\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"47.10\" y1=\"27.19\" x2=\"50.04\" y2=\"31.23\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"55.00\" y1=\"22.06\" x2=\"60.00\" y2=\"30.72\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"63.39\" y1=\"17.78\" x2=\"65.43\" y2=\"22.35\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"72.19\" y1=\"14.40\" x2=\"73.73\" y2=\"19.16\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"81.29\" y1=\"11.97\" x2=\"82.33\" y2=\"16.86\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"90.59\" y1=\"10.49\" x2=\"91.12\" y2=\"15.47\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"100\" y1=\"100\" x2=\"46.31\" y2=\"131.00\" stroke=\"#D32F2F\" stroke-width=\"5.5\" stroke-linecap=\"round\"></line><line x1=\"100\" y1=\"100\" x2=\"106.95\" y2=\"139.39\" stroke=\"#1565C0\" stroke-width=\"11\" stroke-linecap=\"round\"></line><circle data-cell=\"0\" cx=\"100\" cy=\"100\" r=\"6.5\" fill=\"#222\"></circle><text x=\"133.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">1</text><text x=\"133.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">1</text><text x=\"157.16\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">2</text><text x=\"157.16\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">2</text><text x=\"166.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">3</text><text x=\"166.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">3</text><text x=\"157.16\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">4</text><text x=\"157.16\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">4</text><text x=\"133.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">5</text><text x=\"133.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">5</text><text x=\"100.00\" y=\"166.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">6</text><text x=\"100.00\" y=\"166.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">6</text><text x=\"67.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">7</text><text x=\"67.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">7</text><text x=\"42.84\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">8</text><text x=\"42.84\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">8</text><text x=\"34.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">9</text><text x=\"34.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">9</text><text x=\"42.84\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">10</text><text x=\"42.84\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">10</text><text x=\"67.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">11</text><text x=\"67.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">11</text><text x=\"100.00\" y=\"34.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">12</text><text x=\"100.00\" y=\"34.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">12</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"5:40\"><span class=\"jd\"><span class=\"kd ans\">5:40</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 5:40</div></section>",
+"card": "<h4>Teaching point</h4><p>The long hand shows 40 minutes. The short hand has gone past 5. It is 5:40.</p><h4>How to do it</h4><ol><li>Count in 5s to the long hand: 40.</li><li>The short hand is past 5. The hour is 5.</li><li>Write 5:40.</li></ol><h4>ELL access</h4><p>Students say: “The long hand / counts *minutes* in 5s. | The short hand / is past 5. / It is [5:40].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Set a geared clock to match the clock on the page.</li><li>Turn the long hand back to 12.</li><li>Turn it on. Count in 5s past each number.</li><li>Point to the number the short hand has gone past.</li></ol><h5>Visual</h5><ol><li>Draw a number line from 0 to 60.</li><li>Jump in 5s to the long hand.</li><li>Read the minutes past.</li></ol><h5>Teacher words</h5><p>“From one number to the next is 5 minutes. It is 5:40.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;5:40&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [{&quot;at&quot;: 40, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 40}], &quot;label&quot;: &quot;Minutes past the hour&quot;}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 5, &quot;ask&quot;: [8], &quot;answer&quot;: 40}]\"></div>",
+"l": "g3-convert-between-analogue-and-digital-times",
+"q": "youdo-0",
+"write": {
+"answer": "The time is 5:40.",
+"goal": "We find: what time the clock shows.",
+"keep": [
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"r",
+24
+]
+]
+},
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"k": "own",
+"marks": [
+[
+"ring",
+120.0,
+144.2,
+26,
+26
+],
+[
+"ring",
+87.0,
+153.0,
+26,
+26
+]
+]
+},
+[
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"h": 250,
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"r",
+24
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"5 : ?"
+]
+}
+],
+[
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"h": 250,
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"r",
+24
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"5:40"
+]
+}
+]
+],
+"say": [
+"Count in 5s to the long hand.",
+"The short hand is past 5.",
+"It is 5:40."
+],
+"steps": [
+"Start at 12. Count in 5s to the long hand: 5, 10, 15, 20, 25, 30, 35, 40.",
+"The short hand is between 5 and 6. || It has gone past 5. The hour is 5.",
+"Write the hour, then :, then the minutes with 2 digits.",
+"So the time is 5:40."
+],
+"why": "The long hand shows 40 minutes, and the short hand has gone past 5."
+}
+},
+"a1ac666392d5": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Convert between analogue and digital times</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Write the digital time.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 200 200\" width=\"236\" height=\"236\" role=\"img\" aria-label=\"clock showing 4:40\" class=\"aclock\"><circle data-cell=\"0\" cx=\"100\" cy=\"100\" r=\"94\" fill=\"white\" stroke=\"#222\" stroke-width=\"5\"></circle><line x1=\"100.00\" y1=\"10.00\" x2=\"100.00\" y2=\"20.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"109.41\" y1=\"10.49\" x2=\"108.88\" y2=\"15.47\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"118.71\" y1=\"11.97\" x2=\"117.67\" y2=\"16.86\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"127.81\" y1=\"14.40\" x2=\"126.27\" y2=\"19.16\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"136.61\" y1=\"17.78\" x2=\"134.57\" y2=\"22.35\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"145.00\" y1=\"22.06\" x2=\"140.00\" y2=\"30.72\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"152.90\" y1=\"27.19\" x2=\"149.96\" y2=\"31.23\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"160.22\" y1=\"33.12\" x2=\"156.88\" y2=\"36.83\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"166.88\" y1=\"39.78\" x2=\"163.17\" y2=\"43.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"172.81\" y1=\"47.10\" x2=\"168.77\" y2=\"50.04\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"177.94\" y1=\"55.00\" x2=\"169.28\" y2=\"60.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"182.22\" y1=\"63.39\" x2=\"177.65\" y2=\"65.43\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"185.60\" y1=\"72.19\" x2=\"180.84\" y2=\"73.73\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"188.03\" y1=\"81.29\" x2=\"183.14\" y2=\"82.33\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"189.51\" y1=\"90.59\" x2=\"184.53\" y2=\"91.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"190.00\" y1=\"100.00\" x2=\"180.00\" y2=\"100.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"189.51\" y1=\"109.41\" x2=\"184.53\" y2=\"108.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"188.03\" y1=\"118.71\" x2=\"183.14\" y2=\"117.67\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"185.60\" y1=\"127.81\" x2=\"180.84\" y2=\"126.27\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"182.22\" y1=\"136.61\" x2=\"177.65\" y2=\"134.57\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"177.94\" y1=\"145.00\" x2=\"169.28\" y2=\"140.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"172.81\" y1=\"152.90\" x2=\"168.77\" y2=\"149.96\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"166.88\" y1=\"160.22\" x2=\"163.17\" y2=\"156.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"160.22\" y1=\"166.88\" x2=\"156.88\" y2=\"163.17\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"152.90\" y1=\"172.81\" x2=\"149.96\" y2=\"168.77\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"145.00\" y1=\"177.94\" x2=\"140.00\" y2=\"169.28\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"136.61\" y1=\"182.22\" x2=\"134.57\" y2=\"177.65\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"127.81\" y1=\"185.60\" x2=\"126.27\" y2=\"180.84\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"118.71\" y1=\"188.03\" x2=\"117.67\" y2=\"183.14\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"109.41\" y1=\"189.51\" x2=\"108.88\" y2=\"184.53\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"100.00\" y1=\"190.00\" x2=\"100.00\" y2=\"180.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"90.59\" y1=\"189.51\" x2=\"91.12\" y2=\"184.53\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"81.29\" y1=\"188.03\" x2=\"82.33\" y2=\"183.14\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"72.19\" y1=\"185.60\" x2=\"73.73\" y2=\"180.84\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"63.39\" y1=\"182.22\" x2=\"65.43\" y2=\"177.65\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"55.00\" y1=\"177.94\" x2=\"60.00\" y2=\"169.28\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"47.10\" y1=\"172.81\" x2=\"50.04\" y2=\"168.77\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"39.78\" y1=\"166.88\" x2=\"43.12\" y2=\"163.17\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"33.12\" y1=\"160.22\" x2=\"36.83\" y2=\"156.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"27.19\" y1=\"152.90\" x2=\"31.23\" y2=\"149.96\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"22.06\" y1=\"145.00\" x2=\"30.72\" y2=\"140.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"17.78\" y1=\"136.61\" x2=\"22.35\" y2=\"134.57\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"14.40\" y1=\"127.81\" x2=\"19.16\" y2=\"126.27\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"11.97\" y1=\"118.71\" x2=\"16.86\" y2=\"117.67\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"10.49\" y1=\"109.41\" x2=\"15.47\" y2=\"108.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"10.00\" y1=\"100.00\" x2=\"20.00\" y2=\"100.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"10.49\" y1=\"90.59\" x2=\"15.47\" y2=\"91.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"11.97\" y1=\"81.29\" x2=\"16.86\" y2=\"82.33\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"14.40\" y1=\"72.19\" x2=\"19.16\" y2=\"73.73\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"17.78\" y1=\"63.39\" x2=\"22.35\" y2=\"65.43\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"22.06\" y1=\"55.00\" x2=\"30.72\" y2=\"60.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"27.19\" y1=\"47.10\" x2=\"31.23\" y2=\"50.04\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"33.12\" y1=\"39.78\" x2=\"36.83\" y2=\"43.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"39.78\" y1=\"33.12\" x2=\"43.12\" y2=\"36.83\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"47.10\" y1=\"27.19\" x2=\"50.04\" y2=\"31.23\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"55.00\" y1=\"22.06\" x2=\"60.00\" y2=\"30.72\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"63.39\" y1=\"17.78\" x2=\"65.43\" y2=\"22.35\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"72.19\" y1=\"14.40\" x2=\"73.73\" y2=\"19.16\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"81.29\" y1=\"11.97\" x2=\"82.33\" y2=\"16.86\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"90.59\" y1=\"10.49\" x2=\"91.12\" y2=\"15.47\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"100\" y1=\"100\" x2=\"46.31\" y2=\"131.00\" stroke=\"#D32F2F\" stroke-width=\"5.5\" stroke-linecap=\"round\"></line><line x1=\"100\" y1=\"100\" x2=\"125.71\" y2=\"130.64\" stroke=\"#1565C0\" stroke-width=\"11\" stroke-linecap=\"round\"></line><circle data-cell=\"0\" cx=\"100\" cy=\"100\" r=\"6.5\" fill=\"#222\"></circle><text x=\"133.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">1</text><text x=\"133.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">1</text><text x=\"157.16\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">2</text><text x=\"157.16\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">2</text><text x=\"166.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">3</text><text x=\"166.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">3</text><text x=\"157.16\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">4</text><text x=\"157.16\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">4</text><text x=\"133.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">5</text><text x=\"133.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">5</text><text x=\"100.00\" y=\"166.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">6</text><text x=\"100.00\" y=\"166.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">6</text><text x=\"67.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">7</text><text x=\"67.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">7</text><text x=\"42.84\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">8</text><text x=\"42.84\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">8</text><text x=\"34.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">9</text><text x=\"34.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">9</text><text x=\"42.84\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">10</text><text x=\"42.84\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">10</text><text x=\"67.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">11</text><text x=\"67.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">11</text><text x=\"100.00\" y=\"34.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">12</text><text x=\"100.00\" y=\"34.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">12</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"4:40\"><span class=\"jd\"><span class=\"kd ans\">4:40</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 4:40</div></section>",
+"card": "<h4>Teaching point</h4><p>The long hand shows 40 minutes. The short hand has gone past 4. It is 4:40.</p><h4>How to do it</h4><ol><li>Count in 5s to the long hand: 40.</li><li>The short hand is past 4. The hour is 4.</li><li>Write 4:40.</li></ol><h4>ELL access</h4><p>Students say: “The long hand / counts *minutes* in 5s. | The short hand / is past 4. / It is [4:40].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Set a geared clock to match the clock on the page.</li><li>Turn the long hand back to 12.</li><li>Turn it on. Count in 5s past each number.</li><li>Point to the number the short hand has gone past.</li></ol><h5>Visual</h5><ol><li>Draw a number line from 0 to 60.</li><li>Jump in 5s to the long hand.</li><li>Read the minutes past.</li></ol><h5>Teacher words</h5><p>“From one number to the next is 5 minutes. It is 4:40.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;4:40&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [{&quot;at&quot;: 40, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 40}], &quot;label&quot;: &quot;Minutes past the hour&quot;}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 5, &quot;ask&quot;: [8], &quot;answer&quot;: 40}]\"></div>",
+"l": "g3-convert-between-analogue-and-digital-times",
+"q": "youdo-0",
+"write": {
+"answer": "The time is 4:40.",
+"goal": "We find: what time the clock shows.",
+"keep": [
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"r",
+24
+]
+]
+},
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"k": "own",
+"marks": [
+[
+"ring",
+144.2,
+120.0,
+26,
+26
+],
+[
+"ring",
+120.0,
+144.2,
+26,
+26
+]
+]
+},
+[
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"h": 250,
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"r",
+24
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"4 : ?"
+]
+}
+],
+[
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"h": 250,
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"r",
+24
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"4:40"
+]
+}
+]
+],
+"say": [
+"Count in 5s to the long hand.",
+"The short hand is past 4.",
+"It is 4:40."
+],
+"steps": [
+"Start at 12. Count in 5s to the long hand: 5, 10, 15, 20, 25, 30, 35, 40.",
+"The short hand is between 4 and 5. || It has gone past 4. The hour is 4.",
+"Write the hour, then :, then the minutes with 2 digits.",
+"So the time is 4:40."
+],
+"why": "The long hand shows 40 minutes, and the short hand has gone past 4."
+}
+},
+"1a06c07c529e": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Convert between analogue and digital times</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★ It is morning. Write the digital time.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 200 200\" width=\"236\" height=\"236\" role=\"img\" aria-label=\"clock showing 7:45\" class=\"aclock\"><circle data-cell=\"0\" cx=\"100\" cy=\"100\" r=\"94\" fill=\"white\" stroke=\"#222\" stroke-width=\"5\"></circle><line x1=\"100.00\" y1=\"10.00\" x2=\"100.00\" y2=\"20.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"109.41\" y1=\"10.49\" x2=\"108.88\" y2=\"15.47\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"118.71\" y1=\"11.97\" x2=\"117.67\" y2=\"16.86\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"127.81\" y1=\"14.40\" x2=\"126.27\" y2=\"19.16\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"136.61\" y1=\"17.78\" x2=\"134.57\" y2=\"22.35\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"145.00\" y1=\"22.06\" x2=\"140.00\" y2=\"30.72\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"152.90\" y1=\"27.19\" x2=\"149.96\" y2=\"31.23\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"160.22\" y1=\"33.12\" x2=\"156.88\" y2=\"36.83\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"166.88\" y1=\"39.78\" x2=\"163.17\" y2=\"43.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"172.81\" y1=\"47.10\" x2=\"168.77\" y2=\"50.04\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"177.94\" y1=\"55.00\" x2=\"169.28\" y2=\"60.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"182.22\" y1=\"63.39\" x2=\"177.65\" y2=\"65.43\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"185.60\" y1=\"72.19\" x2=\"180.84\" y2=\"73.73\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"188.03\" y1=\"81.29\" x2=\"183.14\" y2=\"82.33\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"189.51\" y1=\"90.59\" x2=\"184.53\" y2=\"91.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"190.00\" y1=\"100.00\" x2=\"180.00\" y2=\"100.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"189.51\" y1=\"109.41\" x2=\"184.53\" y2=\"108.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"188.03\" y1=\"118.71\" x2=\"183.14\" y2=\"117.67\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"185.60\" y1=\"127.81\" x2=\"180.84\" y2=\"126.27\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"182.22\" y1=\"136.61\" x2=\"177.65\" y2=\"134.57\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"177.94\" y1=\"145.00\" x2=\"169.28\" y2=\"140.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"172.81\" y1=\"152.90\" x2=\"168.77\" y2=\"149.96\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"166.88\" y1=\"160.22\" x2=\"163.17\" y2=\"156.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"160.22\" y1=\"166.88\" x2=\"156.88\" y2=\"163.17\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"152.90\" y1=\"172.81\" x2=\"149.96\" y2=\"168.77\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"145.00\" y1=\"177.94\" x2=\"140.00\" y2=\"169.28\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"136.61\" y1=\"182.22\" x2=\"134.57\" y2=\"177.65\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"127.81\" y1=\"185.60\" x2=\"126.27\" y2=\"180.84\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"118.71\" y1=\"188.03\" x2=\"117.67\" y2=\"183.14\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"109.41\" y1=\"189.51\" x2=\"108.88\" y2=\"184.53\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"100.00\" y1=\"190.00\" x2=\"100.00\" y2=\"180.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"90.59\" y1=\"189.51\" x2=\"91.12\" y2=\"184.53\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"81.29\" y1=\"188.03\" x2=\"82.33\" y2=\"183.14\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"72.19\" y1=\"185.60\" x2=\"73.73\" y2=\"180.84\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"63.39\" y1=\"182.22\" x2=\"65.43\" y2=\"177.65\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"55.00\" y1=\"177.94\" x2=\"60.00\" y2=\"169.28\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"47.10\" y1=\"172.81\" x2=\"50.04\" y2=\"168.77\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"39.78\" y1=\"166.88\" x2=\"43.12\" y2=\"163.17\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"33.12\" y1=\"160.22\" x2=\"36.83\" y2=\"156.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"27.19\" y1=\"152.90\" x2=\"31.23\" y2=\"149.96\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"22.06\" y1=\"145.00\" x2=\"30.72\" y2=\"140.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"17.78\" y1=\"136.61\" x2=\"22.35\" y2=\"134.57\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"14.40\" y1=\"127.81\" x2=\"19.16\" y2=\"126.27\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"11.97\" y1=\"118.71\" x2=\"16.86\" y2=\"117.67\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"10.49\" y1=\"109.41\" x2=\"15.47\" y2=\"108.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"10.00\" y1=\"100.00\" x2=\"20.00\" y2=\"100.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"10.49\" y1=\"90.59\" x2=\"15.47\" y2=\"91.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"11.97\" y1=\"81.29\" x2=\"16.86\" y2=\"82.33\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"14.40\" y1=\"72.19\" x2=\"19.16\" y2=\"73.73\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"17.78\" y1=\"63.39\" x2=\"22.35\" y2=\"65.43\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"22.06\" y1=\"55.00\" x2=\"30.72\" y2=\"60.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"27.19\" y1=\"47.10\" x2=\"31.23\" y2=\"50.04\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"33.12\" y1=\"39.78\" x2=\"36.83\" y2=\"43.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"39.78\" y1=\"33.12\" x2=\"43.12\" y2=\"36.83\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"47.10\" y1=\"27.19\" x2=\"50.04\" y2=\"31.23\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"55.00\" y1=\"22.06\" x2=\"60.00\" y2=\"30.72\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"63.39\" y1=\"17.78\" x2=\"65.43\" y2=\"22.35\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"72.19\" y1=\"14.40\" x2=\"73.73\" y2=\"19.16\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"81.29\" y1=\"11.97\" x2=\"82.33\" y2=\"16.86\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"90.59\" y1=\"10.49\" x2=\"91.12\" y2=\"15.47\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"100\" y1=\"100\" x2=\"38.00\" y2=\"100.00\" stroke=\"#D32F2F\" stroke-width=\"5.5\" stroke-linecap=\"round\"></line><line x1=\"100\" y1=\"100\" x2=\"68.27\" y2=\"124.35\" stroke=\"#1565C0\" stroke-width=\"11\" stroke-linecap=\"round\"></line><circle data-cell=\"0\" cx=\"100\" cy=\"100\" r=\"6.5\" fill=\"#222\"></circle><text x=\"133.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">1</text><text x=\"133.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">1</text><text x=\"157.16\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">2</text><text x=\"157.16\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">2</text><text x=\"166.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">3</text><text x=\"166.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">3</text><text x=\"157.16\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">4</text><text x=\"157.16\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">4</text><text x=\"133.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">5</text><text x=\"133.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">5</text><text x=\"100.00\" y=\"166.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">6</text><text x=\"100.00\" y=\"166.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">6</text><text x=\"67.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">7</text><text x=\"67.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">7</text><text x=\"42.84\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">8</text><text x=\"42.84\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">8</text><text x=\"34.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">9</text><text x=\"34.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">9</text><text x=\"42.84\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">10</text><text x=\"42.84\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">10</text><text x=\"67.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">11</text><text x=\"67.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">11</text><text x=\"100.00\" y=\"34.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">12</text><text x=\"100.00\" y=\"34.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">12</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"7:45\"><span class=\"jd\"><span class=\"kd ans\">7:45</span></span></span> a.m.</div><div class=\"answer\" hidden=\"\">Answer: 7:45 a.m.</div></section>",
+"card": "<h4>Teaching point</h4><p>The long hand shows 45 minutes. The short hand has gone past 7. It is 7:45 a.m.</p><h4>How to do it</h4><ol><li>Count in 5s to the long hand: 45.</li><li>The short hand is past 7. The hour is 7.</li><li>Write 7:45 a.m.</li></ol><h4>ELL access</h4><p>Students say: “The long hand / counts *minutes* in 5s. | The short hand / is past 7. / It is [7:45 a.m.]”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Set a geared clock to match the clock on the page.</li><li>Turn the long hand back to 12.</li><li>Turn it on. Count in 5s past each number.</li><li>Point to the number the short hand has gone past.</li></ol><h5>Visual</h5><ol><li>Draw a number line from 0 to 60.</li><li>Jump in 5s to the long hand.</li><li>Read the minutes past.</li></ol><h5>Teacher words</h5><p>“From one number to the next is 5 minutes. It is 7:45 a.m.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:45&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [{&quot;at&quot;: 45, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 45}], &quot;label&quot;: &quot;Minutes past the hour&quot;}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 5, &quot;ask&quot;: [9], &quot;answer&quot;: 45}]\"></div>",
+"l": "g3-convert-between-analogue-and-digital-times",
+"q": "youdo-1",
+"write": {
+"answer": "The time is 7:45 a.m.",
+"goal": "We find: what time the clock shows.",
+"keep": [
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"o",
+20
+],
+[
+"t",
+-7.0,
+100.0,
+"45",
+"r",
+24
+]
+]
+},
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"k": "own",
+"marks": [
+[
+"ring",
+54.0,
+144.2,
+26,
+26
+],
+[
+"ring",
+29.8,
+120.0,
+26,
+26
+]
+]
+},
+[
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"h": 250,
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"o",
+20
+],
+[
+"t",
+-7.0,
+100.0,
+"45",
+"r",
+24
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"7 : ?"
+]
+}
+],
+[
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"h": 250,
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"o",
+20
+],
+[
+"t",
+-7.0,
+100.0,
+"45",
+"r",
+24
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"7:45 ?"
+]
+}
+],
+[
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"h": 250,
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"o",
+20
+],
+[
+"t",
+-7.0,
+100.0,
+"45",
+"r",
+24
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"7:45 a.m."
+]
+}
+]
+],
+"say": [
+"Count in 5s to the long hand.",
+"The short hand is past 7.",
+"It is 7:45 a.m."
+],
+"steps": [
+"Start at 12. Count in 5s to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+"The short hand is between 7 and 8. || It has gone past 7. The hour is 7.",
+"Write the hour, then :, then the minutes with 2 digits.",
+"It is morning, so write a.m.",
+"So the time is 7:45 a.m."
+],
+"why": "The long hand shows 45 minutes, and the short hand has gone past 7."
+}
+},
+"fd3705fe2093": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Make equal groups – sharing</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★★ Circle all the pictures that show 12 shared equally into 3 groups.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 1012.0 170.0\" width=\"1012.0\" height=\"170.0\"><g transform=\"translate(4.0,26.0)\"><circle cx=\"50.0\" cy=\"50.0\" r=\"44.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"></circle><circle cx=\"37.0\" cy=\"37.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"63.0\" cy=\"37.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"37.0\" cy=\"63.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"63.0\" cy=\"63.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"156.0\" cy=\"50.0\" r=\"44.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"></circle><circle cx=\"143.0\" cy=\"37.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"169.0\" cy=\"37.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"143.0\" cy=\"63.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"169.0\" cy=\"63.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"262.0\" cy=\"50.0\" r=\"44.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"></circle><circle cx=\"249.0\" cy=\"37.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"275.0\" cy=\"37.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"249.0\" cy=\"63.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"275.0\" cy=\"63.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle></g><text x=\"160.0\" y=\"164.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">A</text><g transform=\"translate(356.0,56.0)\"><rect x=\"6.0\" y=\"4\" width=\"70.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"></rect><text x=\"41.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">4</text><rect x=\"76.0\" y=\"4\" width=\"70.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"></rect><text x=\"111.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">4</text><rect x=\"146.0\" y=\"4\" width=\"70.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"></rect><text x=\"181.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">4</text></g><text x=\"467.0\" y=\"164.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">B</text><g transform=\"translate(618.0,0.0)\"><circle cx=\"63.0\" cy=\"63.0\" r=\"57.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"></circle><circle cx=\"37.0\" cy=\"50.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"63.0\" cy=\"50.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"89.0\" cy=\"50.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"50.0\" cy=\"76.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"76.0\" cy=\"76.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"195.0\" cy=\"63.0\" r=\"57.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"></circle><circle cx=\"169.0\" cy=\"50.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"195.0\" cy=\"50.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"221.0\" cy=\"50.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"195.0\" cy=\"76.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"327.0\" cy=\"63.0\" r=\"57.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"></circle><circle cx=\"301.0\" cy=\"63.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"327.0\" cy=\"63.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"353.0\" cy=\"63.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle></g><text x=\"813.0\" y=\"164.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">C</text></svg></div><div class=\"frame\"><span class=\"spick\">A</span>  <span class=\"spick\">B</span>  <span class=\"spick\">C</span></div><div class=\"answer\" hidden=\"\">Answer: A and B</div></section>",
+"card": "<h4>Teaching point</h4><p>★★ A and B have 4, 4, 4. C is not equal.</p><h4>How to do it</h4><ol><li>Check A: 4, 4, 4.</li><li>Check B: 4, 4, 4.</li><li>Check C: 5, 4, 3.</li><li>Circle A and B.</li></ol><h4>ELL access</h4><p>Students say: “*Equal groups* have / the same number in each. | A is [4, 4, 4]. / B is [4, 4, 4]. / I circle [A] and [B].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build A with counters on 3 plates.</li><li>Build C with counters on 3 plates.</li><li>Count the counters on each plate.</li></ol><h5>Visual</h5><ol><li>Write the number on each plate under A and C.</li><li>Point to the numbers in bar B.</li><li>Look for 3 groups that are the same.</li></ol><h5>Teacher words</h5><p>“Shared equally means every group has the same: A and B.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 4, &quot;item&quot;: &quot;counters&quot;}, {&quot;k&quot;: &quot;sharemat&quot;, &quot;total&quot;: 12, &quot;groups&quot;: 3, &quot;mode&quot;: &quot;share&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 4, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 12}]\"></div>",
+"l": "g1-make-equal-groups-sharing",
+"q": "youdo-4",
+"write": {
+"answer": "A and B.",
+"goal": "We decide: which pictures show 12 shared equally into 3 groups?",
+"pic": {
+"make": [
+[
+"Take 12 counters and 3 plates.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+12,
+"r"
+]
+],
+{
+"per": 13
+}
+],
+[
+"grp",
+3,
+0,
+{
+"k": "ring"
+}
+]
+]
+}
+],
+[
+"Share the counters. Put 1 on each plate.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+9,
+"r"
+]
+],
+{
+"per": 11
+}
+],
+[
+"grp",
+3,
+1,
+{
+"k": "ring"
+}
+]
+]
+}
+],
+[
+"Put 1 more on each plate. Keep going until no counters are left.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+6,
+"r"
+]
+],
+{
+"per": 11
+}
+],
+[
+"grp",
+3,
+2,
+{
+"k": "ring"
+}
+]
+]
+}
+],
+[
+"Count your counters on each plate. Which pictures look like yours?",
+{
+"k": "own"
+}
+]
+],
+"see": [
+[
+"Look at A, B and C. Each picture has 3 groups. We want equal groups.",
+{
+"k": "own"
+}
+],
+[
+"Look at A. Count the counters on each plate.",
+{
+"crop": [
+-6,
+-90,
+1024,
+268
+],
+"k": "own",
+"marks": [
+[
+"t",
+54,
+-20,
+"?",
+"r",
+36
+],
+[
+"t",
+160,
+-20,
+"?",
+"r",
+36
+],
+[
+"t",
+266,
+-20,
+"?",
+"r",
+36
+]
+]
+}
+],
+[
+"A has 4, 4 and 4.",
+{
+"crop": [
+-6,
+-90,
+1024,
+268
+],
+"k": "own",
+"marks": [
+[
+"t",
+54,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+160,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+266,
+-20,
+"4",
+"b",
+36
+]
+]
+}
+],
+[
+"Look at B. Read the number in each part.",
+{
+"crop": [
+-6,
+-90,
+1024,
+268
+],
+"k": "own",
+"marks": [
+[
+"path",
+"M356 50H578V134H356Z",
+"r"
+],
+[
+"t",
+54,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+160,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+266,
+-20,
+"4",
+"b",
+36
+]
+]
+}
+],
+[
+"Look at C. Count the counters on each plate.",
+{
+"crop": [
+-6,
+-90,
+1024,
+268
+],
+"k": "own",
+"marks": [
+[
+"t",
+54,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+160,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+266,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+681,
+-46,
+"?",
+"r",
+36
+],
+[
+"t",
+813,
+-46,
+"?",
+"r",
+36
+],
+[
+"t",
+945,
+-46,
+"?",
+"r",
+36
+]
+]
+}
+],
+[
+"So check each picture. Circle all that have equal groups.",
+[
+{
+"crop": [
+-6,
+-90,
+1024,
+268
+],
+"k": "own",
+"marks": [
+[
+"t",
+54,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+160,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+266,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+681,
+-46,
+"?",
+"r",
+36
+],
+[
+"t",
+813,
+-46,
+"?",
+"r",
+36
+],
+[
+"t",
+945,
+-46,
+"?",
+"r",
+36
+]
+]
+},
+{
+"items": [
+"A",
+"B",
+"C"
+],
+"k": "cards"
+}
+]
+]
+]
+},
+"say": [
+"A: 4, 4, 4.",
+"B: 4, 4, 4.",
+"C is not equal.",
+"Circle A and B."
+],
+"steps": [
+"A: 4, 4, 4. The groups are equal. Yes.",
+"B: 4, 4, 4. The groups are equal. Yes.",
+"C: 5, 4, 3. The groups are not equal. No.",
+"So circle A and B."
+],
+"why": "Shared equally means each group has the same number.",
+"fill": [
+"5",
+"4",
+"3"
+]
+}
+},
+"e28e14559719": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Compare and order unit fractions</small></div><b class=\"badge pb\">4</b><div class=\"prompt\">★★ Circle the greater fraction.</div><div class=\"frame\"><span class=\"spick\"><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span></span>  <span class=\"spick\"><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">3</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 1/3</div></section>",
+"card": "<h4>Teaching point</h4><p>The wholes are the same size. Thirds are bigger parts than fourths, so 1/3 is greater than 1/4.</p><h4>How to do it</h4><ol><li>Count the parts in each whole: 4 and 3.</li><li>Fewer parts make bigger parts. 1 third is bigger.</li><li>Circle 1/3.</li></ol><h4>ELL access</h4><p>Students say: “Thirds are [bigger parts] / than fourths. | 1 third is [greater] / than 1 fourth.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take 2 paper strips the same length.</li><li>Fold one into 4 equal parts and one into 3.</li><li>Shade 1 part of each.</li><li>Compare the 2 shaded parts side by side.</li></ol><h5>Visual</h5><ol><li>Draw 2 bars the same length.</li><li>Split one into 4 parts and one into 3 parts.</li><li>Shade 1 part of each.</li><li>Compare the shaded parts.</li></ol><h5>Teacher words</h5><p>“Same whole. 4 parts are smaller than 3 parts.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: &quot;1/4&quot;, &quot;b&quot;: &quot;1/3&quot;}]\"></div>",
+"l": "g2-compare-and-order-unit-fractions",
+"q": "youdo-3",
+"write": {
+"answer": "1/3 is the greater fraction.",
+"goal": "We find: which is greater, 1/4 or 1/3.",
+"keep": [
+{
+"items": [
+[
+1,
+4,
+"1/4",
+"b"
+],
+[
+1,
+3,
+"1/3",
+"o"
+]
+],
+"k": "frac"
+},
+{
+"items": [
+[
+1,
+4,
+"1/4",
+"b"
+],
+[
+1,
+3,
+"1/3",
+"o"
+]
+],
+"k": "frac"
+},
+{
+"items": [
+[
+1,
+4,
+"1/4",
+"b"
+],
+[
+1,
+3,
+"1/3",
+"o"
+]
+],
+"k": "frac"
+},
+{
+"items": [
+[
+1,
+4,
+"1/4",
+"b"
+],
+[
+1,
+3,
+"1/3",
+"o"
+]
+],
+"k": "frac",
+"ring": [
+1
+]
+}
+],
+"say": [
+"Thirds are bigger parts.",
+"Fewer parts, bigger parts.",
+"1/3 is greater than 1/4."
+],
+"steps": [
+"The wholes are the same size. One has 4 parts, one has 3.",
+"1 part is shaded in each: 1 fourth and 1 third.",
+"Which part is bigger? || Thirds are bigger than fourths.",
+"So circle 1/3. It is greater than 1/4."
+],
+"why": "More parts in the same whole make each part smaller."
 }
 }
 }

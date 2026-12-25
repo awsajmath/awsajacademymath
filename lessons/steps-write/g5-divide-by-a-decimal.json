@@ -469,6 +469,7 @@
   "fill": ["6"]
  },
  "youdo-7": {
+  "boxes": ["2.80", "8"],
   "goal": "We find: the money left, then how many stickers Sara buys.",
   "steps": [
    "Take away the pen: 5.00 − 2.20 = 2.80. QR 2.80 is left.",

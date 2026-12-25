@@ -5,6 +5,10 @@
    deck in the paper player. It replaces the Contents list. The slide keeps its full size (the bar lives in the top bar).
    Decks: LESSON.partsNav when the page sets it, else lessons/papers/<slug>/parts.json (format awsaj-parts/1, agreed with
    the paper player, handoff/assessment-player/PAPER_ITEM_FORMAT.md). A part with no deck shows as "coming".
+   Tim, 25 Dec ("label the core", choice 1): the parts sit in labeled groups. Full lesson: If you have time (Warm-up), Core for
+   everyone (I Do, We Do, You Do, Exit), Then pick one (More practice = Extra Practice, On my own = Mastery), Homework. First in the row:
+   Whole class (every slide), 2 groups, 3 groups (the Group lesson, short.js). With groups on, the core is what the teacher teaches
+   and the parts outside the plan are gray with a dashed frame; a tap opens them, and Next goes back to the plan. A part shows about how many minutes it takes; the part you are in shows its dots.
    Part of the simple layout: on with the simple toolbar (simplebar.js, html.sb). */
 (function () {
   'use strict';
@@ -117,20 +121,54 @@
       });
   }
 
+  // about how many minutes a part of the full lesson takes (the Group lesson's minutes come from short.js)
+  function minutesOf(p) {
+    const S = P.slides || [], all = p.idx.map(i => S[i]);
+    if (p.name === 'Warm-up') return all.some(s => s.dataset.sec === 'Check') ? 14 : 8;
+    if (p.name === 'I Do') return 2 * all.length;
+    if (p.name === 'We Do') return Math.round(all.length * 7 / 3);
+    if (p.name === 'You Do') { const n = Math.min(3, all.filter(s => !s.querySelector('.ylist') && !/answers/i.test((s.querySelector('.bar') || {}).textContent || '')).length || 1); return Math.round(4 + 2.5 * (n - 1)); }
+    return p.name === 'Exit' ? 3 : 0;
+  }
+  const NAMES = { 'Extra Practice': ['More practice', 'Extra'], 'Mastery Practice': ['On my own', 'Mastery'], 'Homework': ['Homework', 'send home'] };
+  function partHtml(p, c, min, open, keep) {
+    const last = p.idx[p.idx.length - 1], at = p.idx.indexOf(c), here = at >= 0, done = (c >= 0 && c > last) || written >= last;
+    if (here && p.hw && window.AwsajHomework && window.AwsajHomework.given) window.AwsajHomework.given();      // the facts level this homework was shown at (paper.js hwGiven)
+    const nm = NAMES[p.name] || [p.name, ''], sub = min ? min + ' min' : nm[1];
+    return `<div class="pb-part${here || open ? ' here' : ''}${done ? ' done' : ''}" data-part="${p.idx.join(' ')}" data-name="${esc(p.name)}" title="Go to ${esc(p.name)}${min ? ', about ' + min + ' minutes' : ''}" style="--pc:${esc(p.col)}"><div class="pb-top">` +
+      `<button type="button" class="pb-name" data-go="${p.idx[0]}" aria-label="${esc(nm[0] === p.name ? p.name : nm[0] + ': ' + p.name)}">${esc(nm[0])}</button>` +
+      (here ? `<span class="pb-badge">${p.ms ? '' : 'slide '}${at + 1} of ${p.idx.length}</span>` : '') + '</div>' +
+      (sub ? `<span class="pb-sub">${done && min ? icon('check') : ''}${esc(sub)}</span>` : '') + '<div class="pb-dots">' +
+      dotsOf(p).map(({ i, to, name }) => { const on = c >= i && c <= to; return `<button type="button" class="pb-dot${to < c || to <= written ? ' f' : ''}${on ? ' c' : ''}${keep && !keep.has(i) ? ' out' : ''}" data-go="${i}" aria-label="${esc(p.name)} ${name}"${on ? ' aria-current="step"' : ''}></button>`; }).join('') +
+      '</div></div>';
+  }
+  const group = (cls, l1, l2, body) => body ? `<div class="pb-grp ${cls}" role="group" aria-label="${esc(l1 + ' ' + l2)}">${l1 ? `<span class="pb-chip"><span>${l1}</span><span>${l2}</span></span>` : ''}${body}</div>` : '';
   function render() {
     if (!el) return;
-    const H = window.AwsajHwCheck, c = cur(), parts = plan().filter(p => !(H && H.on) || p.hw);      // hwcheck.js: yesterday's homework, its frame shows the homework only
-    let h = '<div class="pb-track" role="navigation" aria-label="Lesson parts"><span class="pb-lab">Lesson</span>' + (H ? H.button() : '');
-    parts.forEach(p => {
-      const last = p.idx[p.idx.length - 1], at = p.idx.indexOf(c), here = at >= 0, done = (c >= 0 && c > last) || written >= last;
-      if (here && p.hw && window.AwsajHomework && window.AwsajHomework.given) window.AwsajHomework.given();      // the facts level this homework was shown at (paper.js hwGiven)
-      h += `<div class="pb-part${here ? ' here' : ''}${done ? ' done' : ''}" data-part="${p.idx.join(' ')}" title="Go to ${esc(p.name)}" style="--pc:${esc(p.col)}"><div class="pb-top">` +
-        `<button type="button" class="pb-name" data-go="${p.idx[0]}" title="Go to ${esc(p.name)}">${p.ms ? 'Mastery' : p.xp ? 'Extra<span class="pb-nx"> Practice</span>' : esc(p.name)}</button>` +
-        (here ? `<span class="pb-badge">${p.ms ? '' : 'slide '}${at + 1} of ${p.idx.length}</span>` : '') +
-        '</div><div class="pb-dots">' +
-        dotsOf(p).map(({ i, to, name }) => { const on = c >= i && c <= to; return `<button type="button" class="pb-dot${to < c || to <= written ? ' f' : ''}${on ? ' c' : ''}" data-go="${i}" aria-label="${esc(p.name)} ${name}"${on ? ' aria-current="step"' : ''}></button>`; }).join('') +
-        '</div></div>';
-    });
+    const H = window.AwsajHwCheck, hwOnly = !!(H && H.on), c = cur(), parts = plan().filter(p => !hwOnly || p.hw);      // hwcheck.js: yesterday's homework, its frame shows the homework only
+    const SH = window.AwsajShort, short = !hwOnly && !!(SH && SH.on());
+    let h = `<div class="pb-track" role="navigation" aria-label="Lesson parts">`;
+    if (hwOnly) h += H.button() + parts.map(p => partHtml(p, c, 0, true)).join('');
+    else {
+      // Whole class = every slide; 2 groups, 3 groups = the Group lesson
+      const n = short ? SH.groups() : 1, gb = (k, w, t) => `<button type="button" class="pb-gb${n === k ? ' on' : ''}" data-groups="${k}" aria-pressed="${n === k}" title="${t}">${w}</button>`;
+      if (SH && SH.keep().length > 1) h += `<div class="pb-grp g-set" role="group" aria-label="Who you teach">${gb(1, 'Whole class', 'Whole class: every slide')}${gb(2, '2 groups', '2 groups: 20 minutes with each group')}${gb(3, '3 groups', '3 groups: 13 minutes with each group')}</div>`;
+      if (H && !short) h += H.button();
+      const core = ['I Do', 'We Do', 'You Do', 'Exit'];
+      if (!short) {
+        const g = f => parts.filter(f).map(p => partHtml(p, c, minutesOf(p))).join('');
+        h += group('g-time', 'If you', 'have time', g(p => p.name === 'Warm-up')) + group('g-core', 'Core', 'everyone', g(p => core.includes(p.name))) +
+          group('g-pick', 'Then', 'pick one', g(p => p.xp || p.ms)) + group('g-home', '', '', g(p => p.hw));
+      } else {
+        // every part stays: the ones outside the plan are gray, with a dashed frame, and open with a tap (Tim, 25 Dec)
+        const keep = new Set(SH.keep()), segs = SH.segs(), inPlan = p => p.idx.some(i => keep.has(i));
+        const minOf = p => segs.filter(s => s.idx.length && p.idx.includes(s.idx[s.idx.length - 1])).reduce((a, s) => a + s.min, 0);
+        const g = f => parts.filter(f).map(p => partHtml(p, c, minOf(p), false, keep)).join('');
+        h += group('g-time out', 'If you', 'have time', g(p => p.name === 'Warm-up' && !inPlan(p))) + group('g-core', 'Core', segs.reduce((a, s) => a + s.min, 0) + ' min', g(inPlan)) +
+          group('g-alone out', 'Working', 'alone', g(p => !inPlan(p) && (p.xp || p.ms || core.includes(p.name)))) + group('g-home out', '', '', g(p => p.hw && !inPlan(p))) +
+          `<button type="button" class="pb-act" data-who="1" aria-haspopup="dialog">Who&nbsp;does what</button>`;
+      }
+    }
     h += '</div><div class="pb-pills">';
     PILLS.forEach(([k, name, ic]) => {
       const d = (decks || []).find(x => x.key === k);
@@ -150,6 +188,9 @@
   function onClick(e) {
     if (e.target.closest('a')) return;                       // the Paper link opens its deck
     if (e.target.closest('.pb-hwy, .pb-hwback')) return void window.AwsajHwCheck.click();
+    const S = window.AwsajShort, gb = e.target.closest('[data-groups]');
+    if (gb && S) return void (gb.dataset.groups === '1' ? S.setOn(false) : S.start(+gb.dataset.groups));
+    if (e.target.closest('[data-who]') && S) return void S.who(e.target.closest('[data-who]'));
     const g = e.target.closest('.pb-dot'), pt = e.target.closest('.pb-part'); if (!g && !pt) return;
     let i = g ? +g.dataset.go : +pt.dataset.part.split(' ')[0];
     if (!g && sheetMode()) { const k = pt.dataset.part.split(' ').map(Number).find(x => sheetOfSlide(x)); if (k != null) i = k; }

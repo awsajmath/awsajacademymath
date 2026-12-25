@@ -44,6 +44,7 @@
   "answer": "1 gallon = 4 quarts. Circle 4."
  },
  "ido-0": {
+  "boxes": ["3", "32"],
   "goal": "We find: 2 pounds = ? ounces.",
   "steps": [
    "1 pound = 16 ounces.",
@@ -59,6 +60,7 @@
   "answer": "2 pounds = 32 ounces."
  },
  "wedo-0": {
+  "boxes": ["48", "48"],
   "goal": "We find: 3 pounds = ? ounces.",
   "steps": [
    "1 pound = 16 ounces.",
@@ -74,6 +76,7 @@
   "answer": "3 pounds = 48 ounces."
  },
  "wedo-2": {
+  "boxes": ["2", "2"],
   "goal": "We find: 32 ounces = ? pounds.",
   "steps": [
    "16 ounces = 1 pound.",
@@ -149,6 +152,7 @@
   "answer": "3 tons = 6,000 pounds."
  },
  "exit-0": {
+  "boxes": ["80", "80"],
   "goal": "We find: 5 pounds = ? ounces.",
   "steps": [
    "1 pound = 16 ounces.",
@@ -197,6 +201,7 @@
   "answer": "48 ounces = 3 pounds."
  },
  "ido-1": {
+  "boxes": ["12", "12"],
   "goal": "We find: 3 gallons = ? quarts.",
   "steps": [
    "1 gallon = 4 quarts.",
@@ -228,6 +233,7 @@
   "answer": "8 cups = 4 pints."
  },
  "wedo-1": {
+  "boxes": ["10", "10"],
   "goal": "We find: 5 quarts = ? pints.",
   "steps": [
    "1 quart = 2 pints.",
@@ -259,6 +265,7 @@
   "answer": "12 quarts = 3 gallons."
  },
  "exit-1": {
+  "boxes": ["4", "4"],
   "goal": "We find: 8 pints = ? quarts.",
   "steps": [
    "2 pints = 1 quart.",

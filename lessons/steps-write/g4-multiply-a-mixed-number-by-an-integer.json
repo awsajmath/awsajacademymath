@@ -98,6 +98,7 @@
   "answer": "6/5 = 1 1/5."
  },
  "exit-0": {
+  "boxes": ["3", "3", "7"],
   "goal": "We find: 1 1/7 × 3.",
   "steps": [
    "Break apart 1 1/7 into 1 and 1/7.",
@@ -438,6 +439,7 @@
   "fill": ["6 2/3"]
  },
  "youdo-6": {
+  "boxes": ["7", "4", "5"],
   "goal": "We decide: is 6 9/5 finished?",
   "steps": [
    "2 × 3 = 6 and 3/5 × 3 = 9/5. Talal has 6 9/5.",

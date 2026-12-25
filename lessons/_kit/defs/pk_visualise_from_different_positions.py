@@ -74,9 +74,9 @@ L = dict(
                    "SAY: 'From here, the giraffe is in front of the log.' Walk to the other side: 'Now I can see the log first. The giraffe is behind the log.' "
                    "ASK: 'Who is right?' (both) 'They look from different places.'"),
         dict(prompt="Find the bird. Explain: can Sara see it?",
-             svg=side(view([("tree", 130, 185, 180), ("bird", 210, 170, 54)], "Ali sees"), view([("tree", 130, 185, 180)], "Sara sees"), gap=40),
-             a="Ali: “The bird is next to the tree.” Sara: “I can't see the bird.” (The tree is in the way.)",
-             notes="Put a toy bird on the ground next to the tree, on Ali's side. SAY (Ali): 'I can see the bird. It is next to the tree.' "
+             svg=side(view([("tree", 130, 185, 180), ("bird", 130, 170, 54)], "Ali is in front"), view([("tree", 130, 185, 180)], "Sara is behind"), gap=40),
+             a="Ali: “The bird is in front of the tree.” Sara: “I can't see the bird.” (The tree is in the way.)",
+             notes="Put a toy bird on the ground in front of the tree, on Ali's side. SAY (Ali): 'I can see the bird. It is in front of the tree.' "
                    "Move to Sara's side: 'I can't see the bird. The tree is in the way.' Children move round and check."),
     ],
     wedo=[
@@ -172,7 +172,7 @@ for p, g in zip(L["ido"], [
         student="“The giraffe is behind the log.”", ell="Gesture: hand in front of a fist, then behind it.", tier2="Children walk around the real scene.",
         watch="Saying Sara is wrong. Response: “Come and sit where Sara sits. What can you see?”"),
     _gd(intro="In this problem we find the bird. Can Sara see it?",
-        steps=["Sit on Ali's side: “The bird is next to the tree.”", "Move to Sara's side.", "Say: “I can't see the bird.”"],
+        steps=["Sit on Ali's side: “The bird is in front of the tree.”", "Move to Sara's side.", "Say: “I can't see the bird.”"],
         tools=[{"k": "position", "obj": "teddy", "hide": True}], point="From some places a thing is hidden, because something is in the way. It is still there.", say="“Can you see the bird from here?”", student="“I can't see the bird.”",
         ell="Frame: “I can see ___.” / “I can't see ___.”", tier2="Hide a toy behind a real tree or block.",
         watch="Saying “the bird is gone”. Response: “It is still there. The tree is in the way.”"),
@@ -363,7 +363,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='point', prompt='Point to the giraffe.', correct_when='Points to Ali: “The giraffe is in front of the log.” Sara: “The giraffe is behind the log.” Both are right.', tool={'k': 'position', 'obj': 'teddy', 'hide': True}),
-        dict(mode='say', prompt='Point to the bird and tell me: can Sara see it?', frame='The bird is ___ the tree.', correct_when="Says it (or points while the adult says it): Ali: “The bird is next to the tree.” Sara: “I can't see the bird.” (The tree is in the ...", tool={'k': 'position', 'obj': 'teddy', 'hide': True}),
+        dict(mode='say', prompt='Point to the bird and tell me: can Sara see it?', frame='The bird is ___ the tree.', correct_when="Says it (or points while the adult says it): Ali: “The bird is in front of the tree.” Sara: “I can't see the bird.” (The tree is in the ...", tool={'k': 'position', 'obj': 'teddy', 'hide': True}),
     ],
     "wedo": [
         dict(mode='point', prompt='Point to the cow from each side.', correct_when='Points to Ali: “The cow is in front of the log.” Sara: “The cow is behind the log.”', tool={'k': 'position', 'obj': 'teddy', 'hide': True}),

@@ -132,6 +132,7 @@
   "answer": "Draw 250 and 650 each halfway between 2 marks."
  },
  "wedo-4": {
+  "boxes": ["50", "550"],
   "goal": "We find: the midpoint of the number line.",
   "steps": [
    "From 500 to 600 is 100.",
@@ -181,6 +182,7 @@
   "answer": "The arrows point to 600 and 900."
  },
  "youdo-2": {
+  "boxes": ["50", "750"],
   "goal": "We find: the midpoint of the number line.",
   "steps": [
    "From 700 to 800 is 100.",

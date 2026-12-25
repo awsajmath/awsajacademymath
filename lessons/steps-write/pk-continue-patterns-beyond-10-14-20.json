@@ -294,6 +294,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["13", "12"],
   "goal": "We find: the missing tower.",
   "steps": [
    "Point and say: 11, 12.",
@@ -319,6 +320,7 @@
   }
  },
  "wedo-1": {
+  "boxes": ["15", "17"],
   "goal": "We find: the numbers next to 16.",
   "steps": [
    "Put your finger on 16.",
@@ -346,6 +348,7 @@
   }
  },
  "wedo-2": {
+  "boxes": ["11", "13"],
   "goal": "We find: the numbers next to 12.",
   "steps": [
    "Put your finger on 12.",

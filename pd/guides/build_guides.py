@@ -122,8 +122,8 @@ add(3, 'guide-3-show-what-you-know', 'Show what you know', 'Assessments: what, w
 <ul>
 <li>7 of the 8 strands have one. Operations and Algebra: coming.</li>
 <li>Everyone starts at PK4 and climbs: 3 questions per grade; 2 of 3 passes the grade.</li>
-<li>It stops after the first grade with 0 or 1 right. On paper, a student may stop when it gets hard.</li>
-<li><b>Secure at</b> = the highest grade passed. <b>Start at</b> = the next grade.</li>
+<li>Missed = 0 or 1 right. After a missed grade, try the next one. Stop after 2 missed grades in a row.</li>
+<li><b>Start at</b> = the first of the 2 missed grades. If only Grade 5 is missed, start at Grade 5.</li>
 </ul>
 <h2>3. Unit assessment results</h2>
 <ul>

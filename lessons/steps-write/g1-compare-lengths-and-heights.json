@@ -296,6 +296,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-7": {
+  "boxes": ["longer", "longer"],
   "goal": "We find: the words that show why Jaber is wrong.",
   "steps": [
    "Jaber compares 8 and 10, but the units are not the same.",

@@ -149,6 +149,7 @@
   "answer": "Draw arrows on the 3rd and 7th marks after 0."
  },
  "wedo-3": {
+  "boxes": ["500", "3,500"],
   "goal": "We find: the midpoint of 3,000 and 4,000.",
   "steps": [
    "The difference is 4,000 − 3,000 = 1,000.",
@@ -180,6 +181,7 @@
   "answer": "The arrows point to 2,000 and 8,000."
  },
  "youdo-3": {
+  "boxes": ["500", "7,500"],
   "goal": "We find: the midpoint of 7,000 and 8,000.",
   "steps": [
    "The difference is 8,000 − 7,000 = 1,000.",

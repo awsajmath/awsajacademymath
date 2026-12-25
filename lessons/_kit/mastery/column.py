@@ -4,7 +4,7 @@ name (always the same ones), worked out here, and checked against those rules. I
 A number is a whole count of its smallest place (4.45 with p = 2 is 445)."""
 import json, os, random
 from draw import *
-from content import P, M
+from content import Pn as P, M, wbar, gbar
 
 NAMES = [('th', 'thousandths'), ('h', 'hundredths'), ('t', 'tenths'), ('O', 'ones'), ('T', 'tens'), ('H', 'hundreds'), ('Th', 'thousands'), ('TTh', 'ten thousands'), ('HTh', 'hundred thousands')]
 ONE = {'thousandths': 'thousandth', 'hundredths': 'hundredth', 'tenths': 'tenth', 'ones': 'one', 'tens': 'ten', 'hundreds': 'hundred', 'thousands': 'thousand', 'ten thousands': 'ten thousand', 'hundred thousands': 'hundred thousand'}
@@ -59,9 +59,9 @@ def solve(op, a, b): return a + b if op == '+' else a - b if op == '-' else a * 
 def exchanges(op, a, b): return sum(1 for i, w in enumerate(work(op, a, b)) if w['o'] and not (op != '-' and i == len(work(op, a, b)) - 1))
 
 
-def grid(op, a, b, p=0, show=0, lit=(), zero=None, w=220, h=128, top=True):
+def grid(op, a, b, p=0, show=0, lit=(), zero=None, w=220, h=128, top=True, empty=False):
     """the column method. show = how many places are done from the right; lit = places in color; zero = 'a' or 'b': its last place is
-    a 0 written in to line up"""
+    a 0 written in to line up; empty = the chart with no numbers yet: the child lines them up"""
     W, r = work(op, a, b), solve(op, a, b); n = max(len(str(a)), len(str(b)), len(str(r)) if show else 0, p + 1); full = show >= len(W)
     s = min(32, (w - 40) / (n + (.42 if p else 0))); pt = s * .42 if p else 0
     x0 = (w - n * s - pt) / 2 + 12; X = lambda i: x0 + (n - 1 - i) * s + (pt if p and i < p else 0)
@@ -73,10 +73,10 @@ def grid(op, a, b, p=0, show=0, lit=(), zero=None, w=220, h=128, top=True):
         if i in lit: o += f'<rect x="{X(i):.1f}" y="{y + 18}" width="{s:.1f}" height="{R[2] + 6 - y - 18}" fill="{FC[k]}" opacity=".6"/>'
     fz = min(25, s * .85)
     ch = lambda i, k, d, c='#111': tx(X(i) + s / 2, R[k], d, round(fz, 1), c)
-    for k, v in ((0, a), (1, b)):
+    for k, v in () if empty else ((0, a), (1, b)):
         z = zero == 'ab'[k]
         for i in range(max(len(str(v)), p + 1) if op != '×' or k == 0 else 1): o += ch(i, k, v // 10 ** i % 10, RE if z and i == 0 else '#111')
-    if p:
+    if p and not empty:
         q = X(p - 1) - pt / 2
         for k in range(2 if op != '×' else 1): o += tx(q, R[k], '.', round(fz, 1))
         if show or op != '×': o += tx(q, R[2], '.', round(fz, 1))
@@ -165,33 +165,23 @@ def cv(L, o, a, b, z=None):
 
 
 def how(L, o, a, b, z):
-    """the steps with their blanks: one line for each place (up to 4), or 3 bigger steps for long numbers"""
-    p, W, r = L.get('p', 0), work(o, a, b), solve(o, a, b); R = ansT(L, o, a, b); A, B = txt(L, o, a, b).split(f' {SIGN[o]} ')
-    out = []
-    if z: v = a if z == 'a' else b; out.append(f'Write a 0: {trim(v, p)} = [[{fmt(v, p)}]]')
-    chk = f'Check: [[{R}]] + {B} = {A}' if o == '-' else f'Estimate: {trim(r1(a), p) if p else fmt(r1(a))} {SIGN[o]} {b if o == "×" else trim(r1(b), p) if p else fmt(r1(b))} = [[{(trim if p else fmt)(solve(o, r1(a), b if o == "×" else r1(b)), p)}]]'
-    if len(W) + len(out) > 4:
-        ex = [name(i, p) for i, w in enumerate(W[:-1]) if w['o']]
-        places = 'none' if not ex else ex[0] if len(ex) == 1 else ', '.join(ex[:-1]) + ' and ' + ex[-1]
-        out.append(f'Exchange in: [[w|{places}]]')
-        out.append(f'{"Add" if o == "+" else "Subtract" if o == "-" else "Multiply"}: [[{R}]]')
-        return out + [chk]
-    for i, w in enumerate(W):
-        n = cap(name(i, p))
-        if o == '×': out.append(f'{n}: {w["y"]} × {w["x"]}' + (f' + {{r:{w["c"]}}}' if w['c'] else '') + f' = [[{w["t"]}]]')
-        elif o == '+': out.append(f'{n}: {w["x"]} + {w["y"]}' + (f' + {{r:{w["c"]}}}' if w['c'] else '') + f' = [[{w["t"]}]]')
-        elif i == len(W) - 1 and i and w['t'] == 0: continue
-        else: out.append(f'{n}: ' + (f'{{r:{w["t"]}}}' if w['t'] != w['x'] else str(w['t'])) + f' {M} {w["y"]} = [[{w["d"]}]]')
-    if len(out) < 4: out.append(chk)
-    return out
+    """3 steps, one for each card of chartA: line up; the place that exchanges (or the first place); finish and check"""
+    p, W = L.get('p', 0), work(o, a, b); R = ansT(L, o, a, b); A, B = txt(L, o, a, b).split(f' {SIGN[o]} '); f = trim if p else fmt; w = W[0]
+    est = f'{f(r1(a), p) if p else f(r1(a))} {SIGN[o]} {b if o == "×" else f(r1(b), p) if p else f(r1(b))} = [[{f(solve(o, r1(a), b if o == "×" else r1(b)), p)}]]'
+    if o == '×':
+        x = W[1]
+        return [f'Multiply the ones: {b} × {w["x"]} = [[{w["t"]}]]', f'Multiply the tens: {b} × {x["x"]}' + (f' + {{r:{x["c"]}}}' if x['c'] else '') + f' = [[{x["t"]}]]', f'Finish and check: [[{R}]]. {est}']
+    ex = [i for i, v in enumerate(W[:-1]) if v['o'] and (o == '+' or v['x'] < v['y'])]; i = ex[0] if ex else 0; w = W[i]; n = name(i, p)
+    line = f'Line up: write {trim(a if z == "a" else b, p)} as [[{fmt(a if z == "a" else b, p)}]]' if z else f'Line up: put the points in line' if p else f'Line up: ones under ones'
+    if o == '+': return [line, ('Add and exchange' if ex and 0 not in L['ex'] else 'Add each place') + f': {n} {w["x"]} + {w["y"]}' + (f' + {{r:{w["c"]}}}' if w['c'] else '') + f' = [[{w["t"]}]]', f'Finish and check: [[{R}]]. {est}']
+    return [line, ('Exchange' if ex else 'Subtract each place') + f': {n} ' + (f'{{r:{w["t"]}}}' if ex else str(w['x'])) + f' {M} {w["y"]} = [[{w["d"]}]]', f'Finish and check: [[{R}]] + {B} = {A}']
 
 
 def calc(L, n, done=0, pic=False):
     o, a, b, z = n; H = how(L, o, a, b, z)
-    place = not H[1].startswith(('Exchange', 'Add', 'Subtract'))
-    sh = (max(0, done - (1 if z else 0)) if place else 0)
+    sh = done if o == '×' else 0        # step 1 is "Line up" (the numbers in the chart), or the ones of a multiplication
     return P(txt(L, o, a, b) + ' =', H, ansT(L, o, a, b), tools(L, o, a, b), (say(o, work(o, a, b)), f'{txt(L, o, a, b)} = [{ansT(L, o, a, b)}].'), cv(L, o, a, b), done=done,
-             pic=grid(o, a, b, L.get('p', 0), sh, zero=z if done or not z else None, w=230) if pic else '')
+             pic=grid(o, a, b, L.get('p', 0), sh, zero=z if done or not z else None, w=230, empty=not done and o != '×') if pic else '')
 
 
 # ------------------------------------------------------------------ Is it right? (a mistake students really make)
@@ -223,8 +213,8 @@ def right(L, n, who, ok, rng, done=0):
     v, why = wrong(L, n, rng); C = R if ok else (trim if p else fmt)(v, p)
     assert ok or (C != R and v > 0), (n, v)
     y = 'My answer is the same.' if ok else f'{who} {why}.'
-    return P(f'{who} says {e} = {C}. Is {who} right?', [f'Solve: {e} = [[{R}]]', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'],
-             f'Yes. {e} = {R}.' if ok else f'No. {e} = {R}. {y}', tools(L, o, a, b), ('I solve it myself. / Then I compare.', f'{e} = [{R}]. / {who} is [{"right" if ok else "not right"}].'), cv(L, o, a, b), q=True, done=done)
+    return P(f'{who} says {e} = {C}. Is {who} right?', [f'Solve it yourself: {e} = [[{R}]]', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'],
+             f'Yes. {e} = {R}.' if ok else f'No. {e} = {R}. {y}', tools(L, o, a, b), ('I solve it myself. / Then I compare.', f'{e} = [{R}]. / {who} is [{"right" if ok else "not right"}].'), cv(L, o, a, b), q=True, done=done, pic=grid(o, a, b, p, 9, zero=z, w=230) if done else '')
 
 
 # ------------------------------------------------------------------ word problems: {a} {b}; the unit; '$' = QR before the number
@@ -242,7 +232,7 @@ BIG = {'+': [('{A school} has {a} books. It buys {b} more books.', 'How many boo
              ('One box has a mass of {a} g. There are {b} boxes.', 'What is the total mass?', 'g'), ('A stadium has {b} parts. Each part has {a} seats.', 'How many seats in all?', 'seats')]}
 DEC = {'+': [('A ribbon is {a} m long. Another ribbon is {b} m long.', 'How long are they in all?', 'm'), ('A juice costs QR {a}. A cake costs QR {b}.', 'How much do they cost in all?', 'QR'),
              ('Sara runs {a} km. Then Sara runs {b} km more.', 'How far does Sara run in all?', 'km'), ('One bag has a mass of {a} kg. Another bag has a mass of {b} kg.', 'What is the total mass?', 'kg'),
-             ('A jug holds {a} L. A bucket holds {b} L.', 'How much do they hold in all?', 'L'), ('A plant is {a} cm tall. It grows {b} cm.', 'How tall is it now?', 'cm'), ('Ali walks {a} km to school and {b} km to the shop.', 'How far in all?', 'km')],
+             ('A pitcher holds {a} L. A bucket holds {b} L.', 'How much do they hold in all?', 'L'), ('A plant is {a} cm tall. It grows {b} cm.', 'How tall is it now?', 'cm'), ('Ali walks {a} km to school and {b} km to the shop.', 'How far in all?', 'km')],
        '-': [('A rope is {a} m long. Omar cuts off {b} m.', 'How much rope is left?', 'm'), ('Huda has QR {a}. Huda spends QR {b}.', 'How much is left?', 'QR'),
              ('A tank holds {a} L of water. {b} L are used.', 'How much water is left?', 'L'), ('A big bag has a mass of {a} kg. A small bag has a mass of {b} kg.', 'What is the difference?', 'kg'),
              ('Noor walks {a} km. Reem walks {b} km.', 'How much farther does Noor walk?', 'km'), ('A plank is {a} m long. A worker cuts off {b} m.', 'How long is it now?', 'm'), ('A pen is {a} cm long. A crayon is {b} cm long.', 'How much longer is the pen?', 'cm')]}
@@ -258,9 +248,9 @@ def word(L, n, S, done=0):
         f = lambda t: re.sub(r'(QR )?\{([ab])\}( (?:km|kg|cm|m|L|g)\b)?', lambda m: '{' + ('b' if m[2] == 'a' else 'o') + ':' + (m[1] or '') + (A if m[2] == 'a' else B) + (m[3] or '') + '}', t)
         pr = f(s) + ' {y:' + q.replace('{b}', B) + '}'
     else: pr = (s + ' ' + q).replace('{a}', A).replace('{b}', B)
-    w = {'+': 'Add', '-': 'Subtract', '×': 'Multiply'}[o]
-    return P(pr, ['Read and color.', f'{w}: {txt(L, o, a, b)} = [[{ansT(L, o, a, b)}]]' if not (qr and L.get('p')) else f'{w}: {A} {SIGN[o]} {B} = [[{R}]]', f'Unit: [[{ans}]]'], ans, tools(L, o, a, b),
-             ({'+': 'I put 2 amounts together, / so I add.', '-': 'I know the whole and 1 part, / so I subtract.' if not re_more(q) else 'I find the difference, / so I subtract.', '×': 'The groups are equal, / so I multiply.'}[o], f'{A} {SIGN[o]} {B} = [{R}]. / The answer is [{ans}].'), cv(L, o, a, b), q=True, done=done)
+    w = {'+': 'Add', '-': 'Subtract', '×': 'Multiply'}[o] if not L.get('mixed') else 'Add or subtract'
+    return P(pr, ['Read and color: draw a bar', f'{w}: {txt(L, o, a, b)} = [[{ansT(L, o, a, b)}]]' if not (qr and L.get('p')) else f'{w}: {A} {SIGN[o]} {B} = [[{R}]]', f'Write the unit: [[{ans}]]'], ans, tools(L, o, a, b),
+             ({'+': 'I put 2 amounts together, / so I add.', '-': 'I know the whole and 1 part, / so I subtract.' if not re_more(q) else 'I find the difference, / so I subtract.', '×': 'The groups are equal, / so I multiply.'}[o], f'{A} {SIGN[o]} {B} = [{R}]. / The answer is [{ans}].'), cv(L, o, a, b), q=True, done=done, pic=(gbar(b, A, f'{b} groups') if o == '×' else wbar(A, B, a=a, b=b) if o == '+' else wbar(B, '?', A, a=b, b=a - b)) if done else '')
 
 
 def re_more(q): return any(x in q for x in ('more', 'farther', 'longer', 'difference'))
@@ -277,15 +267,15 @@ def chartA(L, n):
     last = name(0, p); more = f' The {name(ex[1], p)} exchange too.' if len(ex) > 1 else ''
     if o == '×':
         c0 = ('Multiply the ones', f'{b} × {W[0]["x"]} = {W[0]["t"]}. ' + (f'Write {{y:{W[0]["d"]}}}. Put the {{r:{u(W[0]["o"], name(1, p))}}} under the tens.' if W[0]['o'] else f'Write {{y:{W[0]["d"]}}}.'), g(show=1, lit=(0,)))
-        c1 = ('Multiply the tens', f'{b} × {W[1]["x"]} = {b * W[1]["x"]}. ' + (f'Add the {{r:{W[1]["c"]}}}: {{y:{W[1]["t"]}}}. ' if W[1]['c'] else '') + 'Do the same for each place.', g(show=2, lit=(1,)))
-        c2 = ('Check: estimate', f'{est}. {R} is close, so it makes sense. {{g:✓}}', g(show=9))
+        c1 = ('Multiply the tens', f'{b} × {W[1]["x"]} = {b * W[1]["x"]}. ' + (f'Add the {{r:{W[1]["c"]}}}: {{y:{W[1]["t"]}}}. ' if W[1]['c'] else '')[:-1] + f' Write {{y:{W[1]["d"]}}}.', g(show=2, lit=(1,)))
+        c2 = ('Finish and check', f'Do the same for each place: {{y:{R}}}. {est}, so it makes sense. {{g:✓}}', g(show=9))
         return chart('Multiply in columns', e, [c0, c1, c2], f'Do not forget the small {{r:red}} number. Add it after you multiply.', f'“Multiply, then add the extra. {e} = {R}.”')
     c0 = ('Line up', (f'Put the points in line. Write a {{r:0}} so both numbers end in {last}: {trim(a if z == "a" else b, p)} = {{y:{fmt(a if z == "a" else b, p)}}}.' if z else
                       f'Put the {{y:points in line}}. Then every place is in line.' if p else 'Write {y:ones under ones}, tens under tens, hundreds under hundreds.'), g(zero=z, lit=(p,) if not z else (0,)))
     if o == '+':
         c1 = ('Add and exchange', f'{cap(nm)}: {w["x"]} + {w["y"]}' + (f' + {w["c"]}' if w['c'] else '') + f' = {w["t"]}. Write {{y:{w["d"]}}}. Put {{r:1 {ONE[nx]}}} under the {nx}.', g(show=i + 1, lit=(i,), zero=z)) if ex else \
-             ('Add each place', f'Start on the right. {cap(nm)}: {w["x"]} + {w["y"]} = {{y:{w["d"]}}}. Then go left.', g(show=1, lit=(0,)))
-        c2 = ('Finish and check', (f'Add the {{r:1}} too.{more} ' if ex else '') + f'{est}, so {{y:{R}}} makes sense. {{g:✓}}', g(show=9, zero=z))
+             ('Add each place', f'Start on the right. {cap(nm)}: {w["x"]} + {w["y"]} = {{y:{w["d"]}}}. ' + ('Then go left.' if L['ex'] == [0] else '{r:10 or more}? Put 1 under the next place.'), g(show=1, lit=(0,)))
+        c2 = ('Finish and check', (f'Add the {{r:1}} too.{more} ' if ex else 'Do the other places. ') + f'{est}, so {{y:{R}}} makes sense. {{g:✓}}', g(show=9, zero=z))
         bad = f'Do not write {w["t"]} in the {nm}. One place holds one digit.' if ex else 'Do not start both numbers at the left. Line up the places.'
         sy = f'“{w["t"]} {nm} make 1 {ONE[nx]} and {u(w["t"] - 10, nm)}.”' if ex and w['t'] > 10 else f'“Line up. Start on the right. {e} = {R}.”'
         return chart('Add in columns', e, [c0, c1, c2], bad, sy)
@@ -299,7 +289,7 @@ def chartA(L, n):
     else:
         c1 = ('Subtract each place', f'Start on the right. {cap(nm)}: {w["x"]} {M} {w["y"]} = {{y:{w["d"]}}}. Then go left.', g(show=1, lit=(0,)))
         bad = 'Do not start both numbers at the left. Line up the places.'; sy = f'“Line up. Start on the right. {e} = {R}.”'
-    c2 = ('Finish and check', f'Add back: {{y:{R}}} + {B} = {A}. {{g:✓}}', g(show=9, zero=z))
+    c2 = ('Finish and check', f'Do the other places. Add back: {{y:{R}}} + {B} = {A}. {{g:✓}}', g(show=9, zero=z))
     return chart('Subtract in columns', e, [c0, c1, c2], bad, sy)
 
 
@@ -332,8 +322,8 @@ def two(a, b):
 
 def chartC(L, n, S):
     o, a, b, z = n; x = word(L, n, S, 1); p = L.get('p', 0); e, R = txt(L, o, a, b), ansT(L, o, a, b); A, B = e.split(f' {SIGN[o]} '); un = S[2]; f = 19 if len(A) < 6 else 16
-    if un == 'QR' and p: R = fmt(solve(o, a, b), 2) if p == 2 else R
-    cap_ = {'+': 'Color the {b:first amount} and the {o:second amount}. Draw a bar with 2 parts.', '-': 'Color the {b:whole amount} and the {o:part} we know. Draw a bar.', '×': 'Color the {o:groups} and {b:how many in each group}. Draw equal parts.'}[o]
+    if un == 'QR' and p == 2: A, B, R = fmt(a, 2), fmt(b, 2), fmt(solve(o, a, b), 2)
+    cap_ = {'+': 'Color the {b:first amount} and the {o:second amount}. Draw a bar with 2 parts.', '-': 'Color the {b:whole amount} and the {o:part} we know. Draw a bar.' if not re_more(S[1]) else 'Color the {b:bigger amount} and the {o:smaller amount}. Draw a bar.', '×': 'Color the {o:groups} and {b:how many in each group}. Draw equal parts.'}[o]
     if o == '×':
         c = 200 / b; big = c / len(A) * 1.5 >= 11      # too narrow for the number: it goes under the bar
         bar = ''.join(f'<rect x="{10 + i * c:.1f}" y="52" width="{c:.1f}" height="34" fill="#CFE3FA" stroke="#222" stroke-width="1.6"/>' + (tx(10 + (i + .5) * c, 75, A, min(f, c / len(A) * 1.5), BL) if big else '') for i in range(b)) + brace(10, 210, 44) + (tx(110, 112, f'{b} groups', 17, OR) if big else tx(52, 112, f'{b} groups', 17, OR) + tx(150, 112, f'of {A}', 17, BL))
@@ -346,7 +336,7 @@ def chartC(L, n, S):
     if o == '+': why = 'We put 2 amounts together, so we add.'
     qr = un == 'QR'; N = f'QR {R}' if qr else R; fs = 30 if len(N) < 6 else 24
     pic = svg(122, hl(110 - len(N) * fs * .3 - 8, 44, len(N) * fs * .6 + 16, 38) + tx(110, 73, N, fs)) if qr else svg(122, tx(110, 52, N, fs) + hl(110 - len(un) * 8 - 8, 68, len(un) * 16 + 16, 34) + tx(110, 94, un, 25))
-    return chart('Solve a word problem', x['prompt'].replace(S[1].replace('{b}', B), S[1].replace('{b}', B)), [('Read and color', cap_, svg(122, bar)), ({'+': 'Add', '-': 'Subtract', '×': 'Multiply'}[o], why, grid(o, a, b, p, show=9, zero=z)),
+    return chart('Solve a word problem', x['prompt'].replace(S[1].replace('{b}', B), S[1].replace('{b}', B)), [('Read and color', cap_, svg(122, bar)), ({'+': 'Add', '-': 'Subtract', '×': 'Multiply'}[o] if not L.get('mixed') else 'Add or subtract', why + (' 2 amounts together: {y:add}.' if L.get('mixed') else ''), grid(o, a, b, p, show=9, zero=z)),
                  ('Write the unit', f'The question asks for {{y:{"riyals (QR)" if qr else UN.get(un, un)}}}. {{g:✓}}', pic)], f'Do not stop at the number. Write {"<b>QR</b> " + R if qr else R + " <b>" + un + "</b>"}.', f'“{A} {SIGN[o]} {B} = {R}. The answer is {N if qr else R + " " + un}.”')
 
 

@@ -193,3 +193,12 @@ a.ab3-p:hover { filter: brightness(1.15); } a.ab3-p:focus-visible { outline: 3px
 /* the smallest buttons (Tim, 23 Dec): never under 32px tall */
 .al-q > summary { min-height: 32px; box-sizing: border-box; display: inline-flex; align-items: center; }
 .as-pi a { display: inline-flex; align-items: center; min-height: 32px; box-sizing: border-box; }
+
+/* the weekly quizzes by name (Tim, 25 Dec): a box each, the week and what it tests */
+.al-main .al-qw { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 7px 10px; }
+.al-main .al-q[open] { grid-column: 1 / -1; }
+.al-main .al-q > summary { display: flex; align-items: center; gap: 10px; border-radius: 10px; min-height: 46px; height: 100%; padding: 5px 12px 5px 7px; color: #1A1614; font-size: 15px; line-height: 1.2; }
+.al-main .al-q[open] > summary { height: auto; }
+.al-q > summary em { flex: none; font-style: normal; font-weight: 800; background: #00695C; color: #fff; border-radius: 7px; padding: 6px 9px; font-size: 14px; white-space: nowrap; }
+.al-q > summary small { margin-left: auto; }
+.al-main .al-q[open] > summary, .al-main .al-q[open] > summary small { color: #fff; } .al-q[open] > summary em { background: #fff; color: #00695C; }

@@ -60,7 +60,7 @@ const pagesOf = async d => (fs.readFileSync(await d.path(), 'latin1').match(/\/T
     {   // a weekly quiz's page is only in its folder's packed file on the site: still one card for each question. A paper in frames: whole pages
       const p = await ctx.newPage(); await p.route(/tests\/quiz-[^/]+\/[^/]+\.(html|json)$/, r => r.fulfill({ status: 404, body: '' })); await p.goto(BASE + 'lessons/student/'); await p.waitForFunction(() => window.AwsajParts);
       const q = await p.evaluate(async () => { const o = []; for (const t of ['quiz-g5-standard/w13', 'diagnostic/place-value']) { const x = await window.AwsajParts.load({ t }); o.push(x.title, x.items.length, !!x.items[0].whole); } return o.join('|'); });
-      ok(q === 'Week 3 quiz: Fractions and decimals|5|false|Assessment|9|true', 'packed quiz, framed paper: ' + q); await p.close();
+      ok(q === 'Week 3 quiz: Multiply fractions; scaling; area|5|false|Assessment|9|true', 'packed quiz, framed paper: ' + q); await p.close();
     }
     for (const [q, m] of [[`?l=${S}`, /not complete/], ['?t=g5-fractions-b/standard-pre-key', /not complete/], ['?l=../../x&p=exit', /not complete/]]) { const p = await page('lessons/student/' + q); await p.waitForTimeout(300); ok(m.test(await p.innerText('#msg')), 'a wrong link says so: ' + q); await p.close(); }
     const p = await page(`lessons/student/?l=${S}&p=mastery,hw`, { width: 390, height: 780 }); await p.waitForFunction(() => window.__ready, null, { timeout: 30000 });

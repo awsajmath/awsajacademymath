@@ -47,7 +47,7 @@ L = dict(
         stem="The whole is split into 4 equal parts. 1 part is a quarter.",
     ),
     ido=[
-        dict(prompt="Write the fraction that is shaded.", svg=pie(4, 1, r=78), work=frs("{B} equal parts", "{B} part shaded", "1/{S}"),
+        dict(prompt="Write the fraction that is shaded.", svg=pie(4, 1, r=78), work=frs("{B} equal parts", "{B} part shaded", "1 {S}"),
              a="4 equal parts. 1 part shaded. 1 quarter.",
              notes="SAY: “The whole is split into 4 equal parts. 1 part is shaded. 1 part is a quarter.” Write 1 on top, 4 on the bottom."),
         dict(prompt="Does this show a quarter? Circle.", svg=rect_parts([1, 2, 1, 2], shaded=(0,), w=320, h=90), work=yes_no(),

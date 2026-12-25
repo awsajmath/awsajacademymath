@@ -418,7 +418,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Circles, triangles and shapes with 4 sides"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -834,7 +835,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "3-D shapes; position words"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1352,7 +1354,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Turn, move and put together shapes; position words"
     }
    }
   }

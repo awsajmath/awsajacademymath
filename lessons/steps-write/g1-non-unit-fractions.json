@@ -85,6 +85,7 @@
   "answer": "4 equal parts, 3 parts shaded: 3/4 is shaded."
  },
  "ido-1": {
+  "boxes": ["2", "3"],
   "goal": "We find: the shaded fraction.",
   "steps": [
    "Count all the equal parts: 3.",
@@ -178,6 +179,7 @@
   "answer": "No, the parts are not equal."
  },
  "wedo-0": {
+  "boxes": ["2", "3"],
   "goal": "We find: the circled fraction.",
   "steps": [
    "Count all the balls: 3. That is 3 equal parts.",
@@ -279,6 +281,7 @@
   "answer": "Any 3 of the 4 equal parts are shaded."
  },
  "youdo-0": {
+  "boxes": ["3", "5"],
   "goal": "We find: the shaded fraction of the bar.",
   "steps": [
    "Count all the equal parts: 5.",

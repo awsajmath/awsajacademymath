@@ -377,7 +377,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Fact families; missing numbers; find the difference"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -736,7 +737,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Number bonds and fact families to 20"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1099,7 +1101,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Make 10; add three numbers; subtract across 10"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1477,7 +1480,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Word problems to 20; related facts; tens to 100"
     },
     "w05": {
      "name": "Week 5 quiz",
@@ -1859,7 +1863,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add and subtract 1s; add across a 10"
     },
     "w06": {
      "name": "Week 6 quiz",
@@ -2242,7 +2247,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "10 more, 10 less; add 2-digit numbers"
     },
     "w07": {
      "name": "Week 7 quiz",
@@ -2595,7 +2601,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add 2-digit numbers across a 10; compare"
     }
    }
   }

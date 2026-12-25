@@ -307,6 +307,7 @@
   "answer": "Mo has 80 dh. 50 dh, 25 dh and 5 dh make the same amount."
  },
  "exit-0": {
+  "boxes": ["25, 25, 10, 10"],
   "goal": "We find: another way to make 70 dh.",
   "steps": [
    "50 + 10 + 10 = 70 dh.",
@@ -398,6 +399,7 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["mon", ["c25", "c10", "c1"]], ["opt", [["a) 25 + 10 + 5 = 40", "dim"], ["b) 10 + 10 + 10 + 10 = 40", "dim"], ["c) 25 + 5 + 5 + 5 = 40", "dim"], ["d) 25 + 10 + 1 = 36", "now"]], {"per": 1}]]}]
  },
  "youdo-5": {
+  "boxes": ["10, 5", "5, 5, 5"],
   "goal": "We find: 2 ways to make QR 15.",
   "steps": [
    "Way 1: start with QR 10. 5 more: a QR 5 note.",
@@ -414,6 +416,7 @@
   "answer": "Way 1: QR 10 + QR 5. Way 2: QR 5 + QR 5 + QR 5."
  },
  "youdo-7": {
+  "boxes": ["10, 10, 10, 10, 10", "25, 25"],
   "goal": "We find: how 5 coins and 2 coins can be the same amount.",
   "steps": [
    "Pick a total: 50 dh.",

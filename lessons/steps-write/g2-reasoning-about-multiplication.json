@@ -31,6 +31,7 @@
   "answer": "4 × 5 = 20."
  },
  "exit-0": {
+  "boxes": ["="],
   "goal": "We decide: <, > or = for 4 × 5 and 5 × 4. We explain.",
   "steps": [
    "4 × 5 is 4 groups of 5: 20.",
@@ -312,6 +313,7 @@
   "answer": "No. 8 × 4 = 4 × 8 = 32."
  },
  "youdo-7": {
+  "boxes": ["6", "6", "10"],
   "goal": "We find: numbers to make each one true.",
   "steps": [
    "7 × 3 > ? × 3: same factor 3. Use fewer than 7 threes: 0 to 6.",

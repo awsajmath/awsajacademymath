@@ -1,0 +1,245 @@
+#!/usr/bin/env python3
+"""Two pacing corrections from the full audit (Tim, 25 Dec 2026).
+
+    python3 lessons/_kit/pacing_25dec.py          # patches index.html and handoff/scripts/pacing.json
+    python3 lessons/_kit/pacing_25dec.py --dry    # prints the change list, writes nothing
+    then:  python3 lessons/_kit/assess/sequence.py ; node home/build_sequence.js ; the quizzes and unit tests of the
+           changed weeks ; quiz_names.py ; publish.py --write
+
+1. Grade 1 Essential teaches tens and ones first (Tim's card, "Grade 1 now, then every grade"). The 4 lessons the 16 Dec
+   trim (even_pacing.py) took off come back, copied from Standard, at the start of Base Ten. Weeks 1 to 6 hold the same
+   lessons as before plus these 4, about 2 to 3 a week; week 6 was empty. The unit's tests move with its last lesson.
+   Weeks 7 on do not change, so the Geometry lessons are still taught before the Geometry domain assessment.
+2. A "review" of a lesson the pacing never taught is not a review. Its rv mark goes, so the page says "New lesson" and the
+   weekly quiz asks about it. (Priority and Essential: the first copy was trimmed, the late one stayed.)
+3. First steps before harder steps (Tim's card, "Yes, all three grades"): Grade 1 makes 10 before it adds across a 10,
+   Grade 3 (Standard, Priority) meets equal groups and the x symbol before times 10 and related facts, and 4 before 8,
+   Grade 4 (Standard, Priority) learns turns, degrees and measuring before it draws angles. No lesson is dropped; review
+   copies make room. Grade 3 and 4 Essential change with their must-teach lists.
+4. Must-teach list for Grade 3 Essential (Tim's card, "Yes, use this list"): 11 first steps come back from Standard, 7 later
+   ones go, 7 move. Base Ten gets its strand and unit tests, and a unit's tests come before its first lesson.
+Safe to run again. even_pacing.py must not be run after it: it would trim the 4 lessons again.
+"""
+import base64, copy, gzip, json, os, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import lock_pacing as L                                  # noqa: E402
+
+BACK = ['Numbers to 20', 'Recognize tens and ones', 'Use a place value chart', 'Break apart numbers to 100']
+STRAND, PRE, POST = 'strand', 'upre', 'upost'
+# week: the steps in order; a test is (kind, unit)
+G1_ESS = {
+    'W01': [(STRAND, 'G1.NBT.1'), (PRE, 'G1.NBT.1'), 'Numbers to 20', 'Recognize tens and ones'],
+    'W02': ['Use a place value chart', 'Break apart numbers to 100', 'Write numbers to 100 in words'],
+    'W03': ['10s on the number line to 100', 'Compare numbers', 'Order objects and numbers'],
+    'W04': ['Count in 2s, 5s and 10s', 'Count on to 120', (POST, 'G1.NBT.1'), (STRAND, 'G1.OA.1')],
+    'W05': [(PRE, 'G1.OA.1'), 'Bonds to 100 (tens)', 'Add across a 10'],
+    'W06': ['10 more, 10 less', 'Add and subtract 10s'],
+}
+
+
+def g1_essential(P, log):
+    W = {w['wk']: w for w in P['grades']['G1']['weeks']}
+    pool = {}
+    for wk in G1_ESS:
+        for s in W[wk]['t']['essential'].get('st', []):
+            pool[(s.get('k'), s.get('u')) if s.get('f') == 'test' else s['n']] = s
+    if any(s.get('n') == BACK[0] for s in W['W01']['t']['essential'].get('st', [])): return
+    for w in P['grades']['G1']['weeks']:
+        for s in w['t']['standard'].get('st', []):
+            if s.get('n') in BACK and s['n'] not in pool and not s.get('rv'): pool[s['n']] = copy.deepcopy(s)
+    want = [x for v in G1_ESS.values() for x in v]
+    assert set(want) == set(pool), (set(want) ^ set(pool))
+    for wk, v in G1_ESS.items():
+        t = W[wk]['t']['essential']
+        t['st'] = [pool[x] for x in v]
+        t['sup'] = max(0, L.days(P, wk) - len(v))
+        log.append(f'G1 essential {wk}: ' + ' | '.join(s['n'] for s in t['st']) + f' (+{t["sup"]} support)')
+
+
+# (grade, track): {week: steps in order}; "(R) " is the review copy, a tuple is a test, 'exam' the domain exam
+EXAM = 'exam'
+ORDER = {
+    ('G1', 'standard'): {
+        'W06': [(PRE, 'G1.OA.1'), 'Bonds to 10', 'Bonds to 100 (tens)', 'Add by making 10', 'Add to the next 10'],
+        'W07': ['Add across a 10', '10 more, 10 less', 'Add and subtract 10s', '(R) Numbers to 20'],
+    },
+    ('G1', 'priority'): {
+        'W06': [(PRE, 'G1.OA.1'), 'Bonds to 10', 'Bonds to 100 (tens)', 'Add by making 10', 'Add to the next 10'],
+        'W07': ['Add across a 10', '10 more, 10 less', 'Add and subtract 10s'],
+    },
+    ('G1', 'essential'): {
+        'W05': [(PRE, 'G1.OA.1'), 'Bonds to 10', 'Add by making 10'],
+        'W06': ['Bonds to 100 (tens)', 'Add across a 10', '10 more, 10 less', 'Add and subtract 10s'],
+    },
+    ('G3', 'standard'): {
+        'W04': [(POST, 'G3.NBT.2'), 'Estimate with money (riyals and dirhams)'],
+        'W07': ['Multiply by 10', 'Divide by 5', 'Divide by 10', 'Related facts - multiplication and division', 'The 4 times-table'],
+        'W08': ['Divide by 4', 'The 8 times-table', 'Divide by 8', 'The 2, 4 and 8 times-tables', 'Multiples of 3'],
+        'W09': ['The 3 times table', 'Divide by 3', 'Multiply and divide by 6', '6 times-table and division facts', 'Multiply and divide by 9'],
+        'W10': ['9 times-table and division facts', 'The 3, 6 and 9 times-tables', 'Multiply and divide by 7',
+                '7 times-table and division facts', 'Multiply three numbers'],
+    },
+    ('G3', 'priority'): {
+        'W03': ['Solve addition and subtraction word problems within 1,000 using bar models', (STRAND, 'G3.OA.1')],
+        'W04': [(PRE, 'G3.OA.1'), 'Multiplication - equal groups', 'Introduce the multiplication symbol'],
+        'W05': ['Make equal groups – grouping', (STRAND, 'G3.OA.1'), 'Make equal groups – sharing'],
+        'W06': ['The 5 and 10 times-tables', 'Multiply by 10', 'Divide by 5'],
+        'W07': ['Related facts - multiplication and division', 'The 4 times-table', 'The 8 times-table', 'The 2, 4 and 8 times-tables'],
+        'W08': ['Multiples of 3', 'The 3 times table', 'Multiply and divide by 6', '6 times-table and division facts'],
+        'W09': ['Multiply and divide by 9', '9 times-table and division facts', 'The 3, 6 and 9 times-tables'],
+        'W10': ['Multiply and divide by 7', '7 times-table and division facts', (POST, 'G3.OA.1')],
+    },
+    ('G4', 'standard'): {
+        'W22': [(PRE, 'G4.G.1'), 'Points, lines, line segments and rays', 'Understand angles as turns', 'Identify angles', 'Classify angles'],
+        'W23': ['Understand and use degrees', 'Measure angles up to 180°', 'Draw lines and angles accurately',
+                'Parallel and perpendicular', 'Regular and irregular polygons'],
+        'W24': ['Sort shapes by lines and angles'],
+        'W25': ['Lines of symmetry', 'Lines of symmetry', 'Lengths and angles in shapes', EXAM],
+        'W26': [(STRAND, 'G4.G.1'), 'Write money using decimals', 'Estimate angles', 'Calculate angles around a point',
+                'Calculate angles on a straight line'],
+        'W27': [(POST, 'G4.G.1'), (STRAND, 'G4.MD.1')],
+    },
+    ('G4', 'priority'): {
+        'W21': [EXAM, (STRAND, 'G4.G.1'), (PRE, 'G4.G.1'), 'Points, lines, line segments and rays', 'Understand angles as turns'],
+        'W22': ['Identify angles', 'Classify angles', 'Understand and use degrees', 'Measure angles up to 180°'],
+        'W23': ['Draw lines and angles accurately', 'Parallel and perpendicular', 'Regular and irregular polygons',
+                'Sort shapes by lines and angles'],
+        'W24': ['Lines of symmetry'],
+        'W25': ['Lengths and angles in shapes', EXAM, (STRAND, 'G4.G.1'), 'Write money using decimals'],
+        'W26': ['Calculate angles around a point', 'Perimeter of rectangles'],
+        'W27': ['Area of rectangles'],
+    },
+}
+# taught early now, so the later copy is a review
+LATER = ['Bonds to 10', 'Add by making 10']
+
+
+# Must-teach lists: {grade: {week: steps in order}} for Essential. A step the week list names but Essential does not have
+# yet is copied from Standard. OUT = the lessons Tim agreed to take off.
+TWO = 'Two-step word problems with the four operations'
+MUST = {
+    'G3': {
+        'W01': ['Round to the nearest 10', 'Round to the nearest 100'],
+        'W02': [(STRAND, 'G3.NBT.2'), (PRE, 'G3.NBT.2'), 'Add two 3-digit numbers - one exchange', 'Add two 3-digit numbers - more than one exchange'],
+        'W03': ['Subtract two 3-digit numbers - one exchange', 'Subtract two 3-digit numbers - more than one exchange',
+                'Solve addition and subtraction word problems within 1,000 using bar models', (POST, 'G3.NBT.2')],
+        'W04': [(STRAND, 'G3.OA.1'), (PRE, 'G3.OA.1'), 'Multiplication - equal groups', 'Introduce the multiplication symbol'],
+        'W05': ['Make equal groups – grouping', 'Make equal groups – sharing', 'Link multiplication and division'],
+        'W06': ['The 5 and 10 times-tables', 'Multiply by 10'],
+        'W07': ['The 4 times-table', 'The 8 times-table', 'The 2, 4 and 8 times-tables'],
+        'W10': ['9 times-table and division facts', 'Multiply and divide by 7', '7 times-table and division facts',
+                'Related facts - multiplication and division'],
+        'W11': [(POST, 'G3.OA.1'), (STRAND, 'G3.OA.4'), (PRE, 'G3.OA.4'),
+                'Properties of multiplication: commutative, identity and distributive'],
+        'W12': ['One-step multiplication and division word problems'],
+        'W13': [TWO],
+        'W14': ['Calculate with money (riyals and dirhams)'],
+        'W15': ['Patterns on the multiplication table', EXAM],
+        'W16': [EXAM, (STRAND, 'G3.NF.1'), (PRE, 'G3.NF.1'), 'Understand the denominators of unit fractions',
+                'Understand the numerators of non-unit fractions'],
+        'W17': ['Understand the whole', 'Compare and order unit fractions', 'Fractions on a number line'],
+        'W18': ['Compare and order non-unit fractions', 'Equivalent fractions as bar models', 'Equivalent fractions on a number line'],
+        'W23': ['Perimeter of a rectangle', 'Measure mass in kilograms and grams', 'Measure capacity and volume in liters and milliliters',
+                'Measure and estimate mass and liquid volume (g, kg, ml, l)'],
+        'W27': ['Hours and minutes - use start and end times'],
+        'W36': [],
+        'W38': [],
+    },
+}
+OUT = {
+    # the site gives no unit tests to a unit with fewer than 3 lessons on a pacing, so its test days go too
+    'G3': [(PRE, 'G3.OA.2'), (POST, 'G3.OA.2'), (STRAND, 'G3.NBT.1'), (PRE, 'G3.NBT.1'), (POST, 'G3.NBT.1'),
+           'Round to the nearest 10, 100 or 1,000', 'Factor pairs', '(R) Factor pairs', 'Divide a 2-digit number by a 1-digit number (1)',
+           'Find the rule in an input-output table', 'Understand improper fractions', 'Use scales', 'Convert to the 24 hour clock'],
+}
+
+
+def tag(s):
+    if s.get('f') == 'test': return (s.get('k'), s.get('u'))
+    if s.get('f') == 'exam': return EXAM
+    return ('(R) ' if s.get('rv') else '') + s['n']
+
+
+def first_steps_first(P, log):
+    for (g, tr), plan in ORDER.items():
+        W = {w['wk']: w for w in P['grades'][g]['weeks']}
+        if all([tag(s) for s in W[wk]['t'][tr].get('st', [])] == v for wk, v in plan.items()): continue
+        pool = {}
+        for wk in plan:
+            for s in W[wk]['t'][tr].get('st', []): pool.setdefault(tag(s), []).append((wk, s))
+        for wk, v in plan.items():
+            st = []
+            for x in v:
+                own = next((i for i, (w0, _) in enumerate(pool.get(x, [])) if w0 == wk), 0)      # a test keeps its own week
+                if pool.get(x): st.append(pool[x].pop(own)[1]); continue
+                assert x in LATER, (g, tr, wk, x)
+                late = next(s for w in P['grades'][g]['weeks'] for s in w['t'][tr].get('st', []) if s.get('n') == x and not s.get('rv'))
+                st.append(copy.deepcopy(late)); late['rv'] = 1
+            t = W[wk]['t'][tr]; t['st'] = st; t['sup'] = max(0, L.days(P, wk) - len(st))
+            log.append(f'{g} {tr} {wk}: ' + ' | '.join(s['n'] for s in st) + f' (+{t["sup"]} support)')
+        for x, left in pool.items():
+            for wk, s in left:
+                assert s.get('rv'), ('a lesson would be dropped', g, tr, wk, x)
+                log.append(f'{g} {tr} {wk}: review copy "{s["n"]}" makes room')
+
+
+def must_teach(P, log):
+    for g, plan in MUST.items():
+        W = {w['wk']: w for w in P['grades'][g]['weeks']}
+        if all([tag(s) for s in W[wk]['t']['essential'].get('st', [])] == v for wk, v in plan.items()): continue
+        pool, std = {}, {}
+        for wk in plan:
+            for s in W[wk]['t']['essential'].get('st', []): pool.setdefault(tag(s), []).append((wk, s))
+        for w in P['grades'][g]['weeks']:
+            for s in w['t']['standard'].get('st', []): std.setdefault(tag(s), s)
+        for wk, v in plan.items():
+            st = []
+            for x in v:
+                left = pool.get(x)
+                if left:
+                    own = next((i for i, (w0, _) in enumerate(left) if w0 == wk), None)
+                    assert own is not None or x != EXAM, (g, wk, 'an exam does not move')
+                    st.append(left.pop(own or 0)[1])
+                else:
+                    st.append(copy.deepcopy(std[x])); log.append(f'{g} essential {wk}: + "{std[x]["n"]}"')
+            n = L.days(P, wk) - len(st); assert n >= 0, (g, wk, 'too many days')
+            t = W[wk]['t']['essential']; t['st'] = st; t['sup'] = n
+            log.append(f'{g} essential {wk}: ' + ' | '.join(s['n'] for s in st) + f' (+{n} support)')
+        for x, left in pool.items():
+            for wk, s in left:
+                assert x in OUT[g], ('a lesson would be dropped', g, wk, x)
+                log.append(f'{g} essential {wk}: - "{s["n"]}"')
+
+
+def not_a_review(P, log):
+    for g, G in P['grades'].items():
+        for tr in L.TRACKS:
+            seen = set()
+            for w in G['weeks']:
+                for s in (L.T(w, tr) or {}).get('st', []):
+                    if L.is_fixed(s) or not s.get('n'): continue
+                    if s.get('rv') and s['n'] not in seen:
+                        del s['rv']; log.append(f'{g} {tr} {w["wk"]}: "{s["n"]}" is a new lesson, not a review')
+                    seen.add(s['n'])
+
+
+def main():
+    dry = '--dry' in sys.argv
+    text = open(L.SITE, encoding='utf-8').read(); m, D = L.load_site(text)
+    log = []; P = D['PACING']
+    g1_essential(P, log); first_steps_first(P, log); must_teach(P, log); not_a_review(P, log)
+    print(len(log), 'changes'); print('\n'.join('  ' + x for x in log))
+    if dry or not log: return
+    Pj = json.load(open(L.PJ, encoding='utf-8'))
+    for g in P['grades']: Pj['grades'][g] = json.loads(json.dumps(P['grades'][g]))      # the copy follows the site
+    blob = base64.b64encode(gzip.compress(json.dumps(D, ensure_ascii=False, separators=(',', ':')).encode('utf-8'), 9, mtime=0)).decode()
+    open(L.SITE, 'w', encoding='utf-8').write(text[:m.start(2)] + blob + text[m.end(2):])
+    json.dump(Pj, open(L.PJ, 'w', encoding='utf-8'), ensure_ascii=False)
+    import spaced
+    json.dump(spaced.build_schedule(L.PJ), open(spaced.SCHEDULE, 'w', encoding='utf-8'), indent=0, ensure_ascii=False)
+
+
+if __name__ == '__main__':
+    main()

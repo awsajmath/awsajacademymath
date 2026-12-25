@@ -367,6 +367,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["buttons are stars"],
   "goal": "We find: the button that does not belong.",
   "steps": [
    "Look at the 4 buttons.",

@@ -263,6 +263,7 @@
   "answer": "A pentagon has 5 vertices and a triangle has 3 vertices."
  },
  "youdo-1": {
+  "boxes": ["square", "4"],
   "goal": "We find: the number of vertices and the name.",
   "steps": [
    "Find where 2 sides meet. Circle it.",
@@ -300,6 +301,7 @@
   }
  },
  "youdo-2": {
+  "boxes": ["hexagon", "6"],
   "goal": "We find: the number of vertices and the name.",
   "steps": [
    "Find where 2 sides meet. Circle it.",

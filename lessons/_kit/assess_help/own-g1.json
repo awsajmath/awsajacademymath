@@ -74006,5 +74006,607 @@
 ],
 "why": "Every cube counts once."
 }
+},
+"d02a8c1d49f0": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Use a place value chart</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★ Complete the sentences.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 188 128\" width=\"188\" height=\"128\"><rect x=\"4\" y=\"4\" width=\"90\" height=\"50\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"49.0\" y=\"39.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">Tens</text><rect x=\"4\" y=\"54\" width=\"90\" height=\"70\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"49.0\" y=\"107.0\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" text-anchor=\"middle\">0</text><rect x=\"94\" y=\"4\" width=\"90\" height=\"50\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"139.0\" y=\"39.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">Ones</text><rect x=\"94\" y=\"54\" width=\"90\" height=\"70\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"139.0\" y=\"107.0\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" text-anchor=\"middle\">7</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"0\"><span class=\"jd\"><span class=\"kd ans\">0</span></span></span> tens and <span class=\"jbox\" data-an=\"7\"><span class=\"jd\"><span class=\"kd ans\">7</span></span></span> ones<br>The number is <span class=\"jbox\" data-an=\"7\"><span class=\"jd\"><span class=\"kd ans\">7</span></span></span>.</div><div class=\"answer\" hidden=\"\">Answer: 0 tens and 7 ones. 7.</div></section>",
+"card": "<h4>Teaching point</h4><p>★ 0 tens and 7 ones: the number is 7.</p><h4>How to do it</h4><ol><li>Tens: 0.</li><li>Ones: 7.</li><li>The number is 7.</li></ol><h4>ELL access</h4><p>Students say: “*0 tens* / means no tens. | 0 tens and 7 ones. / The number is [7].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put a Tens | Ones mat on the desk.</li><li>Put no rods under Tens.</li><li>Put 7 cubes under Ones.</li><li>Put a digit card under each column: 0 and 7.</li></ol><h5>Visual</h5><ol><li>Sketch 0 sticks in Tens and 7 dots in Ones.</li><li>Write 0 under Tens and 7 under Ones.</li></ol><h5>Teacher words</h5><p>“No rods, so 0 tens. 7 ones is the number 7.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 7}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 7, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 0, &quot;ones&quot;: 7}]\"></div>",
+"l": "g1-use-a-place-value-chart",
+"q": "youdo-4",
+"write": {
+"answer": "There are 0 tens and 7 ones. The number is 7.",
+"goal": "We find: the tens, the ones and the number in the chart.",
+"pic": {
+"make": [
+[
+"Look at 0 under Tens. Put down no rods.",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+24,
+64,
+50,
+52
+]
+]
+}
+],
+[
+"Look at 7 under Ones. Put down 7 cubes.",
+[
+{
+"h": 190,
+"k": "own",
+"marks": [
+[
+"ring",
+114,
+64,
+50,
+52
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+0,
+7,
+{}
+]
+]
+}
+]
+],
+[
+"There are only cubes. Count them. What number is it?",
+[
+{
+"h": 190,
+"k": "own"
+},
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+0,
+7,
+{
+"lab": "?"
+}
+]
+]
+}
+]
+]
+],
+"see": [
+[
+"Look at the chart. Read the 2 digits.",
+{
+"k": "own"
+}
+],
+[
+"Point to the digit under Tens. How many tens?",
+[
+{
+"h": 230,
+"k": "own",
+"marks": [
+[
+"ring",
+24,
+64,
+50,
+52
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"? tens and ? ones"
+]
+}
+]
+],
+[
+"There are 0 tens. Write 0.",
+[
+{
+"h": 230,
+"k": "own",
+"marks": [
+[
+"ring",
+24,
+64,
+50,
+52
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"0 tens and ? ones"
+]
+}
+]
+],
+[
+"Point to the digit under Ones. How many ones?",
+[
+{
+"h": 230,
+"k": "own",
+"marks": [
+[
+"ring",
+114,
+64,
+50,
+52
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"0 tens and ? ones"
+]
+}
+]
+],
+[
+"So write the ones. Then write the number.",
+[
+{
+"h": 230,
+"k": "own"
+},
+{
+"k": "eq",
+"rows": [
+"0 tens and ? ones",
+"The number is ?"
+]
+}
+]
+]
+]
+},
+"say": [
+"0 under Tens: no tens.",
+"Read the ones.",
+"The number is 7."
+],
+"steps": [
+"Read the digit under Tens. It is 0: no tens.",
+"Read the digit under Ones.",
+"With no tens, the number is only the ones.",
+"So there are 0 tens and 7 ones. The number is 7."
+],
+"why": "With no tens, the number is just the ones: 7.",
+"fill": [
+"7",
+"7"
+]
+}
+},
+"b2e6dfb18934": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Use a place value chart</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★ Complete the sentences.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 188 128\" width=\"188\" height=\"128\"><rect x=\"4\" y=\"4\" width=\"90\" height=\"50\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"49.0\" y=\"39.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">Tens</text><rect x=\"4\" y=\"54\" width=\"90\" height=\"70\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"49.0\" y=\"107.0\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" text-anchor=\"middle\">0</text><rect x=\"94\" y=\"4\" width=\"90\" height=\"50\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"139.0\" y=\"39.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">Ones</text><rect x=\"94\" y=\"54\" width=\"90\" height=\"70\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"139.0\" y=\"107.0\" font-family=\"Andika, sans-serif\" font-size=\"50\" font-weight=\"700\" text-anchor=\"middle\">8</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"0\"><span class=\"jd\"><span class=\"kd ans\">0</span></span></span> tens and <span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span> ones<br>The number is <span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span>.</div><div class=\"answer\" hidden=\"\">Answer: 0 tens and 8 ones. 8.</div></section>",
+"card": "<h4>Teaching point</h4><p>★ 0 tens and 8 ones: the number is 8.</p><h4>How to do it</h4><ol><li>Tens: 0.</li><li>Ones: 8.</li><li>The number is 8.</li></ol><h4>ELL access</h4><p>Students say: “*0 tens* / means no tens. | 0 tens and 8 ones. / The number is [8].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put a Tens | Ones mat on the desk.</li><li>Put no rods under Tens.</li><li>Put 8 cubes under Ones.</li><li>Put a digit card under each column: 0 and 8.</li></ol><h5>Visual</h5><ol><li>Sketch 0 sticks in Tens and 8 dots in Ones.</li><li>Write 0 under Tens and 8 under Ones.</li></ol><h5>Teacher words</h5><p>“No rods, so 0 tens. 8 ones is the number 8.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 8}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 8, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 0, &quot;ones&quot;: 8}]\"></div>",
+"l": "g1-use-a-place-value-chart",
+"q": "youdo-4",
+"write": {
+"answer": "There are 0 tens and 8 ones. The number is 8.",
+"goal": "We find: the tens, the ones and the number in the chart.",
+"pic": {
+"make": [
+[
+"Look at 0 under Tens. Put down no rods.",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+24,
+64,
+50,
+52
+]
+]
+}
+],
+[
+"Look at 8 under Ones. Put down 8 cubes.",
+[
+{
+"h": 190,
+"k": "own",
+"marks": [
+[
+"ring",
+114,
+64,
+50,
+52
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+0,
+8,
+{}
+]
+]
+}
+]
+],
+[
+"There are only cubes. Count them. What number is it?",
+[
+{
+"h": 190,
+"k": "own"
+},
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+0,
+8,
+{
+"lab": "?"
+}
+]
+]
+}
+]
+]
+],
+"see": [
+[
+"Look at the chart. Read the 2 digits.",
+{
+"k": "own"
+}
+],
+[
+"Point to the digit under Tens. How many tens?",
+[
+{
+"h": 230,
+"k": "own",
+"marks": [
+[
+"ring",
+24,
+64,
+50,
+52
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"? tens and ? ones"
+]
+}
+]
+],
+[
+"There are 0 tens. Write 0.",
+[
+{
+"h": 230,
+"k": "own",
+"marks": [
+[
+"ring",
+24,
+64,
+50,
+52
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"0 tens and ? ones"
+]
+}
+]
+],
+[
+"Point to the digit under Ones. How many ones?",
+[
+{
+"h": 230,
+"k": "own",
+"marks": [
+[
+"ring",
+114,
+64,
+50,
+52
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"0 tens and ? ones"
+]
+}
+]
+],
+[
+"So write the ones. Then write the number.",
+[
+{
+"h": 230,
+"k": "own"
+},
+{
+"k": "eq",
+"rows": [
+"0 tens and ? ones",
+"The number is ?"
+]
+}
+]
+]
+]
+},
+"say": [
+"0 under Tens: no tens.",
+"Read the ones.",
+"The number is 8."
+],
+"steps": [
+"Read the digit under Tens. It is 0: no tens.",
+"Read the digit under Ones.",
+"With no tens, the number is only the ones.",
+"So there are 0 tens and 8 ones. The number is 8."
+],
+"why": "With no tens, the number is just the ones: 8.",
+"fill": [
+"8",
+"8"
+]
+}
+},
+"8d3f2a9403ad": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Solve one-step word problems within 20 using bar models</small></div><b class=\"badge pb\">4</b><div class=\"prompt\">★★ Write the numbers in the bar model. There are 6 red cars and 9 blue cars. Find how many cars in all.</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 308 100\" width=\"308\" height=\"100\"><rect x=\"4.0\" y=\"4\" width=\"300.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"4.0\" y=\"50\" width=\"140.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"144.0\" y=\"50\" width=\"160.0\" height=\"46\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"></rect></svg></div><div class=\"frame\">? = <span class=\"jbox\" data-an=\"15\"><span class=\"jd\"><span class=\"kd ans\">15</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: whole ?, parts 6 and 9 · 6 + 9 = 15 cars</div></section>",
+"card": "<h4>Teaching point</h4><p>★★ Each number in the story is a part or the whole; red and blue cars are parts, so the ? is the whole.</p><h4>How to do it</h4><ol><li>Read it two times. Class echo: teacher reads, class says it back.</li><li>Circle 6 and 9.</li><li>Draw a Put together bar.</li><li>Write 6 + 9 = ?</li><li>Solve: 9 + 6 = 15.</li><li>Check: 15 − 9 = 6.</li><li>Why? Point to the whole.</li></ol><h4>ELL access</h4><p>Students say: “Red and blue cars / are the *parts*. / The ? is the whole. | Parts: [6] and [9]. / [6] + [9] = [15]. / [15] cars.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 6 red cubes. They are the red cars.</li><li>Make a tower of 9 blue cubes. They are the blue cars.</li><li>Put the towers end to end: the whole bar.</li><li>Count all the cubes.</li></ol><h5>Visual</h5><ol><li>Point to the empty bar model.</li><li>Find the 2 parts in the story.</li><li>Write the parts and the whole in the bar.</li><li>Draw a number line: start at 9, jump 6.</li></ol><h5>Teacher words</h5><p>“Both parts are known. The whole is missing, so we add: 6 + 9 = 15 cars.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [6, 9]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 6, &quot;count2&quot;: 9}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [6, 9]}]\"></div>",
+"l": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+"q": "youdo-5",
+"write": {
+"answer": "Whole ?, parts 6 and 9. 6 + 9 = 15 cars.",
+"goal": "We find: how many cars there are in all.",
+"keep": [
+0,
+1,
+2,
+3,
+4,
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+6,
+"6",
+"r"
+],
+[
+9,
+"9",
+"b"
+]
+],
+"top": "15"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"6 + 9 = 15"
+]
+}
+]
+],
+"say": [
+"The whole is missing.",
+"6 + 9 = 15."
+],
+"steps": [
+"Read it two times. Teacher reads, class says it back.",
+"Circle 6 and 9.",
+"Draw a Put together bar. The parts are 6 and 9. The whole is the ? box.",
+"Add the parts: 6 + 9.",
+"Start at 9. Count on 6.",
+"So 6 + 9 = 15. The bar shows 6, 9 and 15. There are 15 cars in all."
+],
+"why": "The whole is missing. We add the parts. Check: 15 − 9 = 6."
+}
+},
+"fa66c70f6503": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>10s on the number line to 100</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Write the number the arrow points to.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 700 144\" width=\"700\" height=\"144\"><line x1=\"18.0\" y1=\"88\" x2=\"682.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"></line><line x1=\"34.0\" y1=\"75\" x2=\"34.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"97.2\" y1=\"75\" x2=\"97.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"160.4\" y1=\"75\" x2=\"160.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"223.6\" y1=\"75\" x2=\"223.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"286.8\" y1=\"75\" x2=\"286.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"350.0\" y1=\"75\" x2=\"350.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"413.2\" y1=\"75\" x2=\"413.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"476.4\" y1=\"75\" x2=\"476.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"539.6\" y1=\"75\" x2=\"539.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"602.8\" y1=\"75\" x2=\"602.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"666.0\" y1=\"75\" x2=\"666.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><text x=\"34.0\" y=\"131\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"666.0\" y=\"131\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">100</text><line x1=\"413.2\" y1=\"12\" x2=\"413.2\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"></line><polygon points=\"405.2,66 421.2,66 413.2,80\" fill=\"#e07b00\"></polygon></svg></div><div class=\"frame\">The arrow is pointing to <span class=\"jbox\" data-an=\"60\"><span class=\"jd\"><span class=\"kd ans\">60</span></span></span>.</div><div class=\"answer\" hidden=\"\">Answer: 60</div></section>",
+"card": "<h4>Teaching point</h4><p>Each interval is worth 10, so 6 jumps from 0 reach 60.</p><h4>How to do it</h4><ol><li>Start at 0.</li><li>Count in 10s to the arrow: 10, 20, 30, 40, 50, 60.</li><li>Write 60.</li></ol><h4>ELL access</h4><p>Students say: “Each *interval* is worth 10. / I count on from 0. | The arrow / is pointing to [60].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Lay 10 rods in a row: 1 rod for each interval from 0 to 100.</li><li>Touch each rod and count in 10s from 0.</li><li>Stop at the rod that ends at the arrow. Say the number.</li></ol><h5>Visual</h5><ol><li>Point to 0 and 100 at the ends of the line.</li><li>Draw a jump of 10 over each interval up to the arrow.</li><li>Count the jumps in 10s from 0.</li></ol><h5>Teacher words</h5><p>“Each interval is worth 10. 6 jumps of 10 from 0 is 60.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 100], &quot;marks&quot;: [{&quot;at&quot;: 60, &quot;show&quot;: &quot;?&quot;}], &quot;answer&quot;: 60}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 10, &quot;from&quot;: 0}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 0}]\"></div>",
+"l": "g1-10s-on-the-number-line-to-100",
+"q": "exit-0",
+"write": {
+"answer": "The arrow is pointing to 60.",
+"goal": "We find: the number the arrow points to.",
+"keep": [
+{
+"k": "own"
+},
+{
+"hi": 100,
+"jumps": [
+[
+0,
+10,
+"+10"
+],
+[
+10,
+20,
+"+10"
+]
+],
+"k": "line",
+"lab": [
+0,
+100
+],
+"lo": 0,
+"pts": [
+[
+0,
+"start",
+"r"
+],
+[
+60,
+"?"
+]
+],
+"step": 10
+},
+{
+"ask": [
+60
+],
+"hi": 100,
+"jumps": [
+[
+0,
+10,
+"1"
+],
+[
+10,
+20,
+"2"
+],
+[
+20,
+30,
+"3"
+],
+[
+30,
+40,
+"4"
+],
+[
+40,
+50,
+"5"
+],
+[
+50,
+60,
+"6"
+]
+],
+"k": "line",
+"lab": [
+0,
+100
+],
+"lo": 0,
+"step": 10
+},
+{
+"hi": 100,
+"jumps": [
+[
+0,
+10,
+"+10"
+],
+[
+10,
+20,
+"+10"
+],
+[
+20,
+30,
+"+10"
+],
+[
+30,
+40,
+"+10"
+],
+[
+40,
+50,
+"+10"
+],
+[
+50,
+60,
+"+10"
+]
+],
+"k": "line",
+"lab": [
+0,
+10,
+20,
+30,
+40,
+50,
+60,
+100
+],
+"lo": 0,
+"ring": [
+60
+],
+"step": 10
+}
+],
+"say": [
+"Each interval is 10.",
+"Start at 0. Count on.",
+"The arrow is pointing to 60."
+],
+"steps": [
+"From 0 to 100 there are 10 intervals. Each interval is 10.",
+"Start at 0. Count on in 10s: 10, 20, ...",
+"Stop at the arrow. || That is 6 jumps.",
+"So the arrow is pointing to 60."
+],
+"why": "6 jumps of 10 from 0 land on 60."
+}
 }
 }

@@ -420,7 +420,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Equal parts and halves"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -813,7 +814,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Halves and quarters"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1079,7 +1081,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Find a half and a quarter"
     }
    }
   }

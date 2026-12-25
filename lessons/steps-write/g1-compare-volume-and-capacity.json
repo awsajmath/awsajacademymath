@@ -123,6 +123,7 @@
   "answer": "The order is B, A, C."
  },
  "exit-0": {
+  "boxes": ["<"],
   "goal": "We find: <, > or = for the water in A and B.",
   "steps": [
    "The glasses are the same.",
@@ -321,6 +322,7 @@
   "keep": [0, 1, 2, 3]
  },
  "youdo-6": {
+  "boxes": ["B", "C", "A"],
   "goal": "We find: the containers in order by capacity, smallest first.",
   "steps": [
    "Capacity is the most it can hold.",

@@ -4096,6 +4096,8 @@
   // a Mastery Practice word problem ends in one plain sentence that always reads right: "So the answer is 4 3/8 km."
   function msSo(it, src, L) {
     if (/^Write: [^=]+$/.test(L && L.text || '') && L.text.includes(ansCore(src.answer))) return '';
+    const nx = !src.example && L && /^mastery/.test(it.q) && /Write the next (\d) numbers/.exec(src.prompt || '');     // the last step says only the last number
+    if (nx && !(L.text || '').includes(ansCore(src.answer))) return `So the next ${nx[1]} numbers are ${ansCore(src.answer)}.`;
     if (!/^mastery/.test(it.q) || src.example || !L || !/\?\s*$/.test(src.prompt || '') || /^Answer:|(^|[.!?]\s+)So\b/.test(L.text || '') || YESNO.test(qParts(src.prompt).q || '')) return '';
     const a = ansCore(src.answer); return /\d/.test(a) ? `So the answer is ${a}.` : '';
   }
@@ -4379,6 +4381,8 @@
     return '';
   }
   function ansVal(data, i) {
+    // steps-write "boxes": what goes in each □ of the problem line, in order, written by hand ("" = leave it to the rules below)
+    const own = data.src.write && data.src.write.boxes; if (own && own[i] && own.length === (String(data.src.prompt || '').match(/□/g) || []).length) return own[i];
     const P = data.src.prompt, sg = signAt(P, i); if (sg) return sg;   // 4 × 3 □ 3 × 4: always the true sign, whatever the slide keyed
     const v = inBox(keyVal(data, i), P, i), eq = data.model.kind === 'round' || data.model.kind === 'cmp' ? '' : sumAt(P, i), ns = nums(String(v));
     return eq && !(ns.length === 1 && ns[0] === +eq) ? fmt(+eq) : v;   // 8 × 7 = □ 7 × 8 = □: never the next answer, a tick or nothing
@@ -4387,6 +4391,39 @@
   // question, the box and its written answer (boxKey), so a changed or regenerated problem never gets another problem's answer.
   const boxKey = (P, i, v) => { let h = 5381; for (const c of String(P || '').replace(/\s+/g, ' ').trim() + '|' + i + '|' + v) h = (h * 33 ^ c.codePointAt(0)) >>> 0; return h.toString(36); };
   const BOX_SAYS = {
+    "xwkpab": "=",   // g1-minutes-in-an-hour:mastery-15 box 1
+    "jrtji3": "=",   // g1-minutes-in-an-hour:mastery-18 box 1
+    "1n563xo": "=",   // g2-compare-units-inches-feet-yards-and-centimetres:mastery-13 box 1
+    "1yd8pgy": "=",   // g2-compare-units-inches-feet-yards-and-centimetres:mastery-18 box 1
+    "14f01je": "=",   // g2-metres-centimetres-and-millimetres:mastery-12 box 1
+    "q1y0dz": "=",   // g2-metres-centimetres-and-millimetres:mastery-8 box 1
+    "1avu0w5": "=",   // g2-minutes-and-seconds:mastery-15 box 1
+    "jvchnc": "=",   // g2-minutes-and-seconds:mastery-17 box 1
+    "4df4sd": "=",   // g2-minutes-and-seconds:mastery-18 box 1
+    "13etrhi": "=",   // g2-pounds-and-pence-us-dollars-cents:mastery-14 box 1
+    "1a2kgo1": "=",   // g2-pounds-and-pence-us-dollars-cents:mastery-17 box 1
+    "k3ag8x": "=",   // g2-pounds-and-pence-us-dollars-cents:mastery-20 box 1
+    "w4rr3u": "=",   // g4-customary-capacity-cups-pints-quarts-and-gallons:mastery-8 box 1
+    "1jmrwn6": "=",   // g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds:mastery-9 box 1
+    "e11f7": "2x + 3",                                    // g5-form-equations:ido-0 box 1
+    "1m8atgj": "3a",                                      // g5-form-equations:ido-1 box 1
+    "bzj2z8": "2n + 5",                                   // g5-form-equations:ido-2 box 1
+    "1g49d3n": "3x",                                      // g5-form-equations:wedo-0 box 1
+    "1lmdcoz": "2y + 4",                                  // g5-form-equations:wedo-1 box 1
+    "wysew8": "4c",                                       // g5-form-equations:youdo-0 box 1
+    "g1lcs3": "x + 5",                                    // g5-form-equations:youdo-1 box 1
+    "ahtuhv": "4p",                                       // g5-form-equations:youdo-2 box 1
+    "5r99ux": "3n − 4",                                   // g5-form-equations:youdo-4 box 1
+    "11jxzb6": "5p + 3",                                  // g5-form-equations:youdo-5 box 1
+    "41a27n": "3x + 2",                                   // g5-form-equations:youdo-8 box 1
+    "6j5bae": "m − 8",                                    // g5-form-equations:youdo-9 box 1
+    "19252hr": "3v + 10",                                 // g5-formulae:youdo-12 box 1
+    "azz3x5": "34",                                       // g5-formulae:youdo-12 box 2
+    "u0q35j": "Yes",                                      // g5-rules-of-divisibility:ido-1 box 1
+    "1jydb5p": "Yes",                                     // g5-rules-of-divisibility:ido-1 box 2
+    "1ndr85g": "Yes",                                     // g5-rules-of-divisibility:wedo-0 box 1
+    "1ndr8bp": "No",                                      // g5-rules-of-divisibility:wedo-0 box 2
+    "js8ds8": "69",                                       // k-count-from-50-to-100:ido-2 box 1
     "12oofo1": "7⁄3",                                     // g3-convert-mixed-numbers-to-improper-fractions:wedo-2 box 1
     "u6bf1j": "30",                                       // g3-convert-mixed-numbers-to-improper-fractions:youdo-7 box 1
     "1jflrpg": "4",                                       // pk-conceptual-subitising-to-5:wedo-0 box 1
@@ -4572,7 +4609,7 @@
   // the box holds only its own answer, never the sentence said after it: "3. “There are 4 here...”" is 3, "<: the tens are the same"
   // is <, and "No: the winner has the fewest seconds" after "I know because" is the reason
   function inBox(v, P, i) {
-    const t = String(v == null ? '' : v).trim(), own = t && BOX_SAYS[boxKey(P, i, t)]; if (own) return own;
+    const t = String(v == null ? '' : v).trim(), own = BOX_SAYS[boxKey(P, i, t)]; if (own) return own;
     const at = [...String(P || '').matchAll(/□/g)][i], pre = at ? P.slice(0, at.index) : '';
     const say = /^(\d[\d,]*(?:\.\d+)?)\.\s+[“"]/.exec(t) || /^([<>=])\s*[:.]\s+\S/.exec(t); if (say && at) return say[1];
     if (/\bbecause\s*$/i.test(pre)) return t.replace(/^(?:Yes|No)\s*[:.,]\s+(?=\S)/i, '');

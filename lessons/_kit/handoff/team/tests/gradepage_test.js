@@ -55,14 +55,19 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
     ok(S && await p.evaluate(s => document.querySelector('[data-std-open]').dataset.stdOpen === s.code && document.querySelectorAll('[data-std-lesson-row]').length === s.n, S), `${g}: Standards: ${S && S.code} opens its ${S && S.n} lessons`);
     // Assessments: required first, then the unit's by pacing, then the weekly quizzes
     await p.click('[data-grade-tab=assess]'); await p.waitForTimeout(250);
-    const As = await p.evaluate(() => ({ req: document.querySelectorAll('[data-as-exam]').length, pc: new Set([...document.querySelectorAll('[data-pace-col]')].map(e => e.dataset.paceCol)).size, wk: document.querySelectorAll('[data-as-week]').length }));
-    ok((As.req === 1 || g === 'PK') && As.pc === 3 && As.wk > 0, `${g}: Assessments: domain assessment, three pacings, weekly quizzes ${JSON.stringify(As)}`);
+    const As = await p.evaluate(() => { const C = [...document.querySelectorAll('[data-pace-col]')], Q = C.filter(e => e.closest('[data-as-week]') && e.querySelector('.ab3-blk'));
+      return { req: document.querySelectorAll('[data-as-exam]').length, pc: new Set(C.map(e => e.dataset.paceCol)).size, wk: document.querySelectorAll('[data-as-week]').length, named: Q.length > 0 && Q.every(e => ((e.querySelector('.nm') || {}).textContent || '').length > 4),
+        fit: C.every(e => { const q = e.querySelector('.ab3-blk'); return !q || q.getBoundingClientRect().right <= e.getBoundingClientRect().right + 1; }) }; });
+    ok((As.req === 1 || g === 'PK') && As.pc === 3 && As.wk > 0 && As.named && As.fit, `${g}: Assessments: domain assessment, three pacings, every weekly quiz named, no button under the next column ${JSON.stringify(As)}`);
+    // each type has its own heading that says what it tests; a week opens the lessons its quizzes test
+    await p.evaluate(() => document.querySelector('.pc-wb').click()); await p.waitForTimeout(80);
+    const Ty = await p.evaluate(() => { const S = [...document.querySelectorAll('[data-as-type]')], W = document.querySelector('[data-as-week]'); return { types: S.map(e => e.dataset.asType).join(), why: S.every(e => e.querySelector('.pc-th p').textContent.length > 30), odd: S.some(e => /undefined|NaN|null|\b0 (new )?question/.test(e.textContent)),
+      lists: [...W.querySelectorAll('.pc-ac')].every(c => !c.querySelector('.ab3-blk') || c.querySelectorAll('li').length > 0) }; });
+    ok(/unit,week$/.test(Ty.types) && (g === 'PK' || /domain/.test(Ty.types)) && Ty.why && !Ty.odd && Ty.lists, `${g}: Assessments: a heading for each type, what it tests, a week opens its lessons ${JSON.stringify(Ty)}`);
     await p.click('[data-grade-tab=teach]'); await p.waitForTimeout(100);
   }
-  // a standard's code on a lesson row opens every lesson for it, over the page
-  await p.click('#maLessonList [data-std-all]'); await p.waitForSelector('[data-std-dialog]');
-  ok(await p.evaluate(() => document.querySelectorAll('[data-std-dialog] [data-std-lesson-row]').length > 0), 'a standard code on a row opens its lessons'); await p.keyboard.press('Escape'); await p.waitForTimeout(150);
-  ok(!(await p.$('[data-std-dialog]')), 'Escape closes it');
+  // no standard's code on a lesson row (Tim, 25 Dec: it is on the slides and papers)
+  ok(await p.evaluate(() => !document.querySelector('#maLessonList [data-std-all]') && !/\b(K|[1-8])\.[A-Z]+\.[A-Z]\.\d/.test(document.querySelector('#maLessonList').innerText)), 'no standard codes on the lesson rows');
   await p.click('[data-nav=home]').catch(() => { }); await p.waitForTimeout(150); await p.click('#maTiles [data-tile=G3]'); await p.waitForSelector('[data-gp-countdown]'); await p.waitForTimeout(1500);
   // G3: the countdown date is the domain assessment day the site gives everywhere (home/home.js yearAssessments)
   const C = await p.evaluate(() => new Promise(r => AwsajAssess.load('').then(as => { const cd = document.querySelector('[data-gp-countdown]').dataset.gpCountdown;

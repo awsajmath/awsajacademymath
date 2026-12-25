@@ -412,6 +412,7 @@
   "fill": ["160"]
  },
  "ido-0": {
+  "boxes": ["3", "10"],
   "goal": "We find: all the factor pairs of 30, and the easiest pair to use.",
   "steps": [
    "1 × 30 = 30 and 2 × 15 = 30.",

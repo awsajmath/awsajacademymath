@@ -580,6 +580,7 @@
   "keep": [{"k": "own", "marks": [["ring", 5, 122, 447, 54]]}, {"k": "own", "marks": [["ring", 193, 124, 124, 50], ["ring", 325, 124, 124, 50]]}, [{"k": "own", "h": 230, "marks": [["x", 200, 128, 110, 42]]}, {"k": "open", "stops": ["07:58", "08:20 now", "08:23"], "jumps": []}], [{"k": "own", "h": 230, "marks": [["x", 200, 128, 110, 42], ["ring", 325, 124, 124, 50]]}, {"k": "open", "stops": ["07:58", "08:20 now", "08:23"], "jumps": [[1, 2, "next bus"]]}]]
  },
  "youdo-8": {
+  "boxes": ["Bus C", "09:20"],
   "goal": "We find: the next bus, and when it gets to the Library.",
   "steps": [
    "Bus A left at 07:45. Bus B left at 08:10. Both are before 08:20.",

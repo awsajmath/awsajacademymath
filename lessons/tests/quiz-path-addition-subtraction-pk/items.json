@@ -407,7 +407,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Make 6, 7 and 8; combine 2 groups"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -915,7 +916,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Make 10; add more; take away"
     }
    }
   }

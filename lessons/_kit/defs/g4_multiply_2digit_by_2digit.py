@@ -110,7 +110,7 @@ L["guide"] = {
 <h4>Route</h4><ol><li>35 × 23: estimate 40 × 20 = 800 first, then exchanges in the ones row.</li><li>Missing digits: work out each partial product.</li></ol>
 <h4>If stuck</h4><p>Draw the area model and match each box to a row.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Squared paper and multiplication charts on the tables (read the chart down the columns).</p>
-<h4>Skip if overloaded</h4><p>Protect: the column method with the placeholder. Leave the ★★★ word problem and 356 × 47 until two column problems are correct.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: the column method with the placeholder. Leave the ★★★ word problem and 56 × 47 until two column problems are correct.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>23 × 14 = 322 (rows 92 and 230). Shows: two partial products with the placeholder.</li><li>Explain why Khadija's 47 × 63 = 423 is wrong: estimate 50 × 60 = 3,000. Khadija multiplied by 6, not 60. Correct: 2,961. Shows: estimates and explains the placeholder.</li></ul>
 <h4>Show call</h4><p>True or false: 43 × 76 = 76 × 43. “Which way is easier to work out? Why?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -229,13 +229,13 @@ warm_guide(L, ["multiply facts", "time", "rounding", "money"],
 L["youdo"][1]["work"] = FR(f'{BOX} + {BOX} + {BOX} + {BOX}') + FR(f'= {BOX}')
 L["youdo"][6] = dict(L["youdo"][6], svg=None, work="", multistep=True)
 # You Do 8: 3-digit × 2-digit in columns (CCSS NBT test format, used again in Grade 5)
-L["youdo"][7] = dict(stars=3, calc=True, prompt="Use the column method.", q='<p class="big">356 × 47 =</p>', work="",
-                     a="356 × 7 = 2,492. 356 × 40 = 14,240. 2,492 + 14,240 = 16,732")
-L["youdo"][7]["guide"] = _gd(point="★★★ The same method with a 3-digit number: ones row, then a placeholder 0 and the tens row, then add.",
-    steps="1. 356 × 7 = 2,492. 2. Write 0 in the ones. 356 × 4 tens = 14,240. 3. Add: 2,492 + 14,240 = 16,732.",
-    tell="“Estimate first: 400 × 50 = 20,000. Your answer should be near.”", ell="Frame: “First I multiply 356 by 7. Then by 4 tens.”",
+L["youdo"][7] = dict(stars=3, calc=True, prompt="Work out 56 × 47. Use the column method.", svg=M("56", "47"), work="",
+                     a="392 + 2,240 = 2,632")
+L["youdo"][7]["guide"] = _gd(point="★★★ The same method with bigger digits: ones row, then a placeholder 0 and the tens row, then add.",
+    steps="1. 56 × 7 = 392. 2. Write 0 in the ones. 56 × 4 tens = 2,240. 3. Add: 392 + 2,240 = 2,632.",
+    tell="“Estimate first: 60 × 50 = 3,000. Your answer should be near.”", ell="Frame: “First I multiply 56 by 7. Then by 4 tens.”",
     tier2="Line the digits up on the squares, one digit in each square.",
-    watch="No placeholder 0 (answer 3,916). Response: “4 means 4 tens: write the 0 first.”", reveals="Extends the column method (Grade 5 assessment item).")
+    watch="No placeholder 0 (answer 616). Response: “4 means 4 tens: write the 0 first.”", reveals="Uses the column method with exchanges in both rows.")
 # Exit 2: explain why (test format)
 L["exit"][1] = dict(wide=True, prompt="Khadija says 47 × 63 = 423. Estimate. Explain why Khadija is wrong.",
                     work=FR(f'50 × 60 = {BOX}') + lines(2), a="50 × 60 = 3,000, so 423 is far too small. Khadija did not write the placeholder 0 for the 6 tens. 47 × 63 = 2,961")
@@ -324,9 +324,9 @@ _add_support(L, {
         _sup(["Build 36 × 4 with base 10: 12 tens and 24 ones.", "Swap 20 ones for 2 tens: 14 tens, 4 ones = 144, not 124.", "144 + 720 = 864."],
              ["Area model: 30 × 4 = 120 and 6 × 4 = 24: 144.", "Ring the 124 in Majid's working: the exchanged 2 is missing."], "“Check each partial product.”", [CX(36, 24), AR(4, 36)]),
         _mul(52, 28),
-        _sup(["Estimate: 400 × 50 = 20,000.", "Ones row: 356 × 7 = 2,492.", "Tens row: placeholder 0, 356 × 4 tens = 14,240. Add: 16,732."],
-             ["Area model: 300, 50 and 6 across; 40 and 7 down. 6 parts, then add."], "“Same method, one more digit: ones row, placeholder 0, tens row, add.”",
-             [CX(356, 47), {"k": "grid", "cols": 16, "rows": 8}]),
+        _sup(["Estimate: 60 × 50 = 3,000.", "Ones row: 56 × 7 = 392.", "Tens row: placeholder 0, 56 × 4 tens = 2,240. Add: 2,632."],
+             ["Area model: 50 and 6 across; 40 and 7 down. 4 parts, then add."], "“Same method: ones row, placeholder 0, tens row, add.”",
+             [CX(56, 47), {"k": "grid", "cols": 16, "rows": 8}]),
     ],
     "exit": [_mul(23, 14),
              _sup(["Estimate with base 10 flats: 50 × 60 = 3,000 (30 flats).", "Khadija's 423 is about 4 flats: far too small."],
@@ -388,7 +388,7 @@ _sb(L, {
         [{"k": "column", "op": "x", "a": "67", "b": "24"}, {"k": "areamodel", "a": 67, "b": 24, "split": "place"}, {"k": "grid", "cols": 14, "rows": 8}],
         [{"k": "column", "op": "x", "a": "36", "b": "24"}, {"k": "areamodel", "a": 36, "b": 24, "split": "place"}, {"k": "grid", "cols": 36, "rows": 4}],
         [{"k": "column", "op": "x", "a": "52", "b": "28"}, {"k": "areamodel", "a": 52, "b": 28, "split": "place"}, {"k": "grid", "cols": 14, "rows": 8}],
-        [{"k": "column", "op": "x", "a": "356", "b": "47"}, {"k": "areamodel", "a": 356, "b": 47, "split": "place"}, {"k": "grid", "cols": 16, "rows": 8}],
+        [{"k": "column", "op": "x", "a": "56", "b": "47"}, {"k": "areamodel", "a": 56, "b": 47, "split": "place"}, {"k": "grid", "cols": 16, "rows": 8}],
     ],
     "exit": [
         [{"k": "column", "op": "x", "a": "23", "b": "14"}, {"k": "areamodel", "a": 23, "b": 14, "split": "place"}, {"k": "grid", "cols": 14, "rows": 8}],
@@ -423,7 +423,7 @@ _sst(L, {
         ({"k": "grid", "cols": 14, "rows": 8}, {"k": "column", "op": "x", "a": "67", "b": "24"}),
         ({"k": "column", "op": "x", "a": "36", "b": "24"}, [{"k": "areamodel", "a": 36, "b": 24, "split": "place"}, {"k": "array", "rows": 4, "cols": 36, "showTotal": True}]),
         ({"k": "grid", "cols": 14, "rows": 8}, {"k": "column", "op": "x", "a": "52", "b": "28"}),
-        ({"k": "array", "rows": 8, "cols": 16, "showTotal": True}, [{"k": "areamodel", "a": 356, "b": 47, "split": "place"}, {"k": "array", "rows": 8, "cols": 16, "showTotal": True}]),
+        ({"k": "array", "rows": 8, "cols": 16, "showTotal": True}, [{"k": "areamodel", "a": 56, "b": 47, "split": "place"}, {"k": "array", "rows": 8, "cols": 16, "showTotal": True}]),
     ],
     "exit": [
         ({"k": "grid", "cols": 14, "rows": 8}, {"k": "column", "op": "x", "a": "23", "b": "14"}),

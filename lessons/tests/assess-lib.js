@@ -59,7 +59,7 @@
   function quizChips(list) {
     const AA = A();
     return list.map(q => { const p = rel((q.files || {}).paper), k = rel((q.files || {}).key);
-      return `<details class="al-q"><summary>${esc((q.title || '').replace(/ quiz$/i, ''))}${q.kind === 'grade' ? `<small>${W2(q.week)}</small>` : ''}</summary>` +
+      return `<details class="al-q"><summary><em>${esc((q.title || '').replace(/ quiz$/i, ''))}</em>${q.topic ? `<span>${esc(q.topic)}</span>` : ''}${q.kind === 'grade' ? `<small>${W2(q.week)}</small>` : ''}</summary>` +
         `<div class="al-qb">${AA.block3([['One form', p, k]])}<span class="al-qs">${esc(q.subtitle || '')}${q.questions ? ' · ' + plural(q.questions, 'question') : ''}</span></div></details>`; }).join('');
   }
 
@@ -80,7 +80,7 @@
         h += `<div class="al-row al-c-blue"><span class="al-wk">${u.week ? W2(u.week) : ''}</span><div class="al-main"><div class="al-head">${AA.chip('unit')}<span class="al-rt">Unit: ${esc(u.name)}</span><span class="al-rs">Pre on the unit's first day · post on its last day${u.items ? ' · ' + plural(u.items, 'question') : ''}</span></div>` +
           `${AA.block3([['Pre', rel(u.pre), rel(u.preKey)], ['Post', rel(u.post), rel(u.postKey)]])}</div></div>`;
       });
-      if (b.quizzes.length) h += `<div class="al-row al-c-teal"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('quiz')}<span class="al-rt al-rq">Weekly quizzes</span><span class="al-rs">One each week · tap a week</span></div><div class="al-qw">${quizChips(b.quizzes)}</div></div></div>`;
+      if (b.quizzes.length) h += `<div class="al-row al-c-teal"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('quiz')}<span class="al-rt al-rq">Weekly quizzes</span><span class="al-rs">One each week · tap a quiz</span></div><div class="al-qw">${quizChips(b.quizzes)}</div></div></div>`;
       if (e && (e.pre || e.post)) h += `<div class="al-row al-c-red"><span class="al-wk">${esc(e.postWeek || '')}</span><div class="al-main"><div class="al-head">${AA.chip('domain')}<span class="al-rt">Domain assessment: ${esc(b.name)}</span><span class="al-rs">End of the domain · Version A for everyone, Version B to retake${b.items ? ' · ' + plural(b.items, 'question') : ''}</span></div>${AA.block3([['Version A', e.pre, e.preKey], ['Version B', e.post, e.postKey]])}</div></div>`;
       h += '</section>';
     });
@@ -99,13 +99,17 @@
       // the three-part block on every assessment row (Tim, 19 Dec, 15c + 15d Design 3): the switch, then Paper | On the board | Key
       const row = (cls, chip, title, sub, forms) => `<div class="al-row ${cls}"><span class="al-wk"></span><div class="al-main"><div class="al-head">${chip}<span class="al-rt al-rq">${title}</span>${sub ? `<span class="al-rs">${sub}</span>` : ''}</div>${AA.block3(forms)}</div></div>`;
       parts.forEach(p => { const nm = parts.length > 1 ? ' · ' + p.name : '';
-        h += row('al-c-green', AA.chip('step'), 'First day' + esc(nm), 'Step check: Before', [['Before', p.before, p.beforeKey]]); });
-      if (pq.length) h += `<div class="al-row al-c-teal"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('quiz', 'PATHWAY QUIZ')}<span class="al-rt al-rq">Review day</span><span class="al-rs">Tap a quiz</span></div><div class="al-qw">${quizChips(pq.map(q => ({ kind: 'pathway', title: q.title, subtitle: q.sub, questions: q.questions, files: { paper: q.paper, key: q.key } })))}</div></div></div>`;
+        h += row('al-c-green', AA.chip('step'), esc(gname(g)) + ' step check: Before' + esc(nm), 'First day', [['Before', p.before, p.beforeKey]]); });
+      if (pq.length) h += `<div class="al-row al-c-teal"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('quiz', 'PATHWAY QUIZ')}<span class="al-rt al-rq">Weekly quizzes</span><span class="al-rs">On each review day · tap a quiz</span></div><div class="al-qw">${quizChips(pq.map(q => ({ kind: 'pathway', title: q.title, subtitle: q.sub, topic: q.topic, questions: q.questions, files: { paper: q.paper, key: q.key } })))}</div></div></div>`;
       parts.forEach(p => { const nm = parts.length > 1 ? ' · ' + p.name : '';
-        h += row('al-c-green', AA.chip('step'), 'Last day' + esc(nm), p.afterB ? 'Step check: After A for everyone · After B for missed skills only' : 'Step check: After A',
+        h += row('al-c-green', AA.chip('step'), esc(gname(g)) + ' step check: After' + esc(nm), p.afterB ? 'Last day · After A for everyone · After B for missed skills only' : 'Last day · After A',
           [['After A', p.afterA, p.afterAKey], ['After B', p.afterB, p.afterBKey]]); });
       h += '</section>';
     });
+    // Tim, 25 Dec ("Both tests"): what an Intervention group takes at the end of a domain
+    h += `<section class="al-blk al-place" data-al-end><div class="al-bh"><span class="al-bt">End of the domain: two tests</span><span class="al-bw">Both are required for Intervention groups</span></div>` +
+      `<div class="al-row al-c-violet"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('strand', 'STRAND RETEST')}<span class="al-rt">1. Strand retest: ${esc(s[1])}</span><span class="al-rs">Form B · the school day before the domain assessment</span></div>${AA.block3([['Form B', f.B, f.BKey]])}</div></div>` +
+      `<div class="al-row al-c-red"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('domain')}<span class="al-rt">2. Domain assessment of the grade</span><span class="al-rs">The last school day of the domain · open your grade's page to print it</span></div></div></div></section>`;
     return h + trackerStrand(slug);
   }
 

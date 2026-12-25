@@ -438,6 +438,81 @@
    ],
    "pre": ", 10]}]\"></div><h5>Teacher words</h5><p>“Longer than 10 means more than 10.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "tools-25dec ido-1",
+   "items": [
+    {
+     "old": {
+      "k": "bundles",
+      "tens": 4,
+      "ones": 1
+     },
+     "new": {
+      "k": "barchart",
+      "cats": [
+       "plant 41 cm",
+       "bottle 19 cm"
+      ],
+      "vals": [
+       41,
+       19
+      ],
+      "step": 10,
+      "max": 50,
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "plant 41 cm",
+         [
+          [
+           41,
+           "g",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "bottle 19 cm",
+         [
+          [
+           19,
+           "o",
+           0,
+           ""
+          ]
+         ]
+        ]
+       ],
+       "max": 50,
+       "step": 10,
+       "say": [
+        "The plant is {41 cm}. The bottle is {19 cm}.",
+        "The top of the bottle is here. The plant goes |higher|.",
+        "41 is more than 19. The plant is [taller] than the bottle. // They start at the same line. // The plant is *taller*."
+       ],
+       "eq": [
+        "The plant is",
+        "taller"
+       ],
+       "lines": [
+        [
+         19,
+         "19 cm",
+         1
+        ]
+       ],
+       "lx": 545,
+       "ans": "taller"
+      }
+     },
+     "why": "only named 41; now compares plant and bottle"
+    }
+   ],
+   "pre": "quot;b&quot;: 19}]\"></div><h5>Teacher words</h5><p>“Compare the tens first.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   }
  ],
  "g1-compare-mass": [
@@ -980,6 +1055,192 @@
     }
    ],
    "pre": "er words</h5><p>“2 fourths make 1 half. 1 half and 2 fourths make a circle.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "tools-25dec wedo-2",
+   "items": [
+    {
+     "old": {
+      "k": "shapes2d",
+      "shapes": [
+       "hexagon",
+       "equilateral triangle",
+       "rhombus"
+      ]
+     },
+     "new": {
+      "k": "gridmap",
+      "job": "grid",
+      "x1": 10,
+      "y1": 8,
+      "nums": false,
+      "steps": [
+       [
+        "Here is a {hexagon}. Put a dot in the center.",
+        [
+         "sh",
+         "h",
+         [
+          [
+           8.6,
+           4
+          ],
+          [
+           6.8,
+           7.12
+          ],
+          [
+           3.2,
+           7.12
+          ],
+          [
+           1.4,
+           4
+          ],
+          [
+           3.2,
+           0.88
+          ],
+          [
+           6.8,
+           0.88
+          ]
+         ],
+         "y"
+        ],
+        [
+         "pt",
+         "c",
+         5,
+         4,
+         "",
+         "k"
+        ]
+       ],
+       [
+        "Draw |2 lines| from the center. They make 1 rhombus.",
+        [
+         "sh",
+         "r",
+         [
+          [
+           5,
+           4
+          ],
+          [
+           8.6,
+           4
+          ],
+          [
+           6.8,
+           7.12
+          ],
+          [
+           3.2,
+           7.12
+          ]
+         ],
+         "o"
+        ],
+        [
+         "ln",
+         "l0",
+         5,
+         4,
+         8.6,
+         4,
+         "k"
+        ],
+        [
+         "ln",
+         "l2",
+         5,
+         4,
+         3.2,
+         7.12,
+         "k"
+        ]
+       ],
+       [
+        "Draw ~3 more lines~ from the center. Count the triangles.",
+        [
+         "ln",
+         "l3",
+         5,
+         4,
+         1.4,
+         4,
+         "g"
+        ],
+        [
+         "ln",
+         "l4",
+         5,
+         4,
+         3.2,
+         0.88,
+         "g"
+        ],
+        [
+         "ln",
+         "l5",
+         5,
+         4,
+         6.8,
+         0.88,
+         "g"
+        ],
+        [
+         "tx",
+         "n1",
+         3.2,
+         5,
+         "1",
+         "w",
+         34
+        ],
+        [
+         "tx",
+         "n2",
+         3.2,
+         3,
+         "2",
+         "w",
+         34
+        ],
+        [
+         "tx",
+         "n3",
+         5,
+         2,
+         "3",
+         "w",
+         34
+        ],
+        [
+         "tx",
+         "n4",
+         6.8,
+         3,
+         "4",
+         "w",
+         34
+        ]
+       ],
+       [
+        "5 lines make [4 triangles and 1 rhombus]. // The rhombus is 2 triangles joined. // *4 triangles* and *1 rhombus*."
+       ]
+      ],
+      "eq": [
+       "5 lines make",
+       "4 triangles, 1 rhombus"
+      ]
+     },
+     "why": "counted 6 − 2 triangles; now draws the 5 lines"
+    }
+   ],
+   "pre": "Teacher words</h5><p>“The rhombus is 2 triangles with no line between them.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
   }
  ],
@@ -2916,6 +3177,130 @@
    ],
    "pre": "n&quot;}]\"></div><h5>Teacher words</h5><p>“Above is higher. Below is lower.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "tools-25dec exit-1",
+   "items": [
+    {
+     "old": {
+      "k": "shapes2d",
+      "shapes": [
+       "rectangle"
+      ],
+      "show": [
+       "sides",
+       "vertices"
+      ]
+     },
+     "new": {
+      "k": "gridmap",
+      "job": "grid",
+      "x1": 12,
+      "y1": 5,
+      "nums": false,
+      "steps": [
+       [
+        "Draw a {rectangle}: 4 squares long, 2 squares high.",
+        [
+         "sh",
+         "a",
+         [
+          [
+           1,
+           1.5
+          ],
+          [
+           5,
+           1.5
+          ],
+          [
+           5,
+           3.5
+          ],
+          [
+           1,
+           3.5
+          ]
+         ],
+         "y"
+        ],
+        [
+         "tx",
+         "a1",
+         3,
+         0.9,
+         "4",
+         "w",
+         34
+        ],
+        [
+         "tx",
+         "a2",
+         0.5,
+         2.5,
+         "2",
+         "w",
+         34
+        ]
+       ],
+       [
+        "Draw one more: |4 long|, |2 high|.",
+        [
+         "sh",
+         "b",
+         [
+          [
+           7,
+           1.5
+          ],
+          [
+           11,
+           1.5
+          ],
+          [
+           11,
+           3.5
+          ],
+          [
+           7,
+           3.5
+          ]
+         ],
+         "o"
+        ],
+        [
+         "tx",
+         "b1",
+         9,
+         0.9,
+         "4",
+         "w",
+         34
+        ],
+        [
+         "tx",
+         "b2",
+         6.5,
+         2.5,
+         "2",
+         "w",
+         34
+        ]
+       ],
+       [
+        "Both are 4 by 2. Can you draw 2 the same? [Yes]. // The sides match, so they are the same. // *Yes*. The 2 rectangles are the same."
+       ]
+      ],
+      "eq": [
+       "2 the same?",
+       "Yes"
+      ]
+     },
+     "why": "2 different shapes; now draws the same rectangle twice"
+    }
+   ],
+   "pre": "quot;]}]\"></div><h5>Teacher words</h5><p>“We can draw the same shape again.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   }
  ],
  "g1-draw-pictograms-1-1": [
@@ -4690,6 +5075,34 @@
    ],
    "pre": ";: 2, &quot;step&quot;: 1, &quot;minor&quot;: 2, &quot;unit&quot;: &quot;l&quot;}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we choose a size.</p><h4>Teaching point</h4><p>1 lite"
+  },
+  {
+   "q": "tools-25dec warm-3",
+   "items": [
+    {
+     "old": {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       10,
+       6
+      ],
+      "answer": 16
+     },
+     "new": {
+      "k": "partwhole",
+      "whole": 16,
+      "parts": [
+       5,
+       "?"
+      ],
+      "answer": 11
+     },
+     "why": "worked 10 + ones; now the real subtraction"
+    }
+   ],
+   "pre": "quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;count2&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this box we subtract 5 from 16.</p><h4>Teaching point</h4><p>We ta"
   }
  ],
  "g1-measure-in-metres": [
@@ -4760,6 +5173,30 @@
    ],
    "pre": ": 60}]\"></div><h5>Teacher words</h5><p>“1 hour is 60 minutes. It is longer.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo"
+  },
+  {
+   "q": "tools-25dec warm-2",
+   "items": [
+    {
+     "old": {
+      "k": "base10",
+      "a": 20,
+      "op": "show",
+      "cols": [
+       "T",
+       "O"
+      ]
+     },
+     "new": {
+      "k": "countingstick",
+      "step": 5,
+      "start": 20
+     },
+     "why": "showed 20; now counts on to 35"
+    }
+   ],
+   "pre": "de&quot;: [20, 25, 30]}]\"></div><h5>Teacher words</h5><p>“5 more each time.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   }
  ],
  "g1-non-unit-fractions": [
@@ -7207,6 +7644,230 @@
    ],
    "pre": "eacher words</h5><p>“2 shapes take turns: triangle, arrow, triangle, arrow.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "tools-25dec exit-0",
+   "items": [
+    {
+     "old": {
+      "k": "gridmap",
+      "size": 5,
+      "start": [
+       2,
+       2
+      ],
+      "face": "down",
+      "mode": "turns"
+     },
+     "new": {
+      "k": "gridmap",
+      "job": "spin",
+      "sh": "semicircle",
+      "start": "up",
+      "q": 1,
+      "shown": 3,
+      "next": 1,
+      "cw": false,
+      "c": "Y"
+     },
+     "why": "said a half turn"
+    }
+   ],
+   "pre": " half circle each time. It makes a quarter turn counterclockwise each time.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
+  },
+  {
+   "q": "tools-25dec youdo-6",
+   "items": [
+    {
+     "old": {
+      "k": "shapes2d",
+      "shapes": [
+       {
+        "name": "square",
+        "rotate": 90
+       }
+      ]
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "At the start",
+       "After a quarter turn"
+      ],
+      "rows": [
+       "arrow",
+       "square"
+      ],
+      "data": [
+       [
+        "points up",
+        "points right"
+       ],
+       [
+        "4 equal sides",
+        "?"
+       ]
+      ],
+      "corner": "Shape",
+      "work": {
+       "do": "table",
+       "head": [
+        "Shape",
+        "At the start",
+        "After a quarter turn"
+       ],
+       "rows": [
+        [
+         "arrow",
+         "points up",
+         "points right"
+        ],
+        [
+         "square",
+         "4 equal sides",
+         "looks the same@1"
+        ]
+       ],
+       "hl": [
+        0,
+        1
+       ],
+       "say": [
+        "Turn {an arrow} a quarter turn. We can see it: it points another way.",
+        "Turn a |square| a quarter turn. Look for a change.",
+        "The square looks the same. We cannot tell if it turned: [True]. // All 4 sides and corners match. // A turned square *looks the same*."
+       ],
+       "eq": [
+        "We cannot tell:",
+        "True"
+       ]
+      }
+     },
+     "why": "proved it is a square, not that a turn cannot be seen"
+    },
+    {
+     "old": {
+      "k": "patternblocks",
+      "pieces": [
+       "square"
+      ]
+     },
+     "new": {
+      "k": "gridmap",
+      "job": "grid",
+      "x1": 12,
+      "y1": 6,
+      "nums": false,
+      "steps": [
+       [
+        "Look at {this square}.",
+        [
+         "sh",
+         "p",
+         [
+          [
+           1,
+           1.5
+          ],
+          [
+           4,
+           1.5
+          ],
+          [
+           4,
+           4.5
+          ],
+          [
+           1,
+           4.5
+          ]
+         ],
+         "y"
+        ]
+       ],
+       [
+        "Copy it. Turn the copy |a quarter turn|.",
+        [
+         "sh",
+         "q",
+         [
+          [
+           1,
+           1.5
+          ],
+          [
+           4,
+           1.5
+          ],
+          [
+           4,
+           4.5
+          ],
+          [
+           1,
+           4.5
+          ]
+         ],
+         "o",
+         {
+          "by": [
+           7,
+           0
+          ]
+         }
+        ],
+        [
+         "go",
+         "ar",
+         4.4,
+         3,
+         7.6,
+         3,
+         "o"
+        ]
+       ],
+       [
+        "Put it back on top. It fits. We cannot see a turn: [True]. // All 4 sides are the same. // A turned square *looks the same*.",
+        [
+         "-",
+         "ar"
+        ],
+        [
+         "sh",
+         "q",
+         [
+          [
+           1,
+           1.5
+          ],
+          [
+           4,
+           1.5
+          ],
+          [
+           4,
+           4.5
+          ],
+          [
+           1,
+           4.5
+          ]
+         ],
+         "o"
+        ]
+       ]
+      ],
+      "eq": [
+       "We cannot tell:",
+       "True"
+      ]
+     },
+     "why": "proved it is a square, not that a turn cannot be seen"
+    }
+   ],
+   "pre": "&quot; r=\\&quot;32\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2\\&quot; stroke-dasharray=\\&quot;4 4\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;full turn&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;50\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;32\\&quot; fill=\\&quot;#ddd\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;50\\&quot; y1=\\&quot;50\\&quot; x2=\\&quot;50\\&quot; y2=\\&quot;22\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;polygon points=\\&quot;50,22 57,34 43,34\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;youdo-3&quot;}\"></div></div><div class=\"gq\"><div class=\"gqh\">3 · ★★★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [{&quot;name&quot;: &quot;square&quot;, &quot;rotate&quot;: 90}]}]\"></div><h4>Introduce</h4><p>In this problem Bilal says we cannot tell if the squares turn.</p><h4>Teaching point</h4><p>★★★ A square looks the same after a quarter turn, so we cannot tell by looking: true.</p><h4>How to do it</h4><ol><li>Turn a cut-out square a quarter turn.</li><li>It looks the same.</li><li>Circle True.</li></ol><h4>Tell students</h4><p>“Try it with a square.”</p><h4>ELL access</h4><p>Students say: “A square / [looks the same] / after a quarter turn. | We [cannot] see it turn. / It is [true].”</p><h4>Tier 2-3 access</h4><p>Act it out: mark one corner of a square, turn it a quarter turn. Ask, does it look the same?</p><h4>Watch for</h4><p>Circling False. Response: “Turn a square. Does it look different?”</p><h4>This shows</h4><p>Sees that some shapes look the same after a turn. Skip if overloaded.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [{&quot;name&quot;: &quot;square&quot;, &quot;rotate&quot;: 90}]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Mark one corner of a paper square with a dot.</li><li>Turn it a quarter turn.</li><li>Compare it with the square on the slide.</li><li>Look where the dot is now.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [{&quot;name&quot;: &quot;square&quot;, &quot;rotate&quot;: 90}]}]\"></div><h5>Visual</h5><ol><li>Draw a square with a dot in one corner.</li><li>Draw it again after a quarter turn.</li><li>Compare the 2 squares.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;square&quot;, {&quot;name&quot;: &quot;square&quot;, &quot;rotate&quot;: 90}]}]\"></div><h5>Teacher words</h5><p>“A square looks the same after a quarter turn, so we cannot see the turn.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;true&quot;, &quot;correct_when&quot;: &quot;Shows true: True. A square looks the same, so we cannot see if it turned.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [{&quot;name&quot;: &quot;square&quot;, &quot;rotate&quot;: 90}]}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;youdo-6&quot;}\"></div></div>"
   }
  ],
  "g1-sort-2d-shapes": [
@@ -7792,6 +8453,193 @@
    ],
    "pre": "{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 10, &quot;upTo&quot;: 12}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we find missing numbers.</p><h4>Teaching point</h4><p"
+  },
+  {
+   "q": "tools-25dec youdo-6",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       15,
+       20
+      ]
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Work out",
+       "Cost"
+      ],
+      "rows": [
+       "3 pens",
+       "2 books",
+       "all"
+      ],
+      "data": [
+       [
+        "3 × 5",
+        "15 dh"
+       ],
+       [
+        "2 × 10",
+        "20 dh"
+       ],
+       [
+        "15 + 20",
+        "?"
+       ]
+      ],
+      "corner": "Things",
+      "work": {
+       "do": "table",
+       "head": [
+        "Things",
+        "Work out",
+        "Cost"
+       ],
+       "rows": [
+        [
+         "3 pens",
+         "3 × 5",
+         "15 dh"
+        ],
+        [
+         "2 books",
+         "2 × 10",
+         "20 dh"
+        ],
+        [
+         "all",
+         "15 + 20",
+         "35 dh@2"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "3 pens cost 5 dh each: 3 × 5 = {15 dh}.",
+        "2 books cost 10 dh each: 2 × 10 = |20 dh|.",
+        "Put them together: 15 + 20. Ali spends [35 dh]. // Pens and books are both paid for. // 15 and 20 make *35*."
+       ],
+       "eq": [
+        "Ali spends:",
+        "35 dh"
+       ]
+      }
+     },
+     "why": "added the prices and the counts"
+    },
+    {
+     "old": {
+      "k": "coins",
+      "coins": [
+       5,
+       5,
+       5,
+       10,
+       10
+      ]
+     },
+     "new": {
+      "k": "barchart",
+      "cats": [
+       "3 pens",
+       "2 books",
+       "all"
+      ],
+      "vals": [
+       15,
+       20,
+       35
+      ],
+      "step": 10,
+      "max": 36,
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "3 pens",
+         [
+          [
+           5,
+           "o",
+           0,
+           "5"
+          ],
+          [
+           5,
+           "o",
+           0,
+           "5"
+          ],
+          [
+           5,
+           "o",
+           0,
+           "5"
+          ]
+         ]
+        ],
+        [
+         "2 books",
+         [
+          [
+           10,
+           "g",
+           0,
+           "10"
+          ],
+          [
+           10,
+           "g",
+           0,
+           "10"
+          ]
+         ]
+        ],
+        [
+         "all",
+         [
+          [
+           15,
+           "o",
+           2,
+           "15"
+          ],
+          [
+           20,
+           "g",
+           2,
+           "20"
+          ]
+         ]
+        ]
+       ],
+       "max": 36,
+       "step": 10,
+       "say": [
+        "A pen is {5 dh}. A book is {10 dh}. Stack the prices.",
+        "3 pens: |15 dh|. 2 books: ~20 dh~.",
+        "15 + 20 = 35. Ali spends [35 dh]. // Put both costs together to find the total. // Ali spends *35 dh*."
+       ],
+       "eq": [
+        "Ali spends",
+        "35 dh"
+       ],
+       "noaxis": 1
+      }
+     },
+     "why": "took 5 from 10; now finds 15 + 20 = 35"
+    }
+   ],
+   "pre": ";multiples&quot;: 5}, &quot;answer&quot;: 25, &quot;key&quot;: &quot;youdo-3&quot;}\"></div></div><div class=\"gq\"><div class=\"gqh\">3 · ★★★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [5, 5, 5, 10, 10]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [15, 20]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we solve a money story in steps.</p><h4>Teaching point</h4><p>★★★ Multiply twice, then add.</p><h4>How to do it</h4><ol><li>Pens: 3 × 5 = 15 dh.</li><li>Books: 2 × 10 = 20 dh.</li><li>Total: 15 + 20 = 35 dh.</li></ol><h4>Tell students</h4><p>“Find the pens. Find the books. Then add. Use the grid.”</p><h4>ELL access</h4><p>Students say: “*Multiply*, / then add. "
   }
  ],
  "g1-the-5-times-table": [
@@ -9868,6 +10716,34 @@
    ],
    "pre": "ot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 30}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we find 1 m 50 cm in cm.</p><h4>Teaching point</h4><p"
+  },
+  {
+   "q": "tools-25dec warm-0",
+   "items": [
+    {
+     "old": {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       10,
+       2
+      ],
+      "answer": 12
+     },
+     "new": {
+      "k": "partwhole",
+      "whole": 12,
+      "parts": [
+       5,
+       "?"
+      ],
+      "answer": 7
+     },
+     "why": "worked 10 + ones; now the real subtraction"
+    }
+   ],
+   "pre": "quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;count2&quot;: 2}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this box we subtract 5 from 12.</p><h4>Teaching point</h4><p>12 − "
   }
  ],
  "g2-equivalent-masses-kilograms-and-grams": [
@@ -10402,6 +11278,98 @@
     }
    ],
    "pre": "5>Teacher words</h5><p>“1 straw for each edge. 1 clay ball for each vertex.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
+  },
+  {
+   "q": "tools-25dec wedo-2",
+   "items": [
+    {
+     "old": {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       4,
+       4
+      ],
+      "answer": 8
+     },
+     "new": {
+      "k": "cube",
+      "towers": [
+       4,
+       4,
+       8
+      ],
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "bottom",
+         [
+          [
+           4,
+           "o",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "sides",
+         [
+          [
+           4,
+           "g",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "all edges",
+         [
+          [
+           4,
+           "o",
+           1,
+           ""
+          ],
+          [
+           4,
+           "g",
+           1,
+           ""
+          ]
+         ]
+        ]
+       ],
+       "max": 9,
+       "sq": 1,
+       "noaxis": 1,
+       "say": [
+        "Put {1 cube} for each edge. Bottom: |4|. Sides: ~4~.",
+        "Put them together: 4 + 4 = |8 edges|.",
+        "8 edges need 8 straws. We did not build it: [False]. // 1 straw makes 1 edge. // *Count the edges*: straws = edges."
+       ],
+       "eq": [
+        "Must we build it?",
+        "False"
+       ],
+       "ans": "False",
+       "lines": [
+        [
+         8,
+         "8",
+         1
+        ]
+       ],
+       "lx": 300
+      }
+     },
+     "why": "worked 4 + 4 only; now ends on False"
+    }
+   ],
+   "pre": "&quot;]}]\"></div><h5>Teacher words</h5><p>“Straws = edges. Count the edges.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   }
  ],
@@ -12909,6 +13877,93 @@
    ],
    "pre": "iv><h5>Teacher words</h5><p>“Find the jump first: the same jump every time.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &q"
+  },
+  {
+   "q": "tools-25dec wedo-2",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 10,
+      "each": 5,
+      "total": "?",
+      "answer": 50
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "In the 5s?",
+       "In the 10s?"
+      ],
+      "rows": [
+       "10",
+       "20",
+       "25"
+      ],
+      "data": [
+       [
+        "yes",
+        "yes"
+       ],
+       [
+        "yes",
+        "yes"
+       ],
+       [
+        "yes",
+        "?"
+       ]
+      ],
+      "corner": "Number",
+      "work": {
+       "do": "table",
+       "head": [
+        "Number",
+        "In the 5s?",
+        "In the 10s?"
+       ],
+       "rows": [
+        [
+         "10",
+         "yes",
+         "yes"
+        ],
+        [
+         "20",
+         "yes",
+         "yes"
+        ],
+        [
+         "25",
+         "yes",
+         "no@2"
+        ]
+       ],
+       "hl": [
+        -1,
+        [
+         0,
+         1
+        ],
+        2
+       ],
+       "say": [
+        "Try 3 numbers: {10}, {20} and {25}.",
+        "10 and 20 are in the |10s| and the ~5s~. The first is True.",
+        "25 is in the 5s, but not in the 10s. The second is [False]. // 10 is 2 fives, so every 10 is in the 5s. // First *True*, second *False*."
+       ],
+       "eq": [
+        "The answers:",
+        "True, False"
+       ]
+      }
+     },
+     "why": "worked 10 × 5; now tests both statements"
+    }
+   ],
+   "pre": "<p>“Counting in 5s lands on 5 or 0 in the ones, because 2 fives make a ten.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   }
  ],
  "g2-multiply-by-3": [
@@ -15529,6 +16584,91 @@
    ],
    "pre": "irhams&quot;}]\"></div><h5>Teacher words</h5><p>“Riyals first, then dirhams.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo"
+  },
+  {
+   "q": "tools-25dec youdo-1",
+   "items": [
+    {
+     "old": {
+      "k": "coins",
+      "bills": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "coins": [
+       50,
+       25
+      ]
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Sara has",
+       "She puts away",
+       "Left"
+      ],
+      "rows": [
+       "riyals",
+       "dirhams"
+      ],
+      "data": [
+       [
+        "QR 5",
+        "QR 2",
+        "QR 3"
+       ],
+       [
+        "75 dh",
+        "50 dh",
+        "?"
+       ]
+      ],
+      "corner": "Money",
+      "work": {
+       "do": "table",
+       "head": [
+        "Money",
+        "Sara has",
+        "She puts away",
+        "Left"
+       ],
+       "rows": [
+        [
+         "riyals",
+         "QR 5",
+         "QR 2",
+         "QR 3"
+        ],
+        [
+         "dirhams",
+         "75 dh",
+         "50 dh",
+         "25 dh@1"
+        ]
+       ],
+       "hl": [
+        0,
+        1
+       ],
+       "say": [
+        "Count the money. {QR 5} and 75 dh.",
+        "Riyals first: 5 − 2 = |3|. QR 3 is left.",
+        "Then dirhams: 75 − 50 = [25]. QR 3 and 25 dh is left. // We take riyals from riyals and dirhams from dirhams. // *QR 3 and 25 dh* is left."
+       ],
+       "eq": [
+        "Left:",
+        "QR 3 and 25 dh"
+       ]
+      }
+     },
+     "why": "took away only the dirhams"
+    }
+   ],
+   "pre": "/div><h5>Teacher words</h5><p>“Take away the riyals. Take away the dirhams.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo"
   }
  ],
  "g2-subtract-two-numbers-across-a-100": [
@@ -16358,6 +17498,83 @@
     }
    ],
    "pre": "Teacher words</h5><p>“Every week has 7 days, so 2 weeks is 2 × 7 = 14 days.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
+  },
+  {
+   "q": "tools-25dec wedo-3",
+   "items": [
+    {
+     "old": {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       365,
+       1
+      ],
+      "answer": 366
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Days"
+      ],
+      "rows": [
+       "a usual year",
+       "February 29",
+       "a leap year"
+      ],
+      "data": [
+       [
+        "365"
+       ],
+       [
+        "1 more day"
+       ],
+       [
+        "?"
+       ]
+      ],
+      "corner": "Year",
+      "work": {
+       "do": "table",
+       "head": [
+        "Year",
+        "Days"
+       ],
+       "rows": [
+        [
+         "a usual year",
+         "365"
+        ],
+        [
+         "February 29",
+         "1 more day"
+        ],
+        [
+         "a leap year",
+         "365 + 1 = 366@2"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "A usual year has {365 days}.",
+        "A leap year has |1 more day|: February 29.",
+        "365 + 1 = 366. A leap year has 366 days: [True]. // We add 1 day to 365. // A leap year has *366* days."
+       ],
+       "eq": [
+        "366 days?",
+        "True"
+       ]
+      }
+     },
+     "why": "ended on 366, not True"
+    }
+   ],
+   "pre": "65, 1]}]\"></div><h5>Teacher words</h5><p>“A leap year has 1 extra day: 366.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   }
  ],
@@ -19827,6 +21044,63 @@
    ],
    "pre": "&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 90, &quot;hideDeg&quot;: true}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this box we check a right angle.</p><h4>Teaching point</h4><p>A ri"
+  },
+  {
+   "q": "tools-25dec exit-0",
+   "items": [
+    {
+     "old": {
+      "k": "base10",
+      "a": 2339,
+      "op": "show",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     "new": {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 2339,
+      "parts": [
+       2319,
+       "?"
+      ],
+      "answer": 20
+     },
+     "why": "only read the digits; now finds the missing 20"
+    },
+    {
+     "old": {
+      "k": "pvchart",
+      "digits": 2339,
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     "new": {
+      "k": "numberline",
+      "from": 2300,
+      "to": 2340,
+      "step": 10,
+      "jumps": [
+       [
+        2319,
+        2339,
+        "+20"
+       ]
+      ]
+     },
+     "why": "only read the digits; now finds the missing 20"
+    }
+   ],
+   "pre": "uot;, &quot;whole&quot;: 2339, &quot;parts&quot;: [2000, 300, &quot;?&quot;, 19]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find a non-standard part.</p><h4>Teaching point</h"
   }
  ],
  "g3-flexibly-partition-decimals": [
@@ -20530,6 +21804,342 @@
     }
    ],
    "pre": " circle is.”</p><h5>More ideas</h5><p>Cover the choices. Read the key first.</p></details>",
+   "post": ""
+  },
+  {
+   "q": "tools-25dec exit-1",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "Run",
+        "value": 6
+       },
+       {
+        "label": "Jump",
+        "value": 4
+       }
+      ],
+      "diff": "?",
+      "answer": 2
+     },
+     "new": {
+      "k": "cube",
+      "towers": [
+       4,
+       2
+      ],
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "Eman says",
+         [
+          [
+           4,
+           "o",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "the key",
+         [
+          [
+           2,
+           "b",
+           1,
+           ""
+          ]
+         ]
+        ]
+       ],
+       "max": 5,
+       "sq": 1,
+       "noaxis": 1,
+       "say": [
+        "Eman says 1 circle is {4 children}. Put 1 cube for each child.",
+        "The key says 1 circle is |2 children|.",
+        "2 is not 4. Eman is not right: [False]. // The key tells what 1 circle is. // 1 circle is *2 children*."
+       ],
+       "eq": [
+        "1 circle = 4?",
+        "False"
+       ],
+       "ans": "False"
+      }
+     },
+     "why": "compared Run and Jump; now the claim against the key"
+    }
+   ],
+   "pre": "5>More ideas</h5><p>Exit ticket: support only after the student tries alone.</p></details>",
+   "post": "</div>"
+  },
+  {
+   "q": "tools-25dec warm-1",
+   "items": [
+    {
+     "old": {
+      "k": "numberline",
+      "from": 0,
+      "to": 60,
+      "step": 5,
+      "labels": "all",
+      "marks": [
+       {
+        "at": 0,
+        "show": "?",
+        "answer": 0
+       }
+      ],
+      "label": "Minutes past the hour"
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "24-hour time"
+      ],
+      "rows": [
+       "12:00 p.m.",
+       "1:00 p.m.",
+       "2:00 p.m.",
+       "3:00 p.m."
+      ],
+      "data": [
+       [
+        "12:00"
+       ],
+       [
+        "13:00"
+       ],
+       [
+        "?"
+       ],
+       [
+        "?"
+       ]
+      ],
+      "corner": "12-hour time",
+      "work": {
+       "do": "table",
+       "head": [
+        "12-hour time",
+        "24-hour time"
+       ],
+       "rows": [
+        [
+         "12:00 p.m.",
+         "12:00"
+        ],
+        [
+         "1:00 p.m.",
+         "13:00"
+        ],
+        [
+         "2:00 p.m.",
+         "14:00@1"
+        ],
+        [
+         "3:00 p.m.",
+         "15:00@2"
+        ]
+       ],
+       "hl": [
+        0,
+        [
+         1,
+         2
+        ],
+        3
+       ],
+       "say": [
+        "At noon both clocks say {12:00}.",
+        "After noon, the 24-hour clock keeps counting: |13, 14|.",
+        "3:00 p.m. is 3 hours after noon. 12 + 3 = 15. It is [15:00]. // The 24-hour clock does not start again at 1. // 3:00 p.m. is *15:00*."
+       ],
+       "eq": [
+        "3:00 p.m. =",
+        "15:00"
+       ]
+      }
+     },
+     "why": "minutes line; now counts hours after noon to 15:00"
+    }
+   ],
+   "pre": " counting: 13, 14, 15.”</p><h5>More ideas</h5><p>Do 1:00 p.m. = 13:00 first.</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Warm-up 3</div><div class=\"gtools\" data-tools=\"[{&q"
+  },
+  {
+   "q": "tools-25dec wedo-0",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "Class B",
+        "value": 8
+       },
+       {
+        "label": "Class A",
+        "value": 6
+       }
+      ],
+      "diff": "?",
+      "answer": 2
+     },
+     "new": {
+      "k": "cube",
+      "towers": [
+       1,
+       2
+      ],
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "Hamad says",
+         [
+          [
+           1,
+           "o",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "the key",
+         [
+          [
+           2,
+           "b",
+           1,
+           ""
+          ]
+         ]
+        ]
+       ],
+       "max": 4,
+       "sq": 1,
+       "noaxis": 1,
+       "say": [
+        "Hamad says 1 circle is {1 child}. Put 1 cube for each child.",
+        "The key says 1 circle is |2 children|.",
+        "2 is not 1. Hamad is not right: [False]. // The key tells what 1 circle is. // 1 circle is *2 children*."
+       ],
+       "eq": [
+        "1 circle = 1?",
+        "False"
+       ],
+       "ans": "False"
+      }
+     },
+     "why": "compared the classes; now the claim against the key"
+    }
+   ],
+   "pre": "rcle is worth.”</p><h5>More ideas</h5><p>Cover the graph. Read only the key.</p></details>",
+   "post": ""
+  },
+  {
+   "q": "tools-25dec wedo-1",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "Blue",
+        "value": 8
+       },
+       {
+        "label": "Yellow",
+        "value": 5
+       }
+      ],
+      "diff": "?",
+      "answer": 3
+     },
+     "new": {
+      "k": "cube",
+      "towers": [
+       8,
+       5,
+       13,
+       12
+      ],
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "Blue",
+         [
+          [
+           8,
+           "b",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "Yellow",
+         [
+          [
+           5,
+           "y",
+           1,
+           ""
+          ]
+         ]
+        ],
+        [
+         "Green",
+         [
+          [
+           13,
+           "g",
+           1,
+           ""
+          ]
+         ]
+        ],
+        [
+         "Red",
+         [
+          [
+           12,
+           "r",
+           2,
+           ""
+          ]
+         ]
+        ]
+       ],
+       "max": 16,
+       "sq": 1,
+       "noaxis": 1,
+       "say": [
+        "Put 1 cube for each vote. {Blue is 8}. It stops on the 8 line.",
+        "Yellow is |5|: between 4 and 6. Green is |13|: between 12 and 14.",
+        "Red is 12. The bars are [8, 5, 13 and 12]. // Each line is 2 more. Odd numbers stop between 2 lines. // Blue *8*, Yellow *5*, Green *13*, Red *12*."
+       ],
+       "eq": [
+        "Bars:",
+        "8, 5, 13, 12"
+       ]
+      }
+     },
+     "why": "found a difference; now builds the 4 bars"
+    }
+   ],
+   "pre": ".”</p><h5>More ideas</h5><p>Draw Blue 8 and Red 12 first: they are on lines.</p></details>",
    "post": ""
   }
  ],
@@ -21728,6 +23338,88 @@
     }
    ],
    "pre": "”</p><h5>More ideas</h5><p>Start with 3 equal strips, then change 2 of them.</p></details>",
+   "post": ""
+  },
+  {
+   "q": "tools-25dec youdo-5",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 2,
+      "ways": 2
+     },
+     "new": {
+      "k": "cube",
+      "towers": [
+       2,
+       2,
+       4
+      ],
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "part 1",
+         [
+          [
+           2,
+           "b",
+           1,
+           ""
+          ]
+         ]
+        ],
+        [
+         "part 2",
+         [
+          [
+           2,
+           "o",
+           1,
+           ""
+          ]
+         ]
+        ],
+        [
+         "part 3",
+         [
+          [
+           4,
+           "g",
+           1,
+           ""
+          ]
+         ]
+        ]
+       ],
+       "max": 5,
+       "sq": 1,
+       "noaxis": 1,
+       "say": [
+        "Thirds are {3 equal parts}. Put 1 cube for each square.",
+        "Count: |2, 2, 4|. Equal parts have the same height.",
+        "Part 3 is bigger. The parts are not equal: [No]. // Thirds must be 3 equal parts. // 3 parts, but *not thirds*."
+       ],
+       "eq": [
+        "Is Rashid right?",
+        "No"
+       ],
+       "ans": "No",
+       "lines": [
+        [
+         2,
+         "2",
+         2
+        ]
+       ]
+      }
+     },
+     "why": "showed 2 parts, not the 3 parts"
+    }
+   ],
+   "pre": "summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 4}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build each part with square tiles, one color for each part.</li><li>Count the tiles in each part.</li><li>Compare the numbers.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;areatiles&quot;, &quot;cols&quot;: 4, &quot;rows&quot;: 2}]\"></div><h5>Visual</h5><ol><li>Write the number of squares inside each part.</li><li>Compare the numbers.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 4}]\"></div><h5>Teacher words</h5><p>“The number of parts is not enough. The parts must be equal.”</p><h5>More ideas</h5><p>Cut the parts out of squared paper and lay them side by side.</p></details>",
    "post": ""
   }
  ],
@@ -25100,6 +26792,26 @@
    ],
    "pre": "rter&quot;, &quot;dir&quot;: &quot;counterclockwise&quot;, &quot;end&quot;: true}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we explain why Reem is right.</p><h4>Teaching point</"
+  },
+  {
+   "q": "tools-25dec exit-0",
+   "items": [
+    {
+     "old": {
+      "k": "angle",
+      "deg": 90
+     },
+     "new": {
+      "k": "gridmap",
+      "job": "turn",
+      "face": "up",
+      "to": "L"
+     },
+     "why": "said a three-quarter turn clockwise"
+    }
+   ],
+   "pre": "rter&quot;, &quot;dir&quot;: &quot;counterclockwise&quot;, &quot;end&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we describe a turn.</p><h4>Teaching point</h4><p>Up t"
   }
  ],
  "g3-understand-the-numerators-of-non-unit-fractions": [
@@ -25719,6 +27431,34 @@
    ],
    "pre": "]}]\"></div><h5>Teacher words</h5><p>“More than 1 means past the full frame.”</p></details>",
    "post": ""
+  },
+  {
+   "q": "tools-25dec warm-1",
+   "items": [
+    {
+     "old": {
+      "k": "partwhole",
+      "whole": 10,
+      "parts": [
+       3,
+       "?"
+      ],
+      "answer": 7
+     },
+     "new": {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       0.3,
+       0.5
+      ],
+      "answer": 0.8
+     },
+     "why": "did 10 - 3; now 0.3 + 0.5"
+    }
+   ],
+   "pre": "&quot;: &quot;0.8&quot;}]\"></div><h5>Teacher words</h5><p>“8 tenths is 0.8.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Warm-up 3</div><div class=\"gtools\" data-tools=\"[{&q"
   }
  ],
  "g4-add-decimals-with-different-numbers-of-decimal-places": [
@@ -26391,6 +28131,90 @@
    ],
    "pre": "ds</h5><p>“Each number in the calculation must match a side of a rectangle.”</p></details>",
    "post": ""
+  },
+  {
+   "q": "tools-25dec youdo-3",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 8,
+      "each": 8,
+      "total": "?",
+      "answer": 64
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Sides",
+       "Area"
+      ],
+      "rows": [
+       "A",
+       "B",
+       "A + B"
+      ],
+      "data": [
+       [
+        "2 cm by 8 cm",
+        "16 cm²"
+       ],
+       [
+        "6 cm by 5 cm",
+        "30 cm²"
+       ],
+       [
+        "16 + 30",
+        "?"
+       ]
+      ],
+      "corner": "Part",
+      "work": {
+       "do": "table",
+       "head": [
+        "Part",
+        "Sides",
+        "Area"
+       ],
+       "rows": [
+        [
+         "A",
+         "2 cm by 8 cm",
+         "16 cm²"
+        ],
+        [
+         "B",
+         "6 cm by 5 cm",
+         "30 cm²"
+        ],
+        [
+         "A + B",
+         "16 + 30",
+         "46 cm²@2"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "Cut the shape into 2 rectangles. A is 2 × 8 = {16}.",
+        "B is 6 × 5 = |30|.",
+        "16 + 30 = [46]. It is not 64: [False]. // 8 × 8 is a full square. This shape has a corner missing. // The area is *46* square cm."
+       ],
+       "eq": [
+        "8 × 8 = 64?",
+        "False"
+       ]
+      }
+     },
+     "why": "ended on 64"
+    }
+   ],
+   "pre": "t;: 8}]\"></div><h5>Teacher words</h5><p>“8 × 8 counts the empty corner too.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">3 · ★★★</div><div class=\"gtools\" data-tools=\"[{&quo"
   }
  ],
  "g4-calculate-with-timetables": [
@@ -26759,6 +28583,106 @@
    ],
    "pre": ";: 5}]\"></div><h5>Teacher words</h5><p>“Draw first, then check each corner.”</p></details>",
    "post": ""
+  },
+  {
+   "q": "tools-25dec exit-0",
+   "items": [
+    {
+     "old": {
+      "k": "shapes2d",
+      "shapes": [
+       "rectangle",
+       "hexagon",
+       "right triangle",
+       "parallelogram",
+       "equilateral triangle",
+       "pentagon"
+      ],
+      "show": [
+       "angles"
+      ]
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Widest corner",
+       "Obtuse?"
+      ],
+      "rows": [
+       "B hexagon",
+       "D parallelogram",
+       "F long triangle",
+       "H pentagon"
+      ],
+      "data": [
+       [
+        "120°",
+        "yes"
+       ],
+       [
+        "more than 90°",
+        "yes"
+       ],
+       [
+        "more than 90°",
+        "yes"
+       ],
+       [
+        "108°",
+        "?"
+       ]
+      ],
+      "corner": "Shape",
+      "work": {
+       "do": "table",
+       "head": [
+        "Shape",
+        "Widest corner",
+        "Obtuse?"
+       ],
+       "rows": [
+        [
+         "B hexagon",
+         "120°",
+         "yes"
+        ],
+        [
+         "D parallelogram",
+         "more than 90°",
+         "yes"
+        ],
+        [
+         "F long triangle",
+         "more than 90°",
+         "yes"
+        ],
+        [
+         "H pentagon",
+         "108°",
+         "yes@2"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        3
+       ],
+       "say": [
+        "Obtuse means {more than 90°}. A, C, E and G have no angle like that.",
+        "Check the widest corner of B, D and F. |They fit.|",
+        "H fits too. Circle [B, D, F and H]. // Each one has an angle wider than a square corner. // *4 shapes* have an obtuse angle."
+       ],
+       "eq": [
+        "Obtuse angle:",
+        "B, D, F, H"
+       ]
+      }
+     },
+     "why": "circled 3 shapes, not B, D, F, H"
+    }
+   ],
+   "pre": "/div><h5>Teacher words</h5><p>“An obtuse angle is wider than a right angle.”</p></details>",
+   "post": "</div>"
   }
  ],
  "g4-common-factors": [
@@ -26878,6 +28802,79 @@
     }
    ],
    "pre": "ue}}\"></div><h5>Teacher words</h5><p>“30 minutes is in the 10s and the 15s.”</p></details>",
+   "post": ""
+  },
+  {
+   "q": "tools-25dec ido-2",
+   "items": [
+    {
+     "old": {
+      "k": "numberline",
+      "from": 0,
+      "to": 48,
+      "step": 8,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        8,
+        "+8"
+       ],
+       [
+        8,
+        16,
+        "+8"
+       ],
+       [
+        16,
+        24,
+        "+8"
+       ],
+       [
+        24,
+        32,
+        "+8"
+       ],
+       [
+        32,
+        40,
+        "+8"
+       ],
+       [
+        40,
+        48,
+        "+8"
+       ]
+      ]
+     },
+     "new": {
+      "k": "numberline",
+      "from": 0,
+      "to": 24,
+      "step": 4,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        8,
+        "+8"
+       ],
+       [
+        8,
+        16,
+        "+8"
+       ],
+       [
+        16,
+        24,
+        "+8"
+       ]
+      ]
+     },
+     "why": "ended on 48, not the first common multiple"
+    }
+   ],
+   "pre": "p>“Count in the greater number, 12s, and check each in the 8s. 24 is first.”</p></details>",
    "post": ""
   }
  ],
@@ -30062,6 +32059,79 @@
     }
    ],
    "pre": "arks&quot;: [250]}]\"></div><h5>Teacher words</h5><p>“Picture each one full.”</p></details>",
+   "post": ""
+  },
+  {
+   "q": "tools-25dec wedo-1",
+   "items": [
+    {
+     "old": {
+      "k": "jug",
+      "scale": false,
+      "jugs": [
+       0.4,
+       0.9
+      ]
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Water",
+       "Space left"
+      ],
+      "rows": [
+       "A",
+       "B"
+      ],
+      "data": [
+       [
+        "the same",
+        "a little"
+       ],
+       [
+        "the same",
+        "?"
+       ]
+      ],
+      "corner": "Container",
+      "work": {
+       "do": "table",
+       "head": [
+        "Container",
+        "Water",
+        "Space left"
+       ],
+       "rows": [
+        [
+         "A",
+         "the same",
+         "a little"
+        ],
+        [
+         "B",
+         "the same",
+         "a lot@1"
+        ]
+       ],
+       "hl": [
+        0,
+        1
+       ],
+       "say": [
+        "A and B have {the same water}. A is nearly full.",
+        "B has |a lot of space| left.",
+        "So B can hold more. B has the greater capacity: [True]. // More space with the same water means it holds more. // *B* holds more."
+       ],
+       "eq": [
+        "B holds more?",
+        "True"
+       ]
+      }
+     },
+     "why": "said A holds more"
+    }
+   ],
+   "pre": "><p>“Same water inside. The one with more empty space holds more when full.”</p></details>",
    "post": ""
   }
  ],
@@ -34371,6 +36441,289 @@
    ],
    "pre": " words</h5><p>“5 or more means 5, 6, 7 ... We do not know the exact number.”</p></details>",
    "post": ""
+  },
+  {
+   "q": "tools-25dec youdo-5",
+   "items": [
+    {
+     "old": {
+      "k": "barchart",
+      "cats": [
+       "0",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5 or more"
+      ],
+      "vals": [
+       4,
+       6,
+       7,
+       3,
+       2,
+       3
+      ],
+      "title": "Birds seen"
+     },
+     "new": {
+      "k": "barchart",
+      "cats": [
+       "0",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5 or more"
+      ],
+      "vals": [
+       4,
+       6,
+       7,
+       3,
+       2,
+       3
+      ],
+      "title": "Birds seen",
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "0",
+         [
+          [
+           4,
+           "b",
+           0,
+           "4"
+          ]
+         ]
+        ],
+        [
+         "1",
+         [
+          [
+           6,
+           "b",
+           0,
+           "6"
+          ]
+         ]
+        ],
+        [
+         "2",
+         [
+          [
+           7,
+           "b",
+           0,
+           "7"
+          ]
+         ]
+        ],
+        [
+         "3",
+         [
+          [
+           3,
+           "b",
+           0,
+           "3"
+          ]
+         ]
+        ],
+        [
+         "4",
+         [
+          [
+           2,
+           "g",
+           0,
+           "2"
+          ]
+         ]
+        ],
+        [
+         "5 or more",
+         [
+          [
+           3,
+           "g",
+           0,
+           "3"
+          ]
+         ]
+        ]
+       ],
+       "max": 8,
+       "step": 1,
+       "say": [
+        "More than 3 means {4} and {5 or more}. Not 3.",
+        "Read those 2 bars: |2| children and |3| children.",
+        "2 + 3 = 5. It is [5 children]. // 3 is not more than 3, so we leave it out. // *5* children saw more than 3 birds."
+       ],
+       "eq": [
+        "More than 3 birds:",
+        "5"
+       ],
+       "ans": 5
+      }
+     },
+     "why": "read the bar for 3"
+    },
+    {
+     "old": {
+      "k": "datatable",
+      "title": "Birds seen",
+      "cols": [
+       "Children"
+      ],
+      "rows": [
+       "0",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5 or more"
+      ],
+      "data": [
+       [
+        4
+       ],
+       [
+        6
+       ],
+       [
+        7
+       ],
+       [
+        3
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ]
+      ],
+      "highlight": [
+       [
+        4,
+        0
+       ],
+       [
+        5,
+        0
+       ]
+      ]
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Children",
+       "More than 3?"
+      ],
+      "rows": [
+       "0",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5 or more"
+      ],
+      "data": [
+       [
+        "4",
+        "no"
+       ],
+       [
+        "6",
+        "no"
+       ],
+       [
+        "7",
+        "no"
+       ],
+       [
+        "3",
+        "no"
+       ],
+       [
+        "2",
+        "yes"
+       ],
+       [
+        "3",
+        "?"
+       ]
+      ],
+      "corner": "Birds seen",
+      "work": {
+       "do": "table",
+       "head": [
+        "Birds seen",
+        "Children",
+        "More than 3?"
+       ],
+       "rows": [
+        [
+         "0",
+         "4",
+         "no"
+        ],
+        [
+         "1",
+         "6",
+         "no"
+        ],
+        [
+         "2",
+         "7",
+         "no"
+        ],
+        [
+         "3",
+         "3",
+         "no"
+        ],
+        [
+         "4",
+         "2",
+         "yes"
+        ],
+        [
+         "5 or more",
+         "3",
+         "yes@1"
+        ]
+       ],
+       "hl": [
+        3,
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         5
+        ]
+       ],
+       "say": [
+        "More than 3 does not count {3}.",
+        "4 is more than 3. 5 or more is too. Use |these 2 rows|.",
+        "Add the children: 2 + 3 = [5]. // 2 children saw 4 birds. 3 children saw 5 or more. // *5* children saw more than 3 birds."
+       ],
+       "eq": [
+        "Children:",
+        "2 + 3 = 5"
+       ]
+      }
+     },
+     "why": "read row 3; now adds rows 4 and 5 or more"
+    }
+   ],
+   "pre": "iv><h5>Teacher words</h5><p>“More than 3 starts at 4. 3 is not more than 3.”</p></details>",
+   "post": ""
   }
  ],
  "g4-read-and-interpret-timetables": [
@@ -34901,6 +37254,86 @@
     }
    ],
    "pre": "er words</h5><p>“0 hundredths adds nothing, so 12.30 and 12.3 are the same.”</p></details>",
+   "post": ""
+  },
+  {
+   "q": "tools-25dec wedo-2",
+   "items": [
+    {
+     "old": {
+      "k": "numberline",
+      "from": 34,
+      "to": 34.1,
+      "step": 0.01,
+      "decimals": 2,
+      "labels": [
+       34,
+       34.05,
+       34.1
+      ],
+      "marks": [
+       34.04
+      ]
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Tenths",
+       "Hundredths"
+      ],
+      "rows": [
+       "34.04",
+       "rounded"
+      ],
+      "data": [
+       [
+        "0",
+        "4"
+       ],
+       [
+        "?",
+        ""
+       ]
+      ],
+      "corner": "Number",
+      "work": {
+       "do": "table",
+       "head": [
+        "Number",
+        "Tenths",
+        "Hundredths"
+       ],
+       "rows": [
+        [
+         "34.04",
+         "0",
+         "4"
+        ],
+        [
+         "rounded",
+         "0@1",
+         ""
+        ]
+       ],
+       "hl": [
+        0,
+        1
+       ],
+       "say": [
+        "1 decimal place means we keep the {tenths}.",
+        "Look at the next digit: |4|. 4 is less than 5. The tenths stay.",
+        "Write the 0 tenths: 34.[0]. So 34 is not right: False. // 34 has no tenths place. // 34.04 rounds to *34.0*."
+       ],
+       "eq": [
+        "Rounds to 34?",
+        "False: 34.0"
+       ]
+      }
+     },
+     "why": "did not say the 0 tenths are kept"
+    }
+   ],
+   "pre": " and 34.10. Halfway is 34.05. The hundredths tell us which tenth is closer.”</p></details>",
    "post": ""
   }
  ],
@@ -35470,6 +37903,88 @@
    ],
    "pre": "uot;: 1}]\"></div><h5>Teacher words</h5><p>“10 thousandths make 1 hundredth.”</p></details>",
    "post": ""
+  },
+  {
+   "q": "tools-25dec youdo-6",
+   "items": [
+    {
+     "old": {
+      "k": "thousandgrid",
+      "shaded": 247
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Ones",
+       "Tenths",
+       "Hundredths",
+       "Thousandths"
+      ],
+      "rows": [
+       "greatest",
+       "smallest"
+      ],
+      "data": [
+       [
+        "?",
+        "?",
+        "?",
+        "?"
+       ],
+       [
+        "?",
+        "?",
+        "?",
+        "?"
+       ]
+      ],
+      "corner": "Number",
+      "work": {
+       "do": "table",
+       "head": [
+        "Number",
+        "Ones",
+        "Tenths",
+        "Hundredths",
+        "Thousandths"
+       ],
+       "rows": [
+        [
+         "greatest",
+         "7@1",
+         "4@1",
+         "2@1",
+         "0@1"
+        ],
+        [
+         "smallest",
+         "0@2",
+         "2@2",
+         "4@2",
+         "7@2"
+        ]
+       ],
+       "hl": [
+        -1,
+        0,
+        1
+       ],
+       "say": [
+        "The {ones} place is worth the most. Fill it first.",
+        "Greatest: put the biggest card first. 7, 4, 2, 0 makes |7.420|.",
+        "Smallest: put the smallest card first. 0, 2, 4, 7 makes [0.247]. // The first place changes the number the most. // Greatest *7.420*. Smallest *0.247*."
+       ],
+       "eq": [
+        "Numbers:",
+        "7.420, 0.247"
+       ]
+      }
+     },
+     "why": "compared other fractions; now builds both numbers"
+    }
+   ],
+   "pre": "/div><h5>Teacher words</h5><p>“The biggest digit goes in the biggest place.”</p></details>",
+   "post": "</div>"
   }
  ],
  "g4-translation": [
@@ -35730,6 +38245,92 @@
    ],
    "pre": "cher words</h5><p>“Each child is in 1 row and 1 column. We count them once.”</p></details>",
    "post": ""
+  },
+  {
+   "q": "tools-25dec wedo-2",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       36,
+       36
+      ],
+      "answer": 72
+     },
+     "new": {
+      "k": "cube",
+      "towers": [
+       36,
+       36
+      ],
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "boys and girls",
+         [
+          [
+           19,
+           "b",
+           0,
+           "19"
+          ],
+          [
+           17,
+           "o",
+           0,
+           "17"
+          ]
+         ]
+        ],
+        [
+         "clubs",
+         [
+          [
+           20,
+           "g",
+           1,
+           "20"
+          ],
+          [
+           16,
+           "y",
+           1,
+           "16"
+          ]
+         ]
+        ]
+       ],
+       "max": 40,
+       "noaxis": 1,
+       "say": [
+        "Look at 19 boys and 17 girls. 19 + 17 = {36 children}.",
+        "Look at the clubs. Football 20 and Art 16. 20 + 16 = |36 children|.",
+        "They are the same 36 children. 72 counts them twice: [False]. // The grand total is 36. We count it once. // *36* children go to clubs."
+       ],
+       "eq": [
+        "36 + 36 = 72?",
+        "False"
+       ],
+       "ans": "False",
+       "lines": [
+        [
+         36,
+         "36",
+         1
+        ]
+       ],
+       "step": 10
+      }
+     },
+     "why": "ended on 72; now False"
+    }
+   ],
+   "pre": "p>“The rows and the columns count the same children. The grand total is 36.”</p></details>",
+   "post": ""
   }
  ],
  "g4-understand-and-use-degrees": [
@@ -35945,6 +38546,34 @@
    ],
    "pre": "div><h5>Teacher words</h5><p>“× 10 made it 10 times as big. ÷ 10 undoes it.”</p></details>",
    "post": ""
+  },
+  {
+   "q": "tools-25dec wedo-3",
+   "items": [
+    {
+     "old": {
+      "k": "numberline",
+      "from": 0,
+      "to": 15,
+      "jumps": [
+       [
+        5,
+        15,
+        "+ 10"
+       ]
+      ]
+     },
+     "new": {
+      "k": "equalgroups",
+      "groups": 3,
+      "each": 5,
+      "total": 15
+     },
+     "why": "did + 10; now shows x 3"
+    }
+   ],
+   "pre": "<h5>Teacher words</h5><p>“With only one input, more than one rule can work.”</p></details>",
+   "post": ""
   }
  ],
  "g5-angles-in-polygons": [
@@ -35999,6 +38628,81 @@
    ],
    "pre": "t;: &quot;?&quot;, &quot;answer&quot;: 360, &quot;unit&quot;: &quot;\\u00b0&quot;}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we split a quadrilateral.</p><h4>Teaching point</h4><"
+  },
+  {
+   "q": "tools-25dec youdo-7",
+   "items": [
+    {
+     "old": {
+      "k": "shapes2d",
+      "shapes": [
+       "rhombus",
+       "square"
+      ],
+      "show": [
+       "angles"
+      ]
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "4 equal sides?",
+       "Angles"
+      ],
+      "rows": [
+       "square",
+       "rhombus"
+      ],
+      "data": [
+       [
+        "yes",
+        "90°, 90°, 90°, 90°"
+       ],
+       [
+        "yes",
+        "?"
+       ]
+      ],
+      "corner": "Shape",
+      "work": {
+       "do": "table",
+       "head": [
+        "Shape",
+        "4 equal sides?",
+        "Angles"
+       ],
+       "rows": [
+        [
+         "square",
+         "yes",
+         "90°, 90°, 90°, 90°"
+        ],
+        [
+         "rhombus",
+         "yes",
+         "61°, 119°, 61°, 119°@1"
+        ]
+       ],
+       "hl": [
+        0,
+        1
+       ],
+       "say": [
+        "A {square} has 4 equal sides. All its angles are 90°.",
+        "A |rhombus| has 4 equal sides too. Look at its angles.",
+        "They are [61°, 119°, 61° and 119°]. Not 90°. Wafa is not right: False. // Equal sides do not make equal angles. // 4 equal sides. *Not always* 90°."
+       ],
+       "eq": [
+        "True or false?",
+        "False, rhombus"
+       ]
+      }
+     },
+     "why": "said 4 straight sides make a rhombus"
+    }
+   ],
+   "pre": ";: [&quot;angles&quot;]}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 61}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check Wafa.</p><h4>Teaching point</h4><p>A rhombus"
   }
  ],
  "g5-area-and-perimeter": [
@@ -38013,6 +40717,89 @@
     }
    ],
    "pre": "t;: 90}]\"></div><h5>Teacher words</h5><p>“A square corner is a right angle.”</p></details>",
+   "post": ""
+  },
+  {
+   "q": "tools-25dec youdo-4",
+   "items": [
+    {
+     "old": {
+      "k": "pvslide",
+      "n": "0.332",
+      "op": "÷",
+      "by": 10,
+      "steps": true
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Work",
+       "Answer"
+      ],
+      "rows": [
+       "332",
+       "?",
+       "20.7"
+      ],
+      "data": [
+       [
+        "?",
+        "0.332"
+       ],
+       [
+        "50.9 ÷ 10",
+        "5.09"
+       ],
+       [
+        "20.7 ÷ 100",
+        "?"
+       ]
+      ],
+      "corner": "Start",
+      "work": {
+       "do": "table",
+       "head": [
+        "Start",
+        "Work",
+        "Answer"
+       ],
+       "rows": [
+        [
+         "332",
+         "332 ÷ 1,000@0",
+         "0.332"
+        ],
+        [
+         "50.9@1",
+         "50.9 ÷ 10",
+         "5.09"
+        ],
+        [
+         "20.7",
+         "20.7 ÷ 100",
+         "0.207@2"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "332 to 0.332: the digits move {3 places right}. That is ÷ 1,000.",
+        "Go back from 5.09: 5.09 × 10 = |50.9|.",
+        "20.7 ÷ 100: the digits move 2 places right. [0.207]. // 1 place is ÷ 10. 2 is ÷ 100. 3 is ÷ 1,000. // *1,000*, *50.9*, *0.207*."
+       ],
+       "eq": [
+        "Missing:",
+        "1,000, 50.9, 0.207"
+       ]
+      }
+     },
+     "why": "did 0.332 / 10; now all 3 lines"
+    }
+   ],
+   "pre": "ot;, &quot;h&quot;]}]\"></div><h5>Teacher words</h5><p>“Undo ÷ 10 with × 10.”</p></details>",
    "post": ""
   }
  ],
@@ -40070,6 +42857,30 @@
    ],
    "pre": "[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 4, &quot;upTo&quot;: 12}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we use P = 4t.</p><h4>Teaching point</h4><p>A square "
+  },
+  {
+   "q": "tools-25dec warm-3",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 12,
+      "groups": 4,
+      "each": 3
+     },
+     "new": {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 12,
+      "groups": 4,
+      "each": "?"
+     },
+     "why": "It asked how many 3s are in 12. Now it finds 3/4 of 12 = 9."
+    }
+   ],
+   "pre": "t;share&quot;, &quot;total&quot;: 12, &quot;groups&quot;: 4, &quot;each&quot;: 3}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this box we find 3 quarters of 12.</p><h4>Teaching point</h4><p>1 "
   }
  ],
  "g5-fraction-line-plots": [
@@ -40161,6 +42972,87 @@
    ],
    "pre": "acher words</h5><p>“One X is one crayon. The number under it is its length.”</p></details>",
    "post": ""
+  },
+  {
+   "q": "tools-25dec pre-0",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 4,
+      "shaded": 4,
+      "bars": 1
+     },
+     "new": {
+      "k": "cube",
+      "towers": [
+       1,
+       2,
+       3
+      ],
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "1st mark",
+         [
+          [
+           1,
+           "b",
+           1,
+           ""
+          ]
+         ]
+        ],
+        [
+         "2nd mark",
+         [
+          [
+           2,
+           "b",
+           1,
+           ""
+          ]
+         ]
+        ],
+        [
+         "X",
+         [
+          [
+           3,
+           "o",
+           2,
+           ""
+          ]
+         ]
+        ]
+       ],
+       "max": 5,
+       "sq": 1,
+       "noaxis": 1,
+       "say": [
+        "The line has {4 equal spaces}. Put 1 cube for each space.",
+        "Count from 0: |1 fourth|, 2 fourths. The X is at the next mark.",
+        "Count 1 more space: 3 fourths. The X is at [3/4 inch]. // 4 spaces make 1 inch, so each is 1/4. // The X is at *3/4* inch."
+       ],
+       "eq": [
+        "The X:",
+        "3/4 inch"
+       ],
+       "lines": [
+        [
+         4,
+         "1 inch",
+         0
+        ]
+       ]
+      }
+     },
+     "why": "It showed 0 out of 1. Now it counts fourths to the X."
+    }
+   ],
+   "pre": "cher words</h5><p>“The line is cut into fourths. The X is 3 fourths from 0.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Check 6</div><div class=\"gtools\" data-tools=\"[{&quo"
   }
  ],
  "g5-fractions-as-division": [
@@ -41072,6 +43964,28 @@
     }
    ],
    "pre": ";]]}]\"></div><h5>Teacher words</h5><p>“÷ is higher than −. Do 12 ÷ 4 first.”</p></details>",
+   "post": ""
+  },
+  {
+   "q": "tools-25dec youdo-5",
+   "items": [
+    {
+     "old": {
+      "k": "expression",
+      "expr": "4 × 1 + 2",
+      "steps": true,
+      "model": true
+     },
+     "new": {
+      "k": "expression",
+      "expr": "4 × (1 + 2)",
+      "steps": true,
+      "model": true
+     },
+     "why": "worked choice a, not b"
+    }
+   ],
+   "pre": "h5>Teacher words</h5><p>“Each row has 1 + 2, so the parentheses hold 1 + 2.”</p></details>",
    "post": ""
   }
  ],
@@ -43308,6 +46222,88 @@
    ],
    "pre": "multiples&quot;: 6}]\"></div><h5>Teacher words</h5><p>“6 needs even AND ÷ 3.”</p></details>",
    "post": ""
+  },
+  {
+   "q": "tools-25dec youdo-6",
+   "items": [
+    {
+     "old": {
+      "k": "array",
+      "rows": 1,
+      "cols": 10,
+      "showTotal": true
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "÷ 5",
+       "÷ 10"
+      ],
+      "rows": [
+       "10",
+       "15",
+       "20"
+      ],
+      "data": [
+       [
+        "2",
+        "1"
+       ],
+       [
+        "3",
+        "?"
+       ],
+       [
+        "4",
+        "2"
+       ]
+      ],
+      "corner": "Number",
+      "work": {
+       "do": "table",
+       "head": [
+        "Number",
+        "÷ 5",
+        "÷ 10"
+       ],
+       "rows": [
+        [
+         "10",
+         "2",
+         "1"
+        ],
+        [
+         "15",
+         "3",
+         "1 r 5@1"
+        ],
+        [
+         "20",
+         "4",
+         "2"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        1
+       ],
+       "say": [
+        "Try {10}. We can divide it by 5 and by 10.",
+        "Try |15|. 15 ÷ 5 = 3. So 15 is divisible by 5.",
+        "15 ÷ 10 leaves 5. 15 is not divisible by 10: [No]. // One number that does not fit is enough. // *15* is divisible by 5, not by 10."
+       ],
+       "eq": [
+        "Is Dana right?",
+        "No"
+       ]
+      }
+     },
+     "why": "It worked 1 × 10. Now it tests 15."
+    }
+   ],
+   "pre": " 5}]\"></div><h5>Teacher words</h5><p>“One example that breaks it is enough.”</p></details>",
+   "post": "</div>"
   }
  ],
  "g5-shapes-same-area": [
@@ -43770,6 +46766,87 @@
      },
      "new": null,
      "why": "the set-up cannot work this problem"
+    }
+   ],
+   "pre": "]\"></div><h5>Teacher words</h5><p>“Different shapes can have the same area.”</p></details>",
+   "post": ""
+  },
+  {
+   "q": "tools-25dec ido-2",
+   "items": [
+    {
+     "old": {
+      "k": "areatiles",
+      "cols": 12,
+      "rows": 1
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "In each row",
+       "Area"
+      ],
+      "rows": [
+       "1",
+       "2",
+       "3"
+      ],
+      "data": [
+       [
+        "12",
+        "12 cm²"
+       ],
+       [
+        "6",
+        "12 cm²"
+       ],
+       [
+        "?",
+        "12 cm²"
+       ]
+      ],
+      "corner": "Rows",
+      "work": {
+       "do": "table",
+       "head": [
+        "Rows",
+        "In each row",
+        "Area"
+       ],
+       "rows": [
+        [
+         "1",
+         "12",
+         "12 cm²"
+        ],
+        [
+         "2",
+         "6",
+         "12 cm²"
+        ],
+        [
+         "3",
+         "4@1",
+         "12 cm²"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "Start with {1 row}: 1 × 12 = 12.",
+        "Next, 2 rows: 2 × |6| = 12.",
+        "Next, 3 rows: 3 × [4] = 12. So 1 × 12, 2 × 6, 3 × 4. // 4 rows is 4 × 3. We have it already. // *3 rectangles* have area 12."
+       ],
+       "eq": [
+        "Area 12:",
+        "1 × 12, 2 × 6, 3 × 4"
+       ]
+      }
+     },
+     "why": "It showed 2 rows of 1. Now it lists the 3 rectangles."
     }
    ],
    "pre": "]\"></div><h5>Teacher words</h5><p>“Different shapes can have the same area.”</p></details>",
@@ -44962,6 +48039,101 @@
     }
    ],
    "pre": ";?&quot;}]\"></div><h5>Teacher words</h5><p>“Mean × number of items = total.”</p></details>",
+   "post": ""
+  },
+  {
+   "q": "tools-25dec youdo-4",
+   "items": [
+    {
+     "old": {
+      "k": "cubes",
+      "towers": [
+       3,
+       5,
+       4
+      ]
+     },
+     "new": {
+      "k": "cube",
+      "towers": [
+       3,
+       5,
+       4,
+       4
+      ],
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "week 1",
+         [
+          [
+           3,
+           "b",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "week 2",
+         [
+          [
+           5,
+           "b",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "week 3",
+         [
+          [
+           4,
+           "b",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "mean",
+         [
+          [
+           4,
+           "g",
+           2,
+           ""
+          ]
+         ]
+        ]
+       ],
+       "max": 6,
+       "sq": 1,
+       "noaxis": 1,
+       "say": [
+        "Build the 3 weeks: {QR 3}, QR 5 and QR 4.",
+        "Week 2 has 1 more than week 3. Week 1 has |1 less|.",
+        "Move 1 from week 2 to week 1. Every week has [QR 4]. // 3 + 5 + 4 = 12, and 12 ÷ 3 = 4. // The mean is *QR 4*."
+       ],
+       "eq": [
+        "The mean:",
+        "QR 4"
+       ],
+       "lines": [
+        [
+         4,
+         "4",
+         2
+        ]
+       ]
+      }
+     },
+     "why": "It counted on 3, 4, 5. Now it makes the towers level at 4."
+    }
+   ],
+   "pre": "words</h5><p>“The mean is what each one gets if we share the total equally.”</p></details>",
    "post": ""
   }
  ],
@@ -46365,6 +49537,52 @@
    ],
    "pre": "/div><h5>Teacher words</h5><p>“4 sticks make 4 sides. A square has 4 sides.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "tools-25dec exit-0",
+   "items": [
+    {
+     "old": {
+      "k": "patternblocks",
+      "pieces": [
+       "square"
+      ]
+     },
+     "new": {
+      "k": "matchline",
+      "a": 1,
+      "b": 2,
+      "kind_a": "counter",
+      "kind_b": "counter",
+      "work": {
+       "do": "find",
+       "one": "square",
+       "of": [
+        "triangle",
+        "square"
+       ],
+       "i": 1,
+       "names": [
+        "triangle",
+        "square"
+       ],
+       "ask": "Count the sides of our shape: 1, 2, 3, [4 sides].",
+       "no": [
+        "It has 3 sides"
+       ],
+       "yes": "It has 4 sides",
+       "fin": "Circle square",
+       "wh": "A square has 4 sides, all the same.",
+       "echo": "4 sides. It is a <b>square</b>.",
+       "eq": "4 sides:",
+       "res": "square"
+      }
+     },
+     "why": "circled the triangle"
+    }
+   ],
+   "pre": "eacher words</h5><p>“Each straw is 1 side. 4 straws make 4 sides: a square.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   }
  ],
  "k-compare-capacity": [
@@ -53406,6 +56624,27 @@
    ],
    "pre": "/div><h5>Teacher words</h5><p>“4 parts, but not equal. Not fourths.”</p><h5>More ideas</h5><p>Fold a paper circle or square in half, then in half again, to make true quarters to compare.</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is it true?&quot;, &quot;choices&quot;: [&quot;ye"
+  },
+  {
+   "q": "tools-25dec exit-1",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "square",
+      "parts": 2,
+      "shade": 0
+     },
+     "new": {
+      "k": "fractioncircles",
+      "den": 4,
+      "shaded": 0
+     },
+     "why": "showed 2 parts, not fourths"
+    }
+   ],
+   "pre": "t;: 0}]\"></div><h5>Teacher words</h5><p>“Fourths: 4 equal parts. Halves: 2.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   }
  ],
  "k-recognise-and-name-2d-shapes": [
@@ -54938,6 +58177,35 @@
    ],
    "pre": "en&quot;}]}]\"></div><h5>Teacher words</h5><p>“Count only the green part: 3.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
+  },
+  {
+   "q": "tools-25dec ido-0",
+   "items": [
+    {
+     "old": {
+      "k": "storymat",
+      "scene": "park",
+      "item": "balloon",
+      "start": 6,
+      "change": 2,
+      "action": "together",
+      "unknown": "part",
+      "answer": 4
+     },
+     "new": {
+      "k": "storymat",
+      "scene": "park",
+      "item": "balloon",
+      "start": 6,
+      "change": 2,
+      "action": "leave",
+      "answer": 4
+     },
+     "why": "put 2 more with 6"
+    }
+   ],
+   "pre": "uot;}]}]\"></div><h5>Teacher words</h5><p>“6 is 2 and 4. 6 take away 2 is 4.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   }
  ],
  "k-subtraction-finding-the-difference": [
@@ -56051,6 +59319,73 @@
     }
    ],
    "pre": "]\"></div><h5>Teacher words</h5><p>“Same bottom. The taller one goes higher.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "tools-25dec ido-0",
+   "items": [
+    {
+     "old": {
+      "k": "numberline",
+      "from": 0,
+      "to": 50,
+      "step": 10,
+      "labels": "all"
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Where are the numbers?"
+      ],
+      "rows": [
+       "number track",
+       "number line"
+      ],
+      "data": [
+       [
+        "in boxes"
+       ],
+       [
+        "?"
+       ]
+      ],
+      "corner": "Picture",
+      "work": {
+       "do": "table",
+       "head": [
+        "Picture",
+        "Where are the numbers?"
+       ],
+       "rows": [
+        [
+         "number track",
+         "in boxes"
+        ],
+        [
+         "number line",
+         "on the marks@1"
+        ]
+       ],
+       "hl": [
+        -1,
+        0,
+        1
+       ],
+       "say": [
+        "Both have the {same numbers}: 0, 10, 20, 30, 40, 50.",
+        "Look at the number track. The numbers are |in boxes|.",
+        "Look at the number line. The numbers go [on the marks]. // A number line has marks, not boxes. // Number line: *on the marks*."
+       ],
+       "eq": [
+        "Number line:",
+        "on the marks"
+       ]
+      }
+     },
+     "why": "It filled in missing numbers. Now it shows where the numbers go."
+    }
+   ],
+   "pre": "div><h5>Teacher words</h5><p>“On a number line the number sits on the mark.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   }
  ],
@@ -58136,6 +61471,42 @@
    ],
    "pre": "ices&quot;]}]\"></div><h5>Teacher words</h5><p>“Round, no corners: a circle.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "tools-25dec pre-0",
+   "items": [
+    {
+     "old": {
+      "k": "tenframe",
+      "count": 3,
+      "count2": 2,
+      "five": true
+     },
+     "new": {
+      "k": "tenframe",
+      "count": 3,
+      "five": true
+     },
+     "why": "counted all 5, not the red"
+    },
+    {
+     "old": {
+      "k": "partwhole",
+      "whole": 5,
+      "parts": [
+       3,
+       2
+      ]
+     },
+     "new": {
+      "k": "counters",
+      "n": 3
+     },
+     "why": "counted all 5, not the red"
+    }
+   ],
+   "pre": "[3, 2]}]\"></div><h5>Teacher words</h5><p>“The red counters are one part: 3.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   }
  ],
  "pk-composition-of-4-and-5": [
@@ -58223,6 +61594,40 @@
    ],
    "pre": "&quot;: false}]\"></div><h5>Teacher words</h5><p>“Moon is night. Sun is day.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "tools-25dec pre-1",
+   "items": [
+    {
+     "old": {
+      "k": "counters",
+      "n": 5
+     },
+     "new": {
+      "k": "counters",
+      "n": 3
+     },
+     "why": "counted all 5, not the red"
+    },
+    {
+     "old": {
+      "k": "partwhole",
+      "whole": 5,
+      "parts": [
+       3,
+       2
+      ]
+     },
+     "new": {
+      "k": "tenframe",
+      "count": 3,
+      "five": true
+     },
+     "why": "counted all 5, not the red"
+    }
+   ],
+   "pre": "/div><h5>Teacher words</h5><p>“3 red dots. The blue dots are another group.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo"
   }
  ],
  "pk-continue-patterns-beyond-10-10-13": [
@@ -60311,6 +63716,173 @@
    ],
    "pre": "00&quot;}]\"></div><h5>Teacher words</h5><p>“Night is dark. We see the moon.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "tools-25dec wedo-0",
+   "items": [
+    {
+     "old": {
+      "k": "shapes2d",
+      "shapes": [
+       "right triangle",
+       "right triangle",
+       "parallelogram"
+      ],
+      "show": [
+       "sides"
+      ]
+     },
+     "new": {
+      "k": "gridmap",
+      "job": "grid",
+      "x1": 12,
+      "y1": 5,
+      "nums": false,
+      "steps": [
+       [
+        "Here are {2 triangles}, the same size.",
+        [
+         "sh",
+         "p",
+         [
+          [
+           0.5,
+           1
+          ],
+          [
+           4.5,
+           1
+          ],
+          [
+           0.5,
+           4
+          ]
+         ],
+         "y"
+        ],
+        [
+         "sh",
+         "q",
+         [
+          [
+           11.5,
+           1
+          ],
+          [
+           11.5,
+           4
+          ],
+          [
+           7.5,
+           4
+          ]
+         ],
+         "o"
+        ]
+       ],
+       [
+        "Slide them. Put |2 long sides| together.",
+        [
+         "sh",
+         "p",
+         [
+          [
+           0.5,
+           1
+          ],
+          [
+           4.5,
+           1
+          ],
+          [
+           0.5,
+           4
+          ]
+         ],
+         "y",
+         {
+          "by": [
+           3.5,
+           0
+          ]
+         }
+        ],
+        [
+         "sh",
+         "q",
+         [
+          [
+           11.5,
+           1
+          ],
+          [
+           11.5,
+           4
+          ],
+          [
+           7.5,
+           4
+          ]
+         ],
+         "o",
+         {
+          "by": [
+           -3.5,
+           0
+          ]
+         }
+        ]
+       ],
+       [
+        "Count the sides of the new shape: 1, 2, 3, 4. It has [4 sides]. // The 2 long sides are inside now. // Now it has *4 sides*.",
+        [
+         "tx",
+         "n1",
+         6,
+         0.45,
+         "1",
+         "w",
+         24
+        ],
+        [
+         "tx",
+         "n2",
+         8.5,
+         2.5,
+         "2",
+         "w",
+         24
+        ],
+        [
+         "tx",
+         "n3",
+         6,
+         4.55,
+         "3",
+         "w",
+         24
+        ],
+        [
+         "tx",
+         "n4",
+         3.5,
+         2.5,
+         "4",
+         "w",
+         24
+        ]
+       ]
+      ],
+      "eq": [
+       "The new shape:",
+       "4 sides"
+      ]
+     },
+     "why": "said 4 straight sides make a rectangle"
+    }
+   ],
+   "pre": ">Teacher words</h5><p>“The same 2 pieces can make a new shape with 4 sides.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
   }
  ],
  "pk-deepen-understanding": [
@@ -61095,6 +64667,238 @@
    ],
    "pre": "}\"></div><h5>Teacher words</h5><p>“Every shape is there, so it is the same.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "tools-25dec ido-1",
+   "items": [
+    {
+     "old": {
+      "k": "equalgroups",
+      "groups": 4,
+      "each": 2,
+      "total": 8,
+      "item": "sheep",
+      "remainder": 0
+     },
+     "new": {
+      "k": "gridmap",
+      "job": "grid",
+      "x1": 12,
+      "y1": 4,
+      "nums": false,
+      "steps": [
+       [
+        "Look at the {4 fields}. Each dot is 1 sheep.",
+        [
+         "sh",
+         "b0",
+         [
+          [
+           0.25,
+           1.2
+          ],
+          [
+           2.75,
+           1.2
+          ],
+          [
+           2.75,
+           3.8
+          ],
+          [
+           0.25,
+           3.8
+          ]
+         ],
+         "w"
+        ],
+        [
+         "sh",
+         "b1",
+         [
+          [
+           3.25,
+           1.2
+          ],
+          [
+           5.75,
+           1.2
+          ],
+          [
+           5.75,
+           3.8
+          ],
+          [
+           3.25,
+           3.8
+          ]
+         ],
+         "w"
+        ],
+        [
+         "sh",
+         "b2",
+         [
+          [
+           6.25,
+           1.2
+          ],
+          [
+           8.75,
+           1.2
+          ],
+          [
+           8.75,
+           3.8
+          ],
+          [
+           6.25,
+           3.8
+          ]
+         ],
+         "w"
+        ],
+        [
+         "sh",
+         "b3",
+         [
+          [
+           9.25,
+           1.2
+          ],
+          [
+           11.75,
+           1.2
+          ],
+          [
+           11.75,
+           3.8
+          ],
+          [
+           9.25,
+           3.8
+          ]
+         ],
+         "w"
+        ],
+        [
+         "pt",
+         "d0_0",
+         1.5,
+         3.05,
+         "",
+         "r"
+        ],
+        [
+         "pt",
+         "d0_1",
+         0.9,
+         2.05,
+         "",
+         "r"
+        ],
+        [
+         "pt",
+         "d0_2",
+         2.1,
+         2.05,
+         "",
+         "r"
+        ],
+        [
+         "pt",
+         "d1_0",
+         4.5,
+         2.5,
+         "",
+         "r"
+        ],
+        [
+         "pt",
+         "d2_0",
+         6.9,
+         2.5,
+         "",
+         "r"
+        ],
+        [
+         "pt",
+         "d2_1",
+         8.1,
+         2.5,
+         "",
+         "r"
+        ],
+        [
+         "pt",
+         "d3_0",
+         9.9,
+         2.5,
+         "",
+         "r"
+        ],
+        [
+         "pt",
+         "d3_1",
+         11.1,
+         2.5,
+         "",
+         "r"
+        ]
+       ],
+       [
+        "Count the sheep: |3, 1, 2, 2|.",
+        [
+         "tx",
+         "t0",
+         1.5,
+         0.6,
+         "3",
+         "o",
+         30
+        ],
+        [
+         "tx",
+         "t1",
+         4.5,
+         0.6,
+         "1",
+         "o",
+         30
+        ],
+        [
+         "tx",
+         "t2",
+         7.5,
+         0.6,
+         "2",
+         "o",
+         30
+        ],
+        [
+         "tx",
+         "t3",
+         10.5,
+         0.6,
+         "2",
+         "o",
+         30
+        ]
+       ],
+       [
+        "One field has 3. One field has 1. Are they equal? [No]. // Equal groups have the same number in each group. // 3, 1, 2, 2: *not equal*."
+       ]
+      ],
+      "eq": [
+       "Equal groups?",
+       "No"
+      ]
+     },
+     "why": "said the groups are equal"
+    }
+   ],
+   "pre": "><h5>Teacher words</h5><p>“Equal groups have the same number in each group.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &q"
   }
  ],
  "pk-explore-height": [
@@ -62332,6 +66136,87 @@
    ],
    "pre": "}]\"></div><h5>Teacher words</h5><p>“Round like a circle: these go together.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "tools-25dec youdo-4",
+   "items": [
+    {
+     "old": {
+      "k": "venn",
+      "rules": [
+       "red"
+      ],
+      "items": [
+       "red button",
+       "red button",
+       "blue button",
+       "yellow button"
+      ],
+      "type": "venn"
+     },
+     "new": {
+      "k": "cube",
+      "towers": [
+       3,
+       3
+      ],
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "red hoop",
+         [
+          [
+           2,
+           "r",
+           0,
+           ""
+          ],
+          [
+           1,
+           "r",
+           1,
+           "1 more"
+          ]
+         ]
+        ],
+        [
+         "blue hoop",
+         [
+          [
+           2,
+           "b",
+           0,
+           ""
+          ],
+          [
+           1,
+           "b",
+           2,
+           "1 more"
+          ]
+         ]
+        ]
+       ],
+       "max": 4,
+       "sq": 1,
+       "noaxis": 1,
+       "say": [
+        "Each hoop has {2 buttons}. One hoop is red. One is blue.",
+        "Put 1 more in the red hoop. It must be |red|.",
+        "Put 1 more in the blue hoop. It must be [blue]. // All the buttons in a hoop are the same color. // *Red* with red. *Blue* with blue."
+       ],
+       "eq": [
+        "1 more:",
+        "1 red, 1 blue"
+       ]
+      }
+     },
+     "why": "It sorted a yellow button into not red. Now it adds 1 to each hoop."
+    }
+   ],
+   "pre": "rds</h5><p>“This hoop is red, so a red button fits. The other hoop is blue.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
   }
  ],
  "pk-find-0-to-5": [
@@ -63513,6 +67398,55 @@
     }
    ],
    "pre": "&quot;]}]\"></div><h5>Teacher words</h5><p>“Big or small, round is a circle.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "tools-25dec wedo-0",
+   "items": [
+    {
+     "old": {
+      "k": "shapes3d",
+      "shapes": [
+       "cylinder"
+      ],
+      "show": [
+       "faces2d"
+      ]
+     },
+     "new": {
+      "k": "matchline",
+      "a": 1,
+      "b": 3,
+      "kind_a": "counter",
+      "kind_b": "counter",
+      "work": {
+       "do": "find",
+       "one": "circle",
+       "of": [
+        "triangle",
+        "circle"
+       ],
+       "i": 1,
+       "names": [
+        "head",
+        "ear"
+       ],
+       "ask": "Look at the mouse. A [circle] is [round].",
+       "no": [
+        "The head has 3 corners"
+       ],
+       "yes": "The ear is round",
+       "fin": "Circle this one",
+       "wh": "The eyes and the nose are round too.",
+       "echo": "The <b>ear</b> is a circle.",
+       "eq": "A circle:",
+       "res": "ear"
+      }
+     },
+     "why": "It showed the face of a cylinder. Now it looks at the mouse."
+    }
+   ],
+   "pre": "quot;]}]\"></div><h5>Teacher words</h5><p>“The ear is round. It is a circle.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   }
  ],
@@ -65436,6 +69370,85 @@
    ],
    "pre": ">Teacher words</h5><p>“The cat was on the bench. Now it is under the bench.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "tools-25dec ido-1",
+   "items": [
+    {
+     "old": {
+      "k": "topview",
+      "items": [
+       [
+        0,
+        1,
+        "girl"
+       ],
+       [
+        1,
+        1,
+        "house"
+       ],
+       [
+        2,
+        1,
+        "tree"
+       ],
+       [
+        2,
+        2,
+        "cat"
+       ],
+       [
+        1,
+        0,
+        "car"
+       ]
+      ],
+      "cols": 3,
+      "rows": 3,
+      "view": "side",
+      "copy": true,
+      "words": true
+     },
+     "new": {
+      "k": "matchline",
+      "a": 3,
+      "b": 3,
+      "kind_a": "counter",
+      "kind_b": "counter",
+      "work": {
+       "do": "join",
+       "left": [
+        "house",
+        "cat",
+        "car"
+       ],
+       "right": [
+        "word between",
+        "word behind",
+        "word in front"
+       ],
+       "to": [
+        0,
+        1,
+        2
+       ],
+       "ask": "Find the tree and the girl. Put them opposite. Now place the rest.",
+       "why": [
+        "The house is in between the tree and the girl.",
+        "The cat is behind the tree.",
+        "The car is in front of the house."
+       ],
+       "wh": "Same things, same places: the same scene.",
+       "echo": "Same thing. <b>Same place</b>.",
+       "eq": "the same scene"
+      }
+     },
+     "why": "It asked only where the cat is. Now it places each thing."
+    }
+   ],
+   "pre": "&quot;}]\"></div><h5>Teacher words</h5><p>“Same things, same places: a copy.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
   }
  ],
  "pk-represent-0-to-5": [
@@ -68104,6 +72117,5082 @@
     }
    ],
    "pre": "<h5>Teacher words</h5><p>“From the other side, in front of and behind swap.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  }
+ ],
+ "g1-find-three-quarters": [
+  {
+   "q": "tools-25dec pre-0",
+   "items": [
+    {
+     "old": {
+      "k": "equalgroups",
+      "total": 8,
+      "groups": 4
+     },
+     "new": {
+      "k": "matchline",
+      "a": 4,
+      "b": 8,
+      "kind_a": "counter",
+      "kind_b": "plate",
+      "work": {
+       "do": "share",
+       "n": 8,
+       "by": 4,
+       "thing": "red counter",
+       "to": "plate"
+      }
+     },
+     "why": "showed 4 groups of 4, not 8 shared into 4"
+    }
+   ],
+   "pre": "re&quot;}]\"></div><h5>Teacher words</h5><p>“Share equally: 2 in each group.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
+  }
+ ],
+ "g1-make-equal-groups-grouping": [
+  {
+   "q": "tools-25dec pre-0",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 3,
+      "each": 3,
+      "total": "?",
+      "answer": 9
+     },
+     "new": {
+      "k": "cube",
+      "towers": [
+       3,
+       2,
+       3
+      ],
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "group 1",
+         [
+          [
+           3,
+           "g",
+           1,
+           ""
+          ]
+         ]
+        ],
+        [
+         "group 2",
+         [
+          [
+           2,
+           "g",
+           1,
+           ""
+          ]
+         ]
+        ],
+        [
+         "group 3",
+         [
+          [
+           3,
+           "g",
+           1,
+           ""
+          ]
+         ]
+        ]
+       ],
+       "max": 4,
+       "sq": 1,
+       "noaxis": 1,
+       "say": [
+        "There are {3 groups}. Put 1 cube for each dot.",
+        "Count: |3, 2, 3|. Equal means all the same height.",
+        "Group 2 has only 2. The groups are [not equal]. // Equal groups have the same number. // The groups are *not equal*."
+       ],
+       "eq": [
+        "Equal groups?",
+        "No"
+       ],
+       "ans": "No",
+       "lines": [
+        [
+         3,
+         "3",
+         2
+        ]
+       ]
+      }
+     },
+     "why": "said 3 groups of 3"
+    },
+    {
+     "old": {
+      "k": "array",
+      "rows": 3,
+      "cols": 3
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "How many"
+      ],
+      "rows": [
+       "1",
+       "2",
+       "3"
+      ],
+      "data": [
+       [
+        "3"
+       ],
+       [
+        "?"
+       ],
+       [
+        "3"
+       ]
+      ],
+      "corner": "Group",
+      "work": {
+       "do": "table",
+       "head": [
+        "Group",
+        "How many"
+       ],
+       "rows": [
+        [
+         "1",
+         "3"
+        ],
+        [
+         "2",
+         "2@1"
+        ],
+        [
+         "3",
+         "3"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "Count group 1. It has {3}.",
+        "Count group 2. It has |2|.",
+        "Count group 3. It has 3. 3, 2 and 3 are not the same: [No]. // Equal groups need the same number in each group. // The groups are *not equal*."
+       ],
+       "eq": [
+        "Equal groups?",
+        "No"
+       ]
+      }
+     },
+     "why": "a 3 by 3 array is not the picture"
+    },
+    {
+     "old": {
+      "k": "equalgroups",
+      "groups": 3,
+      "each": 3,
+      "item": "counters"
+     },
+     "new": {
+      "k": "gridmap",
+      "job": "grid",
+      "x1": 12,
+      "y1": 4,
+      "nums": false,
+      "steps": [
+       [
+        "Look at the {3 groups}. Count the dots in each one.",
+        [
+         "sh",
+         "b0",
+         [
+          [
+           0.25,
+           1.2
+          ],
+          [
+           3.75,
+           1.2
+          ],
+          [
+           3.75,
+           3.8
+          ],
+          [
+           0.25,
+           3.8
+          ]
+         ],
+         "w"
+        ],
+        [
+         "sh",
+         "b1",
+         [
+          [
+           4.25,
+           1.2
+          ],
+          [
+           7.75,
+           1.2
+          ],
+          [
+           7.75,
+           3.8
+          ],
+          [
+           4.25,
+           3.8
+          ]
+         ],
+         "w"
+        ],
+        [
+         "sh",
+         "b2",
+         [
+          [
+           8.25,
+           1.2
+          ],
+          [
+           11.75,
+           1.2
+          ],
+          [
+           11.75,
+           3.8
+          ],
+          [
+           8.25,
+           3.8
+          ]
+         ],
+         "w"
+        ],
+        [
+         "pt",
+         "d0_0",
+         2.0,
+         3.05,
+         "",
+         "r"
+        ],
+        [
+         "pt",
+         "d0_1",
+         1.4,
+         2.05,
+         "",
+         "r"
+        ],
+        [
+         "pt",
+         "d0_2",
+         2.6,
+         2.05,
+         "",
+         "r"
+        ],
+        [
+         "pt",
+         "d1_0",
+         5.4,
+         2.5,
+         "",
+         "r"
+        ],
+        [
+         "pt",
+         "d1_1",
+         6.6,
+         2.5,
+         "",
+         "r"
+        ],
+        [
+         "pt",
+         "d2_0",
+         10.0,
+         3.05,
+         "",
+         "r"
+        ],
+        [
+         "pt",
+         "d2_1",
+         9.4,
+         2.05,
+         "",
+         "r"
+        ],
+        [
+         "pt",
+         "d2_2",
+         10.6,
+         2.05,
+         "",
+         "r"
+        ]
+       ],
+       [
+        "Count: |3, 2, 3|.",
+        [
+         "tx",
+         "t0",
+         2.0,
+         0.6,
+         "3",
+         "o",
+         30
+        ],
+        [
+         "tx",
+         "t1",
+         6.0,
+         0.6,
+         "2",
+         "o",
+         30
+        ],
+        [
+         "tx",
+         "t2",
+         10.0,
+         0.6,
+         "3",
+         "o",
+         30
+        ]
+       ],
+       [
+        "Group 2 has fewer. Are the groups equal? [No]. // Equal groups have the same number in each group. // 3, 2, 3: *not equal*."
+       ]
+      ],
+      "eq": [
+       "Equal groups?",
+       "No"
+      ]
+     },
+     "why": "said the groups are equal"
+    }
+   ],
+   "pre": "uot;groups&quot;: 3, &quot;each&quot;: 3, &quot;item&quot;: &quot;counters&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check if the groups are equal.</p><h4>Teaching poi"
+  }
+ ],
+ "g2-multiples-of-2": [
+  {
+   "q": "tools-25dec exit-0",
+   "items": [
+    {
+     "old": {
+      "k": "pvchart",
+      "digits": 30
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Number"
+      ],
+      "rows": [
+       "2 less than 30",
+       "start",
+       "2 more than 30"
+      ],
+      "data": [
+       [
+        "?"
+       ],
+       [
+        "30"
+       ],
+       [
+        "?"
+       ]
+      ],
+      "corner": "Count in 2s",
+      "work": {
+       "do": "table",
+       "head": [
+        "Count in 2s",
+        "Number"
+       ],
+       "rows": [
+        [
+         "2 less than 30",
+         "28@2"
+        ],
+        [
+         "start",
+         "30"
+        ],
+        [
+         "2 more than 30",
+         "32@1"
+        ]
+       ],
+       "hl": [
+        1,
+        2,
+        0
+       ],
+       "say": [
+        "Start at {30}. Multiples of 2 go up in 2s.",
+        "Next: count on 2. 30, 31, |32|.",
+        "Before: count back 2. 30, 29, [28]. // Each multiple is 2 more than the one before. // Before 30 is *28*. Next is *32*."
+       ],
+       "eq": [
+        "Next, before:",
+        "32, 28"
+       ]
+      }
+     },
+     "why": "read 30 only"
+    }
+   ],
+   "pre": "ot;labels&quot;: [30]}]\"></div><h5>Teacher words</h5><p>“2 more and 2 less.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
+  }
+ ],
+ "g3-number-line-to-1000": [
+  {
+   "q": "tools-25dec youdo-4",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 500,
+      "groups": 2,
+      "each": "?",
+      "answer": 250
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Count on 250",
+       "Number"
+      ],
+      "rows": [
+       "start",
+       "B",
+       "halfway"
+      ],
+      "data": [
+       [
+        "",
+        "0"
+       ],
+       [
+        "0 + 250",
+        "?"
+       ],
+       [
+        "250 + 250",
+        "500"
+       ]
+      ],
+      "corner": "Mark",
+      "work": {
+       "do": "table",
+       "head": [
+        "Mark",
+        "Count on 250",
+        "Number"
+       ],
+       "rows": [
+        [
+         "start",
+         "",
+         "0"
+        ],
+        [
+         "B",
+         "0 + 250",
+         "250@1"
+        ],
+        [
+         "halfway",
+         "250 + 250",
+         "500"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "The line starts at {0}. Each space is |250|.",
+        "B is 1 space after 0. Count on 250.",
+        "0 + 250 = 250. Check: 250 more is 500. B is [250]. // Every space on the line is the same size. // B is *250*."
+       ],
+       "eq": [
+        "B =",
+        "250"
+       ]
+      }
+     },
+     "why": "ended on 500, not B"
+    }
+   ],
+   "pre": "<p>“The step is given: 250.”</p><h5>More ideas</h5><p>Fold 0 to 500 in half.</p></details>",
+   "post": ""
+  }
+ ],
+ "g3-multiply-by-100": [
+  {
+   "q": "tools-25dec exit-1",
+   "items": [
+    {
+     "old": {
+      "k": "pvchart",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": "6000"
+     },
+     "new": {
+      "k": "barchart",
+      "cats": [
+       "60 × 100",
+       "600 × 10"
+      ],
+      "vals": [
+       6000,
+       6000
+      ],
+      "step": 1000,
+      "max": 7000,
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "60 × 100",
+         [
+          [
+           6000,
+           "b",
+           0,
+           "6,000"
+          ]
+         ]
+        ],
+        [
+         "600 × 10",
+         [
+          [
+           6000,
+           "o",
+           1,
+           "6,000"
+          ]
+         ]
+        ]
+       ],
+       "max": 7000,
+       "step": 1000,
+       "say": [
+        "{60 × 100}: 60 moves 2 places left. It is 6,000.",
+        "|600 × 10|: 600 moves 1 place left. It is 6,000.",
+        "The bars are the same height. The sign is [=]. // 100 is 10 × 10. // 60 × 100 *equals* 600 × 10."
+       ],
+       "eq": [
+        "The sign is:",
+        "="
+       ]
+      }
+     },
+     "why": "read 60 × 100 and 600 × 10 as 100,600"
+    },
+    {
+     "old": {
+      "k": "arrowcards",
+      "n": 6000,
+      "split": true
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Value"
+      ],
+      "rows": [
+       "60 × 100",
+       "600 × 10"
+      ],
+      "data": [
+       [
+        "6,000"
+       ],
+       [
+        "?"
+       ]
+      ],
+      "corner": "Work out",
+      "work": {
+       "do": "table",
+       "head": [
+        "Work out",
+        "Value"
+       ],
+       "rows": [
+        [
+         "60 × 100",
+         "6,000"
+        ],
+        [
+         "600 × 10",
+         "6,000@1"
+        ]
+       ],
+       "hl": [
+        0,
+        1
+       ],
+       "say": [
+        "{60 × 100}: the digits move 2 places left. 6,000.",
+        "|600 × 10|: the digits move 1 place left.",
+        "It is [6,000] too. So 60 × 100 = 600 × 10. // 100 is 10 × 10, so 60 × 100 is 60 × 10 × 10. // They are *equal*."
+       ],
+       "eq": [
+        "The sign is:",
+        "="
+       ]
+      }
+     },
+     "why": "read 60 × 100 and 600 × 10 as 100,600"
+    }
+   ],
+   "pre": "uot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;6000&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare.</p><h4>Teaching point</h4><p>Work out bot"
+  }
+ ],
+ "g3-divide-a-2-digit-number-by-a-1-digit-number-2": [
+  {
+   "q": "tools-25dec wedo-2",
+   "items": [
+    {
+     "old": {
+      "k": "equalgroups",
+      "groups": 4,
+      "each": 14,
+      "total": 56
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "In each group",
+       "Left over"
+      ],
+      "rows": [
+       "5 tens",
+       "16 ones"
+      ],
+      "data": [
+       [
+        "1 ten",
+        "1 ten"
+       ],
+       [
+        "4 ones",
+        "?"
+       ]
+      ],
+      "corner": "Share by 4",
+      "work": {
+       "do": "table",
+       "head": [
+        "Share by 4",
+        "In each group",
+        "Left over"
+       ],
+       "rows": [
+        [
+         "5 tens",
+         "1 ten",
+         "1 ten"
+        ],
+        [
+         "16 ones",
+         "4 ones",
+         "0@1"
+        ]
+       ],
+       "hl": [
+        0,
+        1
+       ],
+       "say": [
+        "Share {5 tens} by 4: 1 ten each. 1 ten is left.",
+        "Exchange the ten for 10 ones. 10 + 6 = |16 ones|. Reem forgot this ten.",
+        "16 ones ÷ 4 = 4 ones. 56 ÷ 4 = 14 and [0] are left. Circle Disagree. // The ten that is left must be shared too. // 56 divided by 4 is *14*."
+       ],
+       "eq": [
+        "Agree?",
+        "Disagree"
+       ]
+      }
+     },
+     "why": "worked 6 ÷ 4"
+    }
+   ],
+   "pre": "groups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 14, &quot;total&quot;: 56}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check Reem.</p><h4>Teaching point</h4><p>The lefto"
+  }
+ ],
+ "g5-evaluate-expressions-with-parentheses-brackets-and-braces": [
+  {
+   "q": "tools-25dec exit-1",
+   "items": [
+    {
+     "old": {
+      "k": "equalgroups",
+      "groups": 2,
+      "each": 3,
+      "total": 6
+     },
+     "new": {
+      "k": "cube",
+      "towers": [
+       4,
+       5,
+       9
+      ],
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "24 ÷ 6",
+         [
+          [
+           4,
+           "b",
+           0,
+           "4"
+          ]
+         ]
+        ],
+        [
+         "+ 5",
+         [
+          [
+           5,
+           "o",
+           1,
+           "5"
+          ]
+         ]
+        ],
+        [
+         "in all",
+         [
+          [
+           4,
+           "b",
+           2,
+           "4"
+          ],
+          [
+           5,
+           "o",
+           2,
+           "5"
+          ]
+         ]
+        ]
+       ],
+       "max": 10,
+       "sq": 1,
+       "noaxis": 1,
+       "say": [
+        "1 + 2 = 3, then 2 × 3 = 6, then 24 ÷ 6 = {4}.",
+        "The braces are done. Now add |5|.",
+        "4 + 5 = 9. The answer is [9]. // We work from the inside out. // Parentheses, brackets, braces: *9*."
+       ],
+       "eq": [
+        "Answer:",
+        "9"
+       ],
+       "ans": 9
+      }
+     },
+     "why": "worked 24 ÷ 2"
+    }
+   ],
+   "pre": "quot;: true}]\"></div><h5>Teacher words</h5><p>“Open the inside layer first.”</p></details>",
+   "post": "</div>"
+  },
+  {
+   "q": "tools-25dec youdo-5",
+   "items": [
+    {
+     "old": {
+      "k": "equalgroups",
+      "groups": 2,
+      "each": 2,
+      "total": 4
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "( ) first",
+       "Answer"
+      ],
+      "rows": [
+       "(18 − 6) ÷ 3",
+       "2 × (5 − 3)"
+      ],
+      "data": [
+       [
+        "12 ÷ 3",
+        "4"
+       ],
+       [
+        "2 × 2",
+        "?"
+       ]
+      ],
+      "corner": "Side",
+      "work": {
+       "do": "table",
+       "head": [
+        "Side",
+        "( ) first",
+        "Answer"
+       ],
+       "rows": [
+        [
+         "(18 − 6) ÷ 3",
+         "12 ÷ 3",
+         "4"
+        ],
+        [
+         "2 × (5 − 3)",
+         "2 × 2",
+         "4@1"
+        ]
+       ],
+       "hl": [
+        -1,
+        0,
+        1
+       ],
+       "say": [
+        "Work inside the {parentheses} first. 18 − 6 = 12. 5 − 3 = 2.",
+        "Left side: 12 ÷ 3 = |4|.",
+        "Right side: 2 × 2 = [4]. Both sides are 4. Circle [=]. // The same value means equal. // Both sides are *equal*."
+       ],
+       "eq": [
+        "= or ≠?",
+        "="
+       ]
+      }
+     },
+     "why": "It checked 2 equal groups. Now it works out both sides."
+    }
+   ],
+   "pre": ": 4}]\"></div><h5>Teacher words</h5><p>“Compare the values, not the numbers.”</p></details>",
+   "post": ""
+  }
+ ],
+ "g5-fraction-of-an-amount": [
+  {
+   "q": "tools-25dec wedo-3",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 2,
+      "shaded": 1,
+      "bars": 1
+     },
+     "new": {
+      "k": "barchart",
+      "cats": [
+       "start",
+       "spends 1/2",
+       "spends 1/4"
+      ],
+      "vals": [
+       120,
+       60,
+       45
+      ],
+      "step": 20,
+      "max": 130,
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "at the start",
+         [
+          [
+           120,
+           "b",
+           0,
+           "120"
+          ]
+         ]
+        ],
+        [
+         "after 1/2",
+         [
+          [
+           60,
+           "b",
+           1,
+           "60"
+          ],
+          [
+           60,
+           "w",
+           1,
+           "− 60"
+          ]
+         ]
+        ],
+        [
+         "after 1/4",
+         [
+          [
+           45,
+           "g",
+           2,
+           "45"
+          ],
+          [
+           15,
+           "w",
+           2,
+           "− 15"
+          ]
+         ]
+        ]
+       ],
+       "max": 130,
+       "step": 20,
+       "say": [
+        "Dana has {QR 120}.",
+        "1/2 of 120 is 60. She spends it. |QR 60| is left.",
+        "1/4 of 60 is 15. 60 − 15 = 45. She has [QR 45]. // The second fraction is of what is left, not of 120. // Dana has *QR 45* now."
+       ],
+       "eq": [
+        "Now:",
+        "QR 45"
+       ],
+       "ans": 45
+      }
+     },
+     "why": "worked 1/2 − 1/4"
+    }
+   ],
+   "pre": "words</h5><p>“The second fraction is of what is left, so we draw a new bar.”</p></details>",
+   "post": ""
+  }
+ ],
+ "pk-find-6-7-and-8": [
+  {
+   "q": "tools-25dec exit-0",
+   "items": [
+    {
+     "old": {
+      "k": "countmat",
+      "n": 8,
+      "kind": "cube",
+      "layout": "scatter",
+      "done_side": true
+     },
+     "new": {
+      "k": "countmat",
+      "n": 6,
+      "kind": "cube",
+      "layout": "scatter",
+      "done_side": true
+     },
+     "why": "counted 8, not 6"
+    }
+   ],
+   "pre": ";scatter&quot;}]\"></div><h5>Teacher words</h5><p>“One touch, one number. 6.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
+  }
+ ],
+ "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern": [
+  {
+   "q": "tools-25dec exit-1",
+   "items": [
+    {
+     "old": {
+      "k": "pvslide",
+      "n": "45",
+      "op": "÷",
+      "by": 10,
+      "steps": true
+     },
+     "new": {
+      "k": "pvslide",
+      "n": "45",
+      "op": "÷",
+      "by": 1000,
+      "steps": true
+     },
+     "why": "divided by 10, not 1,000"
+    },
+    {
+     "old": {
+      "k": "multchart",
+      "col": 10
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Places right",
+       "Answer"
+      ],
+      "rows": [
+       "10¹",
+       "10²",
+       "10³"
+      ],
+      "data": [
+       [
+        "1",
+        "4.5"
+       ],
+       [
+        "2",
+        "0.45"
+       ],
+       [
+        "?",
+        "?"
+       ]
+      ],
+      "corner": "Divide 45 by",
+      "work": {
+       "do": "table",
+       "head": [
+        "Divide 45 by",
+        "Places right",
+        "Answer"
+       ],
+       "rows": [
+        [
+         "10¹",
+         "1",
+         "4.5"
+        ],
+        [
+         "10²",
+         "2",
+         "0.45"
+        ],
+        [
+         "10³",
+         "3@1",
+         "0.045@1"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "{10¹} is 10. The digits move 1 place right: 4.5.",
+        "|10²| is 100. The digits move 2 places right: 0.45.",
+        "10³ is 1,000. They move [3 places right]: [0.045]. // The exponent tells how many places. // 45 ÷ 10³ is *0.045*."
+       ],
+       "eq": [
+        "45 ÷ 10³ =",
+        "0.045"
+       ]
+      }
+     },
+     "why": "It worked 45 ÷ 10 = 4 r 5. Now it divides by 10³."
+    }
+   ],
+   "pre": " words</h5><p>“The exponent 3 tells us to multiply or divide by 10 3 times.”</p></details>",
+   "post": "</div>"
+  }
+ ],
+ "g1-add-to-the-next-10": [
+  {
+   "q": "tools-25dec youdo-6",
+   "items": [
+    {
+     "old": {
+      "k": "partwhole",
+      "whole": 10,
+      "parts": [
+       4,
+       6
+      ]
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Add 6",
+       "Total"
+      ],
+      "rows": [
+       "30",
+       "40",
+       "50"
+      ],
+      "data": [
+       [
+        "34 + 6",
+        "40"
+       ],
+       [
+        "44 + 6",
+        "?"
+       ],
+       [
+        "54 + 6",
+        "?"
+       ]
+      ],
+      "corner": "Tens go up",
+      "work": {
+       "do": "table",
+       "head": [
+        "Tens go up",
+        "Add 6",
+        "Total"
+       ],
+       "rows": [
+        [
+         "30",
+         "34 + 6",
+         "40"
+        ],
+        [
+         "40",
+         "44 + 6",
+         "50@1"
+        ],
+        [
+         "50",
+         "54 + 6",
+         "60@2"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "Majid has 4, 14 and 24. Next is 34. {34 + 6 = 40}.",
+        "1 more ten: 44. |44 + 6 = 50|.",
+        "1 more ten: 54. [54 + 6 = 60]. // 4 and 6 always make a new ten. // 54 and 6 make *60*."
+       ],
+       "eq": [
+        "54 + 6 =",
+        "60"
+       ]
+      }
+     },
+     "why": "worked only 4 + 6 = 10; now the 3 new facts"
+    }
+   ],
+   "pre": "c=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 40, &quot;jumps&quot;: [[32, 40, &quot;+?&quot;]], &quot;answer&quot;: 8}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 2}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 32, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Point to the right number.&quot;, &quot;choices&quot;: [7, 8, 9], &quot;answer&quot;: 8, &quot;correct_when&quot;: &quot;Points to or taps 8: 8&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 40, &quot;jumps&quot;: [[32, 40, &quot;+?&quot;]], &quot;answer&quot;: 8}, &quot;key&quot;: &quot;youdo-3&quot;}\"></div></div><div class=\"gq\"><div class=\"gqh\">3 · ★★★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 70], &quot;shade&quot;: [4, 14, 24, 34, 44, 54, 10, 20, 30, 40, 50, 60]}]\"></div><h4>Introduce</h4><p>In this problem we write 3 more facts like Majid.</p><h4>Teaching point</h4><p>★★★ The same bond each ten.</p><h4>How to do it</h4><p>1. Majid's ones are 4. 2. Keep 4 ones, next ten up: 34, 44, 54. 3. Add 6 each time.</p><h4>Tell students</h4><p>“The ones stay 4. The tens go up.”</p><h4>ELL access</h4><p>Students say: “4 and 6 *make 10*. / The *same bond* / for each ten. | [34] + 6 = 40. / [44] + 6 = 50. / [54] + 6 = 60.”</p><h4>Tier 2-3 access</h4><p>Fewer: write 1 more fact only (34 + 6 = 40). Ask, what is the same?</p><h4>Watch for</h4><p>Writing 35 + 6. Response: “Keep 4 ones.”</p><h4>This shows</h4><p>Generalizes the bond. Skip if overloaded.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 70], &quot;shade&quot;: [4, 14, 24, 34, 44, 54, 10, 20, 30, 40, 50, 60]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 4, &quot;count2&quot;: 6}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 24 with rods and cubes, like Majid.</li><li>Add 1 rod. Say the new number.</li><li>Add 6 cubes. Trade 10 cubes for a rod. Count.</li><li>Build the next number in the pattern. Do the same.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 24, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>On a printed hundred chart, shade 4, 14 and 24.</li><li>Jump 6 from each one. Say where you land.</li><li>Shade the next number down the column. Jump 6 from it.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 70], &quot;shade&quot;: [4, 14, 24, 10, 20, 30]}]\"></div><h5>Teacher words</h5><p>“The ones stay 4. 4 and 6 make 10 every time.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;___ + 6 = ...&quot;, &quot;choices&quot;: [33, 34, 35], &quot;answer&quot;: 34, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;34 + 6 = ___.&quot;, &quot;choices&quot;: [39, 40, 41], &quot;answer&quot;: 40, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;___ + 6 = ...&quot;, &quot;choices&quot;: [43, 44, 45], &quot;answer&quot;: 44, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;44 + 6 = ___.&quot;, &quot;choices&quot;: [49, 50, 51], &quot;answer&quot;: 50, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;___ + 6 = ...&quot;, &quot;choices&quot;: [53, 54, 55], &quot;answer&quot;: 54, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;54 + 6 = ___.&quot;, &quot;choices&quot;: [59, 60, 61], &quot;answer&quot;: 60, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says e.g. 34 + 6 = 40, 44 + 6 = 50, 54 + 6 = 60 (or holds up the cards): e.g. 34 + 6 = 40, 44 + 6 = 50, 54 + ...&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 4, &quot;count2&quot;: 6}, &quot;choices&quot;: [33, 34, 35], &quot;answer&quot;: 34, &quot;key&quot;: &quot;youdo-6&quot;}\"></div></div>"
+  }
+ ],
+ "g1-count-money-pounds-notes-and-coins-us-dollars-cents": [
+  {
+   "q": "tools-25dec warm-2",
+   "items": [
+    {
+     "old": {
+      "k": "base10",
+      "a": 60,
+      "op": "show",
+      "cols": [
+       "T",
+       "O"
+      ]
+     },
+     "new": {
+      "k": "barchart",
+      "cats": [
+       "1st",
+       "2nd",
+       "3rd",
+       "4th",
+       "5th"
+      ],
+      "vals": [
+       40,
+       50,
+       60,
+       70,
+       80
+      ],
+      "step": 10,
+      "max": 88,
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "1st",
+         [
+          [
+           40,
+           "y",
+           0,
+           "40"
+          ]
+         ]
+        ],
+        [
+         "2nd",
+         [
+          [
+           50,
+           "y",
+           0,
+           "50"
+          ]
+         ]
+        ],
+        [
+         "3rd",
+         [
+          [
+           60,
+           "y",
+           0,
+           "60"
+          ]
+         ]
+        ],
+        [
+         "4th",
+         [
+          [
+           70,
+           "b",
+           2,
+           "70"
+          ]
+         ]
+        ],
+        [
+         "5th",
+         [
+          [
+           80,
+           "b",
+           2,
+           "80"
+          ]
+         ]
+        ]
+       ],
+       "max": 88,
+       "step": 10,
+       "say": [
+        "Read the bars: {40}, {50}, {60}.",
+        "Each bar is |10 more| than the one before.",
+        "60 and 10 more is [70]. 70 and 10 more is [80]. // We add 10 each time. // 60, *70*, *80*."
+       ],
+       "eq": [
+        "Next:",
+        "70, 80"
+       ],
+       "noaxis": 1
+      }
+     },
+     "why": "showed 60; now counts on to 70 and 80"
+    }
+   ],
+   "pre": ";: 10, &quot;jumps&quot;: [[60, 70, &quot;+10&quot;], [70, 80, &quot;+10&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this box we count in 10s from 40.</p><h4>Teaching point</h4><p>Eac"
+  }
+ ],
+ "g1-make-equal-groups": [
+  {
+   "q": "tools-25dec warm-3",
+   "items": [
+    {
+     "old": {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       10,
+       8
+      ],
+      "answer": 18
+     },
+     "new": {
+      "k": "partwhole",
+      "whole": 18,
+      "parts": [
+       6,
+       "?"
+      ],
+      "answer": 12
+     },
+     "why": "worked 10 + ones; now the real subtraction"
+    }
+   ],
+   "pre": "quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;count2&quot;: 8}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this box we subtract 6 from 18.</p><h4>Teaching point</h4><p>We ta"
+  }
+ ],
+ "g1-find-change-us-dollars-cents": [
+  {
+   "q": "tools-25dec warm-0",
+   "items": [
+    {
+     "old": {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       10,
+       2
+      ],
+      "answer": 12
+     },
+     "new": {
+      "k": "partwhole",
+      "whole": 12,
+      "parts": [
+       5,
+       "?"
+      ],
+      "answer": 7
+     },
+     "why": "worked 10 + ones; now the real subtraction"
+    }
+   ],
+   "pre": "quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;count2&quot;: 2}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this box we take 5 from 12.</p><h4>Teaching point</h4><p>12 − 5: t"
+  }
+ ],
+ "g1-make-equal-groups-sharing": [
+  {
+   "q": "tools-25dec warm-3",
+   "items": [
+    {
+     "old": {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       10,
+       7
+      ],
+      "answer": 17
+     },
+     "new": {
+      "k": "partwhole",
+      "whole": 17,
+      "parts": [
+       5,
+       "?"
+      ],
+      "answer": 12
+     },
+     "why": "worked 10 + ones; now the real subtraction"
+    }
+   ],
+   "pre": "quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;count2&quot;: 7}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this box we subtract 5 from 17.</p><h4>Teaching point</h4><p>We ta"
+  }
+ ],
+ "g1-subtract-from-a-10": [
+  {
+   "q": "tools-25dec ido-0",
+   "items": [
+    {
+     "old": {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       10,
+       10
+      ],
+      "answer": 20
+     },
+     "new": {
+      "k": "barchart",
+      "cats": [
+       "10 − 4",
+       "20 − 4"
+      ],
+      "vals": [
+       10,
+       20
+      ],
+      "step": 10,
+      "max": 20,
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "10 − 4",
+         [
+          [
+           6,
+           "g",
+           0,
+           "6",
+           1
+          ],
+          [
+           4,
+           "o",
+           0,
+           "− 4"
+          ]
+         ]
+        ],
+        [
+         "20 − 4",
+         [
+          [
+           10,
+           "b",
+           0,
+           "10"
+          ],
+          [
+           6,
+           "g",
+           0,
+           "6",
+           2
+          ],
+          [
+           4,
+           "o",
+           0,
+           "− 4"
+          ]
+         ]
+        ]
+       ],
+       "max": 20,
+       "step": 10,
+       "say": [
+        "The bars are {10} and {20}. Take |4| from the top of each.",
+        "First bar: 10 − 4 = ~6~.",
+        "Second bar: 10 and 6 are left. 20 − 4 = [16]. // 20 is 10 more, so 1 ten more is left. // 10 − 4 = 6, so 20 − 4 = *16*."
+       ],
+       "eq": [
+        "20 − 4 =",
+        "16"
+       ],
+       "noaxis": 1,
+       "ans": 16
+      }
+     },
+     "why": "worked 10 + 10; now 10 − 4 and 20 − 4"
+    }
+   ],
+   "pre": "uot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;count2&quot;: 10}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we work out 20 − 4.</p><h4>Teaching point</h4><p>Ones"
+  }
+ ],
+ "g1-two-step-problems-us-dollars-cents": [
+  {
+   "q": "tools-25dec warm-0",
+   "items": [
+    {
+     "old": {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       10,
+       4
+      ],
+      "answer": 14
+     },
+     "new": {
+      "k": "partwhole",
+      "whole": 14,
+      "parts": [
+       6,
+       "?"
+      ],
+      "answer": 8
+     },
+     "why": "worked 10 + ones; now the real subtraction"
+    }
+   ],
+   "pre": "frame&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2, &quot;count2&quot;: 4}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this box we take 6 from 14.</p><h4>Teaching point</h4><p>Take away"
+  },
+  {
+   "q": "tools-25dec warm-2",
+   "items": [
+    {
+     "old": {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       10,
+       3
+      ],
+      "answer": 13
+     },
+     "new": {
+      "k": "partwhole",
+      "whole": 20,
+      "parts": [
+       13,
+       "?"
+      ],
+      "answer": 7
+     },
+     "why": "worked 10 + ones; now the real missing part"
+    }
+   ],
+   "pre": "frame&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2, &quot;count2&quot;: 3}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this box we find a bond to 20.</p><h4>Teaching point</h4><p>13 and"
+  }
+ ],
+ "g2-add-10s-across-a-100": [
+  {
+   "q": "tools-25dec pre-1",
+   "items": [
+    {
+     "old": {
+      "k": "base10",
+      "a": 290,
+      "op": "show"
+     },
+     "new": {
+      "k": "countingstick",
+      "step": 10,
+      "start": 280
+     },
+     "why": "showed 290; now counts on to 300 and 310"
+    }
+   ],
+   "pre": "}]\"></div><h5>Teacher words</h5><p>“10 more each time. After 290 comes 300.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
+  }
+ ],
+ "g2-count-in-fractions-on-a-number-line": [
+  {
+   "q": "tools-25dec youdo-5",
+   "items": [
+    {
+     "old": {
+      "k": "numberline",
+      "from": 0,
+      "to": 1,
+      "den": 3,
+      "labels": "all",
+      "marks": []
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "0",
+       "1"
+      ],
+      "rows": [
+       "line"
+      ],
+      "data": [
+       [
+        "0",
+        "1"
+       ]
+      ],
+      "work": {
+       "do": "scale",
+       "from": 0,
+       "to": 1,
+       "step": 1,
+       "minor": 0.3333333333333333,
+       "marks": [
+        [
+         0.3333333333333333,
+         "1/3",
+         1,
+         "o"
+        ],
+        [
+         0.6666666666666666,
+         "2/3",
+         2,
+         "a"
+        ]
+       ],
+       "say": [
+        "Thirds means 3 equal spaces from {0} to 1. Count the 3 spaces.",
+        "The first line is 1 space from 0. It is |1/3|.",
+        "The next line is 2 spaces from 0. It is [2/3]. // 3 thirds make 1 whole. // Count: 1/3, *2/3*, 1."
+       ],
+       "eq": [
+        "The 2 lines:",
+        "1/3 and 2/3"
+       ]
+      }
+     },
+     "why": "drew a line with no thirds; now marks 1/3 and 2/3"
+    }
+   ],
+   "pre": ", &quot;den&quot;: 3, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: []}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Draw a line that counts in thirds.</p><h4>Teaching point</h4><p>3 equ"
+  }
+ ],
+ "g2-equivalent-capacities-and-volumes-litres-and-millilitres": [
+  {
+   "q": "tools-25dec exit-0",
+   "items": [
+    {
+     "old": {
+      "k": "base10",
+      "a": 1000,
+      "b": 350,
+      "op": "-"
+     },
+     "new": {
+      "k": "partwhole",
+      "whole": 1000,
+      "parts": [
+       350,
+       "?"
+      ],
+      "answer": 650
+     },
+     "why": "worked 350 − 1; now 1,000 − 350 = 650"
+    }
+   ],
+   "pre": " 1000, &quot;parts&quot;: [350, &quot;?&quot;], &quot;unit&quot;: &quot;mL&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we use a bond to 1,000.</p><h4>Teaching point</h4><p>"
+  }
+ ],
+ "g2-estimate-answers": [
+  {
+   "q": "tools-25dec ido-0",
+   "items": [
+    {
+     "old": {
+      "k": "numberline",
+      "from": 100,
+      "to": 200,
+      "step": 10,
+      "labels": [
+       100,
+       150,
+       200
+      ],
+      "marks": [
+       119
+      ]
+     },
+     "new": {
+      "k": "barchart",
+      "cats": [
+       "119",
+       "486"
+      ],
+      "vals": [
+       119,
+       486
+      ],
+      "step": 100,
+      "max": 550,
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "119",
+         [
+          [
+           119,
+           "g",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "486",
+         [
+          [
+           486,
+           "o",
+           0,
+           ""
+          ]
+         ]
+        ]
+       ],
+       "max": 550,
+       "step": 100,
+       "say": [
+        "Draw {119} and {486}. Which hundred is each one near?",
+        "119 is near |100|. 486 is near ~500~.",
+        "100 + 500 = 600. The estimate is [600]. // 100 and 500 are easy to add. // 119 + 486 is *about 600*."
+       ],
+       "eq": [
+        "Estimate:",
+        "600"
+       ],
+       "lines": [
+        [
+         100,
+         "100",
+         1
+        ],
+        [
+         500,
+         "500",
+         1
+        ]
+       ],
+       "lx": 545,
+       "ans": 600
+      }
+     },
+     "why": "exact 605; now the estimate 600"
+    },
+    {
+     "old": {
+      "k": "column",
+      "op": "+",
+      "a": 119,
+      "b": 486
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Between",
+       "Closer to"
+      ],
+      "rows": [
+       "119",
+       "486",
+       "119 + 486"
+      ],
+      "data": [
+       [
+        "100 and 200",
+        "?"
+       ],
+       [
+        "400 and 500",
+        "?"
+       ],
+       [
+        "100 + 500",
+        "?"
+       ]
+      ],
+      "corner": "Number",
+      "work": {
+       "do": "table",
+       "head": [
+        "Number",
+        "Between",
+        "Closer to"
+       ],
+       "rows": [
+        [
+         "119",
+         "100 and 200",
+         "100@1"
+        ],
+        [
+         "486",
+         "400 and 500",
+         "500@1"
+        ],
+        [
+         "119 + 486",
+         "100 + 500",
+         "600@2"
+        ]
+       ],
+       "hl": [
+        -1,
+        [
+         0,
+         1
+        ],
+        2
+       ],
+       "say": [
+        "Find the 2 hundreds next to {119} and {486}.",
+        "119 is closer to |100|. 486 is closer to ~500~.",
+        "Now add: 100 + 500 = [600]. // Easy numbers give a fast estimate. // 119 + 486 is *about 600*."
+       ],
+       "eq": [
+        "Estimate:",
+        "600"
+       ]
+      }
+     },
+     "why": "exact 605; now the estimate 600"
+    }
+   ],
+   "pre": "</div><h5>Teacher words</h5><p>“Use the closer hundreds. 100 + 500 is easy.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
+  },
+  {
+   "q": "tools-25dec ido-1",
+   "items": [
+    {
+     "old": {
+      "k": "column",
+      "op": "-",
+      "a": 547,
+      "b": 22
+     },
+     "new": {
+      "k": "barchart",
+      "cats": [
+       "about 547",
+       "estimate",
+       "Reem"
+      ],
+      "vals": [
+       550,
+       530,
+       327
+      ],
+      "step": 100,
+      "max": 600,
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "about 547",
+         [
+          [
+           550,
+           "y",
+           0,
+           "550"
+          ]
+         ]
+        ],
+        [
+         "estimate",
+         [
+          [
+           530,
+           "g",
+           1,
+           "530"
+          ]
+         ]
+        ],
+        [
+         "Reem",
+         [
+          [
+           327,
+           "o",
+           1,
+           "327"
+          ]
+         ]
+        ]
+       ],
+       "max": 600,
+       "step": 100,
+       "say": [
+        "547 is about {550}. 22 is about {20}.",
+        "550 − 20 = ~530~. Reem says |327|. Compare the 2 bars.",
+        "327 is far from 530. Is 327 sensible? [No]. // Reem took away too much. // 327 is *not sensible*."
+       ],
+       "eq": [
+        "Is 327 sensible?",
+        "No"
+       ],
+       "lines": [
+        [
+         530,
+         "530",
+         2
+        ]
+       ],
+       "lx": 850
+      }
+     },
+     "why": "exact subtraction only; now checks 327 against the estimate"
+    }
+   ],
+   "pre": " words</h5><p>“Taking away 22 is a small change. The answer stays near 550.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
+  },
+  {
+   "q": "tools-25dec wedo-0",
+   "items": [
+    {
+     "old": {
+      "k": "numberline",
+      "from": 30,
+      "to": 40,
+      "step": 10,
+      "labels": [
+       30,
+       35,
+       40
+      ],
+      "marks": [
+       38
+      ]
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Between",
+       "Closer to"
+      ],
+      "rows": [
+       "604",
+       "38",
+       "604 + 38"
+      ],
+      "data": [
+       [
+        "600 and 610",
+        "?"
+       ],
+       [
+        "30 and 40",
+        "?"
+       ],
+       [
+        "600 + 40",
+        "?"
+       ]
+      ],
+      "corner": "Number",
+      "work": {
+       "do": "table",
+       "head": [
+        "Number",
+        "Between",
+        "Closer to"
+       ],
+       "rows": [
+        [
+         "604",
+         "600 and 610",
+         "600@1"
+        ],
+        [
+         "38",
+         "30 and 40",
+         "40@1"
+        ],
+        [
+         "604 + 38",
+         "600 + 40",
+         "640@2"
+        ]
+       ],
+       "hl": [
+        -1,
+        [
+         0,
+         1
+        ],
+        2
+       ],
+       "say": [
+        "Find the 2 tens next to {604} and {38}.",
+        "604 is closer to |600|. 38 is closer to ~40~.",
+        "Now add: 600 + 40 = [640]. // Easy numbers give a fast estimate. // 604 + 38 is *about 640*."
+       ],
+       "eq": [
+        "Estimate:",
+        "640"
+       ]
+      }
+     },
+     "why": "exact 642; now the estimate 640"
+    }
+   ],
+   "pre": " 38]}]\"></div><h5>Teacher words</h5><p>“604 is nearly 600. 38 is nearly 40.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
+  }
+ ],
+ "g2-partition-numbers-to-100": [
+  {
+   "q": "tools-25dec exit-1",
+   "items": [
+    {
+     "old": {
+      "k": "bundles",
+      "tens": 6,
+      "ones": 7
+     },
+     "new": {
+      "k": "base10",
+      "a": 67,
+      "b": 50,
+      "op": "-"
+     },
+     "why": "split 67 as 60 and 7; now 67 − 50 = 17"
+    }
+   ],
+   "pre": "h5>Teacher words</h5><p>“I broke 1 ten into 10 ones. The whole is the same.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
+  }
+ ],
+ "g2-spot-the-pattern": [
+  {
+   "q": "tools-25dec exit-1",
+   "items": [
+    {
+     "old": {
+      "k": "base10",
+      "a": 495,
+      "op": "show"
+     },
+     "new": {
+      "k": "base10",
+      "a": 495,
+      "b": 50,
+      "op": "-"
+     },
+     "why": "showed 495; now 495 − 50 = 445"
+    }
+   ],
+   "pre": "t;+ 50&quot;]}]\"></div><h5>Teacher words</h5><p>“To go back, I subtract 50.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo"
+  }
+ ],
+ "g2-unit-fractions-of-a-set-of-objects": [
+  {
+   "q": "tools-25dec wedo-2",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 6,
+      "groups": 2,
+      "each": 3
+     },
+     "new": {
+      "k": "cube",
+      "towers": [
+       6,
+       3,
+       3
+      ],
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "all",
+         [
+          [
+           6,
+           "y",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "part 1",
+         [
+          [
+           3,
+           "o",
+           1,
+           ""
+          ]
+         ]
+        ],
+        [
+         "part 2",
+         [
+          [
+           3,
+           "g",
+           1,
+           ""
+          ]
+         ]
+        ]
+       ],
+       "max": 7,
+       "sq": 1,
+       "noaxis": 1,
+       "say": [
+        "Try it with {6 cubes}. Half means 2 equal parts.",
+        "Share 6 into 2 parts: |3| and ~3~. They are equal.",
+        "6 ÷ 2 = 3. Half of 6 is 3. Do you agree? [Yes]. // Divide by 2 makes 2 equal parts. // To find half, *divide by 2*."
+       ],
+       "eq": [
+        "Do you agree?",
+        "Yes"
+       ],
+       "ans": "Yes",
+       "lines": [
+        [
+         3,
+         "3",
+         1
+        ]
+       ],
+       "lx": 210
+      }
+     },
+     "why": "worked 6 ÷ 3; now half of 6 and Yes"
+    }
+   ],
+   "pre": "ot;share&quot;, &quot;total&quot;: 6, &quot;groups&quot;: 2, &quot;each&quot;: 3}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check Dhiyab's idea.</p><h4>Teaching point</h4><p>"
+  }
+ ],
+ "g2-use-arrays": [
+  {
+   "q": "tools-25dec pre-2",
+   "items": [
+    {
+     "old": {
+      "k": "countingstick",
+      "step": 5,
+      "ask": [
+       1
+      ]
+     },
+     "new": {
+      "k": "gridmap",
+      "job": "grid",
+      "x1": 11,
+      "y1": 6,
+      "nums": false,
+      "steps": [
+       [
+        "Look at the {5 dots}. Which way do they go?",
+        [
+         "pt",
+         "d0",
+         2,
+         2,
+         "",
+         "b"
+        ],
+        [
+         "pt",
+         "d1",
+         4,
+         2,
+         "",
+         "b"
+        ],
+        [
+         "pt",
+         "d2",
+         6,
+         2,
+         "",
+         "b"
+        ],
+        [
+         "pt",
+         "d3",
+         8,
+         2,
+         "",
+         "b"
+        ],
+        [
+         "pt",
+         "d4",
+         10,
+         2,
+         "",
+         "b"
+        ]
+       ],
+       [
+        "A |column| goes up and down.",
+        [
+         "go",
+         "u",
+         1,
+         3.4,
+         1,
+         6.2,
+         "o"
+        ],
+        [
+         "tx",
+         "u1",
+         3.2,
+         5,
+         "column",
+         "w",
+         34
+        ]
+       ],
+       [
+        "The dots go across. It is a [row]. // A row goes across, like a row of chairs. // It is a *row*. It goes across.",
+        [
+         "go",
+         "r",
+         1.2,
+         1,
+         11,
+         1,
+         "b"
+        ]
+       ]
+      ],
+      "eq": [
+       "It is a",
+       "row"
+      ]
+     },
+     "why": "counted in 5s; now shows a row"
+    }
+   ],
+   "pre": "5}]\"></div><h5>Teacher words</h5><p>“A row goes across. A column goes down.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
+  }
+ ],
+ "g2-use-scales": [
+  {
+   "q": "tools-25dec pre-2",
+   "items": [
+    {
+     "old": {
+      "k": "hundred",
+      "multiples": 10,
+      "hide": [
+       70
+      ]
+     },
+     "new": {
+      "k": "cube",
+      "towers": [
+       5,
+       6,
+       7,
+       8
+      ],
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "50",
+         [
+          [
+           5,
+           "b",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "60",
+         [
+          [
+           6,
+           "b",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "?",
+         [
+          [
+           7,
+           "o",
+           2,
+           ""
+          ]
+         ]
+        ],
+        [
+         "80",
+         [
+          [
+           8,
+           "b",
+           0,
+           ""
+          ]
+         ]
+        ]
+       ],
+       "max": 9,
+       "sq": 1,
+       "noaxis": 1,
+       "say": [
+        "1 cube is {10}. Build 50, 60 and 80.",
+        "Each tower is |1 cube| taller. So we count in 10s.",
+        "60 and 10 more is [70]. // 70 is between 60 and 80. // The missing number is *70*."
+       ],
+       "eq": [
+        "The missing number:",
+        "70"
+       ],
+       "ans": 70
+      }
+     },
+     "why": "counted 20 to 30; now finds 70"
+    }
+   ],
+   "pre": "numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find a missing number.</p><h4>Teaching point</h4><"
+  }
+ ],
+ "g3-equivalent-fractions-on-a-number-line": [
+  {
+   "q": "tools-25dec exit-1",
+   "items": [
+    {
+     "old": {
+      "k": "compare",
+      "a": 3,
+      "b": 6,
+      "towers": true
+     },
+     "new": {
+      "k": "barchart",
+      "towers": [
+       3.3333333333333335,
+       6.333333333333333
+      ],
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "3 1/3",
+         [
+          [
+           3.3333333333333335,
+           "b",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "6 2/6",
+         [
+          [
+           6.333333333333333,
+           "o",
+           0,
+           ""
+          ]
+         ]
+        ]
+       ],
+       "max": 8,
+       "sq": 1,
+       "noaxis": 1,
+       "say": [
+        "Make a bar for {each number}.",
+        "3 1/3 stops just after |3|. 6 2/6 stops just after ~6~.",
+        "The bars are not the same height. Are they equivalent? [No]. // Equivalent numbers are at the same point. // 3 1/3 and 6 2/6 are *not equivalent*."
+       ],
+       "eq": [
+        "Equivalent?",
+        "No"
+       ],
+       "ans": "No",
+       "step": 1,
+       "lines": [
+        [
+         3,
+         "3",
+         1
+        ],
+        [
+         6,
+         "6",
+         1
+        ]
+       ]
+      }
+     },
+     "why": "compared 3 and 6 only; now 3 1/3 and 6 2/6, No"
+    }
+   ],
+   "pre": "</div><h5>Teacher words</h5><p>“Equivalent fractions are at the same point.”</p></details>",
+   "post": ""
+  }
+ ],
+ "g3-find-1-10-100-1000-more-or-less": [
+  {
+   "q": "tools-25dec wedo-2",
+   "items": [
+    {
+     "old": {
+      "k": "arrowcards",
+      "n": 3567,
+      "split": true
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Work",
+       "New number"
+      ],
+      "rows": [
+       "100 less",
+       "10 less",
+       "10 more",
+       "100 more"
+      ],
+      "data": [
+       [
+        "3,567 − 100",
+        "?"
+       ],
+       [
+        "3,567 − 10",
+        "?"
+       ],
+       [
+        "3,567 + 10",
+        "?"
+       ],
+       [
+        "3,567 + 100",
+        "?"
+       ]
+      ],
+      "corner": "Change",
+      "work": {
+       "do": "table",
+       "head": [
+        "Change",
+        "Work",
+        "New number"
+       ],
+       "rows": [
+        [
+         "100 less",
+         "3,567 − 100",
+         "3,467@2"
+        ],
+        [
+         "10 less",
+         "3,567 − 10",
+         "3,557@1"
+        ],
+        [
+         "10 more",
+         "3,567 + 10",
+         "3,577@1"
+        ],
+        [
+         "100 more",
+         "3,567 + 100",
+         "3,667@2"
+        ]
+       ],
+       "hl": [
+        [],
+        [
+         1,
+         2
+        ],
+        [
+         0,
+         3
+        ]
+       ],
+       "say": [
+        "Start with {3,567} each time.",
+        "Change the |tens|. 6 tens: 1 less is 5 tens. 1 more is 7 tens.",
+        "Change the hundreds. 100 less is [3,467]. 100 more is [3,667]. // 5 hundreds: 1 less is 4. 1 more is 6. // 10 changes *tens*. 100 changes *hundreds*."
+       ],
+       "eq": [
+        "3,567 + 100 =",
+        "3,667"
+       ]
+      }
+     },
+     "why": "only split 3,567; now finds all 4 numbers"
+    }
+   ],
+   "pre": "Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 3567}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we complete a more or less table.</p><h4>Teaching poi"
+  },
+  {
+   "q": "tools-25dec youdo-5",
+   "items": [
+    {
+     "old": {
+      "k": "arrowcards",
+      "n": 2906,
+      "split": true
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Work",
+       "New number"
+      ],
+      "rows": [
+       "100 less",
+       "10 less",
+       "10 more",
+       "100 more"
+      ],
+      "data": [
+       [
+        "2,906 − 100",
+        "?"
+       ],
+       [
+        "2,906 − 10",
+        "?"
+       ],
+       [
+        "2,906 + 10",
+        "?"
+       ],
+       [
+        "2,906 + 100",
+        "?"
+       ]
+      ],
+      "corner": "Change",
+      "work": {
+       "do": "table",
+       "head": [
+        "Change",
+        "Work",
+        "New number"
+       ],
+       "rows": [
+        [
+         "100 less",
+         "2,906 − 100",
+         "2,806@2"
+        ],
+        [
+         "10 less",
+         "2,906 − 10",
+         "2,896@1"
+        ],
+        [
+         "10 more",
+         "2,906 + 10",
+         "2,916@1"
+        ],
+        [
+         "100 more",
+         "2,906 + 100",
+         "3,006@2"
+        ]
+       ],
+       "hl": [
+        [],
+        [
+         1,
+         2
+        ],
+        [
+         0,
+         3
+        ]
+       ],
+       "say": [
+        "Start with {2,906} each time.",
+        "10 less: 290 tens − 1 is |289 tens|. 10 more: 0 tens + 1 is |1 ten|.",
+        "100 less: 8 hundreds, [2,806]. 100 more: 9 hundreds and 1 more, [3,006]. // 10 hundreds make 1 thousand. // 2,906 and 100 more is *3,006*."
+       ],
+       "eq": [
+        "2,906 + 100 =",
+        "3,006"
+       ]
+      }
+     },
+     "why": "only split 2,906; now finds all 4 numbers"
+    }
+   ],
+   "pre": "Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 2906}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we complete a more or less table for 2,906.</p><h4>Te"
+  }
+ ],
+ "g3-measure-to-the-half-and-quarter-inch": [
+  {
+   "q": "tools-25dec warm-2",
+   "items": [
+    {
+     "old": {
+      "k": "numberline",
+      "from": 0,
+      "to": 60,
+      "step": 5,
+      "labels": "all",
+      "marks": [
+       {
+        "at": 30,
+        "show": "?",
+        "answer": 30
+       }
+      ],
+      "label": "Minutes past the hour"
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Time"
+      ],
+      "rows": [
+       "school starts",
+       "1 hour later",
+       "2 hours later"
+      ],
+      "data": [
+       [
+        "7:30"
+       ],
+       [
+        "?"
+       ],
+       [
+        "?"
+       ]
+      ],
+      "corner": "When",
+      "work": {
+       "do": "table",
+       "head": [
+        "When",
+        "Time"
+       ],
+       "rows": [
+        [
+         "school starts",
+         "7:30"
+        ],
+        [
+         "1 hour later",
+         "8:30@1"
+        ],
+        [
+         "2 hours later",
+         "9:30@2"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "School starts at {7:30}.",
+        "1 hour later is |8:30|. The minutes stay 30.",
+        "1 more hour is [9:30]. // We add 2 to the hour: 7 + 2 = 9. // The break is at *9:30*."
+       ],
+       "eq": [
+        "The break:",
+        "9:30"
+       ]
+      }
+     },
+     "why": "minutes line; now 2 hours after 7:30"
+    }
+   ],
+   "pre": "e long hand is 1 hour.”</p><h5>More ideas</h5><p>Count the hours on fingers.</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Warm-up 4</div><div class=\"gtools\" data-tools=\"[{&q"
+  }
+ ],
+ "g3-solve-problems-with-money-us-dollars-cents": [
+  {
+   "q": "tools-25dec pre-1",
+   "items": [
+    {
+     "old": {
+      "k": "coins",
+      "bills": [],
+      "coins": [
+       25,
+       10
+      ],
+      "grade": 3
+     },
+     "new": {
+      "k": "partwhole",
+      "whole": 100,
+      "parts": [
+       35,
+       "?"
+      ],
+      "answer": 65
+     },
+     "why": "counted 35 only; now finds 65"
+    }
+   ],
+   "pre": ";marks&quot;: [35, 100]}]\"></div><h5>Teacher words</h5><p>“Count on to 100.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Check 7</div><div class=\"gtools\" data-tools=\"[{&quo"
+  }
+ ],
+ "g3-related-facts-multiplication-and-division": [
+  {
+   "q": "tools-25dec warm-1",
+   "items": [
+    {
+     "old": {
+      "k": "compare",
+      "a": 32,
+      "b": 49,
+      "towers": true
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Look at the ones",
+       "Nearest 10"
+      ],
+      "rows": [
+       "49",
+       "32",
+       "49 + 32"
+      ],
+      "data": [
+       [
+        "9: go up",
+        "50"
+       ],
+       [
+        "2: go down",
+        "30"
+       ],
+       [
+        "50 + 30",
+        "?"
+       ]
+      ],
+      "corner": "Number",
+      "work": {
+       "do": "table",
+       "head": [
+        "Number",
+        "Look at the ones",
+        "Nearest 10"
+       ],
+       "rows": [
+        [
+         "49",
+         "9: go up",
+         "50"
+        ],
+        [
+         "32",
+         "2: go down",
+         "30"
+        ],
+        [
+         "49 + 32",
+         "50 + 30",
+         "80@2"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "{49} is between 40 and 50. It is nearer to 50.",
+        "|32| is between 30 and 40. It is nearer to 30.",
+        "50 + 30 = [80]. // 50 and 30 are close to 49 and 32. // 49 + 32 is about *80*."
+       ],
+       "eq": [
+        "49 + 32 is about",
+        "80"
+       ]
+      }
+     },
+     "why": "compared 32 and 49; now rounds and adds"
+    }
+   ],
+   "pre": "en, then add the tens.”</p><h5>More ideas</h5><p>Round one number at a time.</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Warm-up 3</div><div class=\"gtools\" data-tools=\"[{&q"
+  }
+ ],
+ "g4-efficient-strategies-for-adding-and-subtracting-decimals": [
+  {
+   "q": "tools-25dec wedo-3",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       "18.02",
+       "34.19"
+      ],
+      "answer": "52.21"
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Does it fit?"
+      ],
+      "rows": [
+       "a) in my head",
+       "b) count on in 1s",
+       "c) column method",
+       "d) count on in 0.1s"
+      ],
+      "data": [
+       [
+        "hard: many digits"
+       ],
+       [
+        "no: too many jumps"
+       ],
+       [
+        "?"
+       ],
+       [
+        "no: too many jumps"
+       ]
+      ],
+      "corner": "Way",
+      "work": {
+       "do": "table",
+       "head": [
+        "Way",
+        "Does it fit?"
+       ],
+       "rows": [
+        [
+         "a) in my head",
+         "hard: many digits"
+        ],
+        [
+         "b) count on in 1s",
+         "no: too many jumps"
+        ],
+        [
+         "c) column method",
+         "yes@2"
+        ],
+        [
+         "d) count on in 0.1s",
+         "no: too many jumps"
+        ]
+       ],
+       "hl": [
+        0,
+        [
+         1,
+         3
+        ],
+        2
+       ],
+       "say": [
+        "18.02 + 34.19 has tens, ones, tenths and hundredths. It is hard {in my head}.",
+        "Count on in |1s| or |0.1s|? There are too many jumps.",
+        "Line up the points and add each place. Circle [c]. // We add 1 place at a time. // *The column method* is best."
+       ],
+       "eq": [
+        "Best way:",
+        "c"
+       ]
+      }
+     },
+     "why": "found the total; now picks the way"
+    }
+   ],
+   "pre": "/div><h5>Teacher words</h5><p>“Many exchanges: the column method is safest.”</p></details>",
+   "post": ""
+  }
+ ],
+ "g3-understand-improper-fractions": [
+  {
+   "q": "tools-25dec youdo-7",
+   "items": [
+    {
+     "old": {
+      "k": "compare",
+      "a": 1,
+      "b": 3,
+      "towers": true
+     },
+     "new": {
+      "k": "barchart",
+      "towers": [
+       5,
+       13,
+       20,
+       17
+      ],
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "5/6",
+         [
+          [
+           5,
+           "b",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "13/6",
+         [
+          [
+           13,
+           "b",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "20/6",
+         [
+          [
+           20,
+           "b",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "17/6",
+         [
+          [
+           17,
+           "b",
+           0,
+           ""
+          ]
+         ]
+        ]
+       ],
+       "max": 22,
+       "sq": 1,
+       "noaxis": 1,
+       "say": [
+        "1 is {6 sixths}. 3 is {18 sixths}. Draw both lines.",
+        "5/6 is less than 1. 20/6 is more than 3. |These do not fit.|",
+        "Between the lines: [13/6 and 17/6]. // 13 and 17 are between 6 and 18. // *13/6* and *17/6* fit."
+       ],
+       "eq": [
+        "They fit:",
+        "13/6 and 17/6"
+       ],
+       "step": 2,
+       "lines": [
+        [
+         6,
+         "1",
+         0
+        ],
+        [
+         18,
+         "3",
+         0
+        ]
+       ]
+      }
+     },
+     "why": "compared 1 and 3; now tests the 4 fractions"
+    }
+   ],
+   "pre": "and 3 is 18 sixths.”</p><h5>More ideas</h5><p>Write 1 and 3 as sixths first.</p></details>",
+   "post": ""
+  }
+ ],
+ "g4-inverse-operations-addition-and-subtraction": [
+  {
+   "q": "tools-25dec pre-1",
+   "items": [
+    {
+     "old": {
+      "k": "column",
+      "op": "+",
+      "a": "5,993",
+      "b": "4,011"
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Look at the hundreds",
+       "Nearest 1,000"
+      ],
+      "rows": [
+       "5,993",
+       "4,011",
+       "5,993 + 4,011"
+      ],
+      "data": [
+       [
+        "9: go up",
+        "6,000"
+       ],
+       [
+        "0: go down",
+        "4,000"
+       ],
+       [
+        "6,000 + 4,000",
+        "?"
+       ]
+      ],
+      "corner": "Number",
+      "work": {
+       "do": "table",
+       "head": [
+        "Number",
+        "Look at the hundreds",
+        "Nearest 1,000"
+       ],
+       "rows": [
+        [
+         "5,993",
+         "9: go up",
+         "6,000"
+        ],
+        [
+         "4,011",
+         "0: go down",
+         "4,000"
+        ],
+        [
+         "5,993 + 4,011",
+         "6,000 + 4,000",
+         "10,000@2"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "{5,993} is very close to 6,000.",
+        "|4,011| is very close to 4,000.",
+        "6,000 + 4,000 = [10,000]. // Both new numbers are close to the real numbers. // The sum is about *10,000*."
+       ],
+       "eq": [
+        "The sum is about",
+        "10,000"
+       ]
+      }
+     },
+     "why": "exact total; now the estimate"
+    }
+   ],
+   "pre": "93]}]\"></div><h5>Teacher words</h5><p>“An estimate is a close, easy number.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Check 7</div><div class=\"gtools\" data-tools=\"[{&quo"
+  }
+ ],
+ "g4-multiply-a-non-unit-fraction-by-an-integer": [
+  {
+   "q": "tools-25dec pre-1",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       2,
+       2
+      ],
+      "answer": 4
+     },
+     "new": {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 3,
+      "each": 2,
+      "total": 6
+     },
+     "why": "2 + 2 only; now 3 groups of 2"
+    }
+   ],
+   "pre": "ue}]\"></div><h5>Teacher words</h5><p>“How many 2s? That is how many groups.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Check 7</div><div class=\"gtools\" data-tools=\"[{&quo"
+  }
+ ],
+ "g4-multiply-a-unit-fraction-by-an-integer": [
+  {
+   "q": "tools-25dec pre-2",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       3,
+       3
+      ],
+      "answer": 6
+     },
+     "new": {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 4,
+      "each": 3,
+      "total": 12
+     },
+     "why": "3 + 3 only; now 4 groups of 3"
+    }
+   ],
+   "pre": "></div><h5>Teacher words</h5><p>“How many 3s? That is the number of groups.”</p></details>",
+   "post": "</div>"
+  }
+ ],
+ "g4-read-and-write-numbers-to-1000000": [
+  {
+   "q": "tools-25dec warm-1",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       10,
+       10
+      ],
+      "answer": 20
+     },
+     "new": {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 20,
+      "parts": [
+       7,
+       "?"
+      ],
+      "answer": 13
+     },
+     "why": "10 + 10; now 20 - 7"
+    }
+   ],
+   "pre": "}]\"></div><h5>Teacher words</h5><p>“Count on from the price to what we pay.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Warm-up 3</div><div class=\"gtools\" data-tools=\"[{&q"
+  }
+ ],
+ "g5-equivalent-fractions-on-a-number-line": [
+  {
+   "q": "tools-25dec exit-1",
+   "items": [
+    {
+     "old": {
+      "k": "fractionlines",
+      "dens": [
+       5,
+       10
+      ],
+      "to": 1,
+      "marks": [
+       "6/10"
+      ]
+     },
+     "new": {
+      "k": "coordgrid",
+      "job": "grid",
+      "x1": 12,
+      "y1": 6,
+      "nums": false,
+      "steps": [
+       [
+        "Cut the line from 0 to 1 into tenths. Count 6: {6/10}.",
+        [
+         "ln",
+         "a0",
+         1,
+         4.5,
+         11,
+         4.5,
+         "k"
+        ],
+        [
+         "ln",
+         "at0",
+         1.0,
+         4.25,
+         1.0,
+         4.75,
+         "k"
+        ],
+        [
+         "ln",
+         "at1",
+         2.0,
+         4.25,
+         2.0,
+         4.75,
+         "k"
+        ],
+        [
+         "ln",
+         "at2",
+         3.0,
+         4.25,
+         3.0,
+         4.75,
+         "k"
+        ],
+        [
+         "ln",
+         "at3",
+         4.0,
+         4.25,
+         4.0,
+         4.75,
+         "k"
+        ],
+        [
+         "ln",
+         "at4",
+         5.0,
+         4.25,
+         5.0,
+         4.75,
+         "k"
+        ],
+        [
+         "ln",
+         "at5",
+         6.0,
+         4.25,
+         6.0,
+         4.75,
+         "k"
+        ],
+        [
+         "ln",
+         "at6",
+         7.0,
+         4.25,
+         7.0,
+         4.75,
+         "k"
+        ],
+        [
+         "ln",
+         "at7",
+         8.0,
+         4.25,
+         8.0,
+         4.75,
+         "k"
+        ],
+        [
+         "ln",
+         "at8",
+         9.0,
+         4.25,
+         9.0,
+         4.75,
+         "k"
+        ],
+        [
+         "ln",
+         "at9",
+         10.0,
+         4.25,
+         10.0,
+         4.75,
+         "k"
+        ],
+        [
+         "ln",
+         "at10",
+         11.0,
+         4.25,
+         11.0,
+         4.75,
+         "k"
+        ],
+        [
+         "tx",
+         "z0",
+         1,
+         5.4,
+         "0",
+         "w",
+         26
+        ],
+        [
+         "tx",
+         "z1",
+         11,
+         5.4,
+         "1",
+         "w",
+         26
+        ],
+        [
+         "pt",
+         "A",
+         7,
+         4.5,
+         "6/10",
+         "y"
+        ]
+       ],
+       [
+        "Cut the same line into |fifths|. 2 tenths make 1 fifth.",
+        [
+         "ln",
+         "b0",
+         1,
+         2,
+         11,
+         2,
+         "k"
+        ],
+        [
+         "ln",
+         "bt0",
+         1.0,
+         1.75,
+         1.0,
+         2.25,
+         "k"
+        ],
+        [
+         "ln",
+         "bt1",
+         3.0,
+         1.75,
+         3.0,
+         2.25,
+         "k"
+        ],
+        [
+         "ln",
+         "bt2",
+         5.0,
+         1.75,
+         5.0,
+         2.25,
+         "k"
+        ],
+        [
+         "ln",
+         "bt3",
+         7.0,
+         1.75,
+         7.0,
+         2.25,
+         "k"
+        ],
+        [
+         "ln",
+         "bt4",
+         9.0,
+         1.75,
+         9.0,
+         2.25,
+         "k"
+        ],
+        [
+         "ln",
+         "bt5",
+         11.0,
+         1.75,
+         11.0,
+         2.25,
+         "k"
+        ]
+       ],
+       [
+        "6/10 and 3/5 are at the same point. It is [3/5]. // Only 1 divides both 3 and 5. // 6/10 is *3/5* in its simplest form.",
+        [
+         "ln",
+         "v",
+         7,
+         4.5,
+         7,
+         2,
+         "o"
+        ],
+        [
+         "pt",
+         "B",
+         7,
+         2,
+         "3/5",
+         "b"
+        ]
+       ]
+      ],
+      "eq": [
+       "6/10 =",
+       "3/5"
+      ]
+     },
+     "why": "turned 6/10 into 0.6; now 3/5"
+    },
+    {
+     "old": {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       5,
+       10
+      ],
+      "line": "6/10"
+     },
+     "new": {
+      "k": "cube",
+      "towers": [
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "1",
+         [
+          [
+           2,
+           "o",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "2",
+         [
+          [
+           2,
+           "o",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "3",
+         [
+          [
+           2,
+           "o",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "4",
+         [
+          [
+           2,
+           "w",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "5",
+         [
+          [
+           2,
+           "w",
+           0,
+           ""
+          ]
+         ]
+        ]
+       ],
+       "max": 3,
+       "sq": 1,
+       "noaxis": 1,
+       "say": [
+        "Cut a whole into 10 parts. {6 parts} are orange.",
+        "Put the parts in |pairs|. Now there are 5 equal pairs.",
+        "3 of the 5 pairs are orange: [3/5]. // 6 ÷ 2 = 3 and 10 ÷ 2 = 5. // 6/10 is *3/5*."
+       ],
+       "eq": [
+        "6/10 =",
+        "3/5"
+       ],
+       "ans": "3/5"
+      }
+     },
+     "why": "turned 6/10 into 0.6; now 3/5"
+    },
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 10,
+      "shaded": 6,
+      "bars": 1
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Top",
+       "Bottom"
+      ],
+      "rows": [
+       "6/10",
+       "divide by",
+       "simplest form"
+      ],
+      "data": [
+       [
+        "6",
+        "10"
+       ],
+       [
+        "?",
+        "?"
+       ],
+       [
+        "?",
+        "?"
+       ]
+      ],
+      "corner": "Fraction",
+      "work": {
+       "do": "table",
+       "head": [
+        "Fraction",
+        "Top",
+        "Bottom"
+       ],
+       "rows": [
+        [
+         "6/10",
+         "6",
+         "10"
+        ],
+        [
+         "divide by",
+         "2@1",
+         "2@1"
+        ],
+        [
+         "simplest form",
+         "3@2",
+         "5@2"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "Look at {6/10}. Find a number that divides 6 and 10.",
+        "|2| divides both. Divide the top and the bottom by 2.",
+        "6 ÷ 2 = 3 and 10 ÷ 2 = 5. It is [3/5]. // Only 1 divides both 3 and 5. // 6/10 is *3/5* in its simplest form."
+       ],
+       "eq": [
+        "6/10 =",
+        "3/5"
+       ]
+      }
+     },
+     "why": "turned 6/10 into 0.6; now 3/5"
+    }
+   ],
+   "pre": "t;, &quot;3/5&quot;]}]\"></div><h5>Teacher words</h5><p>“÷ 2 top and bottom.”</p></details>",
+   "post": "</div>"
+  },
+  {
+   "q": "tools-25dec warm-2",
+   "items": [
+    {
+     "old": {
+      "k": "hundred",
+      "start": 0,
+      "end": 100,
+      "shade": [
+       0,
+       3,
+       6
+      ],
+      "hide": [
+       9
+      ]
+     },
+     "new": {
+      "k": "cube",
+      "towers": [
+       3,
+       6,
+       9,
+       12
+      ],
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "3",
+         [
+          [
+           3,
+           "b",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "6",
+         [
+          [
+           3,
+           "b",
+           0,
+           ""
+          ],
+          [
+           3,
+           "o",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "1st box",
+         [
+          [
+           6,
+           "b",
+           2,
+           ""
+          ],
+          [
+           3,
+           "o",
+           2,
+           ""
+          ]
+         ]
+        ],
+        [
+         "2nd box",
+         [
+          [
+           9,
+           "b",
+           2,
+           ""
+          ],
+          [
+           3,
+           "o",
+           2,
+           ""
+          ]
+         ]
+        ]
+       ],
+       "max": 13,
+       "sq": 1,
+       "noaxis": 1,
+       "say": [
+        "Build the numbers we know: {3} and 6.",
+        "Each tower has |3 more| cubes than the one before.",
+        "6 + 3 = 9 and 9 + 3 = 12. Write [9, 12]. // The rule is add 3 every time. // 3, 6, *9, 12*."
+       ],
+       "eq": [
+        "0, 3, 6,",
+        "9, 12"
+       ]
+      }
+     },
+     "why": "It counted back from 6 to 3. Now it builds 9 and 12."
+    }
+   ],
+   "pre": "ot;hide&quot;: [9]}]\"></div><h5>Teacher words</h5><p>“Same jump every time.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Warm-up 4</div><div class=\"gtools\" data-tools=\"[{&q"
+  }
+ ],
+ "g5-introduction-to-long-division": [
+  {
+   "q": "tools-25dec exit-1",
+   "items": [
+    {
+     "old": {
+      "k": "barbuilder",
+      "story": "6,120 ÷ 17 = 360. Find the missing number. 6,480 ÷ ___ = 360.",
+      "target": {
+       "mode": "partwhole",
+       "whole": 6480,
+       "parts": [
+        6120,
+        360
+       ],
+       "k": "barmodel"
+      }
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Groups",
+       "In each group"
+      ],
+      "rows": [
+       "6,120",
+       "360 more",
+       "6,480"
+      ],
+      "data": [
+       [
+        "17",
+        "360"
+       ],
+       [
+        "1 more",
+        "360"
+       ],
+       [
+        "?",
+        "360"
+       ]
+      ],
+      "corner": "Whole",
+      "work": {
+       "do": "table",
+       "head": [
+        "Whole",
+        "Groups",
+        "In each group"
+       ],
+       "rows": [
+        [
+         "6,120",
+         "17",
+         "360"
+        ],
+        [
+         "360 more",
+         "1 more",
+         "360"
+        ],
+        [
+         "6,480",
+         "18@1",
+         "360"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "We know {6,120} ÷ 17 = 360.",
+        "6,480 − 6,120 = |360|. That is 1 more group of 360.",
+        "17 + 1 = 18 groups. The missing number is [18]. // Each group is still 360. // 6,480 divided by *18* is 360."
+       ],
+       "eq": [
+        "6,480 ÷ ? = 360",
+        "18"
+       ]
+      }
+     },
+     "why": "It worked the given fact 6,120 ÷ 17. Now it finds the missing 18."
+    }
+   ],
+   "pre": "eacher words</h5><p>“Use what you know: one more in each of the 360 groups.”</p></details>",
+   "post": "</div>"
+  }
+ ],
+ "g5-miles-and-kilometres": [
+  {
+   "q": "tools-25dec pre-2",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "1 mile",
+        "value": 1.6
+       },
+       {
+        "label": "1 km",
+        "value": 1
+       }
+      ],
+      "unit": "km"
+     },
+     "new": {
+      "k": "sorter",
+      "items": [
+       "=",
+       "≈"
+      ],
+      "groups": [
+       "exactly equal to",
+       "approximately equal to"
+      ],
+      "answers": [
+       0,
+       1
+      ],
+      "work": {
+       "do": "boxes",
+       "items": [
+        [
+         "word =",
+         0,
+         "= has straight lines. It means exactly the same"
+        ],
+        [
+         "word ≈",
+         1,
+         "≈ has wavy lines. It means about the same"
+        ]
+       ],
+       "boxes": [
+        "exactly equal to",
+        "approximately equal to"
+       ],
+       "ask": "Look at the 2 signs: [= and ≈]. What does each one mean?",
+       "fin": "≈ means [approximately equal to].",
+       "why": "1 mile is a little more than 1.6 km.",
+       "echo": "≈ means <b>approximately equal to</b>.",
+       "eq": [
+        "≈ means:",
+        "about equal"
+       ],
+       "hot": 1
+      }
+     },
+     "why": "It subtracted 1.6 − 1. Now it sorts the 2 signs by meaning."
+    }
+   ],
+   "pre": "5>Teacher words</h5><p>“Wavy lines mean about. ≈ is approximately equal to.”</p></details>",
+   "post": "</div>"
+  }
+ ],
+ "g5-place-value-integers-and-decimals": [
+  {
+   "q": "tools-25dec exit-0",
+   "items": [
+    {
+     "old": {
+      "k": "base10",
+      "a": "3.041",
+      "op": "show",
+      "whole": "cube"
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "The 3 is in the",
+       "Value"
+      ],
+      "rows": [
+       "3.041",
+       "70.36",
+       "0.003"
+      ],
+      "data": [
+       [
+        "ones",
+        "3"
+       ],
+       [
+        "tenths",
+        "0.3"
+       ],
+       [
+        "thousandths",
+        "?"
+       ]
+      ],
+      "corner": "Number",
+      "work": {
+       "do": "table",
+       "head": [
+        "Number",
+        "The 3 is in the",
+        "Value"
+       ],
+       "rows": [
+        [
+         "3.041",
+         "ones",
+         "3"
+        ],
+        [
+         "70.36",
+         "tenths",
+         "0.3"
+        ],
+        [
+         "0.003",
+         "thousandths",
+         "0.003@1"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "In 3.041 the 3 is in the {ones}. Its value is 3.",
+        "In 70.36 the 3 is in the |tenths|. Its value is 0.3.",
+        "In 0.003 the 3 is in the thousandths. Its value is [0.003]. // The place tells the value of the digit. // Same digit, *different values*."
+       ],
+       "eq": [
+        "Value of the 3:",
+        "3, 0.3, 0.003"
+       ]
+      }
+     },
+     "why": "It only read 3.041. Now it gives the value of the 3 in all 3 numbers."
+    }
+   ],
+   "pre": "ot;: [3.041]}]\"></div><h5>Teacher words</h5><p>“The column gives the value.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Exit 2</div><div class=\"gtools\" data-tools=\"[{&quot"
+  }
+ ],
+ "g5-multiply-fractions-by-integers": [
+  {
+   "q": "tools-25dec wedo-3",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 2,
+      "shaded": 7,
+      "bars": 4
+     },
+     "new": {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 4,
+      "each": 3.5,
+      "total": "?",
+      "answer": 14
+     },
+     "why": "It worked 4 − 3 1/2. Now it works 4 × 3 1/2 = 14."
+    },
+    {
+     "old": {
+      "k": "mixedfrac",
+      "whole": 3,
+      "num": 1,
+      "den": 2
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "1 week",
+       "4 weeks"
+      ],
+      "rows": [
+       "whole cans",
+       "half cans",
+       "in all"
+      ],
+      "data": [
+       [
+        "3",
+        "12"
+       ],
+       [
+        "1/2",
+        "2"
+       ],
+       [
+        "3 1/2",
+        "?"
+       ]
+      ],
+      "corner": "Cans",
+      "work": {
+       "do": "table",
+       "head": [
+        "Cans",
+        "1 week",
+        "4 weeks"
+       ],
+       "rows": [
+        [
+         "whole cans",
+         "3",
+         "12"
+        ],
+        [
+         "half cans",
+         "1/2",
+         "2"
+        ],
+        [
+         "in all",
+         "3 1/2",
+         "14@1"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "Multiply the {whole cans}: 3 × 4 = 12.",
+        "Then multiply the half: 1/2 × 4 = |2|.",
+        "12 + 2 = [14]. The dog eats 14 cans in 4 weeks. // We multiply both parts by 4, then add. // The dog eats *14* cans."
+       ],
+       "eq": [
+        "4 weeks:",
+        "14 cans"
+       ]
+      }
+     },
+     "why": "It worked 4 − 3 1/2. Now it multiplies each part by 4."
+    }
+   ],
+   "pre": "an class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span>.”</p></details>",
+   "post": ""
+  }
+ ],
+ "g5-multi-step-problems": [
+  {
+   "q": "tools-25dec exit-1",
+   "items": [
+    {
+     "old": {
+      "k": "fractionlines",
+      "dens": [
+       4,
+       5
+      ],
+      "to": 2
+     },
+     "new": {
+      "k": "numberline",
+      "from": 0,
+      "to": 1,
+      "den": 20,
+      "labels": "ends",
+      "jumps": [
+       [
+        "4/20",
+        "15/20",
+        "+ 11/20"
+       ]
+      ]
+     },
+     "why": "It worked 1/5 + 4/5. Now it finds 15/20 − 4/20."
+    },
+    {
+     "old": {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       4,
+       5
+      ]
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Cup",
+       "In 20ths"
+      ],
+      "rows": [
+       "water",
+       "milk",
+       "how much more"
+      ],
+      "data": [
+       [
+        "3/4",
+        "15/20"
+       ],
+       [
+        "1/5",
+        "4/20"
+       ],
+       [
+        "",
+        "?"
+       ]
+      ],
+      "corner": "Drink",
+      "work": {
+       "do": "table",
+       "head": [
+        "Drink",
+        "Cup",
+        "In 20ths"
+       ],
+       "rows": [
+        [
+         "water",
+         "3/4",
+         "15/20"
+        ],
+        [
+         "milk",
+         "1/5",
+         "4/20"
+        ],
+        [
+         "how much more",
+         "",
+         "11/20@1"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "Use the same parts: 20ths. Water: 3/4 = {15/20}.",
+        "Milk: 1/5 = |4/20|.",
+        "15/20 − 4/20 = [11/20]. Noor drinks 11/20 cup more water. // Same size parts, so we subtract the top numbers. // *11/20* cup more water."
+       ],
+       "eq": [
+        "More water:",
+        "11/20 cup"
+       ]
+      }
+     },
+     "why": "It worked 1/5 + 4/5. Now it subtracts in 20ths."
+    }
+   ],
+   "pre": "ot;to&quot;: 2}]\"></div><h5>Teacher words</h5><p>“How much more: take away.”</p></details>",
+   "post": "</div>"
+  },
+  {
+   "q": "tools-25dec wedo-0",
+   "items": [
+    {
+     "old": {
+      "k": "fractionlines",
+      "dens": [
+       4,
+       5
+      ],
+      "to": 2
+     },
+     "new": {
+      "k": "barchart",
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "Milk",
+         [
+          [
+           4,
+           "b",
+           0,
+           "4"
+          ]
+         ]
+        ],
+        [
+         "Water",
+         [
+          [
+           15,
+           "o",
+           1,
+           "15"
+          ]
+         ]
+        ],
+        [
+         "In all",
+         [
+          [
+           4,
+           "b",
+           2,
+           "4"
+          ],
+          [
+           15,
+           "o",
+           2,
+           "15"
+          ]
+         ]
+        ]
+       ],
+       "max": 20,
+       "sq": 1,
+       "noaxis": 1,
+       "say": [
+        "Cut the cup into 20 equal parts. Milk: 1/5 = {4/20}.",
+        "Water: 3/4 = |15/20|.",
+        "Put them together: 4 + 15 = 19. It is [19/20 cup]. // 20 works for fifths and for fourths. // *19/20* cup in all."
+       ],
+       "eq": [
+        "In all:",
+        "19/20 cup"
+       ]
+      },
+      "cats": [
+       "Milk",
+       "Water",
+       "In all"
+      ],
+      "vals": [
+       4,
+       15,
+       19
+      ],
+      "max": 20,
+      "step": 1
+     },
+     "why": "It worked 5 parts of 3 = 15. Now it adds 4/20 and 15/20."
+    },
+    {
+     "old": {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       4,
+       5
+      ]
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Cup",
+       "In 20ths"
+      ],
+      "rows": [
+       "milk",
+       "water",
+       "in all"
+      ],
+      "data": [
+       [
+        "1/5",
+        "4/20"
+       ],
+       [
+        "3/4",
+        "15/20"
+       ],
+       [
+        "",
+        "?"
+       ]
+      ],
+      "corner": "Drink",
+      "work": {
+       "do": "table",
+       "head": [
+        "Drink",
+        "Cup",
+        "In 20ths"
+       ],
+       "rows": [
+        [
+         "milk",
+         "1/5",
+         "4/20"
+        ],
+        [
+         "water",
+         "3/4",
+         "15/20"
+        ],
+        [
+         "in all",
+         "",
+         "19/20@1"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "Use the same parts: 20ths. Milk: 1/5 = {4/20}.",
+        "Water: 3/4 = |15/20|.",
+        "4/20 + 15/20 = [19/20]. Noor drinks 19/20 cup in all. // Same size parts, so we add the top numbers. // *19/20* cup in all."
+       ],
+       "eq": [
+        "In all:",
+        "19/20 cup"
+       ]
+      }
+     },
+     "why": "It worked 5 parts of 3 = 15. Now it adds in 20ths."
+    }
+   ],
+   "pre": "r words</h5><p>“The parts must be the same size before we add or take away.”</p></details>",
+   "post": ""
+  }
+ ],
+ "g5-ratio-and-fractions": [
+  {
+   "q": "tools-25dec ido-1",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 3,
+      "shaded": 1
+     },
+     "new": {
+      "k": "sorter",
+      "items": [
+       "green",
+       "blue"
+      ],
+      "groups": [
+       "1/3 of the bar",
+       "2/3 of the bar"
+      ],
+      "answers": [
+       1,
+       0
+      ],
+      "work": {
+       "do": "boxes",
+       "items": [
+        [
+         "word green",
+         1,
+         "Green is 2 of the 3 parts"
+        ],
+        [
+         "word blue",
+         0,
+         "Blue is 1 of the 3 parts"
+        ]
+       ],
+       "boxes": [
+        "1/3 of the bar",
+        "2/3 of the bar"
+       ],
+       "ask": "Count all the parts: 1 blue and 2 green make [3 parts] altogether.",
+       "fin": "Blue is not 1/2. Blue is [1/3] of the bar.",
+       "why": "The bottom number counts all the parts.",
+       "echo": "Blue is <b>1/3</b> of the bar.",
+       "eq": [
+        "Blue:",
+        "1/3"
+       ],
+       "hot": 0
+      }
+     },
+     "why": "It worked 1/2 of 2. Now it shows blue is 1 of 3 parts."
+    },
+    {
+     "old": {
+      "k": "fractioncircles",
+      "den": 3,
+      "shaded": 1
+     },
+     "new": {
+      "k": "cube",
+      "towers": [
+       1,
+       2,
+       3
+      ],
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "blue",
+         [
+          [
+           1,
+           "b",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "green",
+         [
+          [
+           2,
+           "g",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "the whole",
+         [
+          [
+           1,
+           "b",
+           1,
+           ""
+          ],
+          [
+           2,
+           "g",
+           1,
+           ""
+          ]
+         ]
+        ]
+       ],
+       "max": 4,
+       "sq": 1,
+       "noaxis": 1,
+       "say": [
+        "Blue is {1 part}. Green is 2 parts.",
+        "Put them together: 1 + 2 = |3 parts| altogether.",
+        "Blue is 1 of the 3 parts: [1/3]. It is not 1/2. // The bottom number counts all the parts. // Blue is *1/3* of the bar."
+       ],
+       "eq": [
+        "Blue:",
+        "1/3"
+       ]
+      }
+     },
+     "why": "It worked 1/2 of 2. Now it counts all 3 parts."
+    },
+    {
+     "old": {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       3
+      ],
+      "shade": {
+       "3": 1
+      }
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Parts",
+       "Fraction"
+      ],
+      "rows": [
+       "blue",
+       "green",
+       "the whole"
+      ],
+      "data": [
+       [
+        "1",
+        "?"
+       ],
+       [
+        "2",
+        "2/3"
+       ],
+       [
+        "3",
+        "3/3"
+       ]
+      ],
+      "corner": "Color",
+      "work": {
+       "do": "table",
+       "head": [
+        "Color",
+        "Parts",
+        "Fraction"
+       ],
+       "rows": [
+        [
+         "blue",
+         "1",
+         "1/3@1"
+        ],
+        [
+         "green",
+         "2",
+         "2/3"
+        ],
+        [
+         "the whole",
+         "3",
+         "3/3"
+        ]
+       ],
+       "hl": [
+        2,
+        1,
+        0
+       ],
+       "say": [
+        "Count all the parts: 1 + 2 = {3}.",
+        "Green is 2 of the 3 parts: |2/3|.",
+        "Blue is 1 of the 3 parts: [1/3]. Is it 1/2? No. // 1 : 2 compares blue with green, not with the whole. // Blue is *1/3* of the bar."
+       ],
+       "eq": [
+        "Blue:",
+        "1/3"
+       ]
+      }
+     },
+     "why": "It worked 1/2 of 2. Now it finds the fraction of the whole."
+    }
+   ],
+   "pre": "quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 1}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we test 1 : 2 and one half.</p><h4>Teaching point</h4"
+  },
+  {
+   "q": "tools-25dec wedo-2",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 3,
+      "shaded": 1
+     },
+     "new": {
+      "k": "cube",
+      "towers": [
+       3,
+       2
+      ],
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "1 : 2",
+         [
+          [
+           1,
+           "b",
+           0,
+           ""
+          ],
+          [
+           2,
+           "g",
+           0,
+           ""
+          ]
+         ]
+        ],
+        [
+         "1/2",
+         [
+          [
+           1,
+           "b",
+           1,
+           ""
+          ],
+          [
+           1,
+           "g",
+           1,
+           ""
+          ]
+         ]
+        ]
+       ],
+       "max": 4,
+       "sq": 1,
+       "noaxis": 1,
+       "say": [
+        "1 : 2 is 1 blue and 2 green. That is {3 parts}.",
+        "1/2 is 1 blue out of |2 parts|.",
+        "3 parts is not 2 parts. Laith is not right: [False]. // In 1 : 2, the first part is 1/3. // *1 : 2* is not the same as *1/2*."
+       ],
+       "eq": [
+        "The same?",
+        "False"
+       ],
+       "ans": "False"
+      }
+     },
+     "why": "It compared 2 and 1/2. Now it shows 3 parts and 2 parts."
+    },
+    {
+     "old": {
+      "k": "fractioncircles",
+      "den": 3,
+      "shaded": 1
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Parts in all",
+       "First part"
+      ],
+      "rows": [
+       "1/2",
+       "1 : 2"
+      ],
+      "data": [
+       [
+        "2",
+        "1/2"
+       ],
+       [
+        "3",
+        "?"
+       ]
+      ],
+      "corner": "We write",
+      "work": {
+       "do": "table",
+       "head": [
+        "We write",
+        "Parts in all",
+        "First part"
+       ],
+       "rows": [
+        [
+         "1/2",
+         "2",
+         "1/2"
+        ],
+        [
+         "1 : 2",
+         "3",
+         "1/3@1"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        1
+       ],
+       "say": [
+        "{1/2} means 1 part out of 2 parts.",
+        "1 : 2 means 1 part and 2 parts. 1 + 2 = |3 parts|.",
+        "The first part is [1/3], not 1/2. It is [False]. // A ratio compares 2 parts. A fraction compares with the whole. // The first part is *1/3*."
+       ],
+       "eq": [
+        "The same?",
+        "False"
+       ]
+      }
+     },
+     "why": "It compared 2 and 1/2. Now it works 1 : 2."
+    },
+    {
+     "old": {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       3
+      ],
+      "shade": {
+       "3": 1
+      }
+     },
+     "new": {
+      "k": "sorter",
+      "items": [
+       "1/2",
+       "1 : 2"
+      ],
+      "groups": [
+       "2 parts in all",
+       "3 parts in all"
+      ],
+      "answers": [
+       0,
+       1
+      ],
+      "work": {
+       "do": "boxes",
+       "items": [
+        [
+         "word 1/2",
+         0,
+         "1 part out of 2"
+        ],
+        [
+         "word 1 : 2",
+         1,
+         "1 part and 2 more parts: 1 + 2 = 3"
+        ]
+       ],
+       "boxes": [
+        "2 parts in all",
+        "3 parts in all"
+       ],
+       "ask": "Count [all the parts] in each one.",
+       "fin": "They do not have the same parts: [False].",
+       "why": "In 1 : 2, the first part is 1/3.",
+       "echo": "1 : 2 has <b>3 parts</b>.",
+       "eq": [
+        "The same?",
+        "False"
+       ],
+       "hot": 1,
+       "ans": "False"
+      }
+     },
+     "why": "It compared 2 and 1/2. Now it sorts by parts in all."
+    }
+   ],
+   "pre": "quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 1}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check Laith.</p><h4>Teaching point</h4><p>1 : 2 ha"
+  }
+ ],
+ "g5-short-division": [
+  {
+   "q": "tools-25dec exit-1",
+   "items": [
+    {
+     "old": {
+      "k": "base10",
+      "a": 349,
+      "op": "show"
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Guests with no seat",
+       "Tables"
+      ],
+      "rows": [
+       "344",
+       "352"
+      ],
+      "data": [
+       [
+        "5",
+        "43"
+       ],
+       [
+        "0",
+        "?"
+       ]
+      ],
+      "corner": "Seats",
+      "work": {
+       "do": "table",
+       "head": [
+        "Seats",
+        "Guests with no seat",
+        "Tables"
+       ],
+       "rows": [
+        [
+         "344",
+         "5",
+         "43"
+        ],
+        [
+         "352",
+         "0",
+         "44@1"
+        ]
+       ],
+       "hl": [
+        0,
+        0,
+        1
+       ],
+       "say": [
+        "{43 tables} have 43 × 8 = 344 seats.",
+        "349 − 344 = |5|. 5 guests have no seat.",
+        "They need 1 more table: 43 + 1 = [44]. // Every guest needs a seat, so we round up. // We need *44* tables."
+       ],
+       "eq": [
+        "Tables:",
+        "44"
+       ]
+      }
+     },
+     "why": "It only read the number 349. Now it finds the 44th table."
+    }
+   ],
+   "pre": "<h5>Teacher words</h5><p>“Share one place at a time. Exchange what is left.”</p></details>",
+   "post": "</div>"
+  }
+ ],
+ "g5-solve-multi-step-problems": [
+  {
+   "q": "tools-25dec youdo-5",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 7,
+      "each": 3,
+      "total": "?",
+      "unit": "QR",
+      "answer": 21,
+      "label": "Step 1: pens"
+     },
+     "new": {
+      "k": "barchart",
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "The cost",
+         [
+          [
+           21,
+           "o",
+           0,
+           "21"
+          ],
+          [
+           6,
+           "g",
+           1,
+           "6"
+          ]
+         ]
+        ],
+        [
+         "Jassim has",
+         [
+          [
+           20,
+           "b",
+           2,
+           "20"
+          ]
+         ]
+        ]
+       ],
+       "max": 30,
+       "sq": 0,
+       "noaxis": 1,
+       "say": [
+        "7 pens cost 7 × 3 = {QR 21}.",
+        "6 pencils cost QR 6 more. 21 + 6 = |QR 27|.",
+        "Jassim has only QR 20. 20 is less than 27: [No]. // The cost is more than he has. // QR 20 is *not enough*."
+       ],
+       "eq": [
+        "Enough money?",
+        "No"
+       ],
+       "ans": "No",
+       "step": 5
+      },
+      "cats": [
+       "The cost",
+       "Jassim has"
+      ],
+      "vals": [
+       27,
+       20
+      ],
+      "max": 30,
+      "step": 5
+     },
+     "why": "It worked 21 − 1. Now it compares QR 27 with QR 20."
+    }
+   ],
+   "pre": "}]\"></div><h5>Teacher words</h5><p>“Find the cost. Then compare with QR 20.”</p></details>",
+   "post": ""
+  }
+ ],
+ "k-1-more-and-1-less": [
+  {
+   "q": "tools-25dec youdo-8",
+   "items": [
+    {
+     "old": {
+      "k": "numberline",
+      "from": 13,
+      "to": 17,
+      "labels": "all",
+      "marks": [
+       15
+      ]
+     },
+     "new": {
+      "k": "numberline",
+      "from": 13,
+      "to": 17,
+      "labels": "all",
+      "jumps": [
+       [
+        15,
+        16,
+        "+ 1"
+       ]
+      ]
+     },
+     "why": "It compared 1 and 15. Now it finds 16."
+    }
+   ],
+   "pre": "v><h5>Teacher words</h5><p>“15 is 1 less. So Yousef's number is 1 more: 16.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
+  }
+ ],
+ "g5-subtract-mixed-numbers": [
+  {
+   "q": "tools-25dec exit-0",
+   "items": [
+    {
+     "old": {
+      "k": "numberline",
+      "from": 2,
+      "to": 5,
+      "den": 20,
+      "marks": [
+       "2 15/20",
+       "4 8/20"
+      ]
+     },
+     "new": {
+      "k": "numberline",
+      "from": 2,
+      "to": 5,
+      "den": 20,
+      "labels": "ends",
+      "jumps": [
+       [
+        "2 15/20",
+        "3",
+        "+ 5/20"
+       ],
+       [
+        "3",
+        "4 8/20",
+        "+ 1 8/20"
+       ]
+      ]
+     },
+     "why": "It only compared the numbers. Now it finds the difference, 1 13/20."
+    }
+   ],
+   "pre": "5><p>“Not enough parts? Break a whole into parts. The value stays the same.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Exit 2</div><div class=\"gtools\" data-tools=\"[{&quot"
+  },
+  {
+   "q": "tools-25dec youdo-5",
+   "items": [
+    {
+     "old": {
+      "k": "numberline",
+      "from": 2,
+      "to": 5,
+      "den": 8,
+      "marks": [
+       "2 4/8",
+       "4 1/8"
+      ]
+     },
+     "new": {
+      "k": "numberline",
+      "from": 2,
+      "to": 5,
+      "den": 8,
+      "labels": "ends",
+      "jumps": [
+       [
+        "2 4/8",
+        "3",
+        "+ 4/8"
+       ],
+       [
+        "3",
+        "4 1/8",
+        "+ 1 1/8"
+       ]
+      ]
+     },
+     "why": "It only compared the numbers. Now it finds the difference, 1 5/8."
+    }
+   ],
+   "pre": "5><p>“Not enough parts? Break a whole into parts. The value stays the same.”</p></details>",
+   "post": ""
+  }
+ ],
+ "k-add-and-subtract-within-5-written-vertically-column-form": [
+  {
+   "q": "tools-25dec youdo-6",
+   "items": [
+    {
+     "old": {
+      "k": "tenframe",
+      "count": 2
+     },
+     "new": {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 5,
+      "parts": [
+       2,
+       "?"
+      ],
+      "answer": 3
+     },
+     "why": "It showed what comes after 1. Now it finds the missing part."
+    }
+   ],
+   "pre": "ords</h5><p>“2 and how many more make 5? Count on: 3, 4, 5. That is 3 more.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
+  }
+ ],
+ "pk-double-to-8-find-a-double": [
+  {
+   "q": "tools-25dec exit-0",
+   "items": [
+    {
+     "old": {
+      "k": "matchline",
+      "a": 4,
+      "b": 4,
+      "kind_a": "finger",
+      "kind_b": "finger"
+     },
+     "new": {
+      "k": "matchline",
+      "a": 3,
+      "b": 3,
+      "kind_a": "finger",
+      "kind_b": "finger"
+     },
+     "why": "It showed 4 and 4. The card is 3 and 3."
+    }
+   ],
+   "pre": ": [4, 4]}]\"></div><h5>Teacher words</h5><p>“Same on both sides is a double.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   }
  ]

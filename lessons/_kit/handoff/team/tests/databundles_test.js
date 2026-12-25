@@ -27,7 +27,7 @@ const PORT = process.argv[2];
     const paths = [];
     for (const s of slugs) {
       for (const k of ['parts', 'exit', 'warmup-core', 'warmup-support', 'homework-core', 'homework-support']) paths.push(`lessons/papers/${s}/${k}.json`);
-      paths.push(`lessons/guide3/${s}.json`, `lessons/player/res/${s}.json`, `lessons/player/paper_matches/${s}.json`);
+      paths.push(`lessons/guide3/${s}.json`, `lessons/player/res/${s}.json`, `lessons/player/paper_matches/${s}.json`, `lessons/steps-write/${s}.json`);
     }
     const got = await p.evaluate(async ps => { const o = {}; for (const x of ps) { const r = await fetch('../../' + x); o[x] = r.ok ? await r.json() : r.status; } return o; }, paths);
     for (const x of paths) { const f = path.join(ROOT, x); const want = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : 404;

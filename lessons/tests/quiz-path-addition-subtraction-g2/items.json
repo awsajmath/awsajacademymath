@@ -389,7 +389,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Number bonds; add and subtract 10s and 100s"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -763,7 +764,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add across a 10; subtract from a 10"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1117,7 +1119,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Subtract across a 10; make 100; add"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1475,7 +1478,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add across a 10 or 100; add up to four numbers"
     },
     "w05": {
      "name": "Week 5 quiz",
@@ -1842,7 +1846,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Subtract 2-digit numbers"
     },
     "w06": {
      "name": "Week 6 quiz",
@@ -2203,7 +2208,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Subtract across a 10 or 100"
     },
     "w07": {
      "name": "Week 7 quiz",
@@ -2594,7 +2600,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Check with the inverse; choose a method"
     }
    }
   }

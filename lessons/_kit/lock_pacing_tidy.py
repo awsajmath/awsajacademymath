@@ -3,6 +3,7 @@ three pacings; PK is not touched. Safe to run again (a second run changes nothin
 
     python3 lessons/_kit/lock_pacing_tidy.py            # patches index.html, handoff/scripts/pacing.json (+ schedule.json),
                                                         # intervention_units.json (both copies), handoff/team/tests/unit_map.json
+    python3 lessons/_kit/lock_pacing_tidy.py --units    # only step 3 (use this one after 13 Dec; add --dry to look first)
     python3 lessons/_kit/lock_pacing_tidy.py --dry      # prints what it would do, writes nothing
     python3 lessons/_kit/lock_pacing_tidy.py --dry --json out.json --base REV [--mid REV]
                                                         # the report data: before = REV's pacing, after = now; --mid = the
@@ -52,14 +53,16 @@ D1_DOM = 'OA'
 UNIT = {
     'K': {
         'K.CC.1': ['Verbal counting patterns'],
+        'K.NBT.1': ['Break apart into tens and ones'],   # these titles were "Partition ..." before the US words (25 Dec)
         'K.G.1': ['Count sides on 2D shapes', 'Count vertices on 2D shapes'],
     },
     'G1': {
+        'G1.NBT.1': ['Break apart numbers to 100'],
         'G1.OA.1': ['Add by counting on within 10', 'Subtraction - counting back'],
         'G1.MD.2': ['Measure length using objects'],
     },
     'G2': {
-        'G2.NBT.1': ['Count in 2s, 5s and 10s'],
+        'G2.NBT.1': ['Count in 2s, 5s and 10s', 'Break apart numbers to 100', 'Break apart numbers to 1,000'],
         'G2.NBT.2': ['Subtract two 2-digit numbers (across a 10)'],
         'G2.OA.1': ['Make equal groups', 'Add equal groups', 'Make arrays'],
         'G2.MD.3': ['Count money - dirhams'],
@@ -110,6 +113,8 @@ UNIT = {
 FOLD = [
     ('G1', 'Compose and recompose shapes', 'G1.G.3', 'G1.G.1'),
     ('G1', 'Shape patterns with turns', 'G1.G.3', 'G1.G.1'),
+    ('G3', 'Multiply by 10', 'G3.OA.2', 'G3.OA.1'),                                    # taught with the tables (Tim, 25 Dec)
+    ('G3', 'Related facts - multiplication and division', 'G3.OA.2', 'G3.OA.1'),
     ('G5', 'The mean', 'G5.MD.3', 'G5.MD.2'),
     ('G5', 'Line graphs', 'G5.MD.3', 'G5.G.1'),
 ]
@@ -477,13 +482,13 @@ def main():
     text = open(SITE, encoding='utf-8').read()
     m, D = L.load_site(text); C = L.Ctx(text, D)
     snap = json.dumps(D, sort_keys=True); log, moves, notes = [], [], []
-    apply_d1(D['PACING'], D.get('DOMAIN_TESTS'), log)
-    tidy(D['PACING'], moves, notes)
+    units = '--units' in sys.argv                         # only step 3: the calendar has changed since 13 Dec, so 1 and 2 no longer fit
+    if not units: apply_d1(D['PACING'], D.get('DOMAIN_TESTS'), log); tidy(D['PACING'], moves, notes)
     touched = patch_units_tab(D['CURRICULUM'], D['PACING'], log)
     ch = json.dumps(D, sort_keys=True) != snap
 
     Pj = json.load(open(PJ, encoding='utf-8')); snap2 = json.dumps(Pj, sort_keys=True)
-    apply_d1(Pj, None, []); tidy(Pj, [], [])
+    if not units: apply_d1(Pj, None, []); tidy(Pj, [], [])
     pj = json.dumps(Pj, sort_keys=True) != snap2
 
     ius = []
