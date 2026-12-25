@@ -3634,8 +3634,10 @@
   if (APLUS && PLAYER_DIR && !window.AwsajAplus) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'aplus.js'; document.body.appendChild(sc); }
   // the full-screen link (fullscreen-link.js, Tim 5 Dec): the exact page, slide and view in a new tab
   if (PLAYER_DIR && !window.AwsajFullLink) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'fullscreen-link.js'; document.body.appendChild(sc); }
+  // the Catch-up lesson (catchup.js, Tim 25 Dec): the strand page opens a lesson at #slides&catch=<strand>; before short.js
+  if (PLAYER_DIR && !window.AwsajCatch && /[#&]catch=[a-z-]+/.test(location.hash)) { const sc = document.createElement('script'); sc.async = false; sc.src = PLAYER_DIR + 'catchup.js'; document.body.appendChild(sc); }
   // the Short lesson (short.js, Tim 12 Dec): a review part and a 9-slide teaching part, the Lesson menu's "Short lesson"
-  if (PLAYER_DIR && !window.AwsajShort) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'short.js'; document.body.appendChild(sc); }
+  if (PLAYER_DIR && !window.AwsajShort) { const sc = document.createElement('script'); if (/[#&]catch=[a-z-]+/.test(location.hash)) sc.async = false; sc.src = PLAYER_DIR + 'short.js'; document.body.appendChild(sc); }
   // the station timer (stationtimer.js, Tim 5 Dec): the same rotation timer as the Stations page, a chip in the top bar
   if (PLAYER_DIR && !window.AwsajStationTimer) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'stationtimer.js'; document.body.appendChild(sc); }
   // a Feedback button on every panel that has none (panelfb.js, Tim 14 Dec: feedback everywhere)

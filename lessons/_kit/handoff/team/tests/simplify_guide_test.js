@@ -78,7 +78,7 @@ async function run(b, base, ap) {
   // goes on to the per-lesson path and the mock below
   await ctx.route(/\/lessons\/bundles\/pk-compare-mass\.z/, r => editBundle(r, j => { delete j.guide3; }));
   await ctx.route(/\/lessons\/guide3\/pk-compare-mass\.json/, r => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(HAND) }));
-  const pg = await ctx.newPage(); pg.errs = [];
+  const pg = await ctx.newPage(); await pg.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); pg.errs = [];
   pg.on('pageerror', e => pg.errs.push(String(e))); pg.on('console', m => { if (m.type() === 'error' && !/favicon|Failed to load resource/.test(m.text())) pg.errs.push(m.text()); });
   try {
     await pg.goto(`${base}/lessons/pk-compare-mass/index.html`);
@@ -210,7 +210,7 @@ async function run(b, base, ap) {
 // first slide where it appears (the lesson box on the title slide), not again in This problem on that slide or on the Learn slide
 async function introOnce(b, base) {
   for (const slug of ['g3-find-the-rule-in-an-input-output-table', 'k-count-in-5s']) {
-    const ctx = await b.newContext({ viewport: { width: 1440, height: 900 } }); const pg = await ctx.newPage(); await pg.route(/workers\.dev/, r => r.abort());
+    const ctx = await b.newContext({ viewport: { width: 1440, height: 900 } }); const pg = await ctx.newPage(); await pg.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); await pg.route(/workers\.dev/, r => r.abort());
     try {
       await pg.goto(`${base}/lessons/${slug}/index.html?layout=aplus&bar=simple#slides`); await pg.waitForTimeout(4000);
       const count = () => pg.evaluate(() => { const si = (window.LESSON.studentIntro || '').trim().slice(0, 40), g = document.querySelector('#guide');
