@@ -15318,10 +15318,18 @@
 "event": "Unit pre-assessment \u00b7 Place Value"
 },
 {
-"slug": "g3-thousands",
-"name": "Thousands",
+"slug": "g4-numbers-to-10000",
+"name": "Numbers to 10,000",
 "ccss": [
-"4.NBT.A.1"
+"4.NBT.A.2"
+],
+"review": false
+},
+{
+"slug": "g4-numbers-to-100000",
+"name": "Numbers to 100,000",
+"ccss": [
+"4.NBT.A.2"
 ],
 "review": false
 }
@@ -15418,26 +15426,27 @@
 ],
 "essential": [
 {
-"slug": "g4-numbers-to-10000",
-"name": "Numbers to 10,000",
-"ccss": [
-"4.NBT.A.2"
-],
-"review": false
-},
-{
-"slug": "g4-numbers-to-100000",
-"name": "Numbers to 100,000",
-"ccss": [
-"4.NBT.A.2"
-],
-"review": false
-},
-{
 "slug": "g4-numbers-to-1000000",
 "name": "Numbers to 1,000,000",
 "ccss": [
 "4.NBT.A.2"
+],
+"review": false
+},
+{
+"slug": "g4-partition-numbers-to-1000000",
+"name": "Break apart numbers to 1,000,000",
+"ccss": [
+"4.NBT.A.2"
+],
+"review": false
+},
+{
+"slug": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
+"name": "Place value: 10 times and one tenth of a digit's value",
+"ccss": [
+"4.NBT.A.1",
+"5.NBT.A.1"
 ],
 "review": false
 }
@@ -15524,27 +15533,26 @@
 ],
 "essential": [
 {
-"slug": "g4-powers-of-10",
-"name": "Powers of 10",
-"ccss": [
-"4.NBT.A.1",
-"5.NBT.A.2"
-],
-"review": false
-},
-{
-"slug": "g4-10-100-1000-10000-100000-more-or-less",
-"name": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
-"ccss": [
-"4.NBT.A.1"
-],
-"review": false
-},
-{
-"slug": "g4-partition-numbers-to-1000000",
-"name": "Break apart numbers to 1,000,000",
+"slug": "g4-compare-and-order-numbers-to-1000000",
+"name": "Compare and order numbers to 1,000,000",
 "ccss": [
 "4.NBT.A.2"
+],
+"review": false
+},
+{
+"slug": "g4-round-to-the-nearest-10-100-or-1000",
+"name": "Round to the nearest 10, 100 or 1,000",
+"ccss": [
+"4.NBT.A.3"
+],
+"review": false
+},
+{
+"slug": "g4-round-within-1000000",
+"name": "Round within 1,000,000",
+"ccss": [
+"4.NBT.A.3"
 ],
 "review": false
 }
@@ -15622,18 +15630,19 @@
 ],
 "essential": [
 {
-"slug": "g4-number-line-to-1000000",
-"name": "Number line to 1,000,000",
-"ccss": [
-"4.NBT.A.2"
-],
-"review": false
+"event": "Unit post-assessment \u00b7 Place Value"
 },
 {
-"slug": "g4-compare-and-order-numbers-to-100000",
-"name": "Compare and order numbers to 100,000",
+"event": "Strand placement assessment \u00b7 Addition and Subtraction"
+},
+{
+"event": "Unit pre-assessment \u00b7 Addition and Subtraction"
+},
+{
+"slug": "g4-add-whole-numbers-with-more-than-four-digits",
+"name": "Add whole numbers with more than four digits",
 "ccss": [
-"4.NBT.A.2"
+"4.NBT.B.4"
 ],
 "review": false
 }
@@ -15686,21 +15695,24 @@
 ],
 "essential": [
 {
-"slug": "g4-compare-and-order-numbers-to-1000000",
-"name": "Compare and order numbers to 1,000,000",
+"slug": "g4-subtract-whole-numbers-with-more-than-four-digits",
+"name": "Subtract whole numbers with more than four digits",
 "ccss": [
-"4.NBT.A.2"
+"4.NBT.B.4"
 ],
 "review": false
 },
 {
-"slug": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
-"name": "Place value: 10 times and one tenth of a digit's value",
+"slug": "g4-multi-step-addition-and-subtraction-problems",
+"name": "Multi-step addition and subtraction problems",
 "ccss": [
-"4.NBT.A.1",
-"5.NBT.A.1"
+"4.NBT.B.4",
+"4.OA.A.3"
 ],
 "review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Addition and Subtraction"
 }
 ]
 },
@@ -15783,18 +15795,11 @@
 ],
 "essential": [
 {
-"slug": "g4-round-to-the-nearest-10-100-or-1000",
-"name": "Round to the nearest 10, 100 or 1,000",
+"slug": "g4-multiply-by-10-100-and-1000",
+"name": "Multiply by 10, 100 and 1,000",
 "ccss": [
-"4.NBT.A.3"
-],
-"review": false
-},
-{
-"slug": "g4-round-within-1000000",
-"name": "Round within 1,000,000",
-"ccss": [
-"4.NBT.A.3"
+"4.NBT.A.1",
+"5.NBT.A.2"
 ],
 "review": false
 },
@@ -15807,6 +15812,12 @@
 "4.NBT.B.6"
 ],
 "review": false
+},
+{
+"event": "Strand placement assessment \u00b7 Multiplication and Division"
+},
+{
+"event": "Unit pre-assessment \u00b7 Multiplication and Division B"
 }
 ]
 },
@@ -15882,21 +15893,26 @@
 ],
 "essential": [
 {
-"event": "Unit post-assessment \u00b7 Place Value"
-},
-{
-"slug": "g4-mental-strategies",
-"name": "Mental strategies",
+"slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+"name": "Multiply a 2-digit number by a 1-digit number",
 "ccss": [
-"4.NBT.B.4"
+"4.NBT.B.5"
 ],
 "review": false
 },
 {
-"slug": "g4-add-whole-numbers-with-more-than-four-digits",
-"name": "Add whole numbers with more than four digits",
+"slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+"name": "Multiply a 3-digit number by a 1-digit number",
 "ccss": [
-"4.NBT.B.4"
+"4.NBT.B.5"
+],
+"review": false
+},
+{
+"slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+"name": "Multiply up to a 4-digit number by a 1-digit number",
+"ccss": [
+"4.NBT.B.5"
 ],
 "review": false
 }
@@ -15973,16 +15989,18 @@
 ],
 "essential": [
 {
-"event": "Strand placement assessment \u00b7 Multiplication and Division"
-},
-{
-"event": "Unit pre-assessment \u00b7 Multiplication and Division B"
-},
-{
-"slug": "g4-divide-with-an-area-model",
-"name": "Divide with an area model",
+"slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+"name": "Multiply a 2-digit number by a 2-digit number (area model)",
 "ccss": [
-"4.NBT.B.6"
+"4.NBT.B.5"
+],
+"review": false
+},
+{
+"slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+"name": "Multiply a 2-digit number by a 2-digit number",
+"ccss": [
+"4.NBT.B.5"
 ],
 "review": false
 }
@@ -16061,14 +16079,6 @@
 ],
 "essential": [
 {
-"slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
-"name": "Multiply a 2-digit number by a 1-digit number",
-"ccss": [
-"4.NBT.B.5"
-],
-"review": false
-},
-{
 "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
 "name": "Divide a 2-digit number by a 1-digit number - with remainders",
 "ccss": [
@@ -16078,7 +16088,20 @@
 "review": false
 },
 {
-"event": "Unit post-assessment \u00b7 Multiplication and Division B"
+"slug": "g4-divide-with-an-area-model",
+"name": "Divide with an area model",
+"ccss": [
+"4.NBT.B.6"
+],
+"review": false
+},
+{
+"slug": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+"name": "Divide a 3-digit number by a 1-digit number",
+"ccss": [
+"4.NBT.B.6"
+],
+"review": false
 }
 ]
 },
@@ -16151,20 +16174,15 @@
 ],
 "essential": [
 {
-"slug": "g4-find-fractions-equivalent-to-a-unit-fraction",
-"name": "Find fractions equivalent to a unit fraction",
+"slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
+"name": "Divide a 4-digit number by a 1-digit number",
 "ccss": [
-"4.NF.A.1"
+"4.NBT.B.6"
 ],
 "review": false
 },
 {
-"slug": "g4-find-fractions-equivalent-to-a-non-unit-fraction",
-"name": "Find fractions equivalent to a non-unit fraction",
-"ccss": [
-"4.NF.A.1"
-],
-"review": false
+"event": "Unit post-assessment \u00b7 Multiplication and Division B"
 },
 {
 "event": "Domain exam \u00b7 Number & Operations in Base Ten"
@@ -16235,8 +16253,16 @@
 "event": "Unit pre-assessment \u00b7 Fractions A"
 },
 {
-"slug": "g4-recognise-equivalent-fractions",
-"name": "Recognize equivalent fractions",
+"slug": "g4-find-fractions-equivalent-to-a-unit-fraction",
+"name": "Find fractions equivalent to a unit fraction",
+"ccss": [
+"4.NF.A.1"
+],
+"review": false
+},
+{
+"slug": "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+"name": "Find fractions equivalent to a non-unit fraction",
 "ccss": [
 "4.NF.A.1"
 ],
@@ -16309,8 +16335,24 @@
 ],
 "essential": [
 {
+"slug": "g4-recognise-equivalent-fractions",
+"name": "Recognize equivalent fractions",
+"ccss": [
+"4.NF.A.1"
+],
+"review": false
+},
+{
 "slug": "g4-convert-improper-fractions-to-mixed-numbers",
 "name": "Convert improper fractions to mixed numbers",
+"ccss": [
+"4.NF.B.3"
+],
+"review": false
+},
+{
+"slug": "g4-convert-mixed-numbers-to-improper-fractions",
+"name": "Convert mixed numbers to improper fractions",
 "ccss": [
 "4.NF.B.3"
 ],
@@ -16391,16 +16433,16 @@
 ],
 "essential": [
 {
-"slug": "g4-convert-mixed-numbers-to-improper-fractions",
-"name": "Convert mixed numbers to improper fractions",
+"slug": "g4-compare-fractions-less-than-1",
+"name": "Compare fractions less than 1",
 "ccss": [
-"4.NF.B.3"
+"4.NF.A.2"
 ],
 "review": false
 },
 {
-"slug": "g4-compare-fractions-less-than-1",
-"name": "Compare fractions less than 1",
+"slug": "g4-order-fractions-less-than-1",
+"name": "Order fractions less than 1",
 "ccss": [
 "4.NF.A.2"
 ],
@@ -16489,18 +16531,26 @@
 ],
 "essential": [
 {
-"slug": "g4-order-fractions-less-than-1",
-"name": "Order fractions less than 1",
-"ccss": [
-"4.NF.A.2"
-],
-"review": false
-},
-{
 "slug": "g4-add-and-subtract-fractions-with-the-same-denominator",
 "name": "Add and subtract fractions with the same denominator",
 "ccss": [
 "4.NF.B.3"
+],
+"review": false
+},
+{
+"slug": "g4-add-fractions-within-1",
+"name": "Add fractions within 1",
+"ccss": [
+"4.NF.B.3"
+],
+"review": false
+},
+{
+"slug": "g3-subtract-two-fractions",
+"name": "Subtract two fractions",
+"ccss": [
+"4.NF.B.3.A"
 ],
 "review": false
 }
@@ -16571,18 +16621,18 @@
 ],
 "essential": [
 {
-"slug": "g4-add-fractions-within-1",
-"name": "Add fractions within 1",
+"slug": "g4-add-two-mixed-numbers",
+"name": "Add two mixed numbers",
 "ccss": [
 "4.NF.B.3"
 ],
 "review": false
 },
 {
-"slug": "g3-subtract-two-fractions",
-"name": "Subtract two fractions",
+"slug": "g4-subtract-two-mixed-numbers",
+"name": "Subtract two mixed numbers",
 "ccss": [
-"4.NF.B.3.A"
+"4.NF.B.3"
 ],
 "review": false
 }
@@ -16653,6 +16703,14 @@
 {
 "slug": "g4-multiply-a-unit-fraction-by-an-integer",
 "name": "Multiply a unit fraction by an integer",
+"ccss": [
+"4.NF.B.4"
+],
+"review": false
+},
+{
+"slug": "g4-multiply-a-non-unit-fraction-by-an-integer",
+"name": "Multiply a non-unit fraction by an integer",
 "ccss": [
 "4.NF.B.4"
 ],
@@ -17060,18 +17118,13 @@
 "event": "Unit post-assessment \u00b7 Decimals (tenths and hundredths)"
 },
 {
-"slug": "g4-classify-angles",
-"name": "Classify angles",
-"ccss": [
-"4.G.A.1"
-],
-"review": false
-},
-{
 "event": "Domain exam \u00b7 Number & Operations: Fractions"
 },
 {
 "event": "Strand placement assessment \u00b7 Geometry"
+},
+{
+"event": "Unit pre-assessment \u00b7 Shape"
 }
 ]
 },
@@ -17153,11 +17206,33 @@
 ],
 "essential": [
 {
-"event": "Unit pre-assessment \u00b7 Shape"
-},
-{
 "slug": "g4-points-lines-line-segments-and-rays",
 "name": "Points, lines, line segments and rays",
+"ccss": [
+"4.G.A.1"
+],
+"review": false
+},
+{
+"slug": "g3-understand-angles-as-turns",
+"name": "Understand angles as turns",
+"ccss": [
+"4.MD.C.5"
+],
+"review": false
+},
+{
+"slug": "g3-identify-angles",
+"name": "Identify angles",
+"ccss": [
+"3.G.A.1",
+"4.MD.C.5"
+],
+"review": false
+},
+{
+"slug": "g4-classify-angles",
+"name": "Classify angles",
 "ccss": [
 "4.G.A.1"
 ],
@@ -17252,6 +17327,22 @@
 ],
 "essential": [
 {
+"slug": "g4-understand-and-use-degrees",
+"name": "Understand and use degrees",
+"ccss": [
+"4.MD.C.6"
+],
+"review": false
+},
+{
+"slug": "g4-measure-angles-up-to-180",
+"name": "Measure angles up to 180\u00b0",
+"ccss": [
+"4.MD.C.6"
+],
+"review": false
+},
+{
 "slug": "g4-draw-lines-and-angles-accurately",
 "name": "Draw lines and angles accurately",
 "ccss": [
@@ -17266,23 +17357,6 @@
 "ccss": [
 "2.G.A.1",
 "4.G.A.1"
-],
-"review": false
-},
-{
-"slug": "g4-regular-and-irregular-polygons",
-"name": "Regular and irregular polygons",
-"ccss": [
-"4.G.A.2",
-"5.G.B.3"
-],
-"review": false
-},
-{
-"slug": "g4-sort-shapes-by-lines-and-angles",
-"name": "Sort shapes by lines and angles",
-"ccss": [
-"4.G.A.2"
 ],
 "review": false
 }
@@ -17386,11 +17460,10 @@
 "event": "Strand placement assessment \u00b7 Geometry"
 },
 {
-"slug": "g4-lengths-and-angles-in-shapes",
-"name": "Lengths and angles in shapes",
+"slug": "g4-sort-shapes-by-lines-and-angles",
+"name": "Sort shapes by lines and angles",
 "ccss": [
-"4.G.A.2",
-"4.MD.C.7"
+"4.G.A.2"
 ],
 "review": false
 },
@@ -17466,31 +17539,6 @@
 "ccss": [
 "4.MD.A.2",
 "4.NF.C.6"
-],
-"review": false
-},
-{
-"slug": "g3-understand-angles-as-turns",
-"name": "Understand angles as turns",
-"ccss": [
-"4.MD.C.5"
-],
-"review": false
-},
-{
-"slug": "g3-identify-angles",
-"name": "Identify angles",
-"ccss": [
-"3.G.A.1",
-"4.MD.C.5"
-],
-"review": false
-},
-{
-"slug": "g4-understand-and-use-degrees",
-"name": "Understand and use degrees",
-"ccss": [
-"4.MD.C.6"
 ],
 "review": false
 }
@@ -17887,12 +17935,6 @@
 "event": "Unit post-assessment \u00b7 Converting Units"
 },
 {
-"event": "Strand placement assessment \u00b7 Statistics and Data"
-},
-{
-"event": "Unit pre-assessment \u00b7 Statistics"
-},
-{
 "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
 "name": "Angles are additive: find an unknown angle in a decomposed angle",
 "ccss": [
@@ -17968,14 +18010,6 @@
 "name": "Multiples",
 "ccss": [
 "4.OA.B.4"
-],
-"review": false
-},
-{
-"slug": "g4-read-and-interpret-timetables",
-"name": "Read and interpret schedules",
-"ccss": [
-"4.MD.A.2"
 ],
 "review": false
 },
@@ -18242,14 +18276,6 @@
 }
 ],
 "essential": [
-{
-"slug": "g4-read-and-interpret-tables",
-"name": "Read and interpret tables",
-"ccss": [
-"4.OA.A.3"
-],
-"review": false
-},
 {
 "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
 "name": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
@@ -18631,7 +18657,7 @@
 "ccss": [
 "4.NBT.B.4"
 ],
-"review": false
+"review": true
 }
 ]
 },

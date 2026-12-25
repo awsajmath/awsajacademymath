@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (2192)
+## Rephrased (2203)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -423,6 +423,9 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-addition-and-subtraction | priority-pre 5 | Complete the fact family. | Complete the fact family. 1,700 + 1,400 = (a) ___ 3,100 − 1,400 = (b) ___ Type the answers in order, with a ; between them. | 3,100; 1,700 |
 | g4-addition-and-subtraction | priority-post 5 | Complete the fact family. | Complete the fact family. 1,600 + 1,400 = (a) ___ 3,000 − 1,400 = (b) ___ Type the answers in order, with a ; between them. | 3,000; 1,600 |
 | g4-addition-and-subtraction | priority-post 6 | A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left. | A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left. Pages read = (a) ___ Pages left = (b) ___ Type the answers in order, with a ; between them. | 82; 41 |
+| g4-addition-and-subtraction | essential-pre 6 | A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left. | A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left. Pages read = (a) ___ Pages left = (b) ___ Type the answers in order, with a ; between them. | 82; 41 |
+| g4-addition-and-subtraction | essential-post 5 | Two numbers have a difference of 1,200 and a total of 6,484. Find the two numbers. | Two numbers have a difference of 1,200 and a total of 6,484. Find the two numbers. (a) ___ and (b) ___ Type the answers in order, with a ; between them. | 2,642; 3,842 |
+| g4-addition-and-subtraction | essential-post 6 | Two numbers have a total of 3,500. One number is 900. Find the difference between the numbers. | Two numbers have a total of 3,500. One number is 900. Find the difference between the numbers. Other number = (a) ___ Difference = (b) ___ Type the answers in order, with a ; between them. | 2,600; 1,700 |
 | g4-converting-units | standard-pre 3 | Write the length of the pencil. | Write the length of the pencil. (a) ___ cm = (b) ___ mm Type the answers in order, with a ; between them. | 6; 60 |
 | g4-converting-units | standard-pre 6 | A train leaves at 10:48. It arrives at 12:05. Find how long the trip is. | A train leaves at 10:48. It arrives at 12:05. Find how long the trip is. The trip is (a) ___ h (b) ___ min. Type the answers in order, with a ; between them. | 1; 17 |
 | g4-converting-units | priority-pre 3 | Write the length of the pencil. | Write the length of the pencil. (a) ___ cm = (b) ___ mm Type the answers in order, with a ; between them. | 6; 60 |
@@ -450,8 +453,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-decimals-tenths-and-hundredths | essential-post 8 | Complete. | Complete. 4/5 = (a) ___ /100 = (b) ___ (a decimal) Type the answers in order, with a ; between them. | 80; 0.8 |
 | g4-fractions-a | standard-post 5 | Complete the sum. | Complete the sum. 1 2/5 = ___ /5 + 2/5 | 5 |
 | g4-fractions-a | priority-post 6 | Complete the sum. | Complete the sum. 1 2/5 = ___ /5 + 2/5 | 5 |
-| g4-fractions-a | essential-pre 1 | Complete. Show the × arrows. | Complete. Show the × arrows. Top arrow: × (a) ___ Bottom arrow: × (b) ___ 1/4 = (c) ___ /12 Type the answers in order, with a ; between them. | 3; 3; 3 |
-| g4-fractions-a | essential-post 6 | Complete the sum. | Complete the sum. 1 2/5 = ___ /5 + 2/5 | 5 |
+| g4-fractions-a | essential-post 5 | Complete the sum. | Complete the sum. 1 2/5 = ___ /5 + 2/5 | 5 |
 | g4-fractions-b | standard-pre 2 | Use the bar. Complete. | Use the bar. Complete. 2/7 × 3 = (a) ___ / Type the answers in order, with a ; between them. | 6/7 |
 | g4-fractions-b | standard-pre 3 | Multiply 1 1/9 × 4. Break apart first. | Multiply 1 1/9 × 4. Break apart first. 1 1/9 × 4 = ___ Type the mixed number, like 2 1/3. | 4 4/9 |
 | g4-fractions-b | standard-pre 7 | Use the bar model. Complete. | Use the bar model. Complete. 1/3 of 12 = (a) ___ 1/3 × 12 = (b) ___ Type the answers in order, with a ; between them. | 4; 4 |
@@ -459,6 +461,10 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-fractions-b | standard-post 3 | Multiply 1 1/6 × 4. Break apart first. | Multiply 1 1/6 × 4. Break apart first. 1 1/6 × 4 = ___ Type the mixed number, like 2 1/3. | 4 4/6 |
 | g4-fractions-b | standard-post 4 | Find 3/4 of 24. | Find 3/4 of 24. 1/4 of 24 = (a) ___ 3/4 of 24 = (b) ___ Type the answers in order, with a ; between them. | 6; 18 |
 | g4-fractions-b | standard-post 7 | Use the bar model. Complete. | Use the bar model. Complete. 1/5 of 30 = (a) ___ 1/5 × 30 = (b) ___ Type the answers in order, with a ; between them. | 6; 6 |
+| g4-fractions-b | essential-pre 3 | Use the bar. Complete. | Use the bar. Complete. 2/7 × 3 = (a) ___ / Type the answers in order, with a ; between them. | 6/7 |
+| g4-fractions-b | essential-pre 4 | Multiply. | Multiply. 2/9 × 4 = (a) ___ / Type the answers in order, with a ; between them. | 8/9 |
+| g4-fractions-b | essential-post 3 | Multiply. Write a mixed number. | Multiply. Write a mixed number. 4/5 × 3 = (a) ___ = (b) ___ For (a), type a fraction. For (b), type a mixed number. Type the answers in order, with a ; between them. | 12/5; 2 2/5 |
+| g4-fractions-b | essential-post 4 | Jump 3 times. Each jump is 3/5. Write a mixed number. | Jump 3 times. Each jump is 3/5. Write a mixed number. 3/5 × 3 = (a) ___ = (b) ___ For (a), type a fraction. For (b), type a mixed number. Type the answers in order, with a ; between them. | 9/5; 1 4/5 |
 | g4-multiplication-and-division-a | standard-pre 3 | Look at the array. Complete. | Look at the array. Complete. (a) ___ × (b) ___ = 15, so (c) ___ and (d) ___ are factors of 15. Type the answers in order, with a ; between them. | 3; 5; 3; 5 |
 | g4-multiplication-and-division-a | standard-pre 4 | Is 14 a prime number? | Is 14 a prime number? Write the factors of 14. Factors, smallest first: (a) ___ (b) ___ (c) ___ (d) ___ Prime, Yes or No? (e) ___ Type the answers in order, with a ; between them. | 1; 2; 7; 14; No |
 | g4-multiplication-and-division-a | standard-pre 6 | 40 = 5 × 8. Write two sentences. | 40 = 5 × 8. Write two sentences. 40 is (a) ___ times as many as 8. 40 is (b) ___ times as many as 5. Type the answers in order, with a ; between them. | 5; 8 |
@@ -485,6 +491,8 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-multiplication-and-division-b | standard-post 6 | Work out 9,306 ÷ 3. What goes in the tens place? | Work out 9,306 ÷ 3. What goes in the tens place? In the tens place I write (a) ___ 9,306 ÷ 3 = (b) ___ Type the answers in order, with a ; between them. | 0; 3,102 |
 | g4-multiplication-and-division-b | standard-post 7 | Ring groups of 4. Then complete. | Ring groups of 4. Then complete. 27 ÷ 4 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 6; 3 |
 | g4-multiplication-and-division-b | standard-post 8 | 24 ÷ 6. Split the array in half, then into 3 rows. | 24 ÷ 6. Split the array in half, then into 3 rows. 24 ÷ 2 = (a) ___ (b) ___ ÷ 3 = (c) ___ 24 ÷ 6 = (d) ___ Type the answers in order, with a ; between them. | 12; 12; 4; 4 |
+| g4-multiplication-and-division-b | essential-post 3 | Use the area model: 31 × 12. | Use the area model: 31 × 12. 31 × 12 = (a) ___ + (b) ___ + (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them. | 300; 10; 60; 2; 372 |
+| g4-multiplication-and-division-b | essential-post 5 | Work out 9,306 ÷ 3. What goes in the tens place? | Work out 9,306 ÷ 3. What goes in the tens place? In the tens place I write (a) ___ 9,306 ÷ 3 = (b) ___ Type the answers in order, with a ; between them. | 0; 3,102 |
 | g4-operations-and-algebra | standard-pre 7 | Start at 9. Add 6 each time. | Start at 9. Add 6 each time. Type the 4 answers in order, with a ; between them. | 15; 21; 27; 33 |
 | g4-operations-and-algebra | standard-pre 8 | 22 eggs. A box holds 6. How many full boxes? | 22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___. Answer: (b) ___ full boxes. Type r for the remainder. Type the answers in order, with a ; between them. | 3 r 4; 3 |
 | g4-operations-and-algebra | standard-pre 9 | 17 children. A tent sleeps 3. How many tents are needed? | 17 children. A tent sleeps 3. How many tents are needed? 17 ÷ 3 = (a) ___. Answer: (b) ___ tents. Type r for the remainder. Type the answers in order, with a ; between them. | 5 r 2; 6 |
@@ -533,21 +541,19 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-place-value | priority-post 5 | Order from smallest to greatest: 70,500 · 5,520 · 75,000 | Order from smallest to greatest: 70,500 · 5,520 · 75,000 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 5,520; 70,500; 75,000 |
 | g4-place-value | priority-post 8 | Find 70 × 60. | Find 70 × 60. 7 × 6 = (a) ___ 7 tens × 6 tens = (b) ___ hundreds 70 × 60 = (c) ___ Type the answers in order, with a ; between them. | 42; 42; 4,200 |
 | g4-place-value | essential-pre 1 | Complete. | Complete. 2,382 + 1,000 = (a) ___ 2,382 + 10 = (b) ___ Type the answers in order, with a ; between them. | 3,382; 2,392 |
-| g4-place-value | essential-pre 2 | Complete. | Complete. 1,000 less than 40,417 is (a) ___ . (b) ___ is 10 less than 40,417. Type the answers in order, with a ; between them. | 39,417; 40,407 |
+| g4-place-value | essential-pre 2 | Complete. | Complete. 70,300 = (a) ___ + (b) ___ Type the answers in order, with a ; between them. | 70,000; 300 |
+| g4-place-value | essential-pre 5 | Order from smallest to greatest: 80,500 · 5,530 · 85,000 | Order from smallest to greatest: 80,500 · 5,530 · 85,000 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 5,530; 80,500; 85,000 |
 | g4-place-value | essential-pre 8 | Find 3 × 20. | Find 3 × 20. 3 × 2 tens = (a) ___ tens 3 × 20 = (b) ___ Type the answers in order, with a ; between them. | 6; 60 |
 | g4-place-value | essential-post 1 | Complete. | Complete. 3,382 + 1,000 = (a) ___ 3,382 + 10 = (b) ___ Type the answers in order, with a ; between them. | 4,382; 3,392 |
-| g4-place-value | essential-post 2 | Complete. | Complete. 1,000 less than 30,417 is (a) ___ . (b) ___ is 10 less than 30,417. Type the answers in order, with a ; between them. | 29,417; 30,407 |
+| g4-place-value | essential-post 5 | Order from smallest to greatest: 70,500 · 5,520 · 75,000 | Order from smallest to greatest: 70,500 · 5,520 · 75,000 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 5,520; 70,500; 75,000 |
 | g4-place-value | essential-post 8 | Find 70 × 60. | Find 70 × 60. 7 × 6 = (a) ___ 7 tens × 6 tens = (b) ___ hundreds 70 × 60 = (c) ___ Type the answers in order, with a ; between them. | 42; 42; 4,200 |
 | g4-position-and-direction | standard-pre 3 | Draw the line of symmetry. | Draw the line of symmetry. How many do you draw? Type the number. | 1 |
 | g4-shape | standard-pre 5 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 42; 7 |
 | g4-shape | standard-post 5 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 22; 6 |
 | g4-shape | priority-pre 6 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 42; 7 |
 | g4-shape | priority-post 6 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 22; 6 |
-| g4-shape | essential-pre 6 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 42; 7 |
-| g4-shape | essential-post 6 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 22; 6 |
 | g4-statistics | standard-pre 1 | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them. | 2; 16 |
 | g4-statistics | priority-pre 1 | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them. | 2; 16 |
-| g4-statistics | essential-pre 3 | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them. | 2; 16 |
 | g5-area-perimeter-and-volume | standard-pre 4 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³. Type the answers in order, with a ; between them. | 3; 2; 5; 30 |
 | g5-area-perimeter-and-volume | standard-post 4 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³. Type the answers in order, with a ; between them. | 10; 4; 2; 80 |
 | g5-area-perimeter-and-volume | priority-pre 4 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³. Type the answers in order, with a ; between them. | 3; 2; 5; 30 |
@@ -1120,44 +1126,49 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g3-standard | standard-w22 1 | Each square is 1 cm. Find the perimeter. | Each square is 1 cm. Find the perimeter. (a) ___ + (b) ___ + (c) ___ + (d) ___ = (e) ___ cm Type the answers in order, with a ; between them. | 6; 2; 6; 2; 16 |
 | quiz-g3-standard | standard-w26 3 | Write the time. | Write the time. (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them. | 5; 7 |
 | quiz-g3-standard | standard-w28 3 | Write the time. | Write the time. (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them. | 4; 7 |
-| quiz-g4-essential | essential-w01 1 | Count back in 1,000s. | Count back in 1,000s. Type the 3 answers in order, with a ; between them. | 7,000; 6,000; 5,000 |
-| quiz-g4-essential | essential-w03 3 | Break apart 438,390. | Break apart 438,390. 438,390 = (a) ___ + (b) ___ + (c) ___ + (d) ___ + (e) ___ Type the answers in order, with a ; between them. | 400,000; 30,000; 8,000; 300; 90 |
-| quiz-g4-essential | essential-w03 5 | Each jar holds 1,000 beads. How many beads? | Each jar holds 1,000 beads. How many beads? (a) ___ beads (b) ___ thousand Type the answers in order, with a ; between them. | 6,000; 6 |
-| quiz-g4-essential | essential-w04 4 | Count in 1,000s. Complete the number track. | Count in 1,000s. Complete the number track. Type the 2 answers in order, with a ; between them. | 4,000; 5,000 |
-| quiz-g4-essential | essential-w06 3 | Find 80 ÷ 4. | Find 80 ÷ 4. 8 ÷ 4 = (a) ___ 8 tens ÷ 4 = (b) ___ tens 80 ÷ 4 = (c) ___ Type the answers in order, with a ; between them. | 2; 2; 20 |
-| quiz-g4-essential | essential-w06 4 | Write the number at the arrow. | Write the number at the arrow. Each interval is worth (a) ___ . The arrow points to (b) ___ . Type the answers in order, with a ; between them. | 10,000; 70,000 |
-| quiz-g4-essential | essential-w07 1 | Find the answers. Jump 100. | Find the answers. Jump 100. 2,150 + 100 = (a) ___ 2,150 − 100 = (b) ___ Type the answers in order, with a ; between them. | 2,250; 2,050 |
-| quiz-g4-essential | essential-w07 3 | Find 60 × 4. | Find 60 × 4. 6 × 4 = (a) ___ 6 tens × 4 = (b) ___ tens 60 × 4 = (c) ___ Type the answers in order, with a ; between them. | 24; 24; 240 |
-| quiz-g4-essential | essential-w07 4 | Complete the part-whole model. | Complete the part-whole model. 674,000 = 500,000 + ___ + 4,000 | 170,000 |
-| quiz-g4-essential | essential-w08 2 | Round 362,815 to the nearest hundred thousand and ten thousand. | Round 362,815 to the nearest hundred thousand and ten thousand. Nearest 100,000: (a) ___ Nearest 10,000: (b) ___ Type the answers in order, with a ; between them. | 400,000; 360,000 |
-| quiz-g4-essential | essential-w09 2 | Count the jumps of 3. Complete. | Count the jumps of 3. Complete. 20 ÷ 3 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 6; 2 |
-| quiz-g4-essential | essential-w10 4 | Find 80 ÷ 4. | Find 80 ÷ 4. 8 ÷ 4 = (a) ___ 8 tens ÷ 4 = (b) ___ tens 80 ÷ 4 = (c) ___ Type the answers in order, with a ; between them. | 2; 2; 20 |
-| quiz-g4-essential | essential-w13 5 | Find 26 ÷ 4. | Find 26 ÷ 4. 26 ÷ 4 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 6; 2 |
+| quiz-g4-essential | essential-w02 2 | Break apart 438,390. | Break apart 438,390. 438,390 = (a) ___ + (b) ___ + (c) ___ + (d) ___ + (e) ___ Type the answers in order, with a ; between them. | 400,000 + 30,000 + 8,000 + 300 + 90 |
+| quiz-g4-essential | essential-w03 4 | Complete the part-whole model. | Complete the part-whole model. 674,000 = 500,000 + ___ + 4,000 | 170,000 |
+| quiz-g4-essential | essential-w06 1 | Complete. | Complete. 8 × 10 = (a) ___ 8 × 100 = (b) ___ 8 × 1,000 = (c) ___ Type the answers in order, with a ; between them. | 80; 800; 8,000 |
+| quiz-g4-essential | essential-w06 2 | Find 80 ÷ 4. | Find 80 ÷ 4. 8 ÷ 4 = (a) ___ 8 tens ÷ 4 = (b) ___ tens 80 ÷ 4 = (c) ___ Type the answers in order, with a ; between them. | 2; 2; 20 |
+| quiz-g4-essential | essential-w06 4 | Complete. | Complete. 52,318 = 50,000 + (a) ___ + 300 + (b) ___ + 8 Type the answers in order, with a ; between them. | 2,000 and 10 |
+| quiz-g4-essential | essential-w07 4 | Complete. | Complete. 57 × 10 = (a) ___ 57 × 100 = (b) ___ 57 × 1,000 = (c) ___ Type the answers in order, with a ; between them. | 570; 5,700; 57,000 |
+| quiz-g4-essential | essential-w07 5 | Round 362,815 to the nearest hundred thousand and ten thousand. | Round 362,815 to the nearest hundred thousand and ten thousand. Nearest 100,000: (a) ___ Nearest 10,000: (b) ___ Type the answers in order, with a ; between them. | 400,000; 360,000 |
+| quiz-g4-essential | essential-w08 2 | Use the facts. | Use the facts. 8 × 7 = (a) ___ 8 × 70 = (b) ___ 23 × 3 = (c) ___ 23 × 30 = (d) ___ Type the answers in order, with a ; between them. | 56; 560; 69; 690 |
+| quiz-g4-essential | essential-w09 1 | Count the jumps of 3. Complete. | Count the jumps of 3. Complete. 20 ÷ 3 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 6; 2 |
+| quiz-g4-essential | essential-w09 5 | A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left. | A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left. Pages read = (a) ___ Pages left = (b) ___ Type the answers in order, with a ; between them. | 82; 41 |
+| quiz-g4-essential | essential-w10 1 | Work out 4,628 ÷ 2, one place at a time. | Work out 4,628 ÷ 2, one place at a time. 4 thousands ÷ 2 = (a) ___ thousands 6 hundreds ÷ 2 = (b) ___ hundreds 2 tens ÷ 2 = (c) ___ ten 8 ones ÷ 2 = (d) ___ ones 4,628 ÷ 2 = (e) ___ Type the answers in order, with a ; between them. | 2; 3; 1; 4; 2,314 |
+| quiz-g4-essential | essential-w10 3 | Complete. | Complete. 5 × 10 = (a) ___ 5 × 100 = (b) ___ 5 × 1,000 = (c) ___ Type the answers in order, with a ; between them. | 50; 500; 5,000 |
+| quiz-g4-essential | essential-w11 3 | Work out 4,628 ÷ 2, one place at a time. | Work out 4,628 ÷ 2, one place at a time. 4 thousands ÷ 2 = (a) ___ thousands 6 hundreds ÷ 2 = (b) ___ hundreds 2 tens ÷ 2 = (c) ___ ten 8 ones ÷ 2 = (d) ___ ones 4,628 ÷ 2 = (e) ___ Type the answers in order, with a ; between them. | 2; 3; 1; 4; 2,314 |
+| quiz-g4-essential | essential-w12 4 | Work out 4,628 ÷ 2, one place at a time. | Work out 4,628 ÷ 2, one place at a time. 4 thousands ÷ 2 = (a) ___ thousands 6 hundreds ÷ 2 = (b) ___ hundreds 2 tens ÷ 2 = (c) ___ ten 8 ones ÷ 2 = (d) ___ ones 4,628 ÷ 2 = (e) ___ Type the answers in order, with a ; between them. | 2; 3; 1; 4; 2,314 |
+| quiz-g4-essential | essential-w13 5 | Find 636 ÷ 6. Break apart. | Find 636 ÷ 6. Break apart. 600 ÷ 6 = (a) ___ 36 ÷ 6 = (b) ___ 636 ÷ 6 = (c) ___ Type the answers in order, with a ; between them. | 100; 6; 106 |
+| quiz-g4-essential | essential-w14 4 | Work out 4,628 ÷ 2, one place at a time. | Work out 4,628 ÷ 2, one place at a time. 4 thousands ÷ 2 = (a) ___ thousands 6 hundreds ÷ 2 = (b) ___ hundreds 2 tens ÷ 2 = (c) ___ ten 8 ones ÷ 2 = (d) ___ ones 4,628 ÷ 2 = (e) ___ Type the answers in order, with a ; between them. | 2; 3; 1; 4; 2,314 |
+| quiz-g4-essential | essential-w15 1 | Find the missing mixed number. | Find the missing mixed number. 1 2/5 + ___ = 4 4/5. Type it like this: 5 1/2. | 3 2/5 |
 | quiz-g4-essential | essential-w16 1 | Complete. | Complete. 1/9 + 1/9 + 1/9 + 1/9 = ___ × 1/9 | 4 |
+| quiz-g4-essential | essential-w16 2 | Multiply. Write a mixed number. | Multiply. Write a mixed number. 3 × 5/8 = (a) ___ = (b) ___ For (a), type a fraction. For (b), type a mixed number. Type the answers in order, with a ; between them. | 15/8; 1 7/8 |
 | quiz-g4-essential | essential-w18 1 | What fraction is shaded? | What fraction is shaded? (a) ___ / Type the answers in order, with a ; between them. | 23/100 |
-| quiz-g4-essential | essential-w18 3 | Complete. | Complete. 1/9 + 1/9 + 1/9 + 1/9 = ___ × 1/9 | 4 |
 | quiz-g4-essential | essential-w19 1 | Write the shaded part as a fraction and as a decimal. | Write the shaded part as a fraction and as a decimal. fraction = (a) ___ decimal = (b) ___ Type the fraction like this: 3/4. Type the answers in order, with a ; between them. | 5/10; 0.5 |
 | quiz-g4-essential | essential-w19 3 | Break apart 57/100 into tenths and hundredths. | Break apart 57/100 into tenths and hundredths. 57/100 = (a) ___ /10 + (b) ___ /100 Type the answers in order, with a ; between them. | 5; 7 |
 | quiz-g4-essential | essential-w20 2 | Write >, < or =. | Write >, < or =. 0.63 (a) ___ 0.7 and 0.4 (b) ___ 0.40 and 0.5 (c) ___ 0.29 Type the answers in order, with a ; between them. | <; =; > |
 | quiz-g4-essential | essential-w20 4 | Complete. | Complete. 1/9 + 1/9 + 1/9 + 1/9 = ___ × 1/9 | 4 |
-| quiz-g4-essential | essential-w21 2 | Complete. | Complete. 9/20 = (a) ___ /100 = (b) ___ (a decimal) Type the answers in order, with a ; between them. | 45; 0.45 |
-| quiz-g4-essential | essential-w22 3 | Break apart 57/100 into tenths and hundredths. | Break apart 57/100 into tenths and hundredths. 57/100 = (a) ___ /10 + (b) ___ /100 Type the answers in order, with a ; between them. | 5; 7 |
-| quiz-g4-essential | essential-w23 3 | Complete the 2 rules for a regular polygon. | Complete the 2 rules for a regular polygon. All the sides are (a) ___ . All the angles are (b) ___ . Type the answers in order, with a ; between them. | equal; equal |
+| quiz-g4-essential | essential-w22 5 | Complete. | Complete. 9/20 = (a) ___ /100 = (b) ___ (a decimal) Type the answers in order, with a ; between them. | 45; 0.45 |
+| quiz-g4-essential | essential-w22 6 | Break apart 57/100 into tenths and hundredths. | Break apart 57/100 into tenths and hundredths. 57/100 = (a) ___ /10 + (b) ___ /100 Type the answers in order, with a ; between them. | 5; 7 |
 | quiz-g4-essential | essential-w23 6 | Write as a decimal. | Write as a decimal. 52/100 = (a) ___ 7/10 = (b) ___ Type the answers in order, with a ; between them. | 0.52; 0.7 |
-| quiz-g4-essential | essential-w24 3 | Write 0.5 as a fraction in 2 ways. | Write 0.5 as a fraction in 2 ways. 0.5 = (a) ___ /10 = (b) ___ /2 Type the answers in order, with a ; between them. | 5; 1 |
+| quiz-g4-essential | essential-w25 1 | Check this rectangle. Write the numbers. | Check this rectangle. Write the numbers. Pairs of parallel sides: (a) ___ Right angles: (b) ___ Type the answers in order, with a ; between them. | 2; 4 |
+| quiz-g4-essential | essential-w26 3 | Circle acute, right or obtuse for each angle. | Is each angle acute, right or obtuse? A is (a) ___, B is (b) ___, C is (c) ___. Type the answers in order, with a ; between them. | acute; right; obtuse |
+| quiz-g4-essential | essential-w28 2 | Write 4,750 g in kg and g. | Write 4,750 g in kg and g. 4,750 g = (a) ___ kg (b) ___ g Type the answers in order, with a ; between them. | 4; 750 |
 | quiz-g4-essential | essential-w29 1 | Find the area of the rectangle. | Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them. | 5; 2; 10; 10 |
-| quiz-g4-essential | essential-w29 6 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 4; 4 |
-| quiz-g4-essential | essential-w30 5 | Circle acute, right or obtuse for each angle. | Is each angle acute, right or obtuse? A is (a) ___, B is (b) ___, C is (c) ___. Type the answers in order, with a ; between them. | acute; right; obtuse |
+| quiz-g4-essential | essential-w29 2 | Convert. | Convert. 47 m = ___ mm | 47,000 |
+| quiz-g4-essential | essential-w30 2 | Convert 6 weeks to days. | Convert 6 weeks to days. 6 weeks = ___ days | 42 |
 | quiz-g4-essential | essential-w33 1 | Is 7 a factor of 56? Explain. | Is 7 a factor of 56? Yes or No? (a) ___ Explain. (b) ___ × (c) ___ = 56 Type the answers in order, with a ; between them. | Yes; 7; 8 |
+| quiz-g4-essential | essential-w33 4 | Convert. | Convert. 3 m = ___ mm | 3,000 |
 | quiz-g4-essential | essential-w34 1 | Find 31 × 99. Use 31 × 100 first. | Find 31 × 99. Use 31 × 100 first. 31 × 100 = (a) ___ (b) ___ − 31 = (c) ___ Type the answers in order, with a ; between them. | 3,100; 3,100; 3,069 |
-| quiz-g4-essential | essential-w34 2 | Mia has 7 stickers. Leo has 3 times as many. Shade the bars. Write the equation. | Mia has 7 stickers. Leo has 3 times as many. Shade the bars. Write the equation. l = (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 3; 7; 21 |
+| quiz-g4-essential | essential-w34 2 | Maha has 7 stickers. Luay has 3 times as many. Shade the bars. Write the equation. | Maha has 7 stickers. Luay has 3 times as many. Shade the bars. Write the equation. l = (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 3; 7; 21 |
 | quiz-g4-essential | essential-w34 3 | The school needs 243 notebooks. A pack has 5 notebooks. How many packs are needed? | The school needs 243 notebooks. A pack has 5 notebooks. How many packs are needed? Type the remainder with r, like 5 r 1. 243 ÷ 5 = (a) ___ Answer: (b) ___ packs Type the answers in order, with a ; between them. | 48 r 3; 49 |
-| quiz-g4-essential | essential-w35 2 | A bike costs QR 90. That is 9 times as much as a helmet. How much is the helmet? | A bike costs QR 90. That is 9 times as much as a helmet. How much is the helmet? 90 = 9 × h h = (a) ___ ÷ (b) ___ = (c) ___ The helmet costs QR (d) ___ Type the answers in order, with a ; between them. | 90; 9; 10; 10 |
-| quiz-g4-essential | essential-w35 3 | Find 61 × 99 in a quick way. | Find 61 × 99 in a quick way. 61 × 100 = (a) ___ 61 × 99 = (b) ___ − (c) ___ = (d) ___ Type the answers in order, with a ; between them. | 6,100; 6,100; 61; 6,039 |
+| quiz-g4-essential | essential-w35 1 | A bike costs QR 90. That is 9 times as much as a helmet. How much is the helmet? | A bike costs QR 90. That is 9 times as much as a helmet. How much is the helmet? 90 = 9 × h h = (a) ___ ÷ (b) ___ = (c) ___ The helmet costs QR (d) ___ Type the answers in order, with a ; between them. | 90; 9; 10; 10 |
+| quiz-g4-essential | essential-w35 2 | Find 61 × 99 in a quick way. | Find 61 × 99 in a quick way. 61 × 100 = (a) ___ 61 × 99 = (b) ___ − (c) ___ = (d) ___ Type the answers in order, with a ; between them. | 6,100; 6,100; 61; 6,039 |
 | quiz-g4-essential | essential-w36 4 | 259 people. Each table seats 8 people. How many tables are needed? How many empty seats are on the last table? | 259 people. Each table seats 8 people. How many tables are needed? How many empty seats are on the last table? Type the remainder with r, like 5 r 1. 259 ÷ 8 = (a) ___ Tables: (b) ___ Empty seats: (c) ___ Type the answers in order, with a ; between them. | 32 r 3; 33; 5 |
 | quiz-g4-essential | essential-w37 1 | A boat takes 8. 60 people ride. How many trips are needed? | A boat takes 8. 60 people ride. How many trips are needed? 60 ÷ 8 = (a) ___. Answer: (b) ___ trips. Type r for the remainder. Type the answers in order, with a ; between them. | 7 r 4; 8 |
 | quiz-g4-essential | essential-w37 3 | Write the factors of 25. Is 25 prime? | Write the factors of 25. Is 25 prime? Factors, smallest first: (a) ___ (b) ___ (c) ___ Prime, Yes or No? (d) ___ Type the answers in order, with a ; between them. | 1; 5; 25; No |
-| quiz-g4-essential | essential-w38 3 | Find 21 × 99. Use 21 × 100 first. | Find 21 × 99. Use 21 × 100 first. 21 × 100 = (a) ___ (b) ___ − 21 = (c) ___ Type the answers in order, with a ; between them. | 2,100; 2,100; 2,079 |
 | quiz-g4-priority | priority-w01 1 | Count back in 1,000s. | Count back in 1,000s. Type the 3 answers in order, with a ; between them. | 7,000; 6,000; 5,000 |
 | quiz-g4-priority | priority-w03 1 | Break apart 438,390. | Break apart 438,390. 438,390 = (a) ___ + (b) ___ + (c) ___ + (d) ___ + (e) ___ Type the answers in order, with a ; between them. | 400,000; 30,000; 8,000; 300; 90 |
 | quiz-g4-priority | priority-w03 4 | Write <, > or =. | Write <, > or =. 538,204 (a) ___ 538,402 87,650 (b) ___ 87,560 Type the answers in order, with a ; between them. | <; > |
@@ -2199,7 +2210,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-statistics-data-pk | rung-post 2 | Circle all the acorns. | Circle all the acorns. How many do you circle? Type the number. | 3 |
 | rung-statistics-data-pk | rung-postb 1 | Circle all the star buttons. | Circle all the star buttons. How many do you circle? Type the number. | 3 |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (1560)
+## Paper only: the teacher marks the paper copy and enters right / wrong (1552)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -2449,8 +2460,8 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-fractions-a | standard-post 3 | Shade the bars. Then write <, > or =. | Shade 1 and 3 quarters: 1/4 < 3/4 |
 | g4-fractions-a | priority-pre 6 | Write 4/6 as a sum in two different ways. | For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6 |
 | g4-fractions-a | priority-post 3 | Shade the bars. Then write <, > or =. | Shade 1 and 3 quarters: 1/4 < 3/4 |
-| g4-fractions-a | essential-pre 6 | Write 4/6 as a sum in two different ways. | For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6 |
-| g4-fractions-a | essential-post 5 | Shade the bars. Then write <, > or =. | Shade 1 and 3 quarters: 1/4 < 3/4 |
+| g4-fractions-a | essential-pre 5 | Write 4/6 as a sum in two different ways. | For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6 |
+| g4-fractions-a | essential-post 4 | Circle 3/8, 7/8 and 5/8 on the line. Write them in ascending order. | 3/8, 5/8, 7/8 |
 | g4-multiplication-and-division-a | standard-pre 5 | Show the 2 steps for 13 × 300. | 1,300, then 3,900 |
 | g4-multiplication-and-division-a | standard-post 3 | Fill the factor bug for 26. | 1 × 26, 2 × 13 |
 | g4-multiplication-and-division-a | standard-post 5 | Show the steps. | 6,000 × 8 = 48,000 |
@@ -2481,13 +2492,11 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-shape | priority-post 2 | Draw a 40° angle. The vertex is the red dot. | An acute angle of 40° |
 | g4-shape | priority-post 3 | Draw a line segment from R to S. | A straight segment from R to S, no arrows |
 | g4-shape | priority-post 4 | Circle regular or irregular for this rectangle. | irregular |
-| g4-shape | essential-pre 1 | Circle all the shapes with an obtuse angle. | B, D, F and H |
-| g4-shape | essential-pre 3 | Draw a 30° angle. The vertex is the red dot. | An acute angle of 30° |
-| g4-shape | essential-pre 4 | Circle regular or irregular for this hexagon. | regular |
-| g4-shape | essential-post 1 | Circle all the acute angles. | A and C |
-| g4-shape | essential-post 2 | Draw a line segment from R to S. | A straight segment from R to S, no arrows |
-| g4-shape | essential-post 3 | Draw a 40° angle. The vertex is the red dot. | An acute angle of 40° |
-| g4-shape | essential-post 4 | Circle regular or irregular for this rectangle. | irregular |
+| g4-shape | essential-pre 2 | Circle all the shapes with an obtuse angle. | B, D, F and H |
+| g4-shape | essential-pre 5 | Draw a 30° angle. The vertex is the red dot. | An acute angle of 30° |
+| g4-shape | essential-post 1 | Draw a line segment from R to S. | A straight segment from R to S, no arrows |
+| g4-shape | essential-post 2 | Circle all the acute angles. | A and C |
+| g4-shape | essential-post 5 | Draw a 40° angle. The vertex is the red dot. | An acute angle of 40° |
 | g5-area-perimeter-and-volume | standard-post 6 | Draw an X for each pencil length. | ½: 2 X; 1: 1 X; 1½: 3 X |
 | g5-area-perimeter-and-volume | priority-post 6 | Draw an X for each pencil length. | ½: 2 X; 1: 1 X; 1½: 3 X |
 | g5-area-perimeter-and-volume | essential-post 6 | Draw an X for each pencil length. | ½: 2 X; 1: 1 X; 1½: 3 X |
@@ -3026,29 +3035,23 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g3-standard | standard-w24 3 | Circle all the shapes with an area of 6 square units. | a and c |
 | quiz-g3-standard | standard-w27 4 | Circle True or False. A month is always 4 weeks. | False |
 | quiz-g3-standard | standard-w27 5 | Circle the irregular polygon. | B |
-| quiz-g4-essential | essential-w05 2 | Complete the chain. | 300, 3,000 |
-| quiz-g4-essential | essential-w08 3 | Label the marks. | 530,000 and 570,000 |
-| quiz-g4-essential | essential-w09 4 | Complete the chain. | 300, 3,000 |
-| quiz-g4-essential | essential-w13 2 | Make the denominators the same. Write <, > or =. | 2/3 = 8/12, so 2/3 > 7/12 |
-| quiz-g4-essential | essential-w13 4 | Shade 8/3 on the bars. Then convert. | Shade 8 thirds: 2 full bars and 2 thirds |
-| quiz-g4-essential | essential-w14 1 | Shade the bars. Write the fractions in order, smallest first. | 2/7, 2/5, 2/3 |
-| quiz-g4-essential | essential-w15 3 | Circle the fractions equivalent to 5/7. | 10/14 and 50/70 |
+| quiz-g4-essential | essential-w02 3 | Complete the chain. | 300, 3,000 |
+| quiz-g4-essential | essential-w13 1 | Make the denominators the same. Write <, > or =. | 2/3 = 8/12, so 2/3 > 7/12 |
+| quiz-g4-essential | essential-w13 2 | Shade the bars. Write the fractions in order, smallest first. | 2/7, 2/5, 2/3 |
+| quiz-g4-essential | essential-w14 3 | Shade 8/3 on the bars. Then convert. | Shade 8 thirds: 2 full bars and 2 thirds |
+| quiz-g4-essential | essential-w17 3 | Make the denominators the same. Write <, > or =. | 2/3 = 8/12, so 2/3 > 7/12 |
 | quiz-g4-essential | essential-w18 2 | Write the value of the 4 in each number. | 4 ones |
-| quiz-g4-essential | essential-w18 4 | Make the denominators 12. Then write these and 7/12 in ascending order. | 2/3 = 8/12, 5/6 = 10/12, 1/4 = 3/12, so 1/4, 7/12, 2/3, 5/6 |
-| quiz-g4-essential | essential-w19 4 | Circle True or False for each one. | True |
 | quiz-g4-essential | essential-w20 3 | Circle True or False for each one. | True |
-| quiz-g4-essential | essential-w21 3 | Complete the number line. | 5.4; 5.8 |
 | quiz-g4-essential | essential-w22 1 | Draw a line through J and K. | A line through J and K with an arrow at each end |
-| quiz-g4-essential | essential-w23 2 | Circle the parallel lines. | B |
-| quiz-g4-essential | essential-w24 2 | Draw a line through J and K. | A line through J and K with an arrow at each end |
-| quiz-g4-essential | essential-w26 3 | Draw 4 acute angles. | 4 angles less than a right angle |
-| quiz-g4-essential | essential-w26 6 | Draw a line through J and K. | A line through J and K with an arrow at each end |
+| quiz-g4-essential | essential-w22 3 | Draw 4 acute angles. | 4 angles less than a right angle |
+| quiz-g4-essential | essential-w23 4 | Circle the parallel lines. | B |
+| quiz-g4-essential | essential-w24 2 | Draw 3 acute angles. | 3 angles less than a right angle |
 | quiz-g4-essential | essential-w27 3 | Circle the perpendicular lines. | B |
-| quiz-g4-essential | essential-w28 3 | Draw 3 acute angles. | 3 angles less than a right angle |
+| quiz-g4-essential | essential-w28 3 | There is QR 6 and 30 dh. Write it as a decimal. | QR 6.30 |
 | quiz-g4-essential | essential-w29 3 | Circle True or False. | True, False, True |
 | quiz-g4-essential | essential-w30 1 | Complete the table. | 60, 72, 84 |
+| quiz-g4-essential | essential-w30 5 | Write QR 9 and 4 dh as a decimal. | QR 9.04 |
 | quiz-g4-essential | essential-w33 2 | Circle all the prime numbers. | 53, 59, 61, 67, 71, 73, 79 |
-| quiz-g4-essential | essential-w33 4 | Circle True or False. | False, True, True |
 | quiz-g4-priority | priority-w04 4 | Complete the chain. | 300, 3,000 |
 | quiz-g4-priority | priority-w12 1 | Make the denominators the same. Write <, > or =. | 2/3 = 8/12, so 2/3 > 7/12 |
 | quiz-g4-priority | priority-w12 2 | Shade the bars. Write the fractions in order, smallest first. | 2/7, 2/5, 2/3 |
