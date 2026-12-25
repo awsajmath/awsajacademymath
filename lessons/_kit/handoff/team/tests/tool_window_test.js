@@ -1,4 +1,5 @@
-// The larger tool window (Tim, 25 Dec, look B): the tool takes the room of the slide, the problem stays in one line on top.
+// The larger tool window (Tim, 25 Dec, look B). A tool opens beside the slide; its ⤢ button gives it the room of the slide,
+// with the problem in one line on top.
 //   NODE_PATH=$(npm root -g) node tool_window_test.js [port]
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || 8000;
@@ -22,7 +23,9 @@ let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; con
         const V = e => { if (!e) return null; const r = e.getBoundingClientRect(); return r.width && r.height ? { l: r.left, t: r.top, r: r.right, b: r.bottom, w: r.width, h: r.height } : null; }, t = AwsajTK.live().pop(), root = t && t.root, q = s => root && root.querySelector(s);
         return { wide: document.documentElement.classList.contains('ap-tw'), line: (document.querySelector('#apTwLine .tw-t') || {}).textContent || '', L: V(document.querySelector('#apTwLine')), root: V(root), pic: V(q('.wy-pic')), dm: V(q('.wy-dm')), next: V(q('.dm-next')), play: V(q('.dm-play')), W: innerWidth, H: innerHeight };
       });
-      let s = await look();
+      let s = await look(); const sl0 = await p.evaluate(() => { const r = document.querySelector('#stage').getBoundingClientRect(); return r.width * r.height; });
+      ok(!s.wide && !s.L && s.root && sl0 > w * h * .15, T + 'the tool opens beside the slide');
+      await p.evaluate(() => { const x = [...document.querySelectorAll('.tpl')].find(e => !e.hidden && e.getBoundingClientRect().width); x.click(); }); await p.waitForTimeout(700); s = await look();
       ok(s.wide && s.L, T + 'the tool takes the room of the slide'); ok(s.line.trim().length > 5, T + 'the problem is in the line on top');
       ok(s.pic && s.dm && s.dm.w * s.dm.h && s.pic.r <= s.dm.l + 1, T + 'the picture is beside the step words');
       ok(s.L && s.root && s.root.t >= s.L.b - 1, T + 'the line does not cover the tool');
@@ -34,7 +37,7 @@ let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; con
       ok(!out.length, T + 'Try it keeps its buttons in sight: ' + out.slice(0, 3));
       // back to the slide: the slide has its room again, the tool stays in its tab
       await p.evaluate(() => { const x = document.querySelector('#apTwLine .tw-x'); if (x) x.click(); }); await p.waitForTimeout(400); s = await look();
-      ok(!s.wide && !s.L, T + 'Back to the slide gives the slide its room');
+      ok(!s.wide && !s.L, T + 'Back to the slide gives the slide its room'); ok(s.root && s.root.w > 100, T + 'the tool is still open beside it');
       const sl = await p.evaluate(() => { const r = document.querySelector('#stage').getBoundingClientRect(); return r.width * r.height; }); ok(sl > w * h * .15, T + 'the slide is in sight again');
       ok(!er.length, T + 'no page error ' + er[0]); await c.close();
     }

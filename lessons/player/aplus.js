@@ -704,8 +704,8 @@
         el.setAttribute('aria-selected', on ? 'true' : 'false');
         el.title = out ? `${m.full}: ${whereName(w)}. Tap to bring it into the tab` : w && w.tucked ? `${m.full}: tap to send it back out` : m.full;
         const pl = $('.tpl', el);
-        if (pl) { const st = !!w && w.where === 'stage'; pl.hidden = !on || (w && (w.where === 'float' || w.where === 'overlay'));
-          pl.innerHTML = ic(st ? 'small' : 'big'); pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title); }
+        if (pl) { const st = !!w && (w.where === 'stage' || isWide(w)); pl.hidden = !on || (w && (w.where === 'float' || w.where === 'overlay'));
+          pl.innerHTML = ic(st ? 'small' : 'big'); pl.title = placeTitle(w, st); pl.setAttribute('aria-label', pl.title); }
       });
       // Guide | Support | Tools (Tim, 22 Dec): the open tools sit on a second row, shown while Tools is chosen
       const nTools = S.tabs.filter(t => isTool(t.id)).length, tt = tabEl('tools'), inTools = S.active === 'tools' || isTool(S.active);
@@ -729,18 +729,23 @@
       Object.values(W).forEach(chromeBtns); supName(); supBadge(hostNote());
       requestAnimationFrame(overflow); toolWide();
     }
-    /* ---------------- the large tool window (Tim, 25 Dec, look B): a tool in its tab takes the whole room between the pens and
-       the edge, with the problem in one line on top; the slide waits behind it. The Guide and Support tabs, or the line's own
-       button, go back to the slide. First the six tools that had the smallest pictures. */
+    /* ---------------- the large tool window (Tim, 25 Dec, look B). A tool opens in the panel beside the slide; the large window
+       is only an option: its ⤢ button gives the tool the whole room between the pens and the edge, with the problem in one line
+       on top. The same button, "Back to the slide", or another tab gives the slide its room again. First the six tools that had the smallest pictures. */
     const WIDE_TOOLS = new Set(['pvslide', 'equationbalance', 'countingstick', 'walkedge', 'ruletable', 'timeline']);
-    let twOn = false, twQ = null;
+    let twOn = false, twQ = null, twId = null;
+    function canWide(w) { return !!w && w.where === 'tab' && WIDE_TOOLS.has(w.k) && !S.two && !window.AWSAJ_TOOL_NARROW && innerWidth > 900; }
+    function isWide(w) { return canWide(w) && twId === w.id; }
+    function wide(id) { twId = id; render(); schedule(); }
+    function placeTitle(w, st) { return canWide(w) ? (st ? 'Back to the slide' : 'Larger window') : st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; }
     function toolWide() {
-      const w = isTool(S.active) ? W[kOf(S.active)] : null, on = !!w && w.where === 'tab' && WIDE_TOOLS.has(w.k) && !S.two && !folded() && !window.AWSAJ_TOOL_NARROW && innerWidth > 900;
+      const w = isTool(S.active) ? W[kOf(S.active)] : null, on = isWide(w) && !folded();
+      if (!on) twId = null;
       if (on !== twOn) { twOn = on; root.classList.toggle('ap-tw', on); if (!on) twQ = null; setTimeout(fitHosted, 30); }
       if (on) toolLine();
     }
     function toolLine() {
-      let el = $('#apTwLine'); if (!el) { el = h('div', ''); el.id = 'apTwLine'; el.innerHTML = '<b class="tw-n"></b><span class="tw-t"></span><button type="button" class="tw-x">Back to the slide</button>'; $('.tw-x', el).onclick = () => activate('guide'); deckBody.appendChild(el); }
+      let el = $('#apTwLine'); if (!el) { el = h('div', ''); el.id = 'apTwLine'; el.innerHTML = '<b class="tw-n"></b><span class="tw-t"></span><button type="button" class="tw-x">Back to the slide</button>'; $('.tw-x', el).onclick = () => wide(null); deckBody.appendChild(el); }
       let q = ''; try { q = String((P.currentProblem() || {}).key || '').replace(/^prereq-/, 'pre-'); } catch (e) { }
       const A2 = window.AwsajSteps, key = q + ':' + N.cur(); if (key === twQ) return; twQ = key;
       $('.tw-n', el).textContent = ''; $('.tw-t', el).textContent = '';
@@ -917,8 +922,8 @@
         ['pointerdown'].forEach(t => { pl.addEventListener(t, e => e.stopPropagation()); fl.addEventListener(t, e => e.stopPropagation()); });
         const x = grp.querySelector('.x'); grp.insertBefore(fl, x); grp.insertBefore(pl, fl);
       }
-      const st = w.where === 'stage' || w.where === 'overlay';
-      pl.innerHTML = ic(st ? 'small' : 'big'); pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title);
+      const st = w.where === 'stage' || w.where === 'overlay' || isWide(w);
+      pl.innerHTML = ic(st ? 'small' : 'big'); pl.title = placeTitle(w, st); pl.setAttribute('aria-label', pl.title);
       pl.hidden = w.where === 'float';
       fl.innerHTML = ic(w.where === 'float' ? 'dockin' : 'float'); fl.title = w.where === 'float' ? 'Put it back in its tab' : 'Float this tool (or drag its title bar to an edge)'; fl.setAttribute('aria-label', fl.title);
     }
@@ -1118,7 +1123,7 @@
       render(); mount(w, { from }); schedule(); save();
       setTimeout(fitHosted, 40);
     }
-    function togglePlace(id) { const w = W[id]; if (!w) return; if (w.where === 'stage' || w.where === 'overlay') toTab(id); else toStage(id); }
+    function togglePlace(id) { const w = W[id]; if (!w) return; if (canWide(w)) { wide(isWide(w) ? null : id); return; } if (w.where === 'stage' || w.where === 'overlay') toTab(id); else toStage(id); }
     function popOut(id, at) {
       const w = W[id]; if (!w) return;
       const from = rect(w.el);
