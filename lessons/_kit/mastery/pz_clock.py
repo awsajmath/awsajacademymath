@@ -28,21 +28,21 @@ class T:
     def onw(s, d): return {15: 'a quarter of an hour', 30: 'half an hour', 60: '1 hour'}.get(d, f'{d} minutes')
     def how(s, t, draw=False):
         m, h = t % 60, h12(t)
-        l = f'Long hand: at [[{m // 5 or 12}]]' if m % 5 == 0 else f'Long hand: {m // 5 * 5} and [[{m % 5}]] more'
-        if s.S == 'w': return [l + {0: ", so it is o'clock", 30: ', so it is half past', 15: ', so it is quarter past', 45: ', so it is quarter to'}.get(m, ''), f'Short hand: [[{where(t)}]]' if m else f'Short hand: at [[{h}]]', f'Write: [[w|{words(t)}]]']
-        return [f'Short hand: the hour is [[{h}]]', f'Long hand: [[{m}]] minutes', f'Write: [[{dig(t)}]]']
+        k = m // 5 * 5
+        if s.S == 'w': return [f'Look at the long hand: at [[{m // 5 or 12}]]', 'Look at the short hand: ' + (f'[[{where(t)}]]' if m else f'at [[{h}]]'), f'Write the time: [[w|{words(t)}]]']
+        return [f'Read the short hand: the hour is [[{h}]]', 'Count by 5s: ' + (f'{k}, then [[{m % 5}]] more' if m % 5 and k else f'[[{m}]] minutes'), f'Write the time: [[{dig(t)}]]']
     def cv(s, t): return ([f'Take a clock. Turn the long hand to {t % 60 // 5 or 12}.', 'Look at the short hand. It moves too.', f'Say the time: {s.say(t)}.'], ['Draw a circle with 12 numbers.', f'Draw the short hand {where(t)}.', f'Draw the long hand {long(t)}.'])
     def tool(s, t, **k): return [dict(k='clock', time=dig(t), digital=False, hands=True, **k)]
     def figs(s, t, a='col'): m = t % 60 // 5; return svg(150, clock(t, 110, 75, 68, col=True)), svg(166, clock(t, 110, 83, 64, col=True, fives=m if s.S == 'd' else 0, lit=(m or 12,)))
     def read(s, t, done=0):
-        a = s.say(t); p = P('What time is it?', s.how(t), a, s.tool(t), (f'The short hand is {where(t)}. / The long hand is {long(t)}.', f'It is [{a}].'), s.cv(t), q=True, done=done); p['fig'] = s.figs(t)
-        return art(p, pic(t), pic(t, col=True), a, True)
+        a = s.say(t); p = P('What time is it?', s.how(t), a, s.tool(t), (f'The short hand is {where(t)}. / The long hand is {long(t)}.', f'It is [{a}].'), s.cv(t), q=True, done=done); p['fig'] = s.figs(t); l = t % 60 // 5 or 12
+        return art(p, pic(t, col=True, lit=(l if s.S == 'w' else h12(t),)) if done else pic(t), pic(t, col=True), a, True)
     def draw(s, t, done=0):
         a = s.say(t); p = P(f'Draw the hands. The time is {a}.', [f'Long hand: {long(t)}', f'Short hand: {where(t)}'], f'Short hand {where(t)}. Long hand {long(t)}.', s.tool(t), (f'I draw the long hand {long(t)}. / The short hand is {where(t)}.', f'My clock shows [{a}].'), s.cv(t), q=True, done=done)
         p['fig'] = [svg(150, clock(None, 110, 75, 68)), s.figs(t)[1]]; return art(p, pic(), pic(t, col=True), a, True)
     def later(s, t, d, done=0, draw=False):
         u = t + d; a, w = s.say(u), s.onw(d)
-        how = [f'Now it is [[w|{s.say(t)}]]', f'Go on {w}. Long hand: at [[{u % 60 // 5 or 12}]]', f'Write: [[w|{a}]]']
+        how = [f'Read the time: [[w|{s.say(t)}]]', 'Turn the long hand: ' + (f'[[{u % 60}]] minutes' if u % 5 else f'[[{u % 60 // 5 or 12}]]'), f'Read again: [[w|{a}]]']
         q = f'It is {s.say(t)}. Draw the time {w} later.' if draw else f'What time is it {w} later?'
         p = P(q, how, f'{a}. Short hand {where(u)}. Long hand {long(u)}.' if draw else a, [dict(k='clock', time=dig(t), to='?', answer=dig(u))], (f'It is {s.say(t)} now. / I go on {w}.', f'It is [{a}].'), s.cv(u), q=True, done=done)
         p['fig'] = [svg(136, clock(t, 53, 68, 50, col=True) + clock(None, 167, 68, 50)), pic2(t, u, col=True)]; return art(p, pic() if draw else pic(t), pic(u, col=True), a, True)
@@ -58,7 +58,7 @@ class T:
         if draw:      # the clock was drawn wrong: draw it the right way
             p = P(f'Fix the mistake. Draw the hands on the second clock for {a}.', [f'Long hand: {long(t)}', f'Short hand: {where(t)}'], f'Short hand {where(t)}. Long hand {long(t)}.', s.tool(t), (f'The long hand is {long(t)}. / The short hand is {where(t)}.', f'Now it shows [{a}].'), s.cv(t), q=True, done=done)
             p['fig'] = [pic2(w, None), pic2(w, t, col=True)]; return art(p, pic2(w, None), pic(t, col=True), a)
-        p = P(f'{who} says it is {said}. Is {who} right?', [f'Read it: [[w|{a}]]', 'Same time? [[' + ('Yes' if ok else 'No') + ']]', f'Say why: [[w|{y}]]'], f'{"Yes" if ok else "No"}. It is {a}. {y}', s.tool(t), ('I read the clock myself. / Then I compare.', f'It is [{a}]. / {who} is [{"right" if ok else "not right"}].'), s.cv(t), q=True, done=done)
+        p = P(f'{who} says it is {said}. Is {who} right?', [f'Read it yourself: [[w|{a}]]', 'Compare: same time? [[' + ('Yes' if ok else 'No') + ']]', f'Say why: [[w|{y}]]'], f'{"Yes" if ok else "No"}. It is {a}. {y}', s.tool(t), ('I read the clock myself. / Then I compare.', f'It is [{a}]. / {who} is [{"right" if ok else "not right"}].'), s.cv(t), q=True, done=done)
         p['fig'] = s.figs(t); return art(p, pic(t), '', a, True)
     # ---- the charts
     def chRead(s, t):
@@ -70,12 +70,12 @@ class T:
             return chart('Read the clock', 'What time is it?', c, bad, f'“The long hand is at {m // 5 or 12}. It is {a}.”')
         k = m // 5; x = m % 5
         c = [('Read the short hand', f'The {{b:short hand}} is past {{b:{h}}}' + (f' and not at {n} yet' if m > 30 else '') + f'. The hour is {{b:{h}}}.', big(only='h', lit=(h,))),
-             ('Count in 5s', f'The {{o:long hand}} is {long(t)}. Count: {{r:{by5(k * 5) if k < 6 else "5, 10, 15 ... " + str(k * 5)}}}' + (f', then {{r:{x} more}}' if x else '') + '.', big(fives=k, r=64)), C3]
+             ('Count by 5s', f'The {{o:long hand}} is {long(t)}. Count: {{r:{by5(k * 5) if k < 6 else "5, 10, 15 ... " + str(k * 5)}}}' + (f', then {{r:{x} more}}' if x else '') + '.', big(fives=k, r=64)), C3]
         return chart('Read the clock', 'What time is it?', c, f'The long hand is {"at" if not x else "past"} {k}, but it is <b>not</b> {k} minutes. It is {m} minutes.', f'“The hour is {h}. The minutes are {m}. It is {dig(t)}.”')
     def chLater(s, t, d):
         u = t + d; a, w = s.say(u), s.onw(d); full = d == 60; b = lambda x, **k: svg(176, clock(x, 110, 88, 74, col=True, **k)); ms = '' if s.S == 'w' else f' Count {by5(d)}.' if d <= 25 else ''
-        c = [('Read the time now', f'It is {{b:{s.say(t)}}}.', b(t)), ('Turn the long hand', ('The {o:long hand} goes {o:all the way around}, back to ' + str(t % 60 // 5 or 12) if full else f'The {{o:long hand}} goes on {{o:{w}}}, to {u % 60 // 5 or 12}') + '.' + ms, b(u, lit=(u % 60 // 5 or 12,))),
-             ('Read the new time', f'Now it is {{y:{a}}}. {{g:✓}}', svg(150, tick(a)))]
+        c = [('Read the time', f'It is {{b:{s.say(t)}}}.', b(t)), ('Turn the long hand', ('The {o:long hand} goes {o:all the way around}, back to ' + str(t % 60 // 5 or 12) if full else f'The {{o:long hand}} goes on {{o:{w}}}, to {f"{u % 60} minutes" if u % 5 else u % 60 // 5 or 12}') + '.' + ms, b(u, lit=() if u % 5 else (u % 60 // 5 or 12,))),
+             ('Read again', f'Now it is {{y:{a}}}. {{g:✓}}', svg(150, tick(a)))]
         return chart(f'{w[0].upper() + w[1:]} later', f'It is {{b:{s.say(t)}}}. What time is it {{o:{w} later}}?', c, 'The short hand moves too. ' + (f'It goes from {h12(t)} to {h12(u)}.' if full else 'It moves slowly to the next hour.'), f'“{w[0].upper() + w[1:]} after {s.say(t)} is {a}.”')
     def chRight(s, t):
         w, why = s.wrong(t); a, said = s.say(t), s.say(w); z = min(25, 100 / len(a) / .5)
