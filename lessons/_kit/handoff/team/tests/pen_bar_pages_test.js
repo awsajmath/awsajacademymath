@@ -1,4 +1,5 @@
 'use strict';
+require('./tools_ready.js');
 /* Every button of the pen bar on every kind of page: the pens, eraser, undo, redo, clear, zoom, focus, board and its papers
    and full screen, alone and together, judged by the pixels on screen. MW4K sheets come from Drive, so a local sheet stands in.
    Run: node pen_bar_pages_test.js [port] (a static server of the repo root on 127.0.0.1:port; default 8982) */

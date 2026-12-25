@@ -3,6 +3,7 @@
 //   python3 -m http.server PORT (repo root), then: node lessons/_kit/handoff/team/tests/tryit_arr_test.js PORT [tool or lesson]
 //   SHOT=/tmp/x- saves a picture at every stop, SIZE=820x1180 for the upright tablet, ONE="lesson key tool" runs one problem
 'use strict';
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const [PORT, ONLY] = [process.argv[2] || 8991, process.argv[3] || ''], SHOT = process.env.SHOT, [VW, VH] = (process.env.SIZE || '1366x768').split('x').map(Number);

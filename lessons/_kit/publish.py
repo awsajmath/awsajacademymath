@@ -300,6 +300,9 @@ def write():
         if r.returncode:
             print(f'{CALENDAR}: could not rebuild it here (needs Node and Playwright): run node lessons/_kit/build_calendar.js')
     subprocess.run([sys.executable, os.path.join(ROOT, 'lessons/_kit/build_classgrade.py')], cwd=ROOT)   # from the calendar; the bundles use it
+    r = subprocess.run(['node', os.path.join(ROOT, 'lessons/_kit/build_tool_names.js')], cwd=ROOT)   # every tool's name, for lessons (tk/later.js)
+    if r.returncode:
+        print('lessons/player/tk/names.js: could not rebuild it here (needs Node and Playwright): run node lessons/_kit/build_tool_names.js')
     n = bundle(write=True)
     print(f'wrote {len(n)} changed lesson files in {BUNDLE_DIR}/' if n else f'{BUNDLE_DIR}/ already up to date')
     import build_xp_index

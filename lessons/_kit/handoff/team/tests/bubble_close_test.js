@@ -1,5 +1,6 @@
 // The tap bubble closes after an action (Tim, 29 Nov; tool audit A2); a repeat step (1 more, roll, add one) keeps it open.
 //   node lessons/_kit/handoff/team/tests/bubble_close_test.js PORT
+require('./tools_ready.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || 8977;
 let pass = 0, fail = 0;

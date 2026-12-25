@@ -2,6 +2,7 @@
 // no NaN, only the last step has the Why line and Class echo, and the words that say what comes next are on it.
 //   python3 -m http.server PORT (repo root), then: node lessons/_kit/handoff/team/tests/barmodel_fits_test.js PORT
 'use strict';
+require('./tools_ready.js');
 const fs = require('fs'), path = require('path');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);

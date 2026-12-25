@@ -1437,7 +1437,7 @@
     A.openTool = openTool;
     // #slide=7&slides&tool=numberline (the search box, home/search.js): the tool opens with that problem's own set-up
     const linkTool = (/[#&]tool=([a-z0-9_-]+)/i.exec(location.hash) || [])[1];
-    if (linkTool && TOOLS[linkTool]) { let n = 0; const t = setInterval(() => { const TK = window.AwsajTK; if (!(A.ready && (TK && TK.setupFor)) && ++n < 40) return; clearInterval(t);
+    if (linkTool && TOOLS[linkTool]) { let n = 0; if (window.AwsajToolsLoad) window.AwsajToolsLoad(); const t = setInterval(() => { const TK = window.AwsajTK; if (!(A.ready && (TK && TK.setupFor)) && ++n < (window.AwsajToolsLoad ? 240 : 40)) return; clearInterval(t);
       let c = null; try { c = TK.wants(linkTool) && TK.setupFor(linkTool); } catch (e) { } openTool(c || linkTool);
       try { history.replaceState(history.state, '', location.href.replace(/&tool=[a-z0-9_-]+/i, '')); } catch (e) { } }, 250); }
     // the guide's own tool buttons (best tools, Tools row, support card) open through the player: watch for panels (adopt)
@@ -1978,21 +1978,39 @@
     $$('body > .panel').forEach(adopt);
     // restore this lesson's tools (with their numbers and places)
     if (saved && Array.isArray(saved.tabs) && saved.tabs.length) {
-      restoring = true;
-      saved.tabs.forEach(t => {
-        const k = t.k; if (!TOOLS[k]) return;
-        if (t.where === 'stage') LS.set('place:' + k, 'stage'); else if (t.where === 'float') LS.set('place:' + k, 'float'); else if (t.where === 'overlay') LS.set('place:' + k, 'overlay'); else LS.set('place:' + k, 'tab');
-        try { TOOLS[k][1](t.cfg || undefined); } catch (e) { }
-        // a tool the player opened for the problem stays the player's: the next problem replaces it (tk.js problemChanged)
-        const pe = t.auto && document.getElementById(kOf(t.id)); if (pe) pe.dataset.tkAuto = '1';
-        const w = Object.values(W).find(x => x.k === k); if (w && t.tucked && w.where === 'tab') w.tucked = true;
-      });
-      restoring = false; bootQuiet = performance.now() + 2500;
-      S.active = saved.active || 'guide';
-      if (saved.two && tab(saved.two)) S.two = saved.two;
+      const back = () => {
+        restoring = true;
+        saved.tabs.forEach(t => {
+          const k = t.k; if (!TOOLS[k]) return;
+          if (t.where === 'stage') LS.set('place:' + k, 'stage'); else if (t.where === 'float') LS.set('place:' + k, 'float'); else if (t.where === 'overlay') LS.set('place:' + k, 'overlay'); else LS.set('place:' + k, 'tab');
+          try { TOOLS[k][1](t.cfg || undefined); } catch (e) { }
+          // a tool the player opened for the problem stays the player's: the next problem replaces it (tk.js problemChanged)
+          const pe = t.auto && document.getElementById(kOf(t.id)); if (pe) pe.dataset.tkAuto = '1';
+          const w = Object.values(W).find(x => x.k === k); if (w && t.tucked && w.where === 'tab') w.tucked = true;
+        });
+        restoring = false; bootQuiet = performance.now() + 2500;
+      };
+      if (!window.AwsajToolWait) {
+        back(); S.active = saved.active || 'guide';
+        if (saved.two && tab(saved.two)) S.two = saved.two;
+      } else {
+        // the tools are still on their way (tk/later.js): the lesson opens on its Guide, and the tabs come back when the tools are here. Until
+        // then nothing is saved over them. The class has moved to another problem: they stay closed, as at any new problem
+        if (isTool(S.active)) S.active = 'guide'; if (isTool(S.two)) S.two = null;
+        const was = S.active; restoring = true;
+        try { window.AwsajTK.problemChanged(); } catch (e) { }      // where the class is now
+        window.AwsajToolsLoad().then(() => {
+          if (window.AwsajTK.moved) { restoring = false; save(); return; }
+          back(); if (S.active === was || isTool(S.active)) S.active = saved.active || 'guide';
+          if (saved.two && tab(saved.two)) S.two = saved.two;
+          render(); layout(false); save();
+        });
+      }
     }
     render();
     syncInk();
+    // the tools came after the lesson (tk/later.js): the Best tools buttons, and an open Tools menu, take their set-ups
+    window.addEventListener('awsaj:tools', () => { try { renderBest(); if ($('#apTools').classList.contains('on')) showTools(true); } catch (e) { } });
     // start in the player's view (it remembers slides or sheet; an old saved "pdf" view is the Sheet)
     if (N.mode() === 'sheet') setView('sheet', { force: true });
     else body.classList.add('ap-v-slides');

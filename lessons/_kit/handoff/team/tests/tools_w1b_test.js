@@ -11,6 +11,7 @@
    C. ⚙ New tools (beta) off = the old tools; mount() in a box; before / after screenshots (old tool, kit tool).
    ONLY=A,K,B,C picks parts; BV=1366-dark one size of part B; BF=multB one tool.
    Screenshots (jpg) with --shots: lessons/_kit/handoff/team/qa/tools-w1/. Exit 1 on any failure. */
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');

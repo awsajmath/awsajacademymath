@@ -4,6 +4,7 @@
 // For each: Show me opens, its answer is the lesson's answer, the answer is hidden until the last step, every sum in the words is right,
 // two compared fractions have wholes of the same size, nothing runs out of the picture or overlaps, and a stopped motion leaves the
 // end picture.
+require('./tools_ready.js');
 const PW = process.env.PW || '/opt/node-tools/node_modules/playwright';
 const { chromium } = require(PW);
 const PORT = process.argv[2] || 8000, ONLY = process.argv[3] || '';

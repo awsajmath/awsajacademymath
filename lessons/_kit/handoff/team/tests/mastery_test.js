@@ -1,6 +1,7 @@
 // Mastery Practice (player/mastery.js, _kit/mastery): every problem of the sample lessons: its slide fits, Show answer shows the
 // answer, its Steps open and end on the answer, each Best tool opens with a Show me that ends on the answer; the PDF view has its pages.
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/mastery_test.js PORT [slug]
+require('./tools_ready.js');
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
 const PORT = process.argv[2] || 8123, ONLY = process.argv[3], DIR = path.join(__dirname, '../../../..');
 const SL = fs.readdirSync(DIR).filter(d => fs.existsSync(path.join(DIR, d, 'mastery.js')) && /^(pk|k|g\d)-/.test(d) && (!ONLY || d.startsWith(ONLY)));

@@ -6,6 +6,7 @@
 // tools    a Magic tap colors a part and the same tap clears it; the tool does not act on the tap; a drag still moves
 //          the piece and its color goes with it; pen, eraser, Undo and Clear; the step buttons work and each step keeps its own ink
 // fluency  Number Fluency rounds: the pen rail, Magic on a number, pen, eraser, Undo, Clear; the buttons under the pen work
+require('./tools_ready.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || '8000', BASE = `http://127.0.0.1:${PORT}/`, ONLY = (process.argv[3] || '').split(',').filter(Boolean);
 let passes = 0; const bad = [];

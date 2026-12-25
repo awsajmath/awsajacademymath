@@ -2506,7 +2506,9 @@
   // every tool remembers what opened it (its key and set-up values), so its window's 💬 can say which tool and problem
   Object.keys(TOOLS).forEach(k => {
     const f = TOOLS[k][1]; if (typeof f !== 'function' || f._ctx) return;
-    const w = function (cfg) { const prev = toolCtx; toolCtx = LAST_TOOL[k] = { k, cfg: cfgOf(cfg), q: currentProblem() }; try { return f.apply(this, arguments); } finally { toolCtx = prev; } };
+    const w = function (cfg) {
+      if (window.AwsajToolWait && window.AwsajToolWait(() => w.apply(this, arguments))) return;      // the tool kit is still on its way (tk/later.js): it opens when it is here
+      const prev = toolCtx; toolCtx = LAST_TOOL[k] = { k, cfg: cfgOf(cfg), q: currentProblem() }; try { return f.apply(this, arguments); } finally { toolCtx = prev; } };
     w._ctx = true; TOOLS[k][1] = w;
   });
   const lt = $('lessonTools');
@@ -3052,6 +3054,11 @@
     (el.querySelector('.gbrow') || el).appendChild(b);
   }
   Object.assign(window.AwsajPlayer, { bestFill, bestParse, toolSwap });
+  // the tool kit came after the lesson (tk/later.js): the Rounding tool can now join the best tools row of a rounding problem
+  window.addEventListener('awsaj:tools', () => { try {
+    const R = window.AwsajRounding; if (!R || !TOOLS.rounding || ![...document.querySelectorAll('#guide .gbest')].some(el => bestParse(el).list.some(c => c.k === 'rounding') && !el.querySelector('.gbb[data-k="rounding"]'))) return;
+    const gb = $('guideBody'), at = gb ? gb.scrollTop : 0; renderGuide(); if (gb) gb.scrollTop = at;
+  } catch (e) { console.error(e); } });
   function renderGuide() {
     if (!$('guide').classList.contains('open')) return;
     const link = L.guideUrl ? ` <a href="${L.guideUrl}" target="_blank" rel="noopener">Open the Guide D PDF ↗</a>` : '';

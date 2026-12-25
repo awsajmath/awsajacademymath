@@ -1,5 +1,6 @@
 /* pl1 player checks (PLAYER.md 2-5, 13-14; the classic Slides | Sheet switch): node pl1_player_test.js [port]  (serve the repo root: python3 -m http.server PORT)
    Screenshots go to lessons/_kit/handoff/team/qa/pl1/. Exit code 1 on any failure. */
+require('./tools_ready.js');
 const { chromium } = require('playwright');
 const path = require('path');
 const PORT = process.argv[2] || 8770, OUT = path.join(__dirname, '..', 'qa', 'pl1') + '/';

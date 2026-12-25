@@ -1,6 +1,7 @@
 // The larger tool window (Tim, 25 Dec, look B). A tool opens beside the slide; its ⤢ button gives it the room of the slide,
 // with the problem in one line on top.
 //   NODE_PATH=$(npm root -g) node tool_window_test.js [port]
+require('./tools_ready.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || 8000;
 const CASES = [

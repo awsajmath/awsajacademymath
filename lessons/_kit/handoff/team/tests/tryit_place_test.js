@@ -5,6 +5,7 @@
 // and its hint does not give the answer; then the right one says "Right!"; it goes on to the end. Touch places are 47 px or
 // more, the picture's touch places and the card stay inside the panel, no answer word shows before the end, no page errors.
 'use strict';
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), A = process.argv.slice(2);
 const PART = (([i, n]) => (x, j) => !n || j % n === +i)((process.env.SHARD || '').split('/'));   // SHARD=0/4 runs the first of 4 parts
