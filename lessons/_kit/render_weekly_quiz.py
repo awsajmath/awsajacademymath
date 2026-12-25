@@ -952,7 +952,8 @@ def run_folder(Q, weeks, check_only, fc, report):
         if old:
             d = json.load(open(p, encoding='utf-8'))
             forms = d['versions'][Q['tr']]['forms']
-            for k, x in old.items(): forms.setdefault(k, x)
+            for k, x in old.items():
+                if int(k[1:]) in Q['weeks']: forms.setdefault(k, x)        # a week with no quiz any more goes
             d['versions'][Q['tr']]['forms'] = dict(sorted(forms.items()))
             json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         import fix_test_keys as TK; TK.fix_built(os.path.join(OUT, Q['folder']))     # corrections found when every question was solved fresh (22 Dec)
