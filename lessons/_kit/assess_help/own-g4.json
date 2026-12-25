@@ -38741,5 +38741,500 @@ null
 ],
 "why": "10 equal intervals make 1 whole, so each interval is 1 tenth. We count on in tenths."
 }
+},
+"955142e4f0ca": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Angles are additive: find an unknown angle in a decomposed angle</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★ Find the missing angle.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"20 -24 317 284\" width=\"317\" height=\"284\"><path d=\"M40,240 L124.0,240.0 A84.0,84.0 0 0 0 118.9,211.3 Z\" fill=\"#8fc3ea\" stroke=\"none\" opacity=\"0.9\"></path><text x=\"288.6\" y=\"210.6\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">20°</text><path d=\"M40,240 L118.9,211.3 A84.0,84.0 0 0 0 40.0,156.0 Z\" fill=\"#f6b26b\" stroke=\"none\" opacity=\"0.9\"></path><text x=\"111.1\" y=\"152.8\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><line x1=\"40\" y1=\"240\" x2=\"240.0\" y2=\"240.0\" stroke=\"#222\" stroke-width=\"3.4\"></line><path d=\"M240.0,240.0 L223.8,247.8 L223.8,232.2 Z\" fill=\"#222\"></path><line x1=\"40\" y1=\"240\" x2=\"227.9\" y2=\"171.6\" stroke=\"#222\" stroke-width=\"3.4\"></line><path d=\"M227.9,171.6 L215.4,184.5 L210.0,169.8 Z\" fill=\"#222\"></path><line x1=\"40\" y1=\"240\" x2=\"40.0\" y2=\"40.0\" stroke=\"#222\" stroke-width=\"3.4\"></line><path d=\"M40.0,40.0 L47.8,56.2 L32.2,56.2 Z\" fill=\"#222\"></path><path d=\"M62,240 L62,218 L40,218\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"></path><path d=\"M240.0,240.0 A200.0,200.0 0 0 0 40.0,40.0\" fill=\"none\" stroke=\"#2a5db0\" stroke-width=\"3\" stroke-dasharray=\"8 5\"></path><text x=\"205.5\" y=\"88.9\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">90°</text><circle cx=\"40\" cy=\"240\" r=\"5\" fill=\"#222\"></circle></svg></div><div class=\"frame\">90 − 20 = <span class=\"jbox\" data-an=\"70\"><span class=\"jd\"><span class=\"kd ans\">70</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 70°</div></section>",
+"card": "<h4>Teaching point</h4><p>90° − 20° = 70°.</p><h4>How to do it</h4><ol><li>1. Whole: 90°.</li><li>2. Part: 20°.</li><li>3. Subtract: 70°.</li></ol><h4>ELL access</h4><p>Students say: “A right angle is *90°*. / I subtract the part. | 90° − 20° = [70°].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>A square corner card is 90°. That is the whole.</li><li>Lay paper angle 20° inside it from the vertex.</li><li>The gap left is the missing part: 70°.</li></ol><h5>Visual</h5><ol><li>Bar model: whole 90, parts 20 and ?.</li><li>90 − 20 = 70. Check: 20 + 70 = 90.</li></ol><h5>Teacher words</h5><p>“The missing part is the whole take away the part we know.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 90, &quot;split&quot;: 20}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 90, &quot;parts&quot;: [20, &quot;?&quot;], &quot;unit&quot;: &quot;°&quot;, &quot;answer&quot;: 70}, {&quot;k&quot;: &quot;protractor&quot;, &quot;deg&quot;: 90}]\"></div>",
+"l": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+"q": "youdo-1",
+"write": {
+"answer": "The missing angle is 70°.",
+"goal": "We find: the missing angle.",
+"say": [
+"A right angle is 90°.",
+"90° − 20° = 70°."
+],
+"steps": [
+"20° and the missing angle make a right angle.",
+"A right angle is 90°.",
+"Take 20° from 90°.",
+"So 90° − 20° = 70°. The missing angle is 70°."
+],
+"why": "The parts fill the right angle, 90°. Check: all the angles add to 90°."
+}
+},
+"8a30e0d22780": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Angles are additive: find an unknown angle in a decomposed angle</small></div><b class=\"badge pb\">4</b><div class=\"prompt\">★★ Find the missing angle.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"-236 -24 546 284\" width=\"546\" height=\"284\"><path d=\"M40,240 L124.0,240.0 A84.0,84.0 0 0 0 40.0,156.0 Z\" fill=\"#8fc3ea\" stroke=\"none\" opacity=\"0.9\"></path><text x=\"127.7\" y=\"166.7\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">90°</text><path d=\"M40,240 L40.0,156.0 A84.0,84.0 0 0 0 -42.7,225.4 Z\" fill=\"#f6b26b\" stroke=\"none\" opacity=\"0.9\"></path><text x=\"-39.7\" y=\"159.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><line x1=\"40\" y1=\"240\" x2=\"240.0\" y2=\"240.0\" stroke=\"#222\" stroke-width=\"3.4\"></line><path d=\"M240.0,240.0 L223.8,247.8 L223.8,232.2 Z\" fill=\"#222\"></path><line x1=\"40\" y1=\"240\" x2=\"40.0\" y2=\"40.0\" stroke=\"#222\" stroke-width=\"3.4\"></line><path d=\"M40.0,40.0 L47.8,56.2 L32.2,56.2 Z\" fill=\"#222\"></path><line x1=\"40\" y1=\"240\" x2=\"-157.0\" y2=\"205.3\" stroke=\"#222\" stroke-width=\"3.4\"></line><path d=\"M-157.0,205.3 L-139.6,200.4 L-142.4,215.8 Z\" fill=\"#222\"></path><path d=\"M240.0,240.0 A200.0,200.0 0 0 0 -157.0,205.3\" fill=\"none\" stroke=\"#2a5db0\" stroke-width=\"3\" stroke-dasharray=\"8 5\"></path><text x=\"60.4\" y=\"21.3\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">170°</text><circle cx=\"40\" cy=\"240\" r=\"5\" fill=\"#222\"></circle></svg></div><div class=\"frame\">170 − 90 = <span class=\"jbox\" data-an=\"80\"><span class=\"jd\"><span class=\"kd ans\">80</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 80°</div></section>",
+"card": "<h4>Teaching point</h4><p>170° − 90° = 80°.</p><h4>How to do it</h4><ol><li>1. Whole: 170°.</li><li>2. Part: 90°.</li><li>3. Subtract: 80°.</li></ol><h4>ELL access</h4><p>Students say: “Whole − part / = *missing part*. | 170° − 90° = [80°].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Open the angle maker to 170°. That is the whole.</li><li>Lay a 90° paper angle inside it, from the vertex.</li><li>The gap left is the missing part: 80°.</li></ol><h5>Visual</h5><ol><li>Bar model: whole 170, parts 90 and ?.</li><li>170 − 90 = 80. Check: 90 + 80 = 170.</li></ol><h5>Teacher words</h5><p>“The missing part is the whole take away the part we know.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 170, &quot;parts&quot;: [90, &quot;?&quot;], &quot;unit&quot;: &quot;°&quot;, &quot;answer&quot;: 80}, {&quot;k&quot;: &quot;numberline&quot;}, {&quot;k&quot;: &quot;base10&quot;}]\"></div>",
+"l": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+"q": "youdo-3",
+"write": {
+"answer": "The missing angle is 80°.",
+"goal": "We find: the missing angle.",
+"say": [
+"The whole angle is 170°.",
+"170° − 90° = 80°."
+],
+"steps": [
+"90° and the missing angle make the whole angle.",
+"The whole angle is 170°.",
+"Take 90° from 170°.",
+"So 170° − 90° = 80°. The missing angle is 80°."
+],
+"why": "The 2 parts add up to the whole angle. Check: the parts add to 170°."
+}
+},
+"f6ba9462167c": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Millimeters and milliliters</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★ Convert.</div><div class=\"frame\">3 m = <span class=\"jbox\" data-an=\"3,000\"><span class=\"jd\"><span class=\"kd ans\">3,000</span></span></span> mm</div><div class=\"answer\" hidden=\"\">Answer: 3,000</div></section>",
+"card": "<h4>Teaching point</h4><p>1 m = 1,000 mm, so 3 m is 3 × 1,000 = 3,000 mm.</p><h4>How to do it</h4><ol><li>1. 1 m = 1,000 mm.</li><li>2. Count in 1,000s, 3 times.</li><li>3. 3 × 1,000 = 3,000.</li></ol><h4>ELL access</h4><p>Students say: “1 m is *1,000 mm*. / Big to small: multiply. | 3 × 1,000 = [3,000]. / 3 m = [3,000] mm.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put out 3 cards. Each card is 1 m: 1,000 mm.</li><li>Count in 1,000s: 1,000, 2,000, 3,000.</li></ol><h5>Visual</h5><ol><li>Draw a bar of 3 equal parts. Write 1,000 mm in each part.</li><li>Count in 1,000s: 3 × 1,000 = 3,000.</li></ol><h5>Teacher words</h5><p>“A mm is smaller than a m, so we need more of them. Multiply.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;}, {&quot;k&quot;: &quot;doublenumberline&quot;}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;mm&quot;], &quot;rows&quot;: [&quot;1 m&quot;, &quot;2 m&quot;, &quot;3 m&quot;], &quot;data&quot;: [[&quot;1,000 mm&quot;], [&quot;2,000 mm&quot;], [&quot;?&quot;]], &quot;corner&quot;: &quot;m&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;m&quot;, &quot;mm&quot;], &quot;rows&quot;: [[&quot;1 m&quot;, &quot;1,000 mm&quot;], [&quot;2 m&quot;, &quot;2,000 mm&quot;], [&quot;3 m&quot;, &quot;3,000 mm@1&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;1 m is 1 × 1,000 = |1,000 mm|.&quot;, &quot;2 m is 2 × 1,000 = |2,000 mm|.&quot;, &quot;3 m is 3 × 1,000 = [3,000 mm]. // Each m is 1,000 mm. // 3 m is *3,000 mm*.&quot;], &quot;eq&quot;: [&quot;3 × 1,000 =&quot;, &quot;3,000&quot;]}}]\"></div>",
+"l": "g4-millimetres-and-millilitres",
+"q": "youdo-1",
+"write": {
+"answer": "3 m = 3,000 mm.",
+"goal": "We find: 3 m = ? mm.",
+"keep": [
+0,
+0,
+1,
+-1
+],
+"say": [
+"1 m = 1,000 mm.",
+"Big to small: multiply.",
+"3 m = 3,000 mm."
+],
+"steps": [
+"1 m = 1,000 mm. Big to small: multiply.",
+"3 m is 3 groups of 1,000 mm.",
+"Count in 1,000s, 3 times. || 1,000, 2,000, 3,000.",
+"So 3 × 1,000 = 3,000. 3 m = 3,000 mm."
+],
+"why": "A smaller unit needs a greater number."
+}
+},
+"dd5999b31ac9": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Angles are additive: find an unknown angle in a decomposed angle</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★ Find the missing angle.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"20 -24 320 284\" width=\"320\" height=\"284\"><path d=\"M40,240 L124.0,240.0 A84.0,84.0 0 0 0 122.7,225.4 Z\" fill=\"#8fc3ea\" stroke=\"none\" opacity=\"0.9\"></path><text x=\"291.4\" y=\"232.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10°</text><path d=\"M40,240 L122.7,225.4 A84.0,84.0 0 0 0 40.0,156.0 Z\" fill=\"#f6b26b\" stroke=\"none\" opacity=\"0.9\"></path><text x=\"119.7\" y=\"159.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><line x1=\"40\" y1=\"240\" x2=\"240.0\" y2=\"240.0\" stroke=\"#222\" stroke-width=\"3.4\"></line><path d=\"M240.0,240.0 L223.8,247.8 L223.8,232.2 Z\" fill=\"#222\"></path><line x1=\"40\" y1=\"240\" x2=\"237.0\" y2=\"205.3\" stroke=\"#222\" stroke-width=\"3.4\"></line><path d=\"M237.0,205.3 L222.4,215.8 L219.6,200.4 Z\" fill=\"#222\"></path><line x1=\"40\" y1=\"240\" x2=\"40.0\" y2=\"40.0\" stroke=\"#222\" stroke-width=\"3.4\"></line><path d=\"M40.0,40.0 L47.8,56.2 L32.2,56.2 Z\" fill=\"#222\"></path><path d=\"M62,240 L62,218 L40,218\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"></path><path d=\"M240.0,240.0 A200.0,200.0 0 0 0 40.0,40.0\" fill=\"none\" stroke=\"#2a5db0\" stroke-width=\"3\" stroke-dasharray=\"8 5\"></path><text x=\"205.5\" y=\"88.9\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">90°</text><circle cx=\"40\" cy=\"240\" r=\"5\" fill=\"#222\"></circle></svg></div><div class=\"frame\">90 − 10 = <span class=\"jbox\" data-an=\"80\"><span class=\"jd\"><span class=\"kd ans\">80</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 80°</div></section>",
+"card": "<h4>Teaching point</h4><p>90° − 10° = 80°.</p><h4>How to do it</h4><ol><li>1. Whole: 90°.</li><li>2. Part: 10°.</li><li>3. Subtract: 80°.</li></ol><h4>ELL access</h4><p>Students say: “A right angle is *90°*. / I subtract the part. | 90° − 10° = [80°].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>A square corner card is 90°. That is the whole.</li><li>Lay paper angle 10° inside it from the vertex.</li><li>The gap left is the missing part: 80°.</li></ol><h5>Visual</h5><ol><li>Bar model: whole 90, parts 10 and ?.</li><li>90 − 10 = 80. Check: 10 + 80 = 90.</li></ol><h5>Teacher words</h5><p>“The missing part is the whole take away the part we know.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 90, &quot;split&quot;: 10}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 90, &quot;parts&quot;: [10, &quot;?&quot;], &quot;unit&quot;: &quot;°&quot;, &quot;answer&quot;: 80}, {&quot;k&quot;: &quot;protractor&quot;, &quot;deg&quot;: 90}]\"></div>",
+"l": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+"q": "youdo-1",
+"write": {
+"answer": "The missing angle is 80°.",
+"goal": "We find: the missing angle.",
+"say": [
+"A right angle is 90°.",
+"90° − 10° = 80°."
+],
+"steps": [
+"10° and the missing angle make a right angle.",
+"A right angle is 90°.",
+"Take 10° from 90°.",
+"So 90° − 10° = 80°. The missing angle is 80°."
+],
+"why": "The parts fill the right angle, 90°. Check: all the angles add to 90°."
+}
+},
+"1f594f8c5b06": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Angles are additive: find an unknown angle in a decomposed angle</small></div><b class=\"badge pb\">4</b><div class=\"prompt\">★★ Find the missing angle.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"-224 -24 534 284\" width=\"534\" height=\"284\"><path d=\"M40,240 L124.0,240.0 A84.0,84.0 0 0 0 40.0,156.0 Z\" fill=\"#8fc3ea\" stroke=\"none\" opacity=\"0.9\"></path><text x=\"127.7\" y=\"166.7\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">90°</text><path d=\"M40,240 L40.0,156.0 A84.0,84.0 0 0 0 -38.9,211.3 Z\" fill=\"#f6b26b\" stroke=\"none\" opacity=\"0.9\"></path><text x=\"-31.1\" y=\"152.8\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><line x1=\"40\" y1=\"240\" x2=\"240.0\" y2=\"240.0\" stroke=\"#222\" stroke-width=\"3.4\"></line><path d=\"M240.0,240.0 L223.8,247.8 L223.8,232.2 Z\" fill=\"#222\"></path><line x1=\"40\" y1=\"240\" x2=\"40.0\" y2=\"40.0\" stroke=\"#222\" stroke-width=\"3.4\"></line><path d=\"M40.0,40.0 L47.8,56.2 L32.2,56.2 Z\" fill=\"#222\"></path><line x1=\"40\" y1=\"240\" x2=\"-147.9\" y2=\"171.6\" stroke=\"#222\" stroke-width=\"3.4\"></line><path d=\"M-147.9,171.6 L-130.0,169.8 L-135.4,184.5 Z\" fill=\"#222\"></path><path d=\"M240.0,240.0 A200.0,200.0 0 0 0 -147.9,171.6\" fill=\"none\" stroke=\"#2a5db0\" stroke-width=\"3\" stroke-dasharray=\"8 5\"></path><text x=\"80.6\" y=\"24.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">160°</text><circle cx=\"40\" cy=\"240\" r=\"5\" fill=\"#222\"></circle></svg></div><div class=\"frame\">160 − 90 = <span class=\"jbox\" data-an=\"70\"><span class=\"jd\"><span class=\"kd ans\">70</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 70°</div></section>",
+"card": "<h4>Teaching point</h4><p>160° − 90° = 70°.</p><h4>How to do it</h4><ol><li>1. Whole: 160°.</li><li>2. Part: 90°.</li><li>3. Subtract: 70°.</li></ol><h4>ELL access</h4><p>Students say: “Whole − part / = *missing part*. | 160° − 90° = [70°].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Open the angle maker to 160°. That is the whole.</li><li>Lay a 90° paper angle inside it, from the vertex.</li><li>The gap left is the missing part: 70°.</li></ol><h5>Visual</h5><ol><li>Bar model: whole 160, parts 90 and ?.</li><li>160 − 90 = 70. Check: 90 + 70 = 160.</li></ol><h5>Teacher words</h5><p>“The missing part is the whole take away the part we know.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 160, &quot;parts&quot;: [90, &quot;?&quot;], &quot;unit&quot;: &quot;°&quot;, &quot;answer&quot;: 70}, {&quot;k&quot;: &quot;numberline&quot;}, {&quot;k&quot;: &quot;base10&quot;}]\"></div>",
+"l": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+"q": "youdo-3",
+"write": {
+"answer": "The missing angle is 70°.",
+"goal": "We find: the missing angle.",
+"say": [
+"The whole angle is 160°.",
+"160° − 90° = 70°."
+],
+"steps": [
+"90° and the missing angle make the whole angle.",
+"The whole angle is 160°.",
+"Take 90° from 160°.",
+"So 160° − 90° = 70°. The missing angle is 70°."
+],
+"why": "The 2 parts add up to the whole angle. Check: the parts add to 160°."
+}
+},
+"e8701fc999cc": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Angles are additive: find an unknown angle in a decomposed angle</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★ Find the missing angle.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"20 -24 290 284\" width=\"290\" height=\"284\"><path d=\"M40,240 L124.0,240.0 A84.0,84.0 0 0 0 112.7,198.0 Z\" fill=\"#8fc3ea\" stroke=\"none\" opacity=\"0.9\"></path><text x=\"159.8\" y=\"222.3\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">30°</text><path d=\"M40,240 L112.7,198.0 A84.0,84.0 0 0 0 40.0,156.0 Z\" fill=\"#f6b26b\" stroke=\"none\" opacity=\"0.9\"></path><text x=\"102.0\" y=\"147.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><line x1=\"40\" y1=\"240\" x2=\"240.0\" y2=\"240.0\" stroke=\"#222\" stroke-width=\"3.4\"></line><path d=\"M240.0,240.0 L223.8,247.8 L223.8,232.2 Z\" fill=\"#222\"></path><line x1=\"40\" y1=\"240\" x2=\"213.2\" y2=\"140.0\" stroke=\"#222\" stroke-width=\"3.4\"></line><path d=\"M213.2,140.0 L203.1,154.9 L195.3,141.3 Z\" fill=\"#222\"></path><line x1=\"40\" y1=\"240\" x2=\"40.0\" y2=\"40.0\" stroke=\"#222\" stroke-width=\"3.4\"></line><path d=\"M40.0,40.0 L47.8,56.2 L32.2,56.2 Z\" fill=\"#222\"></path><path d=\"M62,240 L62,218 L40,218\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"></path><path d=\"M240.0,240.0 A200.0,200.0 0 0 0 40.0,40.0\" fill=\"none\" stroke=\"#2a5db0\" stroke-width=\"3\" stroke-dasharray=\"8 5\"></path><text x=\"205.5\" y=\"88.9\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">90°</text><circle cx=\"40\" cy=\"240\" r=\"5\" fill=\"#222\"></circle></svg></div><div class=\"frame\">90 − 30 = <span class=\"jbox\" data-an=\"60\"><span class=\"jd\"><span class=\"kd ans\">60</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 60°</div></section>",
+"card": "<h4>Teaching point</h4><p>90° − 30° = 60°.</p><h4>How to do it</h4><ol><li>1. Whole: 90°.</li><li>2. Part: 30°.</li><li>3. Subtract: 60°.</li></ol><h4>ELL access</h4><p>Students say: “A right angle is *90°*. / I subtract the part. | 90° − 30° = [60°].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>A square corner card is 90°. That is the whole.</li><li>Lay paper angle 30° inside it from the vertex.</li><li>The gap left is the missing part: 60°.</li></ol><h5>Visual</h5><ol><li>Bar model: whole 90, parts 30 and ?.</li><li>90 − 30 = 60. Check: 30 + 60 = 90.</li></ol><h5>Teacher words</h5><p>“The missing part is the whole take away the part we know.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 90, &quot;split&quot;: 30}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 90, &quot;parts&quot;: [30, &quot;?&quot;], &quot;unit&quot;: &quot;°&quot;, &quot;answer&quot;: 60}, {&quot;k&quot;: &quot;protractor&quot;, &quot;deg&quot;: 90}]\"></div>",
+"l": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+"q": "youdo-1",
+"write": {
+"answer": "The missing angle is 60°.",
+"goal": "We find: the missing angle.",
+"say": [
+"A right angle is 90°.",
+"90° − 30° = 60°."
+],
+"steps": [
+"30° and the missing angle make a right angle.",
+"A right angle is 90°.",
+"Take 30° from 90°.",
+"So 90° − 30° = 60°. The missing angle is 60°."
+],
+"why": "The parts fill the right angle, 90°. Check: all the angles add to 90°."
+}
+},
+"b65516d4815b": {
+"l": "g4-multiply-by-10-100-and-1000",
+"q": "youdo-5",
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Multiply by 10, 100 and 1,000</small></div><b class=\"badge pb\">6</b><div class=\"prompt\">★★ Circle all that equal 7,500.</div><div class=\"frame huge\"><span class=\"sch\">75 × 100</span><span class=\"sch\">750 × 10</span><span class=\"sch\">75 × 10</span><span class=\"sch\">75 × 1,000</span></div><div class=\"answer\" hidden=\"\">Answer: 75 × 100 and 750 × 10</div></section>",
+"card": "<h4>Teaching point</h4><p>75 × 100 = 7,500 and 750 × 10 = 7,500. 75 × 10 = 750; 75 × 1,000 = 75,000.</p><h4>How to do it</h4><ol><li>75 × 100 = 7,500: yes.</li><li>750 × 10 = 7,500: yes.</li><li>75 × 10 = 750: no.</li><li>75 × 1,000 = 75,000: no.</li></ol><h4>ELL access</h4><p>Students say: “7,500 is [75 hundreds], / or [750 tens]. | 75 × 100 = [7,500]. / 750 × 10 = [7,500]. / I circle [these 2].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 75}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 750}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 7500}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Work each card on a place value chart with counters.</li><li>Keep the cards that make 7,500.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 75}]\"></div><h5>Visual</h5><ol><li>Write each answer under its card: 7,500, 7,500, 750, 75,000.</li><li>Circle the 7,500s.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 750}]\"></div><h5>Teacher words</h5><p>“Different numbers can reach the same answer.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 75}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 70, &quot;to&quot;: 80, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [75]}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 75, &quot;split&quot;: true}]\"></div>",
+"write": {
+"goal": "We find: all that equal 7,500.",
+"steps": [
+"75 × 100: 2 places left. 7,500. Yes.",
+"750 × 10: 1 place left. 7,500. Yes.",
+"75 × 10 = 750. No.",
+"75 × 1,000 = 75,000. No.",
+"So circle 75 × 100 and 750 × 10."
+],
+"why": "Both move the 7 to the thousands.",
+"say": [
+"75 × 100 = 7,500.",
+"750 × 10 = 7,500.",
+"Two of them match."
+],
+"answer": "75 × 100 and 750 × 10.",
+"pic": {
+"make": [
+[
+"Make 7,500 with counters. Every match must look like this row.",
+{
+"k": "pv",
+"cols": "TTh Th H T O",
+"cnt": [
+{
+"Th": 7,
+"H": 5
+}
+]
+}
+],
+[
+"75 × 100: put 7 tens and 5 ones. Slide them 2 columns left. Compare with 7,500.",
+{
+"k": "pv",
+"cols": "TTh Th H T O",
+"cnt": [
+{
+"T": 7,
+"O": 5
+},
+{
+"Th": 7,
+"H": 5
+}
+]
+}
+],
+[
+"750 × 10: put 7 hundreds and 5 tens. Slide them 1 column left. Compare.",
+{
+"k": "pv",
+"cols": "TTh Th H T O",
+"cnt": [
+{
+"H": 7,
+"T": 5
+},
+{
+"Th": 7,
+"H": 5
+}
+]
+}
+],
+[
+"Start with 75 again. Slide 1 column for × 10. Slide 3 columns for × 1,000. Compare.",
+{
+"k": "pv",
+"cols": "TTh Th H T O",
+"cnt": [
+{
+"T": 7,
+"O": 5
+},
+{
+"H": 7,
+"T": 5
+},
+{
+"TTh": 7,
+"Th": 5
+}
+]
+}
+]
+],
+"see": [
+[
+"75 × 100: digits move 2 places left. In 7,500 the 7 is in the thousands. Check the 7.",
+{
+"k": "pv",
+"cols": "TTh Th H T O",
+"rows": [
+"75",
+"7500"
+],
+"move": [
+0,
+1
+],
+"hl": [
+"Th"
+]
+}
+],
+[
+"750 × 10: digits move 1 place left. Check the 7.",
+{
+"k": "pv",
+"cols": "TTh Th H T O",
+"rows": [
+"750",
+"7500"
+],
+"move": [
+0,
+1
+],
+"hl": [
+"Th"
+]
+}
+],
+[
+"75 × 10: digits move 1 place left. Check the 7.",
+{
+"k": "pv",
+"cols": "TTh Th H T O",
+"rows": [
+"75",
+"750"
+],
+"move": [
+0,
+1
+],
+"hl": [
+"Th"
+]
+}
+],
+[
+"75 × 1,000: digits move 3 places left. Check the 7.",
+{
+"k": "pv",
+"cols": "TTh Th H T O",
+"rows": [
+"75",
+"75000"
+],
+"move": [
+0,
+1
+],
+"hl": [
+"Th"
+]
+}
+],
+[
+"So circle every card that makes 7,500.",
+{
+"k": "cards",
+"items": [
+"75 × 100",
+"750 × 10",
+"75 × 10",
+"75 × 1,000"
+],
+"w": 2
+}
+]
+]
+}
+}
+},
+"09df39a9c8fd": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Multiply by 10, 100 and 1,000</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★ Complete.</div><div class=\"frame\">5 × 10 = <span class=\"jbox\" data-an=\"50\"><span class=\"jd\"><span class=\"kd ans\">50</span></span></span><br>5 × 100 = <span class=\"jbox\" data-an=\"500\"><span class=\"jd\"><span class=\"kd ans\">500</span></span></span><br>5 × 1,000 = <span class=\"jbox\" data-an=\"5,000\"><span class=\"jd\"><span class=\"kd ans\">5,000</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 50, 500 and 5,000</div></section>",
+"card": "<h4>Teaching point</h4><p>1, 2, then 3 places left: 50, 500, 5,000.</p><h4>How to do it</h4><ol><li>1. × 10: 50.</li><li>2. × 100: 500.</li><li>3. × 1,000: 5,000.</li></ol><h4>ELL access</h4><p>Students say: “*1, 2, 3 places* left / for 10, 100, 1,000. | 5 × 10 = [50]. / 5 × 100 = [500]. / 5 × 1,000 = [5,000].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 5 on a chart with counters.</li><li>Slide 1 place: 50. 2 places: 500. 3 places: 5,000.</li></ol><h5>Visual</h5><ol><li>Draw 5 on a chart.</li><li>Draw 3 arrows: 1, 2 and 3 places.</li></ol><h5>Teacher words</h5><p>“Each zero in 10, 100, 1,000 is 1 more place.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Places left&quot;, &quot;Answer&quot;], &quot;rows&quot;: [&quot;× 10&quot;, &quot;× 100&quot;, &quot;× 1,000&quot;], &quot;data&quot;: [[&quot;1&quot;, &quot;?&quot;], [&quot;2&quot;, &quot;?&quot;], [&quot;3&quot;, &quot;?&quot;]], &quot;corner&quot;: &quot;Multiply&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Multiply&quot;, &quot;Places left&quot;, &quot;Answer&quot;], &quot;rows&quot;: [[&quot;× 10&quot;, &quot;1&quot;, &quot;50@1&quot;], [&quot;× 100&quot;, &quot;2&quot;, &quot;500@1&quot;], [&quot;× 1,000&quot;, &quot;3&quot;, &quot;5,000@1&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;× 10: 1 place left. 5 × 10 = [50].&quot;, &quot;× 100: 2 places left. 5 × 100 = [500].&quot;, &quot;× 1,000: 3 places left. 5 × 1,000 = [5,000]. // Each 0 in 10, 100 and 1,000 moves the digits 1 more place. // The answers are *50*, *500* and *5,000*.&quot;], &quot;eq&quot;: [&quot;Answers:&quot;, &quot;50, 500, 5,000&quot;]}}, {&quot;k&quot;: &quot;pvslide&quot;, &quot;n&quot;: 5, &quot;op&quot;: &quot;×&quot;, &quot;by&quot;: 1000}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 5}]\"></div>",
+"l": "g4-multiply-by-10-100-and-1000",
+"q": "youdo-1",
+"write": {
+"answer": "5 × 10 = 50. 5 × 100 = 500. 5 × 1,000 = 5,000.",
+"goal": "We find: 5 × 10, 5 × 100 and 5 × 1,000.",
+"pic": {
+"make": [
+[
+"Put 5 one counters in the ones column.",
+{
+"cnt": [
+{
+"O": 5
+}
+],
+"cols": "Th H T O",
+"k": "pv"
+}
+],
+[
+"× 10: exchange each one for a ten. The counters go 1 column left.",
+{
+"cnt": [
+{
+"O": 5
+},
+{
+"T": 5
+}
+],
+"cols": "Th H T O",
+"k": "pv"
+}
+],
+[
+"× 100: exchange each one for a hundred. The counters go 2 columns left.",
+{
+"cnt": [
+{
+"O": 5
+},
+{
+"T": 5
+},
+{
+"H": 5
+}
+],
+"cols": "Th H T O",
+"k": "pv"
+}
+],
+[
+"× 1,000: they go 3 columns left. Read each row with your partner.",
+{
+"cnt": [
+{
+"O": 5
+},
+{
+"T": 5
+},
+{
+"H": 5
+},
+{
+"Th": 5
+}
+],
+"cols": "Th H T O",
+"k": "pv"
+}
+]
+],
+"see": [
+[
+"Write 5 in the chart. It is 5 ones.",
+{
+"cols": "Th H T O",
+"k": "pv",
+"rows": [
+"5"
+]
+}
+],
+[
+"× 10: the 5 moves 1 place left, to the tens.",
+{
+"cols": "Th H T O",
+"k": "pv",
+"move": [
+0,
+1
+],
+"rows": [
+"5",
+"5_"
+]
+}
+],
+[
+"× 100: the 5 moves 2 places left, to the hundreds.",
+{
+"cols": "Th H T O",
+"k": "pv",
+"move": [
+0,
+1
+],
+"rows": [
+"5",
+"5__"
+]
+}
+],
+[
+"× 1,000: the 5 moves 3 places left, to the thousands.",
+{
+"cols": "Th H T O",
+"k": "pv",
+"move": [
+0,
+1
+],
+"rows": [
+"5",
+"5___"
+]
+}
+],
+[
+"So fill the empty places with 0. Write the 3 answers.",
+{
+"cols": "Th H T O",
+"k": "pv",
+"rows": [
+[
+"5 × 10",
+"5?"
+],
+[
+"5 × 100",
+"5??"
+],
+[
+"5 × 1,000",
+"5???"
+]
+]
+}
+]
+]
+},
+"say": [
+"× moves the digits left.",
+"10: 1 place. 100: 2 places.",
+"1,000: 3 places.",
+"50, 500 and 5,000."
+],
+"steps": [
+"Write 5 in a place value chart.",
+"× 10: digits move 1 place left. || 5 × 10 = 50.",
+"× 100: digits move 2 places left. || 5 × 100 = 500.",
+"× 1,000: digits move 3 places left. || 5 × 1,000 = 5,000.",
+"So the answers are 50, 500 and 5,000."
+],
+"why": "× moves the digits left: 1, 2 or 3 places for × 10, × 100 or × 1,000.",
+"fill": [
+"0",
+"0",
+"0",
+"0",
+"0",
+"0"
+]
+}
 }
 }
