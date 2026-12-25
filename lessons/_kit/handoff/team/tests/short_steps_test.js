@@ -12,7 +12,8 @@ let pass = 0, fail = 0;
 const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL ' + m); } };
 const wait = ms => new Promise(r => setTimeout(r, ms));
 const CASES = [['g2-tell-the-time-to-the-minute', 'wedo-0', 7], ['g2-interpret-pictograms', 'wedo-1', 8], ['g1-solve-one-step-word-problems-within-20-using-bar-models', 'wedo-0', 8], ['g4-divide-by-10-100-and-1000', 'ido-1', 8],
-  ['g2-add-and-subtract-100s', 'ido-0', 9], ['g1-subtract-two-2-digit-numbers-not-across-a-10', 'youdo-4', 10], ['g2-subtract-1s-across-a-10', 'ido-1', 9], ['g2-add-up-to-four-two-digit-numbers', 'ido-1', 10], ['g1-use-a-place-value-chart', 'ido-0', 7], ['g3-compare-numbers-to-10000', 'ido-0', 7]];
+  ['g2-add-and-subtract-100s', 'ido-0', 9], ['g1-subtract-two-2-digit-numbers-not-across-a-10', 'youdo-4', 10], ['g2-subtract-1s-across-a-10', 'ido-1', 9], ['g2-add-up-to-four-two-digit-numbers', 'ido-1', 10], ['g1-use-a-place-value-chart', 'ido-0', 7], ['g3-compare-numbers-to-10000', 'ido-0', 7],
+  ['g1-the-5-and-10-times-tables', 'ido-0', 10], ['g2-reasoning-about-multiplication', 'ido-1', 10], ['g2-add-money-us-dollars-cents', 'ido-1', 10], ['g2-multiples-of-5-and-10', 'ido-1', 10]];
 (async () => {
   const b = await chromium.launch();
   const page = async L => { const c = await b.newContext({ viewport: { width: 1366, height: 768 }, serviceWorkers: 'block', reducedMotion: 'reduce' }), p = await c.newPage(); p.errs = []; p.on('pageerror', e => p.errs.push(e.message));
@@ -26,7 +27,7 @@ const CASES = [['g2-tell-the-time-to-the-minute', 'wedo-0', 7], ['g2-interpret-p
       ok(!/^outside/.test(got[0]) && ['ps-next', 'ps-x', 'pfb2'].every(c => got.some(g => g.includes(c))), `${L}: Tab reaches Next step, Close and Feedback (${got})`); }
     let s = await look(p), n = 0, prev = 0; ok(s.open && s.at === 1, `${L}: opens on card 1`);
     while (s.open && n < 20) {
-      ok(s.stage !== 'see', `${L} ${s.at}: no See it step`); ok(s.over <= 1, `${L} ${s.at}: every card in view (${s.over})`); ok(s.pic, `${L} ${s.at}: a picture`); ok(s.guide, `${L} ${s.at}: the Guide is not covered`);
+      ok(s.stage !== 'see', `${L} ${s.at}: no See it step`); ok(s.over <= (s.know ? 70 : 1), `${L} ${s.at}: every card in view, at the end at most the first one scrolls up (${s.over})`); ok(s.pic, `${L} ${s.at}: a picture`); ok(s.guide, `${L} ${s.at}: the Guide is not covered`);
       ok(s.know ? s.cards === s.of - 1 : s.cards === s.at, `${L} ${s.at}: the earlier cards stay (${s.cards} of ${s.at})`); if (s.ask) ok(/\?/.test(s.now), `${L} ${s.at}: the question first`);
       { const f = await p.evaluate(() => Math.min(...[...document.querySelectorAll('.ps-short .ps-card *, .ps-short .ps-know *, .ps-short .ps-stepnav *')].filter(e => e.getClientRects().length && !e.closest('svg, .ps-big') && [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim())).map(e => parseFloat(getComputedStyle(e).fontSize)))); ok(f >= 13.9, `${L} ${s.at}: no words under 14 px (${f})`); }
       { const h = await p.evaluate(() => Math.max(...[...document.querySelectorAll('.ps-short .ps-stepnav button')].map(e => e.getBoundingClientRect().height))); ok(h <= 70, `${L} ${s.at}: no button higher than 70 px (${Math.round(h)})`); }

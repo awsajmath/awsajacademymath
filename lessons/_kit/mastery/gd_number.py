@@ -228,7 +228,7 @@ def zl(a, b, hop=None, lo=-10, hi=10, y=74, lab=()):
         if v in (lo, hi) and min(abs(v - x) for x in (a, b if b is not None else a)) in (1, 2): continue
         if v == 0 and 0 < min(abs(x) for x in (a, b if b is not None else a)) < 2: continue
         o += (hl(X(v) - 13, y + 10, 26, 22) if v in (a, b) and v != 0 and c == OR else '') + tx(round(X(v), 1), y + 27, g_(v), 16, c)
-    if hop: p, q, t = hop; m = (X(p) + X(q)) / 2; o += f'<path d="M{X(p):.1f} {y - 8}Q{m:.1f} {y - 52} {X(q):.1f} {y - 10}" fill="none" stroke="{RE}" stroke-width="2.4"/>' + f'<path d="M{X(q):.1f} {y - 6}l{-5 if q > p else 5} -9 l{8 if q > p else -8} 1z" fill="{RE}"/>' + tx(round(m, 1), y - 38, t, 18, RE)
+    if hop: p, q, t = hop; m = (X(p) + X(q)) / 2; o += f'<path d="M{X(p):.1f} {y - 8}Q{m:.1f} {y - 52} {X(q):.1f} {y - 10}" fill="none" stroke="{RE}" stroke-width="2.4"/>' + f'<path d="{jump_d(X(p), y - 8, m, y - 52, X(q), y - 10)}" fill="{RE}"/>' + tx(round(m, 1), y - 38, t, 18, RE)
     return o
 def ln(j=None): return dict(k='numberline', **{'from': -10}, to=10, step=1, labels='all', **({'jumps': [list(x) for x in j]} if j else {}))
 def cross(l):

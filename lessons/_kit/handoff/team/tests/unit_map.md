@@ -67,7 +67,7 @@ Made by `build_unit_map.py` from the site (index.html Units tab + pacing), `sche
 | G1.MD.2 | Length and Height | measurement/length | W15-W16 | 5 (4) | 1.MD.A.1, 1.MD.A.2 | K.MD.1, G1.NBT.1 | G2.MD.1 | 5 |
 | G1.MD.4 | Time | time | W16-W17 | 3 (3) | 1.MD.B.3 | K.MD.4, K.CC.2, G1.NBT.1 | G2.MD.4 | 2 |
 | G1.MD.5 | Statistics | data | W18-W18 | 5 (5) | 1.MD.C.4 | K.CC.2, K.OA.2 | G2.MD.5 | 1 |
-| G1.OA.1 | Addition and Subtraction | add_sub | W19-W23 | 19 (17) | 1.NBT.B.2, 1.NBT.C.4, 1.NBT.C.5, 1.NBT.C.6, 1.OA.A.1, 1.OA.A.2, 1.OA.B.3, 1.OA.B.4, 1.OA.C.5, 1.OA.C.6, 1.OA.D.7, 1.OA.D.8 | K.OA.2, G1.NBT.1, K.CC.2 | G2.NBT.2, G1.OA.2 | 18 |
+| G1.OA.1 | Addition and Subtraction | add_sub | W19-W23 | 23 (21) | 1.NBT.B.2, 1.NBT.C.4, 1.NBT.C.5, 1.NBT.C.6, 1.OA.A.1, 1.OA.A.2, 1.OA.B.3, 1.OA.B.4, 1.OA.C.5, 1.OA.C.6, 1.OA.D.7, 1.OA.D.8 | K.OA.2, G1.NBT.1, K.CC.2 | G2.NBT.2, G1.OA.2 | 18 |
 | G1.OA.90 | Awsaj supplement lessons (domain tests) _(tested with G1.OA.1)_ | add_sub | W23-W23 | 1 (1) | 1.OA.A.1 | | | 0 |
 | G1.OA.2 | Multiplication and Division | mult_div | W32-W32 | 1 (1) |  | K.OA.3, G1.OA.1, G1.NBT.1 | G2.OA.1, G2.G.1 | 0 |
 | G1.MD.3 | Mass, Capacity and Temperature | measurement/mass_capacity | W35-W35 | 3 (3) |  | K.MD.2, G1.NBT.1 | · | 0 |
@@ -75,7 +75,7 @@ Made by `build_unit_map.py` from the site (index.html Units tab + pacing), `sche
 | G1.G.4 | Awsaj supplement lessons _(tested with G1.G.3)_ | geometry/shape | ? | 0 (0) |  | | | 0 |
 | G2.NBT.1 | Place Value | place_value | W01-W11 | 15 (14) | 2.MD.B.6, 2.NBT.A.1, 2.NBT.A.2, 2.NBT.A.3, 2.NBT.A.4, 2.NBT.B.8 | G1.NBT.1 | G3.NBT.1, G2.OA.1, G2.OA.2, G2.NBT.2, G2.MD.1, G2.MD.3, G2.MD.4 | 9 |
 | G2.NBT.90 | Awsaj supplement lessons (domain tests) _(tested with G2.NBT.1)_ | place_value | W02-W02 | 1 (1) | 2.NBT.A.3 | | | 0 |
-| G2.NBT.2 | Addition and Subtraction | add_sub | W04-W09 | 22 (21) | 2.NBT.B.5, 2.NBT.B.7, 2.NBT.B.8, 2.NBT.B.9, 2.OA.B.2 | G1.OA.1, G2.NBT.1 | G3.NBT.2, G2.OA.1, G2.OA.2, G2.MD.3, G2.MD.5 | 5 |
+| G2.NBT.2 | Addition and Subtraction | add_sub | W04-W09 | 26 (23) | 2.NBT.B.5, 2.NBT.B.7, 2.NBT.B.8, 2.NBT.B.9, 2.OA.B.2 | G1.OA.1, G2.NBT.1 | G3.NBT.2, G2.OA.1, G2.OA.2, G2.MD.3, G2.MD.5 | 5 |
 | G2.NBT.3 | Awsaj supplement lessons _(tested with G2.NBT.2)_ | add_sub | W09-W09 | 1 (1) | 2.NBT.B.6 | | | 1 |
 | G2.MD.1 | Length and Perimeter | measurement/length | W12-W14 | 7 (7) | 2.MD.A.1, 2.MD.A.2, 2.MD.A.4, 2.MD.B.5 | G1.MD.2, G2.NBT.1 | G3.MD.2, G3.MD.1 | 5 |
 | G2.MD.90 | Awsaj supplement lessons (domain tests) _(tested with G2.MD.1)_ | measurement/length (+add_sub) | W12-W15 | 2 (2) | 2.MD.A.2, 2.MD.A.3, 2.MD.B.6, 2.NBT.B.5 | | | 0 |

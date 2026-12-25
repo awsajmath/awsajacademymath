@@ -48,6 +48,16 @@
      "tested": false
     },
     {
+     "id": "G3_Thousands",
+     "title": "Thousands",
+     "week": "W01",
+     "codes": [
+      "4.NBT.A.1",
+      "4.NBT.A.2"
+     ],
+     "tested": true
+    },
+    {
      "id": "G4_Numbers_to_1000000",
      "title": "Numbers to 1,000,000",
      "week": "W02",
@@ -171,7 +181,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 9,
+    "warn": 11,
     "findings": [
      {
       "level": "WARN",
@@ -181,9 +191,21 @@
      },
      {
       "level": "WARN",
+      "where": "G4.NBT.1 Standard pre 9",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Thousands as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G4.NBT.1 Standard post 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Multiply_divide_multiples_of_10_basic_facts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.1 Standard post 9",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Thousands as the lesson has it"
      },
      {
       "level": "WARN",
@@ -235,7 +257,7 @@
      "paper": "g4-place-value/standard-pre.pdf",
      "key": "g4-place-value/standard-pre-key.pdf",
      "pages": 6,
-     "minutes": 8,
+     "minutes": 9,
      "items": [
       {
        "id": "G4_NBT_1-standard-pre-1",
@@ -576,17 +598,58 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G4_NBT_1-standard-pre-9",
+       "n": 9,
+       "ccss": [
+        "4.NBT.A.1",
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1 · 4.NBT.A.2",
+       "prompt": "Count back in 1,000s.",
+       "form_prompt": "Count back in 1,000s. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7,000; 6,000; 5,000",
+       "accept": [
+        "7,000; 6,000; 5,000",
+        "7000; 6000; 5000",
+        "7,000, 6,000, 5,000"
+       ],
+       "paper_answer": "7,000",
+       "answer_full": "7,000 · 6,000 · 5,000",
+       "points": 1,
+       "help": "Say: \"Count back in 1,000s.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count back in 1,000s.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-pre-9.png",
+       "source_lesson": {
+        "id": "G3_Thousands",
+        "title": "Thousands",
+        "url": "/lessons/g3-thousands/",
+        "week": "W01",
+        "problem": "Exit ticket 1",
+        "helper": "ntrack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 8,
-     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 16"
+     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 17"
     },
     "post": {
      "name": "Version B",
      "paper": "g4-place-value/standard-post.pdf",
      "key": "g4-place-value/standard-post-key.pdf",
      "pages": 3,
-     "minutes": 8,
+     "minutes": 9,
      "items": [
       {
        "id": "G4_NBT_1-standard-post-1",
@@ -928,6 +991,46 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G4_NBT_1-standard-post-9",
+       "n": 9,
+       "ccss": [
+        "4.NBT.A.1",
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1 · 4.NBT.A.2",
+       "prompt": "Each cube is 1,000. What number is shown?",
+       "form_prompt": "Each cube is 1,000. What number is shown?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3,000",
+       "accept": [
+        "3,000",
+        "3000"
+       ],
+       "paper_answer": "3,000",
+       "answer_full": "3,000",
+       "points": 1,
+       "help": "Say: \"Each cube is 1,000. What number is shown?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each cube is 1,000. What number is shown?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-post-9.png",
+       "source_lesson": {
+        "id": "G3_Thousands",
+        "title": "Thousands",
+        "url": "/lessons/g3-thousands/",
+        "week": "W01",
+        "problem": "You Do 1",
+        "helper": "thousands"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -943,6 +1046,16 @@
      "title": "Numbers to 10,000",
      "week": "W01",
      "codes": [
+      "4.NBT.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Thousands",
+     "title": "Thousands",
+     "week": "W01",
+     "codes": [
+      "4.NBT.A.1",
       "4.NBT.A.2"
      ],
      "tested": true
@@ -1080,7 +1193,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 9,
+    "warn": 11,
     "findings": [
      {
       "level": "WARN",
@@ -1090,9 +1203,21 @@
      },
      {
       "level": "WARN",
+      "where": "G4.NBT.1 Priority pre 9",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Thousands as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G4.NBT.1 Priority post 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Multiply_divide_multiples_of_10_basic_facts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.1 Priority post 9",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Thousands as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1144,7 +1269,7 @@
      "paper": "g4-place-value/priority-pre.pdf",
      "key": "g4-place-value/priority-pre-key.pdf",
      "pages": 6,
-     "minutes": 8,
+     "minutes": 9,
      "items": [
       {
        "id": "G4_NBT_1-priority-pre-1",
@@ -1485,17 +1610,58 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G4_NBT_1-priority-pre-9",
+       "n": 9,
+       "ccss": [
+        "4.NBT.A.1",
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1 · 4.NBT.A.2",
+       "prompt": "Count back in 1,000s.",
+       "form_prompt": "Count back in 1,000s. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7,000; 6,000; 5,000",
+       "accept": [
+        "7,000; 6,000; 5,000",
+        "7000; 6000; 5000",
+        "7,000, 6,000, 5,000"
+       ],
+       "paper_answer": "7,000",
+       "answer_full": "7,000 · 6,000 · 5,000",
+       "points": 1,
+       "help": "Say: \"Count back in 1,000s.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count back in 1,000s.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-pre-9.png",
+       "source_lesson": {
+        "id": "G3_Thousands",
+        "title": "Thousands",
+        "url": "/lessons/g3-thousands/",
+        "week": "W01",
+        "problem": "Exit ticket 1",
+        "helper": "ntrack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 8,
-     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 16"
+     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 17"
     },
     "post": {
      "name": "Version B",
      "paper": "g4-place-value/priority-post.pdf",
      "key": "g4-place-value/priority-post-key.pdf",
      "pages": 3,
-     "minutes": 8,
+     "minutes": 9,
      "items": [
       {
        "id": "G4_NBT_1-priority-post-1",
@@ -1834,6 +2000,46 @@
         "week": "W05",
         "problem": "Exit ticket 1",
         "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NBT_1-priority-post-9",
+       "n": 9,
+       "ccss": [
+        "4.NBT.A.1",
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1 · 4.NBT.A.2",
+       "prompt": "Each cube is 1,000. What number is shown?",
+       "form_prompt": "Each cube is 1,000. What number is shown?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3,000",
+       "accept": [
+        "3,000",
+        "3000"
+       ],
+       "paper_answer": "3,000",
+       "answer_full": "3,000",
+       "points": 1,
+       "help": "Say: \"Each cube is 1,000. What number is shown?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each cube is 1,000. What number is shown?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-post-9.png",
+       "source_lesson": {
+        "id": "G3_Thousands",
+        "title": "Thousands",
+        "url": "/lessons/g3-thousands/",
+        "week": "W01",
+        "problem": "You Do 1",
+        "helper": "thousands"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}

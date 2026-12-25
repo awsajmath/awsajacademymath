@@ -5964,7 +5964,7 @@
      "html": "quiz-g1-standard/w21.html",
      "key_html": "quiz-g1-standard/w21-key.html",
      "pages": 2,
-     "minutes": 6,
+     "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -5978,24 +5978,22 @@
        "slug": "k-subtraction-counting-back",
        "id": "K_Subtraction_counting_back",
        "title": "Subtraction - counting back"
+      },
+      {
+       "slug": "g1-add-three-1-digit-numbers",
+       "id": "G1_Add_three_1digit_numbers",
+       "title": "Add three 1-digit numbers"
+      },
+      {
+       "slug": "g1-subtract-across-10",
+       "id": "G1_Subtract_across_10",
+       "title": "Subtract across 10"
       }
      ],
      "gate": {
       "fail": 0,
       "warn": 8,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g1-standard W21",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-standard W21",
-        "rule": "count",
-        "msg": "4 questions (aim 7)"
-       },
        {
         "level": "WARN",
         "where": "quiz-g1-standard W21 1",
@@ -6028,13 +6026,25 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g1-standard W21 4",
+        "where": "quiz-g1-standard W21 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-standard W21 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-standard W21 6",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -6136,6 +6146,97 @@
       {
        "id": "quiz-g1-standard-w21-3",
        "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.A.2",
+        "1.OA.B.3"
+       ],
+       "prompt": "Work it out.",
+       "form_prompt": "Work it out.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "12",
+       "points": 1,
+       "help": "Work it out.",
+       "read_aloud": "Work it out.",
+       "model_boxes": false,
+       "answer_line": "9 + 2 + 1 =",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G1_Add_three_1digit_numbers",
+        "title": "Add three 1-digit numbers",
+        "url": "/lessons/g1-add-three-1-digit-numbers/",
+        "slug": "g1-add-three-1-digit-numbers",
+        "week": "W21",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-standard-w21-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Eman sees 15 birds. Some fly away. Now there are 7. How many fly away?",
+       "form_prompt": "Eman sees 15 birds. Some fly away. Now there are 7. How many fly away? 15 − ___ = 7",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Eman sees 15 birds. Some fly away. Now there are 7. How many fly away? What number is missing in 15 minus box equals 7?",
+       "read_aloud": "Eman sees 15 birds. Some fly away. Now there are 7. How many fly away? What number is missing in 15 minus box equals 7?",
+       "model_boxes": false,
+       "answer_line": "15 − ___ = 7",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G1_Subtract_across_10",
+        "title": "Subtract across 10",
+        "url": "/lessons/g1-subtract-across-10/",
+        "slug": "g1-subtract-across-10",
+        "week": "W21",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-standard-w21-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 20,
@@ -6168,7 +6269,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-standard/w21.html",
-        "cell": "youdo-2"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G1_Related_facts",
@@ -6188,8 +6289,8 @@
        }
       },
       {
-       "id": "quiz-g1-standard-w21-4",
-       "n": 4,
+       "id": "quiz-g1-standard-w21-6",
+       "n": 6,
        "section": "review",
        "review_of": {
         "week": 16,
@@ -6222,7 +6323,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-standard/w21.html",
-        "cell": "youdo-3"
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
@@ -6242,7 +6343,7 @@
        }
       }
      ],
-     "topic": "Count on and count back to 20"
+     "topic": "Count on and back; subtract across 10"
     },
     "w22": {
      "name": "Week 3 quiz",
@@ -6254,60 +6355,57 @@
      "key": "quiz-g1-standard/w22-key.pdf",
      "html": "quiz-g1-standard/w22.html",
      "key_html": "quiz-g1-standard/w22-key.html",
-     "pages": 1,
-     "minutes": 6,
+     "pages": 2,
+     "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g1-add-three-1-digit-numbers",
-       "id": "G1_Add_three_1digit_numbers",
-       "title": "Add three 1-digit numbers"
+       "slug": "g1-find-the-missing-number-within-20",
+       "id": "G1_Find_the_missing_number_within_20",
+       "title": "Find the missing number within 20"
       },
       {
-       "slug": "g1-subtract-across-10",
-       "id": "G1_Subtract_across_10",
-       "title": "Subtract across 10"
+       "slug": "g1-compare-number-sentences",
+       "id": "G1_Compare_number_sentences",
+       "title": "Compare number sentences"
+      },
+      {
+       "slug": "g1-missing-number-problems",
+       "id": "G1_Missing_number_problems",
+       "title": "Missing number problems"
+      },
+      {
+       "slug": "g1-word-problems-join-and-take-away",
+       "id": "G1_Word_problems_join_and_take_away",
+       "title": "Word problems: join and take away"
+      },
+      {
+       "slug": "g1-word-problems-put-together-and-take-apart",
+       "id": "G1_Word_problems_put_together_and_take_apart",
+       "title": "Word problems: put together and take apart"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 2,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-g1-standard W22",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-standard W22",
-        "rule": "count",
-        "msg": "4 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-standard W22 1",
+        "where": "quiz-g1-standard W22 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-g1-standard W22 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-standard W22 4",
+        "where": "quiz-g1-standard W22 7",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -6316,34 +6414,135 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "1.OA.A.2",
-        "1.OA.B.3"
+        "1.OA.D.8"
        ],
-       "prompt": "Work it out.",
-       "form_prompt": "Work it out.",
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 6 + ___ = 14",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "12",
+       "answer": "8",
        "accept": [
-        "12"
+        "8"
        ],
-       "paper_answer": "12",
-       "answer_full": "12",
+       "paper_answer": "8",
+       "answer_full": "8 (6 + 8 = 14)",
        "points": 1,
-       "help": "Work it out.",
-       "read_aloud": "Work it out.",
+       "help": "Find the missing number. What number is missing in 6 plus box equals 14?",
+       "read_aloud": "Find the missing number. What number is missing in 6 plus box equals 14?",
        "model_boxes": false,
-       "answer_line": "9 + 2 + 1 =",
+       "answer_line": "6 + ___ = 14",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-standard/w22.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G1_Find_the_missing_number_within_20",
+        "title": "Find the missing number within 20",
+        "url": "/lessons/g1-find-the-missing-number-within-20/",
+        "slug": "g1-find-the-missing-number-within-20",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "12": "14",
+        "9": "6"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-standard-w22-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.D.7"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 20 + 3 ___ 19 + 4",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "=",
+       "accept": [
+        "="
+       ],
+       "paper_answer": "20 + 3 = 19 + 4",
+       "answer_full": "20 + 3 = 19 + 4 (23 = 23)",
+       "points": 1,
+       "help": "Write <, > or =. What number is missing in 20 plus 3 box 19 plus 4?",
+       "read_aloud": "Write <, > or =. What number is missing in 20 plus 3 box 19 plus 4?",
+       "model_boxes": false,
+       "answer_line": "20 + 3 ___ 19 + 4",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G1_Add_three_1digit_numbers",
-        "title": "Add three 1-digit numbers",
-        "url": "/lessons/g1-add-three-1-digit-numbers/",
-        "slug": "g1-add-three-1-digit-numbers",
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "slug": "g1-compare-number-sentences",
+        "week": "W22",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4": "3",
+        "5": "4",
+        "29": "19",
+        "34": "23",
+        "30": "20"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-standard-w22-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.D.8"
+       ],
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 17 − ___ = 10 + 2",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Find the missing number. What number is missing in 17 minus box equals 10 plus 2?",
+       "read_aloud": "Find the missing number. What number is missing in 17 minus box equals 10 plus 2?",
+       "model_boxes": false,
+       "answer_line": "17 − ___ = 10 + 2",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G1_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/g1-missing-number-problems/",
+        "slug": "g1-missing-number-problems",
         "week": "W22",
         "problem": "You Do 2",
         "helper": ""
@@ -6357,54 +6556,110 @@
        }
       },
       {
-       "id": "quiz-g1-standard-w22-2",
-       "n": 2,
+       "id": "quiz-g1-standard-w22-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
-        "1.OA.C.6"
+        "1.OA.A.1"
        ],
-       "prompt": "Complete. What do you notice?",
-       "form_prompt": "Complete. What do you notice? 11 − 4 = (a) ___ 13 − 6 = (b) ___ 15 − 8 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Dana has 17 pencils. Dana gives away 9 pencils. Find how many pencils are left.",
+       "form_prompt": "Dana has 17 pencils. Dana gives away 9 pencils. Find how many pencils are left. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "7; 7; 7",
+       "answer": "8",
        "accept": [
-        "7; 7; 7",
-        "7, 7, 7"
+        "8"
        ],
-       "paper_answer": "7",
-       "answer_full": "7 · 7 · 7. The answers are all 7.",
+       "paper_answer": "17 − 9 = 8 pencils",
+       "answer_full": "17 − 9 = 8 pencils",
        "points": 1,
-       "help": "Complete. What do you notice? What is 11 minus 4? What is 13 minus 6?",
-       "read_aloud": "Complete. What do you notice? What is 11 minus 4? What is 13 minus 6?",
+       "help": "Dana has 17 pencils. Dana gives away 9 pencils. Find how many pencils are left.",
+       "read_aloud": "Dana has 17 pencils. Dana gives away 9 pencils. Find how many pencils are left.",
        "model_boxes": false,
-       "answer_line": "11 − 4 = ___ 13 − 6 = ___ 15 − 8 = ___",
-       "scoring": "teacher",
-       "picture": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g1-standard/w22.html",
+        "cell": "youdo-3"
+       },
        "source_lesson": {
-        "id": "G1_Subtract_across_10",
-        "title": "Subtract across 10",
-        "url": "/lessons/g1-subtract-across-10/",
-        "slug": "g1-subtract-across-10",
+        "id": "G1_Word_problems_join_and_take_away",
+        "title": "Word problems: join and take away",
+        "url": "/lessons/g1-word-problems-join-and-take-away/",
+        "slug": "g1-word-problems-join-and-take-away",
         "week": "W22",
-        "problem": "You Do 4",
+        "problem": "You Do 2",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "14": "17",
+        "6": "9"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
       },
       {
-       "id": "quiz-g1-standard-w22-3",
-       "n": 3,
+       "id": "quiz-g1-standard-w22-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "prompt": "There are 4 spoons and 8 forks. Find how many spoons and forks there are in all.",
+       "form_prompt": "There are 4 spoons and 8 forks. Find how many spoons and forks there are in all. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "4 + 8 = 12 things",
+       "answer_full": "4 + 8 = 12 things",
+       "points": 1,
+       "help": "There are 4 spoons and 8 forks. Find how many spoons and forks there are in all.",
+       "read_aloud": "There are 4 spoons and 8 forks. Find how many spoons and forks there are in all.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-standard/w22.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G1_Word_problems_put_together_and_take_apart",
+        "title": "Word problems: put together and take apart",
+        "url": "/lessons/g1-word-problems-put-together-and-take-apart/",
+        "slug": "g1-word-problems-put-together-and-take-apart",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "8": "4",
+        "7": "8"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-standard-w22-6",
+       "n": 6,
        "section": "review",
        "review_of": {
         "week": 20,
@@ -6457,8 +6712,8 @@
        }
       },
       {
-       "id": "quiz-g1-standard-w22-4",
-       "n": 4,
+       "id": "quiz-g1-standard-w22-7",
+       "n": 7,
        "section": "review",
        "review_of": {
         "week": 18,
@@ -6494,7 +6749,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-standard/w22.html",
-        "cell": "youdo-3"
+        "cell": "youdo-6"
        },
        "source_lesson": {
         "id": "G1_Tables",
@@ -6514,20 +6769,20 @@
        }
       }
      ],
-     "topic": "Add three numbers; subtract across 10"
+     "topic": "Missing numbers; word problems to 20"
     },
     "w23": {
      "name": "Week 4 quiz",
      "week": 23,
      "unit_week": 4,
      "block": "Operations & Algebraic Thinking",
-     "subtitle": "Addition and subtraction",
+     "subtitle": "Addition and subtraction · Multiplication and division",
      "paper": "quiz-g1-standard/w23.pdf",
      "key": "quiz-g1-standard/w23-key.pdf",
      "html": "quiz-g1-standard/w23.html",
      "key_html": "quiz-g1-standard/w23-key.html",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 6,
      "merged_weeks": [
       32,
       35
@@ -6547,14 +6802,9 @@
      ],
      "lessons": [
       {
-       "slug": "g1-compare-number-sentences",
-       "id": "G1_Compare_number_sentences",
-       "title": "Compare number sentences"
-      },
-      {
-       "slug": "g1-missing-number-problems",
-       "id": "G1_Missing_number_problems",
-       "title": "Missing number problems"
+       "slug": "g1-word-problems-how-many-more-how-many-fewer",
+       "id": "G1_Word_problems_how_many_more_how_many_fewer",
+       "title": "Word problems: how many more, how many fewer"
       },
       {
        "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
@@ -6574,35 +6824,29 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 3,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g1-standard W23",
-        "rule": "count",
-        "msg": "5 questions (aim 7)"
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
-        "where": "quiz-g1-standard W23 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "where": "quiz-g1-standard W23",
+        "rule": "count",
+        "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
         "where": "quiz-g1-standard W23 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-standard W23 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 2
      },
      "items": [
       {
@@ -6611,45 +6855,45 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "1.OA.D.7"
+        "1.OA.A.1"
        ],
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 20 + 3 ___ 19 + 4",
+       "prompt": "There are 11 apples and 6 oranges. Find how many fewer oranges there are than apples.",
+       "form_prompt": "There are 11 apples and 6 oranges. Find how many fewer oranges there are than apples. ? = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "=",
+       "answer": "5",
        "accept": [
-        "="
+        "5"
        ],
-       "paper_answer": "20 + 3 = 19 + 4",
-       "answer_full": "20 + 3 = 19 + 4 (23 = 23)",
+       "paper_answer": "11 − 6 = 5 fewer oranges",
+       "answer_full": "11 − 6 = 5 fewer oranges",
        "points": 1,
-       "help": "Write <, > or =. What number is missing in 20 plus 3 box 19 plus 4?",
-       "read_aloud": "Write <, > or =. What number is missing in 20 plus 3 box 19 plus 4?",
+       "help": "There are 11 apples and 6 oranges. Find how many fewer oranges there are than apples.",
+       "read_aloud": "There are 11 apples and 6 oranges. Find how many fewer oranges there are than apples.",
        "model_boxes": false,
-       "answer_line": "20 + 3 ___ 19 + 4",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g1-standard/w23.html",
+        "cell": "youdo-0"
+       },
        "source_lesson": {
-        "id": "G1_Compare_number_sentences",
-        "title": "Compare number sentences",
-        "url": "/lessons/g1-compare-number-sentences/",
-        "slug": "g1-compare-number-sentences",
+        "id": "G1_Word_problems_how_many_more_how_many_fewer",
+        "title": "Word problems: how many more, how many fewer",
+        "url": "/lessons/g1-word-problems-how-many-more-how-many-fewer/",
+        "slug": "g1-word-problems-how-many-more-how-many-fewer",
         "week": "W23",
-        "problem": "You Do 3",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "4": "3",
-        "5": "4",
-        "29": "19",
-        "34": "23",
-        "30": "20"
+        "16": "11",
+        "9": "6"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6659,51 +6903,6 @@
       {
        "id": "quiz-g1-standard-w23-2",
        "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.OA.D.8"
-       ],
-       "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 17 − ___ = 10 + 2",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
-       "accept": [
-        "5"
-       ],
-       "paper_answer": "5",
-       "answer_full": "5",
-       "points": 1,
-       "help": "Find the missing number. What number is missing in 17 minus box equals 10 plus 2?",
-       "read_aloud": "Find the missing number. What number is missing in 17 minus box equals 10 plus 2?",
-       "model_boxes": false,
-       "answer_line": "17 − ___ = 10 + 2",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G1_Missing_number_problems",
-        "title": "Missing number problems",
-        "url": "/lessons/g1-missing-number-problems/",
-        "slug": "g1-missing-number-problems",
-        "week": "W23",
-        "problem": "You Do 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g1-standard-w23-3",
-       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -6730,7 +6929,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-standard/w23.html",
-        "cell": "youdo-2"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G1_Word_problems_within_20_bar_models",
@@ -6754,58 +6953,63 @@
        }
       },
       {
-       "id": "quiz-g1-standard-w23-4",
-       "n": 4,
+       "id": "quiz-g1-standard-w23-3",
+       "n": 3,
        "section": "review",
        "review_of": {
         "week": 22,
         "gap": 1,
-        "lesson": "G1_Add_three_1digit_numbers"
+        "lesson": "G1_Word_problems_put_together_and_take_apart"
        },
        "ccss": [
-        "1.OA.A.2",
-        "1.OA.B.3"
+        "1.OA.A.1"
        ],
-       "prompt": "Work it out.",
-       "form_prompt": "Work it out.",
+       "prompt": "There are 11 chairs. 6 chairs are red. The rest are black. Find how many chairs are black.",
+       "form_prompt": "There are 11 chairs. 6 chairs are red. The rest are black. Find how many chairs are black. ? = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "17",
+       "answer": "5",
        "accept": [
-        "17"
+        "5"
        ],
-       "paper_answer": "17",
-       "answer_full": "17",
+       "paper_answer": "5 black chairs",
+       "answer_full": "5 black chairs (6 + 5 = 11)",
        "points": 1,
-       "help": "Work it out.",
-       "read_aloud": "Work it out.",
+       "help": "There are 11 chairs. 6 chairs are red. The rest are black. Find how many chairs are black.",
+       "read_aloud": "There are 11 chairs. 6 chairs are red. The rest are black. Find how many chairs are black.",
        "model_boxes": false,
-       "answer_line": "6 + 4 + 7 =",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g1-standard/w23.html",
+        "cell": "youdo-2"
+       },
        "source_lesson": {
-        "id": "G1_Add_three_1digit_numbers",
-        "title": "Add three 1-digit numbers",
-        "url": "/lessons/g1-add-three-1-digit-numbers/",
-        "slug": "g1-add-three-1-digit-numbers",
+        "id": "G1_Word_problems_put_together_and_take_apart",
+        "title": "Word problems: put together and take apart",
+        "url": "/lessons/g1-word-problems-put-together-and-take-apart/",
+        "slug": "g1-word-problems-put-together-and-take-apart",
         "week": "W22",
-        "problem": "You Do 3",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "12": "11",
+        "5": "6"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
       },
       {
-       "id": "quiz-g1-standard-w23-5",
-       "n": 5,
+       "id": "quiz-g1-standard-w23-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 18,
@@ -6836,7 +7040,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-standard/w23.html",
-        "cell": "youdo-4"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G1_Block_diagrams",
@@ -6856,7 +7060,7 @@
        }
       }
      ],
-     "topic": "Compare number sentences; word problems to 20"
+     "topic": "“How many more” and “how many fewer” problems"
     }
    }
   }

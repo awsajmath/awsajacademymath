@@ -2710,31 +2710,59 @@
 ]
 ],
 [
-22,
+21,
 "Add three 1-digit numbers",
 [
 "1.OA.A.2"
 ]
 ],
 [
-22,
+21,
 "Subtract across 10",
 [
 "1.OA.C.6"
 ]
 ],
 [
-23,
+22,
+"Find the missing number within 20",
+[
+"1.OA.D.8"
+]
+],
+[
+22,
 "Compare number sentences",
 [
 "1.OA.D.7"
 ]
 ],
 [
-23,
+22,
 "Missing number problems",
 [
 "1.OA.D.8"
+]
+],
+[
+22,
+"Word problems: join and take away",
+[
+"1.OA.A.1"
+]
+],
+[
+22,
+"Word problems: put together and take apart",
+[
+"1.OA.A.1"
+]
+],
+[
+23,
+"Word problems: how many more, how many fewer",
+[
+"1.OA.A.1"
 ]
 ],
 [
@@ -3203,13 +3231,43 @@
 ],
 [
 4,
+"Find and make number bonds to 20",
+[
+"2.OA.B.2",
+"1.OA.C.6"
+]
+],
+[
+4,
+"Near doubles",
+[
+"2.OA.B.2",
+"1.OA.C.6"
+]
+],
+[
+5,
+"Add within 20: pick a fast way",
+[
+"2.OA.B.2"
+]
+],
+[
+5,
+"Subtract within 20: think of the add fact",
+[
+"2.OA.B.2"
+]
+],
+[
+5,
 "Add and subtract 1s",
 [
 "2.NBT.B.5"
 ]
 ],
 [
-4,
+5,
 "Add and subtract 10s",
 [
 "2.NBT.B.5",
@@ -3217,7 +3275,7 @@
 ]
 ],
 [
-5,
+6,
 "Add and subtract 100s",
 [
 "2.NBT.B.7",
@@ -3225,7 +3283,7 @@
 ]
 ],
 [
-5,
+6,
 "Spot the pattern",
 [
 "2.NBT.B.5",
@@ -3233,14 +3291,14 @@
 ]
 ],
 [
-5,
+6,
 "Add 1s across a 10",
 [
 "2.NBT.B.5"
 ]
 ],
 [
-5,
+6,
 "Add 10s across a 100",
 [
 "2.NBT.B.7"
@@ -3261,7 +3319,7 @@
 ]
 ],
 [
-6,
+7,
 "Make connections",
 [
 "2.NBT.B.5",
@@ -3269,14 +3327,14 @@
 ]
 ],
 [
-6,
+7,
 "Add two numbers (no exchange)",
 [
 "2.NBT.B.7"
 ]
 ],
 [
-6,
+7,
 "Subtract two numbers (no exchange)",
 [
 "2.NBT.B.7"
@@ -3297,21 +3355,21 @@
 ]
 ],
 [
-7,
+8,
 "Subtract two 2-digit numbers (across a 10)",
 [
 "2.NBT.B.5"
 ]
 ],
 [
-7,
+8,
 "Subtract two numbers (across a 10)",
 [
 "2.NBT.B.7"
 ]
 ],
 [
-7,
+8,
 "Subtract two numbers (across a 100)",
 [
 "2.NBT.B.7"
@@ -3332,14 +3390,14 @@
 ]
 ],
 [
-8,
+9,
 "Complements to 100",
 [
 "2.NBT.B.5"
 ]
 ],
 [
-8,
+9,
 "Estimate answers",
 [
 "2.NBT.B.7",
@@ -3347,7 +3405,7 @@
 ]
 ],
 [
-8,
+9,
 "Inverse operations",
 [
 "2.NBT.B.7",
@@ -3370,32 +3428,9 @@
 ]
 ],
 [
-9,
+10,
 "Unit post-assessment · Addition and Subtraction",
 []
-],
-[
-9,
-"Hundreds",
-[
-"2.NBT.A.1"
-]
-],
-[
-9,
-"Break apart numbers to 100",
-[
-"2.NBT.A.1",
-"1.NBT.B.2"
-]
-],
-[
-10,
-"Represent numbers to 1,000",
-[
-"2.NBT.A.1",
-"2.NBT.A.3"
-]
 ],
 [
 10,
