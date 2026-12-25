@@ -12,6 +12,7 @@ lessons/papers/g[1-5]-*/
 lessons/guide3/
 lessons/player/res/
 lessons/player/paper_matches/
+lessons/steps-write/
 *.py
 *_test.js
 lessons/HANDOFF.md
