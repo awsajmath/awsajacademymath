@@ -704,8 +704,8 @@
         el.setAttribute('aria-selected', on ? 'true' : 'false');
         el.title = out ? `${m.full}: ${whereName(w)}. Tap to bring it into the tab` : w && w.tucked ? `${m.full}: tap to send it back out` : m.full;
         const pl = $('.tpl', el);
-        if (pl) { const st = !!w && w.where === 'stage'; pl.hidden = !on || (w && (w.where === 'float' || w.where === 'overlay'));
-          pl.innerHTML = ic(st ? 'small' : 'big'); pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title); }
+        if (pl) { const st = !!w && (w.where === 'stage' || isWide(w)); pl.hidden = !on || (w && (w.where === 'float' || w.where === 'overlay'));
+          pl.innerHTML = ic(st ? 'small' : 'big'); pl.title = placeTitle(w, st); pl.setAttribute('aria-label', pl.title); }
       });
       // Guide | Support | Tools (Tim, 22 Dec): the open tools sit on a second row, shown while Tools is chosen
       const nTools = S.tabs.filter(t => isTool(t.id)).length, tt = tabEl('tools'), inTools = S.active === 'tools' || isTool(S.active);
@@ -727,8 +727,32 @@
       $('#apCollapse').title = folded() ? 'Open the deck' : 'Fold the deck to a thin rail'; $('#apCollapse').setAttribute('aria-label', $('#apCollapse').title);
       $$('[data-open]').forEach(b => b.classList.toggle('primary', S.active === b.dataset.open && !folded()));
       Object.values(W).forEach(chromeBtns); supName(); supBadge(hostNote());
-      requestAnimationFrame(overflow);
+      requestAnimationFrame(overflow); toolWide();
     }
+    /* ---------------- the large tool window (Tim, 25 Dec, look B). A tool opens in the panel beside the slide; the large window
+       is only an option: its ⤢ button gives the tool the whole room between the pens and the edge, with the problem in one line
+       on top. The same button, "Back to the slide", or another tab gives the slide its room again. First the six tools that had the smallest pictures. */
+    const WIDE_TOOLS = new Set(['pvslide', 'equationbalance', 'countingstick', 'walkedge', 'ruletable', 'timeline']);
+    let twOn = false, twQ = null, twId = null;
+    function canWide(w) { return !!w && w.where === 'tab' && WIDE_TOOLS.has(w.k) && !S.two && !window.AWSAJ_TOOL_NARROW && innerWidth > 900; }
+    function isWide(w) { return canWide(w) && twId === w.id; }
+    function wide(id) { twId = id; render(); schedule(); }
+    function placeTitle(w, st) { return canWide(w) ? (st ? 'Back to the slide' : 'Larger window') : st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; }
+    function toolWide() {
+      const w = isTool(S.active) ? W[kOf(S.active)] : null, on = isWide(w) && !folded();
+      if (!on) twId = null;
+      if (on !== twOn) { twOn = on; root.classList.toggle('ap-tw', on); if (!on) twQ = null; setTimeout(fitHosted, 30); }
+      if (on) toolLine();
+    }
+    function toolLine() {
+      let el = $('#apTwLine'); if (!el) { el = h('div', ''); el.id = 'apTwLine'; el.innerHTML = '<b class="tw-n"></b><span class="tw-t"></span><button type="button" class="tw-x">Back to the slide</button>'; $('.tw-x', el).onclick = () => wide(null); deckBody.appendChild(el); }
+      let q = ''; try { q = String((P.currentProblem() || {}).key || '').replace(/^prereq-/, 'pre-'); } catch (e) { }
+      const A2 = window.AwsajSteps, key = q + ':' + N.cur(); if (key === twQ) return; twQ = key;
+      $('.tw-n', el).textContent = ''; $('.tw-t', el).textContent = '';
+      if (A2 && A2.line && q) A2.line(q).then(d => { if (twQ !== key || !d) return; $('.tw-n', el).textContent = d.n; $('.tw-t', el).innerHTML = d.html; twFit(el); });
+    }
+    // the whole problem in the line: a long one gets smaller words, then a second line
+    function twFit(el) { const t = $('.tw-t', el); el.classList.remove('tw-2'); t.style.fontSize = ''; for (let f = 24; f > 18 && t.scrollWidth > t.clientWidth + 1; f -= 1) t.style.fontSize = f + 'px'; if (t.scrollWidth > t.clientWidth + 1) el.classList.add('tw-2'); const v = el.offsetHeight + 'px'; if (root.style.getPropertyValue('--twh') !== v) { root.style.setProperty('--twh', v); setTimeout(fitHosted, 30); } }
     function overflow() {
       const r = scrollEl.getBoundingClientRect();
       const hidden = folded() ? 0 : $$('.ap-tab:not(.closing)', scrollEl).filter(e => { const b = e.getBoundingClientRect(); return b.right > r.right + 2 || b.left < r.left - 2; }).length;
@@ -898,8 +922,8 @@
         ['pointerdown'].forEach(t => { pl.addEventListener(t, e => e.stopPropagation()); fl.addEventListener(t, e => e.stopPropagation()); });
         const x = grp.querySelector('.x'); grp.insertBefore(fl, x); grp.insertBefore(pl, fl);
       }
-      const st = w.where === 'stage' || w.where === 'overlay';
-      pl.innerHTML = ic(st ? 'small' : 'big'); pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title);
+      const st = w.where === 'stage' || w.where === 'overlay' || isWide(w);
+      pl.innerHTML = ic(st ? 'small' : 'big'); pl.title = placeTitle(w, st); pl.setAttribute('aria-label', pl.title);
       pl.hidden = w.where === 'float';
       fl.innerHTML = ic(w.where === 'float' ? 'dockin' : 'float'); fl.title = w.where === 'float' ? 'Put it back in its tab' : 'Float this tool (or drag its title bar to an edge)'; fl.setAttribute('aria-label', fl.title);
     }
@@ -1099,7 +1123,7 @@
       render(); mount(w, { from }); schedule(); save();
       setTimeout(fitHosted, 40);
     }
-    function togglePlace(id) { const w = W[id]; if (!w) return; if (w.where === 'stage' || w.where === 'overlay') toTab(id); else toStage(id); }
+    function togglePlace(id) { const w = W[id]; if (!w) return; if (canWide(w)) { wide(isWide(w) ? null : id); return; } if (w.where === 'stage' || w.where === 'overlay') toTab(id); else toStage(id); }
     function popOut(id, at) {
       const w = W[id]; if (!w) return;
       const from = rect(w.el);
@@ -1411,6 +1435,11 @@
       try { t[1](c || undefined); } catch (e) { console.error(e); }
     }
     A.openTool = openTool;
+    // #slide=7&slides&tool=numberline (the search box, home/search.js): the tool opens with that problem's own set-up
+    const linkTool = (/[#&]tool=([a-z0-9_-]+)/i.exec(location.hash) || [])[1];
+    if (linkTool && TOOLS[linkTool]) { let n = 0; const t = setInterval(() => { const TK = window.AwsajTK; if (!(A.ready && (TK && TK.setupFor)) && ++n < 40) return; clearInterval(t);
+      let c = null; try { c = TK.wants(linkTool) && TK.setupFor(linkTool); } catch (e) { } openTool(c || linkTool);
+      try { history.replaceState(history.state, '', location.href.replace(/&tool=[a-z0-9_-]+/i, '')); } catch (e) { } }, 250); }
     // the guide's own tool buttons (best tools, Tools row, support card) open through the player: watch for panels (adopt)
 
     /* ================================================================ the bottom bar */
@@ -1501,9 +1530,10 @@
     $('#apNext').onclick = () => { released = false; P.step(1); };
     $('#apViews').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (b) setView(b.dataset.v); });
     function renderPos() {
-      const cp = P.currentProblem(), lab = curLabel();
+      const cp = P.currentProblem(), CU = window.AwsajCatch, cu = view === 'slides' && CU && CU.on && CU.pos ? CU.pos() : null, lab = cu ? cu[0] : curLabel();   // catchup.js
       let sub = '';
-      if (view === 'slides') sub = window.AwsajShort && window.AwsajShort.on() ? 'Group · ' + window.AwsajShort.pos() : `Slide ${N.cur() + 1} of ${P.slides.length}`;
+      if (cu) sub = cu[1];
+      else if (view === 'slides') sub = window.AwsajShort && window.AwsajShort.on() ? 'Group · ' + window.AwsajShort.pos() : `Slide ${N.cur() + 1} of ${P.slides.length}`;
       else { const q = N.sheetQ(); const n = P.sheetPages().length; sub = q ? `Page ${q.p + 1}${n ? ' of ' + n : ''}` : 'Sheet'; }
       $('#apPos').innerHTML = `<span>${esc(lab)}</span><small>${esc(sub)}</small>`;
       $('#apPos').title = cp && cp.text ? cp.text : lab;
@@ -1891,7 +1921,7 @@
     let bitsQ = 0;
     function renderBits() {
       cancelAnimationFrame(bitsQ);
-      bitsQ = requestAnimationFrame(() => { renderPos(); renderBest(); renderSupport(); renderContents(); camHTML(); syncInk(); });
+      bitsQ = requestAnimationFrame(() => { if (twOn) toolLine(); renderPos(); renderBest(); renderSupport(); renderContents(); camHTML(); syncInk(); });
     }
     // the guide changes with the slide, the picked box or the sheet problem: the bar and the tabs follow
     new MutationObserver(() => renderBits()).observe($('#guideBody'), { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });

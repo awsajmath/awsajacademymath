@@ -20,7 +20,7 @@ async function load(p, url, si) {
 }
 (async () => {
   const b = await chromium.launch();
-  const p = await (await b.newContext({ viewport: { width: 1366, height: 768 } })).newPage(); const errs = [];
+  const p = await (await b.newContext({ viewport: { width: 1366, height: 768 } })).newPage(); await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); const errs = [];
   p.on('pageerror', e => errs.push(String(e)));
   for (const slug of LESSONS) {
     await load(p, `lessons/${slug}/index.html?layout=aplus`);
