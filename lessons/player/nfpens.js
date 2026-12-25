@@ -117,7 +117,7 @@
     cv.addEventListener('contextmenu', e => e.preventDefault());
 
     /* ---- Magic: what can be colored, each with a name that is the same after the screen is drawn again */
-    const facts = () => [...root.querySelectorAll('.stage .fact, .stage .srow, .stage .sln, .stage .snm, .stage .csay, .stage .ctrk, .stage .sup')].filter(f => !f.parentElement.closest('.fact, .srow, .ctrk, .sup'));
+    const facts = () => [...root.querySelectorAll('.stage .fact, .stage .srow, .stage .sln, .stage .snm, .stage .csay, .stage .ctrk, .stage .sup, .stage .skc, .stage .sky')].filter(f => !f.parentElement.closest('.fact, .srow, .ctrk, .sup, .skc'));
     const inR = (r, x, y, m) => x >= r.left - m && x <= r.right + m && y >= r.top - m && y <= r.bottom + m;
     const SHAPES = 'rect,circle,ellipse,polygon,path';
     function shapesOf(f) { return [...f.querySelectorAll('svg')].flatMap(s => [...s.querySelectorAll(SHAPES)]); }
