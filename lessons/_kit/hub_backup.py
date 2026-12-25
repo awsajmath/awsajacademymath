@@ -23,7 +23,7 @@ GRADES = {'PK': '00 PK4', 'K': '01 Kindergarten', 'G1': '02 Grade 1', 'G2': '03 
 SITE = 'https://awsajmath.github.io/awsajacademymath/'
 PACES = ['Standard', 'Priority', 'Essential']
 LESSON_FILES = [('slides.pdf', '1 Slides'), ('guide.pdf', '2 Teacher guide'), ('papers.pdf', '3 Student papers'), ('keys.pdf', '4 Answer keys')]
-MADE_KB = {'slides.pdf': 1300, 'guide.pdf': 310, 'papers.pdf': 480, 'keys.pdf': 500, 'steps.pdf': 2270, 'fluency': 250}   # averages of sample lessons, for the size before they are made
+MADE_KB = {'slides.pdf': 1300, 'guide.pdf': 310, 'papers.pdf': 480, 'keys.pdf': 500, 'steps.pdf': 2270, 'fluency': 440}   # averages of sample lessons, for the size before they are made
 KIND = {'pre': 'Pre-assessment', 'post': 'Post-assessment', 's': 'Strand placement test'}
 
 
