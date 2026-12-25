@@ -26,6 +26,7 @@
   "2bc151b0a2": "32 = 8 × 4. / 4 × 25 = [100]. | 32 × 25 = 8 × [100] / = [800].",
   "683ea519e4": "1,010 is *1,000 and 10*. / I multiply each part, / then add. | 32 × 1,000 = [32,000]. / 32 × 10 = [320]. / [32,320] boxes.",
   "dfda985e66": "99 is 1 less than 100. / I *adjust*: / take away 1 group. | 63 × 100 = [6,300]. / [6,300] − 63 = [6,237].",
-  "717fa682d1": "I check each way. / × 5 is / *× 10, then halve*. | [True], [false], [true]. / 72 × 99 = 7,200 − 72."
+  "717fa682d1": "I check each way. / × 5 is / *× 10, then halve*. | [True], [false], [true]. / 72 × 99 = 7,200 − 72.",
+  "251ac2269e": "16 = 8 × 2. / I use *factors*. | 2 × 6 = [12]. / 8 × [12] = [96]."
  }
 }

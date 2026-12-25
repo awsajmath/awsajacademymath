@@ -1,0 +1,11 @@
+{
+ "id": "G1_Divide_by_2",
+ "module": "g1_divide_by_2",
+ "gap": "The Exit has no picture and asks for jumps of 2 or a 2 times fact. The I Dos only make groups or share with pictures.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-4"
+  ]
+ ]
+}

@@ -10,7 +10,7 @@
   {"n": 8, "say": "Count the gates in 5s, then the extra marks.", "ask": "How many is 1 gate and 3 marks?", "look_for": {"right": "8 (5 and 3)", "mistake": "Counts the gate as 1 and writes 4."}},
   {"n": 9, "say": "The 5th mark goes across.", "ask": "How many gates make 10?", "look_for": {"right": "2 gates and 2 marks (5, 10, 11, 12)", "mistake": "Draws 12 marks with no gates."}},
   {"n": 10, "say": "Tally one shape at a time.", "ask": "How many squares are there?", "look_for": {"right": "square 5, triangle 7, circle 3", "mistake": "Counts a shape twice: does not cross off each shape."}},
-  {"n": 11, "say": "Count the gates in 5s.", "ask": "How many gates are there?", "look_for": {"right": "17 (5, 10, 15, 16, 17)", "mistake": "Writes 5: counts each gate as 1, then the 2 marks."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many gates are there?", "look_for": {"right": "Dana: 17 (5, 10, 15, 16, 17)", "mistake": "Jassim: counts each gate as 1."}},
   {"n": 12, "say": "Close the gate on the 5th mark.", "ask": "How many marks make a gate?", "look_for": {"right": "1 gate and 1 mark", "mistake": "Draws 6 marks in a row: does not close the gate on the 5th."}},
   {"n": 13, "say": "Tally one shape at a time.", "ask": "How many triangles are there?", "look_for": {"right": "square 6, triangle 8, circle 4", "mistake": "Counts a shape twice: does not cross off each shape."}},
   {"n": 14, "say": "Compare the totals.", "ask": "Is 8 more than 6?", "look_for": {"right": "triangles (8 is more than 6)", "mistake": "Circles squares: picks the first row without comparing 8 and 6."}},

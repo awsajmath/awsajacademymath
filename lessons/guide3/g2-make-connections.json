@@ -10,7 +10,7 @@
   {"n": 8, "say": "I use 5 + 3 = 8 for the tens and the hundreds.", "ask": "What is 500 + 300?", "look_for": {"right": "80 (8 tens). 800 (8 hundreds).", "mistake": "Writes 8 for 50 + 30: forgets the answer is 8 tens."}},
   {"n": 9, "say": "The bar model shows the whole and the two parts.", "ask": "What is 900 − 500?", "look_for": {"right": "900. 400. (Also 400 + 500 = 900 and 900 − 400 = 500.)", "mistake": "Writes 900 − 500 = 1,400: adds instead of taking away."}},
   {"n": 10, "say": "Use 83 − 5 = 78 to help with the tens.", "ask": "What is 830 − 50?", "look_for": {"right": "780", "mistake": "Writes 825: takes away 5 ones, not 5 tens."}},
-  {"n": 11, "say": "Use 7 + 2 = 9 to help with the tens and hundreds.", "ask": "What is 70 + 20?", "look_for": {"right": "90. 900.", "mistake": "Writing 9, not 90."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 70 + 20?", "look_for": {"right": "Hessa: 90. 900.", "mistake": "Talal: forgets that the numbers are tens."}},
   {"n": 12, "say": "Count the tens in each fact before you circle.", "ask": "Is 50 + 60 = 111 true?", "look_for": {"right": "False (5 tens + 6 tens = 11 tens = 110). True. True.", "mistake": "Circles True for 50 + 60 = 111: thinks 11 tens is 111."}},
   {"n": 13, "say": "Use 35 + 24 = 59 to help you add in columns.", "ask": "What is 350 + 240?", "look_for": {"right": "590", "mistake": "Lining up 240 under the wrong columns."}},
   {"n": 14, "say": "Use 7 + 2 = 9 to help with the tens and hundreds.", "ask": "What is 70 + 20?", "look_for": {"right": "90. 900.", "mistake": "Writing 9, not 90."}},

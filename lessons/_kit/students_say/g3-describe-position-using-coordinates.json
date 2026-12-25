@@ -25,6 +25,8 @@
   "634fd36ef3": "The *first number* / tells across. | 5 is the [x-coordinate].",
   "90e871b027": "On the y-axis, 0 across. / On the x-axis, *0 up*. | G is at [(0, 5)]. / H is at [(4, 0)].",
   "91ecdb1fbe": "*Across* first, / then up. | The square is at [(7, 9)]. / The triangle is at [(3, 4)].",
-  "5e03f41c88": "A *vertex* is a corner. / Across first, then up. | The vertices are [(1, 6)], / [(3, 9)] and [(5, 6)]."
+  "5e03f41c88": "A *vertex* is a corner. / Across first, then up. | The vertices are [(1, 6)], / [(3, 9)] and [(5, 6)].",
+  "56f02b37e7": "*Across* first, / then up. | 2 across, 3 up / is [(2, 3)]. / [Sara] is right.",
+  "222911edac": "*Across* first, / then up. | 1 across, 3 up / is point [A]."
  }
 }

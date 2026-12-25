@@ -79,20 +79,21 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
-  "goal": "We find: the new coordinates after 1 right and 2 up.",
+  "goal": "We find: the new coordinates after 2 left and 4 down.",
   "steps": [
-   "Find B: 9 across, 6 up. B is (9, 6).",
-   "1 right changes the x-coordinate: 9 + 1 = 10.",
-   "2 up changes the y-coordinate: 6 + 2 = 8.",
-   "So the new coordinates are (10, 8)."
+   "Find B: 9 across, 7 up. B is (9, 7).",
+   "2 left changes the x-coordinate: 9 − 2 = 7.",
+   "4 down changes the y-coordinate: 7 − 4 = 3.",
+   "So the new coordinates are (7, 3)."
   ],
-  "why": "Right and left change the x-coordinate; up and down change the y-coordinate.",
+  "why": "Left and down go toward 0, so the numbers get smaller.",
   "say": [
-   "Right and up add.",
-   "Left and down subtract."
+   "Left: x gets smaller.",
+   "Down: y gets smaller.",
+   "The new point is (7, 3)."
   ],
-  "answer": "(10, 8)",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "(7, 3)",
+  "pic": {"first": 1, "make": [["Put a counter on (9, 7) on a grid mat.", {"k": "grid", "x": [0, 12], "y": [0, 10], "pts": [[9, 7, "B", "b"]], "arrows": []}], ["Slide it 2 squares left. What is x now?", {"k": "grid", "x": [0, 12], "y": [0, 10], "pts": [[9, 7, "B", "b"], [7, 7, "", "g"]], "arrows": [[9, 7, 7, 7, "2"]]}], ["Slide it 4 squares down. What is y now?", {"k": "grid", "x": [0, 12], "y": [0, 10], "pts": [[9, 7, "B", "b"], [7, 3, "?", "r"]], "arrows": [[9, 7, 7, 7, "2"], [7, 7, 7, 3, "4"]]}]], "see": [["Find B: 9 across, 7 up.", {"k": "grid", "x": [0, 12], "y": [0, 10], "pts": [[9, 7, "B", "b"]], "arrows": []}], ["Draw an arrow 2 left. x gets smaller.", [{"k": "grid", "x": [0, 12], "y": [0, 10], "pts": [[9, 7, "B", "b"]], "arrows": [[9, 7, 7, 7, "2"]]}, {"k": "eq", "rows": ["9 − 2 = ?"]}]], ["So draw an arrow 4 down. y gets smaller.", [{"k": "grid", "x": [0, 12], "y": [0, 10], "pts": [[9, 7, "B", "b"], [7, 3, "?", "r"]], "arrows": [[9, 7, 7, 7, "2"], [7, 7, 7, 3, "4"]]}, {"k": "eq", "rows": ["7 − 4 = ?"]}]]], "write": [{"k": "grid", "x": [0, 12], "y": [0, 10], "pts": [[9, 7, "B", "b"]], "arrows": []}, [{"k": "grid", "x": [0, 12], "y": [0, 10], "pts": [[9, 7, "B", "b"]], "arrows": [[9, 7, 7, 7, "2"]]}, {"k": "eq", "rows": ["9 − 2 = 7"]}], [{"k": "grid", "x": [0, 12], "y": [0, 10], "pts": [[9, 7, "B", "b"], [7, 3, "", "r"]], "arrows": [[9, 7, 7, 7, "2"], [7, 7, 7, 3, "4"]]}, {"k": "eq", "rows": ["7 − 4 = 3"]}], {"k": "grid", "x": [0, 12], "y": [0, 10], "pts": [[9, 7, "B", "b"], [7, 3, "(7, 3)", "r"]], "arrows": [[9, 7, 7, 7, "2"], [7, 7, 7, 3, "4"]]}]}
  },
  "wedo-0": {
   "goal": "We find: the new coordinates after 1 left and 2 down.",

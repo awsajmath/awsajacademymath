@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Add the 4 numbers, then share.",
-   "ask": "What is 3 + 9 + 6 + 10?",
+   "say": "Mean × number of items = total.",
+   "ask": "What is 6 × 5?",
    "look_for": {
-    "right": "3 + 9 + 6 + 10 = 28. 28 ÷ 4 = 7.",
-    "mistake": "Divides 28 by 3: miscounts how many numbers there are."
+    "right": "30",
+    "mistake": "Writing 11: adds 6 + 5."
    }
   },
   {
    "n": 10,
-   "say": "Level the towers with me.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the mean of 2, 6 and 4?",
    "look_for": {
-    "right": "4",
-    "mistake": "Writing 12: stops at the total."
+    "right": "Amna: 4",
+    "mistake": "Hamad: stops at the total."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Mean × number of items = total.",
-   "ask": "What is 6 × 5?",
+   "say": "Add the 4 numbers, then share.",
+   "ask": "What is 3 + 9 + 6 + 10?",
    "look_for": {
-    "right": "30",
-    "mistake": "Writing 11: adds 6 + 5."
+    "right": "3 + 9 + 6 + 10 = 28. 28 ÷ 4 = 7.",
+    "mistake": "Divides 28 by 3: miscounts how many numbers there are."
    }
   },
   {

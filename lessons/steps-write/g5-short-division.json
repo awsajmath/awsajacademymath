@@ -46,22 +46,22 @@
   "answer": "4,884 ÷ 4 = 1,221."
  },
  "ido-1": {
-  "goal": "We find: 5,291 ÷ 4 = ? r ?",
+  "goal": "We find: how many tables 859 guests need.",
   "steps": [
-   "Write 5,291 under the division bar and 4 in front.",
-   "Thousands: 5 ÷ 4 = 1 r 1. Write 1 above. Exchange: 1 small before the next digit.",
-   "Hundreds: 12 ÷ 4 = 3. Write 3 above.",
-   "Tens: 9 ÷ 4 = 2 r 1. Write 2 above. Exchange: 1 small before the next digit.",
-   "Ones: 11 ÷ 4 = 2 r 3. Write 2 above. 3 is left: write r 3.",
-   "So 5,291 ÷ 4 = 1,322 r 3."
+   "Divide the guests into groups of 6: 859 ÷ 6.",
+   "Hundreds: 8 ÷ 6 = 1 r 2. Write 1 above. Exchange: 2 small before the next digit.",
+   "Tens: 25 ÷ 6 = 4 r 1. Write 4 above. Exchange: 1 small before the next digit.",
+   "Ones: 19 ÷ 6 = 3 r 1. Write 3 above. 1 is left: write r 1.",
+   "143 tables are full. 1 guest is left. This guest needs a table too.",
+   "So we need 143 + 1 = 144 tables."
   ],
-  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "why": "143 tables seat 143 × 6 = 858 guests. The last guest needs 1 more table.",
   "say": [
-   "Divide each place from the left.",
-   "Write what is left small.",
-   "5,291 ÷ 4 = 1,322 r 3."
+   "859 ÷ 6 = 143 r 1.",
+   "1 guest is left.",
+   "1 more table: 144."
   ],
-  "answer": "5,291 ÷ 4 = 1,322 r 3."
+  "answer": "859 ÷ 6 = 143 r 1. We need 144 tables."
  },
  "ido-2": {
   "goal": "We find: 24,642 ÷ 6 = ?",

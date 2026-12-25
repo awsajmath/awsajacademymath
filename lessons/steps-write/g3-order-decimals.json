@@ -76,21 +76,23 @@
   "note": "Some numbers are only in the card picture or choice chips."
  },
  "ido-1": {
-  "goal": "We find: 5.21, 3.36, 4.23 and 3.53 in order, smallest first.",
+  "goal": "We find: 4.6, 4.46, 6.4 and 4.64 in order, smallest first.",
   "steps": [
-   "Line up the digits. Start at the left.",
-   "Compare the ones: 5, 3, 4 and 3.",
-   "3.36 and 3.53 have the same ones. Compare the tenths: 3 and 5.",
-   "So the order is 3.36, 3.53, 4.23, 5.21."
+   "Line up the digits. Write 0 in each empty hundredths place.",
+   "Compare the ones: 4, 4, 6 and 4. 6.4 is the greatest.",
+   "Compare the tenths of the other 3: 6, 4 and 6. 4.46 is the smallest.",
+   "4.60 and 4.64 have the same tenths. Compare the hundredths: 0 and 4.",
+   "So the order is 4.46, 4.6, 4.64, 6.4."
   ],
-  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "why": "4.6 is the same as 4.60. 60 hundredths is less than 64 hundredths.",
   "say": [
-   "Line up the digits.",
+   "Write 0 in the empty place.",
    "Start at the left.",
    "Same digits? Go to the next column."
   ],
-  "answer": "The order is 3.36, 3.53, 4.23, 5.21.",
-  "note": "Some numbers are only in the card picture or choice chips."
+  "answer": "The order is 4.46, 4.6, 4.64, 6.4.",
+  "keep": [{"k": "pv", "cols": "O . t h", "rows": ["4.60", "4.46", "6.40", "4.64"], "hl": ["h"]}, {"k": "pv", "cols": "O . t h", "rows": ["4.60", "4.46", "6.40", "4.64"], "hl": ["O"]}, {"k": "pv", "cols": "O . t h", "rows": ["4.60", "4.46", "6.40", "4.64"], "hl": ["t"]}, {"k": "pv", "cols": "O . t h", "rows": ["4.60", "4.64"], "hl": ["h"]}, {"k": "cards", "items": ["4.46", "4.6", "4.64", "6.4"], "w": 4}],
+  "pic": {"first": true, "make": [["Write each number on a card.", {"k": "cards", "items": ["4.6", "4.46", "6.4", "4.64"], "w": 4}], ["Build 4.6 and 4.64 with counters. Which one has no hundredths?", [{"k": "pv", "cols": "O . t h", "cnt": [{"O": 4, "t": 6}]}, {"k": "pv", "cols": "O . t h", "cnt": [{"O": 4, "t": 6, "h": 4}]}]], ["4.6 has 0 hundredths. Which is less, 4.6 or 4.64? Put all the cards in order.", {"k": "cards", "items": ["4.6", "4.46", "6.4", "4.64"], "w": 4}]], "see": [["Write the numbers in a chart. Look at the empty hundredths places.", {"k": "pv", "cols": "O . t h", "rows": ["4.6", "4.46", "6.4", "4.64"], "hl": ["h"]}], ["Write a 0 in each empty place. 4.6 is the same as 4.60.", {"k": "pv", "cols": "O . t h", "rows": ["4.60", "4.46", "6.40", "4.64"], "hl": ["h"]}], ["Look at the ones. Which number is the greatest?", {"k": "pv", "cols": "O . t h", "rows": ["4.60", "4.46", "6.40", "4.64"], "hl": ["O"]}], ["Now look at the tenths, then the hundredths. Which number is the smallest?", {"k": "pv", "cols": "O . t h", "rows": ["4.60", "4.46", "6.40", "4.64"], "hl": ["t", "h"]}], ["So write the numbers in order. Start with the smallest.", {"k": "pv", "cols": "O . t h", "rows": ["4.60", "4.46", "6.40", "4.64"], "hl": []}]]}
  },
  "wedo-2": {
   "goal": "We find: 1.42, 4.12, 1.24 and 2.41 in order, greatest first.",

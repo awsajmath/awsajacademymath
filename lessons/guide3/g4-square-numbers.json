@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Check if any array has the same rows and columns.",
-   "ask": "Is 12 a square number?",
+   "say": "I look for the same number of rows and columns.",
+   "ask": "100 is which number times itself?",
    "look_for": {
-    "right": "No. 12 makes only rectangles.",
-    "mistake": "Says Yes because 3 × 4 = 12."
+    "right": "10 × 10 = 10²; 18 makes only rectangles",
+    "mistake": "Writes 100 = 50²: thinks ² means times 2."
    }
   },
   {
    "n": 10,
-   "say": "5² is 5 times itself.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 5²?",
    "look_for": {
-    "right": "25",
-    "mistake": "Writes 10: multiplies 5 × 2."
+    "right": "Reem: 25",
+    "mistake": "Saad: multiplies 5 by 2."
    }
   },
   {

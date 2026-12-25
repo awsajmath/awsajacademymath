@@ -57,17 +57,19 @@
   "answer": "The book is heavier than the can."
  },
  "ido-1": {
-  "goal": "We find: <, > or = for 3 kg and 6 kg.",
+  "goal": "We find: <, > or = for 2 kg 400 g and 2 kg 900 g.",
   "steps": [
-   "3 is less than 6.",
-   "So write <: 3 kg < 6 kg."
+   "The kg are the same: 2 kg.",
+   "Look at the g. Compare the hundreds: 4 and 9.",
+   "400 is less than 900.",
+   "So write <: 2 kg 400 g < 2 kg 900 g."
   ],
   "why": "The open side of the sign faces the heavier amount.",
   "say": [
-   "Same unit, so I compare the numbers.",
-   "3 kg < 6 kg."
+   "The kilograms are the same,",
+   "so I compare the grams."
   ],
-  "answer": "3 kg < 6 kg."
+  "answer": "2 kg 400 g < 2 kg 900 g."
  },
  "ido-2": {
   "goal": "We find: <, > or = for 100 g and 100 kg.",
@@ -222,19 +224,17 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-5": {
-  "goal": "We find: <, > or = for 2 kg 400 g and 2 kg 900 g.",
+  "goal": "We find: <, > or = for 3 kg and 6 kg.",
   "steps": [
-   "The kg are the same: 2 kg.",
-   "Look at the g. Compare the hundreds: 4 and 9.",
-   "400 is less than 900.",
-   "So write <: 2 kg 400 g < 2 kg 900 g."
+   "3 is less than 6.",
+   "So write <: 3 kg < 6 kg."
   ],
   "why": "The open side of the sign faces the heavier amount.",
   "say": [
-   "The kilograms are the same,",
-   "so I compare the grams."
+   "Same unit, so I compare the numbers.",
+   "3 kg < 6 kg."
   ],
-  "answer": "2 kg 400 g < 2 kg 900 g."
+  "answer": "3 kg < 6 kg."
  },
  "wedo-0": {
   "goal": "We find: the mass on the scale.",

@@ -24,6 +24,7 @@
   "0002d47024": "Choice of 2: show only 20 and 15 first. Ask, does it end in 0?",
   "befd5093c8": "Fewer: do 1 × 10 = 2 × 5 only. Show 1 rod next to 2 fives.",
   "658d6933c5": "Choice of 2: show only 25 and 40. Ask, which ends in 0?",
-  "6b4020b290": "Fewer: do 7 × 10 = 70 only. Then ask, does 35 end in 0?"
+  "6b4020b290": "Fewer: do 7 × 10 = 70 only. Then ask, does 35 end in 0?",
+  "55cd932fdf": "Smaller: 1 × 10 = 2 × 5, then 2 × 10 = 4 × 5. Count the boxes."
  }
 }

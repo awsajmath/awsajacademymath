@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "4 is 4 wholes, so add it to the 3 wholes.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 3 2/5 + 4?",
    "look_for": {
-    "right": "3 + 4 = 7; 7 2/5",
-    "mistake": "Writes 3 6/5: adds 4 to the numerator."
+    "right": "Aisha: 3 + 4 = 7; 7 2/5",
+    "mistake": "Majid: adds 4 to the numerator."
    }
   },
   {

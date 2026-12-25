@@ -170,30 +170,21 @@
   }
  },
  "ido-1": {
-  "goal": "We find: the name of the shape.",
+  "goal": "We find: which shape rolls and which shape stacks.",
   "steps": [
-   "Look at this shape.",
-   "Touch each face. Flat or curved?",
-   "Trace this flat face. Is it long?",
-   "So this shape is a rectangular prism."
+   "This is a cylinder. Touch the side. Flat or curved?",
+   "It is curved, so it rolls. Now look at the rectangular prisms.",
+   "The faces are flat. Do they roll or stack?",
+   "So the cylinder rolls and the rectangular prism stacks."
   ],
-  "why": "A rectangular prism has flat faces. Some are long.",
+  "why": "A curved surface can roll. Flat faces can stack.",
   "say": [
-   "The faces are flat.",
-   "This shape is a rectangular prism."
+   "The cylinder is curved. It rolls.",
+   "The prism is flat. It stacks."
   ],
-  "answer": "This shape is a rectangular prism. It has flat faces.",
-  "pic": {
-   "fp": "zd44kw",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 270, 248.9], "marks": [["fill", 54, 196, 150, 42, "w"], ["t", 129, 216, "?", "k", 40]]},
-    {"k": "own", "crop": [-6, -6, 270, 248.9], "marks": [["t", 103, 113, "1", "k", 34], ["t", 218, 112, "2", "k", 34], ["t", 129, 50, "3", "k", 34], ["fill", 54, 196, 150, 42, "w"], ["t", 129, 216, "?", "k", 40]]},
-    {"k": "own", "crop": [-6, -6, 270, 248.9], "marks": [["path", "M14.0 138.7L191.3 174.1L191.3 86.4L14.0 51.1Z", "r"], ["fill", 54, 196, 150, 42, "w"], ["t", 129, 216, "?", "k", 40]]},
-    {"k": "own", "crop": [-6, -6, 270, 248.9], "marks": [["path", "M77.0 196h104a10 10 0 0 1 10 10v22a10 10 0 0 1 -10 10h-104a10 10 0 0 1 -10 -10v-22a10 10 0 0 1 10 -10Z", "b"]]}
-   ]
-  }
+  "answer": "The cylinder rolls. The rectangular prism stacks.",
+  "note": "A cylinder can stack too when it stands on its flat face.",
+  "keep": [{"k": "own", "crop": [-8, -8, 776.5, 293.4], "marks": [["path", "M143.1 133.4 L224.7 94.3 A40 40 0 0 0 190.1 22.1 L108.5 61.2", "r"]]}, {"k": "own", "crop": [-8, -8, 776.5, 293.4], "marks": [["arrow", 259.41752969676725, 64.17819267575734, 371.5107533661507, 107.01636732647714, "b"], ["ring", 507.25, -4.0, 226.0, 240.4]]}, {"k": "own", "crop": [-8, -8, 776.5, 341.4], "marks": [["arrow", 259.41752969676725, 64.17819267575734, 371.5107533661507, 107.01636732647714, "b"], ["ring", 507.25, -4.0, 226.0, 240.4], ["t", 620.25, 305.4, "?", "k", 34], ["t", 215.0, 305.4, "rolls", "k", 34]]}, {"k": "own", "crop": [-8, -8, 776.5, 341.4], "marks": [["arrow", 259.41752969676725, 64.17819267575734, 371.5107533661507, 107.01636732647714, "b"], ["t", 215.0, 305.4, "rolls", "b", 38], ["t", 620.25, 305.4, "stacks", "b", 38]]}]
  },
  "wedo-0": {
   "goal": "We find: the name of the shape.",

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Find the Girls row and the Car column.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many girls go by car?",
    "look_for": {
-    "right": "12 girls",
-    "mistake": "Reads 13: uses the Bus column."
+    "right": "Sara: 12 girls",
+    "mistake": "Khalid: reads the Bus column."
    }
   },
   {

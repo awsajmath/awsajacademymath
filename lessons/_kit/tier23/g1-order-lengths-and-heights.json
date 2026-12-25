@@ -25,6 +25,7 @@
   "b2bee80835": "Prerequisite first: say 1 m is 100 cm. Then compare 15 and 100.",
   "37df246fc5": "Fewer: check 8 cm and 12 cm only. Ask, longer than 10 cm? Then the rest.",
   "6519001e85": "Prerequisite first: say 1 m is 100 cm. Then compare 9 and 100.",
-  "71e8bb44d6": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "71e8bb44d6": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8be1ee187b": "Fewer: find only the shortest first. Then the longest. Then the one left."
  }
 }

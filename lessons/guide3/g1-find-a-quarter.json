@@ -9,7 +9,7 @@
   {"n": 7, "say": "Share into 4 equal groups, and 1 group is a fourth.", "ask": "What is a fourth of 12?", "look_for": {"right": "3. 12 shared into 4 equal groups is 3 each.", "mistake": "Says 6, finding half."}},
   {"n": 8, "say": "One group is the fourth.", "ask": "How many are in each group?", "look_for": {"right": "20 altogether, 5 in each group. A fourth of 20 is 5.", "mistake": "Writes 10, finding half."}},
   {"n": 9, "say": "Count 1 row of the array.", "ask": "What is a fourth of 16?", "look_for": {"right": "4", "mistake": "Writes 8, finding half."}},
-  {"n": 10, "say": "Share 8 into 4 equal groups.", "ask": "How many are in each group?", "look_for": {"right": "2", "mistake": "Writes 4, finding half."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many are in each group?", "look_for": {"right": "Dana: 2", "mistake": "Ali: finds half, not a fourth."}},
   {"n": 11, "say": "Halve 12, then halve again.", "ask": "What is half of 6?", "look_for": {"right": "6, then 3. A fourth of 12 is 3.", "mistake": "Stops at 6, finding only half."}},
   {"n": 12, "say": "A fourth and a half are not the same.", "ask": "What is a fourth of 8?", "look_for": {"right": "False. A fourth of 8 is 2. Half of 8 is 4.", "mistake": "Says True, mixing up half and fourth."}},
   {"n": 13, "say": "Write the same number in each part.", "ask": "What is a fourth of 20?", "look_for": {"right": "5 (5 in each part)", "mistake": "Writes 10, finding half."}},

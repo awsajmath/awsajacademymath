@@ -1,0 +1,224 @@
+{
+ "id": "G1_The_10_times_table",
+ "module": "g1_the_10_times_table",
+ "gap": "The second Exit question is a “10 times as old” problem. No I Do shows “times as old”.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Omar is 3 years old. Omar's aunt is 10 times as old. How old is Omar's aunt?\", svg=bar10(3, whole=\"\", cw=80, h=60, fs=28), work=AN(fr(\"3 × 10 = {B}\"), \"30\"), a=\"30 years old\", notes=\"10 times as old means × 10. 3 groups of 10: 10, 20, 30. The aunt is 30 years old.\")",
+   "g": {
+    "intro": "In this problem Omar's aunt is 10 times as old as Omar.",
+    "teach": "10 times as old means × 10. That is 3 groups of 10: 30.",
+    "how": [
+     "Omar is 3.",
+     "10 times as old means × 10.",
+     "Count the 10s in the bar: 10, 20, 30.",
+     "3 × 10 = 30."
+    ],
+    "say": "*10 times* as old / means × 10. | 3 × 10 = [30]. / Omar's aunt is [30] years old.",
+    "tier": "Smaller: a child is 1. A grown-up is 10 times as old: 10. Then 3.",
+    "watch": "Writing 13 (adding 10). Response: “10 times, not 10 more.”",
+    "concrete": [
+     "Put out 3 cubes: Omar's age.",
+     "Exchange each cube for a rod of 10: 10 times as many.",
+     "Count in 10s: 10, 20, 30."
+    ],
+    "visual": [
+     "Point to each 10 in the bar.",
+     "Count in 10s: 10, 20, 30.",
+     "Write 3 × 10 = 30."
+    ],
+    "words": "10 times as old: 3 × 10 = 30.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 3,
+      "each": 10
+     },
+     {
+      "k": "array",
+      "rows": 3,
+      "cols": 10
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 30,
+      "step": 10,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        10,
+        "+10"
+       ],
+       [
+        10,
+        20,
+        "+10"
+       ],
+       [
+        20,
+        30,
+        "+10"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "10 times as old means × 10, not add 10.",
+    "ask": "What does 10 times as old mean?",
+    "right": "3 × 10 = 30. 30 years old.",
+    "mistake": "Writes 13: adds 10 to 3."
+   },
+   "steps": {
+    "goal": "We find: how old is Omar's aunt? Omar is 3. The aunt is 10 times as old.",
+    "steps": [
+     "Omar is 3. 10 times as old means × 10.",
+     "3 × 10 is 3 groups of 10.",
+     "Count in 10s, 3 times: 10, 20, 30.",
+     "So 3 × 10 = 30. Omar's aunt is 30 years old."
+    ],
+    "why": "3 tens make 30.",
+    "say": [
+     "10 times as old means × 10.",
+     "3 × 10 = 30.",
+     "The aunt is 30 years old."
+    ],
+    "answer": "Omar's aunt is 30 years old.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Omar",
+        "parts": [
+         [
+          3,
+          "3",
+          "r"
+         ]
+        ]
+       },
+       {
+        "lab": "Aunt",
+        "n": [
+         10,
+         3,
+         "3",
+         "b"
+        ],
+        "top": "?"
+       }
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "grp",
+        3,
+        10,
+        {
+         "k": "box",
+         "t": "10"
+        }
+       ],
+       [
+        "eq",
+        "3 × 10 = ?",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        30,
+        10,
+        {
+         "j": [
+          [
+           0,
+           10,
+           "+10",
+           0
+          ],
+          [
+           10,
+           20,
+           "+10",
+           0
+          ],
+          [
+           20,
+           30,
+           "+10",
+           0
+          ]
+         ],
+         "m": {},
+         "l": 10
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         30,
+         10,
+         {
+          "j": [
+           [
+            0,
+            10,
+            "+10",
+            0
+           ],
+           [
+            10,
+            20,
+            "+10",
+            0
+           ],
+           [
+            20,
+            30,
+            "+10",
+            0
+           ]
+          ],
+          "m": {
+           "30": "b"
+          },
+          "l": 10
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "3 × 10 = {b:30} years old",
+         36
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "3 cubes and 3 ten rods"
+  }
+ }
+}

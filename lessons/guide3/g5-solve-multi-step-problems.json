@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Find all the seats first, then subtract the people.",
-   "ask": "How many seats are on 6 buses?",
+   "say": "Find all the pencils, subtract 75, then divide by 24.",
+   "ask": "15 pencils are left over. Do they fill a box?",
    "look_for": {
-    "right": "55 × 6 = 330 · 17 × 8 = 136 · 330 + 136 = 466 · 466 − 431 = 35 spare seats",
-    "mistake": "Stops at 466 seats: answers a different question."
+    "right": "No. 375 ÷ 24 = 15 r 15, so 15 full boxes.",
+    "mistake": "Writes 16: counts the box that is not full."
    }
   },
   {
    "n": 10,
-   "say": "Find the length of one tile first.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 40 ÷ 5?",
    "look_for": {
-    "right": "40 ÷ 5 = 8 cm long · 4 m = 400 cm · 400 ÷ 8 = 50 tiles",
-    "mistake": "Uses 4 m as 4 cm."
+    "right": "Rashid: 40 ÷ 5 = 8 cm long · 4 m = 400 cm · 400 ÷ 8 = 50 tiles",
+    "mistake": "Sara: changes meters to cm the wrong way."
    }
   },
   {

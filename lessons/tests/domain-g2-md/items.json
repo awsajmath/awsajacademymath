@@ -1026,22 +1026,26 @@
        ],
        "review": false,
        "ccss_label": "2.MD.A.3",
-       "prompt": "Find the length of the crayon.",
-       "form_prompt": "Find the length of the crayon. ___ inches",
+       "prompt": "Do not use a ruler. About how long is the crayon? Circle one.",
+       "form_prompt": "Do not use a ruler. About how long is the crayon? Circle one.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
+       "kind": "choice",
+       "choices": [
+        "2 inches",
+        "5 inches",
+        "12 inches"
+       ],
+       "answer": "5 inches",
        "accept": [
-        "5"
+        "5 inches"
        ],
        "paper_answer": "5 inches",
        "answer_full": "5 inches",
        "points": 1,
-       "help": "Say: \"Find the length of the crayon.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the length of the crayon.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Do not use a ruler. About how long is the crayon? Circle one.\" Point to the picture. Read the choices: \"2 inches\", \"5 inches\", \"12 inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Do not use a ruler. About how long is the crayon? Circle one.\" Point to the picture. Read the choices: \"2 inches\", \"5 inches\", \"12 inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ inches",
+       "answer_line": "2 inches 5 inches 12 inches",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-5.png",
@@ -1050,14 +1054,12 @@
         "title": "Measure and estimate in inches and feet",
         "url": "/lessons/g2-measure-and-estimate-in-inches-and-feet/",
         "week": "W13",
-        "problem": "Exit ticket 2",
+        "problem": "New question",
         "helper": "ruler",
         "slug": "g2-measure-and-estimate-in-inches-and-feet"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "5"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -1768,22 +1770,26 @@
        ],
        "review": false,
        "ccss_label": "2.MD.A.3",
-       "prompt": "Find the length of the crayon.",
-       "form_prompt": "Find the length of the crayon. ___ inches",
+       "prompt": "Do not use a ruler. About how long is the ribbon? Circle one.",
+       "form_prompt": "Do not use a ruler. About how long is the ribbon? Circle one.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
+       "kind": "choice",
+       "choices": [
+        "4 inches",
+        "1 inch",
+        "10 inches"
        ],
-       "paper_answer": "2 inches",
-       "answer_full": "2 inches",
+       "answer": "4 inches",
+       "accept": [
+        "4 inches"
+       ],
+       "paper_answer": "4 inches",
+       "answer_full": "4 inches",
        "points": 1,
-       "help": "Say: \"Find the length of the crayon.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the length of the crayon.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Do not use a ruler. About how long is the ribbon? Circle one.\" Point to the picture. Read the choices: \"4 inches\", \"1 inch\", \"10 inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Do not use a ruler. About how long is the ribbon? Circle one.\" Point to the picture. Read the choices: \"4 inches\", \"1 inch\", \"10 inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ inches",
+       "answer_line": "4 inches 1 inch 10 inches",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-5.png",
@@ -1792,14 +1798,12 @@
         "title": "Measure and estimate in inches and feet",
         "url": "/lessons/g2-measure-and-estimate-in-inches-and-feet/",
         "week": "W13",
-        "problem": "Exit ticket 2",
+        "problem": "New question",
         "helper": "ruler",
         "slug": "g2-measure-and-estimate-in-inches-and-feet"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",

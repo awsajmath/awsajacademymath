@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The millions and hundred thousands match.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which ten thousands digit is greater?",
    "look_for": {
-    "right": ">",
-    "mistake": "Writing < because 903 > 150."
+    "right": "Mariam: >",
+    "mistake": "Nasser: compares the last 3 digits first."
    }
   },
   {

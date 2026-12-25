@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Each full column is 10%.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How do we shade 74%?",
    "look_for": {
-    "right": "7 columns and 4 squares.",
-    "mistake": "Shades 4 columns and 7 squares: swaps the tens and the ones."
+    "right": "Dana: 7 columns and 4 squares.",
+    "mistake": "Omar: swaps the tens and the ones."
    }
   },
   {

@@ -1,0 +1,319 @@
+{
+ "id": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places",
+ "module": "g4_order_and_compare_any_decimals_with_up_to_3_decimal_places",
+ "gap": "The Exit puts 4 decimals in order and compares equal decimals (46.30 and 46.3). The I Do problems only compare 2 numbers that are not equal.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Write &gt;, &lt; or =. Then order from smallest to greatest.\", svg=pvrows([\"0.6\", \"0.56\", \"0.605\", \"0.65\"], zeros={0: [\"h\", \"th\"], 1: [\"th\"], 3: [\"th\"]}, cw=150, rh=36, fs=30), work=AN(fr(\"0.6 {B} 0.600\") + fr(\"{B}, {B}, {B}, {B}\"), \"=\", \"0.56\", \"0.6\", \"0.605\", \"0.65\"), a=\"=. 0.56, 0.6, 0.605, 0.65\", notes=\"The red 0s do not change the value: 0.6 = 0.600. Tenths: 5 is smallest. Then 0.600, 0.605, 0.650: compare the hundredths, then the thousandths.\")",
+   "g": {
+    "intro": "In this problem we order 4 decimals.",
+    "teach": "A 0 at the end does not change the value: 0.6 = 0.600. With 3 decimal places in each number, we compare from the left.",
+    "how": [
+     "Write 0s: 0.600, 0.560, 0.605, 0.650.",
+     "Tenths: 5 is less than 6, so 0.56 is first.",
+     "Hundredths: 0.65 has 5, so it is last.",
+     "Thousandths: 0.600 is less than 0.605."
+    ],
+    "say": "I give each number / *3 decimal places*. / I start at the left. | 0.6 [=] 0.600. / [0.56], [0.6], [0.605], [0.65].",
+    "tier": "Fewer: order 0.6, 0.56 and 0.65 first. Then put in 0.605.",
+    "watch": "Putting 0.6 first. Response: “0.6 is 0.600. Compare the tenths: 6 and 5.”",
+    "concrete": [
+     "Write each number on a card with 3 decimal places.",
+     "Build each one with place value counters.",
+     "Put the cards in order: tenths, then hundredths, then thousandths."
+    ],
+    "visual": [
+     "Write the 4 numbers in one chart. Add the 0s in red.",
+     "Ring the first column that is different."
+    ],
+    "words": "Do the red 0s change the value? Which column do we compare first?",
+    "best": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ],
+      "digits": "0.605"
+     },
+     {
+      "k": "numberline",
+      "from": 0.55,
+      "to": 0.66,
+      "step": 0.01,
+      "marks": [
+       0.56,
+       0.6,
+       0.605,
+       0.65
+      ],
+      "decimals": 3
+     },
+     {
+      "k": "thousandgrid",
+      "shaded": 605
+     }
+    ]
+   },
+   "g3": {
+    "say": "The red 0s do not change the value. Now compare from the left.",
+    "ask": "Which number is smallest?",
+    "right": "0.56: 5 tenths is less than 6 tenths.",
+    "mistake": "Puts 0.6 first: thinks fewer digits is smaller."
+   },
+   "steps": {
+    "goal": "We find: 0.6, 0.56, 0.605 and 0.65 in order, smallest first.",
+    "steps": [
+     "Line up the digits.",
+     "Write 0 in the empty places. 0.6 = 0.600: the value is the same.",
+     "The ones are the same. Compare the tenths: 0.56 has 5, so it is the smallest.",
+     "The other 3 have 6 tenths. Compare the hundredths: 0, 0 and 5. 0.65 is the greatest.",
+     "Compare the thousandths of 0.600 and 0.605: 0 is less than 5.",
+     "So the order is 0.56, 0.6, 0.605, 0.65."
+    ],
+    "why": "Start at the left. When the digits are the same, go to the next column.",
+    "say": [
+     "Write the 0s.",
+     "Start at the left.",
+     "Same digits? Go to the next column."
+    ],
+    "answer": "0.6 = 0.600. The order is 0.56, 0.6, 0.605, 0.65.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Make 0.6 and 0.605 with counters. Which one is greater?",
+       {
+        "k": "pv",
+        "cols": "O . t h th",
+        "cnt": [
+         {
+          "t": 6
+         },
+         {
+          "t": 6,
+          "th": 5
+         }
+        ]
+       }
+      ],
+      [
+       "Make 0.56 and 0.65 under them. Compare the tenths first.",
+       {
+        "k": "pv",
+        "cols": "O . t h th",
+        "cnt": [
+         {
+          "t": 6
+         },
+         {
+          "t": 6,
+          "th": 5
+         },
+         {
+          "t": 5,
+          "h": 6
+         },
+         {
+          "t": 6,
+          "h": 5
+         }
+        ],
+        "hl": [
+         "t"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Write 0 in the empty places. The value stays the same.",
+       {
+        "k": "pv",
+        "cols": "O . t h th",
+        "rows": [
+         "0.600",
+         "0.560",
+         "0.605",
+         "0.650"
+        ],
+        "ring": [
+         [
+          0,
+          "h"
+         ],
+         [
+          0,
+          "th"
+         ],
+         [
+          1,
+          "th"
+         ],
+         [
+          3,
+          "th"
+         ]
+        ]
+       }
+      ],
+      [
+       "Compare the tenths. One number has only 5 tenths.",
+       {
+        "k": "pv",
+        "cols": "O . t h th",
+        "rows": [
+         "0.600",
+         "0.560",
+         "0.605",
+         "0.650"
+        ],
+        "hl": [
+         "t"
+        ]
+       }
+      ],
+      [
+       "Compare the hundredths, then the thousandths, of the other 3.",
+       {
+        "k": "pv",
+        "cols": "O . t h th",
+        "rows": [
+         "0.600",
+         "0.605",
+         "0.650"
+        ],
+        "hl": [
+         "h",
+         "th"
+        ]
+       }
+      ],
+      [
+       "So write the 4 numbers in order, smallest first.",
+       {
+        "k": "eq",
+        "rows": [
+         "? < ? < ? < ?"
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "0.6",
+        "0.56",
+        "0.605",
+        "0.65"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "0.600",
+        "0.560",
+        "0.605",
+        "0.650"
+       ],
+       "ring": [
+        [
+         0,
+         "h"
+        ],
+        [
+         0,
+         "th"
+        ],
+        [
+         1,
+         "th"
+        ],
+        [
+         3,
+         "th"
+        ]
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "0.600",
+        "0.560",
+        "0.605",
+        "0.650"
+       ],
+       "hl": [
+        "t"
+       ],
+       "ring": [
+        [
+         1,
+         "t"
+        ]
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "0.600",
+        "0.605",
+        "0.650"
+       ],
+       "hl": [
+        "h"
+       ],
+       "ring": [
+        [
+         2,
+         "h"
+        ]
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "0.600",
+        "0.605"
+       ],
+       "hl": [
+        "th"
+       ]
+      },
+      [
+       {
+        "k": "pv",
+        "cols": "O . t h th",
+        "rows": [
+         "0.560",
+         "0.600",
+         "0.605",
+         "0.650"
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "0.56 < 0.6 < 0.605 < 0.65"
+        ],
+        "size": 30
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "4 number cards, 1 place value chart",
+   "show": [
+    "="
+   ]
+  }
+ }
+}

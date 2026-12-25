@@ -1,0 +1,11 @@
+{
+ "id": "PK_Copy_and_continue_patterns",
+ "module": "pk_copy_and_continue_patterns",
+ "gap": "The Exit first asks students to show the same pattern in a row below. Both I Do problems only ask what comes next.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-1"
+  ]
+ ]
+}

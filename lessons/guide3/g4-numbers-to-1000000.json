@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "We add to the ten thousands only.",
-   "ask": "What is the number now?",
+   "say": "420 goes before the comma. Thirty-six needs 3 digits: 036.",
+   "ask": "What is the number, and what is the 2 worth?",
    "look_for": {
-    "right": "436,320",
-    "mistake": "Writes 409,320: adds to the wrong place."
+    "right": "420,036; 20,000",
+    "mistake": "Writes 42,036: leaves out a 0."
    }
   },
   {
    "n": 10,
-   "say": "The comma goes between the 2 groups.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What number is shown?",
    "look_for": {
-    "right": "325,140",
-    "mistake": "Writes 32,5140: puts the comma in the wrong place."
+    "right": "Majid: 325,140",
+    "mistake": "Mariam: writes 325,000 and then 140."
    }
   },
   {

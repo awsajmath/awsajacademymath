@@ -31,21 +31,23 @@
   "answer": "More: 4,615, 3,715, 3,625, 3,616. Less: 2,615, 3,515, 3,605, 3,614."
  },
  "ido-1": {
-  "goal": "We find: 100 more than 4,907.",
+  "goal": "We find: ? is 100 more than 4,907, and 4,907 is 1,000 more than ?.",
   "steps": [
-   "100 is in the hundreds place.",
-   "Add 1 hundred: 9 + 1 = 10 hundreds.",
-   "Exchange 10 hundreds for 1 thousand.",
-   "Now 5 thousands, 0 hundreds, 0 tens, 7 ones.",
-   "So 100 more than 4,907 is 5,007."
+   "Add 1 hundred to 4,907: 9 + 1 = 10 hundreds.",
+   "Exchange 10 hundreds for 1 thousand. 100 more is 5,007.",
+   "4,907 is 1,000 more than the missing number. The missing number is smaller.",
+   "Go back: take 1 thousand away. 4 thousands become 3 thousands.",
+   "So 100 more than 4,907 is 5,007, and 4,907 is 1,000 more than 3,907."
   ],
-  "why": "10 hundreds make 1 thousand, so the thousands and hundreds both change.",
+  "why": "1,000 less undoes 1,000 more. Check: 3,907 + 1,000 = 4,907.",
   "say": [
    "10 hundreds make 1 thousand.",
-   "I exchange.",
-   "100 more than 4,907 is 5,007."
+   "1,000 more: go back 1,000.",
+   "The number is 3,907."
   ],
-  "answer": "100 more than 4,907 is 5,007."
+  "answer": "100 more than 4,907 is 5,007. 4,907 is 1,000 more than 3,907.",
+  "keep": [{"k": "gk", "p": [["eq", "9 hundreds + 1 hundred = {b:10} hundreds", 30]]}, {"k": "pv", "cols": "Th H T O", "rows": [["start", "4,907"], ["+ 100", "5,007"]], "same": true, "hl": ["Th", "H"]}, {"k": "pv", "cols": "Th H T O", "rows": [["number", "????"], ["+ 1,000", "4,907"]], "same": true}, {"k": "col", "op": "−", "rows": ["4,907", "1,000"], "ans": "3907", "heads": true}, {"k": "gk", "p": [["eq", "4,907 + 100 = {b:5,007}", 36], ["eq", "{b:3,907} + 1,000 = 4,907", 36]]}],
+  "pic": {"first": 1, "make": [["Build 4,907. Add 1 hundred counter. Now there are 10 hundreds.", {"k": "pv", "cols": "Th H T O", "rows": [["start", "4,907"], ["+ 100", "????"]], "same": true, "hl": ["H"]}], ["Exchange 10 hundreds for 1 thousand.", {"k": "gk", "p": [["eq", "10 hundreds = 1 thousand", 34]]}], ["Build 4,907 again. Take 1 thousand counter away.", {"k": "pv", "cols": "Th H T O", "rows": [["start", "4,907"], ["− 1,000", "?907"]], "same": true, "hl": ["Th"]}]], "see": [["Look at the hundreds: 9. Add 1 more. How many hundreds?", {"k": "pv", "cols": "Th H T O", "rows": [["start", "4,907"]], "same": true, "hl": ["H"]}], ["Look at the last line. 4,907 is 1,000 more. The missing number is smaller.", {"k": "gk", "p": [["eq", "? + 1,000 = 4,907", 36]]}]]}
  },
  "wedo-0": {
   "goal": "We find: 1 more than 1,239.",

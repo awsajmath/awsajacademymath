@@ -32,23 +32,22 @@
   "answer": "7 tenths = 0.7."
  },
  "ido-1": {
-  "goal": "We find: the number shown.",
+  "goal": "We find: the number and the value of the 9.",
   "steps": [
-   "Count the counters in each column. Write each count in its box.",
-   "Ones: 4. Tenths: 0. Hundredths: 6.",
-   "No tenths: write 0. The 0 holds the place.",
-   "Put the decimal point after the ones.",
-   "So the number is 4.06."
+   "Count each column. Ones: 2. Tenths: 0. Hundredths: 9.",
+   "Write a digit for each column. The number is 2.09.",
+   "Find the 9. It is in the hundredths column.",
+   "9 hundredths: 0 ones, 0 tenths, 9 hundredths.",
+   "So the value of the 9 is 0.09."
   ],
-  "why": "Each count is the digit in its column: 4 ones, 0 tenths and 6 hundredths is 4.06.",
+  "why": "The 9 counters are each 1 hundredth. 9 hundredths is 0.09.",
   "say": [
-   "Count each column.",
-   "The 0 holds the place.",
-   "Point after the ones.",
-   "The number is 4.06."
+   "The number is 2.09.",
+   "The 9 is in the hundredths.",
+   "Its value is 0.09."
   ],
-  "answer": "4 ones, 0 tenths, 6 hundredths. The number is 4.06.",
-  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+  "answer": "The number is 2.09. The value of the 9 is 0.09.",
+  "pic": {"first": 1, "make": [["Put 2 ones and 9 hundredths on the chart. Which column is empty?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "h": 9}]}], ["The tenths are empty. Write a 0 there. Read the number.", {"k": "pv", "rows": ["2.09"], "cols": "O . t h", "hl": ["t"]}], ["Take only the 9 counters. Each one is 0.01. How much are they?", {"k": "pv", "cols": "O . t h", "cnt": [{"h": 9}], "hl": ["h"]}]], "see": [["Draw the chart. Count each column.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "h": 9}]}], ["Write 2, 0 and 9. Where is the 9?", {"k": "pv", "rows": ["2.09"], "cols": "O . t h", "ring": [[0, "h"]]}], ["The 9 is in the hundredths. Write only its value.", {"k": "pv", "rows": ["2.09", "?.??"], "cols": "O . t h", "hl": ["h"]}]], "write": [{"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "h": 9}]}, {"k": "pv", "rows": ["2.09"], "cols": "O . t h"}, {"k": "pv", "rows": ["2.09"], "cols": "O . t h", "hl": ["h"], "ring": [[0, "h"]]}, {"k": "pv", "rows": ["2.09", "0.0?"], "cols": "O . t h", "hl": ["h"]}, {"k": "pv", "rows": ["2.09", "0.09"], "cols": "O . t h", "hl": ["h"]}]}
  },
  "wedo-3": {
   "goal": "We decide: which number has 5 in the tenths?",

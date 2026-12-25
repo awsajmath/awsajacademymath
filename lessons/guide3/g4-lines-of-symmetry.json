@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Each square needs a partner the same distance from the line.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which squares do you shade?",
    "look_for": {
-    "right": "The mirror image on the right: each shaded square has a partner the same distance from the line (7 squares shaded).",
-    "mistake": "Copies the shape without flipping it, so the squares do not mirror the line."
+    "right": "Rashid: The mirror image on the right: each shaded square has a partner the same distance from the line (7 squares shaded).",
+    "mistake": "Amna: copies the shape and does not flip it."
    }
   },
   {

@@ -25,6 +25,8 @@
   "ece87cbdbc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "9e51e62545": "Pattern first: count in 7s to 56: 7, 14, 21, 28, 35, 42, 49, 56.",
   "286eea23db": "Fewer: do 3 is a factor of 27 only. Then 5 and 32.",
-  "1f405e77a2": "Give the first step: 2 × 3 × 7 = 42 is written. Student doubles it."
+  "1f405e77a2": "Give the first step: 2 × 3 × 7 = 42 is written. Student doubles it.",
+  "93359f53e6": "Give the first step: 1 × 22 is written. Student tries 2.",
+  "4937d8169a": "Fewer: do the bug for 19 only. Try to make 2, 3 and 4 equal rows with 19 counters."
  }
 }

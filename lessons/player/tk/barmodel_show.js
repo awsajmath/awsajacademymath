@@ -81,7 +81,7 @@
       if (n > show) { g += last ? M('nq', tick(n, '?', C.q[1])) : ''; return; }
       const a = xs[i], b = xs[n], h = Math.min(34, Math.abs(b - a) * 0.4), col = c1 || C.g[1], u = back ? -1 : 1;
       g += `<path data-m="hop" d="M${f2(a)} ${y - 4} Q${f2((a + b) / 2)} ${f2(y - 4 - 2 * h)} ${f2(b)} ${y - 4}" fill="none" stroke="${col}" stroke-width="4" stroke-linecap="round"/>`;
-      g += M('land', `<path d="M${f2(b)} ${y - 2} l${-13 * u} -5 l${6 * u} -9 Z" fill="${col}"/>` + tx((a + b) / 2, y - h - 20, (j < 0 ? '−' : '+') + F(Math.abs(j)), { sz: 22, c: col }) + tick(n, last && !ans ? '?' : F(L[n]), last ? (ans ? BL : C.q[1]) : OUT));
+      g += M('land', `<path d="${TK.util.jumpHead(a, y - 4, (a + b) / 2, y - 4 - 2 * h, b, y - 4, 4)}" fill="${col}"/>` + tx((a + b) / 2, y - h - 20, (j < 0 ? '−' : '+') + F(Math.abs(j)), { sz: 22, c: col }) + tick(n, last && !ans ? '?' : F(L[n]), last ? (ans ? BL : C.q[1]) : OUT));
     });
     return g;
   }

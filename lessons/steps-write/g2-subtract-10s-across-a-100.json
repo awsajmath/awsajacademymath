@@ -47,21 +47,22 @@
   "answer": "330 − 60 = 270."
  },
  "ido-1": {
-  "goal": "We find: 430 − 80. Jump back to the hundred.",
+  "goal": "We find: 528 − 60.",
   "steps": [
-   "The hundred before 430 is 400.",
-   "Split 80 into 30 and 50.",
-   "Jump − 30: 430 − 30 = 400.",
-   "Jump − 50: 400 − 50 = 350.",
-   "So 430 − 80 = 350."
+   "528 has 2 tens. Break apart 60 into 20 and 40.",
+   "Jump back 20: 528 − 20 = 508. The 8 ones stay.",
+   "Jump back 40 more: 508 − 40 = 468.",
+   "So 528 − 60 = 468."
   ],
-  "why": "30 and 50 make 80, and the jumps go 430, 400, 350.",
+  "why": "20 and 40 make 60. We take away only tens, so the ones digit is still 8.",
   "say": [
-   "The hundred before is 400.",
-   "Split 80 into 30 and 50.",
-   "430 − 80 = 350."
+   "60 is 20 and 40.",
+   "528 back 20 is 508.",
+   "508 back 40 is 468."
   ],
-  "answer": "430 − 80 = 350."
+  "answer": "528 − 60 = 468.",
+  "keep": [{"k": "gk", "p": [["pw", "60", ["20", "40"]]]}, {"k": "open", "stops": ["?", "508", "528"], "at": [0, 66.7, 100], "jumps": [[2, 1, "−20"]]}, {"k": "open", "stops": ["468", "508", "528"], "at": [0, 66.7, 100], "jumps": [[2, 1, "−20"], [1, 0, "−40"]]}, [{"k": "open", "stops": ["468", "508", "528"], "at": [0, 66.7, 100], "jumps": [[2, 1, "−20"], [1, 0, "−40"]]}, {"k": "eq", "rows": ["528 − 60 = 468"]}]],
+  "pic": {"first": true, "make": [["Make 528: 5 hundred flats, 2 ten rods, 8 cubes. Take the 2 rods away.", {"k": "gk", "p": [["b10", 5, 2, 8, {"x": [0, 2, 0]}]]}], ["Exchange 1 flat for 10 rods.", {"k": "gk", "p": [["b10", 4, 10, 8, {}]]}], ["Take 4 more rods away. Now you have taken 6 tens.", {"k": "gk", "p": [["b10", 4, 10, 8, {"x": [0, 4, 0]}]]}]], "see": [["Start at 528. Jump back 2 tens. Where do you land?", {"k": "open", "stops": ["", "?", "528"], "at": [0, 66.7, 100], "jumps": [[2, 1, "−20"]]}], ["Look at the ones. The 8 ones stay the same.", {"k": "pv", "cols": "H T O", "rows": ["528"], "hl": ["O"]}], ["So jump back 40 more. Where do you land?", {"k": "open", "stops": ["?", "508", "528"], "at": [0, 66.7, 100], "jumps": [[2, 1, "−20"], [1, 0, "−40"]]}]]}
  },
  "wedo-0": {
   "goal": "We find: 247 − 70. Fill in the jumps.",

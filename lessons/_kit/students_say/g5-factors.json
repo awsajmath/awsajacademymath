@@ -28,6 +28,7 @@
   "13ef31332c": "A number with only *2 factors* / is prime. | 21, 22 and 24 have more. / Eman's number is [23].",
   "5530455d93": "A number with only *2 factors* / is prime. | [21], [22] and [24] have more. / Eman's number is [23].",
   "37ca7895d6": "A *factor* divides exactly. | 7 × [4] = 28. / So 7 [is] a factor of 28.",
-  "b34c91e283": "Factors are / *whole numbers*. | 3.5 is [not] a factor. / The factors of 21 are / [1], [3], [7] and [21]."
+  "b34c91e283": "Factors are / *whole numbers*. | 3.5 is [not] a factor. / The factors of 21 are / [1], [3], [7] and [21].",
+  "d3b94362c4": "Factors come in *pairs*. | 2 × [10] = 20. / 4 × [5] = 20. / Factors: 1, 2, 4, [5], [10], 20."
  }
 }

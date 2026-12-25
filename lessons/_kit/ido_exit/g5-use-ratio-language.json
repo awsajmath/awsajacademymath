@@ -1,0 +1,403 @@
+{
+ "id": "G5_Use_ratio_language",
+ "module": "g5_use_ratio_language",
+ "gap": "The Exit gives \"for every 1 red, 5 green\" and the number of green, and asks for the number of red. No I Do or We Do uses a ratio this way.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"For every 1 blue counter, there are 6 orange counters. There are 18 orange counters. How many blue counters?\",\n svg=__import__(\"defs._cc_b6\", fromlist=[\"hstack\"]).hstack(groups([(1, BLU), (6, ORANGE)], 1, r=18), crow([(18, ORANGE)], r=18, per=6), gap=50),\n work=AN(frs(\"18 ÷ 6 = {B} groups\", \"There are {B} blue counters.\"), \"3\", \"3\"), a=\"18 ÷ 6 = 3 groups. There are 3 blue counters.\",\n notes=\"1 group has 1 blue and 6 orange. 18 orange make 18 ÷ 6 = 3 groups. Each group needs 1 blue, so there are 3 blue.\")",
+   "g": {
+    "intro": "In this problem we know the orange. We find the blue.",
+    "teach": "1 group has 1 blue and 6 orange. 18 orange make 3 groups of 6. Each group has 1 blue, so there are 3 blue.",
+    "how": [
+     "Look at 1 group: 1 blue, 6 orange.",
+     "Ring the 18 orange in groups of 6: 3 groups.",
+     "Put 1 blue with each group.",
+     "Count the blue: 3."
+    ],
+    "say": "For every *1 blue*, / there are *6 orange*. | 18 ÷ 6 = [3] groups. / Each group has 1 blue. / There are [3] blue.",
+    "tier": "Partly done: 1 group of 6 orange is ringed. Student rings the next groups and puts 1 blue with each.",
+    "watch": "Writing 108 (18 × 6). Response: “Is there more blue or more orange? Make groups of 6.”",
+    "concrete": [
+     "Put 18 orange counters on the table.",
+     "Put 6 orange in each cup until none are left: 3 cups.",
+     "Put 1 blue in each cup. Count the blue: 3."
+    ],
+    "visual": [
+     "Draw 18 orange dots. Ring every 6.",
+     "Draw 1 blue dot in each ring: 3 blue."
+    ],
+    "words": "How many groups of 6 orange? Each group gets 1 blue.",
+    "best": [
+     {
+      "k": "ratiotable",
+      "rows": [
+       "blue",
+       "orange"
+      ],
+      "pairs": [
+       [
+        1,
+        6
+       ],
+       [
+        "?",
+        18
+       ]
+      ],
+      "answers": [
+       3
+      ]
+     },
+     {
+      "k": "equalgroups",
+      "groups": 3,
+      "each": 6,
+      "total": 18,
+      "item": "counters"
+     },
+     {
+      "k": "array",
+      "rows": 3,
+      "cols": 6
+     }
+    ]
+   },
+   "g3": {
+    "say": "I make groups of 6 orange. Each group needs 1 blue.",
+    "ask": "How many groups of 6 are in 18?",
+    "right": "18 ÷ 6 = 3 groups, so 3 blue counters.",
+    "mistake": "Writes 108: multiplies 18 by 6."
+   },
+   "steps": {
+    "goal": "We find: how many blue counters go with 18 orange.",
+    "steps": [
+     "1 group has 1 blue and 6 orange.",
+     "There are 18 orange. How many groups of 6?",
+     "18 ÷ 6 = 3. There are 3 groups.",
+     "So put 1 blue with each group. There are 3 blue counters."
+    ],
+    "why": "Every group has 1 blue, so the number of groups is the number of blue.",
+    "say": [
+     "1 blue for 6 orange.",
+     "18 orange make 3 groups.",
+     "3 groups: 3 blue."
+    ],
+    "answer": "18 ÷ 6 = 3 groups. There are 3 blue counters.",
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "blue",
+       "orange"
+      ],
+      "rows": [
+       [
+        "1",
+        "6"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "tab",
+       "head": [
+        "blue",
+        "orange"
+       ],
+       "rows": [
+        [
+         "1",
+         "6"
+        ],
+        [
+         "?",
+         "18"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "18 ÷ 6 = ?"
+       ],
+       "size": 36
+      }
+     ],
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             1,
+             "e"
+            ]
+           ]
+          ],
+          [
+           "cu",
+           [
+            [
+             6,
+             "o"
+            ]
+           ],
+           {
+            "per": 3
+           }
+          ]
+         ],
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             1,
+             "e"
+            ]
+           ]
+          ],
+          [
+           "cu",
+           [
+            [
+             6,
+             "o"
+            ]
+           ],
+           {
+            "per": 3
+           }
+          ]
+         ],
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             1,
+             "e"
+            ]
+           ]
+          ],
+          [
+           "cu",
+           [
+            [
+             6,
+             "o"
+            ]
+           ],
+           {
+            "per": 3
+           }
+          ]
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "18 ÷ 6 = 3 groups"
+       ],
+       "size": 36
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "col",
+         [
+          "cu",
+          [
+           [
+            1,
+            "b"
+           ]
+          ]
+         ],
+         [
+          "cu",
+          [
+           [
+            6,
+            "o"
+           ]
+          ],
+          {
+           "per": 3
+          }
+         ]
+        ],
+        [
+         "col",
+         [
+          "cu",
+          [
+           [
+            1,
+            "b"
+           ]
+          ]
+         ],
+         [
+          "cu",
+          [
+           [
+            6,
+            "o"
+           ]
+          ],
+          {
+           "per": 3
+          }
+         ]
+        ],
+        [
+         "col",
+         [
+          "cu",
+          [
+           [
+            1,
+            "b"
+           ]
+          ]
+         ],
+         [
+          "cu",
+          [
+           [
+            6,
+            "o"
+           ]
+          ],
+          {
+           "per": 3
+          }
+         ]
+        ]
+       ]
+      ]
+     }
+    ],
+    "makePics": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          18,
+          "o"
+         ]
+        ],
+        {
+         "per": 9
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "col",
+         [
+          "cu",
+          [
+           [
+            1,
+            "e"
+           ]
+          ]
+         ],
+         [
+          "cu",
+          [
+           [
+            6,
+            "o"
+           ]
+          ],
+          {
+           "per": 3
+          }
+         ]
+        ],
+        [
+         "col",
+         [
+          "cu",
+          [
+           [
+            1,
+            "e"
+           ]
+          ]
+         ],
+         [
+          "cu",
+          [
+           [
+            6,
+            "o"
+           ]
+          ],
+          {
+           "per": 3
+          }
+         ]
+        ],
+        [
+         "col",
+         [
+          "cu",
+          [
+           [
+            1,
+            "e"
+           ]
+          ]
+         ],
+         [
+          "cu",
+          [
+           [
+            6,
+            "o"
+           ]
+          ],
+          {
+           "per": 3
+          }
+         ]
+        ]
+       ]
+      ]
+     }
+    ],
+    "seePics": [
+     -1,
+     -1
+    ]
+   },
+   "materials": "3 blue counters, 18 orange counters, 3 cups"
+  }
+ }
+}

@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "An edge is a line, and a vertex is a point.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is an edge a line or a point?",
    "look_for": {
-    "right": "B. The red lines are the edges. A shows the vertices. C shows faces.",
-    "mistake": "Picks A, the corner points."
+    "right": "Majid: B. The red lines are the edges. A shows the vertices. C shows faces.",
+    "mistake": "Mariam: picks vertices, not edges."
    }
   },
   {

@@ -25,6 +25,8 @@
   "9a928b2fda": "Give the first step: 6 dots are marked in a ring. Student joins them in order.",
   "b3a6fddcc9": "Fewer: check 2 shapes only, A and B. Ask, closed? straight sides?",
   "25f847c0d0": "Choice of 2: point to a straight side and the curved side. Ask, which one is not allowed?",
-  "027dc485e3": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "027dc485e3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "85144cd27f": "Fewer: draw the bottom side only, 4 squares like the top. Then the left side.",
+  "c271f14bbb": "Partly done: the top side is drawn. Student draws the other 3 sides."
  }
 }

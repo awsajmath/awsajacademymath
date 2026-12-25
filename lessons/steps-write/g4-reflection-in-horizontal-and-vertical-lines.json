@@ -49,21 +49,22 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
-  "goal": "We find: the vertices of the reflected triangle.",
+  "goal": "We find: the reflected triangle, and the coordinate that stays the same.",
   "steps": [
-   "(1, 2) is 4 squares left of the line. Count 4 right of it.",
-   "(3, 2) and (3, 5) are 2 squares left of the line. Count 2 right of it.",
-   "Each new vertex stays in the same row.",
-   "So the image vertices are (9, 2), (7, 2), (7, 5). Join them."
+   "A (1, 6) is 4 squares left of the line.",
+   "The image A′ is 4 squares right of the line, in the same row.",
+   "Do the same with (4, 6) and (4, 3): 1 square right of the line.",
+   "Join the vertices. A′ is (9, 6).",
+   "So look at (1, 6) and (9, 6). x changes. The y-coordinate stays the same."
   ],
-  "why": "A reflection is a flip: each vertex is the same distance from the mirror line on the other side.",
+  "why": "In a vertical line, a point moves across. It does not move up or down, so y stays the same.",
   "say": [
    "Same distance from the line.",
-   "On the other side.",
-   "(9, 2), (7, 2), (7, 5)."
+   "Same row.",
+   "The y-coordinate stays the same."
   ],
-  "answer": "Image vertices (9, 2), (7, 2), (7, 5).",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "A′ is (9, 6). The y-coordinate stays the same.",
+  "pic": {"first": 1, "make": [["Copy the triangle on grid paper. Fold the paper on the dashed line.", {"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}], "pts": [[1, 6, "A", "r"]], "arrows": []}], ["Push a pin through A. Open the paper. The hole is A′.", {"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}], "pts": [[1, 6, "A", "r"], [9, 6, "?", "r"]], "arrows": []}], ["Push a pin through the other 2 vertices. Join the holes.", {"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}, {"p": [[9, 6], [6, 6], [6, 3]], "c": "y"}], "pts": [[1, 6, "A", "r"], [9, 6, "A′", "r"]], "arrows": []}]], "see": [["Count from A to the line: 4 squares.", {"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}], "pts": [[1, 6, "A", "r"]], "arrows": [[1, 6, 5, 6, "4"]]}], ["Count 4 squares on the other side. Stay in the same row.", {"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}], "pts": [[1, 6, "A", "r"], [9, 6, "?", "r"]], "arrows": [[1, 6, 5, 6, "4"], [5, 6, 9, 6, "4"]]}], ["Do the same with each vertex. Join them.", {"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}, {"p": [[9, 6], [6, 6], [6, 3]], "c": "y"}], "pts": [[1, 6, "A", "r"], [9, 6, "A′", "r"]], "arrows": []}], ["So read A and A′. Did the point go up or down?", [{"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}, {"p": [[9, 6], [6, 6], [6, 3]], "c": "y"}], "pts": [[1, 6, "A", "r"], [9, 6, "A′", "r"]], "arrows": []}, {"k": "eq", "rows": ["A (1, 6)     A′ (9, ?)"]}]]], "write": [{"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}], "pts": [[1, 6, "A", "r"]], "arrows": [[5, 6, 1, 6, "4"]]}, {"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}], "pts": [[1, 6, "A", "r"], [9, 6, "A′", "r"]], "arrows": [[5, 6, 1, 6, "4"], [5, 6, 9, 6, "4"]]}, {"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}], "pts": [[1, 6, "A", "r"], [9, 6, "A′", "r"], [6, 6, "", "g"], [6, 3, "", "g"]], "arrows": [[5, 3, 4, 3], [5, 3, 6, 3]]}, {"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}, {"p": [[9, 6], [6, 6], [6, 3]], "c": "y"}], "pts": [[1, 6, "A", "r"], [9, 6, "A′", "r"]], "arrows": []}, [{"k": "grid", "x": [0, 10], "y": [0, 7], "mirror": "x=5", "polys": [{"p": [[1, 6], [4, 6], [4, 3]], "c": "b"}, {"p": [[9, 6], [6, 6], [6, 3]], "c": "y"}], "pts": [[1, 6, "A", "r"], [9, 6, "A′", "r"]], "arrows": []}, {"k": "tab", "head": ["", "x", "y"], "rows": [["A", "1", "6"], ["A′", "9", "6"]], "first": true, "hc": [2]}]]}
  },
  "ido-2": {
   "goal": "We find: the vertices of the reflected rectangle.",

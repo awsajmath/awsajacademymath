@@ -65,22 +65,23 @@
   "seePics": [-1, [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "r", "names": ["5", "10", " "]}, {"k": "eq", "rows": ["5, 10, ?"]}], [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "r", "names": ["5", "10", " "]}, {"k": "eq", "rows": ["3 equal groups of 5", "? altogether"], "size": 32}]]
  },
  "ido-1": {
-  "goal": "We find: how to describe the dice, and the addition.",
+  "goal": "We find: how many there are in 5 equal groups of 2.",
   "steps": [
-   "There are 5 dice. Each die has 4 spots.",
-   "That is 5 equal groups of 4.",
-   "Make 1 jump of 4 for each die.",
-   "Count the jumps in 4s: 4, 8, 12, 16. Then 4 more.",
-   "So 5 equal groups of 4. 4 + 4 + 4 + 4 + 4 = 20."
+   "Draw 5 circles for the 5 groups.",
+   "Draw 2 dots in each circle.",
+   "Write one 2 for each group: 2 + 2 + 2 + 2 + 2.",
+   "Count in 2s: 2, 4, 6, 8, ...",
+   "So 2 + 2 + 2 + 2 + 2 = 10. There are 10 altogether."
   ],
-  "why": "Each die is a group of 4, so we write one 4 for each die.",
+  "why": "5 groups of 2 is 2 + 2 + 2 + 2 + 2 = 10.",
   "say": [
-   "Each die is a group of 4.",
-   "4, 8, 12, 16, 20.",
-   "20 altogether."
+   "5 equal groups of 2.",
+   "2, 4, 6, 8, 10.",
+   "10 altogether."
   ],
-  "answer": "There are 5 equal groups of 4. 20 altogether. 4 + 4 + 4 + 4 + 4 = 20.",
-  "keep": [-1, {"k": "grp", "n": 5, "each": 4, "as": "dot", "c": "r", "ring": [0, 1, 2, 3, 4], "names": ["1", "2", "3", "4", "5"]}, 0, 1, [{"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 4, "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"]], "ring": [20]}, {"k": "eq", "rows": ["4 + 4 + 4 + 4 + 4 = 20"], "size": 32}]]
+  "answer": "2 + 2 + 2 + 2 + 2 = 10. There are 10 altogether.",
+  "keep": [{"k": "grp", "n": 5, "each": 2, "as": "dot", "done": 0}, {"k": "grp", "n": 5, "each": 2, "as": "dot"}, {"k": "grp", "n": 5, "each": 2, "as": "dot", "names": ["2", "2", "2", "2", "2"]}, {"k": "grp", "n": 5, "each": 2, "as": "dot", "names": ["2", "4", "6", "8", "?"]}, [{"k": "grp", "n": 5, "each": 2, "as": "dot", "names": ["2", "4", "6", "8", "10"]}, {"k": "eq", "rows": ["2 + 2 + 2 + 2 + 2 = 10"]}]],
+  "pic": {"first": true, "make": [["Put out 5 plates. These are the 5 groups.", {"k": "grp", "n": 5, "each": 2, "as": "dot", "done": 0}], ["Put 2 counters on the first plate. Do the same on each plate.", {"k": "grp", "n": 5, "each": 2, "as": "dot", "done": 2}], ["Count all the counters in 2s: 2, 4, 6, 8, ?", {"k": "grp", "n": 5, "each": 2, "as": "dot", "names": ["2", "4", "6", "8", "?"]}]], "see": [["Point to the 5 circles. 5 is how many groups.", {"k": "grp", "n": 5, "each": 2, "as": "dot", "done": 0}], ["Draw 2 dots in each circle.", {"k": "grp", "n": 5, "each": 2, "as": "dot"}], ["So write one 2 for each group. Then add.", [{"k": "grp", "n": 5, "each": 2, "as": "dot", "names": ["2", "2", "2", "2", "2"]}, {"k": "eq", "rows": ["2 + 2 + 2 + 2 + 2 = ?"]}]]]}
  },
  "wedo-3": {
   "goal": "We find: how to describe the bags, and the addition.",

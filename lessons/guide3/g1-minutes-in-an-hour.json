@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Half of 60 is 30.",
-   "ask": "What is half of 60?",
+   "say": "A quarter is half of a half. Count in 5s to the 3.",
+   "ask": "How many minutes from 12 to 3?",
    "look_for": {
-    "right": "30",
-    "mistake": "Writes 50, half of 100."
+    "right": "30 minutes; 15 minutes",
+    "mistake": "Writes 3: reads the clock number, not the minutes."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "A quarter is 1 of 4 equal parts.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is a quarter of 60?",
    "look_for": {
-    "right": "15",
-    "mistake": "Writes 25, thinking of 100."
+    "right": "Sara: 15",
+    "mistake": "Yousef: thinks an hour is 100 minutes."
    }
   },
   {

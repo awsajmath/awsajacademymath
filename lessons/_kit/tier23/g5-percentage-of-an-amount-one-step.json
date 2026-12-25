@@ -26,6 +26,7 @@
   "0d93dc1ceb": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "5a570aa755": "Give the fact: 10% of 250 = 25 is written. Student checks each card for 25.",
   "b0b233eb6c": "Fewer: do the first 2 statements only. Give 1% means divide by 100.",
-  "1d32d3c68c": "Give the first step: 10% of 150 = 15 is written. Student doubles it."
+  "1d32d3c68c": "Give the first step: 10% of 150 = 15 is written. Student doubles it.",
+  "1ae1e39c5b": "Smaller: 10% of QR 80 first (QR 8). Then QR 380."
  }
 }

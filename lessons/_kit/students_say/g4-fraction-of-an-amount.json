@@ -29,6 +29,7 @@
   "45d636f0c6": "Divide by the *denominator*, / not 2. | 20 ÷ 5 = [4]. / [4] × 2 = [8]. / Huda is [not right].",
   "8c1689aab9": "I *divide by the denominator*, / then multiply by the numerator. | 24 ÷ 6 = [4]. / [4] × 5 = [20]. / [20] students walk.",
   "e69b79bdb5": "I divide, / then *multiply*. / [8] is only 1 part. | 48 ÷ 6 = [8]. / [8] × 5 = [40]. / I circle [b) 40].",
-  "6484ce8399": "Omar spends 3 eighths. / [5 eighths] are left. | 240 ÷ 8 = [30]. / [30] × 5 = [150]. / Omar has QR [150] left."
+  "6484ce8399": "Omar spends 3 eighths. / [5 eighths] are left. | 240 ÷ 8 = [30]. / [30] × 5 = [150]. / Omar has QR [150] left.",
+  "92e7b8860b": "I *divide by the denominator*, / then multiply by the numerator. | 27 ÷ 3 = [9]. / [9] × 2 = [18]. / 2 thirds of 27 is [18]."
  }
 }

@@ -1,0 +1,11 @@
+{
+ "id": "G5_Factors",
+ "module": "g5_factors",
+ "gap": "The Exit asks if a decimal can be a factor. No I Do shows that factors are whole numbers.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-9"
+  ]
+ ]
+}

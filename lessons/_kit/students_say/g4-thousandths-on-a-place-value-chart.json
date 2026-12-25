@@ -26,6 +26,8 @@
   "886a5b5886": "The digit's *place* / gives its value. | In 0.006 it is [0.006]. / In 2.165 it is [0.06]. / In 6.34 it is [6].",
   "55cd42bdf2": "4 tenths = / *400 thousandths*. | 0.4 = 0.400 is [True]. / 0.4 = 0.004 is [False]. / 0.004 is only [4 thousandths].",
   "f26fc5da83": "*One digit* / for each column. | [4] tenths, [2] hundredths / is [0.42].",
-  "d52064052b": "The digit's *place* / gives its value. | [4] tenths counters, / [0] hundredths counters, / [9] thousandths counters."
+  "d52064052b": "The digit's *place* / gives its value. | [4] tenths counters, / [0] hundredths counters, / [9] thousandths counters.",
+  "2eb3949ea2": "10 thousandths make / *1 hundredth*. | 10 thousandths = [1] hundredth. / The number is [0.01].",
+  "7fa6dc5afd": "1 hundredth is / *10 thousandths*. | 10 + 4 = [14] thousandths. / 0.164 = 0.1 + 0.05 + [0.014]."
  }
 }

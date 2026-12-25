@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Line up the ones first.",
-   "ask": "What is 31,534 − 3,274?",
+   "say": "All zeros, so I exchange 1 ten thousand down to the ones.",
+   "ask": "What is 20,000 − 7,358?",
    "look_for": {
-    "right": "28,260",
-    "mistake": "Writes 4 in the tens: takes 3 from 7."
+    "right": "12,642",
+    "mistake": "Writes 27,358: takes 0 from each bottom digit."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Take the bottom digit from the top digit in each column.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 4,214 − 2,539?",
    "look_for": {
-    "right": "1,675",
-    "mistake": "Writes 2,325: takes the smaller digit from the larger."
+    "right": "Hamad: 1,675",
+    "mistake": "Sara: takes the smaller digit from the larger."
    }
   },
   {

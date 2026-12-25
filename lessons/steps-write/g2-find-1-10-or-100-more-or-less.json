@@ -63,21 +63,23 @@
   "answer": "10 more than 132 is 142, and 100 more than 132 is 232."
  },
  "ido-1": {
-  "goal": "We find: 1 less and 10 less than 354.",
+  "goal": "We find: 1 less and 10 less than 305.",
   "steps": [
-   "Less means take away.",
-   "1 less: take away a 1. 4 ones become 3 ones.",
-   "Go back to 354.",
-   "10 less: take away a 10. 5 tens become 4 tens.",
-   "So 1 less is 353. 10 less is 344."
+   "1 less: take 1 one away. 5 ones become 4 ones. 304.",
+   "Go back to 305. 10 less: there are 0 tens to take.",
+   "Exchange 1 hundred for 10 tens: 2 hundreds, 10 tens, 5 ones.",
+   "Take 1 ten away: 9 tens are left.",
+   "So 1 less is 304, and 10 less is 295."
   ],
-  "why": "1 less changes the ones digit, and 10 less changes the tens digit.",
+  "why": "1 hundred is 10 tens. We take 1 ten, so 9 tens are left.",
   "say": [
-   "Less means take away.",
-   "1 less than 354 is 353.",
-   "10 less is 344."
+   "0 tens: exchange 1 hundred.",
+   "10 tens take 1 ten is 9 tens.",
+   "10 less is 295."
   ],
-  "answer": "1 less than 354 is 353, and 10 less than 354 is 344."
+  "answer": "1 less than 305 is 304, and 10 less than 305 is 295.",
+  "keep": [{"k": "gk", "p": [["b10", 3, 0, 5, {"x": [0, 0, 1]}]]}, {"k": "gk", "p": [["b10", 3, 0, 5, {}]]}, {"k": "gk", "p": [["b10", 2, 10, 5, {}]]}, {"k": "gk", "p": [["b10", 2, 10, 5, {"x": [0, 1, 0]}]]}, {"k": "eq", "rows": ["305 − 1 = 304", "305 − 10 = 295"]}],
+  "pic": {"first": true, "make": [["Make 305: 3 hundred flats and 5 cubes. Take 1 cube away.", {"k": "gk", "p": [["b10", 3, 0, 5, {"x": [0, 0, 1]}]]}], ["Make 305 again. There are no tens. Exchange 1 flat for 10 rods.", {"k": "gk", "p": [["b10", 2, 10, 5, {}]]}], ["Take 1 rod away. What is left?", {"k": "gk", "p": [["b10", 2, 10, 5, {"x": [0, 1, 0]}]]}]], "see": [["Look at the ones. 1 less changes only the ones.", {"k": "pv", "cols": "H T O", "rows": ["305"], "hl": ["O"]}], ["Now 10 less. Look at the tens: 0 tens.", {"k": "pv", "cols": "H T O", "rows": ["305"], "hl": ["T"]}], ["So exchange 1 hundred. The hundreds and the tens change.", {"k": "pv", "cols": "H T O", "rows": ["305", "2??"], "hl": ["H", "T"]}]]}
  },
  "ido-2": {
   "goal": "We find: 1 more than 239.",

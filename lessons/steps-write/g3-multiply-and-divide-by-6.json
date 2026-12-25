@@ -128,23 +128,22 @@
   "answer": "There are 4 boxes with 6 eggs in each, so 4 × 6 = 24."
  },
  "ido-1": {
-  "goal": "We find: 9 × 3, then double it to find 9 × 6.",
+  "goal": "We find: 9 × 3, 9 × 6 and 54 ÷ 6.",
   "steps": [
-   "Find 9 × 3. Count in 3s, 9 times.",
-   "3, 6, 9, 12, 15, 18, 21, 24, 27.",
-   "9 × 3 = 27.",
-   "6 is double 3, so we double 27.",
-   "27 + 27 = 54.",
-   "So 9 × 3 = 27 and 9 × 6 = 54."
+   "Count in 3s, 9 times: 9 × 3 = 27.",
+   "6 is double 3, so double 27.",
+   "27 + 27 = 54, so 9 × 6 = 54.",
+   "54 ÷ 6: how many rows of 6 make 54?",
+   "So 9 × 3 = 27, 9 × 6 = 54 and 54 ÷ 6 = 9."
   ],
-  "why": "6 is double 3, so 9 × 6 is double 27: 54.",
+  "why": "9 groups of 6 make 54, so 54 ÷ 6 = 9.",
   "say": [
-   "9 × 3 = 27.",
-   "6 is double 3.",
-   "27 + 27 = 54.",
-   "9 × 6 = 54."
+   "9 × 3 = 27. Double it.",
+   "9 × 6 = 54.",
+   "54 ÷ 6 = 9."
   ],
-  "answer": "9 × 3 = 27 and 9 × 6 = 54."
+  "answer": "9 × 3 = 27, 9 × 6 = 54 and 54 ÷ 6 = 9.",
+  "keep": [[{"k": "arr", "r": 9, "c": 3, "as": "dot", "side": "9", "top": "3"}, {"k": "gk", "p": [["eq", "9 × 3 = 27", 36]]}], [{"k": "bar", "rows": [{"parts": [[27, "27", "r"], [27, "27", "b"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "27 + 27 = [?]", 36]]}], [{"k": "bar", "rows": [{"parts": [[27, "27", "r"], [27, "27", "b"]], "top": "54"}]}, {"k": "gk", "p": [["eq", "9 × 6 = 54", 36]]}], [{"k": "arr", "r": 9, "c": 6, "as": "dot", "side": "?", "top": "6"}, {"k": "gk", "p": [["eq", "54 ÷ 6 = [?]", 36]]}], {"k": "gk", "p": [["eq", "9 × 3 = {b:27}", 44], ["eq", "9 × 6 = {b:54}", 44], ["eq", "54 ÷ 6 = {b:9}", 44]]}]
  },
  "wedo-0": {
   "goal": "We find: how many in each group?",

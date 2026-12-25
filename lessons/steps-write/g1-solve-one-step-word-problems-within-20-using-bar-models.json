@@ -137,18 +137,19 @@
   "goal": "We find: how many dates are left.",
   "steps": [
    "Read it two times. Teacher reads, class says it back.",
-   "Circle 15 and 6.",
-   "Draw a Take away bar. The whole is 15. 6 go away. The part that is left is the ? box.",
-   "Take the part from the whole: 15 − 6.",
-   "So 15 − 6 = 9. 9 dates are left."
+   "Circle 13 and 4.",
+   "13 is the whole: write it on top. 4 is a part. The part that is left is ?.",
+   "A part is missing. Take the part from the whole: 13 − 4.",
+   "So 13 − 4 = 9. 9 dates are left."
   ],
-  "why": "A part is missing. We take the part we know from the whole. Check: 6 + 9 = 15.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 4 + 9 = 13.",
   "say": [
-   "A part is missing.",
-   "15 − 6 = 9.",
-   "9 dates are left."
+   "The whole is 13.",
+   "A part is missing: subtract.",
+   "13 − 4 = 9."
   ],
-  "answer": "15 − 6 = 9 dates."
+  "answer": "Bar: 13 on top, 4 and ? below. 13 − 4 = 9 dates.",
+  "keep": [{"k": "story", "nums": ["There are 13 dates.", "Ali eats 4."], "q": "How many dates are left?"}, {"k": "story", "nums": ["13", "4"], "q": "How many dates are left?"}, {"k": "own", "marks": [["t", 55, 73, "4", "r", 34], ["t", 206, 73, "?", "b", 34], ["t", 154, 27, "13", "k", 34]]}, [{"k": "own", "marks": [["t", 55, 73, "4", "r", 34], ["t", 206, 73, "?", "b", 34], ["t", 154, 27, "13", "k", 34]]}, {"k": "gk", "p": [["eq", "13 − 4 = ?", 38]]}], [{"k": "own", "marks": [["t", 55, 73, "4", "r", 34], ["t", 206, 73, "9", "b", 34], ["t", 154, 27, "13", "k", 34]]}, {"k": "gk", "p": [["eq", "13 − 4 = {b:9}", 38]]}]]
  },
  "ido-2": {
   "goal": "We find: how many more stickers Omar has than Mona.",

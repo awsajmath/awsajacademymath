@@ -35,22 +35,22 @@
   "answer": "75 rounds to 80."
  },
  "ido-2": {
-  "goal": "We find: 144 rounded to the nearest 10.",
+  "goal": "We find: the numbers that round to 620 to the nearest 10.",
   "steps": [
-   "Circle the tens digit: 4.",
-   "Underline its neighbor: 4. The neighbor decides.",
-   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
-   "The tens digit stays the same: 4.",
-   "The digit to the right of the tens becomes 0.",
-   "So 144 rounds to 140."
+   "Round each number to the nearest 10.",
+   "611 → 610, 615 → 620, 617 → 620.",
+   "623 → 620, 625 → 630, 628 → 630.",
+   "So circle 615, 617 and 623."
   ],
-  "why": "144 is before halfway, 145, so it is closer to 140.",
+  "why": "Only the numbers whose nearer ten is 620 round to it.",
   "say": [
-   "4 is 4 or less.",
-   "Let it rest.",
-   "144 rounds to 140."
+   "Round each number.",
+   "Is it 620?",
+   "Circle the ones that are."
   ],
-  "answer": "144 rounds to 140."
+  "answer": "The numbers that round to 620: 615, 617, 623.",
+  "ask": "Which numbers round to 620 to the nearest 10? Circle all of them. // {611|*615|*617|*623|625|628}",
+  "pic": {"fp": "1t5rl4h", "first": true, "make": [["Write the 6 numbers on cards.", {"k": "cards", "items": ["611", "615", "617", "623", "625", "628"], "w": 6}], ["Make a paper strip from 610 to 630. Mark 610, 620 and 630.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": []}], ["Put a counter on each number.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[611, "611", "b"], [615, "615", "r"], [617, "617", "b"], [623, "623", "b"], [625, "625", "r"], [628, "628", "b"]]}], ["Look at each counter. Which ten is it nearest to?", "="]], "see": [["Draw a line from 610 to 630. Mark the tens.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": []}], ["Mark halfway in red: 615 and 625.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[615, "615", "r"], [625, "625", "r"]]}], ["Mark the other numbers in blue.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[611, "611", "b"], [615, "615", "r"], [617, "617", "b"], [623, "623", "b"], [625, "625", "r"], [628, "628", "b"]]}], ["Halfway rounds up. Which ten does 615 go to? Which ten does 625 go to?", "="], ["So circle each number that rounds to 620.", [{"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[611, "611", "b"], [615, "615", "r"], [617, "617", "b"], [623, "623", "b"], [625, "625", "r"], [628, "628", "b"]]}, {"k": "cards", "items": ["611", "615", "617", "623", "625", "628"], "w": 6}]]], "write": [{"k": "gk", "p": [["opt", [["611 → ?"], ["615 → ?"], ["617 → ?"], ["623 → ?"], ["625 → ?"], ["628 → ?"]], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["611 → 610", "now"], ["615 → 620", "now"], ["617 → 620", "now"], ["623 → ?"], ["625 → ?"], ["628 → ?"]], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["611 → 610"], ["615 → 620"], ["617 → 620"], ["623 → 620", "now"], ["625 → 630", "now"], ["628 → 630", "now"]], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["611 → 610"], ["615 → 620", "now"], ["617 → 620", "now"], ["623 → 620", "now"], ["625 → 630"], ["628 → 630"]], {"per": 3}]]}]}
  },
  "wedo-0": {
   "goal": "We find: 86 rounded to the nearest 10.",
@@ -485,21 +485,21 @@
   "answer": "252 rounds to 250."
  },
  "youdo-10": {
-  "goal": "We find: the numbers that round to 620 to the nearest 10.",
+  "goal": "We find: 144 rounded to the nearest 10.",
   "steps": [
-   "Round each number to the nearest 10.",
-   "611 → 610, 615 → 620, 617 → 620.",
-   "623 → 620, 625 → 630, 628 → 630.",
-   "So circle 615, 617 and 623."
+   "Circle the tens digit: 4.",
+   "Underline its neighbor: 4. The neighbor decides.",
+   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
+   "The tens digit stays the same: 4.",
+   "The digit to the right of the tens becomes 0.",
+   "So 144 rounds to 140."
   ],
-  "why": "Only the numbers whose nearer ten is 620 round to it.",
+  "why": "144 is before halfway, 145, so it is closer to 140.",
   "say": [
-   "Round each number.",
-   "Is it 620?",
-   "Circle the ones that are."
+   "4 is 4 or less.",
+   "Let it rest.",
+   "144 rounds to 140."
   ],
-  "answer": "The numbers that round to 620: 615, 617, 623.",
-  "ask": "Which numbers round to 620 to the nearest 10? Circle all of them. // {611|*615|*617|*623|625|628}",
-  "pic": {"fp": "1t5rl4h", "first": true, "make": [["Write the 6 numbers on cards.", {"k": "cards", "items": ["611", "615", "617", "623", "625", "628"], "w": 6}], ["Make a paper strip from 610 to 630. Mark 610, 620 and 630.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": []}], ["Put a counter on each number.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[611, "611", "b"], [615, "615", "r"], [617, "617", "b"], [623, "623", "b"], [625, "625", "r"], [628, "628", "b"]]}], ["Look at each counter. Which ten is it nearest to?", "="]], "see": [["Draw a line from 610 to 630. Mark the tens.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": []}], ["Mark halfway in red: 615 and 625.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[615, "615", "r"], [625, "625", "r"]]}], ["Mark the other numbers in blue.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[611, "611", "b"], [615, "615", "r"], [617, "617", "b"], [623, "623", "b"], [625, "625", "r"], [628, "628", "b"]]}], ["Halfway rounds up. Which ten does 615 go to? Which ten does 625 go to?", "="], ["So circle each number that rounds to 620.", [{"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[611, "611", "b"], [615, "615", "r"], [617, "617", "b"], [623, "623", "b"], [625, "625", "r"], [628, "628", "b"]]}, {"k": "cards", "items": ["611", "615", "617", "623", "625", "628"], "w": 6}]]], "write": [{"k": "gk", "p": [["opt", [["611 → ?"], ["615 → ?"], ["617 → ?"], ["623 → ?"], ["625 → ?"], ["628 → ?"]], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["611 → 610", "now"], ["615 → 620", "now"], ["617 → 620", "now"], ["623 → ?"], ["625 → ?"], ["628 → ?"]], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["611 → 610"], ["615 → 620"], ["617 → 620"], ["623 → 620", "now"], ["625 → 630", "now"], ["628 → 630", "now"]], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["611 → 610"], ["615 → 620", "now"], ["617 → 620", "now"], ["623 → 620", "now"], ["625 → 630"], ["628 → 630"]], {"per": 3}]]}]}
+  "answer": "144 rounds to 140."
  }
 }

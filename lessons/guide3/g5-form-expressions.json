@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Count the cubes, then the ones.",
-   "ask": "What is the expression?",
+   "say": "Double x is 2x. Now I count all the cubes. The ones stay apart.",
+   "ask": "What is 2x + 5 + x + x?",
    "look_for": {
-    "right": "2 cubes and 3 ones. 2x + 3",
-    "mistake": "Writes 5x: counts the 3 ones as x too."
+    "right": "4x + 5",
+    "mistake": "Writes 9x: counts the 5 ones as x too."
    }
   },
   {
    "n": 10,
-   "say": "Majid catches 2 more frogs.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the expression?",
    "look_for": {
-    "right": "f + 2",
-    "mistake": "Writes 2f: multiplies by 2 instead of adding 2 frogs."
+    "right": "Reem: f + 2",
+    "mistake": "Nasser: multiplies by 2, not adds 2."
    }
   },
   {
