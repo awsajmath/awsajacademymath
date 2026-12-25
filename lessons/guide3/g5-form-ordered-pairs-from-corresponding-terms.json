@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "In (4, 8), which is the y-coordinate?",
    "look_for": {
     "right": "5: (2, 6) · 6: 9 · 7: 8",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "How many times x is each y?",
    "look_for": {
     "right": "1: (0, 0), (2, 6), (4, 12), (6, 18) · 2: 3 times",

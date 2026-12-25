@@ -6,7 +6,7 @@ Question types follow our G3 lessons' own problems: the 3, 6, 7, 9, 11 and 12 ti
 and the lessons' strategies (double the 3s, 5 + 2, 10 - 1, 10 + 1, 10 + 2), multiples of 3, x and / by 10 and 100
 with place value counters, x by 1 and 0, / by 1 and itself, three numbers, the properties (turn the array, x 1,
 split the array), related facts with tens and hundreds, 2-digit and 3-digit x 1-digit, 2-digit / 1-digit (sharing
-tens and ones, remainders), 3-digit / 1-digit by partitioning, correspondence (1 of each), efficient methods, factor
+tens and ones, remainders), 3-digit / 1-digit by breaking apart, correspondence (1 of each), efficient methods, factor
 pairs, patterns on the multiplication chart, input-output tables and two-step problems with the four operations.
 Drawings: bank/muldiv_pics.py (our own SVG).
 
@@ -38,12 +38,12 @@ SKILLS = {
     'mul3n': 'multiply three numbers: the easiest pair first',
     'props': 'commutative, identity and distributive properties',
     'related': 'related facts with tens and hundreds (3 × 5 = 15, so 3 × 50 = 150)',
-    'informal': '2-digit × 1-digit: partition, multiply each part, add',
+    'informal': '2-digit × 1-digit: break apart, multiply each part, add',
     'mul2d': '2-digit × 1-digit with an exchange',
     'mul3d': '3-digit × 1-digit',
     'div2d': '2-digit ÷ 1-digit: share the tens, then the ones',
     'div2dr': '2-digit ÷ 1-digit with a remainder',
-    'div3d': '3-digit ÷ 1-digit by partitioning',
+    'div3d': '3-digit ÷ 1-digit by breaking apart',
     'corresp': 'correspondence: 1 from each set, multiply to count the ways',
     'efficient': 'efficient multiplication: split, double, or adjust a known fact',
     'factors': 'factor pairs: missing factor, circle a factor, count the pairs',
@@ -261,7 +261,7 @@ def g_mult3(grade, level, sup, rng, title):
     eq = f'{a} × {m} = {10 * m} + ?'
     return mk('mult3', grade, level, eq, dig((a - 10) * m), read=f'{a} times {m} equals {10 * m} plus what?',
               mistakes=f'{a - 10}: wrote the ones, not {a - 10} × {m}. {a * m}: wrote the whole product.',
-              say=f'Partition {a} into 10 and {a - 10}. 10 × {m} = {10 * m}. What is {a - 10} × {m}?',
+              say=f'Break apart {a} into 10 and {a - 10}. 10 × {m} = {10 * m}. What is {a - 10} × {m}?',
               stuck=f'Split {a} rows of {m} into 10 rows and {a - 10} rows (partition to multiply).',
               steps=[(f'{a} = 10 + {a - 10}.', f'10 × {m} + {a - 10} × {m}'), (f'{a - 10} × {m} = {(a - 10) * m}.', (a - 10) * m),
                      (f'{a} × {m} = {10 * m} + {(a - 10) * m} = {a * m}.', (a - 10) * m)],
@@ -570,7 +570,7 @@ def _pw_support(grade, level, rng, a, k, skill):
     return mk(skill, grade, level, f'{a} × {k} =', dig(a * k), P.part_whole(str(a), str(t * 10), str(o)),
               read=f'{a} is {t * 10} and {o}. {a} times {k} equals what?',
               mistakes=f'{t * 10 * k + o}: forgot to multiply the ones. {t * 10 * k}: left out the ones.', say=f'Multiply each part by {k}. Add the parts.',
-              stuck=f'Build {a} with tens and ones {k} times (partition to multiply).',
+              stuck=f'Build {a} with tens and ones {k} times (break apart to multiply).',
               steps=[(f'{t * 10} × {k} = {t * 10 * k}.', t * 10 * k), (f'{o} × {k} = {o * k}.', o * k), ('Add the parts.', f'{t * 10 * k} + {o * k} = {a * k}')],
               calc=dict(v='g3_pw_mul', k=k))
 
@@ -599,7 +599,7 @@ def g_informal(grade, level, sup, rng, title):
         eq = f'{a} × {k} = {t * 10 * k} + ?'
         return mk('informal', grade, level, eq, dig(o * k), read=f'{a} times {k} equals {t * 10 * k} plus what?',
                   mistakes=f'{o}: forgot to multiply the ones. {a * k}: wrote the whole answer.', say=f'{t * 10 * k} is {t * 10} × {k}. What is {o} × {k}?',
-                  stuck=f'Partition {a} into {t * 10} and {o}. Multiply each part by {k} (informal written methods).',
+                  stuck=f'Break apart {a} into {t * 10} and {o}. Multiply each part by {k} (informal written methods).',
                   steps=[(f'{a} = {t * 10} + {o}.', f'{t * 10} + {o}'), (f'{t * 10} × {k} = {t * 10 * k}.', t * 10 * k), (f'{o} × {k} = {o * k}.', o * k)],
                   calc=dict(v='g3_findx', eq=eq), focus=False)
     if v < .7: return _pw_support(grade, level, rng, a, k, 'informal')
@@ -608,7 +608,7 @@ def g_informal(grade, level, sup, rng, title):
     opts, ri = place(rng, right, wrong)
     return mk('informal', grade, level, f'Which is the same as {a} × {k}?', choice(opts, ri),
               mistakes=f'{wrong[0]}: did not multiply the ones. {wrong[1]}: used {t}, not {t * 10}.', say='Both parts are multiplied.',
-              stuck=f'Partition {a} into {t * 10} and {o}, and multiply each part by {k} (informal written methods).',
+              stuck=f'Break apart {a} into {t * 10} and {o}, and multiply each part by {k} (informal written methods).',
               steps=[(f'{a} = {t * 10} + {o}.', f'{t * 10} + {o}'), (f'Multiply both parts by {k}.', right), (f'Pick {right}.', right)],
               calc=dict(v='g3_eq', e=f'{a} × {k}', opts=opts))
 
@@ -628,7 +628,7 @@ def g_mul2d(grade, level, sup, rng, title):
     thing, box = rng.choice([('pencils', 'box'), ('dates', 'bag'), ('marbles', 'jar')])
     return mk('mul2d', grade, level, f'{k} {box}{"es" if box == "box" else "s"}. {a} {thing} in each. How many {thing}?', dig(a * k),
               mistakes=f'{a + k}: added. {t * k * 10 + (o * k) % 10}: lost the exchanged ten.', say=f'{k} groups of {a}: {a} × {k}.',
-              stuck=f'Partition {a} into tens and ones and multiply each part (2-digit × 1-digit).',
+              stuck=f'Break apart {a} into tens and ones and multiply each part (2-digit × 1-digit).',
               steps=[(f'{k} groups of {a}.', f'{a} × {k}'), ('Ones, then tens.', f'{o} × {k} = {o * k}, {t * 10} × {k} = {t * 10 * k}'), ('Add.', f'{t * 10 * k} + {o * k} = {a * k}')],
               calc=dict(v='mul', a=a, b=k))
 
@@ -669,13 +669,13 @@ def g_mul3d(grade, level, sup, rng, title):
         claim = a * k if right else a * k + rng.choice([-100, 100, -10, 10])
         return mk('mul3d', grade, level, f'{name} says {a} × {k} = {nm(claim)}. Is {name} correct?', choice(['Yes', 'No'], 0 if right else 1),
                   mistakes='Said yes without working it out.', say=f'Work out {a} × {k} yourself, then compare.',
-                  stuck=f'Partition {a} into hundreds, tens and ones and multiply each part (3-digit × 1-digit).',
+                  stuck=f'Break apart {a} into hundreds, tens and ones and multiply each part (3-digit × 1-digit).',
                   steps=steps[:3] + [(f'{a} × {k} = {nm(a * k)}.', 'Yes' if right else 'No')],
                   calc=dict(v='g3_claim', e=f'{a} × {k}', claim=claim))
     km = rng.randint(102, 249) if k <= 3 else rng.randint(102, 199)
     return mk('mul3d', grade, level, f'A bus goes {km} km each day. How far in {k} days?', {**dig(km * k), 'unit': 'km'},
               mistakes=f'{km + k}: added. A lost exchange.', say=f'{k} groups of {km}: {km} × {k}.',
-              stuck=f'Partition {km} into hundreds, tens and ones (3-digit × 1-digit).',
+              stuck=f'Break apart {km} into hundreds, tens and ones (3-digit × 1-digit).',
               steps=[(f'{k} days of {km} km.', f'{km} × {k}'), ('Multiply each part.', f'{km // 100 * 100 * k} + {km // 10 % 10 * 10 * k} + {km % 10 * k}'), (f'{nm(km * k)} km.', nm(km * k))],
               calc=dict(v='mul', a=km, b=k))
 
@@ -771,8 +771,8 @@ def g_div3d(grade, level, sup, rng, title):
     if v < .45:
         return mk('div3d', grade, level, f'{n} ÷ {d} =', dig(q), read=f'{n} divided by {d} equals what?',
                   mistakes=f'{h}{o}: missed the tens digit{" (a 0 holds the tens)" if t == 0 else ""}. {n - d}: subtracted.',
-                  say='Partition into hundreds, tens and ones. Divide each part.', stuck=f'Partition {n} and share each part into {d} groups (partition to divide).',
-                  steps=[('Partition.', f'{n} = {100 * h * d} + {10 * t * d} + {o * d}'), (f'Divide each part by {d}.', f'{100 * h} + {10 * t} + {o}'), (f'{n} ÷ {d} = {q}.', q)],
+                  say='Break apart into hundreds, tens and ones. Divide each part.', stuck=f'Break apart {n} and share each part into {d} groups (break apart to divide).',
+                  steps=[('Break apart.', f'{n} = {100 * h * d} + {10 * t * d} + {o * d}'), (f'Divide each part by {d}.', f'{100 * h} + {10 * t} + {o}'), (f'{n} ÷ {d} = {q}.', q)],
                   calc=dict(v='div', a=n, b=d), focus=False)
     if v < .7:
         wrong = {q + 10, q - 10 if q - 10 > 100 else q + 100, 10 * h + o if t == 0 else q + 1}
@@ -781,15 +781,15 @@ def g_div3d(grade, level, sup, rng, title):
         opts, ri = place(rng, str(q), [str(w) for w in wrong])
         return mk('div3d', grade, level, f'{n} ÷ {d} = ?', circle_text(opts, ri), read=f'{n} divided by {d} equals what? Circle the answer.',
                   mistakes='Lost or added a 0 in the tens place.', say='Divide the hundreds, the tens, then the ones.',
-                  stuck=f'Partition {n} and divide each part by {d} (partition to divide).',
-                  steps=[('Partition.', f'{100 * h * d} + {10 * t * d} + {o * d}'), (f'Divide each part by {d}.', f'{100 * h} + {10 * t} + {o} = {q}'), (f'Circle {q}.', q)],
+                  stuck=f'Break apart {n} and divide each part by {d} (break apart to divide).',
+                  steps=[('Break apart.', f'{100 * h * d} + {10 * t * d} + {o * d}'), (f'Divide each part by {d}.', f'{100 * h} + {10 * t} + {o} = {q}'), (f'Circle {q}.', q)],
                   calc=dict(v='g3_eq', e=f'{n} ÷ {d}', opts=opts))
     who = rng.choice(['classes', 'teams', 'shops'])
     thing = rng.choice(['pencils', 'books', 'dates'])
     return mk('div3d', grade, level, f'{d} {who} share {n} {thing} equally. How many does each get?', dig(q),
               mistakes=f'{d}: wrote the number of {who}. {n - d}: subtracted.', say=f'{n} ÷ {d}: divide the hundreds, tens and ones.',
-              stuck=f'Partition {n} into parts you can divide by {d} (partition to divide).',
-              steps=[(f'{n} ÷ {d}.', f'{n} ÷ {d}'), ('Partition and divide.', f'{100 * h} + {10 * t} + {o}'), (f'Each gets {q}.', q)],
+              stuck=f'Break apart {n} into parts you can divide by {d} (break apart to divide).',
+              steps=[(f'{n} ÷ {d}.', f'{n} ÷ {d}'), ('Break apart and divide.', f'{100 * h} + {10 * t} + {o}'), (f'Each gets {q}.', q)],
               calc=dict(v='div', a=n, b=d))
 
 
@@ -1183,10 +1183,10 @@ GEN = {'tablefacts': g_tablefacts, 'muldivby': g_muldivby, 'mult3': g_mult3, 'ti
 
 # ---------------------------------------------------------------- solve: worked out again from calc and the picture
 def ev(s):
-    """the value of a printed expression: whole numbers (commas allowed), × ÷ + − and brackets, in the usual order."""
+    """the value of a printed expression: whole numbers (commas allowed), × ÷ + − and parentheses, in the usual order."""
     t = M.plain(s).replace(',', '').replace('×', '*').replace('÷', '/').replace('−', '-')
     if not re.fullmatch(r'[\d\s+\-*/()]+', t): raise ValueError(s)
-    v = eval(t, {'__builtins__': {}}, {})          # safe: only digits, spaces, + - * / and brackets get here
+    v = eval(t, {'__builtins__': {}}, {})          # safe: only digits, spaces, + - * / and parentheses get here
     return int(v) if float(v).is_integer() else v
 
 

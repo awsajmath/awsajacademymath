@@ -81,7 +81,7 @@
   "makePics": [{"k": "pv", "cols": "T O . t", "cnt": [{"O": 4, "t": 8}, {}]}, {"k": "pv", "cols": "T O . t", "cnt": [{"O": 4, "t": 8}, {"T": 1, "O": 1}], "gone": {"O": 1, "t": 1}}, {"k": "pv", "cols": "T O . t", "cnt": [{"O": 4, "t": 8}, {"T": 4, "O": 8}], "gone": {"O": 4, "t": 8}, "hl": ["T", "O"]}, {"k": "pv", "cols": "T O . t", "cnt": [{"T": 4, "O": 8}], "rows": ["??"]}, {"k": "pv", "cols": "T O . t", "cnt": [{"t": 6}, {"O": 6}], "gone": {"t": 6}}]
  },
  "warm-3": {
-  "goal": "We find: the volume of the cuboid.",
+  "goal": "We find: the volume of the rectangular prism.",
   "steps": [
    "1 layer: 4 × 3 = 12 cubes.",
    "There are 2 layers. Multiply by 2: 12 × 2.",

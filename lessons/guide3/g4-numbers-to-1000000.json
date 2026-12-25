@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What place comes after ten thousands?",
    "look_for": {
     "right": "5: 42,305 · 6: hundred thousands · 7: 60,020",

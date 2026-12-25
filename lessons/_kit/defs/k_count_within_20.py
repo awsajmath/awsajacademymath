@@ -231,7 +231,7 @@ _SUP = {
                    visual=["Ring 15 on a track. Jump right: 16.", "Ring 20. Jump left: 19."], say="“After 15 is 16. Before 20 is 19.”",
                    tools=[{"k": "numbertrack", "from": 14, "to": 21, "marker": 15}]),
               dict(concrete=["Lay cards 16 down to 10.", "Say each card as you step: 15, 14, 13, 12, 11.", "Circle the cards you said: 15, 13, 12."],
-                   visual=["Write 16, 15, 14, 13, 12, 11, 10 on a track.", "Tick each choice that is on the track."], say="“Noor says 15, 14, 13, 12, 11. Not 17 or 19.”",
+                   visual=["Write 16, 15, 14, 13, 12, 11, 10 on a track.", "Check off each choice that is on the track."], say="“Noor says 15, 14, 13, 12, 11. Not 17 or 19.”",
                    tools=[{"k": "numbertrack", "from": 16, "to": 10}]),
               _teen(18)],
     "exit": [_trk(16, 20, [18, 19]), _teen(15)],

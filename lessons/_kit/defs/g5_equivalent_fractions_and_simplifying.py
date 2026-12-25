@@ -262,7 +262,7 @@ L["warm4_guides"] = [
         point="Coordinates give across first, then up: (x, y).", ell="Frame: “A is at (3, 2).”", tier2="Trace across, then up, with a finger.",
         watch="Writing (2, 3). Response: “Across first, then up.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 5, "points": [[3, 2, "A"]]}],
         support=_S(["Walk on a floor grid: 3 steps across, then 2 steps up.", "Say the numbers in order: 3, 2."], ["Draw arrows on the grid: across 3, up 2."],
-                   "“Along the corridor, then up the stairs.”", [{"k": "coordgrid", "xmax": 6, "ymax": 5, "points": [[3, 2, "A"]]}])),
+                   "“Along the hallway, then up the stairs.”", [{"k": "coordgrid", "xmax": 6, "ymax": 5, "points": [[3, 2, "A"]]}])),
     _gd(intro="In this box we find the prime number.", steps=["Test each number for factors.", "21 = 3 × 7, 27 = 3 × 9, 33 = 3 × 11.", "29 has only 1 and 29: circle it."],
         point="A prime number has exactly 2 factors: 1 and itself.", ell="Frame: “29 is prime. Its factors are 1 and 29.”", tier2="Multiplication chart: is the number in a column?",
         watch="Circling 21 or 33 because they are odd. Response: “Is it in the 3 times table?”", tools=[{"k": "array", "rows": 1, "cols": 29}, {"k": "array", "rows": 3, "cols": 7}],

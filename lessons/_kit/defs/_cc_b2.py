@@ -231,7 +231,7 @@ def rect_grid(rows, cols, cell=44, mode="full", fill="#fff1c9", shade=(), unequa
     """a rectangle of rows x cols same-size squares.
     mode "full": every line drawn. "ticks": only the outline and small tick marks on the sides (students draw the lines,
     data-write). "rows": only the row lines (students draw the columns). "cols": only the column lines.
-    "none": only the outline (students partition it, data-write). shade: list of (r, c) squares to color.
+    "none": only the outline (students break it apart, data-write). shade: list of (r, c) squares to color.
     unequal: list of x positions (0..1) for column lines that are NOT equal (a non-example)."""
     W, H = cols * cell, rows * cell
     x0, y0 = 6, 6
@@ -330,7 +330,7 @@ def warm_guide(strands, tier2):
 
 # ---------------------------------------------------------------- warm-up pictures
 def nl_arrow(lo, hi, step, at, unit=None, label_every=1):
-    """a number line lo..hi with ticks every `step`, labels every `label_every` ticks, a red arrow at `at`."""
+    """a number line lo..hi with tick marks every `step`, labels every `label_every` tick marks, a red arrow at `at`."""
     n = (hi - lo) // step
     unit = unit or max(26, min(60, 330 // n))
     x0 = 18

@@ -60,7 +60,7 @@ def _fit(pts, size):
 
 
 def _shape_body(pts, ox, oy, fill, marks=(), nums=False, hi=None, sw=4):
-    """polygon at offset; marks = side indexes with an orange tick; nums = number each marked side; hi = side to show red."""
+    """polygon at offset; marks = side indexes with an orange check; nums = number each marked side; hi = side to show red."""
     P = [(x + ox, y + oy) for x, y in pts]
     cx = sum(p[0] for p in P) / len(P); cy = sum(p[1] for p in P) / len(P)
     body = f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in P)}" fill="{fill}" stroke="#222" stroke-width="{sw}" stroke-linejoin="round"/>'
@@ -82,7 +82,7 @@ def _shape_body(pts, ox, oy, fill, marks=(), nums=False, hi=None, sw=4):
 
 
 def shape(pts, size=200, fill="blue", marks=(), nums=False, hi=None, write=True):
-    """one big shape. marks='all' ticks every side."""
+    """one big shape. marks='all' tick marks every side."""
     q, w, h = _fit(pts, size)
     if marks == "all":
         marks = range(len(pts))
@@ -92,7 +92,7 @@ def shape(pts, size=200, fill="blue", marks=(), nums=False, hi=None, write=True)
 
 
 def shape_row(items, size=120, per=3, labels=True, box=True, gap=34):
-    """several shapes in a grid, each with a letter (A, B, …) and an empty box under it to tick or write in.
+    """several shapes in a grid, each with a letter (A, B, …) and an empty box under it to check mark or write in.
     items: list of (pts, fill)."""
     cw, lab, bx = size + gap, 30 if labels else 0, 46 if box else 0
     ch = size + lab + bx + 22
@@ -112,7 +112,7 @@ def shape_row(items, size=120, per=3, labels=True, box=True, gap=34):
 
 
 def tick_grid(items, size=150, per=6, gap=34, box=True):
-    """big shapes for wide tick problems: letter and tick box side by side under each shape.
+    """big shapes for wide check problems: letter and check box side by side under each shape.
     box=False: only a big letter under each shape (students circle the shape)."""
     cw, ch = size + gap, size + 64
     rows = (len(items) + per - 1) // per

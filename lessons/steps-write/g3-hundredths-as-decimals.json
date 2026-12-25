@@ -156,7 +156,7 @@
   ],
   "answer": "0.48 is 4 tenths and 8 hundredths.",
   "pic": {
-   "fp": "tbul9a",
+   "fp": "2c0ysk",
    "make": [
     ["Take a hundred square. Color 1 column. A column is 1 tenth: 0.1.", {"k": "sq100", "n": [10], "names": ["1 tenth"]}],
     ["Color 4 full columns. This is 4 tenths: 0.4.", {"k": "sq100", "n": [40], "names": ["0.4"]}],

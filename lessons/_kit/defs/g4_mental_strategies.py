@@ -65,10 +65,10 @@ L = dict(
     tools=["numberline", "pvchart", "column", "partwhole"],
     grade="Grade 4",
     title="Mental strategies",
-    ican="I can add and subtract in my head with facts I know, partitioning, and round and adjust.",
+    ican="I can add and subtract in my head with facts I know, breaking apart, and round and adjust.",
     ccss="4.NBT.B.4, 3.NBT.A.2",
     wrm="WRM Year 5 · Autumn Block 2 · Step 1",
-    student_intro="In this lesson we will add and subtract in our heads. We use facts we know, partition, or round and adjust.",
+    student_intro="In this lesson we will add and subtract in our heads. We use facts we know, break apart, or round and adjust.",
     warm4=[
         dict(q=calc("9 × 8 ="), a="72", slide="9 × 8 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'What is the 7 in 47,215 worth? Circle.{choices(["7", "700", "7,000"])}', a="7,000",
@@ -87,16 +87,16 @@ L = dict(
         vocab=[("partition", "split a number into parts: 502 = 500 + 2"), ("adjust", "change it a little to fix it: + 100, then − 1"),
                ("column method", "ones under ones, tens under tens; start with the ones")],
         svg=jline(4368, 100, -1),
-        rule="Use a fact you know. Or partition and add the parts. Or round and adjust: + 99 is + 100, then − 1.",
+        rule="Use a fact you know. Or break apart and add the parts. Or round and adjust: + 99 is + 100, then − 1.",
         stem="To add 99, I add 100, then subtract 1.",
     ),
     ido=[
         dict(prompt="8 + 4 = 12. Complete.", work=fr(f"80 + 40 = {BOX}") + fr(f"800 + 400 = {BOX}") + fr(f"8,000 + 4,000 = {BOX}"),
              a="120. 1,200. 12,000.",
              notes="SAY: “8 ones + 4 ones = 12 ones. So 8 thousands + 4 thousands = 12 thousands.” Same fact, bigger unit. Say the unit each time."),
-        dict(prompt="Find 502 + 305. Partition.", work=fr(f"500 + 300 = {BOX}") + fr(f"2 + 5 = {BOX}") + fr(f"502 + 305 = {BOX}"),
+        dict(prompt="Find 502 + 305. Break apart.", work=fr(f"500 + 300 = {BOX}") + fr(f"2 + 5 = {BOX}") + fr(f"502 + 305 = {BOX}"),
              a="800. 7. 807.",
-             notes="SAY: “I partition 502 into 500 and 2, and 305 into 300 and 5. I add the parts.” 800 + 7 = 807. No column method needed."),
+             notes="SAY: “I break apart 502 into 500 and 2, and 305 into 300 and 5. I add the parts.” 800 + 7 = 807. No column method needed."),
         dict(wide=True, prompt="Find 4,368 + 99. Round and adjust.", svg=jline(4368, 100, -1, show=(True, False, False)),
              work=fr(f"4,368 + 100 = {BOX}") + fr(f"{BOX} − 1 = {BOX}"), a="4,468. 4,468 − 1 = 4,467.",
              notes="SAY: “99 is close to 100. I add 100: 4,468. I added 1 too much, so I subtract 1: 4,467.” Big jump, then small jump back."),
@@ -104,9 +104,9 @@ L = dict(
     wedo=[
         dict(prompt="7 − 3 = 4. Complete.", work=fr(f"700 − 300 = {BOX}") + fr(f"70,000 − 30,000 = {BOX}"), a="400. 40,000.",
              notes="ASK: “7 hundreds − 3 hundreds?” 4 hundreds. “7 ten thousands − 3 ten thousands?” 4 ten thousands: 40,000."),
-        dict(prompt="Find 9,070 − 3,060. Partition.", work=fr(f"9,000 − 3,000 = {BOX}") + fr(f"70 − 60 = {BOX}") + fr(f"9,070 − 3,060 = {BOX}"),
+        dict(prompt="Find 9,070 − 3,060. Break apart.", work=fr(f"9,000 − 3,000 = {BOX}") + fr(f"70 − 60 = {BOX}") + fr(f"9,070 − 3,060 = {BOX}"),
              a="6,000. 10. 6,010.",
-             notes="ASK: “How can we partition 9,070?” 9,000 and 70. Subtract the thousands, then the tens. 6,000 + 10 = 6,010."),
+             notes="ASK: “How can we break apart 9,070?” 9,000 and 70. Subtract the thousands, then the tens. 6,000 + 10 = 6,010."),
         dict(wide=True, prompt="Find 3,241 − 999. Round and adjust.", svg=jline(3241, -1000, 1, show=(True, False, False)),
              work=fr(f"3,241 − 1,000 = {BOX}") + fr(f"{BOX} + 1 = {BOX}"), a="2,241. 2,241 + 1 = 2,242.",
              notes="ASK: “999 is close to?” 1,000. “We took away 1 too many. Do we add 1 or subtract 1?” Add 1: 2,242."),
@@ -139,20 +139,20 @@ L = dict(
 L["guide_src"] = "Guide D · WRM Y5 · Autumn · Block 2 · Step 1 · Mental strategies"
 L["guide_url"] = "https://drive.google.com/file/d/1YjxIp0DR2KDlexgJP6A6UNZWy4eLc0U6/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>A fact we know works for bigger units (8 + 4 = 12, so 8,000 + 4,000 = 12,000); we can partition and add the parts, or round and adjust: “To add 99, I add 100, then subtract 1.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>A fact we know works for bigger units (8 + 4 = 12, so 8,000 + 4,000 = 12,000); we can break apart and add the parts, or round and adjust: “To add 99, I add 100, then subtract 1.”</p>
 <div class="dnm"><b>Do not miss:</b> the adjust goes the other way for subtraction: − 999 is − 1,000, then + 1. Choose mental or column before you calculate.</div>
-<h4>Key model</h4><p>Number line: one big jump, then a small jump back. Partition jottings (500 + 300, 2 + 5).</p>
+<h4>Key model</h4><p>Number line: one big jump, then a small jump back. Break apart jottings (500 + 300, 2 + 5).</p>
 <h4>Avoid</h4><p>A fixed rule like “always − 1”. Dropping the unit (“6” for 6 thousands). The column method when a mental way is faster.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>9 + 7 = 16 at once (number bonds).</li><li>1 less than 1,000 is 999.</li><li>8,030 = 8,000 + 30.</li></ul>
-<div class="dnm"><b>Gate:</b> if number bonds to 20 are not fluent, practice them first (instructional assistant pre-teach: partition to jump on a number line, 1,700 − 490).</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partition</b> = split a number into parts: 502 = 500 + 2</li><li><b>adjust</b> = change it a little to fix it: + 100, then − 1</li><li><b>column method</b> = ones under ones; start with the ones</li></ul>
-<h4>Routine</h4><p>Read it → choose: fact, partition, round and adjust, or column → jump it on the line → say it → check.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>8 + 4 = 12, so 80 + 40, 800 + 400, 8,000 + 4,000.</li><li>Partition: 502 + 305 = 800 + 7.</li><li>Round and adjust: 4,368 + 99 = 4,368 + 100 − 1.</li></ol>
+<div class="dnm"><b>Gate:</b> if number bonds to 20 are not fluent, practice them first (instructional assistant pre-teach: break apart to jump on a number line, 1,700 − 490).</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>break apart</b> = split a number into parts: 502 = 500 + 2</li><li><b>adjust</b> = change it a little to fix it: + 100, then − 1</li><li><b>column method</b> = ones under ones; start with the ones</li></ul>
+<h4>Routine</h4><p>Read it → choose: fact, break apart, round and adjust, or column → jump it on the line → say it → check.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>8 + 4 = 12, so 80 + 40, 800 + 400, 8,000 + 4,000.</li><li>Break apart: 502 + 305 = 800 + 7.</li><li>Round and adjust: 4,368 + 99 = 4,368 + 100 − 1.</li></ol>
 <h4>Watch for</h4><ul><li><b>Losing the unit:</b> “6 what? Say the unit: 6 thousands.”</li><li><b>Adjusting the wrong way:</b> “You added too much. Take 1 back.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A chooses the strategy and says why. B does the jumps and says the stem. Swap.</p>
 <h4>Watch for</h4><ul><li><b>− 999 then − 1:</b> “You took away 1,000, too much. Give 1 back: + 1.” Draw both jumps.</li><li><b>Column for 5,020 + 9,060:</b> “Can you see the thousands and the tens? Add them in your head.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Number lines and place value charts on every desk.</p>
-<h4>Skip if overloaded</h4><p>Protect: a known fact in bigger units, partition, and + 99 / − 999. Leave the 2-step word problem until one strategy is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: a known fact in bigger units, break apart, and + 99 / − 999. Leave the 2-step word problem until one strategy is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>70,000 + 30,000 = 100,000: uses 7 + 3 = 10 with the unit.</li><li>3,724 − 999 = 2,725: rounds and adjusts the right way (− 1,000, + 1).</li></ul>
 <h4>Show call</h4><p>Show 4,352 + 999. “Round to what? Adjust how?” (+ 1,000, then − 1: 5,351.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -160,9 +160,9 @@ L["guide"] = {
 }
 warm_text(L, "multiply facts (fluency), place value (last week), area (last month), length units (last term)")
 L["warm_guide"] = warm_guide("Multiplication chart for box 1; place value chart for box 2; a ruler for box 3; count the squares in rows for box 4.")
-L["learn_guide"] = _gd(intro="In this part we learn 3 words: partition, adjust and column method.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: break apart, adjust and column method.",
                        point="A number line shows why round and adjust works: a big jump that is a bit too far, then a small jump back.",
-                       ell="Pre-teach with gestures: two hands apart for partition; a big arm jump, then a small step back for adjust. Frame: “To add 99, I add 100, then subtract 1.”",
+                       ell="Pre-teach with gestures: two hands apart for break apart; a big arm jump, then a small step back for adjust. Frame: “To add 99, I add 100, then subtract 1.”",
                        student="“To add 99, I add 100, then subtract 1.” “To subtract 999, I subtract 1,000, then add 1.” Choral, partner, alone.",
                        tier2="Use friendly numbers first (687 + 99), then the lesson numbers. Draw every jump.")
 G = [
@@ -173,7 +173,7 @@ G = [
     _gd(point="1 less than 1,000 is 999: the number we round 999 to is 1,000.", say="“Count back 1 from 1,000.”",
         ell="Frame: “1 less than 1,000 is 999.”", tier2="Show on a number line from 990 to 1,000.",
         watch="Writing 900 or 9,999. Response: “1 less: only the ones change. 1,000, then 999.”"),
-    _gd(point="Partition into thousands and tens: 8,030 = 8,000 + 30.", say="“How many thousands? How many tens?”",
+    _gd(point="Break apart into thousands and tens: 8,030 = 8,000 + 30.", say="“How many thousands? How many tens?”",
         ell="Frame: “8,030 is ___ and 30.”", tier2="Part-whole model with 8,030 on top.",
         watch="Circling 800. Response: “Read the place value chart: 8 thousands.”"),
 ]
@@ -184,10 +184,10 @@ for p, g in zip(L["ido"], [
         steps="1. Say the fact: 8 + 4 = 12. 2. Name the unit: tens, hundreds, thousands. 3. Write 12 of that unit.",
         ell="Say the unit each time: “12 hundreds is 1,200.”", tier2="Place value counters: 8 thousands and 4 thousands.",
         watch="Writing 1,200 for 8,000 + 4,000. Response: “12 thousands. Say the unit.”"),
-    _gd(point="Partition both numbers, add the parts, then put them together: 800 + 7 = 807.",
-        say="“502 is 500 and 2. 305 is 300 and 5.”", student="“I partition 502 into 500 and 2.”",
-        steps="1. Partition both numbers. 2. Add the hundreds. 3. Add the ones. 4. Put the parts together.",
-        ell="Frame: “I partition ___ into ___ and ___.”", tier2="Part-whole models for 502 and 305.",
+    _gd(point="Break apart both numbers, add the parts, then put them together: 800 + 7 = 807.",
+        say="“502 is 500 and 2. 305 is 300 and 5.”", student="“I break apart 502 into 500 and 2.”",
+        steps="1. Break apart both numbers. 2. Add the hundreds. 3. Add the ones. 4. Put the parts together.",
+        ell="Frame: “I break apart ___ into ___ and ___.”", tier2="Part-whole models for 502 and 305.",
         watch="Writing 8,007 or 87. Response: “800 and 7 is 807. Check the places.”"),
     _gd(point="99 is 1 less than 100. Add 100 (too much by 1), then subtract 1: 4,467.",
         say="“99 is close to 100. Add 100. Was that too much? Take 1 back.”", student="“To add 99, I add 100, then subtract 1.”",
@@ -199,8 +199,8 @@ for p, g in zip(L["wedo"], [
     _gd(point="7 − 3 = 4 works for hundreds and ten thousands: 4 hundreds, 4 ten thousands.", say="“7 hundreds − 3 hundreds?”",
         ell="Frame: “The difference between 7 ___ and 3 ___ is 4 ___.”", tier2="Place value counters; cross out 3.",
         watch="Writing 4,000 for 70,000 − 30,000. Response: “Ten thousands: 4 ten thousands is 40,000.”"),
-    _gd(point="Partition 9,070 and 3,060, subtract thousands, then tens: 6,000 + 10 = 6,010.", say="“How can we partition these numbers?”",
-        ell="Frame: “I partition 9,070 into ___ and ___.”", tier2="Part-whole models; cover one part at a time.",
+    _gd(point="Break apart 9,070 and 3,060, subtract thousands, then tens: 6,000 + 10 = 6,010.", say="“How can we break apart these numbers?”",
+        ell="Frame: “I break apart 9,070 into ___ and ___.”", tier2="Part-whole models; cover one part at a time.",
         watch="Writing 6,100 or 610. Response: “70 − 60 is 10 ones of tens: 10. Then 6,000 + 10.”"),
     _gd(point="999 is 1 less than 1,000. Subtract 1,000 (1 too many), so add 1 back: 2,242.", say="“We took away too much. Do we add 1 or subtract 1?”",
         ell="Frame: “To subtract 999, I subtract 1,000, then add 1.”", tier2="Forced choice: + 1 or − 1? Then “Why?”",
@@ -248,9 +248,9 @@ for p, g in zip(L["exit"], [
 ]): p["guide"] = g
 
 add_intros(L,
-    prereq=["In this problem we add 9 and 7.", "In this problem we find 1 less than 1,000.", "In this problem we partition 8,030."],
-    ido=["In this problem we use 8 + 4 = 12 for bigger numbers.", "In this problem we partition to add.", "In this problem we add 99: round and adjust."],
-    wedo=["In this problem we use 7 − 3 = 4 for bigger numbers.", "In this problem we partition to subtract.",
+    prereq=["In this problem we add 9 and 7.", "In this problem we find 1 less than 1,000.", "In this problem we break apart 8,030."],
+    ido=["In this problem we use 8 + 4 = 12 for bigger numbers.", "In this problem we break apart to add.", "In this problem we add 99: round and adjust."],
+    wedo=["In this problem we use 7 − 3 = 4 for bigger numbers.", "In this problem we break apart to subtract.",
           "In this problem we subtract 999: round and adjust.", "In this problem we choose mental or column."],
     youdo=["In this problem we use 6 + 3 = 9.", "In this problem we add and subtract 100.", "In this problem we add with the column method.",
            "In this problem we add 99 and choose the answer.", "In this problem we check if each equation is true.",
@@ -325,7 +325,7 @@ _add_support(L, {
              ["Place value chart: write 8 + 4 = 12 under the ones, the tens, the hundreds and the thousands."], "“Same fact, bigger unit. Say the unit.”",
              [PV("12000", ["TTh", "Th", "H", "T", "O"]), {"k": "tenframe", "count": 8, "count2": 4}]),
         _sup(["Build 502 and 305 with base 10.", "Put the hundreds together: 800. Put the ones together: 7.", "800 and 7: 807."],
-             ["Two part-whole models: 502 = 500 + 2, 305 = 300 + 5.", "500 + 300 = 800. 2 + 5 = 7."], "“Partition, add the parts, put them together.”",
+             ["Two part-whole models: 502 = 500 + 2, 305 = 300 + 5.", "500 + 300 = 800. 2 + 5 = 7."], "“Break apart, add the parts, put them together.”",
              [{"k": "partwhole", "whole": 502, "parts": [500, 2]}, {"k": "partwhole", "whole": 305, "parts": [300, 5]}]),
         _ra(4368, 99, 100, -1, 4467, "+"),
     ],

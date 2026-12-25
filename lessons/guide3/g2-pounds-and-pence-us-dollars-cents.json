@@ -19,7 +19,7 @@
   {"n": 17, "say": "Count the riyals first, then the dirhams.", "ask": "How much money is there?", "look_for": {"right": "15 riyals and 36 dirhams", "mistake": "Writes 51: adds all the numbers together."}},
   {"n": 18, "say": "100 dirhams make 1 riyal.", "ask": "How do you write 110 dirhams another way?", "look_for": {"right": "110 dirhams. 1 riyal and 10 dirhams.", "mistake": "Writes 11 riyals: thinks 10 dirhams make 1 riyal."}},
   {"n": 19, "say": "Let's check your You Do answers.", "ask": "How much money is in problem 3?", "look_for": {"right": "1: 27 dirhams · 2: QR 1 (100 dirhams) · 3: 15 riyals and 36 dirhams · 4: 110 dirhams. 1 riyal and 10 dirhams.", "mistake": "Writes 51 for 3: adds all the numbers together."}},
-  {"n": 20, "say": "Work alone, then tick how you feel.", "ask": "How much money is there?", "look_for": {"right": "7 riyals and 65 dirhams", "mistake": "Writes 72: adds the riyals and the dirhams together."}},
+  {"n": 20, "say": "Work alone, then check how you feel.", "ask": "How much money is there?", "look_for": {"right": "7 riyals and 65 dirhams", "mistake": "Writes 72: adds the riyals and the dirhams together."}},
   {"n": 21, "say": "Count the riyal notes.", "ask": "How much money is there?", "look_for": {"right": "7 riyals", "mistake": "Writes 3: counts the notes, not their value."}},
   {"n": 22, "say": "Find two coins that add to 60 dirhams.", "ask": "Which coins make 60 dirhams?", "look_for": {"right": "50 dh and 10 dh", "mistake": "Circles 50 dh and 5 dh: that makes 55, not 60."}},
   {"n": 23, "say": "Look for 2 riyals, then 35 dirhams.", "ask": "Which shows 2 riyals and 35 dirhams?", "look_for": {"right": "A", "mistake": "Circles C: sees 2 riyals and does not count the dirhams."}},

@@ -1144,7 +1144,7 @@
           h("div", { className: "hm-gcl" }, L.map(function (g) { return h("label", { key: g.id }, h("input", { type: "checkbox", checked: !!pick[g.id], value: g.id, onChange: function (ev) { var d = Object.assign({}, pick); d[g.id] = ev.target.checked; setPick(d); } }),
             h("span", null, g.name), g.id === cur ? h("small", null, "open now") : null); })),
           h("div", { className: "hm-gbt" }, h("button", { type: "button", className: "hm-btn pri", "data-give-save": 1, onClick: save }, "Save"), h("button", { type: "button", className: "hm-btn", onClick: function () { setOpen(false); } }, "Cancel")),
-          h("p", { className: "hm-gfine", role: "status" }, msg || "Tick one or more. Untick a group to undo. Only “given” is kept: no names, no scores."))
+          h("p", { className: "hm-gfine", role: "status" }, msg || "Check one or more. Untick a group to undo. Only “given” is kept: no names, no scores."))
           : h(React.Fragment, null, h("p", { className: "hm-gq" }, "Make an instructional group first."),
             h("p", { className: "hm-gfine" }, "An instructional group is one group you teach. Give it a name on the Progress page; then each assessment you mark shows there."),
             h("div", { className: "hm-gbt" }, P.pageUrl ? h("a", { className: "hm-btn pri", href: P.pageUrl() }, "Open the Progress page") : null, h("button", { type: "button", className: "hm-btn", onClick: function () { setOpen(false); } }, "OK")))) : null);

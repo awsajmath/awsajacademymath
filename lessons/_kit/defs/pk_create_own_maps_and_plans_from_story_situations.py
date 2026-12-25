@@ -1,11 +1,11 @@
 """PK4 · Create own maps and plans from story situations (WRM Reception Summer Block 5 Step 11).
-Sources: the teaching slides (a map of Red Riding Hood's journey past the trees, the ducks and the wolf; describe the
-journey: first, then, next, finally; Your turn: change the ending of Little Red Riding Hood and make a map of where
+Sources: the teaching slides (a map of Red Riding Hood's trip past the trees, the ducks and the wolf; describe the
+trip: first, then, next, finally; Your turn: change the ending of Little Red Riding Hood and make a map of where
 Red Riding Hood went instead), the step page (notes and guidance, key questions "Where does your map take you?" and
 "What is on your map? Describe the route.", sentence stems "I have followed the map and it has led me to ___." and
-"Next to the ___ is ___.", adult-led learning: a farm small-world map (What the Ladybird Heard), a Gruffalo map, map
+"Next to the ___ is ___.", adult-led learning: a farm small-world map (What the Ladybug Heard), a Gruffalo map, map
 books) and its Guide D teaching guide. All pictures are redrawn. The bear hunt map is our own drawing of a known
-journey story (grass, river, mud, forest, cave)."""
+trip story (grass, river, mud, forest, cave)."""
 from lessons import _gd
 from defs._pk_a import grid_of, numcards, pattern, frame
 from defs._pk_b10 import V, story_map, story_map2, pat, road, side, stack, caption, opts, land
@@ -136,7 +136,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“First, ___. Next, ___. Finally, ___.” “I followed the map. It led me to ___.” “Next to the ___ is ___.”</p>
 <h4>Support</h4><p>An adult writes the route words while the child tells them.</p>
-<h4>Resources</h4><p>WRM Reception Summer Block 5 Step 11 slides and adult-led ideas (Red Riding Hood's map and a new ending, a farm small-world map, a story map read aloud, map books). Books: Little Red Riding Hood, What the Ladybird Heard, The Gruffalo, The Once upon a Time Map Book, My Map Book.</p>""",
+<h4>Resources</h4><p>WRM Reception Summer Block 5 Step 11 slides and adult-led ideas (Red Riding Hood's map and a new ending, a farm small-world map, a story map read aloud, map books). Books: Little Red Riding Hood, What the Ladybug Heard, The Gruffalo, The Once upon a Time Map Book, My Map Book.</p>""",
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 2 skills from before.",
     steps=["Read each box aloud.", "Children point first.", "Then they circle.", "Check the answers together."],
@@ -303,7 +303,7 @@ _add26(L, {
 
 L["warm4_guides"] = [
     _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is 5."],
-          point="One touch, one number. 5 on a dice is 4 corners and 1 in the middle.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot.",
+          point="One touch, one number. 5 on a die is 4 corners and 1 in the middle.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot.",
           watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 5, "layout": "dice"}],
           support=_S(["Put a counter on each dot.", "Move them into a line and count: 1 to 5."], ["Look: 4 corners and 1 in the middle: 5."],
                      "“4 and 1 in the middle: 5 dots.”", [{"k": "dotcards", "n": 5, "layout": "dice"}, {"k": "dice", "n": 1, "value": 5}])),

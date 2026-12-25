@@ -89,7 +89,7 @@ L["guide"] = guide(
     one="A table pairs each thing (left column) with its number (right column), so we read across the row: “The table shows ___. There are ___ (cows).”",
     dnm="finger on the word, slide straight across the row to its number. Most is the biggest number, least the smallest. Compare: find the gap, subtract, never add.",
     model="The two-column table itself: finger on the word, slide across, read the number.",
-    avoid="Calling a table a tally chart (a table shows numbers). Block diagrams and pictograms (later lessons).",
+    avoid="Calling a table a tally chart (a table shows numbers). Block diagrams and picture graphs (later lessons).",
     strands=["addition (fluency)", "data (last week)", "fractions (last month)", "subtract tens (last term)"],
     checks=["2 gates and 2 marks: 12.", "14 − 8 = 6.", "16 is bigger than 8."],
     gate="the tally to total link needs tallies: if gates are not secure, count gates in 5s first (instructional assistant pre-teach).",

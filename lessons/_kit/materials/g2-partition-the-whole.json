@@ -1,6 +1,6 @@
 {
  "slug": "g2-partition-the-whole",
- "title": "Partition the whole",
+ "title": "Break apart the whole",
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
@@ -86,13 +86,13 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
    "per": "group",
    "per_amount": 2,
    "class_total": 8,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "lesson",
    "example": "Color 12 for milk and 9 for water: 21.",
    "sources": [

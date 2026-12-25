@@ -1010,8 +1010,8 @@
     },
     demo: [
       { label: 'K, 16 is 10 and []', params: { grade: 'K', tier: 0 }, values: { w: 16, a: 10, k: 'teen1' }, src: 'KG · Understand 14, 15 and 16 · "Complete the part-whole model. 16 is 10 and []." (exact)' },
-      { label: 'G1, 48 in tens and ones', params: { grade: 'G1', tier: 2 }, values: { w: 48, a: 40, k: 'tens' }, src: 'Grade 1 · Partition numbers to 100 · "Complete the part-whole model." 40 and 8 (exact)' },
-      { label: 'G1, 46 is 30 and []', params: { grade: 'G1', tier: 3 }, values: { w: 46, a: 30, k: 'flex' }, src: 'Grade 1 · Flexibly partition numbers · "Complete the part-whole model. 46 = 30 + []" (exact)' }]
+      { label: 'G1, 48 in tens and ones', params: { grade: 'G1', tier: 2 }, values: { w: 48, a: 40, k: 'tens' }, src: 'Grade 1 · Break apart numbers to 100 · "Complete the part-whole model." 40 and 8 (exact)' },
+      { label: 'G1, 46 is 30 and []', params: { grade: 'G1', tier: 3 }, values: { w: 46, a: 30, k: 'flex' }, src: 'Grade 1 · Flexibly break apart numbers · "Complete the part-whole model. 46 = 30 + []" (exact)' }]
   });
 
   // ======================================================================== round 1 for the lesson problems (L2, 11 Dec)

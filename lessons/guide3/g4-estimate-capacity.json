@@ -7,7 +7,7 @@
    "ask": "What will we learn today?",
    "look_for": {
     "right": "We learn to estimate capacity from how full a container looks.",
-    "mistake": "Mixes up volume and capacity: says a half full jug with 200 mL holds 200 mL."
+    "mistake": "Mixes up volume and capacity: says a half full pitcher with 200 mL holds 200 mL."
    }
   },
   {
@@ -33,7 +33,7 @@
    "say": "Look at our path: today we estimate capacity from how full a container looks.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to read a timetable and find how long a journey takes.",
+    "right": "We learned to read a schedule and find how long a trip takes.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "How many mL are in 1 L?",
    "look_for": {
     "right": "5: c) 1,000 · 6: 500 · 7: 1,000",
@@ -84,8 +84,8 @@
   },
   {
    "n": 10,
-   "say": "A quarter full means the jug holds 4 times as much.",
-   "ask": "What is the capacity of the jug?",
+   "say": "A quarter full means the pitcher holds 4 times as much.",
+   "ask": "What is the capacity of the pitcher?",
    "look_for": {
     "right": "400 mL",
     "mistake": "Writes 200 mL: doubles instead of multiplying by 4."
@@ -120,8 +120,8 @@
   },
   {
    "n": 14,
-   "say": "The water level shows the volume; the full jug shows the capacity.",
-   "ask": "How much water is in the jug now?",
+   "say": "The water level shows the volume; the full pitcher shows the capacity.",
+   "ask": "How much water is in the pitcher now?",
    "look_for": {
     "right": "Volume 600 mL; capacity 1,000 mL",
     "mistake": "Writes 1,000 mL for the volume: mixes up volume and capacity."
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "Read what Jaber says, then look at how full the jug is.",
+   "say": "Read what Jaber says, then look at how full the pitcher is.",
    "ask": "Why is Jaber wrong?",
    "look_for": {
     "right": "200 mL is the volume. The capacity is about 400 mL.",

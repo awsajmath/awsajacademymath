@@ -1,7 +1,7 @@
 """G2 · Number line to 100.
 Sources: WRM Y3 Autumn Block 1 Step 3 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
 and its Guide D teaching guide (Curriculum Hub). Number lines are redrawn big and clean for SPED/ELL, with blue
-span brackets (whole and one interval), write-in boxes and orange arrows (defs/_g2_numberline.py)."""
+span parentheses (whole and one interval), write-in boxes and orange arrows (defs/_g2_numberline.py)."""
 from lessons import BOX, SBOX, yes_no, choices, _gd
 from defs._g2_numberline import nl, frame
 
@@ -102,7 +102,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Only showing 0 to 100 lines in 10s. Accepting a placed number without asking “Is it on a mark or between marks?”</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, shapes, multiply, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 10s: 50, 60, 70.</li><li>Divide the whole by the intervals: 100 ÷ 10 = 10.</li><li>Count intervals, not marks: 0 to 20 has 4 spaces.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot count in 10s or 5s, or cannot answer 100 ÷ 10 and 50 ÷ 5, they cannot find the interval value. Stop and run the instructional assistant pre-teach: counting stick, count forwards and back in 10s, then divide the line.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot count in 10s or 5s, or cannot answer 100 ÷ 10 and 50 ÷ 5, they cannot find the interval value. Stop and run the instructional assistant pre-teach: counting stick, count forward and back in 10s, then divide the line.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the space between two marks</li><li><b>mark</b> (WRM: division) = a line on the number line</li><li><b>estimate</b> = a close, sensible guess</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the start point? What is the end point?”</li><li>“How many intervals? What is each interval worth?”</li><li>“What is the line counting up in? How do you know?”</li><li>“Why can you only estimate this one? Is it on a mark?”</li></ul>
 <h4>Routine</h4><p>Read the ends, count the intervals, divide, label, then place or estimate. Rehearse the stem: choral, partner, on your own.</p>""",

@@ -1,7 +1,7 @@
 """PK4 · My day and night (WRM Reception Autumn Block 6 Step 4).
 Sources: the teaching slides (in the morning I wake up; at night I go to sleep; sort the cards into day and night), the
 step page (notes and guidance, key questions, sentence stems: first / then / before / after, during the day, at night;
-adult-led learning: a visual timetable, sort day and night pictures, Night Monkey, Day Monkey, count the sleeps with
+adult-led learning: a visual schedule, sort day and night pictures, Night Monkey, Day Monkey, count the sleeps with
 blocks) and its Guide D teaching guide. All pictures are redrawn."""
 from lessons import _gd
 from defs._pk_a import frame, side, stack, caption, match, line_of, dice, drawbox, INK
@@ -47,7 +47,7 @@ L = dict(
         dict(prompt="Order the cards: first, then.", svg=side(caption(act("wake", False, 170), "first"), arrow(), caption(act("school", False, 170), "then"), gap=24),
              a="First I wake up, then I go to school.",
              notes="Show 2 cards. ASK: 'What do we do first?' A child puts 'wake up' first. SAY: 'First I wake up. Then I go to school.' "
-                   "Repeat with 'pajamas, then bed'. Use the class visual timetable: 'What do we do next?'"),
+                   "Repeat with 'pajamas, then bed'. Use the class visual schedule: 'What do we do next?'"),
         dict(prompt="Count the sleeps until the party.", svg=side(line_of("cube", 3, s=70, gap=16), caption(skycard(True, 110), "3 sleeps"), gap=50),
              a="3 sleeps; take away 1 cube each morning",
              notes="Build a tower of 3 cubes: 'There are 3 sleeps until our class party.' Each morning a child takes away 1 cube. "
@@ -82,14 +82,14 @@ L["guide_url"] = "https://drive.google.com/file/d/19NeTLY2MGCte5s8rb3tSIWCtqy3nt
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We do some things in the day and some at night, and we put our day in order: “In the morning I ___. At night I ___. First ___, then ___.”</p>
 <div class="dnm"><b>Do not miss:</b> sort by when it happens (day or night), not by what is in the picture.</div>
-<h4>Key model</h4><p>Picture cards of the school day and home routine, and a class visual timetable.</p>
+<h4>Key model</h4><p>Picture cards of the school day and home routine, and a class visual schedule.</p>
 <h4>Avoid</h4><p>Clock times and o'clock: this is time language only.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes, 3 minutes. Read each question aloud; children point first, then circle. Review: dots to 4, the square.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Point to the night sky.</li><li>Point to the child who is awake.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child mixes up day and night, show a day photo and a night photo of the school and say: “light, day” / “dark, night”.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>day</b> = it is light; the sun is up</li><li><b>night</b> = it is dark; the moon is up</li><li><b>first</b> = what we do before the rest</li></ul>
 <h4>Teacher words</h4><ul><li>“What do you do in the day?”</li><li>“What do you do at night?”</li><li>“What do we do first? Then?”</li></ul>
-<h4>Resources</h4><p>Day and night picture cards, the class visual timetable, a sun card and a moon card, cubes to count sleeps, Night Monkey, Day Monkey (book).</p>""",
+<h4>Resources</h4><p>Day and night picture cards, the class visual schedule, a sun card and a moon card, cubes to count sleeps, Night Monkey, Day Monkey (book).</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Morning: I wake up.</li><li>Night: I go to sleep.</li><li>Say the stems with actions.</li></ol>
 <h4>Watch for</h4><ul><li><b>Mixes morning and night:</b> “Is it light or dark? Then it is ___.”</li></ul>""",
     "We Do": """<h4>Whole-class activities</h4><p>Sort cards under the sun or the moon, order 2 cards (first, then), count sleeps with cubes.</p>
@@ -117,7 +117,7 @@ for p, g in zip(L["prereq"], [
 L["learn_guide"] = _gd(point="Some things happen in the day, some at night.",
                        ell="Pre-teach 3 words: day (arms up like the sun), night (hands by the head, sleeping), first (hold up 1 finger).",
                        student="“In the day, I ___. At night, I ___.” Rehearse: choral, partner, on your own.",
-                       tier2="Use the real class timetable cards.")
+                       tier2="Use the real class schedule cards.")
 for p, g in zip(L["ido"], [
     _gd(intro="It is morning. I wake up.",
         steps=["Point to the sun: day.", "Point to the child: waking up.", "Say: “In the morning, I wake up.”"],

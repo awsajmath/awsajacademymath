@@ -101,14 +101,14 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>1,000 is ten hundreds. We count in 1,000s and say: “1 thousand is equal to 10 hundreds, so ___ thousands is equal to ___ hundreds.”</p>
 <div class="dnm"><b>Do not miss:</b> 1,000 = 10 hundreds. Count in 1,000s, not 100s (from 8,000 the next is 7,000, not 7,900). Thousands need three zeros and a comma: 3,000.</div>
 <h4>Key model</h4><p>The base-10 thousand cube, and a ten frame of 100-counters beside it.</p>
-<h4>Avoid</h4><p>Partitioning 4-digit or 5-digit numbers. They are later steps.</p>""",
+<h4>Avoid</h4><p>Breaking apart 4-digit or 5-digit numbers. They are later steps.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply (fluency), money (last year), fractions (last month), time (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>10 tens = 1 hundred.</li><li>Count in 100s: 700, 800, 900.</li><li>Hundreds in 400: 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if 10 tens = 1 hundred is not secure, stay here: hundreds cannot be bundled into thousands first. Run the instructional assistant pre-teach: “Make 400 using hundreds. How many hundreds are in 400?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>thousand</b> = 10 hundreds</li><li><b>multiple</b> = 1,000, 2,000, 3,000 … are multiples of 1,000</li><li><b>comma</b> = it sits after the thousands: 1,000</li></ul>
 <h4>Teacher words</h4><ul><li>“How many thousands? Count them in 1,000s.”</li><li>“How many hundreds make one thousand?”</li><li>“So how many hundreds are in 4,000?”</li><li>“Are you counting in 1,000s or 100s? Check.”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Rehearse the stem: choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Count in 1,000s with jars, forwards then back.</li><li>Write each as a numeral and a word (mind the comma).</li><li>Build 1,000 as one cube: 1, 10, 100, 1,000.</li><li>Fill a ten frame: 10 hundreds = 1 thousand.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Count in 1,000s with jars, forward then back.</li><li>Write each as a numeral and a word (mind the comma).</li><li>Build 1,000 as one cube: 1, 10, 100, 1,000.</li><li>Fill a ten frame: 10 hundreds = 1 thousand.</li></ol>
 <h4>Watch for</h4><ul><li><b>Writing 3,00 or 30:</b> “Thousands need three zeros: 3,000.”</li><li><b>1,000 ≠ 10 × 100:</b> fill the ten frame. “Count the hundreds: ten of them.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points and counts in 1,000s; partner B says the stem; swap.</p>
 <h4>Watch for</h4><ul><li><b>Counting back in 100s (6,000, 5,900):</b> “Each jump is 1,000. 6,000, 5,000, 4,000.”</li><li><b>“4,000 has 4 hundreds”:</b> “Each thousand is 10 hundreds, so 40 hundreds.”</li></ul>
@@ -154,7 +154,7 @@ for p, g in zip(L["ido"], [
         watch="Thinking 1,000 is 100 hundreds. Response: “Count the counters: there are 10.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro='In this problem we count on in 1,000s on a number track.', steps=['Read 1,000, 2,000.', 'Each jump is 1,000.', 'Write 3,000 and 5,000.'], tools=[NLK(1000, 5000, 1000, [1000, 2000, 4000], [3000, 5000])], point="Count forwards in 1,000s.", say="“What comes after 2,000?”",
+    _gd(intro='In this problem we count on in 1,000s on a number track.', steps=['Read 1,000, 2,000.', 'Each jump is 1,000.', 'Write 3,000 and 5,000.'], tools=[NLK(1000, 5000, 1000, [1000, 2000, 4000], [3000, 5000])], point="Count forward in 1,000s.", say="“What comes after 2,000?”",
         ell="Partners read the track aloud together.",
         tier2="Count on fingers in thousands, one finger per box.",
         watch="Writing 2,100 (counting in 100s). Response: “Look at the jump from 1,000 to 2,000. Keep that jump.”"),
@@ -184,7 +184,7 @@ for p, g in zip(L["youdo"], [
         ell="Say “six thousand” with a partner before writing it.",
         tier2="Point to each jar with a pencil as you count.",
         watch="Writing 6,00 (missing a zero). Response: “Count the zeros in 1,000.”"),
-    _gd(intro='In this problem we count on in 1,000s.', tools=[NLK(2000, 6000, 1000, [2000, 3000, 6000], [4000, 5000])], point="Count forwards in 1,000s.",
+    _gd(intro='In this problem we count on in 1,000s.', tools=[NLK(2000, 6000, 1000, [2000, 3000, 6000], [4000, 5000])], point="Count forward in 1,000s.",
         steps="1. Read the track: 2,000, 3,000. 2. Each jump is 1,000. 3. Count on: 4,000, 5,000. 4. Check: the last box is 6,000.",
         tell="“Use the last number to check you counted right.”",
         ell="Choral count with a partner, pointing to each box.",

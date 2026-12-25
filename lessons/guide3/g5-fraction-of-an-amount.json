@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "Which number is the denominator in 5/6?",
    "look_for": {
     "right": "5: 300 · 6: 4 · 7: 6",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 3/5 of 200?",
    "look_for": {
     "right": "1: 120 (200 ÷ 5 = 40, 40 × 3 = 120) · 2: 200 m (240 ÷ 6 = 40, 40 × 5)",

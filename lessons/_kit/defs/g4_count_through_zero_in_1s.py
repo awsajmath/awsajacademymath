@@ -1,6 +1,6 @@
 """Grade 4 · Count through zero in 1s (support-block lesson).
 Sources: WRM Y5 Summer Block 4 (Negative numbers) Step 2 teaching slides, worksheet, TA pre-teach, true or false and
-its Guide D teaching guide (Curriculum Hub). Count forwards and backwards through zero in 1s on a number line:
+its Guide D teaching guide (Curriculum Hub). Count forward and backward through zero in 1s on a number line:
 “... 2, 1, 0, −1, −2 ...”. Zero is always included; after 0 going down comes −1 (never a mirror of the start). The line
 can be horizontal or vertical (a thermometer). Money in Qatari riyals (QR). Test formats: circle 1 answer (a, b, c),
 True / False, "Explain". Pictures are our own: number lines through zero, number tracks, thermometers in °C.
@@ -31,7 +31,7 @@ L = dict(
     tools=["numberline", "numbertrack", "coins"],
     grade="Grade 4",
     title="Count through zero in 1s",
-    ican="I can count forwards and backwards through zero in 1s.",
+    ican="I can count forward and backward through zero in 1s.",
     ccss="",
     wrm="WRM Year 5 · Summer Block 4 · Step 2",
     prereq=[
@@ -85,13 +85,13 @@ L = dict(
         dict(wide=True, prompt="Count on. Write the missing numbers.", svg=track([-3, None, -1, 0, None]), a="−2, 1"),
     ],
 )
-L["student_intro"] = "In this lesson we will count forwards and backwards through zero in 1s."
+L["student_intro"] = "In this lesson we will count forward and backward through zero in 1s."
 finish_warm(L, WARM4, "Multiplication chart for box 1; a clock for box 2; draw the rectangle for box 3; column method on grid paper for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 4 · Step 2 · Count through zero in 1s"
 L["guide_url"] = "https://drive.google.com/file/d/1mFwviBO7krh-iBIyzAdiFnflDpX1EKxL/view"
 L["guide"] = guide(
-    one="Students count forwards and backwards through zero in 1s on a number line, saying “... 2, 1, 0, −1, −2 ...”: zero sits between the positive and the negative numbers.",
+    one="Students count forward and backward through zero in 1s on a number line, saying “... 2, 1, 0, −1, −2 ...”: zero sits between the positive and the negative numbers.",
     dnm="always land on 0. After 0 going down comes −1, then −2. Never mirror the start (0, −3, −2, −1).",
     model="A number line through 0, horizontal and vertical (a thermometer). Point to each mark as you say it.",
     avoid="Saying “minus 3” (say “negative 3”); writing 3− (write −3). Adding and subtracting negatives (later).",

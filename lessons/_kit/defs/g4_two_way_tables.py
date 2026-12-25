@@ -24,7 +24,7 @@ SMALL = ttable(["", "Red", "Blue"], [["Pens", 12, 8], ["Pencils", 5, 9]], cw=[15
 
 WARM4 = [
     calc("8 × 9 =", "72", "Multiply", "fluency"),
-    Wm(wq("The bus leaves at 9:15. The trip takes 25 minutes. When does it arrive?", None, "{B}"), "9:40", "9:15 + 25 minutes?", "Timetables", "last week"),
+    Wm(wq("The bus leaves at 9:15. The trip takes 25 minutes. When does it arrive?", None, "{B}"), "9:40", "9:15 + 25 minutes?", "Schedules", "last week"),
     calc("180° − 95° =", "85°", "Angles", "last week"),
     calc("450 + 375 =", "825", "Addition", "last term"),
 ]
@@ -91,7 +91,7 @@ L["guide"] = guide(
     dnm="Point to both labels before reading a cell. Missing part = total − known parts. The grand total is counted once, not twice.",
     model="Shade the row and the column; read the cell where they meet. The Total row and column check the parts.",
     avoid="Adding the row totals AND the column totals (that doubles the grand total). Reading the wrong row.",
-    strands=["multiply (fluency)", "timetables (last week)", "angles (last week)", "addition (last term)"],
+    strands=["multiply (fluency)", "schedules (last week)", "angles (last week)", "addition (last term)"],
     checks=["Read 1 cell: 9 blue pencils.", "100 − 66 = 34.", "14 + 5 = 19."],
     gate="if students cannot name the row and the column of a cell, practice with a finger on the row, sliding to the column, first.",
     vocab=[("two-way table", "a table that shows 2 things about each item"), ("row", "it goes across"), ("column", "it goes down")],
@@ -149,7 +149,7 @@ attach(L, {
         N("In this problem we check Asma.", "The row totals and the column totals count the same 36 children, so we do not add them twice.", ["Grand total: 36.", "Rows give 36. Columns give 36.", "Circle False."],
           "Frame: “False. The grand total is 36.”", "Count children in rows, then in columns: same children.", "Circling True. Response: “Are there new children in the columns?”", tools=[{"k": "grid", "cols": 4, "rows": 4}]),
         N("In this problem we complete a table.", "Start with a line that has only 1 gap: boys walk = 24 − 16 = 8; girls by bus = 31 − 16 = 15; walk total = 8 + 11 = 19.", ["Boys row: 24 − 16 = 8.", "Bus column: 31 − 16 = 15.", "Walk column: 8 + 11 = 19."],
-          "Frame: “This row has 1 gap, so ___ − ___ = ___.”", "Tick each line when it adds up.", "Starting with a line with 2 gaps. Response: “Find a line with 1 gap.”",
+          "Frame: “This row has 1 gap, so ___ − ___ = ___.”", "Check off each line when it adds up.", "Starting with a line with 2 gaps. Response: “Find a line with 1 gap.”",
           tools=[{"k": "barmodel", "mode": "partwhole", "whole": 24, "parts": [16, "?"]}]),
     ],
     "youdo": [
@@ -170,7 +170,7 @@ attach(L, {
           tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "Bananas", "value": 29}, {"label": "Apples", "value": 16}], "diff": "?"}]),
         N("In this problem we complete a table from clues.", "Write each clue in its cell, then fill lines with 1 gap: girls 40 − 20 = 20; girls chess 20 − 8 = 12; boys chess 19 − 12 = 7; boys puzzles 20 − 7 = 13; puzzles 13 + 8 = 21.",
           ["Write 40, 19, 20, 8 in the table.", "Girls total: 40 − 20.", "Girls chess: 20 − 8.", "Then boys chess and puzzles."],
-          "Frame: “This line has 1 gap, so ___ − ___ = ___.”", "Tick each clue as you place it.", "Placing 19 in the wrong cell. Response: “19 play chess: the Chess total.”",
+          "Frame: “This line has 1 gap, so ___ − ___ = ___.”", "Check off each clue as you place it.", "Placing 19 in the wrong cell. Response: “19 play chess: the Chess total.”",
           tell="“Place every clue first.”", reveals="Multi-step reasoning with totals. Skip if overloaded.", tools=[{"k": "barmodel", "mode": "partwhole", "whole": 40, "parts": [20, "?"]}]),
         N("In this problem Mo is wrong.", "The rows and the columns count the same 36 children; Mo added the totals 2 times: 36 + 36.", ["Grand total: 36.", "Mo added it twice.", "Write 36 and 2."],
           "Frame: “The grand total is 36. Mo counted the children 2 times.”", "Count the children by row, then by column.", "Writing 72. Response: “Are there 72 different children?”",

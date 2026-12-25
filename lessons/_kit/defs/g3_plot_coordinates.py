@@ -126,7 +126,7 @@ L["learn_guide"] = _gd(
     ell="Pre-teach plot, coordinates, origin. Gesture: hand across, then up, then a cross with 2 fingers. Frame: “To plot (___, ___), I go across ___ and up ___.”",
     student="“To plot (3, 4), I go across 3 and up 4.” Choral, partner, alone.",
     tier2="Use a ruler or 2 strips of paper: one along the x number, one along the y number; the cross goes where they meet.",
-    watch="Going up first. Response: “Across first: along the corridor, then up the stairs.”")
+    watch="Going up first. Response: “Across first: along the hallway, then up the stairs.”")
 
 finish(L, {
     "prereq": [
@@ -148,7 +148,7 @@ finish(L, {
         dict(intro="We plot 3 points and join them.", point="The points make a straight line: each one is 2 across and 2 down from the last. Next is (7, 2).",
              steps=["Plot D (1, 8).", "Plot E (3, 6).", "Plot F (5, 4).", "Join them with a ruler."],
              say="“What do you notice?”", student="“x goes up by 2. y goes down by 2.”", ell="Frame: “I notice ___.”",
-             tier2="Plot one point at a time; tick each pair.", watch="Joining in the wrong order. Response: “Join D to E, then E to F.”", tools=[{"k": "gridmap", "coords": True, "cols": 8, "rows": 8, "toPlot": [[1, 8, "D"], [3, 6, "E"], [5, 4, "F"]], "char": "none"}]),
+             tier2="Plot one point at a time; check off each pair.", watch="Joining in the wrong order. Response: “Join D to E, then E to F.”", tools=[{"k": "gridmap", "coords": True, "cols": 8, "rows": 8, "toPlot": [[1, 8, "D"], [3, 6, "E"], [5, 4, "F"]], "char": "none"}]),
     ],
     "wedo": [
         dict(intro="We plot points on the axes.", point="G (0, 5) is on the y-axis. H (5, 0) is on the x-axis.", steps=["G: 0 across, so stay on the y-axis. Go up 5.", "H: across 5, 0 up: stay on the x-axis."],
@@ -172,7 +172,7 @@ finish(L, {
              tell="“Same numbers, different order: 2 different places.”", ell="Frame: “B is ___ across and ___ up.”", tier2="Use 2 colors.",
              watch="One cross for both. Response: “Do B, then C.”", tools=[{"k": "gridmap", "coords": True, "cols": 6, "rows": 6, "toPlot": [[3, 1, "B"], [1, 3, "C"]], "char": "none"}]),
         dict(intro="Plot D, E and F.", point="D (4, 4), E (2, 3), F (6, 5).", steps=["1. One point at a time.", "2. Across, then up.", "3. Label each cross."],
-             tell="“Tick each pair when you plot it.”", ell="Frame: “To plot ___, I go across ___ and up ___.”", tier2="Cover the other pairs.",
+             tell="“Check off each pair when you plot it.”", ell="Frame: “To plot ___, I go across ___ and up ___.”", tier2="Cover the other pairs.",
              watch="Labels in the wrong place. Response: “Write the letter next to its cross.”", tools=[{"k": "gridmap", "coords": True, "cols": 8, "rows": 8, "toPlot": [[4, 4, "D"], [2, 3, "E"], [6, 5, "F"]], "char": "none"}]),
         dict(intro="Plot G, H and J.", point="G (0, 5) on the y-axis, H (9, 0) on the x-axis, J (7, 8).", steps=["1. G: 0 across, up 5.", "2. H: across 9, 0 up.", "3. J: across 7, up 8."],
              tell="“A 0 means do not move that way.”", ell="Frame: “G is on the ___-axis.”", tier2="Point to the axis first.",
@@ -221,7 +221,7 @@ WALK = lambda x, y: [f"Make a floor grid with tape. Start at 0.", f"Walk across 
 _SUP = {
     "prereq": [
         S(["Lay a ruler across the bottom of a grid: the x-axis.", "Stand a ruler up the side: the y-axis."], ["Color the x-axis blue and the y-axis red."], "“x goes across. y goes up.”", "x is a cross: x goes across.", [GR(4)]),
-        S(WALK(1, 2), ["Draw an arrow across 1, then up 2.", "Write (1, 2)."], "“Across first, then up.”", "Say “corridor, then stairs”.", [GM(4, [(1, 2, "A")])]),
+        S(WALK(1, 2), ["Draw an arrow across 1, then up 2.", "Write (1, 2)."], "“Across first, then up.”", "Say “hallway, then stairs”.", [GM(4, [(1, 2, "A")])]),
         S(WALK(3, 1), ["Draw an arrow across 3, then up 1.", "Write (3, 1)."], "“The across number is first.”", "Compare with (1, 3).", [GM(4, [(3, 1, "B")])]),
     ],
     "ido": [
@@ -238,7 +238,7 @@ _SUP = {
     "youdo": [
         S(WALK(4, 2), ["Draw an arrow across 4, then up 2.", "Draw the cross."], "“4 across, 2 up.”", "Use a ruler from 4 and from 2.", [GM(6, [(4, 2, "A")])]),
         S(["Plot B with a red counter: across 3, up 1.", "Plot C with a blue counter: across 1, up 3."], ["Draw the arrows for each point.", "Label B and C."], "“Same numbers, different order: 2 places.”", "Do B, check it, then C.", [GM(6, [(3, 1, "B"), (1, 3, "C")])]),
-        S(["Put a counter on each point, one at a time.", "Tick each pair when it is plotted."], ["Draw the arrows for D, E and F."], "“Across first, every time.”", "Cover the other pairs with paper.", [GM(8, [(4, 4, "D"), (2, 3, "E"), (6, 5, "F")])]),
+        S(["Put a counter on each point, one at a time.", "Check off each pair when it is plotted."], ["Draw the arrows for D, E and F."], "“Across first, every time.”", "Cover the other pairs with paper.", [GM(8, [(4, 4, "D"), (2, 3, "E"), (6, 5, "F")])]),
         S(["Floor grid: G walk 0 across, up 5.", "H: across 9, 0 up.", "J: across 7, up 8."], ["Color the axes.", "G is on the y-axis, H on the x-axis."], "“0 means do not move that way.”", "Plot J first: it is not on an axis.", [GM(10, [(0, 5, "G"), (9, 0, "H"), (7, 8, "J")])]),
         S(["Put counters on X, Y and Z.", "Lay a ruler on them."], ["Plot the points and join them.", "Draw the steps: 1 across, 2 up."], "“Each point is 1 across and 2 up from the last.”", "Plot the next point: (4, 9) is off the grid.", [GM(8, [(1, 3, "X"), (2, 5, "Y"), (3, 7, "Z")])]),
         S(["Put a counter on Tariq's cross: it is (3, 4).", "Walk the right way: across 4, up 3.", "Put a new counter there."], ["Draw the across arrow first, then up.", "Draw the right cross."], "“Across comes first.”", "Read Tariq's cross aloud: across ___, up ___.", [GM(6, [(4, 3, "")], items=[[3, 4, "cross"]])]),

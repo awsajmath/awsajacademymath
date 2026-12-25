@@ -119,7 +119,7 @@ for p, g in zip(L["ido"], [
          ell="Frame: “5 parts are worth ___.”", tier2="Count up in 5s: 5, 10, 15, 20, 25.", watch="Writing 6 (30 ÷ 5). Response: “Divide by the parts in the whole: 6.”", tools=[BAR_T(30, 6, 5), FB_T(6, 5)]),
     dict(intro="In this problem we find 3/8 of QR 176.", point="Same 2 steps with money: 176 ÷ 8 = 22, 22 × 3 = 66.",
          steps=["176 ÷ 8 = 22 (160 ÷ 8 and 16 ÷ 8).", "Shade 3 parts.", "22 × 3 = 66: QR 66."],
-         say="“Partition 176 to divide.”", student="“Each part is worth 22. 3 parts are worth 66.”",
+         say="“Break apart 176 to divide.”", student="“Each part is worth 22. 3 parts are worth 66.”",
          ell="Pre-teach QR = riyals.", tier2="Column method for 176 ÷ 8.", watch="Writing QR 22. Response: “That is one part. We need 3.”", tools=[BAR_T(176, 8, 22), COL_T("÷", "176", "8")]),
 ]): p["g"] = g
 for p, g in zip(L["wedo"], [
@@ -147,12 +147,12 @@ for p, g in zip(L["youdo"], [
          steps=["1. 45 ÷ 5 = 9.", "2. 9 × 2 = 18."], tell="“Draw a bar if it helps.”",
          ell="Say the 2 steps aloud.", tier2="Draw a 5-part bar.", watch="Writing 22.5 (÷ 2). Response: “Divide by 5.”", tools=[BAR_T(45, 5, 9)]),
     dict(intro="In this problem we find 5/8 of 96 on the grid.", point="96 ÷ 8 = 12; 12 × 5 = 60.",
-         steps=["1. 96 ÷ 8 = 12.", "2. 12 × 5 = 60."], tell="“Partition 96 to divide: 80 and 16.”",
+         steps=["1. 96 ÷ 8 = 12.", "2. 12 × 5 = 60."], tell="“Break apart 96 to divide: 80 and 16.”",
          ell="Say the 2 steps aloud.", tier2="Multiplication chart, column 8.", watch="Writing 12. Response: “That is 1 part. We need 5.”", tools=[BAR_T(96, 8, 12)]),
     dict(intro="In this problem we choose the answer.", point="63 ÷ 7 = 9, 9 × 3 = 27. 9 is one part; 21 divides by 3; 147 multiplies first.",
          steps=["1. 63 ÷ 7 = 9.", "2. 9 × 3 = 27.", "3. Circle a)."], tell="“Is your answer less than 63?”",
          ell="Read the choices aloud.", tier2="Draw a 7-part bar.", watch="Circling 21. Response: “Divide by the denominator: 7.”", tools=[BAR_T(63, 7, 9)]),
-    dict(intro="In this problem we find a missing numerator.", point="Work backwards: one part = 960 ÷ 12 = 80; 560 ÷ 80 = 7 parts.",
+    dict(intro="In this problem we find a missing numerator.", point="Work backward: one part = 960 ÷ 12 = 80; 560 ÷ 80 = 7 parts.",
          steps=["1. One part: 960 ÷ 12 = 80.", "2. How many 80s make 560?", "3. 560 ÷ 80 = 7."], tell="“Find one part first.”",
          ell="Frame: “560 is ___ parts of 80.”", tier2="Count in 80s.", watch="Writing 560/960. Response: “The denominator is 12.”", tools=[BAR_T(960, 12, 80)]),
     dict(intro="In this problem we find how many boys play football.", point="3 steps: girls (4/9 of 540 = 240), boys (300), half of the boys (150).",

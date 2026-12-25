@@ -1,6 +1,6 @@
 """Small pictures for No-pencil word cards (handoff/team/NOPENCIL.md, Tim: "word cards get a small picture beside the
 word"): a clock face for a time ("half past 3", "4:15"), a bar in equal parts with the fraction stacked under it
-("3 quarters", never a slash), a note or coin for money ("QR 4 and 35 dh", "60 dh"), a tick / cross for true / false.
+("3 quarters", never a slash), a note or coin for money ("QR 4 and 35 dh", "60 dh"), a check mark / cross for true / false.
 lessons._np_pics calls pic(word); the board's tiles and cards.pdf draw what it returns (None = word only)."""
 import math, re
 
@@ -49,7 +49,7 @@ def money(qr):
 
 
 def circles(n, half=False):
-    """n pictogram circles in rows (up to 5 a row when small, 8 a row when many), then a half circle when half."""
+    """n picture graph circles in rows (up to 5 a row when small, 8 a row when many), then a half circle when half."""
     k = n + (1 if half else 0)
     per = 5 if k <= 10 else 8
     rows = -(-k // per); r = min(8.0, 40 / per, 40 / max(rows, 1))
@@ -92,7 +92,7 @@ def pic(word):
         return _svg('<path d="M8 66 A42 42 0 0 1 92 66 Z" fill="#f08a24" stroke="#111" stroke-width="4"/>')
     if lw in ('quarter circle', 'quarter circles'):
         return _svg('<path d="M20 84 L20 20 A64 64 0 0 1 84 84 Z" fill="#7b4bb7" stroke="#111" stroke-width="4"/>')
-    m = re.fullmatch(r'(\d+)( and a half)? circles?', lw)        # pictogram symbols: that many circles (a half is a half circle)
+    m = re.fullmatch(r'(\d+)( and a half)? circles?', lw)        # picture graph symbols: that many circles (a half is a half circle)
     if m and 0 < int(m.group(1)) <= 40: return circles(int(m.group(1)), bool(m.group(2)))
     # a note or coin only when the amount IS one note or coin: one plain coin beside "52 dirhams" or "QR 4 and 35 dh"
     # does not show the amount (audit G2 complements-to-100 cards), so those stay words only

@@ -60,7 +60,7 @@
  "exit-0": {
   "goal": "We find: 214 × 4.",
   "steps": [
-   "Partition 214: 200 + 10 + 4.",
+   "Break apart 214: 200 + 10 + 4.",
    "200 × 4 = 800. 10 × 4 = 40.",
    "4 × 4 = 16.",
    "800 + 40 + 16 = 856.",
@@ -68,7 +68,7 @@
   ],
   "why": "Each part is multiplied by 4, so the parts add up to the whole answer.",
   "say": [
-   "Partition the number.",
+   "Break apart the number.",
    "Multiply each part.",
    "Add the parts."
   ],
@@ -79,7 +79,7 @@
  "ido-0": {
   "goal": "We find: 243 × 4.",
   "steps": [
-   "Partition 243: 200 + 40 + 3.",
+   "Break apart 243: 200 + 40 + 3.",
    "200 × 4 = 800. 40 × 4 = 160.",
    "3 × 4 = 12.",
    "800 + 160 + 12 = 972.",
@@ -87,7 +87,7 @@
   ],
   "why": "Each part is multiplied by 4, so the parts add up to the whole answer.",
   "say": [
-   "Partition the number.",
+   "Break apart the number.",
    "Multiply each part.",
    "Add the parts."
   ],
@@ -113,14 +113,14 @@
  "pre-0": {
   "goal": "We find: 34 × 3.",
   "steps": [
-   "Partition 34: 30 + 4.",
+   "Break apart 34: 30 + 4.",
    "30 × 3 = 90. 4 × 3 = 12.",
    "90 + 12 = 102.",
    "So 34 × 3 = 102."
   ],
   "why": "Each part is multiplied by 3, so the parts add up to the whole answer.",
   "say": [
-   "Partition the number.",
+   "Break apart the number.",
    "Multiply each part.",
    "Add the parts."
   ],
@@ -129,7 +129,7 @@
  "wedo-0": {
   "goal": "We find: 213 × 3.",
   "steps": [
-   "Partition 213: 200 + 10 + 3.",
+   "Break apart 213: 200 + 10 + 3.",
    "200 × 3 = 600. 10 × 3 = 30.",
    "3 × 3 = 9.",
    "600 + 30 + 9 = 639.",
@@ -137,7 +137,7 @@
   ],
   "why": "Each part is multiplied by 3, so the parts add up to the whole answer.",
   "say": [
-   "Partition the number.",
+   "Break apart the number.",
    "Multiply each part.",
    "Add the parts."
   ],
@@ -163,7 +163,7 @@
  "youdo-0": {
   "goal": "We find: 312 × 3.",
   "steps": [
-   "Partition 312: 300 + 10 + 2.",
+   "Break apart 312: 300 + 10 + 2.",
    "300 × 3 = 900. 10 × 3 = 30.",
    "2 × 3 = 6.",
    "900 + 30 + 6 = 936.",
@@ -171,7 +171,7 @@
   ],
   "why": "Each part is multiplied by 3, so the parts add up to the whole answer.",
   "say": [
-   "Partition the number.",
+   "Break apart the number.",
    "Multiply each part.",
    "Add the parts."
   ],
@@ -180,7 +180,7 @@
  "youdo-1": {
   "goal": "We find: 122 × 4.",
   "steps": [
-   "Partition 122: 100 + 20 + 2.",
+   "Break apart 122: 100 + 20 + 2.",
    "100 × 4 = 400. 20 × 4 = 80.",
    "2 × 4 = 8.",
    "400 + 80 + 8 = 488.",
@@ -188,7 +188,7 @@
   ],
   "why": "Each part is multiplied by 4, so the parts add up to the whole answer.",
   "say": [
-   "Partition the number.",
+   "Break apart the number.",
    "Multiply each part.",
    "Add the parts."
   ],
@@ -197,14 +197,14 @@
  "youdo-2": {
   "goal": "We find: 106 × 5.",
   "steps": [
-   "Partition 106: 100 + 6.",
+   "Break apart 106: 100 + 6.",
    "100 × 5 = 500. 6 × 5 = 30.",
    "500 + 30 = 530.",
    "So 106 × 5 = 530."
   ],
   "why": "Each part is multiplied by 5, so the parts add up to the whole answer.",
   "say": [
-   "Partition the number.",
+   "Break apart the number.",
    "Multiply each part.",
    "Add the parts."
   ],
@@ -213,7 +213,7 @@
  "youdo-3": {
   "goal": "We find: 163 × 5.",
   "steps": [
-   "Partition 163: 100 + 60 + 3.",
+   "Break apart 163: 100 + 60 + 3.",
    "100 × 5 = 500. 60 × 5 = 300.",
    "3 × 5 = 15.",
    "500 + 300 + 15 = 815.",
@@ -221,7 +221,7 @@
   ],
   "why": "Each part is multiplied by 5, so the parts add up to the whole answer.",
   "say": [
-   "Partition the number.",
+   "Break apart the number.",
    "Multiply each part.",
    "Add the parts."
   ],
@@ -231,7 +231,7 @@
   "goal": "We find: the km the bus travels in 3 days.",
   "steps": [
    "The story is 156 × 3.",
-   "Partition 156: 100 + 50 + 6.",
+   "Break apart 156: 100 + 50 + 6.",
    "100 × 3 = 300. 50 × 3 = 150.",
    "6 × 3 = 18.",
    "300 + 150 + 18 = 468.",
@@ -239,7 +239,7 @@
   ],
   "why": "Each part is multiplied by 3, so the parts add up to the whole answer.",
   "say": [
-   "Partition the number.",
+   "Break apart the number.",
    "Multiply each part.",
    "Add the parts."
   ],
@@ -249,7 +249,7 @@
   "goal": "We find: the students in 7 grades of 112.",
   "steps": [
    "The story is 112 × 7.",
-   "Partition 112: 100 + 10 + 2.",
+   "Break apart 112: 100 + 10 + 2.",
    "100 × 7 = 700. 10 × 7 = 70.",
    "2 × 7 = 14.",
    "700 + 70 + 14 = 784.",
@@ -257,7 +257,7 @@
   ],
   "why": "Each part is multiplied by 7, so the parts add up to the whole answer.",
   "say": [
-   "Partition the number.",
+   "Break apart the number.",
    "Multiply each part.",
    "Add the parts."
   ],

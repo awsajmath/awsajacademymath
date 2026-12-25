@@ -114,7 +114,7 @@
   const ALIAS = { cubes: 'cube', rod: 'base10', flat: 'base10', pv1: 'base10', pv10: 'base10', pv100: 'base10', pv1000: 'base10', bundles: 'base10',
     array: 'dots', fractionstrips: 'fractionbar', fractionlines: 'fractionbar', money: 'coins', timer: null };
   // tools with no printout: what the teacher gets out instead (the materials list says so)
-  const REAL = { ruler: 'rulers', scale: 'kitchen scales', jug: 'measuring jugs', shapes3d: '3D shapes', shapes2d: '2D shapes', protractor: 'protractors',
+  const REAL = { ruler: 'rulers', scale: 'kitchen scales', jug: 'measuring pitchers', shapes3d: '3D shapes', shapes2d: '2D shapes', protractor: 'protractors',
     dice: 'dice', rekenrek: 'a rekenrek', geoboard: 'geoboards', patternblocks: 'pattern blocks', balance: 'a balance', fingers: 'fingers', objects: 'classroom objects' };
   const idOf = t => t in ALIAS ? ALIAS[t] : T[t] ? t : null;
   function forLesson(L) {
@@ -134,7 +134,7 @@
     (more || []).forEach(r => rows.push(r));
     return `<div class="mp-list"><h1>Materials list</h1><div class="mp-sub">${esc(L.title || '')} · ${esc(L.gradeName || L.grade || '')}</div>
 <table><thead><tr><th></th><th>What</th><th>How many</th><th>Where from</th></tr></thead><tbody>${rows.map(r => `<tr><td class="mp-tick"></td><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('')}</tbody></table>
-<p class="mp-note">Tick each one when it is ready. The amounts are a guide: change them for your class.</p>${kitUrl() ? `<p class="mp-kit">The whole lesson kit (every printout, with copies for your class): <a href="${esc(kitUrl())}" target="_blank" rel="noopener">${esc(kitUrl().replace(/^https?:\/\//, ''))}</a></p>` : ''}</div>`;
+<p class="mp-note">Check off each one when it is ready. The amounts are a guide: change them for your class.</p>${kitUrl() ? `<p class="mp-kit">The whole lesson kit (every printout, with copies for your class): <a href="${esc(kitUrl())}" target="_blank" rel="noopener">${esc(kitUrl().replace(/^https?:\/\//, ''))}</a></p>` : ''}</div>`;
   }
   const CSS = `.mp-pg{width:210mm;height:297mm;break-after:page;page-break-after:always;overflow:hidden;background:#fff}.mp-pg svg{display:block}
 .mp-pg.mp-land svg{transform:translateX(210mm) rotate(90deg);transform-origin:0 0}

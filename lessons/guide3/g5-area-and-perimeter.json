@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "Is the distance around a shape the area or the perimeter?",
    "look_for": {
     "right": "5: 20 · 6: 18 · 7: perimeter",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is the perimeter of 7 cm by 4 cm?",
    "look_for": {
     "right": "Area: 28 square cm. Perimeter: 22 cm.",

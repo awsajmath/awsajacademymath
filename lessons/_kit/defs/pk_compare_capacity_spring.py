@@ -77,7 +77,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Count the cups. Circle the one that holds the most.", svg=_row(holds("glass", 2, 1.1), holds("jug", 4, 1.0), holds("bottle", 3, 0.8), gap=70),
-             work="", a="The jug holds the most (4 cupfuls). The glass holds 2, the bottle 3."),
+             work="", a="The pitcher holds the most (4 cupfuls). The glass holds 2, the bottle 3."),
     ],
 )
 L["warm4"] = [
@@ -100,7 +100,7 @@ L["guide"] = {
 <h4>Key model</h4><p>The same small cup fills each glass: 2, 2, 3 cupfuls.</p>
 <h4>Avoid</h4><p>Standard units (milliliters, liters). Judging by height alone.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: fingers (fluency), mass (last week), 1 more (last month), patterns (last term).</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Count the stones that fill a jug.</li><li>Count cups.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count the stones that fill a pitcher.</li><li>Count cups.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot yet say how much a container holds, stay on Step 3: fill one container cup by cup, counting aloud.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>more</b> = a bigger amount fits inside</li><li><b>less</b> = a smaller amount fits inside</li><li><b>the most</b> = more than all the others</li></ul>
 <h4>Teacher words</h4><ul><li>“Which container holds the most?”</li><li>“How many cups of water can this container hold?”</li><li>“Put them in order.”</li></ul>
@@ -112,7 +112,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Different cups:</b> “Use the same cup each time. Then it is fair.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. A cup, two containers and water or rice on each table.</p>
 <h4>Skip if overloaded</h4><p>Protect: compare two containers, say more. Leave the most (★★) and tall or wide (★★★) until more and less are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>The child counts the cups under each container.</li><li>The child points: “The jug holds the most.”</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>The child counts the cups under each container.</li><li>The child points: “The pitcher holds the most.”</li></ul>
 <h4>Show call</h4><p>Show a tall thin bottle and a wide bowl. “Which holds more? How can we be sure?” Pour to check.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“The ___ holds ___ cupfuls.” “The ___ holds more.” “The ___ holds the most.”</p>
@@ -129,10 +129,10 @@ L["learn_guide"] = _gd(intro="In this lesson we will find which container holds 
                        tier2="Compare 2 containers first. Pour real water over a tray.")
 attach(L,
     prereq=[
-        _gd(intro="In this problem we count the stones that fill the jug.", steps=["Touch each stone.", "Count: 1, 2, 3, 4.", "Circle 4."],
+        _gd(intro="In this problem we count the stones that fill the pitcher.", steps=["Touch each stone.", "Count: 1, 2, 3, 4.", "Circle 4."],
             tools=[{"k": "counters", "n": 4, "color": "red"}],
-            point="Capacity is how much fits inside. 4 stones fill the jug, so it holds 4 stones.", say="“How many stones fill the jug? How do you know?”", ell="Frame: “The jug holds 4 stones.”",
-            tier2="Drop real stones into a jug and count.",
+            point="Capacity is how much fits inside. 4 stones fill the pitcher, so it holds 4 stones.", say="“How many stones fill the pitcher? How do you know?”", ell="Frame: “The pitcher holds 4 stones.”",
+            tier2="Drop real stones into a pitcher and count.",
             watch="Circling 3. Response: “Touch each stone. One number each. The last number is how many.”"),
         _gd(intro="In this problem we count the cups.", steps=["Touch each cup.", "Say one number for each.", "Say the last number: 3."],
             tools=[{"k": "counters", "n": 3, "color": "yellow"}],
@@ -195,9 +195,9 @@ attach(L,
             watch="Circling the tall glass. Response: “Count the cups. 2 or 3? Which is more?”", reveals="Compares by cupfuls, not by height. Skip if overloaded."),
     ],
     exit=[
-        _gd(intro="In this problem we count the cups and find the most.", steps=["Count the cups under each one: 2, 4, 3.", "Find the most: 4.", "Point to the jug.", "Say: “The jug holds the most.”"],
+        _gd(intro="In this problem we count the cups and find the most.", steps=["Count the cups under each one: 2, 4, 3.", "Find the most: 4.", "Point to the pitcher.", "Say: “The pitcher holds the most.”"],
             tools=[{"k": "counters", "n": 4, "color": "yellow"}],
-            point="Compare 3 containers by counting cupfuls; the most cupfuls holds the most.", reveals="Counts each column and says “The jug holds the most.” Note who chooses by height.",
+            point="Compare 3 containers by counting cupfuls; the most cupfuls holds the most.", reveals="Counts each column and says “The pitcher holds the most.” Note who chooses by height.",
             ell="Frame: “The ___ holds the most.”", tier2="Allow pointing instead of saying.",
             watch="Choosing the bottle (tallest). Note it; do not correct during the exit ticket."),
     ],
@@ -230,8 +230,8 @@ TW = lambda *its: {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units
 POUR = "Pour 1 full cup at a time. Fill the cup to the top each time."
 _add26(L, {
     "prereq": [
-        (None, _S(["Drop 4 real stones into a jug, one at a time.", "Count each stone: 1, 2, 3, 4.", "Point to the card 4."],
-                  ["Draw a dot for each stone.", "Count the dots: 4."], "“4 stones fill the jug. The jug holds 4 stones.”", [CT(4), {"k": "dotcards", "n": 4}])),
+        (None, _S(["Drop 4 real stones into a pitcher, one at a time.", "Count each stone: 1, 2, 3, 4.", "Point to the card 4."],
+                  ["Draw a dot for each stone.", "Count the dots: 4."], "“4 stones fill the pitcher. The pitcher holds 4 stones.”", [CT(4), {"k": "dotcards", "n": 4}])),
         (None, _S(["Line up 3 real cups.", "Touch each cup and count: 1, 2, 3."], ["Draw a dot under each cup.", "Count the dots: 3."],
                   "“One number for each cup. The last number is how many: 3.”", [CT(3), {"k": "objects", "kind": "cup", "n": 3}])),
     ],
@@ -269,8 +269,8 @@ _add26(L, {
                   "“Count the cups, not how tall it looks.”", [TW(("tall glass", 2), ("wide tub", 3))])),
     ],
     "exit": [
-        (None, _S(["Put 2, 4 and 3 counters under the glass, jug and bottle.", "Find the most: 4."], ["Build cube towers of 2, 4 and 3.", "Point to the tallest tower: the jug."],
-                  "“The jug has the most cupfuls: 4.”", [TW(("glass", 2), ("jug", 4), ("bottle", 3))])),
+        (None, _S(["Put 2, 4 and 3 counters under the glass, pitcher and bottle.", "Find the most: 4."], ["Build cube towers of 2, 4 and 3.", "Point to the tallest tower: the pitcher."],
+                  "“The pitcher has the most cupfuls: 4.”", [TW(("glass", 2), ("jug", 4), ("bottle", 3))])),
     ],
 })
 
@@ -278,7 +278,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Say one number for each finger.", "The last number is how many: 4."],
           point="One number for each finger. The last number we say is how many.", ell="Frame: “There are 4 fingers.”", tier2="Show 4 fingers and count them together.",
           watch="Counting the thumb twice. Response: “Touch each finger once.”", tools=[{"k": "fingers", "n": 4, "hide": True}],
-          support=_S(["Hold up 4 fingers.", "Touch each one and count: 1, 2, 3, 4."], ["Draw 4 dots.", "Tick each dot as you count."],
+          support=_S(["Hold up 4 fingers.", "Touch each one and count: 1, 2, 3, 4."], ["Draw 4 dots.", "Check off each dot as you count."],
                      "“The last number tells how many: 4.”", [{"k": "fingers", "n": 4}, {"k": "dotcards", "n": 4}])),
     _gd26(intro="In this box we find the lighter one.", steps=["Look at the balance.", "Find the side that is up.", "Circle the feather."],
           point="The lighter one does not push its side down, so its side goes up.", ell="Frame: “The feather is lighter.” Lift a hand up for “lighter”.",
@@ -382,6 +382,6 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the tall card or the wide card.', choices=['tall', 'wide'], answer='wide', correct_when='Shows wide: the wide tub (3 cupfuls; the tall glass holds 2)', tool={'k': 'unitmeasure', 'mode': 'height', 'items': [{'name': 'tall glass', 'len': 2, 'color': 'red'}, {'name': 'wide tub', 'len': 3, 'color': 'blue'}], 'unit': 'cubes', 'units': True}),
     ],
     "exit": [
-        dict(mode='point', prompt='Point to the one that holds the most.', correct_when='Points to The jug holds the most (4 cupfuls). The glass holds 2, the bottle 3.', tool={'k': 'unitmeasure', 'mode': 'height', 'items': [{'name': 'glass', 'len': 2, 'color': 'red'}, {'name': 'jug', 'len': 4, 'color': 'blue'}, {'name': 'bottle', 'len': 3, 'color': 'green'}], 'unit': 'cubes', 'units': True}),
+        dict(mode='point', prompt='Point to the one that holds the most.', correct_when='Points to The pitcher holds the most (4 cupfuls). The glass holds 2, the bottle 3.', tool={'k': 'unitmeasure', 'mode': 'height', 'items': [{'name': 'glass', 'len': 2, 'color': 'red'}, {'name': 'jug', 'len': 4, 'color': 'blue'}, {'name': 'bottle', 'len': 3, 'color': 'green'}], 'unit': 'cubes', 'units': True}),
     ],
 })

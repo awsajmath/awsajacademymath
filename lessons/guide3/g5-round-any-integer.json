@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "Is 3,404 past 3,450?",
    "look_for": {
     "right": "5: 430,000 · 6: 3,400 · 7: 5,000",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "Which digit tells us how to round 4,712,300 to the nearest 1,000,000?",
    "look_for": {
     "right": "1: 35,000; 30,000 · 2: 5,000,000: the hundred thousands digit is 7, past the midpoint.",

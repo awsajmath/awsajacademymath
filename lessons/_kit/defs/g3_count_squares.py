@@ -224,7 +224,7 @@ from defs._g3gap import done, S, W, wmul, wsub, ARR, GRID, FB, MULT  # noqa: E40
 def cover(n, cols, rows, extra=None):
     """support card: count the squares that cover a shape."""
     return S([f"Cover the shape with square tiles. No gaps, no overlaps.", "Move each tile off as you count it.", f"Count the tiles: {n}."],
-             ["Draw the shape on grid paper.", "Write 1, 2, 3 … in each square. Tick as you go.", f"The last number is the area: {n} squares."],
+             ["Draw the shape on grid paper.", "Write 1, 2, 3 … in each square. Check off as you go.", f"The last number is the area: {n} squares."],
              "“Area is how many squares cover the shape.”", [GRID(cols, rows)], extra)
 
 

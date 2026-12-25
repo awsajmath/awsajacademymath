@@ -1,6 +1,6 @@
 """G5 · Add mixed numbers. WRM Y6 Autumn Block 3 (Fractions A) Step 7.
 Sources: the step's Guide D teaching guide, teaching slides (add the wholes, then the parts in a common denominator;
-19/15 = 1 4/15 carried as a whole; Amir partitions and Wafa changes to improper fractions for 1 3/4 + 3 2/5) and
+19/15 = 1 4/15 carried as a whole; Amir breaks apart and Wafa changes to improper fractions for 1 3/4 + 3 2/5) and
 worksheet. Denominators can be unrelated now (lowest common multiple). Pictures are our own: both mixed numbers as
 bars cut into the common denominator; the working is wholes, parts, total. Year build yb33."""
 from defs._yb33 import calc as _calc0, parts, W as WR
@@ -117,7 +117,7 @@ L["guide"] = guide(
     skip="Protect: add with no carry. Leave the perimeter and missing number (★★★) for later.",
     exits=["2 2/3 + 1 1/6 = 3 + 4/6 + 1/6 = 3 5/6. Shows: common denominator on the parts, then adds.",
            "7 5/8 + 1 2/3 = 8 + 15/24 + 16/24 = 8 31/24 = 9 7/24. Shows: carries a fraction over 1 whole."],
-    show="Show Amir (partition) and Wafa (improper: 7/4 + 17/5) for 1 3/4 + 3 2/5: “What is the same? Which do you prefer?” (Both 5 3/20.)",
+    show="Show Amir (break apart) and Wafa (improper: 7/4 + 17/5) for 1 3/4 + 3 2/5: “What is the same? Which do you prefer?” (Both 5 3/20.)",
     stems="“I add the wholes: ___. I add the parts: ___.” · “The parts make more than 1, so I carry ___.”",
     support="Multiplication chart, fraction strips (several wholes), the Mixed numbers tool, mini whiteboards.",
 )

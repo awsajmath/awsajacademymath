@@ -101,7 +101,7 @@ function readFillLine(H, svg) {
   const labels = {}, letters = [];
   for (const m of g.matchAll(/<text x="([\d.]+)" y="([\d.]+)"[^>]*>(.*?)<\/text>/g)) {
     const i = at(+m[1]), t = plain(m[3]), lt = /data-letter="1"/.test(m[0]);
-    H.ok(i >= 0, 'fractions_line_fill: every label sits on a tick');
+    H.ok(i >= 0, 'fractions_line_fill: every label sits on a tick mark');
     if (lt) { letters.push([t, i]); continue; }
     (labels[i] = labels[i] || []).push({ y: +m[2], t, whole: /data-whole="1"/.test(m[0]) });
   }
@@ -194,7 +194,7 @@ const solve = {
   fractions_numline(p, H) {
     const tk = ticks(p.picture), wl = texts(H.part(p.picture, 'line')).map((t) => +t.t), ax = arrowX(H, p.picture);
     const W = Math.max(...wl), d = (tk.length - 1) / W, at = tk.findIndex((x) => Math.abs(x - ax) < 0.02);
-    H.ok(at > 0 && at % d !== 0, 'fractions_numline: the arrow points at a tick between wholes');
+    H.ok(at > 0 && at % d !== 0, 'fractions_numline: the arrow points at a tick mark between wholes');
     const gaps = tk.slice(1).map((x, i) => x - tk[i]); H.ok(gaps.every((g) => Math.abs(g - gaps[0]) < 0.03), 'fractions_numline: equal intervals');
     const ans = at > d ? fracAnswer(at, d, true) : [String(at), String(d)];
     H.ok((at > d) === /mixed number/.test(p.prompt), 'fractions_numline: asks for a mixed number when past 1');
@@ -237,7 +237,7 @@ const solve = {
       const g = H.part(p.picture, name), tk = ticks(g), dot = +/<circle data-dot="1" cx="([\d.]+)"/.exec(g)[1];
       const gaps = tk.slice(1).map((x, i) => x - tk[i]); H.ok(gaps.every((x) => Math.abs(x - gaps[0]) < 0.03), 'fractions_numline_two: equal intervals');
       const at = tk.findIndex((x) => Math.abs(x - dot) < 0.03), lab = texts(g).map((t) => t.t);
-      H.ok(at > 0 && at < tk.length - 1, 'fractions_numline_two: the dot sits on a tick between 0 and 1');
+      H.ok(at > 0 && at < tk.length - 1, 'fractions_numline_two: the dot sits on a tick mark between 0 and 1');
       H.ok(lab.includes('0') && lab.includes('1'), 'fractions_numline_two: the line is labeled 0 and 1');
       return { d: tk.length - 1, at, x: dot };
     };
@@ -369,7 +369,7 @@ const solve = {
     const dp = Math.max(...lab.map((s) => dparse(s)[1]), 1);
     const v0 = dparse(lab[0]), v1 = dparse(lab[lab.length - 1]), u0 = same(v0[0], v0, 3), u1 = same(v1[0], v1, 3);
     const i0 = tk.findIndex((x) => Math.abs(x - xs[0]) < 0.02), i1 = tk.findIndex((x) => Math.abs(x - xs[xs.length - 1]) < 0.02), at = tk.findIndex((x) => Math.abs(x - ax) < 0.02);
-    H.ok(at > 0, 'fractions_dec_numline: the arrow points at a tick');
+    H.ok(at > 0, 'fractions_dec_numline: the arrow points at a tick mark');
     const step = (u1 - u0) / (i1 - i0); H.ok(Number.isInteger(step), 'fractions_dec_numline: whole steps');
     const val = dtrim(dfmt(u0 + step * (at - i0), 3));
     // the middle label (if any) agrees with the scale
@@ -463,7 +463,7 @@ const solve = {
     return { answer: [String(Number(w)) + '.' + f], score: [cols.length, /0/.test(f) ? 1 : 0] };
   },
   fractions_dec_partition(p) {
-    const s = /^Partition ([\d.]+)\.$/.exec(p.prompt)[1], [w, f] = s.split('.'), parts = [];
+    const s = /^(?:Partition|Break apart) ([\d.]+)\.$/.exec(p.prompt)[1], [w, f] = s.split('.'), parts = [];
     for (let i = 0; i < w.length; i++) if (w[i] !== '0') parts.push(String(+w[i] * 10 ** (w.length - 1 - i)));
     for (let i = 0; i < f.length; i++) if (f[i] !== '0') parts.push(dfmt(+f[i], i + 1));
     return { answer: parts, score: [f.length, /0/.test(w + f) ? 1 : 0, w.length] };

@@ -15,7 +15,7 @@
   {"n": 13, "say": "Count the tenths counters, then the hundredths counters.", "ask": "How many tenths are there?", "look_for": {"right": "0.14", "mistake": "Circles 0.41: swaps tenths and hundredths."}},
   {"n": 14, "say": "Split 0.48 into tenths and hundredths.", "ask": "Is the 8 tenths or hundredths?", "look_for": {"right": "8 hundredths (0.48 is 4 tenths and 8 hundredths)", "mistake": "Writes 8 tenths: thinks the last digit is the tenths."}},
   {"n": 15, "say": "Now write decimals on page 4.", "ask": "How many hundredths are shaded?", "look_for": {"right": "0.24", "mistake": "Writes 24: forgets the 0 and the decimal point."}},
-  {"n": 16, "say": "In this problem we partition 0.58.", "ask": "How many full columns are shaded?", "look_for": {"right": "0.5", "mistake": "Writes 5: gives the digit, not its value."}},
+  {"n": 16, "say": "In this problem we break apart 0.58.", "ask": "How many full columns are shaded?", "look_for": {"right": "0.5", "mistake": "Writes 5: gives the digit, not its value."}},
   {"n": 17, "say": "Shade the columns first.", "ask": "What is your answer?", "look_for": {"right": "3 full columns and 5 more squares (35 squares)", "mistake": "Shading 35 columns or 3 squares."}},
   {"n": 18, "say": "In this problem we check Dana and Jassim.", "ask": "Who is correct?", "look_for": {"right": "Both. 6 tenths = 60 hundredths = 0.6.", "mistake": "Choosing only one."}},
   {"n": 19, "say": "Let's check your decimals.", "ask": "Why are Dana and Jassim both correct?", "look_for": {"right": "1: 0.24 · 2: 0.5 · 3: 3 full columns and 5 more squares (35 squares) · 4: Both. 6 tenths = 60 hundredths = 0.6.", "mistake": "Shades 35 columns or 3 squares for 0.35 in box 3."}},

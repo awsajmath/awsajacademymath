@@ -206,7 +206,7 @@ def _fair(a, b, what, ok):
 
 _sup26(L, {
     "prereq": [
-        _S(["Put a counter on each strawberry.", "Move each one off as you count: 1 to 5."], ["Tick each strawberry as you count.", "Say the last number: 5."],
+        _S(["Put a counter on each strawberry.", "Move each one off as you count: 1 to 5."], ["Check off each strawberry as you count.", "Say the last number: 5."],
            "“The last number tells how many: 5.”", [{"k": "counters", "n": 5, "color": "red"}, {"k": "fingers", "n": 5}]),
         _S(["Put 2 apples on one plate and 4 on the other.", "Match them one to one.", "2 apples have no match: that plate has more."], ["Draw a line from each apple to one on the other plate.", "Circle the plate with apples left over."],
            "“4 is more than 2. That plate has more.”", [{"k": "compare", "a": 2, "b": 4}, {"k": "counters", "n": 6, "color": "red"}]),
@@ -243,7 +243,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Say one number for each finger.", "The last number is how many: 5."],
           point="The last number we say tells how many fingers: 5. A whole hand is 5.", ell="Frame: “There are 5 fingers.”", tier2="Children hold up the same fingers and count them.",
           watch="Missing the thumb. Response: “Count the thumb too.”", tools=[{"k": "fingers", "n": 5}],
-          support=_S(["Hold up a whole hand.", "Touch each finger as you count: 1 to 5."], ["Draw around your hand.", "Tick each finger as you count."],
+          support=_S(["Hold up a whole hand.", "Touch each finger as you count: 1 to 5."], ["Draw around your hand.", "Check off each finger as you count."],
                      "“A whole hand is 5.”", [{"k": "fingers", "n": 5, "hide": True}, {"k": "counters", "n": 5, "color": "red"}])),
     _gd26(intro="In this box we find the 2 squares.", steps=["Look at each shape.", "Count the sides: 4 sides the same.", "Circle both squares, even the turned one."],
           point="A turned square is still a square: 4 sides, all the same.", ell="Frame: “This is a square. It is turned.”", tier2="Turn a real square tile.",
@@ -253,7 +253,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the counters.", steps=["Say 10 for the full ten frame.", "Count on the others: 11, 12, 13.", "There are 13."],
           point="A full ten frame is 10. Then we count on: 11, 12, 13.", ell="Frame: “10 and 3 more is 13.”", tier2="Touch each counter after the frame.",
           watch="Counting all from 1 and losing count. Response: “The full frame is 10. Count on from 10.”", tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 3}],
-          support=_S(["Fill a ten frame with 10 counters.", "Put 3 more beside it.", "Say 10, then count on: 11, 12, 13."], ["Point to the full frame: 10.", "Tick the others as you count on."],
+          support=_S(["Fill a ten frame with 10 counters.", "Put 3 more beside it.", "Say 10, then count on: 11, 12, 13."], ["Point to the full frame: 10.", "Check off the others as you count on."],
                      "“10 and 3 more: 13.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 3}, {"k": "numbertrack", "from": 10, "to": 13, "marker": 10}])),
     _gd26(intro="In this box we find the empty cup.", steps=["Look at the water in each cup.", "Find the cup with no water.", "Circle it."],
           point="Empty means nothing inside: no water.", ell="Frame: “This cup is empty.” Turn a real cup upside down: empty.", tier2="Show a real empty cup.",

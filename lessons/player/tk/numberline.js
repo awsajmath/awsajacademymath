@@ -453,7 +453,7 @@
     /* ---- number patterns: 45, 50, □ ; "count in 5s" with the set-up's equal jumps */
     for (const p of patterns(W)) { const q = p.L.filter(x => x.q); if (!q.length || !q.some(x => hit(x.v)) || p.L.length > 12) continue; const l = p.L.map(x => x.v);
       const J = l.slice(1).map((b, i) => ({ a: l[i], b })), c = lineFor(C, S, l, J) || {}; if (!c.k) continue; if (D && !fits(l)) continue; return mk('count', { cfg: c, L: p.L, st: p.st, jumps: J, hide: q.map(x => x.v) }); }
-    if (/\bcount\b|\bpattern|\brule\b|\btrack|\bnext\b|\bkeep/i.test(W) && !n0) { const m = /(?:in|by) (\d+)s?\b/i.exec(W), k = m ? +m[1] : /each time|1 (more|less)|forwards|back|next/i.test(W) ? 1 : 0, l = A.slice(); void l; void k; }
+    if (/\bcount\b|\bpattern|\brule\b|\btrack|\bnext\b|\bkeep/i.test(W) && !n0) { const m = /(?:in|by) (\d+)s?\b/i.exec(W), k = m ? +m[1] : /each time|1 (more|less)|forwards?|back|next/i.test(W) ? 1 : 0, l = A.slice(); void l; void k; }
     /* ---- the set-up's own jumps */
     if (n0 && ch) {
       const total = rnd(Math.abs(z0 - a0)), words = J0.map(j => j.t || ''), named = words.some(x => /[a-z]/i.test(x));
@@ -488,7 +488,7 @@
     }
     // circle all the numbers greater than N
     { const m = /\b(greater|longer|more|bigger|heavier|taller|less|shorter|smaller|lighter|fewer) than (?:QR )?(\d[\d,.]*\d|\d)/i.exec(W), N = m && pn(m[2]);
-      if (m && Number.isFinite(N) && !n0 && !D && M.length >= 2 && M.length <= 6 && /circle|which|colou?r|tick|find/i.test(W) && !/true|false|right\?|how many|how much|=|round/i.test(W)) { const up = /greater|longer|more|bigger|heavier|taller/i.test(m[1]), V = (has(M, N) ? M : M.concat(N)).slice(), ok = V.filter(v => up ? v > N + 1e-9 : v < N - 1e-9), AV = A.filter(v => has(V, v));
+      if (m && Number.isFinite(N) && !n0 && !D && M.length >= 2 && M.length <= 6 && /circle|which|colou?r|(?:tick|check(?: off)?)|find/i.test(W) && !/true|false|right\?|how many|how much|=|round/i.test(W)) { const up = /greater|longer|more|bigger|heavier|taller/i.test(m[1]), V = (has(M, N) ? M : M.concat(N)).slice(), ok = V.filter(v => up ? v > N + 1e-9 : v < N - 1e-9), AV = A.filter(v => has(V, v));
         const so = V.slice().sort((x, y) => x - y), w = S.z - S.a; if (ok.length && ok.length < V.length && AV.length === ok.length && ok.every(v => has(A, v)) && so[0] >= S.a - 1e-9 && so[so.length - 1] <= S.z + 1e-9 && so.every((x, i) => !i || (x - so[i - 1]) / w > 0.018)) return mk('order', { cfg: C, V, ask: up ? 'over' : 'under', N, ok: ok.sort((x, y) => x - y), marks: V.slice() }); } }
     /* ---- what 1 space is worth; halfway */
     const nS = Math.round((S.z - S.a) / st), bare = !/share|each (child|student|bag|box|person|pack)|cost|bought|buys|left over|times as|\bdigit|equivalent|true or false|\bworth\b.*\bdigit/i.test(W);
@@ -497,11 +497,11 @@
     /* ---- a mixed number and its parts (13/6 = 2 1/6; 3 wholes = 12 fourths) */
     if (D && D <= 12 && !n0 && !sums(W).some(E => E.v.every(x => x != null))) { const fr = [...(W + ' | ' + Q.ans).matchAll(/(\d+ \d+\/\d+|\d+\/\d+)/g)].map(m => m[1]), v = M.length === 1 ? M[0] : null; void fr;
       const N = v != null ? Math.round(v * D) : null, w = v != null ? Math.floor(v + 1e-9) : 0; const imp = N != null && N > D ? `${N}/${D}` : null, both = W + ' ' + Q.ans;
-      if (imp && w <= 4 && new RegExp('(^|\\D)' + N + '(/' + D + '| )').test(wordsFr(both) + ' ') && (N % D === 0 || both.includes(`${w} ${N % D}/${D}`) || wordsFr(both).includes(`${w} ${N % D}/${D}`)) && /mixed|improper|convert|whole|write|=/i.test(W) && !/×|partition|multiply each/i.test(W)) { const J = chain(0, Array(w).fill(1).concat(N % D ? [rnd((N % D) / D)] : []), 1); return mk('parts', { cfg: C, N, w, r: N % D, jumps: J, ask: new RegExp('(^|\\D)' + N + '/' + D).test(wordsFr(W)) ? 'mixed' : 'imp' }); }
+      if (imp && w <= 4 && new RegExp('(^|\\D)' + N + '(/' + D + '| )').test(wordsFr(both) + ' ') && (N % D === 0 || both.includes(`${w} ${N % D}/${D}`) || wordsFr(both).includes(`${w} ${N % D}/${D}`)) && /mixed|improper|convert|whole|write|=/i.test(W) && !/×|(?:partition|break (?:it |them )?apart)|multiply each/i.test(W)) { const J = chain(0, Array(w).fill(1).concat(N % D ? [rnd((N % D) / D)] : []), 1); return mk('parts', { cfg: C, N, w, r: N % D, jumps: J, ask: new RegExp('(^|\\D)' + N + '/' + D).test(wordsFr(W)) ? 'mixed' : 'imp' }); }
       const m = /(\d+|one)\s*(?:wholes?)?\s*(?:=|make|is)?\s*(?:how many)?/i.exec(W); void m;
       if (v != null && isI(v) && v >= 1 && v <= 2 && hit(N) && /how many|=/i.test(W) && N <= 12) return mk('parts', { cfg: C, N, w: v, r: 0, jumps: chain(0, Array(N).fill(1 / D), 1), ask: 'count' }); }
     /* ---- read the arrow, missing numbers, or put a number on the line */
-    const no2 = /\bsays\b.*\bbecause\b.*\bright\b|vertices of a square|\bshare|\bcost|\bbuys?\b|\bbought|\bleft\b(?! of| vertex| corner)|\btimes\b(?! does| is)|compare|true or false|\bequal to|order|digit|\bagree\b|\bin all\b|altogether|total|perimeter|area\b|percent|%|\bfit\b|partition|parts?\b.*\+|equivalent|how many more|÷|×|\bvalue\b|\bworth\b.*\?|standard form|\bchange\b/i.test(W) && !/arrow|number line/i.test(W);
+    const no2 = /\bsays\b.*\bbecause\b.*\bright\b|vertices of a square|\bshare|\bcost|\bbuys?\b|\bbought|\bleft\b(?! of| vertex| corner)|\btimes\b(?! does| is)|compare|true or false|\bequal to|order|digit|\bagree\b|\bin all\b|altogether|total|perimeter|area\b|percent|%|\bfit\b|(?:partition|break (?:it |them )?apart)|parts?\b.*\+|equivalent|how many more|÷|×|\bvalue\b|\bworth\b.*\?|standard form|\bchange\b/i.test(W) && !/arrow|number line/i.test(W);
     const qv = S.marks.filter(m => m.q).map(m => rnd(m.v)).concat(Object.keys(S.hide).map(k => rnd(+k / 1e6))).filter(v => !cnt || !A.length || hit(v)), pv = S.marks.filter(m => !m.q).map(m => rnd(m.v));
     const land1 = v => { const r = (v - S.a) / st; return Math.abs(r - Math.round(r)) < 1e-6 ? 1 : Math.abs(r * 2 - Math.round(r * 2)) < 1e-6 && nS <= 12 ? .5 : 0; };
     const draws = /draw|mark|show|plot|put|find|where|estimate|place/i.test(W);
@@ -526,7 +526,7 @@
     function labA(v) { const m = S.marks.find(x => near(x.v, v)); return m && m.ans != null && !/\d.*(?:,\s|\bor\b|\bto\b)/.test(String(m.ans)) ? m.ans : m && m.t && !m.q ? m.t : undefined; }
     // where to count from: a number the line writes, at most 10 spaces before the first
     function readFrom(V) {
-      const back = !S.D && /count back|backwards|less each/i.test(W), dn = back ? -1 : 1, v0 = back ? V[V.length - 1] : V[0], v1 = back ? V[0] : V[V.length - 1], q = has(V, S.a) || has(V, S.z);
+      const back = !S.D && /count back|backwards?|less each/i.test(W), dn = back ? -1 : 1, v0 = back ? V[V.length - 1] : V[0], v1 = back ? V[0] : V[V.length - 1], q = has(V, S.a) || has(V, S.z);
       const wrote = v => !has(V, v) && (S.lmode === 'set' ? has(S.setVals, v) : S.lmode === 'ends' ? near(v, S.a) || near(v, S.z) : S.lmode === 'all');
       const big = [10, 5, 1].map(k => k * st), cands = []; for (let v = back ? S.z : S.a, k = 0; k <= nS; k++, v = rnd(v + dn * st)) { if (dn * (v0 - v) <= 1e-9) break; if (wrote(v)) cands.push(v); }
       let from = null; if (cands.length) { const r = cands.filter(v => Math.abs(v1 - v) / st <= 10.01); if (S.D) { from = r.find(isI) != null ? r.filter(isI).pop() : cands.filter(isI).length ? cands.filter(isI).pop() : null; if (from == null) return null; } else from = r.length ? (r.filter(v => Math.abs(v / big[0] - Math.round(v / big[0])) < 1e-6).pop() != null ? r.filter(v => Math.abs(v / big[0] - Math.round(v / big[0])) < 1e-6).pop() : r[0]) : cands[cands.length - 1]; }

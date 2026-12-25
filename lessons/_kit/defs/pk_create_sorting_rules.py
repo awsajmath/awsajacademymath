@@ -249,7 +249,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 2."],
           point="The last number we say tells how many: 2.", ell="Frame: “There are 2 dots.”", tier2="Put a counter on each dot.",
           watch="Saying 1, 2, 3. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 2}],
-          support=_S(["Put a counter on each dot.", "Count: 1, 2."], ["Draw 2 dots.", "Tick each dot as you count."], "“The last number tells how many: 2.”",
+          support=_S(["Put a counter on each dot.", "Count: 1, 2."], ["Draw 2 dots.", "Check off each dot as you count."], "“The last number tells how many: 2.”",
                      [{"k": "dotcards", "n": 2}, {"k": "fingers", "n": 2}])),
     _gd26(intro="In this box we find the one that is the same.", steps=["Look at the teddy.", "Look at the ball, the car, the teddy.", "Circle the teddy."],
           point="Matching means finding one that is the same: teddy and teddy.", ell="Frame: “The teddy is the same.”", tier2="Hold a real teddy next to each picture.",
@@ -259,7 +259,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the fingers.", steps=["Touch each finger that is up.", "Say one number for each finger.", "The last number is how many: 4."],
           point="Each finger up is one. The last number tells how many: 4.", ell="Frame: “There are 4 fingers.”", tier2="Show the same fingers on your hand.",
           watch="Counting the thumb that is down. Response: “Count only the fingers that are up.”", tools=[{"k": "fingers", "n": 4}],
-          support=_S(["Show 4 fingers on your hand.", "Touch each one and count: 1, 2, 3, 4."], ["Draw 4 lines.", "Tick each one as you count."],
+          support=_S(["Show 4 fingers on your hand.", "Touch each one and count: 1, 2, 3, 4."], ["Draw 4 lines.", "Check off each one as you count."],
                      "“4 fingers up: the last number is 4.”", [{"k": "fingers", "n": 4}, {"k": "dotcards", "n": 4}])),
 ]
 

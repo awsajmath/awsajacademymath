@@ -1,8 +1,8 @@
 """Kindergarten · Measure capacity (support block).
 Sources: WRM Y1 Spring Block 5 (Mass and volume) Step 6 teaching slides, worksheet, answers, TA pre-teach and its
 Guide D teaching guide (Curriculum Hub). The capacity of a container is how many full cups of water fill it to the
-top: “4 cups fill the jug. The capacity of the jug is 4 cups.” Every cup must be full, and we use the same cup every
-time. Scale up: 4 cups fill 1 jug, so 8 cups fill 2 jugs. No mL or L yet. Pictures are our own: a container, "=" and
+top: “4 cups fill the pitcher. The capacity of the pitcher is 4 cups.” Every cup must be full, and we use the same cup every
+time. Scale up: 4 cups fill 1 pitcher, so 8 cups fill 2 pitchers. No mL or L yet. Pictures are our own: a container, "=" and
 a row of cups. Test formats: True / False, "circle all that apply". At most 2 number lines per problem (K). Year
 build yb45 (24 Nov)."""
 from defs._yb45 import (N, attach, finish_warm, guide, gd, wq, Wm, TF, choices, fr, big_boxes, finish, glass, glasses,
@@ -45,14 +45,14 @@ L = dict(
         stem="___ cups fill the ___. The capacity is ___ cups.",
     ),
     ido=[
-        dict(prompt="Count the full cups that fill the jug.", svg=cups_fill("jug", 4), wide=True, work=fr("{B} cups fill the jug."), a="4"),
+        dict(prompt="Count the full cups that fill the pitcher.", svg=cups_fill("jug", 4), wide=True, work=fr("{B} cups fill the pitcher."), a="4"),
         dict(prompt="Count the full cups that fill the bucket.", svg=cups_fill("bucket", 6), wide=True, work=fr("{B} cups fill the bucket."), a="6"),
     ],
     wedo=[
         dict(prompt="Count the full cups that fill the bottle.", svg=cups_fill("bottle", 3), wide=True, work=fr("The capacity is {B} cups."), a="3"),
-        dict(prompt="Rashid says: “The capacity of the jug is 3 cups.” Look at the cups. Circle True or False.",
+        dict(prompt="Rashid says: “The capacity of the pitcher is 3 cups.” Look at the cups. Circle True or False.",
              svg=cups_fill("jug", 3, full=False), wide=True, work=TF, a="False. The cups are not full."),
-        dict(prompt="4 cups fill 1 jug. How many cups fill 2 jugs?", svg=cups_fill("jug", 4, s=0.7), wide=True, work=fr("{B} cups"),
+        dict(prompt="4 cups fill 1 pitcher. How many cups fill 2 pitchers?", svg=cups_fill("jug", 4, s=0.7), wide=True, work=fr("{B} cups"),
              a="8 (4 and 4 more)"),
         dict(prompt="Which has the greater capacity? Circle it.", svg=labeled([cups_fill("jug", 4, s=0.6), cups_fill("bottle", 2, s=0.6)], gap=40),
              wide=True, work=choices(["A", "B"]), a="A (4 cups is more than 2 cups)"),
@@ -69,7 +69,7 @@ L = dict(
         dict(stars=3, prompt="Circle all the rows of full cups.",
              svg=labeled([cupline(3, True, s=0.7), cupline(3, False, s=0.7), cupline(3, True, s=0.7)], gap=50), wide=True,
              work=choices(["A", "B", "C"]), a="A and C"),
-        MS(stars=3, prompt="5 cups fill a jug. 3 jugs fill a bucket. How many cups fill the bucket?", work=fr("{B} cups"),
+        MS(stars=3, prompt="5 cups fill a pitcher. 3 pitchers fill a bucket. How many cups fill the bucket?", work=fr("{B} cups"),
            a="15 (5, 10, 15)"),
     ],
     exit=[
@@ -84,35 +84,35 @@ finish_warm(L, WARM4, "Give cups or counters for box 1, a balance scale and cube
 L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 5 · Step 6 · Measure capacity"
 L["guide_url"] = ""
 L["guide"] = guide(
-    one="The capacity of a container is how many full cups fill it to the top: “4 cups fill the jug. The capacity of the jug is 4 cups.”",
+    one="The capacity of a container is how many full cups fill it to the top: “4 cups fill the pitcher. The capacity of the pitcher is 4 cups.”",
     dnm="every cup must be full, and we use the same cup every time. A cup that is not full does not count as 1 cup.",
-    model="Pour real cups of water (or sand or rice) into a jug and count them; the same cup each time.",
-    avoid="mL, L and measuring jugs with numbers: cups only.",
+    model="Pour real cups of water (or sand or rice) into a pitcher and count them; the same cup each time.",
+    avoid="mL, L and measuring pitchers with numbers: cups only.",
     strands=["count (fluency)", "measure mass (last week)", "count to 20 (last month)", "add within 10 (last term)"],
     checks=["The full glass is A.", "5 cups.", "The bucket holds more."],
     gate="if full and empty are not secure, stop: pour into a container and ask “Is it full? Is it full to the top?” first.",
     vocab=[("capacity", "how much a container holds when it is full"), ("full", "filled to the top"), ("unit", "the same cup we use each time")],
-    words=["“How many cups fill it?”", "“Is the cup full? Fill it to the top.”", "“3 for 1 jug, and 3 more for the next: count them all.”"],
+    words=["“How many cups fill it?”", "“Is the cup full? Fill it to the top.”", "“3 for 1 pitcher, and 3 more for the next: count them all.”"],
     routine="Fill the cup to the top → pour it in → count 1 → repeat until the container is full → say the stem.",
-    route=["Jug: pour 4 full cups: 4 cups fill the jug.", "Bucket: 6 full cups: the capacity is 6 cups."],
+    route=["Pitcher: pour 4 full cups: 4 cups fill the pitcher.", "Bucket: 6 full cups: the capacity is 6 cups."],
     ido_watch=["<b>Counts cups that are not full:</b> “Is the cup full? Fill it to the top.”",
                "<b>Loses count:</b> “Put a cube in a pot for each cup you pour.”"],
-    talk="A pours, B counts. B says the stem: “___ cups fill the jug.” Swap.",
+    talk="A pours, B counts. B says the stem: “___ cups fill the pitcher.” Swap.",
     wedo_watch=["<b>Agrees with Rashid (cups not full):</b> “Look at each cup. Is it full to the top?”",
-                "<b>Says 4 for 2 jugs:</b> “4 for 1 jug and 4 more for the next. Count them all.”"],
-    stuck="Use real cups and a jug. Pour one cup at a time and put a cube aside for each cup.",
-    indep="Check every student's first ★ problem within 2 minutes. Cups, a jug and water or rice on a tray. Read each problem aloud.",
+                "<b>Says 4 for 2 pitchers:</b> “4 for 1 pitcher and 4 more for the next. Count them all.”"],
+    stuck="Use real cups and a pitcher. Pour one cup at a time and put a cube aside for each cup.",
+    indep="Check every student's first ★ problem within 2 minutes. Cups, a pitcher and water or rice on a tray. Read each problem aloud.",
     skip="Protect: count full cups and say the stem. Leave the ★★★ problems until counting full cups is secure.",
     exits=["2 cups for 1 glass, 4 for 2 glasses: scales up.", "Bucket, cups not full: Rashid is not right (every cup must be full)."],
-    show="Pour 3 cups that are not full into a jug. “Is the capacity 3 cups? How do you know?” (No: the cups are not full.)",
+    show="Pour 3 cups that are not full into a pitcher. “Is the capacity 3 cups? How do you know?” (No: the cups are not full.)",
     stems="“___ cups fill the ___.” “The capacity of the ___ is ___ cups.”",
-    support="Plastic cups (all the same), a jug, a bucket, a bottle, water or rice, a tray, cubes to tally.",
+    support="Plastic cups (all the same), a pitcher, a bucket, a bottle, water or rice, a tray, cubes to tally.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: capacity, full and unit.",
                       point="Capacity is how much a container holds. We measure it with the same full cup each time, so every cup counts the same.",
                       ell="Act it out: “fill” (pour), “full” (hand flat at the top). Students say “full to the top”.",
-                      student="“4 cups fill the jug. The capacity of the jug is 4 cups.” Choral, partner, on your own.",
-                      tier2="Pour real cups into a jug; drop a cube in a pot for each cup and count the cubes.",
+                      student="“4 cups fill the pitcher. The capacity of the pitcher is 4 cups.” Choral, partner, on your own.",
+                      tier2="Pour real cups into a pitcher; drop a cube in a pot for each cup and count the cubes.",
                       watch="Students who count cups that are not full. Response: “Is it full to the top?”")
 
 attach(L, {
@@ -126,9 +126,9 @@ attach(L, {
           stuck="Gate: if full is not secure, pour and ask “Is it full to the top?” first.", tools=[JUG([0.9, 0.3])]),
     ],
     "ido": [
-        N("In this problem 4 full cups fill the jug.", "Each full cup is 1 unit. 4 full cups fill the jug, so the capacity is 4 cups.",
-          ["Check each cup is full.", "Count: 1, 2, 3, 4.", "Say the stem."], "Frame: “4 cups fill the jug.”", "Pour real cups.",
-          "Counting the jug too. Response: “Count only the cups.”", say="“How many cups fill it?”", tools=[CT(4)]),
+        N("In this problem 4 full cups fill the pitcher.", "Each full cup is 1 unit. 4 full cups fill the pitcher, so the capacity is 4 cups.",
+          ["Check each cup is full.", "Count: 1, 2, 3, 4.", "Say the stem."], "Frame: “4 cups fill the pitcher.”", "Pour real cups.",
+          "Counting the pitcher too. Response: “Count only the cups.”", say="“How many cups fill it?”", tools=[CT(4)]),
         N("In this problem 6 full cups fill the bucket.", "6 full cups: the capacity is 6 cups.", ["Count the cups.", "Write 6."],
           "Frame: “6 cups fill the bucket.”", "Cross off each cup.", "Writing 5. Response: “Count the second row too.”", tools=[CT(6)]),
     ],
@@ -136,12 +136,12 @@ attach(L, {
         N("In this problem 3 cups fill the bottle.", "3 full cups: capacity 3 cups.", ["Count the full cups.", "Write 3."], "Partner says the stem.",
           "Point and count.", "Writing 4. Response: “Touch each cup.”", tools=[CT(3)]),
         N("In this problem we check Rashid.", "The cups are not full, so they do not count as 3 full cups. Rashid is not right.",
-          ["Look at each cup.", "Full? No.", "Circle False."], "Frame: “False. The cups are not full.”", "Pour 3 half cups into a real jug.",
+          ["Look at each cup.", "Full? No.", "Circle False."], "Frame: “False. The cups are not full.”", "Pour 3 half cups into a real pitcher.",
           "Circling True. Response: “Is each cup full to the top?”", tools=[JUG([1.0, 0.5])]),
-        N("In this problem we fill 2 jugs.", "4 cups for 1 jug and 4 more for the next: 8 cups.", ["4 for the first jug.", "Count on 4 more: 5, 6, 7, 8."],
-          "Frame: “8 cups fill 2 jugs.”", "Use 8 counters in 2 groups of 4.", "Saying 4. Response: “There are 2 jugs. Count them all.”", tools=[CT(8)]),
-        N("In this problem we compare capacity.", "The jug holds 4 cups, the bottle 2 cups: the jug has the greater capacity.",
-          ["Count the cups for each.", "Circle the one with more cups."], "Frame: “The jug holds more. 4 is more than 2.”",
+        N("In this problem we fill 2 pitchers.", "4 cups for 1 pitcher and 4 more for the next: 8 cups.", ["4 for the first pitcher.", "Count on 4 more: 5, 6, 7, 8."],
+          "Frame: “8 cups fill 2 pitchers.”", "Use 8 counters in 2 groups of 4.", "Saying 4. Response: “There are 2 pitchers. Count them all.”", tools=[CT(8)]),
+        N("In this problem we compare capacity.", "The pitcher holds 4 cups, the bottle 2 cups: the pitcher has the greater capacity.",
+          ["Count the cups for each.", "Circle the one with more cups."], "Frame: “The pitcher holds more. 4 is more than 2.”",
           "Build cube towers of 4 and 2.", "Circling B. Response: “Which needs more cups?”", tools=[JUG([0.9, 0.45])]),
     ],
     "youdo": [
@@ -156,14 +156,14 @@ attach(L, {
           tell="“Every cup must be full.”", tools=[JUG([1.0, 0.55])]),
         N("In this problem we fill 2 bottles.", "★★ 3 cups fill 1 bottle, and 3 more fill the next: 6 cups.", ["3 for 1 bottle.", "3 more for the next.", "Count all: 6."],
           "Frame: “6 cups fill 2 bottles.”", "6 counters in 2 groups of 3.", "Writing 3. Response: “2 bottles. Count them all.”", tell="“Count the cups for each bottle.”", tools=[CT(6)]),
-        N("In this problem we compare capacity.", "★★ The tank holds 9 cups, the jug 4 cups: A.", ["Count the cups for each.", "Circle the one with more."],
+        N("In this problem we compare capacity.", "★★ The tank holds 9 cups, the pitcher 4 cups: A.", ["Count the cups for each.", "Circle the one with more."],
           "Frame: “A holds more. 9 is more than 4.”", "Cube towers of 9 and 4.", "Circling B. Response: “Which needs more cups?”",
           tell="“More cups means more capacity.”", tools=[JUG([0.9, 0.4])]),
         N("In this problem we find full cups.", "★★★ A and C are full to the top. B is not full.", ["Look at each row.", "Full to the top?", "Circle all the full rows."],
           "Frame: “Row A is full.”", "Cover the other rows.", "Circling B. Response: “Is the water at the top?”", tell="“Circle all that apply.”",
           reveals="Knows every unit must be full. Skip if overloaded.", tools=[JUG([1.0, 0.55])]),
-        N("In this problem we fill a bucket with jugs.", "★★★ 1 jug is 5 cups. 3 jugs: 5, 10, 15 cups.", ["Draw 3 jugs.", "Write 5 cups in each.", "Count in 5s: 15."],
-          "Frame: “15 cups fill the bucket.”", "15 counters in 3 groups of 5.", "Writing 8 (5 + 3). Response: “Each jug is 5 cups. Count them all.”",
+        N("In this problem we fill a bucket with pitchers.", "★★★ 1 pitcher is 5 cups. 3 pitchers: 5, 10, 15 cups.", ["Draw 3 pitchers.", "Write 5 cups in each.", "Count in 5s: 15."],
+          "Frame: “15 cups fill the bucket.”", "15 counters in 3 groups of 5.", "Writing 8 (5 + 3). Response: “Each pitcher is 5 cups. Count them all.”",
           tell="“Draw it first.”", reveals="Scales up. Skip if overloaded.", tools=[CT(15)]),
     ],
     "exit": [
@@ -201,24 +201,24 @@ def FILL(n, what):
 
 
 def FV(n, what):
-    return [f"Draw the {what} and {n} cups.", "Check each cup is full to the top.", f"Tick each cup as you count: {n}."]
+    return [f"Draw the {what} and {n} cups.", "Check each cup is full to the top.", f"Check off each cup as you count: {n}."]
 
 
 add_support(L, {
     "prereq": [
         S(["Pour water into a clear glass to the top.", "Put a hand flat on the top: full."], ["Draw a glass.", "Color it to the top line."], "“Full means filled to the top.”", [JUG([1.0, 0.35])]),
-        S(["Put 5 plastic cups in a row.", "Touch each cup as you count: 5."], ["Draw 5 cups.", "Tick each cup as you count."], "“The last number tells how many: 5.”", [CT(5)]),
+        S(["Put 5 plastic cups in a row.", "Touch each cup as you count: 5."], ["Draw 5 cups.", "Check off each cup as you count."], "“The last number tells how many: 5.”", [CT(5)]),
         S(["Pour 1 cup of rice into a bucket.", "See: the bucket is far from full."], ["Draw a big bucket and a small cup.", "Ring the bigger one."], "“The bucket is bigger inside, so it holds more.”", [JUG([0.9, 0.3])]),
     ],
     "ido": [
-        S(FILL(4, "jug"), FV(4, "jug"), "“Each full cup is 1 unit. 4 full cups fill the jug: the capacity is 4 cups.”", [CT(4), {"k": "jug", "value": 4, "max": 8, "step": 1, "unit": "cups"}]),
+        S(FILL(4, "jug"), FV(4, "jug"), "“Each full cup is 1 unit. 4 full cups fill the pitcher: the capacity is 4 cups.”", [CT(4), {"k": "jug", "value": 4, "max": 8, "step": 1, "unit": "cups"}]),
         S(FILL(6, "bucket"), FV(6, "bucket"), "“6 full cups fill the bucket: the capacity is 6 cups.”", [CT(6), {"k": "jug", "value": 6, "max": 8, "step": 1, "unit": "cups"}]),
     ],
     "wedo": [
         S(FILL(3, "bottle"), FV(3, "bottle"), "“3 full cups fill the bottle.”", [CT(3)]),
-        S(["Pour 3 half cups into a jug.", "Is the jug full? No.", "Now pour full cups."], ["Draw 3 cups that are half full.", "Draw the top line on each. They do not reach it."], "“A cup that is not full does not count as 1 cup.”", [JUG([1.0, 0.5])]),
-        S(["Put 4 cups by 1 jug and 4 cups by a second jug.", "Count all the cups: 8."], ["Draw 2 jugs.", "Draw 4 cups under each. Count all: 8."], "“4 for 1 jug and 4 more for the next: 8.”", [CT(8), {"k": "equalgroups", "groups": 2, "each": 4, "total": 8, "item": "cups"}]),
-        S(["Build a tower of 4 cubes for the jug and 2 cubes for the bottle.", "The taller tower holds more."], ["Draw 4 cups and 2 cups in rows.", "Match them. 4 has more."], "“4 cups is more than 2 cups, so the jug has the greater capacity.”", [{"k": "compare", "a": 4, "b": 2}]),
+        S(["Pour 3 half cups into a pitcher.", "Is the pitcher full? No.", "Now pour full cups."], ["Draw 3 cups that are half full.", "Draw the top line on each. They do not reach it."], "“A cup that is not full does not count as 1 cup.”", [JUG([1.0, 0.5])]),
+        S(["Put 4 cups by 1 pitcher and 4 cups by a second pitcher.", "Count all the cups: 8."], ["Draw 2 pitchers.", "Draw 4 cups under each. Count all: 8."], "“4 for 1 pitcher and 4 more for the next: 8.”", [CT(8), {"k": "equalgroups", "groups": 2, "each": 4, "total": 8, "item": "cups"}]),
+        S(["Build a tower of 4 cubes for the pitcher and 2 cubes for the bottle.", "The taller tower holds more."], ["Draw 4 cups and 2 cups in rows.", "Match them. 4 has more."], "“4 cups is more than 2 cups, so the pitcher has the greater capacity.”", [{"k": "compare", "a": 4, "b": 2}]),
     ],
     "youdo": [
         S(FILL(5, "pot"), FV(5, "pot"), "“5 full cups: the capacity is 5 cups.”", [CT(5)]),
@@ -228,7 +228,7 @@ add_support(L, {
         S(["Put 3 cups by 1 bottle and 3 cups by a second bottle.", "Count all: 6."], ["Draw 2 bottles.", "Draw 3 cups under each. Count all: 6."], "“3 and 3 more: 6 cups.”", [CT(6), {"k": "equalgroups", "groups": 2, "each": 3, "total": 6, "item": "cups"}]),
         S(["Build towers of 9 and 4 cubes.", "The taller tower is the tank."], ["Draw 9 cups and 4 cups in rows.", "Match them. 9 has more."], "“9 cups is more than 4 cups.”", [{"k": "compare", "a": 9, "b": 4}]),
         S(["Fill 3 cups to the top and 3 cups half way.", "Sort them: full and not full."], ["Draw a line at the top of each cup.", "Ring the rows that reach the line."], "“Full means to the top. Circle every full row.”", [JUG([1.0, 0.55])]),
-        S(["Put 5 cups by each of 3 jugs.", "Count all the cups: 5, 10, 15."], ["Draw 3 jugs with 5 cups under each.", "Count in 5s: 15."], "“Each jug is 5 cups. 3 jugs: 15 cups.”", [CT(15), {"k": "equalgroups", "groups": 3, "each": 5, "total": 15, "item": "cups"}]),
+        S(["Put 5 cups by each of 3 pitchers.", "Count all the cups: 5, 10, 15."], ["Draw 3 pitchers with 5 cups under each.", "Count in 5s: 15."], "“Each pitcher is 5 cups. 3 pitchers: 15 cups.”", [CT(15), {"k": "equalgroups", "groups": 3, "each": 5, "total": 15, "item": "cups"}]),
     ],
     "exit": [
         S(["Put 2 cups by 1 glass and 2 cups by a second glass.", "Count all: 4."], ["Draw 2 glasses.", "Draw 2 cups under each. Count all: 4."], "“2 and 2 more: 4 cups.”", [CT(4), {"k": "equalgroups", "groups": 2, "each": 2, "total": 4, "item": "cups"}]),
@@ -239,7 +239,7 @@ add_support(L, {
 L["warm4_guides"] = [
     WG("In this box we count apples.", ["Touch each apple.", "Say one number for each.", "Write 6."], "The last number we say is how many: 6.",
        "Frame: “There are 6 apples.”", "Put a counter on each apple.", "Counting an apple twice. Response: “Touch each one once.”", [{"k": "objects", "kind": "apple", "n": 6}],
-       S(["Put 6 counters in 2 rows of 3.", "Touch each one: 1 to 6."], ["Draw 6 dots.", "Tick each dot."], "“3 and 3 is 6.”", [{"k": "tenframe", "count": 6}])),
+       S(["Put 6 counters in 2 rows of 3.", "Touch each one: 1 to 6."], ["Draw 6 dots.", "Check off each dot."], "“3 and 3 is 6.”", [{"k": "tenframe", "count": 6}])),
     WG("In this box we read a balance scale.", ["The scale is level.", "Count the cubes: 3.", "Write 3."], "Level means the same mass: the apple balances 3 cubes.",
        "Frame: “The apple is the same as 3 cubes.”", "Use a real balance, an apple and cubes.", "Writing 1. Response: “Count the cubes, not the apple.”",
        [{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube", "cube", "cube"]}],
@@ -254,8 +254,8 @@ L["warm4_guides"] = [
 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # Capacity as "how many full cups fill it": pouring full cups and counting each pour (planned pourfill) is the structure;
-# the measuring jug read in cups is the built picture of the same fill; the cups themselves (picture counters) are the
-# count. Rashid's half cups: the half-full non-example. "2 jugs?": equal groups of cups. Warm-ups: their own skill.
+# the measuring pitcher read in cups is the built picture of the same fill; the cups themselves (picture counters) are the
+# count. Rashid's half cups: the half-full non-example. "2 pitchers?": equal groups of cups. Warm-ups: their own skill.
 from lessons import set_best, set_support_tools  # noqa: E402
 PF = lambda cont, n, **k: dict({"k": "pourfill", "container": cont, "cups": n, "unit": "cup", "answer": n}, **k)
 JC = lambda n: {"k": "jug", "value": n, "max": max(8, n), "step": 1, "unit": "cups"}

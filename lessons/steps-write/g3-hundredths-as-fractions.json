@@ -263,7 +263,7 @@
   ],
   "answer": "57/100 = 5/10 + 7/100.",
   "pic": {
-   "fp": "161c7vr",
+   "fp": "4ysiu4",
    "make": [
     ["Take a hundred square. Color 1 column. A column is 1/10. It has 10 small squares.", {"k": "sq100", "n": [10], "names": ["1/10"]}],
     ["Color more columns. Count in 10s: 10, 20, 30, 40, 50. Stop before 57.", {"k": "sq100", "n": [50], "names": ["50 small squares"]}],

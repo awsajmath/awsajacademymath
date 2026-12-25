@@ -304,7 +304,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count dots.", steps=["Touch each dot once.", "Say one number for each dot.", "Say the last number: 5."],
           point="The last number we say tells how many: 5.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot as you count.",
           watch="Counting the middle dot twice. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 5}],
-          support=_S(["Put a counter on each dot.", "Move each counter as you count: 1 to 5."], ["Point to each dot.", "Tick each dot as you count."],
+          support=_S(["Put a counter on each dot.", "Move each counter as you count: 1 to 5."], ["Point to each dot.", "Check off each dot as you count."],
                      "“The last number is how many: 5.”", [{"k": "dotcards", "n": 5}, {"k": "fingers", "n": 5}])),
     _gd26(intro="In this box we find the taller tower.", steps=["Look at the 2 towers.", "Check the bottoms are level.", "Find the one that goes up higher.", "Circle it."],
           point="With level bottoms, the taller tower reaches higher.", ell="Frame: “The tower of 5 is taller.”", tier2="Build towers of 2 and 5 cubes. Stand them side by side.",

@@ -9,7 +9,7 @@ Re-exports the yb48 note and sheet helpers and adds big, plain pictures:
   arr      counters in rows and columns (an array), optional ring around a row
   sqgrid   an n by m grid of squares (square numbers: n by n is a square)
   sqrow    several square grids side by side with a label under each
-  cont     a plain container (glass, bottle, bucket, jug, cup) filled to a fraction, no scale, a label under it
+  cont     a plain container (glass, bottle, bucket, pitcher, cup) filled to a fraction, no scale, a label under it
   conts    a row of containers
   road     a long distance bar: place to place with the length written on it, or two parts (km + m)
   pwb      a big part-whole model
@@ -114,7 +114,7 @@ def sqrow(dims, cell=30, gap=40, labels=None, fs=30, fills=None):
 
 
 # ---------------------------------------------------------------- containers (capacity)
-_SHAPES = {   # outline as a path in a 100 x 160 box (open top for glass, bucket, jug, cup)
+_SHAPES = {   # outline as a path in a 100 x 160 box (open top for glass, bucket, pitcher, cup)
     "glass": "M18 10 L28 156 L72 156 L82 10",
     "bottle": "M40 6 L60 6 L60 30 Q86 44 86 70 L86 156 L14 156 L14 70 Q14 44 40 30 Z",
     "bucket": "M6 30 L20 156 L80 156 L94 30",

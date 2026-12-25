@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "How many times as many as 5 is 15?",
    "look_for": {
     "right": "5: 4 · 6: 6 · 7: 3",

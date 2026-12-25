@@ -143,7 +143,7 @@ for p, g in zip(L["ido"], [
         watch="Writing 214. Response: “Check: 214 × 4.”"),
     _gd(point="Exchange in every place.", say="“D, M, S, B. Again.”",
         student="“I exchange 1 thousand for 10 hundreds.”",
-        ell="Gesture moving each remainder to the right.", tier2="Tick DMSB on the card for each column.",
+        ell="Gesture moving each remainder to the right.", tier2="Check DMSB on the card for each column.",
         steps="1. 5 ÷ 4 = 1 r 1. 2. 13 ÷ 4 = 3 r 1. 3. 17 ÷ 4 = 4 r 1. 4. 12 ÷ 4 = 3.",
         watch="Using 3 instead of 13. Response: “Read the small digit too.”"),
 ]): p["guide"] = g

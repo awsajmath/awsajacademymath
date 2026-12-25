@@ -16,7 +16,7 @@
   {"n": 14, "say": "In this problem we find the greater area.", "ask": "What do you do first?", "look_for": {"right": "B (8 squares; A has 6)", "mistake": "Circles A."}},
   {"n": 15, "say": "In this problem we find the smaller area.", "ask": "What do you do first?", "look_for": {"right": "B (5 squares; A has 7)", "mistake": "Circles the greater one."}},
   {"n": 16, "say": "In this problem we find the area of a shaded shape.", "ask": "What do you do first?", "look_for": {"right": "30 square units", "mistake": "Misses a row."}},
-  {"n": 17, "say": "In this problem we find 2 playing fields and the difference.", "ask": "What do you do first?", "look_for": {"right": "High Street 22 square units. Main Road 19 square units. 22 − 19 = 3 square units.", "mistake": "Compares the gardens instead."}},
+  {"n": 17, "say": "In this problem we find 2 playing fields and the difference.", "ask": "What do you do first?", "look_for": {"right": "Main Street 22 square units. Main Road 19 square units. 22 − 19 = 3 square units.", "mistake": "Compares the gardens instead."}},
   {"n": 18, "say": "Let's check your answers.", "ask": "Which color is the playing field?", "look_for": {"right": "1: B (8 squares) · 2: B (5 squares) · 3: 30 square units · 4: 22 − 19 = 3 square units", "mistake": "Compares the gardens, not the playing fields, for box 4."}},
   {"n": 19, "say": "Do the exit ticket on your own.", "ask": "Which is greater, 9 or 7?", "look_for": {"right": "1: 9 and 7. A > B. · 2: B (9 squares)", "mistake": "Writes A < B: points the sign the wrong way."}},
   {"n": 20, "say": "Count each shape, then write the sign.", "ask": "Which is greater, 10 or 12?", "look_for": {"right": "10 and 12. A < B.", "mistake": "Writes A > B: points the sign the wrong way."}},

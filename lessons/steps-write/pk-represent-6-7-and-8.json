@@ -52,17 +52,17 @@
  "warm-1": {
   "goal": "We find: the one that holds more.",
   "steps": [
-   "Look at the cup and the jug.",
+   "Look at the cup and the pitcher.",
    "Look inside. Which has more room?",
-   "So the jug holds more. Circle it."
+   "So the pitcher holds more. Circle it."
   ],
-  "why": "The jug is bigger inside, so more water fits in it.",
+  "why": "The pitcher is bigger inside, so more water fits in it.",
   "say": [
    "The cup is small.",
-   "The jug is big.",
-   "The jug holds more."
+   "The pitcher is big.",
+   "The pitcher holds more."
   ],
-  "answer": "The jug holds more than the cup.",
+  "answer": "The pitcher holds more than the cup.",
   "pic": {
    "fp": "13i76ft",
    "first": true,

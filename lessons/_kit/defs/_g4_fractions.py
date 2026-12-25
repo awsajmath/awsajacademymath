@@ -191,7 +191,7 @@ def split_bars(d, k, s, w=320, h=46, shade_bottom=True, gap=14):
 
 def fline(d, split=1, w=460, fs=28, label_split=False):
     """A 0 to 1 number line in d equal steps, labeled with stacked fractions below; each step is cut by small
-    dashed ticks into `split` smaller steps (blue) for students to count."""
+    dashed tick marks into `split` smaller steps (blue) for students to count."""
     x0, x1, y = 24, 24 + w, 40
     body = f'<line x1="{x0}" y1="{y}" x2="{x1}" y2="{y}" stroke="#222" stroke-width="3"/>'
     for i in range(d * split + 1):

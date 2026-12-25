@@ -90,7 +90,7 @@ L = dict(
         dict(stars=1, prompt="Circle the 3D shape.", svg=strip([S("circle", "blue"), ("cylinder", "blue"), S(RECT, "blue")], size=96, letters=True),
              work=choices(["A", "B", "C"]), a="B, the cylinder"),
         dict(stars=1, prompt="Match the shape to its name. Write the letter.", svg=match_pic([("cube", "yellow"), ("pyramid", "pink"), ("cuboid", "green")], ["cuboid", "cube", "pyramid"], size=80),
-             a="cuboid C · cube A · pyramid B"),
+             a="rectangular prism C · cube A · pyramid B"),
         dict(stars=2, prompt="Circle the odd one out.", svg=cards([S(SQUARE, "green"), S(DIAMOND_SQ, "yellow"), ("cube", "yellow"), S(SQUARE, "red", s=0.6)], per=2, size=84),
              work=choices(["A", "B", "C", "D"]), a="C, the cube. It is the only 3D shape."),
         dict(stars=2, wide=True, prompt="Sort the shapes. Write the letters.",
@@ -194,8 +194,8 @@ for p, g in zip(L["youdo"], [
         point="★ A cylinder is solid: 3D.", tell="“A 3D shape looks solid. You can hold it.”", ell="Frame: “B is 3D because it is solid.”",
         tier2="Hold a real cylinder and a paper circle.", watch="Circling the circle. Response: “Is it flat? Then it is 2D.”"),
     _gd(intro="In this problem we match 3D shapes to their names.", steps=["Name A.", "Find its name card.", "Write the letter in the box.", "Do each shape."],
-        tools=[S3("cube", "square pyramid", "cuboid")], point="★ Name 3D shapes: cube, cuboid, pyramid.", tell="“A cube has all square faces. A cuboid is longer.”",
-        ell="Read each name card aloud first.", tier2="Hold a real cube and cuboid side by side.", watch="Swapping cube and cuboid. Response: “Are all the faces the same square?”"),
+        tools=[S3("cube", "square pyramid", "cuboid")], point="★ Name 3D shapes: cube, rectangular prism, pyramid.", tell="“A cube has all square faces. A rectangular prism is longer.”",
+        ell="Read each name card aloud first.", tier2="Hold a real cube and rectangular prism side by side.", watch="Swapping cube and rectangular prism. Response: “Are all the faces the same square?”"),
     _gd(intro="In this problem we find the odd one out.", steps=["Look at each shape.", "Flat or solid?", "Find the only solid one.", "Circle C."], tools=[SH("square"), S3("cube")],
         point="★★ All are squares except the cube: it is 3D.", tell="“A turned square is still a square.”", ell="Frame: “___ is the odd one out because ___.”",
         tier2="Turn a square tile onto its corner.", watch="Choosing B (turned) or D (small). Response: “Turned or small, is it still a square?”"),
@@ -209,8 +209,8 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find Jaber's shape.", steps=["Cross out the 3D shape.", "Count the sides of the others.", "Find 5 sides.", "Circle C."], tools=[SH("hexagon", "pentagon", "square"), S3("square pyramid")],
         point="★★★ Use 2 clues: 2D, then 5 sides.", tell="“Use one clue at a time.”", ell="Read the 2 clues aloud, one at a time.",
         tier2="Cover the shapes that do not fit each clue.", watch="Choosing the hexagon. Response: “Count again. 5 or 6?”", reveals="Reasons with 2 clues. Skip if overloaded."),
-    _gd(intro="In this problem we count each 2D shape.", steps=["Find all the triangles. Tick each one.", "Write how many: 5.", "Do circles, squares, rectangles.", "Check: 14 shapes in all."],
-        tools=[{"k": "objects"}, SH("triangle", "circle", "square", "rectangle")], point="★★★ Name and count shapes in a mixed set.", tell="“Tick each shape when you count it.”",
+    _gd(intro="In this problem we count each 2D shape.", steps=["Find all the triangles. Check off each one.", "Write how many: 5.", "Do circles, squares, rectangles.", "Check: 14 shapes in all."],
+        tools=[{"k": "objects"}, SH("triangle", "circle", "square", "rectangle")], point="★★★ Name and count shapes in a mixed set.", tell="“Check off each shape when you count it.”",
         ell="Name the 4 shapes in the table first.", tier2="Cover the mat and count one shape at a time.",
         watch="Counting squares as rectangles. Response: “Are all 4 sides the same? Then it is a square.”", reveals="Names and counts reliably. Skip if overloaded."),
 ]): p["guide"] = g
@@ -262,8 +262,8 @@ add_support(L, {
           "“Count the sides to name the shape.”", [SH2(["circle", "rectangle", "pentagon", "hexagon"], show=["sides"])]),
         S(["Hold a card circle, a card rectangle and a can.", "The can is solid: 3D."], ["Write 2D or 3D under each.", "Circle the 3D one."], "“Solid shapes are 3D.”",
           [SH2(["circle", "rectangle"]), SH3("cylinder")]),
-        S(["Hold a cube, a pyramid and a cuboid.", "Feel the faces: all squares, a point, long faces."], ["Draw each one.", "Write the name under it."],
-          "“A cube has square faces. A cuboid is longer.”", [SH3(["cube", "square pyramid", "cuboid"], show=["faces"])]),
+        S(["Hold a cube, a pyramid and a rectangular prism.", "Feel the faces: all squares, a point, long faces."], ["Draw each one.", "Write the name under it."],
+          "“A cube has square faces. A rectangular prism is longer.”", [SH3(["cube", "square pyramid", "cuboid"], show=["faces"])]),
         S(["Put out 3 card squares and a cube.", "Which one can you hold like a box? The cube."], ["Write 2D or 3D under each.", "Circle the one that is different."], "“3 are flat. The cube is solid.”",
           [SH2("square"), SH3("cube")]),
         _sort(["rectangle", "triangle", "hexagon"], ["cone", "sphere", "cuboid"]),
@@ -271,7 +271,7 @@ add_support(L, {
           "“Any shape with 3 straight sides is a triangle.”", [SH2([{"name": "triangle", "rotate": 180}, {"name": "triangle", "regular": False}, "right triangle", "square"], show=["sides"])]),
         S(["Jaber's shape is flat: put away the solid.", "Count the sides of the flat ones.", "5 sides: the pentagon."], ["Write 2D or 3D under each.", "Count the sides of the 2D ones."],
           "“2D and 5 sides: a pentagon.”", [SH2(["hexagon", "pentagon", "square"], show=["sides"]), SH3("square pyramid")]),
-        S(["Give card shapes like the picture.", "Sort them into piles: triangles, circles, squares, rectangles.", "Count each pile."], ["Tick each shape as you count it.", "Write the count for each kind."],
+        S(["Give card shapes like the picture.", "Sort them into piles: triangles, circles, squares, rectangles.", "Count each pile."], ["Check off each shape as you count it.", "Write the count for each kind."],
           "“Sort first. Then count each pile.”", [SH2(["triangle", "circle", "square", "rectangle"]), {"k": "tally", "cats": ["triangle", "circle", "square", "rectangle"], "counts": [5, 4, 3, 2], "hide": True}]),
     ],
     "exit": [
@@ -309,7 +309,7 @@ _sb(L, {
     ],
     "prereq": [
         [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["square", "triangle", "circle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 4], [4, 4], [2, 0]]], "show": ["sides"]}],
-        [{"k": "shapes3d", "shapes": ["cube", "sphere", "cylinder"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "sphere", "cylinder"], "objects": ["ball", "dice", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["cube", "sphere", "cylinder"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "sphere", "cylinder"], "objects": ["ball", "dice", "can"]}],
         [{"k": "shapes2d", "shapes": ["pentagon", "hexagon"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["pentagon", "hexagon"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]], [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}],
     ],
     "ido": [
@@ -317,14 +317,14 @@ _sb(L, {
         [{"k": "shapes2d", "shapes": ["hexagon", {"name": "hexagon", "rotate": 30}, {"name": "hexagon", "regular": False}, "pentagon"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["hexagon", "hexagon", "hexagon"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}],
     ],
     "wedo": [
-        [{"k": "shapes3d", "shapes": ["square pyramid", "cylinder", "cube"]}, {"k": "shapes2d", "shapes": ["triangle", "circle", "square"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid", "cylinder", "cube"], "objects": ["box", "dice", "tin"]}],
-        [{"k": "shapes3d", "shapes": ["sphere", "cone", "cylinder"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere", "cone", "cylinder"], "objects": ["ball", "party hat", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["square pyramid", "cylinder", "cube"]}, {"k": "shapes2d", "shapes": ["triangle", "circle", "square"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid", "cylinder", "cube"], "objects": ["box", "dice", "can"]}],
+        [{"k": "shapes3d", "shapes": ["sphere", "cone", "cylinder"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere", "cone", "cylinder"], "objects": ["ball", "party hat", "can"]}],
         [{"k": "shapes3d", "shapes": ["cube", "cuboid", "square pyramid"]}, {"k": "shapes2d", "shapes": ["triangle"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "cuboid", "square pyramid"], "objects": ["box", "dice"]}],
         [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "shapes2d", "shapes": ["square"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "objects": ["dice"]}],
     ],
     "youdo": [
         [{"k": "shapes2d", "shapes": ["circle", "rectangle", "pentagon", "hexagon"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["circle", "rectangle", "pentagon"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]], [[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]], [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}],
-        [{"k": "shapes3d", "shapes": ["cylinder"]}, {"k": "shapes2d", "shapes": ["circle", "rectangle"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder"], "objects": ["tin"]}],
+        [{"k": "shapes3d", "shapes": ["cylinder"]}, {"k": "shapes2d", "shapes": ["circle", "rectangle"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder"], "objects": ["can"]}],
         [{"k": "shapes3d", "shapes": ["cube", "square pyramid", "cuboid"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "square pyramid", "cuboid"], "objects": ["box", "dice"]}],
         [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "shapes2d", "shapes": ["square"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "objects": ["dice"]}],
         [{"k": "shapes3d", "shapes": ["cone", "sphere", "cuboid"]}, {"k": "shapes2d", "shapes": ["rectangle", "triangle", "hexagon"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cone", "sphere", "cuboid"], "objects": ["ball", "box", "party hat"]}],
@@ -334,7 +334,7 @@ _sb(L, {
     ],
     "exit": [
         [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "objects": ["dice"]}],
-        [{"k": "shapes3d", "shapes": ["cylinder", "cube"]}, {"k": "shapes2d", "shapes": ["triangle", "circle"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cube"], "objects": ["dice", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["cylinder", "cube"]}, {"k": "shapes2d", "shapes": ["triangle", "circle"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cube"], "objects": ["dice", "can"]}],
     ],
 })
 _sst(L, {
@@ -346,7 +346,7 @@ _sst(L, {
     ],
     "prereq": [
         ({"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}, {"k": "shapes2d", "shapes": ["square", "triangle", "circle"]}),
-        ({"k": "shapes3d", "shapes": ["cube", "sphere", "cylinder"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "sphere", "cylinder"], "objects": ["ball", "dice", "tin"]}),
+        ({"k": "shapes3d", "shapes": ["cube", "sphere", "cylinder"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "sphere", "cylinder"], "objects": ["ball", "dice", "can"]}),
         ({"k": "shapes2d", "shapes": ["pentagon", "hexagon"], "show": ["sides"]}, {"k": "shapes2d", "shapes": ["pentagon", "hexagon"]}),
     ],
     "ido": [
@@ -403,7 +403,7 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='match', prompt='Match each name to its shape.', pairs=[['hexagon', 'D'], ['circle', 'A'], ['pentagon', 'C'], ['rectangle', 'B']], correct_when='Matches: hexagon D · circle A · pentagon C · rectangle B', tool={'k': 'shapes2d', 'shapes': ['circle', 'rectangle', 'pentagon', 'hexagon']}),
         dict(mode='point', prompt='Point to the 3D shape.', at=2, correct_when='Points to B, the cylinder', tool={'k': 'shapes3d', 'shapes': ['cylinder']}),
-        dict(mode='match', prompt='Match each name to its shape.', pairs=[['cuboid', 'C'], ['cube', 'A'], ['pyramid', 'B']], correct_when='Matches: cuboid C · cube A · pyramid B', tool={'k': 'shapes3d', 'shapes': ['cube', 'square pyramid', 'cuboid']}),
+        dict(mode='match', prompt='Match each name to its shape.', pairs=[['cuboid', 'C'], ['cube', 'A'], ['pyramid', 'B']], correct_when='Matches: rectangular prism C · cube A · pyramid B', tool={'k': 'shapes3d', 'shapes': ['cube', 'square pyramid', 'cuboid']}),
         dict(mode='point', prompt='Point to the odd one out.', at=3, correct_when='Points to C, the cube. It is the only 3D shape.', tool={'k': 'shapes3d', 'shapes': ['cube']}),
         dict(mode='sort', prompt='Sort the shapes into the groups.', groups={'2D': ['B', 'D', 'F'], '3D': ['A', 'C', 'E']}, correct_when='Sorts: 2D: B, D, F · 3D: A, C, E', tool={'k': 'shapes3d', 'shapes': ['cone', 'sphere', 'cuboid']}),
         dict(mode='tap', card='word', prompt='Point to the triangles.', choices=['A', 'B', 'C', 'D'], answers=['A', 'B', 'D'], correct_when='Points to A, B and D (3 sides each). C has 4 sides.', tool={'k': 'shapes2d', 'shapes': [{'name': 'triangle', 'rotate': 180}, {'name': 'triangle', 'regular': False}, 'right triangle']}),

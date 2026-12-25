@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is 100 × 35?",
    "look_for": {
     "right": "5: 3,500 · 6: 1, 2, 3, 4, 6, 12 · 7: ×",

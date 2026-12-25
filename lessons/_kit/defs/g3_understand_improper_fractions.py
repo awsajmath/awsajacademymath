@@ -229,7 +229,7 @@ for p, g in zip(L["wedo"], [
         steps=["Read each fraction.", "Is the numerator the same as or greater than the denominator?", "Yes: it is an improper fraction.", "Count them: 3. Circle No."],
         tools=[{"k": "fractionbar", "den": 4, "shaded": 7, "bars": 2, "label": "7/4"}, {"k": "fractionbar", "den": 5, "shaded": 5, "bars": 1, "label": "5/5"}],
         point="Improper means the numerator is the same as or greater than the denominator, so the fraction is 1 whole or more. 5/5 is 1 whole, so it is improper too.", say="“Is the numerator the same as or greater than the denominator?”", student="“There are 3: 7/4, 26/9 and 5/5.”",
-        ell="Forced choice per card: “improper or not?”", tier2="Tick or cross each card.",
+        ell="Forced choice per card: “improper or not?”", tier2="Check or X each card.",
         watch="Leaving out 5/5. Response: “Greater than OR equal to. 5/5 = 1, still improper.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -346,7 +346,7 @@ _SUP = {
                 "“The denominator is the parts in ONE bar. The numerator counts every shaded part.”", "Do the halves first, then the quarters.", [FB(2, 5, 3), FB(4, 9, 3)]),
              SP(["Fill 1 strip with 6 sixths: 1 whole.", "Add 1 more sixth on a new strip.", "That is 7 sixths: 1 and 1 sixth, not 2."], ["Draw a line 0 to 2 in sixths.", "Mark 6 sixths and 7 sixths.", "Mark 12 sixths: that is 2."],
                 "“1 more part is not 1 more whole.”", "Ask: how many sixths make 2 wholes?", [FB(6, 7, 2), {"k": "numberline", "from": 0, "to": 2, "den": 6, "marks": ["7/6", 2]}]),
-             SP(["Make each fraction with pieces.", "Does it fill 1 whole strip or more? Then it is improper."], ["For each card, compare the top and bottom numbers.", "Top same or bigger: tick it."],
+             SP(["Make each fraction with pieces.", "Does it fill 1 whole strip or more? Then it is improper."], ["For each card, compare the top and bottom numbers.", "Top same or bigger: check it off."],
                 "“Same as or greater than: 5 fifths counts too.”", "Sort the cards into 2 piles: less than 1 whole, 1 whole or more.", [FB(4, 7, 2), FB(5, 5, 1)])],
     "youdo": [CNT(4, 8, "Do 4 quarters first: 1 whole."),
               SP(["Take 12 counters.", "Make groups of 2, then 4, then 6.", "Count the groups: 6, 3, 2 wholes."], ["Draw 12 dots.", "Ring groups of the denominator.", "Count the rings."],

@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What shape are the faces of a cube?",
    "look_for": {
     "right": "5: 6 · 6: triangular prism · 7: square",
@@ -105,7 +105,7 @@
    "say": "Count the faces.",
    "ask": "What shape does the net make?",
    "look_for": {
-    "right": "6 faces; cuboid",
+    "right": "6 faces; rectangular prism",
     "mistake": "Choosing cube because there are 6 faces."
    }
   },
@@ -123,7 +123,7 @@
    "say": "The 2 squares are the ends.",
    "ask": "What shape does it make?",
    "look_for": {
-    "right": "b) cuboid",
+    "right": "b) rectangular prism",
     "mistake": "Chooses cube: sees the 2 squares and forgets a cube has only squares."
    }
   },
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "How many squares are in the net of a cube?",
    "look_for": {
     "right": "1: 6 · 2: c) triangular prism",
@@ -195,7 +195,7 @@
    "say": "Count the faces.",
    "ask": "What shape does this net make?",
    "look_for": {
-    "right": "b) cuboid",
+    "right": "b) rectangular prism",
     "mistake": "Chooses cube: does not see that 4 faces are long rectangles, not squares."
    }
   },

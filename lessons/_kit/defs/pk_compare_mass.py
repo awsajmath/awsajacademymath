@@ -245,7 +245,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Count: 1, 2.", "Say 2."],
           point="One number for each dot. The last number is how many: 2.", ell="Frame: “There are 2 dots.”", tier2="Put a counter on each dot.",
           watch="Saying 3. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 2}],
-          support=_S(["Put a counter on each dot.", "Count: 1, 2."], ["Draw 2 dots.", "Tick each dot as you count."], "“The last number tells how many: 2.”",
+          support=_S(["Put a counter on each dot.", "Count: 1, 2."], ["Draw 2 dots.", "Check off each dot as you count."], "“The last number tells how many: 2.”",
                      [{"k": "dotcards", "n": 2}, {"k": "fingers", "n": 2}])),
     _gd26(intro="In this box we find the one that is the same.", steps=["Look at the duck at the top.", "Look at the 3 pictures.", "Circle the duck."],
           point="The same means it looks just like it: same shape, same kind.", ell="Frame: “This is the same. It is a duck.”", tier2="Hold up a real toy duck to match.",

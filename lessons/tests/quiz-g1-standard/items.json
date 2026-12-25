@@ -268,7 +268,7 @@
       {
        "slug": "g1-partition-numbers-to-100",
        "id": "G1_Partition_numbers_to_100",
-       "title": "Partition numbers to 100"
+       "title": "Break apart numbers to 100"
       },
       {
        "slug": "g1-write-numbers-to-100-in-words",
@@ -278,7 +278,7 @@
       {
        "slug": "g1-flexibly-partition-numbers-to-100",
        "id": "G1_Flexibly_partition_numbers_to_100",
-       "title": "Flexibly partition numbers to 100"
+       "title": "Break apart numbers to 100 in different ways"
       },
       {
        "slug": "g1-write-numbers-to-100-in-expanded-form",
@@ -412,7 +412,7 @@
        },
        "source_lesson": {
         "id": "G1_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
+        "title": "Break apart numbers to 100",
         "url": "/lessons/g1-partition-numbers-to-100/",
         "slug": "g1-partition-numbers-to-100",
         "week": "W02",
@@ -510,7 +510,7 @@
        },
        "source_lesson": {
         "id": "G1_Flexibly_partition_numbers_to_100",
-        "title": "Flexibly partition numbers to 100",
+        "title": "Break apart numbers to 100 in different ways",
         "url": "/lessons/g1-flexibly-partition-numbers-to-100/",
         "slug": "g1-flexibly-partition-numbers-to-100",
         "week": "W02",
@@ -1328,7 +1328,7 @@
        },
        "source_lesson": {
         "id": "G1_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
+        "title": "Break apart numbers to 100",
         "url": "/lessons/g1-partition-numbers-to-100/",
         "slug": "g1-partition-numbers-to-100",
         "week": "W02",
@@ -5089,12 +5089,12 @@
       {
        "slug": "g1-draw-pictograms-1-1",
        "id": "G1_Draw_pictograms_1_1",
-       "title": "Draw pictograms (1-1)"
+       "title": "Draw picture graphs (1-1)"
       },
       {
        "slug": "g1-interpret-pictograms-1-1",
        "id": "G1_Interpret_pictograms_1_1",
-       "title": "Interpret pictograms (1-1)"
+       "title": "Interpret picture graphs (1-1)"
       }
      ],
      "gate": {
@@ -5297,8 +5297,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
-       "prompt": "Complete the pictogram. Use the numbers.",
-       "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Complete the picture graph. Use the numbers.",
+       "form_prompt": "Complete the picture graph. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -5309,8 +5309,8 @@
        "paper_answer": "cat 2, dog 3 circles",
        "answer_full": "cat 2, dog 3 circles",
        "points": 1,
-       "help": "Complete the pictogram. Use the numbers.",
-       "read_aloud": "Complete the pictogram. Use the numbers.",
+       "help": "Complete the picture graph. Use the numbers.",
+       "read_aloud": "Complete the picture graph. Use the numbers.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -5322,7 +5322,7 @@
        },
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
-        "title": "Draw pictograms (1-1)",
+        "title": "Draw picture graphs (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
         "slug": "g1-draw-pictograms-1-1",
         "week": "W18",
@@ -5379,7 +5379,7 @@
        },
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
-        "title": "Interpret pictograms (1-1)",
+        "title": "Interpret picture graphs (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "slug": "g1-interpret-pictograms-1-1",
         "week": "W18",

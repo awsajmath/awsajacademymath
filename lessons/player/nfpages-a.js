@@ -35,7 +35,7 @@
     if (/hour|minute|second|day|week|month|year/.test(t)) return 'Time facts';
     if (/\d (cm|mm|m|km|g|kg|mL|L)\b/.test(t)) return 'Convert units';
     if (/\./.test(t + f.a)) return 'Decimals';
-    if (/□/.test(t)) { const m = /= (\d[\d,]*)$/.exec(t); if (m && /\+/.test(t) && /^(10|20|100)$/.test(m[1])) return 'Bonds to ' + m[1]; return /^[\d,]+ = /.test(t) ? 'Partition' : 'Missing number'; }
+    if (/□/.test(t)) { const m = /= (\d[\d,]*)$/.exec(t); if (m && /\+/.test(t) && /^(10|20|100)$/.test(m[1])) return 'Bonds to ' + m[1]; return /^[\d,]+ = /.test(t) ? 'Break apart' : 'Missing number'; }
     if (/÷/.test(t) || f.f) return 'Division facts';
     if (/×/.test(t)) { const n = (t.match(/\d[\d,]*/g) || []).map(s => +s.replace(/,/g, '')); return n.every(x => x <= 12) ? 'Times tables' : 'Multiply'; }
     if ((t.match(/\+/g) || []).length > 1) return 'Add';

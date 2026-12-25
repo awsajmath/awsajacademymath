@@ -57,7 +57,7 @@ def main(argv):
           f"{cov['fallback']}; no tools at all: {cov['no_tools']}")
     print(f"  support cards: {cov['cards']}, with concrete + visual tool: {cov['cards_ok']}")
     tot = lambda u: u['best'] + u['concrete'] + u['visual']
-    print('\nPLANNED tools by times chosen (build priority; catalogue estimate in brackets):')
+    print('\nPLANNED tools by times chosen (build priority; catalogue estimate in parentheses):')
     print(f"  {'key':18} {'total':>6} {'best':>5} {'1st':>4} {'conc':>5} {'vis':>4} {'lessons':>7}  est   name")
     rows = sorted(TC.PLANNED.values(), key=lambda t: (-tot(use[t['key']]) if t['key'] in use else 0, t['priority']))
     for t in rows:

@@ -18,7 +18,7 @@
   {"n": 16, "say": "Sort the pieces: hundreds, tens, then ones.", "ask": "What number is shown?", "look_for": {"right": "529", "mistake": "Writes 925: writes the pieces in the mixed-up order."}},
   {"n": 17, "say": "A box is 100 dates and a bag is 10.", "ask": "How many dates are there?", "look_for": {"right": "270 dates", "mistake": "Writes 9: counts the boxes and bags, not their value."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "How many dates are there in problem 3?", "look_for": {"right": "1: 431 · 2: 529 · 3: 270 dates", "mistake": "Writes 27 for 3: counts the boxes and bags, not their value."}},
-  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What number is shown?", "look_for": {"right": "2 hundreds 5 tens 8 ones. The number is 258", "mistake": "Writing 15: counting pieces."}},
+  {"n": 19, "say": "Work alone, then check how you feel.", "ask": "What number is shown?", "look_for": {"right": "2 hundreds 5 tens 8 ones. The number is 258", "mistake": "Writing 15: counting pieces."}},
   {"n": 20, "say": "Put the parts together: hundreds, tens, then ones.", "ask": "What is the whole?", "look_for": {"right": "527", "mistake": "Writes 500207: writes the parts side by side."}},
   {"n": 21, "say": "Look at each digit of 540 before you draw.", "ask": "What do you draw for 540?", "look_for": {"right": "5 hundreds, 4 tens, 0 ones", "mistake": "Draws 4 ones: puts the 4 in the ones place, not the tens."}},
   {"n": 22, "say": "Take what you can see away from 573.", "ask": "Which pieces are hidden?", "look_for": {"right": "2 hundreds, 2 tens, 2 ones are hidden", "mistake": "Writes 3 hundreds, 5 tens, 1 one: copies the pieces it can see."}},

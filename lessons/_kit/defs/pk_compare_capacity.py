@@ -50,7 +50,7 @@ L = dict(
     wedo=[
         dict(prompt="Which bottle holds more?", svg=cups(160, 90, kinds=("bottle", "bottle")),
              a="the big bottle holds more",
-             notes="Fill both bottles with water to the top. Pour each into a jug. ASK: 'Which bottle holds more?' SAY: 'The big bottle holds more. The small bottle holds less.'"),
+             notes="Fill both bottles with water to the top. Pour each into a pitcher. ASK: 'Which bottle holds more?' SAY: 'The big bottle holds more. The small bottle holds less.'"),
         dict(prompt="Which holds more: the bucket or the cup?", svg=cups(160, 80, kinds=("bucket", "cup")),
              a="the bucket holds more",
              notes="Fill a cup with sand and tip it into the bucket. Do it again and again. SAY: 'The bucket holds more. The cup holds less.'"),
@@ -85,7 +85,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1cfIz96F7z0u2PuVjaS2ZKMfj1e8py
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Capacity is how much a container can hold. Children fill, pour and say: “The ___ holds more.”</p>
 <div class="dnm"><b>Do not miss:</b> fill it up and pour to check. Tall does not always hold more.</div>
-<h4>Key model</h4><p>Two containers, filled to the top, poured into one jug.</p>
+<h4>Key model</h4><p>Two containers, filled to the top, poured into one pitcher.</p>
 <h4>Avoid</h4><p>Units (mL, L). Containers that hold almost the same amount.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes from this week: small (size), heavier (mass). Read each prompt aloud.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Full or empty: 2 cups.</li><li>Show me the bigger box.</li></ul>
@@ -103,7 +103,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Show a box and a teddy. “Will the teddy fit inside the box? How can we find out?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“The ___ holds more.” “The ___ holds less.” “It is full.” “It is empty.”</p><h4>Support</h4><p>Real containers and water or sand to pour.</p>
-<h4>Resources</h4><p>WRM Reception Autumn Block 2 Step 3 slides and adult-led ideas (boxes and objects, Dear Zoo, digging and filling, water tray). Materials: boxes (small, long, tall), cups, a bucket, bottles, a bowl, a jug, water or sand, a toy frog and small toys.</p>""",
+<h4>Resources</h4><p>WRM Reception Autumn Block 2 Step 3 slides and adult-led ideas (boxes and objects, Dear Zoo, digging and filling, water tray). Materials: boxes (small, long, tall), cups, a bucket, bottles, a bowl, a pitcher, water or sand, a toy frog and small toys.</p>""",
 }
 L["warm_guide"] = _gd(intro="We start with size and mass.", point="Warm-up is review: small and heavier, from this week.",
                       ell="Say “small” and “heavier”, children repeat.", tier2="Hold a real brick and feather.",
@@ -131,7 +131,7 @@ for p, g in zip(L["ido"], [
         ell="Name the boxes: small, long, tall.", tier2="Try real objects in real boxes.", watch="Choosing the small box for the pencil. Response: “The pencil is long. Is the small box long? Try it.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="Look at the big bottle and the small bottle.", steps=["Fill both bottles to the top.", "Pour each into a jug.", "Say: “The big bottle holds more.”"],
+    _gd(intro="Look at the big bottle and the small bottle.", steps=["Fill both bottles to the top.", "Pour each into a pitcher.", "Say: “The big bottle holds more.”"],
         tools=[{"k": "jug", "scale": False, "jugs": [1, 1]}, {"k": "jug", "scale": False, "jugs": [0.5, 1]}], point="Fill one bottle and pour it into the other. If it all fits, the second bottle holds more.", say="“Which bottle holds more? How do you know?”", student="“The big bottle holds more. The small bottle holds less.”",
         ell="Frame: “The ___ holds more.”", tier2="Pour real water.", watch="Comparing bottles that are not full. Response: “Fill to the top first, so we know how much it holds.”"),
     _gd(intro="Look at the bucket and the cup.", steps=["Fill the cup.", "Tip it into the bucket.", "Do it again and again.", "Say: “The bucket holds more.”"],
@@ -242,7 +242,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Count: 1, 2.", "There are 2."],
           point="One number for each finger. The last number tells how many: 2.", ell="Frame: “There are 2 fingers.”", tier2="Show 2 fingers on your hand.",
           watch="Saying 3. Response: “Touch each finger once.”", tools=[{"k": "fingers", "n": 2}],
-          support=_S(["Show 2 fingers.", "Touch each one and count: 1, 2."], ["Draw 2 dots.", "Tick each one as you count."], "“The last number tells how many: 2.”",
+          support=_S(["Show 2 fingers.", "Touch each one and count: 1, 2."], ["Draw 2 dots.", "Check off each one as you count."], "“The last number tells how many: 2.”",
                      [{"k": "fingers", "n": 2}, {"k": "dotcards", "n": 2}])),
     _gd26(intro="In this box we find the one that is the same.", steps=["Look at the top picture: a ball.", "Look at the 3 pictures.", "Circle the ball."],
           point="The same means it looks just like it: same shape, same color.", ell="Frame: “This is the same. It is a ball.”",

@@ -3,7 +3,7 @@
 
 Three parts, all safe to run again:
   1. a rule for every key: a decimal answer box shows its point (the filled red circle), read from the box's answer;
-  2. a rule for "Circle all" online: each right choice is its own tick (circle_all);
+  2. a rule for "Circle all" online: each right choice is its own check (circle_all);
   3. the list tests/test_key_fixes.json, one entry per question. The question is found by its own words and picture (sig),
      so every quiz, unit test, domain test, step check and strand test that uses it gets the same correction:
        mark    the choices circled on the key           fill   what goes in each answer box of the key (null: as it is)
@@ -215,7 +215,7 @@ def online(it, e):
 
 
 def circle_all(it):
-    """rule 2: "Circle all ..." online has one tick for each right choice, not one long answer that is no choice."""
+    """rule 2: "Circle all ..." online has one check mark for each right choice, not one long answer that is no choice."""
     ch, ac = it.get('choices') or [], it.get('accept') or []
     if it.get('kind') != 'choice' or it.get('multi') or not ch or any(a in ch for a in ac): return
     t = str(it.get('answer', '')); right = [c for c in ch if re.search(rf'(?<![\w/.,]){re.escape(c)}(?!\w|[/.,]\d)', t)]

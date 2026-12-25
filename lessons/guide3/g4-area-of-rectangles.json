@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is 3 rows of 5?",
    "look_for": {
     "right": "5: 8 · 6: 24 · 7: 15",

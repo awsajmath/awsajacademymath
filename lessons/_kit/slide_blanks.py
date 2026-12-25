@@ -26,7 +26,7 @@ def jbox(an, st):
 
 
 def value(q):
-    """the sum's value, or None: numbers, + − × ÷, brackets, "a/b of n", "p% of n" """
+    """the sum's value, or None: numbers, + − × ÷, parentheses, "a/b of n", "p% of n" """
     q = q.replace(',', '').replace('−', '-').replace('×', '*').replace('÷', '/').replace(' . ', '.')
     q = re.sub(r'(\d+)% of (\d+)', r'\1*\2/100', q); q = re.sub(r'(\d+)/(\d+) of (\d+)', r'(\1*\3/\2)', q)
     if not re.fullmatch(r'[\d\s.+*/()-]+', q): return None

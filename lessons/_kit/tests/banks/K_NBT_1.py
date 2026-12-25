@@ -35,7 +35,7 @@ BANK = {
         Q("K.NBT.A.1", "How many tens? How many ones?", svg=b10(0, 1, 7, s=16), work=frame(B(1), " ten ", B(7), " ones"), wide=True,
           wrong=[("10 ten 7 ones", "counted the cubes in the rod")]),
     ],
-    "Partition into tens and ones": [
+    "Break apart into tens and ones": [
         Q("K.NBT.A.1", "Fill in.", svg=ten_frames(1, 8), work=frame("10 + 8 = ", B(18)), wide=True,
           wrong=[("8", "counted only the second frame")]),
     ],

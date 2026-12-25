@@ -86,7 +86,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Measuring jugs and water, base 10, bottles, a bar model mat, a number line to 100.",
+   "example": "Measuring pitchers and water, base 10, bottles, a bar model mat, a number line to 100.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -110,13 +110,13 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "4 per group of 3 or 4 (16 for the class with the teacher set)",
    "per": "group",
    "per_amount": 4,
    "class_total": 16,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "lesson",
    "example": "Put out 10 bottles.",
    "sources": [
@@ -212,7 +212,7 @@
  "screen_tools": [
   {
    "id": "jug",
-   "name": "Measuring jug"
+   "name": "Measuring pitcher"
   },
   {
    "id": "column",
@@ -231,6 +231,6 @@
    "name": "Number line (open, fractions, decimals, jumps)"
   }
  ],
- "support_line": "Measuring jugs and water, base 10, bottles, a bar model mat, a number line to 100.",
+ "support_line": "Measuring pitchers and water, base 10, bottles, a bar model mat, a number line to 100.",
  "problems_scanned": 36
 }

@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "How many X marks are above 2/4?",
    "look_for": {
     "right": "5: 5/8 · 6: 3 · 7: 4/8",

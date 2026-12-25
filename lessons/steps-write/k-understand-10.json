@@ -351,7 +351,7 @@
   "goal": "We find: how many ones are in 1 ten.",
   "steps": [
    "Draw the rod: a long box split into squares.",
-   "Tick each square as you count: 1, 2, 3, 4, 5.",
+   "Check off each square as you count: 1, 2, 3, 4, 5.",
    "Keep going: 6, 7, 8, 9, 10.",
    "So there are 10 ones in 1 ten."
   ],

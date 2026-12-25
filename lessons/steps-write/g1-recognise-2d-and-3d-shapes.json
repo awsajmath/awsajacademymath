@@ -475,15 +475,15 @@
    "A has 6 square faces.",
    "B has a point at the top.",
    "C has long faces, like a box.",
-   "So cuboid is C, cube is A and pyramid is B."
+   "So rectangular prism is C, cube is A and pyramid is B."
   ],
   "why": "The faces of a solid shape help us name it.",
   "say": [
    "A is a cube.",
    "B is a pyramid.",
-   "C is a cuboid."
+   "C is a rectangular prism."
   ],
-  "answer": "Cuboid C, cube A, pyramid B.",
+  "answer": "Rectangular prism C, cube A, pyramid B.",
   "pic": {
    "fp": "lrvbsp",
    "make": [
@@ -495,7 +495,7 @@
    ],
    "see": [
     ["Look at A, B and C. Read the 3 names.", {"k": "own"}],
-    ["A cuboid is like a long box. Which shape is it?", {"k": "own", "marks": [["ring", 319, 3, 226, 64]]}],
+    ["A rectangular prism is like a long box. Which shape is it?", {"k": "own", "marks": [["ring", 319, 3, 226, 64]]}],
     ["All the faces of a cube are squares. Which shape is it?", {"k": "own", "marks": [["ring", 319, 75, 226, 64]]}],
     ["A pyramid has a point at the top. Which shape is it?", {"k": "own", "marks": [["ring", 319, 147, 226, 64]]}],
     ["So write the letter next to each name.", {"k": "own", "marks": [["t", 594, 35, "?", "n", 28], ["t", 594, 107, "?", "n", 28], ["t", 594, 179, "?", "n", 28]]}]

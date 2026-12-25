@@ -17,7 +17,7 @@
   {"n": 15, "say": "A rectangle has 2 long sides and 2 short sides.", "ask": "What is the perimeter of the rectangle?", "look_for": {"right": "8 + 5 + 8 + 5 = 26 cm", "mistake": "Writes 13: adds 8 + 5, only 2 sides."}},
   {"n": 16, "say": "A square has 4 equal sides that add to 12 cm.", "ask": "How long is each side of the square?", "look_for": {"right": "3 cm", "mistake": "Draws sides of 6 cm: shares 12 by 2, not by 4."}},
   {"n": 17, "say": "Let's check your You Do answers.", "ask": "What is the perimeter of the 8 cm by 5 cm rectangle?", "look_for": {"right": "1: 12 cm (4 + 2 + 4 + 2) · 2: 8 + 5 + 8 + 5 = 26 cm · 3: 3 cm", "mistake": "Adding 8 + 5 = 13."}},
-  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is the perimeter?", "look_for": {"right": "1: 14 cm (5 + 2 + 5 + 2) · 2: 4 cm (4 + 4 + 4 + 4 = 16)", "mistake": "Writing 7: only 2 sides."}},
+  {"n": 18, "say": "Work alone, then check how you feel.", "ask": "What is the perimeter?", "look_for": {"right": "1: 14 cm (5 + 2 + 5 + 2) · 2: 4 cm (4 + 4 + 4 + 4 = 16)", "mistake": "Writing 7: only 2 sides."}},
   {"n": 19, "say": "All 4 sides are the same, so add 4 equal sides.", "ask": "What is the perimeter?", "look_for": {"right": "12 cm (3 + 3 + 3 + 3)", "mistake": "Writes 3 cm: gives one side, not all 4."}},
   {"n": 20, "say": "Add the 4 sides.", "ask": "What is 7 + 3 + 7 + 3?", "look_for": {"right": "20", "mistake": "Writes 10: adds only 7 + 3."}},
   {"n": 21, "say": "Measure the length and the width from 0.", "ask": "What is the perimeter of your eraser?", "look_for": {"right": "Answers vary: length + width + length + width.", "mistake": "Adds only the length and the width, not all 4 sides."}},

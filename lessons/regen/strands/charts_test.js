@@ -53,7 +53,7 @@ function readChart(p, H) {
     const vals = labels.map((l) => { const g = groups.find((x) => Math.abs(+x[2] + 16 - (l.y - l.fs * 0.36)) < 20); return g ? (g[3].match(/<line\b/g) || []).length : 0; });
     return { kind: 'tally', cats, vals, unit: 1 };
   }
-  if (/aria-label="pictogram"/.test(svg)) {
+  if (/aria-label="(?:pictogram|picture graph)"/.test(svg)) {
     const key = T.find((t) => t.scale && /^= \d+ /.test(t.w)), k = +/^= (\d+)/.exec(key.w)[1];
     const ic = iconsOf(svg), ky = key.y - key.fs * 0.36;
     const keyIcon = ic.filter((i) => i.cx < key.x).sort((a, b) => Math.abs(a.cy - ky) - Math.abs(b.cy - ky))[0];

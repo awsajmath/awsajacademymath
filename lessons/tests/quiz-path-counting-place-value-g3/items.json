@@ -46,7 +46,7 @@
       {
        "slug": "g3-partition-numbers-to-1000",
        "id": "G3_Partition_numbers_to_1000",
-       "title": "Partition numbers to 1,000"
+       "title": "Break apart numbers to 1,000"
       },
       {
        "slug": "g3-number-line-to-1000",
@@ -206,8 +206,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
-       "prompt": "Partition 364.",
-       "form_prompt": "Partition 364. 364 = 300 + (a) ___ + (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Break apart 364.",
+       "form_prompt": "Break apart 364. 364 = 300 + (a) ___ + (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -221,8 +221,8 @@
        "paper_answer": "364 = 300 + 60 + 4",
        "answer_full": "364 = 300 + 60 + 4",
        "points": 1,
-       "help": "Partition 364.",
-       "read_aloud": "Partition 364.",
+       "help": "Break apart 364.",
+       "read_aloud": "Break apart 364.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -234,7 +234,7 @@
        },
        "source_lesson": {
         "id": "G3_Partition_numbers_to_1000",
-        "title": "Partition numbers to 1,000",
+        "title": "Break apart numbers to 1,000",
         "url": "/lessons/g3-partition-numbers-to-1000/",
         "slug": "g3-partition-numbers-to-1000",
         "week": "Week 1",
@@ -258,8 +258,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
-       "prompt": "Write the number shown. Partition it.",
-       "form_prompt": "Write the number shown. Partition it. (a) ___ = (b) ___ + (c) ___ + (d) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Write the number shown. Break it apart.",
+       "form_prompt": "Write the number shown. Break it apart. (a) ___ = (b) ___ + (c) ___ + (d) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -281,8 +281,8 @@
        "paper_answer": "216 = 200 + 10 + 6",
        "answer_full": "216 = 200 + 10 + 6",
        "points": 1,
-       "help": "Write the number shown. Partition it.",
-       "read_aloud": "Write the number shown. Partition it.",
+       "help": "Write the number shown. Break it apart.",
+       "read_aloud": "Write the number shown. Break it apart.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -294,7 +294,7 @@
        },
        "source_lesson": {
         "id": "G3_Partition_numbers_to_1000",
-        "title": "Partition numbers to 1,000",
+        "title": "Break apart numbers to 1,000",
         "url": "/lessons/g3-partition-numbers-to-1000/",
         "slug": "g3-partition-numbers-to-1000",
         "week": "Week 1",

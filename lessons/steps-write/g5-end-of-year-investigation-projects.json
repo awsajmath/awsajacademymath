@@ -124,7 +124,7 @@
   "keep": [{"k": "box", "l": 3, "w": 2, "h": 5, "labs": ["3 cm", "2 cm", "5 cm"]}, {"k": "story", "nums": ["3 cm long", "2 cm wide", "5 cm tall"], "q": "Find the volume."}, [{"k": "box", "l": 3, "w": 2, "h": 5, "cubes": true, "fill": 1}, {"k": "gk", "p": [["eq", "3 × 2 = 6", 38]]}], {"k": "box", "l": 3, "w": 2, "h": 5, "cubes": true, "fill": 5, "t": "5 layers of 6 cubes"}, [{"k": "box", "l": 3, "w": 2, "h": 5, "cubes": true, "fill": 5}, {"k": "gk", "p": [["eq", "6 × 5 = [?]", 38]]}], [{"k": "box", "l": 3, "w": 2, "h": 5, "cubes": true, "fill": 5, "labs": ["3 cm", "2 cm", "5 cm"]}, {"k": "gk", "p": [["eq", "6 × 5 = {b:30} cm³", 38]]}]]
  },
  "warm-2": {
-  "goal": "We find: the volume of the cuboid.",
+  "goal": "We find: the volume of the rectangular prism.",
   "steps": [
    "1 layer: 3 × 2 = 6 cubes.",
    "There are 2 layers. Multiply by 2: 6 × 2.",

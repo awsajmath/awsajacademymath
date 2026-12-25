@@ -16,7 +16,7 @@ DRAW = lambda c=14, r=7: blank(c, r, cell=34)
 
 WARM4 = [
     calc("7 × 8 =", "56", "Multiply", "fluency"),
-    Wm(wq("Complete.", None, None) + fr("1 foot = {B} inches"), "12", "1 foot = ___ inches", "Imperial measures", "last week"),
+    Wm(wq("Complete.", None, None) + fr("1 foot = {B} inches"), "12", "1 foot = ___ inches", "Customary measures", "last week"),
     Wm(wq("Complete.", None, None) + fr("0.6 = {B} hundredths"), "60", "0.6 = ___ hundredths", "Decimals", "last month"),
     Wm(wq("Round 3,462 to the nearest 1,000.", None, "{B}"), "3,000", "Round 3,462 to the nearest 1,000.", "Rounding", "last term"),
 ]
@@ -92,7 +92,7 @@ L["guide"] = guide(
     dnm="the same area does not mean the same shape. Multiply length × width only for rectangles; count (or split) rectilinear shapes.",
     model="Shapes on 1 cm squared paper; rectangles from the factor pairs of the area (12: 1 × 12, 2 × 6, 3 × 4).",
     avoid="Perimeter (next step); mixing cm and cm².",
-    strands=["multiply (fluency)", "imperial measures (last week)", "decimals (last month)", "rounding (last term)"],
+    strands=["multiply (fluency)", "customary measures (last week)", "decimals (last month)", "rounding (last term)"],
     checks=["6 squares.", "6 × 4 = 24.", "1 × 8 and 2 × 4 are factor pairs of 8."],
     gate="if students confuse area and perimeter, stop: shade the inside (area) and trace the edge (perimeter) of one rectangle first.",
     vocab=[("area", "the space inside, in squares"), ("cm²", "a 1 cm square"), ("rectilinear shape", "straight sides, square corners")],

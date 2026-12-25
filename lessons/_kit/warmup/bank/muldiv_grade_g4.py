@@ -43,7 +43,7 @@ SKILLS = {
     'g4x10': 'multiply by 10, 100 and 1,000 (digits move left)',
     'g4d10': 'divide by 10, 100 and 1,000 (digits move right)',
     'g4xm10': 'multiply and divide by multiples of 10, 100 and 1,000 in two steps (7 × 500, 4,200 ÷ 70)',
-    'g4negcount': 'count forwards and backwards in steps through zero',
+    'g4negcount': 'count forward and backward in steps through zero',
     'g4mul41': 'multiply up to a 4-digit number by a 1-digit number; estimate',
     'g4area': '2-digit × 2-digit with an area model',
     'g4mul22': '2-digit × 2-digit by the column method',

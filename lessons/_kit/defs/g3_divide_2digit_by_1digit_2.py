@@ -30,7 +30,7 @@ L = dict(
     prereq=[
         dict(q=f'72 ÷ 3 = ? Circle.{choices(["23", "24", "69"])}', a="24", slide="72 ÷ 3 = ? 23, 24 or 69?", calc=False),
         dict(q=f'Exchange 1 ten.{big(f"1 ten = {BOX} ones")}', a="10", slide="1 ten = ___ ones"),
-        dict(q=f'Partition 73.{big(f"73 = 60 + {BOX}")}', a="13", slide="73 = 60 + ___"),
+        dict(q=f'Break apart 73.{big(f"73 = 60 + {BOX}")}', a="13", slide="73 = 60 + ___"),
     ],
     intro=dict(
         vocab=[("remainder", "the amount left over"), ("exchange", "swap 1 ten for 10 ones"), ("divisor", "the number we divide by")],
@@ -103,7 +103,7 @@ L["guide"] = guide(
     skip="Protect: share tens, exchange, share ones, name the remainder (★). Leave the ★★★ eggs problem until the chart method is secure.",
     exits=["47 ÷ 3 = 15 r 2. Shows: shares, exchanges and names the remainder.", "50 dates in boxes of 6: 8 full boxes. Shows: uses the remainder in a story."],
     show="Reem says: “37 ÷ 5 = 6 r 7.” “Do you agree?” (No: 7 makes another group of 5. 7 r 2.)",
-    stems="“___ ÷ ___ = ___ remainder ___.” “I exchange 1 ten for 10 ones.” “I partitioned ___ into ___ and ___.”",
+    stems="“___ ÷ ___ = ___ remainder ___.” “I exchange 1 ten for 10 ones.” “I broken apart ___ into ___ and ___.”",
     support="Cubes, place value counters, a Tens | Ones chart, a multiplication chart.",
 )
 
@@ -113,7 +113,7 @@ for p, g in zip(L["prereq"], [
          tools=[PV_T(72, HT), EQG_T(3, 24)]),
     dict(intro="In this problem we exchange 1 ten.", point="1 ten = 10 ones: this is the exchange we use today.", ell="Gesture: swap one hand for ten fingers.",
          tier2="Swap a ten counter for 10 ones.", watch="Writing 1. Response: “Count the ones in a ten.”", tools=[PV_T(10, HT)]),
-    dict(intro="In this problem we partition 73.", point="73 = 60 + 13: both parts are in the 3 times table.", ell="Frame: “73 is 60 and ___.”",
+    dict(intro="In this problem we break apart 73.", point="73 = 60 + 13: both parts are in the 3 times table.", ell="Frame: “73 is 60 and ___.”",
          tier2="Build 73; swap 1 ten for ones.", watch="Writing 3. Response: “60 + 3 is 63. We need 73.”", tools=[PW_T(73, [60, 13])]),
 ]): p["g"] = g
 for p, g in zip(L["ido"], [
@@ -172,7 +172,7 @@ for p, g in zip(L["youdo"], [
          ell="Read the choices aloud.", tier2="Multiplication chart, column 6.", watch="Circling 7 r 8. Response: “8 is more than 6: another group.”", tools=[MC_T(6)]),
     dict(intro="In this problem Amna puts eggs in boxes.", point="75 ÷ 6 = 12 r 3: 12 full boxes; the remainder is the eggs left over.",
          steps=["1. Divide: 75 ÷ 6.", "2. 60 ÷ 6 = 10. 15 ÷ 6 = 2 r 3.", "3. 12 r 3.", "4. 12 boxes, 3 eggs left."], tell="“Two questions: boxes AND eggs left.”",
-         ell="Pre-teach “box holds”. Frame: “Amna fills ___ boxes.”", tier2="Partition 75 = 60 + 15.", watch="Answering 13 boxes. Response: “Is box 13 full?”",
+         ell="Pre-teach “box holds”. Frame: “Amna fills ___ boxes.”", tier2="Break apart 75 = 60 + 15.", watch="Answering 13 boxes. Response: “Is box 13 full?”",
          reveals="Interprets the remainder.", tools=[EQG_T(12, 6, 3), PW_T(75, [60, 15])]),
     dict(intro="In this problem we decide true or false.", point="29 ÷ 4 = 7 r 1 is true. 38 ÷ 5 = 6 r 8 is false: 8 makes another 5. 7 r 3.",
          steps=["1. 4 × 7 = 28, 1 left. True.", "2. 5 × 7 = 35, 3 left.", "3. 6 r 8 is false."], tell="“Check the remainder is less than the divisor.”",

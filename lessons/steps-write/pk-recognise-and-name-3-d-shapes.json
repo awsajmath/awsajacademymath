@@ -175,14 +175,14 @@
    "Look at this shape.",
    "Touch each face. Flat or curved?",
    "Trace this flat face. Is it long?",
-   "So this shape is a cuboid."
+   "So this shape is a rectangular prism."
   ],
-  "why": "A cuboid has flat faces. Some are long.",
+  "why": "A rectangular prism has flat faces. Some are long.",
   "say": [
    "The faces are flat.",
-   "This shape is a cuboid."
+   "This shape is a rectangular prism."
   ],
-  "answer": "This shape is a cuboid. It has flat faces.",
+  "answer": "This shape is a rectangular prism. It has flat faces.",
   "pic": {
    "fp": "zd44kw",
    "first": true,
@@ -399,15 +399,15 @@
    "Look at the can. Which shape matches?",
    "The can is a cylinder. Look at the ball.",
    "The ball is a sphere. Look at the box.",
-   "So the box is a cuboid. All match."
+   "So the box is a rectangular prism. All match."
   ],
   "why": "Each thing has the same shape as its partner.",
   "say": [
    "The can is a cylinder.",
    "The ball is a sphere.",
-   "The box is a cuboid."
+   "The box is a rectangular prism."
   ],
-  "answer": "The can matches the cylinder, the ball the sphere, the box the cuboid.",
+  "answer": "The can matches the cylinder, the ball the sphere, the box the rectangular prism.",
   "pic": {
    "fp": "1ft0pwi",
    "first": true,

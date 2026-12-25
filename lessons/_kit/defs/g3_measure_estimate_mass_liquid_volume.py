@@ -4,7 +4,7 @@ objects using grams, kilograms and liters; solve one-step word problems about ma
 units); its Essential Element EE.3.MD.2 (identify the appropriate measurement tool to solve one-step word problems
 involving mass and volume) for the SPED access notes; our own problems. US spelling: gram, kilogram, milliliter, liter;
 units written g, kg, mL, L (lessons/README.md "Fixed math words"; the title keeps the site's spelling).
-Pictures: kitchen scales with a round dial and measuring jugs with a scale, drawn with svg; simple object pictures."""
+Pictures: kitchen scales with a round dial and measuring pitchers with a scale, drawn with svg; simple object pictures."""
 from lessons import SBOX, BOX, choices, lines, _gd
 from defs._cc_b3 import dial, jug, icon, row, lab, bar, area
 
@@ -15,10 +15,10 @@ L = dict(
     tools=["scale", "jug", "numberline", "barmodel"],
     grade="Grade 3",
     title="Measure and estimate mass and liquid volume (g, kg, ml, l)",
-    ican="I can read scales and jugs, and estimate mass in g or kg and liquid volume in mL or L.",
+    ican="I can read scales and pitchers, and estimate mass in g or kg and liquid volume in mL or L.",
     ccss="3.MD.A.2",
     wrm="Custom CCSS lesson · #30",
-    student_intro="In this lesson we will read scales and jugs, and choose g or kg, mL or L.",
+    student_intro="In this lesson we will read scales and pitchers, and choose g or kg, mL or L.",
     warm4=[
         dict(q=f'<p class="big">36 + 45 = {SBOX}</p>', a="81", slide="36 + 45 = ___", strand="Add and subtract", when="fluency", calc=True),
         dict(q=f'Find the area.{area(4, 5, s=30, top="5 cm", left="4 cm")}<p class="big">{SBOX} square cm</p>', a="20 square cm",
@@ -68,7 +68,7 @@ L = dict(
         dict(stars=2, prompt="Read the mass.", svg=dial(750, r=110, label_every=200), work=FR(f'{BOX} g'), a="750 g"),
         dict(stars=2, prompt="True or false? A school bag has a mass of about 3 g. Explain why.", svg=icon("bag", 90),
              work=FR('<span class="pick">True</span> <span class="pick">False</span>') + FR("because") + lines(1), a="False. 3 g is very light, like 3 paper clips. A school bag is about 3 kg."),
-        dict(stars=2, prompt="A jug has 900 mL of juice. Huda pours out 350 mL. Find how much is left.", svg=bar([(350, "350"), (550, "?", "#e6e9ee")], whole="900 mL", w=300, h=58),
+        dict(stars=2, prompt="A pitcher has 900 mL of juice. Huda pours out 350 mL. Find how much is left.", svg=bar([(350, "350"), (550, "?", "#e6e9ee")], whole="900 mL", w=300, h=58),
              work=FR(f'{BOX} mL'), a="900 − 350 = 550 mL"),
         dict(stars=3, prompt="Sara buys 4 bags of flour. Each bag is 2 kg. She uses 3 kg. How much flour is left?", svg=row(*[lab(icon("bag", 64), "2 kg") for _ in range(4)], gap=12),
              work=FR(f'{BOX} kg'), a="4 × 2 = 8 kg. 8 − 3 = 5 kg.", multistep=True),
@@ -86,9 +86,9 @@ L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1]
 L["guide_src"] = "Our custom guide (Guide D format) · 3.MD.A.2"
 L["guide_url"] = ""
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>We read scales for mass and jugs for liquid volume, and estimate with the right unit: “The mass is ___ g. The liquid volume is ___ mL.”</p>
-<div class="dnm"><b>Do not miss:</b> find what each small line is worth before reading. Mass: g or kg (a scale). Liquid volume: mL or L (a jug).</div>
-<h4>Key model</h4><p>A kitchen scale (round dial) and a measuring jug, plus real objects to hold: a paper clip (about 1 g), a 1 kg bag, a 1 L bottle.</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>We read scales for mass and pitchers for liquid volume, and estimate with the right unit: “The mass is ___ g. The liquid volume is ___ mL.”</p>
+<div class="dnm"><b>Do not miss:</b> find what each small line is worth before reading. Mass: g or kg (a scale). Liquid volume: mL or L (a pitcher).</div>
+<h4>Key model</h4><p>A kitchen scale (round dial) and a measuring pitcher, plus real objects to hold: a paper clip (about 1 g), a 1 kg bag, a 1 L bottle.</p>
 <h4>Avoid</h4><p>Converting units (Grade 4). Say “mass”, not “weight”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, 4 minutes: 1 and 2 first, then 3 and 4. Add (fluency), area (last month), perimeter (last week), 7 × 9 (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 100s: 300.</li><li>50 more than 100: 150.</li><li>The melon is heavier.</li></ul>
@@ -96,17 +96,17 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mass</b> = how heavy: grams (g), kilograms (kg)</li><li><b>liquid volume</b> = how much liquid: milliliters (mL), liters (L)</li><li><b>estimate</b> = a close answer, not exact</li></ul>
 <h4>Teacher words</h4><ul><li>“What is each small line worth?”</li><li>“Light or heavy? A little or a lot?”</li><li>“Same unit: we can add or subtract.”</li></ul>
 <h4>Routine</h4><p>Find 0, find the labels, work out the small lines, read the pointer or the top of the liquid, say the unit.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>A dial in 100s: 400 g.</li><li>A jug labeled in 200s: 600 mL.</li><li>Estimate: a cup is 250 mL, a bucket is 10 L.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>A dial in 100s: 400 g.</li><li>A pitcher labeled in 200s: 600 mL.</li><li>Estimate: a cup is 250 mL, a bucket is 10 L.</li></ol>
 <h4>Watch for</h4><ul><li><b>Reading the next label, not the pointer:</b> “Where is the pointer exactly?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says what the small lines are worth, partner B reads the scale.</p>
 <h4>Watch for</h4><ul><li><b>350 read as 3.5 or 305:</b> “Halfway between 300 and 400 is 350.”</li><li><b>g for heavy things:</b> “Lift it. Light: g. Heavy: kg.”</li></ul>
-<h4>If stuck</h4><p>Real scales and jugs: weigh classroom objects and pour water (EE.3.MD.2: choose the tool first).</p>""",
-    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. A scale, a jug and a 1 L bottle at the front.</p>
-<h4>Skip if overloaded</h4><p>Protect: read a scale in 100s, read a jug, choose g or kg. Leave the ★★★ word problems until reading is secure.</p>""",
+<h4>If stuck</h4><p>Real scales and pitchers: weigh classroom objects and pour water (EE.3.MD.2: choose the tool first).</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. A scale, a pitcher and a 1 L bottle at the front.</p>
+<h4>Skip if overloaded</h4><p>Protect: read a scale in 100s, read a pitcher, choose g or kg. Leave the ★★★ word problems until reading is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>450 g. Shows: reads a dial between the labels (small lines are 50 g).</li><li>2 kg. Shows: estimates mass with the right unit.</li></ul>
 <h4>Show call</h4><p>“Dana says a school bag is 3 g.” (No: a paper clip is about 1 g. 3 kg makes sense.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“The mass is ___ g.” “The liquid volume is ___ mL.” “I chose kg because it is heavy.”</p><h4>Support</h4><p>Kitchen scale, measuring jug, 1 kg bag, 1 L bottle, paper clips.</p>""",
+<h4>Sentence stems</h4><p>“The mass is ___ g.” “The liquid volume is ___ mL.” “I chose kg because it is heavy.”</p><h4>Support</h4><p>Kitchen scale, measuring pitcher, 1 kg bag, 1 L bottle, paper clips.</p>""",
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 problems from earlier lessons.",
                       point="Warm-up is review, not new learning. Boxes 1 and 2 first, then 3 and 4.",
@@ -114,11 +114,11 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 problems from earlier
                       ell="Read each box aloud once. Point to the key word: area, perimeter.",
                       tier2="Square tiles for box 2; trace around the sides for box 3; count in 7s or 9s for box 4.",
                       watch="Mixing area and perimeter. Response: “Area: count the squares inside. Perimeter: add the sides.”")
-L["learn_guide"] = _gd(intro="In this lesson we will read scales and jugs, and choose g or kg, mL or L.",
+L["learn_guide"] = _gd(intro="In this lesson we will read scales and pitchers, and choose g or kg, mL or L.",
                        point="A scale is a number line: find what each small line is worth, then read where the pointer or liquid stops. Grams and milliliters are small; kilograms and liters are big.",
                        ell="Pre-teach 3 words: mass (lift and feel), liquid volume (pour), estimate (“about”). Show g, kg, mL, L on cards.",
                        student="“The mass is ___ g. The liquid volume is ___ mL.” Rehearse: choral, partner, alone.",
-                       tier2="EE.3.MD.2 (choose the tool): show a scale and a jug. “Mass: scale. Liquid: jug.” Sort real objects before reading.")
+                       tier2="EE.3.MD.2 (choose the tool): show a scale and a pitcher. “Mass: scale. Liquid: pitcher.” Sort real objects before reading.")
 SC = lambda v, mx=1000, u="g": {"k": "scale", "mode": "dial", "value": v, "max": mx, "step": (1 if u == "kg" else 100), "minor": 2, "unit": u}
 JG = lambda ml: {"k": "jug", "value": ml, "max": (500 if ml <= 500 else 1000), "step": 100, "minor": 2, "unit": "mL"}
 for p, g in zip(L["prereq"], [
@@ -134,9 +134,9 @@ for p, g in zip(L["ido"], [
     _gd(intro="In this problem we read the mass on a scale.", steps=["Find 0 at the top.", "Each long line is 100.", "Count around: 100, 200, 300, 400.", "Say: “400 grams.”"],
         tools=[SC(400)], point="The big lines go up in 100s, so count the 100s to the pointer.", say="“Where is the pointer?”", student="“The mass is 400 g.”",
         ell="Point to g: “grams.”", tier2="Trace around the dial with a finger from 0.", watch="Reading 500 (next label). Response: “Is the pointer on 500?”"),
-    _gd(intro="In this problem we read the liquid volume in a jug.", steps=["Look at the top of the water.", "Labels go up in 200s.", "Each long line is 100.", "Say: “600 milliliters.”"],
+    _gd(intro="In this problem we read the liquid volume in a pitcher.", steps=["Look at the top of the water.", "Labels go up in 200s.", "Each long line is 100.", "Say: “600 milliliters.”"],
         tools=[JG(600)], point="The labels go up in 200s with lines between: each line is 100 mL.", say="“What is each line worth?”", student="“The liquid volume is 600 mL.”",
-        ell="Point to mL: “milliliters.”", tier2="Pour water into a real jug to 600.", watch="Reading 500 or 700. Response: “Count the lines: 400, 500, 600.”"),
+        ell="Point to mL: “milliliters.”", tier2="Pour water into a real pitcher to 600.", watch="Reading 500 or 700. Response: “Count the lines: 400, 500, 600.”"),
     _gd(intro="In this problem we choose the better estimate.", steps=["A cup holds a little: mL.", "250 mL.", "A bucket holds a lot: L.", "10 L."],
         tools=[JG(250)], point="Compare with things we know: a cup is small (mL); a bucket holds a lot (L).", say="“A little or a lot?”", student="“A cup is about 250 mL.”",
         ell="Gesture: small cup hands for mL, big arms for L.", tier2="Show a 1 L bottle and a 5 mL spoon.", watch="Choosing 250 L. Response: “250 big bottles in one cup?”"),
@@ -193,7 +193,7 @@ for p, g in zip(L["exit"], [
 
 # ---------- Visual / concrete support card for every problem, warm-up guides with tools (26 Nov) ----------
 S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
-RD = lambda v, u, step, tool: S([f"Use a real scale or jug. Find 0.", f"Count the long lines in {step}s with a finger.", f"Stop at the pointer or the top of the liquid: {v} {u}."],
+RD = lambda v, u, step, tool: S([f"Use a real scale or pitcher. Find 0.", f"Count the long lines in {step}s with a finger.", f"Stop at the pointer or the top of the liquid: {v} {u}."],
                                 [f"Draw the scale as a number line from 0.", f"Mark every {step}.", f"Mark {v} {u}."],
                                 f"“A scale is a number line. Find what each line is worth, then count to {v}.”", "Say what the small lines are worth before reading.", [tool])
 SUP = {
@@ -219,7 +219,7 @@ SUP = {
               RD(750, "g", 50, SC(750)),
               S(["Hold 3 paper clips: about 3 g.", "Lift a school bag: much heavier."], ["Draw 3 paper clips and a bag.", "Write g by the clips and kg by the bag."],
                 "“3 g is as light as 3 paper clips. A bag is about 3 kg.”", "Weigh a bag on a bathroom scale.", [SC(3, 5, "kg")]),
-              S(["Pour 900 mL of water into a jug.", "Pour out 350 mL into a cup.", "Read the jug: 550 mL."], ["Draw a bar of 900 with a part of 350.", "Find the other part: 550."],
+              S(["Pour 900 mL of water into a pitcher.", "Pour out 350 mL into a cup.", "Read the pitcher: 550 mL."], ["Draw a bar of 900 with a part of 350.", "Find the other part: 550."],
                 "“Pour out: what is left is the other part.”", "Count on from 350 to 900.", [{"k": "barmodel", "mode": "partwhole", "whole": 900, "parts": [350, "?"], "answer": 550, "unit": "mL"}]),
               S(["Put 4 bags of 2 kg on a scale: 8 kg.", "Take off 3 kg.", "Read: 5 kg."], ["Draw 4 bars of 2 kg.", "Cross out 3 kg.", "Count what is left."],
                 "“Step 1: the total. Step 2: take away.”", "Count in 2s: 2, 4, 6, 8.", [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 2, "total": "?", "answer": 8, "unit": "kg"}]),
@@ -249,7 +249,7 @@ L["warm4_guides"] = [
         ell="Frame: “The perimeter is ___ cm.”", tier2="Trace around the sides with a finger.", watch="Writing 12 (area) or 8 (2 sides). Response: “All 4 sides.”",
         tools=[{"k": "grid", "cols": 6, "rows": 2}],
         support=S(["Lay a string all around the rectangle.", "Measure the string: 16 cm."], ["Write the length on every side.", "Add: 6 + 2 + 6 + 2."], "“Go all the way around.”",
-                  "Tick each side as you add it.", [{"k": "grid", "cols": 6, "rows": 2}])),
+                  "Check off each side as you add it.", [{"k": "grid", "cols": 6, "rows": 2}])),
     _gd(intro="In this box we multiply.", steps=["7 × 9: use 7 × 10 = 70.", "Take away 1 group of 7: 63."], point="9 is 1 less than 10, so 7 × 9 is 7 × 10 take away 7.",
         ell="Frame: “7 × 9 = ___.”", tier2="Give a multiplication chart.", watch="Writing 16 (7 + 9). Response: “7 groups of 9.”",
         tools=[{"k": "multchart", "col": 9, "hit": [7, 9]}, {"k": "array", "rows": 7, "cols": 10, "split": 9, "showTotal": True}],
@@ -292,7 +292,7 @@ set_best(L, {
         [{"k": "jug", "value": 1000, "max": 1000, "step": 100, "minor": 2, "unit": "mL"}, {"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": [0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000], "marks": [{"at": 1000, "show": "?", "answer": 1000}], "label": "mL"}],
         [{"k": "scale", "mode": "dial", "value": 750, "max": 1000, "step": 100, "minor": 2, "unit": "g"}, {"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": [0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000], "marks": [{"at": 750, "show": "?", "answer": 750}], "label": "g"}],
         [{"k": "scale", "mode": "dial", "value": 3, "max": 5, "step": 1, "minor": 2, "unit": "kg"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": [0, 1, 2, 3, 4, 5], "marks": [{"at": 3, "show": "?", "answer": 3}], "label": "kg"}],
-        [{"k": "barmodel", "mode": "partwhole", "whole": 900, "parts": [350, "?"], "answer": 550, "unit": "mL"}, {"k": "barbuilder", "story": "A jug has 900 mL of juice. Huda pours out 350 mL. Find how much is left.", "target": {"mode": "partwhole", "whole": 900, "parts": [350, "?"], "answer": 550, "unit": "mL"}}, {"k": "numberline", "from": 0, "to": 900, "step": 50, "labels": "ends", "jumps": [[0, 350, "+350"], [350, 900, "+550"]], "label": "mL"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 900, "parts": [350, "?"], "answer": 550, "unit": "mL"}, {"k": "barbuilder", "story": "A pitcher has 900 mL of juice. Huda pours out 350 mL. Find how much is left.", "target": {"mode": "partwhole", "whole": 900, "parts": [350, "?"], "answer": 550, "unit": "mL"}}, {"k": "numberline", "from": 0, "to": 900, "step": 50, "labels": "ends", "jumps": [[0, 350, "+350"], [350, 900, "+550"]], "label": "mL"}],
         [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 2, "total": "?", "answer": 8, "unit": "kg"}, {"k": "array", "rows": 4, "cols": 2, "showTotal": True}, {"k": "equalgroups", "groups": 4, "each": 2, "total": "?", "answer": 8}],
         [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5, "unit": "L"}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "sharemat", "total": 20, "groups": 4, "mode": "share", "answer": 5}],
     ],

@@ -17,7 +17,7 @@ script, only use for key words not sentences".
 
 Lookups are exact on the whole chip (term, "word (sense)", listed plural, explicit alias in AR_SAME or an A() row,
 or a chip naming 2+ such words). English synonyms (syn/keep/avoid) never lend their term's Arabic: that is how
-"left" once became الباقي in a position lesson, "forwards" a counting word and "first" خطوتان.
+"left" once became الباقي in a position lesson, "forward" a counting word and "first" خطوتان.
 
 Arabic: Modern Standard Arabic school math words as used in Gulf (Qatar) classrooms, single words without the article
 where the word stands alone, no diacritics unless needed. conf="check" marks a word the teacher should confirm is the
@@ -83,9 +83,9 @@ BANK = [
     E("after", "Counting", "PK", "The number just after: 1 more.", ["___ comes after ___."], "بعد", "ba'd", avoid=["in front of"]),
     E("between", "Counting", "K", "In the middle of two numbers.", ["___ is between ___ and ___."], "بين", "bayn", syn=["in between"]),
     E("count on", "Counting", "G1", "Start at a number and say 1 more each time.", ["I start at ___. I count on: ___, ___, ___."], "العدّ التصاعدي", "al-'add at-tasa'udi", "check",
-      syn=["count forwards"], avoid=["count up"]),
+      syn=["count forward"], avoid=["count up"]),
     E("count back", "Counting", "G1", "Start at a number and say 1 less each time.", ["I start at ___. I count back: ___, ___, ___."], "العدّ التنازلي", "al-'add at-tanazuli", "check",
-      syn=["count backwards"], avoid=["count down"]),
+      syn=["count backward"], avoid=["count down"]),
     E("skip count", "Counting", "G1", "Count on by the same number each time.", ["I skip count in ___s: ___, ___, ___."], "العدّ القفزي", "al-'add al-qafzi", "check",
       keep=["count in 2s", "count in 3s", "count in 5s", "count in 10s"], avoid=["jump count"]),
     E("subitize", "Counting", "PK", "See how many without counting.", ["I see ___ without counting."], "إدراك العدد", "idrak al-'adad", "check",
@@ -276,7 +276,7 @@ BANK = [
       pl=[("hundredths", "أجزاء من مئة", "ajza' min mi'a")]),
     E("thousandth", "Decimals and percents", "G5", "One of 1,000 equal parts of 1 whole: 0.001.", ["___ is ___ thousandths."], "جزء من ألف", "juz' min alf", syn=["thousandths"],
       pl=[("thousandths", "أجزاء من ألف", "ajza' min alf")]),
-    E("percent", "Decimals and percents", "G5", "Out of 100 (%).", ["___ % is ___ out of 100."], "نسبة مئوية", "nisba mi'awiyya", avoid=["per cent"]),
+    E("percent", "Decimals and percents", "G5", "Out of 100 (%).", ["___ % is ___ out of 100."], "نسبة مئوية", "nisba mi'awiyya", avoid=["percent"]),
     # ------------------------------------------------------------------ Measurement
     E("length", "Measurement", "K", "How long something is.", ["The length is ___."], "الطول", "at-tul", avoid=["size"]),
     E("height", "Measurement", "K", "How tall something is.", ["The height is ___."], "الارتفاع", "al-irtifa'"),
@@ -410,13 +410,13 @@ BANK = [
       word="right", sense="correct", cue=r"correct|true|not wrong"),
     E("to the left", "Position and direction", "K", "The side of your left hand.", ["Turn to the left."], "إلى اليسار", "ila al-yasar", syn=["left side", "turn left"]),
     E("to the right", "Position and direction", "K", "The side of your right hand.", ["Turn to the right."], "إلى اليمين", "ila al-yamin", syn=["right side", "turn right"]),
-    E("forwards", "Position and direction", "K", "The way you are facing.", ["Move ___ forwards."], "إلى الأمام", "ila al-amam", syn=["forward"]),
-    E("backwards", "Position and direction", "K", "The way your back is facing.", ["Move ___ backwards."], "إلى الخلف", "ila al-khalf", syn=["backward"]),
-    E("move forwards", "Position and direction", "K", "Go the way you are facing.", ["Move ___ forwards."], "تحرّك إلى الأمام", "taharrak ila al-amam", "check"),
-    E("move backwards", "Position and direction", "K", "Go the other way, back.", ["Move ___ backwards."], "تحرّك إلى الخلف", "taharrak ila al-khalf", "check"),
+    E("forward", "Position and direction", "K", "The way you are facing.", ["Move ___ forward."], "إلى الأمام", "ila al-amam", syn=["forward"]),
+    E("backward", "Position and direction", "K", "The way your back is facing.", ["Move ___ backward."], "إلى الخلف", "ila al-khalf", syn=["backward"]),
+    E("move forward", "Position and direction", "K", "Go the way you are facing.", ["Move ___ forward."], "تحرّك إلى الأمام", "taharrak ila al-amam", "check"),
+    E("move backward", "Position and direction", "K", "Go the other way, back.", ["Move ___ backward."], "تحرّك إلى الخلف", "taharrak ila al-khalf", "check"),
     E("up", "Position and direction", "K", "Towards the top.", ["Move ___ up."], "إلى الأعلى", "ila al-a'la", "check"),
     E("down", "Position and direction", "K", "Towards the bottom.", ["Move ___ down."], "إلى الأسفل", "ila al-asfal", "check"),
-    E("front", "Position and direction", "K", "The part that faces forwards.", ["The ___ is at the front."], "الأمام", "al-amam", "check"),
+    E("front", "Position and direction", "K", "The part that faces forward.", ["The ___ is at the front."], "الأمام", "al-amam", "check"),
     E("top", "Position and direction", "K", "The highest part.", ["The ___ is at the top."], "الأعلى", "al-a'la", "check"),
     E("bottom", "Position and direction", "K", "The lowest part.", ["The ___ is at the bottom."], "الأسفل", "al-asfal", "check"),
     E("position", "Position and direction", "K", "Where something is.", ["The position of the ___ is ___."], "الموقع", "al-mawqi'", "check"),
@@ -432,7 +432,7 @@ BANK = [
     E("half (turn)", "Position and direction", "K", "A half turn.", ["Make a half turn."], "نصف دورة", "nisf dawra",
       word="half", sense="turn", cue=r"turn"),
     E("clockwise", "Position and direction", "G2", "The way clock hands move.", ["Turn ___ clockwise."], "في اتجاه عقارب الساعة", "fi ittijah 'aqarib as-sa'a"),
-    E("counterclockwise", "Position and direction", "G2", "The other way to clock hands.", ["Turn ___ counterclockwise."], "عكس اتجاه عقارب الساعة", "'aks ittijah 'aqarib as-sa'a", avoid=["anticlockwise"]),
+    E("counterclockwise", "Position and direction", "G2", "The other way to clock hands.", ["Turn ___ counterclockwise."], "عكس اتجاه عقارب الساعة", "'aks ittijah 'aqarib as-sa'a", avoid=["counterclockwise"]),
     E("coordinates", "Position and direction", "G5", "A pair of numbers (x, y) for a point.", ["The coordinates are (___, ___)."], "الإحداثيات", "al-ihdathiyyat"),
     E("ordered pair", "Position and direction", "G5", "(x, y): x first, then y.", ["The ordered pair is (___, ___)."], "زوج مرتب", "zawj murattab"),
     E("axis", "Position and direction", "G5", "A number line on the grid: x across, y up.", ["The ___-axis goes ___."], "محور", "mihwar", syn=["axes", "x-axis", "y-axis"],
@@ -716,7 +716,7 @@ for _e in BANK:
 AR_SAME = {
     "same amount": "same (number)", "same number": "same (number)",
     "ten fewer": "10 less", "10 fewer": "10 less", "comes next": "next", "one hundred ___": "one hundred",
-    "in between": "between", "count forwards": "count on", "count backwards": "count back",
+    "in between": "between", "count forward": "count on", "count backward": "count back",
     "count in 2s": "skip count", "count in 3s": "skip count", "count in 5s": "skip count", "count in 10s": "skip count",
     "subitise": "subitize", "biggest": "greatest", "largest": "greatest", "tick": "mark", "tick mark": "mark", "gap": "interval",
     "midpoint": "halfway", "the middle": "halfway", "represents": "represent", "stands for": "represent",
@@ -740,7 +740,7 @@ AR_SAME = {
     "3d shape": "3D shape", "solid shape": "3D shape", "3-d shape": "3D shape",
     "straight side": "side", "cuboid": "rectangular prism", "acute": "acute angle", "obtuse": "obtuse angle",
     "tally": "tally chart", "on top of": "above", "under": "below", "turn left": "to the left", "turn right": "to the right",
-    "forward": "forwards", "backward": "backwards", "anticlockwise": "counterclockwise", "counter-clockwise": "counterclockwise",
+    "forward": "forward", "backward": "backward", "counterclockwise": "counterclockwise", "counter-clockwise": "counterclockwise",
     "anti-clockwise": "counterclockwise", "three quarter turn": "three-quarter turn", "whole turn": "full turn",
     "brackets": "parentheses", "0": "zero", "closer": "closer to", "start, end": "start and end", "units digit": "ones digit",
     "one-tenth the size": "one tenth", "tall": "long", "taller": "longer", "longest": "tallest",
@@ -751,7 +751,7 @@ AR_SAME = {
     "meter (m)": "meter", "centimeter (cm)": "centimeter", "millimeter (mm)": "millimeter", "kilometer (km)": "kilometer",
     "gram (g)": "gram", "kilogram (kg)": "kilogram", "liter (l)": "liter", "milliliter (ml)": "milliliter",
     "pictogram": "picture graph", "pictograms": "picture graph", "bar chart": "bar graph", "dot plot": "line plot",
-    "hundred chart": "hundred square", "100 chart": "hundred square", "anticlockwise turn": "counterclockwise",
+    "hundred chart": "hundred square", "100 chart": "hundred square", "counterclockwise turn": "counterclockwise",
     "rectilinear": "rectilinear shape", "mirror line": "line of symmetry", "substitution": "substitute", "scale drawing": "scale (drawing)", "cube numbers": "cube number", "negative numbers": "negative number",
     "to the power of 3": "cubed", "rest": "left (remaining)",
     "1st": "first (position)", "2nd": "second (position)", "3rd": "third (position)", "4th": "fourth (position)",
@@ -760,7 +760,7 @@ AR_SAME = {
 }
 
 # PK4 and K say a simpler word for some terms (README "Fixed math words"); entry(term)["early"] gives it.
-EARLY = {"count on": "count forwards", "count back": "count backwards", "subtract": "take away", "vertex": "corner",
+EARLY = {"count on": "count forward", "count back": "count backward", "subtract": "take away", "vertex": "corner",
          "1 more": "1 more", "equal to": "the same as", "greater than": "more than"}
 for _e in BANK:
     _e["early"] = EARLY.get(_e["term"])
@@ -1039,7 +1039,7 @@ RULES = """## Rules for teacher notes and slides
 2. Steps are short imperative sentences, one action each, about 12 words or fewer: "Count the groups." Not "Now we are going to count the groups."
 3. Teach a term with its kid definition, word for word, the same in every grade. Show it with a picture or gesture.
 4. Students speak in the sentence frames. Rehearse: choral, partner, on your own.
-5. PK4 and K say the simpler word in the Early column (count forwards, take away, corner); the bank term starts in Grade 1.
+5. PK4 and K say the simpler word in the Early column (count forward, take away, corner); the bank term starts in Grade 1.
 6. Grade 3 may say "the top number" and "the bottom number" beside numerator and denominator; from Grade 4 use numerator and denominator.
 7. Arabic: show the Arabic word and its English-letter form for key terms only (the vocab chips), never for sentences or frames.
 8. Never use a word in a term's "Do not use" column. No em dashes. US spelling. Qatari money only: dirhams and riyals (dh coins, QR notes); no $, ¢, cents, dollars or coin names.

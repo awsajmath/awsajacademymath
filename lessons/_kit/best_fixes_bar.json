@@ -30,7 +30,7 @@
  ],
  "g2-equivalent-capacities-and-volumes-litres-and-millilitres": [
   {
-   "has": "The jug has 350 mL; 350 + 650 = 1,000, so 650 mL",
+   "has": "The pitcher has 350 mL; 350 + 650 = 1,000, so 650 mL",
    "old": {
     "k": "barmodel",
     "mode": "partwhole",
@@ -56,7 +56,7 @@
    "why": "the set-up did not fit this problem"
   },
   {
-   "has": "The jug has 450 mL; 450 + 550 =",
+   "has": "The pitcher has 450 mL; 450 + 550 =",
    "old": {
     "k": "barmodel",
     "mode": "partwhole",
@@ -247,7 +247,7 @@
  ],
  "g2-reasoning-with-fractions-of-an-amount": [
   {
-   "has": "Partition to halve: 100 ÷ 2 = 50, 70 ÷ 2 = 35, so 85",
+   "has": "Break apart to halve: 100 ÷ 2 = 50, 70 ÷ 2 = 35, so 85",
    "old": {
     "k": "barmodel",
     "mode": "partwhole",
@@ -3478,7 +3478,7 @@
     "groups": 16,
     "each": 12,
     "total": "?",
-    "unit": "sweets",
+    "unit": "candies",
     "answer": 192,
     "label": "Step 1: 16 bags"
    },
@@ -3628,7 +3628,7 @@
  ],
  "g5-vertically-opposite-angles": [
   {
-   "has": "Vertically opposite angles are equal, so each a is 140 ÷ 2 = 70°. b =",
+   "has": "Vertical angles are equal, so each a is 140 ÷ 2 = 70°. b =",
    "old": {
     "k": "barmodel",
     "mode": "partwhole",

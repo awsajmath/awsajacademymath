@@ -17,7 +17,7 @@
   {"n": 15, "say": "Add the two parts to find the total.", "ask": "What is QR 2 and 50 dh + QR 3 and 40 dh?", "look_for": {"right": "QR 5 and 90 dh", "mistake": "Writes QR 90 and 5 dh: mixes up riyals and dirhams."}},
   {"n": 16, "say": "Add the prices of 2 things and compare with QR 6.", "ask": "Which 2 things can Eman buy?", "look_for": {"right": "Any 2 except the ball and the cap (QR 6 and 30 dh is too much).", "mistake": "Circles the ball and the cap: QR 6 and 30 dh is too much."}},
   {"n": 17, "say": "Let's check your You Do answers.", "ask": "How much money is in problem 1?", "look_for": {"right": "1: QR 2 and 66 dh · 2: QR 5 and 90 dh · 3: Any 2 except the ball and the cap (QR 6 and 30 dh is too much).", "mistake": "Writing QR 7: counting the coins."}},
-  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is the total?", "look_for": {"right": "QR 6 and 55 dh", "mistake": "Writes QR 61: adds 4 + 2 + 25 + 30 as one number."}},
+  {"n": 18, "say": "Work alone, then check how you feel.", "ask": "What is the total?", "look_for": {"right": "QR 6 and 55 dh", "mistake": "Writes QR 61: adds 4 + 2 + 25 + 30 as one number."}},
   {"n": 19, "say": "Add the riyals, then add the dirhams.", "ask": "What is the total cost?", "look_for": {"right": "QR 5 and 60 dh", "mistake": "Writes QR 65: adds 3 + 2 + 20 + 40 as one number."}},
   {"n": 20, "say": "Add the riyals, then add the dirhams.", "ask": "What is the total?", "look_for": {"right": "QR 8 and 55 dh", "mistake": "Writing 45 dh: forgetting the 10 dh."}},
   {"n": 21, "say": "50 dh and 50 dh make one more riyal.", "ask": "What is the total?", "look_for": {"right": "QR 3", "mistake": "Circling QR 2: forgetting the exchange."}},

@@ -195,7 +195,7 @@
       ctx.minFs = 15; size(ctx, W, H);
     },
     parts: '[data-line], [data-mark], [data-tick]',
-    partLabel: (ctx, el) => el.dataset.mark != null ? 'Mark ' + LET(+el.dataset.mark) : el.dataset.tick != null ? 'A tick' : 'The ' + word(ctx.s.dens[+el.dataset.line]) + ' line',
+    partLabel: (ctx, el) => el.dataset.mark != null ? 'Mark ' + LET(+el.dataset.mark) : el.dataset.tick != null ? 'A tick mark' : 'The ' + word(ctx.s.dens[+el.dataset.line]) + ' line',
     part(ctx, el) { const g = el.closest && el.closest('.wyt [data-line], .wyt [data-mark]'); return !g ? null : g.dataset.mark != null ? 'm' + g.dataset.mark : 'l' + g.dataset.line; },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol(ctx, id, c) { if (!/^[lm]\d$/.test(id)) return; if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
@@ -224,7 +224,7 @@
         if (qi >= 0) return ctx.act(() => { s.rev['m' + qi] = true; });
         return ctx.act(() => {
           s.guide = s.guide != null && Math.abs(s.guide - v) < 1e-9 ? null : v; ctx.sel = { tick: id };
-          if (s.guide != null) { const o = this.others(s, v, li); ctx.toast(o.length ? `${k % d ? ftxt(k, d) : k / d} is the same as ${o.join(' and ')}` : 'No other line has a tick here'); }
+          if (s.guide != null) { const o = this.others(s, v, li); ctx.toast(o.length ? `${k % d ? ftxt(k, d) : k / d} is the same as ${o.join(' and ')}` : 'No other line has a tick mark here'); }
         });
       }
       if (ln) { const li = +ln.dataset.line; ctx.sel = this.pickL(ctx) === li ? null : { line: li }; ctx.draw(); }
@@ -239,16 +239,16 @@
     tickC(ctx, li, k) { const s = ctx.s; return P2S(ctx, px(s, k / s.dens[li]), this.lineY(s, li) - 8); },
     markC(ctx, i) { const s = ctx.s, m = s.marks[i]; return P2S(ctx, px(s, val(s, m)), this.lineY(s, m.li) - 38); },
     help: [
-      { demo: 'tap', say: 'Tap a tick to line up the others there.', show: ctx => ({ tap: true, pts: [def.tickC(ctx, 0, 1)] }) },
-      { demo: 'drag', say: 'Drag a mark along its line. It stops on the ticks.', show: ctx => ctx.s.marks.length ? { pts: [def.markC(ctx, 0), P2S(ctx, px(ctx.s, Math.min(ctx.s.to, val(ctx.s, ctx.s.marks[0]) + 0.3)), def.lineY(ctx.s, ctx.s.marks[0].li) - 38)] } : { pts: [def.tickC(ctx, 0, 0), def.tickC(ctx, 0, 1)] } },
+      { demo: 'tap', say: 'Tap a tick mark to line up the others there.', show: ctx => ({ tap: true, pts: [def.tickC(ctx, 0, 1)] }) },
+      { demo: 'drag', say: 'Drag a mark along its line. It stops on the tick marks.', show: ctx => ctx.s.marks.length ? { pts: [def.markC(ctx, 0), P2S(ctx, px(ctx.s, Math.min(ctx.s.to, val(ctx.s, ctx.s.marks[0]) + 0.3)), def.lineY(ctx.s, ctx.s.marks[0].li) - 38)] } : { pts: [def.tickC(ctx, 0, 0), def.tickC(ctx, 0, 1)] } },
       { demo: 'step', say: 'Use Marks − and + to add or take away a mark.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="marks"][data-cd="1"]')] }) },
       { demo: 'tap', say: 'Tap a line, then Hide its labels. Tap a ? to see it.', show: ctx => ({ tap: true, pts: [P2S(ctx, X0 + LOf(ctx.s) * 0.3, def.lineY(ctx.s, ctx.s.dens.length - 1) - 11)] }) },
       { demo: 'tap', say: 'The gear has other lines, Wholes and Labels.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-t="gear"]')] }) },
     ],
-    tips: ['Ask "Which fractions land on the same spot?" Tap a tick to line up the others and find equal fractions.',
-      'Hide a line\'s labels (tap the line, then Hide its labels) and ask students to name the ticks.',
+    tips: ['Ask "Which fractions land on the same spot?" Tap a tick mark to line up the others and find equal fractions.',
+      'Hide a line\'s labels (tap the line, then Hide its labels) and ask students to name the tick marks.',
       'Compare 2 marks: the one further right is greater.'],
-    coach: [{ at: ctx => { const p = def.tickC(ctx, 0, 1); return p && { left: p[0] - 28, top: p[1] - 28, right: p[0] + 28, bottom: p[1] + 28, width: 56, height: 56 }; }, say: 'Tap a tick to line up the others.', side: 'below' }, HELPBTN],
+    coach: [{ at: ctx => { const p = def.tickC(ctx, 0, 1); return p && { left: p[0] - 28, top: p[1] - 28, right: p[0] + 28, bottom: p[1] + 28, width: 56, height: 56 }; }, say: 'Tap a tick mark to line up the others.', side: 'below' }, HELPBTN],
   };
   TK.define(def);
 })();

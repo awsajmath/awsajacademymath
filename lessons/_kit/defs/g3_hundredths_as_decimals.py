@@ -73,7 +73,7 @@ L = dict(
         dict(prompt="Circle the decimal the counters show.", svg=dcounters(0, 1, 4, r=24),
              work=choices(["0.41", "0.14", "0.5"]), a="0.14",
              notes="ASK: 'How many tenths?' (1.) 'How many hundredths?' (4.) '1 tenth and 4 hundredths: 0.14.' Why not 0.41? 0.41 is 4 tenths and 1 hundredth."),
-        dict(prompt="Partition 0.48 into tenths and hundredths.", svg=g(48),
+        dict(prompt="Break apart 0.48 into tenths and hundredths.", svg=g(48),
              work=frame(f'0.4 and {BOX} hundredths'), a="8 hundredths (0.48 is 4 tenths and 8 hundredths)",
              notes="ASK: 'How many full columns?' (4 tenths: 0.4.) 'How many more squares?' (8 hundredths: 0.08.) Stem: '48 hundredths is 4 tenths and 8 hundredths.'"),
     ],
@@ -92,7 +92,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Write 82 hundredths as a decimal.", work=frame(f'82 hundredths = {BOX}'), a="0.82"),
-        dict(wide=True, prompt="Partition 0.36 into tenths and hundredths.", work=frame(f'0.36 = {BOX} + 0.06'), a="0.3"),
+        dict(wide=True, prompt="Break apart 0.36 into tenths and hundredths.", work=frame(f'0.36 = {BOX} + 0.06'), a="0.3"),
     ],
 )
 
@@ -117,8 +117,8 @@ L["guide"] = {
 <h4>If stuck</h4><p>Single amounts first (0.03, 0.3), then the exchange, then two-digit hundredths.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Hundred squares and 0.1 / 0.01 counters on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: 1 hundredth = 0.01, ___ hundredths = 0.___. Leave the ★★★ problems until single hundredths are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>82/100 = 0.82. Shows: writes hundredths as decimals.</li><li>0.36 = 0.3 + 0.06. Shows: partitions a decimal.</li></ul>
-<h4>Show call</h4><p>Show 2 tenths counters and 7 hundredths counters. “What number is this? Partition it two ways.” (0.27 = 0.2 + 0.07 = 0.1 + 0.17.)</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>82/100 = 0.82. Shows: writes hundredths as decimals.</li><li>0.36 = 0.3 + 0.06. Shows: breaks apart a decimal.</li></ul>
+<h4>Show call</h4><p>Show 2 tenths counters and 7 hundredths counters. “What number is this? Break it apart two ways.” (0.27 = 0.2 + 0.07 = 0.1 + 0.17.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ hundredths = ___/100 = 0.___” “___ tenths and ___ hundredths is 0.___”</p><h4>Support</h4><p>Hundred squares and 0.1 / 0.01 counters.</p>""",
 }
@@ -191,7 +191,7 @@ for p, gg in zip(L["wedo"], [
         point="The tenths digit comes first after the point.", say="“How many tenths? How many hundredths?”", student="“1 tenth and 4 hundredths is 0.14.”",
         ell="Forced choice: “0.41 or 0.14?”", tier2="Sort the counters into tenths and hundredths first.",
         watch="Circling 0.41. Response: “0.41 is 4 tenths. Count the blue counters.”"),
-    _gd(intro="In this problem we partition 0.48.",
+    _gd(intro="In this problem we break apart 0.48.",
         steps=["Count full columns: 4 tenths, 0.4.", "Count the extra squares: 8 hundredths.", "Write 8 in the box."],
         tools=[DG(48), PVC("0.48")],
         point="A decimal is its tenths plus its hundredths.", say="“48 hundredths is 4 tenths and…?”", student="“0.48 is 4 tenths and 8 hundredths.”",
@@ -248,11 +248,11 @@ for p, gg in zip(L["exit"], [
         tools=[PVC("0.82"), DG(82)], point="Write hundredths as a decimal.", ell="Read the prompt aloud once.",
         tier2="Hundred square allowed; no adult prompting.", watch="Writing 8.2 or 0.082. Note who.",
         reveals="Writes hundredths as decimals."),
-    _gd(intro="In this problem we partition 0.36.",
+    _gd(intro="In this problem we break apart 0.36.",
         steps=["3 tenths: 0.3.", "6 hundredths: 0.06.", "Write 0.3 in the box."],
-        tools=[PVC("0.36"), DG(36)], point="Partition into tenths and hundredths.", ell="Read the prompt aloud once.",
+        tools=[PVC("0.36"), DG(36)], point="Break apart into tenths and hundredths.", ell="Read the prompt aloud once.",
         tier2="Hundred square allowed; no adult prompting.", watch="Writing 3 or 0.03. Note who.",
-        reveals="Partitions a decimal."),
+        reveals="Breaks apart a decimal."),
 ]): p["guide"] = gg
 
 # ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)

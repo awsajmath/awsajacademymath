@@ -219,7 +219,7 @@ for p, g in zip(L["youdo"], [
         tier2="Put real counters on the hoops, then count.", watch="Writing 6 as the whole. Response: “Count all of them. That is the whole.”"),
     _gd(point="Parts with pictures: dogs and cats.", steps=["Count the dogs.", "Count the cats.", "Count all the animals.", "Write the stem."],
         tell="“The dogs are a part. The cats are a part. All the animals are the whole.”", ell="Point and name: dog, cat, animals. Students repeat.",
-        tier2="Tick each animal as you count it.", watch="Miscounting a group. Response: “Touch each one and count.”"),
+        tier2="Check off each animal as you count it.", watch="Miscounting a group. Response: “Touch each one and count.”"),
     _gd(point="Parts by place: on the log and in the pond.", steps=["Count the frogs on the log.", "Count the frogs in the pond.", "Count all the frogs.", "Write the stem."],
         tell="“Count each band. Then count all the frogs.”", ell="Teach “log” and “pond” with the picture. Frame: “___ frogs are on the log.”",
         tier2="Cover one band with a card while counting the other.", watch="Writing 6 for the whole. Response: “The whole is every frog, in both places.”"),
@@ -308,7 +308,7 @@ def PV(a, b):
 
 add_support(L, {
     "prereq": [
-        S(["Put 7 counters in a line.", "Slide each one across as you count: 1 to 7."], ["Draw 7 dots.", "Tick each dot as you count."], "“The last number tells how many: 7.”", [CT(7)]),
+        S(["Put 7 counters in a line.", "Slide each one across as you count: 1 to 7."], ["Draw 7 dots.", "Check off each dot as you count."], "“The last number tells how many: 7.”", [CT(7)]),
         S(["Put 4 red and 2 yellow counters out.", "Move only the red ones to one side. Count: 4."], ["Draw the counters.", "Ring only the red ones. Count them: 4."], "“Only the red ones: 4.”", [CT(6)]),
         S(["Build a tower of 5 cubes.", "Break off 2. Count the rest: 3."], ["Draw 5 dots.", "Ring 2 dots. Count the others: 3."], "“5 is made of 2 and 3.”", [PWT(5, 2, "?")]),
     ],
@@ -341,7 +341,7 @@ add_support(L, {
 L["warm4_guides"] = [
     WG("In this box we count counters.", ["Touch each counter.", "Say one number for each.", "Write 8."], "The last number we say is how many. A full row is 5, then 6, 7, 8.",
        "Frame: “There are 8 counters.”", "Put real counters on a ten frame.", "Counting the empty boxes. Response: “Count only the counters.”", [{"k": "tenframe", "count": 8}],
-       S(["Put 8 counters on a ten frame.", "Say 5 for the full row, then 6, 7, 8."], ["Draw 8 dots on a ten frame.", "Tick each one."], "“5 and 3 more is 8.”", [{"k": "tenframe", "count": 8}])),
+       S(["Put 8 counters on a ten frame.", "Say 5 for the full row, then 6, 7, 8."], ["Draw 8 dots on a ten frame.", "Check off each one."], "“5 and 3 more is 8.”", [{"k": "tenframe", "count": 8}])),
     WG("In this box we find the triangle.", ["Look at the 3 shapes.", "Count the sides.", "Circle the shape with 3 sides."], "A triangle has 3 straight sides and 3 corners.",
        "Frame: “This is a triangle.”", "Trace each shape with a finger.", "Circling the square. Response: “Count the sides: 3 or 4?”",
        [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "hideNames": True}],

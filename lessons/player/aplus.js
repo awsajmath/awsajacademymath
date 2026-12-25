@@ -56,7 +56,7 @@
   const ic = n => `<svg class="ap-ic" data-lu="${ICP[n] || 'toolbox'}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${window.AwsajIcons ? window.AwsajIcons.inner(ICP[n] || 'toolbox') : ''}</svg>`;
   // a tool's line icon (the catalogue has emoji; the bar keeps to the one icon set): by its key and name
   const toolIc = (k, nm) => { const t = (k + ' ' + (nm || '')).toLowerCase();
-    return /times|mult/.test(t) ? 'grid' : /flat|rod|bundle|base.?ten|hundreds, tens/.test(t) ? 'base' : /frac|bar model|strip|wall/.test(t) ? 'bars' : /clock|time/.test(t) ? 'clock' : /coin|money|cash|riyal|dollar/.test(t) ? 'coin' : /ruler|measur|scale|jug|thermo/.test(t) ? 'ruler'
+    return /times|mult/.test(t) ? 'grid' : /flat|rod|bundle|base.?ten|hundreds, tens/.test(t) ? 'base' : /frac|bar model|strip|wall/.test(t) ? 'bars' : /clock|time/.test(t) ? 'clock' : /coin|money|cash|riyal|dollar/.test(t) ? 'coin' : /ruler|measur|scale|(?:jug|pitcher)|thermo/.test(t) ? 'ruler'
       : /line|jump|rounding/.test(t) ? 'line' : /shape|geo|angle|3d|cube|solid|tangram|pattern/.test(t) ? 'shape' : /count|bead|rack|dot|dice|domino|tally/.test(t) ? 'dots'
       : /grid|square|array|frame|place|base|dien|block|chart|table|area/.test(t) ? 'grid' : 'tools'; };
   A.ic = ic;

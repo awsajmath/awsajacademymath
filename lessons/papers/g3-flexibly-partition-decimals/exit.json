@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Flexibly partition decimals",
+  "subtitle": "Break apart decimals in different ways",
   "grade": "G3",
   "minutes": 4,
   "teacher": {
@@ -21,13 +21,13 @@
   {
    "id": "G3_Flexibly_partition_decimals-exit-1",
    "n": 1,
-   "prompt": "Partition 0.62 in 2 different ways.",
+   "prompt": "Break apart 0.62 in 2 different ways.",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Partition 0.62 in 2 different ways.\" Point to the picture.",
+   "read_aloud": "Say: \"Break apart 0.62 in 2 different ways.\" Point to the picture.",
    "ccss": "4.NF.C.6, 5.NBT.A.3.A",
    "source_lesson": {
-    "title": "Flexibly partition decimals",
+    "title": "Break apart decimals in different ways",
     "url": "lessons/g3-flexibly-partition-decimals/",
     "problem": "Exit 1"
    },
@@ -35,7 +35,7 @@
    "answer_full": "For example 0.6 + 0.02 and 0.5 + 0.12",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 384 134\" width=\"384\" height=\"134\"><text x=\"76.6\" y=\"47.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >0.62 =</text><rect x=\"151.2\" y=\"6.0\" width=\"88.0\" height=\"54.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"260.8\" y=\"47.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >+</text><rect x=\"282.4\" y=\"6.0\" width=\"88.0\" height=\"54.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"76.6\" y=\"115.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >0.62 =</text><rect x=\"151.2\" y=\"74.0\" width=\"88.0\" height=\"54.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"260.8\" y=\"115.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >+</text><rect x=\"282.4\" y=\"74.0\" width=\"88.0\" height=\"54.0\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/></svg>",
    "teacher": {
-    "introduce": "Partition 0.62 in 2 ways.",
+    "introduce": "Break apart 0.62 in 2 ways.",
     "ell": "Read aloud. Frame: “0.62 = ___ + ___.”",
     "tier2": "Allow counters."
    },
@@ -50,7 +50,7 @@
    "read_aloud": "Say: \"Find the missing number.\" Point to the picture.",
    "ccss": "4.NF.C.6, 5.NBT.A.3.A",
    "source_lesson": {
-    "title": "Flexibly partition decimals",
+    "title": "Break apart decimals in different ways",
     "url": "lessons/g3-flexibly-partition-decimals/",
     "problem": "Exit 2"
    },

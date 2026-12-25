@@ -9,7 +9,7 @@ function readLine(svg, H) {
   const ax = +/<line x1="([\d.]+)" y1="8"/.exec(svg)[1];
   const l0 = labels[0], l1 = labels[labels.length - 1];
   const val = Math.round(l0.v + (ax - l0.x) * (l1.v - l0.v) / (l1.x - l0.x));
-  H.ok(ticks.some((x) => Math.abs(x - ax) < 0.01), 'tiny_numberline: the arrow points at a tick');
+  H.ok(ticks.some((x) => Math.abs(x - ax) < 0.01), 'tiny_numberline: the arrow points at a tick mark');
   const intervals = ticks.length - 1, step = (l1.v - l0.v) / intervals;
   return { val, labels, step, intervals, l0, l1 };
 }
@@ -75,7 +75,7 @@ const solve = {
     const f = /^([\d,]+) = (.+)$/.exec(p.frame), n = H.num(f[1]), terms = f[2].split(' + ');
     const t = shownWrong(p, /^Tiny says ([\d,]+) = (.+)\.$/, H, 'tiny_partition');
     if (t) {
-      H.ok(H.num(t[1]) === n, 'tiny_partition: Tiny partitions the same number');
+      H.ok(H.num(t[1]) === n, 'tiny_partition: Tiny breaks apart the same number');
       H.ok(t[2].split(' + ').reduce((s, x) => s + H.num(x), 0) !== n, 'tiny_partition: Tiny is really wrong');
     }
     if (p.picture) H.ok(H.readBlocks(p.picture) === n, 'tiny_partition: picture shows the number');

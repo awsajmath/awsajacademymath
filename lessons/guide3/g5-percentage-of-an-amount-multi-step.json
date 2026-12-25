@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "If 10% of 500 is 50, what is 20%?",
    "look_for": {
     "right": "5: 310 · 6: 62 · 7: 100",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 99% of 6,000?",
    "look_for": {
     "right": "1: 180; 240 · 2: 60; 5,940",

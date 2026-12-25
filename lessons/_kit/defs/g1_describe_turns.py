@@ -1,7 +1,7 @@
 """Grade 1 · Describe turns.
 Sources: WRM Y2 Summer Block 4 (Position and direction) Step 3 teaching slides and its Guide D teaching guide
 (Curriculum Hub). A turn has 2 parts: how far it goes around (quarter, half, three-quarter, full) and which way
-(clockwise, counterclockwise: US words, never "anticlockwise"). No degrees, no "right angle", no left / right turns yet.
+(clockwise, counterclockwise: US words, never "counterclockwise"). No degrees, no "right angle", no left / right turns yet.
 Pictures are our own: an arrow, a pencil, a lollipop and a car before and after a turn, turn dials (the part of a
 full turn shaded) and clock faces with the turn direction. Test formats: 4-option multiple choice, true or false with
 "Explain", circle the words. Year build yb41 (24 Nov)."""
@@ -102,7 +102,7 @@ L["guide"] = guide(
     one="A turn is described by how far it goes around (quarter, half, three-quarter, full) and which way (clockwise or counterclockwise): “The ___ has completed a ___ turn ___.”",
     dnm="a turn has 2 parts: the size AND the direction. The clock face fixes which way is clockwise.",
     model="Turn your body or an arrow on the spot; a clock face beside it shows clockwise and the quarters.",
-    avoid="Degrees and “right angle”; “left / right” for a turn (next step); the word “anticlockwise” (we say counterclockwise).",
+    avoid="Degrees and “right angle”; “left / right” for a turn (next step); the word “counterclockwise” (we say counterclockwise).",
     strands=["add within 20 (fluency)", "place value (last term)", "fractions (last month)", "count in 5s (last term)"],
     checks=["Cut in half: the circle.", "Left of / right of.", "3 o'clock on a clock."],
     gate="if students cannot show which way clock hands move, stop: trace the hands on a real clock before naming any direction.",

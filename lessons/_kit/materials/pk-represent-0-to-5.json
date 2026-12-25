@@ -120,7 +120,7 @@
    "type": "real",
    "print_instead": "printed spinner with a pencil and paper clip",
    "used_in": "warm-up or check only",
-   "example": "Show a dice with 5 face up.",
+   "example": "Show a die with 5 face up.",
    "sources": [
     "Warm-up 4"
    ]

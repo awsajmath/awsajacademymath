@@ -301,7 +301,7 @@
   "answer": "The missing part is 150. 5,263 = 5,000 + 100 + 150 + 13."
  },
  "youdo-6": {
-  "goal": "We find: 2 new ways to partition 3,472.",
+  "goal": "We find: 2 new ways to break apart 3,472.",
   "steps": [
    "Start: 3,472 = 3,000 + 400 + 70 + 2.",
    "Way 1: join 70 and 2 to make 72.",

@@ -3,7 +3,7 @@ Sources: WRM Y6 Autumn Block 2 (Addition, subtraction, multiplication and divisi
 worksheet, answers, true or false, TA pre-teach and its Guide D teaching guide (Curriculum Hub). To divide by a
 2-digit number, write it as a factor pair and divide by one factor, then divide that answer by the other
 (390 ÷ 30 = 390 ÷ 10 ÷ 3). Any order works; pick the easier factor first. A factor pair multiplies (2 × 7 = 14);
-a partition adds (10 + 4 = 14) and does not work. Pictures are our own: division chains with ÷ tags, a factor-pair
+a way to break apart adds (10 + 4 = 14) and does not work. Pictures are our own: division chains with ÷ tags, a factor-pair
 web and an array of counters. Test formats: multiple choice, "circle all that apply", True / False with "Explain",
 "Who is correct?", a multi-step QR money problem with a working grid, option A calculation cells. Year build yb74."""
 import svg
@@ -164,7 +164,7 @@ L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 2 · Step 10 · Division 
 L["guide_url"] = "https://drive.google.com/file/d/1kxubCdrXCXsw2U9mpg-nJxQAVCNq3SLf/view"
 L["guide"] = guide(
     one="Dividing by a number is the same as dividing by one of its factors and then dividing the answer by the other: “30 = 10 × 3, so to divide by 30 I divide by 10, then by 3.”",
-    dnm="use a factor PAIR (2 × 7 = 14), never a partition (10 + 4 = 14). Divide the ANSWER of step 1, do not add 2 answers.",
+    dnm="use a factor PAIR (2 × 7 = 14), never a way to break apart (10 + 4 = 14). Divide the ANSWER of step 1, do not add 2 answers.",
     model="An array of counters to find the factor pairs, then a division chain: the number, ÷ the first factor, the answer, ÷ the second factor.",
     avoid="Long division here; 1 and the number as the pair (it does not help); adding the 2 answers.",
     strands=["multiplication facts (fluency)", "perimeter (last week)", "symmetry (last month)", "rounding (last term)"],
@@ -177,8 +177,8 @@ L["guide"] = guide(
     routine="Find a factor pair of the divisor, choose the easier factor, divide, divide the answer by the other factor, check by multiplying.",
     route=["÷ 4 is halve, then halve again: 840 ÷ 2 ÷ 2.", "List the factor pairs of the divisor; cross out 1 and the number.",
            "Write the chain: ÷ 1 factor, then ÷ the other.", "Show 2 orders give the same answer.", "Choose the easier factor first.",
-           "Compare a factor pair (2 × 7) with a partition (10 + 4)."],
-    ido_watch=["<b>Partitions the divisor (14 = 10 + 4):</b> “Is 10 × 4 = 14? Use a factor pair: 2 × 7.”",
+           "Compare a factor pair (2 × 7) with a way to break apart (10 + 4)."],
+    ido_watch=["<b>Breaks apart the divisor (14 = 10 + 4):</b> “Is 10 × 4 = 14? Use a factor pair: 2 × 7.”",
                "<b>Adds the 2 answers:</b> “Divide the answer again. It is one chain.”"],
     talk="Partner A names a factor pair of the divisor. Partner B says which factor to divide by first and why.",
     wedo_watch=["<b>Agrees with Joud:</b> “Multiply 10 × 4. Is it 14?”", "<b>Circles 5,440 ÷ 16 ÷ 16:</b> “16 × 16 is 256, not 32.”"],
@@ -251,13 +251,13 @@ attach(L, {
           "Stopping after step 1. Response: “Now find 3 laptops.”", tell="“2 questions: answer both.”", tools=[COL(3600, 9)], reveals="Plans a multi-step problem."),
         N("In this problem we decide who is correct.", "Dana: 4 × 4 = 16, a factor pair. Mo: 10 × 6 = 60, not 16. 2,560 ÷ 4 = 640, 640 ÷ 4 = 160.",
           ["Multiply each person's divisors.", "Circle Dana.", "Work out 160."], "Frame: “___ is correct because ___ × ___ = 16.”", "Multiplication chart.",
-          "Circling Mo. Response: “Does 10 × 6 make 16?”", tell="“Multiply the 2 divisors. Do they make 16?”", reveals="Factor pair versus partition."),
+          "Circling Mo. Response: “Does 10 × 6 make 16?”", tell="“Multiply the 2 divisors. Do they make 16?”", reveals="Factor pair versus break apart."),
     ],
     "exit": [
         N("In this problem we use factors.", "24 = 4 × 6: 864 ÷ 4 = 216, 216 ÷ 6 = 36.", ["Pick a factor pair.", "Divide twice."], "Read the question aloud.",
           "Read aloud; no prompting.", "Writing 216. Note it.", reveals="Chooses a factor pair and chains the divisions."),
         N("In this problem we check Tamim.", "5 × 10 = 50, not 15. 15 = 3 × 5.", ["Multiply 5 × 10.", "Circle b)."], "Read the choices aloud.", "Read aloud.",
-          "Circling a). Note it.", reveals="Factor pair versus partition."),
+          "Circling a). Note it.", reveals="Factor pair versus break apart."),
     ],
 })
 

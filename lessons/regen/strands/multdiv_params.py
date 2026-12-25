@@ -45,7 +45,7 @@ def wording(t, text):
         if m:
             P["m"] = int(m.group(1))
     elif t == "multdiv_split":
-        m = re.search(r"(?:Split|Partition) (\d+) into (\d+) (?:\+|and) (\d+)|\b(\d+) = (\d+) \+ (\d+)\.", text)
+        m = re.search(r"(?:Split|Break apart) (\d+) into (\d+) (?:\+|and) (\d+)|\b(\d+) = (\d+) \+ (\d+)\.", text)
         if m:
             g = [int(x) for x in m.groups() if x]
             n, x, y = g[0], g[1], g[2]
@@ -1246,7 +1246,7 @@ MS_RX = [
     ("sum", "buy2", r"^A class buys (\d+) [a-z]+ at QR (\d+) each\. Then it buys (\d+) [a-z]+ at QR (\d+) each\."),
     ("divmul", "balls", r"^A school pays QR ([\d,]+) for (\d+) [a-z]+\. It buys (\d+) more [a-z]+ at the same price\."),
     ("divmul", "laptops", r"^A school pays QR ([\d,]+) for (\d+) [a-z]+\. Each [a-z]+ costs the same\. Find the cost of 1 [a-z]+\. Then find the cost of (\d+) [a-z]+\."),
-    ("empty", "car", r"^A car park has (\d+) rows of (\d+) spaces\. ([\d,]+) cars are parked\."),
+    ("empty", "car", r"^A parking lot has (\d+) rows of (\d+) spaces\. ([\d,]+) cars are parked\."),
     ("compare", "packets", r"^[A-Z][a-z]+ has (\d+) [a-z]+ of (\d+) [a-z]+\. [A-Z][a-z]+ has (\d+) [a-z]+ of (\d+) [a-z]+\. Who has more\?"),
     ("compare", "combos", r"^[A-Z][a-z]+: (\d+) [a-z]+, (\d+) [a-z]+\. [A-Z][a-z]+: (\d+) [a-z]+, (\d+) [a-z]+\. Who has more combinations\?"),
     ("enough", "pencils", r"^Pencils come in sets of (\d+)\. There are (\d+) children\. The teacher has (\d+) sets\."),
@@ -1495,7 +1495,7 @@ def _mental(text):
     m = re.search(r"Work out (\d+) − (\d+) in your head\.", text)
     if m:
         return {"form": "same", "c": _band(int(m.group(2)), [9, 99])}
-    m = re.search(r"Partition to add\. \| (\d+) \+ (\d+)", text)
+    m = re.search(r"Break apart to add\. \| (\d+) \+ (\d+)", text)
     if m:
         a, b = int(m.group(1)), int(m.group(2))
         return {"form": "part", "c": 2 if max(a, b) >= 100 else 0 if a % 10 + b % 10 < 10 else 1}

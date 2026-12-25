@@ -22,7 +22,7 @@ L = dict(
         dict(low=dict(q=f'What is a shape with 8 sides called?{choices(["hexagon", "octagon", "pentagon"])}', a="octagon", slide="What is a shape with 8 sides called: hexagon, octagon or pentagon?"),
              high=dict(q=f'Which shape has 4 equal sides but no right angles?{choices(["square", "rhombus", "rectangle"])}', a="rhombus", slide="Which shape has 4 equal sides but no right angles: square, rhombus or rectangle?")),
         dict(low=dict(q=f'School starts at 7:30 and ends at 2:30. How many hours?<p class="big">{BOX} hours</p>', a="7", slide="School starts at 7:30 and ends at 2:30. How many hours?"),
-             high=dict(q=f'A film starts at 4:50 and ends at 6:25. How long is it?<p class="frame">{SBOX} hour {SBOX} minutes</p>', a="1 hour 35 minutes", slide="A film starts at 4:50 and ends at 6:25. How long is it?")),
+             high=dict(q=f'A movie starts at 4:50 and ends at 6:25. How long is it?<p class="frame">{SBOX} hour {SBOX} minutes</p>', a="1 hour 35 minutes", slide="A movie starts at 4:50 and ends at 6:25. How long is it?")),
         dict(low=dict(q=f'Rule: add 9.<p class="big">7, 16, 25, {BOX}</p>', a="34", slide="Rule: add 9. 7, 16, 25, ___"),
              high=dict(q=f'What comes next?<p class="big">5, 12, 19, 26, {BOX}</p>', a="33 (add 7)", slide="What comes next? 5, 12, 19, 26, ___")),
     ],

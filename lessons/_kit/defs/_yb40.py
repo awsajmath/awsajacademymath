@@ -1,5 +1,5 @@
 """Shared helpers for year batch yb40 (K W19: count by making groups of tens, understand 17 18 19, understand 20,
-describe position forwards and backwards / left and right / above and below, describe turns, ordinal numbers,
+describe position forward and backward / left and right / above and below, describe turns, ordinal numbers,
 add equal groups; G1 W19: describe movement). Not a lesson (the leading underscore keeps it from auto-loading).
 Re-exports the yb38 / yb23 / yb18 note and sheet helpers and adds big, plain pictures: circled groups of ten, full ten
 frames in a row, turn arrows with the turn drawn as an arc, tracks with shapes, cars and buses that face a way,
@@ -451,7 +451,7 @@ def _lab2(a, b_, s, words=("Start", "End")):
     return W(res) if 'data-write' in b_[:120] else nc(res)
 
 
-# ---------------------------------------------------------------- tracks: left / right, forwards / backwards
+# ---------------------------------------------------------------- tracks: left / right, forward / backward
 def car(cx, by, s=70, face="right", col=RED, kind="car", arrow=False):
     """a side view car (or bus) standing on y = by, facing left or right (headlight and arrow at the front)."""
     w, h = s * (1.5 if kind == "bus" else 1.0), s * 0.62

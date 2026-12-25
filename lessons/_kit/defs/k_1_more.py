@@ -62,7 +62,7 @@ L = dict(
         dict(stars=2, prompt="Use the track. Find 1 more than 0.", svg=TRK([0, 1, 2, 3, 4], ring=(0,)), work=fr("1 more than 0 is {B}."), a="1"),
         dict(stars=3, prompt="Use the track. Write the missing number in the box.", svg=TRK([6, 7, 8, 9, 10]), work=fr("1 more than {B} is 9."), a="8"),
         dict(stars=3, wide=True, prompt="Color the number that is 1 more than 8.", svg=TRK([10, 9, 8, 7, 6, 5, 4, 3, 2, 1], cell=62),
-             a="Color 9 (the track goes backwards)."),
+             a="Color 9 (the track goes backward)."),
     ],
     exit=[
         dict(wide=True, prompt="Draw 1 more counter. Write the number.", svg=TEN(6, cell=50, write=True), work=fr("1 more than 6 is {B}."), a="7"),
@@ -91,8 +91,8 @@ L["guide"] = guide(
     wedo_watch=["<b>Says Luay is right:</b> “Is 4 more or less than 5? 1 more goes up.”", "<b>Missing number: writes 6:</b> “1 more than WHAT is 5?”"],
     stuck="Use real cubes. Build the number, add 1 cube, count on from the number.",
     indep="Check every child's first ★ problem within 2 minutes. Ten frames, counters and a 0 to 10 track on every table. Read each question aloud.",
-    skip="Protect: draw 1 more and 1 more on the track. Leave the missing number and the backwards track (★★★) until 1 more is secure.",
-    exits=["1 more than 6 is 7. Shows: adds 1 and counts on.", "1 more than 3 is 4. Shows: works backwards from 4."],
+    skip="Protect: draw 1 more and 1 more on the track. Leave the missing number and the backward track (★★★) until 1 more is secure.",
+    exits=["1 more than 6 is 7. Shows: adds 1 and counts on.", "1 more than 3 is 4. Shows: works backward from 4."],
     show="“1 more than 9?” (10.) “Is 10 the next number after 9? How do you know?”",
     stems="“1 more than ___ is ___.” “___ is 1 more than ___.”",
     support="Cubes, counters, ten frames, a 0 to 10 number track.",
@@ -151,8 +151,8 @@ attach(L, {
           "Empty ten frame, add 1 counter.", "Writing 0. Response: “Add 1 counter. How many now?”", tell="“0 means none.”", tools=[NT(0, 4)]),
         N("In this problem we find the missing number.", "9 is 1 more than 8, so the missing number is 8.", ["Find 9.", "Step back 1: 8.", "Check: 1 more than 8 is 9."],
           "Frame: “1 more than 8 is 9.”", "Forced choice: 8 or 10?", "Writing 10. Response: “Check: is 1 more than 10 equal to 9?”",
-          tell="“Check your answer: say the stem.”", reveals="Works backwards from 1 more.", tools=[NT(6, 10)]),
-        N("In this problem the track goes backwards.", "1 more than 8 is 9. On this track 9 is to the LEFT of 8.", ["Find 8.", "Find 9.", "Color 9."],
+          tell="“Check your answer: say the stem.”", reveals="Works backward from 1 more.", tools=[NT(6, 10)]),
+        N("In this problem the track goes backward.", "1 more than 8 is 9. On this track 9 is to the LEFT of 8.", ["Find 8.", "Find 9.", "Color 9."],
           "Frame: “1 more than 8 is 9.”", "Read the track aloud first: 10, 9, 8 ...", "Coloring 7 (the box to the right). Response: “Which number is 1 more? Find 9.”",
           tell="“Look: this track counts back.”", reveals="Thinks about the number, not the side. Skip if overloaded.", tools=[NT(1, 10)]),
     ],
@@ -160,7 +160,7 @@ attach(L, {
         N("In this problem we draw 1 more.", "6 and 1 more is 7.", ["Draw 1 counter.", "Write 7."], "Read the question aloud.", "Read aloud; no prompting.",
           "Writing 6 or drawing 2. Note it.", reveals="Adds 1 and counts on.", tools=[TF_T(6)]),
         N("In this problem we find the missing number.", "1 more than 3 is 4.", ["Think: which number comes before 4?"], "Read the question aloud.", "Read aloud.",
-          "Writing 5. Note it.", reveals="Works backwards from 1 more.", tools=[NT(0, 5)]),
+          "Writing 5. Note it.", reveals="Works backward from 1 more.", tools=[NT(0, 5)]),
     ],
 })
 
@@ -371,7 +371,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10', tool={'k': 'numbertrack', 'from': 6, 'to': 10, 'hide': [10], 'marker': 9}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[0, 1, 2], answer=1, correct_when='Shows 1 (fingers or the 1 card): 1', tool={'k': 'numbertrack', 'from': 0, 'to': 4, 'hide': [1], 'marker': 0}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'numbertrack', 'from': 5, 'to': 10, 'hide': [9], 'marker': 8}),
-        dict(mode='tap', card='number', prompt='Point to the right number.', choices=[8, 9, 10], answer=9, correct_when='Points to or taps 9: Color 9 (the track goes backwards).', tool={'k': 'numbertrack', 'from': 5, 'to': 10, 'hide': [9], 'marker': 8}),
+        dict(mode='tap', card='number', prompt='Point to the right number.', choices=[8, 9, 10], answer=9, correct_when='Points to or taps 9: Color 9 (the track goes backward).', tool={'k': 'numbertrack', 'from': 5, 'to': 10, 'hide': [9], 'marker': 8}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7', tool={'k': 'tenframe', 'count': 6}),

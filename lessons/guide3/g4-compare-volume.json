@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "How many cubes in the tower?",
    "look_for": {
     "right": "5: < · 6: 4 · 7: 12",

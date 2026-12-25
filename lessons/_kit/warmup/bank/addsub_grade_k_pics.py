@@ -1,7 +1,7 @@
 """Kindergarten pictures for the warm-up and homework banks (addsub_grade_k, muldiv_grade_k, fdp_grade_k,
 geometry_grade_k). Our own drawings: objects in rows (crossed out when taken away), two groups, a cup hiding a part,
 a 0 to 10 number line with jumps, a part-whole model, a sum written in a column, two rows lined up, a list of bonds,
-five frames, shapes cut into parts, a row for ordinal numbers, a track for forwards and backwards, a shape pattern.
+five frames, shapes cut into parts, a row for ordinal numbers, a track for forward and backward, a shape pattern.
 
 Kindergarten children barely read, so the picture carries the numbers. Every counted thing carries a data mark
 (data-o on an object, data-x="1" when crossed out, data-grp on a group, data-jump on a jump, data-whole / data-part on

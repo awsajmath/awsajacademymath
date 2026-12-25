@@ -18,7 +18,7 @@
   {"n": 16, "say": "One bar model shows two multiplication sentences.", "ask": "What two sentences show the bar model?", "look_for": {"right": "7 × 3 = 21, 3 × 7 = 21", "mistake": "Writes 7 + 3 = 10: adds, not multiplies."}},
   {"n": 17, "say": "One more group of 3 adds just 3.", "ask": "Is Dana correct?", "look_for": {"right": "No. It is 3 more (15, then 18)", "mistake": "Circles Yes: thinks one more group adds 6."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "Is Dana right?", "look_for": {"right": "1: 2 groups of 3. 2 × 3 = 6 · 2: 9, 15, 18, 24 · 3: 7 × 3 = 21, 3 × 7 = 21 · 4: No. It is 3 more (15, then 18)", "mistake": "Agreeing with Dana because 6 is in the question."}},
-  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is 4 × 3?", "look_for": {"right": "3 + 3 + 3 + 3 = 12 · 4 × 3 = 12", "mistake": "Writes 7: adds 4 + 3, not multiplies."}},
+  {"n": 19, "say": "Work alone, then check how you feel.", "ask": "What is 4 × 3?", "look_for": {"right": "3 + 3 + 3 + 3 = 12 · 4 × 3 = 12", "mistake": "Writes 7: adds 4 + 3, not multiplies."}},
   {"n": 20, "say": "Each jump is 3, so count on in 3s.", "ask": "What is 11 × 3?", "look_for": {"right": "21, 24, 27, 30, 33. 11 × 3 = 33", "mistake": "Counting in 1s: writing 19 after 18."}},
   {"n": 21, "say": "3 groups of 3: 3 + 3 + 3.", "ask": "What is 3 × 3?", "look_for": {"right": "3 + 3 + 3 = 9. 3 × 3 = 9", "mistake": "Writing 6: adding only two 3s."}},
   {"n": 22, "say": "Each jump is 3, so count on in 3s.", "ask": "What is 10 × 3?", "look_for": {"right": "9, 15, 21, 30. 10 × 3 = 30", "mistake": "Writes 13 after 12: counts on in 1s, not 3s."}},

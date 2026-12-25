@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the perimeter of an 8 cm by 3 cm rectangle?",
    "look_for": {
     "right": "5: 22 · 6: regular · 7: 18",
@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "Start at a vertex and tick each side as you add it.",
+   "say": "Start at a vertex and check off each side as you add it.",
    "ask": "What is the perimeter of the triangle?",
    "look_for": {
     "right": "21 cm",
@@ -129,7 +129,7 @@
   },
   {
    "n": 15,
-   "say": "Tick each side as you add it.",
+   "say": "Check off each side as you add it.",
    "ask": "What is the perimeter of the triangle?",
    "look_for": {
     "right": "24 cm",
@@ -138,7 +138,7 @@
   },
   {
    "n": 16,
-   "say": "Tick each side as you add it.",
+   "say": "Check off each side as you add it.",
    "ask": "What is the perimeter of the triangle?",
    "look_for": {
     "right": "24 cm",
@@ -210,7 +210,7 @@
   },
   {
    "n": 24,
-   "say": "Tick each side as you add it.",
+   "say": "Check off each side as you add it.",
    "ask": "What is the perimeter of the triangle?",
    "look_for": {
     "right": "24 cm",

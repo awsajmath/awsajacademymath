@@ -38,7 +38,7 @@ W4, WARM = w4([
          strand="Shape", when="last term"),
     dict(q=f'Circle the group with <b>more</b>.{vis(two_sets(("apple", 2), ("apple", 5), s=40, per=3))}', a="the group of 5 apples",
          slide="Circle the group with more apples.", strand="Compare", when="last term"),
-    dict(q=f'Count forwards.{big("6, 7, {B}")}', a="8", slide="Count forwards: 6, 7, ___", strand="Number order", when="last month"),
+    dict(q=f'Count forward.{big("6, 7, {B}")}', a="8", slide="Count forward: 6, 7, ___", strand="Number order", when="last month"),
 ])
 
 L = dict(
@@ -171,7 +171,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Help: touch and count each star; trace each shape with a finger; line up the apples one to one; count forwards on a number track.")
+    tier2="Read every box aloud. Help: touch and count each star; trace each shape with a finger; line up the apples one to one; count forward on a number track.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the blue ball.", steps=["Say each color: red, blue, yellow.", "Find blue.", "Circle the blue ball."],
         tools=[OB(("ball", 1, "red"), ("ball", 1, "blue"), ("ball", 1, "yellow"))],
@@ -323,7 +323,7 @@ add_support(L, {
           "“The same shapes, sorted a new way: by color.”", [SH("circle", "circle", "circle", "square", "square", "square")]),
         S(["Copy the 2 hoops with shape tiles.", "Check each hoop: all red, all blue."], ["Draw the hoops.", "Color each shape. Is each hoop 1 color?"], "“Shapes are mixed, colors match: sorted by color. True.”",
           [SH("triangle", "square", "triangle", "square", "triangle", "square")]),
-        S(["Put 4 green and 3 orange leaves (or cubes) in 2 hoops.", "Move each one as you count: 4, then 3."], ["Draw the leaves.", "Tick each one as you count."], "“Count one group at a time: 4 green, 3 orange.”",
+        S(["Put 4 green and 3 orange leaves (or cubes) in 2 hoops.", "Move each one as you count: 4, then 3."], ["Draw the leaves.", "Check off each one as you count."], "“Count one group at a time: 4 green, 3 orange.”",
           [OB(("leaf", 4, "green"), ("leaf", 3, "orange"))]),
     ],
     "exit": [
@@ -340,7 +340,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count stars.", steps=["Touch each star.", "Say one number for each star.", "Write 4."],
         point="The last number we say tells how many: 4.", ell="Frame: “There are 4 stars.”", tier2="Put a counter on each star.",
         watch="Counting a star twice. Response: “Touch each star once.”", tools=[OB(("star", 4, "yellow"))],
-        support=S(["Put 4 counters in a line.", "Move each one as you count: 1, 2, 3, 4."], ["Draw 4 dots.", "Tick each dot as you count."], "“The last number tells how many.”", [OB(("star", 4, "yellow"))])),
+        support=S(["Put 4 counters in a line.", "Move each one as you count: 1, 2, 3, 4."], ["Draw 4 dots.", "Check off each dot as you count."], "“The last number tells how many.”", [OB(("star", 4, "yellow"))])),
     _gd(intro="In this box we find the circle.", steps=["Look at the 3 shapes.", "Find the round one with no corners.", "Circle it."],
         point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”", tier2="Trace each shape with a finger.",
         watch="Circling the square. Response: “Does it have corners?”", tools=[{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["vertices"], "hideNames": True}],
@@ -351,9 +351,9 @@ L["warm4_guides"] = [
         watch="Circling the 2 apples. Response: “Which group has more apples?”", tools=[{"k": "compare", "a": 2, "b": 5}, OB(("apple", 2, "red"), ("apple", 5, "green"))],
         support=S(["Make a line of 2 counters and a line of 5.", "Match them one to one. 3 are left over."], ["Draw 2 dots above 5 dots.", "Join pairs. Ring the longer row."],
                   "“The group with some left over has more.”", [OB(("apple", 2, "red"), ("apple", 5, "green")), {"k": "compare", "a": 2, "b": 5}])),
-    _gd(intro="In this box we count forwards from 6.", steps=["Say 6, 7.", "Say the next number: 8.", "Write 8."],
-        point="Counting forwards, each number is 1 more.", ell="Frame: “6, 7, 8.”", tier2="Point along a number track.",
-        watch="Writing 5. Response: “Forwards is 1 more.”", tools=[NT(5, 10, hide=[8], marker=7)],
+    _gd(intro="In this box we count forward from 6.", steps=["Say 6, 7.", "Say the next number: 8.", "Write 8."],
+        point="Counting forward, each number is 1 more.", ell="Frame: “6, 7, 8.”", tier2="Point along a number track.",
+        watch="Writing 5. Response: “Forward is 1 more.”", tools=[NT(5, 10, hide=[8], marker=7)],
         support=S(["Build towers of 6 and 7 cubes.", "Build the next: 1 more. Count: 8."], ["Draw the track 6, 7, ___.", "Jump on 1 box: 8."], "“1 more than 7 is 8.”", [NT(5, 10, hide=[8], marker=7)])),
 ]
 

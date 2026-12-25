@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is 5 + 5 + 5 as a multiplication?",
    "look_for": {
     "right": "5: 3 × 5 = 15 · 6: 24 · 7: 16",

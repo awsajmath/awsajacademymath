@@ -79,7 +79,7 @@
     },
     {
      "id": "K_Partition_into_tens_and_ones",
-     "title": "Partition into tens and ones",
+     "title": "Break apart into tens and ones",
      "week": "W12",
      "codes": [
       "K.NBT.A.1",
@@ -368,7 +368,7 @@
        "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-standard-pre-6.png",
        "source_lesson": {
         "id": "K_Partition_into_tens_and_ones",
-        "title": "Partition into tens and ones",
+        "title": "Break apart into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
         "week": "W12",
         "problem": "You Do 4",
@@ -687,7 +687,7 @@
     },
     {
      "id": "K_Partition_into_tens_and_ones",
-     "title": "Partition into tens and ones",
+     "title": "Break apart into tens and ones",
      "week": "W13",
      "codes": [
       "K.NBT.A.1",
@@ -934,7 +934,7 @@
        "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-priority-pre-5.png",
        "source_lesson": {
         "id": "K_Partition_into_tens_and_ones",
-        "title": "Partition into tens and ones",
+        "title": "Break apart into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
         "week": "W13",
         "problem": "You Do 4",
@@ -1811,7 +1811,7 @@
    {
     "n": 3,
     "key_lesson": "K_Partition_into_tens_and_ones",
-    "key_title": "Partition into tens and ones",
+    "key_title": "Break apart into tens and ones",
     "key_slug": "k-partition-into-tens-and-ones",
     "ccss": [
      "K.NBT.A.1"

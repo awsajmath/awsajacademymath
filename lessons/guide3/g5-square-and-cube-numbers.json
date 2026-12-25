@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is 4 × 4?",
    "look_for": {
     "right": "5: 16 · 6: 8 · 7: 12",
@@ -201,7 +201,7 @@
   },
   {
    "n": 23,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 4 × 4?",
    "look_for": {
     "right": "1: 64 and 216 · 2: False. 4² = 4 × 4 = 16.",

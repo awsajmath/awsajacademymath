@@ -277,7 +277,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Count: 1 to 5.", "Say 5."],
           point="One hand is 5 fingers. The last number is how many.", ell="Frame: “There are 5 fingers.”", tier2="Show 5 fingers and count them together.",
           watch="Counting the thumb twice. Response: “Touch each finger once.”", tools=[{"k": "fingers", "n": 5, "hide": True}],
-          support=_S(["Hold up 1 hand.", "Touch each finger and count: 1 to 5."], ["Draw 5 dots.", "Tick each dot as you count."],
+          support=_S(["Hold up 1 hand.", "Touch each finger and count: 1 to 5."], ["Draw 5 dots.", "Check off each dot as you count."],
                      "“1 hand is 5.”", [{"k": "fingers", "n": 5}, {"k": "tenframe", "count": 5, "frames": 1}])),
     _gd26(intro="In this box we find the empty cup.", steps=["Look at the 3 cups.", "Find the cup with no water.", "Circle it."],
           point="Empty means nothing inside.", ell="Frame: “This cup is empty.”", tier2="Show a real empty cup and a full cup.",

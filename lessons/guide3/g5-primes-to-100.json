@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "Is 51 divisible by 3?",
    "look_for": {
     "right": "5: 1, 2, 4, 8 · 6: Yes: 12 ÷ 3 = 4 · 7: Yes: 5 + 1 = 6",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "Is 31 prime?",
    "look_for": {
     "right": "Yes. Its only factors are 1 and 31.",

@@ -1004,7 +1004,7 @@
      "face": "right",
      "mode": "turns",
      "char": "arrow",
-     "route": "1 forwards, turn left, 2 forwards"
+     "route": "1 forward, turn left, 2 forward"
     },
     {
      "k": "turns",
@@ -1025,7 +1025,7 @@
      "face": "right",
      "mode": "turns",
      "char": "arrow",
-     "route": "1 forwards, turn left, 2 forwards"
+     "route": "1 forward, turn left, 2 forward"
     },
     {
      "k": "turns",
@@ -1124,7 +1124,7 @@
    "src": "best",
    "ctx": [
     "In this problem we describe a route.",
-    "Forwards is the way it faces"
+    "Forward is the way it faces"
    ],
    "old": [
     {
@@ -1149,7 +1149,7 @@
        "house"
       ]
      ],
-     "route": "2 forwards, turn left, 3 forwards"
+     "route": "2 forward, turn left, 3 forward"
     },
     {
      "k": "turns",
@@ -1181,7 +1181,7 @@
        "house"
       ]
      ],
-     "route": "2 forwards, turn left, 3 forwards"
+     "route": "2 forward, turn left, 3 forward"
     },
     {
      "k": "turns",
@@ -1199,7 +1199,7 @@
    "q": "wedo[0]",
    "src": "best",
    "ctx": [
-    "In this problem we find backwards.",
+    "In this problem we find backward.",
     "It faces up, but it moved down"
    ],
    "old": [
@@ -1218,7 +1218,7 @@
       0,
       0
      ],
-     "route": "1 backwards"
+     "route": "1 backward"
     },
     {
      "k": "turns",
@@ -1243,11 +1243,11 @@
       0,
       0
      ],
-     "route": "1 backwards"
+     "route": "1 backward"
     }
    ],
    "why": [
-    "turns: backwards is a move against the facing, not a turn (a quarter or half turn changes the facing): dropped; gridmap shows the move"
+    "turns: backward is a move against the facing, not a turn (a quarter or half turn changes the facing): dropped; gridmap shows the move"
    ],
    "by": "wrongfix"
   },
@@ -1274,7 +1274,7 @@
       3,
       0
      ],
-     "route": "1 backwards"
+     "route": "1 backward"
     },
     {
      "k": "turns",
@@ -1299,11 +1299,11 @@
       3,
       0
      ],
-     "route": "1 backwards"
+     "route": "1 backward"
     }
    ],
    "why": [
-    "turns: backwards is a move against the facing, not a turn (a quarter or half turn changes the facing): dropped; gridmap shows the move"
+    "turns: backward is a move against the facing, not a turn (a quarter or half turn changes the facing): dropped; gridmap shows the move"
    ],
    "by": "wrongfix"
   },
@@ -1337,7 +1337,7 @@
        "house"
       ]
      ],
-     "route": "2 forwards, turn left, 2 forwards"
+     "route": "2 forward, turn left, 2 forward"
     },
     {
      "k": "turns",
@@ -1369,7 +1369,7 @@
        "house"
       ]
      ],
-     "route": "2 forwards, turn left, 2 forwards"
+     "route": "2 forward, turn left, 2 forward"
     },
     {
      "k": "turns",
@@ -1413,7 +1413,7 @@
        "house"
       ]
      ],
-     "route": "turn left, 2 forwards, turn right, 2 forwards"
+     "route": "turn left, 2 forward, turn right, 2 forward"
     },
     {
      "k": "turns",
@@ -1445,7 +1445,7 @@
        "house"
       ]
      ],
-     "route": "turn left, 2 forwards, turn right, 2 forwards"
+     "route": "turn left, 2 forward, turn right, 2 forward"
     },
     {
      "k": "turns",
@@ -1727,7 +1727,7 @@
     }
    ],
    "why": [
-    "jug: load beaker A's reading 40 mL (a given), not the total (the answer); base10 and partwhole add the 2 readings"
+    "pitcher: load beaker A's reading 40 mL (a given), not the total (the answer); base10 and partwhole add the 2 readings"
    ],
    "by": "wrongfix"
   },
@@ -1786,7 +1786,7 @@
     }
    ],
    "why": [
-    "jug: load beaker A's reading 60 mL (a given), not the total (the answer); base10 and partwhole add the 2 readings"
+    "pitcher: load beaker A's reading 60 mL (a given), not the total (the answer); base10 and partwhole add the 2 readings"
    ],
    "by": "wrongfix"
   },
@@ -1845,7 +1845,7 @@
     }
    ],
    "why": [
-    "jug: load beaker A's reading 30 mL (a given), not the total (the answer); base10 and partwhole add the 2 readings"
+    "pitcher: load beaker A's reading 30 mL (a given), not the total (the answer); base10 and partwhole add the 2 readings"
    ],
    "by": "wrongfix"
   },
@@ -1930,7 +1930,7 @@
     }
    ],
    "why": [
-    "jug: start empty with 5 mL marks (minor 2) so students draw the level at 25 mL; it opened already at 25 (the answer)"
+    "pitcher: start empty with 5 mL marks (minor 2) so students draw the level at 25 mL; it opened already at 25 (the answer)"
    ],
    "by": "wrongfix"
   }
@@ -3896,7 +3896,7 @@
     }
    ],
    "why": [
-    "jug: numbers every 2 L with an unnumbered 1 L line between (step 2, minor 2), as the problem; step 1 numbered every line"
+    "pitcher: numbers every 2 L with an unnumbered 1 L line between (step 2, minor 2), as the problem; step 1 numbered every line"
    ],
    "by": "wrongfix"
   }
@@ -4917,7 +4917,7 @@
    "q": "wedo[0]",
    "src": "tools",
    "ctx": [
-    "In this problem we pour 2 jugs together.",
+    "In this problem we pour 2 pitchers together.",
     "Each mark is 50 mL. 450"
    ],
    "old": [
@@ -4940,7 +4940,7 @@
     }
    ],
    "why": [
-    "jug: open on jug A, 450 mL with 50 mL marks (minor 2), to pour in 250 more; it opened on the answer 700 in 100 mL marks"
+    "pitcher: open on pitcher A, 450 mL with 50 mL marks (minor 2), to pour in 250 more; it opened on the answer 700 in 100 mL marks"
    ],
    "by": "wrongfix"
   }
@@ -7595,7 +7595,7 @@
     }
    ],
    "why": [
-    "volume dropped: 4 in a row with 1 on top is not a cuboid, so it cannot be built"
+    "volume dropped: 4 in a row with 1 on top is not a rectangular prism, so it cannot be built"
    ],
    "by": "wrongfix"
   },
@@ -12231,7 +12231,7 @@
     }
    ],
    "why": [
-    "pictogram: the catalogue's picture graph with key 2 (red 8, blue 6, green 10) in place of barchart mode 'picture'"
+    "picture graph: the catalogue's picture graph with key 2 (red 8, blue 6, green 10) in place of barchart mode 'picture'"
    ],
    "by": "wrongfix"
   },
@@ -12295,7 +12295,7 @@
     }
    ],
    "why": [
-    "barchart mode picture -> pictogram (key 2), same values",
+    "barchart mode picture -> picture graph (key 2), same values",
     "hundred: empty 100 square showed nothing of the problem; dropped (countingstick already counts in 2s)"
    ],
    "by": "wrongfix"
@@ -12380,7 +12380,7 @@
     }
    ],
    "why": [
-    "barchart mode picture -> pictogram (key 2)",
+    "barchart mode picture -> picture graph (key 2)",
     "datatable: Total 8 showed the answer; now a ? (8)"
    ],
    "by": "wrongfix"
@@ -14958,7 +14958,7 @@
     }
    ],
    "why": [
-    "geoboard: right-angled AND isosceles (3, 3), not a 3-4-5 triangle"
+    "geoboard: right AND isosceles (3, 3), not a 3-4-5 triangle"
    ],
    "by": "wrongfix"
   },
@@ -16289,7 +16289,7 @@
    "q": "ido[2]",
    "src": "best",
    "ctx": [
-    "In this problem we find a journey time."
+    "In this problem we find a trip time."
    ],
    "old": [
     {
@@ -19649,7 +19649,7 @@
    "q": "wedo[4]",
    "src": "best",
    "ctx": [
-    "In this problem we partition 124,306.",
+    "In this problem we break apart 124,306.",
     "1 hundred thousand, 2 ten thousands, 4 t"
    ],
    "old": [
@@ -21470,7 +21470,7 @@
    "q": "wedo[3]",
    "src": "best",
    "ctx": [
-    "In this problem we work backwards.",
+    "In this problem we work backward.",
     "To undo 5 right and 2 up, go 5 left and"
    ],
    "old": [
@@ -23281,7 +23281,7 @@
    "q": "warm2",
    "src": "best",
    "ctx": [
-    "We find a vertically opposite angle.",
+    "We find a vertical angle.",
     "Each angle and its neighbor make a strai"
    ],
    "old": [
@@ -25301,7 +25301,7 @@
     }
    ],
    "why": [
-    "numberline: 0 to 16 with labels in 4s and a tick every 1, as the y axis; 9 is a \"?\""
+    "numberline: 0 to 16 with labels in 4s and a check off every 1, as the y axis; 9 is a \"?\""
    ],
    "by": "wrongfix"
   },
@@ -25309,7 +25309,7 @@
    "q": "youdo[5]",
    "src": "best",
    "ctx": [
-    "In this problem we read backwards.",
+    "In this problem we read backward.",
     "Find 15 on the y axis, across to the blu"
    ],
    "old": [
@@ -25404,7 +25404,7 @@
     }
    ],
    "why": [
-    "jug: max 300 mL (the glass's capacity) with 150 mL in it",
+    "pitcher: max 300 mL (the glass's capacity) with 150 mL in it",
     "convert l-ml: no conversion in the problem, dropped"
    ],
    "by": "wrongfix"
@@ -28864,8 +28864,8 @@
     }
    ],
    "why": [
-    "jug: one cup full to the top (0.2, 1, 0.5, as the pour tool); no cup was full",
-    "second jug (full vs empty) opened the same tool again: dropped"
+    "pitcher: one cup full to the top (0.2, 1, 0.5, as the pour tool); no cup was full",
+    "second pitcher (full vs empty) opened the same tool again: dropped"
    ],
    "by": "wrongfix"
   }
@@ -29327,7 +29327,7 @@
     }
    ],
    "why": [
-    "second jug (3 bottles) opened the same tool: dropped; the first jug has the 2 bottles"
+    "second pitcher (3 bottles) opened the same tool: dropped; the first pitcher has the 2 bottles"
    ],
    "by": "wrongfix"
   }
@@ -30068,7 +30068,7 @@
     }
    ],
    "why": [
-    "nets opens as shapes3d (already first): replaced by a sorter, cuboid = only flat faces, cylinder = curved surface"
+    "nets opens as shapes3d (already first): replaced by a sorter, rectangular prism = only flat faces, cylinder = curved surface"
    ],
    "by": "wrongfix"
   },

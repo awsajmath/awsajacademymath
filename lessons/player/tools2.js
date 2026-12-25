@@ -182,8 +182,8 @@
     });
     tapOut(f.out, st, draw);
     btn(f.btns, '🎲 Roll', roll, 'tk-main');
-    const nb = btn(f.btns, N() === 1 ? '2 dice' : '1 dice', () => { st.n = N() === 1 ? 2 : 1; nb.textContent = N() === 1 ? '2 dice' : '1 dice'; st.rev = {}; draw(); });
-    const db = btn(f.btns, dbl ? 'Doubles: on' : 'Doubles: off', () => { dbl = !dbl; if (dbl) { st.n = 2; vals[1] = vals[0]; nb.textContent = '1 dice'; } db.textContent = dbl ? 'Doubles: on' : 'Doubles: off'; draw(); });
+    const nb = btn(f.btns, N() === 1 ? '2 dice' : '1 die', () => { st.n = N() === 1 ? 2 : 1; nb.textContent = N() === 1 ? '2 dice' : '1 die'; st.rev = {}; draw(); });
+    const db = btn(f.btns, dbl ? 'Doubles: on' : 'Doubles: off', () => { dbl = !dbl; if (dbl) { st.n = 2; vals[1] = vals[0]; nb.textContent = '1 die'; } db.textContent = dbl ? 'Doubles: on' : 'Doubles: off'; draw(); });
     const pb = btn(f.btns, numerals ? 'Dots' : 'Numbers', () => { numerals = !numerals; pb.textContent = numerals ? 'Dots' : 'Numbers'; draw(); });
     fields(f.row, [fld(st, 'n', 'Dice (1 or 2)'), fld(st, 'values', 'Show (e.g. 3, 4)', 'list'), fld(st, 'sides', 'Sides (6, 9, 10, 12)', 'sel', [[6, '1 to 6'], [9, '1 to 9'], [10, '0 to 9'], [12, '1 to 12']])], () => { setup(); draw(); });
     setup(); draw();
@@ -904,7 +904,7 @@
       });
       f.view.innerHTML = svgOpen(900, 520) + g + '</svg>';
       if (plain()) f.out.innerHTML = levels.map((v, i) => `<span class="tk-small">The ${NAMES()[i]} one is ${hq(st, 'w' + i, word(v))}</span>`).join('');
-      else { const s = (num(st.step) || 100) / clamp(int(st.minor, 2), 1, 10), v = Math.round(levels[0] / s) * s; f.out.innerHTML = `<span>The jug holds ${hq(st, 'v', (Math.round(v * 100) / 100) + ' ' + (st.unit || ''))}</span>`; }
+      else { const s = (num(st.step) || 100) / clamp(int(st.minor, 2), 1, 10), v = Math.round(levels[0] / s) * s; f.out.innerHTML = `<span>The pitcher holds ${hq(st, 'v', (Math.round(v * 100) / 100) + ' ' + (st.unit || ''))}</span>`; }
     }
     pointer(f.view, {
       start: (p, e) => { const j = e.target.closest && e.target.closest('[data-j]'); return j ? { i: +j.getAttribute('data-j') } : null; },
@@ -922,7 +922,7 @@
     btn(f.btns, 'Fill', () => { levels = levels.map(() => plain() ? 1 : num(st.max) || 1000); draw(); });
     btn(f.btns, 'Half', () => { levels = levels.map(() => plain() ? 0.5 : (num(st.max) || 1000) / 2); draw(); });
     btn(f.btns, 'Empty', () => { levels = levels.map(() => 0); draw(); });
-    const sb = btn(f.btns, plain() ? 'Measuring jug' : 'Compare containers', () => { st.scale = plain() ? true : false; if (!plain() && !has(st, 'max')) Object.assign(st, { max: 1000, step: 100, minor: 2, unit: 'ml', value: 500 }); sb.textContent = plain() ? 'Measuring jug' : 'Compare containers'; setup(); });
+    const sb = btn(f.btns, plain() ? 'Measuring pitcher' : 'Compare containers', () => { st.scale = plain() ? true : false; if (!plain() && !has(st, 'max')) Object.assign(st, { max: 1000, step: 100, minor: 2, unit: 'ml', value: 500 }); sb.textContent = plain() ? 'Measuring pitcher' : 'Compare containers'; setup(); });
     fields(f.row, [fld(st, 'value', 'Amount'), fld(st, 'max', 'Up to'), fld(st, 'step', 'Number every'), fld(st, 'minor', 'Marks between'), fld(st, 'unit', 'Unit (ml, L, cups)', 'text')], () => { st.scale = true; sb.textContent = 'Compare containers'; setup(); });
     setup();
   }
@@ -1497,7 +1497,7 @@
     function movesText() {
       const parts = [];
       log.forEach(m => { const l = parts[parts.length - 1]; if (l && l.m === m && m !== 'L' && m !== 'R') l.n++; else parts.push({ m, n: 1 }); });
-      return parts.map(p => p.m === 'L' ? 'turn left' : p.m === 'R' ? 'turn right' : p.m === 'f' ? p.n + ' forwards' : p.m === 'b' ? p.n + ' backwards' : p.n + ' ' + p.m).join(', ');
+      return parts.map(p => p.m === 'L' ? 'turn left' : p.m === 'R' ? 'turn right' : p.m === 'f' ? p.n + ' forward' : p.m === 'b' ? p.n + ' backward' : p.n + ' ' + p.m).join(', ');
     }
     function readout(msg) {
       if (noChar() && !coords()) { f.out.innerHTML = ''; return; }
@@ -1585,9 +1585,9 @@
         // a track (one row or one column): no turns, only forwards and backwards
         const track = Rr === 1 || C === 1;
         if (!track) B('↰ Turn left', () => move('L'), 'tl');
-        B('⬆ Forwards', () => move('f'), 'fw');
+        B('⬆ Forward', () => move('f'), 'fw');
         if (!track) B('↱ Turn right', () => move('R'), 'tr');
-        B('⬇ Backwards', () => move('b'), 'bw');
+        B('⬇ Backward', () => move('b'), 'bw');
       } else {
         B('↑ Up', () => move('up'), 'up'); B('← Left', () => move('left'), 'lf'); B('→ Right', () => move('right'), 'rt'); B('↓ Down', () => move('down'), 'dn');
       }
@@ -1600,7 +1600,7 @@
     btn(f.btns, '↶ Undo', () => { if (busy) return; if (noChar()) { marks.pop(); draw(); } else undo(); });
     btn(f.btns, '⟲ Start again', () => { clearTimeout(busy); busy = null; const m = mode; setup(); mode = m; pads(); readout(); });
     const mb = btn(f.btns, '', () => { mode = mode === 'turns' ? 'arrows' : 'turns'; log = []; hist = []; trail = [[x, y]]; mb.textContent = mbt(); pads(); place(0); });
-    const mbt = () => mode === 'turns' ? 'Use up, down, left, right' : 'Use forwards and turns'; mb.textContent = mbt();
+    const mbt = () => mode === 'turns' ? 'Use up, down, left, right' : 'Use forward and turns'; mb.textContent = mbt();
     const hb = btn(f.btns, hideMoves ? 'Show moves' : 'Hide moves', () => { hideMoves = !hideMoves; st.rev = {}; hb.textContent = hideMoves ? 'Show moves' : 'Hide moves'; readout(); });
     const ptxt = v => pairs(v).map(p => p[0] + ',' + p[1]).join('; ');
     const sp = { start: ptxt(st.start), goal: ptxt(st.goal), obstacles: ptxt(st.obstacles) };
@@ -2049,7 +2049,7 @@
 
   const X = window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {
     fingers: ['✋ Fingers', c => open('p-fingers', 'Fingers: tap a finger to show that many', c, fingers, 120, 70)],
-    dice: ['🎲 Dice', c => open('p-dice', 'Dice: roll, or tap a dice to change it', c, dice, 140, 80)],
+    dice: ['🎲 Dice', c => open('p-dice', 'Dice: roll, or tap a die to change it', c, dice, 140, 80)],
     dotcards: ['⚄ Dot cards', c => open('p-dotcards', 'Dot cards: how many?', c, dotcards, 120, 70)],
     dots: [/^PK/.test(grade()) ? '⚄ Dot cards' : '⠿ Dot paper', dots],
     numcards: ['🃏 Number cards', c => open('p-numcards', 'Number cards: drag into order, tap to turn over', c, numcards, 100, 80)],
@@ -2062,7 +2062,7 @@
     unitmeasure: ['📐 Measure with units', c => open('p-unitmeasure', 'Compare and measure: drag to move, drag the end circle to change', c, unitmeasure, 90, 70)],
     ruler: ['📏 Ruler', c => open('p-ruler', 'Ruler: drag the ruler or the object; drag the dashed end to change the length', c, ruler, 70, 70)],
     scale: ['⚖️ Scale', c => open('p-scale', 'Scale', c, scale, 110, 60)],
-    jug: ['🫗 Measuring jug', c => open('p-jug', 'Capacity: drag the water up or down', c, jug, 120, 60)],
+    jug: ['🫗 Measuring pitcher', c => open('p-jug', 'Capacity: drag the water up or down', c, jug, 120, 60)],
     angle: ['∠ Angle maker', c => open('p-angle', 'Angle: drag the white circles to turn', c, angle, 100, 60)],
     protractor: ['◠ Protractor', c => open('p-angle', 'Protractor: drag the white circles to turn', Object.assign({ protractor: true }, c && c.k ? c : { k: 'protractor' }), angle, 100, 60)],
     decimalgrid: ['▦ Decimal grid', c => open('p-decimalgrid', 'Decimal grid: tap or drag to shade', c, decimalgrid, 110, 60)],

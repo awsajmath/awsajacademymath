@@ -18,7 +18,7 @@
   {"n": 16, "say": "Add the columns and count each exchange.", "ask": "What is 436 + 85?", "look_for": {"right": "521 (2 exchanges)", "mistake": "Writing 511: not adding the exchanged ten."}},
   {"n": 17, "say": "Pick two cards so the tens make a new hundred.", "ask": "Which 2-digit number needs exactly 1 exchange?", "look_for": {"right": "241 + 83 = 324 or 241 + 85 = 326 (either is correct)", "mistake": "Picks 35: 241 + 35 = 276 has no exchange."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "How many exchanges in 436 + 85?", "look_for": {"right": "1: 2 + 5 = 7 · 7 + 4 = 11 · 5 + 1 = 6 · 617 · 2: 521 (2 exchanges) · 3: 241 + 83 = 324 or 241 + 85 = 326 (either is correct)", "mistake": "Says 1 exchange: misses the exchange in the tens."}},
-  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is 156 + 63?", "look_for": {"right": "9 ones · 11 tens: exchange · 219", "mistake": "Writing 1119: writing 11 tens in full."}},
+  {"n": 19, "say": "Work alone, then check how you feel.", "ask": "What is 156 + 63?", "look_for": {"right": "9 ones · 11 tens: exchange · 219", "mistake": "Writing 1119: writing 11 tens in full."}},
   {"n": 20, "say": "7 + 8 = 15 ones, so exchange 10 ones for 1 ten.", "ask": "What is 147 + 38?", "look_for": {"right": "15 ones: exchange · 185", "mistake": "Writing 175: not adding the exchanged ten."}},
   {"n": 21, "say": "Line up 72 under the tens and ones.", "ask": "What is 845 + 72?", "look_for": {"right": "917", "mistake": "Writing 1565: 72 under the 8 and 4."}},
   {"n": 22, "say": "Add the ones, then the tens, then the hundreds.", "ask": "How much do the bike and helmet cost altogether?", "look_for": {"right": "QR 807", "mistake": "Writes QR 707: forgets to exchange the 10 tens."}},

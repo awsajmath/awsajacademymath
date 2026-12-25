@@ -1,4 +1,4 @@
-"""G3 · Partition a mixed number.
+"""G3 · Break apart a mixed number.
 Sources: WRM Y4 Spring Block 3 (Fractions) Step 3 teaching slides, worksheet, answers and its Guide D teaching guide
 (Curriculum Hub). Pictures are redrawn: mixed numbers as whole bars plus a part-shaded bar, part-whole models with
 mixed numbers, and missing-number sentences. Mixed numbers are split into a whole number and a fraction, and in other
@@ -21,7 +21,7 @@ L = dict(
     id="G3_Partition_a_mixed_number", warm_h=30, check_h=48,
     tools=["rod", "counters", "numberline", "grid"],
     grade="Grade 3",
-    title="Partition a mixed number",
+    title="Break apart a mixed number",
     ican="I can split a mixed number into a whole number and a fraction, and in other ways.",
     ccss="3.NF.A.1, 4.NF.B.3",
     wrm="WRM Year 4 · Spring Block 3 · Step 3",
@@ -41,16 +41,16 @@ L = dict(
     ido=[
         dict(prompt="What mixed number is shown?", svg=mixbar(5, 2, 3, w=300, h=40), work=MX(), a="2 3/5",
              notes="SAY: 'Each bar is 1 whole.' Count the full bars: 1, 2. 'The last bar is split into 5 equal parts. 3 are shaded: 3/5.' 'So 2 wholes and 3/5: 2 3/5.' Write it."),
-        dict(prompt="Partition the mixed number into a whole number and a fraction.", svg=PW(M(3, 1, 4), [None, None]), a="3 and 1/4: 3 1/4 = 3 + 1/4",
+        dict(prompt="Break apart the mixed number into a whole number and a fraction.", svg=PW(M(3, 1, 4), [None, None]), a="3 and 1/4: 3 1/4 = 3 + 1/4",
              notes="THINK ALOUD: 'The big number is the whole number part: 3. The fraction is 1/4.' Write 3 and 1/4 in the parts. SAY: '3 1/4 is 3 wholes and 1/4.' Write 3 1/4 = 3 + 1/4."),
-        dict(prompt="Partition 4 2/5 in two ways.", svg=row(PWB(M(4, 2, 5), ["4", None]), PWB(M(4, 2, 5), ["3", None]), gap=60),
+        dict(prompt="Break apart 4 2/5 in two ways.", svg=row(PWB(M(4, 2, 5), ["4", None]), PWB(M(4, 2, 5), ["3", None]), gap=60),
              a="4 + 2/5 and 3 + 1 2/5",
              notes="First way: 4 and 2/5. SAY: 'Now I take only 3 of the wholes. 1 whole is left with the 2/5: 1 2/5.' Show it on bars: cover 3 bars. '4 2/5 = 3 + 1 2/5.'"),
     ],
     wedo=[
         dict(prompt="What mixed number is shown?", svg=mixbar(6, 1, 5, w=300, h=40), work=MX(), a="1 5/6",
              notes="Partner A counts the full bars (1). Partner B names the fraction (5/6). Both say: '1 whole and 5/6: 1 5/6.'"),
-        dict(prompt="Partition the mixed number into a whole number and a fraction.", svg=PW(M(5, 6, 7), [None, None]), a="5 and 6/7",
+        dict(prompt="Break apart the mixed number into a whole number and a fraction.", svg=PW(M(5, 6, 7), [None, None]), a="5 and 6/7",
              notes="ASK: 'What is the whole number part?' (5.) 'The fraction part?' (6/7.) Chorus: '5 6/7 = 5 + 6/7.'"),
         dict(prompt="Complete.", svg=col(Q(M(6, 5, 8), "=", "6", "+", (None, None)), Q("4", "+", (None, None), "=", M(4, 1, 3)), gap=12),
              a="5/8 and 1/3",
@@ -69,20 +69,20 @@ L = dict(
              a="1 3/4 and 3 1/3"),
         dict(stars=2, prompt="Circle all the ways to make 3 5/8.", work=choices(["3 + 5/8", "2 + 1 5/8", "1 + 3 5/8", "3 1/8 + 4/8"]),
              a="3 + 5/8, 2 + 1 5/8 and 3 1/8 + 4/8 (1 + 3 5/8 is 4 5/8)"),
-        dict(stars=3, prompt="Jassim and Saad partition 6 4/7. Who is right?",
+        dict(stars=3, prompt="Jassim and Saad break apart 6 4/7. Who is right?",
              svg=row(lab(PWB(M(6, 4, 7), ["6", (4, 7)]), "Jassim"), lab(PWB(M(6, 4, 7), ["2", M(4, 4, 7)]), "Saad"), gap=60),
              work=choices(["Jassim", "Saad", "Both"]), a="Both. 6 + 4/7 = 6 4/7 and 2 + 4 4/7 = 6 4/7."),
-        dict(stars=3, prompt="Partition 2 5/8 in three different ways.", svg=row(PWB(M(2, 5, 8), [None, None], r=60), PWB(M(2, 5, 8), [None, None], r=60), PWB(M(2, 5, 8), [None, None], r=60), gap=40),
+        dict(stars=3, prompt="Break apart 2 5/8 in three different ways.", svg=row(PWB(M(2, 5, 8), [None, None], r=60), PWB(M(2, 5, 8), [None, None], r=60), PWB(M(2, 5, 8), [None, None], r=60), gap=40),
              a="For example: 2 + 5/8, 1 + 1 5/8, 2 1/8 + 4/8 (or 1 2/8 + 1 3/8)."),
     ],
     exit=[
-        dict(wide=True, prompt="Partition 4 2/3 into a whole number and a fraction.", svg=PW(M(4, 2, 3), [None, None]), work="", a="4 and 2/3"),
+        dict(wide=True, prompt="Break apart 4 2/3 into a whole number and a fraction.", svg=PW(M(4, 2, 3), [None, None]), work="", a="4 and 2/3"),
         dict(wide=True, prompt="Complete.", svg=Q(M(2, 4, 5), "=", "1", "+", ("m", None, None, None)), work="", a="1 4/5"),
     ],
 )
 
 # ---------- Guide D (WRM Y4 Spring Block 3 Step 3), keyed to problem types ----------
-L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 3 · Step 3 · Partition a mixed number"
+L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 3 · Step 3 · Break apart a mixed number"
 L["guide_url"] = "https://drive.google.com/file/d/18ZFs5OR7dhrPXAUuvtxbyhU0sXF3P2Bw/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A mixed number is a whole number and a fraction, and we can split it in more than one way: “3 2/5 = 3 + 2/5 = 1 + 2 2/5.”</p>
@@ -92,24 +92,24 @@ L["guide"] = {
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, time, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Part-whole with whole numbers: 52 = 50 + 2.</li><li>Count on past 1: 1 1/3.</li><li>Name 3/5.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot fill a part-whole model with whole numbers, model 52 = 50 + 2 with base 10 blocks first.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partition</b> = split a number into parts</li><li><b>whole number part</b> = the 2 in 2 3/4</li><li><b>fraction part</b> = the 3/4 in 2 3/4</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>break apart</b> = split a number into parts</li><li><b>whole number part</b> = the 2 in 2 3/4</li><li><b>fraction part</b> = the 3/4 in 2 3/4</li></ul>
 <h4>Teacher words</h4><ul><li>“How many wholes? What fraction?”</li><li>“Take some wholes. What is left?”</li><li>“The fraction stays the same.”</li></ul>
-<h4>Routine</h4><p>Count the whole bars, name the fraction, write the mixed number, then partition it: whole + fraction, or some wholes + the rest.</p>""",
+<h4>Routine</h4><p>Count the whole bars, name the fraction, write the mixed number, then break it apart: whole + fraction, or some wholes + the rest.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Read 2 3/5 from bars.</li><li>Split 3 1/4 into 3 and 1/4.</li><li>Split 4 2/5 two ways: 4 + 2/5 and 3 + 1 2/5.</li></ol>
 <h4>Watch for</h4><ul><li><b>Writing 3 + 1 for 3 1/4:</b> “The fraction is 1/4.”</li><li><b>Writing 3 + 2/5 for 4 2/5:</b> “4 wholes. You took 3. How many wholes are left?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the whole number part, partner B says the fraction part; both say the full sentence.</p>
 <h4>Watch for</h4><ul><li><b>Losing the fraction (3 2/5 = 1 + 2):</b> “Where did the 2/5 go?”</li><li><b>Mixing up which part is missing:</b> “Cover the part you know.”</li></ul>
 <h4>If stuck</h4><p>Build the mixed number with fraction strips and physically move wholes into a second group.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: whole + fraction. Leave the other partitions (★★★) until that is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 2/3 = 4 + 2/3. Shows: whole and fraction parts.</li><li>2 4/5 = 1 + 1 4/5. Shows: partitions the wholes.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: whole + fraction. Leave the other ways to break apart (★★★) until that is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 2/3 = 4 + 2/3. Shows: whole and fraction parts.</li><li>2 4/5 = 1 + 1 4/5. Shows: breaks apart the wholes.</li></ul>
 <h4>Show call</h4><p>Lina writes 3 4/6 = 3 + 4. “Is Lina right?” (No. 3 4/6 = 3 + 4/6: the fraction part keeps its denominator.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is made of ___ wholes and ___.” “___ = ___ + ___.”</p><h4>Support</h4><p>Fraction strips, part-whole mats.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock face with hands and real coins.")
 L["learn_guide"] = _gd(point="A mixed number = a whole number + a fraction. The wholes can be split in other ways too.",
-                       ell="Pre-teach 3 words: partition (break apart with hands), whole number part, fraction part (point to each part of 2 3/4).",
+                       ell="Pre-teach 3 words: break apart (break apart with hands), whole number part, fraction part (point to each part of 2 3/4).",
                        student="“___ is made of ___ wholes and ___.” Rehearse: choral, partner, alone.",
                        tier2="Build 2 3/4 with fraction strips; slide the wholes and the fraction apart.")
 for p, g in zip(L["prereq"], [
@@ -170,16 +170,16 @@ for p, g in zip(L["youdo"], [
         steps="1. 3 1/8 to 3 5/8: the whole stays. 2. 1/8 to 5/8 is 4/8. 3. Second: 3 5/8 is 3 3/8 and 2/8.",
         tell="“What changes: the whole or the fraction?”", ell="Frame: “___ + ___ = ___.”",
         tier2="Count on in eighths on a line from 3 to 4.", watch="Writing 4 or 3 3. Response: “Write the fraction with its denominator.”"),
-    _gd(point="★★★ Different partitions, same amount.", student="“Both. 6 + 4/7 and 2 + 4 4/7 both make 6 4/7.”",
+    _gd(point="★★★ Different ways to break apart, same amount.", student="“Both. 6 + 4/7 and 2 + 4 4/7 both make 6 4/7.”",
         steps="1. Add Jassim's parts: 6 4/7. 2. Add Saad's parts: 2 + 4 = 6 wholes and 4/7. 3. Both match.",
         tell="“Add the parts back together.”", ell="Frame: “___ is right because ___.”",
         tier2="Build 6 4/7 with strips and split it both ways.", watch="Choosing Jassim only. Response: “Add Saad's parts.”",
         reveals="Sees that a mixed number can be split in many ways. Skip if overloaded."),
-    _gd(point="★★★ Make three partitions.",
+    _gd(point="★★★ Make three ways to break apart.",
         steps="1. Whole + fraction: 2 + 5/8. 2. Split the wholes: 1 + 1 5/8. 3. Split the fraction: 2 1/8 + 4/8.",
         tell="“Split the wholes, or split the fraction.”", ell="Frame: “2 5/8 = ___ + ___.”",
         tier2="Give 2 whole strips and 5 eighths to move around.", watch="Parts that do not add to 2 5/8. Response: “Put the parts back together.”",
-        reveals="Flexible partitioning, including splitting the fraction part."),
+        reveals="Breaking apart in different ways, including splitting the fraction part."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Whole + fraction.", ell="Read the task aloud once.", tier2="Model on the sheet; no prompting.",
@@ -238,9 +238,9 @@ upgrade(L, {
              tell="“Circle ALL the right ways. There is more than one.”",
              ell="Frame: “___ + ___ makes 3 and 5 eighths.”", tier2="Fraction bars: 3 whole bars and 5 eighths to move.",
              watch="Circling 1 + 3 and 5 eighths. Response: “1 + 3 wholes is 4 wholes. Is that 3?”"),
-        dict(intro="In this problem we check Jassim's and Saad's partitions.", tools=[FB(6, 4, 7), PWT("6 4/7", [2, "4 4/7"])],
+        dict(intro="In this problem we check Jassim's and Saad's ways to break apart.", tools=[FB(6, 4, 7), PWT("6 4/7", [2, "4 4/7"])],
              steps=["Add Jassim's parts: 6 + 4 sevenths = 6 and 4 sevenths.", "Add Saad's parts: 2 + 4 = 6 wholes, and 4 sevenths.", "Both make 6 and 4 sevenths. Circle Both."]),
-        dict(intro="In this problem we partition 2 and 5 eighths in three ways.", tools=[FB(2, 5, 8), MF(2, 5, 8)],
+        dict(intro="In this problem we break apart 2 and 5 eighths in three ways.", tools=[FB(2, 5, 8), MF(2, 5, 8)],
              steps=["Whole + fraction: 2 + 5 eighths.", "Split the wholes: 1 + 1 and 5 eighths.", "Split the fraction: 2 and 1 eighth + 4 eighths.", "Check: each way makes 2 and 5 eighths."]),
     ],
     "exit": [
@@ -249,9 +249,9 @@ upgrade(L, {
         dict(intro="In this problem 1 whole is one part.", steps=["2 and 4 fifths take 1 whole.", "1 whole and 4 fifths are left.", "Write 1 and 4 fifths."],
              tools=[PWT("2 4/5", [1, "?"]), FB(2, 4, 5)]),
     ],
-}, WARM4, "In this lesson we will partition a mixed number. We split it into a whole number and a fraction, and in other ways.",
+}, WARM4, "In this lesson we will break apart a mixed number. We split it into a whole number and a fraction, and in other ways.",
    "Multiplication chart for 6 × 8; play coins; base 10 blocks for 456 + 238; a clock with hands.",
-   learn=dict(intro="In this part we learn 3 words: partition, whole number part, fraction part.",
+   learn=dict(intro="In this part we learn 3 words: break apart, whole number part, fraction part.",
               point="A mixed number is wholes plus a fraction, so we can split it at the wholes in many ways and the amount stays the same."))
 
 # ---------- Visual / concrete support card for every problem (26 Nov); finish() turns any a/b in them into words ----------

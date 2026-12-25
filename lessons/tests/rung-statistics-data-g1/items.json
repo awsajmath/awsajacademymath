@@ -39,7 +39,7 @@
     },
     {
      "id": "G1_Draw_pictograms_1_1",
-     "title": "Draw pictograms (1-1)",
+     "title": "Draw picture graphs (1-1)",
      "week": "W00",
      "codes": [
       "1.MD.C.4",
@@ -49,7 +49,7 @@
     },
     {
      "id": "G1_Interpret_pictograms_1_1",
-     "title": "Interpret pictograms (1-1)",
+     "title": "Interpret picture graphs (1-1)",
      "week": "W00",
      "codes": [
       "1.MD.C.4",
@@ -232,8 +232,8 @@
        ],
        "review": false,
        "ccss_label": "1.MD.C.4",
-       "prompt": "Complete the pictogram. Use the numbers.",
-       "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Complete the picture graph. Use the numbers.",
+       "form_prompt": "Complete the picture graph. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -244,8 +244,8 @@
        "paper_answer": "blue 4, red 2 circles",
        "answer_full": "blue 4, red 2 circles",
        "points": 1,
-       "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete the picture graph. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the picture graph. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -253,7 +253,7 @@
        "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-3.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
-        "title": "Draw pictograms (1-1)",
+        "title": "Draw picture graphs (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
         "week": "W00",
         "problem": "Exit ticket 1",
@@ -296,7 +296,7 @@
        "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-4.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
-        "title": "Draw pictograms (1-1)",
+        "title": "Draw picture graphs (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
         "week": "W00",
         "problem": "You Do 1",
@@ -338,7 +338,7 @@
        "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-5.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
-        "title": "Interpret pictograms (1-1)",
+        "title": "Interpret picture graphs (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "week": "W00",
         "problem": "You Do 3",
@@ -378,7 +378,7 @@
        "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-6.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
-        "title": "Interpret pictograms (1-1)",
+        "title": "Interpret picture graphs (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "week": "W00",
         "problem": "You Do 4",
@@ -486,8 +486,8 @@
        ],
        "review": false,
        "ccss_label": "1.MD.C.4",
-       "prompt": "Complete the pictogram. Use the numbers.",
-       "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Complete the picture graph. Use the numbers.",
+       "form_prompt": "Complete the picture graph. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -498,8 +498,8 @@
        "paper_answer": "blue 7, red 5 circles",
        "answer_full": "blue 7, red 5 circles",
        "points": 1,
-       "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete the picture graph. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the picture graph. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -507,7 +507,7 @@
        "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-3.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
-        "title": "Draw pictograms (1-1)",
+        "title": "Draw picture graphs (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
         "week": "W00",
         "problem": "Exit ticket 1",
@@ -550,7 +550,7 @@
        "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-4.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
-        "title": "Draw pictograms (1-1)",
+        "title": "Draw picture graphs (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
         "week": "W00",
         "problem": "You Do 1",
@@ -596,7 +596,7 @@
        "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-5.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
-        "title": "Interpret pictograms (1-1)",
+        "title": "Interpret picture graphs (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "week": "W00",
         "problem": "Exit ticket 1",
@@ -636,7 +636,7 @@
        "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-6.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
-        "title": "Interpret pictograms (1-1)",
+        "title": "Interpret picture graphs (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "week": "W00",
         "problem": "Exit ticket 2",
@@ -744,8 +744,8 @@
        ],
        "review": false,
        "ccss_label": "1.MD.C.4",
-       "prompt": "Complete the pictogram. Use the numbers.",
-       "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Complete the picture graph. Use the numbers.",
+       "form_prompt": "Complete the picture graph. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -756,8 +756,8 @@
        "paper_answer": "blue 6, red 4 circles",
        "answer_full": "blue 6, red 4 circles",
        "points": 1,
-       "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete the picture graph. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the picture graph. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -765,7 +765,7 @@
        "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-postb-3.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
-        "title": "Draw pictograms (1-1)",
+        "title": "Draw picture graphs (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
         "week": "W00",
         "problem": "Exit ticket 1",
@@ -808,7 +808,7 @@
        "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-postb-4.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
-        "title": "Draw pictograms (1-1)",
+        "title": "Draw picture graphs (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
         "week": "W00",
         "problem": "You Do 1",
@@ -850,7 +850,7 @@
        "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-postb-5.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
-        "title": "Interpret pictograms (1-1)",
+        "title": "Interpret picture graphs (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "week": "W00",
         "problem": "You Do 1",
@@ -895,7 +895,7 @@
        "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-postb-6.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
-        "title": "Interpret pictograms (1-1)",
+        "title": "Interpret picture graphs (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "week": "W00",
         "problem": "You Do 2",
@@ -933,7 +933,7 @@
   {
    "skill": 2,
    "step": "g1-draw-pictograms-1-1",
-   "title": "Draw pictograms (1-1)",
+   "title": "Draw picture graphs (1-1)",
    "ccss": "1.MD.C.4, 2.MD.D.10",
    "role": "key skill",
    "lessons": [
@@ -943,7 +943,7 @@
   {
    "skill": 3,
    "step": "g1-interpret-pictograms-1-1",
-   "title": "Interpret pictograms (1-1)",
+   "title": "Interpret picture graphs (1-1)",
    "ccss": "1.MD.C.4, 2.MD.D.10",
    "role": "key skill",
    "lessons": [

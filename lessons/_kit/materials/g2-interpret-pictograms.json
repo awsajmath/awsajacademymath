@@ -1,6 +1,6 @@
 {
  "slug": "g2-interpret-pictograms",
- "title": "Interpret pictograms",
+ "title": "Interpret picture graphs",
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
@@ -87,7 +87,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Number tracks in 2s, 5s and 10s, cubes, the pictogram printed big.",
+   "example": "Number tracks in 2s, 5s and 10s, cubes, the picture graph printed big.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -173,6 +173,6 @@
    "name": "Grid paper"
   }
  ],
- "support_line": "Number tracks in 2s, 5s and 10s, cubes, the pictogram printed big.",
+ "support_line": "Number tracks in 2s, 5s and 10s, cubes, the picture graph printed big.",
  "problems_scanned": 29
 }

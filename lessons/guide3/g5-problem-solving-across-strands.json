@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is the perimeter of a 5 cm by 3 cm rectangle?",
    "look_for": {
     "right": "5: 1,000 · 6: 3.25 · 7: 16",
@@ -210,7 +210,7 @@
   },
   {
    "n": 24,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is the total cost?",
    "look_for": {
     "right": "1: QR 22.50 · 2: 165 cm (200 − 35)",

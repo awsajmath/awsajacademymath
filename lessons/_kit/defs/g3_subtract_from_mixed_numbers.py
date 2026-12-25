@@ -47,10 +47,10 @@ L = dict(
              notes="ASK: 'Whole or fraction?' (fraction). Cross out 3 sevenths. 'Does the whole change?' (No.)"),
         dict(prompt="Not enough parts: 2 4/8 − 7/8.", svg=pic(mb(8, 2, 4, xp=7), E(M(2, 4, 8), MINUS, (7, 8), "=", M(None, None, 8))), work="", a="1 5/8",
              notes="ASK: 'Are there enough eighths?' (No, only 4.) 'Break a whole.' Cross out 4, then 3 more from the full bar. Count: 1 whole and 5 eighths."),
-        dict(wide=True, prompt="4 2/6 − 5/6 on a number line. Partition 5/6 into 2/6 and 3/6.",
+        dict(wide=True, prompt="4 2/6 − 5/6 on a number line. Break apart 5/6 into 2/6 and 3/6.",
              svg=row(fnl(6, 2, lo=3, start=8, jump=-5, w=460, fs=24, marks={8: M(4, 2, 6)}), E(M(4, 2, 6), MINUS, (5, 6), "=", M(None, None, 6)), gap=24),
              work=f'<p class="frame">4 2/6 − 2/6 = {BOX} · then − 3/6 = {BOX}</p>', a="4 2/6 − 2/6 = 4, 4 − 3/6 = 3 3/6",
-             notes="SAY: 'Jump back 2/6 to reach 4. That is part of 5/6. 3/6 more to go.' Jump back 3/6: 3 3/6. Students say: 'I partitioned 5/6 into 2/6 and 3/6.'"),
+             notes="SAY: 'Jump back 2/6 to reach 4. That is part of 5/6. 3/6 more to go.' Jump back 3/6: 3 3/6. Students say: 'I broken apart 5/6 into 2/6 and 3/6.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Find 4 1/3 − 2.", svg=pic(mb(3, 4, 1, xw=2, h=26), E(M(4, 1, 3), MINUS, "2", "=", M(None, None, None), fs=30)), work="", a="2 1/3"),
@@ -61,14 +61,14 @@ L = dict(
         dict(stars=2, prompt="Cross out 6/8. Find 2 3/8 − 6/8.", svg=pic(mb(8, 2, 3, write=True), E(M(2, 3, 8), MINUS, (6, 8), "=", M(None, None, 8))), work="", a="1 5/8"),
         dict(stars=2, prompt="A plank of wood is 4 2/5 m long. Rashid cuts off 4/5 m. How long is the plank now?", svg=mb(5, 4, 2, h=26, write=True),
              work=f'<p class="frame">The plank is {BOX} m long.</p>', a="3 3/5 m"),
-        dict(stars=3, prompt="Use Nouf's method: partition 7/9. Find 2 2/9 − 7/9.", svg=pic(pwf((7, 9), [(2, 9), None], r=40, fs=22), E(M(2, 2, 9), MINUS, (7, 9), "=", M(None, None, 9), fs=30)),
+        dict(stars=3, prompt="Use Nouf's method: break apart 7/9. Find 2 2/9 − 7/9.", svg=pic(pwf((7, 9), [(2, 9), None], r=40, fs=22), E(M(2, 2, 9), MINUS, (7, 9), "=", M(None, None, 9), fs=30)),
              work="", a="7/9 = 2/9 + 5/9. 2 2/9 − 2/9 = 2, 2 − 5/9 = 1 4/9"),
         dict(stars=3, prompt="Find the missing fraction.", svg=E(M(3, 8, 16), MINUS, (None, None), "=", M(2, 15, 16)), work="", a="9/16"),
     ],
     exit=[
         dict(wide=True, prompt="Find 4 5/6 − 3 and 4 5/6 − 3/6.", svg=pic(E(M(4, 5, 6), MINUS, "3", "=", M(None, None, None), fs=30), E(M(4, 5, 6), MINUS, (3, 6), "=", M(None, None, None), fs=30)),
              work="", a="1 5/6 · 4 2/6"),
-        dict(wide=True, prompt="Find 2 3/5 − 4/5. Partition 4/5 to help.", svg=E(M(2, 3, 5), MINUS, (4, 5), "=", M(None, None, 5)), work="", a="1 4/5"),
+        dict(wide=True, prompt="Find 2 3/5 − 4/5. Break apart 4/5 to help.", svg=E(M(2, 3, 5), MINUS, (4, 5), "=", M(None, None, 5)), work="", a="1 4/5"),
     ],
 )
 
@@ -83,13 +83,13 @@ L["guide"] = {
     "Warm-up": "",  # set by upgrade() below
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a mixed number: 3 2/6 = 3 and 2/6.</li><li>Mixed to improper: 2 2/3 = 8/3.</li><li>Subtract fractions: 5/6 − 4/6 = 1/6.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot convert 2 2/3 = 8/3 or read a mixed number, stay here. Run the instructional assistant pre-teach (circle full bars; 13/4 = 3 1/4).</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mixed number</b> = wholes and a fraction</li><li><b>partition</b> = split into parts</li><li><b>exchange</b> = break one whole into parts</li></ul>
-<h4>Teacher words</h4><ul><li>“Are you subtracting a whole, or a fraction?”</li><li>“If a whole is taken, does the fraction change?” (No.)</li><li>“Are there enough parts? If not, break a whole into parts.”</li><li>“How can you partition the fraction to count back to the whole?”</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mixed number</b> = wholes and a fraction</li><li><b>break apart</b> = split into parts</li><li><b>exchange</b> = break one whole into parts</li></ul>
+<h4>Teacher words</h4><ul><li>“Are you subtracting a whole, or a fraction?”</li><li>“If a whole is taken, does the fraction change?” (No.)</li><li>“Are there enough parts? If not, break a whole into parts.”</li><li>“How can you break apart the fraction to count back to the whole?”</li></ul>
 <h4>Routine</h4><p>Read it, model it with bars, say the case (whole or fraction?), solve, justify.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Subtract a whole: the fraction stays.</li><li>Subtract a small fraction: the whole stays.</li><li>Fraction too big: exchange one whole, then subtract.</li></ol>
 <h4>Watch for</h4><ul><li><b>“1 1/4 − 3/4 is impossible” (Esraa):</b> “Break 1 whole into quarters: now there are 5/4.”</li><li><b>1 9/10 − 3/10 = 6/10:</b> “The whole stays: 1 6/10.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says “whole” or “fraction”; partner B crosses out; swap.</p>
-<h4>Watch for</h4><ul><li><b>2 1/6 − 4/6 = 1:</b> “Take 1/6, then 3/6 more from a broken whole: 1 3/6.”</li><li><b>One big jump on the number line:</b> partition to the whole first.</li></ul>
+<h4>Watch for</h4><ul><li><b>2 1/6 − 4/6 = 1:</b> “Take 1/6, then 3/6 more from a broken whole: 1 3/6.”</li><li><b>One big jump on the number line:</b> break apart to the whole first.</li></ul>
 <h4>If stuck</h4><p>Teach the three cases separately; simpler denominators first.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep fraction strips (one per whole) on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: subtract a whole (fraction stays), then a fraction (whole stays). Leave across-a-whole and the ★★★ number line methods until the two simple cases are secure.</p>""",
@@ -98,7 +98,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I subtract the whole number; the fraction stays the same.” · “There aren't enough parts, so I break one whole.”</p><h4>Support</h4><p>Fraction strips and a number line.</p>""",
 }
-L["learn_guide"] = _gd(point="First decide: am I taking a whole or a fraction? Break a whole only if there aren't enough parts.", ell="Pre-teach: mixed number, partition, exchange. Stem: “There are ___ fully shaded bars and ___ sixths remaining.”",
+L["learn_guide"] = _gd(point="First decide: am I taking a whole or a fraction? Break a whole only if there aren't enough parts.", ell="Pre-teach: mixed number, break apart, exchange. Stem: “There are ___ fully shaded bars and ___ sixths remaining.”",
                        student="“I subtract the whole number; the fraction stays the same.” · “I subtract the fraction; the whole number stays the same.”",
                        tier2="Model before procedure: fraction strips, one per whole; cross out a whole strip or break one into parts.")
 for p, g in zip(L["prereq"], [
@@ -143,8 +143,8 @@ for p, g in zip(L["wedo"], [
         ell="Frame: “There are not enough ___, so I break one whole.”",
         tier2="Cut a real strip into eighths.",
         watch="Writing 2 3/8 (taking 4 from 7). Response: “You need to take 7 eighths, not give 3 back.”"),
-    _gd(point="Partition 5/6 into 2/6 and 3/6 to count back across 4.", say="“Jump back to 4 first.”", student="“I partitioned 5/6 into 2/6 and 3/6.”",
-        ell="Teach “jump back” with a hand jumping left. Frame: “I partitioned ___ into ___ and ___.”",
+    _gd(point="Break apart 5/6 into 2/6 and 3/6 to count back across 4.", say="“Jump back to 4 first.”", student="“I broken apart 5/6 into 2/6 and 3/6.”",
+        ell="Teach “jump back” with a hand jumping left. Frame: “I broken apart ___ into ___ and ___.”",
         tier2="Draw each sixth as a small jump and count 5 jumps out loud.",
         watch="One big jump that miscounts. Response: “Stop at 4. How many sixths are left to take?”"),
 ]): p["guide"] = g
@@ -187,10 +187,10 @@ for p, g in zip(L["youdo"], [
         ell="Pre-teach “plank”, “cuts off” and “m (meters)” with a picture and a chopping gesture.",
         tier2="Use the bars: cross out 2 fifths, then 2 fifths from a full bar.",
         watch="Writing 4 2/5 − 4/5 = 4 2/5 (impossible). Response: “Break a whole into fifths.”"),
-    _gd(point="★★★ Partition the fraction to reach a whole.",
-        steps="1. Partition 7/9 into 2/9 and 5/9. 2. 2 2/9 − 2/9 = 2. 3. 2 − 5/9 = 1 4/9. 4. Check: 2/9 + 5/9 = 7/9.",
+    _gd(point="★★★ Break apart the fraction to reach a whole.",
+        steps="1. Break apart 7/9 into 2/9 and 5/9. 2. 2 2/9 − 2/9 = 2. 3. 2 − 5/9 = 1 4/9. 4. Check: 2/9 + 5/9 = 7/9.",
         tell="“First take just enough to land on a whole number. Then take the rest.”",
-        ell="Frame: “I partitioned 7/9 into ___ and ___.”",
+        ell="Frame: “I broken apart 7/9 into ___ and ___.”",
         tier2="Count back on a ninths number line, stopping at 2.",
         watch="Writing 2 5/9 (only taking 2/9). Response: “You still have 5/9 to take away.”",
         reveals="Uses a part-whole to bridge. Skip if overloaded."),
@@ -209,7 +209,7 @@ for p, g in zip(L["exit"], [
         watch="Writing 4 2/6 for the first, or 1 5/6 for the second. Note who changes the wrong part.",
         reveals="Students who change the wrong part need the two simple cases again tomorrow."),
     _gd(point="Subtract across a whole.",
-        ell="Point to “partition” on the word wall before students start.",
+        ell="Point to “break apart” on the word wall before students start.",
         tier2="Strips allowed; no prompt to break a whole.",
         watch="Writing 2 1/5 (subtracting 3 from 4). Note who does not break a whole.",
         reveals="2 3/5 − 4/5 = 1 4/5."),
@@ -258,7 +258,7 @@ upgrade(L, warm4=[
     ],
     "exit": [
         dict(intro="In this problem we take 3 wholes, then 3/6, from 4 5/6.", steps=["4 5/6 − 3: the fraction stays: 1 5/6.", "4 5/6 − 3/6: the whole stays: 4 2/6."], tools=[MX(4, 5, 6)]),
-        dict(intro="In this problem we subtract 4/5 from 2 3/5.", steps=["Only 3 fifths: partition 4/5 into 3/5 and 1/5.", "2 3/5 − 3/5 = 2.", "2 − 1/5 = 1 4/5."], tools=[MX(2, 3, 5), {"k": "numberline", "from": 1, "to": 3, "den": 5}]),
+        dict(intro="In this problem we subtract 4/5 from 2 3/5.", steps=["Only 3 fifths: break apart 4/5 into 3/5 and 1/5.", "2 3/5 − 3/5 = 2.", "2 − 1/5 = 1 4/5."], tools=[MX(2, 3, 5), {"k": "numberline", "from": 1, "to": 3, "den": 5}]),
     ],
 })
 

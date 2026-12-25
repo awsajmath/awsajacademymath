@@ -295,7 +295,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the apples.", steps=["Touch each apple.", "Say one number for each apple.", "The last number is how many: 6."],
           point="The last number we say tells how many: 6 apples, 2 rows of 3.", ell="Frame: “There are 6 apples.”", tier2="Put a counter on each apple.",
           watch="Counting an apple twice. Response: “Touch each apple once.”", tools=[{"k": "objects", "kind": "apple", "n": 6, "color": "red"}],
-          support=_S(["Put a counter on each apple.", "Move each one as you count: 1 to 6."], ["Draw 6 dots.", "Tick each dot as you count."],
+          support=_S(["Put a counter on each apple.", "Move each one as you count: 1 to 6."], ["Draw 6 dots.", "Check off each dot as you count."],
                      "“The last number tells how many: 6.”", [{"k": "objects", "kind": "apple", "n": 6, "color": "red"}, {"k": "dotcards", "n": 6}])),
     _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the teddy."],
           point="The heavier one pushes its side of the balance down.", ell="Frame: “The teddy is heavier.” Push a hand down for “heavier”.",

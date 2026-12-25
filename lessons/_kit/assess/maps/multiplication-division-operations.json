@@ -3619,7 +3619,7 @@
    "slug": "g5-factors",
    "old": "requires: g5-primes-to-100, g4-factors | chain: g4-factors > g3-factor-pairs > g2-use-arrays > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
    "new": "requires: g4-factors | ladder: g4-factors > g3-factor-pairs > g2-use-arrays > g1-use-arrays > k-make-arrays > pk-grouping",
-   "why": "Old link g5-primes-to-100 is backwards: primes need factors."
+   "why": "Old link g5-primes-to-100 is backward: primes need factors."
   },
   {
    "slug": "g5-introduction-to-long-division",

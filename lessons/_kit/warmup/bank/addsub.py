@@ -622,7 +622,7 @@ def pattern(skill, grade, level, rng):
     if back:
         pic = P.machine('?', f'{sgn(op)} {d}', f'{out}')
         ans, prompt = a, f'{out} comes out. What number went in?'
-        steps = [S('Work backwards: do the opposite.', f'{"−" if add else "+"} {d}'),
+        steps = [S('Work backward: do the opposite.', f'{"−" if add else "+"} {d}'),
                  S(f'Only the {nm} digit changes.', f'{out} {"−" if add else "+"} {d} = {a}'), S(f'{a} went in.', str(a))]
         mis = f'{out + d if add else out - d}: did the same as the machine, not the opposite.'
     else:

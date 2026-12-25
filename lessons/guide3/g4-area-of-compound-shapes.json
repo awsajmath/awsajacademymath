@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the area of a 5 by 3 rectangle on a cm grid?",
    "look_for": {
     "right": "5: 15 cm² · 6: 42 · 7: 36 m²",

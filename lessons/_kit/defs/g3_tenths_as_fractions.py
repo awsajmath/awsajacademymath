@@ -285,7 +285,7 @@ for p, g in zip(L["youdo"], [
         point="★★★ Parts of tenths make 10/10, 1 whole.",
         tell="“How many more tenths make 10 tenths?”", ell="Frame: “2 tenths and 5 tenths and ___ tenths make 10 tenths.”",
         tier2="Count on from 7 to 10 on fingers.", watch="Writing 7. Response: “7 tenths are here. How many more to make 10?”",
-        reveals="Partitions 1 whole into tenths."),
+        reveals="Breaks apart 1 whole into tenths."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we write the tenths shaded and not shaded.",

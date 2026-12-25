@@ -15,7 +15,7 @@ TRK = lambda f, t, hide=(): {"k": "numbertrack", "from": f, "to": t, **({"hide":
 
 WARM4 = [
     Wm(wq("How many stars?", group("star", 8, s=40, per=4), "{B}"), "8", "Count the stars.", "Count", "fluency"),
-    Wm(wq("How many cups fill the jug?", cups_fill("jug", 3, s=0.5), "{B} cups"), "3", "How many cups fill the jug?", "Capacity", "last week"),
+    Wm(wq("How many cups fill the pitcher?", cups_fill("jug", 3, s=0.5), "{B} cups"), "3", "How many cups fill the pitcher?", "Capacity", "last week"),
     Wm(wq("What comes next?", trk([27, 28, 29, None], cell=64, h=60, fs=30)), "30", "27, 28, 29, ___", "Count to 50", "last month"),
     Wm(wq("Add.", domino(6, 3, s=30), "6 + 3 = {B}"), "9", "6 + 3 = ___", "Add within 10", "last term"),
 ]
@@ -75,7 +75,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will put things in order with first, next, before and after."
-finish_warm(L, WARM4, "Give counters for boxes 1 and 4, cups and a jug for box 2 and a number track for box 3.")
+finish_warm(L, WARM4, "Give counters for boxes 1 and 4, cups and a pitcher for box 2 and a number track for box 3.")
 
 L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 6 · Step 1 · Before and after"
 L["guide_url"] = ""
@@ -102,7 +102,7 @@ L["guide"] = guide(
     exits=["Wake up before school: uses before.", "Wake up, breakfast, bed: orders a day."],
     show="Show Rashid's muddle: bed, getting dressed, lunch. “Is this right? What is the right order? How do you know?”",
     stems="“First, I ___. Next, I ___. Finally, I ___.” “Before ___, I ___.” “After ___, I ___.”",
-    support="Routine picture cards, a class visual timetable, a number track.",
+    support="Routine picture cards, a class visual schedule, a number track.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: before, after and next.",
                       point="Things in a day happen in an order. The one that happens earlier is before; the one that happens later is after.",
@@ -238,11 +238,11 @@ L["warm4_guides"] = [
          watch="Counting a star twice. Response: “Touch and move each one.”", tools=[{"k": "objects", "kind": "star", "n": 8}],
          support=_S(["Put 8 counters on the stars.", "Move each counter off as you count it.", "Say the last number: 8."], ["Draw a dot on each star as you count: 4 and 4."],
                     "“The last number tells how many. 4 and 4 make 8.”", [{"k": "objects", "kind": "star", "n": 8}, {"k": "tenframe", "count": 8}])),
-    _lgd(intro="In this box we find how many cups fill the jug.", steps=["Count the cups: 1, 2, 3.", "3 cups fill the jug.", "Write 3."],
-         point="We measure the jug with cups: we count how many cups of water it holds.", ell="Frame: “___ cups fill the jug.”", tier2="Pour 3 small cups into a real jug.",
-         watch="Writing 1 (the jug). Response: “Count the cups.”", tools=[{"k": "jug", "value": 3, "max": 5, "step": 1, "unit": "cups"}],
-         support=_S(["Fill a jug with water from small cups.", "Count each cup as you pour: 1, 2, 3."], ["Draw 3 cups and ring them: they fill 1 jug."],
-                    "“3 cups of water fill the jug, so the jug holds 3 cups.”", [{"k": "jug", "value": 3, "max": 5, "step": 1, "unit": "cups"}])),
+    _lgd(intro="In this box we find how many cups fill the pitcher.", steps=["Count the cups: 1, 2, 3.", "3 cups fill the pitcher.", "Write 3."],
+         point="We measure the pitcher with cups: we count how many cups of water it holds.", ell="Frame: “___ cups fill the pitcher.”", tier2="Pour 3 small cups into a real pitcher.",
+         watch="Writing 1 (the pitcher). Response: “Count the cups.”", tools=[{"k": "jug", "value": 3, "max": 5, "step": 1, "unit": "cups"}],
+         support=_S(["Fill a pitcher with water from small cups.", "Count each cup as you pour: 1, 2, 3."], ["Draw 3 cups and ring them: they fill 1 pitcher."],
+                    "“3 cups of water fill the pitcher, so the pitcher holds 3 cups.”", [{"k": "jug", "value": 3, "max": 5, "step": 1, "unit": "cups"}])),
     _lgd(intro="In this box we find the number after 29.", steps=["Read 27, 28, 29.", "Say the next number: 30.", "Write 30."],
          point="After 29 the ones are full: 3 tens make thirty.", ell="Frame: “After 29 comes ___.”", tier2="Count along a number track with a finger.",
          watch="Writing 20 or 210. Response: “29, then a new ten: thirty.”", tools=[NT(25, 32, 29)],

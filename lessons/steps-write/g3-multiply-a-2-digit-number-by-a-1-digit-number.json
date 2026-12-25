@@ -81,14 +81,14 @@
  "exit-0": {
   "goal": "We find: 34 × 6 = .",
   "steps": [
-   "Partition 34: 30 + 4.",
+   "Break apart 34: 30 + 4.",
    "4 × 6 = 24. 30 × 6 = 180.",
    "24 + 180 = 204.",
    "So 34 × 6 = 204."
   ],
   "why": "Multiplying each part by 6 and adding gives the same as multiplying all of 34.",
   "say": [
-   "Partition 34: 30 + 4.",
+   "Break apart 34: 30 + 4.",
    "Multiply each part by 6.",
    "Add the parts: 204."
   ],
@@ -117,14 +117,14 @@
  "ido-0": {
   "goal": "We find: 21 × 4 = .",
   "steps": [
-   "Partition 21: 20 + 1.",
+   "Break apart 21: 20 + 1.",
    "1 × 4 = 4. 20 × 4 = 80.",
    "4 + 80 = 84.",
    "So 21 × 4 = 84."
   ],
   "why": "Multiplying each part by 4 and adding gives the same as multiplying all of 21.",
   "say": [
-   "Partition 21: 20 + 1.",
+   "Break apart 21: 20 + 1.",
    "Multiply each part by 4.",
    "Add the parts: 84."
   ],
@@ -166,14 +166,14 @@
  "wedo-0": {
   "goal": "We find: 5 × 32 = .",
   "steps": [
-   "Partition 32: 30 + 2.",
+   "Break apart 32: 30 + 2.",
    "30 × 5 = 150. 2 × 5 = 10.",
    "150 + 10 = 160.",
    "So 5 × 32 = 160."
   ],
   "why": "Multiplying each part by 5 and adding gives the same as multiplying all of 32.",
   "say": [
-   "Partition 32: 30 + 2.",
+   "Break apart 32: 30 + 2.",
    "Multiply each part by 5.",
    "Add the parts: 160."
   ],
@@ -200,14 +200,14 @@
   "goal": "We find: how much money 56 tickets at QR 5 make.",
   "steps": [
    "The story is 56 × 5.",
-   "Partition 56: 50 + 6.",
+   "Break apart 56: 50 + 6.",
    "6 × 5 = 30. 50 × 5 = 250.",
    "30 + 250 = 280.",
    "So the tickets make QR 280."
   ],
   "why": "Multiplying each part by 5 and adding gives the same as multiplying all of 56.",
   "say": [
-   "Partition 56: 50 + 6.",
+   "Break apart 56: 50 + 6.",
    "Multiply each part by 5.",
    "Add the parts: 280."
   ],
@@ -216,14 +216,14 @@
  "youdo-0": {
   "goal": "We find: 4 × 23 = .",
   "steps": [
-   "Partition 23: 20 + 3.",
+   "Break apart 23: 20 + 3.",
    "3 × 4 = 12. 20 × 4 = 80.",
    "12 + 80 = 92.",
    "So 4 × 23 = 92."
   ],
   "why": "Multiplying each part by 4 and adding gives the same as multiplying all of 23.",
   "say": [
-   "Partition 23: 20 + 3.",
+   "Break apart 23: 20 + 3.",
    "Multiply each part by 4.",
    "Add the parts: 92."
   ],
@@ -249,14 +249,14 @@
  "youdo-2": {
   "goal": "We find: 52 × 5 = .",
   "steps": [
-   "Partition 52: 50 + 2.",
+   "Break apart 52: 50 + 2.",
    "50 × 5 = 250. 2 × 5 = 10.",
    "250 + 10 = 260.",
    "So 52 × 5 = 260."
   ],
   "why": "Multiplying each part by 5 and adding gives the same as multiplying all of 52.",
   "say": [
-   "Partition 52: 50 + 2.",
+   "Break apart 52: 50 + 2.",
    "Multiply each part by 5.",
    "Add the parts: 260."
   ],
@@ -265,14 +265,14 @@
  "youdo-3": {
   "goal": "We find: 38 × 6 = .",
   "steps": [
-   "Partition 38: 30 + 8.",
+   "Break apart 38: 30 + 8.",
    "30 × 6 = 180. 8 × 6 = 48.",
    "180 + 48 = 228.",
    "So 38 × 6 = 228."
   ],
   "why": "Multiplying each part by 6 and adding gives the same as multiplying all of 38.",
   "say": [
-   "Partition 38: 30 + 8.",
+   "Break apart 38: 30 + 8.",
    "Multiply each part by 6.",
    "Add the parts: 228."
   ],
@@ -448,14 +448,14 @@
   "goal": "We find: how much money 67 pens at QR 4 make.",
   "steps": [
    "The story is 67 × 4.",
-   "Partition 67: 60 + 7.",
+   "Break apart 67: 60 + 7.",
    "7 × 4 = 28. 60 × 4 = 240.",
    "28 + 240 = 268.",
    "So the pens make QR 268."
   ],
   "why": "Multiplying each part by 4 and adding gives the same as multiplying all of 67.",
   "say": [
-   "Partition 67: 60 + 7.",
+   "Break apart 67: 60 + 7.",
    "Multiply each part by 4.",
    "Add the parts: 268."
   ],

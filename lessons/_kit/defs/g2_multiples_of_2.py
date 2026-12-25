@@ -198,7 +198,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Read the numbers given. 2. Take away 2 each time. 3. Check with the 12 and the 6.",
         tell="“The numbers get smaller. Take 2 each time.”",
         ell="Gesture down for “back”. Frame: “___ take away 2 is ___.”",
-        tier2="Number line in 2s; jump backwards with a finger.",
+        tier2="Number line in 2s; jump backward with a finger.",
         watch="Writing 15 after 16. Response: “Back in 2s, not 1s. 16 take 2 is…?”"),
     _gd(point="Groups of 2 to a × fact.",
         steps="1. Count the groups. 2. Each group has 2. 3. Count in 2s to the total. 4. Write “groups × 2”.",
@@ -386,7 +386,7 @@ sup(L, {
         _ones(194),
     ],
     "wedo": [
-        S(["Jump on a number track in 2s from 72: 74, 76, 78, 80.", "Jump back in 2s from 106: 104, 102, 100."], ["Draw jumps of 2 forwards, then backwards."],
+        S(["Jump on a number track in 2s from 72: 74, 76, 78, 80.", "Jump back in 2s from 106: 104, 102, 100."], ["Draw jumps of 2 forward, then backward."],
           "“On: add 2. Back: take 2.”", [TRACK(68, 82, hide=[74, 76, 78, 80]), TRACK(108, 98, hide=[104, 102, 100])]),
         S(["Put a counter on every 2nd square of a 1 to 30 square.", "Look down the columns: the counters line up."], ["Shade 2, 4, 6 ... 30. Look at the last digit."],
           "“They end in 0, 2, 4, 6 or 8.”", [HUND(window=[1, 30], multiples=2)]),

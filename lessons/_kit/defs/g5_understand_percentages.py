@@ -155,7 +155,7 @@ attach(L, {
     "ido": [
         N("In this problem we find the percent shaded.", "Order does not matter: 3 full columns are 30, then 19 single squares: 49 out of 100 = 49%.",
           ["Count the full columns: 10, 20, 30.", "Count on the single squares: 31 ... 49.", "Say “49 out of 100 is 49%.”"],
-          "Point to the % sign: “percent: out of 100.”", "Tick each square as you count it.", "Counting only full columns. Response: “Count every shaded square.”",
+          "Point to the % sign: “percent: out of 100.”", "Check off each square as you count it.", "Counting only full columns. Response: “Count every shaded square.”",
           say="“How many parts out of 100 are shaded?”", tools=[DG(49)]),
         N("In this problem we split 100% into 4 parts.", "The whole bar is 100%. 4 equal parts, so each part is 100 ÷ 4 = 25%. 4 × 25% = 100%.",
           ["The whole is 100%.", "4 equal parts: 100 ÷ 4 = 25.", "Write 25% in each part.", "Check: 25 + 25 + 25 + 25 = 100."],
@@ -258,7 +258,7 @@ _cards("prereq", [
     _sup(["Count the shaded squares: 2 columns of 10 and 3 more: 23.", "23 hundredths = 0.23."], ["Hundred square with 23 shaded."], "“2 tenths and 3 hundredths.”", [DG(23)]),
     _sup(["Lay a tenths strip with 6 shaded over a hundred square.", "Each tenth covers 10 small squares: 60."], ["Hundred square: 6 columns shaded."], "“1 tenth is 10 hundredths.”", [FB(10, 6), DG(60)]),
 ])
-_cards("ido", [HS(49, "The squares are not in order: count them in 10s with a pencil tick."), BP(4, 1, "We find 1 part: 100 ÷ 4 = 25%.")])
+_cards("ido", [HS(49, "The squares are not in order: count them in 10s with a pencil check."), BP(4, 1, "We find 1 part: 100 ÷ 4 = 25%.")])
 _cards("wedo", [BP(10, 6, "Dana counted parts, not percent: each part is 10%, so 60%."), HS(38), BP(5, 3),
                 _sup(["Use a 100% strip cut into 4 parts of 25%.", "75% = 3 parts: 50% + 25% and 3 × 25% work.", "100% − 20% = 80%, not 75%."],
                      ["Bar of 100% in quarters; shade 3."], "“Check each one on the bar.”", [FB(4, 3), DG(75)])])

@@ -184,7 +184,7 @@ def jars(n, label, w=70, h=80, gap=14, per_row=6):
 
 
 def split_tree(top, left, right, w=240, fs=28):
-    """a partition tree: top number splits into two parts (None = a box to write in)."""
+    """a break-apart tree: top number splits into two parts (None = a box to write in)."""
     def node(x, y, v):
         if v is None:
             return f'<rect x="{x-34}" y="{y-24}" width="68" height="48" rx="6" fill="white" stroke="#222" stroke-width="2.2"/>'

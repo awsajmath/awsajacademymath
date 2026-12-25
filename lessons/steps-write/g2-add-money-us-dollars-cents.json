@@ -314,7 +314,7 @@
  "ido-0": {
   "goal": "We find: how much Dana spends.",
   "steps": [
-   "Partition each price into riyals and dirhams.",
+   "Break apart each price into riyals and dirhams.",
    "Riyals: 2 + 2 = 4.",
    "Dirhams: add 20 and 15.",
    "So 20 + 15 = 35. The total is QR 4 and 35 dh."
@@ -337,7 +337,7 @@
    "see": [
     ["Read the story two times. Look at the 2 books. Read each price.", {"k": "own"}],
     ["Dana pays for both books. Draw a bar with the 2 prices. Find the total.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[220, "QR 2 and 20 dh", "o"], [215, "QR 2 and 15 dh", "g"]]}]}]],
-    ["Partition each price. Write the riyals and the dirhams in a table.", [{"k": "own", "h": 150}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["book 1", "2", "20"], ["book 2", "2", "15"], ["total", "?", "?"]], "first": true}]],
+    ["Break apart each price. Write the riyals and the dirhams in a table.", [{"k": "own", "h": 150}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["book 1", "2", "20"], ["book 2", "2", "15"], ["total", "?", "?"]], "first": true}]],
     ["Add the riyals: 2 + 2. The dirhams stay in their own column.", [{"k": "own", "h": 150, "marks": [["path", "M12,78 H129 V106 H12 Z", "r"], ["path", "M167,78 H284 V106 H167 Z", "r"]]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["book 1", "2", "20"], ["book 2", "2", "15"], ["total", "?", "?"]], "first": true, "hc": [1]}]],
     ["So add the dirhams too: 20 + 15. Write the total in QR and dh.", [{"k": "own", "h": 150, "marks": [["path", "M9,108 H132 V138 H9 Z", "r"], ["path", "M164,108 H287 V138 H164 Z", "r"]]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["book 1", "2", "20"], ["book 2", "2", "15"], ["total", "?", "?"]], "first": true, "hc": [2]}]]
    ]
@@ -347,7 +347,7 @@
  "youdo-3": {
   "goal": "We find: the total at the top of the bar.",
   "steps": [
-   "Partition each price into riyals and dirhams.",
+   "Break apart each price into riyals and dirhams.",
    "Riyals: 2 + 3 = 5.",
    "Dirhams: add 50 and 40.",
    "So 50 + 40 = 90. The total is QR 5 and 90 dh."
@@ -370,7 +370,7 @@
    "see": [
     ["Look at the bar. The 2 parts are QR 2 and 50 dh, and QR 3 and 40 dh.", {"k": "own", "marks": [["path", "M4,74 H304 V144 H4 Z", "r"]]}],
     ["The top is the whole. It is as long as the 2 parts together. Add.", {"k": "own", "marks": [["t", 154, 39, "?", "r", 34]]}],
-    ["Partition each part. Write the riyals and the dirhams in a table.", [{"k": "own", "h": 150, "marks": [["t", 154, 39, "?", "r", 34]]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["part 1", "2", "50"], ["part 2", "3", "40"], ["total", "?", "?"]], "first": true}]],
+    ["Break apart each part. Write the riyals and the dirhams in a table.", [{"k": "own", "h": 150, "marks": [["t", 154, 39, "?", "r", 34]]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["part 1", "2", "50"], ["part 2", "3", "40"], ["total", "?", "?"]], "first": true}]],
     ["So add the riyals. Then add the dirhams. Write the total at the top.", [{"k": "tab", "head": ["", "QR", "dh"], "rows": [["part 1", "2", "50"], ["part 2", "3", "40"], ["total", "?", "?"]], "first": true}, {"k": "own", "marks": [["t", 154, 39, "?", "r", 34]]}]]
    ]
   },
@@ -379,7 +379,7 @@
  "youdo-1": {
   "goal": "We find: the total cost.",
   "steps": [
-   "Partition each price into riyals and dirhams.",
+   "Break apart each price into riyals and dirhams.",
    "Riyals: 3 + 2 = 5.",
    "Dirhams: add 20 and 40.",
    "So 20 + 40 = 60. The total is QR 5 and 60 dh."
@@ -402,7 +402,7 @@
    "see": [
     ["Look at the 2 prices. We want the cost of both.", {"k": "own"}],
     ["Draw a bar with the 2 prices. Find the total.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[320, "QR 3 and 20 dh", "o"], [240, "QR 2 and 40 dh", "g"]]}]}]],
-    ["Partition each price. Write the riyals and the dirhams in a table.", [{"k": "own", "h": 150}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["ball", "3", "20"], ["car", "2", "40"], ["total", "?", "?"]], "first": true}]],
+    ["Break apart each price. Write the riyals and the dirhams in a table.", [{"k": "own", "h": 150}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["ball", "3", "20"], ["car", "2", "40"], ["total", "?", "?"]], "first": true}]],
     ["So add the riyals. Then add the dirhams. Write the total cost.", [{"k": "own", "h": 150}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["ball", "3", "20"], ["car", "2", "40"], ["total", "?", "?"]], "first": true, "hr": [2]}]]
    ]
   },

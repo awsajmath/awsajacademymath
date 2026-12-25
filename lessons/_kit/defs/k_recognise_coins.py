@@ -150,7 +150,7 @@ def _find(coins, v, how="find"):
     k = coins.count(v)
     if how == "count":
         con = [f"Lay out paper coins: {', '.join(str(c) for c in coins)} dh.", f"Read each coin. Move every {v} dh coin to a tray.", f"Count the tray: {k}."]
-        vis = [f"Read each coin aloud.", f"Put a tick on each {v} dh coin.", f"Count the ticks: {k}."]
+        vis = [f"Read each coin aloud.", f"Put a tick mark on each {v} dh coin.", f"Count the tick marks: {k}."]
         say = f"“Read the number first. Only the {v} dh coins count. There are {k}.”"
     else:
         con = [f"Lay out paper coins: {', '.join(str(c) for c in coins)} dh.", "Touch each coin and read its number.", f"Pick up the coin that says {v}."]

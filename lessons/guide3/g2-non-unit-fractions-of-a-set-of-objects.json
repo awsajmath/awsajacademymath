@@ -18,7 +18,7 @@
   {"n": 16, "say": "Divide 20 by 4, then multiply by 3.", "ask": "What is 3/4 of 20?", "look_for": {"right": "15 (20 ÷ 4 = 5, 3 × 5 = 15)", "mistake": "Writes 5: finds one fourth and stops."}},
   {"n": 17, "say": "Find each amount, then circle the ones that make 6.", "ask": "Which ones equal 6?", "look_for": {"right": "2/3 of 9, 3/4 of 8 and 3/5 of 10 ( 2/5 of 20 is 8)", "mistake": "Misses 3/5 of 10: stops after the first two."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "Which ones equal 6?", "look_for": {"right": "1: 8 · 2: 15 (20 ÷ 4 = 5, 3 × 5 = 15) · 3: 2/3 of 9, 3/4 of 8 and 3/5 of 10 (2/5 of 20 is 8)", "mistake": "3: misses 3/5 of 10: stops after the first two."}},
-  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is 3/4 of 16?", "look_for": {"right": "16 ÷ 4 = 4. 3 × 4 = 12.", "mistake": "Writing 4: one part."}},
+  {"n": 19, "say": "Work alone, then check how you feel.", "ask": "What is 3/4 of 16?", "look_for": {"right": "16 ÷ 4 = 4. 3 × 4 = 12.", "mistake": "Writing 4: one part."}},
   {"n": 20, "say": "Look at which number Yousef divides by.", "ask": "Do you agree with Yousef?", "look_for": {"right": "Disagree. Divide by 3 (the denominator): 6. Multiply by 2 (the numerator): 12.", "mistake": "Agrees: mixes up the numerator and the denominator."}},
   {"n": 21, "say": "Share 8 into 4 equal parts, then take 3 parts.", "ask": "What is 3/4 of 8?", "look_for": {"right": "6 (8 ÷ 4 = 2, 3 × 2 = 6)", "mistake": "Writing 2: one part."}},
   {"n": 22, "say": "Share 20 into 5 equal parts, then take 2 parts.", "ask": "What is 2/5 of 20?", "look_for": {"right": "8", "mistake": "Writes 4: finds one fifth and stops before taking 2 parts."}},

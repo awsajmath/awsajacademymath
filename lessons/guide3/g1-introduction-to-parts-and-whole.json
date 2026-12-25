@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What comes after 60 in 10s?", "look_for": {"right": "1: 14 · 2: 7 cm · 3: 70 · 4: 5 vertices", "mistake": "Box 2: reads the ruler from 1, not 0."}},
   {"n": 4, "say": "Look at our path: today we find the whole and the parts.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to continue a pattern made by turning a shape.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about parts.", "ask": "Which number is the whole?", "look_for": {"right": "5: 10 · 6: 5 · 7: part", "mistake": "6: writes 32, putting 3 and 2 side by side."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "What is 3 + 2?", "look_for": {"right": "5: 10 · 6: 5 · 7: part", "mistake": "7: says whole because the slice is pizza."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "What is 3 + 2?", "look_for": {"right": "5: 10 · 6: 5 · 7: part", "mistake": "7: says whole because the slice is pizza."}},
   {"n": 7, "say": "The parts join to make the whole.", "ask": "If the house is the whole, is the door a part?", "look_for": {"right": "Yes. The door is a part of the house.", "mistake": "Says No: thinks a part must be cut off the whole."}},
   {"n": 8, "say": "Ask if it is in the whole.", "ask": "Is the car part of the house?", "look_for": {"right": "door, window, roof", "mistake": "Circles the tree and the car."}},
   {"n": 9, "say": "The whole is on top.", "ask": "What is the whole?", "look_for": {"right": "The whole is 12. The parts are 4 and 8.", "mistake": "Says 4 is the whole: reads the first number in the bottom bar."}},

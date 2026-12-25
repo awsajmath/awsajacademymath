@@ -55,7 +55,7 @@ L = dict(
                    "ASK: 'What will come out?' Take 2 strawberries out. SAY: 'The same and the same again. Double 1 is 2.'"),
         dict(prompt="Put 4 dots into the doubling pot. What comes out?", svg=_pot(die(4, s=80)),
              a="2 dice of 4: 8 dots. “Double 4 is 8.”",
-             notes="Put in a dice of 4. ASK: 'Predict: what comes out?' Take out 2 dice of 4. Count all: 8. All say: 'Double 4 is 8.'"),
+             notes="Put in a die of 4. ASK: 'Predict: what comes out?' Take out 2 dice of 4. Count all: 8. All say: 'Double 4 is 8.'"),
     ],
     wedo=[
         dict(prompt="Put 3 cubes into the doubling pot. What comes out?", svg=_pot(_cubes(3, s=44)),
@@ -265,7 +265,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the ducks.", steps=["Touch each duck.", "Say one number for each duck.", "The last number is how many: 5."],
           point="The last number we say tells how many: 5.", ell="Frame: “There are 5 ducks.”", tier2="Put a counter on each duck.",
           watch="Counting a duck twice. Response: “Touch each duck once.”", tools=[{"k": "dotcards", "n": 5}],
-          support=_S(["Put a counter on each duck.", "Move each one as you count: 1 to 5."], ["Draw 5 dots.", "Tick each dot as you count."],
+          support=_S(["Put a counter on each duck.", "Move each one as you count: 1 to 5."], ["Draw 5 dots.", "Check off each dot as you count."],
                      "“The last number tells how many: 5.”", [{"k": "dotcards", "n": 5}, {"k": "tenframe", "count": 5, "frames": 1}])),
     _gd26(intro="In this box we find the pair of socks.", steps=["Look at each pair.", "Are both socks the same?", "Circle the 2 red socks."],
           point="A pair is 2 things that are the same.", ell="Frame: “2 red socks. They are a pair.”", tier2="Use 2 real socks.",

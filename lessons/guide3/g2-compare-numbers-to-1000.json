@@ -18,11 +18,11 @@
   {"n": 16, "say": "The hundreds are the same, so compare the tens.", "ask": "Which sign goes between 757 and 747?", "look_for": {"right": "757 > 747", "mistake": "Writes =: sees 7 hundreds and 7 ones and stops."}},
   {"n": 17, "say": "Look at the hundreds, and remember 66 has no hundreds.", "ask": "Which numbers are less than 718?", "look_for": {"right": "634, 715 and 66", "mistake": "Misses 66: does not see that 66 has no hundreds."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "Which numbers are less than 718?", "look_for": {"right": "1: 295 < 372 · 2: 757 > 747 · 3: 634, 715 and 66", "mistake": "Circles 720 for 3: looks at the 7 hundreds only."}},
-  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "Which sign goes between 538 and 583?", "look_for": {"right": "1: 538 < 583 · 2: 540 and 454", "mistake": "Writes > for 1: compares the ones, 8 and 3, not the tens."}},
+  {"n": 19, "say": "Work alone, then check how you feel.", "ask": "Which sign goes between 538 and 583?", "look_for": {"right": "1: 538 < 583 · 2: 540 and 454", "mistake": "Writes > for 1: compares the ones, 8 and 3, not the tens."}},
   {"n": 20, "say": "Compare the hundreds, not the number of counters.", "ask": "Which number is greater?", "look_for": {"right": "A (203 > 198)", "mistake": "Choosing B because it has more counters."}},
   {"n": 21, "say": "The hundreds are the same, so compare the tens.", "ask": "Which sign goes between 614 and 641?", "look_for": {"right": "614 < 641", "mistake": "Writes > because 4 ones is more than 1 one."}},
   {"n": 22, "say": "Find the total of 300 + 90 + 2 first.", "ask": "Which sign goes between 392 and 300 + 90 + 2?", "look_for": {"right": "= (300 + 90 + 2 = 392)", "mistake": "Writing > because there are more digits."}},
   {"n": 23, "say": "Look at the hundreds first.", "ask": "Which number is the greatest?", "look_for": {"right": "849", "mistake": "Circling 498 because of the 9 tens."}},
-  {"n": 24, "say": "Compare the hundreds in 200 and 185.", "ask": "Which film is longer?", "look_for": {"right": "Film A. 200 has 2 hundreds; 185 has 1 hundred.", "mistake": "Choosing Film B because of the 8 tens."}},
+  {"n": 24, "say": "Compare the hundreds in 200 and 185.", "ask": "Which movie is longer?", "look_for": {"right": "Movie A. 200 has 2 hundreds; 185 has 1 hundred.", "mistake": "Choosing Movie B because of the 8 tens."}},
   {"n": 25, "say": "The hundreds are the same, so compare the tens.", "ask": "What digit makes it true?", "look_for": {"right": "0 or 1 (the tens must be less than 2)", "mistake": "Writes 3: makes 634, which is more than 621."}}
  ]}

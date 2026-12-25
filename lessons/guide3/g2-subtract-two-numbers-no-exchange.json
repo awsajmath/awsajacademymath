@@ -17,7 +17,7 @@
   {"n": 15, "say": "Line up the ones under the ones.", "ask": "Is 849 − 36 = 813 true?", "look_for": {"right": "True: 9 − 6 = 3, 4 − 3 = 1, 8 hundreds stay", "mistake": "Circles False: lines up 36 under 84."}},
   {"n": 16, "say": "Find each missing digit, then add to check.", "ask": "What are the missing digits?", "look_for": {"right": "4 and 6 · 867 − 324 = 543 · 543 + 324 = 867", "mistake": "Writes 10 for a digit: adds 7 + 3, not subtracts."}},
   {"n": 17, "say": "Let's check your You Do answers.", "ask": "What are the missing digits in problem 3?", "look_for": {"right": "1: 533 · 2: True · 3: 867 − 324 = 543", "mistake": "Writes 10 for a digit: adds 7 + 3."}},
-  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 678 − 345?", "look_for": {"right": "333", "mistake": "Writes 1,023: adds 678 and 345 instead of taking away."}},
+  {"n": 18, "say": "Work alone, then check how you feel.", "ask": "What is 678 − 345?", "look_for": {"right": "333", "mistake": "Writes 1,023: adds 678 and 345 instead of taking away."}},
   {"n": 19, "say": "Do the ones first in each one.", "ask": "What is 697 − 254?", "look_for": {"right": "35 · 443", "mistake": "Writes 951 for 697 − 254: adds in every column."}},
   {"n": 20, "say": "Take away the ones first, then the tens, then the hundreds.", "ask": "What is the answer?", "look_for": {"right": "370", "mistake": "Leaves the ones place blank: writes 37."}},
   {"n": 21, "say": "Check if each top digit is big enough.", "ask": "Which calculations need no exchange?", "look_for": {"right": "685 − 432 and 394 − 160", "mistake": "Circles 571 − 238: misses 1 − 8."}},

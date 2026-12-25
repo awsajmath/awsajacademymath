@@ -77,7 +77,7 @@
   "answer": "24/4 = 6"
  },
  "warm-2": {
-  "goal": "We find: the volume of the cuboid.",
+  "goal": "We find: the volume of the rectangular prism.",
   "steps": [
    "1 layer: 6 × 2 = 12 cubes.",
    "There are 3 layers. Multiply by 3: 12 × 3.",
@@ -145,10 +145,10 @@
   "why": "Both angles make 180° with the same angle, so they are equal.",
   "say": [
    "b faces 62 degrees.",
-   "Vertically opposite angles are equal.",
+   "Vertical angles are equal.",
    "b is 62 degrees."
   ],
-  "answer": "b = 62°, because vertically opposite angles are equal.",
+  "answer": "b = 62°, because vertical angles are equal.",
   "pic": {
    "fp": "1ybt090",
    "make": [
@@ -173,7 +173,7 @@
   "steps": [
    "The 2 lines are straight and they cross.",
    "Angle b faces 35° across the point.",
-   "These are vertically opposite angles, and they are equal.",
+   "These are vertical angles, and they are equal.",
    "So b = 35°."
   ],
   "why": "Turn an angle half a turn around the crossing point. It fits on the angle across from it.",
@@ -182,7 +182,7 @@
    "Facing angles are equal.",
    "b is 35 degrees."
   ],
-  "answer": "b = 35°, because vertically opposite angles are equal.",
+  "answer": "b = 35°, because vertical angles are equal.",
   "pic": {
    "fp": "1ybt090",
    "make": [
@@ -212,10 +212,10 @@
   "why": "Both angles make 180° with the same angle, so they are equal.",
   "say": [
    "d faces 110 degrees.",
-   "Vertically opposite angles are equal.",
+   "Vertical angles are equal.",
    "d is 110 degrees."
   ],
-  "answer": "d = 110°, because vertically opposite angles are equal.",
+  "answer": "d = 110°, because vertical angles are equal.",
   "pic": {
    "fp": "1ybt0aw",
    "make": [
@@ -240,7 +240,7 @@
   "steps": [
    "The 2 lines are straight and they cross.",
    "Angle a faces 48° across the point.",
-   "These are vertically opposite angles, and they are equal.",
+   "These are vertical angles, and they are equal.",
    "So a = 48°."
   ],
   "why": "Turn an angle half a turn around the crossing point. It fits on the angle across from it.",
@@ -249,7 +249,7 @@
    "Facing angles are equal.",
    "a is 48 degrees."
   ],
-  "answer": "a = 48°, because vertically opposite angles are equal.",
+  "answer": "a = 48°, because vertical angles are equal.",
   "pic": {
    "fp": "1ybt082",
    "make": [
@@ -279,10 +279,10 @@
   "why": "Both angles make 180° with the same angle, so they are equal.",
   "say": [
    "a faces 105 degrees.",
-   "Vertically opposite angles are equal.",
+   "Vertical angles are equal.",
    "a is 105 degrees."
   ],
-  "answer": "a = 105°, because vertically opposite angles are equal.",
+  "answer": "a = 105°, because vertical angles are equal.",
   "pic": {
    "fp": "1ybt082",
    "make": [
@@ -307,16 +307,16 @@
   "steps": [
    "The 2 lines are straight and they cross.",
    "Angle a faces 140° across the point.",
-   "These are vertically opposite angles, and they are equal.",
+   "These are vertical angles, and they are equal.",
    "So a = 140°."
   ],
   "why": "Turn an angle half a turn around the crossing point. It fits on the angle across from it.",
   "say": [
    "a faces 140 degrees.",
-   "Vertically opposite angles are equal.",
+   "Vertical angles are equal.",
    "a is 140 degrees."
   ],
-  "answer": "a = 140°, because vertically opposite angles are equal.",
+  "answer": "a = 140°, because vertical angles are equal.",
   "pic": {
    "fp": "1ybt082",
    "make": [
@@ -342,14 +342,14 @@
    "c faces a across the point. They are equal.",
    "So a = 180 − 62 = 118 and c is the same. a = 118° and c = 118°."
   ],
-  "why": "Angles on a straight line make 180°. Vertically opposite angles are equal.",
+  "why": "Angles on a straight line make 180°. Vertical angles are equal.",
   "say": [
    "a and 62 make 180.",
    "a is 118 degrees.",
    "c faces a.",
    "c is 118 degrees too."
   ],
-  "answer": "a = 118° (straight line) and c = 118° (vertically opposite a).",
+  "answer": "a = 118° (straight line) and c = 118° (vertical angles a).",
   "pic": {
    "fp": "1rpw1h1",
    "make": [
@@ -370,22 +370,22 @@
   "fill": ["118", "118"]
  },
  "ido-2": {
-  "goal": "We decide: are the 2 marked angles vertically opposite?",
+  "goal": "We decide: are the 2 marked angles vertical angles?",
   "steps": [
-   "Vertically opposite angles need 2 straight lines that cross.",
+   "Vertical angles need 2 straight lines that cross.",
    "The flat line is straight.",
    "The other line bends at the point. It is not straight.",
-   "So the angles are not vertically opposite. Circle No."
+   "So the angles are not vertical angles. Circle No."
   ],
   "why": "If a line bends at the point, the 2 angles are not the same size.",
   "say": [
    "One line is straight.",
    "One line bends.",
-   "Not vertically opposite."
+   "Not vertical angles."
   ],
   "answer": "No. One line is bent, so there are not 2 straight lines.",
   "pic": {
-   "fp": "9iyo5o",
+   "fp": "1ps4wf",
    "make": [
     ["Lay a ruler along the flat line. The line stays on the ruler. It is straight.", {"k": "own", "crop": [-10, 0, 432, 308], "marks": [["path", "M386.0,177.2L26.0,177.2L26.0,197.2L386.0,197.2ZM38.0,177.2L38.0,185.2M53.0,177.2L53.0,185.2M68.0,177.2L68.0,185.2M83.0,177.2L83.0,185.2M98.0,177.2L98.0,185.2M113.0,177.2L113.0,185.2M128.0,177.2L128.0,185.2M143.0,177.2L143.0,185.2M158.0,177.2L158.0,185.2M173.0,177.2L173.0,185.2M188.0,177.2L188.0,185.2M203.0,177.2L203.0,185.2M218.0,177.2L218.0,185.2M233.0,177.2L233.0,185.2M248.0,177.2L248.0,185.2M263.0,177.2L263.0,185.2M278.0,177.2L278.0,185.2M293.0,177.2L293.0,185.2M308.0,177.2L308.0,185.2M323.0,177.2L323.0,185.2M338.0,177.2L338.0,185.2M353.0,177.2L353.0,185.2M368.0,177.2L368.0,185.2", "g"]]}],
     ["Lay the ruler along the other line, from the top. Look below the point. Does the line stay on the ruler?", {"k": "own", "crop": [-10, 0, 432, 320], "marks": [["path", "M292.0,32.3L134.5,305.1L151.8,315.1L309.3,42.3ZM140.5,294.7L147.4,298.7M148.0,281.7L154.9,285.7M155.5,268.7L162.4,272.7M163.0,255.7L169.9,259.7M170.5,242.7L177.4,246.7M178.0,229.8L184.9,233.8M185.5,216.8L192.4,220.8M193.0,203.8L199.9,207.8M200.5,190.8L207.4,194.8M208.0,177.8L214.9,181.8M215.5,164.8L222.4,168.8M223.0,151.8L229.9,155.8M230.5,138.8L237.4,142.8M238.0,125.8L244.9,129.8M245.5,112.8L252.4,116.8M253.0,99.9L259.9,103.9M260.5,86.9L267.4,90.9M268.0,73.9L274.9,77.9M275.5,60.9L282.4,64.9M283.0,47.9L289.9,51.9", "g"]]}],
@@ -402,7 +402,7 @@
   }
  },
  "wedo-2": {
-  "goal": "We find: all the pairs of vertically opposite angles.",
+  "goal": "We find: all the pairs of vertical angles.",
   "steps": [
    "a and b are side by side on a line. No.",
    "a and c are across the point. Yes.",
@@ -410,7 +410,7 @@
    "c and d are side by side on a line. No.",
    "So circle 2 pairs: a and c, b and d."
   ],
-  "why": "Vertically opposite angles face each other across the crossing point.",
+  "why": "Vertical angles face each other across the crossing point.",
   "say": [
    "Look across the point.",
    "a faces c.",
@@ -418,7 +418,7 @@
   ],
   "answer": "The pairs are a and c, and b and d.",
   "pic": {
-   "fp": "1e662v3",
+   "fp": "1ytevso",
    "make": [
     ["Trace angle a on paper. Cut the paper out.", {"k": "own", "marks": [["path", "M186.1,144.9A10.9,10.9 0 0 0 185.1,142.9M189.2,144.9A13.8,13.8 0 0 0 186.9,140.4M192.2,144.9A16.7,16.7 0 0 0 188.6,137.9M195.2,144.9A19.6,19.6 0 0 0 190.3,135.5M198.1,144.9A22.5,22.5 0 0 0 192.0,133.1M201.1,144.9A25.4,25.4 0 0 0 193.7,130.6M204.0,144.9A28.3,28.3 0 0 0 195.3,128.2M206.9,144.9A31.2,31.2 0 0 0 197.0,125.8M209.9,144.9A34.1,34.1 0 0 0 198.7,123.5M212.8,144.9A37.0,37.0 0 0 0 200.4,121.1M215.7,144.9A39.9,39.9 0 0 0 202.0,118.7M218.6,144.9A42.8,42.8 0 0 0 203.7,116.3M221.5,144.9A45.7,45.7 0 0 0 205.4,113.9", "o"]]}],
     ["Hold the paper at the crossing point. Turn it half a turn. Which letter is under the paper now?", {"k": "own", "marks": [["path", "M186.1,144.9A10.9,10.9 0 0 0 185.1,142.9M189.2,144.9A13.8,13.8 0 0 0 186.9,140.4M192.2,144.9A16.7,16.7 0 0 0 188.6,137.9M195.2,144.9A19.6,19.6 0 0 0 190.3,135.5M198.1,144.9A22.5,22.5 0 0 0 192.0,133.1M201.1,144.9A25.4,25.4 0 0 0 193.7,130.6M204.0,144.9A28.3,28.3 0 0 0 195.3,128.2M206.9,144.9A31.2,31.2 0 0 0 197.0,125.8M209.9,144.9A34.1,34.1 0 0 0 198.7,123.5M212.8,144.9A37.0,37.0 0 0 0 200.4,121.1M215.7,144.9A39.9,39.9 0 0 0 202.0,118.7M218.6,144.9A42.8,42.8 0 0 0 203.7,116.3M221.5,144.9A45.7,45.7 0 0 0 205.4,113.9", "o"], ["path", "M232.8,119.3A64,64 0 0 1 141.6,202.9M156.6,203.5L141.6,202.9M148.5,216.2L141.6,202.9", "r"]]}],
@@ -443,7 +443,7 @@
    "z faces x. They are equal.",
    "So x = 180 − 125 = 55. x = 55°, y = 125° and z = 55°."
   ],
-  "why": "Angles on a straight line make 180°. Vertically opposite angles are equal.",
+  "why": "Angles on a straight line make 180°. Vertical angles are equal.",
   "say": [
    "x and 125 make 180.",
    "x is 55 degrees.",
@@ -478,7 +478,7 @@
    "c faces a. They are equal.",
    "So a = 180 − 64 = 116. a = 116°, b = 64° and c = 116°."
   ],
-  "why": "Angles on a straight line make 180°. Vertically opposite angles are equal.",
+  "why": "Angles on a straight line make 180°. Vertical angles are equal.",
   "say": [
    "a and 64 make 180.",
    "a is 116 degrees.",
@@ -513,7 +513,7 @@
    "a and b are on a straight line. They make 180°.",
    "So b = 180 − 70 = 110. a = 70° and b = 110°."
   ],
-  "why": "Vertically opposite angles are equal, and angles on a straight line make 180°.",
+  "why": "Vertical angles are equal, and angles on a straight line make 180°.",
   "say": [
    "Half of 140 is 70.",
    "a is 70 degrees.",
@@ -530,7 +530,7 @@
    ],
    "see": [
     ["Look at the 2 angles marked a. Together they make 140°. They face each other.", {"k": "own", "marks": [["path", "M182.9,163.0A8.0,8.0 0 0 0 182.1,161.9M186.1,163.0A10.9,10.9 0 0 0 183.2,158.8M189.2,163.0A13.8,13.8 0 0 0 184.3,156.0M192.2,163.0A16.7,16.7 0 0 0 185.3,153.1M195.2,163.0A19.6,19.6 0 0 0 186.3,150.3M198.1,163.0A22.5,22.5 0 0 0 187.3,147.6M201.1,163.0A25.4,25.4 0 0 0 188.3,144.8M204.0,163.0A28.3,28.3 0 0 0 189.3,142.0M206.9,163.0A31.2,31.2 0 0 0 190.3,139.3M209.9,163.0A34.1,34.1 0 0 0 191.3,136.5M212.8,163.0A37.0,37.0 0 0 0 192.3,133.8M215.7,163.0A39.9,39.9 0 0 0 193.3,131.1M218.6,163.0A42.8,42.8 0 0 0 194.3,128.3M221.5,163.0A45.7,45.7 0 0 0 195.3,125.6", "o"], ["path", "M169.1,171.0A8.0,8.0 0 0 0 169.9,172.1M165.9,171.0A10.9,10.9 0 0 0 168.8,175.2M162.8,171.0A13.8,13.8 0 0 0 167.7,178.0M159.8,171.0A16.7,16.7 0 0 0 166.7,180.9M156.8,171.0A19.6,19.6 0 0 0 165.7,183.7M153.9,171.0A22.5,22.5 0 0 0 164.7,186.4M150.9,171.0A25.4,25.4 0 0 0 163.7,189.2M148.0,171.0A28.3,28.3 0 0 0 162.7,192.0M145.1,171.0A31.2,31.2 0 0 0 161.7,194.7M142.1,171.0A34.1,34.1 0 0 0 160.7,197.5M139.2,171.0A37.0,37.0 0 0 0 159.7,200.2M136.3,171.0A39.9,39.9 0 0 0 158.7,202.9M133.4,171.0A42.8,42.8 0 0 0 157.7,205.7M130.5,171.0A45.7,45.7 0 0 0 156.7,208.4", "o"], ["ring", 219.0, 95.30000000000001, 48, 54], ["ring", 85.0, 189.1, 48, 54]]}],
-    ["Vertically opposite angles are equal. Draw a bar for 140°. Cut it into 2 equal parts.", [{"k": "own", "h": 240, "marks": [["path", "M182.9,163.0A8.0,8.0 0 0 0 182.1,161.9M186.1,163.0A10.9,10.9 0 0 0 183.2,158.8M189.2,163.0A13.8,13.8 0 0 0 184.3,156.0M192.2,163.0A16.7,16.7 0 0 0 185.3,153.1M195.2,163.0A19.6,19.6 0 0 0 186.3,150.3M198.1,163.0A22.5,22.5 0 0 0 187.3,147.6M201.1,163.0A25.4,25.4 0 0 0 188.3,144.8M204.0,163.0A28.3,28.3 0 0 0 189.3,142.0M206.9,163.0A31.2,31.2 0 0 0 190.3,139.3M209.9,163.0A34.1,34.1 0 0 0 191.3,136.5M212.8,163.0A37.0,37.0 0 0 0 192.3,133.8M215.7,163.0A39.9,39.9 0 0 0 193.3,131.1M218.6,163.0A42.8,42.8 0 0 0 194.3,128.3M221.5,163.0A45.7,45.7 0 0 0 195.3,125.6", "o"], ["path", "M169.1,171.0A8.0,8.0 0 0 0 169.9,172.1M165.9,171.0A10.9,10.9 0 0 0 168.8,175.2M162.8,171.0A13.8,13.8 0 0 0 167.7,178.0M159.8,171.0A16.7,16.7 0 0 0 166.7,180.9M156.8,171.0A19.6,19.6 0 0 0 165.7,183.7M153.9,171.0A22.5,22.5 0 0 0 164.7,186.4M150.9,171.0A25.4,25.4 0 0 0 163.7,189.2M148.0,171.0A28.3,28.3 0 0 0 162.7,192.0M145.1,171.0A31.2,31.2 0 0 0 161.7,194.7M142.1,171.0A34.1,34.1 0 0 0 160.7,197.5M139.2,171.0A37.0,37.0 0 0 0 159.7,200.2M136.3,171.0A39.9,39.9 0 0 0 158.7,202.9M133.4,171.0A42.8,42.8 0 0 0 157.7,205.7M130.5,171.0A45.7,45.7 0 0 0 156.7,208.4", "o"]]}, {"k": "bar", "rows": [{"parts": [[70, "a", "o"], [70, "a", "o"]], "top": "140°"}]}]],
+    ["Vertical angles are equal. Draw a bar for 140°. Cut it into 2 equal parts.", [{"k": "own", "h": 240, "marks": [["path", "M182.9,163.0A8.0,8.0 0 0 0 182.1,161.9M186.1,163.0A10.9,10.9 0 0 0 183.2,158.8M189.2,163.0A13.8,13.8 0 0 0 184.3,156.0M192.2,163.0A16.7,16.7 0 0 0 185.3,153.1M195.2,163.0A19.6,19.6 0 0 0 186.3,150.3M198.1,163.0A22.5,22.5 0 0 0 187.3,147.6M201.1,163.0A25.4,25.4 0 0 0 188.3,144.8M204.0,163.0A28.3,28.3 0 0 0 189.3,142.0M206.9,163.0A31.2,31.2 0 0 0 190.3,139.3M209.9,163.0A34.1,34.1 0 0 0 191.3,136.5M212.8,163.0A37.0,37.0 0 0 0 192.3,133.8M215.7,163.0A39.9,39.9 0 0 0 193.3,131.1M218.6,163.0A42.8,42.8 0 0 0 194.3,128.3M221.5,163.0A45.7,45.7 0 0 0 195.3,125.6", "o"], ["path", "M169.1,171.0A8.0,8.0 0 0 0 169.9,172.1M165.9,171.0A10.9,10.9 0 0 0 168.8,175.2M162.8,171.0A13.8,13.8 0 0 0 167.7,178.0M159.8,171.0A16.7,16.7 0 0 0 166.7,180.9M156.8,171.0A19.6,19.6 0 0 0 165.7,183.7M153.9,171.0A22.5,22.5 0 0 0 164.7,186.4M150.9,171.0A25.4,25.4 0 0 0 163.7,189.2M148.0,171.0A28.3,28.3 0 0 0 162.7,192.0M145.1,171.0A31.2,31.2 0 0 0 161.7,194.7M142.1,171.0A34.1,34.1 0 0 0 160.7,197.5M139.2,171.0A37.0,37.0 0 0 0 159.7,200.2M136.3,171.0A39.9,39.9 0 0 0 158.7,202.9M133.4,171.0A42.8,42.8 0 0 0 157.7,205.7M130.5,171.0A45.7,45.7 0 0 0 156.7,208.4", "o"]]}, {"k": "bar", "rows": [{"parts": [[70, "a", "o"], [70, "a", "o"]], "top": "140°"}]}]],
     ["140 ÷ 2 = ? This is one a.", [{"k": "own", "h": 240, "marks": [["path", "M182.9,163.0A8.0,8.0 0 0 0 182.1,161.9M186.1,163.0A10.9,10.9 0 0 0 183.2,158.8M189.2,163.0A13.8,13.8 0 0 0 184.3,156.0M192.2,163.0A16.7,16.7 0 0 0 185.3,153.1M195.2,163.0A19.6,19.6 0 0 0 186.3,150.3M198.1,163.0A22.5,22.5 0 0 0 187.3,147.6M201.1,163.0A25.4,25.4 0 0 0 188.3,144.8M204.0,163.0A28.3,28.3 0 0 0 189.3,142.0M206.9,163.0A31.2,31.2 0 0 0 190.3,139.3M209.9,163.0A34.1,34.1 0 0 0 191.3,136.5M212.8,163.0A37.0,37.0 0 0 0 192.3,133.8M215.7,163.0A39.9,39.9 0 0 0 193.3,131.1M218.6,163.0A42.8,42.8 0 0 0 194.3,128.3M221.5,163.0A45.7,45.7 0 0 0 195.3,125.6", "o"], ["path", "M169.1,171.0A8.0,8.0 0 0 0 169.9,172.1M165.9,171.0A10.9,10.9 0 0 0 168.8,175.2M162.8,171.0A13.8,13.8 0 0 0 167.7,178.0M159.8,171.0A16.7,16.7 0 0 0 166.7,180.9M156.8,171.0A19.6,19.6 0 0 0 165.7,183.7M153.9,171.0A22.5,22.5 0 0 0 164.7,186.4M150.9,171.0A25.4,25.4 0 0 0 163.7,189.2M148.0,171.0A28.3,28.3 0 0 0 162.7,192.0M145.1,171.0A31.2,31.2 0 0 0 161.7,194.7M142.1,171.0A34.1,34.1 0 0 0 160.7,197.5M139.2,171.0A37.0,37.0 0 0 0 159.7,200.2M136.3,171.0A39.9,39.9 0 0 0 158.7,202.9M133.4,171.0A42.8,42.8 0 0 0 157.7,205.7M130.5,171.0A45.7,45.7 0 0 0 156.7,208.4", "o"]]}, {"k": "bar", "rows": [{"parts": [[70, "?", "o"], [70, "?", "o"]], "top": "140°"}]}]],
     ["Look at a and b. They sit on one straight line. A straight line is 180°.", [{"k": "own", "h": 240, "marks": [["path", "M182.9,163.0A8.0,8.0 0 0 0 182.1,161.9M186.1,163.0A10.9,10.9 0 0 0 183.2,158.8M189.2,163.0A13.8,13.8 0 0 0 184.3,156.0M192.2,163.0A16.7,16.7 0 0 0 185.3,153.1M195.2,163.0A19.6,19.6 0 0 0 186.3,150.3M198.1,163.0A22.5,22.5 0 0 0 187.3,147.6M201.1,163.0A25.4,25.4 0 0 0 188.3,144.8M204.0,163.0A28.3,28.3 0 0 0 189.3,142.0M206.9,163.0A31.2,31.2 0 0 0 190.3,139.3M209.9,163.0A34.1,34.1 0 0 0 191.3,136.5M212.8,163.0A37.0,37.0 0 0 0 192.3,133.8M215.7,163.0A39.9,39.9 0 0 0 193.3,131.1M218.6,163.0A42.8,42.8 0 0 0 194.3,128.3M221.5,163.0A45.7,45.7 0 0 0 195.3,125.6", "o"], ["path", "M174.6,159.1A8.0,8.0 0 0 0 169.1,163.0M175.7,156.1A10.9,10.9 0 0 0 165.9,163.0M176.8,153.2A13.8,13.8 0 0 0 162.8,163.0M177.8,150.4A16.7,16.7 0 0 0 159.8,163.0M178.8,147.6A19.6,19.6 0 0 0 156.8,163.0M179.8,144.8A22.5,22.5 0 0 0 153.9,163.0M180.8,142.1A25.4,25.4 0 0 0 150.9,163.0M181.8,139.3A28.3,28.3 0 0 0 148.0,163.0M182.8,136.6A31.2,31.2 0 0 0 145.1,163.0M183.8,133.8A34.1,34.1 0 0 0 142.1,163.0M184.8,131.1A37.0,37.0 0 0 0 139.2,163.0M185.8,128.3A39.9,39.9 0 0 0 136.3,163.0M186.8,125.6A42.8,42.8 0 0 0 133.4,163.0M187.8,122.9A45.7,45.7 0 0 0 130.5,163.0", "g"], ["line", 321.0, 167.0, 31.0, 167.0, "r"]]}, {"k": "bar", "rows": [{"parts": [[70, "a", "o"], [110, "b", "g"]], "top": "180°"}]}]],
     ["So work out a first. Then take a away from 180 to find b.", [{"k": "own", "h": 240, "marks": [["path", "M182.9,163.0A8.0,8.0 0 0 0 182.1,161.9M186.1,163.0A10.9,10.9 0 0 0 183.2,158.8M189.2,163.0A13.8,13.8 0 0 0 184.3,156.0M192.2,163.0A16.7,16.7 0 0 0 185.3,153.1M195.2,163.0A19.6,19.6 0 0 0 186.3,150.3M198.1,163.0A22.5,22.5 0 0 0 187.3,147.6M201.1,163.0A25.4,25.4 0 0 0 188.3,144.8M204.0,163.0A28.3,28.3 0 0 0 189.3,142.0M206.9,163.0A31.2,31.2 0 0 0 190.3,139.3M209.9,163.0A34.1,34.1 0 0 0 191.3,136.5M212.8,163.0A37.0,37.0 0 0 0 192.3,133.8M215.7,163.0A39.9,39.9 0 0 0 193.3,131.1M218.6,163.0A42.8,42.8 0 0 0 194.3,128.3M221.5,163.0A45.7,45.7 0 0 0 195.3,125.6", "o"], ["path", "M169.1,171.0A8.0,8.0 0 0 0 169.9,172.1M165.9,171.0A10.9,10.9 0 0 0 168.8,175.2M162.8,171.0A13.8,13.8 0 0 0 167.7,178.0M159.8,171.0A16.7,16.7 0 0 0 166.7,180.9M156.8,171.0A19.6,19.6 0 0 0 165.7,183.7M153.9,171.0A22.5,22.5 0 0 0 164.7,186.4M150.9,171.0A25.4,25.4 0 0 0 163.7,189.2M148.0,171.0A28.3,28.3 0 0 0 162.7,192.0M145.1,171.0A31.2,31.2 0 0 0 161.7,194.7M142.1,171.0A34.1,34.1 0 0 0 160.7,197.5M139.2,171.0A37.0,37.0 0 0 0 159.7,200.2M136.3,171.0A39.9,39.9 0 0 0 158.7,202.9M133.4,171.0A42.8,42.8 0 0 0 157.7,205.7M130.5,171.0A45.7,45.7 0 0 0 156.7,208.4", "o"], ["path", "M174.6,159.1A8.0,8.0 0 0 0 169.1,163.0M175.7,156.1A10.9,10.9 0 0 0 165.9,163.0M176.8,153.2A13.8,13.8 0 0 0 162.8,163.0M177.8,150.4A16.7,16.7 0 0 0 159.8,163.0M178.8,147.6A19.6,19.6 0 0 0 156.8,163.0M179.8,144.8A22.5,22.5 0 0 0 153.9,163.0M180.8,142.1A25.4,25.4 0 0 0 150.9,163.0M181.8,139.3A28.3,28.3 0 0 0 148.0,163.0M182.8,136.6A31.2,31.2 0 0 0 145.1,163.0M183.8,133.8A34.1,34.1 0 0 0 142.1,163.0M184.8,131.1A37.0,37.0 0 0 0 139.2,163.0M185.8,128.3A39.9,39.9 0 0 0 136.3,163.0M186.8,125.6A42.8,42.8 0 0 0 133.4,163.0M187.8,122.9A45.7,45.7 0 0 0 130.5,163.0", "g"]]}, {"k": "eq", "rows": ["140 ÷ 2 = a", "180 − a = b"]}]]
@@ -546,7 +546,7 @@
  "youdo-4": {
   "goal": "We decide: is Bilal right that a and b are equal?",
   "steps": [
-   "Vertically opposite angles are equal. They face each other.",
+   "Vertical angles are equal. They face each other.",
    "a and b do not face each other. They are side by side.",
    "a and b sit on one straight line.",
    "So circle False. a and b add to 180°."
@@ -576,14 +576,14 @@
   "fill": ["180"]
  },
  "youdo-5": {
-  "goal": "We find: the pictures with vertically opposite angles.",
+  "goal": "We find: the pictures with vertical angles.",
   "steps": [
    "A: 2 straight lines that cross. Yes.",
    "B: one line bends at the point. No.",
    "C: one line stops at the point. The lines do not cross. No.",
    "So circle A only."
   ],
-  "why": "We need 2 straight lines that cross to make vertically opposite angles.",
+  "why": "We need 2 straight lines that cross to make vertical angles.",
   "say": [
    "A has 2 straight lines.",
    "B has a bent line.",
@@ -592,14 +592,14 @@
   ],
   "answer": "Circle A only. B has a bent line, and the lines in C do not cross.",
   "pic": {
-   "fp": "7i6jxi",
+   "fp": "7a0t00",
    "make": [
     ["Lay a ruler along the leaning line in A. Does the line stay on the ruler?", {"k": "own", "crop": [-14, -12, 220, 250], "marks": [["path", "M141.4,10.5L56.9,156.8L66.4,162.3L150.8,16.0ZM60.2,151.2L64.0,153.4M64.3,144.1L68.0,146.3M68.4,137.0L72.1,139.2M72.4,129.9L76.2,132.1M76.5,122.9L80.3,125.0M80.6,115.8L84.4,118.0M84.7,108.7L88.5,110.9M88.8,101.6L92.6,103.8M92.9,94.5L96.7,96.7M97.0,87.5L100.7,89.6M101.1,80.4L104.8,82.6M105.1,73.3L108.9,75.5M109.2,66.2L113.0,68.4M113.3,59.1L117.1,61.3M117.4,52.1L121.2,54.2M121.5,45.0L125.3,47.2M125.6,37.9L129.4,40.1M129.7,30.8L133.4,33.0M133.8,23.7L137.5,25.9M137.8,16.7L141.6,18.8", "g"]]}],
     ["Do the same in B. Start at the top. Does the line stay on the ruler?", {"k": "own", "crop": [222, -12, 240, 250], "marks": [["path", "M387.6,20.2L302.0,168.4L311.6,173.9L397.1,25.7ZM305.3,162.7L309.1,164.9M309.5,155.5L313.3,157.7M313.6,148.3L317.4,150.5M317.7,141.2L321.6,143.4M321.9,134.0L325.7,136.2M326.0,126.8L329.8,129.0M330.2,119.7L334.0,121.9M334.3,112.5L338.1,114.7M338.4,105.3L342.3,107.5M342.6,98.1L346.4,100.3M346.7,91.0L350.5,93.2M350.9,83.8L354.7,86.0M355.0,76.6L358.8,78.8M359.1,69.5L363.0,71.7M363.3,62.3L367.1,64.5M367.4,55.1L371.2,57.3M371.6,47.9L375.4,50.2M375.7,40.8L379.5,43.0M379.8,33.6L383.7,35.8M384.0,26.4L387.8,28.6", "g"]]}],
     ["Lay the ruler along the line that goes up in C. Does the line go on past the flat line?", {"k": "own", "crop": [485, -12, 336, 250], "marks": [["path", "M655.9,11.8L655.9,178.9L670.9,178.9L670.9,11.8ZM655.9,169.9L661.9,169.9M655.9,158.6L661.9,158.6M655.9,147.4L661.9,147.4M655.9,136.2L661.9,136.2M655.9,124.9L661.9,124.9M655.9,113.7L661.9,113.7M655.9,102.5L661.9,102.5M655.9,91.2L661.9,91.2M655.9,80.0L661.9,80.0M655.9,68.8L661.9,68.8M655.9,57.5L661.9,57.5M655.9,46.3L661.9,46.3M655.9,35.1L661.9,35.1M655.9,23.8L661.9,23.8", "g"]]}]
    ],
    "see": [
-    ["Look at the 3 pictures. Vertically opposite angles need 2 straight lines that cross.", {"k": "own"}],
+    ["Look at the 3 pictures. Vertical angles need 2 straight lines that cross.", {"k": "own"}],
     ["Look at A. Trace both lines. Are both straight? Do they cross?", {"k": "own", "crop": [-14, -12, 220, 250], "marks": [["line", 174.9, 85.0, 16.9, 84.9, "r"], ["line", 135.4, 16.5, 56.4, 153.4, "g"]]}],
     ["Look at B. Trace the flat line. Then trace the other line down past the point.", {"k": "own", "crop": [222, -12, 240, 250], "marks": [["line", 439.8, 95.6, 243.2, 95.6, "r"], ["line", 387.9, 15.3, 341.5, 95.6, "g"], ["line", 341.5, 95.6, 270.5, 155.2, "g"]]}],
     ["Is that line in B straight? The dashed line shows the straight way.", {"k": "own", "crop": [222, -12, 240, 250], "marks": [["line", 439.8, 95.6, 243.2, 95.6, "r"], ["line", 387.9, 15.3, 341.5, 95.6, "g"], ["line", 341.5, 95.6, 270.5, 155.2, "g"], ["path", "M339.3,99.4L336.3,104.7M333.8,109.0L330.7,114.2M328.3,118.5L325.2,123.8M322.7,128.1L319.7,133.4M317.2,137.7L314.2,142.9M311.7,147.2L308.7,152.5M306.2,156.8L303.1,162.0M300.7,166.4L297.6,171.6", "p"]]}],
@@ -649,7 +649,7 @@
    "y is opposite 132°. Opposite angles are equal.",
    "So x = 180° − 132° = 48° and y = 132°."
   ],
-  "why": "Angles on a straight line make 180°. Vertically opposite angles are equal.",
+  "why": "Angles on a straight line make 180°. Vertical angles are equal.",
   "say": [
    "180 − 132 = 48.",
    "Opposite angles are equal.",

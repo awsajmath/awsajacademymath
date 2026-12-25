@@ -1,8 +1,8 @@
-"""Grade 1 · Draw pictograms (1-1).
+"""Grade 1 · Draw picture graphs (1-1).
 Sources: WRM Y2 Summer Block 3 (Statistics) Step 4 teaching slides, worksheet, answers, true or false, TA pre-teach and
-its Guide D teaching guide (Curriculum Hub). A pictogram shows data with one symbol for each item and always has a key
+its Guide D teaching guide (Curriculum Hub). A picture graph shows data with one symbol for each item and always has a key
 (1 symbol = 1). Draw from a table, a tally chart or a picture; same symbol, same size, in a line; a row with no symbols
-is 0. Assessment formats added: multiple choice, explain why, how many in all (1.MD.C.4). Pictures are our own: pictograms with
+is 0. Assessment formats added: multiple choice, explain why, how many in all (1.MD.C.4). Pictures are our own: picture graphs with
 a key and empty rows to draw in. Year build yb52 (24 Nov)."""
 import svg
 from lessons import yes_no
@@ -112,7 +112,7 @@ L["guide"] = guide(
                "<b>Draws a different symbol in each row:</b> “Use ONE symbol for every row.”"],
     talk="Partner A reads the number. Partner B draws the symbols and counts the row aloud. Swap for the next row.",
     wedo_watch=["<b>Reads an empty row as unfinished:</b> “No symbols means 0 chose it.”",
-                "<b>Draws tally marks in the pictogram:</b> “Count the tally first, then draw circles.”"],
+                "<b>Draws tally marks in the picture graph:</b> “Count the tally first, then draw circles.”"],
     stuck="Place a counter on the table for each one first, then draw a circle for each counter.",
     indep="Check every student's first ★ problem within 2 minutes. Counters on the tables. Read each table aloud.",
     skip="Protect: read the key, draw 1 symbol for each, count to check. Leave the ★★★ clue and total problems until drawing is secure.",
@@ -170,7 +170,7 @@ attach(L, {
           "Frame: “The tally shows 7, so I draw 7 circles.”", "Write the totals first.", "Counting the gate as 4. Response: “The gate is 5.”",
           tell="“Count the tally. Then draw.”", tools=[CT(7)]),
         N("In this problem we find what is missing.", "★★ No key: we cannot tell what 1 triangle shows.", ["Look for the key.", "Circle a key."],
-          "Frame: “It needs a key.”", "Show a pictogram with a key.", "Circling a symbol. Response: “What does 1 triangle show?”",
+          "Frame: “It needs a key.”", "Show a picture graph with a key.", "Circling a symbol. Response: “What does 1 triangle show?”",
           tell="“Every pictogram needs a key.”", tools=[GRID(10, 4)]),
         N("In this problem we check Saad's row.", "★★ 7 children need 7 circles; Saad drew 6.", ["Count Saad's circles: 6.", "7 children need 7.", "Circle No."],
           "Frame: “No. Saad needs 7 circles.”", "Count with a finger.", "Circling Yes. Response: “Count the circles.”",
@@ -213,7 +213,7 @@ def S(concrete, visual, say, tools, ideas=None):
 
 
 def DRAWP(cats, vals, unit, icon="circle", src="number"):
-    """support card: draw a 1-1 pictogram from the data."""
+    """support card: draw a 1-1 picture graph from the data."""
     rows = ", ".join(f"{c} {v}" for c, v in zip(cats, vals))
     first = "Count each tally first (the gate is 5). " if src == "tally" else ""
     return S([first + f"Put 1 counter in a line for each one: {rows}.", "Line the rows up from the left.", "Count each line to check."],

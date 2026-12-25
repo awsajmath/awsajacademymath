@@ -82,7 +82,7 @@
  "exit-0": {
   "goal": "We find: 7 × 3, 20 × 3 and 27 × 3.",
   "steps": [
-   "Partition 27: 20 + 7.",
+   "Break apart 27: 20 + 7.",
    "7 × 3 = 21.",
    "20 × 3 = 60.",
    "Add the parts: 60 + 21.",
@@ -90,7 +90,7 @@
   ],
   "why": "27 is 20 and 7, so 3 groups of 27 are 3 groups of 20 and 3 groups of 7.",
   "say": [
-   "Partition 27 into 20 and 7.",
+   "Break apart 27 into 20 and 7.",
    "Multiply each part by 3.",
    "60 + 21 = 81."
   ],
@@ -101,7 +101,7 @@
  "exit-1": {
   "goal": "We find: 45 × 3 = .",
   "steps": [
-   "Partition 45: 40 + 5.",
+   "Break apart 45: 40 + 5.",
    "5 × 3 = 15.",
    "40 × 3 = 120.",
    "Add the parts: 120 + 15.",
@@ -109,7 +109,7 @@
   ],
   "why": "45 is 40 and 5, so 3 groups of 45 are 3 groups of 40 and 3 groups of 5.",
   "say": [
-   "Partition 45 into 40 and 5.",
+   "Break apart 45 into 40 and 5.",
    "Multiply each part by 3.",
    "120 + 15 = 135."
   ],
@@ -121,7 +121,7 @@
   "goal": "We find: how many rolls are on 4 shelves of 24.",
   "steps": [
    "The story is 24 × 4.",
-   "Partition 24: 20 + 4.",
+   "Break apart 24: 20 + 4.",
    "4 × 4 = 16.",
    "20 × 4 = 80.",
    "Add the parts: 80 + 16 = 96.",
@@ -129,7 +129,7 @@
   ],
   "why": "24 is 20 and 4, so 4 groups of 24 are 4 groups of 20 and 4 groups of 4.",
   "say": [
-   "Partition 24 into 20 and 4.",
+   "Break apart 24 into 20 and 4.",
    "Multiply each part by 4.",
    "80 + 16 = 96."
   ],
@@ -138,7 +138,7 @@
  "ido-1": {
   "goal": "We find: 26 × 3 = .",
   "steps": [
-   "Partition 26: 20 + 6.",
+   "Break apart 26: 20 + 6.",
    "6 × 3 = 18.",
    "20 × 3 = 60.",
    "Add the parts: 60 + 18 = 78.",
@@ -146,7 +146,7 @@
   ],
   "why": "26 is 20 and 6, so 3 groups of 26 are 3 groups of 20 and 3 groups of 6.",
   "say": [
-   "Partition 26 into 20 and 6.",
+   "Break apart 26 into 20 and 6.",
    "Multiply each part by 3.",
    "60 + 18 = 78."
   ],
@@ -155,7 +155,7 @@
  "pre-2": {
   "goal": "We find: 23 × 2 = .",
   "steps": [
-   "Partition 23: 20 + 3.",
+   "Break apart 23: 20 + 3.",
    "3 × 2 = 6.",
    "20 × 2 = 40.",
    "Add the parts: 40 + 6 = 46.",
@@ -163,7 +163,7 @@
   ],
   "why": "23 is 20 and 3, so 2 groups of 23 are 2 groups of 20 and 2 groups of 3.",
   "say": [
-   "Partition 23 into 20 and 3.",
+   "Break apart 23 into 20 and 3.",
    "Multiply each part by 2.",
    "40 + 6 = 46."
   ],
@@ -172,7 +172,7 @@
  "wedo-2": {
   "goal": "We find: 10 × 4, 4 × 4 and 14 × 4.",
   "steps": [
-   "Partition 14: 10 + 4.",
+   "Break apart 14: 10 + 4.",
    "10 × 4 = 40.",
    "4 × 4 = 16.",
    "Add the parts: 40 + 16 = 56.",
@@ -180,7 +180,7 @@
   ],
   "why": "14 is 10 and 4, so 4 groups of 14 are 4 groups of 10 and 4 groups of 4.",
   "say": [
-   "Partition 14 into 10 and 4.",
+   "Break apart 14 into 10 and 4.",
    "Multiply each part by 4.",
    "40 + 16 = 56."
   ],
@@ -190,7 +190,7 @@
   "goal": "We find: how many marbles are in 5 jars of 23.",
   "steps": [
    "The story is 23 × 5.",
-   "Partition 23: 20 + 3.",
+   "Break apart 23: 20 + 3.",
    "5 × 3 = 15.",
    "5 × 20 = 100.",
    "Add the parts: 100 + 15 = 115.",
@@ -198,7 +198,7 @@
   ],
   "why": "23 is 20 and 3, so 5 groups of 23 are 5 groups of 20 and 5 groups of 3.",
   "say": [
-   "Partition 23 into 20 and 3.",
+   "Break apart 23 into 20 and 3.",
    "Multiply each part by 5.",
    "100 + 15 = 115."
   ],
@@ -207,7 +207,7 @@
  "youdo-1": {
   "goal": "We find: 3 × 4, 3 × 20 and 3 × 24.",
   "steps": [
-   "Partition 24: 20 + 4.",
+   "Break apart 24: 20 + 4.",
    "3 × 4 = 12.",
    "3 × 20 = 60.",
    "Add the parts: 60 + 12 = 72.",
@@ -215,7 +215,7 @@
   ],
   "why": "24 is 20 and 4, so 3 groups of 24 are 3 groups of 20 and 3 groups of 4.",
   "say": [
-   "Partition 24 into 20 and 4.",
+   "Break apart 24 into 20 and 4.",
    "Multiply each part by 3.",
    "60 + 12 = 72."
   ],
@@ -224,7 +224,7 @@
  "youdo-2": {
   "goal": "We find: 4 × 5, 4 × 30 and 35 × 4.",
   "steps": [
-   "Partition 35: 30 + 5.",
+   "Break apart 35: 30 + 5.",
    "4 × 5 = 20.",
    "4 × 30 = 120.",
    "Add the parts: 120 + 20 = 140.",
@@ -232,7 +232,7 @@
   ],
   "why": "35 is 30 and 5, so 4 groups of 35 are 4 groups of 30 and 4 groups of 5.",
   "say": [
-   "Partition 35 into 30 and 5.",
+   "Break apart 35 into 30 and 5.",
    "Multiply each part by 4.",
    "120 + 20 = 140."
   ],
@@ -241,7 +241,7 @@
  "youdo-3": {
   "goal": "We find: 3 × 17 = .",
   "steps": [
-   "Partition 17: 10 + 7.",
+   "Break apart 17: 10 + 7.",
    "7 × 3 = 21.",
    "10 × 3 = 30.",
    "Add the parts: 30 + 21 = 51.",
@@ -249,7 +249,7 @@
   ],
   "why": "17 is 10 and 7, so 3 groups of 17 are 3 groups of 10 and 3 groups of 7.",
   "say": [
-   "Partition 17 into 10 and 7.",
+   "Break apart 17 into 10 and 7.",
    "Multiply each part by 3.",
    "30 + 21 = 51."
   ],
@@ -258,7 +258,7 @@
  "youdo-4": {
   "goal": "We find: 34 × 4 = .",
   "steps": [
-   "Partition 34: 30 + 4.",
+   "Break apart 34: 30 + 4.",
    "4 × 4 = 16.",
    "30 × 4 = 120.",
    "Add the parts: 120 + 16 = 136.",
@@ -266,7 +266,7 @@
   ],
   "why": "34 is 30 and 4, so 4 groups of 34 are 4 groups of 30 and 4 groups of 4.",
   "say": [
-   "Partition 34 into 30 and 4.",
+   "Break apart 34 into 30 and 4.",
    "Multiply each part by 4.",
    "120 + 16 = 136."
   ],
@@ -275,7 +275,7 @@
  "youdo-5": {
   "goal": "We find: 25 × 5 = .",
   "steps": [
-   "Partition 25: 20 + 5.",
+   "Break apart 25: 20 + 5.",
    "5 × 5 = 25.",
    "20 × 5 = 100.",
    "Add the parts: 100 + 25 = 125.",
@@ -283,7 +283,7 @@
   ],
   "why": "25 is 20 and 5, so 5 groups of 25 are 5 groups of 20 and 5 groups of 5.",
   "say": [
-   "Partition 25 into 20 and 5.",
+   "Break apart 25 into 20 and 5.",
    "Multiply each part by 5.",
    "100 + 25 = 125."
   ],
@@ -475,7 +475,7 @@
  "youdo-9": {
   "goal": "We find: 10 × 5, 3 × 5 and 13 × 5.",
   "steps": [
-   "Partition 13: 10 + 3.",
+   "Break apart 13: 10 + 3.",
    "10 × 5 = 50.",
    "3 × 5 = 15.",
    "Add the parts: 50 + 15 = 65.",
@@ -483,7 +483,7 @@
   ],
   "why": "13 is 10 and 3, so 5 groups of 13 are 5 groups of 10 and 5 groups of 3.",
   "say": [
-   "Partition 13 into 10 and 3.",
+   "Break apart 13 into 10 and 3.",
    "Multiply each part by 5.",
    "50 + 15 = 65."
   ],

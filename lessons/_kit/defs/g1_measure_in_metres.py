@@ -49,7 +49,7 @@ def _stick_v(x, yg, P, k=0, w=22, label=True):
 
 
 def _tape_h(x, y, n, P, h=30):
-    """a horizontal meter tape 0 m .. n m: ticks every 10 cm, long ticks and labels at each meter."""
+    """a horizontal meter tape 0 m .. n m: tick marks every 10 cm, long tick marks and labels at each meter."""
     s = f'<rect x="{x - 6}" y="{y}" width="{n * P + 12}" height="{h}" fill="#fff8d6" stroke="{INK}" stroke-width="2.4"/>'
     for i in range(n * 10 + 1):
         tx = x + i * P / 10

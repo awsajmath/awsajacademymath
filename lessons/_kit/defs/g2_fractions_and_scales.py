@@ -2,8 +2,8 @@
 Sources: WRM Y3 Spring Block 3 (Fractions A) Step 6 teaching slides, worksheet, answers, TA pre-teach and its Guide D
 teaching guide (Curriculum Hub). A scale is a whole (1) split into equal parts, so a reading is a fraction of 1: the
 equal parts give the denominator, the parts up to the arrow or the water give the numerator. Number-line scales first,
-then a 1 meter stick, a 1 liter jug and a 1 kg scale. Every reading stays a fraction of 1 (no 50 cm, no mL, no g).
-A taller jug does not hold more if both are 1 liter. Support-block lesson: the site lists no CCSS code (fractions on a
+then a 1 meter stick, a 1 liter pitcher and a 1 kg scale. Every reading stays a fraction of 1 (no 50 cm, no mL, no g).
+A taller pitcher does not hold more if both are 1 liter. Support-block lesson: the site lists no CCSS code (fractions on a
 number line are 3.NF.A.2). Test formats practised: label the marks, circle 1 answer (a, b, c), True / False with
 Explain why. Pictures are our own (stacked fractions only). Year build yb57."""
 from defs._yb47 import N, attach, finish_warm, guide, gd, wq, fr, frs, big, calc, Wm, TF, pick, trk
@@ -54,7 +54,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="What fraction is the arrow pointing to?", svg=fline(3, arrow=1, labels="ends"), work=fr("The fraction is {B}."), a="1/3"),
-        dict(prompt="How much water is in the jug?", svg=jug1(4, 3), work=fr("{B} liter"), a="3/4"),
+        dict(prompt="How much water is in the pitcher?", svg=jug1(4, 3), work=fr("{B} liter"), a="3/4"),
         dict(prompt="How heavy is the bag?", svg=dial1(4, 1), work=fr("{B} kg"), a="1/4"),
         dict(prompt="Write the missing fractions.", svg=fline(4, labels="ends", boxes=(1, 2, 3)), work="",
              a="1/4, 2/4, 3/4", notes="4 equal parts, so every bottom number is 4. Count the parts to each mark for the top number: 1, 2, 3."),
@@ -62,21 +62,21 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="What fraction is the arrow pointing to?", svg=fline(2, arrow=1, labels="ends"), work=fr("The fraction is {B}."), a="1/2"),
         dict(stars=1, prompt="How long is the ribbon?", svg=ruler1(4, 1), work=fr("{B} m"), a="1/4"),
-        dict(stars=1, prompt="How much water is in the jug?", svg=jug1(3, 2), work=fr("{B} liter"), a="2/3"),
+        dict(stars=1, prompt="How much water is in the pitcher?", svg=jug1(3, 2), work=fr("{B} liter"), a="2/3"),
         dict(stars=2, prompt="How heavy is the box?", svg=dial1(4, 3), work=fr("{B} kg"), a="3/4"),
         dict(stars=2, prompt="Where is the arrow? Circle.", svg=fline(3, arrow=2, labels="ends"),
              work=mc([SF(1, 3), SF(2, 3), SF(3, 3)]), a="b) 2/3"),
         dict(stars=2, prompt="Draw an arrow at 1 quarter.", svg=fline(4, labels="ends").replace('<svg ', '<svg data-write="1" ', 1), work="",
              a="An arrow at the first mark after 0."),
-        dict(stars=3, prompt="Both jugs hold 1 liter. Lulwa says: “Jug A has more water.” Circle True or False. Explain why.",
+        dict(stars=3, prompt="Both pitchers hold 1 liter. Lulwa says: “Pitcher A has more water.” Circle True or False. Explain why.",
              svg=row([jug1(2, 1, wd=110, ht=300, label="1 liter"), jug1(2, 1, wd=230, ht=150, label="1 liter")], gap=60),
-             work=TF + fr(f"Both jugs have {SF(1, 2)} {pick('liter', 'meter')}."), a="False. Both have 1/2 liter."),
+             work=TF + fr(f"Both pitchers have {SF(1, 2)} {pick('liter', 'meter')}."), a="False. Both have 1/2 liter."),
         dict(stars=3, prompt="Which bag is the heaviest? Circle.", svg=row([dial1(4, 1, r=100), dial1(4, 3, r=100), dial1(4, 2, r=100)], gap=30),
              work=mc(["A", "B", "C"]), a="b) B (3/4 kg)"),
     ],
     exit=[
         dict(wide=True, prompt="How heavy is the bag?", svg=dial1(4, 3), work=fr("{B} kg"), a="3/4"),
-        dict(wide=True, prompt="Both jugs hold 1 liter. Which has more water? Circle.",
+        dict(wide=True, prompt="Both pitchers hold 1 liter. Which has more water? Circle.",
              svg=row([jug1(2, 1, wd=230, ht=150), jug1(2, 1, wd=110, ht=300)], gap=60),
              work=f'<p class="frame">{pick("A", "B", "the same")}</p>', a="the same (both 1/2 liter)"),
     ],
@@ -89,18 +89,18 @@ L["guide_url"] = "https://drive.google.com/file/d/1Y28fbJy7U9CiIqNfUzbuFKhbd5Pi_
 L["guide"] = guide(
     one="A scale is a whole (1) split into equal parts, so a reading is a fraction of 1: “The scale is split into ___ equal parts. The arrow is at the ___ mark. The fraction is ___.”",
     dnm="count the equal PARTS (the gaps), not the lines: that is the denominator. Count the parts up to the arrow or the water: that is the numerator. The whole is always 1 (1 m, 1 liter, 1 kg).",
-    model="A 0 to 1 number line as a fraction strip, then a 1 meter stick, a 1 liter jug and a 1 kg scale beside the same strip.",
-    avoid="Changing units (no 50 cm, no 500 g). Letting a tall jug decide the answer. Counting the lines for the denominator.",
+    model="A 0 to 1 number line as a fraction strip, then a 1 meter stick, a 1 liter pitcher and a 1 kg scale beside the same strip.",
+    avoid="Changing units (no 50 cm, no 500 g). Letting a tall pitcher decide the answer. Counting the lines for the denominator.",
     strands=["times tables (fluency)", "count in 5s (last month)", "fractions (last week)", "subtract 2-digit numbers (last term)"],
     checks=["A bar in 4 equal parts.", "2 of 3 equal parts shaded: 2 thirds.", "Reads a whole-number arrow on a 0 to 5 line."],
     gate="if students count the lines, not the parts, stay here: run the instructional assistant pre-teach (fold a 0 to 1 strip into thirds, count the 3 equal parts).",
     vocab=[("equal parts", "parts of the whole that are the same size"), ("denominator", "the bottom number: how many equal parts"),
            ("numerator", "the top number: how many parts we count")],
     words=["“Where does the scale start? Where does it end?”", "“How many equal parts? That is the denominator.”",
-           "“How far along is the arrow? That is the numerator.”", "“Does the height of the jug matter?”"],
+           "“How far along is the arrow? That is the numerator.”", "“Does the height of the pitcher matter?”"],
     routine="Read the 2 ends, count the equal parts, count to the arrow, say the stem, write the fraction.",
     route=["Mark the whole: 0 at the start, 1 at the end.", "Count the equal parts: the denominator.", "Count the parts to the arrow: the numerator.",
-           "Say the stem together.", "Then a 1 meter stick, a 1 liter jug, a 1 kg scale: the same steps.", "Every reading is a fraction of 1."],
+           "Say the stem together.", "Then a 1 meter stick, a 1 liter pitcher, a 1 kg scale: the same steps.", "Every reading is a fraction of 1."],
     ido_watch=["<b>Counts 5 lines, writes 5 parts:</b> “Count the gaps between the lines.”",
                "<b>Says 50 cm:</b> “The whole is 1 meter. Write it as a fraction of 1.”"],
     talk="Partner A points to each equal part and counts; partner B points to the arrow and says the fraction. Swap.",
@@ -108,11 +108,11 @@ L["guide"] = guide(
                 "<b>Mixes up top and bottom:</b> “Bottom: all the equal parts. Top: the parts we count.”"],
     stuck="Cover the arrow and find the denominator first; then show the arrow and count to it. Start with halves.",
     indep="Check every student's first ★ problem within 2 minutes. A 0 to 1 fraction strip on each desk. Read each question aloud.",
-    skip="Protect: equal parts give the bottom number, the arrow gives the top number. Leave the 2 jugs and the 3 bags until reading one scale is secure.",
-    exits=["A 1 kg scale in 4 parts, arrow at the 3rd mark: 4 equal parts, 3 quarters kg.", "2 jugs of 1 liter, each half full: the same."],
-    show="Show 2 jugs of different shapes, each 1 liter, both half full. “Do they have the same amount? How do you know?”",
+    skip="Protect: equal parts give the bottom number, the arrow gives the top number. Leave the 2 pitchers and the 3 bags until reading one scale is secure.",
+    exits=["A 1 kg scale in 4 parts, arrow at the 3rd mark: 4 equal parts, 3 quarters kg.", "2 pitchers of 1 liter, each half full: the same."],
+    show="Show 2 pitchers of different shapes, each 1 liter, both half full. “Do they have the same amount? How do you know?”",
     stems="“The scale is split into ___ equal parts.” “The arrow is at the ___ mark.” “The fraction is ___.” “The whole is 1, so it is ___ of 1 kg.”",
-    support="Paper strips to fold, a 0 to 1 number line, a meter stick, measuring jugs, a kitchen scale.",
+    support="Paper strips to fold, a 0 to 1 number line, a meter stick, measuring pitchers, a kitchen scale.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: equal parts, denominator, numerator.",
                       point="A scale from 0 to 1 is a whole cut into equal parts, like a fraction strip, so each mark is a fraction of 1.",
@@ -147,10 +147,10 @@ attach(L, {
     "wedo": [
         N("In this problem we read thirds.", "3 equal parts; the arrow is 1 part along: 1 third.", ["Count the gaps: 3.", "Count to the arrow: 1.", "Write 1 over 3."],
           "Partners: A counts the parts, B says the fraction.", "Strip folded in 3.", "Writing 1 over 2. Response: " + T3, tools=[NL(3, 1)]),
-        N("In this problem we read a jug.", "The top line is 1 liter, cut into 4 equal parts; the water is 3 parts up: 3 quarters liter.",
+        N("In this problem we read a pitcher.", "The top line is 1 liter, cut into 4 equal parts; the water is 3 parts up: 3 quarters liter.",
           ["The top line is 1 liter.", "Count the parts: 4.", "Count up to the water: 3.", "Write 3 over 4."],
-          "Frame: “The water is at the 3rd mark. It is 3 quarters of a liter.”", "Hold a fraction strip upright beside the jug.",
-          "Writing 3 liters. Response: “The whole jug is 1 liter. How many parts of it?”", tools=[JUG(4, 3)]),
+          "Frame: “The water is at the 3rd mark. It is 3 quarters of a liter.”", "Hold a fraction strip upright beside the pitcher.",
+          "Writing 3 liters. Response: “The whole pitcher is 1 liter. How many parts of it?”", tools=[JUG(4, 3)]),
         N("In this problem we read a weighing scale.", "0 to 1 kg in 4 equal parts; the needle is 1 part along: 1 quarter kg.",
           ["Find 0 and 1 kg.", "Count the parts: 4.", "Count to the needle: 1.", "Write 1 over 4."],
           "Trace the curve from 0 with a finger.", "Lay a bendy strip in 4 parts on the dial.", "Counting from 1 kg. Response: “Start at 0.”", tools=[SCALE(4, 1)]),
@@ -165,8 +165,8 @@ attach(L, {
         N("In this problem we read a ribbon on a meter stick.", "1 m in 4 equal parts; the ribbon fills 1 part: 1 quarter meter.",
           ["1. Count the parts: 4.", "2. The ribbon fills 1.", "3. Write 1 over 4."], "Frame: “1 quarter meter.”", "Meter stick and a folded ribbon.",
           "Writing 25 cm. Response: “A fraction of 1 meter.”", tell="“The whole stick is 1 meter.”", tools=[NL(4, 1), FB(4, 1)]),
-        N("In this problem we read a jug in thirds.", "1 liter in 3 equal parts; water at 2 parts: 2 thirds liter.",
-          ["1. Count the parts: 3.", "2. Count up to the water: 2.", "3. Write 2 over 3."], "Frame: “2 thirds of a liter.”", "Fraction strip upright beside the jug.",
+        N("In this problem we read a pitcher in thirds.", "1 liter in 3 equal parts; water at 2 parts: 2 thirds liter.",
+          ["1. Count the parts: 3.", "2. Count up to the water: 2.", "3. Write 2 over 3."], "Frame: “2 thirds of a liter.”", "Fraction strip upright beside the pitcher.",
           "Writing 1 over 3 (the empty part). Response: “Count the parts with water.”", tell="“Count from the bottom.”", tools=[JUG(3, 2)]),
         N("In this problem we read a kg scale.", "★★ 4 equal parts; the needle is 3 parts along: 3 quarters kg.",
           ["1. Start at 0.", "2. Count the parts: 4.", "3. Count to the needle: 3."], "Frame: “3 quarters of a kilogram.”", "Trace the dial with a finger.",
@@ -177,9 +177,9 @@ attach(L, {
         N("In this problem we draw an arrow.", "★★ 1 quarter is 1 of 4 equal parts from 0: the first mark.",
           ["1. Count the parts: 4.", "2. Count 1 part from 0.", "3. Draw the arrow."], "Frame: “1 quarter is 1 part from 0.”", "Shade the first part of a strip in 4.",
           "Arrow at 1. Response: “Start at 0. Count 1 part.”", tell="“Start at 0.”", tools=[NL(4, 1)]),
-        N("In this problem we check Lulwa's idea.", "★★★ Both jugs are 1 liter and both are half full, so both have 1 half liter; the shape does not change the amount.",
-          ["1. Each jug: 2 equal parts.", "2. Each is filled to 1 part.", "3. Circle False. Circle liter."], "Frame: “Both jugs have 1 half liter.”",
-          "Pour water between 2 real jugs.", "Agreeing because jug A is taller. Response: “Both wholes are 1 liter. What fraction is full?”",
+        N("In this problem we check Lulwa's idea.", "★★★ Both pitchers are 1 liter and both are half full, so both have 1 half liter; the shape does not change the amount.",
+          ["1. Each pitcher: 2 equal parts.", "2. Each is filled to 1 part.", "3. Circle False. Circle liter."], "Frame: “Both pitchers have 1 half liter.”",
+          "Pour water between 2 real pitchers.", "Agreeing because pitcher A is taller. Response: “Both wholes are 1 liter. What fraction is full?”",
           tell="“Look at the fraction, not the height.”", reveals="Container size is not the fraction. Skip if overloaded.", tools=[JUG(2, 1)]),
         N("In this problem we compare 3 bags.", "★★★ The scales read 1 quarter, 3 quarters and 2 quarters kg; 3 quarters is the most, so B is the heaviest.",
           ["1. Read each scale.", "2. Compare the numerators: 1, 3, 2.", "3. Circle B."], "Frame: “B is the heaviest. It is 3 quarters kg.”",
@@ -189,8 +189,8 @@ attach(L, {
     "exit": [
         N("In this problem we read a kg scale.", "4 equal parts, needle at the 3rd mark: 3 quarters kg.", ["Count the parts.", "Count to the needle."],
           "Read the question aloud.", "Read aloud; no prompting.", "Writing 3 kg or 3 over 5. Note it for tomorrow.", reveals="3 quarters kg. Reads equal parts and the mark as a fraction of 1."),
-        N("In this problem we compare 2 jugs.", "Both are 1 liter and half full: the same.", ["Check each jug: half full.", "Circle the same."],
-          "Read the question aloud.", "Read aloud.", "Circling the taller jug. Note it for tomorrow.", reveals="Container size is not the fraction."),
+        N("In this problem we compare 2 pitchers.", "Both are 1 liter and half full: the same.", ["Check each pitcher: half full.", "Circle the same."],
+          "Read the question aloud.", "Read aloud.", "Circling the taller pitcher. Note it for tomorrow.", reveals="Container size is not the fraction."),
     ],
 })
 finish(L)
@@ -243,14 +243,14 @@ _sup(L, {
     "youdo": [_rd(2, 1), _rd(4, 1, "the end of the ribbon", "1 meter"), _rd(3, 2, "the water", "1 liter", JUG(3, 2)), _rd(4, 3, "the needle", "1 kg", SCALE(4, 3)),
               _rd(3, 2), _S(["Fold a strip into 4. Lay it on the line from 0.", "Put your finger at the end of the first part. Draw the arrow there."],
                             ["Draw the 4 parts. Shade the first part."], "“1 quarter is 1 part of 4, counted from 0.”", NL(4, 1), FB(4, 1)),
-              _S(["Pour 1 liter of water into a tall jug. Fill a wide jug to half.", "Pour each into 2 cups of the same size: both fill 1 cup."],
+              _S(["Pour 1 liter of water into a tall pitcher. Fill a wide pitcher to half.", "Pour each into 2 cups of the same size: both fill 1 cup."],
                  ["Draw 2 bars of the same length (1 liter each).", "Shade half of each bar."], "“Both wholes are 1 liter. Half of 1 liter is the same, tall or wide.”",
                  JUG(2, 1), FB(2, 1)),
               _S(["Fold 3 strips into 4. Shade 1, 3 and 2 parts.", "Line them up. Which has the most shaded?"], ["Draw 3 bars in quarters under each other.", "Shade 1, 3 and 2 parts. Compare."],
                  "“Same size parts, so more parts is heavier: 3 quarters is the most.”", SCALE(4, 3), {"k": "fractionlines", "dens": [4], "marks": ["1/4", "3/4", "2/4"]})],
     "exit": [_rd(4, 3, "the needle", "1 kg", SCALE(4, 3)),
-             _S(["Fill 2 different jugs with half a liter each.", "Pour each into the same cup. Compare."], ["Draw 2 bars of 1 liter. Shade half of each."],
-                "“The jug's shape does not change the amount.”", JUG(2, 1), FB(2, 1))],
+             _S(["Fill 2 different pitchers with half a liter each.", "Pour each into the same cup. Compare."], ["Draw 2 bars of 1 liter. Shade half of each."],
+                "“The pitcher's shape does not change the amount.”", JUG(2, 1), FB(2, 1))],
 })
 
 L["warm4_guides"] = [

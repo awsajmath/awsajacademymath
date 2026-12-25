@@ -71,7 +71,7 @@ CT = lambda n: {"k": "counters", "n": n}
 
 W4, WARM = w4([
     wcount(9),
-    wtrack("Count forwards.", [37, 38, 39, None], 40, strand="Count to 50", when="last term"),
+    wtrack("Count forward.", [37, 38, 39, None], 40, strand="Count to 50", when="last term"),
     wcmp("biggest", [6, 9, 3], 9),
     dict(q=f'Find the missing part.{vis(pw(6, [4, None], r=34, fs=30))}', a="2", slide="The whole is 6. One part is 4. Find the other part.",
          strand="Number bonds", when="last month"),
@@ -89,7 +89,7 @@ L = dict(
     warm4=W4, warm=WARM,
     prereq=[
         dict(q=f'What is 1 more than 6?{choices([5, 7])}', a="7", slide="What is 1 more than 6? 5 or 7?"),
-        dict(q=f'Count backwards.{vis(trk([8, 7, 6, None], **T))}', a="5", slide="Count backwards: 8, 7, 6, ___"),
+        dict(q=f'Count backward.{vis(trk([8, 7, 6, None], **T))}', a="5", slide="Count backward: 8, 7, 6, ___"),
         dict(q=f'Circle the row with <b>fewer</b>.{vis(two_rows(5, 3, r=16, gap=40))}', a="the bottom row (3)", slide="Circle the row with fewer counters."),
     ],
     intro=dict(
@@ -147,7 +147,7 @@ L["guide"] = {
 <h4>Key model</h4><p>A 0 to 10 number line: start circled, jumps forward (green) to add, jumps back (red) to subtract.</p>
 <h4>Avoid</h4><p>Numbers over 10; counting the start number as a jump (5 − 2 = 4).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), count to 50 (last term), compare (last month), number bonds (last month).</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>1 more than 6 is 7.</li><li>Count backwards: 8, 7, 6, 5.</li><li>Fewer means less: the row of 3 has fewer.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>1 more than 6 is 7.</li><li>Count backward: 8, 7, 6, 5.</li><li>Fewer means less: the row of 3 has fewer.</li></ul>
 <div class="dnm"><b>Gate:</b> if 1 more and 1 less are not secure, stay here. Run the instructional assistant pre-teach: build a number on a ten frame, take 1 away, say “1 less than ___ is ___.”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>more</b> = add: jump forward</li><li><b>fewer / less</b> = subtract: jump back</li><li><b>number line</b> = numbers in order on a line</li></ul>
 <h4>Teacher words</h4><ul><li>“Is it more or fewer? So do we add or subtract?”</li><li>“Start at ___. Jump forward or back?”</li><li>“Jump, then say the number you land on.”</li></ul>
@@ -167,12 +167,12 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     ell="Point to each picture as you read. Frames: “There are ___.” “___ are left.”",
-    tier2="Touch each counter once; count forwards on a hundred square from 37; build cube towers of 6, 9 and 3; use 6 cubes for the part-whole model.")
+    tier2="Touch each counter once; count forward on a hundred square from 37; build cube towers of 6, 9 and 3; use 6 cubes for the part-whole model.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find 1 more than 6.", tools=[TFK(6)], steps=["Show 6 on a ten frame.", "Add 1 more.", "Count: 7."],
         point="1 more is the next number when we count.", say="“What comes after 6?”", ell="Frame: “1 more than 6 is ___.”",
         tier2="6 counters on a ten frame; add 1 and count.", watch="Circling 5 (1 less). Response: “More: do we get bigger or smaller?”"),
-    _gd(intro="In this problem we count backwards.", tools=[{"k": "numbertrack", "from": 8, "to": 5, "hide": [5]}], steps=["Say 8, 7, 6.", "What comes next going back?", "Write 5."],
+    _gd(intro="In this problem we count backward.", tools=[{"k": "numbertrack", "from": 8, "to": 5, "hide": [5]}], steps=["Say 8, 7, 6.", "What comes next going back?", "Write 5."],
         point="Counting back is going down 1 each time.", say="“8, 7, 6, ... what comes next?”", ell="Choral count back from 10, then point and say.",
         tier2="Point along a number track as you count back.", watch="Writing 7 or 9. Response: “Going back, the numbers get smaller.”"),
     _gd(intro="In this problem we find the row with fewer.", tools=[{"k": "counters", "n": 8, "rows": 5}], steps=["Look at both rows.", "Match the counters 1 to 1.", "Circle the row with fewer."],
@@ -240,9 +240,9 @@ for p, g in zip(L["youdo"], [
         ell="Read each fact aloud: “4 plus 1 is ___.”", tier2="Give a 0 to 5 number track to point on.",
         watch=f"Adding for 5 {M} 1. Response: “Look at the sign. − means jump back.”", reveals="Fluency within 5 (CCSS assessment format)."),
     _gd(intro="In this problem we find Jaber's number.", tools=[NL(6, 1)], steps=["1 less than Jaber's number is 6.", "So Jaber's number is 1 more than 6.", "Jump forward 1: 7."],
-        point="★★★ Work backwards: 1 less got to 6, so the start is 1 more than 6.", tell="“Check: 7 − 1 = 6?”", ell="Frame: “Jaber's number is ___.”",
+        point="★★★ Work backward: 1 less got to 6, so the start is 1 more than 6.", tell="“Check: 7 − 1 = 6?”", ell="Frame: “Jaber's number is ___.”",
         tier2="Try numbers: start on 7, jump back 1. Do you land on 6?", watch="Writing 5. Response: “Check it: 5 − 1 is 4, not 6.”",
-        reveals="Reasons backwards. Skip if overloaded."),
+        reveals="Reasons backward. Skip if overloaded."),
     _gd(intro="In this problem Nasser eats 1 carrot, then 1 more.", tools=[NL(8, -2), CT(8)], steps=["Nasser has 8.", f"Eats 1: 8 {M} 1 = 7.", f"Eats 1 more: 7 {M} 1 = 6.", "6 are left."],
         point="★★★ Two steps: take away 1, then 1 again. That is the same as 2 fewer: 8 − 2 = 6.", tell="“Use your first answer to start step 2.”",
         ell="Act it out with 8 carrots or counters. Frame: “Nasser has ___ left.”", tier2="8 counters: remove 1, then 1 more.",
@@ -318,7 +318,7 @@ L["warm4_guides"] = [
         tier2="Real counters on a ten frame; touch each once.", watch="Writing 10. Response: “Is every box full?”", tools=[TFK(9)],
         support=dict(concrete=["Put 9 counters on a ten frame.", "Count 5 on top, then on: 6, 7, 8, 9."], visual=["Draw the frame. Cross each dot as you count.", "1 box is empty: 9."],
                      say="“5 and 4 more is 9.”", tools=[TFK(9)])),
-    _gd(intro="In this box we count forwards from 37.", steps=["Read 37, 38, 39.", "Say the next number: 40.", "Write 40."],
+    _gd(intro="In this box we count forward from 37.", steps=["Read 37, 38, 39.", "Say the next number: 40.", "Write 40."],
         point="After 39 comes 40: 9 ones and 1 more make a new ten.", ell="Frame: “After 39 comes 40.”", tier2="Point along a hundred square row.",
         watch="Writing 310 or 30. Response: “Say it: thirty-nine, forty.”", tools=[{"k": "numbertrack", "from": 37, "to": 40, "hide": [40]}],
         support=dict(concrete=["Show 3 ten rods and 9 cubes: 39.", "Add 1 cube: 10 cubes make 1 more ten.", "Now 4 tens: 40."],

@@ -107,7 +107,7 @@ L["guide"] = guide(
     routine="Place both numbers on the line, choose the one further right, write the sign, say the stem.",
     route=["Compare positives: further right is greater.", "Compare negatives: −7 < −4.", "Across 0: every positive beats every negative.",
            "Thermometer: higher is warmer is greater.", "Order a set: place on the line, read left to right; descending reverses it."],
-    ido_watch=["<b>−7 > −4 “because 7 > 4”:</b> “Put both on the line. Which is further left?”", "<b>Reads < backwards:</b> “The open side faces the greater number.”"],
+    ido_watch=["<b>−7 > −4 “because 7 > 4”:</b> “Put both on the line. Which is further left?”", "<b>Reads < backward:</b> “The open side faces the greater number.”"],
     talk="Partner A places the numbers on the line; partner B writes the sign and says the stem. Swap.",
     wedo_watch=["<b>Agrees with Luay:</b> “Where is −10? Where is 5? Which is further right?”", "<b>Circles −3 as less than −3:</b> “Is −3 less than itself?”"],
     stuck="Give a number line −10 to 10. Put a finger on each number; the right finger is greater.",

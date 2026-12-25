@@ -75,7 +75,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find a percent of an amount. The percent tells us how many equal parts to make."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a 1 L jug for box 2, cubes and counters for box 3 and a cube to touch for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a 1 L pitcher for box 2, cubes and counters for box 3 and a cube to touch for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 4 · Step 7 · Percentage of an amount – one step"
 L["guide_url"] = "https://drive.google.com/file/d/1QL0W1iKHhhj3n5UZTdcqD0SqjtxyAlvr/view"
@@ -255,7 +255,7 @@ L["warm4_guides"] = [
     gd(intro="In this box we convert liters to milliliters.", steps=["1 L = 1,000 mL.", "4 L = 4 × 1,000 mL.", "Write 4,000."],
        point="Each liter is 1,000 milliliters, so 4 liters is 4 groups of 1,000.", ell="Frame: “4 liters is ___ milliliters.”", tier2="Conversion table: 1, 2, 3, 4 L.",
        watch="Writing 400. Response: “1 liter is 1,000 milliliters.”", tools=[{"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}],
-       support=_S(["Pour 1 L of water into a jug marked 1,000 mL.", "Do it 4 times: 4,000 mL."], ["Draw 4 jugs of 1,000 mL."], "“4 liters is 4 thousand milliliters.”",
+       support=_S(["Pour 1 L of water into a pitcher marked 1,000 mL.", "Do it 4 times: 4,000 mL."], ["Draw 4 pitchers of 1,000 mL."], "“4 liters is 4 thousand milliliters.”",
                   [{"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}, {"k": "jug", "value": 1000, "max": 1000, "step": 100}])),
     gd(intro="In this box we solve x + 15 = 40.", steps=["What adds to 15 to make 40?", "Undo + 15: 40 − 15 = 25.", "Check: 25 + 15 = 40."],
        point="Subtraction undoes addition, so x = 40 − 15.", ell="Frame: “x is ___ because ___ + 15 = 40.”", tier2="Bar model: 40 split into x and 15.",

@@ -257,9 +257,9 @@ L["warm4_guides"] = [
           support=_S(["Make 45,210 with place value counters.", "Exchange where needed. Take away 18,635.", "Count: 26,575."], ["Number line: count on from 18,635 to 19,000 (365), to 45,000 (26,000), to 45,210 (210)."],
                      "“Count on to find the difference.”", [{"k": "numberline", "from": 18000, "to": 46000, "step": 1000, "labels": "ends", "marks": [18635, 19000, 45000, 45210]}])),
     _gd26(intro="In this box we find the perimeter of a 12 cm by 7 cm rectangle.", steps=["Add all 4 sides.", "12 + 7 + 12 + 7 = 38 cm."], point="Perimeter is the distance around, so every side counts once.",
-          ell="Frame: “The perimeter is ___ cm.”", tier2="Draw the rectangle and tick each side.", watch="Writing 84 (12 × 7, the area) or 19. Response: “Around: add all 4 sides.”",
+          ell="Frame: “The perimeter is ___ cm.”", tier2="Draw the rectangle and check off each side.", watch="Writing 84 (12 × 7, the area) or 19. Response: “Around: add all 4 sides.”",
           tools=[{"k": "grid", "cols": 14, "rows": 9}],
-          support=_S(["Lay string around a 12 by 7 tile rectangle.", "Measure the string: 38 cm."], ["Draw the rectangle. Write each side. Tick as you add."], "“Every side counts once.”", [{"k": "grid", "cols": 14, "rows": 9}])),
+          support=_S(["Lay string around a 12 by 7 tile rectangle.", "Measure the string: 38 cm."], ["Draw the rectangle. Write each side. Check off as you add."], "“Every side counts once.”", [{"k": "grid", "cols": 14, "rows": 9}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]):
     _w["guide"] = _g

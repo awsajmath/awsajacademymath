@@ -352,7 +352,7 @@
       const a = num(m[1].replace(/,/g, '')), b = num(m[3].replace(/,/g, '')); return near(m[2] === '÷' ? a / b : a * b, ans[0]) && near(ans.slice(1).reduce((x, y) => x + y, 0), ans[0]); };
     const z = ans.length ? ans[whole() ? 0 : ans.length - 1] : NaN;
     // a scale cut into equal parts: the set-up finds one part, the problem reads the arrow (3 parts along: 60)
-    const one = S0.mode === 'share' && fin(A) && given && ans.length < 4 && /\b(scales?|arrows?|read the|interval|volume|jug|number line)\b/i.test(text) ? ans.filter(a => a >= A).map(a => rnd(a / A)) : null, gn0 = num((it.find(x => x.k === 'g') || {}).v), tn0 = num((it.find(x => x.k === 't') || {}).v);
+    const one = S0.mode === 'share' && fin(A) && given && ans.length < 4 && /\b(scales?|arrows?|read the|interval|volume|(?:jug|pitcher)|number line)\b/i.test(text) ? ans.filter(a => a >= A).map(a => rnd(a / A)) : null, gn0 = num((it.find(x => x.k === 'g') || {}).v), tn0 = num((it.find(x => x.k === 't') || {}).v);
     if (one && one.length && near(gn0 * A, tn0) && one.every(k => Number.isInteger(k) && k >= 1 && k <= gn0) && one[one.length - 1] > 1 && one[one.length - 1] < gn0) return window.AwsajBarShow.share(D, tn0, gn0, A, F, U, { a: one[one.length - 1], scale: one });
     const pn = num((it.find(x => x.k === 'g') || {}).v), PT = P.part && given;
     if (fin(A) && given && ns.length && seen(A) && !near(z, A) && !giv.every(seen)) return null;
@@ -427,7 +427,7 @@
     // the greatest number of cookies is not 240 ÷ 60), else no plan
     if (!given) {
       // a split the problem already gives leaves nothing to find (he splits 43 into 40 and 3)
-      if (/\b(splits?|partitions?|breaks?)\s+(QR\s*)?[\d,.]+\s+into\s+(QR\s*)?\d/i.test(text) && giv.every(seen) && seen(got)) return null;
+      if (/\b(splits?|(?:partitions?|breaks? apart)|breaks?)\s+(QR\s*)?[\d,.]+\s+into\s+(QR\s*)?\d/i.test(text) && giv.every(seen) && seen(got)) return null;
       const used = it.map(x => num(x.v)).filter(fin).concat(numsOf(giv.filter(g => !inQ(g)).map(g => howOf(g, text)).filter(Boolean).join(' ; ')), numsOf(r.steps.map(s => s.say.replace(/<[^>]+>/g, ' ')).join(' ')));
       // a picture's labels run together in the words ("425" and "238" read as 425238): those are numbers the plan uses
       if (/\d\s*\/\s*\d|\b(half|third|fourth|quarter|fifth|sixth|eighth|tenth)/i.test(text)) used.push(1);

@@ -66,7 +66,7 @@ L = dict(
         dict(stars=2, prompt="502 − 263 =", work="", calc=True, a="239"),
         dict(stars=2, prompt="910 − 456 =", work="", calc=True, a="454"),
         dict(stars=2, prompt="Find 803 − 447. Circle the correct answer.", work=mc(["444", "356", "366", "250"]), a="b) 356"),
-        dict(stars=3, prompt="A jug has 900 ml of juice. Mo fills 2 glasses. Each glass has 258 ml. How much juice is left in the jug?",
+        dict(stars=3, prompt="A pitcher has 900 ml of juice. Mo fills 2 glasses. Each glass has 258 ml. How much juice is left in the pitcher?",
              work=fr("{B} ml"), a="384 ml (258 + 258 = 516; 900 − 516 = 384)", multistep=True),
         dict(stars=3, prompt="Circle True or False for each one.",
              work=tf_rows("803 − 456 = 347", "401 − 276 = 135", "600 − 358 = 242"), wide=True,
@@ -96,7 +96,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Forgets the digit is 1 less:</b> “You took one from here. Use the new number.”</li><li><b>Agrees with Tamim:</b> “Can we take 4 ones from 3 ones?”</li></ul>
 <h4>If stuck</h4><p>2-digit numbers first (52 − 18), then back to 3 digits.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value counters and a Th H T O chart on every table.</p>
-<h4>Skip if overloaded</h4><p>Protect: two exchanges with counters and the column method. Leave the jug problem and true or false until the method is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: two exchanges with counters and the column method. Leave the pitcher problem and true or false until the method is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>634 − 275 = 359. Shows: two exchanges in a row.</li><li>702 − 128 = 574. Shows: exchanging across a 0.</li></ul>
 <h4>Show call</h4><p>Show 402 − 119 worked out. “Where did each exchange happen? How many were there?” (2)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -198,9 +198,9 @@ finish(L, {
              tell="“Look out: 444 takes the smaller digit from the bigger one.”", ell="Read the 4 answers aloud.",
              tier2="Check each answer by adding it to 447.", watch="Circling 444. Response: “Can we take 7 from 3?”",
              tools=[COLT("803", "447")]),
-        dict(intro="In this problem we find the juice left in the jug.", point="★★★ 2 steps: 2 glasses = 258 + 258 = 516 ml. Then 900 − 516 = 384 ml.",
+        dict(intro="In this problem we find the juice left in the pitcher.", point="★★★ 2 steps: 2 glasses = 258 + 258 = 516 ml. Then 900 − 516 = 384 ml.",
              steps="1. Add the 2 glasses: 516 ml. 2. Subtract from 900 on the grid. 3. Exchange across the zeros: 384 ml.",
-             tell="“First find how much juice Mo pours. Then subtract.”", ell="Pre-teach “glass”, “jug”, “left”. Frame: “There is ___ ml left.”",
+             tell="“First find how much juice Mo pours. Then subtract.”", ell="Pre-teach “glass”, “pitcher”, “left”. Frame: “There is ___ ml left.”",
              tier2="Draw a bar: 900 ml, with 258 and 258 taken away.", watch="Doing only 900 − 258. Response: “How many glasses?”",
              tools=[{"k": "barmodel", "mode": "partwhole", "whole": 900, "parts": [258, 258, "?"], "unit": "ml"}, COLT("900", "516")],
              reveals="Plans a 2-step problem. Skip if overloaded."),
@@ -268,7 +268,7 @@ _SUP = {
         S(MAKE("502", "263"), VIS, "“A 0 in the top number: go next door.”", "Check: 239 + 263 = 502.", [PV("502"), COLT("502", "263")]),
         S(MAKE("910", "456"), VIS, "“Two zeros: walk left until you find a digit.”", "Do 90 − 45 first.", [PV("910"), COLT("910", "456")]),
         S(MAKE("803", "447"), VIS, "“Not enough? Exchange. A 0? Go next door.”", "Add each choice to 447. Which makes 803?", [PV("803"), COLT("803", "447")]),
-        S(["Fill a jug with 900 ml of water (or use 9 cubes, 1 cube = 100 ml).", "Pour 2 glasses of 258 ml: 516 ml.", "Subtract: 900 − 516 = 384 ml."], ["Draw a bar: 900 ml.", "Mark 258 and 258.", "The rest is ?"],
+        S(["Fill a pitcher with 900 ml of water (or use 9 cubes, 1 cube = 100 ml).", "Pour 2 glasses of 258 ml: 516 ml.", "Subtract: 900 − 516 = 384 ml."], ["Draw a bar: 900 ml.", "Mark 258 and 258.", "The rest is ?"],
           "“First how much is poured. Then how much is left.”", "Do step 1, stop, check, then step 2.", [{"k": "barmodel", "mode": "partwhole", "whole": 900, "parts": [258, 258, "?"], "unit": "ml", "answer": 384}, COLT("900", "516")]),
         S(["Work out each line with counters or the column method.", "Same answer: True. Different: False."], ["Check each line by adding: answer + bottom number = top number."], "“Adding checks subtracting.”", "Do 1 line at a time; cover the others.", [COLT("401", "276"), {"k": "column", "op": "+", "a": 135, "b": 276}]),
     ],
@@ -340,7 +340,7 @@ set_best(L, {
         [{"k": "base10", "a": 502, "op": "show", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": "502", "b": "263", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "502"}],
         [{"k": "base10", "a": 910, "op": "show", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": "910", "b": "456", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "910"}],
         [{"k": "base10", "a": 803, "op": "show", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": "803", "b": "447", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "803"}],
-        [{"k": "barmodel", "mode": "partwhole", "whole": 900, "parts": [258, 258, "?"], "unit": "ml"}, {"k": "barbuilder", "story": "A jug has 900 ml of juice. Mo fills 2 glasses. Each glass has 258 ml. How much juice is left in the jug?", "target": {"mode": "partwhole", "whole": 900, "parts": [258, 258, "?"], "unit": "ml"}}, {"k": "column", "op": "-", "a": "900", "b": "516", "mode": "steps"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 900, "parts": [258, 258, "?"], "unit": "ml"}, {"k": "barbuilder", "story": "A pitcher has 900 ml of juice. Mo fills 2 glasses. Each glass has 258 ml. How much juice is left in the pitcher?", "target": {"mode": "partwhole", "whole": 900, "parts": [258, 258, "?"], "unit": "ml"}}, {"k": "column", "op": "-", "a": "900", "b": "516", "mode": "steps"}],
         [{"k": "base10", "a": 135, "b": 276, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": "803", "b": "456", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 135}],
     ],
     "exit": [

@@ -368,7 +368,7 @@
   "goal": "We find: a shape with 8 vertices and its name.",
   "steps": [
    "8 vertices means 8 sides.",
-   "Use a ruler. Draw and tick each side: 1 to 8.",
+   "Use a ruler. Draw and check off each side: 1 to 8.",
    "Join back to the start.",
    "Check: 8 sides and 8 vertices.",
    "So it is an octagon."

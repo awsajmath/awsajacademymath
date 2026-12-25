@@ -627,7 +627,7 @@
       {
        "slug": "k-count-backwards-within-10",
        "id": "K_Count_backwards_within_10",
-       "title": "Count backwards within 10"
+       "title": "Count backward within 10"
       },
       {
        "slug": "k-1-less",
@@ -693,7 +693,7 @@
        },
        "source_lesson": {
         "id": "K_Count_backwards_within_10",
-        "title": "Count backwards within 10",
+        "title": "Count backward within 10",
         "url": "/lessons/k-count-backwards-within-10/",
         "slug": "k-count-backwards-within-10",
         "week": "W03",
@@ -2188,8 +2188,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
-       "prompt": "Count forwards. Complete the number track.",
-       "form_prompt": "Count forwards. Complete the number track. Type the 4 answers in order, with a ; between them.",
+       "prompt": "Count forward. Complete the number track.",
+       "form_prompt": "Count forward. Complete the number track. Type the 4 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -2201,8 +2201,8 @@
        "paper_answer": "28, 29, 30, 31",
        "answer_full": "28, 29, 30, 31",
        "points": 1,
-       "help": "Count forwards. Complete the number track.",
-       "read_aloud": "Count forwards. Complete the number track.",
+       "help": "Count forward. Complete the number track.",
+       "read_aloud": "Count forward. Complete the number track.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2855,8 +2855,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
-       "prompt": "Aisha counts backwards from 85. Fill the 3 empty boxes.",
-       "form_prompt": "Aisha counts backwards from 85. Fill the 3 empty boxes. Type the 3 answers in order, with a ; between them.",
+       "prompt": "Aisha counts backward from 85. Fill the 3 empty boxes.",
+       "form_prompt": "Aisha counts backward from 85. Fill the 3 empty boxes. Type the 3 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -2868,8 +2868,8 @@
        "paper_answer": "82, 81, 80",
        "answer_full": "82, 81, 80",
        "points": 1,
-       "help": "Aisha counts backwards from 85. Fill the 3 empty boxes.",
-       "read_aloud": "Aisha counts backwards from 85. Fill the 3 empty boxes.",
+       "help": "Aisha counts backward from 85. Fill the 3 empty boxes.",
+       "read_aloud": "Aisha counts backward from 85. Fill the 3 empty boxes.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -3614,8 +3614,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
-       "prompt": "Count forwards. Complete the number track.",
-       "form_prompt": "Count forwards. Complete the number track. Type the 3 answers in order, with a ; between them.",
+       "prompt": "Count forward. Complete the number track.",
+       "form_prompt": "Count forward. Complete the number track. Type the 3 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -3627,8 +3627,8 @@
        "paper_answer": "47, 48, 49",
        "answer_full": "47, 48, 49",
        "points": 1,
-       "help": "Count forwards. Complete the number track.",
-       "read_aloud": "Count forwards. Complete the number track.",
+       "help": "Count forward. Complete the number track.",
+       "read_aloud": "Count forward. Complete the number track.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -3686,7 +3686,7 @@
       {
        "slug": "k-partition-into-tens-and-ones",
        "id": "K_Partition_into_tens_and_ones",
-       "title": "Partition into tens and ones"
+       "title": "Break apart into tens and ones"
       }
      ],
      "gate": {
@@ -3880,7 +3880,7 @@
        },
        "source_lesson": {
         "id": "K_Partition_into_tens_and_ones",
-        "title": "Partition into tens and ones",
+        "title": "Break apart into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
         "slug": "k-partition-into-tens-and-ones",
         "week": "W12",
@@ -3960,8 +3960,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
-       "prompt": "Aisha counts backwards from 85. Fill the 3 empty boxes.",
-       "form_prompt": "Aisha counts backwards from 85. Fill the 3 empty boxes. Type the 3 answers in order, with a ; between them.",
+       "prompt": "Aisha counts backward from 85. Fill the 3 empty boxes.",
+       "form_prompt": "Aisha counts backward from 85. Fill the 3 empty boxes. Type the 3 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -3973,8 +3973,8 @@
        "paper_answer": "82, 81, 80",
        "answer_full": "82, 81, 80",
        "points": 1,
-       "help": "Aisha counts backwards from 85. Fill the 3 empty boxes.",
-       "read_aloud": "Aisha counts backwards from 85. Fill the 3 empty boxes.",
+       "help": "Aisha counts backward from 85. Fill the 3 empty boxes.",
+       "read_aloud": "Aisha counts backward from 85. Fill the 3 empty boxes.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4159,7 +4159,7 @@
        },
        "source_lesson": {
         "id": "K_Partition_into_tens_and_ones",
-        "title": "Partition into tens and ones",
+        "title": "Break apart into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
         "slug": "k-partition-into-tens-and-ones",
         "week": "W12",
@@ -4186,8 +4186,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
-       "prompt": "Count backwards. Complete the track.",
-       "form_prompt": "Count backwards. Complete the track. Type the 3 answers in order, with a ; between them.",
+       "prompt": "Count backward. Complete the track.",
+       "form_prompt": "Count backward. Complete the track. Type the 3 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -4199,8 +4199,8 @@
        "paper_answer": "92, 91, 90",
        "answer_full": "92, 91, 90",
        "points": 1,
-       "help": "Count backwards. Complete the track.",
-       "read_aloud": "Count backwards. Complete the track.",
+       "help": "Count backward. Complete the track.",
+       "read_aloud": "Count backward. Complete the track.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -5225,7 +5225,7 @@
        },
        "source_lesson": {
         "id": "K_Partition_into_tens_and_ones",
-        "title": "Partition into tens and ones",
+        "title": "Break apart into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
         "slug": "k-partition-into-tens-and-ones",
         "week": "W12",
@@ -5562,7 +5562,7 @@
       {
        "slug": "k-describe-position-forwards-and-backwards",
        "id": "K_Describe_position_forwards_and_backwards",
-       "title": "Describe position - forwards and backwards"
+       "title": "Describe position - forward and backward"
       },
       {
        "slug": "k-describe-position-above-and-below",
@@ -5639,8 +5639,8 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "The car moves forwards to the dot. How many squares?",
-       "form_prompt": "The car moves forwards to the dot. How many squares? ___ squares",
+       "prompt": "The car moves forward to the dot. How many squares?",
+       "form_prompt": "The car moves forward to the dot. How many squares? ___ squares",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -5651,8 +5651,8 @@
        "paper_answer": "3",
        "answer_full": "3",
        "points": 1,
-       "help": "The car moves forwards to the dot. How many squares?",
-       "read_aloud": "The car moves forwards to the dot. How many squares?",
+       "help": "The car moves forward to the dot. How many squares?",
+       "read_aloud": "The car moves forward to the dot. How many squares?",
        "model_boxes": false,
        "answer_line": "___ squares",
        "scoring": "auto",
@@ -5664,7 +5664,7 @@
        },
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
-        "title": "Describe position - forwards and backwards",
+        "title": "Describe position - forward and backward",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
         "slug": "k-describe-position-forwards-and-backwards",
         "week": "W18",
@@ -6254,8 +6254,8 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops. Which square is the dot in? Count from the left. Type the number.",
+       "prompt": "The bus moves 2 squares forward. Draw a dot where it stops.",
+       "form_prompt": "The bus moves 2 squares forward. Draw a dot where it stops. Which square is the dot in? Count from the left. Type the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -6276,8 +6276,8 @@
        "paper_answer": "a dot in the 4th square",
        "answer_full": "a dot in the 4th square",
        "points": 1,
-       "help": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "read_aloud": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "help": "The bus moves 2 squares forward. Draw a dot where it stops.",
+       "read_aloud": "The bus moves 2 squares forward. Draw a dot where it stops.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -6289,7 +6289,7 @@
        },
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
-        "title": "Describe position - forwards and backwards",
+        "title": "Describe position - forward and backward",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
         "slug": "k-describe-position-forwards-and-backwards",
         "week": "W18",
@@ -7295,7 +7295,7 @@
        "help": "10 candies. Sam has 3. Mo has the rest. How many candies does Mo have?",
        "read_aloud": "10 candies. Sam has 3. Mo has the rest. How many candies does Mo have?",
        "model_boxes": false,
-       "answer_line": "Mo has ___ sweets.",
+       "answer_line": "Mo has ___ candies.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7673,7 +7673,7 @@
        "help": "10 candies. Sam has 2. Mo has the rest. How many candies does Mo have?",
        "read_aloud": "10 candies. Sam has 2. Mo has the rest. How many candies does Mo have?",
        "model_boxes": false,
-       "answer_line": "Mo has ___ sweets.",
+       "answer_line": "Mo has ___ candies.",
        "scoring": "auto",
        "picture": true,
        "image": null,

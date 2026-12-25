@@ -123,7 +123,7 @@ CG = lambda pts: {"k": "coordgrid", "xmax": 6, "ymax": 20, "points": pts}
 attach(L, {
     "prereq": [
         N("In this problem we read coordinates.", "Across first (x = 2), then up (y = 5): (2, 5).", ["Go across: 2.", "Go up: 5.", "Write (2, 5)."], "Frame: “P is at (2, 5).”",
-          "“Along the corridor, then up the stairs.”", "Writing (5, 2). Response: “Across first.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 6, "points": [[2, 5, "P"]]}]),
+          "“Along the hallway, then up the stairs.”", "Writing (5, 2). Response: “Across first.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 6, "points": [[2, 5, "P"]]}]),
         N("In this problem we find an interval.", "20 shared into 5 squares: each is 4.", ["20 ÷ 5 = 4."], "Frame: “20 ÷ 5 = 4.”", "Count in 4s to 20.", "Writing 5. Response: “Count in 4s.”",
           tools=[{"k": "numberline", "from": 0, "to": 20, "step": 4}]),
         N("In this problem we find a difference.", "18 + 2 = 20, 20 + 12 = 32: 14.", ["18 to 20: 2.", "20 to 32: 12.", "2 + 12 = 14."], "Frame: “32 − 18 = 14.”",
@@ -159,7 +159,7 @@ attach(L, {
           "Write both values on the graph.", "Writing 12. Response: “How much did it grow?”", tell="“Read 2 points, then subtract.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 16, "points": [[1, 4, ""], [4, 12, ""]]}]),
         N("In this problem we find a flat part.", "The line is flat from 2 to 3 minutes: no water is lost.", ["Find the flat part.", "2 to 3.", "Circle b."], "Frame: “The line is flat from 2 to 3 minutes.”",
           "Trace the line with a finger.", "Circling a. Response: “Does the line go down there?”", tell="“Flat means no change.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 50, "points": [[2, 30, ""], [3, 30, ""]]}]),
-        N("In this problem we read backwards.", "Find 15 on the y axis, across to the blue line, down: April.", ["Find 15.", "Across to blue.", "Down: April."], "Frame: “London is 15°C in April.”",
+        N("In this problem we read backward.", "Find 15 on the y axis, across to the blue line, down: April.", ["Find 15.", "Across to blue.", "Down: April."], "Frame: “London is 15°C in April.”",
           "Ruler across from 15.", "Circling June. Response: “Which line is London?”", tell="“Start on the y axis.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[4, 15, ""]]}]),
         N("In this problem we draw a line graph.", "Each time and temperature is a point; titles tell the reader what the axes show.", ["Write the axis titles.", "Plot each point.", "Join in order."],
           "Frame: “At 8:00 it is 20°C: I plot it.”", "Plot with the tool first.", "Missing the axis titles. Response: “What does each axis show?”",

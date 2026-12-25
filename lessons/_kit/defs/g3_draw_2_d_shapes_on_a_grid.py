@@ -214,7 +214,7 @@ PLOT = lambda pts, name: S(["Use a floor grid or a geoboard.", "Walk across firs
 _SUP = {
     "prereq": [
         S(["Walk on a floor grid: 3 steps across, then 5 steps up.", "Stand on the point."], ["Put a finger on 0.", "Slide 3 across, then 5 up.", "Draw a cross."],
-          "“Across first, then up.”", "Say “along the corridor, up the stairs”.", GM([(3, 5, "P")], plot=True)),
+          "“Across first, then up.”", "Say “along the hallway, up the stairs”.", GM([(3, 5, "P")], plot=True)),
         S(["Put a counter on B.", "Count the steps across to it: 5. Count the steps up: 2."], ["Trace from 0 along the bottom to under B.", "Trace up to B."],
           "“Across first, then up: (5, 2).”", "Write the across number first, in the first box.", GM([(5, 2, "B")])),
         S(["Hold a paper triangle.", "Put a counter on each corner: 3."], ["Draw a triangle.", "Circle each corner and count."], "“A vertex is a corner. A triangle has 3.”", "Tri means 3.",

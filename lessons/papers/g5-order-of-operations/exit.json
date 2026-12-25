@@ -44,10 +44,10 @@
   {
    "id": "G5_Order_of_operations-exit-2",
    "n": 2,
-   "prompt": "Draw brackets to make it correct: 5 + 5 × 5 = 50",
+   "prompt": "Draw parentheses to make it correct: 5 + 5 × 5 = 50",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Draw brackets to make it correct: 5 + 5 × 5 = 50\" Point to the picture.",
+   "read_aloud": "Say: \"Draw parentheses to make it correct: 5 + 5 × 5 = 50\" Point to the picture.",
    "ccss": "5.OA.A.1",
    "source_lesson": {
     "title": "Order of operations",
@@ -59,9 +59,9 @@
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 289.2 74.0\" width=\"289.2\" height=\"74.0\"><text x=\"22.0\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"59.0\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">+</text><text x=\"96.0\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"133.0\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">×</text><text x=\"170.0\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"207.0\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"255.6\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">50</text></svg>",
    "inline_answer": true,
    "teacher": {
-    "introduce": "In this problem we draw brackets to make 50.",
+    "introduce": "In this problem we draw parentheses to make 50.",
     "ell": "Read “make it correct” aloud once.",
-    "tier2": "Remind: “Try brackets, then check.”"
+    "tier2": "Remind: “Try parentheses, then check.”"
    }
   }
  ]

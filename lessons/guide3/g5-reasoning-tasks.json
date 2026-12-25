@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "Which is a multiple of 4: 18, 24 or 30?",
    "look_for": {
     "right": "5: 0.75 · 6: odd · 7: 24",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "Is the sum of 3 odd numbers always odd?",
    "look_for": {
     "right": "1: always · 2: True (0.60 > 0.58)",

@@ -1,5 +1,5 @@
 """PK4 · Doubles to 10 (make a double) (Spring Block 5, Step 12).
-Sources: WRM Reception Spring Block 5 (Building 9 and 10) Step 12: the teaching slides (roll a dice, put that many on a
+Sources: WRM Reception Spring Block 5 (Building 9 and 10) Step 12: the teaching slides (roll a die, put that many on a
 ten frame, make the double: double 4 is 8, double 1 is 2, double 3 is 6, double 2 is 4, double 5 is 10), the step page
 (notes and guidance, key questions, sentence stems, adult-led activities: dice and double-sided counters on a ten frame,
 a barrier game with small world animals, printing with number shapes twice, numeral cards 2, 4, 6, 8 and 10) and its
@@ -14,7 +14,7 @@ F = lambda s: frame(s, pad=10)
 
 
 def roll(n, top, bottom, s=62):
-    """a dice beside a ten frame: top row red, bottom row blue."""
+    """a die beside a ten frame: top row red, bottom row blue."""
     return side(dice(n, s=110), dframe(top, bottom, s=s), gap=40)
 
 
@@ -118,12 +118,12 @@ L["guide"] = {
 <div class="dnm"><b>Gate:</b> if a child cannot say whether a picture is a double, go back to finger doubles before making them.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>make</b> = build it</li><li><b>double</b> = the same amount twice</li><li><b>row</b> = a line going across (sweep your hand along it)</li></ul>
 <h4>Teacher words</h4><ul><li>“Put the same amount in the other row: make it a double.”</li><li>“What double have you made?”</li><li>“Is it a double? How do you know?”</li></ul>
-<h4>Resources</h4><p>Ten frames, double-sided counters (red and blue), a dice labeled 1 to 5, small world animals and a barrier, number shapes and paint, numeral cards 2, 4, 6, 8 and 10.</p>""",
+<h4>Resources</h4><p>Ten frames, double-sided counters (red and blue), a die labeled 1 to 5, small world animals and a barrier, number shapes and paint, numeral cards 2, 4, 6, 8 and 10.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Roll, put that many in the top row.</li><li>Make the same in the bottom row.</li><li>Say: “Double 4 is 8.” Then double 1.</li></ol>
 <h4>Watch for</h4><ul><li><b>Unequal rows:</b> “Count both rows. The same? If not, fix it.”</li></ul>""",
     "We Do": """<h4>Whole-class activities</h4><p>Roll and make double 3, 2 and 5; the barrier game with toy ducks; a numeral card 8 split into 2 equal parts.</p>
 <h4>Watch for</h4><ul><li><b>Splits 8 into 5 and 3:</b> “A double needs the same in each: 4 and 4.”</li></ul>""",
-    "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Counters, ten frames and a dice on the tables. Check every child's first ★ within 2 minutes.</p>
+    "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Counters, ten frames and a die on the tables. Check every child's first ★ within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: build the top row, copy it below, say the double. Start with doubles 1 and 2. Leave the numeral card (★★★) until making doubles is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes, ten frame or show me)</h4><ul><li>“Roll a 3. Make double 3 on the ten frame. What is it?” (3 and 3, 6)</li><li>If time: “Your card says 8. Which 2 equal parts make it?” (4 and 4)</li></ul>
 <h4>Show call</h4><p>Build a double (equal rows) and a not double (unequal rows). “Which one is a double? How do you know?”</p>""",
@@ -266,9 +266,9 @@ _add26(L, {
                         "“2 and 2 the same: a double.”", [_DC(2, 2), _DC(2, 3)])),
     ],
     "ido": [
-        (None, None, _S(["Roll a dice: 4.", "Put 4 counters, then 4 more the same.", "Count all: 8."], ["Draw 4 dots and 4 dots.", "Count all: 8."],
+        (None, None, _S(["Roll a die: 4.", "Put 4 counters, then 4 more the same.", "Count all: 8."], ["Draw 4 dots and 4 dots.", "Count all: 8."],
                         "“I rolled 4. The same again: double 4 is 8.”", [{"k": "dice", "n": 1, "value": 4}, _PW(4, 4)])),
-        (None, None, _S(["Roll a dice: 1.", "Put 1 counter, then 1 more the same.", "Count all: 2."], ["Draw 1 dot and 1 dot.", "Count all: 2."],
+        (None, None, _S(["Roll a die: 1.", "Put 1 counter, then 1 more the same.", "Count all: 2."], ["Draw 1 dot and 1 dot.", "Count all: 2."],
                         "“Double 1 is 2.”", [{"k": "dice", "n": 1, "value": 1}, _PW(1, 1)])),
     ],
     "wedo": [
@@ -301,7 +301,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the fingers.", steps=["Touch each finger that is up.", "Say one number for each finger.", "The last number is how many: 4."],
           point="Each finger up is one. The last number tells how many: 4.", ell="Frame: “There are 4 fingers.”", tier2="Show the same fingers on your hand.",
           watch="Counting fingers that are down. Response: “Count only the fingers that are up.”", tools=[{"k": "fingers", "n": 4}],
-          support=_S(["Show 4 fingers on your hand.", "Touch each one and count: 1, 2, 3, 4."], ["Draw 4 lines.", "Tick each one as you count."],
+          support=_S(["Show 4 fingers on your hand.", "Touch each one and count: 1, 2, 3, 4."], ["Draw 4 lines.", "Check off each one as you count."],
                      "“4 fingers up: the last number is 4.”", [{"k": "fingers", "n": 4}, {"k": "dotcards", "n": 4}])),
     _gd26(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Count the corners.", "Circle the shape with 3 corners."],
           point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 corners.”", tier2="Trace each shape with a finger.",

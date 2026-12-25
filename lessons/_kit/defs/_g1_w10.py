@@ -36,7 +36,7 @@ def tf_take(full, take=0, cell=30, per=2, col=YEL):
 
 
 def bridge_line(lo, hi, hops=(), unit=40, ring=None, write=False, blank_labels=False):
-    """ones number line lo..hi, every number labeled. jumps = [(from, to), ...] drawn as big blue arcs (backwards)
+    """ones number line lo..hi, every number labeled. jumps = [(from, to), ...] drawn as big blue arcs (backward)
     labeled with the size (−6). ring = a number circled (the ten). blank_labels: arcs without the size (to write)."""
     n = hi - lo
     y = 92

@@ -59,7 +59,7 @@
    "type": "real",
    "print_instead": "nets printed on card",
    "used_in": "lesson",
-   "example": "Keep a printed priority pyramid on every table. Brackets are always blue.",
+   "example": "Keep a printed priority pyramid on every table. Parentheses are always blue.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -126,6 +126,6 @@
    "name": "Grid paper"
   }
  ],
- "support_line": "Keep a printed priority pyramid on every table. Brackets are always blue.",
+ "support_line": "Keep a printed priority pyramid on every table. Parentheses are always blue.",
  "problems_scanned": 35
 }

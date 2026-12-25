@@ -9,7 +9,7 @@ could not make, or made a question for another lesson:
   Sort 3D shapes (both)     two of one kind and one other: circle the odd one out (the base asked to name one shape)
   Ordinal numbers           a line of shapes from the front: the star is 1st, 2nd, 3rd ...
   Compose shapes            a big shape made of small shapes: how many triangles (squares)?
-  Forwards and backwards    a car on a track and a dot: forwards or backwards? how many squares?
+  Forward and backward    a car on a track and a dot: forward or backward? how many squares?
   Left and right            2 shapes side by side: the heart is on the left or the right?
   Patterns                  a repeating shape pattern: circle what comes next
   Build and draw shapes     how many sides (Core); circle the shape (Support)
@@ -27,7 +27,7 @@ from . import muldiv_pics as MP
 SKILLS = {
     'k_ordinal': 'a line of shapes from the front: which place is the shape in (1st, 2nd, 3rd ...)',
     'k_compose': 'a big shape made of small shapes: how many small shapes',
-    'k_fwdback': 'a car on a track: forwards or backwards to the dot, and how many squares',
+    'k_fwdback': 'a car on a track: forward or backward to the dot, and how many squares',
     'k_leftright': 'two shapes side by side: is the shape on the left or the right',
     'k_pattern': 'a repeating shape pattern: circle what comes next',
     'k_build': 'how many sides does the shape have (Support: circle the shape)',
@@ -44,7 +44,7 @@ FLAT = ['circle', 'triangle', 'square', 'star', 'heart']
 
 def skill_of(title, grade):
     t = title.lower()
-    for k, v in [('equal parts', 'k_equalparts'), ('sort 2d', 'k_sort2d'), ('sort 2-d', 'k_sort2d'), ('sort 3', 'k_sort3d'), ('ordinal', 'k_ordinal'), ('compose', 'k_compose'), ('forwards', 'k_fwdback'), ('left and right', 'k_leftright'),
+    for k, v in [('equal parts', 'k_equalparts'), ('sort 2d', 'k_sort2d'), ('sort 2-d', 'k_sort2d'), ('sort 3', 'k_sort3d'), ('ordinal', 'k_ordinal'), ('compose', 'k_compose'), ('forward', 'k_fwdback'), ('left and right', 'k_leftright'),
                  ('pattern', 'k_pattern'), ('build and draw', 'k_build'), ('above', 'k_rel'), ('turn', 'k_turn'),
                  ('3d', 'name3d'), ('3-d', 'name3d'), ('2d', 'name2d'), ('2-d', 'name2d')]:
         if k in t: return v
@@ -106,21 +106,21 @@ def compose(level, rng):
               steps=[S(f'Find the small {small}s.'), S('Touch and count each one.', f'1 … {n}'), S(f'{n} {small}s.', n)])
 
 
-# ---------------------------------------------------------------- forwards and backwards
+# ---------------------------------------------------------------- forward and backward
 def fwdback(level, rng):
     s = level == 'Support'
     n = 5 if s else 7
     car = rng.randint(1, n)
     dot = rng.choice([d for d in range(1, n + 1) if d != car and abs(d - car) <= (3 if s else 5)])
     pic = KP.track(n, car, dot)
-    way = 'forwards' if dot > car else 'backwards'
+    way = 'forward' if dot > car else 'backward'
     if s or rng.random() < .4:
-        opts = ['forwards', 'backwards']
+        opts = ['forward', 'backward']
         return mk('k_fwdback', level, 'To the dot:', circle(opts, opts.index(way)), pic,
-                  read='The car faces this way. To get to the dot, does it go forwards or backwards?',
-                  mistakes='Mixed up forwards and backwards: forwards is the way the car faces.',
-                  say='Which way does the car face? Forwards is that way.', stuck='Walk forwards and backwards with the student. Then push a toy car.',
-                  ell='Walk and say "forwards", step back and say "backwards". Student copies.',
+                  read='The car faces this way. To get to the dot, does it go forward or backward?',
+                  mistakes='Mixed up forward and backward: forward is the way the car faces.',
+                  say='Which way does the car face? Forward is that way.', stuck='Walk forward and backward with the student. Then push a toy car.',
+                  ell='Walk and say "forward", step back and say "backward". Student copies.',
                   calc=dict(v='way'),
                   steps=[S('The car faces this way.'), S('Where is the dot?'), S(f'The car goes {way}.', way)])
     m = abs(dot - car)
@@ -409,7 +409,7 @@ def solve(it):
         return str(KP.pieces(pic, c['small']))
     if v in ('way', 'moves'):
         car = int(re.search(r'data-car="(\d+)"', pic).group(1)); dot = int(re.search(r'data-dot="(\d+)"', pic).group(1))
-        way = 'forwards' if dot > car else 'backwards'     # the car faces right
+        way = 'forward' if dot > car else 'backward'     # the car faces right
         if v == 'way': return a['options'].index(way)
         if way != c['way']: raise ValueError('direction')
         return str(abs(dot - car))

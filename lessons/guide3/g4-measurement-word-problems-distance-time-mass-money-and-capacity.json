@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "How many minutes are in 1 hour?",
    "look_for": {
     "right": "5: 1,000 · 6: 60 · 7: 825",
@@ -76,7 +76,7 @@
   {
    "n": 9,
    "say": "Add 1 hour, then add 30 minutes.",
-   "ask": "When does the film end?",
+   "ask": "When does the movie end?",
    "look_for": {
     "right": "5:45 p.m.",
     "mistake": "Writes 4:45 p.m.: adds the 30 minutes but forgets the 1 hour."

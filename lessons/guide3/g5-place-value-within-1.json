@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "0.34 is 3 tenths and how many hundredths?",
    "look_for": {
     "right": "5: 1 · 6: 5 · 7: 4",
@@ -94,7 +94,7 @@
   {
    "n": 11,
    "say": "Write one part for each digit.",
-   "ask": "How do you partition 0.381?",
+   "ask": "How do you break apart 0.381?",
    "look_for": {
     "right": "0.3 + 0.08 + 0.001",
     "mistake": "Writes 0.3 + 0.8 + 0.1: gives every digit a tenths value."
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is the number?",
    "look_for": {
     "right": "1: 0.463 · 2: 0.5 + 0.07 + 0.003",

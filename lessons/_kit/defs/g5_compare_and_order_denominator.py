@@ -303,7 +303,7 @@ L["warm4_guides"] = [
         ell="Frame: “Across ___, up ___.”", tier2="Finger walks along the x-axis first.", watch="Writing (1, 5).",
         tools=[{"k": "coordgrid", "xmax": 6, "ymax": 5, "points": [[5, 1, "B"]]}],
         support=dict(concrete=["Put a counter at 0 on a floor grid.", "Walk 5 squares across, then 1 up.", "That is B: (5, 1)."], visual=["Draw an arrow across, then up."],
-                     say="“Along the corridor, then up the stairs.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 5, "points": [[5, 1, "B"]], "plot": True}])),
+                     say="“Along the hallway, then up the stairs.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 5, "points": [[5, 1, "B"]], "plot": True}])),
     _gd(intro="In this box we round to the nearest tenth.", steps=["4.67 is between 4.6 and 4.7.", "Look at the hundredths: 7.", "7 is 5 or more: 4.7."],
         point="4.67 is 3 hundredths from 4.7 and 7 hundredths from 4.6, so it is closer to 4.7.", ell="Frame: “4.67 is closer to ___.”",
         tier2="Number line from 4.6 to 4.7 in hundredths.", watch="Choosing 5.0.",

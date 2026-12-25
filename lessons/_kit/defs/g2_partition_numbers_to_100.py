@@ -1,6 +1,6 @@
-"""Grade 2 · Partition numbers to 100 (G2 W03, support block).
+"""Grade 2 · Break apart numbers to 100 (G2 W03, support block).
 Sources: WRM Y3 Autumn Block 1 (Place value) Step 2 and its Guide D teaching guide (Curriculum Hub).
-A 2-digit number is made of a value of tens and a value of ones (53 = 50 + 3, not 5 + 3), and it can be partitioned in
+A 2-digit number is made of a value of tens and a value of ones (53 = 50 + 3, not 5 + 3), and it can be broken apart in
 more than one way by breaking a ten into 10 ones (53 = 40 + 13 = 20 + 33). Models: base 10 beside a big part-whole
 model, then numbers only. Write it both ways: 50 + 3 = 53 and 53 = 50 + 3. No numbers over 100, no column methods.
 Test formats practised: 4-option multiple choice, "circle all", True / False, "Explain". Year build yb75."""
@@ -23,8 +23,8 @@ L = dict(
     id="G2_Partition_numbers_to_100", warm_h=30, check_h=46,
     tools=["partwhole", "bundles", "pvchart", "numbertrack"],
     grade="Grade 2",
-    title="Partition numbers to 100",
-    ican="I can partition a number to 100 in more than one way.",
+    title="Break apart numbers to 100",
+    ican="I can break apart a number to 100 in more than one way.",
     ccss="2.NBT.A.1, 2.NBT.A.3",
     wrm="WRM Year 3 · Autumn Block 1 · Step 2",
     prereq=[
@@ -39,15 +39,15 @@ L = dict(
         stem="The whole is ___. One part is ___. The other part is ___.",
     ),
     ido=[
-        dict(prompt="Partition 32 into tens and ones.", svg=BPW(3, 2, 32, [None, None]), work=fr("32 = {B} + {B}"), a="30 and 2; 32 = 30 + 2",
+        dict(prompt="Break apart 32 into tens and ones.", svg=BPW(3, 2, 32, [None, None]), work=fr("32 = {B} + {B}"), a="30 and 2; 32 = 30 + 2",
              notes="3 rods are 3 tens: worth 30. 2 cubes are 2 ones. Write 30 and 2. Say it both ways: “30 + 2 = 32” and “32 = 30 + 2.”"),
-        dict(prompt="Break 1 ten into 10 ones. Partition 53 a new way.", svg=BPW(4, 13, 53, [40, None]), work=fr("53 = 40 + {B}"), a="13",
+        dict(prompt="Break 1 ten into 10 ones. Break apart 53 a new way.", svg=BPW(4, 13, 53, [40, None]), work=fr("53 = 40 + {B}"), a="13",
              notes="Start with 5 tens 3 ones. Break 1 ten into 10 ones: now 4 tens and 13 ones. 53 = 40 + 13. Same whole, new parts."),
     ],
     wedo=[
         dict(prompt="Complete the part-whole model.", svg=BPW(6, 5, 65, [None, None]), a="60 and 5"),
         dict(prompt="Write it 2 ways.", work=frs("{B} + 8 = 78", "78 = 70 + {B}"), a="70; 8"),
-        dict(prompt="Partition 34 a different way.", svg=BPW(2, 14, 34, [20, None]), work=fr("34 = 20 + {B}"), a="14"),
+        dict(prompt="Break apart 34 a different way.", svg=BPW(2, 14, 34, [20, None]), work=fr("34 = 20 + {B}"), a="14"),
         dict(prompt="Talal says: “43 = 4 + 3.” Is Talal right? Circle Yes or No.", svg=B(4, 3, 15), work=yes_no(), a="No. 43 = 40 + 3. The 4 is worth 40."),
     ],
     youdo=[
@@ -57,45 +57,45 @@ L = dict(
         dict(stars=2, prompt="Circle the one that is the same as 58.", work=mc(["5 + 8", "50 + 8", "80 + 5", "58 + 10"]), a="b) 50 + 8"),
         dict(stars=2, prompt="Find the missing numbers.", work=frs("62 = 50 + {B}", "62 = {B} + 32"), a="12; 30"),
         dict(stars=2, prompt="Circle True or False.", work=tf_rows("45 = 30 + 15", "45 = 20 + 15", "45 = 35 + 10"), a="True; False (35); True"),
-        dict(stars=3, prompt="Find 3 ways to partition 45.", work=frs("45 = 40 + {B}", "45 = 30 + {B}", "45 = 20 + {B}"), a="5; 15; 25", multistep=True),
+        dict(stars=3, prompt="Find 3 ways to break apart 45.", work=frs("45 = 40 + {B}", "45 = 30 + {B}", "45 = 20 + {B}"), a="5; 15; 25", multistep=True),
         dict(stars=3, prompt="26 = 10 + 16. Look at the base 10. Complete.", svg=B(1, 16, 15), work=fr("1 ten and {B} ones make {B}."),
              a="1 ten and 16 ones make 26: 16 ones is 1 ten and 6 ones, so 10 + 16 = 2 tens 6 ones = 26.", multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="Partition 67.", work=frs("67 has {B} tens and {B} ones.", "67 = {B} + {B}"), a="6 tens 7 ones; 60 + 7"),
-        dict(wide=True, prompt="Partition 67 a different way.", work=fr("67 = 50 + {B}"), a="17"),
+        dict(wide=True, prompt="Break apart 67.", work=frs("67 has {B} tens and {B} ones.", "67 = {B} + {B}"), a="6 tens 7 ones; 60 + 7"),
+        dict(wide=True, prompt="Break apart 67 a different way.", work=fr("67 = 50 + {B}"), a="17"),
     ],
 )
-L["student_intro"] = "In this lesson we will partition numbers to 100 into tens and ones. We find more than 1 way."
+L["student_intro"] = "In this lesson we will break apart numbers to 100 into tens and ones. We find more than 1 way."
 
-L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 1 · Step 2 · Partition numbers to 100"
+L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 1 · Step 2 · Break apart numbers to 100"
 L["guide_url"] = "https://drive.google.com/file/d/1hbi0u4QvELpiMTMpBcoWdwG_VyT3JZta/view"
 L["guide"] = guide(
-    one="A 2-digit number is a value of tens and a value of ones and can be partitioned in more than one way: “There are ___ tens and ___ ones. The whole is ___, one part is ___, the other part is ___.”",
-    dnm="digits carry value: 53 = 50 + 3, not 5 + 3. Break a ten into 10 ones for a new partition: 53 = 40 + 13.",
+    one="A 2-digit number is a value of tens and a value of ones and can be broken apart in more than one way: “There are ___ tens and ___ ones. The whole is ___, one part is ___, the other part is ___.”",
+    dnm="digits carry value: 53 = 50 + 3, not 5 + 3. Break a ten into 10 ones for a new way to break apart: 53 = 40 + 13.",
     model="Base 10 beside a big part-whole model; then the part-whole model and numbers only.",
     avoid="Column or expanded written methods; numbers over 100.",
     strands=["add tens (fluency)", "subtract facts (last month)", "money (last term)", "count in 10s (last week)"],
     checks=["47 is 4 tens 7 ones.", "20 = 15 + 5.", "6 tens = 60."],
     gate="if a child says “32 is 3 and 2”, stop: build 34 in base 10 and name 3 tens = 30 and 4 ones = 4 before any part-whole work.",
     vocab=[("partition", "split into parts"), ("whole", "all of it"), ("part", "a piece of the whole")],
-    words=["“How many tens? How many ones?”", "“What is this digit worth?”", "“Show me 53 = 50 + 3 with base 10.”", "“Can you partition it a different way?”"],
+    words=["“How many tens? How many ones?”", "“What is this digit worth?”", "“Show me 53 = 50 + 3 with base 10.”", "“Can you break it apart a different way?”"],
     routine="Build it, say the value, write the addition, break a ten, say the new parts.",
-    route=["Add tens: 60 + 10.", "Read a number as tens and ones.", "Standard partition in a part-whole model: 50 and 3.",
-           "Write it both ways: 50 + 3 = 53, 53 = 50 + 3.", "Break a ten for a new partition: 53 = 40 + 13.", "Find all ways (45 = 40 + 5 = 30 + 15 ...)."],
+    route=["Add tens: 60 + 10.", "Read a number as tens and ones.", "Standard way to break apart in a part-whole model: 50 and 3.",
+           "Write it both ways: 50 + 3 = 53, 53 = 50 + 3.", "Break a ten for a new way to break apart: 53 = 40 + 13.", "Find all ways (45 = 40 + 5 = 30 + 15 ...)."],
     ido_watch=["<b>Writes 3 and 2 for 32:</b> “3 and 2 make 5. What are 3 rods worth?”", "<b>Thinks 53 lost value:</b> “Count the cubes again: 13 ones.”"],
     talk="Partner A builds a number. Partner B breaks 1 ten into 10 ones and says the new parts. Swap.",
     wedo_watch=["<b>Writes 34 = 20 + 4:</b> “Count the ones: 14.”", "<b>Says Yes to Talal:</b> “4 + 3 is 7, not 43.”"],
     stuck="Give base 10 and a part-whole mat. Forced choice: “Is this part 40 or 4?”",
     indep="Check every student's first ★ problem within 2 minutes. Base 10 and part-whole mats on the tables.",
-    skip="Protect: standard partition with base 10 (★). Leave the 26 = 10 + 16 item until breaking a ten is secure.",
-    exits=["6 tens 7 ones; 60 + 7. Shows: digit values.", "17. Shows: a non-standard partition."],
+    skip="Protect: standard way to break apart with base 10 (★). Leave the 26 = 10 + 16 item until breaking a ten is secure.",
+    exits=["6 tens 7 ones; 60 + 7. Shows: digit values.", "17. Shows: a non-standard way to break apart."],
     show="Show 43 = 4 + 3. “What mistake is here? How do you know?”",
     stems="“There are ___ tens and ___ ones.” “The whole is ___, one part is ___.” “I broke 1 ten into 10 ones, so ___ = ___ + ___.”",
     support="Base 10, a part-whole mat, a T | O place value chart.",
 )
 finish_warm(L, WARM4, "Tens rods for box 1; 2 ten frames for box 2; coins for box 3; a 100 square for box 4.")
-L["learn_guide"] = gd(intro="In this part we learn 3 words: partition, whole and part.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: break apart, whole and part.",
                       point="The 5 in 53 stands for 5 rods, 5 tens, so it is worth 50. The parts are 50 and 3 because the rods and cubes together make 53.",
                       ell="Point to the rods: “tens, 50”. Point to the cubes: “ones, 3”. Students echo the stem.",
                       student="“The whole is 53. One part is 50. The other part is 3.” Choral, partner, alone.",
@@ -112,7 +112,7 @@ attach(L, {
           "Count rods in 10s.", "Writing 6. Response: “Count in tens.”", tools=[B10_T(60)]),
     ],
     "ido": [
-        N("In this problem we partition 32.", "3 rods are worth 30, 2 cubes are worth 2. 32 = 30 + 2.", ["Count the rods: 30.", "Count the cubes: 2.", "Write the parts."],
+        N("In this problem we break apart 32.", "3 rods are worth 30, 2 cubes are worth 2. 32 = 30 + 2.", ["Count the rods: 30.", "Count the cubes: 2.", "Write the parts."],
           "Frame: “The whole is 32. One part is 30. The other part is 2.”", "Move rods and cubes into the parts on a mat.",
           "Writing 3 and 2. Response: “Does 3 + 2 make 32?”", say="“What is this digit worth?”", tools=[PW_T(32, [30, 2])]),
         N("In this problem we break a ten.", "1 ten becomes 10 ones: 4 tens and 13 ones. The whole is still 53.", ["Break 1 rod into 10 cubes.", "Count: 40 and 13.", "53 = 40 + 13."],
@@ -124,7 +124,7 @@ attach(L, {
           "Base 10.", "Writing 6 and 5. Response: “6 tens is 60.”", tools=[PW_T(65, [60, 5])]),
         N("In this problem we write it 2 ways.", "70 + 8 = 78 and 78 = 70 + 8: the = means the same.", ["Find the tens: 70.", "Find the ones: 8."],
           "Frame: “78 = 70 + 8.”", "Place value chart.", "Writing 7. Response: “What is the 7 worth?”", tools=[PV_T(78, ["T", "O"])]),
-        N("In this problem we partition 34 a new way.", "2 tens 14 ones: 34 = 20 + 14.", ["Count the rods: 20.", "Count the cubes: 14."], "Frame: “34 = 20 + 14.”",
+        N("In this problem we break apart 34 a new way.", "2 tens 14 ones: 34 = 20 + 14.", ["Count the rods: 20.", "Count the cubes: 14."], "Frame: “34 = 20 + 14.”",
           "Swap a rod for 10 cubes.", "Writing 4. Response: “Count every cube.”", tools=[B10_T(34)]),
         N("In this problem we check Talal.", "4 + 3 = 7, not 43. 43 = 40 + 3. Talal is not right.", ["What is 4 worth? 40.", "Circle No."], "Frame: “The 4 is worth 40.”",
           "Build 43.", "Circling Yes. Response: “Add 4 + 3. Is it 43?”", tools=[B10_T(43)]),
@@ -140,20 +140,20 @@ attach(L, {
           "Circling a) 5 + 8. Response: “5 + 8 is 13.”", tell="“Digits have value.”", tools=[B10_T(58)]),
         N("In this problem we find missing numbers.", "62 = 50 + 12; 62 = 30 + 32.", ["62 − 50 = 12.", "62 − 32 = 30."], "Frame: “62 = ___ + ___.”",
           "Base 10: break a ten.", "Writing 2. Response: “50 + 2 is 52.”", tell="“Break a ten.”", tools=[B10_T(62)]),
-        N("In this problem we check partitions.", "30 + 15 = 45 True; 20 + 15 = 35 False; 35 + 10 = 45 True.", ["Add each.", "Circle."],
+        N("In this problem we check ways to break apart.", "30 + 15 = 45 True; 20 + 15 = 35 False; 35 + 10 = 45 True.", ["Add each.", "Circle."],
           "Frame: “This is false because ___.”", "Base 10.", "Circling True for 20 + 15. Response: “Add it.”", tell="“Add the parts.”", tools=[B10_T(45)]),
         N("In this problem we find 3 ways.", "45 = 40 + 5 = 30 + 15 = 20 + 25: 1 less ten means 10 more ones.", ["45 − 40.", "45 − 30.", "45 − 20."],
           "Frame: “45 = ___ + ___.”", "Break rods into cubes.", "Writing 5 every time. Response: “Count the ones now.”",
           tell="“Each time, 1 ten moves to the ones.”", reveals="Sees the pattern. Skip if overloaded.", tools=[B10_T(45)]),
         N("In this problem we explain.", "16 ones is 1 ten and 6 ones. With the 1 ten: 2 tens 6 ones = 26.", ["Count the ones: 16.", "Make a ten from 10 ones.", "Write why."],
           "Frame: “1 ten and 16 ones make 26.”", "Base 10.", "Saying 1 + 16 = 17. Response: “The 1 is a ten: 10.”",
-          tell="“Use the base 10.”", reveals="Explains a non-standard partition. Skip if overloaded.", tools=[B10_T(26)]),
+          tell="“Use the base 10.”", reveals="Explains a non-standard way to break apart. Skip if overloaded.", tools=[B10_T(26)]),
     ],
     "exit": [
-        N("In this problem we partition 67.", "6 tens 7 ones; 60 + 7.", ["Tens then ones."], "Read the question aloud.", "Read aloud; no prompting.",
+        N("In this problem we break apart 67.", "6 tens 7 ones; 60 + 7.", ["Tens then ones."], "Read the question aloud.", "Read aloud; no prompting.",
           "Writing 6 + 7. Note it.", reveals="Digit values."),
-        N("In this problem we partition 67 a different way.", "17.", ["67 − 50."], "Read the question aloud.", "Read aloud.",
-          "Writing 7. Note it.", reveals="A non-standard partition."),
+        N("In this problem we break apart 67 a different way.", "17.", ["67 − 50."], "Read the question aloud.", "Read aloud.",
+          "Writing 7. Note it.", reveals="A non-standard way to break apart."),
     ],
 })
 
@@ -194,7 +194,7 @@ _add_support(L, {
               _S(["Build 58: 5 rods, 8 cubes.", "Build each card and compare."], ["Draw 58 in a part-whole model.", "Match the card 50 + 8."], "“58 is 5 tens and 8 ones.”", [B10_T(58)]),
               _S(["Build 62: 6 rods, 2 cubes.", "Swap 1 rod: 50 and 12.", "Swap 3 rods: 30 and 32."], ["Draw part-whole models for 62.", "Check each: 50 + 12, 30 + 32."], "“Break a ten. The whole stays 62.”",
                  [PW_T(62, [50, 12]), PW_T(62, [30, 32])]),
-              _S(["Build each partition with base 10.", "Count: is it 45?"], ["Add each pair on a number line.", "30 + 15 = 45. 20 + 15 = 35. 35 + 10 = 45."], "“Add the parts to check.”", [B10_T(45)]),
+              _S(["Build each way to break apart with base 10.", "Count: is it 45?"], ["Add each pair on a number line.", "30 + 15 = 45. 20 + 15 = 35. 35 + 10 = 45."], "“Add the parts to check.”", [B10_T(45)]),
               _S(["Build 45: 4 rods, 5 cubes.", "Swap 1 rod: 30 and 15.", "Swap another: 20 and 25."], ["Draw 3 part-whole models of 45.", "Each time 10 moves to the ones."], "“1 less ten means 10 more ones.”",
                  [PW_T(45, [40, 5]), PW_T(45, [30, 15]), PW_T(45, [20, 25])]),
               _S(["Lay 1 rod and 16 cubes.", "Swap 10 cubes for 1 rod.", "Count: 2 rods, 6 cubes: 26."], ["Draw 1 ten and 16 ones.", "Ring 10 ones: a ten.", "2 tens 6 ones: 26."],
@@ -317,13 +317,13 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[50, 60, 70], answer=60, correct_when='Shows 60 (the number cards): 60', tool={'k': 'bundles', 'tens': 6, 'ones': 0}),
     ],
     "ido": [
-        dict(mode='build', prompt='Use the part-whole model to partition 32 into tens and ones.', correct_when='Builds it: 30 and 2; 32 = 30 + 2', tool={'k': 'partwhole', 'whole': 32, 'parts': [30, 2]}),
-        dict(mode='build', prompt='Use the part-whole model to partition 53 a new way.', correct_when='Builds it: 13', tool={'k': 'partwhole', 'whole': 53, 'parts': [40, 13]}),
+        dict(mode='build', prompt='Use the part-whole model to break apart 32 into tens and ones.', correct_when='Builds it: 30 and 2; 32 = 30 + 2', tool={'k': 'partwhole', 'whole': 32, 'parts': [30, 2]}),
+        dict(mode='build', prompt='Use the part-whole model to break apart 53 a new way.', correct_when='Builds it: 13', tool={'k': 'partwhole', 'whole': 53, 'parts': [40, 13]}),
     ],
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}], correct_when='Says them (or points while the adult says them): 60 and 5', tool={'k': 'partwhole', 'whole': 65, 'parts': [60, 5]}),
         dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [69, 70, 71], 'answer': 70, 'card': 'number'}, {'prompt': '70 and ___.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}], correct_when='Says them (or holds up the number cards): 70; 8', tool={'k': 'bundles', 'tens': 7, 'ones': 8}),
-        dict(mode='build', prompt='Use the part-whole model to partition 34 a different way.', correct_when='Builds it: 14', tool={'k': 'partwhole', 'whole': 34, 'parts': [20, 14]}),
+        dict(mode='build', prompt='Use the part-whole model to break apart 34 a different way.', correct_when='Builds it: 14', tool={'k': 'partwhole', 'whole': 34, 'parts': [20, 14]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Talal right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 43 = 40 + 3. The 4 is worth 40.', tool={'k': 'partwhole', 'whole': '?', 'parts': [4, 3], 'answer': 7}),
     ],
     "youdo": [
@@ -338,7 +338,7 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='say', prompt='Tell me the answer, then show each number with your cards.', frame='___ tens ___ ones.', correct_when='Says 6 tens 7 ones (or holds up the number cards): 6 tens 7 ones; 60 + 7', tool={'k': 'partwhole', 'whole': 67, 'parts': [60, 7]}),
-        dict(mode='build', prompt='Use the part-whole model to partition 67 a different way.', correct_when='Builds it: 17', tool={'k': 'partwhole', 'whole': 67, 'parts': [50, 17]}),
+        dict(mode='build', prompt='Use the part-whole model to break apart 67 a different way.', correct_when='Builds it: 17', tool={'k': 'partwhole', 'whole': 67, 'parts': [50, 17]}),
     ],
 })
 
@@ -350,12 +350,12 @@ from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
 def _pw(n, at, wedo=False):
     t, o = divmod(n, 10)
     if wedo:   # partly worked: the tens part is done
-        prob = dict(prompt=f"Partition {n} into tens and ones.", svg=BPW(t, o, n, [t * 10, None]), work=fr(f"{n} = {t * 10} + {{B}}"), a=f"{o} ({n} = {t * 10} + {o})",
+        prob = dict(prompt=f"Break apart {n} into tens and ones.", svg=BPW(t, o, n, [t * 10, None]), work=fr(f"{n} = {t * 10} + {{B}}"), a=f"{o} ({n} = {t * 10} + {o})",
                     notes=f"Partly worked: the tens part ({t * 10}) is done. Students finish the ones part.")
         intro, say = "In this problem we finish the last step.", f"“The tens part is done: {t} tens is {t * 10}. How many ones? Write the ones part.”"
     else:
         prob = dict(stars=1, prompt="Complete the part-whole model.", svg=BPW(t, o, n, [None, None]), a=f"{t * 10} and {o}")
-        intro, say = f"In this problem we partition {n}.", f"“How many tens? What are they worth? How many ones?”"
+        intro, say = f"In this problem we break apart {n}.", f"“How many tens? What are they worth? How many ones?”"
     note = dict(intro=intro, point=f"{t} rods are {t} tens, worth {t * 10}. {o} cubes are {o} ones. {n} = {t * 10} + {o}.",
                 steps=[f"Count the rods: {t} tens is {t * 10}.", f"Count the cubes: {o} ones.", f"Write {o}" + ("." if wedo else f" and {t * 10}.")],
                 say=say, ell=f"Frame: “The whole is {n}. One part is {t * 10}. The other part is {o}.”", tier2=f"Build {n} with real base 10 on a part-whole mat.",

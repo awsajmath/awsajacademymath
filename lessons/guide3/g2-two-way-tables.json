@@ -18,7 +18,7 @@
   {"n": 16, "say": "The total is the whole row added together.", "ask": "What is the Walk total?", "look_for": {"right": "Walk total 10; Bus Class A 3", "mistake": "Writes 13 for Bus: adds 5 + 8, not 8 − 5."}},
   {"n": 17, "say": "Use the totals to find each missing number.", "ask": "How many girls chose Cats?", "look_for": {"right": "Cats girls 5; Dogs boys 3; Girls total 9", "mistake": "Writes 13 for Cats girls: adds 4 + 9, not 9 − 4."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "How did you find the missing number for Bus?", "look_for": {"right": "1: 6 · 2: Walk total 10; Bus Class A 3 · 3: Cats girls 5; Dogs boys 3; Girls total 9", "mistake": "Writes 13 for Bus: adds 5 + 8."}},
-  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "How many more chose Football than Rugby?", "look_for": {"right": "1: 20 · 2: 5", "mistake": "Writes 19 for card 2: adds 12 + 7."}},
+  {"n": 19, "say": "Work alone, then check how you feel.", "ask": "How many more chose Football than Rugby?", "look_for": {"right": "1: 20 · 2: 5", "mistake": "Writes 19 for card 2: adds 12 + 7."}},
   {"n": 20, "say": "Class 2 is the second column.", "ask": "How many children in Class 2 chose Banana?", "look_for": {"right": "8", "mistake": "Reads 3: the Class 1 column."}},
   {"n": 21, "say": "The total is the whole row added together.", "ask": "What is the total for Apple?", "look_for": {"right": "12", "mistake": "Writes 7: reads one box only."}},
   {"n": 22, "say": "The total is 7, and one part is 3.", "ask": "What is the missing number?", "look_for": {"right": "4", "mistake": "Adds 7 + 3 = 10."}},

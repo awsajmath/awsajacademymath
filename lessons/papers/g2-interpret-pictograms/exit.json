@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Interpret pictograms",
+  "subtitle": "Interpret picture graphs",
   "grade": "G2",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"Find how many ice creams were sold on Friday.\" Point to the picture.",
    "ccss": "2.MD.D.10",
    "source_lesson": {
-    "title": "Interpret pictograms",
+    "title": "Interpret picture graphs",
     "url": "lessons/g2-interpret-pictograms/",
     "problem": "Exit 1"
    },

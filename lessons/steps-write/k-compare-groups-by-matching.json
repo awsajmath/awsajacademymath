@@ -91,26 +91,26 @@
   "answer": "10 and 4 more is 14."
  },
  "warm-2": {
-  "goal": "We find: how many cups fill the jug.",
+  "goal": "We find: how many cups fill the pitcher.",
   "steps": [
-   "Look at the cups under the jug.",
+   "Look at the cups under the pitcher.",
    "Touch each cup once.",
    "Count: 1, 2, 3 ...",
-   "So 4 cups fill the jug. Write 4."
+   "So 4 cups fill the pitcher. Write 4."
   ],
-  "why": "We measure how much a jug holds by counting cups.",
+  "why": "We measure how much a pitcher holds by counting cups.",
   "say": [
    "I touch each cup.",
    "I count the cups.",
-   "4 cups fill the jug."
+   "4 cups fill the pitcher."
   ],
-  "answer": "4 cups fill the jug.",
+  "answer": "4 cups fill the pitcher.",
   "pic": {
    "fp": "1kquqmw",
    "see": [
-    ["Look at the jug. These cups fill it.", {"k": "own", "crop": [-20, 0, 263, 233], "marks": [["path", "M3,177 h211 v50 h-211 Z", "b"]]}],
+    ["Look at the pitcher. These cups fill it.", {"k": "own", "crop": [-20, 0, 263, 233], "marks": [["path", "M3,177 h211 v50 h-211 Z", "b"]]}],
     ["Touch each cup. Count.", {"k": "own", "crop": [-20, 0, 263, 233], "marks": [["t", 30.5, 200, "1", "k", 30], ["t", 82.7, 200, "2", "k", 30], ["t", 134.9, 200, "3", "k", 30], ["t", 187.1, 200, "?", "b", 28]]}],
-    ["So write how many cups fill the jug.", {"k": "own", "crop": [-20, 0, 263, 233]}]
+    ["So write how many cups fill the pitcher.", {"k": "own", "crop": [-20, 0, 263, 233]}]
    ]
   }
  },

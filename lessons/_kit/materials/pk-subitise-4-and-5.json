@@ -61,7 +61,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Make 3 plates: 4, 5 like a dice, 5 in a line.",
+   "example": "Make 3 plates: 4, 5 like a die, 5 in a line.",
    "sources": [
     "Warm-up 2",
     "Check 5",
@@ -84,7 +84,7 @@
    "type": "real",
    "print_instead": "printed spinner with a pencil and paper clip",
    "used_in": "lesson",
-   "example": "Put 4 counters on a plate like a dice.",
+   "example": "Put 4 counters on a plate like a die.",
    "sources": [
     "We Do (slide 10)",
     "You Do (slide 15)",

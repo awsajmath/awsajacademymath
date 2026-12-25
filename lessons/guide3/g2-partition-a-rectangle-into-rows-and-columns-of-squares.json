@@ -18,7 +18,7 @@
   {"n": 16, "say": "Draw 2 lines across and 3 lines down.", "ask": "How many squares do you make?", "look_for": {"right": "12 squares (4 + 4 + 4)", "mistake": "Writes 7: adds 3 rows and 4 columns."}},
   {"n": 17, "say": "Draw 3 rows with 5 tiles in each row.", "ask": "How many tiles does Mariam use?", "look_for": {"right": "15 tiles (5 + 5 + 5)", "mistake": "Writes 8: adds 3 + 5."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "How many tiles does Mariam use?", "look_for": {"right": "1: 2 rows of 5 · 10 squares · 2: 4 squares · 3: 12 squares (4 + 4 + 4) · 4: 15 tiles (5 + 5 + 5)", "mistake": "Writing 8: adding 3 + 5."}},
-  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "How many squares do you get?", "look_for": {"right": "8 squares", "mistake": "Drawing squares of different sizes."}},
+  {"n": 19, "say": "Work alone, then check how you feel.", "ask": "How many squares do you get?", "look_for": {"right": "8 squares", "mistake": "Drawing squares of different sizes."}},
   {"n": 20, "say": "3 rows with 2 in each: 2 + 2 + 2.", "ask": "How many squares are there?", "look_for": {"right": "3 rows of 2 · 6 squares", "mistake": "Writes 2 rows of 3: counts the columns as rows."}},
   {"n": 21, "say": "Check that every square is the same size.", "ask": "Are these same-size squares?", "look_for": {"right": "Yes", "mistake": "Circling No because there are many squares."}},
   {"n": 22, "say": "Draw 2 lines down to make 3 columns.", "ask": "How many squares are there?", "look_for": {"right": "12 squares (4 rows of 3)", "mistake": "Draws lines across: makes rows, not columns."}},

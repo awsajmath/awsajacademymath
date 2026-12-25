@@ -1,6 +1,6 @@
 """Kindergarten · Recognise a half of a quantity.
-Sources: WRM Y1 Summer Block 2 (Fractions) Step 3 teaching slides, worksheet (6 grapes: tick the group that shows
-halves; tick the picture with half the counters circled; Jaber: “There are two groups, so each one is half”), TA
+Sources: WRM Y1 Summer Block 2 (Fractions) Step 3 teaching slides, worksheet (6 grapes: check off the group that shows
+halves; check off the picture with half the counters circled; Jaber: “There are two groups, so each one is half”), TA
 pre-teach, true or false and its Guide D teaching guide (Curriculum Hub). Kindergarten support-block lesson: 2 EQUAL
 groups make halves; each group is half of the whole. Finding half by sharing is the next step. No ½ symbol.
 Pictures are our own: rows of objects with red rings around the groups. Year build yb35."""

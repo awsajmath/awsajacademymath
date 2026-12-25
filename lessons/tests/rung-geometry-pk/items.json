@@ -310,8 +310,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "can to cylinder, ball to sphere, box to cuboid",
-       "answer_full": "can to cylinder, ball to sphere, box to cuboid",
+       "paper_answer": "can to cylinder, ball to sphere, box to rectangular prism",
+       "answer_full": "can to cylinder, ball to sphere, box to rectangular prism",
        "points": 1,
        "help": "Say: \"Match each thing to its shape.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each thing to its shape.\" Point to the picture. The child may point, say or write the answer. Record what they show.",

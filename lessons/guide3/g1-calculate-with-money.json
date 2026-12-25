@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 8 + 5?", "look_for": {"right": "1: 13 · 2: 10 · 3: 43 · 4: 60", "mistake": "Box 2: writes 9 after 8, counting in 1s."}},
   {"n": 4, "say": "Look at our path: today we add prices and find how much more.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to use an array to write additions and multiplications.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about money.", "ask": "How much is 10 dh, 5 dh and 1 dh?", "look_for": {"right": "5: 16 dirhams · 6: QR 7 · 7: 25 dh", "mistake": "5: writes 3, counting coins, not their value."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "Which coin is worth more?", "look_for": {"right": "5: 16 dirhams · 6: QR 7 · 7: 25 dh", "mistake": "7: says they are the same: counts 1 coin each, not the value."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "Which coin is worth more?", "look_for": {"right": "5: 16 dirhams · 6: QR 7 · 7: 25 dh", "mistake": "7: says they are the same: counts 1 coin each, not the value."}},
   {"n": 7, "say": "Add the prices to find the total.", "ask": "What is the total of QR 5 and QR 2?", "look_for": {"right": "QR 7.", "mistake": "Takes away and writes QR 3."}},
   {"n": 8, "say": "Add the two prices.", "ask": "How much does the ball cost?", "look_for": {"right": "QR 7", "mistake": "Writes QR 3, taking away."}},
   {"n": 9, "say": "Find the difference to see how much more.", "ask": "What is 30 − 22?", "look_for": {"right": "Sara 30 dh, Omar 22 dh. Sara has 8 dh more.", "mistake": "Writes 52, adding instead of finding the difference."}},

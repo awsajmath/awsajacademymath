@@ -37,8 +37,8 @@ L = dict(
     warm_domains=["Add", "Shape", "Place value", "Counting"],
     warm4=W4, warm=WARM,
     prereq=[
-        dict(q=f'How many faces? <div class="vis">{solid("cuboid", 120, "blue")}</div>{frame(f"A cuboid has {SBOX} faces.")}', a="6",
-             slide="How many faces does a cuboid have?"),
+        dict(q=f'How many faces? <div class="vis">{solid("cuboid", 120, "blue")}</div>{frame(f"A rectangular prism has {SBOX} faces.")}', a="6",
+             slide="How many faces does a rectangular prism have?"),
         dict(q=f'Which is a cone? <div class="vis">{solids(["cylinder", "cone"], 80, ["purple", "green"])}</div>{choices(["A", "B"])}', a="B",
              slide="Which is a cone: A or B?"),
         dict(q=f'Which shape has a curved surface? <div class="vis">{solids(["cube", "cylinder"], 80, ["yellow", "teal"])}</div>{choices(["A", "B"])}',
@@ -51,9 +51,9 @@ L = dict(
         stem="A ___ has ___ edges.",
     ),
     ido=[
-        dict(prompt="Count the edges of a cuboid: the top, the bottom, then the sides.",
+        dict(prompt="Count the edges of a rectangular prism: the top, the bottom, then the sides.",
              svg=mh(svg.side_by_side(edged("cuboid", 190, "pale", "groups"), key3(), gap=40), 34),
-             a="top 4 + bottom 4 + sides 4 = 12. A cuboid has 12 edges.",
+             a="top 4 + bottom 4 + sides 4 = 12. A rectangular prism has 12 edges.",
              notes="Hold a real box. SAY: 'An edge is where 2 surfaces meet.' Run a finger along the top edges: 1, 2, 3, 4 (red). "
                    "Then the bottom: 4 more (blue). Then the edges going up and down: 4 more (green). 4 + 4 + 4 = 12. "
                    "ASK: 'Which edges are dashed?' (The ones at the back. We count them too.)"),
@@ -79,14 +79,14 @@ L = dict(
                    "3 + 3 = 6. ASK: 'Did we count the dashed edge?'"),
         dict(prompt="How many edges does a cylinder have?", svg=mh(solid("cylinder", 150, "teal"), 30),
              work=frame(f'A cylinder has {BOX} curved edges.'), a="2 curved edges: one around the top, one around the bottom.",
-             notes="Give each pair a tin. Run a finger around the top circle: 'A flat face meets the curved surface. That is an edge.' "
+             notes="Give each pair a can. Run a finger around the top circle: 'A flat face meets the curved surface. That is an edge.' "
                    "Then the bottom: 2. ASK: 'Are the lines at the sides edges?' (No. Only the outline of the picture. No surfaces meet there.)"),
     ],
     youdo=[
         dict(stars=1, prompt="How many edges?", svg=mh(solid("cube", 140, "orange"), 28), work=edges("cube"), a="A cube has 12 edges."),
-        dict(stars=1, prompt="How many edges?", svg=mh(solid("tall", 150, "green"), 28), work=edges("cuboid"), a="A cuboid has 12 edges."),
+        dict(stars=1, prompt="How many edges?", svg=mh(solid("tall", 150, "green"), 28), work=edges("cuboid"), a="A rectangular prism has 12 edges."),
         dict(stars=1, prompt="How many edges?", svg=mh(solid("sphere", 130, "red"), 28), work=edges("sphere"), a="A sphere has 0 edges."),
-        dict(stars=2, prompt="Huda says a cube and a cuboid have the same number of edges. Agree?",
+        dict(stars=2, prompt="Huda says a cube and a rectangular prism have the same number of edges. Agree?",
              svg=solids(["cube", "cuboid"], 90, ["purple", "pink"], letters=False), work=yes_no(), a="Yes. Both have 12 edges."),
         dict(stars=2, wide=True, prompt="How many edges? Write in the box.",
              svg=mh(solids(["pyramid", "cone", "cylinder", "cuboid"], 120, ["blue", "green", "orange", "purple"], box=True), 36),
@@ -118,16 +118,16 @@ L["guide"] = {
 <h4>Key model</h4><p>A real solid in the hand: run a finger along each edge and put a sticker on it. The picture is checked against the solid.</p>
 <h4>Avoid</h4><p>The false rule “edges = double the faces”: a square-based pyramid has 5 faces and 8 edges. Vertices of 3D shapes come in the next step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard: add (fluency), vertices of a hexagon, tens and ones, count in 10s. 4 minutes.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Count faces: a cuboid has 6.</li><li>Name a 3D shape: cone.</li><li>Face or curved surface: the cylinder has a curved surface.</li></ul>
-<div class="dnm"><b>Gate:</b> an edge is where 2 surfaces meet, so counting faces must be secure. If not, run the instructional assistant pre-teach first: “How many faces does a cuboid have? How do you know?”</div>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count faces: a rectangular prism has 6.</li><li>Name a 3D shape: cone.</li><li>Face or curved surface: the cylinder has a curved surface.</li></ul>
+<div class="dnm"><b>Gate:</b> an edge is where 2 surfaces meet, so counting faces must be secure. If not, run the instructional assistant pre-teach first: “How many faces does a rectangular prism have? How do you know?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>edge</b> = where 2 surfaces meet</li><li><b>face</b> = a flat surface</li><li><b>vertex</b> = a corner point</li></ul>
 <h4>Teacher words</h4><ul><li>“Run your finger along an edge. 2 surfaces meet here.”</li><li>“Start at the top and work down.”</li><li>“Put a sticker on each edge you count.”</li><li>“Turn the shape. Are there edges you cannot see?”</li></ul>
 <h4>Routine</h4><p>Touch it, sticker it, say it, write it.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Recap faces: a cuboid has 6.</li><li>Define an edge: trace where 2 surfaces meet.</li><li>Count a cuboid top, bottom, sides: 12.</li><li>Sticker each edge of a pyramid: 8.</li><li>Then reason: dashed edges, curved edges, a sphere has 0.</li></ol>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Recap faces: a rectangular prism has 6.</li><li>Define an edge: trace where 2 surfaces meet.</li><li>Count a rectangular prism top, bottom, sides: 12.</li><li>Sticker each edge of a pyramid: 8.</li><li>Then reason: dashed edges, curved edges, a sphere has 0.</li></ol>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A traces each edge, partner B puts on a sticker and counts aloud; swap.</p>
 <h4>Watch for</h4><ul><li><b>Only the edges in front (Luay: 9):</b> “Count the dashed edges too.”</li><li><b>Counting an edge twice:</b> sticker each edge, or count top, bottom, sides.</li><li><b>The outline taken for an edge (“a cylinder has 4 edges”):</b> “Do 2 surfaces meet there?”</li><li><b>Edge, face, vertex mixed up:</b> “An edge is a line. A vertex is a point. A face is flat.”</li></ul>""",
-    "You Do": """<h4>Independent work</h4><p>Real solids on every table: cube, cuboid, square-based and triangle-based pyramid, cylinder, cone, sphere. Stickers or small dots of play dough to mark edges.</p>
-<h4>Skip if overloaded</h4><p>Protect: count a cube and a cuboid with a system, the sphere (0) and Huda's cube and cuboid. Leave Yousef's rule and the ordering task until counting is secure.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Real solids on every table: cube, rectangular prism, square-based and triangle-based pyramid, cylinder, cone, sphere. Stickers or small dots of play dough to mark edges.</p>
+<h4>Skip if overloaded</h4><p>Protect: count a cube and a rectangular prism with a system, the sphere (0) and Huda's cube and rectangular prism. Leave Yousef's rule and the ordering task until counting is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A triangular prism has 9 edges. Shows: counts with a system, including the dashed edges.</li></ul>
 <h4>Show call</h4><p>Hold up a real cylinder and a real cube with stickers on the front edges only: “How many edges have no sticker yet? Prove it.”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -142,8 +142,8 @@ L["learn_guide"] = _gd(intro="An edge is where 2 surfaces meet.", point="An edge
                        tier2="Every student holds a real cube. Trace one edge with a finger, then the colored groups: 4 + 4 + 4.",
                        watch="Calling a face an edge. Response: “Is it flat or a line? An edge is a line.”")
 for p, g in zip(L["prereq"], [
-    _gd(intro="Count the faces of a cuboid.", point="Count faces: a cuboid has 6. Edges are where these faces meet.", say="“Touch each face once. How many?”",
-        ell="Frame: “A cuboid has ___ faces.”", tier2="Hold a real box. Put a sticker on each face.",
+    _gd(intro="Count the faces of a rectangular prism.", point="Count faces: a rectangular prism has 6. Edges are where these faces meet.", say="“Touch each face once. How many?”",
+        ell="Frame: “A rectangular prism has ___ faces.”", tier2="Hold a real box. Put a sticker on each face.",
         watch="Writing 3 (only the faces in the picture). Response: “Turn it. Where are the others?”",
         stuck="Gate: if face counting is not secure, run the instructional assistant pre-teach before the lesson."),
     _gd(intro="Find the cone.", point="Name 3D shapes: a cone has 1 circle face and a point.", say="“Which is a cone? How do you know?”",
@@ -154,9 +154,9 @@ for p, g in zip(L["prereq"], [
         watch="Choosing the cube. Response: “Feel the faces. Are they flat?”"),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
-    _gd(intro="Count the top, the bottom, then the sides.", point="Count with a system: top 4, bottom 4, sides 4, so a cuboid has 12 edges.",
+    _gd(intro="Count the top, the bottom, then the sides.", point="Count with a system: top 4, bottom 4, sides 4, so a rectangular prism has 12 edges.",
         steps="1. Trace the top edges: 4. 2. Trace the bottom edges: 4. 3. Trace the up and down edges: 4. 4. 4 + 4 + 4 = 12.",
-        say="“Start at the top and work down. Then I do not miss any.”", student="“A cuboid has 12 edges.”",
+        say="“Start at the top and work down. Then I do not miss any.”", student="“A rectangular prism has 12 edges.”",
         ell="Point to each color and say “top, bottom, sides”.", tier2="Real box with colored tape: red top, blue bottom, green sides.",
         watch="Counting the sides twice. Response: “The green edges go up and down. Count them once.”"),
     _gd(intro="Put a sticker on each edge.", point="A sticker marks each edge once: a square-based pyramid has 8 edges.",
@@ -178,7 +178,7 @@ for p, g in zip(L["wedo"], [
         tier2="Real triangle-based pyramid; trace with a finger.", watch="Saying 5 (missing the dashed edge). Response: “Did you count the dashed one?”"),
     _gd(intro="Find the edges of a cylinder.", point="A cylinder has 2 curved edges, where the flat faces meet the curved surface.",
         say="“Do 2 surfaces meet here? Then it is an edge.”", student="“A cylinder has 2 curved edges.”",
-        ell="Gesture: run a finger around the top, then the bottom: “1, 2”.", tier2="Real tin: trace around the top and bottom.",
+        ell="Gesture: run a finger around the top, then the bottom: “1, 2”.", tier2="Real can: trace around the top and bottom.",
         watch="Saying 4 (counting the side lines of the picture). Response: “Feel the side. No surfaces meet there.”"),
 ]): p["guide"] = g
 _count = "1. Hold the real shape. 2. Count the top edges. 3. Count the bottom edges. 4. Count the sides. 5. Add them and say “A ___ has ___ edges.”"
@@ -186,16 +186,16 @@ for p, g in zip(L["youdo"], [
     _gd(intro="Count the edges of a cube.", point="A cube has 12 edges: 4 + 4 + 4.", steps=_count, tell="“Count the dashed edges too.”",
         ell="Frame on the board: “A cube has ___ edges.”", tier2="Real cube; color the top red, bottom blue, sides green on the picture.",
         watch="Writing 9. Response: “What about the 3 dashed edges at the back?”"),
-    _gd(intro="Count the edges of a cuboid.", point="A tall cuboid still has 12 edges.", steps=_count, tell="“Tall or long, count every edge.”",
+    _gd(intro="Count the edges of a rectangular prism.", point="A tall rectangular prism still has 12 edges.", steps=_count, tell="“Tall or long, count every edge.”",
         ell="Students say the stem aloud before writing.", tier2="Real tall box with stickers.",
         watch="Writing 8 (missing the sides). Response: “Count the edges going up and down too.”"),
     _gd(intro="Count the edges of a sphere.", point="A sphere has 0 edges: no surfaces meet.", steps="1. Feel the sphere. 2. Is there a flat face? 3. Do 2 surfaces meet? 4. Write 0.",
         tell="“An edge is where 2 surfaces meet. Look for flat faces first.”", ell="Frame: “A sphere has 0 edges.”", tier2="Real ball: run a finger all over it.",
         watch="Writing 1 (the outline). Response: “The circle is the outline of the picture. Do surfaces meet there?”"),
-    _gd(intro="Is Huda right?", point="★★ A cube and a cuboid both have 12 edges.", steps="1. Count the cube: 12. 2. Count the cuboid: 12. 3. Same? Circle Yes or No.",
-        tell="“Count both shapes before you decide.”", ell="Frame: “A cube and a cuboid have the same number of edges.”",
-        tier2="Real cube and box side by side.", watch="Saying No (the cuboid looks bigger). Response: “Bigger is not more edges. Count them.”"),
-    _gd(intro="Count the edges of each shape.", point="★★ Pyramid 8, cone 1, cylinder 2, cuboid 12.",
+    _gd(intro="Is Huda right?", point="★★ A cube and a rectangular prism both have 12 edges.", steps="1. Count the cube: 12. 2. Count the rectangular prism: 12. 3. Same? Circle Yes or No.",
+        tell="“Count both shapes before you decide.”", ell="Frame: “A cube and a rectangular prism have the same number of edges.”",
+        tier2="Real cube and box side by side.", watch="Saying No (the rectangular prism looks bigger). Response: “Bigger is not more edges. Count them.”"),
+    _gd(intro="Count the edges of each shape.", point="★★ Pyramid 8, cone 1, cylinder 2, rectangular prism 12.",
         steps="1. Pick a shape. 2. Count its edges, dashed ones too. 3. Write the number in its box. 4. Next shape.",
         tell="“Curved edges count too. The outline is not an edge.”", ell="Students say each name and number: “cone, 1”.",
         tier2="One shape at a time with the real shape in hand.", watch="Writing 3 for the cone (the outline). Response: “Where do the flat face and the curved surface meet?”"),
@@ -220,7 +220,7 @@ for p, g in zip(L["exit"], [
         reveals="Counts with a system, including hidden edges."),
     _gd(intro="True or false? Explain with a shape.", point="False: a triangular prism has 9 edges, and 9 is odd.",
         ell="Teach true and false: right and wrong. Read the labels aloud.", tier2="Allow a real prism.",
-        watch="Choosing true (cube and cuboid have 12). Response: “Is 9 even? Count in 2s.”", reveals="Reasons with an example."),
+        watch="Choosing true (cube and rectangular prism have 12). Response: “Is 9 even? Count in 2s.”", reveals="Reasons with an example."),
 ]): p["guide"] = g
 
 
@@ -230,17 +230,17 @@ _E = lambda *s: SH3(list(s), show=["edges"])
 
 add_support(L, {
     "prereq": [
-        S(["Hold a box (a cuboid).", "Put a sticky note on each flat face.", "Count the notes: 6."], ["Draw the box. Number each face you can see.", "Turn it: 3 more at the back."],
-          "“A face is a flat surface. A cuboid has 6.”", [SH3("cuboid", show=["faces"])]),
+        S(["Hold a box (a rectangular prism).", "Put a sticky note on each flat face.", "Count the notes: 6."], ["Draw the box. Number each face you can see.", "Turn it: 3 more at the back."],
+          "“A face is a flat surface. A rectangular prism has 6.”", [SH3("cuboid", show=["faces"])]),
         S(["Hold a cone and a cylinder.", "Roll them. Feel the point.", "The one with a point is the cone."], ["Draw a circle at the bottom and a point at the top.", "That is a cone."],
           "“A cone has 1 point and 1 circle face.”", [SH3(["cylinder", "cone"])]),
         S(["Hold a cube and a cylinder.", "Try to roll each one.", "The cylinder rolls: it has a curved surface."], ["Draw both shapes.", "Color the part that is curved."],
           "“Curved surfaces can roll.”", [SH3(["cube", "cylinder"], show=["faces"])]),
     ],
     "ido": [
-        S(["Hold a box.", "Run a finger along each edge on the top: 4.", "The bottom: 4. The sides: 4. 12 edges."], ["Draw the cuboid.", "Color the top edges, then the bottom, then the sides."],
+        S(["Hold a box.", "Run a finger along each edge on the top: 4.", "The bottom: 4. The sides: 4. 12 edges."], ["Draw the rectangular prism.", "Color the top edges, then the bottom, then the sides."],
           "“An edge is where 2 surfaces meet. Top, bottom, sides.”", [_E("cuboid")]),
-        S(["Put a small sticker on each edge of a pyramid.", "Bottom: 4. Going up: 4.", "Count the stickers: 8."], ["Draw the pyramid.", "Tick each edge as you count it."],
+        S(["Put a small sticker on each edge of a pyramid.", "Bottom: 4. Going up: 4.", "Count the stickers: 8."], ["Draw the pyramid.", "Check off each edge as you count it."],
           "“Count the bottom, then the edges going up.”", [_E("square pyramid")]),
     ],
     "wedo": [
@@ -248,14 +248,14 @@ add_support(L, {
           "“Edges are the lines where surfaces meet.”", [SH3("cube", show=["edges", "vertices"])]),
         S(["Hold a cube. Count the edges you can see: 9.", "Turn it around: 3 more at the back.", "12 edges."], ["Draw the cube with dashed back edges.", "Count the solid and the dashed lines."],
           "“Turn it. Count the hidden edges too.”", [_E("cube")]),
-        S(["Put a sticker on each edge of a triangle-based pyramid.", "Bottom: 3. Going up: 3.", "6 edges."], ["Draw the pyramid.", "Tick each edge as you count it."],
+        S(["Put a sticker on each edge of a triangle-based pyramid.", "Bottom: 3. Going up: 3.", "6 edges."], ["Draw the pyramid.", "Check off each edge as you count it."],
           "“Bottom first, then up to the top.”", [_E("triangular pyramid")]),
         S(["Hold a can (a cylinder).", "Run a finger around the top rim, then the bottom rim.", "2 curved edges."], ["Draw the cylinder.", "Color the top circle and the bottom circle."],
           "“An edge can be curved.”", [_E("cylinder")]),
     ],
     "youdo": [
         S(["Hold a cube. Count the top edges: 4.", "The bottom: 4. The sides: 4.", "12 edges."], ["Draw the cube.", "Color top, bottom, then sides."], "“Top, bottom, sides: 12.”", [_E("cube")]),
-        S(["Hold a tall box (cuboid).", "Count the top: 4, the bottom: 4, the sides: 4.", "12 edges."], ["Draw the box.", "Color top, bottom, then sides."], "“Top, bottom, sides: 12.”",
+        S(["Hold a tall box (rectangular prism).", "Count the top: 4, the bottom: 4, the sides: 4.", "12 edges."], ["Draw the box.", "Color top, bottom, then sides."], "“Top, bottom, sides: 12.”",
           [_E("cuboid")]),
         S(["Hold a ball (sphere).", "Feel all round it. Is there a line where surfaces meet?", "No: 0 edges."], ["Draw a circle.", "There are no lines to color."],
           "“A sphere has 0 edges.”", [_E("sphere")]),
@@ -264,7 +264,7 @@ add_support(L, {
           "“Edges can be straight or curved.”", [_E("square pyramid", "cone", "cylinder", "cuboid")]),
         S(["Hold a cube and a triangle-based pyramid.", "Count the edges: 12 and 6.", "The cube has more."], ["Draw both.", "Write the number of edges under each."],
           "“12 is more than 6.”", [_E("cube", "triangular pyramid")]),
-        S(["Hold a square-based pyramid.", "Count the faces: 5.", "Count the edges: 4 at the bottom and 4 going up: 8."], ["Draw the pyramid.", "Tick each edge: 8, not 10."],
+        S(["Hold a square-based pyramid.", "Count the faces: 5.", "Count the edges: 4 at the bottom and 4 going up: 8."], ["Draw the pyramid.", "Check off each edge: 8, not 10."],
           "“Faces and edges are not the same. Count the edges.”", [SH3("square pyramid", show=["faces", "edges"])]),
         S(["Hold a cube, ball, pyramid and cone.", "Count the edges of each.", "Line them up: 0, 1, 8, 12."], ["Write the edges under each picture.", "Order the numbers, smallest first."],
           "“Smallest first: B, D, C, A.”", [_E("cube", "sphere", "square pyramid", "cone"), NL(0, 12, marks=[0, 1, 8, 12])]),
@@ -309,8 +309,8 @@ _sb(L, {
     ],
     "prereq": [
         [{"k": "shapes3d", "shapes": ["cuboid"], "show": ["faces"]}, {"k": "nets", "shape": "cuboid"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cuboid"], "objects": ["box"]}],
-        [{"k": "shapes3d", "shapes": ["cylinder", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cone"], "objects": ["party hat", "tin"]}],
-        [{"k": "shapes3d", "shapes": ["cube", "cylinder"], "show": ["faces"]}, {"k": "nets", "shape": "cube"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "cylinder"], "objects": ["dice", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["cylinder", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cone"], "objects": ["party hat", "can"]}],
+        [{"k": "shapes3d", "shapes": ["cube", "cylinder"], "show": ["faces"]}, {"k": "nets", "shape": "cube"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "cylinder"], "objects": ["dice", "can"]}],
     ],
     "ido": [
         [{"k": "shapes3d", "shapes": ["cuboid"], "show": ["edges"]}, {"k": "nets", "shape": "cuboid"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cuboid"], "objects": ["box"]}],
@@ -320,14 +320,14 @@ _sb(L, {
         [{"k": "shapes3d", "shapes": ["cube"], "show": ["edges", "vertices"]}, {"k": "nets", "shape": "cube"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "objects": ["dice"]}],
         [{"k": "shapes3d", "shapes": ["cube"], "show": ["edges"]}, {"k": "nets", "shape": "cube"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "objects": ["dice"]}],
         [{"k": "shapes3d", "shapes": ["triangular pyramid"], "show": ["edges"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["triangular pyramid"], "objects": ["box"]}],
-        [{"k": "shapes3d", "shapes": ["cylinder"], "show": ["edges"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder"], "objects": ["tin"]}],
+        [{"k": "shapes3d", "shapes": ["cylinder"], "show": ["edges"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder"], "objects": ["can"]}],
     ],
     "youdo": [
         [{"k": "shapes3d", "shapes": ["cube"], "show": ["edges"]}, {"k": "nets", "shape": "cube"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "objects": ["dice"]}],
         [{"k": "shapes3d", "shapes": ["cuboid"], "show": ["edges"]}, {"k": "nets", "shape": "cuboid"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cuboid"], "objects": ["box"]}],
         [{"k": "shapes3d", "shapes": ["sphere"], "show": ["edges"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere"], "objects": ["ball"]}],
         [{"k": "shapes3d", "shapes": ["cube", "cuboid"], "show": ["edges"]}, {"k": "nets", "shape": "cube"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "cuboid"], "objects": ["box", "dice"]}],
-        [{"k": "shapes3d", "shapes": ["square pyramid", "cone", "cylinder", "cuboid"], "show": ["edges"]}, {"k": "nets", "shape": "square pyramid"}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid", "cone", "cylinder"], "objects": ["box", "party hat", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["square pyramid", "cone", "cylinder", "cuboid"], "show": ["edges"]}, {"k": "nets", "shape": "square pyramid"}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid", "cone", "cylinder"], "objects": ["box", "party hat", "can"]}],
         [{"k": "shapes3d", "shapes": ["cube", "triangular pyramid"], "show": ["edges"]}, {"k": "nets", "shape": "cube"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "triangular pyramid"], "objects": ["box", "dice"]}],
         [{"k": "shapes3d", "shapes": ["square pyramid"], "show": ["faces", "edges"]}, {"k": "nets", "shape": "square pyramid"}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid"], "objects": ["box"]}],
         [{"k": "shapes3d", "shapes": ["cube", "sphere", "square pyramid", "cone"], "show": ["edges"]}, {"k": "nets", "shape": "cube"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "sphere", "square pyramid"], "objects": ["ball", "box", "dice", "party hat"]}],
@@ -346,7 +346,7 @@ _sst(L, {
     ],
     "prereq": [
         ({"k": "shapes3d", "shapes": ["cuboid"], "show": ["faces"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cuboid"], "objects": ["box"]}),
-        ({"k": "shapes3d", "shapes": ["cylinder", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cone"], "objects": ["party hat", "tin"]}),
+        ({"k": "shapes3d", "shapes": ["cylinder", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cone"], "objects": ["party hat", "can"]}),
         ({"k": "shapes3d", "shapes": ["cube", "cylinder"], "show": ["faces"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}),
     ],
     "ido": [
@@ -357,14 +357,14 @@ _sst(L, {
         ({"k": "shapes3d", "shapes": ["cube"], "show": ["edges", "vertices"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "objects": ["dice"]}),
         ({"k": "shapes3d", "shapes": ["cube"], "show": ["edges"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "objects": ["dice"]}),
         ({"k": "shapes3d", "shapes": ["triangular pyramid"], "show": ["edges"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["triangular pyramid"], "objects": ["box"]}),
-        ({"k": "shapes3d", "shapes": ["cylinder"], "show": ["edges"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder"], "objects": ["tin"]}),
+        ({"k": "shapes3d", "shapes": ["cylinder"], "show": ["edges"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder"], "objects": ["can"]}),
     ],
     "youdo": [
         ({"k": "shapes3d", "shapes": ["cube"], "show": ["edges"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "objects": ["dice"]}),
         ({"k": "shapes3d", "shapes": ["cuboid"], "show": ["edges"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cuboid"], "objects": ["box"]}),
         ({"k": "shapes3d", "shapes": ["sphere"], "show": ["edges"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere"], "objects": ["ball"]}),
         ({"k": "shapes3d", "shapes": ["cube", "cuboid"], "show": ["edges"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "cuboid"], "objects": ["box", "dice"]}),
-        ({"k": "shapes3d", "shapes": ["square pyramid", "cone", "cylinder", "cuboid"], "show": ["edges"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid", "cone", "cylinder"], "objects": ["box", "party hat", "tin"]}),
+        ({"k": "shapes3d", "shapes": ["square pyramid", "cone", "cylinder", "cuboid"], "show": ["edges"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid", "cone", "cylinder"], "objects": ["box", "party hat", "can"]}),
         ({"k": "shapes3d", "shapes": ["cube", "triangular pyramid"], "show": ["edges"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "triangular pyramid"], "objects": ["box", "dice"]}),
         ({"k": "shapes3d", "shapes": ["square pyramid"], "show": ["faces", "edges"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid"], "objects": ["box"]}),
         ({"k": "shapes3d", "shapes": ["cube", "sphere", "square pyramid", "cone"], "show": ["edges"]}, {"k": "numberline", "from": 0, "to": 12, "marks": [0, 1, 8, 12]}),
@@ -391,7 +391,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the shape that has a curved surface.', at=2, correct_when='Points to B', tool={'k': 'shapes3d', 'shapes': ['cube', 'cylinder'], 'show': ['faces']}),
     ],
     "ido": [
-        dict(mode='hold_up', card='number', prompt='Show how many with your number cards.', choices=[11, 12, 13], answer=12, correct_when='Shows 12 after the steps: top 4 + bottom 4 + sides 4 = 12. A cuboid has 12 edges.', tool={'k': 'shapes3d', 'shapes': ['cuboid'], 'show': ['edges']}),
+        dict(mode='hold_up', card='number', prompt='Show how many with your number cards.', choices=[11, 12, 13], answer=12, correct_when='Shows 12 after the steps: top 4 + bottom 4 + sides 4 = 12. A rectangular prism has 12 edges.', tool={'k': 'shapes3d', 'shapes': ['cuboid'], 'show': ['edges']}),
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): A square-based pyramid has 8 edges: 4 on the bottom and 4 going up to the ...', tool={'k': 'shapes3d', 'shapes': ['square pyramid'], 'show': ['edges']}),
     ],
     "wedo": [
@@ -402,7 +402,7 @@ set_nopencil(L, {
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show how many edges with your number cards.', choices=[11, 12, 13], answer=12, correct_when='Shows 12 (the number cards): A cube has 12 edges.', tool={'k': 'shapes3d', 'shapes': ['cube'], 'show': ['edges']}),
-        dict(mode='hold_up', card='number', prompt='Show how many edges with your number cards.', choices=[11, 12, 13], answer=12, correct_when='Shows 12 (the number cards): A cuboid has 12 edges.', tool={'k': 'shapes3d', 'shapes': ['cuboid'], 'show': ['edges']}),
+        dict(mode='hold_up', card='number', prompt='Show how many edges with your number cards.', choices=[11, 12, 13], answer=12, correct_when='Shows 12 (the number cards): A rectangular prism has 12 edges.', tool={'k': 'shapes3d', 'shapes': ['cuboid'], 'show': ['edges']}),
         dict(mode='hold_up', card='number', prompt='Show how many edges with your number cards.', choices=[0, 1, 2], answer=0, correct_when='Shows 0 (the number cards): A sphere has 0 edges.', tool={'k': 'shapes3d', 'shapes': ['sphere'], 'show': ['edges']}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Huda right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. Both have 12 edges.', tool={'k': 'shapes3d', 'shapes': ['cube', 'cuboid'], 'show': ['edges']}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'A ___.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}, {'prompt': 'B ___.', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': 'C ___.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': 'D ___.', 'choices': [11, 12, 13], 'answer': 12, 'card': 'number'}], correct_when='Says 8, 1, 2 and 12 (or holds up the cards): A 8 · B 1 · C 2 · D 12', tool={'k': 'shapes3d', 'shapes': ['square pyramid', 'cone', 'cylinder', 'cuboid'], 'show': ['edges']}),

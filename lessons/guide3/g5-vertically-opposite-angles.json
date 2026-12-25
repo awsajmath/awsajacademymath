@@ -3,7 +3,7 @@
  "slides": [
   {
    "n": 1,
-   "say": "Today we find vertically opposite angles and give the reason.",
+   "say": "Today we find vertical angles and give the reason.",
    "ask": "When 2 straight lines cross, which angles are equal?",
    "look_for": {
     "right": "The angles opposite each other.",
@@ -30,7 +30,7 @@
   },
   {
    "n": 4,
-   "say": "Look at our path: today we find vertically opposite angles and give the reason.",
+   "say": "Look at our path: today we find vertical angles and give the reason.",
    "ask": "What did we learn last lesson?",
    "look_for": {
     "right": "We learned to calculate missing angles.",
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is 180 − 70?",
    "look_for": {
     "right": "5: 48 · 6: 110° · 7: Yes",
@@ -69,7 +69,7 @@
    "say": "b faces the 62° across the point.",
    "ask": "Which angle is opposite the 62°?",
    "look_for": {
-    "right": "b = 62° because vertically opposite angles are equal",
+    "right": "b = 62° because vertical angles are equal",
     "mistake": "Writing b = 118°: uses the straight line."
    }
   },
@@ -78,7 +78,7 @@
    "say": "a and 62° are on a straight line.",
    "ask": "What is 180° − 62°?",
    "look_for": {
-    "right": "a = 180° − 62° = 118° (straight line); c = 118° (vertically opposite a)",
+    "right": "a = 180° − 62° = 118° (straight line); c = 118° (vertical angles a)",
     "mistake": "Writing a = 62°: thinks a is opposite."
    }
   },
@@ -174,10 +174,10 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "Which angle is on a straight line with 132°?",
    "look_for": {
-    "right": "x = 48° (straight line); y = 132° (vertically opposite)",
+    "right": "x = 48° (straight line); y = 132° (vertical angles)",
     "mistake": "Writing x = 132°: thinks x is opposite."
    }
   },
@@ -222,7 +222,7 @@
    "say": "Look across the crossing point from a.",
    "ask": "Which angle is opposite the 140°?",
    "look_for": {
-    "right": "a = 140° because vertically opposite angles are equal",
+    "right": "a = 140° because vertical angles are equal",
     "mistake": "Writing a = 40°: uses the straight line."
    }
   }

@@ -21,10 +21,10 @@
   {
    "id": "G4_Multiply_a_mixed_number_by_an_integer-exit-1",
    "n": 1,
-   "prompt": "Multiply 1 1/7 × 3. Partition first.",
+   "prompt": "Multiply 1 1/7 × 3. Break apart first.",
    "kind": "text",
    "answer_line": "1 1/7 × 3 = ___ ___ / ___",
-   "read_aloud": "Say: \"Multiply 1 1/7 × 3. Partition first.\"",
+   "read_aloud": "Say: \"Multiply 1 1/7 × 3. Break apart first.\"",
    "ccss": "4.NF.B.4",
    "source_lesson": {
     "title": "Multiply a mixed number by an integer",
@@ -35,7 +35,7 @@
    "answer_full": "3 3/7",
    "work": "<p class=\"frame\">1 1/7 × 3 = <span class=\"box\"></span><span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span></p>",
    "teacher": {
-    "introduce": "In this problem we partition and multiply.",
+    "introduce": "In this problem we break apart and multiply.",
     "ell": "Read it aloud.",
     "tier2": "Allow a part-whole tree."
    }

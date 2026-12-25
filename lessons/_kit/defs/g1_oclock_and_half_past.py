@@ -229,7 +229,7 @@ SUPPORT = {
     "wedo": [S_half(7), S_half(10, True), S_oclock(11), S_half(11)],
     "youdo": [S_half(1), S_oclock(4), S_oclock(2, True), S_half(9, True),
               S(["Set 2 student clocks: 3:30 and 6 o’clock.", "Point to each long hand.", "Long hand on 6: half past. Keep that clock."],
-                ["Draw a dot on the 6 of each clock picture.", "Tick the clocks whose long hand touches the dot."], "“Half past always has the long hand on 6.”",
+                ["Draw a dot on the 6 of each clock picture.", "Check off the clocks whose long hand touches the dot."], "“Half past always has the long hand on 6.”",
                 [CLK(3, 30), CLK(10, 30), CLK(6)]),
               S_half(5),
               S(["Set a geared clock to 2 o’clock.", "Turn on to 3 o’clock.", "Turn on to half past 3.", "Say the times in that order."],

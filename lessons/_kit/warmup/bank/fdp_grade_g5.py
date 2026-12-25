@@ -219,7 +219,7 @@ TEACH = {
                 tier2='Use place value counters on a chart. Make each number, then exchange 10 for 1 when needed.'),
     'fr': dict(ell='Point: "numerator" (top), "denominator" (bottom), "equal parts". Students point and echo.',
                tier2='Use fraction strips or a fraction wall. Find each fraction and line them up.'),
-    'pct': dict(ell='Point to the hundred square: "per cent means out of 100". Students say "out of 100".',
+    'pct': dict(ell='Point to the hundred square: "percent means out of 100". Students say "out of 100".',
                 tier2='Shade a hundred square or a 10-part strip. Count the parts out of 100.'),
 }
 
@@ -349,9 +349,9 @@ def m_pv1(g, sup, rng, lv):
     v = ds(Dm(dg[-2]).scaleb(-2))
     return item(sk, g, lv, f'{num} = {a} + ? + {c}', DGs(v), kind='pv',
                 mistakes=f'{dg[-2]}: wrote the digit, not its value. 0.{dg[-2]}: the wrong place.',
-                say_='Partition: each digit is a part. Which part is missing?', stuck='Write the number in a chart and read each column. Reteach: place value within 1.',
+                say_='Break apart: each digit is a part. Which part is missing?', stuck='Write the number in a chart and read each column. Reteach: place value within 1.',
                 calc=dict(mode='part', n=num, a=a, c=c),
-                steps=[S('Partition the number by place.', f'{a} + {v} + {c}'), S(f'The missing part is {v}.', v)])
+                steps=[S('Break apart the number by place.', f'{a} + {v} + {c}'), S(f'The missing part is {v}.', v)])
 
 
 # ---------------------------------------------------------------- word form
@@ -1085,7 +1085,7 @@ def m_mulfi(g, sup, rng, lv):
     pr = f'{frs(x)} × {k} ='
     return item(sk, g, lv, pr, FRA(r), kind='fr', focus=False,
                 mistakes=f'{frs(Fr(int(x) * k) + Fr(x.numerator % x.denominator, x.denominator))}: multiplied the whole only. Multiplied the denominator too. Left an improper fraction.',
-                say_='Multiply the whole, then the fraction. Change an improper fraction to a mixed number.', stuck='Partition the mixed number: wholes and part. Reteach: multiply fractions by integers.',
+                say_='Multiply the whole, then the fraction. Change an improper fraction to a mixed number.', stuck='Break apart the mixed number: wholes and part. Reteach: multiply fractions by integers.',
                 calc=dict(x=str(x), k=k),
                 steps=([S('Multiply the whole.', f'{int(x)} × {k} = {int(x) * k}')] if x > 1 else [])
                 + [S('Multiply the fraction.', f'{frs(x - int(x))} × {k} = {(x - int(x)) * k}')] + [S(f'{pr} {frs(r)}', frs(r))])
@@ -1174,9 +1174,9 @@ def m_mixedq(g, sup, rng, lv):
         else:
             w = rng.randint(1, 4); x = w + Fr(a, d); expr = f'1/2 × {frs(x)}'; r = x / 2
         if r.denominator != 1 and r.denominator == (d * (k if form == 'paren_div' else 2 if form == 'half' else 1)) // gcd(1, 1) and r < 10: break
-    note = {'xplus': 'Do × before +.', 'paren_x': 'Brackets first.', 'paren_div': 'Brackets first.', 'half': 'Half of the mixed number.'}[form]
+    note = {'xplus': 'Do × before +.', 'paren_x': 'Parentheses first.', 'paren_div': 'Parentheses first.', 'half': 'Half of the mixed number.'}[form]
     return item(sk, g, lv, f'{expr} =', FRA(r), kind='fr', focus=False,
-                mistakes=('Added first, then multiplied: × comes before +. ' if form == 'xplus' else 'Did not work out the brackets first. ' if form != 'half' else 'Halved the whole only. ')
+                mistakes=('Added first, then multiplied: × comes before +. ' if form == 'xplus' else 'Did not work out the parentheses first. ' if form != 'half' else 'Halved the whole only. ')
                 + 'Left an improper fraction.',
                 say_=note + ' Write the answer as a mixed number if it is more than 1.', stuck='Write each step on its own line. Reteach: mixed questions with fractions.',
                 calc=dict(expr=expr),
@@ -1610,7 +1610,7 @@ def _parse_words(s):
 
 
 def _eval(expr):
-    """Work out an expression of fractions, mixed numbers and whole numbers with + − × ÷ and brackets."""
+    """Work out an expression of fractions, mixed numbers and whole numbers with + − × ÷ and parentheses."""
     toks = re.findall(r'\d+ \d+/\d+|\d+/\d+|\d+|[()+−×÷]', expr)
     pos = [0]
     def atom():

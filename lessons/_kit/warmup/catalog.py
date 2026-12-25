@@ -58,7 +58,7 @@ def index():
 
 def _infer_strand(title, ccss, grade):
     t = title.lower()
-    rules = [(r'mixed number|beyond 1\b|partition the whole|improper', 'Fractions, Decimals and Percentages'),
+    rules = [(r'mixed number|beyond 1\b|break apart the whole|improper', 'Fractions, Decimals and Percentages'),
              (r'horizontal|vertical', 'Geometry'), (r'odd and even|related calc', 'Multiplication, Division, Operations'),
              (r'checking strateg|estimate answers', 'Addition and Subtraction'),
              (r'square number|cube number|prime|factor|multiple', 'Multiplication, Division, Operations'),
@@ -66,13 +66,13 @@ def _infer_strand(title, ccss, grade):
              (r'time|clock|o\'clock|minute|hour|day|month|calendar|duration', 'Measurement'),
              (r'length|height|mass|weigh|gram|kilo|capacity|volume|litre|liter|millilit|metre|meter|perimeter|area|'
               r'temperature|measure|ruler|cm\b|longer|shorter|heavier|lighter|full|empty', 'Measurement'),
-             (r'pictogram|tally|bar (chart|graph)|table|graph|chart|data|line plot|pie', 'Statistics and Data'),
+             (r'picture graph|tally|bar (chart|graph)|table|graph|chart|data|line plot|pie', 'Statistics and Data'),
              (r'fraction|half|halves|quarter|third|decimal|percent|tenths|hundredths|equivalen', 'Fractions, Decimals and Percentages'),
-             (r'shape|symmetr|angle|line|turn|position|direction|coordinat|2d|3d|cube|cuboid|sphere|cylinder|cone|'
+             (r'shape|symmetr|angle|line|turn|position|direction|coordinat|2d|3d|cube|rectangular prism|sphere|cylinder|cone|'
               r'pyramid|prism|polygon|triangle|quadrilateral|circle|square|rectangle|translation|reflect|pattern', 'Geometry'),
              (r'multipl|divi|times table|group|share|array|factor|prime|square number|cube number|groups of|double|halve', 'Multiplication, Division, Operations'),
              (r'add|subtract|plus|minus|bond|sum|difference|inverse|fact famil|more than|less than|word problem', 'Addition and Subtraction'),
-             (r'count|number|place value|round|compare|order|digit|partition|ten|hundred|thousand|million', 'Counting and Place Value')]
+             (r'count|number|place value|round|compare|order|digit|break apart|ten|hundred|thousand|million', 'Counting and Place Value')]
     for pat, s in rules:
         if re.search(pat, t): return s
     dom = re.findall(r'\b(?:K|\d)\.([A-Z]+)\.', ccss or '')

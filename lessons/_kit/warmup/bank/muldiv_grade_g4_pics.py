@@ -266,7 +266,7 @@ def step_counts(s):
 
 # ---------------------------------------------------------------- number line with whole numbers (negatives too)
 def int_line(lo, hi, label_every=1, jumps=(), dots_at=(), w=420, fs=22):
-    """A number line from lo to hi with a tick at every whole number, labels every `label_every` (with the long minus
+    """A number line from lo to hi with a tick mark at every whole number, labels every `label_every` (with the long minus
     sign), orange jumps [(from, to, label)] above it and blue dots at `dots_at`. Labels carry data-t."""
     x0, x1 = 22, w - 22
     X = lambda v: x0 + (x1 - x0) * (v - lo) / (hi - lo)
@@ -392,7 +392,7 @@ def two_bars(top, bot, w=330, h=50, fs=26):
 
 
 def round_lines(vals, unit=1000, w=320, fs=22):
-    """One short number line per value, from the thousand below to the thousand above with the halfway tick, and an
+    """One short number line per value, from the thousand below to the thousand above with the halfway tick mark, and an
     orange arrow to the value: which thousand is it closer to?"""
     x0, x1 = 34, w - 34
     rowh = fs * 2 + 50

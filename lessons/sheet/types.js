@@ -109,7 +109,7 @@ const T = {
   longer(a, b) { return { q: 'Compare the lengths', ans: '', tools: pick({ k: 'unitmeasure', mode: 'length', items: [{ name: 'first', len: a }, { name: 'second', len: b }] }, { k: 'cube', towers: [a, b] }) }; },
   temp(v, unit = '°C', max = 50, min = 0, step = 10) { return { q: 'Read the temperature', ans: `${v}${unit}`, tools: pick({ k: 'thermometer', min: Math.min(min, v), max: Math.max(max, v), step, value: v, unit }) }; },
   scale(v, max, step, unit = 'g') { return { q: 'Read the scale', ans: `${v} ${unit}`, tools: pick({ k: 'scale', mode: 'dial', value: v, max, step, unit }) }; },
-  jug(v, max, step, unit = 'ml') { return { q: 'Read the jug', ans: `${v} ${unit}`, tools: pick({ k: 'jug', value: v, max, step, unit }) }; },
+  jug(v, max, step, unit = 'ml') { return { q: 'Read the pitcher', ans: `${v} ${unit}`, tools: pick({ k: 'jug', value: v, max, step, unit }) }; },
   // US money (tk/uscoins.js). coins(25, 10, 5): cents, counted. cash(20, 0.25): dollars, counted
   // US dollars and cents: usd(4.25), usd(4.25, '+', 1.5), usd(4.25, '?', 1.5) to compare
   usd(a, op, b) { const m = v => '$' + (Number.isInteger(+v) ? N(+v) : (+v).toFixed(2)), c = v => Math.round(+v * 100); if (!op) return { q: m(a), ans: '', tools: pick({ k: 'uscoins', make: c(a) }, chart(+a)) }; const r = op === '?' ? T.cmp(a, b) : { '+': T.add, '-': T.sub, x: T.mul, '/': T.div }[op](a, b), us = op === '?' ? { k: 'uscoins', cmp: [c(a), c(b)] } : op === '+' ? { k: 'uscoins', add: [c(a), c(b)] } : op === '-' && +a > +b ? { k: 'uscoins', change: [c(a), c(b)] } : null;

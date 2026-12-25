@@ -33,7 +33,7 @@
    "say": "Look at our path: today we compare and order numbers.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to count forwards and backwards in multiples through zero.",
+    "right": "We learned to count forward and backward in multiples through zero.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What number goes between 0 and −2?",
    "look_for": {
     "right": "5: < · 6: −1 · 7: 53",

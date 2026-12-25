@@ -128,15 +128,15 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
    "per": "group",
    "per_amount": 1,
    "class_total": 4,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "lesson",
-   "example": "Pour half a liter into a tall 1 liter jug.",
+   "example": "Pour half a liter into a tall 1 liter pitcher.",
    "sources": [
     "We Do (slide 11)",
     "You Do (slide 16)",
@@ -252,7 +252,7 @@
   },
   {
    "id": "jug",
-   "name": "Measuring jug"
+   "name": "Measuring pitcher"
   },
   {
    "id": "scale",
@@ -263,6 +263,6 @@
    "name": "Ruler"
   }
  ],
- "support_line": "Paper strips to fold, a 0 to 1 number line, a meter stick, measuring jugs, a kitchen scale.",
+ "support_line": "Paper strips to fold, a 0 to 1 number line, a meter stick, measuring pitchers, a kitchen scale.",
  "problems_scanned": 33
 }

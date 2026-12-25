@@ -172,7 +172,7 @@
     if (claim) return plain();
     if (asks) {
       // the times in the words are the set-up's; no times: the length in the words is the trip ("How many minutes in 2 hours?")
-      if (!timesFit || (!ts.length && !ds.includes(M.D) && !/timetable|\bbus\b|\btrain\b|\btrip\b|\bjourney\b/i.test(text)) || !durOK(ans, M.D)) return null;
+      if (!timesFit || (!ts.length && !ds.includes(M.D) && !/(?:timetable|schedule)|\bbus\b|\btrain\b|\btrip\b|\bjourney\b/i.test(text)) || !durOK(ans, M.D)) return null;
       return { kind: 'long', M, mins: asksMins(text), text };
     }
     // the length of time the trip is (a lesson title like "Tell the time to 5 minutes" may come first)
@@ -410,7 +410,7 @@
   const pinsWith = (V, k, o) => V.pins.map(p => p.id === k ? Object.assign({}, p, o) : p);
   // a timetable problem: a chip with the two times ("Bus B  07:50  09:05")
   function ttOf(text, M) {
-    if (!/timetable|\bbus\b|\btrain\b|\bmetro\b/i.test(text)) return null;
+    if (!/(?:timetable|schedule)|\bbus\b|\btrain\b|\bmetro\b/i.test(text)) return null;
     const m = text.match(/\b(Bus|Train)\s+([A-Z0-9]\b)?/); const name = m ? (m[1] + (m[2] ? ' ' + m[2] : '')) : /train|metro/i.test(text) ? 'Train' : 'Bus';
     return { name, a: fmt(M.a, M.F), b: fmt(M.b, M.F) };
   }
@@ -603,7 +603,7 @@
     if ((m = Q.match(/must be at (?:the )?([A-Z][a-z]+) by (\d\d:\d\d)/)) && /latest/.test(T0)) { const r = R.find(z => z.n === m[1]), t = tm(m[2]), from = R.find(z => new RegExp('waits at the ' + z.n).test(Q)) || R[0]; if (!r) return null; const V = r.v, i = V.reduce((p, v, j) => v != null && v <= t ? j : p, -1); if (i < 0) return null; const s1 = from.v[i], e1 = V[i], d = e1 - s1, long = /how long/i.test(T0); if (!has(s1) || !has(e1) || long && !A.includes(d + ' minutes')) return null; const P = k => ({ alt: 1, a: Math.min(...V) - 8, b: Math.max(t, ...V) + 8, tick: 10, pts: V.map((v, j) => ({ m: v, t: f(v), n: /Train 1/.test(T0) ? nmB(j) : 'bus ' + (j + 1), c: k && j === i ? 'a' : 'o' })).concat([{ m: t, t: m[2], n: 'by', c: 'y' }]).sort((p, q) => p.m - q.m) });
       const h = Math.ceil(s1 / 60) * 60, D2 = k => ({ a: s1 - 6, b: e1 + 6, tick: 5, pts: [{ m: s1, t: f(s1), n: long ? null : 'leaves', c: long ? 'y' : 'a' }, { m: e1, t: f(e1), n: long ? null : 'arrives', c: 'y' }].concat(k && h > s1 && h < e1 ? [{ m: h, t: f(h), c: 'n' }] : []), hops: !k ? [] : h > s1 && h < e1 ? [{ a: s1, b: h, t: `${h - s1} min`, c: 'o' }, { a: h, b: e1, t: `${e1 - h} min`, c: 'g' }] : [{ a: s1, b: e1, t: d + ' min', c: 'o' }] });
       const L = [{ say: `${(Q.match(/[A-Z][a-z]+(?= must)/) || ['We'])[0]} must be at ${pl(r.n)} by ${y(m[2])}. The times there are ${V.map(v => o(f(v))).join(', ')}.`, D: P(0) }, { say: `${V[i + 1] ? `${f(V[i + 1])} is too late. ` : ''}The latest good time is ${a(f(e1))}.`, D: P(1) }]; if (!long) return out('latest', L.concat([{ say: `That bus leaves ${pl(from.n)} at ${a(f(s1))}.` + SM.end(`It gets there at ${f(e1)}.`, `Take the <b>${f(s1)}</b> bus.`), D: Object.assign(D2(0), { foot: foot(`Take the ${f(s1)} bus`) }) }]), d2 => `${op('Latest bus =')}${E.a(f(s1), d2)}`);
-      return out('latest', L.concat([{ say: `That is ${a(nmB(i))}. It leaves at ${o(f(s1))}.`, D: D2(0) }, { say: `${h > s1 && h < e1 ? `${o(h - s1)} minutes to ${f(h)}, then ${g(e1 - h)} minutes. ` : ''}The journey is ${a(d + ' minutes')}.` + SM.end(h > s1 && h < e1 ? `${h - s1} + ${e1 - h} = ${d}.` : `${f(s1)} to ${f(e1)}.`, `${nmB(i)}: <b>${d} minutes</b>.`), D: Object.assign(D2(1), { foot: foot(`${nmB(i)}: ${d} minutes`) }) }]), d2 => `${op('Train, time:')}${E.a(`${nmB(i)}, ${d} min`, d2)}`); }
+      return out('latest', L.concat([{ say: `That is ${a(nmB(i))}. It leaves at ${o(f(s1))}.`, D: D2(0) }, { say: `${h > s1 && h < e1 ? `${o(h - s1)} minutes to ${f(h)}, then ${g(e1 - h)} minutes. ` : ''}The trip is ${a(d + ' minutes')}.` + SM.end(h > s1 && h < e1 ? `${h - s1} + ${e1 - h} = ${d}.` : `${f(s1)} to ${f(e1)}.`, `${nmB(i)}: <b>${d} minutes</b>.`), D: Object.assign(D2(1), { foot: foot(`${nmB(i)}: ${d} minutes`) }) }]), d2 => `${op('Train, time:')}${E.a(`${nmB(i)}, ${d} min`, d2)}`); }
     // how long
     const hopsOf = (p, q) => { const H = []; let c = p; if (q - p >= 60) { H.push({ a: c, b: c + 60, t: '1 hour', c: 'o' }); c += 60; } const h = Math.ceil(c / 60) * 60; if (h > c && h < q && q - p < 60) { H.push({ a: c, b: h, t: `${h - c} min`, c: 'o' }); c = h; } if (q > c) H.push({ a: c, b: q, t: `${q - c} min`, c: H.length ? 'g' : 'o' }); return H; }, DL = (p, q, k, X) => { const H = hopsOf(p, q); return Object.assign({ a: p - 6, b: q + 6, tick: 10, pts: [{ m: p, t: f(p), c: 'y' }, { m: q, t: f(q), c: 'y' }].concat(H.slice(0, k).filter(h => h.b < q).map(h => ({ m: h.b, t: f(h.b), c: 'n' }))), hops: H.slice(0, k) }, X); }, sayH = h => `${f(h.a)} to ${f(h.b)} is ${(h.c === 'o' ? o : g)(h.t.replace('min', 'minutes'))}.`;
     const byT = t => R[0].v.indexOf(tm(t));

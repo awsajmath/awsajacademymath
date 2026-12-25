@@ -10,9 +10,9 @@ PER-GRADE MODULES): skill_of, make and solve for all 6 G4 stats lessons.
              the total of one column
   twoway     Read and interpret tables, Two-way tables: bank/stats.py's two-way table (a cell, a row or column total,
              a missing number), which is what both lessons ask
-  timetable  Read and interpret timetables (4.MD.A.2): a bus timetable in 24-hour times: when a bus gets to a stop, how
+  schedule  Read and interpret schedules (4.MD.A.2): a bus schedule in 24-hour times: when a bus gets to a stop, how
              long a trip takes, the latest bus that gets there in time. Support: 2 buses, times in 5s, when it arrives.
-solve() reads the drawing back (stats_grade_g3.solve for the shared skills; the printed timetable cells here).
+solve() reads the drawing back (stats_grade_g3.solve for the shared skills; the printed schedule cells here).
 """
 import re
 
@@ -23,10 +23,10 @@ from . import stats_grade_g3 as G3
 S, mk, dg, mis = base.S, G3.mk, G3.dg, G3.mis
 
 SKILLS = {
-    'timetable': 'read a bus timetable (24-hour times): when it arrives, how long the trip takes, the latest bus',
+    'timetable': 'read a bus schedule (24-hour times): when it arrives, how long the trip takes, the latest bus',
 }
 TITLES = {'draw line graphs': 'drawline', 'read and interpret line graphs': 'readline', 'line plots with fractions': 'fracplot',
-          'read and interpret tables': 'twoway', 'two-way tables': 'twoway', 'read and interpret timetables': 'timetable'}
+          'read and interpret tables': 'twoway', 'two-way tables': 'twoway', 'read and interpret schedules': 'timetable'}
 
 
 def skill_of(title, grade):
@@ -41,7 +41,7 @@ def make(skill, grade, level, rng, title=''):
     return base.make(skill, grade, level, rng, title)
 
 
-# ---------------------------------------------------------------- timetable
+# ---------------------------------------------------------------- schedule
 STOPS = ['Market', 'Library', 'School', 'Park', 'Museum', 'Pool', 'Mall', 'Beach', 'Souq', 'Clinic']
 NAMES = ['Sara', 'Omar', 'Huda', 'Ali', 'Mariam', 'Yousef']
 INK = '#222'
@@ -95,7 +95,7 @@ def timetable(grade, level, rng):
     q = 'arrive' if sup else rng.choice(['arrive', 'long', 'long', 'latest'])
     pic = tt_svg(stops, times)
     common = dict(say='Find the bus in its column. Read down the column to the stop. Each column is one bus.',
-                  stuck='If stuck, say or show: put a finger on the time the bus leaves and slide down its column (reading a timetable).',
+                  stuck='If stuck, say or show: put a finger on the time the bus leaves and slide down its column (reading a schedule).',
                   ell='Point along the row: "stop". Point down the column: "one bus". Students repeat.',
                   tier2='Cover the other columns with a card. Read one bus from top to bottom.', min_h=28)
     if q == 'arrive':

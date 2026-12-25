@@ -25,6 +25,6 @@
   "2a8a86004a": "*Every vertex* / moves 6 left. / y stays the same. | New vertices: [(−5, 1)], / [(−4, 5)] and [(−3, 4)].",
   "30a10fe85e": "I use *corresponding vertices*: / the same corner on A and B. | A to B is [5] squares right / and [4] squares up.",
   "ef1055aa13": "A translation *slides*, no turn. / Left 3 means 2 − 3. / Up and down change *y*. | [False], [True], [False].",
-  "18a64cb8a5": "I *work backwards*. / I undo each move. / Left undoes right, up undoes down. | −1 + 4 = [3]. / [3] − 2 = [1]. / It started at [(3, 1)]."
+  "18a64cb8a5": "I *work backward*. / I undo each move. / Left undoes right, up undoes down. | −1 + 4 = [3]. / [3] − 2 = [1]. / It started at [(3, 1)]."
  }
 }

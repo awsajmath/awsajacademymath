@@ -3,7 +3,7 @@
  "slides": [
   {
    "n": 1,
-   "say": "Today we find the volume of a cuboid: length × width × height.",
+   "say": "Today we find the volume of a rectangular prism: length × width × height.",
    "ask": "What does length × width tell us?",
    "look_for": {
     "right": "The cubes in 1 layer.",
@@ -30,7 +30,7 @@
   },
   {
    "n": 4,
-   "say": "Look at our path: today we find the volume of a cuboid.",
+   "say": "Look at our path: today we find the volume of a rectangular prism.",
    "ask": "What did we learn last lesson?",
    "look_for": {
     "right": "We learned to find volume by counting cubes in layers.",
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is the area of a 6 cm by 4 cm rectangle?",
    "look_for": {
     "right": "5: 12 cm³ · 6: 24 cm² · 7: 60",
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 9 × 8 × 7?",
    "look_for": {
     "right": "1: 5 × 4 × 6 = 120 cm³ · 2: 9 × 8 × 7 = 504 m³",

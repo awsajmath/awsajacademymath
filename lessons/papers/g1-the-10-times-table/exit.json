@@ -45,10 +45,10 @@
   {
    "id": "G1_The_10_times_table-exit-2",
    "n": 2,
-   "prompt": "Kim is 6. Gran is 10 times as old. How old is Gran?",
+   "prompt": "Kim is 6. Grandma is 10 times as old. How old is Grandma?",
    "kind": "number",
    "answer_line": "6 × 10 = ___",
-   "read_aloud": "Say: \"Kim is 6. Gran is 10 times as old. How old is Gran?\"",
+   "read_aloud": "Say: \"Kim is 6. Grandma is 10 times as old. How old is Grandma?\"",
    "ccss": "2.NBT.A.2, 3.OA.C.7",
    "source_lesson": {
     "title": "The 10 times-table",
@@ -60,7 +60,7 @@
    "work": "<p class=\"frame\">6 × 10 = <span class=\"box\"></span></p>",
    "boxes": 2,
    "teacher": {
-    "introduce": "In this problem Gran is 10 times as old.",
+    "introduce": "In this problem Grandma is 10 times as old.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud."
    }

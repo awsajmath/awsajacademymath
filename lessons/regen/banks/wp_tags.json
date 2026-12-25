@@ -1061,7 +1061,7 @@
    "type": "wp_equalgroups",
    "unknown": "groups",
    "band": 1,
-   "q": "A coach seats 24 people. 768 people travel. How many coaches are needed?"
+   "q": "A bus seats 24 people. 768 people travel. How many buses are needed?"
   },
   "G1_Bonds_to_10|wedo|2": {
    "type": "wp_puttogether",

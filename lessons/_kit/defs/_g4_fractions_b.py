@@ -156,7 +156,7 @@ def nline(d, hi=1, w=520, fs=26, labels="all", marks=(), hops=(), ring=(), tick_
     labels: 'all' (every step as a fraction), 'ends' (only whole numbers), 'none', or a set of step numbers to label.
     marks: step numbers to show with a dot and an arrow down from a label above.
     hops: [(steps, color, label)] colored jumps from 0 in turn; label = (n, d), None (a box) or '' (no label).
-    tick_boxes: a write-in box under every unlabeled tick."""
+    tick_boxes: a write-in box under every unlabeled check."""
     n = d * hi
     x0, x1 = 28, 28 + w
     top = 0

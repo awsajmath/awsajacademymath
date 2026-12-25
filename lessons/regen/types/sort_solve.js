@@ -35,9 +35,9 @@ module.exports = {
       if ((m = /^Write the (\d+) multiples of (\d+), smallest first\.$/.exec(pr))) { const s = +m[2]; said = +m[1]; fits = (x) => x % s === 0; score = stepScore(s, nums); }
       else if ((m = /^(?:Write the (\d+) numbers you say when you count in (\d+)s from 0|(?:We|[A-Z][a-z]+) counts? in (\d+)s from 0\. Write the (\d+) numbers (?:we say|[A-Z][a-z]+ says)), smallest first\.$/.exec(pr))) {
         const s = +(m[2] || m[3]); said = +(m[1] || m[4]); fits = (x) => x % s === 0; score = stepScore(s, nums);
-      } else if ((m = /^(?:We|[A-Z][a-z]+) counts? (forwards from (\d+)|up from (\d+) to (\d+)|back from (\d+) to (\d+))\. Write the (\d+) numbers (?:we say|([A-Z][a-z]+) says)(, smallest first| in the order (?:we say them|\8 says them))\.$/.exec(pr.replace(', in the order', ' in the order')))) {
+      } else if ((m = /^(?:We|[A-Z][a-z]+) counts? (forwards? from (\d+)|up from (\d+) to (\d+)|back from (\d+) to (\d+))\. Write the (\d+) numbers (?:we say|([A-Z][a-z]+) says)(, smallest first| in the order (?:we say them|\8 says them))\.$/.exec(pr.replace(', in the order', ' in the order')))) {
         said = +m[7];
-        if (m[2]) { const lo = +m[2]; fits = (x) => x > lo && x <= (lo < 10 ? 10 : lo < 20 ? 20 : lo < 50 ? 50 : 100); H.ok(nums.every((x) => x <= 100), 'sort_count: forwards to 100 at most'); H.ok(nums.every((x) => fits(x) || x < lo), 'sort_count: no number past the end of the count'); }
+        if (m[2]) { const lo = +m[2]; fits = (x) => x > lo && x <= (lo < 10 ? 10 : lo < 20 ? 20 : lo < 50 ? 50 : 100); H.ok(nums.every((x) => x <= 100), 'sort_count: forward to 100 at most'); H.ok(nums.every((x) => fits(x) || x < lo), 'sort_count: no number past the end of the count'); }
         else if (m[3]) { const lo = +m[3], hi = +m[4]; H.ok(lo < hi, 'sort_count: up from a smaller number'); fits = (x) => x > lo && x < hi; H.ok(!nums.includes(lo) && !nums.includes(hi), 'sort_count: the ends are not in the frame'); }
         else { const hi = +m[5], lo = +m[6]; H.ok(lo < hi, 'sort_count: back to a smaller number'); fits = (x) => x > lo && x < hi; back = true; H.ok(!nums.includes(lo) && !nums.includes(hi), 'sort_count: the ends are not in the frame'); }
         H.ok(back === / in the order /.test(pr), 'sort_count: counting back is written in the order said');

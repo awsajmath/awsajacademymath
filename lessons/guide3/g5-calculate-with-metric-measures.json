@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "How many mL are in half a liter?",
    "look_for": {
     "right": "5: 1,500 · 6: 2.4 · 7: 500",
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "Find the mass of 4 parcels, then change grams to kilograms.",
+   "say": "Find the mass of 4 packages, then change grams to kilograms.",
    "ask": "What is 1,704 g in kg?",
    "look_for": {
     "right": "1,704 g = 1.704 kg.",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 1,320 g in kg?",
    "look_for": {
     "right": "1: 3 × 440 = 1,320 g = 1.32 kg. · 2: 1.75 m = 175 cm. 296 − 175 = 121 cm.",

@@ -9,13 +9,13 @@ Rules it keeps:
   halo, so a hand never runs through a digit;
 - the hour hand is thick and clearly shorter than the minute hand (40 and 62 units of 100); the hour hand moves between
   the hours with the minutes (3:30 points half way between 3 and 4);
-- 60 minute ticks, the 5-minute ticks longer and thicker;
+- 60 minute tick marks, the 5-minute tick marks longer and thicker;
 - at least 4.5 cm across on paper (the default width); on slides give a size that fills at least 70% of its area;
 - hour hand BLUE, minute hand RED (as the clock tool); in grayscale they still differ by length and thickness;
 - key=True adds a tiny key under the face ("hour" in blue, "minute" in red): use it on PK4 to G2 Support papers and on
   lesson slides that teach time.
 Options: hands=False draws a blank face (for "draw the hands"), minute_hand / hour_hand False to draw one hand only,
-numbers=False for a face with ticks only, colors for the hands."""
+numbers=False for a face with tick marks only, colors for the hands."""
 import math
 import re
 
@@ -42,7 +42,7 @@ def clock_svg(h=3, m=0, size="4.5cm", hands=True, hour_hand=True, minute_hand=Tr
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 {vh}" width="{w}" height="{hw}" role="img" '
            f'aria-label="{label or f"clock showing {h}:{m:02d}"}" class="aclock">',
            f'<circle cx="{c}" cy="{c}" r="94" fill="{face}" stroke="{INK}" stroke-width="5"/>']
-    for i in range(60):                        # minute ticks
+    for i in range(60):                        # minute tick marks
         five = i % 5 == 0
         x1, y1 = _pt(c, c, 90, i * 6)
         x2, y2 = _pt(c, c, 80 if five else 85, i * 6)

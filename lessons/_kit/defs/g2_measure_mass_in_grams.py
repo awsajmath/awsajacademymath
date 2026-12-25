@@ -20,7 +20,7 @@ D500 = dict(maxv=500, major=50, minor=10, r=150, fs=28)
 
 WARM4 = [
     calc("5 × 4 =", "20", "Multiplication facts", "fluency"),
-    Wm(wq("Read the jug.", jugw(300, maxv=500, n=5, labels="all", h=300, w=150, fs=34)) + fr("{B} mL"), "300 mL", "Read the jug. How many milliliters?", "Capacity", "last week"),
+    Wm(wq("Read the pitcher.", jugw(300, maxv=500, n=5, labels="all", h=300, w=150, fs=34)) + fr("{B} mL"), "300 mL", "Read the pitcher. How many milliliters?", "Capacity", "last week"),
     calc("30 ÷ 5 =", "6", "Divide by 5", "last month"),
     calc("52 + 40 =", "92", "Add tens", "last term"),
 ]
@@ -85,7 +85,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will read scales. We measure mass in grams."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a real measuring jug for box 2, counters for box 3 and base 10 for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a real measuring pitcher for box 2, counters for box 3 and base 10 for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 4 · Step 2 · Measure mass in grams"
 L["guide_url"] = "https://drive.google.com/file/d/1i5E6JyXVtK1G_1kEsOGREe8_4ZALPBX7/view"
@@ -262,10 +262,10 @@ warm(L, [
        "5 × 4 is 4 equal groups of 5, so we count in 5s.", "Frame: “4 groups of 5 is ___.”", "Hold up 4 hands. Count the fingers in 5s.",
        "Writing 9 (5 + 4). Response: “× means groups. Count in 5s 4 times.”", [EQ(4, 5), MCH(5, 4)],
        S(["Make 4 groups of 5 counters.", "Count in 5s: 5, 10, 15, 20."], ["Draw 4 rows of 5 dots. Write 5, 10, 15, 20."], "“4 fives is 20.”", [ARR(4, 5)])),
-    Wn("In this box we read the jug.", ["Find the marks: 100, 200, 300.", "Look at the top of the water.", "It is at 300: 300 mL."],
-       "Read the number at the top of the water.", "Frame: “There is ___ mL in the jug.”", "Pour water into a real jug to the 300 mL mark.",
-       "Reading the bottom of the jug. Response: “Look at the top of the water.”", [JUG(300)],
-       S(["Pour water to 300 mL in a measuring jug.", "Put your finger on the top of the water. Read the mark."], ["Draw the jug. Shade the water to 300."],
+    Wn("In this box we read the pitcher.", ["Find the marks: 100, 200, 300.", "Look at the top of the water.", "It is at 300: 300 mL."],
+       "Read the number at the top of the water.", "Frame: “There is ___ mL in the pitcher.”", "Pour water into a real pitcher to the 300 mL mark.",
+       "Reading the bottom of the pitcher. Response: “Look at the top of the water.”", [JUG(300)],
+       S(["Pour water to 300 mL in a measuring pitcher.", "Put your finger on the top of the water. Read the mark."], ["Draw the pitcher. Shade the water to 300."],
          "“Read the top of the water.”", [JUG(300)])),
     Wn("In this box we find 30 ÷ 5.", ["Share 30 into 5 equal groups.", "Or count in 5s to 30: 6 fives.", "Write 6."],
        "30 ÷ 5 asks: how many 5s make 30?", "Frame: “There are ___ fives in 30.”", "Give 30 counters. Make groups of 5.",

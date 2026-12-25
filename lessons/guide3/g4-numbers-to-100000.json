@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "Which place is empty in 2,050?",
    "look_for": {
     "right": "5: 2,571 · 6: 5,000 · 7: hundreds",

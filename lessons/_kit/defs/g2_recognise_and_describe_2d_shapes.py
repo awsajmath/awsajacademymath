@@ -105,7 +105,7 @@ L["guide"] = guide(
                "<b>Calls the curved shape a triangle:</b> “Are all the sides straight?”"],
     talk="Partner A traces and counts the sides aloud; partner B says the stem “It is a ___ because it has ___ straight sides.” Swap.",
     wedo_watch=["<b>Only the neat hexagon:</b> “Count the sides of B and C.”", "<b>Counts a side twice:</b> “Start at one vertex; mark it; go around once.”"],
-    stuck="Put a dot on the first vertex and tick each side as you count it.",
+    stuck="Put a dot on the first vertex and check off each side as you count it.",
     indep="Check every student's first ★ problem within 2 minutes. Shape cards on the tables. Read each question aloud.",
     skip="Protect: closed, straight, count the sides, name 3 to 6 sides. Leave Rashid's house and the drawing until naming is secure.",
     exits=["An L-shaped hexagon: hexagon, 6 straight sides.", "A right triangle is a triangle: 3 straight sides."],
@@ -134,7 +134,7 @@ attach(L, {
     "ido": [
         N("In this problem we name a shape that is not neat.", "It is closed with 5 straight sides, so it is a pentagon, whatever it looks like.",
           ["Check: closed, straight.", "Mark a start vertex.", "Count the sides: 5.", "5 sides: pentagon."],
-          "Point and count aloud together.", "Tick each side with a pencil as you count.", "Saying “not a shape I know”. Response: " + T1,
+          "Point and count aloud together.", "Check off each side with a pencil as you count.", "Saying “not a shape I know”. Response: " + T1,
           say="“It looks different. Count the sides. What is it?”", student="“This shape is a pentagon because it has 5 straight sides.”", tools=[SH("pentagon")]),
         N("In this problem we check Dana's idea.", "A triangle needs 3 straight sides; one side is curved, so it is not a triangle.",
           ["Count the sides: 3.", "Are they all straight? No.", "Circle False."], "Frame: “It is not a triangle because it has a curved side.”",
@@ -148,7 +148,7 @@ attach(L, {
           "Show 3 different quadrilateral cards.", "Writing square. Response: “Are the sides equal? Are there right angles?”", tools=[SH("square", "rectangle")]),
         N("In this problem we check Esraa's idea.", "All 3 shapes have 6 straight sides, so all are hexagons; the neat one is not the only one.",
           ["Count A: 6.", "Count B: 6. Count C: 6.", "Circle False."], "Frame: “B is a hexagon because it has 6 straight sides.”",
-          "Tick the sides of each shape.", "Circling True. Response: “Count the sides of B and C.”", tools=[SH("hexagon")]),
+          "Check off the sides of each shape.", "Circling True. Response: “Count the sides of B and C.”", tools=[SH("hexagon")]),
         N("In this problem we circle all the pentagons.", "A, C and E each have 5 straight sides; the others have 6, 4 or 3.",
           ["Count the sides of each shape.", "Circle every shape with 5."], "Read “circle all”: more than 1 answer.",
           "Write the number of sides under each shape first.", "Circling only A. Response: “Count C and E too.”", tools=[SH("pentagon")]),
@@ -217,7 +217,7 @@ GEO = lambda: {"k": "grid", "cols": 7, "rows": 5}
 
 def _name(n, name, tool):
     return S([f"Hold a shape card like the picture (or make it on a geoboard).", f"Put a counter on each side as you trace it: {n} counters.", f"{n} straight sides: it is a {name}."],
-             ["Put a dot on one vertex. Tick each side as you go around once.", f"Write {n} by the shape, then the name: {name}."],
+             ["Put a dot on one vertex. Check off each side as you go around once.", f"Write {n} by the shape, then the name: {name}."],
              f"“The number of straight sides gives the name, not how it looks.”", [tool, DOTS])
 
 
@@ -230,7 +230,7 @@ _add_support(L, {
     "ido": [_name(5, "pentagon", SH("pentagon")),
             S(["Lay a ruler along each side of the shape card.", "One side bends away from the ruler: it is curved."], ["Trace the curved side in red.", "A triangle needs 3 straight sides."],
               "“Count the sides, then check they are all straight.”", [SH("triangle")])],
-    "wedo": [S(["Make the hexagon on a geoboard.", "Counter on each side: 6. Counter on each vertex: 6."], ["Tick the sides, dot the vertices. Count both."],
+    "wedo": [S(["Make the hexagon on a geoboard.", "Counter on each side: 6. Counter on each vertex: 6."], ["Check off the sides, dot the vertices. Count both."],
                "“A shape like this has as many vertices as sides.”", [SH("hexagon")]),
              _name(4, "quadrilateral", SH("square", "rectangle", "kite")),
              S(["Make A, B and C on geoboards.", "Count the sides of each: 6, 6, 6."], ["Write 6 under each shape."], "“All 3 have 6 straight sides, so all 3 are hexagons.”",
@@ -238,7 +238,7 @@ _add_support(L, {
              S(["Sort shape cards into piles by number of sides.", "Pick out the pile with 5 sides."], ["Write the number of sides under each shape: 5, 6, 5, 4, 5, 3.", "Circle the 5s."],
                "“Pentagons have 5 sides, whatever they look like.”", [SH("pentagon", "hexagon", "triangle")])],
     "youdo": [_name(3, "triangle", SH("triangle")),
-              S(["Pentagon card: counters on the sides, then on the vertices.", "Count both: 5 and 5."], ["Tick the sides, dot the vertices."], "“5 sides and 5 vertices.”", [SH("pentagon")]),
+              S(["Pentagon card: counters on the sides, then on the vertices.", "Count both: 5 and 5."], ["Check off the sides, dot the vertices."], "“5 sides and 5 vertices.”", [SH("pentagon")]),
               S(["Rectangle card: measure the sides with a ruler.", "2 long sides the same, 2 short sides the same, square corners."], ["Mark the long sides in red, short sides in blue."],
                 "“A rectangle is a quadrilateral with square corners.”", [SH("rectangle", "square")]),
               S(["Count the sides of each card: 4, 5, 6."], ["Write the number under each shape, then the name."], "“4 equal sides and square corners: a square. 5: pentagon. 6: hexagon.”",

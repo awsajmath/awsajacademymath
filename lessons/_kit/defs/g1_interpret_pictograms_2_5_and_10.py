@@ -1,9 +1,9 @@
-"""Grade 1 · Interpret pictograms (2, 5 and 10).
+"""Grade 1 · Interpret picture graphs (2, 5 and 10).
 Sources: WRM Y2 Summer Block 3 (Statistics) Step 7 teaching slides, worksheet, answers, true or false, TA pre-teach and
-its Guide D teaching guide (Curriculum Hub). Read a pictogram whose key is 2, 5 or 10: a row's value is found by skip
+its Guide D teaching guide (Curriculum Hub). Read a picture graph whose key is 2, 5 or 10: a row's value is found by skip
 counting the symbols by the key, a half symbol is half the key; then compare (difference), total and find the most.
 No multiplication sign. Test formats added: circle all that apply, explain why, how many in all. Pictures are our own
-pictograms with a key. Year build yb52 (24 Nov)."""
+picture graphs with a key. Year build yb52 (24 Nov)."""
 from lessons import yes_no
 from defs._yb52 import (N, attach, finish_warm, guide, gd, finish, big, fr, wq, Wm, calc, choices, balance, pictogram, symrow, CT, CMP)
 

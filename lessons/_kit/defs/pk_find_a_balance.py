@@ -296,7 +296,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 5."],
         point="The last number we say tells how many: 5.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot.",
         watch="Counting a dot twice. Response: “One touch, one number.”", tools=[{"k": "dice", "n": 1, "value": 5}],
-        support=_S(["Put a counter on each dot.", "Count: 1 to 5."], ["Draw 5 dots like the dice.", "Tick each dot as you count."], "“The last number tells how many: 5.”",
+        support=_S(["Put a counter on each dot.", "Count: 1 to 5."], ["Draw 5 dots like the dice.", "Check off each dot as you count."], "“The last number tells how many: 5.”",
                    [{"k": "dotcards", "n": 5}, {"k": "fingers", "n": 5}])),
     _gd(intro="In this box we find the plate with zero.", steps=["Look at the 2 plates.", "Which has nothing on it?", "Circle the empty plate."],
         point="Zero means none: nothing is on the plate.", ell="Frame: “This plate has zero.” Show an empty hand.", tier2="Use 2 real plates: 3 counters and none.",

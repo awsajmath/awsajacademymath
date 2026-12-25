@@ -495,7 +495,7 @@
   ],
   "answer": "No, Majid is not right. The middle part must be 0.1: 0.57 = 0.4 + 0.1 + 0.07.",
   "pic": {
-   "fp": "19tsr6f",
+   "fp": "58tkc2",
    "make": [
     ["Take counters for 0.57: 5 tenths and 7 hundredths.", {"k": "gk", "p": [["pvc", [0.1, 0.01], [5, 7]]]}],
     ["Now take counters for Majid's parts: 0.4, 0.01 and 0.07.", {"k": "gk", "p": [["row", ["col", ["t", "0.4", "k", 24], ["pvc", [0.1], [4]]], ["col", ["t", "0.01", "k", 24], ["pvc", [0.01], [1]]], ["col", ["t", "0.07", "k", 24], ["pvc", [0.01], [7]]], {"gap": 30}]]}],
@@ -512,7 +512,7 @@
   "box": ["0.1"]
  },
  "exit-0": {
-  "goal": "We find: 2 ways to partition 0.62.",
+  "goal": "We find: 2 ways to break apart 0.62.",
   "steps": [
    "Shade 0.62 on a hundred square: 6 columns and 2 small squares.",
    "One way: 6 columns and 2 small squares. That is 6 tenths and 2 hundredths.",

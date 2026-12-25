@@ -149,7 +149,7 @@
   ],
   "answer": "6 tens = 60 and 3 ones = 3.",
   "pic": {
-   "fp": "n7kneg",
+   "fp": "1i128wl",
    "make": [
     ["Build 63 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 6, 3, {"lab": "63"}]]}],
     ["Put the rods in one part and the cubes in the other.", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 tens"}], ["b10", 0, 0, 3, {"lab": "3 ones"}], {"gap": 80}]]}],
@@ -180,7 +180,7 @@
   ],
   "answer": "The other part is 6.",
   "pic": {
-   "fp": "1il2btp",
+   "fp": "ablsim",
    "make": [
     ["Build 56 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 5, 6, {"lab": "56"}]]}],
     ["Put the 5 rods in one part. 5 tens is 50.", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50"}], ["b10", 0, 0, 6, {}], {"gap": 80}]]}],
@@ -259,7 +259,7 @@
   ],
   "answer": "No. 32 = 30 + 2.",
   "pic": {
-   "fp": "1005gg4",
+   "fp": "1vjvdfp",
    "make": [
     ["Build 32 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 3, 2, {"lab": "32"}]]}],
     ["Show Faisal’s parts: 3 counters and 2 counters. How many counters?", {"k": "gk", "p": [["row", ["b10", 0, 3, 2, {"lab": "32"}], ["cu", [[3, "r"], [2, "b"]], {"lab": "3 + 2 = ?"}], {"gap": 70}]]}],
@@ -518,7 +518,7 @@
   "answer": "15 = 10 + 5.",
   "note": "Many answers are possible: 15, 19, 51, 59, 91 or 95. 59 is only an example.",
   "pic": {
-   "fp": "1ks20t8",
+   "fp": "b5b3x8",
    "make": [
     ["Put out the cards 1, 5 and 9.", {"k": "cards", "items": ["1", "5", "9"]}],
     ["Pick 2 cards. Try 5 and 9. Which card is the tens?", {"k": "cards", "items": ["1", "5", "9"], "now": [1, 2]}],
@@ -599,6 +599,6 @@
    "54 = 50 + 4."
   ],
   "answer": "No. 54 = 50 + 4.",
-  "pic": {"fp": "1tvsplk", "make": [["Build 54 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 5, 4, {"lab": "54"}]]}], ["Show Faisal’s parts: 5 counters and 4 counters. How many counters?", {"k": "gk", "p": [["row", ["b10", 0, 5, 4, {"lab": "54"}], ["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = ?"}], {"gap": 70}]]}], ["5 + 4 = 9. Is it the same as 54?", {"k": "gk", "p": [["row", ["b10", 0, 5, 4, {"lab": "54"}], ["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = 9"}], {"gap": 70}]]}], ["Look at the 5 rods. How much are they?", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "?"}], ["b10", 0, 0, 4, {"lab": "4"}], {"gap": 80}]]}]], "see": [["Read what Faisal does. Look at the 2 parts.", {"k": "own", "marks": [["ring", 2, 106, 84, 84], ["ring", 116, 106, 84, 84]], "crop": [-6, -6, 214, 204]}], ["Put Faisal’s parts together. 5 + 4 = ?", [{"k": "own", "marks": [["ring", 2, 106, 84, 84], ["ring", 116, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = ?"}]]}]], ["5 + 4 = 9. Is 9 the same as the whole, 54?", [{"k": "own", "marks": [["ring", 59, 2, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = 9"}]]}]], ["Draw 54. How many rods?", [{"k": "own", "marks": [["ring", 59, 2, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["b10", 0, 5, 4, {"lab": "54"}]]}]], ["5 rods. Count them in tens.", [{"k": "own", "marks": [["ring", 2, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "5 tens = ?"}], ["b10", 0, 0, 4, {"lab": "4 ones"}], {"gap": 80}]]}]], ["So circle Yes or No. Then write the missing part.", [{"k": "own", "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "54 = [?] + 4", 32]]}]]]}
+  "pic": {"fp": "qeekm6", "make": [["Build 54 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 5, 4, {"lab": "54"}]]}], ["Show Faisal’s parts: 5 counters and 4 counters. How many counters?", {"k": "gk", "p": [["row", ["b10", 0, 5, 4, {"lab": "54"}], ["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = ?"}], {"gap": 70}]]}], ["5 + 4 = 9. Is it the same as 54?", {"k": "gk", "p": [["row", ["b10", 0, 5, 4, {"lab": "54"}], ["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = 9"}], {"gap": 70}]]}], ["Look at the 5 rods. How much are they?", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "?"}], ["b10", 0, 0, 4, {"lab": "4"}], {"gap": 80}]]}]], "see": [["Read what Faisal does. Look at the 2 parts.", {"k": "own", "marks": [["ring", 2, 106, 84, 84], ["ring", 116, 106, 84, 84]], "crop": [-6, -6, 214, 204]}], ["Put Faisal’s parts together. 5 + 4 = ?", [{"k": "own", "marks": [["ring", 2, 106, 84, 84], ["ring", 116, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = ?"}]]}]], ["5 + 4 = 9. Is 9 the same as the whole, 54?", [{"k": "own", "marks": [["ring", 59, 2, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = 9"}]]}]], ["Draw 54. How many rods?", [{"k": "own", "marks": [["ring", 59, 2, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["b10", 0, 5, 4, {"lab": "54"}]]}]], ["5 rods. Count them in tens.", [{"k": "own", "marks": [["ring", 2, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "5 tens = ?"}], ["b10", 0, 0, 4, {"lab": "4 ones"}], {"gap": 80}]]}]], ["So circle Yes or No. Then write the missing part.", [{"k": "own", "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "54 = [?] + 4", 32]]}]]]}
  }
 }

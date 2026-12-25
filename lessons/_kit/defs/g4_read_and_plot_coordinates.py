@@ -138,7 +138,7 @@ finish(L, {
              tier2="Trace both with 2 colors.", watch="Saying both are the same. Response: “Across 4 or across 9?”", tools=[{"k": "gridmap", "coords": True, "cols": 10, "rows": 10, "items": [[4, 9, "A"], [9, 4, "B"]], "start": [0, 0]}]),
         dict(intro="We plot 5 points.", point="Across, then up, for each point. (0, 6) is on the y-axis; (9, 0) is on the x-axis.", steps=["Read the x number: go across.", "Read the y number: go up.", "Draw a cross.", "Do the next point."],
              say="“0 across: stay on the y-axis.”", student="“(0, 6) is on the y-axis.”", ell="Frame: “I go across ___ and up ___.”",
-             tier2="Tick each pair when plotted.", watch="Plotting (0, 6) at (6, 0). Response: “Did you move across?”", tools=[{"k": "gridmap", "coords": True, "cols": 10, "rows": 10, "toPlot": [[2, 4, ""], [4, 2, ""], [5, 7, ""], [0, 6, ""], [9, 0, ""]], "char": "none"}]),
+             tier2="Check off each pair when plotted.", watch="Plotting (0, 6) at (6, 0). Response: “Did you move across?”", tools=[{"k": "gridmap", "coords": True, "cols": 10, "rows": 10, "toPlot": [[2, 4, ""], [4, 2, ""], [5, 7, ""], [0, 6, ""], [9, 0, ""]], "char": "none"}]),
     ],
     "wedo": [
         dict(intro="We find more points on a horizontal line.", point="A (2, 4) and B (5, 4) both have y = 4. Every point on this line is (x, 4).", steps=["Read A and B.", "What is the same? y = 4.", "Choose any x: (7, 4), (9, 4)."],

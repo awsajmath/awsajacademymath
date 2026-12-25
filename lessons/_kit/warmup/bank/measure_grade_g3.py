@@ -430,7 +430,7 @@ def perim_rectil(g, lv, rng, title=''):
     return mk('perim_rectil', g, lv, 'Perimeter = ?', dig(Pm, u), pic, calc=dict(pts=pts),
               read=f'Find the perimeter of the shape. Add all {len(pts)} sides.',
               mistakes=f'{Pm - min(sides)}: missed a side. {Pm - sides[0]}: started and stopped before the last side.',
-              say=f'The shape has {len(pts)} sides. Add every side once.', stuck='Start at a corner. Tick each side as you add it.',
+              say=f'The shape has {len(pts)} sides. Add every side once.', stuck='Start at a corner. Check off each side as you add it.',
               ell='Point to each side and say its length.', tier2='Trace the shape with a finger; count the sides first.',
               steps=[(f'Count the sides: {len(pts)}.', str(len(pts))), ('Add every side.', ' + '.join(map(str, sides))), (f'The perimeter is {Pm} {u}.', f'{Pm} {u}')],
               min_h=30)
@@ -509,7 +509,7 @@ def perim_regular(g, lv, rng, title=''):
         return mk('perim_regular', g, lv, f'A regular {POLY[n]}. Perimeter = ?', dig(n * s, un), pic, calc=dict(form='P', side=s),
                   read=f'This is a regular {POLY[n]}. Each side is {s} {un}. Find the perimeter.',
                   mistakes=f'{s}: wrote 1 side. {(n - 1) * s}: missed a side.', say=f'Regular: all {n} sides are equal. {n} × {s}.',
-                  stuck=f'Count the sides: {n}. Then {n} × {s}.', ell=f'Say: "{n} times {s} equals {n * s}."', tier2='Mark each equal side with a tick as you count.',
+                  stuck=f'Count the sides: {n}. Then {n} × {s}.', ell=f'Say: "{n} times {s} equals {n * s}."', tier2='Mark each equal side with a tick mark as you count.',
                   steps=[(f'A {POLY[n]} has {n} equal sides.', str(n)), (f'{n} × {s}.', f'{n} × {s} = {n * s}'), (f'The perimeter is {n * s} {un}.', f'{n * s} {un}')],
                   min_h=28)
     Pm = n * s
@@ -556,7 +556,7 @@ def perim_poly(g, lv, rng, title=''):
         pic = P.poly_lab(pts, sides, u, size=230, fs=26)
         return mk('perim_poly', g, lv, 'Perimeter = ?', dig(Pm, u), pic, calc=dict(form='P', pts=pts),
                   read=f'Find the perimeter of the shape. Add all {len(pts)} sides.', mistakes=f'{Pm - min(sides)}: missed a side.',
-                  say='Start at a corner. Add every side once.', stuck='Tick each side as you add it.', ell='Point to each side and say its length.',
+                  say='Start at a corner. Add every side once.', stuck='Check off each side as you add it.', ell='Point to each side and say its length.',
                   tier2='Trace the shape with a finger; add on a number line.',
                   steps=[(f'The shape has {len(pts)} sides.', str(len(pts))), ('Add them.', f'{" + ".join(map(str, sides))} = {Pm}'), (f'The perimeter is {Pm} {u}.', f'{Pm} {u}')],
                   min_h=28)
@@ -862,7 +862,7 @@ def mass_vol(g, lv, rng, title=''):
     k = rng.choice(['sub', 'mul', 'div'])
     if k == 'sub':
         a = rng.randint(5, 9) * 100; b = rng.randint(1, a // 100 - 1) * 100 + rng.choice([0, 50])
-        p = f'A jug has {a} mL of juice. {rng.choice(NAMES)} pours out {b} mL. How much is left?'
+        p = f'A pitcher has {a} mL of juice. {rng.choice(NAMES)} pours out {b} mL. How much is left?'
         ans, u, c = a - b, 'mL', dict(op='-', a=a, b=b)
         st = [('Take away.', f'{a} − {b} = {a - b}'), (f'{a - b} mL is left.', f'{a - b} mL')]
     elif k == 'mul':
@@ -877,7 +877,7 @@ def mass_vol(g, lv, rng, title=''):
         st = [('Share equally: divide.', f'{n * e} ÷ {n} = {e}'), (f'{e} L in each bucket.', f'{e} L')]
     return mk('mass_prob', g, lv, p, dig(ans, u), calc=c, mistakes='Chose the wrong operation (added instead of taking away, or multiplied instead of sharing).',
               say='Draw a bar model. Is it a part, equal groups or sharing?', stuck='Act it out with cubes or cups.', ell=f'Say: "{ans} {u}."',
-              tier2='Use real jugs and bags with the same numbers.', steps=st, focus=False)
+              tier2='Use real pitchers and bags with the same numbers.', steps=st, focus=False)
 
 
 # ================================================================ MONEY (riyals and dirhams, QR 1 = 100 dh)
@@ -1110,14 +1110,14 @@ def _rv_cap(g, lv, rng):
         a, b = rng.randint(1, 4) * 100, rng.randint(1, 4) * 100
         return mk('mass_prob', g, lv, f'{a} mL + {b} mL = ? mL', dig(a + b, 'mL'), D.bars([(a, f'{a} mL'), (b, f'{b} mL')], '?'), calc=dict(op='+', a=a, b=b),
                   read=f'{a} milliliters plus {b} milliliters equals how many milliliters?', mistakes='A slip adding the hundreds.',
-                  say='Add the two parts.', stuck=f'{a // 100} hundreds + {b // 100} hundreds.', ell='Say: "milliliters".', tier2='Pour two cups into one jug.',
+                  say='Add the two parts.', stuck=f'{a // 100} hundreds + {b // 100} hundreds.', ell='Say: "milliliters".', tier2='Pour two cups into one pitcher.',
                   steps=[('Add the parts.', f'{a} + {b} = {a + b}'), (f'{a + b} mL.', f'{a + b} mL')], min_h=22)
     n, e = rng.randint(2, 5), rng.randint(2, 6)
     if rng.random() < .5:
         p = f'{n} bottles of {e} L. How many L in all?'
         return mk('mass_prob', g, lv, p, dig(n * e, 'L'), calc=dict(op='*', a=n, b=e), mistakes=f'{n + e}: added.', say='Equal groups: multiply.',
                   stuck=f'Count in {e}s.', ell='Say: "liters".', tier2='Use cups for liters.', steps=[('Multiply.', f'{n} × {e} = {n * e}'), (f'{n * e} L.', f'{n * e} L')], focus=False)
-    p = f'Share {n * e} L into {n} jugs. L in each?'
+    p = f'Share {n * e} L into {n} pitchers. L in each?'
     return mk('mass_prob', g, lv, p, dig(e, 'L'), calc=dict(op='/', a=n * e, b=n), mistakes=f'{n * e - n}: subtracted.', say='Share equally: divide.',
               stuck=f'{n} × ? = {n * e}.', ell='Say: "liters in each".', tier2='Share counters into groups.', steps=[('Divide.', f'{n * e} ÷ {n} = {e}'), (f'{e} L.', f'{e} L')], focus=False)
 

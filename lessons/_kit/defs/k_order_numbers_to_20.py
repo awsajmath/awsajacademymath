@@ -104,7 +104,7 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“Which is the greatest? How do you know?”</li><li>“Do all the numbers have tens?”</li><li>“Are we starting with the smallest or the greatest?”</li></ul>
 <h4>Routine</h4><p>Find each number on the line, find the greatest and the smallest, say the direction word, write the order.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Read the three numbers.</li><li>Check the tens: a number with no ten is the smallest.</li><li>Find the greatest, then the smallest.</li><li>Say “smallest first” or “greatest first”, then write.</li><li>Order the other way: the ends swap.</li><li>We Do 1, partly worked: 7 has no ten and is written first; students write 12 and 16.</li></ol>
-<h4>Watch for</h4><ul><li><b>Orders one way only:</b> “Now start with the greatest. Read it backwards.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Orders one way only:</b> “Now start with the greatest. Read it backward.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A finds the greatest and the smallest, B writes the order. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Says 0 is not a number:</b> “Zero is none at all. It is the smallest.”</li><li><b>Picks 17 for the missing number:</b> “It must be smaller than 17.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 20 number line and ten frames on the tables. Read each question aloud.</p>
@@ -130,7 +130,7 @@ for p, g in zip(L["ido"], [
     _gd(point="Check the tens first, then find greatest and smallest.", say="“Do all the numbers have a ten?”", student="“8 is the smallest. 19 is the greatest. 8, 11, 19.”",
         ell="Point to each panel and say its number first.", tier2="Build all three on real ten frames.", watch="Saying 8 is greatest (8 is more than 1 in 11). Response: “Does 8 have a ten?”"),
     _gd(point="Order both ways; the middle stays.", say="“What do you notice?”", student="“15 is in the middle both ways.”", ell="Frame: “In order: 13, 15, 18.”",
-        tier2="Put counters on 13, 15 and 18 and read left to right, then right to left.", watch="Changing the middle number. Response: “Read the line backwards. Which is in the middle?”"),
+        tier2="Put counters on 13, 15 and 18 and read left to right, then right to left.", watch="Changing the middle number. Response: “Read the line backward. Which is in the middle?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Order numbers written as words; zero is the smallest.", say="“What number is zero?”", student="“Zero is the smallest.”", ell="Match each word card to a number card.",
@@ -140,7 +140,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Find a number between two numbers.", say="“Smaller than 17 and greater than 13?”", student="“It could be 15.”", ell="Teach “between” with two hands.",
         tier2="Point to 13 and 17 on the line; read the numbers between.", watch="Writing 17 or 13. Response: “Can it be the same as 17?”"),
     _gd(point="The middle number stays when you reverse the order.", say="“What stays the same?”", student="“10 is in the middle.”", ell="Frame: “True, because ___.”",
-        tier2="Order the cards on the table, then turn the row around.", watch="Saying false. Response: “Order them. Then read backwards.”"),
+        tier2="Order the cards on the table, then turn the row around.", watch="Saying false. Response: “Order them. Then read backward.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Find the greatest: it is furthest along the number line.", ell="Frame: “15 is the greatest.”", tier2="Build 12, 7 and 15 with cubes; stand the towers side by side.",
@@ -272,7 +272,7 @@ for _sec, _lst in _SUP.items():
         _p["guide"] = _p["guide"] + _gd0(support=_s)
 
 L["warm4_guides"] = [
-    _gd0(intro="In this box we count the dots on a dice.", steps=["Look at the 2 rows of 3.", "Say 3, then 6.", "Write 6."], point="The dice pattern shows 6 as 3 and 3.",
+    _gd0(intro="In this box we count the dots on a die.", steps=["Look at the 2 rows of 3.", "Say 3, then 6.", "Write 6."], point="The dice pattern shows 6 as 3 and 3.",
          ell="Frame: “There are 6 dots.”", tier2="Touch each dot as you count.", watch="Counting a dot twice. Response: “Touch each one once.”",
          tools=[{"k": "dice", "n": 1, "value": 6}],
          support=dict(concrete=["Put a counter on each dot.", "Move them to a ten frame: 6."], visual=["Cross each dot as you count."], say="“3 and 3 make 6.”",

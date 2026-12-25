@@ -1,6 +1,6 @@
 {
  "slug": "g1-interpret-pictograms-1-1",
- "title": "Interpret pictograms (1-1)",
+ "title": "Interpret picture graphs (1-1)",
  "grade": "G1",
  "class_size": 10,
  "manipulatives": [
@@ -47,20 +47,20 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Cubes to put on symbols, number tracks, a pictogram printed big.",
+   "example": "Cubes to put on symbols, number tracks, a picture graph printed big.",
    "sources": [
     "Support line (Student sheet note)"
    ]
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
    "per": "group",
    "per_amount": 2,
    "class_total": 8,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "lesson",
    "example": "Make a cube tower for the rice row.",
    "sources": [
@@ -180,6 +180,6 @@
    "name": "Grid paper"
   }
  ],
- "support_line": "Cubes to put on symbols, number tracks, a pictogram printed big.",
+ "support_line": "Cubes to put on symbols, number tracks, a picture graph printed big.",
  "problems_scanned": 35
 }

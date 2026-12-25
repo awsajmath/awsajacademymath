@@ -3,7 +3,7 @@ Sources: WRM Year 5 Summer Block 6 (Volume) Step 4 teaching slides, worksheet, a
 teaching guide (Curriculum Hub). Capacity is the most a container can hold when it is full; volume is the liquid
 inside now. Estimate capacity from how full a container looks (half, quarter) and from a benchmark (a 1 L bottle, a
 250 mL cup): “The capacity is about ___ mL.” Pictures: plain containers filled to a fraction (no scale), a measuring
-jug. Simplified for Grade 4 (SPED / ELL). Test formats practised: 4-option multiple choice, True / False, ordering,
+pitcher. Simplified for Grade 4 (SPED / ELL). Test formats practised: 4-option multiple choice, True / False, ordering,
 a 2-step word problem with its own working grid, "Explain". Year build yb64."""
 import svg
 from defs._yb64 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, tf_rows, vis, cont, jug,
@@ -46,7 +46,7 @@ L = dict(
              work=fr(SP.join(["4 × 250 = {B} mL", "= {B} L"])), a="1,000 mL = 1 L", notes="4 cups of 250 mL: 250, 500, 750, 1,000 mL. 1,000 mL is 1 L."),
     ],
     wedo=[
-        dict(prompt="The jug is a quarter full. 100 mL is inside. Estimate the capacity.", svg=cont("jug", .25, s=3),
+        dict(prompt="The pitcher is a quarter full. 100 mL is inside. Estimate the capacity.", svg=cont("jug", .25, s=3),
              work=fr("The capacity is about {B} mL."), a="400 mL"),
         dict(prompt="A and B have the same water inside. “B has the greater capacity.” Circle True or False.",
              svg=TWO(cont("glass", .9, "A", s=2.2, fs=44), cont("bucket", .3, "B", s=3.2, fs=34)), work=TF, a="True. A is nearly full; B is less than half full."),
@@ -55,17 +55,17 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="The bottle is half full. 300 mL is inside. Estimate the capacity.", svg=cont("bottle", .5, None, mark=True, s=2.2),
              work=fr("about {B} mL"), a="600 mL"),
-        dict(stars=1, prompt="Read the jug. The jug holds 1,000 mL when full.", svg=jug(600, 1000, h=440, w=200, fs=40), work=frs("Volume: {B} mL", "Capacity: {B} mL"),
+        dict(stars=1, prompt="Read the pitcher. The pitcher holds 1,000 mL when full.", svg=jug(600, 1000, h=440, w=200, fs=40), work=frs("Volume: {B} mL", "Capacity: {B} mL"),
              a="600 mL; 1,000 mL"),
         dict(stars=1, prompt="Circle the best estimate for the capacity of a bucket.", work=mc(["10 mL", "100 mL", "1 L", "10 L"]), a="d) 10 L"),
         dict(stars=2, prompt="The tank is a quarter full. 250 mL is inside. Estimate the capacity.", svg=cont("tank", .25, s=3),
              work=fr(SP.join(["{B} mL", "= {B} L"])), a="1,000 mL = 1 L"),
-        dict(stars=2, prompt="Circle True or False.", work=tf_rows("Capacity is the water inside now.", "A full jug: volume = capacity.", "1,000 mL = 1 L"),
+        dict(stars=2, prompt="Circle True or False.", work=tf_rows("Capacity is the water inside now.", "A full pitcher: volume = capacity.", "1,000 mL = 1 L"),
              a="False, True, True"),
         dict(stars=2, prompt="Order the capacities from smallest to largest.", work=big("bucket · spoon · cup") + fr("{B}, {B}, {B}"), a="spoon, cup, bucket"),
         dict(stars=3, prompt="A bottle holds 1 L. Sara pours 3 glasses of 200 mL. How much water is left in the bottle?",
              work=frs("3 × 200 = {B} mL", "1,000 − {B} = {B} mL"), a="600 mL; 400 mL", multistep=True),
-        dict(stars=3, prompt="A jug is half full with 200 mL inside. Jaber says: “The capacity is 200 mL.” Explain why Jaber is wrong.",
+        dict(stars=3, prompt="A pitcher is half full with 200 mL inside. Jaber says: “The capacity is 200 mL.” Explain why Jaber is wrong.",
              work=fr(SP.join(["Volume: {B} mL", "Capacity: {B} mL"])), a="200 mL is the volume. The capacity is about 400 mL.", multistep=True),
     ],
     exit=[
@@ -81,7 +81,7 @@ L["guide"] = guide(
     one="Capacity is the most a container can hold when full; estimate it from how full it looks: “The capacity is about ___ mL / ___ liters.”",
     dnm="volume is what is inside NOW; capacity is when FULL. Half full with 200 mL inside means a capacity of about 400 mL, not 200 mL.",
     model="Plain containers filled to a half or a quarter (a red line at half), and a benchmark: a 1 L bottle, a 250 mL cup.",
-    avoid="Exact calculations of the volume of a cuboid (later); “the water inside” as the capacity; customary units in this lesson.",
+    avoid="Exact calculations of the volume of a rectangular prism (later); “the water inside” as the capacity; customary units in this lesson.",
     strands=["multiply (fluency)", "customary units (last week)", "convert length (last month)", "area (last term)"],
     checks=["1 L = 1,000 mL.", "1,000 ÷ 2 = 500.", "250 × 4 = 1,000."],
     gate="if 1 L = 1,000 mL is not secure, pour a 1 L bottle into 4 cups of 250 mL first.",
@@ -93,13 +93,13 @@ L["guide"] = guide(
     ido_watch=["<b>Writes 200 mL for the capacity:</b> “That is inside now. How much when full?”", "<b>Writes 1,000 L:</b> “1,000 mL is 1 L.”"],
     talk="Partner A says how full the container is; partner B estimates the capacity: “It is about ___ mL.”",
     wedo_watch=["<b>Writes 200 for a quarter full:</b> “How many quarters make a whole?”", "<b>Says A has the greater capacity (more water shows):</b> “Which one could hold more?”"],
-    stuck="Use real containers and a measuring jug: pour, mark half, fill to the top.",
-    indep="Check every student's first ★ problem within 2 minutes. Real containers and a jug on a side table.",
-    skip="Protect: half full and reading the jug (★). Leave the word problem and Explain until volume and capacity are clear.",
+    stuck="Use real containers and a measuring pitcher: pour, mark half, fill to the top.",
+    indep="Check every student's first ★ problem within 2 minutes. Real containers and a pitcher on a side table.",
+    skip="Protect: half full and reading the pitcher (★). Leave the word problem and Explain until volume and capacity are clear.",
     exits=["About 1,000 mL. Shows: scales half to full with a benchmark.", "About 600 mL (a quarter full, 150 mL inside). Shows: volume is not capacity."],
     show="Show the WR True / False: “Same water inside, so B has the greater capacity.” “True or false? How do you know?” (True: A is nearly full, B is under half full.)",
     stems="“It is ___ full.” “___ mL is inside.” “The capacity is about ___ mL.”",
-    support="Real containers, a 1 L bottle, a 250 mL cup, a measuring jug, water or rice.",
+    support="Real containers, a 1 L bottle, a 250 mL cup, a measuring pitcher, water or rice.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: capacity, volume, estimate.",
                       point="Half a bottle plus half a bottle fills the bottle, so 500 mL inside a half-full bottle means it holds about 1,000 mL.",
@@ -126,7 +126,7 @@ attach(L, {
           tools=[JUG_T(1000)]),
     ],
     "wedo": [
-        N("In this problem the jug is a quarter full.", "4 quarters make the whole: 4 × 100 = 400 mL.", ["How full? A quarter.", "4 quarters = full.", "4 × 100 = 400."],
+        N("In this problem the pitcher is a quarter full.", "4 quarters make the whole: 4 × 100 = 400 mL.", ["How full? A quarter.", "4 quarters = full.", "4 × 100 = 400."],
           "Partners say “It is a quarter full.”", "Fold a paper strip into 4.", "Writing 200. Response: “How many quarters in a whole?”", tools=[JUG_T(100, 400, 50)]),
         N("In this problem we compare capacity.", "Same water: A is nearly full, B is less than half full, so B holds more when full. True.",
           ["Same volume inside.", "A is nearly full; B is not.", "B can hold more. Circle True."], "Frame: “B can hold more because ___.”",
@@ -137,7 +137,7 @@ attach(L, {
     "youdo": [
         N("In this problem we scale half to full.", "2 × 300 = 600 mL.", ["Half full.", "2 × 300."], "Frame: “The capacity is about ___ mL.”",
           "Real bottle.", "Writing 300. Response: “How much when full?”", tell="“Half full: double it.”", tools=[JUG_T(300, 600, 100)]),
-        N("In this problem we read a jug.", "The water is at 600 mL (volume). Full, it holds 1,000 mL (capacity).", ["Read the scale: 600.", "The top: 1,000."],
+        N("In this problem we read a pitcher.", "The water is at 600 mL (volume). Full, it holds 1,000 mL (capacity).", ["Read the scale: 600.", "The top: 1,000."],
           "Frame: “Inside: ___ mL. Full: ___ mL.”", "Point to each mark.", "Swapping volume and capacity. Response: “Inside now, or full?”",
           tell="“Volume is inside now.”", tools=[JUG_T(600)]),
         N("In this problem we choose an estimate.", "A bucket holds about 10 L.", ["Small or big?", "Circle 10 L."], "Frame: “A bucket holds about ___.”",
@@ -145,7 +145,7 @@ attach(L, {
         N("In this problem the tank is a quarter full.", "4 × 250 = 1,000 mL = 1 L.", ["A quarter full.", "4 × 250.", "1,000 mL = 1 L."],
           "Frame: “4 quarters make ___.”", "Paper strip in 4.", "Writing 500. Response: “4 quarters, not 2.”", tell="“How many quarters make full?”",
           tools=[JUG_T(250)]),
-        N("In this problem we check 3 statements.", "Capacity is when full (False); full jug: volume = capacity (True); 1,000 mL = 1 L (True).",
+        N("In this problem we check 3 statements.", "Capacity is when full (False); full pitcher: volume = capacity (True); 1,000 mL = 1 L (True).",
           ["Read each one.", "Circle."], "Frame: “This is false because ___.”", "Word cards: volume, capacity.", "Circling True for the first. Response: “Inside now is volume.”",
           tell="“Check each line.”", tools=[JUG_T(1000)]),
         N("In this problem we order capacities.", "spoon (5 mL), cup (250 mL), bucket (10 L).", ["Think of each one.", "Smallest first."],
@@ -157,7 +157,7 @@ attach(L, {
           tools=[{"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [600, "?"], "unit": "mL"}]),
         N("In this problem we explain Jaber's mistake.", "200 mL is the volume inside now. Half full, so full is about 400 mL.",
           ["Inside now: 200 mL (volume).", "Half full: double it.", "Capacity: about 400 mL."], "Frame: “200 mL is the ___. The capacity is ___.”",
-          "Real jug and water.", "Agreeing with Jaber. Response: “Is the jug full?”", tell="“Volume or capacity?”", reveals="Tells volume from capacity. Skip if overloaded.",
+          "Real pitcher and water.", "Agreeing with Jaber. Response: “Is the pitcher full?”", tell="“Volume or capacity?”", reveals="Tells volume from capacity. Skip if overloaded.",
           tools=[JUG_T(200, 400, 50)]),
     ],
     "exit": [
@@ -196,10 +196,10 @@ def _scale(frac, parts, inside, cont_):
 
 _add_support(L, {
     "prereq": [
-        _sup(["Pour a 1 L bottle into a measuring jug.", "Read the jug: 1,000 mL."], ["Draw a 1 L bottle next to a jug marked 0 to 1,000 mL."], "“1 L is 1,000 mL.”",
+        _sup(["Pour a 1 L bottle into a measuring pitcher.", "Read the pitcher: 1,000 mL."], ["Draw a 1 L bottle next to a pitcher marked 0 to 1,000 mL."], "“1 L is 1,000 mL.”",
              [JUG_T(1000), {"k": "convert", "pair": "l-ml", "rows": [1, 2, 3]}]),
         _sup(["Pour 1,000 mL into 2 equal cups.", "Each cup has 500 mL."], ["Bar of 1,000 split into 2 equal parts: 500 each."], "“Half of 10 hundreds is 5 hundreds.”", [BAR_T(1000, 2, 500)]),
-        _sup(["Pour 4 cups of 250 mL into a jug.", "Read the jug: 250, 500, 750, 1,000."], ["Bar of 4 parts, 250 each: 1,000."], "“4 cups of 250 mL make 1 L.”", [BAR_T(1000, 4, 250), JUG_T(1000, 1000, 250)]),
+        _sup(["Pour 4 cups of 250 mL into a pitcher.", "Read the pitcher: 250, 500, 750, 1,000."], ["Bar of 4 parts, 250 each: 1,000."], "“4 cups of 250 mL make 1 L.”", [BAR_T(1000, 4, 250), JUG_T(1000, 1000, 250)]),
     ],
     "ido": [
         _scale("half", 2, 200, "glass"),
@@ -210,18 +210,18 @@ _add_support(L, {
         _scale("a quarter", 4, 100, "jug"),
         _sup(["Pour the same water (300 mL) into a small glass and a big bucket.", "The glass is nearly full; the bucket is not. The bucket can hold more."],
              ["Draw both with the same water level marked. Shade the empty space: B has more space."], "“Same water inside. The one with more empty space holds more when full.”", [JUG_T(300)]),
-        _sup(["Fill a spoon with water and pour it into a measuring jug: a tiny amount, about 5 mL.", "500 mL would be half a bottle."], ["Draw a spoon, a cup and a bottle in order of size."],
+        _sup(["Fill a spoon with water and pour it into a measuring pitcher: a tiny amount, about 5 mL.", "500 mL would be half a bottle."], ["Draw a spoon, a cup and a bottle in order of size."],
              "“A spoon holds a tiny amount: about 5 mL.”", [JUG_T(5, 100, 10)]),
     ],
     "youdo": [
         _scale("half", 2, 300, "bottle"),
-        _sup(["Fill a 1,000 mL jug to 600 mL. Read the water: 600 mL (volume).", "Fill it to the top: 1,000 mL (capacity)."], ["Draw the jug. Shade to 600. Mark the top 1,000."],
+        _sup(["Fill a 1,000 mL pitcher to 600 mL. Read the water: 600 mL (volume).", "Fill it to the top: 1,000 mL (capacity)."], ["Draw the pitcher. Shade to 600. Mark the top 1,000."],
              "“Volume is inside now. Capacity is when it is full.”", [JUG_T(600)]),
         _sup(["Fill a bucket with 1 L bottles: about 10 bottles.", "So a bucket holds about 10 L."], ["Draw a bucket and 10 bottles beside it."], "“Think of 1 L bottles.”",
              [{"k": "convert", "pair": "l-ml", "rows": [1, 10]}]),
         _scale("a quarter", 4, 250, "tank"),
-        _sup(["Fill a jug halfway: that is the volume, not the capacity.", "Fill it to the top: now volume = capacity.", "Pour 1 L into a jug: 1,000 mL."], ["Word cards: volume = inside now, capacity = when full."],
-             "“Check each sentence with the jug.”", [JUG_T(1000)]),
+        _sup(["Fill a pitcher halfway: that is the volume, not the capacity.", "Fill it to the top: now volume = capacity.", "Pour 1 L into a pitcher: 1,000 mL."], ["Word cards: volume = inside now, capacity = when full."],
+             "“Check each sentence with the pitcher.”", [JUG_T(1000)]),
         _sup(["Fill a spoon, a cup and a bucket. Which needs the most water?", "Line them up: spoon, cup, bucket."], ["Draw them small to big: 5 mL, 250 mL, 10 L."],
              "“Picture each one full.”", [JUG_T(250)]),
         _sup(["Fill a 1 L bottle. Pour out 3 glasses of 200 mL.", "Measure what is left: 400 mL."], ["Bar: 1,000 mL. Parts: 200, 200, 200 and ?.", "1,000 − 600 = 400."],
@@ -242,7 +242,7 @@ L["warm4_guides"] = [
                     [{"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}])),
     gd(intro="In this box we convert 3 gallons to quarts.", steps=["1 gallon = 4 quarts.", "3 × 4 = 12.", "Write 12."],
        point="Each gallon is 4 quarts, so 3 gallons is 3 groups of 4 quarts: 12.", ell="Frame: “3 gallons = 12 quarts.”",
-       tier2="Draw 3 jugs with 4 quarts under each.", watch="Writing 7 (adding). Response: “3 groups of 4.”",
+       tier2="Draw 3 pitchers with 4 quarts under each.", watch="Writing 7 (adding). Response: “3 groups of 4.”",
        tools=[{"k": "convert", "pair": "gal-qt", "rows": [1, 2, 3]}],
        support=_sup(["Put 4 quart cards under each of 3 gallon cards.", "Count: 4, 8, 12."], ["Bar: 3 parts of 4 quarts. 3 × 4 = 12."], "“Each gallon is 4 quarts.”",
                     [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": "?", "unit": "quarts", "answer": 12}])),

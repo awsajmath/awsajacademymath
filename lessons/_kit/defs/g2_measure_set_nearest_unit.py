@@ -280,7 +280,7 @@ warm(L, [
     W("In this box we count the sides of a pentagon.", ["Put a dot on one side.", "Count each side once, round the shape.", "Stop at the dot: 5."],
       "A pentagon has 5 straight sides.", "Frame: “A pentagon has ___ sides.”", "Trace each side of a pentagon card with a finger.",
       "Counting a side twice. Response: “Mark where you start.”", [SH2(["pentagon"])],
-      S(["Make a pentagon with 5 straws.", "Count the straws: 5 sides."], ["Draw a pentagon. Tick each side as you count."],
+      S(["Make a pentagon with 5 straws.", "Count the straws: 5 sides."], ["Draw a pentagon. Check off each side as you count."],
         "“5 sides: a pentagon.”", [SH2(["pentagon"])])),
     W("In this box we find 5 × 6.", ["6 groups of 5.", "Count in 5s 6 times: 5, 10, 15, 20, 25, 30.", "Write 30."],
       "5 × 6 is 6 equal groups of 5, so we count in 5s.", "Frame: “6 groups of 5 is ___.”", "Count in 5s on fingers, one hand at a time.",

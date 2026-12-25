@@ -78,7 +78,7 @@ L = dict(
              notes="ASK: “The parts are 2 fifths and 1 fifth. What is the whole?” SAY: “Add the parts: 2 fifths and 1 more fifth is 3 fifths.”"),
         dict(wide=True, prompt="Add. Use the number line.", svg=pic(fnl(8, labels="ends", hops=[(0, 3), (3, 7)], grow=False), E((3, 8), "+", (4, 8), "=", (None, None))),
              work="", a="7 eighths",
-             notes="DO: Jump 3 eighths from 0. Then jump 4 more eighths. ASK: “Where do we land?” Count the ticks: 7 eighths."),
+             notes="DO: Jump 3 eighths from 0. Then jump 4 more eighths. ASK: “Where do we land?” Count the tick marks: 7 eighths."),
         dict(prompt="Noor eats this much pizza. Sara eats this much. Find the fraction they eat altogether.",
              svg=pic(NC(bar(12, [5, 1], w=330, h=50)), E((5, 12), "+", (1, 12), "=", (None, None))), work="", a="6 twelfths",
              notes="SAY: “Noor: 5 twelfths. Sara: 1 twelfth. The ? is the whole: add.” Count the shaded parts: 6 twelfths. (Some notice it is half the pizza: a bonus, not needed.)"),
@@ -124,7 +124,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>1 seventh and 2 more sevenths on one bar: 3 sevenths.</li><li>Rashid's mistake (6 fourteenths): the bar still has 7 parts.</li><li>Name the rule: add the numerators, keep the denominator.</li></ol>
 <h4>Watch for</h4><ul><li><b>Adds the denominators:</b> “Count the parts in the bar. Are there 14?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A shades on the bar or jumps on the line, B says the stem. Swap.</p>
-<h4>Watch for</h4><ul><li><b>Draws a new bar for each fraction:</b> “Add the second part onto the SAME bar.”</li><li><b>Number line: counts the ticks from 1:</b> “Start at 0. Count the jumps.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Draws a new bar for each fraction:</b> “Add the second part onto the SAME bar.”</li><li><b>Number line: counts the tick marks from 1:</b> “Start at 0. Count the jumps.”</li></ul>
 <h4>If stuck</h4><p>Give a strip already cut into parts: “How many parts shaded? What kind of part?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and colored pencils on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: add the numerators and keep the denominator on a bar. Leave the missing numerator and 3 fractions (★★★) until this is secure.</p>""",
@@ -181,8 +181,8 @@ finish(L, {
              tools=[PW(5, 2, 1), FB(5, 3)]),
         dict(intro="In this problem we add on a number line.", point="Each jump is a number of eighths: 3 eighths, then 4 more, lands on 7 eighths.",
              steps=["Start at 0.", "Jump 3 eighths.", "Jump 4 more eighths.", "Land on 7 eighths. Write 7 over 8."],
-             say="“How many eighths altogether?”", ell="Count the ticks aloud together: “1 eighth, 2 eighths ...”.",
-             tier2="Put a finger on each tick as you jump.", watch="Counting the tick at 0 as 1. Response: “Count the jumps, not the start.”",
+             say="“How many eighths altogether?”", ell="Count the tick marks aloud together: “1 eighth, 2 eighths ...”.",
+             tier2="Put a finger on each tick mark as you jump.", watch="Counting the tick mark at 0 as 1. Response: “Count the jumps, not the start.”",
              tools=[NL(8, 3, 4)]),
         dict(intro="In this problem we find how much pizza Noor and Sara eat altogether.",
              point="Put together: 5 twelfths and 1 twelfth is 6 twelfths. The pizza is still cut into 12 equal parts.",
@@ -216,8 +216,8 @@ finish(L, {
              reveals="Avoids adding the denominators.", tools=[FB(4, 3)]),
         dict(intro="In this problem we add on a number line.", point="Jump 2 tenths, then 5 more tenths: 7 tenths.",
              steps=["1. Start at 0.", "2. Jump 2 tenths.", "3. Jump 5 more tenths.", "4. Write 7 over 10."],
-             tell="“Count the jumps, not the ticks.”", ell="Count aloud: “1 tenth, 2 tenths ...”.",
-             tier2="Finger on each tick while counting.", watch="Landing on 8 tenths. Response: “Start at 0. Count each jump.”", tools=[NL(10, 2, 5)]),
+             tell="“Count the jumps, not the tick marks.”", ell="Count aloud: “1 tenth, 2 tenths ...”.",
+             tier2="Finger on each tick mark while counting.", watch="Landing on 8 tenths. Response: “Start at 0. Count each jump.”", tools=[NL(10, 2, 5)]),
         dict(intro="In this problem we find the missing numerator.", point="Something + 4 ninths = 7 ninths. 7 − 4 = 3, so 3 ninths.",
              steps=["1. Look at the total: 7 ninths.", "2. 4 ninths are given.", "3. 7 − 4 = 3.", "4. Write 3."],
              tell="“How many more ninths make 7?”", ell="Frame: “___ ninths and 4 ninths is 7 ninths.”",

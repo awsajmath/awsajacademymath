@@ -416,7 +416,7 @@
       {
        "slug": "g2-partition-numbers-to-1000",
        "id": "G2_Partition_numbers_to_1000",
-       "title": "Partition numbers to 1,000"
+       "title": "Break apart numbers to 1,000"
       },
       {
        "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
@@ -426,7 +426,7 @@
       {
        "slug": "g2-flexible-partitioning-of-numbers-to-1000",
        "id": "G2_Flexible_partitioning_of_numbers_to_1000",
-       "title": "Flexible partitioning of numbers to 1,000"
+       "title": "Break apart numbers to 1,000 in different ways"
       }
      ],
      "gate": {
@@ -505,7 +505,7 @@
        "picture_ref": null,
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
-        "title": "Partition numbers to 1,000",
+        "title": "Break apart numbers to 1,000",
         "url": "/lessons/g2-partition-numbers-to-1000/",
         "slug": "g2-partition-numbers-to-1000",
         "week": "Week 2",
@@ -552,7 +552,7 @@
        "picture_ref": null,
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
-        "title": "Partition numbers to 1,000",
+        "title": "Break apart numbers to 1,000",
         "url": "/lessons/g2-partition-numbers-to-1000/",
         "slug": "g2-partition-numbers-to-1000",
         "week": "Week 2",
@@ -704,7 +704,7 @@
        },
        "source_lesson": {
         "id": "G2_Flexible_partitioning_of_numbers_to_1000",
-        "title": "Flexible partitioning of numbers to 1,000",
+        "title": "Break apart numbers to 1,000 in different ways",
         "url": "/lessons/g2-flexible-partitioning-of-numbers-to-1000/",
         "slug": "g2-flexible-partitioning-of-numbers-to-1000",
         "week": "Week 2",
@@ -752,7 +752,7 @@
        },
        "source_lesson": {
         "id": "G2_Flexible_partitioning_of_numbers_to_1000",
-        "title": "Flexible partitioning of numbers to 1,000",
+        "title": "Break apart numbers to 1,000 in different ways",
         "url": "/lessons/g2-flexible-partitioning-of-numbers-to-1000/",
         "slug": "g2-flexible-partitioning-of-numbers-to-1000",
         "week": "Week 2",

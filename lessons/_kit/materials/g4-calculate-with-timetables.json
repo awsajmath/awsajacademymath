@@ -1,6 +1,6 @@
 {
  "slug": "g4-calculate-with-timetables",
- "title": "Calculate with timetables",
+ "title": "Calculate with schedules",
  "grade": "G4",
  "class_size": 10,
  "manipulatives": [
@@ -23,7 +23,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Clock tool with a time line, number line, mini whiteboards, a printed timetable to point at.",
+   "example": "Clock tool with a time line, number line, mini whiteboards, a printed schedule to point at.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -82,7 +82,7 @@
    "type": "real",
    "print_instead": "laminated blank card",
    "used_in": "lesson",
-   "example": "Clock tool with a time line, number line, mini whiteboards, a printed timetable to point at.",
+   "example": "Clock tool with a time line, number line, mini whiteboards, a printed schedule to point at.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -159,6 +159,6 @@
    "name": "Grid paper"
   }
  ],
- "support_line": "Clock tool with a time line, number line, mini whiteboards, a printed timetable to point at.",
+ "support_line": "Clock tool with a time line, number line, mini whiteboards, a printed schedule to point at.",
  "problems_scanned": 36
 }

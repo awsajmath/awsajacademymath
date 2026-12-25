@@ -98,18 +98,18 @@
   }
  },
  "pre-0": {
-  "goal": "We find: how many stones are in the jug.",
+  "goal": "We find: how many stones are in the pitcher.",
   "steps": [
-   "Look at the stones in the jug.",
+   "Look at the stones in the pitcher.",
    "Touch each stone. How many?",
    "So there are 4 stones. Circle 4."
   ],
   "why": "The last number we say tells how many.",
   "say": [
    "1, 2, 3, 4.",
-   "4 stones fill the jug."
+   "4 stones fill the pitcher."
   ],
-  "answer": "There are 4 stones. They fill the jug.",
+  "answer": "There are 4 stones. They fill the pitcher.",
   "pic": {
    "fp": "1uix3ul",
    "first": true,
@@ -302,16 +302,16 @@
  "exit-0": {
   "goal": "We find: the one that holds the most.",
   "steps": [
-   "Look at the glass, jug and bottle.",
+   "Look at the glass, pitcher and bottle.",
    "Count the cups. Which has the most?",
-   "So the jug holds the most. Circle it."
+   "So the pitcher holds the most. Circle it."
   ],
   "why": "The one with the most cups holds the most.",
   "say": [
    "2 cups, 4 cups, 3 cups.",
    "4 is the most."
   ],
-  "answer": "The jug holds the most. It holds 4 cups.",
+  "answer": "The pitcher holds the most. It holds 4 cups.",
   "pic": {
    "fp": "zs0fxf",
    "first": true,

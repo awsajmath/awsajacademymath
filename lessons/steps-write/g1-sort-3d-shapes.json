@@ -805,17 +805,17 @@
   "steps": [
    "A, C and D are cylinders. They have a curved surface.",
    "B has only flat faces.",
-   "B is a cuboid.",
-   "So B is different. The odd one out is the cuboid."
+   "B is a rectangular prism.",
+   "So B is different. The odd one out is the rectangular prism."
   ],
   "why": "The odd one out is the only one with no curved surface.",
   "say": [
    "3 shapes are curved.",
    "1 shape has only flat faces.",
-   "The cuboid is different."
+   "The rectangular prism is different."
   ],
-  "answer": "B is the odd one out: the cuboid. It has no curved surface.",
-  "note": "A cuboid is also called a rectangular prism.",
+  "answer": "B is the odd one out: the rectangular prism. It has no curved surface.",
+  "note": "A rectangular prism is also called a rectangular prism.",
   "pic": {
    "fp": "1sj70di",
    "make": [
@@ -2334,7 +2334,7 @@
    "E has 5 faces: 2 triangles and 3 rectangles.",
    "So fewer than 6 faces: B, D, E. 6 faces: A, C."
   ],
-  "why": "The cube and the cuboid both have 6 faces.",
+  "why": "The cube and the rectangular prism both have 6 faces.",
   "say": [
    "Count every face.",
    "A and C have 6 faces.",
@@ -2875,7 +2875,7 @@
    "The rule is: has a curved surface.",
    "A has only flat faces.",
    "C has only flat faces.",
-   "So B, the cone, has a curved surface. Tick B."
+   "So B, the cone, has a curved surface. Check B."
   ],
   "why": "A shape goes in the group only if it follows the rule.",
   "say": [
@@ -2885,7 +2885,7 @@
   ],
   "answer": "B, the cone, can go in the group.",
   "pic": {
-   "fp": "154i7ey",
+   "fp": "ij2xgt",
    "make": [
     [
      "Put out a ball and a cylinder like these. This is the group.",
@@ -3068,7 +3068,7 @@
      }
     ],
     [
-     "So tick the shape with a curved surface.",
+     "So check off the shape with a curved surface.",
      {
       "k": "own",
       "marks": [
@@ -4779,7 +4779,7 @@
   "steps": [
    "The ball has a curved surface. It rolls.",
    "The cylinder has a curved surface. The cube has only flat faces.",
-   "The pyramid and the cuboid have flat faces. They do not roll.",
+   "The pyramid and the rectangular prism have flat faces. They do not roll.",
    "So circle No. The cube does not roll. It is in the wrong group."
   ],
   "why": "A shape needs a curved surface to roll.",
@@ -5957,7 +5957,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: how many faces and vertices the cube and the cuboid both have.",
+  "goal": "We find: how many faces and vertices the cube and the rectangular prism both have.",
   "steps": [
    "Each shape has 3 faces we see and 3 hidden faces.",
    "3 + 3 = 6. They both have 6 faces.",
@@ -5972,7 +5972,7 @@
   ],
   "answer": "They both have 6 faces and 8 vertices.",
   "pic": {
-   "fp": "475jn2",
+   "fp": "6yt9lj",
    "make": [
     [
      "Take a cube and a box. The box is a rectangular prism.",
@@ -6171,7 +6171,7 @@
    ],
    "see": [
     [
-     "Look at the cube and the rectangular prism (cuboid).",
+     "Look at the cube and the rectangular prism (rectangular prism).",
      {
       "k": "own"
      }
@@ -7157,7 +7157,7 @@
    "The rule is: has a curved surface.",
    "A has only flat faces.",
    "B has only flat faces.",
-   "So C, the cylinder, has a curved surface. Tick C."
+   "So C, the cylinder, has a curved surface. Check C."
   ],
   "why": "A shape goes in the group only if it follows the rule.",
   "say": [
@@ -7167,7 +7167,7 @@
   ],
   "answer": "C, the cylinder, can go in the group.",
   "pic": {
-   "fp": "154i7ey",
+   "fp": "ij2xgt",
    "make": [
     [
      "Put out a cone and a ball like these. This is the group.",
@@ -7350,7 +7350,7 @@
      }
     ],
     [
-     "So tick the shape with a curved surface.",
+     "So check off the shape with a curved surface.",
      {
       "k": "own",
       "marks": [
@@ -7458,11 +7458,11 @@
   "steps": [
    "A, C and D have 6 faces.",
    "B has 4 triangle faces.",
-   "C is a tall cuboid. It has 6 faces, the same as D.",
+   "C is a tall rectangular prism. It has 6 faces, the same as D.",
    "E has 5 faces: 4 triangles and 1 square.",
    "So fewer than 6 faces: B, E. 6 faces: A, C, D."
   ],
-  "why": "The cube and the 2 cuboids all have 6 faces.",
+  "why": "The cube and the 2 rectangular prisms all have 6 faces.",
   "say": [
    "Count every face.",
    "A, C and D have 6 faces.",

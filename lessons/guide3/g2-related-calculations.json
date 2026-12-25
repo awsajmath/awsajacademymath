@@ -19,7 +19,7 @@
   {"n": 17, "say": "6 × 3 tens is 18 tens.", "ask": "What is 6 × 30?", "look_for": {"right": "18. 180.", "mistake": "Writes 18 for 6 × 30: forgets the tens."}},
   {"n": 18, "say": "Use the small fact to check each one.", "ask": "Is 120 ÷ 4 = 3 true?", "look_for": {"right": "True. False (120 ÷ 4 = 30). True.", "mistake": "Circles True for 120 ÷ 4 = 3: forgets 12 tens ÷ 4 is 3 tens."}},
   {"n": 19, "say": "Let's check your You Do answers.", "ask": "What is 120 ÷ 4?", "look_for": {"right": "1: 8. 80. · 2: 10. 100. · 3: 4. 40. · 4: 18. 180. · 5: True. False (120 ÷ 4 = 30). True.", "mistake": "Circles True for 120 ÷ 4 = 3 in 5: forgets the tens."}},
-  {"n": 20, "say": "Work alone, then tick how you feel.", "ask": "What is 120 ÷ 3?", "look_for": {"right": "1: 8. 80. · 2: 40. 12 tens ÷ 3 = 4 tens.", "mistake": "Writes 4 for 2: copies 12 ÷ 3 and forgets the tens."}},
+  {"n": 20, "say": "Work alone, then check how you feel.", "ask": "What is 120 ÷ 3?", "look_for": {"right": "1: 8. 80. · 2: 40. 12 tens ÷ 3 = 4 tens.", "mistake": "Writes 4 for 2: copies 12 ÷ 3 and forgets the tens."}},
   {"n": 21, "say": "4 × 80 is 10 times 4 × 8.", "ask": "Which is 4 × 80?", "look_for": {"right": "c) 320", "mistake": "Circles a) 32: copies 4 × 8 and forgets the tens."}},
   {"n": 22, "say": "Think of the times fact that makes 21.", "ask": "What number times 3 makes 210?", "look_for": {"right": "70. 40.", "mistake": "Writes 7: uses 3 × 7 = 21 and forgets the tens."}},
   {"n": 23, "say": "Find the cost of 4 boxes first, then the change.", "ask": "How much change does he get?", "look_for": {"right": "4 × 30 = 120 riyals; 200 − 120 = 80 riyals change", "mistake": "Writes 120: finds the cost but not the change."}}

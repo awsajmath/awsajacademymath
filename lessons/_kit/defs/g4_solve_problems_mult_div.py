@@ -197,7 +197,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Read: 7 boxes, 24 in each. 2. Equal groups, find the total: ×. 3. 20 × 7 = 140, 4 × 7 = 28. 4. 140 + 28 = 168 eggs.",
         tell="“Look at the bar: 7 equal boxes. The total is the ?.”",
         ell="Frame: “I know 7 and 24, so I will multiply.”",
-        tier2="Times table square; partition 20 × 7 and 4 × 7.", watch="Adding 24 + 7. “7 boxes of 24: + or ×?”"),
+        tier2="Times table square; break apart 20 × 7 and 4 × 7.", watch="Adding 24 + 7. “7 boxes of 24: + or ×?”"),
     _gd(point="Share equally: 96 ÷ 4 = 24.",
         steps="1. Read: 96 shared by 4. 2. The total is known, so ÷. 3. 96 ÷ 4 = 24. 4. Answer: 24 stickers each.",
         tell="“Share means divide. The total is 96.”",
@@ -433,14 +433,14 @@ _sb(L, {
         [{"k": "column", "op": "x", "a": 46, "b": 3}, {"k": "areamodel", "a": 46, "b": 3, "split": "place"}, {"k": "array", "rows": 3, "cols": 46, "split": 40, "showTotal": True}],
     ],
     "prereq": [
-        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "sweets", "answer": 24}, {"k": "barbuilder", "story": "4 bags. 6 candies in each bag. How many candies? Circle × or ÷. × ÷", "target": {"mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "sweets", "answer": 24}}, {"k": "equalgroups", "groups": 4, "each": 6, "total": 24, "item": "sweets"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "candies", "answer": 24}, {"k": "barbuilder", "story": "4 bags. 6 candies in each bag. How many candies? Circle × or ÷. × ÷", "target": {"mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "candies", "answer": 24}}, {"k": "equalgroups", "groups": 4, "each": 6, "total": 24, "item": "sweets"}],
         [{"k": "column", "op": "÷", "a": 84, "b": 4}, {"k": "barbuilder", "story": "84 ÷ 4 =", "target": {"mode": "share", "total": 84, "groups": 4, "each": "?", "unit": "", "answer": 21}}, {"k": "numberline", "from": 80, "to": 90, "step": 1, "labels": "ends", "marks": [84]}],
         [{"k": "column", "op": "÷", "a": 26, "b": 4}, {"k": "equalgroups", "groups": 6, "each": 4, "total": 26, "remainder": 2}, {"k": "areamodel", "mode": "divide", "area": 26, "b": 4, "a": "?", "answer": 6}],
     ],
     "ido": [
         [{"k": "barmodel", "mode": "equal", "groups": 32, "each": 15, "total": "?", "unit": "players", "answer": 480}, {"k": "barbuilder", "story": "A sports team has 15 players. There are 32 teams. How many players are there altogether?", "target": {"mode": "equal", "groups": 32, "each": 15, "total": "?", "unit": "players", "answer": 480}}, {"k": "column", "op": "x", "a": 15, "b": 32}],
         [{"k": "barmodel", "mode": "partwhole", "whole": 480, "parts": [378, "?"], "unit": "players", "answer": 102}, {"k": "barbuilder", "story": "480 players. 378 players scored a point. How many players scored 0 points?", "target": {"mode": "partwhole", "whole": 480, "parts": [378, "?"], "unit": "players", "answer": 102}}, {"k": "column", "op": "-", "a": 480, "b": 378}],
-        [{"k": "barmodel", "mode": "group", "total": 615, "each": 4, "groups": "?", "unit": "sweets", "answer": "153 r 3"}, {"k": "barbuilder", "story": "Rashid puts 4 candies in each party bag. Rashid has 615 candies. How many bags can Rashid fill?", "target": {"mode": "group", "total": 615, "each": 4, "groups": "?", "unit": "sweets", "answer": "153 r 3"}}, {"k": "column", "op": "÷", "a": 615, "b": 4}],
+        [{"k": "barmodel", "mode": "group", "total": 615, "each": 4, "groups": "?", "unit": "candies", "answer": "153 r 3"}, {"k": "barbuilder", "story": "Rashid puts 4 candies in each party bag. Rashid has 615 candies. How many bags can Rashid fill?", "target": {"mode": "group", "total": 615, "each": 4, "groups": "?", "unit": "candies", "answer": "153 r 3"}}, {"k": "column", "op": "÷", "a": 615, "b": 4}],
     ],
     "wedo": [
         [{"k": "barmodel", "mode": "group", "total": 735, "each": 6, "groups": "?", "unit": "pencils", "answer": "122 r 3"}, {"k": "barbuilder", "story": "Pencils are packed in boxes of 6. There are 735 pencils. How many full boxes? How many pencils are left over?", "target": {"mode": "group", "total": 735, "each": 6, "groups": "?", "unit": "pencils", "answer": "122 r 3"}}, {"k": "column", "op": "÷", "a": 735, "b": 6}],
@@ -471,7 +471,7 @@ _sst(L, {
         ({"k": "array", "rows": 3, "cols": 46, "split": 40, "showTotal": True}, [{"k": "areamodel", "a": 46, "b": 3, "split": "place"}, {"k": "array", "rows": 3, "cols": 46, "split": 40, "showTotal": True}]),
     ],
     "prereq": [
-        ({"k": "equalgroups", "groups": 4, "each": 6, "total": 24, "item": "sweets"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "sweets", "answer": 24}),
+        ({"k": "equalgroups", "groups": 4, "each": 6, "total": 24, "item": "sweets"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "candies", "answer": 24}),
         ({"k": "barmodel", "mode": "share", "total": 84, "groups": 4, "each": "?", "unit": "", "answer": 21}, {"k": "barmodel", "mode": "share", "total": 84, "groups": 4, "each": "?", "unit": "", "answer": 21}),
         ([{"k": "sharemat", "total": 26, "groups": 4, "mode": "share", "answer": 6}, {"k": "equalgroups", "groups": 6, "each": 4, "total": 26, "remainder": 2}], {"k": "array", "rows": 6, "cols": 4, "showTotal": True}),
     ],

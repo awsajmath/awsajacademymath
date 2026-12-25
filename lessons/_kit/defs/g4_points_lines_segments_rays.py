@@ -124,7 +124,7 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“Look at the ends. Dot or arrow?”</li><li>“An arrow means it goes on forever.”</li></ul>
 <h4>Routine</h4><p>Gesture: two fists (segment), one fist and one pointing hand (ray), two pointing hands (line). Choral, partner, alone.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Name a line segment.</li><li>Name a ray from its endpoint.</li><li>Draw a line through 2 points with a ruler.</li></ol>
-<h4>Watch for</h4><ul><li><b>Ray named backwards</b> (QP): “Start at the endpoint.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Ray named backward</b> (QP): “Start at the endpoint.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A points to the ends, B says the name; then swap.</p>
 <h4>Watch for</h4><ul><li><b>A line drawn without arrows</b>: “A line goes on forever. Show it with 2 arrows.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rulers on the tables.</p>
@@ -147,7 +147,7 @@ NOTES = {
         dict(intro="We count the vertices.", point="A hexagon has 6 vertices.", steps=["Find a corner.", "Count each corner once.", "6 vertices."],
              ell="Point and say “vertex”. Frame: “It has ___ vertices.”", tier2="Put a counter on each vertex.", watch="Counting sides instead. Response: “Vertices are the corners.”", tools=[SH("hexagon")]),
         dict(intro="We count the sides.", point="A pentagon has 5 sides.", steps=["Touch one side.", "Count each side once.", "5 sides."],
-             ell="Frame: “It has ___ sides.”", tier2="Mark each side with a pencil tick.", watch="Counting a side twice. Response: “Start with a tick.”", tools=[SH("pentagon")]),
+             ell="Frame: “It has ___ sides.”", tier2="Mark each side with a pencil check.", watch="Counting a side twice. Response: “Start with a tick mark.”", tools=[SH("pentagon")]),
         dict(intro="We find the straight one.", point="B is straight; A curves.", steps=["Look at A: it bends.", "Look at B: it does not bend.", "Circle B."],
              ell="Gesture straight and curved. Frame: “___ is straight.”", tier2="Lay a ruler on each.", watch="Circling A. Response: “Does a ruler fit along it?”",
              stuck="Gate: if straight versus curved is unclear, sort straws and pipe cleaners."),
@@ -198,7 +198,7 @@ NOTES = {
              tell="“A line goes on forever both ways.”", ell="Frame: “I drew line JK.”", tier2="Draw a guide with a highlighter first.",
              watch="No arrows. Response: “How do we show forever?”", tools=[DT]),
         dict(intro="Count the line segments in the house.", point="4 in the square and 2 in the roof: 6.", steps=["1. Count the square: 4.", "2. Count the roof: 2.", "3. 6 line segments."],
-             tell="“Count each segment once.”", ell="Frame: “There are ___ line segments.”", tier2="Tick each segment as you count.",
+             tell="“Count each segment once.”", ell="Frame: “There are ___ line segments.”", tier2="Check off each segment as you count.",
              watch="Counting 7 (the top side twice). Response: “The roof sits on the top side. Count it once.”", tools=[GR]),
         dict(intro="Count the rays.", point="3 rays start at point O.", steps=["1. Find the endpoint O.", "2. Follow each path to its arrow.", "3. 3 rays."],
              tell="“Every ray starts at O.”", ell="Frame: “There are ___ rays.”", tier2="Trace each ray from O with a finger.",
@@ -235,7 +235,7 @@ SUP = {
     "prereq": [
         S(["Hold a hexagon pattern block.", "Put a counter on each corner (vertex).", "Count the counters: 6."], ["Draw the hexagon. Dot and number each vertex."],
           "“A vertex is where 2 sides meet.”", [SH("hexagon")]),
-        S(["Hold a pentagon shape.", "Run a finger along each side; count: 5."], ["Draw the pentagon. Tick each side as you count."],
+        S(["Hold a pentagon shape.", "Run a finger along each side; count: 5."], ["Draw the pentagon. Check off each side as you count."],
           "“Count each side once.”", [SH("pentagon")]),
         S(["Lay a straw and a pipe cleaner bent in a curve.", "Put a ruler along each. It fits the straw only."], ["Trace B with a ruler. Try A: it bends away."],
           "“Straight: a ruler fits all along it.”", [RUL(8)]),
@@ -270,7 +270,7 @@ SUP = {
           "“2 endpoints: 2 letters, GH.”", [CG({(0, 0): "G", (5, 2): "H"}, 7, 3)]),
         S(["Put sticky dots J and K.", "Lay a long straw across both, past each dot."], ["Ruler on J and K. Draw past both. 2 arrows."],
           "“A line goes on forever both ways.”", [CG(P_JK)]),
-        S(["Make the house with 6 straws: 4 for the square, 2 for the roof.", "Count the straws: 6."], ["Tick each segment once as you count."],
+        S(["Make the house with 6 straws: 4 for the square, 2 for the roof.", "Count the straws: 6."], ["Check off each segment once as you count."],
           "“The roof sits on the top side. Count that side once.”", [{"k": "shapes2d", "shapes": ["square", "triangle"], "show": ["sides"]}]),
         S(["Put a sticky dot O. Lay 3 strings from O, each off the desk edge.", "Count the strings: 3 rays."], ["Trace each path from O to its arrow. Number them 1, 2, 3."],
           "“Every ray starts at O and has 1 arrow.”", [{"k": "angle", "deg": 80}]),

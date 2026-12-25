@@ -5,28 +5,28 @@
   {
    "for": "wedo-2",
    "k": 0,
-   "item": "dict(prompt=\"Shade the jug to show 800 mL.\", svg=J(None, n=5, labels=\"all\", write=True), work=\"\", a=\"Shade up to the 800 mL mark (the 4th mark).\")",
-   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 800, &quot;max&quot;: 1000, &quot;step&quot;: 200, &quot;minor&quot;: 2, &quot;unit&quot;: &quot;ml&quot;}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 800, &quot;max&quot;: 1000, &quot;step&quot;: 200, &quot;minor&quot;: 2, &quot;unit&quot;: &quot;ml&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 1000, &quot;groups&quot;: 5, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 200}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 200, &quot;ask&quot;: [4], &quot;answer&quot;: 800}]\"></div><h4>Introduce</h4><p>In this problem we shade a jug.</p><h4>Teaching point</h4><p>Each interval is 200 mL; 800 mL is the 4th mark.</p><h4>How to do it</h4><ol><li>1,000 ÷ 5 = 200.</li><li>Count 200, 400, 600, 800.</li><li>Shade up to that mark.</li></ol><h4>ELL access</h4><p>Students say: “Each *interval* / is 200 mL. | 200, 400, 600, 800. / I shade to / the [4th] mark.”</p><h4>Tier 2-3 access</h4><p>Partly done: marks are labeled 200, 400, 600. Student finds 800 and shades.</p><h4>Watch for</h4><p>Stopping at the 3rd mark. Response: “Each mark is 200. Count 200, 400, 600, 800.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 800, &quot;max&quot;: 1000, &quot;step&quot;: 200, &quot;minor&quot;: 2, &quot;unit&quot;: &quot;ml&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Pour water into a measuring jug.</li><li>Count the marks in 200s: 200, 400, 600, 800.</li><li>Stop at 800 mL.</li></ol><h5>Visual</h5><ol><li>Point to the 200, 400, 600 and 800 mL marks on the jug.</li><li>Shade the jug from the bottom up to 800 mL.</li></ol><h5>Teacher words</h5><p>“Count up the marks to 800.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use the jug to show 800 mL.&quot;, &quot;correct_when&quot;: &quot;Builds it: Shade up to the 800 mL mark (the 4th mark).&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 800, &quot;max&quot;: 1000, &quot;step&quot;: 200, &quot;minor&quot;: 2, &quot;unit&quot;: &quot;ml&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "item": "dict(prompt=\"Shade the pitcher to show 800 mL.\", svg=J(None, n=5, labels=\"all\", write=True), work=\"\", a=\"Shade up to the 800 mL mark (the 4th mark).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 800, &quot;max&quot;: 1000, &quot;step&quot;: 200, &quot;minor&quot;: 2, &quot;unit&quot;: &quot;ml&quot;}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 800, &quot;max&quot;: 1000, &quot;step&quot;: 200, &quot;minor&quot;: 2, &quot;unit&quot;: &quot;ml&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 1000, &quot;groups&quot;: 5, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 200}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 200, &quot;ask&quot;: [4], &quot;answer&quot;: 800}]\"></div><h4>Introduce</h4><p>In this problem we shade a pitcher.</p><h4>Teaching point</h4><p>Each interval is 200 mL; 800 mL is the 4th mark.</p><h4>How to do it</h4><ol><li>1,000 ÷ 5 = 200.</li><li>Count 200, 400, 600, 800.</li><li>Shade up to that mark.</li></ol><h4>ELL access</h4><p>Students say: “Each *interval* / is 200 mL. | 200, 400, 600, 800. / I shade to / the [4th] mark.”</p><h4>Tier 2-3 access</h4><p>Partly done: marks are labeled 200, 400, 600. Student finds 800 and shades.</p><h4>Watch for</h4><p>Stopping at the 3rd mark. Response: “Each mark is 200. Count 200, 400, 600, 800.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 800, &quot;max&quot;: 1000, &quot;step&quot;: 200, &quot;minor&quot;: 2, &quot;unit&quot;: &quot;ml&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Pour water into a measuring pitcher.</li><li>Count the marks in 200s: 200, 400, 600, 800.</li><li>Stop at 800 mL.</li></ol><h5>Visual</h5><ol><li>Point to the 200, 400, 600 and 800 mL marks on the pitcher.</li><li>Shade the pitcher from the bottom up to 800 mL.</li></ol><h5>Teacher words</h5><p>“Count up the marks to 800.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use the pitcher to show 800 mL.&quot;, &quot;correct_when&quot;: &quot;Builds it: Shade up to the 800 mL mark (the 4th mark).&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 800, &quot;max&quot;: 1000, &quot;step&quot;: 200, &quot;minor&quot;: 2, &quot;unit&quot;: &quot;ml&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
    "steps": {
     "goal": "We find: where the water stops for 800 mL.",
     "steps": [
      "1 L = 1,000 mL. There are 5 equal spaces.",
      "1,000 ÷ 5 = 200. Each space is 200 mL.",
      "Count up from the bottom: 200, 400, 600, 800.",
-     "So shade the jug up to the 800 mL mark. It is the 4th mark."
+     "So shade the pitcher up to the 800 mL mark. It is the 4th mark."
     ],
-    "why": "The top of the water shows how much is in the jug.",
+    "why": "The top of the water shows how much is in the pitcher.",
     "say": [
      "Each space is 200 mL.",
      "200, 400, 600, 800.",
      "Shade up to 800 mL."
     ],
-    "answer": "The jug is shaded up to the 800 mL mark, the 4th mark.",
+    "answer": "The pitcher is shaded up to the 800 mL mark, the 4th mark.",
     "pic": {
      "fp": "wsjus9",
      "make": [
       [
-       "Take a jug. Pour in 200 mL of water. It goes up to the first mark.",
+       "Take a pitcher. Pour in 200 mL of water. It goes up to the first mark.",
        {
         "k": "own",
         "marks": [
@@ -92,7 +92,7 @@
      ],
      "see": [
       [
-       "Look at the jug. The top mark is 1 L. That is 1,000 mL.",
+       "Look at the pitcher. The top mark is 1 L. That is 1,000 mL.",
        {
         "k": "own",
         "marks": [
@@ -211,7 +211,7 @@
        }
       ],
       [
-       "So count one more space. Shade the jug from the bottom up to that mark.",
+       "So count one more space. Shade the pitcher from the bottom up to that mark.",
        {
         "k": "own",
         "marks": [
@@ -531,18 +531,18 @@
     }
    },
    "g3": {
-    "say": "Read the marks on the jug and find 800 mL.",
+    "say": "Read the marks on the pitcher and find 800 mL.",
     "ask": "Where do you shade to?",
     "right": "Shade up to the 800 mL mark (the 4th mark).",
     "mistake": "Stopping at the 3rd mark, 600 mL."
    },
-   "materials": "1 measuring jug per group"
+   "materials": "1 measuring pitcher per group"
   },
   {
    "for": "wedo-3",
    "k": 7,
    "item": "dict(prompt=\"Dhiyab says: “900 mL is more than 2 L.” Circle True or False.\", svg=None, work=TF + fr(\"2 L = {B} mL\"), a=\"False; 2,000\")",
-   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1, 2]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1, 2]}, {&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 2, &quot;step&quot;: 1, &quot;label&quot;: &quot;L&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 2000, &quot;step&quot;: 1000, &quot;label&quot;: &quot;mL&quot;}, &quot;pairs&quot;: [[2, &quot;?&quot;]], &quot;answers&quot;: [2000]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 2000, &quot;b&quot;: 900, &quot;towers&quot;: false}]\"></div><h4>Introduce</h4><p>In this problem we check Dhiyab's idea.</p><h4>Teaching point</h4><p>2 L is 2,000 mL, which is much more than 900 mL.</p><h4>How to do it</h4><ol><li>Change 2 L to mL: 2,000.</li><li>Compare 900 and 2,000.</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Students say: “1 L is *1,000 mL*. / 2 L is 2,000 mL. | 2 L = [2,000] mL. / 900 mL is *less*. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 1 L = 1,000 mL, so 2 L = 2,000 mL. Then compare 900 and 2,000.</p><h4>Watch for</h4><p>Circling True. Response: “Which unit is bigger?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1, 2]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Pour two 1 L bottles into a big bowl.</li><li>Pour a 900 mL jug into another bowl.</li><li>Compare the two bowls.</li></ol><h5>Visual</h5><ol><li>Draw 2 bottles of 1 L.</li><li>Write how many mL each bottle holds.</li><li>Draw a jug of 900 mL.</li><li>Compare the bottles with the jug.</li></ol><h5>Teacher words</h5><p>“2 L is 2,000 mL.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False; 2,000&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1, 2]}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1, 2]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1, 2]}, {&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 2, &quot;step&quot;: 1, &quot;label&quot;: &quot;L&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 2000, &quot;step&quot;: 1000, &quot;label&quot;: &quot;mL&quot;}, &quot;pairs&quot;: [[2, &quot;?&quot;]], &quot;answers&quot;: [2000]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 2000, &quot;b&quot;: 900, &quot;towers&quot;: false}]\"></div><h4>Introduce</h4><p>In this problem we check Dhiyab's idea.</p><h4>Teaching point</h4><p>2 L is 2,000 mL, which is much more than 900 mL.</p><h4>How to do it</h4><ol><li>Change 2 L to mL: 2,000.</li><li>Compare 900 and 2,000.</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Students say: “1 L is *1,000 mL*. / 2 L is 2,000 mL. | 2 L = [2,000] mL. / 900 mL is *less*. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 1 L = 1,000 mL, so 2 L = 2,000 mL. Then compare 900 and 2,000.</p><h4>Watch for</h4><p>Circling True. Response: “Which unit is bigger?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1, 2]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Pour two 1 L bottles into a big bowl.</li><li>Pour a 900 mL pitcher into another bowl.</li><li>Compare the two bowls.</li></ol><h5>Visual</h5><ol><li>Draw 2 bottles of 1 L.</li><li>Write how many mL each bottle holds.</li><li>Draw a pitcher of 900 mL.</li><li>Compare the bottles with the pitcher.</li></ol><h5>Teacher words</h5><p>“2 L is 2,000 mL.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False; 2,000&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1, 2]}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
    "steps": {
     "goal": "We decide: is 900 mL more than 2 L?",
     "steps": [
@@ -569,7 +569,7 @@
      "first": true,
      "make": [
       [
-       "Fill 2 bottles of 1 L. Fill a jug to 900 mL.",
+       "Fill 2 bottles of 1 L. Fill a pitcher to 900 mL.",
        {
         "k": "jug",
         "jugs": [
@@ -601,7 +601,7 @@
        }
       ],
       [
-       "Look at the jug. Is 900 mL more or less than 1 bottle?",
+       "Look at the pitcher. Is 900 mL more or less than 1 bottle?",
        {
         "k": "jug",
         "jugs": [
@@ -903,7 +903,7 @@
     "right": "False; 2,000",
     "mistake": "Circles True: thinks 900 is more than 2 and forgets the units."
    },
-   "materials": "2 bottles (1 L) per group, 2 big bowls, 1 jug (900 mL)"
+   "materials": "2 bottles (1 L) per group, 2 big bowls, 1 pitcher (900 mL)"
   }
  ]
 }

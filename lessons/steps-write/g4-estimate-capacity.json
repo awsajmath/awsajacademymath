@@ -143,8 +143,8 @@
   "pic": {
    "fp": "fai5cv",
    "make": [
-    ["Take a small jug. Fill a spoon with water 10 times. Pour each one in.", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "spoon"}],
-    ["Read the jug. 10 spoons of water make 50 mL.", {"k": "jug", "jugs": [{"max": 100, "step": 10, "lev": 50, "unit": "mL", "t": "10 spoons"}]}],
+    ["Take a small pitcher. Fill a spoon with water 10 times. Pour each one in.", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "spoon"}],
+    ["Read the pitcher. 10 spoons of water make 50 mL.", {"k": "jug", "jugs": [{"max": 100, "step": 10, "lev": 50, "unit": "mL", "t": "10 spoons"}]}],
     ["Share 50 mL into 10 equal spoons. How much water is in 1 spoon?", {"k": "bar", "rows": [{"n": [10, 5, "?", "w"], "top": "50 mL"}]}]
    ],
    "see": [
@@ -190,7 +190,7 @@
   "goal": "We decide: True or False for each statement.",
   "steps": [
    "The water inside now is the volume. Capacity is how much it holds when full. False.",
-   "A full jug is full to the top. Its volume is the same as its capacity. True.",
+   "A full pitcher is full to the top. Its volume is the same as its capacity. True.",
    "1 L is 1,000 mL. True.",
    "So circle False, True, True."
   ],
@@ -202,17 +202,17 @@
   ],
   "answer": "False, True, True.",
   "pic": {
-   "fp": "633ekn",
+   "fp": "1e1wk91",
    "make": [
-    ["Take a jug that holds 1,000 mL. Pour in 300 mL. The water inside now is the volume.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 300, "unit": "mL", "t": "now"}]}],
-    ["Fill the jug to the top. How much it holds when it is full is the capacity.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "full"}]}],
-    ["Fill a 1 L bottle. Pour it into the empty jug. Which mark does the water reach?", {"k": "jug", "jugs": [{"max": 1, "step": 1, "lev": 1, "unit": "L", "t": "1 L bottle"}, {"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "jug"}]}]
+    ["Take a pitcher that holds 1,000 mL. Pour in 300 mL. The water inside now is the volume.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 300, "unit": "mL", "t": "now"}]}],
+    ["Fill the pitcher to the top. How much it holds when it is full is the capacity.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "full"}]}],
+    ["Fill a 1 L bottle. Pour it into the empty pitcher. Which mark does the water reach?", {"k": "jug", "jugs": [{"max": 1, "step": 1, "lev": 1, "unit": "L", "t": "1 L bottle"}, {"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "pitcher"}]}]
    ],
    "see": [
-    ["Statement 1. The volume now is 300 mL. The full jug holds 1,000 mL. Which one is the capacity?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 300, "unit": "mL", "t": "now"}, {"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "full"}]}],
-    ["Statement 2. Look at the full jug. Read the volume. Read the capacity. Are they the same?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "full"}]}],
+    ["Statement 1. The volume now is 300 mL. The full pitcher holds 1,000 mL. Which one is the capacity?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 300, "unit": "mL", "t": "now"}, {"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "full"}]}],
+    ["Statement 2. Look at the full pitcher. Read the volume. Read the capacity. Are they the same?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "full"}]}],
     ["Statement 3. Match liters and milliliters. Look under 1 L.", {"k": "dline", "top": ["L", 0, "1/2", 1, 2], "bot": ["mL", 0, "500", "1,000", "2,000"], "at": [0, 0.5, 1, 2]}],
-    ["So circle True or False for each statement.", {"k": "tab", "head": ["Statement", "True or False"], "rows": [["Capacity is the water inside now", "?"], ["Full jug: volume = capacity", "?"], ["1,000 mL = 1 L", "?"]]}]
+    ["So circle True or False for each statement.", {"k": "tab", "head": ["Statement", "True or False"], "rows": [["Capacity is the water inside now", "?"], ["Full pitcher: volume = capacity", "?"], ["1,000 mL = 1 L", "?"]]}]
    ]
   },
   "fill": ["✗", "✓", "✓"]
@@ -251,28 +251,28 @@
   "goal": "We find: why Jaber is wrong.",
   "steps": [
    "200 mL is inside now. That is the volume.",
-   "The jug is half full. The other half holds 200 mL too.",
-   "Capacity is how much the full jug holds.",
+   "The pitcher is half full. The other half holds 200 mL too.",
+   "Capacity is how much the full pitcher holds.",
    "So 200 + 200 = 400. The capacity is about 400 mL, not 200 mL."
   ],
-  "why": "Volume is what is inside now. Capacity is how much the full jug holds.",
+  "why": "Volume is what is inside now. Capacity is how much the full pitcher holds.",
   "say": [
    "200 mL is the volume.",
-   "The jug is half full.",
+   "The pitcher is half full.",
    "The capacity is about 400 mL."
   ],
   "answer": "200 mL is the volume. The capacity is about 400 mL.",
   "pic": {
-   "fp": "b95prr",
+   "fp": "1q9xwyf",
    "make": [
-    ["Take an empty jug. Pour in 200 mL. The jug is half full.", {"k": "jug", "jugs": [{"max": 400, "step": 200, "lev": 200, "unit": "", "t": "half full", "lab": 1000}]}],
+    ["Take an empty pitcher. Pour in 200 mL. The pitcher is half full.", {"k": "jug", "jugs": [{"max": 400, "step": 200, "lev": 200, "unit": "", "t": "half full", "lab": 1000}]}],
     ["Look at the empty top half. It is the same size as the bottom half.", {"k": "jug", "jugs": [{"max": 400, "step": 200, "lev": 200, "unit": "", "t": "top half: empty", "lab": 1000}]}],
-    ["Pour in 200 mL more. Now the jug is full. How much water did you pour in all?", {"k": "jug", "jugs": [{"max": 400, "step": 200, "lev": 400, "unit": "", "t": "full: ? mL", "lab": 1000}]}]
+    ["Pour in 200 mL more. Now the pitcher is full. How much water did you pour in all?", {"k": "jug", "jugs": [{"max": 400, "step": 200, "lev": 400, "unit": "", "t": "full: ? mL", "lab": 1000}]}]
    ],
    "see": [
-    ["Draw the jug as a bar. Cut it into 2 equal halves.", {"k": "bar", "rows": [{"n": [2, 200, "", "w"], "top": "full jug"}]}],
-    ["Half is full. 200 mL is inside now. That is the volume.", {"k": "bar", "rows": [{"parts": [[200, "200 mL", "o"], [200, "", "w"]], "top": "full jug", "under": [[0, 0, "inside now"]]}]}],
-    ["The other half holds the same: 200 mL more.", {"k": "bar", "rows": [{"parts": [[200, "200 mL", "o"], [200, "200 mL", "w"]], "top": "full jug", "under": [[0, 0, "inside now"]]}]}],
+    ["Draw the pitcher as a bar. Cut it into 2 equal halves.", {"k": "bar", "rows": [{"n": [2, 200, "", "w"], "top": "full pitcher"}]}],
+    ["Half is full. 200 mL is inside now. That is the volume.", {"k": "bar", "rows": [{"parts": [[200, "200 mL", "o"], [200, "", "w"]], "top": "full pitcher", "under": [[0, 0, "inside now"]]}]}],
+    ["The other half holds the same: 200 mL more.", {"k": "bar", "rows": [{"parts": [[200, "200 mL", "o"], [200, "200 mL", "w"]], "top": "full pitcher", "under": [[0, 0, "inside now"]]}]}],
     ["So write the volume now. Add the 2 halves to find the capacity.", {"k": "bar", "rows": [{"parts": [[200, "200 mL", "o"], [200, "200 mL", "w"]], "top": "?", "under": [[0, 0, "inside now"]]}]}]
    ]
   },
@@ -342,30 +342,30 @@
   "fill": ["1,000", "1,000", "1"]
  },
  "wedo-0": {
-  "goal": "We find: about how much the full jug holds.",
+  "goal": "We find: about how much the full pitcher holds.",
   "steps": [
-   "A quarter of the jug holds 100 mL.",
-   "4 quarters make the full jug.",
+   "A quarter of the pitcher holds 100 mL.",
+   "4 quarters make the full pitcher.",
    "So 4 × 100 = 400. The capacity is about 400 mL."
   ],
-  "why": "A quarter is 1 of 4 equal parts. 4 quarters make 1 full jug.",
+  "why": "A quarter is 1 of 4 equal parts. 4 quarters make 1 full pitcher.",
   "say": [
    "1 quarter is 100 milliliters.",
-   "4 quarters make a full jug.",
+   "4 quarters make a full pitcher.",
    "Full is 400 milliliters."
   ],
   "answer": "The capacity is about 400 mL.",
   "pic": {
-   "fp": "utelg6",
+   "fp": "ufgdor",
    "make": [
-    ["Pour 100 mL of water into a clear jug. It is a quarter full.", {"k": "own", "marks": [["t", 168, 429.0, "100 mL", "k", 25]], "crop": [-20, 38, 440, 460]}],
-    ["Pour 100 mL more. Now the jug is 2 quarters full.", {"k": "own", "marks": [["fill", 66, 276.0, 204, 102.0, "b"], ["line", 60, 378.0, 276, 378.0, "n"], ["t", 168, 429.0, "100 mL", "k", 25], ["t", 168, 327.0, "100 mL", "k", 25]], "crop": [-20, 38, 440, 460]}],
-    ["Pour 100 mL again and again, until the jug is full. Count the parts.", {"k": "own", "marks": [["fill", 66, 72.0, 204, 306.0, "b"], ["line", 60, 378.0, 276, 378.0, "n"], ["line", 60, 276.0, 276, 276.0, "n"], ["line", 60, 174.0, 276, 174.0, "n"], ["t", 168, 429.0, "100 mL", "k", 25], ["t", 168, 327.0, "100 mL", "k", 25], ["t", 168, 225.0, "100 mL", "k", 25], ["t", 168, 123.0, "100 mL", "k", 25]], "crop": [-20, 38, 440, 460]}]
+    ["Pour 100 mL of water into a clear pitcher. It is a quarter full.", {"k": "own", "marks": [["t", 168, 429.0, "100 mL", "k", 25]], "crop": [-20, 38, 440, 460]}],
+    ["Pour 100 mL more. Now the pitcher is 2 quarters full.", {"k": "own", "marks": [["fill", 66, 276.0, 204, 102.0, "b"], ["line", 60, 378.0, 276, 378.0, "n"], ["t", 168, 429.0, "100 mL", "k", 25], ["t", 168, 327.0, "100 mL", "k", 25]], "crop": [-20, 38, 440, 460]}],
+    ["Pour 100 mL again and again, until the pitcher is full. Count the parts.", {"k": "own", "marks": [["fill", 66, 72.0, 204, 306.0, "b"], ["line", 60, 378.0, 276, 378.0, "n"], ["line", 60, 276.0, 276, 276.0, "n"], ["line", 60, 174.0, 276, 174.0, "n"], ["t", 168, 429.0, "100 mL", "k", 25], ["t", 168, 327.0, "100 mL", "k", 25], ["t", 168, 225.0, "100 mL", "k", 25], ["t", 168, 123.0, "100 mL", "k", 25]], "crop": [-20, 38, 440, 460]}]
    ],
    "see": [
-    ["Look at the jug. A quarter is 1 of 4 equal parts. 1 part has water.", {"k": "own", "marks": [["ring", 46, 368.0, 244, 124.0]], "crop": [-20, 38, 440, 460]}],
+    ["Look at the pitcher. A quarter is 1 of 4 equal parts. 1 part has water.", {"k": "own", "marks": [["ring", 46, 368.0, 244, 124.0]], "crop": [-20, 38, 440, 460]}],
     ["Draw lines. Split it into 4 equal parts. The water fills 1 part.", {"k": "own", "marks": [["line", 60, 378.0, 276, 378.0, "n"], ["line", 60, 276.0, 276, 276.0, "n"], ["line", 60, 174.0, 276, 174.0, "n"], ["t", 168, 429.0, "100 mL", "k", 25]], "crop": [-20, 38, 440, 460]}],
-    ["Draw a bar for the full jug: 4 equal parts. Each part is 100 mL.", [{"k": "own", "marks": [["line", 60, 378.0, 276, 378.0, "n"], ["line", 60, 276.0, 276, 276.0, "n"], ["line", 60, 174.0, 276, 174.0, "n"], ["t", 168, 429.0, "100 mL", "k", 16]], "crop": [-20, 38, 440, 460], "h": 170}, {"k": "bar", "rows": [{"lab": "Full", "top": "? mL", "parts": [[1, "100 mL", "b"], [1, "100 mL", "w", "d"], [1, "100 mL", "w", "d"], [1, "100 mL", "w", "d"]]}]}]],
+    ["Draw a bar for the full pitcher: 4 equal parts. Each part is 100 mL.", [{"k": "own", "marks": [["line", 60, 378.0, 276, 378.0, "n"], ["line", 60, 276.0, 276, 276.0, "n"], ["line", 60, 174.0, 276, 174.0, "n"], ["t", 168, 429.0, "100 mL", "k", 16]], "crop": [-20, 38, 440, 460], "h": 170}, {"k": "bar", "rows": [{"lab": "Full", "top": "? mL", "parts": [[1, "100 mL", "b"], [1, "100 mL", "w", "d"], [1, "100 mL", "w", "d"], [1, "100 mL", "w", "d"]]}]}]],
     ["So count 4 parts of 100 mL. Write the capacity.", [{"k": "own", "marks": [["line", 60, 378.0, 276, 378.0, "n"], ["line", 60, 276.0, 276, 276.0, "n"], ["line", 60, 174.0, 276, 174.0, "n"], ["t", 168, 429.0, "100 mL", "k", 16]], "crop": [-20, 38, 440, 460], "h": 170}, {"k": "eq", "rows": ["4 × 100 = ? mL"], "size": 28}]]
    ]
   },
@@ -463,32 +463,32 @@
   "fill": ["600"]
  },
  "youdo-1": {
-  "goal": "We find: the volume of the water and the capacity of the jug.",
+  "goal": "We find: the volume of the water and the capacity of the pitcher.",
   "steps": [
    "5 marks make 500 mL. Each mark is 100 mL.",
    "The water is 1 mark above 500 mL. This is the volume.",
    "The top mark shows the capacity.",
    "So the volume is 500 + 100 = 600 mL. The capacity is 1,000 mL."
   ],
-  "why": "Volume is the water inside now. Capacity is how much the jug holds when full.",
+  "why": "Volume is the water inside now. Capacity is how much the pitcher holds when full.",
   "say": [
    "The water is at 600 milliliters.",
-   "The full jug holds 1,000 milliliters."
+   "The full pitcher holds 1,000 milliliters."
   ],
   "answer": "The volume is 600 mL. The capacity is 1,000 mL.",
   "pic": {
-   "fp": "1nbsrvu",
+   "fp": "1tp84sd",
    "make": [
-    ["Take a 1,000 mL jug. Pour in water up to 500 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 500}]}],
+    ["Take a 1,000 mL pitcher. Pour in water up to 500 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 500}]}],
     ["Pour in 1 more mark of water. Each mark is 100 mL. Count on from 500.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 600}]}],
-    ["Now fill the jug to the top mark. This is its capacity: how much it holds when full.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 1000}]}]
+    ["Now fill the pitcher to the top mark. This is its capacity: how much it holds when full.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 1000}]}]
    ],
    "see": [
-    ["Look at the jug. Find the numbers on the side.", {"k": "own", "marks": [["ring", -4, 232, 172, 50], ["ring", -46, 26, 214, 50]], "crop": [-56, 0, 510, 474]}],
+    ["Look at the pitcher. Find the numbers on the side.", {"k": "own", "marks": [["ring", -4, 232, 172, 50], ["ring", -46, 26, 214, 50]], "crop": [-56, 0, 510, 474]}],
     ["Find what 1 mark is. From 0 to 500 there are 5 marks. Each mark is 100 mL.", {"k": "own", "marks": [["t", 236, 422.6, "100", "r", 20], ["t", 236, 381.2, "200", "r", 20], ["t", 236, 339.8, "300", "r", 20], ["t", 236, 298.4, "400", "r", 20]], "crop": [-56, 0, 510, 474]}],
     ["Find the top of the water. It is 1 mark above 500. This is the volume.", {"k": "own", "marks": [["ring", 166, 200.60000000000002, 212, 30], ["t", 270, 181.60000000000002, "? mL", "k", 25]], "crop": [-56, 0, 510, 474]}],
-    ["Find the top mark. The full jug holds this much. This is the capacity.", {"k": "own", "marks": [["ring", 166, 35.0, 212, 30]], "crop": [-56, 0, 510, 474]}],
-    ["So write the volume (the water now) and the capacity (the full jug).", [{"k": "own", "marks": [["ring", 166, 200.6, 212, 30], ["ring", 166, 35, 212, 30]], "crop": [-56, 0, 510, 474], "h": 260}, {"k": "eq", "rows": ["Volume: ? mL", "Capacity: ? mL"], "size": 28}]]
+    ["Find the top mark. The full pitcher holds this much. This is the capacity.", {"k": "own", "marks": [["ring", 166, 35.0, 212, 30]], "crop": [-56, 0, 510, 474]}],
+    ["So write the volume (the water now) and the capacity (the full pitcher).", [{"k": "own", "marks": [["ring", 166, 200.6, 212, 30], ["ring", 166, 35, 212, 30]], "crop": [-56, 0, 510, 474], "h": 260}, {"k": "eq", "rows": ["Volume: ? mL", "Capacity: ? mL"], "size": 28}]]
    ]
   },
   "fill": ["600", "1,000"]

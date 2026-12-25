@@ -1,4 +1,4 @@
-"""Shared helpers for year batch yb43 (K W20: count objects, partition into tens and ones, tell the time to the hour and
+"""Shared helpers for year batch yb43 (K W20: count objects, break apart into tens and ones, tell the time to the hour and
 to the half hour; G1 W20: shape patterns with turns, o'clock and half past, make equal groups by sharing, find a third,
 quarter past and quarter to, tell time past the hour). Not a lesson (the leading underscore keeps it from auto-loading).
 Re-exports the yb40 / yb36 note and sheet helpers and adds big, plain pictures: an analog clock (short black hour hand,

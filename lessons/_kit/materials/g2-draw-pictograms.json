@@ -1,6 +1,6 @@
 {
  "slug": "g2-draw-pictograms",
- "title": "Draw pictograms",
+ "title": "Draw picture graphs",
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
@@ -69,7 +69,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Number tracks in 2s, 5s and 10s, counters, paper circles to fold in half, a printed pictogram frame.",
+   "example": "Number tracks in 2s, 5s and 10s, counters, paper circles to fold in half, a printed picture graph frame.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -210,6 +210,6 @@
    "name": "Grid paper"
   }
  ],
- "support_line": "Number tracks in 2s, 5s and 10s, counters, paper circles to fold in half, a printed pictogram frame.",
+ "support_line": "Number tracks in 2s, 5s and 10s, counters, paper circles to fold in half, a printed picture graph frame.",
  "problems_scanned": 36
 }

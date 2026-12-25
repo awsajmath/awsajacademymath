@@ -1,6 +1,6 @@
-"""Grade 5 · Area of a right-angled triangle.
+"""Grade 5 · Area of a right triangle.
 Sources: WRM Y6 Spring Block 5 (Area, perimeter and volume) Step 4 teaching slides, worksheet, TA pre-teach and its
-Guide D teaching guide (Curriculum Hub). A right-angled triangle is half of a rectangle (cut along the diagonal), so
+Guide D teaching guide (Curriculum Hub). A right triangle is half of a rectangle (cut along the diagonal), so
 its area is base × height ÷ 2; the base and the height are the 2 sides that meet at the right angle, and the longest
 side is not used. Written as “÷ 2” (no slash fractions). CCSS 3.MD.C.7 (area of rectangles by multiplying). Test
 formats: 3-option multiple choice, "circle all", true or false. Pictures are our own: right triangles on squared
@@ -39,8 +39,8 @@ L = dict(
     id="G5_Area_of_a_right_angled_triangle", warm_h=30, check_h=46,
     tools=["grid", "array", "multchart"],
     grade="Grade 5",
-    title="Area of a right-angled triangle",
-    ican="I can find the area of a right-angled triangle: base × height ÷ 2.",
+    title="Area of a right triangle",
+    ican="I can find the area of a right triangle: base × height ÷ 2.",
     ccss="3.MD.C.7",
     wrm="WRM Year 6 · Spring Block 5 · Step 4",
     prereq=[
@@ -49,10 +49,10 @@ L = dict(
         dict(q='<p class="big">30 ÷ 2 =</p>', calc=True, a="15", slide="30 ÷ 2 = ___"),
     ],
     intro=dict(
-        vocab=[("right-angled triangle", "a triangle with a square corner"), ("base", "the side at the bottom"),
+        vocab=[("right triangle", "a triangle with a square corner"), ("base", "the side at the bottom"),
                ("height", "the side that goes straight up from the base")],
         svg=ongrid(8, 5, 1, 0, 6, 4),
-        rule="A right-angled triangle is half of a rectangle. Area = base × height ÷ 2.",
+        rule="A right triangle is half of a rectangle. Area = base × height ÷ 2.",
         stem="The rectangle is ___ square cm. The triangle is half, so it is ___ square cm.",
     ),
     ido=[
@@ -70,7 +70,7 @@ L = dict(
              notes="6 × 3 = 18. Half: 9."),
         dict(prompt="Find the area of the triangle.", svg=rtri(12, 5, "12 mm", "5 mm", "13 mm", unit=24, fill="g"), work=CALC + SQ("mm"), a="12 × 5 ÷ 2 = 30 square mm",
              notes="12 and 5 meet at the right angle. 60 ÷ 2 = 30. Not 13."),
-        dict(wide=True, prompt="A right-angled triangle has sides of 6 cm, 8 cm and 10 cm. The right angle is between 6 cm and 8 cm. Which calculation finds the area? Circle one.",
+        dict(wide=True, prompt="A right triangle has sides of 6 cm, 8 cm and 10 cm. The right angle is between 6 cm and 8 cm. Which calculation finds the area? Circle one.",
              work=mc(["6 × 8 ÷ 2", "6 × 10 ÷ 2", "6 + 8 + 10"]), a="a) 6 × 8 ÷ 2 = 24 square cm", notes="Use the 2 sides at the right angle. c) is the perimeter."),
         dict(wide=True, prompt="Circle True or False.", work=tf_rows("10 cm by 4 cm triangle: 40 square cm.", "10 cm by 4 cm triangle: 20 square cm."),
              a="False; True", notes="40 is the rectangle. The triangle is half: 20."),
@@ -83,30 +83,30 @@ L = dict(
         dict(stars=2, prompt="Find the area of the triangle.", svg=rtri(7, 4, "7 m", "4 m", unit=30, fill="v"), work=CALC + SQ("m"), a="7 × 4 ÷ 2 = 14 square m"),
         dict(stars=2, wide=True, prompt="The 2 sides at the right angle are given. Which triangles have an area of 12 square cm? Circle all that apply.",
              work=mc(["6 cm and 4 cm", "8 cm and 3 cm", "12 cm and 2 cm", "4 cm and 3 cm"]), a="a), b) and c)"),
-        dict(stars=3, wide=True, work=True, prompt="3 right-angled triangles have a height of 6 cm. Their bases are 1 cm, 2 cm and 3 cm. Find each area. Explain the pattern.",
+        dict(stars=3, wide=True, work=True, prompt="3 right triangles have a height of 6 cm. Their bases are 1 cm, 2 cm and 3 cm. Find each area. Explain the pattern.",
              a="3, 6 and 9 square cm. When the base goes up by 1 cm, the area goes up by 3 square cm."),
-        dict(stars=3, wide=True, work=True, prompt="A right-angled triangle has an area of 20 square cm. The base is 8 cm. Find the height.",
+        dict(stars=3, wide=True, work=True, prompt="A right triangle has an area of 20 square cm. The base is 8 cm. Find the height.",
              a="The rectangle is 40 square cm. 8 × ___ = 40, so the height is 5 cm."),
     ],
     exit=[
         dict(wide=True, prompt="Find the area of the triangle.", svg=rtri(10, 6, "10 cm", "6 cm", unit=22, fill="o"), work=CALC + SQ(), a="10 × 6 ÷ 2 = 30 square cm"),
-        dict(wide=True, prompt="A right-angled triangle has a base of 5 cm and a height of 4 cm. Find the area.", work=SQ(), a="5 × 4 ÷ 2 = 10 square cm"),
+        dict(wide=True, prompt="A right triangle has a base of 5 cm and a height of 4 cm. Find the area.", work=SQ(), a="5 × 4 ÷ 2 = 10 square cm"),
     ],
 )
-L["student_intro"] = "In this lesson we will find the area of a right-angled triangle. It is half of a rectangle."
+L["student_intro"] = "In this lesson we will find the area of a right triangle. It is half of a rectangle."
 finish_warm(L, WARM4, "Multiplication chart for box 1; a number line from 6,400 to 6,500 for box 2; place value counters for box 3; 18 counters in 2 groups for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 5 · Step 4 · Area of a right-angled triangle"
+L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 5 · Step 4 · Area of a right triangle"
 L["guide_url"] = "https://drive.google.com/file/d/1bAe1GVJpsYjIJmjSm64pj_xDYiRjTqXD/view"
 L["guide"] = guide(
-    one="A right-angled triangle is half of a rectangle, so its area is base × height ÷ 2: “The rectangle is 24 square cm. The triangle is half, so it is 12 square cm.”",
+    one="A right triangle is half of a rectangle, so its area is base × height ÷ 2: “The rectangle is 24 square cm. The triangle is half, so it is 12 square cm.”",
     dnm="use the 2 sides that meet at the right angle; never the slanted (longest) side. Always divide by 2.",
     model="The triangle drawn inside its rectangle on squared paper; then the labeled triangle with the right-angle mark.",
     avoid="Triangles without a right angle (next step). The slanted side as a height.",
     strands=["multiplication (fluency)", "place value (last week)", "addition (last month)", "fractions (last term)"],
     checks=["6 by 4 rectangle: 24.", "Half of 24 is 12.", "30 ÷ 2 = 15."],
     gate="if students cannot see the triangle as half, stop: cut a paper rectangle on the diagonal and lay the 2 triangles on top of each other.",
-    vocab=[("right-angled triangle", "a triangle with a square corner"), ("base", "the side at the bottom"), ("height", "the side that goes straight up from the base")],
+    vocab=[("right triangle", "a triangle with a square corner"), ("base", "the side at the bottom"), ("height", "the side that goes straight up from the base")],
     words=["“Find the square corner.”", "“Which 2 sides meet at the right angle?”", "“What is the rectangle? Now halve it.”", "“Do we use the slanted side?”"],
     routine="Find the right angle → base × height (the rectangle) → ÷ 2 → write square units.",
     route=["The triangle is half of its rectangle (cut paper).", "On a grid: 24 → 12.", "Labeled: 8 × 6 ÷ 2 = 24; ignore 10.", "Huda: the 5 cm side is not used.",
@@ -122,8 +122,8 @@ L["guide"] = guide(
     stems="“The rectangle is ___ square cm.” “The triangle is half, so it is ___ square cm.” “___ × ___ ÷ 2 = ___.”",
     support="Paper rectangles to cut, 1 cm squared paper, multiplication chart.",
 )
-L["learn_guide"] = gd(intro="In this part we learn 3 words: right-angled triangle, base, height.",
-                      point="2 copies of a right-angled triangle make a rectangle, so the triangle's area is half the rectangle: base × height ÷ 2.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: right triangle, base, height.",
+                      point="2 copies of a right triangle make a rectangle, so the triangle's area is half the rectangle: base × height ÷ 2.",
                       ell="Trace the square corner: “right angle”. Trace the bottom: “base”. Trace up: “height”. Students echo.",
                       student="“The rectangle is 24 square cm. The triangle is half, so it is 12 square cm.” Choral, partner, alone.",
                       tier2="Cut a paper rectangle on its diagonal; put the 2 triangles on top of each other.",
@@ -175,7 +175,7 @@ attach(L, {
         N("In this problem we look for a pattern.", "The height stays 6, so each extra 1 cm of base adds 6 ÷ 2 = 3 square cm: 3, 6, 9.",
           ["1 × 6 ÷ 2 = 3.", "2 × 6 ÷ 2 = 6.", "3 × 6 ÷ 2 = 9.", "Goes up by 3."], "Frame: “The area goes up by ___.”", "Draw the 3 triangles on squared paper.",
           "Saying it doubles each time. Response: “Look at 3, 6, 9.”", tell="“Write each area, then compare.”", reveals="Area grows with the base. Skip if overloaded.", tools=[GR(8, 7)]),
-        N("In this problem we work backwards.", "The triangle is half, so the rectangle is 40; 8 × 5 = 40, height 5 cm.", ["Rectangle: 20 × 2 = 40.", "8 × ___ = 40.", "5 cm."],
+        N("In this problem we work backward.", "The triangle is half, so the rectangle is 40; 8 × 5 = 40, height 5 cm.", ["Rectangle: 20 × 2 = 40.", "8 × ___ = 40.", "5 cm."],
           "Frame: “The rectangle is ___ square cm.”", "Array of 40 in rows of 8.", "Writing 2.5 (20 ÷ 8). Response: “Double it first.”", tell="“Find the rectangle first.”",
           reveals="Reverses the rule. Skip if overloaded.", tools=[AR(5, 8)]),
     ],
@@ -250,7 +250,7 @@ _add_support(L, {
 })
 
 L["warm4_guides"] = [
-    _gd(intro="In this box we multiply 11 × 6.", steps=["Partition 11: 10 and 1.", "10 × 6 = 60 and 1 × 6 = 6.", "60 + 6 = 66."],
+    _gd(intro="In this box we multiply 11 × 6.", steps=["Break apart 11: 10 and 1.", "10 × 6 = 60 and 1 × 6 = 6.", "60 + 6 = 66."],
         point="11 groups of 6 is 10 groups of 6 and 1 more group.", ell="Frame: “11 times 6 is ___.”", tier2="Multiplication chart: column 6, down to row 11.",
         watch="Writing 61 or 67. Response: “10 sixes and 1 more six.”", tools=[{"k": "multchart", "col": 6, "hit": [11, 6]}, {"k": "array", "rows": 11, "cols": 6}],
         support=_S(["Make 11 rows of 6 counters.", "Count 10 rows: 60. Add 1 row: 66."], ["Draw an 11 by 6 array split into 10 rows and 1 row."], "“11 × 6 = 10 × 6 + 1 × 6.”",

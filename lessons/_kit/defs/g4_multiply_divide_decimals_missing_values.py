@@ -1,7 +1,7 @@
 """G4 · Multiply and divide decimals - missing values.
 Sources: WRM Y5 Summer Block 3 (Decimals) Step 12 teaching slides and its Guide D teaching guide (Curriculum Hub).
 Pictures are redrawn: place value charts with the start number on top and the end number below, arrows from each digit
-(left = multiply, right = divide), and function machines (number → operation → result) run backwards with the inverse.
+(left = multiply, right = divide), and function machines (number → operation → result) run backward with the inverse.
 Built by year batch yb22 in the new design (warm4, intros, tools, calc cells, test formats)."""
 from lessons import BOX, choices, yes_no, lines, _gd
 from defs._g4_problems import S as _S
@@ -103,7 +103,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1yQBY_lI-fjtRBXoSobMHmV_I9JYBb
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A missing value in × or ÷ by 10, 100 or 1,000 is found by reading the move (how many places, which way) and by using the inverse: “The digits moved ___ places to the ___, so the number was ___ by ___.”</p>
 <div class="dnm"><b>Do not miss:</b> left = multiply, right = divide; 1, 2, 3 places = 10, 100, 1,000. To find a missing start number, do the inverse, never the same operation again.</div>
-<h4>Key model</h4><p>Place value chart with arrows (start on top, end below) and a function machine run backwards.</p>
+<h4>Key model</h4><p>Place value chart with arrows (start on top, end below) and a function machine run backward.</p>
 <h4>Avoid</h4><p>“Add a zero” and “move the decimal point”. Guessing the power without counting places.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts (fluency), × 10 with decimals (last week), column addition (last month), angles (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>× 100: 2 places.</li><li>÷ 10: right.</li><li>÷ 100 undoes × 100.</li></ul>
@@ -151,7 +151,7 @@ for p, g in zip(L["ido"], [
         watch="Writing 10. Response: “Count the columns: ones, tens, hundreds. 2 jumps.”"),
     _gd(point="Missing start: use the inverse. ÷ 10 is undone by × 10: 43.2.", say="“Rashid divided. To go back, we multiply.”", student="“To find the start, I use the inverse.”",
         steps="1. The start is missing. 2. Rashid did ÷ 10. 3. Inverse: × 10. 4. 4.32 × 10 = 43.2. 5. Check: 43.2 ÷ 10 = 4.32.",
-        ell="Gesture: arrow forward, then arrow back. Frame: “The inverse of ÷ 10 is ___.”", tier2="Run a function machine card backwards.",
+        ell="Gesture: arrow forward, then arrow back. Frame: “The inverse of ÷ 10 is ___.”", tier2="Run a function machine card backward.",
         watch="Dividing again (0.432). Response: “Check: 0.432 ÷ 10 is not 4.32. Use the inverse.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -161,7 +161,7 @@ for p, g in zip(L["wedo"], [
         ell="Choral: “1 place 10, 2 places 100, 3 places 1,000.”", tier2="Put both numbers on one chart for each line.",
         watch="Writing 100 for 4.3 × □ = 4,300. Response: “Count again: ones, tens, hundreds, thousands. 3 places.”"),
     _gd(point="Missing start with ÷: multiply by 100 to go back: 59.4.", say="“The start is missing. What is the inverse of ÷ 100?”",
-        ell="Frame: “The inverse of ÷ 100 is × 100.”", tier2="Function machine card: run it backwards.",
+        ell="Frame: “The inverse of ÷ 100 is × 100.”", tier2="Function machine card: run it backward.",
         watch="Writing 0.00594. Response: “You divided again. Check: does 0.00594 ÷ 100 give 0.594?”"),
     _gd(point="Agree with Tariq: the inverse of ÷ 100 is × 100.", say="“Is Tariq using the inverse?”", ell="Frame: “Tariq is right because ___.”",
         tier2="Check with the chart: 59.4 ÷ 100 = 0.594.", watch="Saying Tariq is wrong because the sign is ÷. Response: “The start is missing. We go back.”"),
@@ -186,11 +186,11 @@ for p, g in zip(L["youdo"], [
         tell="“9 ones ÷ 100 moves 2 places right. Where does the 9 land?”", ell="Teach True = right, False = not right.", tier2="One chart; check one line at a time.",
         watch="Calling 9 ÷ 100 = 0.9 true. Response: “0.9 is ÷ 10. 2 places right is 0.09.”"),
     _gd(point="★★★ Mo divided again; the inverse of ÷ 10 is × 10: 8.", steps="1. Mo's end number is 0.8. 2. Inverse of ÷ 10: × 10. 3. 0.8 × 10 = 8. 4. Check: 8 ÷ 10 = 0.8.",
-        tell="“Check Mo's number: 0.08 ÷ 10 is it 0.8?”", ell="Frame: “Mo is not right because ___.”", tier2="Function machine card run backwards.",
+        tell="“Check Mo's number: 0.08 ÷ 10 is it 0.8?”", ell="Frame: “Mo is not right because ___.”", tier2="Function machine card run backward.",
         watch="Agreeing with Mo. Response: “Put 0.08 in the machine. Do you get 0.8?”", reveals="Uses the inverse, not the same operation."),
     _gd(point="★★★ 2-step machine: undo the last step first. 37.2 × 100 = 3,720, then ÷ 1,000 = 3.72.",
-        steps="1. Start at the end: 37.2. 2. Undo ÷ 100: × 100 = 3,720. 3. Undo × 1,000: ÷ 1,000 = 3.72. 4. Check forwards.",
-        tell="“Work backwards. Undo the last step first.”", ell="Frame: “First I undo ___. Then I undo ___.”", tier2="Draw the machine on the grid; write each step.",
+        steps="1. Start at the end: 37.2. 2. Undo ÷ 100: × 100 = 3,720. 3. Undo × 1,000: ÷ 1,000 = 3.72. 4. Check forward.",
+        tell="“Work backward. Undo the last step first.”", ell="Frame: “First I undo ___. Then I undo ___.”", tier2="Draw the machine on the grid; write each step.",
         watch="Undoing in the wrong order or with the same operations. Response: “Walk back along the arrows.”", reveals="Reverses a chain in order. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -207,7 +207,7 @@ add_intros(L,
           "In this problem we find a start number.", "In this problem we check Tariq's idea."],
     youdo=["In this problem we read the chart and complete.", "In this problem we find what 5.6 was multiplied by.",
            "In this problem we find what 72 was divided by.", "In this problem we choose the start number.", "In this problem we find 2 start numbers.",
-           "In this problem we check if each equation is true.", "In this problem we check Mo's start number and explain.", "In this problem we work backwards through 2 steps."],
+           "In this problem we check if each equation is true.", "In this problem we check Mo's start number and explain.", "In this problem we work backward through 2 steps."],
     exit=["In this problem we find the missing number.", "In this problem we find the start number."])
 add_tools(L, "prereq", [[PV("3.2", C[1:5])], [PV("45", C[2:5])], [PV("3", C[1:4])]])
 add_tools(L, "ido", [[PV("345", C[1:6])], [PV("6.2", C[1:5])], [PV("4.32", C[2:6])]])
@@ -282,7 +282,7 @@ add_support(L, {
               SP(["Do each line on a chart with counters.", "Compare the result with the given answer.", "9 ÷ 100: the 9 lands in the hundredths: 0.09."], ["Write each number on a chart and draw the arrows.", "Same as given: True. Different: False."],
                  "“Count the places for each one.”", [PV("3.4", C[1:5]), PV("9", C[3:6]), PV("0.5", C[:5])]),
               SP(["Put 37.2 on a chart.", "Undo ÷ 100 first: slide 2 places left: 3,720.", "Undo × 1,000: slide 3 places right: 3.72."], ["Draw the machine: ? → × 1,000 → ÷ 100 → 37.2.", "Walk back: × 100, then ÷ 1,000."],
-                 "“Work backwards: undo the last step first.”", [PV("37.2", C[:6]), PV("3.72", C[:6])])],
+                 "“Work backward: undo the last step first.”", [PV("37.2", C[:6]), PV("3.72", C[:6])])],
     "exit": [OPC("7.7", "770", "the 7 slides from the ones to the hundreds", "2 places left, × 100", C[1:5]),
              INV("0.95", "÷ 10", "× 10", "9.5", C[2:6])],
 })

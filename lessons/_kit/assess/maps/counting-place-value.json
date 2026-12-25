@@ -378,7 +378,7 @@
   },
   {
    "id": "partition",
-   "name": "Partition numbers",
+   "name": "Break apart numbers",
    "ladder": [
     {
      "grade": "PK",
@@ -2507,7 +2507,7 @@
    ],
    "tag": "support",
    "confidence": "high",
-   "note": "Review of G1 flexible partitioning."
+   "note": "Review of G1 breaking apart in different ways."
   },
   {
    "slug": "g2-number-line-to-100",
@@ -2547,7 +2547,7 @@
    ],
    "tag": "key",
    "confidence": "high",
-   "note": "10 tens make 1 hundred. Old map chained it to partitioning."
+   "note": "10 tens make 1 hundred. Old map chained it to breaking apart."
   },
   {
    "slug": "g2-represent-numbers-to-1000",
@@ -2658,7 +2658,7 @@
    ],
    "tag": "key",
    "confidence": "high",
-   "note": "Old map chained it to g1 partitioning. The G1 rung is 10 more, 10 less."
+   "note": "Old map chained it to g1 breaking apart. The G1 rung is 10 more, 10 less."
   },
   {
    "slug": "g2-number-line-to-1000",
@@ -3300,7 +3300,7 @@
    ],
    "tag": "key",
    "confidence": "high",
-   "note": "Old map chained it to partitioning."
+   "note": "Old map chained it to breaking apart."
   },
   {
    "slug": "g4-partition-numbers-to-1000000",
@@ -3835,7 +3835,7 @@
    "slug": "g1-partition-numbers-to-100",
    "old": "chain k-tens-to-100",
    "new": "ladder k-partition-into-tens-and-ones",
-   "why": "The K partition lesson exists and was not used."
+   "why": "The K break apart lesson exists and was not used."
   },
   {
    "slug": "g1-write-numbers-to-100-in-words",

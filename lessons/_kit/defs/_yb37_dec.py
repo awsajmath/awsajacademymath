@@ -56,11 +56,11 @@ def hsq(n, cell=26, n2=0):
 
 
 def dline(lo=0, hi=1, w=640, fs=24, labels="all", letters=None, boxes=(), arrows=None, hund=False, start_tick=0, top=66):
-    """a decimal number line from lo to hi with a tick at every tenth.
-    labels: "all" (every tenth labeled 0.1, 0.2 ...), "ends", or a set of tick indexes to label.
+    """a decimal number line from lo to hi with a tick mark at every tenth.
+    labels: "all" (every tenth labeled 0.1, 0.2 ...), "ends", or a set of check indexes to label.
     letters: {value: "A"} lettered points (dot on the line, letter above) at any hundredth.
-    boxes: tick indexes with a write-in box under the line. arrows: {value: "A"} arrows with a letter, no dot (to read).
-    hund: small ticks at every hundredth."""
+    boxes: check indexes with a write-in box under the line. arrows: {value: "A"} arrows with a letter, no dot (to read).
+    hund: small tick marks at every hundredth."""
     n = round((hi - lo) * 10)
     x0, x1 = 34, w - 34
     step = (x1 - x0) / n

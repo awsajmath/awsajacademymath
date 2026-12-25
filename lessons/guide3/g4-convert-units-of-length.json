@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the missing number in 1 km = ___ m?",
    "look_for": {
     "right": "5: 70 · 6: 600 · 7: 1,000",

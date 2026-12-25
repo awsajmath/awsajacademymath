@@ -91,8 +91,8 @@ L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 2 · Step 7 · Calculate 
 L["guide_url"] = "https://drive.google.com/file/d/1Sr9UsmRT874it1LxwVyDqYK5ouoV0M8y/view"
 L["guide"] = guide(
     one="The perimeter is the total distance all the way around a shape, so we find any missing sides first and then add every side once: “Perimeter is the distance around. I add all the sides.”",
-    dnm="every side counts, even when it has no number: find it first (opposite sides, part and whole). Tick each side as you add it, go around in order, and write the unit.",
-    model="A labeled shape: trace the outline with a finger, write each length on its side, tick it as you add.",
+    dnm="every side counts, even when it has no number: find it first (opposite sides, part and whole). Check off each side as you add it, go around in order, and write the unit.",
+    model="A labeled shape: trace the outline with a finger, write each length on its side, check it off as you add.",
     avoid="Teaching (length + width) × 2 as a rule before students can add all the sides; mixing perimeter with area (squares inside).",
     strands=["multiply (fluency)", "time to the minute (last month)", "add 3-digit numbers (last term)", "place value (last week)"],
     checks=["8 + 5 + 8 + 5 = 26.", "Perimeter is the distance around.", "Finds a missing side (10 − 7)."],
@@ -103,10 +103,10 @@ L["guide"] = guide(
            "“Don't forget the unit: is it cm or m?”"],
     routine="Read it, trace it, label every side, add the sides in order, say the total with the unit.",
     route=["Trace the outline with a finger: that path is the perimeter.", "Label every side you know.", "Find the missing sides (opposite sides, part and whole).",
-           "Add all the sides in order around the shape.", "Tick each side as you add it; write the unit.", "Then rectangles: length + width, then double."],
+           "Add all the sides in order around the shape.", "Check off each side as you add it; write the unit.", "Then rectangles: length + width, then double."],
     ido_watch=["<b>Adds only the labeled numbers:</b> “Which sides have no number? Find them first.”",
                "<b>Counts the squares inside:</b> “Perimeter is the outline. Area is the inside.”"],
-    talk="Partner A traces the shape and says each side, partner B ticks it and keeps the running total.",
+    talk="Partner A traces the shape and says each side, partner B checks it and keeps the running total.",
     wedo_watch=["<b>Adds 15 + 12 and stops:</b> “That is 2 sides. A rectangle has 4.”",
                 "<b>Forgets the unit (30):</b> “30 what? Meters.”"],
     stuck="Give the missing side, or smaller numbers. Add in pairs on grid paper. Use the column method for big totals.",
@@ -115,7 +115,7 @@ L["guide"] = guide(
     exits=["38 cm: finds the missing side (4 cm), then adds all 6 sides.", "24 cm: adds 4 sides of a rectangle with no picture."],
     show="Show Asma's 19 cm shape. “Is 19 cm right? Which sides did Asma forget?” (The step and the left side: 28 cm.)",
     stems="“Perimeter is the distance all the way around.” “The missing side is ___ because ___.” “I add all the sides: ___ = ___ cm.”",
-    support="Grid paper, a ruler, string to go around a shape, a colored pencil to tick sides, a column method card.",
+    support="Grid paper, a ruler, string to go around a shape, a colored pencil to check off sides, a column method card.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: perimeter, side, rectilinear shape.",
                       point="The perimeter is a length (cm, m), the path all the way around, so we add the lengths of all the sides, once each.",
@@ -137,10 +137,10 @@ _NOTES = {
         N("In this problem we find the perimeter of a rectangle.", "Opposite sides are equal, so the sides are 8, 5, 8 and 5; all 4 added is 26 cm.", ["Label all 4 sides.", "Add 8 + 5 + 8 + 5.", "Write 26 cm."],
           "Frame: “I add all the sides: 8 + 5 + 8 + 5 = 26 cm.”", "Trace the rectangle and say each side.", "Adding 8 + 5 = 13 only. Response: “A rectangle has 4 sides.”",
           say="“Trace the perimeter: start here and go all the way around.”", tools=[GR]),
-        N("In this problem 1 side is missing.", "Find it first: 10 − 7 = 3 cm. Then add all 6 sides: 38 cm.", ["1. Missing side: 10 − 7 = 3.", "2. Add all 6 sides in order.", "Tick each side: 38 cm."],
-          "Frame: “The missing side is 3 cm. The perimeter is 38 cm.”", "Tick each side with a colored pencil.", "Leaving out the missing side (35). Response: “Count the sides: 6.”", tools=[PW(10, [7, "?"]), GR]),
+        N("In this problem 1 side is missing.", "Find it first: 10 − 7 = 3 cm. Then add all 6 sides: 38 cm.", ["1. Missing side: 10 − 7 = 3.", "2. Add all 6 sides in order.", "Check off each side: 38 cm."],
+          "Frame: “The missing side is 3 cm. The perimeter is 38 cm.”", "Check off each side with a colored pencil.", "Leaving out the missing side (35). Response: “Count the sides: 6.”", tools=[PW(10, [7, "?"]), GR]),
         N("In this problem Asma forgot sides.", "Asma added only the labeled sides; the step (3) and the left side (6) still count: 28 cm.", ["Count the sides: 6.", "Find the 2 missing sides.", "Add all 6: 28 cm."],
-          "Frame: “Asma forgot 2 sides. The perimeter is 28 cm.”", "Tick the labeled sides, then find the others.", "Agreeing with Asma. Response: “Did Asma go all the way around?”",
+          "Frame: “Asma forgot 2 sides. The perimeter is 28 cm.”", "Check off the labeled sides, then find the others.", "Agreeing with Asma. Response: “Did Asma go all the way around?”",
           student="“Every side counts.”", tools=[GR]),
     ],
     "wedo": [
@@ -157,9 +157,9 @@ _NOTES = {
         N("In this problem we find a rectangle's perimeter.", "6 + 4 + 6 + 4 = 20 cm.", ["Label all 4 sides.", "Add them.", "Write 20 cm."],
           "Frame: “I add all the sides: 20 cm.”", "Trace and say each side.", "Writing 10. Response: “4 sides.”", tell="“A rectangle has 4 sides.”", tools=[GR]),
         N("In this problem all sides are equal.", "4 sides of 5 cm: 5 + 5 + 5 + 5 = 20 cm.", ["4 sides, each 5.", "Add or 4 × 5.", "Write 20 cm."],
-          "Frame: “4 × 5 = 20 cm.”", "Tick each side.", "Writing 5. Response: “How many sides?”", tell="“All 4 sides are 5 cm.”", tools=[GR]),
+          "Frame: “4 × 5 = 20 cm.”", "Check off each side.", "Writing 5. Response: “How many sides?”", tell="“All 4 sides are 5 cm.”", tools=[GR]),
         N("In this problem all sides are labeled.", "Add all 6 sides in order: 4 + 3 + 5 + 4 + 9 + 7 = 32 cm.", ["Start at the top left.", "Add each side in order.", "Write 32 cm."],
-          "Frame: “The perimeter is 32 cm.”", "Tick each side.", "Missing a side (28). Response: “Tick as you add.”", tell="“Tick each side as you add it.”", tools=[GR]),
+          "Frame: “The perimeter is 32 cm.”", "Check off each side.", "Missing a side (28). Response: “Check off as you add.”", tell="“Check off each side as you add it.”", tools=[GR]),
         N("In this problem 1 side is missing.", "Right side = 8 − 5 = 3 cm; then all 6 sides: 40 cm.", ["1. Missing side: 8 − 5 = 3.", "2. Add all 6 sides.", "Write 40 cm."],
           "Frame: “The missing side is 3 cm. The perimeter is 40 cm.”", "Write the 3 on the shape first.", "37 (left out a side). Response: “Find every side first.”", tell="“Find the missing side first.”", tools=[PW(8, [5, "?"]), GR]),
         N("In this problem 2 sides are missing.", "Step = 11 − 5 = 6; right = 10 − 4 = 6; all 6 sides: 42 cm.", ["1. Step: 11 − 5 = 6.", "2. Right side: 10 − 4 = 6.", "3. Add all 6 sides: 42 cm."],
@@ -167,7 +167,7 @@ _NOTES = {
         N("In this problem there is no picture.", "Draw a rectangle 10 by 4; 10 + 4 + 10 + 4 = 28 feet.", ["Draw and label it.", "Add all 4 sides.", "Write 28 feet."],
           "Frame: “The perimeter is 28 feet.”", "Sketch on grid paper.", "Writing 40 (10 × 4, area). Response: “Around, not inside.”", tell="“Draw it first. Write feet.”", tools=[GR]),
         N("In this problem the shape has 8 sides.", "The unlabeled inner side matches the other inner side (4); all 8 sides: 40 cm.", ["Find the missing inner side: 4.", "Add all 8 sides in order.", "Write 40 cm."],
-          "Frame: “The perimeter is 40 cm.”", "Tick each side with a pencil.", "Missing the inner sides (29). Response: “Trace inside the U too.”",
+          "Frame: “The perimeter is 40 cm.”", "Check off each side with a pencil.", "Missing the inner sides (29). Response: “Trace inside the U too.”",
           tell="“Trace into the U and out again.”", reveals="Adds many sides. Skip if overloaded.", tools=[GR]),
         N("In this problem the sides are equal.", "8 equal sides of 4 inches: 8 × 4 = 32 inches.", ["8 sides.", "Each is 4 inches.", "8 × 4 = 32."],
           "Frame: “8 × 4 = 32 inches.”", "Count in 4s 8 times.", "Writing 12 (8 + 4). Response: “8 sides, each 4.”",
@@ -197,10 +197,10 @@ for _sec, _ls in _SIDES.items():
         _n["tools"] = [SB(_sd, _u)] + [t for t in _n.get("tools", []) if t is not GR][:1] + [GR]
 _ST = lambda sides, u="cm": [SB(sides, u)]
 _RECT = lambda w, h, u="cm": S(["Lay 4 strips of paper as a rectangle: " + f"{w}, {h}, {w}, {h} {u}.", "Walk a finger around and say each side.", "Add the 4 strips: " + f"{2 * (w + h)} {u}."],
-                               ["Draw the rectangle on grid paper.", "Write a number on every side.", "Tick each side as you add."],
+                               ["Draw the rectangle on grid paper.", "Write a number on every side.", "Check off each side as you add."],
                                "“Opposite sides are equal. We add all 4 sides.”", f"Add in pairs: {w} + {h} = {w + h}, then double.", _ST([w, h, w, h], u))
 _LSH = lambda sides, miss, say: S(["Make the shape with straws or strips, one strip for each side.", "Find the missing side: " + miss + ".", f"Lay all {len(sides)} strips end to end in a line. Measure: {sum(sides)} cm."],
-                                  ["Trace the outline with a colored pencil.", "Write the missing length on its side.", "Tick each side as you add: " + " + ".join(map(str, sides)) + "."],
+                                  ["Trace the outline with a colored pencil.", "Write the missing length on its side.", "Check off each side as you add: " + " + ".join(map(str, sides)) + "."],
                                   say, "Count the sides first and write the count. Then check you added that many numbers.", _ST(sides))
 _SUP = {
     "prereq": [
@@ -228,7 +228,7 @@ _SUP = {
         _RECT(6, 4),
         S(["Lay 4 strips of 5 cm in a square.", "Count in 5s: 5, 10, 15, 20."], ["Draw the square.", "Write 5 cm on every side.", "Add: 5 + 5 + 5 + 5."],
           "“All 4 sides are equal: 4 sides of 5 cm.”", "4 × 5 = 20 is the same as 5 + 5 + 5 + 5.", _ST([5, 5, 5, 5])),
-        _LSH([4, 3, 5, 4, 9, 7], "none, every side has a number", "“Go around in order. Tick each side.”"),
+        _LSH([4, 3, 5, 4, 9, 7], "none, every side has a number", "“Go around in order. Check off each side.”"),
         _LSH([7, 5, 5, 3, 12, 8], "8 − 5 = 3", "“The right side and the drop make the left side.”"),
         _LSH([5, 4, 6, 6, 11, 10], "11 − 5 = 6 and 10 − 4 = 6", "“Find both missing sides. Then add all 6.”"),
         _RECT(10, 4, "feet"),

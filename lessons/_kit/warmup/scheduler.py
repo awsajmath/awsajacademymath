@@ -459,7 +459,7 @@ def homework(slug, level, week=None):
     own = [c for c in this_year if c.get('source_step') == slug]
     if g in ('G1', 'G2') and (r.get('bank') == 'stats' or any(FIT.is_chart(c.get('picture') or '', c.get('prompt') or '') for c in own)):
         nb = min(nb, 2)
-    # G1 tally charts, block diagrams and pictograms still over one page with 2 (Tim, 5 Dec night): 1 Before card
+    # G1 tally charts, block diagrams and picture graphs still over one page with 2 (Tim, 5 Dec night): 1 Before card
     if (slug, level) in ONE_BEFORE: nb = 1
     before = review_items(slug, g, level, nb, rng('before'), avoid=avoid)
     if len(before) < nb:

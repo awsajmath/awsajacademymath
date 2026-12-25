@@ -99,7 +99,7 @@ L["guide"] = guide(
            "“One more group of 5. How many now?”", "“What do all these numbers end in?”"],
     routine="See the group, touch it, say the 5s number, write it.",
     route=["Hold up 1 hand: 5. 2 hands: 10.", "Point to each group and count in 5s.", "Say the stem: groups of 5, in all.",
-           "Shade the 5s on a hundred square: they end in 5 or 0.", "Fill missing numbers forwards, then backwards."],
+           "Shade the 5s on a hundred square: they end in 5 or 0.", "Fill missing numbers forward, then backward."],
     ido_watch=["<b>Counts 1 by 1:</b> “Count the whole hand: 5.”", "<b>Says 16 after 15:</b> “One more GROUP of 5.”"],
     talk="Partner A taps each group; partner B says the 5s number. Swap.",
     wedo_watch=["<b>Counting back adds 5:</b> “Back means 5 less.”", "<b>Agrees with Jassim:</b> “Look at the last digit. Does 21 end in 5 or 0?”"],

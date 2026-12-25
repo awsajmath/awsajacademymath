@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "How many squares is it from A to B?",
    "look_for": {
     "right": "5: 5 · 6: left · 7: the point 3 squares below A",

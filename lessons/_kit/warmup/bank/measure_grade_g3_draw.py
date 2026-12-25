@@ -151,7 +151,7 @@ def poly_lab(pts, labels, unit='cm', size=250, fs=26, fill='#e3effa', extra=None
     """a polygon (pts in units, y down) drawn `size` px across its longer side, a label outside each side (None: no
     label, '?': a red ?), moved along its side when it would touch another label or the shape. bare: the labels are
     numbers only and a caption under the shape says the unit ("All sides in cm"). extra(P, sc): more drawing on top
-    (P: the corners in px). ticks: an equal-side mark on every side."""
+    (P: the corners in px). tick marks: an equal-side mark on every side."""
     xs, ys = [p[0] for p in pts], [p[1] for p in pts]
     sc = size / max(max(xs) - min(xs), max(ys) - min(ys))
     txt = lambda l: '?' if l == '?' else (str(l) if bare else f'{l} {unit}')

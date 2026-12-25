@@ -4,7 +4,7 @@ multiply a mixed number by an integer, calculate a fraction of a quantity). Not 
 it from auto-loading).
 - note(): one problem's teacher note fields; attach() turns them into Guide D notes (fractions in words, never a/b).
 - Pictures (all svg._svg with width, height, viewBox; big, plain, uncluttered):
-  rect_lab / rpoly / reg_poly: shapes with a length on every side (outside the edge), equal-side ticks, "?" in red;
+  rect_lab / rpoly / reg_poly: shapes with a length on every side (outside the edge), equal-side tick marks, "?" in red;
   grid_shape: a shape on squared paper (count the sides of the squares along the edge); open_closed: open or closed;
   len_bars: bar model for adding lengths (whole on top, parts below); diff_bars: a long and a short bar, the gap is the
   difference; frac_lots: bars of fraction lots (alternate colors, one color per lot); frac_jumps: a number line in
@@ -168,7 +168,7 @@ def _tick(x1, y1, x2, y2, n=1):
 
 def rpoly(pts, labels, scale=40, fs=26, fill=FILL, ticks=None, pad=None, write=False, name=None):
     """a polygon from points in units (x right, y down), drawn at `scale` px per unit. labels: one per edge (edge i runs
-    from point i to point i+1); None = no label, "?" (red) = unknown, "" = an empty box to write in. ticks: one count per
+    from point i to point i+1); None = no label, "?" (red) = unknown, "" = an empty box to write in. check marks: one count per
     edge (equal-side marks) or None. Labels sit outside the shape, at the middle of each edge. The picture is cropped
     to what is drawn (shape and labels), so it scales up big in its cell."""
     n = len(pts)

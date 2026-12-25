@@ -183,7 +183,7 @@ def countback(skill, level, rng, show=False):
     pic = KP.numline(0, hi, start=a, jumps=b if (s or show) else 0, back=True)
     return mk(skill, level, ns(f'{a} {MINUS} {b} ='), dig(r), pic, dict(v='line', a=a, b=b, op='-'),
               read=f'Start at {a}. Count back {b}. {a} minus {b} equals what?',
-              mistakes=f'{r - 1}: counted the start number. {a + b}: jumped forwards.',
+              mistakes=f'{r - 1}: counted the start number. {a + b}: jumped forward.',
               say=f'Finger on {a}. Jump back {b}: say the numbers as you go.',
               stuck='Count back on the number line: say the start number, then jump back one at a time.',
               ell='Say "back" and move your finger to the left.',

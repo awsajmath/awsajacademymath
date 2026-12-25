@@ -72,7 +72,7 @@ L = dict(
 L["warm4"] = [
     W("Count the dots.", die(5, s=130), "5", "Count the dots.", "Number", "fluency"),
     W("Circle the one that holds more.", side(F(vessel("eggcup", 0, s=1.6)), F(vessel("jug", 0, s=1.0)), gap=30, valign="bottom"),
-      "the jug", "Circle the one that holds more.", "Capacity", "last week"),
+      "the pitcher", "Circle the one that holds more.", "Capacity", "last week"),
     W("Circle the <b>heavier</b> one.", balance("bucket", "feather", heavy="left"), "the bucket (its side is down)", "Circle the heavier one.", "Mass", "last month"),
     W("Circle the circle.", side(F(shape("triangle", 70)), F(shape("square", 66)), F(shape("circle", 70)), gap=20),
       "the circle (on the right)", "Circle the circle.", "Shape", "last term"),
@@ -110,7 +110,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Children do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Children point first, then circle. Help: touch each dot; pour a real egg cup into a jug; hold a bucket and a feather; trace each shape with a finger.")
+    tier2="Read every box aloud. Children point first, then circle. Help: touch each dot; pour a real egg cup into a pitcher; hold a bucket and a feather; trace each shape with a finger.")
 L["learn_guide"] = _gd(intro="In this lesson we will show 6, 7 and 8 on a ten frame.",
                        point="Fill the ten frame five-wise: a full top row is 5, then count on.",
                        ell="Pre-teach 3 words: ten frame (point to the boxes), row (sweep a hand across), represent (“show it another way”).",
@@ -252,11 +252,11 @@ L["warm4_guides"] = [
           watch="Counting the middle dot twice. Response: “Touch each dot once.”", tools=[DC(5)],
           support=_S(["Put a counter on each dot.", "Move each counter as you count: 1 to 5."], ["Point to each dot.", "4 corners and 1 in the middle: 5."],
                      "“The last number is how many: 5.”", [DC(5), {"k": "fingers", "n": 5}])),
-    _gd26(intro="In this box we find the one that holds more.", steps=["Look at the egg cup and the jug.", "Which is bigger inside?", "Circle the jug."],
-          point="A bigger container holds more water.", ell="Frame: “The jug holds more.”", tier2="Pour water from a full egg cup into a jug: the jug is not full.",
+    _gd26(intro="In this box we find the one that holds more.", steps=["Look at the egg cup and the pitcher.", "Which is bigger inside?", "Circle the pitcher."],
+          point="A bigger container holds more water.", ell="Frame: “The pitcher holds more.”", tier2="Pour water from a full egg cup into a pitcher: the pitcher is not full.",
           watch="Circling the egg cup. Response: “Which one can we pour more water into?”", tools=[{"k": "jug", "scale": False, "jugs": [0.9, 0.2]}],
-          support=_S(["Fill an egg cup with water.", "Pour it into a jug. The jug is not full.", "The jug holds more."], ["Point to the small egg cup.", "Point to the big jug."],
-                     "“The jug holds more water.”", [{"k": "jug", "scale": False, "jugs": [0.9, 0.2]}])),
+          support=_S(["Fill an egg cup with water.", "Pour it into a pitcher. The pitcher is not full.", "The pitcher holds more."], ["Point to the small egg cup.", "Point to the big pitcher."],
+                     "“The pitcher holds more water.”", [{"k": "jug", "scale": False, "jugs": [0.9, 0.2]}])),
     _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the bucket."],
           point="The heavier thing pushes its side down.", ell="Frame: “The bucket is heavier.”", tier2="Hold a bucket of sand and a feather.",
           watch="Circling the feather. Response: “Which side is down? Down is heavier.”", tools=[{"k": "scale", "mode": "balance", "left": ["cup", "cup", "cup"], "right": ["leaf"]}],
@@ -303,7 +303,7 @@ from lessons import set_nopencil  # noqa: E402
 set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='fingers', prompt='Show how many dots on your fingers.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'dotcards', 'n': 5, 'layout': 'dice'}),
-        dict(mode='point', prompt='Point to the one that holds more.', correct_when='Points to the jug', tool={'k': 'jug', 'scale': False, 'jugs': [0.9, 0.2]}),
+        dict(mode='point', prompt='Point to the one that holds more.', correct_when='Points to the pitcher', tool={'k': 'jug', 'scale': False, 'jugs': [0.9, 0.2]}),
         dict(mode='point', prompt='Point to the heavier one.', correct_when='Points to the bucket (its side is down)', tool={'k': 'scale', 'mode': 'balance', 'left': ['cup', 'cup', 'cup'], 'right': ['leaf']}),
         dict(mode='point', prompt='Point to the circle.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the circle (on the right)', tool={'k': 'shapes2d', 'shapes': ['triangle', 'square', 'circle'], 'hideNames': True, 'show': ['vertices']}),
     ],

@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "1 foot = ___ inches: 10, 12 or 100?",
    "look_for": {
     "right": "5: 36 · 6: 32 · 7: 12",

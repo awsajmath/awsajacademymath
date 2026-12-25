@@ -106,14 +106,14 @@
  "pre-2": {
   "goal": "We find: how many equal sides the rhombus has.",
   "steps": [
-   "Ticks show equal sides.",
-   "Put a finger on one side with a tick. Mark it.",
-   "Count each side with a tick once: 1, 2, 3, 4.",
+   "Tick marks show equal sides.",
+   "Put a finger on one side with a tick mark. Mark it.",
+   "Count each side with a tick mark once: 1, 2, 3, 4.",
    "So the rhombus has 4 equal sides."
   ],
-  "why": "All 4 sides have the same tick, so all 4 sides are equal.",
+  "why": "All 4 sides have the same tick mark, so all 4 sides are equal.",
   "say": [
-   "Ticks show equal sides.",
+   "Tick marks show equal sides.",
    "A rhombus has 4 equal sides."
   ],
   "answer": "The rhombus has 4 equal sides."

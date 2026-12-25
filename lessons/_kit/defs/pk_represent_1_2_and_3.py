@@ -199,7 +199,7 @@ _add26(L, {
     "prereq": [
         _S(["Put 3 counters on a plate in a triangle.", "Look, then cover them.", "Show 3 fingers."], ["Point to the 3 dots: a triangle shape.", "Match 1 finger to each dot."],
            "“3 dots make a triangle. 3 fingers show 3.”", [{"k": "dotcards", "n": 3, "flash": 1.5}, FG(3)]),
-        _S(["Put 2 real bananas or counters in a line.", "Move each one as you count: 1, 2."], ["Point to each banana.", "Tick each one as you count."],
+        _S(["Put 2 real bananas or counters in a line.", "Move each one as you count: 1, 2."], ["Point to each banana.", "Check off each one as you count."],
            "“One touch, one number. The last number is how many: 2.”", [{"k": "counters", "n": 2, "color": "red"}, FG(2)]),
     ],
     "ido": [

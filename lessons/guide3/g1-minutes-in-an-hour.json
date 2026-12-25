@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer that matches.",
+   "say": "Check off each answer that matches.",
    "ask": "Which is longer, 1 minute or 1 hour?",
    "look_for": {
     "right": "5: 6 · 6: 20 · 7: 1 hour",

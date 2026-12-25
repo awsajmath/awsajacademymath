@@ -113,8 +113,8 @@ def measure_set_f(items, div=2, n=None, ppu=80, h=26, gap=14):
 # ---------------------------------------------------------------- line plots with fractions
 def lplot(lo, hi, d, data=(), ppu=None, rows=None, blank=False, ring=None, caption="Length (inches)", fs=32, W=560,
           label=None, xh=38, fixed=False):
-    """a line plot from lo to hi (whole numbers) with a tick every 1/d; every tick labeled (reduced: 1 1/2, not 1 2/4),
-    or only the ticks in `label` (a set of Fractions; the others get a write-in box). data: Fractions, one X each.
+    """a line plot from lo to hi (whole numbers) with a check off every 1/d; every tick mark labeled (reduced: 1 1/2, not 1 2/4),
+    or only the tick marks in `label` (a set of Fractions; the others get a write-in box). data: Fractions, one X each.
     rows: the height in X marks (default: the tallest column). blank=True: students draw the X marks (data-write).
     ring: a value whose column gets a red dashed ring. No title inside: the context goes in the prompt or data list."""
     n = int((hi - lo) * d)
@@ -486,7 +486,7 @@ def angle_split(parts, unknown=None, whole=None, R=200, fs=40, show_whole=True, 
 
 # ---------------------------------------------------------------- capacity (G4)
 def container(kind, x, y, s=1.0, label=True, fill="#cfe8fb"):
-    """a plain drawn container with its name: gallon (jug with handle), quart (carton), pint (small carton), cup (mug).
+    """a plain drawn container with its name: gallon (pitcher with handle), quart (carton), pint (small carton), cup (mug).
     (x, y) = bottom left. Returns (svg body, width)."""
     if kind == "gallon":
         w, h = 120 * s, 150 * s

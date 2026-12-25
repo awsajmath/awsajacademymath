@@ -185,7 +185,7 @@
       L.map(function (c) { return '<label><input type="checkbox" value="' + esc(c.id) + '"' + (pre.indexOf(c.id) >= 0 ? ' checked' : '') + '><i style="background:' + c.color + '"></i><span>' + esc(c.name) + '</span>' +
         (on.indexOf(c.id) >= 0 ? '<small>taught</small>' : c.id === cur && L.length > 1 ? '<small>open now</small>' : '') + '</label>'; }).join('') +
       '</div><div class="awp-bt"><button type="button" class="pri" data-awp-save>Save</button><button type="button" data-awp-x>' + (o.end ? 'Not now' : 'Cancel') + '</button></div>' +
-      '<p class="awp-fine">Tick one or more. Each group\'s Progress page shows it too.' + (on.length ? ' Untick a group to undo.' : '') + '</p><p class="awp-err" role="alert" hidden></p>');
+      '<p class="awp-fine">Check one or more. Each group\'s Progress page shows it too.' + (on.length ? ' Untick a group to undo.' : '') + '</p><p class="awp-err" role="alert" hidden></p>');
     dlg.querySelector('[data-awp-x]').onclick = function () { closeDlg(); };
     dlg.querySelector('[data-awp-save]').onclick = function () {
       var boxes = [].slice.call(dlg.querySelectorAll('.awp-cl input')), ticked = boxes.filter(function (i) { return i.checked; }).map(function (i) { return i.value; });

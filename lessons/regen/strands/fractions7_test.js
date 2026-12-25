@@ -45,7 +45,7 @@ const solve = {
       const N = n * to / d, dp = String(to).length - 1;
       return { answer: [String(N), dstr(N, dp)], score: [to === 10 ? 0 : to === 1000 ? 3 : d <= 5 ? 1 : 2] };
     }
-    if ((m = /^Partition (\d+)\/(\d+)(?: into tenths and hundredths)?\.$/.exec(q))) {
+    if ((m = /^(?:Partition|Break apart) (\d+)\/(\d+)(?: into tenths and hundredths)?\.$/.exec(q))) {
       const ds = m[2].length - 1, digs = m[1].padStart(ds, '0').split('');
       H.ok((f.match(/\[\]/g) || []).length === ds, 'fractions_frames: part: one box for each place');
       return { answer: digs, score: [ds === 2 ? 0 : digs.includes('0') ? 2 : 1] };
@@ -56,7 +56,7 @@ const solve = {
       const given = m[3].split(' + ').reduce((a, t) => { const x = /^(\d+)\/(\d+)$/.exec(t); return a + +x[1] * den / +x[2]; }, 0);
       return { answer: [String(N - given)], score: [den === 100 ? 0 : 1] };
     }
-    if ((m = /^Partition ([\d.]+) another way\. Complete\.$/.exec(q))) {
+    if ((m = /^(?:Partition|Break apart) ([\d.]+) another way\. Complete\.$/.exec(q))) {
       const g = /^([\d.]+) = (.+) \+ \[\]$/.exec(f), x = dv(g[1]), giv = addDec(g[2].split(' + ').map(dv)), dp = Math.max(x[1], giv[1]);
       const r = x[0] * 10 ** (dp - x[1]) - giv[0] * 10 ** (dp - giv[1]);
       return { answer: [dstr(r, dp)], score: [x[1] === 2 ? 0 : 1] };

@@ -1,5 +1,5 @@
 """Shared helpers for year batch yb65 (G5 W32: proportion problems, ratio problems, scale drawing, similar shapes;
-K W33: count backwards within 10, less than / greater than / equal to; G1 W33: flexibly partition numbers to 100,
+K W33: count backward within 10, less than / greater than / equal to; G1 W33: break apart numbers to 100, in different ways
 divide by 5, temperature; G2 W33: order numbers to 1,000). Not a lesson (the leading underscore keeps it from
 auto-loading).
 Re-exports the yb58 / yb48 note and sheet helpers and adds big, plain pictures: ratio tables with the same "× k" arrow

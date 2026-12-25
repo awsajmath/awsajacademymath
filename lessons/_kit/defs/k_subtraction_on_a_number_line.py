@@ -1,7 +1,7 @@
 """Kindergarten · Subtraction on a number line.
 Sources: WRM Y1 Autumn Block 2 Step 16 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
 answers and its Guide D teaching guide (Curriculum Hub). Pictures are our own: big 0 to 10 number lines with the
-start circled and jumps of 1 drawn backwards (to the left). Year build yb01."""
+start circled and jumps of 1 drawn backward (to the left). Year build yb01."""
 from lessons import _gd
 from defs._k_w09 import trk
 from defs._yb01 import (w4, wcount, wtrack, warrow, nl10, group, vis, big, fr, frs, choices, TF, beside, MINUS)
@@ -31,7 +31,7 @@ def NL(start=None, back=0, marks=()):
 W4, WARM = w4([
     dict(wcount(10), q=f'Count the counters.{vis(group("counter", 10, s=36, per=7))}{big("{B}")}'),   # QA qw7: rows of 7 and 3, so page 1 fits
     dict(q=f'Circle the <b>longest</b> line.{vis(wlines(150, 90, 220))}', a="the bottom line", slide="Circle the longest line.", strand="Length", when="last term"),
-    wtrack("Count forwards.", [27, 28, 29, None], 30),
+    wtrack("Count forward.", [27, 28, 29, None], 30),
     warrow(30),
 ])
 
@@ -46,7 +46,7 @@ L = dict(
     warm_domains=["Counting", "Length", "Count to 50", "Number line"],
     warm4=W4, warm=WARM,
     prereq=[
-        dict(q=f'Count backwards.{vis(trk([8, 7, 6, None], **T))}', a="5", slide="Count backwards: 8, 7, 6, ___"),
+        dict(q=f'Count backward.{vis(trk([8, 7, 6, None], **T))}', a="5", slide="Count backward: 8, 7, 6, ___"),
         dict(q=f'Circle 6 on the number line.{vis(nl10(unit=30, fs=20, write=False))}', a="6 circled", slide="Circle 6 on the number line."),
         dict(q=f'Cross out 2. Count how many are left.{vis(group("counter", 7, s=36, per=4))}{big("{B}")}', a="5", slide="7 counters. Cross out 2. How many are left?"),
     ],
@@ -72,8 +72,8 @@ L = dict(
              work=sub(5, 4), a="5 − 4 = 1",
              notes="Circle 5. Count 4 jumps back. Land on 1."),
         dict(prompt="Khadija says 5 − 2 = 7. Circle True or False.", svg=nl10(rings=(5,)),
-             work=TF + sub(5, 2), a="False. Khadija jumped forwards. 5 − 2 = 3",
-             notes="Khadija jumped forwards. Take away means jump back. Land on 3."),
+             work=TF + sub(5, 2), a="False. Khadija jumped forward. 5 − 2 = 3",
+             notes="Khadija jumped forward. Take away means jump back. Land on 3."),
         dict(prompt="Write the subtraction for the jumps.", svg=nl10(start=10, back=4, rings=(10,)),
              work=sub(), a="10 − 4 = 6",
              notes="Start: 10. Jumps: 4. Land: 6. 10 − 4 = 6."),
@@ -115,17 +115,17 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>To subtract on a number line, circle the first number, jump back 1 for each one taken away, and read the number you land on: “I start on ___. I jump back ___. I land on ___.”</p>
 <div class="dnm"><b>Do not miss:</b> the start number is not a jump. Jump first, then say the number you land on (5, jump, 4, jump, 3). Take away means jump BACK.</div>
 <h4>Key model</h4><p>A 0 to 10 number line: start circled, jumps of 1 drawn as arcs to the left.</p>
-<h4>Avoid</h4><p>Counting the numbers instead of the jumps; jumping forwards.</p>""",
+<h4>Avoid</h4><p>Counting the numbers instead of the jumps; jumping forward.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), length (last term), count to 50 (last month), number line to 100 (last week).</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Count backwards: 8, 7, 6, 5.</li><li>Find a number on a number line: circle 6.</li><li>Take away by crossing out: 7 cross out 2 leaves 5.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting backwards from 10 is shaky, practice it on a number track first (instructional assistant pre-teach), then the number line.</div>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count backward: 8, 7, 6, 5.</li><li>Find a number on a number line: circle 6.</li><li>Take away by crossing out: 7 cross out 2 leaves 5.</li></ul>
+<div class="dnm"><b>Gate:</b> if counting backward from 10 is shaky, practice it on a number track first (instructional assistant pre-teach), then the number line.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>number line</b> = numbers in order on a line</li><li><b>count back</b> = jump back 1 each time</li><li><b>take away (−)</b> = some go away</li></ul>
 <h4>Teacher words</h4><ul><li>“Where do we start? Circle it.”</li><li>“How many jumps back?”</li><li>“Jump, then say the number you land on.”</li><li>“What number do you land on?”</li></ul>
 <h4>Routine</h4><p>Circle, jump, say, write. Act it out: students walk back along a floor number line.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Circle the start number.</li><li>Jump back 1, then say the number you land on.</li><li>Count the jumps on your fingers.</li><li>Stop when the jumps match the number taken away.</li><li>The landing number is the answer.</li><li>Then draw the jumps yourself.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts the start (“5, 4, 3” for 5 − 3):</b> “Do not say 5. Jump first, then say 4 … 3 … 2.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says a subtraction. Partner B circles the start, jumps back and says “I start on ___. I jump back ___. I land on ___.” Swap.</p>
-<h4>Watch for</h4><ul><li><b>Jumps forwards (Khadija):</b> “Take away means go back.”</li><li><b>Mixes up the numbers:</b> “The first number is where we start. The second is how many jumps.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Jumps forward (Khadija):</b> “Take away means go back.”</li><li><b>Mixes up the numbers:</b> “The first number is where we start. The second is how many jumps.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a number track and counters on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: circle the start, jump back, read the landing number. Leave the ★★★ problems until jumping back is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Circle 9, 3 jumps back: 9 − 3 = 6. Shows: circles, jumps back and writes the sentence.</li></ul>
@@ -137,11 +137,11 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     ell="Point to each picture as you read. Frames: “There are ___.” “This line is the longest.”",
-    tier2="Touch each counter once; lay a pencil along each line; count forwards on the hundred square from 27; count the tens along the line: 10, 20, 30.")
+    tier2="Touch each counter once; lay a pencil along each line; count forward on the hundred square from 27; count the tens along the line: 10, 20, 30.")
 for p, g in zip(L["prereq"], [
-    _gd(intro="In this problem we count backwards from 8.", steps=["Read 8, 7, 6.", "Say the number before 6: 5.", "Write 5."],
+    _gd(intro="In this problem we count backward from 8.", steps=["Read 8, 7, 6.", "Say the number before 6: 5.", "Write 5."],
         tools=[{"k": "numbertrack", "from": 8, "to": 5, "hide": [5], "marker": 8}],
-        point="Count backwards: each number is 1 less.", ell="Point down for “backwards”. Choral count.", tier2="Move a counter back along a number track.",
+        point="Count backward: each number is 1 less.", ell="Point down for “backward”. Choral count.", tier2="Move a counter back along a number track.",
         watch="Writing 7 or 4. Response: “Say it again: 8, 7, 6 … what comes next?”",
         stuck="Gate: if counting back is shaky, practice on a number track before the number line."),
     _gd(intro="In this problem we find 6 on the number line.", steps=["Put your finger on 0.", "Count along: 1, 2, 3, 4, 5, 6.", "Circle 6."],
@@ -183,11 +183,11 @@ for p, g in zip(L["wedo"], [
         steps=["Circle 5.", "Count the jumps back: 4.", "Land on 1.", "Write 1."],
         tools=[NL(5, 4)],
         point="4 jumps back from 5: only 1 is left.", say="“How many jumps? Where do you land?”", ell="Partners say the stem together.", tier2="Count jumps on fingers.",
-        watch="Writing 9. Response: “Did we jump back or forwards?”"),
+        watch="Writing 9. Response: “Did we jump back or forward?”"),
     _gd(intro="In this problem we check Khadija: 5 − 2 = 7.",
         steps=["Circle 5.", "Jump back 2: 4, 3.", "Land on 3, not 7.", "Circle False. Write 3."],
         tools=[NL(5, 2)],
-        point="Take away makes the number smaller, so the answer must be less than 5.", say="“Khadija jumped forwards. Which way is take away?”", student="“False. 5 − 2 = 3.”",
+        point="Take away makes the number smaller, so the answer must be less than 5.", say="“Khadija jumped forward. Which way is take away?”", student="“False. 5 − 2 = 3.”",
         ell="Thumbs down for false. Frame: “Khadija is wrong. The answer is 3.”", tier2="Forced choice: “Is it 7 or 3?”",
         watch="Agreeing with Khadija. Response: “Is 7 more or less than 5? Take away makes it less.”"),
     _gd(intro="In this problem we write the subtraction for the jumps.",
@@ -233,9 +233,9 @@ for p, g in zip(L["youdo"], [
         tell="“Do not count 6. Jump first, then say the number.”", ell="Frame: “Dana is wrong. 6 − 2 = 4.”", tier2="Walk it on the floor line.",
         watch="Agreeing with Dana. Response: “Show me the 2 jumps. Where do you land?”"),
     _gd(intro="In this problem we find the start: ___ − 5 = 4.", point="★★★ Work back: we land on 4 after 5 jumps back, so we started 5 more than 4.", reveals="Uses the inverse. Skip if overloaded.",
-        steps=["Circle 4: where we land.", "Count forwards 5 jumps: 5, 6, 7, 8, 9.", "The start is 9.", "Check: 9 − 5 = 4."], tools=[NL(9, 5)],
-        tell="“Start at the end. Jump forwards to find the start.”", ell="Frame: “The start is 9.”", tier2="Try a start: 9. Jump back 5. Do you land on 4?",
-        watch="Writing 1 (4 − 5 mixed). Response: “The box is the start. Count forwards from 4.”"),
+        steps=["Circle 4: where we land.", "Count forward 5 jumps: 5, 6, 7, 8, 9.", "The start is 9.", "Check: 9 − 5 = 4."], tools=[NL(9, 5)],
+        tell="“Start at the end. Jump forward to find the start.”", ell="Frame: “The start is 9.”", tier2="Try a start: 9. Jump back 5. Do you land on 4?",
+        watch="Writing 1 (4 − 5 mixed). Response: “The box is the start. Count forward from 4.”"),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we circle 9 and jump back 3.", steps=["Circle 9.", "Draw 3 jumps back.", "Land on 6. Write 6."], tools=[NL(9, 3)],
@@ -304,7 +304,7 @@ add_support(L, {
         J(10, 8, "“1 finger for each jump. 8 jumps from 10 land on 2.”"),
         J(7, 7, "“All 7 taken away: none left. We land on 0.”"),
         J(6, 2, "“Dana counted 6 as a jump. Jump first: 5, 4.”"),
-        S(["Stand on 4 on a floor number line: where we land.", "Step forwards 5: 5, 6, 7, 8, 9.", "Check: from 9 step back 5 to 4."], ["Ring 4 on the line.", "Draw 5 jumps to the right. Land on 9."],
+        S(["Stand on 4 on a floor number line: where we land.", "Step forward 5: 5, 6, 7, 8, 9.", "Check: from 9 step back 5 to 4."], ["Ring 4 on the line.", "Draw 5 jumps to the right. Land on 9."],
           "“We landed on 4 after 5 jumps back, so we started on 9.”", [{"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [4, {"at": 9, "show": "?"}],
                                                                     "jumps": [[4 + i, 5 + i, ""] for i in range(5)]}]),
     ],
@@ -318,14 +318,14 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count 10 counters.", steps=["Touch each counter.", "Say one number for each.", "Write 10."],
         point="The last number we say tells how many: 10.", ell="Frame: “There are 10 counters.”", tier2="Move each counter onto a ten frame.",
         watch="Counting a counter twice. Response: “Touch each one once.”", tools=[{"k": "counters", "n": 10, "rows": 7}, {"k": "tenframe", "count": 10}],
-        support=S(["Put 10 counters on a ten frame, 1 at a time.", "The frame is full: 10."], ["Draw 10 dots.", "Tick each dot as you count."], "“A full ten frame is 10.”", [{"k": "tenframe", "count": 10}])),
+        support=S(["Put 10 counters on a ten frame, 1 at a time.", "The frame is full: 10."], ["Draw 10 dots.", "Check off each dot as you count."], "“A full ten frame is 10.”", [{"k": "tenframe", "count": 10}])),
     _gd(intro="In this box we find the longest line.", steps=["Look at the 3 lines.", "Line up the starts.", "Circle the one that goes furthest."],
         point="When the starts line up, the longest line goes furthest.", ell="Frame: “This line is the longest.”", tier2="Lay cubes along each line.",
         watch="Circling the shortest. Response: “Longest goes furthest.”",
         tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "top", "len": 6, "color": "red"}, {"name": "middle", "len": 4, "color": "blue"}, {"name": "bottom", "len": 9, "color": "green"}]}],
         support=S(["Lay 3 strings like the lines.", "Line up the starts. Find the one that goes furthest."], ["Draw the 3 lines from the same start.", "Ring the longest."], "“Line up the start. The longest goes furthest.”",
                   [{"k": "unitmeasure", "mode": "length", "units": True, "items": [{"name": "top", "len": 6, "color": "red"}, {"name": "middle", "len": 4, "color": "blue"}, {"name": "bottom", "len": 9, "color": "green"}]}])),
-    _gd(intro="In this box we count forwards to 30.", steps=["Read 27, 28, 29.", "After 29 comes a new ten: 30.", "Write 30."],
+    _gd(intro="In this box we count forward to 30.", steps=["Read 27, 28, 29.", "After 29 comes a new ten: 30.", "Write 30."],
         point="After 9 ones we make a new ten: 2 tens and 9, then 3 tens.", ell="Frame: “After 29 comes 30.”", tier2="Count on along a hundred square from 27.",
         watch="Writing 20 or 210. Response: “2 tens and 9 ones, 1 more makes 3 tens.”", tools=[{"k": "numbertrack", "from": 26, "to": 31, "hide": [30], "marker": 29}],
         support=S(["Show 2 tens and 9 ones.", "Add 1 one: 10 ones make a new ten. 3 tens: 30."], ["Draw the track 27, 28, 29, ___.", "Jump on 1: 30."], "“1 more than 29 is 30.”",
@@ -405,7 +405,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[0, 1, 2], answer=1, correct_when='Shows 1 (fingers or the 1 card): 5 − 4 = 1', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 1, 'labels': 'all', 'marks': [5, {'at': 1, 'show': '?', 'answer': 1}], 'jumps': [[5, 4, ''], [4, 3, ''], [3, 2, ''], [2, 1, '']]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Khadija right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Khadija jumped forwards. 5 − 2 = 3', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 1, 'labels': 'all', 'marks': [5, {'at': 3, 'show': '?', 'answer': 3}], 'jumps': [[5, 4, ''], [4, 3, '']]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Khadija right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Khadija jumped forward. 5 − 2 = 3', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 1, 'labels': 'all', 'marks': [5, {'at': 3, 'show': '?', 'answer': 3}], 'jumps': [[5, 4, ''], [4, 3, '']]}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 10 − 4 = 6', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 1, 'labels': 'all', 'marks': [10, 6], 'jumps': [[10, 9, ''], [9, 8, ''], [8, 7, ''], [7, 6, '']]}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 4 − 2 = 2. Saad has 2 stickers left.', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 1, 'labels': 'all', 'marks': [4, {'at': 2, 'show': '?', 'answer': 2}], 'jumps': [[4, 3, ''], [3, 2, '']]}),
     ],

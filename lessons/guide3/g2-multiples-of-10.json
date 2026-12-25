@@ -18,7 +18,7 @@
   {"n": 16, "say": "Each full ten frame is 10 × 10 = 100.", "ask": "What is 27 × 10?", "look_for": {"right": "100 · 100 · 70 · 270", "mistake": "Writes 207: puts the 0 between the digits, not at the end."}},
   {"n": 17, "say": "Times 10 puts a 0 on the end.", "ask": "What times 10 makes 230?", "look_for": {"right": "23 · 58", "mistake": "Writes 2,300: adds a 0, not takes it away."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "What is 27 × 10?", "look_for": {"right": "1: 220, 240, 250 · 2: 100 · 100 · 70 · 270 · 3: 23 · 58", "mistake": "Writes 207 for 2: puts the 0 between the digits, not at the end."}},
-  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is 24 × 10?", "look_for": {"right": "240 · 24 tens is 240", "mistake": "Writes 48: adds 24 + 24, not 24 tens."}},
+  {"n": 19, "say": "Work alone, then check how you feel.", "ask": "What is 24 × 10?", "look_for": {"right": "240 · 24 tens is 240", "mistake": "Writes 48: adds 24 + 24, not 24 tens."}},
   {"n": 20, "say": "6 notes of 10 dh is 6 tens.", "ask": "How much money is there?", "look_for": {"right": "60 dh", "mistake": "Writes 6 dh: counts the notes, not their value."}},
   {"n": 21, "say": "A multiple of 10 ends in 0.", "ask": "Which numbers are multiples of 10?", "look_for": {"right": "50, 700, 120, 510", "mistake": "Circles 302: sees a 0 but not at the end."}},
   {"n": 22, "say": "Each jump on this line is 10.", "ask": "What are the missing numbers?", "look_for": {"right": "330, 350, 370", "mistake": "Writes 303: counts each jump as 1, not 10."}},

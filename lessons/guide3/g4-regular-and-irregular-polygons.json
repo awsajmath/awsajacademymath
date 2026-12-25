@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "Is a circle a polygon?",
    "look_for": {
     "right": "5: no · 6: 6 · 7: yes",

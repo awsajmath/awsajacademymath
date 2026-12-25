@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Read and interpret timetables",
+  "subtitle": "Read and interpret schedules",
   "grade": "G4",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"The 13:30 bus leaves the bus station. Write the time it arrives at the Health center.\" Point to the picture.",
    "ccss": "4.MD.A.2",
    "source_lesson": {
-    "title": "Read and interpret timetables",
+    "title": "Read and interpret schedules",
     "url": "lessons/g4-read-and-interpret-timetables/",
     "problem": "Exit 1"
    },
@@ -50,7 +50,7 @@
    "read_aloud": "Say: \"A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.\" Point to the picture.",
    "ccss": "4.MD.A.2",
    "source_lesson": {
-    "title": "Read and interpret timetables",
+    "title": "Read and interpret schedules",
     "url": "lessons/g4-read-and-interpret-timetables/",
     "problem": "Exit 2"
    },

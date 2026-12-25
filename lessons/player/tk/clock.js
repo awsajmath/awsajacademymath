@@ -209,7 +209,7 @@
   /* the time between, the end time: whole turns of the long hand (1 turn = 1 hour), on to 12, then the rest */
   function spanPlan(s, I) {
     const { y, o, g, a } = SM, Q = I.low, A = SM.lower(I.answer), near = A + (I.exact ? '' : ' ; ' + SM.lower(I.how.join(' ; ') + ' ; ' + I.tp)), cl = isClaim(I);
-    if (/a\.?m\.? or p\.?m|earliest|later than|convert .*(turn|mass)|\bturns?\b|every \d|next \d|:00 is:|unit|timetable.*(find the time|find when|next bus|not stop|circle the train|latest)|how long is he|which/.test(Q)) return null;
+    if (/a\.?m\.? or p\.?m|earliest|later than|convert .*(turn|mass)|\bturns?\b|every \d|next \d|:00 is:|unit|(?:timetable|schedule).*(find the time|find when|next bus|not stop|circle the train|latest)|how long is he|which/.test(Q)) return null;
     const L = timeList(Q); let t = s.ts[0], D = s.ts[1] - s.ts[0]; while (D <= 0) D += s.ap ? DAY : 720; if (D > 720) return null; if (D === 720) return null;
     // a.m. / p.m. from the words, also when the set-up leaves them out; a 24-hour time stays a 24-hour time
     const h24 = L.some(x => x.h24), LA = L.concat(timeList(near)).filter(x => x.ap), s0 = LA.find(x => x.v % 720 === t % 720), z0 = LA.find(x => x.v % 720 === (t + D) % 720), ap = !!(s0 || z0 || s.ap);
@@ -292,7 +292,7 @@
     }
     // ---- to and from the 24-hour clock (one time)
     const is24 = /24.?hour (clock|time)|12.?hour time|midnight is 24:00|"(\d+:\d\d) is \2 ?[ap]\.?m/.test(Q) || L.some(x => x.h24) && /[ap]\.?m/.test(Q);
-    if (is24 && !/later|ends? |arrives|lasts|minutes|timetable|bus|train/.test(Q)) {
+    if (is24 && !/later|ends? |arrives|lasts|minutes|(?:timetable|schedule)|bus|train/.test(Q)) {
       const mid = /midnight is 24:00/.test(Q), src = mid ? { v: 0, ap: 'a' } : L.find(x => x.ap || x.h24) || L[0] || (s.ap && !two && { v: t, ap: 'a' }); if (!src) return null;
       const to24 = mid || (cl ? !!L[0].ap : !!src.ap), S = to24 ? src : L.find(x => x.h24) || L[0], v = S.v % DAY, H = Math.floor(v / 60), h = h12(v), pm = v >= 720, m2 = String(v % 60).padStart(2, '0'), r24 = f24(v), r12 = ampm(v), ans = to24 ? r24 : r12;
       const alw = /always (add|subtract)/.test(Q); let jd = '';
@@ -555,7 +555,7 @@
         T[j] = Y.pick({ ask: `Now the short hand. What is the hour? Tap the clock.`, halo, want: [h], at: numAt, none: 'Tap the hour. The short hand goes there.', hint: m > 30 ? 'It is not the next hour yet.' : 'Read the hour again.', D: v => ({ ...D, ...F0, on: v.length ? 'hm' : 'm', hh: v.length ? (+v[0] % 12) * 60 + m : 0, ans: 0, five: null }) }); }
     } else {
       S.forEach((x, i) => {
-        if (can(x) && /^(span|back|hour|order|timetable|compare|two)/.test(p.kind)) { const d = Math.abs(x.turn.to - x.turn.from), back = x.turn.to < x.turn.from, given = p.end || back || p.kind === 'timetable', nx = S[i + 1] && S[i + 1].D.five;
+        if (can(x) && /^(span|back|hour|order|(?:timetable|schedule)|compare|two)/.test(p.kind)) { const d = Math.abs(x.turn.to - x.turn.from), back = x.turn.to < x.turn.from, given = p.end || back || p.kind === 'timetable', nx = S[i + 1] && S[i + 1].D.five;
           T[i] = turn(i, p.kind === 'order' ? `${bare(x.say).replace(/^.*?(?=Next is)/, '')} Turn the long hand. Tap the clock.` : `Turn the long hand ${back ? 'back ' : ''}${given ? d + ' minutes' : `to ${n12(x.D.mm)}`}. Tap the clock.${given || nx ? '' : ` How many minutes is that? [[${d}]]`}`, { hint: given ? 'Count 5 minutes for each number.' : 'Look for the number.' }); }
         else if (p.kind === 'day' && i === 1) T[i] = { ask: 'The short hand goes around 1 time, from 12 to 12. How many hours is that? [[12]]', hint: 'Count the numbers on the clock.' };
         else if (x.D.five && !x.turn && i < S.length - 1 && x.D.five[0] === 0 && five(x.D.five[1]) && x.D.five[1] >= 15) { const n = x.D.five[1] / 5; T[i] = Y.step({ ask: 'Count in 5s around the clock. Tap + for each number.', want: n, max: 12, low: n === 12 ? 'Count all the way around.' : 'Count on to the long hand.', plusL: 'The next number', D: v => ({ ...x.D, five: [0, v * 5] }) }); }

@@ -21,10 +21,10 @@
   {
    "id": "G3_Informal_written_methods_for_multiplication-exit-1",
    "n": 1,
-   "prompt": "Find 28 × 3. Partition 28 first.",
+   "prompt": "Find 28 × 3. Break apart 28 first.",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Find 28 × 3. Partition 28 first.\" Point to the picture.",
+   "read_aloud": "Say: \"Find 28 × 3. Break apart 28 first.\" Point to the picture.",
    "ccss": "3.OA.B.5, 4.NBT.B.5",
    "source_lesson": {
     "title": "Informal written methods for multiplication",

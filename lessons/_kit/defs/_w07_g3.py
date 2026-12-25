@@ -1,5 +1,5 @@
 """Shared drawings for the W07 / W08 G3 lessons (efficient multiplication, partition shapes into equal areas,
-non-unit fractions, the whole, counting past 1, partitioning mixed numbers and fraction number lines).
+non-unit fractions, the whole, counting past 1, breaking apart mixed numbers and fraction number lines).
 Not a lesson file (leading underscore). Builds on defs/_w09_g3g4.py, defs/_g4_fractions_b.py, defs/_g4_fractions.py
 and defs/g4_recognise_equivalent_fractions.py (imported, never edited):
   arr      an array of counters, split into colored parts (partition), with crossed-out columns or rows (adjust)
@@ -304,7 +304,7 @@ def _auto(v, d):
 def mline(d, lo, hi, w=600, fs=22, show=(), boxes=(), arrows=None, bw=None, mid=False, write=None, dot=None):
     """A number line from lo to hi (whole numbers, always labeled) in steps of 1/d.
     show = steps (counted from lo) labeled with their fraction or mixed number; boxes = steps with a write-in box
-    under them; arrows = {step: token or None} an arrow down onto that tick from a label (None = a box) above;
+    under them; arrows = {step: token or None} an arrow down onto that check from a label (None = a box) above;
     mid = a dashed 'midpoint' marker halfway between each pair of whole numbers; dot = steps with an orange dot."""
     n = (hi - lo) * d
     x0 = 34
@@ -346,7 +346,7 @@ def mline(d, lo, hi, w=600, fs=22, show=(), boxes=(), arrows=None, bw=None, mid=
 
 
 def wline(lo, hi, step, label_every, arrow=None, w=560, fs=22):
-    """A whole-number line from lo to hi with a tick every `step`, labeled every `label_every` ticks, and an arrow
+    """A whole-number line from lo to hi with a check off every `step`, labeled every `label_every` tick marks, and an arrow
     with an empty box above the value `arrow`."""
     n = (hi - lo) // step
     x0 = 30
@@ -393,7 +393,7 @@ def track(items, fs=26, ch=86, minw=96, gap=10, jump=None):
 
 # ---------------------------------------------------------------- time
 def clock(h, m, r=84):
-    """An analog clock showing h:m (numbers 1 to 12, minute ticks)."""
+    """An analog clock showing h:m (numbers 1 to 12, minute tick marks)."""
     from clock import clock_svg                         # the one shared clock (Tim, 4 Dec)
     s = clock_svg(h, m, size=max(200, 2 * r + 16)).replace('px" height=', '" height=', 1).replace('px" role=', '" role=', 1)
     return s

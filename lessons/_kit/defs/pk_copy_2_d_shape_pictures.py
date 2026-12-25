@@ -224,7 +224,7 @@ def _add26(L, cards):
 def _copy(name, shapes, order, say):
     """copy a shape picture: real shapes on top of the model first, then beside it."""
     return _S([f"Give real shapes: {shapes}.", f"Put each shape on top of the {name} picture: {order}.", "Lift them off. Build the same picture next to it."],
-              ["Point to one shape in the picture. Find the same shape in the copy.", "Same shape, same place, same turn? Tick it."],
+              ["Point to one shape in the picture. Find the same shape in the copy.", "Same shape, same place, same turn? Check it off."],
               say, S(shapes=[s for s in ("rectangle", "square", "circle", "triangle", "trapezoid") if s in shapes]))
 
 
@@ -257,7 +257,7 @@ _add26(L, {
     ],
     "youdo": [
         _S(["Build the model house with real shapes: a square, a triangle roof, a circle window.", "Put it next to each copy.", "Look for the missing or wrong shape."],
-           ["Tick each shape in a copy that matches the model.", "The copy with 3 ticks is the same: the round window."],
+           ["Check off each shape in a copy that matches the model.", "The copy with 3 tick marks is the same: the round window."],
            "“Same shapes in the same places. This copy has a circle window, like the model.”", S(shapes=["square", "triangle", "circle"])),
         _S(["Give the real boat shapes in red, brown and yellow.", "Put each one on the outline copy, matching the model."],
            ["Point to a shape in the model. Say its color.", "Color the same shape in the copy that color: red, brown, yellow."],

@@ -1,4 +1,4 @@
-"""Shared drawings for batch yb13 (G3 partition decimals, flexibly partition decimals, describe position using
+"""Shared drawings for batch yb13 (G3 break apart decimals, break apart decimals in different ways, describe position using
 coordinates, plot coordinates; G4 read and plot coordinates, problem solving with coordinates; G4 fraction upgrades).
 Not a lesson (the leading underscore stops auto-loading).
 

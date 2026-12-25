@@ -569,7 +569,7 @@
   {
    "type": "partition",
    "grades": "G3",
-   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^\\| Partition \\d+\\. \\d+ = \\+$)",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^\\| Break apart \\d+\\. \\d+ = \\+$)",
    "note": "borrowed from multdiv_rules.json: a bare sum"
   },
   {
@@ -617,7 +617,7 @@
   {
    "type": "multdiv_area",
    "grades": "G3 G4",
-   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:area model|Partition 1\\d into 10 and|Partition 12 into 10 and 2|Split 1[12] into 10|Split each row into 10 and 1|Split 11 into 10|Split both numbers)",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:area model|Break apart 1\\d into 10 and|Break apart 12 into 10 and 2|Split 1[12] into 10|Split each row into 10 and 1|Split 11 into 10|Split both numbers)",
    "note": "borrowed from multdiv_rules.json: a bare sum"
   },
   {
@@ -647,7 +647,7 @@
   {
    "type": "multdiv_divide",
    "grades": "G3 G4 G5",
-   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:\\b\\d{1,2},\\d{3} ÷ \\d|\\b\\d{3} ÷ \\d|long division|short division|Find \\d\\d ÷ \\d\\.|Partition \\d+\\. Then divide|Read one row\\. Find|partitions \\d+ into \\d+ and \\d+ to divide|one place at a time|part-whole model: \\d+ ÷|^[2-9]\\d ÷ \\d( \\||\\. Use the counters))",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:\\b\\d{1,2},\\d{3} ÷ \\d|\\b\\d{3} ÷ \\d|long division|short division|Find \\d\\d ÷ \\d\\.|Break apart \\d+\\. Then divide|Read one row\\. Find|breaks apart \\d+ into \\d+ and \\d+ to divide|one place at a time|part-whole model: \\d+ ÷|^[2-9]\\d ÷ \\d( \\||\\. Use the counters))",
    "note": "borrowed from multdiv_rules.json: a bare sum"
   },
   {

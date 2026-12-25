@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Partition a mixed number",
+  "subtitle": "Break apart a mixed number",
   "grade": "G3",
   "minutes": 4,
   "teacher": {
@@ -21,13 +21,13 @@
   {
    "id": "G3_Partition_a_mixed_number-exit-1",
    "n": 1,
-   "prompt": "Partition 4 2/3 into a whole number and a fraction.",
+   "prompt": "Break apart 4 2/3 into a whole number and a fraction.",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Partition 4 2/3 into a whole number and a fraction.\" Point to the picture.",
+   "read_aloud": "Say: \"Break apart 4 2/3 into a whole number and a fraction.\" Point to the picture.",
    "ccss": "3.NF.A.1, 4.NF.B.3",
    "source_lesson": {
-    "title": "Partition a mixed number",
+    "title": "Break apart a mixed number",
     "url": "lessons/g3-partition-a-mixed-number/",
     "problem": "Exit 1"
    },
@@ -50,7 +50,7 @@
    "read_aloud": "Say: \"Complete.\" Point to the picture.",
    "ccss": "3.NF.A.1, 4.NF.B.3",
    "source_lesson": {
-    "title": "Partition a mixed number",
+    "title": "Break apart a mixed number",
     "url": "lessons/g3-partition-a-mixed-number/",
     "problem": "Exit 2"
    },

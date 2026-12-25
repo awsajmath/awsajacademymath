@@ -16,19 +16,19 @@
    ],
    "fix": [
     [
-     "a cuboid",
+     "a rectangular prism",
      "a triangular prism"
     ],
     [
-     "the cuboid",
+     "the rectangular prism",
      "the triangular prism"
     ],
     [
-     "real cuboid",
+     "real rectangular prism",
      "real triangular prism"
     ],
     [
-     "[cuboid]",
+     "[rectangular prism]",
      "[triangular prism]"
     ],
     [
@@ -36,7 +36,7 @@
      "[c]"
     ],
     [
-     "b) cuboid",
+     "b) rectangular prism",
      "c) triangular prism"
     ],
     [
@@ -52,7 +52,7 @@
     "goal": "We decide: the 3D shape with 3 rectangles and 2 triangles.",
     "steps": [
      "Count the faces: 3 + 2 = 5 faces.",
-     "A cube and a cuboid have 6 faces. They have no triangles.",
+     "A cube and a rectangular prism have 6 faces. They have no triangles.",
      "So circle triangular prism. 3 rectangles and 2 triangles fold into a triangular prism."
     ],
     "why": "A triangular prism has 5 faces: 3 rectangles and 2 triangles.",
@@ -74,7 +74,7 @@
     "prompt": "Point to the name of the 3D shape.",
     "choices": [
      "cube",
-     "cuboid",
+     "rectangular prism",
      "triangular prism"
     ],
     "answer": "triangular prism",
@@ -145,7 +145,7 @@
        [
         "sol",
         "cuboid",
-        "cuboid: 6 faces"
+        "rectangular prism: 6 faces"
        ]
       ]
      ]
@@ -179,7 +179,7 @@
      ],
      "rows": [
       "cube",
-      "cuboid",
+      "rectangular prism",
       "triangular prism"
      ],
      "data": [
@@ -216,7 +216,7 @@
         "0"
        ],
        [
-        "cuboid",
+        "rectangular prism",
         "2",
         "4",
         "0"
@@ -240,7 +240,7 @@
       "say": [
        "The net has {3 rectangles} and {2 triangles}.",
        "Look at the faces of each shape in the table. Find the same numbers.",
-       "A cube and a cuboid have no triangles. They |do not match|.",
+       "A cube and a rectangular prism have no triangles. They |do not match|.",
        "The net makes [a triangular prism]. // A triangular prism has 5 faces: 3 rectangles and 2 triangles. // *3* rectangles, *2* triangles: a triangular prism."
       ],
       "eq": [

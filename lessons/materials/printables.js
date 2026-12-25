@@ -302,7 +302,7 @@
   function nets() {
     const out = [], F1 = '#e2edf9', F2 = '#fdf3cf';
     out.push(boxNet(60, 34, 44, 44, 44, 'Net of a cube (4.4 cm)'));
-    out.push(boxNet(40, 34, 36, 70, 46, 'Net of a cuboid (7 cm by 3.6 cm by 4.6 cm)'));
+    out.push(boxNet(40, 34, 36, 70, 46, 'Net of a rectangular prism (7 cm by 3.6 cm by 4.6 cm)'));
     { const s = 50, L = 110, th = s * Math.sqrt(3) / 2, x = (297 - L) / 2, y = 30; // triangular prism: 3 rectangles stacked, a triangle left and right of the middle one
       const f = [R(x, y, L, s, F1), R(x, y + s, L, s, F2), R(x, y + 2 * s, L, s, F1),
         { pts: [[x, y + s], [x, y + 2 * s], [x - th, y + 1.5 * s]], f: F2 }, { pts: [[x + L, y + s], [x + L, y + 2 * s], [x + L + th, y + 1.5 * s]], f: F2 }];
@@ -436,7 +436,7 @@
         `<path d="M${jx + jw} ${jy + 12} q16 0 16 22 q0 22 -16 22" fill="none" stroke="${C.ink}" stroke-width="2.4"/>`;
       for (let ml = 0; ml <= 1000; ml += 50) { const ty = jy + jh - ml / 1000 * (jh - 6), big = ml % 100 === 0;
         b += ln(jx, ty, jx + (big ? 8 : 5), ty, { sw: big ? 0.5 : 0.3 }); if (big) b += tx(jx + 10, ty + 1.3, ml === 1000 ? '1,000 ml' : ml, 3.2, { a: 'start' }); }
-      return b + tx(x + w / 2, y + h - 6, 'Color the water up to the line.', 3.6); }), { title: 'Jug picture cards (0 to 1,000 ml)', how: CUT })];
+      return b + tx(x + w / 2, y + h - 6, 'Color the water up to the line.', 3.6); }), { title: 'Pitcher picture cards (0 to 1,000 ml)', how: CUT })];
   }
   // 31. Balance scale picture cards (no real weighing): a pan balance and a kitchen scale (0 to 1 kg)
   function balanceCards() {
@@ -533,7 +533,7 @@
     pv_counters:  { name: 'Place value counters', pages: pvCounters, perSheet: 108, unit: 'counters', variants: ['whole', 'decimal'] },
     fraction_circles: { name: 'Fraction circles', pages: fractionCircles, perSheet: 1, unit: 'sets' },
     shapes_2d:    { name: '2D shape cards', pages: shapeCards, perSheet: 12, unit: 'shapes' },
-    shapes_3d:    { name: '3D shape nets', pages: nets, perSheet: 6, unit: 'shapes', note: '6 nets: cube, cuboid, prism, pyramid, cylinder, cone. Print on card.' },
+    shapes_3d:    { name: '3D shape nets', pages: nets, perSheet: 6, unit: 'shapes', note: '6 nets: cube, rectangular prism, prism, pyramid, cylinder, cone. Print on card.' },
     geoboard:     { name: 'Geoboard dot paper', pages: geoboardDots, perSheet: 6, unit: 'boards' },
     angle_tools:  { name: 'Right-angle checkers / paper protractors', pages: angleTools, perSheet: v => v === 'protractor' ? 2 : 20, unit: 'tools', variants: ['checker', 'protractor'] },
     thermometer:  { name: 'Paper thermometer', pages: thermometer, perSheet: 1, unit: 'thermometers' },
@@ -544,7 +544,7 @@
     plates:       { name: 'Group mats (6 plates)', pages: groupMats, perSheet: 6, unit: 'plates' },
     mult_chart:   { name: 'Multiplication chart', pages: multChart, perSheet: 1, unit: 'charts' },
     objects:      { name: 'Picture counters to count and sort', pages: pictureCounters, perSheet: 108, unit: 'objects' },
-    containers:   { name: 'Jug picture cards', pages: jugCards, perSheet: 4, unit: 'cards' },
+    containers:   { name: 'Pitcher picture cards', pages: jugCards, perSheet: 4, unit: 'cards' },
     balance:      { name: 'Scale picture cards', pages: balanceCards, perSheet: 2, unit: 'scales', note: '2 balance scales + 2 kitchen scales a page' },
     whiteboard:   { name: 'Write-on cards (laminate)', pages: blankCards, perSheet: 2, unit: 'cards' },
     bead_string:  { name: 'Bead strips / bead frame', pages: beadStrips, perSheet: v => v === '100' ? 1 : 8, unit: 'strings', variants: ['20', '100'] },

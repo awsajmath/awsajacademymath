@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 40 + 30?", "look_for": {"right": "1: 15 · 2: 52 · 3: 20 · 4: 70", "mistake": "Box 1: writes 14, counting 7 again."}},
   {"n": 4, "say": "Look at our path: today we measure volume in milliliters.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to compare how much is in a container.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about volume.", "ask": "Which glass is full?", "look_for": {"right": "5: A · 6: 40 · 7: 45", "mistake": "7: writes 405: puts 40 and 5 side by side."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "What is 40 + 5?", "look_for": {"right": "5: A · 6: 40 · 7: 45", "mistake": "5: picks B: mixes up full and empty."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "What is 40 + 5?", "look_for": {"right": "5: A · 6: 40 · 7: 45", "mistake": "5: picks B: mixes up full and empty."}},
   {"n": 7, "say": "Find what each line is worth, then read the water level.", "ask": "If each line is 10 mL, what are 4 lines?", "look_for": {"right": "40 mL.", "mistake": "Says 4 mL, counting each line as 1."}},
   {"n": 8, "say": "Find what each line is worth.", "ask": "What is each line worth?", "look_for": {"right": "80 mL", "mistake": "Writes 70 mL: reads the line under the water."}},
   {"n": 9, "say": "The water is between two numbered lines.", "ask": "Is it halfway between 40 and 50?", "look_for": {"right": "45 mL", "mistake": "Writes 40 mL, reading the line under."}},

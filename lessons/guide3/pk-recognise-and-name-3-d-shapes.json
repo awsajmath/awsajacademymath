@@ -78,7 +78,7 @@
    "say": "I hold the shape and feel its faces.",
    "ask": "What is this shape?",
    "look_for": {
-    "right": "This shape is a cuboid. It has flat faces.",
+    "right": "This shape is a rectangular prism. It has flat faces.",
     "mistake": "Calls it a rectangle, but a rectangle is flat."
    }
   },
@@ -186,8 +186,8 @@
    "say": "Match each thing to its shape.",
    "ask": "What shape is the can?",
    "look_for": {
-    "right": "Can to cylinder, ball to sphere, box to cuboid.",
-    "mistake": "Joins the can to the cuboid: both look tall."
+    "right": "Can to cylinder, ball to sphere, box to rectangular prism.",
+    "mistake": "Joins the can to the rectangular prism: both look tall."
    }
   }
  ]

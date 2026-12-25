@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What times 3 makes 6?",
    "look_for": {
     "right": "5: 10 cm · 6: 2 · 7: 3",

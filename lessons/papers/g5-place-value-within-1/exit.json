@@ -44,10 +44,10 @@
   {
    "id": "G5_Place_value_within_1-exit-2",
    "n": 2,
-   "prompt": "Partition 0.573.",
+   "prompt": "Break apart 0.573.",
    "kind": "text",
    "answer_line": "0.573 = ___ + ___ + ___",
-   "read_aloud": "Say: \"Partition 0.573.\"",
+   "read_aloud": "Say: \"Break apart 0.573.\"",
    "ccss": "5.NBT.A.1, 5.NBT.A.3",
    "source_lesson": {
     "title": "Place value within 1",
@@ -58,7 +58,7 @@
    "answer_full": "0.5 + 0.07 + 0.003",
    "work": "<p class=\"big\">0.573 = <span class=\"box sm\"></span> + <span class=\"box sm\"></span> + <span class=\"box sm\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we partition.",
+    "introduce": "In this problem we break apart.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud."
    }

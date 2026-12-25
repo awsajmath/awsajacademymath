@@ -26,7 +26,7 @@ L = dict(
         dict(low=dict(q=f'Write &lt;, &gt; or =.<p class="big">5/8 {SBOX} 7/8</p>', a="&lt;", slide="Write <, > or =: 5/8 ○ 7/8"),
              high=dict(q=f'Write &lt;, &gt; or =.<p class="big">3/4 {SBOX} 3/6</p>', a="&gt; (quarters are bigger than sixths)", slide="Write <, > or =: 3/4 ○ 3/6")),
         dict(low=dict(q=f'Lunch starts at 12:10. It lasts 25 minutes. It ends at<p class="big">{SBOX}</p>', a="12:35", slide="Lunch starts at 12:10. It lasts 25 minutes. It ends at ___"),
-             high=dict(q=f'A film starts at 11:50 a.m. It lasts 35 minutes. It ends at<p class="big">{SBOX}</p>', a="12:25 p.m.", slide="A film starts at 11:50 a.m. It lasts 35 minutes. It ends at ___")),
+             high=dict(q=f'A movie starts at 11:50 a.m. It lasts 35 minutes. It ends at<p class="big">{SBOX}</p>', a="12:25 p.m.", slide="A movie starts at 11:50 a.m. It lasts 35 minutes. It ends at ___")),
         dict(low=dict(q=f'2 quarters + 1 dime + 3 pennies =<p class="big">{SBOX}¢</p>', a="63¢", slide="2 quarters + 1 dime + 3 pennies = ___¢"),
              high=dict(q=f'You have 3 quarters. A drink costs 90¢. How much more do you need?<p class="big">{SBOX}¢</p>', a="15¢", slide="You have 3 quarters. A drink costs 90¢. How much more do you need?")),
         dict(low=dict(q=f'How many right angles does a rectangle have?<p class="big">{SBOX}</p>', a="4", slide="How many right angles does a rectangle have? ___"),

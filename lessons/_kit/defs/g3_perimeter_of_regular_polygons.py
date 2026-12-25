@@ -226,7 +226,7 @@ _SUP = {
     "ido": [PER(3, 5, ideas="Add first: 5 + 5 + 5. Then say 3 × 5."), PER(5, 4, "m", "Add 4 + 4 + 4 + 4 + 4 first. Then show 5 × 4."), PER(6, 4)],
     "wedo": [PER(8, 3),
              SP(["Measure each side of the 4 shape cards with a paper strip.", "Check the corners with a square corner.", "All sides and all angles equal: A and C."],
-                ["Mark equal sides with a tick.", "Mark equal angles with an arc.", "Circle the shapes with all ticks and all arcs the same."],
+                ["Mark equal sides with a tick mark.", "Mark equal angles with an arc.", "Circle the shapes with all tick marks and all arcs the same."],
                 "“Regular: all sides equal AND all angles equal.”", "Do the square first: sides equal, corners square.", [{"k": "shapes2d", "shapes": ["equilateral triangle", "rectangle", "square", "pentagon"], "show": ["sides", "angles"]}]),
              BACK(6, 24),
              SP(["Make the shape with 4 equal straws.", "Push it flat: the sides stay equal, the angles change.", "Compare a corner with a square corner: not the same."],

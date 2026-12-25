@@ -231,7 +231,7 @@ for p, g in zip(L["wedo"], [
         watch="Counting from 0 each time for the mm. Response: “Start at 3 cm. Count only the small spaces after it.”"),
     _gd(intro="In this problem we draw a line 5 cm and 6 mm long with a real ruler.",
         steps=["Put a dot at 0 on your real ruler.", "Count 5 cm.", "Count on 6 small spaces. Put a dot.", "Join the dots with the ruler."],
-        tools=[RU(56)], point="Drawing a length is measuring backwards: start at 0, stop at 5 cm and 6 mm. Use a real ruler: it is true size.",
+        tools=[RU(56)], point="Drawing a length is measuring backward: start at 0, stop at 5 cm and 6 mm. Use a real ruler: it is true size.",
         say="“Where do you start? Where do you stop?”", student="“My line is 5 cm and 6 mm long.”",
         ell="Teach “dot” and “join”. Frame: “I start at 0. I stop at ___.”", tier2="Hold the ruler for the student; they draw the dots.",
         watch="Starting the line at the ruler's edge. Response: “Put your dot at 0, not at the edge.”"),

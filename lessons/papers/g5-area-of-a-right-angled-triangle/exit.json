@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Area of a right-angled triangle",
+  "subtitle": "Area of a right triangle",
   "grade": "G5",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"Find the area of the triangle.\" Point to the picture.",
    "ccss": "3.MD.C.7",
    "source_lesson": {
-    "title": "Area of a right-angled triangle",
+    "title": "Area of a right triangle",
     "url": "lessons/g5-area-of-a-right-angled-triangle/",
     "problem": "Exit 1"
    },
@@ -44,13 +44,13 @@
   {
    "id": "G5_Area_of_a_right_angled_triangle-exit-2",
    "n": 2,
-   "prompt": "A right-angled triangle has a base of 5 cm and a height of 4 cm. Find the area.",
+   "prompt": "A right triangle has a base of 5 cm and a height of 4 cm. Find the area.",
    "kind": "text",
    "answer_line": "Area = ___ square cm",
-   "read_aloud": "Say: \"A right-angled triangle has a base of 5 cm and a height of 4 cm. Find the area.\"",
+   "read_aloud": "Say: \"A right triangle has a base of 5 cm and a height of 4 cm. Find the area.\"",
    "ccss": "3.MD.C.7",
    "source_lesson": {
-    "title": "Area of a right-angled triangle",
+    "title": "Area of a right triangle",
     "url": "lessons/g5-area-of-a-right-angled-triangle/",
     "problem": "Exit 2"
    },

@@ -21,10 +21,10 @@
   {
    "id": "G5_Recipes-exit-1",
    "n": 1,
-   "prompt": "Flapjacks for 10 use 200 g butter and 360 g oats. Find the amounts for 5 flapjacks.",
+   "prompt": "Oat bars for 10 use 200 g butter and 360 g oats. Find the amounts for 5 oat bars.",
    "kind": "text",
    "answer_line": "___ g butter\n___ g oats",
-   "read_aloud": "Say: \"Flapjacks for 10 use 200 g butter and 360 g oats. Find the amounts for 5 flapjacks.\"",
+   "read_aloud": "Say: \"Oat bars for 10 use 200 g butter and 360 g oats. Find the amounts for 5 oat bars.\"",
    "ccss": "6.RP.A.3",
    "source_lesson": {
     "title": "Recipes",

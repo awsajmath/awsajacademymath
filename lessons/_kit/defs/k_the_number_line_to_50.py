@@ -296,7 +296,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count cars.", steps=["Touch each car.", "Say one number for each car.", "Write 8."],
         point="The last number we say tells how many: 8.", ell="Frame: “There are 8 cars.”", tier2="Put a counter on each car.",
         watch="Counting a car twice. Response: “Touch each car once.”", tools=[{"k": "objects", "kind": "car", "n": 8}],
-        support=S(["Put 8 toy cars in 2 rows of 4.", "Move each one as you count: 1 to 8."], ["Draw 8 dots.", "Tick each dot as you count."], "“The last number tells how many: 8.”",
+        support=S(["Put 8 toy cars in 2 rows of 4.", "Move each one as you count: 1 to 8."], ["Draw 8 dots.", "Check off each dot as you count."], "“The last number tells how many: 8.”",
                   [{"k": "objects", "kind": "car", "n": 8}, {"k": "tenframe", "count": 8}])),
     _gd(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Count the sides: 3 is a triangle.", "Circle it."],
         point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”", tier2="Trace each shape with a finger.",

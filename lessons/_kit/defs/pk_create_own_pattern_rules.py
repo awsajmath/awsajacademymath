@@ -285,7 +285,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the stars.", steps=["Touch each star.", "Say one number for each star.", "The last number is how many: 6."],
           point="The last number we say tells how many: 6 stars, 2 rows of 3.", ell="Frame: “There are 6 stars.”", tier2="Put a counter on each star.",
           watch="Counting a star twice. Response: “Touch each star once.”", tools=[{"k": "objects", "kind": "star", "n": 6}],
-          support=_S(["Put a counter on each star.", "Move each one as you count: 1 to 6."], ["Draw 6 dots.", "Tick each dot as you count."],
+          support=_S(["Put a counter on each star.", "Move each one as you count: 1 to 6."], ["Draw 6 dots.", "Check off each dot as you count."],
                      "“The last number tells how many: 6.”", [{"k": "objects", "kind": "star", "n": 6}, {"k": "dotcards", "n": 6}])),
     _gd26(intro="In this box we find the double.", steps=["Count the spots on one wing.", "Count the spots on the other wing.", "Same? Circle it."],
           point="A double has the same number on each side: 3 and 3.", ell="Frame: “3 and 3. It is a double.”", tier2="Put counters on each wing.",

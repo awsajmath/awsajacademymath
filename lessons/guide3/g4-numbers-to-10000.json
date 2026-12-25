@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the value of the 4 in 348?",
    "look_for": {
     "right": "5: 253 · 6: 40 · 7: 165",

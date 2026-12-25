@@ -8,7 +8,7 @@ its own You Do and exit questions (lessons/_kit/defs/pk_*.py), as pictures to ci
   size        circle the big (small) one; the biggest (smallest) of 3
   length      circle the long (short) one; the longer, the longest (lined up at a start line)
   height      circle the tall (short) tower; the taller, the tallest
-  capacity    circle the full glass; count the stones in the jug; circle the one that holds more (the most)
+  capacity    circle the full glass; count the stones in the pitcher; circle the one that holds more (the most)
   mass        circle the heavy one; circle the scale that shows the heavier one (the heavier side goes down)
   balance     the scale is balanced: count the cubes; circle the scale that is balanced
   day, night  circle the night sky; circle what we do at night (in the day)
@@ -32,7 +32,7 @@ SKILLS = {
     'pk_size': 'circle the big (small) one; the biggest (smallest) of 3 (PK)',
     'pk_long': 'circle the long (short) one; the longer, the longest strip from a start line (PK)',
     'pk_tall': 'circle the tall (short) tower; the taller, the tallest (PK)',
-    'pk_holds': 'circle the full glass; count the stones in a jug; the one that holds more (the most) (PK)',
+    'pk_holds': 'circle the full glass; count the stones in a pitcher; the one that holds more (the most) (PK)',
     'pk_heavy': 'circle the heavy one; the scale that shows which is heavier (PK)',
     'pk_balance': 'a balanced scale: count the cubes; circle the scale that is balanced (PK)',
     'pk_daynight': 'circle the night (day) sky; what we do at night (in the day) (PK)',
@@ -173,10 +173,10 @@ def holds(grade, level, rng, title):
         if not sup and rng.random() < .5:
             n = rng.randint(3, 6)
             pic = M.jug(n)
-            return mk('pk_holds', grade, level, 'Count the stones in the jug. Circle the number.', nums(rng, n, [n + 1, n - 1, n + 2], 3), pic,
-                      'Look at the jug. Count the stones in it. How many? Circle the number.', dict(v='stones'),
+            return mk('pk_holds', grade, level, 'Count the stones in the pitcher. Circle the number.', nums(rng, n, [n + 1, n - 1, n + 2], 3), pic,
+                      'Look at the pitcher. Count the stones in it. How many? Circle the number.', dict(v='stones'),
                       mistakes=f'{n - 1} or {n + 1}: a counting slip.', say='Touch each stone and count.',
-                      stuck=f'Fill a real jug with stones. Count them as you take them out. Reteach: {title} (PK).',
+                      stuck=f'Fill a real pitcher with stones. Count them as you take them out. Reteach: {title} (PK).',
                       ell=f'Say "{n} stones". Show {n} fingers.', tier2='Mark each stone with a dot as you count.',
                       steps=[S('Touch each stone.', ', '.join(str(i) for i in range(1, n + 1))), S(f'There are {n}.', n), S(f'Circle {n}.', n)], min_h=26)
         want = rng.choice(['full', 'empty'])

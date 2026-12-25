@@ -169,7 +169,7 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(point="Read the parts from pictures; find the whole.", steps=["Count the bees: 5.", "Count the ants: 1.", "Count all the bugs: 6.", "Write 6 in the whole."],
         tell="“Bees are one part. The ant is the other part. All the bugs are the whole.”", ell="Point and name: bee, ant, bugs. Frame: “There are 5 bees and 1 ant.”",
-        tier2="Tick each bug as you count it.", watch="Writing 5 in the whole. Response: “Count the ant too.”"),
+        tier2="Check off each bug as you count it.", watch="Writing 5 in the whole. Response: “Count the ant too.”"),
     _gd(point="Draw counters in the whole.", steps=["Count each part.", "Draw the same counters in the whole.", "Count the whole: 3.", "Write the stem."],
         tell="“Draw every counter from both parts in the whole.”", ell="Frame: “1 is a part. 2 is a part. The whole is 3.”",
         tier2="Put real counters on the parts, then slide them up.", watch="Drawing only 2. Response: “Look at both parts.”"),

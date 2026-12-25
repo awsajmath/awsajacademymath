@@ -74,7 +74,7 @@
   "answer": "The order is 1 L, 750 mL, 300 mL."
  },
  "youdo-3": {
-  "goal": "We decide: which jug has more water?",
+  "goal": "We decide: which pitcher has more water?",
   "steps": [
    "Read the numbers, not the height.",
    "Read the water line in A: 700 mL.",
@@ -149,29 +149,29 @@
   "answer": "1 L is the greatest."
  },
  "ido-0": {
-  "goal": "We find: the capacity and the volume of the jug.",
+  "goal": "We find: the capacity and the volume of the pitcher.",
   "steps": [
-   "Capacity is how much the jug can hold. Read the top mark.",
-   "Volume is the water in the jug now. Read the mark at the top of the water.",
+   "Capacity is how much the pitcher can hold. Read the top mark.",
+   "Volume is the water in the pitcher now. Read the mark at the top of the water.",
    "So the capacity is 1,000 mL. The volume is 600 mL."
   ],
-  "why": "The capacity is the most the jug holds. The volume is the water in it now.",
+  "why": "The capacity is the most the pitcher holds. The volume is the water in it now.",
   "say": [
    "Capacity is the top mark.",
    "Volume is the water line."
   ],
   "answer": "The capacity is 1,000 mL and the volume is 600 mL.",
   "pic": {
-   "fp": "1hapi32",
+   "fp": "o1p1eb",
    "make": [
-    ["Take an empty jug. Look at the marks on the side.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 0, "unit": "mL", "lab": 200, "t": ""}]}],
-    ["Point to the top mark. The jug can hold this much. This is the capacity.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 0, "unit": "mL", "lab": 200, "t": ""}]}],
-    ["Pour some water into the jug. The amount of water is the volume.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 600, "unit": "mL", "lab": 200, "t": ""}]}]
+    ["Take an empty pitcher. Look at the marks on the side.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 0, "unit": "mL", "lab": 200, "t": ""}]}],
+    ["Point to the top mark. The pitcher can hold this much. This is the capacity.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 0, "unit": "mL", "lab": 200, "t": ""}]}],
+    ["Pour some water into the pitcher. The amount of water is the volume.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 600, "unit": "mL", "lab": 200, "t": ""}]}]
    ],
    "see": [
-    ["Look at the jug. The numbers show mL.", {"k": "own"}],
-    ["Capacity is how much the jug can hold. Look at the top mark.", {"k": "own", "marks": [["ring", -6, 30, 118, 38]], "crop": [-24, 0, 360, 340]}],
-    ["Volume is how much water is in the jug now. Look at the top of the water.", {"k": "own", "marks": [["ring", 12, 131, 260, 38]], "crop": [-24, 0, 360, 340]}],
+    ["Look at the pitcher. The numbers show mL.", {"k": "own"}],
+    ["Capacity is how much the pitcher can hold. Look at the top mark.", {"k": "own", "marks": [["ring", -6, 30, 118, 38]], "crop": [-24, 0, 360, 340]}],
+    ["Volume is how much water is in the pitcher now. Look at the top of the water.", {"k": "own", "marks": [["ring", 12, 131, 260, 38]], "crop": [-24, 0, 360, 340]}],
     ["So read the 2 marks. Write the capacity and the volume.", {"k": "own", "marks": [["ring", -6, 30, 118, 38], ["ring", 12, 131, 260, 38]], "crop": [-24, 0, 360, 340]}]
    ]
   }
@@ -258,10 +258,10 @@
   "keep": [{"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L = 1,000 mL"}]}, {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L"}, {"max": 1000, "step": 100, "lab": 500, "lev": 500, "unit": "mL", "t": "half a liter"}]}, [{"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 500, "unit": "mL", "t": "half a liter"}, {"max": 1000, "step": 100, "lab": 500, "lev": 400, "unit": "mL", "t": "400 mL"}]}, {"k": "pv", "cols": "H T O", "rows": [["half a liter", "500"], ["400 mL", "400"]], "hl": ["H"]}], [{"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 500, "unit": "mL", "t": "half a liter"}, {"max": 1000, "step": 100, "lab": 500, "lev": 400, "unit": "mL", "t": "400 mL"}]}, {"k": "gk", "p": [["opt", [["half a liter", "now"], "400 mL"], {"per": 4}]]}, {"k": "eq", "rows": ["half a liter = 500 mL"]}]]
  },
  "youdo-2": {
-  "goal": "We find: the capacity of the jug.",
+  "goal": "We find: the capacity of the pitcher.",
   "steps": [
-   "Capacity is the most the jug can hold.",
-   "Find the top mark on the jug.",
+   "Capacity is the most the pitcher can hold.",
+   "Find the top mark on the pitcher.",
    "So the capacity is 500 mL."
   ],
   "why": "The top mark is the capacity.",
@@ -272,16 +272,16 @@
   "answer": "The capacity is 500 mL.",
   "note": "The numbers are only in the picture; they are taken from the guide and key.",
   "pic": {
-   "fp": "8y6iyn",
+   "fp": "1pnkk5n",
    "make": [
-    ["Take an empty jug. Look at the marks on the side.", {"k": "jug", "jugs": [{"max": 500, "step": 50, "lev": 0, "unit": "mL", "lab": 100, "t": ""}]}],
-    ["Pour water up to 300. This is the volume: the water in the jug now.", {"k": "jug", "jugs": [{"max": 500, "step": 50, "lev": 300, "unit": "mL", "lab": 100, "t": ""}]}],
-    ["Can the jug hold more water? Point to the highest mark.", {"k": "jug", "jugs": [{"max": 500, "step": 50, "lev": 300, "unit": "mL", "lab": 100, "t": ""}]}]
+    ["Take an empty pitcher. Look at the marks on the side.", {"k": "jug", "jugs": [{"max": 500, "step": 50, "lev": 0, "unit": "mL", "lab": 100, "t": ""}]}],
+    ["Pour water up to 300. This is the volume: the water in the pitcher now.", {"k": "jug", "jugs": [{"max": 500, "step": 50, "lev": 300, "unit": "mL", "lab": 100, "t": ""}]}],
+    ["Can the pitcher hold more water? Point to the highest mark.", {"k": "jug", "jugs": [{"max": 500, "step": 50, "lev": 300, "unit": "mL", "lab": 100, "t": ""}]}]
    ],
    "see": [
-    ["Look at the jug. The numbers show mL.", {"k": "own"}],
+    ["Look at the pitcher. The numbers show mL.", {"k": "own"}],
     ["The water is at 300 mL. This is the volume. It is not the capacity.", {"k": "own", "marks": [["ring", 12, 131, 260, 38]], "crop": [-24, 0, 360, 340]}],
-    ["The capacity is how much the jug can hold when it is full. Go up to the top mark.", {"k": "own", "marks": [["arrow", 171, 140, 171, 58, "r"], ["line", 80, 50, 262, 50, "r"]]}],
+    ["The capacity is how much the pitcher can hold when it is full. Go up to the top mark.", {"k": "own", "marks": [["arrow", 171, 140, 171, 58, "r"], ["line", 80, 50, 262, 50, "r"]]}],
     ["So read the number at the top mark. Write the capacity.", {"k": "own", "marks": [["ring", -6, 30, 118, 38]], "crop": [-24, 0, 360, 340]}]
    ]
   }

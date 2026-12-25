@@ -6,7 +6,7 @@
    "say": "Let's read our I can sentence together.",
    "ask": "What will we learn today?",
    "look_for": {
-    "right": "We learn to add and subtract in our heads with facts we know, partitioning, and round and adjust.",
+    "right": "We learn to add and subtract in our heads with facts we know, breaking apart, and round and adjust.",
     "mistake": "Adds 100 for + 99 and forgets to take 1 back."
    }
   },
@@ -30,7 +30,7 @@
   },
   {
    "n": 4,
-   "say": "Today we add and subtract in our head with facts we know, partitioning, and round and adjust.",
+   "say": "Today we add and subtract in our head with facts we know, breaking apart, and round and adjust.",
    "ask": "What did we learn last lesson?",
    "look_for": {
     "right": "We learned to use a basic fact to multiply and divide multiples of 10.",
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the missing number in 8,030 = ___ + 30?",
    "look_for": {
     "right": "5: 16 · 6: 999 · 7: 8,000",

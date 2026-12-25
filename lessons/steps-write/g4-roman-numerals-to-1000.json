@@ -72,7 +72,7 @@
   ],
   "why": "Each part has its own numeral. We join the parts in order.",
   "say": [
-   "I partition first.",
+   "I break apart first.",
    "DC, LXXX, III.",
    "683 is DCLXXXIII."
   ],
@@ -129,7 +129,7 @@
   ],
   "why": "Each part has its own numeral. We join the parts in order. In each part that subtracts, the smaller letter goes first.",
   "say": [
-   "I partition first.",
+   "I break apart first.",
    "900 is CM. 70 is LXX.",
    "4 is IV.",
    "974 is CMLXXIV."
@@ -167,7 +167,7 @@
   ],
   "why": "Each part has its own numeral. We join the parts in order.",
   "say": [
-   "I partition first.",
+   "I break apart first.",
    "CC, XXX, VIII.",
    "238 is CCXXXVIII."
   ],
@@ -187,7 +187,7 @@
   ],
   "why": "Each part has its own numeral. We join the parts in order. In each part that subtracts, the smaller letter goes first.",
   "say": [
-   "I partition first.",
+   "I break apart first.",
    "CD, L, VI.",
    "456 is CDLVI."
   ],

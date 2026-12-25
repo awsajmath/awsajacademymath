@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Partition the whole",
+  "subtitle": "Break apart the whole",
   "grade": "G2",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"Complete.\" Point to the picture.",
    "ccss": "4.NF.B.3",
    "source_lesson": {
-    "title": "Partition the whole",
+    "title": "Break apart the whole",
     "url": "lessons/g2-partition-the-whole/",
     "problem": "Exit 1"
    },
@@ -50,7 +50,7 @@
    "read_aloud": "Say: \"True or false? When the numerator and the denominator are the same, the fraction is 1.\"",
    "ccss": "4.NF.B.3",
    "source_lesson": {
-    "title": "Partition the whole",
+    "title": "Break apart the whole",
     "url": "lessons/g2-partition-the-whole/",
     "problem": "Exit 2"
    },

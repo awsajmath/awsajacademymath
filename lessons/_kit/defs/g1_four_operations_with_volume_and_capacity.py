@@ -72,7 +72,7 @@ L = dict(
              work=fr("70 mL − 20 mL = {B} mL"), a="50 mL"),
         dict(stars=1, wide=True, prompt="Find the total volume of milk.", svg=bottles(10, "2 L", w=56, h=124, gap=14, per=10, fs=22),
              work=fr("10 × 2 L = {B} L"), a="20 L"),
-        dict(stars=2, prompt="A jug has 45&nbsp;mL. Ali adds 32&nbsp;mL. Add in columns.", svg=col_sum(45, 32), a="77 mL"),
+        dict(stars=2, prompt="A pitcher has 45&nbsp;mL. Ali adds 32&nbsp;mL. Add in columns.", svg=col_sum(45, 32), a="77 mL"),
         dict(stars=2, prompt="A spoon holds 5&nbsp;mL. Amal pours 5 spoons into the beaker. Draw a line to show the juice.",
              svg=beaker(None, label_every=20, h=220, w=130, write=True), work=fr("5 × 5 mL = {B} mL"), a="25 mL: a line at 25 mL"),
         dict(stars=2, prompt="Circle all that are equal to 20&nbsp;L.", work=choices(["4 × 5 L", "10 × 2 L", "15 L + 5 L", "30 L − 5 L"]),
@@ -100,7 +100,7 @@ L["guide"] = guide(
     avoid="Converting between L and mL; comparing levels on different scales as if equal.",
     strands=["addition facts (fluency)", "temperature (last week)", "subtract tens (last term)", "count in 5s (last month)"],
     checks=["The beaker shows 40 mL.", "70 + 15 = 85.", "30 ÷ 2 = 15."],
-    gate="if children cannot read the beaker, stop. Pour 50 mL and 20 mL into one jug, read the new level, then pour 10 mL away.",
+    gate="if children cannot read the beaker, stop. Pour 50 mL and 20 mL into one pitcher, read the new level, then pour 10 mL away.",
     vocab=[("volume", "how much liquid is in a container"), ("total", "all of it added together"),
            ("difference", "how much more one has than the other")],
     words=["“Read the scale first. What is each line worth?”", "“Are we finding the total, the difference, or how much each?”",
@@ -115,9 +115,9 @@ L["guide"] = guide(
     indep="Check every child's first ★ problem within 2 minutes. Read each problem aloud. 2-step problems have a grid to work on.",
     skip="Protect: read the scale, then add and subtract volumes. Leave the 2-step problems (★★★) until 1 step is secure.",
     exits=["85 mL and 15 mL.", "8 L (4 × 2)."],
-    show="Show jugs A 50 mL, B 20 mL, C 30 mL. “Can 2 children share the juice equally?” 100 ÷ 2 = 50 mL each: True.",
+    show="Show pitchers A 50 mL, B 20 mL, C 30 mL. “Can 2 children share the juice equally?” 100 ÷ 2 = 50 mL each: True.",
     stems="“To find the total volume, I add the volumes.” “The difference is ___ mL.” “There are ___ groups of ___, so I multiply.” “I share it into 2 equal parts, so ___ each.”",
-    support="Measuring jugs and water, base 10, bottles, a bar model mat, a number line to 100.",
+    support="Measuring pitchers and water, base 10, bottles, a bar model mat, a number line to 100.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: volume, total and difference.",
                       point="Volume is how much liquid is in a container. We read the scale first. Then the question tells us what to do: total means put together (add), difference means compare (subtract).",
@@ -209,12 +209,12 @@ def S(concrete, visual, say, tools, ideas=None):
 
 
 def TOT(a, b):
-    return S([f"Pour {a} mL into one measuring jug and {b} mL into another.", "Build each amount with base 10: tens and ones.", f"Pour them together. Read the jug: {a + b} mL."],
+    return S([f"Pour {a} mL into one measuring pitcher and {b} mL into another.", "Build each amount with base 10: tens and ones.", f"Pour them together. Read the pitcher: {a + b} mL."],
              [f"Draw a bar model: {a} and {b} are the parts.", f"Add tens, then ones: {a + b}."], f"“Total means put together. {a} mL and {b} mL make {a + b} mL.”", [JUG(a + b), BAR("?", [a, b])])
 
 
 def DIF(a, b):
-    return S([f"Fill one jug to {a} mL and one to {b} mL.", "Stand them side by side.", f"Count up from {b} to {a}: {a - b} mL."],
+    return S([f"Fill one pitcher to {a} mL and one to {b} mL.", "Stand them side by side.", f"Count up from {b} to {a}: {a - b} mL."],
              ["Draw 2 bars, one under the other.", f"Ring the gap: {a} − {b} = {a - b}."], f"“How much more is the gap: {a - b} mL.”", [BAR(a, [b, "?"]), JUG(a)])
 
 
@@ -226,14 +226,14 @@ def MUL(n, each, u="L"):
 
 def TWO(a, b, c):
     t = a + b
-    return S([f"Pour {a} mL and {b} mL into one jug: {t} mL.", f"Pour {c} mL out.", f"Read what is left: {t - c} mL."],
+    return S([f"Pour {a} mL and {b} mL into one pitcher: {t} mL.", f"Pour {c} mL out.", f"Read what is left: {t - c} mL."],
              [f"Draw a bar: {a} and {b} make {t}.", f"Under it draw {t}: {c} and the part left."], "“First put together. Then take away.”",
              [BAR(t, [a, b]), BAR(t, [c, "?"])])
 
 
 SUP = {
     "prereq": [
-        S(["Pour water into a measuring jug.", "Put a finger on each line from the bottom: 10, 20, 30, 40."], ["Draw the beaker. Write 10, 20, 30 ... on the lines.", "Mark the water at 40."], "“Each line is 10 mL.”", [JUG(40)]),
+        S(["Pour water into a measuring pitcher.", "Put a finger on each line from the bottom: 10, 20, 30, 40."], ["Draw the beaker. Write 10, 20, 30 ... on the lines.", "Mark the water at 40."], "“Each line is 10 mL.”", [JUG(40)]),
         S(["Build 70 with 7 rods and 15 with 1 rod and 5 cubes.", "Put the rods together: 8. Add the cubes: 85."], ["Draw a number line. Jump 10 from 70, then 5."], "“Add the tens, then the ones.”", [B10(70, 15), {"k": "bundles", "tens": 8, "ones": 5}]),
         S(["Take 3 ten rods. Share them onto 2 plates: 1 each, 1 left.", "Swap the last rod for 10 cubes: 5 each.", "Each plate: 15."], ["Draw a bar of 30 in 2 equal parts.", "Write 15 in each: 15 + 15 = 30."],
           "“Half of 30 is 15, because 15 + 15 = 30.”", [{"k": "equalgroups", "groups": 2, "each": 15, "total": 30}]),
@@ -245,14 +245,14 @@ SUP = {
     "youdo": [TOT(30, 50), DIF(70, 20), MUL(10, 2),
               S(["Build 45 and 32 with rods and cubes.", "Put the cubes together: 7 ones. The rods: 7 tens.", "77 mL."], ["Write 45 over 32 in columns.", "Ones first, then tens."], "“Ones with ones, tens with tens.”",
                 [B10(45, 32), JUG(77)]),
-              S(["Pour 5 spoons of 5 mL into a jug.", "Count in 5s: 5, 10, 15, 20, 25.", "Read the jug: halfway between 20 and 30."], ["Count up the beaker lines: 20, then halfway to 30.", "Draw the line at 25."],
+              S(["Pour 5 spoons of 5 mL into a pitcher.", "Count in 5s: 5, 10, 15, 20, 25.", "Read the pitcher: halfway between 20 and 30."], ["Count up the beaker lines: 20, then halfway to 30.", "Draw the line at 25."],
                 "“5 groups of 5 mL is 25 mL.”", [JUG(25), {"k": "numberline", "from": 0, "to": 30, "step": 5, "jumps": [[5 * i, 5 * i + 5, "+5"] for i in range(5)]}]),
               S(["Make each card with cubes (1 cube = 1 L).", "Count each pile: 20, 20, 20, 25."], ["Write the answer under each card.", "Circle every 20."], "“There can be more than 1 way to make 20 L.”",
                 [EQG(4, 5), EQG(10, 2)]),
               TWO(15, 68, 34),
               S(["Make 12 cubes (1 cube = 1 L).", "Take 7 away: 5. Add 6: 11.", "11, not 13."], ["Draw a number line: jump back 7 from 12, then on 6.", "Land on 11."], "“Do each step in order and check.”",
                 [{"k": "numberline", "from": 0, "to": 15, "jumps": [[12, 5, "−7"], [5, 11, "+6"]]}])],
-    "exit": [S(["Fill jug A to 50 mL and jug B to 35 mL.", "Pour them together: 85 mL.", "Stand them side by side: the gap is 15 mL."], ["Draw a bar model for the total.", "Draw 2 bars for the difference."],
+    "exit": [S(["Fill pitcher A to 50 mL and pitcher B to 35 mL.", "Pour them together: 85 mL.", "Stand them side by side: the gap is 15 mL."], ["Draw a bar model for the total.", "Draw 2 bars for the difference."],
                "“Put together: add. Difference: subtract.”", [BAR("?", [50, 35]), BAR(50, [35, "?"])]),
              MUL(4, 2)],
 }
@@ -316,7 +316,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[49, 50, 51], answer=50, correct_when='Shows 50 (the number cards): 50 mL', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 70, 'parts': [20, '?'], 'unit': 'mL'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[19, 20, 21], answer=20, correct_when='Shows 20 (the number cards): 20 L', tool={'k': 'equalgroups', 'groups': 10, 'each': 2, 'total': 20, 'item': 'liters'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[76, 77, 78], answer=77, correct_when='Shows 77 (the number cards): 77 mL', tool={'k': 'jug', 'value': 77, 'max': 100, 'step': 10, 'unit': 'ml'}),
-        dict(mode='build', prompt='Use water in the jug to show the juice.', correct_when='Builds it: 25 mL: a line at 25 mL', tool={'k': 'jug', 'value': 25, 'max': 100, 'step': 10, 'unit': 'ml'}),
+        dict(mode='build', prompt='Use water in the pitcher to show the juice.', correct_when='Builds it: 25 mL: a line at 25 mL', tool={'k': 'jug', 'value': 25, 'max': 100, 'step': 10, 'unit': 'ml'}),
         dict(mode='point', prompt='Point to all that are equal to 20 L.', correct_when='Points to 4 × 5 L, 10 × 2 L and 15 L + 5 L (30 L − 5 L = 25 L)', tool={'k': 'equalgroups', 'groups': 4, 'each': 5, 'total': 20, 'item': 'liters'}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '15 + 68 = ___ mL.', 'choices': [82, 83, 84], 'answer': 83, 'card': 'number'}, {'prompt': '___ − 34 = ... mL.', 'choices': [82, 83, 84], 'answer': 83, 'card': 'number'}, {'prompt': '83 − 34 = ___ mL.', 'choices': [48, 49, 50], 'answer': 49, 'card': 'number'}], correct_when='Says 83, 83, 34 and 49 (or holds up the cards): 83 mL; 83 − 34 = 49 mL', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 83, 'parts': [34, '?'], 'unit': 'mL'}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 12 − 7 = 5, 5 + 6 = 11 L.', tool={'k': 'numberline', 'from': 0, 'to': 15, 'jumps': [[12, 5, '−7'], [5, 11, '+6']]}),

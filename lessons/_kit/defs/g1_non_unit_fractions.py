@@ -234,7 +234,7 @@ def SHADE(n, d, what):
 add_support(L, {
     "prereq": [
         SUP(["Fold a paper strip into 3 equal parts.", "Put a counter on each part: 3."], ["Number the parts on the picture: 1, 2, 3."], "“We count the parts, not the lines.”", [FB(3, 0)]),
-        SUP(["Put a counter on each shaded part of a paper triangle.", "Count the counters: 3."], ["Tick each shaded part as you count."], "“Only the shaded parts: 3.”", [FB(4, 3)]),
+        SUP(["Put a counter on each shaded part of a paper triangle.", "Count the counters: 3."], ["Check off each shaded part as you count."], "“Only the shaded parts: 3.”", [FB(4, 3)]),
         SUP(["Cut the 2 parts out of paper.", "Lay one on the other: not the same size."], ["Draw the line in the middle: the parts do not match."], "“Equal parts are the same size. These are not.”",
             [FB(2, 0)]),
     ],

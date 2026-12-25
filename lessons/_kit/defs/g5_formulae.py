@@ -1,8 +1,8 @@
-"""Grade 5 · Formulae.
+"""Grade 5 · Formulas.
 Sources: WRM Y6 Spring Block 2 (Algebra) Step 5 teaching slides, worksheet, TA pre-teach and its Guide D teaching guide
 (Curriculum Hub). A formula is a rule with letters and an = sign that links 2 or more amounts (an expression has no =).
 Spot the rule in a table, write it in words, then in letters (c = 2s, l = 8s); say what each letter represents; meet
-familiar formulae (P = 4t, A = lw); substitute a value to find the other (c = 9h + 3, h = 4: c = 39). Prices are in
+familiar formulas (P = 4t, A = lw); substitute a value to find the other (c = 9h + 3, h = 4: c = 39). Prices are in
 Qatari riyals (QR). Pictures are our own: tables and word-to-letter strips. Test formats practiced: multiple choice,
 "circle all that apply", True / False with "Explain", multi-step problems with their own working grid. Year build yb67."""
 from defs._yb67 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, stable)
@@ -70,7 +70,7 @@ L = dict(
              work=frs("5 × 10 = {B}", "c = QR {B}"), a="50; QR 70", multistep=True),
         dict(stars=3, prompt="Majid says: “c = 9h + 3. When h = 4, c = 9 + 4 + 3 = 16.” Circle True or False. Explain.",
              work=TF + fr("9h means 9 × h, so c = {B}."), a="39; False: 9 times 4 is 36, then add 3"),
-        dict(stars=3, prompt="A square has side t. Circle all the formulae that are right.", work=choices(["P = 4t", "A = t × t", "P = t + 4", "A = 4t"]),
+        dict(stars=3, prompt="A square has side t. Circle all the formulas that are right.", work=choices(["P = 4t", "A = t × t", "P = t + 4", "A = 4t"]),
              a="P = 4t and A = t × t"),
     ],
     exit=[
@@ -88,10 +88,10 @@ L["youdo"] += [
     dict(stars=3, extra=True, prompt="A gym costs QR 10 to join. Then it costs QR 3 for each visit (v). Write a formula for the cost (c). Then find c when v = 8.",
          work=frs("c = {B}", "c = QR {B}"), a="3v + 10; QR 34", multistep=True),
 ]
-L["student_intro"] = "In this lesson we will use formulae. We say what each letter represents. Then we substitute to find the answer."
+L["student_intro"] = "In this lesson we will use formulas. We say what each letter represents. Then we substitute to find the answer."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, a number line from 6,400 to 6,500 for box 2, a 180° bar for box 3 and a 4-part bar for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 2 · Step 5 · Formulae"
+L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 2 · Step 5 · Formulas"
 L["guide_url"] = "https://drive.google.com/file/d/1hf3FPUmrBJQqTH7Mf7q6vNvtR95Y6hoL/view"
 L["guide"] = guide(
     one="A formula is a rule with an = sign that links amounts; we say what each letter represents, then substitute a known value to find the other: “In the formula ___, ___ represents ___. To find ___, I substitute ___.”",
@@ -107,15 +107,15 @@ L["guide"] = guide(
            "“Is this a formula or an expression? Where is the = sign?”", "“Which letter do you know? Which can you find?”"],
     routine="Read it. Say what each letter represents. Write the rule. Substitute. Check with 1.",
     route=["Recall substitution: a = 10, b = 4.", "Define formula: a rule with letters and an = sign.", "Table, rule in words, then letters: c = 2s.",
-           "Say what each letter represents: l = 8s, l is legs, s is spiders.", "Familiar formulae: P = 4t, A = lw.",
-           "Substitute into 2-step formulae: c = 9h + 3."],
+           "Say what each letter represents: l = 8s, l is legs, s is spiders.", "Familiar formulas: P = 4t, A = lw.",
+           "Substitute into 2-step formulas: c = 9h + 3."],
     ido_watch=["<b>Writes s = 2c:</b> “Test it: 1 square. How many circles? Which number is bigger?”",
                "<b>Reads 9h + 3 as 9 + 4 + 3:</b> “9h means 9 × h. Multiply first.”"],
     talk="Partner A says what each letter represents. Partner B substitutes and says the answer with its unit.",
     wedo_watch=["<b>Circles 3a + 1:</b> “Where is the = sign? No = sign, no formula.”", "<b>Agrees with Saad:</b> “1 spider: how many legs? So which letter is 8 times bigger?”"],
     stuck="Write the rule in words first (cost = 2 × days + 5), then swap each word for its letter.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Multi-step problems have a grid to work on.",
-    skip="Protect: say what each letter represents, substitute into a 1-step formula. Leave 2-step formulae (★★ 5, 6) until 1-step is secure.",
+    skip="Protect: say what each letter represents, substitute into a 1-step formula. Leave 2-step formulas (★★ 5, 6) until 1-step is secure.",
     exits=["c = 2k + 3 (builds a formula from words).", "c = 48 (9 × 5 + 3)."],
     show="Show Saad's “s = 8l”. “Do you agree? Test with 1 spider.” No: 1 spider has 8 legs, so l = 8s.",
     stems="“___ represents ___.” “The rule is ___.” “To find ___, I substitute ___.” “A formula has an = sign.”",
@@ -184,10 +184,10 @@ attach(L, {
         N("In this problem we find Majid's mistake.", "9h means 9 × h, not 9 + h. 9 × 4 = 36, 36 + 3 = 39.", ["1. 9 × 4 = 36.", "2. 36 + 3 = 39.", "3. Circle False."],
           "Frame: “9h means 9 × h, so c = 39.”", "Show 4 groups of 9 counters.", "Circling True. Response: “Is 9h the same as 9 + h?”",
           tell="“Check what 9h means.”", reveals="Knows 9h means multiply."),
-        N("In this problem we circle all the right formulae.", "4 equal sides: P = 4t. Area is side × side: A = t × t. P = t + 4 and A = 4t are wrong.",
+        N("In this problem we circle all the right formulas.", "4 equal sides: P = 4t. Area is side × side: A = t × t. P = t + 4 and A = 4t are wrong.",
           ["1. Draw a square, label each side t.", "2. Add the sides: 4t.", "3. Area: t × t."], "Frame: “Perimeter is ___. Area is ___.”",
           "Test with t = 3: P = 12, A = 9.", "Circling A = 4t. Response: “Test it: t = 3. Is the area 12?”",
-          tell="“Test each one with t = 3.”", reveals="Knows perimeter and area formulae."),
+          tell="“Test each one with t = 3.”", reveals="Knows perimeter and area formulas."),
         N("In this problem we substitute into w = 4c.", "c = 6 cars: 4 × 6 = 24 wheels.", ["1. Say what c represents.", "2. Write 4 × 6.", "3. 24."],
           "Frame: “w = 4 × 6.”", "Multiplication chart: the 4 column.", "Writing 10 (4 + 6). Response: “4c means 4 × c.”",
           tell="“A number next to a letter means multiply.”", tools=[MC(4)]),
@@ -308,4 +308,4 @@ _support(L, {
 ])
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
-L["enrichment"] = "Beyond the Grade 5 CCSS: Formulae with letters are Grade 6 (6.EE.A.2c)."
+L["enrichment"] = "Beyond the Grade 5 CCSS: Formulas with letters are Grade 6 (6.EE.A.2c)."

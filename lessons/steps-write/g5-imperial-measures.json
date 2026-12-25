@@ -184,31 +184,31 @@
   "answer": "7 pounds = 112 ounces."
  },
  "ido-0": {
-  "goal": "We decide: which units are imperial.",
+  "goal": "We decide: which units are customary.",
   "steps": [
    "Metric units go in 10s, 100s and 1,000s: gram, liter, kilometer.",
    "Read each unit. Find the ones that are not metric.",
    "So circle pound, ounce and inch."
   ],
-  "why": "Gram, liter and kilometer are metric. Pound, ounce and inch are imperial.",
+  "why": "Gram, liter and kilometer are metric. Pound, ounce and inch are customary.",
   "say": [
    "Metric: gram, liter, kilometer.",
-   "Imperial: pound, ounce, inch.",
-   "Circle the imperial units."
+   "Customary: pound, ounce, inch.",
+   "Circle the customary units."
   ],
   "answer": "Circle pound, ounce and inch.",
   "pic": {
-   "fp": "1299mkm",
+   "fp": "19w9k7o",
    "make": [
-    ["Fill a 1-liter jug. Read the scale. 1 liter is 1,000 milliliters.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 liter"}]}],
+    ["Fill a 1-liter pitcher. Read the scale. 1 liter is 1,000 milliliters.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 liter"}]}],
     ["Take a 1-foot ruler. Count the inches. 1 foot is 12 inches, not 10.", {"k": "rule", "hi": 12, "unit": "in"}],
     ["Look at a scale in ounces. Once around is 1 pound: 16 ounces, not 10.", {"k": "dial", "max": 16, "step": 1, "lab": 4, "unit": "ounces"}],
-    ["Put the 6 word cards on the table. Make 2 groups: metric and imperial.", [{"k": "cards", "items": ["gram", "pound", "ounce", "liter", "inch", "kilometer"], "w": 3}, {"k": "tab", "head": ["metric", "imperial"], "rows": [["?", "?"]]}]]
+    ["Put the 6 word cards on the table. Make 2 groups: metric and customary.", [{"k": "cards", "items": ["gram", "pound", "ounce", "liter", "inch", "kilometer"], "w": 3}, {"k": "tab", "head": ["metric", "customary"], "rows": [["?", "?"]]}]]
    ],
    "see": [
     ["How many small units make 1 big unit? Read the table.", {"k": "tab", "head": ["1 big unit", "small units"], "rows": [["1 kilometer", "1,000 meters"], ["1 liter", "1,000 milliliters"], ["1 kilogram", "1,000 grams"], ["1 foot", "12 inches"], ["1 pound", "16 ounces"]]}],
     ["Metric units go in 10s, 100s and 1,000s. Look at the top 3 rows.", {"k": "tab", "head": ["1 big unit", "small units"], "rows": [["1 kilometer", "1,000 meters"], ["1 liter", "1,000 milliliters"], ["1 kilogram", "1,000 grams"], ["1 foot", "12 inches"], ["1 pound", "16 ounces"]], "hr": [0, 1, 2]}],
-    ["Imperial units use other numbers, like 12 and 16. Look at the last 2 rows.", {"k": "tab", "head": ["1 big unit", "small units"], "rows": [["1 kilometer", "1,000 meters"], ["1 liter", "1,000 milliliters"], ["1 kilogram", "1,000 grams"], ["1 foot", "12 inches"], ["1 pound", "16 ounces"]], "hr": [3, 4]}],
+    ["Customary units use other numbers, like 12 and 16. Look at the last 2 rows.", {"k": "tab", "head": ["1 big unit", "small units"], "rows": [["1 kilometer", "1,000 meters"], ["1 liter", "1,000 milliliters"], ["1 kilogram", "1,000 grams"], ["1 foot", "12 inches"], ["1 pound", "16 ounces"]], "hr": [3, 4]}],
     ["Read each card. Find its unit in the table. Is its number 1,000?", [{"k": "tab", "head": ["1 big unit", "small units"], "rows": [["1 kilometer", "1,000 meters"], ["1 liter", "1,000 milliliters"], ["1 kilogram", "1,000 grams"], ["1 foot", "12 inches"], ["1 pound", "16 ounces"]]}, {"k": "cards", "items": ["gram", "pound", "ounce", "liter", "inch", "kilometer"], "w": 3}]],
     ["So circle every unit that does not go in 10s, 100s or 1,000s.", {"k": "cards", "items": ["gram", "pound", "ounce", "liter", "inch", "kilometer"], "w": 3}]
    ]
@@ -352,7 +352,7 @@
   "pic": {
    "fp": "19mu7xj",
    "make": [
-    ["Take a 1-gallon jug. Fill it with a 1-pint cup. It takes 8 cups.", {"k": "jug", "jugs": [{"max": 8, "step": 1, "lev": 8, "unit": "pt", "t": "1 gallon"}]}],
+    ["Take a 1-gallon pitcher. Fill it with a 1-pint cup. It takes 8 cups.", {"k": "jug", "jugs": [{"max": 8, "step": 1, "lev": 8, "unit": "pt", "t": "1 gallon"}]}],
     ["Make 25 cards. Each card is 1 gallon: 8 pints. 25 × 8 = 200 pints.", {"k": "grp", "n": 25, "as": "txt", "t": "8"}],
     ["You need 26 gallons. Put 1 more card. Is it more or less than 200 pints now?", {"k": "grp", "n": 26, "as": "txt", "t": "8", "ring": [25]}]
    ],
@@ -383,7 +383,7 @@
    "make": [
     ["Take a paper strip. It is the full tank: 16 gallons.", {"k": "bar", "rows": [{"top": "16 gallons", "parts": [[16, "", "w"]]}]}],
     ["Fold it into 4 equal parts. Color 1 part: one quarter has water.", {"k": "bar", "rows": [{"top": "16 gallons", "n": [4, 4, "", "b"], "shade": 1, "under": [[0, 0, "water"]]}]}],
-    ["One part is 4 gallons. Take 4 gallon jugs. Put 8 cubes in each: 1 cube is 1 pint. Count the pints.", {"k": "grp", "n": 4, "as": "cube", "names": "1 gallon", "c": "b", "each": 8}]
+    ["One part is 4 gallons. Take 4 gallon pitchers. Put 8 cubes in each: 1 cube is 1 pint. Count the pints.", {"k": "grp", "n": 4, "as": "cube", "names": "1 gallon", "c": "b", "each": 8}]
    ],
    "see": [
     ["Read the story two times. Circle 16 gallons and one quarter.", {"k": "story", "nums": ["16 gallons", "one quarter"], "q": "How much is in the tank? Write gallons, then pints."}],
@@ -551,7 +551,7 @@
   "goal": "We decide: which unit is metric.",
   "steps": [
    "Metric units go in 10s, 100s and 1,000s.",
-   "1 foot is 12 inches. 1 pound is 16 ounces. These are imperial.",
+   "1 foot is 12 inches. 1 pound is 16 ounces. These are customary.",
    "1 meter is 100 centimeters.",
    "So centimeters go in 100s. They are metric. Circle centimeter."
   ],

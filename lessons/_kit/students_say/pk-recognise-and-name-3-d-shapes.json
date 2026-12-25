@@ -9,7 +9,7 @@
   "187140e65f": "A *circle* is round. / No corners. | I circle / the [circle].",
   "70d54be1eb": "3-D shapes are *solid*. / We can hold them. | A curved surface / is a [round] part.",
   "53d8df1c2d": "A *cube* has / flat faces. / It stacks. | This shape / is a [cube].",
-  "0231db858c": "A *cuboid* is / like a box. / It has flat faces. | This shape / is a [cuboid].",
+  "0231db858c": "A *rectangular prism* is / like a box. / It has flat faces. | This shape / is a [rectangular prism].",
   "f1c78c2fe6": "A *sphere* is / curved all over. / It rolls. | This shape / is a [sphere].",
   "6cf485e657": "Flat faces / and a *curved surface*. | This shape / is a [cylinder].",
   "99d2215ace": "1 flat face, / a *curved surface* / and a point. | This shape / is a [cone].",
@@ -18,7 +18,7 @@
   "2590df1cd1": "A *cube* has / flat faces. / It stacks. | I circle / the [cube].",
   "a0691a24f0": "A *curved surface* / rolls. | I circle / the [sphere] / and the [cylinder].",
   "233e3b9360": "A *sphere* is / curved all over. | This is / the [sphere]. / It [rolls].",
-  "0bdc3a70c0": "Things around us / are *3-D shapes*. | Can, [cylinder]. / Ball, [sphere]. / Box, [cuboid].",
+  "0bdc3a70c0": "Things around us / are *3-D shapes*. | Can, [cylinder]. / Ball, [sphere]. / Box, [rectangular prism].",
   "b45a5c8958": "Like a ball, / *curved all over*. | I circle / the [sphere].",
   "bb162bea5b": "A *cone* has a point. / It has 1 flat face. | I circle / the [cone]."
  }

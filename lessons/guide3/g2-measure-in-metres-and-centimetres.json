@@ -18,7 +18,7 @@
   {"n": 16, "say": "Line up the end of the marker with 0.", "ask": "How long is the marker?", "look_for": {"right": "11 cm", "mistake": "Writes 12: reads the next number after the end."}},
   {"n": 17, "say": "Think about how tall you are next to a door.", "ask": "What is the best estimate for a door?", "look_for": {"right": "2 m", "mistake": "Circling 20 m: the bigger number."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "What is the best estimate for a door?", "look_for": {"right": "1: 5 cm · 2: 11 cm · 3: 2 m", "mistake": "Circling 20 m: the bigger number."}},
-  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "How long is the purple line?", "look_for": {"right": "9 cm", "mistake": "Writes 12: reads the end of the ruler, not the end of the line."}},
+  {"n": 19, "say": "Work alone, then check how you feel.", "ask": "How long is the purple line?", "look_for": {"right": "9 cm", "mistake": "Writes 12: reads the end of the ruler, not the end of the line."}},
   {"n": 20, "say": "Find the 1 m mark, then count on in centimeters.", "ask": "How tall is the plant with its pot?", "look_for": {"right": "1 m and 40 cm", "mistake": "Writes 1 m and 4 cm: reads the 40 mark as 4."}},
   {"n": 21, "say": "Line up the end of the crayon with 0.", "ask": "How long is the crayon?", "look_for": {"right": "8 cm", "mistake": "Writes 9: starts the ruler at 1, not 0."}},
   {"n": 22, "say": "Think about how tall a door is.", "ask": "Which tool do you use for the door?", "look_for": {"right": "meter stick", "mistake": "Circles ruler: forgets a ruler is too short for a 2 m door."}},

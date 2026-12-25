@@ -164,7 +164,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     tools=[{"k": "tenframe", "count": 8}, {"k": "numbertrack", "from": 37, "to": 41, "hide": [40], "marker": 38}, {"k": "partwhole", "whole": 9, "parts": [5, "?"], "answer": 4}],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     ell="Point to each box as you read it. Frames: “There are ___ counters.” “The missing part is ___.”",
-    tier2="Read every box aloud. Let students point first. Help: touch each counter once; find 13 and 16 on a number track; count forwards along the track; build 9 with counters and cover 5.",
+    tier2="Read every box aloud. Let students point first. Help: touch each counter once; find 13 and 16 on a number track; count forward along the track; build 9 with counters and cover 5.",
     watch="Box 4: writing 14 (adding 9 and 5). Response: “9 is the whole. 5 is one part. How many more make 9?”")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count the counters that are left.", steps=["Find the crossed out counters.", "Touch the counters that are not crossed out.", "Count them: 4.", "Write 4."],
@@ -328,7 +328,7 @@ def T(whole, gone, say, thing="counters", tf=True):
 add_support(L, {
     "prereq": [
         T(6, 2, "“2 are gone. Count only the ones left: 4.”"),
-        S(["Put 9 counters on a ten frame.", "Touch each one: 1 to 9.", "1 space is empty: 9."], ["Draw a ten frame with 9 dots.", "Tick each dot as you count."], "“A full frame is 10. 1 empty space: 9.”", [TFR(9)]),
+        S(["Put 9 counters on a ten frame.", "Touch each one: 1 to 9.", "1 space is empty: 9."], ["Draw a ten frame with 9 dots.", "Check off each dot as you count."], "“A full frame is 10. 1 empty space: 9.”", [TFR(9)]),
         S(["Hold 5 cubes. Take 2 away. Say: take away.", "Hold up the sign card that means take away: \u2212."], ["Draw +, \u2212 and =.", "Ring the take away sign: \u2212."], "“This sign means take away: minus.”",
           [CTR(5), PWT(5, 2, 3)]),
     ],
@@ -368,7 +368,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count counters.", steps=["Touch each counter.", "Say one number for each.", "Write 8."],
         point="The last number we say tells how many: 8.", ell="Frame: “There are 8 counters.”", tier2="Move each counter onto a ten frame.",
         watch="Counting a counter twice. Response: “Touch each one once.”", tools=[CTR(8), TFR(8)],
-        support=S(["Put 8 counters on a ten frame, 1 at a time.", "5 on top, 3 below: 8."], ["Draw 8 dots.", "Tick each dot as you count."], "“The last number tells how many.”", [TFR(8)])),
+        support=S(["Put 8 counters on a ten frame, 1 at a time.", "5 on top, 3 below: 8."], ["Draw 8 dots.", "Check off each dot as you count."], "“The last number tells how many.”", [TFR(8)])),
     _gd(intro="In this box we find the smaller number.", steps=["Find 16 and 13 on a track.", "13 comes first.", "Circle 13."],
         point="Both have 1 ten. 13 has 3 ones, 16 has 6 ones, so 13 is smaller.", ell="Frame: “13 is smaller than 16.”", tier2="Build 13 and 16 with a ten frame and ones.",
         watch="Circling 16. Response: “Which has fewer ones?”", tools=[{"k": "compare", "a": 16, "b": 13}, {"k": "numbertrack", "from": 10, "to": 20}],

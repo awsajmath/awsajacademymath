@@ -119,7 +119,7 @@
    "type": "real",
    "print_instead": "nets printed on card",
    "used_in": "lesson",
-   "example": "Build a cuboid 2 long, 3 wide, 4 tall. Then try 1 by 4 by 6.",
+   "example": "Build a rectangular prism 2 long, 3 wide, 4 tall. Then try 1 by 4 by 6.",
    "sources": [
     "I Do (slide 10)",
     "Exit 1"

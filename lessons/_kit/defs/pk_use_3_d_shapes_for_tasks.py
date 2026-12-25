@@ -1,6 +1,6 @@
 """PK4 · Use 3-D shapes for tasks (Spring Block 6, Step 3).
 Sources: WRM Reception Spring Block 6 (Explore 3-D shape) Step 3: the teaching slides (a sphere, cone and cylinder all
-have curved surfaces; a cube, cuboid and pyramid all have flat faces; is the sphere good for stacking? it rolls; which
+have curved surfaces; a cube, rectangular prism and pyramid all have flat faces; is the sphere good for stacking? it rolls; which
 shape is best for the bottom of the tower: "I have chosen this shape because it has a flat top and bottom"), the step
 page (notes and guidance, key questions, sentence stems, adult-led activities: a ramp to test which shapes roll, stacking,
 Rapunzel's tower, an obstacle course) and its Guide D teaching guide. All pictures are redrawn."""
@@ -40,7 +40,7 @@ L = dict(
     warm_domains=["Number", "Shape"],
     prereq=[
         dict(q=f'Circle the cone.{V(row_fit([sh("cube", "yellow"), sh("cone", "green"), sh("sphere", "red")], cw=100, ch=100, gap=34))}', a="the cone (in the middle)", slide="Circle the cone."),
-        dict(q=f'Circle the shape with only flat faces.{V(row_fit([sh("cylinder", "purple"), sh("cuboid", "orange")], cw=110, ch=100, gap=50))}', a="the cuboid", slide="Circle the shape with only flat faces."),
+        dict(q=f'Circle the shape with only flat faces.{V(row_fit([sh("cylinder", "purple"), sh("cuboid", "orange")], cw=110, ch=100, gap=50))}', a="the rectangular prism", slide="Circle the shape with only flat faces."),
     ],
     intro=dict(
         vocab=[("roll", "move around and around"), ("stack", "put one on top of another"), ("flat face", "a flat side")],
@@ -55,7 +55,7 @@ L = dict(
                    "SAY: 'All these shapes have curved surfaces.' Roll each one on the carpet."),
         dict(prompt="Compare the shapes.", svg=row_fit([sh("cube", "yellow", 200), sh("cuboid", "blue", 200), sh("pyramid", "pink", 200)], cw=200, ch=200, gap=60),
              a="“All these shapes have flat faces.”",
-             notes="Hold up a real cube, cuboid and pyramid. Children rub each face: 'flat'. SAY: 'All these shapes have flat faces.' "
+             notes="Hold up a real cube, rectangular prism and pyramid. Children rub each face: 'flat'. SAY: 'All these shapes have flat faces.' "
                    "Try to roll them: they slide or stay."),
     ],
     wedo=[
@@ -65,12 +65,12 @@ L = dict(
                    "Put them in 2 piles: 'rolls' and 'does not roll'."),
         dict(prompt="Explain: can the sphere stack?", svg=side(tower([sh("cuboid", "orange", 190), sh("cube", "yellow", 130)]), sh("sphere", "red", 100), gap=40, valign="bottom"),
              a="No. The sphere rolls off: it has a curved surface.",
-             notes="Build the tower: cuboid, cube, then try a sphere on top. ASK: 'What happens?' (it rolls off) "
+             notes="Build the tower: rectangular prism, cube, then try a sphere on top. ASK: 'What happens?' (it rolls off) "
                    "SAY: 'The sphere rolls. It is not good for stacking.' Try a cube on top instead: it stays."),
         dict(prompt="Find the best shape for the bottom.", svg=row_fit([sh("cuboid", "orange", 150), sh("cylinder", "purple", 150), sh("pyramid", "pink", 150), sh("sphere", "red", 150)], cw=150, ch=150, gap=40),
-             a="the cuboid. “I have chosen this shape because it has a flat top and bottom.”",
+             a="the rectangular prism. “I have chosen this shape because it has a flat top and bottom.”",
              notes="Read Rapunzel. ASK: 'Which shape goes at the bottom of Rapunzel's tower?' Children test each real shape. "
-                   "Model: 'I have chosen the cuboid because it has a flat top and a flat bottom.'"),
+                   "Model: 'I have chosen the rectangular prism because it has a flat top and a flat bottom.'"),
         dict(prompt="Find the best shape for the top.", svg=side(tower([sh("cuboid", "orange", 170), sh("cube", "yellow", 120), sh("cube", "blue", 120)]),
                                                                               row_fit([sh("cone", "green", 120), sh("sphere", "red", 120)], cw=120, ch=120, gap=40), gap=70),
              a="the cone: its flat face sits on the tower and it makes a pointed roof",
@@ -84,14 +84,14 @@ L = dict(
              a="the sphere (it rolls every way)"),
         dict(stars=2, prompt="Match each shape to roll or stack.", svg=match_cols([sh("sphere", "red", 120), sh("cube", "yellow", 120), sh("cuboid", "blue", 120)],
                                                                                          [ROLL_ICON, STACK_ICON], cw=120, ch=110, gap=90, rw=200),
-             a="sphere to rolls; cube and cuboid to stacks"),
+             a="sphere to rolls; cube and rectangular prism to stacks"),
         dict(stars=3, prompt="Draw a tower. Choose shapes that stack.", svg=drawbox(400, 440),
-             a="a tower of cubes or cuboids (a cone or pyramid only on top)"),
+             a="a tower of cubes or rectangular prisms (a cone or pyramid only on top)"),
     ],
     exit=[
         dict(wide=True, prompt="Find a shape for a tower. Explain: “I chose it because ___.”",
              svg=row_fit([sh("sphere", "red", 130), sh("cube", "yellow", 130), sh("cone", "green", 130), sh("cuboid", "blue", 130)], cw=120, ch=120, gap=40), work="",
-             a="the cube or the cuboid: “because it has flat faces”"),
+             a="the cube or the rectangular prism: “because it has flat faces”"),
     ],
 )
 L["warm4"] = [
@@ -117,13 +117,13 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>roll</b> = move around and around (roll your arms)</li><li><b>stack</b> = put one on top of another</li><li><b>flat face</b> = a flat side</li></ul>
 <h4>Teacher words</h4><ul><li>“Does your shape roll or stack? Try it.”</li><li>“What is the same about the shapes that roll?”</li><li>“Which shape have you chosen and why?”</li></ul>
 <h4>Resources</h4><p>Real 3-D shapes, a ramp (a board on a box), building blocks, 2 hoops (rolls / stacks), the story Rapunzel.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Sphere, cone, cylinder: all have curved surfaces.</li><li>Cube, cuboid, pyramid: all have flat faces.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Sphere, cone, cylinder: all have curved surfaces.</li><li>Cube, rectangular prism, pyramid: all have flat faces.</li></ol>
 <h4>Watch for</h4><ul><li><b>“A sphere can stack”:</b> “Try it. What happens?”</li></ul>""",
     "We Do": """<h4>Whole-class activities</h4><p>The ramp test; is the sphere good for stacking; the bottom and the top of Rapunzel's tower.</p>
 <h4>Watch for</h4><ul><li><b>Choosing by color or size:</b> “Does it have a flat face? Try it.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Real shapes and a ramp on the tables to test. Check every child's first ★ within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: roll or stack, and why. Ask “Roll or stack?” before “Why did you choose it?”. Leave the drawing (★★★) for later.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, show me or do it)</h4><ul><li>“Pick a shape to build a tower. I chose it because ___.” (a cube or cuboid: flat faces)</li><li>If time: “Pick a shape that rolls. Why?” (a sphere: a curved surface)</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, show me or do it)</h4><ul><li>“Pick a shape to build a tower. I chose it because ___.” (a cube or rectangular prism: flat faces)</li><li>If time: “Pick a shape that rolls. Why?” (a sphere: a curved surface)</li></ul>
 <h4>Show call</h4><p>Show a tower with a sphere at the bottom. “Will it work? What would you change? Why?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“I have chosen this shape because ___.” “This shape has ___.” “It rolls / It stacks.”</p>
@@ -139,7 +139,7 @@ for p, g in zip(L["prereq"], [
         tier2="Hold a real cone.",
         watch="Circling the sphere. Response: “Does a cone have a point?”"),
     _gd(intro="In this problem we find the shape with only flat faces.",
-        steps=["Look at each shape.", "Is any part curved?", "Circle the cuboid: all flat."],
+        steps=["Look at each shape.", "Is any part curved?", "Circle the rectangular prism: all flat."],
         tools=[{"k": "shapes3d", "shapes": ["cylinder", "cuboid"]}],
         point="Rub the shape: a flat face feels flat, a curved surface bends round.", say="“Show me a flat face. Show me a curved surface.”", ell="Forced choice: “Flat or curved?”",
         tier2="Rub a real cylinder and a real box.",
@@ -158,9 +158,9 @@ for p, g in zip(L["ido"], [
         ell="Run a hand around the curve: “curved”.", tier2="Hold each real shape.",
         watch="Saying the cone is flat. Response: “Rub the side. Is it flat or curved?”"),
     _gd(intro="In this problem we look at shapes with flat faces.",
-        steps=["Rub the cube, cuboid and pyramid.", "Every face is flat.", "Try to roll them: they do not.", "Say: “All these shapes have flat faces.”"],
+        steps=["Rub the cube, rectangular prism and pyramid.", "Every face is flat.", "Try to roll them: they do not.", "Say: “All these shapes have flat faces.”"],
         tools=[{"k": "shapes3d", "shapes": ["cube", "cuboid", "square pyramid"]}],
-        point="A cube, a cuboid and a pyramid have only flat faces, so they do not roll.", say="“Can it roll? Why not?”", student="“All these shapes have flat faces.”",
+        point="A cube, a rectangular prism and a pyramid have only flat faces, so they do not roll.", say="“Can it roll? Why not?”", student="“All these shapes have flat faces.”",
         ell="Flat hand on each face: “flat”.", tier2="Try to roll a real cube.",
         watch="Saying the pyramid rolls. Response: “Try it. Does it roll?”"),
 ]): p["guide"] = g
@@ -172,16 +172,16 @@ for p, g in zip(L["wedo"], [
         ell="Forced choice: “Roll or stack?”", tier2="Each child tests one real shape on the ramp.",
         watch="Thinking a big cube will roll. Response: “Try it. Size does not matter: look at the faces.”"),
     _gd(intro="In this problem we test a sphere on a tower.",
-        steps=["Build: cuboid, then cube.", "Put the sphere on top.", "It rolls off.", "Say: “The sphere is not good for stacking.”"],
+        steps=["Build: rectangular prism, then cube.", "Put the sphere on top.", "It rolls off.", "Say: “The sphere is not good for stacking.”"],
         tools=[{"k": "shapes3d", "shapes": ["cuboid", "cube", "sphere"]}],
         point="A sphere is curved all over, so a block on it rolls off. It does not stack.", say="“What happens? Why?”", student="“The sphere rolls off. It has a curved surface.”",
         ell="Frame: “It rolls because ___.”", tier2="Let the child try it with real blocks.",
         watch="Saying it will stay. Response: “Let's try. What happened?”"),
     _gd(intro="In this problem we choose a shape for the bottom of a tower.",
-        steps=["Look at each shape.", "Which has a flat top and bottom?", "Test it: the cuboid.", "Say: “I have chosen this shape because ___.”"],
+        steps=["Look at each shape.", "Which has a flat top and bottom?", "Test it: the rectangular prism.", "Say: “I have chosen this shape because ___.”"],
         tools=[{"k": "shapes3d", "shapes": ["cuboid", "cylinder", "square pyramid", "sphere"]}],
         point="The bottom block needs a flat top and bottom, so others can sit on it.", say="“Which shape have you chosen and why?”",
-        student="“I have chosen the cuboid because it has a flat top and bottom.”",
+        student="“I have chosen the rectangular prism because it has a flat top and bottom.”",
         ell="Frame: “I have chosen ___ because ___.”", tier2="Test each real shape as the bottom block.",
         watch="Choosing the pyramid. Response: “Can we put a block on its point?”"),
     _gd(intro="In this problem we choose a roof for the tower.",
@@ -206,11 +206,11 @@ for p, g in zip(L["youdo"], [
         tell="“A ball game needs a shape that rolls.”",
         watch="Circling the cube. Response: “Can we roll a cube to a friend?”"),
     _gd(intro="In this problem we sort shapes: roll or stack.",
-        steps=["Sphere: curved, it rolls. Join it.", "Cube: flat, it stacks. Join it.", "Cuboid: flat, it stacks. Join it."],
+        steps=["Sphere: curved, it rolls. Join it.", "Cube: flat, it stacks. Join it.", "Rectangular prism: flat, it stacks. Join it."],
         tools=[{"k": "shapes3d", "shapes": ["sphere", "cube", "cuboid"]}],
         point="★★ Sort by what a shape can do: curved rolls, flat stacks.", ell="Frame: “The ___ rolls / stacks.”", tier2="Sort real shapes into 2 hoops first.",
         tell="“Flat faces stack. 2 shapes join to stacks.”",
-        watch="Joining the cuboid to rolls. Response: “Is any part curved?”"),
+        watch="Joining the rectangular prism to rolls. Response: “Is any part curved?”"),
     _gd(intro="In this problem we draw a tower.",
         steps=["Draw a big flat shape at the bottom.", "Draw shapes with flat faces on top.", "A cone or pyramid can go at the very top."],
         tools=[{"k": "shapes3d", "shapes": ["cube", "cuboid", "cone"]}],
@@ -224,7 +224,7 @@ for p, g in zip(L["exit"], [
         steps=["Look at the 4 shapes.", "Pick one with flat faces.", "Say: “I chose it because it has flat faces.”"],
         tools=[{"k": "shapes3d", "shapes": ["sphere", "cube", "cone", "cuboid"]}],
         point="Choose by property and justify.",
-        reveals="Chooses a cube or cuboid and gives a reason (flat faces). Note who chooses by color or size.",
+        reveals="Chooses a cube or rectangular prism and gives a reason (flat faces). Note who chooses by color or size.",
         ell="Frame: “I chose it because ___.”", tier2="Allow real shapes to test.",
         watch="Choosing the sphere. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
@@ -254,11 +254,11 @@ _add26(L, {
     "prereq": [
         _S(["Put a real cube, cone and ball in a feely bag.", "Find the one with a point on top and a round flat bottom."], ["Point to each shape.", "Circle the one with a point: the cone."],
            "“A cone has a point and a round flat face.”", _3("cube", "cone", "sphere")),
-        _S(["Hold a real tin and a box.", "Rub every side: flat or curved?"], ["Point to each face in the picture.", "Circle the shape with no curved part."],
-           "“The box has only flat faces. The tin has a curved surface.”", _3("cylinder", "cuboid", show=["faces"])),
+        _S(["Hold a real can and a box.", "Rub every side: flat or curved?"], ["Point to each face in the picture.", "Circle the shape with no curved part."],
+           "“The box has only flat faces. The can has a curved surface.”", _3("cylinder", "cuboid", show=["faces"])),
     ],
     "ido": [
-        _S(["Rub a real ball, cone and tin: curved.", "Roll each one on the carpet."], ["Trace the curved part of each shape in the picture."],
+        _S(["Rub a real ball, cone and can: curved.", "Roll each one on the carpet."], ["Trace the curved part of each shape in the picture."],
            "“A curved surface can roll.”", _3("sphere", "cone", "cylinder")),
         _S(["Rub each face of a real cube, box and pyramid: flat.", "Try to roll them: they slide or stay."], ["Point to each flat face in the picture."],
            "“Flat faces do not roll. They can sit and stack.”", _3("cube", "cuboid", "square pyramid", show=["faces"])),
@@ -274,8 +274,8 @@ _add26(L, {
            "“The cone has a flat face to sit on. The ball rolls off.”", _3("cone", "sphere", show=["faces2d"])),
     ],
     "youdo": [
-        _S(["Put a pyramid and a tin (lying down) on a book ramp.", "Let go: which rolls?"], ["Point to the curved part of each shape.", "Circle the one with a curved surface."],
-           "“The tin has a curved surface, so it rolls.”", _3("square pyramid", "cylinder")),
+        _S(["Put a pyramid and a can (lying down) on a book ramp.", "Let go: which rolls?"], ["Point to the curved part of each shape.", "Circle the one with a curved surface."],
+           "“The can has a curved surface, so it rolls.”", _3("square pyramid", "cylinder")),
         _S(["Try to roll a cube, a pyramid and a ball to a partner.", "Which one rolls every way?"], ["Point to the curved shape.", "Circle the ball."],
            "“A sphere is curved all over, so it rolls every way.”", _3("cube", "square pyramid", "sphere")),
         _S(["Roll or stack each real shape.", "Put it by the roll card or the stack card."], ["Point to each shape: curved or flat?", "Draw a line to roll or stack."],
@@ -306,9 +306,9 @@ L["warm4_guides"] = [
         support=_S(["Make 2 lines of counters: 6 and 9.", "Match them 1 to 1.", "The line with counters left over has more."], ["Draw a line from each fish in the small group to one in the big group.", "Point to the ones left over."],
                    "“Some are left over, so this group has more.”", [{"k": "compare", "a": 6, "b": 9}, {"k": "tenframe", "count": 6, "count2": 9}])),
     _gd(intro="In this box we find the cylinder.", steps=["Look at the 3 shapes.", "Find the one with 2 round flat faces and a curved side.", "Circle it."],
-        point="A cylinder has 2 flat round faces and a curved surface, like a tin.", ell="Frame: “This is a cylinder.”", tier2="Hold a real tin.",
+        point="A cylinder has 2 flat round faces and a curved surface, like a can.", ell="Frame: “This is a cylinder.”", tier2="Hold a real can.",
         watch="Circling the sphere. Response: “Does it have flat faces?”", tools=[{"k": "shapes3d", "shapes": ["cube", "cylinder", "sphere"]}],
-        support=_S(["Hold a real tin, a cube and a ball.", "Find the one with 2 flat round ends."], ["Point to the flat ends in the picture.", "Circle the cylinder."],
+        support=_S(["Hold a real can, a cube and a ball.", "Find the one with 2 flat round ends."], ["Point to the flat ends in the picture.", "Circle the cylinder."],
                    "“2 round flat faces and a curved side: a cylinder.”", [{"k": "shapes3d", "shapes": ["cube", "cylinder", "sphere"], "show": ["faces2d"]}])),
 ]
 
@@ -355,7 +355,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='point', prompt='Point to the cone.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the cone (in the middle)', tool={'k': 'shapes3d', 'shapes': ['cube', 'cone', 'sphere'], 'show': ['faces2d']}),
-        dict(mode='point', prompt='Point to the shape with only flat faces.', correct_when='Points to the cuboid', tool={'k': 'shapes3d', 'shapes': ['cylinder', 'cuboid'], 'show': ['faces2d']}),
+        dict(mode='point', prompt='Point to the shape with only flat faces.', correct_when='Points to the rectangular prism', tool={'k': 'shapes3d', 'shapes': ['cylinder', 'cuboid'], 'show': ['faces2d']}),
     ],
     "ido": [
         dict(mode='say', prompt='Tell me what you see.', frame='All these shapes have curved ___.', correct_when='Says it (or points while the adult says it): “All these shapes have curved surfaces.”', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cone', 'cylinder']}),
@@ -364,16 +364,16 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='point', prompt='Point to the shapes that roll.', correct_when='Points to the sphere rolls (curved surface); the cube stays or slides (flat faces)', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cube']}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: can the sphere stack?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The sphere rolls off: it has a curved surface.', tool={'k': 'shapes3d', 'shapes': ['cuboid', 'cube', 'sphere']}),
-        dict(mode='point', prompt='Point to the best shape for the bottom.', correct_when='Points to the cuboid. “I have chosen this shape because it has a flat top and bottom.”', tool={'k': 'shapes3d', 'shapes': ['cuboid', 'cylinder', 'square pyramid', 'sphere'], 'show': ['faces2d']}),
+        dict(mode='point', prompt='Point to the best shape for the bottom.', correct_when='Points to the rectangular prism. “I have chosen this shape because it has a flat top and bottom.”', tool={'k': 'shapes3d', 'shapes': ['cuboid', 'cylinder', 'square pyramid', 'sphere'], 'show': ['faces2d']}),
         dict(mode='point', prompt='Point to the best shape for the top.', correct_when='Points to the cone: its flat face sits on the tower and it makes a pointed roof', tool={'k': 'shapes3d', 'shapes': ['cone', 'sphere'], 'show': ['faces2d']}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the shape that will roll down the ramp.', correct_when='Points to the cylinder (lying down, it rolls on its curved surface)', tool={'k': 'shapes3d', 'shapes': ['square pyramid', 'cylinder', 'cube']}),
         dict(mode='point', prompt='Point to the best shape for a ball game.', correct_when='Points to the sphere (it rolls every way)', tool={'k': 'shapes3d', 'shapes': ['cube', 'square pyramid', 'sphere']}),
-        dict(mode='match', prompt='Move each one to its match.', pairs=[['sphere', 'rolls'], ['cube and cuboid', 'stacks']], correct_when='Moves or points each one to its match: sphere to rolls; cube and cuboid to stacks', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cube', 'cuboid']}),
-        dict(mode='point', prompt='Point to shapes that stack.', correct_when='Points to a tower of cubes or cuboids (a cone or pyramid only on top)', tool={'k': 'shapes3d', 'shapes': ['cube', 'cuboid', 'cone']}),
+        dict(mode='match', prompt='Move each one to its match.', pairs=[['sphere', 'rolls'], ['cube and rectangular prism', 'stacks']], correct_when='Moves or points each one to its match: sphere to rolls; cube and rectangular prism to stacks', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cube', 'cuboid']}),
+        dict(mode='point', prompt='Point to shapes that stack.', correct_when='Points to a tower of cubes or rectangular prisms (a cone or pyramid only on top)', tool={'k': 'shapes3d', 'shapes': ['cube', 'cuboid', 'cone']}),
     ],
     "exit": [
-        dict(mode='say', prompt='Explain: “I chose it because ___.”?', frame='I chose it because ___.', correct_when='Says it (or points while the adult says it): the cube or the cuboid: “because it has flat faces”', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cube', 'cone', 'cuboid'], 'show': ['faces2d']}),
+        dict(mode='say', prompt='Explain: “I chose it because ___.”?', frame='I chose it because ___.', correct_when='Says it (or points while the adult says it): the cube or the rectangular prism: “because it has flat faces”', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cube', 'cone', 'cuboid'], 'show': ['faces2d']}),
     ],
 })

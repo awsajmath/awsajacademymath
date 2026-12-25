@@ -39,17 +39,17 @@ def _txt(x, y, t, fs, color=INK, weight="700", anchor="middle"):
 # ---------------------------------------------------------------- fraction number line
 def fnl(d, hi=1, w=560, fs=26, labels="all", boxes=(), letters=None, arrow=None, hops=(), back=False, half=False,
         blank=False, uneven=None, dots=(), hop_label=None, top_labels=None, over=None, guides=0, grow=True):
-    """A number line from 0 to hi in steps of 1/d (tick i is at i/d).
-    labels: "all" | "ends" (whole numbers only) | "none" | a set of tick numbers to label.
-    boxes: tick numbers that get a stacked write-in box (box over a bar over box) under the line.
-    letters: {tick: "A"} lettered points (dot on the line, letter above).
-    arrow: a tick with a red arrow down onto the line.
+    """A number line from 0 to hi in steps of 1/d (check i is at i/d).
+    labels: "all" | "ends" (whole numbers only) | "none" | a set of check numbers to label.
+    boxes: check numbers that get a stacked write-in box (box over a bar over box) under the line.
+    letters: {check: "A"} lettered points (dot on the line, letter above).
+    arrow: a tick mark with a red arrow down onto the line.
     jumps: (from_tick, to_tick) pairs drawn as jumps above the line (back=True: arrowheads point left).
     hop_label: (n, d) written over each jump.
     half: an orange mark and "halfway" over the middle of 0 to 1.
-    blank: only 0 and 1 (and the whole numbers) are drawn: students draw the ticks.
-    uneven: inner tick positions (0..1) for a WRONG drawing (parts not equal).
-    dots: ticks with an orange dot.  top_labels: {tick: (n, d)} stacked labels ABOVE the line.
+    blank: only 0 and 1 (and the whole numbers) are drawn: students draw the tick marks.
+    uneven: inner check positions (0..1) for a WRONG drawing (parts not equal).
+    dots: tick marks with an orange dot.  top_labels: {check: (n, d)} stacked labels ABOVE the line.
     over: (n, d) written over every interval, or "box" (a stacked write-in box over every interval).
     guides: k gray dots under the line at k equal steps (help to draw equal parts on a blank line)."""
     n = d * hi

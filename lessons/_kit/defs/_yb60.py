@@ -84,7 +84,7 @@ def fig(pts, sides=None, angs=None, right=(), ticks=None, lines=(), marks=(), fi
         verts=None, write=False, dashed=(), closed=True, afs=None, afit=False):
     """a labeled figure. pts: polygon corners (x, y), y down. sides: {i: "8 cm"} on side i (pts[i] to pts[i+1]),
     written outside the shape. angs: {i: "60°" or "a"} at corner i (inside, with an arc). right: corners with a
-    right-angle square. ticks: {i: n} equal-side dashes. lines: extra segments ((x, y), (x, y)) such as diagonals.
+    right-angle square. tick marks: {i: n} equal-side dashes. lines: extra segments ((x, y), (x, y)) such as diagonals.
     marks: extra angle marks (V, P1, P2, label, right). verts: corner letters {i: "A"}."""
     n = len(pts)
     cx = sum(p[0] for p in pts) / n
@@ -194,7 +194,7 @@ def sline(degs, labels, R=200, fs=42, right=(), letters=None):
 
 def tri(A, B, base=320, labels=("", "", ""), ticks=None, right=(), sides=None, fs=32, verts=None, flip=False, afit=False):
     """a triangle drawn from its base angles A (left) and B (right), base horizontal at the bottom. labels: at
-    (left, right, top). ticks: {side: n} with sides 0 = base, 1 = right side, 2 = left side."""
+    (left, right, top). tick marks: {side: n} with sides 0 = base, 1 = right side, 2 = left side."""
     A, B = min(max(A, 33), 62), min(max(B, 33), 62)       # drawn not to scale: no very thin triangles
     C = 180 - A - B
     a, bb = math.radians(A), math.radians(B)

@@ -53,10 +53,10 @@ L = dict(
         dict(prompt="Complete the number track.", svg=trk([0, 10, None, None, 40, 50], cell=64, h=58, fs=28), a="20, 30",
              notes="Choral: '0, 10, 20 ...' Partners: A points to each box, B says the ten. ASK: 'Each step is 1 more ten.'"),
         dict(prompt="Count back in 10s.", svg=trk([40, 30, None, None, 0], cell=64, h=58, fs=28), a="20, 10",
-             notes="ASK: 'Forwards or backwards?' (back). Take 1 ten away each time: 40, 30, 20, 10, 0. Zero is the end."),
+             notes="ASK: 'Forward or backward?' (back). Take 1 ten away each time: 40, 30, 20, 10, 0. Zero is the end."),
         dict(prompt="Ebtisam counts back in 10s from 50. Which numbers will Ebtisam say? Circle them.", work=choices([12, 40, 30, 28, 20, 45, 10, 0]),
              a="40, 30, 20, 10, 0",
-             notes="SAY together: '50, 40, 30, 20, 10, 0.' Tick each one you say. ASK: 'Did we say 45? No. Counting in 10s, the ones digit stays 0.'"),
+             notes="SAY together: '50, 40, 30, 20, 10, 0.' Check off each one you say. ASK: 'Did we say 45? No. Counting in 10s, the ones digit stays 0.'"),
         dict(prompt="Khadija counts in 10s from 10. Which numbers does Khadija say?", svg=hwin(1, rows=5, cols=10, shade=(10, 20, 30, 40, 50), cell=40, fs=18),
              work=fr("10, 20, {S}, {S}, {S}"), a="10, 20, 30, 40, 50",
              notes="Point down the yellow column. SAY: 'Each step down is 10 more.' ASK: 'What stays the same?' (the 0 at the end)."),
@@ -85,7 +85,7 @@ L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 1 · Step 2 · Count in 1
 L["guide_url"] = "https://drive.google.com/file/d/1Ma62qQccr5sZwUjOFDzx5bS0uIvIkWf_/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Counting in 10s adds one full ten each time: “There are ___ groups of 10. There are ___ in all.”</p>
-<div class="dnm"><b>Do not miss:</b> one full ten frame (or group) is 10. Each step on the track is a whole ten, forwards or back. Count the tens, not the frames: 4 frames is 40, not 4.</div>
+<div class="dnm"><b>Do not miss:</b> one full ten frame (or group) is 10. Each step on the track is a whole ten, forward or back. Count the tens, not the frames: 4 frames is 40, not 4.</div>
 <h4>Key model</h4><p>Full ten frames and groups of 10, then a 0 to 50 tens track.</p>
 <h4>Avoid</h4><p>The × sign (later). Counting the objects in 1s.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: 1 more and 1 less, compare, shape, length.</p>""",
@@ -131,8 +131,8 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(point="A tens track: each step is 1 more ten.", say="“0, 10, what comes next?”", student="“After 10 comes 20.”",
         ell="Choral first, then partners.", tier2="Put a full ten frame on each box.", watch="Writing 11 and 12. Response: “We count in 10s, not 1s.”"),
-    _gd(point="Count back in 10s: take 1 ten away.", say="“Forwards or backwards?”", student="“40, 30, 20, 10, 0.”",
-        ell="Point down or left for “backwards”.", tier2="Take away 1 full frame each time.", watch="Writing 29 (back 1). Response: “Take away a whole ten.”"),
+    _gd(point="Count back in 10s: take 1 ten away.", say="“Forward or backward?”", student="“40, 30, 20, 10, 0.”",
+        ell="Point down or left for “backward”.", tier2="Take away 1 full frame each time.", watch="Writing 29 (back 1). Response: “Take away a whole ten.”"),
     _gd(point="Counting in 10s from 50, the ones digit stays 0.", say="“Did we say 45?”", student="“Ebtisam says 40, 30, 20, 10, 0.”",
         ell="Teach “circle” with a finger loop.", tier2="Say the count first, then look for each number.", watch="Circling 45 or 28. Response: “Say the count. Did you say it?”"),
     _gd(point="On the grid, 10 more is 1 step down.", say="“What stays the same?”", student="“Each number ends in 0.”",
@@ -147,10 +147,10 @@ for p, g in zip(L["youdo"], [
         watch="Writing 2 in both boxes. Response: “2 groups. How many apples in all?”"),
     _gd(point="Full frames: count in 10s.", ell="Frame: “I have 2 full ten frames. I have 20 in total.”", tier2="Forced choice: “2 or 20?”",
         steps=["Count the frames: 2.", "Touch each: 10, 20."], tell="“Look: are all the frames full?”", watch="Writing 2 in total. Response: “Each frame is 10.”"),
-    _gd(point="★★ Tens track forwards.", ell="Say the count aloud before writing.", tier2="Give a tens track with ten frames to copy.",
+    _gd(point="★★ Tens track forward.", ell="Say the count aloud before writing.", tier2="Give a tens track with ten frames to copy.",
         steps=["Read 10, 20.", "Say the next ten: 30.", "Keep going: 40, 50."], tell="“Each box is 1 more ten. The last digit is 0.”",
         watch="Writing 21, 22. Response: “Count in 10s, not 1s.”"),
-    _gd(point="★★ Tens track backwards, to 0.", ell="Point left: “backwards.”", tier2="Take away 1 full frame each time.",
+    _gd(point="★★ Tens track backward, to 0.", ell="Point left: “backward.”", tier2="Take away 1 full frame each time.",
         steps=["Read 40, then 20: the numbers get smaller.", "Before 40: 50.", "Between 40 and 20: 30.", "After 20: 10, then 0."],
         tell="“Each box is 1 ten less. The track ends at 0.”", watch="Writing 30 in the first box. Response: “What comes just before 40 when we count back? 50.”"),
     _gd(point="★★ 5 groups of 10 are equal to 50.", ell="Read the stem chorally: “5 groups of 10 are equal to ___.”", tier2="Count each frame with a finger.",

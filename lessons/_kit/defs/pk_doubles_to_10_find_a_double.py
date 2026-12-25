@@ -14,7 +14,7 @@ F = lambda s: frame(s, pad=10)
 
 
 def card(n, s=110):
-    """a number shape card with a dice pattern showing n."""
+    """a number shape card with a die pattern showing n."""
     return svg._svg(s + 8, s + 8, f'<rect x="4" y="4" width="{s}" height="{s}" rx="14" fill="#fffdf4" stroke="#222" stroke-width="3"/>'
                                   + dicedots(n, 4 + s / 2, 4 + s / 2, s * 0.26, s * 0.09))
 
@@ -249,7 +249,7 @@ _PW = lambda a, b: {"k": "partwhole", "whole": a + b, "parts": [a, b]}
 _DC = lambda a, b: {"k": "dotcards", "n": a + b, "layout": "domino", "parts": [a, b]}
 _add26(L, {
     "prereq": [
-        (None, None, _S(["Show the same fingers on your hand.", "Touch each one and count: 4."], ["Draw 4 lines.", "Tick each one as you count. Circle 4."],
+        (None, None, _S(["Show the same fingers on your hand.", "Touch each one and count: 4."], ["Draw 4 lines.", "Check off each one as you count. Circle 4."],
                         "“The last number tells how many: 4.”", [{"k": "fingers", "n": 4}, {"k": "tenframe", "count": 4}])),
         (None, None, _S(["Put 2 counters and 2 more.", "Count all: 1, 2, 3, 4."], ["Draw 2 dots and 2 dots.", "Count all: 4."],
                         "“2 and 2 is double 2: 4.”", [_PW(2, 2), _DC(2, 2)])),

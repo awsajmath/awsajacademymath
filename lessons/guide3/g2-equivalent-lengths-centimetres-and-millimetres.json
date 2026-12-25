@@ -18,7 +18,7 @@
   {"n": 16, "say": "7 cm is 70 mm, then add 5 mm.", "ask": "How many mm is 7 cm 5 mm?", "look_for": {"right": "75", "mistake": "Writes 705: puts a 0 between 7 and 5."}},
   {"n": 17, "say": "5 cm is 50 mm; check each one.", "ask": "Which ones equal 5 cm?", "look_for": {"right": "50 mm and 4 cm 10 mm", "mistake": "Circles 5 mm: sees the 5 and forgets the units."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "Which ones equal 5 cm?", "look_for": {"right": "1: 60 mm · 2: 75 · 3: 50 mm and 4 cm 10 mm", "mistake": "Circles 5 mm: sees the 5 and forgets the units."}},
-  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is 64 mm in cm and mm?", "look_for": {"right": "1: 70 mm · 2: 6 cm 4 mm", "mistake": "Writes 700 for 7 cm: multiplies by 100, not 10."}},
+  {"n": 19, "say": "Work alone, then check how you feel.", "ask": "What is 64 mm in cm and mm?", "look_for": {"right": "1: 70 mm · 2: 6 cm 4 mm", "mistake": "Writes 700 for 7 cm: multiplies by 100, not 10."}},
   {"n": 20, "say": "Change 8 cm into mm, then add the 4 mm.", "ask": "How many mm is 8 cm 4 mm?", "look_for": {"right": "84 mm", "mistake": "Writes 804: puts a 0 between 8 and 4, as if 8 cm is 800 mm."}},
   {"n": 21, "say": "Dana says 95 mm = 90 cm 5 mm, so let's check.", "ask": "Is Dana right?", "look_for": {"right": "No. 90 mm = 9 cm, so 95 mm = 9 cm 5 mm", "mistake": "Says Yes: thinks 90 mm is 90 cm."}},
   {"n": 22, "say": "1 cm is 10 mm, so 9 cm is 9 tens of mm.", "ask": "How many mm is 9 cm?", "look_for": {"right": "90", "mistake": "Writes 9: forgets to change cm into mm."}},

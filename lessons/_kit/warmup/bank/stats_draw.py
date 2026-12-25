@@ -4,8 +4,8 @@ each answer out from what the picture actually shows, not from the generator's n
 Every chart is our own SVG (no White Rose, Corbett or K5 Learning art). Sizes: about 480 units wide, labels 20 to 24
 units, an aspect ratio of about 1.5 to 2.6 so the chart fills a warm-up card (1.45 : 1) or a homework card (2.5 : 1).
 Markers for the readers: bars <rect class="bar">, gridlines <line class="g">, scale labels <text class="s">,
-pictogram rows <g class="row" data-c="Mango"> with <g class="sym" data-f="1|0.5">, tally rows <g class="row"> with
-<line class="t">, line plot X marks <g class="x" data-cx="...">, tick labels <text class="tk">, table cells
+picture graph rows <g class="row" data-c="Mango"> with <g class="sym" data-f="1|0.5">, tally rows <g class="row"> with
+<line class="t">, line plot X marks <g class="x" data-cx="...">, check labels <text class="tk">, table cells
 <text class="cell" data-rc="r,c">, sort objects <g class="obj" data-k="date">.
 """
 import math
@@ -99,7 +99,7 @@ def decode_missing_label(svg_s):
     return round((base - y) / gap) * step
 
 
-# ---------------------------------------------------------------- pictogram
+# ---------------------------------------------------------------- picture graph
 def _sym(cx, cy, r, frac):
     if frac >= 1:
         return f'<g class="sym" data-f="1"><circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r}" fill="{SYM}" stroke="{INK}" stroke-width="2.2"/></g>'
@@ -139,7 +139,7 @@ def pictogram(cats, syms, key, unit, head, slots=None):
 
 
 def symbol_row(n, slots, show_half=True):
-    """One pictogram row of n symbols (x.5 = a half) in a box `slots` wide: the options of "circle the row that shows ..."."""
+    """One picture graph row of n symbols (x.5 = a half) in a box `slots` wide: the options of "circle the row that shows ..."."""
     s, gap = 36, 9
     r = s / 2
     W = slots * (s + gap) + 22
@@ -220,7 +220,7 @@ def line_plot(lo, hi, xs, unit='inches', W=480):
 
 
 def decode_line_plot(svg_s):
-    """{length: number of X marks over it}: each X goes to the tick label nearest its x."""
+    """{length: number of X marks over it}: each X goes to the tick mark label nearest its x."""
     ticks = [(float(x), int(t)) for x, t in re.findall(r'<text class="tk" x="([0-9.]+)"[^>]*>(\d+)</text>', svg_s)]
     out = {t: 0 for _, t in ticks}
     for cx in re.findall(r'<g class="x" data-cx="([0-9.]+)"', svg_s):

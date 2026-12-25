@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the missing number in 10 more than 3,684 is ___?",
    "look_for": {
     "right": "5: 3,694 · 6: 4,210 · 7: 8,240",

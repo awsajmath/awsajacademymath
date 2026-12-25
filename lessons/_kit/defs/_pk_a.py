@@ -118,7 +118,7 @@ def dice(n, s=120, col=INK, face="white"):
 
 
 def dice_of(kind, n, s=150, ps=40, col=None):
-    """n pictures in a dice pattern (no dice outline)."""
+    """n pictures in a die pattern (no dice outline)."""
     return svg._svg(s, s, _pics(kind, dice_pts(n, s / 2, s / 2, s * 0.3), ps, col))
 
 
@@ -715,7 +715,7 @@ def pos(item, where, ref, W=260, H=200, s=None, icol=None):
 
 # ---------- capacity, mass ----------
 def container(kind, level, s=120, col=None):
-    """a cup, bucket, bottle or jug with water (level 0 = empty .. 1 = full)."""
+    """a cup, bucket, bottle or pitcher with water (level 0 = empty .. 1 = full)."""
     W, H = s * 0.8, s
     body = ""
     if kind == "bottle":

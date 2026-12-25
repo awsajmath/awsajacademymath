@@ -98,13 +98,13 @@
   "goal": "We find: how many sides a hexagon has.",
   "steps": [
    "Put a finger on one side. Mark it.",
-   "Tick each side once: 1, 2, 3, 4, 5, 6.",
+   "Check off each side once: 1, 2, 3, 4, 5, 6.",
    "Stop when you get back to the mark.",
    "So a hexagon has 6 sides."
   ],
   "why": "A hexagon is a shape with 6 straight sides.",
   "say": [
-   "I tick each side.",
+   "I check off each side.",
    "A hexagon has 6 sides."
   ],
   "answer": "A hexagon has 6 sides."

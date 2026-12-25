@@ -1,7 +1,7 @@
 """G4 · Subtract from a mixed number - breaking the whole. WRM Y5 Autumn Block 4 (Fractions A) Step 16.
 Sources: the step's Guide D teaching guide, teaching slides (Esraa: 2 1/4 − 5/12 is "impossible"; break one whole into
 twelfths on the bar; 2 1/5 − 7/10 and 2 1/6 − 2/3 by the improper-fraction method; which one breaks the whole?) and
-worksheet (bars, calculations, Aisha's sugar, the flexible partition 5 1/10 = 4 + 11/10). Denominators the same or
+worksheet (bars, calculations, Aisha's sugar, the different ways to break apart 5 1/10 = 4 + 11/10). Denominators the same or
 one a multiple of the other. Pictures are our own: bars cut into the common denominator, the parts taken crossed out
 from the right, so the broken whole shows. Year build yb33."""
 from defs._g4_pics import timeline  # picture fixes (G4)
@@ -61,7 +61,7 @@ L = dict(
         dict(stars=1, prompt="Find 4 2/5 − 3/5. Circle the answer.", svg=E(M(4, 2, 5), "−", (3, 5), "=", "?", fs=44),
              work=choices(["4 1/5", "3 4/5", "3 1/5"]), a="3 4/5"),
         psub(M(5, 1, 10), (8, 10), stars=2, bars_=False),
-        psub(M(2, 3, 10), (4, 5), stars=2, bars_=False, prompt="A jug has 2 3/10 l of juice. Omar pours out 4/5 l. Find how much is left."),
+        psub(M(2, 3, 10), (4, 5), stars=2, bars_=False, prompt="A pitcher has 2 3/10 l of juice. Omar pours out 4/5 l. Find how much is left."),
         psub(M(6, 1, 3), (5, 9), stars=2, bars_=False),
         psub(M(4, 1, 6), (5, 6), stars=3, bars_=False, **WORK,
              prompt="Noor has 4 1/6 kg of flour. Noor uses 5/6 kg. Then Noor uses 1/3 kg. Find how much is left.",
@@ -110,7 +110,7 @@ L["warm_guide"] = warm_guide(["multiply facts", "multiples", "time", "rounding"]
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will break 1 whole into parts when there are not enough parts to subtract.",
     point="2 1/4 has only 1 quarter in its fraction part. To take 3/4, break 1 whole into 4 quarters: 2 1/4 = 1 5/4. Now 5/4 − 3/4 = 2/4, so 1 2/4. The value did not change: we only renamed it.",
-    ell="Pre-teach partition, denominator, mixed number. Act out “break”: snap a strip of 4 cubes into 4 ones. Frame: “Not enough quarters, so I break 1 whole.”",
+    ell="Pre-teach break apart, denominator, mixed number. Act out “break”: snap a strip of 4 cubes into 4 ones. Frame: “Not enough quarters, so I break 1 whole.”",
     student="“2 1/4 = 1 5/4. 5/4 − 3/4 = 2/4. The answer is 1 2/4.” Choral, partner, alone.",
     tier2="Real fraction strips: 2 whole strips and 1 quarter. Swap 1 whole strip for 4 quarter pieces. Take away 3 quarters.",
     watch="Students who write 2 2/4 (took 1/4 from 3/4). Response: “Is there enough to take 3/4 from 1/4? Break a whole.”")
@@ -205,7 +205,7 @@ def _ms_tools(a, b):
 
 
 def sup_sub(a, b, ctx=None):
-    """the Visual / concrete support card for a − b (a mixed, b whole / fraction / mixed), worked by partitioning."""
+    """the Visual / concrete support card for a − b (a mixed, b whole / fraction / mixed), worked by breaking apart."""
     r = _mcalc(a, b); D = r["D"]
     w1, n1, d1 = _parts(a); w2, n2, d2 = _parts(b)
     A, B = _ft(a), _ft(b)
@@ -264,7 +264,7 @@ _add_support(L, {
              sup_sub(M(4, 1, 3), (5, 6)),
              sup_sub(M(3, 1, 5), (4, 5), ctx="Dana took 1 fifth from 4 fifths. Build it to see why that is wrong.")],
     "youdo": [sup_sub(M(2, 1, 3), (2, 3)), sup_sub(M(3, 1, 4), (3, 4)), sup_sub(M(4, 2, 5), (3, 5)), sup_sub(M(5, 1, 10), (8, 10)),
-              sup_sub(M(2, 3, 10), (4, 5), ctx="Use a 1 liter jug drawing: the juice is 2 3/10 jugs."), sup_sub(M(6, 1, 3), (5, 9)),
+              sup_sub(M(2, 3, 10), (4, 5), ctx="Use a 1 liter pitcher drawing: the juice is 2 3/10 pitchers."), sup_sub(M(6, 1, 3), (5, 9)),
               _sup(["Lay 4 whole strips and 1 sixth for 4 1/6 kg.", "Step 1: not enough sixths to take 5. Swap 1 whole for 6 sixths: 3 7/6. Take 5 sixths: 3 2/6.",
                     "Step 2: 1/3 = 2/6. Take 2 sixths: 3."],
                    ["Draw 5 bars in sixths. Shade 4 1/6.", "Cross out 5 sixths, then 2 more sixths.", "Number line 3 to 5 in sixths: jump back 5/6, then 2/6."],

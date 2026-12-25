@@ -471,8 +471,8 @@
         mistake: wrong + (side ? ' = wrote the counts side by side; add ' : ' = counted each block as 1; add ') + s[0] * 100 + ' + ' + s[1] * 10 + ' + ' + s[2] + '.', meta: { n: n } };
     },
     demo: [
-      { label: 'G2, 1 hundred 12 tens 3 ones', params: { grade: 'G2', form: 'blocks', tier: 1 }, values: { n: 223, show: [1, 12, 3] }, src: 'Grade 2 · Flexible partitioning of numbers to 1,000 · We Do 2: "What is the number?" (223)' },
-      { label: 'G2, 352 part-whole', params: { grade: 'G2', form: 'pwm', tier: 0 }, values: { n: 352, show: [3, 5, 2] }, src: 'Grade 2 · Partition numbers to 1,000 · You Do 1: "What is the number? Complete the part-whole model." (315 in the lesson)' }]
+      { label: 'G2, 1 hundred 12 tens 3 ones', params: { grade: 'G2', form: 'blocks', tier: 1 }, values: { n: 223, show: [1, 12, 3] }, src: 'Grade 2 · Break apart numbers to 1,000 in different ways · We Do 2: "What is the number?" (223)' },
+      { label: 'G2, 352 part-whole', params: { grade: 'G2', form: 'pwm', tier: 0 }, values: { n: 352, show: [3, 5, 2] }, src: 'Grade 2 · Break apart numbers to 1,000 · You Do 1: "What is the number? Complete the part-whole model." (315 in the lesson)' }]
   });
 
   // ======================================================================== pk_fitwords

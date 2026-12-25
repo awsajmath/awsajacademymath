@@ -50,7 +50,7 @@ def plates(a, b_, names=None, R=62, gap=50, write=False, fruit="date"):
 
 
 def mark(ok, x, y):
-    """a big green tick or red cross."""
+    """a big green check or red cross."""
     if ok:
         return f'<path d="M{x - 18} {y} l12 14 l26 -30" fill="none" stroke="{GREEN}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>'
     return (f'<path d="M{x - 16} {y - 16} l32 32 M{x + 16} {y - 16} l-32 32" fill="none" stroke="{RED}" stroke-width="7" stroke-linecap="round"/>')

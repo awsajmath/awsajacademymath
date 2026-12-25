@@ -1,10 +1,10 @@
-"""Grade 4 · Calculate with timetables.
+"""Grade 4 · Calculate with schedules.
 Sources: WRM Y5 Summer Block 5 (Converting units) Step 6 teaching slides, worksheet, TA pre-teach, true or false and
-its Guide D teaching guide (Curriculum Hub). A timetable shows each place in a row and each bus (service) in a
+its Guide D teaching guide (Curriculum Hub). A schedule shows each place in a row and each bus (service) in a
 column. A duration is found by counting on from the start time to the end time on a time line: jump to the next
 o'clock, then the extra minutes, then add the jumps. Column subtraction of times is not used (1 hour is 60 minutes,
 not 100). A gray cell means the bus does not stop there. Contexts fit a school in Qatar (school bus, Doha metro).
-Test formats: circle 1 answer (a, b, c, d), True / False, "Explain". Pictures are our own: timetables, time lines,
+Test formats: circle 1 answer (a, b, c, d), True / False, "Explain". Pictures are our own: schedules, time lines,
 digital clocks. Year build yb63."""
 from defs._yb63 import (N, attach, finish_warm, guide, gd, vis, big, fr, frs, choices, TF, wq, Wm, calc, mc, tf_rows,
                         finish, ttable, tline, clocks)
@@ -13,8 +13,8 @@ CLK = lambda a, b: {"k": "clock", "time": a, "to": b, "digital": True}
 
 BUSD = [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]]
 METROD = [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]]
-TB = lambda hl=None: dict({"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": BUSD}, **({"highlight": hl} if hl else {}))
-TM = lambda hl=None: dict({"k": "datatable", "title": "Metro timetable", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": METROD}, **({"highlight": hl} if hl else {}))
+TB = lambda hl=None: dict({"k": "datatable", "title": "Bus schedule", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": BUSD}, **({"highlight": hl} if hl else {}))
+TM = lambda hl=None: dict({"k": "datatable", "title": "Metro schedule", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": METROD}, **({"highlight": hl} if hl else {}))
 
 BUS = ttable(["", "Bus A", "Bus B", "Bus C"],
              [["School", "07:45", "08:10", "08:40"],
@@ -38,8 +38,8 @@ L = dict(
     id="G4_Calculate_with_timetables", warm_h=30, check_h=46,
     tools=["clock", "numberline", "grid"],
     grade="Grade 4",
-    title="Calculate with timetables",
-    ican="I can read a timetable and find how long a journey takes.",
+    title="Calculate with schedules",
+    ican="I can read a schedule and find how long a trip takes.",
     ccss="4.MD.A.2",
     wrm="WRM Year 5 · Summer Block 5 · Step 6",
     prereq=[
@@ -59,7 +59,7 @@ L = dict(
         dict(prompt="Find the duration from 09:54 to 11:12.", svg=tline(["09:54", "10:00", "11:00", "11:12"], ["6 min", "1 h", "12 min"]),
              work=fr("6 min + 1 h + 12 min = {B} h {B} min"), a="1 h 18 min",
              notes="Jump to the next o'clock (6 min), then 1 hour to 11:00, then 12 min. Add the jumps: 1 h 18 min."),
-        dict(wide=True, prompt="Use the bus timetable. Bus B leaves School at 08:10. Find when it gets to the Park.", svg=BUS,
+        dict(wide=True, prompt="Use the bus schedule. Bus B leaves School at 08:10. Find when it gets to the Park.", svg=BUS,
              work=fr("Bus B gets to the Park at {B}."), a="08:37",
              notes="Find the row (Park). Go across to the column (Bus B). Read the time: 08:37."),
         dict(wide=True, prompt="Find how long Bus B takes from School to the Park.", svg=tline(["08:10", "08:37"], ["?"]),
@@ -70,7 +70,7 @@ L = dict(
         dict(prompt="Find the duration from 11:56 to 12:25.", svg=tline(["11:56", "12:00", "12:25"], ["?", "?"]),
              work=fr("The duration is {B} minutes."), a="4 + 25 = 29 minutes",
              notes="4 minutes to 12:00, then 25 more. Not 12:25 − 11:56 in columns: an hour is 60 minutes, not 100."),
-        dict(wide=True, prompt="Use the bus timetable. Circle why the Souq box for Bus C is gray.", svg=BUS,
+        dict(wide=True, prompt="Use the bus schedule. Circle why the Souq box for Bus C is gray.", svg=BUS,
              work=choices(["Bus C is late.", "Bus C does not stop there."]), a="Bus C does not stop at the Souq.",
              notes="A gray box means the bus does not stop at that place."),
         dict(wide=True, multistep=False, prompt="Laila is at School at 08:00. 1. Find the next bus. 2. Find when it gets to the Library.", svg=BUS,
@@ -83,37 +83,37 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Find the duration from 10:45 to 11:10.", svg=tline(["10:45", "11:00", "11:10"], ["?", "?"]),
              work=fr("The duration is {B} minutes."), a="15 + 10 = 25 minutes"),
-        dict(stars=1, wide=True, prompt="Use the metro timetable. Find when Train 2 gets to the Museum.", svg=METRO,
+        dict(stars=1, wide=True, prompt="Use the metro schedule. Find when Train 2 gets to the Museum.", svg=METRO,
              work=fr("Train 2 gets to the Museum at {B}."), a="10:48"),
         dict(stars=1, prompt="Find the duration from 13:50 to 15:05.", svg=tline(["13:50", "14:00", "15:00", "15:05"], ["?", "?", "?"]),
              work=fr("The duration is {B} h {B} min."), a="10 min + 1 h + 5 min = 1 h 15 min"),
-        dict(stars=2, wide=True, prompt="Use the metro timetable. Find how long Train 1 takes from Al Wakra to the Stadium.", svg=METRO,
+        dict(stars=2, wide=True, prompt="Use the metro schedule. Find how long Train 1 takes from Al Wakra to the Stadium.", svg=METRO,
              work=fr("The duration is {B} minutes."), a="09:50 to 10:35: 10 + 35 = 45 minutes"),
-        dict(stars=2, wide=True, prompt="Use the metro timetable. Circle the train that does not stop at the Airport.",
+        dict(stars=2, wide=True, prompt="Use the metro schedule. Circle the train that does not stop at the Airport.",
              work=mc(["Train 1", "Train 2", "Train 3"]), a="c) Train 3"),
         dict(stars=2, prompt="A lesson starts at 08:35. It ends at 09:20. Find how long the lesson is.", work=fr("The lesson is {B} minutes."),
              a="25 + 20 = 45 minutes"),
         dict(stars=3, wide=True, work=True, multistep=True,
-             prompt="Use the metro timetable. Sara is at Al Wakra. Sara must be at the Stadium by 11:10. 1. Find the latest train she can take. 2. Find how long her journey is.", svg=METRO,
+             prompt="Use the metro schedule. Sara is at Al Wakra. Sara must be at the Stadium by 11:10. 1. Find the latest train she can take. 2. Find how long her trip is.", svg=METRO,
              a="Train 2 (gets there at 11:05). 10:20 to 11:05 is 45 minutes."),
         dict(stars=3, wide=True, work=True, multistep=True,
              prompt="A bus leaves every 25 minutes. The first bus is at 07:50. Write the times of the next 3 buses.",
              a="08:15, 08:40, 09:05"),
     ],
     exit=[
-        dict(multistep=False, prompt="A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.",
-             svg=tline(["10:48", "11:00", "12:00", "12:05"], ["?", "?", "?"]), work=fr("The journey is {B} h {B} min."), a="1 h 17 min"),
-        dict(prompt="Use the bus timetable. It is 08:20 at the Souq. Find the time of the next bus.", svg=BUS,
+        dict(multistep=False, prompt="A train leaves at 10:48. It arrives at 12:05. Find how long the trip is.",
+             svg=tline(["10:48", "11:00", "12:00", "12:05"], ["?", "?", "?"]), work=fr("The trip is {B} h {B} min."), a="1 h 17 min"),
+        dict(prompt="Use the bus schedule. It is 08:20 at the Souq. Find the time of the next bus.", svg=BUS,
              work=fr("The next bus is at {B}."), a="08:23 (Bus B)"),
     ],
 )
-L["student_intro"] = "In this lesson we will read timetables and find how long a journey takes."
+L["student_intro"] = "In this lesson we will read schedules and find how long a trip takes."
 finish_warm(L, WARM4, "Multiplication chart for box 1; a conversion table for box 2; a clock for box 3; column method on grid paper for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 5 · Step 6 · Calculate with timetables"
+L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 5 · Step 6 · Calculate with schedules"
 L["guide_url"] = "https://drive.google.com/file/d/1H1BlKlQ-hA7iTBjt5J4KR3kq6QBOVTeu/view"
 L["guide"] = guide(
-    one="A timetable shows each place in a row and each bus in a column; a duration is found by counting on from the start time to the end time on a time line, bridging the hour: “The duration from ___ to ___ is ___.”",
+    one="A schedule shows each place in a row and each bus in a column; a duration is found by counting on from the start time to the end time on a time line, bridging the hour: “The duration from ___ to ___ is ___.”",
     dnm="count on to the next o'clock, then add the extra minutes. Never subtract times in columns: 1 hour is 60 minutes, not 100.",
     model="A time line (open number line): start, the next o'clock, the end; label each jump and add the jumps.",
     avoid="Column subtraction of times; assuming every bus stops at every place.",
@@ -124,20 +124,20 @@ L["guide"] = guide(
     words=["“Which row is the place? Which column is the bus?”", "“How many minutes to the next o'clock?”",
            "“Then how many more minutes? Add the jumps.”", "“Why does column subtraction not work for time?”"],
     routine="Read the row and the column, find the start and end times, draw a time line, count on, add the jumps.",
-    route=["Read the timetable: row = place, column = bus.", "Find the start and the end.", "Draw a time line; mark the next o'clock.",
+    route=["Read the schedule: row = place, column = bus.", "Find the start and the end.", "Draw a time line; mark the next o'clock.",
            "Count on: to the o'clock, then the extra minutes.", "Add the jumps: the duration.", "Then: next bus, latest bus, missing times."],
     ido_watch=["<b>Reads the wrong row or column:</b> “Point to the place, slide across to the bus.”", "<b>Adds past 60:</b> “Stop at the o'clock first.”"],
-    talk="Partner A finds the times on the timetable; partner B draws the time line and adds the jumps. Swap.",
+    talk="Partner A finds the times on the schedule; partner B draws the time line and adds the jumps. Swap.",
     wedo_watch=["<b>Thinks gray is a mistake:</b> “Gray means the bus does not stop there.”", "<b>Agrees with Omar:</b> “Count on: 20 min to 09:00, then 20 min.”"],
     stuck="Give the time line with the o'clock already marked; students label the jumps.",
     indep="Check every student's first ★ problem within 2 minutes. Time lines on the grid paper.",
-    skip="Protect: read the timetable and count on to find a duration. Leave the ★★★ problems until durations are secure.",
-    exits=["10:48 to 12:05 = 1 h 17 min: counts on and bridges the hour.", "Next bus at the Souq after 08:20 = 08:23: reads the timetable."],
+    skip="Protect: read the schedule and count on to find a duration. Leave the ★★★ problems until durations are secure.",
+    exits=["10:48 to 12:05 = 1 h 17 min: counts on and bridges the hour.", "Next bus at the Souq after 08:20 = 08:23: reads the schedule."],
     show="Show: “The next bus from School gets to the Library at 08:30.” (It is 08:00.) True or false? (False: Bus A has gone; Bus B gets there at 08:55.)",
     stems="“The ___ gets to ___ at ___.” “The duration from ___ to ___ is ___.” “I count on to the next hour, then add the extra minutes.”",
-    support="Clock tool with a time line, number line, mini whiteboards, a printed timetable to point at.",
+    support="Clock tool with a time line, number line, mini whiteboards, a printed schedule to point at.",
 )
-L["learn_guide"] = gd(intro="In this part we learn 3 words: timetable, duration, hour.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: schedule, duration, hour.",
                       point="A duration is a length of time, so we count the jumps between two times; the o'clock is a friendly stop because an hour is 60 minutes.",
                       ell="Point to a row: “place”; a column: “bus”. Show a gap with two hands: “duration”.",
                       student="“The duration from 09:54 to 11:12 is 1 hour 18 minutes.” Choral, partner, alone.",
@@ -159,9 +159,9 @@ attach(L, {
           ["Jump to 10:00: 6 min.", "Jump to 11:00: 1 h.", "Jump to 11:12: 12 min.", "Add: 1 h 18 min."], "Point to each jump; students echo the jump.",
           "Time line drawn for them.", "Writing 1 h 58 min (column). Response: “An hour is 60, not 100.”", say="“How many minutes to the next o'clock?”",
           student="“The duration from 09:54 to 11:12 is 1 hour 18 minutes.”", tools=[CLK("09:54", "11:12")]),
-        N("In this problem we read the timetable.", "Rows are places, columns are buses: Park row, Bus B column: 08:37.", ["Find the Park row.", "Find the Bus B column.", "Read 08:37."],
+        N("In this problem we read the schedule.", "Rows are places, columns are buses: Park row, Bus B column: 08:37.", ["Find the Park row.", "Find the Bus B column.", "Read 08:37."],
           "Point: “row”, “column”.", "A ruler under the row.", "Reading 08:12 (Bus A). Response: “Which column is Bus B?”", tools=[TB([[2, 1]]), CLK("08:10", "08:37")]),
-        N("In this problem we find a journey time.", "No o'clock in between: from 10 minutes to 37 minutes is 27 minutes.", ["Start 08:10.", "End 08:37.", "Count on: 27 minutes."],
+        N("In this problem we find a trip time.", "No o'clock in between: from 10 minutes to 37 minutes is 27 minutes.", ["Start 08:10.", "End 08:37.", "Count on: 27 minutes."],
           "Frame: “The duration from 08:10 to 08:37 is 27 minutes.”", "Time line.", "Writing 08:27. Response: “How long, not what time.”", tools=[CLK("08:10", "08:37")]),
     ],
     "wedo": [
@@ -178,11 +178,11 @@ attach(L, {
     "youdo": [
         N("In this problem we bridge the hour.", "15 minutes to 11:00, then 10: 25 minutes.", ["1. Jump to 11:00.", "2. Jump to 11:10.", "3. Add the jumps."],
           "Frame: “The duration is 25 minutes.”", "Time line with 11:00 marked.", "Writing 65. Response: “Count on to the o'clock.”", tell="“Write each jump above the line.”", tools=[CLK("10:45", "11:10")]),
-        N("In this problem we read the metro timetable.", "Museum row, Train 2 column: 10:48.", ["1. Find the row.", "2. Find the column.", "3. Read the time."],
+        N("In this problem we read the metro schedule.", "Museum row, Train 2 column: 10:48.", ["1. Find the row.", "2. Find the column.", "3. Read the time."],
           "Frame: “Train 2 gets to the Museum at 10:48.”", "Ruler under the row.", "Reading 10:18. Response: “Which column?”", tell="“Row first, then column.”", tools=[TM([[2, 1]])]),
         N("In this problem the duration is over an hour.", "10 min to 14:00, 1 h to 15:00, 5 min: 1 h 15 min.", ["1. To 14:00: 10 min.", "2. To 15:00: 1 h.", "3. To 15:05: 5 min.", "4. Add."],
           "Frame: “1 hour 15 minutes.”", "Time line.", "Writing 1 h 55 min. Response: “Count on, do not subtract.”", tell="“Hours and minutes: write both.”", tools=[CLK("13:50", "15:05")]),
-        N("In this problem we find a journey time.", "★★ 09:50 to 10:00 is 10 min, then 35: 45 minutes.", ["1. Start: 09:50.", "2. End: 10:35.", "3. Count on: 10 + 35."],
+        N("In this problem we find a trip time.", "★★ 09:50 to 10:00 is 10 min, then 35: 45 minutes.", ["1. Start: 09:50.", "2. End: 10:35.", "3. Count on: 10 + 35."],
           "Frame: “The duration is 45 minutes.”", "Draw a time line on the grid.", "Writing 85. Response: “An hour is 60.”", tell="“Draw a time line first.”", tools=[TM([[0, 0], [3, 0]]), CLK("09:50", "10:35")]),
         N("In this problem we circle 1 answer.", "★★ Train 3 has a gray box at the Airport: it does not stop.", ["1. Find the Airport row.", "2. Find the gray box.", "3. Circle c)."],
           "Read the choices aloud.", "Point along the row.", "Circling a). Response: “Which box has no time?”", tell="“Gray means no stop.”", tools=[TM([[1, 2]])]),
@@ -191,8 +191,8 @@ attach(L, {
         N("In this problem we choose a train.", "★★★ Train 2 arrives 11:05 (before 11:10); Train 3 arrives 11:33 (too late). 10:20 to 11:05 is 40 + 5 = 45 minutes.",
           ["1. Read the Stadium row.", "2. Find the latest time before 11:10.", "3. Find when it leaves Al Wakra.", "4. Find the duration."],
           "Frame: “Sara takes Train 2.”", "Cross out times after 11:10.", "Choosing Train 3. Response: “Does 11:33 come before 11:10?”", tell="“Check the arrive time first.”",
-          reveals="Uses a timetable to plan. Skip if overloaded.", tools=[TM([[3, 1]]), CLK("10:20", "11:05")]),
-        N("In this problem we make a timetable.", "★★★ Add 25 minutes each time: 08:15, 08:40, 09:05.", ["1. 07:50 + 10 = 08:00.", "2. + 15 = 08:15.", "3. Add 25 again.", "4. Add 25 again."],
+          reveals="Uses a schedule to plan. Skip if overloaded.", tools=[TM([[3, 1]]), CLK("10:20", "11:05")]),
+        N("In this problem we make a schedule.", "★★★ Add 25 minutes each time: 08:15, 08:40, 09:05.", ["1. 07:50 + 10 = 08:00.", "2. + 15 = 08:15.", "3. Add 25 again.", "4. Add 25 again."],
           "Frame: “The next bus is at ___.”", "Clock tool to add 25.", "Writing 07:75. Response: “60 minutes make the next hour.”", tell="“Bridge the hour each time.”",
           reveals="Adds equal intervals across the hour. Skip if overloaded.", tools=[CLK("07:50", "09:05")]),
     ],
@@ -200,7 +200,7 @@ attach(L, {
         N("In this problem we find a duration.", "12 min to 11:00, 1 h to 12:00, 5 min to 12:05: 1 h 17 min.", ["Label the jumps: 12 min, 1 h, 5 min.", "Add: 1 h 17 min."], "Read the problem aloud.", "Allow the time line.",
           "Column subtraction (1 h 57 min). Note it for tomorrow.", reveals="1 h 17 min. Counts on and bridges the hour.", tools=[CLK("10:48", "12:05")]),
         N("In this problem we find the next bus.", "After 08:20 at the Souq: Bus B at 08:23.", ["Find the Souq row.", "First time after 08:20."], "Read the problem aloud.",
-          "Allow pointing.", "Choosing 07:58. Note it for tomorrow.", reveals="08:23. Reads the timetable.", tools=[TB([[1, 1]])]),
+          "Allow pointing.", "Choosing 07:58. Note it for tomorrow.", reveals="08:23. Reads the schedule.", tools=[TB([[1, 1]])]),
     ],
 })
 # ---- 26 Nov (QA qw5): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
@@ -249,7 +249,7 @@ _add_support(L, {
             _rd(TB([[2, 1]]), "Park", "Bus B", "08:37"),
             _du("08:10", "08:37", ["08:10", "08:37"], "27 minutes")],
     "wedo": [_du("11:56", "12:25", ["11:56", "12:00", "12:25"], "4 + 25 = 29 minutes"),
-             _sup(["Put a ruler under the Souq row.", "Slide to Bus C: no time, only gray.", "No time means the bus does not stop."], ["Shade every gray box on a copy of the timetable."],
+             _sup(["Put a ruler under the Souq row.", "Slide to Bus C: no time, only gray.", "No time means the bus does not stop."], ["Shade every gray box on a copy of the schedule."],
                   "“A gray box has no time: no stop.”", [TB([[1, 2]])]),
              _sup(["Cover the buses that left before 08:00 (Bus A at 07:45).", "The first bus left is Bus B at 08:10.", "Slide down the Bus B column to the Library: 08:55."],
                   ["Time line: 07:45, 08:00 (Laila), 08:10."], "“The next bus is the first one after 08:00.”", [TB([[0, 1], [3, 1]])]),
@@ -316,28 +316,28 @@ _sb(L, {
     ],
     "ido": [
         [{"k": "clock", "time": "09:54", "to": "11:12", "digital": True}, {"k": "timeline", "start": "09:54", "end": "11:12", "ticks": 5}],
-        [{"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[2, 1]]}, {"k": "timeline", "start": "08:10", "end": "08:37", "ticks": 5}, {"k": "clock", "time": "08:10", "to": "08:37", "digital": True}],
+        [{"k": "datatable", "title": "Bus schedule", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[2, 1]]}, {"k": "timeline", "start": "08:10", "end": "08:37", "ticks": 5}, {"k": "clock", "time": "08:10", "to": "08:37", "digital": True}],
         [{"k": "clock", "time": "08:10", "to": "08:37", "digital": True}, {"k": "timeline", "start": "08:10", "end": "08:37", "ticks": 5}],
     ],
     "wedo": [
         [{"k": "clock", "time": "11:56", "to": "12:25", "digital": True}, {"k": "timeline", "start": "11:56", "end": "12:25", "ticks": 5}],
-        [{"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[1, 2]]}, {"k": "timeline", "start": "07:45", "end": "08:40", "ticks": 5, "jumps": ["07:58", "08:10", "08:23"]}, {"k": "clock", "time": "7:58", "to": "8:23"}],
-        [{"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[0, 1], [3, 1]]}, {"k": "timeline", "start": "08:10", "end": "08:55", "ticks": 5}, {"k": "clock", "time": "08:10", "to": "08:55", "digital": True}],
+        [{"k": "datatable", "title": "Bus schedule", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[1, 2]]}, {"k": "timeline", "start": "07:45", "end": "08:40", "ticks": 5, "jumps": ["07:58", "08:10", "08:23"]}, {"k": "clock", "time": "7:58", "to": "8:23"}],
+        [{"k": "datatable", "title": "Bus schedule", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[0, 1], [3, 1]]}, {"k": "timeline", "start": "08:10", "end": "08:55", "ticks": 5}, {"k": "clock", "time": "08:10", "to": "08:55", "digital": True}],
         [{"k": "clock", "time": "08:40", "to": "09:20", "digital": True}, {"k": "timeline", "start": "08:40", "end": "09:20", "ticks": 5}, {"k": "numberline", "from": 80, "to": 920, "open": True, "jumps": [[920, 80, "−840"]]}],
     ],
     "youdo": [
         [{"k": "clock", "time": "10:45", "to": "11:10", "digital": True}, {"k": "timeline", "start": "10:45", "end": "11:10", "ticks": 5}],
-        [{"k": "datatable", "title": "Metro timetable", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[2, 1]]}, {"k": "clock", "time": "10:20", "to": "10:48"}, {"k": "timeline", "start": "10:20", "end": "10:48", "ticks": 5}],
+        [{"k": "datatable", "title": "Metro schedule", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[2, 1]]}, {"k": "clock", "time": "10:20", "to": "10:48"}, {"k": "timeline", "start": "10:20", "end": "10:48", "ticks": 5}],
         [{"k": "clock", "time": "13:50", "to": "15:05", "digital": True}, {"k": "timeline", "start": "13:50", "end": "15:05", "ticks": 5}],
-        [{"k": "datatable", "title": "Metro timetable", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[0, 0], [3, 0]]}, {"k": "timeline", "start": "09:50", "end": "10:35", "ticks": 5}, {"k": "clock", "time": "09:50", "to": "10:35", "digital": True}],
-        [{"k": "datatable", "title": "Metro timetable", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[1, 2]]}, {"k": "timeline", "start": "09:50", "end": "10:50", "ticks": 5, "jumps": ["10:02", "10:20", "10:32"]}, {"k": "clock", "time": "10:02", "to": "10:32"}],
+        [{"k": "datatable", "title": "Metro schedule", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[0, 0], [3, 0]]}, {"k": "timeline", "start": "09:50", "end": "10:35", "ticks": 5}, {"k": "clock", "time": "09:50", "to": "10:35", "digital": True}],
+        [{"k": "datatable", "title": "Metro schedule", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[1, 2]]}, {"k": "timeline", "start": "09:50", "end": "10:50", "ticks": 5, "jumps": ["10:02", "10:20", "10:32"]}, {"k": "clock", "time": "10:02", "to": "10:32"}],
         [{"k": "clock", "time": "08:35", "to": "09:20", "digital": True}, {"k": "timeline", "start": "08:35", "end": "09:20", "ticks": 5}],
-        [{"k": "datatable", "title": "Metro timetable", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[3, 1]]}, {"k": "timeline", "start": "10:20", "end": "11:05", "ticks": 5}, {"k": "clock", "time": "10:20", "to": "11:05", "digital": True}],
+        [{"k": "datatable", "title": "Metro schedule", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[3, 1]]}, {"k": "timeline", "start": "10:20", "end": "11:05", "ticks": 5}, {"k": "clock", "time": "10:20", "to": "11:05", "digital": True}],
         [{"k": "clock", "time": "07:50", "to": "09:05", "digital": True}, {"k": "timeline", "start": "07:50", "end": "09:05", "ticks": 5}, {"k": "numberline", "from": 0, "to": 75, "step": 5, "labels": [0, 25, 50, 75], "jumps": [[0, 25, "+ 25"], [25, 50, "+ 25"], [50, 75, "+ 25"]]}],
     ],
     "exit": [
         [{"k": "clock", "time": "10:48", "to": "12:05", "digital": True}, {"k": "timeline", "start": "10:48", "end": "12:05", "ticks": 5}],
-        [{"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[1, 1]]}, {"k": "clock", "time": "8:20", "to": "8:23"}, {"k": "timeline", "start": "08:20", "end": "08:37", "ticks": 5, "jumps": ["08:23"]}],
+        [{"k": "datatable", "title": "Bus schedule", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[1, 1]]}, {"k": "clock", "time": "8:20", "to": "8:23"}, {"k": "timeline", "start": "08:20", "end": "08:37", "ticks": 5, "jumps": ["08:23"]}],
     ],
 })
 _sst(L, {
@@ -354,28 +354,28 @@ _sst(L, {
     ],
     "ido": [
         ({"k": "clock", "time": "09:54", "to": "11:12", "digital": True}, [{"k": "timeline", "start": "09:54", "end": "11:12", "ticks": 5}, {"k": "clock", "time": "09:54", "to": "11:12", "digital": True}]),
-        ({"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[2, 1]]}, {"k": "clock", "time": "08:10", "to": "08:37", "digital": True}),
+        ({"k": "datatable", "title": "Bus schedule", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[2, 1]]}, {"k": "clock", "time": "08:10", "to": "08:37", "digital": True}),
         ({"k": "clock", "time": "08:10", "to": "08:37", "digital": True}, [{"k": "timeline", "start": "08:10", "end": "08:37", "ticks": 5}, {"k": "clock", "time": "08:10", "to": "08:37", "digital": True}]),
     ],
     "wedo": [
         ({"k": "clock", "time": "11:56", "to": "12:25", "digital": True}, [{"k": "timeline", "start": "11:56", "end": "12:25", "ticks": 5}, {"k": "clock", "time": "11:56", "to": "12:25", "digital": True}]),
-        ({"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[1, 2]]}, {"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[1, 2]]}),
-        ({"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[0, 1], [3, 1]]}, [{"k": "timeline", "start": "08:10", "end": "08:55", "ticks": 5}, {"k": "clock", "time": "08:10", "to": "08:55", "digital": True}]),
+        ({"k": "datatable", "title": "Bus schedule", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[1, 2]]}, {"k": "datatable", "title": "Bus schedule", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[1, 2]]}),
+        ({"k": "datatable", "title": "Bus schedule", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[0, 1], [3, 1]]}, [{"k": "timeline", "start": "08:10", "end": "08:55", "ticks": 5}, {"k": "clock", "time": "08:10", "to": "08:55", "digital": True}]),
         ({"k": "clock", "time": "08:40", "to": "09:20", "digital": True}, [{"k": "timeline", "start": "08:40", "end": "09:20", "ticks": 5}, {"k": "clock", "time": "08:40", "to": "09:20", "digital": True}]),
     ],
     "youdo": [
         ({"k": "clock", "time": "10:45", "to": "11:10", "digital": True}, [{"k": "timeline", "start": "10:45", "end": "11:10", "ticks": 5}, {"k": "clock", "time": "10:45", "to": "11:10", "digital": True}]),
-        ({"k": "datatable", "title": "Metro timetable", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[2, 1]]}, {"k": "datatable", "title": "Metro timetable", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[2, 1]]}),
+        ({"k": "datatable", "title": "Metro schedule", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[2, 1]]}, {"k": "datatable", "title": "Metro schedule", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[2, 1]]}),
         ({"k": "clock", "time": "13:50", "to": "15:05", "digital": True}, [{"k": "timeline", "start": "13:50", "end": "15:05", "ticks": 5}, {"k": "clock", "time": "13:50", "to": "15:05", "digital": True}]),
         ({"k": "clock", "time": "09:50", "to": "10:35", "digital": True}, [{"k": "timeline", "start": "09:50", "end": "10:35", "ticks": 5}, {"k": "clock", "time": "09:50", "to": "10:35", "digital": True}]),
-        ({"k": "datatable", "title": "Metro timetable", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[1, 2]]}, {"k": "datatable", "title": "Metro timetable", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[1, 2]]}),
+        ({"k": "datatable", "title": "Metro schedule", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[1, 2]]}, {"k": "datatable", "title": "Metro schedule", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[1, 2]]}),
         ({"k": "clock", "time": "08:35", "to": "09:20", "digital": True}, [{"k": "timeline", "start": "08:35", "end": "09:20", "ticks": 5}, {"k": "clock", "time": "08:35", "to": "09:20", "digital": True}]),
         ({"k": "clock", "time": "10:20", "to": "11:05", "digital": True}, [{"k": "timeline", "start": "10:20", "end": "11:05", "ticks": 5}, {"k": "clock", "time": "10:20", "to": "11:05", "digital": True}]),
         ({"k": "clock", "time": "07:50", "to": "08:15", "digital": True}, [{"k": "timeline", "start": "07:50", "end": "09:05", "ticks": 5}, {"k": "clock", "time": "07:50", "to": "09:05", "digital": True}]),
     ],
     "exit": [
         ({"k": "clock", "time": "10:48", "to": "12:05", "digital": True}, [{"k": "timeline", "start": "10:48", "end": "12:05", "ticks": 5}, {"k": "clock", "time": "10:48", "to": "12:05", "digital": True}]),
-        ({"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[1, 1]]}, {"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[1, 1]]}),
+        ({"k": "datatable", "title": "Bus schedule", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[1, 1]]}, {"k": "datatable", "title": "Bus schedule", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[1, 1]]}),
     ],
 })
 # ---- end best tools ----

@@ -4,7 +4,7 @@
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many fingers?", "look_for": {"right": "1: 4 · 2: the feather · 3: 4 · 4: the banana", "mistake": "Counts the folded thumb and says 5."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes next: apple, banana, apple?", "look_for": {"right": "1: 4 · 2: the feather · 3: 4 · 4: the banana", "mistake": "Circles the apple: repeats the last one."}},
   {"n": 4, "say": "Today we find which container holds more.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to fill a container and count what fits.", "mistake": "Names today’s lesson, not last lesson."}},
-  {"n": 5, "say": "Show me what you know.", "ask": "How many stones fill the jug?", "look_for": {"right": "5: 4 · 6: 3", "mistake": "Circles 3: misses a stone."}},
+  {"n": 5, "say": "Show me what you know.", "ask": "How many stones fill the pitcher?", "look_for": {"right": "5: 4 · 6: 3", "mistake": "Circles 3: misses a stone."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "How many cups?", "look_for": {"right": "5: 4 · 6: 3", "mistake": "Counts a cup twice and says 4."}},
   {"n": 7, "say": "More cupfuls means it holds more.", "ask": "Why use the same cup?", "look_for": {"right": "So each cupful is the same amount.", "mistake": "Uses a big cup for one and a small cup next."}},
   {"n": 8, "say": "I guess which glass holds the most.", "ask": "Which glass holds the most?", "look_for": {"right": "The big glass on the right.", "mistake": "Picks the tall glass because it is tall."}},
@@ -16,7 +16,7 @@
   {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the bucket", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the bowl (4 cupfuls)", "mistake": "Guesses without looking at the picture."}},
   {"n": 16, "say": "Let's check our answers.", "ask": "Which one holds the most?", "look_for": {"right": "1: the bucket · 2: the bowl (4 cupfuls)", "mistake": "2: Circles the tall glass: thinks taller holds more."}},
-  {"n": 17, "say": "Count the cups for each one.", "ask": "Which one holds the most?", "look_for": {"right": "The jug holds the most (4 cupfuls).", "mistake": "Picks the bottle: counts 4 cups for it."}},
+  {"n": 17, "say": "Count the cups for each one.", "ask": "Which one holds the most?", "look_for": {"right": "The pitcher holds the most (4 cupfuls).", "mistake": "Picks the bottle: counts 4 cups for it."}},
   {"n": 18, "say": "Count the cups that fill the bowl.", "ask": "How many cups?", "look_for": {"right": "3.", "mistake": "Circles 2 or 4: misses or adds a cup."}},
   {"n": 19, "say": "Look at the tall glass and the wide tub.", "ask": "Which one holds more?", "look_for": {"right": "The wide tub (3 cupfuls; the tall glass holds 2).", "mistake": "Circles the tall glass: thinks taller holds more."}}
  ]}

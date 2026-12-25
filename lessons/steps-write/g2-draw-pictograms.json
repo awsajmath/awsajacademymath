@@ -79,7 +79,7 @@
   "keep": [{"k": "bar", "rows": [{"n": [5, 10, "", "y"], "top": "50 children"}]}, {"k": "bar", "rows": [{"n": [5, 10, "?", "y"], "top": "50 children"}]}, [{"k": "bar", "rows": [{"n": [5, 10, "?", "y"], "top": "50 children"}]}, {"k": "eq", "rows": ["50 ÷ 5 = ?"]}], [{"k": "bar", "rows": [{"n": [5, 10, "10", "y"], "top": "50 children"}]}, {"k": "eq", "rows": ["50 ÷ 5 = 10", "1 square = 10 children"]}]]
  },
  "wedo-0": {
-  "goal": "We find: the key for Eman's pictogram.",
+  "goal": "We find: the key for Eman's picture graph.",
   "steps": [
    "4 triangles show 8 children.",
    "Each triangle shows the same number.",
@@ -203,7 +203,7 @@
   ],
   "answer": "Draw 6 circles for apple, 8 for orange, 3 for banana and 5 for pear.",
   "pic": {
-   "fp": "1aii1sf",
+   "fp": "17c2at2",
    "make": [
     ["Read the first row. The apple row says 6. Take 6 cubes.", {"k": "arr", "r": 1, "c": 6, "as": "cube", "top": "apple: 6"}],
     ["The key says 1 circle = 1 piece of fruit. Put 1 paper circle on each cube. Start with 2.", {"k": "own", "crop": [-2, -2, 671, 156], "marks": [["fill", -10, 63, 687, 329, "w"], ["path", "M160.5,120 h26 v26 h-26 Z", "r"], ["path", "M155.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M224.5,120 h26 v26 h-26 Z", "r"], ["path", "M219.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M288.5,120 h26 v26 h-26 Z", "r"], ["path", "M352.5,120 h26 v26 h-26 Z", "r"], ["path", "M416.5,120 h26 v26 h-26 Z", "r"], ["path", "M480.5,120 h26 v26 h-26 Z", "r"], ["path", "M409,2 h256 v56 h-256 Z", "r"]]}],
@@ -240,7 +240,7 @@
   ],
   "answer": "Apple 3, orange 4, banana 1 and a half, pear 2 and a half circles.",
   "pic": {
-   "fp": "ayn5hd",
+   "fp": "1c4fj0e",
    "make": [
     ["Read the first row. The apple row says 6. Put 6 cubes in groups of 2.", {"k": "grp", "n": 3, "each": 2, "as": "cube"}],
     ["The key says 1 circle = 2 pieces of fruit. Put 1 paper circle on each group. Start with 2.", {"k": "own", "crop": [-2, -2, 525, 182], "marks": [["fill", -10, 63, 541, 329, "w"], ["path", "M183.5,146 h26 v26 h-26 Z", "r"], ["path", "M183.5,120 h26 v26 h-26 Z", "r"], ["path", "M178.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M247.5,146 h26 v26 h-26 Z", "r"], ["path", "M247.5,120 h26 v26 h-26 Z", "r"], ["path", "M242.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M311.5,146 h26 v26 h-26 Z", "r"], ["path", "M311.5,120 h26 v26 h-26 Z", "r"], ["path", "M249,2 h270 v56 h-270 Z", "r"]]}],
@@ -279,7 +279,7 @@
   ],
   "answer": "0 pets 4, 1 pet 7, 2 pets 4 and a half, 3 pets 2 and a half circles.",
   "pic": {
-   "fp": "4k27od",
+   "fp": "9tx60w",
    "make": [
     ["Read the first row. The 0 pets row says 8. Put 8 cubes in groups of 2.", {"k": "grp", "n": 4, "each": 2, "as": "cube"}],
     ["The key says 1 circle = 2 children. Put 1 paper circle on each group. Start with 2.", {"k": "own", "crop": [-2, -2, 653, 182], "marks": [["fill", -10, 63, 669, 329, "w"], ["path", "M215.5,146 h26 v26 h-26 Z", "r"], ["path", "M215.5,120 h26 v26 h-26 Z", "r"], ["path", "M210.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M279.5,146 h26 v26 h-26 Z", "r"], ["path", "M279.5,120 h26 v26 h-26 Z", "r"], ["path", "M274.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M343.5,146 h26 v26 h-26 Z", "r"], ["path", "M343.5,120 h26 v26 h-26 Z", "r"], ["path", "M407.5,146 h26 v26 h-26 Z", "r"], ["path", "M407.5,120 h26 v26 h-26 Z", "r"], ["path", "M350,2 h297 v56 h-297 Z", "r"]]}],
@@ -389,7 +389,7 @@
   ],
   "answer": "Monday 6, Tuesday 2, Wednesday 5, Thursday 5 and Friday 8 circles.",
   "pic": {
-   "fp": "3ar56w",
+   "fp": "8km3jf",
    "make": [
     ["1 rod is 10. Make 60 with 6 rods. This is Monday.", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "60 minutes"}]]}],
     ["1 circle = 10 minutes. Put 1 paper circle on each rod. Start with 2.", {"k": "own", "crop": [-2, -2, 726, 210], "marks": [["fill", -10, 63, 734, 389, "w"], ["path", "M182.0,120 h30 v80 h-30 Z", "r"], ["t", 197.0, 160.0, "10", "r", 20], ["path", "M179.0,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M246.0,120 h30 v80 h-30 Z", "r"], ["t", 261.0, 160.0, "10", "r", 20], ["path", "M243.0,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M310.0,120 h30 v80 h-30 Z", "r"], ["t", 325.0, 160.0, "10", "r", 20], ["path", "M374.0,120 h30 v80 h-30 Z", "r"], ["t", 389.0, 160.0, "10", "r", 20], ["path", "M438.0,120 h30 v80 h-30 Z", "r"], ["t", 453.0, 160.0, "10", "r", 20], ["path", "M502.0,120 h30 v80 h-30 Z", "r"], ["t", 517.0, 160.0, "10", "r", 20], ["path", "M411,2 h307 v56 h-307 Z", "r"]]}],
@@ -529,7 +529,7 @@
   ],
   "answer": "Red has 2 circles, blue has 4 circles and green has 1 circle.",
   "pic": {
-   "fp": "1vhxdka",
+   "fp": "nrj3tm",
    "make": [
     ["Make red with 10 cubes. Blue is twice as many: make 10 and 10 more.", {"k": "bar", "rows": [{"lab": "red", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "under": [[0, 9, "10"]]}, {"lab": "blue", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[0, 9, "10"], [10, 19, "10 more"]]}]}],
     ["Green is half as many as red. Share 10 cubes into 2 equal parts. Take 1 part: 5.", {"k": "bar", "rows": [{"lab": "red", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "under": [[0, 9, "10"]]}, {"lab": "blue", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[0, 9, "10"], [10, 19, "10 more"]]}, {"lab": "green", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w", "d"], [1, "", "w", "d"], [1, "", "w", "d"], [1, "", "w", "d"], [1, "", "w", "d"]], "under": [[0, 4, "5"]]}]}],

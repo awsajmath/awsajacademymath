@@ -28,7 +28,7 @@
      "first": true,
      "make": [
       [
-       "a) Pour 700 mL into a 1 L jug.",
+       "a) Pour 700 mL into a 1 L pitcher.",
        {
         "k": "gk",
         "p": [
@@ -47,7 +47,7 @@
        }
       ],
       [
-       "Add 200 mL more. Is the jug full?",
+       "Add 200 mL more. Is the pitcher full?",
        {
         "k": "gk",
         "p": [
@@ -66,7 +66,7 @@
        }
       ],
       [
-       "Do the same for b), c) and d). Which ones fill the 1 L jug?",
+       "Do the same for b), c) and d). Which ones fill the 1 L pitcher?",
        {
         "k": "gk",
         "p": [
@@ -527,7 +527,7 @@
    "for": "wedo-3",
    "k": 6,
    "item": "dict(prompt=\"Sara says: “200 mL = 1 L.” Circle True or False.\", svg=None, work=TF + fr(\"1 L = {B} mL\"), a=\"False; 1,000\")",
-   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1]}, {&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 1, &quot;step&quot;: 1, &quot;label&quot;: &quot;L&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 1000, &quot;label&quot;: &quot;mL&quot;}, &quot;pairs&quot;: [[1, &quot;?&quot;]], &quot;answers&quot;: [1000]}, {&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 200, &quot;max&quot;: 1000, &quot;step&quot;: 200, &quot;unit&quot;: &quot;ml&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check Sara's idea.</p><h4>Teaching point</h4><p>1 L is 1,000 mL; 200 mL is only a cup.</p><h4>How to do it</h4><ol><li>Remember 1 L = 1,000 mL.</li><li>Circle False.</li><li>Write 1,000.</li></ol><h4>ELL access</h4><p>Students say: “1 L is *1,000 mL*. / 200 mL is only a cup. | 1 L = [1,000] mL. / It is [False].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 1 L is 200 mL or 1,000 mL? Point to the jug and the cup.</p><h4>Watch for</h4><p>Circling True. Response: “Does 1 cup fill the jug?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 200, &quot;max&quot;: 1000, &quot;step&quot;: 200, &quot;minor&quot;: 2, &quot;unit&quot;: &quot;ml&quot;}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Pour one 200 mL cup into a 1 L jug.</li><li>Look at how full the jug is.</li><li>Pour more cups until the jug is full.</li><li>Count the cups in 200s.</li></ol><h5>Visual</h5><ol><li>Draw a tall 1 L jug with 5 equal parts.</li><li>Shade 1 part for one 200 mL cup.</li><li>Shade the other parts one at a time.</li><li>Count the parts in 200s.</li></ol><h5>Teacher words</h5><p>“5 cups of 200 mL make 1 L.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False; 1,000&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1]}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1]}, {&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 1, &quot;step&quot;: 1, &quot;label&quot;: &quot;L&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 1000, &quot;label&quot;: &quot;mL&quot;}, &quot;pairs&quot;: [[1, &quot;?&quot;]], &quot;answers&quot;: [1000]}, {&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 200, &quot;max&quot;: 1000, &quot;step&quot;: 200, &quot;unit&quot;: &quot;ml&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check Sara's idea.</p><h4>Teaching point</h4><p>1 L is 1,000 mL; 200 mL is only a cup.</p><h4>How to do it</h4><ol><li>Remember 1 L = 1,000 mL.</li><li>Circle False.</li><li>Write 1,000.</li></ol><h4>ELL access</h4><p>Students say: “1 L is *1,000 mL*. / 200 mL is only a cup. | 1 L = [1,000] mL. / It is [False].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 1 L is 200 mL or 1,000 mL? Point to the pitcher and the cup.</p><h4>Watch for</h4><p>Circling True. Response: “Does 1 cup fill the pitcher?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 200, &quot;max&quot;: 1000, &quot;step&quot;: 200, &quot;minor&quot;: 2, &quot;unit&quot;: &quot;ml&quot;}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Pour one 200 mL cup into a 1 L pitcher.</li><li>Look at how full the pitcher is.</li><li>Pour more cups until the pitcher is full.</li><li>Count the cups in 200s.</li></ol><h5>Visual</h5><ol><li>Draw a tall 1 L pitcher with 5 equal parts.</li><li>Shade 1 part for one 200 mL cup.</li><li>Shade the other parts one at a time.</li><li>Count the parts in 200s.</li></ol><h5>Teacher words</h5><p>“5 cups of 200 mL make 1 L.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False; 1,000&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1]}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
    "steps": {
     "goal": "We decide: is 200 mL = 1 L true?",
     "steps": [
@@ -548,7 +548,7 @@
      "first": true,
      "make": [
       [
-       "Pour 1 cup of 200 mL into a 1 L jug. Is it full?",
+       "Pour 1 cup of 200 mL into a 1 L pitcher. Is it full?",
        {
         "k": "gk",
         "p": [
@@ -586,7 +586,7 @@
        }
       ],
       [
-       "Pour until the jug is full. How many mL now?",
+       "Pour until the pitcher is full. How many mL now?",
        {
         "k": "gk",
         "p": [
@@ -607,7 +607,7 @@
      ],
      "see": [
       [
-       "This is 200 mL in a 1 L jug.",
+       "This is 200 mL in a 1 L pitcher.",
        {
         "k": "gk",
         "p": [
@@ -626,7 +626,7 @@
        }
       ],
       [
-       "This is a full 1 L jug.",
+       "This is a full 1 L pitcher.",
        {
         "k": "gk",
         "p": [
@@ -827,7 +827,7 @@
     "right": "False; 1,000",
     "mistake": "Circles True: thinks 200 mL makes 1 L."
    },
-   "materials": "1 measuring jug (1 L) per group, 1 cup (200 mL)"
+   "materials": "1 measuring pitcher (1 L) per group, 1 cup (200 mL)"
   }
  ]
 }

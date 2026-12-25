@@ -195,13 +195,13 @@
   "answer": "The missing numbers are 30, 35 and 45."
  },
  "youdo-2": {
-  "goal": "We find: the numbers. Count in 10s from 37, forwards and backwards.",
+  "goal": "We find: the numbers. Count in 10s from 37, forward and backward.",
   "steps": [
-   "Forwards: jump +10 each time.",
+   "Forward: jump +10 each time.",
    "37 + 10 = 47. Then 57, 67.",
-   "Backwards: jump −10 each time.",
+   "Backward: jump −10 each time.",
    "37 − 10 = 27. Then 17, 7.",
-   "So forwards is 47, 57, 67. Backwards is 27, 17, 7."
+   "So forward is 47, 57, 67. Backward is 27, 17, 7."
   ],
   "why": "10 more or 10 less changes the tens. The ones stay 7.",
   "say": [
@@ -210,7 +210,7 @@
    "47, 57, 67.",
    "27, 17, 7."
   ],
-  "answer": "Forwards: 47, 57, 67. Backwards: 27, 17, 7."
+  "answer": "Forward: 47, 57, 67. Backward: 27, 17, 7."
  },
  "exit-0": {
   "goal": "We find: the missing numbers. Count in 5s: 60, 65, 70, ?, ?, 85",

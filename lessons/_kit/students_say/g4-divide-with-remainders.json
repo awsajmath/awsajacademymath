@@ -15,7 +15,7 @@
   "429e047ef9": "No groups of 3 / in 2 thousands. / I *exchange*. | 2,357 ÷ 3 = [785] r [2].",
   "fb86a85c87": "I *exchange* in each place. / The remainder is / less than 6. | 9,743 ÷ 6 = [1,623] r [5].",
   "60ac437540": "The *greatest remainder* / is 1 less / than the divisor. | ÷ 7: [6]. / ÷ 4: [3]. / ÷ 9: [8].",
-  "073f3a1cfc": "6 students are left. / They need *1 more* minibus. | 254 ÷ 8 = [31] r [6]. / [32] minibuses are needed.",
+  "073f3a1cfc": "6 students are left. / They need *1 more* van. | 254 ÷ 8 = [31] r [6]. / [32] vans are needed.",
   "55e9dd8e21": "I ring *groups of 4*. / The dots left / are the remainder. | 27 ÷ 4 = [6] r [3].",
   "ef578bbec8": "I *divide* each place. / 4 ÷ 3 = [1] r [1]. | 17 ÷ 3 = [5] r [2]. / 3,947 ÷ 3 = [1,315] r [2].",
   "d92f33c1ec": "No groups of 8 / in 7 thousands. / I *exchange*. | 55 ÷ 8 = [6] r [7]. / 7,415 ÷ 8 = [926] r [7].",
@@ -25,6 +25,6 @@
   "8c2c00cf6b": "I *exchange* in each place. / The remainder is / less than 5. | 12 ÷ 5 = [2] r [2]. / 5,862 ÷ 5 = [1,172] r [2].",
   "40ead499b3": "The *remainder* must be / less than the divisor. | [5] is too big for ÷ [3]. / [B] is wrong.",
   "fffcb07c74": "*Multiples of 5* end / in 0 or 5. / Ones of 1 or 6 leave 1. | [4,326], [6,781] / and [3,551].",
-  "71fd1da7f1": "I work *backwards*. / 7 × 43 = 301. / I add 2. | 301 + 2 = [303]. / [303] ÷ 7 = 43 r [2]."
+  "71fd1da7f1": "I work *backward*. / 7 × 43 = 301. / I add 2. | 301 + 2 = [303]. / [303] ÷ 7 = 43 r [2]."
  }
 }

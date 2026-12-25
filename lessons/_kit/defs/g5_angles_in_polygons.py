@@ -127,7 +127,7 @@ L["guide"] = guide(
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: polygon, regular polygon, interior angle.",
                       point="Every polygon splits into triangles from one vertex; each triangle holds 180°, so the triangles tell us the angle sum.",
-                      ell="Trace the straight sides: “polygon”. Show equal ticks and equal arcs: “regular”. Point inside a corner: “interior angle”.",
+                      ell="Trace the straight sides: “polygon”. Show equal tick marks and equal arcs: “regular”. Point inside a corner: “interior angle”.",
                       student="“A pentagon has 5 sides, so 3 triangles. 3 × 180° = 540°.” Rehearse: choral, partner, on your own.",
                       tier2="Cut a paper pentagon along the lines from 1 vertex: 3 triangles. Tear their corners: they fill the pentagon's angles.",
                       watch="Students who think more sides means sides × 180. Response: “Count the triangles you can draw.”")
@@ -178,7 +178,7 @@ attach(L, {
           "Frame: “Each angle is 1,440° ÷ 10 = 144°.”", "Write each step on the grid.", "Stopping at 1,440. Response: “That is all 10 angles.”", tell="“3 steps: triangles, sum, share.”",
           tools=[{"k": "column", "op": "x", "a": 180, "b": 8}]),
         N("In this problem we find a missing angle.", "A hexagon is 720°. The 5 known angles sum to 612; 720 − 612 = 108°.", ["1. Sum: 720°.", "2. Add the 5 known angles: 612.", "3. 720 − 612 = 108."],
-          "Frame: “The angles I know sum to 612°.”", "Tick each angle as you add it.", "Using 540. Response: “Count the sides: 6.”", tell="“Tick each angle you add.”",
+          "Frame: “The angles I know sum to 612°.”", "Check off each angle as you add it.", "Using 540. Response: “Count the sides: 6.”", tell="“Check off each angle you add.”",
           tools=[{"k": "barmodel", "mode": "partwhole", "whole": 720, "parts": [111, 147, 82, 140, 132, "?"], "answer": 108}]),
         N("In this problem we choose and explain.", "A is regular, so its 5 angles are equal: a = 540 ÷ 5 = 108°. B's angles are not equal, so b is unknown.",
           ["1. Which shape is regular? A.", "2. Equal angles share 540.", "3. 540 ÷ 5 = 108."], "Frame: “I can find a because A is regular.”", "Compare the tick marks.",
@@ -268,7 +268,7 @@ _cards("youdo", [
     _sup(["Draw a decagon. Draw lines from 1 vertex: 8 triangles.", "8 × 180° = 1,440°.", "Share 1,440 into 10 equal angles: 144."],
          ["Bar of 1,440 in 10 equal parts."], "“Triangles, sum, then share. 3 steps.”",
          [COL("x", 180, 8), SHARE(1440, 10, 144)]),
-    _sup(["Write each known angle on a card.", "Add them, ticking each card: 612.", "The hexagon has 720°. 720 − 612 = 108."],
+    _sup(["Write each known angle on a card.", "Add them, checking off each card: 612.", "The hexagon has 720°. 720 − 612 = 108."],
          ["Bar model: whole 720, parts 111, 147, 82, 140, 132, ?."], "“6 sides: 4 triangles, 720°. The missing angle fills the gap.”",
          [{"k": "barmodel", "mode": "partwhole", "whole": 720, "parts": [111, 147, 82, 140, 132, "?"], "answer": 108}, COL("-", 720, 612)]),
     _sup(["Cut out a regular and a not regular pentagon.", "Lay the corners of A on top of each other: all equal.", "B's corners are not equal."],

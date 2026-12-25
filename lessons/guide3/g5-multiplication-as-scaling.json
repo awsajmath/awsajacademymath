@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "Is 5/4 greater than 1?",
    "look_for": {
     "right": "5: 3 · 6: 3/8 · 7: greater",

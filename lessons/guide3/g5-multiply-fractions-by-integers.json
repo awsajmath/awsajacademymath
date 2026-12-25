@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is 4 × 1/6?",
    "look_for": {
     "right": "5: 6/7 · 6: 2 3/5 · 7: 4/6",
@@ -111,10 +111,10 @@
   },
   {
    "n": 13,
-   "say": "The dog eats 3 1/2 tins each week.",
-   "ask": "How many tins in 4 weeks?",
+   "say": "The dog eats 3 1/2 cans each week.",
+   "ask": "How many cans in 4 weeks?",
    "look_for": {
-    "right": "3 × 4 = 12; 1/2 × 4 = 2; 12 + 2 = 14 tins",
+    "right": "3 × 4 = 12; 1/2 × 4 = 2; 12 + 2 = 14 cans",
     "mistake": "Writing 12 1/2 by not multiplying the half."
    }
   },
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 3/7 × 4?",
    "look_for": {
     "right": "1: 12/7 = 1 5/7 · 2: 5 1/4",
@@ -174,10 +174,10 @@
   },
   {
    "n": 20,
-   "say": "The cat eats 4 1/2 tins each week.",
-   "ask": "How many tins in 6 weeks?",
+   "say": "The cat eats 4 1/2 cans each week.",
+   "ask": "How many cans in 6 weeks?",
    "look_for": {
-    "right": "4 × 6 = 24; 1/2 × 6 = 3; 24 + 3 = 27 tins",
+    "right": "4 × 6 = 24; 1/2 × 6 = 3; 24 + 3 = 27 cans",
     "mistake": "Writing 24 1/2 by not multiplying the half."
    }
   },

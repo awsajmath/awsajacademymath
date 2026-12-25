@@ -8,7 +8,7 @@ so solve() reads the answer again from the drawing:
   <g data-cube="1">             one cube of a tower
   <g data-container="bucket">   a container (how much it holds)
   <g data-level="1">            a glass: 1 full, 0 empty
-  <g data-stone="1">            one stone in a jug
+  <g data-stone="1">            one stone in a pitcher
   <g data-pan="L" data-thing="brick" data-low="1">   one pan of a balance (data-low: that pan is down)
   <g data-when="night">         a day or night picture
   <g data-seq="egg" data-step="0">  one picture of a sequence (0 first)
@@ -72,7 +72,7 @@ def glass(level):
 
 
 def jug(n, cap=7):
-    """a jug with n stones in it (it holds about cap)."""
+    """a pitcher with n stones in it (it holds about cap)."""
     W, H = 200, 220
     b = (f'<path d="M40,30 L160,30 L150,206 Q150,212 144,212 L56,212 Q50,212 50,206 Z" fill="#eef7fd" {K}/>'
          f'<path d="M160,48 Q196,54 190,100 Q186,128 156,130" fill="none" stroke="{INK}" stroke-width="5"/>')

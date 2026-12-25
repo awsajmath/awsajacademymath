@@ -1,6 +1,6 @@
 """Grade 3 · Divide a 3-digit number by a 1-digit number (G3 W32).
 Sources: WRM Year 4 Spring Block 1 (Multiplication and division B) Step 13 teaching slides, worksheet, TA pre-teach,
-answers and its Guide D teaching guide (Curriculum Hub). Divide by partitioning into hundreds, tens and ones that the
+answers and its Guide D teaching guide (Curriculum Hub). Divide by breaking apart into hundreds, tens and ones that the
 divisor divides (844 = 800 + 40 + 4; 576 = 400 + 160 + 16), divide each part and add; a remainder when the ones do not
 divide (638 ÷ 3 = 212 r 2). Not the formal short division method yet. Pictures: big part-whole models.
 Simplified for Grade 3 (SPED / ELL). Test formats practised: 4-option multiple choice, True / False, a 2-step word
@@ -24,26 +24,26 @@ L = dict(
     tools=["partwhole", "pvchart", "multchart", "barmodel", "column"],
     grade="Grade 3",
     title="Divide a 3-digit number by a 1-digit number",
-    ican="I can divide a 3-digit number by partitioning it into parts I can divide.",
+    ican="I can divide a 3-digit number by breaking apart it into parts I can divide.",
     ccss="4.NBT.B.6",
     wrm="WRM Year 4 · Spring Block 1 · Step 13",
     prereq=[
         calc("80 ÷ 4 =", "20", "Divide tens", "check"),
         calc("600 ÷ 3 =", "200", "Divide hundreds", "check"),
-        dict(q=wq("Partition 844.", None, "844 = {B} + {B} + {B}"), a="800 + 40 + 4", slide="844 = ___ + ___ + ___"),
+        dict(q=wq("Break apart 844.", None, "844 = {B} + {B} + {B}"), a="800 + 40 + 4", slide="844 = ___ + ___ + ___"),
     ],
     intro=dict(
         vocab=[("divide", "share into equal groups: ÷"), ("partition", "split a number into parts: 844 = 800 + 40 + 4"),
                ("remainder", "the amount left over: 638 ÷ 3 = 212 r 2")],
         svg=pwb(844, [800, 40, 4]),
-        rule="Partition into parts you can divide. Divide each part. Add the answers.",
+        rule="Break apart into parts you can divide. Divide each part. Add the answers.",
         stem="___ ÷ ___ = ___ + ___ + ___ = ___.",
     ),
     ido=[
         dict(prompt="Find 844 ÷ 4. Divide each part.", svg=pwb(844, [800, 40, 4], r=40),
              work=P3("800 ÷ 4 = {B}", "40 ÷ 4 = {B}", "4 ÷ 4 = {B}") + fr("844 ÷ 4 = {B}"), a="200; 10; 1; 211",
              notes="8 hundreds ÷ 4 = 2 hundreds. 4 tens ÷ 4 = 1 ten. 4 ones ÷ 4 = 1 one. Add: 200 + 10 + 1 = 211."),
-        dict(prompt="Find 576 ÷ 4. Partition into parts 4 divides.", svg=pwb(576, [400, 160, 16], r=40),
+        dict(prompt="Find 576 ÷ 4. Break apart into parts 4 divides.", svg=pwb(576, [400, 160, 16], r=40),
              work=P3("400 ÷ 4 = {B}", "160 ÷ 4 = {B}", "16 ÷ 4 = {B}") + fr("576 ÷ 4 = {B}"), a="100; 40; 4; 144",
              notes="500 ÷ 4 does not work well, so use 400 + 160 + 16: 4 divides each part. 100 + 40 + 4 = 144."),
     ],
@@ -68,16 +68,16 @@ L = dict(
              work=TF + fr("5 × 63 = {B}" + SP + "{B} + 2 = {B}"), a="True. 5 × 63 = 315; 315 + 2 = 317."),
     ],
     exit=[
-        dict(wide=True, prompt="Find 636 ÷ 6. Partition.", work=P3("600 ÷ 6 = {B}", "36 ÷ 6 = {B}", "636 ÷ 6 = {B}"), a="100; 6; 106"),
+        dict(wide=True, prompt="Find 636 ÷ 6. Break apart.", work=P3("600 ÷ 6 = {B}", "36 ÷ 6 = {B}", "636 ÷ 6 = {B}"), a="100; 6; 106"),
         dict(wide=True, prompt="A string is 848 cm long. It is cut into 4 equal pieces. How long is 1 piece?", work=fr("{B} cm"), a="212 cm"),
     ],
 )
-L["student_intro"] = "In this lesson we will divide a 3-digit number. We partition it, divide each part, then add."
+L["student_intro"] = "In this lesson we will divide a 3-digit number. We break it apart, divide each part, then add."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, a place value chart for box 2, paper shapes for box 3 and a clock for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 1 · Step 13 · Divide a 3-digit number by a 1-digit number"
 L["guide"] = guide(
-    one="Divide a 3-digit number by partitioning it into hundreds, tens and ones that the divisor divides, dividing each part and adding: “___ ÷ ___ = ___ + ___ + ___ = ___.”",
+    one="Divide a 3-digit number by breaking apart it into hundreds, tens and ones that the divisor divides, dividing each part and adding: “___ ÷ ___ = ___ + ___ + ___ = ___.”",
     dnm="every part must be a multiple of the divisor (576 ÷ 4: use 400 + 160 + 16, not 500 + 70 + 6). A 0 digit stays a 0: 636 ÷ 6 = 106.",
     model="A big part-whole model: the whole on top, the parts the divisor divides below, the answer for each part under it.",
     avoid="The formal short division method; “add a zero”; dropping the 0 in 106.",
@@ -86,21 +86,21 @@ L["guide"] = guide(
     gate="if 80 ÷ 4 = 20 is not secure (8 tens ÷ 4 = 2 tens), stay with 2-digit division first (instructional assistant pre-teach: 84 ÷ 3 = 28).",
     vocab=[("divide", "share into equal groups"), ("partition", "split a number into parts"), ("remainder", "the amount left over")],
     words=["“Can 4 divide this part?”", "“8 hundreds ÷ 4 = 2 hundreds.”", "“Add the answers.”"],
-    routine="Partition, check every part divides, divide each part, add, check with ×.",
+    routine="Break apart, check every part divides, divide each part, add, check with ×.",
     route=["844 ÷ 4: 800 + 40 + 4, 211.", "576 ÷ 4: 400 + 160 + 16, 144.", "639 ÷ 3 together.", "456 ÷ 3: 300 + 150 + 6.",
            "638 ÷ 3 = 212 r 2: the 8 ones leave 2."],
-    ido_watch=["<b>Writes 2 for 800 ÷ 4:</b> “2 what? 2 hundreds.”", "<b>Partitions 576 as 500 + 70 + 6:</b> “Can 4 divide 500 into whole hundreds? Choose 400.”"],
+    ido_watch=["<b>Writes 2 for 800 ÷ 4:</b> “2 what? 2 hundreds.”", "<b>Breaks apart 576 as 500 + 70 + 6:</b> “Can 4 divide 500 into whole hundreds? Choose 400.”"],
     talk="Partner A chooses the parts; partner B checks each part divides. Then both divide and add.",
     wedo_watch=["<b>Says 150 ÷ 3 = 5:</b> “15 tens ÷ 3 = 5 tens = 50.”", "<b>Forgets the remainder:</b> “What is left over from 8?”"],
     stuck="Use place value counters on a chart: share the hundreds, then the tens, then the ones; exchange a leftover hundred for 10 tens.",
     indep="Check every student's first ★ problem within 2 minutes. Counters, charts and a multiplication chart on the tables.",
-    skip="Protect: easy partitions (★). Leave flexible partitions and the word problem until the method is secure.",
+    skip="Protect: easy ways to break apart (★). Leave different ways to break apart and the word problem until the method is secure.",
     exits=["100, 6, 106. Shows: keeps the 0 in the tens.", "212 cm. Shows: division in a measure story."],
     show="Show the claim: “To divide 639 by 3 you must use short division.” “True or false? Show a quicker way.” (False: 600 + 30 + 9, 213.)",
-    stems="“I partition ___ into ___, ___ and ___.” “___ ÷ ___ = ___.” “I add the answers: ___.”",
+    stems="“I break apart ___ into ___, ___ and ___.” “___ ÷ ___ = ___.” “I add the answers: ___.”",
     support="Place value counters, an H T O chart, part-whole mats, a multiplication chart.",
 )
-L["learn_guide"] = gd(intro="In this part we learn 3 words: divide, partition, remainder.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: divide, break apart, remainder.",
                       point="Dividing 844 shares the hundreds, the tens and the ones. Each part is shared on its own, so we add the 3 answers.",
                       ell="Point to each part of the part-whole model. Students echo “800 and 40 and 4”.",
                       student="“844 ÷ 4 = 200 + 10 + 1 = 211.” Rehearse: choral, partner, on your own.",
@@ -113,7 +113,7 @@ _NOTES = {
           "Tens rods in 4 groups.", "Writing 2. Response: “2 tens.”", stuck="Gate: if this is not secure, run the instructional assistant pre-teach.", tools=[PV_T(20, PVH)]),
         N("In this problem we divide hundreds.", "6 hundreds ÷ 3 = 2 hundreds = 200.", ["6 ÷ 3 = 2.", "2 hundreds = 200."], "Frame: “6 hundreds ÷ 3 = ___ hundreds.”",
           "Hundreds counters.", "Writing 2. Response: “2 hundreds.”", tools=[PV_T(200, PVH)]),
-        N("In this problem we partition 844.", "844 = 8 hundreds, 4 tens, 4 ones = 800 + 40 + 4.", ["Hundreds: 800.", "Tens: 40.", "Ones: 4."],
+        N("In this problem we break apart 844.", "844 = 8 hundreds, 4 tens, 4 ones = 800 + 40 + 4.", ["Hundreds: 800.", "Tens: 40.", "Ones: 4."],
           "Frame: “844 = ___ + ___ + ___.”", "Place value chart.", "Writing 8 + 4 + 4. Response: “8 hundreds is 800.”", tools=[PW_T(844, [800, 40, 4])]),
     ],
     "ido": [
@@ -126,7 +126,7 @@ _NOTES = {
           tools=[PW_T(576, [400, 160, 16]), MC_T(4)]),
     ],
     "wedo": [
-        N("In this problem we divide 639 by 3.", "600 + 30 + 9; 200 + 10 + 3 = 213.", ["Partition.", "Divide each part.", "Add."],
+        N("In this problem we divide 639 by 3.", "600 + 30 + 9; 200 + 10 + 3 = 213.", ["Break apart.", "Divide each part.", "Add."],
           "Partners say the stem in turn.", "Counters on a chart.", "Writing 23. Response: “600 ÷ 3 = 200.”", tools=[PW_T(639, [600, 30, 9])]),
         N("In this problem we use 300 + 150 + 6.", "15 tens ÷ 3 = 5 tens = 50, so 100 + 50 + 2 = 152.", ["300 ÷ 3 = 100.", "150 ÷ 3 = 50.", "6 ÷ 3 = 2.", "Add."],
           "Frame: “15 tens ÷ 3 = ___ tens.”", "Multiplication chart, column 3.", "Writing 5 for 150 ÷ 3. Response: “5 tens.”", tools=[PW_T(456, [300, 150, 6])]),
@@ -135,14 +135,14 @@ _NOTES = {
           tools=[{"k": "equalgroups", "groups": 3, "each": 2, "total": 8, "remainder": 2}]),
     ],
     "youdo": [
-        N("In this problem we divide 486 by 2.", "400 + 80 + 6; 200 + 40 + 3 = 243.", ["Partition.", "Divide each part.", "Add."], "Frame: “486 ÷ 2 = ___.”",
+        N("In this problem we divide 486 by 2.", "400 + 80 + 6; 200 + 40 + 3 = 243.", ["Break apart.", "Divide each part.", "Add."], "Frame: “486 ÷ 2 = ___.”",
           "Counters.", "Writing 24 + 3. Response: “400 ÷ 2 = 200.”", tell="“Fill the part-whole first.”", tools=[PW_T(486, [400, 80, 6])]),
-        N("In this problem we divide on grid paper.", "963 ÷ 3 = 300 + 20 + 1 = 321. 884 ÷ 4 = 200 + 20 + 1 = 221.", ["Partition.", "Divide each part.", "Add."],
+        N("In this problem we divide on grid paper.", "963 ÷ 3 = 300 + 20 + 1 = 321. 884 ÷ 4 = 200 + 20 + 1 = 221.", ["Break apart.", "Divide each part.", "Add."],
           "Frame: “___ ÷ ___ = ___.”", "Draw a part-whole.", "Writing 32. Response: “Divide every part.”", tell="“Write the parts first.”",
           tools=[PW_T(963, [900, 60, 3]), PW_T(884, [800, 80, 4])]),
         N("In this problem the answer has a 0.", "500 ÷ 5 = 100; 25 ÷ 5 = 5; 105. There are 0 tens.", ["500 ÷ 5 = 100.", "25 ÷ 5 = 5.", "100 + 5 = 105."],
           "Frame: “There are 0 tens.”", "Place value chart.", "Writing 15. Response: “100 + 5.”", tell="“Keep the 0.”", tools=[PV_T(105, PVH)]),
-        N("In this problem we choose the answer.", "700 ÷ 7 = 100; 28 ÷ 7 = 4; 104.", ["Partition 700 + 28.", "Divide each part.", "Circle b)."],
+        N("In this problem we choose the answer.", "700 ÷ 7 = 100; 28 ÷ 7 = 4; 104.", ["Break apart 700 + 28.", "Divide each part.", "Circle b)."],
           "Frame: “728 ÷ 7 = ___.”", "Counters.", "Circling 14 (drops the hundreds). Response: “700 ÷ 7 = 100.”", tell="“Work it out first.”",
           tools=[PW_T(728, [700, 28]), MC_T(7)]),
         N("In this problem we check 3 facts.", "862 ÷ 2 = 431 (True); 369 ÷ 3 = 123 (True); 408 ÷ 4 = 102, not 12 (False).", ["Divide each one.", "Circle."],
@@ -158,7 +158,7 @@ _NOTES = {
           tell="“× is the inverse of ÷.”", reveals="Checks a remainder with ×. Skip if overloaded.", tools=[MC_T(5)]),
     ],
     "exit": [
-        N("In this problem we divide 636 by 6.", "100 + 6 = 106.", ["Partition, divide, add."], "Read the question aloud.", "Read aloud; no prompting.",
+        N("In this problem we divide 636 by 6.", "100 + 6 = 106.", ["Break apart, divide, add."], "Read the question aloud.", "Read aloud; no prompting.",
           "Writing 16. Note it.", reveals="Keeps the 0 in the tens."),
         N("In this problem a string is cut.", "848 ÷ 4 = 200 + 10 + 2 = 212 cm.", ["Divide each part."], "Read the question aloud.", "Read aloud.",
           "Writing 2,012 or 22. Note it.", reveals="Division in a measure story."),
@@ -175,7 +175,7 @@ _NOTES["wedo"][2]["tools"] = [PW_T(638, [600, 30, 8]), {"k": "equalgroups", "gro
 
 
 def SD(n, d, parts, ans, extra=None):
-    """support card: divide n by d by partitioning into parts, with this problem's numbers."""
+    """support card: divide n by d by breaking apart into parts, with this problem's numbers."""
     names = " + ".join(str(p) for p in parts)
     return S([f"Make {n} with place value counters on an H T O chart.", f"Share each place into {d} equal groups: hundreds first, then tens, then ones.",
               f"Count 1 group: {ans}."] + ([extra] if extra else []),
@@ -218,7 +218,7 @@ _SUP = {
         SD(375, 3, [300, 60, 15], 125),
         S(["Take 365 counters (or place value counters).", "Share them into 5 cups: 73 each.", "Take 20 away from 1 cup: 53."],
           ["Draw a bar of 365 with 5 equal parts of 73.", "Draw 1 part and cross out 20."], "“Share first. Then each class gives 20 away: subtract.”",
-          "Partition 365 = 350 + 15: 70 + 3.", [BAR_T(365, 5, 73), PW_T(365, [350, 15])]),
+          "Break apart 365 = 350 + 15: 70 + 3.", [BAR_T(365, 5, 73), PW_T(365, [350, 15])]),
         S(["Make 5 groups of 63 with place value counters.", "Count: 315.", "Add 2 more: 317."], ["Draw a bar of 5 parts of 63 and a small part of 2.", "The whole is 317."],
           "“Multiply to check: 5 × 63 + 2 = 317, so Jassim is right.”", "5 × 60 = 300 and 5 × 3 = 15.", [{"k": "column", "op": "x", "a": 63, "b": 5}]),
     ],

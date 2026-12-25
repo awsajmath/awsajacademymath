@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we find 1 less.", "ask": "What will we learn today?", "look_for": {"right": "I can find 1 less than a number to 10.", "mistake": "Says we find 1 more."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many apples?", "look_for": {"right": "1: 5 · 2: the square (in the middle) · 3: 5 · 4: three", "mistake": "Counts an apple twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What is 1 more than 4?", "look_for": {"right": "1: 5 · 2: the square (in the middle) · 3: 5 · 4: three", "mistake": "Writes 3: goes back 1, not on 1."}},
-  {"n": 4, "say": "Today we find 1 less than a number to 10.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to count backwards from 10 to 0.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 4, "say": "Today we find 1 less than a number to 10.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to count backward from 10 to 0.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "What number is missing?", "look_for": {"right": "5: 3 · 6: 4 · 7: 4", "mistake": "Writes 5: counts up from 4, not back."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "What comes before 5?", "look_for": {"right": "5: 3 · 6: 4 · 7: 4", "mistake": "Writes 6: says the number after 5."}},
   {"n": 7, "say": "Let's learn 3 words: less, before and count back.", "ask": "What does “less” mean?", "look_for": {"right": "Less means a smaller amount: 1 less cube.", "mistake": "Thinks less means more and adds 1."}},
