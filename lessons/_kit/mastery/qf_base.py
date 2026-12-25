@@ -271,7 +271,7 @@ class Scale(Dev):
     # ---- how to read it
     def chart(s, v):
         lo, hi = s.lohi(v); A = s.say(v); e = s.eye
-        if s.on(v): c = [('Look at the numbers', (f'Start at 0. Each mark is {{b:{s.say(s.step)}}}.' if s.lab != s.step else f'They start at 0 and go up by {{b:{s.say(s.step) if s.two else co(s.step)}}}.'), svg(150, s.inner(None, col=True, lit=[0, s.lab]))), (f'Find the {s.eye2}', f'The {{o:{e}}} is at {{o:{s.nm(v)}}}.', svg(150, s.inner(v, col=True, lit=[v]))), ('Write the unit', f'It is {{y:{A}}}. {{g:✓}}', svg(150, big(A, 34, 52)))]
+        if s.on(v): c = [('Look at the numbers', (f'Go up by {{y:{co(s.lab)}}}. Each mark is {{b:{s.say(s.step)}}}.' if s.lab != s.step else f'They start at 0 and go up by {{b:{s.say(s.step) if s.two else co(s.step)}}}.'), svg(150, s.inner(None, col=True, lit=[0, s.lab]))), (f'Find the {s.eye2}', f'The {{o:{e}}} is at {{o:{s.nm(v)}}}.', svg(150, s.inner(v, col=True, lit=[v]))), ('Write the unit', f'It is {{y:{A}}}. {{g:✓}}', svg(150, big(A, 34, 52)))]
         elif s.half(v): c = [('Find the 2 numbers', f'It is between {{b:{co(lo)}}} and {{b:{co(hi)}}}.', svg(150, s.inner(v, col=True, lit=[lo, hi]))), ('Look at the middle', f'The {{o:{e}}} is {{o:halfway}}.', svg(150, half_(co(lo), co(hi), co(v) if isinstance(v, int) else v))), ('Write the unit', f'It is {{y:{A}}}. {{g:✓}}', svg(150, big(A, 32, 52)))]
         else:
             k = round((v - lo) / s.sp); T_ = f'{co(s.step)} {s.un if not s.two else s.two[1]}'

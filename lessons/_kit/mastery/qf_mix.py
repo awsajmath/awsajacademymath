@@ -186,7 +186,7 @@ def sortT(r):
         L = (s + 2, s - 2) if w == 'longer' else (s - 2, s + 2)
         return mk(f'Draw A {w} than the string. Draw B {o} than the string.', ['Start at the [[same]] place', f'A [[{"goes past" if w == "longer" else "stops before"}]] the end of the string', f'A is {w}. B is [[{o}]]'], f'A is {w} than the string. B is {o}.', [nline(0, 11, 11, [[s, 'string', None, 'y'], [L[0], 'A', w, 'o'], [L[1], 'B', o, 'g']], [], [('The string ends here: [y:string].', 1, 0), (f'A is [o:{w}].', 2, 0), (f'B is [a:{o}]. This is 1 way.', 3, 0, 'Longer goes past the string. Shorter stops before it.', f'A is {w}. B is *{o}*.')], o, 'B is:')], (f'A is {w}. / A {"goes past the string" if w == "longer" else "stops before the string ends"}.', f'B is [{o}].'), cv, bars((0, 0), string=s), bars(L, col=True, string=s), o, done)
     s, L = pick(); G = [nm[i] for i in range(3) if L[i] > s]; A = ' and '.join(G)
-    ch = chart('Longer than the string?', 'Which are longer than the string?', [('Goes past', f'{{b:{A}}}: past the end of the {{r:string}}.', bars(L, col=True, nm=nm, string=s)), ('Stops before', f'{{o:{" and ".join(nm[i] for i in range(3) if L[i] < s)}}}: before the end of the {{r:string}}.', bars(L, col=True, nm=nm, string=s)), ('Write the letters', f'Longer than the string: {{y:{A}}}. {{g:✓}}', svg(140, big(A, 36, 44)))], 'Goes past means longer. Stops before means shorter.', f'“{A}: longer than the string.”')
+    ch = chart('Longer than the string?', 'Which are longer than the string?', [('Goes past', f'{{b:{A}}}: past the end of the {{r:string}}.', bars(L, col=True, nm=nm, string=s)), ('Stops before', f'{{o:{" and ".join(nm[i] for i in range(3) if L[i] < s)}}}: before the end of the {{r:string}}.', bars(L, col=True, nm=nm, string=s)), ('Write the letters', f'Longer than the string: {{y:{A}}}. {{g:✓}}', svg(140, big(A, 36, 44)))], 'Goes past means longer. Stops before means shorter.', f'“{A} {"are" if " and " in A else "is"} longer than the string.”')
     return typ('Longer than the string?', ch, [one('longer', 1), one('shorter'), one('shorter'), one('longer'), dr('longer'), dr('shorter')], [one('longer'), dr('shorter')])
 
 # ------------------------------------------------------------------ heavier and lighter: the scale tips
@@ -217,8 +217,8 @@ def tipT(r, who=None, mode='which'):
         a, b = pick(); A = 'heavier' if hv(a, b) == a else 'lighter'; d = 'down' if A == 'heavier' else 'up'
         return mk(f'Is the {NM(a)} heavier or lighter than the {NM(b)}?', [f'Find the thing: [[{NM(a)}]]', f'Up or down? [[{d}]]', f'Write the word: [[{A}]]'], A, [tl(a, b, A, f'The {NM(a)} is:', A)], (f'I look at the {NM(a)}. / It goes {d}.', f'It is [{A}].'), cv(a, b), tipP(a, b), tipP(a, b, True), A, done, True)
     def put(w, done=0):
-        a, b = pick(); H = hv(a, b); L_ = b if H == a else a; x = H if w == 'heavier' else L_; y = L_ if x == H else H; t = r.choice((-1, 1)); lo = f'The {NM(H)} goes on the [[low]] side'; k = tipB(t, True, H if t < 0 else L_, L_ if t < 0 else H)
-        return mk(f'The {NM(x)} is {w} than the {NM(y)}. Draw or write each one on its side.', [f'The heavier one is the [[{NM(H)}]]', lo, f'The [[{NM(L_)}]] goes on the high side'], f'The {NM(H)} is on the low side. The {NM(L_)} is on the high side.', [tl(a, b, NM(H), 'Low side:', 'heavier')], (f'The {NM(H)} is heavier. / The heavier side goes down.', f'The [{NM(H)}] is on the low side.'), cv(a, b), tipB(t), k, NM(H), done, True)
+        a, b = pick(); H = hv(a, b); L_ = b if H == a else a; x = H if w == 'heavier' else L_; y = L_ if x == H else H; t = r.choice((-1, 1)); lo = f'Low side: the [[{NM(H)}]]'; k = tipB(t, True, H if t < 0 else L_, L_ if t < 0 else H)
+        return mk(f'The {NM(x)} is {w} than the {NM(y)}. Draw or write each one on its side.', [f'Heavier: the [[{NM(H)}]]', lo, f'High side: the [[{NM(L_)}]]'], f'The {NM(H)} is on the low side. The {NM(L_)} is on the high side.', [tl(a, b, NM(H), 'Low side:', 'heavier')], (f'The {NM(H)} is heavier. / The heavier side goes down.', f'The [{NM(H)}] is on the low side.'), cv(a, b), tipB(t), k, NM(H), done, True)
     def right(done=0, ok=True):
         a, b = pick(); H = hv(a, b); L_ = b if H == a else a; W = who.pop(); w = r.choice(('heavier', 'lighter')); x = (H if w == 'heavier' else L_); x = x if ok else (L_ if x == H else H); real = 'heavier' if x == H else 'lighter'; dn = 'down' if x == H else 'up'; Y = f'The {NM(x)} goes {dn}, so it is {real}.'
         return mk(f'{W} says the {NM(x)} is {w}. Is {W} right?', [f'Up or down? [[{dn}]]', f'What does it mean? [[{real}]]', f'Is {W} right? [[{"Yes" if ok else "No"}]]'], f'{"Yes" if ok else "No"}. {Y}', [tl(a, b, real, f'The {NM(x)} is:', real)], (f'I look at the {NM(x)}. / It goes {dn}.', f'It is [{real}].'), cv(a, b), tipP(a, b), tipP(a, b, True), real, done, True)
@@ -232,8 +232,8 @@ def tipT(r, who=None, mode='which'):
 
 # ------------------------------------------------------------------ estimate capacity (grade 4)
 class Guess(Dev):
-    """v = (what the container holds in mL, how full in quarters)"""
-    big = True; ref = 'The water'; K = {200: 'glass', 400: 'cup', 800: 'jug', 1000: 'bottle', 1200: 'jug', 2000: 'jug', 4000: 'pot', 8000: 'bucket', 12000: 'bucket'}; Q = {1: 'one quarter', 2: 'half', 3: 'three quarters'}
+    """v = (what the container holds in mL, how full in fourths)"""
+    big = True; ref = 'The water'; K = {200: 'glass', 400: 'cup', 800: 'jug', 1000: 'bottle', 1200: 'jug', 2000: 'jug', 4000: 'pot', 8000: 'bucket', 12000: 'bucket'}; Q = {1: 'one fourth', 2: 'half', 3: 'three fourths'}
     def hold(s, v): c = v[0]; return f'{c // 1000} L' if c % 1000 == 0 else f'{co(c)} mL'
     def val(s, v): return v[0] * v[1] // 4
     def say(s, v): x = s.val(v); return f'{x // 1000} L' if v[0] > 2000 and x % 1000 == 0 else f'{co(x)} mL'
@@ -256,7 +256,7 @@ class Guess(Dev):
     def mth(s, v): return f'{s.hold(v)} ÷ 2 = [[{s.hf(v)}]]' if v[1] == 2 else f'{s.hold(v)} ÷ 4 = [[{s.qt(v)}]]' if v[1] == 1 else f'3 × {s.qt(v)} = [[{s.say(v)}]]'
     def how(s, v): return [f'Cut it into parts: [[{s.Q[v[1]]}]] full', f'Use what it holds: {s.mth(v)}', f'Write “about”: [[about {s.say(v)}]]']
     def howd(s, v): return [s.mth(v), f'{s.say(v)} is [[{s.Q[v[1]]}]] of {s.hold(v)}', f'Draw the water line for [[{s.say(v)}]]']
-    def first(s, v): return f'The {us(s.k(v))} is about {s.Q[v[1]]} full. / ' + (f'Half of {s.hold(v)} is {s.hf(v)}.' if v[1] == 2 else f'One quarter is {s.qt(v)}.')
+    def first(s, v): return f'The {us(s.k(v))} is about {s.Q[v[1]]} full. / ' + (f'Half of {s.hold(v)} is {s.hf(v)}.' if v[1] == 2 else f'One fourth is {s.qt(v)}.')
     def firstd(s, v): return f'I think: {s.say(v)} is {s.Q[v[1]]} of {s.hold(v)}. / I cut the {us(s.k(v))} into 4 equal parts.'
     def said(s, v): return (s.first(v), f'It is about [{s.say(v)}].')
     def tools(s, v):
@@ -265,7 +265,7 @@ class Guess(Dev):
     def toold(s, v): return s.tools(v)
     def cv(s, v): return (['Fill a real container to the top. Read how much it holds.', f'Pour out water until it is {s.Q[v[1]]} full.', 'Say about how much is left.'], ['Cut the container into 4 equal parts.', f'Find the water: {s.Q[v[1]]}.', f'Write {s.say(v)}.'])
     def chart(s, v):
-        A = s.say(v); return chart('Use what it holds', s.ask(v).split('. ')[0] + '. About how much water?', [('Cut it into parts', f'The water is about {{o:{s.Q[v[1]]}}} full.', s.pic(v, True, True)), ('Use what it holds', f'Full is {{b:{s.hold(v)}}}. ' + (f'Half is {{b:{s.hf(v)}}}.' if v[1] == 2 else f'One quarter is {{b:{s.qt(v)}}}.' + (f' 3 × {s.qt(v)} = {s.say(v)}.' if v[1] == 3 else '')), svg(132, tx(110, 50, s.hold(v) + (' ÷ 2' if v[1] == 2 else ' ÷ 4'), 26) + big('= ' + (s.hf(v) if v[1] == 2 else s.qt(v)), 26, 70))), ('Write “about”', f'It is about {{y:{A}}}. {{g:✓}}', svg(132, big(A, 32, 48)))], 'An estimate is not a wild guess. Use what the container holds.', f'“It is about {s.Q[v[1]]} full. It is about {A}.”')
+        A = s.say(v); return chart('Use what it holds', s.ask(v).split('. ')[0] + '. About how much water?', [('Cut it into parts', f'The water is about {{o:{s.Q[v[1]]}}} full.', s.pic(v, True, True)), ('Use what it holds', f'Full is {{b:{s.hold(v)}}}. ' + (f'Half is {{b:{s.hf(v)}}}.' if v[1] == 2 else f'One fourth is {{b:{s.qt(v)}}}.' + (f' 3 × {s.qt(v)} = {s.say(v)}.' if v[1] == 3 else '')), svg(132, tx(110, 50, s.hold(v) + (' ÷ 2' if v[1] == 2 else ' ÷ 4'), 26) + big('= ' + (s.hf(v) if v[1] == 2 else s.qt(v)), 26, 70))), ('Write “about”', f'It is about {{y:{A}}}. {{g:✓}}', svg(132, big(A, 32, 48)))], 'An estimate is not a wild guess. Use what the container holds.', f'“It is about {s.Q[v[1]]} full. It is about {A}.”')
 def glassP(big_, small, bk, sk, n=0, col=False):
     o = vessel(bk, 50, 108, 1 if bk != 'pot' else .85, .95 if n or not col else 0, col) + tx(50, 130, big_, 16) + vessel(sk, 128, 108, .72 if sk == 'glass' else 1, .9, col) + tx(134, 130, small, 15)
     if n: o = vessel(bk, 32, 108, .62 if bk == 'pot' else .8, .95, col) + tx(34, 130, big_, 15) + ''.join(cup(74 + (i % 5) * 28, 20 + (i // 5) * 34, 20, 26, True, col) + (tx(84 + (i % 5) * 28, 39 + (i // 5) * 34, str(i + 1), 12) if col else '') for i in range(n)) + tx(142, 130, f'{small} each', 15)

@@ -203,10 +203,10 @@ dg = lambda t: f'{h12(t)}:{t % 60:02d}'
 ap = lambda t: 'a.m.' if t % 1440 < 720 else 'p.m.'
 f12 = lambda t: f'{dg(t)} {ap(t)}'
 f24 = lambda t: f'{t // 60:02d}:{t % 60:02d}'
-def digi(t, cx=110, y=26, w=150, col=False, on=False, tail=None):
+def digi(t, cx=110, y=26, w=150, col=False, on=False, tail=None, hi=''):
     """a digital clock; t = its words, None = empty with only the 2 dots"""
     h = w * .46; z = w * .285; o = rect_(cx - w / 2, y, w, h, '#222', '#222', 2, 8) + rect_(cx - w / 2 + 6, y + 6, w - 12, h - 12, (YE if on else '#EAF7EA') if col else '#fff', '#222', 1, 4)
-    a, b = t.split(':') if t else ('', ''); m = y + h / 2 + z * .35; o += tx(cx, round(m - z * .05, 1), ':', round(z, 1)) + (tx(round(cx - z * .22, 1), round(m, 1), a, round(z, 1), '#111', 'end') + tx(round(cx + z * .22, 1), round(m, 1), b, round(z, 1), '#111', 'start') if t else '')
+    a, b = t.split(':') if t else ('', ''); m = y + h / 2 + z * .35; o += tx(cx, round(m - z * .05, 1), ':', round(z, 1)) + (tx(round(cx - z * .22, 1), round(m, 1), a, round(z, 1), BL if hi == 'h' else '#111', 'end') + tx(round(cx + z * .22, 1), round(m, 1), b, round(z, 1), OR if hi == 'm' else '#111', 'start') if t else '')
     return o
 both = lambda t, dt, tail='', col=False, on=False, H=150, circ=None: svg(H, clock(t, 62, 74, 58, col=col) + digi(dt, 172, 40, 88, col, on) + (tail_(circ, col) if tail == '?' else tx(172, 108, tail, 18) if tail else ''))
 def tail_(c=None, col=False): return tx(149, 110, 'a.m.', 17) + tx(195, 110, 'p.m.', 17) + (f'<ellipse cx="{149 if c == "a.m." else 195}" cy="104" rx="22" ry="14" fill="none" stroke="{RE}" stroke-width="3"/>' if c else '')
@@ -218,7 +218,7 @@ def cl_nl(t, A, h='Time:'): h_, m = h12(t), t % 60; return nline(0, 60, 5, [[0, 
 CVc = (['Set the time on a real clock.', 'Say the hour first.', 'Then say the minutes.'], ['Look at the number before the 2 dots: the hour.', 'Look at the number after the 2 dots: the minutes.', 'Say the time.'])
 def digT(r, back=False):
     """digital to words, and digital to hands; back: hands to digital, words to digital"""
-    V = [h * 60 + m for h in range(1, 13) for m in (0, 5, 10, 15, 20, 25, 30, 35, 40, 50)]; T_ = supply(r, V); D_ = lambda t, c=False, on=False: svg(120, digi(dg(t), col=c, on=on))
+    V = [h * 60 + m for h in range(1, 13) for m in (0, 5, 10, 15, 20, 25, 30, 35, 40, 50)]; T_ = supply(r, V); D_ = lambda t, c=False, on=False, hi='': svg(120, digi(dg(t), col=c, on=on, hi=hi))
     def nx(ok=lambda t: True): return T_(ok)
     def words(done=0):
         t = nx(lambda t: 0 < t % 60 <= 40); A = past(t); return mk('Write the time in words.', [f'Before the 2 dots: hour [[{h12(t)}]]', f'After the 2 dots: [[{t % 60}]] minutes', 'Write the words' + (' (30 is half)' if t % 60 == 30 else ' (15 is a quarter)' if t % 60 == 15 else '') + f': [[{A}]]'], A, [cl_nl(t, A)], (f'The hour is {h12(t)}. / The minutes are {t % 60}.', f'It is [{A}].'), CVc, D_(t), D_(t, True, True), A, done)
@@ -229,7 +229,7 @@ def digT(r, back=False):
     def fill(done=0):
         t = nx(lambda t: t % 60 not in (45, 50)); A = dg(t); return mk(f'Write this time on the digital clock: {past(t)}.', [f'Before the 2 dots: hour [[{h12(t)}]]', f'After the 2 dots: minutes [[{t % 60:02d}]]', f'Write both: [[{A}]]'], A, [cl_nl(t, A), ck(t)], (f'The hour is {h12(t)}. / The minutes are {t % 60:02d}.', f'I write [{A}].'), CVc, svg(120, digi(None)), D_(t, True, True), A, done)
     if not back:
-        t = nx(lambda t: 0 < t % 60 <= 40 and t % 60 % 15); ch = chart('Read a digital clock', 'What time does the digital clock show?', [('Before the 2 dots', f'This is the {{b:hour}}: {{b:{h12(t)}}}.', D_(t, True)), ('After the 2 dots', f'These are the {{o:minutes}}: {{o:{t % 60:02d}}}.', D_(t, True)), ('Write the words', f'It is {{y:{past(t)}}}. {{g:✓}}', svg(120, big(past(t), 26, 38)))], '3:05 is 5 minutes past 3. It is not 50 minutes.', f'“It is {past(t)}.”')
+        t = nx(lambda t: 0 < t % 60 <= 40 and t % 60 % 15); ch = chart('Read a digital clock', 'What time does the digital clock show?', [('Before the 2 dots', f'This is the {{b:hour}}: {{b:{h12(t)}}}.', D_(t, True, hi='h')), ('After the 2 dots', f'These are the {{o:minutes}}: {{o:{t % 60:02d}}}.', D_(t, True, hi='m')), ('Write the words', f'It is {{y:{past(t)}}}. {{g:✓}}', svg(120, big(past(t), 26, 38)))], '3:05 is 5 minutes past 3. It is not 50 minutes.', f'“It is {past(t)}.”')
         return typ('Read a digital clock', ch, [words(1), words(), words(), words(), hands(), hands()], [words(), hands()])
     t = nx(lambda t: t % 60 not in (0, 30)); ch = chart('Hands to digital', 'What time is it? Write it the digital way.', [('Short hand: the hour', f'It is {where(t)}. The hour is {{b:{h12(t)}}}.', svg(140, clock(t, 110, 70, 64, col=True, only='h'))), ('Long hand: the minutes', f'It is {long_(t)}. Count by 5s: {{o:{t % 60:02d}}}.', svg(140, clock(t, 110, 70, 64, col=True, only='m'))), ('Write both', f'Hour, 2 dots, minutes: {{y:{dg(t)}}} {{g:✓}}', svg(140, digi(dg(t), y=34, col=True, on=True)))], 'Write 2 numbers for the minutes: 05, not 5.', f'“The hour is {h12(t)}. The minutes are {t % 60}. It is {dg(t)}.”')
     return typ('Hands to digital', ch, [read(1), read(), read(), read(), fill(), fill()], [read(), fill()])
@@ -281,7 +281,7 @@ def h24T(r, d12):
 def lineT(r, d12):
     """an X on the day line: whole hours"""
     hs_ = [13, 14, 15, 16, 17, 19, 20, 21, 22, 23, 3, 5, 8, 9, 10]; U = supply(r, hs_); pm = lambda: U(lambda h: h > 12); am = lambda: U(lambda h: h < 12)
-    lhow = lambda h: ([f'Count the hours: hour [[{h}]]', f'Before or after noon? After: {h} − 12 = [[{h - 12}]]' if h > 12 else 'Before or after noon? [[Before]]. It is a.m.'] if d12 else [f'Count the hours: [[{hr(h)}]]', f'Before or after noon? After: {h - 12} + 12 = [[{h}]]' if h > 12 else f'Before or after noon? [[Before]]. The hour stays {h}'])
+    lhow = lambda h: ([f'Count the hours: hour [[{h}]]', f'Before or after noon? After: {h} − 12 = [[{h - 12}]]' if h > 12 else 'Before or after noon? [[Before: a.m.]]'] if d12 else [f'Count the hours: [[{hr(h)}]]', f'Before or after noon? After: {h - 12} + 12 = [[{h}]]' if h > 12 else f'Before or after noon? [[Before: it stays {h}]]'])
     def rd(h, done=0):
         A = hr(h) if d12 else f'{h:02d}:00'; W = 'Write the time with a.m. or p.m.' if d12 else 'Write the time on the 24-hour clock.'
         how = lhow(h)
