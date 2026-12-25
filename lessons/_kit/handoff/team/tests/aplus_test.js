@@ -52,7 +52,7 @@ const settle = p => p.waitForTimeout(380);
 async function open(browser, slug, W, H, theme, hash = '#slide=1') {
   const ctx = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1, colorScheme: theme });
   await ctx.addInitScript(() => { try { if (!localStorage.getItem('awsajPlayer:layout')) localStorage.setItem('awsajPlayer:layout', 'aplus'); } catch (e) { } });
-  const p = await ctx.newPage(); CUR = p;
+  const p = await ctx.newPage(); await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); CUR = p;
   p.errs = [];
   p.on('console', m => { if (m.type() === 'error' && !/favicon|Failed to load resource|tracker|workers\.dev|ERR_/.test(m.text())) p.errs.push(m.text()); });
   p.on('pageerror', e => p.errs.push(String(e)));
@@ -809,7 +809,7 @@ async function oneSheet(browser, slug, W, H, theme) {
       localStorage.setItem('lesson:' + lid + ':mode', JSON.stringify('pdf'));
       localStorage.setItem('awsajPlayer:aplus:deck:' + lid, JSON.stringify({ view: 'pdf', active: 'guide' }));
     } catch (e) { } }, lid);
-    p = await ctx.newPage(); CUR = p; p.errs = [];
+    p = await ctx.newPage(); await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); CUR = p; p.errs = [];
     p.on('pageerror', e => p.errs.push(String(e)));
     await p.route(/workers\.dev/, r => r.abort());
     await p.goto(BASE + slug + '/index.html');
@@ -831,7 +831,7 @@ async function oneSheet(browser, slug, W, H, theme) {
     ({ ctx, p } = await (async () => {
       const c = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1, colorScheme: theme });
       await c.addInitScript(() => { try { localStorage.setItem('awsajPlayer:layout', 'aplus'); } catch (e) { } });
-      const pg = await c.newPage(); CUR = pg; pg.errs = [];
+      const pg = await c.newPage(); await pg.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); CUR = pg; pg.errs = [];
       pg.on('pageerror', e => pg.errs.push(String(e)));
       await pg.route(/workers\.dev/, r => r.abort());
       await pg.route(new RegExp(slug + '/index\\.html'), async r => { const res = await r.fetch(); const b = (await res.text()).replace(/"sheetHtml":\s*"sheet\.html",?\s*/, ''); r.fulfill({ response: res, body: b }); });

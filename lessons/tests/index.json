@@ -3588,12 +3588,11 @@
        "G2_Partition_numbers_to_100",
        "G2_Hundreds",
        "G2_Represent_numbers_to_1000",
-       "G2_Read_write_numbers_to_1000",
        "G2_Partition_numbers_to_1000",
        "G2_Hundreds_tens_and_ones",
+       "G2_Read_write_numbers_to_1000",
        "G2_Compare_numbers_to_1000",
-       "G2_Number_line_to_1000",
-       "G2_Estimate_on_a_number_line_to_1000"
+       "G2_Number_line_to_1000"
       ],
       "files": {
        "pre": {
@@ -3710,15 +3709,18 @@
      "essential": {
       "test_week": "W09",
       "lessons": [
+       "G2_Apply_number_bonds_within_10",
        "G2_Add_and_subtract_1s",
        "G2_Add_and_subtract_10s",
-       "G2_Add_and_subtract_100s",
        "G2_Add_1s_across_a_10",
        "G2_Subtract_1s_across_a_10",
+       "G2_Add_and_subtract_100s",
        "G2_Add_two_numbers_no_exchange",
        "G2_Subtract_two_numbers_no_exchange",
        "G2_Add_two_numbers_across_a_10",
-       "G2_Inverse_operations",
+       "G2_Subtract_two_numbers_across_a_10",
+       "G2_Add_two_numbers_across_a_100",
+       "G2_Subtract_two_numbers_across_a_100",
        "G2_Add_up_to_four_two_digit_numbers"
       ],
       "files": {
@@ -3915,10 +3917,8 @@
      "essential": {
       "test_week": "W16",
       "lessons": [
-       "G2_Measure_in_metres_and_centimetres",
        "G2_Add_and_subtract_on_a_number_line",
-       "G2_Measure_in_millimetres",
-       "G2_Measure_in_centimetres_and_millimetres",
+       "G2_Measure_in_metres_and_centimetres",
        "G2_Compare_lengths",
        "G2_Add_lengths",
        "G2_Measure_estimate_inches_feet",
@@ -4108,26 +4108,25 @@
       }
      },
      "essential": {
-      "test_week": "W22",
+      "test_week": "W21",
       "lessons": [
        "G2_Tell_the_time_to_5_minutes",
        "G2_Read_time_on_a_digital_clock",
        "G2_Use_am_and_pm",
-       "G2_Years_months_and_days",
-       "G2_Minutes_and_seconds"
+       "G2_Years_months_and_days"
       ],
       "files": {
        "pre": {
         "paper": "g2-time/essential-pre.pdf",
         "key": "g2-time/essential-pre-key.pdf",
-        "items": 5,
-        "pages": 4
+        "items": 8,
+        "pages": 5
        },
        "post": {
         "paper": "g2-time/essential-post.pdf",
         "key": "g2-time/essential-post-key.pdf",
-        "items": 5,
-        "pages": 2
+        "items": 8,
+        "pages": 3
        }
       }
      }
@@ -4200,19 +4199,20 @@
      "essential": {
       "test_week": "W23",
       "lessons": [
-       "G2_Interpret_bar_charts"
+       "G2_Interpret_bar_charts",
+       "G2_Draw_bar_charts"
       ],
       "files": {
        "pre": {
         "paper": "g2-statistics/essential-pre.pdf",
         "key": "g2-statistics/essential-pre-key.pdf",
-        "items": 3,
+        "items": 4,
         "pages": 4
        },
        "post": {
         "paper": "g2-statistics/essential-post.pdf",
         "key": "g2-statistics/essential-post-key.pdf",
-        "items": 3,
+        "items": 4,
         "pages": 1
        }
       }
@@ -5598,18 +5598,14 @@
       }
      },
      "essential": {
-      "test_week": "W06",
+      "test_week": "W04",
       "lessons": [
        "G4_Numbers_to_10000",
        "G4_Numbers_to_100000",
        "G4_Numbers_to_1000000",
-       "G4_Powers_of_10",
-       "G4_10_100_1000_10000_100000_more_or_less",
        "G4_Partition_numbers_to_1000000",
-       "G4_Number_line_to_1000000",
-       "G4_Compare_and_order_numbers_to_100000",
-       "G4_Compare_and_order_numbers_to_1000000",
        "G4_Place_value_10_times_and_one_tenth",
+       "G4_Compare_and_order_numbers_to_1000000",
        "G4_Round_to_nearest_10_100_or_1000",
        "G4_Round_within_1000000",
        "G4_Multiply_divide_multiples_of_10_basic_facts"
@@ -5619,7 +5615,7 @@
         "paper": "g4-place-value/essential-pre.pdf",
         "key": "g4-place-value/essential-pre-key.pdf",
         "items": 8,
-        "pages": 5
+        "pages": 6
        },
        "post": {
         "paper": "g4-place-value/essential-post.pdf",
@@ -5706,21 +5702,22 @@
      "essential": {
       "test_week": "W07",
       "lessons": [
-       "G4_Mental_strategies",
-       "G4_Add_whole_numbers_more_than_four_digits"
+       "G4_Add_whole_numbers_more_than_four_digits",
+       "G4_Subtract_whole_numbers_more_than_four_digits",
+       "G4_Multi_step_addition_and_subtraction_problems"
       ],
       "files": {
        "pre": {
         "paper": "g4-addition-and-subtraction/essential-pre.pdf",
         "key": "g4-addition-and-subtraction/essential-pre-key.pdf",
-        "items": 4,
-        "pages": 3
+        "items": 6,
+        "pages": 4
        },
        "post": {
         "paper": "g4-addition-and-subtraction/essential-post.pdf",
         "key": "g4-addition-and-subtraction/essential-post-key.pdf",
-        "items": 4,
-        "pages": 1
+        "items": 6,
+        "pages": 2
        }
       }
      }
@@ -5796,20 +5793,24 @@
      "essential": {
       "test_week": "W10",
       "lessons": [
-       "G4_Divide_with_an_area_model"
+       "G4_Multiply_up_to_4digit_by_1digit",
+       "G4_Multiply_2digit_by_2digit_area_model",
+       "G4_Multiply_2digit_by_2digit",
+       "G4_Divide_with_an_area_model",
+       "G4_Divide_4digit_by_1digit"
       ],
       "files": {
        "pre": {
         "paper": "g4-multiplication-and-division-b/essential-pre.pdf",
         "key": "g4-multiplication-and-division-b/essential-pre-key.pdf",
-        "items": 2,
-        "pages": 3
+        "items": 5,
+        "pages": 4
        },
        "post": {
         "paper": "g4-multiplication-and-division-b/essential-post.pdf",
         "key": "g4-multiplication-and-division-b/essential-post-key.pdf",
-        "items": 2,
-        "pages": 1
+        "items": 5,
+        "pages": 2
        }
       }
      }
@@ -6022,10 +6023,12 @@
        "G4_Convert_improper_fractions_to_mixed_numbers",
        "G4_Convert_mixed_numbers_to_improper_fractions",
        "G4_Compare_fractions_less_than_1",
-       "G4_Decompose_a_fraction",
        "G4_Order_fractions_less_than_1",
+       "G4_Decompose_a_fraction",
        "G4_Add_subtract_fractions_same_denominator",
        "G4_Add_fractions_within_1",
+       "G4_Add_two_mixed_numbers",
+       "G4_Subtract_two_mixed_numbers",
        "G4_Add_tenths_and_hundredths"
       ],
       "files": {
@@ -6114,19 +6117,20 @@
      "essential": {
       "test_week": "W17",
       "lessons": [
-       "G4_Multiply_a_unit_fraction_by_an_integer"
+       "G4_Multiply_a_unit_fraction_by_an_integer",
+       "G4_Multiply_a_non_unit_fraction_by_an_integer"
       ],
       "files": {
        "pre": {
         "paper": "g4-fractions-b/essential-pre.pdf",
         "key": "g4-fractions-b/essential-pre-key.pdf",
-        "items": 3,
-        "pages": 3
+        "items": 4,
+        "pages": 4
        },
        "post": {
         "paper": "g4-fractions-b/essential-post.pdf",
         "key": "g4-fractions-b/essential-post-key.pdf",
-        "items": 3,
+        "items": 4,
         "pages": 2
        }
       }
@@ -6305,27 +6309,26 @@
       }
      },
      "essential": {
-      "test_week": "W27",
+      "test_week": "W26",
       "lessons": [
-       "G4_Classify_angles",
        "G4_Points_lines_line_segments_and_rays",
+       "G4_Classify_angles",
+       "G4_Understand_and_use_degrees",
+       "G4_Measure_angles_up_to_180",
        "G4_Draw_lines_and_angles_accurately",
-       "G4_Regular_and_irregular_polygons",
-       "G4_Sort_shapes_by_lines_and_angles",
-       "G4_Lengths_and_angles_in_shapes",
-       "G4_Understand_and_use_degrees"
+       "G4_Sort_shapes_by_lines_and_angles"
       ],
       "files": {
        "pre": {
         "paper": "g4-shape/essential-pre.pdf",
         "key": "g4-shape/essential-pre-key.pdf",
-        "items": 7,
+        "items": 6,
         "pages": 5
        },
        "post": {
         "paper": "g4-shape/essential-post.pdf",
         "key": "g4-shape/essential-post-key.pdf",
-        "items": 7,
+        "items": 6,
         "pages": 2
        }
       }
@@ -6536,22 +6539,21 @@
       }
      },
      "essential": {
-      "test_week": "W32",
+      "test_week": "W31",
       "lessons": [
-       "G4_Angles_are_additive",
-       "G4_Read_and_interpret_timetables"
+       "G4_Angles_are_additive"
       ],
       "files": {
        "pre": {
         "paper": "g4-statistics/essential-pre.pdf",
         "key": "g4-statistics/essential-pre-key.pdf",
-        "items": 4,
-        "pages": 4
+        "items": 3,
+        "pages": 3
        },
        "post": {
         "paper": "g4-statistics/essential-post.pdf",
         "key": "g4-statistics/essential-post-key.pdf",
-        "items": 4,
+        "items": 3,
         "pages": 1
        }
       }

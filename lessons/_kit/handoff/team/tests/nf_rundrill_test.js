@@ -57,7 +57,7 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
     const kid = g === 'PK' || g === 'K';   // Tim 20 Dec: PK4 and K have Say it first and no Chain round
     ok(/Which drill\?/.test(t) && /One at a time/.test(t) && /Four boxes/.test(t) && (kid ? /Say it, around the class/.test(t) && /Not for PK4\/K: Chain/.test(t) && !(await S(p, 'return !!r.querySelector("[data-act=rddrill][data-v=chain]")')) : /Chain/.test(t)) && /One student/.test(t), g + ': step 2 Which drill');
     await click(p, '[data-act=rdnext]');
-    ok(await S(p, 'return r.querySelectorAll(".rdsix .rdtile").length') === 6, g + ': step 3 has six time tiles');
+    ok(await S(p, 'return r.querySelectorAll(".rdsix .rdtile").length') === 8 && !(await S(p, 'return r.querySelector(".rdsix .on")')) && await S(p, 'return r.querySelector("[data-act=rdnext]").disabled'), g + ': step 3 has eight time tiles, none chosen');
     ok(/Also/.test(await txt(p)), g + ': 3 s under Also');
     await click(p, '[data-act=rdsec][data-v="10"]');
     ok(/1 min 40 s/.test(await S(p, 'return r.querySelector(".rdclock").innerText')), g + ': the clock follows the time');

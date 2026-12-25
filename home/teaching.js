@@ -652,7 +652,7 @@
     return h(Dialog, { id: "guide", wide: true, title: "How grouping works", onClose: props.onClose },
       h("div", { className: "mt-gd" },
         h("div", { className: "mt-gdh" }, h("div", { className: "mt-gdl" }, h("span", { className: "mono" }, "After the strand assessment · 3 steps"), h("b", null, "Make 1 to 3 groups"), h("em", { className: "serif" }, "from what you see in your class.")),
-          h("div", { className: "mt-gdr" }, h("span", { className: "mono" }, "The guide"), h("b", null, "0 or 1 right"), h("p", null, "It is generally best to stop after that grade and use it as the starting place."))),
+          h("div", { className: "mt-gdr" }, h("span", { className: "mono" }, "The guide"), h("b", null, "2 missed grades in a row"), h("p", null, "Missed = 0 or 1 right. It is generally best to stop there and start at the first of the two."))),
         h("div", { className: "mt-gd3" }, [["Look at your class", ["It helps to put the marked papers in order of starting place. ", h("b", { key: "b" }, "Look for natural groupings:"), " students whose starting places sit close together."]],
           ["Think about class dynamics", ["Scores are one part. ", h("b", { key: "b" }, "Balance them with how your students work together."), " Whole-group learning is generally best when possible: it gives the most direct teaching time."]],
           ["Choose each group's pathway", ["The guide below can help. Then set each group's pathway and starting place. ", h("b", { key: "b" }, "You can change groups and pathways at any time.")]]].map(function (s, k) {

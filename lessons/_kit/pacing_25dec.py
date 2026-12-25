@@ -118,8 +118,33 @@ LATER = ['Bonds to 10', 'Add by making 10']
 
 # Must-teach lists: {grade: {week: steps in order}} for Essential. A step the week list names but Essential does not have
 # yet is copied from Standard. OUT = the lessons Tim agreed to take off.
+MAP = 'MAP Growth window (spring)'
 TWO = 'Two-step word problems with the four operations'
 MUST = {
+    'G2': {
+        'W01': [(STRAND, 'G2.NBT.1'), (PRE, 'G2.NBT.1'), 'Represent numbers to 100', 'Break apart numbers to 100'],
+        'W02': ['Hundreds', 'Represent numbers to 1,000', 'Break apart numbers to 1,000'],
+        'W03': ['Hundreds, tens and ones', 'Read and write numbers to 1,000 in words, numerals and expanded form', 'Compare numbers to 1,000'],
+        'W04': ['Count in 2s, 5s and 10s', 'Number line to 1,000', (POST, 'G2.NBT.1')],
+        'W05': [(STRAND, 'G2.NBT.2'), (PRE, 'G2.NBT.2'), 'Apply number bonds within 10', 'Add and subtract 1s'],
+        'W06': ['Add and subtract 10s', 'Add 1s across a 10', 'Subtract 1s across a 10'],
+        'W07': ['Add and subtract 100s', 'Add two numbers (no exchange)', 'Subtract two numbers (no exchange)'],
+        'W08': ['Add two numbers (across a 10)', 'Subtract two 2-digit numbers (across a 10)', 'Subtract two numbers (across a 10)'],
+        'W09': ['Add two numbers (across a 100)', 'Subtract two numbers (across a 100)', 'Add up to four two-digit numbers', (POST, 'G2.NBT.2'), EXAM],
+        'W10': [(STRAND, 'G2.MD.1'), (PRE, 'G2.MD.1'), 'Add and subtract within 100 on a number line (jumps of tens and ones)'],
+        'W11': ['Measure in meters and centimeters'],
+        'W22': [(POST, 'G2.MD.4'), (STRAND, 'G2.MD.5'), (PRE, 'G2.MD.5')],
+        'W23': ['Interpret picture graphs (1-1)', 'Interpret bar charts', 'Draw bar charts', (POST, 'G2.MD.5'), EXAM],
+        'W24': ['Partition a rectangle into rows and columns of squares'],
+        'W27': [(POST, 'G2.G.2')],
+        'W29': ['Make equal groups', 'Add equal groups', 'Make arrays'],
+        'W32': ['(R) Compare numbers to 1,000', '(R) Hundreds, tens and ones'],
+        'W33': ['(R) Add two numbers (across a 10)', '(R) Subtract two 2-digit numbers (across a 10)'],
+        'W34': ['(R) Add two numbers (across a 100)', '(R) Subtract two numbers (across a 100)'],
+        'W35': ['(R) Tell the time to 5 minutes', '(R) Riyals and dirhams'],
+        'W36': ['(R) Solve one-step word problems using bar models', '(R) Solve two-step word problems identifying both operations'],
+        'W37': ['(R) Make arrays', '(R) Subtract lengths'],
+    },
     'G3': {
         'W01': ['Round to the nearest 10', 'Round to the nearest 100'],
         'W02': [(STRAND, 'G3.NBT.2'), (PRE, 'G3.NBT.2'), 'Add two 3-digit numbers - one exchange', 'Add two 3-digit numbers - more than one exchange'],
@@ -147,12 +172,49 @@ MUST = {
         'W36': [],
         'W38': [],
     },
+    'G4': {
+        'W01': [(STRAND, 'G4.NBT.1'), (PRE, 'G4.NBT.1'), 'Numbers to 10,000', 'Numbers to 100,000'],
+        'W02': ['Numbers to 1,000,000', 'Break apart numbers to 1,000,000', "Place value: 10 times and one tenth of a digit's value"],
+        'W03': ['Compare and order numbers to 1,000,000', 'Round to the nearest 10, 100 or 1,000', 'Round within 1,000,000'],
+        'W04': ['Multiply by 10, 100 and 1,000', 'Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)',
+                (POST, 'G4.NBT.1'), (STRAND, 'G4.NBT.2')],
+        'W05': [(PRE, 'G4.NBT.2'), 'Add whole numbers with more than four digits', 'Subtract whole numbers with more than four digits',
+                'Multi-step addition and subtraction problems'],
+        'W06': [(POST, 'G4.NBT.2'), (STRAND, 'G4.NBT.3'), (PRE, 'G4.NBT.3'), 'Multiply a 2-digit number by a 1-digit number'],
+        'W07': ['Multiply a 3-digit number by a 1-digit number', 'Multiply up to a 4-digit number by a 1-digit number'],
+        'W08': ['Multiply a 2-digit number by a 2-digit number (area model)', 'Multiply a 2-digit number by a 2-digit number'],
+        'W09': ['Divide a 2-digit number by a 1-digit number - with remainders', 'Divide with an area model',
+                'Divide a 3-digit number by a 1-digit number'],
+        'W10': ['Divide a 4-digit number by a 1-digit number', (POST, 'G4.NBT.3'), EXAM],
+        'W11': [(STRAND, 'G4.NF.1'), (PRE, 'G4.NF.1'), 'Find fractions equivalent to a unit fraction', 'Find fractions equivalent to a non-unit fraction'],
+        'W12': ['Recognize equivalent fractions', 'Convert improper fractions to mixed numbers', 'Convert mixed numbers to improper fractions'],
+        'W13': ['Compare fractions less than 1', 'Order fractions less than 1',
+                'Decompose a fraction into a sum of fractions (equations and drawings)'],
+        'W14': ['Add and subtract fractions with the same denominator', 'Add fractions within 1', 'Subtract two fractions'],
+        'W15': ['Add two mixed numbers', 'Subtract two mixed numbers'],
+        'W16': ['Multiply a unit fraction by an integer', 'Multiply a non-unit fraction by an integer',
+                'Add tenths and hundredths (rename tenths as hundredths)'],
+        'W21': [(POST, 'G4.NF.3'), EXAM, (STRAND, 'G4.G.1'), (PRE, 'G4.G.1')],
+        'W22': ['Points, lines, line segments and rays', 'Understand angles as turns', 'Identify angles', 'Classify angles'],
+        'W23': ['Understand and use degrees', 'Measure angles up to 180°', 'Draw lines and angles accurately', 'Parallel and perpendicular'],
+        'W25': [(STRAND, 'G4.G.1'), 'Sort shapes by lines and angles', EXAM],
+        'W26': ['Write money using decimals'],
+        'W31': [(POST, 'G4.MD.3'), 'Angles are additive: find an unknown angle in a decomposed angle'],
+        'W32': [MAP, 'Multiples', EXAM],
+        'W35': ['Multiplicative comparison word problems: how many times as many? (unknown multiplier)', (POST, 'G4.OA.1'), (STRAND, 'G4.OA.3')],
+        'W38': ['(R) Round within 1,000,000', '(R) Add whole numbers with more than four digits', '(R) Subtract whole numbers with more than four digits'],
+    },
 }
 OUT = {
     # the site gives no unit tests to a unit with fewer than 3 lessons on a pacing, so its test days go too
+    'G2': ['Estimate on a number line to 1,000', 'Inverse operations', 'Measure in millimeters', 'Measure in centimeters and millimeters',
+           'Minutes and seconds', '(R) Apply number bonds within 10'],
     'G3': [(PRE, 'G3.OA.2'), (POST, 'G3.OA.2'), (STRAND, 'G3.NBT.1'), (PRE, 'G3.NBT.1'), (POST, 'G3.NBT.1'),
            'Round to the nearest 10, 100 or 1,000', 'Factor pairs', '(R) Factor pairs', 'Divide a 2-digit number by a 1-digit number (1)',
            'Find the rule in an input-output table', 'Understand improper fractions', 'Use scales', 'Convert to the 24 hour clock'],
+    'G4': [(STRAND, 'G4.MD.2'), (PRE, 'G4.MD.2'), 'Thousands', 'Powers of 10', '10 / 100 / 1,000 / 10,000 / 100,000 more or less', 'Number line to 1,000,000',
+           'Compare and order numbers to 100,000', 'Mental strategies', 'Regular and irregular polygons', 'Lengths and angles in shapes',
+           'Read and interpret schedules', 'Read and interpret tables'],
 }
 
 
@@ -203,7 +265,9 @@ def must_teach(P, log):
                     assert own is not None or x != EXAM, (g, wk, 'an exam does not move')
                     st.append(left.pop(own or 0)[1])
                 else:
-                    st.append(copy.deepcopy(std[x])); log.append(f'{g} essential {wk}: + "{std[x]["n"]}"')
+                    new = copy.deepcopy(std[x] if x in std else std[x[len('(R) '):]])       # '(R) ' = a review copy
+                    if x not in std: new['rv'] = 1
+                    st.append(new); log.append(f'{g} essential {wk}: + "{x}"')
             n = L.days(P, wk) - len(st); assert n >= 0, (g, wk, 'too many days')
             t = W[wk]['t']['essential']; t['st'] = st; t['sup'] = n
             log.append(f'{g} essential {wk}: ' + ' | '.join(s['n'] for s in st) + f' (+{n} support)')

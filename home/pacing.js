@@ -86,10 +86,12 @@
           strand: sl, strandName: U.strand || sl, strandDay: sE ? sE.iso : '', pre: at(preE), hasPre: !!preE, post, hasPost: !!postE,
           from: I.first.b !== c ? I.first : null, goes: I.last.b !== c ? I.last : null, ends: I.end.b !== c && I.last.b === c ? I.end : null }; });
       const others = rows.filter(r => r.other || !(P.main || []).includes(r.id));
+      // a unit too small for a heading of its own (its lessons sit in More lessons): its challenge task shows there
+      const small = [...new Set(others.map(r => r.id))].filter(id => id && UN[id] && !plan.order.some(k => (plan.blocks[k].main || []).includes(id))).map(id => ({ id, name: UN[id].name || id }));
       // the weekly quiz of a week goes with the unit that has the week's last lesson; weeks with no unit lesson, with More lessons
       const quiz = {}; if (u.kind !== 'enrich') rows.forEach(r => { const own = !r.other && (P.main || []).includes(r.id); if (own) quiz[r.wk] = r.id; else if (!quiz[r.wk]) quiz[r.wk] = 'other'; });
       return { c, P, u, key, col: MA_TILE_COL[key] || '#E9E2D3', code: u.kind === 'enrich' ? 'E' : 'D' + (P.bi + 1), name: u.n, rows, w, d0, d1: near ? exIso : rows.length ? rows[rows.length - 1].iso : last(w[1]), stat: stat([w[0], near ? exE.wk : w[1]]),
-        n: W ? W.distinct(rows.map(r => String(r.st.n).toLowerCase())).length : rows.length, units, others, quiz, exE, exIso, DX };
+        n: W ? W.distinct(rows.map(r => String(r.st.n).toLowerCase())).length : rows.length, units, others, small, quiz, exE, exIso, DX };
     });
   }
   const STX = { done: '\u2713 Taught', now: 'This week', later: 'Later' };
@@ -146,6 +148,8 @@
     const uhead = (t, s, isNow, extra) => h('div', { className: 'pc-uh' }, h('b', null, t), h('span', null, s), extra || null, isNow ? h('em', null, 'This week') : null);
     const uline = u => span(u.d0, u.d1) + ' \u00b7 ' + wks(u.w) + ' \u00b7 ' + plural(u.n, 'lesson');
     const check = u => (x.ckHtml ? h('span', { className: 'pc-ck', dangerouslySetInnerHTML: { __html: x.ckHtml(u.id) } }) : null);
+    // the unit's challenge task: Paper, On the board and Key in a small pop-up (home/challenge.js)
+    const chal = (u, full) => h('button', { key: u.id, type: 'button', className: 'pc-chal', 'data-challenge': u.id, 'data-challenge-name': u.name, 'aria-haspopup': 'dialog', 'aria-expanded': 'false', title: 'One open task for this unit: early finishers, or the whole class at the end' }, '\u2605 Challenge' + (full ? ': ' + u.name : ''));
     const chart = (cls, l1, c1, l2, c2, l3, c3, st) => h('div', { className: 'pc-one ' + cls, style: st }, [[l1, c1, 'do'], [l2, c2, 'un'], [l3, c3, 'le']].map(([l, c, k], i) => h('div', { key: k, className: 'pc-rw ' + k }, h('div', { className: 'pc-rl' }, h('i', null, i + 1), l), c)));
     const bar = (t, s, r) => h('div', { className: 'pc-bar' }, h('h2', null, t), h('span', null, s), r || null);
     const nowBtn = h('button', { type: 'button', className: 'pc-now', 'data-gp-thisweek': wkNow, onClick: toNow }, 'Go to this week');
@@ -161,7 +165,7 @@
     const teach = () => { const id = uid(b), u = b.units.find(z => z.id === id), nw = u ? u.rows.some(r => r.wk === wkNow) : b.others.some(r => r.wk === wkNow);
       return h(React.Fragment, null, bar('The year, in order', 'Tap a domain, then a unit.', nowBtn),
         chart('', 'Domain', domCells, 'Unit', unitCells(b, true), 'Lessons', h('div', { className: 'pc-le', id: 'maLessonList', 'data-kind': b.u.kind || '', tabIndex: -1 },
-          u ? uhead(u.name, uline(u), nw, check(u)) : uhead(b.units.length ? 'More lessons' : b.name, plural(b.others.length, 'lesson') + (b.units.length ? ' \u00b7 reviews, and lessons outside these units' : ''), nw), inside(b, id)), vars(b))); };
+          u ? uhead(u.name, uline(u), nw, [h(React.Fragment, { key: 'ch' }, chal(u)), h(React.Fragment, { key: 'ck' }, check(u))]) : uhead(b.units.length ? 'More lessons' : b.name, plural(b.others.length, 'lesson') + (b.units.length ? ' \u00b7 reviews, and lessons outside these units' : ''), nw, b.small.map(u => chal(u, true))), inside(b, id)), vars(b))); };
     // ---------- Quarters: a unit in every quarter it is taught in
     const quarters = () => { const W = (window.PACING || {}).weekDates || {}, QL = { Q1: 'Sep to Oct', Q2: 'Nov to Dec', Q3: 'Jan to Mar', Q4: 'Apr to Jun' }, qOf = w => (W[w] || {}).q || 'Q1', Q = ['Q1', 'Q2', 'Q3', 'Q4'], inQ = (w, q) => Q.indexOf(qOf(w[0])) <= Q.indexOf(q) && Q.indexOf(q) <= Q.indexOf(qOf(w[1]));
       return h(React.Fragment, null, bar('The year in four quarters', 'Tap a unit to open its lessons. The date is its first lesson.'),
