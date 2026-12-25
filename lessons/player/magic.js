@@ -41,6 +41,8 @@
 .mg-a.inl{position:static;display:inline-block;margin-left:.25em;font-size:1em}
 .mg-a.blank{background:rgba(255,255,255,.85);border-radius:4px}
 .mg-circ{position:relative!important}
+#stage .spick.mg-pick,#stage .sch.mg-pick{border-color:${ANS}!important;box-shadow:0 0 0 3px ${ANS}}
+#stage svg rect.mg-pick{stroke:${ANS}!important;stroke-width:6!important}
 .mg-circ::after{content:'';position:absolute;left:-12px;top:-10px;right:-12px;bottom:-10px;border:4px solid ${ANS};border-radius:50%;pointer-events:none;z-index:3}
 .mg-blank{display:inline-block;position:relative}
 .mg-note{font-family:Andika,'Comic Sans MS',sans-serif;font-weight:700;color:${ANS};margin-top:.3em;font-size:.95em}
@@ -1674,6 +1676,9 @@
     const fill = (s, x) => { if (!s || x === '') return; if (!s.hasAttribute('data-mg-on')) showSlot(s, x, true); s.setAttribute('data-mg-rev', '1'); };
     const at = d.at ? shapesIn(S.root) : []; for (const i in d.at || {}) fill(at[i], d.at[i]);
     all.forEach((s, i) => fill(s, v[i]));
+    // the choice to circle: pick = its place among the choice boxes; ring = the letter on the picture ("A")
+    const ch = [...S.root.querySelectorAll('.spick, .sch')].filter(e => !e.closest('.answer')); (d.pick || []).forEach(i => ch[i] && ch[i].classList.add('mg-pick'));
+    (d.ring || []).forEach(w => { const x = [...S.root.querySelectorAll('.pvis svg text')].find(e => e.textContent.trim() === w), r = x && x.previousElementSibling; if (r && r.tagName === 'rect') r.classList.add('mg-pick'); });
     S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1');
   }
   function hideIn(root) {

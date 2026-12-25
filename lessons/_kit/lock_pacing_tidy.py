@@ -52,14 +52,16 @@ D1_DOM = 'OA'
 UNIT = {
     'K': {
         'K.CC.1': ['Verbal counting patterns'],
+        'K.NBT.1': ['Break apart into tens and ones'],   # these titles were "Partition ..." before the US words (25 Dec)
         'K.G.1': ['Count sides on 2D shapes', 'Count vertices on 2D shapes'],
     },
     'G1': {
+        'G1.NBT.1': ['Break apart numbers to 100'],
         'G1.OA.1': ['Add by counting on within 10', 'Subtraction - counting back'],
         'G1.MD.2': ['Measure length using objects'],
     },
     'G2': {
-        'G2.NBT.1': ['Count in 2s, 5s and 10s'],
+        'G2.NBT.1': ['Count in 2s, 5s and 10s', 'Break apart numbers to 100', 'Break apart numbers to 1,000'],
         'G2.NBT.2': ['Subtract two 2-digit numbers (across a 10)'],
         'G2.OA.1': ['Make equal groups', 'Add equal groups', 'Make arrays'],
         'G2.MD.3': ['Count money - dirhams'],

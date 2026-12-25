@@ -244,7 +244,8 @@
    "15 − 2 = 13.",
    "It is false."
   ],
-  "answer": "False. It is not a whole rectangle. The area is 13 squares."
+  "answer": "False. It is not a whole rectangle. The area is 13 squares.",
+  "pic": {"fp": "wxb0w0", "first": true, "make": [["Build the shape with square tiles. Count the squares in each row.", {"k": "own", "marks": [], "crop": [0, 0, 288, 268]}], ["Try to add tiles to make a whole rectangle. Where do they go?", {"k": "own", "marks": [["path", "M164 44H244V84H164Z", "r"]], "crop": [0, 0, 288, 268]}]], "see": [["Look at the real shape. Is it a whole rectangle?", {"k": "own", "marks": [], "crop": [0, 0, 288, 268]}], ["Jassim thinks of 3 rows of 5. Does every row have 5 squares?", {"k": "own", "marks": [["ring", 6.0, 220.45, 276, 39.1], ["t", 144, 240, "Jassim: 5 × 3 = 15 ?", "k", 23]], "crop": [0, 0, 288, 268]}], ["Look at the top row. What is missing?", {"k": "own", "marks": [["path", "M164 44H244V84H164Z", "r"], ["ring", 6.0, 220.45, 276, 39.1], ["t", 144, 240, "Jassim: 5 × 3 = 15 ?", "k", 23]], "crop": [0, 0, 288, 268]}], ["Count the squares in each row.", {"k": "own", "marks": [["ring", 42, 42, 204, 44], ["ring", 42, 82, 204, 44], ["ring", 42, 122, 204, 44]], "crop": [0, 0, 288, 268]}]], "write": [{"k": "own", "marks": [["ring", 6.0, 220.45, 276, 39.1], ["t", 144, 240, "Jassim: 5 × 3 = 15 ?", "k", 23]], "crop": [0, 0, 288, 268]}, {"k": "own", "marks": [["path", "M164 44H244V84H164Z", "r"], ["ring", 6.0, 220.45, 276, 39.1], ["t", 144, 240, "Jassim: 5 × 3 = 15 ?", "k", 23]], "crop": [0, 0, 288, 268]}, [{"k": "own", "marks": [["t", 264, 64, "3", "b", 26], ["t", 264, 104, "5", "b", 26], ["t", 264, 144, "5", "b", 26]], "crop": [0, 0, 288, 208]}, {"k": "eq", "rows": ["3 + 5 + 5 = 13"]}], [{"k": "own", "marks": [["t", 264, 64, "3", "b", 26], ["t", 264, 104, "5", "b", 26], ["t", 264, 144, "5", "b", 26]], "crop": [0, 0, 288, 208]}, {"k": "eq", "rows": ["3 + 5 + 5 = 13"]}]]}
  },
  "warm-1": {
   "goal": "We find: 1 half + 1 half.",

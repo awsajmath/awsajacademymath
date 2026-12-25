@@ -22,6 +22,34 @@ RUN_G = lgraph(["1", "2", "3", "4", "5"], [([8, 6, 7, 9, 5], RED)], 10, 2, minor
 HOT_T = ttable(["Time", "Temp (°C)"], [["8:00", 20], ["10:00", 24], ["12:00", 30], ["14:00", 32], ["16:00", 28]], cw=[120, 170], rh=56, fs=34)
 HOT_G = lgraph(["8:00", "10:00", "12:00", "14:00", "16:00"], [([20, 24, 30, 32, 28], RED)], 35, 5, minor=1, blank=True, title_boxes=True, cw=100, ph=260, fs=24)
 
+def finish(xs, ys, top, minor, lab, h1, h2, xl, yl, q, c0, c1):
+    """Read a line graph and finish it (Tim, 25 Dec): the table has 1 empty box (row q), the graph shows the first 3 points;
+    the last 2 points are red in <g class="ansdraw">, which the slide shows with Show answer."""
+    A, RD, BL = 'font-family="Andika, sans-serif"', "#C62828", "#1565C0"
+    t = lambda x, y, s, fs, w=700, an="middle": f'<text x="{x:g}" y="{y:g}" {A} font-size="{fs}" font-weight="{w}" fill="#222" text-anchor="{an}">{s}</text>'
+    x0, y0, w, h = c0 + c1 + 110, 14, 430, 250
+    X, Y, yb, x1 = (lambda i: x0 + w * (i + .5) / 5), (lambda v: y0 + h * (1 - v / top)), y0 + h, x0 + w
+    s = ""
+    for r in range(6):
+        for x, cw, v, f, wt in ((4, c0, h1 if r == 0 else xs[r - 1], "#dcebfa" if r == 0 else "#eef5ec", 700), (4 + c0, c1, h2 if r == 0 else ys[r - 1], "#dcebfa" if r == 0 else "white", 400 if r else 700)):
+            gap = r - 1 == q and x > 4
+            s += f'<rect x="{x}" y="{22 + r * 46}" width="{cw}" height="46" fill="{f}" stroke="#222" stroke-width="2.2" data-cell="{int(gap)}"/>'
+            if not gap: s += t(x + cw / 2, 22 + r * 46 + 23 + (8 if r else 9), v, 27 if r else 24, wt)
+    s += f'<rect x="{4 + c0}" y="{22 + (q + 1) * 46}" width="{c1}" height="46" fill="none" stroke="#111" stroke-width="4.5" pointer-events="none" data-cell="0"/>'
+    for v in range(0, top + 1, minor):
+        s += f'<line x1="{x0}" y1="{Y(v):g}" x2="{x1}" y2="{Y(v):g}" stroke="#bfc6cc" stroke-width="1.6"/>' + (t(x0 - 9, Y(v) + 7, v, 21, 400, "end") if v % lab == 0 else "")
+    for i, v in enumerate(xs): s += f'<line x1="{X(i):g}" y1="{y0}" x2="{X(i):g}" y2="{yb}" stroke="#bfc6cc" stroke-width="1.6"/>' + t(X(i), yb + 26, v, 21, 400)
+    s += f'<path d="M{x0} {y0}V{yb}H{x1}" fill="none" stroke="#222" stroke-width="3.4"/>' + t((x0 + x1) / 2, yb + 56, xl, 23)
+    s += f'<text transform="translate({x0 - 52} {(y0 + yb) / 2}) rotate(-90)" {A} font-size="23" font-weight="700" fill="#222" text-anchor="middle">{yl}</text>'
+    pts = lambda a, b, c: f'<polyline points="{" ".join(f"{X(i):g},{Y(ys[i]):g}" for i in range(a, b))}" fill="none" stroke="{c}" stroke-width="4.5"/>'
+    dots = lambda R, c: "".join(f'<circle cx="{X(i):g}" cy="{Y(ys[i]):g}" r="7.5" fill="{c}" data-cell="0"/>' for i in R)
+    s += pts(0, 3, BL) + dots(range(3), BL) + '<g class="ansdraw" visibility="hidden">' + pts(2, 5, RD) + dots((3, 4), RD) + "</g>"
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {x1 + 6} 328" width="{x1 + 6}" height="328">{s}</svg>'
+
+
+RUN_F = finish(["1", "2", "3", "4", "5"], [8, 6, 7, 9, 5], 10, 1, 2, "Day", "Distance (km)", "Day", "Distance (km)", 2, 74, 180)
+HOT_F = finish(["8:00", "10:00", "12:00", "14:00", "16:00"], [20, 24, 30, 32, 28], 36, 2, 4, "Time", "Temp (°C)", "Time", "Temperature (°C)", 1, 100, 150)
+
 WARM4 = [
     calc("11 × 7 =", "77", "Multiply", "fluency"),
     Wm(wq("2 angles make a straight line. One is 40°. Find the other.", None, "{B}°"), "140", "180 − 40 = ___", "Angles", "last week"),   # off-grade audit 27 Nov: was isosceles base angles (triangle sum 180° is 8.G.A.5)
@@ -59,8 +87,8 @@ L = dict(
         dict(prompt="Find how much water is in the tank after 1 minute.", svg=TANK, work=fr("{B} liters"), a="40",
              notes="One square on the y axis is worth 5 liters. After 1 minute the line is at 40."),
         dict(prompt="Saad says: “The tank has 30 liters after 3 minutes.” Circle True or False.", svg=TANK, work=TF, a="True. The line is flat at 30 from 2 to 3 minutes."),
-        dict(prompt="Draw a line graph of the data on the grid. Draw the axes. Write the axis titles.", svg=RUN_T, work=True, multistep=True,
-             a="Points at (1, 8), (2, 6), (3, 7), (4, 9), (5, 5) joined in order. x axis: Day. y axis: Distance (km)."),
+        dict(prompt="1. Read the graph. Fill in the table.<br>2. Draw the last 2 points. Join them in order.", svg=RUN_F, work=True, multistep=True,
+             a="Day 3 is 7 km. Points at (4, 9) and (5, 5), joined in order."),
     ],
     youdo=[
         dict(stars=1, prompt="Find how far the bike has gone after 1 hour.", svg=BIKE(), work=fr("{B} km"), a="4"),
@@ -70,8 +98,8 @@ L = dict(
         dict(stars=2, prompt="Circle when the tank stops losing water.", svg=TANK, work=mc(["from 0 to 1 minute", "from 2 to 3 minutes", "from 4 to 5 minutes"]),
              a="b) from 2 to 3 minutes"),
         dict(stars=2, prompt="Circle the month when London is 15°C.", svg=TEMP, work=mc(["February", "April", "June"]), a="b) April"),
-        dict(stars=3, prompt="Draw a line graph of the data on the grid. Draw the axes. Write the axis titles.", svg=HOT_T, work=True, multistep=True,
-             a="Points at 20, 24, 30, 32, 28 joined in order. x axis: Time. y axis: Temperature (°C)."),
+        dict(stars=3, prompt="1. Read the graph. Fill in the table.<br>2. Draw the last 2 points. Join them in order.", svg=HOT_F, work=True, multistep=True,
+             a="10:00 is 24°C. Points at 14:00, 32°C and 16:00, 28°C, joined in order."),
         dict(stars=3, prompt="Mo says: “After 4 hours the bike has gone 3 km.” Explain why Mo is wrong.", svg=BIKE(),
              work=frs("One square is worth {B} km.", "After 4 hours it is {B} km."), a="4; 12"),
     ],
@@ -80,7 +108,7 @@ L = dict(
         dict(wide=True, prompt="Find how much colder London is than Doha in March.", svg=TEMP, work=fr("{B} − {B} = {B}°C"), a="25 − 10 = 15"),
     ],
 )
-L["student_intro"] = "In this lesson we will read line graphs. We will draw a line graph from a table and write the axis titles."
+L["student_intro"] = "In this lesson we will read line graphs. We will draw a line graph from a table."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, a bar of 180 for box 2, cubes for box 3 and place value counters for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 6 · Step 1 · Line graphs"
@@ -98,11 +126,11 @@ L["guide"] = guide(
            "“A flat line: no change.”"],
     routine="Read the title and axis titles, find the interval, place the ruler, read across and up, say the stem with units.",
     route=["Read the title and both axis titles.", "Find what one square is worth on each axis.", "Read an exact point with a ruler.",
-           "Read a flat section: no change.", "Estimate between marks; read a 2-line graph with a key.", "Draw a graph from a table: axis titles, plot, join."],
+           "Read a flat section: no change.", "Estimate between marks; read a 2-line graph with a key.", "Match the table and the graph: each row is 1 point."],
     ido_watch=["<b>Says 2 km (counts squares):</b> “What is one square worth? It goes up in 4s.”",
                "<b>Reads London for Doha:</b> “Check the key: which color is Doha?”"],
     talk="Partner A says the x value; partner B reads the y value with a ruler and says the stem with units.",
-    wedo_watch=["<b>Plots the points but leaves the axes empty:</b> “Write what each axis shows: Day and Distance (km).”",
+    wedo_watch=["<b>Reads the wrong point:</b> “Finger on the day. Go up to the line, then across.”",
                 "<b>Joins the points out of order:</b> “Join day 1 to day 2, then day 3.”"],
     stuck="Give a ruler or a strip of paper; use the coordinate grid tool to plot the table points first.",
     indep="Check every student's first ★ problem within 2 minutes. Rulers out. Read each question aloud.",
@@ -143,9 +171,9 @@ attach(L, {
           "Count the lines: 5, 10, 15.", "Writing 45. Response: “Use the ruler.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 50, "points": [[1, 40, ""]]}]),
         N("In this problem we check Saad.", "At 3 minutes the line is at 30: Saad is right.", ["Find 3 minutes.", "Read 30.", "Circle True."], "Frame: “True. The line is at 30.”",
           "Ruler from 3.", "Circling False. Response: “Read with a ruler.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 50, "points": [[3, 30, ""]]}]),
-        N("In this problem we draw a line graph.", "Each row of the table is one point (day, km); joined in order the line shows the change, and the axis titles say what each number means.",
-          ["Draw the axes. Number them: days 1 to 5, km in 2s to 10.", "Write the axis titles: Day, Distance (km).", "Plot day 1 at 8.", "Plot the other days.", "Join in order with a ruler."],
-          "Frame: “Day 1, 8 km: I plot (1, 8).”", "Plot with the coordinate grid tool first.", "Leaving the axis titles empty. Response: “What do the numbers show?”",
+        N("In this problem we read a line graph and finish it.", "The graph and the table say the same thing: each row of the table is 1 point on the graph.",
+          ["Find the empty box in the table: day 3.", "Go up from Day 3 to the point. Go across: 7 km. Write 7.", "Draw day 4 at 9 and day 5 at 5.", "Join in order with a ruler."],
+          "Frame: “Day 4, 9 km: I draw (4, 9).”", "Plot with the coordinate grid tool first.", "Reading the wrong point. Response: “Put your finger on Day 3. Go up to the line, then across.”",
           tools=[{"k": "coordgrid", "xmax": 6, "ymax": 10, "points": [[1, 8, ""], [2, 6, ""], [3, 7, ""], [4, 9, ""], [5, 5, ""]], "plot": True}]),
     ],
     "youdo": [
@@ -161,9 +189,9 @@ attach(L, {
           "Trace the line with a finger.", "Circling a. Response: “Does the line go down there?”", tell="“Flat means no change.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 50, "points": [[2, 30, ""], [3, 30, ""]]}]),
         N("In this problem we read backward.", "Find 15 on the y axis, across to the blue line, down: April.", ["Find 15.", "Across to blue.", "Down: April."], "Frame: “London is 15°C in April.”",
           "Ruler across from 15.", "Circling June. Response: “Which line is London?”", tell="“Start on the y axis.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[4, 15, ""]]}]),
-        N("In this problem we draw a line graph.", "Each time and temperature is a point; titles tell the reader what the axes show.", ["Write the axis titles.", "Plot each point.", "Join in order."],
-          "Frame: “At 8:00 it is 20°C: I plot it.”", "Plot with the tool first.", "Missing the axis titles. Response: “What does each axis show?”",
-          tell="“Write both axis titles.”", reveals="Graphs table data (CCSS 5.G.A.2). Skip if overloaded.",
+        N("In this problem we read a line graph and finish it.", "Each time and temperature is 1 point on the graph.", ["Find the empty box: 10:00.", "Go up from 10:00 to the point. Go across: 24°C.", "Draw 14:00 at 32 and 16:00 at 28.", "Join in order with a ruler."],
+          "Frame: “At 14:00 it is 32°C: I draw the point.”", "Plot with the tool first.", "Reading the wrong point. Response: “Put your finger on 10:00. Go up to the line, then across.”",
+          tell="“Each row of the table is 1 point on the graph.”", reveals="Reads and graphs table data (CCSS 5.G.A.2). Skip if overloaded.",
           tools=[{"k": "coordgrid", "xmax": 5, "ymax": 35, "points": [[1, 20, ""], [2, 24, ""], [3, 30, ""], [4, 32, ""], [5, 28, ""]], "plot": True}]),
         N("In this problem Mo is wrong.", "Mo counted 3 squares as 3 km; one square is 4 km, so after 4 hours it is 12 km.", ["Interval: 4.", "Read 4 hours: 12.", "Write 4 and 12."],
           "Frame: “One square is 4 km, not 1 km.”", "Count up in 4s.", "Writing 1 and 3. Response: “Read the axis numbers.”",
@@ -229,7 +257,7 @@ _add_support(L, {
         RD(1, "1 minute", 40, "liters", 5, TANK_G([[1, 40, ""]]), "“Each line is 5 liters. After 1 minute: 40.”"),
         RD(3, "3 minutes", 30, "liters", 5, TANK_G([[3, 30, ""]]), "“At 3 minutes the line is at 30. Saad is right.”"),
         _S(["Copy the table onto 5 cards: (1, 8), (2, 6), (3, 7), (4, 9), (5, 5).", "Put a counter on each point of a grid board.", "Join the counters in order with string."],
-           ["Draw the axes, number them, write Day and Distance (km).", "Plot each point, then join them with a ruler."], "“Each row of the table is one point.”",
+           ["Go up from Day 3 to the point. Go across: 7 km.", "Draw each last point, then join them with a ruler."], "“Each row of the table is one point.”",
            [{"k": "coordgrid", "xmax": 6, "ymax": 10, "points": [[1, 8, ""], [2, 6, ""], [3, 7, ""], [4, 9, ""], [5, 5, ""]], "plot": True}, {"k": "datatable", "cols": ["Day", "Distance (km)"], "data": [[1, 8], [2, 6], [3, 7], [4, 9], [5, 5]]}]),
     ],
     "youdo": [
@@ -243,7 +271,7 @@ _add_support(L, {
         _S(["Put the ruler flat across from 11 on the side axis.", "Slide along to the blue line, then down to the month."], ["Draw a dashed line across from 11 to the blue line and down: April."],
            "“Start on the y axis. Blue is London.”", [TEMP_G([[4, 15, ""]])]),
         _S(["Make 5 cards: (1, 20), (2, 24), (3, 30), (4, 32), (5, 28).", "Put a counter on each point on a grid board.", "Join them in order with string."],
-           ["Draw the axes: Time across, Temperature (°C) up in 5s.", "Plot each point, join with a ruler."], "“Each time and temperature is one point.”",
+           ["Go up from 10:00 to the point. Go across: 24°C.", "Draw each last point, then join them with a ruler."], "“Each time and temperature is one point.”",
            [{"k": "coordgrid", "xmax": 5, "ymax": 35, "points": [[1, 20, ""], [2, 24, ""], [3, 30, ""], [4, 32, ""], [5, 28, ""]], "plot": True},
             {"k": "datatable", "cols": ["Time", "Temp (°C)"], "data": [["8:00", 20], ["10:00", 24], ["12:00", 30], ["14:00", 32], ["16:00", 28]]}]),
         _S(["Count up the side axis with a finger: 0, 4, 8, 12.", "Ruler up from 4 hours: the line is at 12, 3 squares up.", "3 squares × 4 km = 12 km."], ["Write 4 beside each square line on the axis."],
