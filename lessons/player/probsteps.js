@@ -4381,6 +4381,8 @@
     return '';
   }
   function ansVal(data, i) {
+    // steps-write "boxes": what goes in each □ of the problem line, in order, written by hand ("" = leave it to the rules below)
+    const own = data.src.write && data.src.write.boxes; if (own && own[i] && own.length === (String(data.src.prompt || '').match(/□/g) || []).length) return own[i];
     const P = data.src.prompt, sg = signAt(P, i); if (sg) return sg;   // 4 × 3 □ 3 × 4: always the true sign, whatever the slide keyed
     const v = inBox(keyVal(data, i), P, i), eq = data.model.kind === 'round' || data.model.kind === 'cmp' ? '' : sumAt(P, i), ns = nums(String(v));
     return eq && !(ns.length === 1 && ns[0] === +eq) ? fmt(+eq) : v;   // 8 × 7 = □ 7 × 8 = □: never the next answer, a tick or nothing
@@ -4389,6 +4391,20 @@
   // question, the box and its written answer (boxKey), so a changed or regenerated problem never gets another problem's answer.
   const boxKey = (P, i, v) => { let h = 5381; for (const c of String(P || '').replace(/\s+/g, ' ').trim() + '|' + i + '|' + v) h = (h * 33 ^ c.codePointAt(0)) >>> 0; return h.toString(36); };
   const BOX_SAYS = {
+    "xwkpab": "=",   // g1-minutes-in-an-hour:mastery-15 box 1
+    "jrtji3": "=",   // g1-minutes-in-an-hour:mastery-18 box 1
+    "1n563xo": "=",   // g2-compare-units-inches-feet-yards-and-centimetres:mastery-13 box 1
+    "1yd8pgy": "=",   // g2-compare-units-inches-feet-yards-and-centimetres:mastery-18 box 1
+    "14f01je": "=",   // g2-metres-centimetres-and-millimetres:mastery-12 box 1
+    "q1y0dz": "=",   // g2-metres-centimetres-and-millimetres:mastery-8 box 1
+    "1avu0w5": "=",   // g2-minutes-and-seconds:mastery-15 box 1
+    "jvchnc": "=",   // g2-minutes-and-seconds:mastery-17 box 1
+    "4df4sd": "=",   // g2-minutes-and-seconds:mastery-18 box 1
+    "13etrhi": "=",   // g2-pounds-and-pence-us-dollars-cents:mastery-14 box 1
+    "1a2kgo1": "=",   // g2-pounds-and-pence-us-dollars-cents:mastery-17 box 1
+    "k3ag8x": "=",   // g2-pounds-and-pence-us-dollars-cents:mastery-20 box 1
+    "w4rr3u": "=",   // g4-customary-capacity-cups-pints-quarts-and-gallons:mastery-8 box 1
+    "1jmrwn6": "=",   // g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds:mastery-9 box 1
     "e11f7": "2x + 3",                                    // g5-form-equations:ido-0 box 1
     "1m8atgj": "3a",                                      // g5-form-equations:ido-1 box 1
     "bzj2z8": "2n + 5",                                   // g5-form-equations:ido-2 box 1

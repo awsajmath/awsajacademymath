@@ -347,6 +347,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["red, blue, blue"],
   "goal": "We find: the repeat in the cube pattern.",
   "steps": [
    "Say the pattern: red, blue, blue.",

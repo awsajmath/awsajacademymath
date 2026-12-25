@@ -388,6 +388,7 @@
   "note": "The numbers are only in the picture; taken from the guide and key."
  },
  "youdo-8": {
+  "boxes": ["48", "48", "54"],
   "goal": "We find: Hamad's height in inches.",
   "steps": [
    "1 foot = 12 inches.",

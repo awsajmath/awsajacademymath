@@ -157,6 +157,7 @@
   "answer": "It is a right isosceles triangle."
  },
  "wedo-2": {
+  "boxes": ["B", "C", "A, D"],
   "goal": "We decide: where each triangle goes: equilateral, isosceles or scalene.",
   "steps": [
    "Count the marks on each triangle: 3, 2 or none.",
@@ -262,6 +263,7 @@
   "answer": "False: it is not a triangle, because one side is curved."
  },
  "youdo-4": {
+  "boxes": ["A", "C"],
   "goal": "We find: all the isosceles triangles.",
   "steps": [
    "Isosceles means 2 equal sides. Look for 2 marks.",

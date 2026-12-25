@@ -48,6 +48,7 @@
   "answer": "615 ÷ 4 = 153 r 3. Rashid can fill 153 bags. 3 candies are left over."
  },
  "wedo-0": {
+  "boxes": ["122 r 3", "122", "3"],
   "goal": "We find: how many full boxes and how many pencils are left over.",
   "steps": [
    "Write 735 under the bar and 6 in front.",
@@ -169,6 +170,7 @@
   "answer": "6 × 9 = 54."
  },
  "wedo-2": {
+  "boxes": ["18", "432"],
   "goal": "We find: how many bottles in 24 boxes. 6 bottles a pack, 3 packs a box.",
   "steps": [
    "Step 1: bottles in 1 box. 6 × 3 = 18. n = 18.",
@@ -268,6 +270,7 @@
   "answer": "15 × 32 = 480. There are 480 players."
  },
  "exit-1": {
+  "boxes": ["144", "48"],
   "goal": "We find: how many stickers each person gets.",
   "steps": [
    "All the stickers: 6 × 24 = 144. n = 144.",
@@ -776,6 +779,7 @@
   ]
  },
  "youdo-7": {
+  "boxes": ["6 r 4", "7", "28"],
   "goal": "We find: how much Sara pays.",
   "steps": [
    "40 ÷ 6 = 6 r 4. 6 boxes give 36 cakes.",
@@ -1231,6 +1235,7 @@
   ]
  },
  "wedo-3": {
+  "boxes": ["65", "8 r 1", "9"],
   "goal": "We find: how many pots Mrs Rose needs.",
   "steps": [
    "First find all the crayons. 13 × 5 = 65.",
@@ -2370,6 +2375,7 @@
   ]
  },
  "exit-0": {
+  "boxes": ["32 r 3", "33", "5"],
   "goal": "We find: the number of tables and the empty seats on the last table.",
   "steps": [
    "259 people sit at tables of 8. Find 259 ÷ 8.",
@@ -2656,6 +2662,7 @@
   }
  },
  "youdo-8": {
+  "boxes": ["64", "7 r 1", "8"],
   "goal": "We find: how many pots Mrs Amal needs.",
   "steps": [
    "First find all the markers. 16 × 4 = 64.",

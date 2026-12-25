@@ -227,6 +227,7 @@
   "answer": "The time is 7:40."
  },
  "ido-0": {
+  "boxes": ["7,000", "7"],
   "goal": "We find: how many candies are in the jars.",
   "steps": [
    "Each jar holds 1,000 candies.",
@@ -262,6 +263,7 @@
   }
  },
  "ido-1": {
+  "boxes": ["5,000", "5", "6,000"],
   "goal": "We find: the number the cubes show, and the next multiple of 1,000.",
   "steps": [
    "Each cube is 1,000.",
@@ -362,6 +364,7 @@
   }
  },
  "youdo-1": {
+  "boxes": ["6,000", "6"],
   "goal": "We find: how many beads are in the jars.",
   "steps": [
    "Each jar holds 1,000 beads.",

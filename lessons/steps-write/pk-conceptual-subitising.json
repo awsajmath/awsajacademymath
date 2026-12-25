@@ -103,6 +103,7 @@
   }
  },
  "wedo-0": {
+  "boxes": ["4", "8"],
   "goal": "We find: the parts and the whole.",
   "steps": [
    "Look at this part. How many?",

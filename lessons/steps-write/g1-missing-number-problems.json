@@ -262,6 +262,7 @@
   "answer": "9 = 6 + 3. 56 − 9 = 50 − 3. The missing number is 3."
  },
  "youdo-4": {
+  "boxes": ["30", "30"],
   "goal": "We find: the cost of the banana. 28 + 43 = 41 + ?.",
   "steps": [
    "Read the story two times.",

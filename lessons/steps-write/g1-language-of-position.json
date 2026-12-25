@@ -47,6 +47,7 @@
   "answer": "A has 1 fourth (quarter) shaded."
  },
  "exit-1": {
+  "boxes": ["book", "can"],
   "goal": "We find: the 2 things on each side of the ball.",
   "steps": [
    "Put your finger on the ball.",

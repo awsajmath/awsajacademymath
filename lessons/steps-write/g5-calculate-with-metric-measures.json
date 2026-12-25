@@ -508,6 +508,7 @@
   "fill": ["1.704"]
  },
  "wedo-2": {
+  "boxes": ["228", "228", "2.28"],
   "goal": "We find: the length of the lion in meters.",
   "steps": [
    "The lion is 3 times as long as the cat.",
@@ -574,6 +575,7 @@
   "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[175, "1.75 m", "r"], [121, "? cm", "g"]], "top": "296 cm"}]}, {"k": "pv", "cols": "H T O . t h", "rows": [["m", "1.75"], ["cm", "???"]], "same": true, "move": [0, 1]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[175, "175 cm", "r"], [121, "? cm", "g"]], "top": "296 cm"}]}, {"k": "gk", "p": [["eq", "296 − 175 = [?]", 38]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[175, "175 cm", "r"], [121, "121 cm", "g"]], "top": "296 cm"}]}, {"k": "gk", "p": [["eq", "296 − 175 = {b:121} cm", 38]]}]]
  },
  "youdo-8": {
+  "boxes": ["232", "232", "2.32"],
   "goal": "We find: the length of the dolphin in meters.",
   "steps": [
    "The dolphin is 4 times as long as the fish.",

@@ -350,6 +350,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["under", "chair"],
   "goal": "We find: where teddy is.",
   "steps": [
    "Look at teddy. Where is teddy?",

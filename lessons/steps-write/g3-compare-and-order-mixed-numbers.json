@@ -409,6 +409,7 @@
   }
  },
  "youdo-0": {
+  "boxes": ["3 1/2", "2 1/2"],
   "goal": "We find: the 2 mixed numbers, and < or >.",
   "steps": [
    "Blue row: 3 full bars and 1 half. This is 3 1/2.",

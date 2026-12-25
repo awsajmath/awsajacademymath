@@ -307,6 +307,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["1", "4", "5"],
   "goal": "We find: how many dots there are in all.",
   "steps": [
    "Look fast. How many red?",

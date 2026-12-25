@@ -263,6 +263,7 @@
   "fill": ["6", "8", "5"]
  },
  "youdo-4": {
+  "boxes": ["10", "300"],
   "goal": "We find: how many thousandths.",
   "steps": [
    "1 hundredth = 10 thousandths: 1/100 = 10/1000.",
@@ -588,6 +589,7 @@
   "fill": ["4", "3"]
  },
  "wedo-1": {
+  "boxes": ["206", "1000", "2", "0", "6"],
   "goal": "We find: the fraction, and its tenths, hundredths and thousandths.",
   "steps": [
    "2 tenths: 2/10 = 200/1000.",
@@ -622,6 +624,7 @@
   "fill": ["6", "6", "206"]
  },
  "youdo-2": {
+  "boxes": ["352", "1000", "3", "5", "2"],
   "goal": "We find: the fraction, and its tenths, hundredths and thousandths.",
   "steps": [
    "3 tenths: 3/10 = 300/1000.",

@@ -163,6 +163,7 @@
   "fill": ["225"]
  },
  "wedo-2": {
+  "boxes": ["48", "48"],
   "goal": "We decide: is 60% of 80 equal to 80% of 60?",
   "steps": [
    "60% of 80: 10% is 80 ÷ 10 = 8. 60% is 6 parts: 6 × 8.",
@@ -453,6 +454,7 @@
   "fill": ["half"]
  },
  "youdo-7": {
+  "boxes": ["2", "2"],
   "goal": "We decide: is 20% of 10 equal to 10% of 20?",
   "steps": [
    "20% of 10: 10% is 10 ÷ 10 = 1. 20% is 2 parts: 2 × 1.",

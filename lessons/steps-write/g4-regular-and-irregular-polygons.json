@@ -146,6 +146,7 @@
   "answer": "A hexagon has 6 sides."
  },
  "wedo-0": {
+  "boxes": ["A", "C", "D", "A", "D"],
   "goal": "We find: the shapes with acute angles and the shapes with parallel lines.",
   "steps": [
    "A and C: an angle is smaller than the paper corner. Acute.",
@@ -191,6 +192,7 @@
   }
  },
  "wedo-1": {
+  "boxes": ["A", "C", "B", "D"],
   "goal": "We find: which shapes are regular and which are irregular.",
   "steps": [
    "A: hexagon, equal sides and equal angles. Regular.",
@@ -304,6 +306,7 @@
   "answer": "b) all sides equal and all angles equal."
  },
  "youdo-3": {
+  "boxes": ["A", "C"],
   "goal": "We find: all the regular polygons.",
   "steps": [
    "A: square, equal sides and equal angles. Regular.",

@@ -283,6 +283,7 @@
   }
  },
  "wedo-2": {
+  "boxes": ["7", "27", "27", "27"],
   "goal": "We find: what repeats when we start at 7 and add 5.",
   "steps": [
    "17 + 5 = 22, 22 + 5 = 27, 27 + 5 = 32.",

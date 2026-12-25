@@ -73,6 +73,7 @@
   "answer": "The triangles are A and C, and the squares are B and D."
  },
  "ido-1": {
+  "boxes": ["3", "4"],
   "goal": "We find: the sorting rule.",
   "steps": [
    "Write the number of sides next to each shape.",

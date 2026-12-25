@@ -338,6 +338,7 @@
   }
  },
  "youdo-3": {
+  "boxes": ["2", "3", "5", "7", "11", "4", "6", "8", "9", "10"],
   "goal": "We find: 5 prime numbers and 5 composite numbers.",
   "steps": [
    "Prime: exactly 2 factors. Composite: more than 2.",
@@ -401,6 +402,7 @@
   "fill": ["29", "29", "29", "29"]
  },
  "exit-0": {
+  "boxes": ["2", "1", "31"],
   "goal": "We decide: is 31 prime?",
   "steps": [
    "A prime has exactly 2 factors.",
@@ -476,6 +478,7 @@
   }
  },
  "youdo-5": {
+  "boxes": ["3", "3", "5"],
   "goal": "We find: the prime factors of 45 with a factor tree.",
   "steps": [
    "Split 45: 45 = 9 × 5.",
@@ -509,6 +512,7 @@
   "fill": ["3", "3"]
  },
  "youdo-7": {
+  "boxes": ["7", "23", "11", "19"],
   "goal": "We find: 2 pairs of prime numbers that add to 30.",
   "steps": [
    "List the primes to 30: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.",

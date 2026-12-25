@@ -347,6 +347,7 @@
   "note": "Open task: any 2 colors are right when all 3 boxes are the same."
  },
  "exit-0": {
+  "boxes": ["red, blue"],
   "goal": "We find: a way to color a necklace.",
   "steps": [
    "Pick 2 colors. We pick red and blue.",

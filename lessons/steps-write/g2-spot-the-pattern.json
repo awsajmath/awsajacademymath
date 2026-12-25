@@ -269,6 +269,7 @@
   "answer": "False. 548 + 30 = 578."
  },
  "youdo-6": {
+  "boxes": ["782", "782", "762", "762", "769"],
   "goal": "We find: where we end.",
   "steps": [
    "Start at 482. 4 hundreds + 3 hundreds = 7 hundreds: 782.",

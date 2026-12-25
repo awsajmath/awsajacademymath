@@ -338,6 +338,7 @@
   }
  },
  "youdo-5": {
+  "boxes": ["1", "6", "2", "6"],
   "goal": "We find: a unit fraction and a non-unit fraction with denominator 6.",
   "steps": [
    "Write 6 on the bottom of both fractions.",

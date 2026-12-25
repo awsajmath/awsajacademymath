@@ -605,6 +605,7 @@
   "fill": ["8 cm"]
  },
  "youdo-7": {
+  "boxes": ["part", "4"],
   "goal": "We find: why Reem is wrong, and the missing side.",
   "steps": [
    "The bottom is the whole width: 13 cm.",

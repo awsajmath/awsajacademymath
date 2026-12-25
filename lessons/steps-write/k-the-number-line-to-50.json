@@ -96,6 +96,7 @@
   }
  },
  "ido-1": {
+  "boxes": ["30", "40", "1s"],
   "goal": "We find: the missing numbers, the first and last number, and what it goes up in.",
   "steps": [
    "Each mark is 1 more. It goes up in 1s.",

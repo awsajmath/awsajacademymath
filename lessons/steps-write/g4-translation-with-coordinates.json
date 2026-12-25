@@ -497,6 +497,7 @@
   "fill": ["(2, 8)"]
  },
  "youdo-12": {
+  "boxes": ["y", "6", "6"],
   "goal": "We find: why Mona is wrong, and we find the new point.",
   "steps": [
    "Mona added 4 to x. That moves the point 4 right, not up.",
@@ -526,6 +527,7 @@
   "fill": ["(6, 6)"]
  },
  "youdo-7": {
+  "boxes": ["x", "8", "8"],
   "goal": "We find: why Ahmed is wrong, and we find the new point.",
   "steps": [
    "Ahmed added 5 to y. That moves the point 5 up, not right.",

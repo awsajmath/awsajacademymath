@@ -47,6 +47,7 @@
   "answer": "481 rounds to 500."
  },
  "exit-0": {
+  "boxes": ["quarter", "counterclockwise"],
   "goal": "We find: the size and the direction of the turn.",
   "steps": [
    "The gray arrow is the start, up. The red arrow is the end, left.",

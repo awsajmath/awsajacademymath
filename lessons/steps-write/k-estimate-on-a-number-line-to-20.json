@@ -175,6 +175,7 @@
   }
  },
  "wedo-2": {
+  "boxes": ["12", "13"],
   "goal": "We find: 2 numbers between 10 and 15.",
   "steps": [
    "Between means after 10 and before 15.",
@@ -388,6 +389,7 @@
   }
  },
  "youdo-3": {
+  "boxes": ["17", "18"],
   "goal": "We find: 2 numbers between 15 and 20.",
   "steps": [
    "Between means after 15 and before 20.",

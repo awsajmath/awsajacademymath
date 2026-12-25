@@ -69,6 +69,7 @@
   }
  },
  "ido-1": {
+  "boxes": ["16", "16", "64"],
   "goal": "We find: 4³.",
   "steps": [
    "4³ means 4 × 4 × 4.",
@@ -111,6 +112,7 @@
   }
  },
  "ido-2": {
+  "boxes": ["64", "64", "512"],
   "goal": "We find: 8³ in 2 steps.",
   "steps": [
    "8³ means 8 × 8 × 8.",
@@ -153,6 +155,7 @@
   }
  },
  "wedo-0": {
+  "boxes": ["9", "9", "27"],
   "goal": "We find: 3³, counting 1 layer and then all the layers.",
   "steps": [
    "3³ means 3 × 3 × 3.",
@@ -375,6 +378,7 @@
   }
  },
  "youdo-2": {
+  "boxes": ["25", "25", "125"],
   "goal": "We find: 5³ in 2 steps.",
   "steps": [
    "5³ means 5 × 5 × 5.",
@@ -417,6 +421,7 @@
   }
  },
  "youdo-3": {
+  "boxes": ["36", "36", "216"],
   "goal": "We find: 6³ in 2 steps.",
   "steps": [
    "6³ means 6 × 6 × 6.",

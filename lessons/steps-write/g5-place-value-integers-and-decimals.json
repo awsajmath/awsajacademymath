@@ -226,6 +226,7 @@
   "answer": "The number is 50.38."
  },
  "youdo-2": {
+  "boxes": ["5", "5", "0"],
   "goal": "We find: why Rashid is wrong.",
   "steps": [
    "4.5 = 4 ones and 5 tenths.",

@@ -370,6 +370,7 @@
   }
  },
  "wedo-1": {
+  "boxes": ["0", "2", "4", "6", "8"],
   "goal": "We find: the even numbers from 0 to 20.",
   "steps": [
    "Count in 2s. Each number is 2 more.",
