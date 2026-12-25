@@ -92,7 +92,7 @@
 .hm-alinks{display:flex;gap:4px}
 .hm-alinks a{display:inline-flex;align-items:center;min-height:48px;padding:0 12px;border-radius:10px;font-size:16px;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .hm-alinks small{font-size:14px;color:var(--ink-2)}
-.hm-alinks:has(.hm-amin){flex-wrap:wrap}.hm-amin{display:flex;flex:1 0 100%;align-items:center;gap:4px}.hm-amin small{font-weight:700;margin-right:4px;white-space:nowrap}
+.hm-alinks:has(.hm-amin){display:grid;grid-template-columns:repeat(4,max-content)}.hm-amin{display:flex;grid-column:1/-1;align-items:center;gap:4px}.hm-amin small{font-weight:700;margin-right:4px;white-space:nowrap}
 .hm-cal{position:fixed;inset:0;z-index:9995;background:var(--bg);color:var(--ink);display:flex;flex-direction:column}
 .hm-cal .hm-ph{background:var(--paper);flex-wrap:wrap}
 .hm-cal .hm-ph>b{flex:0 0 auto}
@@ -103,7 +103,7 @@
 .hm-calwk .hm-sub2{margin:8px 0}
 .hm-calrail b{display:block;font-size:20px}
 .hm-calrail small{font-size:14px;color:var(--ink-2)}
-@media (max-width:700px){.hm-calb{padding:10px 12px 30px}.hm-calwk{grid-template-columns:1fr}.hm-arow{grid-template-columns:44px 1fr}.hm-alinks{grid-column:2}}
+@media (max-width:700px){.hm-amin{flex-wrap:wrap;width:0;min-width:100%}.hm-amin small{flex:1 0 100%}.hm-alinks:has(.hm-amin) a{padding:0 8px;font-size:15px}.hm-calb{padding:10px 12px 30px}.hm-calwk{grid-template-columns:1fr}.hm-arow{grid-template-columns:44px 1fr}.hm-alinks{grid-column:2}}
 @media print{html.hm-cal-open body>*:not(#maCalHost){display:none!important}html.hm-cal-open .hm-cal{position:static}html.hm-cal-open .hm-calb{overflow:visible}html.hm-cal-open .hm-cal .hm-btn,html.hm-cal-open .hm-x{display:none}}
 /* Print today's pack (Simplify 4, mockup handoff/simplify/04-print-pack.png) */
 .hm-acts{flex-wrap:nowrap}
