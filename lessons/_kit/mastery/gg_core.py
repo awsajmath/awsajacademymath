@@ -41,10 +41,10 @@ def bars1(s):
     T = [t for t in s.T if not (t['k'] == 'barmodel' and t.get('groups') == 1)]; T = T if len(T) > 1 else s.T
     return [dict(t, fits=f'{s.sm[0]} = ?') if t['k'] == 'barmodel' and (s.t.startswith('Write <') or 'Use a.m. or p.m.' in s.t) else t for t in T]
 def prob(s, done=0, pic=False):
-    s.T = bars1(s); return finish(s, P(s.two if done and s.two else s.t, s.st, s.a, s.T, (s.sy, dot_(s.eqn(f'[{s.a}]'))), (s.mk, s.se), q=s.q, done=done, pic=svg(130, s.drawn) if done and s.drawn else svg(100, s.pic) if pic and s.pic else ''), dot_(s.fin))
+    s.T = bars1(s); return finish(s, P(s.two if done and s.two else s.t, s.st, s.a, s.T, (s.sy, dot_(s.eqn(f'[{s.a}]'))), (s.mk, s.se), q=s.q, done=done, pic=svg(130, s.drawn or s.C[0][2]) if done and (s.drawn or getattr(s, 'C', None)) else svg(100, s.pic) if pic and s.pic else ''), dot_(s.fin))
 def right(s, who, ok, done=0):
     w, why = s.w; assert w != s.a, s.fin; y = 'My answer is the same.' if ok else f'{who} {why}.'
-    p = P(f'{who} says {dot_(s.eqn(s.a if ok else w))} Is {who} right?', [f'Solve it yourself: {s.eqn("[[" + s.a + "]]")}', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'], f'Yes. {dot_(s.fin)}' if ok else f'No. {dot_(s.fin)} {y}',
+    p = P(f'{who} says {dot_(s.eqn(s.a if ok else w))} Is {who} right?', [f'Solve it yourself: {getattr(s, "sol", None) or s.eqn("[[" + s.a + "]]")}', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'], f'Yes. {dot_(s.fin)}' if ok else f'No. {dot_(s.fin)} {y}',
           s.T, ('I solve it myself. / Then I compare.', f'{dot_(s.eqn("[" + s.a + "]"))} / {who} is [{"right" if ok else "not right"}].'), (s.mk, s.se), q=True, done=done)
     return finish(s, p, f'So {dot_(s.fin)} {who} is {"right" if ok else "not right"}.' if '=' in s.fin else p['ans'])
 def chA(s): return chart(s.title, s.ex or s.t, [(t, w, svg(140, v)) for t, w, v in s.C], s.bad, s.say)
@@ -72,10 +72,11 @@ def rings(n, k, W=212, H=126, c=(LB, B5), foot=None):
         o += f'<rect x="{x - w / 2:.1f}" y="{y - h / 2:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{min(w, h) * .4:.1f}" fill="#fff" stroke="{BL}" stroke-width="2"/>'
         for j in range(k): a, b = divmod(j, m); L = min(m, k - a * m); o += f'<circle cx="{x + (b - (L - 1) / 2) * q:.1f}" cy="{y + (a - (R - 1) / 2) * q:.1f}" r="{q * .36:.1f}" fill="{O5}" stroke="#222" stroke-width="1"/>'
     return o + (tx(110, H + 20, foot, 17) if foot else '')
-def bar(k, each, whole, q=None, y=50, foot=None, c=LB):
+GROUPING = []          # stories with a known size of 1 group (gg_times fills it): the bar has parts of that size
+def bar(k, each, whole, q=None, y=50, foot=None, c=LB, nc=BL, wc='#111', fc=OR):
     """k equal parts with the whole over them; q = 'e' or 'w': the number we do not know"""
     w = 200 / k; t = '?' if q == 'e' else str(each); z = min(20, w / max(1, len(t)) * 1.35)
-    return top(10, 210, y - 6, '?' if q == 'w' else str(whole), q=q == 'w') + ''.join(rect(10 + i * w, w, y, 40, YE if q == 'e' and not i else c, t if q != 'e' or not i else '', '#111' if q == 'e' else BL, round(max(10, z), 1)) for i in range(k)) + (tx(110, y + 64, foot, 16, OR) if foot else '')
+    return top(10, 210, y - 6, '?' if q == 'w' else str(whole), q=q == 'w', c=wc) + ''.join(rect(10 + i * w, w, y, 40, YE if q == 'e' and not i else c, t if q != 'e' or not i else '', '#111' if q == 'e' else nc, round(max(10, z), 1)) for i in range(k)) + (tx(110, y + 64, foot, 16, fc) if foot else '')
 def line(p, lab, y=74, ends=(), c=None, z=17):
     """an open number line: points p (their words), jumps `lab` between them, evenly spaced"""
     N = len(p); x = [26 + i * 168 / max(1, N - 1) for i in range(N)]; o = f'<path d="M8 {y}H212" stroke="#222" stroke-width="2.2"/>'
@@ -109,7 +110,8 @@ def types(r):
         raise SystemExit('no numbers')
     easy = lambda L: sorted(L, key=lambda s: s.lv)
     def calc(mk, chart_=lambda s: True, name=None):
-        c = pick(mk, chart_); f = easy([pick(mk) for _ in range(6)]); return dict(name=name or c.title, chart=chA(c), finish=[prob(f[0], 1, True), prob(f[1], 0, True)], own=[prob(s) for s in f[2:]])
+        c = pick(mk, chart_); f = easy([pick(mk) for _ in range(6)]); ti = lambda s: [re.sub(r'\d+', '#', x[0]) for x in s.C]; f.sort(key=lambda s: ti(s) != ti(c))          # the same way as the chart comes first, on the front
+        return dict(name=name or c.title, chart=chA(c), finish=[prob(f[0], 1, True), prob(f[1], 0, True)], own=[prob(s) for s in f[2:]])
     def check(mk, chart_=lambda s: True):
         ok = lambda s: s.w and s.w[0] not in ('0', s.a) and s.w[0]; oks = [False, True] + r.sample([False, True, True, False], 4)
         def tag(): s = mk(); s and s.__dict__.update(key=('R',) + s.key); return s
@@ -117,6 +119,8 @@ def types(r):
     def stories(name, L, mk):
         """L = 7 or more stories; mk(story) = its Q. The shortest go on the front"""
         L = L[:]; r.shuffle(L); L = sorted(L[:7], key=lambda t: len(t[0] + t[1])); L = [L[2], L[0], L[1]] + L[3:]; x = [pick(lambda: mk(t)) for t in L]; f = x[1:3] + easy(x[3:7])
+        if len({s.C[1][0] for s in x}) > 1 and all(s.C[1][0] in NM.values() for s in x):          # + and − (or × and ÷) in one set: one name for the step, so that the steps follow the cards
+            for s in x: s.st = [t.replace(f'{s.C[1][0]}: ', 'Work it out: ', 1) if i == 1 else t for i, t in enumerate(s.st)]; s.C = [s.C[0], ('Work it out', *s.C[1][1:]), *s.C[2:]]
         return dict(name=name, chart=chA_(x[0], name), finish=[prob(f[0], 1), prob(f[1])], own=[prob(s) for s in f[2:]])
     chA_ = lambda s, name: chart(name, s.two or s.t, [(t, w, svg(130, v)) for t, w, v in s.C], s.bad, s.say)
     return pick, calc, check, stories
@@ -132,23 +136,25 @@ WHY = {'+': 'I put 2 amounts together, / so I add.', '-': 'I know the whole and 
 NM = {'+': 'Add', '-': 'Subtract', '>': 'Subtract', '×': 'Multiply', '÷': 'Divide'}
 def story(t, op, a, b, col=None, why=None):
     """t = (story, question, unit); a op b. For ×: a groups of b"""
-    r = {'+': a + b, '-': a - b, '>': a - b, '×': a * b, '÷': a // b}[op]; sg = {'-': M, '>': M}.get(op, op); e = f'{n_(a)} {sg} {n_(b)}'; u = t[2]; A = UQ(r, u); N = NM[op]; F = bars(op, a, b, r)
+    r = {'+': a + b, '-': a - b, '>': a - b, '×': a * b, '÷': a // b}[op]; sg = {'-': M, '>': M}.get(op, op); e = f'{n_(a)} {sg} {n_(b)}'; u = t[2]; A = UQ(r, u); N = NM[op]; grp = t in GROUPING; F = bars(op, a, b, r, grp); T_ = TO('-' if op == '>' else op, a, b, r)
+    if grp: T_ = [dict(k='barmodel', mode='group', total=a, each=b, groups='?', answer=r)] + ([dict(k='equalgroups', groups='?', each=b, total=a, answer=r), dict(k='sharemat', total=a, each=b, mode='group')] if a <= 60 and b <= 10 else [])
     if op == '×': mk = [f'Make {a} groups. Put {b} counters in each group.', 'Put the groups together.', 'Count or multiply.'] if r <= 60 else [f'Make {a} groups of {b} with 10s and 1s blocks.', 'Put the groups together.', 'Count the tens, then the ones.']; se = [f'Draw a bar with {a} equal parts.', f'Write {b} in each part.', 'Find the whole.']
-    elif op == '÷': mk = [f'Take {a} counters.', f'Make equal groups with {b}.', 'Count.']; se = [f'Draw a bar for {a}.', f'Divide by {b}.', 'Read the answer.']
+    elif op == '÷': mk = [f'Take {a} counters.', f'Make groups of {b}.' if grp else f'Share them into {b} equal groups.', 'Count the groups.' if grp else 'Count 1 group.']; se = [f'Draw a bar for {a}.', f'Draw parts of {b}.' if grp else f'Cut it into {b} equal parts.', 'Count the parts.' if grp else 'Find 1 part.']
     elif op == '>': mk = [f'Make {n_(a)} and {n_(b)}.', 'Put one under the other.', 'Find how much is extra.']; se = [f'Draw 2 bars: {n_(a)} and {n_(b)}.', 'Line them up on the left.', 'The extra part is the difference.']
     else: mk = [f'Make {n_(a)} with 10s and 1s blocks.', f'{"Add" if op == "+" else "Take away"} {n_(b)}.', 'Read the number you have now.']; se = ['Draw a bar with 2 parts.', f'Write {n_(a)} and {n_(b)} on it.', 'Put ? on the part you do not know.']
-    col = col or {'+': 'Color the {b:first amount} and the {o:second amount}. Draw a bar.', '-': 'Color the {b:whole amount} and the {o:part} we know. Draw a bar.', '>': 'Color the {b:bigger} and the {o:smaller} amount. Draw 2 bars.', '×': 'Color the {b:groups} and {o:how many in each}. Draw equal parts.', '÷': 'Color the {b:whole} and the {o:number we divide by}.'}[op]
+    col = col or {'+': 'Color the {b:first amount} and the {o:second amount}. Draw a bar.', '-': 'Color the {b:whole amount} and the {o:part} we know. Draw a bar.', '>': 'Color the {b:bigger} and the {o:smaller} amount. Draw 2 bars.', '×': 'Color the {b:groups} and {o:how many in each}. Draw equal parts.', '÷': 'Color the {b:whole} and {o:how many in each group}. Draw the groups.' if grp else 'Color the {b:whole} and {o:how many groups}. Draw equal parts.'}[op]
     why = why or {'+': 'We put 2 amounts together, so we {y:add}.', '-': 'We know the whole and one part, so we {y:subtract}.', '>': 'We want the {y:difference}, so we subtract.', '×': 'The groups are equal, so we {y:multiply}.', '÷': 'The groups are equal, so we {y:divide}.'}[op]
-    return Q(t=words(t, a, b, False), two=words(t, a, b, True), q=True, st=['Read and color.', f'{N}: {e} = [[{n_(r)}]]', f'Write the unit: [[{A}]]'], a=A, fin=f'The answer is {A}', sm=(e, n_(r)), T=TO('-' if op == '>' else op, a, b, r), sy=WHY[op], mk=mk, se=se, F=F, title='Solve a word problem',
+    return Q(t=words(t, a, b, False), two=words(t, a, b, True), q=True, st=['Read and color.', f'{N}: {e} = [[{n_(r)}]]', f'Write the unit: [[{A}]]'], a=A, fin=f'The answer is {A}', sm=(e, n_(r)), T=T_, sy=WHY[op], mk=mk, se=se, F=F, title='Solve a word problem',
              C=[('Read and color', col, F[0]), (N, why, lines((e, '#111'), (f'= {n_(r)}', '#111', 1), z=28, y=50, g=50)), ('Write the unit', f'Look at the question again. The answer is {{y:{A}}}. {{g:✓}}', F[1])], bad=f'Do not stop at the number. Write {A}.' if u != 'QR' else f'Do not forget the money. Write {A}.', say=f'“{e} = {n_(r)}. The answer is {A}.”', key=('W', op, a, b))
-def bars(op, a, b, r):
+def bars(op, a, b, r, grp=False):
     if op == '+': return two_bar(a, b, r, 54, 'w'), two_bar(a, b, r, 54)
     if op == '-':                                           # what is taken away is orange, on the right
         k = max(56, min(144, 200 * r / a)); f = lambda t, c: rect(10, k, 54, 38, c, t, '#111') + rect(10 + k, 200 - k, 54, 38, LO, n_(b), OR) + top(10, 210, 48, n_(a), c=BL); return f('?', YE), f(n_(r), LB)
     if op == '>':
         k = max(70, min(150, 200 * b / a)); f = lambda t: rect(10, 200, 28, 34, LB, n_(a), BL) + rect(10, k, 70, 34, LO, n_(b), OR) + f'<rect x="{10 + k:.1f}" y="70" width="{200 - k:.1f}" height="34" fill="{YE}" stroke="#222" stroke-dasharray="5 4"/>' + tx(110 + k / 2, 93, t, min(19, (190 - k) / max(1, len(t)) / .55)); return f('?'), f(n_(r))
-    if op == '×': return (bar(a, b, r, 'w', foot=f'{a} groups of {b}'), bar(a, b, r, foot=f'{a} groups of {b}')) if a <= 10 else (bar(b, a, r, 'w', foot=f'{a} × {b}'), bar(b, a, r, foot=f'{a} × {b}'))
-    if b <= 10: return bar(b, r, a, 'e', foot=f'{a} ÷ {b}'), bar(b, r, a, foot=f'{a} ÷ {b}')
+    if op == '×': return (bar(a, b, r, 'w', foot=f'{a} groups of {b}', c=LO, nc=OR, fc=BL), bar(a, b, r, foot=f'{a} groups of {b}', c=LO, nc=OR, fc=BL)) if a <= 10 else (bar(b, a, r, 'w', foot=f'{a} × {b}'), bar(b, a, r, foot=f'{a} × {b}'))
+    if grp: return bar(r, b, a, c=LO, nc=OR, wc=BL, foot=f'How many groups of {b}?'), bar(r, b, a, c=LO, nc=OR, wc=BL, foot=f'{r} groups of {b}')
+    if b <= 10: return bar(b, r, a, 'e', foot=f'{b} equal parts', c=LO, wc=BL), bar(b, r, a, foot=f'{b} equal parts', c=LO, nc='#111', wc=BL)
     return bar(r, b, a, 'w'), bar(r, b, a)
 
 

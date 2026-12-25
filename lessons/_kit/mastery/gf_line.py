@@ -17,7 +17,7 @@ class Seq(K):
     def sq(s): return s.text()
     def fin(s): return f'The missing number is {s.a}'
     def j(s): i = 0 if s.i > 1 else 2; return s.L[i], s.L[i + 1]                       # 2 numbers side by side that we can see
-    def how(s): x, y = s.j(); p, q = n(s.L[s.i - 1]), n(s.L[s.i + 1]); return [f'Each jump: {n(y)} {M} {n(x)} = [[{s.st}]]', f'Jump: {p} + {s.st} = [[{s.a}]]', f'Check: {s.a} + {s.st} = [[{q}]]']
+    def how(s): x, y = s.j(); p, q = n(s.L[s.i - 1]), n(s.L[s.i + 1]); return [f'Find the jump: {n(y)} {M} {n(x)} = [[{s.st}]]', f'Make 1 jump: {p} + {s.st} = [[{s.a}]]', f'Check: {s.a} + {s.st} = [[{q}]]']
     def say(s): return 'I find how much each jump is. / Then I make 1 jump.'
     def cv(s): return ([f'Put the numbers you know on cards, in order.', 'Leave a space for the missing card.', 'Say the numbers. What comes next?'], ['Draw a number line with 5 marks.', 'Write the numbers you know.', 'Draw the jumps. They are all equal.'])
     def tools(s): return [nl(s.L[0], s.L[-1], s.st, marks=[dict(at=s.r, show='?', answer=s.a)]), dict(k='countingstick', **{'from': s.L[0]}, step=s.st, ask=[s.i], answer=s.r)]
@@ -27,7 +27,7 @@ class Seq(K):
     def figs(s): return s.line(), s.line(False, range(4))
     def cards(s):
         x, y = s.j(); k = s.L.index(x); p = n(s.L[s.i - 1])
-        return [('Find the jump', f'Look at 2 numbers side by side. From {{b:{n(x)}}} to {{b:{n(y)}}} is {{o:{s.st}}}.', s.line(True, [k])), ('Make 1 jump', f'{p} + {{o:{s.st}}} = {{y:{s.a}}}.', s.line(False, [s.i - 1])), ('Check', f'{{y:{s.a}}} + {{o:{s.st}}} = {n(s.L[s.i + 1])}. {{g:✓}}', s.line(False, range(4)))], (f'Do not count on in 1s. Find the jump first.' if s.st > 1 else 'Look at the number before and the number after.'), f'“Each jump is {s.st}. The missing number is {s.a}.”'
+        return [('Find the jump', f'Look at 2 numbers side by side. From {{b:{n(x)}}} to {{b:{n(y)}}} is {{o:{s.st}}}.', s.line(True, [k])), ('Make 1 jump', f'{p} + {{o:{s.st}}} = {{y:{s.a}}}.', s.line(False, [s.i - 1])), ('Check', f'{{y:{s.a}}} + {{o:{s.st}}} = {n(s.L[s.i + 1])}. {{g:✓}}', s.line(False, range(4)))], (f'Do not count on by 1s. Find the jump first.' if s.st > 1 else 'Look at the number before and the number after.'), f'“Each jump is {s.st}. The missing number is {s.a}.”'
 
 class Each(K):
     """a line from a to b in k equal parts: how much is 1 part?"""
@@ -38,7 +38,7 @@ class Each(K):
     def text(s): return f'A number line goes from {n(s.A)} to {n(s.B)}. It has {s.k} equal parts. How big is each part?'
     def sq(s): return s.text()
     def fin(s): return f'Each part is worth {s.a}'
-    def how(s): return [f'How long is the line? {n(s.B)} {M} {s.A} = [[{n(s.d)}]]'.replace('How long is the line?', 'The line:'), f'{s.k} jumps of [[{s.a}]] make {n(s.d)}', f'Each part is worth [[{s.a}]]']
+    def how(s): return [f'Look at the 2 ends: {n(s.B)} {M} {n(s.A)} = [[{n(s.d)}]]', f'Count the parts: [[{s.k}]] spaces', f'Share the line: {s.k} jumps of [[{s.a}]] make {n(s.d)}']
     def say(s): return 'I find how long the line is. / I share it into equal parts.'
     def cv(s): return ([f'Cut a paper strip into {s.k} equal parts.', f'Write {n(s.A)} at the start and {n(s.B)} at the end.', 'Count on in equal jumps. Do you land on the end?'], [f'Draw a line with {s.k} equal parts.', f'Write {n(s.A)} at the start and {n(s.B)} at the end.', 'Try a jump. Do you land on the end?'])
     def tools(s): return [nl(s.A, s.B, s.r), dict(k='barmodel', mode='share', total=s.d, groups=s.k, each='?', answer=s.r)]
@@ -57,7 +57,7 @@ class Half(K):
     def text(s): return f'What number is halfway between {n(s.A)} and {n(s.B)}?'
     def sq(s): return s.text()
     def fin(s): return f'The halfway number is {s.a}'
-    def how(s): return [f'Space: {n(s.B)} {M} {s.A} = [[{s.d}]]', f'Half of {s.d} is [[{s.h}]]', f'Add: {s.A} + {s.h} = [[{s.a}]]']
+    def how(s): return [f'Find the space: {n(s.B)} {M} {n(s.A)} = [[{s.d}]]', f'Cut it in half: half of {s.d} is [[{s.h}]]', f'Add half: {s.A} + {s.h} = [[{s.a}]]']
     def say(s): return 'Halfway is in the middle. / It is the same distance from both ends.'
     def cv(s): return ([f'Write {n(s.A)} and {n(s.B)} on the ends of a paper strip.', 'Fold the strip in half.', 'Write the number on the fold.'], [f'Draw a number line from {n(s.A)} to {n(s.B)}.', 'Make a mark in the middle.', 'Make 2 equal jumps.'])
     def tools(s): return [dict(k='estimateline', **{'from': s.A, 'to': s.B}, n=s.r, half=True), nl(s.A, s.B, s.h, marks=[s.r])]
@@ -77,7 +77,7 @@ class Near(K):
     def sq(s): return s.text()
     def fill(s, x): return f'{s.v} is closer to {x}'
     def fin(s): return s.fill(s.a)
-    def how(s): return [f'Halfway is [[{s.h}]]', f'{s.v} is [[{"less" if s.v < s.h else "more"}]] than {s.h}', f'It is closer to [[{s.a}]]']
+    def how(s): return [f'Find halfway: [[{s.h}]]', f'Mark the number: {s.v} is [[{"less" if s.v < s.h else "more"}]] than {s.h}', f'Pick the closer end: [[{s.a}]]']
     def say(s): return 'I find the halfway number. / Is my number before it or after it?'
     def cv(s): return ([f'Write {n(s.A)} and {n(s.B)} on the ends of a paper strip.', f'Fold it in half. The fold is {s.h}.', f'Put {s.v} on the strip.'], [f'Draw a number line from {n(s.A)} to {n(s.B)}.', f'Mark {s.h} in the middle.', f'Mark {s.v}. Which end is closer?'])
     def tools(s): return [dict(k='estimateline', **{'from': s.A, 'to': s.B}, n=s.v, half=True), nl(s.A, s.B, s.w // 10, marks=[s.v]), dict(k='rounding', n=s.v, to=s.w)]
@@ -99,7 +99,7 @@ class Est(K):
     def text(s): return f'Estimate {s.e}. Use the closest hundreds.'
     def sq(s): return f'{s.f} = ?'
     def fin(s): return f'{s.e} is about {s.a}'
-    def how(s): return [f'{s.A} is close to [[{s.x}]]', f'{s.B} is close to [[{s.y}]]', f'{"Add" if s.o == "+" else "Subtract"}: {s.f} = [[{s.a}]]']
+    def how(s): return [f'Look at each number: about [[{s.x}]] and [[{s.y}]]', f'{"Add" if s.o == "+" else "Subtract"} the hundreds: {s.f} = [[{s.a}]]', f'Say “about”: {s.e} is about [[{s.a}]]']
     def say(s): return 'I use the closest hundreds. / They are easy numbers.'
     def cv(s): return ([f'Put {s.A} and {s.B} on number cards.', 'Put a hundreds card on top of each one.', f'{"Add" if s.o == "+" else "Subtract"} the hundreds.'], [f'Draw a number line in hundreds. Mark {s.A} and {s.B}.', 'Circle the closest hundred for each one.', f'{"Add" if s.o == "+" else "Subtract"} the hundreds.'])
     def tools(s): return [dict(k='rounding', n=s.A, to=100), nl(0, max(s.x, s.r), 100, jumps=[[s.x, s.r, s.S + str(s.y)]]), bm('?', [s.x, s.y], s.r) if s.o == '+' else bm(s.x, [s.y, '?'], s.r)]
@@ -116,13 +116,13 @@ class EstW(W):
     def ok(s): return Est(s.p, s.q_, s.o).ok()
     def words(s, c):
         f = lambda x: re.sub(r'(QR )?\{([ab])\}( (?:km|cm|m|L|g)\b)?', lambda m: (lambda v: '{' + ('b' if m[2] == 'a' else 'o') + ':' + v + '}' if c else v)((m[1] or '') + str(s.p if m[2] == 'a' else s.q_) + (m[3] or '')), x); return f(s.t[0]) + ' ' + ('{y:' + s.t[1] + '}' if c else s.t[1])
-    def how(s): return [f'Hundreds: [[{n(s.A)}]] and [[{n(s.B)}]]', f'{s.N}: {s.f} = [[{n(s.r)}]]', f'Unit: [[{s.a}]]']
+    def how(s): return [f'Read and color: about [[{n(s.A)}]] and [[{n(s.B)}]]', f'Estimate: {s.f} = [[{n(s.r)}]]', f'Write the unit: [[{s.a}]]']
     def tools(s): return [dict(k='rounding', n=s.p, to=100)] + W.tools(s)[:1]
     def cv(s): return Est(s.p, s.q_, s.o).cv()
-    def chart(s, name): e = Est(s.p, s.q_, s.o); return chart(name, s.words(True), [('Read and color', f'The word “about” asks for an estimate. {{b:{s.p}}} is close to {{y:{e.x}}}. {{o:{s.q_}}} is close to {{y:{e.y}}}.', svg(130, e.two())), (s.N, f'{"We put 2 amounts together" if s.o == "+" else "We take a part away"}, so we {{y:{s.N.lower()}}}.', svg(130, lines((s.f, '#111'), (f'= {n(s.r)}', '#111', 1), z=28, y=50, g=50))), ('Write the unit', f'The answer is about {{y:{s.a}}}. {{g:✓}}', svg(130, s.bar(q=False)))], 'The question says <b>about</b>. Use the closest hundreds, not the exact numbers.', f'“{s.f} = {n(s.r)}. The answer is about {s.a}.”')
+    def chart(s, name): e = Est(s.p, s.q_, s.o); return chart(name, s.words(True), [('Read and color', f'The word “about” asks for an estimate. {{b:{s.p}}} is close to {{y:{e.x}}}. {{o:{s.q_}}} is close to {{y:{e.y}}}.', svg(130, e.two())), ('Estimate', f'{"We put 2 amounts together" if s.o == "+" else "We take a part away"}, so we {{y:{s.N.lower()}}}.', svg(130, lines((s.f, '#111'), (f'= {n(s.r)}', '#111', 1), z=28, y=50, g=50))), ('Write the unit', f'The answer is about {{y:{s.a}}}. {{g:✓}}', svg(130, s.bar(q=False)))], 'The question says <b>about</b>. Use the closest hundreds, not the exact numbers.', f'“{s.f} = {n(s.r)}. The answer is about {s.a}.”')
 def un_(v, u): return f'QR {v}' if u == 'QR' else f'{v} {u}'
 def eword(s, done=0):
-    return fig(summed(P(s.words(bool(done)), s.how(), s.a, s.tools(), ('“About” asks for an estimate. / I use the closest hundreds.', f'{s.f} = [{n(s.r)}]. / The answer is about [{s.a}].'), s.cv(), q=True, done=done), f'{s.f} = ?', n(s.r), f'{s.f} = {n(s.r)}. The answer is about {s.a}.'), lines((f'{s.p} {s.S} {s.q_}', '#111'), z=30, y=74), s.bar(q=False))
+    return fig(summed(P(s.words(bool(done)), s.how(), s.a, s.tools(), ('“About” asks for an estimate. / I use the closest hundreds.', f'{s.f} = [{n(s.r)}]. / The answer is about [{s.a}].'), s.cv(), q=True, done=done, pic=svg(130, Est(s.p, s.q_, s.o).two()) if done else ''), f'{s.f} = ?', n(s.r), f'{s.f} = {n(s.r)}. The answer is about {s.a}.'), lines((f'{s.p} {s.S} {s.q_}', '#111'), z=30, y=74), s.bar(q=False))
 
 
 # ------------------------------------------------------------------ Roman numerals to 12
@@ -150,18 +150,17 @@ class Rom(K):
     def fin(s): return f'{s.e} is {s.a}'
     def sum_(s): return (f'Write {ROM[s.v]} as a number.', str(s.v), f'{s.v} is {ROM[s.v]}.')
     def how(s):
-        v = s.v; W1 = f'Write: [[{s.a}]]'
-        if v in (4, 9): return [f'{v} is 1 less than [[{v + 1}]]', f'Write I [[before]] {ROM[v + 1]}', W1] if s.back else [f'{ROM[v + 1]} is [[{v + 1}]]', 'I before it means [[1 less]]', W1]
-        if v < 4: return [f'I is [[1]]', f'{v} is [[{v}]] ones', W1] if s.back else ['I is [[1]]', f'Count: {" + ".join("1" * v)} = [[{v}]]']
-        b, k = (10, v - 10) if v > 9 else (5, v - 5); return [f'{v} = {b} + [[{k}]]', f'{b} is {ROM[b]}. {k} is [[{ROM[k]}]]', W1] if s.back else [f'{ROM[b]} is [[{b}]]', f'{ROM[k]} is [[{k}]]', f'Add: {b} + {k} = [[{s.a}]]']
+        v = s.v; b = 0 if v < 4 else 5 if v < 9 else 10; k = v - b; one = v in (4, 9); s1 = 'Know the letters: ' + (f'{ROM[b]} is [[{b}]], ' if b else '') + 'I is [[1]]'
+        if s.back: return [s1, 'Think of the parts: ' + (f'{v} is 1 less than [[{b}]]' if one else f'{v} is {b} and [[{k}]]' if b else f'{v} is [[{v}]] ones'), 'Write the letters: ' + (f'I [[w|before]] {ROM[b]}, ' if one else '') + f'[[{s.a}]]']
+        return [s1, 'Find the biggest letter: ' + (f'{ROM[b]}. I is [[w|before]] it' if one else f'{ROM[b]}. After it is [[{ROM[k]}]]' if b else f'only I, [[{v}]] times'), 'Write the number: ' + (f'{b} {M} 1' if one else f'{b} + {k}' if b else ' + '.join('1' * v)) + f' = [[{s.a}]]']
     def say(s): return 'I before a bigger letter means 1 less.' if s.v in (4, 9) else 'I is 1. / I count the letters.' if s.v < 4 else 'The big letter is first. / I add the letters after it.'
     def cv(s): return (['Make I, V and X with craft sticks.', 'I is 1 stick. V is 5. X is 10.', f'Make {s.e}.' if not s.back else f'Make {s.v}.'], ['Look at a clock with Roman numerals.', f'Find {s.e if not s.back else "the place for " + str(s.v)}.', 'Say the number.'])
     def tools(s): return [dict(k='roman', n=s.v, mode='build' if s.back else 'read', max=12)] + ([dict(k='fingers', n=s.v)] if s.v < 10 and not s.back else []) + [nl(0, 12, 1, marks=[s.v])]
     def figs(s): return (tx(110, 86, s.v, 52) if s.back else tiles(s.v)), tiles(s.v, 26, val=True)
     def cards(s):
         v = s.v; b = 10 if v > 9 else 5; k = v - b
-        return ([('Know the letters', '{b:I} is 1. {o:V} is 5. {r:X} is 10.', ''.join(f'<g transform="translate({d} 0)">{tiles(w, 26, val=True)}</g>' for d, w in ((-64, 1), (0, 5), (64, 10)))), ('Split the number', f'{v} is {b} and {{b:{k}}}.', bonds(v, [b, k], cols=(OR if b == 5 else RE, BL))), ('Write the letters', f'{b} is {ROM[b]}. {k} is {ROM[k]}. Write {{y:{s.a}}}. {{g:✓}}', tiles(v, 26, val=True))] if s.back else
-                [('Know the letters', '{b:I} is 1. {o:V} is 5. {r:X} is 10.', ''.join(f'<g transform="translate({d} 0)">{tiles(w, 26, val=True)}</g>' for d, w in ((-64, 1), (0, 5), (64, 10)))), ('Start with the big letter', f'{ROM[b]} is {b}. Then {{b:{ROM[k]}}} is {{b:{k}}}.', tiles(v, 26, val=True)), ('Add', f'{b} + {k} = {{y:{v}}}. {{g:✓}}', lines((f'{b} + {k}', '#111'), (f'= {v}', '#111', 1), z=30, y=56, g=52))]), ('4 is <b>IV</b>, not IIII. 9 is <b>IX</b>, not VIIII.' if s.back else 'IX is <b>not</b> 11. I before X means 1 less: 9.'), f'“{v} is {b} and {k}: {s.a}.”' if s.back else f'“{b} and {k} make {v}.”'
+        return ([('Know the letters', '{b:I} is 1. {o:V} is 5. {r:X} is 10.', ''.join(f'<g transform="translate({d} 0)">{tiles(w, 26, val=True)}</g>' for d, w in ((-64, 1), (0, 5), (64, 10)))), ('Think of the parts', f'{v} is {b} and {{b:{k}}}.', bonds(v, [b, k], cols=(OR if b == 5 else RE, BL))), ('Write the letters', f'{b} is {ROM[b]}. {k} is {ROM[k]}. Write {{y:{s.a}}}. {{g:✓}}', tiles(v, 26, val=True))] if s.back else
+                [('Know the letters', '{b:I} is 1. {o:V} is 5. {r:X} is 10.', ''.join(f'<g transform="translate({d} 0)">{tiles(w, 26, val=True)}</g>' for d, w in ((-64, 1), (0, 5), (64, 10)))), ('Find the biggest letter', f'{ROM[b]} is {b}. Then {{b:{ROM[k]}}} is {{b:{k}}}.', tiles(v, 26, val=True)), ('Write the number', f'{b} + {k} = {{y:{v}}}. {{g:✓}}', lines((f'{b} + {k}', '#111'), (f'= {v}', '#111', 1), z=30, y=56, g=52))]), ('4 is <b>IV</b>, not IIII. 9 is <b>IX</b>, not VIIII.' if s.back else 'IX is <b>not</b> 11. I before X means 1 less: 9.'), f'“{v} is {b} and {k}: {s.a}.”' if s.back else f'“{b} and {k} make {v}.”'
 class RSeq(K):
     """4 Roman numerals in order; i = the one that is missing"""
     q = True; title = 'Find the missing Roman numeral'
@@ -172,22 +171,22 @@ class RSeq(K):
     def sq(s): return s.text()
     def fin(s): return f'The missing numeral is {s.a}'
     def sum_(s): return 'Write the missing number: ' + ', '.join('___' if v == s.r else str(v) for v in sorted(s.L)), str(s.r), f'{s.r} is {s.a}.'
-    def how(s): j = 0 if s.i else 1; return [f'{ROM[s.L[j]]} is [[{s.L[j]}]]', f'In numbers: {", ".join("[[" + str(v) + "]]" if k == s.i else str(v) for k, v in enumerate(s.L))}', f'Write {s.r}: [[{s.a}]]']
+    def how(s): return ['Read the numerals: ' + ', '.join('?' if k == s.i else f'[[{v}]]' for k, v in enumerate(s.L)), f'Find the missing number: [[{s.r}]]', f'Write the numeral: {s.r} is [[{s.a}]]']
     def say(s): return 'I read each numeral as a number. / Then I find what is missing.'
     def cv(s): return (['Write the numerals on cards.', 'Write the number under each card.', 'Which number is missing?'], ['Draw a number line from 1 to 12.', 'Write the numerals under the numbers.', 'Find the empty place.'])
     def tools(s): return [dict(k='roman', n=s.r, mode='build', max=12), nl(min(s.L), max(s.L), 1, marks=[dict(at=s.r, show='?', answer=s.a)])]
     def row(s, q=True, num=True):
         o = ''
-        for k, v in enumerate(s.L): x = 5 + k * 53; g = k == s.i; o += f'<rect x="{x}" y="34" width="50" height="38" rx="6" fill="{YE if g else LB}" stroke="#222" stroke-width="1.5"/>' + tx(x + 25, 60, '?' if g and q else ROM[v], 19) + (tx(x + 25, 98, v, 19, OR) if num else '')
+        for k, v in enumerate(s.L): x = 5 + k * 53; g = k == s.i; o += f'<rect x="{x}" y="34" width="50" height="38" rx="6" fill="{YE if g else LB}" stroke="#222" stroke-width="1.5"/>' + tx(x + 25, 60, '?' if g and q else ROM[v], 19) + (tx(x + 25, 98, '?' if g and num == 'k' else v, 19, OR) if num else '')          # num = 'k': only the numbers we can read
         return o
     def pic0(s): return s.row(num=False).replace(YE, '#fff').replace('>?<', '><').replace(LB, '#fff')
     def figs(s): return s.row(num=False), s.row(False)
-    def cards(s): j = 0 if s.i else 1; return [('Read the numerals', f'{ROM[s.L[j]]} is {{o:{s.L[j]}}}. Write the numbers under them.', s.row(num=False)), ('Find the missing number', f'{", ".join("{o:" + str(v) + "}" if k == s.i else str(v) for k, v in enumerate(s.L))}. It is {{o:{s.r}}}.', s.row()), ('Write the numeral', f'{s.r} is {{y:{s.a}}}. {{g:✓}}', s.row(False))], 'Do not write a number. Write a <b>Roman numeral</b>.' , f'“{s.r} is missing. {s.r} is {s.a}.”'
+    def cards(s): j = 0 if s.i else 1; return [('Read the numerals', f'{ROM[s.L[j]]} is {{o:{s.L[j]}}}. Write the numbers under them.', s.row(num='k')), ('Find the missing number', f'{", ".join("{o:" + str(v) + "}" if k == s.i else str(v) for k, v in enumerate(s.L))}. It is {{o:{s.r}}}.', s.row()), ('Write the numeral', f'{s.r} is {{y:{s.a}}}. {{g:✓}}', s.row(False))], 'Do not write a number. Write a <b>Roman numeral</b>.' , f'“{s.r} is missing. {s.r} is {s.a}.”'
 
 
 # ------------------------------------------------------------------ the stories
-EP = [('A shop sells {a} pens in May and {b} pens in June.', 'How many pens in all, about?', 'pens', '+'), ('A school has {a} books. Students take {b} books.', 'How many books are left, about?', 'books', '-'), ('{a} people visit a museum on Friday. {b} people visit on Saturday.', 'How many people in all, about?', 'people', '+'), ('A bike costs QR {a}. A helmet costs QR {b}.', 'How much do they cost in all, about?', 'QR', '+'),
-      ('A farm has {a} eggs. It sells {b} eggs.', 'How many eggs are left, about?', 'eggs', '-'), ('A bus drives {a} km. Then it drives {b} km more.', 'How far does it drive in all, about?', 'km', '+'), ('Noor has QR {a}. Noor spends QR {b}.', 'How much is left, about?', 'QR', '-')]
+EP = [('A shop sells {a} pens in May and {b} pens in June.', 'About how many pens in all?', 'pens', '+'), ('A school has {a} books. Students take {b}.', 'About how many are left?', 'books', '-'), ('{a} people visit on Friday. {b} visit on Saturday.', 'About how many people in all?', 'people', '+'), ('A bike costs QR {a}. A helmet costs QR {b}.', 'About how much do they cost in all?', 'QR', '+'),
+      ('A farm has {a} eggs. It sells {b} eggs.', 'About how many eggs are left?', 'eggs', '-'), ('A bus drives {a} km. Then it drives {b} km more.', 'About how far does it drive in all?', 'km', '+'), ('Noor has QR {a}. Noor spends QR {b}.', 'About how much is left?', 'QR', '-')]
 LIST = ['g2-number-line-to-100', 'g2-number-line-to-1000', 'g2-estimate-on-a-number-line-to-1000', 'g2-estimate-answers', 'g2-roman-numerals-to-12']
 
 
@@ -209,7 +208,7 @@ def lesson(slug, info):
         e = lambda o: lambda: Est(R(110, 900), R(110, 700), o)
         def mk(t): return EstW(R(110, 900), R(110, 700), t[3], t) if True else None
         big = lambda t: lambda s: ('people' not in t and s.p < 700)
-        ty = [m.three(e('+'), lambda s: s.A < s.x and s.B > s.y), m.three(e('-'), lambda s: s.A < s.x and s.B > s.y), m.stories('Solve a word problem', EP, mk, lambda s: s.p < s.A and s.q_ > s.B, eword)]; ex = [m.one(e('+')), eword(m.pick(lambda: mk(('A shop has {a} dates. It sells {b} dates.', 'How many dates are left, about?', 'dates', '-'))))]
+        ty = [m.three(e('+'), lambda s: s.A < s.x and s.B > s.y), m.three(e('-'), lambda s: s.A < s.x and s.B > s.y), m.stories('Solve a word problem', EP, mk, lambda s: s.p < s.A and s.q_ > s.B, eword)]; ex = [m.one(e('+')), eword(m.pick(lambda: mk(('A shop has {a} dates. It sells {b} dates.', 'About how many dates are left?', 'dates', '-'))))]
     else:
         rd = lambda: Rom(R(2, 13)); wr = lambda: Rom(R(2, 13), True); sq = lambda up: lambda: RSeq(R(1, 10), R(0, 4), up); f = lambda s: s.v in (7, 8, 12)
         ty = [m.three([rd] * 6, f), m.three([wr] * 6, f), m.three([sq(True), sq(True), sq(True), sq(False), sq(True), sq(False)], lambda s: 0 < s.i < 3 and s.r in (8, 9))]; ex = [m.one(rd), m.one(wr)]
