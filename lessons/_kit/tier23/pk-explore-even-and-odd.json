@@ -21,6 +21,7 @@
   "5e5de2363e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "6abfbf0398": "Choice of 2: a group of 2 and a group of 3. Ask, which has one left over?",
   "6f219dd5c9": "Smaller: pair the 3 eyes first: 1 left over. Then pair the 4 eyes.",
-  "5f07ba90c5": "Smaller: draw 3 spots first: 1 pair, 1 left over. Then 5."
+  "5f07ba90c5": "Smaller: draw 3 spots first: 1 pair, 1 left over. Then 5.",
+  "69d12ddb67": "Smaller: 3 spots first: a pair and 1 left over. Then 5."
  }
 }

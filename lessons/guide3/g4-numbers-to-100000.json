@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "10 hundreds make 1 thousand.",
-   "ask": "What are 36,847 + 30 and 36,847 + 300?",
+   "say": "The place tells us what the digit is worth.",
+   "ask": "What is the 4 worth in 42,050?",
    "look_for": {
-    "right": "36,877; 37,147",
-    "mistake": "Writes 36,1147: does not exchange."
+    "right": "40,000. 42,050 = 40,000 + 2,000 + 50.",
+    "mistake": "Writes 4,000: names the wrong place."
    }
   },
   {
    "n": 10,
-   "say": "The comma goes before the last 3 digits.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What number is shown?",
    "look_for": {
-    "right": "21,314",
-    "mistake": "Writes 2,1314: puts the comma in the wrong place."
+    "right": "Saad: 21,314",
+    "mistake": "Aisha: writes 20 and then 1, not 21."
    }
   },
   {

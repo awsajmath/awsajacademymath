@@ -10,7 +10,7 @@
   {"n": 8, "say": "I count the riyals, then the dirham coins.", "ask": "How many dirhams are the coins?", "look_for": {"right": "QR 3 and 45 dh = QR 3.45", "mistake": "Writes QR 3.3: counts the coins, not their value."}},
   {"n": 9, "say": "Each small square is 1 dirham.", "ask": "How many hundredths are shaded?", "look_for": {"right": "45 dh = QR 0.45", "mistake": "Writes QR 45: puts the dirhams before the point."}},
   {"n": 10, "say": "5 dh is 5 hundredths, so it needs a 0 first.", "ask": "What goes in the tenths place?", "look_for": {"right": "QR 2.05", "mistake": "Writes QR 2.5: leaves out the 0."}},
-  {"n": 11, "say": "Let's count the notes, then the coins.", "ask": "How many dirhams are the coins?", "look_for": {"right": "QR 15.90", "mistake": "Writes QR 15.09: puts 90 dh in the wrong places."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many dirhams are the coins?", "look_for": {"right": "Saad: QR 15.90", "mistake": "Aisha: writes 90 dh as 9 hundredths."}},
   {"n": 12, "say": "Let's write 60 dh and 6 dh after the point.", "ask": "How is 60 dh different from 6 dh?", "look_for": {"right": "QR 8.60 and QR 8.06", "mistake": "Writes QR 8.6 for 6 dh: leaves out the 0."}},
   {"n": 13, "say": "The line goes from QR 0 to QR 1.", "ask": "How many dirhams is the arrow?", "look_for": {"right": "QR 0.70 (70 dh)", "mistake": "Writes QR 0.07: counts each jump as 1 dh."}},
   {"n": 14, "say": "Mo says QR 1 and 1 dh is QR 1.1.", "ask": "Is 1 dh a tenth or a hundredth?", "look_for": {"right": "False: 1 dh is 1 hundredth, so it is QR 1.01.", "mistake": "Says true: puts the 1 dh in the tenths."}},

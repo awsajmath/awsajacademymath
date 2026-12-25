@@ -1,0 +1,165 @@
+{
+ "id": "G2_The_8_times_table",
+ "module": "g2_the_8_times_table",
+ "gap": "Exit question 2 goes down from a known fact: 1 less 8. The I Do only goes up from a known fact.",
+ "new": {
+  "ido-2": {
+   "item": "dict(prompt=\"Use a fact you know.\", work=AN(frs(\"5 × 8 = 40\", \"7 × 8 = {B}\", \"4 × 8 = {B}\"), \"56\", \"32\"), a=\"56. 32.\", notes=\"7 × 8 is 2 more 8s than 5 × 8: 40 + 16 = 56. 4 × 8 is 1 less 8: 40 − 8 = 32.\")",
+   "g": {
+    "intro": "In this problem we use 5 × 8 = 40 to go up and to go down.",
+    "teach": "7 × 8 is 2 more 8s, so add 16. 4 × 8 is 1 less 8, so subtract 8.",
+    "how": [
+     "Start at 5 × 8 = 40.",
+     "2 more 8s: 40 + 16 = 56.",
+     "1 less 8: 40 − 8 = 32."
+    ],
+    "say": "I start at / 5 × 8 = 40. | *2 more* 8s: / 40 + 16 = [56]. / *1 less* 8: / 40 − 8 = [32].",
+    "tier": "Do 4 × 8 only. Give the first step: 40 − 8 is written.",
+    "watch": "Writing 39 for 4 × 8 (1 less, not one 8 less). Response: “1 less GROUP of 8.”",
+    "concrete": [
+     "Make 5 rows of 8 counters: 40.",
+     "Add 2 more rows: 56.",
+     "Go back to 5 rows. Take 1 row away: 32."
+    ],
+    "visual": [
+     "Draw 5 rows of 8 dots: 40.",
+     "Draw 2 more rows for 7 × 8.",
+     "Cover 1 of the 5 rows for 4 × 8."
+    ],
+    "words": "More groups: add 8s. Fewer groups: take 8s away.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 56,
+      "step": 8,
+      "labels": "all",
+      "jumps": [
+       [
+        40,
+        48,
+        "+8"
+       ],
+       [
+        48,
+        56,
+        "+8"
+       ],
+       [
+        40,
+        32,
+        "−8"
+       ]
+      ]
+     },
+     {
+      "k": "array",
+      "rows": 7,
+      "cols": 8,
+      "showTotal": true
+     },
+     {
+      "k": "array",
+      "rows": 4,
+      "cols": 8,
+      "showTotal": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "7 × 8 is 2 more 8s than 40. 4 × 8 is 1 less 8.",
+    "ask": "What is 4 × 8?",
+    "right": "56. 32.",
+    "mistake": "Writes 39: takes away 1, not one 8."
+   },
+   "steps": {
+    "goal": "We find: 7 × 8 and 4 × 8, using 5 × 8 = 40.",
+    "steps": [
+     "Start with 5 × 8 = 40.",
+     "7 × 8 is 2 more 8s. 2 × 8 = 16.",
+     "40 + 16 = 56, so 7 × 8 = 56.",
+     "4 × 8 is 1 less 8 than 5 × 8: 40 − 8 = 32.",
+     "So 7 × 8 = 56 and 4 × 8 = 32."
+    ],
+    "why": "Each group is 8. More groups: add 8s. Fewer groups: subtract 8s.",
+    "say": [
+     "5 × 8 = 40.",
+     "2 more 8s is 56.",
+     "1 less 8 is 32."
+    ],
+    "answer": "7 × 8 = 56 and 4 × 8 = 32.",
+    "keep": [
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 8,
+      "as": "dot",
+      "top": "5 × 8 = 40"
+     },
+     {
+      "k": "arr",
+      "r": 7,
+      "c": 8,
+      "as": "dot",
+      "rcuts": [
+       5
+      ],
+      "top": "5 rows and 2 more rows"
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 56,
+      "step": 8,
+      "lab": 8,
+      "jumps": [
+       [
+        0,
+        40,
+        "5 × 8"
+       ],
+       [
+        40,
+        48,
+        "+8"
+       ],
+       [
+        48,
+        56,
+        "+8"
+       ]
+      ],
+      "ring": [
+       56
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 56,
+      "step": 8,
+      "lab": 8,
+      "jumps": [
+       [
+        40,
+        32,
+        "−8"
+       ]
+      ],
+      "ring": [
+       32
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "40 + 16 = 56",
+       "40 − 8 = 32"
+      ]
+     }
+    ]
+   },
+   "materials": "56 counters, or printed rows of 8 dots"
+  }
+ }
+}

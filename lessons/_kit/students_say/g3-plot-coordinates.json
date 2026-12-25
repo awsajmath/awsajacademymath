@@ -35,6 +35,7 @@
   "317ee77ed7": "*Across* first, then up. / One point at a time. | B: across [1], up [4]. / C: across [5], up [3].",
   "8e1d11df45": "*0 across*: on the y-axis. / 0 up: on the x-axis. | G is on the [y-axis], / H on the [x-axis]. / J: across [5], up [3].",
   "3484692be3": "*Across* first, then up. / Then I join the points. | They make a [straight line]. / Each: [2] across, [1] up.",
-  "5cb8de8576": "y is 4: I go / *up 4* each time. | For example, [(1, 4)], / [(3, 4)], [(5, 4)]. / It is a [horizontal] line."
+  "5cb8de8576": "y is 4: I go / *up 4* each time. | For example, [(1, 4)], / [(3, 4)], [(5, 4)]. / It is a [horizontal] line.",
+  "42ae349b66": "*0 across*: on the y-axis. / 0 up: on the x-axis. | G is on the [y-axis], / up [5]. / H is on the [x-axis]."
  }
 }

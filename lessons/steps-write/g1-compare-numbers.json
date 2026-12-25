@@ -230,34 +230,22 @@
   "answer": "31 is less than 34, 16 is greater than 6 and 70 is greater than 17."
  },
  "ido-1": {
-  "goal": "We decide: is Wafa right that 18 is greater than 81?",
+  "goal": "We find: <, > or = for 83 and 87.",
   "steps": [
-   "Wafa compared the ones. Compare the tens first.",
-   "Tens: 1 and 8.",
-   "1 ten is less than 8 tens.",
-   "So circle False. 81 > 18."
+   "Line up the digits. Start at the left.",
+   "The tens are the same.",
+   "Compare the ones: 3 and 7.",
+   "3 is less than 7.",
+   "So write <: 83 < 87."
   ],
-  "why": "81 has 8 tens and 18 has 1 ten, so 81 is greater.",
+  "why": "The first different column decides: 7 ones is more than 3 ones.",
   "say": [
-   "Compare the tens first.",
-   "8 tens is more.",
-   "It is False."
+   "Start at the left.",
+   "First different column: the ones.",
+   "83 is less than 87."
   ],
-  "answer": "False. 81 has 8 tens, 18 has 1 ten, so 81 > 18.",
-  "pic": {
-   "fp": "u687qc",
-   "make": [
-    ["Build 18: 1 rod and 8 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 1, 8, {"lab": "18"}], {"gap": 60}]]}],
-    ["Build 81: 8 rods and 1 cube.", {"k": "gk", "p": [["row", ["b10", 0, 1, 8, {"lab": "18"}], ["b10", 0, 8, 1, {"lab": "81"}], {"gap": 60}]]}],
-    ["Count the rods first. Each rod is 10. Which number has more?", "="]
-   ],
-   "see": [
-    ["Read Wafa's words. Wafa looks at the ones.", [{"k": "own", "marks": [["path", "M68 3H133V87H68Z", "b"], ["path", "M274 3H339V87H274Z", "b"]]}, {"k": "cards", "items": ["18 is greater than 81.", "8 ones is more than 1 one."], "w": 1}]],
-    ["Look at the tens first: 1 ten and 8 tens.", {"k": "own", "marks": [["path", "M3 3H68V87H3Z", "b"], ["path", "M209 3H274V87H209Z", "b"]]}],
-    ["Find 18 and 81 on the number line. Further right is greater.", [{"k": "own", "h": 120, "marks": [["ring", 40, 102, 56, 34], ["ring", 246, 102, 56, 34]], "crop": [-4, -4, 350, 146]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": 1, "pts": [[18, "18", "r"], [81, "81", "b"]]}]],
-    ["So is Wafa right? Circle True or False.", [{"k": "own"}, {"k": "cards", "items": ["True", "False"]}]]
-   ]
-  }
+  "answer": "83 < 87.",
+  "ask": "Write <, > or =. // 83 [<] 87"
  },
  "wedo-1": {
   "goal": "We find: is 41 less than, greater than or equal to 38?",
@@ -512,22 +500,21 @@
   "ask": "Write <, > or =. // 30 + 8 [<] 78 // 6 tens 2 ones [>] 4 tens 9 ones"
  },
  "youdo-11": {
-  "goal": "We find: <, > or = for 83 and 87.",
+  "goal": "We decide: is Wafa right that 18 is greater than 81?",
   "steps": [
-   "Line up the digits. Start at the left.",
-   "The tens are the same.",
-   "Compare the ones: 3 and 7.",
-   "3 is less than 7.",
-   "So write <: 83 < 87."
+   "Wafa compared the ones. Compare the tens first.",
+   "Tens: 1 and 8.",
+   "1 ten is less than 8 tens.",
+   "So circle False. 81 > 18."
   ],
-  "why": "The first different column decides: 7 ones is more than 3 ones.",
+  "why": "81 has 8 tens and 18 has 1 ten, so 81 is greater.",
   "say": [
-   "Start at the left.",
-   "First different column: the ones.",
-   "83 is less than 87."
+   "Compare the tens first.",
+   "8 tens is more.",
+   "It is False."
   ],
-  "answer": "83 < 87.",
-  "ask": "Write <, > or =. // 83 [<] 87"
+  "answer": "False. 81 has 8 tens, 18 has 1 ten, so 81 > 18.",
+  "pic": {"fp": "u687qc", "make": [["Build 18: 1 rod and 8 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 1, 8, {"lab": "18"}], {"gap": 60}]]}], ["Build 81: 8 rods and 1 cube.", {"k": "gk", "p": [["row", ["b10", 0, 1, 8, {"lab": "18"}], ["b10", 0, 8, 1, {"lab": "81"}], {"gap": 60}]]}], ["Count the rods first. Each rod is 10. Which number has more?", "="]], "see": [["Read Wafa's words. Wafa looks at the ones.", [{"k": "own", "marks": [["path", "M68 3H133V87H68Z", "b"], ["path", "M274 3H339V87H274Z", "b"]]}, {"k": "cards", "items": ["18 is greater than 81.", "8 ones is more than 1 one."], "w": 1}]], ["Look at the tens first: 1 ten and 8 tens.", {"k": "own", "marks": [["path", "M3 3H68V87H3Z", "b"], ["path", "M209 3H274V87H209Z", "b"]]}], ["Find 18 and 81 on the number line. Further right is greater.", [{"k": "own", "h": 120, "marks": [["ring", 40, 102, 56, 34], ["ring", 246, 102, 56, 34]], "crop": [-4, -4, 350, 146]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": 1, "pts": [[18, "18", "r"], [81, "81", "b"]]}]], ["So is Wafa right? Circle True or False.", [{"k": "own"}, {"k": "cards", "items": ["True", "False"]}]]]}
  },
  "youdo-12": {
   "goal": "We find: <, > or = for each pair.",

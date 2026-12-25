@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "One part for each digit that is not 0.",
-   "ask": "What are the parts?",
+   "say": "An empty column needs a 0.",
+   "ask": "What is the number in standard form?",
    "look_for": {
-    "right": "200,000, 4,000, 500, 30, 9",
-    "mistake": "Writes 20,000 for the 2: counts the columns wrong."
+    "right": "645,207",
+    "mistake": "Writes 64,527: leaves out the 0."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Look at the tens and the ones columns.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are the last 2 parts?",
    "look_for": {
-    "right": "30,000 + 7,000 + 200 + 50 + 4",
-    "mistake": "Writes 5 and 4: gives the digits."
+    "right": "Dana: 30,000 + 7,000 + 200 + 50 + 4",
+    "mistake": "Rashid: writes the digit, not its value."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "An empty column needs a 0.",
-   "ask": "What is the number in standard form?",
+   "say": "One part for each digit that is not 0.",
+   "ask": "What are the parts?",
    "look_for": {
-    "right": "645,207",
-    "mistake": "Writes 64,527: leaves out the 0."
+    "right": "200,000, 4,000, 500, 30, 9",
+    "mistake": "Writes 20,000 for the 2: counts the columns wrong."
    }
   },
   {

@@ -81,19 +81,21 @@
   "answer": "5 × 8 = 40, 1 × 8 = 8, 40 + 8 = 48."
  },
  "ido-1": {
-  "goal": "We find: 6 × 8 another way. 8 is 4 and 4.",
+  "goal": "We find: 18 × 5.",
   "steps": [
-   "Split 8 into 4 and 4.",
-   "6 × 4 = 24.",
-   "6 × 8 is double 6 × 4. Double 24 = 48.",
-   "So 6 × 8 = 48."
+   "18 × 10 = 180.",
+   "Half of 100 is 50. Half of 80 is 40.",
+   "Put the 2 halves together: 50 + 40.",
+   "So 18 × 5 = 90."
   ],
-  "why": "8 columns is 4 columns twice.",
+  "why": "5 is half of 10, and 18 × 5 is half of 18 × 10.",
   "say": [
-   "6 × 4 = 24.",
-   "Double 24 = 48."
+   "Multiply by 10: 180.",
+   "Halve it: 90.",
+   "18 × 5 = 90."
   ],
-  "answer": "6 × 4 = 24. Double 24 = 48."
+  "answer": "18 × 10 = 180 and half of 180 = 90.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["18", "18"], ["18 × 10", "180"]]}, {"k": "gk", "p": [["row", ["pw", "100", ["50", "50"]], ["pw", "80", ["40", "40"]]]]}, {"k": "gk", "p": [["bar", [["", [[90, "50 + 40", "r"], [90, "the other half", "b"]]]], {"top": "180"}], ["eq", "50 + 40 = [?]"]]}, {"k": "gk", "p": [["bar", [["", [[90, "18 × 5 = 90", "r"], [90, "18 × 5 = 90", "b"]]]], {"top": "18 × 10 = 180"}]]}]
  },
  "ido-2": {
   "goal": "We find: 6 × 8 from 6 × 10.",
@@ -289,21 +291,19 @@
   "answer": "2 × 4 = 8."
  },
  "youdo-5": {
-  "goal": "We find: 18 × 5.",
+  "goal": "We find: 6 × 8 another way. 8 is 4 and 4.",
   "steps": [
-   "18 × 10 = 180.",
-   "Half of 100 is 50. Half of 80 is 40.",
-   "Put the 2 halves together: 50 + 40.",
-   "So 18 × 5 = 90."
+   "Split 8 into 4 and 4.",
+   "6 × 4 = 24.",
+   "6 × 8 is double 6 × 4. Double 24 = 48.",
+   "So 6 × 8 = 48."
   ],
-  "why": "5 is half of 10, and 18 × 5 is half of 18 × 10.",
+  "why": "8 columns is 4 columns twice.",
   "say": [
-   "Multiply by 10: 180.",
-   "Halve it: 90.",
-   "18 × 5 = 90."
+   "6 × 4 = 24.",
+   "Double 24 = 48."
   ],
-  "answer": "18 × 10 = 180 and half of 180 = 90.",
-  "keep": [{"k": "pv", "cols": "H T O", "rows": [["18", "18"], ["18 × 10", "180"]]}, {"k": "gk", "p": [["row", ["pw", "100", ["50", "50"]], ["pw", "80", ["40", "40"]]]]}, {"k": "gk", "p": [["bar", [["", [[90, "50 + 40", "r"], [90, "the other half", "b"]]]], {"top": "180"}], ["eq", "50 + 40 = [?]"]]}, {"k": "gk", "p": [["bar", [["", [[90, "18 × 5 = 90", "r"], [90, "18 × 5 = 90", "b"]]]], {"top": "18 × 10 = 180"}]]}]
+  "answer": "6 × 4 = 24. Double 24 = 48."
  },
  "wedo-2": {
   "goal": "We find: 14 × 5 in two ways.",

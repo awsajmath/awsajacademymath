@@ -84,20 +84,20 @@
   },
   {
    "n": 10,
-   "say": "Line up the points, then add.",
-   "ask": "What is the total cost?",
+   "say": "Change 1 L to 1,000 mL first.",
+   "ask": "How much water is left?",
    "look_for": {
-    "right": "QR 6.75",
-    "mistake": "Writes QR 6.57: puts the 7 tenths and 5 hundredths in the wrong places."
+    "right": "600 mL (1 L = 1,000 mL)",
+    "mistake": "Writes 399: takes 1 from 400, mixes up L and mL."
    }
   },
   {
    "n": 11,
-   "say": "Change 2 kg to 2,000 g first.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How much flour is left?",
    "look_for": {
-    "right": "1,250 g (2 kg = 2,000 g)",
-    "mistake": "Writes 748: takes 2 from 750."
+    "right": "Omar: 1,250 g (2 kg = 2,000 g)",
+    "mistake": "Amna: takes 2 from 750 and mixes units."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Change 1 L to 1,000 mL first.",
-   "ask": "How much water is left?",
+   "say": "Line up the points, then add.",
+   "ask": "What is the total cost?",
    "look_for": {
-    "right": "600 mL (1 L = 1,000 mL)",
-    "mistake": "Writes 399: takes 1 from 400, mixes up L and mL."
+    "right": "QR 6.75",
+    "mistake": "Writes QR 6.57: puts the 7 tenths and 5 hundredths in the wrong places."
    }
   },
   {

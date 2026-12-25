@@ -29,6 +29,7 @@
   "becd76c8f2": "The *place* of a digit / gives its value. | For example, / [59] = [50] + [9].",
   "3d41c526f3": "90 is *9 tens*. / 3 is 3 ones. | 90 + 3 = [93], [not 39]. / I circle [No].",
   "e93627daab": "68 is *6 tens* / and 8 ones. | 68 = [60 + 8].",
-  "d498bffbd3": "The parts must / *add back* to the whole. | 5 + 4 = 9, not 54. / I circle [No]. / 54 = [50] + 4."
+  "d498bffbd3": "The parts must / *add back* to the whole. | 5 + 4 = 9, not 54. / I circle [No]. / 54 = [50] + 4.",
+  "0d27816d63": "5 tens is 50. / Now the *ones*. | 56 = 50 + [6]."
  }
 }

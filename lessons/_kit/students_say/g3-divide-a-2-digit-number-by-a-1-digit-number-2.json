@@ -28,6 +28,7 @@
   "30b48546fb": "The remainder is / *less than* the divisor. | 6 × [8] = [48]. / 50 − [48] = [2]. / I circle [a], [8 r 2].",
   "c3bacdf7a7": "The remainder is / *less than* the divisor. / 8 makes another 5. | The first is [true]. / 38 ÷ 5 = [7 r 3], / not 6 r 8.",
   "948e28c707": "I share the *tens* first, / then the ones. | 6 tens: [2] each. / [12] ones: [4] each. / 72 ÷ 3 = [24].",
-  "03fed6b60f": "I *exchange* the ten left. | 4 tens: [1] each. / [17] ones: [5] each, [2] left. / So [15 r 2]."
+  "03fed6b60f": "I *exchange* the ten left. | 4 tens: [1] each. / [17] ones: [5] each, [2] left. / So [15 r 2].",
+  "7946ba5bdd": "What is left over / is the *remainder*. | [5] groups of 4. / [3] are left over. / 23 ÷ 4 = [5 r 3]."
  }
 }

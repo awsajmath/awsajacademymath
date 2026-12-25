@@ -26,6 +26,7 @@
   "00e434dea2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "1e4a180878": "Give the first step: 2n + 3 = 15 is written. Student does 15 − 3, then ÷ 2.",
   "be4dee3b85": "Smaller: Ahmed is 5, Badr is 3 older. Ask, how old is Badr? Then the age problem.",
-  "16a1bce104": "Give the first step: 4b = 24 is written. Student does 24 ÷ 4, then checks."
+  "16a1bce104": "Give the first step: 4b = 24 is written. Student does 24 ÷ 4, then checks.",
+  "e76ad5b7f2": "Give the first step: 2y = 12 is written. Student shares 12 into 2 boxes."
  }
 }

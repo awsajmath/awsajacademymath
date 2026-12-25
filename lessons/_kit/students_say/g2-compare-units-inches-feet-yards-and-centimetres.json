@@ -25,6 +25,7 @@
   "2e99afeffb": "1 foot is *12 inches*. | 12 + 12 = [24]. / 2 feet = [24] inches.",
   "5fe98e4a76": "A foot is *smaller* / than a yard. / Smaller unit, more units. | 2 yards = [6] feet. / The number is [bigger].",
   "316379cf1c": "3 feet / is [1 yard]. | 3 feet and 1 yard / are [the same].",
-  "505be11fd5": "A *smaller unit* / gives a greater number. | [Centimeters] give / the greater number."
+  "505be11fd5": "A *smaller unit* / gives a greater number. | [Centimeters] give / the greater number.",
+  "fe1a03c3d3": "A *bigger unit*: / I need fewer. / 1 big cube is 2 small cubes. | [10] small cubes. / [5] big cubes."
  }
 }

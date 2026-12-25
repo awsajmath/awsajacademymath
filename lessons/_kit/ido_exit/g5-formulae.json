@@ -1,0 +1,11 @@
+{
+ "id": "G5_Formulae",
+ "module": "g5_formulae",
+ "gap": "The Exit asks for a formula with 2 parts: a start cost and a cost for each km. The I Do only writes c = 2s.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-12"
+  ]
+ ]
+}

@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Small unit to big unit: divide by 1,000.",
-   "ask": "How many meters is 5,000 mm?",
+   "say": "Small unit to big unit: divide by 1,000. The digits move 3 places to the right.",
+   "ask": "How many meters is 24,500 mm?",
    "look_for": {
-    "right": "5 m",
-    "mistake": "Writes 50 m: divides by 100."
+    "right": "24.5 m",
+    "mistake": "Writes 245 m: moves the digits only 2 places."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Multiply or divide by 1,000.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are the missing numbers?",
    "look_for": {
-    "right": "2,000 mm; 6,000 mm; 9 m",
-    "mistake": "Writes 200 mm: multiplies by 100."
+    "right": "Dana: 2,000 mm; 6,000 mm; 9 m",
+    "mistake": "Ali: multiplies by 100, not 1,000."
    }
   },
   {

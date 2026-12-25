@@ -30,19 +30,19 @@
   "answer": "The area is 13 squares."
  },
  "ido-2": {
-  "goal": "We find: the area, with whole and half squares.",
+  "goal": "We find: the area of the rectangle.",
   "steps": [
-   "Count the whole squares: 3.",
-   "Count the half squares: 2. 2 half squares make 1 whole square.",
-   "So 3 + 1 = 4. The area is 4 squares."
+   "Count the rows: 2. Count the squares in one row: 6.",
+   "Count in 6s, one row at a time. Row 1 ends on 6.",
+   "So the last row ends on 12. The area is 12 squares."
   ],
-  "why": "2 half squares fit together to make 1 whole square.",
+  "why": "2 rows of 6 squares. Counting in 6s, one row at a time, counts every square.",
   "say": [
-   "2 half squares",
-   "make 1 whole square.",
-   "The area is 4 squares."
+   "2 rows of 6.",
+   "Count in 6s.",
+   "The area is 12 squares."
   ],
-  "answer": "3 squares and 2 half squares. The area is 4 squares."
+  "answer": "The area is 12 squares."
  },
  "wedo-0": {
   "goal": "We find: the area of the rectangle.",
@@ -170,19 +170,19 @@
   "answer": "The area is 10 squares."
  },
  "youdo-2": {
-  "goal": "We find: the area of the rectangle.",
+  "goal": "We find: the area, with whole and half squares.",
   "steps": [
-   "Count the rows: 2. Count the squares in one row: 6.",
-   "Count in 6s, one row at a time. Row 1 ends on 6.",
-   "So the last row ends on 12. The area is 12 squares."
+   "Count the whole squares: 3.",
+   "Count the half squares: 2. 2 half squares make 1 whole square.",
+   "So 3 + 1 = 4. The area is 4 squares."
   ],
-  "why": "2 rows of 6 squares. Counting in 6s, one row at a time, counts every square.",
+  "why": "2 half squares fit together to make 1 whole square.",
   "say": [
-   "2 rows of 6.",
-   "Count in 6s.",
-   "The area is 12 squares."
+   "2 half squares",
+   "make 1 whole square.",
+   "The area is 4 squares."
   ],
-  "answer": "The area is 12 squares."
+  "answer": "3 squares and 2 half squares. The area is 4 squares."
  },
  "youdo-4": {
   "goal": "We find: the area, with whole and half squares.",

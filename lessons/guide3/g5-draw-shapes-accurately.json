@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The right angle is between the 2 short sides.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How long are the 2 short sides?",
    "look_for": {
-    "right": "A right triangle with sides 5 and 3 squares at the right angle.",
-    "mistake": "Putting the right angle at the wrong corner."
+    "right": "Yousef: A right triangle with sides 5 and 3 squares at the right angle.",
+    "mistake": "Mariam: puts the right angle at the wrong corner."
    }
   },
   {

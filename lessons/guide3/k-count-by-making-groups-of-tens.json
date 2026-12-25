@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Let's count 2 tens and 6 ones.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many in all?",
    "look_for": {
-    "right": "26 in all",
-    "mistake": "Writes 8: adds 2 and 6."
+    "right": "Ali: 26 in all",
+    "mistake": "Noor: adds 2 and 6."
    }
   },
   {

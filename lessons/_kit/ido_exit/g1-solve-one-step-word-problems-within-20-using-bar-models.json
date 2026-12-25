@@ -1,0 +1,232 @@
+{
+ "id": "G1_Word_problems_within_20_bar_models",
+ "module": "g1_word_problems_within_20_bar_models",
+ "gap": "The Exit bar model is empty, and students write the numbers in it. Every I Do bar already has its numbers.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Write the numbers in the bar model. There are 13 dates. Ali eats 4. Find how many dates are left.\", svg=bm(None, [None, None], widths=[4, 9], W=BW), work=AN(fr(\"? = {B}\"), \"9\"), a=\"whole 13, parts 4 and ? · 13 − 4 = 9 dates\", multistep=False, notes=\"13 is all the dates: the whole, on top. 4 are eaten: a part. The dates left are the other part: ?. 13 − 4 = 9.\")",
+   "g": {
+    "intro": "In this problem we write the numbers in the bar model. Then we find how many dates are left.",
+    "teach": "All the dates go on top: 13 is the whole. The eaten dates are 1 part: 4. The dates left are the missing part, so we subtract.",
+    "how": [
+     "Read it two times. Class echo.",
+     "Write 13 on top. Write 4 in the short part. Write ? in the long part.",
+     "A part is missing. Subtract: 13 − 4 = 9.",
+     "Check: 4 + 9 = 13."
+    ],
+    "say": "The *whole* is [13]. / It goes on top. | The parts are [4] and ?. / 13 − 4 = [9]. / [9] dates are left.",
+    "tier": "Smaller: 5 dates, eat 1 first. Write 5 on top, 1 and ? below.",
+    "watch": "Writing 13 in a part. Response: “13 is all the dates. All goes on top.”",
+    "concrete": [
+     "Make a tower of 13 cubes: the whole.",
+     "Break off 4 cubes: the dates Ali eats.",
+     "Count the cubes that are left: 9."
+    ],
+    "visual": [
+     "Point to the top bar. Write 13.",
+     "Write 4 in the short part and ? in the long part.",
+     "Take 4 from 13: the ? is 9."
+    ],
+    "words": "Is 13 all the dates or a part? All: it goes on top.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 13,
+      "parts": [
+       4,
+       "?"
+      ]
+     },
+     {
+      "k": "barbuilder",
+      "story": "There are 13 dates. Ali eats 4. Find how many dates are left.",
+      "target": {
+       "mode": "partwhole",
+       "whole": 13,
+       "parts": [
+        4,
+        "?"
+       ]
+      }
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "jumps": [
+       [
+        13,
+        9,
+        "−4"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "All goes on top. 13 is the whole, 4 is a part.",
+    "ask": "Is 13 the whole or a part?",
+    "right": "13 on top, 4 and ? below. 13 − 4 = 9 dates.",
+    "mistake": "Writes 13 in a part and adds: 17."
+   },
+   "steps": {
+    "goal": "We find: how many dates are left.",
+    "steps": [
+     "Read it two times. Teacher reads, class says it back.",
+     "Circle 13 and 4.",
+     "13 is the whole: write it on top. 4 is a part. The part that is left is ?.",
+     "A part is missing. Take the part from the whole: 13 − 4.",
+     "So 13 − 4 = 9. 9 dates are left."
+    ],
+    "why": "A part is missing. We take the part we know from the whole. Check: 4 + 9 = 13.",
+    "say": [
+     "The whole is 13.",
+     "A part is missing: subtract.",
+     "13 − 4 = 9."
+    ],
+    "answer": "Bar: 13 on top, 4 and ? below. 13 − 4 = 9 dates.",
+    "keep": [
+     {
+      "k": "story",
+      "nums": [
+       "There are 13 dates.",
+       "Ali eats 4."
+      ],
+      "q": "How many dates are left?"
+     },
+     {
+      "k": "story",
+      "nums": [
+       "13",
+       "4"
+      ],
+      "q": "How many dates are left?"
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        55,
+        73,
+        "4",
+        "r",
+        34
+       ],
+       [
+        "t",
+        206,
+        73,
+        "?",
+        "b",
+        34
+       ],
+       [
+        "t",
+        154,
+        27,
+        "13",
+        "k",
+        34
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         55,
+         73,
+         "4",
+         "r",
+         34
+        ],
+        [
+         "t",
+         206,
+         73,
+         "?",
+         "b",
+         34
+        ],
+        [
+         "t",
+         154,
+         27,
+         "13",
+         "k",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "13 − 4 = ?",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         55,
+         73,
+         "4",
+         "r",
+         34
+        ],
+        [
+         "t",
+         206,
+         73,
+         "9",
+         "b",
+         34
+        ],
+        [
+         "t",
+         154,
+         27,
+         "13",
+         "k",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "13 − 4 = {b:9}",
+         38
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "13 cubes",
+   "show": {
+    "v": [
+     ""
+    ],
+    "at": {
+     "0": "13",
+     "1": "4",
+     "2": "?"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "id": "G3_Multiply_and_divide_by_6",
+ "module": "g3_multiply_and_divide_by_6",
+ "gap": "The Exit asks for a division (60 ÷ 6). No I Do divides by 6.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Find 9 × 3. Double it to find 9 × 6. Then divide.\", svg=array(9, 6, split=\"v\", r=12, gap=8), work=AN(frs(\"9 × 3 = {B}\", \"9 × 6 = {B}\", \"54 ÷ 6 = {B}\"), \"27\", \"54\", \"9\"), a=\"27; 54; 9\", notes=\"9 × 3 = 27. Double 27: 9 × 6 = 54. 9 rows of 6 make 54, so 54 ÷ 6 = 9.\")",
+   "g": {
+    "intro": "In this problem we double a 3s fact. Then we use it to divide by 6.",
+    "teach": "6 is double 3, so 9 × 6 is double 27: 54. 9 groups of 6 make 54, so 54 ÷ 6 = 9.",
+    "how": [
+     "9 × 3 = 27.",
+     "Double 27: 9 × 6 = 54.",
+     "54 ÷ 6: how many 6s make 54? 9 rows of 6. Write 9."
+    ],
+    "say": "6 is *double* 3. / 9 × 3 = [27]. / 9 × 6 = [54]. | How many 6s make 54? / 54 *divided by* 6 is [9].",
+    "tier": "Give the fact: 9 × 3 = 27 is written. Student doubles 27, then counts the rows of 6.",
+    "watch": "Writing 48 for 54 ÷ 6 (takes away 6). Response: “How many rows of 6 make 54?”",
+    "concrete": [
+     "Make 9 rows of 3 red cubes and 3 yellow cubes.",
+     "Count all: 54.",
+     "Take away 1 row of 6 at a time. Count the rows: 9."
+    ],
+    "visual": [
+     "Point to the line down the middle: 3 and 3 in each row.",
+     "Write 27 on each half. 27 + 27 = 54.",
+     "Ring each row of 6. Count the rows: 9."
+    ],
+    "words": "9 rows of 6 make 54. So how many 6s are in 54?",
+    "best": [
+     {
+      "k": "array",
+      "rows": 9,
+      "cols": 6,
+      "showTotal": true
+     },
+     {
+      "k": "countingstick",
+      "step": 6,
+      "ask": [
+       9
+      ]
+     },
+     {
+      "k": "multchart",
+      "col": 6,
+      "hit": [
+       9,
+       6
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I double 27. Then I use 9 × 6 to divide.",
+    "ask": "How many rows of 6 make 54?",
+    "right": "27; 54; 9",
+    "mistake": "Writes 48 for 54 ÷ 6: takes away 6 and does not divide."
+   },
+   "steps": {
+    "goal": "We find: 9 × 3, 9 × 6 and 54 ÷ 6.",
+    "steps": [
+     "Count in 3s, 9 times: 9 × 3 = 27.",
+     "6 is double 3, so double 27.",
+     "27 + 27 = 54, so 9 × 6 = 54.",
+     "54 ÷ 6: how many rows of 6 make 54?",
+     "So 9 × 3 = 27, 9 × 6 = 54 and 54 ÷ 6 = 9."
+    ],
+    "why": "9 groups of 6 make 54, so 54 ÷ 6 = 9.",
+    "say": [
+     "9 × 3 = 27. Double it.",
+     "9 × 6 = 54.",
+     "54 ÷ 6 = 9."
+    ],
+    "answer": "9 × 3 = 27, 9 × 6 = 54 and 54 ÷ 6 = 9.",
+    "keep": [
+     [
+      {
+       "k": "arr",
+       "r": 9,
+       "c": 3,
+       "as": "dot",
+       "side": "9",
+       "top": "3"
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "9 × 3 = 27",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           27,
+           "27",
+           "r"
+          ],
+          [
+           27,
+           "27",
+           "b"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "27 + 27 = [?]",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           27,
+           "27",
+           "r"
+          ],
+          [
+           27,
+           "27",
+           "b"
+          ]
+         ],
+         "top": "54"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "9 × 6 = 54",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 9,
+       "c": 6,
+       "as": "dot",
+       "side": "?",
+       "top": "6"
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "54 ÷ 6 = [?]",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "9 × 3 = {b:27}",
+        44
+       ],
+       [
+        "eq",
+        "9 × 6 = {b:54}",
+        44
+       ],
+       [
+        "eq",
+        "54 ÷ 6 = {b:9}",
+        44
+       ]
+      ]
+     }
+    ]
+   },
+   "materials": "27 red cubes and 27 yellow cubes"
+  }
+ }
+}

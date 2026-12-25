@@ -31,38 +31,39 @@
   "answer": "3 weeks = 21 days."
  },
  "ido-1": {
-  "goal": "We find: 2 years in months.",
+  "goal": "We find: 4 years in months, and 36 months in years.",
   "steps": [
    "1 year is 12 months.",
-   "Draw 2 bars of 12.",
-   "2 groups of 12: 2 × 12 = 24.",
-   "So 2 years = 24 months."
+   "4 years: 4 groups of 12. 4 × 12 = 48.",
+   "36 months: how many 12s make 36? 36 ÷ 12 = 3.",
+   "So 4 years = 48 months. 36 months = 3 years."
   ],
-  "why": "Each year is 12 months, so 2 years is 2 groups of 12.",
+  "why": "Each year is 12 months. Multiply to find months. Divide to find years.",
   "say": [
    "1 year is 12 months.",
-   "2 × 12 = 24.",
-   "It is 24 months."
+   "4 × 12 = 48.",
+   "36 ÷ 12 = 3."
   ],
-  "answer": "2 years = 24 months."
+  "answer": "4 years = 48 months. 36 months = 3 years.",
+  "keep": [{"k": "bar", "rows": [{"n": [12, 1, "", "b"], "top": "1 year = 12 months"}]}, [{"k": "line", "lo": 0, "hi": 48, "step": 12, "lab": [0, 12, 24, 36, 48], "jumps": [[0, 12, "+12"], [12, 24, "+12"], [24, 36, "+12"], [36, 48, "+12"], [0, 12, "1", "b"], [12, 24, "2", "b"], [24, 36, "3", "b"], [36, 48, "4", "b"]]}, {"k": "eq", "rows": ["4 × 12 = 48 months"]}], [{"k": "line", "lo": 0, "hi": 36, "step": 12, "lab": [0, 12, 24, 36], "jumps": [[0, 12, "+12"], [12, 24, "+12"], [24, 36, "+12"], [0, 12, "1", "b"], [12, 24, "2", "b"], [24, 36, "3", "b"]]}, {"k": "eq", "rows": ["36 ÷ 12 = 3 years"]}], {"k": "eq", "rows": ["4 years = 48 months", "36 months = 3 years"]}]
  },
  "ido-2": {
-  "goal": "We decide: is 2024 a leap year?",
+  "goal": "We decide: is 2028 a leap year?",
   "steps": [
-   "A leap year comes every 4 years.",
-   "Start at 2020. Count on 4 years: 2021, 2022, 2023, and 1 more.",
-   "Add 4 years: 2020 + 4.",
-   "So 2020 + 4 = 2024. Circle Yes."
+   "Leap years are 4 years apart.",
+   "Find the gap: 2028 − 2012 = 16 years.",
+   "How many 4s make 16? 16 ÷ 4 = 4. None left over.",
+   "So 2028 is a leap year. Circle Yes."
   ],
-  "why": "2024 is 4 years after the leap year 2020.",
+  "why": "16 years is 4 jumps of 4 years, so we land on a leap year.",
   "say": [
-   "A leap year comes every 4 years.",
-   "2020 + 4 = 2024.",
-   "2024 is a leap year."
+   "Find the gap: 16 years.",
+   "16 ÷ 4 = 4.",
+   "2028 is a leap year."
   ],
-  "answer": "2020 + 4 = 2024. Yes, 2024 is a leap year.",
-  "keep": [0, {"k": "gk", "p": [["trk", ["2020", "2021", "2022", "2023", "?"], {"j": "+1"}]]}, 1, [{"k": "gk", "p": [["trk", ["2020", "2021", "2022", "2023", "2024"], {"j": "+1"}]]}, {"k": "cards", "items": ["Yes", "No"], "now": [0]}]],
-  "seePics": [-1, -1, [{"k": "open", "stops": ["2020", "?"], "jumps": [[0, 1, "+4 years"]]}, {"k": "eq", "rows": ["Is ? = 2024"]}], [{"k": "eq", "rows": ["2020 + 4 = _"]}, {"k": "cards", "items": ["Yes", "No"]}]]
+  "answer": "2028 − 2012 = 16 and 16 ÷ 4 = 4. Yes, 2028 is a leap year.",
+  "keep": [{"k": "open", "stops": ["2012", "2016", "2020", "2024", "2028"], "jumps": [[0, 1, "+4"]]}, [{"k": "open", "stops": ["2012", "2016", "2020", "2024", "2028"], "jumps": [[0, 4, "16 years"]]}, {"k": "eq", "rows": ["2028 − 2012 = 16"]}], [{"k": "open", "stops": ["2012", "2016", "2020", "2024", "2028"], "jumps": [[0, 1, "+4"], [1, 2, "+4"], [2, 3, "+4"], [3, 4, "+4"], [0, 1, "1", "b"], [1, 2, "2", "b"], [2, 3, "3", "b"], [3, 4, "4", "b"]]}, {"k": "eq", "rows": ["16 ÷ 4 = 4"]}], [{"k": "open", "stops": ["2012", "2016", "2020", "2024", "2028"], "jumps": [[0, 4, "16 years"]]}, {"k": "gk", "p": [["opt", [["Yes", "now"], "No"], {"per": 2}]]}]],
+  "pic": {"make": [["Write 2012 on a card. Leap years are 4 years apart. Write the next card: 2016.", {"k": "cards", "items": ["2012", "2016"], "now": [1]}], ["Go on in 4s: 2020, 2024 and 1 more card.", {"k": "cards", "items": ["2012", "2016", "2020", "2024", "?"], "now": [4], "w": 5}], ["Step from card to card. Each step is 4 years. How many steps are there?", {"k": "cards", "items": ["2012", "2016", "2020", "2024", "2028"], "now": [0, 1, 2, 3, 4], "w": 5}]], "see": [["Draw a line from 2012 to 2028.", {"k": "open", "stops": ["2012", "2028"], "jumps": [[0, 1, "? years"]]}], ["Find the gap: take away 2012 from 2028.", [{"k": "open", "stops": ["2012", "2028"], "jumps": [[0, 1, "? years"]]}, {"k": "gk", "p": [["eq", "2028 − 2012 = [?]", 36]]}]], ["Draw jumps of 4 years. How many jumps are there?", {"k": "open", "stops": ["2012", "2016", "2020", "2024", "2028"], "jumps": [[0, 1, "+4"], [1, 2, "+4"], [2, 3, "+4"], [3, 4, "+4"]]}], ["So divide the gap by 4. Is anything left over? Circle Yes or No.", [{"k": "open", "stops": ["2012", "2016", "2020", "2024", "2028"], "jumps": [[0, 1, "+4"], [1, 2, "+4"], [2, 3, "+4"], [3, 4, "+4"]]}, {"k": "gk", "p": [["eq", "[?] ÷ 4 = [?]", 36]]}]]]}
  },
  "wedo-0": {
   "goal": "We decide: <, > or = for 2 pairs of times.",

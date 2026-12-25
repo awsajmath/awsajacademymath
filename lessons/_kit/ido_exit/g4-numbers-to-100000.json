@@ -1,0 +1,308 @@
+{
+ "id": "G4_Numbers_to_100000",
+ "module": "g4_numbers_to_100000",
+ "gap": "The Exit asks for the value of a digit and breaks a number into parts. The I Do problems only read a number and add 30 or 300.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Write the value of the 4. Then break apart 42,050.\", svg=pvc(42050, C5, mode=\"digits\", ring=0, cw=96, fs=48), work=AN(frs(\"The 4 is worth {B}.\", \"42,050 = {B} + {B} + {B}\"), \"40,000\", \"40,000\", \"2,000\", \"50\"), a=\"40,000; 42,050 = 40,000 + 2,000 + 50\", notes=\"The 4 is in the ten thousands: 40,000. The 2 is 2,000. The 5 is in the tens: 50. The 0s have no part.\")",
+   "g": {
+    "intro": "In this problem we say what a digit is worth. Then we break apart the number.",
+    "teach": "The place tells the value. The 4 is in the ten thousands, so it is worth 40,000. A 0 has no part.",
+    "how": [
+     "Point to the 4. Its place is TTh: 40,000.",
+     "The 2 is in the thousands: 2,000.",
+     "The 5 is in the tens: 50.",
+     "Write 42,050 = 40,000 + 2,000 + 50."
+    ],
+    "say": "The 4 is in the / *ten thousands* place. | The 4 is worth [40,000]. / 42,050 is [40,000] / and [2,000] and [50].",
+    "tier": "Smaller: break apart 2,050 first (2,000 + 50). Then 42,050.",
+    "watch": "Writing 500 for the 5. Response: “Put your finger on the 5. Which place is it in?”",
+    "concrete": [
+     "Build 42,050 with place value counters.",
+     "Move each column into its own part.",
+     "Say each part: 40,000, 2,000, 50."
+    ],
+    "visual": [
+     "Write 42,050 in a chart.",
+     "Draw a part-whole model with 3 parts. No part for a 0."
+    ],
+    "words": "Which place is the 4 in? What is it worth? Which places are empty?",
+    "best": [
+     {
+      "k": "pvchart",
+      "digits": 42050,
+      "show": "hidden",
+      "cols": [
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "partwhole",
+      "whole": 42050,
+      "parts": [
+       40000,
+       2000,
+       50
+      ]
+     },
+     {
+      "k": "arrowcards",
+      "n": 42050,
+      "split": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "The place tells us what the digit is worth.",
+    "ask": "What is the 4 worth in 42,050?",
+    "right": "40,000. 42,050 = 40,000 + 2,000 + 50.",
+    "mistake": "Writes 4,000: names the wrong place."
+   },
+   "steps": {
+    "goal": "We find: the value of the 4 and the parts of 42,050.",
+    "steps": [
+     "Write 42,050 in a place value chart.",
+     "The 4 is in the ten thousands place. It is worth 40,000.",
+     "The 2 is in the thousands place. It is worth 2,000.",
+     "The 5 is in the tens place. It is worth 50. The 0s have no part.",
+     "So the 4 is worth 40,000 and 42,050 = 40,000 + 2,000 + 50."
+    ],
+    "why": "Each digit is worth its place. A 0 only holds a place.",
+    "say": [
+     "Find the digit.",
+     "Say its place.",
+     "Write what it is worth."
+    ],
+    "answer": "The 4 is worth 40,000. 42,050 = 40,000 + 2,000 + 50.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Build 42,050 with counters: 4 ten thousands, 2 thousands, 5 tens.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 4,
+          "Th": 2,
+          "T": 5
+         }
+        ]
+       }
+      ],
+      [
+       "Point to the 4 counters. Each one is 10,000. What are they worth?",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 4,
+          "Th": 2,
+          "T": 5
+         }
+        ],
+        "hl": [
+         "TTh"
+        ]
+       }
+      ],
+      [
+       "Point to the 2 counters, then the 5 counters. What is each part worth?",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 4,
+          "Th": 2,
+          "T": 5
+         }
+        ],
+        "hl": [
+         "Th",
+         "T"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 4. It is in the ten thousands place.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "rows": [
+         "42050"
+        ],
+        "hl": [
+         "TTh"
+        ]
+       }
+      ],
+      [
+       "There are 0 hundreds and 0 ones. A 0 has no part.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "rows": [
+         "42050"
+        ],
+        "hl": [
+         "H",
+         "O"
+        ]
+       }
+      ],
+      [
+       "So make 3 parts: one for the 4, one for the 2, one for the 5.",
+       [
+        {
+         "k": "pv",
+         "cols": "TTh Th H T O",
+         "rows": [
+          "42050"
+         ],
+         "hl": [
+          "TTh",
+          "Th",
+          "T"
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "42,050 = ? + ? + ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "rows": [
+        "42050"
+       ],
+       "hl": []
+      },
+      [
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "rows": [
+         "42050"
+        ],
+        "hl": [
+         "TTh"
+        ]
+       },
+       {
+        "k": "tab",
+        "head": [
+         "digit",
+         "worth"
+        ],
+        "rows": [
+         [
+          "4",
+          "40,000"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "rows": [
+         "42050"
+        ],
+        "hl": [
+         "Th"
+        ]
+       },
+       {
+        "k": "tab",
+        "head": [
+         "digit",
+         "worth"
+        ],
+        "rows": [
+         [
+          "4",
+          "40,000"
+         ],
+         [
+          "2",
+          "2,000"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "rows": [
+         "42050"
+        ],
+        "hl": [
+         "T"
+        ]
+       },
+       {
+        "k": "tab",
+        "head": [
+         "digit",
+         "worth"
+        ],
+        "rows": [
+         [
+          "4",
+          "40,000"
+         ],
+         [
+          "2",
+          "2,000"
+         ],
+         [
+          "5",
+          "50"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "rows": [
+         "42050"
+        ],
+        "hl": [
+         "TTh",
+         "Th",
+         "T"
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "42,050 = 40,000 + 2,000 + 50"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "1 place value chart, arrow cards"
+  }
+ }
+}

@@ -25,6 +25,8 @@
   "5814f4077a": "Pair it: show 2 equal parts, then 3 parts. Ask, which can show a half?",
   "4efdd36b25": "Smaller: split a square in half first. Then the rectangle.",
   "a7fa1751ce": "Smaller: one half of 4 first (2 each). Then one half of 8.",
-  "e2d63cf6e8": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "e2d63cf6e8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "78f8c721a7": "Fewer: check A and C only. Count the parts. Then B.",
+  "322ae5c7ed": "Partly done: put a dot in the middle. The student draws 1 line through the dot and shades 1 part."
  }
 }

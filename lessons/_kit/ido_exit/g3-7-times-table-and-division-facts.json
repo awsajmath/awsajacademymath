@@ -1,0 +1,11 @@
+{
+ "id": "G3_7_times_table_and_division_facts",
+ "module": "g3_7_times_table_and_division_facts",
+ "gap": "The Exit asks for a missing number in 7 × □ = 77 and 24 ÷ □ = 8. No I Do shows how to find a missing factor or divisor.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}

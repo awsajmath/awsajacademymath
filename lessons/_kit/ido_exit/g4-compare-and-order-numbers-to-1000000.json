@@ -1,0 +1,11 @@
+{
+ "id": "G4_Compare_and_order_numbers_to_1000000",
+ "module": "g4_compare_and_order_numbers_to_1000000",
+ "gap": "The Exit asks students to order 3 numbers. Both I Do problems only compare 2 numbers.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-3"
+  ]
+ ]
+}

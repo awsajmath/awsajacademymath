@@ -27,6 +27,7 @@
   "b3fd03592a": "Give the first step: ones 14 and tens 12 are written. Student finds ? + 1 + 1 = 3.",
   "f7ed879c52": "Fewer: check the ones only: 4 + 8 = 12. Then the tens.",
   "eff8360f74": "Partly done: the ones column is done (14, exchange 1 ten). Student does tens and hundreds.",
-  "ccc2093991": "Partly done: the ones column is done (12, exchange 1 ten). Student does tens and hundreds."
+  "ccc2093991": "Partly done: the ones column is done (12, exchange 1 ten). Student does tens and hundreds.",
+  "22d558e36d": "Prerequisite first: 4 + 5 + 1 = 10 tens is 1 hundred. Then 345 + 57."
  }
 }

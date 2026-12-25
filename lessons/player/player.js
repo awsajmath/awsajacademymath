@@ -435,6 +435,10 @@
 </div>`);
 
   const slides = [...document.querySelectorAll('#stage section')];
+  // Talk first (We Do 1): its words are two students' answers, not the problem's. They live in a shadow root, so that Steps, Show me,
+  // Show answer and the tools read the problem alone, as before
+  const TALK_CSS = '.tfq{display:flex;align-items:center;justify-content:space-between;gap:30px;font-size:50px;font-weight:700;line-height:1.15;margin:0 0 12px}.tfq small{font-size:30px;font-weight:400;color:#33473a;background:#e3f0e4;border-radius:30px;padding:8px 24px}.tfr{display:grid;grid-template-columns:1fr 1fr;gap:28px}.tfc{border:5px solid #1F5FA8;border-radius:22px;background:#fff;padding:10px 26px 14px;text-align:center;min-width:0;box-sizing:border-box}.tfc+.tfc{border-color:#C85A00}.tfc i{display:block;font-style:normal;font-weight:700;font-size:34px;line-height:1.2;color:#1a1a1a}.tfc p{margin:2px 0 0;font-size:46px;font-weight:700;line-height:1.2;color:#0D47A1}.tfc p.s1{font-size:38px}.tfc p.s2{font-size:31px}.tfs{margin:14px 96px 0 0;background:#e3f0e4;border-radius:16px;padding:10px 26px;font-size:40px;line-height:1.25}.tfl{display:inline-block;width:190px;height:1em;border-bottom:4px solid #1a1a1a;vertical-align:baseline;margin:0 8px}.tfl.w{width:330px}.tfc.ok{outline:var(--tfok,none);outline-offset:3px}.sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}.sfrac>.fn,.sfrac>.fd{display:block;padding:0 .12em}.sfrac>.fd{border-top:.07em solid currentColor}';
+  slides.forEach(sec => sec.querySelectorAll(':scope > .talkf').forEach(t => { if (t.shadowRoot || !t.attachShadow) return; const h = t.innerHTML; t.textContent = ''; t.attachShadow({ mode: 'open' }).innerHTML = '<style>' + TALK_CSS + '</style>' + h; }));
   // two or more sums side by side in one line ("45 + 16 = [ ]    45 − 16 = [ ]"): each sum is kept whole, so a full line
   // breaks between the sums, never inside one (final audit, 23 Dec: "45 − 16" ended a line and "= [ ]" began the next)
   (function keepSums() {
@@ -671,7 +675,7 @@
   // the picture rule grows them together, so the cards scale with the picture (Tim, 6 Dec)
   const FILL_INSTR = '.prompt, .etxt, .lead, .tick, .rule, .say', FILL_PIC = '.pvis, .evis, .cvis, .wvis, .avis, .lvis, .learn:has(> .lvis), .wside';
   const FILL_CELLS = '.w4grid > .wcell, .agrid > .acell, .cgrid > .ccell, .egrid > .ecell';
-  const FILL_SKIP = '.badge, .wtag, .answer, template, style, script, .fillwork, .enrbadge';
+  const FILL_SKIP = '.badge, .wtag, .answer, template, style, script, .fillwork, .enrbadge, .talkf';
   // the content's own box (text lines, pictures, answer boxes, table cells), in slide px
   function inkBox(root) {
     const t = stage.getBoundingClientRect(), k = t.width / 1600 || 1; let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
@@ -1019,7 +1023,7 @@
       fillRows(sec, cells);
       return;
     }
-    const area = fillWrap(sec, '.bar, style, script, template, .answer, .badge, .enrbadge, .rgb, .psb, .pm, .ps-layer');   // .pm: the problem's corner button (probmenu.js) stays in its corner
+    const area = fillWrap(sec, '.bar, style, script, template, .answer, .badge, .enrbadge, .rgb, .psb, .pm, .ps-layer, .talkf');   // .pm: the problem's corner button (probmenu.js) stays in its corner
     if (!area) return;
     sec.classList.add('fillsec');
     const bar = sec.querySelector(':scope > .bar');
@@ -1029,8 +1033,10 @@
     const col = btnCol(sec); if (col) side = Math.max(side, Math.ceil(1600 - col + 12));
     sec.dataset.fillcol = col ? Math.round(col) : '';
     Object.assign(area.style, { top: top + 'px', left: side + 'px', right: side + 'px' });
+    const talk = sec.querySelector(':scope > .talkf');      // Talk first (We Do 1): the problem fills the room over the two answers
+    if (talk) area.style.bottom = Math.ceil(900 - slideRect(talk).y + 16) + 'px';
     const inn = area.querySelector(':scope > .fillin');
-    const onlyPrompt = inn.querySelector(':scope > .prompt') && !inn.querySelector(':scope > :not(.prompt)');
+    const onlyPrompt = !talk && inn.querySelector(':scope > .prompt') && !inn.querySelector(':scope > :not(.prompt)');
     sec.classList.toggle('filllist', !!inn.querySelector(':scope > .ylist'));
     if (sec.classList.contains('filllist')) return fillList(area);
     if (onlyPrompt) {               // prompt large, the work space under it (grid paper or blank)
@@ -3617,6 +3623,9 @@
   if (PLAYER_DIR && !window.AwsajStandard) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'standard.js'; document.body.appendChild(sc); }
   // Hear it: a sound button beside each key word, English and Arabic (hearit.js, Tim 25 Dec)
   if (PLAYER_DIR && !window.AwsajHear) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'hearit.js'; document.body.appendChild(sc); }
+  // the key words on a slide are highlighted and open their word card (wordcards.js, Tim 25 Dec)
+  if (PLAYER_DIR && !window.AwsajWords) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'wordcards.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'wordcards.js'; document.body.appendChild(sc); }
   // the lesson part bar in the top bar (partbar.js, Tim 4 Dec, Simplify item 6, option B)
   if (PLAYER_DIR && !window.AwsajParts) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'partbar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'partbar.js'; document.body.appendChild(sc); }

@@ -10,7 +10,7 @@
   {"n": 8, "say": "I add 53 cm and 18 cm, and 3 + 8 is 11 ones.", "ask": "What is the total height?", "look_for": {"right": "71 cm", "mistake": "Writing 61 cm: no exchange."}},
   {"n": 9, "say": "20 mm is 2 cm, so I add 2 cm and 10 cm.", "ask": "What is 20 mm + 10 cm?", "look_for": {"right": "20 mm = 2 cm. 2 cm + 10 cm = 12 cm.", "mistake": "Writes 30 cm: adds 20 and 10 without changing mm to cm."}},
   {"n": 10, "say": "I add 45 cm and 63 cm, then change it to m and cm.", "ask": "What is the total length?", "look_for": {"right": "108 cm = 1 m and 8 cm", "mistake": "Writing 1 m 80 cm."}},
-  {"n": 11, "say": "Add the ones, then the tens.", "ask": "What is 36 cm + 47 cm?", "look_for": {"right": "83 cm", "mistake": "Writes 713: writes 13 ones without exchanging 10 ones for a ten."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 36 cm + 47 cm?", "look_for": {"right": "Dana: 83 cm", "mistake": "Omar: writes 13 ones without an exchange."}},
   {"n": 12, "say": "23 and 17 make 40, so add them first.", "ask": "What is the total length?", "look_for": {"right": "52 cm (23 + 17 = 40, 40 + 12 = 52)", "mistake": "Writes 42 cm: gets 23 + 17 = 30, missing the exchange."}},
   {"n": 13, "say": "Check the units in each one.", "ask": "Is 20 mm + 10 cm = 30 cm true?", "look_for": {"right": "False. True.", "mistake": "Says the first is true: adds 20 + 10 without changing mm to cm."}},
   {"n": 14, "say": "Add the centimeters together.", "ask": "What is 34 cm + 25 cm?", "look_for": {"right": "59 cm", "mistake": "Writes 9 cm: adds only the ones."}},

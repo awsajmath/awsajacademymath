@@ -374,40 +374,6 @@
   "fill": ["4", "4/7"]
  },
  "ido-1": {
-  "goal": "We find: 1/2 × 7 as a fraction and as a mixed number.",
-  "steps": [
-   "Each part is 1/2. There are 7 blue parts.",
-   "1/2 × 7 = 7/2.",
-   "2 halves make 1 whole.",
-   "Put the 7 halves in pairs. Each pair is 1 whole.",
-   "So 1/2 × 7 = 7/2 = 3 1/2."
-  ],
-  "why": "Every 2 halves make 1 whole.",
-  "say": [
-   "7 times 1 half is 7 halves.",
-   "2 halves make 1 whole.",
-   "3 wholes and 1 half."
-  ],
-  "answer": "1/2 × 7 = 7/2 = 3 1/2.",
-  "pic": {
-   "fp": "1bdathh",
-   "make": [
-    ["Take 7 paper pieces. Each piece is 1/2.", {"k": "frac", "items": [[1, 2], [1, 2], [1, 2], [1, 2], [1, 2], [1, 2], [1, 2]]}],
-    ["Fill 1 whole strip. How many pieces of 1/2 does it need?", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/2", "o"], [1, "?", "w"]]}]}],
-    ["It needs 2 pieces. 2 halves make 1 whole.", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/2", "o"], [1, "1/2", "o"]]}]}],
-    ["Go on with the other 5 pieces. How many whole strips? Is a piece left?", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/2", "o"], [1, "1/2", "o"]]}, {"lab": "5 more", "parts": [[1, "1/2", "o"], [1, "1/2", "o"], [1, "1/2", "o"], [1, "1/2", "o"], [1, "1/2", "o"]]}]}]
-   ],
-   "see": [
-    ["Look at the 4 bars. Each bar is 1 whole, cut into 2 equal parts.", {"k": "own", "marks": [], "crop": [0, 0, 420, 196]}],
-    ["The blue parts show 1/2 × 7. How many halves are in the first bar?", {"k": "own", "marks": [["ring", 5, 6, 310, 46], ["t", 85, 29, "1/2", "n", 22], ["t", 235, 29, "1/2", "n", 22], ["t", 368, 29, "?", "b", 30]], "crop": [0, 0, 420, 196]}],
-    ["There are 2 halves. 2 halves make 1 whole.", {"k": "own", "marks": [["ring", 5, 6, 310, 46], ["t", 85, 29, "1/2", "n", 22], ["t", 235, 29, "1/2", "n", 22], ["t", 368, 29, "1", "b", 30]], "crop": [0, 0, 420, 196]}],
-    ["Now count every half that is blue. How many halves in all?", [{"k": "own", "marks": [["t", 85, 29, "1/2", "n", 22], ["t", 235, 29, "1/2", "n", 22], ["t", 85, 75, "1/2", "n", 22], ["t", 235, 75, "1/2", "n", 22], ["t", 85, 121, "1/2", "n", 22], ["t", 235, 121, "1/2", "n", 22], ["t", 85, 167, "1/2", "n", 22]], "crop": [0, 0, 420, 196]}, {"k": "eq", "rows": ["1/2 × 7 = ?/2"]}]],
-    ["So write the halves. Then count the full bars and the half that is left.", [{"k": "own", "marks": [["t", 85, 29, "1/2", "n", 22], ["t", 235, 29, "1/2", "n", 22], ["t", 85, 75, "1/2", "n", 22], ["t", 235, 75, "1/2", "n", 22], ["t", 85, 121, "1/2", "n", 22], ["t", 235, 121, "1/2", "n", 22], ["t", 85, 167, "1/2", "n", 22], ["t", 368, 29, "1", "b", 30], ["t", 368, 75, "?", "b", 30], ["t", 368, 121, "?", "b", 30]], "crop": [0, 0, 420, 196]}, {"k": "eq", "rows": ["1/2 × 7 = ?/2 = ? ?/2"]}]]
-   ]
-  },
-  "fill": ["1", "1", "7", "3", "1"]
- },
- "wedo-2": {
   "goal": "We find: 3 × 5/8 as a fraction and as a mixed number.",
   "steps": [
    "3 × 5/8 is 3 groups of 5 eighths.",
@@ -423,24 +389,36 @@
    "8 eighths make 1 whole."
   ],
   "answer": "3 × 5/8 = 15/8 = 1 7/8.",
-  "pic": {
-   "fp": "1stwcpj",
-   "make": [
-    ["Take 5 paper pieces of 1/8. This is 5/8.", {"k": "frac", "items": [[5, 8, "", "o"]]}],
-    ["Do it 3 times. How many eighths? 5 × 3 = ?", [{"k": "frac", "items": [[5, 8, "", "o"], [5, 8, "", "o"], [5, 8, "", "o"]]}, {"k": "eq", "rows": ["5 × 3 = ?"]}]],
-    ["5 × 3 = 15 eighths. Fill 1 whole strip. How many eighths does it need?", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]]}]}],
-    ["It needs 8 eighths. Put the rest on a new strip. How many are left?", [{"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"]]}, {"lab": "New", "parts": [[8, "?", "w"]]}]}, {"k": "eq", "rows": ["15 − 8 = ?"]}]]
-   ],
-   "see": [
-    ["Look at the 2 bars. Each bar is 1 whole, cut into 8 equal parts.", {"k": "own", "marks": []}],
-    ["The blue parts show 3 groups of 5/8. Here is the first group of 5.", {"k": "own", "marks": [["path", "M13.0,14 H269.0 V46 H13.0 Z", "r"], ["t", 36.0, 30, "1", "r", 20], ["t", 88.5, 30, "2", "r", 20], ["t", 141.0, 30, "3", "r", 20], ["t", 193.5, 30, "4", "r", 20], ["t", 246.0, 30, "5", "r", 20]]}],
-    ["Here are the other 2 groups of 5. How many blue parts in all? 5 × 3 = ?", [{"k": "own", "marks": [["path", "M13.0,14 H269.0 V46 H13.0 Z", "r"], ["path", "M275.5,14 H426.5 V46 H275.5 Z", "g"], ["path", "M13.0,62 H111.5 V94 H13.0 Z", "g"], ["path", "M118.0,62 H374.0 V94 H118.0 Z", "p"], ["t", 36.0, 30, "1", "r", 20], ["t", 88.5, 30, "2", "r", 20], ["t", 141.0, 30, "3", "r", 20], ["t", 193.5, 30, "4", "r", 20], ["t", 246.0, 30, "5", "r", 20], ["t", 298.5, 30, "1", "g", 20], ["t", 351.0, 30, "2", "g", 20], ["t", 403.5, 30, "3", "g", 20], ["t", 36.0, 78, "4", "g", 20], ["t", 88.5, 78, "5", "g", 20], ["t", 141.0, 78, "1", "p", 20], ["t", 193.5, 78, "2", "p", 20], ["t", 246.0, 78, "3", "p", 20], ["t", 298.5, 78, "4", "p", 20], ["t", 351.0, 78, "5", "p", 20]]}, {"k": "eq", "rows": ["5 × 3 = ?"]}]],
-    ["5 × 3 = 15. There are 15 eighths. How many eighths fill the first bar?", [{"k": "own", "marks": [["ring", 5, 6, 430, 48]]}, {"k": "eq", "rows": ["the first bar = ? eighths"]}]],
-    ["8 eighths fill the first bar. That is 1 whole. Look at the second bar.", [{"k": "own", "marks": [["ring", 5, 54, 430, 48]]}, {"k": "eq", "rows": ["15 − 8 = ?"]}]],
-    ["So write the answer 2 ways: all the eighths, and 1 whole and the eighths left.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["3 × 5/8 = ?/8 = 1 ?/8"]}]]
-   ]
-  },
-  "fill": ["15", "7"]
+  "pic": {"fp": "1stwcpj", "make": [["Take 5 paper pieces of 1/8. This is 5/8.", {"k": "frac", "items": [[5, 8, "", "o"]]}], ["Do it 3 times. How many eighths? 5 × 3 = ?", [{"k": "frac", "items": [[5, 8, "", "o"], [5, 8, "", "o"], [5, 8, "", "o"]]}, {"k": "eq", "rows": ["5 × 3 = ?"]}]], ["5 × 3 = 15 eighths. Fill 1 whole strip. How many eighths does it need?", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]]}]}], ["It needs 8 eighths. Put the rest on a new strip. How many are left?", [{"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"]]}, {"lab": "New", "parts": [[8, "?", "w"]]}]}, {"k": "eq", "rows": ["15 − 8 = ?"]}]]], "see": [["Look at the 2 bars. Each bar is 1 whole, cut into 8 equal parts.", {"k": "own", "marks": []}], ["The blue parts show 3 groups of 5/8. Here is the first group of 5.", {"k": "own", "marks": [["path", "M13.0,14 H269.0 V46 H13.0 Z", "r"], ["t", 36.0, 30, "1", "r", 20], ["t", 88.5, 30, "2", "r", 20], ["t", 141.0, 30, "3", "r", 20], ["t", 193.5, 30, "4", "r", 20], ["t", 246.0, 30, "5", "r", 20]]}], ["Here are the other 2 groups of 5. How many blue parts in all? 5 × 3 = ?", [{"k": "own", "marks": [["path", "M13.0,14 H269.0 V46 H13.0 Z", "r"], ["path", "M275.5,14 H426.5 V46 H275.5 Z", "g"], ["path", "M13.0,62 H111.5 V94 H13.0 Z", "g"], ["path", "M118.0,62 H374.0 V94 H118.0 Z", "p"], ["t", 36.0, 30, "1", "r", 20], ["t", 88.5, 30, "2", "r", 20], ["t", 141.0, 30, "3", "r", 20], ["t", 193.5, 30, "4", "r", 20], ["t", 246.0, 30, "5", "r", 20], ["t", 298.5, 30, "1", "g", 20], ["t", 351.0, 30, "2", "g", 20], ["t", 403.5, 30, "3", "g", 20], ["t", 36.0, 78, "4", "g", 20], ["t", 88.5, 78, "5", "g", 20], ["t", 141.0, 78, "1", "p", 20], ["t", 193.5, 78, "2", "p", 20], ["t", 246.0, 78, "3", "p", 20], ["t", 298.5, 78, "4", "p", 20], ["t", 351.0, 78, "5", "p", 20]]}, {"k": "eq", "rows": ["5 × 3 = ?"]}]], ["5 × 3 = 15. There are 15 eighths. How many eighths fill the first bar?", [{"k": "own", "marks": [["ring", 5, 6, 430, 48]]}, {"k": "eq", "rows": ["the first bar = ? eighths"]}]], ["8 eighths fill the first bar. That is 1 whole. Look at the second bar.", [{"k": "own", "marks": [["ring", 5, 54, 430, 48]]}, {"k": "eq", "rows": ["15 − 8 = ?"]}]], ["So write the answer 2 ways: all the eighths, and 1 whole and the eighths left.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["3 × 5/8 = ?/8 = 1 ?/8"]}]]]},
+  "fill": [
+   "15",
+   "7"
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: 1/2 × 7 as a fraction and as a mixed number.",
+  "steps": [
+   "Each part is 1/2. There are 7 blue parts.",
+   "1/2 × 7 = 7/2.",
+   "2 halves make 1 whole.",
+   "Put the 7 halves in pairs. Each pair is 1 whole.",
+   "So 1/2 × 7 = 7/2 = 3 1/2."
+  ],
+  "why": "Every 2 halves make 1 whole.",
+  "say": [
+   "7 times 1 half is 7 halves.",
+   "2 halves make 1 whole.",
+   "3 wholes and 1 half."
+  ],
+  "answer": "1/2 × 7 = 7/2 = 3 1/2.",
+  "pic": {"fp": "1bdathh", "make": [["Take 7 paper pieces. Each piece is 1/2.", {"k": "frac", "items": [[1, 2], [1, 2], [1, 2], [1, 2], [1, 2], [1, 2], [1, 2]]}], ["Fill 1 whole strip. How many pieces of 1/2 does it need?", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/2", "o"], [1, "?", "w"]]}]}], ["It needs 2 pieces. 2 halves make 1 whole.", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/2", "o"], [1, "1/2", "o"]]}]}], ["Go on with the other 5 pieces. How many whole strips? Is a piece left?", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/2", "o"], [1, "1/2", "o"]]}, {"lab": "5 more", "parts": [[1, "1/2", "o"], [1, "1/2", "o"], [1, "1/2", "o"], [1, "1/2", "o"], [1, "1/2", "o"]]}]}]], "see": [["Look at the 4 bars. Each bar is 1 whole, cut into 2 equal parts.", {"k": "own", "marks": [], "crop": [0, 0, 420, 196]}], ["The blue parts show 1/2 × 7. How many halves are in the first bar?", {"k": "own", "marks": [["ring", 5, 6, 310, 46], ["t", 85, 29, "1/2", "n", 22], ["t", 235, 29, "1/2", "n", 22], ["t", 368, 29, "?", "b", 30]], "crop": [0, 0, 420, 196]}], ["There are 2 halves. 2 halves make 1 whole.", {"k": "own", "marks": [["ring", 5, 6, 310, 46], ["t", 85, 29, "1/2", "n", 22], ["t", 235, 29, "1/2", "n", 22], ["t", 368, 29, "1", "b", 30]], "crop": [0, 0, 420, 196]}], ["Now count every half that is blue. How many halves in all?", [{"k": "own", "marks": [["t", 85, 29, "1/2", "n", 22], ["t", 235, 29, "1/2", "n", 22], ["t", 85, 75, "1/2", "n", 22], ["t", 235, 75, "1/2", "n", 22], ["t", 85, 121, "1/2", "n", 22], ["t", 235, 121, "1/2", "n", 22], ["t", 85, 167, "1/2", "n", 22]], "crop": [0, 0, 420, 196]}, {"k": "eq", "rows": ["1/2 × 7 = ?/2"]}]], ["So write the halves. Then count the full bars and the half that is left.", [{"k": "own", "marks": [["t", 85, 29, "1/2", "n", 22], ["t", 235, 29, "1/2", "n", 22], ["t", 85, 75, "1/2", "n", 22], ["t", 235, 75, "1/2", "n", 22], ["t", 85, 121, "1/2", "n", 22], ["t", 235, 121, "1/2", "n", 22], ["t", 85, 167, "1/2", "n", 22], ["t", 368, 29, "1", "b", 30], ["t", 368, 75, "?", "b", 30], ["t", 368, 121, "?", "b", 30]], "crop": [0, 0, 420, 196]}, {"k": "eq", "rows": ["1/2 × 7 = ?/2 = ? ?/2"]}]]]},
+  "fill": [
+   "1",
+   "1",
+   "7",
+   "3",
+   "1"
+  ]
  },
  "wedo-3": {
   "goal": "We decide: is Maha right that 5 bricks are 5/50 m long?",

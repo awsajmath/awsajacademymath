@@ -326,36 +326,21 @@
   "fill": ["6", "2", "4", "6"]
  },
  "ido-1": {
-  "goal": "We find: the number sentence with the whole first.",
+  "goal": "We find: the whole. Then we write 2 sentences.",
   "steps": [
-   "The whole is 9. Write 9 first.",
-   "Write = after the 9.",
-   "The parts are 5 and 4.",
-   "So write 9 = 5 + 4."
+   "The parts are 6 and 4.",
+   "Count on from 6: 7, 8, 9, 10. The whole is 10.",
+   "Write the parts, then the whole: 6 + 4 = 10.",
+   "So put the whole first: 10 = 6 + 4."
   ],
-  "why": "= means both sides are the same amount. The whole can go first.",
+  "why": "6 and 4 together make 10. = means both sides are the same amount.",
   "say": [
-   "The whole is 9.",
-   "The parts are 5 and 4.",
-   "9 is equal to 5 plus 4."
+   "The parts are 6 and 4.",
+   "6 + 4 = 10.",
+   "10 = 6 + 4."
   ],
-  "answer": "9 = 5 + 4.",
-  "pic": {
-   "fp": "61gzmo",
-   "make": [
-    ["Put 9 green counters in a line.", {"k": "gk", "p": [["col", ["cu", [[9, "g"]], {"per": 11}]]]}],
-    ["Put 5 red counters under them.", {"k": "gk", "p": [["col", ["cu", [[9, "g"]], {"per": 11}], ["cu", [[5, "r"]], {"per": 11}]]]}],
-    ["Put 4 yellow counters next to the red.", {"k": "gk", "p": [["col", ["cu", [[9, "g"]], {"per": 11}], ["cu", [[5, "r"], [4, "y"]], {"per": 11}]]]}],
-    ["Look at the 2 lines. Are they the same amount?", [{"k": "gk", "p": [["col", ["cu", [[9, "g"]], {"per": 11}], ["cu", [[5, "r"], [4, "y"]], {"per": 11}]]]}, {"k": "gk", "p": [["eq", "9 = [?] + [?]", 44]]}]]
-   ],
-   "see": [
-    ["Look at the picture. Find the whole and the parts.", {"k": "own", "crop": [-4, -4, 744, 238]}],
-    ["Which number is the whole?", {"k": "own", "crop": [-4, -4, 232, 238], "marks": [["path", "M58.0,52 a54,54 0 1,0 108,0 a54,54 0 1,0 -108,0", "o"]]}],
-    ["The whole is 9. This time write it first.", [{"k": "own", "crop": [-4, -4, 232, 238], "h": 250, "marks": [["path", "M58.0,52 a54,54 0 1,0 108,0 a54,54 0 1,0 -108,0", "o"]]}, {"k": "gk", "p": [["eq", "9 = ", 44]]}]],
-    ["Which numbers are the parts?", [{"k": "own", "crop": [-4, -4, 232, 238], "h": 250, "marks": [["path", "M0.0,176.8 a52,52 0 1,0 104,0 a52,52 0 1,0 -104,0", "o"], ["path", "M120.0,176.8 a52,52 0 1,0 104,0 a52,52 0 1,0 -104,0", "o"]]}, {"k": "gk", "p": [["eq", "9 = [?] + [?]", 44]]}]],
-    ["So write the 2 parts after =.", [{"k": "own", "crop": [-4, -4, 744, 238], "h": 200}, {"k": "gk", "p": [["eq", "9 = [?] + [?]", 44]]}]]
-   ]
-  }
+  "answer": "The whole is 10. 6 + 4 = 10 and 10 = 6 + 4.",
+  "keep": [{"k": "gk", "p": [["pw", "?", ["6", "4"]], ["cu", [[6, "r"], [4, "y"]], {"per": 11}]]}, {"k": "gk", "p": [["pw", "10", ["6", "4"]], ["cu", [[6, "r"], [4, "y"]], {"per": 11, "lab": "10"}]]}, {"k": "gk", "p": [["pw", "10", ["6", "4"]], ["eq", "{r:6} + {b:4} = 10", 38]]}, {"k": "gk", "p": [["pw", "10", ["6", "4"]], ["eq", "{r:6} + {b:4} = 10", 38], ["eq", "10 = {r:6} + {b:4}", 38]]}]
  },
  "wedo-1": {
   "goal": "We decide: is 1 = 6 + 7 right?",

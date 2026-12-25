@@ -132,38 +132,22 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
-  "goal": "We find: 36,847 + 30 and 36,847 + 300.",
+  "goal": "We find: the value of the 4 and the parts of 42,050.",
   "steps": [
-   "36,847 + 30: 4 tens and 3 more make 7 tens.",
-   "36,847 + 300: 8 hundreds and 3 more make 11 hundreds.",
-   "Exchange 10 hundreds for 1 thousand: 7 thousands, 1 hundred.",
-   "So 36,847 + 30 = 36,877 and 36,847 + 300 = 37,147."
+   "Write 42,050 in a place value chart.",
+   "The 4 is in the ten thousands place. It is worth 40,000.",
+   "The 2 is in the thousands place. It is worth 2,000.",
+   "The 5 is in the tens place. It is worth 50. The 0s have no part.",
+   "So the 4 is worth 40,000 and 42,050 = 40,000 + 2,000 + 50."
   ],
-  "why": "10 hundreds make 1 thousand.",
+  "why": "Each digit is worth its place. A 0 only holds a place.",
   "say": [
-   "Add 3 tens.",
-   "11 hundreds: exchange 10.",
-   "Now there are 7 thousands."
+   "Find the digit.",
+   "Say its place.",
+   "Write what it is worth."
   ],
-  "answer": "36,847 + 30 = 36,877 and 36,847 + 300 = 37,147.",
-  "pic": {
-   "fp": "47y76j",
-   "make": [
-    ["Make 36,847 with counters. Add 3 tens. How many tens now?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 3, "Th": 6, "H": 8, "T": 7, "O": 7}], "add": {"T": 3}}],
-    ["There are 7 tens. Read the first number.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 3, "Th": 6, "H": 8, "T": 7, "O": 7}], "hl": ["T"]}],
-    ["Make 36,847 again. Add 3 hundreds. How many hundreds now?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 3, "Th": 6, "H": 11, "T": 4, "O": 7}], "add": {"H": 3}}],
-    ["There are 11 hundreds. Exchange 10 hundreds for 1 thousand. How many thousands now?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 3, "Th": 6, "H": 11, "T": 4, "O": 7}], "gone": {"H": 10}, "hl": ["Th"]}]
-   ],
-   "see": [
-    ["Look at the chart. It shows 36,847.", {"k": "own", "marks": []}],
-    ["Add 30. That is 3 more tens. 4 + 3 = ? tens", {"k": "own", "marks": [["ring", 199, 6, 58, 92], ["t", 228, 130, "?", "r", 34]], "crop": [0, 0, 328, 156]}],
-    ["4 + 3 = 7. Write 7 tens. The other digits stay the same.", {"k": "own", "marks": [["ring", 199, 6, 58, 92], ["t", 228, 130, "7", "r", 34]], "crop": [0, 0, 328, 156]}],
-    ["Start again. Add 300. That is 3 more hundreds. 8 + 3 = ? hundreds", {"k": "own", "marks": [["ring", 135, 6, 58, 92], ["t", 164, 130, "?", "r", 34]], "crop": [0, 0, 328, 156]}],
-    ["8 + 3 = 11. Exchange 10 hundreds for 1 thousand. How many hundreds are left?", [{"k": "own", "marks": [["ring", 135, 6, 58, 92], ["t", 164, 130, "11", "r", 34]], "crop": [0, 0, 328, 156], "h": 170}, {"k": "bar", "rows": [{"parts": [[10, "10 hundreds", "o"], [1, "?", "g"]]}]}]],
-    ["1 hundred is left. How many thousands are there now? Look at the 6.", {"k": "own", "marks": [["ring", 71, 6, 58, 92], ["t", 164, 130, "1", "r", 34], ["t", 100, 130, "?", "r", 34]], "crop": [0, 0, 328, 156]}],
-    ["So write the 2 new numbers.", [{"k": "own", "marks": [], "h": 150}, {"k": "eq", "rows": ["36,847 + 30 = ?", "36,847 + 300 = ?"]}]]
-   ]
-  }
+  "answer": "The 4 is worth 40,000. 42,050 = 40,000 + 2,000 + 50.",
+  "pic": {"first": 1, "make": [["Build 42,050 with counters: 4 ten thousands, 2 thousands, 5 tens.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 2, "T": 5}]}], ["Point to the 4 counters. Each one is 10,000. What are they worth?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 2, "T": 5}], "hl": ["TTh"]}], ["Point to the 2 counters, then the 5 counters. What is each part worth?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 2, "T": 5}], "hl": ["Th", "T"]}]], "see": [["Look at the 4. It is in the ten thousands place.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["42050"], "hl": ["TTh"]}], ["There are 0 hundreds and 0 ones. A 0 has no part.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["42050"], "hl": ["H", "O"]}], ["So make 3 parts: one for the 4, one for the 2, one for the 5.", [{"k": "pv", "cols": "TTh Th H T O", "rows": ["42050"], "hl": ["TTh", "Th", "T"]}, {"k": "eq", "rows": ["42,050 = ? + ? + ?"]}]]], "write": [{"k": "pv", "cols": "TTh Th H T O", "rows": ["42050"], "hl": []}, [{"k": "pv", "cols": "TTh Th H T O", "rows": ["42050"], "hl": ["TTh"]}, {"k": "tab", "head": ["digit", "worth"], "rows": [["4", "40,000"]]}], [{"k": "pv", "cols": "TTh Th H T O", "rows": ["42050"], "hl": ["Th"]}, {"k": "tab", "head": ["digit", "worth"], "rows": [["4", "40,000"], ["2", "2,000"]]}], [{"k": "pv", "cols": "TTh Th H T O", "rows": ["42050"], "hl": ["T"]}, {"k": "tab", "head": ["digit", "worth"], "rows": [["4", "40,000"], ["2", "2,000"], ["5", "50"]]}], [{"k": "pv", "cols": "TTh Th H T O", "rows": ["42050"], "hl": ["TTh", "Th", "T"]}, {"k": "eq", "rows": ["42,050 = 40,000 + 2,000 + 50"]}]]}
  },
  "wedo-0": {
   "goal": "We find: the number for 2 ten thousands, 1 thousand, 3 hundreds, 1 ten, 4 ones.",

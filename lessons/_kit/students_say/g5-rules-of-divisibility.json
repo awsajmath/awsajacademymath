@@ -27,6 +27,8 @@
   "79fb33734b": "For 6, it must be / *even* and pass / the rule for 3. | I circle [78] / and [126].",
   "7d68c48aff": "I use a *rule* / for each box size. | Digit sum 9: [3] and [9]. / Ends in 5: [5]. / Not [2], not [10].",
   "80a438bbb3": "*1 example* breaks it. | 15 ends in 5. / 15 is [not] divisible by 10. / Dana is [not right].",
-  "d91e9deb96": "*1 example* that breaks it / shows not always. | 9 is divisible by 3. / 9 ÷ 6 = 1 r 3. / It is [false]."
+  "d91e9deb96": "*1 example* that breaks it / shows not always. | 9 is divisible by 3. / 9 ÷ 6 = 1 r 3. / It is [false].",
+  "3e6206a3c8": "For 9, / I use the *digit sum*. | 6 + 3 = 9: [yes]. / 5 + 7 = 12: / 57 is [not] divisible by 9.",
+  "5420079870": "For 3 and 9, / I use the *digit sum*. | 5 + 2 + 2 = [9]. / 22 ÷ 4 = [5] r [2]. / 1 number does not work. / The rule is [false]."
  }
 }

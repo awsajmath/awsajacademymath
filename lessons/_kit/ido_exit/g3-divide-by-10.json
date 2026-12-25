@@ -1,0 +1,204 @@
+{
+ "id": "G3_Divide_by_10",
+ "module": "g3_divide_by_10",
+ "gap": "The Exit asks for the missing first number (□ ÷ 10 = 36). Both I Do problems give the first number.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Find the missing numbers.\", svg=chart(350), work=AN(fr(f\"350 ÷ 10 = {BOX}\") + fr(f\"{BOX} ÷ 10 = 24\"), \"35\", \"240\"), a=\"350 ÷ 10 = 35 and 240 ÷ 10 = 24\", notes=\"÷ 10: every digit moves 1 place right. 350 ÷ 10 = 35. The first number is missing in ? ÷ 10 = 24, so go back: 24 × 10. Every digit moves 1 place left: 240.\")",
+   "g": {
+    "intro": "In this problem we divide by 10. Then we go back to find the first number.",
+    "teach": "÷ 10 moves every digit 1 place right. To go back, move every digit 1 place left: 24 becomes 240.",
+    "how": [
+     "350 ÷ 10: move the 3 and the 5 one place right. Read 35.",
+     "? ÷ 10 = 24: go back. 24 × 10.",
+     "Move the 2 and the 4 one place left. Write 0 in the ones: 240."
+    ],
+    "say": "÷ 10: every digit moves / *1 place right*. / 350 ÷ 10 = [35]. | Go back: every digit moves / *1 place left*. / [240] ÷ 10 = 24.",
+    "tier": "Smaller: ? ÷ 10 = 4 first. 4 tens are 40, so 40 ÷ 10 = 4.",
+    "watch": "Writing 2.4 or 14 for the first number. Response: “The first number is 10 times 24. Is it bigger than 24?”",
+    "concrete": [
+     "Make 350 with 3 hundreds and 5 tens. Exchange the hundreds for tens: 35 tens.",
+     "Now take 24 ten rods: 24 groups of 10.",
+     "Exchange 20 tens for 2 hundreds: 240."
+    ],
+    "visual": [
+     "Point to the arrows on the chart: 1 place right.",
+     "Write 24 on a new chart.",
+     "Draw the arrows back, 1 place left. Write 0 in the ones: 240."
+    ],
+    "words": "24 tens. What number is that? Check it: divide by 10.",
+    "best": [
+     {
+      "k": "pvchart",
+      "digits": 240
+     },
+     {
+      "k": "bundles",
+      "tens": 24,
+      "ones": 0
+     },
+     {
+      "k": "base10",
+      "a": 350,
+      "op": "show",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "The first number is missing, so I go back: times 10.",
+    "ask": "What number is 24 tens?",
+    "right": "35 and 240",
+    "mistake": "Writes 2.4: divides 24 by 10 and does not go back."
+   },
+   "steps": {
+    "goal": "We find: the 2 missing numbers.",
+    "steps": [
+     "350 ÷ 10: write 350 in the chart.",
+     "÷ 10: every digit moves 1 place right.",
+     "? ÷ 10 = 24. Go back: 24 × 10.",
+     "× 10: every digit moves 1 place left. Write 0 in the ones.",
+     "So 350 ÷ 10 = 35 and 240 ÷ 10 = 24."
+    ],
+    "why": "× 10 undoes ÷ 10. Check: 240 ÷ 10 = 24.",
+    "say": [
+     "÷ 10: 1 place right.",
+     "Go back: 1 place left.",
+     "240 ÷ 10 = 24."
+    ],
+    "answer": "350 ÷ 10 = 35 and 240 ÷ 10 = 24.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       [
+        "start",
+        "350"
+       ],
+       [
+        "÷ 10",
+        ""
+       ]
+      ],
+      "same": true
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        [
+         "start",
+         "350"
+        ],
+        [
+         "÷ 10",
+         "35"
+        ]
+       ],
+       "same": true,
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "350 ÷ 10 = [?]",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        [
+         "start",
+         "24"
+        ],
+        [
+         "× 10",
+         ""
+        ]
+       ],
+       "same": true
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "[?] ÷ 10 = 24",
+         36
+        ],
+        [
+         "eq",
+         "24 × 10 = [?]",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        [
+         "start",
+         "24"
+        ],
+        [
+         "× 10",
+         "240"
+        ]
+       ],
+       "same": true,
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "24 × 10 = [?]",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "350 ÷ 10 = {b:35}",
+        48
+       ],
+       [
+        "eq",
+        "{b:240} ÷ 10 = 24",
+        48
+       ]
+      ]
+     }
+    ]
+   },
+   "materials": "1 place value chart, base 10 blocks (3 hundreds, 35 tens)"
+  }
+ }
+}

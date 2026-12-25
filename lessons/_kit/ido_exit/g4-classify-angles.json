@@ -1,0 +1,11 @@
+{
+ "id": "G4_Classify_angles",
+ "module": "g4_classify_angles",
+ "gap": "The Exit asks students to find obtuse angles inside shapes. The I Do problems show only single angles.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-4"
+  ]
+ ]
+}

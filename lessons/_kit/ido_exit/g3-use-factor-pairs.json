@@ -1,0 +1,11 @@
+{
+ "id": "G3_Use_factor_pairs",
+ "module": "g3_use_factor_pairs",
+ "gap": "Exit question 2 asks for the missing number in a multiplication and a division. No I Do shows this.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-2"
+  ]
+ ]
+}

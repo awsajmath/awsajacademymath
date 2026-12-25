@@ -120,20 +120,23 @@
   "keep": [{"k": "own", "marks": []}, 0, 1, [{"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": [0, 2, 4, 6], "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"]]}, {"k": "eq", "rows": ["2 + 2 + 2 = 6"]}]]
  },
  "ido-1": {
-  "goal": "We find: 5 + 5 + 5 + 5 = .",
+  "goal": "We find: the number sentence for the groups in the picture.",
   "steps": [
-   "There are 4 groups of 5.",
-   "Draw a number line from 0. Make 4 jumps of 5.",
-   "Count in 5s: 5, 10, 15, 20.",
-   "So 5 + 5 + 5 + 5 = 20."
+   "There are 3 plates. Each plate has 5.",
+   "Write one 5 for each plate: 5 + 5 + 5.",
+   "Count in 5s: 5, 10, 15.",
+   "So 5 + 5 + 5 = 15."
   ],
-  "why": "Each 5 is one group, so counting in 5s adds all the groups.",
+  "why": "Each 5 is one plate, so counting in 5s adds all the plates.",
   "say": [
-   "One 5 for each group.",
-   "I count in 5s.",
-   "4 groups of 5 is 20."
+   "One 5 for each plate.",
+   "3 groups of 5.",
+   "Count in 5s: 5, 10, 15."
   ],
-  "answer": "5 + 5 + 5 + 5 = 20"
+  "answer": "5 + 5 + 5 = 15",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": []}, [{"k": "own", "marks": []}, {"k": "eq", "rows": ["5 + 5 + 5 = ?"]}], {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"]], "ask": [15]}, [{"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"]]}, {"k": "eq", "rows": ["5 + 5 + 5 = 15"]}]],
+  "seePics": [-1, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"]], "ask": [15]}, {"k": "eq", "rows": ["_ + _ + _ = ?"]}]
  },
  "wedo-0": {
   "goal": "We find: 10 + 10 + 10 = .",
@@ -234,23 +237,20 @@
   "answer": "10 + 10 + 10 + 10 = 40"
  },
  "youdo-4": {
-  "goal": "We find: the number sentence for the groups in the picture.",
+  "goal": "We find: 5 + 5 + 5 + 5 = .",
   "steps": [
-   "There are 3 plates. Each plate has 5.",
-   "Write one 5 for each plate: 5 + 5 + 5.",
-   "Count in 5s: 5, 10, 15.",
-   "So 5 + 5 + 5 = 15."
+   "There are 4 groups of 5.",
+   "Draw a number line from 0. Make 4 jumps of 5.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "So 5 + 5 + 5 + 5 = 20."
   ],
-  "why": "Each 5 is one plate, so counting in 5s adds all the plates.",
+  "why": "Each 5 is one group, so counting in 5s adds all the groups.",
   "say": [
-   "One 5 for each plate.",
-   "3 groups of 5.",
-   "Count in 5s: 5, 10, 15."
+   "One 5 for each group.",
+   "I count in 5s.",
+   "4 groups of 5 is 20."
   ],
-  "answer": "5 + 5 + 5 = 15",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "keep": [{"k": "own", "marks": []}, [{"k": "own", "marks": []}, {"k": "eq", "rows": ["5 + 5 + 5 = ?"]}], {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"]], "ask": [15]}, [{"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"]]}, {"k": "eq", "rows": ["5 + 5 + 5 = 15"]}]],
-  "seePics": [-1, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"]], "ask": [15]}, {"k": "eq", "rows": ["_ + _ + _ = ?"]}]
+  "answer": "5 + 5 + 5 + 5 = 20"
  },
  "youdo-7": {
   "goal": "We find: how many in all in 7 groups of 5.",

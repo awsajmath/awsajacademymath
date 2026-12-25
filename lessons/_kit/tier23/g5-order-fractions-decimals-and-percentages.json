@@ -24,6 +24,7 @@
   "e5ad251e20": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "c1e9350fa2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "0ad009c21f": "Fewer: check 0.09 > 10% only. Say 0.09 = 9% first.",
-  "d16e2e10a8": "Give the first step: 1 fourth = 25% and 0.3 = 30% are written. Student finds the most, then what is left."
+  "d16e2e10a8": "Give the first step: 1 fourth = 25% and 0.3 = 30% are written. Student finds the most, then what is left.",
+  "5852b4521e": "Fewer: place 0.1 and 90% only. Say 90% = 0.9 first."
  }
 }

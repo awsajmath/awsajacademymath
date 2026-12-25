@@ -32,22 +32,26 @@
   "answer": "7 tenths = 0.7."
  },
  "ido-1": {
-  "goal": "We find: the ones, the tenths and the number.",
+  "goal": "We find: the 3 missing numbers on the track.",
   "steps": [
-   "Count the counters in each column. Write each count in its box.",
-   "Ones: 2. Tenths: 6.",
-   "Write each count in the sentences.",
-   "Write the ones, the decimal point, then the tenths.",
-   "So there are 2 ones and 6 tenths. The number is 2.6."
+   "The numbers go up by 0.1 each time.",
+   "0.9 is 9 tenths. 1 more tenth makes 10 tenths.",
+   "10 tenths make 1 one. Then add 0.1 two more times.",
+   "So the missing numbers are 1, 1.1, 1.2."
   ],
-  "why": "Ones go before the point and tenths after it: 2 ones and 6 tenths is 2.6.",
+  "why": "10 tenths make 1 one, the same as 10 ones make 1 ten.",
   "say": [
-   "Count each column.",
-   "Ones, the point, then tenths.",
-   "The number is 2.6."
+   "I add 1 tenth each time.",
+   "10 tenths make 1.",
+   "Then 1.1 and 1.2."
   ],
-  "answer": "2 ones and 6 tenths. The number is 2.6.",
-  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+  "answer": "1, 1.1, 1.2.",
+  "pic": {"fp": "1hy8abd", "make": [["Put 9 tenths counters in the chart. This is 0.9.", {"k": "pv", "cols": "O . t", "cnt": [{"t": 9}]}], ["Take 1 more tenth. How many tenths will there be?", [{"k": "pv", "cols": "O . t", "cnt": [{"t": 9}]}, {"k": "gk", "p": [["row", ["t", "1 more tenth:"], ["cu", [[1, "p"]]]]]}]], ["Now there are 10 tenths. Exchange them for 1 counter in the next column.", {"k": "pv", "cols": "O . t", "cnt": [{"t": 10}], "add": {"t": 1}}], ["What number does the chart show now? Then add 1 tenth two more times.", [{"k": "pv", "cols": "O . t", "rows": ["?"]}, {"k": "gk", "p": [["row", ["t", "still to add:"], ["cu", [[2, "p"]]]]]}]]], "see": [["Look at the number track. Read the numbers. How much more is each box?", {"k": "own"}], ["Each box is 0.1 more. That is 1 tenth more.", {"k": "own", "marks": [["path", "M48.0 -2.0 Q94.0 -28.0 140.0 -2.0", "r"], ["path", "M140.0 -2.0 Q186.0 -28.0 232.0 -2.0", "r"], ["path", "M232.0 -2.0 Q278.0 -28.0 324.0 -2.0", "r"], ["t", 94.0, -34, "+ 0.1", "r", 26], ["t", 186.0, -34, "+ 0.1", "r", 26], ["t", 278.0, -34, "+ 0.1", "r", 26]], "crop": [-6, -56, 660, 136]}], ["0.9 is 9 tenths. Add 1 more tenth. How many tenths is that?", [{"k": "own", "marks": [["path", "M48.0 -2.0 Q94.0 -28.0 140.0 -2.0", "r"], ["path", "M140.0 -2.0 Q186.0 -28.0 232.0 -2.0", "r"], ["path", "M232.0 -2.0 Q278.0 -28.0 324.0 -2.0", "r"], ["t", 94.0, -34, "+ 0.1", "r", 26], ["t", 186.0, -34, "+ 0.1", "r", 26], ["t", 278.0, -34, "+ 0.1", "r", 26], ["path", "M324.0 -2.0 Q370.0 -28.0 416.0 -2.0", "r"], ["t", 370.0, -34, "+ 0.1", "r", 26]], "crop": [-6, -56, 660, 136], "h": 140}, {"k": "gk", "p": [["tf", 9, 0]]}]], ["It is 10 tenths. What number is the same as 10 tenths?", [{"k": "own", "marks": [["path", "M48.0 -2.0 Q94.0 -28.0 140.0 -2.0", "r"], ["path", "M140.0 -2.0 Q186.0 -28.0 232.0 -2.0", "r"], ["path", "M232.0 -2.0 Q278.0 -28.0 324.0 -2.0", "r"], ["t", 94.0, -34, "+ 0.1", "r", 26], ["t", 186.0, -34, "+ 0.1", "r", 26], ["t", 278.0, -34, "+ 0.1", "r", 26], ["path", "M324.0 -2.0 Q370.0 -28.0 416.0 -2.0", "r"], ["t", 370.0, -34, "+ 0.1", "r", 26], ["t", 416, 38, "?", "r", 26]], "crop": [-6, -56, 660, 136], "h": 140}, {"k": "gk", "p": [["tf", 9, 1]]}]], ["So write the number for 10 tenths. Then add 0.1 for each next box.", {"k": "own", "marks": [["path", "M324.0 -2.0 Q370.0 -28.0 416.0 -2.0", "r"], ["path", "M416.0 -2.0 Q462.0 -28.0 508.0 -2.0", "r"], ["path", "M508.0 -2.0 Q554.0 -28.0 600.0 -2.0", "r"], ["t", 370.0, -34, "+ 0.1", "r", 26], ["t", 462.0, -34, "+ 0.1", "r", 26], ["t", 554.0, -34, "+ 0.1", "r", 26], ["t", 416, 38, "?", "r", 26], ["t", 508, 38, "?", "r", 26], ["t", 600, 38, "?", "r", 26]], "crop": [-6, -56, 660, 136]}]]},
+  "fill": [
+   "1",
+   "1.1",
+   "1.2"
+  ]
  },
  "wedo-0": {
   "goal": "We find: the ones, the tenths and the number.",
@@ -343,37 +347,22 @@
   }
  },
  "wedo-1": {
-  "goal": "We find: the 3 missing numbers on the track.",
+  "goal": "We find: the ones, the tenths and the number.",
   "steps": [
-   "The numbers go up by 0.1 each time.",
-   "0.9 is 9 tenths. 1 more tenth makes 10 tenths.",
-   "10 tenths make 1 one. Then add 0.1 two more times.",
-   "So the missing numbers are 1, 1.1, 1.2."
+   "Count the counters in each column. Write each count in its box.",
+   "Ones: 2. Tenths: 6.",
+   "Write each count in the sentences.",
+   "Write the ones, the decimal point, then the tenths.",
+   "So there are 2 ones and 6 tenths. The number is 2.6."
   ],
-  "why": "10 tenths make 1 one, the same as 10 ones make 1 ten.",
+  "why": "Ones go before the point and tenths after it: 2 ones and 6 tenths is 2.6.",
   "say": [
-   "I add 1 tenth each time.",
-   "10 tenths make 1.",
-   "Then 1.1 and 1.2."
+   "Count each column.",
+   "Ones, the point, then tenths.",
+   "The number is 2.6."
   ],
-  "answer": "1, 1.1, 1.2.",
-  "pic": {
-   "fp": "1hy8abd",
-   "make": [
-    ["Put 9 tenths counters in the chart. This is 0.9.", {"k": "pv", "cols": "O . t", "cnt": [{"t": 9}]}],
-    ["Take 1 more tenth. How many tenths will there be?", [{"k": "pv", "cols": "O . t", "cnt": [{"t": 9}]}, {"k": "gk", "p": [["row", ["t", "1 more tenth:"], ["cu", [[1, "p"]]]]]}]],
-    ["Now there are 10 tenths. Exchange them for 1 counter in the next column.", {"k": "pv", "cols": "O . t", "cnt": [{"t": 10}], "add": {"t": 1}}],
-    ["What number does the chart show now? Then add 1 tenth two more times.", [{"k": "pv", "cols": "O . t", "rows": ["?"]}, {"k": "gk", "p": [["row", ["t", "still to add:"], ["cu", [[2, "p"]]]]]}]]
-   ],
-   "see": [
-    ["Look at the number track. Read the numbers. How much more is each box?", {"k": "own"}],
-    ["Each box is 0.1 more. That is 1 tenth more.", {"k": "own", "marks": [["path", "M48.0 -2.0 Q94.0 -28.0 140.0 -2.0", "r"], ["path", "M140.0 -2.0 Q186.0 -28.0 232.0 -2.0", "r"], ["path", "M232.0 -2.0 Q278.0 -28.0 324.0 -2.0", "r"], ["t", 94.0, -34, "+ 0.1", "r", 26], ["t", 186.0, -34, "+ 0.1", "r", 26], ["t", 278.0, -34, "+ 0.1", "r", 26]], "crop": [-6, -56, 660, 136]}],
-    ["0.9 is 9 tenths. Add 1 more tenth. How many tenths is that?", [{"k": "own", "marks": [["path", "M48.0 -2.0 Q94.0 -28.0 140.0 -2.0", "r"], ["path", "M140.0 -2.0 Q186.0 -28.0 232.0 -2.0", "r"], ["path", "M232.0 -2.0 Q278.0 -28.0 324.0 -2.0", "r"], ["t", 94.0, -34, "+ 0.1", "r", 26], ["t", 186.0, -34, "+ 0.1", "r", 26], ["t", 278.0, -34, "+ 0.1", "r", 26], ["path", "M324.0 -2.0 Q370.0 -28.0 416.0 -2.0", "r"], ["t", 370.0, -34, "+ 0.1", "r", 26]], "crop": [-6, -56, 660, 136], "h": 140}, {"k": "gk", "p": [["tf", 9, 0]]}]],
-    ["It is 10 tenths. What number is the same as 10 tenths?", [{"k": "own", "marks": [["path", "M48.0 -2.0 Q94.0 -28.0 140.0 -2.0", "r"], ["path", "M140.0 -2.0 Q186.0 -28.0 232.0 -2.0", "r"], ["path", "M232.0 -2.0 Q278.0 -28.0 324.0 -2.0", "r"], ["t", 94.0, -34, "+ 0.1", "r", 26], ["t", 186.0, -34, "+ 0.1", "r", 26], ["t", 278.0, -34, "+ 0.1", "r", 26], ["path", "M324.0 -2.0 Q370.0 -28.0 416.0 -2.0", "r"], ["t", 370.0, -34, "+ 0.1", "r", 26], ["t", 416, 38, "?", "r", 26]], "crop": [-6, -56, 660, 136], "h": 140}, {"k": "gk", "p": [["tf", 9, 1]]}]],
-    ["So write the number for 10 tenths. Then add 0.1 for each next box.", {"k": "own", "marks": [["path", "M324.0 -2.0 Q370.0 -28.0 416.0 -2.0", "r"], ["path", "M416.0 -2.0 Q462.0 -28.0 508.0 -2.0", "r"], ["path", "M508.0 -2.0 Q554.0 -28.0 600.0 -2.0", "r"], ["t", 370.0, -34, "+ 0.1", "r", 26], ["t", 462.0, -34, "+ 0.1", "r", 26], ["t", 554.0, -34, "+ 0.1", "r", 26], ["t", 416, 38, "?", "r", 26], ["t", 508, 38, "?", "r", 26], ["t", 600, 38, "?", "r", 26]], "crop": [-6, -56, 660, 136]}]
-   ]
-  },
-  "fill": ["1", "1.1", "1.2"]
+  "answer": "2 ones and 6 tenths. The number is 2.6.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "wedo-2": {
   "goal": "We decide: which chart shows 1.2?",

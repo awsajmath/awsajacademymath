@@ -1,0 +1,11 @@
+{
+ "id": "G5_The_mean",
+ "module": "g5_the_mean",
+ "gap": "The Exit gives the mean and asks for the total. Both I Dos only find the mean.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}

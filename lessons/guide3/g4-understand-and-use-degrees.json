@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "A quarter turn is 360 split into 4 equal parts.",
-   "ask": "How many degrees is a quarter turn?",
+   "say": "3 to 6 is 1 of 4 equal parts of the clock: a quarter turn.",
+   "ask": "How many degrees does it turn?",
    "look_for": {
     "right": "90°",
-    "mistake": "Writes 25: uses 100 as the full turn."
+    "mistake": "Writes 15: gives minutes, not degrees."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "A half turn goes halfway around.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many degrees is a half turn?",
    "look_for": {
-    "right": "180°",
-    "mistake": "Writes 50: uses 100 as the full turn."
+    "right": "Sara: 180°",
+    "mistake": "Talal: uses 100 as the full turn."
    }
   },
   {

@@ -1,0 +1,28 @@
+/* Word cards (wordcards.js, Tim 25 Dec): the highlight on a slide's key words and the card that opens */
+@font-face{font-family:"Awsaj Naskh";src:url(fonts/naskh-arabic-700.woff2) format('woff2');font-weight:700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+#kwLayer{position:absolute;inset:0;z-index:3;pointer-events:none;mix-blend-mode:multiply}   /* the layer blends, not the buttons: it is a stacking context */
+#kwLayer[hidden]{display:none}
+#kwLayer button{position:absolute;margin:0;padding:0;border:0;border-bottom:4px solid #C98A00;border-radius:7px 7px 3px 3px;background:#FFE08A;cursor:pointer;pointer-events:auto}
+#kwLayer button::after{content:"";position:absolute;inset:-10px -4px}
+#kwLayer button:hover{background:#FFD152}
+#kwLayer button:focus-visible{outline:5px solid #1565C0;outline-offset:3px}
+html[data-look=dark][data-slides=match] #kwLayer{mix-blend-mode:normal}
+html[data-look=dark][data-slides=match] #kwLayer button{background:rgba(255,209,82,.24);border-bottom-color:#FFD152}
+@media print{#kwLayer,.wcw{display:none!important}}
+
+.wc-pic{position:relative;width:100%;aspect-ratio:8/5}.wc-pic .lay{position:absolute;inset:0;width:100%;height:100%;display:block}.wc-pic svg{width:100%;height:100%;display:block}
+.wc-pic.turns{cursor:grab;touch-action:pan-y}
+.wc-ar{font-family:"Awsaj Naskh","Noto Naskh Arabic","Geeza Pro","Segoe UI",sans-serif;font-weight:700;color:#1E6F66}
+.wcw{position:fixed;inset:0;background:rgba(20,16,12,.45);display:flex;padding:14px;z-index:2147483000;overflow:auto}
+.wcw *{box-sizing:border-box}
+.wco{position:relative;margin:auto;background:#fff;border-radius:22px;border:3px solid #1F4E8C;width:min(1120px,100%);padding:22px 26px 20px;display:grid;grid-template-columns:1.35fr 1fr;column-gap:26px;font-family:Lexend,sans-serif;color:#1A1614;color-scheme:light;text-align:left}
+.wco .ph{position:relative;align-self:center}.wco .tip{position:absolute;left:0;right:0;bottom:-8px;text-align:center;color:#59636e;font-size:16px;pointer-events:none}
+.wco .wd{align-self:center;padding-top:34px;min-width:0}.wco .ln{display:grid;grid-template-columns:1fr 52px;align-items:center;gap:14px;justify-items:start;min-height:66px}
+.wco .en{font-size:clamp(30px,3.6vw,42px);font-weight:700;line-height:1.15}.wco .wc-ar{font-size:clamp(32px,4.2vw,48px);line-height:1.55}.wco .wc-ar.long{font-size:clamp(25px,3vw,33px)}
+.wco .tr{color:#2b333b;font-size:25px;font-weight:600;line-height:1.3;margin-bottom:14px}.wco .m{font-size:25px;line-height:1.35;border-top:2px solid #E5DED1;padding-top:14px}.wco .say{font-size:23px;line-height:1.35;color:#0D47A1;font-weight:700;margin-top:12px}
+.wco button{font:700 19px/1.1 Lexend,sans-serif;height:52px;border-radius:12px;border:2px solid #1A1614;background:#fff;color:#1A1614;padding:0 20px;cursor:pointer;margin:0;display:inline-flex;align-items:center;justify-content:center}
+.wco button.spk{width:52px;padding:0;border-color:#1F4E8C;color:#1F4E8C}.wco .spk svg{width:28px;height:28px}
+.wco .ft{grid-column:1/-1;display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:20px}.wco .ft .again{background:#F6C96A}
+.wco button.x{position:absolute;right:14px;top:14px;width:48px;height:48px;padding:0;font-size:30px;line-height:1;z-index:2}
+.wco button:focus-visible{outline:4px solid #7db8ea;outline-offset:2px}
+@media(max-width:760px){.wco{grid-template-columns:1fr;padding:16px}.wco .ph{margin-top:44px}.wco .wd{padding-top:16px}.wco .ft button{padding:0 12px;font-size:17px}}

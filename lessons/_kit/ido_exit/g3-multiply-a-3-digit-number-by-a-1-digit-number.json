@@ -1,0 +1,11 @@
+{
+ "id": "G3_Multiply_a_3_digit_number_by_a_1_digit_number",
+ "module": "g3_multiply_3_digit_by_1_digit",
+ "gap": "The Exit asks for an estimate first, then the exact answer. No I Do estimates.",
+ "swap": [
+  [
+   "ido-2",
+   "wedo-3"
+  ]
+ ]
+}

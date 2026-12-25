@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Subtract the wholes, then the sixths.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 4 5/6 − 2 1/6?",
    "look_for": {
-    "right": "2 4/6",
-    "mistake": "Writes 2 4/0: subtracts the bottoms too, 6 − 6."
+    "right": "Hamad: 2 4/6",
+    "mistake": "Hessa: subtracts the denominators too."
    }
   },
   {

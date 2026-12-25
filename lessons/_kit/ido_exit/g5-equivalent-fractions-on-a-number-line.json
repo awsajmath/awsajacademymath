@@ -1,0 +1,11 @@
+{
+ "id": "G5_Equivalent_fractions_on_a_number_line",
+ "module": "g5_equivalent_fractions_on_a_number_line",
+ "gap": "The Exit asks for 6/10 in simplest form, and You Do 3 and 4 ask to simplify. No I Do or We Do simplifies a fraction.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-4"
+  ]
+ ]
+}

@@ -8,6 +8,7 @@ import sys
 from fractions import Fraction
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+import jump_heads  # noqa: E402
 import svg  # noqa: E402
 from . import fdp_draw as D  # noqa: E402
 
@@ -142,7 +143,7 @@ def dline(lo, hi, n, labels=(), arrow=None, hops=(), box=None, W=440, fs=26, fmt
         xa, xc = X(a), X(c)
         top = y - 30 - min(40, abs(xc - xa) * .35)
         b += (f'<path d="M{xa:.1f},{y - 6} Q{(xa + xc) / 2:.1f},{top:.1f} {xc:.1f},{y - 6}" fill="none" stroke="{BLUE}" stroke-width="3"/>'
-              f'<polygon points="{xc - 7:.1f},{y - 16} {xc + 5:.1f},{y - 14} {xc:.1f},{y - 3}" fill="{BLUE}"/>'
+              f'<polygon points="{jump_heads.points(xa, y - 6, (xa + xc) / 2, top, xc, y - 6, 3)}" fill="{BLUE}"/>'
               + T((xa + xc) / 2, top + 6 - 6, t, fs - 4, fill=BLUE))
     if arrow is not None:
         xa = X(arrow)

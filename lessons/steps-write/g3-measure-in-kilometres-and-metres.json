@@ -78,19 +78,22 @@
   "answer": "3 km = 3,000 m."
  },
  "ido-1": {
-  "goal": "We find: 4 km 800 m = ? m.",
+  "goal": "We decide: which distance is greater.",
   "steps": [
-   "Split it: 4 km and 800 m.",
-   "1 km = 1,000 m, so 4 km = 4,000 m.",
-   "So 4 km 800 m = 4,000 + 800 = 4,800 m."
+   "1 km = 1,000 m, so 6 km = 6,000 m.",
+   "Add the 200 m: 6,000 + 200 = 6,200 m.",
+   "Compare 6,200 m and 6,020 m. The thousands are the same. Look at the hundreds.",
+   "So circle 6 km 200 m. 6,200 m is greater than 6,020 m."
   ],
-  "why": "4 km is 4,000 m, and 800 m more makes 4,800 m.",
+  "why": "6,200 has 2 hundreds. 6,020 has 0 hundreds.",
   "say": [
-   "Split it.",
-   "4 km = 4,000 m.",
-   "Join: 4,800 m."
+   "Change to meters.",
+   "6 km 200 m = 6,200 m.",
+   "6,200 is greater."
   ],
-  "answer": "4 km 800 m = 4,800 m."
+  "answer": "6 km 200 m = 6,200 m. Circle 6 km 200 m.",
+  "keep": [[{"k": "bar", "rows": [{"parts": [[1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [200, "", "g"]], "top": "6 km 200 m"}]}, {"k": "gk", "p": [["eq", "6 km = 6,000 m", 36]]}], {"k": "gk", "p": [["eq", "6,000 + 200 = 6,200", 36], ["eq", "6 km 200 m = {b:6,200} m", 36]]}, {"k": "pv", "cols": "Th H T O", "rows": [["Souq", "6,200"], ["Beach", "6,020"]], "same": true, "hl": ["H"]}, [{"k": "gk", "p": [["eq", "6,200 m > 6,020 m", 36]]}, {"k": "gk", "p": [["opt", [["6 km 200 m", "now"], "6,020 m"], {"per": 4}]]}]],
+  "pic": {"make": [["Build 6 km 200 m in meters: 6 thousands and 2 hundreds.", {"k": "pv", "cols": "Th H T O", "rows": [["6 km 200 m", "6,200"]], "same": true}], ["Build 6,020 m under it: 6 thousands and 2 tens.", {"k": "pv", "cols": "Th H T O", "rows": [["6 km 200 m", "6,200"], ["6,020 m", "6,020"]], "same": true}]], "see": [["Look at the 2 signs. The units are not the same.", {"k": "tab", "head": ["Souq", "Beach"], "rows": [["6 km 200 m", "6,020 m"]], "side": []}], ["Change 6 km 200 m to meters. 1 km is 1,000 m.", [{"k": "bar", "rows": [{"parts": [[1000, "1,000", "b"], [1000, "1,000", "b"], [1000, "1,000", "b"], [1000, "1,000", "b"], [1000, "1,000", "b"], [1000, "1,000", "b"], [200, "", "g"]], "top": "6 km 200 m = ? m"}]}]]]}
  },
  "wedo-1": {
   "goal": "We find: 7 km 350 m = ? m and 2,500 m = ? km ? m.",

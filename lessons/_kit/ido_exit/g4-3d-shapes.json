@@ -1,0 +1,11 @@
+{
+ "id": "G4_3D_shapes",
+ "module": "g4_3d_shapes",
+ "gap": "The Exit asks if all 3D shapes have a vertex. No I Do shows a shape with 0 vertices.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}
