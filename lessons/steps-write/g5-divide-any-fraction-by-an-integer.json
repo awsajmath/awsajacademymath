@@ -76,6 +76,7 @@
   "answer": "1/12 is smaller."
  },
  "exit-0": {
+  "boxes": ["5", "18"],
   "goal": "We find: 5/6 ÷ 3.",
   "steps": [
    "Draw a bar of 6 equal parts. Shade 5 parts: 5/6.",

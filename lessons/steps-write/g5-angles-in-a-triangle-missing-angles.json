@@ -14,6 +14,7 @@
   "answer": "8 × 6 = 48."
  },
  "exit-0": {
+  "boxes": ["62", "line"],
   "goal": "We find: angle d on the straight line and the reason.",
   "steps": [
    "118° and d are on a straight line.",
@@ -595,6 +596,7 @@
   "pic": {"fp": "1ybt082", "make": [["Cross 2 straws. Open them until one angle is 75°.", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "", "w"], [105, "", "w"]], "turn": 360, "from": 55}], ["Find a. It is the angle across the crossing from 75°.", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "a", "g"], [105, "", "w"]], "turn": 360, "from": 55}], ["Trace the 75° angle on thin paper. Turn it round to a. Does it fit?", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "a = ?", "g"], [105, "", "w"]], "turn": 360, "from": 55}]], "see": [["Trace the 2 lines with your finger. They cross at the top of the triangle.", {"k": "own", "marks": [["line", 26, 558.2, 395.4, 30.7, "r"], ["line", 586, 558.2, 143.4, 30.7, "b"]]}], ["Find a. It faces 75° across the crossing.", {"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]]}], ["The purple angle makes a straight line with 75°. It makes a straight line with a too. Compare a with 75°.", [{"k": "own", "marks": [["path", "M280.7,194.4 L253.7,162.2 A42,42 0 0 0 256.6,228.8 Z", "p"], ["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]], "crop": [0, 0, 612.0, 344]}, {"k": "bar", "rows": [{"parts": [[75, "75°", "o"], [105, "same", "p"]], "top": "180° (line 1)"}, {"parts": [[75, "a = ?", "g"], [105, "same", "p"]], "top": "180° (line 2)"}]}]], ["So compare a with 75°. Write a.", {"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]]}]], "write": [{"k": "own", "marks": [["line", 26, 558.2, 395.4, 30.7, "r"], ["line", 586, 558.2, 143.4, 30.7, "b"]]}, [{"k": "own", "marks": [["path", "M280.7,194.4 L253.7,162.2 A42,42 0 0 0 256.6,228.8 Z", "p"], ["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]], "crop": [0, 0, 612.0, 344]}, {"k": "bar", "rows": [{"parts": [[75, "75°", "o"], [105, "same", "p"]], "top": "180° (line 1)"}, {"parts": [[75, "a = ?", "g"], [105, "same", "p"]], "top": "180° (line 2)"}]}], {"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"], ["t", 281, 358, "75°", "b", 32]]}]}
  },
  "youdo-7": {
+  "boxes": ["45", "70"],
   "goal": "We decide: is c = 50°? Then we find c.",
   "steps": [
    "b is on a straight line with 135°: b = 180 − 135 = 45°.",

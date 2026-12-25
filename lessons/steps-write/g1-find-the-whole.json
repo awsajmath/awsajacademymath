@@ -112,6 +112,7 @@
   "answer": "The whole is 8."
  },
  "wedo-2": {
+  "boxes": ["8 + 8", "16"],
   "goal": "We decide: is Tariq right that the whole is 4?",
   "steps": [
    "8 is 1 part. It is one half.",
@@ -273,6 +274,7 @@
   "answer": "The whole is 18."
  },
  "youdo-7": {
+  "boxes": ["14", "12"],
   "goal": "We find: each whole, and the greater whole.",
   "steps": [
    "1/2 of the whole is 7. Add both parts: 7 + 7.",

@@ -60,6 +60,7 @@
   "answer": "1 tenth = 1/10 = 0.1."
  },
  "ido-1": {
+  "boxes": ["8", "8"],
   "goal": "We find: the shaded part 3 ways.",
   "steps": [
    "The bar has 10 equal parts: each part is 1 tenth.",

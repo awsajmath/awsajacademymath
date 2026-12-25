@@ -62,6 +62,7 @@
   "answer": "605 − 287 = 318."
  },
  "exit-0": {
+  "boxes": ["DCLXXXIII"],
   "goal": "We find: 683 in Roman numerals.",
   "steps": [
    "Split 683: 600, 80 and 3.",

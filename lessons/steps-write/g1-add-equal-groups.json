@@ -416,6 +416,7 @@
   }
  },
  "youdo-5": {
+  "boxes": ["2", "4"],
   "goal": "We find: how many 10 dh coins and 5 dh coins make 20 dh.",
   "steps": [
    "1. Count in 10s to 20: 10 + 10 = 20.",

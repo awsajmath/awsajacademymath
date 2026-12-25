@@ -61,6 +61,7 @@
   "answer": "A triangle has 3 corners."
  },
  "exit-0": {
+  "boxes": ["left"],
   "goal": "We decide: is the circle to the left or right of the square.",
   "steps": [
    "Put your finger on the square. Look at the picture in front of you.",

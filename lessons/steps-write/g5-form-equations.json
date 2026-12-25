@@ -579,6 +579,7 @@
   "fill": ["4p"]
  },
  "youdo-6": {
+  "boxes": ["2x + 6 = 30", "30 − 6 = 2x"],
   "goal": "We find: 2 different equations for the same bar model.",
   "steps": [
    "2 parts of x are 2x. The other part is 6.",

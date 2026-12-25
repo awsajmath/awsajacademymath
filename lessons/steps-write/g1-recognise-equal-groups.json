@@ -276,6 +276,7 @@
   "fill": ["2", "2", "2", "2"]
  },
  "wedo-1": {
+  "boxes": ["4", "3"],
   "goal": "We find: the missing group, and how many groups.",
   "steps": [
    "Count a full plate. It has 3 counters.",
@@ -314,6 +315,7 @@
   }
  },
  "youdo-2": {
+  "boxes": ["5", "2"],
   "goal": "We find: the missing group, and how many groups.",
   "steps": [
    "Count a full plate. It has 2 counters.",

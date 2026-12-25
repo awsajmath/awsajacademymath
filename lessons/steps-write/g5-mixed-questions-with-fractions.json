@@ -112,6 +112,7 @@
   "answer": "3/10"
  },
  "wedo-0": {
+  "boxes": ["6", "12"],
   "goal": "We find: the area.",
   "steps": [
    "The area is length × width: 3/4 × 2/3. Draw a square, 1 m by 1 m. It is 1 whole.",
@@ -167,6 +168,7 @@
   "fill": ["3 1/2 m"]
  },
  "youdo-4": {
+  "boxes": ["15", "24"],
   "goal": "We find: what fraction of an hour the comic is.",
   "steps": [
    "Read the story two times.",

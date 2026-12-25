@@ -357,6 +357,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["big cup"],
   "goal": "We find: the cup that holds more.",
   "steps": [
    "Look at the 2 cups.",

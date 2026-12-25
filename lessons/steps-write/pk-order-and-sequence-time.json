@@ -299,6 +299,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["the bread", "the cheese", "the sandwich"],
   "goal": "We find: the order of the sandwich pictures.",
   "steps": [
    "Look at the 3 sandwich pictures.",

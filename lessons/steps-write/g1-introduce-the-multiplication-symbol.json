@@ -351,6 +351,7 @@
   "answer": "2 groups of 5 is 2 × 5 = 10."
  },
  "youdo-7": {
+  "boxes": ["4", "4"],
   "goal": "We find: a multiplication that makes 16.",
   "steps": [
    "Take 16 dots. Put them in equal rows.",

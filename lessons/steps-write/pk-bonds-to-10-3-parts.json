@@ -391,6 +391,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["6", "3", "1", "10"],
   "goal": "We find: the 3 parts and how many in all.",
   "steps": [
    "Count the red. How many?",

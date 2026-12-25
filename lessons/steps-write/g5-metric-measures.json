@@ -300,6 +300,7 @@
   "fill": ["✓", "✗", "✓"]
  },
  "youdo-5": {
+  "boxes": ["km", "kg", "L", "m"],
   "goal": "We decide: the best unit for each one.",
   "steps": [
    "Road: how long? Very long: km.",
@@ -430,6 +431,7 @@
   }
  },
  "ido-1": {
+  "boxes": ["t", "g", "kg"],
   "goal": "We decide: which unit is best for each mass, g, kg or t?",
   "steps": [
    "The apple is light, less than 1 kg. Use g.",

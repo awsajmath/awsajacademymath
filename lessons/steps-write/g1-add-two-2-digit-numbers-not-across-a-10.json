@@ -258,6 +258,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 0, 0]}], ["eq", "3 tens + 4 tens = [?] tens", 30]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 4, 0]}], ["eq", "3 tens + 4 tens = [?] tens", 30]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 4, 0]}], ["eq", "3 tens + 4 tens = {b:7} tens", 30]]}]
  },
  "youdo-5": {
+  "boxes": ["4", "2"],
   "goal": "We find the missing digits: ?2 + ?3 = 65.",
   "steps": [
    "Ones: 2 + 3 = 5. The ones are done.",

@@ -211,6 +211,7 @@
   }
  },
  "youdo-6": {
+  "boxes": ["431", "200", "431"],
   "goal": "We find: how many Tamim added.",
   "steps": [
    "Eman starts at 731. Jump back 3 hundreds.",

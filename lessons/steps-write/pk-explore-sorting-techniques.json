@@ -441,6 +441,7 @@
   "note": "The new button can be any shape. Only the color must be right."
  },
  "exit-0": {
+  "boxes": ["size"],
   "goal": "We find: a way to sort the buttons.",
   "steps": [
    "Look at the buttons. Pick a way.",

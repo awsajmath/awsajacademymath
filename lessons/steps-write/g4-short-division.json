@@ -472,6 +472,7 @@
   "fill": ["8"]
  },
  "youdo-6": {
+  "boxes": ["the 0 in the tens", "206"],
   "goal": "We find: Eman's mistake and the right answer to 618 ÷ 3.",
   "steps": [
    "Hundreds: 6 ÷ 3 = 2.",

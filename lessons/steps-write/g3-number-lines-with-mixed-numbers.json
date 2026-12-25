@@ -550,6 +550,7 @@
   "keep": [[{"k": "line", "lo": 3, "hi": 4, "step": 0.3333333333333333, "lab": [3, 4], "fmt": "f3"}, {"k": "gk", "p": [["opt", ["left", "right"], {"per": 4}]]}], {"k": "line", "lo": 3, "hi": 4, "step": 0.3333333333333333, "lab": [3, 4], "fmt": "f3"}, [{"k": "line", "half": 3.5, "lo": 3, "hi": 4, "step": 0.3333333333333333, "lab": [3, 4], "fmt": "f3"}, {"k": "eq", "rows": ["midpoint: 3 1/2"]}], {"k": "line", "half": 3.5, "pts": [[3.3333333333333335, "3 1/3", "r"]], "jumps": [[3, 3.3333333333333335, "1/3"]], "lo": 3, "hi": 4, "step": 0.3333333333333333, "lab": [3, 4], "fmt": "f3"}, [{"k": "line", "half": 3.5, "pts": [[3.3333333333333335, "3 1/3", "r"]], "lo": 3, "hi": 4, "step": 0.3333333333333333, "lab": [3, 4], "fmt": "f3"}, {"k": "gk", "p": [["opt", [["left", "now"], "right"], {"per": 4}]]}]]
  },
  "youdo-8": {
+  "boxes": ["8", "eighths"],
   "goal": "We decide: is the line split into sevenths?",
   "steps": [
    "There are 7 marks between 6 and 7. Marks are not the parts.",

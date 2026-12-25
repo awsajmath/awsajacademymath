@@ -485,6 +485,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["pencil", "pencil"],
   "goal": "We find: the match for the pencil.",
   "steps": [
    "Look at the top. It is a pencil.",

@@ -205,6 +205,7 @@
   "fill": ["0.6"]
  },
  "wedo-2": {
+  "boxes": ["<", "=", ">"],
   "goal": "We decide: <, > or = for each pair.",
   "steps": [
    "1.5 m: × 100 = 150 cm. 15 cm < 150 cm.",
@@ -272,6 +273,7 @@
   "fill": ["÷", "÷"]
  },
  "youdo-6": {
+  "boxes": ["<", "=", ">"],
   "goal": "We decide: <, > or = for each pair.",
   "steps": [
    "1 km = 1,000 m. 300 m < 1,000 m.",
@@ -311,6 +313,7 @@
   "keep": [{"k": "cards", "items": [["1 m", "100 cm"], ["1.5 m", "? cm"], ["15 cm", "15 cm"]]}, [{"k": "pv", "cols": "H T O . t", "rows": [["m", "1.5"], ["cm", "???"]], "move": [0, 1]}, {"k": "eq", "rows": ["1.5 × 100 = ?"]}], [{"k": "pv", "cols": "H T O . t", "rows": [["m", "1.5"], ["cm", "150"]], "move": [0, 1]}, {"k": "eq", "rows": ["1.5 m = 150 cm", "150 cm > 15 cm"]}]]
  },
  "youdo-4": {
+  "boxes": ["1,300", "1,300", "1,300,000"],
   "goal": "We find: the car's mass in kg, then in g.",
   "steps": [
    "1 t = 1,000 kg. Big to small: × 1,000.",

@@ -435,6 +435,7 @@
   }
  },
  "youdo-6": {
+  "boxes": ["3,000", "3,000", "2,000"],
   "goal": "We find: how much the parents pay.",
   "steps": [
    "The whole trip: 125 × 24 = 3,000.",

@@ -232,6 +232,7 @@
   "keep": [[{"k": "line", "lo": 4, "hi": 5, "step": 0.1, "lab": [4, 5], "half": 4.5, "pts": [[4.2, "4.2", "r"]], "jumps": [[4.2, 4, ""]], "ring": [4]}, {"k": "gk", "p": [["eq", "halfway: 4.5", 28]]}], [{"k": "line", "lo": 13, "hi": 14, "step": 0.1, "lab": [13, 14], "half": 13.5, "pts": [[13.7, "13.7", "r"]], "jumps": [[13.7, 14, ""]], "ring": [14]}, {"k": "gk", "p": [["eq", "halfway: 13.5", 28]]}], [{"k": "tab", "head": ["Number", "Between", "Rounds to"], "rows": [["4.2", "4 and 5", "4"], ["13.7", "13 and 14", "14"]], "hc": [2]}, {"k": "gk", "p": [["eq", "4.2 → {b:4}", 34], ["eq", "13.7 → {b:14}", 34]]}]]
  },
  "exit-1": {
+  "boxes": ["4", "up"],
   "goal": "We find: 3.5 rounded to the nearest whole number.",
   "steps": [
    "3.5 is between 3 and 4.",

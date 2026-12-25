@@ -469,6 +469,7 @@
   }
  },
  "wedo-4": {
+  "boxes": ["3", "3"],
   "goal": "We find: a number that is less than 4.",
   "steps": [
    "The sign says 4 is greater than my number.",
@@ -540,6 +541,7 @@
   }
  },
  "youdo-10": {
+  "boxes": ["5", "5"],
   "goal": "We find: a number that is less than 6.",
   "steps": [
    "The sign says 6 is greater than my number.",

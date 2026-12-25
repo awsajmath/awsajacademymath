@@ -434,6 +434,7 @@
   }
  },
  "youdo-6": {
+  "boxes": ["−3", "−7"],
   "goal": "We find: Tariq's mistake and the correct count.",
   "steps": [
    "Tariq counts back in 4s: 9 − 4 = 5 and 5 − 4 = 1.",
@@ -471,6 +472,7 @@
   }
  },
  "youdo-7": {
+  "boxes": ["−3", "−8"],
   "goal": "We find: why Jassim splits 5, and the next 2 numbers.",
   "steps": [
    "2 is 2 away from 0: 2 − 2 = 0.",

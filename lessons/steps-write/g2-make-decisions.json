@@ -302,6 +302,7 @@
   "fill": ["38"]
  },
  "wedo-2": {
+  "boxes": ["+", "+", "81"],
   "goal": "We find: how many boxes the 3 factories pack altogether.",
   "steps": [
    "We know the 3 parts. Find the whole: add.",
@@ -369,6 +370,7 @@
   "fill": ["91"]
  },
  "youdo-0": {
+  "boxes": ["+", "77"],
   "goal": "We find: Mo's total score.",
   "steps": [
    "The two parts are 45 and 32. Find the whole: add.",
@@ -400,6 +402,7 @@
   "fill": ["77"]
  },
  "youdo-1": {
+  "boxes": ["−", "45"],
   "goal": "We find: how many cookies are left.",
   "steps": [
    "The whole is 80. One part is 35. Find the other part: subtract.",
@@ -462,6 +465,7 @@
   "fill": ["71"]
  },
  "youdo-4": {
+  "boxes": ["−", "53"],
   "goal": "We find: how many dirhams are left.",
   "steps": [
    "The whole is 92. Maha spends 39. Find the other part: subtract.",
@@ -533,6 +537,7 @@
   "ask": "54 + 39. Use a quick way: + 40, then − 1. // 54 + 39 = [93]"
  },
  "youdo-9": {
+  "boxes": ["+", "+", "91"],
   "goal": "We find: how many boxes the 3 factories pack altogether.",
   "steps": [
    "We know the 3 parts. Find the whole: add.",

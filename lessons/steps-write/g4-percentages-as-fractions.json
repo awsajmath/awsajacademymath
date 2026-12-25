@@ -293,6 +293,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["67", "100"],
   "goal": "We find: 67% as a fraction.",
   "steps": [
    "Percent means out of 100. The big square has 100 equal parts.",
