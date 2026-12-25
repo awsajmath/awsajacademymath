@@ -57,13 +57,13 @@ class Cnt(G):
     def __init__(s, a, d, k=1, back=False): s.x, s.d, s.k, s.b = a, d, k, back; j = -k if back else k; s.v = [a + i * j for i in range(4)]; s.L = [nm(v, d) for v in s.v] if min(s.v) >= 0 else []; s.a = f'{s.L[2]} and {s.L[3]}' if s.L else ''; s.j = nm(k, d); s.u = PN[d] if k == 1 else s.j; s.title = f'Count {"back" if back else "on"} {"in jumps" if k > 1 else "past 1" if not back else "past 1"}'; s.e = s.text()
     def ok(s): return bool(s.L) and min(s.v) > 0 and not (s.b and s.v[2] == s.d != 8)   # the tools read "1 and 4/5" as 1 4/5
     def key(s): return 'c', s.d, s.v[0], s.k, s.b
-    def text(s): return f'Count {"back" if s.b else "on"} in {s.u}. Write the next 2 numbers: {", ".join(s.L[:2])}'
-    def show(s): return f'Count {"back" if s.b else "on"} in {{o:{s.u}}}. {{y:Write the next 2 numbers:}} {{b:{s.L[0]}}}, {{b:{s.L[1]}}}'
+    def text(s): return f'Count {"back" if s.b else "on"} by {s.u}. Write the next 2 numbers: {", ".join(s.L[:2])}'
+    def show(s): return f'Count {"back" if s.b else "on"} by {{o:{s.u}}}. {{y:Write the next 2 numbers:}} {{b:{s.L[0]}}}, {{b:{s.L[1]}}}'
     o = property(lambda s: M if s.b else '+')
-    def sq(s): return f'{s.L[1]} {s.o} {s.j} = ?' if s.k > 1 or s.d == 10 and '.' in s.j else f'Count {"back" if s.b else "on"} in {s.j}: {s.L[0]}, {s.L[1]}, ___, ___'
+    def sq(s): return f'{s.L[1]} {s.o} {s.j} = ?' if s.k > 1 or s.d == 10 and '.' in s.j else f'Count {"back" if s.b else "on"} by {s.j}: {s.L[0]}, {s.L[1]}, ___, ___'
     def fin(s): return f'The next 2 numbers are {s.a}'
     def said(s): return f'The next 2 numbers are [{s.L[2]}] and [{s.L[3]}].'
-    def how(s): return [f'Each jump is [[{s.o}{s.j}]]', f'{s.L[1]} {s.o} {s.j} = [[{s.L[2]}]]', f'{s.L[2]} {s.o} {s.j} = [[{s.L[3]}]]']
+    def how(s): return [f'Find the jump: [[{s.o}{s.j}]]', f'Know 1 whole: [[{s.d}]] {PN[s.d]}', f'Make 2 jumps: [[{s.L[2]}]] and [[{s.L[3]}]]']
     def say(s): return f'{s.d} {PN[s.d]} make 1 whole. / I {"take away" if s.b else "add"} {s.j} each time.'
     def cv(s): return ([f'Make {s.L[0]} with fraction pieces.', f'{"Take away" if s.b else "Add"} {s.j} each time.', 'Say each number out loud.'], [f'Draw a number line. Cut each whole into {s.d} equal parts.', f'Draw jumps of {s.j}.', 'Write the numbers you land on.'])
     def tools(s): W = max(2, -(-max(s.v) // s.d)); f = lambda v: round(v / s.d, 5); return [nline(0, W, den=s.d, labels='ends', marks=s.L[:2], jumps=[[f(s.v[1]), f(s.v[2]), s.o + s.j], [f(s.v[2]), f(s.v[3]), s.o + s.j]]), D_('fractionbar', den=s.d, shaded=s.v[2], bars=W)][:1 if s.k > 1 else 2]
@@ -71,7 +71,7 @@ class Cnt(G):
     def figs(s): return step4(s.L[:2] + ['?', '?'], s.o + s.j), step4(s.L, s.o + s.j, q=(2, 3))
     def cards(s):
         d, u = s.d, PN[s.d]; W = max(2, -(-max(s.v) // d)); w3 = s.L[3]
-        return [('Find the jump', f'From {{b:{s.L[0]}}} to {{b:{s.L[1]}}} is 1 jump. Each jump is {{o:{s.o}{s.j}}}.', step4(s.L[:2] + ['?', '?'], s.o + s.j)), ('Know 1 whole', f'{{y:{d} {u}}} make {{r:1 whole}}. {s.L[1]} is {s.v[1]} {u}.', bars(s.v[1], d, W=W) + tx(110, 116, f'1 whole = {d}/{d}', 18, RE)), ('Make 2 jumps', f'{s.L[1]} {{o:{s.o} {s.j}}} = {{y:{s.L[2]}}}. {s.L[2]} {{o:{s.o} {s.j}}} = {{y:{s.L[3]}}}. {{g:✓}}', step4(s.L, s.o + s.j, q=(2, 3)))], s.bad(), f'“I count {"back" if s.b else "on"} in {s.u}: {", ".join(s.L)}.”'
+        return [('Find the jump', f'From {{b:{s.L[0]}}} to {{b:{s.L[1]}}} is 1 jump. Each jump is {{o:{s.o}{s.j}}}.', step4(s.L[:2] + ['?', '?'], s.o + s.j)), ('Know 1 whole', f'{{y:{d} {u}}} make {{r:1 whole}}. {s.L[1]} is {s.v[1]} {u}.', bars(s.v[1], d, W=W) + tx(110, 116, f'1 whole = {d}/{d}', 18, RE)), ('Make 2 jumps', f'{s.L[1]} {{o:{s.o} {s.j}}} = {{y:{s.L[2]}}}. {s.L[2]} {{o:{s.o} {s.j}}} = {{y:{s.L[3]}}}. {{g:✓}}', step4(s.L, s.o + s.j, q=(2, 3)))], s.bad(), f'“I count {"back" if s.b else "on"} by {s.u}: {", ".join(s.L)}.”'
     def bad(s): return f'Look at the jump first. It is {s.j}, <b>not</b> 1/{s.d}.' if s.k > 1 else f'Do not stop at 1. Before {s.L[2]} comes {s.L[3]}.' if s.b else f'After 1 comes {nm(s.d + 1, s.d)}, <b>not</b> 1/{s.d}. Keep the 1 whole.'
 
 
@@ -85,7 +85,7 @@ class Fi(G):
     def show(s): return f'A line from 0 to 1 has {{b:{s.d}}} equal intervals. {{y:Find the size of each interval.}}'
     def fin(s): return f'Each interval is {s.a}'
     def said(s): return f'Each interval is [{s.a}].'
-    def how(s): return [f'The whole is from 0 to [[1]]', f'Equal intervals: [[{s.d}]]', f'1 out of {s.d} is [[{s.a}]]']
+    def how(s): return [f'Find the whole: from 0 to [[1]]', f'Count the intervals: [[{s.d}]]', f'Name 1 interval: [[{s.a}]]']
     def say(s): return f'The whole is cut into {s.d} equal parts. / Each part is 1/{s.d}.'
     def cv(s): return (['Take a paper strip. It is 1 whole.', f'Mark {s.d} equal parts on it.', 'Name 1 part.'], ['Draw a line from 0 to 1.', f'Cut it into {s.d} equal intervals.', 'Write the fraction over 1 interval.'])
     def tools(s): return [nline(0, 1, den=s.d, labels='ends'), D_('fractionbar', den=s.d, shaded=1), D_('fractionstrips', dens=[1, s.d], shade={str(s.d): 1})]
@@ -101,7 +101,7 @@ class Mk(Fi):
     def show(s): return f'You want {{b:{s.d}}} equal intervals from 0 to 1. {{y:How many marks go between 0 and 1?}}'
     def fin(s): return f'{s.d} {M} 1 = {s.r}, so you draw {s.a}'
     def said(s): return f'I draw [{s.a}].'
-    def how(s): return [f'Intervals: [[{s.d}]]', f'0 and 1 have marks', f'Marks between: {s.d} {M} 1 = [[{s.r}]]']
+    def how(s): return [f'Draw the line: from 0 to [[1]]', f'Draw the marks: make {s.d} equal intervals', f'Count and check: {s.d} {M} 1 = [[{s.r}]]']
     def say(s): return f'{s.d} intervals. / I need 1 mark less: {s.r}.'
     def cv(s): return (['Take a paper strip from 0 to 1.', f'Fold it into {s.d} equal parts.', 'Count the folds.'], ['Draw a line from 0 to 1.', f'Draw marks to make {s.d} equal intervals.', 'Count the marks between 0 and 1.'])
     def tools(s): return [D_('fractionbar', den=s.d), D_('fractionlines', dens=[s.d])]
@@ -121,9 +121,7 @@ class Ar(G):
     def fin(s): return f'The number is {s.a}'
     def said(s): return f'The number is [{s.a}].'
     def how(s):
-        o = [f'Each interval is [[1/{s.d}]]']
-        if s.B - s.A > 1: return o + [f'{s.d} intervals after {s.A} is [[{s.A + 1}]]', f'{s.n} more: the number is [[{s.a}]]']
-        return o + [f'Count {s.k} from {s.A}: [[{s.k}/{s.d}]]', f'The number is [[{s.a}]]'] if s.A else o + [f'Jumps from 0: [[{s.k}]]', f'The number is [[{s.a}]]']
+        return [f'Name each interval: [[1/{s.d}]]', f'Count the jumps: [[{s.k}]]', f'Write the number: [[{s.a}]]']
     def say(s): return f'Each interval is 1 {NM[s.d]}. / I count {pl_(s.k, "intervals")} from {s.A}.'
     def cv(s): return ([f'Lay fraction pieces of 1/{s.d} on a line from {s.A}.', f'Count {pl_(s.k, "pieces")}.', 'Name the number at the end.'], [f'Draw a line from {s.A} to {s.B}.', f'Cut {"each whole" if s.B - s.A > 1 else "it"} into {s.d} equal intervals.', f'Count {s.k} from {s.A}. Write the number.'])
     def tools(s): v = s.A * s.d + s.k; return [nline(s.A, s.B, den=s.d, labels='ends', marks=[dict(at=round(v / s.d, 5), show='?', answer=s.a)]), D_('fractionbar', den=s.d, shaded=v, bars=s.B)] * (v < 61) + [D_('paperfold', shape='strip', parts=s.d, shade=s.k)] * (not s.A)
@@ -145,13 +143,13 @@ class Mid(G):
     def ans(s): return s.a + '.'
     def fin(s): return s.a
     def said(s): return ('Yes' if s.yes else 'No') + f'. {s.x} is [{s.wd}] than {s.m}.'
-    def how(s): return [f'The midpoint is [[{s.m}]]', f'Half of {s.d} is [[{s.d // 2}]]', f'{s.n} is [[{s.wd}]] than {s.d // 2}', f'Answer: [[{"Yes" if s.yes else "No"}]]']
+    def how(s): return [f'Find the midpoint: [[{s.m}]]', f'Count the intervals: half of {s.d} is [[{s.d // 2}]]', f'Compare: {s.n} is [[{s.wd}]] than {s.d // 2}. [[{"Yes" if s.yes else "No"}]]']
     def say(s): return f'The midpoint is {s.m}. / It is {s.d // 2} intervals after {s.w}.'
     def cv(s): return ([f'Make a strip with {s.d} equal parts.', 'Fold it in half. Open it.', f'Count {s.n} parts. Are you past the fold?'], [f'Draw a line from {s.w} to {s.w + 1} with {s.d} equal intervals.', 'Draw a red mark in the middle.', f'Mark {s.x}. Look: left or right?'])
     def tools(s): return [nline(s.w, s.w + 1, den=s.d, labels='ends', marks=[s.x])] + [D_('fractionlines', dens=[2, s.d], to=s.w + 1, marks=[s.x]), D_('fractionbar', den=s.d, shaded=s.w * s.d + s.n, bars=s.w + 1)] * (s.w < 5)
     def pic0(s): return ln(s.w, s.w + 1, s.d, y=56, mid=True)
     def figs(s): return ln(s.w, s.w + 1, s.d, y=74), ln(s.w, s.w + 1, s.d, s.n, s.x, y=76, mid=True, c=BL) + put(110, 109, s.m, 15, OR)
-    def cards(s): return [('Find the midpoint', f'The {{o:midpoint}} is in the middle. It is {{o:{s.m}}}.', ln(s.w, s.w + 1, s.d, y=66, mid=True) + put(110, 108, s.m, 17, OR)), ('Count the intervals', f'Half of {s.d} is {{o:{s.d // 2}}}. We need {{b:{s.n}}}.', ln(s.w, s.w + 1, s.d, jump=s.n, mid=True)), ('Compare', f'{{b:{s.n}}} is {s.wd} than {{o:{s.d // 2}}}. So {{b:{s.x}}} is on the {{y:{"right" if s.yes else "left"}}}. {{g:✓}}', s.figs()[1])], f'Look at the top <b>and</b> the bottom. Half of {s.d} is {s.d // 2}.', f'“{s.x} is {s.wd} than {s.m}, so it is on the {"right" if s.yes else "left"}.”'
+    def cards(s): return [('Find the midpoint', f'The {{o:midpoint}} is in the middle. It is {{o:{s.m}}}.', ln(s.w, s.w + 1, s.d, y=66, mid=True) + put(110, 108, s.m, 17, OR)), ('Count the intervals', f'Half of {s.d} is {{o:{s.d // 2}}}. Count {{b:{s.n}}} for {{b:{s.x}}}.', ln(s.w, s.w + 1, s.d, jump=s.n, mid=True)), ('Compare', f'{{b:{s.n}}} is {s.wd} than {{o:{s.d // 2}}}. So {{b:{s.x}}} is on the {{y:{"right" if s.yes else "left"}}}. {{g:✓}}', s.figs()[1])], f'Look at the top <b>and</b> the bottom. Half of {s.d} is {s.d // 2}.', f'“{s.x} is {s.wd} than {s.m}, so it is on the {"right" if s.yes else "left"}.”'
 class Tn(Ar):
     """tenths: the k-th mark after a; or a line from 0 to b with 10 intervals (each is b tenths)"""
     def __init__(s, a, b, k): s.A, s.B, s.k, s.d = a, b, k, 10; s.u = b - a; s.v = a * 10 + k * s.u; s.a = t1(s.v); s.j = t1(s.u); s.e = s.a; s.title = 'Find the number at the arrow' if s.u == 1 else 'Find what each interval is worth'
@@ -159,9 +157,9 @@ class Tn(Ar):
     def ok(s): return 0 < s.k < 10 and s.v % 10
     def z(s, c=False): f = (lambda t, k: f'{{{k}:{t}}}') if c else (lambda t, k: t); return f'A line from {s.A} to {s.B} has {f(10, "b")} equal intervals. The arrow is at the {f(ordn(s.k) + " mark", "o")} after {s.A}. ' + f('Find the number at the arrow.', 'y')
     def sq(s): return f'{s.A} + {t1(s.k)} = ?' if s.u == 1 else f'{s.k} × {s.j} = ?'
-    def how(s): return [f'Each interval: {s.u} ÷ 10 = [[{s.j}]]', f'{pl_(s.k, "intervals")}: {s.k} × {s.j} = [[{t1(s.k * s.u)}]]', f'The number is [[{s.a}]]']
+    def how(s): return [f'Name each interval: [[{s.j}]]', f'Count the jumps: [[{s.k}]]', f'Write the number: [[{s.a}]]']
     def say(s): return f'Each interval is {s.j}. / I count {pl_(s.k, "intervals")} from {s.A}.'
-    def cv(s): return (['Lay 10 equal strips side by side on a line.', f'Each strip is worth {s.j}.', f'Count {pl_(s.k, "strips")} from {s.A}.'], [f'Draw a line from {s.A} to {s.B}.', 'Cut it into 10 equal intervals.', f'Count on in {s.j} from {s.A}.'])
+    def cv(s): return (['Lay 10 equal strips side by side on a line.', f'Each strip is worth {s.j}.', f'Count {pl_(s.k, "strips")} from {s.A}.'], [f'Draw a line from {s.A} to {s.B}.', 'Cut it into 10 equal intervals.', f'Count on by {s.j} from {s.A}.'])
     def tools(s):
         l = nline(s.A, s.B, step=.1 * s.u if s.u == 1 else round(s.u / 10, 1), decimals=1, labels='ends', marks=[dict(at=s.v / 10, show='?', answer=s.a)])
         return [l, D_('decimalgrid', grid=10, shaded=s.v), D_('pvchart', cols=['O', 't'], digits=s.a)][:3 if s.A < 5 else 1] + [D_('pvchart', cols=['O', 't'], digits=s.a)] * (s.A > 4) if s.u == 1 else [D_('barmodel', mode='equal', groups=s.k, each=s.u / 10, total='?', answer=s.v / 10)]
@@ -171,11 +169,11 @@ class Tn(Ar):
     def cards(s): return [('Name each interval', f'From {s.A} to {s.B} is {s.u}. {s.u} ÷ {{b:10}} = {{b:{s.j}}}. Each interval is {{b:{s.j}}}.', s.L(seg=0) + tx(34, 60, s.j, 18, BL)), ('Count the jumps', f'Start at {s.A}. Count {{o:{pl_(s.k, "intervals")}}}. That is {s.k} × {{b:{s.j}}} = {t1(s.k * s.u)}.', s.L(jump=s.k)), ('Write the number', f'The number at the arrow is {{y:{s.a}}}. {{g:✓}}', s.figs()[1])], (f'The number is <b>not</b> {t1(s.k)}. The line starts at {s.A}.' if s.A else f'Each interval is <b>not</b> 0.1. The line goes to {s.B}, so each interval is {s.j}.'), f'“Each interval is {s.j}. The arrow is at {s.a}.”'
 class Ct(Cnt):
     """count on in tenths"""
-    def __init__(s, a, back=False): j = -1 if back else 1; s.x, s.b, s.d, s.k = a, back, 10, 1; s.v = [a + i * j for i in range(4)]; s.L = [t1(v) for v in s.v]; s.a = f'{s.L[2]} and {s.L[3]}'; s.j = '0.1'; s.u = 'tenths'; s.title = 'Count in tenths'; s.e = s.text()
+    def __init__(s, a, back=False): j = -1 if back else 1; s.x, s.b, s.d, s.k = a, back, 10, 1; s.v = [a + i * j for i in range(4)]; s.L = [t1(v) for v in s.v]; s.a = f'{s.L[2]} and {s.L[3]}'; s.j = '0.1'; s.u = 'tenths'; s.title = 'Count by tenths'; s.e = s.text()
     def say(s): return f'10 tenths make 1 whole. / I {"take away" if s.b else "add"} 0.1 each time.'
     def cv(s): return ([f'Make {s.L[0]} with place value counters.', f'{"Take away" if s.b else "Add"} 1 tenth each time.', 'Say each number out loud.'], ['Draw a number line. Cut each whole into 10 equal parts.', 'Draw jumps of 0.1.', 'Write the numbers you land on.'])
     def tools(s): lo, hi = min(s.v) // 10, -(-max(s.v) // 10); return [nline(lo, hi, step=.1, decimals=1, labels='ends', marks=[v / 10 for v in s.v[:2]], jumps=[[s.v[1] / 10, s.v[2] / 10, s.o + '0.1'], [s.v[2] / 10, s.v[3] / 10, s.o + '0.1']])]
-    def cards(s): return [('Find the jump', f'We count {"back" if s.b else "on"} in tenths. Each jump is {{o:{s.o}0.1}}.', step4(s.L[:2] + ['?', '?'], s.o + s.j)), ('Know 1 whole', f'{{y:10 tenths}} make {{r:1 whole}}. {s.L[1]} is {s.v[1]} tenths.', ln(s.v[1] // 10, s.v[1] // 10 + 1, 10, s.v[1] % 10, s.L[1], c=BL)), ('Make 2 jumps', f'{s.L[1]} {{o:{s.o} 0.1}} = {{y:{s.L[2]}}}. {s.L[2]} {{o:{s.o} 0.1}} = {{y:{s.L[3]}}}. {{g:✓}}', step4(s.L, s.o + s.j, q=(2, 3)))], s.bad(), f'“I count {"back" if s.b else "on"} in tenths: {", ".join(s.L)}.”'
+    def cards(s): return [('Find the jump', f'We count {"back" if s.b else "on"} by tenths. Each jump is {{o:{s.o}0.1}}.', step4(s.L[:2] + ['?', '?'], s.o + s.j)), ('Know 1 whole', f'{{y:10 tenths}} make {{r:1 whole}}. {s.L[1]} is {s.v[1]} tenths.', ln(s.v[1] // 10, s.v[1] // 10 + 1, 10, s.v[1] % 10, s.L[1], c=BL)), ('Make 2 jumps', f'{s.L[1]} {{o:{s.o} 0.1}} = {{y:{s.L[2]}}}. {s.L[2]} {{o:{s.o} 0.1}} = {{y:{s.L[3]}}}. {{g:✓}}', step4(s.L, s.o + s.j, q=(2, 3)))], s.bad(), f'“I count {"back" if s.b else "on"} by tenths: {", ".join(s.L)}.”'
     def bad(s): w = s.v[1] // 10; return f'After {w}.9 comes {w + 1}, <b>not</b> {w}.10.'
 
 
@@ -188,7 +186,7 @@ class Fd(Bl):
     def ok(s): return 0 < s.y < s.x and s.b != s.y
     def sq(s): return f'{h2(s.x)} {M} {h2(s.y)} = ?'
     n = staticmethod(lambda v: f'{v // 10} tenths' if v % 10 == 0 else f'{v} hundredths')
-    def how(s): return [f'The whole is [[{h2(s.x)}]]', f'{s.x} {M} {s.y} = [[{s.b}]] hundredths', f'Write: [[{s.a}]]']
+    def how(s): return [f'Draw the model: the whole is [[{h2(s.x)}]]', f'Take away the part: {h2(s.x)} {M} {h2(s.y)} = [[{s.a}]]', f'Write and check: {h2(s.y)} + [[{s.a}]] = {h2(s.x)}']
     def say(s): return 'I know the whole and 1 part. / I subtract to find the other part.'
     def cv(s): return ([f'Make {h2(s.x)} with place value counters.', f'Move {h2(s.y)} to one side.', 'Read the part that is left.'], [f'Draw a part-whole model. Write {h2(s.x)} on top.', f'Write {h2(s.y)} in one part.', 'Subtract. Write the other part.'])
     def tools(s): return [D_('partwhole', whole=h2(s.x), parts=[h2(s.y), '?'], answer=s.a), D_('column', op=M, a=f'{s.x / 100:.2f}', b=f'{s.y / 100:.2f}', mode='steps')] + ([D_('decimalgrid', shaded=s.x)] if s.x < 100 else [])
@@ -203,7 +201,7 @@ class F3(Fd):
     def key(s): return s.x, *sorted((s.p, s.c, s.b))
     def ok(s): return s.b > 0 and s.p != s.c and s.b not in (s.p, s.c)
     def sq(s): return f'{h2(s.x)} {M} {h2(s.p)} {M} {h2(s.c)} = ?'
-    def how(s): return [f'Add: {h2(s.p)} + {h2(s.c)} = [[{h2(s.y)}]]', f'Subtract: {h2(s.x)} {M} {h2(s.y)} = [[{s.a}]]']
+    def how(s): return [f'Draw the model: the whole is [[{h2(s.x)}]]', f'Add the 2 parts: {h2(s.p)} + {h2(s.c)} = [[{h2(s.y)}]]', f'Find the last part: {h2(s.x)} {M} {h2(s.y)} = [[{s.a}]]']
     def say(s): return 'I add the 2 parts I know. / Then I subtract from the whole.'
     def cv(s): return ([f'Make {h2(s.x)} with place value counters.', f'Move {h2(s.p)} and {h2(s.c)} away.', 'Read the part that is left.'], [f'Draw a part-whole model with 3 parts.', f'Write {h2(s.x)} on top. Write {h2(s.p)} and {h2(s.c)}.', 'Find the last part.'])
     def tools(s): return [D_('partwhole', whole=h2(s.x), parts=[h2(s.p), h2(s.c), '?'], answer=s.a), D_('barmodel', mode='partwhole', whole=s.x / 100, parts=[s.p / 100, s.c / 100, '?'], answer=s.b / 100)]
@@ -217,15 +215,14 @@ class Pm(Bl):
     def ok(s): return 0 < s.p < s.x and s.p != s.b
     def sq(s): return f'{s.X} {M} {s.P} = ?'
     def how(s):
-        W, N = divmod(s.x, s.d); w, n = divmod(s.p, s.d); a = f'Wholes: {W} {M} {w} = [[{W - w}]]'; f = lambda k: f'{k}/{s.d}' if k else '0'; b = f'{PN[s.d].capitalize()}: {N} {M} {n} = [[{N - n}]]'
-        return [a, b, f'Write: [[{s.a}]]']
+        return [f'Draw the model: the whole is {s.X}', f'Color the bars: the rest is [[{s.a}]]', f'Write the part: [[{s.a}]]']
     def say(s): return 'I look at the wholes. / Then I look at the fraction parts. / I find the part that is missing.'
     def cv(s): return ([f'Make {s.X} with fraction circles.', f'Move {s.P} to one side.', 'Name the part that is left.'], [f'Draw a part-whole model. Write {s.X} on top.', f'Write {s.P} in one part.', 'Find the other part.'])
     def tools(s): W = -(-s.x // s.d); return [D_('partwhole', whole=s.X, parts=[s.P, '?'], answer=s.a), D_('mixedfrac', whole=s.x // s.d, num=s.x % s.d, den=s.d), D_('fractionbar', den=s.d, shaded=s.x, bars=W)][:3 if W < 6 else 2]
     def pic0(s): return brk(s.X, [s.P, ''], 1, 23, 54)
     def figs(s): return brk(s.X, [s.P, ''], 1), brk(s.X, [s.P, s.a])
     def B(s, y=50): return bars(s.x, s.d, y, 36, [B5] * s.p + [O5] * s.b)
-    def cards(s): return [('Draw the model', f'The whole is {s.X}. One part is {{b:{s.P}}}.', brk(s.X, [s.P, ''], 1)), ('Look at the bars', f'{{b:{s.P}}} is blue. The rest is {{o:orange}}. The orange part is {{o:{s.a}}}.', s.B() + put(110, 114, s.X, 18)), ('Write the part', f'{{b:{s.P}}} + {{y:{s.a}}} = {s.X}. {{g:✓}}', s.figs()[1])], s.bad(), f'“{s.X} is {s.P} and {s.a}.”'
+    def cards(s): return [('Draw the model', f'The whole is {s.X}. One part is {{b:{s.P}}}.', brk(s.X, [s.P, ''], 1)), ('Color the bars', f'Color {{b:{s.P}}} blue. Color the rest {{o:orange}}. The rest is {{o:{s.a}}}.', s.B() + put(110, 114, s.X, 18)), ('Write the part', f'{{b:{s.P}}} + {{y:{s.a}}} = {s.X}. {{g:✓}}', s.figs()[1])], s.bad(), f'“{s.X} is {s.P} and {s.a}.”'
     def bad(s): return f'Both parts must make {s.X}. {s.X} is <b>not</b> {s.x // s.d} × {s.x % s.d}/{s.d}.' if s.b < s.d and s.p % s.d == 0 else f'Keep the fraction. The part is <b>not</b> only {s.b // s.d}.' if s.p % s.d == 0 else f'The bottom number stays {s.d}. Do not subtract the bottom numbers.'
 class Ms(Bl):
     """x = 8 + ___ + 0.05"""
@@ -234,7 +231,7 @@ class Ms(Bl):
     def key(s): return s.x
     def ok(s): return '0' not in str(s.x) and len(set(str(s.x))) == 3
     def sq(s): return s.e.replace('___', '?')
-    def how(s): return [f'Missing place: [[{s.N}]]', f'Digit in this place: [[{s.g}]]', f'Write its value: [[{s.a}]]']
+    def how(s): return [f'Put it in places: use a chart', f'Find the place: the [[{s.N}]] are missing', f'Write the value: {s.g} {s.N if s.g != "1" else s.N[:-1]} = [[{s.a}]]']
     def say(s): return f'I look for the {s.N}. / The digit is {s.g}. Its value is {s.a}.'
     def cv(s): return ([f'Make {h2(s.x)} with place value counters.', 'Take away the parts you know.', 'Read the counters that are left.'], ['Draw a place value chart.', f'Write the digits of {h2(s.x)}.', 'Cross out the parts you know.'])
     def tools(s): return [D_('partwhole', whole=h2(s.x), parts=['?' if k == s.i else p for k, p in enumerate(s.ps)], answer=s.a), D_('pvchart', cols=['O', 't', 'h'], digits=h2(s.x))]
@@ -256,8 +253,8 @@ class Hf(G):
     def said(s): return f'{s.Q} = [{s.a}].'
     def how(s):
         h = f'{s.r}/100'
-        if s.bk: return [f'Hundredths: [[{s.r}]]', f'{h} = [[{s.fr}]]', f'Write: {s.dc} = [[{s.F}]]'] if s.f else [f'Last place: [[hundredths]]', f'Top number: [[{s.r}]]', f'Write: {s.dc} = [[{s.F}]]']
-        return [f'Make hundredths: {s.fr} = [[{h}]]', f'As a decimal: {h} = [[{h2(s.r)}]]', f'Write: {s.F} = [[{s.dc}]]'] if s.f else [f'100 on the bottom means [[hundredths]]', f'Hundredths: [[{s.r}]]', f'Write: {s.F} = [[{s.dc}]]']
+        if s.bk: return [f'Read the decimal: {f"{s.w} and " if s.w else ""}[[{s.r}]] hundredths', f'See the equal parts: [[{s.fr}]]', f'Write the fraction: [[{s.F}]]']
+        return [f'Shade the fraction: {s.fr}', f'Count the squares: [[{s.r}]] out of 100', f'Write the decimal: [[{s.dc}]]']
     def say(s): return f'{s.fr} of 100 is {s.r}. / {s.r} hundredths is {h2(s.r)}.' if s.f else f'{s.r} hundredths is {h2(s.r)}.'
     def cv(s): return (['Take a hundred square. It is 1 whole.', f'Cover {s.r} squares{f" for {s.fr}" if s.f else ""}.', 'Say the fraction and the decimal.'], ['Draw a hundred square.', f'Shade {s.r} squares.' + (f' That is {s.fr}.' if s.f else ''), 'Write the fraction and the decimal.'])
     def tools(s):
@@ -281,7 +278,7 @@ class Hw(G):
     def sq(s): return s.e + ' = ?' if s.left else f'Write {s.f} as a decimal.'
     def fin(s): return f'{s.e} = {s.a}'
     def said(s): return f'{s.f} is {s.P}. / The answer is [{s.a}].'
-    def how(s): return [f'Write {s.f} as a decimal: [[{s.P}]]'] + ([f'Subtract: {s.W} {M} {s.P} = [[{s.R}]]'] if s.left else ['The part or the rest? [[the part]]']) + [f'Unit: [[{s.a}]]']
+    def how(s): return [f'Draw 1 whole: shade {s.f}', f'Write the decimal: [[{s.P}]]', 'Answer the question: ' + (f'{s.W} {M} {s.P} = ' if s.left else '') + f'[[{s.a}]]']
     def say(s): return f'{s.f} is {s.p} hundredths. / That is {s.P}.' + (' / I subtract to find what is left.' if s.left else '')
     def cv(s): return ([f'Take a hundred square for 1.', f'Cover {s.p} squares for {s.f}.', 'Count the covered squares' + (' and the rest.' if s.left else '.')], [f'Draw a bar for 1. Cut it into {s.f[-1]} equal parts.', f'Shade {s.f}.', 'Write the part as a decimal.'])
     def tools(s): return ([D_('partwhole', whole=str(s.W), parts=[s.P, '?'], answer=s.R)] if s.left else []) + ([D_('decimalgrid', shaded=s.p)] if not s.left or s.W == 1 else [D_('barmodel', mode='partwhole', whole=s.W, parts=[s.p / 100, '?'], answer=s.v / 100)]) + ([] if s.left else [D_('fractionstrips', dens=[1, int(s.f[-1])], shade={s.f[-1]: int(s.f[0])})])
@@ -289,7 +286,7 @@ class Hw(G):
         n = int(s.f[-1]); k = int(s.f[0]); w = 200 / s.W; o = parts(10, 44, w, 40, n, [B5] * k + ['#fff'] * (n - k)) + (rect(10 + w, 200 - w, 44, 40, '#fff', '1') if s.W > 1 else ''); x = 10 + w * k / n
         return o + top(10, 210, 38, f'QR {s.W}' if s.u == 'QR' else f'{s.W} {s.u}') + (put((10 + x) / 2, 104, s.f if not q else s.P, 18, BL, q and not s.left) + (tx(round((x + 210) / 2, 1), 111, '?' if q < 2 else s.R, 18, OR) if s.left else ''))
     def figs(s): return s.bar(), s.bar(2)
-    def cards(s): return [('Draw 1 whole', f'The whole is {s.a.split()[0] + " " if s.u == "QR" else ""}{s.W}{"" if s.u == "QR" else " " + s.u}. Shade {{b:{s.f}}}.', s.bar()), ('Write the decimal', f'{{b:{s.f}}} is {{b:{s.p} hundredths}}. That is {{b:{s.P}}}.', place.grid(8, 20, 100, s.p) + put(166, 70, s.P, 26, BL)), ('Answer the question' if not s.left else 'Find what is left', (f'{s.W} {M} {{b:{s.P}}} = {{o:{s.R}}}. ' if s.left else 'We need the shaded part. ') + f'The answer is {{y:{s.a}}}. {{g:✓}}', s.bar(2))], f'Read the question again. It asks for what is <b>{"left" if s.left else "used"}</b>.', f'“{s.f} is {s.P}. The answer is {s.a}.”'
+    def cards(s): return [('Draw 1 whole', f'The whole is {s.a.split()[0] + " " if s.u == "QR" else ""}{s.W}{"" if s.u == "QR" else " " + s.u}. Shade {{b:{s.f}}}.', s.bar()), ('Write the decimal', f'{{b:{s.f}}} is {{b:{s.p} hundredths}}. That is {{b:{s.P}}}.', place.grid(8, 20, 100, s.p) + put(166, 70, s.P, 26, BL)), ('Answer the question', (f'We need what is left. {s.W} {M} {{b:{s.P}}} = {{o:{s.R}}}. ' if s.left else 'We need the shaded part. ') + f'The answer is {{y:{s.a}}}. {{g:✓}}', s.bar(2))], f'Read the question again. It asks for what is <b>{"left" if s.left else "used"}</b>.', f'“{s.f} is {s.P}. The answer is {s.a}.”'
 
 
 # ------------------------------------------------------------------ improper fractions, numerators
@@ -300,7 +297,7 @@ class Fo(G):
     def key(s): return 'p', s.w, s.d
     def text(s): return f'There are {s.d} {s.u} in 1 whole. How many {s.u} are in {s.w} wholes?'
     def show(s): return f'There are {{b:{s.d}}} {s.u} in 1 whole. {{y:How many {s.u} are in {s.w} wholes?}}'
-    def how(s): return [f'1 whole = [[{s.d}]] {s.u}', f'{s.w} wholes: {s.w} × {s.d} = [[{s.r}]]', f'As a fraction: [[{s.r}/{s.d}]]']
+    def how(s): return [f'Look at 1 whole: [[{s.d}]] {s.u}', f'See all the wholes: [[{s.w}]] wholes', f'Multiply: {s.w} × {s.d} = [[{s.r}]] {s.u}']
     def fin(s): return f'{s.e} = {s.a}'
     def said(s): return f'{s.e} = [{s.r}]. / There are [{s.a}].'
     def say(s): return f'1 whole has {s.d} {s.u}. / I multiply by {s.w} wholes.'
@@ -317,7 +314,7 @@ class Wh(Fo):
     def key(s): return 'w', s.w, s.d
     def text(s): return f'How many wholes are in {s.f}?'
     def show(s): return f'How many wholes are in {{b:{s.f}}}?'
-    def how(s): return [f'1 whole = [[{s.d}]] {s.u}', f'We have [[{s.r}]] {s.u}', f'{s.r} ÷ {s.d} = [[{s.w}]] wholes']
+    def how(s): return [f'Look at the bottom: [[{s.d}]] {s.u} make 1', f'Make groups: put [[{s.d}]] in each', f'Count the wholes: {s.r} ÷ {s.d} = [[{s.w}]]']
     def fin(s): return f'{s.f} = {s.a}'
     def said(s): return f'{s.f} = [{s.a}].'
     def say(s): return f'{s.d} {s.u} make 1 whole. / I make groups of {s.d}.'
@@ -338,14 +335,14 @@ class Ni(G):
     def sq(s): return f'Write {s.w} {s.n}/{s.d} as an improper fraction.'
     def fin(s): return f'The shaded part is {s.a}'
     def said(s): return f'The shaded part is [{s.a}].'
-    def how(s): return [f'Full bars: {s.w} × {s.d} = [[{s.w * s.d}]] parts', f'Shaded parts: {s.w * s.d} + {s.n} = [[{s.t}]]', f'The bottom is {s.d}. Write: [[{s.a}]]']
+    def how(s): return [f'Count full bars: [[{s.w * s.d}]] parts', f'Add the rest: {s.w * s.d} + {s.n} = [[{s.t}]]', f'Write the fraction: [[{s.a}]]']
     def say(s): return f'Each full bar has {s.d} parts. / I count all the shaded parts. / The bottom stays {s.d}.'
     def cv(s): return ([f'Take strips cut into {PN[s.d]}.', f'Cover {pl_(s.w, "strips")} and {s.n} more part{"s" * (s.n > 1)}.', 'Count all the covered parts.'], [f'Draw {s.w + 1} bars. Cut each one into {s.d} equal parts.', f'Shade {s.w} full bar{"s" * (s.w > 1)} and {s.n} more.', 'Count all the shaded parts.'])
     def tools(s): return [D_('fractionbar', den=s.d, shaded=s.t, bars=s.w + 1), D_('mixedfrac', whole=s.w, num=s.n, den=s.d, show='improper')]
     def C(s): return [B5] * (s.w * s.d) + [O5] * s.n
     def pic0(s): return bars(s.t, s.d, 34, 34, s.C())
     def figs(s): return bars(0, s.d, W=s.w + 1), bars(s.t, s.d, 30, 34, s.C()) + put(110, 100, s.a, 24, '#111', True)
-    def cards(s): return [('Count the full bars', f'1 bar has {s.d} parts. {{b:{pl_(s.w, "bars")}}} = {{b:{s.w * s.d} parts}}.', bars(s.w * s.d, s.d, W=s.w + 1) + tx(110, 116, f'{s.w * s.d} parts', 18, BL)), ('Add the other parts', f'{{b:{s.w * s.d}}} + {{o:{s.n}}} = {{y:{s.t}}} shaded parts.', bars(s.t, s.d, C=s.C()) + tx(110, 116, f'{s.w * s.d} + {s.n} = {s.t}', 18)), ('Write the fraction', f'{{y:{s.t}}} on top. The bottom stays {s.d}: {{y:{s.a}}}. {{g:✓}}', s.figs()[1])], f'The bottom is <b>not</b> {(s.w + 1) * s.d}. 1 whole has {s.d} parts, so the bottom is {s.d}.', f'“I count {s.t} {PN[s.d]}. The top is bigger than the bottom. It is more than 1.”'
+    def cards(s): return [('Count full bars', f'1 bar has {s.d} parts. {{b:{pl_(s.w, "bars")}}} = {{b:{s.w * s.d} parts}}.', bars(s.w * s.d, s.d, W=s.w + 1) + tx(110, 116, f'{s.w * s.d} parts', 18, BL)), ('Add the rest', f'{{b:{s.w * s.d}}} + {{o:{s.n}}} = {{y:{s.t}}} shaded parts.', bars(s.t, s.d, C=s.C()) + tx(110, 116, f'{s.w * s.d} + {s.n} = {s.t}', 18)), ('Write the fraction', f'{{y:{s.t}}} on top. The bottom stays {s.d}: {{y:{s.a}}}. {{g:✓}}', s.figs()[1])], f'The bottom is <b>not</b> {(s.w + 1) * s.d}. 1 whole has {s.d} parts, so the bottom is {s.d}.', f'“I count {s.t} {PN[s.d]}. The top is bigger than the bottom. It is more than 1.”'
 class Sh(G):
     """n of d parts are shaded: the shaded part, or the part that is not shaded"""
     q = True
@@ -358,14 +355,14 @@ class Sh(G):
     def sq(s): return f'1 {M} {s.n}/{s.d} = ?' if s.rest else f'{s.n} of {s.d} parts = ?'
     def fin(s): return f'The part that is not shaded is {s.a}' if s.rest else f'The shaded part is {s.a}'
     def said(s): return f'The fraction is [{s.a}].'
-    def how(s): return [f'Bottom: all the parts = [[{s.d}]]'] + ([f'Not shaded: {s.d} {M} {s.n} = [[{s.m}]]'] if s.rest else [f'Top: shaded parts = [[{s.n}]]']) + [f'Write: [[{s.a}]]']
+    def how(s): return [f'Count all the parts: [[{s.d}]]', f'Count the rest: {s.d} {M} {s.n} = [[{s.m}]]' if s.rest else f'Count shaded parts: [[{s.n}]]', f'Write the fraction: [[{s.a}]]']
     def say(s): return f'The bottom tells how many equal parts. / The top tells how many parts are {"not " if s.rest else ""}shaded.'
     def cv(s): return ([f'Fold a paper strip into {s.d} equal parts.', f'Color {s.n} parts.', f'Count the parts {"with no color" if s.rest else "with color"}.'], [f'Draw a bar with {s.d} equal parts.', f'Shade {s.n} parts.', f'Write the fraction that is {"not " if s.rest else ""}shaded.'])
     def tools(s): return [D_('fractionbar', den=s.d, shaded=s.n), D_('partwhole', whole='1', parts=[f'{s.n}/{s.d}', '?'], answer=s.a)] if s.rest else [D_('fractionbar', den=s.d, shaded=s.n), D_('fractioncircles', den=s.d, shaded=s.n), D_('fractionstrips', dens=[1, s.d], shade={str(s.d): s.n})]
     def B(s, k=0, y=50): return parts(10, y, 200, 40, s.d, [B5 if k else '#fff'] * s.n + ([O5] * (s.d - s.n) if s.rest and k > 1 else []))
     def pic0(s): return s.B(0, 30)
     def figs(s): return s.B(0), s.B(2, 22) + put(110, 100, s.a, 26, OR if s.rest else BL)
-    def cards(s): return [('Count all the parts', f'There are {{o:{s.d}}} equal parts. The bottom number is {{o:{s.d}}}.', s.B(0) + tx(110, 118, f'{s.d} equal parts', 18, OR)), ('Count the parts', f'{{b:{s.n}}} parts are shaded.' + (f' {s.d} {M} {{b:{s.n}}} = {{y:{s.m}}} are not shaded.' if s.rest else f' The top number is {{b:{s.n}}}.'), s.B(2) + tx(110, 118, f'{s.m} not shaded' if s.rest else f'{s.n} shaded', 18, OR if s.rest else BL)), ('Write the fraction', f'{s.m} out of {s.d} equal parts is {{y:{s.a}}}. {{g:✓}}', s.figs()[1])], (f'The answer is <b>not</b> {s.n}/{s.d}. That is the shaded part.' if s.rest else f'The bottom is <b>not</b> {s.d - s.n}. Count <b>all</b> the parts.'), f'“{s.m} out of {s.d} equal parts. {s.a} is {"not " if s.rest else ""}shaded.”'
+    def cards(s): return [('Count all the parts', f'There are {{o:{s.d}}} equal parts. The bottom number is {{o:{s.d}}}.', s.B(0) + tx(110, 118, f'{s.d} equal parts', 18, OR)), ('Count the rest' if s.rest else 'Count shaded parts', f'{{b:{s.n}}} parts are shaded.' + (f' {s.d} {M} {{b:{s.n}}} = {{y:{s.m}}} are not shaded.' if s.rest else f' The top number is {{b:{s.n}}}.'), s.B(2) + tx(110, 118, f'{s.m} not shaded' if s.rest else f'{s.n} shaded', 18, OR if s.rest else BL)), ('Write the fraction', f'{s.m} out of {s.d} equal parts is {{y:{s.a}}}. {{g:✓}}', s.figs()[1])], (f'The answer is <b>not</b> {s.n}/{s.d}. That is the shaded part.' if s.rest else f'The bottom is <b>not</b> {s.d - s.n}. Count <b>all</b> the parts.'), f'“{s.m} out of {s.d} equal parts. {s.a} is {"not " if s.rest else ""}shaded.”'
 class Nu(G):
     """find the non-unit fraction"""
     q = True; title = 'Unit or non-unit'
@@ -378,11 +375,11 @@ class Nu(G):
     def sq(s): return 'Find the non-unit fraction: ' + ', '.join(s.L)
     def fin(s): return f'{s.a} is the non-unit fraction'
     def said(s): return f'[{s.a}] is the non-unit fraction.'
-    def how(s): return ['Top of a unit fraction: [[1]]', f'The other top number: [[{s.n}]]', f'Non-unit fraction: [[{s.a}]]']
+    def how(s): return ['Look at the top: read each top number', 'Know the 2 names: a unit fraction has [[1]] on top', f'Choose: [[{s.a}]]']
     def say(s): return f'A unit fraction has 1 on top. / {s.a} has {s.n} on top.'
     def cv(s): return (['Make each fraction with fraction pieces.', 'Count the pieces in each one.', 'Which one has more than 1 piece?'], ['Draw a bar for each fraction.', 'Shade the top number of parts.', 'Which bar has more than 1 part shaded?'])
     def tools(s): D = {}; [D.setdefault(x.split('/')[1], int(x.split('/')[0])) for x in sorted(s.L, reverse=True, key=lambda x: int(x.split('/')[0]))]; return [D_('fractionstrips', dens=[1] + sorted(map(int, D)), shade=D), D_('fractionbar', den=s.d, shaded=s.n)]
-    def rows(s, C=False): k = len(s.L); h = 24; g = 34 if k == 3 else 44; return ''.join((lambda n, d, y: parts(56, y, 154, h, d, [(O5 if n > 1 else B5) if C else '#fff'] * n) + fr(28, y + 13, n, d, 14, OR if n > 1 and C else '#111'))(*map(int, f.split('/')), 14 + i * g + (8 if k == 2 else 0)) for i, f in enumerate(s.L))
+    def rows(s, C=False): k = len(s.L); h = 24; g = 34 if k == 3 else 44; return ''.join((lambda n, d, y: ('' if C else hl(17, y - 4, 22, 17)) + parts(56, y, 154, h, d, [(O5 if n > 1 else B5) if C else '#fff'] * n) + fr(28, y + 13, n, d, 14, OR if n > 1 and C else '#111'))(*map(int, f.split('/')), 14 + i * g + (8 if k == 2 else 0)) for i, f in enumerate(s.L))
     def figs(s): return s.rows(), s.rows(True)
     def pic0(s): return ''
     def cards(s): return [('Look at the top', 'The top number counts the parts we have.', s.rows()), ('Know the 2 names', 'Unit fraction: {b:1} part. Non-unit fraction: {o:more than 1} part.', s.rows(True)), ('Choose', f'{{o:{s.a}}} has {{o:{s.n}}} on top. It is the {{y:non-unit fraction}}. {{g:✓}}', put(110, 58, s.a, 40, OR, True) + tx(110, 122, f'{s.n} parts of 1/{s.d}', 18))], f'Look at the <b>top</b> number, not the bottom number. A big bottom number does not matter.', f'“{s.n} is on top, so {s.a} is a non-unit fraction.”'
@@ -391,12 +388,12 @@ class Nu(G):
 # ------------------------------------------------------------------ ones, tenths and hundredths: like place.py, in this lesson's words
 def swap(o): return json.loads(json.dumps(o, ensure_ascii=False).replace('Write in expanded form', 'Split into ones, tenths and hundredths').replace(' in expanded form', ' into ones, tenths and hundredths'))
 def De(x, done=0, pic=False):
-    p = swap(place.expand((x, 2), done=done, pic=pic)); p['prompt'] = p['prompt'].replace('Write', 'Partition'); return p
+    p = swap(place.expand((x, 2), done=done, pic=pic)); p['prompt'] = p['prompt'].replace('Write', 'Split'); return p
 
 
 # ------------------------------------------------------------------ the stories
 PART = [('Omar has QR 1. Omar spends 1/4 of it.', 'How much money is left?', '1/4', 1, 'QR', 1), ('A ribbon is 1 m long. Reem uses 3/4 of it.', 'How much ribbon does Reem use?', '3/4', 0, 'm', 1), ('A bottle holds 1 L of water. Sara drinks 1/2 of it.', 'How much water is left?', '1/2', 1, 'L', 1), ('Huda has QR 1. Huda saves 1/4 of it.', 'How much money does Huda save?', '1/4', 0, 'QR', 1),
-        ('A cake needs 1 kg of flour. Noor has 1/2 of it.', 'How much flour does Noor have?', '1/2', 0, 'kg', 1), ('A path is 1 km long. Ali walks 3/4 of it.', 'How much of the path is left?', '3/4', 1, 'km', 1), ('A jug holds 2 L of juice. Aisha pours out 3/4 L.', 'How much juice is left?', '3/4', 1, 'L', 2)]
+        ('A cake needs 1 kg of flour. Noor has 1/2 of it.', 'How much flour does Noor have?', '1/2', 0, 'kg', 1), ('A path is 1 km long. Ali walks 3/4 of it.', 'How much of the path is left?', '3/4', 1, 'km', 1), ('A pitcher holds 2 L of juice. Aisha pours out 3/4 L.', 'How much juice is left?', '3/4', 1, 'L', 2)]
 
 
 def lesson(slug, info):
