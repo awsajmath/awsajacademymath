@@ -29,6 +29,7 @@ async function readProblem(q) {
   const o = { q, label: it.label, at: cp && cp.key, text: TK.textOf(el), words: TK.textOf(el, false, true), key, tools: [] };
   if (!row || row.dataset.src === 'tools') return Object.assign(o, { norow: 1 });
   o.mark = P.rowMark(row.dataset.best || '');
+  if (window.awsajSame && await window.awsajSame(q, o.words, o.key, o.mark)) return Object.assign(o, { same: 1 });
   const words = h => {
     const d = document.createElement('div'); d.innerHTML = String(h || ''); d.querySelectorAll('svg, style').forEach(x => x.remove());
     d.querySelectorAll('.fr, .frac, .sfrac').forEach(f => { const c = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (c.length >= 2) f.textContent = ' ' + c[0] + '/' + c[c.length - 1] + ' '; });
@@ -57,6 +58,7 @@ async function readProblem(q) {
 }
 
 // lessons -> each(slug, { problems, errors } or { fail }) as they are done; stop() true ends early
+// same(slug, { q, words, key, said, mark }) true: this problem was checked before and is unchanged, its tools are not played again
 async function openLessons(slugs, each, opt = {}) {
   const { chromium } = require('playwright'), srv = await serve(), b = await chromium.launch(), Q = slugs.slice();
   const one = async () => {
@@ -85,6 +87,7 @@ async function openLessons(slugs, each, opt = {}) {
           });
           const keys = await p.evaluate(() => [...new Set((typeof AwsajNav.toc === 'function' ? AwsajNav.toc() : AwsajNav.toc).flatMap(t => t.items).filter(i => i.key && i.slide != null).map(i => i.key))]);
           const problems = [], says = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons', 'steps-write', slug + '.json'), 'utf8')); } catch (e) { return {}; } })();
+          if (opt.same) await p.exposeFunction('awsajSame', (q, words, key, mark) => !!opt.same(slug, { q, words, key, said: (says[q] && says[q].answer) || '', mark }));
           for (const q of keys) { const r = await p.evaluate(readProblem, q); if (!r) continue; r.said = (says[q] && says[q].answer) || ''; problems.push(r); }
           res = { problems, errors };
         } catch (e) { res = { fail: String(e).slice(0, 200), errors }; }
@@ -93,7 +96,7 @@ async function openLessons(slugs, each, opt = {}) {
       await each(slug, res);
     }
   };
-  await Promise.all(Array.from({ length: Math.min(opt.workers || 4, slugs.length) }, one));
+  await Promise.all(Array.from({ length: Math.min(opt.workers || 8, slugs.length) }, one));
   await b.close(); srv.close();
 }
 module.exports = { openLessons, ROOT };

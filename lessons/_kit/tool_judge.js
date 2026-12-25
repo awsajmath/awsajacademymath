@@ -3,6 +3,7 @@
 //   fits  it says the whole answer
 //   word  the sum is right, but a yes / no / true / false problem never hears that word (stays on, goes on the list to fix)
 //   read  a script cannot tell: somebody reads it (stays on, goes on the list to read)
+//   part  it says a part of the answer, and the other tools of the problem say the rest (judgeRow; stays on, goes on the list to fix)
 //   off   the answer, or a part of it, is never said (comes off the lesson, goes on the list to fix)
 const ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' ');
 const TENS = 'twenty thirty forty fifty sixty seventy eighty ninety'.split(' ');
@@ -55,8 +56,10 @@ function judge(p, tool) {
   // riyals and dirhams: QR 4 and 35 dh may be said as 435 dh, and hours and minutes as minutes
   const pair = (x, y) => has(N, x * 100 + y) || has(N, x + y / 100) || has(N, x * 60 + y) || has(N, x * 12 + y) || has(N, x * 1000 + y);
   let core = key0.replace(/\([^()]*\)/g, ' ').replace(/^\s*[a-e]\)\s*/i, '').replace(/\b(?:e\.g\.|for example,?|any|such as)\b.*$/i, ' ').replace(/\s+/g, ' ').trim();
+  // the jumps on the way ("−20 to 508 · −40 to 468 · 468"): the answer is the last number
+  if (/^(?:[+−]\d[\d,]* to \d[\d,]* · )+\d[\d,]*$/.test(core)) core = core.split(' · ').pop();
   // "33. 7 + 6 = 13: write 3 ones ...": the answer is said first, the rest explains it
-  const lead = core.match(/^((?:QR )?[\d.,/]*\d(?: ?[a-z%°²]+)?(?:[;,·] ?[\d.,/]*\d(?: ?[a-z%°²]+)?)*)\. (.+)$/i); if (lead && (lead[2].match(/[a-z]{2,}/gi) || []).length > 2) core = lead[1];
+  const lead = core.match(/^((?:QR )?[\d.,/]*\d(?: ?[a-z%°²]+)?(?:(?:[;,·] ?| and )[\d.,/]*\d(?: ?[a-z%°²]+)?)*)\. (.+)$/i); if (lead && (lead[2].match(/[a-z]{2,}/gi) || []).length > 2) core = lead[1];
   const open = /\b(?:e\.g\.|for example|any |such as|answers? (?:may|can|will)|sample)/i.test(key0), v = key0.match(VERDICT);
   // what each sum of the key comes to
   const sums = [...core.replace(/(\d),(?=\d{3}\b)/g, '$1').matchAll(/[+−×÷*x][^=.;·]*?=\s*(?:QR\s*)?((?:\d+ )?\d+\/\d+|\d+(?:\.\d+)?)(?![\d/]|\s*[+−×÷])/g)].map(m => asked(m[1])[0]);
@@ -69,6 +72,7 @@ function judge(p, tool) {
   if (v) {
     const vs = key0.replace(/\([^()]*\)/g, ' ').match(/\b(?:true|false|yes|no)\b/gi) || [], lines = vs.filter((w, i) => /^(true|false)$/i.test(w)).length;
     let miss = sums.filter(x => !has(N, x)); if (miss.length && has(N, sums[sums.length - 1])) miss = [];
+    const lastN = asked(core).pop(); if (miss.length && lines < 2 && /\d\D*$/.test(core) && !has(given, lastN) && has(E, lastN)) miss = [];      // "No. ... 3 + 1 = 4 hundreds. 450."
     if (miss.length) return { is: 'off', why: 'never says ' + say(miss) };
     if (lines > 1) { const got = parts.map(x => x.steps.join(' ').replace(/\bWhy\?.*?(?=Class echo|$)/g, ' ')).join(' ').match(/\b(?:true|false|right|wrong|yes|no|not)\b/gi) || []; if (got.length < lines) return { is: parts.length >= lines ? 'word' : 'off', why: parts.length >= lines ? 'no True or False at the end' : `works ${parts.length} of ${lines} lines` }; return { is: 'fits', why: '' }; }
     const y = isYes(v[1]), end = ends.replace(/\bWhy\?.*?(?=Class echo|$)/g, ' ');
@@ -101,6 +105,9 @@ function judge(p, tool) {
     const A0 = asked(core), last = A0[A0.length - 1], way = A0.slice(0, -1), exp = p.words ? tidy(p.words).match(/\d[\d,]*(?:\.\d+)?(?: [+−×÷] \d[\d,]*(?:\.\d+)?)+/g) || [] : [];
     // the sum the problem asks for stands there twice ("Find 638 ÷ 3. 600 ÷ 3 = ... 638 ÷ 3 ="): the tool works out that one
     const twice = exp.length > 2 && exp.lastIndexOf(exp[0]) > 0 ? exp[0] : null;
+    // one sum and nothing else to write: the tool ends on that sum, whatever way the key works it out ("742 ÷ 2": 7 ÷ 2 = 3 r 1 ...)
+    const flat = t => t.replace(/QR |,/g, ''), one = [...new Set((flat(tidy(p.words)).match(/\d+(?:\.\d+)? [+−×÷] \d+(?:\.\d+)?/g) || []))];
+    if (miss.length && one.length === 1 && (p.words.match(/=/g) || []).length <= 1 && !/:\s*$/.test(p.words.trim()) && flat(tidy(ends)).includes(one[0] + ' = ' + last)) miss = [];
     if (miss.length && twice && tidy(ends).includes(twice) && has(E, last)) miss = [];
     if (miss.length && way.length && !miss.includes(last) && has(E, last)) {
       const eqs = core.split(/[,;·]|\. /).filter(x => x.includes('=')), used = eqs.length > 1 ? asked(eqs[eqs.length - 1].split('=')[0]) : [];
@@ -147,4 +154,10 @@ function judge(p, tool) {
   if (hit.length >= Math.max(1, k.length / 3)) return { is: 'fits', why: '' };
   return { is: 'read', why: k.some(x => aw.includes(x)) ? 'the answer is not in the last step' : 'the words of the answer are never said' };
 }
-module.exports = { judge, numbers, asked };
+// all tools of a problem. Two tools that share the work (one shows 5 × 8, the other 4 × 8) say the whole answer together: they stay on
+function judgeRow(p) {
+  const R = p.tools.map(t => judge(p, t)), off = R.map((r, i) => (r.is === 'off' ? i : -1)).filter(i => i >= 0);
+  if (off.length > 1 && judge(p, { parts: off.flatMap(i => p.tools[i].parts) }).is === 'fits') off.forEach(i => { R[i] = { is: 'part', why: R[i].why + '; the other tools of this problem do' }; });
+  return R;
+}
+module.exports = { judge, judgeRow, numbers, asked };

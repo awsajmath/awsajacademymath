@@ -2,9 +2,12 @@
 // lesson everywhere it was offered, and comes back when its row is changed.
 //   node tool_check_test.js        (starts its own small server)
 const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path');
-const KIT = path.resolve(__dirname, '..', '..', '..'), ROOT = path.resolve(KIT, '..', '..'), { judge } = require(path.join(KIT, 'tool_judge.js'));
+const KIT = path.resolve(__dirname, '..', '..', '..'), ROOT = path.resolve(KIT, '..', '..'), { judge, judgeRow } = require(path.join(KIT, 'tool_judge.js'));
 let ok = 0, bad = 0; const is = (c, w, x) => { if (c) ok++; else { bad++; console.log('FAIL', w, x === undefined ? '' : JSON.stringify(x)); } };
 const J = [   // [what it should be, problem words, answer key, the last words of each part, the sum on top, other steps]
+  ['fits', 'Work out 528 − 60. 528 − 60 =', '−20 to 508 · −40 to 468 · 468', ['So 528 − 60 = 468.']], ['fits', '400 ÷ 10 = 400 ÷ 100 =', '40 and 4. ÷ 10 moves the digits 1 place. ÷ 100 moves the digits 2 places.', ['400 ÷ 10 = 40.', '400 ÷ 100 = 4.']],
+  ['fits', '742 ÷ 2', '7 ÷ 2 = 3 r 1, exchange: 14 ÷ 2 = 7, 2 ÷ 2 = 1. 742 ÷ 2 = 371', ['Add the top. So 742 ÷ 2 = 371.']], ['off', '180 ÷ 3 = 1,800 ÷ 3 = 1,818 ÷ 3 =', '60 · 600 · 606', ['So 1,818 ÷ 3 = 606.']],
+  ['word', 'Saad says 150 × 3 = 45. Is Saad correct? Yes No 150 × 3 =', 'No. 0 ones. 15 tens = 1 hundred and 5 tens. 3 + 1 = 4 hundreds. 450.', ['150 × 3 = 450.']],
   ['fits', 'Circle all the isosceles triangles.', 'A and C (B and D have no equal sides)', ['Circle A and C.']], ['read', 'Circle the shapes with 1 fourth shaded.', 'A and D', ['Look for a shape with 1 of 4 equal parts shaded.']],
   ['fits', 'Circle the better unit.', 'm', ['The best unit is m.']], ['fits', 'Circle all that are true.', 'a), b) and d)', ['Circle a), b) and d).']], ['fits', '12:30: a.m. or p.m.?', 'p.m.', ['Circle p.m.']],
   ['fits', 'Which shape is below the heart?', 'the circle', ['The circle is below the heart.']],
@@ -36,6 +39,10 @@ const J = [   // [what it should be, problem words, answer key, the last words o
   ['read', 'What do you see?', 'the big glass on the right', ['3 is more than 2.']],
 ];
 for (const [w, words, key, ends] of J) { const r = judge({ words, key }, { parts: ends.map(e => ({ steps: ['Look.', e + ' Why? We checked. Class echo Good.'], eq: '' })) }); is(r.is === w, `judge: ${words} -> ${key} | ${ends.join(' / ')}`, r); }
+const row = (key, ...ends) => judgeRow({ words: '5 × 8 = 40 7 × 8 = 4 × 8 =', key, tools: ends.map(e => ({ parts: [{ steps: [e], eq: '' }] })) }).map(r => r.is).join();
+is(row('56. 32.', 'So 7 × 8 = 56.', 'So 4 × 8 = 32.') === 'part,part', 'two tools that share the answers stay on');
+is(row('56. 32.', 'So 7 × 8 = 56.', 'So 7 × 8 = 56.') === 'off,off', 'two tools that do the same half come off');
+is(row('56. 32.', 'So 7 × 8 = 56.', 'So 7 × 8 = 56. So 4 × 8 = 32.') === 'off,fits', 'a half beside a whole comes off');
 
 const SLUG = 'g2-multiply-by-3', Q = 'youdo-7';
 (async () => {
