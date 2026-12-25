@@ -108255,6 +108255,90 @@
 "why": "The long hand shows 30 minutes, and the short hand has gone past 3."
 }
 },
+"b31dd2bee129": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Measure and estimate in inches and feet</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Do not use a ruler. About how long is the crayon? Circle one.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 96\" width=\"390\" height=\"96\"><path d=\"M10 8H326L360 23L326 38H10Z\" fill=\"#4a90d9\" stroke=\"#222\" stroke-width=\"2.5\"/><path d=\"M10 72H80M10 60V84M80 60V84\" stroke=\"#222\" stroke-width=\"3\" fill=\"none\"/><text x=\"94\" y=\"81\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"start\" fill=\"#222\">1 inch</text></svg></div><div class=\"frame\">About <span class=\"jbox\" data-an=\"5 inches\"><span class=\"jd\"><span class=\"kd ans\">5 inches</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 5 inches</div></section>",
+"card": "<h4>Teaching point</h4><p>To estimate, use the 1 inch line. Think: how many of these fit?</p><h4>How to do it</h4><ol><li>Look at the 1 inch line.</li><li>Think: how many fit along the crayon?</li><li>About 5 fit. The best estimate is 5 inches.</li></ol><h4>ELL access</h4><p>Students say: “This is [1] inch. / About [5] fit along the crayon. / It is about [5] inches.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Cut a paper strip 1 inch long.</li><li>Move it along the crayon. Do not leave gaps.</li><li>Count the moves.</li></ol><h5>Visual</h5><ol><li>Put 2 fingers on the 1 inch line.</li><li>Move your fingers along the crayon. Count.</li></ol><h5>Teacher words</h5><p>“About how many 1 inch lines fit?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;ruler&quot;, &quot;start&quot;: 0, &quot;end&quot;: 5, &quot;length&quot;: 12, &quot;object&quot;: &quot;crayon&quot;, &quot;unit&quot;: &quot;in&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 12, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [5]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 1, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 5}]\"></div>",
+"l": "g2-measure-and-estimate-in-inches-and-feet",
+"q": "youdo-0",
+"write": {
+"answer": "The crayon is about 5 inches.",
+"goal": "We estimate: the length of the crayon.",
+"say": [
+"Look at the 1 inch line.",
+"Think: how many fit along the crayon?",
+"About 5 fit. The best estimate is 5 inches."
+],
+"steps": [
+"Look at the 1 inch line.",
+"Think: how many fit along the crayon?",
+"About 5 fit. The best estimate is 5 inches."
+],
+"why": "An estimate is a close number. We use a length we know."
+}
+},
+"bb2f6cb08a9c": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Measure and estimate in inches and feet</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Do not use a ruler. About how long is the ribbon? Circle one.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 96\" width=\"320\" height=\"96\"><rect x=\"10\" y=\"10\" width=\"280\" height=\"26\" fill=\"#5aa469\" stroke=\"#222\" stroke-width=\"2.5\"/><path d=\"M10 72H80M10 60V84M80 60V84\" stroke=\"#222\" stroke-width=\"3\" fill=\"none\"/><text x=\"94\" y=\"81\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"start\" fill=\"#222\">1 inch</text></svg></div><div class=\"frame\">About <span class=\"jbox\" data-an=\"4 inches\"><span class=\"jd\"><span class=\"kd ans\">4 inches</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 4 inches</div></section>",
+"card": "<h4>Teaching point</h4><p>To estimate, use the 1 inch line. Think: how many of these fit?</p><h4>How to do it</h4><ol><li>Look at the 1 inch line.</li><li>Think: how many fit along the ribbon?</li><li>About 4 fit. The best estimate is 4 inches.</li></ol><h4>ELL access</h4><p>Students say: “This is [1] inch. / About [4] fit along the ribbon. / It is about [4] inches.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Cut a paper strip 1 inch long.</li><li>Move it along the ribbon. Do not leave gaps.</li><li>Count the moves.</li></ol><h5>Visual</h5><ol><li>Put 2 fingers on the 1 inch line.</li><li>Move your fingers along the ribbon. Count.</li></ol><h5>Teacher words</h5><p>“About how many 1 inch lines fit?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;ruler&quot;, &quot;start&quot;: 0, &quot;end&quot;: 4, &quot;length&quot;: 12, &quot;object&quot;: &quot;ribbon&quot;, &quot;unit&quot;: &quot;in&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 12, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [4]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 1, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 4}]\"></div>",
+"l": "g2-measure-and-estimate-in-inches-and-feet",
+"q": "youdo-0",
+"write": {
+"answer": "The ribbon is about 4 inches.",
+"goal": "We estimate: the length of the ribbon.",
+"say": [
+"Look at the 1 inch line.",
+"Think: how many fit along the ribbon?",
+"About 4 fit. The best estimate is 4 inches."
+],
+"steps": [
+"Look at the 1 inch line.",
+"Think: how many fit along the ribbon?",
+"About 4 fit. The best estimate is 4 inches."
+],
+"why": "An estimate is a close number. We use a length we know."
+}
+},
+"6a506f4be2f0": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Inverse operations</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Ali finds 90 − 50. Ali thinks: 50 + 40 = 90. Why does this work? Circle one.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 120\" width=\"430\" height=\"120\"><rect x=\"5\" y=\"5\" width=\"420\" height=\"48\" fill=\"#fff4d6\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"5\" y=\"60\" width=\"233.33333333333334\" height=\"48\" fill=\"#a8d5a2\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"238.33333333333334\" y=\"60\" width=\"186.66666666666669\" height=\"48\" fill=\"#9ec9e8\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"215\" y=\"38\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">90</text><text x=\"121.66666666666667\" y=\"93\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">50</text><text x=\"331.6666666666667\" y=\"93\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">40</text></svg></div><div class=\"frame\">90 − 50 = 40, because 50 + 40 = 90.</div><div class=\"answer\" hidden=\"\">Answer: a) Adding undoes subtracting.</div></section>",
+"card": "<h4>Teaching point</h4><p>Adding undoes subtracting. The same 3 numbers make both facts.</p><h4>How to do it</h4><ol><li>Look at the bars. 50 and 40 make 90.</li><li>So 50 + 40 = 90, and 90 − 50 = 40.</li><li>a) Adding undoes subtracting.</li></ol><h4>ELL access</h4><p>Students say: “50 and 40 make 90. / 90 take away 50 is [40]. / *Adding undoes* subtracting.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 50 with rods. Add rods for 40. You have 90.</li><li>Take the 50 away. 40 is left.</li></ol><h5>Visual</h5><ol><li>Point to the 2 parts. They make the whole.</li><li>Cover 1 part. The other part is left.</li></ol><h5>Teacher words</h5><p>“Does the reason tell how adding and subtracting go together?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 90, &quot;parts&quot;: [50, &quot;?&quot;], &quot;answers&quot;: [40]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;parts&quot;: [50, 40], &quot;total&quot;: 90, &quot;answer&quot;: 40}, {&quot;k&quot;: &quot;factfamily&quot;, &quot;whole&quot;: 90, &quot;parts&quot;: [50, 40], &quot;facts&quot;: 4}]\"></div>",
+"l": "g2-inverse-operations",
+"q": "youdo-0",
+"write": {
+"answer": "a) Adding undoes subtracting.",
+"goal": "We choose: why Ali’s way works.",
+"say": [
+"Look at the bars. 50 and 40 make 90.",
+"So 50 + 40 = 90, and 90 − 50 = 40.",
+"a) Adding undoes subtracting."
+],
+"steps": [
+"Look at the bars. 50 and 40 make 90.",
+"So 50 + 40 = 90, and 90 − 50 = 40.",
+"a) Adding undoes subtracting."
+],
+"why": "The other sentences are true, but they do not tell why the way works."
+}
+},
+"7045dd53fc09": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Inverse operations</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Sara finds 80 − 60. Sara thinks: 60 + 20 = 80. Why does this work? Circle one.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 120\" width=\"430\" height=\"120\"><rect x=\"5\" y=\"5\" width=\"420\" height=\"48\" fill=\"#fff4d6\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"5\" y=\"60\" width=\"315.0\" height=\"48\" fill=\"#a8d5a2\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"320.0\" y=\"60\" width=\"105.0\" height=\"48\" fill=\"#9ec9e8\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"215\" y=\"38\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">80</text><text x=\"162.5\" y=\"93\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">60</text><text x=\"372.5\" y=\"93\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">20</text></svg></div><div class=\"frame\">80 − 60 = 20, because 60 + 20 = 80.</div><div class=\"answer\" hidden=\"\">Answer: c) Adding undoes subtracting.</div></section>",
+"card": "<h4>Teaching point</h4><p>Adding undoes subtracting. The same 3 numbers make both facts.</p><h4>How to do it</h4><ol><li>Look at the bars. 60 and 20 make 80.</li><li>So 60 + 20 = 80, and 80 − 60 = 20.</li><li>c) Adding undoes subtracting.</li></ol><h4>ELL access</h4><p>Students say: “60 and 20 make 80. / 80 take away 60 is [20]. / *Adding undoes* subtracting.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 60 with rods. Add rods for 20. You have 80.</li><li>Take the 60 away. 20 is left.</li></ol><h5>Visual</h5><ol><li>Point to the 2 parts. They make the whole.</li><li>Cover 1 part. The other part is left.</li></ol><h5>Teacher words</h5><p>“Does the reason tell how adding and subtracting go together?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 80, &quot;parts&quot;: [60, &quot;?&quot;], &quot;answers&quot;: [20]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;parts&quot;: [60, 20], &quot;total&quot;: 80, &quot;answer&quot;: 20}, {&quot;k&quot;: &quot;factfamily&quot;, &quot;whole&quot;: 80, &quot;parts&quot;: [60, 20], &quot;facts&quot;: 4}]\"></div>",
+"l": "g2-inverse-operations",
+"q": "youdo-0",
+"write": {
+"answer": "c) Adding undoes subtracting.",
+"goal": "We choose: why Sara’s way works.",
+"say": [
+"Look at the bars. 60 and 20 make 80.",
+"So 60 + 20 = 80, and 80 − 60 = 20.",
+"c) Adding undoes subtracting."
+],
+"steps": [
+"Look at the bars. 60 and 20 make 80.",
+"So 60 + 20 = 80, and 80 − 60 = 20.",
+"c) Adding undoes subtracting."
+],
+"why": "The other sentences are true, but they do not tell why the way works."
+}
+},
 "7f5f53ec6d52": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add within 20: pick a fast way</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">8 + 3: make 10 first.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 484 76\" width=\"484\" height=\"76\"><rect x=\"59\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"76.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"93\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"110.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"127\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"144.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"161\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"178.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"195\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"212.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"59\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"76.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"93\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"110.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"127\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"144.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"161\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"195\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"255\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"272.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"289\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"306.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"323\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"340.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"357\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"391\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"255\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"289\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"323\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"357\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"391\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg></div><div class=\"frame\">8 + 2 + <span class=\"jbox\" data-an=\"1\"><span class=\"jd\"><span class=\"kd ans\">1</span></span></span> = <span class=\"jbox\" data-an=\"11\"><span class=\"jd\"><span class=\"kd ans\">1</span></span><span class=\"jd\"><span class=\"kd ans\">1</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 8 + 2 + 1 = 11</div></section>",
 "card": "<h4>Introduce</h4><p>In this problem we add 8 and 3.</p><h4>Teaching point</h4><p>8 is close to 10. 8 needs 2 to make 10. 3 is 2 and 1. 10 and 1 is 11.</p><h4>How to do it</h4><ol><li>8 needs 2 to make 10.</li><li>Break 3 into 2 and 1.</li><li>8 + 2 = 10.</li><li>10 + 1 = 11.</li></ol><h4>Teacher words</h4><p>“What does 8 need to make 10?”</p><h4>ELL access</h4><p>Students say: “8 needs 2 / to *make 10*. / 3 is 2 and 1. | 8 + 2 = 10. / 10 + 1 = [11].”</p><h4>Tier 2-3 access</h4><p>Give the split: 3 is 2 and 1 is written. Student does 8 + 2, then 10 + 1.</p><h4>Watch for</h4><p>Writing 13 (adds all of 3 to 10). Response: “2 are used. How many are left?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 8 red counters on a ten frame and 3 yellow on the next.</li><li>Move 2 yellow to fill the first frame.</li><li>Read it: 10 and 1 is 11.</li></ol><h5>Visual</h5><ol><li>Draw a number line. Jump 2 from 8 to 10.</li><li>Jump 1 more to 11.</li></ol><h5>Teacher words</h5><p>“8 and 2 make 10. 10 and 1 is 11.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8, &quot;frames&quot;: 2, &quot;count2&quot;: 3}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;jumps&quot;: [[8, 10, &quot;+2&quot;], [10, 11, &quot;+1&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 3, &quot;parts&quot;: [2, 1]}]\"></div>",
