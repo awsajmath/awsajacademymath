@@ -121,19 +121,19 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What are the 3 sides?",
    "look_for": {
     "right": "3 × 2 × 5 = 30 cm³",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds the 3 sides: writes 10."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What are the 3 sides?",
    "look_for": {
     "right": "10 × 4 × 2 = 80 cm³",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds the 3 sides: writes 16."
    }
   },
   {
@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What are the 3 sides?",
    "look_for": {
     "right": "7 × 5 × 3 = 105 m³",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds the 3 sides: writes 15."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you do with the 3 sides?",
    "look_for": {
     "right": "True. False (multiply). True (5 × 5 × 5 = 125).",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds the sides, not multiplies."
    }
   },
   {

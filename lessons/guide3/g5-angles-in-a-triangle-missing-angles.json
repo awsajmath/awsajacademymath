@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do the angles on a line add to?",
    "look_for": {
     "right": "b = 60°",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds the 2 angles and stops."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is b?",
    "look_for": {
     "right": "b = 70°",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Finds c first, or uses the wrong triangle."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is b?",
    "look_for": {
     "right": "b = 65°",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Finds c first, or uses the wrong triangle."
    }
   },
   {
@@ -202,10 +202,10 @@
   {
    "n": 23,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which angle is opposite a?",
    "look_for": {
     "right": "a = 75°",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Subtracts from 180°: writes 105°."
    }
   },
   {

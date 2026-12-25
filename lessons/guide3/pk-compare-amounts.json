@@ -15,10 +15,10 @@
   {"n": 13, "say": "Grab a handful of cubes.", "ask": "Who has more?", "look_for": {"right": "The blue set has more.", "mistake": "Compares the piles by how tall they are."}},
   {"n": 14, "say": "Each mug needs a spoon.", "ask": "How do we make them the same?", "look_for": {"right": "1 more spoon makes them the same.", "mistake": "Adds 2 spoons: does not match one to one first."}},
   {"n": 15, "say": "Look at the 2 sets of cars.", "ask": "Which set has more?", "look_for": {"right": "the set of 6 apples", "mistake": "Circles the 2 cars: mixes up more and fewer."}},
-  {"n": 16, "say": "Now try this one on your own.", "ask": "Which set has more?", "look_for": {"right": "the set of 5 balls", "mistake": "Guesses without looking at the picture."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "How many are in each set?", "look_for": {"right": "the set of 5 balls", "mistake": "Picks the set with fewer."}},
   {"n": 17, "say": "Let's check our answers.", "ask": "Which set has more balls?", "look_for": {"right": "1: the set of 6 apples (bottom) · 2: the set of 5 balls (top)", "mistake": "Circles the 2 balls: mixes up more and fewer."}},
   {"n": 18, "say": "Show the set with more, then fewer.", "ask": "Which set has fewer?", "look_for": {"right": "The 5 yellow ducks: more; the 2 blue ducks: fewer.", "mistake": "Mixes up more and fewer."}},
-  {"n": 19, "say": "Now try this one on your own.", "ask": "Which set has more?", "look_for": {"right": "the set of 4 cars", "mistake": "Guesses without looking at the picture."}},
+  {"n": 19, "say": "Now try this one on your own.", "ask": "How many are in each set?", "look_for": {"right": "the set of 4 cars", "mistake": "Picks the set with fewer."}},
   {"n": 20, "say": "Look at the 2 sets of fish.", "ask": "Which set has fewer?", "look_for": {"right": "The set with 1 fish (top).", "mistake": "Circles the 4 fish: looks for more, not fewer."}},
   {"n": 21, "say": "Match each spoon to a mug.", "ask": "Which set has more?", "look_for": {"right": "2 mugs have no spoon; circle the mugs (more).", "mistake": "Draws 2 lines from one spoon."}},
   {"n": 22, "say": "Draw the same amount of balls.", "ask": "How many balls will you draw?", "look_for": {"right": "3 balls drawn.", "mistake": "Draws many balls and does not count."}}

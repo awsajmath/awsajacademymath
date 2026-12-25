@@ -130,19 +130,19 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How much is 1 of the 4 equal parts?",
    "look_for": {
     "right": "7",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 4: does not divide 28 by 4."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How much is 1 part?",
    "look_for": {
     "right": "60",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Finds 1 part and stops."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How many boys play football?",
    "look_for": {
     "right": "540 ÷ 9 = 60, 4 × 60 = 240 girls",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Finds half of all 540 students."
    }
   },
   {

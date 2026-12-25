@@ -11,7 +11,7 @@
   {"n": 9, "say": "Let's count on from the full frame.", "ask": "What is 10 and 6 more?", "look_for": {"right": "16", "mistake": "Writes 61: hears six first, so writes it first."}},
   {"n": 10, "say": "Let's count back along a track.", "ask": "What numbers do you say?", "look_for": {"right": "16 and 15", "mistake": "Writes 19 (counting on)."}},
   {"n": 11, "say": "Let's find the missing number.", "ask": "What number is missing?", "look_for": {"right": "17", "mistake": "Circles 20: picks the end, not the gap."}},
-  {"n": 12, "say": "Now try this one on your own.", "ask": "How many counters are there?", "look_for": {"right": "12", "mistake": "Guesses without looking at the picture."}},
+  {"n": 12, "say": "Now try this one on your own.", "ask": "How many more after the full ten?", "look_for": {"right": "12", "mistake": "Skips a counter, or counts one 2 times."}},
   {"n": 13, "say": "Let's count the counters.", "ask": "How many counters are there?", "look_for": {"right": "13", "mistake": "Writes 31: hears three first, so writes it first."}},
   {"n": 14, "say": "Let's count on from 10 and back from 20.", "ask": "What numbers do you say?", "look_for": {"right": "13, 14. 18, 17, 16.", "mistake": "Writes 21: counts on, not back, from 20."}},
   {"n": 15, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 12 · 2: 13 · 3: 13, 14. 18, 17, 16.", "mistake": "Skips a number or counts the wrong way on the track."}},

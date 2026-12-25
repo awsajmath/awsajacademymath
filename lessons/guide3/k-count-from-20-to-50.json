@@ -14,7 +14,7 @@
   {"n": 12, "say": "Let's find forty-one.", "ask": "Which number is forty-one?", "look_for": {"right": "41", "mistake": "Circles 14: mixes up forty-one and fourteen."}},
   {"n": 13, "say": "Let's start from the numbers we know.", "ask": "What numbers are missing?", "look_for": {"right": "15, 16, 17, 18 · 22, 23, 24", "mistake": "Starts at 1 and counts up."}},
   {"n": 14, "say": "Rami counts back from 43.", "ask": "What mistake does Rami make?", "look_for": {"right": "Rami turns around at 40 and counts forward", "mistake": "Says 41 after 40: counts forward too."}},
-  {"n": 15, "say": "Now try this one on your own.", "ask": "What number comes next?", "look_for": {"right": "28, 29, 30, 31", "mistake": "Guesses without looking at the picture."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "What comes after 27?", "look_for": {"right": "28, 29, 30, 31", "mistake": "Goes to 20 or 40 after 29."}},
   {"n": 16, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 28, 29, 30, 31", "mistake": "Writes 210 after 29: says twenty-ten."}},
   {"n": 17, "say": "Show me what you learned today.", "ask": "What numbers do you say?", "look_for": {"right": "40, 41", "mistake": "Writes 310 after 39: says thirty-ten."}},
   {"n": 18, "say": "Let's count forward to 50.", "ask": "What numbers do you say?", "look_for": {"right": "47, 48, 49", "mistake": "Writes 50 after 46: skips numbers."}},

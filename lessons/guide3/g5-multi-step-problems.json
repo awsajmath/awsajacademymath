@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Change every number to sixths.",
-   "ask": "What is the answer?",
+   "ask": "What do you take away first?",
    "look_for": {
     "right": "27/6 − 8/6 − 13/6 = 6/6 = 1",
     "mistake": "Writes 3 1/6: takes away only the 1 1/3."
@@ -121,46 +121,46 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "How much more water than milk?",
+   "ask": "What denominator can all 3 fractions have?",
    "look_for": {
     "right": "8/12 + 2/12 + 1/12 = 11/12",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds the denominators."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "How much more water than milk?",
+   "ask": "What denominator can both fractions have?",
    "look_for": {
     "right": "2 1/4",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Subtracts the fractions without the same denominator."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "How much more water than milk?",
+   "ask": "What denominator can all 3 fractions have?",
    "look_for": {
     "right": "7/4 − 2/4 + 1/4 = 6/4 = 1 1/2",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Subtracts the last fraction, not adds it."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is the same on both sides?",
    "look_for": {
     "right": "True. Both sides have 5 wholes and 1/3 + 1/4 .",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Tries to work it all out."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you do to find the missing part?",
    "look_for": {
     "right": "7/10",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds the 2 numbers, not subtracts."
    }
   },
   {
@@ -169,16 +169,16 @@
    "ask": "How much taller is the sunflower?",
    "look_for": {
     "right": "21/4 − 10/4 = 11/4 = 2 3/4 feet",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Subtracts the fractions without the same denominator."
    }
   },
   {
    "n": 20,
    "say": "Now try this one on your own.",
-   "ask": "How much more water than milk?",
+   "ask": "What denominator can all 3 fractions have?",
    "look_for": {
     "right": "3/6 + 2/6 + 1/6 = 6/6 = 1",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds only 2 of the fractions."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "How far does Saad walk in all?",
    "look_for": {
     "right": "1 2/4 + 3/4 = 1 5/4 = 2 1/4 km",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Leaves the answer as 1 5/4."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "How much rope is left?",
    "look_for": {
     "right": "28/8 − 6/8 − 9/8 = 13/8 = 1 5/8 m",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Takes away only one of the pieces."
    }
   },
   {

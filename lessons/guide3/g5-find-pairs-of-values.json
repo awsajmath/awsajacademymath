@@ -112,55 +112,55 @@
   {
    "n": 13,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "If a is 0, what is b?",
    "look_for": {
     "right": "4, 3, 2, 1, 0",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Forgets the pair with 0."
    }
   },
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What times this number makes 12?",
    "look_for": {
     "right": "12",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Uses pairs that add to 12."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is left when you take x from 10?",
    "look_for": {
     "right": "7",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 10: does not use the x value."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which number do you start with?",
    "look_for": {
     "right": "a), b) and d)",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Uses the pairs in the wrong order."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you get when you put the numbers in?",
    "look_for": {
     "right": "True, False (9), True",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Does not put the numbers in to check."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "If Sara buys 1 pen, how much is left?",
    "look_for": {
     "right": "5, 3, 1",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Uses only pencils, or forgets a pair."
    }
   },
   {

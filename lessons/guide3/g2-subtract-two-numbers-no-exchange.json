@@ -19,7 +19,7 @@
   {"n": 17, "say": "Let's check your You Do answers.", "ask": "What are the missing digits in problem 3?", "look_for": {"right": "1: 533 · 2: True · 3: 867 − 324 = 543", "mistake": "Writes 10 for a digit: adds 7 + 3."}},
   {"n": 18, "say": "Work alone, then check how you feel.", "ask": "What is 678 − 345?", "look_for": {"right": "333", "mistake": "Writes 1,023: adds 678 and 345 instead of taking away."}},
   {"n": 19, "say": "Do the ones first in each one.", "ask": "What is 697 − 254?", "look_for": {"right": "35 · 443", "mistake": "Writes 951 for 697 − 254: adds in every column."}},
-  {"n": 20, "say": "Take away the ones first, then the tens, then the hundreds.", "ask": "What is the answer?", "look_for": {"right": "370", "mistake": "Leaves the ones place blank: writes 37."}},
+  {"n": 20, "say": "Take away the ones first, then the tens, then the hundreds.", "ask": "What goes in the ones place when nothing is left?", "look_for": {"right": "370", "mistake": "Leaves the ones place blank: writes 37."}},
   {"n": 21, "say": "Check if each top digit is big enough.", "ask": "Which calculations need no exchange?", "look_for": {"right": "685 − 432 and 394 − 160", "mistake": "Circles 571 − 238: misses 1 − 8."}},
   {"n": 22, "say": "The rope gets shorter, so subtract.", "ask": "How long is the rope now?", "look_for": {"right": "232 cm", "mistake": "Adds: writes 540 cm."}},
   {"n": 23, "say": "Take away Sunday's books, then Monday's books.", "ask": "How many books are left?", "look_for": {"right": "486 − 125 = 361 · 361 − 140 = 221 books", "mistake": "Stops at 361 and forgets Monday."}},

@@ -177,13 +177,13 @@ async function fakeWait(p, fn, ms) { for (let i = 0; i < (ms || 30000) / 200; i+
     await p.click('#stChip'); await p.clock.runFor(300);
     await p.click('#stPanel [data-st-act=start]'); await p.clock.runFor(15 * 60000 + 500);
     ok(await p.evaluate(() => document.getElementById('stChip').dataset.st === 'done' && /Rotation done/.test(document.getElementById('stChip').textContent) && document.querySelector('#stPanel [data-st-act=start]').disabled), 'after round 3: "Rotation done"');
-    // 2 groups: about 22 minutes
+    // 2 groups: 20 minutes
     await p.click('#stPanel [data-st-act=setup]'); await p.clock.runFor(300);
     await p.click('#stPanel [data-st-groups="2"]'); await p.clock.runFor(300);
     const mins2 = await p.evaluate(() => [...document.querySelectorAll('#stPanel [data-st-min]')].map(x => x.textContent + (x.getAttribute('aria-pressed') === 'true' ? '*' : '')).join());
     await p.click('#stPanel [data-st-act=done]'); await p.clock.runFor(300);
     const two = await p.evaluate(mins => ({ t: document.querySelector('#stPanel .st-time').textContent, mins, rot: [...document.querySelectorAll('#stPanel .st-rot li')].length }), mins2);
-    ok(two.t === '22:00' && /22\*/.test(two.mins) && two.rot === 2, '2 groups: 22 minutes, 2 rows ' + JSON.stringify(two));
+    ok(two.t === '20:00' && /20\*/.test(two.mins) && two.rot === 2, '2 groups: 20 minutes, 2 rows ' + JSON.stringify(two));
     ok(await p.evaluate(() => JSON.parse(localStorage.getItem('awsaj_stations')).groups === 2), 'the settings are the Stations page\'s (awsaj_stations)');
     await ctx.close();
   }

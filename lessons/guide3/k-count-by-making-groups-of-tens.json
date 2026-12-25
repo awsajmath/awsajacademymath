@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What goes in the boxes?",
+   "ask": "How many tens and how many ones?",
    "look_for": {
     "right": "3",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts each group of ten as 1."
    }
   },
   {
@@ -157,19 +157,19 @@
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many groups of ten?",
    "look_for": {
     "right": "2",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts the ones, not the groups."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you say counting in tens?",
    "look_for": {
     "right": "30",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts each group of ten as 1."
    }
   },
   {

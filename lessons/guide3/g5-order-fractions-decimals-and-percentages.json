@@ -124,7 +124,7 @@
    "ask": "Which sign goes in the box?",
    "look_for": {
     "right": "> (0.7 = 70%)",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Compares 0.7 and 70 without changing the form."
    }
   },
   {
@@ -133,25 +133,25 @@
    "ask": "Which sign goes in the box?",
    "look_for": {
     "right": "=",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Thinks they are different because they look different."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is each one as a percent?",
    "look_for": {
     "right": "18%, 3/5 , 0.7",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Compares the digits, not the percents."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "” Is Aisha right?",
+   "ask": "What is 40 fiftieths as a percent?",
    "look_for": {
     "right": "No. 40 fiftieths = 80 hundredths = 80%, and 80% is more than 78%.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says Yes: compares 78 and 40."
    }
   },
   {
@@ -175,19 +175,19 @@
   {
    "n": 20,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is 1 half as a percent?",
    "look_for": {
     "right": "0.45, 2/5 , 9%",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Leaves out 0.45: 45 looks bigger than 1/2."
    }
   },
   {
    "n": 21,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is each one as a percent?",
    "look_for": {
     "right": "0.8, 3/4 , 72%",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Starts with the smallest."
    }
   },
   {

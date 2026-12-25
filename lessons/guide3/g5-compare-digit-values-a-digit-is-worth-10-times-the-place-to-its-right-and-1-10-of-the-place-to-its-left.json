@@ -121,46 +121,46 @@
   {
    "n": 14,
    "say": "Let's finish this one together.",
-   "ask": "What is the answer?",
+   "ask": "Which place is each 7 in?",
    "look_for": {
     "right": "7,000",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says both 7s are worth the same."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which place is each 5 in?",
    "look_for": {
     "right": "50",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 5 for each one: reads the digit, not its value."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which way do you move: left or right?",
    "look_for": {
     "right": "400",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Moves the digits the wrong way."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "29?",
+   "ask": "Which place is 10 times the ones place?",
    "look_for": {
     "right": "b) 851.36",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles a number with the 5 in the same place."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "31?",
+   "ask": "Which number has a 3 worth 10 times as much?",
    "look_for": {
     "right": "4,613.82",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles 82.03: that 3 is worth less."
    }
   },
   {
@@ -247,10 +247,10 @@
   {
    "n": 28,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many times as much is the 4 ones?",
    "look_for": {
     "right": "10",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says they are the same because both digits are 4."
    }
   }
  ]

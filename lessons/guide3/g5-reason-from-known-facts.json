@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How does the fact change?",
    "look_for": {
     "right": "90; 40",
     "mistake": "Writes 9: forgets that they are tens."
@@ -130,19 +130,19 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many 25s do you have now?",
    "look_for": {
     "right": "125",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Starts again: does not add 1 more 25."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Is it 1 group more or 1 group less?",
    "look_for": {
     "right": "48; 432 and 48; 528",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Changes the wrong number: adds 10, not 48."
    }
   },
   {

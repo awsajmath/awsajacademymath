@@ -130,28 +130,28 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "5 miles is how many kilometers?",
    "look_for": {
     "right": "8",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Mixes up miles and kilometers."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Is the number of miles more or less?",
    "look_for": {
     "right": "400",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Multiplies by 8, not divides."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many km is 15 miles?",
    "look_for": {
     "right": "56 km",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds 15 and 32 before converting."
    }
   },
   {

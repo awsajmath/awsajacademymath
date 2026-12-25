@@ -18,7 +18,7 @@
   {"n": 16, "say": "Draw 10 dots in 2 groups.", "ask": "What are your 2 parts?", "look_for": {"right": "10 dots in two groups, like 5 and 5.", "mistake": "Draws 10 in one group."}},
   {"n": 17, "say": "Let's check our answers.", "ask": "What are your 2 parts?", "look_for": {"right": "1: 6 (3 and 3) · 2: 10 dots in two groups, for example 5 and 5, 6 and 4, or 9 and 1", "mistake": "Draws 10 dots in each group."}},
   {"n": 18, "say": "Say the groups, then show 10 in 2 parts.", "ask": "How many in all?", "look_for": {"right": "1: I see 6 and 2. There are 8. · 2: 10 in two parts, like 9 and 1.", "mistake": "Counts every dot."}},
-  {"n": 19, "say": "Now try this one on your own.", "ask": "How many dots in all?", "look_for": {"right": "9", "mistake": "Guesses without looking at the picture."}},
+  {"n": 19, "say": "Now try this one on your own.", "ask": "How many dots are in each group?", "look_for": {"right": "9", "mistake": "Counts only 1 group."}},
   {"n": 20, "say": "Look at the plates.", "ask": "Which 2 plates show 8?", "look_for": {"right": "4 and 4 (top left) and 5 and 3 (bottom).", "mistake": "Circles 6 and 1: that is 7."}},
-  {"n": 21, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "7", "mistake": "Guesses without looking at the picture."}}
+  {"n": 21, "say": "Now try this one on your own.", "ask": "How many are in each group?", "look_for": {"right": "7", "mistake": "Counts only 1 group."}}
  ]}

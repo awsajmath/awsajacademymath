@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Can you find one that does not work?",
    "look_for": {
     "right": "always",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles sometimes: tries only 1 number."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is the same denominator?",
    "look_for": {
     "right": "True. 3/4 = 9/12 and 2/3 = 8/12 .",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles False: compares only the bottom numbers."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What factor does every even number have?",
    "look_for": {
     "right": "always (each even number has a factor 2, so 2 × 2 = 4 is a factor)",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles sometimes: tries only 1 pair."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which pairs make 20?",
    "look_for": {
     "right": "8 and 12",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Finds a pair that adds to 20 but does not make 96."
    }
   },
   {
@@ -187,25 +187,25 @@
    "ask": "Which is the odd one out?",
    "look_for": {
     "right": "d) 32",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks one without a reason."
    }
   },
   {
    "n": 22,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many hundredths is 0.3?",
    "look_for": {
     "right": "False. 0.3 = 0.30 and 30 hundredths is more than 25 hundredths.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles True: 25 is more than 3."
    }
   },
   {
    "n": 23,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many hundredths is 1 fourth?",
    "look_for": {
     "right": "0.25, 25/100 and 2/8",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles 0.4, or misses 2 eighths."
    }
   },
   {

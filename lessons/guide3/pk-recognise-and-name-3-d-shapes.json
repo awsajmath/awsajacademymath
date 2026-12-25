@@ -121,28 +121,28 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which shape has 2 round flat ends?",
    "look_for": {
     "right": "the cylinder (in the middle)",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks the cone."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which shape has all square faces?",
    "look_for": {
     "right": "the cube (on the right)",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks a shape with no square faces."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which shapes have a curved surface?",
    "look_for": {
     "right": "the sphere and the cylinder",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks only the sphere."
    }
   },
   {

@@ -13,7 +13,7 @@
   {"n": 11, "say": "Let's count tens and then 5 more.", "ask": "How many in all?", "look_for": {"right": "5 tens and 5 more is 55.", "mistake": "Writes 10: adds 5 and 5."}},
   {"n": 12, "say": "Let's count 10 tens to 100.", "ask": "What is 10 tens?", "look_for": {"right": "10 tens = 100", "mistake": "Says 10: counts the tens, not 10, 20, 30."}},
   {"n": 13, "say": "Let's fill in the table.", "ask": "What goes in the empty boxes?", "look_for": {"right": "60 · 80 · 9 tens", "mistake": "Writes 6, not 60, for 6 tens."}},
-  {"n": 14, "say": "Now try this one on your own.", "ask": "How many tens, and what number?", "look_for": {"right": "5 tens", "mistake": "Guesses without looking at the picture."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "How many groups of ten?", "look_for": {"right": "5 tens", "mistake": "Counts each ten as 1."}},
   {"n": 15, "say": "Let's count full ten frames.", "ask": "How many tens, and what number?", "look_for": {"right": "4 tens. 40.", "mistake": "Writes 4 for the number, not 40."}},
   {"n": 16, "say": "Let's count the ten rods.", "ask": "How many tens, and what number?", "look_for": {"right": "6 tens. 60.", "mistake": "Writes 6 for the number, not 60."}},
   {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 5 tens · 2: 4 tens · 3: 6 tens", "mistake": "Writes 5 for the number, not 50."}},
@@ -25,6 +25,6 @@
   {"n": 23, "say": "Let's check Faisal's count of the straws.", "ask": "Is Faisal right?", "look_for": {"right": "No. 8 tens and 1 one: 81 straws.", "mistake": "Says Yes: counts each bundle as 1."}},
   {"n": 24, "say": "Let's decide true or false: 1 ten is 10 ones.", "ask": "Is 1 ten equal to 10 ones?", "look_for": {"right": "True", "mistake": "Circles False: thinks 1 ten is 1 one."}},
   {"n": 25, "say": "Let's fill in the table.", "ask": "What goes in the empty boxes?", "look_for": {"right": "50 · 70 · 8 tens", "mistake": "Writes 5, not 50, for 5 tens."}},
-  {"n": 26, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "9 tens = 90", "mistake": "Guesses without looking at the picture."}},
+  {"n": 26, "say": "Now try this one on your own.", "ask": "How many tens are in 90?", "look_for": {"right": "9 tens = 90", "mistake": "Counts on in 1s."}},
   {"n": 27, "say": "Let's find Rami's score in tens.", "ask": "What is Rami's score?", "look_for": {"right": "90", "mistake": "Writes 9: counts the darts, not the score."}}
  ]}

@@ -121,19 +121,19 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the value of the counter?",
+   "ask": "How many dots are on the counter?",
    "look_for": {
     "right": "2",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says 1: counts the counter, not its value."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the total value?",
+   "ask": "How much is each counter worth?",
    "look_for": {
     "right": "8",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts each counter as 1."
    }
   },
   {
@@ -166,37 +166,37 @@
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "What is the value of the counter?",
+   "ask": "How many dots are on the counter?",
    "look_for": {
     "right": "10",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says 1: counts the counter, not its value."
    }
   },
   {
    "n": 20,
    "say": "Now try this one on your own.",
-   "ask": "What is the total value?",
+   "ask": "How much is each counter worth?",
    "look_for": {
     "right": "3",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts one counter 2 times."
    }
   },
   {
    "n": 21,
    "say": "Now try this one on your own.",
-   "ask": "What is the total value?",
+   "ask": "How much is each counter worth?",
    "look_for": {
     "right": "15",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts each counter as 1."
    }
   },
   {
    "n": 22,
    "say": "Now try this one on your own.",
-   "ask": "Which coin is the same as the counter?",
+   "ask": "How many dots are on the counter?",
    "look_for": {
     "right": "the 5 dh coin",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks by size, not by value."
    }
   },
   {

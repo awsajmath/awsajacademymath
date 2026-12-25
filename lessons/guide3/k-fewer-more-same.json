@@ -15,7 +15,7 @@
   {"n": 13, "say": "Let's match Noor's stars and Rami's stars.", "ask": "Is it fewer, more or the same?", "look_for": {"right": "same", "mistake": "Circles more: does not see each star has a partner."}},
   {"n": 14, "say": "Let's draw 6 counters for Yousef's candies.", "ask": "Can you draw 6 counters?", "look_for": {"right": "6 counters in the ten frame", "mistake": "Draws 7: does not stop at 6."}},
   {"n": 15, "say": "Let's find who has fewer candies.", "ask": "Who has fewer candies?", "look_for": {"right": "Yousef", "mistake": "Circles Khalid: picks the row with more."}},
-  {"n": 16, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "fewer", "mistake": "Guesses without looking at the picture."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "Who has fewer cubes?", "look_for": {"right": "fewer", "mistake": "Mixes up fewer and more."}},
   {"n": 17, "say": "Mona has 4 cubes and Khalid has 7.", "ask": "Does Mona have fewer or more?", "look_for": {"right": "fewer", "mistake": "Circles more: answers for Khalid, not Mona."}},
   {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: fewer · 2: fewer", "mistake": "Circles more: answers for Ali, not Sara."}},
   {"n": 19, "say": "Show me what you learned today.", "ask": "Which box has fewer balls?", "look_for": {"right": "A (6)", "mistake": "Circles B: picks the box with more."}},

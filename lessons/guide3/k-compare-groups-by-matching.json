@@ -14,7 +14,7 @@
   {"n": 12, "say": "Let's draw a line from each cat.", "ask": "Can each cat have a ball?", "look_for": {"right": "Yes (2 balls are left over)", "mistake": "Circles No because balls are left."}},
   {"n": 13, "say": "The worms are spread out.", "ask": "Can each bird have a worm?", "look_for": {"right": "Yes", "mistake": "Says there are more worms."}},
   {"n": 14, "say": "Let's match children to seats.", "ask": "Can each child sit?", "look_for": {"right": "Yes (1 seat is left over)", "mistake": "Circles No because a seat is empty."}},
-  {"n": 15, "say": "Now try this one on your own.", "ask": "Can each bear have a cookie?", "look_for": {"right": "Yes", "mistake": "Guesses without looking at the picture."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "Does each bear have 1 line?", "look_for": {"right": "Yes", "mistake": "Draws 2 lines from 1 bear."}},
   {"n": 16, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: Yes", "mistake": "Draws 2 lines to 1 cookie."}},
   {"n": 17, "say": "Show me what you learned today.", "ask": "Can each bear have an apple?", "look_for": {"right": "No", "mistake": "Circles Yes: does not see the bear left over."}},
   {"n": 18, "say": "Let's match each child to a ball.", "ask": "Can each child have a ball?", "look_for": {"right": "No", "mistake": "Circles Yes: does not see the child left over."}},

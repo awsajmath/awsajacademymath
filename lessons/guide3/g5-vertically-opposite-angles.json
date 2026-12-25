@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which angle is opposite a?",
    "look_for": {
     "right": "a = 48°",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Subtracts from 180°: uses the wrong angle."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which angle is opposite a?",
    "look_for": {
     "right": "a = 105°",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Subtracts from 180°: uses the wrong angle."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which angles are opposite each other?",
    "look_for": {
     "right": "a = 116°, b = 64°, c = 116°",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says all the angles are equal."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How do 2 equal angles share 140°?",
    "look_for": {
     "right": "a = 140 ÷ 2 = 70°",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes a = 140°."
    }
   },
   {

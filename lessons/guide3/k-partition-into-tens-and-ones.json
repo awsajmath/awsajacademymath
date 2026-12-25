@@ -14,7 +14,7 @@
   {"n": 12, "say": "Let's break apart 35.", "ask": "What are the tens and ones in 35?", "look_for": {"right": "30 and 5", "mistake": "Writes 3 and 5: forgets 3 tens is 30."}},
   {"n": 13, "say": "Talal says the parts of 32 are 3 and 2.", "ask": "Is Talal right?", "look_for": {"right": "False. 30 and 2.", "mistake": "Circles True: forgets 3 tens is 30."}},
   {"n": 14, "say": "Let's break apart 50.", "ask": "What are the tens and ones in 50?", "look_for": {"right": "50 and 0", "mistake": "Leaves the ones part empty."}},
-  {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "20 and 8", "mistake": "Guesses without looking at the picture."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "How many tens and how many ones?", "look_for": {"right": "20 and 8", "mistake": "Writes 2 and 8."}},
   {"n": 16, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 20 and 8", "mistake": "1: writes 2 and 8: forgets 2 tens is 20."}},
   {"n": 17, "say": "Show me what you learned today.", "ask": "What goes in the boxes?", "look_for": {"right": "30 and 5; 3 tens and 5 ones", "mistake": "Writes 3 and 5 in the parts."}},
   {"n": 18, "say": "Let's break apart 41.", "ask": "What are the tens and ones in 41?", "look_for": {"right": "40 and 1", "mistake": "Writes 4 and 1: forgets 4 tens is 40."}},

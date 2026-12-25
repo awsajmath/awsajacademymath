@@ -124,7 +124,7 @@
    "ask": "What is the expression?",
    "look_for": {
     "right": "3x + 5",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds all the parts: writes 8x."
    }
   },
   {
@@ -133,43 +133,43 @@
    "ask": "What is the expression?",
    "look_for": {
     "right": "x + 3",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 3x: multiplies, not adds."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Does “more” mean add or multiply?",
    "look_for": {
     "right": "s + 5",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 5s: multiplies, not adds."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which words tell you what to do?",
    "look_for": {
     "right": "n + 4",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 4n for “4 more than n”."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many b cubes and how many ones?",
    "look_for": {
     "right": "6b + 1",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds the b cubes and the ones: writes 7b."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What does the machine do to x first?",
    "look_for": {
     "right": "3x + 2",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes the 2 steps in the wrong order."
    }
   },
   {

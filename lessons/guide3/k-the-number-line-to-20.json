@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the last number?",
+   "ask": "What number comes just before the gap?",
    "look_for": {
     "right": "3, 6, 9",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Skips a number."
    }
   },
   {

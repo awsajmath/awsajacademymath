@@ -121,28 +121,28 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many hundredths are in 7 tenths?",
    "look_for": {
     "right": "70 hundredths = 70%.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 7%."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you multiply 5 by to make 100?",
    "look_for": {
     "right": "× 20: 80 hundredths = 80%.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 45% or 4%."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you multiply the bottom by to make 100?",
    "look_for": {
     "right": "Dana. × 2 top and bottom: 36 hundredths = 36%.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks Juan: reads the top number as the percent."
    }
   },
   {

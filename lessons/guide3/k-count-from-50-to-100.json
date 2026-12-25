@@ -15,7 +15,7 @@
   {"n": 13, "say": "Let's count forward from 71.", "ask": "Which numbers does Aisha say?", "look_for": {"right": "99, 80, 85, 76", "mistake": "Circles 70 or 64: forgets they come before 71."}},
   {"n": 14, "say": "Let's find the number Wafa missed.", "ask": "What number is missing?", "look_for": {"right": "90", "mistake": "Says 91: skips 90 like Wafa."}},
   {"n": 15, "say": "Let's count backward from 75.", "ask": "What numbers do you say?", "look_for": {"right": "72, 71, 70", "mistake": "Writes 76, 77: counts forward, not backward."}},
-  {"n": 16, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "53, 54, 55", "mistake": "Guesses without looking at the picture."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "What comes after 52?", "look_for": {"right": "53, 54, 55", "mistake": "Skips a number."}},
   {"n": 17, "say": "Let's count forward from 57.", "ask": "Which numbers does Talal say?", "look_for": {"right": "1: 53, 54, 55", "mistake": "Circles 56: forgets it comes before 57."}},
   {"n": 18, "say": "Show me what you learned today.", "ask": "What numbers are missing?", "look_for": {"right": "59, 60, 61, 62, 63", "mistake": "Skips 60: goes from 59 to 61."}},
   {"n": 19, "say": "Let's count backward from 75.", "ask": "What numbers do you say?", "look_for": {"right": "82, 81, 80", "mistake": "Writes 76, 77: counts forward, not backward."}},

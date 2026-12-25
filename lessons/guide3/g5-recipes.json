@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many times as many people?",
    "look_for": {
     "right": "200 g",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 102 g: adds 2."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you multiply by?",
    "look_for": {
     "right": "400 g",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds the same number to each row."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many times as many cups?",
    "look_for": {
     "right": "× 3",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds 8 cups to each amount."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many times 50 g is 200 g?",
    "look_for": {
     "right": "16",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 4: does not multiply the cakes."
    }
   },
   {

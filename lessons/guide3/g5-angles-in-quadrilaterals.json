@@ -133,7 +133,7 @@
    "ask": "What is a?",
    "look_for": {
     "right": "117",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Subtracts from 180°, not 360°."
    }
   },
   {
@@ -142,34 +142,34 @@
    "ask": "What is x?",
    "look_for": {
     "right": "100",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Subtracts from 180°, not 360°."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do the 4 angles add to?",
    "look_for": {
     "right": "57",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Subtracts from 180°, not 360°."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which angles in a parallelogram are equal?",
    "look_for": {
     "right": "45",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Subtracts from 180°: uses the angle at its side."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How much do the 2 equal angles share?",
    "look_for": {
     "right": "104 + 68 = 172",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 172: does not find what is left or share it."
    }
   },
   {
@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Do the 4 angles add to 360°?",
    "look_for": {
     "right": "90°, 90°, 90°, 90° and 100°, 100°, 80°, 80° and 150°, 30°, 150°, 30°",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks 4 angles without adding them to 360°."
    }
   },
   {

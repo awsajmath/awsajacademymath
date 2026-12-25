@@ -133,7 +133,7 @@
    "ask": "What is the area?",
    "look_for": {
     "right": "6 full and 4 half squares",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts each half square as 1 full square."
    }
   },
   {
@@ -142,16 +142,16 @@
    "ask": "What is the area?",
    "look_for": {
     "right": "15 full and 6 half squares",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts each half square as 1 full square."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What must base × height be?",
    "look_for": {
     "right": "e.g. a right triangle with 2 sides of 4 cm, or a base of 8 cm and a height of 2 cm",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Draws base × height = 8, so the area is 4."
    }
   },
   {
