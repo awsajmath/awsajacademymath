@@ -129,8 +129,8 @@ class CmpV(Vol):
     def claim(s, a): return a
     def full(s, draw): return f'{s.a}. A is {s.x} {V3}. B is {s.y} {V3}.'
     def how(s): return [f'Count A: [[{s.x}]] {V3}', f'Count B: [[{s.y}]] {V3}', f'Compare: [[{s.win}]] has the {s.wd} volume']
-    def solve(s): return f'Solve it yourself: A has [[{s.x}]], B has [[{s.y}]]'
-    def cmp(s, ok): return f'Compare: [[{s.win}]] is {s.wd}, not [[{"AB".replace(s.win, "")}]]'
+    def solve(s): return f'Solve it yourself: [[{s.x}]] and [[{s.y}]]'
+    def cmp(s, ok): return f'Compare: [[{s.win}]] has the {s.wd} volume.'
     def say(s): return f'A has {s.x} cubes. B has {s.y} cubes. / I compare {s.x} and {s.y}.'
     def cv(s): return (['Build A and B with cubes.', 'Break them up. Make 2 lines of cubes.', 'Match the cubes 1 to 1.'], ['Write how many cubes are in each layer.', 'Add the layers of A. Add the layers of B.', 'Compare the 2 numbers.'])
     def tools(s): return [dict(k='compare', a=s.x, b=s.y), dict(k='numberline', **{'from': 0}, to=max(s.x, s.y) + 2, step=1, points=[s.x, s.y])]
