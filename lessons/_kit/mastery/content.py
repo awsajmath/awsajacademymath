@@ -81,11 +81,11 @@ KA = chart('Add 2 parts', '4 + 2', [
     ('Count on', 'Say {b:4}. Then count the orange dots: {o:5, 6}.', svg(118, arc(118, 151, 38, True, '') + arc(153, 187, 38, True, '') + numdots(4, 2, 62, lambda i: '' if i < 3 else str(i + 1)))),
     ('Write the whole', 'The last number is the {y:whole}.', svg(118, hl(166, 34, 36, 48) + tx(24, 72, '4', 40, BL) + tx(58, 72, '+', 34) + tx(94, 72, '2', 40, OR) + tx(134, 72, '=', 34) + tx(184, 72, '6', 40)))],
     'Say 4 one time. The next dot is <b>5</b>.', '“4 and 2 make 6.”')
-KB = chart('Solve a story', '{b:3 cats}. {o:4 dogs}. {y:How many pets in all?}', [
-    ('Read and draw', 'Draw {b:3 dots} for the cats. Draw {o:4 dots} for the dogs.', svg(118, tx(48, 30, '3 cats', 20, BL) + tx(162, 30, '4 dogs', 20, OR) + numdots(3, 4, 62, lambda i: '', 4, 29.5))),
+KB = chart('Solve a story', '{b:3 cats}. {o:4 birds}. {y:How many pets in all?}', [
+    ('Read and draw', 'Draw {b:3 dots} for the cats. Draw {o:4 dots} for the birds.', svg(118, tx(48, 30, '3 cats', 20, BL) + tx(162, 30, '4 birds', 20, OR) + numdots(3, 4, 62, lambda i: '', 4, 29.5))),
     ('Count on', '{y:In all} means put them together. Say {b:3}. Count {o:4, 5, 6, 7}.', svg(118, numdots(3, 4, 46, lambda i: '' if i < 2 else str(i + 1), 4, 29.5))),
     ('Write', 'Write the number sentence. Say {y:pets}.', svg(118, tx(18, 52, '3', 34, BL) + tx(48, 52, '+', 28) + tx(78, 52, '4', 34, OR) + tx(110, 52, '=', 28) + tx(142, 52, '7', 34) + hl(56, 72, 108, 34) + tx(110, 98, '7 pets', 26)))],
-    'Do not stop at 4 dogs. Count <b>all</b> the pets.', '“3 cats and 4 dogs make 7 pets in all.”')
+    'Do not stop at 4 birds. Count <b>all</b> the pets.', '“3 cats and 4 birds make 7 pets in all.”')
 
 K = dict(grade='K', cls='gk', std='K.OA.A.1', title='Add together', types=[
     dict(name='Add 2 parts', chart=KA, finish=[k_add(6, 3, 1, True), k_add(3, 5)], own=[k_add(4, 4), k_add(7, 2), k_add(2, 5), k_add(8, 2)]),

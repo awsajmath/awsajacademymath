@@ -114,7 +114,7 @@ class Ar(G):
     def __init__(s, a, b, d, k): s.A, s.B, s.d, s.k = a, b, d, k; s.a = nm(a * d + k, d); s.e = s.a; s.w, s.n = divmod(k, d); s.title = 'Find the number at the arrow' if b - a < 2 else 'Go past a whole number'
     def key(s): return 'a', s.A, s.d, s.k
     def ok(s): return 0 < s.k < (s.B - s.A) * s.d and s.n
-    def z(s, c=False): f = (lambda t, k: f'{{{k}:{t}}}') if c else (lambda t, k: t); return f'A line from {s.A} to {s.B} has {f(s.d, "b")} equal intervals' + (' in each whole.' if s.B - s.A > 1 else '.') + f' The arrow is {f(pl_(s.k, "intervals"), "o")} after {s.A}. ' + f('Find the number at the arrow.', 'y')
+    def z(s, c=False): f = (lambda t, k: f'{{{k}:{t}}}') if c else (lambda t, k: t); return f'Each whole from {s.A} to {s.B} has {f(s.d, "b")} equal intervals. {f("What number", "y")} is {f(pl_(s.k, "intervals"), "o")} after {s.A}?' if s.B - s.A > 1 else f'A line from {s.A} to {s.B} has {f(s.d, "b")} equal intervals. The arrow is {f(pl_(s.k, "intervals"), "o")} after {s.A}. ' + f('Find the number at the arrow.', 'y')
     def text(s): return s.z()
     def show(s): return s.z(True)
     def sq(s): return f'{s.A} + {s.k}/{s.d} = ?' if s.A else f'{s.k} × 1/{s.d} = ?'

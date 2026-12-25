@@ -42,7 +42,7 @@ class T:
         p['fig'] = [svg(150, clock(None, 110, 75, 68)), s.figs(t)[1]]; return art(p, pic(), pic(t, col=True), a, True)
     def later(s, t, d, done=0, draw=False):
         u = t + d; a, w = s.say(u), s.onw(d)
-        how = [f'Read the time: [[w|{s.say(t)}]]', 'Turn the long hand: ' + (f'[[{u % 60}]] minutes' if u % 5 else f'[[{u % 60 // 5 or 12}]]'), f'Read again: [[w|{a}]]']
+        how = [f'Read it: [[w|{s.say(t)}]]', 'Turn the long hand: ' + (f'[[{u % 60}]] minutes' if u % 5 else f'[[{u % 60 // 5 or 12}]]'), f'Read again: [[w|{a}]]']
         q = f'It is {s.say(t)}. Draw the time {w} later.' if draw else f'What time is it {w} later?'
         p = P(q, how, f'{a}. Short hand {where(u)}. Long hand {long(u)}.' if draw else a, [dict(k='clock', time=dig(t), to='?', answer=dig(u))], (f'It is {s.say(t)} now. / I go on {w}.', f'It is [{a}].'), s.cv(u), q=True, done=done)
         p['fig'] = [svg(136, clock(t, 53, 68, 50, col=True) + clock(None, 167, 68, 50)), pic2(t, u, col=True)]; return art(p, pic() if draw else pic(t), pic(u, col=True), a, True)
@@ -74,7 +74,7 @@ class T:
         return chart('Read the clock', 'What time is it?', c, f'The long hand is {"at" if not x else "past"} {k}, but it is <b>not</b> {k} minutes. It is {m} minutes.', f'“The hour is {h}. The minutes are {m}. It is {dig(t)}.”')
     def chLater(s, t, d):
         u = t + d; a, w = s.say(u), s.onw(d); full = d == 60; b = lambda x, **k: svg(176, clock(x, 110, 88, 74, col=True, **k)); ms = '' if s.S == 'w' else f' Count {by5(d)}.' if d <= 25 else ''
-        c = [('Read the time', f'It is {{b:{s.say(t)}}}.', b(t)), ('Turn the long hand', ('The {o:long hand} goes {o:all the way around}, back to ' + str(t % 60 // 5 or 12) if full else f'The {{o:long hand}} goes on {{o:{w}}}, to {f"{u % 60} minutes" if u % 5 else u % 60 // 5 or 12}') + '.' + ms, b(u, lit=() if u % 5 else (u % 60 // 5 or 12,))),
+        c = [('Read it', f'It is {{b:{s.say(t)}}}.', b(t)), ('Turn the long hand', ('The {o:long hand} goes {o:all the way around}, back to ' + str(t % 60 // 5 or 12) if full else f'The {{o:long hand}} goes on {{o:{w}}}, to {f"{u % 60} minutes" if u % 5 else u % 60 // 5 or 12}') + '.' + ms, b(u, lit=() if u % 5 else (u % 60 // 5 or 12,))),
              ('Read again', f'Now it is {{y:{a}}}. {{g:✓}}', svg(150, tick(a)))]
         return chart(f'{w[0].upper() + w[1:]} later', f'It is {{b:{s.say(t)}}}. What time is it {{o:{w} later}}?', c, 'The short hand moves too. ' + (f'It goes from {h12(t)} to {h12(u)}.' if full else 'It moves slowly to the next hour.'), f'“{w[0].upper() + w[1:]} after {s.say(t)} is {a}.”')
     def chRight(s, t):
