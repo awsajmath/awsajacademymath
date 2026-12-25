@@ -51,7 +51,7 @@ GUIDES = [
                                       'Teacher and instructional assistant swap groups when it helps the students.']),
     ]),
     ('assessments', 'The assessments', 'Two kinds of assessment, each before and after the unit.', [
-        ('Strand assessment', ['Placement in a strand. It starts at PK4 for every student and stops after a grade with 0 or 1 right.',
+        ('Strand assessment', ['Placement in a strand. It starts at PK4 for every student and stops after 2 missed grades in a row (0 or 1 right). Start at the first of the two.',
                          'Pre-assessment at the start of the unit recommends a stream and a starting rung. Post-assessment at the end.']),
         ('Lesson assessment', ['The unit\'s steps, about 8 minutes. Pre and post.',
                          'Grade level stream: always at grade level. Intervention stream: at the level taught.']),
