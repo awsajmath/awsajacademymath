@@ -1,0 +1,249 @@
+{
+ "id": "PK_1_less",
+ "module": "pk_1_less",
+ "gap": "Exit question 2 asks which number is before 3 on a number track. No I Do uses a number track or the word \"before\".",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Which number is before 4? Circle it.\", svg=track(1, 5, s=110), a=\"3. 3 is before 4, so 1 less than 4 is 3.\", notes=\"Point to 4 on the track. Step your finger back 1 box: 3. SAY: '3 is before 4. 1 less than 4 is 3.' Circle 3. All say it. Children show 4 fingers and fold 1 down to check: 3.\")",
+   "g": {
+    "intro": "In this problem we find the number before 4.",
+    "teach": "Before means 1 step back. The number before 4 is 3, so 1 less than 4 is 3.",
+    "how": [
+     "Point to 4.",
+     "Step back 1 box.",
+     "Say the number: 3. Circle 3."
+    ],
+    "say": "*Before* means / 1 step back. | 1 less than 4 / is [3].",
+    "tier": "Smaller: which number is before 2? Then before 4.",
+    "watch": "Circling 5. Response: “5 is after 4. Before means go back. Step back 1.”",
+    "concrete": [
+     "Put number cards 1 to 5 on the floor.",
+     "Stand on 4.",
+     "Step back 1. Say the number: 3."
+    ],
+    "visual": [
+     "Draw a track: 1, 2, 3, 4, 5.",
+     "Draw 1 jump back from 4 to 3."
+    ],
+    "words": "Put your finger on 4. Step back 1. Which number is before 4?",
+    "best": [
+     {
+      "k": "numbertrack",
+      "from": 1,
+      "to": 5,
+      "marker": 4,
+      "hide": [
+       3
+      ]
+     },
+     {
+      "k": "numcards",
+      "from": 1,
+      "to": 5,
+      "hide": [
+       3
+      ]
+     },
+     {
+      "k": "fingers",
+      "n": 4
+     }
+    ]
+   },
+   "g3": {
+    "say": "Before means 1 step back.",
+    "ask": "Which number is before 4?",
+    "right": "3. 1 less than 4 is 3.",
+    "mistake": "Circles 5: goes on, not back."
+   },
+   "steps": {
+    "goal": "We find: the number before 4.",
+    "steps": [
+     "Put your finger on 4.",
+     "Step back 1. What number is it?",
+     "So 3 is before 4. Circle 3."
+    ],
+    "why": "1 step back is 1 less.",
+    "say": [
+     "Start on 4.",
+     "Step back 1.",
+     "1 less than 4 is 3."
+    ],
+    "answer": "3 is before 4. 1 less than 4 is 3.",
+    "keep": [
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -50,
+       570,
+       176
+      ],
+      "marks": [
+       [
+        "ring",
+        340,
+        10,
+        98,
+        98
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -50,
+       570,
+       176
+      ],
+      "marks": [
+       [
+        "ring",
+        340,
+        10,
+        98,
+        98
+       ],
+       [
+        "path",
+        "M389 -4Q334.0 -62 279 -4M292 -9L279 -4L280 -18",
+        "o"
+       ],
+       [
+        "fill",
+        227,
+        7,
+        104,
+        104,
+        "w"
+       ],
+       [
+        "t",
+        279,
+        59,
+        "?",
+        "k",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -50,
+       570,
+       176
+      ],
+      "marks": [
+       [
+        "path",
+        "M389 -4Q334.0 -62 279 -4M292 -9L279 -4L280 -18",
+        "o"
+       ],
+       [
+        "ring",
+        230,
+        10,
+        98,
+        98,
+        "b"
+       ]
+      ]
+     }
+    ]
+   },
+   "keep": [
+    {
+     "k": "own",
+     "crop": [
+      -6,
+      -50,
+      570,
+      176
+     ],
+     "marks": [
+      [
+       "ring",
+       340,
+       10,
+       98,
+       98
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      -6,
+      -50,
+      570,
+      176
+     ],
+     "marks": [
+      [
+       "ring",
+       340,
+       10,
+       98,
+       98
+      ],
+      [
+       "path",
+       "M389 -4Q334.0 -62 279 -4M292 -9L279 -4L280 -18",
+       "o"
+      ],
+      [
+       "fill",
+       227,
+       7,
+       104,
+       104,
+       "w"
+      ],
+      [
+       "t",
+       279,
+       59,
+       "?",
+       "k",
+       30
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      -6,
+      -50,
+      570,
+      176
+     ],
+     "marks": [
+      [
+       "path",
+       "M389 -4Q334.0 -62 279 -4M292 -9L279 -4L280 -18",
+       "o"
+      ],
+      [
+       "ring",
+       230,
+       10,
+       98,
+       98,
+       "b"
+      ]
+     ]
+    }
+   ],
+   "materials": "5 number cards (1 to 5)",
+   "show": {
+    "v": [],
+    "ring": [
+     "3"
+    ]
+   }
+  }
+ }
+}

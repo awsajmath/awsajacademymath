@@ -10,7 +10,7 @@
   {"n": 8, "say": "I look at the clock and the picture.", "ask": "Is 7:00 a.m. or p.m.?", "look_for": {"right": "a.m.", "mistake": "Circles p.m.: thinks any time with the sun up is p.m."}},
   {"n": 9, "say": "We go home from school after lunch.", "ask": "Is it 3:10 a.m. or 3:10 p.m.?", "look_for": {"right": "3:10 p.m.", "mistake": "Circles a.m.: thinks school ends in the morning."}},
   {"n": 10, "say": "Find the a.m. time first, then the p.m. times.", "ask": "Which time is the earliest?", "look_for": {"right": "10:00 a.m., 2:00 p.m., 8:00 p.m.", "mistake": "Puts 2:00 p.m. first: the smallest number."}},
-  {"n": 11, "say": "It is dark outside when Ali wakes up.", "ask": "Is it 1:45 a.m. or 1:45 p.m.?", "look_for": {"right": "1:45 a.m.", "mistake": "Circles p.m.: thinks dark always means p.m."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Is it 1:45 a.m. or 1:45 p.m.?", "look_for": {"right": "Reem: 1:45 a.m.", "mistake": "Majid: thinks dark always means p.m."}},
   {"n": 12, "say": "Earliest means first in the day.", "ask": "Which time is the earliest?", "look_for": {"right": "b) 6:18 a.m.", "mistake": "Circles 10:11 a.m.: thinks bigger means earlier."}},
   {"n": 13, "say": "Think about where 12:15 p.m. comes in the day.", "ask": "Is Saad right?", "look_for": {"right": "False. 12:15 p.m. is earlier than 4:00 p.m.", "mistake": "Circles True: thinks 12 is more than 4."}},
   {"n": 14, "say": "At 7:40, the hour hand is close to 8.", "ask": "Where do the hands go for 7:40 a.m.?", "look_for": {"right": "Hour hand between 7 and 8, minute hand on 8.", "mistake": "Puts the hour hand right on 7."}},

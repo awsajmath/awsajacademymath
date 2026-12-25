@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "1/4 is 2/8, so we add eighths.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 1/4 + 3/8?",
    "look_for": {
-    "right": "2/8 + 3/8 = 5/8",
-    "mistake": "Writes 4/12: adds the tops and the bottoms."
+    "right": "Noor: 2/8 + 3/8 = 5/8",
+    "mistake": "Ali: adds the tops and the bottoms."
    }
   },
   {

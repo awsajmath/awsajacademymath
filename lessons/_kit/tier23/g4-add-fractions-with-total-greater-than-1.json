@@ -25,6 +25,7 @@
   "912b08566d": "Give the first step: 3 fifths = 6 tenths is written. Student adds the tenths.",
   "9743e1f830": "Give the first step: 2 thirds = 6 ninths is written. Student adds the ninths.",
   "975c1330c0": "Give the first step: 3 fourths = 6 eighths is written. Student adds 5 eighths.",
-  "b7de733b46": "Give the first step: 2 thirds = 6 ninths and 1 and 2 ninths = 11 ninths are written. Student finds 6 + ? = 11."
+  "b7de733b46": "Give the first step: 2 thirds = 6 ninths and 1 and 2 ninths = 11 ninths are written. Student finds 6 + ? = 11.",
+  "3b8441d8d6": "Prerequisite first: 1 half = 2 fourths. Then 2 fourths + 3 fourths."
  }
 }

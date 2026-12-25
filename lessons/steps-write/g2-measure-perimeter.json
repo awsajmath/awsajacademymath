@@ -31,19 +31,21 @@
   "answer": "The perimeter is 20 cm."
  },
  "ido-1": {
-  "goal": "We find: the perimeter of the square.",
+  "goal": "We find: how long one side of the square is.",
   "steps": [
-   "All 4 sides are equal. Each side is 6 m.",
-   "Start at the dot. Add each side once: 6 + 6 = 12. 12 + 6 = 18.",
-   "So 18 + 6 = 24. The perimeter is 24 m."
+   "The perimeter is 40 m. That is all 4 sides.",
+   "The 4 sides are equal. Share 40 into 4 equal parts.",
+   "40 ÷ 4 = 10.",
+   "Check: 10 + 10 + 10 + 10 = 40.",
+   "So one side is 10 m."
   ],
-  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "why": "4 equal sides make the perimeter, so 1 side is 40 ÷ 4.",
   "say": [
-   "Start at the dot.",
-   "Add each side once.",
-   "The perimeter is 24 m."
+   "4 equal sides make 40 m.",
+   "Share 40 into 4.",
+   "One side is 10 m."
   ],
-  "answer": "The perimeter is 24 m."
+  "answer": "One side is 10 m."
  },
  "wedo-0": {
   "goal": "We find: the perimeter of the shape.",

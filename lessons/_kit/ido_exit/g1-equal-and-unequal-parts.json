@@ -1,0 +1,78 @@
+{
+ "id": "G1_Equal_and_unequal_parts",
+ "module": "g1_equal_and_unequal_parts",
+ "gap": "The Exit asks students to draw 1 line to split a shape into 2 equal parts. No I Do draws a line.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"1. Draw 1 line. Split the circle into 2 equal parts. 2. Count the parts.\", svg=blank(\"circle\", s=150), work=AN(fr(\"{S} equal parts\"), \"2\"), a=\"1 line through the middle of the circle. 2 equal parts.\", notes=\"Fold a paper circle so the edges match. Open it. Draw on the fold. The 2 parts are the same size.\")",
+   "g": {
+    "intro": "In this problem we draw 1 line to make 2 equal parts.",
+    "teach": "The line goes through the middle, so the 2 parts are the same size.",
+    "how": [
+     "Fold a paper circle. Match the edges.",
+     "Open it. The fold goes through the middle.",
+     "Draw 1 line on the fold.",
+     "Count the equal parts: 2."
+    ],
+    "say": "I draw 1 line / through the *middle*. | The parts are the same size. / There are [2] *equal parts*.",
+    "tier": "Partly done: put a dot in the middle. The student draws 1 line through the dot.",
+    "watch": "Drawing the line near one side. Response: “Fold on your line. Do the 2 parts match?”",
+    "concrete": [
+     "Fold a paper circle in half. Match the edges.",
+     "Open it. Draw a line on the fold.",
+     "Cut on the line. Lay 1 part on the other: it fits."
+    ],
+    "visual": [
+     "Put a dot in the middle of the circle.",
+     "Draw 1 straight line through the dot, side to side.",
+     "Check: the 2 parts are the same size."
+    ],
+    "words": "Where is the middle? Draw through it. Do the 2 parts match?",
+    "best": [
+     {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 2
+     },
+     {
+      "k": "fractioncircles",
+      "den": 2,
+      "shaded": 0
+     },
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "circle"
+      ],
+      "show": [
+       "symmetry"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Draw 1 line through the middle. Both parts are the same size.",
+    "ask": "Are the 2 parts the same size?",
+    "right": "1 line through the middle. 2 equal parts.",
+    "mistake": "Draws the line near one side: 2 parts, but not equal."
+   },
+   "steps": {
+    "goal": "We find: 1 line that splits the circle into 2 equal parts.",
+    "steps": [
+     "Find the middle of the circle.",
+     "Draw 1 line through the middle.",
+     "Check: the 2 parts are the same size.",
+     "So there are 2 equal parts."
+    ],
+    "why": "The line goes through the middle, so the 2 parts match when we fold.",
+    "say": [
+     "Find the middle.",
+     "1 line through the middle.",
+     "2 equal parts."
+    ],
+    "answer": "1 line through the middle of the circle makes 2 equal parts."
+   },
+   "materials": "1 paper circle for each student, 1 ruler"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "G3_Plot_coordinates",
+ "module": "g3_plot_coordinates",
+ "gap": "The Exit plots a point with a 0, on an axis. No I Do plots a point on an axis.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-10"
+  ]
+ ]
+}

@@ -240,7 +240,7 @@ def track_(L, x, nums=None, q='', done=0, col=False):
 def before_(L, x, done=0):
     p = track_(L, x, q=f'What comes before {x + 1}? Circle it.', done=done); return p
 def chTrack(L, x, title='', nums=None):
-    i = L.index(x); last = i == len(L) - 1; g = lambda o: svg(116, o); X = lambda j: 110 + (j + .5 - len(L) / 2) * min(56, 212 / len(L)); hop = f'<path d="M{X(i - 1):.1f} 32Q{(X(i - 1) + X(i)) / 2:.1f} 4 {X(i):.1f} 30" fill="none" stroke="{OR}" stroke-width="3.4"/><path d="M{X(i) - 7:.1f} 23L{X(i):.1f} 32L{X(i) + 5:.1f} 21" fill="none" stroke="{OR}" stroke-width="3.4"/>'
+    i = L.index(x); last = i == len(L) - 1; g = lambda o: svg(116, o); X = lambda j: 110 + (j + .5 - len(L) / 2) * min(56, 212 / len(L)); hop = f'<path d="M{X(i - 1):.1f} 32Q{(X(i - 1) + X(i)) / 2:.1f} 4 {X(i):.1f} 32" fill="none" stroke="{OR}" stroke-width="3.4"/><path d="{jump_d(X(i - 1), 32, (X(i - 1) + X(i)) / 2, 4, X(i), 32, 3.4)}" fill="{OR}"/>'
     return chart(title or ('What comes next?' if last else 'Find the missing number'), f'{", ".join(str(v) if v != x else "?" for v in L)}', [('Point', f'Say {{b:{", ".join(map(str, L[:i]))}}}.', g(path(L, x, 0, L[i - 1]))), ('Go 1 more', f'After {x - 1} is {{o:{x}}}.', g(path(L, x, 1) + hop)), ('Circle', f'It is {{y:{x}}}.', g(choose(nums or [x - 1, x, x + 1], x, 58)))], 'Go only <b>1</b> more. Do not skip.', f'“{x - 1}, {x}. {x} comes after {x - 1}.”')
 def draw1(k, n, done=0):
     p = drawn(k, n, done)

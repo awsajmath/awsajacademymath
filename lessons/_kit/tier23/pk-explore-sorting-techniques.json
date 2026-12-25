@@ -20,6 +20,8 @@
   "f3090be58a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "6142706486": "Fewer: cover all but 3 buttons. Ask, is it red? Then show all.",
   "5bbb4d0685": "Prerequisite first: count holes on 1 button, 1, 2. Then find the others with 2.",
-  "b5bcf6e031": "Choice of 2: give a red and a blue crayon. Ask, which color goes in this hoop?"
+  "b5bcf6e031": "Choice of 2: give a red and a blue crayon. Ask, which color goes in this hoop?",
+  "61cdf54e03": "Choice of 2: red hoop or other hoop? Child says the color of the last button first.",
+  "5f9bbe7210": "Fewer: sort 1 big and 1 small button. Then sort all 6."
  }
 }

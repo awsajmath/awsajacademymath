@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "The 5 is in the hundred thousands, and 0 holds the ten thousands.",
-   "ask": "What is 506,101 in words, and what is missing?",
+   "say": "402 goes before the comma. Eighteen needs 3 digits: 018.",
+   "ask": "How do we write four hundred two thousand, eighteen?",
    "look_for": {
-    "right": "five hundred six thousand, one hundred one; 6,000",
-    "mistake": "Says fifty-six thousand: misses the 0."
+    "right": "402,018 (part 1: 8,000)",
+    "mistake": "Writes 402,18: leaves out the 0 in the hundreds."
    }
   },
   {
    "n": 10,
-   "say": "Read 352, say thousand, then read 619.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How do we write 352,619 in words?",
    "look_for": {
-    "right": "three hundred fifty-two thousand, six hundred nineteen",
-    "mistake": "Writes six hundred ninety: mixes up nineteen and ninety."
+    "right": "Fatima: three hundred fifty-two thousand, six hundred nineteen",
+    "mistake": "Rashid: mixes up nineteen and ninety."
    }
   },
   {

@@ -24,6 +24,7 @@
   "5f76f8dd20": "The ones *cross a ten* / when they make / 10 or more. | [5 + 7], [8 + 6] / and [4 + 9] cross. / I circle [a], [c] and [d].",
   "e3c1a4ee17": "845 needs 5 / to *make 850*. / The hundreds do not change. | 845 + 5 = [850]. / 850 + 4 = [854]. / 845 + 9 is not 954.",
   "ead9fc66e3": "I *check* each sum. / 254 needs 6 / to make [260]. | 367 + 5 = 372 is [true]. / 254 + 6 = [260], / so 250 is [false].",
-  "ceb8e14cfe": "The ones *make a new ten*, / so the tens change too. | 467 + 8 = [475]. / Noor is [not right]."
+  "ceb8e14cfe": "The ones *make a new ten*, / so the tens change too. | 467 + 8 = [475]. / Noor is [not right].",
+  "01be84ec52": "36 needs 4 / to *make 40*. / 8 is 4 and 4. | 36 + 4 = [40]. / 40 + 4 = [44]."
  }
 }

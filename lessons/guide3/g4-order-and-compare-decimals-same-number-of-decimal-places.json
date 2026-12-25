@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "The tenths and hundredths match, so look at the thousandths.",
-   "ask": "Which sign goes between 0.814 and 0.816?",
+   "say": "0.5 = 0.500. Now all 4 numbers have 3 decimal places.",
+   "ask": "What is the order from smallest?",
    "look_for": {
-    "right": "< (tenths and hundredths are the same; 4 thousandths are less than 6 thousandths)",
-    "mistake": "Writes >: thinks 4 is more than 6."
+    "right": "0.481, 0.5, 0.516, 0.518",
+    "mistake": "Puts 0.5 first: thinks fewer digits is less."
    }
   },
   {
    "n": 10,
-   "say": "The tenths match, so the hundredths decide.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which bag has a smaller mass?",
    "look_for": {
-    "right": "sugar (0 hundredths are less than 4 hundredths)",
-    "mistake": "Picks flour: looks at the thousandths."
+    "right": "Fatima: sugar (0 hundredths are less than 4 hundredths)",
+    "mistake": "Yousef: looks at the thousandths first."
    }
   },
   {

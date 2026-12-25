@@ -25,6 +25,7 @@
   "9d32d7f696": "Give the first step: 50 dh is circled. Student finds the coin that makes 60.",
   "a07c1cee33": "Fewer: check A only. Count the riyals, then the dirhams.",
   "7db8c63b8d": "Pair it: 1 coin of 1 dh and 1 coin of 25 dh. Ask, which is more money? Then the 6 and 3 coins.",
-  "7080e84708": "Prerequisite first: 25 + 25 = 50, 50 + 50 = 100. Then say 100 dirhams is 1 riyal."
+  "7080e84708": "Prerequisite first: 25 + 25 = 50, 50 + 50 = 100. Then say 100 dirhams is 1 riyal.",
+  "48e0091b9d": "Fewer: the 25s only first (50). Then add 10, 10, 5."
  }
 }

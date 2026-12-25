@@ -28,6 +28,7 @@
   "1bf7820acf": "Rounding to *100* / gives a [closer] estimate. | Dhiyab: [6,000]. / Wafa: [6,600]. / [Wafa] is closer to 6,684.",
   "14a18a49e6": "An *estimate* / catches a big mistake. | 31,000 + 7,000 = [38,000]. / 96,497 is far too big. / I circle [No].",
   "d2dd986f20": "About 30 could be / up to [34]. / About 40 could be up to [44]. | [34] + [44] = [78]. / [78] is [more] than 75. / I circle [No].",
-  "a5d39f92ba": "I *round* each number, / then add. / That is the estimate. | A: [16,000]. B: [18,000]. / C: [17,000]. / Shop [B] made the most."
+  "a5d39f92ba": "I *round* each number, / then add. / That is the estimate. | A: [16,000]. B: [18,000]. / C: [17,000]. / Shop [B] made the most.",
+  "b7f61bbdfa": "I *round* each number, / then add. / That is the estimate. | 3,000 + 2,000 = [5,000]. / 2,937 + 1,870 = [4,807]. / It is close: [reasonable]."
  }
 }

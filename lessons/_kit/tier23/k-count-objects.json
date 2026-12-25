@@ -26,6 +26,7 @@
   "78c808165d": "Prerequisite first: count the 8 spaces in the frame. Then count the cars and say true or false.",
   "6c7cb4b5e0": "Smaller: count the top row of 5 first. Then go on: 6 to 9.",
   "b129ccf19c": "Smaller: draw 3 counters first, then 6. Say each number as you draw.",
-  "94297917b1": "Choice of 2: is it 7 or 10? Count the cars together, then say true or false."
+  "94297917b1": "Choice of 2: is it 7 or 10? Count the cars together, then say true or false.",
+  "78a5ccb9c5": "Partly done: 1 to 7 are given. Student counts only the last cube: 8."
  }
 }

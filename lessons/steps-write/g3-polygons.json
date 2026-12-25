@@ -78,21 +78,21 @@
   }
  },
  "ido-1": {
-  "goal": "We decide: is this shape regular?",
+  "goal": "We find: the name of the shape and its perimeter.",
   "steps": [
-   "Regular needs 2 tests: equal sides and equal angles.",
-   "Test 1: are all the sides equal? Yes.",
-   "Test 2: are all the angles equal? No: 2 sharp, 2 wide.",
-   "So circle irregular."
+   "Count the sides: 6. A shape with 6 sides is a hexagon.",
+   "It is regular. All the sides are equal: 3 cm each.",
+   "The perimeter is all the way around. 6 sides of 3 cm: 6 × 3.",
+   "Count in 3s, 6 jumps: 3, 6, 9, 12, 15 and 1 more.",
+   "So it is a hexagon. The perimeter is 18 cm."
   ],
-  "why": "Its sides are equal but its angles are not, so it fails the angle test.",
+  "why": "All 6 sides are 3 cm. 6 sides of 3 is 6 × 3.",
   "say": [
-   "Regular needs 2 tests:",
-   "sides and angles.",
-   "Angles equal: no.",
-   "It is irregular."
+   "6 sides: a hexagon.",
+   "Regular: all sides are equal.",
+   "6 × 3 = 18 cm."
   ],
-  "answer": "The shape is irregular."
+  "answer": "It is a hexagon. 6 × 3 = 18 cm."
  },
  "pre-0": {
   "goal": "We find: how many sides a hexagon has.",

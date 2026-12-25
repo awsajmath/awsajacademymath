@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "10 spaces make 1 whole ten frame.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What fraction and decimal are shown?",
    "look_for": {
-    "right": "3/10. 0.3.",
-    "mistake": "Writes 3/5: counts only the top row."
+    "right": "Dana: 3/10. 0.3.",
+    "mistake": "Saad: counts only the top row."
    }
   },
   {

@@ -18,6 +18,7 @@
   "3a8351f5a9": "Give the first step: the next tile is green. Child colors the next 2.",
   "ddfa0fdb41": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "5df4b8855e": "Choice of 2: say blue, yellow, blue. Ask, next is yellow or blue?",
-  "ee73f0d4fa": "Smaller: do blue, yellow, blue, yellow first. Then blue, blue, yellow."
+  "ee73f0d4fa": "Smaller: do blue, yellow, blue, yellow first. Then blue, blue, yellow.",
+  "de222780cf": "Act it out: child steps blue, yellow, blue on real mats. Ask, what comes next?"
  }
 }

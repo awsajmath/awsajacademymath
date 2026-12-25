@@ -1,0 +1,94 @@
+{
+ "id": "G2_Divide_2digit_by_1digit_flexible_partitioning",
+ "module": "g2_divide_2digit_by_1digit_flexible_partitioning",
+ "gap": "In the Exit students choose the 2 multiples of 3 themselves. Every I Do gives both parts.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Find 84 ÷ 3. Break apart 84 into 2 multiples of 3.\", svg=pwd(84, [None, None], 3), a=\"60 and 24; 20 + 8 = 28\", notes=\"THINK ALOUD: 8 tens do not share into 3 groups. 6 tens do: 60. The rest is 84 − 60 = 24. 24 is a multiple of 3 too. 60 ÷ 3 = 20, 24 ÷ 3 = 8, 20 + 8 = 28.\")",
+   "g": {
+    "intro": "In this problem we choose the 2 parts, then divide.",
+    "teach": "Choose tens that share into 3 groups. 8 tens do not, but 6 tens do: 60. The rest is 24.",
+    "how": [
+     "Count tens in 3s: 3 tens, 6 tens. Choose 60.",
+     "84 − 60 = 24. 24 is a multiple of 3.",
+     "60 ÷ 3 = 20 and 24 ÷ 3 = 8.",
+     "20 + 8 = 28."
+    ],
+    "say": "Both parts must be / *multiples of 3*. | 84 is [60] and [24]. / [20] + [8] = [28]. / 84 ÷ 3 = [28].",
+    "tier": "Give the first part: 60 is written. Student finds the other part, 24.",
+    "watch": "Using 80 and 4. Response: “Can 8 tens share into 3 equal groups?”",
+    "concrete": [
+     "Show 84: 8 ten rods and 4 cubes.",
+     "Share the rods into 3 groups: 2 in each, 2 rods left.",
+     "Exchange the 2 rods for 20 cubes. Share 24 cubes: 8 in each group.",
+     "Count 1 group: 28."
+    ],
+    "visual": [
+     "Point to the 2 empty circles.",
+     "Write 60, then 24.",
+     "Divide each part by 3. Add the 2 answers."
+    ],
+    "words": "I choose a part I can share: 6 tens. What is left?",
+    "best": [
+     {
+      "k": "partwhole",
+      "whole": 84,
+      "parts": [
+       60,
+       24
+      ]
+     },
+     {
+      "k": "areamodel",
+      "mode": "divide",
+      "area": 84,
+      "b": 3,
+      "a": "?",
+      "answer": 28
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 84,
+      "groups": 3,
+      "each": "?",
+      "answer": 28
+     }
+    ]
+   },
+   "g3": {
+    "say": "8 tens do not share into 3 groups, but 6 tens do. I choose 60.",
+    "ask": "Which 2 multiples of 3 make 84?",
+    "right": "60 and 24; 20 + 8 = 28",
+    "mistake": "Uses 80 and 4: splits into tens and ones."
+   },
+   "steps": {
+    "goal": "We find: 84 ÷ 3 = ?",
+    "steps": [
+     "84 has 8 tens. Count in 3s up to 8: 3, 6. One part is 60.",
+     "The other part is 84 − 60 = 24.",
+     "60 is 6 tens. Count in 3s to 6: 3, 6.",
+     "24 ÷ 3: count in 3s to 24: 3, 6, 9, 12, 15, 18, 21, 24.",
+     "So 60 ÷ 3 = 20 and 24 ÷ 3 = 8. 84 ÷ 3 = 20 + 8 = 28."
+    ],
+    "why": "60 and 24 are both multiples of 3, so each part shares with none left.",
+    "say": [
+     "Choose 2 multiples of 3.",
+     "Divide each part by 3.",
+     "84 ÷ 3 = 28."
+    ],
+    "answer": "84 ÷ 3 = 28."
+   },
+   "materials": "Base 10: 8 ten rods and 24 ones cubes",
+   "show": [
+    "60",
+    "24",
+    "20",
+    "8",
+    "20",
+    "8",
+    "28"
+   ]
+  }
+ }
+}

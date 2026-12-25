@@ -491,6 +491,26 @@ def choose(uid, tr, ls, g):
     return [(l, 1) for l in pick], [l for l in ls if l not in pick]
 
 
+BORROWED_MAX = 6          # Tim, 25 Dec: "up to 6 more questions" on a Grade 3, 4 or 5 unit test
+
+
+def choose_borrowed(uid, bor, chosen, g):
+    """the borrowed lessons that get a question (one each, at most BORROWED_MAX): first the ones whose standard the unit's own
+    questions miss, then the others spread over the unit."""
+    usable = [l for l in bor if lesson_candidates(l, uid) and any(on_grade(c, g) for c in item_codes(l, g, uid))]
+    codes = lambda l: {RT.base_code(c) for c in top_codes(l, g, uid) if on_grade(c, g)}
+    have = {c for l, _k in chosen for c in codes(l)}
+    pick = []
+    while len(pick) < min(BORROWED_MAX, len(usable)):
+        best = max((l for l in usable if l not in pick), key=lambda l: len(codes(l) - have))
+        if not codes(best) - have: break
+        pick.append(best); have |= codes(best)
+    rest = [l for l in usable if l not in pick]
+    slots = min(BORROWED_MAX - len(pick), len(rest))
+    pick += [rest[int((i + .5) * len(rest) / slots)] for i in range(slots)]
+    return sorted(pick, key=bor.index)
+
+
 def _ans_sig(d):
     """an item's answer, plain and lower case ('' when it has none)."""
     return re.sub(r'\s+', ' ', plain(str(d.get('a') or ''))).strip().lower()
@@ -512,12 +532,17 @@ def p2_off_grade(d, g):
     return False
 
 
-def build_items(uid, tr, by, tw):
-    """({'pre': [...], 'post': [...]}, untested lessons) for one version."""
+def build_items(uid, tr, by, tw, bor=()):
+    """({'pre': [...], 'post': [...]}, untested lessons) for one version. bor: the lessons borrowed from another grade that this
+    pacing taught in the unit; their questions come after the unit's own."""
     from render_domain_exam import fix_words          # "groups of" never "lots of", "jump" never "hop"
     u = unit_info(uid); g = u['grade']
     ls = by[tr]
     chosen, untested = with_added(uid, tr, ls, g, choose)
+    if bor:
+        more = choose_borrowed(uid, bor, chosen, g)
+        untested = list(untested) + [l for l in bor if l not in more]
+        chosen = list(chosen) + [(l, 1) for l in more]        # last: the unit's own questions keep their numbers (test_swaps.json)
     forms = {'pre': [], 'post': []}
     for l, k in chosen:
         cands = lesson_candidates(l, uid)
@@ -822,7 +847,7 @@ BANNED = re.compile(r'\b(pigs?|piglets?|hogs?|hams?|pork|lard|sows?|bacon)\b', r
 NOT_FOR_TEXT = re.compile(r'\b(intervention|reteach)\b', re.I)
 
 
-def gate(uid, tr, forms, by, tw, untested):
+def gate(uid, tr, forms, by, tw, untested, borrowed=()):
     from tests import lesson_items as LI
     F = []
     def add(level, where, rule, msg): F.append(dict(level=level, where=where, rule=rule, msg=msg))
@@ -830,6 +855,7 @@ def gate(uid, tr, forms, by, tw, untested):
     name = f'{uid} {VSHORT[tr]}'
     std = RT.school_standards()
     taught = {l.L['id']: l for l in by[tr]}
+    lent = {l.L['id'] for l in borrowed}
     for form in ('pre', 'post'):
         its = forms[form]
         if not its: add('FAIL', f'{name} {form}', 'items', 'no item'); continue
@@ -838,11 +864,12 @@ def gate(uid, tr, forms, by, tw, untested):
             l = taught.get(it['lesson'])
             if not l: add('FAIL', w, 'alignment', f'{it["lesson"]} is not a lesson {VSHORT[tr]} pacing taught in {uid} by W{tw[tr]:02d}'); continue
             L = l.L
-            if L.get('enrichment'): add('FAIL', w, 'alignment', f'{L["id"]} is an enrichment lesson: never tested')
+            loan = L['id'] in lent             # borrowed from another grade: "enrichment" there, on level here
+            if L.get('enrichment') and not loan: add('FAIL', w, 'alignment', f'{L["id"]} is an enrichment lesson: never tested')
             if not l.published: add('FAIL', w, 'alignment', f'{L["id"]} is not published')
             if l.week > tw[tr]: add('FAIL', w, 'alignment', f'{L["id"]} is taught in W{l.week:02d}, after the assessment week W{tw[tr]:02d}')
             lg = {'PK4': 'PK', 'Kindergarten': 'K'}.get(L['grade'], L['grade'].replace('Grade ', 'G'))
-            if lg != g: add('FAIL', w, 'alignment', f'{L["id"]} is a {lg} lesson, not {g}')
+            if lg != g and not loan: add('FAIL', w, 'alignment', f'{L["id"]} is a {lg} lesson, not {g}')
             if not it['ccss']: add('FAIL', w, 'ccss', 'no CCSS code')
             for c in it['ccss']:
                 if not CODE_RE.match(c): add('FAIL', w, 'ccss', f'{c} is not a CCSS code')
@@ -1188,6 +1215,14 @@ def p1_item(uid, s, h, used, doms=None):
     return (l, (num or cands)[0], puid), None
 
 
+# Part 1 kept as it was when a reordered calendar or a newer map would pick weaker questions (25 Dec): key lesson -> its
+# lesson at each earlier grade, in the order of the skills. A grade left out has no question for that skill.
+P1_PIN = {'G4.G.1': {'g4-points-lines-line-segments-and-rays': {'G1': 'g1-draw-2d-shapes', 'G2': 'g2-recognise-and-describe-2d-shapes', 'G3': 'g3-quadrilaterals'},
+                     'g4-regular-and-irregular-polygons': {'G1': 'g1-count-sides-on-2d-shapes', 'G2': 'g2-draw-polygons', 'G3': 'g3-polygons'},
+                     'g4-understand-and-use-degrees': {'G1': 'g1-measure-in-centimetres'},
+                     'g4-measure-angles-up-to-180': {'G1': 'g1-count-vertices-on-2d-shapes'}}}
+
+
 def p1_plan(uid, by):
     """Part 1 of a unit (shared by its 3 versions): dict(grades, skills, items, notes) or None when there is no grade
     below the unit's grade (PK)."""
@@ -1244,6 +1279,9 @@ def p1_plan(uid, by):
         if len(pick) >= want: break
         add(k)
     pick.sort(key=lambda k: order[k['lesson'].L['id']])
+    pin = P1_PIN.get(uid)
+    if pin and all(any(k['slug'] == s for k in keys) for s in pin): pick = [next(k for k in keys if k['slug'] == s) for s in pin]
+    else: pin = None
     # the items: per grade, per skill; a lower-grade lesson is used once on Part 1 (the next rung candidate otherwise)
     used = {h: set() for h in hs}
     items, skills = [], []
@@ -1252,7 +1290,7 @@ def p1_plan(uid, by):
                   map_skills=(maps().get(k['slug']) or {}).get('skills') or [], rungs={}, skipped={})
         for h in hs:
             got = None
-            for c in rung_candidates(k['slug'], h):
+            for c in ([x for x in [pin[k['slug']].get(h)] if x] if pin else rung_candidates(k['slug'], h)):
                 r, why = p1_item(uid, c, h, used[h], k['doms'])
                 if r: got = (c, r); break
             if not got:
@@ -1975,6 +2013,7 @@ def build_test(uid, tr, form, its, by, tw, untested, fc, report, part1=None, _re
     sh = build_html(uid, tr, form, its, part1=part1); kh = build_html(uid, tr, form, its, key=True, part1=part1)
     pdf = os.path.join(d, f'{f}.pdf'); kpdf = os.path.join(d, f'{f}-key-answers.pdf')
     extra = math.ceil(len(p1) * DESIGN_PAGES[g] / CAP[g]) + 1 if p1 else 0     # Part 1's pages on top of the unit's
+    extra += math.ceil(max(0, len(its) - CAP[g]) / 3)      # the borrowed lessons' questions (up to 6)
     cap, design = PAGE_CAP[g] + extra, DESIGN_PAGES[g] + extra
     rep, krep, doc, kdoc = RT.print_pair(sh, kh, cap, pdf, kpdf, fc, design)
     npdf = os.path.join(d, f'{f}-key-notes.pdf')
@@ -2154,12 +2193,14 @@ def plan_unit(uid):
     um = T.unit_map()
     if uid not in um: return None, 'no lessons of its own on the calendar (its weeks review other units, or its lessons are enrichment)'
     by, tw, _sk = T.lessons_by_track(uid)
+    bor = T.borrowed_by_track(uid)
     plans = {}
     for tr in VERSIONS:
         if not by[tr]: continue
-        forms, untested = build_items(uid, tr, by, tw)
+        forms, untested = build_items(uid, tr, by, tw, bor.get(tr) or ())
         if not forms['pre']: continue
-        plans[tr] = dict(by=by, tw=tw[tr], twall=tw, lessons=by[tr], forms=forms, untested=untested)
+        taught = sorted(by[tr] + bor[tr], key=lambda l: l.week)
+        plans[tr] = dict(by=by, tw=tw[tr], twall=tw, lessons=taught, forms=forms, untested=untested, borrowed=bor[tr])
     if not plans: return None, 'no lesson of the unit on any pacing by its assessment week'
     return plans, None
 
@@ -2189,7 +2230,8 @@ def run_unit(uid, check_only, fc, report):
             print(f'SKIP  {uid} {VSHORT[tr]:<9} no lesson of the unit on this pacing by W{tw[tr]:02d}: no version', flush=True)
             continue
         P = plans[tr]
-        F = gate(uid, tr, P['forms'], by, tw, P['untested'])
+        byt = dict(by, **{tr: P['lessons']})              # with the lessons borrowed from other grades
+        F = gate(uid, tr, P['forms'], byt, tw, P['untested'], P['borrowed'])
         nf = sum(f['level'] == 'FAIL' for f in F)
         nfail += nf
         P['gate'] = dict(fail=nf, warn=len(F) - nf, findings=F)
@@ -2201,7 +2243,7 @@ def run_unit(uid, check_only, fc, report):
         if not check_only and not nf:
             P['pages'] = {}
             for form, _n, _x in FORMS:
-                P['pages'][form] = build_test(uid, tr, form, P['forms'][form], by, tw, P['untested'], fc, report,
+                P['pages'][form] = build_test(uid, tr, form, P['forms'][form], byt, tw, P['untested'], fc, report,
                                               part1=P1 if form == 'pre' and not n1 else None)
     if not check_only:
         nimg = add_images(uid, {tr: P for tr, P in plans.items() if not (P.get('gate') or {}).get('fail')}, fc,

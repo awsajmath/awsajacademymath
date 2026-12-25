@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Each row up is 10 times the size.",
-   "ask": "What is 1 row up and 3 rows up from 6?",
+   "say": "1 row down is one-tenth the size. Move each part 1 row down.",
+   "ask": "What is one-tenth the size of 3,600?",
    "look_for": {
-    "right": "60; 6,000",
-    "mistake": "Writes 7: moves across the row, not up."
+    "right": "360. There are 360 tens in 3,600.",
+    "mistake": "Writes 36,000: goes up, not down."
    }
   },
   {
    "n": 10,
-   "say": "× 100 moves every digit 2 places left.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 100 times the size of 361?",
    "look_for": {
-    "right": "36,100",
-    "mistake": "Writes 3,610: moves only 1 place."
+    "right": "Noor: 36,100",
+    "mistake": "Omar: moves the digits only 1 place."
    }
   },
   {

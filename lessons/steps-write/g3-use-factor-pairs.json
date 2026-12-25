@@ -47,39 +47,20 @@
   "answer": "7 × 3 = 21 and 21 × 2 = 42, so 7 × 6 = 42."
  },
  "ido-1": {
-  "goal": "We find: 16 × 3, using a factor pair of 16.",
+  "goal": "We find: the missing numbers in 3 × ☐ = 18 and ☐ ÷ 9 = 5.",
   "steps": [
-   "Pick a factor pair of 16: 8 × 2 = 16.",
-   "Write 8 × 2 for 16. Now it is 8 × 2 × 3.",
-   "Multiply the small numbers first: 2 × 3 = 6.",
-   "So 8 × 6 = 48. 16 × 3 = 48."
+   "3 × ☐ = 18: count in 3s to 18.",
+   "3, 6, 9, 12, 15, 18. That is 6 jumps.",
+   "☐ ÷ 9 = 5: divide undoes multiply. Think 5 × 9.",
+   "So 3 × 6 = 18 and 45 ÷ 9 = 5."
   ],
-  "why": "16 is 8 × 2. We can multiply 3 numbers in any order, so we start with the easy part.",
+  "why": "6 jumps of 3 land on 18. 5 groups of 9 is 45.",
   "say": [
-   "16 is 8 times 2.",
-   "2 times 3 is 6.",
-   "8 times 6 is 48."
+   "Divide undoes multiply.",
+   "3 × 6 = 18.",
+   "45 ÷ 9 = 5."
   ],
-  "answer": "16 × 3 = 8 × 2 × 3 = 8 × 6 = 48.",
-  "note": "Other factor pairs work too: 4 × 4 × 3 = 4 × 12 = 48.",
-  "pic": {
-   "fp": "retsdi",
-   "make": [
-    ["Make 2 rows of 8 cubes. This is 8 × 2 = 16.", {"k": "arr", "r": 2, "c": 8, "as": "cube", "side": "2 rows", "top": "8"}],
-    ["Make 3 of these groups. This is 16 × 3.", {"k": "arr", "r": 6, "c": 8, "as": "cube", "rcuts": [2, 4], "top": "8"}],
-    ["Push the groups together. How many rows of 8? 2 × 3 = ?", {"k": "arr", "r": 6, "c": 8, "as": "cube", "side": "? rows", "top": "8"}],
-    ["2 × 3 = 6. There are 6 rows of 8. Now find all the cubes.", {"k": "arr", "r": 6, "c": 8, "as": "cube", "side": "6 rows", "top": "8"}]
-   ],
-   "see": [
-    ["Look at the factor rainbow for 16. The numbers on 1 curve multiply to 16.", {"k": "own", "crop": [-4, -4, 336, 164]}],
-    ["Pick 8 and 2. 8 × 2 = 16, so 16 × 3 is 8 × 2 × 3.", [{"k": "own", "marks": [["ring", 82, 110, 36, 42], ["ring", 210, 110, 36, 42]], "crop": [-4, -4, 336, 164], "h": 170}, {"k": "eq", "rows": ["16 × 3 = 8 × 2 × 3"]}]],
-    ["Draw 3 groups. Each group has 2 rows of 8 dots.", [{"k": "own", "marks": [["ring", 82, 110, 36, 42], ["ring", 210, 110, 36, 42]], "crop": [-4, -4, 336, 164], "h": 140}, {"k": "arr", "r": 6, "c": 8, "as": "dot", "rcuts": [2, 4], "top": "8"}]],
-    ["First multiply 2 × 3. How many rows of 8 are there? 2 × 3 = ?", [{"k": "arr", "r": 6, "c": 8, "as": "dot", "rcuts": [2, 4], "top": "8", "side": "? rows"}, {"k": "eq", "rows": ["8 × [2 × 3] = 8 × ?"]}]],
-    ["2 × 3 = 6. There are 6 rows of 8.", [{"k": "arr", "r": 6, "c": 8, "as": "dot", "rcuts": [2, 4], "top": "8", "side": "6 rows"}, {"k": "eq", "rows": ["8 × [2 × 3] = 8 × 6"]}]],
-    ["So multiply 8 × 6. Write the answer to 16 × 3.", [{"k": "arr", "r": 6, "c": 8, "as": "dot", "rcuts": [2, 4], "top": "8", "side": "6 rows"}, {"k": "eq", "rows": ["16 × 3 = 8 × 6 = ?"]}]]
-   ]
-  },
-  "fill": ["48"]
+  "answer": "The missing numbers are 6 and 45."
  },
  "ido-2": {
   "goal": "We find: 14 × 6. We split 14 and change the order.",
@@ -274,20 +255,25 @@
   "answer": "6 × 7 = 42 and 2 × 42 = 84, so 12 × 7 = 84."
  },
  "youdo-2": {
-  "goal": "We find: the missing numbers in 3 × ☐ = 18 and ☐ ÷ 9 = 5.",
+  "goal": "We find: 16 × 3, using a factor pair of 16.",
   "steps": [
-   "3 × ☐ = 18: count in 3s to 18.",
-   "3, 6, 9, 12, 15, 18. That is 6 jumps.",
-   "☐ ÷ 9 = 5: divide undoes multiply. Think 5 × 9.",
-   "So 3 × 6 = 18 and 45 ÷ 9 = 5."
+   "Pick a factor pair of 16: 8 × 2 = 16.",
+   "Write 8 × 2 for 16. Now it is 8 × 2 × 3.",
+   "Multiply the small numbers first: 2 × 3 = 6.",
+   "So 8 × 6 = 48. 16 × 3 = 48."
   ],
-  "why": "6 jumps of 3 land on 18. 5 groups of 9 is 45.",
+  "why": "16 is 8 × 2. We can multiply 3 numbers in any order, so we start with the easy part.",
   "say": [
-   "Divide undoes multiply.",
-   "3 × 6 = 18.",
-   "45 ÷ 9 = 5."
+   "16 is 8 times 2.",
+   "2 times 3 is 6.",
+   "8 times 6 is 48."
   ],
-  "answer": "The missing numbers are 6 and 45."
+  "answer": "16 × 3 = 8 × 2 × 3 = 8 × 6 = 48.",
+  "note": "Other factor pairs work too: 4 × 4 × 3 = 4 × 12 = 48.",
+  "pic": {"fp": "retsdi", "make": [["Make 2 rows of 8 cubes. This is 8 × 2 = 16.", {"k": "arr", "r": 2, "c": 8, "as": "cube", "side": "2 rows", "top": "8"}], ["Make 3 of these groups. This is 16 × 3.", {"k": "arr", "r": 6, "c": 8, "as": "cube", "rcuts": [2, 4], "top": "8"}], ["Push the groups together. How many rows of 8? 2 × 3 = ?", {"k": "arr", "r": 6, "c": 8, "as": "cube", "side": "? rows", "top": "8"}], ["2 × 3 = 6. There are 6 rows of 8. Now find all the cubes.", {"k": "arr", "r": 6, "c": 8, "as": "cube", "side": "6 rows", "top": "8"}]], "see": [["Look at the factor rainbow for 16. The numbers on 1 curve multiply to 16.", {"k": "own", "crop": [-4, -4, 336, 164]}], ["Pick 8 and 2. 8 × 2 = 16, so 16 × 3 is 8 × 2 × 3.", [{"k": "own", "marks": [["ring", 82, 110, 36, 42], ["ring", 210, 110, 36, 42]], "crop": [-4, -4, 336, 164], "h": 170}, {"k": "eq", "rows": ["16 × 3 = 8 × 2 × 3"]}]], ["Draw 3 groups. Each group has 2 rows of 8 dots.", [{"k": "own", "marks": [["ring", 82, 110, 36, 42], ["ring", 210, 110, 36, 42]], "crop": [-4, -4, 336, 164], "h": 140}, {"k": "arr", "r": 6, "c": 8, "as": "dot", "rcuts": [2, 4], "top": "8"}]], ["First multiply 2 × 3. How many rows of 8 are there? 2 × 3 = ?", [{"k": "arr", "r": 6, "c": 8, "as": "dot", "rcuts": [2, 4], "top": "8", "side": "? rows"}, {"k": "eq", "rows": ["8 × [2 × 3] = 8 × ?"]}]], ["2 × 3 = 6. There are 6 rows of 8.", [{"k": "arr", "r": 6, "c": 8, "as": "dot", "rcuts": [2, 4], "top": "8", "side": "6 rows"}, {"k": "eq", "rows": ["8 × [2 × 3] = 8 × 6"]}]], ["So multiply 8 × 6. Write the answer to 16 × 3.", [{"k": "arr", "r": 6, "c": 8, "as": "dot", "rcuts": [2, 4], "top": "8", "side": "6 rows"}, {"k": "eq", "rows": ["16 × 3 = 8 × 6 = ?"]}]]]},
+  "fill": [
+   "48"
+  ]
  },
  "youdo-4": {
   "goal": "We find: the missing numbers in ☐ ÷ 7 = 10 and 4 × ☐ = 32.",

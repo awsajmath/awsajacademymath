@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Sort each number into the Venn.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which numbers are multiples of 4 and 7?",
    "look_for": {
-    "right": "4 only: 12, 20. Both: 28, 56. 7 only: 35, 70.",
-    "mistake": "Puts 70 in the middle: 70 is in the 7s but not in the 4s."
+    "right": "Hessa: 4 only: 12, 20. Both: 28, 56. 7 only: 35, 70.",
+    "mistake": "Ali: puts 70 in the middle."
    }
   },
   {

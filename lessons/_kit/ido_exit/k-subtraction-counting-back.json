@@ -1,0 +1,11 @@
+{
+ "id": "K_Subtraction_counting_back",
+ "module": "k_subtraction_counting_back",
+ "gap": "The Exit also asks for the number of jumps: 8 − □ = 4. Every I Do gives the jumps and asks where you land.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-6"
+  ]
+ ]
+}

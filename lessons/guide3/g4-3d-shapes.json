@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "A triangular prism has 2 triangle faces and 3 rectangle faces.",
-   "ask": "How many faces, edges and vertices does the triangular prism have?",
+   "say": "Look at the sphere and look for flat faces and corners.",
+   "ask": "How many edges and vertices does a sphere have?",
    "look_for": {
-    "right": "5, 9, 6",
-    "mistake": "Says 6 edges: forgets the 3 long edges."
+    "right": "0, 0",
+    "mistake": "Says 1 edge: thinks the curved surface is an edge."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Start with the square base, then count the triangle faces.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many faces, edges and vertices does the square-based pyramid have?",
    "look_for": {
-    "right": "5, 8, 5",
-    "mistake": "Says 4 vertices: forgets the vertex on top."
+    "right": "Jassim: 5, 8, 5",
+    "mistake": "Aisha: forgets the vertex on top."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Look at the sphere and look for flat faces and corners.",
-   "ask": "How many edges and vertices does a sphere have?",
+   "say": "A triangular prism has 2 triangle faces and 3 rectangle faces.",
+   "ask": "How many faces, edges and vertices does the triangular prism have?",
    "look_for": {
-    "right": "0, 0",
-    "mistake": "Says 1 edge: thinks the curved surface is an edge."
+    "right": "5, 9, 6",
+    "mistake": "Says 6 edges: forgets the 3 long edges."
    }
   },
   {

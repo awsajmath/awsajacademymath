@@ -9,7 +9,7 @@
   {"n": 7, "say": "Count in 5s, and the right side is past.", "ask": "If the minute hand is on 2, how many minutes past?", "look_for": {"right": "10 minutes past.", "mistake": "Says 2 minutes past."}},
   {"n": 8, "say": "The minute hand points to 2, so count in 5s.", "ask": "How many minutes past is the 2?", "look_for": {"right": "10 minutes past 2", "mistake": "Says 2 minutes past 2."}},
   {"n": 9, "say": "The minute hand is on the left, so it is to.", "ask": "How many minutes from 8 to 12?", "look_for": {"right": "20 minutes to 4", "mistake": "Says 20 minutes to 3: names the hour the short hand has passed."}},
-  {"n": 10, "say": "Count in 5s to the minute hand.", "ask": "How many minutes past is the 5?", "look_for": {"right": "25 minutes past 9", "mistake": "Says 5 minutes past 9."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many minutes past is the 5?", "look_for": {"right": "Fatima: 25 minutes past 9", "mistake": "Omar: reads the 5 as 5 minutes."}},
   {"n": 11, "say": "The left side is to.", "ask": "How many minutes from 11 to 12?", "look_for": {"right": "5 minutes to 7", "mistake": "Says 5 minutes to 6: names the hour the short hand has passed."}},
   {"n": 12, "say": "Count in 5s to find where the long hand goes.", "ask": "Where does the long hand go?", "look_for": {"right": "Long hand on 4. Short hand just after 3.", "mistake": "Puts the long hand on 3 and the short hand on 4: swaps the hands."}},
   {"n": 13, "say": "Each number is 5 minutes.", "ask": "How many minutes past is the 2?", "look_for": {"right": "False. It is 10 minutes past 6.", "mistake": "Agrees with Laith that it is 2 minutes past."}},

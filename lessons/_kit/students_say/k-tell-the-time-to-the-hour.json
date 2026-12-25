@@ -26,6 +26,7 @@
   "fb8010b56b": "[6] comes *before* 8. / [6] o’clock is earlier. | [Khawla] goes to bed first.",
   "d748907344": "We eat lunch / in the *middle of the day*. | Clock B is [12 o’clock]. / I circle [B].",
   "39c3c81adc": "The *short hand* / tells the hour. / It points to 7. | It is [7] o’clock. / I circle [False].",
-  "fa9b437864": "The *short hand* / tells the hour. | It is [7] o’clock."
+  "fa9b437864": "The *short hand* / tells the hour. | It is [7] o’clock.",
+  "a9d239b8cb": "The *short hand* / tells the hour. | I circle [B]."
  }
 }

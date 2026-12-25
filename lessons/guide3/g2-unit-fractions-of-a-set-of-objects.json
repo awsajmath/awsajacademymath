@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "1 fifth means 5 equal groups.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 1 fifth of 15?",
    "look_for": {
-    "right": "3",
-    "mistake": "Writes 5: gives the number of groups."
+    "right": "Rashid: 3",
+    "mistake": "Mariam: gives the number of groups."
    }
   },
   {

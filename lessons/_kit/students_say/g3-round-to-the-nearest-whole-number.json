@@ -26,6 +26,7 @@
   "db042de4fc": "0.9 is *closer* to [1]. / 99.8 is closer to [100]. | 0.9 rounds to [1]. / 99.8 rounds to [100].",
   "efdb74f68f": "QR 3.60 is between / QR 3 and QR 4. / 6 tenths [rounds up]. | QR 3.60 rounds to QR [4].",
   "4ef0884507": "3.5 is *halfway*. / Halfway rounds up. | 3.5 rounds to [4]. / It is [false].",
-  "3a123ed188": "34.7 is between / 34 and 35. / It is *after halfway*. | 34.7 rounds to [35]. / I circle [c]."
+  "3a123ed188": "34.7 is between / 34 and 35. / It is *after halfway*. | 34.7 rounds to [35]. / I circle [c].",
+  "874c7af7b2": "4.3 is between / 4 and 5. / It is *closer* to 4. | 4.3 rounds to [4]."
  }
 }

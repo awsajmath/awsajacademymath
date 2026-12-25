@@ -153,21 +153,21 @@
   "answer": "8 ÷ 2 = 4. There are 4 bags."
  },
  "ido-1": {
-  "goal": "We find: how many in each team?",
+  "goal": "We find: 18 ÷ 2 = ?",
   "steps": [
-   "We know: 6 children. 2 equal teams.",
-   "We share into 2 teams.",
-   "Deal 1 to each team, around and around.",
-   "Stop at 6. Count 1 team: 3.",
-   "So there are 3 in each team. 6 ÷ 2 = 3."
+   "Start at 0.",
+   "Draw jumps of 2: 2, 4, 6, 8, 10.",
+   "Keep jumping: 12, 14, 16, 18.",
+   "Count the jumps: 9.",
+   "So there are 9 jumps. 18 ÷ 2 = 9."
   ],
-  "why": "3 × 2 = 6, so 6 shared into 2 is 3.",
+  "why": "9 jumps of 2 land on 18. 9 × 2 = 18.",
   "say": [
-   "Divide is sharing equally.",
-   "6 shared by 2 is 3 each.",
-   "6 ÷ 2 = 3."
+   "Each jump is 1 group of 2.",
+   "9 jumps of 2 make 18.",
+   "18 ÷ 2 = 9."
   ],
-  "answer": "There are 3 in each team. 6 ÷ 2 = 3."
+  "answer": "There are 9 jumps. 18 ÷ 2 = 9."
  },
  "wedo-0": {
   "goal": "We find: how many jumps of 2 to 12?",
@@ -289,21 +289,21 @@
   "answer": "8 × 2 = 16 and 16 ÷ 2 = 8."
  },
  "youdo-4": {
-  "goal": "We find: 18 ÷ 2 = ?",
+  "goal": "We find: how many in each team?",
   "steps": [
-   "Start at 0.",
-   "Draw jumps of 2: 2, 4, 6, 8, 10.",
-   "Keep jumping: 12, 14, 16, 18.",
-   "Count the jumps: 9.",
-   "So there are 9 jumps. 18 ÷ 2 = 9."
+   "We know: 6 children. 2 equal teams.",
+   "We share into 2 teams.",
+   "Deal 1 to each team, around and around.",
+   "Stop at 6. Count 1 team: 3.",
+   "So there are 3 in each team. 6 ÷ 2 = 3."
   ],
-  "why": "9 jumps of 2 land on 18. 9 × 2 = 18.",
+  "why": "3 × 2 = 6, so 6 shared into 2 is 3.",
   "say": [
-   "Each jump is 1 group of 2.",
-   "9 jumps of 2 make 18.",
-   "18 ÷ 2 = 9."
+   "Divide is sharing equally.",
+   "6 shared by 2 is 3 each.",
+   "6 ÷ 2 = 3."
   ],
-  "answer": "There are 9 jumps. 18 ÷ 2 = 9."
+  "answer": "There are 3 in each team. 6 ÷ 2 = 3."
  },
  "youdo-5": {
   "goal": "We decide: true or false, for each one.",

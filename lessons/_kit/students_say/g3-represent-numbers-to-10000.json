@@ -28,6 +28,8 @@
   "12919eec9e": "*0 cannot go first* / in a 4-digit number. | For example, / [2,053] and [5,320].",
   "c41d04b136": "I *count on*: / [25] dh to 100, / then QR [1] to 200. | The change is QR [1] / and [25] dh.",
   "461bf52703": "The hundreds place is empty. / *0 is a place holder*. | [5] thousands, 0 hundreds, / [1] ten, [6] ones. / The number is [5,016].",
-  "3e6d590d73": "The *place* gives the value. / The 7 is in the [tens]. | 7 [tens] = [70]. / The 7 is worth [70]."
+  "3e6d590d73": "The *place* gives the value. / The 7 is in the [tens]. | 7 [tens] = [70]. / The 7 is worth [70].",
+  "a73eb68fc1": "1,025 has 0 hundreds. / I *leave it empty*. | I draw [1] thousand, / [0] hundreds, [2] tens / and [5] ones.",
+  "58ecdaa85d": "The hundreds place is empty. / I write *0*. / The number is [4,083]. | The 8 is in the *tens* place. / 8 tens is [80]."
  }
 }

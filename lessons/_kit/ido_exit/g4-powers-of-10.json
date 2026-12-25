@@ -1,0 +1,84 @@
+{
+ "id": "G4_Powers_of_10",
+ "module": "g4_powers_of_10",
+ "gap": "The Exit asks how many tens are in a number, and for one-tenth the size. The I Do problems only make numbers bigger.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"How many tens are in 3,600? What is one-tenth the size of 3,600?\", svg=gat((10, 100, 1000), hl=[(1000, 3), (100, 6)], ds=range(2, 8), fs=30), work=AN(frs(\"{B} tens\", \"one-tenth of 3,600 = {B}\"), \"360\", \"360\"), a=\"360 tens; 360\", notes=\"1 row down is one-tenth the size: 3,000 to 300, 600 to 60. 300 + 60 = 360. 3,600 is 360 tens, and one-tenth of 3,600 is 360.\")",
+   "g": {
+    "intro": "In this problem we find how many tens are in 3,600. We also find one-tenth of it.",
+    "teach": "1 row down is one-tenth the size: 3,000 to 300 and 600 to 60. 3,600 is 360 tens.",
+    "how": [
+     "3,000 is 300 tens. 600 is 60 tens.",
+     "300 + 60 = 360 tens.",
+     "One-tenth: go 1 row down. 3,000 to 300. 600 to 60.",
+     "300 + 60 = 360."
+    ],
+    "say": "*One-tenth* the size / is 1 row down. | 3,600 is [360] tens. / One-tenth of 3,600 / is [360].",
+    "tier": "Smaller: how many tens in 600 first (60). Then 3,600.",
+    "watch": "Writing 36. Response: “That is how many hundreds. How many tens are in 1 hundred?”",
+    "concrete": [
+     "Put a counter on 3,000 and a counter on 600.",
+     "Move each counter down 1 row: 300 and 60.",
+     "Add: 360."
+    ],
+    "visual": [
+     "Write 3,600 on a place value chart.",
+     "Move each digit 1 place to the right: 360."
+    ],
+    "words": "Which way do we move for one-tenth: up or down?",
+    "best": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": 3600
+     },
+     {
+      "k": "arrowcards",
+      "n": 3600,
+      "split": true
+     },
+     {
+      "k": "numberline",
+      "from": 3000,
+      "to": 4000,
+      "step": 100,
+      "labels": "ends",
+      "marks": [
+       3600
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "1 row down is one-tenth the size. Move each part 1 row down.",
+    "ask": "What is one-tenth the size of 3,600?",
+    "right": "360. There are 360 tens in 3,600.",
+    "mistake": "Writes 36,000: goes up, not down."
+   },
+   "steps": {
+    "goal": "We find: how many tens are in 3,600, and one-tenth of 3,600.",
+    "steps": [
+     "Break apart 3,600: 3,000 and 600.",
+     "1 hundred is 10 tens, so 600 is 60 tens.",
+     "1 thousand is 100 tens, so 3,000 is 300 tens.",
+     "One-tenth is ÷ 10: every digit moves 1 place to the right.",
+     "So there are 360 tens, and one-tenth of 3,600 is 360."
+    ],
+    "why": "360 tens is 360 × 10 = 3,600, so one-tenth of 3,600 is 360.",
+    "say": [
+     "1 row down: one-tenth the size.",
+     "3,000 to 300. 600 to 60.",
+     "360."
+    ],
+    "answer": "3,600 has 360 tens. One-tenth of 3,600 is 360."
+   },
+   "materials": "1 Gattegno chart, 2 counters"
+  }
+ }
+}

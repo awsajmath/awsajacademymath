@@ -10,7 +10,7 @@
   {"n": 8, "say": "I count the gaps from 0 to 1: there are 4.", "ask": "What is each interval?", "look_for": {"right": "1/4 (4 equal parts)", "mistake": "Says 1/5: counts the 5 marks, not the 4 gaps."}},
   {"n": 9, "say": "I count 5 equal gaps from 0 to 1.", "ask": "What is each interval?", "look_for": {"right": "1/5 (5 equal parts)", "mistake": "Writing 1 sixth: counting the marks."}},
   {"n": 10, "say": "Let's count the parts we need, then the lines between them.", "ask": "How many lines go inside?", "look_for": {"right": "3 lines", "mistake": "Circles 4 lines: thinks 4 parts need 4 lines."}},
-  {"n": 11, "say": "Count the equal parts, then name each one.", "ask": "What fraction goes over each interval?", "look_for": {"right": "1/3 over each interval", "mistake": "Counting up: 1 third, 2 thirds, 3 thirds."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What fraction goes over each interval?", "look_for": {"right": "Sara: 1/3 over each interval", "mistake": "Majid: counts up, but each part is 1 third."}},
   {"n": 12, "say": "Count the gaps from 0 to 1.", "ask": "What is each interval?", "look_for": {"right": "1/8 (8 equal parts)", "mistake": "Writing 1 ninth: counting the marks."}},
   {"n": 13, "say": "Count the sixths from 0, one jump at a time.", "ask": "Which letter shows 1 sixth?", "look_for": {"right": "A", "mistake": "Circles C: thinks 1/6 is near 1 because 6 is a big number."}},
   {"n": 14, "say": "The parts must be equal.", "ask": "Is each interval 1 fourth?", "look_for": {"right": "No. The parts are not equal.", "mistake": "Circling Yes because there are 4 gaps."}},

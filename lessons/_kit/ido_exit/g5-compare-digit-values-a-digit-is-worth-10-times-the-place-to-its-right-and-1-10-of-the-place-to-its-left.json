@@ -1,0 +1,11 @@
+{
+ "id": "G5_Compare_digit_values",
+ "module": "g5_compare_digit_values",
+ "gap": "The Exit asks which number has a digit worth 1/10 of the same digit in another number. The I Dos only compare 2 digits inside 1 number.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-7"
+  ]
+ ]
+}

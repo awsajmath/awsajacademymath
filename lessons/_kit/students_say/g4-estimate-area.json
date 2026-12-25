@@ -24,6 +24,7 @@
   "fe69d4e64b": "I estimate *both* islands, / then compare. | A is about [12] cm². / B is about [20] cm². / [B] has the greater area.",
   "0a85d83da0": "I put *part squares* / together. / An estimate is close. | Sentence 1 is [true]. / Sentence 2 is [false]. / Sentence 3 is [true].",
   "4ea3996f41": "1 square is *100 m²*. / I multiply the squares / by 100. | 14 × 100 = [1,400]. / The park is about [1,400] m².",
-  "716eb53466": "1 square is *100 m²*. / I multiply the squares / by 100. | About [23] squares. / The lake is about [2,300] m²."
+  "716eb53466": "1 square is *100 m²*. / I multiply the squares / by 100. | About [23] squares. / The lake is about [2,300] m².",
+  "2e9eda63ac": "Whole squares first. / Then I *put parts together*. / I say about. | The area is about [20] cm²."
  }
 }

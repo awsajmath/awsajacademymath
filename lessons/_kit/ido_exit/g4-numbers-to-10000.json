@@ -1,0 +1,320 @@
+{
+ "id": "G4_Numbers_to_10000",
+ "module": "g4_numbers_to_10000",
+ "gap": "The Exit asks for the value of a digit. The I Do problems only read a number and add 100 or take away 10.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Find the value of the 6. Then add 100 and take away 10.\", svg=pvc(3682, C4, mode=\"digits\", ring=1, cw=54, fs=28), work=AN((frs(\"The 6 is worth {B}\", \"3,682 + 100 = {B}\", \"3,682 − 10 = {B}\")).replace(\"<p class=\\\"frame\\\"\", \"<p class=\\\"frame\\\" style=\\\"line-height:11mm;font-size:12pt\\\"\"), \"600\", \"3,782\", \"3,672\"), a=\"600; 3,782; 3,672\", notes=\"The 6 is in the hundreds place: 6 hundreds = 600. + 100: 6 hundreds become 7. − 10: 8 tens become 7.\")",
+   "g": {
+    "intro": "In this problem we find the value of a digit. Then we change one place.",
+    "teach": "The 6 is in the hundreds place, so it is worth 600. + 100 changes the hundreds. − 10 changes the tens.",
+    "how": [
+     "The 6 is in the H column: 6 hundreds = 600.",
+     "+ 100: 6 hundreds become 7. 3,782.",
+     "− 10: 8 tens become 7. 3,672."
+    ],
+    "say": "The digit's *place* / gives its value. | The 6 is in the [hundreds]. / It is worth [600].",
+    "tier": "Fewer: find the value of the 6 only. Then ask: what is the value of the 8?",
+    "watch": "Writing 6. Response: “6 what? Read the column name.”",
+    "concrete": [
+     "Build 3,682 with counters.",
+     "Point to the 6 counters in the hundreds. Count: 100, 200 ... 600.",
+     "Add 1 hundred counter. Read 3,782. Take it back.",
+     "Take 1 ten counter away. Read 3,672."
+    ],
+    "visual": [
+     "Draw the chart. Write 600 under the 6.",
+     "Write the new number under 3,682. Ring the digit that changes."
+    ],
+    "words": "6 hundreds are worth 600. Add 100 is 1 more hundred.",
+    "best": [
+     {
+      "k": "pvchart",
+      "digits": 3682,
+      "show": "hidden",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "arrowcards",
+      "n": 3682,
+      "split": true
+     },
+     {
+      "k": "numberline",
+      "from": 3000,
+      "to": 4000,
+      "step": 100,
+      "labels": "ends",
+      "marks": [
+       3682
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "The 6 is in the hundreds place, so it is 6 hundreds.",
+    "ask": "What is the value of the 6?",
+    "right": "600; then 3,782 and 3,672",
+    "mistake": "Writes 6: gives the digit, not its value."
+   },
+   "steps": {
+    "goal": "We find: the value of the 6, then 3,682 + 100 and 3,682 − 10.",
+    "steps": [
+     "Find the 6. It is in the hundreds column.",
+     "6 hundreds is 600. The 6 is worth 600.",
+     "+ 100: 6 hundreds and 1 more is 7 hundreds. 3,782.",
+     "− 10: 8 tens take away 1 ten is 7 tens. 3,672.",
+     "So the answers are 600, 3,782 and 3,672."
+    ],
+    "why": "The column of a digit gives its value. + 100 changes only the hundreds here. − 10 changes only the tens.",
+    "say": [
+     "The 6 is 6 hundreds.",
+     "6 hundreds is 600.",
+     "Change only one place."
+    ],
+    "answer": "The 6 is worth 600. 3,682 + 100 = 3,782 and 3,682 − 10 = 3,672.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Make 3,682 with counters. Count the hundreds.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 3,
+          "H": 6,
+          "T": 8,
+          "O": 2
+         }
+        ],
+        "hl": [
+         "H"
+        ]
+       }
+      ],
+      [
+       "There are 6 hundreds. Count them: 100, 200, 300 ...",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "H": 6
+         }
+        ],
+        "hl": [
+         "H"
+        ]
+       }
+      ],
+      [
+       "Now add 1 more hundred. How many hundreds?",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 3,
+          "H": 7,
+          "T": 8,
+          "O": 2
+         }
+        ],
+        "add": {
+         "H": 1
+        }
+       }
+      ],
+      [
+       "Make 3,682 again. Take 1 ten away. How many tens?",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 3,
+          "H": 6,
+          "T": 8,
+          "O": 2
+         }
+        ],
+        "gone": {
+         "T": 1
+        }
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the chart. Which column is the 6 in?",
+       {
+        "k": "pv",
+        "rows": [
+         "3,682"
+        ],
+        "cols": "Th H T O",
+        "ring": [
+         [
+          0,
+          "H"
+         ]
+        ]
+       }
+      ],
+      [
+       "The 6 is in the hundreds. 6 hundreds = ?",
+       [
+        {
+         "k": "pv",
+         "rows": [
+          "3,682"
+         ],
+         "cols": "Th H T O",
+         "ring": [
+          [
+           0,
+           "H"
+          ]
+         ],
+         "hl": [
+          "H"
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "6 hundreds = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "Add 100: the hundreds change. 6 + 1 = ?",
+       {
+        "k": "pv",
+        "rows": [
+         "3,682",
+         "3,?82"
+        ],
+        "cols": "Th H T O",
+        "hl": [
+         "H"
+        ]
+       }
+      ],
+      [
+       "Take away 10: the tens change. 8 − 1 = ?",
+       {
+        "k": "pv",
+        "rows": [
+         "3,682",
+         "3,6?2"
+        ],
+        "cols": "Th H T O",
+        "hl": [
+         "T"
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "pv",
+       "rows": [
+        "3,682"
+       ],
+       "cols": "Th H T O",
+       "ring": [
+        [
+         0,
+         "H"
+        ]
+       ],
+       "hl": [
+        "H"
+       ]
+      },
+      [
+       {
+        "k": "pv",
+        "rows": [
+         "3,682"
+        ],
+        "cols": "Th H T O",
+        "ring": [
+         [
+          0,
+          "H"
+         ]
+        ],
+        "hl": [
+         "H"
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "6 hundreds = 600"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "pv",
+        "rows": [
+         "3,682",
+         "3,782"
+        ],
+        "cols": "Th H T O",
+        "hl": [
+         "H"
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "+ 100"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "pv",
+        "rows": [
+         "3,682",
+         "3,672"
+        ],
+        "cols": "Th H T O",
+        "hl": [
+         "T"
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "− 10"
+        ]
+       }
+      ],
+      {
+       "k": "eq",
+       "rows": [
+        "The 6 is worth 600",
+        "3,682 + 100 = 3,782",
+        "3,682 − 10 = 3,672"
+       ]
+      }
+     ]
+    }
+   },
+   "materials": "1 place value chart, place value counters (1,000, 100, 10, 1)"
+  }
+ }
+}

@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "The two machines have the same steps in a different order.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Are the outputs the same?",
    "look_for": {
-    "right": "Top: 2, then 3. Bottom: 2, then 4. No, the order changes the output.",
-    "mistake": "Thinking the order does not matter."
+    "right": "Mariam: Top: 2, then 3. Bottom: 2, then 4. No, the order changes the output.",
+    "mistake": "Ali: thinks the order does not matter."
    }
   },
   {

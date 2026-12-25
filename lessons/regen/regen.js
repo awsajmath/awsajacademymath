@@ -358,6 +358,14 @@
     return svgWrap(W, y + 100, body, 'rounding number line');
   }
   // Place value chart with hops (variant 1b): the leading digit hops p places.
+  // the arrowhead of a jump drawn M x1 y1 Q cx cy x2 y2, sw wide: its tip `over` past the end of the curve, pointing the way the
+  // curve comes in (the same head as lessons/_kit/jump_heads.py)
+  function jumpHead(x1, y1, cx, cy, x2, y2, sw, over) {
+    var L = Math.min(Math.max(Math.min(4.2 * sw, 9 + 2.2 * sw), 9), Math.max(Math.abs(x2 - x1) * .45, 5)), t = 1, dx = 0, dy = 0, d = 0;
+    while (t > .02 && d < L) { t -= .02; var u = 1 - t; dx = x2 - (u * u * x1 + 2 * t * u * cx + t * t * x2); dy = y2 - (u * u * y1 + 2 * t * u * cy + t * t * y2); d = Math.sqrt(dx * dx + dy * dy); }
+    dx /= d || 1; dy /= d || 1; var x = x2 + dx * over, y = y2 + dy * over, p = function (k) { return (x - dx * L + dy * L * k).toFixed(1) + ',' + (y - dy * L - dx * L * k).toFixed(1); };
+    return x.toFixed(1) + ',' + y.toFixed(1) + ' ' + p(.5) + ' ' + p(-.5);
+  }
   function hopsChart(numStr, p, dir, cols) {
     // cols: array of place indexes, high to low; place -1 = tenths, -2 = hundredths, -3 = thousandths
     // place 7 (ten millions, TM) is only in this chart: G5 reaches 10,000,000 here (10,000 × 1,000)
@@ -380,7 +388,7 @@
       var mx = (x1 + x2) / 2, yb = top - 4;
       body += '<path d="M' + x1 + ' ' + yb + ' Q' + mx + ' ' + (yb - 46) + ' ' + x2 + ' ' + (yb - 4) + '" fill="none" stroke="#C45500" stroke-width="2.6"/>';
       // head: its base sits on the arc end; the tip points down toward the column, short of the next arc
-      body += '<polygon points="' + (x2 + sgn * 6) + ',' + (yb - 9) + ' ' + (x2 - sgn * 6) + ',' + (yb - 3) + ' ' + (x2 + sgn * 9) + ',' + (yb + 4) + '" fill="#C45500"/>';
+      body += '<polygon points="' + jumpHead(x1, yb, mx, yb - 46, x2, yb - 4, 2.6, 8) + '" fill="#C45500"/>';
       body += '<text x="' + mx + '" y="' + (yb - 30) + '" text-anchor="middle" font-size="14" font-weight="700" fill="#C45500">' + (dir === 'left' ? '×10' : '÷10') + '</text>';
     }
     return svgWrap(W + 2, top + 80, '<g transform="translate(1,0)">' + body + '</g>', 'place value chart with hops');

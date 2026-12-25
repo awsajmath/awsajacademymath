@@ -121,19 +121,20 @@
   "keep": [{"k": "gk", "p": [["nl", 0, 70, 10, {"j": [[0, 10, ""], [10, 20, ""], [20, 30, ""], [30, 40, ""], [40, 50, ""], [50, 60, ""], [60, 70, ""]], "m": {}, "l": [0, 10, 20, 30, 40, 50, 60, 70]}]]}, {"k": "gk", "p": [["nl", 0, 70, 10, {"j": [[0, 10, ""], [10, 20, ""], [20, 30, ""], [30, 40, ""], [40, 50, ""], [50, 60, ""], [60, 70, ""]], "m": {"30": "b"}, "l": [0, 10, 20, 40, 50, 60, 70]}], ["eq", "30: yes", 30]]}, {"k": "gk", "p": [["nl", 30, 60, 10, {"j": [[30, 40, ""], [40, 50, ""], [50, 60, ""]], "m": {"45": "r"}, "l": 10}], ["eq", "45: no", 30]]}, {"k": "gk", "p": [["nl", 0, 70, 10, {"j": [[0, 10, ""], [10, 20, ""], [20, 30, ""], [30, 40, ""], [40, 50, ""], [50, 60, ""], [60, 70, ""]], "m": {"70": "b"}, "l": [0, 10, 20, 30, 40, 50, 60]}], ["eq", "70: yes", 30]]}, {"k": "gk", "p": [["nl", 0, 70, 10, {"j": [[0, 10, ""], [10, 20, ""], [20, 30, ""], [30, 40, ""], [40, 50, ""], [50, 60, ""], [60, 70, ""]], "m": {"30": "b", "45": "r", "70": "b"}, "l": [0, 10, 20, 40, 50, 60]}], ["opt", [["30", "now"], "45", ["70", "now"]], {}]]}]
  },
  "ido-1": {
-  "goal": "We find: how many groups of 2 in 16 counters.",
+  "goal": "We find: the multiples of 2 next to 298.",
   "steps": [
-   "Make groups of 2: 2, 4, 6, 8, 10, 12, 14, 16.",
-   "Count the groups: 8. None are left over.",
-   "8 × 2 = 16.",
-   "So there are 8 groups of 2. 16 is a multiple of 2."
+   "298 ends in 8. It is a multiple of 2.",
+   "The next one is 2 more. The one before is 2 less.",
+   "Next: 8 ones and 2 ones make a new ten.",
+   "So 298 + 2 = 300 and 298 − 2 = 296."
   ],
-  "why": "16 makes groups of 2 with none left over.",
+  "why": "When we count in 2s, each number is 2 more than the one before.",
   "say": [
-   "8 × 2 = 16.",
-   "16 is a multiple of 2."
+   "2 more than 298 is 300.",
+   "2 less than 298 is 296."
   ],
-  "answer": "8 groups of 2. 8 × 2 = 16. 16 is a multiple of 2."
+  "answer": "Next: 300. Before: 296.",
+  "pic": {"fp": "9rnjeu", "make": [["Build 298: 2 flats, 9 rods and 8 cubes.", {"k": "gk", "p": [["b10", 2, 9, 8, {"lab": "298"}]]}], ["Add 2 cubes to find the next multiple. 8 ones + 2 ones = ? ones", {"k": "gk", "p": [["row", ["b10", 2, 9, 8, {"lab": "298"}], ["b10", 0, 0, 2, {"lab": "+2"}]]]}], ["10 ones. Exchange them for 1 rod. Now there are 10 rods. What is the number?", {"k": "gk", "p": [["b10", 2, 9, 0, {"a": [0, 1, 0], "lab": "?"}]]}], ["Start again with 298. Take 2 cubes away to find the one before. How many are left?", {"k": "gk", "p": [["b10", 2, 9, 8, {"x": [0, 0, 2], "lab": "298 − 2 = ?"}]]}]], "see": [["Read the number: 298. It ends in 8. It is a multiple of 2.", {"k": "own", "marks": [["ring", 116, 12, 46, 62]]}], ["Find 298 on the number line. Multiples of 2 are 2 apart.", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]]}]], ["Next: jump 2 on. 298 + 2 = ?", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"]], "ask": [300]}]], ["Before: jump 2 back. 298 − 2 = ?", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 296, "−2"]], "ask": [296]}]], ["So write the next multiple of 2 and the one before.", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"], [298, 296, "−2"]], "ask": [296, 300]}]]], "write": [{"k": "own", "marks": [["ring", 116, 12, 46, 62]]}, [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"], [298, 296, "−2"]], "ask": [296, 300]}], [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"]], "ask": [300]}], [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 296, 298, 300, 302, 304], "pts": [[298, "298", "n"], [296, "", "b"], [300, "", "b"]], "jumps": [[298, 300, "+2"], [298, 296, "−2"]], "ring": [296, 300]}, {"k": "gk", "p": [["row", ["eq", "298 + 2 = {b:300}", 30], ["eq", "298 − 2 = {b:296}", 30], {"gap": 50}]]}]]}
  },
  "youdo-5": {
   "goal": "We find: 2 × 6 and 2 × 15 from facts we know.",
@@ -542,20 +543,19 @@
   "keep": [{"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": [30], "pts": [[30, "start", "r"]]}, {"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": [30], "ask": [32], "jumps": [[30, 32, "+2"]], "pts": [[30, "start", "r"]]}, {"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": [30, 32], "ask": [28], "jumps": [[30, 32, "+2"], [30, 28, "−2"]], "pts": [[30, "start", "r"]]}, [{"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": 2, "jumps": [[30, 32, "+2"], [30, 28, "−2"]], "ring": [28, 32]}, {"k": "gk", "p": [["eq", "Next: {b:32}   Before: {b:28}", 34]]}]]
  },
  "youdo-8": {
-  "goal": "We find: the multiples of 2 next to 298.",
+  "goal": "We find: how many groups of 2 in 16 counters.",
   "steps": [
-   "298 ends in 8. It is a multiple of 2.",
-   "The next one is 2 more. The one before is 2 less.",
-   "Next: 8 ones and 2 ones make a new ten.",
-   "So 298 + 2 = 300 and 298 − 2 = 296."
+   "Make groups of 2: 2, 4, 6, 8, 10, 12, 14, 16.",
+   "Count the groups: 8. None are left over.",
+   "8 × 2 = 16.",
+   "So there are 8 groups of 2. 16 is a multiple of 2."
   ],
-  "why": "When we count in 2s, each number is 2 more than the one before.",
+  "why": "16 makes groups of 2 with none left over.",
   "say": [
-   "2 more than 298 is 300.",
-   "2 less than 298 is 296."
+   "8 × 2 = 16.",
+   "16 is a multiple of 2."
   ],
-  "answer": "Next: 300. Before: 296.",
-  "pic": {"fp": "9rnjeu", "make": [["Build 298: 2 flats, 9 rods and 8 cubes.", {"k": "gk", "p": [["b10", 2, 9, 8, {"lab": "298"}]]}], ["Add 2 cubes to find the next multiple. 8 ones + 2 ones = ? ones", {"k": "gk", "p": [["row", ["b10", 2, 9, 8, {"lab": "298"}], ["b10", 0, 0, 2, {"lab": "+2"}]]]}], ["10 ones. Exchange them for 1 rod. Now there are 10 rods. What is the number?", {"k": "gk", "p": [["b10", 2, 9, 0, {"a": [0, 1, 0], "lab": "?"}]]}], ["Start again with 298. Take 2 cubes away to find the one before. How many are left?", {"k": "gk", "p": [["b10", 2, 9, 8, {"x": [0, 0, 2], "lab": "298 − 2 = ?"}]]}]], "see": [["Read the number: 298. It ends in 8. It is a multiple of 2.", {"k": "own", "marks": [["ring", 116, 12, 46, 62]]}], ["Find 298 on the number line. Multiples of 2 are 2 apart.", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]]}]], ["Next: jump 2 on. 298 + 2 = ?", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"]], "ask": [300]}]], ["Before: jump 2 back. 298 − 2 = ?", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 296, "−2"]], "ask": [296]}]], ["So write the next multiple of 2 and the one before.", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"], [298, 296, "−2"]], "ask": [296, 300]}]]], "write": [{"k": "own", "marks": [["ring", 116, 12, 46, 62]]}, [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"], [298, 296, "−2"]], "ask": [296, 300]}], [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"]], "ask": [300]}], [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 296, 298, 300, 302, 304], "pts": [[298, "298", "n"], [296, "", "b"], [300, "", "b"]], "jumps": [[298, 300, "+2"], [298, 296, "−2"]], "ring": [296, 300]}, {"k": "gk", "p": [["row", ["eq", "298 + 2 = {b:300}", 30], ["eq", "298 − 2 = {b:296}", 30], {"gap": 50}]]}]]}
+  "answer": "8 groups of 2. 8 × 2 = 16. 16 is a multiple of 2."
  },
  "youdo-9": {
   "goal": "We decide: which numbers are even and which are odd?",

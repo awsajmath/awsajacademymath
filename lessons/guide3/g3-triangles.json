@@ -10,7 +10,7 @@
   {"n": 8, "say": "A triangle has 3 straight sides and 3 vertices.", "ask": "Which shape is closed with 3 straight sides?", "look_for": {"right": "D", "mistake": "Circles A or B: misses the curved side or the gap."}},
   {"n": 9, "say": "I look at the marks on the sides.", "ask": "How many sides are equal?", "look_for": {"right": "isosceles", "mistake": "Says equilateral: does not check all 3 sides."}},
   {"n": 10, "say": "The sides are 7 cm, 5 cm and 4 cm.", "ask": "Are any sides equal?", "look_for": {"right": "scalene", "mistake": "Says isosceles: does not compare the lengths."}},
-  {"n": 11, "say": "Rashid says this is not a triangle because it is upside down.", "ask": "Is Rashid right?", "look_for": {"right": "No; it is an equilateral triangle.", "mistake": "Agrees with Rashid: thinks the way it points matters."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Is Rashid right?", "look_for": {"right": "Khalid: No; it is an equilateral triangle.", "mistake": "Sara: thinks the way it points matters."}},
   {"n": 12, "say": "Let's check the angles and the sides.", "ask": "Does it have a right angle?", "look_for": {"right": "Right and isosceles", "mistake": "Names only one: right or isosceles."}},
   {"n": 13, "say": "Let's sort by the number of equal sides.", "ask": "Which triangles have no equal sides?", "look_for": {"right": "equilateral: B; isosceles: C; scalene: A, D", "mistake": "Puts B with isosceles: sees 2 marks and misses the third."}},
   {"n": 14, "say": "Let's draw a triangle with one square corner.", "ask": "Where is the right angle?", "look_for": {"right": "A triangle with one square corner on the grid.", "mistake": "Draws a triangle with no square corner."}},

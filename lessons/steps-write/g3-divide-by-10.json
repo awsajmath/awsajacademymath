@@ -46,20 +46,22 @@
   "answer": "220 ÷ 10 = 22."
  },
  "ido-1": {
-  "goal": "We find: 350 ÷ 10.",
+  "goal": "We find: the 2 missing numbers.",
   "steps": [
-   "Write 350 in a place value chart: 3 hundreds and 5 tens.",
-   "÷ 10: every digit moves 1 place to the right.",
-   "3 hundreds become 3 tens. 5 tens become 5 ones.",
-   "So 350 ÷ 10 = 35."
+   "350 ÷ 10: write 350 in the chart.",
+   "÷ 10: every digit moves 1 place right.",
+   "? ÷ 10 = 24. Go back: 24 × 10.",
+   "× 10: every digit moves 1 place left. Write 0 in the ones.",
+   "So 350 ÷ 10 = 35 and 240 ÷ 10 = 24."
   ],
-  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 35 × 10 = 350.",
+  "why": "× 10 undoes ÷ 10. Check: 240 ÷ 10 = 24.",
   "say": [
    "÷ 10: 1 place right.",
-   "The digits move.",
-   "350 ÷ 10 = 35."
+   "Go back: 1 place left.",
+   "240 ÷ 10 = 24."
   ],
-  "answer": "350 ÷ 10 = 35."
+  "answer": "350 ÷ 10 = 35 and 240 ÷ 10 = 24.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["start", "350"], ["÷ 10", ""]], "same": true}, [{"k": "pv", "cols": "H T O", "rows": [["start", "350"], ["÷ 10", "35"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "350 ÷ 10 = [?]", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "24"], ["× 10", ""]], "same": true}, {"k": "gk", "p": [["eq", "[?] ÷ 10 = 24", 36], ["eq", "24 × 10 = [?]", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "24"], ["× 10", "240"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "24 × 10 = [?]", 36]]}], {"k": "gk", "p": [["eq", "350 ÷ 10 = {b:35}", 48], ["eq", "{b:240} ÷ 10 = 24", 48]]}]
  },
  "wedo-0": {
   "goal": "We find: 70 ÷ 10.",

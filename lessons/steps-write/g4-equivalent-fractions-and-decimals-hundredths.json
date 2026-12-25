@@ -46,21 +46,21 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "ido-1": {
-  "goal": "We find: the shaded fraction and decimal.",
+  "goal": "We find: 0.08 as a fraction and 58/100 as a decimal.",
   "steps": [
-   "Count the full columns in 10s: 10, 20, 30, 40.",
-   "Count on the small squares in 1s.",
-   "Columns are tenths. Squares are hundredths.",
-   "So 41/100 = 0.41."
+   "Read 0.08 in a chart: 0 tenths and 8 hundredths.",
+   "8 hundredths: 8 small squares of 100. Write 8 over 100.",
+   "58/100 is 58 hundredths: 5 tenths and 8 hundredths.",
+   "So 0.08 = 8/100 and 58/100 = 0.58."
   ],
-  "why": "4 columns are 4 tenths and 1 more square is 1 hundredth.",
+  "why": "1 whole has 100 small squares. Each one is 1 hundredth: 1/100 or 0.01.",
   "say": [
-   "Columns in 10s.",
-   "Squares in 1s.",
-   "41/100 is 0.41."
+   "0.08 is 8 hundredths.",
+   "8 hundredths is 8/100.",
+   "58/100 is 0.58."
   ],
-  "answer": "41/100 = 0.41 (4 tenths and 1 hundredth).",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "answer": "0.08 = 8/100 and 58/100 = 0.58.",
+  "pic": {"first": 1, "make": [["Take a hundred square. Shade 8 small squares. This is 0.08.", {"k": "sq100", "n": 8, "names": ["0.08"]}], ["Take another one. Shade 58 squares. How many full columns?", {"k": "sq100", "n": 58, "names": ["58 hundredths"]}], ["5 full columns are 5 tenths. 8 more squares are 8 hundredths.", [{"k": "sq100", "n": 58, "names": ["58 hundredths"]}, {"k": "pv", "cols": "O . t h", "cnt": [{"t": 5, "h": 8}]}]]], "see": [["Look at the square. 8 of the 100 small squares are shaded.", {"k": "sq100", "n": 8, "names": ["0.08"]}], ["Each small square is 1 hundredth. 0.08 = ? hundredths", [{"k": "sq100", "n": 8, "names": ["0.08"]}, {"k": "eq", "rows": ["0.08 = ? hundredths"]}]], ["Now draw 58/100. Which digits go in the chart?", [{"k": "sq100", "n": 58, "names": ["58/100"]}, {"k": "pv", "rows": ["0.??"], "cols": "O . t h"}]]], "write": [{"k": "pv", "rows": ["0.08"], "cols": "O . t h", "hl": ["h"]}, [{"k": "sq100", "n": 8, "names": ["0.08"]}, {"k": "eq", "rows": ["0.08 = 8/100"]}], {"k": "pv", "rows": [["58/100", "0.58"]], "cols": "O . t h"}, [{"k": "pv", "rows": ["0.08", "0.58"], "cols": "O . t h"}, {"k": "eq", "rows": ["0.08 = 8/100", "58/100 = 0.58"]}]]}
  },
  "ido-2": {
   "goal": "We find: 1 51/100 as a decimal.",

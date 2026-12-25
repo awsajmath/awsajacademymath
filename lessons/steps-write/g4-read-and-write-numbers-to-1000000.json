@@ -96,21 +96,21 @@
   "answer": "four hundred eighty-one thousand, three hundred eighty-four"
  },
  "ido-1": {
-  "goal": "We find: 506,101 in words and the missing part of 506,101 = 500,000 + ? + 100 + 1.",
+  "goal": "We find: the missing part, then the number from words.",
   "steps": [
-   "Split 506,101 at the comma: 506 and 101.",
-   "506 is five hundred six: say thousand.",
-   "101 is one hundred one.",
-   "The missing part is the 6. It is in the thousands place.",
-   "So 506,101 is five hundred six thousand, one hundred one. The missing part is 6,000."
+   "508,061: the 8 is in the thousands. The missing part is 8,000.",
+   "Four hundred two thousand: write 402 before the comma.",
+   "Eighteen is 1 ten and 8 ones. What goes in the hundreds?",
+   "So write 0 in the hundreds. The number is 402,018."
   ],
-  "why": "Read each group of 3, then say its name.",
+  "why": "After the comma there are always 3 digits. A 0 holds each empty place.",
   "say": [
-   "Split at the comma.",
-   "Read each group.",
-   "Say thousand."
+   "The 8 is worth 8,000.",
+   "402 before the comma.",
+   "018 after it."
   ],
-  "answer": "five hundred six thousand, one hundred one; 6,000"
+  "answer": "508,061 = 500,000 + 8,000 + 60 + 1. The number is 402,018.",
+  "pic": {"first": 1, "make": [["Put 4 counters in HTh and 2 in Th: four hundred two thousand.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "Th": 2}]}], ["Put 1 in the tens and 8 in the ones: eighteen.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "Th": 2, "T": 1, "O": 8}]}], ["Which 2 places are empty? Write 0 there.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "Th": 2, "T": 1, "O": 8}], "hl": ["TTh", "H"]}]], "see": [["Part 1: write 508,061 in a chart. What is the 8 worth?", {"k": "pv", "rows": ["508,061"], "cols": "HTh TTh Th H T O", "ring": [[0, "Th"]]}], ["Part 2: read the words. “Thousand” is where the comma goes.", {"k": "tab", "head": ["before the comma", "after the comma"], "rows": [["four hundred two thousand", "eighteen"]]}], ["Write 402 before the comma. We need 3 digits after it.", {"k": "pv", "rows": ["402,???"], "cols": "HTh TTh Th H T O"}]], "write": [[{"k": "pv", "rows": ["508,061"], "cols": "HTh TTh Th H T O", "hl": ["Th"], "ring": [[0, "Th"]]}, {"k": "eq", "rows": ["500,000 + 8,000 + 60 + 1"], "size": 30}], {"k": "pv", "rows": ["402,???"], "cols": "HTh TTh Th H T O", "hl": ["HTh", "TTh", "Th"]}, {"k": "pv", "rows": ["402,?18"], "cols": "HTh TTh Th H T O", "hl": ["H", "T", "O"]}, [{"k": "pv", "rows": ["402,018"], "cols": "HTh TTh Th H T O"}, {"k": "tab", "head": ["four hundred two thousand", "eighteen"], "rows": [["402", "018"]]}]]}
  },
  "wedo-0": {
   "goal": "We find: 352,619 in words.",

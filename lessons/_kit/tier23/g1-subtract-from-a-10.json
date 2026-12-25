@@ -20,6 +20,7 @@
   "0cb9a4c4aa": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "a6a81195bc": "Fewer: do only step 1, count the boxes in tens. Then give 10 − 6 = 4.",
   "00750fff34": "Choice of 2: is 30 − 9 more or less than 30? Then 10 − 9 = 1.",
-  "8ec954fbdc": "Fewer: do only step 1, 2 + 6 = 8. Then give 10 − 8 = 2 for step 2."
+  "8ec954fbdc": "Fewer: do only step 1, 2 + 6 = 8. Then give 10 − 8 = 2 for step 2.",
+  "3711a911a1": "Smaller: 20 − 4 first. Then 80 − 4. Ask, what is the same?"
  }
 }

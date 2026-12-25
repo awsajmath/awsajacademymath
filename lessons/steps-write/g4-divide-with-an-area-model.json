@@ -16,20 +16,20 @@
   "answer": "96 ÷ 4 = 24."
  },
  "ido-1": {
-  "goal": "We find: 75 ÷ 5 = ?",
+  "goal": "We find: 135 ÷ 3 = ?",
   "steps": [
-   "Write 5 on the side and 75 inside.",
-   "Tens of 5: count in 50s: 50. Take 50 away. 25 is left.",
-   "Count in 5s to 25: 5, 10, 15, 20, 25. Nothing is left.",
-   "So 10 + 5 = 15. 75 ÷ 5 = 15."
+   "Write 3 on the side and 135 inside.",
+   "Tens of 3: count in 30s: 30, 60, 90, 120. Take 120 away. 15 is left.",
+   "Count in 3s to 15: 3, 6, 9, 12, 15. Nothing is left.",
+   "So 40 + 5 = 45. 135 ÷ 3 = 45."
   ],
-  "why": "We take away the biggest groups of 5 first. The parts on top add to the answer.",
+  "why": "We take away the biggest groups of 3 first. The parts on top add to the answer.",
   "say": [
-   "Take away big groups of 5.",
+   "Take away big groups of 3.",
    "Add the parts on top.",
-   "75 ÷ 5 = 15."
+   "135 ÷ 3 = 45."
   ],
-  "answer": "75 ÷ 5 = 15."
+  "answer": "135 ÷ 3 = 45."
  },
  "ido-2": {
   "goal": "We find: 248 ÷ 2 = ?",
@@ -199,20 +199,20 @@
   "answer": "65 ÷ 5 = 13."
  },
  "youdo-4": {
-  "goal": "We find: 135 ÷ 3 = ?",
+  "goal": "We find: 75 ÷ 5 = ?",
   "steps": [
-   "Write 3 on the side and 135 inside.",
-   "Tens of 3: count in 30s: 30, 60, 90, 120. Take 120 away. 15 is left.",
-   "Count in 3s to 15: 3, 6, 9, 12, 15. Nothing is left.",
-   "So 40 + 5 = 45. 135 ÷ 3 = 45."
+   "Write 5 on the side and 75 inside.",
+   "Tens of 5: count in 50s: 50. Take 50 away. 25 is left.",
+   "Count in 5s to 25: 5, 10, 15, 20, 25. Nothing is left.",
+   "So 10 + 5 = 15. 75 ÷ 5 = 15."
   ],
-  "why": "We take away the biggest groups of 3 first. The parts on top add to the answer.",
+  "why": "We take away the biggest groups of 5 first. The parts on top add to the answer.",
   "say": [
-   "Take away big groups of 3.",
+   "Take away big groups of 5.",
    "Add the parts on top.",
-   "135 ÷ 3 = 45."
+   "75 ÷ 5 = 15."
   ],
-  "answer": "135 ÷ 3 = 45."
+  "answer": "75 ÷ 5 = 15."
  },
  "youdo-5": {
   "goal": "We find: 738 ÷ 6 = ?",

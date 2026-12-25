@@ -27,6 +27,7 @@
   "539700e4be": "10 tenths make *1 whole*. / Does the sum / reach 1? | 0.6 + 0.5 = [1.1]. / 0.75 + 0.3 = [1.05]. / I circle these [2].",
   "f5c3f584e5": "0.8 = 0.80 > 0.78. / So it is [less than 1]. | 1.78 − 0.8 = [0.98]. / Khadija is [not right].",
   "1faaf3c1e6": "I take away / *down to 1* first. / 0.6 is 0.5 and 0.1. | 1.5 − 0.5 = 1. / 1 − 0.1 = [0.9].",
-  "690b89cf66": "0.86 needs 0.14 / to *make 1*. / 0.37 is 0.14 and 0.23. | 0.86 + 0.14 = 1. / 1 + [0.23] = [1.23]."
+  "690b89cf66": "0.86 needs 0.14 / to *make 1*. / 0.37 is 0.14 and 0.23. | 0.86 + 0.14 = 1. / 1 + [0.23] = [1.23].",
+  "890a77d1ed": "0.6 needs 0.4 / to *make 1*. / 0.5 is 0.4 and 0.1. | 0.6 + 0.4 = 1. / 1 + [0.1] = [1.1]."
  }
 }

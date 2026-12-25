@@ -1,0 +1,418 @@
+{
+ "id": "G5_Add_and_subtract_decimals",
+ "module": "g5_add_and_subtract_decimals",
+ "gap": "The Exit adds with an exchange (10 hundredths for 1 tenth). The I Do addition has no exchange. The only I Do exchange is in a subtraction.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Find each answer. Exchange in both.\", svg=svg.side_by_side(pv_calc(\"4.38\", \"2.45\", \"+\"), pv_calc(\"3.18\", \"1.6\", \"−\"), gap=70).replace('<svg ', '<svg data-write=\"1\" ', 1), wide=True, work=AN(S(\"4.38 + 2.45 = □\", \"3.18 − 1.6 = □\"), \"6.83\", \"1.58\"), a=\"6.83; 1.58\", notes=\"8 + 5 = 13 hundredths: exchange 10 hundredths for 1 tenth. 1 tenth − 6 tenths: exchange 1 one for 10 tenths.\")",
+   "g": {
+    "intro": "In this problem we exchange when we add and when we subtract.",
+    "teach": "Add: 10 hundredths make 1 tenth. Subtract: 1 one makes 10 tenths.",
+    "how": [
+     "8 + 5 = 13 hundredths. Write 3. Exchange 10 for 1 tenth.",
+     "3 + 4 + 1 = 8 tenths. 4 + 2 = 6 ones: 6.83.",
+     "1.6 is 1.60. 8 − 0 = 8 hundredths.",
+     "1 − 6: exchange 1 one. 11 − 6 = 5, 2 − 1 = 1: 1.58."
+    ],
+    "say": "8 + 5 = 13 hundredths. / I *exchange* 10 hundredths / for 1 tenth. | 4.38 + 2.45 = [6.83]. / 3.18 − 1.6 = [1.58].",
+    "tier": "Do the addition only first. Give 8 + 5 = 13 hundredths = 1 tenth 3 hundredths. Then the subtraction.",
+    "watch": "Writing 6.73. Response: “Where did the 10 hundredths go? Add the small 1.”",
+    "concrete": [
+     "Build 4.38 and 2.45 with counters on a place value chart.",
+     "Exchange 10 hundredths counters for 1 tenth counter: 6.83.",
+     "Build 3.18. Exchange 1 one for 10 tenths. Take away 1.6: 1.58."
+    ],
+    "visual": [
+     "Write 4.38 + 2.45 on grid paper, points in line. Write a small 1 in the tenths.",
+     "Write 3.18 − 1.60. Cross out 3, write 2. Write 11 tenths."
+    ],
+    "words": "Start on the right. 10 or more? Exchange 10 for 1. Not enough? Exchange 1 for 10.",
+    "best": [
+     {
+      "k": "column",
+      "op": "+",
+      "a": "4.38",
+      "b": "2.45",
+      "mode": "steps"
+     },
+     {
+      "k": "pvchart",
+      "digits": "4.38",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ]
+     },
+     {
+      "k": "column",
+      "op": "-",
+      "a": "3.18",
+      "b": "1.6",
+      "mode": "steps"
+     }
+    ]
+   },
+   "g3": {
+    "say": "13 hundredths: I exchange 10 hundredths for 1 tenth. Now I add the tenths.",
+    "ask": "What is 4.38 + 2.45?",
+    "right": "6.83",
+    "mistake": "Writes 6.73: forgets the exchanged tenth."
+   },
+   "steps": {
+    "goal": "We find: 4.38 + 2.45 and 3.18 − 1.6.",
+    "steps": [
+     "Line up the points. Hundredths: 8 + 5 = 13. Write 3. Exchange 10 hundredths for 1 tenth.",
+     "Tenths: 3 + 4 + 1 = 8. Ones: 4 + 2 = 6. The sum is 6.83.",
+     "Now subtract. 1.6 is 1.60. Hundredths: 8 − 0 = 8.",
+     "Tenths: 1 is less than 6. Exchange 1 one for 10 tenths: 11 − 6 = 5.",
+     "Ones: 2 − 1 = 1.",
+     "So 4.38 + 2.45 = 6.83 and 3.18 − 1.6 = 1.58."
+    ],
+    "why": "10 of one place make 1 of the next place. The number stays the same.",
+    "say": [
+     "Points under points.",
+     "10 hundredths make 1 tenth.",
+     "1 one makes 10 tenths."
+    ],
+    "answer": "4.38 + 2.45 = 6.83 and 3.18 − 1.6 = 1.58.",
+    "keep": [
+     {
+      "k": "col",
+      "op": "+",
+      "rows": [
+       "4.38",
+       "2.45"
+      ],
+      "ans": "?.?3",
+      "heads": true,
+      "hi": [
+       -2
+      ],
+      "carry": {
+       "-1": "1"
+      }
+     },
+     {
+      "k": "col",
+      "op": "+",
+      "rows": [
+       "4.38",
+       "2.45"
+      ],
+      "ans": "6.83",
+      "heads": true,
+      "hi": [
+       -1,
+       0
+      ],
+      "carry": {
+       "-1": "1"
+      }
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "3.18",
+       "1.60"
+      ],
+      "ans": "?.?8",
+      "heads": true,
+      "hi": [
+       -2
+      ]
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "3.18",
+       "1.60"
+      ],
+      "ans": "?.58",
+      "heads": true,
+      "hi": [
+       -1
+      ],
+      "ex": {
+       "0": "2",
+       "-1": "11"
+      }
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "3.18",
+       "1.60"
+      ],
+      "ans": "1.58",
+      "heads": true,
+      "hi": [
+       0
+      ],
+      "ex": {
+       "0": "2",
+       "-1": "11"
+      }
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "4.38 + 2.45 = 6.83",
+       "3.18 − 1.6 = 1.58"
+      ]
+     }
+    ],
+    "pic": {
+     "make": [
+      [
+       "Build 4.38 and 2.45. Put the hundredths together. How many are there?",
+       {
+        "k": "pv",
+        "cols": "O . t h",
+        "cnt": [
+         {
+          "O": 4,
+          "t": 3,
+          "h": 8
+         },
+         {
+          "O": 2,
+          "t": 4,
+          "h": 5
+         }
+        ]
+       }
+      ],
+      [
+       "There are 13 hundredths. Exchange 10 hundredths for 1 tenth. Count each column.",
+       {
+        "k": "pv",
+        "cols": "O . t h",
+        "cnt": [
+         {
+          "O": 6,
+          "t": 8,
+          "h": 3
+         }
+        ],
+        "add": {
+         "t": 1
+        }
+       }
+      ],
+      [
+       "Now build 3.18. You need to take away 6 tenths. Exchange 1 one for 10 tenths.",
+       {
+        "k": "pv",
+        "cols": "O . t h",
+        "cnt": [
+         {
+          "O": 2,
+          "t": 11,
+          "h": 8
+         }
+        ],
+        "add": {
+         "t": 10
+        }
+       }
+      ],
+      [
+       "Take away 1 one and 6 tenths. What is left?",
+       {
+        "k": "pv",
+        "cols": "O . t h",
+        "cnt": [
+         {
+          "O": 2,
+          "t": 11,
+          "h": 8
+         }
+        ],
+        "gone": {
+         "O": 1,
+         "t": 6
+        }
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the hundredths: 8 + 5. Is it 10 or more?",
+       {
+        "k": "col",
+        "op": "+",
+        "rows": [
+         "4.38",
+         "2.45"
+        ],
+        "ans": "",
+        "heads": true,
+        "hi": [
+         -2
+        ]
+       }
+      ],
+      [
+       "Yes. Write a small 1 in the tenths. Now add the tenths.",
+       {
+        "k": "col",
+        "op": "+",
+        "rows": [
+         "4.38",
+         "2.45"
+        ],
+        "ans": "?.?3",
+        "heads": true,
+        "hi": [
+         -1
+        ],
+        "carry": {
+         "-1": "1"
+        }
+       }
+      ],
+      [
+       "Now subtract. Look at the tenths: 1 − 6. Is it enough?",
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "3.18",
+         "1.60"
+        ],
+        "ans": "?.?8",
+        "heads": true,
+        "hi": [
+         -1
+        ]
+       }
+      ],
+      [
+       "No. Exchange 1 one for 10 tenths. Now take away.",
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "3.18",
+         "1.60"
+        ],
+        "ans": "?.?8",
+        "heads": true,
+        "hi": [
+         -1
+        ],
+        "ex": {
+         "0": "2",
+         "-1": "11"
+        }
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "col",
+       "op": "+",
+       "rows": [
+        "4.38",
+        "2.45"
+       ],
+       "ans": "?.?3",
+       "heads": true,
+       "hi": [
+        -2
+       ],
+       "carry": {
+        "-1": "1"
+       }
+      },
+      {
+       "k": "col",
+       "op": "+",
+       "rows": [
+        "4.38",
+        "2.45"
+       ],
+       "ans": "6.83",
+       "heads": true,
+       "hi": [
+        -1,
+        0
+       ],
+       "carry": {
+        "-1": "1"
+       }
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "3.18",
+        "1.60"
+       ],
+       "ans": "?.?8",
+       "heads": true,
+       "hi": [
+        -2
+       ]
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "3.18",
+        "1.60"
+       ],
+       "ans": "?.58",
+       "heads": true,
+       "hi": [
+        -1
+       ],
+       "ex": {
+        "0": "2",
+        "-1": "11"
+       }
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "3.18",
+        "1.60"
+       ],
+       "ans": "1.58",
+       "heads": true,
+       "hi": [
+        0
+       ],
+       "ex": {
+        "0": "2",
+        "-1": "11"
+       }
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4.38 + 2.45 = 6.83",
+        "3.18 − 1.6 = 1.58"
+       ]
+      }
+     ]
+    }
+   },
+   "materials": "2 place value charts, place value counters, grid paper",
+   "show": [
+    "",
+    "6",
+    "8",
+    "3",
+    "1",
+    "5",
+    "8"
+   ]
+  }
+ }
+}
