@@ -140,7 +140,7 @@
   ],
   "answer": "a = 71°.",
   "pic": {
-   "fp": "6j4as7",
+   "fp": "s8c9xe",
    "see": [
     ["Look where the 2 lines cross. a is opposite 71°: the 2 angles face each other.", {"k": "own", "marks": [["path", "M156,148.9 L196.0,148.9 A40,40 0 0 0 169.0,111.1 Z", "o"], ["path", "M156,148.9 L116.0,148.9 A40,40 0 0 0 143.0,186.7 Z", "g"]]}],
     ["The purple angle makes a straight line with 71°. It makes a straight line with a too.", [{"k": "own", "marks": [["path", "M156,148.9 L165.8,120.5 A30,30 0 0 0 126.0,148.9 Z", "p"], ["path", "M156,148.9 L196.0,148.9 A40,40 0 0 0 169.0,111.1 Z", "o"], ["path", "M156,148.9 L116.0,148.9 A40,40 0 0 0 143.0,186.7 Z", "g"]]}, {"k": "bar", "rows": [{"parts": [[71, "71°", "o"], [109, "same", "p"]], "top": "180° (line 1)"}, {"parts": [[71, "a = ?", "g"], [109, "same", "p"]], "top": "180° (line 2)"}]}]],

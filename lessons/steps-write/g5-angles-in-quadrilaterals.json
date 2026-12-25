@@ -325,7 +325,7 @@
   ],
   "answer": "The vertical angle is 40°.",
   "pic": {
-   "fp": "1hhelcs",
+   "fp": "tlxmqe",
    "see": [
     ["Draw 2 lines that cross. One angle is 40°. Find the angle across from it.", {"k": "angle", "parts": [[40, "40°", "o"], [140, "", "w"], [40, "?", "o"], [140, "", "w"]]}],
     ["Look at the angle next to 40°. They make a straight line: 180 − 40 = 140.", {"k": "angle", "parts": [[40, "40°", "o"], [140, "140°", "g"], [40, "?", "o"], [140, "", "w"]]}],

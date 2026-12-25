@@ -1380,7 +1380,7 @@
   function runProb(P) {
     const SM = window.AwsajSM; if (!SM) return null; const I = SM.info(P), q = I.low.trim(); let m;
     if (/\bnotes? are worth\b/.test(q)) return 'no';
-    if ((m = q.match(/^(?:count back(?:wards)?[.:]? )?(\d+), (\d+), (\d+),? *\d{0,6}$/)) || (m = q.match(/^(?:count back(?:wards)?[.:]? )?(\d+), (\d+), , (\d+)/))) {
+    if ((m = q.match(/^(?:count back(?:wards?)?[.:]? )?(\d+), (\d+), (\d+),? *\d{0,6}$/)) || (m = q.match(/^(?:count back(?:wards?)?[.:]? )?(\d+), (\d+), , (\d+)/))) {
       const L = m.slice(1).map(Number), d = L[1] - L[0], gap = /, , /.test(q); if (Math.abs(d) !== 1 || L[2] !== L[1] + (gap ? 2 : 1) * d || Math.max(...L) > 20) return null; const end = gap ? L[2] : L[2] + d; if (end < 1) return null;
       return moreProb(Object.assign({}, P, { text: `${L.join(', ')},` }), twOf(runs(L[0], end))); }
     if ((m = q.match(/count on 1 counter at a time\. (\d+), (?:(\d+), )?/)) && I.exact) { const a = +m[1], v = TK.numsIn(I.answer); if (v.length !== 2 || v[1] !== v[0] + 1 || v[0] !== +(m[2] || a) + 1) return null; return moreProb(Object.assign({}, P, { text: m[2] ? `${a}, ${m[2]},` : `track ${a}` }), twOf(runs(a, v[1]))); }

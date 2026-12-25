@@ -47,7 +47,7 @@
   const NOTES = [1, 5, 10, 50, 100, 200, 500], lc = t => String(t).trim().toLowerCase().replace(/−/g, '-'), one = w => w.replace(/(ch|sh|x)es$/, '$1').replace(/leaves$/, 'leaf').replace(/s$/, '');
   const cap = t => t.charAt(0).toUpperCase() + t.slice(1), comma = n => { const a = String(n).split('.'); a[0] = a[0].replace(/\B(?=(\d{3})+$)/g, ','); return a.join('.').replace('-', '−'); };
   function look(it) {
-    const raw = String(it).trim(), m = raw.match(/^([A-H]) (\S.*)$/), c = { id: m ? m[1] : '', raw, t: lc(m ? m[2] : raw) }; let b = c.t.replace(/^(a|an|the) /, '');
+    const raw = String(it).trim().replace(/\bcuboid(s?)\b/gi, 'rectangular prism$1'), m = raw.match(/^([A-H]) (\S.*)$/), c = { id: m ? m[1] : '', raw, t: lc(m ? m[2] : raw) }; let b = c.t.replace(/^(a|an|the) /, '');
     c.col = Object.keys(COL).find(k => new RegExp('^' + k + '\\b').test(b) && !(b === 'orange')) || ''; if (c.col) b = b.slice(c.col.length).trim();
     const z = b.match(/^(big|small|large)\b\s*/); if (z) { c.size = z[1]; b = b.slice(z[0].length); if (!c.col) { const k = Object.keys(COL).find(q => b === q); if (k) { c.col = k; b = ''; } } }
     c.turn = /^turned|^upside-down/.test(b); c.adj = (b.match(/^(turned|upside-down|long|right|uneven|regular|irregular|equilateral|isosceles|scalene) /) || [])[1] || ''; c.full = b; c.base = b.slice(c.adj ? c.adj.length + 1 : 0);

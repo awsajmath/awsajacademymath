@@ -256,7 +256,7 @@
       return fan([{ say: `All the way around is ${y('360°')}.`, D: m.D(0), mo: ['whole'] }, { say: `We know ${o(dg(k))}. 360 − ${k} = ${r}° is left.`, D: m.D(1), mo: ['sec:0'] },
         { say: `2 equal angles share ${r}°. ${r} ÷ 2 = ${a(dg(v))}.` + SM.end(`${k} + ${v} + ${v} = 360.`, `Each angle is <b>${v}</b> degrees.`), D: { ...m.D(1, [{ a: k, b: k + v, c: 'b', t: dg(v) }, { a: k + v, b: 360, c: 'b', t: dg(v) }]), rays }, mo: ['sec:1', 'sec:2'] }], 'around a point', eqT(`(360 − ${k}) ÷ 2`, dg(v))); }
     // reflex from the small angle; 360 = the 4 corners of a quadrilateral
-    const refl = Q.match(/small angle is (\d+)°/), quad = /parallelogram|quadrilateral/.test(Q + title) && !/vertically/.test(Q);
+    const refl = Q.match(/small angle is (\d+)°/), quad = /parallelogram|quadrilateral/.test(Q + title) && !/vertical|(angle|is) opposite \d/.test(Q);
     const one1 = Q.match(/one (?:part )?is (\d+)°/) || Q.match(/^(\d+)° and [a-z] are on/);
     let ks = meet ? [90, 60, 60] : /circle the fact you use/.test(Q) ? K0.slice(0, 1) : one1 ? [+one1[1]] : refl ? [+refl[1]] : K0.slice(), T = 0;
     if (meet) T = 360;
@@ -329,7 +329,7 @@
       return fan([{ say: dr3 ? `Draw 3 angles. Compare each one with a square corner: ${y('90°')}.` : `Compare each angle with a square corner: ${y('90°')}.`, D: C(0), mo: ['cards'] }].concat(ord.map((k, i) => ({ say: `${W[k][0].toUpperCase() + W[k].slice(1)}: ${one && i === ord.length - 1 ? a(k) : o(k)}. ${V.filter(x => kind(x) === k).map(dg).join(' and ')}.${i === ord.length - 1 ? `${one ? ` Circle ${a(res)}.` : tf ? ` The answers are ${a(res)}.` : ''}` + SM.end('A right angle is 90°. We compare with 90.', `${cap(k)}: <b>${W[k]}</b>.`) : ''}`, D: C(i + 1), mo: ['name:' + k] }))), 'name a list', eqT(one ? cap(one) : 'The names', res));
     }
     /* one angle and a square corner */
-    if (d >= 360 || /draw 2 (?!acute|right)|rays|rhombus|pentagon|regular|sum|parallelogram|quadrilateral|vertically|triangle|horizontal|which tool/.test(Q)) return null;
+    if (d >= 360 || /draw 2 (?!acute|right)|rays|rhombus|pentagon|regular|sum|parallelogram|quadrilateral|vertical|(?:angle|is) opposite \d|triangle|horizontal|which tool/.test(Q)) return null;
     let D1 = d; const inT = all.filter(x => x < 360 && x !== 90 || (x === 90 && !/right angle \(90/.test(Q)));
     const isR = /is this (not )?a right angle|not a right angle|circle all the right angles|which (is the|angle is a) right angle|which angle is a quarter/.test(Q) || /is not a right angle/.test(Q);
     const bigger = /bigger than 90|(greater|bigger) than a right|greater than or|less than or greater|bigger or smaller/.test(Q), nameQ = /acute|obtuse|right obtuse|reflex|right angle/.test(Q);
