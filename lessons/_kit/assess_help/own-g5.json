@@ -56839,5 +56839,26 @@ null,
 ],
 "why": "We add only the same places, and an exchange keeps the value the same."
 }
+},
+"d30369d70492": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Calculate with metric measures</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Find the total of 2.4 kg and 600 g. Circle it.</div><div class=\"frame\"></div><div class=\"answer\" hidden=\"\">Answer: 3 kg</div></section>",
+"card": "<h4>Teaching point</h4><p>Use the same unit first. Then add.</p><h4>How to do it</h4><ol><li>Change kg to g: 2.4 kg = 2,400 g.</li><li>Add: 2,400 g + 600 g = 3,000 g.</li><li>Change back: 3,000 g = 3 kg. Circle 3 kg.</li></ol><h4>ELL access</h4><p>Students say: “1 kg is [1,000] *grams*. / 2.4 kg is [2,400] g. | 2,400 + 600 = [3,000] g. / That is [3] kg.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Write 2,400 g on a card and 600 g on a card.</li><li>Put them together: 3,000 g. Trade each 1,000 g for 1 kg.</li></ol><h5>Visual</h5><ol><li>Draw a bar with 2 parts: 2,400 g and 600 g.</li><li>Write the total under the bar.</li></ol><h5>Teacher words</h5><p>“We cannot add kg and g until the unit is the same.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;kg-g&quot;, &quot;rows&quot;: [2.4, 3]}, {&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 3, &quot;step&quot;: 1, &quot;label&quot;: &quot;kg&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 3000, &quot;step&quot;: 1000, &quot;label&quot;: &quot;g&quot;}, &quot;pairs&quot;: [[2.4, 2400], [3, 3000]]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [2400, 600], &quot;unit&quot;: &quot;g&quot;, &quot;answer&quot;: 3000}]\"></div>",
+"l": "g5-calculate-with-metric-measures",
+"q": "youdo-5",
+"write": {
+"answer": "2.4 kg + 600 g = 3 kg.",
+"goal": "We find the total of 2.4 kg and 600 g.",
+"say": [
+"Change kg to g: 2.4 kg = 2,400 g.",
+"Add: 2,400 g + 600 g = 3,000 g.",
+"Change back: 3,000 g = 3 kg. Circle 3 kg."
+],
+"steps": [
+"Change kg to g: 2.4 kg = 2,400 g.",
+"Add: 2,400 g + 600 g = 3,000 g.",
+"Change back: 3,000 g = 3 kg. Circle 3 kg."
+],
+"why": "600 g is 0.6 kg, and 2.4 + 0.6 = 3."
+}
 }
 }

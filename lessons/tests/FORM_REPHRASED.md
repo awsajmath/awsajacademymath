@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (2288)
+## Rephrased (2293)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | domain-g1-nbt | domain-post 4 | Count on from 96. | Count on from 96. Type the 4 answers in order, with a ; between them. | 98; 99; 100; 101 |
 | domain-g1-nbt | domain-post 7 | Draw an arrow to estimate 75. | Draw an arrow to estimate 75. 75 is between (a) ___ and (b) ___ . Type the answers in order, with a ; between them. | 70; 80 |
 | domain-g1-nbt | domain-post 11 | Khadija has 8 boxes of 10 marbles. Khadija gives away 5 boxes. Write how many now. | Khadija has 8 boxes of 10 marbles. Khadija gives away 5 boxes. Write how many now. 80 − 50 = (a) ___ Khadija has (b) ___ marbles. Type the answers in order, with a ; between them. | 30; 30 |
+| domain-g1-nbt | domain-post 12 | Add. | Add. 42 + 20 = (a) ___ 16 + 60 = (b) ___ Type the answers in order, with a ; between them. | 62; 76 |
 | domain-g1-oa | domain-pre 3 | Find the answers. | Find the answers. 61 + 1 = (a) ___ 96 − 1 = (b) ___ Type the answers in order, with a ; between them. | 62; 95 |
 | domain-g1-oa | domain-pre 6 | Find 9 + 3. Fill the ten frame first. | Find 9 + 3. Fill the ten frame first. 9 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 1; 2; 12 |
 | domain-g1-oa | domain-post 3 | Find the answers. | Find the answers. 81 + 1 = (a) ___ 96 − 1 = (b) ___ Type the answers in order, with a ; between them. | 82; 95 |
@@ -33,6 +34,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | domain-g2-g | domain-post 7 | Count the straws and the clay balls. | Count the straws and the clay balls. (a) ___ straws (b) ___ clay balls Type the answers in order, with a ; between them. | 6; 4 |
 | domain-g2-md | domain-pre 6 | Find the length of the eraser in inches and in centimeters. | Find the length of the eraser in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them. | 2; 5 |
 | domain-g2-md | domain-pre 14 | Find how many more children have a cat than a fish. | Find how many more children have a cat than a fish. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 5; 3; 2 |
+| domain-g2-md | domain-post 4 | Measure the length and the width of a book in cm. Find the difference. | Measure the length and the width of a book in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them. | Answers vary: length − width |
 | domain-g2-md | domain-post 6 | Find the length of the glue stick in inches and to the nearest centimeter. | Find the length of the glue stick in inches and to the nearest centimeter. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them. | 3; 8 |
 | domain-g2-nbt | domain-pre 1 | Complete the part-whole model. | Complete the part-whole model. The parts are 600, 40 and 8. What is the whole? Type the number. | 648 |
 | domain-g2-nbt | domain-pre 5 | Count in 5s. Fill in the missing numbers. | Count in 5s. Fill in the missing numbers. 70, 75, 80, (a) ___ , (b) ___ , 95 Type the answers in order, with a ; between them. | 85; 90 |
@@ -135,8 +137,8 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | domain-k-nbt | domain-pre 7 | Count the tens. Count the ones. Complete. | Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them. | 1; 6 |
 | domain-k-nbt | domain-pre 8 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 4 |
 | domain-k-nbt | domain-post 6 | Complete the sentence. | Complete the sentence. 20 is (a) ___ tens and (b) ___ ones. Type the answers in order, with a ; between them. | 2; 0 |
-| domain-k-nbt | domain-post 7 | Count the tens. Count the ones. Complete. | Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them. | 1; 6 |
-| domain-k-nbt | domain-post 8 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 4 |
+| domain-k-nbt | domain-post 7 | Count the tens. Count the ones. Complete. | Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them. | 1; 8 |
+| domain-k-nbt | domain-post 8 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 3 |
 | domain-k-oa | domain-pre 1 | Write the bond. All are yellow. | Write the bond. All are yellow. (a) ___ + (b) ___ = 5 Type the answers in order, with a ; between them. | 0; 5 |
 | domain-k-oa | domain-pre 2 | The whole is 10. One part is 2. Find the other part. | The whole is 10. One part is 2. Find the other part. 2 + ___ = 10 | 8 |
 | domain-k-oa | domain-pre 5 | Dan has 4 stickers. Fay has 2 stickers. How many in total? | Dan has 4 stickers. Fay has 2 stickers. How many in total? (a) ___ + (b) ___ = (c) ___ stickers. Type the answers in order, with a ; between them. | 4; 2; 6 |
@@ -204,7 +206,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g2-addition-and-subtraction | standard-pre 10 | Find 12 + 23 + 31. | Find 12 + 23 + 31. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 60; 6; 66 |
 | g2-addition-and-subtraction | standard-post 1 | 8 + 4: make 10 first. | 8 + 4: make 10 first. 8 + 2 + (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 2; 12 |
 | g2-addition-and-subtraction | standard-post 2 | Think of the add fact. Then subtract. | Think of the add fact. Then subtract. 5 + (a) ___ = 14 14 − 5 = (b) ___ Type the answers in order, with a ; between them. | 9; 9 |
-| g2-addition-and-subtraction | standard-post 7 | Complete the column addition. | Complete the column addition. 261 + 446 = ___ Type the total. | 707 |
+| g2-addition-and-subtraction | standard-post 7 | Complete the column addition. | Complete the column addition. 352 + 463 = ___ Type the total. | 815 |
 | g2-addition-and-subtraction | priority-pre 1 | 8 + 3: make 10 first. | 8 + 3: make 10 first. 8 + 2 + (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 1; 11 |
 | g2-addition-and-subtraction | priority-pre 2 | Think of the add fact. Then subtract. | Think of the add fact. Then subtract. 8 + (a) ___ = 15 15 − 8 = (b) ___ Type the answers in order, with a ; between them. | 7; 7 |
 | g2-addition-and-subtraction | priority-pre 10 | Find 12 + 23 + 31. | Find 12 + 23 + 31. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 60; 6; 66 |
@@ -223,15 +225,18 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g2-fractions-a | essential-post 1 | Count the rows. Count the squares in one row. Count all the squares. | Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them. | 3; 2; 6 |
 | g2-length-and-perimeter | standard-pre 3 | Complete the column addition. The lengths are in cm. | Complete the column addition. The lengths are in cm. 68 + 25 = ___ Type the total. | 93 |
 | g2-length-and-perimeter | standard-pre 5 | Find the length of the eraser in inches and in centimeters. | Find the length of the eraser in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them. | 2; 5 |
-| g2-length-and-perimeter | standard-post 3 | Complete the column addition. The lengths are in cm. | Complete the column addition. The lengths are in cm. 78 + 15 = ___ Type the total. | 93 |
+| g2-length-and-perimeter | standard-post 2 | Measure the length and the width of a book in cm. Find the difference. | Measure the length and the width of a book in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them. | Answers vary: length − width |
+| g2-length-and-perimeter | standard-post 3 | Complete the column addition. The lengths are in cm. | Complete the column addition. The lengths are in cm. 46 + 27 = ___ Type the total. | 73 |
 | g2-length-and-perimeter | standard-post 5 | Find the length of the glue stick in inches and to the nearest centimeter. | Find the length of the glue stick in inches and to the nearest centimeter. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them. | 3; 8 |
 | g2-length-and-perimeter | priority-pre 3 | Complete the column addition. The lengths are in cm. | Complete the column addition. The lengths are in cm. 68 + 25 = ___ Type the total. | 93 |
 | g2-length-and-perimeter | priority-pre 5 | Find the length of the eraser in inches and in centimeters. | Find the length of the eraser in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them. | 2; 5 |
-| g2-length-and-perimeter | priority-post 3 | Complete the column addition. The lengths are in cm. | Complete the column addition. The lengths are in cm. 78 + 15 = ___ Type the total. | 93 |
+| g2-length-and-perimeter | priority-post 2 | Measure the length and the width of a book in cm. Find the difference. | Measure the length and the width of a book in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them. | Answers vary: length − width |
+| g2-length-and-perimeter | priority-post 3 | Complete the column addition. The lengths are in cm. | Complete the column addition. The lengths are in cm. 46 + 27 = ___ Type the total. | 73 |
 | g2-length-and-perimeter | priority-post 5 | Find the length of the glue stick in inches and to the nearest centimeter. | Find the length of the glue stick in inches and to the nearest centimeter. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them. | 3; 8 |
 | g2-length-and-perimeter | essential-pre 3 | Complete the column addition. The lengths are in cm. | Complete the column addition. The lengths are in cm. 68 + 25 = ___ Type the total. | 93 |
 | g2-length-and-perimeter | essential-pre 5 | Find the length of the eraser in inches and in centimeters. | Find the length of the eraser in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them. | 2; 5 |
-| g2-length-and-perimeter | essential-post 3 | Complete the column addition. The lengths are in cm. | Complete the column addition. The lengths are in cm. 78 + 15 = ___ Type the total. | 93 |
+| g2-length-and-perimeter | essential-post 2 | Measure the length and the width of a book in cm. Find the difference. | Measure the length and the width of a book in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them. | Answers vary: length − width |
+| g2-length-and-perimeter | essential-post 3 | Complete the column addition. The lengths are in cm. | Complete the column addition. The lengths are in cm. 46 + 27 = ___ Type the total. | 73 |
 | g2-length-and-perimeter | essential-post 5 | Find the length of the glue stick in inches and to the nearest centimeter. | Find the length of the glue stick in inches and to the nearest centimeter. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them. | 3; 8 |
 | g2-money | standard-pre 1 | Count the money. | Count the money. (a) ___ riyals and (b) ___ dirhams Type the answers in order, with a ; between them. | 7; 65 |
 | g2-money | standard-pre 2 | How much money? Write it 2 ways. | How much money? Write it 2 ways. (a) ___ dh QR (b) ___ and (c) ___ dh Type the answers in order, with a ; between them. | 160; 1; 60 |
@@ -780,21 +785,21 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | k-place-value-within-50 | standard-pre 8 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 4 |
 | k-place-value-within-50 | standard-post 2 | Count forward. Complete the number track. | Count forward. Complete the number track. Type the 2 answers in order, with a ; between them. | 20; 21 |
 | k-place-value-within-50 | standard-post 4 | Count forward. Complete the number track. | Count forward. Complete the number track. Type the 3 answers in order, with a ; between them. | 47; 48; 49 |
-| k-place-value-within-50 | standard-post 7 | Count the tens. Count the ones. Complete. | Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them. | 1; 6 |
-| k-place-value-within-50 | standard-post 8 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 4 |
+| k-place-value-within-50 | standard-post 7 | Count the tens. Count the ones. Complete. | Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them. | 1; 8 |
+| k-place-value-within-50 | standard-post 8 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 3 |
 | k-place-value-within-50 | priority-pre 1 | Use the track. Fill in the boxes. | Use the track. Fill in the boxes. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them. | 18; 19 |
 | k-place-value-within-50 | priority-pre 2 | Count forward. Complete the number track. | Count forward. Complete the number track. Type the 2 answers in order, with a ; between them. | 30; 31 |
 | k-place-value-within-50 | priority-pre 6 | Count the tens. Count the ones. Complete. | Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them. | 1; 6 |
 | k-place-value-within-50 | priority-pre 7 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 4 |
 | k-place-value-within-50 | priority-post 2 | Count forward. Complete the number track. | Count forward. Complete the number track. Type the 2 answers in order, with a ; between them. | 20; 21 |
-| k-place-value-within-50 | priority-post 6 | Count the tens. Count the ones. Complete. | Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them. | 1; 6 |
-| k-place-value-within-50 | priority-post 7 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 4 |
+| k-place-value-within-50 | priority-post 6 | Count the tens. Count the ones. Complete. | Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them. | 1; 8 |
+| k-place-value-within-50 | priority-post 7 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 3 |
 | k-place-value-within-50 | essential-pre 1 | Use the track. Fill in the boxes. | Use the track. Fill in the boxes. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them. | 18; 19 |
 | k-place-value-within-50 | essential-pre 2 | Count forward. Complete the number track. | Count forward. Complete the number track. Type the 2 answers in order, with a ; between them. | 30; 31 |
 | k-place-value-within-50 | essential-pre 6 | Count the tens. Count the ones. Complete. | Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them. | 1; 6 |
 | k-place-value-within-50 | essential-post 2 | Count forward. Complete the number track. | Count forward. Complete the number track. Type the 2 answers in order, with a ; between them. | 20; 21 |
 | k-place-value-within-50 | essential-post 5 | Complete the sentence. | Complete the sentence. 20 is (a) ___ tens and (b) ___ ones. Type the answers in order, with a ; between them. | 2; 0 |
-| k-place-value-within-50 | essential-post 6 | Count the tens. Count the ones. Complete. | Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them. | 1; 6 |
+| k-place-value-within-50 | essential-post 6 | Count the tens. Count the ones. Complete. | Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them. | 1; 8 |
 | pk-3-d-shapes-patterns | standard-pre 5 | 1. Show the same pattern. 2. Show the next 2. | 1. Show the same pattern. 2. Show the next 2. What are the next 2 colors? (a) ___ (b) ___ Type the answers in order, with a ; between them. | red; blue |
 | pk-3-d-shapes-patterns | standard-post 6 | Circle the pattern. | Circle the pattern. Which one? Type top or bottom. | top |
 | pk-3-d-shapes-patterns | priority-pre 6 | 1. Show the same pattern. 2. Show the next 2. | 1. Show the same pattern. 2. Show the next 2. What are the next 2 colors? (a) ___ (b) ___ Type the answers in order, with a ; between them. | red; blue |
@@ -2295,13 +2300,13 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-statistics-data-pk | rung-post 2 | Circle all the acorns. | Circle all the acorns. How many do you circle? Type the number. | 3 |
 | rung-statistics-data-pk | rung-postb 1 | Circle all the star buttons. | Circle all the star buttons. How many do you circle? Type the number. | 3 |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (1582)
+## Paper only: the teacher marks the paper copy and enters right / wrong (1579)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
 | domain-g1-g | domain-pre 8 | Circle the shapes with 1 equal part shaded. | A and C |
 | domain-g1-g | domain-post 6 | Make your own pattern. Draw 4 shapes. Each shape makes a half turn. | any shape drawn up, down, up, down |
-| domain-g1-g | domain-post 8 | Circle the shapes with 1 equal part shaded. | A and C |
+| domain-g1-g | domain-post 8 | Circle the shapes with 1 equal part shaded. | B and C |
 | domain-g1-md | domain-pre 7 | Draw the hands. Show 6:30. | minute hand to 6; hour hand halfway between 6 and 7 |
 | domain-g1-md | domain-pre 8 | Shade 2 blocks for red. | 2 blocks shaded |
 | domain-g1-md | domain-pre 9 | Complete the picture graph. Use the numbers. | blue 6, red 4 circles |
@@ -2320,7 +2325,6 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | domain-g2-g | domain-pre 8 | Draw a rectangle that is not a square. | Any rectangle with 2 long and 2 short sides |
 | domain-g2-md | domain-pre 4 | Measure the length and the width of your desk in cm. Find the difference. | Answers vary: length − width |
 | domain-g2-md | domain-pre 9 | The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser. | 2: 1 X |
-| domain-g2-md | domain-post 4 | Measure the length and the width of your desk in cm. Find the difference. | Answers vary: length − width |
 | domain-g2-md | domain-post 9 | The brushes are 3, 5, 4, 5, 5 inches long. Draw an X for each brush. | 3: 1 X |
 | domain-g2-nbt | domain-pre 13 | Use the 3 numbers. Write the fact family. | 14 + 61 = 75 |
 | domain-g2-nbt | domain-post 13 | Use the 3 numbers. Write the fact family. | 14 + 71 = 85 |
@@ -2355,6 +2359,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | domain-g4-md | domain-post 1 | Draw 4 right angles. | 4 angles of a quarter turn, with the square mark |
 | domain-g4-md | domain-post 8 | Show the data on the line plot. | 1/2: 1 X |
 | domain-g4-nf | domain-pre 5 | Write 4/6 as a sum in two different ways. | For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6 |
+| domain-g4-nf | domain-post 1 | 6/18 = 1/3 . Divide the top and the bottom by the same number. Write the missing numbers. | 6 |
 | domain-g4-nf | domain-post 3 | Shade the bars. Then write <, > or =. | Shade 1 and 3 quarters: 1/4 < 3/4 |
 | domain-g4-nf | domain-post 4 | Circle 3/8, 7/8 and 5/8 on the line. Write them in ascending order. | 3/8, 5/8, 7/8 |
 | domain-g4-oa | domain-post 1 | Fill the factor bug for 26. | 1 × 26, 2 × 13 |
@@ -2402,17 +2407,17 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g1-fractions | standard-pre 2 | Draw 1 line. Split the square into 2 equal parts. | A line down the middle, across the middle or corner to corner |
 | g1-fractions | standard-pre 3 | Draw 1 line. Split the rectangle in half. | 1 line through the middle |
 | g1-fractions | standard-post 2 | Circle equal or unequal. | Unequal |
-| g1-fractions | standard-post 7 | Circle the shapes with 1 equal part shaded. | A and C |
+| g1-fractions | standard-post 7 | Circle the shapes with 1 equal part shaded. | B and C |
 | g1-fractions | priority-pre 2 | Draw 1 line. Split the square into 2 equal parts. | A line down the middle, across the middle or corner to corner |
 | g1-fractions | priority-pre 5 | Color 1 quarter of the circle. | Color any 1 of the 4 parts |
 | g1-fractions | priority-pre 7 | Circle the shapes with 1 equal part shaded. | A and C |
 | g1-fractions | priority-post 2 | Circle equal or unequal. | Unequal |
-| g1-fractions | priority-post 7 | Circle the shapes with 1 equal part shaded. | A and C |
+| g1-fractions | priority-post 7 | Circle the shapes with 1 equal part shaded. | B and C |
 | g1-fractions | essential-pre 2 | Draw 1 line. Split the square into 2 equal parts. | A line down the middle, across the middle or corner to corner |
 | g1-fractions | essential-pre 5 | Draw lines. Make 4 equal parts. Color 1 quarter. | 2 lines |
 | g1-fractions | essential-pre 7 | Circle the shapes with 1 equal part shaded. | A and C |
 | g1-fractions | essential-post 2 | Circle equal or unequal. | Unequal |
-| g1-fractions | essential-post 7 | Circle the shapes with 1 equal part shaded. | A and C |
+| g1-fractions | essential-post 7 | Circle the shapes with 1 equal part shaded. | B and C |
 | g1-length-and-height | standard-pre 3 | Circle the word. | shorter |
 | g1-length-and-height | priority-pre 3 | Circle the word. | shorter |
 | g1-length-and-height | essential-pre 3 | Circle the word. | shorter |
@@ -2456,13 +2461,10 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g2-addition-and-subtraction | priority-post 10 | Circle True or False. 20 + 30 + 10 + 20 = 80 | True: 8 tens = 80 |
 | g2-addition-and-subtraction | essential-post 10 | Circle True or False. 20 + 30 + 10 + 20 = 80 | True: 8 tens = 80 |
 | g2-length-and-perimeter | standard-pre 2 | Measure the length and the width of your desk in cm. Find the difference. | Answers vary: length − width |
-| g2-length-and-perimeter | standard-post 2 | Measure the length and the width of your desk in cm. Find the difference. | Answers vary: length − width |
 | g2-length-and-perimeter | standard-post 7 | The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser. | 2: 1 X |
 | g2-length-and-perimeter | priority-pre 2 | Measure the length and the width of your desk in cm. Find the difference. | Answers vary: length − width |
-| g2-length-and-perimeter | priority-post 2 | Measure the length and the width of your desk in cm. Find the difference. | Answers vary: length − width |
 | g2-length-and-perimeter | priority-post 7 | The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser. | 2: 1 X |
 | g2-length-and-perimeter | essential-pre 2 | Measure the length and the width of your desk in cm. Find the difference. | Answers vary: length − width |
-| g2-length-and-perimeter | essential-post 2 | Measure the length and the width of your desk in cm. Find the difference. | Answers vary: length − width |
 | g2-length-and-perimeter | essential-post 7 | The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser. | 2: 1 X |
 | g2-place-value | standard-post 2 | Complete the part-whole model. | 50 and 7 |
 | g2-place-value | priority-post 3 | Complete the part-whole model. | 50 and 7 |
@@ -2726,7 +2728,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-3-d-shapes-patterns | priority-pre 5 | Circle the cylinder. | the can (in the middle): a curved surface and circle faces |
 | pk-3-d-shapes-patterns | priority-post 1 | Circle the shapes that roll. | the sphere and the cylinder |
 | pk-3-d-shapes-patterns | priority-post 3 | Draw the print the cone makes. | a circle |
-| pk-3-d-shapes-patterns | priority-post 4 | Match each shape to its print. | cube to square, cylinder to circle, rectangular prism to rectangle |
+| pk-3-d-shapes-patterns | priority-post 4 | Match each shape to its print. | cylinder to circle, box to rectangle, cube to square |
 | pk-3-d-shapes-patterns | priority-post 5 | Circle the things that are spheres. | the ball and the orange |
 | pk-3-d-shapes-patterns | priority-post 6 | Color the next bead. | blue |
 | pk-3-d-shapes-patterns | essential-pre 1 | Circle the cylinder. | the cylinder |
@@ -2866,7 +2868,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-match-sort-compare | essential-post 1 | Match. Draw a line. | ball to ball, cat to cat, apple to apple |
 | pk-match-sort-compare | essential-post 2 | Circle the match. | the red apple |
 | pk-match-sort-compare | essential-post 4 | Match each one to its hoop. Draw a line. | leaves to the leaf hoop, stones to the stone hoop |
-| pk-match-sort-compare | essential-post 6 | Match each mug to a spoon. Circle the set with more. | lines from 2 spoons to 2 mugs; 2 mugs have no spoon; circle the mugs |
+| pk-match-sort-compare | essential-post 6 | Match each mug to a spoon. Circle the set with more. | the spoons |
 | pk-numbers-0-to-5 | standard-pre 2 | Circle the picture that shows zero. | the empty plate; the child says “There are zero dates.” |
 | pk-numbers-0-to-5 | standard-pre 3 | Circle the card that shows zero. | the empty card; on each card: 4, 0, 2 |
 | pk-numbers-0-to-5 | standard-pre 5 | Color 1 red. Color 3 yellow. | 1 red and 3 yellow; the whole is 4 |

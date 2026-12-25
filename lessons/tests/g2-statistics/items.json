@@ -499,14 +499,14 @@
         "b) fish",
         "c) bird"
        ],
-       "answer": "c) bird",
+       "answer": "b) fish",
        "accept": [
-        "c) bird",
-        "c",
-        "bird"
+        "b) fish",
+        "fish",
+        "b"
        ],
-       "paper_answer": "c) bird",
-       "answer_full": "c) bird (2)",
+       "paper_answer": "b) fish",
+       "answer_full": "b) fish (1)",
        "points": 1,
        "help": "Say: \"Circle the pet with the fewest children.\" Point to the picture. Read the choices: \"a) cat\", \"b) fish\", \"c) bird\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the pet with the fewest children.\" Point to the picture. Read the choices: \"a) cat\", \"b) fish\", \"c) bird\". Do not read out numbers that are only in the picture.",
@@ -523,7 +523,7 @@
         "problem": "You Do 2",
         "helper": "C4"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {
@@ -694,25 +694,25 @@
        ],
        "review": true,
        "ccss_label": "Review · 1.OA.D.8",
-       "prompt": "A row total is 12. One part is 7. Find the missing part.",
-       "form_prompt": "A row total is 12. One part is 7. Find the missing part. 12 − 7 = ___",
+       "prompt": "A row total is 14. One part is 8. Find the missing part.",
+       "form_prompt": "A row total is 14. One part is 8. Find the missing part. 14 − 8 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "6",
        "accept": [
-        "5"
+        "6"
        ],
-       "paper_answer": "5",
-       "answer_full": "5",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
-       "help": "Say: \"A row total is 12. One part is 7. Find the missing part.\" Read the answer line: \"12 − 7 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A row total is 12. One part is 7. Find the missing part.\" Read the answer line: \"12 − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"A row total is 14. One part is 8. Find the missing part.\" Read the answer line: \"14 − 8 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A row total is 14. One part is 8. Find the missing part.\" Read the answer line: \"14 − 8 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "12 − 7 = ___",
+       "answer_line": "14 − 8 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-7.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Two_way_tables",
         "title": "Two-way tables",
@@ -721,7 +721,7 @@
         "problem": "Exit ticket 2",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       }
      ]
@@ -986,20 +986,20 @@
        ],
        "review": false,
        "ccss_label": "2.MD.D.10",
-       "prompt": "Find how many children have a dog.",
-       "form_prompt": "Find how many children have a dog. ___ children",
+       "prompt": "Find how many children have a cat.",
+       "form_prompt": "Find how many children have a cat. ___ children",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "4",
        "accept": [
-        "7"
+        "4"
        ],
-       "paper_answer": "7",
-       "answer_full": "7",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"Find how many children have a dog.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many children have a dog.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find how many children have a cat.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many children have a cat.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "___ children",
        "scoring": "auto",
@@ -1013,7 +1013,7 @@
         "problem": "You Do 1",
         "helper": "C4"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {

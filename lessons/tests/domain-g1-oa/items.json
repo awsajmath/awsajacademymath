@@ -1127,27 +1127,26 @@
        "id": "DOMAIN_G1_OA-domain-post-4",
        "n": 4,
        "ccss": [
-        "1.OA.C.5",
         "1.OA.C.6"
        ],
        "review": false,
-       "ccss_label": "1.OA.C.5 · 1.OA.C.6",
-       "prompt": "Add 3 ones.",
-       "form_prompt": "Add 3 ones. 42 + 3 = ___",
+       "ccss_label": "1.OA.C.6",
+       "prompt": "Add 4 ones.",
+       "form_prompt": "Add 4 ones. 53 + 4 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "45",
+       "answer": "57",
        "accept": [
-        "45"
+        "57"
        ],
-       "paper_answer": "45",
-       "answer_full": "45",
+       "paper_answer": "57",
+       "answer_full": "57",
        "points": 1,
-       "help": "Say: \"Add 3 ones.\" Point to the picture. Read the answer line: \"42 + 3 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Add 3 ones.\" Point to the picture. Read the answer line: \"42 + 3 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Add 4 ones.\" Point to the picture. Read the answer line: \"53 + 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add 4 ones.\" Point to the picture. Read the answer line: \"53 + 4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "42 + 3 = ___",
+       "answer_line": "53 + 4 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-4.png",
@@ -1160,7 +1159,7 @@
         "helper": "b10t",
         "slug": "g1-add-and-subtract-1s"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S",

@@ -64844,5 +64844,47 @@
 ],
 "why": "Each group has 5. 6 groups of 5 make 30."
 }
+},
+"7dd50a2c34f0": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Triangles</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">True or false? A shape with 3 straight sides that do not meet is a triangle.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 120\" width=\"230\" height=\"120\"><line x1=\"20\" y1=\"100\" x2=\"150\" y2=\"100\" stroke=\"#222\" stroke-width=\"4\"/><line x1=\"30\" y1=\"84\" x2=\"96\" y2=\"14\" stroke=\"#222\" stroke-width=\"4\"/><line x1=\"122\" y1=\"14\" x2=\"196\" y2=\"92\" stroke=\"#222\" stroke-width=\"4\"/></svg></div><div class=\"frame\"></div><div class=\"answer\" hidden=\"\">Answer: False</div></section>",
+"card": "<h4>Teaching point</h4><p>A triangle has 3 straight sides that meet at 3 corners.</p><h4>How to do it</h4><ol><li>Count the sides: 3 straight sides.</li><li>Look at the corners. The sides do not meet. There are gaps.</li><li>A triangle must be closed. The answer is False.</li></ol><h4>ELL access</h4><p>Students say: “A triangle has [3] straight sides. / The sides *meet*. | There are gaps. / It is *not closed*.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 3 straws on the table. Leave gaps.</li><li>Push the straws together until the ends meet. Now it is a triangle.</li></ol><h5>Visual</h5><ol><li>Trace each side with a finger.</li><li>Stop at each gap. Say: the sides do not meet.</li></ol><h5>Teacher words</h5><p>“3 sides are not enough. The sides must meet and close the shape.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;], &quot;show&quot;: [&quot;sides&quot;]}, {&quot;k&quot;: &quot;geoboard&quot;, &quot;size&quot;: 6, &quot;shapes&quot;: [[[0, 0], [4, 0], [2, 3]]], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;This shape&quot;], &quot;rows&quot;: [&quot;3 straight sides&quot;, &quot;3 corners that meet&quot;, &quot;closed&quot;], &quot;data&quot;: [[&quot;3&quot;], [&quot;no, gaps&quot;], [&quot;no&quot;]], &quot;corner&quot;: &quot;A triangle needs&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;A triangle needs&quot;, &quot;This shape&quot;], &quot;rows&quot;: [[&quot;3 straight sides&quot;, &quot;3@1&quot;], [&quot;3 corners that meet&quot;, &quot;no, gaps@2&quot;], [&quot;closed&quot;, &quot;no@2&quot;]], &quot;hl&quot;: [-1, 0, [1, 2]], &quot;say&quot;: [&quot;What does {a triangle} need? Check each thing.&quot;, &quot;Trace the sides. There are |3 straight sides|.&quot;, &quot;The sides do not meet. There are ~gaps~. The answer is [False]. // The sides of a triangle must all meet. // It is *not closed*.&quot;], &quot;eq&quot;: [&quot;The answer is&quot;, &quot;False&quot;]}}]\"></div>",
+"l": "g3-triangles",
+"q": "youdo-0",
+"write": {
+"answer": "False. The sides must meet.",
+"goal": "Is a shape with 3 sides that do not meet a triangle?",
+"say": [
+"Count the sides: 3 straight sides.",
+"Look at the corners. The sides do not meet. There are gaps.",
+"A triangle must be closed. The answer is False."
+],
+"steps": [
+"Count the sides: 3 straight sides.",
+"Look at the corners. The sides do not meet. There are gaps.",
+"A triangle must be closed. The answer is False."
+],
+"why": "A triangle is a closed shape with 3 straight sides."
+}
+},
+"0cf77c1743e8": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Factor pairs</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Find the missing number.</div><div class=\"frame\">4 × <span class=\"jbox\" data-an=\"7\"><span class=\"jd\"><span class=\"kd ans\">7</span></span></span> = 28</div><div class=\"answer\" hidden=\"\">Answer: 7</div></section>",
+"card": "<h4>Teaching point</h4><p>Count in 4s to 28. The number of 4s is the missing number.</p><h4>How to do it</h4><ol><li>Say: 4 times what number is 28?</li><li>Count in 4s: 4, 8, 12, 16, 20, 24, 28.</li><li>That is 7 fours. So 4 × 7 = 28.</li></ol><h4>ELL access</h4><p>Students say: “I count in *4s*. | [7] fours make 28. / 4 × [7] = 28.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take 28 counters.</li><li>Share them into 4 equal groups.</li><li>Count 1 group: 7.</li></ol><h5>Visual</h5><ol><li>Draw 4 circles. Share 28 dots.</li><li>Count the dots in 1 circle: 7.</li></ol><h5>Teacher words</h5><p>“How many 4s make 28? We can also think 28 ÷ 4.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 4, &quot;ask&quot;: [7], &quot;answer&quot;: 28}, {&quot;k&quot;: &quot;sharemat&quot;, &quot;total&quot;: 28, &quot;groups&quot;: 4, &quot;mode&quot;: &quot;share&quot;, &quot;answer&quot;: 7}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 4, &quot;hit&quot;: [7, 4]}]\"></div>",
+"l": "g3-factor-pairs",
+"q": "youdo-0",
+"write": {
+"answer": "4 × 7 = 28. The missing number is 7.",
+"goal": "We find: 4 × ? = 28.",
+"say": [
+"Say: 4 times what number is 28?",
+"Count in 4s: 4, 8, 12, 16, 20, 24, 28.",
+"That is 7 fours. So 4 × 7 = 28."
+],
+"steps": [
+"Say: 4 times what number is 28?",
+"Count in 4s: 4, 8, 12, 16, 20, 24, 28.",
+"That is 7 fours. So 4 × 7 = 28."
+],
+"why": "28 ÷ 4 = 7, so 4 × 7 = 28."
+}
 }
 }
