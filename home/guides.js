@@ -9,7 +9,8 @@
      turn, with the words from home/howto.js PAGES (one place for the words). A part that is not on the screen just shows
      the card in the middle. "See as a list" opens the old panel; "Full guide" opens the matching guide above.
    Rules in the words (home/when.js RULE, Tim 20 Dec): required = the strand assessment before a strand is first taught and the
-   domain assessment at the end of each domain; the rest are suggested. Intervention = more than 2 years behind AND cannot
+   domain assessment at the end of each domain; Intervention groups also take the strand retest (Form B) then (Tim 25 Dec); the rest
+   are suggested. Intervention = more than 2 years behind AND cannot
    access grade level. 1 to 3 groups. Tim 21 Dec: give the strand assessment BEFORE making groups (same order as Your path).
    No student data: nothing is saved. Loaded by home/howto.js (one script tag on each page). */
 (function () {
@@ -33,8 +34,8 @@
     assess: chip('st', 'Strand assessment', 1, 'Before the strand is first taught') + three,
     pathway: '<div class="awg-seg"><span class="on">Grade level<small>Most groups</small></span><span>Intervention<small>More than 2 years behind</small></span></div>',
     follow: '<div class="awg-small awg-mono">Grade level</div><div class="awg-bar"><i style="width:55%"></i></div><div class="awg-small">Lesson 6 of 11 \u00b7 to the end of the unit</div>' +
-      '<div class="awg-small awg-mono" style="margin-top:8px">Intervention</div><div class="awg-small">Until the grade level group finishes, then reassess.</div>',
-    reassess: chip('dm', 'Domain assessment', 1) + '<div class="awg-loop">Look at the results <b>\u203a</b> keep or change groups <b>\u203a</b> back to step 2</div>',
+      '<div class="awg-small awg-mono" style="margin-top:8px">Intervention</div><div class="awg-small">Until the grade level group finishes, then both tests.</div>',
+    reassess: chip('st', 'Strand retest', 1) + chip('dm', 'Domain assessment', 1) + '<div class="awg-loop">Then check your groups</div>',
     today: '<div class="awg-tile"><span class="n" style="background:#7A9AC2">6</span><div><span class="awg-mono awg-small">Today \u00b7 Week 15</span><b>Unit fractions on a number line</b></div><span class="t">Teach</span></div>',
     teach: '<div class="awg-player"><span class="sec">I Do</span><span class="circ">1</span><span class="q">What fraction is shaded?</span></div>',
     mark: '<div class="awg-arow"><span class="awg-k">Taught \u2713</span><span class="awg-w">Skip</span></div><div class="awg-small">The next lesson moves up to Today.</div>',
@@ -42,7 +43,7 @@
     unitpre: chip('un', 'Unit pre assessment', 0, 'On the first day of the unit.'),
     unitend: chip('un', 'Unit post assessment', 0, 'On the last lesson day of the unit.'),
     domend: chip('dm', 'Domain assessment', 1, 'Version A for everyone. Version B to retake.') + '<div class="awg-small"><b>Then:</b> a new domain. Back to step 2 of Your path.</div>',
-    again: chip('st', 'Strand assessment again', 0, 'After the domain assessment.')
+    again: chip('st', 'Strand retest', 1, 'Intervention groups: Form B, the day before the domain assessment.')
   };
 
   // ---------- the three guides (go: where Go there takes you; where: the words on the checklist)
@@ -53,22 +54,22 @@
       ['Give the assessment', 'Give the strand assessment before the strand is first taught. It is required. It shows where each student starts.', 'assess', ASSESS, 'Assessments'],
       ['Make your groups', 'Look at the results for natural groups. Think about class dynamics. 1 to 3 groups is best. Whole class is fine when it works.', 'groups', TRACK, 'My Teaching'],
       ['Choose their pathway', 'Grade level for most groups. Intervention only for students more than 2 years behind AND who cannot access grade level.', 'pathway', HOME, 'Home \u00b7 Set up my groups, step 4'],
-      ['Follow to the end', 'Grade level: teach to the end of the unit. Intervention: teach until the grade level group finishes, then retake the strand assessment. If every group is on Intervention, teach until the Intervention schedule for that strand ends.', 'follow', TRACK, 'My Teaching'],
-      ['Reassess', 'Give the domain assessment (required). Give the strand assessment again. Look at your groups again and change them if needed.', 'reassess', ASSESS, 'Assessments']] },
-    units: { n: 2, title: 'Move through a unit', tab: 'Moving through units', note: 'Intervention groups: teach the lessons in order, first to last. Teach until the grade level group finishes, then retake the strand assessment. If every group is on Intervention, teach until the Intervention schedule ends.', steps: [
+      ['Follow to the end', 'Grade level: teach to the end of the unit. Intervention: teach until the grade level group finishes, then give both tests. If every group is on Intervention, teach until the Intervention schedule for that strand ends.', 'follow', TRACK, 'My Teaching'],
+      ['Reassess', 'Give every group the domain assessment. Intervention groups also take the strand retest (Form B). Both are required. Then look at your groups again.', 'reassess', ASSESS, 'Assessments']] },
+    units: { n: 2, title: 'Move through a unit', tab: 'Moving through units', note: 'Intervention groups: teach the lessons in order, first to last. Teach until the grade level group finishes, then give the strand retest (Form B) and the domain assessment. If every group is on Intervention, teach until the Intervention schedule ends.', steps: [
       ['Open today\u2019s lesson', 'My Teaching shows each group. Today\u2019s lesson is the big tile.', 'today', TRACK, 'My Teaching'],
       ['Teach it', 'Press Teach. The lesson opens on the board, part by part.', 'teach', TRACK, 'Lesson player'],
       ['Mark it Taught', 'When you finish, press Taught. Or press Skip. The next lesson moves up.', 'mark', TRACK, 'My Teaching'],
       ['Weekly quiz', 'On the review day. It catches gaps early. It is suggested.', 'quiz', TRACK, 'My Teaching \u00b7 Upcoming assessment'],
       ['End of the unit', 'Give the unit post assessment on the last lesson day. It is suggested.', 'unitend', TRACK, 'My Teaching \u00b7 Upcoming assessment'],
-      ['End of the domain', 'Give the domain assessment. It is required. Then start the next domain at step 2 of Your path.', 'domend', TRACK, 'My Teaching \u00b7 Upcoming assessment']] },
-    assess: { n: 3, title: 'When to give assessments', tab: 'When to take assessments', note: 'Your Upcoming assessment shows in My Teaching. Every assessment has Paper, On the board and Key.', req: [1, 0, 0, 0, 1, 0], steps: [
+      ['End of the domain', 'Give the domain assessment. It is required. Intervention groups also take the strand retest (Form B). Then start the next domain at step 2 of Your path.', 'domend', TRACK, 'My Teaching \u00b7 Upcoming assessment']] },
+    assess: { n: 3, title: 'When to give assessments', tab: 'When to take assessments', note: 'Your Upcoming assessment shows in My Teaching. Every assessment has Paper, On the board and Key.', req: [1, 0, 0, 0, 1, 1], steps: [
       ['Strand assessment', 'Before the strand is first taught. Often day 1 of a domain.', 'assess', ASSESS, 'Assessments'],
       ['Unit pre assessment', 'On the first day of the unit.', 'unitpre', ASSESS, 'Assessments'],
       ['Weekly quiz', 'On the review day. Skipped in an assessment week.', 'quiz', ASSESS, 'Assessments'],
       ['Unit post assessment', 'On the last lesson day of the unit.', 'unitend', ASSESS, 'Assessments'],
-      ['Domain assessment', 'At the end of the domain. Version A for everyone, Version B to retake.', 'domend', ASSESS, 'Assessments'],
-      ['Strand assessment again', 'After the domain assessment, to see growth.', 'again', ASSESS, 'Assessments']] }
+      ['Strand retest (Intervention)', 'Intervention groups: Form B, the day before the domain assessment. Suggested for other groups, to see growth.', 'again', ASSESS, 'Assessments'],
+      ['Domain assessment', 'At the end of the domain. Version A for everyone, Version B to retake.', 'domend', ASSESS, 'Assessments']] }
   };
   const KEYS = Object.keys(GUIDES);
   // the ready-made PDFs (poster + checklist), made from guides.html?print=<key> (see pd/onboarding)

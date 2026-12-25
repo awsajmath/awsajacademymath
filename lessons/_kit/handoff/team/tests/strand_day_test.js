@@ -14,7 +14,7 @@ const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8841), BASE =
 let passes = 0, fails = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
 const DAY = '2026-12-06', OA = '2026-12-16';
-const RULE = 'Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. The rest are suggested.';
+const RULE = 'Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. Intervention groups also take the strand retest (Form B) at the end of the domain. The rest are suggested.';
 const G = (id, o) => Object.assign({ id, color: '#E86A5C', since: '2026-12-01', dom: '', marks: {}, given: {}, moved: {}, keep: {}, stop: {}, ok: { 'd:1': 1 }, strand: '', start: '', follow: '' }, o);
 const STORE = { v: 1, name: 'Test', grades: ['G3'], groups: [G('gT', { name: 'Tigers', path: 'grade', grade: 'G3', pace: 'Standard' })] };
 const CLASS = { name: 'Test', grades: ['G3'], grade: 'G3', pace: 'Standard', iv: { strand: '', rung: 'G2', pace: 'Standard', start: 'W13' }, assess: { strand: true, unit: true, intervention: true, quiz: true, ccss: true }, groups: [], taught: { grade: null, iv: null }, teach: 'grade', ivg: {} };

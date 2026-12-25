@@ -173,7 +173,8 @@
     grade: ['Start of each strand\'s first unit in a domain: the strand assessment (Form A or Form B). The unit pre-assessment on the unit\'s first day (day 2 when the strand assessment is on day 1), in the version that matches the pacing (Standard, Priority or Essential).',
             'End of each week: the weekly quiz. Last day of the unit: the unit post-assessment. End of the domain: the domain assessment, Version A for everyone and Version B to retake.'],
     intervention: ['Once per strand, at the start: the strand assessment (Form A or Form B). It shows the grade where each student starts.',
-                   'Each grade: the step check Before on the first day, a weekly quiz on each review day, After A on the last day, and After B only for students who missed After A.']
+                   'Each grade: the step check Before on the first day, a weekly quiz on each review day, After A on the last day, and After B only for students who missed After A.',
+                   'End of the domain, both required: the strand retest (Form B), then the grade level domain assessment.']
   };
 
   /* ---------- one look for every assessment on the site (Tim, 30 Nov: layout E with F's checklist) ----------
@@ -304,7 +305,7 @@
   /* ---------- one name per assessment (Tim, 19 Dec, mockup 05 B): a coloured chip with a black hover tip (gold title),
      and one "Assessment names" key card. Teacher words: "Strand assessment", never "strand test" or "placement test". */
   const NAMES = {
-    strand: ['Strand assessment', 'STRAND ASSESSMENT', "First day of a strand's first unit. Form A or Form B.", 'Use the score to place each student on the right step.'],
+    strand: ['Strand assessment', 'STRAND ASSESSMENT', "First day of a strand's first unit. Form A or Form B.", 'Use the score to place each student on the right step. Intervention groups take Form B again at the end of the domain.'],
     unit: ['Unit pre/post', 'UNIT PRE/POST', "Pre on the unit's first day, post on its last day.", 'Reteach the gaps, then see the growth.'],
     quiz: ['Weekly quiz', 'WEEKLY QUIZ', 'End of each week, 4 questions.', 'Catch gaps early.'],
     domain: ['Domain assessment', 'DOMAIN ASSESSMENT', 'End of the domain. Version A for everyone, Version B to retake.', 'See what each student kept from the domain.'],
