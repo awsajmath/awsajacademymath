@@ -17,10 +17,11 @@ class Arr(I):
     def ask(s, draw): return f'{s.dgiven()} Find how many dots there are{" in all" if s.lev else ""}.' if draw else f'Look at the {s.w}s. Find how many dots there are in all.' if s.lev else f'Count the {s.w}s. Find how many dots there are.'
     def fin(s, a=None): return f'There are {a or s.a} in all'
     def claim(s, a): return f'there are {a}'
-    def how(s): return [f'Count the {s.w}s: [[{s.g}]]', (f'Count the dots in 1 {s.w}: [[{s.e}]]' if s.lev else f'Dots in 1 {s.w}: [[{s.e}]]'), f'Add: {s.eq} = [[{s.num}]]'] + ([f'Multiply: {s.g} × {s.e} = [[{s.num}]]'] if s.lev else [])
-    def solve(s): return f'Solve: {s.g} × {s.e} = [[{s.num}]] dots'
-    def say(s): return f'There are {s.g} {s.w}s. There are {s.e} dots in each {s.w}. / I count in {s.e}s.'
-    def cv(s): return ([f'Put {s.e} counters in 1 {s.w}.', f'Make {s.g} {s.w}s like this.', f'Count in {s.e}s.'], [f'Circle each {s.w}.', f'Write {s.e} next to each {s.w}.', f'Count in {s.e}s.'])
+    def how(s): return [f'Count the {s.w}s: [[{s.g}]]', f'Count 1 {s.w}: [[{s.e}]] dots', f'Add: {s.eq} = [[{s.num}]]' if not s.lev else f'Add or multiply: {s.eq} = [[{s.num}]]']
+    def did(s): return svg(130, s.pic(ring=True))
+    def solve(s): return f'Solve it yourself: {s.g} × {s.e} = [[{s.num}]] dots'
+    def say(s): return f'There are {s.g} {s.w}s. There are {s.e} dots in each {s.w}. / I count by {s.e}s.'
+    def cv(s): return ([f'Put {s.e} counters in 1 {s.w}.', f'Make {s.g} {s.w}s like this.', f'Count by {s.e}s.'], [f'Circle each {s.w}.', f'Write {s.e} next to each {s.w}.', f'Count by {s.e}s.'])
     def tools(s): return [dict(k='array', rows=s.g, cols=s.e), dict(k='equalgroups', groups=s.g, each=s.e, total=s.num), ex(s.eq)]
     def pic(s, H=130, col=False, **k): return rows(s.R, s.C, 4, H - 8, **(dict(c='', by=s.by) if col else dict(c='#fff', by=s.by)), **k)
     def plain(s): return svg(130, s.pic())
@@ -41,26 +42,28 @@ class Short(Arr):
     def ok(s): return s.R > 1 and s.C > 2 and s.C - s.m > 0
     def ask(s, draw): return 'Finish the last row. Find how many dots you draw.' if draw else 'Find how many more dots the last row needs.'
     def fin(s, a=None): return f'The last row needs {a or s.a}'
-    def how(s): return [f'A full row: [[{s.C}]]', f'The last row: [[{s.C - s.m}]]', f'Count on to {s.C}: [[{s.m}]]']
+    def how(s): return [f'Count a full row: [[{s.C}]]', f'Count the last row: [[{s.C - s.m}]]', f'Draw more: [[{s.m}]] more']
+    def did(s): return svg(130, s.pic(loop=(0, BL)))
     def say(s): return f'A full row has {s.C} dots. The last row has {s.C - s.m}. / I count on to {s.C}.'
     def cv(s): return ([f'Make rows of {s.C} counters.', f'Put {s.C - s.m} in the last row.', 'Add counters. Make the rows equal.'], ['Look at the row above.', 'Draw a dot under each dot.', 'Count the new dots.'])
     def tools(s): return [dict(k='partwhole', whole=s.C, parts=[s.C - s.m, '?'], answer=s.m), bars([s.C - s.m, '?'], s.C, s.m)]
     def skip(s): return tuple((s.R - 1, j) for j in range(s.C - s.m, s.C))
-    def pic(s, H=130, col=False, more=False):
+    def pic(s, H=130, col=False, more=False, loop=None):
         o = rows(s.R, s.C, 4, H - 8, skip=s.skip(), **dict(c='' if col else '#fff'))
         if more: k = min(208 / s.C, (H - 8) / s.R, 34); o += ''.join(f'<circle cx="{110 + (j - (s.C - 1) / 2) * k:.1f}" cy="{4 + (H - 8) / 2 + (i - (s.R - 1) / 2) * k:.1f}" r="{k * .37:.1f}" fill="{HH}" stroke="{RE}" stroke-width="2.4"/>' for i, j in s.skip())
+        if loop: i, c = loop; k = min(208 / s.C, (H - 8) / s.R, 34); n = s.C if i == 0 else s.C - s.m; o += f'<rect x="{110 - s.C / 2 * k + 1:.1f}" y="{4 + (H - 8) / 2 + (i - s.R / 2) * k + 1:.1f}" width="{n * k - 2:.1f}" height="{k - 2:.1f}" rx="{k * .4:.1f}" fill="none" stroke="{c}" stroke-width="2.6"/>'
         return o
     def blank(s): return s.plain()
     def key(s): return svg(130, s.pic(more=True))
     def figs(s): return svg(150, s.pic(150)), svg(150, s.pic(120, more=True) + cap(f'{s.C - s.m} and {s.m} make {s.C}', 145, z=18, lit=True))
     def show(s): return 'Make all the rows {y:equal}.'
-    def cards(s): return [('Count a full row', f'A full row has {{b:{s.C} dots}}.', s.pic(140, True)), ('Count the last row', f'The last row has {{o:{s.C - s.m}}}. It is not equal.', cap(f'{s.C}', 56, BL, 36) + cap(f'{s.C - s.m}', 108, OR, 36)), ('Draw more', f'Draw {{y:{s.a}}}. Now the rows are equal. {{g:✓}}', s.pic(140, more=True))], 'An array has <b>equal</b> rows.', f'“A full row has {s.C}. The last row has {s.C - s.m}. It needs {s.m} more.”'
+    def cards(s): return [('Count a full row', f'A full row has {{b:{s.C} dots}}.', s.pic(140, loop=(0, BL))), ('Count the last row', f'The last row has {{o:{NB(s.C - s.m, "dot")}}}. It is not equal.', s.pic(140, loop=(s.R - 1, OR))), ('Draw more', f'Draw {{y:{s.a}}}. Now the rows are equal. {{g:✓}}', s.pic(140, more=True))], 'An array has <b>equal</b> rows.', f'“A full row has {s.C}. The last row has {s.C - s.m}. It needs {s.m} more.”'
 class Two(Arr):
     """1 array, 2 multiplications"""
     def __init__(s, R, C): Arr.__init__(s, R, C); s.k = ('tw', R, C); s.title = '1 array, 2 facts'; s.a = f'{R} × {C} = {s.num}, {C} × {R} = {s.num}'
     def ask(s, draw): return f'{s.dgiven()} Write 2 multiplications.' if draw else 'Write 2 multiplications for this array.'
     def fin(s, a=None): return f'The 2 multiplications are {a or s.a}'
-    def how(s): return [f'{s.R} rows of {s.C}: {s.R} × {s.C} = [[{s.num}]]', f'Columns: [[{s.C}]] columns of {s.R}', f'{s.C} × {s.R} = [[{s.num}]]']
+    def how(s): return [f'Look at the rows: [[{s.R}]] rows of [[{s.C}]]', f'Look at the columns: [[{s.C}]] columns of [[{s.R}]]', f'Write both: {s.R} × {s.C} = [[{s.num}]] and {s.C} × {s.R} = [[{s.num}]]']
     def sq(s): return f'{s.R} × {s.C} = ?'
     def say(s): return f'I see {s.R} rows of {s.C}. I see {s.C} columns of {s.R}. / The total is the same.'
     def cv(s): return ([f'Make {s.R} rows of {s.C} counters.', 'Turn your paper. Now the rows are columns.', 'Count again. The total is the same.'], ['Circle the rows. Write a multiplication.', 'Circle the columns. Write a multiplication.', 'Check: the totals match.'])
@@ -68,7 +71,7 @@ class Two(Arr):
     def key(s): return svg(130, s.pic(col=True))
     def figs(s): return svg(150, s.pic(150)), svg(150, s.pic(120, True, ring=True) + cap(f'{s.R} × {s.C} = {s.C} × {s.R} = {s.num}', 145, z=17, lit=True))
     def show(s): return f'{{b:{s.R} rows}} and {{o:{s.C} columns}}'
-    def cards(s): return [('Look at the rows', f'{{b:{s.R} rows}} of {s.C}: {s.R} × {s.C} = {{y:{s.num}}}.', s.pic(140, True, ring=True)), ('Look at the columns', f'{{o:{s.C} columns}} of {s.R}: {s.C} × {s.R} = {{y:{s.num}}}.', rows(s.R, s.C, 4, 132, c='', by='c')), ('Write both', 'The total is the same. {g:✓}', cap(f'{s.R} × {s.C} = {s.num}', 56, z=30, lit=True) + cap(f'{s.C} × {s.R} = {s.num}', 108, z=30, lit=True))], 'The array did not change. So the total is the same.', f'“{s.R} rows of {s.C} make {s.num}. {s.C} columns of {s.R} make {s.num}.”'
+    def cards(s): return [('Look at the rows', f'{{b:{s.R} rows}} of {s.C}: {s.R} × {s.C} = {{y:{s.num}}}.', s.pic(140, True, ring=True)), ('Look at the columns', f'{{o:{s.C} columns}} of {s.R}: {s.C} × {s.R} = {{y:{s.num}}}.', rows(s.R, s.C, 4, 132, c='', by='c', ring=True)), ('Write both', 'The total is the same. {g:✓}', cap(f'{s.R} × {s.C} = {s.num}', 56, z=30, lit=True) + cap(f'{s.C} × {s.R} = {s.num}', 108, z=30, lit=True))], 'The array did not change. So the total is the same.', f'“{s.R} rows of {s.C} make {s.num}. {s.C} columns of {s.R} make {s.num}.”'
 class Many(Arr):
     """the total and 1 row are known: how many rows?"""
     def __init__(s, R, C): Arr.__init__(s, R, C); s.T = R * C; s.num = R; s.a = f'{R} rows'; s.eq = f'{s.T} ÷ {C}'; s.k = ('my', R, C); s.title = 'Find how many rows'
@@ -76,8 +79,9 @@ class Many(Arr):
     def cnt(s): return [s.C * (i + 1) for i in range(s.R)]
     def ask(s, draw): return f'Draw an array of {s.T} dots. Put {s.C} dots in each row. Find how many rows there are.' if draw else f'An array has {s.T} dots in all. This is 1 row. Find how many rows there are.'
     def fin(s, a=None): return f'There are {a or s.a}'
-    def how(s): return [f'Dots in 1 row: [[{s.C}]]', f'Count in {s.C}s to {s.T}: {"".join(str(x) + ", " for x in s.cnt()[:-1])}[[{s.T}]]', f'Count how many {s.C}s: [[{s.R}]] rows']
-    def say(s): return f'1 row has {s.C} dots. There are {s.T} in all. / I count in {s.C}s and stop at {s.T}.'
+    def how(s): return [f'Look at 1 row: [[{s.C}]] dots', f'Count by {s.C}s: {"".join(str(x) + ", " for x in s.cnt()[:-1])}[[{s.T}]]', f'Count the rows: [[{s.R}]]']
+    def did(s): return I.did(s)
+    def say(s): return f'1 row has {s.C} dots. There are {s.T} in all. / I count by {s.C}s and stop at {s.T}.'
     def cv(s): return ([f'Take {s.T} counters.', f'Make rows of {s.C}.', 'Count the rows.'], [f'Draw 1 row of {s.C} dots.', f'Draw more rows. Stop at {s.T} dots.', 'Count the rows.'])
     def tools(s): return [dict(k='array', rows=s.R, cols=s.C), dict(k='equalgroups', groups=s.R, each=s.C, total=s.T), tab(s.R, s.C)]
     def plain(s): return svg(130, rows(1, s.C, 4, 122, c='#fff'))
@@ -85,7 +89,7 @@ class Many(Arr):
     def key(s): return svg(130, s.pic(col=True) if s.C * min(208 / s.C, 122 / s.R, 34) > 170 else s.pic(col=True) + s.nums(130))
     def figs(s): return svg(150, rows(1, s.C, 4, 142, c='#fff')), svg(150, s.pic(120, True) + cap(f'{s.R} rows of {s.C} make {s.T}', 145, z=18, lit=True))
     def show(s): return f'{{r:{s.T} dots}}, {{o:{s.C} in each row}}'
-    def cards(s): return [('Look at 1 row', f'1 row has {{o:{s.C} dots}}. There are {{r:{s.T}}} in all.', rows(1, s.C, 4, 132)), (f'Count in {s.C}s', f'Stop at {{r:{s.T}}}: {", ".join(map(str, s.cnt()))}.', s.pic(140, True)), ('Count the rows', f'There are {{y:{s.a}}}. {{g:✓}}', big2(f'{s.R} × {s.C} = {s.T}', f'{s.R} rows'))], f'{s.T} is all the dots. It is not the number of rows.', f'“I count in {s.C}s: {", ".join(map(str, s.cnt()))}. There are {s.R} rows.”'
+    def cards(s): return [('Look at 1 row', f'1 row has {{o:{s.C} dots}}. There are {{r:{s.T}}} in all.', rows(1, s.C, 4, 132)), (f'Count by {s.C}s', f'Stop at {{r:{s.T}}}: {", ".join(map(str, s.cnt()))}.', s.pic(140, True)), ('Count the rows', f'There are {{y:{s.a}}}. {{g:✓}}', big2(f'{s.R} × {s.C} = {s.T}', f'{s.R} rows'))], f'{s.T} is all the dots. It is not the number of rows.', f'“I count by {s.C}s: {", ".join(map(str, s.cnt()))}. There are {s.R} rows.”'
 
 # ------------------------------------------------------------------ the rule in an In and Out table
 W_ = {'+': 'add', '−': 'subtract', '×': 'multiply by', '÷': 'divide by'}
@@ -104,8 +108,8 @@ class Rule(I):
     def fin(s, a=None): return f'The rule is {a or s.a}'
     def claim(s, a): return f'the rule is {a}'
     def bigger(s): return s.O[0] > s.I[0]
-    def how(s): return [f'Look: does the number go up or down? [[{"Up" if s.bigger() else "Down"}]]', f'{s.I[0]} {s.o} [[{s.n}]] = {s.O[0]}', f'Check: {s.I[-1]} {s.o} {s.n} = [[{s.O[-1]}]]', f'The rule: [[{s.a}]]']
-    def solve(s): return f'Check {s.I[1]}: {s.I[1]} {s.o} [[{s.n}]] = {s.O[1]}'
+    def how(s): return [f'Look at each pair: up or down? [[{"Up" if s.bigger() else "Down"}]]', f'Try a rule: {s.I[0]} {s.o} [[{s.n}]] = {s.O[0]}', f'Check every pair: {s.I[-1]} {s.o} {s.n} = [[{s.O[-1]}]]. The rule is [[{s.a}]]']
+    def solve(s): return f'Solve it yourself: {s.I[1]} {s.o} [[{s.n}]] = {s.O[1]}'
     def say(s): return f'{s.I[0]} goes in. {s.O[0]} comes out. I try: {s.a}. / Then I check every pair.'
     def cv(s): return ([f'Take {s.I[0]} counters for the first input.', f'Make it {s.O[0]}. Did you add, take away, or make equal groups?', 'Try the same with the next input.'], ['Write the In and Out numbers in a table.', 'Write what changes each input.', 'Check that it is the same for every pair.'])
     def tools(s):
@@ -134,7 +138,7 @@ class Use(Rule):
     def ask(s, draw): return f'The rule is {s.r}. Draw an In and Out table. In: {", ".join(map(str, s.I))}. Fill in every Out. Find the last Out.' if draw else f'The rule is {s.r}. Find the missing number.'
     def full(s, draw): return f'{s.a}. Out: {", ".join(map(str, s.O))}.' if draw else s.a
     def fin(s, a=None): return f'The missing number is {a or s.a}'
-    def how(s): return [f'Check the rule: {s.I[0]} {s.o} {s.n} = [[{s.O[0]}]]', f'Look at the last In: [[{s.I[-1]}]]', f'Use the rule: {s.eq} = [[{s.num}]]']
+    def how(s): return [f'Read the rule: {s.r}. {s.I[0]} {s.o} {s.n} = [[{s.O[0]}]]', f'Use the rule: {s.eq} = [[{s.num}]]', f'Fill in the table: write [[{s.num}]]']
     def say(s): return f'The rule is {s.r}. The last number in is {s.I[-1]}. / I do {s.eq}.'
     def cv(s): return ([f'Take {s.I[-1]} counters.', f'Do the rule: {s.r}.', 'Count the counters now.'], ['Write the rule at the top.', f'Write {s.eq}.', 'Work it out. Write it in the Out row.'])
     def tools(s):
