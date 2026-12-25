@@ -85,7 +85,7 @@ def CVn(s):
     n, W = num(s), pls(noun(s))
     if not n: return ['Put out no counters.', 'Look. There is nothing.', 'Say: zero.'], [f'Look for {W}.', 'There is nothing.', 'Point to 0.']
     if n > 10: return [f'Make {n // 10 * 10} first.', f'Add the others. Count on to {n}.', f'Say: {n}.'], ['Look at the full rows.', f'Count on to {n}.', f'Point to {n}.']
-    return [f'Take {n} counters.', f'Touch and count: 1 to {n}.', f'Say: {pl(n, noun(s))}.'], [f'Draw {pl(n, "dot")}.', 'Put a tick on each dot.', f'Point to {n}.']
+    return [f'Take {n} counters.', f'Touch and count: 1 to {n}.', f'Say: {pl(n, noun(s))}.'], [f'Draw {pl(n, "dot")}.', 'Put a check mark on each dot.', f'Point to {n}.']
 BE = lambda n: 'is' if n == 1 else 'are'
 VB = {'p': 'Look at', 'd': 'Find the parts of'}
 

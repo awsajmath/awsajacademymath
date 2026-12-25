@@ -54,7 +54,7 @@ def rows(L, z, h, per=5, y0=0, col=None, num=None, x0=0, W=220):
 def one2(n): return ', '.join(map(str, range(1, n + 1)))
 PK = [1]            # 0 while the Kindergarten and Grade 1 lessons of this file are made: Pre-K (pn_, pa_) calls these makers too, and its lessons keep their words
 tk = lambda *t: tuple(x if PK[0] else y for x, y in t) if len(t) > 1 else t[0][0 if PK[0] else 1]
-CV = lambda n, W: ([f'Take {n} counters.', f'Touch and count: 1 to {n}.', f'Say: {n} {W}.'], [f'Draw {n} dots.', tk(('Put a tick on each dot.', 'Put a check on each dot.')), f'Write {n}.'])
+CV = lambda n, W: ([f'Take {n} counters.', f'Touch and count: 1 to {n}.', f'Say: {n} {W}.'], [f'Draw {n} dots.', tk(('Put a check mark on each dot.', 'Put a check on each dot.')), f'Write {n}.'])
 
 # ---------------------------------------------------------------- count
 def count(k, n, r, done=0):
@@ -119,7 +119,7 @@ def hoop(sp, c, col=RE):
 def circ(k, c, n, done=0, left=False):
     W = pls(k); m = n - c; sp = rows([k] * n, 0, 112, y0=6, x0=6, W=208); a = things([k] * n, sp, z=33); b = things([k] * n, sp, z=33, col={i: YE if i < c else (LO if left else '#fff') for i in range(n)}, num={i: i + 1 for i in range(c)} if not left else {i: i - c + 1 for i in range(c, n)}, post=hoop(sp, c))
     if not left: return mk(f'Circle {c} {W}.', tk(([f'Count: [[{one2(c)}]]', f'Stop at [[{c}]].', 'Draw 1 big circle around them.'], ['Start to count: [[1]]', f'Stop at {c}: [[{one2(c)}]]', 'Circle them: draw 1 circle'])), f'1 circle around any {c} {W}', [dict(k='objects', kind=k if k in TK else 'ball', n=n), dict(k='counters', n=n)], (f'I count {c}. Then I stop. / I do not count the others.', f'I circle [{c}] {W}.'), ([f'Put out {n} counters.', f'Move {c} away. Count them.', f'Stop at {c}.'], ['Touch and count.', f'Stop at {c}.', 'Draw a circle around them.']), (a, b), things([k] * n, sp, z=33, col={0: YE}, num={0: 1}) if done and not PK[0] else a, b, str(c), done=done)
-    return mk(f'Circle {c} {W}. How many {W} are not in the circle?', [f'Look at the circle: draw it around [[{c}]]', f'Look outside: count [[{one2(m)}]]', f'Write the number: [[{m}]]'], str(m), [dict(k='partwhole', whole=n, parts=[c, '?']), dict(k='tenframe', count=c)], (f'I circle {c}. / I count the others.', f'[{m}] {W} are not in the circle.'), ([f'Put out {n} counters.', f'Move {c} away.', f'Count what is left: {m}.'], [f'Circle {c}.', *tk(('Put a tick on the others.', 'Put a check on the others.'), (f'Count the ticks: {m}.', f'Count the checks: {m}.'))]), (a, b), a, b, str(m), sum_=(f'{c} + ___ = {n}', str(m), f'{m} {W} are not in the circle.'), done=done)
+    return mk(f'Circle {c} {W}. How many {W} are not in the circle?', [f'Look at the circle: draw it around [[{c}]]', f'Look outside: count [[{one2(m)}]]', f'Write the number: [[{m}]]'], str(m), [dict(k='partwhole', whole=n, parts=[c, '?']), dict(k='tenframe', count=c)], (f'I circle {c}. / I count the others.', f'[{m}] {W} are not in the circle.'), ([f'Put out {n} counters.', f'Move {c} away.', f'Count what is left: {m}.'], [f'Circle {c}.', *tk(('Put a check mark on the others.', 'Put a check on the others.'), (f'Count the ticks: {m}.', f'Count the checks: {m}.'))]), (a, b), a, b, str(m), sum_=(f'{c} + ___ = {n}', str(m), f'{m} {W} are not in the circle.'), done=done)
 
 # ---------------------------------------------------------------- show with counters
 def need(k, n, r, done=0):
