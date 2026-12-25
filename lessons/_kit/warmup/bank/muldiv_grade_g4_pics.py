@@ -6,6 +6,11 @@ segment, data-obj on a counter), so the solvers can read what a picture shows.
 """
 import math
 import re
+import os
+import sys
+
+sys.path.append(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+import jump_heads  # noqa: E402
 
 FONT = 'font-family="Andika, sans-serif"'
 INK, BLUE, RED, ORANGE, GRID = '#222', '#1F4E8C', '#C62828', '#e07b00', '#b9c4d0'
@@ -150,7 +155,7 @@ def pv_hops(n, k, op, fs=26):
         ya, yb = y1 + rh + 2, y2 - 4
         mx, my = (xa + xb) / 2, (ya + yb) / 2 + 2
         b += (f'<path d="M{xa:.1f},{ya:.1f} Q{mx:.1f},{my + 18:.1f} {xb:.1f},{yb:.1f}" fill="none" stroke="{ORANGE}" stroke-width="3"/>'
-              f'<polygon points="{xb - 6:.1f},{yb - 9:.1f} {xb + 6:.1f},{yb - 9:.1f} {xb:.1f},{yb + 1:.1f}" fill="{ORANGE}"/>')
+              f'<polygon points="{jump_heads.points(xa, ya, mx, my + 18, xb, yb, 3)}" fill="{ORANGE}"/>')
     b += text(W / 2, y1 + rh + 34, f'{op} {10 ** k:,}', fs, ORANGE).replace('<text ', '<text paint-order="stroke" stroke="#fff" stroke-width="6" ', 1)
     return svg(W, H, b)
 
@@ -282,9 +287,8 @@ def int_line(lo, hi, label_every=1, jumps=(), dots_at=(), w=420, fs=22):
     for a, c, lab in jumps:
         xa, xc = X(a), X(c)
         mid = (xa + xc) / 2
-        sg = 1 if c > a else -1
         b += (f'<path d="M{xa:.1f},{y - 4} Q{mid:.1f},{y - 52} {xc:.1f},{y - 4}" fill="none" stroke="{ORANGE}" stroke-width="3" data-jump="{a},{c}"/>'
-              f'<polygon points="{xc:.1f},{y - 2} {xc - sg * 11:.1f},{y - 12} {xc - sg * 2:.1f},{y - 15}" fill="{ORANGE}"/>')
+              f'<polygon points="{jump_heads.points(xa, y - 4, mid, y - 52, xc, y - 4, 3)}" fill="{ORANGE}"/>')
         if lab: b += text(mid, y - 32, lab, fs * .9, ORANGE)
     return svg(w, y + fs + 22, b)
 
@@ -429,9 +433,8 @@ def jump_line(a, jumps, fs=24, w=360):
         xa, xc = X(p), X(q)
         mid = (xa + xc) / 2
         hgt = 48 if abs(xc - xa) > 60 else 26
-        sg = 1 if q > p else -1
         b += (f'<path d="M{xa:.1f},{y - 4} Q{mid:.1f},{y - hgt * 1.6:.1f} {xc:.1f},{y - 4}" fill="none" stroke="{ORANGE}" stroke-width="3" data-j="{d}"/>'
-              f'<polygon points="{xc:.1f},{y - 2} {xc - sg * 11:.1f},{y - 12} {xc - sg * 2:.1f},{y - 15}" fill="{ORANGE}"/>'
+              f'<polygon points="{jump_heads.points(xa, y - 4, mid, y - hgt * 1.6, xc, y - 4, 3)}" fill="{ORANGE}"/>'
               + text(mid, y - hgt * .8 - 6, lab, fs * .9, ORANGE))
         b += f'<line x1="{xc:.1f}" y1="{y - 11}" x2="{xc:.1f}" y2="{y + 11}" stroke="{INK}" stroke-width="2.6"/>'
     xe = X(pts[-1])

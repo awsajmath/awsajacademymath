@@ -2799,9 +2799,9 @@
       "K"
      ],
      "skills": [
-      "Add across a 10",
-      "Fact families - addition and subtraction bonds within 20",
-      "Add and subtract 1s",
+      "Bonds to 100 (tens)",
+      "Add by making 10",
+      "10 more, 10 less",
       "Compare number sentences"
      ],
      "items": 8,
@@ -2811,98 +2811,110 @@
      "standard": {
       "test_week": "W23",
       "lessons": [
+       "G1_Bonds_to_10",
        "G1_Bonds_to_100_tens",
+       "G1_Add_by_making_10",
        "G1_Add_to_the_next_10",
        "G1_Add_across_a_10",
        "G1_10_more_10_less",
        "G1_Add_and_subtract_10s",
-       "G1_Bonds_to_10",
        "G1_Fact_families_addition_and_subtraction_bonds_within_20",
        "G1_Related_facts",
        "G1_Add_and_subtract_1s",
-       "G1_Add_by_making_10",
        "G1_Add_three_1digit_numbers",
        "G1_Subtract_across_10",
+       "G1_Find_the_missing_number_within_20",
        "G1_Compare_number_sentences",
        "G1_Missing_number_problems",
+       "G1_Word_problems_join_and_take_away",
+       "G1_Word_problems_put_together_and_take_apart",
+       "G1_Word_problems_how_many_more_how_many_fewer",
        "G1_Word_problems_within_20_bar_models"
       ],
       "files": {
        "pre": {
         "paper": "g1-addition-and-subtraction/standard-pre.pdf",
         "key": "g1-addition-and-subtraction/standard-pre-key.pdf",
-        "items": 10,
-        "pages": 6
+        "items": 12,
+        "pages": 8
        },
        "post": {
         "paper": "g1-addition-and-subtraction/standard-post.pdf",
         "key": "g1-addition-and-subtraction/standard-post-key.pdf",
-        "items": 10,
-        "pages": 4
+        "items": 12,
+        "pages": 5
        }
       }
      },
      "priority": {
       "test_week": "W23",
       "lessons": [
+       "G1_Bonds_to_10",
        "G1_Bonds_to_100_tens",
+       "G1_Add_by_making_10",
        "G1_Add_to_the_next_10",
        "G1_Add_across_a_10",
        "G1_10_more_10_less",
        "G1_Add_and_subtract_10s",
-       "G1_Bonds_to_10",
        "G1_Fact_families_addition_and_subtraction_bonds_within_20",
        "G1_Related_facts",
        "G1_Add_and_subtract_1s",
-       "G1_Add_by_making_10",
        "G1_Add_three_1digit_numbers",
        "G1_Subtract_across_10",
+       "G1_Find_the_missing_number_within_20",
        "G1_Compare_number_sentences",
        "G1_Missing_number_problems",
+       "G1_Word_problems_join_and_take_away",
+       "G1_Word_problems_put_together_and_take_apart",
+       "G1_Word_problems_how_many_more_how_many_fewer",
        "G1_Word_problems_within_20_bar_models"
       ],
       "files": {
        "pre": {
         "paper": "g1-addition-and-subtraction/priority-pre.pdf",
         "key": "g1-addition-and-subtraction/priority-pre-key.pdf",
-        "items": 10,
-        "pages": 6
+        "items": 12,
+        "pages": 8
        },
        "post": {
         "paper": "g1-addition-and-subtraction/priority-post.pdf",
         "key": "g1-addition-and-subtraction/priority-post-key.pdf",
-        "items": 10,
-        "pages": 4
+        "items": 12,
+        "pages": 5
        }
       }
      },
      "essential": {
-      "test_week": "W23",
+      "test_week": "W24",
       "lessons": [
+       "G1_Bonds_to_10",
+       "G1_Add_by_making_10",
        "G1_Bonds_to_100_tens",
        "G1_Add_across_a_10",
        "G1_10_more_10_less",
        "G1_Add_and_subtract_10s",
-       "G1_Bonds_to_10",
        "G1_Fact_families_addition_and_subtraction_bonds_within_20",
        "G1_Add_and_subtract_1s",
-       "G1_Add_by_making_10",
        "G1_Subtract_across_10",
+       "G1_Find_the_missing_number_within_20",
        "G1_Compare_number_sentences",
-       "G1_Word_problems_within_20_bar_models",
-       "G1_Missing_number_problems"
+       "G1_Missing_number_problems",
+       "G1_Word_problems_join_and_take_away",
+       "G1_Word_problems_put_together_and_take_apart",
+       "G1_Word_problems_how_many_more_how_many_fewer",
+       "G1_Word_problems_within_20_bar_models"
       ],
       "files": {
        "pre": {
         "paper": "g1-addition-and-subtraction/essential-pre.pdf",
         "key": "g1-addition-and-subtraction/essential-pre-key.pdf",
-        "items": 9,
+        "items": 11,
         "pages": 7
        },
        "post": {
         "paper": "g1-addition-and-subtraction/essential-post.pdf",
         "key": "g1-addition-and-subtraction/essential-post-key.pdf",
-        "items": 9,
+        "items": 11,
         "pages": 4
        }
       }
@@ -3630,15 +3642,18 @@
      "skills": [
       "Add and subtract 1s",
       "Add and subtract 100s",
-      "Add up to four two-digit numbers"
+      "Add up to four two-digit numbers",
+      "Apply number bonds within 10"
      ],
-     "items": 9,
+     "items": 12,
      "thin": false
     },
     "versions": {
      "standard": {
       "test_week": "W09",
       "lessons": [
+       "G2_Add_within_20_pick_a_fast_way",
+       "G2_Subtract_within_20_think_of_the_add_fact",
        "G2_Add_and_subtract_1s",
        "G2_Add_and_subtract_10s",
        "G2_Add_and_subtract_100s",
@@ -3665,13 +3680,13 @@
        "pre": {
         "paper": "g2-addition-and-subtraction/standard-pre.pdf",
         "key": "g2-addition-and-subtraction/standard-pre-key.pdf",
-        "items": 8,
-        "pages": 7
+        "items": 10,
+        "pages": 8
        },
        "post": {
         "paper": "g2-addition-and-subtraction/standard-post.pdf",
         "key": "g2-addition-and-subtraction/standard-post-key.pdf",
-        "items": 8,
+        "items": 10,
         "pages": 3
        }
       }
@@ -3679,6 +3694,8 @@
      "priority": {
       "test_week": "W09",
       "lessons": [
+       "G2_Add_within_20_pick_a_fast_way",
+       "G2_Subtract_within_20_think_of_the_add_fact",
        "G2_Add_and_subtract_1s",
        "G2_Add_and_subtract_10s",
        "G2_Add_and_subtract_100s",
@@ -3699,13 +3716,13 @@
        "pre": {
         "paper": "g2-addition-and-subtraction/priority-pre.pdf",
         "key": "g2-addition-and-subtraction/priority-pre-key.pdf",
-        "items": 8,
-        "pages": 7
+        "items": 10,
+        "pages": 8
        },
        "post": {
         "paper": "g2-addition-and-subtraction/priority-post.pdf",
         "key": "g2-addition-and-subtraction/priority-post-key.pdf",
-        "items": 8,
+        "items": 10,
         "pages": 3
        }
       }
@@ -3714,11 +3731,13 @@
       "test_week": "W09",
       "lessons": [
        "G2_Apply_number_bonds_within_10",
+       "G2_Add_within_20_pick_a_fast_way",
+       "G2_Subtract_within_20_think_of_the_add_fact",
        "G2_Add_and_subtract_1s",
        "G2_Add_and_subtract_10s",
+       "G2_Add_and_subtract_100s",
        "G2_Add_1s_across_a_10",
        "G2_Subtract_1s_across_a_10",
-       "G2_Add_and_subtract_100s",
        "G2_Add_two_numbers_no_exchange",
        "G2_Subtract_two_numbers_no_exchange",
        "G2_Add_two_numbers_across_a_10",
@@ -3731,13 +3750,13 @@
        "pre": {
         "paper": "g2-addition-and-subtraction/essential-pre.pdf",
         "key": "g2-addition-and-subtraction/essential-pre-key.pdf",
-        "items": 8,
-        "pages": 7
+        "items": 10,
+        "pages": 8
        },
        "post": {
         "paper": "g2-addition-and-subtraction/essential-post.pdf",
         "key": "g2-addition-and-subtraction/essential-post-key.pdf",
-        "items": 8,
+        "items": 10,
         "pages": 3
        }
       }

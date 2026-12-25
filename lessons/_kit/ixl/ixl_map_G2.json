@@ -284,7 +284,8 @@
   },
   "45": {
    "l": [
-    "g2-doubling-and-halving"
+    "g2-doubling-and-halving",
+    "g2-add-within-20-pick-a-fast-way"
    ],
    "fit": "loose"
   },
@@ -302,7 +303,8 @@
   },
   "48": {
    "l": [
-    "g2-add-1s-across-a-10"
+    "g2-add-1s-across-a-10",
+    "g2-add-within-20-pick-a-fast-way"
    ],
    "fit": "close"
   },
@@ -314,19 +316,22 @@
   },
   "50": {
    "l": [
-    "g2-apply-number-bonds-within-10"
+    "g2-apply-number-bonds-within-10",
+    "g2-add-within-20-pick-a-fast-way"
    ],
    "fit": "close"
   },
   "51": {
    "l": [
-    "g2-add-1s-across-a-10"
+    "g2-add-1s-across-a-10",
+    "g2-add-within-20-pick-a-fast-way"
    ],
    "fit": "close"
   },
   "52": {
    "l": [
-    "g2-apply-number-bonds-within-10"
+    "g2-apply-number-bonds-within-10",
+    "g2-add-within-20-pick-a-fast-way"
    ],
    "fit": "loose"
   },
@@ -412,13 +417,15 @@
   },
   "66": {
    "l": [
-    "g2-subtract-1s-across-a-10"
+    "g2-subtract-1s-across-a-10",
+    "g2-subtract-within-20-think-of-the-add-fact"
    ],
    "fit": "loose"
   },
   "67": {
    "l": [
-    "g2-subtract-1s-across-a-10"
+    "g2-subtract-1s-across-a-10",
+    "g2-subtract-within-20-think-of-the-add-fact"
    ],
    "fit": "close"
   },
@@ -436,7 +443,8 @@
   },
   "70": {
    "l": [
-    "g2-subtract-1s-across-a-10"
+    "g2-subtract-1s-across-a-10",
+    "g2-subtract-within-20-think-of-the-add-fact"
    ],
    "fit": "close"
   },
@@ -454,7 +462,8 @@
   },
   "73": {
    "l": [
-    "g2-apply-number-bonds-within-10"
+    "g2-apply-number-bonds-within-10",
+    "g2-subtract-within-20-think-of-the-add-fact"
    ],
    "fit": "close"
   },
@@ -466,7 +475,8 @@
   },
   "75": {
    "l": [
-    "g2-apply-number-bonds-within-10"
+    "g2-apply-number-bonds-within-10",
+    "g2-subtract-within-20-think-of-the-add-fact"
    ],
    "fit": "loose"
   },
@@ -479,7 +489,9 @@
   "77": {
    "l": [
     "g2-add-1s-across-a-10",
-    "g2-subtract-1s-across-a-10"
+    "g2-subtract-1s-across-a-10",
+    "g2-add-within-20-pick-a-fast-way",
+    "g2-subtract-within-20-think-of-the-add-fact"
    ],
    "fit": "close"
   },
@@ -657,7 +669,8 @@
   },
   "106": {
    "l": [
-    "g2-add-1s-across-a-10"
+    "g2-add-1s-across-a-10",
+    "g2-add-within-20-pick-a-fast-way"
    ],
    "fit": "close"
   },
@@ -1434,7 +1447,8 @@
   },
   "230": {
    "l": [
-    "g2-inverse-operations"
+    "g2-inverse-operations",
+    "g2-subtract-within-20-think-of-the-add-fact"
    ],
    "fit": "close"
   },
@@ -2261,6 +2275,12 @@
    134,
    132
   ],
+  "g2-add-within-20-pick-a-fast-way": [
+   48,
+   45,
+   51,
+   52
+  ],
   "g2-apply-number-bonds-within-10": [
    50,
    69,
@@ -2429,14 +2449,14 @@
    226,
    222
   ],
+  "g2-number-line-to-100": [
+   1
+  ],
   "g2-number-line-to-1000": [
    2,
    3,
    7,
    9
-  ],
-  "g2-number-line-to-100": [
-   1
   ],
   "g2-odd-and-even-numbers": [
    39,
@@ -2455,12 +2475,18 @@
    328,
    329
   ],
+  "g2-partition-numbers-to-100": [
+   93
+  ],
   "g2-partition-numbers-to-1000": [
    102,
    103
   ],
-  "g2-partition-numbers-to-100": [
-   93
+  "g2-pounds-and-pence-us-dollars-cents": [
+   242,
+   239,
+   258,
+   262
   ],
   "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form": [
    32,
@@ -2484,19 +2510,13 @@
    321,
    326
   ],
-  "g2-represent-numbers-to-1000": [
-   90
-  ],
   "g2-represent-numbers-to-100": [
    0,
    89,
    96
   ],
-  "g2-pounds-and-pence-us-dollars-cents": [
-   242,
-   239,
-   258,
-   262
+  "g2-represent-numbers-to-1000": [
+   90
   ],
   "g2-roman-numerals-to-12": [
    33
@@ -2557,6 +2577,12 @@
    207,
    146,
    200
+  ],
+  "g2-subtract-within-20-think-of-the-add-fact": [
+   66,
+   67,
+   70,
+   73
   ],
   "g2-tell-the-time-to-5-minutes": [
    264,

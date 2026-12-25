@@ -266,6 +266,15 @@ def amount_text(it, n):
         return '1 %s per student (%d for the class with the teacher set)' % (unit, total), total
     return '%d %s per student (%d for the class with the teacher set)' % (n, word, total), total
 
+# amounts read by hand where the words of a step hide the number ("2 towers of 15 cubes" = 30)
+AMOUNTS = {
+    'g1-find-the-missing-number-within-20': {'cubes': 20, 'counters': 20},
+    'g1-word-problems-how-many-more-how-many-fewer': {'cubes': 30},
+    'g2-add-within-20-pick-a-fast-way': {'counters': 20, 'cubes': 20, 'ten_frames': 2, 'plates': 1},
+    'g2-subtract-within-20-think-of-the-add-fact': {'counters': 15, 'ten_frames': 2},
+}
+
+
 def lesson_json(path, tnames):
     s = open(path).read()
     m = re.search(r'window\.LESSON = (\{.*?\});?\s*</script>', s, re.S)
@@ -304,6 +313,7 @@ def lesson_json(path, tnames):
             n = min(max(1, n), cap)
         else:
             n = 1
+        n = AMOUNTS.get(slug, {}).get(iid, n)
         text, total = amount_text(it, n)
         concrete_where = [w for w in rec['where'] if not w.startswith('Support')]
         main = [w for w in concrete_where if not re.search(r'Warm-up|Check', w)]

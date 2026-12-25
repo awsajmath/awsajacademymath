@@ -5308,7 +5308,7 @@
      "html": "quiz-g1-essential/w21.html",
      "key_html": "quiz-g1-essential/w21-key.html",
      "pages": 2,
-     "minutes": 6,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -5322,6 +5322,11 @@
        "slug": "g1-add-and-subtract-1s",
        "id": "G1_Add_and_subtract_1s",
        "title": "Add and subtract 1s"
+      },
+      {
+       "slug": "k-add-by-counting-on-within-20",
+       "id": "K_Add_by_counting_on_within_20",
+       "title": "Add by counting on within 10"
       }
      ],
      "gate": {
@@ -5331,14 +5336,8 @@
        {
         "level": "WARN",
         "where": "quiz-g1-essential W21",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-essential W21",
         "rule": "count",
-        "msg": "4 questions (aim 7)"
+        "msg": "5 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -5348,13 +5347,19 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g1-essential W21 4",
+        "where": "quiz-g1-essential W21 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-essential W21 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 1
      },
      "items": [
       {
@@ -5458,6 +5463,54 @@
       {
        "id": "quiz-g1-essential-w21-3",
        "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Ring 4. Draw 4 jumps. Find 4 + 4.",
+       "form_prompt": "Ring 4. Draw 4 jumps. Find 4 + 4. 4 + 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Ring 4. Draw 4 jumps. Find 4 + 4. What is 4 plus 4?",
+       "read_aloud": "Ring 4. Draw 4 jumps. Find 4 + 4. What is 4 plus 4?",
+       "model_boxes": false,
+       "answer_line": "4 + 4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-essential/w21.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "K_Add_by_counting_on_within_20",
+        "title": "Add by counting on within 10",
+        "url": "/lessons/k-add-by-counting-on-within-20/",
+        "slug": "k-add-by-counting-on-within-20",
+        "week": "W21",
+        "problem": "You Do 4",
+        "helper": "line"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-essential-w21-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 19,
@@ -5489,7 +5542,7 @@
        "picture_ref": null,
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
-        "title": "Draw pictograms (1-1)",
+        "title": "Draw picture graphs (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
         "slug": "g1-draw-pictograms-1-1",
         "week": "W19",
@@ -5507,8 +5560,8 @@
        }
       },
       {
-       "id": "quiz-g1-essential-w21-4",
-       "n": 4,
+       "id": "quiz-g1-essential-w21-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 17,
@@ -5545,7 +5598,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-essential/w21.html",
-        "cell": "youdo-3"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
@@ -5566,7 +5619,7 @@
        "multi": true
       }
      ],
-     "topic": "Fact families to 20; add and subtract 1s"
+     "topic": "Count on; fact families; add and subtract 1s"
     },
     "w22": {
      "name": "Week 2 quiz",
@@ -5579,37 +5632,36 @@
      "html": "quiz-g1-essential/w22.html",
      "key_html": "quiz-g1-essential/w22-key.html",
      "pages": 2,
-     "minutes": 6,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "k-add-by-counting-on-within-20",
-       "id": "K_Add_by_counting_on_within_20",
-       "title": "Add by counting on within 10"
-      },
-      {
        "slug": "g1-subtract-across-10",
        "id": "G1_Subtract_across_10",
        "title": "Subtract across 10"
+      },
+      {
+       "slug": "g1-find-the-missing-number-within-20",
+       "id": "G1_Find_the_missing_number_within_20",
+       "title": "Find the missing number within 20"
+      },
+      {
+       "slug": "g1-compare-number-sentences",
+       "id": "G1_Compare_number_sentences",
+       "title": "Compare number sentences"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g1-essential W22",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-essential W22",
         "rule": "count",
-        "msg": "4 questions (aim 7)"
+        "msg": "5 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -5619,84 +5671,30 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g1-essential W22 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-essential W22 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-g1-essential W22 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-g1-essential W22 4",
+        "where": "quiz-g1-essential W22 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-essential W22 5",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 2
      },
      "items": [
       {
        "id": "quiz-g1-essential-w22-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.OA.C.6"
-       ],
-       "prompt": "Ring 4. Draw 4 jumps. Find 4 + 4.",
-       "form_prompt": "Ring 4. Draw 4 jumps. Find 4 + 4. 4 + 4 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
-       ],
-       "paper_answer": "8",
-       "answer_full": "8",
-       "points": 1,
-       "help": "Ring 4. Draw 4 jumps. Find 4 + 4. What is 4 plus 4?",
-       "read_aloud": "Ring 4. Draw 4 jumps. Find 4 + 4. What is 4 plus 4?",
-       "model_boxes": false,
-       "answer_line": "4 + 4 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-essential/w22.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "K_Add_by_counting_on_within_20",
-        "title": "Add by counting on within 10",
-        "url": "/lessons/k-add-by-counting-on-within-20/",
-        "slug": "k-add-by-counting-on-within-20",
-        "week": "W22",
-        "problem": "You Do 4",
-        "helper": "line"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g1-essential-w22-2",
-       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -5740,8 +5738,110 @@
        }
       },
       {
+       "id": "quiz-g1-essential-w22-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.D.8"
+       ],
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 6 + ___ = 14",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8 (6 + 8 = 14)",
+       "points": 1,
+       "help": "Find the missing number. What number is missing in 6 plus box equals 14?",
+       "read_aloud": "Find the missing number. What number is missing in 6 plus box equals 14?",
+       "model_boxes": false,
+       "answer_line": "6 + ___ = 14",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-essential/w22.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G1_Find_the_missing_number_within_20",
+        "title": "Find the missing number within 20",
+        "url": "/lessons/g1-find-the-missing-number-within-20/",
+        "slug": "g1-find-the-missing-number-within-20",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "12": "14",
+        "9": "6"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
        "id": "quiz-g1-essential-w22-3",
        "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.D.7"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 20 + 3 ___ 19 + 4",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "=",
+       "accept": [
+        "="
+       ],
+       "paper_answer": "20 + 3 = 19 + 4",
+       "answer_full": "20 + 3 = 19 + 4 (23 = 23)",
+       "points": 1,
+       "help": "Write <, > or =. What number is missing in 20 plus 3 box 19 plus 4?",
+       "read_aloud": "Write <, > or =. What number is missing in 20 plus 3 box 19 plus 4?",
+       "model_boxes": false,
+       "answer_line": "20 + 3 ___ 19 + 4",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "slug": "g1-compare-number-sentences",
+        "week": "W22",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4": "3",
+        "5": "4",
+        "29": "19",
+        "34": "23",
+        "30": "20"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-essential-w22-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 19,
@@ -5777,7 +5877,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-essential/w22.html",
-        "cell": "youdo-2"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G1_Block_diagrams",
@@ -5797,8 +5897,8 @@
        }
       },
       {
-       "id": "quiz-g1-essential-w22-4",
-       "n": 4,
+       "id": "quiz-g1-essential-w22-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 18,
@@ -5829,7 +5929,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-essential/w22.html",
-        "cell": "youdo-3"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G1_Make_tally_charts",
@@ -5849,12 +5949,12 @@
        }
       }
      ],
-     "topic": "Count on; subtract across 10"
+     "topic": "Subtract across 10; missing numbers to 20"
     },
     "w23": {
-     "name": "Week 4 quiz",
+     "name": "Week 3 quiz",
      "week": 23,
-     "unit_week": 4,
+     "unit_week": 3,
      "block": "Operations & Algebraic Thinking",
      "subtitle": "Addition and subtraction",
      "paper": "quiz-g1-essential/w23.pdf",
@@ -5862,59 +5962,39 @@
      "html": "quiz-g1-essential/w23.html",
      "key_html": "quiz-g1-essential/w23-key.html",
      "pages": 2,
-     "minutes": 8,
-     "merged_weeks": [
-      32
-     ],
+     "minutes": 9,
+     "merged_weeks": [],
      "sampled_out": [],
-     "left_out": [
-      {
-       "slug": "g1-doubling-and-halving",
-       "title": "Doubling and halving",
-       "why": "Its CCSS code (2.OA.C.3, 3.OA.A.1) is above Grade 1, so a quiz question would be off grade."
-      }
-     ],
+     "left_out": [],
      "lessons": [
-      {
-       "slug": "g1-compare-number-sentences",
-       "id": "G1_Compare_number_sentences",
-       "title": "Compare number sentences"
-      },
-      {
-       "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
-       "id": "G1_Word_problems_within_20_bar_models",
-       "title": "Solve one-step word problems within 20 using bar models"
-      },
       {
        "slug": "g1-missing-number-problems",
        "id": "G1_Missing_number_problems",
        "title": "Missing number problems"
       },
       {
-       "slug": "g1-doubling-and-halving",
-       "id": "G1_Doubling_and_halving",
-       "title": "Doubling and halving"
+       "slug": "g1-word-problems-join-and-take-away",
+       "id": "G1_Word_problems_join_and_take_away",
+       "title": "Word problems: join and take away"
+      },
+      {
+       "slug": "g1-word-problems-put-together-and-take-apart",
+       "id": "G1_Word_problems_put_together_and_take_apart",
+       "title": "Word problems: put together and take apart"
+      },
+      {
+       "slug": "g1-word-problems-how-many-more-how-many-fewer",
+       "id": "G1_Word_problems_how_many_more_how_many_fewer",
+       "title": "Word problems: how many more, how many fewer"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 3,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-g1-essential W23",
-        "rule": "count",
-        "msg": "5 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-essential W23 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-essential W23 4",
+        "where": "quiz-g1-essential W23 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -5923,118 +6003,21 @@
         "where": "quiz-g1-essential W23 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-essential W23 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 1
      },
      "items": [
       {
        "id": "quiz-g1-essential-w23-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.OA.D.7"
-       ],
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 20 + 3 ___ 19 + 4",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "=",
-       "accept": [
-        "="
-       ],
-       "paper_answer": "20 + 3 = 19 + 4",
-       "answer_full": "20 + 3 = 19 + 4 (23 = 23)",
-       "points": 1,
-       "help": "Write <, > or =. What number is missing in 20 plus 3 box 19 plus 4?",
-       "read_aloud": "Write <, > or =. What number is missing in 20 plus 3 box 19 plus 4?",
-       "model_boxes": false,
-       "answer_line": "20 + 3 ___ 19 + 4",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G1_Compare_number_sentences",
-        "title": "Compare number sentences",
-        "url": "/lessons/g1-compare-number-sentences/",
-        "slug": "g1-compare-number-sentences",
-        "week": "W23",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "4": "3",
-        "5": "4",
-        "29": "19",
-        "34": "23",
-        "30": "20"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g1-essential-w23-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.OA.A.1"
-       ],
-       "prompt": "Rami has 4 red cubes and 8 blue cubes. Find how many cubes in all.",
-       "form_prompt": "Rami has 4 red cubes and 8 blue cubes. Find how many cubes in all. ? = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "12",
-       "accept": [
-        "12"
-       ],
-       "paper_answer": "4 + 8 = 12 cubes",
-       "answer_full": "4 + 8 = 12 cubes",
-       "points": 1,
-       "help": "Rami has 4 red cubes and 8 blue cubes. Find how many cubes in all.",
-       "read_aloud": "Rami has 4 red cubes and 8 blue cubes. Find how many cubes in all.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-essential/w23.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G1_Word_problems_within_20_bar_models",
-        "title": "Solve one-step word problems within 20 using bar models",
-        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
-        "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
-        "week": "W23",
-        "problem": "You Do 3",
-        "helper": "bm"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "5": "4",
-        "9": "8",
-        "14": "12"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g1-essential-w23-3",
-       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -6078,48 +6061,197 @@
        }
       },
       {
+       "id": "quiz-g1-essential-w23-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "prompt": "Dana has 17 pencils. Dana gives away 9 pencils. Find how many pencils are left.",
+       "form_prompt": "Dana has 17 pencils. Dana gives away 9 pencils. Find how many pencils are left. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "17 − 9 = 8 pencils",
+       "answer_full": "17 − 9 = 8 pencils",
+       "points": 1,
+       "help": "Dana has 17 pencils. Dana gives away 9 pencils. Find how many pencils are left.",
+       "read_aloud": "Dana has 17 pencils. Dana gives away 9 pencils. Find how many pencils are left.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-essential/w23.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G1_Word_problems_join_and_take_away",
+        "title": "Word problems: join and take away",
+        "url": "/lessons/g1-word-problems-join-and-take-away/",
+        "slug": "g1-word-problems-join-and-take-away",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "14": "17",
+        "6": "9"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-essential-w23-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "prompt": "There are 4 spoons and 8 forks. Find how many spoons and forks there are in all.",
+       "form_prompt": "There are 4 spoons and 8 forks. Find how many spoons and forks there are in all. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "4 + 8 = 12 things",
+       "answer_full": "4 + 8 = 12 things",
+       "points": 1,
+       "help": "There are 4 spoons and 8 forks. Find how many spoons and forks there are in all.",
+       "read_aloud": "There are 4 spoons and 8 forks. Find how many spoons and forks there are in all.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-essential/w23.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G1_Word_problems_put_together_and_take_apart",
+        "title": "Word problems: put together and take apart",
+        "url": "/lessons/g1-word-problems-put-together-and-take-apart/",
+        "slug": "g1-word-problems-put-together-and-take-apart",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "8": "4",
+        "7": "8"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
        "id": "quiz-g1-essential-w23-4",
        "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "prompt": "There are 11 apples and 6 oranges. Find how many fewer oranges there are than apples.",
+       "form_prompt": "There are 11 apples and 6 oranges. Find how many fewer oranges there are than apples. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "11 − 6 = 5 fewer oranges",
+       "answer_full": "11 − 6 = 5 fewer oranges",
+       "points": 1,
+       "help": "There are 11 apples and 6 oranges. Find how many fewer oranges there are than apples.",
+       "read_aloud": "There are 11 apples and 6 oranges. Find how many fewer oranges there are than apples.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-essential/w23.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G1_Word_problems_how_many_more_how_many_fewer",
+        "title": "Word problems: how many more, how many fewer",
+        "url": "/lessons/g1-word-problems-how-many-more-how-many-fewer/",
+        "slug": "g1-word-problems-how-many-more-how-many-fewer",
+        "week": "W23",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "16": "11",
+        "9": "6"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-essential-w23-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 22,
         "gap": 1,
-        "lesson": "K_Add_by_counting_on_within_20"
+        "lesson": "G1_Subtract_across_10"
        },
        "ccss": [
         "1.OA.C.6"
        ],
-       "prompt": "Find 6 + 3. Circle the answer.",
-       "form_prompt": "Find 6 + 3. Circle the answer.",
+       "prompt": "Eman sees 15 birds. Some fly away. Now there are 7. How many fly away?",
+       "form_prompt": "Eman sees 15 birds. Some fly away. Now there are 7. How many fly away? 15 − ___ = 7",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "8",
-        "9",
-        "10"
-       ],
-       "answer": "9",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
        "accept": [
-        "9"
+        "8"
        ],
-       "paper_answer": "9",
-       "answer_full": "9",
+       "paper_answer": "8",
+       "answer_full": "8",
        "points": 1,
-       "help": "Find 6 + 3. Circle the answer. Is it 8, 9 or 10?",
-       "read_aloud": "Find 6 + 3. Circle the answer. Is it 8, 9 or 10?",
+       "help": "Eman sees 15 birds. Some fly away. Now there are 7. How many fly away? What number is missing in 15 minus box equals 7?",
+       "read_aloud": "Eman sees 15 birds. Some fly away. Now there are 7. How many fly away? What number is missing in 15 minus box equals 7?",
        "model_boxes": false,
-       "answer_line": "8 9 10",
+       "answer_line": "15 − ___ = 7",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "K_Add_by_counting_on_within_20",
-        "title": "Add by counting on within 10",
-        "url": "/lessons/k-add-by-counting-on-within-20/",
-        "slug": "k-add-by-counting-on-within-20",
+        "id": "G1_Subtract_across_10",
+        "title": "Subtract across 10",
+        "url": "/lessons/g1-subtract-across-10/",
+        "slug": "g1-subtract-across-10",
         "week": "W22",
-        "problem": "You Do 5",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -6131,8 +6263,8 @@
        }
       },
       {
-       "id": "quiz-g1-essential-w23-5",
-       "n": 5,
+       "id": "quiz-g1-essential-w23-6",
+       "n": 6,
        "section": "review",
        "review_of": {
         "week": 19,
@@ -6142,33 +6274,28 @@
        "ccss": [
         "1.MD.C.4"
        ],
-       "prompt": "Circle the least popular pet.",
-       "form_prompt": "Circle the least popular pet.",
+       "prompt": "Find how many more chose a dog than a cat.",
+       "form_prompt": "Find how many more chose a dog than a cat. ___ more",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "cat",
-        "bird",
-        "fish",
-        "dog"
-       ],
-       "answer": "fish",
+       "kind": "text",
+       "choices": [],
+       "answer": "8 − 6 = 2",
        "accept": [
-        "fish"
+        "8 − 6 = 2"
        ],
-       "paper_answer": "fish",
-       "answer_full": "fish (2)",
+       "paper_answer": "8 − 6 = 2 more",
+       "answer_full": "8 − 6 = 2 more",
        "points": 1,
-       "help": "Circle the least popular pet. Is it cat, bird, fish or dog?",
-       "read_aloud": "Circle the least popular pet. Is it cat, bird, fish or dog?",
+       "help": "Find how many more chose a dog than a cat.",
+       "read_aloud": "Find how many more chose a dog than a cat.",
        "model_boxes": false,
-       "answer_line": "cat bird fish dog",
+       "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-essential/w23.html",
-        "cell": "youdo-4"
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "G1_Block_diagrams",
@@ -6176,10 +6303,10 @@
         "url": "/lessons/g1-block-diagrams/",
         "slug": "g1-block-diagrams",
         "week": "W19",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "Name"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -6188,7 +6315,233 @@
        }
       }
      ],
-     "topic": "Compare number sentences; word problems to 20"
+     "topic": "Missing numbers; word problems to 20"
+    },
+    "w24": {
+     "name": "Week 4 quiz",
+     "week": 24,
+     "unit_week": 4,
+     "block": "Operations & Algebraic Thinking",
+     "subtitle": "Addition and subtraction · Multiplication and division",
+     "paper": "quiz-g1-essential/w24.pdf",
+     "key": "quiz-g1-essential/w24-key.pdf",
+     "html": "quiz-g1-essential/w24.html",
+     "key_html": "quiz-g1-essential/w24-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [
+      32
+     ],
+     "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "g1-doubling-and-halving",
+       "title": "Doubling and halving",
+       "why": "Its CCSS code (2.OA.C.3, 3.OA.A.1) is above Grade 1, so a quiz question would be off grade."
+      }
+     ],
+     "lessons": [
+      {
+       "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+       "id": "G1_Word_problems_within_20_bar_models",
+       "title": "Solve one-step word problems within 20 using bar models"
+      },
+      {
+       "slug": "g1-doubling-and-halving",
+       "id": "G1_Doubling_and_halving",
+       "title": "Doubling and halving"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 3,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g1-essential W24",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-essential W24",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-essential W24",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-g1-essential-w24-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "prompt": "Rami has 4 red cubes and 8 blue cubes. Find how many cubes in all.",
+       "form_prompt": "Rami has 4 red cubes and 8 blue cubes. Find how many cubes in all. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "4 + 8 = 12 cubes",
+       "answer_full": "4 + 8 = 12 cubes",
+       "points": 1,
+       "help": "Rami has 4 red cubes and 8 blue cubes. Find how many cubes in all.",
+       "read_aloud": "Rami has 4 red cubes and 8 blue cubes. Find how many cubes in all.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-essential/w24.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+        "week": "W24",
+        "problem": "You Do 3",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "4",
+        "9": "8",
+        "14": "12"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-essential-w24-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 22,
+        "gap": 2,
+        "lesson": "G1_Compare_number_sentences"
+       },
+       "ccss": [
+        "1.OA.D.7"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 10 − 3 ___ 10 − 4",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": "10 − 3 > 10 − 4",
+       "answer_full": "10 − 3 > 10 − 4",
+       "points": 1,
+       "help": "Write <, > or =. What number is missing in 10 minus 3 box 10 minus 4?",
+       "read_aloud": "Write <, > or =. What number is missing in 10 minus 3 box 10 minus 4?",
+       "model_boxes": false,
+       "answer_line": "10 − 3 ___ 10 − 4",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "slug": "g1-compare-number-sentences",
+        "week": "W22",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "3",
+        "6": "4",
+        "20": "10"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-essential-w24-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 19,
+        "gap": 5,
+        "lesson": "G1_Draw_pictograms_1_1"
+       },
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Complete the picture graph. Use the tally chart.",
+       "form_prompt": "Complete the picture graph. Use the tally chart. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "pencil 3, eraser 5, ruler 4 circles",
+       "answer_full": "pencil 3, eraser 5, ruler 4 circles",
+       "points": 1,
+       "help": "Complete the picture graph. Use the tally chart.",
+       "read_aloud": "Complete the picture graph. Use the tally chart.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-essential/w24.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G1_Draw_pictograms_1_1",
+        "title": "Draw picture graphs (1-1)",
+        "url": "/lessons/g1-draw-pictograms-1-1/",
+        "slug": "g1-draw-pictograms-1-1",
+        "week": "W19",
+        "problem": "You Do 4",
+        "helper": "blank"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4": "3",
+        "6": "4",
+        "7": "5"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "One-step word problems to 20"
     }
    }
   }

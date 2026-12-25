@@ -1,0 +1,32 @@
+{
+ "slug": "g2-subtract-within-20-think-of-the-add-fact",
+ "scripts": {
+  "55b81f13e6": "6 and 4 / fill the *ten frame*. | 6 + 4 = [10].",
+  "789ea869e6": "We count / in *10s*. | 40, 50, 60, [70].",
+  "33ce1fece5": "*Tens* first, / then ones. / 8 tens is 80. | 8 tens and 3 ones / is [83].",
+  "97dfcf0382": "Compare the *tens* first. / 2 tens is less / than 9 tens. | 29 [<] 92.",
+  "36ccb10df3": "The whole is 10. / One part is 7. / I find the *missing part*. | 7 and [3] / make 10.",
+  "e526356041": "8 needs 2 / to *make 10*. / 4 is 2 and 2. | 8 + 2 = 10. / 10 + 2 = [12].",
+  "5b1eff017e": "The *whole* is / the long bar on top. | The whole is [15]. / 9 and 6 are the parts.",
+  "0103dd1b43": "The *add fact* helps. / 9 and what make 12? | 9 + [3] = 12. / So 12 − 9 = [3].",
+  "2723495da5": "The *add fact* helps. / 8 and what make 13? | 8 + [5] = 13. / So 13 − 8 = [5].",
+  "c31d7fd76d": "The *add fact* helps. / 9 and what make 11? | 9 + [2] = 11. / So 11 − 9 = [2].",
+  "c4009a2bf8": "The *add fact* helps. / 7 and what make 16? | 7 + [9] = 16. / So 16 − 7 = [9].",
+  "296300203e": "The *add fact* helps. / 5 and what make 12? | 5 + [7] = 12. / So 12 − 5 = [7].",
+  "be09241a52": "The *add fact* helps. / 9 and what make 15? | 9 + [6] = 15. / So 15 − 9 = [6].",
+  "fb5bb58764": "The helping fact / has the *same whole*. | 6 + 8 = 14, / so 14 − 6 = [8].",
+  "4f587b351b": "Check with / the *add fact*. | 9 + [8] = 17. / Hamad is [right].",
+  "778fa9862c": "The *add fact* helps. / 6 and what make 11? | 6 + [5] = 11. / So 11 − 6 = [5].",
+  "8114355f6e": "The *add fact* helps. / 4 and what make 13? | 4 + [9] = 13. / So 13 − 4 = [9].",
+  "f576efb755": "Start with / an *add fact* with 6. | 8 + 6 = 14, / so [14] − [8] = 6.",
+  "344bce99c0": "The *add fact* helps. / 9 and what make 13? | 9 + [4] = 13. / So 13 − 9 = [4].",
+  "63891ba574": "The *add fact* helps. / 9 and what make 12? | 9 + [3] = 12. / So 12 − 9 = [3].",
+  "111fba2a7c": "The *add fact* helps. / 7 and what make 14? | 7 + [7] = 14. / So 14 − 7 = [7].",
+  "6b0e929fe5": "The *add fact* helps. / 8 and what make 17? | 8 + [9] = 17. / So 17 − 8 = [9].",
+  "6c0c574e19": "The *add fact* helps. / 8 and what make 15? | 8 + [7] = 15. / So 15 − 8 = [7].",
+  "4eac4b086f": "Check with / the *add fact*. | 7 + [5] = 12. / Lina is [not right].",
+  "ee41d2385d": "Start with / the *whole*: 14. | 14 − 9 = [5]. / 14 − 5 = [9].",
+  "333851b3ac": "The *add fact* helps. / 8 and what make 16? | 8 + [8] = 16. / So 16 − 8 = [8].",
+  "cc3762f30c": "The *add fact* helps. / 5 and what make 12? | 5 + [7] = 12. / So 12 − 5 = [7]."
+ }
+}
