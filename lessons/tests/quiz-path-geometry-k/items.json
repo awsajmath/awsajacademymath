@@ -434,7 +434,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "2D and 3D shapes"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -810,7 +811,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Build and put together shapes"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1233,7 +1235,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Position words"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1604,7 +1607,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Position words; shape patterns"
     }
    }
   }

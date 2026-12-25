@@ -187,7 +187,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Numbers to 10,000,000"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -513,7 +514,8 @@
        },
        "multi": true
       }
-     ]
+     ],
+     "topic": "Read, write and place numbers to 10,000,000"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -862,7 +864,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multiply by 2-digit numbers"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1194,7 +1197,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Short division, and dividing by 2-digit numbers"
     },
     "w05": {
      "name": "Week 5 quiz",
@@ -1532,7 +1536,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Long division"
     },
     "w06": {
      "name": "Week 6 quiz",
@@ -1807,7 +1812,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Use known facts; compare digit values"
     },
     "w07": {
      "name": "Week 7 quiz",
@@ -2190,7 +2196,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Read, write and compare decimals to thousandths"
     },
     "w08": {
      "name": "Week 8 quiz",
@@ -2573,7 +2580,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Round, add and subtract decimals; powers of 10"
     },
     "w09": {
      "name": "Week 9 quiz",
@@ -2847,7 +2855,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add, subtract and multiply decimals"
     },
     "w10": {
      "name": "Week 10 quiz",
@@ -3064,7 +3073,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Divide by a decimal"
     },
     "w11": {
      "name": "Week 1 quiz",
@@ -3464,7 +3474,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add and subtract fractions and mixed numbers"
     },
     "w12": {
      "name": "Week 2 quiz",
@@ -3733,7 +3744,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multiply fractions by whole numbers; scaling"
     },
     "w13": {
      "name": "Week 3 quiz",
@@ -4114,7 +4126,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multiply fractions; area; divide a fraction"
     },
     "w14": {
      "name": "Week 4 quiz",
@@ -4481,7 +4494,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Fraction of an amount; fractions, decimals and division"
     },
     "w16": {
      "name": "Week 5 quiz",
@@ -4817,7 +4831,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Metric measures"
     },
     "w17": {
      "name": "Week 1 quiz",
@@ -5047,7 +5062,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Cubic centimeters"
     },
     "w18": {
      "name": "Week 2 quiz",
@@ -5334,7 +5350,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Convert customary units"
     },
     "w19": {
      "name": "Week 3 quiz",
@@ -5669,7 +5686,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Volume of prisms and joined solids"
     },
     "w20": {
      "name": "Week 4 quiz",
@@ -5894,7 +5912,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Fraction line plots"
     },
     "w21": {
      "name": "Week 5 quiz",
@@ -6126,7 +6145,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Read and plot coordinates"
     },
     "w23": {
      "name": "Week 1 quiz",
@@ -6491,7 +6511,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Coordinates in the first quadrant"
     },
     "w24": {
      "name": "Week 2 quiz",
@@ -6791,7 +6812,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Line graphs"
     },
     "w25": {
      "name": "Week 3 quiz",
@@ -7137,7 +7159,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Draw line graphs; order of operations; sort 2D shapes"
     },
     "w27": {
      "name": "Week 1 quiz",
@@ -7375,7 +7398,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "One-step function machines"
     },
     "w28": {
      "name": "Week 2 quiz",
@@ -7766,7 +7790,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Expressions, function machines and integers"
     },
     "w29": {
      "name": "Week 3 quiz",
@@ -8133,7 +8158,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Number patterns and ordered pairs; round integers"
     },
     "w34": {
      "name": "Week 1 quiz",
@@ -8351,7 +8377,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add and subtract decimals within 1"
     },
     "w35": {
      "name": "Week 2 quiz",
@@ -8569,7 +8596,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Decimals that make 1"
     },
     "w36": {
      "name": "Week 3 quiz",
@@ -8838,7 +8866,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add and subtract decimals across 1"
     },
     "w37": {
      "name": "Week 4 quiz",
@@ -9104,7 +9133,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Subtract decimals; quick ways to add and subtract"
     },
     "w38": {
      "name": "Week 5 quiz",
@@ -9333,7 +9363,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Decimal patterns"
     }
    }
   }

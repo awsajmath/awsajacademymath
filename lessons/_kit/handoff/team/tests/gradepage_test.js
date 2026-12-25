@@ -55,8 +55,10 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
     ok(S && await p.evaluate(s => document.querySelector('[data-std-open]').dataset.stdOpen === s.code && document.querySelectorAll('[data-std-lesson-row]').length === s.n, S), `${g}: Standards: ${S && S.code} opens its ${S && S.n} lessons`);
     // Assessments: required first, then the unit's by pacing, then the weekly quizzes
     await p.click('[data-grade-tab=assess]'); await p.waitForTimeout(250);
-    const As = await p.evaluate(() => ({ req: document.querySelectorAll('[data-as-exam]').length, pc: new Set([...document.querySelectorAll('[data-pace-col]')].map(e => e.dataset.paceCol)).size, wk: document.querySelectorAll('[data-as-week]').length }));
-    ok((As.req === 1 || g === 'PK') && As.pc === 3 && As.wk > 0, `${g}: Assessments: domain assessment, three pacings, weekly quizzes ${JSON.stringify(As)}`);
+    const As = await p.evaluate(async () => { const o = [], w = () => new Promise(r => setTimeout(r, 60)); for (const b of [...document.querySelectorAll('[data-assess-pace]')]) { document.querySelector(`[data-assess-pace="${b.dataset.assessPace}"]`).click(); await w(); const L = [...document.querySelectorAll('[data-as-week]')], R = [...document.querySelectorAll('.pc-ag')];
+      o.push({ wk: L.length, named: L.every(e => (e.querySelector('.pc-tt b').textContent || '').length > 5 && !/check-in quiz/.test(e.querySelector('.pc-tt b').textContent)), fit: R.every(e => { const q = e.querySelector('.ab3-blk'); return !q || q.getBoundingClientRect().right <= e.getBoundingClientRect().right + 1; }) }); }
+      return { req: document.querySelectorAll('[data-as-exam]').length, on: document.querySelectorAll('[data-assess-pace][aria-pressed="true"]').length, P: o }; });
+    ok((As.req === 1 || g === 'PK') && As.on === 1 && As.P.length === 3 && As.P[0].wk > 0 && As.P.every(q => q.named && q.fit), `${g}: Assessments: domain assessment, one pacing at a time, every weekly quiz named, buttons inside the row ${JSON.stringify(As)}`);
     await p.click('[data-grade-tab=teach]'); await p.waitForTimeout(100);
   }
   // a standard's code on a lesson row opens every lesson for it, over the page

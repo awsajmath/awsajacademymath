@@ -387,7 +387,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Count in 2s, 5s and 10s"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -754,7 +755,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add equal groups; multiply"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1141,7 +1143,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Arrays; odd and even numbers"
     }
    }
   }

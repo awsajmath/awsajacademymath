@@ -181,7 +181,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Show and break apart numbers to 100"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -619,7 +620,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Hundreds; break apart and write numbers to 1,000"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -998,7 +1000,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Compare numbers to 1,000; count in 2s, 5s and 10s"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1277,7 +1280,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Number lines to 1,000"
     },
     "w05": {
      "name": "Week 5 quiz",
@@ -1549,7 +1553,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add and subtract 1s and 10s"
     },
     "w06": {
      "name": "Week 6 quiz",
@@ -1928,7 +1933,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add and subtract 100s; add and subtract across a 10"
     },
     "w07": {
      "name": "Week 7 quiz",
@@ -2297,7 +2303,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add and subtract; add across a 10"
     },
     "w08": {
      "name": "Week 8 quiz",
@@ -2676,7 +2683,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add and subtract 2-digit and 3-digit numbers"
     },
     "w09": {
      "name": "Week 9 quiz",
@@ -3005,7 +3013,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Estimate, check, and add up to four numbers"
     },
     "w10": {
      "name": "Week 10 quiz",
@@ -3229,7 +3238,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add and subtract on a number line to 100"
     },
     "w11": {
      "name": "Week 1 quiz",
@@ -3518,7 +3528,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Meters, centimeters and millimeters"
     },
     "w12": {
      "name": "Week 2 quiz",
@@ -3795,7 +3806,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Compare and add lengths"
     },
     "w13": {
      "name": "Week 3 quiz",
@@ -4073,7 +4085,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Subtract lengths; inches and feet"
     },
     "w14": {
      "name": "Week 4 quiz",
@@ -4460,7 +4473,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Compare units; measure and make a line plot"
     },
     "w15": {
      "name": "Week 5 quiz",
@@ -4727,7 +4741,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "“Longer by” and “shorter by” problems"
     },
     "w16": {
      "name": "Week 6 quiz",
@@ -5002,7 +5017,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Count money: riyals and dirhams"
     },
     "w17": {
      "name": "Week 7 quiz",
@@ -5321,7 +5337,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Convert, add and subtract money"
     },
     "w18": {
      "name": "Week 8 quiz",
@@ -5538,7 +5555,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Find change"
     },
     "w19": {
      "name": "Week 9 quiz",
@@ -5904,7 +5922,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Tell time to 5 minutes; a.m. and p.m.; days and months"
     },
     "w20": {
      "name": "Week 10 quiz",
@@ -6128,7 +6147,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Years, months and days"
     },
     "w21": {
      "name": "Week 11 quiz",
@@ -6354,7 +6374,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Read picture graphs"
     },
     "w22": {
      "name": "Week 12 quiz",
@@ -6628,7 +6649,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Picture graphs and bar charts"
     },
     "w23": {
      "name": "Week 13 quiz",
@@ -6905,7 +6927,8 @@
        },
        "multi": true
       }
-     ]
+     ],
+     "topic": "Draw bar charts; rows and columns"
     },
     "w24": {
      "name": "Week 1 quiz",
@@ -7118,7 +7141,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "The whole in fractions"
     },
     "w26": {
      "name": "Week 2 quiz",
@@ -7409,7 +7433,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "2D and 3D shapes"
     },
     "w28": {
      "name": "Week 3 quiz",
@@ -7682,7 +7707,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Number bonds to 10; equal groups"
     },
     "w29": {
      "name": "Week 1 quiz",
@@ -8003,7 +8029,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Equal groups and arrays"
     },
     "w30": {
      "name": "Week 2 quiz",
@@ -8283,7 +8310,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Odd and even; one-step word problems"
     },
     "w31": {
      "name": "Week 3 quiz",
@@ -8521,7 +8549,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Two-step word problems"
     }
    }
   }

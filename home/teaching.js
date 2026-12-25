@@ -319,14 +319,14 @@
       var d = daysOf(wk); if (!d.length) return; var day = d[d.length - 1]; if (day < g.since) return;
       if (!v.iv) { var q = A && A.weeklyQuiz ? A.weeklyQuiz(W, g.grade, g.pace, wn(wk)) : null;
         var wu = v.seq.filter(function (s) { return s.date && daysOf(wk).indexOf(s.date) >= 0 && s.x.unit; }).pop(), wr = wu && (C.rows || []).find(function (r) { return r.id === wu.x.unit; });
-        out.push(stamp(g, { key: "wq:" + g.grade + ":" + wk, kind: "quiz", name: "Weekly quiz · Week " + wn(wk), sub: g.pace + (q && q.questions ? " · " + plural(q.questions, "question") : "") + " · covers this week's lessons", cal: day, must: true, req: false, paper: q && q.paper, qkey: q && q.key,
+        out.push(stamp(g, { key: "wq:" + g.grade + ":" + wk, kind: "quiz", name: "Weekly quiz · Week " + wn(wk) + (q && q.topic ? ": " + q.topic : ""), sub: g.pace + (q && q.questions ? " · " + plural(q.questions, "question") : "") + " · covers this week's lessons", cal: day, must: true, req: false, paper: q && q.paper, qkey: q && q.key,
           where: AW() ? AW().whereLine({ grade: g.grade, dom: C.name, unit: wr ? wr.name : "" }) : "" }));
         return; }
       if (d.length < 5) return;   // an intervention group's weekly quiz is on the review day: the last day of a full week
       var at = v.seq.filter(function (s) { return s.date && s.date <= day; }).pop(), G = (at && at.x.L && at.x.L.grade) || g.start || "";
       if (!qs[G]) qs[G] = A && A.pathQuizzes ? A.pathQuizzes(W, g.strand, G) : [];
       used[G] = (used[G] || 0) + 1; var n = used[G], pq = qs[G][Math.min(qs[G].length - 1, n - 1)] || null;
-      out.push(stamp(g, { key: "quiz:" + g.strand + ":" + G + ":" + n, kind: "quiz", name: "Weekly pathway quiz · Week " + n, sub: (GN[G] || "") + " · review day", cal: day, must: true, req: false, paper: pq && pq.paper, qkey: pq && pq.key,
+      out.push(stamp(g, { key: "quiz:" + g.strand + ":" + G + ":" + n, kind: "quiz", name: "Weekly pathway quiz · Week " + n + (pq && pq.topic ? ": " + pq.topic : ""), sub: (GN[G] || "") + " · review day", cal: day, must: true, req: false, paper: pq && pq.paper, qkey: pq && pq.key,
         where: AW() ? AW().whereLine({ iv: GN[calGrade(g)] + " calendar", dom: C.name, strand: strandName(D, g.strand) }) : "" }));
     });
     return out;

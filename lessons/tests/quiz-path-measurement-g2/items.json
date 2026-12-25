@@ -397,7 +397,8 @@
        },
        "multi": true
       }
-     ]
+     ],
+     "topic": "Measure in centimeters and meters; compare"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -717,7 +718,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Meters and centimeters; add and subtract on a number line"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1085,7 +1087,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add and subtract lengths; “longer by” problems"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1441,7 +1444,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Inches and feet; compare units; tables"
     },
     "w05": {
      "name": "Week 5 quiz",
@@ -1654,7 +1658,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Line plots"
     },
     "w06": {
      "name": "Week 6 quiz",
@@ -2020,7 +2025,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Count and convert riyals and dirhams"
     },
     "w07": {
      "name": "Week 7 quiz",
@@ -2380,7 +2386,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add and subtract money; find change"
     },
     "w08": {
      "name": "Week 8 quiz",
@@ -2740,7 +2747,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Quarter past, quarter to and past the hour"
     },
     "w09": {
      "name": "Week 9 quiz",
@@ -3107,7 +3115,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Tell time to 5 minutes; a.m. and p.m."
     }
    }
   }

@@ -403,7 +403,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Tally charts, tables and block diagrams"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -767,7 +768,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Picture graphs"
     }
    }
   }

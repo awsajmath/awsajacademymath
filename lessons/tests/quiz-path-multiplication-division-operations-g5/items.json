@@ -411,7 +411,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multiply by 2-digit numbers"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -796,7 +797,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Divide by 2-digit numbers; start long division"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1172,7 +1174,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Long division; multiply by 10, 100 and 1,000"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1542,7 +1545,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Divide by 10, 100, 1,000; known facts; common factors"
     },
     "w05": {
      "name": "Week 5 quiz",
@@ -1900,7 +1904,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Common multiples; add or multiply?"
     }
    }
   }

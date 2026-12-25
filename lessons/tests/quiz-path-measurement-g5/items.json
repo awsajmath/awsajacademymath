@@ -347,7 +347,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Convert metric units and customary length"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -728,7 +729,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Convert weight and capacity; volume with cubes"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1111,7 +1113,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Volume; fraction line plots"
     }
    }
   }

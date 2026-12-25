@@ -477,7 +477,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Number and shape patterns"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -879,7 +880,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Inverse operations; problems with remainders"
     }
    }
   }

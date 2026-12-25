@@ -349,7 +349,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Sort objects; compare amounts"
     },
     "w03": {
      "name": "Week 1 quiz",
@@ -716,7 +717,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Compare size, mass and capacity"
     },
     "w04": {
      "name": "Week 2 quiz",
@@ -1027,7 +1029,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Find 1, 2 and 3"
     },
     "w05": {
      "name": "Week 1 quiz",
@@ -1357,7 +1360,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Show 1, 2 and 3; 1 more, 1 less"
     },
     "w06": {
      "name": "Week 2 quiz",
@@ -1699,7 +1703,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Make 1, 2 and 3; circles and triangles"
     },
     "w07": {
      "name": "Week 1 quiz",
@@ -2066,7 +2071,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Shapes around us; position words; find 4 and 5"
     },
     "w08": {
      "name": "Week 1 quiz",
@@ -2348,7 +2354,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "See and show 4 and 5"
     },
     "w09": {
      "name": "Week 2 quiz",
@@ -2753,7 +2760,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Make 4 and 5; shapes with 4 sides"
     },
     "w10": {
      "name": "Week 1 quiz",
@@ -3046,7 +3054,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Zero; find 0 to 5"
     },
     "w11": {
      "name": "Week 1 quiz",
@@ -3339,7 +3348,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "See and show 0 to 5"
     },
     "w12": {
      "name": "Week 2 quiz",
@@ -3670,7 +3680,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Make numbers to 5; balance"
     },
     "w13": {
      "name": "Week 1 quiz",
@@ -3963,7 +3974,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Capacity; find 6, 7 and 8"
     },
     "w16": {
      "name": "Week 1 quiz",
@@ -4197,7 +4209,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Show 6, 7 and 8"
     },
     "w17": {
      "name": "Week 2 quiz",
@@ -4533,7 +4546,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Make 6, 7 and 8; doubles to 8"
     },
     "w18": {
      "name": "Week 3 quiz",
@@ -4931,7 +4945,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Combine 2 groups; compare length"
     },
     "w19": {
      "name": "Week 1 quiz",
@@ -5234,7 +5249,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Compare height"
     },
     "w20": {
      "name": "Week 1 quiz",
@@ -5622,7 +5638,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Find, show and compare 9 and 10"
     },
     "w22": {
      "name": "Week 2 quiz",
@@ -5946,7 +5963,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Make 10"
     },
     "w23": {
      "name": "Week 3 quiz",
@@ -6277,7 +6295,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Make 10 with 3 parts; doubles to 10"
     },
     "w24": {
      "name": "Week 4 quiz",
@@ -6581,7 +6600,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "3-D shapes and their 2-D faces"
     },
     "w25": {
      "name": "Week 1 quiz",
@@ -6810,7 +6830,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Use 3-D shapes"
     },
     "w26": {
      "name": "Week 2 quiz",
@@ -7059,7 +7080,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "3-D shapes around us"
     },
     "w27": {
      "name": "Week 3 quiz",
@@ -7400,7 +7422,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Build numbers 10 to 20"
     },
     "w28": {
      "name": "Week 1 quiz",
@@ -7738,7 +7761,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Count to 20 and beyond"
     },
     "w29": {
      "name": "Week 1 quiz",
@@ -8164,7 +8188,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add more and take away"
     },
     "w30": {
      "name": "Week 1 quiz",
@@ -8486,7 +8511,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Choose, turn and move shapes"
     },
     "w31": {
      "name": "Week 2 quiz",
@@ -8831,7 +8857,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Put shapes together and take them apart"
     },
     "w32": {
      "name": "Week 3 quiz",
@@ -9065,7 +9092,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Copy 2-D shape pictures"
     },
     "w33": {
      "name": "Week 1 quiz",
@@ -9320,7 +9348,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Grouping"
     },
     "w34": {
      "name": "Week 2 quiz",
@@ -9623,7 +9652,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Share evenly; doubles"
     },
     "w35": {
      "name": "Week 1 quiz",
@@ -9877,7 +9907,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Copy and build scenes"
     },
     "w36": {
      "name": "Week 2 quiz",
@@ -10219,7 +10250,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Position words; how to build it"
     },
     "w37": {
      "name": "Week 3 quiz",
@@ -10499,7 +10531,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Maps"
     }
    }
   }

@@ -409,7 +409,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Perimeter and area"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -776,7 +777,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Area and perimeter; metric units"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1143,7 +1145,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Convert length; units of time"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1518,7 +1521,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Convert time and customary units"
     },
     "w05": {
      "name": "Week 5 quiz",
@@ -2026,7 +2030,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Line plots; money problems; measurement problems"
     }
    }
   }

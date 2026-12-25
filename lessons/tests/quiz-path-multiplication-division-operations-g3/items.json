@@ -393,7 +393,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "The × symbol; arrays; multiples of 2"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -762,7 +763,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multiples of 5 and 10; divide by grouping"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1130,7 +1132,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Sharing and grouping; divide by 5"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1506,7 +1509,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Divide by 10; 3 times table"
     },
     "w05": {
      "name": "Week 5 quiz",
@@ -1896,7 +1900,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "4 times table; think about multiplying"
     },
     "w06": {
      "name": "Week 6 quiz",
@@ -2262,7 +2267,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "6 times table; multiply and divide by 9"
     },
     "w07": {
      "name": "Week 7 quiz",
@@ -2628,7 +2634,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "9 and 8 times tables"
     },
     "w08": {
      "name": "Week 8 quiz",
@@ -2988,7 +2995,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "7 times table; multiply by 1 and 0"
     },
     "w09": {
      "name": "Week 9 quiz",
@@ -3364,7 +3372,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Divide by 1; word problems; multiply three numbers"
     },
     "w10": {
      "name": "Week 10 quiz",
@@ -3854,7 +3863,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Factor pairs; multiply by 10; related facts"
     }
    }
   }

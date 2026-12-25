@@ -799,7 +799,7 @@
             var pr = (e.links[0] || {}).href, D = dayOf(e.wk, e.day), on = givenBy(e.key).length;
             // the weekly quiz sits with the lessons (v4): a chip like a lesson chip, marked by the black circled Q, never by colour alone
             return h("div", { key: "q" + k, className: "hm-chipw hm-qchip", "data-week-quiz": e.key },
-              pr ? h("a", { className: "hm-chip", href: pr, target: "_blank", rel: "noreferrer", title: e.name + " (" + e.type + ")" }, h(QBadge), props.id === "intervention" ? "Review day · " : "", h("b", null, "Weekly quiz"), " · " + D.label, on ? " ✓" : "")
+              pr ? h("a", { className: "hm-chip", href: pr, target: "_blank", rel: "noreferrer", title: e.name + " (" + e.type + ")" }, h(QBadge), props.id === "intervention" ? "Review day · " : "", h("b", null, "Weekly quiz"), (e.topic ? ": " + e.topic : "") + " · " + D.label, on ? " ✓" : "")
                 : h("span", { className: "hm-chip" }, h(QBadge), h("b", null, "Weekly quiz"), " · " + D.label + " · not built yet"));
           }))) : null,
         props.after || null));
@@ -1072,7 +1072,7 @@
       });
       if (inc.quiz && A.weeklyQuiz) Object.keys(byWk).sort().forEach(function (wk) {
         var q = A.weeklyQuiz(W, c.grade, pace, parseInt(wk.slice(1), 10));
-        add({ wk: wk, day: weekInfo(wk).days - 1, path: "grade", kind: "quiz", type: "Weekly quiz · " + pace, name: "Week " + parseInt(wk.slice(1), 10) + " quiz", order: 3, key: "wq:" + c.grade + ":" + wk,
+        add({ wk: wk, day: weekInfo(wk).days - 1, path: "grade", kind: "quiz", type: "Weekly quiz · " + pace, name: "Week " + parseInt(wk.slice(1), 10) + " quiz" + (q && q.topic ? ": " + q.topic : ""), topic: q ? q.topic : "", order: 3, key: "wq:" + c.grade + ":" + wk,
           ccss: q ? q.ccss : [], links: q ? lk("Print", q.paper, "Key", q.key) : [] });
       });
     }
@@ -1097,7 +1097,7 @@
       }
       if (inc.quiz && A.pathQuizzes) A.pathQuizzes(W, S.id, R.grade).forEach(function (q) {
         var wk = wks[i0 + Math.min(nW - 1, Math.floor((q.week * WQ_LESSONS - 1) / RUNG_PER_WEEK))]; if (!wk) return;
-        add({ wk: wk, day: weekInfo(wk).days - 1, path: "intervention", kind: "quiz", type: "Weekly quiz · Pathway · review day", name: gn + ", week " + q.week + " quiz", order: 3, key: "quiz:" + S.id + ":" + R.grade + ":" + q.week,
+        add({ wk: wk, day: weekInfo(wk).days - 1, path: "intervention", kind: "quiz", type: "Weekly quiz · Pathway · review day", name: gn + ", week " + q.week + " quiz" + (q.topic ? ": " + q.topic : ""), topic: q.topic, order: 3, key: "quiz:" + S.id + ":" + R.grade + ":" + q.week,
           ccss: q.ccss, links: lk("Print", q.paper, "Key", q.key) });
       });
     }

@@ -403,7 +403,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Sort and count; compare length, height and weight"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -765,7 +766,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Measure and compare mass; full and empty"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1149,7 +1151,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Measure and compare capacity; months"
     }
    }
   }
