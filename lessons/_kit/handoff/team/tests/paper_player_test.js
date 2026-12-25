@@ -201,7 +201,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
   }
   { // the text step (Tim, 4 Dec): a paper that needs 2 pages at full text size fits one with its text a little smaller
     const ctx = await b.newContext({ viewport: { width: 1000, height: 1300 } }), p = await ctx.newPage();
-    await p.goto(BASE + 'lessons/paper/?src=lessons/papers/g4-lines-of-symmetry/homework-core.json&print=sheet.html');
+    await p.goto(BASE + 'lessons/paper/?src=lessons/papers/g4-3d-shapes/homework-core.json&print=sheet.html');
     await p.waitForFunction(() => window.__done, null, { timeout: 15000 }).catch(() => { });
     const r = await p.evaluate(() => ({ pages: document.querySelectorAll('.page').length, text: (window.__fit || [{}])[0].text, pt: parseFloat(getComputedStyle(document.querySelector('.pp-pr')).fontSize) * 72 / 96 }));
     ok(r.pages === 1 && r.text < 1 && r.text >= 0.85 && r.pt >= 11, `text step: one page with the text at ${r.text} (${r.pt.toFixed(1)} pt) ${JSON.stringify(r)}`);
