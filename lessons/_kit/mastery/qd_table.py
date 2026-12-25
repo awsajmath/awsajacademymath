@@ -17,9 +17,16 @@ class Base:
             if x and str(x) not in s.seen and ok(x): s.seen.add(str(x)); return x
         raise AssertionError('nothing new')
     def do(s, k, done=0): f, *a = k.split('/'); return getattr(s, f)(*a, done=done)
+    FRONT = {}          # chart: its 2 problems to finish, when they are not the kind of the first one
+    def ends(s, T):
+        E = [s.do(s.X[0], 2), s.do(s.X[1])]
+        for t, (_, ch, F_, _) in zip(T, s.K):          # both problems to finish are the kind on the chart
+            for i, k in enumerate(s.FRONT.get(ch, (F_[0], F_[0]))):
+                if F_[i] != k: t['finish'][i] = s.do(k, 1 - i)
+        ticked(T); return E
     def lesson(s, slug, info):
         s.start(slug); T = [dict(name=nm, chart=s.chart(ch), finish=[s.do(F_[0], 1), s.do(F_[1])], own=[s.do(k) for k in O]) for nm, ch, F_, O in s.K]
-        return dict(grade=str(s.grade), cls=f'g{s.grade}', std=info['ccss'].replace(', ', ' · '), title=info['title'], types=T, exit=[s.do(s.X[0], 2), s.do(s.X[1])])
+        return dict(grade=str(s.grade), cls=f'g{s.grade}', std=info['ccss'].replace(', ', ' · '), title=info['title'], types=T, exit=s.ends(T))
 
 # ------------------------------------------------------------------ double bar graphs
 class Dual(Base):
@@ -36,10 +43,10 @@ class Dual(Base):
     def w(s, g, k): n = g['N'][k]; return n.lower() if n in ('Girls', 'Boys') else f'{n} children'
     def V(s, g, i, k): return (g['vals'], g['v2'])[k][i]
     def rd(s, g, i, k): v = s.V(g, i, k); q = g['step']; return f'{g["N"][k]}: ' + (f'halfway between {v - v % q} and {v - v % q + q}: ' if v % q else '') + f'[[{v}]]'
-    def fin(s, p, g, i, lab, short, hide=False): A = s.pic(g, hide=i if hide else None); Z = s.pic(g, True, lab=lab, lit=(i,)); p['fig'] = [s.pic(g, hide=i if hide else None, lit=(i,)), Z]; return art(p, A, Z, short, True)
+    def fin(s, p, g, i, lab, short, hide=False): A = s.pic(g, hide=i if hide else None); Z = s.pic(g, True, lab=lab, lit=(i,)); p['st'] = s.pic(g, True, hide=i if hide else None); p['fig'] = [s.pic(g, hide=i if hide else None, lit=(i,)), Z]; return art(p, A, Z, short, True)
     def read(s, done=0):
         g = s.g(); i, k = s.r.randrange(3), s.r.randrange(2); c = g['cats'][i]; v = s.V(g, i, k); N = g['N'][k]
-        p = P(f'How many {s.w(g, k)} chose {c.lower()}?', [f'Read the key. Find the {N} bar for {c}', s.rd(g, i, k), f'Write: [[{v} children]]'], f'{v} children', [s.tool(g), nl(0, v, f'+{v}') if v <= 20 else dict(k='numberline', **{'from': 0}, to=g['top'], step=g['step'], marks=[v])], (f'The key shows the {N} bar. / I go across to the scale.', f'It is [{v}].'), s.CV, q=True, done=done)
+        p = P(f'How many {s.w(g, k)} chose {c.lower()}?', [f'Read the key: we need {N}', f'Find the bar: {c}, {N}', 'Go across: ' + s.rd(g, i, k).split(': ', 1)[1]], f'{v} children', [s.tool(g), nl(0, v, f'+{v}') if v <= 20 else dict(k='numberline', **{'from': 0}, to=g['top'], step=g['step'], marks=[v])], (f'The key shows the {N} bar. / I go across to the scale.', f'It is [{v}].'), s.CV, q=True, done=done)
         return s.fin(p, g, i, ((i, k),), str(v))
     def one(s, done=0):
         g = s.g(); i = s.r.randrange(3); c = g['cats'][i]; v = g['v2'][i]; N = g['N'][1]; q = g['step']
@@ -47,7 +54,7 @@ class Dual(Base):
         return s.fin(p, g, i, ((i, 1),), str(v), True)
     def diff(s, done=0):
         g = s.g(); i = s.r.randrange(3); c = g['cats'][i]; a, b = g['vals'][i], g['v2'][i]; k = 0 if a > b else 1; h, l = max(a, b), min(a, b); d = h - l
-        p = P(f'How many more {s.w(g, k)} than {s.w(g, 1 - k)} chose {c.lower()}?', [s.rd(g, i, k), s.rd(g, i, 1 - k), f'Subtract: {h} − {l} = [[{d}]]'], f'{h} − {l} = {d}', [s.tool(g), dict(k='barmodel', mode='compare', a=h, b=l)], (f'{g["N"][k]} has {h}. / {g["N"][1 - k]} has {l}.', f'{h} − {l} = [{d}].'), s.CV, q=True, done=done)
+        p = P(f'How many more {s.w(g, k)} than {s.w(g, 1 - k)} chose {c.lower()}?', [f'Read the key: {g["N"][0]}, {g["N"][1]}', f'Read the 2 bars: [[{a} and {b}]]', f'Subtract: {h} − {l} = [[{d}]]'], f'{h} − {l} = {d}', [s.tool(g), dict(k='barmodel', mode='compare', a=h, b=l)], (f'{g["N"][k]} has {h}. / {g["N"][1 - k]} has {l}.', f'{h} − {l} = [{d}].'), s.CV, q=True, done=done)
         summed(p, f'{h} − {l} =', str(d)); return s.fin(p, g, i, ((i, 0), (i, 1)), str(d))
     def dmore(s, done=0):
         g = s.g(); i = s.r.randrange(3); c = g['cats'][i]; a, b = g['vals'][i], g['v2'][i]; d = abs(a - b); up_ = b > a; sg = '+' if up_ else '−'; N = g['N'][1]
@@ -55,7 +62,7 @@ class Dual(Base):
         summed(p, f'{a} {sg} {d} =', str(b)); return s.fin(p, g, i, ((i, 0), (i, 1)), str(b), True)
     def both(s, done=0):
         g = s.g(); i = s.r.randrange(3); c = g['cats'][i]; a, b = g['vals'][i], g['v2'][i]; T = a + b
-        p = P(f'How many children chose {c.lower()} in all?', [s.rd(g, i, 0), s.rd(g, i, 1), f'Add: {a} + {b} = [[{T}]]'], f'{a} + {b} = {T}', [dict(k='barmodel', mode='partwhole', whole='?', parts=[a, b], answer=T), dict(k='partwhole', whole='?', parts=[a, b], answer=T)], (f'{g["N"][0]} has {a}. / {g["N"][1]} has {b}.', f'{a} + {b} = [{T}].'), s.CV, q=True, done=done)
+        p = P(f'How many children chose {c.lower()} in all?', [f'Read the key: {g["N"][0]}, {g["N"][1]}', f'Read the 2 bars: [[{a} and {b}]]', f'Add: {a} + {b} = [[{T}]]'], f'{a} + {b} = {T}', [dict(k='barmodel', mode='partwhole', whole='?', parts=[a, b], answer=T), dict(k='partwhole', whole='?', parts=[a, b], answer=T)], (f'{g["N"][0]} has {a}. / {g["N"][1]} has {b}.', f'{a} + {b} = [{T}].'), s.CV, q=True, done=done)
         summed(p, f'{a} + {b} =', str(T)); return s.fin(p, g, i, ((i, 0), (i, 1)), str(T))
     def dboth(s, done=0):
         g = s.g(); i = s.r.randrange(3); c = g['cats'][i]; a, b = g['vals'][i], g['v2'][i]; T = a + b; N = g['N'][1]
@@ -91,30 +98,31 @@ class Two(Base):
         v = [q[:] for q in g['v']]; R = list(g['R']); C = list(g['C'])
         if tot: v = [q + [sum(q)] for q in v] + [[a + b for a, b in zip(*v)]]; v[2] += [sum(v[2])]; R += ['Total']; C += ['Total']
         return dict(k='datatable', cols=C, rows=R, data=[['?' if (i, j) in hide else x for j, x in enumerate(q)] for i, q in enumerate(v)], corner='', title=g['title'], **({'answers': [v[i][j] for i, j in hide]} if hide else {}))
+    FRONT = dict(total=('total/1', 'total/1'), miss=('miss', 'fill'))
     CV = (['Put counters in each box of a big table.', 'Point to the row and the column.', 'Count the counters where they meet.'], ['Slide a finger along the row.', 'Slide a finger down the column.', 'Stop where they meet.'])
     def who(s, g, i): n = g['R'][i]; return n.lower() if n in ('Girls', 'Boys') else f'{n} children'
     def read(s, done=0):
         g = s.g(); i, j = s.r.randrange(2), s.r.randrange(3); v = g['v'][i][j]; c = g['C'][j]
-        p = P(f'How many {s.who(g, i)} chose {c.lower()}?', [f'Find the row {g["R"][i]}', f'Find the column {c}', f'Go to the box where they meet: [[{v}]]'], str(v), [s.tool(g), nl(0, v, f'+{v}')], (f'I look at the row {g["R"][i]}. / I look at the column {c}.', f'They meet at [{v}].'), s.CV, q=True, done=done)
-        A = s.pic(g); Z = s.pic(g, row=i, cl=j, col={(i, j): RE}); p['fig'] = [s.pic(g, row=i, cl=j), Z]; return art(p, A, Z, str(v), True)
+        p = P(f'How many {s.who(g, i)} chose {c.lower()}?', [f'Find the row: {g["R"][i]}', f'Find the column: {c}', f'Read the box: they meet at [[{v}]]'], str(v), [s.tool(g), nl(0, v, f'+{v}')], (f'I look at the row {g["R"][i]}. / I look at the column {c}.', f'They meet at [{v}].'), s.CV, q=True, done=done)
+        A = s.pic(g); Z = s.pic(g, row=i, cl=j, col={(i, j): RE}); p['st'] = s.pic(g, row=i); p['fig'] = [s.pic(g, row=i, cl=j), Z]; return art(p, A, Z, str(v), True)
     def write(s, done=0):
         g = s.g(); i, j = s.r.randrange(2), s.r.randrange(3); v = g['v'][i][j]; c = g['C'][j]
         p = P(f'{v} {s.who(g, i)} chose {c.lower()}. Complete the table. Write the missing number.', [f'Find the row {g["R"][i]}', f'Find the column {c}', f'Write [[{v}]] in the box where they meet'], f'{g["R"][i]}, {c}: {v}.', [dict(k='tally', cats=[c], counts=[v], head=g['R'][i]), nl(0, v, f'+{v}')], (f'I find {g["R"][i]} and {c}. / I look where they meet.', f'I write [{v}].'), s.CV, q=True, done=done)
         summed(p, f'0 + {v} =', str(v)); A = s.pic(g, hide=((i, j),)); Z = s.pic(g, row=i, cl=j, col={(i, j): RE}); p['fig'] = [s.pic(g, hide=((i, j),), row=i, cl=j), Z]; return art(p, A, Z, str(v), True)
-    def total(s, done=0):
-        g = s.g(); down = s.nx('dn', [1, 1, 0]); r = s.r
+    def total(s, only='', done=0):
+        g = s.g(); down = only or s.nx('dn', [1, 1, 0]); r = s.r
         if down: j = r.randrange(3); L = [q[j] for q in g['v']]; q = f'How many children chose {g["C"][j].lower()}?'; N = g['R']; kw = dict(cl=j); I = [(0, j), (1, j)]
         else: i = r.randrange(2); L = g['v'][i]; q = f'How many {s.who(g, i)} are there in all?'; N = g['C']; kw = dict(row=i); I = [(i, j) for j in range(3)]
-        T = sum(L); e = ' + '.join(map(str, L)); p = P(q, [', '.join(f'{n} [[{x}]]' for n, x in zip(N, L)), f'Add: {e} = [[{T}]]', f'Write: [[{T} children]]'], f'{e} = {T}', [dict(k='barmodel', mode='partwhole', whole='?', parts=L, answer=T), dict(k='partwhole', whole='?', parts=L, answer=T)], (f'I look at {"1 column" if down else "1 row"}. / I add the numbers.', f'{e} = [{T}].'), s.CV, q=True, done=done)
-        summed(p, e + ' =', str(T)); A = s.pic(g); Z = s.pic(g, col={x: (BL, OR, GR)[k] for k, x in enumerate(I)}, **kw); p['fig'] = [s.pic(g, **kw), Z]; return art(p, A, Z, str(T), True)
+        T = sum(L); e = ' + '.join(map(str, L)); p = P(q, [f'Find the {"column" if down else "row"}: {g["C"][j] if down else g["R"][i]}', f'Read the numbers: [[w|{", ".join(map(str, L))}]]', f'Add: {e} = [[{T}]]'], f'{e} = {T}', [dict(k='barmodel', mode='partwhole', whole='?', parts=L, answer=T), dict(k='partwhole', whole='?', parts=L, answer=T)], (f'I look at {"1 column" if down else "1 row"}. / I add the numbers.', f'{e} = [{T}].'), s.CV, q=True, done=done)
+        summed(p, e + ' =', str(T)); A = s.pic(g); Z = s.pic(g, col={x: (BL, OR, GR)[k] for k, x in enumerate(I)}, **kw); p['st'] = s.pic(g, **kw); p['fig'] = [s.pic(g, **kw), Z]; return art(p, A, Z, str(T), True)
     def totals(s, done=0):
         g = s.g(); H = [(0, 3), (1, 3)] if s.nx('tt', [0, 1]) else [(2, 0), (2, 1)]; rows = H[0][1] == 3; v = g['v']; L = [v[i] if rows else [v[0][j], v[1][j]] for i, j in H]; T = [sum(x) for x in L]; N = [g['R'][i] if rows else g['C'][j] for i, j in H]
         p = P('Complete the table. Write the missing totals.', [f'{n}: {" + ".join(map(str, x))} = [[{t}]]' for n, x, t in zip(N, L, T)] + [f'Write them in the table: [[{T[0]}, {T[1]}]]'], f'{N[0]} {T[0]}, {N[1]} {T[1]}', [s.tool(g, True, H)], ('A total is all the numbers added. / I add each ' + ('row.' if rows else 'column.'), f'The totals are [{T[0]}] and [{T[1]}].'), s.CV, q=True, done=done)
         p['short'] = f'{T[1]}'; A = s.pic(g, True, hide=H); Z = s.pic(g, True, col={H[0]: BL, H[1]: OR}); p['fig'] = [A, Z]; return art(p, A, Z, str(T[1]), True)
     def mis(s, ask, done):
         g = s.g(); i, j = s.r.randrange(2), s.r.randrange(3); v = g['v'][i][j]; o = g['v'][1 - i][j]; T = v + o; c = g['C'][j]; n, m = g['R'][i], g['R'][1 - i]; H = ((i, j),)
-        p = P(f'How many {s.who(g, i)} chose {c.lower()}?' if ask else 'Complete the table. Write the missing number.', [f'Look at the column {c}. The total is [[{T}]]', f'{m} is [[{o}]]', f'Subtract: {T} − {o} = [[{v}]]'], f'{T} − {o} = {v}', [nl(o, T, f'+{v}'), dict(k='partwhole', whole=T, parts=[o, '?'], answer=v)], (f'The total for {c} is {T}. / I take away {o}.', f'{T} − {o} = [{v}].'), s.CV, q=True, done=done)
-        summed(p, f'{T} − {o} =', str(v)); A = s.pic(g, True, hide=H); Z = s.pic(g, True, cl=j, col={(i, j): RE, (1 - i, j): OR, (2, j): BL}); p['fig'] = [s.pic(g, True, hide=H, cl=j), Z]; return art(p, A, Z, str(v), True)
+        p = P(f'How many {s.who(g, i)} chose {c.lower()}?' if ask else 'Complete the table. Write the missing number.', [f'Read the total: {c} is [[{T}]]', f'Read the other number: {m}, [[{o}]]', f'Subtract: {T} − {o} = [[{v}]]'], f'{T} − {o} = {v}', [nl(o, T, f'+{v}'), dict(k='partwhole', whole=T, parts=[o, '?'], answer=v)], (f'The total for {c} is {T}. / I take away {o}.', f'{T} − {o} = [{v}].'), s.CV, q=True, done=done)
+        summed(p, f'{T} − {o} =', str(v)); A = s.pic(g, True, hide=H); Z = s.pic(g, True, cl=j, col={(i, j): RE, (1 - i, j): OR, (2, j): BL}); p['st'] = s.pic(g, True, hide=H, cl=j, col={(2, j): BL}); p['fig'] = [s.pic(g, True, hide=H, cl=j), Z]; return art(p, A, Z, str(v), True)
     def miss(s, done=0): return s.mis(1, done)
     def fill(s, done=0): return s.mis(0, done)
     def chart(s, k):
@@ -159,8 +167,8 @@ class Ratio(Base):
     def mul(s, p, n, k): summed(p, f'{n} × {k} =', str(n * k)); p['tools'] = [dict(k='barmodel', mode='equal', total='?', groups=k, each=n), dict(k='equalgroups', groups=k, each=n, total='?')] if n * k < 41 else [dict(k='barmodel', mode='equal', total='?', groups=k, each=n), dict(k='countingstick', step=n, ask=[k])]; return p
     def next(s, done=0):
         g = s.g(m=(3, 4)); a, b, k = g['a'], g['b'], g['k']; cols = range(1, k + 1); A_, B_ = a * k, b * k; t = g['t']
-        p = P(f'{s.fe(g)} How many {t[1]} for {A_} {t[0]}?', [f'The {t[3]} row goes up in [[{b}]]s', f'Count on: [[{", ".join(str(b * j) for j in cols)}]]', f'Write: [[{B_} {t[1]}]]'], f'{B_} {t[1]}', [], (f'Each column is 1 more group. / {t[3]} goes up by {b}.', f'{b * k - b} + {b} = [{B_}].'), s.CV, q=True, done=done); s.mul(p, b, k)
-        A = s.pic(g, cols, ((1, k - 1),)); Z = s.pic(g, cols, col={(1, k - 1): RE}, lit=(1,)); p['fig'] = [s.pic(g, cols, ((1, k - 1),), lit=(1,)), Z]; return art(p, A, Z, str(B_), True)
+        p = P(f'{s.fe(g)} How many {t[1]} for {A_} {t[0]}?', [f'Read the first column: {a} and {b}', f'Add 1 more group: + [[{b}]] each time', f'Write the next number: [[{B_}]]'], f'{B_} {t[1]}', [], (f'Each column is 1 more group. / {t[3]} goes up by {b}.', f'{b * k - b} + {b} = [{B_}].'), s.CV, q=True, done=done); s.mul(p, b, k)
+        A = s.pic(g, cols, ((1, k - 1),)); Z = s.pic(g, cols, col={(1, k - 1): RE}, lit=(1,)); p['st'] = s.pic(g, cols, ((1, k - 1),), col={(0, 0): OR, (1, 0): BL}); p['fig'] = [s.pic(g, cols, ((1, k - 1),), lit=(1,)), Z]; return art(p, A, Z, str(B_), True)
     def beads(s, done=0, back=False):
         g = s.g(True, (3, 5)); a, b, k = g['a'], g['b'], g['k']; A_, B_ = a * k, b * k; x, y = (B_, A_) if back else (A_, B_); nx, ny = ('blue', 'red') if back else ('red', 'blue'); u, v = (b, a) if back else (a, b)
         p = P(f'{s.fe(g)} There are {x} {nx} beads. Draw the groups. How many {ny} beads are there?', [f'Groups: {x} ÷ {u} = [[{k}]]', f'Draw [[{k}]] groups', f'{ny.capitalize()}: {k} × {v} = [[{y}]]'], f'{k} groups. {y} {ny} beads.', [], (f'{x} ÷ {u} = {k} groups. / Each group has {v} {ny} beads.', f'{k} × {v} = [{y}].'), s.CV, q=True, done=done); s.mul(p, v, k); summed(p, f'{k} × {v} =', str(y)); p['tools'] = [dict(k='barmodel', mode='equal', total='?', groups=k, each=v), dict(k='equalgroups', groups=k, each=v, total='?')]
@@ -168,19 +176,19 @@ class Ratio(Base):
     def bback(s, done=0): return s.beads(done, True)
     def times(s, done=0):
         g = s.g(m=(4, 9)); a, b, k = g['a'], g['b'], g['k']; A_, B_ = a * k, b * k; t = g['t']
-        p = P(f'{s.fe(g)} How many {t[1]} for {A_} {t[0]}?', [f'{t[2]}: {a} × [[{k}]] = {A_}', f'Do the same to {t[3]}: {b} × {k} = [[{B_}]]', f'Write: [[{B_} {t[1]}]]'], f'{b} × {k} = {B_}', [], (f'{a} × {k} = {A_}. / I multiply both rows by {k}.', f'{b} × {k} = [{B_}].'), s.CV, q=True, done=done); s.mul(p, b, k)
-        A = s.pic(g, (1, k), ((1, 1),)); Z = s.pic(g, (1, k), ar=[(0, 1, f'× {k}')], col={(1, 1): BL}); p['fig'] = [A, Z]; return art(p, A, Z, str(B_), True)
+        p = P(f'{s.fe(g)} How many {t[1]} for {A_} {t[0]}?', [f'Read the row you know: {t[2]}, [[{a}]] to [[{A_}]]', f'Find the times: {a} × [[{k}]] = {A_}', f'Do the same: {b} × {k} = [[{B_}]]'], f'{b} × {k} = {B_}', [], (f'{a} × {k} = {A_}. / I multiply both rows by {k}.', f'{b} × {k} = [{B_}].'), s.CV, q=True, done=done); s.mul(p, b, k)
+        A = s.pic(g, (1, k), ((1, 1),)); Z = s.pic(g, (1, k), ar=[(0, 1, f'× {k}')], col={(1, 1): BL}); p['st'] = s.pic(g, (1, k), ((1, 1),), col={(0, 0): OR, (0, 1): OR}); p['fig'] = [A, Z]; return art(p, A, Z, str(B_), True)
     def back(s, done=0):
         g = s.g(m=(3, 9)); a, b, k = g['a'], g['b'], g['k']; A_, B_ = a * k, b * k; t = g['t']
-        p = P(f'{s.fe(g)} How many {t[0]} for {B_} {t[1]}?', [f'{t[3]}: {b} × [[{k}]] = {B_}', f'Do the same to {t[2]}: {a} × {k} = [[{A_}]]', f'Write: [[{A_} {t[0]}]]'], f'{a} × {k} = {A_}', [], (f'{b} × {k} = {B_}. / I multiply both rows by {k}.', f'{a} × {k} = [{A_}].'), s.CV, q=True, done=done); s.mul(p, a, k)
-        A = s.pic(g, (1, k), ((0, 1),)); Z = s.pic(g, (1, k), ar=[(0, 1, f'× {k}')], col={(0, 1): BL}); p['fig'] = [A, Z]; return art(p, A, Z, str(A_), True)
+        p = P(f'{s.fe(g)} How many {t[0]} for {B_} {t[1]}?', [f'Read the row you know: {t[3]}, [[{b}]] to [[{B_}]]', f'Find the times: {b} × [[{k}]] = {B_}', f'Do the same: {a} × {k} = [[{A_}]]'], f'{a} × {k} = {A_}', [], (f'{b} × {k} = {B_}. / I multiply both rows by {k}.', f'{a} × {k} = [{A_}].'), s.CV, q=True, done=done); s.mul(p, a, k)
+        A = s.pic(g, (1, k), ((0, 1),)); Z = s.pic(g, (1, k), ar=[(0, 1, f'× {k}')], col={(0, 1): BL}); p['st'] = s.pic(g, (1, k), ((0, 1),), col={(1, 0): OR, (1, 1): OR}); p['fig'] = [A, Z]; return art(p, A, Z, str(A_), True)
     def fill(s, done=0):
         g = s.g(m=(4, 6)); a, b, k = g['a'], g['b'], g['k']; t = g['t']; cols = (1, 2, k); X = (2 * b, k * b)
         p = P(f'{s.fe(g)} Complete the table. Write the missing numbers.', [f'{t[2]}: {a} × 2 = {2 * a}. So {b} × 2 = [[{X[0]}]]', f'{t[2]}: {a} × {k} = {k * a}. So {b} × {k} = [[{X[1]}]]'], f'{t[3]}: {b}, {X[0]}, {X[1]}', [], ('I find what each column is times. / I multiply both rows.', f'The missing numbers are [{X[0]}] and [{X[1]}].'), s.CV, q=True, done=done); s.mul(p, b, k)
         A = s.pic(g, cols, ((1, 1), (1, 2))); Z = s.pic(g, cols, col={(1, 1): BL, (1, 2): BL}); p['fig'] = [A, Z]; return art(p, A, Z, str(X[1]), True)
     def chart(s, k_):
         g = s.g(m=(3, 4) if k_ == 'next' else (4, 6)); a, b, k = g['a'], g['b'], g['k']; t = g['t']; A_, B_ = a * k, b * k; B = '#111'; cols = range(1, k + 1)
-        if k_ == 'next': return chart('Use a ratio table', f'{s.fe(g)} How many {t[1]} for {A_} {t[0]}?', [('Read the first column', f'{{o:{a}}} {t[2].lower()} go with {{b:{b}}} {t[3].lower()}.', s.pic(g, cols, ((1, k - 1),), col={(0, 0): OR, (1, 0): BL})), ('Add 1 more group', f'The {t[2]} row goes up in {{o:{a}s}}. The {t[3]} row goes up in {{b:{b}s}}.', s.pic(g, cols, ((1, k - 1),), col={(1, j): BL for j in range(k - 1)}, lit=(1,))), ('Write the next number', f'{B_ - b} + {{b:{b}}} = {{r:{B_}}}. {{g:✓}}', s.pic(g, cols, col={(1, k - 1): RE}))], f'Do not add {a} to the {t[3]} row. Add {b}.', f'“For every {a}, there are {b}.”')
+        if k_ == 'next': return chart('Use a ratio table', f'{s.fe(g)} How many {t[1]} for {A_} {t[0]}?', [('Read the first column', f'{{o:{a}}} {t[2].lower()} go with {{b:{b}}} {t[3].lower()}.', s.pic(g, cols, ((1, k - 1),), col={(0, 0): OR, (1, 0): BL})), ('Add 1 more group', f'The {t[2]} row goes up by {{o:{a}s}}. The {t[3]} row goes up by {{b:{b}s}}.', s.pic(g, cols, ((1, k - 1),), col={(1, j): BL for j in range(k - 1)}, lit=(1,))), ('Write the next number', f'{B_ - b} + {{b:{b}}} = {{r:{B_}}}. {{g:✓}}', s.pic(g, cols, col={(1, k - 1): RE}))], f'Do not add {a} to the {t[3]} row. Add {b}.', f'“For every {a}, there are {b}.”')
         x, y, n1, n2, i = (a, b, t[2], t[3], 1) if k_ == 'times' else (b, a, t[3], t[2], 0); X, Y = x * k, y * k
         return chart('Multiply both rows' if i else 'Find the other amount', f'{s.fe(g)} How many {t[i]} for {X} {t[1 - i]}?', [('Read the row you know', f'{n1} goes from {{o:{x}}} to {{o:{X}}}.', s.pic(g, (1, k), ((i, 1),), col={(1 - i, 0): OR, (1 - i, 1): OR})), ('Find the times', f'{{o:{x}}} × {{r:{k}}} = {{o:{X}}}. We multiply by {{r:{k}}}.', eqp([[(x, OR), ('×', B), (k, RE)], [('=', B), (X, OR)]], 140)), ('Do the same', f'{n2}: {y} × {{r:{k}}} = {{b:{Y}}}. {{g:✓}}', s.pic(g, (1, k), ar=[(0, 1, f'× {k}')], col={(i, 1): BL}))], f'{x} to {X} is + {X - x}. Do not add {X - x} to {y}. Multiply.', f'“{x} × {k} = {X}, so {y} × {k} = {Y}.”')
 
@@ -215,16 +223,16 @@ class Meas(Base):
     def dt(s, g): return dict(k='datatable', cols=['Inches'], rows=g[0], data=[[v] for v in g[1]], corner='Thing')
     def read(s, done=0):
         g = s.g(2); i = s.r.randrange(2); n, v = g[0][i], g[1][i]
-        p = P(f'Find how long the {n.lower()} is.', [f'The {n.lower()} starts at [[0]]', f'Go to the end. Go down to the ruler: [[{v}]]', f'Write: [[{v} inches]]'], f'{v} inches', [s.rul(n, v), nl(0, v, f'+{v}')], (f'It starts at 0. / I look at the other end.', f'It is [{v}] inches long.'), s.CV, q=True, done=done)
-        A = s.pic(g); Z = s.pic(g, col={i: O5}, guide=(i,), lab=(i,), lit=(i,)); p['fig'] = [s.pic(g, lit=(i,)), Z]; return art(p, A, Z, str(v), True)
+        p = P(f'Find how long the {n.lower()} is.', [f'Start at 0: find the {n.lower()}', f'Go to the end: [[{v}]] on the ruler', f'Write the length: [[{v} inches]]'], f'{v} inches', [s.rul(n, v), nl(0, v, f'+{v}')], (f'It starts at 0. / I look at the other end.', f'It is [{v}] inches long.'), s.CV, q=True, done=done)
+        A = s.pic(g); Z = s.pic(g, col={i: O5}, guide=(i,), lab=(i,), lit=(i,)); p['st'] = s.pic(g, col={i: O5}, lit=(i,)); p['fig'] = [s.pic(g, lit=(i,)), Z]; return art(p, A, Z, str(v), True)
     def draw(s, done=0):
         g = s.g(1); n, v = g[0][0], g[1][0]
         p = P(f'The {n.lower()} is {v} inches long. Draw a bar for the {n.lower()}.', ['Start at 0 on the ruler', f'Go to [[{v}]]. Make a line up', f'Draw the bar from 0 to [[{v}]]'], f'A bar from 0 to {v}.', [nl(0, v, f'+{v}'), dict(k='tally', cats=[n], counts=[v], head='Inches')], ('I start at 0. / I stop at the number.', f'My bar stops at [{v}].'), s.CV, q=True, done=done)
         summed(p, f'0 + {v} =', str(v)); A = s.pic(g, ()); Z = s.pic(g, col={0: O5}, guide=(0,), lab=(0,)); p['fig'] = [A, Z]; p = art(p, A, Z, str(v), True); p.update({k: p[k].replace('0 0 220 106', '0 0 220 150', 1) for k in ('art', 'key')}); return p
     def fill(s, done=0):
         g = s.g(); N, L = g; i = s.r.randrange(3)
-        p = P('Measure each thing. Complete the table.', [f'{N[0]}: [[{L[0]}]] inches', f'{N[1]}: [[{L[1]}]] inches', f'{N[2]}: [[{L[2]}]] inches'], ', '.join(f'{n} {v}' for n, v in zip(N, L)), [nl(0, L[2], f'+{L[2]}')], ('I measure from 0. / I write the number in the row.', f'The {N[2].lower()} is [{L[2]}] inches.'), s.CV, q=True, done=done)
-        summed(p, f'0 + {L[2]} =', str(L[2])); A = s.pic(g, tab=1, hide=(0, 1, 2)); Z = s.pic(g, tab=1, col={0: B5, 1: O5, 2: HH}, hot={0: BL, 1: OR, 2: GR}, guide=(0, 1, 2)); p['fig'] = [A, Z]; return art(p, A, Z, str(L[2]), True)
+        p = P('Measure each thing. Complete the table.', [f'Measure 1 thing: {N[0]}, [[{L[0]}]] inches', f'Write it in its row: [[{L[0]}]]', f'Do the others: [[{L[1]}]] and [[{L[2]}]]'], ', '.join(f'{n} {v}' for n, v in zip(N, L)), [nl(0, L[2], f'+{L[2]}')], ('I measure from 0. / I write the number in the row.', f'The {N[2].lower()} is [{L[2]}] inches.'), s.CV, q=True, done=done)
+        summed(p, f'0 + {L[2]} =', str(L[2])); A = s.pic(g, tab=1, hide=(0, 1, 2)); Z = s.pic(g, tab=1, col={0: B5, 1: O5, 2: HH}, hot={0: BL, 1: OR, 2: GR}, guide=(0, 1, 2)); p['st'] = s.pic(g, tab=1, hide=(0, 1, 2), col={0: B5}, guide=(0,), lab=(0,)); p['fig'] = [A, Z]; return art(p, A, Z, str(L[2]), True)
     def long(s, done=0):
         hi = s.nx('hl', [1, 0])
         while True:
@@ -235,8 +243,8 @@ class Meas(Base):
         A = s.pic(g, tab=1, ruler=False); Z = s.pic(g, tab=1, ruler=False, lit=(i,), hot={i: OR}); p['fig'] = [A, Z]; return art(p, A, Z, N[i], True)
     def diff(s, done=0):
         g = s.g(); N, L = g; i, j = sorted(s.r.sample(range(3), 2), key=lambda q: -L[q]); a, b = L[i], L[j]; d = a - b
-        p = P(f'The {N[i].lower()} is longer than the {N[j].lower()}. Find the difference.', [f'{N[i]}: [[{a}]] inches', f'{N[j]}: [[{b}]] inches', f'Subtract: {a} − {b} = [[{d}]]'], f'{a} − {b} = {d} inch' + ('' if d == 1 else 'es'), [dict(k='barmodel', mode='compare', a=a, b=b), nl(b, a, f'+{d}')], (f'The {N[i].lower()} is {a}. / The {N[j].lower()} is {b}.', f'{a} − {b} = [{d}].'), s.CV, q=True, done=done)
-        summed(p, f'{a} − {b} =', str(d)); A = s.pic(g, tab=1, ruler=False); Z = s.pic(g, tab=1, ruler=False, lit=(i, j), hot={i: BL, j: OR}); p['fig'] = [s.pic(g, tab=1, ruler=False, lit=(i, j)), Z]; return art(p, A, Z, str(d), True)
+        p = P(f'The {N[i].lower()} is longer than the {N[j].lower()}. Find the difference.', [f'Read the first length: {N[i]}, [[{a}]]', f'Read the second length: {N[j]}, [[{b}]]', f'Subtract: {a} − {b} = [[{d}]]'], f'{a} − {b} = {d} inch' + ('' if d == 1 else 'es'), [dict(k='barmodel', mode='compare', a=a, b=b), nl(b, a, f'+{d}')], (f'The {N[i].lower()} is {a}. / The {N[j].lower()} is {b}.', f'{a} − {b} = [{d}].'), s.CV, q=True, done=done)
+        summed(p, f'{a} − {b} =', str(d)); A = s.pic(g, tab=1, ruler=False); Z = s.pic(g, tab=1, ruler=False, lit=(i, j), hot={i: BL, j: OR}); p['st'] = s.pic(g, tab=1, ruler=False, lit=(i,), hot={i: BL}); p['fig'] = [s.pic(g, tab=1, ruler=False, lit=(i, j)), Z]; return art(p, A, Z, str(d), True)
     def dmore(s, done=0):
         g = s.g(2); N, L = g; a, b = L; d = abs(a - b); up_ = b > a; sg = '+' if up_ else '−'; n, m = N[1].lower(), N[0].lower()
         p = P(f'The {n} is {d} inch{"es" if d > 1 else ""} {"longer" if up_ else "shorter"} than the {m}. Draw a bar for the {n}.', [f'The {m} is [[{a}]] inches', f'{a} {sg} {d} = [[{b}]]', f'Draw the {n} from 0 to [[{b}]]'], f'{a} {sg} {d} = {b}. A bar from 0 to {b}.', [nl(a, b, f'{sg}{d}'), dict(k='partwhole', whole='?', parts=[a, d], answer=b) if up_ else dict(k='partwhole', whole=a, parts=[d, '?'], answer=b)], (f'The {m} is {a}. / I {"add" if up_ else "subtract"} {d}.', f'My bar stops at [{b}].'), s.CV, q=True, done=done)
@@ -250,7 +258,7 @@ class Meas(Base):
 # ------------------------------------------------------------------ thermometers
 class Temp(Base):
     grade = 1
-    K = [('Read a thermometer', 'read', ('read', 'color'), ('read', 'read', 'color', 'color')), ('Warmer or colder', 'now', ('now', 'dnow'), ('now', 'now', 'dnow', 'dnow')), ('How much warmer?', 'diff', ('diff', 'ddiff'), ('diff', 'diff', 'ddiff', 'ddiff'))]; X = ('read', 'dnow')
+    K = [('Read a thermometer', 'read', ('read/5', 'read/2'), ('read', 'read', 'color', 'color')), ('Warmer or colder', 'now', ('now', 'dnow'), ('now', 'now', 'dnow', 'dnow')), ('How much warmer?', 'diff', ('diff', 'ddiff'), ('diff', 'diff', 'ddiff', 'ddiff'))]; X = ('read', 'dnow')
     def th(s, cx, v, m, y=8, H=150, col=False, lit=None, name='', guide=False, ghost=None):
         """1 thermometer: labels every 10, a mark every m degrees, 0 to 40"""
         y0, y1 = y + H - 26, y + 14; Y = lambda q: y0 - q / 40 * (y0 - y1); f = '#E0463E' if col else '#9AA3AF'; o = (tx(cx, y + H + 16, name, 15) if name else '')
@@ -263,35 +271,36 @@ class Temp(Base):
         return o + tx(cx + 19, y + 3, '°C', 13, a='start')
     def one(s, v, m, H=165, **k): return svg(H + 12, s.th(104, v, m, 10, H, **k))
     def two(s, a, b, m, ka={}, kb={}): return svg(192, s.th(52, a, m, 10, 158, name='A', **ka) + s.th(162, b, m, 10, 158, name='B', **kb))
+    FRONT = dict(read=('read/5', 'read/2'))
     def m(s): return s.nx('m', [5, 10, 2, 5])
-    def rd(s, v, m): L = v - v % 10; return [f'The labels go up in 10s. Each mark is [[{m}]]'] + ([f'Start at {L}. Count on: [[{", ".join(map(str, range(L + m, v + 1, m)))}]]'] if v % 10 else [f'The line stops at the label [[{v}]]'])
+    def rd(s, v, m): L = v - v % 10; return [f'Look at the marks: each mark is [[{m}]]', f'Find the top: it is {"past" if v % 10 else "at"} [[{L}]]'] + ([f'Count on from {L}: [[{", ".join(map(str, range(L + m, v + 1, m)))}]]'] if v % 10 else [])
     CV = (['Make a tower of cubes for the red line.', 'Count the cubes.', 'Say the temperature.'], ['Put a finger at the top of the red line.', 'Go across to the numbers.', 'Read the temperature.'])
     def tool(s, v, m, w=None): return dict(k='thermometer', min=0, max=40, step=m, unit='°C', value=v, lab=10, **({'value2': w} if w is not None else {}))
     def V(s, m): return s.once(lambda: ('v', s.r.randint(1, 39 // m if m < 10 else 4) * m, m), lambda x: x[1] >= 8 and (m == 10 or x[1] % 10))[1]
-    def read(s, done=0):
-        m = s.m(); v = s.V(m); p = P('What is the temperature?', s.rd(v, m) + [f'Write: [[{v} °C]]'], f'{v} °C', [s.tool(v, m), dict(k='numberline', **{'from': 0}, to=40, step=m, marks=[v])], ('I look at the top of the line. / I read the number next to it.', f'It is [{v}] °C.'), s.CV, q=True, done=done)
-        A = s.one(v, m); Z = s.one(v, m, col=True, guide=True); p['fig'] = [A, Z]; return art(p, A, Z, str(v), True)
+    def read(s, m=0, done=0):
+        m = int(m) or s.m(); v = s.V(m); p = P('What is the temperature?', s.rd(v, m) + [f'Write: [[{v} °C]]'] * (v % 10 == 0), f'{v} °C', [s.tool(v, m), dict(k='numberline', **{'from': 0}, to=40, step=m, marks=[v])], ('I look at the top of the line. / I read the number next to it.', f'It is [{v}] °C.'), s.CV, q=True, done=done)
+        A = s.one(v, m); Z = s.one(v, m, col=True, guide=True); p['st'] = s.one(v, m, col=True); p['fig'] = [A, Z]; return art(p, A, Z, str(v), True)
     def color(s, done=0):
         m = s.m(); v = s.V(m); p = P(f'Color the thermometer to show {v} °C.', s.rd(v, m) + [f'Color up to [[{v}]]'], f'The line stops at {v}.', [s.tool(v, m), nl(0, v, f'+{v}')], (f'I find {v} on the thermometer. / I color from the bottom.', f'I stop at [{v}].'), s.CV, q=True, done=done)
         summed(p, f'{v // 10 * 10} + {v % 10} =', str(v)) if v > 9 else summed(p, f'0 + {v} =', str(v)); A = s.one(None, m); Z = s.one(v, m, col=True, guide=True); p['fig'] = [A, Z]; return art(p, A, Z, str(v), True)
     def nw(s, draw, done):
         r = s.r; m = 5; a, d, up_ = s.once(lambda: (r.randrange(5, 40, 5), r.choice([5, 10, 10, 15] if draw else [5, 10, 20]), r.random() < .5), lambda x: 0 < x[0] + (x[1] if x[2] else -x[1]) < 41); b = a + d if up_ else a - d; sg = '+' if up_ else '−'; w = 'warmer' if up_ else 'colder'
-        p = P(f'It is {a} °C. It gets {d} °C {w}. ' + ('Color the thermometer to show it.' if draw else 'Find the new temperature.'), [f'It is [[{a}]] °C now', f'{w.capitalize()}: go {"up" if up_ else "down"}. {a} {sg} {d} = [[{b}]]', f'Color up to [[{b}]]' if draw else f'Write: [[{b} °C]]'], f'{a} {sg} {d} = {b} °C', [s.tool(a, m, d if up_ else -d), dict(nl(a, b, f'{sg}{d}'))], (f'It is {a} °C. / {w.capitalize()} means {"up" if up_ else "down"}.', f'Now it is [{b}] °C.'), s.CV, q=True, done=done)
-        summed(p, f'{a} {sg} {d} =', str(b)); A = s.one(None if draw else a, m); Z = s.one(b, m, col=True, guide=True, ghost=a); p['fig'] = [A, Z]; return art(p, A, Z, str(b), True)
+        p = P(f'It is {a} °C. It gets {d} °C {w}. ' + ('Color the thermometer to show it.' if draw else 'Find the new temperature.'), [f'Find the start: it is [[{a}]] °C', f'Up or down? Go [[{"up" if up_ else "down"}]]', f'Count to the new number: {a} {sg} {d} = [[{b}]]'] + [f'Color up to [[{b}]]'] * bool(draw), f'{a} {sg} {d} = {b} °C', [s.tool(a, m, d if up_ else -d), dict(nl(a, b, f'{sg}{d}'))], (f'It is {a} °C. / {w.capitalize()} means {"up" if up_ else "down"}.', f'Now it is [{b}] °C.'), s.CV, q=True, done=done)
+        summed(p, f'{a} {sg} {d} =', str(b)); A = s.one(None if draw else a, m); Z = s.one(b, m, col=True, guide=True, ghost=a); p['st'] = s.one(a, m, col=True, guide=True); p['fig'] = [A, Z]; return art(p, A, Z, str(b), True)
     def now(s, done=0): return s.nw(0, done)
     def dnow(s, done=0): return s.nw(1, done)
     def ab(s): r = s.r; return s.once(lambda: (r.randrange(5, 41, 5), r.randrange(5, 41, 5)), lambda x: x[0] != x[1] and abs(x[0] - x[1]) < 25)
     def diff(s, done=0):
         a, b = s.ab(); hi = 'A' if a > b else 'B'; lo = 'B' if hi == 'A' else 'A'; h, l = max(a, b), min(a, b); d = h - l
-        p = P(f'{hi} is warmer than {lo}. Find the difference.', [f'{hi} is [[{h}]] °C', f'{lo} is [[{l}]] °C', f'Subtract: {h} − {l} = [[{d}]]'], f'{h} − {l} = {d} °C', [dict(k='barmodel', mode='compare', a=h, b=l), nl(l, h, f'+{d}')], (f'{hi} is {h}. {lo} is {l}. / I subtract.', f'{h} − {l} = [{d}].'), s.CV, q=True, done=done)
-        summed(p, f'{h} − {l} =', str(d)); A = s.two(a, b, 5); g = dict(col=True, guide=True); Z = s.two(a, b, 5, g, g); p['fig'] = [A, Z]; return art(p, A, Z, str(d), True)
+        p = P(f'{hi} is warmer than {lo}. Find the difference.', [f'Read A: it is [[{a}]] °C', f'Read B: it is [[{b}]] °C', f'Subtract: {h} − {l} = [[{d}]]'], f'{h} − {l} = {d} °C', [dict(k='barmodel', mode='compare', a=h, b=l), nl(l, h, f'+{d}')], (f'{hi} is {h}. {lo} is {l}. / I subtract.', f'{h} − {l} = [{d}].'), s.CV, q=True, done=done)
+        summed(p, f'{h} − {l} =', str(d)); A = s.two(a, b, 5); g = dict(col=True, guide=True); Z = s.two(a, b, 5, g, g); p['st'] = s.two(a, b, 5, g, dict(col=True)); p['fig'] = [A, Z]; return art(p, A, Z, str(d), True)
     def ddiff(s, done=0):
         a, b = s.ab(); d = abs(a - b); up_ = b > a; sg = '+' if up_ else '−'; w = 'warmer' if up_ else 'colder'
         p = P(f'B is {d} °C {w} than A. Color thermometer B.', [f'A is [[{a}]] °C', f'{a} {sg} {d} = [[{b}]]', f'Color B up to [[{b}]]'], f'{a} {sg} {d} = {b} °C', [nl(a, b, f'{sg}{d}'), dict(k='partwhole', whole='?', parts=[a, d], answer=b) if up_ else dict(k='partwhole', whole=a, parts=[d, '?'], answer=b)], (f'A is {a}. / B is {d} {w}.', f'I color B up to [{b}].'), s.CV, q=True, done=done)
         summed(p, f'{a} {sg} {d} =', str(b)); A = s.two(a, None, 5); g = dict(col=True, guide=True); Z = s.two(a, b, 5, g, g); p['fig'] = [A, Z]; return art(p, A, Z, str(b), True)
     def chart(s, k):
         B = '#111'
-        if k == 'read': v = 35; return chart('Read a thermometer', 'What is the temperature?', [('Look at the marks', 'The labels go up in {b:10s}. Each small mark is {r:5}.', s.one(v, 5, 140, col=True)), ('Find the top', 'The red line is past {y:30}.', s.one(v, 5, 140, col=True, lit=30)), ('Count on', '{y:30}, {o:35}. It is {o:35 °C}. {g:✓}', s.one(v, 5, 140, col=True, lit=30, guide=True))], 'The top is not at 31. Each mark is 5.', '“It is 35 degrees.”')
+        if k == 'read': v = 35; return chart('Read a thermometer', 'What is the temperature?', [('Look at the marks', 'The labels go up by {b:10s}. Each small mark is {r:5}.', s.one(v, 5, 140, col=True)), ('Find the top', 'The red line is past {y:30}.', s.one(v, 5, 140, col=True, lit=30)), ('Count on', '{y:30}, {o:35}. It is {o:35 °C}. {g:✓}', s.one(v, 5, 140, col=True, lit=30, guide=True))], 'The top is not at 31. Each mark is 5.', '“It is 35 degrees.”')
         if k == 'now': return chart('Warmer or colder', 'It is 20 °C. It gets 10 °C warmer. Find the new temperature.', [('Find the start', 'It is {b:20 °C}.', s.one(20, 5, 140, col=True, lit=20)), ('Up or down?', '{r:Warmer} means go {r:up}. {b:Colder} means go {b:down}.', eqp([[('warmer', RE), ('+', RE, 1)], [('colder', BL), ('−', BL, 1)]])), ('Count to the new number', '{b:20} + {r:10} = {o:30}. Now it is {o:30 °C}. {g:✓}', s.one(30, 5, 140, col=True, guide=True, ghost=20))], 'Colder means the number goes down.', '“10 more than 20 is 30.”')
         g = dict(col=True, guide=True); return chart('How much warmer?', 'A is warmer than B. Find the difference.', [('Read A', 'A is {b:30 °C}.', s.two(30, 20, 5, g, dict(col=True))), ('Read B', 'B is {o:20 °C}.', s.two(30, 20, 5, g, g)), ('Subtract', '{b:30} − {o:20} = {y:10}. A is {y:10 °C} warmer. {g:✓}', eqp([[(30, BL), ('−', B), (20, OR)], [('=', B), (10, B, 1)]], 180))], 'The answer is not 30. Find the difference.', '“A is 10 degrees warmer than B.”')
 LIST = {'g5-dual-bar-charts': Dual(), 'g2-two-way-tables': Two(), 'g5-solve-ratio-problems-with-a-ratio-table': Ratio(), 'g2-record-the-measurement-data-in-a-table': Meas(), 'g1-temperature': Temp()}
