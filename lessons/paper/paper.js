@@ -11,6 +11,7 @@
     [new RegExp('/lessons/guide3/' + G + '\\.json$'), function () { return 'guide3'; }],
     [new RegExp('/lessons/player/res/' + G + '\\.json$'), function () { return 'res'; }],
     [new RegExp('/lessons/player/paper_matches/' + G + '\\.json$'), function () { return 'paper_matches'; }],
+    [new RegExp('/lessons/steps-write/' + G + '\\.json$'), function () { return 'steps-write'; }],
     // assessments (lessons/_kit/publish.py bundle_files): the help of a folder's questions; a weekly quiz folder's question list and pages
     [new RegExp('/lessons/tests/help/([^/]+)\\.json$'), function () { return 'help'; }, 'help-'],
     [new RegExp('/lessons/tests/(quiz-[^/]+)/(items\\.json|(?!.*-key\\.html)[^/]+\\.html)$'), function (m) { return m[2]; }]
@@ -1195,7 +1196,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
 .pfoot{display:flex;justify-content:space-between;font:400 8pt Lexend,sans-serif;color:#555;border-top:0.3mm solid #bbb;padding-top:1mm;margin-top:1.5mm}
 /* the footer stays one line (a long lesson title is cut with an ellipsis): "Page 1 of 1" is filled in after the layout, and a
    footer that then wrapped pushed the last cards past the page body (warmups-all-2) */
-.pfoot > span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.pfoot .pn{white-space:nowrap;flex:none;margin-left:3mm}
+.pfoot > span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.pfoot .pn{white-space:nowrap;flex:none;margin-left:3mm}.pfoot .pstd{white-space:nowrap;flex:none;margin-left:4mm;font-weight:700;color:#333}
 /* student papers (warm-ups, homework, exit tickets; Tim, 6 Dec, style B; not assessments): the page number alone, big and
    white in a blue circle (lessons/_kit/page_numbers.py); assessments keep "Page n of N".
    S10 (Tim, 9 Dec): the page number at the TOP right: the last thing in the Name / Date line, placed absolutely so nothing
@@ -1293,7 +1294,8 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
   // a homework paper's lesson and level, from its subtitle ("Add 10s across a 100 · Core")
   function lessonOf(A) { const m = /^(.*) · (Core|Support)$/.exec(A.sub || ''); return { title: m ? m[1] : A.sub || A.title, level: m ? m[2] : '' }; }
 
-  function printPage(d, F, isKey, flu) {
+  // std: the lesson's standard, for the foot of every page (Tim, 25 Dec)
+  function printPage(d, F, isKey, flu, std) {
     const A = about(d, F, isKey), G = F.generic || {};
     const g = String(A.grade || d.grade || '').toUpperCase(), dw = DIGIT_MM[g] || 12, young = /^(PK|K)$/.test(g);
     curGrade = g;
@@ -1335,7 +1337,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
       const a = it.paper_answer != null && it.paper_answer !== '' ? it.paper_answer : it.answer; return a == null ? '' : plain(a); };
     const stripOf = list => A.kind === 'homework' && !isKey ? `<div class="pans" aria-label="Answers (upside down)"><div><b>Answers</b> ${list.map(o => F.items[o._qi - 1]).map(it => `<span>${esc(it.n)}: ${esc(ansText(it))}</span>`).join(' · ')}</div></div>` : '';
     const strip = stripOf(mainI);
-    const foot = `<span>${esc([gname(g), A.title, A.sub].filter(Boolean).join(' · '))}</span><span class="pnslot" aria-hidden="true"></span>`;
+    const foot = `<span>${esc([gname(g), A.title, A.sub].filter(Boolean).join(' · '))}</span>${std ? `<span class="pstd">${esc(std)}</span>` : ''}<span class="pnslot" aria-hidden="true"></span>`;
     const xpage = xI.length ? `<div class="page pextra"><div class="phead">${headOf(xI.length, 'Page 2: extra (optional)', [A.title, A.sub].filter(Boolean).join(' · ') + '. Do this page if you have time')}</div>` +
       `<div class="pbody">${bodyOf(xI)}${stripOf(xI)}</div><div class="pfoot">${foot}</div></div>` : '';
     document.title = A.title + (isKey ? ' (key)' : '');
@@ -1767,7 +1769,9 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     let flu = null;
     if (ladderUrl(F)) { try { const x = new XMLHttpRequest(); x.open('GET', site(ladderUrl(F)), false); x.send(); if (x.status === 200) flu = applyFluency(F, JSON.parse(x.responseText)); } catch (e) { flu = null; } }
     if (flu && !isKey && Q.get('seen') !== '0' && /home/i.test((F.generic || {}).kind || '')) hwGiven(lessonSlug(F), flu.grade);
-    printPage(d, F, isKey, flu);
+    let std = ''; const sl = (src.match(/lessons\/papers\/([^/]+)\//) || [])[1];      // lessons/player/standards.json, "~" = the nearest standard
+    if (sl && !/^(fluency|assess)/.test(sl)) { try { const x = new XMLHttpRequest(); x.open('GET', PLAYER + 'standards.json', false); x.send(); if (x.status === 200) std = JSON.parse(x.responseText)[sl] || ''; } catch (e) { std = ''; } }
+    printPage(d, F, isKey, flu, std && (std[0] === '~' ? 'Nearest standard ' + std.slice(1) : 'Standard ' + std));
     return;
   }
   (async function main() {

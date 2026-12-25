@@ -4,6 +4,7 @@
    in home/lesson_tags.json for lessons the map has no EE for), and for each code the lessons tagged with it.
      {cc: {code: text}, ee: {code: text}, l: [[slug, grade, title]], t: {slug: [cc codes, ee codes, nearest ee codes, 1 when no EE is close]},
       by: {code: [lesson index]}}
+   Also lessons/player/standards.json, {slug: the standard on its slides and papers}.
    home/stdpop.js reads it (the pop-up list under a code). The Standards page counts come from it too.
    usage: (python3 -m http.server 8811 from the repo root) node lessons/_kit/build_std_index.js [port]
    Re-run after a lesson's CCSS, home/lesson_tags.json or the EE map changes. */
@@ -49,6 +50,10 @@ function lessons() {
     ee.concat(near).forEach(e => { add(e, i); out.ee[e] = (EE[e] || {}).txt || ''; });
   });
   fs.writeFileSync(path.join(ROOT, 'home', 'std_index.json'), JSON.stringify(out));
+  // lessons/player/standards.json: each lesson's standard as its slides and papers show it (lessons/player/standard.js, lessons/paper/
+  // paper.js); "~" = the lesson has no US standard of its own, this is the nearest one (home/lesson_tags.json)
+  const std = {}; L.forEach(l => { const own = [...new Set(l.cc)], near = (extra[l.slug] || {}).cc || []; if (own.length) std[l.slug] = own.join(', '); else if (near.length) std[l.slug] = '~' + near.join(', '); });
+  fs.writeFileSync(path.join(ROOT, 'lessons', 'player', 'standards.json'), JSON.stringify(std));
   const n = k => Object.values(out.t).filter(k).length;
   console.log('lessons', L.length, '| with CCSS', n(t => t[0].length), '| with EE from the map', n(t => t[1].length), '| with a nearest EE only', n(t => !t[1].length && t[2].length),
     '| no EE', n(t => !t[1].length && !t[2].length), '| codes', Object.keys(out.by).length);

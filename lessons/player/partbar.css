@@ -41,3 +41,82 @@ html.pbar.aplus #aphdr .ttl span{display:none}
 html.pbar.aplus #aphdr .ttl b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
 html.pbar #navbar #navTitle{min-width:0;flex:1 1 auto;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:15px}
 @media (max-width:1400px){#partbar .pb-part{padding:0 7px}#partbar .pb-name{font-size:13px}#partbar .pb-pill{padding:0 6px}#partbar .pb-pill > .lu:last-child{display:none}}
+
+/* the labeled groups (Tim, 25 Dec, choice 1): a part = its name over its minutes; the part you are in = its name over its dots */
+#partbar .pb-grp{--gc:#1A1614;display:inline-flex;align-items:stretch;flex:none;height:38px;box-sizing:border-box;border:2px solid var(--gc);border-radius:9px;overflow:hidden;background:#fff}
+#partbar .pb-chip{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:none;padding:0 8px;background:var(--gc);color:#fff;font:700 12px/1.15 Archivo,Lexend,sans-serif;text-transform:uppercase;white-space:nowrap}
+#partbar .pb-grp.g-time{--gc:#6B6158;border-style:dashed}
+#partbar .pb-grp.g-core{--gc:#2E7D32}
+#partbar .pb-grp.g-home{--gc:#1E6B2E}
+#partbar .pb-gb:first-child{border-left:0}
+#partbar .pb-gb{border:0;border-left:2px solid var(--gc);background:#fff;color:#1A1614;padding:0 11px;font:800 15px/1 Archivo,Lexend,sans-serif;white-space:nowrap;cursor:pointer}
+#partbar .pb-gb:hover{background:#FFF1C9}
+#partbar .pb-gb.on{background:#F6C96A;color:#1A1614}
+#partbar .pb-act{flex:none;height:38px;box-sizing:border-box;padding:0 10px;border:2px solid #1A1614;border-radius:9px;background:#fff;color:#1A1614;font:800 14px/1 Archivo,Lexend,sans-serif;white-space:nowrap;cursor:pointer}
+#partbar .pb-act:hover,#partbar .pb-act[aria-expanded=true]{background:#F6C96A;color:#1A1614}
+#partbar .pb-gb:focus-visible,#partbar .pb-act:focus-visible{outline:3px solid #1F5FA8;outline-offset:-3px}
+#partbar .pb-sub{display:flex;align-items:center;gap:2px;font:600 12px/1.1 Archivo,Lexend,sans-serif;color:#3B322A;white-space:nowrap}
+#partbar .pb-sub .lu{width:12px;height:12px;stroke-width:4;color:#2E7D32}
+#partbar .pb-part.here .pb-sub,#partbar .pb-part:not(.here) .pb-dots{display:none}
+html.coach:is(.ly44,.coach-thin) #coachRow #partbar .pb-track{gap:7px;padding:0;overflow:hidden}
+html.coach:is(.ly44,.coach-thin) #coachRow #partbar .pb-grp .pb-part{flex:none;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px!important;height:auto;padding:0 9px;border-radius:0;border-right:1px solid #D6CDBD;background:transparent}
+html.coach:is(.ly44,.coach-thin) #coachRow #partbar .pb-grp .pb-part:last-child{border-right:0}
+html.coach:is(.ly44,.coach-thin) #coachRow #partbar .pb-grp .pb-part:not(.here):hover{background:color-mix(in srgb,var(--pc) 14%,transparent)}
+html.coach:is(.ly44,.coach-thin) #coachRow #partbar .pb-grp .pb-name{font:800 14.5px/1.1 Archivo,Lexend,sans-serif}
+html.coach:is(.ly44,.coach-thin) #coachRow #partbar .pb-grp .pb-part.here{gap:2px!important;padding-bottom:3px!important;box-sizing:border-box;border-radius:0}
+html.coach:is(.ly44,.coach-thin) #coachRow #partbar .pb-grp .pb-badge{font-size:12px;line-height:1;padding:1px 6px;border-width:0}
+html.coach:is(.ly44,.coach-thin) #coachRow #partbar .pb-grp .pb-dots{gap:4px;min-height:13px}
+html.coach:is(.ly44,.coach-thin) #coachRow #partbar .pb-grp .pb-dot{width:10px;height:10px}
+html.coach:is(.ly44,.coach-thin) #coachRow #partbar .pb-grp .pb-dot.c{width:11px;height:11px;box-shadow:0 0 0 1.5px #fff,0 0 0 2.5px var(--pc)}
+/* outside the group plan: gray words (7:1 on white), a gray label, a dashed frame, dots with a dashed ring */
+#partbar .pb-grp.out{--gc:#6E6E73;border-style:dashed;background:#F1F1F2}
+#partbar .pb-grp.out .pb-chip{background:#D9D9DC;color:#3A3A3E}
+html.ly44 #coachRow #partbar .pb-grp.out .pb-part:not(.here) .pb-name,html.ly44 #coachRow #partbar .pb-grp.out .pb-part:not(.here) .pb-sub{color:#55555A}
+#partbar .pb-dot.out:not(.c){border-style:dashed;border-color:#6E6E73;background:#fff}
+/* tighter, in steps, until the row fits (coach.js fitRow): two-line buttons first, the words get smaller last */
+#partbar.ly-t1 .pb-act,#partbar.ly-t1 .pb-hwy{white-space:normal;width:min-content;line-height:1.05;font-size:13px;padding:0 7px;min-height:38px;text-align:left;box-sizing:content-box}
+#partbar.ly-t1 .pb-hwy svg{display:none}#partbar.ly-t1 .pb-hwl{display:none}#partbar.ly-t1 .pb-hws{display:inline}
+#partbar.ly-t1 .pb-act,#partbar.ly-t1 .pb-hwy{box-sizing:border-box;min-width:0}
+#partbar.ly-t2 .pb-gb{white-space:normal;width:min-content;box-sizing:content-box;line-height:1.05;font-size:14px;padding:0 8px}
+html.coach:is(.ly44,.coach-thin) #coachRow #partbar.ly-t3 .pb-track{gap:5px}
+html.coach:is(.ly44,.coach-thin) #coachRow #partbar.ly-t3 .pb-grp .pb-part{padding:0 6px}
+#partbar.ly-t3 .pb-chip{padding:0 5px}
+html.coach:is(.ly44,.coach-thin) #coachRow #partbar.ly-t4 .pb-grp .pb-name{font-size:13.5px}
+html.coach:is(.ly44,.coach-thin) #coachRow #partbar.ly-t5 .pb-track{gap:4px}
+html.coach:is(.ly44,.coach-thin) #coachRow #partbar.ly-t5 .pb-grp .pb-part{padding:0 4px}
+#partbar.ly-t5 .pb-chip{padding:0 3px}#partbar.ly-t5 .pb-gb{padding:0 6px}
+html.coach:is(.ly44,.coach-thin) #coachRow #partbar.ly-t6 .pb-grp .pb-name{font-size:13px}
+#partbar.ly-t6 .g-time .pb-chip{display:none}
+/* an assessment is due today: its button needs the room, so the labels go */
+#partbar.ly-t6:has(.pb-pill) .pb-chip{display:none}#partbar.ly-t6 .pb-pill{padding:0 6px}#partbar.ly-t6 .pb-pill .pb-pt small{display:none}#partbar.ly-t6 .pb-pill>.lu{display:none}
+/* the looks */
+html[data-look=dark] #partbar .pb-grp{--gc:#A39887;background:var(--lk-card)}
+html[data-look=dark] #partbar .pb-grp .pb-chip{color:#14110F}
+html[data-look=dark] #partbar .pb-grp.g-core{--gc:#7FD08A}
+html[data-look=dark] #partbar .pb-grp.g-home{--gc:#5FB86B}
+html[data-look=dark] #partbar .pb-gb,html[data-look=dark] #partbar .pb-act{background:var(--lk-card);color:var(--lk-text);border-color:#A39887}
+html[data-look] #partbar .pb-gb.on{background:#F6C96A;color:#1A1614}
+html[data-look=dark] #partbar .pb-sub{color:var(--lk-text)}html[data-look=dark] #partbar .pb-sub .lu{color:#7FD08A}
+html.coach.ly44[data-look=dark] #coachRow #partbar .pb-grp .pb-part{border-right-color:#5A5048}
+html[data-look=lavender] #partbar .pb-grp:not(.g-core):not(.g-home):not(.g-time){--gc:#1B1748}
+html[data-look=lavender] #partbar .pb-sub{color:#1B1748}
+html.ly44[data-look=dark] #coachRow #partbar .pb-grp .pb-name{color:color-mix(in srgb,var(--pc) 36%,#fff)}
+html[data-look=dark] #partbar .pb-grp.out{--gc:#8D857A;background:#2B2622}html[data-look=dark] #partbar .pb-grp.out .pb-chip{background:#4A433D;color:#E4DBCB}
+html.ly44[data-look=dark] #coachRow #partbar .pb-grp.out .pb-part:not(.here) .pb-name,html.ly44[data-look=dark] #coachRow #partbar .pb-grp.out .pb-part:not(.here) .pb-sub{color:#BDB4A6}
+/* Who does what (short.js who): the plan for 45 minutes, for the number of groups that is picked */
+#shWho{position:fixed;z-index:9000;box-sizing:border-box;width:760px;max-width:calc(100vw - 24px);max-height:calc(100vh - 130px);overflow:auto;background:#fff;color:#1A1614;border:2.5px solid #1A1614;border-radius:12px;box-shadow:4px 4px 0 #1A1614;padding:14px 16px 16px;font-family:Lexend,'Segoe UI',sans-serif}
+#shWho .wh-h{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#shWho .wh-h b{font:800 21px/1.2 Archivo,Lexend,sans-serif}
+#shWho .wh-x{height:34px;padding:0 12px;border:2px solid #1A1614;border-radius:8px;background:#fff;color:inherit;font:700 14px/1 Lexend,sans-serif;cursor:pointer}
+#shWho .wh-x:hover{background:#F6C96A}
+#shWho table{width:100%;border-collapse:separate;border-spacing:4px;margin:8px -4px 0;table-layout:fixed}
+#shWho th{font-size:15px;line-height:1.25;text-align:left;padding:4px 6px;vertical-align:middle}
+#shWho th small{display:block;font-size:13px;font-weight:400}
+#shWho td{border-radius:8px;padding:9px 10px;vertical-align:top;font-size:14px;line-height:1.35;color:#fff}
+#shWho td b{display:block;font-size:16px;line-height:1.25}
+#shWho td.w-you{background:#1F5FA8}#shWho td.w-own{background:#fff;color:#1A1614;box-shadow:inset 0 0 0 2px #1A1614}#shWho td.w-all{background:#6B6158}
+#shWho p{margin:10px 0 0;font-size:14px;line-height:1.4}
+#shWho .wh-k{display:inline-flex;align-items:center;gap:6px;margin-right:16px}#shWho .wh-k i{width:16px;height:16px;border-radius:4px;box-sizing:border-box;border:2px solid #1A1614;background:#fff}#shWho .wh-k i.y{background:#1F5FA8;border-color:#1F5FA8}
+html[data-look=dark] #shWho{background:var(--lk-panel);color:var(--lk-text);border-color:var(--lk-edge)}
+html[data-look=dark] #shWho .wh-x{background:var(--lk-card);border-color:var(--lk-edge)}
+html[data-look=dark] #shWho td.w-own{background:var(--lk-card);color:var(--lk-text);box-shadow:inset 0 0 0 2px var(--lk-edge)}

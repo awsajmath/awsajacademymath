@@ -35,7 +35,7 @@
   const GCOL = ['#C8641E', '#1F5FA8', '#1E7A3C'];                     // the group dots: orange, blue, green
   const SECDEF = [['Warm-up', 3], ['I Do', 4], ['We Do', 4], ['You Do', 3], ['Exit', 1]];
   const SECCOL = { 'Warm-up': '#B4531A', 'I Do': '#1F5FA8', 'We Do': '#1E7A3C', 'You Do': '#B3261E', 'Exit': '#454A55' };
-  const minsFor = g => g === 2 ? MIN.concat(22).sort((a, b) => a - b) : MIN.slice();   // 2 groups keep "about 22"
+  const minsFor = g => MIN.concat(g === 2 ? 22 : g === 3 ? 13 : []).sort((a, b) => a - b);   // 2 groups keep "about 22"; 3 groups have 13 (the Group lesson, short.js)
   const cleanName = (v, i) => { v = String(v == null ? '' : v).replace(/\s+/g, ' ').trim().slice(0, 18); return v || 'Group ' + (i + 1); };
   function opts() {
     const o = rd(OKEY) || {};
@@ -55,7 +55,7 @@
     const o = Object.assign({}, rd(OKEY) || {}, opts());
     o[k] = v;
     if (k === 'groups' && v !== 2 && o.min === 22) o.min = 15;
-    if (k === 'groups' && v === 2 && o.min === 15) o.min = 22;
+    if (k === 'groups' && v === 2 && (o.min === 15 || o.min === 13)) o.min = 22;
     if (minsFor(o.groups).indexOf(o.min) < 0) o.min = 15;
     wr(OKEY, o);
     if (k === 'groups' || k === 'min') reset(); else emit();

@@ -44,7 +44,7 @@ EXCLUDE = [
     # per-lesson data: the site serves one file per lesson from lessons/bundles/ instead (10 files become 1) (Tim, 13 Dec, file limit;
     # made by bundle() below, read through lessons/player/databundles.js). The per-lesson files stay on GitHub.
     'lessons/papers/pk-*', 'lessons/papers/k-*', 'lessons/papers/g[1-5]-*',
-    'lessons/guide3', 'lessons/player/res', 'lessons/player/paper_matches',
+    'lessons/guide3', 'lessons/player/res', 'lessons/player/paper_matches', 'lessons/steps-write',
     # build scripts, tests, notes and review pages nothing on the site links to (Tim, 13 Dec)
     '*.py', '*_test.js', 'lessons/HANDOFF.md', 'lessons/player/PROBSTEPS.md', 'lessons/tests/FORM_REPHRASED.md',
     'tracker/DEPLOY.md', 'tracker/test', 'lessons/draft-check.html', 'lessons/player/xpsheet_preview.html', 'lessons/tests/pilot.html',
@@ -87,14 +87,16 @@ def excluded(path):
 
 # per-lesson data folders served as ONE file per lesson (lessons/bundles/<slug>.z, deflated): (folder, how a lesson's files sit in it, bundle folder)
 BUNDLES = [('lessons/papers', 'dir', 'papers'), ('lessons/guide3', 'file', 'guide3'),
-           ('lessons/player/res', 'file', 'res'), ('lessons/player/paper_matches', 'file', 'paper_matches')]
+           ('lessons/player/res', 'file', 'res'), ('lessons/player/paper_matches', 'file', 'paper_matches'),
+           ('lessons/steps-write', 'file', 'steps-write')]
 BUNDLE_DIR = 'lessons/bundles'
 GRADE_RE = re.compile(r'^(pk|k|g[1-5])-')
 
 
 def bundle_files():
     """{path under lessons/bundles: JSON text} from the per-lesson files git tracks: one file per lesson,
-    {"papers/<kind>": ..., "guide3": ..., "res": ..., "paper_matches": ...} (only the parts the lesson has)."""
+    {"papers/<kind>": ..., "guide3": ..., "res": ..., "paper_matches": ...,
+    "steps-write": ...} (only the parts the lesson has)."""
     tracked = subprocess.run(['git', 'ls-files'] + [b[0] for b in BUNDLES], cwd=ROOT, capture_output=True, text=True,
                              check=True).stdout.split('\n')
     out = {}

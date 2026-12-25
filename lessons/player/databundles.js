@@ -6,9 +6,10 @@
      lessons/guide3/<slug>.json             (the Guide's SAY / ASK / LOOK FOR lines)
      lessons/player/res/<slug>.json         (the Resources button)
      lessons/player/paper_matches/<slug>.json  (Easier / Same / Harder on paper questions)
+     lessons/steps-write/<slug>.json        (the words and pictures of the Steps)
    The live site publishes only lessons/bundles/<slug>.z (the JSON, deflated: about 7 times smaller; Tim, 14 Dec, GitHub
    Pages' 1 GB limit), made from them by `python3 lessons/_kit/publish.py --write`:
-     {"papers/<kind>": ..., "guide3": ..., "res": ..., "paper_matches": ...}   (up to 10 files in one; a lesson's page
+     {"papers/<kind>": ..., "guide3": ..., "res": ..., "paper_matches": ..., "steps-write": ...}   (up to 11 files in one; a lesson's page
    needs most of them anyway, so a lesson still downloads only its own data. One file per grade was tried first: a
    lesson page then pulled about 1.6 MB of other lessons' papers.)
 
@@ -33,6 +34,7 @@
     [new RegExp('/lessons/guide3/' + G + '\\.json$'), function () { return 'guide3'; }],
     [new RegExp('/lessons/player/res/' + G + '\\.json$'), function () { return 'res'; }],
     [new RegExp('/lessons/player/paper_matches/' + G + '\\.json$'), function () { return 'paper_matches'; }],
+    [new RegExp('/lessons/steps-write/' + G + '\\.json$'), function () { return 'steps-write'; }],
     // assessments (lessons/_kit/publish.py bundle_files): the help of a folder's questions; a weekly quiz folder's question list and pages
     [new RegExp('/lessons/tests/help/([^/]+)\\.json$'), function () { return 'help'; }, 'help-'],
     [new RegExp('/lessons/tests/(quiz-[^/]+)/(items\\.json|(?!.*-key\\.html)[^/]+\\.html)$'), function (m) { return m[2]; }]

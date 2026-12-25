@@ -104,7 +104,7 @@
         ${done ? `<button type="button" class="fe-gold on" data-fe="unmark" aria-pressed="true" title="Taught. Tap to undo">${svg('check')}<span>Taught for ${esc(g.name)}</span></button><button type="button" class="fe-not" data-fe="unmark">Undo</button>`
                : `<button type="button" class="fe-gold" data-fe="mark">${svg('check')}<span>Mark as taught for ${esc(g.name)}</span></button><button type="button" class="fe-not" data-fe="close">Not yet</button>`}
       </div>${chips}<p class="fe-note">${done ? 'Shows as <b>✓ Taught</b> on My Teaching.' : 'Shows as <b>✓ Taught</b> on My Teaching. Only the group name and the mark are kept, in this browser.'}</p>` : '';
-    const xpB = $('#partbar .pb-name.xp, #partbar [data-part="xp"]') || [...document.querySelectorAll('#partbar .pb-name')].find(b => /extra practice/i.test(b.textContent));
+    const xpB = $('#partbar .pb-name.xp, #partbar [data-part="xp"]') || [...document.querySelectorAll('#partbar .pb-name')].find(b => /extra practice/i.test(b.getAttribute('aria-label')));
     const hw = hwBtn();
     const tile = (cls, ic, kick, head, sub, btns, more) => `<div class="fe-t ${cls}"><div class="fe-tk">${svg(ic)}${kick}</div><b>${more && more.tag ? more.tag + ' ' : ''}${esc(head)}</b><small>${esc(sub)}</small>${more && more.where ? more.where : ''}<div class="fe-tb">${btns}</div></div>`;
     const cal = calNext(g), W = window.AwsajWhen;
@@ -152,7 +152,7 @@
     if (a === 'mark' || a === 'unmark') { if (pick) mark(pick, a === 'mark'); return render(); }
     if (a === 'go') { const S = window.AwsajSeq; if (S && S.go) S.go(+b.dataset.j); return; }
     if (a === 'hw') { const h = hwBtn(); close(); if (h) h.click(); return; }
-    if (a === 'xp') { const x = [...document.querySelectorAll('#partbar .pb-name')].find(y => /extra practice/i.test(y.textContent)); close(); if (x) x.click(); return; }
+    if (a === 'xp') { const x = [...document.querySelectorAll('#partbar .pb-name')].find(y => /extra practice/i.test(y.getAttribute('aria-label'))); close(); if (x) x.click(); return; }
     if (a === 'print') { const p = $('#apHdrPrint'); close(); if (p) p.click(); return; }
     if (a === 'back') {
       if (pick) { try { localStorage.setItem('awsaj_route', JSON.stringify({ p: 'track' })); sessionStorage.setItem('awsajBack', '1'); } catch (er) { }

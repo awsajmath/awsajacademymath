@@ -309,6 +309,9 @@ html[data-look=lavender][data-nf=home] .op .oi{background:#F6F4FF}
 :host([data-look=dark]) .nf .srow{color:#F6EEDC}
 :host([data-look=dark]) .nf .srow b{color:#8FB8F0}
 :host([data-look=dark]) .nf .sln{color:#F6EEDC}
+:host([data-look=dark]) .nf .skh{color:#F6EEDC}
+:host([data-look=dark]) .nf .skc{background:#36302B;border:3px solid #8FB8F0}
+:host([data-look=dark]) .nf .skw{color:#F6EEDC}
 :host([data-look=dark]) .nf .n.back{background:#3A2F14;color:#FFC870}
 :host([data-look=dark]) .nf .again{background:#3A2F14;color:#FFC870;border:2px solid #5A5048}
 :host([data-look=dark]) .nf .bigc{background:#36302B}
