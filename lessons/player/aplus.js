@@ -727,8 +727,27 @@
       $('#apCollapse').title = folded() ? 'Open the deck' : 'Fold the deck to a thin rail'; $('#apCollapse').setAttribute('aria-label', $('#apCollapse').title);
       $$('[data-open]').forEach(b => b.classList.toggle('primary', S.active === b.dataset.open && !folded()));
       Object.values(W).forEach(chromeBtns); supName(); supBadge(hostNote());
-      requestAnimationFrame(overflow);
+      requestAnimationFrame(overflow); toolWide();
     }
+    /* ---------------- the large tool window (Tim, 25 Dec, look B): a tool in its tab takes the whole room between the pens and
+       the edge, with the problem in one line on top; the slide waits behind it. The Guide and Support tabs, or the line's own
+       button, go back to the slide. First the six tools that had the smallest pictures. */
+    const WIDE_TOOLS = new Set(['pvslide', 'equationbalance', 'countingstick', 'walkedge', 'ruletable', 'timeline']);
+    let twOn = false, twQ = null;
+    function toolWide() {
+      const w = isTool(S.active) ? W[kOf(S.active)] : null, on = !!w && w.where === 'tab' && WIDE_TOOLS.has(w.k) && !S.two && !folded() && !window.AWSAJ_TOOL_NARROW && innerWidth > 900;
+      if (on !== twOn) { twOn = on; root.classList.toggle('ap-tw', on); if (!on) twQ = null; setTimeout(fitHosted, 30); }
+      if (on) toolLine();
+    }
+    function toolLine() {
+      let el = $('#apTwLine'); if (!el) { el = h('div', ''); el.id = 'apTwLine'; el.innerHTML = '<b class="tw-n"></b><span class="tw-t"></span><button type="button" class="tw-x">Back to the slide</button>'; $('.tw-x', el).onclick = () => activate('guide'); deckBody.appendChild(el); }
+      let q = ''; try { q = String((P.currentProblem() || {}).key || '').replace(/^prereq-/, 'pre-'); } catch (e) { }
+      const A2 = window.AwsajSteps, key = q + ':' + N.cur(); if (key === twQ) return; twQ = key;
+      $('.tw-n', el).textContent = ''; $('.tw-t', el).textContent = '';
+      if (A2 && A2.line && q) A2.line(q).then(d => { if (twQ !== key || !d) return; $('.tw-n', el).textContent = d.n; $('.tw-t', el).innerHTML = d.html; twFit(el); });
+    }
+    // the whole problem in the line: a long one gets smaller words, then a second line
+    function twFit(el) { const t = $('.tw-t', el); el.classList.remove('tw-2'); t.style.fontSize = ''; for (let f = 24; f > 18 && t.scrollWidth > t.clientWidth + 1; f -= 1) t.style.fontSize = f + 'px'; if (t.scrollWidth > t.clientWidth + 1) el.classList.add('tw-2'); const v = el.offsetHeight + 'px'; if (root.style.getPropertyValue('--twh') !== v) { root.style.setProperty('--twh', v); setTimeout(fitHosted, 30); } }
     function overflow() {
       const r = scrollEl.getBoundingClientRect();
       const hidden = folded() ? 0 : $$('.ap-tab:not(.closing)', scrollEl).filter(e => { const b = e.getBoundingClientRect(); return b.right > r.right + 2 || b.left < r.left - 2; }).length;
@@ -1896,7 +1915,7 @@
     let bitsQ = 0;
     function renderBits() {
       cancelAnimationFrame(bitsQ);
-      bitsQ = requestAnimationFrame(() => { renderPos(); renderBest(); renderSupport(); renderContents(); camHTML(); syncInk(); });
+      bitsQ = requestAnimationFrame(() => { if (twOn) toolLine(); renderPos(); renderBest(); renderSupport(); renderContents(); camHTML(); syncInk(); });
     }
     // the guide changes with the slide, the picked box or the sheet problem: the bar and the tabs follow
     new MutationObserver(() => renderBits()).observe($('#guideBody'), { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });

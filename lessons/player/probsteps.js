@@ -5253,6 +5253,10 @@
     sc.querySelector('.ps-cards').addEventListener('click', e => { const c = e.target.closest('.ps-card'); if (c && !c.classList.contains('ps-cnow')) shTo(st, +c.dataset.at); });
     placePop(st);
   }
+  function lineHTML(src) {
+    const f = t => stackFr(esc(String(t || '').replace(/\s+/g, ' ').trim())).replace(/□/g, '<span class="tw-b"></span>'), cs = chSplit(src);
+    return cs ? [f(cs.stem), `<span class="ps-chs">${cs.ch.map(t => `<span class="ps-ch">${esc(t)}</span>`).join('')}</span>`, f(cs.after)].filter(Boolean).join(' ') : f(src.prompt);
+  }
   // the problem's number as the slide shows it
   function shortNum(it) { const e = it.el.querySelector('.num, .qn, .pnum'), m = e && /\d+/.exec(e.textContent) || /^[a-z]+-(\d+)$/.exec(it.q); return !m ? '' : e && m[1] === undefined ? m[0] : String(+m[1] + 1); }
   // over the slide, so the Guide beside it stays in view; the sheet view and a very small slide keep the whole screen
@@ -5622,6 +5626,8 @@
     _ask: askOf, _askMask: askMask, _col: colPic, _picTexts: picTexts, _fitQ: fitQ, _showPre: () => { if (S.open && S.open.pi >= 0) showPre(S.open); },
     _know: () => { const st = S.open; if (st && st.pre && window.AwsajCPA) showKnow(st); },   // cpa.js: the Know it chip   // cpa.js: a stage chip inside the Steps
     guide: q => guideOf(q), current,
+    // the problem's words on one line, for the large tool window (aplus.js): { n: its number, html }
+    line: q => { const it = S.byQ[q] || (P && P.nav && P.nav.mode() === 'sheet' ? sheetItem(q) : null); return it ? resolve(it).then(d => d && !d.src.example ? { n: shortNum(it), html: lineHTML(d.src) } : null, () => null) : Promise.resolve(null); },
     has: q => !!(S.byQ[q] || SH.items[q]), sheet: () => sheetList(),
     // counts from a sheet.html document (no sheet view needed): {with, without, slide, own}
     _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
