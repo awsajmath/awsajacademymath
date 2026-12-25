@@ -5,7 +5,7 @@ import random
 from math import gcd
 import fracmul
 from draw import *
-from content import P, bl, og, F
+from content import Pn as P, bl, og, F
 from column import WHO, index
 from fracadd import PN, S, top, to, lcm
 from fracmul import K, I, val, ww, WP, WHY, SAY, over
@@ -45,7 +45,7 @@ class Eqv(K):
     def tools(s):
         d, D = min(s.b, s.D), max(s.b, s.D); n, N = min(s.a, s.N), max(s.a, s.N)
         return [dict(k='fractionstrips', dens=[1, d, D], shade={str(d): n, str(D): N}), dict(k='fractionbar', den=s.b, shaded=s.a), dict(k='fractionlines', dens=[d, D], to=1, marks=[f'{n}/{d}'])]
-    def how(s): o = '×' if s.up else '÷'; return [f'Bottom: {s.b} {o} [[{s.k}]] = {s.D}', f'Top: {s.a} {o} {s.k} = [[{s.N}]]', f'Write: {s.e} = [[{s.r}]]']
+    def how(s): o = '×' if s.up else '÷'; return [f'Look at the bottoms: {s.b} {o} [[{s.k}]] = {s.D}', f'Do the same to the top: {s.a} {o} {s.k} = [[{s.N}]]', f'Check: {s.e} = [[{s.r}]]']
     def say(s): return f'{s.b} {"times" if s.up else "divided by"} {s.k} is {s.D}. / I do the same to the top.'
     def cv(s):
         if s.up: return ([f'Make a strip with {s.b} equal parts. Color {s.a}.', f'Fold each part into {s.k}.', f'Count the parts now: {s.D}. Count the colored parts.'], [f'Draw a bar with {s.b} equal parts. Shade {s.a}.', f'Cut each part into {s.k}.', f'Count the shaded parts out of {s.D}.'])
@@ -81,7 +81,7 @@ class Simp(Eqv):
     def neat(s): return s.b <= 24 and s.N > 1
     def ok(s): return s.a < s.b and s.k > 1 and s.b <= 60 and s.k != 11
     def ask(s): return f'Simplify {s.e}.'
-    def how(s): return [f'Biggest number that divides both: [[{s.k}]]', f'Top: {s.a} ÷ {s.k} = [[{s.N}]]', f'Bottom: {s.b} ÷ {s.k} = [[{s.D}]]', f'Write: {s.e} = [[{s.r}]]']
+    def how(s): return [f'Find the biggest number: [[{s.k}]] divides both', f'Divide both: {s.e} = [[{s.r}]]', 'Check: only [[1]] divides both now']
     def say(s): return f'{s.k} goes into {s.a} and {s.b}. / I divide the top and the bottom.'
     def cards(s):
         a, b, D, k, N = s.a, s.b, s.D, s.k, s.N
@@ -98,7 +98,7 @@ class Simp(Eqv):
 
 for c in ('Eqv', 'EqvL', 'Eqv12', 'EqvL12'):
     WP[c] = [('Sara colors <b:{a}/{b}> of a bar. Reem colors the same amount on a bar with <o:{D} parts>.', 'How many parts does Reem color?', 'parts'), ('Ali walks <b:{a}/{b}> of a path. The path has <o:{D} equal parts>.', 'How many parts does Ali walk?', 'parts'),
-             ('Noor fills <b:{a}/{b}> of a tray. The tray has <o:{D} equal spaces>.', 'How many spaces does Noor fill?', 'spaces'), ('A jug is <b:{a}/{b}> full. It fills <o:{D} small cups> when it is full.', 'How many cups can it fill now?', 'cups'),
+             ('Noor fills <b:{a}/{b}> of a tray. The tray has <o:{D} equal spaces>.', 'How many spaces does Noor fill?', 'spaces'), ('A pitcher is <b:{a}/{b}> full. It fills <o:{D} small cups> when it is full.', 'How many cups can it fill now?', 'cups'),
              ('Huda paints <b:{a}/{b}> of a wall. The wall has <o:{D} equal squares>.', 'How many squares does Huda paint?', 'squares'), ('Yusuf reads <b:{a}/{b}> of a book. The book has <o:{D} equal chapters>.', 'How many chapters does Yusuf read?', 'chapters'),
              ('Omar plants <b:{a}/{b}> of a garden. The garden has <o:{D} equal rows>.', 'How many rows does Omar plant?', 'rows'), ('Khalid runs <b:{a}/{b}> of a race. The race has <o:{D} equal laps>.', 'How many laps does Khalid run?', 'laps')]
 WP['Simp'] = [('A class has <o:{b} students>. <b:{a} students> walk to school.', 'What fraction walks? Simplify.', 'of the class'), ('A box has <o:{b} pencils>. <b:{a} pencils> are red.', 'What fraction is red? Simplify.', 'of the pencils'),
@@ -136,13 +136,13 @@ def sign(a, b, y=60, z=36): return eq(y, [(*a, BL), sg(a, b).replace('<', '&lt;'
 
 
 def how2(a, b, m):
-    s = sg(a, b); A, B = ready([a, b], m); w = f'Write: {S(a)} [[{s}]] {S(b)}'
-    if m == 'same': return [f'Look: the parts are the same. They are [[{PN[a[2]]}]].', f'Compare the tops: {a[1]} [[{s}]] {b[1]}', w]
-    if m == 'top': return [f'Look: the tops are the same. They are [[{a[1]}]].', f'Bigger parts: [[{PN[min(a[2], b[2])]}]]', w]
-    if m == 'mix': return [f'Wholes: {a[0]} [[{sg(I(a[0]), I(b[0])) if a[0] != b[0] else "="}]] {b[0]}', (f'Parts: {neq(a)} [[{s}]] {neq(b)}' if a[0] == b[0] else 'Same wholes? [[No]] Then we stop.'), w]
-    ch = [(x, y) for x, y in ((a, A), (b, B)) if x != y]; t = 'Same tops' if m == 'num' else f'Make {PN[A[2]]}'
+    s = sg(a, b); A, B = ready([a, b], m); w = f'Write the sign: {S(a)} [[{s}]] {S(b)}'
+    if m == 'same': return [f'Look at the bottoms: both are [[{PN[a[2]]}]]', f'Compare the tops: {a[1]} [[{s}]] {b[1]}', w]
+    if m == 'top': return [f'Same tops: both are [[{a[1]}]]', f'Which parts are bigger? [[{PN[min(a[2], b[2])]}]]', w]
+    if m == 'mix': return [f'Compare wholes: {a[0]} [[{sg(I(a[0]), I(b[0])) if a[0] != b[0] else "="}]] {b[0]}', (f'Compare parts: {neq(a)} [[{s}]] {neq(b)}' if a[0] == b[0] else 'Compare parts: [[not needed]]'), w]
+    ch = [(x, y) for x, y in ((a, A), (b, B)) if x != y]; t = 'Same tops' if m == 'num' else 'Same parts'
     one = f'{t}: ' + (f'{S(ch[0][0])} = [[{S(ch[0][1])}]]' if len(ch) == 1 else f'[[{S(A)}]] and [[{S(B)}]]')
-    return [one, f'Compare: {S(A)} [[{s}]] {S(B)}' if m == 'rel' else f'Bigger parts: [[{PN.get(min(A[2], B[2]), str(min(A[2], B[2])) + "ths")}]]', w]
+    return [one, f'Compare the tops: {top(A)} [[{s}]] {top(B)}' if m == 'rel' else f'Which parts are bigger? [[{PN.get(min(A[2], B[2]), str(min(A[2], B[2])) + "ths")}]]', w]
 
 
 def tools(L):
@@ -158,20 +158,21 @@ def cv(L): n = ', '.join(S(x) for x in L[:-1]) + ' and ' + S(L[-1]); return ([f'
 def summed(p, t, a, fin=''): p['sum'] = [t, a, fin]; return p
 
 
-def comp(a, b, m, done=0, pic=False):
+def comp(a, b, m, done=0):
     s = f'{S(a)} {sg(a, b)} {S(b)}'
-    return summed(P(f'{S(a)} ___ {S(b)}', how2(a, b, m), s, tools([a, b]), (SY[m], f'{S(a)} is [{"less" if sg(a, b) == "<" else "greater"}] than {S(b)}.'), cv([a, b]), done=done, pic=svg(80, rows([a, b], 8, 26, 12)) if pic else ''), f'Compare {S(a)} and {S(b)}.', s)
+    return summed(P(f'{S(a)} ___ {S(b)}', how2(a, b, m), s, tools([a, b]), (SY[m], f'{S(a)} is [{"less" if sg(a, b) == "<" else "greater"}] than {S(b)}.'), cv([a, b]), done=done, pic=step1([a, b], m)[2] if done else ''), f'Compare {S(a)} and {S(b)}.', s)
 
 
 def order(L, m, up, done=0):
     A = ready(L, m); R = sorted(L, key=val, reverse=not up); RA = sorted(A, key=val, reverse=not up); j = lambda X: ', '.join(S(x) for x in X); a = j(R)
-    if m == 'same': h = [f'Look: the parts are the same. They are [[{PN[L[0][2]]}]].', f'Order the tops: [[{", ".join(str(top(x)) for x in R)}]]']
-    elif m == 'top': h = [f'Look: the tops are the same. They are [[{L[0][1]}]].', f'Biggest parts: [[{PN[min(x[2] for x in L)]}]]']
-    elif m == 'mix': h = [f'Order the wholes: [[{", ".join(str(x[0]) for x in R)}]]', (lambda p: f'Same wholes: {S(p[0])} [[{sg(*p)}]] {S(p[1])}')([x for x in L if [y[0] for y in L].count(x[0]) > 1][:2])]
-    elif m == 'num': h = [f'Same tops: [[{j(A)}]]', f'Biggest parts: [[{min(x[2] for x in A)} parts]]']
-    else: h = [f'Same parts: [[{j(A)}]]', f'Order them: [[{j(RA)}]]']
+    if m == 'same': h = f'Look at the bottoms: all are [[{PN[L[0][2]]}]]'
+    elif m == 'top': h = f'Same tops: all are [[{L[0][1]}]]'
+    elif m == 'mix': h = f'Order the wholes: [[{", ".join(str(x[0]) for x in R)}]]'
+    elif m == 'num': h = f'Same tops: [[{j(A)}]]'
+    else: h = f'Same parts: [[{j(A)}]]'
+    rk = sorted(L, key=val); h = [h, f'Number them: [[{", ".join(str(rk.index(x) + 1) for x in L)}]]']
     w = 'smallest' if up else 'greatest'
-    return summed(P(f'Put in order, {w} first: ' + j(L), h + [f'Write: [[{a}]]'], a, tools(L), (SY[m].replace('compare', 'order', 1) if m in ('same',) else SY[m], f'In order: [{a}].'), cv(L), q=True, done=done), f'Order from {"smallest to greatest" if up else "greatest to smallest"}: {j(L)}.', a, f'In order: {a}.')
+    return summed(P(f'Put in order, {w} first: ' + j(L), h + [f'Write them in order: [[{a}]]'], a, tools(L), (SY[m].replace('compare', 'order', 1) if m in ('same',) else SY[m], f'In order: [{a}].'), cv(L), q=True, done=done, pic=step1(L, m)[2] if done else ''), f'Order from {"smallest to greatest" if up else "greatest to smallest"}: {j(L)}.', a, f'In order: {a}.')
 
 
 CW = [('{A} walks <b:{a} km>. {B} walks <o:{b} km>.', 'Who walks farther?', 1), ('{A} drinks <b:{a} L> of water. {B} drinks <o:{b} L>.', 'Who drinks more?', 1), ('{A} has <b:{a} kg> of dates. {B} has <o:{b} kg>.', 'Who has less?', 0),
@@ -184,27 +185,27 @@ def story(a, b, t, who, m, done=0):
     for v in (a, b): x = re.sub(r'(?<!\d )(?<![\d/])' + S(v) + ' hours', S(v) + (' hour' if val(v) <= 1 else ' hours'), x)
     x = re.sub(r'<([bo]):([^>]*)>', r'{\1:\2}' if done else r'\2', x) + ('{y:' + q + '}' if done else q)
     w = A if (val(a) > val(b)) == bool(big) else B; c = f'{S(a)} {sg(a, b)} {S(b)}'
-    return summed(P(x, ['Read and color.', f'Compare: {S(a)} [[{sg(a, b)}]] {S(b)}', f'Answer: [[{w}]]'], f'{w}. {c}', tools([a, b]), (SY[m], f'{S(a)} is [{"less" if sg(a, b) == "<" else "greater"}] than {S(b)}. / The answer is [{w}].'), cv([a, b]), q=True, done=done), f'Compare {S(a)} and {S(b)}.', c, f'The answer is {w}.')
+    return summed(P(x, ['Read and color: draw 2 bars', f'Compare: {S(a)} [[{sg(a, b)}]] {S(b)}', f'Answer the question: [[{w}]]'], f'{w}. {c}', tools([a, b]), (SY[m], f'{S(a)} is [{"less" if sg(a, b) == "<" else "greater"}] than {S(b)}. / The answer is [{w}].'), cv([a, b]), q=True, done=done, pic=svg(130, rows([a, b], 14, 32, 22)) if done else ''), f'Compare {S(a)} and {S(b)}.', c, f'The answer is {w}.')
 
 
 def step1(L, m):
     """the first card: how the numbers are alike, or how to make them alike"""
     a, b = L[:2]; A = ready(L, m); n3 = len(L) > 2; h = 150; r = rows(L, 14, 30 if not n3 else 24, 26 if not n3 else 20)
     if m == 'same': return ('Look at the bottoms', f'The bottoms are {{y:the same}}: {PN[a[2]]}. All the parts are the same size.', svg(h, r))
-    if m == 'top': return ('Look at the tops', f'The tops are {{y:the same}}. We have {{y:{a[1]} parts}} each time.', svg(h, r))
-    if m == 'mix': return ('Compare the wholes', ('The wholes are {y:the same}. Go to the parts.' if len({x[0] for x in L}) == 1 else 'More wholes is the bigger number.') if not n3 else 'Order the {y:wholes} first. Some wholes are the same.', svg(h, r))
+    if m == 'top': return ('Same tops', f'The tops are {{y:the same}}. We have {{y:{a[1]} parts}} each time.', svg(h, r))
+    if m == 'mix': return ('Compare wholes' if not n3 else 'Order the wholes', ('The wholes are {y:the same}. Go to the parts. If they are not the same, stop: more wholes is bigger.' if len({x[0] for x in L}) == 1 else 'More wholes is the bigger number.') if not n3 else 'Order the {y:wholes} first. Some wholes are the same.', svg(h, r))
     i = next(i for i in range(len(L)) if A[i] != L[i]); x, y = L[i], A[i]; c = (BL, OR, GR)[i]; lt = (LB, LO, '#D6ECD0')[i]
     if m == 'rel':
-        if n3: return ('Make the parts the same', f'Change all to {{y:{PN[y[2]]}}}. Multiply top <b>and</b> bottom.', svg(h, ''.join(eq(28 + 48 * j, [(*L[j], (BL, OR, GR)[j]), '=', (*A[j], '#111', None, YE)], 21) for j in range(3))))
-        return ('Make the parts the same', f'Change to {{y:{PN[y[2]]}}}. Multiply top <b>and</b> bottom by {{r:{y[2] // x[2]}}}.', svg(h, change(74, x, y, c, lt)))
-    if n3: return ('Make the tops the same', f'Make every top {{y:{y[1]}}}. Multiply top <b>and</b> bottom.', svg(h, ''.join(eq(28 + 48 * j, [(*L[j], (BL, OR, GR)[j]), '=', (*A[j], '#111', YE)], 21) for j in range(3))))
-    return ('Make the tops the same', f'Make the top {{y:{y[1]}}}. Multiply top <b>and</b> bottom by {{r:{y[1] // x[1]}}}.', svg(h, change(74, x, y, c, YE).replace(YE + '"/>', YE + '"/>', 1)))
+        if n3: return ('Same parts', f'Change all to {{y:{PN[y[2]]}}}. Multiply top <b>and</b> bottom.', svg(h, ''.join(eq(28 + 48 * j, [(*L[j], (BL, OR, GR)[j]), '=', (*A[j], '#111', None, YE)], 21) for j in range(3))))
+        return ('Same parts', f'Change to {{y:{PN[y[2]]}}}. Multiply top <b>and</b> bottom by {{r:{y[2] // x[2]}}}.', svg(h, change(74, x, y, c, lt)))
+    if n3: return ('Same tops', f'Make every top {{y:{y[1]}}}. Multiply top <b>and</b> bottom.', svg(h, ''.join(eq(28 + 48 * j, [(*L[j], (BL, OR, GR)[j]), '=', (*A[j], '#111', YE)], 21) for j in range(3))))
+    return ('Same tops', f'Make the top {{y:{y[1]}}}. Multiply top <b>and</b> bottom by {{r:{y[1] // x[1]}}}.', svg(h, change(74, x, y, c, YE).replace(YE + '"/>', YE + '"/>', 1)))
 
 
 def chart2(a, b, m):
     A, B = ready([a, b], m); s = sg(a, b); lo, hi = (a, b) if s == '<' else (b, a); less = 'less' if s == '<' else 'greater'; ta, tb = top(A), top(B)
     if m in ('same', 'rel'): c2 = ('Compare the tops', f'{{b:{ta} part{"s" * (ta > 1)}}} is {less} than {{o:{tb} part{"s" * (tb > 1)}}}.', svg(150, rows([A, B], 24, 36, 26)))
-    elif m == 'mix': c2 = ('Compare the parts', (f'{{b:{neq(a)}}} is {less} than {{o:{neq(b)}}}.' if a[0] == b[0] else f'{{b:{a[0]}}} and {{o:{b[0]}}} are not the same, so we stop.'), svg(150, eq(75, [(0, a[1], a[2], BL, LB), s.replace('<', '&lt;').replace('>', '&gt;'), (0, b[1], b[2], OR, LO)], 36)))
+    elif m == 'mix': c2 = ('Compare parts', (f'{{b:{neq(a)}}} is {less} than {{o:{neq(b)}}}.' if a[0] == b[0] else f'{{b:{a[0]}}} and {{o:{b[0]}}} are not the same, so we stop.'), svg(150, eq(75, [(0, a[1], a[2], BL, LB), s.replace('<', '&lt;').replace('>', '&gt;'), (0, b[1], b[2], OR, LO)], 36)))
     else: k = min(A[2], B[2]); c2 = ('Which parts are bigger?', f'{{y:{PN.get(k, str(k) + "ths")}}} are bigger. Fewer parts means bigger parts.'.replace('{y:' + PN.get(k, 'x'), '{y:' + PN.get(k, 'x').capitalize()), svg(150, rows([A, B], 24, 36, 26, lit=(0 if A[2] == k else 1,))))
     c3 = ('Write the sign', f'The open side goes to the {{y:bigger}} number: {S(hi)}. {{g:✓}}', svg(150, sign(a, b, 74, 40)))
     bad = {'same': 'The bottoms are the same, so do not compare them. Compare the <b>tops</b>.', 'top': f'{max(a[2], b[2])} is more than {min(a[2], b[2])}, but {PN[max(a[2], b[2])]} are <b>smaller</b> parts.', 'rel': f'Do not compare {a[1]} and {b[1]} yet. The parts are not the same size.', 'num': f'Do not compare {a[2]} and {b[2]} yet. The tops are not the same.', 'mix': 'Do not start with the parts. Look at the wholes first.'}[m]
@@ -220,7 +221,7 @@ def chart3(L, m, up):
     W = max(-(-top(x) // x[2]) for x in L)
     c3 = ('Write them in order', f'{"Smallest" if up else "Greatest"} first: ' + ', '.join(f'{{y:{S(x)}}}' for x in (R if up else R[::-1])) + '. {g:✓}', svg(150, eq(52, it[:-1], 30) + ''.join(f'<circle cx="{16 + 188 * float(val(x)) / W:.1f}" cy="116" r="6" fill="{C[S(x)]}"/>' for x in L) + line(116, 1, W, [])))
     c3 = (c3[0], c3[1], c3[2].replace('</svg>', ''.join(f'<circle cx="{16 + 188 * float(val(x)) / W:.1f}" cy="116" r="6" fill="{C[S(x)]}"/>' for x in L) + '</svg>'))
-    return chart('Put 3 numbers in order', ', '.join(S(x) for x in L), [step1(L, m), ('Number them', t2, svg(150, rows(A if m != 'mix' else L, 12, 30, 18, rank=rk))), c3], f'Read the question. Is it {{y:smallest}} first or {{y:greatest}} first?', '“Smallest first. 1, 2, 3.”' if up else '“Greatest first. 3, 2, 1.”')
+    return chart('Put 3 numbers in order', ', '.join(S(x) for x in L), [step1(L, m), ('Number them', t2, svg(150, rows(A if m != 'mix' else L, 12, 30, 18, rank=rk))), c3], f'Read the question. Is it {{y:smallest}} first or {{y:greatest}} first?', f'“In order: ' + ', '.join(S(x) for x in (R if up else R[::-1])) + '.”')
 
 
 def chartW(a, b, t, who, m):
@@ -285,12 +286,12 @@ def lesson(slug, L, info):
     def turn(X): sgn['n'] += 1; X = sorted(X, key=val); return X if r.random() < .5 else X[::-1]
     for m in M:
         c = turn(nx(m, 2, lambda X: clear(X) and (m not in ('rel', 'num') or sum(x != y for x, y in zip(X, ready(X, m))) == 1) and (m != 'mix' or X[0][0] == X[1][0] < 3 and X[0][2] < 7)))
-        ty.append(dict(name={'same': 'Same bottoms', 'top': 'Same tops', 'rel': 'Compare 2 fractions', 'num': 'Make the tops the same', 'mix': 'Compare mixed numbers'}[m], chart=chart2(*c, m), finish=[comp(*turn(nx(m, 2, clear)), m, 1 - i, True) for i in range(2)], own=[comp(*turn(nx(m)), m) for _ in range(4)]))
+        ty.append(dict(name={'same': 'Same bottoms', 'top': 'Same tops', 'rel': 'Compare 2 fractions', 'num': 'Make the tops the same', 'mix': 'Compare mixed numbers'}[m], chart=chart2(*c, m), finish=[comp(*turn(nx(m, 2, clear)), m, 1 - i) for i in range(2)], own=[comp(*turn(nx(m)), m) for _ in range(4)]))
     m = M[-1]; ups = [True, False, True, False, True, False]
-    mo = lambda i: M[i % len(M)]
+    mo = lambda i: M[i % len(M)]; fm = lambda i: m if 'same' in M else mo(i)      # the steps go with the chart
     def sh(X): X = X[:]; r.shuffle(X); return X if X != sorted(X, key=val) and X != sorted(X, key=val, reverse=True) else sh(X)
     wide = lambda X: min(abs(val(p) - val(q)) for p in X for q in X if p != q) >= F(1, 12)
-    ty.append(dict(name='Put 3 numbers in order', chart=chart3(sh(nx(m, 3, wide)), m, True), finish=[order(sh(nx(mo(i), 3, wide)), mo(i), ups[i], 1 - i) for i in range(2)], own=[order(sh(nx(mo(i), 3)), mo(i), ups[i]) for i in range(2, 6)]))
+    ty.append(dict(name='Put 3 numbers in order', chart=chart3(sh(nx(m, 3, wide)), m, True), finish=[order(sh(nx(fm(i), 3, wide)), fm(i), ups[i], 1 - i) for i in range(2)], own=[order(sh(nx(mo(i), 3)), mo(i), ups[i]) for i in range(2, 6)]))
     st = CW[:]; r.shuffle(st); who = [w for w in WHO]; r.shuffle(who); pr = lambda: (who.pop(), who.pop()) if len(who) > 1 else (who.extend(WHO), r.shuffle(who), (who.pop(), who.pop()))[2]
     if len(M) == 1:
         ty.append(dict(name='Solve a word problem', chart=chartW(*nx(m, 2, clear), st.pop(), pr(), m), finish=[story(*nx(m, 2, clear), st.pop(), pr(), m, 1 - i) for i in range(2)], own=[story(*nx(m), st.pop(), pr(), m) for _ in range(4)]))

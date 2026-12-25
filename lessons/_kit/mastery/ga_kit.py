@@ -2,7 +2,7 @@
 import json
 import random
 from draw import *
-from content import P, M
+from content import Pn as P, M
 import decops
 from decops import K, W, chR, chA, fig, lines, summed, equal_bar, n as num, un
 from column import WHO, index
@@ -55,13 +55,14 @@ class G(K):
     def sq(s): return f'{s.e} = ?'
     def key(s): return type(s).__name__, s.e
     def ans(s): return s.a
+    def card1(s): return s.cards()[0][0][2]          # the picture of the first card, with these numbers: in Work here when step 1 is done
 def prob(s, done=0, pic=False):
-    p = P(s.text(), s.how(), s.ans(), s.tools(), (s.say(), s.said()), s.cv(), q=s.q, done=done, pic=svg(100, s.pic0()) if pic and s.pic0() else '')
+    p = P(s.text(), s.how(), s.ans(), s.tools(), (s.say(), s.said()), s.cv(), q=s.q, done=done, pic=svg(140, s.card1()) if done else '')
     return fig(summed(p, s.sq(), s.a, s.end()), *s.figs())
 def right(s, who, ok, done=0):
     w, why = s.wrong(); assert str(w) != str(s.a), s.e; y = 'My answer is the same.' if ok else f'{who} {why}.'
-    p = P((s.pre(who) if hasattr(s, 'pre') else '') + f'{who} says {s.fill(s.a if ok else w)}. Is {who} right?', [f'Solve: {s.fill("[[" + s.a + "]]")}', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'], f'Yes. {s.fin()}.' if ok else f'No. {s.fin()}. {y}',
-          s.tools(), (s.swhy, f'{s.fill("[" + s.a + "]")}. / {who} is [{"right" if ok else "not right"}].'), s.cv(), q=True, done=done)
+    p = P((s.pre(who) if hasattr(s, 'pre') else '') + f'{who} says {s.fill(s.a if ok else w)}. Is {who} right?', [f'Solve it yourself: {s.fill("[[" + s.a + "]]")}', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'], f'Yes. {s.fin()}.' if ok else f'No. {s.fin()}. {y}',
+          s.tools(), (s.swhy, f'{s.fill("[" + s.a + "]")}. / {who} is [{"right" if ok else "not right"}].'), s.cv(), q=True, done=done, pic=svg(130, s.figs()[1]) if done else '')
     return fig(summed(p, s.sq(), s.a, f'So {s.fin()}. {who} is {"right" if ok else "not right"}.'), *s.figs())
 
 
@@ -96,7 +97,9 @@ class Gr(X):
         z = min(19, c / len(num(s.B)) * (1.3 if r > 8 else 1.5)); return ''.join(rect(10 + i * c, c, y, 38, LO, num(s.B) if z >= 11 or not i else '', OR, max(11, z)) for i in range(r)) + top(10, 210, y - 6, num(s.A), c=BL) + tx(110, y + 60, f'{r} groups', 17)
 class Tim(X):
     """b times as long as a"""
-    def why(s): return f'{num(s.B)} times as long means / {num(s.B)} equal parts, so I multiply.'
+    def why(s): return f'{num(s.B)} times means / {num(s.B)} equal parts, so I multiply.'
+    def how(s): return [f'Read and color: draw 1 bar and {num(s.B)} bars', *X.how(s)[1:]]
+    def chart(s, name): s.col = f'Color the {{b:first amount}} and {{o:how many times}}. Draw 1 bar, then {{o:{num(s.B)} bars}} like it.'; s.reason = f'{{o:{num(s.B)} times}} means {num(s.B)} equal parts, so we {{y:multiply}}.'; return X.chart(s, name)
     def cv(s): return ([f'Make a strip of {num(s.A)} cubes.', f'Make {num(s.B)} strips like it.', 'Put them in a line. Count.'], [f'Draw 1 bar for {num(s.A)}.', f'Draw {num(s.B)} bars like it in a line.', 'Find the total.'])
     def bar(s, y=30, q=True): c = 200 / int(s.B); z = min(18, c / len(num(s.A)) * 1.5); return rect(10, c, y, 30, LB, num(s.A), BL, z) + ''.join(rect(10 + i * c, c, y + 42, 30, LO, num(s.A), OR, z) for i in range(int(s.B))) + (hl(94, y + 77, 32, 23) if q else '') + tx(110, y + 95, '?' if q else num(s.r), 19)
 class Two(G):
@@ -110,7 +113,7 @@ class Two(G):
         return f(s.t[0]) + ' ' + ('{y:' + s.t[1] + '}' if c else s.t[1])
     def text(s): return s.words(False)
     def sq(s): return f'{s.e} {M} {s.C} = ?'
-    def how(s): return [f'Multiply: {s.B} × {s.A} = [[{s.m}]]', f'Subtract: {s.m} {M} {s.C} = [[{s.r}]]', f'Unit: [[{s.a}]]']
+    def how(s): return ['Read and color: draw equal parts', f'Multiply: {s.B} × {s.A} = [[{s.m}]]', f'Subtract: {s.m} {M} {s.C} = [[{s.a}]]']
     def end(s): return f'The answer is {s.a}.'
     def said(s): return f'{s.B} × {s.A} = [{s.m}]. / {s.m} {M} {s.C} = [{s.r}].'
     def say(s): return 'First I find all of them. / Then I take some away.'
@@ -121,9 +124,9 @@ class Two(G):
         return o + (rect(10, 200 - w, y + 40, 30, YE, '?' if st == 1 else s.r, '#111', 18) + rect(210 - w, w, y + 40, 30, OO, f'{M}{s.C}', RE, 17) if st else '')
     def figs(s): return s.bar(0), s.bar(2)
     def chart(s, name):
-        return chart(name, s.words(True), [('Read and color', f'There are {{o:{s.B} groups}} of {{b:{s.A}}}. {{r:{s.C}}} go away.', svg(130, s.bar(0))), ('Step 1: multiply', f'Find all of them: {{o:{s.B}}} × {{b:{s.A}}} = {{y:{s.m}}}.', svg(130, s.bar(1))), ('Step 2: subtract', f'{s.m} {M} {{r:{s.C}}} = {{y:{s.r}}}. The answer is {s.a}. {{g:✓}}', svg(130, s.bar(2)))], f'Do not stop at {s.m}. Some go away.', f'“First I multiply. Then I subtract. The answer is {s.a}.”')
+        return chart(name, s.words(True), [('Read and color', f'There are {{o:{s.B} groups}} of {{b:{s.A}}}. {{r:{s.C}}} go away.', svg(130, s.bar(0))), ('Multiply', f'Find all of them: {{o:{s.B}}} × {{b:{s.A}}} = {{y:{s.m}}}.', svg(130, s.bar(1))), ('Subtract', f'{s.m} {M} {{r:{s.C}}} = {{y:{s.r}}}. The answer is {s.a}. {{g:✓}}', svg(130, s.bar(2)))], f'Do not stop at {s.m}. Some go away.', f'“First I multiply. Then I subtract. The answer is {s.a}.”')
 def word(s, done=0):
-    if isinstance(s, Two): p = P(s.words(bool(done)), s.how(), s.a, s.tools(), (s.say(), s.said()), s.cv(), q=True, done=done); return fig(summed(p, s.sq(), str(s.r), s.end()), *s.figs())
+    if isinstance(s, Two): p = P(s.words(bool(done)), s.how(), s.a, s.tools(), (s.say(), s.said()), s.cv(), q=True, done=done, pic=svg(130, s.bar(0)) if done else ''); return fig(summed(p, s.sq(), str(s.r), s.end()), *s.figs())
     p = decops.word(s, done); p['how'] = p['how'][:]; return p
 
 

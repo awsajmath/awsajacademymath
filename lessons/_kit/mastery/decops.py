@@ -4,7 +4,7 @@ LIST says each lesson's kinds; the numbers are picked by the lesson's own name."
 import random
 from decimal import Decimal as D
 from draw import *
-from content import P, M
+from content import Pn as P, M
 import column
 from column import WHO, index
 from decimals import summed, vs, chartR, grid as square
@@ -50,23 +50,24 @@ class K:
     def sq(s): return f'{s.e} = ?'
     def fin(s): return f'{s.e} = {s.a}'
     def pic0(s): return ''
+    def drawn(s): return ''          # what step 1 draws, as on the chart: in Work here when step 1 is ticked
     def key(s): return s.e
     def ok(s): return True
 
 def prob(s, done=0, pic=False):
-    p = P(s.text(), s.how(), s.a, s.tools(), (s.say(), f'{s.fin()[:-len(s.a)]}[{s.a}].' if s.fin().endswith(s.a) else s.fin() + '.'), s.cv(), q=s.q, done=done, pic=svg(100, s.pic0()) if pic and s.pic0() else '')
+    p = P(s.text(), s.how(), s.a, s.tools(), (s.say(), f'{s.fin()[:-len(s.a)]}[{s.a}].' if s.fin().endswith(s.a) else s.fin() + '.'), s.cv(), q=s.q, done=done, pic=svg(130, s.drawn()) if done and s.drawn() else svg(100, s.pic0()) if pic and s.pic0() else '')
     return fig(summed(p, s.sq(), s.a, s.fin() + '.'), *s.figs())
 def right(s, who, ok, done=0):
     w, why = s.wrong(); assert w != s.a and s.a, s.e; y = 'My answer is the same.' if ok else f'{who} {why}.'; eqn = lambda v: s.fin().replace(f'= {s.a}', f'= {v}') if s.fin().endswith(s.a) else s.fill(v)
-    p = P(f'{who} says {eqn(s.a if ok else w)}. Is {who} right?', [f'Solve: {eqn("[[" + s.a + "]]")}', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'], f'Yes. {eqn(s.a)}.' if ok else f'No. {eqn(s.a)}. {y}',
-          s.tools(), (s.swhy, f'{eqn("[" + s.a + "]")}. / {who} is [{"right" if ok else "not right"}].'), s.cv(), q=True, done=done)
+    p = P(f'{who} says {eqn(s.a if ok else w)}. Is {who} right?', [f'Solve it{"" if "/" in s.a else " yourself"}: {eqn("[[" + s.a + "]]")}', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'], f'Yes. {eqn(s.a)}.' if ok else f'No. {eqn(s.a)}. {y}',
+          s.tools(), (s.swhy, f'{eqn("[" + s.a + "]")}. / {who} is [{"right" if ok else "not right"}].'), s.cv(), q=True, done=done, pic=svg(130, s.figs()[1]) if done and type(s).__module__ == __name__ else '')
     return fig(summed(p, s.sq(), s.a, f'So {eqn(s.a)}. {who} is {"right" if ok else "not right"}.'), *s.figs())
 def chR(s):
     w, why = s.wrong(); eqn = lambda v: s.fin().replace(f'= {s.a}', f'= {v}') if s.fin().endswith(s.a) else s.fill(v); t = eqn(s.a)
     f = lambda v: (0, *map(int, v.split('/')))
     if '/' in s.a:                               # stacked fractions
         i = [('+' if k == '+' else (*f(k), '#0D47A1')) for k in s.e.split()] + ['=', (*f(s.a), '#0D47A1')]
-        return chartR(eq(46, i, 15, 128, 160), eqn(w), why, s.fix, s.figs()[1], tx(30, 48, 'Omar', 17) + mx(116, 40, *f(w), 24, RE, YE, YE) + tx(30, 114, 'Me', 17) + mx(116, 106, *f(s.a), 24, BL, YE, YE) + tx(188, 80, '✗', 34, RE))
+        return chartR(eq(46, i, 15, 128, 160), eqn(w), why, s.fix, s.figs()[1], tx(30, 48, 'Omar', 17) + mx(116, 40, *f(w), 24, RE, YE, YE) + tx(30, 114, 'Me', 17) + mx(116, 106, *f(s.a), 24, BL, YE, YE) + tx(188, 80, '✗', 34, RE), first='Solve it')
     return chartR(tx(122, 48, t, min(17, 158 / len(t) / .53), '#0D47A1'), eqn(w), why, s.fix, s.figs()[1], vs(w, s.a))
 def chA(s): c, bad, sy = s.cards(); return chart(s.title, s.show(), [(t, w, svg(140, v)) for t, w, v in c], bad, sy)
 
@@ -77,10 +78,11 @@ class Up(K):
     def __init__(s, a, b): s.A, s.B = D(a), D(b); s.r = s.A + s.B; s.x = 1 - s.A; s.y = s.r - 1; s.a = n(s.r); s.e = f'{n(a)} + {n(b)}'
     def show(s): return s.e
     def ok(s): return s.A < 1 and s.B < 1 and s.r > 1 and s.A >= s.B and s.y > 0
-    def how(s): return [f'Make 1: {n(s.A)} + [[{n(s.x)}]] = 1', f'What is left: {n(s.B)} {M} {n(s.x)} = [[{n(s.y)}]]', f'Add: 1 + {n(s.y)} = [[{s.a}]]']
+    def how(s): return [f'Make 1: {n(s.A)} + [[{n(s.x)}]] = 1', f'Split the second number: {n(s.B)} = {n(s.x)} + [[{n(s.y)}]]', f'Add what is left: 1 + {n(s.y)} = [[{s.a}]]']
     def say(s): return f'{n(s.A)} needs {n(s.x)} to make 1. / Then I add the {n(s.y)} that is left.'
     def cv(s): return ([f'Show {n(s.A)} on a strip or a square.', f'Show {n(s.B)} in a new color. Fill the first one to make 1.', 'Count what is left.'], [f'Draw a number line from 0 to 2. Start at {n(s.A)}.', f'Jump {n(s.x)} to 1.', f'Jump {n(s.y)} more.'])
     def tools(s): p = max(pt(s.A), pt(s.B)); return [dict(k='numberline', **{'from': 0}, to=2, step=.1, decimals=p, labels=[0, 1, 2], jumps=[[fl(s.A), 1, '+' + n(s.x)], [1, fl(s.r), '+' + n(s.y)]]), dict(k='column', op='+', a=n(s.A), b=n(s.B), mode='steps'), dict(k='barmodel', mode='partwhole', whole='?', parts=[fl(s.A), fl(s.B)], answer=fl(s.r))]
+    def drawn(s): return hops([s.A, D(1)], ends=(1,))
     def figs(s): return hops([s.A, D(1)]), hops([s.A, D(1), s.r], ends=(2,))
     def cards(s):
         A, B, x, y = n(s.A), n(s.B), n(s.x), n(s.y)
@@ -94,14 +96,15 @@ class Dn(K):
     def __init__(s, a, b): s.A, s.B = D(a), D(b); s.r = s.A - s.B; s.x = s.A - 1; s.y = s.B - s.x; s.a = n(s.r); s.e = f'{n(a)} {M} {n(b)}'
     def show(s): return s.e
     def ok(s): return 1 < s.A < 2 and s.B < 1 and 0 < s.r < 1 and s.y > 0
-    def how(s): return [f'Go down to 1: {n(s.A)} {M} [[{n(s.x)}]] = 1', f'Still to take: {n(s.B)} {M} {n(s.x)} = [[{n(s.y)}]]', f'Subtract: 1 {M} {n(s.y)} = [[{s.a}]]']
+    def how(s): return [f'Go down to 1: {n(s.A)} {M} [[{n(s.x)}]] = 1', f'Split what you take away: {n(s.B)} = {n(s.x)} + [[{n(s.y)}]]', f'Take away what is left: 1 {M} {n(s.y)} = [[{s.a}]]']
     def say(s): return f'I take away {n(s.x)} to get to 1. / Then I take away {n(s.y)} more.'
     def cv(s): return ([f'Show {n(s.A)} on strips or squares.', f'Take away {n(s.x)}. Now you have 1.', f'Take away {n(s.y)} more.'], [f'Draw a number line from 0 to 2. Start at {n(s.A)}.', f'Jump back {n(s.x)} to 1.', f'Jump back {n(s.y)} more.'])
     def tools(s): p = max(pt(s.A), pt(s.B)); return [dict(k='numberline', **{'from': 0}, to=2, step=.1, decimals=p, labels=[0, 1, 2], jumps=[[fl(s.A), 1, M + n(s.x)], [1, fl(s.r), M + n(s.y)]]), dict(k='column', op='-', a=n(s.A), b=n(s.B), mode='steps'), dict(k='barmodel', mode='partwhole', whole=fl(s.A), parts=[fl(s.B), '?'], answer=fl(s.r))]
+    def drawn(s): return hops([s.A, D(1)], ends=(1,))
     def figs(s): return hops([s.A, D(1)]), hops([s.A, D(1), s.r], ends=(2,))
     def cards(s):
         A, B, x, y = n(s.A), n(s.B), n(s.x), n(s.y)
-        return [('Go down to 1', f'{{b:{A}}} take away {{y:{x}}} is 1.', hops([s.A, D(1)], ends=(1,))), ('Split what you take away', f'{{o:{B}}} is {{y:{x}}} and {{r:{y}}}.', bond(110, 34, B, x, y, OR, BL, RE, 46, 24, 18)), ('Take away what is left', f'1 {M} {{r:{y}}} = {{y:{s.a}}}. {{g:✓}}', hops([s.A, D(1), s.r], ends=(2,)))], f'{s.e} is <b>not</b> {s.wrong()[0]}. Do not turn the digits around.', f'“Down to 1 first. Then {y} more: {s.a}.”'
+        return [('Go down to 1', f'{{b:{A}}} take away {{y:{x}}} is 1.', hops([s.A, D(1)], ends=(1,))), ('Split what you take away', f'{{o:{B}}} is {{y:{x}}} and {{r:{y}}}.', bond(110, 34, B, x, y, OR, BL, RE, 46, 24, 18)), ('Take away what is left', f'1 {M} {{r:{y}}} = {{y:{s.a}}}. {{g:✓}}', hops([s.A, D(1), s.r], ends=(2,)))], f'{s.e} is <b>not</b> {s.wrong()[0]}. Do not turn the digits around.', f'“First I go down to 1. Then I take away {y} more. {s.e} = {s.a}.”'
     fix = 'Go down to 1 first.'
     def wrong(s): p = max(pt(s.A), pt(s.B)); return n(1 + (s.B - s.x)) if s.B - s.x < 1 else '', 'turned the digits around'
 
@@ -119,10 +122,11 @@ class Ren(K):
     def tools(s): return [dict(k='decimalgrid', shaded=s.t * 10, shaded2=s.h), dict(k='fractionbar', den=100, shaded=s.r), dict(k='fractionstrips', dens=[10, 100], shade={'10': s.t})]
     def sq2(s, x, y, z, b): q = z / 10; return ''.join(f'<rect x="{x + (i // 10) * q:.1f}" y="{y + (i % 10) * q:.1f}" width="{q:.1f}" height="{q:.1f}" fill="{B5 if i < s.t * 10 else O5 if b and i < s.r else "#fff"}" stroke="#444" stroke-width=".8"/>' for i in range(100)) + f'<rect x="{x}" y="{y}" width="{z}" height="{z}" fill="none" stroke="#111" stroke-width="1.8"/>'
     def figs(s): return s.sq2(56, 10, 108, False), s.sq2(14, 12, 104, True) + mx(168, 62, 0, s.r, 100, 28, '#111', YE)
+    def drawn(s): return eq(66, [(0, s.t, 10, BL), '=', (0, s.t * 10, 100, BL, YE, YE)], 32) + tx(110, 16, '× 10', 17, RE) + arr(84, 23, 140, 23) + tx(110, 128, '× 10', 17, RE) + arr(84, 111, 140, 111)
     def cards(s):
-        return [('Rename the tenths', f'1 tenth is 10 hundredths. {{b:{s.T}}} = {{b:{s.t * 10}/100}}.', eq(70, [(0, s.t, 10, BL), '=', (0, s.t * 10, 100, BL, YE, YE)], 32) + tx(110, 18, '× 10', 17, RE) + arr(84, 26, 140, 26) + tx(110, 134, '× 10', 17, RE) + arr(84, 116, 140, 116)),
-                ('Show both on a square', f'{{b:{s.t} columns}} and {{o:{s.h} small squares}}.', s.sq2(50, 10, 120, True)),
-                ('Add the hundredths', f'{{b:{s.t * 10}}} + {{o:{s.h}}} = {{y:{s.r}}} hundredths. {{g:✓}}', eq(50, [(0, s.t * 10, 100, BL), '+', (0, s.h, 100, OR), '=', (0, s.r, 100, '#111', YE)], 27) + tx(110, 128, f'{n(D(s.t) / 10)} + {n(D(s.h) / 100)} = {n(D(s.r) / 100)}', 20, GR))], f'{s.e} is <b>not</b> {s.t + s.h}/100. Rename the tenths before you add.', f'“{s.t} tenths is {s.t * 10} hundredths. {s.t * 10} and {s.h} make {s.r} hundredths.”'
+        return [('Rename', f'1 tenth is 10 hundredths. {{b:{s.T}}} = {{b:{s.t * 10}/100}}.', eq(70, [(0, s.t, 10, BL), '=', (0, s.t * 10, 100, BL, YE, YE)], 32) + tx(110, 18, '× 10', 17, RE) + arr(84, 26, 140, 26) + tx(110, 134, '× 10', 17, RE) + arr(84, 116, 140, 116)),
+                ('Add', f'{{b:{s.t} columns}} and {{o:{s.h} small square{"s" * (s.h > 1)}}}: {{b:{s.t * 10}}} + {{o:{s.h}}} = {{y:{s.r}}} hundredths.', s.sq2(14, 14, 112, True) + mx(172, 70, 0, s.r, 100, 30, '#111', YE)),
+                ('Check', f'{{b:{s.t} tenths}} is {{b:{n(D(s.t) / 10)}}}. {{o:{s.h} hundredth{"s" * (s.h > 1)}}} is {{o:{n(D(s.h) / 100)}}}. {{g:✓}}', lines((f'{n(D(s.h) / 100)} + {n(D(s.t) / 10)}' if s.back else f'{n(D(s.t) / 10)} + {n(D(s.h) / 100)}', '#111'), (f'= {n(D(s.r) / 100)}', '#111', 1), z=28, y=54, g=52))], f'{s.e} is <b>not</b> {s.t + s.h}/100. Rename the tenths before you add.', f'“{s.t} tenths is {s.t * 10} hundredths. {s.t * 10} and {s.h} make {s.r} hundredths.”'
     def wrong(s): return f'{s.t + s.h}/100', 'did not rename the tenths'
 
 
@@ -132,7 +136,8 @@ class Jump(K):
     def __init__(s, a, b, o): s.A, s.B, s.o = D(a), D(b), o; k = 1 if o == '+' else -1; s.w = D(int(s.B)); s.f = s.B - s.w; s.m = s.A + k * s.w; s.r = s.A + k * s.B; s.a = n(s.r); s.S = '+' if o == '+' else M; s.e = f'{n(a)} {s.S} {n(b)}'; s.k = k
     def show(s): return s.e
     def ok(s): return s.f > 0 and s.w > 0 and s.r > 0 and s.m > 0
-    def how(s): W = 'Add' if s.k > 0 else 'Take away'; return [f'{W} the ones: {n(s.A)} {s.S} {n(s.w)} = [[{n(s.m)}]]', f'{W} the rest: {n(s.m)} {s.S} {n(s.f)} = [[{s.a}]]', f'Check: {s.a} {M if s.k > 0 else "+"} {n(s.B)} = [[{n(s.A)}]]']
+    def how(s): W = 'Add' if s.k > 0 else 'Take away'; return [f'Split the second number: {n(s.B)} = {n(s.w)} + [[{n(s.f)}]]', f'{W} the ones: {n(s.A)} {s.S} {n(s.w)} = [[{n(s.m)}]]', f'{W} the rest: {n(s.m)} {s.S} {n(s.f)} = [[{s.a}]]']
+    def drawn(s): return bond(110, 34, n(s.B), n(s.w), n(s.f), OR, OR, RE, 46, 24, 18).replace(YE, LO)
     def say(s): return f'{n(s.B)} is {n(s.w)} and {n(s.f)}. / I {"add" if s.k > 0 else "take away"} the ones first.'
     def cv(s): return ([f'Make {n(s.A)} with place value counters.', f'{"Add" if s.k > 0 else "Take away"} {n(s.w)}.', f'{"Add" if s.k > 0 else "Take away"} {n(s.f)}.'], [f'Draw a number line. Start at {n(s.A)}.', f'Jump {"" if s.k > 0 else "back "}{n(s.w)}.', f'Jump {"" if s.k > 0 else "back "}{n(s.f)}.'])
     def tools(s): lo, hi = int(min(s.A, s.r)), int(max(s.A, s.r)) + 1; p = max(pt(s.A), pt(s.B)); return [dict(k='numberline', **{'from': lo}, to=hi, step=1 if hi - lo > 2 else .5, decimals=p, labels='ends', jumps=[[fl(s.A), fl(s.m), s.S + n(s.w)], [fl(s.m), fl(s.r), s.S + n(s.f)]]), dict(k='column', op=s.o, a=n(s.A), b=n(s.B), mode='steps'), dict(k='barmodel', mode='partwhole', whole='?', parts=[fl(s.A), fl(s.B)], answer=fl(s.r)) if s.k > 0 else dict(k='barmodel', mode='partwhole', whole=fl(s.A), parts=[fl(s.B), '?'], answer=fl(s.r))]
@@ -154,7 +159,7 @@ class Near(K):
     def __init__(s, a, b, o): s.A, s.B, s.o = D(a), D(b), o; s.k = 1 if o == '+' else -1; s.N = D(int(s.B) + 1); s.d = s.N - s.B; s.m = s.A + s.k * s.N; s.r = s.A + s.k * s.B; s.a = n(s.r); s.S = '+' if o == '+' else M; s.e = f'{n(a)} {s.S} {n(b)}'; s.V = M if s.k > 0 else '+'
     def show(s): return s.e
     def ok(s): return s.m > 0
-    def how(s): return [f'Round: {n(s.B)} is close to [[{n(s.N)}]]', f'{"Add" if s.k > 0 else "Subtract"}: {n(s.A)} {s.S} {n(s.N)} = [[{n(s.m)}]]', f'Fix: {n(s.m)} {s.V} {n(s.d)} = [[{s.a}]]']
+    def how(s): return [f'Round the hard number: {n(s.B)} is close to [[{n(s.N)}]]', f'Use the easy number: {n(s.A)} {s.S} {n(s.N)} = [[{n(s.m)}]]', f'Fix it: {n(s.m)} {s.V} {n(s.d)} = [[{s.a}]]']
     def say(s): return f'{n(s.B)} is close to {n(s.N)}. / I {"added" if s.k > 0 else "took away"} {n(s.d)} too much, / so I {"take it away" if s.k > 0 else "add it back"}.'
     def cv(s): return ([f'Make {n(s.A)} with place value counters.', f'{"Add" if s.k > 0 else "Take away"} {n(s.N)}.', f'{"Take away" if s.k > 0 else "Put back"} {n(s.d)}.'], [f'Draw a number line. Start at {n(s.A)}.', f'Jump {"" if s.k > 0 else "back "}{n(s.N)}.', f'Jump {"back " if s.k > 0 else "on "}{n(s.d)}.'])
     def tools(s): lo, hi = int(min(s.A, s.m)), int(max(s.A, s.m)) + 1; return [dict(k='column', op=s.o, a=n(s.A), b=n(s.B), mode='steps'), dict(k='numberline', **{'from': lo}, to=hi, step=1 if hi - lo > 2 else .5, decimals=2, labels='ends', jumps=[[fl(s.A), fl(s.m), s.S + n(s.N)], [fl(s.m), fl(s.r), s.V + n(s.d)]]), dict(k='barmodel', mode='partwhole', whole='?', parts=[fl(s.A), fl(s.B)], answer=fl(s.r)) if s.k > 0 else dict(k='barmodel', mode='partwhole', whole=fl(s.A), parts=[fl(s.B), '?'], answer=fl(s.r))]
@@ -169,7 +174,7 @@ class Near(K):
     def figs(s): return s.line(0), s.line(2)
     def cards(s):
         B, N, d = n(s.B), n(s.N), n(s.d); W = 'Add' if s.k > 0 else 'Subtract'
-        return [('Round the hard number', f'{{o:{B}}} is only {{r:{d}}} less than {{y:{N}}}.', lines((B, OR), (f'+ {d} = {N}', RE), z=32, y=56, g=48)), (f'{W} the easy number', f'{{b:{n(s.A)}}} {s.S} {{y:{N}}} = {n(s.m)}.', s.line(1)), ('Fix it', f'I {"added" if s.k > 0 else "took away"} {{r:{d}}} too much. {"Take it away" if s.k > 0 else "Add it back"}: {{y:{s.a}}}. {{g:✓}}', s.line(2))], f'Do not stop at {n(s.m)}. Fix the {d}.', f'“{B} is close to {N}. I fix the {d} at the end.”'
+        return [('Round the hard number', f'{{o:{B}}} is only {{r:{d}}} less than {{y:{N}}}.', lines((B, OR), (f'+ {d} = {N}', RE), z=32, y=56, g=48)), ('Use the easy number', f'{W}: {{b:{n(s.A)}}} {s.S} {{y:{N}}} = {n(s.m)}.', s.line(1)), ('Fix it', f'I {"added" if s.k > 0 else "took away"} {{r:{d}}} too much. {"Take it away" if s.k > 0 else "Add it back"}: {{y:{s.a}}}. {{g:✓}}', s.line(2))], f'Do not stop at {n(s.m)}. Fix the {d}.', f'“{B} is close to {N}. I fix the {d} at the end.”'
     fix = 'Round, then fix.'
     def wrong(s): return n(s.m), f'did not fix the {n(s.d)}'
 
@@ -184,7 +189,8 @@ class Pow(K):
     def sq(s): return s.e.replace('___', '?')
     def fill(s, v): return f'{n(s.x)} {s.o} {v} = {n(s.y)}'
     def fin(s): return s.fill(s.a) + ''
-    def how(s): return [f'How many places did the digits move? [[{s.k}]]', f'{s.pl} {s.W} is {s.o} [[{s.a}]]', f'Check: {n(s.x)} {s.o} {s.a} = [[{n(s.y)}]]']
+    def how(s): return [f'Write both numbers in places: {n(s.x)} and {n(s.y)}', f'Count the places: [[{s.k}]] to the {s.W}', f'Name the number: {s.pl} {s.W} is {s.o} [[{s.a}]]']
+    def drawn(s): return s.table()
     def say(s): return f'The digits moved {s.pl} to the {s.W}. / So I {"multiply" if s.o == "×" else "divide"} by {s.a}.'
     def cv(s): return ([f'Make {n(s.x)} with number cards on a place value chart.', f'Move the digits to make {n(s.y)}.', 'Count the places.'], ['Draw a place value chart.', f'Write {n(s.x)}. Write {n(s.y)} under it.', 'Count how many places the digits moved.'])
     def ch(s): return dict(k='pvchart', cols=[c for i, c in s.span()], digits=n(s.x).replace(',', ''))
@@ -201,7 +207,7 @@ class Pow(K):
         return o
     def figs(s): return s.table(False), s.table()
     def cards(s):
-        return [('Write both numbers in places', f'{{b:{n(s.x)}}} is first. {{r:{n(s.y)}}} is under it.', s.table()), ('Count the places', f'The digits moved {{o:{s.pl}}} to the {{y:{s.W}}}.', lines((n(s.x), BL), (f'{s.pl} {s.W}', OR), (n(s.y), RE), z=27, y=38, g=42)),
+        return [('Write both numbers in places', f'{{b:{n(s.x)}}} is first. {{r:{n(s.y)}}} is under it.', s.table()), ('Count the places', f'{{o:{s.pl}}} to the {{y:{s.W}}}. {{b:{n(s.x)}}} became {{r:{n(s.y)}}}.', lines((n(s.x), BL), (f'{s.pl} {s.W}', OR), (n(s.y), RE), z=27, y=38, g=42)),
                 ('Name the number', f'{s.pl.capitalize()} {s.W} is {{y:{s.o} {s.a}}}. {{g:✓}}', lines(('× 10 : 1 place' if s.o == '×' else '÷ 10 : 1 place', '#111', *([1] if s.k == 1 else [])), ('× 100 : 2 places' if s.o == '×' else '÷ 100 : 2 places', '#111', *([1] if s.k == 2 else [])), ('× 1,000 : 3 places' if s.o == '×' else '÷ 1,000 : 3 places', '#111', *([1] if s.k == 3 else [])), z=22, y=36, g=42))], 'Count the places the <b>digits</b> move. Do not count zeros in the answer.', f'“{s.pl.capitalize()} {s.W}: {"multiply" if s.o == "×" else "divide"} by {s.a}.”'
     fix = 'Count the places again.'
     def wrong(s): k = s.k - 1 if s.k > 1 else 2; return n(10 ** k), 'did not count the places right'
@@ -213,7 +219,8 @@ class Start(Pow):
     def __init__(s, x, k, o): Pow.__init__(s, x, k, o); s.p_ = n(s.p); s.a = n(s.x); s.O = '÷' if o == '×' else '×'; s.e = f'___ {o} {s.p_} = {n(s.y)}'; s.R = 'right' if o == '×' else 'left'
     def fill(s, v): return f'{v} {s.o} {s.p_} = {n(s.y)}'
     def fin(s): return s.fill(s.a)
-    def how(s): return [f'The opposite of {s.o} {s.p_} is [[{s.O} {s.p_}]]', f'Go back: {n(s.y)} {s.O} {s.p_} = [[{s.a}]]', f'Check: {s.a} {s.o} {s.p_} = [[{n(s.y)}]]']
+    def how(s): return [f'Think: go back from {n(s.y)} with [[{s.O} {s.p_}]]', f'Move the digits back: {n(s.y)} {s.O} {s.p_} = [[{s.a}]]', f'Check: {s.a} {s.o} {s.p_} = [[{n(s.y)}]]']
+    def drawn(s): return ''
     def say(s): return f'I know the answer, not the start. / I go back: {s.O} {s.p_}.'
     def cv(s): return ([f'Make {n(s.y)} with number cards on a place value chart.', f'Move the digits {s.pl} to the {s.R}.', 'Read the start number.'], ['Draw a place value chart.', f'Write {n(s.y)}.', f'Move each digit {s.pl} to the {s.R}.'])
     def tools(s): return [dict(k='pvchart', cols=[c for i, c in s.span()], digits=n(s.y).replace(',', '')), dict(k='pvslide', n=n(s.y).replace(',', ''), op=s.O, by=s.p)]
@@ -233,7 +240,7 @@ class Fact(K):
     def show(s): return f'{s.f}. Find {s.e}.'
     def ok(s): return s.k > 0 and s.k < 10 ** s.p and s.i % 10 and s.j % 10 and s.k % 10 and s.i != s.j
     def text(s): return f'{s.f}<br>Find {s.e}.'
-    def how(s): return [f'In {NM[s.p]}: {n(s.A)} = [[{s.i}]], {n(s.B)} = [[{s.j}]]', f'Use the fact: {s.i} {s.S} {s.j} = [[{s.k}]] {nm(s.k, s.p)}', f'Write: [[{s.a}]]']
+    def how(s): return [f'Say the parts: {s.i} and [[{s.j}]] {NM[s.p]}', f'Use the fact: {s.i} {s.S} {s.j} = [[{s.k}]] {nm(s.k, s.p)}', f'Write the decimal: [[{s.a}]]']
     def say(s): return f'{n(s.A)} is {s.i} {NM[s.p]}. / I use the fact I know. / The parts stay {NM[s.p]}.'
     def cv(s): t = 'strip with 10 parts' if s.p == 1 else 'hundred square'; return ([f'Color {s.i} parts on a {t}.', f'{"Color" if s.o == "+" else "Take away"} {s.j}{" more" if s.o == "+" else ""}.', f'Count: {s.k} {nm(s.k, s.p)}.'], [f'Draw a {t}.', f'Shade {n(s.A)}.', f'{"Shade" if s.o == "+" else "Cross out"} {n(s.B)}.'])
     def tools(s): return [dict(k='column', op=s.o, a=n(s.A), b=n(s.B), mode='steps'), dict(k='barmodel', mode='partwhole', whole='?', parts=[fl(s.A), fl(s.B)], answer=fl(s.r)) if s.o == '+' else dict(k='barmodel', mode='partwhole', whole=fl(s.A), parts=[fl(s.B), '?'], answer=fl(s.r)), dict(k='numberline', **{'from': 0}, to=1, step=.1, decimals=s.p, labels=[0, 1], jumps=[[fl(s.A), fl(s.r), s.S + n(s.B)]])]
@@ -256,9 +263,9 @@ class Pad(Fact):
     def show(s): return s.e
     def ok(s): return 0 < s.k < 100 and s.i % 10 and s.i > 10 and s.t != s.i // 10
     def text(s): return s.e + ' ='
-    def how(s): return [f'Write a 0: {n(s.B)} = [[0.{s.t}0]]', f'{"Add" if s.o == "+" else "Subtract"} the hundredths: {s.i} {s.S} {s.j} = [[{s.k}]]', f'Write: [[{s.a}]]']
+    def how(s): return [f'Write a 0: {n(s.B)} = [[0.{s.t}0]]', f'Add or subtract: {s.i} {s.S} {s.j} = [[{s.k}]] {nm(s.k, 2)}', f'Write the decimal: [[{s.a}]]']
     def say(s): return f'{s.t} tenths is {s.j} hundredths. / Now both are hundredths.'
-    def cards(s): return [('Write a 0', f'{{o:{n(s.B)}}} is {{o:{s.t} tenths}}. That is {{y:{s.j} hundredths}}.', lines((n(s.B), OR), (f'0.{s.t}0', OR, 1), z=34, y=54, g=56) + arr(110, 64, 110, 80, RE)), (f'{"Add" if s.o == "+" else "Subtract"} the hundredths', f'{{b:{s.i}}} {s.S} {{o:{s.j}}} = {{y:{s.k}}} hundredths.', s.show_(20, True)), ('Write the decimal', f'{s.k} hundredths is {{y:{s.a}}}. {{g:✓}}', lines((f'0.{s.i} {s.S} 0.{s.j}', '#111'), (f'= {s.a}', '#111', 1), z=28, y=54, g=52))], f'{s.e} is <b>not</b> {s.wrong()[0]}. Tenths go with tenths.', f'“{n(s.B)} is the same as 0.{s.j}. Now I can {"add" if s.o == "+" else "subtract"}.”'
+    def cards(s): return [('Write a 0', f'{{o:{n(s.B)}}} is {{o:{s.t} tenths}}. That is {{y:{s.j} hundredths}}.', lines((n(s.B), OR), (f'0.{s.t}0', OR, 1), z=34, y=54, g=56) + arr(110, 64, 110, 80, RE)), ('Add or subtract', f'{{b:{s.i}}} {s.S} {{o:{s.j}}} = {{y:{s.k}}} hundredths.', s.show_(20, True)), ('Write the decimal', f'{s.k} hundredths is {{y:{s.a}}}. {{g:✓}}', lines((f'0.{s.i} {s.S} 0.{s.j}', '#111'), (f'= {s.a}', '#111', 1), z=28, y=54, g=52))], f'{s.e} is <b>not</b> {s.wrong()[0]}. Tenths go with tenths.', f'“{n(s.B)} is the same as 0.{s.j}. Now I can {"add" if s.o == "+" else "subtract"}.”'
     def wrong(s): return n(D(s.i + s.t if s.o == '+' else s.i - s.t) / 100), f'used {s.t} hundredths, not {s.t} tenths'
 
 
@@ -268,7 +275,7 @@ class By(K):
     title = 'Make the divisor a whole number'; fix = 'Multiply both numbers.'
     def __init__(s, b, q): s.B = D(b); s.Q = q; s.A = s.B * q; s.p = pt(s.B); s.m = 10 ** s.p; s.i, s.j = int(s.A * s.m), int(s.B * s.m); s.a = n(q); s.e = f'{n(s.A)} ÷ {n(s.B)}'
     def show(s): return s.e
-    def how(s): return [f'Both × {s.m}: {s.e} = {s.i} ÷ [[{s.j}]]', f'Divide: {s.i} ÷ {s.j} = [[{s.a}]]', f'Check: {s.a} × {n(s.B)} = [[{n(s.A)}]]']
+    def how(s): return [f'Think of groups: how many {n(s.B)}s are in {n(s.A)}?', f'Multiply both by {s.m}: {s.e} = {s.i} ÷ [[{s.j}]]', f'Divide: {s.i} ÷ {s.j} = [[{s.a}]]']
     def say(s): return f'I multiply both numbers by {s.m}. / The answer stays the same.'
     def cv(s): return ([f'Make {n(s.A)} with {"tenths strips" if s.p == 1 else "a hundred square"}.', f'Circle groups of {n(s.B)}.', 'Count the groups.'], [f'Draw a number line from 0 to {n(s.A)}.', f'Jump {n(s.B)} each time.', 'Count the jumps.'])
     def tools(s):
@@ -279,7 +286,7 @@ class By(K):
     def figs(s): return s.groups(56) + tx(110, 40, f'How many {n(s.B)}s?', 18), top(10, 210, 40, n(s.A), c=BL) + s.groups(46, True) + tx(110, 112, f'{s.a} groups of {n(s.B)}', 18, OR)
     def cards(s):
         A, B = n(s.A), n(s.B); w = lambda y, a, b, c: tx(52, y, a, 28, BL) + tx(104, y, '÷', 26) + tx(150, y, b, 28, OR)
-        return [('Think: how many groups?', f'How many {{o:{B}s}} are in {{b:{A}}}?', top(10, 210, 44, A, c=BL) + (s.groups(50, True) if s.Q <= 10 else rect(10, 200, 50, 36, LB) + rect(10, 26, 50, 36, LO)) + tx(110, 122, f'groups of {B}', 17, OR)), (f'Multiply both by {s.m}', f'{{b:{A}}} becomes {{b:{s.i}}}. {{o:{B}}} becomes {{o:{s.j}}}.', w(40, A, B, 0) + arr(52, 52, 52, 88) + arr(150, 52, 150, 88) + tx(101, 76, f'× {s.m}', 19, RE) + w(118, str(s.i), str(s.j), 0)),
+        return [('Think of groups', f'How many {{o:{B}s}} are in {{b:{A}}}?', top(10, 210, 44, A, c=BL) + (s.groups(50, True) if s.Q <= 10 else rect(10, 200, 50, 36, LB) + rect(10, 26, 50, 36, LO)) + tx(110, 122, f'groups of {B}', 17, OR)), (f'Multiply both by {s.m}', f'{{b:{A}}} becomes {{b:{s.i}}}. {{o:{B}}} becomes {{o:{s.j}}}.', w(40, A, B, 0) + arr(52, 52, 52, 88) + arr(150, 52, 150, 88) + tx(101, 76, f'× {s.m}', 19, RE) + w(118, str(s.i), str(s.j), 0)),
                 ('Divide', f'{s.i} ÷ {s.j} = {{y:{s.a}}}, so {A} ÷ {B} = {{y:{s.a}}}. {{g:✓}}', lines((f'{s.i} ÷ {s.j} = {s.a}', '#111', 1), (f'{s.a} × {B} = {A}', GR), z=24, y=54, g=50))], f'Do not multiply only {B}. Do the same to <b>both</b> numbers.', f'“Both times {s.m}. {s.i} divided by {s.j} is {s.a}.”'
     def wrong(s): return n(s.A / s.j), f'did not multiply {n(s.A)} by {s.m}'
 
@@ -295,8 +302,12 @@ class Sh(K):
     def ok(s): return not s.left and s.b > 1 and s.i % 10
     def steps(s): L = s.st[:]; return L[1:] if L[0][4] == 0 and L[0][0] > 0 else L
     def how(s):
-        o = [f'{ {1: "Tens", 0: "Ones", -1: "Tenths", -2: "Hundredths"}[e]}: {v} ÷ {s.b} = [[{q}]]' + (f', {{r:{r}}} left' if r else '') for e, d, c, v, q, r in s.steps()]
-        return o + [f'Check: {s.a} × {s.b} = [[{n(s.A)}]]']
+        f, j = s.two(); e, d, c, v, q, r = s.st[f]; g = s.st[j]
+        return [f'Share the { {1: "tens", 0: "ones", -1: "tenths", -2: "hundredths"}[e]}: {v} ÷ {s.b} = [[{q}]]' + (f', {{r:{r}}} left' if r else ''), f'Carry what is left: {g[3]} ÷ {s.b} = [[{g[4]}]]', f'Finish and check: [[{s.a}]] × {s.b} = {n(s.A)}']
+    def two(s):
+        """the 2 places that the chart shows: the first one that gives a digit, and the first one after it with something carried"""
+        f = next(i for i, x in enumerate(s.st) if x[4] or x[0] == 0); return f, next((i for i in range(f + 1, len(s.st)) if s.st[i][2]), f + 1)
+    def drawn(s): return s.bus(s.two()[0] + 1, 44)
     def say(s): return 'I start on the left. / I carry what is left to the next place. / The point stays in line.'
     def cv(s): return ([f'Build {n(s.A)} with place value counters.', f'Share each place between {s.b} groups. Start on the left.', 'Exchange what is left for 10 of the next place.'], [f'Draw a bar with {s.b} equal parts. The whole is {n(s.A)}.', 'Use short division.', f'Write {s.a} in each part.'])
     def tools(s): return [dict(k='column', op='÷', a=n(s.A), b=s.b, layout='short'), dict(k='barmodel', mode='share', total=fl(s.A), groups=s.b, each='?', answer=fl(s.r))] 
@@ -314,7 +325,7 @@ class Sh(K):
     def figs(s): return s.bus(0, 44), s.bus(9, 44)
     def pic0(s): return s.bus(0, 34)
     def cards(s):
-        L = s.steps(); f = next(i for i, x in enumerate(s.st) if x[4] or x[0] == 0); e, d, c, v, q, r = s.st[f]; N = {1: 'tens', 0: 'ones', -1: 'tenths', -2: 'hundredths'}; j = next(i for i in range(f + 1, len(s.st)) if s.st[i][2]) if any(x[2] for x in s.st[f + 1:]) else f + 1; g = s.st[j]
+        f, j = s.two(); e, d, c, v, q, r = s.st[f]; N = {1: 'tens', 0: 'ones', -1: 'tenths', -2: 'hundredths'}; g = s.st[j]
         return [(f'Share the {N[e]}', f'{v} ÷ {{o:{s.b}}} = {{y:{q}}}' + (f', and {{r:{r} left}}.' if r else '.') + ' The points are in line.', s.bus(f + 1, 48, f)), ('Carry what is left', f'{{r:{g[2]} {N[g[0] + 1] if g[2] > 1 else N[g[0] + 1][:-1]}}} is {g[2] * 10} {N[g[0]]}. Now there are {g[3]}: {g[3]} ÷ {{o:{s.b}}} = {{y:{g[4]}}}.', s.bus(j + 1, 48, j)),
                 ('Finish and check', f'{s.e} = {{y:{s.a}}}. Check: {s.a} × {s.b} = {n(s.A)}. {{g:✓}}', s.bus(9, 48))], 'Do not lose a 0 or the point. Every place needs a digit.', f'“Share, then carry what is left. {s.e} = {s.a}.”'
     def wrong(s):
@@ -330,7 +341,7 @@ class Tt(K):
     def show(s): return s.e
     def key(s): return min(s.i, s.j), max(s.i, s.j)
     def ok(s): return s.i % 10 and s.j % 10 and s.i > 1 and s.j > 1
-    def how(s): return [f'Use whole numbers: {s.i} × {s.j} = [[{s.k}]]', 'Tenths × tenths = [[hundredths]]', f'Write: {s.k} hundredths = [[{s.a}]]']
+    def how(s): return [f'Use whole numbers: {s.i} × {s.j} = [[{s.k}]]', 'Name the parts: tenths × tenths = [[hundredths]]', f'Write the decimal: {s.k} hundredths = [[{s.a}]]']
     def say(s): return f'{s.i} times {s.j} is {s.k}. / Tenths times tenths is hundredths.'
     def cv(s):
         if s.i < 10: return (['Use a hundred square.', f'Color {s.i} columns. Shade {s.j} rows in a new color.', 'Count the squares with both colors.'], ['Draw a hundred square.', f'Mark {n(s.A)} across and {n(s.B)} down.', f'Count the squares inside: {s.k}.'])
@@ -363,7 +374,9 @@ def un(v, u): return ('QR ' + (f'{D(v):,.2f}' if pt(v) else n(v))) if u == 'QR' 
 def qr(v, u): return f'{D(v):,.2f}' if u == 'QR' and pt(v) else n(v)
 class W(K):
     """one step: a op b"""
-    q = True; name = 'Solve a word problem'
+    q = True; name = 'Solve a word problem'; mixed = False          # mixed: some stories of this type add and some subtract
+    def verb(s): return ('Add or subtract' if s.o in '+-' else 'Multiply or divide') if s.mixed else s.N
+    col = reason = ''          # other words for the first and the second card of the chart
     def __init__(s, a, b, o, t):
         s.A, s.B, s.o, s.t = D(a), D(b), o, t; s.r = {'+': s.A + s.B, '-': s.A - s.B, '×': s.A * s.B, '÷': s.A / s.B}[o]; s.u = t[2]; s.a = un(s.r, s.u); s.S = M if o == '-' else o; F_ = lambda v: qr(v, s.u if o != '×' or v is s.A else ''); s.e = f'{qr(s.A, s.u)} {s.S} {qr(s.B, s.u) if o in "+-" else n(s.B)}'
         s.N = {'+': 'Add', '-': 'Subtract', '×': 'Multiply', '÷': 'Divide'}[o]
@@ -374,7 +387,7 @@ class W(K):
     def sq(s): return f'{n(s.A)} {s.S} {n(s.B)} = ?'
     def fin(s): return f'{s.e} = {qr(s.r, s.u)}'
     def why(s): return {'+': 'I put 2 amounts together, / so I add.', '-': 'I find the difference, / so I subtract.' if column.re_more(s.t[1]) else 'I know the whole and 1 part, / so I subtract.', '×': 'The groups are equal, / so I multiply.', '÷': 'I share the whole equally, / so I divide.'}[s.o]
-    def how(s): return ['Read and color.', f'{s.N}: {s.e} = [[{qr(s.r, s.u)}]]', f'Unit: [[{s.a}]]']
+    def how(s): return ['Read and color: ' + ('draw 2 bars' if s.more() else 'draw equal parts' if s.o in '×÷' else 'draw a bar'), f'{s.verb()}: {s.e} = [[{qr(s.r, s.u)}]]', f'Write the unit: [[{s.a}]]']
     def more(s): return s.o == '-' and column.re_more(s.t[1])
     def cv(s):
         if s.o == '×': return ([f'Make {n(s.B)} equal groups of {n(s.A)}.', 'Put the groups together.', 'Count or multiply.'], [f'Draw a bar with {n(s.B)} equal parts.', f'Write {n(s.A)} in each part.', 'Find the whole.'])
@@ -390,6 +403,10 @@ class W(K):
         elif s.o in '+-': hi = int(max(s.A, s.r)) + 1; t.append(dict(k='numberline', **{'from': 0}, to=hi, step=1 if hi > 2 else .1, decimals=max(pt(s.A), pt(s.B)), labels='ends', jumps=[[A, r, s.S + n(s.B)]]))
         return t
     def bar(s, y=54, q=True):
+        o = s.bar_(y, q)
+        for v in (s.A, s.B, s.r) if s.u == 'QR' else (): o = o.replace(f'>{n(v)}</text>', f'>{qr(v, s.u)}</text>') if s.o in '+-' or v is not s.B else o          # money has 2 places
+        return o
+    def bar_(s, y=54, q=True):
         if s.o == '+': return two_bar(s.A, s.B, s.r, y, 'w' if q else None)
         if s.o == '-' and s.more():
             k = max(80, min(150, 200 * float(s.B / s.A))); z = 18; return rect(10, 200, y - 26, 34, LB, n(s.A), BL, z) + rect(10, k, y + 14, 34, LO, n(s.B), OR, z) + f'<rect x="{10 + k:.1f}" y="{y + 14}" width="{200 - k:.1f}" height="34" fill="{YE}" stroke="#222" stroke-dasharray="5 4"/>' + tx(110 + k / 2, y + 37, '?' if q else n(s.r), z if q else 16)
@@ -397,11 +414,11 @@ class W(K):
         return equal_bar(int(s.B), s.A if s.o == '×' else s.r, s.r if s.o == '×' else s.A, y, ('w' if s.o == '×' else 'e') if q else None)
     def figs(s): return s.bar(), s.bar(q=False)
     def chart(s, name):
-        R = s.a; col = {'+': 'the {b:first amount} and the {o:second amount}. Draw a bar with 2 parts.', '-': 'both {b:amo}{o:unts}. Draw 2 bars and line them up.' if s.more() else 'the {b:whole amount} and the {o:part} we know. Draw a bar.', '×': 'the {o:groups} and {b:how many in each}. Draw equal parts.', '÷': 'the {b:whole} and the {o:groups}. Draw equal parts.'}[s.o].replace('{b:amo}{o:unts}', 'the {b:bigger} and the {o:smaller} amount')
+        R = s.a; col = {'+': 'the {b:first amount} and the {o:second amount}. Draw a bar with 2 parts.', '-': 'both {b:amo}{o:unts}. Draw 2 bars and line them up.' if s.more() else 'the {b:whole amount} and the {o:part} we know. Draw a bar.', '×': 'the {o:groups} and {b:how m@ in each}. Draw equal parts.', '÷': 'the {b:whole} and the {o:groups}. Draw equal parts.'}[s.o].replace('how m@', 'how many' if s.u.islower() and len(s.u) > 2 and not pt(s.A) else 'how much').replace('{b:amo}{o:unts}', 'the {b:bigger} and the {o:smaller} amount')
         why = {'+': 'We put 2 amounts together, so we {y:add}.', '-': 'We want the {y:difference}, so we subtract.' if s.more() else 'We know the whole and one part, so we {y:subtract}.', '×': 'The groups are equal, so we {y:multiply}.', '÷': 'We share equally, so we {y:divide}.'}[s.o]
-        return chart(name, s.words(True), [('Read and color', 'Color ' + col, svg(130, s.bar())), (s.N, why, svg(130, lines((s.e, '#111'), (f'= {qr(s.r, s.u)}', '#111', 1), z=28, y=50, g=50))), ('Write the unit', f'Look at the question again. The answer is {{y:{R}}}. {{g:✓}}', svg(130, s.bar(q=False)))], f'Do not stop at the number. Write the unit: {R}.', f'“{s.e} = {qr(s.r, s.u)}. The answer is {R}.”')
+        return chart(name, s.words(True), [('Read and color', s.col or 'Color ' + col, svg(130, s.bar())), (s.verb(), s.reason or why + {'+': ' A part taken away: {y:subtract}.', '-': ' 2 amounts together: {y:add}.', '×': ' We know the whole and make groups: {y:divide}.', '÷': ' Equal groups put together: {y:multiply}.'}[s.o] * s.mixed, svg(130, lines((s.e, '#111'), (f'= {qr(s.r, s.u)}', '#111', 1), z=28, y=50, g=50))), ('Write the unit', f'Look at the question again. The answer is {{y:{R}}}. {{g:✓}}', svg(130, s.bar(q=False)))], f'Do not stop at the number. Write the unit: {R}.', f'“{s.e} = {qr(s.r, s.u)}. The answer is {R}.”')
 def word(s, done=0):
-    p = P(s.words(bool(done)), s.how(), s.a, s.tools(), (s.why(), f'{s.e} = [{qr(s.r, s.u)}]. / The answer is [{s.a}].'), s.cv(), q=True, done=done); return fig(summed(p, s.sq(), n(s.r), f'{s.fin()}.'), *s.figs())
+    p = P(s.words(bool(done)), s.how(), s.a, s.tools(), (s.why(), f'{s.e} = [{qr(s.r, s.u)}]. / The answer is [{s.a}].'), s.cv(), q=True, done=done, pic=svg(130, s.bar()) if done else ''); return fig(summed(p, s.sq(), n(s.r), f'{s.fin()}.'), *s.figs())
 
 
 class W2(K):
@@ -411,22 +428,26 @@ class W2(K):
     def words(s, c):
         g = {'a': ('b', qr(s.A, s.u)), 'b': ('o', str(s.B)), 'c': ('r', n(s.C))}; f = lambda x: re.sub(r'(QR )?\{([abc])\}( (?:km|kg|m|L)\b)?', lambda m: (lambda v: '{' + g[m[2]][0] + ':' + v + '}' if c else v)((m[1] or '') + g[m[2]][1] + (m[3] or '')), x)
         return f(s.t[0]) + ' ' + ('{y:' + s.t[1] + '}' if c else s.t[1])
-    def how(s): return [f'Multiply: {qr(s.A, s.u)} × {s.B} = [[{qr(s.m, s.u)}]]', f'Subtract: {n(s.C)} {M} {qr(s.m, s.u)} = [[{qr(s.r, s.u)}]]', f'Unit: [[{s.a}]]']
+    def how(s): return [f'Read and draw: {s.B} parts of {qr(s.A, s.u)}', f'Multiply: {qr(s.A, s.u)} × {s.B} = [[{qr(s.m, s.u)}]]', f'Subtract: {n(s.C)} {M} {qr(s.m, s.u)} = [[{s.a}]]']
     def tools(s): return [dict(k='barmodel', mode='equal', groups=s.B, each=fl(s.A), total='?', answer=fl(s.m)), dict(k='column', op='-', a=n(s.C), b=n(s.m), mode='steps'), dict(k='barmodel', mode='partwhole', whole=fl(s.C), parts=[fl(s.m), '?'], answer=fl(s.r))]
     def cv(s): return ([f'Make {s.B} equal groups of {n(s.A)}.', f'Put them together: {n(s.m)}.', f'Take {n(s.m)} away from {n(s.C)}.'], [f'Draw a bar with {s.B} equal parts of {n(s.A)}.', f'Draw a longer bar: {n(s.C)}.', 'The extra part is what is left.'])
     def bar(s, q=True, y=46):
+        o = s.bar_(q, y)
+        for v in (s.A, s.m, s.r) if s.u == 'QR' else (): o = o.replace(f'>{n(v)}</text>', f'>{qr(v, s.u)}</text>')
+        return o
+    def bar_(s, q=True, y=46):
         k = max(90, min(150, 200 * float(s.m / s.C))); c = k / s.B; z = min(17, c / len(n(s.A)) * 1.55); return top(10, 210, y - 4, n(s.C), c=RE) + ''.join(rect(10 + i * c, c, y, 38, LB, n(s.A) if z > 8 else '', BL, z) for i in range(s.B)) + rect(10 + k, 200 - k, y, 38, YE, '?' if q else n(s.r), '#111', 17 if len(n(s.r)) < 5 else 14) + (tx(10 + k / 2, y + 62, n(s.m), 17, OR) if not q else tx(10 + k / 2, y + 62, f'{s.B} parts', 16, OR))
     def figs(s): return s.bar(), s.bar(False)
     def chart(s):
-        return chart('Solve in 2 steps', s.words(True), [('Read and draw', 'Color the numbers. Draw the {o:equal parts} inside the {r:whole}.', svg(130, s.bar())), ('Step 1: multiply', f'Find the cost of all {{o:{s.B}}}: {{b:{qr(s.A, s.u)}}} × {{o:{s.B}}} = {{y:{qr(s.m, s.u)}}}.' if s.u == 'QR' else f'{{b:{n(s.A)}}} × {{o:{s.B}}} = {{y:{n(s.m)}}}.', svg(130, lines((f'{qr(s.A, s.u)} × {s.B}', '#111'), (f'= {qr(s.m, s.u)}', '#111', 1), z=28, y=50, g=50))), ('Step 2: subtract', f'{{r:{n(s.C)}}} {M} {qr(s.m, s.u)} = {{y:{qr(s.r, s.u)}}}. The answer is {s.a}. {{g:✓}}', svg(130, s.bar(False)))], f'Do not stop at {un(s.m, s.u)}. The question asks what is left.', f'“First I multiply. Then I subtract. The answer is {s.a}.”')
+        return chart('Solve in 2 steps', s.words(True), [('Read and draw', 'Color the numbers. Draw the {o:equal parts} inside the {r:whole}.', svg(130, s.bar())), ('Multiply', f'Find the cost of all {{o:{s.B}}}: {{b:{qr(s.A, s.u)}}} × {{o:{s.B}}} = {{y:{qr(s.m, s.u)}}}.' if s.u == 'QR' else f'{{b:{n(s.A)}}} × {{o:{s.B}}} = {{y:{n(s.m)}}}.', svg(130, lines((f'{qr(s.A, s.u)} × {s.B}', '#111'), (f'= {qr(s.m, s.u)}', '#111', 1), z=28, y=50, g=50))), ('Subtract', f'{{r:{n(s.C)}}} {M} {qr(s.m, s.u)} = {{y:{qr(s.r, s.u)}}}. The answer is {s.a}. {{g:✓}}', svg(130, s.bar(False)))], f'Do not stop at {un(s.m, s.u)}. The question asks what is left.', f'“First I multiply. Then I subtract. The answer is {s.a}.”')
 def word2(s, done=0):
-    p = P(s.words(bool(done)), s.how(), s.a, s.tools(), ('First I find all the equal parts. / Then I subtract from the whole.', f'{qr(s.A, s.u)} × {s.B} = [{qr(s.m, s.u)}]. / The answer is [{s.a}].'), s.cv(), q=True, done=done)
+    p = P(s.words(bool(done)), s.how(), s.a, s.tools(), ('First I find all the equal parts. / Then I subtract from the whole.', f'{qr(s.A, s.u)} × {s.B} = [{qr(s.m, s.u)}]. / The answer is [{s.a}].'), s.cv(), q=True, done=done, pic=svg(130, s.bar()) if done else '')
     return fig(summed(p, f'{n(s.C)} {M} {n(s.m)} = ?', n(s.r), f'{n(s.C)} {M} {n(s.m)} = {n(s.r)}.'), *s.figs())
 
 
 # ------------------------------------------------------------------ the stories
 S1 = {'+': [('A bottle has {a} L of water. Ali adds {b} L.', 'How much water is there now?', 'L'), ('Sara runs {a} km. Then Sara runs {b} km more.', 'How far does Sara run in all?', 'km'), ('One bag has a mass of {a} kg. Another bag has a mass of {b} kg.', 'What is the total mass?', 'kg'), ('A ribbon is {a} m long. Another ribbon is {b} m long.', 'How long are they in all?', 'm')],
-      '-': [('A rope is {a} m long. Omar cuts off {b} m.', 'How much rope is left?', 'm'), ('A jug has {a} L of juice. Noor drinks {b} L.', 'How much juice is left?', 'L'), ('A bag has {a} kg of rice. Huda uses {b} kg.', 'How much rice is left?', 'kg'), ('Hamad walks {a} km. Reem walks {b} km.', 'How much farther does Hamad walk?', 'km')]}
+      '-': [('A rope is {a} m long. Omar cuts off {b} m.', 'How much rope is left?', 'm'), ('A pitcher has {a} L of juice. Noor drinks {b} L.', 'How much juice is left?', 'L'), ('A bag has {a} kg of rice. Huda uses {b} kg.', 'How much rice is left?', 'kg'), ('Hamad walks {a} km. Reem walks {b} km.', 'How much farther does Hamad walk?', 'km')]}
 PAY = [('Noor has QR {a}. Noor buys a book for QR {b}.', 'How much is left?', 'QR'), ('Ali has QR {a}. Ali buys a ball for QR {b}.', 'How much is left?', 'QR'), ('Sara has QR {a}. Sara buys a lunch for QR {b}.', 'How much is left?', 'QR'), ('Hamad has QR {a}. Hamad buys a pen for QR {b}.', 'How much is left?', 'QR')]
 COST = [('A cake costs QR {a}. A juice costs QR {b}.', 'How much do they cost in all?', 'QR'), ('A bag costs QR {a}. A pen costs QR {b}.', 'How much do they cost in all?', 'QR'), ('A shirt costs QR {a}. A hat costs QR {b}.', 'How much do they cost in all?', 'QR')]
 MUL = [('One bag has {a} kg of rice.', 'How much rice is in {b} bags?', 'kg'), ('A ticket costs QR {a}.', 'How much do {b} tickets cost?', 'QR'), ('Yusuf runs {a} km every day.', 'How far does Yusuf run in {b} days?', 'km'), ('One bottle holds {a} L.', 'How much do {b} bottles hold?', 'L'), ('One shelf is {a} m long. There are {b} shelves in a line.', 'How long are they in all?', 'm'), ('A notebook costs QR {a}.', 'How much do {b} notebooks cost?', 'QR'), ('One box has a mass of {a} kg.', 'What is the mass of {b} boxes?', 'kg')]
@@ -458,7 +479,9 @@ def lesson(slug, info):
     bad = lambda s: s.wrong()[0] not in ('', '0', s.a)
     def stories(name, L, mk):
         """L = 7 stories with their sign: the chart, 2 to finish, 4 to do"""
-        x = [pick(lambda: mk(t, o)) for t, o in L]; return T3(name, x[0].chart(name), lambda i: word(x[1 + i], 1 - i), lambda i: word(x[3 + i]))
+        x = [pick(lambda: mk(t, o)) for t, o in L]
+        for s in x: s.mixed = len({o for _, o in L}) > 1
+        return T3(name, x[0].chart(name), lambda i: word(x[1 + i], 1 - i), lambda i: word(x[3 + i]))
     d = lambda k, p: D(k) / 10 ** p
     if 'across-1' in slug:
         up = lambda p: lambda: Up(d(R(2, 10 ** p), p), d(R(2, 10 ** p), p)); dn = lambda p: lambda: Dn(1 + d(R(1, 10 ** p), p), d(R(2, 10 ** p), p)); mix = lambda m: lambda: m(1 if r.random() < .6 else 2)(); g = lambda s: pt(s.A) == pt(s.B)
@@ -494,8 +517,8 @@ def lesson(slug, info):
     elif slug == 'g5-add-and-subtract-decimals':
         A = lambda o, m=False: dict(op=o, a=4, b=[3, 4], p=2, ex=[1, 2], grow=1, **(dict(mix=1) if m else {})); cs = set(); nx = lambda o, m=False: column.pick(r, A(o, m), cs); C = column.calc
         def two(o, nm_): n0 = nx(o); return dict(name=nm_, chart=column.chartA(A(o), n0), finish=[C(A(o), nx(o), 1, True), C(A(o, True), nx(o, True), 0, True)], own=[C(A(o, bool(i % 2)), nx(o, bool(i % 2))) for i in range(4)])
-        w = [column.word(A(o), nx(o), t, *([1] if k == 0 else [])) for k, (o, t) in enumerate(BIG5)]
-        ty = [two('+', 'Add in columns'), two('-', 'Subtract in columns'), dict(name='Solve a word problem', chart=column.chartC(A('-'), nx('-'), ('A tank holds {a} L of water. {b} L are used.', 'How much water is left?', 'L')), finish=w[:2], own=w[2:])]; ex = [C(A('+'), nx('+')), C(A('-', True), nx('-', True))]
+        w = [column.word(dict(A(o), mixed=1), nx(o), t, *([1] if k == 0 else [])) for k, (o, t) in enumerate(BIG5)]
+        ty = [two('+', 'Add in columns'), two('-', 'Subtract in columns'), dict(name='Solve a word problem', chart=column.chartC(dict(A('-'), mixed=1), nx('-'), ('A tank holds {a} L of water. {b} L are used.', 'How much water is left?', 'L')), finish=w[:2], own=w[2:])]; ex = [C(A('+'), nx('+')), C(A('-', True), nx('-', True))]
     elif 'divide-by-a-decimal' in slug:
         te = lambda: By(d(R(2, 10), 1), R(2, 10)); wh = lambda: By(r.choice([D('.2'), D('.4'), D('.5'), D('.1'), D('.3'), D('.6')]), R(5, 41)); hu = lambda: By(d(R(3, 13), 2), R(2, 10)); i_ = lambda s: s.A == int(s.A)
         t2 = lambda i: prob(pick(wh, lambda s: i_(s) and s.i < 100) if i % 2 == 0 else pick(hu, lambda s: s.j % 10 and not i_(s))); c2 = pick(wh, lambda s: i_(s) and s.Q == 10 * int(s.Q / 10) and s.Q > 5)

@@ -1,6 +1,26 @@
 """Mastery Practice: multiply by a 2-digit number (column method, area model), quick ways to multiply, stories with 1 and 2 steps, Grades 4 and 5
 (7 lessons). A class = one kind of problem; lesson() at the end says each lesson's 3 kinds."""
 from gb_base import *
+import gb_base
+
+
+# ------------------------------------------------------------------ the Finish it of gb_mul, gb_div and gb_mix: the steps are the cards of the chart
+def prob(s, done=0, pic=False):
+    """when step 1 is done, Work here shows the picture of the first card with this problem's numbers"""
+    p = gb_base.prob(s, done); p['pic'] = svg(140, s.cards()[0][0][2]) if done else ''; return p
+def right(s, who, ok, done=0):
+    s.solve = list; p = gb_base.right(s, who, ok, done); mine = s.mine() if hasattr(s, 'mine') else s.claim(f'[[{s.val()}]]')
+    p['how'] = nb([f'Solve it yourself: {mine}']) + p['how'][-2:]; p['pic'] = svg(130, s.figs()[1]) if done else ''; return p
+class Pick(gb_base.Pick):
+    def three(p, mk, c=lambda s: True, f=lambda s: True, name=None, order=None):
+        ch = p(mk, lambda s: c(s) and f(s)); a, b = p(mk, f), p(mk, f); own = [p(mk, f) for _ in range(4)]
+        if order: own.sort(key=order); a, b = sorted((a, b), key=order)
+        return dict(name=name or ch.title, chart=chA(ch, name), finish=[prob(a, 1), prob(b)], own=[prob(s) for s in own])
+    def right(p, mk, c=lambda s: True, f=lambda s: True, name='Is it right?'):
+        g = lambda s: s.wrong() and str(s.wrong()[0]) not in ('', '0', str(s.a)) and f(s); ch = p(mk, lambda s: g(s) and c(s)); L = [p(mk, g) for _ in range(6)]
+        x = [right(s, p.who[i], p.oks[i], 1 if i == 0 else 0) for i, s in enumerate(L)]; return dict(name=name, chart=chR(ch, name), finish=x[:2], own=x[2:])
+    def stories(p, name, L, mk, f=lambda s: True, c=lambda s: True):
+        x = [p(lambda t=t: mk(t), lambda s, i=i: f(s) and (i or c(s))) for i, t in enumerate(L)]; return dict(name=name, chart=chA(x[0], name), finish=[prob(x[1], 1), prob(x[2])], own=[prob(s) for s in x[3:7]])
 
 
 # ------------------------------------------------------------------ pictures
@@ -35,15 +55,14 @@ class Mu(Q):
     def key(s): return 'M', s.x, s.y
     def ok(s): return s.o > 1 and s.T > 10 and s.x % 10 > 1 and str(s.x).count('0') < 2
     def sum(s): return [f'{s.e} = ?', N(s.v), s.fin()]
-    def how(s): X = N(s.x); return [f'Ones: {X} × {s.o} = [[{N(s.p)}]]', f'Tens: {X} × {s.T} = [[{N(s.q_)}]]', f'Add: {N(s.p)} + {N(s.q_)} = [[{N(s.v)}]]']
+    def how(s): X = N(s.x); return [f'Multiply by the ones: {X} × {s.o} = [[{N(s.p)}]]', f'Multiply by the tens: {X} × {s.T} = [[{N(s.q_)}]]', f'Add: {N(s.p)} + {N(s.q_)} = [[{N(s.v)}]]']
     def say(s): return f'I multiply by {s.o}. / I multiply by {s.T}. / Then I add.', f'{s.e} = [{N(s.v)}].'
     def cv(s): return ([f'Write {s.x} with place value cards.', f'Multiply each card by {s.o}, then by {s.T}.', 'Add all the parts.'], [f'Draw a box. Split {s.y} into {s.T} and {s.o}.', 'Write a product in each part.', 'Add the parts.'])
     def tools(s): return [TL('column', op='×', a=s.x, b=s.y, mode='steps'), TL('areamodel', a=s.x, b=s.y, split='place')]
     def figs(s): return lm(s.x, s.y, 0), lm(s.x, s.y)
     def cards(s):
         X = N(s.x); return [('Multiply by the ones', f'{X} × {{b:{s.o}}} = {{b:{N(s.p)}}}.', lm(s.x, s.y, 1)), ('Multiply by the tens', f'Write {{r:0}} first. {X} × {{o:{s.T}}} = {{o:{N(s.q_)}}}.', lm(s.x, s.y, 2)), ('Add', f'{{b:{N(s.p)}}} + {{o:{N(s.q_)}}} = {{y:{N(s.v)}}}. {{g:✓}}', lm(s.x, s.y))], \
-            f'The {s.y // 10} in {s.y} is {s.T}, not {s.y // 10}. Write the <b>0</b> first.', f'“{X} times {s.o}, then {X} times {s.T}. Then I add.”'
-    def solve(s): return [f'Ones [[{N(s.p)}]], tens [[{N(s.q_)}]]', f'Add: [[{N(s.v)}]]']
+            f'The {"first " if s.y % 11 == 0 else ""}{s.y // 10} in {s.y} is {s.T}, not {s.y // 10}. Write the <b>0</b> first.', f'“{X} times {s.o}, then {X} times {s.T}. Then I add.”'
     def wrong(s): return (N(s.p + s.q_ // 10), f'multiplied by {s.y // 10}, not by {s.T}') if (s.x + s.y) % 3 else (N(s.q_), f'did not add {N(s.x)} × {s.o}')
     def claim(s, v): return f'{s.e} = {v}'
     def val(s): return N(s.v)
@@ -52,7 +71,7 @@ class MuS(St, Mu):
     def __init__(s, a, b, st): Mu.__init__(s, a, b); s.st = st; s.a = unit(N(s.v), st[2]); s.nums = {'a': ('b', N(a)), 'b': ('o', str(b))}
     def key(s): return 'MS', s.x, s.y
     def sum(s): return [f'{s.e} = ?', N(s.v), f'The answer is {s.a}.']
-    def how(s): X = N(s.x); return [f'{X} × {s.o} = [[{N(s.p)}]]', f'{X} × {s.T} = [[{N(s.q_)}]]', f'Add. Unit: [[{s.a}]]']
+    def how(s): return [f'Read and color: [[{s.y}]] groups of {N(s.x)}', f'Multiply: {s.e} = [[{N(s.v)}]]', f'Write the unit: [[{s.a}]]']
     def say(s): return f'Equal groups: I multiply {N(s.x)} by {s.y}.', f'{s.e} = [{N(s.v)}]. / The answer is [{s.a}].'
     def tools(s): return Mu.tools(s) + [TL('barmodel', mode='equal', groups=s.y, each=s.x, total='?', answer=s.v)] * (s.y < 13)
     def cards(s): return [('Read and color', f'There are {{o:{s.y}}} groups of {{b:{N(s.x)}}}. Equal groups: multiply.', lines((f'{s.y} groups', OR), (f'of {N(s.x)}', BL), z=32, y=56, g=48)), ('Multiply', f'{{b:{N(s.x)}}} × {{o:{s.y}}} = {{y:{N(s.v)}}}.', lm(s.x, s.y)), ('Write the unit', f'Look at the question again. The answer is {{y:{s.a}}}. {{g:✓}}', lines((s.a, '#111', 1), z=32, y=82))], f'Do not add {N(s.x)} + {s.y}. There are {s.y} <b>equal groups</b>.', f'“{s.y} groups of {N(s.x)} is {N(s.v)}. The answer is {s.a}.”'
@@ -70,14 +89,13 @@ class Ar(Mu):
     def __init__(s, a, b): Mu.__init__(s, a, b); A, a0 = a // 10 * 10, a % 10; s.P = [(A, s.T), (a0, s.T), (A, s.o), (a0, s.o)]; s.V = [x * y for x, y in s.P]
     def key(s): return 'A', s.x, s.y
     def ok(s): return Mu.ok(s) and s.x > 20
-    def how(s): f = lambda i: f'{s.P[i][0]} × {s.P[i][1]} = [[{N(s.V[i])}]]'; return [f'Top: {f(0)}, {f(1)}', f'Bottom: {f(2)}, {f(3)}', f'Add the 4 parts: [[{N(s.v)}]]']
+    def how(s): return ['Split both numbers: draw 4 parts', 'Multiply each part: ' + ', '.join(f'[[{N(v)}]]' for v in s.V), f'Add the parts: [[{N(s.v)}]]']
     def say(s): return 'I split both numbers into tens and ones. / I find 4 parts. / Then I add.', f'{s.e} = [{N(s.v)}].'
     def tools(s): return [TL('areamodel', a=s.x, b=s.y, split='place'), TL('column', op='×', a=s.x, b=s.y, mode='steps')]
     def figs(s): return am(s.x, s.y, 0), am(s.x, s.y)
     def cards(s):
         V = s.V; return [('Split both numbers', f'{{b:{s.x}}} = {s.P[0][0]} + {s.P[1][0]}. {{o:{s.y}}} = {s.T} + {s.o}. Draw 4 parts.', am(s.x, s.y, 0)), ('Multiply each part', f'Side × side. {{b:{s.P[0][0]}}} × {{o:{s.T}}} = {N(V[0])}. Do all 4.', am(s.x, s.y)), ('Add the parts', f'{N(V[0])} + {V[1]} + {V[2]} + {V[3]} = {{y:{s.a}}}. {{g:✓}}', lines(*[(N(v), c) for v, c in zip(V, (BL, BL, OR, OR))], z=19, y=22, g=24) + f'<path d="M72 102H148" stroke="#111" stroke-width="2"/>' + lines((s.a, '#111', 1), z=22, y=126))], \
             f'There are <b>4 parts</b>. {N(V[0])} + {V[3]} is not enough.', f'“{s.P[0][0]} times {s.T}, {s.P[1][0]} times {s.T}, {s.P[0][0]} times {s.o}, {s.P[1][0]} times {s.o}. Then I add.”'
-    def solve(s): return [f'Parts: {N(s.V[0])}, [[{s.V[1]}]], [[{s.V[2]}]], [[{s.V[3]}]]', f'Add: [[{s.a}]]']
     def wrong(s): V = s.V; return (N(V[0] + V[3]), 'found only 2 of the 4 parts') if (s.x + s.y) % 2 else (N(s.v - V[1]), f'forgot the part {s.P[1][0]} × {s.T}')
 class Part(Ar):
     """34 × 26 = 600 + 80 + ___ + 24"""
@@ -86,7 +104,7 @@ class Part(Ar):
     def key(s): return 'Pt', s.x, s.y
     def ok(s): return Ar.ok(s) and s.v < 5000
     def sum(s): return [f'{s.m} = ?', s.a, f'The missing part is {s.a}.']
-    def how(s): P_ = [j for j in range(4) if j != s.i]; return [f'Split: {s.x} = {s.P[0][0]} + [[{s.P[1][0]}]], {s.y} = {s.T} + [[{s.o}]]', f'Which part is missing? [[w|{s.m}]]', f'Multiply: {s.m} = [[{s.a}]]']
+    def how(s): P_ = [j for j in range(4) if j != s.i]; return [f'Draw the box: {s.x} = {s.P[0][0]} + [[{s.P[1][0]}]], {s.y} = {s.T} + [[{s.o}]]', f'Find the empty part: [[{s.m}]]', f'Multiply its 2 sides: {s.m} = [[{s.a}]]']
     def say(s): return 'I draw the box and write the parts I know. / 1 part is empty.', f'{s.m} = [{s.a}].'
     def tools(s): x, y = s.P[s.i]; return [TL('areamodel', a=x, b=y, split='place'), TL('column', op='×', a=max(x, y), b=min(x, y), mode='steps')] + ([TL('barmodel', mode='equal', groups=min(x, y), each=max(x, y), total='?', answer=x * y)] if min(x, y) < 13 else [])
     def figs(s): return am(s.x, s.y, 2, None, s.i), am(s.x, s.y, 2, [s.i])
@@ -101,20 +119,20 @@ class Adj(Mu):
     def __init__(s, a, b): s.x, s.y = a, b; s.v = a * b; s.h = 100 if b > 60 else 50 if b > 40 else 20; s.d = b - s.h; s.a = N(s.v); s.e = f'{a} × {b}'; s.t = s.e + ' ='; s.f = a * s.h; s.g = a * abs(s.d); s.O = '+' if s.d > 0 else M; s.w = f'{abs(s.d)} group' + ('s' if abs(s.d) > 1 else '')
     def key(s): return 'J', s.x, s.y
     def ok(s): return s.x % 10
-    def how(s): return [f'Easy: {s.x} × {s.h} = [[{N(s.f)}]]', f'{s.y} is {s.h} {s.O} [[{abs(s.d)}]]', f'{"Add" if s.d > 0 else "Subtract"}: {N(s.f)} {s.O} {s.g} = [[{s.a}]]']
+    def how(s): return [f'Find a near number: {s.y} = {s.h} {s.O} [[{abs(s.d)}]]', f'Multiply by {s.h}: {s.x} × {s.h} = [[{N(s.f)}]]', f'Add or subtract: {N(s.f)} {s.O} {s.g} = [[{s.a}]]']
     def say(s): return f'{s.y} is near {s.h}. / I multiply by {s.h}. / Then I ' + ('add' if s.d > 0 else 'subtract') + f' {s.w}.', f'{s.e} = [{s.a}].'
     def cv(s): return ([f'Write {s.x} × {s.h} on a card.', f'{"Add" if s.d > 0 else "Take away"} {s.w} of {s.x}.', 'Write the answer.'], [f'Draw a bar for {s.h} groups of {s.x}.', f'{"Draw" if s.d > 0 else "Cross out"} {s.w} {"more" if s.d > 0 else ""}'.strip() + '.', 'Write the answer.'])
     def tools(s): A, B = max(s.x, s.y), min(s.x, s.y); return [TL('areamodel', a=A, b=B, split='place'), TL('column', op='×', a=A, b=B, mode='steps')]
     def pic(s, two): W = 176; w = 26; o = rect(10, 46, W, 38, LB) + tx(98 if s.d > 0 else 86, 71, f'{s.h} × {s.x}' + (f' = {N(s.f)}' if two else ''), 17); return o + (rect(10 + W, 46, w, 38, LO, '+' + str(abs(s.d)), '#111', 14) if s.d > 0 else rect(10 + W - w, 46, w, 38, '#fff') + f'<path d="M{10 + W - w} 84l{w} -38" stroke="{RE}" stroke-width="3"/>') + (tx(110, 118, f'{N(s.f)} {s.O} {s.g} = {s.a}', 19) if two else tx(110, 118, f'{s.y} groups of {s.x}', 18))
     def figs(s): return s.pic(0), s.pic(1)
-    def cards(s): return [('Find a near number', f'{{b:{s.y}}} is near {{o:{s.h}}}. It is {s.h}\u00a0{s.O}\u00a0{abs(s.d)}.', lines((str(s.y), BL), (f'= {s.h} {s.O} {abs(s.d)}', OR), z=34, y=56, g=48)), (f'Multiply by {s.h}', f'{s.x} × {{o:{s.h}}} = {{o:{N(s.f)}}}.', s.pic(0)), ('Add' if s.d > 0 else 'Subtract', f'{"Add" if s.d > 0 else "Take away"} {s.w} of {s.x}: {N(s.f)} {s.O} {s.g} = {{y:{s.a}}}. {{g:✓}}', s.pic(1))], f'{"Add" if s.d > 0 else "Take away"} <b>{s.w} of {s.x}</b>, not {abs(s.d)}.', f'“{s.x} times {s.h} is {N(s.f)}. Then I {"add" if s.d > 0 else "subtract"} {s.g}.”'
+    def cards(s): return [('Find a near number', f'{{b:{s.y}}} is near {{o:{s.h}}}. It is {s.h}\u00a0{s.O}\u00a0{abs(s.d)}.', lines((str(s.y), BL), (f'= {s.h} {s.O} {abs(s.d)}', OR), z=34, y=56, g=48)), (f'Multiply by {s.h}', f'{s.x} × {{o:{s.h}}} = {{o:{N(s.f)}}}.', s.pic(0)), ('Add or subtract', f'{s.y} is {"more" if s.d > 0 else "less"} than {s.h}, so {"add" if s.d > 0 else "subtract"} {s.w} of {s.x}: {N(s.f)} {s.O} {s.g} = {{y:{s.a}}}. {{g:✓}}', s.pic(1))], f'{"Add" if s.d > 0 else "Take away"} <b>{s.w} of {s.x}</b>, not {abs(s.d)}.', f'“{s.x} times {s.h} is {N(s.f)}. Then I {"add" if s.d > 0 else "subtract"} {s.g}.”'
 class FP(Mu):
     """235 × 8 = 235 × 2 × 4"""
     title = 'Use a factor pair'
     def __init__(s, a, b, f): s.x, s.y, s.f = a, b, f; s.g = b // f; s.v = a * b; s.m = a * f; s.a = N(s.v); s.e = f'{N(a)} × {b}'; s.t = s.e + ' ='
     def key(s): return 'F', s.y
     def ok(s): return s.x % 10 and s.y % s.f == 0 and s.f <= s.g < 10 and s.f > 1
-    def how(s): return [f'Split {s.y}: {s.f} × [[{s.g}]]', f'First: {N(s.x)} × {s.f} = [[{N(s.m)}]]', f'Then: {N(s.m)} × {s.g} = [[{s.a}]]']
+    def how(s): return [f'Split the number: {s.y} = {s.f} × [[{s.g}]]', f'Multiply by {s.f}: {N(s.x)} × {s.f} = [[{N(s.m)}]]', f'Multiply by {s.g}: {N(s.m)} × {s.g} = [[{s.a}]]']
     def say(s): return f'{s.y} is {s.f} times {s.g}. / I multiply by {s.f}. / Then I multiply by {s.g}.', f'{s.e} = [{s.a}].'
     def cv(s): return ([f'Write {s.y} as {s.f} × {s.g} on cards.', f'Multiply {s.x} by {s.f}.', f'Multiply the answer by {s.g}.'], [f'Draw {s.f} bars of {s.x}. Find the total.', f'Make {s.g} groups like that.', 'Write the answer.'])
     def tools(s): return [TL('functionmachine', input=s.x, rules=[f'× {s.f}', f'× {s.g}'], output='?', answer=s.v)] + Mu.tools(s)
@@ -127,7 +145,7 @@ class Hf(Mu):
     def __init__(s, a, b): s.x, s.y = a, b; s.h = 2 * b; s.f = a * s.h; s.v = a * b; s.a = N(s.v); s.e = f'{N(a)} × {b}'; s.t = s.e + ' ='
     def key(s): return 'H', s.x, s.y
     def ok(s): return s.x % 10
-    def how(s): return [f'{s.y} is half of [[{s.h}]]', f'Easy: {N(s.x)} × {s.h} = [[{N(s.f)}]]', f'Half: {N(s.f)} ÷ 2 = [[{s.a}]]']
+    def how(s): return [f'Think: half of [[{s.h}]] is {s.y}', f'Multiply by {s.h}: {N(s.x)} × {s.h} = [[{N(s.f)}]]', f'Take half: {N(s.f)} ÷ 2 = [[{s.a}]]']
     def say(s): return f'{s.y} is half of {s.h}. / I multiply by {s.h}. / Then I take half.', f'{s.e} = [{s.a}].'
     def cv(s): return ([f'Write {s.x} × {s.h} on a card.', 'Share the answer into 2 equal parts.', 'Take 1 part.'], [f'Draw a bar for {s.x} × {s.h}.', 'Cut it in half.', 'Write 1 half.'])
     def tools(s): return [TL('functionmachine', input=s.x, rules=[f'× {s.h}', '÷ 2'], output='?', answer=s.v)] + Mu.tools(s)[:2]
@@ -144,7 +162,7 @@ class Two(St, Q):
     def key(s): return 'W2', s.x, s.y
     def ok(s): return s.v > 9 and s.x != s.c and s.y != s.d and (s.o == '+' or s.p > s.q_ * 1.2) and len({s.x, s.y, s.c, s.d}) == 4 and s.x % 10 and s.p > s.q_
     def sum(s): return [f'{s.e} = ?', N(s.v), f'The answer is {s.a}.']
-    def how(s): return [f'First: {N(s.x)} × {s.y} = [[{N(s.p)}]]'] + ([f'Next: {N(s.c)} × {s.d} = [[{N(s.q_)}]]'] if s.d else []) + [f'{"Add" if s.o == "+" else "Subtract"}: {s.e} = [[{N(s.v)}]]', f'Unit: [[{s.a}]]'][:3 if not s.d else 2]
+    def how(s): return ['Read and color: 2 steps', f'Multiply first: {N(s.x)} × {s.y} = [[{N(s.p)}]]' + (f', {N(s.c)} × {s.d} = [[{N(s.q_)}]]' if s.d else ''), f'Add or subtract: {s.e} = [[{s.a}]]']
     def say(s): return ('I multiply 2 times. / Then I ' if s.d else 'First I multiply. / Then I ') + ('add.' if s.o == '+' else 'subtract.'), f'{s.e} = [{N(s.v)}]. / The answer is [{s.a}].'
     def cv(s): return (['Act it out with cards.', f'Make {s.y} groups of {s.x}. Write the total.', 'Now do the second step.'], [f'Draw a bar for {s.y} groups of {s.x}.', f'Draw a bar for {N(s.q_)}.', 'Join them.' if s.o == '+' else 'Find the difference.'])
     def tools(s): return [TL('column', op=s.o, a=s.p, b=s.q_, mode='steps'), TL('barmodel', mode='partwhole', whole='?', parts=[s.p, s.q_], answer=s.v) if s.o == '+' else TL('barmodel', mode='partwhole', whole=s.p, parts=[s.q_, '?'], answer=s.v)]
@@ -154,7 +172,7 @@ class Two(St, Q):
     def figs(s): return s.pic(0), s.pic(1)
     def cards(s):
         A = f'{{b:{N(s.x)}}} × {{b:{s.y}}} = {{b:{N(s.p)}}}.'; B = f' {{o:{N(s.c)}}} × {{o:{s.d}}} = {{o:{N(s.q_)}}}.' if s.d else ''
-        return [('Read and color', 'Color the numbers. Look for the {y:2 steps}.', lines((f'{N(s.x)} × {s.y}', BL), ('then ' + s.O, '#111'), (f'{N(s.c)} × {s.d}' if s.d else N(s.c), OR), z=26, y=38, g=40)), ('Multiply first' if not s.d else 'Multiply 2 times', A + B, lines((f'{N(s.x)} × {s.y} = {N(s.p)}', BL), *([(f'{N(s.c)} × {s.d} = {N(s.q_)}', OR)] if s.d else []), z=25, y=56 if s.d else 78, g=48)), ('Then ' + ('add' if s.o == '+' else 'subtract'), f'{s.e} = {{y:{N(s.v)}}}. The answer is {{y:{s.a}}}. {{g:✓}}', s.pic(1))], f'Do not stop at {N(s.p)}. Read the question again.', f'“{"First I multiply 2 times" if s.d else "First I multiply"}. Then I {"add" if s.o == "+" else "subtract"}.”'
+        return [('Read and color', 'Color the numbers. Look for the {y:2 steps}.', lines((f'{N(s.x)} × {s.y}', BL), ('then ' + s.O, '#111'), (f'{N(s.c)} × {s.d}' if s.d else N(s.c), OR), z=26, y=38, g=40)), ('Multiply first', A + B, lines((f'{N(s.x)} × {s.y} = {N(s.p)}', BL), *([(f'{N(s.c)} × {s.d} = {N(s.q_)}', OR)] if s.d else []), z=25, y=56 if s.d else 78, g=48)), ('Add or subtract', f'Put together: add. Take away or compare: subtract. {s.e} = {{y:{N(s.v)}}}. The answer is {{y:{s.a}}}. {{g:✓}}', s.pic(1))], f'Do not stop at {N(s.p)}. Read the question again.', f'“{"First I multiply 2 times" if s.d else "First I multiply"}. Then I {"add" if s.o == "+" else "subtract"}.”'
 T2 = [('A shop has {b} boxes of {a} pens. The shop sells {c} pens.', 'How many pens are left?', 'pens', '-'), ('A school buys {b} packs of {a} pencils and {c} more pencils.', 'How many pencils are there?', 'pencils', '+'), ('A hall has {b} rows of {a} chairs. {c} chairs are empty.', 'How many chairs are full?', 'chairs', '-'),
       ('{b} children raise QR {a} each. {d} teachers raise QR {c} each.', 'How much do they raise in all?', 'QR', '+'), ('A truck drives {a} km a day for {b} days. A van drives {c} km a day for {d} days.', 'How many km farther does the truck drive?', 'km', '-'), ('A farm fills {b} trays of {a} eggs. Then {c} eggs break.', 'How many eggs are left?', 'eggs', '-'), ('A club buys {b} balls for QR {a} each and {d} nets for QR {c} each.', 'How much does the club pay?', 'QR', '+')]
 
