@@ -325,11 +325,18 @@
     const e = echo(M, key) || {};
     return { key, n: String(n || '').trim(), label: g.label || fallback || '', answer: String(answer || '').replace(/^\s*(Answer:|=)\s*/i, '').trim(), say: e.say || '', then: e.then || '', ks: M.lines[key] || '' };
   }
+  // an answer's text on one line: a stacked fraction is "1/3", never "13"; a mixed number keeps its space ("2 1/3")
+  function flat(el) {
+    const t = el.cloneNode(true);
+    $$('.sfrac', t).forEach(f => { const n = $('.fn', f), d = $('.fd', f), p = f.previousSibling; if (n && d) f.replaceWith((p && /\d$/.test(p.textContent) ? ' ' : '') + n.textContent.trim() + '/' + d.textContent.trim()); });
+    return t.textContent;
+  }
+  const flatHtml = h => { if (!/sfrac/.test(h)) return h; const d = document.createElement('div'); d.innerHTML = h; return flat(d); };
   // a slide with one problem (I Do, We Do, You Do, Extra Practice)
   function onePage(M, i, key, part) {
     const s = M.list[i]; if (!s) return null;
     const b = $('.badge', s.el), a = $('.answer', s.el);
-    return { lesson: M, idx: i, html: s.el.outerHTML, ansHtml: null, part, items: [item(M, key, b ? b.textContent : '', a ? a.textContent : '')], keys: key ? [key] : [] };
+    return { lesson: M, idx: i, html: s.el.outerHTML, ansHtml: null, part, items: [item(M, key, b ? b.textContent : '', a ? flat(a) : '')], keys: key ? [key] : [] };
   }
   // a grid slide (Warm-up: 4 boxes; Check: 3 boxes); the answers slide for Show answer
   function gridPage(M, i, iA, pfx, cellSel, part) {
@@ -337,9 +344,9 @@
     const cells = $$(cellSel, s.el), aCells = iA != null ? $$('.acell, .ccell', M.list[iA].el) : [];
     const items = cells.map((c, k) => {
       const key = pfx + '-' + k, b = $('.badge', c);
-      let ans = pfx === 'warm' && M.L.warm4 && M.L.warm4[k] ? M.L.warm4[k].a : '';
+      let ans = pfx === 'warm' && M.L.warm4 && M.L.warm4[k] ? flatHtml(M.L.warm4[k].a) : '';
       const ac = aCells[k];
-      if (!ans && ac) { const av = $('.aval', ac); ans = av ? av.textContent : $$('[data-an]', ac).map(x => x.dataset.an).join(', '); }
+      if (!ans && ac) { const av = $('.aval', ac); ans = av ? flat(av) : $$('[data-an]', ac).map(x => x.dataset.an).join(', '); }
       if (!ans) ans = $$('[data-an]', c).map(x => x.dataset.an).join(', ');
       return item(M, key, b ? b.textContent : k + 1, ans, (pfx === 'warm' ? 'Warm-up ' : 'Check ') + (b ? b.textContent : k + 1));
     });
@@ -349,7 +356,7 @@
     const i = M.C.exit[0]; if (i == null) return null;
     const s = M.list[i], c = $('.ecell', s.el) || s.el, b = $('.badge', c), a = $('.answer', s.el);
     const key = keysOf(M, 'exit', false)[0] || 'exit-0';
-    return { lesson: M, idx: i, html: s.el.outerHTML, ansHtml: null, part, items: [item(M, key, b ? b.textContent : '1', a ? a.textContent : '', 'Exit ticket')], keys: [key] };
+    return { lesson: M, idx: i, html: s.el.outerHTML, ansHtml: null, part, items: [item(M, key, b ? b.textContent : '1', a ? flat(a) : '', 'Exit ticket')], keys: [key] };
   }
   const youdoPages = (M, from, to, part) => { const ks = keysOf(M, 'youdo', false); return M.C.youdo.slice(from, to).map((i, k) => onePage(M, i, ks[from + k], part)).filter(Boolean); };
   const warmPage = (M, part) => M.C.warm != null ? gridPage(M, M.C.warm, M.C.warmA, 'warm', '.wcell', part) : null;
@@ -877,11 +884,11 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
       (S.opt !== 'M' && g !== 3 && S.opt !== 'D' ? r('xpPages', 'plus', 'Extra Practice pages', 'In the packet, labeled Homework', S.xpPages) : '') +
       (xpsOn() && S.opt !== 'M' ? r('xpSheet', 'sparkles', 'Extra practice sheet', 'In the packet, labeled Homework', S.xpSheet) : '') +
       r('dbl', 'copy', 'Double-sided', 'Each paper starts on a new sheet', S.print.dbl) +
-      `<button class="pp-go" data-shortgo="adult">${LU('printer')} Adult set · 1 copy<small>Teaching slides, folded pages, answer cards and keys, the homework note</small></button>` +
+      `<button class="pp-go" data-shortgo="adult">${LU('printer')} Adult set · 1 copy<small>Teaching slides, small group instruction pages, answer cards and keys, the homework note</small></button>` +
       r('slides', 'presentation', 'Teaching slides', `The ${KEEP.size} short slides, 2 on a page`, S.print.slides) +
-      r('foldR', 'book-open', 'Folded pages: Review', 'Several problems on a page, the models face the students', S.print.foldR) +
-      r('foldT', 'book-open', 'Folded pages: Teach', 'For a lesson without the board: 3 pages in teaching order', S.print.foldT) +
-      (prac ? r('foldP', 'book-open', 'Folded card: Practice', 'How to run the Practice table', S.print.foldP) : '') +
+      r('foldR', 'book-open', 'Small group instruction pages: Review', 'Fold once: the problems face the group, your words face you', S.print.foldR) +
+      r('foldT', 'book-open', 'Small group instruction pages: Teach', 'For a lesson without the board: 3 pages in teaching order', S.print.foldT) +
+      (prac ? r('foldP', 'book-open', 'Small group instruction card: Practice', 'How to run the Practice table', S.print.foldP) : '') +
       r('keys', 'check', 'Answer cards and keys', flu ? 'Warm-up key, fluency answer card, homework key' : 'The homework key', S.print.keys) +
       r('note', 'house', 'Homework note', 'Half a page: what goes home, what to say, what comes back', S.print.note) +
       `<button class="pm-build" data-shortset="1">${LU('settings')}<span><b>Change the short lesson</b><small>Groups, option, My setup, Show all</small></span></button>` +
@@ -906,7 +913,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
   }
 
   /* ------------------------------------------------------------------ start */
-  window.AwsajShort = { on: () => !!(S.on && KEEP.size > 1), open, close, setOn, start, who, alone, groupMin: GMIN, min: MIN, setOpt, setGroups, groups: G, opt: () => S.opt, pos, plan: () => getPlan(),
+  window.AwsajShort = { flat, on: () => !!(S.on && KEEP.size > 1), open, close, setOn, start, who, alone, groupMin: GMIN, min: MIN, setOpt, setGroups, groups: G, opt: () => S.opt, pos, plan: () => getPlan(),
     grid: () => getPlan().then(p => p && p.grid), setCell, saveSetup, useSetup, setups: () => Object.keys(S.setups), setReached,
     homework: () => getPlan().then(p => p && homework(p)), printRows, setPrint, print, menu, keep: () => [...KEEP].sort((a, b) => a - b), segs: () => SEGS,
     // the Extra practice sheet (xpsheet.js): loads it and finds out if this lesson has one
