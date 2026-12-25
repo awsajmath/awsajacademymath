@@ -1,0 +1,323 @@
+{
+ "id": "G4_Estimate_capacity",
+ "module": "g4_estimate_capacity",
+ "gap": "The Exit has a bottle that is a quarter full. The I Do only shows a glass that is half full.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"The tank is a quarter full. 2,000 mL is inside. Estimate the capacity.\", svg=cont(\"tank\", .25, s=3).replace(\"</g></g>\", \"\".join(f'<line x1=\"4\" y1=\"{y}\" x2=\"96\" y2=\"{y}\" stroke=\"#c0392b\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/>' for y in (127, 98, 69)) + \"</g></g>\"), work=AN(fr(SP.join([\"4 × 2,000 = {B} mL\", \"= {B} L\"])), \"8,000\", \"8\"), a=\"8,000 mL = 8 L\", notes=\"A quarter is 1 of 4 equal parts. Each part holds 2,000 mL. 4 × 2,000 = 8,000 mL. 1,000 mL is 1 L, so 8 L.\")",
+   "g": {
+    "intro": "In this problem a tank is a quarter full. We find how much it holds.",
+    "teach": "A quarter is 1 of 4 equal parts. 4 quarters make the full tank: 4 × 2,000 = 8,000 mL.",
+    "how": [
+     "How full? A quarter.",
+     "4 quarters make it full.",
+     "4 × 2,000 = 8,000 mL.",
+     "1,000 mL = 1 L, so 8,000 mL = 8 L."
+    ],
+    "say": "It is a *quarter* full. / 4 quarters make it full. | 4 × 2,000 = [8,000] mL. / That is [8] L.",
+    "tier": "Smaller: half full with 2,000 mL first (4,000 mL). Then a quarter full.",
+    "watch": "Writing 4,000 mL. Response: “That is for half full. How many quarters make a whole?”",
+    "concrete": [
+     "Pour 200 mL of water into a clear tub. Mark the level.",
+     "Pour 200 mL 3 more times. Count: 4 equal parts.",
+     "Say: our tank is the same, but each part is 2,000 mL."
+    ],
+    "visual": [
+     "Draw the tank. Split it into 4 equal parts.",
+     "Write 2,000 mL in each part. 4 × 2,000 = 8,000."
+    ],
+    "words": "The water is 1 of 4 equal parts. How much is in all 4 parts?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 8000,
+      "groups": 4,
+      "each": 2000
+     },
+     {
+      "k": "jug",
+      "value": 2000,
+      "max": 8000,
+      "step": 1000,
+      "unit": "ml"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 8000,
+      "step": 1000,
+      "labels": "all",
+      "marks": [
+       2000
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "The water is 1 of 4 equal parts, so multiply by 4.",
+    "ask": "What is the capacity of the tank?",
+    "right": "8,000 mL = 8 L",
+    "mistake": "Writes 4,000 mL: doubles, as if it is half full."
+   },
+   "steps": {
+    "goal": "We find: about how much the full tank holds, in mL and in L.",
+    "steps": [
+     "A quarter of the tank holds 2,000 mL.",
+     "4 quarters make the full tank.",
+     "Multiply: 4 × 2,000.",
+     "So 4 × 2,000 = 8,000. The capacity is about 8,000 mL = 8 L."
+    ],
+    "why": "A quarter is 1 of 4 equal parts. 1,000 mL is 1 L, so 8,000 mL is 8 L.",
+    "say": [
+     "1 quarter is 2,000 milliliters.",
+     "4 quarters make a full tank.",
+     "Full is 8 liters."
+    ],
+    "answer": "The capacity is about 8,000 mL = 8 L.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Pour 2,000 mL of water into a clear tank. It is a quarter full.",
+       {
+        "k": "jug",
+        "jugs": [
+         {
+          "max": 4,
+          "step": 1,
+          "lev": 1,
+          "unit": "of 4"
+         }
+        ]
+       }
+      ],
+      [
+       "Pour 2,000 mL more. Now it is 2 quarters full.",
+       {
+        "k": "jug",
+        "jugs": [
+         {
+          "max": 4,
+          "step": 1,
+          "lev": 2,
+          "unit": "of 4"
+         }
+        ]
+       }
+      ],
+      [
+       "Pour 2,000 mL again and again, until the tank is full. Count the parts.",
+       {
+        "k": "jug",
+        "jugs": [
+         {
+          "max": 4,
+          "step": 1,
+          "lev": 4,
+          "unit": "of 4"
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the tank. The water fills 1 of 4 equal parts.",
+       {
+        "k": "jug",
+        "jugs": [
+         {
+          "max": 4,
+          "step": 1,
+          "lev": 1,
+          "unit": "of 4"
+         }
+        ]
+       }
+      ],
+      [
+       "Draw a bar for the full tank: 4 equal parts of 2,000 mL.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Full",
+          "top": "? mL",
+          "parts": [
+           [
+            1,
+            "2,000 mL",
+            "b"
+           ],
+           [
+            1,
+            "2,000 mL",
+            "w",
+            "d"
+           ],
+           [
+            1,
+            "2,000 mL",
+            "w",
+            "d"
+           ],
+           [
+            1,
+            "2,000 mL",
+            "w",
+            "d"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So count 4 parts of 2,000 mL. Then write it in liters.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "Full",
+           "top": "? mL",
+           "parts": [
+            [
+             1,
+             "2,000 mL",
+             "b"
+            ],
+            [
+             1,
+             "2,000 mL",
+             "b"
+            ],
+            [
+             1,
+             "2,000 mL",
+             "b"
+            ],
+            [
+             1,
+             "2,000 mL",
+             "b"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "4 × 2,000 = ? mL",
+          "? mL = ? L"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "jug",
+       "jugs": [
+        {
+         "max": 4,
+         "step": 1,
+         "lev": 1,
+         "unit": "of 4"
+        }
+       ]
+      },
+      {
+       "k": "jug",
+       "jugs": [
+        {
+         "max": 4,
+         "step": 1,
+         "lev": 4,
+         "unit": "of 4"
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Full",
+         "top": "? mL",
+         "parts": [
+          [
+           1,
+           "2,000 mL",
+           "b"
+          ],
+          [
+           1,
+           "2,000 mL",
+           "w",
+           "d"
+          ],
+          [
+           1,
+           "2,000 mL",
+           "w",
+           "d"
+          ],
+          [
+           1,
+           "2,000 mL",
+           "w",
+           "d"
+          ]
+         ]
+        }
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Full",
+          "top": "8,000 mL",
+          "parts": [
+           [
+            1,
+            "2,000 mL",
+            "b"
+           ],
+           [
+            1,
+            "2,000 mL",
+            "b"
+           ],
+           [
+            1,
+            "2,000 mL",
+            "b"
+           ],
+           [
+            1,
+            "2,000 mL",
+            "b"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "4 × 2,000 = 8,000 mL",
+         "8,000 mL = 8 L"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "1 clear tub, water, 1 measuring cup"
+  }
+ }
+}

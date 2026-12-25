@@ -175,6 +175,8 @@ def apply(slug, d, L):
         if sec.get('Tier 2-3 access'): tiers[k] = sec['Tier 2-3 access']
         put_cell(sheets, was, q, p, None, L['grade'])
         if 'materials' in it: matn.append(((i, bars[i]), it['materials']))
+    if not {'ido-1', 'ido-0'} & (set(d.get('new', {})) | {a for a, _ in d.get('swap', [])}) and 'ido-2' in where:
+        i = where['ido-2']; ss[i] = ss[i].replace('<section data-sec="I Do"', '<section data-sec="I Do" data-exit-skill', 1)   # player/short.js: group lessons show I Do 1 and 3
     it = iter(ss); t = XN.SEC.sub(lambda m: next(it), t)
     for name, v in zip(names, (gp, gs, gi, notes)): t = XN.put(t, name, v)
     open(page, 'w', encoding='utf-8').write(t.rstrip('\n') + f'\n<!--ido-exit {mark}-->\n')

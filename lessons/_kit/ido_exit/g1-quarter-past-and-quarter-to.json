@@ -1,0 +1,73 @@
+{
+ "id": "G1_Quarter_past_and_quarter_to",
+ "module": "g1_quarter_past_and_quarter_to",
+ "gap": "The Exit asks students to draw the hands. Both I Dos only read a clock.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Draw the hands. Show quarter to 6.\", svg=blank(), a=\"minute hand to 9; hour hand nearly at 6 (between 5 and 6)\", notes=\"Quarter to: draw the long hand to 9 first. It is not 6 yet, so draw the short hand between 5 and 6, nearly at 6.\")",
+   "g": {
+    "intro": "In this problem we draw the hands for quarter to 6.",
+    "teach": "Quarter to: the minute hand points to 9. It is not 6 yet, so the hour hand is nearly at 6.",
+    "how": [
+     "Quarter to: draw the long hand to 9.",
+     "Is it 6 yet? No.",
+     "Draw the short hand between 5 and 6, nearly at 6."
+    ],
+    "say": "Minute hand on 9 / is *quarter to*. | Long hand to [9]. / Short hand nearly at [6].",
+    "tier": "Partly done: draw the long hand to 9. Student draws the short hand nearly at 6.",
+    "watch": "Drawing the short hand past 6. Response: “Quarter TO 6: not there yet.”",
+    "concrete": [
+     "Set a geared clock to 5 o’clock.",
+     "Turn the long hand forward to 9.",
+     "Look at the short hand: nearly at 6. Say “quarter to 6”."
+    ],
+    "visual": [
+     "Shade the last quarter of the clock, from 9 to 12.",
+     "Draw the long hand to 9.",
+     "Draw the short hand just before 6."
+    ],
+    "words": "1 quarter more and it is 6 o’clock, so it is a quarter to 6.",
+    "best": [
+     {
+      "k": "clock",
+      "time": "5:45"
+     },
+     {
+      "k": "fractioncircles",
+      "den": 4,
+      "shaded": 3
+     },
+     {
+      "k": "turns",
+      "job": "time",
+      "h": 5,
+      "q": 3,
+      "ask": "draw"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Draw the long hand first, then the short hand.",
+    "ask": "Where does the minute hand point at quarter to?",
+    "right": "long hand to 9, short hand nearly at 6",
+    "mistake": "Draws the short hand past 6: shows quarter to 7."
+   },
+   "steps": {
+    "goal": "We find: where the hands go for quarter to 6.",
+    "steps": [
+     "Quarter to: draw the long hand to 9.",
+     "It is not 6 o’clock yet. The short hand is not at 6 yet.",
+     "So draw the short hand between 5 and 6, nearly at 6."
+    ],
+    "why": "Quarter to is 15 minutes before 6 o’clock.",
+    "say": [
+     "The long hand points to 9.",
+     "The short hand is nearly at 6.",
+     "It is quarter to 6."
+    ],
+    "answer": "The long hand points to 9. The short hand is nearly at 6."
+   },
+   "materials": "1 geared clock"
+  }
+ }
+}

@@ -29,21 +29,20 @@
   "answer": "3 L = 3,000 mL."
  },
  "ido-1": {
-  "goal": "We find: 24,500 mm = ? m.",
+  "goal": "We find: 5,000 mm = ? m.",
   "steps": [
-   "1,000 mm = 1 m. Small to big: divide by 1,000.",
-   "Write 24,500 in a place value chart.",
-   "÷ 1,000: every digit moves 3 places to the right.",
-   "So 24,500 mm = 24.5 m."
+   "1,000 mm = 1 m.",
+   "How many groups of 1,000 mm are in 5,000 mm?",
+   "mm to m is small to big, so divide.",
+   "So 5,000 mm = 5,000 ÷ 1,000 = 5 m."
   ],
-  "why": "24 m is 24,000 mm. 500 mm more is half a meter. Check: 24.5 × 1,000 = 24,500.",
+  "why": "5 groups of 1,000 mm make 5,000 mm. Check: 5 × 1,000 = 5,000.",
   "say": [
    "1,000 mm = 1 m.",
    "Small to big: divide.",
-   "24,500 mm = 24.5 m."
+   "5,000 mm = 5 m."
   ],
-  "answer": "24,500 mm = 24.5 m.",
-  "keep": [{"k": "tab", "head": ["m", "mm"], "rows": [["1", "1,000"], ["?", "24,500"]], "side": [], "top": [[1, 0, "÷ 1,000"]]}, {"k": "pv", "cols": "TTh Th H T O t", "rows": ["24500", ""], "same": true}, {"k": "pv", "cols": "TTh Th H T O t", "rows": ["24500", "24.5"], "move": [0, 1], "same": true}, {"k": "eq", "rows": ["24,500 mm = 24.5 m"]}]
+  "answer": "5,000 mm = 5 m."
  },
  "ido-2": {
   "goal": "We find: 2 L 400 mL = ? mL.",
