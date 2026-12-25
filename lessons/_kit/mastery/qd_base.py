@@ -1,4 +1,4 @@
-"""Mastery Practice: the graphs and tables of the data lessons (pictograms, bar graphs, block graphs, tally charts, tables), drawn
+"""Mastery Practice: the graphs and tables of the data lessons (picture graphs, bar graphs, block graphs, tally charts, tables), drawn
 plain (black on white) for the question and in color for the charts, the Steps and the answers. A graph g = dict(title, what (the
 names' heading), n (the numbers' heading), cats, vals, step, top, key). Numbers always come from g, so a bar of 7 ends at 7."""
 import math, random, re
@@ -57,10 +57,10 @@ def circ(x, y, r, half=False, c='#fff'):
     if not half: return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{c}" stroke="#111" stroke-width="1.8"/>'
     return f'<path d="M{x:.1f} {y - r:.1f}a{r:.1f} {r:.1f} 0 0 0 0 {2 * r:.1f}z" fill="{c}" stroke="#111" stroke-width="1.8"/>'
 def picto(g, vals=None, table=False, col=False, hot={}, lab=(), lit=(), key=False, cells=False, W=220, keyq=None):
-    """a pictogram: one row for each name, circles (half circles too), and the key"""
+    """a picture graph: one row for each name, circles (half circles too), and the key"""
     v = g['vals'] if vals is None else vals; n, k = len(v), g['key']; o, y = tbl2(g, W=W) if table else ('', 0)
     y += 15; o += tx(W / 2, y, g['title'], fit(g['title'], W - 6, 15)); y += 7; m = max(g.get('m') or 0, max(math.ceil(q / k) for q in list(g['vals']) + [q or 0 for q in v])); a = min(66, max(wide(c, 14.5) for c in g['cats'] + [g['what']]) + 9)
-    e = 20 if lab else 0; s = min(25, (W - 4 - a - e) / m); rh = max(s, 21) + 1; X = W - 2; r = s / 2 - 2.2
+    e = (26 if max(g['vals']) > 9 else 20) if lab else 0; s = min(25, (W - 4 - a - e) / m); rh = max(s, 21) + 1; X = W - 2; r = s / 2 - 2.2
     for i, c in enumerate(g['cats']):
         yy = y + i * rh
         o += bx(2, yy, a, rh, YE if i in lit else '#fff', '#555', 1.2) + bx(2 + a, yy, X - 2 - a, rh, '#fff', '#555', 1.2) + tx(2 + a / 2, round(yy + rh / 2 + 5, 1), c, fit(c, a - 5, 14.5))
@@ -109,5 +109,14 @@ def chart(name, example, *a):
     """the anchor chart of draw.py; a long example goes on its own line, so that it never touches the title"""
     import draw
     h = draw.chart(name, example, *a); return h if len(re.sub(r'<[^>]+>', '', draw.T(example))) + len(name) < 47 else h.replace('ms-chart in', 'ms-chart', 1)
+def low(p, d=16):
+    """room over a wide picture: its table does not touch the words Work here"""
+    return re.sub(r'viewBox="0 0 (\S+) (\d+)"', lambda m: f'viewBox="0 {-d} {m[1]} {int(m[2]) + d}"', p, count=1)
+def ticked(T):
+    """step 1 is done in the first problem to finish: its picture has that step done on it (p['st'])"""
+    for t in T:
+        for p in t['finish']:
+            if p['done'] and p.get('st'): art(p, p['st'])
+    return T
 def words2(L): return ' and '.join([', '.join(L[:-1]), L[-1]]) if len(L) > 1 else L[0]
 def lessons(): return {}          # drawings only

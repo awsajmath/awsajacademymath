@@ -1,4 +1,4 @@
-"""Mastery Practice: pictograms, bar graphs, block graphs, tally charts and tables (Kindergarten to Grade 3). The graph is the question:
+"""Mastery Practice: picture graphs, bar graphs, block graphs, tally charts and tables (Kindergarten to Grade 3). The graph is the question:
 on each back page 2 graphs are read and on 2 the student draws the bar, the circles, the marks or the number that is missing."""
 from qd_base import *
 from decimals import summed
@@ -21,7 +21,7 @@ lst = lambda g, V=None: ', '.join(f'{c} {v}' for c, v in zip(g['cats'], V or g['
 class L:
     """one lesson. view = pic, bar, block, tally or table; keys = what 1 circle can be, or the steps of the scale; big = the most circles or lines"""
     def __init__(s, view, keys=(1,), kinds=('read', 'more', 'total'), big=8, n=(3, 4), half=False, views=None, two=None): s.view, s.keys, s.kinds, s.big, s.n, s.half, s.views = view, keys, kinds, big, n, half, views
-    def start(s, slug): s.pn = 'pictogram' if 'pictogram' in slug else 'picture graph'; s.r = random.Random(slug); s.th = []; s.ki = 0; s.seen = set(); s.who = WHO[:]; s.r.shuffle(s.who)
+    def start(s, slug): s.pn = 'picture graph'; s.r = random.Random(slug); s.th = []; s.ki = 0; s.seen = set(); s.who = WHO[:]; s.r.shuffle(s.who)
     def g(s, view=None, small=False, n=None, step=None, odd=None):
         """a new graph; odd = the last thing's bar stops between 2 lines (or ends in half a circle)"""
         r = s.r; view = view or s.view
@@ -55,17 +55,24 @@ class L:
         return dict(k='datatable', cols=[g['tn']], rows=C, data=[[v] for v in V], corner=g['what'], title=g['title'], **a)
     # ---- how one number is read
     def how(s, g, i):
+        """the steps before "Write the number", with the titles of the chart's cards"""
         c, v, k, w = g['cats'][i], g['vals'][i], g['key'], g['view']
-        if w == 'bar': return [f'Go to the top of the {c} bar', f'Halfway between {v - v % k} and {v - v % k + k}: [[{v}]]' if v % k else f'Go across to the scale: [[{v}]]']
-        if w == 'block': return [f'Find the {c} blocks', f'Count the blocks: [[{v}]]']
-        if w == 'table': return [f'Find the row {c}', f'Go across. Read the number: [[{v}]]']
-        if w == 'tally': return [f'1 gate is 5. Count in 5s: [[{", ".join(str(j) for j in range(5, v + 1, 5))}]]'] + ([f'Count on: [[{", ".join(str(j) for j in range(v - v % 5 + 1, v + 1))}]]'] if v % 5 else []) if v > 4 else [f'Find the row {c}', f'Count the marks: [[{v}]]']
-        if k == 1: return [f'Find the row {c}', f'Count the circles: [[{v}]]']
-        f = v // k * k; return [f'Read the key. 1 circle is [[{k}]]', (f'Count in {k}s: [[{", ".join(str(j) for j in range(k, f + 1, k))}]]' if f else 'There is only half a circle') + (f'. Half a circle is [[{k // 2}]]' if v % k else '')]
+        if w == 'bar': return [f'Read the scale: each line is [[{k}]]', f'Go up, then across: halfway between {v - v % k} and {v - v % k + k}, [[{v}]]' if v % k else f'Go up, then across: [[{v}]]']
+        if w == 'block': return [f'Find the name: {c}', f'Count the blocks: [[{v}]]']
+        if w == 'table': return [f'Find the row: {c}', f'Go across: [[{v}]]']
+        if w == 'tally': return [f'Count the gates: [[{", ".join(str(j) for j in range(5, v + 1, 5)) or 0}]]', f'Count on by 1s: [[{", ".join(str(j) for j in range(v - v % 5 + 1, v + 1)) or "no more"}]]']
+        if k == 1: return [f'Find the row: {c}', f'Count the circles: [[{v}]]']
+        f = v // k * k; return [f'Read the key: 1 circle is [[{k}]]', f'Count by {k}s: [[{", ".join(str(j) for j in range(k, f + 1, k))}]]' + (f'. Half a circle is [[{k // 2}]]' if v % k else '')]
+    def first(s, g, i):
+        """the graph with step 1 of the chart done on it"""
+        k, w = g['key'], g['view']
+        if w == 'bar': return s.pic(g, scale=True)
+        if w == 'tally': return s.pic(g, **s.others(g, dict(col=True, hot={i: O5}, lit=(i,))))
+        return s.pic(g, key=True) if w == 'pic' and k > 1 else s.pic(g, lit=(i,))
     def one(s, g, i): v = g['vals'][i]; return f'{g["cats"][i]}: [[{v}]]'
     def cv(s, g, i=0, draw=False):
         c, v, w = g['cats'][i], g['vals'][i], g['view']; cu = f'Make a tower of {v} cubes for {c}.' if v < 13 else f'Put {v} counters for {c} in groups of {5 if g["key"] == 5 else 10 if g["key"] == 10 else 2}.'
-        return ([cu, 'Do the same for the other names.', 'Look at your towers. Talk about the numbers.'], [f'Put a finger on {c}.', {'pic': 'Move along the row. Count by the key.', 'tally': 'Move along the row. Count the gates in 5s.', 'table': 'Move along the row to the number.'}.get(w, 'Move up to the top. Move across to the number.'), f'Write {v} next to {c}.'])
+        return ([cu, 'Do the same for the other names.', 'Look at your towers. Talk about the numbers.'], [f'Put a finger on {c}.', {'pic': 'Move along the row. Count by the key.', 'tally': 'Move along the row. Count the gates by 5s.', 'table': 'Move along the row to the number.'}.get(w, 'Move up to the top. Move across to the number.'), f'Write {v} next to {c}.'])
     def fig(s, g, a, b=None): return [s.pic(g, *a[0:1], **(a[1] if len(a) > 1 else {})) if a else s.pic(g), s.pic(g, **b)]
     # the words for one name
     def q(s, g, i): t = g['t']; return t.read.format(a=t.c(g['cats'][i]))
@@ -73,8 +80,8 @@ class L:
     # ---- type 1: read
     def read(s, g, i, done=0):
         v = g['vals'][i]; k = g['key']; o = g['cats'][i]
-        p = P(s.q(g, i), s.how(g, i) + [f'Write: [[w|{UN(g, v)}]]'], UN(g, v), [s.tool(g)], (f'I look at {g["t"].c(o)}. / {dict(bar="The bar stops at " + str(v), block="I count the blocks", pic="I count the circles", tally="I count in 5s", table="I read the number")[g["view"]]}.', s.said(g, i, f'[{v}]')), s.cv(g, i), q=True, done=done)
-        s.extra(p, g, i); p['fig'] = [s.pic(g, lit=(i,)), s.pic(g, col=True, hot={i: O5}, lab=(i,), guide=(i,), lit=(i,), key=k > 1)]
+        p = P(s.q(g, i), s.how(g, i) + [f'Write the number: [[w|{UN(g, v)}]]'], UN(g, v), [s.tool(g)], (f'I look at {g["t"].c(o)}. / {dict(bar="The bar stops at " + str(v), block="I count the blocks", pic="I count the circles", tally="I count by 5s", table="I read the number")[g["view"]]}.', s.said(g, i, f'[{v}]')), s.cv(g, i), q=True, done=done)
+        s.extra(p, g, i); p['st'] = s.first(g, i); p['fig'] = [s.pic(g, lit=(i,)), s.pic(g, col=True, hot={i: O5}, lab=(i,), guide=(i,), lit=(i,), key=k > 1)]
         return art(p, s.pic(g), s.pic(g, col=True, hot={i: O5}, lab=(i,), guide=(i,), lit=(i,)), str(v), True)
     def extra(s, p, g, i):
         """a second tool: the count by the key, or the number itself"""
@@ -88,14 +95,13 @@ class L:
         p['fig'] = [s.pic(g), s.pic(g, col=True, hot={i: O5}, lab=range(len(V)), lit=(i,))]; return art(p, s.pic(g), s.pic(g, col=True, hot={i: O5}, lab=range(len(V)), lit=(i,)), c, True)
     NAME = dict(bar='bar', block='blocks', pic='circles', tally='tally marks', table='number')
     def empty(s, g, I): return [None if i in I else v for i, v in enumerate(g['vals'])]
-    def drawhow(s, g, i):
-        c, v, k, w = g['cats'][i], g['vals'][i], g['key'], g['view']
-        if w == 'bar': return [f'Find {v} on the scale' + (f'. It is halfway between {v - v % k} and [[{v - v % k + k}]]' if v % k else ''), f'Draw the {c} bar up to [[{v}]]']
-        if w == 'block': return [f'Start at the bottom', f'Shade blocks for {c}. Stop at [[{v}]]']
-        if w == 'tally': return [f'How many gates? [[{v // 5}]]', f'How many more marks? [[{v % 5}]]', f'Check: count to [[{v}]]']
+    def drawhow(s, g, i, all_=False):
+        """the 3 steps of the chart; all_ = the same for every row of the table"""
+        c, v, k, w = g['cats'][i], g['vals'][i], g['key'], g['view']; more = ': do every row' if all_ else ''
+        if w in ('bar', 'block'): return [f'Read the number: {c} is [[{v}]]', f'Find it on the scale: ' + (f'between {v - v % k} and [[{v - v % k + k}]]' if v % k else f'each line is [[{k}]]'), ('Draw the bar' if w == 'bar' else 'Shade the blocks') + (': do them all' if all_ else f' for {c}: stop at [[{v}]]')]
+        if w == 'tally': return [f'Draw gates of 5: {c} has [[{v // 5}]]', f'Draw the other marks: [[{v % 5}]]', f'Check: count to [[{v}]]' + ('. Do every row' if all_ else '')]
         if w == 'table': return [f'Find the row {c}', f'Write [[{v}]] in the empty box']
-        if k == 1: return [f'Find the row {c}', f'Draw 1 circle for each one: [[{v}]]']
-        return [f'1 circle is [[{k}]]', f'Count in {k}s to {v - v % k}: [[{v // k}]] circles' + (f'. Then {k // 2} more is [[half a circle]]' if v % k else ''), f'Draw: [[w|{ncir(v / k)}]]']
+        return [f'Read the key: 1 circle is [[{k}]]' if k > 1 else f'Read the number: {c} is [[{v}]]', f'Find how many circles: ' + (f'{c}, ' if all_ else '') + f'[[w|{NC(v / k)}]]' if k > 1 else f'Find how many circles: [[{v}]]', 'Draw them in a line' + (more or f': [[w|{ncir(v / k)}]]')]
     def dans(s, g, i):
         v, k, c = g['vals'][i], g['key'], g['cats'][i]; w = g['view']
         return dict(bar=f'{c}: a bar up to {v}.', block=f'{c}: {v} blocks.', table=f'{c}: {v}.', pic=f'{c}: {ncir(v / k)}.', tally=f'{c}: {v // 5} gate{"" if v // 5 == 1 else "s"} and {v % 5} mark{"" if v % 5 == 1 else "s"}. That is {v}.' if v > 4 and v % 5 else f'{c}: {v // 5} gate{"" if v == 5 else "s"}. That is {v}.' if v > 4 else f'{c}: {v} marks.')[w]
@@ -107,6 +113,8 @@ class L:
         v = g['vals'][i]; E = s.empty(g, (i,)); c = g['cats'][i]
         p = P(f'{s.said(g, i)} {s.verb(g, i)}', s.drawhow(g, i), s.dans(g, i), [s.tool(g)], (f'{s.said(g, i)} / I find {c}.', f'I draw [{s.short(g, i)}].' if g['view'] != 'table' else f'I write [{v}].'), s.cv(g, i), q=True, done=done)
         x = s.again(p, g, i); p['tools'] += x
+        if g['view'] == 'tally': p['st'] = s.pic(g, [v // 5 * 5 if j == i else None if e is None else e for j, e in enumerate(E)], col=True, hot={i: O5}, lit=(i,))
+        else: p['st'] = s.pic(g, E, cells=True, key=g['key'] > 1, lit=() if g['view'] == 'pic' and g['key'] > 1 else (i,))
         p['fig'] = [s.pic(g, E, cells=True, lit=(i,)), s.pic(g, **s.dfig(g, i))]; return art(p, s.pic(g, E, cells=True), s.pic(g, **s.dfig(g, i)), s.short(g, i), big)
     def again(s, p, g, i):
         """more tools for 1 number: the same number as circles, a tally or a row of a table"""
@@ -121,8 +129,8 @@ class L:
     # ---- how many more
     def more(s, g, a, b, few=False, done=0):
         V = g['vals']; a, b = (a, b) if V[a] > V[b] else (b, a); d = V[a] - V[b]; t = g['t']; x, y = (b, a) if few else (a, b); w = 'fewer' if few else 'more'; ca, cb = g['cats'][a], g['cats'][b]
-        p = P(t.more.format(w=w, a=t.c(g['cats'][x]), b=t.c(g['cats'][y])), [s.one(g, a), s.one(g, b), f'Subtract: {V[a]} − {V[b]} = [[{d}]]'], f'{d} {w}', [s.tool(g)], (f'{ca} has {V[a]}. {cb} has {V[b]}. / I subtract.', f'{V[a]} − {V[b]} = [{d}]. / That is [{d}] {w}.'), s.cv(g, a), q=True, done=done)
-        s.sub(p, V[a], V[b]); F = dict(col=True, hot={a: B5, b: O5}, lab=(a, b), guide=(a, b)); p['fig'] = [s.pic(g, lit=(a, b)), s.pic(g, **s.others(g, F))]; return art(p, s.pic(g), s.pic(g, **s.others(g, F)), str(d), True)
+        p = P(t.more.format(w=w, a=t.c(g['cats'][x]), b=t.c(g['cats'][y])), [f'Read the first number: {s.one(g, a)}', f'Read the second number: {s.one(g, b)}', f'Subtract: {V[a]} − {V[b]} = [[{d}]]'], f'{d} {w}', [s.tool(g)], (f'{ca} has {V[a]}. {cb} has {V[b]}. / I subtract.', f'{V[a]} − {V[b]} = [{d}]. / That is [{d}] {w}.'), s.cv(g, a), q=True, done=done)
+        s.sub(p, V[a], V[b]); F = dict(col=True, hot={a: B5, b: O5}, lab=(a, b), guide=(a, b)); p['st'] = s.pic(g, **s.others(g, dict(col=True, hot={a: B5}, lab=(a,), guide=(a,), lit=(a,)))); p['fig'] = [s.pic(g, lit=(a, b)), s.pic(g, **s.others(g, F))]; return art(p, s.pic(g), s.pic(g, **s.others(g, F)), str(d), True)
     def others(s, g, F): F = dict(F); F['hot'] = {i: F['hot'].get(i, '#666' if g['view'] in ('table', 'tally') else '#EDEFF2') for i in range(len(g['vals']))}; return F
     def sub(s, p, A, B, d=None):
         d = A - B; summed(p, f'{A} − {B} =', str(d), f'That is {d} more.'); z = 10 if A <= 10 else 20 if A <= 20 else -(-A // 10) * 10
@@ -143,8 +151,8 @@ class L:
     def total(s, g, two=None, done=0):
         V = g['vals']; I = list(two or range(len(V))); L = [V[i] for i in I]; t = g['t']; T = sum(L); N = [t.c(g['cats'][i]) for i in I]
         q = t.total if not two else (f'How many children chose {N[0]} or {N[1]}?' if t.low else f'Find how many {t.u[1]} {N[0]} and {N[1]} {t.say.split(" ")[1].rstrip("s").replace("ha","have")} in all.')
-        p = P(q, [', '.join(f'{g["cats"][i]} [[{V[i]}]]' for i in I), f'Add: {" + ".join(map(str, L))} = [[{T}]]', f'Write: [[w|{UN(g, T)}]]'], f'{" + ".join(map(str, L))} = {T} {t.u[1]}', [s.tool(g)], (f'I read {"each number" if not two else "the 2 numbers"}. / I add.', f'There are [{T}] {t.u[1]}.'), s.cv(g, I[0]), q=True, done=done)
-        s.addt(p, L); C = [B5, O5, HH, '#E3D7F3']; F = s.others(g, dict(col=True, hot={i: C[k] for k, i in enumerate(I)}, lab=I)); p['fig'] = [s.pic(g), s.pic(g, **F)]; return art(p, s.pic(g), s.pic(g, **F), str(T), True)
+        p = P(q, [f'Read every number: [[w|{", ".join(map(str, L))}]]', f'Add 2 at a time: {" + ".join(map(str, L))} = [[{T}]]', f'Write the answer: [[w|{UN(g, T)}]]'], f'{" + ".join(map(str, L))} = {T} {t.u[1]}', [s.tool(g)], (f'I read {"each number" if not two else "the 2 numbers"}. / I add.', f'There are [{T}] {t.u[1]}.'), s.cv(g, I[0]), q=True, done=done)
+        s.addt(p, L); C = [B5, O5, HH, '#E3D7F3']; F = s.others(g, dict(col=True, hot={i: C[k] for k, i in enumerate(I)}, lab=I)); p['st'] = s.pic(g, **F); p['fig'] = [s.pic(g), s.pic(g, **F)]; return art(p, s.pic(g), s.pic(g, **F), str(T), True)
     def drawtotal(s, g, i, done=0):
         V = g['vals']; E = s.empty(g, (i,)); T = sum(V); R = [v for j, v in enumerate(V) if j != i]; t = g['t']; c = g['cats'][i]
         p = P(f'{T} children voted in all. {s.verb(g, i)}' if t.low else f'There are {T} {t.u[1]} in all. {s.verb(g, i)}', [f'Add the others: {" + ".join(map(str, R))} = [[{sum(R)}]]', f'{T} − {sum(R)} = [[{V[i]}]]', s.drawhow(g, i)[-1]], s.dans(g, i), [], (f'The others make {sum(R)}. / {T} − {sum(R)} = {V[i]}.', f'{c} has [{V[i]}].'), s.cv(g, i), q=True, done=done)
@@ -156,10 +164,10 @@ class L:
         V = g['vals']; n = len(V); w = g['view']; k = g['key']; I = range(n) if some is None else some; E = s.empty(g, I)
         q = dict(bar='Draw the bars. Use the table.', block='Shade the blocks. Use the table.', pic='Draw the circles. Use the table.', tally='Draw the tally marks. Use the numbers.', table='')[w]
         X = [NC(v / k) if w == 'pic' else str(v) for v in V]; F = ', '.join(f'{c} {x}' for c, x in zip(g['cats'], X))
-        how = ([f'Read the scale. It goes up in [[{k}]]s'] if w == 'bar' else [f'Read the key. 1 circle is [[{k}]]'] if w == 'pic' else []) + [dict(bar='Read a number. Draw its bar', block='Read a number. Shade its blocks', pic='Read a number. Draw its circles', tally='Read a number. Draw gates of 5 first')[w], f'{dict(bar="Bars", block="Blocks", pic="Circles", tally="Marks")[w]}: [[w|{F}]]']
+        how = s.drawhow(g, 0 if w != 'tally' else V.index(max(V)), True)
         p = P(q, how, F + '.', [s.tool(g)], ('I read a number in the table. / I draw it.', f'{g["cats"][0]} has [{X[0]}]. / {g["cats"][-1]} has [{X[-1]}].'), s.cv(g, 0), q=True, done=done)
         if w == 'pic' and k == 1 or w in ('bar', 'block', 'tally'): pass
-        K = s.pic(g, table_=w != 'tally', col=True, hot={i: B5 for i in I}, lab=I, nums=True); p['fig'] = [s.pic(g, E, table_=True, cells=True), K]; return art(p, s.pic(g, E, table_=True, cells=True), K, F, True)
+        K = s.pic(g, table_=w != 'tally', col=True, hot={i: B5 for i in I}, lab=I, nums=True); p['fig'] = [s.pic(g, E, table_=True, cells=True), K]; A = s.pic(g, E, table_=True, cells=True); return art(p, low(A) if w == 'pic' else A, K, F, True)
     def missing(s, g, i, done=0):
         """1 bar is not drawn yet: what does it need? (the table is over the graph)"""
         V = g['vals']; v, k, w, c = V[i], g['key'], g['view'], g['cats'][i]; E = s.empty(g, (i,)); a = ncir(v / k) if w == 'pic' else str(v)
@@ -182,9 +190,8 @@ class L:
     def right(s, g, i, ok, done=0):
         w = s.name(g); v = g['vals'][i]; x, why = s.slip(g, i); y = f'{w} is right.' if ok else f'{w} {why}.'; said = v if ok else x
         sd = s.said(g, i, said); sd = sd if not g['t'].low else sd[0].lower() + sd[1:]
-        p = P(f'{w} says {sd} Is {w} right?', s.how(g, i)[-1:] if g['view'] in ('bar', 'block', 'table') or g['view'] == 'pic' and g['key'] == 1 else s.how(g, i), f'{"Yes" if ok else "No"}. It is {v}. ' + (y.split('. ')[1] if '. ' in y else y), [s.tool(g)], ('I read the graph myself. / Then I compare.' if g['view'] not in ('table', 'tally') else 'I read the row myself. / Then I compare.', f'It is [{v}]. / {w} is [{"right" if ok else "not right"}].'), s.cv(g, i), q=True, done=done)
-        p['how'] = p['how'] + [f'Is {said} right? [[{"Yes" if ok else "No"}]]'] + ([] if ok else [f'Say why: [[w|It is {v}. {y}]]']); p['how'] = p['how'][-4:]
-        F = dict(col=True, hot={i: O5}, lab=(i,), guide=(i,), lit=(i,)); p['fig'] = [s.pic(g, lit=(i,)), s.pic(g, **F)]; return art(p, s.pic(g), s.pic(g, **F), str(v), True)
+        p = P(f'{w} says {sd} Is {w} right?', [f'Read it yourself: [[{v}]]', f'Compare: is {said} right? [[{"Yes" if ok else "No"}]]', 'Say why: [[w|' + ('The 2 numbers are the same.' if ok else y) + ']]'], f'{"Yes" if ok else "No"}. It is {v}. ' + (y.split('. ')[1] if '. ' in y else y), [s.tool(g)], ('I read the graph myself. / Then I compare.' if g['view'] not in ('table', 'tally') else 'I read the row myself. / Then I compare.', f'It is [{v}]. / {w} is [{"right" if ok else "not right"}].'), s.cv(g, i), q=True, done=done)
+        F = dict(col=True, hot={i: O5}, lab=(i,), guide=(i,), lit=(i,)); p['st'] = s.pic(g, **F); p['fig'] = [s.pic(g, lit=(i,)), s.pic(g, **F)]; return art(p, s.pic(g), s.pic(g, **F), str(v), True)
     def fix(s, g, i, done=0):
         """1 bar was drawn too short: find it, draw the part that is missing"""
         V = g['vals']; v, k, w = V[i], g['key'], g['view']; c = g['cats'][i]; W = V[:]; q = math.ceil(v / k); W[i] = max(1, q - (2 if q > 3 else 1)) * k; d = v - W[i]; who = s.name(g)
@@ -206,14 +213,14 @@ class L:
         if kind == 'read':
             q = s.q(g, i); hot = {**O3, i: O5}; a = dict(col=True, hot=hot, lit=(i,)); say = f'{s.said(g, i)}'
             if w == 'pic' and k > 1:
-                f = v // k * k; cd = [('Read the key', f'1 circle is {{y:{eq(k)}}}. It is not 1.', s.pic(g, key=True, col=True, hot=O3)), (f'Count in {k}s', f'Go along the {{o:{c}}} row: {{o:{", ".join(map(str, range(k, f + 1, k)))}}}.' + (f' Half a circle is {{o:{k // 2}}} more.' if v % k else ''), s.pic(g, **a))]
+                f = v // k * k; cd = [('Read the key', f'1 circle is {{y:{eq(k)}}}. It is not 1.', s.pic(g, key=True, col=True, hot=O3)), (f'Count by {k}s', f'Go along the {{o:{c}}} row: {{o:{", ".join(map(str, range(k, f + 1, k)))}}}.' + (f' Half a circle is {{o:{k // 2}}} more.' if v % k else ''), s.pic(g, **a))]
                 bad = f'{c} has {ncir(v / k)}, but it is not {NC(v / k)} {t.u[1]}. Use the key.'; ti = f'Read a {s.pn}'
             elif w == 'pic': cd = [('Find the row', f'The question is about {{o:{c}}}. Put your finger on {{y:{c}}}.', s.pic(g, lit=(i,))), ('Count the circles', f'Count: {{o:{", ".join(map(str, range(1, v + 1)))}}}.', s.pic(g, **a))]; bad = f'Stay in the {c} row. Do not count the row next to it.'; ti = f'Read a {s.pn}'
-            elif w == 'bar': cd = [('Read the scale', f'The numbers go up in {{y:{k}s}}.' if k > 1 else 'The numbers go up in {y:1s}.', s.pic(g, scale=True, col=True, hot=O3)), ('Go up, then across', f'Go to the top of the {{o:{c}}} bar. Go across to the {{r:scale}}.' + (f' It is halfway between {v - v % k} and {v - v % k + k}.' if v % k else ''), s.pic(g, guide=(i,), **a))]; bad = (f'Each line is {k}, not 1. Do not count the lines.' if k > 1 else 'Go to the top of the bar. Do not read the middle of the bar.'); ti = 'Read a bar graph'
-            elif w == 'block': cd = [('Find the name', f'The question is about {{y:{c}}}.', s.pic(g, lit=(i,))), ('Count the blocks', f'Count up: {{o:{", ".join(map(str, range(1, v + 1)))}}}.', s.pic(g, **a))]; bad = f'1 block is 1 {t.u[0]}. Start to count at the bottom.'; ti = 'Read a block graph'
+            elif w == 'bar': cd = [('Read the scale', f'The numbers go up by {{y:{k}s}}.' if k > 1 else 'The numbers go up by {y:1s}.', s.pic(g, scale=True, col=True, hot=O3)), ('Go up, then across', f'Go to the top of the {{o:{c}}} bar. Go across to the {{r:scale}}.' + (f' It is halfway between {v - v % k} and {v - v % k + k}.' if v % k else ''), s.pic(g, guide=(i,), **a))]; bad = (f'Each line is {k}, not 1. Do not count the lines.' if k > 1 else 'Go to the top of the bar. Do not read the middle of the bar.'); ti = 'Read a bar graph'
+            elif w == 'block': cd = [('Find the name', f'The question is about {{y:{c}}}.', s.pic(g, lit=(i,))), ('Count the blocks', f'Count up: {{o:{", ".join(map(str, range(1, v + 1)))}}}.', s.pic(g, **a))]; bad = f'1 block is 1 {t.u[0]}. Start at the bottom.'; ti = 'Read a block graph'
             elif w == 'tally':
                 i = V.index(max(V)); v, c = V[i], C[i]; a = dict(col=True, hot={**O3, i: O5}, lit=(i,)); q = s.q(g, i); say = s.said(g, i); m = v // 5 * 5
-                cd = [('Count the gates', f'1 {{o:gate}} is {{o:5}}. Count in 5s: {{o:{", ".join(map(str, range(5, v + 1, 5)))}}}.', s.pic(g, **a)), ('Count on in 1s', (f'Count the other marks: {{r:{", ".join(map(str, range(m + 1, v + 1)))}}}.' if v % 5 else 'There are no other marks.'), eqp([[(m, OR), ('+', B), (v % 5, RE)], [('=', B), (v, BL, 1)]]))]; bad = 'A gate has 5 marks. The mark across counts too.'; ti = 'Read a tally chart'
+                cd = [('Count the gates', f'1 {{o:gate}} is {{o:5}}. Count by 5s: {{o:{", ".join(map(str, range(5, v + 1, 5)))}}}.', s.pic(g, **a)), ('Count on by 1s', (f'Count the other marks: {{r:{", ".join(map(str, range(m + 1, v + 1)))}}}.' if v % 5 else 'There are no other marks.'), eqp([[(m, OR), ('+', B), (v % 5, RE)], [('=', B), (v, BL, 1)]]))]; bad = 'A gate has 5 marks. The mark across counts too.'; ti = 'Read a tally chart'
             else: cd = [('Find the row', f'The question is about {{y:{c}}}.', s.pic(g, lit=(i,))), ('Go across', f'Move your finger across to {{o:{v}}}.', s.pic(g, **a))]; bad = f'Stay in the same row. The number next to {C[(i + 1) % 3]} is for {C[(i + 1) % 3]}.'; ti = 'Read a table'
             cd.append(('Write the number', f'{{y:{eq(v)}}}. {{g:✓}}', eqp([[(c, B)], [(eq(v), OR, 1)]])))
             return chart(ti, q, cd, bad, f'“{say}”')
@@ -224,7 +231,7 @@ class L:
             return chart('How many more?', q, cd, f'The answer is not {V[a]}. We do not add. We find the difference.', f'“{V[a]} is {d} more than {V[b]}.”')
         if kind == 'total':
             hot = {0: B5, 1: O5, 2: HH}; T = sum(V); co = [BL, OR, GR]
-            cd = [('Read every number', f'{C[0]} {{b:{V[0]}}}, {C[1]} {{o:{V[1]}}}, {C[2]} {{g:{V[2]}}}.', s.pic(g, col=True, hot=hot, lab=(0, 1, 2), nums=True)), ('Add 2 numbers', f'{{b:{V[0]}}} + {{o:{V[1]}}} = {{y:{V[0] + V[1]}}}', eqp([[(V[0], BL), ('+', B), (V[1], OR)], [('=', B), (V[0] + V[1], B, 1)]])), ('Add the last number', f'{V[0] + V[1]} + {{g:{V[2]}}} = {{y:{T}}}. {{g:✓}}', eqp([[(V[0] + V[1], B), ('+', B), (V[2], GR)], [('=', B), (T, B, 1)]]))]
+            cd = [('Read every number', f'{C[0]} {{b:{V[0]}}}, {C[1]} {{o:{V[1]}}}, {C[2]} {{g:{V[2]}}}.', s.pic(g, col=True, hot=hot, lab=(0, 1, 2), nums=True)), ('Add 2 at a time', f'First {{b:{V[0]}}} + {{o:{V[1]}}} = {V[0] + V[1]}. Then {V[0] + V[1]} + {{g:{V[2]}}} = {{y:{T}}}.', eqp([[(V[0], BL), ('+', B), (V[1], OR), ('=', B), (V[0] + V[1], B)], [(V[0] + V[1], B), ('+', B), (V[2], GR), ('=', B), (T, B, 1)]])), ('Write the answer', f'{{y:{UN(g, T)}}} in all. {{g:✓}}', eqp([[(UN(g, T), B, 1)]]))]
             return chart('How many in all?', t.total, cd, 'Add every ' + dict(pic='row', bar='bar', block='tower', tally='row', table='row')[w] + '. Do not forget one.' + (f' 1 circle is {k}.' if w == 'pic' and k > 1 else ''), f'“{T} {t.u[1]} in all.”')
         if kind == 'draw':
             i = 1; v, c = V[1], C[1]; E = s.empty(g, (0, 1, 2)); E1 = s.empty(g, (1, 2)); x = ncir(v / k)
@@ -233,15 +240,15 @@ class L:
                 i = V.index(max(V)); v, c = V[i], C[i]; m = v // 5; cd = [('Draw gates of 5', f'Draw 4 marks. The {{r:5th}} mark goes across. {c} needs {{o:{m} gate{"s" if m > 1 else ""}}}.', eqpt([(m * 5, OR)])), ('Draw the other marks', f'{m * 5} and {{r:{v % 5}}} more make {{o:{v}}}.' if v % 5 else 'There are no more marks.', eqpt([(m * 5, OR), (v % 5, RE)])), ('Check', f'Count: {{g:{", ".join(map(str, list(range(5, v + 1, 5)) + list(range(m * 5 + 1, v + 1))))}}}. {{g:✓}}', s.pic(g, col=True, hot={**O3, i: O5}, lab=(i,), lit=(i,)))]
                 return chart('Draw tally marks', f'{c} {v}', cd, 'The 5th mark goes across the 4 marks. Do not draw 5 marks in a line.', f'“{v} is {m} gate{"s" if m > 1 else ""} and {v % 5} mark{"" if v % 5 == 1 else "s"}.”')
             else:
-                bl = w == 'block'; cd = [('Read the table', f'{{y:{c}}} is {{o:{v}}}.', s.pic(g, E, table_=True, lit=(1,))), ('Find it on the scale', f'Go up to {{r:{v}}}.' + (f' It is halfway between {v - v % k} and {v - v % k + k}.' if v % k else f' Each line is {k}.' if k > 1 else ''), s.pic(g, [None, v, None], col=True, hot={1: '#fff'}, guide=(1,), lab=(1,))), ('Shade the blocks' if bl else 'Draw the bar', ('Start at the bottom. Stop at {o:%d}. {g:✓}' if bl else 'Start at 0. Stop at {o:%d}. {g:✓}') % v, s.pic(g, [None, v, None], col=True, hot={1: O5}, lab=(1,)))]
+                bl = w == 'block'; cd = [('Read the number', f'The table says {{y:{c}}} is {{o:{v}}}.', s.pic(g, E, table_=True, lit=(1,))), ('Find it on the scale', f'Go up to {{r:{v}}}.' + (f' It is halfway between {v - v % k} and {v - v % k + k}.' if v % k else f' Each line is {k}.' if k > 1 else ''), s.pic(g, [None, v, None], col=True, hot={1: '#fff'}, guide=(1,), lab=(1,))), ('Shade the blocks' if bl else 'Draw the bar', ('Start at the bottom. Stop at {o:%d}. {g:✓}' if bl else 'Start at 0. Stop at {o:%d}. {g:✓}') % v, s.pic(g, [None, v, None], col=True, hot={1: O5}, lab=(1,)))]
                 bad = 'Shade 1 block for each one. Do not leave a gap.' if bl else f'Each line is {k}, not 1.' if k > 1 else 'Every bar starts at 0. All the bars are the same width.'; ti = 'Shade a block graph' if bl else 'Draw a bar graph'; say = f'“{c} is {v}. I {"shade" if bl else "draw the bar"} up to {v}.”'
             return chart(ti, f'{c} {v}', cd, bad, say)
         if kind == 'fix':
             x, why = s.slip(g, i)
             if w == 'tally': i = V.index(max(V)); v, c = V[i], C[i]; x, why = s.slip(g, i)
             sd = s.said(g, i, x); sd = sd if not t.low else sd[0].lower() + sd[1:]; z = [(('Look at the ' + dict(bar='scale', pic='key', block='blocks', tally='gates', table='row')[w])), f'']
-            cd = [('Read it yourself', f'Do not look at Dana’s number first. {c} is {{o:{v}}}.', s.pic(g, col=True, hot={**O3, i: O5}, lab=(i,), lit=(i,), guide=(i,))), ('Compare', f'Dana says {{r:{x}}}. I say {{o:{v}}}. They do not match.', eqp([[('Dana', B), (x, RE, 1), ('✗', RE)], [('Me', B), (v, OR, 1), ('✓', GR)]])), ('Say why', f'{{r:Dana {why}.}}', s.pic(g, col=True, hot={**O3, i: O5}, lit=(i,), key=w == 'pic' and k > 1, scale=w == 'bar'))]
-            return chart('Is it right?', f'Dana says {sd}', cd, 'Read the ' + dict(tally='tally chart', table='table').get(w, 'graph') + ' first. Then say yes or no.', f'“{s.said(g, i)} Dana is not right.”')
+            cd = [('Read it yourself', f'Read the ' + dict(tally='tally chart', table='table').get(w, 'graph') + f' first. {c} is {{o:{v}}}.', s.pic(g, col=True, hot={**O3, i: O5}, lab=(i,), lit=(i,), guide=(i,))), ('Compare', f'Dana says {{r:{x}}}. I say {{o:{v}}}. They do not match.', eqp([[('Dana', B), (x, RE, 1), ('✗', RE)], [('Me', B), (v, OR, 1), ('✓', GR)]])), ('Say why', f'{{r:Dana {why}.}}', s.pic(g, col=True, hot={**O3, i: O5}, lit=(i,), key=w == 'pic' and k > 1, scale=w == 'bar'))]
+            return chart('Is it right?', f'Dana says {sd}', cd, 'Do not just say yes. Count or read it yourself.', f'“{s.said(g, i)} Dana is not right.”')
 
     # ---- a whole type: 2 to finish, 4 on your own (2 to read, 2 to draw)
     def type_(s, kind, view=None):
@@ -272,7 +279,7 @@ class L:
     def lesson(s, slug, info):
         s.start(slug); T = [s.type_(k, *([s.views[j]] if s.views else [])) for j, k in enumerate(s.kinds)]; v0 = s.views[0] if s.views else None; g = s.g(v0); e1 = s.read(g, s.r.randrange(len(g['vals'])))
         g2 = s.g(s.views[1] if s.views else None); e2 = s.drawone(g2, len(g2['vals']) - 1); h = slug[1]
-        return dict(grade=h, cls='g' + h, std=info['ccss'].replace(', ', ' · '), title=info['title'], types=T, exit=[e1, e2])
+        return dict(grade=h, cls='g' + h, std=info['ccss'].replace(', ', ' · '), title=info['title'], types=ticked(T), exit=[e1, e2])
 
 def eqpt(L, H=130):
     """big tally marks"""
