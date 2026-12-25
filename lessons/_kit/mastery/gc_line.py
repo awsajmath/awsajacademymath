@@ -28,7 +28,7 @@ class Part(L_):
     def fin(s): return f'{c(s.d)} ÷ {s.n} = {s.a}'
     def right_(s): return s.fin()
     def sq(s): return f'{s.d} ÷ {s.n} = ?'
-    def how(s): return [f'How long is the line? {c(s.hi)} {M} {c(s.lo)} = [[{c(s.d)}]]', f'How many equal parts? [[{s.n}]]', f'Divide: {c(s.d)} ÷ {s.n} = [[{s.a}]]']
+    def how(s): return [f'Find how long it is: {c(s.hi)} {M} {c(s.lo)} = [[{c(s.d)}]]', f'Count the parts: [[{s.n}]]', f'Divide: {c(s.d)} ÷ {s.n} = [[{s.a}]]']
     def say(s): return 'I find how long the line is. / I divide by the number of parts.'
     def tools(s): return s.div()
     def figs(s): return line(s.lo, s.hi, s.n), line(s.lo, s.hi, s.n, hop=(0, 1, s.a))
@@ -45,11 +45,11 @@ class At(L_):
     def show(s): return f'{c(s.lo)} to {c(s.hi)} in {s.n} equal parts. What number is {s.k} parts after {c(s.lo)}?'
     def fin(s): return f'{c(s.lo)} + {c(s.k * s.w)} = {s.a}' if s.lo else f'{s.k} × {c(s.w)} = {s.a}'
     def sq(s): return f'{s.lo} + {s.k * s.w} = ?' if s.lo else f'{s.k} × {s.w} = ?'
-    def how(s): return [f'Each part: {c(s.d)} ÷ {s.n} = [[{c(s.w)}]]', f'{s.k} parts: {s.k} × {c(s.w)} = [[{c(s.k * s.w)}]]', f'Start at {c(s.lo)}: {c(s.lo)} + {c(s.k * s.w)} = [[{s.a}]]' if s.lo else f'The line starts at 0, so the number is [[{s.a}]]']
+    def how(s): return [f'Find 1 part: {c(s.d)} ÷ {s.n} = [[{c(s.w)}]]', f'Count {s.k} parts: [[{c(s.k * s.w)}]]', f'Read the number: [[{s.a}]]']
     def say(s): return f'Each part is {c(s.w)}. / I count {s.k} parts from {c(s.lo)}.'
     def tools(s): return [nl(s.lo, s.hi, s.w, labels='ends', jumps=[[s.lo, s.r, '+' + c(s.k * s.w)]]), *(arith('+', s.lo, s.k * s.w) if s.lo else [dict(k='barmodel', mode='equal', groups=s.k, each=s.w, total='?', answer=s.r), dict(k='pvslide', n=str(s.k), op='×', by=s.w) if str(s.w).strip('0') == '1' else col('×', s.w, s.k)])]
     def figs(s): return line(s.lo, s.hi, s.n, marks=[(s.k, '?', BL, 1)]), line(s.lo, s.hi, s.n, marks=[(s.k, s.a, BL, 1)])
-    def cards(s): return [('Find each part', f'The line is {c(s.d)} long. {c(s.d)} ÷ {{o:{s.n}}} = {{o:{c(s.w)}}}.', line(s.lo, s.hi, s.n, 84, hop=(0, 1, c(s.w)))), ('Count the parts', f'{s.k} parts of {{o:{c(s.w)}}} is {{o:{c(s.k * s.w)}}}.', line(s.lo, s.hi, s.n, 84, hop=(0, s.k, '+' + c(s.k * s.w)))), ('Read the number', f'{c(s.lo)} + {{o:{c(s.k * s.w)}}} = {{y:{s.a}}}. {{g:✓}}', line(s.lo, s.hi, s.n, 84, marks=[(s.k, s.a, BL, 1)]))], f'It is <b>not</b> {c(s.lo + s.k)}. Each part is {c(s.w)}, not 1.', f'“{s.k} parts of {c(s.w)}. The number is {s.a}.”'
+    def cards(s): return [('Find 1 part', f'The line is {c(s.d)} long. {c(s.d)} ÷ {{o:{s.n}}} = {{o:{c(s.w)}}}.', line(s.lo, s.hi, s.n, 84, hop=(0, 1, c(s.w)))), (f'Count {s.k} parts', f'{s.k} parts of {{o:{c(s.w)}}} is {{o:{c(s.k * s.w)}}}.', line(s.lo, s.hi, s.n, 84, hop=(0, s.k, '+' + c(s.k * s.w)))), ('Read the number', f'{c(s.lo)} + {{o:{c(s.k * s.w)}}} = {{y:{s.a}}}. {{g:✓}}', line(s.lo, s.hi, s.n, 84, marks=[(s.k, s.a, BL, 1)]))], f'It is <b>not</b> {c(s.lo + s.k)}. Each part is {c(s.w)}, not 1.', f'“{s.k} parts of {c(s.w)}. The number is {s.a}.”'
 
 
 class Mid(L_):
@@ -61,7 +61,7 @@ class Mid(L_):
     def fill(s, v): return f'halfway between {s.e} is {v}'
     def right_(s): return s.fin()
     def sq(s): return f'{s.lo} + {s.h} = ?' if s.lo else f'{s.d} ÷ 2 = ?'
-    def how(s): return [f'How far apart? {c(s.hi)} {M} {c(s.lo)} = [[{c(s.d)}]]', f'Half of {c(s.d)}: [[{c(s.h)}]]', f'Add to the start: {c(s.lo)} + {c(s.h)} = [[{s.a}]]']
+    def how(s): return [f'Find how far apart: {c(s.hi)} {M} {c(s.lo)} = [[{c(s.d)}]]', f'Find half: half of {c(s.d)} is [[{c(s.h)}]]', f'Add to the start: {c(s.lo)} + {c(s.h)} = [[{s.a}]]']
     def say(s): return 'Halfway is in the middle. / I find half and add it to the start.'
     def tools(s): return [nl(s.lo, s.hi, s.h if s.d < 11 * s.h else s.h, labels='ends', jumps=[[s.lo, s.r, '+' + c(s.h)]])] + (arith('+', s.lo, s.h) if s.lo else [dict(k='barmodel', mode='share', total=s.d, groups=2, each='?', answer=s.r), dict(k='column', op='÷', a=s.d, b=2, layout='short')][:1 if s.d >= 10 ** 6 else 2])
     def figs(s): return line(s.lo, s.hi, 2, marks=[(1, '?', BL, 1)]), line(s.lo, s.hi, 2, marks=[(1, s.a, BL, 1)])
@@ -76,7 +76,7 @@ class End(L_):
     def show(s): return f'The line starts at {c(s.lo)}. Halfway is {c(s.m)}.'
     def fin(s): return f'{c(s.m)} + {c(s.h)} = {s.a}'
     def sq(s): return f'{s.m} + {s.h} = ?'
-    def how(s): return [f'First half: {c(s.m)} {M} {c(s.lo)} = [[{c(s.h)}]]', f'The other half is the same: [[{c(s.h)}]]', f'Add: {c(s.m)} + {c(s.h)} = [[{s.a}]]']
+    def how(s): return [f'Find the first half: {c(s.m)} {M} {c(s.lo)} = [[{c(s.h)}]]', f'Copy it: the second half is [[{c(s.h)}]]', f'Add: {c(s.m)} + {c(s.h)} = [[{s.a}]]']
     def say(s): return 'The 2 halves are the same. / I add the same number again.'
     def tools(s): return [nl(s.lo, s.hi, s.h, labels='ends', jumps=[[s.m, s.hi, '+' + c(s.h)]]), *arith('+', s.m, s.h)]
     def ln(s, q): return line(s.lo, s.hi, 2, marks=[(1, c(s.m), BL, 0)], ends=False) + tx(26, 108, c(s.lo), 16) + hl(154, 91, 62, 24) + tx(185, 108, '?' if q else s.a, 16)
@@ -92,7 +92,7 @@ class Near(L_):
     def show(s): return f'{c(s.x)} on a line from {c(s.lo)} to {c(s.hi)}'
     def fin(s): return f'{c(s.x)} is closer to {s.a}'
     def sq(s): return s.text()
-    def how(s): return [f'Halfway between {c(s.lo)} and {c(s.hi)}: [[{c(s.m)}]]', f'Is {c(s.x)} before or after halfway? [[{"before" if s.x < s.m else "after"}]]', f'Closer end: [[{s.a}]]']
+    def how(s): return [f'Find halfway from {c(s.lo)} to {c(s.hi)}: [[{c(s.m)}]]', f'Put the number on the line: [[{"before" if s.x < s.m else "after"}]] halfway', f'Choose the end: [[{s.a}]]']
     def say(s): return f'Halfway is {c(s.m)}. / {c(s.x)} is {"before" if s.x < s.m else "after"} halfway.'
     def tools(s): return [nl(s.lo, s.hi, s.d // 10, labels='ends', marks=[s.x]), dict(k='rounding', n=s.x, to=s.d)]
     def ln(s, w): k = (s.x - s.lo) / s.d * 2; return line(s.lo, s.hi, 2, 84, marks=[(k, c(s.x), BL, 0)] if w else []) + f'<path d="M110 {30 if w else 50}v{24 if w else 16}" stroke="#777" stroke-dasharray="3 3"/>' + tx(110, 24 if w else 44, c(s.m), 14, '#555')
@@ -103,7 +103,7 @@ class Near(L_):
 class Seq(K):
     """write the next 2 numbers"""
     fix = 'Use the same jump every time.'
-    def __init__(s, a, st, up, n=3): s.st = st; s.up = up; k = st if up else -st; s.t = [a + k * i for i in range(n + 2)]; s.n = n; s.S = '+' if up else M; s.a = f'{c(s.t[-2])}, {c(s.t[-1])}'; s.e = ', '.join(c(x) for x in s.t[:n]); s.title = f'Count {"on" if up else "back"} in {c(st)}s'; s.kind = 'seq'
+    def __init__(s, a, st, up, n=3): s.st = st; s.up = up; k = st if up else -st; s.t = [a + k * i for i in range(n + 2)]; s.n = n; s.S = '+' if up else M; s.a = f'{c(s.t[-2])}, {c(s.t[-1])}'; s.e = ', '.join(c(x) for x in s.t[:n]); s.title = f'Count {"on" if up else "back"} by {c(st)}s'; s.kind = 'seq'
     def text(s): return f'Write the next 2 numbers: {s.e}'
     def show(s): return s.e + ', ?, ?'
     def fill(s, v): return f'the next 2 numbers are {v}'
@@ -111,8 +111,8 @@ class Seq(K):
     def right_(s): return s.fin()
     def sq(s): return f'{c(s.t[-3])} {s.S} {c(s.st)} = ?'
     def sa(s): return c(s.t[-2])
-    def how(s): return [f'Rule: [[{"add" if s.up else "subtract"} {c(s.st)}]]', f'{c(s.t[-3])} {s.S} {c(s.st)} = [[{c(s.t[-2])}]]', f'{c(s.t[-2])} {s.S} {c(s.st)} = [[{c(s.t[-1])}]]']
-    def say(s): return f'I count {"on" if s.up else "back"} in {c(s.st)}s.'
+    def how(s): return [f'Find the rule: [[{"add" if s.up else "subtract"} {c(s.st)}]]', f'Use the rule: {c(s.t[-3])} {s.S} {c(s.st)} = [[{c(s.t[-2])}]]', f'Use it again: {c(s.t[-2])} {s.S} {c(s.st)} = [[{c(s.t[-1])}]]']
+    def say(s): return f'I count {"on" if s.up else "back"} by {c(s.st)}s.'
     def cv(s): return (['Write the numbers on cards.', 'Put them in a row.', f'Say the next number: {"add" if s.up else "take away"} {c(s.st)}.'], ['Draw a number line.', f'Jump {c(s.st)} each time.', 'Write where you land.'])
     def tools(s): lo, hi = min(s.t), max(s.t); return [nl(lo, hi, s.st, jumps=[[s.t[i], s.t[i + 1], s.S + c(s.st)] for i in range(s.n - 1, s.n + 1)]), nl(lo, hi, s.st, labels='ends', jumps=[[s.t[i], s.t[i + 1], s.S + c(s.st)] for i in range(s.n + 1)])] + ([pv(s.t[-3])] if min(s.t) > 0 else [])
     def trk(s, k, y=56):
@@ -122,7 +122,7 @@ class Seq(K):
             if i and i < k: o += f'<path d="M{3 + w * (i - .5):.1f} {y - 3} Q{3 + w * i:.1f} {y - 24} {3 + w * (i + .5):.1f} {y - 3}" fill="none" stroke="{OR}" stroke-width="2.2"/>'
         return o + tx(110, y + 66, f'{s.S} {c(s.st)} each time', 17, OR)
     def figs(s): return s.trk(s.n), s.trk(9)
-    def cards(s): a, b = s.t[0], s.t[1]; return [('Find the rule', f'From {{b:{c(a)}}} to {{b:{c(b)}}}: {{o:{s.S} {c(s.st)}}}.', s.trk(s.n)), ('Use the rule', f'{c(s.t[-3])} {s.S} {{o:{c(s.st)}}} = {{r:{c(s.t[-2])}}}.', s.trk(s.n + 1)), ('Use it again', f'{c(s.t[-2])} {s.S} {{o:{c(s.st)}}} = {{r:{c(s.t[-1])}}}. {{g:✓}}', s.trk(9))], ('Look at the first 2 numbers. Do the numbers go up or down?'), f'“{"Add" if s.up else "Take away"} {c(s.st)} each time.”'
+    def cards(s): a, b = s.t[0], s.t[1]; return [('Find the rule', f'From {{b:{c(a)}}} to {{b:{c(b)}}}: {{o:{s.S} {c(s.st)}}}.', s.trk(s.n)), ('Use the rule', f'{c(s.t[-3])} {s.S} {{o:{c(s.st)}}} = {{r:{c(s.t[-2])}}}.', s.trk(s.n + 1)), ('Use it again', f'{c(s.t[-2])} {s.S} {{o:{c(s.st)}}} = {{r:{c(s.t[-1])}}}. {{g:✓}}', s.trk(9))], ('Look at the first 2 numbers. The numbers can go up or down.'), f'“{"Add" if s.up else "Take away"} {c(s.st)} each time.”'
 
 
 # ------------------------------------------------------------------ Roman numerals
@@ -142,7 +142,7 @@ class RN(K):
     def text(s): return f'What number is {s.R}?'
     def fill(s, v): return f'{s.R} = {v}'
     def sq(s): return f'{s.R} = ?'
-    def how(s): return [f'{r} = [[{v}]]' for v, r in s.g] + [f'Add: ' + ' + '.join(str(v) for v, _ in s.g) + f' = [[{s.n}]]']
+    def how(s): return ['Split into parts: ' + ', '.join(r for _, r in s.g[:-1]) + f' and [[{s.g[-1][1]}]]', 'Read each part: ' + ' and '.join(f'[[{v}]]' for v, _ in s.g), 'Add the parts: ' + ' + '.join(str(v) for v, _ in s.g) + f' = [[{s.n}]]']
     def say(s): return 'I split it into parts. / I read each part and add.'
     def cv(s): return ([f'Make {s.R} with letter cards.', 'Move the cards into parts.', 'Say the value of each part and add.'], [f'Write {s.R}.', 'Draw a box around each part.', 'Write the value under each part.'])
     def tools(s): return [dict(k='roman', n=s.n, mode='read', max=100 if s.n <= 100 else 1000), pw(s.n, [v for v, _ in s.g], s.n), pv(s.n)]
@@ -166,7 +166,7 @@ class NR(RN):
     def show(s): return str(s.n)
     def fill(s, v): return f'{s.n} = {v}'
     def sq(s): return f'{s.n} = ?'
-    def how(s): return ['Split: ' + f'{s.n} = ' + ' + '.join(f'[[{v}]]' for v, _ in s.g), *[f'{v} = [[{r}]]' for v, r in s.g][:2 if len(s.g) > 2 else 9]] + ([f'{s.g[2][0]} = [[{s.g[2][1]}]]. Write: [[{s.R}]]'] if len(s.g) > 2 else [f'Write: [[{s.R}]]'])
+    def how(s): return ['Split by place: ' + ' + '.join(f'[[{v}]]' for v, _ in s.g), 'Write each part: ' + ' and '.join(f'[[{r}]]' for _, r in s.g), f'Join the parts: [[{s.R}]]']
     def say(s): return 'I split the number by place. / I write each part, biggest first.'
     def cv(s): return ([f'Put letter cards on the table.', f'Split {s.n}: ' + ' and '.join(str(v) for v, _ in s.g) + '.', 'Make each part with cards, biggest first.'], [f'Write {s.n}. Split it by place.', 'Write the letters for each part.', 'Join the parts.'])
     def tools(s): return [dict(k='roman', n=s.n, mode='build', max=100 if s.n <= 100 else 1000), pw(s.n, [v for v, _ in s.g], s.n), pv(s.n)]

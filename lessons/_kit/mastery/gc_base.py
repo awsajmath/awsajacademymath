@@ -55,15 +55,15 @@ class K(K0):
     def sa(s): return s.a                                  # the answer of the bare sum
     def text(s): return f'{s.e} ='
     def right_(s): return s.fin()                          # "No. ..." says this
-    def solve(s): return f'Solve: {s.fill("[[" + s.a + "]]")}'
-    def pic0(s): return s.figs()[0] if s.figs()[0] else ''
+    def solve(s): return f'Solve it yourself: {s.fill("[[" + s.a + "]]")}'
+    def drawn(s): return s.cards()[0][0][2]              # the picture of card 1, with this problem's numbers: the ticked step of the first Finish it
 
 
 def end(s, a, b):
     """the last line of what students say, the answer in a box"""
     t = s.fin(); return (t[:-len(s.a)] + '[' + s.a + ']' if t.endswith(s.a) else t.replace(s.a, '[' + s.a + ']', 1) if s.a in t else t) + '.'
 def prob(s, done=0, pic=False):
-    p = P(s.text(), s.how(), s.a, s.tools(), (s.say(), end(s, 0, 0)), s.cv(), q=s.q, done=done, pic=svg(130, s.pic0()) if pic and s.pic0() else '')
+    p = P(s.text(), s.how(), s.a, s.tools(), (s.say(), end(s, 0, 0)), s.cv(), q=s.q, done=done, pic=svg(140, s.drawn()) if pic and done and s.drawn() else '')
     if done and getattr(s, 'mk', None): p['prompt'] = s.mk
     if getattr(s, 'sy2', None): p['say'] = s.sy2
     return fig(summed(p, s.sq(), s.sa(), s.fin() + '.'), *s.figs())
