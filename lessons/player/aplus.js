@@ -1501,9 +1501,10 @@
     $('#apNext').onclick = () => { released = false; P.step(1); };
     $('#apViews').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (b) setView(b.dataset.v); });
     function renderPos() {
-      const cp = P.currentProblem(), lab = curLabel();
+      const cp = P.currentProblem(), CU = window.AwsajCatch, cu = view === 'slides' && CU && CU.on && CU.pos ? CU.pos() : null, lab = cu ? cu[0] : curLabel();   // catchup.js
       let sub = '';
-      if (view === 'slides') sub = window.AwsajShort && window.AwsajShort.on() ? 'Group · ' + window.AwsajShort.pos() : `Slide ${N.cur() + 1} of ${P.slides.length}`;
+      if (cu) sub = cu[1];
+      else if (view === 'slides') sub = window.AwsajShort && window.AwsajShort.on() ? 'Group · ' + window.AwsajShort.pos() : `Slide ${N.cur() + 1} of ${P.slides.length}`;
       else { const q = N.sheetQ(); const n = P.sheetPages().length; sub = q ? `Page ${q.p + 1}${n ? ' of ' + n : ''}` : 'Sheet'; }
       $('#apPos').innerHTML = `<span>${esc(lab)}</span><small>${esc(sub)}</small>`;
       $('#apPos').title = cp && cp.text ? cp.text : lab;

@@ -33,7 +33,9 @@
   const today = () => new Date().toISOString().slice(0, 10);
 
   let P, AP, st = get();
+  const CU = () => (window.AwsajCatch && window.AwsajCatch.on && window.AwsajCatch.plan ? window.AwsajCatch : null);   // the Catch-up lesson (catchup.js)
   function plan() {
+    if (CU()) return CU().plan();
     const per = (st.plan && st.plan[grade]) || {};
     const d = DEF[grade] || DEF.G3;
     return PARTS.map((n, i) => ({ name: n, min: per[n] && per[n].min > 0 ? +per[n].min : d[i], on: per[n] ? per[n].on !== false : true }));
@@ -58,12 +60,13 @@
 
   /* ---------------------------------------------------------------- the pacing timer */
   // the clock, per lesson, for today: ms per part and in all; it runs while a lesson part is on screen
-  const CK = 'awsajPlayer:coachClock:' + LID;
+  const CK = 'awsajPlayer:coachClock:' + LID + (/[#&]catch=/.test(location.hash) ? ':catch' : '');
   let clock = (() => { try { const c = JSON.parse(localStorage.getItem(CK) || 'null'); return c && c.day === today() ? c : null; } catch (e) { return null; } })() || { day: today(), all: 0, parts: {}, paused: false };
   const saveClock = () => { try { localStorage.setItem(CK, JSON.stringify(clock)); } catch (e) { } };
   function partNow() {
     try {
       if (P.nav.mode() !== 'slides') return null;
+      if (CU()) return CU().partNow();
       const c = P.nav.cur(), pl = window.AwsajParts && window.AwsajParts.plan ? window.AwsajParts.plan() : [];
       const p = pl.find(x => x.idx.includes(c)); return p ? p.name : null;
     } catch (e) { return null; }
