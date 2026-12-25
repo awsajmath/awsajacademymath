@@ -58792,5 +58792,3180 @@
 ],
 "why": "If we do not go across, or do not go up, that number is 0."
 }
+},
+"ec9047d50038": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>One-step multiplication and division word problems</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★★ A room has 4 rows of chairs. Each row has 5 chairs. How many chairs are there?</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 696.0 168.0\" width=\"696.0\" height=\"168.0\"><g transform=\"translate(60,0) scale(1) translate(-0,-0)\"><rect x=\"6\" y=\"6\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"48\" y=\"6\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"90\" y=\"6\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"132\" y=\"6\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"174\" y=\"6\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"6\" y=\"48\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"48\" y=\"48\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"90\" y=\"48\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"132\" y=\"48\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"174\" y=\"48\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"6\" y=\"90\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"48\" y=\"90\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"90\" y=\"90\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"132\" y=\"90\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"174\" y=\"90\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"6\" y=\"132\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"48\" y=\"132\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"90\" y=\"132\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"132\" y=\"132\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"174\" y=\"132\" width=\"30\" height=\"30\" rx=\"5\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"2.4\"></rect></g><g transform=\"translate(366,0) scale(1) translate(-0,-0)\"><rect x=\"3\" y=\"3\" width=\"324\" height=\"104\" rx=\"10\" fill=\"white\" stroke=\"#9aa5b1\" stroke-width=\"2.4\" stroke-dasharray=\"10 7\"></rect><text x=\"18.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"400\" fill=\"#6b7785\" text-anchor=\"start\">Draw your bar here.</text></g></svg></div><div class=\"frame\">Write:<span class=\"jbox\" data-an=\"4\"><span class=\"jd\"><span class=\"kd ans\">4</span></span></span> × <span class=\"jbox\" data-an=\"5\"><span class=\"jd\"><span class=\"kd ans\">5</span></span></span> = <span class=\"jbox\" data-an=\"20\"><span class=\"jd\"><span class=\"kd ans\">20</span></span></span><br>Solve:There are <span class=\"jbox\" data-an=\"20\"><span class=\"jd\"><span class=\"kd ans\">20</span></span></span> chairs.</div><div class=\"answer\" hidden=\"\">Answer: Bar: 4 equal parts, 5 in each part. 4 × 5 = 20. There are 20 chairs.</div></section>",
+"card": "<h4>Teaching point</h4><p>4 rows of 5 chairs: 4 × 5 = 20.</p><h4>How to do it</h4><ol><li>Read it two times.</li><li>Draw a bar: 4 equal parts, 5 in each part.</li><li>Write 4 × 5 = ?</li><li>Count in 5s: 20.</li></ol><h4>ELL access</h4><p>Students say: “4 rows of 5: / equal *groups*, so I multiply. | 4 × 5 = [20]. / There are [20] chairs.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Use cubes for chairs. Make 1 row of 5.</li><li>Make 4 equal rows. Each row has 5 cubes.</li><li>Touch each row and count in 5s. How many cubes in all?</li></ol><h5>Visual</h5><ol><li>Read it two times. How many rows? How many chairs in each row?</li><li>There are 4 rows. Each row has 5 chairs.</li><li>Draw the bar: 1 part for each row. Write 5 in each part.</li><li>Count in 5s, 1 row at a time. What do we say at the last row?</li></ol><h5>Teacher words</h5><p>“The rows are equal groups. We multiply the number of rows by the chairs in each row.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 5, &quot;total&quot;: &quot;?&quot;, &quot;unit&quot;: &quot;chairs&quot;}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Chairs&quot;], &quot;rows&quot;: [&quot;1 row&quot;, &quot;2 rows&quot;, &quot;4 rows&quot;], &quot;data&quot;: [[&quot;5&quot;], [&quot;10&quot;], [&quot;?&quot;]], &quot;corner&quot;: &quot;Rows&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Rows&quot;, &quot;Chairs&quot;], &quot;rows&quot;: [[&quot;1 row&quot;, &quot;5&quot;], [&quot;2 rows&quot;, &quot;10&quot;], [&quot;4 rows&quot;, &quot;20@2&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;1 row has {5} chairs.&quot;, &quot;Add 5 for each row. 2 rows have |10| chairs.&quot;, &quot;4 rows: 4 × 5 = [20] chairs. // The rows are equal groups. // 4 × 5 = *20*.&quot;], &quot;eq&quot;: [&quot;4 × 5 =&quot;, &quot;20&quot;]}}, {&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;4 rows&quot;], &quot;vals&quot;: [20], &quot;step&quot;: 5, &quot;max&quot;: 25, &quot;work&quot;: {&quot;do&quot;: &quot;bars&quot;, &quot;bars&quot;: [[&quot;4 rows&quot;, [[5, &quot;o&quot;, 0, &quot;5&quot;], [5, &quot;b&quot;, 1, &quot;5&quot;], [5, &quot;o&quot;, 1, &quot;5&quot;], [5, &quot;b&quot;, 1, &quot;5&quot;]]]], &quot;max&quot;: 25, &quot;step&quot;: 5, &quot;say&quot;: [&quot;Draw {1 row}: 5 chairs.&quot;, &quot;Draw all 4 rows. Each part is |5|.&quot;, &quot;Read the end of the bar: 4 × 5 = [20]. // 4 equal parts of 5. // *20* chairs.&quot;], &quot;eq&quot;: [&quot;4 × 5 =&quot;, &quot;20&quot;]}}]\"></div>",
+"l": "g3-one-step-multiplication-and-division-word-problems",
+"q": "youdo-3",
+"write": {
+"answer": "Bar: 4 equal parts, 5 in each part. 4 × 5 = 20. There are 20 chairs.",
+"goal": "We find: how many chairs there are.",
+"keep": [
+{
+"crop": [
+46,
+-6,
+280,
+180
+],
+"k": "own",
+"marks": [
+[
+"ring",
+60,
+1,
+210,
+40
+],
+[
+"t",
+298,
+22,
+"1",
+"r",
+30
+],
+[
+"t",
+298,
+64,
+"2",
+"r",
+30
+],
+[
+"t",
+298,
+106,
+"3",
+"r",
+30
+],
+[
+"t",
+298,
+148,
+"4",
+"r",
+30
+]
+]
+},
+[
+{
+"crop": [
+46,
+-6,
+280,
+180
+],
+"h": 170,
+"k": "own"
+},
+{
+"k": "bar",
+"rows": [
+{
+"n": [
+4,
+5,
+"5",
+"o"
+],
+"top": "?"
+}
+]
+}
+],
+[
+{
+"crop": [
+46,
+-6,
+280,
+180
+],
+"h": 170,
+"k": "own"
+},
+{
+"k": "eq",
+"rows": [
+"4 × 5 = ?"
+]
+}
+],
+{
+"crop": [
+46,
+-6,
+280,
+180
+],
+"k": "own",
+"marks": [
+[
+"t",
+298,
+22,
+"5",
+"b",
+30
+],
+[
+"t",
+298,
+64,
+"10",
+"b",
+30
+],
+[
+"t",
+298,
+106,
+"15",
+"b",
+30
+],
+[
+"t",
+298,
+148,
+"20",
+"b",
+30
+]
+]
+},
+[
+{
+"k": "bar",
+"rows": [
+{
+"n": [
+4,
+5,
+"5",
+"o"
+],
+"top": "20"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"4 × 5 = 20"
+]
+}
+]
+],
+"pic": {
+"make": [
+[
+"Use cubes for chairs. Make 1 row of 5.",
+{
+"as": "cube",
+"c": 5,
+"k": "arr",
+"on": 5,
+"r": 4
+}
+],
+[
+"Make 4 equal rows. Each row has 5 cubes.",
+{
+"as": "cube",
+"c": 5,
+"k": "arr",
+"r": 4,
+"side": "4",
+"top": "5"
+}
+],
+[
+"Touch each row and count in 5s. How many cubes in all?",
+[
+{
+"as": "cube",
+"c": 5,
+"k": "arr",
+"r": 4,
+"side": "4",
+"top": "5"
+},
+{
+"k": "eq",
+"rows": [
+"4 × 5 = ?"
+]
+}
+]
+]
+],
+"see": [
+[
+"Read it two times. How many rows? How many chairs in each row?",
+{
+"crop": [
+46,
+-6,
+280,
+180
+],
+"k": "own"
+}
+],
+[
+"There are 4 rows. Each row has 5 chairs.",
+{
+"crop": [
+46,
+-6,
+280,
+180
+],
+"k": "own",
+"marks": [
+[
+"ring",
+60,
+1,
+210,
+40
+],
+[
+"t",
+298,
+22,
+"1",
+"r",
+30
+],
+[
+"t",
+298,
+64,
+"2",
+"r",
+30
+],
+[
+"t",
+298,
+106,
+"3",
+"r",
+30
+],
+[
+"t",
+298,
+148,
+"4",
+"r",
+30
+]
+]
+}
+],
+[
+"Draw the bar: 1 part for each row. Write 5 in each part.",
+[
+{
+"crop": [
+46,
+-6,
+280,
+180
+],
+"h": 180,
+"k": "own",
+"marks": [
+[
+"ring",
+60,
+1,
+210,
+40
+]
+]
+},
+{
+"k": "bar",
+"rows": [
+{
+"n": [
+4,
+5,
+"5",
+"o"
+],
+"top": "?"
+}
+]
+}
+]
+],
+[
+"Count in 5s, 1 row at a time. What do we say at the last row?",
+[
+{
+"crop": [
+46,
+-6,
+280,
+180
+],
+"h": 200,
+"k": "own",
+"marks": [
+[
+"t",
+298,
+22,
+"5",
+"b",
+30
+],
+[
+"t",
+298,
+64,
+"10",
+"b",
+30
+],
+[
+"t",
+298,
+106,
+"15",
+"b",
+30
+],
+[
+"t",
+298,
+148,
+"?",
+"b",
+30
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"4 × 5 = ?"
+]
+}
+]
+]
+]
+},
+"say": [
+"4 rows of 5 chairs.",
+"We multiply: 4 × 5.",
+"4 × 5 = 20."
+],
+"steps": [
+"There are 4 rows. Each row has 5 chairs.",
+"Draw a bar with 4 equal parts. Write 5 in each part.",
+"4 equal groups of 5. We write 4 × 5.",
+"Count in 5s, 4 times: 5, 10, 15, || 20.",
+"So 4 × 5 = 20. There are 20 chairs."
+],
+"why": "The rows are equal groups. We multiply the number of rows by the chairs in each row."
+}
+},
+"cd2b54643835": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Correspondence problems</small></div><b class=\"badge pb\">3</b><div class=\"prompt\">★ 5 shirts. 2 caps. How many combinations?</div><div class=\"frame\">5 × 2 = <span class=\"jbox\" data-an=\"10\"><span class=\"jd\"><span class=\"kd ans\">10</span></span></span> combinations</div><div class=\"answer\" hidden=\"\">Answer: 10</div></section>",
+"card": "<h4>Teaching point</h4><p>For each shirt, 2 caps: 5 equal groups of 2.</p><h4>How to do it</h4><ol><li>For each shirt: 2 caps.</li><li>5 × 2 = 10.</li></ol><h4>ELL access</h4><p>Students say: “For each shirt / there are *2 caps*. / Equal groups: multiply. | 5 × 2 = [10]. / There are [10] combinations.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 5 red cubes in a column. They are the shirts.</li><li>Put 2 blue cubes in a row. They are the caps.</li><li>Put a counter for each pair: 5 rows of 2.</li><li>Count the counters.</li></ol><h5>Visual</h5><ol><li>Draw a table: 5 rows, 2 columns.</li><li>Put a dot in each cell.</li><li>Count the dots.</li></ol><h5>Teacher words</h5><p>“For each shirt, 2 caps: 5 groups of 2.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 2, &quot;hit&quot;: [5, 2]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: &quot;?&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 2, &quot;answer&quot;: 10}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 2, &quot;showTotal&quot;: true}]\"></div>",
+"l": "g3-correspondence-problems",
+"q": "youdo-2",
+"write": {
+"answer": "5 × 2 = 10. There are 10 combinations.",
+"goal": "We find: how many combinations.",
+"keep": [
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"",
+""
+],
+[
+"shirt 2",
+"",
+""
+],
+[
+"shirt 3",
+"",
+""
+],
+[
+"shirt 4",
+"",
+""
+],
+[
+"shirt 5",
+"",
+""
+]
+]
+},
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2"
+],
+"hr": [
+0
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"✓"
+],
+[
+"shirt 2",
+"",
+""
+],
+[
+"shirt 3",
+"",
+""
+],
+[
+"shirt 4",
+"",
+""
+],
+[
+"shirt 5",
+"",
+""
+]
+]
+},
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"2"
+],
+[
+"shirt 2",
+"✓",
+"4"
+],
+[
+"shirt 3",
+"✓",
+"6"
+],
+[
+"shirt 4",
+"✓",
+"8"
+],
+[
+"shirt 5",
+"✓",
+"10"
+]
+]
+},
+[
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"✓"
+],
+[
+"shirt 2",
+"✓",
+"✓"
+],
+[
+"shirt 3",
+"✓",
+"✓"
+],
+[
+"shirt 4",
+"✓",
+"✓"
+],
+[
+"shirt 5",
+"✓",
+"✓"
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"5 × 2 = 10"
+]
+}
+]
+],
+"pic": {
+"first": true,
+"make": [
+[
+"Put 5 red counters in a column. They are the shirts. Put 2 blue counters in a row. They are the caps.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"col",
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+]
+],
+[
+"cu",
+[
+[
+2,
+"b"
+]
+]
+],
+{
+"gap": 40
+}
+]
+]
+}
+],
+[
+"Put the first red counter with each blue counter. How many pairs do you make?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 30
+}
+]
+]
+}
+],
+[
+"Do the same for every red counter. 5 rows of 2 pairs. How many pairs?",
+{
+"k": "gk",
+"p": [
+[
+"col",
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 30
+}
+],
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 30
+}
+],
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 30
+}
+],
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 30
+}
+],
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 30
+}
+]
+]
+]
+}
+]
+],
+"see": [
+[
+"Draw a table. Put the shirts down the side and the caps across the top.",
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"",
+""
+],
+[
+"shirt 2",
+"",
+""
+],
+[
+"shirt 3",
+"",
+""
+],
+[
+"shirt 4",
+"",
+""
+],
+[
+"shirt 5",
+"",
+""
+]
+]
+}
+],
+[
+"Each box is 1 way to wear a shirt and a cap. How many ways are in row 1?",
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2"
+],
+"hr": [
+0
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"✓"
+],
+[
+"shirt 2",
+"",
+""
+],
+[
+"shirt 3",
+"",
+""
+],
+[
+"shirt 4",
+"",
+""
+],
+[
+"shirt 5",
+"",
+""
+]
+]
+}
+],
+[
+"Each row has 2 ways. There are 5 rows. 5 × 2 = ?",
+[
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"✓"
+],
+[
+"shirt 2",
+"✓",
+"✓"
+],
+[
+"shirt 3",
+"✓",
+"✓"
+],
+[
+"shirt 4",
+"✓",
+"✓"
+],
+[
+"shirt 5",
+"✓",
+"✓"
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"5 × 2 = ?"
+]
+}
+]
+]
+]
+},
+"say": [
+"For each shirt, 2 caps.",
+"5 × 2 = 10.",
+"There are 10 combinations."
+],
+"steps": [
+"Draw a table: 5 shirts down the side, 2 caps across.",
+"1 shirt goes with every cap. Each row has 2 ways.",
+"Count in 2s, row by row: 2, 4, 6, 8, 10.",
+"So 5 × 2 = 10. There are 10 combinations."
+],
+"why": "For each one of the 5 shirts, there are 2 caps."
+}
+},
+"dfedffb14d43": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Multiply by 10</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">Work out 20 × 5.</div><div class=\"frame\">20 × 5 = <span class=\"jbox\" data-an=\"100\"><span class=\"jd\"><span class=\"kd ans\">100</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 100</div></section>",
+"card": "<h4>Teaching point</h4><p>20 is 2 tens. 2 tens × 5 = 10 tens = 100.</p><h4>How to do it</h4><ol><li>20 is 2 tens.</li><li>2 × 5 = 10. We have 10 tens.</li><li>10 tens is 100.</li></ol><h4>ELL access</h4><p>Students say: “20 is 2 *tens*. / 2 × 5 = [10]. / 2 tens × 5 = [10] tens. | 20 × 5 = [100].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 20 with ten rods. 20 is 2 tens.</li><li>Make 5 groups of 2 rods. How many tens in all?</li><li>2 × 5 = 10. There are 10 tens. Exchange 10 tens for 1 hundred. What number is it?</li></ol><h5>Visual</h5><ol><li>Draw a bar with 5 equal parts. Each part is 20.</li><li>20 is 2 tens. Each dot is 1 ten. 5 groups of 2 tens: 2 × 5 = ?</li><li>2 × 5 = 10. It is 10 tens. What number is 10 tens?</li></ol><h5>Teacher words</h5><p>“2 × 5 = 10, so 2 tens × 5 = 10 tens, which is 100.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 20, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 100}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;x&quot;, &quot;a&quot;: &quot;20&quot;, &quot;b&quot;: &quot;5&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;areamodel&quot;, &quot;a&quot;: 20, &quot;b&quot;: 5, &quot;split&quot;: &quot;place&quot;}]\"></div>",
+"l": "g3-multiply-by-10",
+"q": "exit-1",
+"write": {
+"answer": "20 × 5 = 100.",
+"goal": "We find: 20 × 5 = ?",
+"keep": [
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+2,
+0,
+{
+"lab": "20 = 2 tens"
+}
+]
+]
+},
+[
+{
+"each": 2,
+"k": "grp",
+"n": 5,
+"names": "2 tens"
+},
+{
+"k": "eq",
+"rows": [
+"2 tens × 5 = 10 tens"
+]
+}
+],
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"b10",
+0,
+10,
+0,
+{
+"lab": "10 tens"
+}
+]
+]
+]
+},
+[
+{
+"k": "bar",
+"rows": [
+{
+"n": [
+5,
+20,
+"20",
+"o"
+],
+"top": "100"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"20 × 5 = 100"
+]
+}
+]
+],
+"pic": {
+"make": [
+[
+"Make 20 with ten rods. 20 is 2 tens.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+2,
+0,
+{
+"lab": "2 tens"
+}
+]
+]
+}
+],
+[
+"Make 5 groups of 2 rods. How many tens in all?",
+{
+"k": "gk",
+"p": [
+[
+"col",
+[
+"row",
+[
+"b10",
+0,
+2,
+0,
+{
+"lab": "2 tens"
+}
+],
+[
+"b10",
+0,
+2,
+0,
+{
+"lab": "2 tens"
+}
+],
+[
+"b10",
+0,
+2,
+0,
+{
+"lab": "2 tens"
+}
+]
+],
+[
+"row",
+[
+"b10",
+0,
+2,
+0,
+{
+"lab": "2 tens"
+}
+],
+[
+"b10",
+0,
+2,
+0,
+{
+"lab": "2 tens"
+}
+]
+]
+]
+]
+}
+],
+[
+"2 × 5 = 10. There are 10 tens. Exchange 10 tens for 1 hundred. What number is it?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"b10",
+0,
+10,
+0,
+{
+"lab": "10 tens"
+}
+]
+]
+]
+}
+]
+],
+"see": [
+[
+"Draw a bar with 5 equal parts. Each part is 20.",
+{
+"k": "bar",
+"rows": [
+{
+"n": [
+5,
+20,
+"20",
+"o"
+],
+"top": "?"
+}
+]
+}
+],
+[
+"20 is 2 tens. Each dot is 1 ten. 5 groups of 2 tens: 2 × 5 = ?",
+[
+{
+"each": 2,
+"k": "grp",
+"n": 5,
+"names": "2 tens"
+},
+{
+"k": "eq",
+"rows": [
+"2 × 5 = ?"
+]
+}
+]
+],
+[
+"2 × 5 = 10. It is 10 tens. What number is 10 tens?",
+[
+{
+"each": 2,
+"k": "grp",
+"n": 5,
+"names": "2 tens"
+},
+{
+"k": "eq",
+"rows": [
+"10 tens = ?"
+]
+}
+]
+]
+]
+},
+"say": [
+"20 is 2 tens.",
+"2 × 5 = 10.",
+"10 tens is 100."
+],
+"steps": [
+"20 is 2 tens.",
+"Multiply the tens: 2 × 5 = 10. That is 10 tens.",
+"10 tens is 1 hundred: 100.",
+"So 20 × 5 = 100."
+],
+"why": "2 × 5 = 10, so 2 tens × 5 = 10 tens, which is 100."
+}
+},
+"07bd7df5ea80": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Multiply by 1 and 0</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Write a multiplication for the strawberries.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 972 180\" width=\"972\" height=\"180\"><ellipse cx=\"76\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"76\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M63.0,60 Q76.0,52 89.0,60 Q88.0,80 76.0,86 Q64.0,80 63.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M68.0,56 L76.0,48 L84.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"240\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"240\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M227.0,60 Q240.0,52 253.0,60 Q252.0,80 240.0,86 Q228.0,80 227.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M232.0,56 L240.0,48 L248.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"404\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"404\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M391.0,60 Q404.0,52 417.0,60 Q416.0,80 404.0,86 Q392.0,80 391.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M396.0,56 L404.0,48 L412.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"568\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"568\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M555.0,60 Q568.0,52 581.0,60 Q580.0,80 568.0,86 Q556.0,80 555.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M560.0,56 L568.0,48 L576.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"732\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"732\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M719.0,60 Q732.0,52 745.0,60 Q744.0,80 732.0,86 Q720.0,80 719.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M724.0,56 L732.0,48 L740.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"896\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"896\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M883.0,60 Q896.0,52 909.0,60 Q908.0,80 896.0,86 Q884.0,80 883.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M888.0,56 L896.0,48 L904.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"6\"><span class=\"jd\"><span class=\"kd ans\">6</span></span></span> × <span class=\"jbox\" data-an=\"1\"><span class=\"jd\"><span class=\"kd ans\">1</span></span></span> = <span class=\"jbox\" data-an=\"6\"><span class=\"jd\"><span class=\"kd ans\">6</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 6 × 1 = 6</div></section>",
+"card": "<h4>Teaching point</h4><p>6 plates, 1 on each: 6 × 1 = 6.</p><h4>How to do it</h4><ol><li>Count the plates: 6.</li><li>Count on 1 plate: 1.</li><li>Write 6 × 1 = 6.</li></ol><h4>ELL access</h4><p>Students say: “6 plates, *1* on each. / It is 6 *groups* of 1. / × 1 keeps the number. | 6 × 1 = [6].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take 6 paper plates.</li><li>Put 1 red counter on each plate. It is a strawberry.</li><li>Say it: 6 groups of 1. How many counters in all?</li></ol><h5>Visual</h5><ol><li>Look at the plates. How many plates are there?</li><li>Count the plates: 1, 2, 3, 4, 5, 6. There are 6 groups.</li><li>Now look at 1 plate. How many strawberries are on it?</li><li>1 strawberry on each plate. We write 6 × 1 = ?</li></ol><h5>Teacher words</h5><p>“6 groups of 1 is 6. × 1 keeps the number the same.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Strawberries&quot;], &quot;rows&quot;: [&quot;1 plate&quot;, &quot;2 plates&quot;, &quot;3 plates&quot;, &quot;4 plates&quot;, &quot;5 plates&quot;, &quot;6 plates&quot;], &quot;data&quot;: [[&quot;1&quot;], [&quot;2&quot;], [&quot;3&quot;], [&quot;4&quot;], [&quot;5&quot;], [&quot;?&quot;]], &quot;corner&quot;: &quot;Plates&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Plates&quot;, &quot;Strawberries&quot;], &quot;rows&quot;: [[&quot;1 plate&quot;, &quot;1&quot;], [&quot;2 plates&quot;, &quot;2&quot;], [&quot;3 plates&quot;, &quot;3&quot;], [&quot;4 plates&quot;, &quot;4&quot;], [&quot;5 plates&quot;, &quot;5&quot;], [&quot;6 plates&quot;, &quot;6@2&quot;]], &quot;hl&quot;: [0, 1, 5], &quot;say&quot;: [&quot;1 plate has {1} strawberry.&quot;, &quot;2 plates have |2| strawberries.&quot;, &quot;6 plates have 6 strawberries. 6 × 1 = [6]. // 6 groups of 1 is 6. // *6 × 1 = 6*.&quot;], &quot;eq&quot;: [&quot;6 × 1 =&quot;, &quot;6&quot;]}}, {&quot;k&quot;: &quot;functionmachine&quot;, &quot;input&quot;: 6, &quot;rules&quot;: [&quot;× 1&quot;], &quot;output&quot;: &quot;?&quot;, &quot;answer&quot;: 6}]\"></div>",
+"l": "g3-multiply-by-1-and-0",
+"q": "youdo-0",
+"write": {
+"answer": "6 × 1 = 6.",
+"goal": "We find: a multiplication for the strawberries.",
+"keep": [
+{
+"k": "own",
+"marks": [
+[
+"t",
+76.0,
+130.0,
+"1",
+"b",
+30
+],
+[
+"t",
+240.0,
+130.0,
+"2",
+"b",
+30
+],
+[
+"t",
+404.0,
+130.0,
+"3",
+"b",
+30
+],
+[
+"t",
+568.0,
+130.0,
+"4",
+"b",
+30
+],
+[
+"t",
+732.0,
+130.0,
+"5",
+"b",
+30
+],
+[
+"t",
+896.0,
+130.0,
+"6",
+"b",
+30
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"ring",
+46.0,
+38.0,
+60,
+60
+]
+]
+},
+[
+{
+"k": "own",
+"marks": [
+[
+"ring",
+46.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+210.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+374.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+538.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+702.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+866.0,
+38.0,
+60,
+60
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"6 × 1 = ?"
+]
+}
+],
+[
+{
+"k": "own",
+"marks": [
+[
+"t",
+76.0,
+130.0,
+"1",
+"b",
+30
+],
+[
+"t",
+240.0,
+130.0,
+"2",
+"b",
+30
+],
+[
+"t",
+404.0,
+130.0,
+"3",
+"b",
+30
+],
+[
+"t",
+568.0,
+130.0,
+"4",
+"b",
+30
+],
+[
+"t",
+732.0,
+130.0,
+"5",
+"b",
+30
+],
+[
+"t",
+896.0,
+130.0,
+"6",
+"b",
+30
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"6 × 1 = 6"
+]
+}
+]
+],
+"pic": {
+"make": [
+[
+"Take 6 paper plates.",
+{
+"k": "gk",
+"p": [
+[
+"grp",
+6,
+0,
+{
+"k": "ring"
+}
+]
+]
+}
+],
+[
+"Put 1 red counter on each plate. It is a strawberry.",
+{
+"k": "gk",
+"p": [
+[
+"grp",
+6,
+1,
+{
+"c": [
+"r"
+],
+"k": "ring",
+"lab": "1"
+}
+]
+]
+}
+],
+[
+"Say it: 6 groups of 1. How many counters in all?",
+{
+"k": "gk",
+"p": [
+[
+"grp",
+6,
+1,
+{
+"c": [
+"r"
+],
+"k": "ring",
+"lab": "1"
+}
+],
+[
+"eq",
+"6 groups of 1 = [?]",
+30
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the plates. How many plates are there?",
+{
+"k": "own"
+}
+],
+[
+"Count the plates: 1, 2, 3, 4, 5, 6. There are 6 groups.",
+{
+"k": "own",
+"marks": [
+[
+"t",
+76.0,
+130.0,
+"1",
+"b",
+30
+],
+[
+"t",
+240.0,
+130.0,
+"2",
+"b",
+30
+],
+[
+"t",
+404.0,
+130.0,
+"3",
+"b",
+30
+],
+[
+"t",
+568.0,
+130.0,
+"4",
+"b",
+30
+],
+[
+"t",
+732.0,
+130.0,
+"5",
+"b",
+30
+],
+[
+"t",
+896.0,
+130.0,
+"6",
+"b",
+30
+]
+]
+}
+],
+[
+"Now look at 1 plate. How many strawberries are on it?",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+46.0,
+38.0,
+60,
+60
+]
+]
+}
+],
+[
+"1 strawberry on each plate. We write 6 × 1 = ?",
+[
+{
+"k": "own",
+"marks": [
+[
+"ring",
+46.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+210.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+374.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+538.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+702.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+866.0,
+38.0,
+60,
+60
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"6 × 1 = ?"
+]
+}
+]
+]
+]
+},
+"say": [
+"6 plates, 1 on each.",
+"6 groups of 1.",
+"6 × 1 = 6."
+],
+"steps": [
+"Count the plates. || There are 6 plates.",
+"Look at 1 plate. || It has 1 strawberry.",
+"This is 6 groups of 1. We write 6 × 1.",
+"So 6 × 1 = 6."
+],
+"why": "6 groups of 1 is 6. × 1 keeps the number the same."
+}
+},
+"67283094a161": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Multiply by 1 and 0</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Write a multiplication for the strawberries.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 972 304\" width=\"972\" height=\"304\"><ellipse cx=\"76\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"76\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M63.0,60 Q76.0,52 89.0,60 Q88.0,80 76.0,86 Q64.0,80 63.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M68.0,56 L76.0,48 L84.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"240\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"240\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M227.0,60 Q240.0,52 253.0,60 Q252.0,80 240.0,86 Q228.0,80 227.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M232.0,56 L240.0,48 L248.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"404\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"404\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M391.0,60 Q404.0,52 417.0,60 Q416.0,80 404.0,86 Q392.0,80 391.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M396.0,56 L404.0,48 L412.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"568\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"568\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M555.0,60 Q568.0,52 581.0,60 Q580.0,80 568.0,86 Q556.0,80 555.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M560.0,56 L568.0,48 L576.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"732\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"732\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M719.0,60 Q732.0,52 745.0,60 Q744.0,80 732.0,86 Q720.0,80 719.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M724.0,56 L732.0,48 L740.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"896\" cy=\"78\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"896\" cy=\"78\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M883.0,60 Q896.0,52 909.0,60 Q908.0,80 896.0,86 Q884.0,80 883.0,60Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M888.0,56 L896.0,48 L904.0,56\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/><ellipse cx=\"76\" cy=\"202\" rx=\"70\" ry=\"32\" fill=\"#eef6fc\" stroke=\"#4f8fcc\" stroke-width=\"3\"/><ellipse cx=\"76\" cy=\"202\" rx=\"43.4\" ry=\"17.6\" fill=\"none\" stroke=\"#9ecbe8\" stroke-width=\"2\"/><path d=\"M63.0,184 Q76.0,176 89.0,184 Q88.0,204 76.0,210 Q64.0,204 63.0,184Z\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M68.0,180 L76.0,172 L84.0,180\" fill=\"none\" stroke=\"#3f9b3a\" stroke-width=\"4\"/></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"7\"><span class=\"jd\"><span class=\"kd ans\">7</span></span></span> × <span class=\"jbox\" data-an=\"1\"><span class=\"jd\"><span class=\"kd ans\">1</span></span></span> = <span class=\"jbox\" data-an=\"7\"><span class=\"jd\"><span class=\"kd ans\">7</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 7 × 1 = 7</div></section>",
+"card": "<h4>Teaching point</h4><p>7 plates, 1 on each: 7 × 1 = 7.</p><h4>How to do it</h4><ol><li>Count the plates: 7.</li><li>Count on 1 plate: 1.</li><li>Write 7 × 1 = 7.</li></ol><h4>ELL access</h4><p>Students say: “7 plates, *1* on each. / It is 7 *groups* of 1. / × 1 keeps the number. | 7 × 1 = [7].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take 7 paper plates.</li><li>Put 1 red counter on each plate. It is a strawberry.</li><li>Say it: 7 groups of 1. How many counters in all?</li></ol><h5>Visual</h5><ol><li>Look at the plates. How many plates are there?</li><li>Count the plates: 1, 2, 3, 4, 5, 6, 7. There are 7 groups.</li><li>Now look at 1 plate. How many strawberries are on it?</li><li>1 strawberry on each plate. We write 7 × 1 = ?</li></ol><h5>Teacher words</h5><p>“7 groups of 1 is 7. × 1 keeps the number the same.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Strawberries&quot;], &quot;rows&quot;: [&quot;1 plate&quot;, &quot;2 plates&quot;, &quot;3 plates&quot;, &quot;4 plates&quot;, &quot;5 plates&quot;, &quot;6 plates&quot;, &quot;7 plates&quot;], &quot;data&quot;: [[&quot;1&quot;], [&quot;2&quot;], [&quot;3&quot;], [&quot;4&quot;], [&quot;5&quot;], [&quot;6&quot;], [&quot;?&quot;]], &quot;corner&quot;: &quot;Plates&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Plates&quot;, &quot;Strawberries&quot;], &quot;rows&quot;: [[&quot;1 plate&quot;, &quot;1&quot;], [&quot;2 plates&quot;, &quot;2&quot;], [&quot;3 plates&quot;, &quot;3&quot;], [&quot;4 plates&quot;, &quot;4&quot;], [&quot;5 plates&quot;, &quot;5&quot;], [&quot;6 plates&quot;, &quot;6&quot;], [&quot;7 plates&quot;, &quot;7@2&quot;]], &quot;hl&quot;: [0, 1, 6], &quot;say&quot;: [&quot;1 plate has {1} strawberry.&quot;, &quot;2 plates have |2| strawberries.&quot;, &quot;7 plates have 7 strawberries. 7 × 1 = [7]. // 7 groups of 1 is 7. // *7 × 1 = 7*.&quot;], &quot;eq&quot;: [&quot;7 × 1 =&quot;, &quot;7&quot;]}}, {&quot;k&quot;: &quot;functionmachine&quot;, &quot;input&quot;: 7, &quot;rules&quot;: [&quot;× 1&quot;], &quot;output&quot;: &quot;?&quot;, &quot;answer&quot;: 7}]\"></div>",
+"l": "g3-multiply-by-1-and-0",
+"q": "youdo-0",
+"write": {
+"answer": "7 × 1 = 7.",
+"goal": "We find: a multiplication for the strawberries.",
+"keep": [
+{
+"k": "own",
+"marks": [
+[
+"t",
+76.0,
+130.0,
+"1",
+"b",
+30
+],
+[
+"t",
+240.0,
+130.0,
+"2",
+"b",
+30
+],
+[
+"t",
+404.0,
+130.0,
+"3",
+"b",
+30
+],
+[
+"t",
+568.0,
+130.0,
+"4",
+"b",
+30
+],
+[
+"t",
+732.0,
+130.0,
+"5",
+"b",
+30
+],
+[
+"t",
+896.0,
+130.0,
+"6",
+"b",
+30
+],
+[
+"t",
+76.0,
+254.0,
+"7",
+"b",
+30
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"ring",
+46.0,
+38.0,
+60,
+60
+]
+]
+},
+[
+{
+"k": "own",
+"marks": [
+[
+"ring",
+46.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+210.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+374.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+538.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+702.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+866.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+46.0,
+162.0,
+60,
+60
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"7 × 1 = ?"
+]
+}
+],
+[
+{
+"k": "own",
+"marks": [
+[
+"t",
+76.0,
+130.0,
+"1",
+"b",
+30
+],
+[
+"t",
+240.0,
+130.0,
+"2",
+"b",
+30
+],
+[
+"t",
+404.0,
+130.0,
+"3",
+"b",
+30
+],
+[
+"t",
+568.0,
+130.0,
+"4",
+"b",
+30
+],
+[
+"t",
+732.0,
+130.0,
+"5",
+"b",
+30
+],
+[
+"t",
+896.0,
+130.0,
+"6",
+"b",
+30
+],
+[
+"t",
+76.0,
+254.0,
+"7",
+"b",
+30
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"7 × 1 = 7"
+]
+}
+]
+],
+"pic": {
+"make": [
+[
+"Take 7 paper plates.",
+{
+"k": "gk",
+"p": [
+[
+"grp",
+7,
+0,
+{
+"k": "ring"
+}
+]
+]
+}
+],
+[
+"Put 1 red counter on each plate. It is a strawberry.",
+{
+"k": "gk",
+"p": [
+[
+"grp",
+7,
+1,
+{
+"c": [
+"r"
+],
+"k": "ring",
+"lab": "1"
+}
+]
+]
+}
+],
+[
+"Say it: 7 groups of 1. How many counters in all?",
+{
+"k": "gk",
+"p": [
+[
+"grp",
+7,
+1,
+{
+"c": [
+"r"
+],
+"k": "ring",
+"lab": "1"
+}
+],
+[
+"eq",
+"7 groups of 1 = [?]",
+30
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the plates. How many plates are there?",
+{
+"k": "own"
+}
+],
+[
+"Count the plates: 1, 2, 3, 4, 5, 6, 7. There are 7 groups.",
+{
+"k": "own",
+"marks": [
+[
+"t",
+76.0,
+130.0,
+"1",
+"b",
+30
+],
+[
+"t",
+240.0,
+130.0,
+"2",
+"b",
+30
+],
+[
+"t",
+404.0,
+130.0,
+"3",
+"b",
+30
+],
+[
+"t",
+568.0,
+130.0,
+"4",
+"b",
+30
+],
+[
+"t",
+732.0,
+130.0,
+"5",
+"b",
+30
+],
+[
+"t",
+896.0,
+130.0,
+"6",
+"b",
+30
+],
+[
+"t",
+76.0,
+254.0,
+"7",
+"b",
+30
+]
+]
+}
+],
+[
+"Now look at 1 plate. How many strawberries are on it?",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+46.0,
+38.0,
+60,
+60
+]
+]
+}
+],
+[
+"1 strawberry on each plate. We write 7 × 1 = ?",
+[
+{
+"k": "own",
+"marks": [
+[
+"ring",
+46.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+210.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+374.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+538.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+702.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+866.0,
+38.0,
+60,
+60
+],
+[
+"ring",
+46.0,
+162.0,
+60,
+60
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"7 × 1 = ?"
+]
+}
+]
+]
+]
+},
+"say": [
+"7 plates, 1 on each.",
+"7 groups of 1.",
+"7 × 1 = 7."
+],
+"steps": [
+"Count the plates. || There are 7 plates.",
+"Look at 1 plate. || It has 1 strawberry.",
+"This is 7 groups of 1. We write 7 × 1.",
+"So 7 × 1 = 7."
+],
+"why": "7 groups of 1 is 7. × 1 keeps the number the same."
+}
+},
+"bedb74729102": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Correspondence problems</small></div><b class=\"badge pb\">3</b><div class=\"prompt\">★ 6 shirts. 5 caps. How many combinations?</div><div class=\"frame\">5 × 2 = <span class=\"jbox\" data-an=\"30\"><span class=\"jd\"><span class=\"kd ans\">30</span></span></span> combinations</div><div class=\"answer\" hidden=\"\">Answer: 30</div></section>",
+"card": "<h4>Teaching point</h4><p>For each shirt, 5 caps: 6 equal groups of 5.</p><h4>How to do it</h4><ol><li>For each shirt: 5 caps.</li><li>6 × 5 = 30.</li></ol><h4>ELL access</h4><p>Students say: “For each shirt / there are *5 caps*. / Equal groups: multiply. | 6 × 5 = [30]. / There are [30] combinations.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 6 red cubes in a column. They are the shirts.</li><li>Put 5 blue cubes in a row. They are the caps.</li><li>Put a counter for each pair: 6 rows of 5.</li><li>Count the counters.</li></ol><h5>Visual</h5><ol><li>Draw a table: 6 rows, 5 columns.</li><li>Put a dot in each cell.</li><li>Count the dots.</li></ol><h5>Teacher words</h5><p>“For each shirt, 5 caps: 6 groups of 5.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 5, &quot;hit&quot;: [6, 5]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: &quot;?&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 5, &quot;answer&quot;: 30}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 6, &quot;cols&quot;: 5, &quot;showTotal&quot;: true}]\"></div>",
+"l": "g3-correspondence-problems",
+"q": "youdo-2",
+"write": {
+"answer": "6 × 5 = 30. There are 30 combinations.",
+"goal": "We find: how many combinations.",
+"keep": [
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2",
+"cap 3",
+"cap 4",
+"cap 5"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 2",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 3",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 4",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 5",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 6",
+"",
+"",
+"",
+"",
+""
+]
+]
+},
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2",
+"cap 3",
+"cap 4",
+"cap 5"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 2",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 3",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 4",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 5",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 6",
+"",
+"",
+"",
+"",
+""
+]
+],
+"hr": [
+0
+]
+},
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2",
+"cap 3",
+"cap 4",
+"cap 5"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"✓",
+"✓",
+"✓",
+"5"
+],
+[
+"shirt 2",
+"✓",
+"✓",
+"✓",
+"✓",
+"10"
+],
+[
+"shirt 3",
+"✓",
+"✓",
+"✓",
+"✓",
+"15"
+],
+[
+"shirt 4",
+"✓",
+"✓",
+"✓",
+"✓",
+"20"
+],
+[
+"shirt 5",
+"✓",
+"✓",
+"✓",
+"✓",
+"25"
+],
+[
+"shirt 6",
+"✓",
+"✓",
+"✓",
+"✓",
+"30"
+]
+]
+},
+[
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2",
+"cap 3",
+"cap 4",
+"cap 5"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 2",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 3",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 4",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 5",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 6",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"6 × 5 = 30"
+]
+}
+]
+],
+"pic": {
+"first": true,
+"make": [
+[
+"Put 6 red counters in a column. They are the shirts. Put 5 blue counters in a row. They are the caps.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"col",
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+]
+]
+]
+],
+[
+"cu",
+[
+[
+5,
+"b"
+]
+]
+],
+{
+"gap": 40
+}
+]
+]
+}
+],
+[
+"Put the first red counter with each blue counter. How many pairs do you make?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 16
+}
+]
+]
+}
+],
+[
+"Do the same for every red counter. 6 rows of 5 pairs. How many pairs?",
+{
+"k": "gk",
+"p": [
+[
+"col",
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 16
+}
+],
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 16
+}
+],
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 16
+}
+],
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 16
+}
+],
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 16
+}
+],
+[
+"row",
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+[
+"cu",
+[
+[
+1,
+"r"
+],
+[
+1,
+"b"
+]
+]
+],
+{
+"gap": 16
+}
+]
+]
+]
+}
+]
+],
+"see": [
+[
+"Draw a table. Put the shirts down the side and the caps across the top.",
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2",
+"cap 3",
+"cap 4",
+"cap 5"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 2",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 3",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 4",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 5",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 6",
+"",
+"",
+"",
+"",
+""
+]
+]
+}
+],
+[
+"Each box is 1 way to wear a shirt and a cap. How many ways are in row 1?",
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2",
+"cap 3",
+"cap 4",
+"cap 5"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 2",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 3",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 4",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 5",
+"",
+"",
+"",
+"",
+""
+],
+[
+"shirt 6",
+"",
+"",
+"",
+"",
+""
+]
+],
+"hr": [
+0
+]
+}
+],
+[
+"Each row has 5 ways. There are 6 rows. 6 × 5 = ?",
+[
+{
+"first": true,
+"head": [
+"",
+"cap 1",
+"cap 2",
+"cap 3",
+"cap 4",
+"cap 5"
+],
+"k": "tab",
+"rows": [
+[
+"shirt 1",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 2",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 3",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 4",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 5",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+],
+[
+"shirt 6",
+"✓",
+"✓",
+"✓",
+"✓",
+"✓"
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"6 × 5 = ?"
+]
+}
+]
+]
+]
+},
+"say": [
+"For each shirt, 5 caps.",
+"6 × 5 = 30.",
+"There are 30 combinations."
+],
+"steps": [
+"Draw a table: 6 shirts down the side, 5 caps across.",
+"1 shirt goes with every cap. Each row has 5 ways.",
+"Count in 5s, row by row: 5, 10, 15, 20, 25, 30.",
+"So 6 × 5 = 30. There are 30 combinations."
+],
+"why": "For each one of the 6 shirts, there are 5 caps."
+}
 }
 }

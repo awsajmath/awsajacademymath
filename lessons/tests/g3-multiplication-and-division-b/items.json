@@ -30,33 +30,13 @@
    "test_week": "W13",
    "lessons": [
     {
-     "id": "G3_Multiply_by_10",
-     "title": "Multiply by 10",
-     "week": "W04",
-     "codes": [
-      "3.NBT.A.3",
-      "4.NBT.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G3_Related_facts_multiplication_and_division",
-     "title": "Related facts - multiplication and division",
-     "week": "W04",
-     "codes": [
-      "3.NBT.A.3",
-      "3.OA.B.6"
-     ],
-     "tested": true
-    },
-    {
      "id": "G3_Multiply_by_1_and_0",
      "title": "Multiply by 1 and 0",
      "week": "W11",
      "codes": [
       "3.OA.B.5"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G3_Divide_a_number_by_1_and_itself",
@@ -114,7 +94,7 @@
      "codes": [
       "3.OA.B.5"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G3_Divide_2digit_by_1digit_1",
@@ -129,25 +109,25 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 8,
     "findings": [
      {
       "level": "WARN",
-      "where": "G3.OA.2 Standard pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Related_facts_multiplication_and_division as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.OA.2 Standard pre 5",
+      "where": "G3.OA.2 Standard pre 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G3_Factor_pairs as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G3.OA.2 Standard pre 6",
+      "where": "G3.OA.2 Standard pre 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G3_Use_factor_pairs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.2 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Efficient_multiplication as the lesson has it"
      },
      {
       "level": "WARN",
@@ -157,39 +137,27 @@
      },
      {
       "level": "WARN",
-      "where": "G3.OA.2 Standard post 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Related_facts_multiplication_and_division as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.OA.2 Standard post 5",
+      "where": "G3.OA.2 Standard post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G3_Factor_pairs as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G3.OA.2 Standard post 6",
+      "where": "G3.OA.2 Standard post 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G3_Use_factor_pairs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.2 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Efficient_multiplication as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.OA.2 Standard post 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.OA.2 Standard",
-      "rule": "sampled",
-      "msg": "\"Multiply by 1 and 0\" (G3_Multiply_by_1_and_0, W11) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.OA.2 Standard",
-      "rule": "sampled",
-      "msg": "\"Efficient multiplication\" (G3_Efficient_multiplication, W12) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -205,88 +173,46 @@
        "id": "G3_OA_2-standard-pre-1",
        "n": 1,
        "ccss": [
-        "3.NBT.A.3"
+        "3.OA.B.5"
        ],
        "review": false,
-       "ccss_label": "3.NBT.A.3",
-       "prompt": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?",
-       "form_prompt": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read? ___ pages",
-       "form": "as on paper",
-       "kind": "number",
+       "ccss_label": "3.OA.B.5",
+       "prompt": "Write a multiplication for the strawberries.",
+       "form_prompt": "Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "480",
+       "answer": "6; 1; 6",
        "accept": [
-        "480"
+        "6; 1; 6",
+        "6, 1, 6"
        ],
-       "paper_answer": "480 pages",
-       "answer_full": "480 pages",
+       "paper_answer": "6 × 1 = 6",
+       "answer_full": "6 × 1 = 6",
        "points": 1,
-       "help": "Say: \"Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ pages",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-1.png",
        "source_lesson": {
-        "id": "G3_Multiply_by_10",
-        "title": "Multiply by 10",
-        "url": "/lessons/g3-multiply-by-10/",
-        "week": "W04",
-        "problem": "You Do 3",
-        "helper": "Constant"
+        "id": "G3_Multiply_by_1_and_0",
+        "title": "Multiply by 1 and 0",
+        "url": "/lessons/g3-multiply-by-1-and-0/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "plates"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "7": "8",
-        "40": "60",
-        "280": "480"
+        "5": "6"
        }
       },
       {
        "id": "G3_OA_2-standard-pre-2",
        "n": 2,
-       "ccss": [
-        "3.OA.B.5",
-        "3.OA.B.6"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.5 · 3.OA.B.6",
-       "prompt": "Complete the division.",
-       "form_prompt": "Complete the division. 43 ÷ 1 = ___",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "43",
-       "accept": [
-        "43"
-       ],
-       "paper_answer": "43",
-       "answer_full": "43",
-       "points": 1,
-       "help": "Say: \"Complete the division.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the division.\" Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "43 ÷ 1 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "source_lesson": {
-        "id": "G3_Divide_a_number_by_1_and_itself",
-        "title": "Divide a number by 1 and itself",
-        "url": "/lessons/g3-divide-a-number-by-1-and-itself/",
-        "week": "W11",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "13": "43"
-       }
-      },
-      {
-       "id": "G3_OA_2-standard-pre-3",
-       "n": 3,
        "ccss": [
         "3.OA.B.5",
         "3.OA.B.6"
@@ -311,7 +237,7 @@
        "answer_line": "40 ÷ 1 = ___ 8 ÷ 8 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-3.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G3_Divide_a_number_by_1_and_itself",
         "title": "Divide a number by 1 and itself",
@@ -327,8 +253,8 @@
        }
       },
       {
-       "id": "G3_OA_2-standard-pre-4",
-       "n": 4,
+       "id": "G3_OA_2-standard-pre-3",
+       "n": 3,
        "ccss": [
         "3.OA.A.3"
        ],
@@ -359,7 +285,7 @@
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-4.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G3_One_step_multiplication_and_division_word_problems",
         "title": "One-step multiplication and division word problems",
@@ -376,8 +302,8 @@
        }
       },
       {
-       "id": "G3_OA_2-standard-pre-5",
-       "n": 5,
+       "id": "G3_OA_2-standard-pre-4",
+       "n": 4,
        "ccss": [
         "3.OA.A.4"
        ],
@@ -404,7 +330,7 @@
        "answer_line": "___ × ___ = 12",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-5.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G3_Factor_pairs",
         "title": "Factor pairs",
@@ -417,8 +343,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_OA_2-standard-pre-6",
-       "n": 6,
+       "id": "G3_OA_2-standard-pre-5",
+       "n": 5,
        "ccss": [
         "3.OA.B.5"
        ],
@@ -443,7 +369,7 @@
        "answer_line": "7 × 9 = 7 × 3 × ___ = 21 × ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-6.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G3_Use_factor_pairs",
         "title": "Use factor pairs",
@@ -456,8 +382,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_OA_2-standard-pre-7",
-       "n": 7,
+       "id": "G3_OA_2-standard-pre-6",
+       "n": 6,
        "ccss": [
         "3.OA.A.3",
         "3.OA.D.8"
@@ -502,6 +428,44 @@
        }
       },
       {
+       "id": "G3_OA_2-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
+       "prompt": "Work out 18 × 4. Break apart 18 into 10 and 8.",
+       "form_prompt": "Work out 18 × 4. Break apart 18 into 10 and 8. 10 × 4 = (a) ___ 8 × 4 = (b) ___ (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "40 + 32 = 72",
+       "accept": [
+        "40 + 32 = 72"
+       ],
+       "paper_answer": "40 + 32 = 72",
+       "answer_full": "40 + 32 = 72",
+       "points": 1,
+       "help": "Say: \"Work out 18 × 4. Break apart 18 into 10 and 8.\" Point to the picture. Read the answer line: \"10 × 4 = blank 8 × 4 = blank blank + blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work out 18 × 4. Break apart 18 into 10 and 8.\" Point to the picture. Read the answer line: \"10 × 4 = blank 8 × 4 = blank blank + blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "10 × 4 = ___ 8 × 4 = ___ ___ + ___ = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-7.png",
+       "source_lesson": {
+        "id": "G3_Efficient_multiplication",
+        "title": "Efficient multiplication",
+        "url": "/lessons/g3-efficient-multiplication/",
+        "week": "W12",
+        "problem": "You Do 1",
+        "helper": "arr"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G3_OA_2-standard-pre-8",
        "n": 8,
        "ccss": [
@@ -510,13 +474,13 @@
        "review": false,
        "ccss_label": "3.OA.B.5",
        "prompt": "Break apart 63. Then divide by 3.",
-       "form_prompt": "Break apart 63. Then divide by 3. 63 ÷ 3 = ___",
+       "form_prompt": "Break apart 63. Then divide by 3.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "21",
+       "answer": "60 and 3",
        "accept": [
-        "21"
+        "60 and 3"
        ],
        "paper_answer": "60 and 3",
        "answer_full": "60 and 3. 20 + 1 = 21",
@@ -540,8 +504,8 @@
        "numbers_changed": {}
       }
      ],
-     "part1_items": 10,
-     "paper_numbers": "Part 1: 1 to 10; Part 2 (these items): 11 to 18"
+     "part1_items": 8,
+     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 16"
     },
     "post": {
      "name": "Version B",
@@ -554,86 +518,46 @@
        "id": "G3_OA_2-standard-post-1",
        "n": 1,
        "ccss": [
-        "3.NBT.A.3"
+        "3.OA.B.5"
        ],
        "review": false,
-       "ccss_label": "3.NBT.A.3",
-       "prompt": "Multiply.",
-       "form_prompt": "Multiply.",
-       "form": "as on paper",
-       "kind": "number",
+       "ccss_label": "3.OA.B.5",
+       "prompt": "Write a multiplication for the strawberries.",
+       "form_prompt": "Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "420",
+       "answer": "7; 1; 7",
        "accept": [
-        "420"
+        "7; 1; 7",
+        "7, 1, 7"
        ],
-       "paper_answer": "420",
-       "answer_full": "420",
+       "paper_answer": "7 × 1 = 7",
+       "answer_full": "7 × 1 = 7",
        "points": 1,
-       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-1.png",
        "source_lesson": {
-        "id": "G3_Multiply_by_10",
-        "title": "Multiply by 10",
-        "url": "/lessons/g3-multiply-by-10/",
-        "week": "W04",
-        "problem": "You Do 4",
-        "helper": "vcol"
+        "id": "G3_Multiply_by_1_and_0",
+        "title": "Multiply by 1 and 0",
+        "url": "/lessons/g3-multiply-by-1-and-0/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "plates"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5": "6",
-        "60": "70",
-        "300": "420"
+        "5": "7"
        }
       },
       {
        "id": "G3_OA_2-standard-post-2",
        "n": 2,
-       "ccss": [
-        "3.NBT.A.3",
-        "3.OA.B.6"
-       ],
-       "review": false,
-       "ccss_label": "3.NBT.A.3 · 3.OA.B.6",
-       "prompt": "I know 42 ÷ 6 = 7. Complete.",
-       "form_prompt": "I know 42 ÷ 6 = 7. Complete. 420 ÷ 6 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "70",
-       "accept": [
-        "70"
-       ],
-       "paper_answer": "70",
-       "answer_full": "70",
-       "points": 1,
-       "help": "Say: \"I know 42 ÷ 6 = 7. Complete.\" Read the answer line: \"420 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"I know 42 ÷ 6 = 7. Complete.\" Read the answer line: \"420 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "420 ÷ 6 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-2.png",
-       "source_lesson": {
-        "id": "G3_Related_facts_multiplication_and_division",
-        "title": "Related facts - multiplication and division",
-        "url": "/lessons/g3-related-facts-multiplication-and-division/",
-        "week": "W04",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_OA_2-standard-post-3",
-       "n": 3,
        "ccss": [
         "3.OA.B.5",
         "3.OA.B.6"
@@ -658,7 +582,7 @@
        "answer_line": "50 ÷ 1 = ___ 7 ÷ 7 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-3.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-2.png",
        "source_lesson": {
         "id": "G3_Divide_a_number_by_1_and_itself",
         "title": "Divide a number by 1 and itself",
@@ -674,8 +598,8 @@
        }
       },
       {
-       "id": "G3_OA_2-standard-post-4",
-       "n": 4,
+       "id": "G3_OA_2-standard-post-3",
+       "n": 3,
        "ccss": [
         "3.OA.A.3"
        ],
@@ -706,7 +630,7 @@
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-4.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-3.png",
        "source_lesson": {
         "id": "G3_One_step_multiplication_and_division_word_problems",
         "title": "One-step multiplication and division word problems",
@@ -723,8 +647,8 @@
        }
       },
       {
-       "id": "G3_OA_2-standard-post-5",
-       "n": 5,
+       "id": "G3_OA_2-standard-post-4",
+       "n": 4,
        "ccss": [
         "3.OA.A.4"
        ],
@@ -748,7 +672,7 @@
        "answer_line": "3 × ___ = 18",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-5.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-4.png",
        "source_lesson": {
         "id": "G3_Factor_pairs",
         "title": "Factor pairs",
@@ -761,8 +685,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_OA_2-standard-post-6",
-       "n": 6,
+       "id": "G3_OA_2-standard-post-5",
+       "n": 5,
        "ccss": [
         "3.OA.B.5"
        ],
@@ -787,7 +711,7 @@
        "answer_line": "12 × 7 = 2 × 6 × 7 = 2 × ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-6.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-5.png",
        "source_lesson": {
         "id": "G3_Use_factor_pairs",
         "title": "Use factor pairs",
@@ -800,8 +724,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_OA_2-standard-post-7",
-       "n": 7,
+       "id": "G3_OA_2-standard-post-6",
+       "n": 6,
        "ccss": [
         "3.OA.A.3",
         "3.OA.D.8"
@@ -844,6 +768,45 @@
         "5": "6",
         "20": "30"
        }
+      },
+      {
+       "id": "G3_OA_2-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
+       "prompt": "Work out 7 × 9. Use 7 × 10.",
+       "form_prompt": "Work out 7 × 9. Use 7 × 10. 7 × 10 = (a) ___ (b) ___ − 7 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 70; 63",
+       "accept": [
+        "70; 70; 63",
+        "70, 70, 63"
+       ],
+       "paper_answer": "70 − 7 = 63",
+       "answer_full": "70 − 7 = 63",
+       "points": 1,
+       "help": "Say: \"Work out 7 × 9. Use 7 × 10.\" Point to the picture. Read the answer line: \"7 × 10 = blank blank − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work out 7 × 9. Use 7 × 10.\" Point to the picture. Read the answer line: \"7 × 10 = blank blank − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "7 × 10 = ___ ___ − 7 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-7.png",
+       "source_lesson": {
+        "id": "G3_Efficient_multiplication",
+        "title": "Efficient multiplication",
+        "url": "/lessons/g3-efficient-multiplication/",
+        "week": "W12",
+        "problem": "You Do 2",
+        "helper": "arr"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_2-standard-post-8",
@@ -893,26 +856,6 @@
    "test_week": "W13",
    "lessons": [
     {
-     "id": "G3_Multiply_by_10",
-     "title": "Multiply by 10",
-     "week": "W03",
-     "codes": [
-      "3.NBT.A.3",
-      "4.NBT.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G3_Related_facts_multiplication_and_division",
-     "title": "Related facts - multiplication and division",
-     "week": "W03",
-     "codes": [
-      "3.NBT.A.3",
-      "3.OA.B.6"
-     ],
-     "tested": true
-    },
-    {
      "id": "G3_Factor_pairs",
      "title": "Factor pairs",
      "week": "W11",
@@ -954,43 +897,67 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 10,
     "findings": [
      {
       "level": "WARN",
-      "where": "G3.OA.2 Priority pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Related_facts_multiplication_and_division as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.OA.2 Priority pre 3",
+      "where": "G3.OA.2 Priority pre 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G3_Factor_pairs as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G3.OA.2 Priority pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.OA.2 Priority post 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Related_facts_multiplication_and_division as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.OA.2 Priority post 3",
+      "where": "G3.OA.2 Priority pre 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G3_Factor_pairs as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G3.OA.2 Priority post 6",
+      "where": "G3.OA.2 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_One_step_multiplication_and_division_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.2 Priority pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.2 Priority pre 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.2 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G3_Factor_pairs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.2 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 8 of G3_Factor_pairs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.2 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 7 of G3_One_step_multiplication_and_division_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.2 Priority post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.2 Priority post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
      }
     ]
    },
@@ -999,96 +966,12 @@
      "name": "Version A",
      "paper": "g3-multiplication-and-division-b/priority-pre.pdf",
      "key": "g3-multiplication-and-division-b/priority-pre-key.pdf",
-     "pages": 6,
-     "minutes": 6,
+     "pages": 5,
+     "minutes": 8,
      "items": [
       {
        "id": "G3_OA_2-priority-pre-1",
        "n": 1,
-       "ccss": [
-        "3.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "3.NBT.A.3",
-       "prompt": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?",
-       "form_prompt": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read? ___ pages",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "180",
-       "accept": [
-        "180"
-       ],
-       "paper_answer": "180 pages",
-       "answer_full": "180 pages",
-       "points": 1,
-       "help": "Say: \"Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?\" Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ pages",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "source_lesson": {
-        "id": "G3_Multiply_by_10",
-        "title": "Multiply by 10",
-        "url": "/lessons/g3-multiply-by-10/",
-        "week": "W03",
-        "problem": "You Do 3",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "6",
-        "40": "30",
-        "280": "180"
-       }
-      },
-      {
-       "id": "G3_OA_2-priority-pre-2",
-       "n": 2,
-       "ccss": [
-        "3.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "3.NBT.A.3",
-       "prompt": "Multiply.",
-       "form_prompt": "Multiply.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "120",
-       "accept": [
-        "120"
-       ],
-       "paper_answer": "120",
-       "answer_full": "120",
-       "points": 1,
-       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-2.png",
-       "source_lesson": {
-        "id": "G3_Multiply_by_10",
-        "title": "Multiply by 10",
-        "url": "/lessons/g3-multiply-by-10/",
-        "week": "W03",
-        "problem": "You Do 4",
-        "helper": "vcol"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "4",
-        "60": "30",
-        "300": "120"
-       }
-      },
-      {
-       "id": "G3_OA_2-priority-pre-3",
-       "n": 3,
        "ccss": [
         "3.OA.A.4"
        ],
@@ -1115,7 +998,7 @@
        "answer_line": "___ × ___ = 12",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-3.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G3_Factor_pairs",
         "title": "Factor pairs",
@@ -1128,8 +1011,46 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_OA_2-priority-pre-4",
-       "n": 4,
+       "id": "G3_OA_2-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.OA.A.4"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.A.4",
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 3 × ___ = 18",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 × ___ = 18",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Factor_pairs",
+        "title": "Factor pairs",
+        "url": "/lessons/g3-factor-pairs/",
+        "week": "W11",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_OA_2-priority-pre-3",
+       "n": 3,
        "ccss": [
         "3.OA.A.3"
        ],
@@ -1160,7 +1081,7 @@
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-4.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G3_One_step_multiplication_and_division_word_problems",
         "title": "One-step multiplication and division word problems",
@@ -1175,6 +1096,51 @@
         "6": "7",
         "30": "21"
        }
+      },
+      {
+       "id": "G3_OA_2-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.A.3",
+       "prompt": "There are 3 plates. Each plate has 6 dates. How many dates in all?",
+       "form_prompt": "There are 3 plates. Each plate has 6 dates. How many dates in all? Write: (a) ___ × (b) ___ = (c) ___ Solve: There are (d) ___ dates. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 6; 18; 18",
+       "accept": [
+        "3; 6; 18; 18",
+        "6; 3; 18; 18",
+        "3; 6; ?; 18",
+        "6; 3; ?; 18",
+        "3, 6, 18, 18",
+        "6, 3, 18, 18",
+        "3, 6, ?, 18",
+        "6, 3, ?, 18"
+       ],
+       "paper_answer": "Bar: 3 equal parts, 6 in each part. 3 × 6 = 18. There are 18 dates.",
+       "answer_full": "Bar: 3 equal parts, 6 in each part. 3 × 6 = 18. There are 18 dates.",
+       "points": 1,
+       "help": "Say: \"There are 3 plates. Each plate has 6 dates. How many dates in all?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank dates.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 3 plates. Each plate has 6 dates. How many dates in all?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank dates.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ dates.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-4.png",
+       "source_lesson": {
+        "id": "G3_One_step_multiplication_and_division_word_problems",
+        "title": "One-step multiplication and division word problems",
+        "url": "/lessons/g3-one-step-multiplication-and-division-word-problems/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "draw_box"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_2-priority-pre-5",
@@ -1226,18 +1192,61 @@
        "id": "G3_OA_2-priority-pre-6",
        "n": 6,
        "ccss": [
+        "3.OA.A.3",
+        "3.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.A.3 · 3.OA.D.8",
+       "prompt": "6 shirts. 5 caps. How many combinations?",
+       "form_prompt": "6 shirts. 5 caps. How many combinations? 6 × 5 = ___ combinations",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30",
+       "answer_full": "30",
+       "points": 1,
+       "help": "Say: \"6 shirts. 5 caps. How many combinations?\" Read the answer line: \"6 × 5 = blank combinations\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"6 shirts. 5 caps. How many combinations?\" Read the answer line: \"6 × 5 = blank combinations\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 × 5 = ___ combinations",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G3_Correspondence_problems",
+        "title": "Correspondence problems",
+        "url": "/lessons/g3-correspondence-problems/",
+        "week": "W12",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "4": "6",
+        "12": "30"
+       }
+      },
+      {
+       "id": "G3_OA_2-priority-pre-7",
+       "n": 7,
+       "ccss": [
         "3.OA.B.5"
        ],
        "review": false,
        "ccss_label": "3.OA.B.5",
        "prompt": "Break apart 63. Then divide by 3.",
-       "form_prompt": "Break apart 63. Then divide by 3. 63 ÷ 3 = ___",
+       "form_prompt": "Break apart 63. Then divide by 3.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "21",
+       "answer": "60 and 3",
        "accept": [
-        "21"
+        "60 and 3"
        ],
        "paper_answer": "60 and 3",
        "answer_full": "60 and 3. 20 + 1 = 21",
@@ -1248,7 +1257,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-6.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-7.png",
        "source_lesson": {
         "id": "G3_Divide_2digit_by_1digit_1",
         "title": "Divide a 2-digit number by a 1-digit number (1)",
@@ -1259,126 +1268,122 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G3_OA_2-priority-pre-8",
+       "n": 8,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
+       "prompt": "Complete. Find 54 ÷ 3.",
+       "form_prompt": "Complete. Find 54 ÷ 3. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "10 + 8 = 18",
+       "answer_full": "10 + 8 = 18",
+       "points": 1,
+       "help": "Say: \"Complete. Find 54 ÷ 3.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete. Find 54 ÷ 3.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-8.png",
+       "source_lesson": {
+        "id": "G3_Divide_2digit_by_1digit_1",
+        "title": "Divide a 2-digit number by a 1-digit number (1)",
+        "url": "/lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-1/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "pwd"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
-     "part1_items": 10,
-     "paper_numbers": "Part 1: 1 to 10; Part 2 (these items): 11 to 16"
+     "part1_items": 8,
+     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 16"
     },
     "post": {
      "name": "Version B",
      "paper": "g3-multiplication-and-division-b/priority-post.pdf",
      "key": "g3-multiplication-and-division-b/priority-post-key.pdf",
-     "pages": 2,
-     "minutes": 6,
+     "pages": 3,
+     "minutes": 8,
      "items": [
       {
        "id": "G3_OA_2-priority-post-1",
        "n": 1,
        "ccss": [
-        "3.NBT.A.3"
+        "3.OA.A.4"
        ],
        "review": false,
-       "ccss_label": "3.NBT.A.3",
-       "prompt": "Multiply.",
-       "form_prompt": "Multiply.",
-       "form": "as on paper",
-       "kind": "number",
+       "ccss_label": "3.OA.A.4",
+       "prompt": "Find the missing numbers.",
+       "form_prompt": "Find the missing numbers. (a) ___ ÷ 7 = 10 (b) ___ ÷ 9 = 5 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "120",
+       "answer": "70; 45",
        "accept": [
-        "120"
+        "70; 45",
+        "70, 45"
        ],
-       "paper_answer": "120",
-       "answer_full": "120",
+       "paper_answer": "45",
+       "answer_full": "70 · 45",
        "points": 1,
-       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing numbers.\" Read the answer line: \"blank ÷ 7 = 10 blank ÷ 9 = 5\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing numbers.\" Read the answer line: \"blank ÷ 7 = 10 blank ÷ 9 = 5\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-1.png",
-       "source_lesson": {
-        "id": "G3_Multiply_by_10",
-        "title": "Multiply by 10",
-        "url": "/lessons/g3-multiply-by-10/",
-        "week": "W03",
-        "problem": "You Do 4",
-        "helper": "vcol"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3",
-        "60": "40",
-        "300": "120"
-       }
-      },
-      {
-       "id": "G3_OA_2-priority-post-2",
-       "n": 2,
-       "ccss": [
-        "3.NBT.A.3",
-        "3.OA.B.6"
-       ],
-       "review": false,
-       "ccss_label": "3.NBT.A.3 · 3.OA.B.6",
-       "prompt": "I know 42 ÷ 6 = 7. Complete.",
-       "form_prompt": "I know 42 ÷ 6 = 7. Complete. 420 ÷ 6 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "70",
-       "accept": [
-        "70"
-       ],
-       "paper_answer": "70",
-       "answer_full": "70",
-       "points": 1,
-       "help": "Say: \"I know 42 ÷ 6 = 7. Complete.\" Read the answer line: \"420 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"I know 42 ÷ 6 = 7. Complete.\" Read the answer line: \"420 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "420 ÷ 6 = ___",
+       "answer_line": "___ ÷ 7 = 10 ___ ÷ 9 = 5",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-2.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-1.png",
        "source_lesson": {
-        "id": "G3_Related_facts_multiplication_and_division",
-        "title": "Related facts - multiplication and division",
-        "url": "/lessons/g3-related-facts-multiplication-and-division/",
-        "week": "W03",
-        "problem": "Exit ticket 2",
+        "id": "G3_Factor_pairs",
+        "title": "Factor pairs",
+        "url": "/lessons/g3-factor-pairs/",
+        "week": "W11",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G3_OA_2-priority-post-3",
-       "n": 3,
+       "id": "G3_OA_2-priority-post-2",
+       "n": 2,
        "ccss": [
         "3.OA.A.4"
        ],
        "review": false,
        "ccss_label": "3.OA.A.4",
        "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 3 × ___ = 18",
+       "form_prompt": "Find the missing number. 4 × ___ = 20",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "5",
        "accept": [
-        "6"
+        "5"
        ],
-       "paper_answer": "6",
-       "answer_full": "6",
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
-       "help": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing number.\" Read the answer line: \"4 × blank = 20\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"4 × blank = 20\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 × ___ = 18",
+       "answer_line": "4 × ___ = 20",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-3.png",
+       "image": null,
        "source_lesson": {
         "id": "G3_Factor_pairs",
         "title": "Factor pairs",
@@ -1387,12 +1392,12 @@
         "problem": "You Do 3",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "numbers_changed": {}
       },
       {
-       "id": "G3_OA_2-priority-post-4",
-       "n": 4,
+       "id": "G3_OA_2-priority-post-3",
+       "n": 3,
        "ccss": [
         "3.OA.A.3"
        ],
@@ -1423,7 +1428,7 @@
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-4.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-3.png",
        "source_lesson": {
         "id": "G3_One_step_multiplication_and_division_word_problems",
         "title": "One-step multiplication and division word problems",
@@ -1438,6 +1443,45 @@
         "6": "5",
         "30": "20"
        }
+      },
+      {
+       "id": "G3_OA_2-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "3.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.A.3",
+       "prompt": "Huda buys 5 packs of pens. Each pack costs QR 3. How much does she pay?",
+       "form_prompt": "Huda buys 5 packs of pens. Each pack costs QR 3. How much does she pay? Write: (a) ___ × (b) ___ = (c) ___ Solve: She pays QR (d) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 3; 15; 15",
+       "accept": [
+        "5; 3; 15; 15",
+        "5, 3, 15, 15"
+       ],
+       "paper_answer": "5 × 3 = ?",
+       "answer_full": "5 × 3 = ? · ? = 15. She pays QR 15.",
+       "points": 1,
+       "help": "Say: \"Huda buys 5 packs of pens. Each pack costs QR 3. How much does she pay?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: She pays QR blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Huda buys 5 packs of pens. Each pack costs QR 3. How much does she pay?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: She pays QR blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Write: ___ × ___ = ___ Solve: She pays QR ___ .",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-4.png",
+       "source_lesson": {
+        "id": "G3_One_step_multiplication_and_division_word_problems",
+        "title": "One-step multiplication and division word problems",
+        "url": "/lessons/g3-one-step-multiplication-and-division-word-problems/",
+        "week": "W11",
+        "problem": "You Do 7",
+        "helper": "draw_box"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_2-priority-post-5",
@@ -1489,12 +1533,55 @@
        "id": "G3_OA_2-priority-post-6",
        "n": 6,
        "ccss": [
+        "3.OA.A.3",
+        "3.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.A.3 · 3.OA.D.8",
+       "prompt": "5 shirts. 2 caps. How many combinations?",
+       "form_prompt": "5 shirts. 2 caps. How many combinations? 5 × 2 = ___ combinations",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10",
+       "points": 1,
+       "help": "Say: \"5 shirts. 2 caps. How many combinations?\" Read the answer line: \"5 × 2 = blank combinations\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"5 shirts. 2 caps. How many combinations?\" Read the answer line: \"5 × 2 = blank combinations\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5 × 2 = ___ combinations",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-6.png",
+       "source_lesson": {
+        "id": "G3_Correspondence_problems",
+        "title": "Correspondence problems",
+        "url": "/lessons/g3-correspondence-problems/",
+        "week": "W12",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "4": "5",
+        "12": "10"
+       }
+      },
+      {
+       "id": "G3_OA_2-priority-post-7",
+       "n": 7,
+       "ccss": [
         "3.OA.B.5"
        ],
        "review": false,
        "ccss_label": "3.OA.B.5",
-       "prompt": "Complete. Find 54 ÷ 3.",
-       "form_prompt": "Complete. Find 54 ÷ 3. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Complete. Find 86 ÷ 2.",
+       "form_prompt": "Complete. Find 86 ÷ 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1502,23 +1589,61 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "10 + 8 = 18",
-       "answer_full": "10 + 8 = 18",
+       "paper_answer": "40 + 3 = 43",
+       "answer_full": "40 + 3 = 43",
        "points": 1,
-       "help": "Say: \"Complete. Find 54 ÷ 3.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete. Find 54 ÷ 3.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete. Find 86 ÷ 2.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete. Find 86 ÷ 2.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-6.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-7.png",
        "source_lesson": {
         "id": "G3_Divide_2digit_by_1digit_1",
         "title": "Divide a 2-digit number by a 1-digit number (1)",
         "url": "/lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-1/",
         "week": "W13",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 1",
         "helper": "pwd"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_OA_2-priority-post-8",
+       "n": 8,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
+       "prompt": "Read one row. Find 48 ÷ 4.",
+       "form_prompt": "Read one row. Find 48 ÷ 4. 48 ÷ 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "12",
+       "points": 1,
+       "help": "Say: \"Read one row. Find 48 ÷ 4.\" Point to the picture. Read the answer line: \"48 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read one row. Find 48 ÷ 4.\" Point to the picture. Read the answer line: \"48 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "48 ÷ 4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-8.png",
+       "source_lesson": {
+        "id": "G3_Divide_2digit_by_1digit_1",
+        "title": "Divide a 2-digit number by a 1-digit number (1)",
+        "url": "/lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-1/",
+        "week": "W13",
+        "problem": "You Do 2",
+        "helper": "share"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1532,26 +1657,6 @@
    "lessons_per_week": 2,
    "test_week": "W13",
    "lessons": [
-    {
-     "id": "G3_Multiply_by_10",
-     "title": "Multiply by 10",
-     "week": "W02",
-     "codes": [
-      "3.NBT.A.3",
-      "4.NBT.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G3_Related_facts_multiplication_and_division",
-     "title": "Related facts - multiplication and division",
-     "week": "W03",
-     "codes": [
-      "3.NBT.A.3",
-      "3.OA.B.6"
-     ],
-     "tested": true
-    },
     {
      "id": "G3_One_step_multiplication_and_division_word_problems",
      "title": "One-step multiplication and division word problems",
@@ -1584,19 +1689,25 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 10,
     "findings": [
      {
       "level": "WARN",
       "where": "G3.OA.2 Essential pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Related_facts_multiplication_and_division as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_One_step_multiplication_and_division_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.2 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Factor_pairs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.OA.2 Essential pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Factor_pairs as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Factor_pairs as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1606,21 +1717,39 @@
      },
      {
       "level": "WARN",
+      "where": "G3.OA.2 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G3.OA.2 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Related_facts_multiplication_and_division as the lesson has it"
+      "msg": "no number to change: You Do 7 of G3_One_step_multiplication_and_division_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.2 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G3_Factor_pairs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.OA.2 Essential post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Factor_pairs as the lesson has it"
+      "msg": "no number to change: You Do 8 of G3_Factor_pairs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.OA.2 Essential post 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.2 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
      }
     ]
    },
@@ -1630,95 +1759,11 @@
      "paper": "g3-multiplication-and-division-b/essential-pre.pdf",
      "key": "g3-multiplication-and-division-b/essential-pre-key.pdf",
      "pages": 5,
-     "minutes": 5,
+     "minutes": 6,
      "items": [
       {
        "id": "G3_OA_2-essential-pre-1",
        "n": 1,
-       "ccss": [
-        "3.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "3.NBT.A.3",
-       "prompt": "Multiply.",
-       "form_prompt": "Multiply.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "120",
-       "accept": [
-        "120"
-       ],
-       "paper_answer": "120",
-       "answer_full": "120",
-       "points": 1,
-       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-1.png",
-       "source_lesson": {
-        "id": "G3_Multiply_by_10",
-        "title": "Multiply by 10",
-        "url": "/lessons/g3-multiply-by-10/",
-        "week": "W02",
-        "problem": "You Do 4",
-        "helper": "vcol"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "4",
-        "60": "30",
-        "300": "120"
-       }
-      },
-      {
-       "id": "G3_OA_2-essential-pre-2",
-       "n": 2,
-       "ccss": [
-        "3.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "3.NBT.A.3",
-       "prompt": "Multiply.",
-       "form_prompt": "Multiply.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "210",
-       "accept": [
-        "210"
-       ],
-       "paper_answer": "210",
-       "answer_full": "210",
-       "points": 1,
-       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-2.png",
-       "source_lesson": {
-        "id": "G3_Multiply_by_10",
-        "title": "Multiply by 10",
-        "url": "/lessons/g3-multiply-by-10/",
-        "week": "W02",
-        "problem": "You Do 4",
-        "helper": "vcol"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3",
-        "60": "70",
-        "300": "210"
-       }
-      },
-      {
-       "id": "G3_OA_2-essential-pre-3",
-       "n": 3,
        "ccss": [
         "3.OA.A.3"
        ],
@@ -1749,7 +1794,7 @@
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-3.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G3_One_step_multiplication_and_division_word_problems",
         "title": "One-step multiplication and division word problems",
@@ -1766,8 +1811,53 @@
        }
       },
       {
-       "id": "G3_OA_2-essential-pre-4",
-       "n": 4,
+       "id": "G3_OA_2-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.A.3",
+       "prompt": "There are 3 plates. Each plate has 6 dates. How many dates in all?",
+       "form_prompt": "There are 3 plates. Each plate has 6 dates. How many dates in all? Write: (a) ___ × (b) ___ = (c) ___ Solve: There are (d) ___ dates. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 6; 18; 18",
+       "accept": [
+        "3; 6; 18; 18",
+        "6; 3; 18; 18",
+        "3; 6; ?; 18",
+        "6; 3; ?; 18",
+        "3, 6, 18, 18",
+        "6, 3, 18, 18",
+        "3, 6, ?, 18",
+        "6, 3, ?, 18"
+       ],
+       "paper_answer": "Bar: 3 equal parts, 6 in each part. 3 × 6 = 18. There are 18 dates.",
+       "answer_full": "Bar: 3 equal parts, 6 in each part. 3 × 6 = 18. There are 18 dates.",
+       "points": 1,
+       "help": "Say: \"There are 3 plates. Each plate has 6 dates. How many dates in all?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank dates.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 3 plates. Each plate has 6 dates. How many dates in all?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank dates.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ dates.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G3_One_step_multiplication_and_division_word_problems",
+        "title": "One-step multiplication and division word problems",
+        "url": "/lessons/g3-one-step-multiplication-and-division-word-problems/",
+        "week": "W12",
+        "problem": "You Do 1",
+        "helper": "draw_box"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_OA_2-essential-pre-3",
+       "n": 3,
        "ccss": [
         "3.OA.A.4"
        ],
@@ -1794,13 +1884,51 @@
        "answer_line": "___ × ___ = 12",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-4.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G3_Factor_pairs",
         "title": "Factor pairs",
         "url": "/lessons/g3-factor-pairs/",
         "week": "W13",
         "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_OA_2-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.OA.A.4"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.A.4",
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 3 × ___ = 18",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 × ___ = 18",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Factor_pairs",
+        "title": "Factor pairs",
+        "url": "/lessons/g3-factor-pairs/",
+        "week": "W13",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1815,13 +1943,13 @@
        "review": false,
        "ccss_label": "3.OA.B.5",
        "prompt": "Break apart 63. Then divide by 3.",
-       "form_prompt": "Break apart 63. Then divide by 3. 63 ÷ 3 = ___",
+       "form_prompt": "Break apart 63. Then divide by 3.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "21",
+       "answer": "60 and 3",
        "accept": [
-        "21"
+        "60 and 3"
        ],
        "paper_answer": "60 and 3",
        "answer_full": "60 and 3. 20 + 1 = 21",
@@ -1843,102 +1971,59 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G3_OA_2-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
+       "prompt": "Complete. Find 54 ÷ 3.",
+       "form_prompt": "Complete. Find 54 ÷ 3. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "10 + 8 = 18",
+       "answer_full": "10 + 8 = 18",
+       "points": 1,
+       "help": "Say: \"Complete. Find 54 ÷ 3.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete. Find 54 ÷ 3.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-6.png",
+       "source_lesson": {
+        "id": "G3_Divide_2digit_by_1digit_1",
+        "title": "Divide a 2-digit number by a 1-digit number (1)",
+        "url": "/lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-1/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "pwd"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
-     "part1_items": 10,
-     "paper_numbers": "Part 1: 1 to 10; Part 2 (these items): 11 to 15"
+     "part1_items": 8,
+     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 14"
     },
     "post": {
      "name": "Version B",
      "paper": "g3-multiplication-and-division-b/essential-post.pdf",
      "key": "g3-multiplication-and-division-b/essential-post-key.pdf",
      "pages": 2,
-     "minutes": 5,
+     "minutes": 6,
      "items": [
       {
        "id": "G3_OA_2-essential-post-1",
        "n": 1,
-       "ccss": [
-        "3.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "3.NBT.A.3",
-       "prompt": "Multiply.",
-       "form_prompt": "Multiply.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "420",
-       "accept": [
-        "420"
-       ],
-       "paper_answer": "420",
-       "answer_full": "420",
-       "points": 1,
-       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-1.png",
-       "source_lesson": {
-        "id": "G3_Multiply_by_10",
-        "title": "Multiply by 10",
-        "url": "/lessons/g3-multiply-by-10/",
-        "week": "W02",
-        "problem": "You Do 4",
-        "helper": "vcol"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "6",
-        "60": "70",
-        "300": "420"
-       }
-      },
-      {
-       "id": "G3_OA_2-essential-post-2",
-       "n": 2,
-       "ccss": [
-        "3.NBT.A.3",
-        "3.OA.B.6"
-       ],
-       "review": false,
-       "ccss_label": "3.NBT.A.3 · 3.OA.B.6",
-       "prompt": "I know 42 ÷ 6 = 7. Complete.",
-       "form_prompt": "I know 42 ÷ 6 = 7. Complete. 420 ÷ 6 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "70",
-       "accept": [
-        "70"
-       ],
-       "paper_answer": "70",
-       "answer_full": "70",
-       "points": 1,
-       "help": "Say: \"I know 42 ÷ 6 = 7. Complete.\" Read the answer line: \"420 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"I know 42 ÷ 6 = 7. Complete.\" Read the answer line: \"420 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "420 ÷ 6 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-2.png",
-       "source_lesson": {
-        "id": "G3_Related_facts_multiplication_and_division",
-        "title": "Related facts - multiplication and division",
-        "url": "/lessons/g3-related-facts-multiplication-and-division/",
-        "week": "W03",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_OA_2-essential-post-3",
-       "n": 3,
        "ccss": [
         "3.OA.A.3"
        ],
@@ -1969,7 +2054,7 @@
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-3.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-1.png",
        "source_lesson": {
         "id": "G3_One_step_multiplication_and_division_word_problems",
         "title": "One-step multiplication and division word problems",
@@ -1986,6 +2071,84 @@
        }
       },
       {
+       "id": "G3_OA_2-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "3.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.A.3",
+       "prompt": "Huda buys 5 packs of pens. Each pack costs QR 3. How much does she pay?",
+       "form_prompt": "Huda buys 5 packs of pens. Each pack costs QR 3. How much does she pay? Write: (a) ___ × (b) ___ = (c) ___ Solve: She pays QR (d) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 3; 15; 15",
+       "accept": [
+        "5; 3; 15; 15",
+        "5, 3, 15, 15"
+       ],
+       "paper_answer": "5 × 3 = ?",
+       "answer_full": "5 × 3 = ? · ? = 15. She pays QR 15.",
+       "points": 1,
+       "help": "Say: \"Huda buys 5 packs of pens. Each pack costs QR 3. How much does she pay?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: She pays QR blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Huda buys 5 packs of pens. Each pack costs QR 3. How much does she pay?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: She pays QR blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Write: ___ × ___ = ___ Solve: She pays QR ___ .",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-2.png",
+       "source_lesson": {
+        "id": "G3_One_step_multiplication_and_division_word_problems",
+        "title": "One-step multiplication and division word problems",
+        "url": "/lessons/g3-one-step-multiplication-and-division-word-problems/",
+        "week": "W12",
+        "problem": "You Do 7",
+        "helper": "draw_box"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_OA_2-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "3.OA.A.4"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.A.4",
+       "prompt": "Find the missing numbers.",
+       "form_prompt": "Find the missing numbers. (a) ___ ÷ 7 = 10 (b) ___ ÷ 9 = 5 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 45",
+       "accept": [
+        "70; 45",
+        "70, 45"
+       ],
+       "paper_answer": "45",
+       "answer_full": "70 · 45",
+       "points": 1,
+       "help": "Say: \"Find the missing numbers.\" Read the answer line: \"blank ÷ 7 = 10 blank ÷ 9 = 5\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing numbers.\" Read the answer line: \"blank ÷ 7 = 10 blank ÷ 9 = 5\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ ÷ 7 = 10 ___ ÷ 9 = 5",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-3.png",
+       "source_lesson": {
+        "id": "G3_Factor_pairs",
+        "title": "Factor pairs",
+        "url": "/lessons/g3-factor-pairs/",
+        "week": "W13",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G3_OA_2-essential-post-4",
        "n": 4,
        "ccss": [
@@ -1994,24 +2157,24 @@
        "review": false,
        "ccss_label": "3.OA.A.4",
        "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 3 × ___ = 18",
+       "form_prompt": "Find the missing number. 4 × ___ = 20",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "5",
        "accept": [
-        "6"
+        "5"
        ],
-       "paper_answer": "6",
-       "answer_full": "6",
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
-       "help": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing number.\" Read the answer line: \"4 × blank = 20\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"4 × blank = 20\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 × ___ = 18",
+       "answer_line": "4 × ___ = 20",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G3_Factor_pairs",
         "title": "Factor pairs",
@@ -2020,7 +2183,7 @@
         "problem": "You Do 3",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "numbers_changed": {}
       },
       {
@@ -2031,8 +2194,8 @@
        ],
        "review": false,
        "ccss_label": "3.OA.B.5",
-       "prompt": "Complete. Find 54 ÷ 3.",
-       "form_prompt": "Complete. Find 54 ÷ 3. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Complete. Find 86 ÷ 2.",
+       "form_prompt": "Complete. Find 86 ÷ 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -2040,11 +2203,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "10 + 8 = 18",
-       "answer_full": "10 + 8 = 18",
+       "paper_answer": "40 + 3 = 43",
+       "answer_full": "40 + 3 = 43",
        "points": 1,
-       "help": "Say: \"Complete. Find 54 ÷ 3.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete. Find 54 ÷ 3.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete. Find 86 ÷ 2.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete. Find 86 ÷ 2.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2055,8 +2218,46 @@
         "title": "Divide a 2-digit number by a 1-digit number (1)",
         "url": "/lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-1/",
         "week": "W13",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 1",
         "helper": "pwd"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_OA_2-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
+       "prompt": "Read one row. Find 48 ÷ 4.",
+       "form_prompt": "Read one row. Find 48 ÷ 4. 48 ÷ 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "12",
+       "points": 1,
+       "help": "Say: \"Read one row. Find 48 ÷ 4.\" Point to the picture. Read the answer line: \"48 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read one row. Find 48 ÷ 4.\" Point to the picture. Read the answer line: \"48 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "48 ÷ 4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-6.png",
+       "source_lesson": {
+        "id": "G3_Divide_2digit_by_1digit_1",
+        "title": "Divide a 2-digit number by a 1-digit number (1)",
+        "url": "/lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-1/",
+        "week": "W13",
+        "problem": "You Do 2",
+        "helper": "share"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2077,39 +2278,12 @@
   "stop_rule": "Stop rule: start at Section A (Kindergarten) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Kindergarten; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
   "thin": true,
   "notes": [
-   "Skill 3 (One-step multiplication and division word problems): no G1 item of a G1 CCSS standard on its ladder, so G1 is skipped for it",
-   "Skill 4 (Factor pairs): no G1 item of a G1 CCSS standard on its ladder, so G1 is skipped for it"
+   "Skill 3 (Factor pairs): no G1 item of a G1 CCSS standard on its ladder, so G1 is skipped for it"
   ],
   "none_why": null,
   "skills": [
    {
     "n": 1,
-    "key_lesson": "G3_Multiply_by_10",
-    "key_title": "Multiply by 10",
-    "key_slug": "g3-multiply-by-10",
-    "ccss": [
-     "3.NBT.A.3"
-    ],
-    "rungs": {
-     "K": {
-      "slug": "k-count-in-10s",
-      "lesson": "K_Count_in_10s",
-      "title": "Count in 10s"
-     },
-     "G1": {
-      "slug": "g1-count-in-2s-5s-and-10s",
-      "lesson": "G1_Count_in_2s_5s_and_10s",
-      "title": "Count in 2s, 5s and 10s"
-     },
-     "G2": {
-      "slug": "g2-multiples-of-10",
-      "lesson": "G2_Multiples_of_10",
-      "title": "Multiples of 10"
-     }
-    }
-   },
-   {
-    "n": 2,
     "key_lesson": "G3_Multiply_by_1_and_0",
     "key_title": "Multiply by 1 and 0",
     "key_slug": "g3-multiply-by-1-and-0",
@@ -2135,7 +2309,7 @@
     }
    },
    {
-    "n": 3,
+    "n": 2,
     "key_lesson": "G3_One_step_multiplication_and_division_word_problems",
     "key_title": "One-step multiplication and division word problems",
     "key_slug": "g3-one-step-multiplication-and-division-word-problems",
@@ -2148,16 +2322,20 @@
       "lesson": "K_Tens_to_100",
       "title": "Tens to 100"
      },
-     "G1": null,
+     "G1": {
+      "slug": "g1-count-in-2s-5s-and-10s",
+      "lesson": "G1_Count_in_2s_5s_and_10s",
+      "title": "Count in 2s, 5s and 10s"
+     },
      "G2": {
-      "slug": "g2-multiples-of-2",
-      "lesson": "G2_Multiples_of_2",
-      "title": "Multiples of 2"
+      "slug": "g2-multiples-of-10",
+      "lesson": "G2_Multiples_of_10",
+      "title": "Multiples of 10"
      }
     }
    },
    {
-    "n": 4,
+    "n": 3,
     "key_lesson": "G3_Factor_pairs",
     "key_title": "Factor pairs",
     "key_slug": "g3-factor-pairs",
@@ -2181,17 +2359,11 @@
   ],
   "gate": {
    "fail": 0,
-   "warn": 7,
+   "warn": 4,
    "findings": [
     {
      "level": "WARN",
      "where": "G3.OA.2 Part 1 1",
-     "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of K_Count_in_10s as the lesson has it"
-    },
-    {
-     "level": "WARN",
-     "where": "G3.OA.2 Part 1 2",
      "rule": "numbers",
      "msg": "no number to change: Exit ticket 1 of K_Add_equal_groups as the lesson has it"
     },
@@ -2209,21 +2381,9 @@
     },
     {
      "level": "WARN",
-     "where": "G3.OA.2 Part 1 9",
-     "rule": "numbers",
-     "msg": "no number to change: You Do 1 of G2_Multiples_of_2 as the lesson has it"
-    },
-    {
-     "level": "WARN",
      "where": "G3.OA.2 Part 1",
      "rule": "thin",
-     "msg": "Skill 3 (One-step multiplication and division word problems): no G1 item of a G1 CCSS standard on its ladder, so G1 is skipped for it"
-    },
-    {
-     "level": "WARN",
-     "where": "G3.OA.2 Part 1",
-     "rule": "thin",
-     "msg": "Skill 4 (Factor pairs): no G1 item of a G1 CCSS standard on its ladder, so G1 is skipped for it"
+     "msg": "Skill 3 (Factor pairs): no G1 item of a G1 CCSS standard on its ladder, so G1 is skipped for it"
     }
    ]
   },
@@ -2231,47 +2391,6 @@
    {
     "id": "G3_OA_2-part1-K-1",
     "n": 1,
-    "ccss": [
-     "K.CC.A.1"
-    ],
-    "review": false,
-    "ccss_label": "K.CC.A.1",
-    "prompt": "Fill the track. Count back in 10s.",
-    "form_prompt": "Fill the track. Count back in 10s. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-    "form": "paper",
-    "kind": "number",
-    "choices": [],
-    "answer": "1",
-    "accept": [
-     "1"
-    ],
-    "paper_answer": "30, 20",
-    "answer_full": "30, 20",
-    "points": 1,
-    "help": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": null,
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-part1-K-1.png",
-    "source_lesson": {
-     "id": "K_Count_in_10s",
-     "title": "Count in 10s",
-     "url": "/lessons/k-count-in-10s/",
-     "week": "W00",
-     "problem": "Exit ticket 1",
-     "helper": "trk"
-    },
-    "how": "as in the lesson, no number to change",
-    "numbers_changed": {},
-    "grade": "K",
-    "skill": 1,
-    "rung": "k-count-in-10s"
-   },
-   {
-    "id": "G3_OA_2-part1-K-2",
-    "n": 2,
     "ccss": [
      "K.OA.A.1"
     ],
@@ -2296,7 +2415,7 @@
     "answer_line": null,
     "scoring": "auto",
     "picture": true,
-    "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-part1-K-2.png",
+    "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-part1-K-1.png",
     "source_lesson": {
      "id": "K_Add_equal_groups",
      "title": "Add equal groups",
@@ -2308,12 +2427,12 @@
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},
     "grade": "K",
-    "skill": 2,
+    "skill": 1,
     "rung": "k-add-equal-groups"
    },
    {
-    "id": "G3_OA_2-part1-K-3",
-    "n": 3,
+    "id": "G3_OA_2-part1-K-2",
+    "n": 2,
     "ccss": [
      "K.CC.A.1"
     ],
@@ -2338,7 +2457,7 @@
     "answer_line": "There are ___ tens. This is equal to ___ .",
     "scoring": "auto",
     "picture": true,
-    "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-part1-K-3.png",
+    "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-part1-K-2.png",
     "source_lesson": {
      "id": "K_Tens_to_100",
      "title": "Tens to 100",
@@ -2353,12 +2472,12 @@
      "70": "60"
     },
     "grade": "K",
-    "skill": 3,
+    "skill": 2,
     "rung": "k-tens-to-100"
    },
    {
-    "id": "G3_OA_2-part1-K-4",
-    "n": 4,
+    "id": "G3_OA_2-part1-K-3",
+    "n": 3,
     "ccss": [
      "K.CC.B.5"
     ],
@@ -2383,7 +2502,7 @@
     "answer_line": "___ rows of 10 ___ in all",
     "scoring": "auto",
     "picture": true,
-    "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-part1-K-4.png",
+    "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-part1-K-3.png",
     "source_lesson": {
      "id": "K_Make_arrays",
      "title": "Make arrays",
@@ -2398,11 +2517,55 @@
      "40": "20"
     },
     "grade": "K",
-    "skill": 4,
+    "skill": 3,
     "rung": "k-make-arrays"
    },
    {
     "id": "G3_OA_2-part1-G1-1",
+    "n": 4,
+    "ccss": [
+     "1.OA.C.6"
+    ],
+    "review": false,
+    "ccss_label": "1.OA.C.6",
+    "prompt": "Draw the double. Complete.",
+    "form_prompt": "Draw the double. Complete. 2 + 2 = ___",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "4",
+    "accept": [
+     "4"
+    ],
+    "paper_answer": "Draw 2 more cubes",
+    "answer_full": "Draw 2 more cubes (4 in all). 2 + 2 = 4",
+    "points": 1,
+    "help": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "2 + 2 = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-part1-G1-1.png",
+    "source_lesson": {
+     "id": "G1_Doubling_and_halving",
+     "title": "Doubling and halving",
+     "url": "/lessons/g1-doubling-and-halving/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "pair"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "4": "2",
+     "8": "4"
+    },
+    "grade": "G1",
+    "skill": 1,
+    "rung": "g1-doubling-and-halving"
+   },
+   {
+    "id": "G3_OA_2-part1-G1-2",
     "n": 5,
     "ccss": [
      "1.NBT.A.1"
@@ -2428,7 +2591,7 @@
     "answer_line": "82, ___ , ___ , ___",
     "scoring": "auto",
     "picture": false,
-    "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-part1-G1-1.png",
+    "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-part1-G1-2.png",
     "source_lesson": {
      "id": "G1_Count_in_2s_5s_and_10s",
      "title": "Count in 2s, 5s and 10s",
@@ -2440,55 +2603,56 @@
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},
     "grade": "G1",
-    "skill": 1,
+    "skill": 2,
     "rung": "g1-count-in-2s-5s-and-10s"
    },
    {
-    "id": "G3_OA_2-part1-G1-2",
+    "id": "G3_OA_2-part1-G2-1",
     "n": 6,
     "ccss": [
-     "1.OA.C.6"
+     "2.OA.C.4"
     ],
     "review": false,
-    "ccss_label": "1.OA.C.6",
-    "prompt": "Draw the double. Complete.",
-    "form_prompt": "Draw the double. Complete. 2 + 2 = ___",
+    "ccss_label": "2.OA.C.4",
+    "prompt": "Make 6 equal groups of 5. Draw them.",
+    "form_prompt": "Make 6 equal groups of 5. Draw them. There are ___ altogether.",
     "form": "as on paper",
     "kind": "number",
     "choices": [],
-    "answer": "4",
+    "answer": "30",
     "accept": [
-     "4"
+     "30"
     ],
-    "paper_answer": "Draw 2 more cubes",
-    "answer_full": "Draw 2 more cubes (4 in all). 2 + 2 = 4",
+    "paper_answer": "5 in each circle",
+    "answer_full": "5 in each circle · 30 altogether",
     "points": 1,
-    "help": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Make 6 equal groups of 5. Draw them.\" Point to the picture. Read the answer line: \"There are blank altogether.\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Make 6 equal groups of 5. Draw them.\" Point to the picture. Read the answer line: \"There are blank altogether.\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "2 + 2 = ___",
+    "answer_line": "There are ___ altogether.",
     "scoring": "auto",
     "picture": true,
-    "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-part1-G1-2.png",
+    "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-part1-G2-1.png",
     "source_lesson": {
-     "id": "G1_Doubling_and_halving",
-     "title": "Doubling and halving",
-     "url": "/lessons/g1-doubling-and-halving/",
+     "id": "G2_Multiplication_equal_groups",
+     "title": "Multiplication - equal groups",
+     "url": "/lessons/g2-multiplication-equal-groups/",
      "week": "W00",
-     "problem": "You Do 1",
-     "helper": "pair"
+     "problem": "Exit ticket 1",
+     "helper": "rings"
     },
     "how": "numbers changed",
     "numbers_changed": {
-     "4": "2",
-     "8": "4"
+     "3": "5",
+     "4": "6",
+     "12": "30"
     },
-    "grade": "G1",
-    "skill": 2,
-    "rung": "g1-doubling-and-halving"
+    "grade": "G2",
+    "skill": 1,
+    "rung": "g2-multiplication-equal-groups"
    },
    {
-    "id": "G3_OA_2-part1-G2-1",
+    "id": "G3_OA_2-part1-G2-2",
     "n": 7,
     "ccss": [
      "2.NBT.A.2"
@@ -2514,7 +2678,7 @@
     "answer_line": null,
     "scoring": "auto",
     "picture": true,
-    "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-part1-G2-1.png",
+    "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-part1-G2-2.png",
     "source_lesson": {
      "id": "G2_Multiples_of_10",
      "title": "Multiples of 10",
@@ -2526,100 +2690,12 @@
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},
     "grade": "G2",
-    "skill": 1,
+    "skill": 2,
     "rung": "g2-multiples-of-10"
    },
    {
-    "id": "G3_OA_2-part1-G2-2",
-    "n": 8,
-    "ccss": [
-     "2.OA.C.4"
-    ],
-    "review": false,
-    "ccss_label": "2.OA.C.4",
-    "prompt": "Make 6 equal groups of 5. Draw them.",
-    "form_prompt": "Make 6 equal groups of 5. Draw them. There are ___ altogether.",
-    "form": "as on paper",
-    "kind": "number",
-    "choices": [],
-    "answer": "30",
-    "accept": [
-     "30"
-    ],
-    "paper_answer": "5 in each circle",
-    "answer_full": "5 in each circle · 30 altogether",
-    "points": 1,
-    "help": "Say: \"Make 6 equal groups of 5. Draw them.\" Point to the picture. Read the answer line: \"There are blank altogether.\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Make 6 equal groups of 5. Draw them.\" Point to the picture. Read the answer line: \"There are blank altogether.\". Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": "There are ___ altogether.",
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-part1-G2-2.png",
-    "source_lesson": {
-     "id": "G2_Multiplication_equal_groups",
-     "title": "Multiplication - equal groups",
-     "url": "/lessons/g2-multiplication-equal-groups/",
-     "week": "W00",
-     "problem": "Exit ticket 1",
-     "helper": "rings"
-    },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "3": "5",
-     "4": "6",
-     "12": "30"
-    },
-    "grade": "G2",
-    "skill": 2,
-    "rung": "g2-multiplication-equal-groups"
-   },
-   {
     "id": "G3_OA_2-part1-G2-3",
-    "n": 9,
-    "ccss": [
-     "2.OA.C.3",
-     "2.OA.C.4"
-    ],
-    "review": false,
-    "ccss_label": "2.OA.C.3 · 2.OA.C.4",
-    "prompt": "Count in 2s. Fill in the missing numbers.",
-    "form_prompt": "Count in 2s. Fill in the missing numbers. Type the 4 answers in order, with a ; between them.",
-    "form": "rephrased",
-    "kind": "text",
-    "choices": [],
-    "answer": "8; 10; 14; 16",
-    "accept": [
-     "8; 10; 14; 16",
-     "8, 10, 14, 16"
-    ],
-    "paper_answer": "8, 10, 14, 16",
-    "answer_full": "8, 10, 14, 16",
-    "points": 1,
-    "help": "Say: \"Count in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Count in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": null,
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-part1-G2-3.png",
-    "source_lesson": {
-     "id": "G2_Multiples_of_2",
-     "title": "Multiples of 2",
-     "url": "/lessons/g2-multiples-of-2/",
-     "week": "W00",
-     "problem": "You Do 1",
-     "helper": "track4"
-    },
-    "how": "as in the lesson, no number to change",
-    "numbers_changed": {},
-    "grade": "G2",
-    "skill": 3,
-    "rung": "g2-multiples-of-2"
-   },
-   {
-    "id": "G3_OA_2-part1-G2-4",
-    "n": 10,
+    "n": 8,
     "ccss": [
      "2.OA.C.4"
     ],
@@ -2646,7 +2722,7 @@
     "answer_line": null,
     "scoring": "auto",
     "picture": true,
-    "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-part1-G2-4.png",
+    "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-part1-G2-3.png",
     "source_lesson": {
      "id": "G2_Use_arrays",
      "title": "Use arrays",
@@ -2662,7 +2738,7 @@
      "12": "20"
     },
     "grade": "G2",
-    "skill": 4,
+    "skill": 3,
     "rung": "g2-use-arrays"
    }
   ]
