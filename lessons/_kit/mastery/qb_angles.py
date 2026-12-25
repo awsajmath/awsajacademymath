@@ -5,20 +5,21 @@ D = lambda n: f'{n}°'
 J = lambda L: ' + '.join(map(str, L))
 def lst(L): L = [str(x) for x in L]; return L[0] if len(L) == 1 else ', '.join(L[:-1]) + ' and ' + L[-1]
 FACT = {90: 'A right angle is', 180: 'Angles on a straight line add to', 360: 'Angles around a point add to'}
+WHO_ = {90: 'a right angle is', 180: 'a straight line is', 360: 'around a point is'}
 ON = {90: 'a right angle', 180: 'a straight line', 360: 'a point'}
 
 # ------------------------------------------------------------------ 1 angle cut in parts: the whole or a part is missing
 class Cut:
     """W = the whole; ks = the known parts; at = the place of the missing part (None: the whole is asked); nm = its letter"""
     def __init__(s, W, ks, at, nm='a', base=0): s.W, s.ks, s.at, s.nm, s.base = W, ks, at, nm, base; s.x = W - sum(ks) if at is not None else W; s.P = list(ks); s.at is None or s.P.insert(at, s.x)
-    def pic(s, col=False, known=True, ans=False, H=150, cut=True):
+    def pic(s, col=False, known=True, ans=False, H=150, arc=False):
         x = s.at; sq = [i for i, p in enumerate(s.P) if p == 90 and i != x] if s.W != 90 else []
         L = [('sq' if i in sq else D(p)) if i != x else D(p) if ans else s.nm for i, p in enumerate(s.P)]; j = 0; C = []
         for i in range(len(s.P)):
             if i == x: C.append(WY if ans or col else None)
             else: C.append(CS[j]); j += 1
-        odd = s.W not in (90, 180, 360); wh = '' if not odd else '?' if x is None and not ans else D(s.W)
-        return fan(s.P, L, s.base, H, C if col else None, whole=wh, full=s.W == 360, sq=sq, wc=RE if col else '#111')
+        odd = s.W not in (90, 180, 360); wh = '' if not odd and not arc else '?' if x is None and not ans else D(s.W)
+        return fan(s.P, L, s.base, H, C if col else None, whole=wh, full=s.W == 360, sq=sq, wc=RE if col or arc else '#111')
     def empty(s, H=150):          # what is given to draw on
         if s.W == 360 or s.at is None: return fan([s.P[0], 359 - s.P[0]] if s.W == 360 else s.P, None, s.base, H, light=range(1, 9))
         return fan(s.P, None, s.base, H, light=range(1, len(s.P)), whole=D(s.W) if s.W not in (90, 180, 360) else '', wc='#111')
@@ -26,9 +27,8 @@ class Cut:
     def eq(s): k = sum(s.ks); return f'{s.W} − {k} = {s.x}' if s.at is not None else f'{J(s.ks)} = {s.W}'
     def how(s):
         k = sum(s.ks)
-        if s.at is None: return [f'Parts: {lst([D(q) for q in s.ks[:-1]] + [f"[[{D(s.ks[-1])}]]"])}', f'Add: {J(s.ks)} = [[{s.W}]]', f'So the whole angle is [[{D(s.W)}]]']
-        o = [f'{FACT.get(s.W, "The whole angle is")} [[{D(s.W)}]]'] + ([f'Known: {J(s.ks)} = [[{k}]]'] if len(s.ks) > 1 else [])
-        return o + [f'Take away: {s.W} − {k} = [[{s.x}]]', f'{s.nm} = [[{D(s.x)}]]'][0 if len(s.ks) < 2 else 0:]
+        if s.at is None: return [f'Look at the parts: {lst([D(q) for q in s.ks[:-1]] + [f"[[{D(s.ks[-1])}]]"])}', f'Add the parts: {J(s.ks)} = [[{s.W}]]', f'Write the whole: [[{D(s.W)}]]']
+        return [f'Find the whole: {WHO_.get(s.W, "it is")} [[{D(s.W)}]]', f'Mark the known: {J(s.ks)} = [[{k}]]' if len(s.ks) > 1 else f'Mark the known: [[{D(k)}]]', f'Take it away: {s.nm} = {s.W} − {k} = [[{D(s.x)}]]']
     def tools(s):
         k = sum(s.ks)
         if s.at is None: return [dict(k='angle', deg=s.W), bar('?', s.ks)] + ([col('+', *s.ks)] if len(s.ks) == 2 else [])
@@ -45,9 +45,7 @@ class Cut:
         return f'The whole is {D(s.W)}. / I take away {"the known part" if len(s.ks) < 2 else "the known parts"}.', f'Angle {s.nm} is [{D(s.x)}].'
     def ans(s): return D(s.W) if s.at is None else f'{s.nm} = {D(s.x)}'
     def prob(s, q, a, done=0):
-        h = s.how(); h = [t for t in h if not (len(h) > 3 and t.startswith(s.nm + ' = '))] if s.at is not None else h
-        if s.at is not None and len(h) == 3 and len(s.ks) > 1: h[-1] = f'{s.nm} = {s.W} − {sum(s.ks)} = [[{D(s.x)}]]'
-        return mk(q, h, s.ans(), D(s.x), s.tools(), s.say(), s.cv(), a, s.pic(True, ans=True), (s.pic(), under(s.pic(True, ans=True, H=125), '{y:' + s.eq + '}')), s.words(), done, True)
+        return mk(q, s.how(), s.ans(), D(s.x), s.tools(), s.say(), s.cv(), a, s.pic(True, ans=True), (s.pic(), under(s.pic(True, ans=True, H=125), '{y:' + s.eq + '}')), s.words(), done, True, did='' if s.at is None else s.pic(arc=True))
     def read(s, done=0):
         q = 'Find the whole angle.' if s.at is None else f'The whole angle is {D(s.W)}. Find angle {s.nm}.' if s.W not in FACT else f'Find angle {s.nm}.'
         return s.prob(q, s.pic(), done)
@@ -105,18 +103,19 @@ class Equal:
     def pic(s, col=False, ans=False, H=150):
         o = 1 if s.k else 0; C = ([CS[0]] if s.k else []) + [WY if ans else CS[1]] * s.n; L = ([D(s.k)] if s.k else []) + [D(s.x) if ans else 'a'] * s.n
         return fan(s.P, L, s.base, H, C if col else None, full=s.W == 360, sq=[0] if s.k == 90 else ())
+    def whole(s): return fan(s.P, ([D(s.k)] if s.k else []) + ['a'] * s.n, s.base, 150, None, full=s.W == 360, sq=[0] if s.k == 90 else (), whole=D(s.W), wc=RE)
     def empty(s): return fan([1, s.W - 2, 1] if s.W == 180 else [1, 358], None, s.base, 150, light=[1, 2, 3][:2] if s.W == 180 else [1, 2])
     def prob(s, draw=False, done=0):
         w = {180: 'on a straight line', 360: 'around a point'}[s.W]; n = s.n
         if draw: q = (f'{n} equal angles are {w}. Draw them.' if not s.k else f'{n + 1} angles are {w}. One is {D(s.k)}. The other {n} are equal. Draw them.') + ' Find the size of 1 equal angle,\u00a0a.'
         else: q = f'The {n} angles marked a are equal. Find angle a.'
-        how = [f'{FACT[s.W]} [[{D(s.W)}]]'] + ([f'Take away: {s.W} − {s.k} = [[{s.r}]]'] if s.k else []) + [f'{n} equal angles: {s.r} ÷ {n} = [[{s.x}]]', f'a = [[{D(s.x)}]]'][:1 if s.k else 2]
+        how = [f'Find the whole: {WHO_[s.W]} [[{D(s.W)}]]'] + ([f'Take away: {s.W} − {s.k} = [[{s.r}]]'] if s.k else []) + [f'Share it: a = {s.r} ÷ {n} = [[{D(s.x)}]]']
         t = f'The {n} angles are equal. They are {"on a straight line" if s.W == 180 else "around a point"}. Find angle a.'
         tools = ([dict(k='angle', deg=s.W)] if not s.k else []) + [share(s.r, n)] + ([bar(s.W, [s.k, '?'])] if s.k else [])
         tools = tools if not s.k else [share(s.r, n), dict(k='column', op='÷', a=s.r, b=n, layout='short')]
         cv = ([f'Fold a paper angle of {D(s.r)}.', f'Fold it in {n} equal parts.', 'Measure 1 part.'], ['Mark the whole.'] + ([f'Color {D(s.k)}.'] if s.k else []) + [f'Share {D(s.r)} in {n} equal parts.'])
         text = t if not s.k else f'{s.r} ÷ {n} ='
-        return mk(q, how, f'a = {D(s.x)}', D(s.x), tools, (f'The {n} angles are equal. / I share {D(s.r)}.', f'Angle a is [{D(s.x)}].'), cv, s.empty() if draw else s.pic(), s.pic(True, True), (s.pic(), under(s.pic(True, True, 125), f'{{y:{s.r} ÷ {n} = {s.x}}}')), text, done, True)
+        return mk(q, how, f'a = {D(s.x)}', D(s.x), tools, (f'The {n} angles are equal. / I share {D(s.r)}.', f'Angle a is [{D(s.x)}].'), cv, s.empty() if draw else s.pic(), s.pic(True, True), (s.pic(), under(s.pic(True, True, 125), f'{{y:{s.r} ÷ {n} = {s.x}}}')), text, done, True, did=s.whole())
     def chart(s, name):
         n = s.n; w = 'on a straight line' if s.W == 180 else 'around a point'
         full = fan(s.P, None, s.base, 140, [('#FBE1DE', '#FBE1DE')] * len(s.P), whole=D(s.W), full=s.W == 360, light=range(1, len(s.P)) if s.W == 180 else range(1, 9), big=150 if s.W == 180 else 58)

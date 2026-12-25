@@ -10,6 +10,7 @@ from decimals import summed
 def prob(s, done=0, pic=False):
     """prob of decops.py; a class with sum_() says itself what a tool reads"""
     p = prob_(s, done, pic)
+    if done: p['pic'] = svg(130, s.cards()[0][0][2])          # step 1 is ticked: its drawing, as on the first card of the chart
     if hasattr(s, 'sum_'): p['sum'] = list(s.sum_())
     return p
 

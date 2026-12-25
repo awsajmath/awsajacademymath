@@ -21,10 +21,11 @@ class AR(I):
     def what(s): return f'A square has sides of {s.C} {s.u}.' if s.C == s.R else f'A rectangle is {s.C} {s.u} long and {s.R} {s.u} wide.'
     def given(s): return s.what()
     def ask(s, draw): return f'{s.what()} Draw it. Label the sides. Find the area.' if draw else 'Find the area.'
-    def how(s): return [f'Read the sides: {s.C} {s.u} and [[{s.R}]] {s.u}', f'Multiply: {s.eq} = [[{s.num}]]', f'Unit: [[{s.sq_}]]']
-    def solve(s): return f'Solve: {s.eq} = [[{s.num}]] {s.sq_}'
+    def how(s): return [f'See 1 row: [[{s.C}]] squares', f'See all the rows: [[{s.R}]] rows', f'Multiply: {s.eq} = [[{s.num} {s.sq_}]]']
+    def did(s): return svg(130, s.rowsp(n=1))
+    def solve(s): return f'Solve it yourself: {s.eq} = [[{s.num}]] {s.sq_}'
     def say(s): return f'There are {s.R} rows of {s.C} squares. / I multiply {s.C} by {s.R}.'
-    def cv(s): return ([f'Make 1 row of {s.C} square tiles.', f'Make {s.R} equal rows.', f'Count in {s.C}s.'], [f'Draw a rectangle. Write {s.C} and {s.R} on the sides.', f'Draw {s.R} rows of {s.C} squares inside.', f'Multiply {s.eq}.'])
+    def cv(s): return ([f'Make 1 row of {s.C} square tiles.', f'Make {s.R} equal rows.', f'Count by {s.C}s.'], [f'Draw a rectangle. Write {s.C} and {s.R} on the sides.', f'Draw {s.R} rows of {s.C} squares inside.', f'Multiply {s.eq}.'])
     def tools(s): return times(s.C, s.R) + ([dict(k='array', rows=s.R, cols=s.C)] if s.C < 13 and s.R < 13 else [ex(s.eq)])
     def plain(s): return svg(130, rectp(s.C, s.R, s.u))
     def rowsp(s, H=124, lab=True, n=None):
@@ -47,8 +48,8 @@ class ASide(I):
     def given(s): return f'A rectangle has an area of {s.A} {s.sq_}. It is {s.C} {s.u} long.'
     def pgiven(s): return f'The area is {s.A} {s.sq_}.'
     def ask(s, draw): return f'{s.given()} Draw it. Label the sides. Find the width.' if draw else f'The area is {s.A} {s.sq_}. Find the width.'
-    def how(s): return [f'Think: {s.C} × ? = [[{s.A}]]', f'Divide: {s.A} ÷ {s.C} = [[{s.R}]]', f'Unit: [[{s.u}]]']
-    def solve(s): return f'Solve: {s.eq} = [[{s.R}]] {s.u}'
+    def how(s): return [f'Write what we know: {s.C} × ? = [[{s.A}]]', f'Divide: {s.A} ÷ {s.C} = [[{s.R}]]', f'Check: {s.C} × [[{s.R}]] = {s.A}. Width: [[{s.a}]]']
+    def solve(s): return f'Solve it yourself: {s.eq} = [[{s.R}]] {s.u}'
     def say(s): return f'The area is {s.A}. One row is {s.C}. / I divide {s.A} by {s.C}.'
     def cv(s): return ([f'Take {s.A} square tiles, or draw them.', f'Put {s.C} tiles in each row.', 'Count the rows.'], [f'Draw a rectangle. Write {s.C} on the long side.', f'Write {s.A} inside.', f'Think: {s.C} × ? = {s.A}.'])
     def tools(s): return ([tab(s.R, s.C)] if s.C < 13 and s.R < 13 else [share(s.A, s.C, s.R)]) + [dv(s.A, s.C, s.R)]
@@ -71,8 +72,9 @@ class Same(I):
     def pgiven(s): return 'A and B have the same area.'
     def ask(s, draw): return f'{s.given()} Draw B. Label the sides. Find the width of B.' if draw else 'A and B have the same area. Find the width of B.'
     def full(s, draw): return f'{s.a}. B is {s.C} {s.u} by {s.num} {s.u}.' if draw else s.a
-    def how(s): return [f'Area of A: {s.p} × {s.q} = [[{s.A}]]', f'B has the same area. Divide: {s.A} ÷ {s.C} = [[{s.num}]]', f'Unit: [[{s.u}]]']
-    def solve(s): return f'Solve: {s.p} × {s.q} = {s.A}, and {s.A} ÷ {s.C} = [[{s.num}]] {s.u}'
+    def did(s): return svg(160, s.two(H=160).replace('fill="#fff"', f'fill="{LB}"', 1))
+    def how(s): return [f'Find the area of A: {s.p} × {s.q} = [[{s.A}]]', f'Use the same area for B: {s.A} ÷ {s.C} = [[{s.num}]]', f'Check: {s.C} × [[{s.num}]] = {s.A}. Width: [[{s.a}]]']
+    def solve(s): return f'Solve it yourself: {s.p} × {s.q} = {s.A}, and {s.A} ÷ {s.C} = [[{s.num}]] {s.u}'
     def say(s): return f'The area of A is {s.A}. / B has the same area, so I divide {s.A} by {s.C}.'
     def cv(s): return ([f'Make A with square tiles: {s.q} rows of {s.p}.', f'Move the tiles. Put {s.C} in each row.', 'Count the new rows.'], ['Draw A on square paper. Count its squares.', f'Draw B with {s.C} squares in each row.', f'Stop at {s.A} squares.'])
     def tools(s): return ([tab(s.num, s.C)] if s.C < 13 else []) + [dv(s.A, s.C, s.num), ex(f'({s.p} × {s.q}) ÷ {s.C}')]
@@ -104,8 +106,9 @@ class Cnt(I):
     def dr(s): return (f'Draw a rectangle. Make {s_(len(s.r), "row")} of {s.r[0]} squares.' if s.rec else f'Start at the dot. Go {", ".join(dirs(s.v)[:-1])}, back to the dot.') + (f' {s.one}' if s.one else '')
     def pgiven(s): return s.one
     def dgiven(s): return s.dr()
-    def how(s): return ([f'Count the rows: [[{len(s.r)}]]', f'Count 1 row: [[{s.r[0]}]] squares', f'Multiply: {s.eq} = [[{s.num}]] {s.u}'] if s.rec else [f'Count each row: {", ".join(map(str, s.r[:-1]))}, [[{s.r[-1]}]]', f'Add: {s.eq} = [[{s.num}]]', f'Unit: [[{s.u}]]'])
-    def solve(s): return f'Solve: {s.eq} = [[{s.num}]] {s.u}'
+    def how(s): return ['Color inside: all the squares', *([f'Count the rows: [[{len(s.r)}]] rows of [[{s.r[0]}]]', f'Multiply: {s.eq} = [[{s.num}]] {s.u}'] if s.like.rec else [f'Count each row: {", ".join(map(str, s.r[:-1]))}, [[{s.r[-1]}]]', f'Add: {plus(s.r)} = [[{s.num}]] {s.u}'])]
+    def did(s): return svg(130, s.pp(f=YE))
+    def solve(s): return f'Solve it yourself: {s.eq} = [[{s.num}]] {s.u}'
     def say(s): return f'I count {len(s.r)} rows of {s.r[0]}. / I multiply.' if s.rec else 'I count the squares in each row. / Then I add the rows.'
     def cv(s): return (['Put 1 counter on each square.', 'Count the counters row by row.', 'Say the total and the unit.'], ['Write a number in each square.', 'Or write how many squares are in each row.', 'Add the rows.'])
     def tools(s): return ([geo(s.v, 'area', s.u.replace('square ', '') if s.u.startswith('square ') and s.u != 'square units' else ''), dict(k='array', rows=len(s.r), cols=s.r[0]), dict(k='equalgroups', groups=len(s.r), each=s.r[0], total=s.num)] if s.rec else [ex(s.eq)] + ([bars(s.r, a=s.num)] if len(s.r) < 5 else []))
@@ -116,7 +119,7 @@ class Cnt(I):
     def figs(s): return svg(150, onpaper(s.v, box=(3, 3, 214, 144))), svg(150, s.pp(120, color=stripes) + cap(f'{s.eq} = {s.num}', 142, z=17, lit=True))
     def show(s): return 'How many {y:squares} are inside?'
     def cards(s):
-        t = len(s.r); c = [('Look inside', 'Area is how many {y:squares} cover the shape.', s.pp(140, f=YE)), ('Count each row', f'There are {{b:{t} rows}} of {{o:{s.r[0]}}}.' if s.rec else f'The rows have {lst(s.r)} squares.', s.pp(140, color=stripes)), ('Multiply' if s.rec else 'Add', f'{s.eq} = {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.num}') + cap(s.u, 136, z=16))]
+        t = len(s.r); c = [('Color inside', 'Color all the {y:squares} inside. They are the area.', s.pp(140, f=YE)), ('Count the rows' if s.rec else 'Count each row', f'There are {{b:{t} rows}} of {{o:{s.r[0]}}}.' if s.rec else f'The rows have {lst(s.r)} squares.', s.pp(140, color=stripes)), ('Multiply' if s.rec else 'Add', f'{s.eq} = {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.num}') + cap(s.u, 136, z=16))]
         return c, 'Count every square 1 time. Do not count the lines around the shape.', (f'“{t} rows of {s.r[0]} make {s.num}. The area is {s.a}.”' if s.rec else f'“I count each row. {s.eq} is {s.num}. The area is {s.a}.”')
     def wrong(s): p = int(sum(lens(s.v))); return (f'{p} {s.u}', 'counted around the outside') if p != s.num and (s.num % 2) else (f'{s.num - s.r[-1]} {s.u}', 'missed the last row')
     def mine(s): return f'{s.eq} = {{y:{s.num}}}.'
@@ -137,18 +140,19 @@ class MoreA(I):
             if not x: break
             L.add(x); out.append(x)
         return out
-    def how(s): return [f'Count the shaded squares: [[{s.h}]]', f'Subtract: {s.N} {M} {s.h} = [[{s.num}]]', f'Shade [[{s.num}]] more squares']
+    def how(s): return [f'Count what is there: [[{s.h}]]', f'Count on: shade to [[{s.N}]]', f'Write how many more: [[{s.num}]]']
+    def did(s): return svg(130, s.pp(new=None))
     def say(s): return f'The shape has {s.h} squares now. / I count on to {s.N}.'
     def cv(s): return ([f'Put {s.h} square tiles in the shape.', f'Add tiles. Count on to {s.N}.', 'Count the new tiles.'], ['Number the shaded squares.', f'Go on numbering to {s.N}.', 'Color the new squares.'])
     def tools(s): return [bars([s.h, '?'], s.N, s.num), dict(k='partwhole', whole=s.N, parts=[s.h, '?'], answer=s.num)]
     def pp(s, H=130, new=False):
         P = Paper(9, 5, (3, 3, 214, H - 6)); q = [(c + 1, r + 1 if max(r for _, r in s.c) < 3 else r) for c, r in s.c]; d = 1 if max(r for _, r in s.c) < 3 else 0; e = [(c + 1, r + d) for c, r in s.extra()]
-        return ''.join(P.cell(*x, LB if new else '#CFCFCF') for x in q) + (''.join(P.cell(*x, LO) for x in e) if new else '') + P.lines() + (''.join(P.num(*x, i + 1) for i, x in enumerate(sorted(q, key=lambda x: (x[1], x[0])))) + ''.join(P.num(*x, s.h + i + 1, col=OR) for i, x in enumerate(e)) if new else '')
+        return ''.join(P.cell(*x, LB if new is not False else '#CFCFCF') for x in q) + (''.join(P.cell(*x, LO) for x in e) if new else '') + P.lines() + (''.join(P.num(*x, i + 1) for i, x in enumerate(sorted(q, key=lambda x: (x[1], x[0])))) if new is not False else '') + (''.join(P.num(*x, s.h + i + 1, col=OR) for i, x in enumerate(e)) if new else '')
     def art(s, draw): return svg(130, s.pp())
     def key(s): return svg(130, s.pp(new=True))
     def figs(s): return svg(150, s.pp(146)), svg(150, s.pp(118, True) + cap(f'{s.h} + {s.num} = {s.N}', 142, z=18, lit=True))
     def show(s): return f'Make an area of {{r:{s.N} {s.u}}}.'
-    def cards(s): return [('Count what is there', f'The shape has {{b:{s.h} squares}} now.', s.pp(140)), ('Count on', f'Count on from {{b:{s.h}}} to {{r:{s.N}}}. Shade each new square.', s.pp(140, True)), ('Write how many more', f'{{r:{s.N}}} {M} {{b:{s.h}}} = {{o:{s.num}}}. {{g:✓}}', big2(s.eq, f'= {s.num}'))], f'Do not shade {s.N} new squares. {s.h} are there already.', f'“I have {s.h} squares. I need {s.N}. I shade {s.num} more.”'
+    def cards(s): return [('Count what is there', f'The shape has {{b:{s.h} squares}} now.', s.pp(140, None)), ('Count on', f'Count on from {{b:{s.h}}} to {{r:{s.N}}}. Shade each new square.', s.pp(140, True)), ('Write how many more', f'{{r:{s.N}}} {M} {{b:{s.h}}} = {{o:{s.num}}}. {{g:✓}}', big2(s.eq, f'= {s.num}'))], f'Do not shade {s.N} new squares. {s.h} are there already.', f'“I have {s.h} squares. I need {s.N}. I shade {s.num} more.”'
 class MakeA(Cnt):
     """draw a shape with a given area"""
     title = 'Make the area'
@@ -173,7 +177,8 @@ class Cmp(I):
     def full(s, draw): return f'{s.a}. A has {s.x} {s.u}. B has {s.y} {s.u}.'
     def claim(s, a): return a
     def how(s): return [f'Count A: [[{s.x}]] squares', f'Count B: [[{s.y}]] squares', f'Compare: [[{s.win}]] has the {s.wd()} area']
-    def solve(s): return f'Count: A has [[{s.x}]] squares, B has [[{s.y}]]'
+    def did(s): return svg(130, s.two(col='A'))
+    def solve(s): return f'Solve it yourself: A has [[{s.x}]] squares, B has [[{s.y}]]'
     def cmp(s, ok): return s.how()[2] + ", not [[" + "AB".replace(s.win, "") + "]]"
     def say(s): return f'A has {s.x} squares. B has {s.y} squares. / I compare {s.x} and {s.y}.'
     def cv(s): return (['Put a counter on each square of A. Count them.', 'Do the same for B.', 'Match the counters 1 to 1.'], ['Number the squares in A.', 'Number the squares in B.', 'Compare the 2 last numbers.'])
@@ -181,14 +186,14 @@ class Cmp(I):
     def two(s, H=130, col=False):
         g = lambda v: (max(p[0] for p in v), max(p[1] for p in v)); (a, b), (c, d) = g(s.v), g(s.w); C = a + c + 3; R_ = max(b, d) + 1; P = Paper(C, R_, (3, 3, 214, H - 26)); o = ''; L = ''
         for v, dx, n, f in ((s.v, 1, 'A', LB), (s.w, a + 2, 'B', LO)):
-            h = g(v)[1]; dy = R_ - h; q = [(x + dx, y + dy - 0) for x, y in v]; f1, f2 = P.shape(q, f if col else '#E4E4E4'); o += f1; L += f2 + tx(round((P.X(dx) + P.X(dx + g(v)[0])) / 2, 1), round(P.Y(R_) + 18, 1), n, 17)
-            if col: L += ''.join(P.num(x + dx, y + dy, i + 1) for i, (x, y) in enumerate(sorted(inside(v), key=lambda p: (p[1], p[0]))))
+            h = g(v)[1]; dy = R_ - h; q = [(x + dx, y + dy - 0) for x, y in v]; on = col is True or col == n; f1, f2 = P.shape(q, f if on else '#E4E4E4'); o += f1; L += f2 + tx(round((P.X(dx) + P.X(dx + g(v)[0])) / 2, 1), round(P.Y(R_) + 18, 1), n, 17)
+            if on: L += ''.join(P.num(x + dx, y + dy, i + 1) for i, (x, y) in enumerate(sorted(inside(v), key=lambda p: (p[1], p[0]))))
         return o + P.lines() + L
     def plain(s): return svg(130, s.two())
     def key(s): return svg(130, s.two(col=True))
     def figs(s): return svg(150, s.two(148)), svg(150, s.two(124, True) + cap(f'{s.x} is {"greater" if s.x > s.y else "less"} than {s.y}', 145, z=17, lit=True))
     def show(s): return f'Which area is {{y:{s.wd()}}}?'
-    def cards(s): return [('Count A', f'A has {{b:{s.x} squares}}.', s.two(140, True)), ('Count B', f'B has {{o:{s.y} squares}}.', cap(f'A: {s.x}', 56, BL, 30) + cap(f'B: {s.y}', 104, OR, 30)), ('Compare', f'{s.x} is {"greater" if s.x > s.y else "less"} than {s.y}. {{y:{s.a}}}. {{g:✓}}', tx(110, 74, f'{s.x} {"&gt;" if s.x > s.y else "&lt;"} {s.y}', 34) + cap(s.win, 122, z=30, lit=True))], 'Do not look only at how long or how tall it is. Count the squares.', f'“A has {s.x} squares. B has {s.y} squares. {s.a}.”'
+    def cards(s): return [('Count A', f'A has {{b:{s.x} squares}}.', s.two(140, 'A')), ('Count B', f'B has {{o:{s.y} squares}}.', s.two(140, 'B')), ('Compare', f'{s.x} is {"greater" if s.x > s.y else "less"} than {s.y}. {{y:{s.a}}}. {{g:✓}}', tx(110, 74, f'{s.x} {"&gt;" if s.x > s.y else "&lt;"} {s.y}', 34) + cap(s.win, 122, z=30, lit=True))], 'Do not look only at how long or how tall it is. Count the squares.', f'“A has {s.x} squares. B has {s.y} squares. {s.a}.”'
     def wrong(s): l = lambda v: max(max(p) for p in v); o = 'AB'.replace(s.win, ''); return (f'{o} has the {s.wd()} area', 'looked at the longer shape, not the squares' if (l(s.v if o == 'A' else s.w) > l(s.v if o == 'B' else s.w)) == s.up else 'did not count the squares')
     def mine(s): return f'A has {{b:{s.x}}}. B has {{o:{s.y}}}. {{y:{s.a}}}.'
     def fix(s): return 'Count, then compare.'
@@ -203,7 +208,7 @@ class CmpDraw(I):
     def claim(s, a): return f'the area of B is {a}'
     def dgiven(s): return s.ask(1).replace(' What is the area of B?', '')
     def how(s): return [f'Count A: [[{s.x}]] squares', f'{"Add" if s.d > 0 else "Subtract"}: {s.eq} = [[{s.num}]]', f'Draw B with [[{s.num}]] squares']
-    def solve(s): return f'Solve: {s.eq} = [[{s.num}]] {s.u}'
+    def solve(s): return f'Solve it yourself: {s.eq} = [[{s.num}]] {s.u}'
     def say(s): return f'A has {s.x} squares. / I find {abs(s.d)} {"more" if s.d > 0 else "less"}.'
     cv = Cnt.cv
     def tools(s): return [bars([s.x, s.d], a=s.num) if s.d > 0 else bars([-s.d, '?'], s.x, s.num), ex(s.eq)]
@@ -228,16 +233,18 @@ class Part(I):
     def ask(s, draw):
         if draw: return f'{s.dgiven()} How many squares are there?' if not s.hide else f'A tray has {s.R} rows of {s.C} square tiles. Draw all the tiles. How many tiles are there?'
         return 'The first row and the first column are drawn. How many squares fill the rectangle?' if s.hide else 'How many squares are there in all?'
-    def how(s): return [f'Count the rows: [[{s.R}]]', f'Count the squares in 1 row: [[{s.C}]]', f'Add: {s.eq} = [[{s.num}]]']
-    def solve(s): return f'Solve: {s.eq} = [[{s.num}]]'
+    def how(s): return [f'Make the rows: draw lines to make [[{s.R}]] rows' if s.hide else f'See the rows: [[{s.R}]] rows', f'Make the columns: draw lines to make [[{s.C}]] columns' if s.hide else f'See the columns: [[{s.C}]] columns', f'Count the squares: {", ".join(str(s.C * (i + 1)) for i in range(s.R - 1))}, [[{s.num}]]']
+    def did(s): return svg(130, s.g(mode='rows' if s.hide else 'lit'))
+    def solve(s): return f'Solve it yourself: {s.eq} = [[{s.num}]]'
     def say(s): return f'There are {s.R} rows of {s.C}. / I add {s.C} for each row.'
     def cv(s): return ([f'Take square tiles. Make 1 row of {s.C}.', f'Make {s.R} rows. Leave no gaps.', 'Count all the tiles.'], [f'Draw a rectangle. Draw lines across to make {s.R} rows.', f'Draw lines down to make {s.C} columns.', 'Count the squares row by row.'])
     def tools(s): return [dict(k='array', rows=s.R, cols=s.C), dict(k='equalgroups', groups=s.R, each=s.C, total=s.R * s.C)]
     def g(s, H=130, mode='all', col=None, nums=False, sk=0):
         P = Paper(s.C, s.R, (6, 5, 208 - sk, H - 10)); o = ''.join(P.cell(c, r, col(c, r)) for r in range(s.R) for c in range(s.C)) if col else f'<rect x="{P.X(0)}" y="{P.Y(0)}" width="{s.C * P.s:.1f}" height="{s.R * P.s:.1f}" fill="#fff"/>'
         if mode == 'all': o += P.lines('#222', 1.6)
-        if mode == 'some': o += f'<path d="M{P.X(0)} {P.Y(1)}H{P.X(s.C)}M{P.X(1)} {P.Y(0)}V{P.Y(s.R)}' + ''.join(f'M{P.X(c)} {P.Y(0)}V{P.Y(1)}' for c in range(1, s.C)) + ''.join(f'M{P.X(0)} {P.Y(r)}H{P.X(1)}' for r in range(1, s.R)) + '" stroke="#222" stroke-width="1.8"/>'
-        if mode == 'rows': o += f'<path d="' + ''.join(f'M{P.X(0)} {P.Y(r)}H{P.X(s.C)}' for r in range(1, s.R)) + f'" stroke="{RE}" stroke-width="3"/>'
+        if mode == 'some' or s.hide and mode in ('rows', 'cols'): o += f'<path d="M{P.X(0)} {P.Y(1)}H{P.X(s.C)}M{P.X(1)} {P.Y(0)}V{P.Y(s.R)}' + ''.join(f'M{P.X(c)} {P.Y(0)}V{P.Y(1)}' for c in range(1, s.C)) + ''.join(f'M{P.X(0)} {P.Y(r)}H{P.X(1)}' for r in range(1, s.R)) + '" stroke="#222" stroke-width="1.8"/>'
+        if mode == 'lit': o += P.lines('#222', 1.6)
+        if mode in ('rows', 'lit'): o += f'<path d="' + ''.join(f'M{P.X(0)} {P.Y(r)}H{P.X(s.C)}' for r in range(1, s.R)) + f'" stroke="{RE}" stroke-width="3"/>'
         if mode == 'cols': o += f'<path d="' + ''.join(f'M{P.X(0)} {P.Y(r)}H{P.X(s.C)}' for r in range(1, s.R)) + f'" stroke="#222" stroke-width="1.6"/><path d="' + ''.join(f'M{P.X(c)} {P.Y(0)}V{P.Y(s.R)}' for c in range(1, s.C)) + f'" stroke="{RE}" stroke-width="3"/>'
         o += f'<rect x="{P.X(0)}" y="{P.Y(0)}" width="{s.C * P.s:.1f}" height="{s.R * P.s:.1f}" fill="none" stroke="#222" stroke-width="2.8"/>'
         if nums: o += ''.join(P.num(c, r, r * s.C + c + 1, z=min(20, P.s * .5)) for r in range(s.R) for c in range(s.C))
@@ -248,7 +255,7 @@ class Part(I):
     def key(s): return svg(130, s.g(col=stripes, nums=True))
     def figs(s): return svg(150, s.g(150, 'some' if s.hide else 'none')), svg(150, s.g(120, col=stripes, sk=30) + cap(f'{s.eq} = {s.num}', 143, z=18, lit=True))
     def show(s): return f'{{b:{s.R} rows}} and {{o:{s.C} columns}}'
-    def cards(s): return [('Make the rows', f'Draw lines {{r:across}}. Make {{b:{s.R} equal rows}}.', s.g(140, 'rows')), ('Make the columns', f'Draw lines {{r:down}}. Make {{o:{s.C} equal columns}}.', s.g(140, 'cols')), ('Count the squares', f'Count in {s.C}s: {", ".join(str(s.C * (i + 1)) for i in range(s.R - 1))}, {{y:{s.num}}}. {{g:✓}}', s.g(140, col=stripes, sk=30))], f'Do not add {s.R} and {s.C}. Count the squares in <b>every</b> row.', f'“{s.R} rows of {s.C} make {s.num}. There are {s.num} squares.”'
+    def cards(s): return [('Make the rows' if s.hide else 'See the rows', f'Draw lines {{r:across}}. Make {{b:{s.R} equal rows}}.' if s.hide else f'The {{r:red}} lines go across. They make {{b:{s.R} equal rows}}.', s.g(140, 'rows')), ('Make the columns' if s.hide else 'See the columns', f'Draw lines {{r:down}}. Make {{o:{s.C} equal columns}}.' if s.hide else f'The {{r:red}} lines go down. They make {{o:{s.C} equal columns}}.', s.g(140, 'cols')), ('Count the squares', f'Count by {s.C}s: {", ".join(str(s.C * (i + 1)) for i in range(s.R - 1))}, {{y:{s.num}}}. {{g:✓}}', s.g(140, col=stripes, sk=30))], f'Do not add {s.R} and {s.C}. Count the squares in <b>every</b> row.', f'“{s.R} rows of {s.C} make {s.num}. There are {s.num} squares.”'
     def wrong(s): return f'{s.R + s.C} squares', f'added {s.R} and {s.C}'
     def mine(s): return f'{s.eq} = {{y:{s.num}}}.'
     def fix(s): return 'Count every square.'
@@ -265,7 +272,8 @@ class Unit(I):
     def ask(s, draw): return f'Split the {dict(rect="rectangle", circle="circle", square="square")[s.sh]} into {s.n} equal parts. Shade 1 part. What fraction of the area is shaded?' if draw else 'What fraction of the area is shaded?'
     def fin(s, a=None): return f'{a or s.a} of the area is shaded'
     def claim(s, a): return f'{a} of the area is shaded'
-    def how(s): return [f'Count the equal parts: [[{s.n}]]', 'Count the shaded parts: [[1]]', f'Write the fraction: [[{s.a}]]']
+    def did(s): return ''
+    def how(s): return ['Check the parts: are they equal? [[Yes]]', f'Count the parts: [[{s.n}]]', f'Count the shaded part: write [[{s.a}]]']
     def say(s): return f'There are {s.n} equal parts. / 1 part is shaded.'
     def cv(s): return (['Take a sheet of paper.', f'Fold it into {s.n} equal parts.', 'Color 1 part.'], [f'Draw the shape. Split it into {s.n} equal parts.', 'Shade 1 part.', f'Write 1 on top and {s.n} at the bottom.'])
     def tools(s): return [dict(k='partition', shape={'rect': 'rectangle'}.get(s.sh, s.sh), parts=s.n, shade=1), dict(k='fractionbar', den=s.n, shaded=1)]
@@ -297,7 +305,7 @@ class Each(I):
     def fin(s, a=None): return f'Each part has {a or s.a}'
     def claim(s, a): return f'each part has {a}'
     def full(s, draw): return f'{s.a}. Each part is 1/{s.n} of the area.'
-    def how(s): return [f'Count the squares: [[{s.T}]]', f'Divide by {s.n}: {s.T} ÷ {s.n} = [[{s.num}]]', f'Each part is [[1/{s.n}]] of the area']
+    def how(s): return [f'Count the squares: [[{s.T}]]', f'Divide: {s.T} ÷ {s.n} = [[{s.num}]]', f'Draw the lines: 1 part is [[1/{s.n}]] of the area']
     def say(s): return f'The rectangle has {s.T} squares. / I share {s.T} into {s.n} equal parts.'
     def cv(s): return ([f'Take {s.T} square tiles.', f'Share them equally into {s.n} groups.', 'Count 1 group.'], [f'Draw {s.R} rows of {s.C} squares.', f'Draw lines to make {s.n} equal parts.', 'Count the squares in 1 part.'])
     def tools(s): return [share(s.T, s.n, s.num), dict(k='array', rows=s.n, cols=s.num) if s.num < 13 else ex(s.eq)]
@@ -326,7 +334,7 @@ def eqp(s, who, draw=False, done=0):
     """right() for Eq: "each part is 1/3 of the area" """
     c = ', '.join(map(str, s.q)); a = 'Yes' if s.ok_ else 'No'; y = f'{"Both" if s.n == 2 else "All " + str(s.n)} parts have {s.q[0]} squares.' if s.ok_ else 'The parts are not equal.'
     q = f'{who} splits this rectangle into {s.n} parts. {who} says each part is 1/{s.n} of the area. Is {who} right?' if not draw else f'{who} makes {s.n} parts: {lst(s.q)} squares. Draw the parts. {who} says each part is 1/{s.n} of the area. Is {who} right?'
-    p = P(q, [f'Count each part: {", ".join(map(str, s.q[:-1]))}, [[{s.q[-1]}]]', f'Are the parts equal? [[{a}]]', f'Say why: [[w|{y}]]'], (f'Yes. Each 1/{s.n} of the area has {s.num} squares.' if s.ok_ else f'No. {y} Equal parts have {s.num} squares.'), [share(s.T, s.n, s.num), ex(s.eq)], ('I count the squares in each part. / I check if they are the same.', f'Equal parts have [{s.num} squares]. / {who} is [{"right" if s.ok_ else "not right"}].'), (['Put counters on the squares of each part.', 'Count each part.', 'Compare the numbers.'], ['Write the number of squares in each part.', 'Compare the numbers.', 'Say equal or not equal.']), q=True, done=done)
+    p = P(q, [f'Count each part: {", ".join(map(str, s.q[:-1]))}, [[{s.q[-1]}]]', f'Compare: equal? [[{a}]]', f'Say why: [[w|{y}]]'], (f'Yes. Each 1/{s.n} of the area has {s.num} squares.' if s.ok_ else f'No. {y} Equal parts have {s.num} squares.'), [share(s.T, s.n, s.num), ex(s.eq)], ('I count the squares in each part. / I check if they are the same.', f'Equal parts have [{s.num} squares]. / {who} is [{"right" if s.ok_ else "not right"}].'), (['Put counters on the squares of each part.', 'Count each part.', 'Compare the numbers.'], ['Write the number of squares in each part.', 'Compare the numbers.', 'Say equal or not equal.']), q=True, done=done)
     p['sum'] = [f'{s.eq} = ?', str(s.num), f'{s.n} equal parts have {s.num} squares each. {who} is {"right" if s.ok_ else "not right"}.']; p['fig'] = [svg(150, s.g(150, not draw)), svg(150, s.g(120, col=True) + cap(f'{c}: {"equal" if s.ok_ else "not equal"}', 143, z=17, lit=True))]
     return art(p, svg(130, s.g(on=not draw)), svg(130, s.g(col=True)), f'{s.num} squares', not draw)
 def chE(s):
@@ -346,8 +354,9 @@ class Comp(I):
     def ok(s): return s.wide() and min(s.L) > 1 and poly(s.v, s.lab(), z=15, tight=True) is not None
     def ask(s, draw): return f'{s.dgiven()} Find the area.' if draw else 'Find the area.'
     def dgiven(s): return f'Start at the dot. Go {", ".join(dirs(s.v)[:-1])}, back to the dot. Each square is 1 {s.u}².'
-    def how(s): return [f'Split it. A: {s.A[0]} × {s.A[1]} = [[{s.pa}]]', f'B: {s.B[0]} × {s.B[1]} = [[{s.pb}]]', f'Add: {s.pa} + {s.pb} = [[{s.num}]] {s.u}²']
-    def solve(s): return f'Solve: {s.pa} + {s.pb} = [[{s.num}]] {s.u}²'
+    def how(s): return ['Split the shape: draw 1 line down. Write A and B', f'Find each area: A = {s.A[0]} × {s.A[1]} = [[{s.pa}]], B = {s.B[0]} × {s.B[1]} = [[{s.pb}]]', f'Add: {s.pa} + {s.pb} = [[{s.num}]] {s.u}²']
+    def did(s): return s.key()
+    def solve(s): return f'Solve it yourself: {s.pa} + {s.pb} = [[{s.num}]] {s.u}²'
     def say(s): return f'A is {s.pa} and B is {s.pb}. / I add the 2 areas.'
     def cv(s): return (['Cut the shape from square paper.', 'Cut it into 2 rectangles.', 'Find each area. Add them.'], ['Draw 1 line to split the shape.', 'Write A and B. Find the sides of each one.', 'Multiply 2 times. Then add.'])
     def tools(s): return [ex(s.eq)] + [bars([s.pa, s.pb], a=s.num)]
@@ -362,7 +371,7 @@ class Comp(I):
     def key(s): return svg(130, s.pc(col=True))
     def figs(s): return svg(150, s.pc(144)), svg(150, s.pc(118, True) + cap(f'{s.pa} + {s.pb} = {s.num}', 143, z=18, lit=True))
     def show(s): return f'{s.W} {s.u} long and {s.H} {s.u} tall, with 1 corner missing'
-    def cards(s): return [('Split the shape', 'Draw 1 line. Now there are 2 rectangles: {b:A} and {o:B}.', s.pc(136, True)), ('Find each area', f'{{b:A}}: {s.A[0]} × {s.A[1]} = {{b:{s.pa}}}. {{o:B}}: {s.B[0]} × {s.B[1]} = {{o:{s.pb}}}.', cap(f'A = {s.pa}', 56, BL, 28) + cap(f'B = {s.pb}', 104, OR, 28)), ('Add', f'{{b:{s.pa}}} + {{o:{s.pb}}} = {{y:{s.a}}}. {{g:✓}}', big2(f'{s.pa} + {s.pb}', f'= {s.a}'))], f'Do not multiply {s.W} × {s.H}. A corner is missing.', f'“I split the shape. A is {s.pa}. B is {s.pb}. In all, the area is {s.num} square {"centimeters" if s.u == "cm" else "meters"}.”'
+    def cards(s): return [('Split the shape', 'Draw 1 line down. Now there are 2 rectangles: {b:A} and {o:B}.', s.pc(136, True)), ('Find each area', f'{{b:A}}: {s.A[0]} × {s.A[1]} = {{b:{s.pa}}}. {{o:B}}: {s.B[0]} × {s.B[1]} = {{o:{s.pb}}}.', cap(f'A = {s.pa}', 56, BL, 28) + cap(f'B = {s.pb}', 104, OR, 28)), ('Add', f'{{b:{s.pa}}} + {{o:{s.pb}}} = {{y:{s.a}}}. {{g:✓}}', big2(f'{s.pa} + {s.pb}', f'= {s.a}'))], f'Do not multiply {s.W} × {s.H}. A corner is missing.', f'“I split the shape. A is {s.pa}. B is {s.pb}. In all, the area is {s.num} square {"centimeters" if s.u == "cm" else "meters"}.”'
     def wrong(s): return f'{s.W * s.H} {s.u}²', 'forgot that a corner is missing'
     def mine(s): return f'{{b:{s.pa}}} + {{o:{s.pb}}} = {{y:{s.num}}}.'
     def fix(s): return 'Split it into 2 rectangles.'
@@ -376,8 +385,9 @@ class Cut(Comp):
     def dgiven(s): return f'A rectangle is {s.W} {s.u} by {s.H} {s.u}. {"An" if s.x in (8, 11) else "A"} {s.x} {s.u} by {s.y} {s.u} corner is cut out. Draw it.'
     def pgiven(s): return 'A corner is cut out.'
     def blank(s): return ''
-    def how(s): return [f'Whole: {s.W} × {s.H} = [[{s.wh}]]', f'Corner: {s.x} × {s.y} = [[{s.ct}]]', f'Take away: {s.wh} {M} {s.ct} = [[{s.num}]] {s.u}²']
-    def solve(s): return f'Solve: {s.wh} {M} {s.ct} = [[{s.num}]] {s.u}²'
+    def how(s): return [f'Find the whole: {s.W} × {s.H} = [[{s.wh}]]', f'Find the corner: {s.x} × {s.y} = [[{s.ct}]]', f'Take it away: {s.wh} {M} {s.ct} = [[{s.num}]] {s.u}²']
+    def did(s): return svg(130, s.pc(col=True))
+    def solve(s): return f'Solve it yourself: {s.wh} {M} {s.ct} = [[{s.num}]] {s.u}²'
     def say(s): return f'The whole is {s.wh}. The corner is {s.ct}. / I take the corner away.'
     def cv(s): return (['Cut a rectangle from square paper.', 'Cut out the corner.', 'Take the corner squares away from the whole.'], ['Draw the whole rectangle.', 'Draw the corner. Shade it.', 'Whole take away corner.'])
     def tools(s): return [ex(s.eq), bars([s.ct, '?'], s.wh, s.num)]

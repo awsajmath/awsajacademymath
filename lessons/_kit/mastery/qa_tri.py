@@ -19,8 +19,9 @@ class Tri(I):
     def ask(s, draw): return f'{s.given()} Draw it. Find the area.' if draw else 'Find the area of the triangle.'
     def pg(s): return s.b <= 12 and s.h <= 10
     def blank(s): return svg(130, Paper(max(s.b + 2, 10), max(s.h + 1, 6)).lines()) if s.pg() else ''
-    def how(s): return [f'Rectangle around it: {s.b} × {s.h} = [[{s.r2}]]', f'The triangle is half: {s.r2} ÷ 2 = [[{s.num}]]', f'Unit: [[{s.un}]]']
-    def solve(s): return f'Solve: {s.eq} = [[{s.num}]] {s.un}'
+    def how(s): return [f'Find base and height: {s.b} and [[{s.h}]]', f'Draw the rectangle: {s.b} × {s.h} = [[{s.r2}]]', f'Take half: {s.r2} ÷ 2 = [[{s.num} {s.un}]]']
+    def did(s): return svg(130, s.pc(col=True))
+    def solve(s): return f'Solve it yourself: {s.eq} = [[{s.num}]] {s.un}'
     def say(s): return f'The rectangle around the triangle is {s.r2}. / The triangle is half of it.'
     def cv(s): return (['Cut a rectangle from paper.', 'Draw the triangle in it. Cut it out.', 'The pieces that are left cover the triangle.'], ['Draw the rectangle around the triangle.', f'Find its area: {s.b} × {s.h}.', 'Take half.'])
     def tools(s): return [ex(s.eq), share(s.r2, 2, s.num)] + ([geo(s.v, 'area', s.u)] if max(s.b, s.h) < 5 else [])
@@ -53,8 +54,9 @@ class TriMiss(I):
     def given(s): return f'A {"right " if s.t.rt() else ""}triangle has an area of {s.A} {s.un}. Its base is {s.b} {s.u}.'
     def pgiven(s): return f'The area is {s.A} {s.un}.'
     def ask(s, draw): return f'{s.given()} Draw it. Find the height.' if draw else f'The area is {s.A} {s.un}. Find the height.'
-    def how(s): return [f'Double the area: {s.A} × 2 = [[{s.A * 2}]]', f'Divide by the base: {s.A * 2} ÷ {s.b} = [[{s.h}]]', f'Unit: [[{s.u}]]']
-    def solve(s): return f'Solve: {s.eq} = [[{s.h}]] {s.u}'
+    def how(s): return [f'Double the area: {s.A} × 2 = [[{s.A * 2}]]', f'Divide by the base: {s.A * 2} ÷ {s.b} = [[{s.h}]]', f'Check: {s.b} × [[{s.h}]] ÷ 2 = {s.A}. Height: [[{s.a}]]']
+    def did(s): return svg(130, s.pc(True, rectg=True))
+    def solve(s): return f'Solve it yourself: {s.eq} = [[{s.h}]] {s.u}'
     def say(s): return f'The rectangle is 2 triangles: {s.A * 2}. / I divide {s.A * 2} by the base.'
     def cv(s): return (['Take 2 triangles that are the same.', 'Put them together to make a rectangle.', 'Find the side of the rectangle.'], ['Draw the triangle and the rectangle around it.', f'Write {s.A * 2} in the rectangle.', f'Think: {s.b} × ? = {s.A * 2}.'])
     def tools(s): return [ex(s.eq), share(s.A * 2, s.b, s.h)]
@@ -80,8 +82,9 @@ class Para(I):
     def ask(s, draw): return f'{s.given()} Draw it. Find the area.' if draw else 'Find the area of the parallelogram.'
     def pg(s): return s.b + 2 < 11 and s.h < 9
     def blank(s): return svg(130, Paper(13, 8).lines())
-    def how(s): return [f'Find the base and the height: {s.b} and [[{s.h}]]', f'Multiply: {s.eq} = [[{s.num}]]', f'Unit: [[{s.un}]]']
-    def solve(s): return f'Solve: {s.eq} = [[{s.num}]] {s.un}'
+    def how(s): return [f'Find base and height: {s.b} and [[{s.h}]]', 'See the rectangle: move the triangle', f'Multiply: {s.eq} = [[{s.num} {s.un}]]']
+    def did(s): return svg(130, s.pc(col=True))
+    def solve(s): return f'Solve it yourself: {s.eq} = [[{s.num}]] {s.un}'
     def say(s): return f'The base is {s.b} and the height is {s.h}. / I multiply base by height.'
     def cv(s): return (['Cut a parallelogram from paper.', 'Cut along the height. Slide the triangle to the other end.', 'Now it is a rectangle.'], ['Draw the height. It makes a square corner with the base.', 'Move the triangle to the other side.', f'Multiply {s.eq}.'])
     def tools(s): return times(s.b, s.h) + [ex(s.eq)]
@@ -111,7 +114,8 @@ class ParaMiss(Para):
     def __init__(s, b, h, d, kind, u='cm'): super().__init__(b, h, d, u); s.kind = kind; s.A = s.num; s.kn = b if kind == 'h' else h; s.num = h if kind == 'h' else b; s.a = f'{s.num} {u}'; s.eq = f'{s.A} ÷ {s.kn}'; s.noun = 'height' if kind == 'h' else 'base'; s.sl = 0; s.kw = 'base' if kind == 'h' else 'height'
     def given(s): return f'A parallelogram has an area of {s.A} {s.un}. The {s.kw} is {s.kn} {s.u}.'
     def ask(s, draw): return f'{s.given()} Draw it. Find the {s.noun}.' if draw else f'The area is {s.A} {s.un}. Find the {s.noun}.'
-    def how(s): return [f'Think: {s.kn} × ? = [[{s.A}]]', f'Divide: {s.A} ÷ {s.kn} = [[{s.num}]]', f'Unit: [[{s.u}]]']
+    def how(s): return [f'Write what we know: {s.kn} × ? = [[{s.A}]]', f'Divide: {s.A} ÷ {s.kn} = [[{s.num}]]', f'Check: {s.kn} × [[{s.num}]] = {s.A}. {s.noun.capitalize()}: [[{s.a}]]']
+    def did(s): return I.did(s)
     def say(s): return f'Base times height is {s.A}. / I divide {s.A} by the {s.kw}.'
     def tools(s): return ([tab(s.num, s.kn)] if max(s.num, s.kn) < 13 else []) + [dv(s.A, s.kn, s.num), ex(s.eq)]
     def plain(s): return svg(130, s.pc(q='?'))
@@ -134,11 +138,12 @@ class Half(I):
     def ok(s): return s.y % 2 == 0 and s.y > 0 and s.x > 0
     def ask(s, draw): return f'{s.words} Count the squares. Find the area.' if draw else 'Each square is 1 ' + s.u + '. Find the area.'
     def dgiven(s): return s.words
-    def how(s): return [f'Whole squares: [[{s.x}]]', f'Half squares: {s.y}. They make [[{s.y // 2}]] whole squares', f'Add: {s.eq} = [[{s.num}]] {s.u}']
-    def solve(s): return f'Solve: {s.x} + {s.y // 2} = [[{s.num}]] {s.u}'
+    def how(s): return [f'Count whole squares: [[{s.x}]]', f'Count half squares: {s.y} halves make [[{s.y // 2}]]', f'Add: {s.eq} = [[{s.num}]] {s.u}']
+    def solve(s): return f'Solve it yourself: {s.x} + {s.y // 2} = [[{s.num}]] {s.u}'
     def say(s): return f'There are {s.x} whole squares and {s.y} half squares. / 2 halves make 1 whole.'
     def cv(s): return (['Cut the shape from square paper.', 'Cut off the half squares.', 'Put 2 halves together to make 1 whole.'], ['Number the whole squares.', 'Mark each half square with a dot.', 'Join the halves in pairs.'])
     def tools(s): return [ex(f'{s.x} + {s.y} ÷ 2'), bars([s.x, s.y // 2], a=s.num)]
+    def did(s): return svg(130, s.pp(nums=True))
     def pp(s, H=130, col=False, nums=False, empty=False, dots=False):
         W = max(p[0] for p in s.v); h = max(p[1] for p in s.v); P = Paper(max(W + 2, 8), max(h + 2, 5), (3, 3, 214, H - 6)); v = [(a + 1, b + 1) for a, b in s.v]
         if empty: return P.lines()
@@ -169,9 +174,10 @@ class HalfRect(Tri):
     title = 'Half of the rectangle'
     def ask(s, draw): return f'{s.given()} Draw it on the squares. Find the area.' if draw else 'Each square is 1 square cm. Find the area of the triangle.'
     def pgiven(s): return 'Each square is 1 square cm.'
-    def how(s): return [f'Rectangle around it: {s.h} rows of {s.b} = [[{s.r2}]]', f'The triangle is half: {s.r2} ÷ 2 = [[{s.num}]]', f'Unit: [[{s.un}]]']
+    def how(s): return ['Draw the rectangle around the triangle', f'Count its squares: {s.h} rows of {s.b} = [[{s.r2}]]', f'Take half: {s.r2} ÷ 2 = [[{s.num} {s.un}]]']
+    def did(s): return svg(130, s.pp(col='r'))
     def pp(s, H=130, col=False):
-        P = Paper(max(s.b + 2, 8), max(s.h + 2, 5), (3, 3, 214, H - 6)); a, b = P.shape([(x + 1, y + 1) for x, y in s.v], LB if col else '#E4E4E4'); return a + P.lines() + b + (f'<rect x="{P.X(1)}" y="{P.Y(1)}" width="{s.b * P.s:.1f}" height="{s.h * P.s:.1f}" fill="none" stroke="{RE}" stroke-width="2.6" stroke-dasharray="6 4"/>' if col else '')
+        P = Paper(max(s.b + 2, 8), max(s.h + 2, 5), (3, 3, 214, H - 6)); a, b = P.shape([(x + 1, y + 1) for x, y in s.v], LB if col is True else '#E4E4E4'); return a + P.lines() + b + (f'<rect x="{P.X(1)}" y="{P.Y(1)}" width="{s.b * P.s:.1f}" height="{s.h * P.s:.1f}" fill="none" stroke="{RE}" stroke-width="2.6" stroke-dasharray="6 4"/>' if col else '')
     def plain(s): return svg(130, s.pp())
     def blank(s): return svg(130, Paper(max(s.b + 2, 8), max(s.h + 2, 5)).lines())
     def key(s): return svg(130, s.pp(col=True))
@@ -209,11 +215,12 @@ class Est(I):
     def claim(s, a): return f'the area is about {a}'
     def pgiven(s): return 'Each square is 1 cm².'
     def dgiven(s): return f'Draw a curved shape with {s.x} whole squares and {s.y} part squares.'
-    def how(s): return [f'Whole squares: [[{s.x}]]', f'Part squares: {s.y}. Half of {s.y} is [[{s.y // 2}]]', f'Add: {s.eq} = about [[{s.num}]] cm²']
-    def solve(s): return f'Solve: {s.x} + half of {s.y} = [[{s.num}]] cm²'
+    def how(s): return [f'Count whole squares: [[{s.x}]]', f'Count part squares: half of {s.y} is [[{s.y // 2}]]', f'Add: {s.eq} = about [[{s.num}]] cm²']
+    def solve(s): return f'Solve it yourself: {s.x} + half of {s.y} = [[{s.num}]] cm²'
     def say(s): return f'I count {s.x} whole squares and {s.y} part squares. / 2 part squares make about 1 whole.'
     def cv(s): return (['Put 1 counter on each whole square.', 'Use a new color for the part squares.', 'Take away half of the new counters. Count what is left.'], ['Number the whole squares.', 'Put a dot in each part square.', 'Count 2 dots as 1.'])
     def tools(s): return [ex(f'{s.x} + {s.y} ÷ 2'), dict(k='partwhole', whole='?', parts=[s.x, s.y // 2], answer=s.num)]
+    def did(s): return svg(130, s.pp(pts=True))
     def pp(s, H=130, col=False, pts=False, empty=False):
         P = Paper(s.C + 2, s.R + 2, (3, 3, 214, H - 6)); q = f'<polygon points="{P.pts([(a + 1, b + 1) for a, b in s.v])}"'
         if empty: return P.lines()
@@ -236,7 +243,7 @@ class EstM(Est):
     def full(s, draw): return f'About {s.a}.'
     def ask(s, draw): return f'Draw a lake that covers about {s.n} squares on this map. Each square is 100 m². Estimate the area of the lake.' if draw else 'This is a lake on a map. Each square is 100 m². Estimate the area of the lake.'
     def fin(s, a=None): return f'The lake is about {a or s.a}'
-    def how(s): return [f'Whole squares: {s.x}. Half of {s.y} parts: [[{s.y // 2}]]', f'Squares in all: {s.x} + {s.y // 2} = [[{s.n}]]', f'Multiply: {s.n} × 100 = [[{s.num:,}]] m²']
+    def how(s): return [f'Count whole squares: [[{s.x}]]', f'Add half of the parts: {s.x} + [[{s.y // 2}]] = [[{s.n}]]', f'Multiply: {s.n} × 100 = [[{s.num:,}]] m²']
     def say(s): return f'The lake covers about {s.n} squares. / Each square is 100, so I multiply by 100.'
     def sq(s): return f'{s.n} × 100 = ?'
     def tools(s): return [ex(s.eq), dict(k='pvchart', num=str(s.n), op='×', by=100), dict(k='barmodel', mode='equal', groups=s.n, each=100, total='?', answer=s.num)][:1] + [dict(k='column', op='×', a='100', b=str(s.n), mode='steps')]
@@ -259,8 +266,9 @@ class Sq1(I):
     def pgiven(s): return 'This is 1 square unit.'
     def dgiven(s): return f'This is 1 square unit. Shade a rectangle {s.a_}/{s.b} unit by {s.c}/{s.d} unit.'
     def ask(s, draw): return f'{s.dgiven() if draw else s.pgiven()} Find the shaded area.'
-    def how(s): return [f'Shaded parts: {s.a_} × {s.c} = [[{s.n}]]', f'All the parts: {s.b} × {s.d} = [[{s.m}]]', f'Area: {s.eq} = [[{s.a}]]']
-    def solve(s): return f'Solve: {s.eq} = [[{s.a}]]'
+    def did(s): return ''
+    def how(s): return [f'Look at the parts: {s.b} × {s.d} = [[{s.m}]] parts', f'Count the shaded parts: {s.a_} × {s.c} = [[{s.n}]]', f'Multiply: {s.eq} = [[{s.a}]]']
+    def solve(s): return f'Solve it yourself: {s.eq} = [[{s.a}]]'
     def say(s): return f'{s.n} parts are shaded. There are {s.m} parts in all. / I multiply the tops and the bottoms.'
     def cv(s): return ([f'Take a square of paper. Fold it into {s.b} equal parts one way.', f'Fold it into {s.d} equal parts the other way.', 'Color the rectangle. Count the parts.'], [f'Draw a square. Draw lines down: {s.b} equal parts.', f'Draw lines across: {s.d} equal parts.', f'Shade {s.a_} by {s.c} parts.'])
     def tools(s): return [dict(k='areamodel', mode='fraction', a=f'{s.a_}/{s.b}', b=f'{s.c}/{s.d}'), dict(k='paperfold', shape='square', cols=s.b, shadeCols=s.a_, rows=s.d, shadeRows=s.c)]
@@ -279,7 +287,7 @@ class Sq1(I):
     def show(s): return f'{{b:{s.a_}/{s.b} unit}} by {{o:{s.c}/{s.d} unit}}'
     def cards(s):
         E = eq(66, [(0, s.a_, s.b, BL), '×', (0, s.c, s.d, OR), '=', (0, s.n, s.m, '#111', YE, YE)], 25)
-        return [('Look at the parts', f'The square is cut into {s.b} by {s.d} parts. That is {{r:{s.m} parts}}.', s.pc(140, shade=False)), ('Count the shaded parts', f'{{b:{s.a_}}} by {{o:{s.c}}} parts are shaded. That is {{y:{s.n} parts}}.', s.pc(140, col=True)), ('Multiply', f'Multiply the tops. Multiply the bottoms. {{g:✓}}', E)], 'Do not add the fractions. For area we multiply.', f'“{s.n} out of {s.m} parts are shaded. The area is {s.n} over {s.m} of a square unit.”'
+        return [('Look at the parts', f'The square is cut into {s.b} by {s.d} parts. That is {{r:{s.m} parts}}.', s.pc(140, shade=False)), ('Count the shaded parts', f'{{b:{s.a_}}} by {{o:{s.c}}} parts are shaded. That is {{y:{s.n} parts}}.', s.pc(140).replace('#BDBDBD', YE)), ('Multiply', f'Multiply the tops. Multiply the bottoms. {{g:✓}}', E)], 'Do not add the fractions. For area we multiply.', f'“{s.n} out of {s.m} parts are shaded. The area is {s.n} over {s.m} of a square unit.”'
     def wrong(s): return f'{s.a_ + s.c}/{s.b + s.d}', 'added the fractions'
     def mine(s): return f'{s.eq} = {s.a}.'
     def fix(s): return 'Multiply for the area.'
@@ -294,8 +302,8 @@ class FR(I):
     def full(s, draw): return f'{s.a}.{s.tail()}'
     def given(s): return f'A rectangle is {fl(s.x)} {s.u} long and {fl(s.y)} {s.u} wide.'
     def ask(s, draw): return f'{s.given()} Draw it. Label the sides. Find the area.' if draw else 'Find the area.'
-    def how(s): return ([f'Change {fl(s.x)} to a fraction: [[{s.i(s.x)}]]'] if s.x > 1 else [f'Write: {s.i(s.x)} × [[{s.i(s.y)}]]']) + [f'Multiply: {s.eq} = [[{s.num}]]', f'Unit: [[{s.u}²]]']
-    def solve(s): return f'Solve: {s.eq} = [[{s.num}]] {s.u}²'
+    def how(s): return ([f'Write the sides: [[{s.i(s.x)}]] and {s.i(s.y)}'] if s.x > 1 else [f'Write the sides: {s.i(s.x)} and [[{s.i(s.y)}]]']) + [f'Multiply: {s.eq} = [[{s.num}]]', f'Write the unit: [[{s.u}²]]']
+    def solve(s): return f'Solve it yourself: {s.eq} = [[{s.num}]] {s.u}²'
     def say(s): return 'Area is length times width. / I multiply the tops and the bottoms.'
     def cv(s): return (['Draw a big square on paper. It is 1 by 1.', 'Fold it to make the 2 sides.', 'Color the rectangle. Count the parts.'], ['Draw the rectangle. Write the 2 sides.', 'Write a multiplication.', 'Multiply the tops. Multiply the bottoms.'])
     def tools(s): return [dict(k='areamodel', mode='fraction', a=fl(s.x), b=fl(s.y))] + ([dict(k='paperfold', shape='square', cols=s.x.denominator, shadeCols=s.x.numerator, rows=s.y.denominator, shadeRows=s.y.numerator)] if s.x < 1 else [])

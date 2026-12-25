@@ -13,7 +13,7 @@ class Jmp(G):
     def lv(s): return s.A
     def key(s): return (min(s.A, s.B), max(s.A, s.B)) if s.o == '+' else (s.A, s.B)
     def show(s): return s.e
-    def how(s): return ([f'{s.A} needs [[{s.x}]] to make {s.T}.', f'Split {s.B}: [[{s.x}]] and [[{s.y}]]', f'{s.T} + {s.y} = [[{s.a}]]'] if s.o == '+' else [f'Take away to get to {s.T}: {s.A} {M} [[{s.x}]] = {s.T}', f'Split {s.B}: [[{s.x}]] and [[{s.y}]]', f'{s.T} {M} {s.y} = [[{s.a}]]'])
+    def how(s): return ([f'Make {s.T}: {s.A} + [[{s.x}]] = {s.T}', f'Split the {s.B}: [[{s.x}]] and [[{s.y}]]', f'Add what is left: {s.T} + {s.y} = [[{s.a}]]'] if s.o == '+' else [f'Get to {s.T}: {s.A} {M} [[{s.x}]] = {s.T}', f'Split the {s.B}: [[{s.x}]] and [[{s.y}]]', f'Take away what is left: {s.T} {M} {s.y} = [[{s.a}]]'])
     def say(s): return f'{s.A} needs {s.x} to make {s.T}. / Then I add the other {s.y}.' if s.o == '+' else f'I take away {s.x} to get to {s.T}. / Then I take away {s.y} more.'
     def cv(s):
         w = ('Add', 'Jump') if s.o == '+' else ('Take away', 'Jump back'); return ([f'Make {s.A} with counters or base 10.', f'{w[0]} {s.x} to get to {s.T}.', f'{w[0]} {s.y} more.'], [f'Draw a number line. Start at {s.A}.', f'{w[1]} {s.x} to {s.T}.', f'{w[1]} {s.y} more.'])
@@ -25,7 +25,6 @@ class Jmp(G):
         x = [34, 112, 186] if s.o == '+' else [186, 112, 34]; v = [s.A, s.T, s.r]; k = 1 if s.o == '+' else -1; o = f'<path d="M8 {y}H212" stroke="#222" stroke-width="2.2"/>'
         for i in range(j + 1): o += f'<path d="M{x[i]} {y - 7}v14" stroke="#222" stroke-width="2.2"/>' + (hl(x[i] - 18, y + 11, 36, 25) if i == j and i else '') + tx(x[i], y + 31, v[i], 20, BL if not i else '#111') + (arc(x[i - 1] + 4 * k, x[i] - 2 * k, y - 9, True, S(s.o) + str([0, s.x, s.y][i]), RE if i == 1 else OR) if i else '')
         return o
-    def pic1(s): return s.line(1)
     def figs(s): return s.line(0), s.line(2)
     def cards(s):
         A, B, x, y, T_ = s.A, s.B, s.x, s.y, s.T; p = s.o == '+'
@@ -47,7 +46,8 @@ class Ten(G):
     def res(s): return divmod(s.r, 10)
     def how(s):
         t, n = s.res(); f = '+' if s.o == '+' else M
-        return [f'Tens: {s.t} {f} {s.k} = [[{t}]] {"ten" if t == 1 else "tens"}', f'The ones stay: [[{n}]]', f'Write the number: [[{s.a}]]'] if s.u == 10 else [f'Ones: {s.n} {f} {s.B} = [[{n}]]', f'The tens stay: [[{t}]] {"ten" if t == 1 else "tens"}', f'Write the number: [[{s.a}]]']
+        w = 'Add' if s.o == '+' else 'Subtract'; look = f'Look at the numbers: {s.B} is [[{s.k}]] ' + ('ten' if s.u == 10 else 'one') + 's' * (s.k > 1)
+        return [look, f'{w} the tens: {s.t} {f} {s.k} = [[{t}]]', f'Keep the ones: {s.e} = [[{s.a}]]'] if s.u == 10 else [look, f'{w} the ones: {s.n} {f} {s.B} = [[{n}]]', f'Keep the tens: {s.e} = [[{s.a}]]']
     def say(s): return (f'{s.B} is {s_(s.k, "ten")}. / Only the tens change.') if s.u == 10 else f'{s.B} is {s_(s.B, "one")}. / Only the ones change.'
     def cv(s): w = 'Add' if s.o == '+' else 'Take away'; n = s_(s.k, 'ten' if s.u == 10 else 'one'); return ([f'Make {s.A} with base 10.', f'{w} {n}.', 'Count the tens and the ones.'], [f'Draw {s_(s.t, "ten")} and {s_(s.n, "one")}.', f'{"Draw" if s.o == "+" else "Cross out"} {n}{" more" if s.o == "+" else ""}.', 'Count the tens and the ones.'])
     def tools(s): return [b10(s.A, s.B, s.o), nl([s.A] + [s.A + (10 if s.o == '+' else -10) * i for i in range(1, s.k + 1)]) if s.u == 10 else nl([s.A, s.r]), dict(k='pvchart', cols=['T', 'O'], digits=str(s.A)) if s.k == 1 and s.u == 10 else col(s.o, s.A, s.B)]
@@ -57,7 +57,7 @@ class Ten(G):
     def figs(s): return s.pic(False, 16), s.pic(True, 16)
     def cards(s):
         t, n = s.res(); f = '+' if s.o == '+' else M; T_ = s.u == 10
-        return [('Look at the numbers', f'{{b:{s.A}}} is {s_(s.t, "ten")} and {s_(s.n, "one")}. {{o:{s.B}}} is {s_(s.k, "ten" if T_ else "one")}.', s.pic()), (f'{"Add" if s.o == "+" else "Subtract"} the {"tens" if T_ else "ones"}', (f'{{b:{s.t} tens}} {f} {{o:{s_(s.k, "ten")}}} = {{y:{s_(t, "ten")}}}.' if T_ else f'{{b:{s.n}}} {f} {{o:{s.B}}} = {{y:{n}}}.'), cols([str(s.A), f'{s.B:>2}', f'{t} ' if T_ else f' {n}'], f, names='TO', x=76, lit=(0,) if T_ else (1,))),
+        return [('Look at the numbers', f'{{b:{s.A}}} is {s_(s.t, "ten")} and {s_(s.n, "one")}. {{o:{s.B}}} is {s_(s.k, "ten" if T_ else "one")}.', s.pic(s.o == '+')), (f'{"Add" if s.o == "+" else "Subtract"} the {"tens" if T_ else "ones"}', (f'{{b:{s_(s.t, "ten")}}} {f} {{o:{s_(s.k, "ten")}}} = {{y:{s_(t, "ten")}}}.' if T_ else f'{{b:{s.n}}} {f} {{o:{s.B}}} = {{y:{n}}}.'), cols([str(s.A), f'{s.B:>2}', f'{t} ' if T_ else f' {n}'], f, names='TO', x=76, lit=(0,) if T_ else (1,)) if s.o == '+' else s.pic()),
                 (f'Keep the {"ones" if T_ else "tens"}', f'The {"ones" if T_ else "tens"} stay the same: {{y:{n if T_ else t}}}. The answer is {{y:{s.a}}}. {{g:✓}}', cols([str(s.A), f'{s.B:>2}', f'{s.r:>2}'], f, names='TO', x=76, lit=(1,) if T_ else (0,)))], f'{s.B} is {s_(s.k, "ten" if T_ else "one")}. Do not change the {"ones" if T_ else "tens"}.', f'“The {"ones" if T_ else "tens"} stay the same. {s.e} = {s.a}.”'
     fix = 'Look at the places.'
     def wrong(s):
@@ -83,24 +83,23 @@ class Col(G):
     def show(s): return s.e
     def how(s):
         t, n = divmod(s.r, 10)
-        if s.o == '+': return [f'Ones: {s.n} + {s.m} = [[{s.n + s.m}]]', f'Tens: {s.t} + {s.u}' + (' + {r:1}' if s.x else '') + f' = [[{t}]]', f'Write: {s.e} = [[{s.a}]]']
-        return ([f'Exchange 1 ten: [[{s.n + 10}]] ones', f'Ones: {s.n + 10} {M} {s.m} = [[{n}]]', f'Tens: {{r:{s.t - 1}}} {M} {s.u} = [[{t}]]', f'Write: {s.e} = [[{s.a}]]'] if s.x else [f'Ones: {s.n} {M} {s.m} = [[{n}]]', f'Tens: {s.t} {M} {s.u} = [[{t}]]', f'Write: {s.e} = [[{s.a}]]'])
+        if s.o == '+': return [f'Make both numbers: {s.A} and {s.B}', f'Add the ones: {s.n} + {s.m} = [[{s.n + s.m}]]', f'Add the tens: {s.t} + {s.u}' + (' + {r:1}' if s.x else '') + f' = [[{t}]], so [[{s.a}]]']
+        return ([f'Exchange 1 ten: [[{s.n + 10}]] ones', f'Subtract the ones: {s.n + 10} {M} {s.m} = [[{n}]]', f'Subtract the tens: {{r:{s.t - 1}}} {M} {s.u} = [[{t}]], so [[{s.a}]]'] if s.x else [f'Make the first number: [[{s.A}]]', f'Subtract the ones: {s.n} {M} {s.m} = [[{n}]]', f'Subtract the tens: {s.t} {M} {s.u} = [[{t}]], so [[{s.a}]]'])
     def say(s): return ('I add the ones first.' + (' / 10 ones make 1 ten.' if s.x else ' / Then I add the tens.')) if s.o == '+' else (f'{s.n} is not enough to take away {s.m}. / I exchange 1 ten for 10 ones.' if s.x else 'I subtract the ones first. / Then I subtract the tens.')
     def cv(s):
         f = lambda v: f'{s_(v // 10, "ten")} and {s_(v % 10, "one")}'; X = ['Exchange 10 ones for 1 ten.'] if s.x and s.o == '+' else ['Exchange 1 ten for 10 ones.'] if s.x else []
         return ([f'Make {s.A}: {f(s.A)}.', *([f'Make {s.B}: {f(s.B)}.'] + X if s.o == '+' else X + [f'Take away {f(s.B)}.']), 'Count the tens and the ones.'], ['Draw a T O chart.', f'Write {s.A} and {s.B} in the chart.', f'{"Add" if s.o == "+" else "Subtract"} the ones, then the tens.'])
     def tools(s): return [b10(s.A, s.B, s.o), col(s.o, s.A, s.B), bar(mode='partwhole', whole='?', parts=[s.A, s.B], answer=s.r) if s.o == '+' else bar(mode='partwhole', whole=s.A, parts=[s.B, '?'], answer=s.r)]
-    def pic1(s): return colm(s.o, s.A, s.B, 1 if not (s.x and s.o == '-') else 0, s.x)
     def figs(s): return colm(s.o, s.A, s.B), colm(s.o, s.A, s.B, 2, s.x)
     def bl(s):
         if s.o == '+': return blocks(26, [(s.t, s.n, B5), (s.u, s.m, O5)], gap=20)
-        return blocks(26, [(s.t - 1, s.n + 10, B5, 0, 0, f'{s.t - 1} tens, {s.n + 10} ones')] if s.x else [(s.t, s.n, B5, s.u, s.m, f'{s.A} {M} {s.B}')])
+        return blocks(26, [(s.t - 1, s.n + 10, B5, 0, 0, f'{s.t - 1} tens, {s.n + 10} ones')] if s.x else [(s.t, s.n, B5)])
     def cards(s):
         t, n = divmod(s.r, 10); A, B = s.A, s.B; dn = n if s.n + s.m > 9 else s.n + s.m
         if s.o == '+' and s.x: return [('Make both numbers', f'{{b:{A}}} and {{o:{B}}}. Put {{y:ones under ones}}.', s.bl()), ('Add the ones', f'{s.n} + {s.m} = {s.n + s.m}. That is {{r:1 ten}} and {s_(n, "one")}. Write {{y:{n}}}.', colm('+', A, B, 1, True)), ('Add the tens', f'{s.t} + {s.u} + {{r:1}} = {{y:{t}}}. The answer is {s.a}. {{g:✓}}', colm('+', A, B, 2, True))], f'Do not write {s.n + s.m} in the ones. One box holds one digit.', f'“{s.n + s.m} ones make 1 ten and {s_(n, "one")}.”'
         if s.o == '+': return [('Make both numbers', f'{{b:{A}}} and {{o:{B}}}. Put {{y:ones under ones}}.', s.bl()), ('Add the ones', f'{s.n} + {s.m} = {{y:{n}}}. Write it under the ones.', colm('+', A, B, 1)), ('Add the tens', f'{s.t} + {s.u} = {{y:{t}}}. The answer is {s.a}. {{g:✓}}', colm('+', A, B, 2))], 'Add ones with ones. Add tens with tens.', f'“Ones first, then tens. {s.e} = {s.a}.”'
         if s.x: return [('Exchange 1 ten', f'{{b:{s.n}}} is not enough to take away {{o:{s.m}}}. Exchange {{r:1 ten for 10 ones}}.', s.bl()), ('Subtract the ones', f'Now there are {{r:{s.n + 10} ones}}. {s.n + 10} {M} {s.m} = {{y:{n}}}.', colm('-', A, B, 1, True)), ('Subtract the tens', f'{{r:{s.t - 1}}} {M} {s.u} = {{y:{t}}}. The answer is {s.a}. {{g:✓}}', colm('-', A, B, 2, True))], f'Do not turn it around: {s.m} {M} {s.n}. The top number is what we have.', f'“{s.n} is not enough. I exchange 1 ten.”'
-        return [('Make the first number', f'Make {{b:{A}}}. Cross out {{o:{s_(s.u, "ten")} and {s_(s.m, "one")}}}.', s.bl()), ('Subtract the ones', f'{s.n} {M} {s.m} = {{y:{n}}}. Write it under the ones.', colm('-', A, B, 1)), ('Subtract the tens', f'{s.t} {M} {s.u} = {{y:{t}}}. The answer is {s.a}. {{g:✓}}', colm('-', A, B, 2))], f'Do not make {B} too. We take {B} out of {A}.', f'“Ones first, then tens. {s.e} = {s.a}.”'
+        return [('Make the first number', f'Make {{b:{A}}}. We take {{o:{B}}} out of it.', s.bl()), ('Subtract the ones', f'{s.n} {M} {s.m} = {{y:{n}}}. Write it under the ones.', colm('-', A, B, 1)), ('Subtract the tens', f'{s.t} {M} {s.u} = {{y:{t}}}. The answer is {s.a}. {{g:✓}}', colm('-', A, B, 2))], f'Do not make {B} too. We take {B} out of {A}.', f'“Ones first, then tens. {s.e} = {s.a}.”'
     fix = 'Do the ones first, then the tens.'
     def wrong(s):
         if s.x: return (str(s.r - 10), 'forgot the 1 ten') if s.o == '+' else (str((s.t - s.u) * 10 + s.m - s.n), 'turned the ones around')
@@ -121,10 +120,10 @@ class Bond(G):
     def sq(s): return s.fill('?').replace(' dh', '')
     def how(s):
         A, w, r = s.A, s.w, s.r
-        if s.k == 'ten': return [f'Start at {A}. Count to 10: [[{", ".join(map(str, range(A + 1, 11)))}]]', f'Write how many you counted: [[{r}]]', f'Check: {A} + [[{r}]] = 10'] if s.f < 3 else [f'Think: {A} and [[{r}]] make 10.', f'So 10 {M} {A} = [[{r}]]']
-        if s.k == 'tens': return [f'Think: {A} is [[{A // 10}]] {"ten" if A == 10 else "tens"}. 100 is 10 tens.', f'Bond to 10: {A // 10} + [[{r // 10}]] = 10', f'Write the tens: {A} + [[{r}]] = 100']
-        if s.k == 'next': return [f'Ones in {A}: [[{A % 10}]]', f'Bond to 10: {A % 10} + [[{r}]] = 10', f'Check: {A} + [[{r}]] = {w}'] if s.f < 3 else [f'Bond to 10: 10 {M} {A} = [[{10 - A}]]', f'{w} is {w - 10} and [[10]].', f'{w - 10} + {10 - A} = [[{r}]]']
-        t = -(-A // 10) * 10; return [f'Go to the next 10: {A} + [[{t - A}]] = {t}', f'Go to 100: {t} + [[{100 - t}]] = 100', f'Add the jumps: {t - A} + {100 - t} = [[{r}]] dh'] if A % 10 else [f'Think: {A} is [[{A // 10}]] {"ten" if A == 10 else "tens"}. 100 is 10 tens.', f'Bond to 10: {A // 10} + [[{r // 10}]] = 10', f'Write the tens: {A} dh + [[{r}]] dh = 100 dh']
+        if s.k == 'ten': return [f'Draw what you have: {s_(A, "dot")}', f'Count the empty boxes: [[{r}]]', f'Write the bond: {A} + [[{r}]] = 10'] if s.f < 3 else ['Draw 10 dots.', f'Take away {A}: [[{r}]] left', f'Think of the bond: {A} and [[{r}]] make 10']
+        if s.k == 'tens': return [f'Think in tens: {A} is [[{A // 10}]] {"ten" if A == 10 else "tens"}', f'Use a bond to 10: {A // 10} + [[{r // 10}]] = 10', f'Write the tens: {A} + [[{r}]] = 100']
+        if s.k == 'next': return [f'Look at the ones: {A} has [[{A % 10}]]', f'Use a bond to 10: {A % 10} + [[{r}]] = 10', f'Make {w}: {A} + [[{r}]] = {w}'] if s.f < 3 else [f'Use a bond to 10: 10 {M} {A} = [[{10 - A}]]', f'Take it from 1 ten: {w} is {w - 10} and [[10]]', f'Put it together: {w - 10} + {10 - A} = [[{r}]]']
+        t = -(-A // 10) * 10; return [f'Go to the next 10: {A} + [[{t - A}]] = {t}', f'Go to 100: {t} + [[{100 - t}]] = 100', f'Add the jumps: {t - A} + {100 - t} = [[{r} dh]]'] if A % 10 else [f'Think in tens: {A} is [[{A // 10}]] {"ten" if A == 10 else "tens"}', f'Use a bond to 10: {A // 10} + [[{r // 10}]] = 10', f'Write the tens: {A} dh + [[{r}]] dh = 100 dh']
     def say(s):
         if s.k == 'qr': return f'QR 1 is 100 dh. / I start at {s.A}. I count on to 100.'
         if s.f == 3: return f'{s.A} and {10 - s.A if s.k == "next" else s.r} make 10. / So I can subtract from {"10" if s.k == "ten" else str(s.w)}.'
@@ -182,7 +181,7 @@ class Add3(G):
     def text(s): return s.fill('___') if s.miss else f'{s.e} ='
     def sq(s): return f'10 + ? = {s.r}' if s.miss else f'{s.e} = ?'
     def show(s): return s.fill('?') if s.miss else s.e
-    def how(s): x, y = s.L[s.p[0]], s.L[s.p[1]]; z = s.L[s.z]; return [f'Make 10: {x} + {y} = [[10]]', f'10 + [[{z}]] = {s.r}', f'Check: {x} + {y} + [[{z}]] = {s.r}'] if s.miss else [f'Make 10: {x} + [[{y}]] = 10', f'Then: 10 + {z} = [[{s.r}]]']
+    def how(s): x, y = s.L[s.p[0]], s.L[s.p[1]]; z = s.L[s.z]; return [f'Look for a 10: {x} + {y} = [[10]]', f'Use the 10: 10 + ? = {s.r}', f'Find the missing number: 10 + [[{z}]] = {s.r}'] if s.miss else [f'Look for a 10: {x} + [[{y}]] = 10', f'Use the 10: write 10 + [[{z}]]', f'Add the other number: 10 + {z} = [[{s.r}]]']
     def say(s): x, y = s.L[s.p[0]], s.L[s.p[1]]; return f'{x} and {y} make 10. / Then I ' + ('find what is missing.' if s.miss else 'add the other number.')
     def cv(s): x, y = s.L[s.p[0]], s.L[s.p[1]]; z = s.L[s.z]; return ([f'Put {x} and {y} counters on a ten frame.', 'The frame is full: 10.', f'Add {z} more counters.' if not s.miss else f'Add counters until you have {s.r}.'], [f'Draw a ring around {x} and {y}.', 'Write 10.', f'Add {z}.' if not s.miss else f'Count on from 10 to {s.r}.'])
     def tools(s):
@@ -212,7 +211,7 @@ class Fam(G):
     def fill(s, v): return f'{s.e} = {v}'
     def text(s): return f'{s.g}<br>{s.e} ='
     def show(s): return f'{s.g}. Find {s.e}.'
-    def how(s): return ['The 3 numbers are ' + f'{s.A}, {s.B} and [[{s.w}]].', f'The whole is [[{s.w}]]. The parts are {s.A} and {s.B}.', f'Use the family: {s.e} = [[{s.a}]]']
+    def how(s): return [f'Find the 3 numbers: {s.A}, {s.B} and [[{s.w}]]', f'Add in any order: {s.B} + {s.A} = [[{s.w}]]', f'Take away 1 part: {s.w} {M} {s.B if s.f == 2 else s.A} = [[{s.A if s.f == 2 else s.B}]]']
     def say(s): return f'The family has {s.A}, {s.B} and {s.w}. / ' + ('I can add in any order.' if not s.f else f'The whole is {s.w}. I take away 1 part.')
     def cv(s): return ([f'Make a tower with {s.A} blue cubes and {s.B} orange cubes.', 'Turn it around.' if not s.f else f'Break off {s.A if s.f == 1 else s.B} cubes.', 'Count.'], [f'Draw a number bond. Write {s.w} at the top.', f'Write {s.A} and {s.B} under it.', 'Cover the number you want to find.'])
     def tools(s): return [pw('?', [s.B, s.A], s.w) if not s.f else pw(s.w, [s.A if s.f == 1 else s.B, '?'], s.r), bar(mode='partwhole', whole='?', parts=[s.B, s.A], answer=s.w) if not s.f else bar(mode='partwhole', whole=s.w, parts=[s.A if s.f == 1 else s.B, '?'], answer=s.r), nl([s.B, s.w] if not s.f else [s.w, s.r], 0, 20)]
@@ -230,7 +229,10 @@ class Fam4(Fam):
     def text(s): return f'Write 2 subtractions for {s.g}.'
     def show(s): return s.g
     def fin(s): return s.a
-    def how(s): return [f'The whole is [[{s.w}]].', f'{s.w} {M} {s.A} = [[{s.B}]]', f'So {s.w} {M} {s.B} = [[{s.A}]]']
+    def how(s): return [f'Find the 3 numbers: {s.A}, {s.B} and [[{s.w}]]', f'Take away 1 part: {s.w} {M} {s.A} = [[{s.B}]]', f'Take away the other part: {s.w} {M} {s.B} = [[{s.A}]]']
+    def cards(s):
+        c, bad, sy = Fam.cards(s); a, b, w = s.A, s.B, s.w; f = lambda x, y: lines((f'{w} {M} {x}', '#111'), (f'= {y}', '#111', 1), z=30, y=56, g=50)
+        return [c[0], ('Take away 1 part', f'Start with the {{y:whole}}. {w} {M} {{b:{a}}} = {{o:{b}}}.', f(a, b)), ('Take away the other part', f'Start with the {{y:whole}} again. {w} {M} {{o:{b}}} = {{b:{a}}}. {{g:✓}}', f(b, a))], bad, f'“{w} take away {a} is {b}. {w} take away {b} is {a}.”'
     def say(s): return f'I start with the whole, {s.w}. / I take away one part, then the other part.'
     def figs(s): return Fam.figs(s)[0], Fam.figs(s)[1].replace(RE, '#111')
 
@@ -243,7 +245,7 @@ class Rel(G):
     def lv(s): return s.A
     def text(s): return f'{s.g}<br>{s.e} ='
     def show(s): return f'{s.g}. Find {s.e}.'
-    def how(s): return [f'{s.A}0 is [[{s.A}]] {"ten" if s.A == 1 else "tens"}. {s.B}0 is [[{s.B}]] {"ten" if s.B == 1 else "tens"}.', f'Fact: {s.A} {S(s.o)} {s.B} = [[{s.k}]] {"ten" if s.k == 1 else "tens"}', f'Write the number: [[{s.a}]]']
+    def how(s): return [f'Use the fact you know: {s.A} {S(s.o)} {s.B} = [[{s.k}]]', f'Now think of tens: {s_(s.A, "ten")} {S(s.o)} {s_(s.B, "ten")} = [[{s.k}]] {"ten" if s.k == 1 else "tens"}', f'Write the number: {s.e} = [[{s.a}]]']
     def say(s): return f'{s.g}. / So {s_(s.A, "ten")} {"and" if s.o == "+" else "take away"} {s_(s.B, "ten")} is {s_(s.k, "ten")}.'
     def cv(s): return ([f'Take {s_(s.A, "tens rod")}.', f'{"Add" if s.o == "+" else "Take away"} {s_(s.B, "tens rod")}.', 'Count the tens.'], [f'Draw {s_(s.A, "ten")}.', f'{"Draw" if s.o == "+" else "Cross out"} {s_(s.B, "ten")}{" more" if s.o == "+" else ""}.', 'Count the tens.'])
     def tools(s): a, b = s.A * 10, s.B * 10; return [b10(a, b, s.o), nl([a, s.r], 0, 100, 10), pw('?', [a, b], s.r) if s.o == '+' else pw(a, [b, '?'], s.r)]
@@ -273,7 +275,7 @@ class Bal(G):
     def show(s): return s.fill('?')
     def sq(s): return s.fill('?')
     def fin(s): return s.fill(s.a)
-    def how(s): return [f'You know: {s.l} = [[{s.t}]]', f'Other side: {s.C} {S(s.p)} [[{s.r}]] = {s.t}', f'Check: {s.l} = {s.C} {S(s.p)} [[{s.r}]]']
+    def how(s): return [f'Find the side you know: {s.l} = [[{s.t}]]', f'Match the other side: {s.C} {S(s.p)} [[{s.r}]] = {s.t}', f'Check both sides: {s.t} = [[{s.t}]]']
     def say(s): return f'= means both sides are the same. / {s.l} is {s.t}, so the other side is {s.t} too.'
     def cv(s): return ([f'Find {s.l} with counters or base 10.', f'Start the other side at {s.C}.', f'{"Add" if s.p == "+" else "Take away"} until it is {s.t}.'], [f'Draw a number line. Mark {s.t}.', f'Start at {s.C}.', f'Jump to {s.t}. Count the jump.'])
     def tools(s): return [bar(mode='partwhole', whole=s.t, parts=[s.C, '?'], answer=s.r), pw(s.t, [s.C, '?'], s.r), nl([s.C, s.t])] if s.p == '+' else [bar(mode='partwhole', whole=s.C, parts=[s.t, '?'], answer=s.r), pw(s.C, [s.t, '?'], s.r), nl([s.C, s.t])]
@@ -281,8 +283,7 @@ class Bal(G):
         R = f'{s.C} {S(s.p)} {s.r if j > 1 else "?"}'; b = lambda x, t, c, l: f'<rect x="{x}" y="{y - 34}" width="92" height="38" rx="6" fill="{c}" stroke="#222" stroke-width="1.8"/>' + tx(x + 46, y - 8, t, 20) + (tx(x + 46, y + 62, l, 20, BL) if l else '')
         return b(10, s.l, LB, f'{s.t}' if j else '') + b(118, R, YE if j < 2 else LO, f'{s.t}' if j > 1 else '') + f'<path d="M8 {y + 10}H212M110 {y + 10}L94 {y + 40}H126Z" fill="#EEE" stroke="#222" stroke-width="2.4"/>' + tx(110, y - 6, '=', 20)
     def figs(s): return s.scale(0), s.scale(2)
-    def pic1(s): return s.scale(1)
-    def cards(s): return [('Find the side you know', f'{{b:{s.l}}} = {{b:{s.t}}}.', s.scale(1, 60)), ('Make the other side the same', f'Start at {s.C}. {"Add" if s.p == "+" else "Take away"} {{y:?}} to get {{b:{s.t}}}.', two_bar(s.C, s.r, s.t, 62, 'b') if s.p == '+' else two_bar(s.t, s.r, s.C, 62, 'b')), ('Check both sides', f'{s.C} {S(s.p)} {{o:{s.r}}} = {{b:{s.t}}}. {{g:✓}}', s.scale(2, 60))], f'The missing number is <b>not</b> {s.t}. {s.t} is the answer to {s.l}.', f'“{s.l} is {s.t}. {s.C} {"and" if s.p == "+" else "take away"} {s.r} is {s.t} too.”'
+    def cards(s): return [('Find the side you know', f'{{b:{s.l}}} = {{b:{s.t}}}.', s.scale(1, 60)), ('Match the other side', f'Start at {s.C}. {"Add" if s.p == "+" else "Take away"} {{y:?}} to get {{b:{s.t}}}.', two_bar(s.C, s.r, s.t, 62, 'b') if s.p == '+' else two_bar(s.t, s.r, s.C, 62, 'b')), ('Check both sides', f'{s.C} {S(s.p)} {{o:{s.r}}} = {{b:{s.t}}}. {{g:✓}}', s.scale(2, 60))], f'The missing number is <b>not</b> {s.t}. {s.t} is the answer to {s.l}.', f'“{s.l} is {s.t}. {s.C} {"and" if s.p == "+" else "take away"} {s.r} is {s.t} too.”'
     fix = 'Make both sides the same.'
     def wrong(s): return str(s.t), f'wrote the answer to {s.l}'
 
@@ -357,10 +358,10 @@ class Sgn(Col):
     fix = 'Look at the sign first.'
 class Sg(Col):
     """+ and − mixed: read the sign first"""
-    def how(s): h = Col.how(s); return h if s.x else [f'The sign is {S(s.o)}. I [[{"add" if s.o == "+" else "subtract"}]].'] + h
+    def how(s): h = Col.how(s); t = lambda v: 'Do the' + v[v.index(' the ') + 4:]; o = t(h[1]); return [f'Look at the sign: I [[{"add" if s.o == "+" else "subtract"}]]', o.replace('ones: ', 'ones: exchange, ') if s.x and s.o == '-' else o, t(h[2])]
     def cards(s):
         p = s.o == '+'; c = Col.cards(s)[0]; w = 'add' if p else 'subtract'
-        return [('Look at the sign', f'The sign is {{r:{S(s.o)}}}. So I {{y:{w}}}.', lines((s.e, '#111'), ('+ add', RE if p else '#888', 1) if p else ('+ add', '#888'), (f'{M} subtract', RE, 1) if not p else (f'{M} subtract', '#888'), z=25, y=38, g=42)), ((c[1][0]), c[1][1], c[1][2]), c[2]], f'Look at the sign each time. {s.e} is <b>not</b> {s.A - s.B if p else s.A + s.B}.', f'“The sign is {S(s.o)}, so I {w}. {s.e} = {s.a}.”'
+        return [('Look at the sign', f'The sign is {{r:{S(s.o)}}}. So I {{y:{w}}}.', lines((s.e, '#111'), ('+ add', RE if p else '#888', 1) if p else ('+ add', '#888'), (f'{M} subtract', RE, 1) if not p else (f'{M} subtract', '#888'), z=25, y=38, g=42)), ('Do the ones', *c[1][1:]), ('Do the tens', *c[2][1:])], f'Look at the sign each time. {s.e} is <b>not</b> {s.A - s.B if p else s.A + s.B}.', f'“The sign is {S(s.o)}, so I {w}. {s.e} = {s.a}.”'
 def mix(L, a, b):
     p, q = ADD[:], SUB[:5]; L.r.shuffle(p); L.r.shuffle(q); x = [('+', v) for v in p[:a]] + [('-', v) for v in q[:b]]; return [x[i] for i in (0, a, 1, a + 1, 2, a + 2, 3)]
 def mk3(L, R): return lambda S_: W3([R(2, 10), R(2, 10), R(2, 10)], S_)

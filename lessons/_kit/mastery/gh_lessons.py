@@ -34,6 +34,17 @@ WORTH = [('1 counter is worth {e}. There are {g} counters. What is the total?', 
 NOTES = [('{g} notes of QR {e}. What is the total?', '', 'Add the notes', 'QR')]
 
 
+def both(c, L, name):
+    """a type with both ways (1 more and 1 less, come and go): its chart and its steps show both"""
+    way = lambda s: s.d > 0 if isinstance(s, (Step, Seq)) else isinstance(s, Add) if getattr(s, 'way', '') == 'line' else None
+    if len({way(s) for s in [c] + L}) > 1:
+        for s in [c] + L: s.mix = True
+        if name: c.title = name
+    if name and isinstance(c, (Tens, TO)): c.title = name
+    for s in [c] + L:
+        if isinstance(s, Cmp): s.nearset = all(x.same() for x in [c] + L)
+
+
 def lesson(slug, info, spec):
     r = random.Random(slug); keys, texts, now = Counter(), set(), set(); who = [w for w in WHO if w != 'Omar']; r.shuffle(who); wi = iter(who * 4)
     def one(pool, f=lambda s: True, tag=''):
@@ -43,12 +54,12 @@ def lesson(slug, info, spec):
     def six(pool, nice=None, name=None):
         now.clear()
         c = one(pool, nice) if nice else one(pool); texts.discard(c.text()); k0 = c.text()
-        L = sorted([one(pool, lambda s: s.text() != k0) for _ in R_(6)], key=lambda s: s.size()); texts.add(k0)
+        L = sorted([one(pool, lambda s: s.text() != k0) for _ in R_(6)], key=lambda s: s.size()); texts.add(k0); both(c, L, name)
         return dict(name=name or c.title, chart=c.chart(), finish=[prob(L[0], 1, True), prob(L[1])], own=[prob(s) for s in L[2:]])
     def tell(tpl, mk, nice=None, name=''):
         """stories: tpl = 7 or more stories, mk(story) = the problems it can have"""
         now.clear(); T_ = r.sample(tpl, 7) if len(tpl) > 6 else [tpl[i % len(tpl)] for i in R_(7)]; T_ = [(*t, name) if len(t) < 3 else t for t in T_]
-        c = one(mk(T_[0]), nice) if nice else one(mk(T_[0])); L = sorted([one(mk(t)) for t in T_[1:]], key=lambda s: s.size())
+        c = one(mk(T_[0]), nice) if nice else one(mk(T_[0])); L = sorted([one(mk(t)) for t in T_[1:]], key=lambda s: s.size()); both(c, L, name)
         return dict(name=name or c.title, chart=c.chart(), finish=[prob(L[0], 1, True), prob(L[1])], own=[prob(s) for s in L[2:]])
     def right(pool, nice=None, C=Right):
         now.clear(); g = lambda s: s.wrong()[0] != s.a and str(s.wrong()[0]) != '0'; c = one(pool, lambda s: g(s) and (not nice or nice(s)), 'right '); ch = C(c, 'Omar', False).chart()
@@ -158,9 +169,9 @@ def _(r, six, tell, right, one):
     q = lambda d: [s for g, n in (((2, 3), 4), ((3, 4), 5), ((1, 2), 4), ((1, 2), 5), ((2, 3), 5)) for s in seqs(0, 50, d, (g,), n)]
     return [lambda: six(q(10), lambda s: s.gap == (3, 4) and s.L[0] == 10), lambda: six(q(-10), lambda s: s.gap == (3, 4) and s.L[0] == 50), lambda: tell(TEN, lambda t: [Tens(k, 'st', t) for k in (2, 3, 4, 5)], None, 'Groups of 10')], [lambda: Seq(6, 10, 5, (3, 4)), [Tens(t, 'n') for t in (2, 3, 4, 5)]]
 @L_('k-count-in-2s')
-def _(r, six, tell, right, one): return [lambda: six(seqs(2, 24, 2), lambda s: s.L[0] == 4), lambda: six(seqs(0, 24, -2), lambda s: s.L[0] == 12), lambda: tell(TWOS, lambda t: [Gr(g, 2, 'st', t) for g in R_(2, 9)], lambda s: s.g == 4, 'Count in 2s in a story')], [seqs(2, 24, 2, MID), seqs(0, 24, -2, MID)]
+def _(r, six, tell, right, one): return [lambda: six(seqs(2, 24, 2), lambda s: s.L[0] == 4), lambda: six(seqs(0, 24, -2), lambda s: s.L[0] == 12), lambda: tell(TWOS, lambda t: [Gr(g, 2, 'st', t) for g in R_(2, 9)], lambda s: s.g == 4, 'Count by 2s in a story')], [seqs(2, 24, 2, MID), seqs(0, 24, -2, MID)]
 @L_('k-count-in-5s')
-def _(r, six, tell, right, one): return [lambda: six(seqs(0, 50, 5) + seqs(0, 50, 5, ((2, 3),)), lambda s: s.L[0] == 5), lambda: six(seqs(0, 50, -5) + seqs(0, 50, -5, ((2, 3),)), lambda s: s.L[0] == 30 and s.gap == (3, 4)), lambda: tell(FIVES, lambda t: [Gr(g, 5, 'st', t) for g in R_(2, 8)], lambda s: s.g == 3, 'Count in 5s in a story')], [seqs(0, 50, 5, ((1, 2), (2, 3))), seqs(0, 50, -5, ((1, 2), (2, 3)))]
+def _(r, six, tell, right, one): return [lambda: six(seqs(0, 50, 5) + seqs(0, 50, 5, ((2, 3),)), lambda s: s.L[0] == 5), lambda: six(seqs(0, 50, -5) + seqs(0, 50, -5, ((2, 3),)), lambda s: s.L[0] == 30 and s.gap == (3, 4)), lambda: tell(FIVES, lambda t: [Gr(g, 5, 'st', t) for g in R_(2, 8)], lambda s: s.g == 3, 'Count by 5s in a story')], [seqs(0, 50, 5, ((1, 2), (2, 3))), seqs(0, 50, -5, ((1, 2), (2, 3)))]
 @L_('k-count-on-from-any-number')
 def _(r, six, tell, right, one): return [lambda: six(seqs(1, 10, 1) + seqs(1, 10, 1, ((2, 3),), 4), lambda s: s.L[0] == 4 and s.gap == (3, 4)), lambda: six([From(n, k) for n in R_(1, 9) for k in R_(2, 7) if n + k < 11], lambda s: s.k == 3 and s.n > 3), lambda: six(steps(0, 9, 1, 'af'), lambda s: 3 < s.n < 8)], [seqs(1, 10, 1, MID), [From(n, k) for n in R_(2, 9) for k in (2, 3, 4) if n + k < 11]]
 
@@ -175,7 +186,7 @@ def _(r, six, tell, right, one): T3 = (2, 3, 4); n = lambda s: s.t > 1 and s.o n
 @L_('k-tens-to-100')
 def _(r, six, tell, right, one):
     q = [s for d in (10, -10) for g, n in (((3, 4), 5), ((2, 3), 4), ((1, 2), 4)) for s in seqs(10, 100, d, (g,), n)]; T_ = R_(2, 11)
-    return [lambda: six([Tens(t, f) for t in T_ for f in 'nt'], lambda s: s.form == 'n' and s.t == 6, 'How many tens?'), lambda: six(q, lambda s: s.up and s.gap == (3, 4) and s.L[0] > 30), lambda: tell(TEN, lambda t: [Tens(k, 'st', t) for k in T_], lambda s: s.t == 5, 'Boxes of 10')], [[Tens(t, 'n') for t in R_(3, 11)], [Tens(t, 't') for t in R_(3, 11)]]
+    return [lambda: six([Tens(t, f) for t in T_ for f in 'nt'], lambda s: s.form == 'n' and s.t == 6, 'Tens and the number'), lambda: six(q, lambda s: s.up and s.gap == (3, 4) and s.L[0] > 30), lambda: tell(TEN, lambda t: [Tens(k, 'st', t) for k in T_], lambda s: s.t == 5, 'Boxes of 10')], [[Tens(t, 'n') for t in R_(3, 11)], [Tens(t, 't') for t in R_(3, 11)]]
 def teens(*os):
     def f(r, six, tell, right, one):
         t = lambda *f: [TO(1, o, k) for o in os for k in f]; N = lambda s: s.o == os[1]
@@ -255,7 +266,8 @@ def _(r, six, tell, right, one):
     T = lambda f, st=None: miss([20], f, 10, st); n = lambda s: 11 < s.x < 18
     def two():
         L = [Tens(2, 't'), Add(10, 10), Miss(10, 10, 'a+?'), Miss(10, 10, 'c='), Tens(2, 'st', r.choice(TEN)), Miss(10, 10, 'st', ('{c} balls. {a} are in the bag. How many are not in the bag?', 'balls'))]; [one([s]) for s in L]
-        return dict(name='20 is 2 tens', chart=Tens(2, 'n').chart(), finish=[prob(L[0], 1, True), prob(L[1])], own=[prob(s) for s in L[2:]])
+        f = [prob(L[0], 1, True), prob(L[1])]; f[1]['how'] = ['Count by 10s: [[10, 20]]', 'Count the tens: [[2]]', 'Write it: 10 + 10 = [[20]]']      # the 10 + 10 follows the same chart
+        return dict(name='20 is 2 tens', chart=Tens(2, 'n').chart().replace('Write the number<', '20 is 2 tens<'), finish=f, own=[prob(s) for s in L[2:]])
     return [two, lambda: six([s for s in T('and') if s.x > 10], n), lambda: right([s for s in T('a+?') if s.x > 10], n)], [[s for s in T('?+') if s.x > 10], [s for s in T('c=') if s.x > 10]]
 
 
