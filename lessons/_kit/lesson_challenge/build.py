@@ -101,7 +101,7 @@ def print_work(d, grade=''):
         return f'<span class="box" data-an="{x}"></span>' if NUM.fullmatch(x) and ':' not in x else f'<span class="box" data-aw="{min(14, max(1 if x in "<>=+−×÷" else 3, len(x)))}"></span>'
     out = ''
     L = d.get('lines') or []; P = [re.split(r' · ', l) if grade in YOUNG and width(l) > 30 and ' · ' in l and not choices(l) else cut(l, 26 if grade in YOUNG else 36) for l in L]
-    for l in sum(P, []) if sum(map(len, P)) <= (4 if grade in YOUNG and not d.get('draw') else 3) else L:
+    for l in sum(P, []) if sum(map(len, P)) <= (4 if grade in YOUNG and not any('/' in l for l in L) else 3) else L:
         if choices(l): out += '<p class="choices">' + ''.join(f'<span class="ch">{esc(x.strip())}</span>' for x in l.split(' · ')) + '</p>'
         else: out += f'<p class="frame">{boxed(l, box, "")}</p>'
     return out
@@ -264,8 +264,7 @@ def item(slug, k, d, grade):
     p = {'stars': 3, 'prompt': esc(d['p']), 'work': print_work(d, grade), 'a': answer(d), 'guide': d.get('_guide', ''), 'lc': f'{slug}.{k}', 'lc_body': slide_body(d, svg),
          'lc_say': d['also'], 'lc_row': (' · '.join(x.rstrip('.') for x in s) + '. ' if s else '') + ('' if s and len(d['also']) > 45 else d['also'])}
     if svg: p['svg'] = svg
-    signs = [int(x in ('+', '−', '×', '÷', '<', '>', '=')) for l in d.get('lines') or [] for x in re.findall(r'\{([^{}]*)\}', l)]
-    if any(signs): p['lc_signs'] = signs
+    p['lc_boxes'] = [x.strip() for l in d.get('lines') or [] for x in re.findall(r'\{([^{}]*)\}', l)]
     if k == 'e': p['extra'] = True
     R.GRADE = was
     return p, svg, marks
@@ -336,7 +335,6 @@ def apply(slug, D, L, out):
         if f in files:
             x = files[f]
             if d['mode'] == 'swap' and XN.cell_at(x, q): files[f] = swap_cell(x, q, p, grade, EM, XN, R2, W); out['fit'].append((slug, f, q, 'swap'))
-            elif d['mode'] == 'swap': print('  not on the sheet:', slug, q)
             else: files[f] = add_cell(x, q, p, grade, EM, XN, R2, W); out['fit'].append((slug, f, q, 'add'))
         ids[k] = {'q': q, 'mode': d['mode']}; out.setdefault('ready', {}).setdefault(slug, []).append([q, d['mode'], p])
     for name, v in zip(names, (gp, gs, gi, notes)): t = XN.put(t, name, v)
@@ -372,8 +370,11 @@ def printed(q, p, num, wide, grade, EM, R2, W):
     """the printed cell, with its stars, and its picture as large as the cell and `room` (px, the height of its row) let it"""
     c = W._paint_order(W._chrome_borders(R2._cap_minh_cells(R2._paper_minh(EM.built(q, p, num, 'youdo', wide, R2, grade)))))
     if 'class="stars"' not in c: c = re.sub(r'(<span class="num">\d+</span>)', r'\1<span class="stars">★★★</span>', c, count=1)
-    c = crop_cards(c if wide else tall_boxes(c)); n = iter(p.get('lc_signs') or [])               # the boxes for a sign are small
-    c = re.sub(r'(<span class="box[^"]*"[^>]*?style=")[^"]*', lambda m: m[1] + 'height:13.00mm;width:13.00mm' if next(n, 0) else m[0], c)
+    c = crop_cards(c if wide else tall_boxes(c)); n = iter(p.get('lc_boxes') or [])
+    def box(m):                                                        # a box for a word: the same length in the whole problem (its length may not give the word away), one line high; for a sign: a small square
+        x = next(n, ''); w = 13 if x in ('+', '−', '×', '÷', '<', '>', '=') else min(80, max([26] + [4.4 * len(y) + 8 for y in p.get('lc_boxes') or [] if not NUM.fullmatch(y)]))
+        return f'{m[1]}height:13.00mm;width:{w:.2f}mm' if 'wbx' in m[1] else m[0]
+    c = re.sub(r'(<span class="box[^"]*"[^>]*?style=")[^"]*', box, c)
     def close(m):                                                      # lines close together: the page's own line height leaves twice the room a box needs
         H = [float(h) for h in re.findall(r'height:([\d.]+)mm;width', m[0])]; fs = re.search(r'font-size:(?:calc\()?([\d.]+)mm', m[0])
         if 'frac' in m[0] or not (H or fs): return m[0]

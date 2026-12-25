@@ -1566,9 +1566,6 @@
   "y": {
    "mode": "add",
    "p": "Circle 3 things that go together. Circle your rule.",
-   "lines": [
-    "color · size · kind"
-   ],
    "draw": {
     "pic": "6 fruits: A big red apple, B small red apple, C small green apple, D big green pear, E big red pear, F small green pear. Finished: A, B and C have a ring, and the word kind has a ring."
    },

@@ -202,7 +202,7 @@ def built(q, p, num, kind, wide, R2, G):
     side = R2.side_lines(c) if wide and not p.get('lc') else None        # (a challenge problem: lesson_challenge/fit_lines.js)
     c = R2._num_space(side or R2._answers(c, G, 164 if wide else 84)[0], G, avail=100 if side else 172 if wide else 84, hmax=64 if wide else 60)
     c = R2.RH.stack_fracs(R2.flatten_svgs(R2.flexcells(R2._num_space(c, G, 1, 180))))
-    return R2._AB.given_points(R2.left_boxes(R2.lettered_choices(c), G))
+    return R2._AB.given_points(R2.left_boxes(c if p.get('lc') else R2.lettered_choices(c), G))
 
 
 def pictures(c, x):
