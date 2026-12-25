@@ -21,7 +21,11 @@ async function lesson(b, l) {
     const r = await p.evaluate(async x => {
       const sl = ms => new Promise(r => setTimeout(r, ms)), S = AwsajPlayer.slides, i = S.findIndex(s => s.dataset.msq === x.q);
       const flat = h => { const d = document.createElement('div'); d.innerHTML = h; d.querySelectorAll('.fr, .sfrac, .ps-fr').forEach(f => { f.textContent = ' ' + [...f.children].map(k => k.textContent).join('/') + ' '; }); return d.textContent.replace(/⁄/g, '/').replace(/[\u200a\u00a0]/g, ' ').replace(/\s+/g, ' ').trim(); };
-      AwsajPlayer.nav.go(i); await sl(450); const s = S[i], out = { o: [], tools: [] }, cp = AwsajPlayer.currentProblem(); if (!cp || cp.key !== x.q) out.o.push('the guide shows ' + (cp && cp.key));
+      AwsajPlayer.nav.go(i); await sl(450);
+      // a busy computer fits the words to the slide late: measure once the slide is still
+      const at = () => [...S[i].querySelectorAll('.prompt, .ms-two')].map(e => { const q = e.getBoundingClientRect(); return [q.top, q.bottom, q.right].map(Math.round).join(); }).join(' ');
+      for (let k = 0, was = at(), same = 0; k < 20 && same < 3; k++) { await sl(120); const now = at(); same = now === was ? same + 1 : 0; was = now; }
+      const s = S[i], out = { o: [], tools: [] }, cp = AwsajPlayer.currentProblem(); if (!cp || cp.key !== x.q) out.o.push('the guide shows ' + (cp && cp.key));
       const R = s.getBoundingClientRect(), bar = s.querySelector('.bar').getBoundingClientRect();
       s.querySelectorAll('.prompt, .ms-two, .ms-ck > div, .ms-two svg').forEach(e => { const q = e.getBoundingClientRect(); if (q.right > R.right || q.bottom > R.bottom + 1 || q.top < bar.bottom - 1) out.o.push('past the slide: ' + e.className); });
       s.querySelectorAll('.ms-two > div').forEach(d => { if (d.scrollHeight > d.clientHeight + 2 || d.scrollWidth > d.clientWidth + 2) out.o.push('does not fit its block'); });

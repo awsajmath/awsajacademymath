@@ -4096,6 +4096,8 @@
   // a Mastery Practice word problem ends in one plain sentence that always reads right: "So the answer is 4 3/8 km."
   function msSo(it, src, L) {
     if (/^Write: [^=]+$/.test(L && L.text || '') && L.text.includes(ansCore(src.answer))) return '';
+    const nx = !src.example && L && /^mastery/.test(it.q) && /Write the next (\d) numbers/.exec(src.prompt || '');     // the last step says only the last number
+    if (nx && !(L.text || '').includes(ansCore(src.answer))) return `So the next ${nx[1]} numbers are ${ansCore(src.answer)}.`;
     if (!/^mastery/.test(it.q) || src.example || !L || !/\?\s*$/.test(src.prompt || '') || /^Answer:|(^|[.!?]\s+)So\b/.test(L.text || '') || YESNO.test(qParts(src.prompt).q || '')) return '';
     const a = ansCore(src.answer); return /\d/.test(a) ? `So the answer is ${a}.` : '';
   }
