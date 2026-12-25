@@ -13,7 +13,7 @@ let fails = 0, passes = 0; const ok = (c, m) => { if (c) passes++; else { fails+
     await p.goto(`${B}/lessons/g1-measure-in-centimetres/index.html?layout=aplus&bar=simple`);
     await p.waitForFunction(() => window.AwsajNF && document.querySelector('#apNF') && document.querySelector('#aphdr #sbMoreBtn') && document.querySelector('#lyHow'), null, { timeout: 30000 }); await p.waitForTimeout(1500);
     await p.evaluate(() => window.AwsajNF.open('pick')); await p.waitForTimeout(400);
-    if (mode !== 'panel') { await p.evaluate(() => window.AwsajNF.act({ act: 'play', who: 'class' })); await p.waitForSelector('#nfRoot .bigf'); }
+    if (mode !== 'panel') { await p.evaluate(() => window.AwsajNF.act({ act: 'play', who: 'class' })); await p.locator('#nfRoot [data-act=asksec][data-v="tap"]').click(); await p.waitForSelector('#nfRoot .bigf'); }
     if (mode === 'answers') for (let i = 0; i < 10; i++) await p.locator('#nfRoot [data-act=next]').click();
     // in front: the middle and the four corners of the box belong to it
     p.front = sel => p.evaluate(s => { const e = document.querySelector(s); if (!e || !e.getClientRects().length) return 0; const r = e.getBoundingClientRect(), x0 = Math.max(r.left, 0) + 20, x1 = Math.min(r.right, innerWidth) - 20, y0 = Math.max(r.top, 0) + 20, y1 = Math.min(r.bottom, innerHeight) - 20;

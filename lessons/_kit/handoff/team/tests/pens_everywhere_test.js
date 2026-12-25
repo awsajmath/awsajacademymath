@@ -113,7 +113,7 @@ const parts = {
     const p = await open(b, 'g2-add-fractions'), R = f => p.evaluate(`(${f})(document.getElementById('nfRoot').shadowRoot)`), st = () => p.evaluate(() => AwsajNFPens.state()), rail = k => p.click(`#nfRoot .nfp [data-p=${k}]`);
     await p.evaluate(() => document.querySelector('[data-sw=nf]').click()); await wait(1800);
     ok(await R(r => r.querySelector('.nfp').hidden), 'fluency: no pen rail beside the Number Fluency menus');
-    await R(r => [...r.querySelectorAll('[data-act=rddrill]')][1].click()); await wait(300); await R(r => r.querySelector('.fdgo').click()); await wait(1200);
+    await R(r => [...r.querySelectorAll('[data-act=rddrill]')][1].click()); await wait(300); await R(r => r.querySelector('.fdgo').click()); await wait(700); await p.locator('#nfRoot [data-act=asksec][data-v="7"]').click(); await wait(900);
     await R(r => { const c = r.querySelector('[data-act=cardgo]'); if (c) c.click(); });
     await p.waitForFunction(() => document.getElementById('nfRoot').shadowRoot.querySelector('.nf.full .box .fact'), null, { timeout: 9000 }); await wait(300);
     ok(await R(r => !r.querySelector('.nfp').hidden), 'fluency: the pen rail stands beside a round');
