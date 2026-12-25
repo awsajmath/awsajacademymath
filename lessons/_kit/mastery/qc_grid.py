@@ -369,7 +369,7 @@ def make(slug, s, T, info):
         k = (lambda i, done=0, draw=False: f(s, done, draw, ok=i in (1, 2))) if hasattr(f, 'pair') else (lambda i, done=0, draw=False: f(s, done, draw))
         s.used = {u for u in s.used if u[-1] not in ('by', 'ln')}
         F = [k(0, 1), k(1)]
-        for p in F: p['q'] = re.sub(r' Write the new (point \w|vertices)\.$', '', p['q']); p['q'] = re.sub(r'^The (\w+) moves ', r'Move the \1 ', p['q'])          # step 3 says it
+        for p in F: p['prompt'] = re.sub(r' Write the new (point \w|vertices)\.$', '', p['prompt']); p['prompt'] = re.sub(r'^The (\w+) moves ', r'Move the \1 ', p['prompt'])          # step 3 says it
         B.append(dict(name=name, chart=ch(s), finish=F, own=[k(2), k(3), k(4, 0, True), k(5, 0, True)]))
     a, b = T[0][2], T[1][2]; g = slug[0].upper() if slug[0] == 'k' else slug[1]
     return dict(grade=g, cls='gk' if g == 'K' else 'g' + g, std=info['ccss'].replace(', ', ' · '), title=info['title'], types=B, exit=[a(s, 0, False), b(s, 0, True)])
