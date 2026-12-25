@@ -33,7 +33,7 @@
      "html": "quiz-g2-essential/w01.html",
      "key_html": "quiz-g2-essential/w01-key.html",
      "pages": 1,
-     "minutes": 2,
+     "minutes": 3,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -42,6 +42,11 @@
        "slug": "g2-represent-numbers-to-100",
        "id": "G2_Represent_numbers_to_100",
        "title": "Represent numbers to 100"
+      },
+      {
+       "slug": "g2-partition-numbers-to-100",
+       "id": "G2_Partition_numbers_to_100",
+       "title": "Break apart numbers to 100"
       }
      ],
      "gate": {
@@ -52,7 +57,7 @@
         "level": "WARN",
         "where": "quiz-g2-essential W01",
         "rule": "count",
-        "msg": "only 1 questions"
+        "msg": "only 2 questions"
        },
        {
         "level": "WARN",
@@ -64,7 +69,7 @@
         "level": "WARN",
         "where": "quiz-g2-essential W01",
         "rule": "count",
-        "msg": "1 questions (aim 7)"
+        "msg": "2 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -74,7 +79,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
@@ -124,95 +129,10 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
-      }
-     ],
-     "topic": "Show numbers to 100"
-    },
-    "w02": {
-     "name": "Week 2 quiz",
-     "week": 2,
-     "unit_week": 2,
-     "block": "Number & Operations in Base Ten",
-     "subtitle": "Counting and place value",
-     "paper": "quiz-g2-essential/w02.pdf",
-     "key": "quiz-g2-essential/w02-key.pdf",
-     "html": "quiz-g2-essential/w02.html",
-     "key_html": "quiz-g2-essential/w02-key.html",
-     "pages": 2,
-     "minutes": 8,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g2-partition-numbers-to-100",
-       "id": "G2_Partition_numbers_to_100",
-       "title": "Break apart numbers to 100"
       },
       {
-       "slug": "g2-hundreds",
-       "id": "G2_Hundreds",
-       "title": "Hundreds"
-      },
-      {
-       "slug": "g2-represent-numbers-to-1000",
-       "id": "G2_Represent_numbers_to_1000",
-       "title": "Represent numbers to 1,000"
-      },
-      {
-       "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
-       "id": "G2_Read_write_numbers_to_1000",
-       "title": "Read and write numbers to 1,000 in words, numerals and expanded form"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 6,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W02",
-        "rule": "review",
-        "msg": "only 1 review question(s)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W02",
-        "rule": "count",
-        "msg": "5 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W02 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W02 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W02 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W02 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 0
-     },
-     "items": [
-      {
-       "id": "quiz-g2-essential-w02-1",
-       "n": 1,
+       "id": "quiz-g2-essential-w01-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -238,15 +158,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g2-essential/w02.html",
-        "cell": "youdo-0"
+        "html": "quiz-g2-essential/w01.html",
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G2_Partition_numbers_to_100",
         "title": "Break apart numbers to 100",
         "url": "/lessons/g2-partition-numbers-to-100/",
         "slug": "g2-partition-numbers-to-100",
-        "week": "W02",
+        "week": "W01",
         "problem": "You Do 5",
         "helper": "pwb"
        },
@@ -260,10 +180,84 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
+      }
+     ],
+     "topic": "Show and break apart numbers to 100"
+    },
+    "w02": {
+     "name": "Week 2 quiz",
+     "week": 2,
+     "unit_week": 2,
+     "block": "Number & Operations in Base Ten",
+     "subtitle": "Counting and place value",
+     "paper": "quiz-g2-essential/w02.pdf",
+     "key": "quiz-g2-essential/w02-key.pdf",
+     "html": "quiz-g2-essential/w02.html",
+     "key_html": "quiz-g2-essential/w02-key.html",
+     "pages": 2,
+     "minutes": 8,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-hundreds",
+       "id": "G2_Hundreds",
+       "title": "Hundreds"
       },
       {
-       "id": "quiz-g2-essential-w02-2",
-       "n": 2,
+       "slug": "g2-represent-numbers-to-1000",
+       "id": "G2_Represent_numbers_to_1000",
+       "title": "Represent numbers to 1,000"
+      },
+      {
+       "slug": "g2-partition-numbers-to-1000",
+       "id": "G2_Partition_numbers_to_1000",
+       "title": "Break apart numbers to 1,000"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 5,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W02",
+        "rule": "count",
+        "msg": "5 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-g2-essential-w02-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -291,7 +285,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g2-essential/w02.html",
-        "cell": "youdo-1"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G2_Hundreds",
@@ -311,8 +305,8 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w02-3",
-       "n": 3,
+       "id": "quiz-g2-essential-w02-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -341,7 +335,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g2-essential/w02.html",
-        "cell": "youdo-2"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G2_Represent_numbers_to_1000",
@@ -361,177 +355,8 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w02-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.NBT.A.3"
-       ],
-       "prompt": "Write the numeral.",
-       "form_prompt": "Write the numeral.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "153",
-       "accept": [
-        "153"
-       ],
-       "paper_answer": "153",
-       "answer_full": "153",
-       "points": 1,
-       "help": "Write the numeral. What number is missing in box?",
-       "read_aloud": "Write the numeral. What number is missing in box?",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w02.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G2_Read_write_numbers_to_1000",
-        "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
-        "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
-        "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
-        "week": "W02",
-        "problem": "You Do 1",
-        "helper": "pv_table"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w02-5",
-       "n": 5,
-       "section": "review",
-       "review_of": {
-        "week": 1,
-        "gap": 1,
-        "lesson": "G2_Represent_numbers_to_100"
-       },
-       "ccss": [
-        "2.NBT.A.1"
-       ],
-       "prompt": "Draw 50 with lines and dots.",
-       "form_prompt": "Draw 50 with lines and dots. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 0",
-       "accept": [
-        "5; 0",
-        "5, 0"
-       ],
-       "paper_answer": "5 lines, 0 dots",
-       "answer_full": "5 lines, 0 dots. 5 tens and 0 ones.",
-       "points": 1,
-       "help": "Draw 50 with lines and dots. How many tens and how many ones?",
-       "read_aloud": "Draw 50 with lines and dots. How many tens and how many ones?",
-       "model_boxes": false,
-       "answer_line": "___ tens and ___ ones",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w02.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G2_Represent_numbers_to_100",
-        "title": "Represent numbers to 100",
-        "url": "/lessons/g2-represent-numbers-to-100/",
-        "slug": "g2-represent-numbers-to-100",
-        "week": "W01",
-        "problem": "You Do 4",
-        "helper": "drawbox"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ],
-     "topic": "Hundreds; read and write numbers to 1,000"
-    },
-    "w03": {
-     "name": "Week 3 quiz",
-     "week": 3,
-     "unit_week": 3,
-     "block": "Number & Operations in Base Ten",
-     "subtitle": "Counting and place value",
-     "paper": "quiz-g2-essential/w03.pdf",
-     "key": "quiz-g2-essential/w03-key.pdf",
-     "html": "quiz-g2-essential/w03.html",
-     "key_html": "quiz-g2-essential/w03-key.html",
-     "pages": 2,
-     "minutes": 8,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g2-partition-numbers-to-1000",
-       "id": "G2_Partition_numbers_to_1000",
-       "title": "Break apart numbers to 1,000"
-      },
-      {
-       "slug": "g2-hundreds-tens-and-ones",
-       "id": "G2_Hundreds_tens_and_ones",
-       "title": "Hundreds, tens and ones"
-      },
-      {
-       "slug": "g2-compare-numbers-to-1000",
-       "id": "G2_Compare_numbers_to_1000",
-       "title": "Compare numbers to 1,000"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 4,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W03",
-        "rule": "count",
-        "msg": "5 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W03 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W03 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W03 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 3
-     },
-     "items": [
-      {
-       "id": "quiz-g2-essential-w03-1",
-       "n": 1,
+       "id": "quiz-g2-essential-w02-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -563,7 +388,7 @@
         "title": "Break apart numbers to 1,000",
         "url": "/lessons/g2-partition-numbers-to-1000/",
         "slug": "g2-partition-numbers-to-1000",
-        "week": "W03",
+        "week": "W02",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -576,8 +401,190 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w03-2",
-       "n": 2,
+       "id": "quiz-g2-essential-w02-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "G2_Represent_numbers_to_100"
+       },
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "Draw 50 with lines and dots.",
+       "form_prompt": "Draw 50 with lines and dots. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 0",
+       "accept": [
+        "5; 0",
+        "5, 0"
+       ],
+       "paper_answer": "5 lines, 0 dots",
+       "answer_full": "5 lines, 0 dots. 5 tens and 0 ones.",
+       "points": 1,
+       "help": "Draw 50 with lines and dots. How many tens and how many ones?",
+       "read_aloud": "Draw 50 with lines and dots. How many tens and how many ones?",
+       "model_boxes": false,
+       "answer_line": "___ tens and ___ ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w02.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_100",
+        "title": "Represent numbers to 100",
+        "url": "/lessons/g2-represent-numbers-to-100/",
+        "slug": "g2-represent-numbers-to-100",
+        "week": "W01",
+        "problem": "You Do 4",
+        "helper": "drawbox"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w02-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "G2_Partition_numbers_to_100"
+       },
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Find the whole.",
+       "form_prompt": "Find the whole. 90 + 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "94",
+       "accept": [
+        "94"
+       ],
+       "paper_answer": "94",
+       "answer_full": "94",
+       "points": 1,
+       "help": "Find the whole. What is 90 plus 4?",
+       "read_aloud": "Find the whole. What is 90 plus 4?",
+       "model_boxes": false,
+       "answer_line": "90 + 4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w02.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_100",
+        "title": "Break apart numbers to 100",
+        "url": "/lessons/g2-partition-numbers-to-100/",
+        "slug": "g2-partition-numbers-to-100",
+        "week": "W01",
+        "problem": "You Do 5",
+        "helper": "pwb"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "70": "90",
+        "74": "94"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Hundreds; show and break apart numbers to 1,000"
+    },
+    "w03": {
+     "name": "Week 3 quiz",
+     "week": 3,
+     "unit_week": 3,
+     "block": "Number & Operations in Base Ten",
+     "subtitle": "Counting and place value",
+     "paper": "quiz-g2-essential/w03.pdf",
+     "key": "quiz-g2-essential/w03-key.pdf",
+     "html": "quiz-g2-essential/w03.html",
+     "key_html": "quiz-g2-essential/w03-key.html",
+     "pages": 2,
+     "minutes": 8,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-hundreds-tens-and-ones",
+       "id": "G2_Hundreds_tens_and_ones",
+       "title": "Hundreds, tens and ones"
+      },
+      {
+       "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+       "id": "G2_Read_write_numbers_to_1000",
+       "title": "Read and write numbers to 1,000 in words, numerals and expanded form"
+      },
+      {
+       "slug": "g2-compare-numbers-to-1000",
+       "id": "G2_Compare_numbers_to_1000",
+       "title": "Compare numbers to 1,000"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 5,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W03",
+        "rule": "count",
+        "msg": "5 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W03 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W03 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W03 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-g2-essential-w03-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -605,7 +612,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g2-essential/w03.html",
-        "cell": "youdo-1"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G2_Hundreds_tens_and_ones",
@@ -615,6 +622,54 @@
         "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "pv3"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.3"
+       ],
+       "prompt": "Write the numeral.",
+       "form_prompt": "Write the numeral.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "153",
+       "accept": [
+        "153"
+       ],
+       "paper_answer": "153",
+       "answer_full": "153",
+       "points": 1,
+       "help": "Write the numeral. What number is missing in box?",
+       "read_aloud": "Write the numeral. What number is missing in box?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w03.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Read_write_numbers_to_1000",
+        "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+        "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
+        "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "pv_table"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -679,27 +734,28 @@
        "review_of": {
         "week": 2,
         "gap": 1,
-        "lesson": "G2_Partition_numbers_to_100"
+        "lesson": "G2_Represent_numbers_to_1000"
        },
        "ccss": [
-        "1.NBT.B.2"
+        "2.NBT.A.1",
+        "2.NBT.A.3"
        ],
-       "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. 90 + 4 = ___",
+       "prompt": "Draw base 10 to show 307.",
+       "form_prompt": "Draw base 10 to show 307. ___ tens",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "94",
+       "answer": "0",
        "accept": [
-        "94"
+        "0"
        ],
-       "paper_answer": "94",
-       "answer_full": "94",
+       "paper_answer": "3 hundreds, 0 tens, 7 ones",
+       "answer_full": "3 hundreds, 0 tens, 7 ones",
        "points": 1,
-       "help": "Find the whole. What is 90 plus 4?",
-       "read_aloud": "Find the whole. What is 90 plus 4?",
-       "model_boxes": false,
-       "answer_line": "90 + 4 = ___",
+       "help": "Draw base 10 to show 307. How many tens?",
+       "read_aloud": "Draw base 10 to show 307. How many tens?",
+       "model_boxes": true,
+       "answer_line": "___ tens",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -708,20 +764,17 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G2_Partition_numbers_to_100",
-        "title": "Break apart numbers to 100",
-        "url": "/lessons/g2-partition-numbers-to-100/",
-        "slug": "g2-partition-numbers-to-100",
+        "id": "G2_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g2-represent-numbers-to-1000/",
+        "slug": "g2-represent-numbers-to-1000",
         "week": "W02",
-        "problem": "You Do 5",
-        "helper": "pwb"
+        "problem": "Exit ticket 2",
+        "helper": "pv3"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "70": "90",
-        "74": "94"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -734,45 +787,43 @@
        "review_of": {
         "week": 1,
         "gap": 2,
-        "lesson": "G2_Represent_numbers_to_100"
+        "lesson": "G2_Partition_numbers_to_100"
        },
        "ccss": [
-        "2.NBT.A.1"
+        "2.NBT.A.1",
+        "2.NBT.A.3"
        ],
-       "prompt": "Which number is 8 tens and 5 ones? Circle it.",
-       "form_prompt": "Which number is 8 tens and 5 ones? Circle it.",
+       "prompt": "Find the missing part.",
+       "form_prompt": "Find the missing part. 91 = 90 + ___",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 58",
-        "b) 85",
-        "c) 805"
-       ],
-       "answer": "b) 85",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "b) 85",
-        "b",
-        "85"
+        "1"
        ],
-       "paper_answer": "b) 85",
-       "answer_full": "b) 85",
+       "paper_answer": "1",
+       "answer_full": "1",
        "points": 1,
-       "help": "Which number is 8 tens and 5 ones? Circle it. Is it a) 58, b) 85 or c) 805?",
-       "read_aloud": "Which number is 8 tens and 5 ones? Circle it. Is it a) 58, b) 85 or c) 805?",
+       "help": "Find the missing part. What number is missing in 91 equals 90 plus box?",
+       "read_aloud": "Find the missing part. What number is missing in 91 equals 90 plus box?",
        "model_boxes": false,
-       "answer_line": "a) 58 b) 85 c) 805",
+       "answer_line": "91 = 90 + ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w03.html",
+        "cell": "youdo-4"
+       },
        "source_lesson": {
-        "id": "G2_Represent_numbers_to_100",
-        "title": "Represent numbers to 100",
-        "url": "/lessons/g2-represent-numbers-to-100/",
-        "slug": "g2-represent-numbers-to-100",
+        "id": "G2_Partition_numbers_to_100",
+        "title": "Break apart numbers to 100",
+        "url": "/lessons/g2-partition-numbers-to-100/",
+        "slug": "g2-partition-numbers-to-100",
         "week": "W01",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "pwb"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -783,7 +834,7 @@
        }
       }
      ],
-     "topic": "Break apart and compare numbers to 1,000"
+     "topic": "Read, write and compare numbers to 1,000"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -796,7 +847,7 @@
      "html": "quiz-g2-essential/w04.html",
      "key_html": "quiz-g2-essential/w04-key.html",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -810,22 +861,23 @@
        "slug": "g2-number-line-to-1000",
        "id": "G2_Number_line_to_1000",
        "title": "Number line to 1,000"
-      },
-      {
-       "slug": "g2-estimate-on-a-number-line-to-1000",
-       "id": "G2_Estimate_on_a_number_line_to_1000",
-       "title": "Estimate on a number line to 1,000"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g2-essential W04",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W04",
         "rule": "count",
-        "msg": "5 questions (aim 7)"
+        "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -835,19 +887,19 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W04 4",
+        "where": "quiz-g2-essential W04 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W04 5",
+        "where": "quiz-g2-essential W04 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -856,23 +908,23 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.NBT.A.2"
+        "2.OA.C.3"
        ],
-       "prompt": "Count in 5s. Fill in the missing numbers.",
-       "form_prompt": "Count in 5s. Fill in the missing numbers. Type the 3 answers in order, with a ; between them.",
+       "prompt": "Count the counters in 2s.",
+       "form_prompt": "Count the counters in 2s. Type the 5 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "30; 35; 45",
+       "answer": "6; 8; 10; 12; 14",
        "accept": [
-        "30; 35; 45",
-        "30, 35, 45"
+        "6; 8; 10; 12; 14",
+        "6, 8, 10, 12, 14"
        ],
-       "paper_answer": "30, 35, 45",
-       "answer_full": "30, 35, 45",
+       "paper_answer": "6, 8, 10, 12, 14",
+       "answer_full": "6, 8, 10, 12, 14",
        "points": 1,
-       "help": "Count in 5s. Fill in the missing numbers.",
-       "read_aloud": "Count in 5s. Fill in the missing numbers.",
+       "help": "Count the counters in 2s.",
+       "read_aloud": "Count the counters in 2s.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -888,8 +940,8 @@
         "url": "/lessons/g1-count-in-2s-5s-and-10s/",
         "slug": "g1-count-in-2s-5s-and-10s",
         "week": "W04",
-        "problem": "You Do 5",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "groups"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -955,31 +1007,31 @@
       {
        "id": "quiz-g2-essential-w04-3",
        "n": 3,
-       "section": "week",
-       "review_of": null,
+       "section": "review",
+       "review_of": {
+        "week": 2,
+        "gap": 2,
+        "lesson": "G2_Hundreds"
+       },
        "ccss": [
-        "2.MD.B.6",
         "2.NBT.A.1"
        ],
-       "prompt": "Circle the closer number.",
-       "form_prompt": "Circle the closer number. Is the arrow closer to 400 or 500?",
-       "form": "rephrased",
-       "kind": "choice",
-       "choices": [
-        "400",
-        "500"
-       ],
-       "answer": "400",
+       "prompt": "What number is shown?",
+       "form_prompt": "What number is shown?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "300",
        "accept": [
-        "400"
+        "300"
        ],
-       "paper_answer": "400",
-       "answer_full": "400 (the arrow is at 420)",
+       "paper_answer": "300",
+       "answer_full": "300",
        "points": 1,
-       "help": "Circle the closer number.",
-       "read_aloud": "Circle the closer number.",
+       "help": "What number is shown? What number is missing in box?",
+       "read_aloud": "What number is shown? What number is missing in box?",
        "model_boxes": false,
-       "answer_line": "The arrow is closer to 400 / 500",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -988,70 +1040,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G2_Estimate_on_a_number_line_to_1000",
-        "title": "Estimate on a number line to 1,000",
-        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
-        "slug": "g2-estimate-on-a-number-line-to-1000",
-        "week": "W04",
-        "problem": "You Do 4",
-        "helper": "nl"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "300": "400",
-        "320": "420",
-        "400": "500"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w04-4",
-       "n": 4,
-       "section": "review",
-       "review_of": {
-        "week": 2,
-        "gap": 2,
-        "lesson": "G2_Represent_numbers_to_1000"
-       },
-       "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
-       ],
-       "prompt": "Draw base 10 to show 307.",
-       "form_prompt": "Draw base 10 to show 307. ___ tens",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "0",
-       "accept": [
-        "0"
-       ],
-       "paper_answer": "3 hundreds, 0 tens, 7 ones",
-       "answer_full": "3 hundreds, 0 tens, 7 ones",
-       "points": 1,
-       "help": "Draw base 10 to show 307. How many tens?",
-       "read_aloud": "Draw base 10 to show 307. How many tens?",
-       "model_boxes": true,
-       "answer_line": "___ tens",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w04.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G2_Represent_numbers_to_1000",
-        "title": "Represent numbers to 1,000",
-        "url": "/lessons/g2-represent-numbers-to-1000/",
-        "slug": "g2-represent-numbers-to-1000",
+        "id": "G2_Hundreds",
+        "title": "Hundreds",
+        "url": "/lessons/g2-hundreds/",
+        "slug": "g2-hundreds",
         "week": "W02",
-        "problem": "Exit ticket 2",
-        "helper": "pv3"
+        "problem": "You Do 5",
+        "helper": "flats"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1062,8 +1057,8 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w04-5",
-       "n": 5,
+       "id": "quiz-g2-essential-w04-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 1,
@@ -1071,40 +1066,42 @@
         "lesson": "G2_Represent_numbers_to_100"
        },
        "ccss": [
-        "1.NBT.B.2"
+        "2.NBT.A.1"
        ],
-       "prompt": "Draw 52 with lines and dots.",
-       "form_prompt": "Draw 52 with lines and dots. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 2",
+       "prompt": "Which number is 8 tens and 5 ones? Circle it.",
+       "form_prompt": "Which number is 8 tens and 5 ones? Circle it.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 58",
+        "b) 85",
+        "c) 805"
+       ],
+       "answer": "b) 85",
        "accept": [
-        "5; 2",
-        "5, 2"
+        "b) 85",
+        "b",
+        "85"
        ],
-       "paper_answer": "5 lines, 2 dots",
-       "answer_full": "5 lines, 2 dots. 5 tens and 2 ones.",
+       "paper_answer": "b) 85",
+       "answer_full": "b) 85",
        "points": 1,
-       "help": "Draw 52 with lines and dots. How many tens and how many ones?",
-       "read_aloud": "Draw 52 with lines and dots. How many tens and how many ones?",
+       "help": "Which number is 8 tens and 5 ones? Circle it. Is it a) 58, b) 85 or c) 805?",
+       "read_aloud": "Which number is 8 tens and 5 ones? Circle it. Is it a) 58, b) 85 or c) 805?",
        "model_boxes": false,
-       "answer_line": "___ tens and ___ ones",
+       "answer_line": "a) 58 b) 85 c) 805",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w04.html",
-        "cell": "youdo-4"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G2_Represent_numbers_to_100",
         "title": "Represent numbers to 100",
         "url": "/lessons/g2-represent-numbers-to-100/",
         "slug": "g2-represent-numbers-to-100",
         "week": "W01",
-        "problem": "Exit ticket 1",
-        "helper": "drawbox"
+        "problem": "You Do 6",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1117,16 +1114,16 @@
      ],
      "topic": "Count in 2s, 5s and 10s; number lines to 1,000"
     },
-    "w06": {
+    "w05": {
      "name": "Week 5 quiz",
-     "week": 6,
+     "week": 5,
      "unit_week": 5,
      "block": "Number & Operations in Base Ten",
      "subtitle": "Addition and subtraction",
-     "paper": "quiz-g2-essential/w06.pdf",
-     "key": "quiz-g2-essential/w06-key.pdf",
-     "html": "quiz-g2-essential/w06.html",
-     "key_html": "quiz-g2-essential/w06-key.html",
+     "paper": "quiz-g2-essential/w05.pdf",
+     "key": "quiz-g2-essential/w05-key.pdf",
+     "html": "quiz-g2-essential/w05.html",
+     "key_html": "quiz-g2-essential/w05-key.html",
      "pages": 2,
      "minutes": 6,
      "merged_weeks": [],
@@ -1134,14 +1131,14 @@
      "left_out": [],
      "lessons": [
       {
+       "slug": "g2-apply-number-bonds-within-10",
+       "id": "G2_Apply_number_bonds_within_10",
+       "title": "Apply number bonds within 10"
+      },
+      {
        "slug": "g2-add-and-subtract-1s",
        "id": "G2_Add_and_subtract_1s",
        "title": "Add and subtract 1s"
-      },
-      {
-       "slug": "g2-add-and-subtract-10s",
-       "id": "G2_Add_and_subtract_10s",
-       "title": "Add and subtract 10s"
       }
      ],
      "gate": {
@@ -1150,25 +1147,25 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W06",
+        "where": "quiz-g2-essential W05",
         "rule": "balance",
         "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W06",
+        "where": "quiz-g2-essential W05",
         "rule": "count",
         "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W06 2",
+        "where": "quiz-g2-essential W05 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W06 4",
+        "where": "quiz-g2-essential W05 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -1178,8 +1175,63 @@
      },
      "items": [
       {
-       "id": "quiz-g2-essential-w06-1",
+       "id": "quiz-g2-essential-w05-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.C.4"
+       ],
+       "prompt": "Count the tens. Complete.",
+       "form_prompt": "Count the tens. Complete. 50 + 40 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "90",
+       "accept": [
+        "90"
+       ],
+       "paper_answer": "90",
+       "answer_full": "90 (5 tens + 4 tens = 9 tens)",
+       "points": 1,
+       "help": "Count the tens. Complete. What is 50 plus 40?",
+       "read_aloud": "Count the tens. Complete. What is 50 plus 40?",
+       "model_boxes": false,
+       "answer_line": "50 + 40 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w05.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Apply_number_bonds_within_10",
+        "title": "Apply number bonds within 10",
+        "url": "/lessons/g2-apply-number-bonds-within-10/",
+        "slug": "g2-apply-number-bonds-within-10",
+        "week": "W05",
+        "problem": "You Do 1",
+        "helper": "join"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "30": "40",
+        "40": "50",
+        "7": "9",
+        "70": "90"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w05-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1205,15 +1257,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g2-essential/w06.html",
-        "cell": "youdo-0"
+        "html": "quiz-g2-essential/w05.html",
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G2_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g2-add-and-subtract-1s/",
         "slug": "g2-add-and-subtract-1s",
-        "week": "W06",
+        "week": "W05",
         "problem": "You Do 5",
         "helper": "line10"
        },
@@ -1231,29 +1283,213 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w06-2",
-       "n": 2,
+       "id": "quiz-g2-essential-w05-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 4,
+        "gap": 1,
+        "lesson": "G1_Count_in_2s_5s_and_10s"
+       },
+       "ccss": [
+        "2.OA.C.3"
+       ],
+       "prompt": "Count the counters in 2s.",
+       "form_prompt": "Count the counters in 2s. Type the 5 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 8; 10; 12; 14",
+       "accept": [
+        "6; 8; 10; 12; 14",
+        "6, 8, 10, 12, 14"
+       ],
+       "paper_answer": "6, 8, 10, 12, 14",
+       "answer_full": "6, 8, 10, 12, 14",
+       "points": 1,
+       "help": "Count the counters in 2s.",
+       "read_aloud": "Count the counters in 2s.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w05.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G1_Count_in_2s_5s_and_10s",
+        "title": "Count in 2s, 5s and 10s",
+        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
+        "slug": "g1-count-in-2s-5s-and-10s",
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": "groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w05-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 4,
+        "lesson": "G2_Partition_numbers_to_100"
+       },
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Break apart 67 a different way.",
+       "form_prompt": "Break apart 67 a different way. 67 = 50 + ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "17",
+       "accept": [
+        "17"
+       ],
+       "paper_answer": "17",
+       "answer_full": "17",
+       "points": 1,
+       "help": "Break apart 67 a different way. What number is missing in 67 equals 50 plus box?",
+       "read_aloud": "Break apart 67 a different way. What number is missing in 67 equals 50 plus box?",
+       "model_boxes": false,
+       "answer_line": "67 = 50 + ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_100",
+        "title": "Break apart numbers to 100",
+        "url": "/lessons/g2-partition-numbers-to-100/",
+        "slug": "g2-partition-numbers-to-100",
+        "week": "W01",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Number bonds to 10; add and subtract 1s"
+    },
+    "w06": {
+     "name": "Week 6 quiz",
+     "week": 6,
+     "unit_week": 6,
+     "block": "Number & Operations in Base Ten",
+     "subtitle": "Addition and subtraction",
+     "paper": "quiz-g2-essential/w06.pdf",
+     "key": "quiz-g2-essential/w06-key.pdf",
+     "html": "quiz-g2-essential/w06.html",
+     "key_html": "quiz-g2-essential/w06-key.html",
+     "pages": 2,
+     "minutes": 8,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-add-and-subtract-10s",
+       "id": "G2_Add_and_subtract_10s",
+       "title": "Add and subtract 10s"
+      },
+      {
+       "slug": "g2-add-1s-across-a-10",
+       "id": "G2_Add_1s_across_a_10",
+       "title": "Add 1s across a 10"
+      },
+      {
+       "slug": "g2-subtract-1s-across-a-10",
+       "id": "G2_Subtract_1s_across_a_10",
+       "title": "Subtract 1s across a 10"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W06",
+        "rule": "count",
+        "msg": "5 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W06 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W06 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W06 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W06 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W06 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-g2-essential-w06-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
         "2.NBT.B.5",
         "2.NBT.B.8"
        ],
-       "prompt": "Eva makes this number. Eva takes away 4 tens. Complete.",
-       "form_prompt": "Eva makes this number. Eva takes away 4 tens. Complete. (a) ___ − 40 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Eman makes this number. Eman takes away 4 tens. Complete.",
+       "form_prompt": "Eman makes this number. Eman takes away 4 tens. Complete. (a) ___ − 40 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "463; 423",
        "accept": [
         "463; 423",
+        "463;423",
         "463, 423"
        ],
-       "paper_answer": "463 − 40 = 423",
-       "answer_full": "463 − 40 = 423",
+       "paper_answer": "423",
+       "answer_full": "463 · 463 − 40 = 423",
        "points": 1,
-       "help": "Eva makes this number. Eva takes away 4 tens. Complete. What numbers are missing in the number sentence?",
-       "read_aloud": "Eva makes this number. Eva takes away 4 tens. Complete. What numbers are missing in the number sentence?",
+       "help": "Eman makes this number. Eman takes away 4 tens. Complete. What numbers are missing in the number sentence?",
+       "read_aloud": "Eman makes this number. Eman takes away 4 tens. Complete. What numbers are missing in the number sentence?",
        "model_boxes": false,
        "answer_line": "___ − 40 = ___",
        "scoring": "auto",
@@ -1261,7 +1497,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g2-essential/w06.html",
-        "cell": "youdo-1"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G2_Add_and_subtract_10s",
@@ -1281,37 +1517,77 @@
        }
       },
       {
+       "id": "quiz-g2-essential-w06-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.B.5"
+       ],
+       "prompt": "Use 2 jumps: 348 + 7.",
+       "form_prompt": "Use 2 jumps: 348 + 7. 348 + 7 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "355",
+       "accept": [
+        "355"
+       ],
+       "paper_answer": "+2 to 350, +5 to 355",
+       "answer_full": "+2 to 350, +5 to 355. 355.",
+       "points": 1,
+       "help": "Use 2 jumps: 348 + 7. What is 348 plus 7?",
+       "read_aloud": "Use 2 jumps: 348 + 7. What is 348 plus 7?",
+       "model_boxes": true,
+       "answer_line": "348 + 7 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w06.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Add_1s_across_a_10",
+        "title": "Add 1s across a 10",
+        "url": "/lessons/g2-add-1s-across-a-10/",
+        "slug": "g2-add-1s-across-a-10",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "J"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
        "id": "quiz-g2-essential-w06-3",
        "n": 3,
-       "section": "review",
-       "review_of": {
-        "week": 4,
-        "gap": 2,
-        "lesson": "G2_Estimate_on_a_number_line_to_1000"
-       },
+       "section": "week",
+       "review_of": null,
        "ccss": [
-        "2.MD.B.6",
-        "2.NBT.A.1"
+        "2.NBT.B.5"
        ],
-       "prompt": "Circle the closer number.",
-       "form_prompt": "Circle the closer number. Is the arrow closer to 200 or 300?",
-       "form": "rephrased",
-       "kind": "choice",
-       "choices": [
-        "200",
-        "300"
-       ],
-       "answer": "200",
+       "prompt": "Use 2 jumps: 452 − 6.",
+       "form_prompt": "Use 2 jumps: 452 − 6. 452 − 6 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "446",
        "accept": [
-        "200"
+        "446"
        ],
-       "paper_answer": "200",
-       "answer_full": "200 (the arrow is at 220)",
+       "paper_answer": "−2 to 450, −4 to 446",
+       "answer_full": "−2 to 450, −4 to 446. 446.",
        "points": 1,
-       "help": "Circle the closer number.",
-       "read_aloud": "Circle the closer number.",
-       "model_boxes": false,
-       "answer_line": "The arrow is closer to 200 / 300",
+       "help": "Use 2 jumps: 452 − 6. What is 452 minus 6?",
+       "read_aloud": "Use 2 jumps: 452 − 6. What is 452 minus 6?",
+       "model_boxes": true,
+       "answer_line": "452 − 6 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1320,21 +1596,17 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G2_Estimate_on_a_number_line_to_1000",
-        "title": "Estimate on a number line to 1,000",
-        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
-        "slug": "g2-estimate-on-a-number-line-to-1000",
-        "week": "W04",
-        "problem": "You Do 4",
-        "helper": "nl"
+        "id": "G2_Subtract_1s_across_a_10",
+        "title": "Subtract 1s across a 10",
+        "url": "/lessons/g2-subtract-1s-across-a-10/",
+        "slug": "g2-subtract-1s-across-a-10",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "J"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "300": "200",
-        "320": "220",
-        "400": "300"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1343,6 +1615,59 @@
       {
        "id": "quiz-g2-essential-w06-4",
        "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 4,
+        "gap": 2,
+        "lesson": "G1_Count_in_2s_5s_and_10s"
+       },
+       "ccss": [
+        "2.OA.C.3"
+       ],
+       "prompt": "Count the counters in 2s.",
+       "form_prompt": "Count the counters in 2s. Type the 5 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 8; 10; 12; 14",
+       "accept": [
+        "6; 8; 10; 12; 14",
+        "6, 8, 10, 12, 14"
+       ],
+       "paper_answer": "6, 8, 10, 12, 14",
+       "answer_full": "6, 8, 10, 12, 14",
+       "points": 1,
+       "help": "Count the counters in 2s.",
+       "read_aloud": "Count the counters in 2s.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w06.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G1_Count_in_2s_5s_and_10s",
+        "title": "Count in 2s, 5s and 10s",
+        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
+        "slug": "g1-count-in-2s-5s-and-10s",
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": "groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w06-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 2,
@@ -1374,7 +1699,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g2-essential/w06.html",
-        "cell": "youdo-3"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G2_Represent_numbers_to_1000",
@@ -1394,12 +1719,12 @@
        }
       }
      ],
-     "topic": "Add and subtract 1s and 10s"
+     "topic": "Add and subtract 10s; add and subtract across a 10"
     },
     "w07": {
-     "name": "Week 6 quiz",
+     "name": "Week 7 quiz",
      "week": 7,
-     "unit_week": 6,
+     "unit_week": 7,
      "block": "Number & Operations in Base Ten",
      "subtitle": "Addition and subtraction",
      "paper": "quiz-g2-essential/w07.pdf",
@@ -1407,7 +1732,7 @@
      "html": "quiz-g2-essential/w07.html",
      "key_html": "quiz-g2-essential/w07-key.html",
      "pages": 2,
-     "minutes": 9,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -1418,19 +1743,14 @@
        "title": "Add and subtract 100s"
       },
       {
-       "slug": "g2-add-1s-across-a-10",
-       "id": "G2_Add_1s_across_a_10",
-       "title": "Add 1s across a 10"
-      },
-      {
-       "slug": "g2-subtract-1s-across-a-10",
-       "id": "G2_Subtract_1s_across_a_10",
-       "title": "Subtract 1s across a 10"
-      },
-      {
        "slug": "g2-add-two-numbers-no-exchange",
        "id": "G2_Add_two_numbers_no_exchange",
        "title": "Add two numbers (no exchange)"
+      },
+      {
+       "slug": "g2-subtract-two-numbers-no-exchange",
+       "id": "G2_Subtract_two_numbers_no_exchange",
+       "title": "Subtract two numbers (no exchange)"
       }
      ],
      "gate": {
@@ -1439,19 +1759,19 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W07 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "where": "quiz-g2-essential W07",
+        "rule": "count",
+        "msg": "5 questions (aim 7)"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W07 3",
+        "where": "quiz-g2-essential W07 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -1513,102 +1833,6 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.NBT.B.5"
-       ],
-       "prompt": "Use 2 jumps: 348 + 7.",
-       "form_prompt": "Use 2 jumps: 348 + 7. 348 + 7 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "355",
-       "accept": [
-        "355"
-       ],
-       "paper_answer": "+2 to 350, +5 to 355",
-       "answer_full": "+2 to 350, +5 to 355. 355.",
-       "points": 1,
-       "help": "Use 2 jumps: 348 + 7. What is 348 plus 7?",
-       "read_aloud": "Use 2 jumps: 348 + 7. What is 348 plus 7?",
-       "model_boxes": true,
-       "answer_line": "348 + 7 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w07.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G2_Add_1s_across_a_10",
-        "title": "Add 1s across a 10",
-        "url": "/lessons/g2-add-1s-across-a-10/",
-        "slug": "g2-add-1s-across-a-10",
-        "week": "W07",
-        "problem": "Exit ticket 1",
-        "helper": "J"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w07-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.NBT.B.5"
-       ],
-       "prompt": "Use 2 jumps: 452 − 6.",
-       "form_prompt": "Use 2 jumps: 452 − 6. 452 − 6 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "446",
-       "accept": [
-        "446"
-       ],
-       "paper_answer": "−2 to 450, −4 to 446",
-       "answer_full": "−2 to 450, −4 to 446. 446.",
-       "points": 1,
-       "help": "Use 2 jumps: 452 − 6. What is 452 minus 6?",
-       "read_aloud": "Use 2 jumps: 452 − 6. What is 452 minus 6?",
-       "model_boxes": true,
-       "answer_line": "452 − 6 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w07.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G2_Subtract_1s_across_a_10",
-        "title": "Subtract 1s across a 10",
-        "url": "/lessons/g2-subtract-1s-across-a-10/",
-        "slug": "g2-subtract-1s-across-a-10",
-        "week": "W07",
-        "problem": "Exit ticket 1",
-        "helper": "J"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w07-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
         "2.NBT.B.7"
        ],
        "prompt": "Work out 355 + 442.",
@@ -1653,31 +1877,27 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w07-5",
-       "n": 5,
-       "section": "review",
-       "review_of": {
-        "week": 6,
-        "gap": 1,
-        "lesson": "G2_Add_and_subtract_1s"
-       },
+       "id": "quiz-g2-essential-w07-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
        "ccss": [
         "2.NBT.B.7"
        ],
-       "prompt": "Start at 466. Count back 4. Where do you end?",
-       "form_prompt": "Start at 466. Count back 4. Where do you end?",
-       "form": "as on paper",
+       "prompt": "Complete the column subtraction.",
+       "form_prompt": "Complete the column subtraction. 744 − 221 = ___",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "462",
+       "answer": "523",
        "accept": [
-        "462"
+        "523"
        ],
-       "paper_answer": "462",
-       "answer_full": "462",
+       "paper_answer": "523",
+       "answer_full": "523",
        "points": 1,
-       "help": "Start at 466. Count back 4. Where do you end? What number is missing in box?",
-       "read_aloud": "Start at 466. Count back 4. Where do you end? What number is missing in box?",
+       "help": "Complete the column subtraction.",
+       "read_aloud": "Complete the column subtraction.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1685,24 +1905,23 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g2-essential/w07.html",
-        "cell": "youdo-4"
+        "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G2_Add_and_subtract_1s",
-        "title": "Add and subtract 1s",
-        "url": "/lessons/g2-add-and-subtract-1s/",
-        "slug": "g2-add-and-subtract-1s",
-        "week": "W06",
-        "problem": "You Do 5",
-        "helper": "line10"
+        "id": "G2_Subtract_two_numbers_no_exchange",
+        "title": "Subtract two numbers (no exchange)",
+        "url": "/lessons/g2-subtract-two-numbers-no-exchange/",
+        "slug": "g2-subtract-two-numbers-no-exchange",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "cm"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "5": "4",
-        "486": "466",
-        "480": "460",
-        "481": "462"
+        "231": "221",
+        "764": "744",
+        "533": "523"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1710,8 +1929,61 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w07-6",
-       "n": 6,
+       "id": "quiz-g2-essential-w07-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 6,
+        "gap": 1,
+        "lesson": "G2_Subtract_1s_across_a_10"
+       },
+       "ccss": [
+        "2.NBT.B.5"
+       ],
+       "prompt": "24 − 6. Take the ones first.",
+       "form_prompt": "24 − 6. Take the ones first. 24 − 4 = (a) ___ 20 − 2 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "20; 18",
+       "accept": [
+        "20; 18",
+        "20, 18"
+       ],
+       "paper_answer": "18",
+       "answer_full": "20; 18",
+       "points": 1,
+       "help": "24 − 6. Take the ones first. What is 24 minus 4? What is 20 minus 2?",
+       "read_aloud": "24 − 6. Take the ones first. What is 24 minus 4? What is 20 minus 2?",
+       "model_boxes": false,
+       "answer_line": "24 − 4 = ___ 20 − 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w07.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Subtract_1s_across_a_10",
+        "title": "Subtract 1s across a 10",
+        "url": "/lessons/g2-subtract-1s-across-a-10/",
+        "slug": "g2-subtract-1s-across-a-10",
+        "week": "W06",
+        "problem": "You Do 2",
+        "helper": "tframes"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w07-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 3,
@@ -1722,13 +1994,13 @@
         "2.NBT.A.4"
        ],
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Write <, > or =. 463 ___ 400 + 60 + 3",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "=",
        "accept": [
-        "1"
+        "="
        ],
        "paper_answer": "=",
        "answer_full": "= (400 + 60 + 3 = 463)",
@@ -1764,49 +2036,55 @@
        }
       }
      ],
-     "topic": "Add and subtract 100s; add and subtract across a 10"
+     "topic": "Add and subtract with no exchange; 100s"
     },
     "w08": {
-     "name": "Week 7 quiz",
+     "name": "Week 8 quiz",
      "week": 8,
-     "unit_week": 7,
+     "unit_week": 8,
      "block": "Number & Operations in Base Ten",
      "subtitle": "Addition and subtraction",
      "paper": "quiz-g2-essential/w08.pdf",
      "key": "quiz-g2-essential/w08-key.pdf",
      "html": "quiz-g2-essential/w08.html",
      "key_html": "quiz-g2-essential/w08-key.html",
-     "pages": 3,
+     "pages": 2,
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g2-subtract-two-numbers-no-exchange",
-       "id": "G2_Subtract_two_numbers_no_exchange",
-       "title": "Subtract two numbers (no exchange)"
-      },
-      {
        "slug": "g2-add-two-numbers-across-a-10",
        "id": "G2_Add_two_numbers_across_a_10",
        "title": "Add two numbers (across a 10)"
       },
       {
-       "slug": "g2-inverse-operations",
-       "id": "G2_Inverse_operations",
-       "title": "Inverse operations"
+       "slug": "g1-subtract-two-2-digit-numbers-across-a-10",
+       "id": "G1_Subtract_two_2digit_across_10",
+       "title": "Subtract two 2-digit numbers (across a 10)"
+      },
+      {
+       "slug": "g2-subtract-two-numbers-across-a-10",
+       "id": "G2_Subtract_two_numbers_across_a_10",
+       "title": "Subtract two numbers (across a 10)"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g2-essential W08",
         "rule": "count",
         "msg": "5 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W08 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
@@ -1828,64 +2106,12 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 2
      },
      "items": [
       {
        "id": "quiz-g2-essential-w08-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.NBT.B.7"
-       ],
-       "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. 744 − 221 = ___",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "523",
-       "accept": [
-        "523"
-       ],
-       "paper_answer": "523",
-       "answer_full": "523",
-       "points": 1,
-       "help": "Complete the column subtraction.",
-       "read_aloud": "Complete the column subtraction.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w08.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G2_Subtract_two_numbers_no_exchange",
-        "title": "Subtract two numbers (no exchange)",
-        "url": "/lessons/g2-subtract-two-numbers-no-exchange/",
-        "slug": "g2-subtract-two-numbers-no-exchange",
-        "week": "W08",
-        "problem": "You Do 1",
-        "helper": "cm"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "231": "221",
-        "764": "744",
-        "533": "523"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w08-2",
-       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1933,6 +2159,57 @@
        }
       },
       {
+       "id": "quiz-g2-essential-w08-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.B.5"
+       ],
+       "prompt": "Use base 10. Work out 43 − 25. Do you need to exchange?",
+       "form_prompt": "Use base 10. Work out 43 − 25. Do you need to exchange? Type Yes or No: (a) ___ 43 − 25 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "Yes; 18",
+       "accept": [
+        "Yes; 18",
+        "yes; 18",
+        "Yes, 18",
+        "yes, 18"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes (3 − 5) · 43 − 25 = 18",
+       "points": 1,
+       "help": "Use base 10. Work out 43 − 25. Do you need to exchange? What is 43 minus 25?",
+       "read_aloud": "Use base 10. Work out 43 − 25. Do you need to exchange? What is 43 minus 25?",
+       "model_boxes": false,
+       "answer_line": "Yes No 43 − 25 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w08.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G1_Subtract_two_2digit_across_10",
+        "title": "Subtract two 2-digit numbers (across a 10)",
+        "url": "/lessons/g1-subtract-two-2-digit-numbers-across-a-10/",
+        "slug": "g1-subtract-two-2-digit-numbers-across-a-10",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "to_chart"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
        "id": "quiz-g2-essential-w08-3",
        "n": 3,
        "section": "week",
@@ -1940,25 +2217,22 @@
        "ccss": [
         "2.NBT.B.7"
        ],
-       "prompt": "Sam says 85 − 32 = 63. Check it. Fix it.",
-       "form_prompt": "Sam says 85 − 32 = 63. Check it. Fix it. 63 + 32 = (a) ___ Is Sam correct? (b) ___ Type Yes or No. 85 − 32 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Complete the column subtraction.",
+       "form_prompt": "Complete the column subtraction. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "95; No; 53",
+       "answer": "1",
        "accept": [
-        "95; No; 53",
-        "95; no; 53",
-        "95, No, 53",
-        "95, no, 53"
+        "1"
        ],
-       "paper_answer": "53",
-       "answer_full": "63 + 32 = 95, so No. 85 − 32 = 53",
+       "paper_answer": "7 tens 12 ones",
+       "answer_full": "7 tens 12 ones · 346",
        "points": 1,
-       "help": "Sam says 85 − 32 = 63. Check it. Fix it. What is 63 plus 32? What is 85 minus 32?",
-       "read_aloud": "Sam says 85 − 32 = 63. Check it. Fix it. What is 63 plus 32? What is 85 minus 32?",
+       "help": "Complete the column subtraction.",
+       "read_aloud": "Complete the column subtraction.",
        "model_boxes": false,
-       "answer_line": "63 + 32 = ___ Correct? Yes / No 85 − 32 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1967,13 +2241,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G2_Inverse_operations",
-        "title": "Inverse operations",
-        "url": "/lessons/g2-inverse-operations/",
-        "slug": "g2-inverse-operations",
+        "id": "G2_Subtract_two_numbers_across_a_10",
+        "title": "Subtract two numbers (across a 10)",
+        "url": "/lessons/g2-subtract-two-numbers-across-a-10/",
+        "slug": "g2-subtract-two-numbers-across-a-10",
         "week": "W08",
-        "problem": "You Do 3",
-        "helper": "PW"
+        "problem": "You Do 2",
+        "helper": "cm"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1990,27 +2264,28 @@
        "review_of": {
         "week": 6,
         "gap": 2,
-        "lesson": "G2_Add_and_subtract_1s"
+        "lesson": "G2_Add_1s_across_a_10"
        },
        "ccss": [
-        "2.NBT.B.7"
+        "2.NBT.B.5"
        ],
-       "prompt": "Work out 352 + 4.",
-       "form_prompt": "Work out 352 + 4. 352 + 4 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 47 + 6 = ___ Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "356",
+       "answer": "50; 53; 53",
        "accept": [
-        "356"
+        "50; 53; 53",
+        "50, 53, 53"
        ],
-       "paper_answer": "356",
-       "answer_full": "356",
+       "paper_answer": "50; 53",
+       "answer_full": "50; 53. 47 + 6 = 53.",
        "points": 1,
-       "help": "Work out 352 + 4. What is 352 plus 4?",
-       "read_aloud": "Work out 352 + 4. What is 352 plus 4?",
+       "help": "Complete. What is 47 plus 6?",
+       "read_aloud": "Complete. What is 47 plus 6?",
        "model_boxes": false,
-       "answer_line": "352 + 4 = ___",
+       "answer_line": "47 + 6 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -2019,13 +2294,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G2_Add_and_subtract_1s",
-        "title": "Add and subtract 1s",
-        "url": "/lessons/g2-add-and-subtract-1s/",
-        "slug": "g2-add-and-subtract-1s",
+        "id": "G2_Add_1s_across_a_10",
+        "title": "Add 1s across a 10",
+        "url": "/lessons/g2-add-1s-across-a-10/",
+        "slug": "g2-add-1s-across-a-10",
         "week": "W06",
         "problem": "You Do 1",
-        "helper": "roomy"
+        "helper": "J"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2045,23 +2320,23 @@
         "lesson": "G1_Count_in_2s_5s_and_10s"
        },
        "ccss": [
-        "2.NBT.A.2"
+        "2.OA.C.3"
        ],
-       "prompt": "Count in 10s. Fill in the missing numbers.",
-       "form_prompt": "Count in 10s. Fill in the missing numbers. Type the 3 answers in order, with a ; between them.",
+       "prompt": "Count the counters in 2s.",
+       "form_prompt": "Count the counters in 2s. Type the 5 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "50; 60; 80",
+       "answer": "6; 8; 10; 12; 14",
        "accept": [
-        "50; 60; 80",
-        "50, 60, 80"
+        "6; 8; 10; 12; 14",
+        "6, 8, 10, 12, 14"
        ],
-       "paper_answer": "50, 60, 80",
-       "answer_full": "50, 60, 80",
+       "paper_answer": "6, 8, 10, 12, 14",
+       "answer_full": "6, 8, 10, 12, 14",
        "points": 1,
-       "help": "Count in 10s. Fill in the missing numbers.",
-       "read_aloud": "Count in 10s. Fill in the missing numbers.",
+       "help": "Count the counters in 2s.",
+       "read_aloud": "Count the counters in 2s.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2077,8 +2352,8 @@
         "url": "/lessons/g1-count-in-2s-5s-and-10s/",
         "slug": "g1-count-in-2s-5s-and-10s",
         "week": "W04",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "groups"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2089,60 +2364,59 @@
        }
       }
      ],
-     "topic": "Add across a 10; subtract with no exchange"
+     "topic": "Add and subtract across a 10"
     },
     "w09": {
-     "name": "Week 8 quiz",
+     "name": "Week 9 quiz",
      "week": 9,
-     "unit_week": 8,
+     "unit_week": 9,
      "block": "Number & Operations in Base Ten",
-     "subtitle": "Addition and subtraction · Measurement",
+     "subtitle": "Addition and subtraction",
      "paper": "quiz-g2-essential/w09.pdf",
      "key": "quiz-g2-essential/w09-key.pdf",
      "html": "quiz-g2-essential/w09.html",
      "key_html": "quiz-g2-essential/w09-key.html",
      "pages": 2,
-     "minutes": 6,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
+       "slug": "g2-add-two-numbers-across-a-100",
+       "id": "G2_Add_two_numbers_across_a_100",
+       "title": "Add two numbers (across a 100)"
+      },
+      {
+       "slug": "g2-subtract-two-numbers-across-a-100",
+       "id": "G2_Subtract_two_numbers_across_a_100",
+       "title": "Subtract two numbers (across a 100)"
+      },
+      {
        "slug": "g2-add-up-to-four-two-digit-numbers",
        "id": "G2_Add_up_to_four_two_digit_numbers",
        "title": "Add up to four two-digit numbers"
-      },
-      {
-       "slug": "g2-measure-in-metres-and-centimetres",
-       "id": "G2_Measure_in_metres_and_centimetres",
-       "title": "Measure in meters and centimeters"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 3,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g2-essential W09",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W09",
         "rule": "count",
-        "msg": "4 questions (aim 7)"
+        "msg": "5 questions (aim 7)"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W09 1",
+        "where": "quiz-g2-essential W09 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W09 2",
+        "where": "quiz-g2-essential W09 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -2154,6 +2428,104 @@
       {
        "id": "quiz-g2-essential-w09-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "prompt": "Work out.",
+       "form_prompt": "Work out. 382 + 244 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "626",
+       "accept": [
+        "626"
+       ],
+       "paper_answer": "626",
+       "answer_full": "626",
+       "points": 1,
+       "help": "Work out. What is 382 plus 244?",
+       "read_aloud": "Work out. What is 382 plus 244?",
+       "model_boxes": false,
+       "answer_line": "382 + 244 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Add_two_numbers_across_a_100",
+        "title": "Add two numbers (across a 100)",
+        "url": "/lessons/g2-add-two-numbers-across-a-100/",
+        "slug": "g2-add-two-numbers-across-a-100",
+        "week": "W09",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "144": "244",
+        "392": "382",
+        "536": "626"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w09-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "prompt": "Find the difference.",
+       "form_prompt": "Find the difference. 816 − 296 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "520",
+       "accept": [
+        "520"
+       ],
+       "paper_answer": "520",
+       "answer_full": "520",
+       "points": 1,
+       "help": "Find the difference. What is 816 minus 296?",
+       "read_aloud": "Find the difference. What is 816 minus 296?",
+       "model_boxes": false,
+       "answer_line": "816 − 296 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Subtract_two_numbers_across_a_100",
+        "title": "Subtract two numbers (across a 100)",
+        "url": "/lessons/g2-subtract-two-numbers-across-a-100/",
+        "slug": "g2-subtract-two-numbers-across-a-100",
+        "week": "W09",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "396": "296",
+        "836": "816",
+        "440": "520"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w09-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2185,7 +2557,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g2-essential/w09.html",
-        "cell": "youdo-0"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G2_Add_up_to_four_two_digit_numbers",
@@ -2205,143 +2577,33 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w09-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.MD.A.1",
-        "2.MD.A.2"
-       ],
-       "prompt": "Circle the tool to measure the bookcase.",
-       "form_prompt": "Circle the tool to measure the bookcase.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "meter stick",
-        "ruler"
-       ],
-       "answer": "meter stick",
-       "accept": [
-        "meter stick"
-       ],
-       "paper_answer": "meter stick",
-       "answer_full": "meter stick (the ruler is too short)",
-       "points": 1,
-       "help": "Circle the tool to measure the bookcase. Is it meter stick or ruler?",
-       "read_aloud": "Circle the tool to measure the bookcase. Is it meter stick or ruler?",
-       "model_boxes": false,
-       "answer_line": "meter stick ruler",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w09.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G2_Measure_in_metres_and_centimetres",
-        "title": "Measure in meters and centimeters",
-        "url": "/lessons/g2-measure-in-metres-and-centimetres/",
-        "slug": "g2-measure-in-metres-and-centimetres",
-        "week": "W09",
-        "problem": "Exit ticket 2",
-        "helper": "beside_ruler"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w09-3",
-       "n": 3,
-       "section": "review",
-       "review_of": {
-        "week": 8,
-        "gap": 1,
-        "lesson": "G2_Add_two_numbers_across_a_10"
-       },
-       "ccss": [
-        "2.NBT.B.7"
-       ],
-       "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. 379 + 115 = ___ Type the total.",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "494",
-       "accept": [
-        "494"
-       ],
-       "paper_answer": "494",
-       "answer_full": "494",
-       "points": 1,
-       "help": "Complete the column addition.",
-       "read_aloud": "Complete the column addition.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w09.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G2_Add_two_numbers_across_a_10",
-        "title": "Add two numbers (across a 10)",
-        "url": "/lessons/g2-add-two-numbers-across-a-10/",
-        "slug": "g2-add-two-numbers-across-a-10",
-        "week": "W08",
-        "problem": "You Do 6",
-        "helper": "cm"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "135": "115",
-        "349": "379",
-        "484": "494"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-g2-essential-w09-4",
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 4,
-        "gap": 5,
-        "lesson": "G2_Number_line_to_1000"
+        "week": 8,
+        "gap": 1,
+        "lesson": "G1_Subtract_two_2digit_across_10"
        },
        "ccss": [
-        "2.MD.B.6",
-        "2.NBT.A.1"
+        "2.NBT.B.5"
        ],
-       "prompt": "Write the missing numbers.",
-       "form_prompt": "Write the missing numbers. Type the 2 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Exchange 1 ten for 10 ones. Draw it. Work out 52 − 27.",
+       "form_prompt": "Exchange 1 ten for 10 ones. Draw it. Work out 52 − 27. 52 − 27 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "140; 160",
+       "answer": "25",
        "accept": [
-        "140; 160",
-        "140, 160"
+        "25"
        ],
-       "paper_answer": "140 and 160",
-       "answer_full": "140 and 160",
+       "paper_answer": "25",
+       "answer_full": "25 (4 tens and 12 ones, take away 2 tens 7 ones)",
        "points": 1,
-       "help": "Write the missing numbers.",
-       "read_aloud": "Write the missing numbers.",
+       "help": "Exchange 1 ten for 10 ones. Draw it. Work out 52 − 27. What is 52 minus 27?",
+       "read_aloud": "Exchange 1 ten for 10 ones. Draw it. Work out 52 − 27. What is 52 minus 27?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "52 − 27 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -2350,19 +2612,73 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G2_Number_line_to_1000",
-        "title": "Number line to 1,000",
-        "url": "/lessons/g2-number-line-to-1000/",
-        "slug": "g2-number-line-to-1000",
-        "week": "W04",
+        "id": "G1_Subtract_two_2digit_across_10",
+        "title": "Subtract two 2-digit numbers (across a 10)",
+        "url": "/lessons/g1-subtract-two-2-digit-numbers-across-a-10/",
+        "slug": "g1-subtract-two-2-digit-numbers-across-a-10",
+        "week": "W08",
         "problem": "You Do 2",
-        "helper": "nl"
+        "helper": "replace"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w09-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 5,
+        "gap": 4,
+        "lesson": "G2_Add_and_subtract_1s"
+       },
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "prompt": "Start at 466. Count back 4. Where do you end?",
+       "form_prompt": "Start at 466. Count back 4. Where do you end?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "462",
+       "accept": [
+        "462"
+       ],
+       "paper_answer": "462",
+       "answer_full": "462",
+       "points": 1,
+       "help": "Start at 466. Count back 4. Where do you end? What number is missing in box?",
+       "read_aloud": "Start at 466. Count back 4. Where do you end? What number is missing in box?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w09.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_1s",
+        "title": "Add and subtract 1s",
+        "url": "/lessons/g2-add-and-subtract-1s/",
+        "slug": "g2-add-and-subtract-1s",
+        "week": "W05",
+        "problem": "You Do 5",
+        "helper": "line10"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "130": "140",
-        "180": "160"
+        "5": "4",
+        "486": "466",
+        "480": "460",
+        "481": "462"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2370,12 +2686,12 @@
        }
       }
      ],
-     "topic": "Add up to four numbers; meters and centimeters"
+     "topic": "Add and subtract across a 100; add up to four numbers"
     },
     "w10": {
-     "name": "Week 9 quiz",
+     "name": "Week 10 quiz",
      "week": 10,
-     "unit_week": 9,
+     "unit_week": 10,
      "block": "Number & Operations in Base Ten",
      "subtitle": "Measurement",
      "paper": "quiz-g2-essential/w10.pdf",
@@ -2490,25 +2806,25 @@
        "review_of": {
         "week": 8,
         "gap": 2,
-        "lesson": "G2_Subtract_two_numbers_no_exchange"
+        "lesson": "G2_Add_two_numbers_across_a_10"
        },
        "ccss": [
         "2.NBT.B.7"
        ],
-       "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. 985 − 805 = ___",
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. 379 + 115 = ___ Type the total.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "180",
+       "answer": "494",
        "accept": [
-        "180"
+        "494"
        ],
-       "paper_answer": "180",
-       "answer_full": "180",
+       "paper_answer": "494",
+       "answer_full": "494",
        "points": 1,
-       "help": "Complete the column subtraction.",
-       "read_aloud": "Complete the column subtraction.",
+       "help": "Complete the column addition.",
+       "read_aloud": "Complete the column addition.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2519,20 +2835,20 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G2_Subtract_two_numbers_no_exchange",
-        "title": "Subtract two numbers (no exchange)",
-        "url": "/lessons/g2-subtract-two-numbers-no-exchange/",
-        "slug": "g2-subtract-two-numbers-no-exchange",
+        "id": "G2_Add_two_numbers_across_a_10",
+        "title": "Add two numbers (across a 10)",
+        "url": "/lessons/g2-add-two-numbers-across-a-10/",
+        "slug": "g2-add-two-numbers-across-a-10",
         "week": "W08",
-        "problem": "You Do 3",
+        "problem": "You Do 6",
         "helper": "cm"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "605": "805",
-        "975": "985",
-        "370": "180"
+        "135": "115",
+        "349": "379",
+        "484": "494"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2546,42 +2862,39 @@
        "review_of": {
         "week": 6,
         "gap": 4,
-        "lesson": "G2_Add_and_subtract_1s"
+        "lesson": "G2_Subtract_1s_across_a_10"
        },
        "ccss": [
-        "2.NBT.B.7"
+        "2.NBT.B.5"
        ],
-       "prompt": "3 ones are crossed out. Work out 768 − 3.",
-       "form_prompt": "3 ones are crossed out. Work out 768 − 3. 768 − 3 = ___",
+       "prompt": "Does 561 − 3 cross a 10? Circle Yes or No.",
+       "form_prompt": "Does 561 − 3 cross a 10? Circle Yes or No. Yes No 561 − 3 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "765",
+       "answer": "558",
        "accept": [
-        "765"
+        "558"
        ],
-       "paper_answer": "765",
-       "answer_full": "765",
+       "paper_answer": "Yes: there is only 1 one",
+       "answer_full": "Yes: there is only 1 one. 561 − 1 = 560, 560 − 2 = 558.",
        "points": 1,
-       "help": "3 ones are crossed out. Work out 768 − 3. What is 768 minus 3?",
-       "read_aloud": "3 ones are crossed out. Work out 768 − 3. What is 768 minus 3?",
+       "help": "Does 561 − 3 cross a 10? Circle Yes or No. What is 561 minus 3?",
+       "read_aloud": "Does 561 − 3 cross a 10? Circle Yes or No. What is 561 minus 3?",
        "model_boxes": false,
-       "answer_line": "768 − 3 = ___",
+       "answer_line": "Yes No 561 − 3 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w10.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Add_and_subtract_1s",
-        "title": "Add and subtract 1s",
-        "url": "/lessons/g2-add-and-subtract-1s/",
-        "slug": "g2-add-and-subtract-1s",
+        "id": "G2_Subtract_1s_across_a_10",
+        "title": "Subtract 1s across a 10",
+        "url": "/lessons/g2-subtract-1s-across-a-10/",
+        "slug": "g2-subtract-1s-across-a-10",
         "week": "W06",
-        "problem": "You Do 2",
-        "helper": "roomy"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2604,27 +2917,16 @@
      "key": "quiz-g2-essential/w11-key.pdf",
      "html": "quiz-g2-essential/w11.html",
      "key_html": "quiz-g2-essential/w11-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
-     "left_out": [
-      {
-       "slug": "g2-measure-in-centimetres-and-millimetres",
-       "title": "Measure in centimeters and millimeters",
-       "why": "None of its lesson problems works as a written quiz question."
-      }
-     ],
+     "left_out": [],
      "lessons": [
       {
-       "slug": "g2-measure-in-millimetres",
-       "id": "G2_Measure_in_millimetres",
-       "title": "Measure in millimeters"
-      },
-      {
-       "slug": "g2-measure-in-centimetres-and-millimetres",
-       "id": "G2_Measure_in_centimetres_and_millimetres",
-       "title": "Measure in centimeters and millimeters"
+       "slug": "g2-measure-in-metres-and-centimetres",
+       "id": "G2_Measure_in_metres_and_centimetres",
+       "title": "Measure in meters and centimeters"
       }
      ],
      "gate": {
@@ -2663,7 +2965,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -2672,39 +2974,43 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.MD.A.1"
+        "2.MD.A.1",
+        "2.MD.A.2"
        ],
-       "prompt": "Circle the longer length.",
-       "form_prompt": "Circle the longer length.",
+       "prompt": "Circle the tool to measure the bookcase.",
+       "form_prompt": "Circle the tool to measure the bookcase.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "1 cm",
-        "1 mm"
+        "meter stick",
+        "ruler"
        ],
-       "answer": "1 cm",
+       "answer": "meter stick",
        "accept": [
-        "1 cm"
+        "meter stick"
        ],
-       "paper_answer": "1 cm",
-       "answer_full": "1 cm",
+       "paper_answer": "meter stick",
+       "answer_full": "meter stick (the ruler is too short)",
        "points": 1,
-       "help": "Circle the longer length. Is it 1 cm or 1 mm?",
-       "read_aloud": "Circle the longer length. Is it 1 cm or 1 mm?",
+       "help": "Circle the tool to measure the bookcase. Is it meter stick or ruler?",
+       "read_aloud": "Circle the tool to measure the bookcase. Is it meter stick or ruler?",
        "model_boxes": false,
-       "answer_line": "1 cm 1 mm",
+       "answer_line": "meter stick ruler",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w11.html",
+        "cell": "youdo-0"
+       },
        "source_lesson": {
-        "id": "G2_Measure_in_millimetres",
-        "title": "Measure in millimeters",
-        "url": "/lessons/g2-measure-in-millimetres/",
-        "slug": "g2-measure-in-millimetres",
+        "id": "G2_Measure_in_metres_and_centimetres",
+        "title": "Measure in meters and centimeters",
+        "url": "/lessons/g2-measure-in-metres-and-centimetres/",
+        "slug": "g2-measure-in-metres-and-centimetres",
         "week": "W11",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "Exit ticket 2",
+        "helper": "beside_ruler"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
@@ -2775,25 +3081,26 @@
        "review_of": {
         "week": 7,
         "gap": 4,
-        "lesson": "G2_Add_two_numbers_no_exchange"
+        "lesson": "G2_Add_and_subtract_100s"
        },
        "ccss": [
-        "2.NBT.B.7"
+        "2.NBT.B.7",
+        "2.NBT.B.8"
        ],
-       "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. 680 + 209 = ___ Type the total.",
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. The whole is 972. One part is 772. What is the other part? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "889",
+       "answer": "200",
        "accept": [
-        "889"
+        "200"
        ],
-       "paper_answer": "889",
-       "answer_full": "889",
+       "paper_answer": "200",
+       "answer_full": "200",
        "points": 1,
-       "help": "Complete the column addition.",
-       "read_aloud": "Complete the column addition.",
+       "help": "Complete the part-whole model.",
+       "read_aloud": "Complete the part-whole model.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2804,20 +3111,20 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G2_Add_two_numbers_no_exchange",
-        "title": "Add two numbers (no exchange)",
-        "url": "/lessons/g2-add-two-numbers-no-exchange/",
-        "slug": "g2-add-two-numbers-no-exchange",
+        "id": "G2_Add_and_subtract_100s",
+        "title": "Add and subtract 100s",
+        "url": "/lessons/g2-add-and-subtract-100s/",
+        "slug": "g2-add-and-subtract-100s",
         "week": "W07",
-        "problem": "You Do 6",
-        "helper": "cm"
+        "problem": "You Do 4",
+        "helper": "part_whole"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "309": "209",
-        "480": "680",
-        "789": "889"
+        "572": "772",
+        "872": "972",
+        "300": "200"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2825,7 +3132,7 @@
        }
       }
      ],
-     "topic": "Measure in millimeters"
+     "topic": "Measure in meters and centimeters"
     },
     "w12": {
      "name": "Week 2 quiz",
@@ -2856,7 +3163,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -2891,6 +3198,12 @@
        {
         "level": "WARN",
         "where": "quiz-g2-essential W12 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W12 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -3054,47 +3367,43 @@
        "review_of": {
         "week": 8,
         "gap": 4,
-        "lesson": "G2_Add_two_numbers_across_a_10"
+        "lesson": "G1_Subtract_two_2digit_across_10"
        },
        "ccss": [
-        "2.NBT.B.7"
+        "2.NBT.B.5"
        ],
-       "prompt": "Work out 126 + 257.",
-       "form_prompt": "Work out 126 + 257. 126 + 257 = ___",
+       "prompt": "Joud says 65 − 29 = 44. Joud did 9 − 5 in the ones. What mistake has Joud made?",
+       "form_prompt": "Joud says 65 − 29 = 44. Joud did 9 − 5 in the ones. This is a mistake. Work it out correctly. 65 − 29 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "383",
+       "answer": "36",
        "accept": [
-        "383"
+        "36"
        ],
-       "paper_answer": "383",
-       "answer_full": "383",
+       "paper_answer": "Joud did 9 − 5, not 5 − 9",
+       "answer_full": "Joud did 9 − 5, not 5 − 9. Exchange: 15 − 9 = 6, 5 − 2 = 3 tens. 65 − 29 = 36",
        "points": 1,
-       "help": "Work out 126 + 257. What is 126 plus 257?",
-       "read_aloud": "Work out 126 + 257. What is 126 plus 257?",
+       "help": "Joud says 65 − 29 = 44. Joud did 9 − 5 in the ones. What mistake has Joud made? What is 65 minus 29?",
+       "read_aloud": "Joud says 65 − 29 = 44. Joud did 9 − 5 in the ones. What mistake has Joud made? What is 65 minus 29?",
        "model_boxes": false,
-       "answer_line": "126 + 257 = ___",
+       "answer_line": "65 − 29 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Add_two_numbers_across_a_10",
-        "title": "Add two numbers (across a 10)",
-        "url": "/lessons/g2-add-two-numbers-across-a-10/",
-        "slug": "g2-add-two-numbers-across-a-10",
+        "id": "G1_Subtract_two_2digit_across_10",
+        "title": "Subtract two 2-digit numbers (across a 10)",
+        "url": "/lessons/g1-subtract-two-2-digit-numbers-across-a-10/",
+        "slug": "g1-subtract-two-2-digit-numbers-across-a-10",
         "week": "W08",
-        "problem": "Exit ticket 1",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "136": "126",
-        "457": "257",
-        "593": "383"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -3386,31 +3695,32 @@
        "review_of": {
         "week": 9,
         "gap": 4,
-        "lesson": "G2_Measure_in_metres_and_centimetres"
+        "lesson": "G2_Add_up_to_four_two_digit_numbers"
        },
        "ccss": [
-        "2.MD.A.1",
-        "2.MD.A.2"
+        "2.NBT.B.6"
        ],
-       "prompt": "Circle the tool to measure the door.",
-       "form_prompt": "Circle the tool to measure the door.",
+       "prompt": "Circle the answer to 13 + 24 + 16 + 21.",
+       "form_prompt": "Circle the answer to 13 + 24 + 16 + 21.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "meter stick",
-        "ruler"
+        "64",
+        "74",
+        "614",
+        "84"
        ],
-       "answer": "meter stick",
+       "answer": "74",
        "accept": [
-        "meter stick"
+        "74"
        ],
-       "paper_answer": "meter stick",
-       "answer_full": "meter stick",
+       "paper_answer": "74",
+       "answer_full": "74 (ones 3 + 4 + 6 + 1 = 14: write 4, move 1 ten. Tens 1 + 2 + 1 + 2 + 1 = 7)",
        "points": 1,
-       "help": "Circle the tool to measure the door. Is it meter stick or ruler?",
-       "read_aloud": "Circle the tool to measure the door. Is it meter stick or ruler?",
+       "help": "Circle the answer to 13 + 24 + 16 + 21. Is it 64, 74, 614 or 84?",
+       "read_aloud": "Circle the answer to 13 + 24 + 16 + 21. Is it 64, 74, 614 or 84?",
        "model_boxes": false,
-       "answer_line": "meter stick ruler",
+       "answer_line": "64 74 614 84",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3419,15 +3729,15 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G2_Measure_in_metres_and_centimetres",
-        "title": "Measure in meters and centimeters",
-        "url": "/lessons/g2-measure-in-metres-and-centimetres/",
-        "slug": "g2-measure-in-metres-and-centimetres",
+        "id": "G2_Add_up_to_four_two_digit_numbers",
+        "title": "Add up to four two-digit numbers",
+        "url": "/lessons/g2-add-up-to-four-two-digit-numbers/",
+        "slug": "g2-add-up-to-four-two-digit-numbers",
         "week": "W09",
-        "problem": "You Do 3",
-        "helper": "icon"
+        "problem": "You Do 5",
+        "helper": "nc"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -3779,7 +4089,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -3838,22 +4148,22 @@
        "ccss": [
         "2.MD.B.5"
        ],
-       "prompt": "The blue ribbon is 10 cm. The red ribbon is 30 cm. Find how much longer the red ribbon is.",
-       "form_prompt": "The blue ribbon is 10 cm. The red ribbon is 30 cm. Find how much longer the red ribbon is. 30 + / − 10 = ? ? = ___ cm",
+       "prompt": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is.",
+       "form_prompt": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is. 44 + / − 19 = ? ? = ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "20",
+       "answer": "25",
        "accept": [
-        "20"
+        "25"
        ],
-       "paper_answer": "30 − 10 = ?",
-       "answer_full": "30 − 10 = ? · ? = 20 cm",
+       "paper_answer": "44 − 19 = ?",
+       "answer_full": "44 − 19 = ? · ? = 25 cm",
        "points": 1,
-       "help": "The blue ribbon is 10 cm. The red ribbon is 30 cm. Find how much longer the red ribbon is.",
-       "read_aloud": "The blue ribbon is 10 cm. The red ribbon is 30 cm. Find how much longer the red ribbon is.",
+       "help": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is.",
+       "read_aloud": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is.",
        "model_boxes": false,
-       "answer_line": "30 + / − 10 = ? ? = ___ cm",
+       "answer_line": "44 + / − 19 = ? ? = ___ cm",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3867,15 +4177,15 @@
         "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
         "slug": "g2-solve-longer-by-problems-using-bar-models",
         "week": "W15",
-        "problem": "You Do 3",
-        "helper": "cmp"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "20": "10",
-        "50": "30",
-        "30": "20"
+        "29": "19",
+        "64": "44",
+        "35": "25"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3942,42 +4252,46 @@
        "review_of": {
         "week": 11,
         "gap": 4,
-        "lesson": "G2_Measure_in_millimetres"
+        "lesson": "G2_Measure_in_metres_and_centimetres"
        },
        "ccss": [
-        "2.MD.A.1"
+        "2.MD.A.1",
+        "2.MD.A.2"
        ],
-       "prompt": "Circle the longer length.",
-       "form_prompt": "Circle the longer length.",
+       "prompt": "Circle the tool to measure the door.",
+       "form_prompt": "Circle the tool to measure the door.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "1 cm",
-        "1 mm"
+        "meter stick",
+        "ruler"
        ],
-       "answer": "1 cm",
+       "answer": "meter stick",
        "accept": [
-        "1 cm"
+        "meter stick"
        ],
-       "paper_answer": "1 cm",
-       "answer_full": "1 cm",
+       "paper_answer": "meter stick",
+       "answer_full": "meter stick",
        "points": 1,
-       "help": "Circle the longer length. Is it 1 cm or 1 mm?",
-       "read_aloud": "Circle the longer length. Is it 1 cm or 1 mm?",
+       "help": "Circle the tool to measure the door. Is it meter stick or ruler?",
+       "read_aloud": "Circle the tool to measure the door. Is it meter stick or ruler?",
        "model_boxes": false,
-       "answer_line": "1 cm 1 mm",
+       "answer_line": "meter stick ruler",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w15.html",
+        "cell": "youdo-3"
+       },
        "source_lesson": {
-        "id": "G2_Measure_in_millimetres",
-        "title": "Measure in millimeters",
-        "url": "/lessons/g2-measure-in-millimetres/",
-        "slug": "g2-measure-in-millimetres",
+        "id": "G2_Measure_in_metres_and_centimetres",
+        "title": "Measure in meters and centimeters",
+        "url": "/lessons/g2-measure-in-metres-and-centimetres/",
+        "slug": "g2-measure-in-metres-and-centimetres",
         "week": "W11",
         "problem": "You Do 3",
-        "helper": ""
+        "helper": "icon"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
@@ -5564,234 +5878,10 @@
      ],
      "topic": "Digital clocks, a.m. and p.m., days and months"
     },
-    "w22": {
-     "name": "Week 12 quiz",
-     "week": 22,
-     "unit_week": 12,
-     "block": "Measurement & Data",
-     "subtitle": "Measurement",
-     "paper": "quiz-g2-essential/w22.pdf",
-     "key": "quiz-g2-essential/w22-key.pdf",
-     "html": "quiz-g2-essential/w22.html",
-     "key_html": "quiz-g2-essential/w22-key.html",
-     "pages": 1,
-     "minutes": 4,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g2-minutes-and-seconds",
-       "id": "G2_Minutes_and_seconds",
-       "title": "Minutes and seconds"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 6,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W22",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W22",
-        "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W22",
-        "rule": "count",
-        "msg": "3 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W22 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W22 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W22 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 2
-     },
-     "items": [
-      {
-       "id": "quiz-g2-essential-w22-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.MD.C.7"
-       ],
-       "prompt": "Circle all the months with 30 days.",
-       "form_prompt": "Circle all the months with 30 days.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "April",
-        "July",
-        "June",
-        "May"
-       ],
-       "answer": "April; June",
-       "accept": [
-        "April",
-        "June"
-       ],
-       "paper_answer": "April and June",
-       "answer_full": "April and June",
-       "points": 1,
-       "help": "Circle all the months with 30 days. Is it April, July, June or May?",
-       "read_aloud": "Circle all the months with 30 days. Is it April, July, June or May?",
-       "model_boxes": false,
-       "answer_line": "April July June May",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G2_Years_months_and_days",
-        "title": "Years, months and days",
-        "url": "/lessons/g2-years-months-and-days/",
-        "slug": "g2-years-months-and-days",
-        "week": "W21",
-        "problem": "You Do 4",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "swapped in for a question above the grade or not taught yet",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
-      },
-      {
-       "id": "quiz-g2-essential-w22-2",
-       "n": 2,
-       "section": "review",
-       "review_of": {
-        "week": 20,
-        "gap": 2,
-        "lesson": "G2_Tell_the_time_to_5_minutes"
-       },
-       "ccss": [
-        "2.MD.C.7"
-       ],
-       "prompt": "Draw the hands. Show 10:40.",
-       "form_prompt": "Draw the hands. Show 10:40. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "Long hand on 8",
-       "answer_full": "Long hand on 8. Short hand between 10 and 11.",
-       "points": 1,
-       "help": "Draw the hands. Show 10:40.",
-       "read_aloud": "Draw the hands. Show 10:40.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w22.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G2_Tell_the_time_to_5_minutes",
-        "title": "Tell the time to 5 minutes",
-        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "slug": "g2-tell-the-time-to-5-minutes",
-        "week": "W20",
-        "problem": "Exit ticket 1",
-        "helper": "show_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w22-3",
-       "n": 3,
-       "section": "review",
-       "review_of": {
-        "week": 18,
-        "gap": 4,
-        "lesson": "G2_Subtract_money"
-       },
-       "ccss": [
-        "2.MD.C.8"
-       ],
-       "prompt": "Subtract the money.",
-       "form_prompt": "Subtract the money. QR 6 and 75 dh − QR 2 and 40 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4; 35",
-       "accept": [
-        "4; 35",
-        "4, 35"
-       ],
-       "paper_answer": "QR 4 and 35 dh",
-       "answer_full": "QR 4 and 35 dh",
-       "points": 1,
-       "help": "Subtract the money.",
-       "read_aloud": "Subtract the money.",
-       "model_boxes": false,
-       "answer_line": "QR 6 and 75 dh − QR 2 and 40 dh = QR ___ and ___ dh",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G2_Subtract_money",
-        "title": "Subtract money (riyals and dirhams)",
-        "url": "/lessons/g2-subtract-money-us-dollars-cents/",
-        "slug": "g2-subtract-money-us-dollars-cents",
-        "week": "W18",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ],
-     "topic": "Years, months and days"
-    },
     "w23": {
-     "name": "Week 13 quiz",
+     "name": "Week 12 quiz",
      "week": 23,
-     "unit_week": 13,
+     "unit_week": 12,
      "block": "Measurement & Data",
      "subtitle": "Statistics and data",
      "paper": "quiz-g2-essential/w23.pdf",
@@ -5807,7 +5897,7 @@
       {
        "slug": "g1-interpret-pictograms-1-1",
        "id": "G1_Interpret_pictograms_1_1",
-       "title": "Interpret picture graphs (1-1)"
+       "title": "Interpret pictograms (1-1)"
       },
       {
        "slug": "g2-interpret-bar-charts",
@@ -5815,14 +5905,14 @@
        "title": "Interpret bar charts"
       },
       {
-       "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
-       "id": "G2_Partition_rectangle_rows_columns_squares",
-       "title": "Partition a rectangle into rows and columns of squares"
+       "slug": "g2-draw-bar-charts",
+       "id": "G2_Draw_bar_charts",
+       "title": "Draw bar charts"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
@@ -5847,16 +5937,10 @@
         "where": "quiz-g2-essential W23 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W23 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 1
      },
      "items": [
       {
@@ -5898,7 +5982,7 @@
        },
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
-        "title": "Interpret picture graphs (1-1)",
+        "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "slug": "g1-interpret-pictograms-1-1",
         "week": "W23",
@@ -5922,28 +6006,23 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Circle the pet with the fewest children.",
-       "form_prompt": "Circle the pet with the fewest children.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) cat",
-        "b) fish",
-        "c) bird"
-       ],
-       "answer": "c) bird",
+       "prompt": "Find how many more points Saad got than Talal.",
+       "form_prompt": "Find how many more points Saad got than Talal. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 40; 30",
        "accept": [
-        "c) bird",
-        "c",
-        "bird"
+        "70; 40; 30",
+        "70, 40, 30"
        ],
-       "paper_answer": "c) bird",
-       "answer_full": "c) bird (2)",
+       "paper_answer": "70 − 40 = 30 more",
+       "answer_full": "70 − 40 = 30 more",
        "points": 1,
-       "help": "Circle the pet with the fewest children. Is it a) cat, b) fish or c) bird?",
-       "read_aloud": "Circle the pet with the fewest children. Is it a) cat, b) fish or c) bird?",
+       "help": "Find how many more points Saad got than Talal. What numbers are missing in the number sentence?",
+       "read_aloud": "Find how many more points Saad got than Talal. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "a) cat b) fish c) bird",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -5957,11 +6036,11 @@
         "url": "/lessons/g2-interpret-bar-charts/",
         "slug": "g2-interpret-bar-charts",
         "week": "W23",
-        "problem": "You Do 2",
-        "helper": "C4"
+        "problem": "Exit ticket 2",
+        "helper": "C6"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5974,25 +6053,29 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.G.A.2"
+        "2.MD.D.10"
        ],
-       "prompt": "Are these same-size squares? Circle.",
-       "form_prompt": "Are these same-size squares? Circle.",
+       "prompt": "Laith drew the graph. Circle the wrong bar.",
+       "form_prompt": "Laith drew the graph. Circle the wrong bar.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "Yes",
-       "accept": [
-        "Yes",
-        "yes"
+       "kind": "choice",
+       "choices": [
+        "Car",
+        "Walk",
+        "Bus"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes",
+       "answer": "Walk",
+       "accept": [
+        "Walk",
+        "walk"
+       ],
+       "paper_answer": "Walk",
+       "answer_full": "Walk (it shows 5, the table says 3)",
        "points": 1,
-       "help": "Are these same-size squares? Circle.",
-       "read_aloud": "Are these same-size squares? Circle.",
+       "help": "Laith drew the graph. Circle the wrong bar. Is it Car, Walk or Bus?",
+       "read_aloud": "Laith drew the graph. Circle the wrong bar. Is it Car, Walk or Bus?",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": "Car Walk Bus",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6001,15 +6084,15 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G2_Partition_rectangle_rows_columns_squares",
-        "title": "Partition a rectangle into rows and columns of squares",
-        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "slug": "g2-draw-bar-charts",
         "week": "W23",
-        "problem": "You Do 5",
-        "helper": "rect_grid"
+        "problem": "You Do 6",
+        "helper": "side_by_side"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -6022,25 +6105,28 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 22,
-        "gap": 1,
-        "lesson": "G2_Minutes_and_seconds"
+        "week": 21,
+        "gap": 2,
+        "lesson": "G2_Read_time_on_a_digital_clock"
        },
        "ccss": [
         "2.MD.C.7"
        ],
        "prompt": "Write the time on the digital clock.",
-       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Write the time on the digital clock.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 30",
+       "answer": "10:30",
        "accept": [
-        "4; 30",
-        "4, 30"
+        "10:30",
+        "10; 30",
+        "10, 30",
+        "10.30",
+        "10 30"
        ],
-       "paper_answer": "4:30",
-       "answer_full": "4:30",
+       "paper_answer": "10:30",
+       "answer_full": "10:30",
        "points": 1,
        "help": "Write the time on the digital clock.",
        "read_aloud": "Write the time on the digital clock.",
@@ -6049,20 +6135,23 @@
        "scoring": "auto",
        "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w23.html",
+        "cell": "youdo-3"
+       },
        "source_lesson": {
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
         "url": "/lessons/g2-read-time-on-a-digital-clock/",
         "slug": "g2-read-time-on-a-digital-clock",
         "week": "W21",
-        "problem": "You Do 2",
+        "problem": "You Do 5",
         "helper": "clock"
        },
        "how": "numbers changed",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "2": "4"
+        "50": "30"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6081,22 +6170,22 @@
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "A cap costs QR 8. You pay QR 10. How much change?",
-       "form_prompt": "A cap costs QR 8. You pay QR 10. How much change? QR 10 − QR 8 = QR ___",
+       "prompt": "A pen costs 60 dh. You pay with QR 1. How much change?",
+       "form_prompt": "A pen costs 60 dh. You pay with QR 1. How much change? 100 dh − 60 dh = ___ dh",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "40",
        "accept": [
-        "2"
+        "40"
        ],
-       "paper_answer": "QR 2",
-       "answer_full": "QR 2",
+       "paper_answer": "40 dh",
+       "answer_full": "40 dh",
        "points": 1,
-       "help": "A cap costs QR 8. You pay QR 10. How much change?",
-       "read_aloud": "A cap costs QR 8. You pay QR 10. How much change?",
+       "help": "A pen costs 60 dh. You pay with QR 1. How much change?",
+       "read_aloud": "A pen costs 60 dh. You pay with QR 1. How much change?",
        "model_boxes": false,
-       "answer_line": "QR 10 − QR 8 = QR ___",
+       "answer_line": "100 dh − 60 dh = ___ dh",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -6107,14 +6196,14 @@
         "url": "/lessons/g2-find-change-us-dollars-cents/",
         "slug": "g2-find-change-us-dollars-cents",
         "week": "W19",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": ""
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "6": "8",
-        "4": "2"
+        "70": "60",
+        "30": "40"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6122,12 +6211,240 @@
        }
       }
      ],
-     "topic": "Picture graphs and bar charts; rows and columns"
+     "topic": "Read and draw picture graphs and bar charts"
+    },
+    "w24": {
+     "name": "Week 1 quiz",
+     "week": 24,
+     "unit_week": 1,
+     "block": "Geometry",
+     "subtitle": "Fractions",
+     "paper": "quiz-g2-essential/w24.pdf",
+     "key": "quiz-g2-essential/w24-key.pdf",
+     "html": "quiz-g2-essential/w24.html",
+     "key_html": "quiz-g2-essential/w24-key.html",
+     "pages": 2,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+       "id": "G2_Partition_rectangle_rows_columns_squares",
+       "title": "Partition a rectangle into rows and columns of squares"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W24",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W24",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W24",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W24 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W24 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W24 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 4
+     },
+     "items": [
+      {
+       "id": "quiz-g2-essential-w24-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+       "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 3; 12",
+       "accept": [
+        "4; 3; 12",
+        "4, 3, 12"
+       ],
+       "paper_answer": "4 rows of 3",
+       "answer_full": "4 rows of 3 · 12 squares",
+       "points": 1,
+       "help": "Count the rows. Count the squares in one row. Count all the squares. How many rows? How many in each row?",
+       "read_aloud": "Count the rows. Count the squares in one row. Count all the squares. How many rows? How many in each row?",
+       "model_boxes": false,
+       "answer_line": "___ rows ___ in each row ___ squares",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w24.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+        "week": "W24",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w24-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 21,
+        "gap": 3,
+        "lesson": "G2_Years_months_and_days"
+       },
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Circle the days in February in a leap year.",
+       "form_prompt": "Circle the days in February in a leap year.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 28",
+        "b) 29",
+        "c) 30",
+        "d) 31"
+       ],
+       "answer": "b) 29",
+       "accept": [
+        "b) 29",
+        "b",
+        "29"
+       ],
+       "paper_answer": "b) 29",
+       "answer_full": "b) 29",
+       "points": 1,
+       "help": "Circle the days in February in a leap year. Is it a) 28, b) 29, c) 30 or d) 31?",
+       "read_aloud": "Circle the days in February in a leap year. Is it a) 28, b) 29, c) 30 or d) 31?",
+       "model_boxes": false,
+       "answer_line": "a) 28 b) 29 c) 30 d) 31",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Years_months_and_days",
+        "title": "Years, months and days",
+        "url": "/lessons/g2-years-months-and-days/",
+        "slug": "g2-years-months-and-days",
+        "week": "W21",
+        "problem": "You Do 6",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w24-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 20,
+        "gap": 4,
+        "lesson": "G2_Tell_the_time_to_5_minutes"
+       },
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 11",
+       "accept": [
+        "5; 11",
+        "5, 11"
+       ],
+       "paper_answer": "5 minutes past 11",
+       "answer_full": "5 minutes past 11",
+       "points": 1,
+       "help": "What time is it?",
+       "read_aloud": "What time is it?",
+       "model_boxes": false,
+       "answer_line": "___ minutes past ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w24.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_5_minutes",
+        "title": "Tell the time to 5 minutes",
+        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
+        "slug": "g2-tell-the-time-to-5-minutes",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "clk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Rows and columns in a rectangle"
     },
     "w25": {
-     "name": "Week 1 quiz",
+     "name": "Week 2 quiz",
      "week": 25,
-     "unit_week": 1,
+     "unit_week": 2,
      "block": "Geometry",
      "subtitle": "Fractions",
      "paper": "quiz-g2-essential/w25.pdf",
@@ -6241,15 +6558,15 @@
        "n": 2,
        "section": "review",
        "review_of": {
-        "week": 23,
-        "gap": 2,
+        "week": 24,
+        "gap": 1,
         "lesson": "G2_Partition_rectangle_rows_columns_squares"
        },
        "ccss": [
         "2.G.A.2"
        ],
-       "prompt": "1. Draw the lines down to make 3 columns. 2. Count the squares.",
-       "form_prompt": "1. Draw the lines down to make 3 columns. 2. Count the squares. ___ squares",
+       "prompt": "1. Draw lines to make 3 rows and 4 columns. 2. Count the squares.",
+       "form_prompt": "1. Draw lines to make 3 rows and 4 columns. 2. Count the squares. ___ squares",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -6258,10 +6575,10 @@
         "12"
        ],
        "paper_answer": "12 squares",
-       "answer_full": "12 squares (4 rows of 3)",
+       "answer_full": "12 squares (4 + 4 + 4)",
        "points": 1,
-       "help": "1. Draw the lines down to make 3 columns. 2. Count the squares. How many squares?",
-       "read_aloud": "1. Draw the lines down to make 3 columns. 2. Count the squares. How many squares?",
+       "help": "1. Draw lines to make 3 rows and 4 columns. 2. Count the squares. How many squares?",
+       "read_aloud": "1. Draw lines to make 3 rows and 4 columns. 2. Count the squares. How many squares?",
        "model_boxes": false,
        "answer_line": "___ squares",
        "scoring": "auto",
@@ -6276,8 +6593,8 @@
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
         "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
-        "week": "W23",
-        "problem": "You Do 6",
+        "week": "W24",
+        "problem": "You Do 4",
         "helper": "rect_grid"
        },
        "how": "as in the lesson, no number to change",
@@ -6348,9 +6665,9 @@
      "topic": "The whole in fractions"
     },
     "w26": {
-     "name": "Week 2 quiz",
+     "name": "Week 3 quiz",
      "week": 26,
-     "unit_week": 2,
+     "unit_week": 3,
      "block": "Geometry",
      "subtitle": "Geometry",
      "paper": "quiz-g2-essential/w26.pdf",
@@ -6532,30 +6849,30 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 23,
-        "gap": 3,
-        "lesson": "G2_Interpret_bar_charts"
+        "week": 24,
+        "gap": 2,
+        "lesson": "G2_Partition_rectangle_rows_columns_squares"
        },
        "ccss": [
-        "2.MD.D.10"
+        "2.G.A.2"
        ],
-       "prompt": "Find how many more children have a cat than a fish.",
-       "form_prompt": "Find how many more children have a cat than a fish. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "Are these same-size squares? Circle.",
+       "form_prompt": "Are these same-size squares? Circle.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "5; 3; 2",
+       "answer": "Yes",
        "accept": [
-        "5; 3; 2",
-        "5, 3, 2"
+        "Yes",
+        "yes"
        ],
-       "paper_answer": "5 − 3 = 2 more",
-       "answer_full": "5 − 3 = 2 more",
+       "paper_answer": "Yes",
+       "answer_full": "Yes",
        "points": 1,
-       "help": "Find how many more children have a cat than a fish.",
-       "read_aloud": "Find how many more children have a cat than a fish.",
+       "help": "Are these same-size squares? Circle.",
+       "read_aloud": "Are these same-size squares? Circle.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6564,16 +6881,16 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G2_Interpret_bar_charts",
-        "title": "Interpret bar charts",
-        "url": "/lessons/g2-interpret-bar-charts/",
-        "slug": "g2-interpret-bar-charts",
-        "week": "W23",
-        "problem": "You Do 3",
-        "helper": "C4"
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+        "week": "W24",
+        "problem": "You Do 5",
+        "helper": "rect_grid"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6585,45 +6902,48 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 22,
-        "gap": 4,
-        "lesson": "G2_Minutes_and_seconds"
+        "week": 21,
+        "gap": 5,
+        "lesson": "G2_Read_time_on_a_digital_clock"
        },
        "ccss": [
         "2.MD.C.7"
        ],
-       "prompt": "Write the month after June.",
-       "form_prompt": "Write the month after June.",
-       "form": "as on paper",
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "July",
+       "answer": "7; 10",
        "accept": [
-        "July",
-        "july"
+        "7; 10",
+        "7, 10"
        ],
-       "paper_answer": "July",
-       "answer_full": "July",
+       "paper_answer": "7:10",
+       "answer_full": "7:10",
        "points": 1,
-       "help": "Write the month after June. What number is missing in box?",
-       "read_aloud": "Write the month after June. What number is missing in box?",
+       "help": "Write the time on the digital clock.",
+       "read_aloud": "Write the time on the digital clock.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w26.html",
+        "cell": "youdo-3"
+       },
        "source_lesson": {
-        "id": "G2_Years_months_and_days",
-        "title": "Years, months and days",
-        "url": "/lessons/g2-years-months-and-days/",
-        "slug": "g2-years-months-and-days",
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "slug": "g2-read-time-on-a-digital-clock",
         "week": "W21",
-        "problem": "You Do 2",
-        "helper": "Constant"
+        "problem": "You Do 1",
+        "helper": "clock"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6632,230 +6952,6 @@
       }
      ],
      "topic": "2D and 3D shapes"
-    },
-    "w27": {
-     "name": "Week 3 quiz",
-     "week": 27,
-     "unit_week": 3,
-     "block": "Geometry",
-     "subtitle": "Addition and subtraction",
-     "paper": "quiz-g2-essential/w27.pdf",
-     "key": "quiz-g2-essential/w27-key.pdf",
-     "html": "quiz-g2-essential/w27.html",
-     "key_html": "quiz-g2-essential/w27-key.html",
-     "pages": 2,
-     "minutes": 4,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g2-apply-number-bonds-within-10",
-       "id": "G2_Apply_number_bonds_within_10",
-       "title": "Apply number bonds within 10"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 5,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W27",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W27",
-        "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W27",
-        "rule": "count",
-        "msg": "3 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W27 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W27 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 2
-     },
-     "items": [
-      {
-       "id": "quiz-g2-essential-w27-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.NBT.C.4"
-       ],
-       "prompt": "Count the tens. Complete.",
-       "form_prompt": "Count the tens. Complete. 50 + 40 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "90",
-       "accept": [
-        "90"
-       ],
-       "paper_answer": "90",
-       "answer_full": "90 (5 tens + 4 tens = 9 tens)",
-       "points": 1,
-       "help": "Count the tens. Complete. What is 50 plus 40?",
-       "read_aloud": "Count the tens. Complete. What is 50 plus 40?",
-       "model_boxes": false,
-       "answer_line": "50 + 40 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w27.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G2_Apply_number_bonds_within_10",
-        "title": "Apply number bonds within 10",
-        "url": "/lessons/g2-apply-number-bonds-within-10/",
-        "slug": "g2-apply-number-bonds-within-10",
-        "week": "W27",
-        "problem": "You Do 1",
-        "helper": "join"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "3": "4",
-        "4": "5",
-        "30": "40",
-        "40": "50",
-        "7": "9",
-        "70": "90"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w27-2",
-       "n": 2,
-       "section": "review",
-       "review_of": {
-        "week": 26,
-        "gap": 1,
-        "lesson": "G2_Recognise_and_describe_2D_shapes"
-       },
-       "ccss": [
-        "K.G.B.4"
-       ],
-       "prompt": "Is this shape a triangle? Circle.",
-       "form_prompt": "Is this shape a triangle? Circle.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "Yes",
-       "accept": [
-        "Yes",
-        "yes"
-       ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. Straight.",
-       "points": 1,
-       "help": "Is this shape a triangle? Circle.",
-       "read_aloud": "Is this shape a triangle? Circle.",
-       "model_boxes": false,
-       "answer_line": "Yes No A triangle has 3 straight curved sides.",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w27.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G2_Recognise_and_describe_2D_shapes",
-        "title": "Recognize and describe 2D shapes",
-        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "slug": "g2-recognise-and-describe-2d-shapes",
-        "week": "W26",
-        "problem": "Exit ticket 2",
-        "helper": "pshape"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w27-3",
-       "n": 3,
-       "section": "review",
-       "review_of": {
-        "week": 23,
-        "gap": 4,
-        "lesson": "G2_Interpret_bar_charts"
-       },
-       "ccss": [
-        "2.MD.D.10"
-       ],
-       "prompt": "Find how many children have a dog.",
-       "form_prompt": "Find how many children have a dog. ___ children",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
-       "accept": [
-        "7"
-       ],
-       "paper_answer": "7",
-       "answer_full": "7",
-       "points": 1,
-       "help": "Find how many children have a dog.",
-       "read_aloud": "Find how many children have a dog.",
-       "model_boxes": false,
-       "answer_line": "___ children",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w27.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G2_Interpret_bar_charts",
-        "title": "Interpret bar charts",
-        "url": "/lessons/g2-interpret-bar-charts/",
-        "slug": "g2-interpret-bar-charts",
-        "week": "W23",
-        "problem": "You Do 1",
-        "helper": "C4"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ],
-     "topic": "Use number bonds to 10"
     },
     "w28": {
      "name": "Week 4 quiz",
@@ -6932,22 +7028,23 @@
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "Put the 6 coins into 3 equal groups. Draw them.",
-       "form_prompt": "Put the 6 coins into 3 equal groups. Draw them. There are ___ coins in each group.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Match the words to the pictures.",
+       "form_prompt": "Match the words to the pictures. Type top, middle or bottom for each one. 3 equal groups of 4: (a) ___ 3 equal groups of 3: (b) ___ 4 equal groups of 3: (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "2",
+       "answer": "middle; bottom; top",
        "accept": [
-        "2"
+        "middle; bottom; top",
+        "middle, bottom, top"
        ],
-       "paper_answer": "2 coins in each group",
-       "answer_full": "2 coins in each group",
+       "paper_answer": "3 groups of 4: middle",
+       "answer_full": "3 groups of 4: middle. 3 groups of 3: bottom. 4 groups of 3: top",
        "points": 1,
-       "help": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
-       "read_aloud": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
+       "help": "Match the words to the pictures.",
+       "read_aloud": "Match the words to the pictures.",
        "model_boxes": false,
-       "answer_line": "There are ___ coins in each group.",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6961,8 +7058,8 @@
         "url": "/lessons/g2-multiplication-equal-groups/",
         "slug": "g2-multiplication-equal-groups",
         "week": "W28",
-        "problem": "You Do 4",
-        "helper": "WR"
+        "problem": "You Do 5",
+        "helper": "match"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7030,30 +7127,29 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 23,
-        "gap": 5,
+        "week": 24,
+        "gap": 4,
         "lesson": "G2_Partition_rectangle_rows_columns_squares"
        },
        "ccss": [
         "2.G.A.2"
        ],
-       "prompt": "Are these same-size squares? Circle.",
-       "form_prompt": "Are these same-size squares? Circle.",
+       "prompt": "1. Draw the lines down to make 3 columns. 2. Count the squares.",
+       "form_prompt": "1. Draw the lines down to make 3 columns. 2. Count the squares. ___ squares",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "Yes",
+       "answer": "12",
        "accept": [
-        "Yes",
-        "yes"
+        "12"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes",
+       "paper_answer": "12 squares",
+       "answer_full": "12 squares (4 rows of 3)",
        "points": 1,
-       "help": "Are these same-size squares? Circle.",
-       "read_aloud": "Are these same-size squares? Circle.",
+       "help": "1. Draw the lines down to make 3 columns. 2. Count the squares. How many squares?",
+       "read_aloud": "1. Draw the lines down to make 3 columns. 2. Count the squares. How many squares?",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7066,8 +7162,8 @@
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
         "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
-        "week": "W23",
-        "problem": "You Do 5",
+        "week": "W24",
+        "problem": "You Do 6",
         "helper": "rect_grid"
        },
        "how": "as in the lesson, no number to change",
@@ -7687,19 +7783,19 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W31 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
+        "where": "quiz-g2-essential W31 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W31 3",
+        "where": "quiz-g2-essential W31 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 5
      },
      "items": [
       {
@@ -7710,22 +7806,22 @@
        "ccss": [
         "2.OA.A.1"
        ],
-       "prompt": "There were some apples. Mom bought 15 more. Now there are 51. How many apples were there at first?",
-       "form_prompt": "There were some apples. Mom bought 15 more. Now there are 51. How many apples were there at first? ? + 15 = 51 ? = ___",
+       "prompt": "There were some apples. Mom bought 15 more. Now there are 41. How many apples were there at first?",
+       "form_prompt": "There were some apples. Mom bought 15 more. Now there are 41. How many apples were there at first? ? + 15 = 41 ? = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "36",
+       "answer": "26",
        "accept": [
-        "36"
+        "26"
        ],
-       "paper_answer": "? + 15 = 51",
-       "answer_full": "? + 15 = 51 · ? = 36",
+       "paper_answer": "? + 15 = 41",
+       "answer_full": "? + 15 = 41 · ? = 26",
        "points": 1,
-       "help": "There were some apples. Mom bought 15 more. Now there are 51. How many apples were there at first?",
-       "read_aloud": "There were some apples. Mom bought 15 more. Now there are 51. How many apples were there at first?",
+       "help": "There were some apples. Mom bought 15 more. Now there are 41. How many apples were there at first?",
+       "read_aloud": "There were some apples. Mom bought 15 more. Now there are 41. How many apples were there at first?",
        "model_boxes": false,
-       "answer_line": "? + 15 = 51 ? = ___",
+       "answer_line": "? + 15 = 41 ? = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7743,10 +7839,11 @@
         "helper": ""
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, new numbers",
        "numbers_changed": {
         "25": "15",
-        "61": "51"
+        "61": "41",
+        "36": "26"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7761,41 +7858,37 @@
        "ccss": [
         "2.OA.A.1"
        ],
-       "prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
-       "form_prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?",
+       "form_prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Answer: (i) ___ books Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "35; 35; 25",
+       "answer": "53",
        "accept": [
-        "35; 35; 25",
-        "35, 35, 25"
+        "53"
        ],
-       "paper_answer": "25",
-       "answer_full": "35 · 25",
+       "paper_answer": "53",
+       "answer_full": "−, + · 46 − 18 = 28 · 28 + 25 = 53",
        "points": 1,
-       "help": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
-       "read_aloud": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
+       "help": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?",
+       "read_aloud": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?",
        "model_boxes": false,
-       "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
+       "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___ Answer: ___ books",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w31.html",
-        "cell": "youdo-1"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
         "slug": "g2-solve-two-step-word-problems-identifying-both-operations",
         "week": "W31",
-        "problem": "You Do 1",
-        "helper": "steps2"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7869,29 +7962,29 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 27,
-        "gap": 4,
-        "lesson": "G2_Apply_number_bonds_within_10"
+        "week": 26,
+        "gap": 5,
+        "lesson": "G2_Recognise_and_describe_3D_shapes"
        },
        "ccss": [
-        "1.NBT.C.4"
+        "K.G.A.2"
        ],
-       "prompt": "Count the tens. Complete.",
-       "form_prompt": "Count the tens. Complete. 60 + 20 = ___",
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "80",
+       "answer": "sphere",
        "accept": [
-        "80"
+        "sphere"
        ],
-       "paper_answer": "80",
-       "answer_full": "80 (6 tens + 2 tens = 8 tens)",
+       "paper_answer": "sphere",
+       "answer_full": "sphere",
        "points": 1,
-       "help": "Count the tens. Complete. What is 60 plus 20?",
-       "read_aloud": "Count the tens. Complete. What is 60 plus 20?",
+       "help": "Write the name of the shape.",
+       "read_aloud": "Write the name of the shape.",
        "model_boxes": false,
-       "answer_line": "60 + 20 = ___",
+       "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7900,24 +7993,17 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G2_Apply_number_bonds_within_10",
-        "title": "Apply number bonds within 10",
-        "url": "/lessons/g2-apply-number-bonds-within-10/",
-        "slug": "g2-apply-number-bonds-within-10",
-        "week": "W27",
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "slug": "g2-recognise-and-describe-3d-shapes",
+        "week": "W26",
         "problem": "You Do 1",
-        "helper": "join"
+        "helper": "solid"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "3": "2",
-        "4": "6",
-        "30": "20",
-        "40": "60",
-        "7": "8",
-        "70": "80"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."

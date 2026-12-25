@@ -121,6 +121,30 @@ LATER = ['Bonds to 10', 'Add by making 10']
 MAP = 'MAP Growth window (spring)'
 TWO = 'Two-step word problems with the four operations'
 MUST = {
+    'G2': {
+        'W01': [(STRAND, 'G2.NBT.1'), (PRE, 'G2.NBT.1'), 'Represent numbers to 100', 'Break apart numbers to 100'],
+        'W02': ['Hundreds', 'Represent numbers to 1,000', 'Break apart numbers to 1,000'],
+        'W03': ['Hundreds, tens and ones', 'Read and write numbers to 1,000 in words, numerals and expanded form', 'Compare numbers to 1,000'],
+        'W04': ['Count in 2s, 5s and 10s', 'Number line to 1,000', (POST, 'G2.NBT.1')],
+        'W05': [(STRAND, 'G2.NBT.2'), (PRE, 'G2.NBT.2'), 'Apply number bonds within 10', 'Add and subtract 1s'],
+        'W06': ['Add and subtract 10s', 'Add 1s across a 10', 'Subtract 1s across a 10'],
+        'W07': ['Add and subtract 100s', 'Add two numbers (no exchange)', 'Subtract two numbers (no exchange)'],
+        'W08': ['Add two numbers (across a 10)', 'Subtract two 2-digit numbers (across a 10)', 'Subtract two numbers (across a 10)'],
+        'W09': ['Add two numbers (across a 100)', 'Subtract two numbers (across a 100)', 'Add up to four two-digit numbers', (POST, 'G2.NBT.2'), EXAM],
+        'W10': [(STRAND, 'G2.MD.1'), (PRE, 'G2.MD.1'), 'Add and subtract within 100 on a number line (jumps of tens and ones)'],
+        'W11': ['Measure in meters and centimeters'],
+        'W22': [(POST, 'G2.MD.4'), (STRAND, 'G2.MD.5'), (PRE, 'G2.MD.5')],
+        'W23': ['Interpret picture graphs (1-1)', 'Interpret bar charts', 'Draw bar charts', (POST, 'G2.MD.5'), EXAM],
+        'W24': ['Partition a rectangle into rows and columns of squares'],
+        'W27': [(POST, 'G2.G.2')],
+        'W29': ['Make equal groups', 'Add equal groups', 'Make arrays'],
+        'W32': ['(R) Compare numbers to 1,000', '(R) Hundreds, tens and ones'],
+        'W33': ['(R) Add two numbers (across a 10)', '(R) Subtract two 2-digit numbers (across a 10)'],
+        'W34': ['(R) Add two numbers (across a 100)', '(R) Subtract two numbers (across a 100)'],
+        'W35': ['(R) Tell the time to 5 minutes', '(R) Riyals and dirhams'],
+        'W36': ['(R) Solve one-step word problems using bar models', '(R) Solve two-step word problems identifying both operations'],
+        'W37': ['(R) Make arrays', '(R) Subtract lengths'],
+    },
     'G3': {
         'W01': ['Round to the nearest 10', 'Round to the nearest 100'],
         'W02': [(STRAND, 'G3.NBT.2'), (PRE, 'G3.NBT.2'), 'Add two 3-digit numbers - one exchange', 'Add two 3-digit numbers - more than one exchange'],
@@ -183,6 +207,8 @@ MUST = {
 }
 OUT = {
     # the site gives no unit tests to a unit with fewer than 3 lessons on a pacing, so its test days go too
+    'G2': ['Estimate on a number line to 1,000', 'Inverse operations', 'Measure in millimeters', 'Measure in centimeters and millimeters',
+           'Minutes and seconds', '(R) Apply number bonds within 10'],
     'G3': [(PRE, 'G3.OA.2'), (POST, 'G3.OA.2'), (STRAND, 'G3.NBT.1'), (PRE, 'G3.NBT.1'), (POST, 'G3.NBT.1'),
            'Round to the nearest 10, 100 or 1,000', 'Factor pairs', '(R) Factor pairs', 'Divide a 2-digit number by a 1-digit number (1)',
            'Find the rule in an input-output table', 'Understand improper fractions', 'Use scales', 'Convert to the 24 hour clock'],

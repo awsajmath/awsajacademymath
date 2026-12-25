@@ -3,18 +3,18 @@
  "generated": "2026-12-25",
  "counts": {
   "quizzes": 814,
-  "questions": 3902,
-  "week": 2703,
-  "as_is": 3018,
-  "same_question": 689,
-  "new_problem": 3130,
+  "questions": 3904,
+  "week": 2704,
+  "as_is": 3024,
+  "same_question": 682,
+  "new_problem": 3137,
   "gate_fail": 0,
-  "gate_warn": 4619,
+  "gate_warn": 4621,
   "layout_fail": 1,
-  "layout_warn": 1336,
-  "review": 1199,
-  "numbers": 884,
-  "same_problem": 83
+  "layout_warn": 1339,
+  "review": 1200,
+  "numbers": 880,
+  "same_problem": 85
  },
  "quizzes": [
   {
@@ -11853,7 +11853,7 @@
    "week": 1,
    "title": "Week 1 quiz",
    "subtitle": "Counting and place value",
-   "topic": "Show numbers to 100",
+   "topic": "Show and break apart numbers to 100",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w01.pdf",
     "key": "lessons/tests/quiz-g2-essential/w01-key.pdf"
@@ -11864,12 +11864,14 @@
     "items": "lessons/tests/quiz-g2-essential/items.json"
    },
    "path": "versions.essential.forms.w01.items",
-   "questions": 1,
+   "questions": 2,
    "review": 0,
    "lessons": [
-    "g2-represent-numbers-to-100"
+    "g2-represent-numbers-to-100",
+    "g2-partition-numbers-to-100"
    ],
    "ccss": [
+    "1.NBT.B.2",
     "2.NBT.A.1"
    ],
    "merged_weeks": [],
@@ -11887,7 +11889,7 @@
    "week": 2,
    "title": "Week 2 quiz",
    "subtitle": "Counting and place value",
-   "topic": "Hundreds; read and write numbers to 1,000",
+   "topic": "Hundreds; show and break apart numbers to 1,000",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w02.pdf",
     "key": "lessons/tests/quiz-g2-essential/w02-key.pdf"
@@ -11899,12 +11901,11 @@
    },
    "path": "versions.essential.forms.w02.items",
    "questions": 5,
-   "review": 1,
+   "review": 2,
    "lessons": [
-    "g2-partition-numbers-to-100",
     "g2-hundreds",
     "g2-represent-numbers-to-1000",
-    "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form"
+    "g2-partition-numbers-to-1000"
    ],
    "ccss": [
     "1.NBT.B.2",
@@ -11914,7 +11915,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -11926,7 +11927,7 @@
    "week": 3,
    "title": "Week 3 quiz",
    "subtitle": "Counting and place value",
-   "topic": "Break apart and compare numbers to 1,000",
+   "topic": "Read, write and compare numbers to 1,000",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w03.pdf",
     "key": "lessons/tests/quiz-g2-essential/w03-key.pdf"
@@ -11940,12 +11941,11 @@
    "questions": 5,
    "review": 2,
    "lessons": [
-    "g2-partition-numbers-to-1000",
     "g2-hundreds-tens-and-ones",
+    "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
     "g2-compare-numbers-to-1000"
    ],
    "ccss": [
-    "1.NBT.B.2",
     "2.NBT.A.1",
     "2.NBT.A.3",
     "2.NBT.A.4"
@@ -11953,7 +11953,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -11976,19 +11976,55 @@
     "items": "lessons/tests/quiz-g2-essential/items.json"
    },
    "path": "versions.essential.forms.w04.items",
-   "questions": 5,
+   "questions": 4,
    "review": 2,
    "lessons": [
     "g1-count-in-2s-5s-and-10s",
-    "g2-number-line-to-1000",
-    "g2-estimate-on-a-number-line-to-1000"
+    "g2-number-line-to-1000"
    ],
    "ccss": [
-    "1.NBT.B.2",
     "2.MD.B.6",
     "2.NBT.A.1",
-    "2.NBT.A.2",
-    "2.NBT.A.3"
+    "2.OA.C.3"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 5,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G2",
+   "pacing": "essential",
+   "strand": null,
+   "week": 5,
+   "title": "Week 5 quiz",
+   "subtitle": "Addition and subtraction",
+   "topic": "Number bonds to 10; add and subtract 1s",
+   "files": {
+    "paper": "lessons/tests/quiz-g2-essential/w05.pdf",
+    "key": "lessons/tests/quiz-g2-essential/w05-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g2-essential/w05.html",
+    "key_html": "lessons/tests/quiz-g2-essential/w05-key.html",
+    "items": "lessons/tests/quiz-g2-essential/items.json"
+   },
+   "path": "versions.essential.forms.w05.items",
+   "questions": 4,
+   "review": 2,
+   "lessons": [
+    "g2-apply-number-bonds-within-10",
+    "g2-add-and-subtract-1s"
+   ],
+   "ccss": [
+    "1.NBT.C.4",
+    "2.NBT.A.1",
+    "2.NBT.A.3",
+    "2.NBT.B.7",
+    "2.OA.C.3"
    ],
    "merged_weeks": [],
    "gate": {
@@ -12003,9 +12039,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 6,
-   "title": "Week 5 quiz",
+   "title": "Week 6 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add and subtract 1s and 10s",
+   "topic": "Add and subtract 10s; add and subtract across a 10",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w06.pdf",
     "key": "lessons/tests/quiz-g2-essential/w06-key.pdf"
@@ -12016,24 +12052,24 @@
     "items": "lessons/tests/quiz-g2-essential/items.json"
    },
    "path": "versions.essential.forms.w06.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
-    "g2-add-and-subtract-1s",
-    "g2-add-and-subtract-10s"
+    "g2-add-and-subtract-10s",
+    "g2-add-1s-across-a-10",
+    "g2-subtract-1s-across-a-10"
    ],
    "ccss": [
-    "2.MD.B.6",
     "2.NBT.A.1",
     "2.NBT.A.3",
     "2.NBT.B.5",
-    "2.NBT.B.7",
-    "2.NBT.B.8"
+    "2.NBT.B.8",
+    "2.OA.C.3"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -12043,9 +12079,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 7,
-   "title": "Week 6 quiz",
+   "title": "Week 7 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add and subtract 100s; add and subtract across a 10",
+   "topic": "Add and subtract with no exchange; 100s",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w07.pdf",
     "key": "lessons/tests/quiz-g2-essential/w07-key.pdf"
@@ -12056,13 +12092,12 @@
     "items": "lessons/tests/quiz-g2-essential/items.json"
    },
    "path": "versions.essential.forms.w07.items",
-   "questions": 6,
+   "questions": 5,
    "review": 2,
    "lessons": [
     "g2-add-and-subtract-100s",
-    "g2-add-1s-across-a-10",
-    "g2-subtract-1s-across-a-10",
-    "g2-add-two-numbers-no-exchange"
+    "g2-add-two-numbers-no-exchange",
+    "g2-subtract-two-numbers-no-exchange"
    ],
    "ccss": [
     "2.NBT.A.4",
@@ -12083,9 +12118,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 8,
-   "title": "Week 7 quiz",
+   "title": "Week 8 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add across a 10; subtract with no exchange",
+   "topic": "Add and subtract across a 10",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w08.pdf",
     "key": "lessons/tests/quiz-g2-essential/w08-key.pdf"
@@ -12099,18 +12134,19 @@
    "questions": 5,
    "review": 2,
    "lessons": [
-    "g2-subtract-two-numbers-no-exchange",
     "g2-add-two-numbers-across-a-10",
-    "g2-inverse-operations"
+    "g1-subtract-two-2-digit-numbers-across-a-10",
+    "g2-subtract-two-numbers-across-a-10"
    ],
    "ccss": [
-    "2.NBT.A.2",
-    "2.NBT.B.7"
+    "2.NBT.B.5",
+    "2.NBT.B.7",
+    "2.OA.C.3"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -12120,9 +12156,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 9,
-   "title": "Week 8 quiz",
-   "subtitle": "Addition and subtraction · Measurement",
-   "topic": "Add up to four numbers; meters and centimeters",
+   "title": "Week 9 quiz",
+   "subtitle": "Addition and subtraction",
+   "topic": "Add and subtract across a 100; add up to four numbers",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w09.pdf",
     "key": "lessons/tests/quiz-g2-essential/w09-key.pdf"
@@ -12133,24 +12169,22 @@
     "items": "lessons/tests/quiz-g2-essential/items.json"
    },
    "path": "versions.essential.forms.w09.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
-    "g2-add-up-to-four-two-digit-numbers",
-    "g2-measure-in-metres-and-centimetres"
+    "g2-add-two-numbers-across-a-100",
+    "g2-subtract-two-numbers-across-a-100",
+    "g2-add-up-to-four-two-digit-numbers"
    ],
    "ccss": [
-    "2.MD.A.1",
-    "2.MD.A.2",
-    "2.MD.B.6",
-    "2.NBT.A.1",
+    "2.NBT.B.5",
     "2.NBT.B.6",
     "2.NBT.B.7"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 3,
     "layout_fail": 0
    }
   },
@@ -12160,7 +12194,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 10,
-   "title": "Week 9 quiz",
+   "title": "Week 10 quiz",
    "subtitle": "Measurement",
    "topic": "Add and subtract on a number line to 100",
    "files": {
@@ -12198,7 +12232,7 @@
    "week": 11,
    "title": "Week 1 quiz",
    "subtitle": "Measurement",
-   "topic": "Measure in millimeters",
+   "topic": "Measure in meters and centimeters",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w11.pdf",
     "key": "lessons/tests/quiz-g2-essential/w11-key.pdf"
@@ -12212,14 +12246,15 @@
    "questions": 3,
    "review": 2,
    "lessons": [
-    "g2-measure-in-millimetres",
-    "g2-measure-in-centimetres-and-millimetres"
+    "g2-measure-in-metres-and-centimetres"
    ],
    "ccss": [
     "2.MD.A.1",
+    "2.MD.A.2",
     "2.MD.B.6",
     "2.NBT.B.5",
-    "2.NBT.B.7"
+    "2.NBT.B.7",
+    "2.NBT.B.8"
    ],
    "merged_weeks": [],
    "gate": {
@@ -12257,13 +12292,12 @@
     "2.MD.A.4",
     "2.MD.B.5",
     "2.MD.B.6",
-    "2.NBT.B.5",
-    "2.NBT.B.7"
+    "2.NBT.B.5"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -12294,11 +12328,11 @@
     "g2-compare-units-inches-feet-yards-and-centimetres"
    ],
    "ccss": [
-    "2.MD.A.1",
     "2.MD.A.2",
     "2.MD.A.3",
     "2.MD.A.4",
-    "2.MD.B.5"
+    "2.MD.B.5",
+    "2.NBT.B.6"
    ],
    "merged_weeks": [],
    "gate": {
@@ -12373,6 +12407,7 @@
    ],
    "ccss": [
     "2.MD.A.1",
+    "2.MD.A.2",
     "2.MD.B.5",
     "2.MD.D.9"
    ],
@@ -12607,45 +12642,10 @@
    "grade": "G2",
    "pacing": "essential",
    "strand": null,
-   "week": 22,
-   "title": "Week 12 quiz",
-   "subtitle": "Measurement",
-   "topic": "Years, months and days",
-   "files": {
-    "paper": "lessons/tests/quiz-g2-essential/w22.pdf",
-    "key": "lessons/tests/quiz-g2-essential/w22-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-g2-essential/w22.html",
-    "key_html": "lessons/tests/quiz-g2-essential/w22-key.html",
-    "items": "lessons/tests/quiz-g2-essential/items.json"
-   },
-   "path": "versions.essential.forms.w22.items",
-   "questions": 3,
-   "review": 2,
-   "lessons": [
-    "g2-minutes-and-seconds"
-   ],
-   "ccss": [
-    "2.MD.C.7",
-    "2.MD.C.8"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 6,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "G2",
-   "pacing": "essential",
-   "strand": null,
    "week": 23,
-   "title": "Week 13 quiz",
+   "title": "Week 12 quiz",
    "subtitle": "Statistics and data",
-   "topic": "Picture graphs and bar charts; rows and columns",
+   "topic": "Read and draw picture graphs and bar charts",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w23.pdf",
     "key": "lessons/tests/quiz-g2-essential/w23-key.pdf"
@@ -12661,10 +12661,9 @@
    "lessons": [
     "g1-interpret-pictograms-1-1",
     "g2-interpret-bar-charts",
-    "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
+    "g2-draw-bar-charts"
    ],
    "ccss": [
-    "2.G.A.2",
     "2.MD.C.7",
     "2.MD.C.8",
     "2.MD.D.10"
@@ -12672,7 +12671,42 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G2",
+   "pacing": "essential",
+   "strand": null,
+   "week": 24,
+   "title": "Week 1 quiz",
+   "subtitle": "Fractions",
+   "topic": "Rows and columns in a rectangle",
+   "files": {
+    "paper": "lessons/tests/quiz-g2-essential/w24.pdf",
+    "key": "lessons/tests/quiz-g2-essential/w24-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g2-essential/w24.html",
+    "key_html": "lessons/tests/quiz-g2-essential/w24-key.html",
+    "items": "lessons/tests/quiz-g2-essential/items.json"
+   },
+   "path": "versions.essential.forms.w24.items",
+   "questions": 3,
+   "review": 2,
+   "lessons": [
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
+   ],
+   "ccss": [
+    "2.G.A.2",
+    "2.MD.C.7"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -12682,7 +12716,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 25,
-   "title": "Week 1 quiz",
+   "title": "Week 2 quiz",
    "subtitle": "Fractions",
    "topic": "The whole in fractions",
    "files": {
@@ -12718,7 +12752,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 26,
-   "title": "Week 2 quiz",
+   "title": "Week 3 quiz",
    "subtitle": "Geometry",
    "topic": "2D and 3D shapes",
    "files": {
@@ -12739,8 +12773,8 @@
     "g2-right-angles"
    ],
    "ccss": [
+    "2.G.A.2",
     "2.MD.C.7",
-    "2.MD.D.10",
     "K.G.A.2",
     "K.G.B.4"
    ],
@@ -12748,42 +12782,6 @@
    "gate": {
     "fail": 0,
     "warn": 6,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "G2",
-   "pacing": "essential",
-   "strand": null,
-   "week": 27,
-   "title": "Week 3 quiz",
-   "subtitle": "Addition and subtraction",
-   "topic": "Use number bonds to 10",
-   "files": {
-    "paper": "lessons/tests/quiz-g2-essential/w27.pdf",
-    "key": "lessons/tests/quiz-g2-essential/w27-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-g2-essential/w27.html",
-    "key_html": "lessons/tests/quiz-g2-essential/w27-key.html",
-    "items": "lessons/tests/quiz-g2-essential/items.json"
-   },
-   "path": "versions.essential.forms.w27.items",
-   "questions": 3,
-   "review": 2,
-   "lessons": [
-    "g2-apply-number-bonds-within-10"
-   ],
-   "ccss": [
-    "1.NBT.C.4",
-    "2.MD.D.10",
-    "K.G.B.4"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -12922,9 +12920,9 @@
     "g2-solve-two-step-word-problems-identifying-both-operations"
    ],
    "ccss": [
-    "1.NBT.C.4",
     "2.OA.A.1",
-    "2.OA.C.3"
+    "2.OA.C.3",
+    "K.G.A.2"
    ],
    "merged_weeks": [],
    "gate": {

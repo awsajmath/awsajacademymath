@@ -4,10 +4,10 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 
 ## Totals
 
-- **814 quizzes, 3902 questions** (2703 on the week's lessons, 1199 review).
-- Numbers changed: 884; the lesson problem as printed (no number to change): 3018.
-- Problem source: 3130 use a lesson problem no other assessment uses; 83 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 689 the same question as another assessment (the lesson had nothing else).
-- Gate: 0 FAIL, 4619 WARN. Layout (check_test_layout.py): 1 FAIL, 1336 WARN.
+- **814 quizzes, 3904 questions** (2704 on the week's lessons, 1200 review).
+- Numbers changed: 880; the lesson problem as printed (no number to change): 3024.
+- Problem source: 3137 use a lesson problem no other assessment uses; 85 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 682 the same question as another assessment (the lesson had nothing else).
+- Gate: 0 FAIL, 4621 WARN. Layout (check_test_layout.py): 1 FAIL, 1339 WARN.
 
 ## Grade level (one folder per grade and pacing)
 
@@ -16,7 +16,7 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 | PK | 33 quizzes, 146 q | 32 quizzes, 131 q | 28 quizzes, 106 q |
 | K | 29 quizzes, 142 q | 27 quizzes, 126 q | 27 quizzes, 109 q |
 | G1 | 20 quizzes, 101 q | 24 quizzes, 106 q | 22 quizzes, 87 q |
-| G2 | 30 quizzes, 144 q | 33 quizzes, 138 q | 29 quizzes, 114 q |
+| G2 | 30 quizzes, 144 q | 33 quizzes, 138 q | 29 quizzes, 116 q |
 | G3 | 30 quizzes, 156 q | 32 quizzes, 134 q | 31 quizzes, 125 q |
 | G4 | 36 quizzes, 192 q | 38 quizzes, 168 q | 35 quizzes, 144 q |
 | G5 | 30 quizzes, 147 q | 32 quizzes, 136 q | 25 quizzes, 106 q |
