@@ -8,9 +8,9 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 |---|---|---|---|---|---|
 | PK | 17 | 102 | 574 | 23 (4%) | 0 |
 | K | 11 | 66 | 421 | 164 (38%) | 0 |
-| G1 | 7 | 42 | 296 | 104 (35%) | 0 |
+| G1 | 7 | 42 | 296 | 106 (35%) | 0 |
 | G2 | 10 | 60 | 334 | 154 (46%) | 0 |
-| G3 | 11 | 64 | 402 | 99 (24%) | 0 |
+| G3 | 11 | 66 | 414 | 101 (24%) | 0 |
 | G4 | 13 | 74 | 479 | 154 (32%) | 0 |
 | G5 | 13 | 70 | 392 | 87 (22%) | 0 |
 
@@ -1557,21 +1557,23 @@ Pre Part 1 (all pacings): grades PK, K; 6 questions; thin; gate 0 FAIL, 5 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 15 | 8 | 8 / 8 | 14 of 16 | W05 | 0 FAIL, 9 WARN |
-| Priority pacing | 13 | 8 | 8 / 8 | 14 of 16 | W05 | 0 FAIL, 7 WARN |
+| Standard pacing | 17 | 8 | 8 / 8 | 16 of 16 | W05 | 0 FAIL, 9 WARN |
+| Priority pacing | 15 | 8 | 8 / 8 | 14 of 16 | W05 | 0 FAIL, 9 WARN |
 | Essential pacing | 9 | 8 | 8 / 8 | 8 of 16 | W05 | 0 FAIL, 7 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Numbers to 20 | `G1_Numbers_to_20` | W01 | 1.NBT.B.2 | 1 (1.NBT.B.2; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
-| Count objects to 100 by making 10s | `G1_Count_objects_to_100_by_making_10s` | W01 | 1.NBT.A.1, 1.NBT.B.2 | 2 (1.NBT.A.1, 1.NBT.B.2; Exit ticket 2; numbers changed); 8 (1.NBT.A.1, 1.NBT.B.2; You Do 4; numbers changed) | 2 (Exit ticket 2) |
+| Numbers to 20 | `G1_Numbers_to_20` | W01 | 1.NBT.B.2 | sampled | sampled |
+| Count objects to 100 by making 10s | `G1_Count_objects_to_100_by_making_10s` | W01 | 1.NBT.A.1, 1.NBT.B.2 | 1 (1.NBT.A.1, 1.NBT.B.2; Exit ticket 2; numbers changed); 8 (1.NBT.A.1, 1.NBT.B.2; You Do 4; numbers changed) | 1 (Exit ticket 2) |
 | Recognize tens and ones | `G1_Recognise_tens_and_ones` | W01 | 1.NBT.B.2 | sampled | sampled |
-| Use a place value chart | `G1_Use_a_place_value_chart` | W02 | 1.NBT.B.2 | sampled | sampled |
+| Use a place value chart | `G1_Use_a_place_value_chart` | W02 | 1.NBT.B.2 | 2 (1.NBT.B.2; You Do 5; numbers changed) | 2 (You Do 5) |
+| Break apart numbers to 100 | `G1_Partition_numbers_to_100` | W02 | 1.NBT.B.2 | sampled | sampled |
 | Write numbers to 100 in words | `G1_Write_numbers_to_100_in_words` | W02 | 1.NBT.A.1, 2.NBT.A.3 | 3 (1.NBT.A.1; You Do 5; numbers changed) | 3 (You Do 5); 8 (You Do 5) |
-| Write numbers to 100 in expanded form | `G1_Write_numbers_to_100_in_expanded_form` | W02 | 1.NBT.B.2, 2.NBT.A.3 | sampled | sampled |
-| 10s on the number line to 100 | `G1_10s_on_the_number_line_to_100` | W03 | 1.NBT.A.1, 2.MD.B.6 | 4 (1.NBT.A.1; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
+| Break apart numbers to 100 in different ways | `G1_Flexibly_partition_numbers_to_100` | W02 | 1.NBT.B.2, 2.NBT.A.1 | sampled | sampled |
+| Write numbers to 100 in expanded form | `G1_Write_numbers_to_100_in_expanded_form` | W02 | 1.NBT.B.2, 2.NBT.A.3 | 4 (1.NBT.B.2; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
+| 10s on the number line to 100 | `G1_10s_on_the_number_line_to_100` | W03 | 1.NBT.A.1, 2.MD.B.6 | sampled | sampled |
 | 10s and 1s on the number line to 100 | `G1_10s_and_1s_on_the_number_line_to_100` | W03 | 1.NBT.A.1, 2.MD.B.6 | 5 (1.NBT.A.1; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
 | Estimate numbers on a number line | `G1_Estimate_numbers_on_a_number_line` | W03 | 1.NBT.A.1, 2.MD.B.6 | sampled | sampled |
 | Compare objects | `G1_Compare_objects` | W03 | 1.NBT.B.3 | 6 (1.NBT.B.3; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
@@ -1589,10 +1591,12 @@ Pre Part 1 (all pacings): grades PK, K; 6 questions; thin; gate 0 FAIL, 5 WARN.
 | Count objects to 100 by making 10s | `G1_Count_objects_to_100_by_making_10s` | W01 | 1.NBT.A.1, 1.NBT.B.2 | 2 (1.NBT.A.1, 1.NBT.B.2; Exit ticket 2; numbers changed); 8 (1.NBT.A.1, 1.NBT.B.2; Exit ticket 2; numbers changed) | 2 (Exit ticket 2) |
 | Recognize tens and ones | `G1_Recognise_tens_and_ones` | W02 | 1.NBT.B.2 | sampled | sampled |
 | Use a place value chart | `G1_Use_a_place_value_chart` | W02 | 1.NBT.B.2 | sampled | sampled |
-| Write numbers to 100 in words | `G1_Write_numbers_to_100_in_words` | W02 | 1.NBT.A.1, 2.NBT.A.3 | 3 (1.NBT.A.1; You Do 5; numbers changed) | 3 (You Do 5); 8 (You Do 5) |
-| Write numbers to 100 in expanded form | `G1_Write_numbers_to_100_in_expanded_form` | W03 | 1.NBT.B.2, 2.NBT.A.3 | 4 (1.NBT.B.2; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
-| 10s on the number line to 100 | `G1_10s_on_the_number_line_to_100` | W03 | 1.NBT.A.1, 2.MD.B.6 | sampled | sampled |
-| 10s and 1s on the number line to 100 | `G1_10s_and_1s_on_the_number_line_to_100` | W03 | 1.NBT.A.1, 2.MD.B.6 | 5 (1.NBT.A.1; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
+| Break apart numbers to 100 | `G1_Partition_numbers_to_100` | W02 | 1.NBT.B.2 | 3 (1.NBT.B.2; You Do 7; numbers changed) | 3 (You Do 7) |
+| Write numbers to 100 in words | `G1_Write_numbers_to_100_in_words` | W02 | 1.NBT.A.1, 2.NBT.A.3 | sampled | 8 (You Do 5) |
+| Break apart numbers to 100 in different ways | `G1_Flexibly_partition_numbers_to_100` | W03 | 1.NBT.B.2, 2.NBT.A.1 | 4 (1.NBT.B.2; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
+| Write numbers to 100 in expanded form | `G1_Write_numbers_to_100_in_expanded_form` | W03 | 1.NBT.B.2, 2.NBT.A.3 | sampled | sampled |
+| 10s on the number line to 100 | `G1_10s_on_the_number_line_to_100` | W03 | 1.NBT.A.1, 2.MD.B.6 | 5 (1.NBT.A.1; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
+| 10s and 1s on the number line to 100 | `G1_10s_and_1s_on_the_number_line_to_100` | W03 | 1.NBT.A.1, 2.MD.B.6 | sampled | sampled |
 | Estimate numbers on a number line | `G1_Estimate_numbers_on_a_number_line` | W04 | 1.NBT.A.1, 2.MD.B.6 | 6 (1.NBT.A.1; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
 | Compare numbers | `G1_Compare_numbers` | W04 | 1.NBT.B.3 | 7 (1.NBT.B.3; Exit ticket 1; numbers changed) | 7 (Exit ticket 1) |
 | Order objects and numbers | `G1_Order_objects_and_numbers` | W04 | 1.NBT.B.3 | sampled | sampled |
@@ -2344,110 +2348,108 @@ Pre Part 1 (all pacings): grades PK, K, G1; 3 questions; thin; gate 0 FAIL, 2 WA
 
 ## G3.OA.1 Multiplication and Division A
 
-Pre Part 1 (all pacings): grades K, G1, G2; 6 questions; gate 0 FAIL, 3 WARN.
+Pre Part 1 (all pacings): grades K, G1, G2; 8 questions; thin; gate 0 FAIL, 6 WARN.
 
 | Key skill | K | G1 | G2 |
 |---|---|---|---|
+| Multiply by 10 (3.NBT.A.3) | `k-count-in-10s` | `g1-count-in-2s-5s-and-10s` | `g2-multiples-of-10` |
 | Multiply and divide by 6 (3.OA.B.5, 3.OA.C.7) | `k-count-from-50-to-100` | `g1-doubling-and-halving` | `g2-the-3-times-table` |
-| 6 times-table and division facts (3.OA.B.6, 3.OA.C.7) | `k-tens-to-100` | `g1-count-in-2s-5s-and-10s` | `g2-the-4-times-table` |
+| 6 times-table and division facts (3.OA.B.6, 3.OA.C.7) | `k-tens-to-100` | none | `g2-the-4-times-table` |
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 9 | 8 | 8 / 8 | 2 of 16 | W10 | 0 FAIL, 15 WARN |
-| Priority pacing | 8 | 8 | 8 / 8 | 2 of 16 | W10 | 0 FAIL, 14 WARN |
-| Essential pacing | 7 | 7 | 7 / 7 | 2 of 14 | W10 | 0 FAIL, 12 WARN |
+| Standard pacing | 11 | 8 | 8 / 8 | 4 of 16 | W10 | 0 FAIL, 15 WARN |
+| Priority pacing | 10 | 8 | 8 / 8 | 4 of 16 | W10 | 0 FAIL, 14 WARN |
+| Essential pacing | 9 | 8 | 8 / 8 | 4 of 16 | W10 | 0 FAIL, 13 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Multiples of 3 | `G3_Multiples_of_3` | W08 | 3.OA.C.7, 4.OA.B.4 | 1 (3.OA.C.7; You Do 2; as in the lesson, no number to change) | 1 (Exit ticket 1) |
-| Multiply and divide by 6 | `G3_Multiply_and_divide_by_6` | W09 | 3.OA.B.5, 3.OA.C.7 | 2 (3.OA.B.5, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 2 (You Do 2) |
+| Multiply by 10 | `G3_Multiply_by_10` | W07 | 3.NBT.A.3, 4.NBT.A.1 | 1 (3.NBT.A.3; You Do 3; numbers changed) | 1 (You Do 4) |
+| Related facts - multiplication and division | `G3_Related_facts_multiplication_and_division` | W07 | 3.NBT.A.3, 3.OA.B.6 | 2 (3.NBT.A.3, 3.OA.B.6; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
+| Multiples of 3 | `G3_Multiples_of_3` | W08 | 3.OA.C.7, 4.OA.B.4 | sampled | sampled |
+| Multiply and divide by 6 | `G3_Multiply_and_divide_by_6` | W09 | 3.OA.B.5, 3.OA.C.7 | 3 (3.OA.B.5, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 3 (You Do 2) |
 | 6 times-table and division facts | `G3_6_times_table_and_division_facts` | W09 | 3.OA.B.6, 3.OA.C.7 | sampled | sampled |
-| Multiply and divide by 9 | `G3_Multiply_and_divide_by_9` | W09 | 3.OA.B.5, 3.OA.C.7 | 3 (3.OA.B.5, 3.OA.C.7; You Do 2; numbers changed) | 3 (You Do 2) |
-| 9 times-table and division facts | `G3_9_times_table_and_division_facts` | W09 | 3.OA.B.6, 3.OA.C.7 | 4 (3.OA.B.6, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 4 (Exit ticket 1) |
-| The 3, 6 and 9 times-tables | `G3_The_3_6_and_9_times_tables` | W09 | 3.OA.C.7, 3.OA.D.9 | 5 (3.OA.C.7, 3.OA.D.9; You Do 3; as in the lesson, no number to change) | 5 (Exit ticket 1) |
-| Multiply and divide by 7 | `G3_Multiply_and_divide_by_7` | W10 | 3.OA.B.5, 3.OA.C.7 | 6 (3.OA.B.5, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 6 (Exit ticket 1) |
-| 7 times-table and division facts | `G3_7_times_table_and_division_facts` | W10 | 3.OA.B.6, 3.OA.C.7 | 7 (3.OA.B.6, 3.OA.C.7; You Do 2; as in the lesson, no number to change) | 7 (Exit ticket 1) |
-| Multiply three numbers | `G3_Multiply_three_numbers` | W10 | 3.OA.B.5 | 8 (3.OA.B.5; Exit ticket 1; as in the lesson, no number to change) | 8 (Exit ticket 2) |
+| Multiply and divide by 9 | `G3_Multiply_and_divide_by_9` | W09 | 3.OA.B.5, 3.OA.C.7 | 4 (3.OA.B.5, 3.OA.C.7; You Do 2; numbers changed) | 4 (You Do 2) |
+| 9 times-table and division facts | `G3_9_times_table_and_division_facts` | W10 | 3.OA.B.6, 3.OA.C.7 | 5 (3.OA.B.6, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 5 (Exit ticket 1) |
+| The 3, 6 and 9 times-tables | `G3_The_3_6_and_9_times_tables` | W10 | 3.OA.C.7, 3.OA.D.9 | 6 (3.OA.C.7, 3.OA.D.9; You Do 3; as in the lesson, no number to change) | 6 (Exit ticket 1) |
+| Multiply and divide by 7 | `G3_Multiply_and_divide_by_7` | W10 | 3.OA.B.5, 3.OA.C.7 | 7 (3.OA.B.5, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 7 (Exit ticket 1) |
+| 7 times-table and division facts | `G3_7_times_table_and_division_facts` | W10 | 3.OA.B.6, 3.OA.C.7 | sampled | sampled |
+| Multiply three numbers | `G3_Multiply_three_numbers` | W10 | 3.OA.B.5 | 8 (3.OA.B.5; Exit ticket 2; as in the lesson, no number to change, choices in a new order) | 8 (You Do 1) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Multiples of 3 | `G3_Multiples_of_3` | W07 | 3.OA.C.7, 4.OA.B.4 | 1 (3.OA.C.7; You Do 2; as in the lesson, no number to change) | 1 (Exit ticket 1) |
-| Multiply and divide by 6 | `G3_Multiply_and_divide_by_6` | W08 | 3.OA.B.5, 3.OA.C.7 | 2 (3.OA.B.5, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 2 (You Do 2) |
-| 6 times-table and division facts | `G3_6_times_table_and_division_facts` | W08 | 3.OA.B.6, 3.OA.C.7 | 3 (3.OA.B.6, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 3 (Exit ticket 1) |
-| Multiply and divide by 9 | `G3_Multiply_and_divide_by_9` | W08 | 3.OA.B.5, 3.OA.C.7 | 4 (3.OA.B.5, 3.OA.C.7; You Do 2; numbers changed) | 4 (You Do 2) |
-| 9 times-table and division facts | `G3_9_times_table_and_division_facts` | W09 | 3.OA.B.6, 3.OA.C.7 | 5 (3.OA.B.6, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 5 (Exit ticket 1) |
-| The 3, 6 and 9 times-tables | `G3_The_3_6_and_9_times_tables` | W09 | 3.OA.C.7, 3.OA.D.9 | 6 (3.OA.C.7, 3.OA.D.9; You Do 3; as in the lesson, no number to change) | 6 (Exit ticket 1) |
-| Multiply and divide by 7 | `G3_Multiply_and_divide_by_7` | W09 | 3.OA.B.5, 3.OA.C.7 | 7 (3.OA.B.5, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 7 (Exit ticket 1) |
+| Multiply by 10 | `G3_Multiply_by_10` | W06 | 3.NBT.A.3, 4.NBT.A.1 | 1 (3.NBT.A.3; You Do 3; numbers changed) | 1 (You Do 4) |
+| Related facts - multiplication and division | `G3_Related_facts_multiplication_and_division` | W07 | 3.NBT.A.3, 3.OA.B.6 | 2 (3.NBT.A.3, 3.OA.B.6; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
+| Multiples of 3 | `G3_Multiples_of_3` | W08 | 3.OA.C.7, 4.OA.B.4 | sampled | sampled |
+| Multiply and divide by 6 | `G3_Multiply_and_divide_by_6` | W08 | 3.OA.B.5, 3.OA.C.7 | 3 (3.OA.B.5, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 3 (You Do 2) |
+| 6 times-table and division facts | `G3_6_times_table_and_division_facts` | W08 | 3.OA.B.6, 3.OA.C.7 | 4 (3.OA.B.6, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 4 (Exit ticket 1) |
+| Multiply and divide by 9 | `G3_Multiply_and_divide_by_9` | W09 | 3.OA.B.5, 3.OA.C.7 | 5 (3.OA.B.5, 3.OA.C.7; You Do 2; numbers changed) | 5 (You Do 2) |
+| 9 times-table and division facts | `G3_9_times_table_and_division_facts` | W09 | 3.OA.B.6, 3.OA.C.7 | 6 (3.OA.B.6, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 6 (Exit ticket 1) |
+| The 3, 6 and 9 times-tables | `G3_The_3_6_and_9_times_tables` | W09 | 3.OA.C.7, 3.OA.D.9 | 7 (3.OA.C.7, 3.OA.D.9; You Do 3; as in the lesson, no number to change) | 7 (Exit ticket 1) |
+| Multiply and divide by 7 | `G3_Multiply_and_divide_by_7` | W10 | 3.OA.B.5, 3.OA.C.7 | sampled | sampled |
 | 7 times-table and division facts | `G3_7_times_table_and_division_facts` | W10 | 3.OA.B.6, 3.OA.C.7 | 8 (3.OA.B.6, 3.OA.C.7; You Do 2; as in the lesson, no number to change) | 8 (Exit ticket 1) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Multiples of 3 | `G3_Multiples_of_3` | W08 | 3.OA.C.7, 4.OA.B.4 | 1 (3.OA.C.7; You Do 2; as in the lesson, no number to change) | 1 (Exit ticket 1) |
-| Multiply and divide by 6 | `G3_Multiply_and_divide_by_6` | W08 | 3.OA.B.5, 3.OA.C.7 | 2 (3.OA.B.5, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 2 (You Do 2) |
-| 6 times-table and division facts | `G3_6_times_table_and_division_facts` | W09 | 3.OA.B.6, 3.OA.C.7 | 3 (3.OA.B.6, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 3 (Exit ticket 1) |
+| Multiply by 10 | `G3_Multiply_by_10` | W06 | 3.NBT.A.3, 4.NBT.A.1 | 1 (3.NBT.A.3; You Do 3; numbers changed) | 1 (You Do 4) |
+| Multiples of 3 | `G3_Multiples_of_3` | W08 | 3.OA.C.7, 4.OA.B.4 | 2 (3.OA.C.7; You Do 2; as in the lesson, no number to change) | 2 (Exit ticket 1) |
+| Multiply and divide by 6 | `G3_Multiply_and_divide_by_6` | W08 | 3.OA.B.5, 3.OA.C.7 | 3 (3.OA.B.5, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 3 (You Do 2) |
+| 6 times-table and division facts | `G3_6_times_table_and_division_facts` | W09 | 3.OA.B.6, 3.OA.C.7 | sampled | sampled |
 | Multiply and divide by 9 | `G3_Multiply_and_divide_by_9` | W09 | 3.OA.B.5, 3.OA.C.7 | 4 (3.OA.B.5, 3.OA.C.7; You Do 2; numbers changed) | 4 (You Do 2) |
 | 9 times-table and division facts | `G3_9_times_table_and_division_facts` | W10 | 3.OA.B.6, 3.OA.C.7 | 5 (3.OA.B.6, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 5 (Exit ticket 1) |
 | Multiply and divide by 7 | `G3_Multiply_and_divide_by_7` | W10 | 3.OA.B.5, 3.OA.C.7 | 6 (3.OA.B.5, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 6 (Exit ticket 1) |
 | 7 times-table and division facts | `G3_7_times_table_and_division_facts` | W10 | 3.OA.B.6, 3.OA.C.7 | 7 (3.OA.B.6, 3.OA.C.7; You Do 2; as in the lesson, no number to change) | 7 (Exit ticket 1) |
+| Related facts - multiplication and division | `G3_Related_facts_multiplication_and_division` | W10 | 3.NBT.A.3, 3.OA.B.6 | 8 (3.NBT.A.3, 3.OA.B.6; Exit ticket 1; as in the lesson, no number to change) | 8 (Exit ticket 2) |
 
 ## G3.OA.2 Multiplication and Division B
 
-Pre Part 1 (all pacings): grades K, G1, G2; 10 questions; thin; gate 0 FAIL, 7 WARN.
+Pre Part 1 (all pacings): grades K, G1, G2; 8 questions; thin; gate 0 FAIL, 4 WARN.
 
 | Key skill | K | G1 | G2 |
 |---|---|---|---|
-| Multiply by 10 (3.NBT.A.3) | `k-count-in-10s` | `g1-count-in-2s-5s-and-10s` | `g2-multiples-of-10` |
 | Multiply by 1 and 0 (3.OA.B.5) | `k-add-equal-groups` | `g1-doubling-and-halving` | `g2-multiplication-equal-groups` |
-| One-step multiplication and division word problems (3.OA.A.3) | `k-tens-to-100` | none | `g2-multiples-of-2` |
+| One-step multiplication and division word problems (3.OA.A.3) | `k-tens-to-100` | `g1-count-in-2s-5s-and-10s` | `g2-multiples-of-10` |
 | Factor pairs (3.OA.A.4) | `k-make-arrays` | none | `g2-use-arrays` |
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 10 | 8 | 8 / 8 | 9 of 16 | W13 | 0 FAIL, 10 WARN |
-| Priority pacing | 6 | 6 | 6 / 6 | 7 of 12 | W13 | 0 FAIL, 6 WARN |
-| Essential pacing | 5 | 5 | 5 / 5 | 5 of 10 | W13 | 0 FAIL, 6 WARN |
+| Standard pacing | 8 | 8 | 8 / 8 | 8 of 16 | W13 | 0 FAIL, 8 WARN |
+| Priority pacing | 4 | 4 | 8 / 8 | 7 of 16 | W13 | 0 FAIL, 10 WARN |
+| Essential pacing | 1 | 1 | 3 / 3 | 2 of 6 | W13 | 0 FAIL, 4 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Multiply by 10 | `G3_Multiply_by_10` | W04 | 3.NBT.A.3, 4.NBT.A.1 | 1 (3.NBT.A.3; You Do 3; numbers changed) | 1 (You Do 4) |
-| Related facts - multiplication and division | `G3_Related_facts_multiplication_and_division` | W04 | 3.NBT.A.3, 3.OA.B.6 | sampled | 2 (Exit ticket 2) |
-| Multiply by 1 and 0 | `G3_Multiply_by_1_and_0` | W11 | 3.OA.B.5 | sampled | sampled |
-| Divide a number by 1 and itself | `G3_Divide_a_number_by_1_and_itself` | W11 | 3.OA.B.5, 3.OA.B.6 | 2 (3.OA.B.5, 3.OA.B.6; You Do 3; numbers changed); 3 (3.OA.B.5, 3.OA.B.6; Exit ticket 1; numbers changed) | 3 (Exit ticket 1) |
-| One-step multiplication and division word problems | `G3_One_step_multiplication_and_division_word_problems` | W11 | 3.OA.A.3 | 4 (3.OA.A.3; You Do 4; numbers changed) | 4 (You Do 4) |
-| Factor pairs | `G3_Factor_pairs` | W12 | 3.OA.A.4, 4.OA.B.4 | 5 (3.OA.A.4; You Do 1; as in the lesson, no number to change) | 5 (You Do 3) |
-| Use factor pairs | `G3_Use_factor_pairs` | W12 | 3.OA.B.5, 4.OA.B.4 | 6 (3.OA.B.5; You Do 1; as in the lesson, no number to change) | 6 (You Do 2) |
-| Correspondence problems | `G3_Correspondence_problems` | W12 | 3.OA.A.3, 3.OA.D.8 | 7 (3.OA.A.3, 3.OA.D.8; Exit ticket 1; numbers changed) | 7 (Exit ticket 1) |
-| Efficient multiplication | `G3_Efficient_multiplication` | W12 | 3.OA.B.5 | sampled | sampled |
+| Multiply by 1 and 0 | `G3_Multiply_by_1_and_0` | W11 | 3.OA.B.5 | 1 (3.OA.B.5; You Do 1; numbers changed) | 1 (You Do 1) |
+| Divide a number by 1 and itself | `G3_Divide_a_number_by_1_and_itself` | W11 | 3.OA.B.5, 3.OA.B.6 | 2 (3.OA.B.5, 3.OA.B.6; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
+| One-step multiplication and division word problems | `G3_One_step_multiplication_and_division_word_problems` | W11 | 3.OA.A.3 | 3 (3.OA.A.3; You Do 4; numbers changed) | 3 (You Do 4) |
+| Factor pairs | `G3_Factor_pairs` | W12 | 3.OA.A.4, 4.OA.B.4 | 4 (3.OA.A.4; You Do 1; as in the lesson, no number to change) | 4 (You Do 3) |
+| Use factor pairs | `G3_Use_factor_pairs` | W12 | 3.OA.B.5, 4.OA.B.4 | 5 (3.OA.B.5; You Do 1; as in the lesson, no number to change) | 5 (You Do 2) |
+| Correspondence problems | `G3_Correspondence_problems` | W12 | 3.OA.A.3, 3.OA.D.8 | 6 (3.OA.A.3, 3.OA.D.8; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
+| Efficient multiplication | `G3_Efficient_multiplication` | W12 | 3.OA.B.5 | 7 (3.OA.B.5; You Do 1; as in the lesson, no number to change) | 7 (You Do 2) |
 | Divide a 2-digit number by a 1-digit number (1) | `G3_Divide_2digit_by_1digit_1` | W13 | 3.OA.B.5, 4.NBT.B.6 | 8 (3.OA.B.5; Exit ticket 1; as in the lesson, no number to change) | 8 (Exit ticket 2) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Multiply by 10 | `G3_Multiply_by_10` | W03 | 3.NBT.A.3, 4.NBT.A.1 | 1 (3.NBT.A.3; You Do 3; numbers changed); 2 (3.NBT.A.3; You Do 4; numbers changed) | 1 (You Do 4) |
-| Related facts - multiplication and division | `G3_Related_facts_multiplication_and_division` | W03 | 3.NBT.A.3, 3.OA.B.6 | sampled | 2 (Exit ticket 2) |
-| Factor pairs | `G3_Factor_pairs` | W11 | 3.OA.A.4, 4.OA.B.4 | 3 (3.OA.A.4; You Do 1; as in the lesson, no number to change) | 3 (You Do 3) |
-| One-step multiplication and division word problems | `G3_One_step_multiplication_and_division_word_problems` | W11 | 3.OA.A.3 | 4 (3.OA.A.3; You Do 4; numbers changed) | 4 (You Do 4) |
-| Correspondence problems | `G3_Correspondence_problems` | W12 | 3.OA.A.3, 3.OA.D.8 | 5 (3.OA.A.3, 3.OA.D.8; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
-| Divide a 2-digit number by a 1-digit number (1) | `G3_Divide_2digit_by_1digit_1` | W13 | 3.OA.B.5, 4.NBT.B.6 | 6 (3.OA.B.5; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
+| Factor pairs | `G3_Factor_pairs` | W11 | 3.OA.A.4, 4.OA.B.4 | 1 (3.OA.A.4; You Do 1; as in the lesson, no number to change); 2 (3.OA.A.4; You Do 3; as in the lesson, no number to change) | 1 (You Do 4); 2 (You Do 3) |
+| One-step multiplication and division word problems | `G3_One_step_multiplication_and_division_word_problems` | W11 | 3.OA.A.3 | 3 (3.OA.A.3; You Do 4; numbers changed); 4 (3.OA.A.3; You Do 1; as in the lesson, no number to change) | 3 (You Do 4); 4 (You Do 7) |
+| Correspondence problems | `G3_Correspondence_problems` | W12 | 3.OA.A.3, 3.OA.D.8 | 5 (3.OA.A.3, 3.OA.D.8; Exit ticket 1; numbers changed); 6 (3.OA.A.3, 3.OA.D.8; You Do 3; numbers changed) | 5 (Exit ticket 1); 6 (You Do 3) |
+| Divide a 2-digit number by a 1-digit number (1) | `G3_Divide_2digit_by_1digit_1` | W13 | 3.OA.B.5, 4.NBT.B.6 | 7 (3.OA.B.5; Exit ticket 1; as in the lesson, no number to change); 8 (3.OA.B.5; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 2) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Multiply by 10 | `G3_Multiply_by_10` | W02 | 3.NBT.A.3, 4.NBT.A.1 | 1 (3.NBT.A.3; You Do 4; numbers changed); 2 (3.NBT.A.3; You Do 4; numbers changed) | 1 (You Do 4) |
-| Related facts - multiplication and division | `G3_Related_facts_multiplication_and_division` | W03 | 3.NBT.A.3, 3.OA.B.6 | sampled | 2 (Exit ticket 2) |
-| One-step multiplication and division word problems | `G3_One_step_multiplication_and_division_word_problems` | W12 | 3.OA.A.3 | 3 (3.OA.A.3; You Do 4; numbers changed) | 3 (You Do 4) |
-| Factor pairs | `G3_Factor_pairs` | W13 | 3.OA.A.4, 4.OA.B.4 | 4 (3.OA.A.4; You Do 1; as in the lesson, no number to change) | 4 (You Do 3) |
-| Divide a 2-digit number by a 1-digit number (1) | `G3_Divide_2digit_by_1digit_1` | W13 | 3.OA.B.5, 4.NBT.B.6 | 5 (3.OA.B.5; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| One-step multiplication and division word problems | `G3_One_step_multiplication_and_division_word_problems` | W12 | 3.OA.A.3 | 1 (3.OA.A.3; You Do 4; numbers changed); 2 (3.OA.A.3; You Do 1; as in the lesson, no number to change); 3 (3.OA.A.3; You Do 7; as in the lesson, no number to change) | 1 (You Do 4); 2 (You Do 10); 3 (You Do 9) |
 
 ## G3.NF.1 Fractions
 
@@ -2484,7 +2486,7 @@ Pre Part 1 (all pacings): grades K, G1, G2; 3 questions; thin; gate 0 FAIL, 4 WA
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Understand improper fractions | `G3_Understand_improper_fractions` | W18 | 3.NF.A.1, 3.NF.A.3.C | 1 (3.NF.A.1, 3.NF.A.3.C; Exit ticket 1; as in the lesson, no number to change); 2 (3.NF.A.1, 3.NF.A.3.C; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 4) |
+| Understand the whole | `G3_Understand_the_whole` | W17 | 3.NF.A.1 | 1 (3.NF.A.1; You Do 1; as in the lesson, no number to change); 2 (3.NF.A.1; You Do 4; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 1) |
 | Equivalent fractions on a number line | `G3_Equivalent_fractions_on_a_number_line` | W18 | 3.NF.A.2, 3.NF.A.3.A | 3 (3.NF.A.2, 3.NF.A.3.A; You Do 1; as in the lesson, no number to change) | 3 (You Do 8) |
 | Equivalent fraction families | `G3_Equivalent_fraction_families` | W19 | 3.NF.A.3.B, 4.NF.A.1 | 4 (3.NF.A.3.B; Exit ticket 1; as in the lesson, no number to change); 5 (3.NF.A.3.B; Exit ticket 2; as in the lesson, no number to change) | 4 (You Do 1); 5 (You Do 2) |
 
@@ -2500,6 +2502,7 @@ Pre Part 1 (all pacings): grades K, G1, G2; 3 questions; thin; gate 0 FAIL, 2 WA
 |---|---|---|---|---|---|---|
 | Standard pacing | 3 | 2 | 4 / 4 | 4 of 8 | W01 | 0 FAIL, 5 WARN |
 | Priority pacing | 3 | 2 | 4 / 4 | 4 of 8 | W02 | 0 FAIL, 5 WARN |
+| Essential pacing | 2 | 2 | 4 / 4 | 4 of 8 | W01 | 0 FAIL, 4 WARN |
 
 ### Standard pacing
 
@@ -2517,6 +2520,13 @@ Pre Part 1 (all pacings): grades K, G1, G2; 3 questions; thin; gate 0 FAIL, 2 WA
 | Round to the nearest 100 | `G3_Round_to_the_nearest_100` | W01 | 3.NBT.A.1 | 3 (3.NBT.A.1; Exit ticket 1; numbers changed); 4 (3.NBT.A.1; You Do 1; as in the lesson, no number to change) | 3 (Exit ticket 1); 4 (You Do 3) |
 | Round to the nearest 10, 100 or 1,000 | `G3_Round_to_nearest_10_100_or_1000` | W02 | 3.NBT.A.1, 4.NBT.A.3 | sampled | sampled |
 
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Round to the nearest 10 | `G3_Round_to_the_nearest_10` | W01 | 3.NBT.A.1 | 1 (3.NBT.A.1; You Do 5; numbers changed); 2 (3.NBT.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 5); 2 (You Do 2) |
+| Round to the nearest 100 | `G3_Round_to_the_nearest_100` | W01 | 3.NBT.A.1 | 3 (3.NBT.A.1; Exit ticket 1; numbers changed); 4 (3.NBT.A.1; You Do 1; as in the lesson, no number to change) | 3 (Exit ticket 1); 4 (You Do 3) |
+
 ## G3.NBT.2 Addition and Subtraction
 
 Pre Part 1 (all pacings): grades K, G1, G2; 6 questions; gate 0 FAIL, 2 WARN.
@@ -2530,7 +2540,7 @@ Pre Part 1 (all pacings): grades K, G1, G2; 6 questions; gate 0 FAIL, 2 WARN.
 |---|---|---|---|---|---|---|
 | Standard pacing | 5 | 5 | 5 / 5 | 2 of 10 | W03 | 0 FAIL, 8 WARN |
 | Priority pacing | 2 | 2 | 4 / 4 | 4 of 8 | W03 | 0 FAIL, 4 WARN |
-| Essential pacing | 2 | 2 | 4 / 4 | 4 of 8 | W03 | 0 FAIL, 4 WARN |
+| Essential pacing | 5 | 5 | 5 / 5 | 2 of 10 | W03 | 0 FAIL, 8 WARN |
 
 ### Standard pacing
 
@@ -2553,8 +2563,11 @@ Pre Part 1 (all pacings): grades K, G1, G2; 6 questions; gate 0 FAIL, 2 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Add two 3-digit numbers - one exchange | `G3_Add_two_4digit_numbers_one_exchange` | W01 | 3.NBT.A.2, 4.NBT.B.4 | 1 (3.NBT.A.2; You Do 1; as in the lesson, no number to change); 2 (3.NBT.A.2; You Do 2; as in the lesson, no number to change) | 1 (Exit ticket 2); 2 (Exit ticket 1) |
-| Solve addition and subtraction word problems within 1,000 using bar models | `G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models` | W03 | 3.NBT.A.2, 3.OA.D.8 | 3 (3.NBT.A.2, 3.OA.D.8; Exit ticket 1; numbers changed); 4 (3.NBT.A.2, 3.OA.D.8; Exit ticket 2; numbers changed) | 3 (Exit ticket 1); 4 (Exit ticket 2) |
+| Add two 3-digit numbers - one exchange | `G3_Add_two_4digit_numbers_one_exchange` | W02 | 3.NBT.A.2, 4.NBT.B.4 | 1 (3.NBT.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2) |
+| Add two 3-digit numbers - more than one exchange | `G3_Add_two_4digit_numbers_more_than_one_exchange` | W02 | 3.NBT.A.2, 4.NBT.B.4 | 2 (3.NBT.A.2; You Do 1; as in the lesson, no number to change) | 2 (You Do 2) |
+| Subtract two 3-digit numbers - one exchange | `G3_Subtract_two_4digit_numbers_one_exchange` | W03 | 3.NBT.A.2, 4.NBT.B.4 | 3 (3.NBT.A.2; You Do 1; as in the lesson, no number to change) | 3 (You Do 2) |
+| Subtract two 3-digit numbers - more than one exchange | `G3_Subtract_two_4_digit_numbers_more_than_one_exchange` | W03 | 3.NBT.A.2, 4.NBT.B.4 | 4 (3.NBT.A.2; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
+| Solve addition and subtraction word problems within 1,000 using bar models | `G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models` | W03 | 3.NBT.A.2, 3.OA.D.8 | 5 (3.NBT.A.2, 3.OA.D.8; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
 
 ## G3.MD.1 Area
 
@@ -2672,7 +2685,7 @@ Pre Part 1 (all pacings): grades K, G1, G2; 4 questions; thin; gate 0 FAIL, 5 WA
 |---|---|---|---|---|---|---|
 | Standard pacing | 5 | 5 | 5 / 5 | 4 of 10 | W28 | 0 FAIL, 8 WARN |
 | Priority pacing | 4 | 4 | 7 / 7 | 8 of 14 | W28 | 0 FAIL, 10 WARN |
-| Essential pacing | 4 | 4 | 7 / 7 | 8 of 14 | W28 | 0 FAIL, 10 WARN |
+| Essential pacing | 3 | 3 | 5 / 5 | 4 of 10 | W28 | 0 FAIL, 10 WARN |
 
 ### Standard pacing
 
@@ -2708,7 +2721,6 @@ Pre Part 1 (all pacings): grades K, G1, G2; 4 questions; thin; gate 0 FAIL, 5 WA
 | Years, months, weeks and days | `G3_Years_months_weeks_and_days` | W25 | 3.MD.A.1 | 1 (3.MD.A.1; You Do 2; as in the lesson, no number to change); 2 (3.MD.A.1; You Do 3; as in the lesson, no number to change) | 1 (You Do 7); 2 (You Do 8) |
 | Hours, minutes and seconds | `G3_Hours_minutes_and_seconds` | W26 | 3.MD.A.1 | 3 (3.MD.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 3 (You Do 3) |
 | Convert between analogue and digital times | `G3_Convert_between_analogue_and_digital_times` | W26 | 3.MD.A.1 | 4 (2.MD.C.7; You Do 1; numbers changed); 5 (2.MD.C.7; You Do 2; numbers changed) | 4 (You Do 1); 5 (You Do 2) |
-| Convert to the 24 hour clock | `G3_Convert_to_the_24_hour_clock` | W27 | 3.MD.A.1 | 6 (3.MD.A.1; Exit ticket 2; numbers changed); 7 (3.MD.A.1; You Do 2; numbers changed) | 6 (Exit ticket 2); 7 (You Do 2) |
 
 - WARN ccss: G3.MD.4 Essential pre 4: 2.MD.C.7 is below G3 (the lesson has no G3 code)
 - WARN ccss: G3.MD.4 Essential pre 5: 2.MD.C.7 is below G3 (the lesson has no G3 code)
@@ -2813,7 +2825,7 @@ Pre Part 1 (all pacings): grades K, G1, G2; 9 questions; gate 0 FAIL, 4 WARN.
 |---|---|---|---|---|---|---|
 | Standard pacing | 4 | 4 | 8 / 8 | 2 of 16 | W15 | 0 FAIL, 14 WARN |
 | Priority pacing | 4 | 4 | 8 / 8 | 2 of 16 | W15 | 0 FAIL, 14 WARN |
-| Essential pacing | 2 | 2 | 4 / 4 | 0 of 8 | W15 | 0 FAIL, 8 WARN |
+| Essential pacing | 3 | 3 | 6 / 6 | 2 of 12 | W15 | 0 FAIL, 10 WARN |
 
 ### Standard pacing
 
@@ -2837,8 +2849,9 @@ Pre Part 1 (all pacings): grades K, G1, G2; 9 questions; gate 0 FAIL, 4 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Patterns on the multiplication table | `G3_Patterns_on_the_multiplication_table` | W15 | 3.OA.D.9, 3.OA.C.7 | 1 (3.OA.D.9, 3.OA.C.7; Exit ticket 1; as in the lesson, no number to change); 2 (3.OA.D.9, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (Exit ticket 2) |
-| Find the rule in an input-output table | `G3_Find_the_rule_in_an_input_output_table` | W15 | 3.OA.D.9 | 3 (3.OA.D.9; Exit ticket 1; as in the lesson, no number to change); 4 (3.OA.D.9; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 2) |
+| Properties of multiplication: commutative, identity and distributive | `G3_Properties_of_multiplication` | W11 | 3.OA.B.5 | 1 (3.OA.B.5; You Do 2; numbers changed); 2 (3.OA.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 1) |
+| Two-step word problems with the four operations | `G3_Two_step_word_problems_with_the_four_operations` | W13 | 3.OA.D.8 | 3 (3.OA.D.8; You Do 1; as in the lesson, no number to change); 4 (3.OA.D.8; You Do 2; as in the lesson, no number to change) | 3 (Exit ticket 1); 4 (You Do 3) |
+| Patterns on the multiplication table | `G3_Patterns_on_the_multiplication_table` | W15 | 3.OA.D.9, 3.OA.C.7 | 5 (3.OA.D.9, 3.OA.C.7; Exit ticket 1; as in the lesson, no number to change); 6 (3.OA.D.9, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (Exit ticket 2) |
 
 ## G4.NBT.1 Place Value
 
@@ -4096,7 +4109,7 @@ Built by `lessons/_kit/render_test.py` (Alignment rule, UNIT_TEST_DESIGN.md; Tim
 | K.CC.A.2 | yes | `K_The_number_line_to_50` (W08), `K_Estimate_on_a_number_line_to_50` (W08) | pre 2, pre 6, post 5 |
 | K.CC.B.4 | yes | `K_1_more_1_less` (W09), `K_1_more_and_1_less` (W06) | pre 7, post 3 |
 | K.CC.B.5 | yes | - | pre 1 |
-| K.NBT.A.1 | yes | `K_Count_by_making_groups_of_tens` (W12), `K_Groups_of_tens_and_ones` (W12) | pre 4, pre 5, post 4, post 6, post 7, post 8, diag 3 |
+| K.NBT.A.1 | yes | `K_Count_by_making_groups_of_tens` (W12), `K_Groups_of_tens_and_ones` (W12), `K_Partition_into_tens_and_ones` (W12) | pre 4, pre 5, post 4, post 6, post 7, post 8, diag 3 |
 
 - Taught but not tested: none
 - Tested but not taught (no unit of the grade teaches it by the assessment week): none
@@ -4109,7 +4122,7 @@ Built by `lessons/_kit/render_test.py` (Alignment rule, UNIT_TEST_DESIGN.md; Tim
 | K.CC.A.1 | yes | `K_Count_from_50_to_100` (W09), `K_Tens_to_100` (W10) | pre 1, pre 3, pre 4, post 1, post 2, diag 1, diag 2 |
 | K.CC.A.2 | yes | `K_The_number_line_to_100` (W10) | pre 5, post 3, post 4, diag 3 |
 | K.CC.B.4 | yes | `K_1_more_1_less` (W09), `K_1_more_and_1_less` (W06) | pre 7, post 6 |
-| K.NBT.A.1 | yes | - | pre 2, pre 6, post 5, post 7, post 8 |
+| K.NBT.A.1 | yes | `K_Partition_into_tens_and_ones` (W12) | pre 2, pre 6, post 5, post 7, post 8 |
 
 - Taught but not tested: none
 - Tested but not taught (no unit of the grade teaches it by the assessment week): none
@@ -4120,7 +4133,7 @@ Built by `lessons/_kit/render_test.py` (Alignment rule, UNIT_TEST_DESIGN.md; Tim
 | Standard | In school list | Teaching lessons (week) | Items |
 |---|---|---|---|
 | 1.NBT.A.1 | yes | `G1_Write_numbers_to_100_in_words` (W02), `G1_Count_objects_to_100_by_making_10s` (W01), `G1_10s_on_the_number_line_to_100` (W03), `G1_10s_and_1s_on_the_number_line_to_100` (W03), `G1_Estimate_numbers_on_a_number_line` (W03), `G1_Count_in_3s` (W05), `G1_Count_in_2s_5s_and_10s` (W04), `G1_Count_on_to_120` (W05) | pre 7, pre 8, pre 9, post 4, post 5, post 6, post 8, diag 2 |
-| 1.NBT.B.2 | yes | `G1_Numbers_to_20` (W01), `G1_Recognise_tens_and_ones` (W01), `G1_Use_a_place_value_chart` (W02), `G1_Write_numbers_to_100_in_expanded_form` (W02), `G1_Count_objects_to_100_by_making_10s` (W01) | pre 4, pre 5, pre 6, post 1, post 2, post 3, post 9, diag 1 |
+| 1.NBT.B.2 | yes | `G1_Numbers_to_20` (W01), `G1_Recognise_tens_and_ones` (W01), `G1_Use_a_place_value_chart` (W02), `G1_Partition_numbers_to_100` (W02), `G1_Flexibly_partition_numbers_to_100` (W02), `G1_Write_numbers_to_100_in_expanded_form` (W02), `G1_Count_objects_to_100_by_making_10s` (W01) | pre 4, pre 5, pre 6, post 1, post 2, post 3, post 9, diag 1 |
 | 1.NBT.B.3 | yes | `G1_Compare_objects` (W03), `G1_Compare_numbers` (W04), `G1_Order_objects_and_numbers` (W04) | pre 10, post 7, post 10, diag 3 |
 
 - Taught but not tested: none
@@ -4132,9 +4145,9 @@ Built by `lessons/_kit/render_test.py` (Alignment rule, UNIT_TEST_DESIGN.md; Tim
 | Standard | In school list | Teaching lessons (week) | Items |
 |---|---|---|---|
 | 2.MD.B.6 | yes | `G2_Number_line_to_100` (W10), `G2_Number_line_to_1000` (W10), `G2_Estimate_on_a_number_line_to_1000` (W11) | - |
-| 2.NBT.A.1 | yes | `G2_Represent_numbers_to_100` (W01), `G2_Number_line_to_100` (W10), `G2_Hundreds` (W01), `G2_Represent_numbers_to_1000` (W02), `G2_Hundreds_tens_and_ones` (W02), `G2_Number_line_to_1000` (W10), `G2_Estimate_on_a_number_line_to_1000` (W11) | pre 4, pre 5, pre 10, post 1, post 2, post 9, post 10, diag 1, diag 3 |
+| 2.NBT.A.1 | yes | `G2_Represent_numbers_to_100` (W01), `G2_Partition_numbers_to_100` (W01), `G2_Number_line_to_100` (W10), `G2_Hundreds` (W01), `G2_Represent_numbers_to_1000` (W02), `G2_Partition_numbers_to_1000` (W02), `G2_Hundreds_tens_and_ones` (W02), `G2_Number_line_to_1000` (W10), `G2_Estimate_on_a_number_line_to_1000` (W11) | pre 4, pre 5, pre 10, post 1, post 2, post 9, post 10, diag 1, diag 3 |
 | 2.NBT.A.2 | yes | `G2_Count_in_50s` (W03) | pre 8, post 4 |
-| 2.NBT.A.3 | yes | `G2_Represent_numbers_to_1000` (W02), `G2_Read_write_numbers_to_1000` (W02) | pre 7, post 3, post 7 |
+| 2.NBT.A.3 | yes | `G2_Represent_numbers_to_1000` (W02), `G2_Partition_numbers_to_1000` (W02), `G2_Flexible_partitioning_of_numbers_to_1000` (W02), `G2_Read_write_numbers_to_1000` (W02) | pre 7, post 3, post 7 |
 | 2.NBT.A.4 | yes | `G2_Compare_numbers_to_1000` (W03), `G2_Order_numbers_to_1000` (W03) | pre 6, post 6, post 8, diag 2 |
 | 2.NBT.B.8 | yes | `G2_Find_1_10_or_100_more_or_less` (W03) | pre 9, post 5 |
 
@@ -4156,7 +4169,7 @@ Built by `lessons/_kit/render_test.py` (Alignment rule, UNIT_TEST_DESIGN.md; Tim
 | Standard | In school list | Teaching lessons (week) | Items |
 |---|---|---|---|
 | 4.NBT.A.1 | yes | `G4_Powers_of_10` (W02), `G4_10_100_1000_10000_100000_more_or_less` (W02), `G4_Place_value_10_times_and_one_tenth` (W04), `G4_Multiply_divide_multiples_of_10_basic_facts` (W04) | pre 5, post 2, post 10, diag 1 |
-| 4.NBT.A.2 | yes | `G4_Numbers_to_10000` (W01), `G4_Numbers_to_100000` (W01), `G4_Numbers_to_1000000` (W02), `G4_Read_and_write_numbers_to_1000000` (W02), `G4_Number_line_to_1000000` (W03), `G4_Compare_and_order_numbers_to_100000` (W03), `G4_Compare_and_order_numbers_to_1000000` (W03) | pre 4, pre 6, pre 7, pre 8, pre 10, pre 11, post 1, post 3, post 4, post 5, post 7, post 8, post 12, diag 3 |
+| 4.NBT.A.2 | yes | `G4_Numbers_to_10000` (W01), `G4_Numbers_to_100000` (W01), `G4_Numbers_to_1000000` (W02), `G4_Read_and_write_numbers_to_1000000` (W02), `G4_Partition_numbers_to_1000000` (W02), `G4_Number_line_to_1000000` (W03), `G4_Compare_and_order_numbers_to_100000` (W03), `G4_Compare_and_order_numbers_to_1000000` (W03) | pre 4, pre 6, pre 7, pre 8, pre 10, pre 11, post 1, post 3, post 4, post 5, post 7, post 8, post 12, diag 3 |
 | 4.NBT.A.3 | yes | `G4_Round_to_nearest_10_100_or_1000` (W03), `G4_Round_within_100000` (W03), `G4_Round_within_1000000` (W04) | pre 9, post 6, post 9, diag 2 |
 | 4.NBT.B.5 | yes | `G4_Multiply_divide_multiples_of_10_basic_facts` (W04) | post 11 |
 | 4.NBT.B.6 | yes | `G4_Multiply_divide_multiples_of_10_basic_facts` (W04) | post 11 |

@@ -2,19 +2,19 @@
  "about": "Weekly quizzes: grade level (per grade, pacing and week) and pathway review-day quizzes (per strand, grade step and week). Built by lessons/_kit/render_weekly_quiz.py. Not read by assess.js yet. The site serves one student PDF and one key PDF per week (files); the HTML sources and items.json stay on GitHub (git_only).",
  "generated": "2026-12-25",
  "counts": {
-  "quizzes": 820,
-  "questions": 3904,
-  "week": 2695,
-  "as_is": 3017,
-  "same_question": 690,
-  "new_problem": 3135,
+  "quizzes": 817,
+  "questions": 3905,
+  "week": 2701,
+  "as_is": 3023,
+  "same_question": 684,
+  "new_problem": 3138,
   "gate_fail": 0,
-  "gate_warn": 4647,
+  "gate_warn": 4632,
   "layout_fail": 1,
-  "layout_warn": 1321,
-  "review": 1209,
-  "numbers": 887,
-  "same_problem": 79
+  "layout_warn": 1325,
+  "review": 1204,
+  "numbers": 882,
+  "same_problem": 83
  },
  "quizzes": [
   {
@@ -7093,7 +7093,7 @@
    "week": 6,
    "title": "Week 6 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Tens that make 100; add across a 10; 10 more, 10 less",
+   "topic": "Number bonds to 10 and 100; make 10 to add",
    "files": {
     "paper": "lessons/tests/quiz-g1-standard/w06.pdf",
     "key": "lessons/tests/quiz-g1-standard/w06-key.pdf"
@@ -7107,22 +7107,22 @@
    "questions": 6,
    "review": 2,
    "lessons": [
+    "g1-bonds-to-10",
     "g1-bonds-to-100-tens",
-    "g1-add-to-the-next-10",
-    "g1-add-across-a-10",
-    "g1-10-more-10-less"
+    "g1-add-by-making-10",
+    "g1-add-to-the-next-10"
    ],
    "ccss": [
     "1.NBT.A.1",
     "1.NBT.B.2",
     "1.NBT.C.4",
-    "1.NBT.C.5",
+    "1.OA.B.3",
     "1.OA.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -7134,7 +7134,7 @@
    "week": 7,
    "title": "Week 7 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add and subtract tens",
+   "topic": "Add across a 10; add and subtract tens",
    "files": {
     "paper": "lessons/tests/quiz-g1-standard/w07.pdf",
     "key": "lessons/tests/quiz-g1-standard/w07-key.pdf"
@@ -7145,21 +7145,24 @@
     "items": "lessons/tests/quiz-g1-standard/items.json"
    },
    "path": "versions.standard.forms.w07.items",
-   "questions": 3,
+   "questions": 5,
    "review": 2,
    "lessons": [
+    "g1-add-across-a-10",
+    "g1-10-more-10-less",
     "g1-add-and-subtract-10s"
    ],
    "ccss": [
-    "1.NBT.B.2",
     "1.NBT.B.3",
     "1.NBT.C.4",
-    "1.NBT.C.6"
+    "1.NBT.C.5",
+    "1.NBT.C.6",
+    "1.OA.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -7233,7 +7236,7 @@
    "ccss": [
     "1.G.A.1",
     "1.NBT.C.4",
-    "1.NBT.C.6",
+    "1.OA.B.3",
     "1.OA.C.6"
    ],
    "merged_weeks": [],
@@ -7525,43 +7528,6 @@
    "grade": "G1",
    "pacing": "standard",
    "strand": null,
-   "week": 19,
-   "title": "Week 4 quiz",
-   "subtitle": "Addition and subtraction",
-   "topic": "Number bonds to 10",
-   "files": {
-    "paper": "lessons/tests/quiz-g1-standard/w19.pdf",
-    "key": "lessons/tests/quiz-g1-standard/w19-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-g1-standard/w19.html",
-    "key_html": "lessons/tests/quiz-g1-standard/w19-key.html",
-    "items": "lessons/tests/quiz-g1-standard/items.json"
-   },
-   "path": "versions.standard.forms.w19.items",
-   "questions": 3,
-   "review": 2,
-   "lessons": [
-    "g1-bonds-to-10"
-   ],
-   "ccss": [
-    "1.MD.A.1",
-    "1.MD.A.2",
-    "1.MD.C.4",
-    "1.OA.C.6"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 4,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "G1",
-   "pacing": "standard",
-   "strand": null,
    "week": 20,
    "title": "Week 1 quiz",
    "subtitle": "Addition and subtraction",
@@ -7607,7 +7573,7 @@
    "week": 21,
    "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Count on, count back and make 10",
+   "topic": "Count on and count back to 20",
    "files": {
     "paper": "lessons/tests/quiz-g1-standard/w21.pdf",
     "key": "lessons/tests/quiz-g1-standard/w21-key.pdf"
@@ -7618,17 +7584,15 @@
     "items": "lessons/tests/quiz-g1-standard/items.json"
    },
    "path": "versions.standard.forms.w21.items",
-   "questions": 5,
+   "questions": 4,
    "review": 2,
    "lessons": [
     "k-add-by-counting-on-within-20",
-    "k-subtraction-counting-back",
-    "g1-add-by-making-10"
+    "k-subtraction-counting-back"
    ],
    "ccss": [
     "1.MD.A.1",
     "1.NBT.C.4",
-    "1.OA.B.3",
     "1.OA.B.4",
     "1.OA.C.5",
     "1.OA.C.6"
@@ -7708,10 +7672,10 @@
     "g1-temperature"
    ],
    "ccss": [
+    "1.MD.C.4",
     "1.OA.A.1",
     "1.OA.A.2",
     "1.OA.B.3",
-    "1.OA.C.6",
     "1.OA.D.7",
     "1.OA.D.8"
    ],
@@ -7721,7 +7685,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 3,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -7920,7 +7884,7 @@
    "week": 6,
    "title": "Week 6 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Tens that make 100; add across a 10",
+   "topic": "Number bonds to 10 and 100; make 10 to add",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w06.pdf",
     "key": "lessons/tests/quiz-g1-priority/w06-key.pdf"
@@ -7931,23 +7895,25 @@
     "items": "lessons/tests/quiz-g1-priority/items.json"
    },
    "path": "versions.priority.forms.w06.items",
-   "questions": 5,
+   "questions": 6,
    "review": 2,
    "lessons": [
+    "g1-bonds-to-10",
     "g1-bonds-to-100-tens",
-    "g1-add-to-the-next-10",
-    "g1-add-across-a-10"
+    "g1-add-by-making-10",
+    "g1-add-to-the-next-10"
    ],
    "ccss": [
     "1.NBT.A.1",
     "1.NBT.B.2",
     "1.NBT.C.4",
+    "1.OA.B.3",
     "1.OA.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -7959,7 +7925,7 @@
    "week": 7,
    "title": "Week 7 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "10 more, 10 less; add and subtract tens",
+   "topic": "Add across a 10; add and subtract tens",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w07.pdf",
     "key": "lessons/tests/quiz-g1-priority/w07-key.pdf"
@@ -7970,9 +7936,10 @@
     "items": "lessons/tests/quiz-g1-priority/items.json"
    },
    "path": "versions.priority.forms.w07.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
+    "g1-add-across-a-10",
     "g1-10-more-10-less",
     "g1-add-and-subtract-10s"
    ],
@@ -7986,7 +7953,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -8094,13 +8061,13 @@
    "ccss": [
     "1.G.A.1",
     "1.G.A.2",
-    "1.NBT.C.4",
+    "1.OA.B.3",
     "1.OA.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -8375,43 +8342,6 @@
    "grade": "G1",
    "pacing": "priority",
    "strand": null,
-   "week": 19,
-   "title": "Week 5 quiz",
-   "subtitle": "Addition and subtraction",
-   "topic": "Number bonds to 10",
-   "files": {
-    "paper": "lessons/tests/quiz-g1-priority/w19.pdf",
-    "key": "lessons/tests/quiz-g1-priority/w19-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-g1-priority/w19.html",
-    "key_html": "lessons/tests/quiz-g1-priority/w19-key.html",
-    "items": "lessons/tests/quiz-g1-priority/items.json"
-   },
-   "path": "versions.priority.forms.w19.items",
-   "questions": 3,
-   "review": 2,
-   "lessons": [
-    "g1-bonds-to-10"
-   ],
-   "ccss": [
-    "1.MD.A.1",
-    "1.MD.A.2",
-    "1.MD.C.4",
-    "1.OA.C.6"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 4,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "G1",
-   "pacing": "priority",
-   "strand": null,
    "week": 20,
    "title": "Week 1 quiz",
    "subtitle": "Addition and subtraction",
@@ -8457,7 +8387,7 @@
    "week": 21,
    "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Count on, count back and make 10",
+   "topic": "Count on and count back to 20",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w21.pdf",
     "key": "lessons/tests/quiz-g1-priority/w21-key.pdf"
@@ -8468,17 +8398,15 @@
     "items": "lessons/tests/quiz-g1-priority/items.json"
    },
    "path": "versions.priority.forms.w21.items",
-   "questions": 5,
+   "questions": 4,
    "review": 2,
    "lessons": [
     "k-add-by-counting-on-within-20",
-    "k-subtraction-counting-back",
-    "g1-add-by-making-10"
+    "k-subtraction-counting-back"
    ],
    "ccss": [
     "1.MD.C.4",
     "1.NBT.C.4",
-    "1.OA.B.3",
     "1.OA.B.4",
     "1.OA.C.5",
     "1.OA.C.6"
@@ -8557,16 +8485,16 @@
     "g1-solve-one-step-word-problems-within-20-using-bar-models"
    ],
    "ccss": [
+    "1.MD.C.4",
     "1.OA.A.1",
     "1.OA.A.2",
     "1.OA.B.3",
-    "1.OA.C.6",
     "1.OA.D.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -8578,6 +8506,7 @@
    "week": 32,
    "title": "Week 1 quiz",
    "subtitle": "Counting and place value · Multiplication and division",
+   "topic": "Count in 3s",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w32.pdf",
     "key": "lessons/tests/quiz-g1-priority/w32-key.pdf"
@@ -8608,8 +8537,7 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   },
-   "topic": "Count in 3s"
+   }
   },
   {
    "kind": "grade",
@@ -8619,6 +8547,7 @@
    "week": 36,
    "title": "Week 2 quiz",
    "subtitle": "Fractions",
+   "topic": "Three quarters",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w36.pdf",
     "key": "lessons/tests/quiz-g1-priority/w36-key.pdf"
@@ -8644,8 +8573,7 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   },
-   "topic": "Three quarters"
+   }
   },
   {
    "kind": "grade",
@@ -8655,6 +8583,7 @@
    "week": 38,
    "title": "Week 3 quiz",
    "subtitle": "Counting and place value",
+   "topic": "Compare objects",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w38.pdf",
     "key": "lessons/tests/quiz-g1-priority/w38-key.pdf"
@@ -8680,8 +8609,7 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   },
-   "topic": "Compare objects"
+   }
   },
   {
    "kind": "grade",
@@ -8691,6 +8619,7 @@
    "week": 1,
    "title": "Week 1 quiz",
    "subtitle": "Counting and place value",
+   "topic": "Numbers to 20; tens and ones",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w01.pdf",
     "key": "lessons/tests/quiz-g1-essential/w01-key.pdf"
@@ -8715,8 +8644,7 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   },
-   "topic": "Numbers to 20; tens and ones"
+   }
   },
   {
    "kind": "grade",
@@ -8726,6 +8654,7 @@
    "week": 2,
    "title": "Week 2 quiz",
    "subtitle": "Counting and place value",
+   "topic": "Tens and ones; write numbers to 100",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w02.pdf",
     "key": "lessons/tests/quiz-g1-essential/w02-key.pdf"
@@ -8736,10 +8665,11 @@
     "items": "lessons/tests/quiz-g1-essential/items.json"
    },
    "path": "versions.essential.forms.w02.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
     "g1-use-a-place-value-chart",
+    "g1-partition-numbers-to-100",
     "g1-write-numbers-to-100-in-words"
    ],
    "ccss": [
@@ -8751,8 +8681,7 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   },
-   "topic": "Place value chart; write numbers in words"
+   }
   },
   {
    "kind": "grade",
@@ -8800,6 +8729,7 @@
    "week": 4,
    "title": "Week 4 quiz",
    "subtitle": "Counting and place value",
+   "topic": "Count in 2s, 5s and 10s; count on to 120",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w04.pdf",
     "key": "lessons/tests/quiz-g1-essential/w04-key.pdf"
@@ -8825,8 +8755,7 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   },
-   "topic": "Count in 2s, 5s and 10s; count on to 120"
+   }
   },
   {
    "kind": "grade",
@@ -8836,6 +8765,7 @@
    "week": 5,
    "title": "Week 5 quiz",
    "subtitle": "Addition and subtraction",
+   "topic": "Number bonds to 10; make 10 to add",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w05.pdf",
     "key": "lessons/tests/quiz-g1-essential/w05-key.pdf"
@@ -8846,25 +8776,24 @@
     "items": "lessons/tests/quiz-g1-essential/items.json"
    },
    "path": "versions.essential.forms.w05.items",
-   "questions": 3,
-   "review": 1,
+   "questions": 4,
+   "review": 2,
    "lessons": [
-    "g1-bonds-to-100-tens",
-    "g1-add-across-a-10"
+    "g1-bonds-to-10",
+    "g1-add-by-making-10"
    ],
    "ccss": [
     "1.NBT.A.1",
     "1.NBT.B.2",
-    "1.NBT.C.4",
+    "1.OA.B.3",
     "1.OA.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 5,
     "layout_fail": 0
-   },
-   "topic": "Tens that make 100; add across a 10"
+   }
   },
   {
    "kind": "grade",
@@ -8874,7 +8803,7 @@
    "week": 6,
    "title": "Week 6 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "10 more, 10 less; add and subtract tens",
+   "topic": "Add across a 10; add and subtract tens",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w06.pdf",
     "key": "lessons/tests/quiz-g1-essential/w06-key.pdf"
@@ -8885,9 +8814,11 @@
     "items": "lessons/tests/quiz-g1-essential/items.json"
    },
    "path": "versions.essential.forms.w06.items",
-   "questions": 4,
-   "review": 2,
+   "questions": 5,
+   "review": 1,
    "lessons": [
+    "g1-bonds-to-100-tens",
+    "g1-add-across-a-10",
     "g1-10-more-10-less",
     "g1-add-and-subtract-10s"
    ],
@@ -8896,12 +8827,13 @@
     "1.NBT.B.2",
     "1.NBT.C.4",
     "1.NBT.C.5",
-    "1.NBT.C.6"
+    "1.NBT.C.6",
+    "1.OA.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 9,
     "layout_fail": 0
    }
   },
@@ -9006,13 +8938,13 @@
    ],
    "ccss": [
     "1.G.A.1",
-    "1.NBT.C.4",
+    "1.OA.B.3",
     "1.OA.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -9389,45 +9321,8 @@
    "grade": "G1",
    "pacing": "essential",
    "strand": null,
-   "week": 20,
-   "title": "Week 1 quiz",
-   "subtitle": "Addition and subtraction",
-   "topic": "Number bonds to 10",
-   "files": {
-    "paper": "lessons/tests/quiz-g1-essential/w20.pdf",
-    "key": "lessons/tests/quiz-g1-essential/w20-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-g1-essential/w20.html",
-    "key_html": "lessons/tests/quiz-g1-essential/w20-key.html",
-    "items": "lessons/tests/quiz-g1-essential/items.json"
-   },
-   "path": "versions.essential.forms.w20.items",
-   "questions": 3,
-   "review": 2,
-   "lessons": [
-    "g1-bonds-to-10"
-   ],
-   "ccss": [
-    "1.MD.A.1",
-    "1.MD.A.2",
-    "1.MD.C.4",
-    "1.OA.C.6"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 6,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "G1",
-   "pacing": "essential",
-   "strand": null,
    "week": 21,
-   "title": "Week 2 quiz",
+   "title": "Week 1 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Fact families to 20; add and subtract 1s",
    "files": {
@@ -9448,10 +9343,11 @@
    ],
    "ccss": [
     "1.MD.B.3",
+    "1.MD.C.4",
+    "1.NBT.C.4",
     "1.OA.B.3",
     "1.OA.B.4",
-    "1.OA.C.5",
-    "1.OA.C.6"
+    "1.OA.C.5"
    ],
    "merged_weeks": [],
    "gate": {
@@ -9466,9 +9362,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 22,
-   "title": "Week 3 quiz",
+   "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Count on, make 10, subtract across 10",
+   "topic": "Count on; subtract across 10",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w22.pdf",
     "key": "lessons/tests/quiz-g1-essential/w22-key.pdf"
@@ -9479,22 +9375,20 @@
     "items": "lessons/tests/quiz-g1-essential/items.json"
    },
    "path": "versions.essential.forms.w22.items",
-   "questions": 5,
+   "questions": 4,
    "review": 2,
    "lessons": [
     "k-add-by-counting-on-within-20",
-    "g1-add-by-making-10",
     "g1-subtract-across-10"
    ],
    "ccss": [
     "1.MD.C.4",
-    "1.OA.B.3",
     "1.OA.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -11815,6 +11709,7 @@
    "week": 32,
    "title": "Week 1 quiz",
    "subtitle": "Counting and place value",
+   "topic": "1, 10 or 100 more or less",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w32.pdf",
     "key": "lessons/tests/quiz-g2-priority/w32-key.pdf"
@@ -11840,8 +11735,7 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   },
-   "topic": "1, 10 or 100 more or less"
+   }
   },
   {
    "kind": "grade",
@@ -11851,6 +11745,7 @@
    "week": 34,
    "title": "Week 2 quiz",
    "subtitle": "Geometry",
+   "topic": "Draw polygons",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w34.pdf",
     "key": "lessons/tests/quiz-g2-priority/w34-key.pdf"
@@ -11876,8 +11771,7 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   },
-   "topic": "Draw polygons"
+   }
   },
   {
    "kind": "grade",
@@ -11887,6 +11781,7 @@
    "week": 35,
    "title": "Week 3 quiz",
    "subtitle": "Counting and place value",
+   "topic": "Count in 50s",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w35.pdf",
     "key": "lessons/tests/quiz-g2-priority/w35-key.pdf"
@@ -11912,8 +11807,7 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   },
-   "topic": "Count in 50s"
+   }
   },
   {
    "kind": "grade",
@@ -11923,6 +11817,7 @@
    "week": 37,
    "title": "Week 4 quiz",
    "subtitle": "Counting and place value",
+   "topic": "Order numbers to 1,000",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w37.pdf",
     "key": "lessons/tests/quiz-g2-priority/w37-key.pdf"
@@ -11948,8 +11843,7 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   },
-   "topic": "Order numbers to 1,000"
+   }
   },
   {
    "kind": "grade",
@@ -13156,8 +13050,8 @@
    "strand": null,
    "week": 4,
    "title": "Week 4 quiz",
-   "subtitle": "Multiplication and division",
-   "topic": "Estimate with money; multiply by 10",
+   "subtitle": "Measurement",
+   "topic": "Estimate with money",
    "files": {
     "paper": "lessons/tests/quiz-g3-standard/w04.pdf",
     "key": "lessons/tests/quiz-g3-standard/w04-key.pdf"
@@ -13168,22 +13062,19 @@
     "items": "lessons/tests/quiz-g3-standard/items.json"
    },
    "path": "versions.standard.forms.w04.items",
-   "questions": 5,
+   "questions": 3,
    "review": 2,
    "lessons": [
-    "g3-estimate-with-money-us-dollars-cents",
-    "g3-multiply-by-10",
-    "g3-related-facts-multiplication-and-division"
+    "g3-estimate-with-money-us-dollars-cents"
    ],
    "ccss": [
     "3.NBT.A.1",
-    "3.NBT.A.2",
-    "3.NBT.A.3"
+    "3.NBT.A.2"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -13230,7 +13121,7 @@
    "strand": null,
    "week": 6,
    "title": "Week 2 quiz",
-   "subtitle": "Operations and algebraic thinking",
+   "subtitle": "Multiplication and division",
    "topic": "Grouping and sharing; 5 and 10 times tables",
    "files": {
     "paper": "lessons/tests/quiz-g3-standard/w06.pdf",
@@ -13252,8 +13143,8 @@
     "g1-the-5-and-10-times-tables"
    ],
    "ccss": [
+    "3.NBT.A.1",
     "3.NBT.A.2",
-    "3.NBT.A.3",
     "3.OA.A.2",
     "3.OA.B.6",
     "3.OA.C.7"
@@ -13273,7 +13164,7 @@
    "week": 7,
    "title": "Week 3 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "Divide by 5; 2, 4 and 8 times tables",
+   "topic": "Multiply and divide by 5 and 10; 4 times table",
    "files": {
     "paper": "lessons/tests/quiz-g3-standard/w07.pdf",
     "key": "lessons/tests/quiz-g3-standard/w07-key.pdf"
@@ -13287,17 +13178,17 @@
    "questions": 7,
    "review": 2,
    "lessons": [
+    "g3-multiply-by-10",
     "g1-divide-by-5",
     "g3-divide-by-10",
-    "g2-the-8-times-table",
-    "g2-the-2-4-and-8-times-tables",
+    "g3-related-facts-multiplication-and-division",
     "g2-the-4-times-table"
    ],
    "ccss": [
     "3.NBT.A.2",
+    "3.NBT.A.3",
     "3.OA.A.2",
     "3.OA.A.3",
-    "3.OA.B.5",
     "3.OA.B.6",
     "3.OA.C.7",
     "3.OA.D.8"
@@ -13305,7 +13196,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -13317,7 +13208,7 @@
    "week": 8,
    "title": "Week 4 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "Divide by 4 and 8; 3 times table",
+   "topic": "2, 4 and 8 times tables; divide by 4 and 8",
    "files": {
     "paper": "lessons/tests/quiz-g3-standard/w08.pdf",
     "key": "lessons/tests/quiz-g3-standard/w08-key.pdf"
@@ -13332,14 +13223,16 @@
    "review": 2,
    "lessons": [
     "g2-divide-by-4",
+    "g2-the-8-times-table",
     "g2-divide-by-8",
-    "g3-multiples-of-3",
-    "g2-the-3-times-table",
-    "g2-divide-by-3"
+    "g2-the-2-4-and-8-times-tables",
+    "g3-multiples-of-3"
    ],
    "ccss": [
     "3.NBT.A.1",
     "3.OA.A.2",
+    "3.OA.A.3",
+    "3.OA.B.5",
     "3.OA.C.7"
    ],
    "merged_weeks": [],
@@ -13357,7 +13250,7 @@
    "week": 9,
    "title": "Week 5 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "3, 6 and 9 times tables",
+   "topic": "3 and 6 times tables; divide by 3",
    "files": {
     "paper": "lessons/tests/quiz-g3-standard/w09.pdf",
     "key": "lessons/tests/quiz-g3-standard/w09-key.pdf"
@@ -13371,19 +13264,18 @@
    "questions": 7,
    "review": 2,
    "lessons": [
+    "g2-the-3-times-table",
+    "g2-divide-by-3",
     "g3-multiply-and-divide-by-6",
     "g3-6-times-table-and-division-facts",
-    "g3-multiply-and-divide-by-9",
-    "g3-9-times-table-and-division-facts",
-    "g3-the-3-6-and-9-times-tables"
+    "g3-multiply-and-divide-by-9"
    ],
    "ccss": [
     "3.OA.A.1",
     "3.OA.A.2",
     "3.OA.B.5",
     "3.OA.B.6",
-    "3.OA.C.7",
-    "3.OA.D.9"
+    "3.OA.C.7"
    ],
    "merged_weeks": [],
    "gate": {
@@ -13400,7 +13292,7 @@
    "week": 10,
    "title": "Week 6 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "7 times table; multiply three numbers",
+   "topic": "7 and 9 times tables; multiply three numbers",
    "files": {
     "paper": "lessons/tests/quiz-g3-standard/w10.pdf",
     "key": "lessons/tests/quiz-g3-standard/w10-key.pdf"
@@ -13411,22 +13303,26 @@
     "items": "lessons/tests/quiz-g3-standard/items.json"
    },
    "path": "versions.standard.forms.w10.items",
-   "questions": 5,
+   "questions": 7,
    "review": 2,
    "lessons": [
+    "g3-9-times-table-and-division-facts",
+    "g3-the-3-6-and-9-times-tables",
     "g3-multiply-and-divide-by-7",
     "g3-7-times-table-and-division-facts",
     "g3-multiply-three-numbers"
    ],
    "ccss": [
+    "3.OA.A.2",
     "3.OA.B.5",
     "3.OA.B.6",
-    "3.OA.C.7"
+    "3.OA.C.7",
+    "3.OA.D.9"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -14293,8 +14189,8 @@
    "strand": null,
    "week": 3,
    "title": "Week 3 quiz",
-   "subtitle": "Multiplication and division",
-   "topic": "Multiply by 10; add and subtract word problems",
+   "subtitle": "Addition and subtraction",
+   "topic": "Add and subtract word problems to 1,000",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w03.pdf",
     "key": "lessons/tests/quiz-g3-priority/w03-key.pdf"
@@ -14305,23 +14201,20 @@
     "items": "lessons/tests/quiz-g3-priority/items.json"
    },
    "path": "versions.priority.forms.w03.items",
-   "questions": 5,
+   "questions": 3,
    "review": 2,
    "lessons": [
-    "g3-multiply-by-10",
-    "g3-related-facts-multiplication-and-division",
     "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
    ],
    "ccss": [
     "3.NBT.A.1",
     "3.NBT.A.2",
-    "3.NBT.A.3",
     "3.OA.D.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -14333,7 +14226,7 @@
    "week": 4,
    "title": "Week 4 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "Equal groups",
+   "topic": "Equal groups and the × symbol",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w04.pdf",
     "key": "lessons/tests/quiz-g3-priority/w04-key.pdf"
@@ -14344,10 +14237,11 @@
     "items": "lessons/tests/quiz-g3-priority/items.json"
    },
    "path": "versions.priority.forms.w04.items",
-   "questions": 3,
+   "questions": 4,
    "review": 2,
    "lessons": [
-    "g2-multiplication-equal-groups"
+    "g2-multiplication-equal-groups",
+    "g1-introduce-the-multiplication-symbol"
    ],
    "ccss": [
     "3.NBT.A.1",
@@ -14357,7 +14251,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -14368,8 +14262,8 @@
    "strand": null,
    "week": 5,
    "title": "Week 1 quiz",
-   "subtitle": "Operations and algebraic thinking",
-   "topic": "The × symbol; divide by grouping and sharing",
+   "subtitle": "Multiplication and division",
+   "topic": "Divide by grouping and sharing",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w05.pdf",
     "key": "lessons/tests/quiz-g3-priority/w05-key.pdf"
@@ -14380,10 +14274,9 @@
     "items": "lessons/tests/quiz-g3-priority/items.json"
    },
    "path": "versions.priority.forms.w05.items",
-   "questions": 5,
+   "questions": 4,
    "review": 2,
    "lessons": [
-    "g1-introduce-the-multiplication-symbol",
     "g1-make-equal-groups-grouping",
     "g1-make-equal-groups-sharing"
    ],
@@ -14395,7 +14288,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -14406,8 +14299,8 @@
    "strand": null,
    "week": 6,
    "title": "Week 2 quiz",
-   "subtitle": "Operations and algebraic thinking",
-   "topic": "5, 10 and 8 times tables; divide by 5",
+   "subtitle": "Multiplication and division",
+   "topic": "5 and 10 times tables; divide by 5",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w06.pdf",
     "key": "lessons/tests/quiz-g3-priority/w06-key.pdf"
@@ -14422,20 +14315,20 @@
    "review": 2,
    "lessons": [
     "g1-the-5-and-10-times-tables",
-    "g1-divide-by-5",
-    "g2-the-8-times-table"
+    "g3-multiply-by-10",
+    "g1-divide-by-5"
    ],
    "ccss": [
     "3.NBT.A.2",
+    "3.NBT.A.3",
     "3.OA.A.1",
     "3.OA.A.2",
-    "3.OA.A.3",
     "3.OA.C.7"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -14447,7 +14340,7 @@
    "week": 7,
    "title": "Week 3 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "2, 4 and 8 times tables; multiples of 3",
+   "topic": "2, 4 and 8 times tables; related facts",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w07.pdf",
     "key": "lessons/tests/quiz-g3-priority/w07-key.pdf"
@@ -14458,17 +14351,21 @@
     "items": "lessons/tests/quiz-g3-priority/items.json"
    },
    "path": "versions.priority.forms.w07.items",
-   "questions": 5,
+   "questions": 6,
    "review": 2,
    "lessons": [
-    "g2-the-2-4-and-8-times-tables",
+    "g3-related-facts-multiplication-and-division",
     "g2-the-4-times-table",
-    "g3-multiples-of-3"
+    "g2-the-8-times-table",
+    "g2-the-2-4-and-8-times-tables"
    ],
    "ccss": [
     "3.NBT.A.2",
+    "3.NBT.A.3",
+    "3.OA.A.2",
     "3.OA.A.3",
     "3.OA.B.5",
+    "3.OA.B.6",
     "3.OA.C.7",
     "3.OA.D.8"
    ],
@@ -14487,7 +14384,7 @@
    "week": 8,
    "title": "Week 4 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "3 and 6 times tables; multiply and divide by 9",
+   "topic": "3 and 6 times tables",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w08.pdf",
     "key": "lessons/tests/quiz-g3-priority/w08-key.pdf"
@@ -14501,57 +14398,17 @@
    "questions": 6,
    "review": 2,
    "lessons": [
+    "g3-multiples-of-3",
     "g2-the-3-times-table",
     "g3-multiply-and-divide-by-6",
-    "g3-6-times-table-and-division-facts",
-    "g3-multiply-and-divide-by-9"
+    "g3-6-times-table-and-division-facts"
    ],
    "ccss": [
+    "3.NBT.A.3",
     "3.OA.A.1",
-    "3.OA.A.2",
     "3.OA.B.5",
     "3.OA.B.6",
     "3.OA.C.7"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 6,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "G3",
-   "pacing": "priority",
-   "strand": null,
-   "week": 9,
-   "title": "Week 5 quiz",
-   "subtitle": "Multiplication and division",
-   "topic": "3, 6 and 9 times tables; multiply and divide by 7",
-   "files": {
-    "paper": "lessons/tests/quiz-g3-priority/w09.pdf",
-    "key": "lessons/tests/quiz-g3-priority/w09-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-g3-priority/w09.html",
-    "key_html": "lessons/tests/quiz-g3-priority/w09-key.html",
-    "items": "lessons/tests/quiz-g3-priority/items.json"
-   },
-   "path": "versions.priority.forms.w09.items",
-   "questions": 5,
-   "review": 2,
-   "lessons": [
-    "g3-9-times-table-and-division-facts",
-    "g3-the-3-6-and-9-times-tables",
-    "g3-multiply-and-divide-by-7"
-   ],
-   "ccss": [
-    "3.OA.A.2",
-    "3.OA.B.5",
-    "3.OA.B.6",
-    "3.OA.C.7",
-    "3.OA.D.9"
    ],
    "merged_weeks": [],
    "gate": {
@@ -14565,10 +14422,50 @@
    "grade": "G3",
    "pacing": "priority",
    "strand": null,
+   "week": 9,
+   "title": "Week 5 quiz",
+   "subtitle": "Multiplication and division",
+   "topic": "3, 6 and 9 times tables",
+   "files": {
+    "paper": "lessons/tests/quiz-g3-priority/w09.pdf",
+    "key": "lessons/tests/quiz-g3-priority/w09-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g3-priority/w09.html",
+    "key_html": "lessons/tests/quiz-g3-priority/w09-key.html",
+    "items": "lessons/tests/quiz-g3-priority/items.json"
+   },
+   "path": "versions.priority.forms.w09.items",
+   "questions": 5,
+   "review": 2,
+   "lessons": [
+    "g3-multiply-and-divide-by-9",
+    "g3-9-times-table-and-division-facts",
+    "g3-the-3-6-and-9-times-tables"
+   ],
+   "ccss": [
+    "3.OA.A.2",
+    "3.OA.B.5",
+    "3.OA.B.6",
+    "3.OA.C.7",
+    "3.OA.D.9"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G3",
+   "pacing": "priority",
+   "strand": null,
    "week": 10,
    "title": "Week 6 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "7 times table",
+   "topic": "7 times table: multiply and divide",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w10.pdf",
     "key": "lessons/tests/quiz-g3-priority/w10-key.pdf"
@@ -14579,13 +14476,15 @@
     "items": "lessons/tests/quiz-g3-priority/items.json"
    },
    "path": "versions.priority.forms.w10.items",
-   "questions": 3,
+   "questions": 4,
    "review": 2,
    "lessons": [
+    "g3-multiply-and-divide-by-7",
     "g3-7-times-table-and-division-facts"
    ],
    "ccss": [
-    "3.OA.A.3",
+    "3.OA.A.2",
+    "3.OA.B.5",
     "3.OA.B.6",
     "3.OA.C.7"
    ],
@@ -14701,7 +14600,8 @@
     "3.OA.A.3",
     "3.OA.B.5",
     "3.OA.C.7",
-    "3.OA.D.8"
+    "3.OA.D.8",
+    "3.OA.D.9"
    ],
    "merged_weeks": [],
    "gate": {
@@ -15369,6 +15269,7 @@
    "week": 36,
    "title": "Week 1 quiz",
    "subtitle": "Fractions",
+   "topic": "Fractions on a number line",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w36.pdf",
     "key": "lessons/tests/quiz-g3-priority/w36-key.pdf"
@@ -15394,8 +15295,7 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   },
-   "topic": "Fractions on a number line"
+   }
   },
   {
    "kind": "grade",
@@ -15405,6 +15305,7 @@
    "week": 38,
    "title": "Week 2 quiz",
    "subtitle": "Measurement",
+   "topic": "Missing side lengths",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w38.pdf",
     "key": "lessons/tests/quiz-g3-priority/w38-key.pdf"
@@ -15430,8 +15331,7 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   },
-   "topic": "Missing side lengths"
+   }
   },
   {
    "kind": "grade",
@@ -15440,8 +15340,8 @@
    "strand": null,
    "week": 1,
    "title": "Week 1 quiz",
-   "subtitle": "Counting and place value · Addition and subtraction",
-   "topic": "Add 3-digit numbers with one exchange",
+   "subtitle": "Counting and place value",
+   "topic": "Round to the nearest 10 and 100",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w01.pdf",
     "key": "lessons/tests/quiz-g3-essential/w01-key.pdf"
@@ -15452,14 +15352,14 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w01.items",
-   "questions": 1,
+   "questions": 2,
    "review": 0,
    "lessons": [
-    "g3-round-to-the-nearest-10-100-or-1000",
-    "g3-add-two-4-digit-numbers-one-exchange"
+    "g3-round-to-the-nearest-10",
+    "g3-round-to-the-nearest-100"
    ],
    "ccss": [
-    "3.NBT.A.2"
+    "3.NBT.A.1"
    ],
    "merged_weeks": [],
    "gate": {
@@ -15475,8 +15375,8 @@
    "strand": null,
    "week": 2,
    "title": "Week 2 quiz",
-   "subtitle": "Multiplication and division",
-   "topic": "Multiply by 10",
+   "subtitle": "Addition and subtraction",
+   "topic": "Add 3-digit numbers with exchanges",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w02.pdf",
     "key": "lessons/tests/quiz-g3-essential/w02-key.pdf"
@@ -15487,14 +15387,15 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w02.items",
-   "questions": 2,
-   "review": 1,
+   "questions": 4,
+   "review": 2,
    "lessons": [
-    "g3-multiply-by-10"
+    "g3-add-two-4-digit-numbers-one-exchange",
+    "g3-add-two-4-digit-numbers-more-than-one-exchange"
    ],
    "ccss": [
-    "3.NBT.A.2",
-    "3.NBT.A.3"
+    "3.NBT.A.1",
+    "3.NBT.A.2"
    ],
    "merged_weeks": [],
    "gate": {
@@ -15510,8 +15411,8 @@
    "strand": null,
    "week": 3,
    "title": "Week 3 quiz",
-   "subtitle": "Multiplication and division · Addition and subtraction",
-   "topic": "Multiply by 10; add and subtract word problems",
+   "subtitle": "Addition and subtraction",
+   "topic": "Subtract 3-digit numbers; word problems to 1,000",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w03.pdf",
     "key": "lessons/tests/quiz-g3-essential/w03-key.pdf"
@@ -15522,21 +15423,22 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w03.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
-    "g3-related-facts-multiplication-and-division",
+    "g3-subtract-two-4-digit-numbers-one-exchange",
+    "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
     "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
    ],
    "ccss": [
+    "3.NBT.A.1",
     "3.NBT.A.2",
-    "3.NBT.A.3",
     "3.OA.D.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -15548,7 +15450,7 @@
    "week": 4,
    "title": "Week 4 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "Equal groups",
+   "topic": "Equal groups and the × symbol",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w04.pdf",
     "key": "lessons/tests/quiz-g3-essential/w04-key.pdf"
@@ -15559,14 +15461,15 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w04.items",
-   "questions": 3,
+   "questions": 4,
    "review": 2,
    "lessons": [
-    "g2-multiplication-equal-groups"
+    "g2-multiplication-equal-groups",
+    "g1-introduce-the-multiplication-symbol"
    ],
    "ccss": [
+    "3.NBT.A.1",
     "3.NBT.A.2",
-    "3.NBT.A.3",
     "3.OA.A.1"
    ],
    "merged_weeks": [],
@@ -15583,8 +15486,8 @@
    "strand": null,
    "week": 5,
    "title": "Week 1 quiz",
-   "subtitle": "Operations and algebraic thinking",
-   "topic": "Divide by grouping",
+   "subtitle": "Multiplication and division",
+   "topic": "Group and share; link multiply and divide",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w05.pdf",
     "key": "lessons/tests/quiz-g3-essential/w05-key.pdf"
@@ -15595,15 +15498,19 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w05.items",
-   "questions": 3,
+   "questions": 5,
    "review": 2,
    "lessons": [
-    "g1-make-equal-groups-grouping"
+    "g1-make-equal-groups-grouping",
+    "g1-make-equal-groups-sharing",
+    "g2-link-multiplication-and-division"
    ],
    "ccss": [
-    "3.NBT.A.2",
+    "3.NBT.A.1",
     "3.OA.A.1",
-    "3.OA.A.2"
+    "3.OA.A.2",
+    "3.OA.B.6",
+    "3.OA.C.7"
    ],
    "merged_weeks": [],
    "gate": {
@@ -15619,8 +15526,8 @@
    "strand": null,
    "week": 6,
    "title": "Week 2 quiz",
-   "subtitle": "Operations and algebraic thinking",
-   "topic": "Divide by sharing; 5 and 10 times tables",
+   "subtitle": "Multiplication and division",
+   "topic": "5 and 10 times tables; multiply by 10",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w06.pdf",
     "key": "lessons/tests/quiz-g3-essential/w06-key.pdf"
@@ -15634,13 +15541,13 @@
    "questions": 4,
    "review": 2,
    "lessons": [
-    "g1-make-equal-groups-sharing",
-    "g1-the-5-and-10-times-tables"
+    "g1-the-5-and-10-times-tables",
+    "g3-multiply-by-10"
    ],
    "ccss": [
+    "3.NBT.A.2",
     "3.NBT.A.3",
     "3.OA.A.1",
-    "3.OA.A.2",
     "3.OA.C.7"
    ],
    "merged_weeks": [],
@@ -15672,13 +15579,12 @@
    "questions": 5,
    "review": 2,
    "lessons": [
+    "g2-the-4-times-table",
     "g2-the-8-times-table",
-    "g2-the-2-4-and-8-times-tables",
-    "g2-the-4-times-table"
+    "g2-the-2-4-and-8-times-tables"
    ],
    "ccss": [
     "3.NBT.A.2",
-    "3.OA.A.2",
     "3.OA.A.3",
     "3.OA.B.5",
     "3.OA.C.7",
@@ -15719,7 +15625,6 @@
    ],
    "ccss": [
     "3.OA.A.1",
-    "3.OA.A.2",
     "3.OA.B.5",
     "3.OA.C.7"
    ],
@@ -15764,7 +15669,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -15776,7 +15681,7 @@
    "week": 10,
    "title": "Week 6 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "9 and 7 times tables",
+   "topic": "7 and 9 times tables; related facts",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w10.pdf",
     "key": "lessons/tests/quiz-g3-essential/w10-key.pdf"
@@ -15787,15 +15692,52 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w10.items",
-   "questions": 5,
+   "questions": 6,
    "review": 2,
    "lessons": [
     "g3-9-times-table-and-division-facts",
     "g3-multiply-and-divide-by-7",
-    "g3-7-times-table-and-division-facts"
+    "g3-7-times-table-and-division-facts",
+    "g3-related-facts-multiplication-and-division"
    ],
    "ccss": [
-    "3.OA.A.2",
+    "3.NBT.A.3",
+    "3.OA.B.5",
+    "3.OA.B.6",
+    "3.OA.C.7"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G3",
+   "pacing": "essential",
+   "strand": null,
+   "week": 11,
+   "title": "Week 7 quiz",
+   "subtitle": "Operations and algebra",
+   "topic": "Multiply rules",
+   "files": {
+    "paper": "lessons/tests/quiz-g3-essential/w11.pdf",
+    "key": "lessons/tests/quiz-g3-essential/w11-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g3-essential/w11.html",
+    "key_html": "lessons/tests/quiz-g3-essential/w11-key.html",
+    "items": "lessons/tests/quiz-g3-essential/items.json"
+   },
+   "path": "versions.essential.forms.w11.items",
+   "questions": 3,
+   "review": 2,
+   "lessons": [
+    "g3-properties-of-multiplication-commutative-identity-and-distributive"
+   ],
+   "ccss": [
     "3.OA.B.5",
     "3.OA.B.6",
     "3.OA.C.7"
@@ -15849,9 +15791,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 13,
-   "title": "Week 8 quiz",
-   "subtitle": "Multiplication and division",
-   "topic": "Factor pairs; divide a 2-digit number",
+   "title": "Week 9 quiz",
+   "subtitle": "Operations and algebra",
+   "topic": "Two-step word problems",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w13.pdf",
     "key": "lessons/tests/quiz-g3-essential/w13-key.pdf"
@@ -15862,22 +15804,21 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w13.items",
-   "questions": 4,
+   "questions": 3,
    "review": 2,
    "lessons": [
-    "g3-factor-pairs",
-    "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+    "g3-two-step-word-problems-with-the-four-operations"
    ],
    "ccss": [
     "3.OA.A.3",
-    "3.OA.A.4",
     "3.OA.B.5",
-    "3.OA.C.7"
+    "3.OA.C.7",
+    "3.OA.D.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -15887,7 +15828,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 14,
-   "title": "Week 9 quiz",
+   "title": "Week 10 quiz",
    "subtitle": "Measurement",
    "topic": "Problems with money",
    "files": {
@@ -15914,7 +15855,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -15924,9 +15865,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 15,
-   "title": "Week 10 quiz",
+   "title": "Week 11 quiz",
    "subtitle": "Operations and algebra",
-   "topic": "Table patterns; input-output rules",
+   "topic": "Multiplication table patterns",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w15.pdf",
     "key": "lessons/tests/quiz-g3-essential/w15-key.pdf"
@@ -15937,11 +15878,10 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w15.items",
-   "questions": 4,
+   "questions": 3,
    "review": 2,
    "lessons": [
-    "g3-patterns-on-the-multiplication-table",
-    "g3-find-the-rule-in-an-input-output-table"
+    "g3-patterns-on-the-multiplication-table"
    ],
    "ccss": [
     "3.OA.B.5",
@@ -15961,10 +15901,47 @@
    "grade": "G3",
    "pacing": "essential",
    "strand": null,
-   "week": 17,
+   "week": 16,
    "title": "Week 1 quiz",
-   "subtitle": "Operations and algebra",
-   "topic": "Parts of a fraction; multiply rules; two-step problems",
+   "subtitle": "Fractions",
+   "topic": "Parts of a fraction",
+   "files": {
+    "paper": "lessons/tests/quiz-g3-essential/w16.pdf",
+    "key": "lessons/tests/quiz-g3-essential/w16-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g3-essential/w16.html",
+    "key_html": "lessons/tests/quiz-g3-essential/w16-key.html",
+    "items": "lessons/tests/quiz-g3-essential/items.json"
+   },
+   "path": "versions.essential.forms.w16.items",
+   "questions": 4,
+   "review": 2,
+   "lessons": [
+    "g2-understand-the-denominators-of-unit-fractions",
+    "g3-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "ccss": [
+    "3.NF.A.1",
+    "3.OA.A.3",
+    "3.OA.D.8"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 4,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G3",
+   "pacing": "essential",
+   "strand": null,
+   "week": 17,
+   "title": "Week 2 quiz",
+   "subtitle": "Fractions",
+   "topic": "Fractions on a number line; compare unit fractions",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w17.pdf",
     "key": "lessons/tests/quiz-g3-essential/w17-key.pdf"
@@ -15975,20 +15952,18 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w17.items",
-   "questions": 6,
+   "questions": 5,
    "review": 2,
    "lessons": [
-    "g2-understand-the-denominators-of-unit-fractions",
-    "g3-properties-of-multiplication-commutative-identity-and-distributive",
-    "g3-two-step-word-problems-with-the-four-operations",
-    "g3-understand-the-numerators-of-non-unit-fractions"
+    "g3-understand-the-whole",
+    "g2-compare-and-order-unit-fractions",
+    "g3-fractions-on-a-number-line"
    ],
    "ccss": [
     "3.NF.A.1",
-    "3.OA.B.5",
-    "3.OA.C.7",
-    "3.OA.D.8",
-    "3.OA.D.9"
+    "3.NF.A.2",
+    "3.NF.A.3.D",
+    "3.OA.D.8"
    ],
    "merged_weeks": [],
    "gate": {
@@ -16003,9 +15978,9 @@
    "pacing": "essential",
    "strand": null,
    "week": 18,
-   "title": "Week 2 quiz",
+   "title": "Week 3 quiz",
    "subtitle": "Fractions",
-   "topic": "Compare fractions; improper and equivalent fractions",
+   "topic": "Compare fractions; equivalent fractions",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w18.pdf",
     "key": "lessons/tests/quiz-g3-essential/w18-key.pdf"
@@ -16016,11 +15991,10 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w18.items",
-   "questions": 6,
+   "questions": 5,
    "review": 2,
    "lessons": [
     "g3-compare-and-order-non-unit-fractions",
-    "g3-understand-improper-fractions",
     "g2-equivalent-fractions-as-bar-models",
     "g3-equivalent-fractions-on-a-number-line"
    ],
@@ -16029,16 +16003,13 @@
     "3.NF.A.2",
     "3.NF.A.3.A",
     "3.NF.A.3.B",
-    "3.NF.A.3.C",
     "3.NF.A.3.D",
-    "3.OA.C.7",
-    "3.OA.D.8",
-    "3.OA.D.9"
+    "3.OA.D.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -16048,7 +16019,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 19,
-   "title": "Week 3 quiz",
+   "title": "Week 4 quiz",
    "subtitle": "Fractions",
    "topic": "Equivalent fraction families",
    "files": {
@@ -16067,15 +16038,16 @@
     "g3-equivalent-fraction-families"
    ],
    "ccss": [
-    "3.NF.A.1",
+    "3.NF.A.2",
+    "3.NF.A.3.A",
     "3.NF.A.3.B",
-    "3.NF.A.3.D",
+    "3.OA.C.7",
     "3.OA.D.9"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -16107,9 +16079,8 @@
    "ccss": [
     "3.MD.C.5",
     "3.MD.C.6",
-    "3.NF.A.3.B",
-    "3.OA.C.7",
-    "3.OA.D.9"
+    "3.NF.A.1",
+    "3.NF.A.3.B"
    ],
    "merged_weeks": [],
    "gate": {
@@ -16147,12 +16118,13 @@
     "3.MD.C.5",
     "3.MD.C.6",
     "3.MD.D.8",
-    "3.OA.B.5"
+    "3.NF.A.1",
+    "3.NF.A.3.D"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -16188,12 +16160,13 @@
     "3.MD.C.7.A",
     "3.MD.C.7.C",
     "3.MD.D.8",
-    "3.NF.A.3.B"
+    "3.NF.A.2",
+    "3.NF.A.3.A"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -16205,7 +16178,7 @@
    "week": 23,
    "title": "Week 4 quiz",
    "subtitle": "Measurement",
-   "topic": "Perimeter of rectangles; mass and liquid volume",
+   "topic": "Perimeter of a rectangle; mass and liquid volume",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w23.pdf",
     "key": "lessons/tests/quiz-g3-essential/w23-key.pdf"
@@ -16216,11 +16189,12 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w23.items",
-   "questions": 5,
+   "questions": 6,
    "review": 2,
    "lessons": [
     "g3-perimeter-of-a-rectangle",
-    "g2-use-scales",
+    "g2-measure-mass-in-kilograms-and-grams",
+    "g2-measure-capacity-and-volume-in-litres-and-millilitres",
     "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
    ],
    "ccss": [
@@ -16233,7 +16207,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -16358,7 +16332,7 @@
    "week": 27,
    "title": "Week 8 quiz",
    "subtitle": "Measurement",
-   "topic": "Start and end times; 24-hour clock",
+   "topic": "Start and end times",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w27.pdf",
     "key": "lessons/tests/quiz-g3-essential/w27-key.pdf"
@@ -16369,11 +16343,10 @@
     "items": "lessons/tests/quiz-g3-essential/items.json"
    },
    "path": "versions.essential.forms.w27.items",
-   "questions": 4,
+   "questions": 3,
    "review": 2,
    "lessons": [
-    "g2-hours-and-minutes-use-start-and-end-times",
-    "g3-convert-to-the-24-hour-clock"
+    "g2-hours-and-minutes-use-start-and-end-times"
    ],
    "ccss": [
     "2.MD.C.7",
@@ -16383,7 +16356,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -16465,7 +16438,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 31,
-   "title": "Week 11 quiz",
+   "title": "Week 1 quiz",
    "subtitle": "Measurement",
    "topic": "Split shapes into equal areas",
    "files": {
@@ -16530,41 +16503,6 @@
     "warn": 7,
     "layout_fail": 0
    }
-  },
-  {
-   "kind": "grade",
-   "grade": "G3",
-   "pacing": "essential",
-   "strand": null,
-   "week": 38,
-   "title": "Week 1 quiz",
-   "subtitle": "Fractions",
-   "files": {
-    "paper": "lessons/tests/quiz-g3-essential/w38.pdf",
-    "key": "lessons/tests/quiz-g3-essential/w38-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-g3-essential/w38.html",
-    "key_html": "lessons/tests/quiz-g3-essential/w38-key.html",
-    "items": "lessons/tests/quiz-g3-essential/items.json"
-   },
-   "path": "versions.essential.forms.w38.items",
-   "questions": 3,
-   "review": 2,
-   "lessons": [
-    "g3-fractions-on-a-number-line"
-   ],
-   "ccss": [
-    "3.G.A.1",
-    "3.NF.A.2"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 7,
-    "layout_fail": 0
-   },
-   "topic": "Fractions on a number line"
   },
   {
    "kind": "grade",
@@ -17397,7 +17335,7 @@
    "week": 22,
    "title": "Week 1 quiz",
    "subtitle": "Geometry",
-   "topic": "Lines and rays; types of angles; parallel lines",
+   "topic": "Lines and rays; angles as turns; types of angles",
    "files": {
     "paper": "lessons/tests/quiz-g4-standard/w22.pdf",
     "key": "lessons/tests/quiz-g4-standard/w22-key.pdf"
@@ -17412,13 +17350,13 @@
    "review": 2,
    "lessons": [
     "g4-points-lines-line-segments-and-rays",
-    "g4-classify-angles",
-    "g4-draw-lines-and-angles-accurately",
-    "g2-parallel-and-perpendicular"
+    "g3-understand-angles-as-turns",
+    "g3-identify-angles",
+    "g4-classify-angles"
    ],
    "ccss": [
     "4.G.A.1",
-    "4.MD.C.6",
+    "4.MD.C.5",
     "4.NBT.A.1",
     "4.NF.C.6"
    ],
@@ -17437,7 +17375,7 @@
    "week": 23,
    "title": "Week 2 quiz",
    "subtitle": "Geometry",
-   "topic": "Polygons, sorting shapes and symmetry",
+   "topic": "Measure and draw angles; parallel lines; polygons",
    "files": {
     "paper": "lessons/tests/quiz-g4-standard/w23.pdf",
     "key": "lessons/tests/quiz-g4-standard/w23-key.pdf"
@@ -17448,23 +17386,26 @@
     "items": "lessons/tests/quiz-g4-standard/items.json"
    },
    "path": "versions.standard.forms.w23.items",
-   "questions": 5,
+   "questions": 7,
    "review": 2,
    "lessons": [
-    "g4-regular-and-irregular-polygons",
-    "g4-sort-shapes-by-lines-and-angles",
-    "g4-lines-of-symmetry"
+    "g4-understand-and-use-degrees",
+    "g4-measure-angles-up-to-180",
+    "g4-draw-lines-and-angles-accurately",
+    "g2-parallel-and-perpendicular",
+    "g4-regular-and-irregular-polygons"
    ],
    "ccss": [
     "4.G.A.1",
     "4.G.A.2",
-    "4.G.A.3",
+    "4.MD.C.5",
+    "4.MD.C.6",
     "4.NF.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -17476,7 +17417,7 @@
    "week": 24,
    "title": "Week 3 quiz",
    "subtitle": "Geometry",
-   "topic": "Lengths and angles in shapes",
+   "topic": "Sort shapes by lines and angles",
    "files": {
     "paper": "lessons/tests/quiz-g4-standard/w24.pdf",
     "key": "lessons/tests/quiz-g4-standard/w24-key.pdf"
@@ -17490,13 +17431,11 @@
    "questions": 3,
    "review": 2,
    "lessons": [
-    "g4-lengths-and-angles-in-shapes"
+    "g4-sort-shapes-by-lines-and-angles"
    ],
    "ccss": [
     "4.G.A.1",
     "4.G.A.2",
-    "4.MD.C.6",
-    "4.MD.C.7",
     "4.NF.C.6"
    ],
    "merged_weeks": [],
@@ -17513,8 +17452,8 @@
    "strand": null,
    "week": 25,
    "title": "Week 4 quiz",
-   "subtitle": "Measurement",
-   "topic": "Money as decimals; angles as turns",
+   "subtitle": "Geometry",
+   "topic": "Lines of symmetry; lengths and angles in shapes",
    "files": {
     "paper": "lessons/tests/quiz-g4-standard/w25.pdf",
     "key": "lessons/tests/quiz-g4-standard/w25-key.pdf"
@@ -17528,15 +17467,13 @@
    "questions": 4,
    "review": 2,
    "lessons": [
-    "g3-write-money-using-decimals",
-    "g3-understand-angles-as-turns"
+    "g4-lines-of-symmetry",
+    "g4-lengths-and-angles-in-shapes"
    ],
    "ccss": [
     "4.G.A.2",
-    "4.MD.A.2",
-    "4.MD.C.5",
+    "4.G.A.3",
     "4.MD.C.7",
-    "4.NF.C.6",
     "4.NF.C.7"
    ],
    "merged_weeks": [],
@@ -17554,7 +17491,7 @@
    "week": 26,
    "title": "Week 1 quiz",
    "subtitle": "Geometry",
-   "topic": "Measure and estimate angles",
+   "topic": "Angles on a line and around a point; money as decimals",
    "files": {
     "paper": "lessons/tests/quiz-g4-standard/w26.pdf",
     "key": "lessons/tests/quiz-g4-standard/w26-key.pdf"
@@ -17565,62 +17502,26 @@
     "items": "lessons/tests/quiz-g4-standard/items.json"
    },
    "path": "versions.standard.forms.w26.items",
-   "questions": 7,
+   "questions": 6,
    "review": 2,
    "lessons": [
-    "g3-identify-angles",
-    "g4-understand-and-use-degrees",
-    "g4-measure-angles-up-to-180",
+    "g3-write-money-using-decimals",
     "g4-estimate-angles",
-    "g4-calculate-angles-around-a-point"
-   ],
-   "ccss": [
-    "4.G.A.1",
-    "4.G.A.2",
-    "4.MD.C.5",
-    "4.MD.C.6",
-    "4.MD.C.7"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 4,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "G4",
-   "pacing": "standard",
-   "strand": null,
-   "week": 27,
-   "title": "Week 2 quiz",
-   "subtitle": "Geometry",
-   "topic": "Angles on a straight line",
-   "files": {
-    "paper": "lessons/tests/quiz-g4-standard/w27.pdf",
-    "key": "lessons/tests/quiz-g4-standard/w27-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-g4-standard/w27.html",
-    "key_html": "lessons/tests/quiz-g4-standard/w27-key.html",
-    "items": "lessons/tests/quiz-g4-standard/items.json"
-   },
-   "path": "versions.standard.forms.w27.items",
-   "questions": 3,
-   "review": 2,
-   "lessons": [
+    "g4-calculate-angles-around-a-point",
     "g4-calculate-angles-on-a-straight-line"
    ],
    "ccss": [
-    "4.G.A.3",
+    "4.G.A.2",
+    "4.MD.A.2",
+    "4.MD.C.5",
     "4.MD.C.6",
-    "4.MD.C.7"
+    "4.MD.C.7",
+    "4.NF.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -17630,7 +17531,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 28,
-   "title": "Week 3 quiz",
+   "title": "Week 2 quiz",
    "subtitle": "Measurement",
    "topic": "Perimeter and area",
    "files": {
@@ -17651,13 +17552,14 @@
     "g4-area-of-compound-shapes"
    ],
    "ccss": [
-    "4.G.A.1",
-    "4.MD.A.3"
+    "4.G.A.2",
+    "4.MD.A.3",
+    "4.MD.C.7"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -17667,7 +17569,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 29,
-   "title": "Week 4 quiz",
+   "title": "Week 3 quiz",
    "subtitle": "Statistics and data · Geometry",
    "topic": "Schedules; missing angles; line plots with fractions",
    "files": {
@@ -17688,10 +17590,10 @@
     "g4-line-plots-with-fractions"
    ],
    "ccss": [
+    "4.G.A.2",
     "4.MD.A.2",
     "4.MD.A.3",
     "4.MD.B.4",
-    "4.MD.C.5",
     "4.MD.C.7"
    ],
    "merged_weeks": [],
@@ -17746,7 +17648,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 31,
-   "title": "Week 6 quiz",
+   "title": "Week 5 quiz",
    "subtitle": "Measurement",
    "topic": "Customary units; measurement problems; schedules",
    "files": {
@@ -17776,7 +17678,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -18777,7 +18679,7 @@
    "week": 21,
    "title": "Week 11 quiz",
    "subtitle": "Geometry",
-   "topic": "Types of angles; draw lines and angles",
+   "topic": "Lines and rays; angles as turns",
    "files": {
     "paper": "lessons/tests/quiz-g4-priority/w21.pdf",
     "key": "lessons/tests/quiz-g4-priority/w21-key.pdf"
@@ -18791,88 +18693,13 @@
    "questions": 4,
    "review": 2,
    "lessons": [
-    "g4-classify-angles",
-    "g4-draw-lines-and-angles-accurately"
-   ],
-   "ccss": [
-    "4.G.A.1",
-    "4.MD.C.6",
-    "4.NF.C.5",
-    "4.NF.C.6"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 5,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "G4",
-   "pacing": "priority",
-   "strand": null,
-   "week": 22,
-   "title": "Week 1 quiz",
-   "subtitle": "Geometry",
-   "topic": "Lines and rays; parallel and perpendicular",
-   "files": {
-    "paper": "lessons/tests/quiz-g4-priority/w22.pdf",
-    "key": "lessons/tests/quiz-g4-priority/w22-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-g4-priority/w22.html",
-    "key_html": "lessons/tests/quiz-g4-priority/w22-key.html",
-    "items": "lessons/tests/quiz-g4-priority/items.json"
-   },
-   "path": "versions.priority.forms.w22.items",
-   "questions": 4,
-   "review": 2,
-   "lessons": [
     "g4-points-lines-line-segments-and-rays",
-    "g2-parallel-and-perpendicular"
+    "g3-understand-angles-as-turns"
    ],
    "ccss": [
     "4.G.A.1",
-    "4.NF.C.6"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 5,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "G4",
-   "pacing": "priority",
-   "strand": null,
-   "week": 23,
-   "title": "Week 2 quiz",
-   "subtitle": "Geometry",
-   "topic": "Polygons, sorting shapes and symmetry",
-   "files": {
-    "paper": "lessons/tests/quiz-g4-priority/w23.pdf",
-    "key": "lessons/tests/quiz-g4-priority/w23-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-g4-priority/w23.html",
-    "key_html": "lessons/tests/quiz-g4-priority/w23-key.html",
-    "items": "lessons/tests/quiz-g4-priority/items.json"
-   },
-   "path": "versions.priority.forms.w23.items",
-   "questions": 5,
-   "review": 2,
-   "lessons": [
-    "g4-regular-and-irregular-polygons",
-    "g4-sort-shapes-by-lines-and-angles",
-    "g4-lines-of-symmetry"
-   ],
-   "ccss": [
-    "4.G.A.1",
-    "4.G.A.2",
-    "4.G.A.3",
+    "4.MD.C.5",
+    "4.NF.C.5",
     "4.NF.C.6"
    ],
    "merged_weeks": [],
@@ -18887,10 +18714,90 @@
    "grade": "G4",
    "pacing": "priority",
    "strand": null,
+   "week": 22,
+   "title": "Week 1 quiz",
+   "subtitle": "Geometry",
+   "topic": "Types of angles; measure in degrees",
+   "files": {
+    "paper": "lessons/tests/quiz-g4-priority/w22.pdf",
+    "key": "lessons/tests/quiz-g4-priority/w22-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g4-priority/w22.html",
+    "key_html": "lessons/tests/quiz-g4-priority/w22-key.html",
+    "items": "lessons/tests/quiz-g4-priority/items.json"
+   },
+   "path": "versions.priority.forms.w22.items",
+   "questions": 6,
+   "review": 2,
+   "lessons": [
+    "g3-identify-angles",
+    "g4-classify-angles",
+    "g4-understand-and-use-degrees",
+    "g4-measure-angles-up-to-180"
+   ],
+   "ccss": [
+    "4.G.A.1",
+    "4.MD.C.5",
+    "4.MD.C.6",
+    "4.NF.C.6"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 3,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G4",
+   "pacing": "priority",
+   "strand": null,
+   "week": 23,
+   "title": "Week 2 quiz",
+   "subtitle": "Geometry",
+   "topic": "Draw angles; parallel and perpendicular; polygons",
+   "files": {
+    "paper": "lessons/tests/quiz-g4-priority/w23.pdf",
+    "key": "lessons/tests/quiz-g4-priority/w23-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g4-priority/w23.html",
+    "key_html": "lessons/tests/quiz-g4-priority/w23-key.html",
+    "items": "lessons/tests/quiz-g4-priority/items.json"
+   },
+   "path": "versions.priority.forms.w23.items",
+   "questions": 6,
+   "review": 2,
+   "lessons": [
+    "g4-draw-lines-and-angles-accurately",
+    "g2-parallel-and-perpendicular",
+    "g4-regular-and-irregular-polygons",
+    "g4-sort-shapes-by-lines-and-angles"
+   ],
+   "ccss": [
+    "4.G.A.1",
+    "4.G.A.2",
+    "4.MD.C.6",
+    "4.NF.C.6"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 4,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G4",
+   "pacing": "priority",
+   "strand": null,
    "week": 24,
    "title": "Week 3 quiz",
    "subtitle": "Geometry",
-   "topic": "Lengths and angles in shapes",
+   "topic": "Lines of symmetry",
    "files": {
     "paper": "lessons/tests/quiz-g4-priority/w24.pdf",
     "key": "lessons/tests/quiz-g4-priority/w24-key.pdf"
@@ -18904,12 +18811,12 @@
    "questions": 3,
    "review": 2,
    "lessons": [
-    "g4-lengths-and-angles-in-shapes"
+    "g4-lines-of-symmetry"
    ],
    "ccss": [
-    "4.G.A.1",
-    "4.G.A.2",
-    "4.MD.C.7",
+    "4.G.A.3",
+    "4.MD.C.5",
+    "4.MD.C.6",
     "4.NF.C.6"
    ],
    "merged_weeks": [],
@@ -18926,8 +18833,8 @@
    "strand": null,
    "week": 25,
    "title": "Week 4 quiz",
-   "subtitle": "Measurement",
-   "topic": "Money as decimals; angles as turns",
+   "subtitle": "Geometry · Measurement",
+   "topic": "Lengths and angles in shapes; money as decimals",
    "files": {
     "paper": "lessons/tests/quiz-g4-priority/w25.pdf",
     "key": "lessons/tests/quiz-g4-priority/w25-key.pdf"
@@ -18941,22 +18848,21 @@
    "questions": 4,
    "review": 2,
    "lessons": [
-    "g3-write-money-using-decimals",
-    "g3-understand-angles-as-turns"
+    "g4-lengths-and-angles-in-shapes",
+    "g3-write-money-using-decimals"
    ],
    "ccss": [
-    "4.G.A.1",
     "4.G.A.2",
+    "4.G.A.3",
     "4.MD.A.2",
     "4.MD.C.5",
-    "4.MD.C.6",
     "4.MD.C.7",
     "4.NF.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -18967,8 +18873,8 @@
    "strand": null,
    "week": 26,
    "title": "Week 1 quiz",
-   "subtitle": "Geometry",
-   "topic": "Measure angles; perimeter of rectangles",
+   "subtitle": "Geometry · Measurement",
+   "topic": "Angles around a point; perimeter of rectangles",
    "files": {
     "paper": "lessons/tests/quiz-g4-priority/w26.pdf",
     "key": "lessons/tests/quiz-g4-priority/w26-key.pdf"
@@ -18979,17 +18885,14 @@
     "items": "lessons/tests/quiz-g4-priority/items.json"
    },
    "path": "versions.priority.forms.w26.items",
-   "questions": 6,
+   "questions": 4,
    "review": 2,
    "lessons": [
-    "g3-identify-angles",
-    "g4-understand-and-use-degrees",
-    "g4-measure-angles-up-to-180",
+    "g4-calculate-angles-around-a-point",
     "g4-perimeter-of-rectangles"
    ],
    "ccss": [
-    "4.G.A.1",
-    "4.G.A.2",
+    "4.G.A.3",
     "4.MD.A.3",
     "4.MD.C.5",
     "4.MD.C.6",
@@ -18998,7 +18901,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -19009,8 +18912,8 @@
    "strand": null,
    "week": 27,
    "title": "Week 2 quiz",
-   "subtitle": "Measurement · Geometry",
-   "topic": "Area of rectangles; angles around a point",
+   "subtitle": "Measurement",
+   "topic": "Area of rectangles",
    "files": {
     "paper": "lessons/tests/quiz-g4-priority/w27.pdf",
     "key": "lessons/tests/quiz-g4-priority/w27-key.pdf"
@@ -19021,22 +18924,20 @@
     "items": "lessons/tests/quiz-g4-priority/items.json"
    },
    "path": "versions.priority.forms.w27.items",
-   "questions": 4,
+   "questions": 3,
    "review": 2,
    "lessons": [
-    "g4-area-of-rectangles",
-    "g4-calculate-angles-around-a-point"
+    "g4-area-of-rectangles"
    ],
    "ccss": [
-    "4.G.A.1",
-    "4.G.A.3",
+    "4.G.A.2",
     "4.MD.A.3",
     "4.MD.C.7"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -19065,14 +18966,14 @@
     "g4-read-and-interpret-timetables"
    ],
    "ccss": [
+    "4.G.A.3",
     "4.MD.A.2",
-    "4.MD.A.3",
-    "4.MD.C.6"
+    "4.MD.C.7"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -19104,8 +19005,8 @@
    "ccss": [
     "4.MD.A.2",
     "4.MD.B.4",
-    "4.MD.C.5",
-    "4.MD.C.7"
+    "4.MD.C.7",
+    "4.NF.C.6"
    ],
    "merged_weeks": [],
    "gate": {
@@ -19143,12 +19044,12 @@
    "ccss": [
     "4.MD.A.1",
     "4.MD.A.2",
-    "4.MD.C.6"
+    "4.MD.C.7"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -19182,7 +19083,7 @@
    "ccss": [
     "4.MD.A.1",
     "4.MD.A.2",
-    "4.MD.C.7"
+    "4.MD.A.3"
    ],
    "merged_weeks": [],
    "gate": {
@@ -19427,6 +19328,7 @@
    "week": 38,
    "title": "Week 1 quiz",
    "subtitle": "Multiplication and division",
+   "topic": "Multiply by 1-digit and 2-digit numbers; divide a 4-digit number",
    "files": {
     "paper": "lessons/tests/quiz-g4-priority/w38.pdf",
     "key": "lessons/tests/quiz-g4-priority/w38-key.pdf"
@@ -19455,8 +19357,7 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   },
-   "topic": "Multiply by 1-digit and 2-digit numbers; divide a 4-digit number"
+   }
   },
   {
    "kind": "grade",
@@ -20855,6 +20756,7 @@
    "week": 38,
    "title": "Week 1 quiz",
    "subtitle": "Addition and subtraction",
+   "topic": "Subtract large numbers",
    "files": {
     "paper": "lessons/tests/quiz-g4-essential/w38.pdf",
     "key": "lessons/tests/quiz-g4-essential/w38-key.pdf"
@@ -20880,8 +20782,7 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   },
-   "topic": "Subtract large numbers"
+   }
   },
   {
    "kind": "grade",
@@ -23086,6 +22987,7 @@
    "week": 32,
    "title": "Week 1 quiz",
    "subtitle": "Multiplication and division",
+   "topic": "Mental math and estimation",
    "files": {
     "paper": "lessons/tests/quiz-g5-priority/w32.pdf",
     "key": "lessons/tests/quiz-g5-priority/w32-key.pdf"
@@ -23111,8 +23013,7 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   },
-   "topic": "Mental math and estimation"
+   }
   },
   {
    "kind": "grade",

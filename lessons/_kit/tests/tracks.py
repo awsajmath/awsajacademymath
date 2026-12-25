@@ -65,8 +65,44 @@ def defs():
     return _DEFS
 
 
+# lessons whose name got US words after their folder was made: the folder (and every link to it) kept the old name.
+# Without this row a quiz or test builder says "not published" and leaves the lesson out.
+FOLDER = {
+    'G1_Flexibly_partition_numbers_to_100': 'g1-flexibly-partition-numbers-to-100',
+    'G1_Partition_numbers_to_100': 'g1-partition-numbers-to-100',
+    'G2_Divide_2digit_by_1digit_flexible_partitioning': 'g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning',
+    'G2_Flexible_partitioning_of_numbers_to_1000': 'g2-flexible-partitioning-of-numbers-to-1000',
+    'G2_Partition_numbers_to_100': 'g2-partition-numbers-to-100',
+    'G2_Partition_numbers_to_1000': 'g2-partition-numbers-to-1000',
+    'G2_Partition_the_whole': 'g2-partition-the-whole',
+    'G3_Calculate_with_money': 'g3-calculate-with-money-us-dollars-cents',
+    'G3_Convert_between_pounds_and_pence': 'g3-convert-between-pounds-and-pence',
+    'G3_Estimate_with_money': 'g3-estimate-with-money-us-dollars-cents',
+    'G3_Flexible_partitioning_of_numbers_to_10000': 'g3-flexible-partitioning-of-numbers-to-10000',
+    'G3_Flexibly_partition_decimals': 'g3-flexibly-partition-decimals',
+    'G3_Partition_a_mixed_number': 'g3-partition-a-mixed-number',
+    'G3_Partition_decimals': 'g3-partition-decimals',
+    'G3_Partition_numbers_to_1000': 'g3-partition-numbers-to-1000',
+    'G3_Partition_numbers_to_10000': 'g3-partition-numbers-to-10000',
+    'G3_Pounds_tens_ones_and_pence': 'g3-pounds-tens-ones-and-pence-us-dollars-cents',
+    'G3_Solve_problems_with_money': 'g3-solve-problems-with-money-us-dollars-cents',
+    'G4_Calculate_with_timetables': 'g4-calculate-with-timetables',
+    'G4_Convert_between_metric_and_imperial_units': 'g4-convert-between-metric-and-imperial-units',
+    'G4_Partition_numbers_to_1000000': 'g4-partition-numbers-to-1000000',
+    'G4_Read_and_interpret_timetables': 'g4-read-and-interpret-timetables',
+    'G5_Area_of_a_right_angled_triangle': 'g5-area-of-a-right-angled-triangle',
+    'G5_Imperial_measures': 'g5-imperial-measures',
+    'G5_Vertically_opposite_angles': 'g5-vertically-opposite-angles',
+    'K_Count_backwards_within_10': 'k-count-backwards-within-10',
+    'K_Describe_position_forwards_and_backwards': 'k-describe-position-forwards-and-backwards',
+    'K_Partition_into_tens_and_ones': 'k-partition-into-tens-and-ones',
+    'K_Unitising': 'k-unitising',
+}
+
+
 def lesson_slug(L):
     if L.get('slug'): return L['slug']
+    if L.get('id') in FOLDER: return FOLDER[L['id']]
     gid = {'PK4': 'PK', 'Kindergarten': 'K'}.get(L['grade'], L['grade'].replace('Grade ', 'G'))
     return gid.lower() + '-' + re.sub(r'[^a-z0-9]+', '-', re.sub(r'(\d),(\d)', r'\1\2', L['title'].lower())).strip('-')
 
