@@ -139,7 +139,7 @@ async function fakeWait(p, fn, ms) { for (let i = 0; i < (ms || 30000) / 200; i+
     const R0 = await p.evaluate(() => [...document.querySelectorAll('#stPanel .st-rot li')].map(x => x.innerText.replace(/\s+/g, ' ')));
     await p.click('#stPanel [data-st-act=setup]'); await p.clock.runFor(300);
     const P0 = await p.evaluate(() => ({ mins: [...document.querySelectorAll('#stPanel [data-st-min]')].map(x => x.textContent + (x.getAttribute('aria-pressed') === 'true' ? '*' : '')).join(), groups: [...document.querySelectorAll('#stPanel [data-st-groups]')].map(x => x.textContent + (x.getAttribute('aria-pressed') === 'true' ? '*' : '')).join(), rot: [...document.querySelectorAll('#stPanel .st-rot li')].map(x => x.innerText.replace(/\s+/g, ' ')), text: document.getElementById('stPanel').innerText }));
-    ok(P0.mins === '1,3,5,10,13,15*,18,20,30,45' && P0.groups === '1,2,3*', 'Set up: minutes 1 to 45 (15), groups 1 / 2 / 3 (3) ' + P0.mins + ' ' + P0.groups);
+    ok(P0.mins === '1,3,5,10,13*,15,18,20,30,45' && P0.groups === '1,2,3*', 'Set up: minutes 1 to 45 (13), groups 1 / 2 / 3 (3) ' + P0.mins + ' ' + P0.groups);
     await p.click('#stPanel [data-st-act=done]'); await p.clock.runFor(300);
     P0.rot = R0; P0.text = await p.evaluate(() => document.getElementById('stPanel').innerText) + ' ' + P0.text;
     ok(P0.rot.length === 3 && /Group 1 Lesson/.test(P0.rot[0]) && /Group 2 Independent practice/.test(P0.rot[1]) && /Group 3 Small group instruction/.test(P0.rot[2]), 'round 1: which group goes where ' + JSON.stringify(P0.rot));
@@ -148,7 +148,7 @@ async function fakeWait(p, fn, ms) { for (let i = 0; i < (ms || 30000) / 200; i+
     ok(!small.length, 'touch targets 40 px or more ' + small.join(', '));
     await p.click('#stPanel [data-st-act=start]'); await p.clock.runFor(61000);
     const c1 = await chipSec(p);
-    ok(c1 >= 838 && c1 <= 840, 'Start counts down (14:00 after a minute) ' + c1);
+    ok(c1 >= 718 && c1 <= 720, 'Start counts down (12:00 after a minute) ' + c1);
     ok((await contrast(p, '#stChip .st-c-t')) >= 4.5 && (await contrast(p, '#stPanel .st-time')) >= 4.5, 'AA contrast: the chip and the panel time');
     await p.click('#stPanel [data-st-act=hide]'); await p.clock.runFor(300);
     ok(await p.evaluate(() => document.getElementById('stPanel').hidden && document.getElementById('stChip').dataset.st === 'run'), 'Make it small: back to the chip, still running');
