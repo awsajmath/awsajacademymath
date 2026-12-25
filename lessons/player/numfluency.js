@@ -294,6 +294,10 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
 .nf .scard{display:flex;flex-direction:column;align-items:center;gap:clamp(10px,2.4vh,24px);padding:20px;max-width:100%}.nf .scard .kick{font:700 clamp(17px,2.4vh,22px) Lexend;letter-spacing:.12em;color:#1F4E8C}
 .nf .snm{font:700 clamp(54px,9vh,92px)/1 Lexend;color:#1C2733}.nf .srow{display:flex;align-items:center;gap:clamp(20px,2.6vw,40px);font:400 64px Andika,Lexend;color:#1C2733;white-space:nowrap}.nf .srow b{color:#1F4E8C}.nf .srow .spic{zoom:1.6}.nf .srow .notes{height:1.4em}.nf .srow .fpic{height:1.6em}
 .nf .sln{font:400 clamp(22px,3.3vh,30px) Lexend;color:#38424D;text-align:center}.nf .scard .go{width:auto;padding:10px 54px;min-height:72px}
+.nf .tqa{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;width:100%;max-width:1500px;margin:0 auto;padding:0 16px;box-sizing:border-box}.nf .tqa h2{font:700 clamp(32px,5.4vh,60px)/1.15 Lexend;color:#1C2733;margin:0}.nf .tqa p{font:400 clamp(18px,2.7vh,30px)/1.3 Lexend;color:#38424D;margin:clamp(6px,1.2vh,14px) 0 clamp(26px,5vh,56px)}
+.nf .tqg{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(24px,4.4vh,46px) clamp(12px,1.4vw,26px)}.nf .tqb{position:relative;background:#fff;border:3px solid #1F4E8C;border-radius:14px;min-height:clamp(96px,19vh,210px);padding:10px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;cursor:pointer;color:#1F4E8C}.nf .tqb:hover,.nf .tqb:focus-visible{background:#EAF1FA}
+.nf .tqb b{font:700 clamp(30px,5.4vh,60px)/1.1 Lexend;white-space:nowrap}.nf .tqb small{font:400 clamp(15px,2.2vh,24px)/1.2 Lexend;color:#38424D}.nf .tqb i{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font:700 clamp(14px,1.8vh,20px)/1.2 Lexend;background:#E3F1E4;color:#1B5E20;border:2px solid #1B5E20;border-radius:20px;padding:3px 14px;white-space:nowrap}
+.nf .rdtiles.rd8{grid-template-columns:repeat(4,1fr)}.nf .rdtwo .rd8 .rdbig{font-size:clamp(24px,2.3vw,44px)}
 .nf .skd{flex:1;min-height:0;display:flex;flex-direction:column;gap:clamp(10px,1.8vh,20px)}.nf .skh{flex:none;font:700 clamp(34px,5.6vh,60px)/1.15 Lexend;color:#1C2733;white-space:nowrap;padding:2px 6px}
 .nf .sk3{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.3vw,24px)}.nf .skc{min-width:0;min-height:0;display:flex;flex-direction:column;gap:8px;background:#fff;border:3px solid #1F4E8C;border-radius:14px;padding:clamp(12px,1.8vh,22px) 14px}
 .nf .skw{flex:none;display:flex;gap:12px;align-items:center;min-height:2.4em;font:700 clamp(22px,3.3vh,36px)/1.2 Lexend;color:#1C2733}.nf .skw .n{flex:none;width:1.8em;height:1.8em;border-radius:50%;background:#1F4E8C;color:#fff;display:flex;align-items:center;justify-content:center;font-size:.95em}
@@ -657,7 +661,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
     const r = G || M; if (!r) return '';
     const big = bigOn() && BIGX && BIGX.o === r && r.last != null ? '.big' + r.last : '', one = !G && M.mode === 'page' && M.view === 'one' ? '.pg' + M.i : '';   // Big in the middle: each problem is its own screen
     if (!penRounds.has(r)) penRounds.set(r, ++penRound);
-    return penRounds.get(r) + '/' + (G ? [G.mode, G.card ? 'card' : G.end ? 'end' : G.intv ? 'ready' : '', G.v || 0, G.rev ? 'rev' : G.k || 0, G.i || 0, G.set || 0, G.c || 0] : [M.mode, M.mode === 'one' ? M.i : '', M.sec]).join('.') + big + one;
+    return penRounds.get(r) + '/' + (G ? [G.mode, G.ask ? 'ask' : G.card ? 'card' : G.end ? 'end' : G.intv ? 'ready' : '', G.v || 0, G.rev ? 'rev' : G.k || 0, G.i || 0, G.set || 0, G.c || 0] : [M.mode, M.mode === 'one' ? M.i : '', M.sec]).join('.') + big + one;
   }
   function headerBottom() { const h = $('aphdr') || $('navbar') || $('nfTop'); return h ? Math.round(h.getBoundingClientRect().bottom) : 64; }
   // the lesson's top bar stays in use over Number Fluency: what its buttons open (Resources, Print, How this works, More)
@@ -728,11 +732,11 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
       </div>${side()}</div>`;
   }
   function side() {
-    const n = SET.count, s = SET.sec === 'tap' ? 'tap to go on' : SET.sec + ' seconds each';
+    const n = SET.count;
     return `<div class="side"><div class="playbox"><div class="gh">${I('play')} Play</div>
       <button class="rdgo" data-act="today"><span>${I('play')} Start with today’s choices</span><small>${esc(drillLine())}</small></button>
       <button class="rdstep" data-act="rdopen">${I('list')}<span>Choose step by step<small>4 short steps: facts, drill, time, how many</small></span></button>
-      <div class="rdrow3"><button class="b sm" data-act="play" data-who="class" title="Whole class on the board: ${esc(clsLine() || `${n} problems · ${s}`)}">${I('monitor')} Whole class</button><button class="b sm" data-act="play" data-who="one" title="One student: ${n} problems · says the answer · you tap Right or Wrong">${I('user')} One student</button><button class="b sm" data-tab="set" title="Time, problems, how students answer, sounds">${I('timer')} Settings</button></div></div>
+      <div class="rdrow3"><button class="b sm" data-act="play" data-who="class" title="Whole class on the board: ${esc(clsLine() || `${n} problems`)}">${I('monitor')} Whole class</button><button class="b sm" data-act="play" data-who="one" title="One student: ${n} problems · says the answer · you tap Right or Wrong">${I('user')} One student</button><button class="b sm" data-tab="set" title="Time, problems, how students answer, sounds">${I('timer')} Settings</button></div></div>
       <div class="printbox"><div class="gh">${I('printer')} Print</div>
       <button class="big w" style="margin-top:0" data-tab="print" data-psub="sheets">${I('file')}<span><b>Practice sheets</b><small>${esc(title())} · 7 kinds of page, with answer keys</small></span></button>
       <button class="big w" data-act="markopen">${I('check')}<span><b>Mark a sheet with the class</b><small>Type the sheet’s code · answers on the board</small></span></button>
@@ -790,15 +794,15 @@ ${picks.length ? `<div class="prw"><div class="rdside prs">${shHTML('paper', I('
   function chips() { return picks.map((p, i) => `<span class="chip pl" style="font-size:15px;padding:6px 10px"><span class="n" style="width:26px;height:26px;font-size:14px">${LET[i]}</span>${esc(pickName(p).t)}</span>`).join(''); }
   function setView() {
     const who = SET.who, rd = who === 'class' ? SET.round : 'one', b3 = SET.beeps3 ? '3 beeps, then ' : '';
-    const goT = who === 'one' ? `Start: one student, ${SET.count} problems` : rd !== 'one' ? 'Start: ' + clsLine().replace(/ · /g, ', ').toLowerCase() : `Start: ${SET.count} problems, ${SET.sec === 'tap' ? 'tap to go on' : SET.sec + ' seconds each'}`;
+    const goT = who === 'one' ? `Start: one student, ${SET.count} problems` : rd !== 'one' ? 'Start: ' + clsLine().replace(/ · /g, ', ').toLowerCase() : `Start: ${SET.count} problems`;
     const goS = who === 'one' ? 'The student says each answer · you tap Right or Wrong' : rd === 'four' ? b3 + '4 problems at once · tap a box to show its answer · four-box paper' : rd === 'chain' ? b3 + 'one step at a time · students write each total on the chain paper · then review' : b3 + (SET.answer === 'say' ? 'one seat answers each problem' : 'answers as boxes at the end');
     return `<div class="body" style="flex-direction:column"><div class="card" style="flex:1;overflow:auto;display:flex;flex-direction:column">
       <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid var(--line)">${I('timer')}<span class="h1">${who === 'one' ? 'One student' : 'Class round'}</span>${chips()}<span class="sp"></span><span class="sub">Saved on this device</span></div>
       <div style="display:flex;gap:40px;margin-top:6px;flex-wrap:wrap">
       <div style="flex:1;min-width:380px"><div class="lab">Who plays</div>${seg('who', [['class', 'Whole class'], ['one', 'One student']])}
        ${who === 'class' ? `<div class="lab">Round</div>${seg('round', [['one', 'One at a time'], ['four', 'Four boxes']].concat(GID === 'PK' || GID === 'K' ? [] : [['chain', 'Chain']]))}${GID === 'PK' || GID === 'K' ? '<div class="sub" style="margin-top:4px">Not for PK4/K: Chain.</div>' : ''}` : ''}
-       <div class="lab">${rd === 'chain' ? 'Time for each step' : 'Time for each problem'}</div>${seg('sec', [[3, '3 s'], [5, '5 s'], [7, '7 s'], [10, '10 s'], [15, '15 s'], [20, '20 s'], ['tap', 'Tap']])}
-       ${rd === 'four' ? `<div class="sub" style="margin-top:8px">A set of 4 gets 4 times this: ${SET.sec === 'tap' ? 'no timer' : SET.sec * 4 + ' seconds'}. Two sets, as on the four-box answer sheet.</div>` : rd === 'chain' ? `<div class="lab">Steps in a chain</div>${seg('csteps', [[5, '5'], [8, '8'], [10, '10']])}<div class="sub" style="margin-top:8px">Three chains, as on the chain answer sheet.</div>` : `<div class="lab">Problems</div>${seg('count', [[10, '10'], [15, '15'], [20, '20']])}`}
+       <div class="lab">${rd === 'chain' ? 'Time for each step' : 'Time for each problem'}</div><div class="sub">You pick the time when each round starts. You can change it during the round.</div>
+       ${rd === 'four' ? `<div class="sub" style="margin-top:8px">A set of 4 gets 4 times the time you pick. Two sets, as on the four-box answer sheet.</div>` : rd === 'chain' ? `<div class="lab">Steps in a chain</div>${seg('csteps', [[5, '5'], [8, '8'], [10, '10']])}<div class="sub" style="margin-top:8px">Three chains, as on the chain answer sheet.</div>` : `<div class="lab">Problems</div>${seg('count', [[10, '10'], [15, '15'], [20, '20']])}`}
        ${who === 'class' && rd === 'one' ? `<div class="lab">How students answer</div>${seg('answer', [['paper', 'Write on the recording paper'], ['say', 'Say it, around the class']])}
        <div class="sub" style="margin-top:8px">Recording paper: answers at the end as boxes. Say it: one seat for each problem, you tap thumbs up or down.</div>
        ${SET.answer === 'say' ? `<div class="lab">Seats</div>${seg('seats', [[6, '6'], [8, '8'], [10, '10'], [12, '12']])}` : ''}` : who === 'class' ? `<div class="sub" style="margin-top:8px">Print the answer sheet: Print, Recording paper, More answer sheets (${rd === 'four' ? 'four boxes' : 'chains'}).</div>` : `<div class="sub" style="margin-top:12px">The student says the answer out loud. You tap Right or Wrong (or press R, W, S to skip). When time runs out the problem counts as not yet.</div>`}</div>
@@ -869,14 +873,14 @@ ${picks.length ? `<div class="prw"><div class="rdside prs">${shHTML('paper', I('
       <span class="ex fact">${factHTML(sk[0].facts[0], false)}</span>${on ? `<button class="b" data-act="mix">${I('redo')} Back to the ladder</button>` : `<button class="b" data-act="topic" data-id="${sk.map(x => x.id).join(' ')}">${I('play')} Use the topic facts</button>`}</div>`;
   }
   function rdDots() {
-    const lab = [['Which facts', factsShort()], ['Which drill', DRILLS[drillOf()]], ['How long', SET.sec === 'tap' ? 'Tap · no timer' : SET.sec + ' seconds'], ['How many', rdCount().short]];
+    const lab = [['Which facts', factsShort()], ['Which drill', DRILLS[drillOf()]], ['How long', !RD.timed ? 'Pick a time' : SET.sec === 'tap' ? 'Tap · no timer' : SET.sec + ' seconds'], ['How many', rdCount().short]];
     return lab.map(([b, s], i) => { const k = i + 1, now = RD.step === k, done = RD.step > k;
       return `${i ? `<i class="rdln${RD.step >= k ? ' on' : ''}"></i>` : ''}<button class="rddot${now ? ' now' : done ? ' done' : ''}" data-act="rdgo" data-s="${k}" aria-label="Step ${k}: ${b}"><span class="rdc">${done ? I('check') : k}</span><b>${b}</b><small>${now ? 'NOW' : esc(s)}</small></button>`; }).join('');
   }
   function rdShell(body, foot, tray) {
     const ck = rdClock();
     return `<div class="rd"><div class="rdh"><span class="rdz">${I('zap')}</span><span class="rdt"><b>Run a drill</b> <i>step by step</i></span><span class="sp"></span>
-      <div class="rdclock"><small>On the clock</small><b>${ck ? fmtT(ck.t) : 'No timer'}</b><em>${ck ? ck.by : 'you set the pace'}</em></div></div>
+      <div class="rdclock"><small>On the clock</small><b>${!RD.timed ? '?' : ck ? fmtT(ck.t) : 'No timer'}</b><em>${!RD.timed ? 'pick a time' : ck ? ck.by : 'you set the pace'}</em></div></div>
       <div class="rdband"><div class="rdyd"><small>Your drill</small><b>${RD.step > 4 ? 'Ready' : 'Step ' + RD.step + ' of 4'}</b></div><div class="rddots">${rdDots()}</div></div>
       <div class="rdtwo"><div class="rdbody">${body}</div>${picks.length ? `<aside class="rdside" aria-label="Print for this drill">${shHTML(drillOf())}</aside>` : ''}</div>${tray || ''}<div class="rdfoot">${foot}</div></div>`;
   }
@@ -1071,37 +1075,39 @@ ${picks.length ? `<div class="prw"><div class="rdside prs">${shHTML('paper', I('
       ${RD.more ? `<div class="rdtiles t4" style="margin-top:10px">${T('say', 'Say it, around the class', 'One seat answers each problem')}<button class="rdtile" data-tab="set">${I('timer')}<b>All settings</b><small>Sounds, 3 beeps, strategy card, class echo</small></button></div>` : ''}`;
   }
   function rdTime() {
-    const c = rdCount(), tile = v => { const on = String(SET.sec) === String(v);
-      return rdTile(on, 'rdsec', v, v === 'tap' ? `<span class="rdbig">${I('hand')}Tap</span><b>No timer</b><small>you set the pace</small>` : `<span class="rdbig">${v} s</span><small>${c.n} × ${v} s =</small><b>${fmtT(c.n * v)}</b>`, v === 7); };
-    return rdQ(3, drillOf() === 'chain' ? 'How long for each step?' : 'How long for each problem?', 'The clock updates with each choice.') + `<div class="rdtiles t3 rdsix">${[5, 7, 10, 15, 20, 'tap'].map(tile).join('')}</div>
-      <div class="rdmore"><button class="rdlnk${String(SET.sec) === '3' ? ' on' : ''}" data-act="rdsec" data-v="3">Also</button><span>3 s, for very quick recall${String(SET.sec) === '3' ? ' · chosen' : ''}</span></div>`;
+    const c = rdCount(), sug = sugSec(), at = v => RD.timed && String(SET.sec) === String(v);
+    const tile = v => rdTile(at(v), 'rdsec', v, v === 'tap' ? `<span class="rdbig">${I('hand')}Tap</span><b>No timer</b><small>you set the pace</small>` : `<span class="rdbig">${v} s</span><small>${c.n} × ${v} s =</small><b>${fmtT(c.n * v)}</b>`, v === sug).replace('Recommended', 'Suggested');
+    return rdQ(3, drillOf() === 'chain' ? 'How long for each step?' : 'How long for each problem?', 'Tap a time. You can change it during the round.') + `<div class="rdtiles rdsix rd8">${ASKT.map(tile).join('')}</div>
+      <div class="rdmore"><button class="rdlnk${at(3) ? ' on' : ''}" data-act="rdsec" data-v="3">Also</button><span>3 s, for very quick recall${at(3) ? ' · chosen' : ''}</span></div>`;
   }
   function rdHow() {
-    const d = drillOf(), sec = SET.sec, per = n => sec === 'tap' ? 'you set the pace' : '× ' + sec + ' s = ' + fmtT(n * sec);
+    const d = drillOf(), sec = SET.sec, per = n => !RD.timed ? '' : sec === 'tap' ? 'you set the pace' : '× ' + sec + ' s = ' + fmtT(n * sec);
     if (d === 'four') return rdQ(4, 'How many problems?', 'Four boxes always has 2 sets of 4, as on the four-box answer sheet.') + `<div class="rdtiles t3">${rdTile(true, 'rdn', 'four', `<span class="rdbig">2 × 4</span><b>2 sets of 4</b><small>8 problems ${per(8)}</small>`, 1)}</div>`;
     if (d === 'chain') return rdQ(4, 'How many steps?', 'Three chains, as on the chain answer sheet.') + `<div class="rdtiles t3">${[5, 8, 10].map(v => rdTile(+SET.csteps === v, 'rdn', 'c' + v, `<span class="rdbig">${v}</span><b>3 chains of ${v} steps</b><small>${3 * v} steps ${per(3 * v)}</small>`, v === 8)).join('')}</div>`;
     return rdQ(4, 'How many problems?', 'One at a time: 10, 15 or 20.') + `<div class="rdtiles t3">${[10, 15, 20].map(v => rdTile(+SET.count === v, 'rdn', v, `<span class="rdbig">${v}</span><small>${per(v)}</small>`, v === 10)).join('')}</div>`;
   }
   function rdReady() {
-    const ck = rdClock(), c = rdCount(), d = drillOf();
+    const ck = rdClock(), c = rdCount(), d = drillOf(), un = !RD.timed;
     const part = (n, t) => `<button class="rdpart" data-act="rdgo" data-s="${n}"><span class="rdnum">${n}</span>${esc(t)}</button>`;
     const facts = isMix() ? mixName() + ' · Level ' + lessonLevel : factsShort();
     const total = ck ? Math.max(1, Math.round((ck.t + 45) / 60)) : 0;
     return `<div class="rdready"><div class="rdrl"><div class="rdlbl">Ready${HOME ? '' : ' · ' + esc(L.title || '')}</div>
-      <div class="rdsent">${part(1, facts)}<span>·</span>${part(2, DRILLS[d])}<span>·</span>${part(3, SET.sec === 'tap' ? 'Tap, no timer' : SET.sec + ' seconds')}<span>·</span>${part(4, c.txt)}</div>
+      <div class="rdsent">${part(1, facts)}<span>·</span>${part(2, DRILLS[d])}<span>·</span>${part(3, un ? 'Pick a time' : SET.sec === 'tap' ? 'Tap, no timer' : SET.sec + ' seconds')}<span>·</span>${part(4, c.txt)}</div>
       <p class="rdp">Tap a part above to change it. ${d === 'one' ? 'The student says each answer; you tap Right or Wrong.' : d === 'four' || d === 'chain' ? 'Students write on the answer sheet: it is in the green box.' : d === 'say' ? 'One seat answers each problem; you tap thumbs up or down.' : 'Pencils ready: students write each answer on the recording paper.'}</p></div>
-      <div class="rdrr"><div class="rdlbl">In all</div><div class="rdall">${ck ? `<i>about</i> <b>${total}</b> <i>${total === 1 ? 'minute' : 'minutes'}</i>` : '<b class="sm">Your pace</b>'}</div><small>${ck ? ck.t + ' s of problems, then the answers' : 'no timer: tap to go on'}</small>
+      <div class="rdrr"><div class="rdlbl">In all</div><div class="rdall">${un ? '<b class="sm">Your choice</b>' : ck ? `<i>about</i> <b>${total}</b> <i>${total === 1 ? 'minute' : 'minutes'}</i>` : '<b class="sm">Your pace</b>'}</div><small>${un ? 'Start asks for the time first' : ck ? ck.t + ' s of problems, then the answers' : 'no timer: tap to go on'}</small>
       <button class="rdstart" data-act="rdstart">${I('play')} Start</button></div></div>`;
   }
   function runView() {
     let body = '', ok = true, tray = '';
     if (RD.step === 1) { body = rdFacts(); ok = picks.length > 0; if (INDEX) tray = trayHTML(); }
-    else if (RD.step === 2) body = rdDrill(); else if (RD.step === 3) body = rdTime(); else if (RD.step === 4) body = rdHow(); else body = rdReady();
+    else if (RD.step === 2) body = rdDrill();
+    else if (RD.step === 3) { body = rdTime(); ok = !!RD.timed; }
+    else if (RD.step === 4) body = rdHow(); else body = rdReady();
     return `<div class="body rdwrap">${rdShell(body, rdFoot(ok), tray)}</div>`;
   }
   // the panel's own Play box: today's choices at once, or step by step
-  function drillLine() { const ck = rdClock(); return `${DRILLS[drillOf()]} · ${factsShort()} · ${SET.sec === 'tap' ? 'tap to go on' : SET.sec + ' s'} · ${rdCount().short}${ck ? ' · ' + fmtT(ck.t) : ''}`; }
-  function rdStart() { if (!picks.length) return; addRecent(isMix() ? [] : picks); startPlay(SET.who === 'one' ? 'one' : 'class'); }
+  function drillLine() { return `${DRILLS[drillOf()]} · ${factsShort()} · ${rdCount().short}`; }
+  function rdStart() { if (!picks.length) return; addRecent(isMix() ? [] : picks); const t = tab === 'run' && RD.timed; RD.timed = false; startPlay(SET.who === 'one' ? 'one' : 'class', t); }
   function rdAct(a, d) {
     if (a === 'rdopen') { tab = 'run'; RD = { step: +d.s || 1, sub: '', kind: '', g: '', lv: 0, more: false }; if (!INDEX) loadIndex().then(render); return render(); }
     if (a === 'today') return rdStart();
@@ -1125,7 +1131,7 @@ ${picks.length ? `<div class="prw"><div class="rdside prs">${shHTML('paper', I('
     if (a === 'rddrill') { setDrill(d.v); return render(); }
     if (a === 'rdrun') { setDrill(d.v); tab = 'run'; RD = { step: 5, sub: '', kind: '', g: '', lv: 0, more: false }; return render(); }
     if (a === 'rdmore') { RD.more = !RD.more; return render(); }
-    if (a === 'rdsec') { SET.sec = d.v === 'tap' ? 'tap' : +d.v; save(); return render(); }
+    if (a === 'rdsec') { SET.sec = d.v === 'tap' ? 'tap' : +d.v; save(); RD.timed = true; return render(); }
     if (a === 'rdn') { if (d.v[0] === 'c') SET.csteps = +d.v.slice(1); else if (d.v !== 'four') SET.count = +d.v; save(); return render(); }
     return false;
   }
@@ -1471,7 +1477,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   // the settings that open when the round is paused; the problem stays in view above them
   function adjHTML() {
     if (!G.paused) return '';
-    const secs = [3, 5, 7, 10, 15, 20]; if (SET.sec !== 'tap' && !secs.includes(+SET.sec)) secs.push(+SET.sec);
+    const secs = [3, 5, 7, 10, 12, 15, 20, 30]; if (SET.sec !== 'tap' && !secs.includes(+SET.sec)) secs.push(+SET.sec);
     const seg = (act, L, cur, off) => L.map(([v, t]) => `<button class="b${String(cur) === String(v) ? ' on' : ''}" data-act="${act}" data-v="${v}" aria-pressed="${String(cur) === String(v)}" ${off && off(v) ? 'disabled' : ''}>${t}</button>`).join('');
     const nm = picks.map(pickName);
     return `<div class="adj" role="dialog" aria-label="Paused: change the round"><div class="ag"><span class="al">${G.mode === 'chain' ? 'Seconds for each step' : 'Seconds for each problem'}</span><div class="ar">${seg('adjsec', secs.map(v => [v, v]).concat([['tap', 'No timer']]), SET.sec)}</div></div>
@@ -1485,9 +1491,34 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     G = null; keyFn = null;
   }
   function title() { return G && G.ttl ? G.ttl : isMix() ? 'This lesson’s mix' : picks.length === 1 ? pickName(picks[0]).t : picks.length + ' skills, mixed'; }
-  function startPlay(who) {
+  // Every round asks for its time first, with no default (Tim 25 Dec, choice A: "ask each time"; 5 to 30 seconds or No timer).
+  // Suggested only: 7 s for facts, 12 s for two-digit work, 20 s for fractions and decimals.
+  const ASKT = [5, 7, 10, 12, 15, 20, 30, 'tap'];
+  function factSec(f) {
+    const t = String(f.t).replace(/,(?=\d{3})/g, ''), n = (t + ' ' + String(f.a).replace(/,(?=\d{3})/g, '')).match(/\d+/g) || [];
+    if (/\d\/[\d□]|□\/\d|\d\.\d|%|[Ff]raction|[Dd]ecimal/.test(t)) return 20;
+    const v = n.map(Number).sort((a, b) => b - a);
+    if (/[×÷]/.test(t)) return v[0] <= 144 && (v[1] || 0) <= 12 ? 7 : 12;
+    return (v[0] || 0) <= 20 ? 7 : 12;
+  }
+  function sugSec() {   // the longest time that 4 in 10 of the chosen problems need (every fact counts, so it stays the same)
+    let L = []; try { L = picks.flatMap(p => { const F = pool(p); return F.map(f => [factSec(f), 1 / F.length]); }); } catch (e) { }
+    const need = s => L.reduce((n, [x, w]) => n + (x >= s ? w : 0), 0) / picks.length;
+    return [20, 12].find(s => need(s) >= 0.4) || 7;
+  }
+  function askTime(who) {
+    stopPlay();
+    const cls = who === 'class', rd = cls ? SET.round : 'one', c = rd === 'one' ? { n: +SET.count, short: SET.count + ' problems' } : rdCount(), sug = sugSec();
+    G = { who, mode: rd !== 'one' ? rd : cls ? (SET.answer === 'say' ? 'say' : 'paper') : 'one', list: [], marks: [], i: 0, ask: 1, card: 1, hd: () => '' };
+    root.classList.add('full'); root.style.top = fullTop();
+    root.innerHTML = top(subOf()) + `<div class="stage"><div class="tqa"><h2>How long for each ${rd === 'chain' ? 'step' : 'problem'}?</h2><p>${c.short}. Tap a time. You can change it during the round.</p>
+      <div class="tqg">${ASKT.map(v => `<button class="tqb" data-act="asksec" data-v="${v}">${v === sug ? '<i>Suggested</i>' : ''}<b>${v === 'tap' ? 'No timer' : v + ' s'}</b><small>${v === 'tap' ? 'you set the pace' : fmtT(c.n * v) + ' in all'}</small></button>`).join('')}</div></div></div>`;
+    keyFn = e => { if (e.key === 'Escape') stopToPanel(); };
+  }
+  function startPlay(who, asked) {
     if (!picks.length) return;
     Promise.all([nearLoad(), loadCards()]).then(() => {
+      if (!asked) return askTime(who);
       if (who === 'class' && SET.round !== 'one') return startBoard();
       const list = facts(picks, +SET.count);
       if (!list.length) return;
@@ -1539,7 +1570,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   }
   function top(sub) {
     return `<div class="top"><button class="b" data-act="stop">${I('x')} Stop</button>${TILE(40)}<div class="ttl"><b>${esc(title())}</b><small>${sub}</small></div><span class="sp"></span>
-      <div class="steps">${steps()}</div><button class="b" data-act="fb" title="Feedback on Number Fluency: tell us what is wrong or what you need">${I('chat')} Feedback</button><button class="b" data-act="snd">${I(SET.sound === 'off' ? 'mute' : 'vol')} Sound ${SET.sound === 'off' ? 'off' : 'on'}</button>${G.end ? '' : `<button class="b" data-act="pause">${I(G.paused ? 'play' : 'pause')} ${G.paused ? 'Go on' : 'Pause'}</button>`}</div>`;
+      <div class="steps">${steps()}</div><button class="b" data-act="fb" title="Feedback on Number Fluency: tell us what is wrong or what you need">${I('chat')} Feedback</button><button class="b" data-act="snd">${I(SET.sound === 'off' ? 'mute' : 'vol')} Sound ${SET.sound === 'off' ? 'off' : 'on'}</button>${G.end || G.ask ? '' : `<button class="b" data-act="pause">${I(G.paused ? 'play' : 'pause')} ${G.paused ? 'Go on' : 'Pause'}</button>`}</div>`;
   }
   const subOf = () => G.mode === 'one' ? 'One student · says it out loud' : G.mode === 'say' ? 'Whole class · say it, around the class' : G.mode === 'four' ? 'Whole class · four boxes · work in the same box on your paper' : G.mode === 'chain' ? 'Whole class · chain · write each total on your paper' : 'Whole class · write the answer on your paper';
   function countIn() {
@@ -1668,8 +1699,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
      tap a box or press 1 to 4 for its answer. Paper: answer sheet 'recfour'. Chain: 3 chains shown one step at a time
      (steps from nfpages-b.js, NP.chainFor); students write each running total on 'recchain', then a review shows them. */
   function clsLine() {
-    const t = SET.sec === 'tap';
-    return SET.round === 'four' ? 'Four boxes · 2 sets · ' + (t ? 'tap to go on' : SET.sec * 4 + ' seconds a set') : SET.round === 'chain' ? 'Chain · 3 chains of ' + SET.csteps + ' steps · ' + (t ? 'tap to go on' : SET.sec + ' seconds a step') : '';
+    return SET.round === 'four' ? 'Four boxes · 2 sets' : SET.round === 'chain' ? 'Chain · 3 chains of ' + SET.csteps + ' steps' : '';
   }
   const SIGNS = ['+', '−', '×', '÷'];
   const sgn = f => f.g || f.p || f.d ? '' : f.f && f.x ? '÷' : (s => s.length === 1 ? s[0] : '')(SIGNS.filter(o => f.t.indexOf(o) >= 0));
@@ -2332,6 +2362,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'adjsh') { G.sheets = !G.sheets; return redraw(); }
     if (a === 'lvstep') return lvStep(+d.d);
     if (a === 'adjn') return setCount(+d.v);
+    if (a === 'asksec') { SET.sec = d.v === 'tap' ? 'tap' : +d.v; save(); return G && G.ask && startPlay(G.who, true); }
     if (a === 'adjsec') { SET.sec = d.v === 'tap' ? 'tap' : +d.v; save(); G.left = null; return redraw(); }   // the problem gets its whole new time
     if (a === 'snd' && G && G.draw && !G.intv) { SET.sound = SET.sound === 'off' ? 'loud' : 'off'; save(); return G.draw(true); }
     if (a === 'snd') { SET.sound = SET.sound === 'off' ? 'loud' : 'off'; save(); const t = root.querySelector('.top'); if (t) t.outerHTML = top(G.end ? (G.mode === 'paper' ? 'Time is up · mark your paper' : 'Finished') : subOf()); return; }

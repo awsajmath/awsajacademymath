@@ -61,7 +61,7 @@ const GN = { PK: 'PK4', K: 'Kindergarten' }, gname = g => GN[g] || 'Grade ' + g.
     await p.goto(`${B}/number-fluency.html`); await p.waitForFunction(() => window.__T && window.AwsajNF, null, { timeout: 15000 });
     await p.evaluate(async ([g]) => { await AwsajNF.loadV(g); await AwsajNF.open('set'); }, [g]); await p.waitForTimeout(400);
     await p.evaluate(([g, id, round, who]) => __T.set(g, id, { round, who, sec: 'tap' }), [g, id, round, who]); await p.waitForTimeout(250);
-    await click(p, `[data-act=play][data-who=${who}]`); await click(p, '[data-act=cardgo]');
+    await click(p, `[data-act=play][data-who=${who}]`); await click(p, '[data-act=asksec][data-v=tap]'); await click(p, '[data-act=cardgo]');
     await p.waitForFunction(() => [...document.querySelector('#nfRoot').shadowRoot.querySelectorAll('.fgq')].some(e => e.offsetWidth), null, { timeout: 9000 }).catch(() => {});
     const look = () => S(p, `const R = e => { const b = e.getBoundingClientRect(); return { x: b.left, y: b.top, X: b.right, Y: b.bottom, w: b.width }; };
       return [...r.querySelectorAll('.fgq')].filter(e => e.offsetWidth).map(e => { const pic = e.previousElementSibling, q = R(e), i = R(pic.querySelector('svg') || pic), c = getComputedStyle(e);
