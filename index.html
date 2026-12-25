@@ -727,7 +727,7 @@ function MaIntervention({ home } = {}) {   // home: the rule and "All strands" s
   const nSteps = x => nL(x, false), nShort = x => nL(x, true);
   return React.createElement("div", { id: "maIntervention" },
     home ? null : React.createElement("p", { id: "maBanner", style: { display: "flex", alignItems: "center", gap: 10, margin: "0 0 12px", padding: "10px 14px", borderRadius: 12, background: "#FFF4DC", color: "#5A3D00", fontSize: 17, border: "1px solid #E8D2A8" } },
-      window.AwsajWhen ? AwsajWhen.Rule(React.createElement) : React.createElement("span", null, "Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. The rest are suggested."),
+      window.AwsajWhen ? AwsajWhen.Rule(React.createElement) : React.createElement("span", null, "Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. Intervention groups also take the strand retest (Form B) at the end of the domain. The rest are suggested."),
       React.createElement("a", { href: "lessons/intervention/", "data-act": "allstrands", style: Object.assign({}, MA_B, { marginLeft: "auto", fontSize: 15 }) }, "All strands as a page")),
     React.createElement("div", { id: "maStrands", style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))", gap: 10 } },
       strands.map(x => React.createElement("button", { key: x.id, "data-strand": x.id, "aria-pressed": x.id === sid, onClick: () => choose(x.id), title: x.about || x.name,
