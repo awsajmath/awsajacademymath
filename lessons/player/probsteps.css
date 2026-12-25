@@ -458,3 +458,4 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new.ps-short .ps-stepnav .ps-ctl{background:none!important;border:0!important;box-shadow:none!important;padding:0}
 .ps-short.ps-shlow .ps-cnext,.ps-short.ps-shlow .ps-know .cpa-why{display:none}
 .ps-short .ps-cards .ps-r-carry{text-decoration:none;border:0;background:none;padding:0}
+.ps-short .ps-ctight .ps-card:not(.ps-cnow) .ps-cm:not(.ps-cso){display:inline-block;max-width:100%}
