@@ -319,7 +319,7 @@ def check():
     print(f"cloudflare: {len(files)} of {c['files']} files, largest under 25 MiB: {'OK' if r else 'OVER'}"); ok &= r
     if PAGES_PACKED:
         import compress_lessons as cl
-        total += cl.saving([os.path.join(ROOT, f) for f in files if cl.PAGE_RE.match(f)])
+        total += cl.saving([os.path.join(ROOT, f) for f in files if cl.PACKED_RE.match(f)])
         print(f'github pages copy, lesson data packed: {total / 1e6:.1f} MB')
     r = total <= g['bytes'] and big[1] <= g['file_bytes']
     print(f"github pages: {total / 1e9:.3f} of 1.000 GB: {'OK' if r else 'OVER'}"); ok &= r
