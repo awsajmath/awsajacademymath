@@ -22,6 +22,12 @@
 .chip>.hear-b{margin:0 4px 0 0}
 .chip .arw>.hear-b{margin:0 10px 0 0}
 .gkwl .hear-b{width:44px;height:44px;align-self:center}
+.chip:has(>.hear-b){text-wrap:balance}
+.hear-br{display:none}
+/* words in a row over the picture: the word and its button on one line, the meaning under them */
+body.fill .fillin.fillearn.learntop .chip>b:first-child:has(+.hear-b){display:inline-block;margin:0 8px 6px 0;vertical-align:middle}
+.learntop .chip>.hear-b{margin:0 0 6px}
+.learntop .chip>.hear-br{display:block;height:0}
 @media print{.hear-b{display:none!important}}`;
   document.head.appendChild(css);
   function stop() { if (au) { au.pause(); au = null; } if (onB) onB.classList.remove('on'); onB = null; }
@@ -41,7 +47,7 @@
     stage.querySelectorAll('section[data-sec="Learn"] .chip').forEach(c => {
       if (c.querySelector('.hear-b')) return;
       const w = c.querySelector(':scope > b'), ar = c.querySelector('.arw [lang="ar"]');
-      if (w && A.has('en', w.textContent)) w.after(button('en', w.textContent));
+      if (w && A.has('en', w.textContent)) { const br = document.createElement('span'); br.className = 'hear-br'; w.after(button('en', w.textContent), br); }
       if (ar && A.has('ar', ar.textContent)) ar.before(button('ar', ar.textContent));
     });
   }
