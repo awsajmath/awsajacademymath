@@ -594,7 +594,7 @@
       });
     });
     if (k === 'tools') {                           // only tools that are not in Best tools, each once
-      const seen = new Set(best.map(norm)), dup = [];
+      const seen = new Set(best.concat(P.offNow ? P.offNow().map(o => o.name) : []).map(norm)), dup = [];      // (a tool the check took off does not come back here)
       body.querySelectorAll('.gtb, .gbb').forEach(b => { const n = norm(txt(b));
         if (seen.has(n)) { addCls(b, 'g3hid'); const nm = txt(b).replace(/^[^A-Za-z0-9]+/, ''); if (best.some(x => norm(x) === n) && !dup.includes(nm)) dup.push(nm); } else seen.add(n); });
       body.querySelectorAll('.gtools, .gstool').forEach(g => { if (![...g.querySelectorAll('.gtb, .gbb')].some(b => !b.classList.contains('g3hid'))) addCls(g, 'g3hid'); });
