@@ -8065,10 +8065,252 @@
       }
      ],
      "topic": "Triangles and quadrilaterals"
+    },
+    "w38": {
+     "name": "Week 1 quiz",
+     "week": 38,
+     "unit_week": 1,
+     "block": "Enrichment lessons",
+     "subtitle": "Fractions",
+     "paper": "quiz-g3-essential/w38.pdf",
+     "key": "quiz-g3-essential/w38-key.pdf",
+     "html": "quiz-g3-essential/w38.html",
+     "key_html": "quiz-g3-essential/w38-key.html",
+     "pages": 2,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-fractions-on-a-number-line",
+       "id": "G3_Fractions_on_a_number_line",
+       "title": "Fractions on a number line"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W38",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W38",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W38",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W38 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W38 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W38 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W38 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 4
+     },
+     "items": [
+      {
+       "id": "quiz-g3-essential-w38-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.2"
+       ],
+       "prompt": "How many marks do you draw between 0 and 1?",
+       "form_prompt": "How many marks do you draw between 0 and 1? 8 equal intervals: (a) ___ marks 10 equal intervals: (b) ___ marks Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 9",
+       "accept": [
+        "7; 9",
+        "7, 9"
+       ],
+       "paper_answer": "7 marks and 9 marks",
+       "answer_full": "7 marks and 9 marks",
+       "points": 1,
+       "help": "How many marks do you draw between 0 and 1?",
+       "read_aloud": "How many marks do you draw between 0 and 1?",
+       "model_boxes": false,
+       "answer_line": "8 equal intervals: ___ marks 10 equal intervals: ___ marks",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Fractions_on_a_number_line",
+        "title": "Fractions on a number line",
+        "url": "/lessons/g3-fractions-on-a-number-line/",
+        "slug": "g3-fractions-on-a-number-line",
+        "week": "W38",
+        "problem": "You Do 5",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w38-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 32,
+        "gap": 6,
+        "lesson": "G3_Triangles"
+       },
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "True or false? This shape has 3 sides, so it is a triangle. Explain why.",
+       "form_prompt": "True or false? This shape has 3 sides, so it is a triangle. Explain why.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. One side is curved. Triangle sides are straight.",
+       "points": 1,
+       "help": "True or false? This shape has 3 sides, so it is a triangle. Explain why.",
+       "read_aloud": "True or false? This shape has 3 sides, so it is a triangle. Explain why.",
+       "model_boxes": false,
+       "answer_line": "True False because",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w38.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "slug": "g3-triangles",
+        "week": "W32",
+        "problem": "You Do 4",
+        "helper": "curvy"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w38-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 32,
+        "gap": 6,
+        "lesson": "G3_Quadrilaterals"
+       },
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
+       "form_prompt": "Luay says: “It has 4 equal sides, so it is a square.” True or False? (a) ___ Explain. It is a (b) ___. It has no right angles. Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "False; rhombus",
+       "accept": [
+        "False; rhombus",
+        "false; rhombus",
+        "F; rhombus",
+        "False; parallelogram",
+        "false; parallelogram",
+        "False, rhombus",
+        "false, rhombus",
+        "F, rhombus",
+        "False, parallelogram",
+        "false, parallelogram"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. It is a rhombus.",
+       "points": 1,
+       "help": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
+       "read_aloud": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
+       "model_boxes": false,
+       "answer_line": "True False It is a ___ . It has no right angles.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w38.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G3_Quadrilaterals",
+        "title": "Quadrilaterals",
+        "url": "/lessons/g3-quadrilaterals/",
+        "slug": "g3-quadrilaterals",
+        "week": "W32",
+        "problem": "You Do 6",
+        "helper": "qshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Fractions on a number line"
     }
    }
   }
  },
  "pacing": "essential",
- "left_out": []
+ "left_out": [
+  {
+   "lesson": "g3-calculate-with-money-us-dollars-cents",
+   "week": 14,
+   "why": "no lesson def or not published"
+  }
+ ]
 }

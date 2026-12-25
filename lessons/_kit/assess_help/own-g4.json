@@ -38346,5 +38346,228 @@ null
 "80"
 ]
 }
+},
+"a896b9db2d9e": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Solve problems with multiplication</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Find 21 × 99. Use 21 × 100 first.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 526 194\" width=\"526\" height=\"194\"><rect x=\"56\" y=\"44\" width=\"440\" height=\"90\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.5\"></rect><text x=\"254.0\" y=\"100.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">21 × 99</text><text x=\"28.0\" y=\"99.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">21</text><rect x=\"452\" y=\"44\" width=\"44\" height=\"90\" fill=\"#f6c9c3\" stroke=\"#C0392B\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"></rect><line x1=\"452\" y1=\"134\" x2=\"496\" y2=\"44\" stroke=\"#C0392B\" stroke-width=\"3\"></line><text x=\"474.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#C0392B\" text-anchor=\"middle\">− 21</text><path d=\"M 56.0 156.0 L 56.0 144.0 L 496.0 144.0 L 496.0 156.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"></path><text x=\"276.0\" y=\"182.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">21 × 100</text></svg></div><div class=\"frame\">21 × 100 = <span class=\"jbox\" data-an=\"2,100\"><span class=\"jd\"><span class=\"kd ans\">2,100</span></span></span><br><span class=\"jbox\" data-an=\"2,100\"><span class=\"jd\"><span class=\"kd ans\">2,100</span></span></span> − 21 = <span class=\"jbox\" data-an=\"2,079\"><span class=\"jd\"><span class=\"kd ans\">2,079</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 2,100 and 2,100 − 21 = 2,079</div></section>",
+"card": "<h4>Teaching point</h4><p>21 × 100 = 2,100. 99 groups is 1 group less: 2,100 − 21 = 2,079.</p><h4>How to do it</h4><ol><li>99 is 1 less than 100.</li><li>Find 21 × 100.</li><li>Take away 1 group of 21.</li></ol><h4>ELL access</h4><p>Students say: “99 groups is / *1 group less* than 100 groups. | 21 × 100 = [2,100]. / 2,100 − 21 = [2,079].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 21 × 100 with counters: 2 thousands and 1 hundred.</li><li>Exchange 1 hundred. Take away 21.</li></ol><h5>Visual</h5><ol><li>Draw a bar for 21 × 100. Color 1 group of 21 red.</li><li>The other part is 99 groups.</li></ol><h5>Teacher words</h5><p>“We take away 1 group of 21, not 1.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 2000, &quot;to&quot;: 2100, &quot;step&quot;: 10, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[2100, 2079, &quot;− 21&quot;]]}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: &quot;2100&quot;, &quot;b&quot;: &quot;21&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 2100, &quot;parts&quot;: [21, &quot;?&quot;], &quot;answer&quot;: 2079}]\"></div>",
+"l": "g4-solve-problems-with-multiplication",
+"q": "youdo-0",
+"write": {
+"answer": "21 × 100 = 2,100. 2,100 − 21 = 2,079.",
+"goal": "We find: 21 × 99. We use 21 × 100 first.",
+"pic": {
+"make": [
+[
+"Build 21 with counters: 2 tens and 1 one.",
+{
+"cnt": [
+{
+"O": 1,
+"T": 2
+}
+],
+"cols": "Th H T O",
+"k": "pv"
+}
+],
+[
+"Make 100 groups of 21. Each counter moves 2 places left. This is 21 × 100.",
+{
+"cnt": [
+{
+"H": 1,
+"Th": 2
+}
+],
+"cols": "Th H T O",
+"k": "pv"
+}
+],
+[
+"99 groups is 1 group less. Exchange 1 hundred for 10 tens. Exchange 1 ten for 10 ones.",
+{
+"cnt": [
+{
+"O": 10,
+"T": 9,
+"Th": 2
+}
+],
+"cols": "Th H T O",
+"k": "pv"
+}
+],
+[
+"Take away 1 group of 21: 2 tens and 1 one. Count what is left.",
+{
+"+": 1,
+"gone": {
+"O": 1,
+"T": 2
+}
+}
+]
+],
+"see": [
+[
+"The whole bar, blue and red, is 21 × 100. The blue part is 21 × 99.",
+{
+"k": "own",
+"marks": []
+}
+],
+[
+"Look at the red part. It is 1 group of 21.",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+446,
+38,
+56,
+102
+]
+]
+}
+],
+[
+"First find the whole bar. 21 × 100 = ?",
+[
+{
+"h": 150,
+"k": "own",
+"marks": [
+[
+"ring",
+184,
+72,
+140,
+44
+]
+]
+},
+{
+"cols": "Th H T O",
+"k": "pv",
+"move": [
+0,
+1
+],
+"rows": [
+"21",
+"????"
+]
+}
+]
+],
+[
+"21 × 100 = 2,100. Take away the red part, 21. First jump back 20.",
+[
+{
+"h": 150,
+"k": "own",
+"marks": [
+[
+"ring",
+446,
+38,
+56,
+102
+]
+]
+},
+{
+"hi": 2100,
+"jumps": [
+[
+2100,
+2080,
+"− 20",
+"b"
+]
+],
+"k": "line",
+"lab": [
+2070,
+2080,
+2100
+],
+"lo": 2070,
+"pts": [
+[
+2080,
+"?"
+]
+],
+"step": 1
+}
+]
+],
+[
+"You are at 2,080. Now jump back 1 more. Where do you land?",
+[
+{
+"h": 150,
+"k": "own",
+"marks": [
+[
+"ring",
+446,
+38,
+56,
+102
+]
+]
+},
+{
+"hi": 2100,
+"jumps": [
+[
+2100,
+2080,
+"− 20",
+"b"
+],
+[
+2080,
+2079,
+"",
+"b"
+]
+],
+"k": "line",
+"lab": [
+2070,
+2080,
+2100
+],
+"lo": 2070,
+"pts": [
+[
+2079,
+"?"
+]
+],
+"step": 1
+}
+]
+]
+]
+},
+"say": [
+"21 × 100 = 2,100.",
+"Take away 1 group of 21.",
+"21 × 99 = 2,079."
+],
+"steps": [
+"99 is 1 less than 100.",
+"100 groups: 21 × 100 = 2,100.",
+"That is 1 group too many. Take away 1 group of 21.",
+"Take away 20: 2,100 − 20 = 2,080. Then 1 more.",
+"So 2,100 − 21 = 2,079. 21 × 99 = 2,079."
+],
+"why": "99 groups of 21 is 1 group of 21 less than 100 groups."
+}
 }
 }
