@@ -13,7 +13,7 @@
   {"n": 11, "say": "Let's find the numbers next to 16.", "ask": "What comes before 16?", "look_for": {"right": "16 comes after 15 and before 17.", "mistake": "Swaps before and after."}},
   {"n": 12, "say": "Let's find the numbers next to 12.", "ask": "What comes before 12?", "look_for": {"right": "12 comes after 11 and before 13.", "mistake": "Says 10 comes before 12: skips 11."}},
   {"n": 13, "say": "Put the towers in order.", "ask": "Which tower is first?", "look_for": {"right": "14, 15, 16, 17 (shortest first).", "mistake": "Puts the tallest first: starts at the wrong end."}},
-  {"n": 14, "say": "Look at the birthday cards.", "ask": "Which card is missing?", "look_for": {"right": "16 is missing: 15, 16, 17.", "mistake": "Says 17: the card after the gap."}},
+  {"n": 14, "say": "Look at the number cards.", "ask": "Which card is missing?", "look_for": {"right": "16 is missing: 15, 16, 17.", "mistake": "Says 17: the card after the gap."}},
   {"n": 15, "say": "Find the missing tower.", "ask": "Which tower is missing?", "look_for": {"right": "14", "mistake": "Circles 17: picks a number already in the row."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "Which tower is missing?", "look_for": {"right": "16", "mistake": "Guesses without looking at the picture."}},
   {"n": 17, "say": "Let's check our answers.", "ask": "What comes after 15?", "look_for": {"right": "1: 14 · 2: 16", "mistake": "Circles 18: skips a number."}},

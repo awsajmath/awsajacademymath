@@ -213,7 +213,7 @@
    "say": "Find the first common multiple of 10 and 8.",
    "ask": "How many packs of each?",
    "look_for": {
-    "right": "40: 4 packs of hot dogs and 5 packs of buns.",
+    "right": "40: 4 packs of forks and 5 packs of spoons.",
     "mistake": "Says 8 and 10 packs: uses 80 (10 × 8), not the first match, 40."
    }
   }

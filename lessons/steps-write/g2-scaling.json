@@ -47,12 +47,12 @@
   "answer": "No. 3 × 4 = 12. 7 is 3 more, not 3 times."
  },
  "ido-0": {
-  "goal": "We find: how many snowballs Ahmed has. Talal has 3. Ahmed has twice as many.",
+  "goal": "We find: how many marbles Ahmed has. Talal has 3. Ahmed has twice as many.",
   "steps": [
    "Talal: 1 part of 3.",
    "Twice as many: Ahmed has 2 parts of 3.",
    "Count in 3s, 2 times: 3, 6.",
-   "So 2 × 3 = 6. Ahmed has 6 snowballs."
+   "So 2 × 3 = 6. Ahmed has 6 marbles."
   ],
   "why": "2 equal parts of 3 make 6.",
   "say": [
@@ -60,7 +60,7 @@
    "2 × 3 = 6.",
    "Ahmed has 6."
   ],
-  "answer": "2 × 3 = 6. Ahmed has 6 snowballs."
+  "answer": "2 × 3 = 6. Ahmed has 6 marbles."
  },
  "ido-1": {
   "goal": "We find: how many stickers Rashid has. Amna has 10. Rashid has 3 times as many.",

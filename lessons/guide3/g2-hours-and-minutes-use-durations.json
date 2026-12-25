@@ -9,7 +9,7 @@
   {"n": 7, "say": "Count on for the end time; count back for the start time.", "ask": "What is the end time on the number line?", "look_for": {"right": "8:08: 6:45 + 1 hour is 7:45, + 15 is 8:00, + 8 is 8:08.", "mistake": "Says 7:68: adds 45 + 23 without stopping at 8:00."}},
   {"n": 8, "say": "I start at 4:10 and count on 25 minutes.", "ask": "What is the end time?", "look_for": {"right": "4:35 p.m.", "mistake": "Writing 4:25: counting on 15."}},
   {"n": 9, "say": "I count on 1 hour to 7:45, then 15 to 8:00, then 8 more.", "ask": "When does the movie end?", "look_for": {"right": "8:08 p.m.", "mistake": "Writes 7:68: adds 45 + 23 and does not stop at 8:00."}},
-  {"n": 10, "say": "I count back 1 hour, then 30 minutes.", "ask": "When does the concert start?", "look_for": {"right": "7:15 p.m.", "mistake": "Counting on to 10:15."}},
+  {"n": 10, "say": "I count back 1 hour, then 30 minutes.", "ask": "When does the show start?", "look_for": {"right": "7:15 p.m.", "mistake": "Counting on to 10:15."}},
   {"n": 11, "say": "Start at 4:10 and count on 45 minutes.", "ask": "What is the end time?", "look_for": {"right": "4:55 p.m.", "mistake": "Writes 4:45: writes the 45 minutes as the time."}},
   {"n": 12, "say": "Count on to 12:00 first, then count the minutes left.", "ask": "What time is 52 minutes after 11:49?", "look_for": {"right": "12:41 (11 minutes to 12:00, then 41 more)", "mistake": "Leaving the short hand on 11."}},
   {"n": 13, "say": "Take 60 minutes out for 1 hour, then see what is left.", "ask": "What is 75 minutes in hours and minutes?", "look_for": {"right": "1 hour and 15 minutes", "mistake": "Writes 7 hours 5 minutes: splits the digits of 75."}},
