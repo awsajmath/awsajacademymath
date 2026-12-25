@@ -69,7 +69,7 @@ def prob(s, done=0, pic=False):
     return fig(summed(p, s.sq(), s.sa(), s.fin() + '.'), *s.figs())
 def right(s, who, ok, done=0):
     w, why = s.wrong(); assert w and w != s.a, (s.e, w); y = 'My answer is the same.' if ok else f'{who} {why}.'
-    p = P(f'{who} says {s.fill(s.a if ok else w)}. Is {who} right?', [s.solve(s.a if ok else w) if callable(s.__dict__.get('sv')) else s.solve(), 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'], f'Yes. {s.right_()}.' if ok else f'No. {s.right_()}. {y}',
+    p = P(f'{who} says {s.fill(s.a if ok else w)}. Is {who} right?', [s.solve(s.a if ok else w) if callable(s.__dict__.get('sv')) else s.solve(), getattr(s, 'cmp_', 'Compare') + ': [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'], f'Yes. {s.right_()}.' if ok else f'No. {s.right_()}. {y}',
           s.tools(), (s.swhy, f'{end(s, 0, 0)} / {who} is [{"right" if ok else "not right"}].'), s.cv(), q=True, done=done)
     return fig(summed(p, s.sq(), s.sa(), f'So {s.fin()}. {who} is {"right" if ok else "not right"}.'), *s.figs())
 def chA(s): cs, bad, sy = s.cards(); return chart(s.title, s.show(), [(t, w, svg(140, v)) for t, w, v in cs], bad, sy)
@@ -78,6 +78,7 @@ def chR(s, name='Is it right?'):
     T_ = [f'No. {t}.'] if len(t) < 23 else two('No.', t + '.') if len(t) > 23 else ['No.', t + '.']; L = T_ + two('', f'Omar {why}.')[1:]; g = 104 / (len(L) + .4)
     say = svg(130, '<rect x="4" y="10" width="212" height="112" rx="8" fill="#FFF8DC" stroke="#999"/>' + ''.join(tx(110, round(14 + g * (i + .8), 1), x, round(min(16.5, 204 / len(x) / .5), 1), '#0D47A1') for i, x in enumerate(L)))
     cs = [('Solve it yourself', 'Use the steps. Do not look at Omar’s answer first.', svg(140, s.figs()[1])), ('Compare', 'Look at the 2 answers. The {y:answers} do not match.', svg(140, tx(32, 52, 'Omar', 17) + W(52, w, RE) + tx(32, 110, 'Me', 17) + W(110, s.a, BL) + tx(202, 86, '✗', 28, RE))), ('Say why', f'Find the step that went wrong. {{r:Omar {why}.}} {s.fix}', say)]
+    for i, x in getattr(s, 'R3', {}).items(): cs[i] = (*x[:2], x[2] or cs[i][2])                      # other cards for this kind
     return chart(name, f'Omar says {s.fill(w)}.', cs, 'Do not only write “no”. Show the right answer and say why.', f'“Omar is not right. Omar {why}.”')
 
 
@@ -153,6 +154,15 @@ def eqb(k, each, whole, q=None, y=54, h=38, lab=None):
     """k equal parts"""
     w = 200 / k; t = '?' if q == 'e' else c(each); z = fit(t, w - 7)
     return ''.join(rect(10 + i * w, w, y, h, YE if q == 'e' else LB, t if len(t) * z * .54 < w + 1 else '', '#111' if q == 'e' else BL, z) for i in range(k)) + top(10, 210, y - 6, '?' if q == 'w' else c(whole), q=q == 'w') + tx(110, y + h + 22, lab or f'{k} equal parts', 16, OR)
+def ec(y, *w, z=25, W=204):
+    """one line of text with a color for each part: (text, color[, yellow])"""
+    L_ = lambda t: len(t) - .5 * t.count(' '); n = sum(L_(x[0]) for x in w); k = min(z, W / n / .56); x = 110 - n * k * .28; o = ''
+    for t, cl, *h in w:
+        u = L_(t) * k * .56; g = (L_(t) - L_(t.rstrip())) * k * .56
+        if h: o += hl(round(x - 2, 1), round(y - k * .95, 1), round(u - g + 4, 1), round(k * 1.28, 1))
+        if t.strip(): o += tx(round(x + (u - g + (L_(t) - L_(t.lstrip())) * k * .56) / 2, 1), y, t.strip().replace('<', '&lt;'), round(k, 1), cl)
+        x += u
+    return o
 def L3(*r): return lines(*[(x if isinstance(x, tuple) else (x, '#111')) for x in r], z=26, y={1: 80, 2: 56, 3: 40}[len(r)], g={1: 0, 2: 50, 3: 40}[len(r)])
 
 
