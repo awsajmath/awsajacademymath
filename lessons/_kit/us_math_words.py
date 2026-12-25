@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
 """British math and everyday words become US words in every lesson, sheet, tool and assessment (Tim's card, 24 Dec 2026:
-"Yes, change them all"). The word list is WORDS below. One rule for every file, so a line and the key made from it stay the same.
+"Yes, change them all"). The word lists are below. One rule for every file, so a line and the key made from it stay the same.
 
     python3 lessons/_kit/us_math_words.py                 report: changes by kind of file
     python3 lessons/_kit/us_math_words.py --write         change the files
     python3 lessons/_kit/us_math_words.py --check         exit 1 when anything is left
-    python3 lessons/_kit/us_math_words.py --list WORD     every different change that touches WORD
 
 Stay as they are: a word alone in quotes ("k": "jug", "shapes": ["cuboid"]) is the name of a tool or a picture, except in the
 fields in SHOWN; slugs, addresses, class names and code; names of other people's files (White Rose, MW4K, IXL, videos).
@@ -60,6 +59,8 @@ FIRST = [(rx(L + p), n) for p, n in [
     (r'(tick) to tick' + R, lambda m: case(m[1], 'tick mark') + ' to tick mark'),
     (r'(square mark: )right-angled', lambda m: m[1] + 'right angle'),
     (r'(partition) tree', lambda m: case(m[1], 'break-apart') + ' tree'),
+    (r'(divide) a partition that came', lambda m: m[1] + ' parts that came'),
+    (r'(an exchange) partition' + R, lambda m: 'parts from an exchange'),
     (r'((?:we check|correct|the other) )partitions', lambda m: m[1] + 'ways to break apart'),
     (r'(is|are) (\*?)(vertically opposite)(\*?) (?=(?:to )?(?:\d|[a-z]\b|\[))', lambda m: f'{m[1]} {m[2]}vertical to{m[4]} '),
     (r'(vertically opposite)' + R, lambda m: case(m[1], 'vertical angles')),
@@ -68,7 +69,7 @@ FIRST = [(rx(L + p), n) for p, n in [
     (r'(imperial)' + R, lambda m: case(m[1], 'customary')),
     (r'(a|the) lift(?= (?:starts|goes|is|at|to|from|up|down|in)\b|[.,?”"<])', lambda m: ('an' if m[1].lower() == 'a' else m[1]) + ' elevator'),
     (r'(a|A) rubber(?! band)' + R, lambda m: m[1] + 'n eraser')]]
-NOUN = rx(L + r'((?:(?:standard|non-standard|good|best|different|easy|new|second|equal|complete|decimal|two-part|unbundled|many|two|three|\d+|which|the|a|this|each|\w+[’\']s) )+)(partitions?)' + R + r'(?! (?:into|\d))')
+NOUN = rx(L + r'(?<!partner )(?<!student )(?<!child )(?<!person )((?:(?:usual|new|one|both|every|either|exchange|only|flexible|first|last|other|\d-part|standard|non-standard|good|best|different|easy|new|second|equal|complete|decimal|two-part|unbundled|many|two|three|\d+|which|the|a|this|each|\w+[’\']s) )+)(partitions?)' + R + r'(?! (?:into|\d))')
 PRON = rx(L + r'(partition)(s?) (it|them|each|both)' + R)
 PART = [(rx(L + p + R), n) for p, n in [(r'partitioning', 'breaking apart'), (r'partitioned', 'broken apart'), (r'partitions', 'breaks apart'), (r'partition', 'break apart')]]
 OFF = r'(?= (?:each|every|the (?!box|ones|answer)|them\b|it\b|sides?\b|\d+ (?:sides|dots)|as you\b|together\b|off\b))'
@@ -110,9 +111,9 @@ def words(t, slug=''):
             t0 = t
             def mark(m):
                 near = t0[max(0, m.start() - 60):m.end() + 60]
-                return ' check mark' if re.search(r'table|column|\bbox|\bcard|answer|✓|☐|cross|\bYes\b', near) and not re.search(r'number line|ruler|\bcm\b|inch|scale|clock|equal[- ]side', near) else ' tick mark'
+                return ' check mark' if re.search(r'table|column|\bbox|\bcard|answer|✓|☐|\bcross|\bYes\b', near) and not re.search(r'number line|ruler|\bcm\b|inch|scale|clock|equal[- ]side', near) else ' tick mark'
             if f == 'NOUN': t = r.sub(lambda m: m[1].rstrip() + mark(m) + m[3], t)
-            elif f == 'NOUNS': t = r.sub(lambda m: case(m[1], 'check marks' if re.search('✓|cross|[Bb]ox', t0[max(0, m.start() - 40):m.end() + 40]) else 'tick marks'), t)
+            elif f == 'NOUNS': t = r.sub(lambda m: case(m[1], 'check marks' if re.search(r'✓|\bcross|[Bb]ox', t0[max(0, m.start() - 40):m.end() + 40]) else 'tick marks'), t)
             else: t = r.sub(f, t)
     if re.search(r'bracket', t, re.I) and not re.search(r'parenthes|braces|\[ ?\]', t, re.I):
         for r, n in BRACKET: t = r.sub(lambda m: case(m[0], n), t)
@@ -172,7 +173,7 @@ def one(job):
     if u == t: return f, None, []
     if f.endswith('.json') and not f.endswith('regen_matches.json'): json.loads(u)
     log = []
-    if not w or '--list' in sys.argv:
+    if not w:
         A = re.split(r'(?<=[.!?”>])|\\n|(?<=",)', t); B = re.split(r'(?<=[.!?”>])|\\n|(?<=",)', u)
         log = [(x.strip()[-170:], y.strip()[-170:]) for x, y in zip(A, B) if x != y] if len(A) == len(B) else [('?', '?')]
     if w: open(p, 'w', encoding='utf-8').write(u)
