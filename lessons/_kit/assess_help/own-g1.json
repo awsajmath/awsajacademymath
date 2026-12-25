@@ -74700,5 +74700,4581 @@
 ],
 "why": "We can add in any order. 10 is easy to add to."
 }
+},
+"fdee7a1decf5": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Word problems: join and take away</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Lina has 9 beads. Lina gets some more. Now Lina has 15 beads. Find how many beads Lina got.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 96\" width=\"508\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"500.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"254.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">15</text><rect x=\"4.0\" y=\"48\" width=\"300.0\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"154.0\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">9</text><rect x=\"304.0\" y=\"48\" width=\"200.0\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"404.0\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><div class=\"frame\">? = <span class=\"jbox\" data-an=\"6\"><span class=\"jd\"><span class=\"kd ans\">6</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 9 + ? = 15 · ? = 6 beads</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we find how many beads Lina got.</p><h4>Teaching point</h4><p>15 is the whole and 9 is one part. A part is missing, so we count on from 9 to 15: 9 + 6 = 15.</p><h4>How to do it</h4><ol><li>Read it two times. Teacher reads, class says it back.</li><li>Circle 9 and 15.</li><li>Draw a Put together bar. The whole is 15. One part is 9. The other part is the ? box.</li><li>9 and what make 15? Start at 9. Count on to 15.</li><li>So 9 + 6 = 15. Lina got 6 beads.</li></ol><h4>Teacher words</h4><p>“Is the ? on the whole or on a part?”</p><h4>ELL access</h4><p>Students say: “The whole is 15. / A *part* is missing, / so I count on. | 9 + [6] = 15. / Lina got [6] beads.”</p><h4>Tier 2-3 access</h4><p>Smaller:  first. Then the story.</p><h4>Watch for</h4><p>Writing 24 (adds the 2 numbers). Response: “15 is the whole. Is the ? the whole or a part?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 15 cubes: that is the whole.</li><li>Break off 9 cubes: the part we know.</li><li>Count the cubes in the other part: 6.</li></ol><h5>Visual</h5><ol><li>Draw the bar: 15 on top, 9 and ? below.</li><li>Draw a number line. Jump from 9 to 15: 6 jumps.</li></ol><h5>Teacher words</h5><p>“15 is the whole. 9 and what make 15? 9 and 6 make 15.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 15, &quot;parts&quot;: [9, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [9, 15], &quot;jumps&quot;: [[9, 15, &quot;+6&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 9, &quot;frames&quot;: 2, &quot;count2&quot;: 6}]\"></div>",
+"l": "g1-word-problems-join-and-take-away",
+"q": "exit-0",
+"write": {
+"goal": "We find: how many beads Lina got.",
+"steps": [
+"Read it two times. Teacher reads, class says it back.",
+"Circle 9 and 15.",
+"Draw a Put together bar. The whole is 15. One part is 9. The other part is the ? box.",
+"9 and what make 15? Start at 9. Count on to 15.",
+"So 9 + 6 = 15. Lina got 6 beads."
+],
+"why": "A part is missing. We count on from 9 to 15. Check: 9 + 6 = 15.",
+"say": [
+"A part is missing.",
+"9 + 6 = 15.",
+"Lina got 6 beads."
+],
+"answer": "9 + 6 = 15. Lina got 6 beads.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put out 15 counters. This is the whole.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+15,
+"b"
+]
+],
+{
+"lab": "15"
+}
+]
+]
+}
+],
+[
+"Move 9 to one side. This is the part we know.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+9,
+"b"
+]
+],
+{
+"lab": "9"
+}
+],
+[
+"cu",
+[
+[
+6,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"Count the other part. How many?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+9,
+"b"
+]
+],
+{
+"lab": "9"
+}
+],
+[
+"cu",
+[
+[
+6,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+{
+"k": "story",
+"nums": [
+"9",
+"15"
+],
+"q": "Find how many beads Lina got."
+}
+],
+[
+"Draw the bar. The whole is 15. One part is 9.",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+9,
+"9",
+"b"
+],
+[
+6,
+"?",
+"y"
+]
+],
+"top": "15"
+}
+]
+}
+],
+[
+"Start at 9. Jump to 15, 1 at a time. How many jumps?",
+{
+"k": "line",
+"lo": 8,
+"hi": 16,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+],
+[
+11,
+12,
+""
+],
+[
+12,
+13,
+""
+],
+[
+13,
+14,
+""
+],
+[
+14,
+15,
+""
+]
+],
+"ring": [
+9,
+15
+]
+}
+]
+]
+},
+"keep": [
+0,
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+9,
+"9",
+"b"
+],
+[
+6,
+"6",
+"y"
+]
+],
+"top": "15"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"9 + 6 = 15"
+]
+}
+]
+]
+}
+},
+"7b931e25b1b2": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Word problems: join and take away</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Lina has 5 beads. Lina gets some more. Now Lina has 11 beads. Find how many beads Lina got.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 96\" width=\"508\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"500.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"254.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">11</text><rect x=\"4.0\" y=\"48\" width=\"227.3\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"117.6\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">5</text><rect x=\"231.3\" y=\"48\" width=\"272.7\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"367.6\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><div class=\"frame\">? = <span class=\"jbox\" data-an=\"6\"><span class=\"jd\"><span class=\"kd ans\">6</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 5 + ? = 11 · ? = 6 beads</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we find how many beads Lina got.</p><h4>Teaching point</h4><p>11 is the whole and 5 is one part. A part is missing, so we count on from 5 to 11: 5 + 6 = 11.</p><h4>How to do it</h4><ol><li>Read it two times. Teacher reads, class says it back.</li><li>Circle 5 and 11.</li><li>Draw a Put together bar. The whole is 11. One part is 5. The other part is the ? box.</li><li>5 and what make 11? Start at 5. Count on to 11.</li><li>So 5 + 6 = 11. Lina got 6 beads.</li></ol><h4>Teacher words</h4><p>“Is the ? on the whole or on a part?”</p><h4>ELL access</h4><p>Students say: “The whole is 11. / A *part* is missing, / so I count on. | 5 + [6] = 11. / Lina got [6] beads.”</p><h4>Tier 2-3 access</h4><p>Smaller:  first. Then the story.</p><h4>Watch for</h4><p>Writing 16 (adds the 2 numbers). Response: “11 is the whole. Is the ? the whole or a part?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 11 cubes: that is the whole.</li><li>Break off 5 cubes: the part we know.</li><li>Count the cubes in the other part: 6.</li></ol><h5>Visual</h5><ol><li>Draw the bar: 11 on top, 5 and ? below.</li><li>Draw a number line. Jump from 5 to 11: 6 jumps.</li></ol><h5>Teacher words</h5><p>“11 is the whole. 5 and what make 11? 5 and 6 make 11.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 11, &quot;parts&quot;: [5, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [5, 11], &quot;jumps&quot;: [[5, 11, &quot;+6&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 5, &quot;frames&quot;: 2, &quot;count2&quot;: 6}]\"></div>",
+"l": "g1-word-problems-join-and-take-away",
+"q": "exit-0",
+"write": {
+"goal": "We find: how many beads Lina got.",
+"steps": [
+"Read it two times. Teacher reads, class says it back.",
+"Circle 5 and 11.",
+"Draw a Put together bar. The whole is 11. One part is 5. The other part is the ? box.",
+"5 and what make 11? Start at 5. Count on to 11.",
+"So 5 + 6 = 11. Lina got 6 beads."
+],
+"why": "A part is missing. We count on from 5 to 11. Check: 5 + 6 = 11.",
+"say": [
+"A part is missing.",
+"5 + 6 = 11.",
+"Lina got 6 beads."
+],
+"answer": "5 + 6 = 11. Lina got 6 beads.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put out 11 counters. This is the whole.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+11,
+"b"
+]
+],
+{
+"lab": "11"
+}
+]
+]
+}
+],
+[
+"Move 5 to one side. This is the part we know.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+5,
+"b"
+]
+],
+{
+"lab": "5"
+}
+],
+[
+"cu",
+[
+[
+6,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"Count the other part. How many?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+5,
+"b"
+]
+],
+{
+"lab": "5"
+}
+],
+[
+"cu",
+[
+[
+6,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+{
+"k": "story",
+"nums": [
+"5",
+"11"
+],
+"q": "Find how many beads Lina got."
+}
+],
+[
+"Draw the bar. The whole is 11. One part is 5.",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+5,
+"5",
+"b"
+],
+[
+6,
+"?",
+"y"
+]
+],
+"top": "11"
+}
+]
+}
+],
+[
+"Start at 5. Jump to 11, 1 at a time. How many jumps?",
+{
+"k": "line",
+"lo": 4,
+"hi": 12,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+5,
+6,
+""
+],
+[
+6,
+7,
+""
+],
+[
+7,
+8,
+""
+],
+[
+8,
+9,
+""
+],
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+]
+],
+"ring": [
+5,
+11
+]
+}
+]
+]
+},
+"keep": [
+0,
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+5,
+"5",
+"b"
+],
+[
+6,
+"6",
+"y"
+]
+],
+"top": "11"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"5 + 6 = 11"
+]
+}
+]
+]
+}
+},
+"a9900dee7f70": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Word problems: join and take away</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Lina has 9 beads. Lina gets some more. Now Lina has 15 beads. Find how many beads Lina got.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 96\" width=\"508\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"500.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"254.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">15</text><rect x=\"4.0\" y=\"48\" width=\"300.0\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"154.0\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">9</text><rect x=\"304.0\" y=\"48\" width=\"200.0\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"404.0\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><div class=\"frame\">? = <span class=\"jbox\" data-an=\"6\"><span class=\"jd\"><span class=\"kd ans\">6</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 9 + ? = 15 · ? = 6 beads</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we find how many beads Lina got.</p><h4>Teaching point</h4><p>15 is the whole and 9 is one part. A part is missing, so we count on from 9 to 15: 9 + 6 = 15.</p><h4>How to do it</h4><ol><li>Read it two times. Teacher reads, class says it back.</li><li>Circle 9 and 15.</li><li>Draw a Put together bar. The whole is 15. One part is 9. The other part is the ? box.</li><li>9 and what make 15? Start at 9. Count on to 15.</li><li>So 9 + 6 = 15. Lina got 6 beads.</li></ol><h4>Teacher words</h4><p>“Is the ? on the whole or on a part?”</p><h4>ELL access</h4><p>Students say: “The whole is 15. / A *part* is missing, / so I count on. | 9 + [6] = 15. / Lina got [6] beads.”</p><h4>Tier 2-3 access</h4><p>Smaller:  first. Then the story.</p><h4>Watch for</h4><p>Writing 24 (adds the 2 numbers). Response: “15 is the whole. Is the ? the whole or a part?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 15 cubes: that is the whole.</li><li>Break off 9 cubes: the part we know.</li><li>Count the cubes in the other part: 6.</li></ol><h5>Visual</h5><ol><li>Draw the bar: 15 on top, 9 and ? below.</li><li>Draw a number line. Jump from 9 to 15: 6 jumps.</li></ol><h5>Teacher words</h5><p>“15 is the whole. 9 and what make 15? 9 and 6 make 15.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 15, &quot;parts&quot;: [9, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [9, 15], &quot;jumps&quot;: [[9, 15, &quot;+6&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 9, &quot;frames&quot;: 2, &quot;count2&quot;: 6}]\"></div>",
+"l": "g1-word-problems-join-and-take-away",
+"q": "exit-0",
+"write": {
+"goal": "We find: how many beads Lina got.",
+"steps": [
+"Read it two times. Teacher reads, class says it back.",
+"Circle 9 and 15.",
+"Draw a Put together bar. The whole is 15. One part is 9. The other part is the ? box.",
+"9 and what make 15? Start at 9. Count on to 15.",
+"So 9 + 6 = 15. Lina got 6 beads."
+],
+"why": "A part is missing. We count on from 9 to 15. Check: 9 + 6 = 15.",
+"say": [
+"A part is missing.",
+"9 + 6 = 15.",
+"Lina got 6 beads."
+],
+"answer": "9 + 6 = 15. Lina got 6 beads.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put out 15 counters. This is the whole.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+15,
+"b"
+]
+],
+{
+"lab": "15"
+}
+]
+]
+}
+],
+[
+"Move 9 to one side. This is the part we know.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+9,
+"b"
+]
+],
+{
+"lab": "9"
+}
+],
+[
+"cu",
+[
+[
+6,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"Count the other part. How many?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+9,
+"b"
+]
+],
+{
+"lab": "9"
+}
+],
+[
+"cu",
+[
+[
+6,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+{
+"k": "story",
+"nums": [
+"9",
+"15"
+],
+"q": "Find how many beads Lina got."
+}
+],
+[
+"Draw the bar. The whole is 15. One part is 9.",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+9,
+"9",
+"b"
+],
+[
+6,
+"?",
+"y"
+]
+],
+"top": "15"
+}
+]
+}
+],
+[
+"Start at 9. Jump to 15, 1 at a time. How many jumps?",
+{
+"k": "line",
+"lo": 8,
+"hi": 16,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+],
+[
+11,
+12,
+""
+],
+[
+12,
+13,
+""
+],
+[
+13,
+14,
+""
+],
+[
+14,
+15,
+""
+]
+],
+"ring": [
+9,
+15
+]
+}
+]
+]
+},
+"keep": [
+0,
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+9,
+"9",
+"b"
+],
+[
+6,
+"6",
+"y"
+]
+],
+"top": "15"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"9 + 6 = 15"
+]
+}
+]
+]
+}
+},
+"06457955d5ce": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Word problems: join and take away</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Dana has 17 pencils. Dana gives away 9 pencils. Find how many pencils are left.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 96\" width=\"508\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"500.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"254.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">17</text><rect x=\"4.0\" y=\"48\" width=\"264.7\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"136.4\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">9</text><rect x=\"268.7\" y=\"48\" width=\"235.3\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"386.4\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><div class=\"frame\">? = <span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 17 − 9 = 8 pencils</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we find how many pencils Dana has left.</p><h4>Teaching point</h4><p>17 is the whole and 9 is one part. A part is missing, so we subtract: 17 − 9 = 8.</p><h4>How to do it</h4><ol><li>Read it two times. Teacher reads, class says it back.</li><li>Circle 17 and 9.</li><li>Draw a Take away bar. The whole is 17. One part is 9. The other part is the ? box.</li><li>Take the part from the whole: 17 − 9.</li><li>So 17 − 9 = 8. Dana has 8 pencils left.</li></ol><h4>Teacher words</h4><p>“Is the ? on the whole or on a part?”</p><h4>ELL access</h4><p>Students say: “The whole is 17. / A *part* is missing, / so I subtract. | 17 − 9 = [8]. / Dana has [8] pencils left.”</p><h4>Tier 2-3 access</h4><p>Smaller:  first. Then the story.</p><h4>Watch for</h4><p>Writing 26 (adds the 2 numbers). Response: “17 is the whole. Is the ? the whole or a part?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 17 cubes: that is the whole.</li><li>Break off 9 cubes: the part we know.</li><li>Count the cubes in the other part: 8.</li></ol><h5>Visual</h5><ol><li>Draw the bar: 17 on top, 9 and ? below.</li><li>Draw a number line. Jump from 9 to 17: 8 jumps.</li></ol><h5>Teacher words</h5><p>“17 is the whole. 9 and what make 17? 9 and 8 make 17.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 17, &quot;parts&quot;: [9, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [9, 17], &quot;jumps&quot;: [[9, 17, &quot;+8&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 9, &quot;frames&quot;: 2, &quot;count2&quot;: 8}]\"></div>",
+"l": "g1-word-problems-join-and-take-away",
+"q": "youdo-1",
+"write": {
+"goal": "We find: how many pencils Dana has left.",
+"steps": [
+"Read it two times. Teacher reads, class says it back.",
+"Circle 17 and 9.",
+"Draw a Take away bar. The whole is 17. One part is 9. The other part is the ? box.",
+"Take the part from the whole: 17 − 9.",
+"So 17 − 9 = 8. Dana has 8 pencils left."
+],
+"why": "A part is missing. We take the part we know from the whole. Check: 9 + 8 = 17.",
+"say": [
+"A part is missing.",
+"17 − 9 = 8.",
+"Dana has 8 pencils left."
+],
+"answer": "17 − 9 = 8. Dana has 8 pencils left."
+}
+},
+"3aad7bea06a6": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Word problems: join and take away</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Dana has 17 pencils. Dana gives away 9 pencils. Find how many pencils are left.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 96\" width=\"508\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"500.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"254.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">17</text><rect x=\"4.0\" y=\"48\" width=\"264.7\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"136.4\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">9</text><rect x=\"268.7\" y=\"48\" width=\"235.3\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"386.4\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><div class=\"frame\">? = <span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 17 − 9 = 8 pencils</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we find how many pencils Dana has left.</p><h4>Teaching point</h4><p>17 is the whole and 9 is one part. A part is missing, so we subtract: 17 − 9 = 8.</p><h4>How to do it</h4><ol><li>Read it two times. Teacher reads, class says it back.</li><li>Circle 17 and 9.</li><li>Draw a Take away bar. The whole is 17. One part is 9. The other part is the ? box.</li><li>Take the part from the whole: 17 − 9.</li><li>So 17 − 9 = 8. Dana has 8 pencils left.</li></ol><h4>Teacher words</h4><p>“Is the ? on the whole or on a part?”</p><h4>ELL access</h4><p>Students say: “The whole is 17. / A *part* is missing, / so I subtract. | 17 − 9 = [8]. / Dana has [8] pencils left.”</p><h4>Tier 2-3 access</h4><p>Smaller:  first. Then the story.</p><h4>Watch for</h4><p>Writing 26 (adds the 2 numbers). Response: “17 is the whole. Is the ? the whole or a part?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 17 cubes: that is the whole.</li><li>Break off 9 cubes: the part we know.</li><li>Count the cubes in the other part: 8.</li></ol><h5>Visual</h5><ol><li>Draw the bar: 17 on top, 9 and ? below.</li><li>Draw a number line. Jump from 9 to 17: 8 jumps.</li></ol><h5>Teacher words</h5><p>“17 is the whole. 9 and what make 17? 9 and 8 make 17.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 17, &quot;parts&quot;: [9, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [9, 17], &quot;jumps&quot;: [[9, 17, &quot;+8&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 9, &quot;frames&quot;: 2, &quot;count2&quot;: 8}]\"></div>",
+"l": "g1-word-problems-join-and-take-away",
+"q": "youdo-1",
+"write": {
+"goal": "We find: how many pencils Dana has left.",
+"steps": [
+"Read it two times. Teacher reads, class says it back.",
+"Circle 17 and 9.",
+"Draw a Take away bar. The whole is 17. One part is 9. The other part is the ? box.",
+"Take the part from the whole: 17 − 9.",
+"So 17 − 9 = 8. Dana has 8 pencils left."
+],
+"why": "A part is missing. We take the part we know from the whole. Check: 9 + 8 = 17.",
+"say": [
+"A part is missing.",
+"17 − 9 = 8.",
+"Dana has 8 pencils left."
+],
+"answer": "17 − 9 = 8. Dana has 8 pencils left."
+}
+},
+"5ee41272a814": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Word problems: join and take away</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Some cups are on a table. Hamad takes 6 cups. Now 8 cups are on the table. Find how many cups there were at first.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 96\" width=\"508\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"500.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"254.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"4.0\" y=\"48\" width=\"214.3\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"111.1\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">6</text><rect x=\"218.3\" y=\"48\" width=\"285.7\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"361.1\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">8</text></svg></div><div class=\"frame\">? = <span class=\"jbox\" data-an=\"14\"><span class=\"jd\"><span class=\"kd ans\">1</span></span><span class=\"jd\"><span class=\"kd ans\">4</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: ? − 6 = 8 · ? = 14 cups</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we find how many cups there were at first.</p><h4>Teaching point</h4><p>6 went away and 8 are left. The whole at first is missing, so we add the parts: 8 + 6 = 14.</p><h4>How to do it</h4><ol><li>Read it two times. Teacher reads, class says it back.</li><li>Circle 6 and 8.</li><li>Draw a Take away bar. The parts are 6 and 8. The whole at first is the ? box.</li><li>Add the parts: 8 + 6.</li><li>Start at 8. Count on 6.</li><li>So 14 − 6 = 8. There were 14 cups at first.</li></ol><h4>Teacher words</h4><p>“Is the ? on the whole or on a part?”</p><h4>ELL access</h4><p>Students say: “The parts are 6 and 8. / The *whole* is missing, / so I add. | 8 + 6 = [14]. / There were [14] cups at first.”</p><h4>Tier 2-3 access</h4><p>Smaller:  first. Then the story.</p><h4>Watch for</h4><p>Writing 2 (takes away). Response: “We need all of them at first. The whole is missing. Add.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 6 red cubes and a tower of 8 yellow cubes.</li><li>Put the 2 towers together: that is the whole.</li><li>Count all the cubes: 14.</li></ol><h5>Visual</h5><ol><li>Draw the bar: ? on top, 6 and 8 below.</li><li>Start at 8 on a number line. Jump 6 to 14.</li></ol><h5>Teacher words</h5><p>“The parts are 6 and 8. The whole is missing, so add: 8 + 6 = 14.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [6, 8]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [8], &quot;jumps&quot;: [[8, 14, &quot;+6&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8, &quot;frames&quot;: 2, &quot;count2&quot;: 6}]\"></div>",
+"l": "g1-word-problems-join-and-take-away",
+"q": "exit-1",
+"write": {
+"goal": "We find: how many cups there were at first.",
+"steps": [
+"Read it two times. Teacher reads, class says it back.",
+"Circle 6 and 8.",
+"Draw a Take away bar. The parts are 6 and 8. The whole at first is the ? box.",
+"Add the parts: 8 + 6.",
+"Start at 8. Count on 6.",
+"So 14 − 6 = 8. There were 14 cups at first."
+],
+"why": "The whole is missing. We add the parts. Check: 14 − 8 = 6.",
+"say": [
+"The whole is missing.",
+"8 + 6 = 14.",
+"There were 14 cups at first."
+],
+"answer": "14 − 6 = 8. There were 14 cups at first.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put 6 blue counters. This is one part.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+6,
+"b"
+]
+],
+{
+"lab": "6"
+}
+]
+]
+}
+],
+[
+"Put 8 yellow counters. This is the other part.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+6,
+"b"
+]
+],
+{
+"lab": "6"
+}
+],
+[
+"cu",
+[
+[
+8,
+"y"
+]
+],
+{
+"lab": "8"
+}
+],
+{
+"gap": 40
+}
+]
+]
+}
+],
+[
+"Put the 2 parts together. How many in all?",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+6,
+"b"
+],
+[
+8,
+"y"
+]
+],
+{
+"lab": "?"
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+{
+"k": "story",
+"nums": [
+"6",
+"8"
+],
+"q": "Find how many cups there were at first."
+}
+],
+[
+"Draw the bar. The ? is on the whole.",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+6,
+"6",
+"b"
+],
+[
+8,
+"8",
+"y"
+]
+],
+"top": "?"
+}
+]
+}
+],
+[
+"Add the parts. 8 + 6 = ?",
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+6,
+"6",
+"b"
+],
+[
+8,
+"8",
+"y"
+]
+],
+"top": "?"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"8 + 6 = ?"
+]
+}
+]
+],
+[
+"Start at 8. Count on 6. Where do we stop?",
+{
+"k": "line",
+"lo": 7,
+"hi": 15,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+8,
+9,
+"1"
+],
+[
+9,
+10,
+"2"
+],
+[
+10,
+11,
+"3"
+],
+[
+11,
+12,
+"4"
+],
+[
+12,
+13,
+"5"
+],
+[
+13,
+14,
+"6"
+]
+],
+"ring": [
+8
+],
+"ask": [
+14
+]
+}
+]
+]
+},
+"keep": [
+0,
+0,
+1,
+2,
+3,
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+6,
+"6",
+"b"
+],
+[
+8,
+"8",
+"y"
+]
+],
+"top": "14"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"14 − 6 = 8"
+]
+}
+]
+]
+}
+},
+"4acc768f702e": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Word problems: join and take away</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">9 ducks are on the pond. 3 more ducks come. Find how many ducks are on the pond now.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 96\" width=\"508\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"500.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"254.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"4.0\" y=\"48\" width=\"375.0\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"191.5\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">9</text><rect x=\"379.0\" y=\"48\" width=\"125.0\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"441.5\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">3</text></svg></div><div class=\"frame\">? = <span class=\"jbox\" data-an=\"12\"><span class=\"jd\"><span class=\"kd ans\">1</span></span><span class=\"jd\"><span class=\"kd ans\">2</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 9 + 3 = 12 ducks</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we find how many ducks are on the pond now.</p><h4>Teaching point</h4><p>The parts are 9 and 3. The whole is missing, so we add the parts: 9 + 3 = 12.</p><h4>How to do it</h4><ol><li>Read it two times. Teacher reads, class says it back.</li><li>Circle 9 and 3.</li><li>Draw a Put together bar. The parts are 9 and 3. The whole is the ? box.</li><li>Add the parts: 9 + 3.</li><li>Start at 9. Count on 3.</li><li>So 9 + 3 = 12. There are 12 ducks on the pond now.</li></ol><h4>Teacher words</h4><p>“Is the ? on the whole or on a part?”</p><h4>ELL access</h4><p>Students say: “The parts are 9 and 3. / The *whole* is missing, / so I add. | 9 + 3 = [12]. / There are [12] ducks / on the pond now.”</p><h4>Tier 2-3 access</h4><p>Smaller:  first. Then the story.</p><h4>Watch for</h4><p>Writing 6 (takes away). Response: “The whole is missing. Add.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 9 red cubes and a tower of 3 yellow cubes.</li><li>Put the 2 towers together: that is the whole.</li><li>Count all the cubes: 12.</li></ol><h5>Visual</h5><ol><li>Draw the bar: ? on top, 9 and 3 below.</li><li>Start at 9 on a number line. Jump 3 to 12.</li></ol><h5>Teacher words</h5><p>“The parts are 9 and 3. The whole is missing, so add: 9 + 3 = 12.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [9, 3]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [9], &quot;jumps&quot;: [[9, 12, &quot;+3&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 9, &quot;frames&quot;: 2, &quot;count2&quot;: 3}]\"></div>",
+"l": "g1-word-problems-join-and-take-away",
+"q": "youdo-0",
+"write": {
+"goal": "We find: how many ducks are on the pond now.",
+"steps": [
+"Read it two times. Teacher reads, class says it back.",
+"Circle 9 and 3.",
+"Draw a Put together bar. The parts are 9 and 3. The whole is the ? box.",
+"Add the parts: 9 + 3.",
+"Start at 9. Count on 3.",
+"So 9 + 3 = 12. There are 12 ducks on the pond now."
+],
+"why": "The whole is missing. We add the parts. Check: 12 − 3 = 9.",
+"say": [
+"The whole is missing.",
+"9 + 3 = 12.",
+"There are 12 ducks on the pond now."
+],
+"answer": "9 + 3 = 12. There are 12 ducks on the pond now."
+}
+},
+"bc4fde110b66": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Word problems: how many more, how many fewer</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Ali has 12 marbles. Maryam has 9 marbles. Find how many more marbles Ali has than Maryam.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 456 126\" width=\"456\" height=\"126\"><text x=\"4\" y=\"36.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"20\">Maryam</text><rect x=\"90.0\" y=\"4\" width=\"270.0\" height=\"50\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"225.0\" y=\"37.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">9</text><text x=\"4\" y=\"102.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"20\">Ali</text><rect x=\"90.0\" y=\"70\" width=\"360.0\" height=\"50\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"270.0\" y=\"103.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">12</text><rect x=\"360.0\" y=\"4\" width=\"90.0\" height=\"50\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"405.0\" y=\"37.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><div class=\"frame\">? = <span class=\"jbox\" data-an=\"3\"><span class=\"jd\"><span class=\"kd ans\">3</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 12 − 9 = 3 more marbles</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we find how many more marbles Ali has than Maryam.</p><h4>Teaching point</h4><p>The bars start together. The extra piece of the long bar is the difference: 12 − 9 = 3.</p><h4>How to do it</h4><ol><li>Read it two times. Teacher reads, class says it back.</li><li>Circle 12 and 9.</li><li>Draw a Compare bar: 2 bars that start together. Ali: 12. Maryam: 9. The extra piece of the long bar is the ? box.</li><li>Find the difference: 12 − 9.</li><li>So 12 − 9 = 3. Ali has 3 more marbles than Maryam.</li></ol><h4>Teacher words</h4><p>“Who has more? Which bar is longer?”</p><h4>ELL access</h4><p>Students say: “The bars start together. / The *extra piece* / is the difference. | 12 − 9 = [3]. / Ali has [3] more marbles than Maryam.”</p><h4>Tier 2-3 access</h4><p>Smaller:  first. Then the story.</p><h4>Watch for</h4><p>Writing 21 (adds). Response: “The question is about the extra piece. Subtract.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 9 cubes (Maryam) and a tower of 12 cubes (Ali).</li><li>Stand them side by side. Line up the bottoms.</li><li>Count the extra cubes: 3.</li></ol><h5>Visual</h5><ol><li>Draw 2 bars that start together: 9 and 12.</li><li>Count on from 9 to 12: 3.</li></ol><h5>Teacher words</h5><p>“The extra piece is the difference: 12 − 9 = 3.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Maryam&quot;, &quot;value&quot;: 9}, {&quot;label&quot;: &quot;Ali&quot;, &quot;value&quot;: 12}], &quot;diff&quot;: &quot;?&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [9, 12], &quot;jumps&quot;: [[9, 12, &quot;+3&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 9, &quot;frames&quot;: 2, &quot;count2&quot;: 3}]\"></div>",
+"l": "g1-word-problems-how-many-more-how-many-fewer",
+"q": "exit-0",
+"write": {
+"goal": "We find: how many more marbles Ali has than Maryam.",
+"steps": [
+"Read it two times. Teacher reads, class says it back.",
+"Circle 12 and 9.",
+"Draw a Compare bar: 2 bars that start together. Ali: 12. Maryam: 9. The extra piece of the long bar is the ? box.",
+"Find the difference: 12 − 9.",
+"So 12 − 9 = 3. Ali has 3 more marbles than Maryam."
+],
+"why": "The extra piece of the long bar is the difference. Check: 9 + 3 = 12.",
+"say": [
+"I find the extra piece.",
+"12 − 9 = 3.",
+"Ali has 3 more marbles than Maryam."
+],
+"answer": "12 − 9 = 3. Ali has 3 more marbles than Maryam.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put 12 cubes in a row for Ali.",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Ali 12",
+"parts": [
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+]
+]
+}
+]
+}
+],
+[
+"Put 9 cubes under them for Maryam. Start at the same place.",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Ali 12",
+"parts": [
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+]
+]
+},
+{
+"lab": "Maryam 9",
+"parts": [
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+]
+]
+}
+]
+}
+],
+[
+"Match them 1 with 1. How many cubes have no partner?",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Ali",
+"parts": [
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+]
+]
+},
+{
+"lab": "Maryam",
+"parts": [
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+]
+]
+}
+]
+}
+]
+],
+"see": [
+[
+"Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+{
+"k": "story",
+"nums": [
+"12",
+"9"
+],
+"q": "Find how many more marbles Ali has than Maryam."
+}
+],
+[
+"Draw 2 bars that start together. The extra piece is the ?.",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Ali",
+"parts": [
+[
+12,
+"12",
+"b"
+]
+]
+},
+{
+"lab": "Maryam",
+"parts": [
+[
+9,
+"9",
+"g"
+],
+[
+3,
+"?",
+"y"
+]
+]
+}
+]
+}
+],
+[
+"Count on from 9 to 12. How many jumps?",
+{
+"k": "line",
+"lo": 8,
+"hi": 13,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+],
+[
+11,
+12,
+""
+]
+],
+"ring": [
+9,
+12
+]
+}
+]
+]
+},
+"keep": [
+0,
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Ali",
+"parts": [
+[
+12,
+"12",
+"b"
+]
+]
+},
+{
+"lab": "Maryam",
+"parts": [
+[
+9,
+"9",
+"g"
+],
+[
+3,
+"3",
+"y"
+]
+]
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"12 − 9 = 3"
+]
+}
+]
+]
+}
+},
+"3a622d9e02e9": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Word problems: how many more, how many fewer</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Ali has 11 marbles. Maryam has 3 marbles. Find how many more marbles Ali has than Maryam.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 456 126\" width=\"456\" height=\"126\"><text x=\"4\" y=\"36.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"20\">Maryam</text><rect x=\"90.0\" y=\"4\" width=\"98.2\" height=\"50\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"139.1\" y=\"37.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"4\" y=\"102.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"20\">Ali</text><rect x=\"90.0\" y=\"70\" width=\"360.0\" height=\"50\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"270.0\" y=\"103.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">11</text><rect x=\"188.2\" y=\"4\" width=\"261.8\" height=\"50\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"319.1\" y=\"37.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><div class=\"frame\">? = <span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 11 − 3 = 8 more marbles</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we find how many more marbles Ali has than Maryam.</p><h4>Teaching point</h4><p>The bars start together. The extra piece of the long bar is the difference: 11 − 3 = 8.</p><h4>How to do it</h4><ol><li>Read it two times. Teacher reads, class says it back.</li><li>Circle 11 and 3.</li><li>Draw a Compare bar: 2 bars that start together. Ali: 11. Maryam: 3. The extra piece of the long bar is the ? box.</li><li>Find the difference: 11 − 3.</li><li>So 11 − 3 = 8. Ali has 8 more marbles than Maryam.</li></ol><h4>Teacher words</h4><p>“Who has more? Which bar is longer?”</p><h4>ELL access</h4><p>Students say: “The bars start together. / The *extra piece* / is the difference. | 11 − 3 = [8]. / Ali has [8] more marbles than Maryam.”</p><h4>Tier 2-3 access</h4><p>Smaller:  first. Then the story.</p><h4>Watch for</h4><p>Writing 14 (adds). Response: “The question is about the extra piece. Subtract.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 3 cubes (Maryam) and a tower of 11 cubes (Ali).</li><li>Stand them side by side. Line up the bottoms.</li><li>Count the extra cubes: 8.</li></ol><h5>Visual</h5><ol><li>Draw 2 bars that start together: 3 and 11.</li><li>Count on from 3 to 11: 8.</li></ol><h5>Teacher words</h5><p>“The extra piece is the difference: 11 − 3 = 8.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Maryam&quot;, &quot;value&quot;: 3}, {&quot;label&quot;: &quot;Ali&quot;, &quot;value&quot;: 11}], &quot;diff&quot;: &quot;?&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [3, 11], &quot;jumps&quot;: [[3, 11, &quot;+8&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 3, &quot;frames&quot;: 2, &quot;count2&quot;: 8}]\"></div>",
+"l": "g1-word-problems-how-many-more-how-many-fewer",
+"q": "exit-0",
+"write": {
+"goal": "We find: how many more marbles Ali has than Maryam.",
+"steps": [
+"Read it two times. Teacher reads, class says it back.",
+"Circle 11 and 3.",
+"Draw a Compare bar: 2 bars that start together. Ali: 11. Maryam: 3. The extra piece of the long bar is the ? box.",
+"Find the difference: 11 − 3.",
+"So 11 − 3 = 8. Ali has 8 more marbles than Maryam."
+],
+"why": "The extra piece of the long bar is the difference. Check: 3 + 8 = 11.",
+"say": [
+"I find the extra piece.",
+"11 − 3 = 8.",
+"Ali has 8 more marbles than Maryam."
+],
+"answer": "11 − 3 = 8. Ali has 8 more marbles than Maryam.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put 11 cubes in a row for Ali.",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Ali 11",
+"parts": [
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+]
+]
+}
+]
+}
+],
+[
+"Put 3 cubes under them for Maryam. Start at the same place.",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Ali 11",
+"parts": [
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+]
+]
+},
+{
+"lab": "Maryam 3",
+"parts": [
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+]
+]
+}
+]
+}
+],
+[
+"Match them 1 with 1. How many cubes have no partner?",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Ali",
+"parts": [
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+]
+]
+},
+{
+"lab": "Maryam",
+"parts": [
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+]
+]
+}
+]
+}
+]
+],
+"see": [
+[
+"Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+{
+"k": "story",
+"nums": [
+"11",
+"3"
+],
+"q": "Find how many more marbles Ali has than Maryam."
+}
+],
+[
+"Draw 2 bars that start together. The extra piece is the ?.",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Ali",
+"parts": [
+[
+11,
+"11",
+"b"
+]
+]
+},
+{
+"lab": "Maryam",
+"parts": [
+[
+3,
+"3",
+"g"
+],
+[
+8,
+"?",
+"y"
+]
+]
+}
+]
+}
+],
+[
+"Count on from 3 to 11. How many jumps?",
+{
+"k": "line",
+"lo": 2,
+"hi": 12,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+3,
+4,
+""
+],
+[
+4,
+5,
+""
+],
+[
+5,
+6,
+""
+],
+[
+6,
+7,
+""
+],
+[
+7,
+8,
+""
+],
+[
+8,
+9,
+""
+],
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+]
+],
+"ring": [
+3,
+11
+]
+}
+]
+]
+},
+"keep": [
+0,
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Ali",
+"parts": [
+[
+11,
+"11",
+"b"
+]
+]
+},
+{
+"lab": "Maryam",
+"parts": [
+[
+3,
+"3",
+"g"
+],
+[
+8,
+"8",
+"y"
+]
+]
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"11 − 3 = 8"
+]
+}
+]
+]
+}
+},
+"646696f80eb6": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Word problems: how many more, how many fewer</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Ali has 12 marbles. Maryam has 9 marbles. Find how many more marbles Ali has than Maryam.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 456 126\" width=\"456\" height=\"126\"><text x=\"4\" y=\"36.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"20\">Maryam</text><rect x=\"90.0\" y=\"4\" width=\"270.0\" height=\"50\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"225.0\" y=\"37.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">9</text><text x=\"4\" y=\"102.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"20\">Ali</text><rect x=\"90.0\" y=\"70\" width=\"360.0\" height=\"50\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"270.0\" y=\"103.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">12</text><rect x=\"360.0\" y=\"4\" width=\"90.0\" height=\"50\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"405.0\" y=\"37.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><div class=\"frame\">? = <span class=\"jbox\" data-an=\"3\"><span class=\"jd\"><span class=\"kd ans\">3</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 12 − 9 = 3 more marbles</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we find how many more marbles Ali has than Maryam.</p><h4>Teaching point</h4><p>The bars start together. The extra piece of the long bar is the difference: 12 − 9 = 3.</p><h4>How to do it</h4><ol><li>Read it two times. Teacher reads, class says it back.</li><li>Circle 12 and 9.</li><li>Draw a Compare bar: 2 bars that start together. Ali: 12. Maryam: 9. The extra piece of the long bar is the ? box.</li><li>Find the difference: 12 − 9.</li><li>So 12 − 9 = 3. Ali has 3 more marbles than Maryam.</li></ol><h4>Teacher words</h4><p>“Who has more? Which bar is longer?”</p><h4>ELL access</h4><p>Students say: “The bars start together. / The *extra piece* / is the difference. | 12 − 9 = [3]. / Ali has [3] more marbles than Maryam.”</p><h4>Tier 2-3 access</h4><p>Smaller:  first. Then the story.</p><h4>Watch for</h4><p>Writing 21 (adds). Response: “The question is about the extra piece. Subtract.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 9 cubes (Maryam) and a tower of 12 cubes (Ali).</li><li>Stand them side by side. Line up the bottoms.</li><li>Count the extra cubes: 3.</li></ol><h5>Visual</h5><ol><li>Draw 2 bars that start together: 9 and 12.</li><li>Count on from 9 to 12: 3.</li></ol><h5>Teacher words</h5><p>“The extra piece is the difference: 12 − 9 = 3.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Maryam&quot;, &quot;value&quot;: 9}, {&quot;label&quot;: &quot;Ali&quot;, &quot;value&quot;: 12}], &quot;diff&quot;: &quot;?&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [9, 12], &quot;jumps&quot;: [[9, 12, &quot;+3&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 9, &quot;frames&quot;: 2, &quot;count2&quot;: 3}]\"></div>",
+"l": "g1-word-problems-how-many-more-how-many-fewer",
+"q": "exit-0",
+"write": {
+"goal": "We find: how many more marbles Ali has than Maryam.",
+"steps": [
+"Read it two times. Teacher reads, class says it back.",
+"Circle 12 and 9.",
+"Draw a Compare bar: 2 bars that start together. Ali: 12. Maryam: 9. The extra piece of the long bar is the ? box.",
+"Find the difference: 12 − 9.",
+"So 12 − 9 = 3. Ali has 3 more marbles than Maryam."
+],
+"why": "The extra piece of the long bar is the difference. Check: 9 + 3 = 12.",
+"say": [
+"I find the extra piece.",
+"12 − 9 = 3.",
+"Ali has 3 more marbles than Maryam."
+],
+"answer": "12 − 9 = 3. Ali has 3 more marbles than Maryam.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put 12 cubes in a row for Ali.",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Ali 12",
+"parts": [
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+]
+]
+}
+]
+}
+],
+[
+"Put 9 cubes under them for Maryam. Start at the same place.",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Ali 12",
+"parts": [
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+]
+]
+},
+{
+"lab": "Maryam 9",
+"parts": [
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+]
+]
+}
+]
+}
+],
+[
+"Match them 1 with 1. How many cubes have no partner?",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Ali",
+"parts": [
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+]
+]
+},
+{
+"lab": "Maryam",
+"parts": [
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+]
+]
+}
+]
+}
+]
+],
+"see": [
+[
+"Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+{
+"k": "story",
+"nums": [
+"12",
+"9"
+],
+"q": "Find how many more marbles Ali has than Maryam."
+}
+],
+[
+"Draw 2 bars that start together. The extra piece is the ?.",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Ali",
+"parts": [
+[
+12,
+"12",
+"b"
+]
+]
+},
+{
+"lab": "Maryam",
+"parts": [
+[
+9,
+"9",
+"g"
+],
+[
+3,
+"?",
+"y"
+]
+]
+}
+]
+}
+],
+[
+"Count on from 9 to 12. How many jumps?",
+{
+"k": "line",
+"lo": 8,
+"hi": 13,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+],
+[
+11,
+12,
+""
+]
+],
+"ring": [
+9,
+12
+]
+}
+]
+]
+},
+"keep": [
+0,
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Ali",
+"parts": [
+[
+12,
+"12",
+"b"
+]
+]
+},
+{
+"lab": "Maryam",
+"parts": [
+[
+9,
+"9",
+"g"
+],
+[
+3,
+"3",
+"y"
+]
+]
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"12 − 9 = 3"
+]
+}
+]
+]
+}
+},
+"5397da426ce2": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Word problems: how many more, how many fewer</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">There are 11 apples and 6 oranges. Find how many fewer oranges there are than apples.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 467 126\" width=\"467\" height=\"126\"><text x=\"4\" y=\"36.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"20\">Oranges</text><rect x=\"101.0\" y=\"4\" width=\"196.4\" height=\"50\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"199.2\" y=\"37.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"4\" y=\"102.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"20\">Apples</text><rect x=\"101.0\" y=\"70\" width=\"360.0\" height=\"50\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"281.0\" y=\"103.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">11</text><rect x=\"297.4\" y=\"4\" width=\"163.6\" height=\"50\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"379.2\" y=\"37.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><div class=\"frame\">? = <span class=\"jbox\" data-an=\"5\"><span class=\"jd\"><span class=\"kd ans\">5</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 11 − 6 = 5 fewer oranges</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we find how many fewer oranges there are than apples.</p><h4>Teaching point</h4><p>The bars start together. The extra piece of the long bar is the difference: 11 − 6 = 5.</p><h4>How to do it</h4><ol><li>Read it two times. Teacher reads, class says it back.</li><li>Circle 11 and 6.</li><li>Draw a Compare bar: 2 bars that start together. Apples: 11. Oranges: 6. The extra piece of the long bar is the ? box.</li><li>Find the difference: 11 − 6.</li><li>So 11 − 6 = 5. There are 5 fewer oranges than apples.</li></ol><h4>Teacher words</h4><p>“Who has more? Which bar is longer?”</p><h4>ELL access</h4><p>Students say: “The bars start together. / The *extra piece* / is the difference. | 11 − 6 = [5]. / There are [5] fewer oranges than apples.”</p><h4>Tier 2-3 access</h4><p>Smaller:  first. Then the story.</p><h4>Watch for</h4><p>Writing 17 (adds). Response: “The question is about the extra piece. Subtract.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 6 cubes (Oranges) and a tower of 11 cubes (Apples).</li><li>Stand them side by side. Line up the bottoms.</li><li>Count the extra cubes: 5.</li></ol><h5>Visual</h5><ol><li>Draw 2 bars that start together: 6 and 11.</li><li>Count on from 6 to 11: 5.</li></ol><h5>Teacher words</h5><p>“The extra piece is the difference: 11 − 6 = 5.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Oranges&quot;, &quot;value&quot;: 6}, {&quot;label&quot;: &quot;Apples&quot;, &quot;value&quot;: 11}], &quot;diff&quot;: &quot;?&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [6, 11], &quot;jumps&quot;: [[6, 11, &quot;+5&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 6, &quot;frames&quot;: 2, &quot;count2&quot;: 5}]\"></div>",
+"l": "g1-word-problems-how-many-more-how-many-fewer",
+"q": "youdo-5",
+"write": {
+"goal": "We find: how many fewer oranges there are than apples.",
+"steps": [
+"Read it two times. Teacher reads, class says it back.",
+"Circle 11 and 6.",
+"Draw a Compare bar: 2 bars that start together. Apples: 11. Oranges: 6. The extra piece of the long bar is the ? box.",
+"Find the difference: 11 − 6.",
+"So 11 − 6 = 5. There are 5 fewer oranges than apples."
+],
+"why": "The extra piece of the long bar is the difference. Check: 6 + 5 = 11.",
+"say": [
+"I find the extra piece.",
+"11 − 6 = 5.",
+"There are 5 fewer oranges than apples."
+],
+"answer": "11 − 6 = 5. There are 5 fewer oranges than apples.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put 11 cubes in a row for the apples.",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Apples 11",
+"parts": [
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+]
+]
+}
+]
+}
+],
+[
+"Put 6 cubes under them for the oranges. Start at the same place.",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Apples 11",
+"parts": [
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+]
+]
+},
+{
+"lab": "Oranges 6",
+"parts": [
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+]
+]
+}
+]
+}
+],
+[
+"Match them 1 with 1. How many cubes have no partner?",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Apples",
+"parts": [
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+]
+]
+},
+{
+"lab": "Oranges",
+"parts": [
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+]
+]
+}
+]
+}
+]
+],
+"see": [
+[
+"Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+{
+"k": "story",
+"nums": [
+"11",
+"6"
+],
+"q": "Find how many fewer oranges there are than apples."
+}
+],
+[
+"Draw 2 bars that start together. The extra piece is the ?.",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Apples",
+"parts": [
+[
+11,
+"11",
+"b"
+]
+]
+},
+{
+"lab": "Oranges",
+"parts": [
+[
+6,
+"6",
+"g"
+],
+[
+5,
+"?",
+"y"
+]
+]
+}
+]
+}
+],
+[
+"Count on from 6 to 11. How many jumps?",
+{
+"k": "line",
+"lo": 5,
+"hi": 12,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+6,
+7,
+""
+],
+[
+7,
+8,
+""
+],
+[
+8,
+9,
+""
+],
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+]
+],
+"ring": [
+6,
+11
+]
+}
+]
+]
+},
+"keep": [
+0,
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Apples",
+"parts": [
+[
+11,
+"11",
+"b"
+]
+]
+},
+{
+"lab": "Oranges",
+"parts": [
+[
+6,
+"6",
+"g"
+],
+[
+5,
+"5",
+"y"
+]
+]
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"11 − 6 = 5"
+]
+}
+]
+]
+}
+},
+"da64ed51e810": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Word problems: how many more, how many fewer</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">There are 11 apples and 6 oranges. Find how many fewer oranges there are than apples.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 467 126\" width=\"467\" height=\"126\"><text x=\"4\" y=\"36.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"20\">Oranges</text><rect x=\"101.0\" y=\"4\" width=\"196.4\" height=\"50\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"199.2\" y=\"37.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"4\" y=\"102.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"20\">Apples</text><rect x=\"101.0\" y=\"70\" width=\"360.0\" height=\"50\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"281.0\" y=\"103.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">11</text><rect x=\"297.4\" y=\"4\" width=\"163.6\" height=\"50\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"379.2\" y=\"37.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><div class=\"frame\">? = <span class=\"jbox\" data-an=\"5\"><span class=\"jd\"><span class=\"kd ans\">5</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 11 − 6 = 5 fewer oranges</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we find how many fewer oranges there are than apples.</p><h4>Teaching point</h4><p>The bars start together. The extra piece of the long bar is the difference: 11 − 6 = 5.</p><h4>How to do it</h4><ol><li>Read it two times. Teacher reads, class says it back.</li><li>Circle 11 and 6.</li><li>Draw a Compare bar: 2 bars that start together. Apples: 11. Oranges: 6. The extra piece of the long bar is the ? box.</li><li>Find the difference: 11 − 6.</li><li>So 11 − 6 = 5. There are 5 fewer oranges than apples.</li></ol><h4>Teacher words</h4><p>“Who has more? Which bar is longer?”</p><h4>ELL access</h4><p>Students say: “The bars start together. / The *extra piece* / is the difference. | 11 − 6 = [5]. / There are [5] fewer oranges than apples.”</p><h4>Tier 2-3 access</h4><p>Smaller:  first. Then the story.</p><h4>Watch for</h4><p>Writing 17 (adds). Response: “The question is about the extra piece. Subtract.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 6 cubes (Oranges) and a tower of 11 cubes (Apples).</li><li>Stand them side by side. Line up the bottoms.</li><li>Count the extra cubes: 5.</li></ol><h5>Visual</h5><ol><li>Draw 2 bars that start together: 6 and 11.</li><li>Count on from 6 to 11: 5.</li></ol><h5>Teacher words</h5><p>“The extra piece is the difference: 11 − 6 = 5.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Oranges&quot;, &quot;value&quot;: 6}, {&quot;label&quot;: &quot;Apples&quot;, &quot;value&quot;: 11}], &quot;diff&quot;: &quot;?&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [6, 11], &quot;jumps&quot;: [[6, 11, &quot;+5&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 6, &quot;frames&quot;: 2, &quot;count2&quot;: 5}]\"></div>",
+"l": "g1-word-problems-how-many-more-how-many-fewer",
+"q": "youdo-5",
+"write": {
+"goal": "We find: how many fewer oranges there are than apples.",
+"steps": [
+"Read it two times. Teacher reads, class says it back.",
+"Circle 11 and 6.",
+"Draw a Compare bar: 2 bars that start together. Apples: 11. Oranges: 6. The extra piece of the long bar is the ? box.",
+"Find the difference: 11 − 6.",
+"So 11 − 6 = 5. There are 5 fewer oranges than apples."
+],
+"why": "The extra piece of the long bar is the difference. Check: 6 + 5 = 11.",
+"say": [
+"I find the extra piece.",
+"11 − 6 = 5.",
+"There are 5 fewer oranges than apples."
+],
+"answer": "11 − 6 = 5. There are 5 fewer oranges than apples.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put 11 cubes in a row for the apples.",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Apples 11",
+"parts": [
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+]
+]
+}
+]
+}
+],
+[
+"Put 6 cubes under them for the oranges. Start at the same place.",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Apples 11",
+"parts": [
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+]
+]
+},
+{
+"lab": "Oranges 6",
+"parts": [
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+]
+]
+}
+]
+}
+],
+[
+"Match them 1 with 1. How many cubes have no partner?",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Apples",
+"parts": [
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+]
+]
+},
+{
+"lab": "Oranges",
+"parts": [
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+]
+]
+}
+]
+}
+]
+],
+"see": [
+[
+"Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+{
+"k": "story",
+"nums": [
+"11",
+"6"
+],
+"q": "Find how many fewer oranges there are than apples."
+}
+],
+[
+"Draw 2 bars that start together. The extra piece is the ?.",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Apples",
+"parts": [
+[
+11,
+"11",
+"b"
+]
+]
+},
+{
+"lab": "Oranges",
+"parts": [
+[
+6,
+"6",
+"g"
+],
+[
+5,
+"?",
+"y"
+]
+]
+}
+]
+}
+],
+[
+"Count on from 6 to 11. How many jumps?",
+{
+"k": "line",
+"lo": 5,
+"hi": 12,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+6,
+7,
+""
+],
+[
+7,
+8,
+""
+],
+[
+8,
+9,
+""
+],
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+]
+],
+"ring": [
+6,
+11
+]
+}
+]
+]
+},
+"keep": [
+0,
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Apples",
+"parts": [
+[
+11,
+"11",
+"b"
+]
+]
+},
+{
+"lab": "Oranges",
+"parts": [
+[
+6,
+"6",
+"g"
+],
+[
+5,
+"5",
+"y"
+]
+]
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"11 − 6 = 5"
+]
+}
+]
+]
+}
+},
+"b072f30d0d7f": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Word problems: how many more, how many fewer</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Dana has 5 beads. Omar has 6 more beads than Dana. Find how many beads Omar has.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 126\" width=\"450\" height=\"126\"><text x=\"4\" y=\"36.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"20\">Dana</text><rect x=\"84.0\" y=\"4\" width=\"163.6\" height=\"50\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"165.8\" y=\"37.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"4\" y=\"102.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"20\">Omar</text><rect x=\"84.0\" y=\"70\" width=\"360.0\" height=\"50\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"264.0\" y=\"103.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"247.6\" y=\"4\" width=\"196.4\" height=\"50\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"345.8\" y=\"37.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text></svg></div><div class=\"frame\">? = <span class=\"jbox\" data-an=\"11\"><span class=\"jd\"><span class=\"kd ans\">1</span></span><span class=\"jd\"><span class=\"kd ans\">1</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 5 + 6 = 11 beads</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we find how many beads Omar has.</p><h4>Teaching point</h4><p>The long bar is 5 and 6 more, so we add: 5 + 6 = 11.</p><h4>How to do it</h4><ol><li>Read it two times. Teacher reads, class says it back.</li><li>Circle 5 and 6.</li><li>Draw a Compare bar: 2 bars that start together. Dana: 5. Omar: 5 and 6 more. The long bar is the ? box.</li><li>Add the extra piece: 5 + 6.</li><li>So 5 + 6 = 11. Omar has 11 beads.</li></ol><h4>Teacher words</h4><p>“Who has more? Which bar is longer?”</p><h4>ELL access</h4><p>Students say: “Omar has / Dana's 5 / and *6 more*. | 5 + 6 = [11]. / Omar has [11] beads.”</p><h4>Tier 2-3 access</h4><p>Smaller:  first. Then the story.</p><h4>Watch for</h4><p>Writing 1 (takes away). Response: “Which bar is longer? Add the extra piece.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 5 cubes (Dana).</li><li>Make the same tower for Omar. Then add 6 more cubes.</li><li>Count Omar's tower: 11.</li></ol><h5>Visual</h5><ol><li>Draw 2 bars that start together: 5, and 5 with 6 more.</li><li>Count on 6 from 5: 6, 7, 8, 9, 10, 11.</li></ol><h5>Teacher words</h5><p>“6 more than 5, so we add: 5 + 6 = 11.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Dana&quot;, &quot;value&quot;: 5}, {&quot;label&quot;: &quot;Omar&quot;, &quot;value&quot;: &quot;?&quot;}], &quot;diff&quot;: 6}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [5], &quot;jumps&quot;: [[5, 11, &quot;+6&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 5, &quot;frames&quot;: 2, &quot;count2&quot;: 6}]\"></div>",
+"l": "g1-word-problems-how-many-more-how-many-fewer",
+"q": "exit-1",
+"write": {
+"goal": "We find: how many beads Omar has.",
+"steps": [
+"Read it two times. Teacher reads, class says it back.",
+"Circle 5 and 6.",
+"Draw a Compare bar: 2 bars that start together. Dana: 5. Omar: 5 and 6 more. The long bar is the ? box.",
+"Add the extra piece: 5 + 6.",
+"So 5 + 6 = 11. Omar has 11 beads."
+],
+"why": "Omar has the same as Dana and 6 more. We add. Check: 11 − 6 = 5.",
+"say": [
+"The same as 5 and 6 more.",
+"5 + 6 = 11.",
+"Omar has 11 beads."
+],
+"answer": "5 + 6 = 11. Omar has 11 beads."
+}
+},
+"1522bd82cf96": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Find the missing number within 20</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Find the missing number.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 388 100\" width=\"388\" height=\"100\"><rect x=\"4.0\" y=\"4\" width=\"380.0\" height=\"46\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"194.0\" y=\"35.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">14</text><rect x=\"4.0\" y=\"50\" width=\"162.9\" height=\"46\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"85.4\" y=\"81.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">6</text><rect x=\"166.9\" y=\"50\" width=\"217.1\" height=\"46\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"275.4\" y=\"81.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><div class=\"frame\">6 + <span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span> = 14</div><div class=\"answer\" hidden=\"\">Answer: 6 + 8 = 14 · ? = 8</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem a part is missing: 6 + ? = 14.</p><h4>Teaching point</h4><p>14 is the whole and 6 is one part. A part is missing, so we count on from 6 to 14.</p><h4>How to do it</h4><ol><li>The whole is 14.</li><li>One part is 6.</li><li>Count on from 6 to 14: 7, 8, 9, 10, 11, 12, 13, 14.</li><li>That is 8 jumps. Write 8 in the box.</li></ol><h4>Teacher words</h4><p>“6 and what make 14?”</p><h4>ELL access</h4><p>Students say: “The whole is 14. / A *part* is missing, / so I count on. | 6 and [8] make 14. / 6 + [8] = 14.”</p><h4>Tier 2-3 access</h4><p>Smaller: 3 + ? = 5 first. Then 6 + ? = 14.</p><h4>Watch for</h4><p>Writing 20 (adds the 2 numbers). Response: “14 is the whole. Find the other part.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 6 red cubes.</li><li>Add yellow cubes until there are 14.</li><li>Count the yellow cubes: 8.</li></ol><h5>Visual</h5><ol><li>Draw the bar: 14 on top, 6 and ? below.</li><li>Draw a number line. Jump from 6 to 14: 8 jumps.</li></ol><h5>Teacher words</h5><p>“6 and what make 14? 6 and 8 make 14.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 14, &quot;parts&quot;: [6, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [6, 14], &quot;jumps&quot;: [[6, 14, &quot;+8&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 14, &quot;parts&quot;: [6, &quot;?&quot;]}]\"></div>",
+"l": "g1-find-the-missing-number-within-20",
+"q": "exit-0",
+"write": {
+"goal": "We find: the missing number in 6 + ? = 14.",
+"steps": [
+"The whole is 14. One part is 6.",
+"The ? is the other part.",
+"Start at 6. Jump to 14, 1 at a time. Count the jumps.",
+"So 6 + 8 = 14."
+],
+"why": "6 and 8 make 14, so the missing part is 8.",
+"say": [
+"The whole is 14.",
+"6 and 8 make 14.",
+"The missing number is 8."
+],
+"answer": "6 + 8 = 14. The missing number is 8.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put 6 blue counters in a row. This is the part we know.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+6,
+"b"
+]
+],
+{
+"lab": "6"
+}
+]
+]
+}
+],
+[
+"Put yellow counters next to them until there are 14 in all.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+6,
+"b"
+],
+[
+8,
+"y"
+]
+],
+{
+"lab": "14 in all"
+}
+]
+]
+}
+],
+[
+"How many yellow counters did we put?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+6,
+"b"
+]
+],
+{
+"lab": "6"
+}
+],
+[
+"cu",
+[
+[
+8,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 40
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the bar. The whole is 14. One part is 6.",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+6,
+"6",
+"b"
+],
+[
+8,
+"?",
+"y"
+]
+],
+"top": "14"
+}
+]
+}
+],
+[
+"The ? is the other part. 6 and what make 14?",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+6,
+"6",
+"b"
+],
+[
+8,
+"?",
+"y"
+]
+],
+"top": "14"
+}
+]
+}
+],
+[
+"Start at 6. Jump to 14, 1 at a time. How many jumps?",
+{
+"k": "line",
+"lo": 5,
+"hi": 15,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+6,
+7,
+""
+],
+[
+7,
+8,
+""
+],
+[
+8,
+9,
+""
+],
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+],
+[
+11,
+12,
+""
+],
+[
+12,
+13,
+""
+],
+[
+13,
+14,
+""
+]
+],
+"ring": [
+6,
+14
+]
+}
+]
+]
+},
+"keep": [
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+6,
+"6",
+"b"
+],
+[
+8,
+"8",
+"y"
+]
+],
+"top": "14"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"6 + 8 = 14"
+]
+}
+]
+]
+}
+},
+"fc40b206f746": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Find the missing number within 20</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Find the missing number.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 388 100\" width=\"388\" height=\"100\"><rect x=\"4.0\" y=\"4\" width=\"380.0\" height=\"46\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"194.0\" y=\"35.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">14</text><rect x=\"4.0\" y=\"50\" width=\"162.9\" height=\"46\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"85.4\" y=\"81.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">6</text><rect x=\"166.9\" y=\"50\" width=\"217.1\" height=\"46\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"275.4\" y=\"81.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><div class=\"frame\">6 + <span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span> = 14</div><div class=\"answer\" hidden=\"\">Answer: 6 + 8 = 14 · ? = 8</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem a part is missing: 6 + ? = 14.</p><h4>Teaching point</h4><p>14 is the whole and 6 is one part. A part is missing, so we count on from 6 to 14.</p><h4>How to do it</h4><ol><li>The whole is 14.</li><li>One part is 6.</li><li>Count on from 6 to 14: 7, 8, 9, 10, 11, 12, 13, 14.</li><li>That is 8 jumps. Write 8 in the box.</li></ol><h4>Teacher words</h4><p>“6 and what make 14?”</p><h4>ELL access</h4><p>Students say: “The whole is 14. / A *part* is missing, / so I count on. | 6 and [8] make 14. / 6 + [8] = 14.”</p><h4>Tier 2-3 access</h4><p>Smaller: 3 + ? = 5 first. Then 6 + ? = 14.</p><h4>Watch for</h4><p>Writing 20 (adds the 2 numbers). Response: “14 is the whole. Find the other part.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 6 red cubes.</li><li>Add yellow cubes until there are 14.</li><li>Count the yellow cubes: 8.</li></ol><h5>Visual</h5><ol><li>Draw the bar: 14 on top, 6 and ? below.</li><li>Draw a number line. Jump from 6 to 14: 8 jumps.</li></ol><h5>Teacher words</h5><p>“6 and what make 14? 6 and 8 make 14.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 14, &quot;parts&quot;: [6, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [6, 14], &quot;jumps&quot;: [[6, 14, &quot;+8&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 14, &quot;parts&quot;: [6, &quot;?&quot;]}]\"></div>",
+"l": "g1-find-the-missing-number-within-20",
+"q": "exit-0",
+"write": {
+"goal": "We find: the missing number in 6 + ? = 14.",
+"steps": [
+"The whole is 14. One part is 6.",
+"The ? is the other part.",
+"Start at 6. Jump to 14, 1 at a time. Count the jumps.",
+"So 6 + 8 = 14."
+],
+"why": "6 and 8 make 14, so the missing part is 8.",
+"say": [
+"The whole is 14.",
+"6 and 8 make 14.",
+"The missing number is 8."
+],
+"answer": "6 + 8 = 14. The missing number is 8.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put 6 blue counters in a row. This is the part we know.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+6,
+"b"
+]
+],
+{
+"lab": "6"
+}
+]
+]
+}
+],
+[
+"Put yellow counters next to them until there are 14 in all.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+6,
+"b"
+],
+[
+8,
+"y"
+]
+],
+{
+"lab": "14 in all"
+}
+]
+]
+}
+],
+[
+"How many yellow counters did we put?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+6,
+"b"
+]
+],
+{
+"lab": "6"
+}
+],
+[
+"cu",
+[
+[
+8,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 40
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the bar. The whole is 14. One part is 6.",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+6,
+"6",
+"b"
+],
+[
+8,
+"?",
+"y"
+]
+],
+"top": "14"
+}
+]
+}
+],
+[
+"The ? is the other part. 6 and what make 14?",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+6,
+"6",
+"b"
+],
+[
+8,
+"?",
+"y"
+]
+],
+"top": "14"
+}
+]
+}
+],
+[
+"Start at 6. Jump to 14, 1 at a time. How many jumps?",
+{
+"k": "line",
+"lo": 5,
+"hi": 15,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+6,
+7,
+""
+],
+[
+7,
+8,
+""
+],
+[
+8,
+9,
+""
+],
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+],
+[
+11,
+12,
+""
+],
+[
+12,
+13,
+""
+],
+[
+13,
+14,
+""
+]
+],
+"ring": [
+6,
+14
+]
+}
+]
+]
+},
+"keep": [
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+6,
+"6",
+"b"
+],
+[
+8,
+"8",
+"y"
+]
+],
+"top": "14"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"6 + 8 = 14"
+]
+}
+]
+]
+}
+},
+"0b072686fd93": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Word problems: put together and take apart</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">There are 4 spoons and 8 forks. Find how many spoons and forks there are in all.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 96\" width=\"508\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"500.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"254.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"4.0\" y=\"48\" width=\"166.7\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"87.3\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">4</text><rect x=\"170.7\" y=\"48\" width=\"333.3\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"337.3\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">8</text></svg></div><div class=\"frame\">? = <span class=\"jbox\" data-an=\"12\"><span class=\"jd\"><span class=\"kd ans\">1</span></span><span class=\"jd\"><span class=\"kd ans\">2</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 4 + 8 = 12 things</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we find how many spoons and forks there are in all.</p><h4>Teaching point</h4><p>The parts are 4 and 8. The whole is missing, so we add the parts: 8 + 4 = 12.</p><h4>How to do it</h4><ol><li>Read it two times. Teacher reads, class says it back.</li><li>Circle 4 and 8.</li><li>Draw a Put together bar. The parts are 4 and 8. The whole is the ? box.</li><li>Add the parts: 8 + 4.</li><li>Start at 8. Count on 4.</li><li>So 4 + 8 = 12. There are 12 spoons and forks in all.</li></ol><h4>Teacher words</h4><p>“Is the ? on the whole or on a part?”</p><h4>ELL access</h4><p>Students say: “The parts are 4 and 8. / The *whole* is missing, / so I add. | 8 + 4 = [12]. / There are [12] spoons / and forks in all.”</p><h4>Tier 2-3 access</h4><p>Smaller:  first. Then the story.</p><h4>Watch for</h4><p>Writing 4 (takes away). Response: “The whole is missing. Add.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 4 red cubes and a tower of 8 yellow cubes.</li><li>Put the 2 towers together: that is the whole.</li><li>Count all the cubes: 12.</li></ol><h5>Visual</h5><ol><li>Draw the bar: ? on top, 4 and 8 below.</li><li>Start at 8 on a number line. Jump 4 to 12.</li></ol><h5>Teacher words</h5><p>“The parts are 4 and 8. The whole is missing, so add: 8 + 4 = 12.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [4, 8]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [8], &quot;jumps&quot;: [[8, 12, &quot;+4&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8, &quot;frames&quot;: 2, &quot;count2&quot;: 4}]\"></div>",
+"l": "g1-word-problems-put-together-and-take-apart",
+"q": "exit-0",
+"write": {
+"goal": "We find: how many spoons and forks there are in all.",
+"steps": [
+"Read it two times. Teacher reads, class says it back.",
+"Circle 4 and 8.",
+"Draw a Put together bar. The parts are 4 and 8. The whole is the ? box.",
+"Add the parts: 8 + 4.",
+"Start at 8. Count on 4.",
+"So 4 + 8 = 12. There are 12 spoons and forks in all."
+],
+"why": "The whole is missing. We add the parts. Check: 12 − 8 = 4.",
+"say": [
+"The whole is missing.",
+"8 + 4 = 12.",
+"There are 12 spoons and forks in all."
+],
+"answer": "4 + 8 = 12. There are 12 spoons and forks in all."
+}
+},
+"d636d6d383b7": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Word problems: put together and take apart</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">There are 4 spoons and 8 forks. Find how many spoons and forks there are in all.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 96\" width=\"508\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"500.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"254.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"4.0\" y=\"48\" width=\"166.7\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"87.3\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">4</text><rect x=\"170.7\" y=\"48\" width=\"333.3\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"337.3\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">8</text></svg></div><div class=\"frame\">? = <span class=\"jbox\" data-an=\"12\"><span class=\"jd\"><span class=\"kd ans\">1</span></span><span class=\"jd\"><span class=\"kd ans\">2</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 4 + 8 = 12 things</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we find how many spoons and forks there are in all.</p><h4>Teaching point</h4><p>The parts are 4 and 8. The whole is missing, so we add the parts: 8 + 4 = 12.</p><h4>How to do it</h4><ol><li>Read it two times. Teacher reads, class says it back.</li><li>Circle 4 and 8.</li><li>Draw a Put together bar. The parts are 4 and 8. The whole is the ? box.</li><li>Add the parts: 8 + 4.</li><li>Start at 8. Count on 4.</li><li>So 4 + 8 = 12. There are 12 spoons and forks in all.</li></ol><h4>Teacher words</h4><p>“Is the ? on the whole or on a part?”</p><h4>ELL access</h4><p>Students say: “The parts are 4 and 8. / The *whole* is missing, / so I add. | 8 + 4 = [12]. / There are [12] spoons / and forks in all.”</p><h4>Tier 2-3 access</h4><p>Smaller:  first. Then the story.</p><h4>Watch for</h4><p>Writing 4 (takes away). Response: “The whole is missing. Add.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 4 red cubes and a tower of 8 yellow cubes.</li><li>Put the 2 towers together: that is the whole.</li><li>Count all the cubes: 12.</li></ol><h5>Visual</h5><ol><li>Draw the bar: ? on top, 4 and 8 below.</li><li>Start at 8 on a number line. Jump 4 to 12.</li></ol><h5>Teacher words</h5><p>“The parts are 4 and 8. The whole is missing, so add: 8 + 4 = 12.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [4, 8]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [8], &quot;jumps&quot;: [[8, 12, &quot;+4&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8, &quot;frames&quot;: 2, &quot;count2&quot;: 4}]\"></div>",
+"l": "g1-word-problems-put-together-and-take-apart",
+"q": "exit-0",
+"write": {
+"goal": "We find: how many spoons and forks there are in all.",
+"steps": [
+"Read it two times. Teacher reads, class says it back.",
+"Circle 4 and 8.",
+"Draw a Put together bar. The parts are 4 and 8. The whole is the ? box.",
+"Add the parts: 8 + 4.",
+"Start at 8. Count on 4.",
+"So 4 + 8 = 12. There are 12 spoons and forks in all."
+],
+"why": "The whole is missing. We add the parts. Check: 12 − 8 = 4.",
+"say": [
+"The whole is missing.",
+"8 + 4 = 12.",
+"There are 12 spoons and forks in all."
+],
+"answer": "4 + 8 = 12. There are 12 spoons and forks in all."
+}
+},
+"51ae49ef858f": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Word problems: put together and take apart</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">There are 11 chairs. 6 chairs are red. The rest are black. Find how many chairs are black.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 96\" width=\"508\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"500.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"254.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">11</text><rect x=\"4.0\" y=\"48\" width=\"272.7\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"140.4\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">6</text><rect x=\"276.7\" y=\"48\" width=\"227.3\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"390.4\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><div class=\"frame\">? = <span class=\"jbox\" data-an=\"5\"><span class=\"jd\"><span class=\"kd ans\">5</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 6 + ? = 11 · ? = 5 black chairs</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we find how many chairs are black.</p><h4>Teaching point</h4><p>11 is the whole and 6 is one part. A part is missing, so we count on from 6 to 11: 6 + 5 = 11.</p><h4>How to do it</h4><ol><li>Read it two times. Teacher reads, class says it back.</li><li>Circle 6 and 11.</li><li>Draw a Put together bar. The whole is 11. One part is 6. The other part is the ? box.</li><li>6 and what make 11? Start at 6. Count on to 11.</li><li>So 6 + 5 = 11. 5 chairs are black.</li></ol><h4>Teacher words</h4><p>“Is the ? on the whole or on a part?”</p><h4>ELL access</h4><p>Students say: “The whole is 11. / A *part* is missing, / so I count on. | 6 + [5] = 11. / [5] chairs are black.”</p><h4>Tier 2-3 access</h4><p>Smaller:  first. Then the story.</p><h4>Watch for</h4><p>Writing 17 (adds the 2 numbers). Response: “11 is the whole. Is the ? the whole or a part?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 11 cubes: that is the whole.</li><li>Break off 6 cubes: the part we know.</li><li>Count the cubes in the other part: 5.</li></ol><h5>Visual</h5><ol><li>Draw the bar: 11 on top, 6 and ? below.</li><li>Draw a number line. Jump from 6 to 11: 5 jumps.</li></ol><h5>Teacher words</h5><p>“11 is the whole. 6 and what make 11? 6 and 5 make 11.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 11, &quot;parts&quot;: [6, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [6, 11], &quot;jumps&quot;: [[6, 11, &quot;+5&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 6, &quot;frames&quot;: 2, &quot;count2&quot;: 5}]\"></div>",
+"l": "g1-word-problems-put-together-and-take-apart",
+"q": "exit-1",
+"write": {
+"goal": "We find: how many chairs are black.",
+"steps": [
+"Read it two times. Teacher reads, class says it back.",
+"Circle 6 and 11.",
+"Draw a Put together bar. The whole is 11. One part is 6. The other part is the ? box.",
+"6 and what make 11? Start at 6. Count on to 11.",
+"So 6 + 5 = 11. 5 chairs are black."
+],
+"why": "A part is missing. We count on from 6 to 11. Check: 6 + 5 = 11.",
+"say": [
+"A part is missing.",
+"6 + 5 = 11.",
+"5 chairs are black."
+],
+"answer": "6 + 5 = 11. 5 chairs are black.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put out 11 counters. This is the whole.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+11,
+"b"
+]
+],
+{
+"lab": "11"
+}
+]
+]
+}
+],
+[
+"Move 6 to one side. This is the part we know.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+6,
+"b"
+]
+],
+{
+"lab": "6"
+}
+],
+[
+"cu",
+[
+[
+5,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"Count the other part. How many?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+6,
+"b"
+]
+],
+{
+"lab": "6"
+}
+],
+[
+"cu",
+[
+[
+5,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+{
+"k": "story",
+"nums": [
+"6",
+"11"
+],
+"q": "Find how many chairs are black."
+}
+],
+[
+"Draw the bar. The whole is 11. One part is 6.",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+6,
+"6",
+"b"
+],
+[
+5,
+"?",
+"y"
+]
+],
+"top": "11"
+}
+]
+}
+],
+[
+"Start at 6. Jump to 11, 1 at a time. How many jumps?",
+{
+"k": "line",
+"lo": 5,
+"hi": 12,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+6,
+7,
+""
+],
+[
+7,
+8,
+""
+],
+[
+8,
+9,
+""
+],
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+]
+],
+"ring": [
+6,
+11
+]
+}
+]
+]
+},
+"keep": [
+0,
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+6,
+"6",
+"b"
+],
+[
+5,
+"5",
+"y"
+]
+],
+"top": "11"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"6 + 5 = 11"
+]
+}
+]
+]
+}
+},
+"43d4c4a24ef2": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Write number sentences</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">The parts are 2 and 5. Write the number sentence.</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 192 192.0\" width=\"192\" height=\"192.0\"><line x1=\"96.0\" y1=\"44\" x2=\"44\" y2=\"148.0\" stroke=\"#222\" stroke-width=\"2.5\"></line><line x1=\"96.0\" y1=\"44\" x2=\"148\" y2=\"148.0\" stroke=\"#222\" stroke-width=\"2.5\"></line><circle cx=\"96.0\" cy=\"44\" r=\"40\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"></circle><circle cx=\"44\" cy=\"148.0\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"></circle><text x=\"44\" y=\"160.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">2</text><circle cx=\"148\" cy=\"148.0\" r=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"></circle><text x=\"148\" y=\"160.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">5</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"2\"><span class=\"jd\"><span class=\"kd ans\">2</span></span></span> + <span class=\"jbox\" data-an=\"5\"><span class=\"jd\"><span class=\"kd ans\">5</span></span></span> = <span class=\"jbox\" data-an=\"7\"><span class=\"jd\"><span class=\"kd ans\">7</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 2 + 5 = 7 (or 5 + 2 = 7)</div></section>",
+"card": "<h4>Teaching point</h4><p>Record part + part = whole.</p><h4>How to do it</h4><ol><li>Find the parts: 2 and 5.</li><li>Find the whole: 7.</li><li>Write 2 + 5 = 7.</li></ol><h4>ELL access</h4><p>Students say: “*Part + part* / = whole. | 2 + 5 = [7].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 2 red counters on one part circle and 5 yellow on the other.</li><li>Slide them all up to the whole circle.</li><li>Count them all.</li></ol><h5>Visual</h5><ol><li>Point to the part-whole model on the slide: 2 and 5.</li><li>Count on to find the whole.</li><li>Write the number sentence.</li></ol><h5>Teacher words</h5><p>“2 plus 5 is equal to 7.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [2, 5], &quot;answer&quot;: 7}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 2, &quot;count2&quot;: 5}, {&quot;k&quot;: &quot;equationbalance&quot;, &quot;left&quot;: &quot;2 + 5&quot;, &quot;right&quot;: &quot;?&quot;, &quot;show&quot;: &quot;cubes&quot;, &quot;answer&quot;: 7}]\"></div>",
+"l": "k-write-number-sentences",
+"q": "exit-0",
+"write": {
+"answer": "2 + 5 = 7.",
+"goal": "We find: the number sentence for the parts 2 and 5.",
+"keep": [
+{
+"k": "gk",
+"p": [
+[
+"pw",
+"?",
+[
+"2",
+"5"
+]
+]
+]
+},
+{
+"ask": [
+7
+],
+"hi": 10,
+"jumps": [
+[
+2,
+3,
+"1"
+],
+[
+3,
+4,
+"2"
+],
+[
+4,
+5,
+"3"
+],
+[
+5,
+6,
+"4"
+],
+[
+6,
+7,
+"5"
+]
+],
+"k": "line",
+"lab": [
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+8,
+9,
+10
+],
+"lo": 0,
+"ring": [
+2
+],
+"step": 1
+},
+{
+"k": "gk",
+"p": [
+[
+"pw",
+"?",
+[
+"2",
+"5"
+]
+],
+[
+"t",
+"part + part = whole",
+"k",
+28
+],
+[
+"eq",
+"2 + 5 = [?]",
+38
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"pw",
+"7",
+[
+"2",
+"5"
+]
+],
+[
+"eq",
+"2 + 5 = {b:7}",
+38
+]
+]
+}
+],
+"say": [
+"2 and 5 are the parts.",
+"The whole is 7.",
+"2 + 5 = 7."
+],
+"steps": [
+"The parts are 2 and 5.",
+"Start at 2. Count on 5 more.",
+"Write part + part = whole.",
+"So 2 + 5 = 7."
+],
+"why": "2 and 5 are the parts and 7 is the whole, so 2 + 5 = 7."
+}
+},
+"ae70ccd0a067": {
+"l": "g1-missing-number-problems",
+"q": "youdo-0"
+},
+"7e98b1d23f32": {
+"l": "g1-add-three-1-digit-numbers",
+"q": "youdo-3"
+},
+"e04fadaf2fe9": {
+"l": "g1-o-clock-and-half-past",
+"q": "youdo-4"
+},
+"9b7705a5e76a": {
+"l": "g1-subtract-across-10",
+"q": "youdo-5"
+},
+"3de4dbd950c9": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Compare number sentences</small></div><b class=\"badge pb\">3</b><div class=\"prompt\">★★ Write &lt;, &gt; or =.</div><div class=\"frame\">10 − 3 <span class=\"jbox\" data-an=\"&gt;\"><span class=\"jd\"><span class=\"kd ans\">&gt;</span></span></span> 10 − 4</div><div class=\"answer\" hidden=\"\">Answer: 10 − 3 &gt; 10 − 4</div></section>",
+"card": "<h4>Teaching point</h4><p>★★ Both start at 10. Take away 3 leaves more than take away 4: &gt;.</p><h4>How to do it</h4><ol><li>Both start at 10.</li><li>10 − 4 takes away more.</li><li>So 10 − 3 is greater: &gt;.</li></ol><h4>ELL access</h4><p>Students say: “Both start at 10. / I *take away* less, / so [more] is left. | 10 − 3 [&gt;] 10 − 4.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 2 towers of 10 cubes.</li><li>Take 3 from one and 4 from the other.</li><li>Compare the 2 towers.</li></ol><h5>Visual</h5><ol><li>Draw a number line.</li><li>Jump back 3 and back 4 from 10.</li><li>Compare where you land. Write &lt;, &gt; or =.</li></ol><h5>Teacher words</h5><p>“Take away less, and more is left.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;jumps&quot;: [[10, 7, &quot;−3&quot;], [10, 6, &quot;−4&quot;]]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 7, &quot;b&quot;: 6}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [7, 6]}]\"></div>",
+"l": "g1-compare-number-sentences",
+"q": "youdo-5",
+"write": {
+"answer": "10 − 3 > 10 − 4.",
+"goal": "We find: <, > or = for 10 − 3 and 10 − 4.",
+"pic": {
+"make": [
+[
+"Make 2 rows of 10 counters.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+10,
+"r"
+]
+],
+{
+"per": 10
+}
+],
+[
+"cu",
+[
+[
+10,
+"b"
+]
+],
+{
+"per": 10
+}
+]
+]
+}
+],
+[
+"Take 3 away from one row. Take 4 away from the other.",
+{
+"k": "gk",
+"p": [
+[
+"t",
+"10 − 3",
+"k",
+26
+],
+[
+"cu",
+[
+[
+10,
+"r"
+]
+],
+{
+"per": 10,
+"x": 3
+}
+],
+[
+"t",
+"10 − 4",
+"k",
+26
+],
+[
+"cu",
+[
+[
+10,
+"b"
+]
+],
+{
+"per": 10,
+"x": 4
+}
+]
+]
+}
+],
+[
+"Look at what is left. Which row has more left?",
+"="
+]
+],
+"see": [
+[
+"Draw a number line. Start at 10. Jump back 3.",
+{
+"k": "gk",
+"p": [
+[
+"nl",
+4,
+11,
+1,
+{
+"j": [
+[
+10,
+7,
+"−3",
+1
+]
+],
+"m": {
+"10": "r",
+"7": "?"
+}
+}
+],
+[
+"eq",
+"10 − 3 = [?]",
+32
+]
+]
+}
+],
+[
+"Start at 10 again. Jump back 4.",
+{
+"k": "gk",
+"p": [
+[
+"nl",
+4,
+11,
+1,
+{
+"j": [
+[
+10,
+6,
+"−4",
+1
+]
+],
+"m": {
+"10": "r",
+"6": "?"
+}
+}
+],
+[
+"eq",
+"10 − 4 = [?]",
+32
+]
+]
+}
+],
+[
+"Look at where you land. Which one is farther right?",
+{
+"k": "gk",
+"p": [
+[
+"col",
+[
+"nl",
+4,
+11,
+1,
+{
+"j": [
+[
+10,
+7,
+"−3",
+1
+]
+],
+"m": {
+"10": "r",
+"7": "?"
+}
+}
+],
+[
+"nl",
+4,
+11,
+1,
+{
+"j": [
+[
+10,
+6,
+"−4",
+1
+]
+],
+"m": {
+"10": "r",
+"6": "?"
+}
+}
+]
+]
+]
+}
+],
+[
+"So write the symbol: <, > or =. The open side faces the greater number.",
+{
+"k": "gk",
+"p": [
+[
+"cmp",
+"10 − 3",
+"10 − 4",
+34
+]
+]
+}
+]
+],
+"write": [
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+10,
+"r"
+]
+],
+{
+"per": 10
+}
+],
+[
+"cu",
+[
+[
+10,
+"b"
+]
+],
+{
+"per": 10
+}
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"nl",
+4,
+11,
+1,
+{
+"j": [
+[
+10,
+7,
+"−3",
+1
+]
+],
+"m": {
+"10": "r",
+"7": "b"
+}
+}
+],
+[
+"eq",
+"10 − 3 = {b:7}",
+32
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"nl",
+4,
+11,
+1,
+{
+"j": [
+[
+10,
+6,
+"−4",
+1
+]
+],
+"m": {
+"10": "r",
+"6": "b"
+}
+}
+],
+[
+"eq",
+"10 − 4 = {b:6}",
+32
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"eq",
+"{b:7} > {b:6}",
+42
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"eq",
+"10 − 3 {b:>} 10 − 4",
+38
+]
+]
+}
+]
+},
+"say": [
+"Both start at 10.",
+"Take away less.",
+"More is left."
+],
+"steps": [
+"Both sides start at 10.",
+"Work out one side. 10 − 3 = 7.",
+"Work out the other side. 10 − 4 = 6.",
+"7 is greater than 6.",
+"So 10 − 3 > 10 − 4."
+],
+"why": "Take away 3 leaves more than take away 4."
+}
+},
+"7859d412dc88": {
+"l": "g1-interpret-pictograms-1-1",
+"q": "youdo-5"
+},
+"8c7bf8cc7fc6": {
+"l": "g1-tables",
+"q": "youdo-1"
 }
 }

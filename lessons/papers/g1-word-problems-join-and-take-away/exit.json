@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Word problems: join and take away",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Word_problems_join_and_take_away-exit-1",
+   "n": 1,
+   "prompt": "Lina has 6 beads. Lina gets some more. Now Lina has 13 beads. Find how many beads Lina got.",
+   "kind": "text",
+   "answer_line": "? = ___",
+   "read_aloud": "Say: \"Lina has 6 beads. Lina gets some more. Now Lina has 13 beads. Find how many beads Lina got.\" Point to the picture.",
+   "ccss": "1.OA.A.1",
+   "source_lesson": {
+    "title": "Word problems: join and take away",
+    "url": "lessons/g1-word-problems-join-and-take-away/",
+    "problem": "Exit 1"
+   },
+   "answer": "6 + ? = 13 · ? = 7 beads",
+   "answer_full": "6 + ? = 13 · ? = 7 beads",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 96\" width=\"508\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"500.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"254.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">13</text><rect x=\"4.0\" y=\"48\" width=\"230.8\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"119.4\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">6</text><rect x=\"234.8\" y=\"48\" width=\"269.2\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"369.4\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg>",
+   "work": "<p class=\"frame\">? = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find how many beads Lina got.",
+    "say": "“Is the ? on the whole or on a part?”",
+    "ell": "Act out the story. Frame: “Lina got 7 beads.”",
+    "tier2": "Read it aloud. Allow cubes. No prompting."
+   }
+  },
+  {
+   "id": "G1_Word_problems_join_and_take_away-exit-2",
+   "n": 2,
+   "prompt": "Some cups are on a table. Hamad takes 3 cups. Now 9 cups are on the table. Find how many cups there were at first.",
+   "kind": "text",
+   "answer_line": "? = ___",
+   "read_aloud": "Say: \"Some cups are on a table. Hamad takes 3 cups. Now 9 cups are on the table. Find how many cups there were at first.\" Point to the picture.",
+   "ccss": "1.OA.A.1",
+   "source_lesson": {
+    "title": "Word problems: join and take away",
+    "url": "lessons/g1-word-problems-join-and-take-away/",
+    "problem": "Exit 2"
+   },
+   "answer": "? − 3 = 9 · ? = 12 cups",
+   "answer_full": "? − 3 = 9 · ? = 12 cups",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 96\" width=\"508\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"500.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"254.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"4.0\" y=\"48\" width=\"125.0\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"66.5\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">3</text><rect x=\"129.0\" y=\"48\" width=\"375.0\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"316.5\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">9</text></svg>",
+   "work": "<p class=\"frame\">? = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find how many cups there were at first.",
+    "say": "“Is the ? on the whole or on a part?”",
+    "ell": "Act out the story. Frame: “There were 12 cups at first.”",
+    "tier2": "Read it aloud. Allow cubes. No prompting."
+   }
+  }
+ ]
+}

@@ -22,6 +22,7 @@ const OUT = opt('--out', path.join(ROOT, 'player', 'xpsheet_skills.json')), LIST
 const EXTRA = {
   G4_Multiply_a_unit_fraction_by_an_integer: [['fractions_times_whole', { grade: 'G4' }]],
   G4_Equivalent_fractions_and_decimals: [['fractions_dec_convert', { grade: 'G4', tier: 3 }]],
+  G2_Subtract_within_20_think_of_the_add_fact: [['addsub_sub', { grade: 'G2', tier: 2 }, 'only']],
   PK_1_less: [['moreless', { grade: 'K', delta: 1, dir: 'less' }], ['num_next', { grade: 'PK', form: 'circle', dir: 'before' }]]
 };
 // why a lesson has no sheet (checked by hand, 13 Dec): the engine has no type for the lesson's skill

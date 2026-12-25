@@ -434,6 +434,9 @@ def per_lesson(n):
 # lessons added after a unit or domain test was made (Tim, 23 Dec): their questions come ON TOP, every question the test
 # already had stays. {unit or domain exam: {lesson id: the lesson problems to ask}}. render_domain_exam.py uses it too.
 ADDED = {'G1.MD.2': {'G1_Compare_lengths_with_a_string': ['Exit ticket 2', 'You Do 2']},
+         'G1.OA.1': {'G1_Word_problems_join_and_take_away': ['Exit ticket 1'], 'G1_Word_problems_how_many_more_how_many_fewer': ['Exit ticket 1'],   # 25 Dec
+                     'G1_Find_the_missing_number_within_20': [], 'G1_Word_problems_put_together_and_take_apart': []},   # [] = not asked: the test already has this skill
+         'G2.NBT.2': {'G2_Add_within_20_pick_a_fast_way': ['Exit ticket 1'], 'G2_Subtract_within_20_think_of_the_add_fact': ['Exit ticket 1']},
          'G4.G.1': {'G4_Sort_shapes_by_lines_and_angles': ['Exit ticket 1']},
          'DOMAIN.G1.MD': {'G1_Compare_lengths_with_a_string': ['You Do 4']},
          'DOMAIN.G4.G': {'G4_Sort_shapes_by_lines_and_angles': ['Exit ticket 2']}}
@@ -445,8 +448,8 @@ def with_added(uid, tr, ls, g, pick):
     more = [l for l in ls if l.L['id'] in new and lesson_candidates(l, uid)]
     if not more: return pick(uid, tr, ls, g)
     res, left = pick(uid, tr, [l for l in ls if l not in more], g)
-    res = list(res) + [(l, len(new[l.L['id']])) for l in more]
-    return sorted(res, key=lambda x: ls.index(x[0])), left
+    res = list(res) + [(l, len(new[l.L['id']])) for l in more if new[l.L['id']]]
+    return sorted(res, key=lambda x: ls.index(x[0])), list(left) + [l for l in more if not new[l.L['id']]]
 
 
 def choose(uid, tr, ls, g):

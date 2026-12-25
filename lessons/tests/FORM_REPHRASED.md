@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (2255)
+## Rephrased (2280)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -145,22 +145,23 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | domain-k-oa | domain-post 2 | The whole is 10. One part is 4. Find the other part. | The whole is 10. One part is 4. Find the other part. 4 + ___ = 10 | 6 |
 | domain-k-oa | domain-post 5 | Dan has 3 stickers. Fay has 2 stickers. How many in total? | Dan has 3 stickers. Fay has 2 stickers. How many in total? (a) ___ + (b) ___ = (c) ___ stickers. Type the answers in order, with a ; between them. | 3; 2; 5 |
 | domain-k-oa | domain-post 7 | Find the missing part. | Find the missing part. 6 − 5 = ___ Type the 2 answers in order, with a ; between them. | 1; 1 |
-| g1-addition-and-subtraction | standard-pre 5 | Find the answers. | Find the answers. 51 + 1 = (a) ___ 96 − 1 = (b) ___ Type the answers in order, with a ; between them. | 52; 95 |
-| g1-addition-and-subtraction | standard-pre 6 | Find 9 + 3. Fill the ten frame first. | Find 9 + 3. Fill the ten frame first. 9 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 1; 2; 12 |
-| g1-addition-and-subtraction | standard-post 3 | Khadija has 4 boxes of 10 marbles. Khadija buys 3 more boxes. Write how many now. | Khadija has 4 boxes of 10 marbles. Khadija buys 3 more boxes. Write how many now. 40 + 30 = (a) ___ Khadija has (b) ___ marbles. Type the answers in order, with a ; between them. | 70; 70 |
-| g1-addition-and-subtraction | standard-post 5 | Find the answers. | Find the answers. 51 + 1 = (a) ___ 66 − 1 = (b) ___ Type the answers in order, with a ; between them. | 52; 65 |
-| g1-addition-and-subtraction | standard-post 6 | Find 6 + 5. Fill the ten frame first. | Find 6 + 5. Fill the ten frame first. 6 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 4; 1; 11 |
-| g1-addition-and-subtraction | priority-pre 3 | Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now. | Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now. 40 + 30 = (a) ___ Kim has (b) ___ marbles. Type the answers in order, with a ; between them. | 70; 70 |
-| g1-addition-and-subtraction | priority-pre 5 | Find the answers. | Find the answers. 51 + 1 = (a) ___ 96 − 1 = (b) ___ Type the answers in order, with a ; between them. | 52; 95 |
-| g1-addition-and-subtraction | priority-pre 6 | Find 9 + 3. Fill the ten frame first. | Find 9 + 3. Fill the ten frame first. 9 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 1; 2; 12 |
-| g1-addition-and-subtraction | priority-post 3 | Khadija has 4 boxes of 10 marbles. Khadija buys 3 more boxes. Write how many now. | Khadija has 4 boxes of 10 marbles. Khadija buys 3 more boxes. Write how many now. 40 + 30 = (a) ___ Khadija has (b) ___ marbles. Type the answers in order, with a ; between them. | 70; 70 |
-| g1-addition-and-subtraction | priority-post 5 | Find the answers. | Find the answers. 51 + 1 = (a) ___ 66 − 1 = (b) ___ Type the answers in order, with a ; between them. | 52; 65 |
-| g1-addition-and-subtraction | priority-post 6 | Find 6 + 5. Fill the ten frame first. | Find 6 + 5. Fill the ten frame first. 6 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 4; 1; 11 |
+| g1-addition-and-subtraction | standard-pre 2 | Use the number line. | Use the number line. 16 + 4 = (a) ___ 16 + 5 = (b) ___ 16 + 6 = (c) ___ Type the answers in order, with a ; between them. | 20; 21; 22 |
+| g1-addition-and-subtraction | standard-pre 4 | Use base 10. Add the tens. | Use base 10. Add the tens. 24 + 20 = (a) ___ 57 + 20 = (b) ___ Type the answers in order, with a ; between them. | 44; 77 |
+| g1-addition-and-subtraction | standard-pre 6 | Find the answers. | Find the answers. 51 + 1 = (a) ___ 96 − 1 = (b) ___ Type the answers in order, with a ; between them. | 52; 95 |
+| g1-addition-and-subtraction | standard-post 2 | Complete the additions. | Complete the additions. 14 + 7 = (a) ___ 13 + 9 = (b) ___ 19 + 6 = (c) ___ 4 + 19 = (d) ___ Type the answers in order, with a ; between them. | 21; 22; 25; 23 |
+| g1-addition-and-subtraction | standard-post 4 | Khadija has 4 boxes of 10 marbles. Khadija buys 3 more boxes. Write how many now. | Khadija has 4 boxes of 10 marbles. Khadija buys 3 more boxes. Write how many now. 40 + 30 = (a) ___ Khadija has (b) ___ marbles. Type the answers in order, with a ; between them. | 70; 70 |
+| g1-addition-and-subtraction | standard-post 6 | Find the answers. | Find the answers. 51 + 1 = (a) ___ 66 − 1 = (b) ___ Type the answers in order, with a ; between them. | 52; 65 |
+| g1-addition-and-subtraction | priority-pre 2 | Use the number line. | Use the number line. 16 + 4 = (a) ___ 16 + 5 = (b) ___ 16 + 6 = (c) ___ Type the answers in order, with a ; between them. | 20; 21; 22 |
+| g1-addition-and-subtraction | priority-pre 4 | Use base 10. Add the tens. | Use base 10. Add the tens. 24 + 20 = (a) ___ 57 + 20 = (b) ___ Type the answers in order, with a ; between them. | 44; 77 |
+| g1-addition-and-subtraction | priority-pre 6 | Find the answers. | Find the answers. 51 + 1 = (a) ___ 96 − 1 = (b) ___ Type the answers in order, with a ; between them. | 52; 95 |
+| g1-addition-and-subtraction | priority-post 2 | Complete the additions. | Complete the additions. 14 + 7 = (a) ___ 13 + 9 = (b) ___ 19 + 6 = (c) ___ 4 + 19 = (d) ___ Type the answers in order, with a ; between them. | 21; 22; 25; 23 |
+| g1-addition-and-subtraction | priority-post 4 | Khadija has 4 boxes of 10 marbles. Khadija buys 3 more boxes. Write how many now. | Khadija has 4 boxes of 10 marbles. Khadija buys 3 more boxes. Write how many now. 40 + 30 = (a) ___ Khadija has (b) ___ marbles. Type the answers in order, with a ; between them. | 70; 70 |
+| g1-addition-and-subtraction | priority-post 6 | Find the answers. | Find the answers. 51 + 1 = (a) ___ 66 − 1 = (b) ___ Type the answers in order, with a ; between them. | 52; 65 |
+| g1-addition-and-subtraction | essential-pre 3 | Use base 10. Add the tens. | Use base 10. Add the tens. 24 + 20 = (a) ___ 57 + 20 = (b) ___ Type the answers in order, with a ; between them. | 44; 77 |
 | g1-addition-and-subtraction | essential-pre 5 | Find the answers. | Find the answers. 51 + 1 = (a) ___ 96 − 1 = (b) ___ Type the answers in order, with a ; between them. | 52; 95 |
-| g1-addition-and-subtraction | essential-pre 6 | Find 9 + 3. Fill the ten frame first. | Find 9 + 3. Fill the ten frame first. 9 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 1; 2; 12 |
 | g1-addition-and-subtraction | essential-post 3 | Khadija has 4 boxes of 10 marbles. Khadija buys 3 more boxes. Write how many now. | Khadija has 4 boxes of 10 marbles. Khadija buys 3 more boxes. Write how many now. 40 + 30 = (a) ___ Khadija has (b) ___ marbles. Type the answers in order, with a ; between them. | 70; 70 |
 | g1-addition-and-subtraction | essential-post 5 | Find the answers. | Find the answers. 51 + 1 = (a) ___ 66 − 1 = (b) ___ Type the answers in order, with a ; between them. | 52; 65 |
-| g1-addition-and-subtraction | essential-post 6 | Find 6 + 5. Fill the ten frame first. | Find 6 + 5. Fill the ten frame first. 6 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 4; 1; 11 |
+| g1-addition-and-subtraction | essential-post 6 | Find 15 − 7. Get to 10 first. | Find 15 − 7. Get to 10 first. 15 − 5 = (a) ___ 10 − 2 = (b) ___ Type the answers in order, with a ; between them. | 10; 8 |
 | g1-length-and-height | standard-pre 5 | Order the lines from longest to shortest. Write the letters. | Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | B; A; C |
 | g1-length-and-height | standard-pre 6 | Order the lines from shortest to longest. Write the letters. | Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | A; C; B |
 | g1-length-and-height | standard-post 6 | Order the bars from longest to shortest. Write the letters. | Order the bars from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | C; A; B |
@@ -197,11 +198,23 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g1-time | essential-pre 1 | Write the time. | Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them. | 6; 6; 30 |
 | g1-time | essential-post 1 | Write the time. | Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them. | 9; 9; 30 |
 | g1-time | essential-post 3 | Write the time. | Write the time. (a) ___ : (b) ___ Type the answers in order, with a ; between them. | 2; 00 |
-| g2-addition-and-subtraction | standard-pre 5 | Complete the column addition. | Complete the column addition. 291 + 416 = ___ Type the total. | 707 |
-| g2-addition-and-subtraction | standard-pre 8 | Find 12 + 23 + 31. | Find 12 + 23 + 31. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 60; 6; 66 |
-| g2-addition-and-subtraction | standard-post 5 | Complete the column addition. | Complete the column addition. 261 + 446 = ___ Type the total. | 707 |
-| g2-addition-and-subtraction | priority-pre 8 | Find 12 + 23 + 31. | Find 12 + 23 + 31. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 60; 6; 66 |
-| g2-addition-and-subtraction | essential-pre 8 | Find 12 + 23 + 31. | Find 12 + 23 + 31. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 60; 6; 66 |
+| g2-addition-and-subtraction | standard-pre 1 | 8 + 3: make 10 first. | 8 + 3: make 10 first. 8 + 2 + (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 1; 11 |
+| g2-addition-and-subtraction | standard-pre 2 | Think of the add fact. Then subtract. | Think of the add fact. Then subtract. 8 + (a) ___ = 15 15 − 8 = (b) ___ Type the answers in order, with a ; between them. | 7; 7 |
+| g2-addition-and-subtraction | standard-pre 7 | Complete the column addition. | Complete the column addition. 291 + 416 = ___ Type the total. | 707 |
+| g2-addition-and-subtraction | standard-pre 10 | Find 12 + 23 + 31. | Find 12 + 23 + 31. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 60; 6; 66 |
+| g2-addition-and-subtraction | standard-post 1 | 8 + 4: make 10 first. | 8 + 4: make 10 first. 8 + 2 + (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 2; 12 |
+| g2-addition-and-subtraction | standard-post 2 | Think of the add fact. Then subtract. | Think of the add fact. Then subtract. 5 + (a) ___ = 14 14 − 5 = (b) ___ Type the answers in order, with a ; between them. | 9; 9 |
+| g2-addition-and-subtraction | standard-post 7 | Complete the column addition. | Complete the column addition. 261 + 446 = ___ Type the total. | 707 |
+| g2-addition-and-subtraction | priority-pre 1 | 8 + 3: make 10 first. | 8 + 3: make 10 first. 8 + 2 + (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 1; 11 |
+| g2-addition-and-subtraction | priority-pre 2 | Think of the add fact. Then subtract. | Think of the add fact. Then subtract. 8 + (a) ___ = 15 15 − 8 = (b) ___ Type the answers in order, with a ; between them. | 7; 7 |
+| g2-addition-and-subtraction | priority-pre 10 | Find 12 + 23 + 31. | Find 12 + 23 + 31. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 60; 6; 66 |
+| g2-addition-and-subtraction | priority-post 1 | 8 + 4: make 10 first. | 8 + 4: make 10 first. 8 + 2 + (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 2; 12 |
+| g2-addition-and-subtraction | priority-post 2 | Think of the add fact. Then subtract. | Think of the add fact. Then subtract. 5 + (a) ___ = 14 14 − 5 = (b) ___ Type the answers in order, with a ; between them. | 9; 9 |
+| g2-addition-and-subtraction | essential-pre 1 | 8 + 3: make 10 first. | 8 + 3: make 10 first. 8 + 2 + (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 1; 11 |
+| g2-addition-and-subtraction | essential-pre 2 | Think of the add fact. Then subtract. | Think of the add fact. Then subtract. 8 + (a) ___ = 15 15 − 8 = (b) ___ Type the answers in order, with a ; between them. | 7; 7 |
+| g2-addition-and-subtraction | essential-pre 10 | Find 12 + 23 + 31. | Find 12 + 23 + 31. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 60; 6; 66 |
+| g2-addition-and-subtraction | essential-post 1 | 8 + 4: make 10 first. | 8 + 4: make 10 first. 8 + 2 + (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 2; 12 |
+| g2-addition-and-subtraction | essential-post 2 | Think of the add fact. Then subtract. | Think of the add fact. Then subtract. 5 + (a) ___ = 14 14 − 5 = (b) ___ Type the answers in order, with a ; between them. | 9; 9 |
 | g2-fractions-a | standard-pre 1 | Count the rows. Count the squares in one row. Count all the squares. | Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them. | 2; 5; 10 |
 | g2-fractions-a | standard-post 1 | Count the rows. Count the squares in one row. Count all the squares. | Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them. | 3; 2; 6 |
 | g2-fractions-a | priority-pre 1 | Count the rows. Count the squares in one row. Count all the squares. | Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them. | 2; 5; 10 |
@@ -906,7 +919,6 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g1-priority | priority-w16 2 | Order the lines from longest to shortest. Write the letters. | Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | B; A; C |
 | quiz-g1-priority | priority-w20 2 | Find 4 + 2. Then find 40 + 20. | Find 4 + 2. Then find 40 + 20. 4 + 2 = (a) ___ 40 + 20 = (b) ___ Type the answers in order, with a ; between them. | 6; 60 |
 | quiz-g1-priority | priority-w20 3 | Find the answers. | Find the answers. 81 + 1 = (a) ___ 96 − 1 = (b) ___ Type the answers in order, with a ; between them. | 82; 95 |
-| quiz-g1-priority | priority-w22 2 | Complete. What do you notice? | Complete. What do you notice? 11 − 4 = (a) ___ 13 − 6 = (b) ___ 15 − 8 = (c) ___ Type the answers in order, with a ; between them. | 7; 7; 7 |
 | quiz-g1-priority | priority-w36 2 | Count back in 3s from 90. | Count back in 3s from 90. 90, (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 87; 84; 81 |
 | quiz-g1-priority | priority-w38 3 | Count in 3s. Fill in the missing numbers. | Count in 3s. Fill in the missing numbers. Type the 4 answers in order, with a ; between them. | 6; 9; 15; 18 |
 | quiz-g1-standard | standard-w01 2 | Count the straws. | Count the straws. (a) ___ groups of 10 and (b) ___ more The number is (c) ___ . Type the answers in order, with a ; between them. | 5; 4; 54 |
@@ -934,27 +946,30 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g1-standard | standard-w16 2 | Order the lines from longest to shortest. Write the letters. | Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | B; A; C |
 | quiz-g1-standard | standard-w16 5 | 1 part is circled. How many equal parts are there? | 1 part is circled. How many equal parts are there? ___ parts | 4 |
 | quiz-g1-standard | standard-w20 2 | Find 4 + 2. Then find 40 + 20. | Find 4 + 2. Then find 40 + 20. 4 + 2 = (a) ___ 40 + 20 = (b) ___ Type the answers in order, with a ; between them. | 6; 60 |
-| quiz-g1-standard | standard-w21 4 | Order the lines from shortest to longest. Write the letters. | Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | A; C; B |
-| quiz-g1-standard | standard-w22 2 | Complete. What do you notice? | Complete. What do you notice? 11 − 4 = (a) ___ 13 − 6 = (b) ___ 15 − 8 = (c) ___ Type the answers in order, with a ; between them. | 7; 7; 7 |
+| quiz-g1-standard | standard-w21 6 | Order the lines from shortest to longest. Write the letters. | Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | A; C; B |
 | quiz-g2-essential | essential-w02 2 | What number is shown? | What number is shown? (a) ___ hundreds (b) ___ tens (c) ___ ones The number is (d) ___ . Type the answers in order, with a ; between them. | 2; 5; 8; 258 |
 | quiz-g2-essential | essential-w02 4 | Draw 50 with lines and dots. | Draw 50 with lines and dots. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them. | 5; 0 |
 | quiz-g2-essential | essential-w03 1 | Complete. | Complete. (a) ___ hundreds (b) ___ tens (c) ___ ones The number is (d) ___ . Type the answers in order, with a ; between them. | 5; 2; 8; 528 |
 | quiz-g2-essential | essential-w04 1 | Count the counters in 2s. | Count the counters in 2s. Type the 5 answers in order, with a ; between them. | 6; 8; 10; 12; 14 |
 | quiz-g2-essential | essential-w04 2 | Write the missing numbers. | Write the missing numbers. Type the 2 answers in order, with a ; between them. | 140; 170 |
 | quiz-g2-essential | essential-w05 3 | Count the counters in 2s. | Count the counters in 2s. Type the 5 answers in order, with a ; between them. | 6; 8; 10; 12; 14 |
-| quiz-g2-essential | essential-w06 1 | Eman makes this number. Eman takes away 4 tens. Complete. | Eman makes this number. Eman takes away 4 tens. Complete. (a) ___ − 40 = (b) ___ Type the answers in order, with a ; between them. | 463; 423 |
-| quiz-g2-essential | essential-w06 4 | Count the counters in 2s. | Count the counters in 2s. Type the 5 answers in order, with a ; between them. | 6; 8; 10; 12; 14 |
-| quiz-g2-essential | essential-w07 1 | Complete the part-whole model. | Complete the part-whole model. The whole is 972. One part is 872. What is the other part? Type the number. | 100 |
-| quiz-g2-essential | essential-w07 3 | Complete the column subtraction. | Complete the column subtraction. 744 − 221 = ___ | 523 |
-| quiz-g2-essential | essential-w07 4 | 24 − 6. Take the ones first. | 24 − 6. Take the ones first. 24 − 4 = (a) ___ 20 − 2 = (b) ___ Type the answers in order, with a ; between them. | 20; 18 |
-| quiz-g2-essential | essential-w08 4 | Complete. | Complete. 47 + 6 = ___ Type the 3 answers in order, with a ; between them. | 50; 53; 53 |
-| quiz-g2-essential | essential-w08 5 | Count the counters in 2s. | Count the counters in 2s. Type the 5 answers in order, with a ; between them. | 6; 8; 10; 12; 14 |
+| quiz-g2-essential | essential-w06 2 | 5 + 6: use a double. | 5 + 6: use a double. 5 + 5 + (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 1; 11 |
+| quiz-g2-essential | essential-w06 3 | Think of the add fact. Then subtract. | Think of the add fact. Then subtract. 3 + (a) ___ = 11 11 − 3 = (b) ___ Type the answers in order, with a ; between them. | 8; 8 |
+| quiz-g2-essential | essential-w06 5 | Count the counters in 2s. | Count the counters in 2s. Type the 5 answers in order, with a ; between them. | 6; 8; 10; 12; 14 |
+| quiz-g2-essential | essential-w07 1 | Eman makes this number. Eman takes away 4 tens. Complete. | Eman makes this number. Eman takes away 4 tens. Complete. (a) ___ − 40 = (b) ___ Type the answers in order, with a ; between them. | 463; 423 |
+| quiz-g2-essential | essential-w07 2 | Complete the part-whole model. | Complete the part-whole model. The whole is 972. One part is 872. What is the other part? Type the number. | 100 |
+| quiz-g2-essential | essential-w08 1 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 477 |
+| quiz-g2-essential | essential-w08 2 | Complete the column subtraction. | Complete the column subtraction. 744 − 221 = ___ | 523 |
+| quiz-g2-essential | essential-w08 6 | Think of the add fact. Then subtract. | Think of the add fact. Then subtract. 7 + (a) ___ = 13 13 − 7 = (b) ___ Type the answers in order, with a ; between them. | 6; 6 |
+| quiz-g2-essential | essential-w08 7 | Count the counters in 2s. | Count the counters in 2s. Type the 5 answers in order, with a ; between them. | 6; 8; 10; 12; 14 |
 | quiz-g2-essential | essential-w10 1 | Find 37 + 22. Draw the jumps. | Find 37 + 22. Draw the jumps. Jump (a) ___ tens and (b) ___ ones. 37 + 22 = (c) ___ Type the answers in order, with a ; between them. | 2; 2; 59 |
 | quiz-g2-essential | essential-w10 2 | Complete the column addition. | Complete the column addition. 379 + 115 = ___ Type the total. | 494 |
+| quiz-g2-essential | essential-w10 3 | Think of the add fact. Then subtract. | Think of the add fact. Then subtract. 7 + (a) ___ = 15 15 − 7 = (b) ___ Type the answers in order, with a ; between them. | 8; 8 |
 | quiz-g2-essential | essential-w11 2 | Find 49 − 21. Draw the jumps back. | Find 49 − 21. Draw the jumps back. Jump (a) ___ tens and (b) ___ ones. 49 − 21 = (c) ___ Type the answers in order, with a ; between them. | 2; 1; 28 |
-| quiz-g2-essential | essential-w11 3 | Complete the part-whole model. | Complete the part-whole model. The whole is 972. One part is 772. What is the other part? Type the number. | 200 |
+| quiz-g2-essential | essential-w11 3 | 24 − 6. Take the ones first. | 24 − 6. Take the ones first. 24 − 4 = (a) ___ 20 − 2 = (b) ___ Type the answers in order, with a ; between them. | 20; 18 |
 | quiz-g2-essential | essential-w12 2 | Complete the column addition. The lengths are in cm. | Complete the column addition. The lengths are in cm. 78 + 15 = ___ Type the total. | 93 |
 | quiz-g2-essential | essential-w12 3 | Find 49 − 21. Draw the jumps back. | Find 49 − 21. Draw the jumps back. Jump (a) ___ tens and (b) ___ ones. 49 − 21 = (c) ___ Type the answers in order, with a ; between them. | 2; 1; 28 |
+| quiz-g2-essential | essential-w12 4 | Complete the column subtraction. | Complete the column subtraction. 985 − 805 = ___ | 180 |
 | quiz-g2-essential | essential-w13 2 | Complete the column subtraction. The lengths are in cm. | Complete the column subtraction. The lengths are in cm. 94 − 57 = ___ cm | 37 |
 | quiz-g2-essential | essential-w13 3 | Find the length of the brush in inches and to the nearest centimeter. | Find the length of the brush in inches and to the nearest centimeter. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them. | 5; 13 |
 | quiz-g2-essential | essential-w14 4 | Find 37 + 22. Draw the jumps. | Find 37 + 22. Draw the jumps. Jump (a) ___ tens and (b) ___ ones. 37 + 22 = (c) ___ Type the answers in order, with a ; between them. | 2; 2; 59 |
@@ -979,24 +994,28 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g2-priority | priority-w03 4 | Complete the number line. | Complete the number line. 0, 10, 20, (a) ___, (b) ___, 50, 60, (c) ___, 80, (d) ___, 100. Type the answers in order, with a ; between them. | 30; 40; 70; 90 |
 | quiz-g2-priority | priority-w04 1 | Write the missing numbers. | Write the missing numbers. Type the 2 answers in order, with a ; between them. | 140; 170 |
 | quiz-g2-priority | priority-w04 2 | Circle the closer number. | Circle the closer number. Is the arrow closer to 400 or 500? | 400 |
-| quiz-g2-priority | priority-w05 2 | Eva makes this number. Eva takes away 4 tens. Complete. | Eva makes this number. Eva takes away 4 tens. Complete. (a) ___ − 40 = (b) ___ Type the answers in order, with a ; between them. | 463; 423 |
 | quiz-g2-priority | priority-w05 3 | Write the missing numbers. | Write the missing numbers. Type the 2 answers in order, with a ; between them. | 140; 160 |
-| quiz-g2-priority | priority-w06 1 | Complete the part-whole model. | Complete the part-whole model. The whole is 972. One part is 872. What is the other part? Type the number. | 100 |
-| quiz-g2-priority | priority-w07 1 | I know 6 + 4 = 10. Complete. | I know 6 + 4 = 10. Complete. 60 + 40 = (a) ___ 600 + 400 = (b) ___ Type the answers in order, with a ; between them. | 100; 1,000 |
-| quiz-g2-priority | priority-w07 3 | Complete the column subtraction. | Complete the column subtraction. 744 − 221 = ___ | 523 |
-| quiz-g2-priority | priority-w07 5 | Complete the part-whole model. | Complete the part-whole model. The whole is 972. One part is 772. What is the other part? Type the number. | 200 |
-| quiz-g2-priority | priority-w07 6 | Complete the number line. | Complete the number line. 20, (a) ___, 22, (b) ___, 24, (c) ___, 26, 27, (d) ___, 29, 30. Type the answers in order, with a ; between them. | 21; 23; 25; 28 |
-| quiz-g2-priority | priority-w08 5 | Complete. | Complete. 47 + 6 = ___ Type the 3 answers in order, with a ; between them. | 50; 53; 53 |
-| quiz-g2-priority | priority-w09 1 | Estimate 705 − 194. Then work it out exactly. | Estimate 705 − 194. Then work it out exactly. Estimate: (a) ___ − (b) ___ = (c) ___ Exact: 705 − 194 = (d) ___ Type the answers in order, with a ; between them. | 700; 200; 500; 511 |
-| quiz-g2-priority | priority-w09 2 | Sam says 85 − 32 = 63. Check it. Fix it. | Sam says 85 − 32 = 63. Check it. Fix it. 63 + 32 = (a) ___ Is Sam correct? (b) ___ Type Yes or No. 85 − 32 = (c) ___ Type the answers in order, with a ; between them. | 95; No; 53 |
-| quiz-g2-priority | priority-w09 5 | Complete. | Complete. 523 + 40 = (a) ___ 368 − 50 = (b) ___ Type the answers in order, with a ; between them. | 563; 318 |
+| quiz-g2-priority | priority-w06 1 | 5 + 6: use a double. | 5 + 6: use a double. 5 + 5 + (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 1; 11 |
+| quiz-g2-priority | priority-w06 2 | Think of the add fact. Then subtract. | Think of the add fact. Then subtract. 3 + (a) ___ = 11 11 − 3 = (b) ___ Type the answers in order, with a ; between them. | 8; 8 |
+| quiz-g2-priority | priority-w06 4 | Eman makes this number. Eman takes away 4 tens. Complete. | Eman makes this number. Eman takes away 4 tens. Complete. (a) ___ − 40 = (b) ___ Type the answers in order, with a ; between them. | 463; 423 |
+| quiz-g2-priority | priority-w06 5 | Complete the part-whole model. | Complete the part-whole model. The whole is 972. One part is 872. What is the other part? Type the number. | 100 |
+| quiz-g2-priority | priority-w07 4 | I know 6 + 4 = 10. Complete. | I know 6 + 4 = 10. Complete. 60 + 40 = (a) ___ 600 + 400 = (b) ___ Type the answers in order, with a ; between them. | 100; 1,000 |
+| quiz-g2-priority | priority-w07 5 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 477 |
+| quiz-g2-priority | priority-w07 6 | Complete. | Complete. 523 + 40 = (a) ___ 368 − 50 = (b) ___ Type the answers in order, with a ; between them. | 563; 318 |
+| quiz-g2-priority | priority-w07 7 | Complete the number line. | Complete the number line. 20, (a) ___, 22, (b) ___, 24, (c) ___, 26, 27, (d) ___, 29, 30. Type the answers in order, with a ; between them. | 21; 23; 25; 28 |
+| quiz-g2-priority | priority-w08 1 | Complete the column subtraction. | Complete the column subtraction. 744 − 221 = ___ | 523 |
+| quiz-g2-priority | priority-w08 6 | 9 + 3: make 10 first. | 9 + 3: make 10 first. 9 + 1 + (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 2; 12 |
+| quiz-g2-priority | priority-w09 2 | Estimate 705 − 194. Then work it out exactly. | Estimate 705 − 194. Then work it out exactly. Estimate: (a) ___ − (b) ___ = (c) ___ Exact: 705 − 194 = (d) ___ Type the answers in order, with a ; between them. | 700; 200; 500; 511 |
+| quiz-g2-priority | priority-w09 3 | Saad says 85 − 32 = 63. Check it. Fix it. | Saad says 85 − 32 = 63. Check it. 63 + 32 = (a) ___ Is Saad correct? Type Yes or No: (b) ___ Fix it. 85 − 32 = (c) ___ Type the answers in order, with a ; between them. | 95; No; 53 |
+| quiz-g2-priority | priority-w09 5 | Complete the column subtraction. | Complete the column subtraction. 985 − 805 = ___ | 180 |
 | quiz-g2-priority | priority-w10 1 | Find 37 + 22. Draw the jumps. | Find 37 + 22. Draw the jumps. Jump (a) ___ tens and (b) ___ ones. 37 + 22 = (c) ___ Type the answers in order, with a ; between them. | 2; 2; 59 |
-| quiz-g2-priority | priority-w10 3 | 58 + 5. Fill the ten first. | 58 + 5. Fill the ten first. 58 + 2 = (a) ___ 60 + 3 = (b) ___ Type the answers in order, with a ; between them. | 60; 63 |
+| quiz-g2-priority | priority-w10 3 | Complete the part-whole model. | Complete the part-whole model. The whole is 972. One part is 772. What is the other part? Type the number. | 200 |
 | quiz-g2-priority | priority-w11 3 | Find 49 − 21. Draw the jumps back. | Find 49 − 21. Draw the jumps back. Jump (a) ___ tens and (b) ___ ones. 49 − 21 = (c) ___ Type the answers in order, with a ; between them. | 2; 1; 28 |
-| quiz-g2-priority | priority-w11 4 | Complete the column addition. | Complete the column addition. 379 + 115 = ___ Type the total. | 494 |
 | quiz-g2-priority | priority-w12 2 | Complete the column addition. The lengths are in cm. | Complete the column addition. The lengths are in cm. 78 + 15 = ___ Type the total. | 93 |
 | quiz-g2-priority | priority-w12 3 | Find 49 − 21. Draw the jumps back. | Find 49 − 21. Draw the jumps back. Jump (a) ___ tens and (b) ___ ones. 49 − 21 = (c) ___ Type the answers in order, with a ; between them. | 2; 1; 28 |
+| quiz-g2-priority | priority-w12 4 | Complete the column addition. | Complete the column addition. 379 + 115 = ___ Type the total. | 494 |
 | quiz-g2-priority | priority-w13 1 | Complete the column subtraction. The lengths are in cm. | Complete the column subtraction. The lengths are in cm. 94 − 57 = ___ cm | 37 |
+| quiz-g2-priority | priority-w13 4 | Estimate 705 − 194. Then work it out exactly. | Estimate 705 − 194. Then work it out exactly. Estimate: (a) ___ − (b) ___ = (c) ___ Exact: 705 − 194 = (d) ___ Type the answers in order, with a ; between them. | 700; 200; 500; 511 |
 | quiz-g2-priority | priority-w14 1 | Find the length of the brush in inches and to the nearest centimeter. | Find the length of the brush in inches and to the nearest centimeter. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them. | 5; 13 |
 | quiz-g2-priority | priority-w14 6 | Find 37 + 22. Draw the jumps. | Find 37 + 22. Draw the jumps. Jump (a) ___ tens and (b) ___ ones. 37 + 22 = (c) ___ Type the answers in order, with a ; between them. | 2; 2; 59 |
 | quiz-g2-priority | priority-w17 1 | Convert 645 dh to riyals and dirhams. | Convert 645 dh to riyals and dirhams. 645 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them. | 6; 45 |
@@ -1019,25 +1038,31 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g2-standard | standard-w03 3 | Order from smallest to greatest. | Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 115; 122; 205 |
 | quiz-g2-standard | standard-w03 4 | Count in 5s. Fill in the missing numbers. | Count in 5s. Fill in the missing numbers. Type the 3 answers in order, with a ; between them. | 30; 35; 45 |
 | quiz-g2-standard | standard-w03 5 | Count in 50s. Fill in the track. | Count in 50s. Fill in the track. Type the 4 answers in order, with a ; between them. | 350; 400; 450; 500 |
-| quiz-g2-standard | standard-w04 2 | Eva makes this number. Eva takes away 4 tens. Complete. | Eva makes this number. Eva takes away 4 tens. Complete. (a) ___ − 40 = (b) ___ Type the answers in order, with a ; between them. | 463; 423 |
 | quiz-g2-standard | standard-w04 3 | Write the value of the 3. | Write the value of the 3. 137: (a) ___ 390: (b) ___ Type the answers in order, with a ; between them. | 30; 300 |
-| quiz-g2-standard | standard-w05 1 | Complete the part-whole model. | Complete the part-whole model. The whole is 972. One part is 872. What is the other part? Type the number. | 100 |
-| quiz-g2-standard | standard-w06 3 | I know 6 + 4 = 10. Complete. | I know 6 + 4 = 10. Complete. 60 + 40 = (a) ___ 600 + 400 = (b) ___ Type the answers in order, with a ; between them. | 100; 1,000 |
-| quiz-g2-standard | standard-w06 5 | Complete the column subtraction. | Complete the column subtraction. 744 − 221 = ___ | 523 |
-| quiz-g2-standard | standard-w07 6 | Complete the column addition. | Complete the column addition. 680 + 209 = ___ Type the total. | 889 |
-| quiz-g2-standard | standard-w08 4 | Estimate 705 − 194. Then work it out exactly. | Estimate 705 − 194. Then work it out exactly. Estimate: (a) ___ − (b) ___ = (c) ___ Exact: 705 − 194 = (d) ___ Type the answers in order, with a ; between them. | 700; 200; 500; 511 |
-| quiz-g2-standard | standard-w08 5 | Sam says 85 − 32 = 63. Check it. Fix it. | Sam says 85 − 32 = 63. Check it. Fix it. 63 + 32 = (a) ___ Is Sam correct? (b) ___ Type Yes or No. 85 − 32 = (c) ___ Type the answers in order, with a ; between them. | 95; No; 53 |
+| quiz-g2-standard | standard-w05 1 | 5 + 6: use a double. | 5 + 6: use a double. 5 + 5 + (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 1; 11 |
+| quiz-g2-standard | standard-w05 2 | Think of the add fact. Then subtract. | Think of the add fact. Then subtract. 3 + (a) ___ = 11 11 − 3 = (b) ___ Type the answers in order, with a ; between them. | 8; 8 |
+| quiz-g2-standard | standard-w05 4 | Eman makes this number. Eman takes away 4 tens. Complete. | Eman makes this number. Eman takes away 4 tens. Complete. (a) ___ − 40 = (b) ___ Type the answers in order, with a ; between them. | 463; 423 |
+| quiz-g2-standard | standard-w06 1 | Complete the part-whole model. | Complete the part-whole model. The whole is 972. One part is 872. What is the other part? Type the number. | 100 |
+| quiz-g2-standard | standard-w07 1 | I know 6 + 4 = 10. Complete. | I know 6 + 4 = 10. Complete. 60 + 40 = (a) ___ 600 + 400 = (b) ___ Type the answers in order, with a ; between them. | 100; 1,000 |
+| quiz-g2-standard | standard-w07 2 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 477 |
+| quiz-g2-standard | standard-w07 3 | Complete the column subtraction. | Complete the column subtraction. 744 − 221 = ___ | 523 |
+| quiz-g2-standard | standard-w07 6 | Complete. | Complete. 47 + 6 = ___ Type the 3 answers in order, with a ; between them. | 50; 53; 53 |
 | quiz-g2-standard | standard-w08 6 | 24 − 6. Take the ones first. | 24 − 6. Take the ones first. 24 − 4 = (a) ___ 20 − 2 = (b) ___ Type the answers in order, with a ; between them. | 20; 18 |
-| quiz-g2-standard | standard-w09 1 | Mo scores 65 points, then 22 points. Find Mo's total. | Mo scores 65 points, then 22 points. Find Mo's total. Do you add or subtract? Type + or − for (a). 65 (a) ___ 22 = (b) ___ Type the answers in order, with a ; between them. | +; 87 |
+| quiz-g2-standard | standard-w09 2 | Estimate 705 − 194. Then work it out exactly. | Estimate 705 − 194. Then work it out exactly. Estimate: (a) ___ − (b) ___ = (c) ___ Exact: 705 − 194 = (d) ___ Type the answers in order, with a ; between them. | 700; 200; 500; 511 |
+| quiz-g2-standard | standard-w09 3 | Saad says 85 − 32 = 63. Check it. Fix it. | Saad says 85 − 32 = 63. Check it. 63 + 32 = (a) ___ Is Saad correct? Type Yes or No: (b) ___ Fix it. 85 − 32 = (c) ___ Type the answers in order, with a ; between them. | 95; No; 53 |
+| quiz-g2-standard | standard-w09 4 | Mo scores 65 points, then 22 points. Find Mo's total. | Mo scores 65 points, then 22 points. Find Mo's total. Do you add or subtract? Type + or − for (a). 65 (a) ___ 22 = (b) ___ Type the answers in order, with a ; between them. | +; 87 |
+| quiz-g2-standard | standard-w09 7 | Think of the add fact. Then subtract. | Think of the add fact. Then subtract. 7 + (a) ___ = 13 13 − 7 = (b) ___ Type the answers in order, with a ; between them. | 6; 6 |
 | quiz-g2-standard | standard-w10 1 | Complete the number line. | Complete the number line. 0, 10, 20, (a) ___, (b) ___, 50, 60, (c) ___, 80, (d) ___, 100. Type the answers in order, with a ; between them. | 30; 40; 70; 90 |
 | quiz-g2-standard | standard-w10 2 | Write the missing numbers. | Write the missing numbers. Type the 2 answers in order, with a ; between them. | 140; 170 |
-| quiz-g2-standard | standard-w10 4 | Complete the column subtraction. | Complete the column subtraction. 985 − 805 = ___ | 180 |
+| quiz-g2-standard | standard-w10 3 | Dana says 325 − 231 is more than 100. Is Dana right? Circle Yes or No. | Dana says 325 − 231 is more than 100. Is Dana right? Type Yes or No: (a) ___ 325 − 231 = (b) ___ Type the answers in order, with a ; between them. | No; 94 |
+| quiz-g2-standard | standard-w10 4 | 58 + 5. Fill the ten first. | 58 + 5. Fill the ten first. 58 + 2 = (a) ___ 60 + 3 = (b) ___ Type the answers in order, with a ; between them. | 60; 63 |
 | quiz-g2-standard | standard-w11 1 | Circle the closer number. | Circle the closer number. Is the arrow closer to 400 or 500? | 400 |
 | quiz-g2-standard | standard-w11 2 | Complete the number line. | Complete the number line. 20, (a) ___, 22, (b) ___, 24, (c) ___, 26, 27, (d) ___, 29, 30. Type the answers in order, with a ; between them. | 21; 23; 25; 28 |
-| quiz-g2-standard | standard-w11 3 | Complete the column addition. | Complete the column addition. 379 + 115 = ___ Type the total. | 494 |
+| quiz-g2-standard | standard-w11 3 | Use 13 − 6 = 7. Find 130 − 60. | Use 13 − 6 = 7. Find 130 − 60. 130 − 60 = (a) ___ I know because 13 tens − 6 tens = (b) ___ tens. Type the answers in order, with a ; between them. | 70; 7 |
 | quiz-g2-standard | standard-w12 1 | Find 37 + 22. Draw the jumps. | Find 37 + 22. Draw the jumps. Jump (a) ___ tens and (b) ___ ones. 37 + 22 = (c) ___ Type the answers in order, with a ; between them. | 2; 2; 59 |
 | quiz-g2-standard | standard-w12 4 | What numbers are the arrows pointing to? | What numbers are the arrows pointing to? The arrows point to (a) ___ , (b) ___ and (c) ___ . Each interval is worth (d) ___ Type the answers in order, with a ; between them. | 20; 60; 90; 10 |
 | quiz-g2-standard | standard-w13 3 | Complete the column addition. The lengths are in cm. | Complete the column addition. The lengths are in cm. 78 + 15 = ___ Type the total. | 93 |
+| quiz-g2-standard | standard-w13 5 | Saad says 85 − 32 = 63. Check it. Fix it. | Saad says 85 − 32 = 63. Check it. 63 + 32 = (a) ___ Is Saad correct? Type Yes or No: (b) ___ Fix it. 85 − 32 = (c) ___ Type the answers in order, with a ; between them. | 95; No; 53 |
 | quiz-g2-standard | standard-w14 1 | Complete the column subtraction. The lengths are in cm. | Complete the column subtraction. The lengths are in cm. 94 − 57 = ___ cm | 37 |
 | quiz-g2-standard | standard-w15 2 | Find the length of the brush in inches and to the nearest centimeter. | Find the length of the brush in inches and to the nearest centimeter. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them. | 5; 13 |
 | quiz-g2-standard | standard-w15 5 | Complete the column subtraction. The lengths are in cm. | Complete the column subtraction. The lengths are in cm. 94 − 57 = ___ cm | 37 |
@@ -2262,7 +2287,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-statistics-data-pk | rung-post 2 | Circle all the acorns. | Circle all the acorns. How many do you circle? Type the number. | 3 |
 | rung-statistics-data-pk | rung-postb 1 | Circle all the star buttons. | Circle all the star buttons. How many do you circle? Type the number. | 3 |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (1575)
+## Paper only: the teacher marks the paper copy and enters right / wrong (1579)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -2354,14 +2379,14 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | domain-k-md | domain-post 3 | Circle all the words for the melon. | heavy, large |
 | domain-k-oa | domain-pre 6 | 6 crayons. 4 are red. Find the blue crayons. | 2 blue crayons |
 | domain-k-oa | domain-post 6 | 7 crayons. 5 are red. Find the blue crayons. | 2 blue crayons |
-| g1-addition-and-subtraction | standard-pre 2 | Complete the table. | 14, 34 |
-| g1-addition-and-subtraction | standard-pre 4 | Complete the facts. | 11 |
-| g1-addition-and-subtraction | standard-post 2 | Complete the table. | 38, 48, 58 |
-| g1-addition-and-subtraction | standard-post 4 | Complete the facts. | 10 |
-| g1-addition-and-subtraction | priority-pre 2 | Complete the table. | 14, 34 |
-| g1-addition-and-subtraction | priority-pre 4 | Complete the facts. | 11 |
-| g1-addition-and-subtraction | priority-post 2 | Complete the table. | 38, 48, 58 |
-| g1-addition-and-subtraction | priority-post 4 | Complete the facts. | 10 |
+| g1-addition-and-subtraction | standard-pre 3 | Complete the table. | 14, 34 |
+| g1-addition-and-subtraction | standard-pre 5 | Complete the facts. | 11 |
+| g1-addition-and-subtraction | standard-post 3 | Complete the table. | 38, 48, 58 |
+| g1-addition-and-subtraction | standard-post 5 | Complete the facts. | 10 |
+| g1-addition-and-subtraction | priority-pre 3 | Complete the table. | 14, 34 |
+| g1-addition-and-subtraction | priority-pre 5 | Complete the facts. | 11 |
+| g1-addition-and-subtraction | priority-post 3 | Complete the table. | 38, 48, 58 |
+| g1-addition-and-subtraction | priority-post 5 | Complete the facts. | 10 |
 | g1-addition-and-subtraction | essential-pre 2 | Complete the table. | 14, 34 |
 | g1-addition-and-subtraction | essential-pre 4 | Complete the facts. | 11 |
 | g1-addition-and-subtraction | essential-post 2 | Complete the table. | 38, 48, 58 |
@@ -2411,17 +2436,17 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g1-time | standard-pre 2 | Draw the hands. Show 6:30. | minute hand to 6; hour hand halfway between 6 and 7 |
 | g1-time | priority-pre 2 | Draw the hands. Show 6:30. | minute hand to 6; hour hand halfway between 6 and 7 |
 | g1-time | essential-pre 2 | Draw the hands. Show 6:30. | minute hand to 6; hour hand halfway between 6 and 7 |
-| g2-addition-and-subtraction | standard-pre 4 | Use the bar model. Write 2 subtraction facts. | 20 |
-| g2-addition-and-subtraction | standard-pre 7 | Write the fact family. | 8 + 6 = 14 |
-| g2-addition-and-subtraction | standard-post 4 | Use the bar model. Write 2 subtraction facts. | 20 |
-| g2-addition-and-subtraction | standard-post 7 | Write the fact family. | 8 + 7 = 15 |
-| g2-addition-and-subtraction | standard-post 8 | Circle True or False. 20 + 30 + 10 + 20 = 80 | True: 8 tens = 80 |
-| g2-addition-and-subtraction | priority-pre 4 | Use the bar model. Write 2 subtraction facts. | 20 |
-| g2-addition-and-subtraction | priority-pre 7 | Write the fact family. | 8 + 6 = 14 |
-| g2-addition-and-subtraction | priority-post 4 | Use the bar model. Write 2 subtraction facts. | 20 |
-| g2-addition-and-subtraction | priority-post 7 | Write the fact family. | 8 + 7 = 15 |
-| g2-addition-and-subtraction | priority-post 8 | Circle True or False. 20 + 30 + 10 + 20 = 80 | True: 8 tens = 80 |
-| g2-addition-and-subtraction | essential-post 8 | Circle True or False. 20 + 30 + 10 + 20 = 80 | True: 8 tens = 80 |
+| g2-addition-and-subtraction | standard-pre 6 | Use the bar model. Write 2 subtraction facts. | 20 |
+| g2-addition-and-subtraction | standard-pre 9 | Write the fact family. | 8 + 6 = 14 |
+| g2-addition-and-subtraction | standard-post 6 | Use the bar model. Write 2 subtraction facts. | 20 |
+| g2-addition-and-subtraction | standard-post 9 | Write the fact family. | 8 + 7 = 15 |
+| g2-addition-and-subtraction | standard-post 10 | Circle True or False. 20 + 30 + 10 + 20 = 80 | True: 8 tens = 80 |
+| g2-addition-and-subtraction | priority-pre 6 | Use the bar model. Write 2 subtraction facts. | 20 |
+| g2-addition-and-subtraction | priority-pre 9 | Write the fact family. | 8 + 6 = 14 |
+| g2-addition-and-subtraction | priority-post 6 | Use the bar model. Write 2 subtraction facts. | 20 |
+| g2-addition-and-subtraction | priority-post 9 | Write the fact family. | 8 + 7 = 15 |
+| g2-addition-and-subtraction | priority-post 10 | Circle True or False. 20 + 30 + 10 + 20 = 80 | True: 8 tens = 80 |
+| g2-addition-and-subtraction | essential-post 10 | Circle True or False. 20 + 30 + 10 + 20 = 80 | True: 8 tens = 80 |
 | g2-length-and-perimeter | standard-pre 2 | Measure the length and the width of your desk in cm. Find the difference. | Answers vary: length − width |
 | g2-length-and-perimeter | standard-post 2 | Measure the length and the width of your desk in cm. Find the difference. | Answers vary: length − width |
 | g2-length-and-perimeter | standard-post 7 | The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser. | 2: 1 X |
@@ -2976,8 +3001,9 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g1-essential | essential-w18 3 | Circle the shapes with 1 equal part shaded. | A and C |
 | quiz-g1-essential | essential-w19 2 | Complete the picture graph. Use the numbers. | cat 2, dog 3 circles |
 | quiz-g1-essential | essential-w21 1 | Cross out the wrong facts. | Cross out 6 − 4 = 10 and 4 − 10 = 6 |
-| quiz-g1-essential | essential-w21 3 | 1 circle = 1 vote. How many circles do you draw for 6 votes? | 6 circles |
-| quiz-g1-essential | essential-w22 4 | Draw tally marks for 14. | 2 gates and 4 marks |
+| quiz-g1-essential | essential-w21 4 | 1 circle = 1 vote. How many circles do you draw for 6 votes? | 6 circles |
+| quiz-g1-essential | essential-w22 5 | Draw tally marks for 14. | 2 gates and 4 marks |
+| quiz-g1-essential | essential-w24 3 | Complete the picture graph. Use the tally chart. | pencil 3, eraser 5, ruler 4 circles |
 | quiz-g1-priority | priority-w03 4 | Fill in the number line. | 43, 44 |
 | quiz-g1-priority | priority-w03 5 | Draw tens and ones to show 42. | 4 rods and 2 cubes |
 | quiz-g1-priority | priority-w04 2 | Write <, > or =. | 40 |
@@ -2999,8 +3025,8 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g1-priority | priority-w20 1 | Cross out the wrong facts. | Cross out 6 − 4 = 10 and 4 − 10 = 6 |
 | quiz-g1-priority | priority-w20 4 | 1 circle = 1 vote. How many circles do you draw for 6 votes? | 6 circles |
 | quiz-g1-priority | priority-w21 2 | Draw the jumps from 8 back to 4. Count them. Complete. | 4 |
-| quiz-g1-priority | priority-w22 4 | Use the bond to 10. | 14 |
-| quiz-g1-priority | priority-w22 5 | Complete the picture graph. Use the tally chart. | pencil 3, eraser 5, ruler 4 circles |
+| quiz-g1-priority | priority-w22 5 | Use the bond to 10. | 14 |
+| quiz-g1-priority | priority-w22 6 | Complete the picture graph. Use the tally chart. | pencil 3, eraser 5, ruler 4 circles |
 | quiz-g1-priority | priority-w32 1 | Circle the numbers you say when you count in 3s from 0. | 3, 6, 9, 12, 15 (0 is right too) |
 | quiz-g1-priority | priority-w36 1 | Color three quarters of the square. | any 3 of the 4 parts colored |
 | quiz-g1-standard | standard-w03 2 | Fill in the number line. | 43, 44 |
@@ -3019,8 +3045,9 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g1-standard | standard-w18 7 | Circle the shapes with 1 equal part shaded. | A and C |
 | quiz-g1-standard | standard-w20 1 | Cross out the wrong facts. | Cross out 6 − 4 = 10 and 4 − 10 = 6 |
 | quiz-g1-standard | standard-w21 2 | Draw the jumps from 8 back to 4. Count them. Complete. | 4 |
-| quiz-g1-standard | standard-w22 3 | Use the bond to 10. | 14 |
-| quiz-g2-essential | essential-w08 3 | Complete the column subtraction. | 7 tens 12 ones |
+| quiz-g1-standard | standard-w22 6 | Use the bond to 10. | 14 |
+| quiz-g2-essential | essential-w05 4 | Circle True or False. | True; False |
+| quiz-g2-essential | essential-w08 5 | Complete the column subtraction. | 7 tens 12 ones |
 | quiz-g2-essential | essential-w12 1 | Measure the length and the width of your desk in cm. Find the difference. | Answers vary: length − width |
 | quiz-g2-essential | essential-w13 4 | Measure the length and the width of your desk in cm. Find the difference. | Answers vary: length − width |
 | quiz-g2-essential | essential-w14 3 | Measure the length and the width of your desk in cm. Find the difference. | Answers vary: length − width |
@@ -3030,8 +3057,10 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g2-essential | essential-w25 1 | Complete to make 1 whole. | 1 and 1 |
 | quiz-g2-essential | essential-w29 1 | Draw 4 equal groups of 6. | 4 plates with 6 counters on each |
 | quiz-g2-essential | essential-w30 2 | Circle equal or not equal. Explain why. | A equal |
-| quiz-g2-priority | priority-w08 2 | Complete the column subtraction. | 7 tens 12 ones |
-| quiz-g2-priority | priority-w08 6 | Draw an arrow to 480. | An arrow at the 8th mark |
+| quiz-g2-priority | priority-w05 4 | Circle True or False. | True; False |
+| quiz-g2-priority | priority-w08 4 | Complete the column subtraction. | 7 tens 12 ones |
+| quiz-g2-priority | priority-w08 5 | Complete the column addition. | 2 + 5 = 7 |
+| quiz-g2-priority | priority-w08 7 | Draw an arrow to 480. | An arrow at the 8th mark |
 | quiz-g2-priority | priority-w12 1 | Measure the length and the width of your desk in cm. Find the difference. | Answers vary: length − width |
 | quiz-g2-priority | priority-w13 3 | Measure the length and the width of your desk in cm. Find the difference. | Answers vary: length − width |
 | quiz-g2-priority | priority-w14 5 | Measure the length and the width of your desk in cm. Find the difference. | Answers vary: length − width |
@@ -3048,8 +3077,8 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g2-priority | priority-w29 5 | Complete to make 1 whole. | 1 and 1 |
 | quiz-g2-priority | priority-w34 1 | Draw a hexagon. It has 6 sides. | Any closed shape with 6 straight sides and 6 vertices |
 | quiz-g2-priority | priority-w35 2 | Circle all the polygons. | A and C |
-| quiz-g2-standard | standard-w07 4 | Complete the column subtraction. | 7 tens 12 ones |
-| quiz-g2-standard | standard-w07 7 | Write <, > or =. | = |
+| quiz-g2-standard | standard-w08 2 | Complete the column subtraction. | 7 tens 12 ones |
+| quiz-g2-standard | standard-w08 4 | Complete the column addition. | 2 + 5 = 7 |
 | quiz-g2-standard | standard-w13 2 | Measure the length and the width of your desk in cm. Find the difference. | Answers vary: length − width |
 | quiz-g2-standard | standard-w17 4 | Draw an X for each pencil in the table. | 5: 2 Xs |
 | quiz-g2-standard | standard-w19 1 | Draw the hands. Show 20 minutes to 2. | Long hand on 8. Short hand between 1 and 2, nearer 2. |

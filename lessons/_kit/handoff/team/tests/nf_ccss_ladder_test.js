@@ -45,7 +45,7 @@ for (const [g, E] of Object.entries(EARLY)) {
   ok(!g_pk.levels.flatMap(L => L.facts).some(f => /[+−=]/.test(f.t)), 'PK: no written equations (pictures and spoken questions only)'); }
 // Grades 2, 4 and 5 (nfb, 20 Dec): same rules. G2 has no x or / at all (times tables start in Grade 3); G4 and G5 no 11s or 12s.
 const OTHER = {
-  G2: { names: [[0, 'Doubles and near doubles (7 + 7, 7 + 8)'], [1, '10 or 100 more or less'], [7, 'Bonds to 100 (35 + 65)']], lessons: { 'g2-find-1-10-or-100-more-or-less': 2, 'g2-add-and-subtract-100s': 3, 'g2-complements-to-100': 4, 'g2-tell-the-time-to-5-minutes': 10 } },
+  G2: { names: [[0, 'Doubles and near doubles (7 + 7, 7 + 8)'], [1, '10 or 100 more or less'], [7, 'Bonds to 100 (35 + 65)']], lessons: { 'g2-find-1-10-or-100-more-or-less': 2, 'g2-add-and-subtract-100s': 3, 'g2-complements-to-100': 5, 'g2-tell-the-time-to-5-minutes': 10 } },
   G4: { names: [[0, '1,000, 10,000 and 100,000 more or less'], [3, 'Divide by 10, 100 and 1,000'], [16, 'Factor pairs to 100 (4 × □ = 64)']], lessons: { 'g4-powers-of-10': 1, 'g4-multiply-by-10-100-and-1000': 3, 'g4-factors': 17, 'g4-decimals-up-to-2-decimal-places': 10 } },
   G5: { names: [[0, 'Powers of 10 (10³ = 1,000)'], [5, 'Add and subtract fractions: unlike denominators (1/2 + 1/4)'], [8, 'Fractions as division (3 ÷ 4 = 3/4)']], lessons: { 'g5-powers-of-10': 1, 'g5-multiply-by-10-100-and-1000': 3, 'g5-fractions-as-division': 8, 'g5-round-any-integer': 15 } },
 };

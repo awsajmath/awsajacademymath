@@ -68,7 +68,7 @@
     const g = normG(grade), e = ((D && D.exams) || []).find(x => normG(x.grade) === g && String(x.domain).toUpperCase() === String(dom || '').toUpperCase());
     if (!e) return null;
     const f = e.files || {};
-    return { name: e.name, slug: e.slug, pre: sRel(f.pre), preKey: sRel(f.pre_key), post: sRel(f.post), postKey: sRel(f.post_key), ccss: e.standards_covered || e.standards_taught || [], minutes: e.minutes || 0, items: e.items || 0, preWeek: e.pre_week, postWeek: e.post_week };
+    return { name: e.name, slug: e.slug, pre: sRel(f.pre), preKey: sRel(f.pre_key), post: sRel(f.post), postKey: sRel(f.post_key), explain: f.explain ? { A: sRel(f.explain.pre), AKey: sRel(f.explain.pre_key), B: sRel(f.explain.post), BKey: sRel(f.explain.post_key) } : null, ccss: e.standards_covered || e.standards_taught || [], minutes: e.minutes || 0, items: e.items || 0, preWeek: e.pre_week, postWeek: e.post_week };
   }
   // the placement check of a strand: {A, AKey, B, BKey}
   const placement = (T, slug) => pick(strandTest(T, slug));
@@ -205,10 +205,10 @@
         else if (v && typeof v === 'object') walk(v); }
     })(T);
   }
-  // the player link for one paper PDF, or '' (the first pilot's pre.pdf / post.pdf have no question list; a domain assessment's have)
+  // the player link for one paper PDF, or '' (the first pilot's pre.pdf / post.pdf have no question list; a domain assessment's have, its explain page has not)
   function slidesHref(h) {
     const m = /^lessons\/tests\/(.+\/)([^/]+\.pdf)$/i.exec(h || '');
-    return m && DIRS.has(m[1]) && (/^domain-/.test(m[1]) || !/^(pre|post)(-key)?\.pdf$/i.test(m[2])) ? 'lessons/paper/?pdf=' + encodeURIComponent(h).replace(/%2F/g, '/') : '';
+    return m && DIRS.has(m[1]) && !/^explain-/i.test(m[2]) && (/^domain-/.test(m[1]) || !/^(pre|post)(-key)?\.pdf$/i.test(m[2])) ? 'lessons/paper/?pdf=' + encodeURIComponent(h).replace(/%2F/g, '/') : '';
   }
   const slidesBtn = (h, isKey) => { const s = slidesHref(h); return s ? `<a class="as-b as-sl" href="${esc(url(s))}" target="_blank" rel="noreferrer" title="${isKey ? 'Go over the key one question at a time (Show answer, step by step)' : 'Show the questions one at a time, with no answers'}">${isKey ? 'Key slides' : 'Slides'}</a>` : ''; };
   const btn = (label, h, cls) => h ? `<a class="as-b${cls ? ' ' + cls : ''}" href="${esc(url(h))}" target="_blank" rel="noreferrer">${esc(label)}</a>` + slidesBtn(h, /as-key/.test(cls || '')) : '';
@@ -342,7 +342,18 @@
     return `<span class="ab3-blk${as ? ' ab3-4' : ''}">${part3('paper', 'Print', 'Paper', f[1], 'The paper (PDF) to print for each student')}` +
       `${part3('board', 'Show', 'On the board', sl, 'The questions on the board, one at a time, no answers')}${part3('key', 'Check', 'Key', f[2], 'The answer key (PDF)')}${as ? `<button type="button" class="ab3-p ab3-assign" data-assign-test="${esc(at)}" title="Assign: send it to Seesaw or Google Classroom"><small>Send</small><b>Assign</b></button>` : ''}</span>` +
       `<span class="ab3-x">${f[1] ? `<button type="button" class="ab3-xb" data-print-pdf="${esc(url(f[1]))}" title="Print the paper without leaving the page">Print</button>` : ''}` +
-      `${ks ? `<a class="ab3-xb ab3-ks" href="${esc(url(ks))}" target="_blank" rel="noreferrer" title="Go over the key one question at a time (Show answer, step by step)">Key on the board</a>` : ''}</span>`;
+      `${ks ? `<a class="ab3-xb ab3-ks" href="${esc(url(ks))}" target="_blank" rel="noreferrer" title="Go over the key one question at a time (Show answer, step by step)">Key on the board</a>` : ''}${explainBtns(f[3])}</span>`;
+  }
+  // a domain test's optional explain page (Tim, 25 Dec): its own page with its own marks, never in the score. x = {paper, key}
+  function explainBtns(x) {
+    if (!x || !x.paper) return '';
+    const b = (href, label, tip) => (href ? `<a class="ab3-xb ab3-ex" href="${esc(url(href))}" target="_blank" rel="noreferrer" title="${tip}">${label}</a>` : '');
+    return b(x.paper, 'Optional: explain page', 'One question to explain, on its own page. It is not part of the score') + b(x.key, 'Explain key', 'The answer and the marking (2, 1, 0)');
+  }
+  // the two forms of a domain test for block3: [name, paper, key, explain page]
+  function examForms(e) {
+    const x = (e && e.explain) || {};
+    return e && (e.pre || e.post) ? [['Version A', e.pre, e.preKey, { paper: x.A, key: x.AKey }], ['Version B', e.post, e.postKey, { paper: x.B, key: x.BKey }]] : [];
   }
   function block3(forms, attrs) {
     forms = (forms || []).filter(f => f && f[1]);
@@ -360,5 +371,5 @@
   });
 
   window.AwsajAssess = { load, weeklyQuiz, pathQuizzes, domainExam, placement, stepChecks, ccssOf, strandTest, unitIds, unitTests, rungTests, siteUnits, links, gname, WHEN,
-    pick, url, strip, unitAbout, NAMES, chip, namesKey, block3, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
+    pick, url, strip, unitAbout, NAMES, chip, namesKey, block3, examForms, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
 })();
