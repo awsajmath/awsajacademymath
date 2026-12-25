@@ -84,10 +84,13 @@ def outline(cells):
         if (c, r + 1) not in S: E[(c + 1, r + 1)] = (c, r + 1)
         if (c - 1, r) not in S: E[(c, r + 1)] = (c, r)
     p = min(E, key=lambda q: (q[1], q[0])); v = [p]
-    while E[v[-1]] != p: v.append(E[v[-1]])
+    while E[v[-1]] != p:
+        v.append(E[v[-1]])
+        if len(v) > len(E): return []      # 2 squares that touch only at a corner, or a hole: not one outline
     return [v[i] for i in range(len(v)) if (v[i][0] - v[i - 1][0]) * (v[(i + 1) % len(v)][1] - v[i][1]) != (v[i][1] - v[i - 1][1]) * (v[(i + 1) % len(v)][0] - v[i][0])]
 def inside(v):
     """the whole squares inside a shape with square corners"""
+    if not v: return set()
     xs, ys = [p[0] for p in v], [p[1] for p in v]; S = set()
     for r in range(min(ys), max(ys)):
         for c in range(min(xs), max(xs)):

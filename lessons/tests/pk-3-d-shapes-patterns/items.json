@@ -1263,11 +1263,10 @@
        "id": "PK_G_4-priority-post-4",
        "n": 4,
        "ccss": [
-        "K.G.A.3",
-        "K.G.B.4"
+        "K.G.A.3"
        ],
        "review": false,
-       "ccss_label": "K.G.A.3 · K.G.B.4",
+       "ccss_label": "K.G.A.3",
        "prompt": "Match each shape to its print.",
        "form_prompt": "Match each shape to its print. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1277,8 +1276,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "cube to square, cylinder to circle, rectangular prism to rectangle",
-       "answer_full": "cube to square, cylinder to circle, rectangular prism to rectangle",
+       "paper_answer": "cylinder to circle, box to rectangle, cube to square",
+       "answer_full": "cylinder to circle, box to rectangle, cube to square",
        "points": 1,
        "help": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1292,10 +1291,10 @@
         "title": "Find 2-D shapes within 3-D shapes",
         "url": "/lessons/pk-find-2-d-shapes-within-3-d-shapes/",
         "week": "W25",
-        "problem": "You Do 3",
-        "helper": "match_cols"
+        "problem": "You Do 2",
+        "helper": "stack"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {

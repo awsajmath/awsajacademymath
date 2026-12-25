@@ -111,4 +111,46 @@ def lessons():
         return mk(f'Count all the {W}. Circle the number.', [f'I see [[{a}]] and [[{b}]].', f'Circle [[{n}]].'], str(n), [dict(k='partwhole', whole='?', parts=[a, b], answer=n), dict(k='tenframe', count=a, count2=b)], (f'I see {a} and {b}.', f'There are [{n}] {W} in all.'), CV(n, W), (f(0), f(1)), f(0), f(1), str(n), sum_=(f'{a} + {b} = ?', str(n), f'There are {n} {W} in all.'), done=done)
     L('pk-deepen-understanding', ('Count and show', chPick(('b', 5), [4, 5, 6]), [pick(('b', 6), [5, 6, 7], done=1)], [tanks('fish', 4, 3, [6, 7, 8]), legs(2, 6)]),
       ('Find the most', chCmp_([('b', 3), ('b', 5)], stack=True, title='Find more marbles'), [cmp_([('b', 4), ('b', 2)], done=1)], [cmp_([('t', 'apple', 5), ('t', 'apple', 3), ('t', 'apple', 7)], q='Circle the group with the most.', stack=False), boxs(7, 8)]), legs(3, 8))
+    # the skill page (skill.py): new problems for each type
+    N, Q = [1, 2, 3], 'Look at the dots. Circle the number.'; A = 'How many in all? Circle the number.'; m = lambda s, *T: new(O, s, *T)
+    m('pk-find-1-2-and-3', [pick(('t', 'ball', 1), N), color('star', 2, 4)], [ring('Circle 2 cups.', [('t', 'cup', 3), ('t', 'cup', 1), ('t', 'cup', 2)], 2), match_([('t', 'spoon', 3), ('t', 'car', 1), ('t', 'ball', 2)], [2, 3, 1])])
+    N = [3, 4, 5]
+    m('pk-find-4-and-5', [pick(('t', 'flower', 5), N), color('car', 4, 5)], [ring('Circle 4 apples.', [('t', 'apple', 5), ('t', 'apple', 4), ('t', 'apple', 3)], 4), color('star', 5, 6)])
+    N = [8, 9, 10]
+    m('pk-find-9-and-10', [pick(('t', 'leaf', 9), N), color('star', 10, 10)], [ring('Circle 9 counters.', [('F', 10), ('F', 9), ('F', 8)], 9, True), match_([('F', 9), ('F', 8), ('F', 10)], [8, 10, 9])])
+    m('pk-find-0-to-5', [pick(('t', 'star', 2), [1, 2, 3]), color('car', 3, 5)], [ring('Circle 4 dots.', [('p', 5), ('p', 4), ('p', 3)], 4), match_([('p', 2), ('p', 0), ('p', 4)], [4, 2, 0])])
+    m('pk-introduce-zero', [ring('Circle zero stars.', [('o', 'star', 2), ('o', 'star', 0), ('o', 'star', 1)], 0), match_([('p', 0), ('p', 3), ('p', 1)], [1, 0, 3])], [pick(('o', 'cookie', 0), [1, 0, 2]), pick(('o', 'fish', 0), [0, 2, 3])])
+    N = [1, 2, 3]
+    m('pk-represent-1-2-and-3', [pick(('t', 'leaf', 1), N), color('apple', 3, 5)], [ring('Circle 2 counters.', [('f', 3), ('f', 1), ('f', 2)], 2, True), draw1('ball', 3)])
+    N = [3, 4, 5]
+    m('pk-represent-4-and-5', [pick(('t', 'apple', 5), N), color('cup', 5, 6)], [match_([('p', 4, 1), ('p', 3), ('p', 5, 1)], [('f', 5), ('f', 4), ('f', 3)]), drawn('star', 4)])
+    m('pk-represent-0-to-5', [pick(('t', 'ball', 5), [3, 4, 5]), match_([('t', 'cup', 1), ('f', 5), ('p', 3)], [3, 1, 5])], [ring('Circle 4 counters.', [('f', 4), ('f', 5), ('f', 2)], 4, True), drawn('star', 3)])
+    N = [6, 7, 8]
+    m('pk-represent-6-7-and-8', [pick(('d', 5, 2), N), match_([('F', 7), ('F', 8), ('F', 6)], [8, 6, 7])], [ring('Circle 8 counters.', [('F', 7), ('F', 8), ('F', 6)], 8, True), frame_(7, a=5)])
+    N = [8, 9, 10]
+    m('pk-represent-9-and-10', [pick(('c', 9), N), match_([('F', 10), ('F', 8), ('F', 9)], [9, 10, 8])], [ring('Circle 10 cubes.', [('c', 9), ('c', 10), ('c', 8)], 10, True), drawn('star', 9)])
+    N = [1, 2, 3]
+    m('pk-subitise-1-2-and-3', [pick(('p', 1), N, Q, see=True), plate(2, v=1)], [ring('Circle 1 dot.', [('p', 2), ('p', 1), ('p', 3)], 1), match_([('p', 3, 1), ('p', 1), ('p', 2)], [2, 3, 1])])
+    N = [3, 4, 5]
+    m('pk-subitise-4-and-5', [pick(('p', 3), N, Q, see=True), plate(3)], [ring('Circle 5 dots.', [('p', 4), ('p', 5, 1), ('p', 3)], 5), match_([('p', 4, 1), ('p', 5), ('p', 3, 1)], [5, 3, 4])])
+    m('pk-subitise-0-to-5', [pick(('p', 2), [1, 2, 3], Q, see=True), plate(3, v=1)], [ring('Circle 3 dots.', [('p', 2), ('p', 4), ('p', 3, 1)], 3), match_([('p', 4), ('p', 0), ('p', 2, 1)], [2, 4, 0])])
+    m('pk-conceptual-subitising-to-5', [pick(('d', 1, 4), [3, 4, 5], A), dotsup(2, 1)], [ring('Circle 4 dots.', [('d', 3, 2), ('d', 2, 2)], 4, True), two_col('ball', 1, 3)])
+    N = [6, 7, 8]
+    m('pk-conceptual-subitising', [pick(('d', 3, 4), N, A), dotsup(5, 1)], [ring('Circle 6 dots.', [('d', 5, 2), ('d', 4, 2)], 6, True), two_col('ball', 5, 2)])
+    N = [8, 9, 10]
+    m('pk-conceptual-subitising-to-10', [pick(('d', 5, 5), N, A), dotsup(5, 4)], [ring('Circle 9 dots.', [('d', 5, 4), ('d', 5, 5)], 9, True), two_col('circle', 5, 3)])
+    m('pk-1-more', [oneof(2, 1, [3, 1, 4]), one('star', 3, 1)], [track_([1, 2, 3, 4, 5], 4, q='What is 1 more than 3?'), onedots(4, 1)])
+    m('pk-1-less', [oneof(3, -1, [2, 4, 1]), one('star', 4, -1)], [oneof(4, -1, [5, 3, 2]), onedots(2, -1)])
+    N = [11, 12, 13]
+    m('pk-build-numbers-beyond-10-10-13', [pick(('c', 12), N), match_([('G', 11), ('G', 13)], [13, 11])], [ring('Circle 12 dots.', [('G', 12), ('G', 13)], 12, True), frame_(13, 'G', 10)])
+    m('pk-build-numbers-beyond-10-14-20', [pick(('c', 18), [17, 18, 19]), colc(16)], [ring('Circle 15 blocks.', [('c', 15), ('c', 17)], 15, True), frame_(19, 'G', 15)])
+    m('pk-continue-patterns-beyond-10-10-13', [track_([9, 10, 11, 12], 12), track_(P13, 11, q='Color the number after 10.', col=True)], [track_([9, 10, 11], 10, [11, 10, 12]), frame_(13, 'G', 12, q='What comes after 12? Draw it.')])
+    m('pk-continue-patterns-beyond-10-14-20', [track_([16, 17, 18], 18), track_([13, 14, 15, 16], 15, q='Color the number after 14.', col=True)], [track_([16, 17, 18, 19], 17), frame_(15, 'G', 14, q='What comes after 14? Draw it.')])
+    m('pk-verbal-counting-beyond-20', [track_([22, 23, 24], 24), track_([26, 27, 28, 29], 28, q='Color the number after 27.', col=True)], [pick(('c', 24), [23, 24, 25]), colc(22, 0, 30)])
+    m('pk-verbal-counting-patterns', [track_([48, 49, 50], 50, [40, 50, 60]), track_([28, 29, 30, 31], 30, q='Color the number after 29.', col=True)], [track_([36, 37, 38, 39], 37), track_([41, 42, 43, 44], 43, q='Color the number after 42.', col=True)])
+    m('pk-compare-amounts', [cmp_([R('star', 3, 6), R('leaf', 5, 6)]), cmp_([('t', 'ball', 2), ('t', 'ball', 5)], stack=False)], [cmp_([R('apple', 4, 6), R('cup', 1, 6)], 'fewer'), cmp_([('t', 'car', 5), ('t', 'car', 3)], 'fewer', stack=False)])
+    m('pk-compare-numbers-to-10', [cmp_([('t', 'star', 9), ('t', 'cup', 6)], stack=False), dmore(6, 1)], [cmp_([('F', 7), ('F', 9)], 'fewer'), dmore(9, -1)])
+    N = [8, 9, 10]
+    m('pk-make-arrangements-of-10', [ring('Circle 10 dots.', [('d', 7, 3), ('d', 6, 3)], 10, True), pick(('d', 5, 4), N, A)], [frame_(10, 'F', 8), frame_(10, 'F', 3)])
+    m('pk-deepen-understanding', [tanks('star', 3, 2, [4, 5, 6]), pick(('b', 7), [6, 7, 8])], [cmp_([('t', 'star', 4), ('t', 'star', 8), ('t', 'star', 6)], q='Circle the group with the most.', stack=False), boxs(5, 8)])
     return O

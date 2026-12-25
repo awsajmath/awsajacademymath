@@ -1310,8 +1310,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C. B has 1 part shaded, but the parts are not equal.",
+       "paper_answer": "B and C",
+       "answer_full": "B and C. A has 1 part shaded, but its parts are not equal.",
        "points": 1,
        "help": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -1325,11 +1325,11 @@
         "title": "Unit fractions",
         "url": "/lessons/g1-unit-fractions/",
         "week": "W13",
-        "problem": "You Do 4",
-        "helper": "labeled",
+        "problem": "You Do 1",
+        "helper": "kite2",
         "slug": "g1-unit-fractions"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S",

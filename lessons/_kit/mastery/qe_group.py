@@ -244,3 +244,11 @@ def wholes(s, Q):
     # (the last type and the exit ticket take the numbers that are left; a small one makes a clear chart)
     ty.append(('Is it right?', go(s.chRight, True), [go(s.rightw, False, 1), go(s.rightw, True)], [go(s.rightw, True), go(s.rightw, False), None, None]))
     k = [(b, a, c + 1) for b, a, c in Q[1:5]]; ev.extend(k); ty[2][3][2:] = [go(s.fixw), go(s.fixw)]; return ty, [go(s.whole), go(s.whole, draw=True)]
+
+# ---------------------------------------------------------------- the skill pages (skill.py): new problems for each type
+def skill_more():
+    O = {}; s = G('k-find-a-quarter skill', 4, 1, [4, 8, 12, 16, 20])
+    O['k-find-a-quarter-of-a-quantity'] = [[s.find(N) for N in (8, 12, 4, 16, 20, 24)] + [s.find(N, draw=True) for N in (20, 4, 24)], [], [s.whole(N) for N in (8, 12, 20, 4, 16)] + [s.whole(N, draw=True) for N in (12, 8, 16)]]
+    s = G('g1-find-a-quarter skill', 4, 1, [8, 12, 16, 20, 24, 28, 32]); O['g1-find-a-quarter'] = [[s.find(N) for N in (12, 20, 8, 24, 16, 28, 32)] + [s.find(N, draw=True) for N in (20, 24, 28)], [], []]
+    s = G('k-recognise-a-quarter skill', 4, 1, [4, 8, 12, 16, 20]); O['k-recognise-a-quarter-of-a-quantity'] = [[], [s.each(N) for N in (8, 12, 4, 16, 20)] + [s.colr(N) for N in (12, 16, 20)], []]
+    return O

@@ -1055,7 +1055,8 @@
               links: [{ label: "Form A", href: sf.A }, { label: "Form B", href: sf.B }, { label: "Key A", href: sf.AKey }, { label: "Key B", href: sf.BKey }] }); }); }); }
         if (!inc.ccss) return;
         add({ wk: p1.wk, day: p1.day, path: "grade", kind: "exam", type: "Domain assessment · end of the domain · Version A for everyone, Version B to retake", name: nm, order: 5, key: "exam:" + c.grade + ":" + bE, ccss: ex ? ex.ccss : [],
-          links: ex ? [{ label: "Version A", href: ex.pre }, { label: "Key A", href: ex.preKey }, { label: "Version B", href: ex.post }, { label: "Key B", href: ex.postKey }].concat(ex.explain ? [{ label: "Optional: explain page A", href: ex.explain.A }, { label: "Explain key A", href: ex.explain.AKey }, { label: "Explain page B", href: ex.explain.B }, { label: "Explain key B", href: ex.explain.BKey }] : []) : [] });
+          links: ex ? [{ label: "Version A", href: ex.pre }, { label: "Key A", href: ex.preKey }, { label: "Version B", href: ex.post }, { label: "Key B", href: ex.postKey }] : [],
+          min: ex && ex.min ? [{ label: "Version A", href: ex.min.A }, { label: "Key A", href: ex.min.AKey }, { label: "Version B", href: ex.min.B }, { label: "Key B", href: ex.min.BKey }] : null });
       });
       Object.keys(plan.unitInfo).sort(function (x, y) { var X = plan.unitInfo[x].first, Y = plan.unitInfo[y].first; return X.wk < Y.wk ? -1 : X.wk > Y.wk ? 1 : plan.order.indexOf(X.b) - plan.order.indexOf(Y.b) || X.j - Y.j; }).forEach(function (id) {
         var I = plan.unitInfo[id], u = UN[id] || {}, nm = u.name || id, f = A.pick(((A.unitTests(T, id, pace)[0]) || {}).links || []);
@@ -1162,7 +1163,9 @@
       h("span", { className: "hm-aname" }, h("small", null, quiz ? h(QBadge) : null, (props.noPath ? "" : e.path === "intervention" ? "Pathway · " : "") + e.type), h("span", null, e.name),
         cc.length ? h("code", { className: "hm-accss", "data-ccss": 1 }, cc.join(" · ")) : null),
       h("span", { className: "hm-alinks" }, e.links.length ? e.links.map(function (l) { return h("a", { key: l.label, href: l.href, target: "_blank", rel: "noreferrer", "data-alink": l.label }, l.label); })
-        : h("small", null, "not built yet")),
+        : h("small", null, "not built yet"),
+        // a domain assessment's second choice (Tim, 25 Dec): the minimal help paper, on its own line
+        e.min ? h("span", { className: "hm-amin" }, h("small", null, "Minimal help"), e.min.map(function (l) { return h("a", { key: l.label, href: l.href, target: "_blank", rel: "noreferrer", "data-amin": l.label }, l.label); })) : null),
       h("span", { className: "hm-agive" }, h(GiveBox, { e: e, group: props.group })));
   }
   function useYear(c) {

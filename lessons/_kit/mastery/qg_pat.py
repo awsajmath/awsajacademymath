@@ -275,3 +275,15 @@ def lessons():
         ty('Same area?', chSame(), [same2(7, 7, r, w(), 1), same2(6, 8, r, w())], [same2(9, 8, r, w()), same2(8, 8, r, w()), rects(12, ((3, 4), (2, 6)), one_=1), rects(8, ((2, 4), (1, 8)))])],
         [area(7, r), drawa(9, r)])
     return O
+
+# ================================================================ the skill pages (skill.py): new problems for each type
+def skill_more():
+    return {
+        'g4-follow-a-given-rule-to-extend-a-number-pattern': [[follow(16, 9), follow(70, -8), follow(35, 6), follow(99, -11), jumps(2, 5, 3, 0, 20, 5), jumps(30, -4, 4, 10, 30, 5)],
+                                                              [rule(12, 7), rule(90, -9), rule(21, 8), rule(64, -6), rule(5, 12), dots(3, 4, 0, 20, 5)],
+                                                              [isin(4, 9, 40), isin(12, 6, 43), isin(80, -10, 45), isin(3, 8, 35), isin(1, 4, 17, line=(0, 20, 5)), isin(45, -7, 24)]],
+        'g4-extend-growing-shape-patterns': [[nextstep('three'), nextstep('L'), nextstep('stairs'), nextstep('U'), nextstep('two', draws=True), nextstep('T', draws=True)],
+                                             [table('two', 7), table('three', 6), words(4, 5, 6), words(7, 2, 7), words(10, 3, 5), table('U', 6)], []],
+        'g2-spot-the-pattern': [[digit(452, 1, 3), digit(163, 0, 5), digit(724, 2, 4), digit(306, 1, 7), change(241, 2, 6), change(415, 0, 3)],
+                                [digit(684, 1, 6, False), digit(947, 0, 4, False), digit(538, 2, 5, False), digit(873, 1, 2, False), change(466, 2, 4, False), change(752, 0, 3, False)],
+                                [three(321, 6), three(452, 3), three(867, 5, False), three(999, 4, False), added(314, 0, 5), added(426, 2, 3), added(163, 1, 2)]]}

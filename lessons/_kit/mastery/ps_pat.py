@@ -148,4 +148,15 @@ def lessons():
         'Which card repeats?', chUnit(['flower', 'cat', 'cat'], 6), [card(['star', 'fish'], 6, ['star', 'star'], 1), card(['leaf', 'leaf', 'ball'], 6, ['leaf', 'ball']), make(['green', 'red', 'blue'], 6, 'Color')], card(['cup', 'apple', 'apple'], 6, ['cup', 'apple']))
     add('pk-patterns-in-the-environment', 'Find a pattern around us', chFence(), [fences(0, 1), haspat(['plain', 'spots', 'plain', 'stripes']), tiles(['red', 'yellow'], 4, 2)],
         'What comes next?', chTiles(), [tiles(['green', 'blue'], 5, 1, 1), nxt(['palm', 'house'], 5, 'palm'), tiles(['blue', 'blue', 'yellow'], 5, 2)], fences(1))
+    # the skill page (skill.py): new problems for each type
+    m = lambda s, *T: new(O, s, *T)
+    m('pk-copy-and-continue-simple-patterns', [nxt(['flower', 'cup'], 4, 'cup'), go(['square', 'triangle'], 5, 1)], [copy(['triangle', 'square'], 4), copy(['circle', 'square'], 4)])
+    m('pk-copy-and-continue-patterns', [nxt(['car', 'car', 'ball'], 5, 'car'), go(['triangle', 'square', 'square'], 5, 1)], [nxt(['apple', 'leaf', 'leaf'], 5, 'apple'), copy(['square', 'square', 'circle'], 6)])
+    m('pk-create-own-pattern-rules', [isp(['ball', 'cup', 'cup', 'ball', 'ball', 'cup'], ['ball', 'cup'] * 3, 0, 'Circle the row: ball, cup.', 0, 1), make(['green', 'red'], 6, 'Color', q='Color the necklace: green, red.', neck=True)], [make(['square', 'triangle'], 6), nxt(['star', 'fish'], 5, 'star')])
+    m('pk-create-simple-patterns', [wrong(['leaf', 'car'], 6, 4), go(['circle', 'square'], 4, 2)], [make(['green', 'yellow'], 6, 'Color'), isp(['cup', 'star'] * 3, ['cup', 'cup', 'star', 'star', 'cup', 'star'], 1)])
+    m('pk-explore-own-pattern-rules', [isp(['apple', 'fish'] * 3, ['apple', 'fish', 'fish', 'fish', 'apple', 'fish'], 1), copy(['square', 'star'], 4)], [card(['star', 'cup', 'cup'], 6, ['star', 'cup']), make(['square', 'circle'], 6)])
+    m('pk-explore-simple-patterns', [shirt(['spots', 'plain', 'checks'], 'spots'), haspat(['plain', 'checks', 'stripes', 'plain'])], [shirts(['stripes', 'spots', 'checks'], ['checks', 'stripes', 'spots']), shirt(['plain', 'spots', 'stripes'], 'stripes', 'color')])
+    m('pk-identify-more-complex-patterns', [unit(['apple', 'apple', 'star'], 6), unit(['car', 'fish', 'cup'], 6)], [nxt(['leaf', 'cup', 'cup'], 5, 'leaf'), go(['triangle', 'circle', 'square'], 5, 1)])
+    m('pk-identify-units-of-repeating-patterns', [unit(['star', 'cup'], 6), unit(['fish', 'leaf', 'leaf'], 6)], [card(['ball', 'ball', 'flower'], 6, ['ball', 'flower']), make(['yellow', 'red', 'red'], 6, 'Color')])
+    m('pk-patterns-in-the-environment', [haspat(['stripes', 'plain', 'spots', 'plain']), tiles(['green', 'yellow'], 4, 2)], [nxt(['house', 'palm', 'palm'], 5, 'house'), tiles(['red', 'red', 'green'], 5, 2)])
     return O

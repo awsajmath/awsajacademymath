@@ -86,7 +86,7 @@ button{cursor:pointer}
 .pb2.gold{background:var(--gold);color:var(--ink)}.pb2.gold svg{fill:var(--ink)}
 .links{display:flex;gap:14px;flex-wrap:wrap;font:600 15px var(--f)}.links button{background:none;border:0;padding:4px 0;font:700 15px var(--f);text-decoration:underline;text-underline-offset:3px;color:var(--ink)}
 .row{display:flex;align-items:center;gap:12px;width:100%;min-height:58px;background:#fff;border:2px solid var(--ink);border-radius:10px;padding:6px 12px;text-align:left;color:var(--ink)}
-.row svg{width:22px;height:22px}.row b{font:800 18px var(--f)}.row small{font:500 14px var(--f);color:var(--ink-2);margin-left:6px}.row .ch{margin-left:auto}
+.row.wmrow{background:#FFF4DC;border-color:#C98A00}.row svg{width:22px;height:22px}.row b{font:800 18px var(--f)}.row small{font:500 14px var(--f);color:var(--ink-2);margin-left:6px}.row .ch{margin-left:auto}
 .mark{background:#fff;border:2px solid var(--ink);border-radius:10px;padding:10px 12px}
 .mark b{display:flex;align-items:center;gap:8px;font:800 17px var(--f)}
 .mark form{display:flex;gap:8px;margin-top:8px}
@@ -146,7 +146,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
 <dialog id="howDlg"><div class="dh"><span class="num">?</span> How Number Fluency works</div><div class="dc"><ol>
   <li>Pick the class’s grade and level at the top. It is kept on this device only.</li>
   <li><b>Run a drill</b>: 2 minutes on the board. Press the gold Start for today’s choices, or choose step by step: which facts, which drill, how long, how many.</li>
-  <li><b>Print practice</b>: practice sheets with answer keys, Number of the Day, and recording paper. Each sheet has a code: type it in <b>Mark a sheet</b> to show the answers on the board.</li>
+  <li><b>Print practice</b>: practice sheets with answer keys, Number of the Day, and recording paper. Each sheet has a code: type it in <b>Mark a sheet</b> to show the answers on the board. Grades 3 to 5 also have <b>Written methods</b>: three column problems a week, on the board or on paper, with no timer.</li>
   <li><b>Follow the ladder</b>: each grade has 18 levels, about two school weeks each. It generally helps to move up when most of the class gets most facts right.</li>
   <li>The same drill is one tap away in every lesson: the <b>Fluency · 2 min</b> button.</li>
   <li>Nothing about students is saved. Scores stay on the recording paper.</li>
@@ -296,6 +296,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
       '<button class="row" data-do="sheets">' + IC.file + '<span><b>Practice sheets</b><small>with answer keys</small></span><span class="ch">' + IC.right + '</span></button>' +
       '<button class="row" data-do="nod">' + IC.hash + '<span><b>Number of the Day</b><small>NOD Levels 1 to 7</small></span><span class="ch">' + IC.right + '</span></button>' +
       '<button class="row" data-do="rec">' + IC.grid + '<span><b>Recording paper</b><small>for board rounds</small></span><span class="ch">' + IC.right + '</span></button>' +
+      (/^G[345]$/.test(S.g) ? '<button class="row wmrow" data-do="written">' + IC.grid + '<span><b>Written methods</b><small>3 problems a week, no timer</small></span><span class="ch">' + IC.right + '</span></button>' : '') +
       '<button class="pb2 green" data-do="sheets">' + IC.printer + '<span><small>Print</small>Print a sheet</span><span class="r">' + gname(S.g) + ' · Level ' + S.l + '</span></button>' +
       '<button class="pb2 blue" data-assign-nf="' + S.g + '.L' + S.l + '">' + IC.send + '<span><small>Assign</small>Seesaw or Google</span><span class="r">' + gname(S.g) + ' · Level ' + S.l + '</span></button>' +
       '<div class="mark"><b>' + IC.check + ' Mark a sheet with the class</b><form id="markF"><input id="markC" placeholder="NF-4821-3K7Q" aria-label="The sheet’s code" autocomplete="off" spellcheck="false"><button>Mark it ›</button></form></div></div></article>' +
@@ -334,6 +335,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
     if (a === 'sheets') return panel('print', { tab: 'print', psub: 'sheets' });
     if (a === 'nod') return panel('print', { tab: 'print', psub: 'sheets' }).then(function () { NF.act({ act: 'pnod' }); });
     if (a === 'rec') return panel('print', { tab: 'print', psub: 'rec' });
+    if (a === 'written') return panel('print', { tab: 'print', psub: 'written' });
     if (a === 'nextlv') { setGL(S.g, S.l + 1); return draw(); }
     if (a === 'playlv') return panel('mix', { act: 'today' });
     if (a === 'older') { try { localStorage.setItem('awsaj_route', JSON.stringify({ p: 'fluency' })); } catch (e2) { } location.href = 'index.html'; }

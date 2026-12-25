@@ -640,39 +640,38 @@
        "id": "G4_MD_3-standard-post-5",
        "n": 5,
        "ccss": [
-        "4.MD.A.1",
-        "4.MD.A.2"
+        "4.MD.A.1"
        ],
        "review": false,
-       "ccss_label": "4.MD.A.1 · 4.MD.A.2",
+       "ccss_label": "4.MD.A.1",
        "prompt": "Use the fact: 1 foot = 12 inches. Convert.",
-       "form_prompt": "Use the fact: 1 foot = 12 inches. Convert. 3 feet = ___ inches",
+       "form_prompt": "Use the fact: 1 foot = 12 inches. Convert. 5 feet = ___ inches",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "36",
+       "answer": "60",
        "accept": [
-        "36"
+        "60"
        ],
-       "paper_answer": "36 inches",
-       "answer_full": "36 inches",
+       "paper_answer": "60",
+       "answer_full": "60",
        "points": 1,
-       "help": "Say: \"Use the fact: 1 foot = 12 inches. Convert.\" Read the answer line: \"3 feet = blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the fact: 1 foot = 12 inches. Convert.\" Read the answer line: \"3 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the fact: 1 foot = 12 inches. Convert.\" Read the answer line: \"5 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the fact: 1 foot = 12 inches. Convert.\" Read the answer line: \"5 feet = blank inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 feet = ___ inches",
+       "answer_line": "5 feet = ___ inches",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and customary units",
         "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
         "week": "W31",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "dnl"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {
@@ -1313,39 +1312,38 @@
        "id": "G4_MD_3-priority-post-5",
        "n": 5,
        "ccss": [
-        "4.MD.A.1",
-        "4.MD.A.2"
+        "4.MD.A.1"
        ],
        "review": false,
-       "ccss_label": "4.MD.A.1 · 4.MD.A.2",
+       "ccss_label": "4.MD.A.1",
        "prompt": "Use the fact: 1 foot = 12 inches. Convert.",
-       "form_prompt": "Use the fact: 1 foot = 12 inches. Convert. 3 feet = ___ inches",
+       "form_prompt": "Use the fact: 1 foot = 12 inches. Convert. 5 feet = ___ inches",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "36",
+       "answer": "60",
        "accept": [
-        "36"
+        "60"
        ],
-       "paper_answer": "36 inches",
-       "answer_full": "36 inches",
+       "paper_answer": "60",
+       "answer_full": "60",
        "points": 1,
-       "help": "Say: \"Use the fact: 1 foot = 12 inches. Convert.\" Read the answer line: \"3 feet = blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the fact: 1 foot = 12 inches. Convert.\" Read the answer line: \"3 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the fact: 1 foot = 12 inches. Convert.\" Read the answer line: \"5 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the fact: 1 foot = 12 inches. Convert.\" Read the answer line: \"5 feet = blank inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 feet = ___ inches",
+       "answer_line": "5 feet = ___ inches",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and customary units",
         "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
         "week": "W31",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "dnl"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {
