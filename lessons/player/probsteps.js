@@ -5290,7 +5290,7 @@
      it opens the matching slide problem (the sheet's data-q is the slide problem's key, as regenbtns.js maps them) in
      the pop-up; a sheet problem with no slide problem is built from its own data (the lesson's paper item, its guide
      steps, its Regenerate match). */
-  const SQ = /^(warm|pre|ido|wedo|youdo|exit|q|hw)-\d+$/;
+  const SQ = /^(warm|pre|ido|wedo|youdo|exit|q|hw|mastery)-\d+$/;
   const SH = { items: {}, own: {} };
   const frames = () => (P && P.sheetPages ? P.sheetPages() : []).map(pg => pg && pg.el && pg.el.querySelector('iframe.hframe')).filter(Boolean);
   function sheetHost(q) {

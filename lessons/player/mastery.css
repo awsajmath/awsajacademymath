@@ -68,6 +68,7 @@ body.msview{margin:0;background:#fff}
 .msp.gk .ms-c .pr{font-size:30pt}.msp.gk .ms-c .pr.q{font-size:18pt}.msp.gk .ms-c.h .pr{font-size:22pt}.msp.gk .ms-c.h .pr.q{font-size:15.5pt}.msp.gk .ms-c .ms-ck{font-size:15pt}
 .msp.g1 .ms-c .pr{font-size:27pt}.msp.g1 .ms-c .pr.q{font-size:16pt}.msp.g1 .ms-c.h .pr{font-size:19pt}.msp.g1 .ms-c.h .pr.q{font-size:14pt}.msp.g1 .ms-c .ms-ck{font-size:14pt}
 .ms-ft{font-size:7.5pt;color:#777;padding-top:1.5mm}
+.ms-cr{font-size:6pt;color:#666;text-align:center;line-height:1}
 .ms-cut{border-top:2px dashed #777;text-align:center;font-size:9pt;color:#777;margin:7mm 0 5mm}
 .ms-self{font-size:12pt;margin-top:2mm}.ms-self span{margin-right:10mm}.ms-self i{display:inline-block;width:5.5mm;height:5.5mm;border:1.2px solid #111;vertical-align:-1mm;margin-right:2mm}
 .ms-half{flex:1 1 0;min-height:0;display:flex;flex-direction:column}
@@ -85,3 +86,10 @@ body.msview{margin:0;background:#fff}
 .ms-c.wk.tall{padding:1.5mm}.ms-c.wk.tall svg{height:98%;max-width:80%;margin:0 0 0 12mm}
 .ms-c.wk .ms-key{margin-top:1mm}.ms-c.wk:has(>.ms-key)>svg{height:66%}.ms-half .ms-c .ms-art svg{height:38mm}.ms-half .ms-c .ms-art.big svg{height:46mm}.msp.iskey .ms-c .ms-art svg,.msp.iskey .ms-c .ms-art.big svg{height:20mm}
 .msp.iskey.gk .ms-c .ms-key b{font-size:15pt}.msp.iskey.gk .ms-c .ms-key ol{font-size:12pt}
+
+/* Pre-K: 2 big problems on the back, one under the other; bigger words and pictures */
+.msp.pk .ms-pg.own,.msp.pk .ms-half .ms-pg{grid-template-columns:1fr}.msp.pk .ms-c .pr.q{font-size:22pt}.msp.pk .ms-c.h .pr.q{font-size:19pt}.msp.pk .ms-c .ms-ck{font-size:17pt}
+.msp.pk .ms-pg.own .ms-art svg,.msp.pk .ms-pg.own .ms-art.big svg{height:80mm}.msp.pk .ms-half .ms-c .ms-art svg,.msp.pk .ms-half .ms-c .ms-art.big svg{height:66mm}
+.msp.pk .ms-pg:not(.own):has(.wk):not(.ms-half *){grid-template-columns:2fr 3fr}
+.msp.pk .ms-dg h4{font-size:17pt}.msp.pk .ms-dg p{font-size:15pt}
+.msp.pk.iskey .ms-pg.own .ms-art svg,.msp.pk.iskey .ms-pg.own .ms-art.big svg,.msp.pk.iskey .ms-half .ms-c .ms-art svg{height:52mm}
