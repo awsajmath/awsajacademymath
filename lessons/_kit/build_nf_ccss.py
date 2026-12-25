@@ -399,7 +399,7 @@ def g_dbl20(g):
 
 
 SHAPES = {'triangle': (3, 3), 'square': (4, 4), 'rectangle': (4, 4), 'circle': (0, 0), 'hexagon': (6, 6), 'pentagon': (5, 5)}
-SOLIDS = {'cube': (6, 8, 12), 'cuboid': (6, 8, 12), 'square-based pyramid': (5, 5, 8), 'triangular prism': (5, 6, 9)}
+SOLIDS = {'cube': (6, 8, 12), 'rectangular prism': (6, 8, 12), 'square-based pyramid': (5, 5, 8), 'triangular prism': (5, 6, 9)}
 
 
 def t_shape(g, rng):
@@ -1227,11 +1227,14 @@ def build(grade):
             lv['items_support' if support else 'items'] = items
         levels.append(lv)
     # lessons map: the level whose weeks hold the lesson (first week on the calendar); the rest keep their level
-    pre = grade.lower() + '-'
+    # every lesson of the calendar, borrowed ones too (Grade 3 teaches g2-the-8-times-table); one that only Priority or
+    # Essential teaches takes its week there
     lessons = dict(old.get('lessons', {}))
-    moved = 0
-    for s, w in fw.items():
-        if not s.startswith(pre): continue
+    moved = 0; weeks_of = dict(fw)
+    for pace in ('Standard', 'Priority', 'Essential'):
+        for s, w in first_weeks(calendar(grade, pace)).items(): weeks_of.setdefault(s, w)
+    for s, w in weeks_of.items():
+        if s not in fw and s.startswith(grade.lower() + '-'): continue
         lvl = max(1, min(len(levels), math.ceil(w / WPL)))
         if lessons.get(s) != lvl: moved += 1
         lessons[s] = lvl
