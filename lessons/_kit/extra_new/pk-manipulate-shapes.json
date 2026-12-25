@@ -1,0 +1,287 @@
+{
+ "id": "PK_Manipulate_shapes",
+ "module": "pk_manipulate_shapes",
+ "more": true,
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Circle the slot for the circle.\", svg=postbox(shp(\"circle\", 80, YEL)), stars=1, a=\"the circle slot (on the left)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;circle&quot;, &quot;triangle&quot;, &quot;square&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we find the slot for the circle.</p><h4>Teaching point</h4><p>The circle is round with no corners, so it goes in the round slot.</p><h4>How to do it</h4><ol><li>Look at the circle.</li><li>Find the slot with no corners.</li><li>Circle it.</li></ol><h4>ELL access</h4><p>Students say: “A *circle* is round. / It has no corners. | The circle slot / is on the [left].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: cover one slot. Show the circle slot and the square slot. Ask, which is round?</p><h4>Watch for</h4><p>Circling the square slot. Response: “Does a circle have corners?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;circle&quot;, &quot;triangle&quot;, &quot;square&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Hold a circle tile over each slot.</li><li>Which slot is the same shape?</li></ol><h5>Visual</h5><ol><li>Look for corners on each slot.</li><li>Circle the one with no corners.</li></ol><h5>Teacher words</h5><p>“The circle goes in the round slot.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;circle&quot;, &quot;triangle&quot;, &quot;square&quot;]}, {&quot;k&quot;: &quot;shapepicture&quot;, &quot;picture&quot;: [{&quot;name&quot;: &quot;square&quot;, &quot;x&quot;: 0, &quot;y&quot;: 1}, {&quot;name&quot;: &quot;circle&quot;, &quot;x&quot;: 0, &quot;y&quot;: 0}], &quot;mode&quot;: &quot;missing&quot;, &quot;diff&quot;: {&quot;shape&quot;: &quot;circle&quot;, &quot;kind&quot;: &quot;missing&quot;}}, {&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [&quot;circle&quot;, &quot;triangle&quot;, &quot;square&quot;], &quot;groups&quot;: [&quot;round&quot;, &quot;has corners&quot;], &quot;answers&quot;: [&quot;round&quot;, &quot;has corners&quot;, &quot;has corners&quot;]}]\"></div>",
+   "steps": {
+    "goal": "We find: the slot for the circle.",
+    "steps": [
+     "Look at the circle. It is round.",
+     "Which slot is round?",
+     "So circle the slot on the left."
+    ],
+    "why": "A circle is round. It has no corners.",
+    "say": [
+     "The circle is round.",
+     "This slot is round."
+    ],
+    "answer": "The circle goes in the slot on the left.",
+    "pic": {
+     "first": true,
+     "see": [],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -7.4,
+        -7.4,
+        306.8,
+        311.6
+       ],
+       "marks": [
+        [
+         "ring",
+         98,
+         0,
+         96,
+         96
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -7.4,
+        -7.4,
+        306.8,
+        311.6
+       ],
+       "marks": [
+        [
+         "ring",
+         30.7,
+         171.1,
+         70.6,
+         70.6
+        ],
+        [
+         "ring",
+         114.7,
+         171.1,
+         70.6,
+         70.6
+        ],
+        [
+         "ring",
+         198.7,
+         171.1,
+         70.6,
+         70.6
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -7.4,
+        -7.4,
+        306.8,
+        311.6
+       ],
+       "marks": [
+        [
+         "fill",
+         100,
+         2,
+         92,
+         92,
+         "w"
+        ],
+        [
+         "paint",
+         "M36 206a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z",
+         "y",
+         1
+        ],
+        [
+         "path",
+         "M40 166h52a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-52a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z",
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Find the slot for the circle.",
+    "ask": "Which slot has no corners?",
+    "right": "The circle slot (on the left)",
+    "mistake": "Circles the square slot: does not match the shape."
+   },
+   "materials": "1 circle tile, 1 square tile, 1 triangle tile"
+  },
+  {
+   "for": "wedo-1",
+   "k": 1,
+   "item": "dict(prompt=\"Circle the shape that fits the space.\", svg=stack(pic(house(roof_gap=False), u=80), opts(shp(\"circle\", 70), shp(\"tri\", 84), shp(\"square\", 80), gap=16), gap=20), stars=2, a=\"the square (slide it into the space)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapepicture&quot;, &quot;picture&quot;: [{&quot;name&quot;: &quot;triangle&quot;, &quot;x&quot;: 0, &quot;y&quot;: 0}, {&quot;name&quot;: &quot;square&quot;, &quot;x&quot;: 0, &quot;y&quot;: 1}], &quot;mode&quot;: &quot;missing&quot;, &quot;diff&quot;: {&quot;shape&quot;: &quot;square&quot;, &quot;kind&quot;: &quot;missing&quot;}}]\"></div><h4>Introduce</h4><p>In this problem we finish the house.</p><h4>Teaching point</h4><p>The space has 4 sides, all the same, so the square fits. Slide it in.</p><h4>How to do it</h4><ol><li>Look at the space: 4 sides.</li><li>Circle the square.</li><li>Say how it must move.</li></ol><h4>ELL access</h4><p>Students say: “The space / has *4 sides*. | The [square] fits. / I [slide] it.”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only the square and the circle. Count the sides of the space first.</p><h4>Watch for</h4><p>Circling the triangle. Response: “Count the sides of the space: 4.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapepicture&quot;, &quot;picture&quot;: [{&quot;name&quot;: &quot;triangle&quot;, &quot;x&quot;: 0, &quot;y&quot;: 0}, {&quot;name&quot;: &quot;square&quot;, &quot;x&quot;: 0, &quot;y&quot;: 1}], &quot;mode&quot;: &quot;missing&quot;, &quot;diff&quot;: {&quot;shape&quot;: &quot;square&quot;, &quot;kind&quot;: &quot;missing&quot;}}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a triangle roof on the table.</li><li>Hold each piece under it.</li><li>Slide the square in.</li></ol><h5>Visual</h5><ol><li>Count the sides of the space: 4.</li><li>Circle the shape with 4 sides.</li></ol><h5>Teacher words</h5><p>“I slide the square to make it fit.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapepicture&quot;, &quot;picture&quot;: [{&quot;name&quot;: &quot;triangle&quot;, &quot;x&quot;: 0, &quot;y&quot;: 0}, {&quot;name&quot;: &quot;square&quot;, &quot;x&quot;: 0, &quot;y&quot;: 1}], &quot;mode&quot;: &quot;missing&quot;, &quot;diff&quot;: {&quot;shape&quot;: &quot;square&quot;, &quot;kind&quot;: &quot;missing&quot;}}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;circle&quot;, &quot;triangle&quot;, &quot;square&quot;], &quot;show&quot;: [&quot;sides&quot;]}, {&quot;k&quot;: &quot;patternblocks&quot;, &quot;pieces&quot;: [&quot;square&quot;, &quot;triangle&quot;]}]\"></div>",
+   "steps": {
+    "goal": "We find: the shape that fits the space.",
+    "steps": [
+     "Count the sides of the space. How many?",
+     "4 sides. Which shape has 4 sides?",
+     "So the square fits. Slide it in. Circle it."
+    ],
+    "why": "The space has 4 sides, so it needs a shape with 4 sides.",
+    "say": [
+     "The space has 4 sides.",
+     "The square has 4 sides.",
+     "Slide it. It fits."
+    ],
+    "answer": "The square fits the space. Slide it in.",
+    "pic": {
+     "first": true,
+     "see": [],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -9,
+        -9,
+        564,
+        336
+       ],
+       "marks": [
+        [
+         "path",
+         "M232.8 88h80v80h-80Z",
+         "r"
+        ],
+        [
+         "t",
+         272,
+         106,
+         "1",
+         "k",
+         26
+        ],
+        [
+         "t",
+         298,
+         130,
+         "2",
+         "k",
+         26
+        ],
+        [
+         "t",
+         272,
+         154,
+         "3",
+         "k",
+         26
+        ],
+        [
+         "t",
+         248,
+         130,
+         "?",
+         "k",
+         22
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -9,
+        -9,
+        564,
+        336
+       ],
+       "marks": [
+        [
+         "path",
+         "M232.8 88h80v80h-80Z",
+         "r"
+        ],
+        [
+         "t",
+         272,
+         106,
+         "1",
+         "k",
+         26
+        ],
+        [
+         "t",
+         298,
+         130,
+         "2",
+         "k",
+         26
+        ],
+        [
+         "t",
+         272,
+         154,
+         "3",
+         "k",
+         26
+        ],
+        [
+         "t",
+         248,
+         130,
+         "4",
+         "k",
+         26
+        ],
+        [
+         "path",
+         "M77 215h58a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z",
+         "y"
+        ],
+        [
+         "path",
+         "M256 215h72a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z",
+         "y"
+        ],
+        [
+         "path",
+         "M451 211h64a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -9,
+        -9,
+        564,
+        336
+       ],
+       "marks": [
+        [
+         "paint",
+         "M232.8 88h80v80h-80Z",
+         "o",
+         1
+        ],
+        [
+         "path",
+         "M451 211h64a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z",
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Look at the space in the house. Which shape fits?",
+    "ask": "How many sides does the space have?",
+    "right": "The square; “I slide it.”",
+    "mistake": "Circles the triangle: does not count the sides of the space."
+   },
+   "materials": "1 square tile, 1 triangle tile, 1 circle tile"
+  }
+ ]
+}

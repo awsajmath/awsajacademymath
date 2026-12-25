@@ -25,6 +25,8 @@
   "054f7c5af2": "I change hours / to *minutes* first. | Amir: 60 + 5 = [65]. / 70 is [greater] than [65]. / [Amal] reads for longer.",
   "b7d57bf386": "Half an hour / is *half* of 1 hour. | 1 hour is [60] minutes. / Half of 60 / is [30].",
   "052e283230": "Each number / is *5 minutes*. | 1 hour is [60] minutes. / A quarter of an hour / is [15] minutes.",
-  "525167e2bb": "1 *hour* / is 60 minutes. | 60 + 15 = [75]. / 1 hour 15 minutes / is [75] minutes."
+  "525167e2bb": "1 *hour* / is 60 minutes. | 60 + 15 = [75]. / 1 hour 15 minutes / is [75] minutes.",
+  "e311b46346": "*Half an hour* / is 30 minutes. | 30 is [less] than 40. / Half an hour [<] 40 minutes.",
+  "e58ad8394c": "1 *hour* / is 60 minutes. | 95 − 60 = [35]. / 95 minutes is / 1 hour [35] minutes."
  }
 }

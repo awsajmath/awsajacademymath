@@ -421,5 +421,36 @@
     {"k": "own", "crop": [-8, -8, 553, 152], "marks": [["path", "M68 -4h175a14 14 0 0 1 14 14v116a14 14 0 0 1 -14 14h-175a14 14 0 0 1 -14 -14v-116a14 14 0 0 1 14 -14Z", "b"]]}
    ]
   }
+ },
+ "youdo-4": {
+  "goal": "We find: the rectangle.",
+  "steps": [
+   "Look at A, B and C.",
+   "Count the sides of each shape.",
+   "So A has 4 sides. It is the rectangle. Circle it."
+  ],
+  "why": "A rectangle has 2 long sides and 2 short sides.",
+  "say": [
+   "2 long, 2 short.",
+   "A is the rectangle."
+  ],
+  "answer": "A, the wide shape on the left, is the rectangle.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-8, -8, 630, 184]}, {"k": "own", "crop": [-8, -8, 630, 184], "marks": [["t", 128, 148, "?", "k", 30], ["t", 343, 148, "0", "k", 30], ["t", 546, 148, "3", "k", 30]]}, {"k": "own", "crop": [-8, -8, 630, 184], "marks": [["t", 128, 148, "4", "b", 36], ["t", 343, 148, "0", "k", 30], ["t", 546, 148, "3", "k", 30], ["path", "M69 17h119a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-119a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"]]}]}
+ },
+ "youdo-5": {
+  "goal": "We find: the shapes with 4 sides to color.",
+  "steps": [
+   "Look at A, B and C.",
+   "Count the sides of each shape.",
+   "So color B and C."
+  ],
+  "why": "A square and a rectangle have 4 sides.",
+  "say": [
+   "B has 4 sides.",
+   "C has 4 sides.",
+   "Color B and C."
+  ],
+  "answer": "Color B (the square) and C (the tall rectangle).",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-8, -8, 546, 184]}, {"k": "own", "crop": [-8, -8, 546, 184], "marks": [["t", 118, 148, "3", "k", 30], ["t", 313, 148, "4", "k", 30], ["t", 488, 148, "?", "k", 30]]}, {"k": "own", "crop": [-8, -8, 546, 184], "marks": [["t", 118, 148, "3", "k", 30], ["t", 313, 148, "4", "k", 30], ["t", 488, 148, "4", "b", 36], ["paint", "M274.5 23h77v77h-77Z", "g", 1], ["paint", "M464 17h48v88h-48Z", "b", 1]]}]}
  }
 }

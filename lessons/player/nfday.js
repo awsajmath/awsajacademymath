@@ -579,6 +579,7 @@ body{font-family:Andika,'DejaVu Sans',sans-serif;color:${INK};-webkit-print-colo
 .sheet{width:210mm;height:297mm;background:#fff;margin:0 auto 10px;position:relative;overflow:hidden;display:flex;flex-direction:column;page-break-after:always;break-after:page}
 @media print{html,body{background:#fff}.tools{display:none}.sheet{margin:0}}
 .pg{flex:1;display:flex;flex-direction:column;padding:10mm 10mm 7mm;gap:4mm;min-height:0}
+.pg:not(.half){position:relative}.pg:not(.half):after{content:'© 2027 Cultivating the Digital';position:absolute;left:0;right:0;bottom:4.2mm;text-align:center;font:400 6pt/2.2mm Lexend,sans-serif;color:#666}.half .foot span:first-child:after{content:'© 2027 Cultivating the Digital';position:absolute;left:0;right:0;text-align:center;font:400 6pt/3mm Lexend,sans-serif;color:#666}
 .half{height:148.5mm;flex:none;padding:7mm 10mm 5mm;gap:3.2mm}
 .half+.half{border-top:1.4px dashed ${GUIDE}}
 .top{display:flex;align-items:flex-end;gap:3mm;font:700 11pt Andika;height:7mm;flex:none}
