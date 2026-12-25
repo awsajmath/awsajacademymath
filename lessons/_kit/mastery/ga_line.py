@@ -386,9 +386,9 @@ class Nu(G):
 
 
 # ------------------------------------------------------------------ ones, tenths and hundredths: like place.py, in this lesson's words
-def swap(o): return json.loads(json.dumps(o, ensure_ascii=False).replace('Write in expanded form', 'Split into ones, tenths and hundredths').replace(' in expanded form', ' into ones, tenths and hundredths'))
+def swap(o): return json.loads(json.dumps(o, ensure_ascii=False).replace('Write in expanded form', 'Break apart a decimal'))
 def De(x, done=0, pic=False):
-    p = swap(place.expand((x, 2), done=done, pic=pic)); p['prompt'] = p['prompt'].replace('Write', 'Split'); return p
+    p = swap(place.expand((x, 2), done=done, pic=pic)); p['prompt'] = f'Break apart {x / 100:.2f}. Write it in expanded form.'; return p
 
 
 # ------------------------------------------------------------------ the stories
@@ -425,7 +425,7 @@ def lesson(slug, info):
     elif S_ == 'partition-decimals':
         z = lambda x: '0' in str(x); seen = set(); far = lambda f: next(x for x in iter(lambda: R(111, 999), None) if x % 10 and len(set(str(x))) == 3 and f(x) and x not in seen and not seen.add(x)); full = lambda x: not z(x); K = lambda n, f=full: [far(f) for _ in range(n)]
         a, A = far(full), K(5) + K(1, z); b, B = far(z), K(1) + K(1, z) + K(2) + K(2, z); q = cyc([1, 2, 1, 0, 2, 1, 2]); g = lambda: Ms(R(123, 999), q())
-        fd = lambda i: 1 - i; ty = [m.type('Split into ones, tenths and hundredths', swap(place.chE((a, 2))), lambda i: De(A[i], fd(i), True), lambda i: De(A[2 + i])), m.type('Write the number', place.chN((b, 2)), lambda i: place.compose((B[i], 2), fd(i), True), lambda i: place.compose((B[2 + i], 2))), m.three(g, lambda x: x.x not in seen)]; ex = [De(far(full)), prob(pick(lambda: Ms(R(123, 999), 1), lambda x: x.x not in seen))]
+        fd = lambda i: 1 - i; ty = [m.type('Break apart a decimal', swap(place.chE((a, 2))), lambda i: De(A[i], fd(i), True), lambda i: De(A[2 + i])), m.type('Write the number', place.chN((b, 2)), lambda i: place.compose((B[i], 2), fd(i), True), lambda i: place.compose((B[2 + i], 2))), m.three(g, lambda x: x.x not in seen)]; ex = [De(far(full)), prob(pick(lambda: Ms(R(123, 999), 1), lambda x: x.x not in seen))]
     elif S_ == 'tenths-on-a-number-line':
         a = lambda: (lambda w: Tn(w, w + 1, R(2, 10)))(R(1, 9)); ct = lambda: Ct(R(1, 9) * 10 + R(7, 10)); wide = lambda: Tn(0, R(2, 8), R(2, 6)); go = lambda x: any(v % 10 == 0 for v in x.v[1:4])
         ty = [m.three(a, c=lambda x: x.A == 1, order=lambda x: x.A), m.three(ct, go, c=lambda x: x.x % 10 == 8, order=lambda x: x.x), m.three(wide, c=lambda x: x.B == 3 and x.k == 3, order=lambda x: x.v)]; ex = [p1(a), p1(ct, go)]
