@@ -1,0 +1,115 @@
+{
+ "id": "G2_One_step_word_problems_bar_models",
+ "module": "g2_one_step_bar_models",
+ "gap": "The Exit bar is empty. Students put the numbers and the ? in it and write the number sentence. Every I Do bar and number sentence is already filled in.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"There are 48 balloons. 23 pop. How many balloons are left? Fill in the bar. Use ? for the unknown.\", svg=bm(None, [None, None], W=320, h=64), work=AN(eqn(\"{B} − {B} = ?\") + eqn(\"? = {B}\"), \"48\", \"23\", \"25\"), a=\"Bar: 48 on top, 23 and ? below. 48 − 23 = ? · ? = 25 balloons\", notes=\"ASK: Is 48 the whole or a part? (The whole: all the balloons at the start.) DO: Write 48 on top. Write 23 in one part. Write ? in the other part. SAY: A part is missing, so I subtract. 48 − 23 = 25. Check: 25 + 23 = 48.\")",
+   "g": {
+    "intro": "In this problem we fill in the bar ourselves.",
+    "teach": "The start number is the whole, so it goes on top. The balloons that pop are a part. The ? is what we do not know.",
+    "how": [
+     "Write 48 on top.",
+     "Write 23 in one part and ? in the other.",
+     "A part is missing: 48 − 23 = ?",
+     "48 − 23 = 25. Check: 25 + 23 = 48."
+    ],
+    "say": "48 is the *whole*. / 23 is a part. / The other part is ?. | 48 − 23 = [25]. / [25] balloons are left.",
+    "tier": "Give 3 cards: 48, 23 and ?. Student puts them on the bar first.",
+    "watch": "Writing 23 on top, or adding (71). Response: “How many balloons were there at the start?”",
+    "concrete": [
+     "Build 48 with 4 rods and 8 cubes.",
+     "Take away 2 rods and 3 cubes.",
+     "Count what is left: 25."
+    ],
+    "visual": [
+     "Point to the top box: all the balloons, 48.",
+     "Point to the 2 boxes below: popped and left.",
+     "Write 23 and ?."
+    ],
+    "words": "Where does each number go? Which part do we not know?",
+    "best": [
+     {
+      "k": "barbuilder",
+      "story": "There are 48 balloons. 23 pop. How many balloons are left?",
+      "target": {
+       "mode": "partwhole",
+       "whole": 48,
+       "parts": [
+        23,
+        "?"
+       ],
+       "unit": "balloons"
+      }
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 48,
+      "parts": [
+       23,
+       "?"
+      ],
+      "unit": "balloons"
+     },
+     {
+      "k": "numberline",
+      "from": 25,
+      "to": 48,
+      "step": 1,
+      "labels": [
+       25,
+       28,
+       48
+      ],
+      "jumps": [
+       [
+        48,
+        28,
+        "−20"
+       ],
+       [
+        28,
+        25,
+        "−3"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "48 is the whole, so it goes on top. 23 is a part.",
+    "ask": "Where does the ? go?",
+    "right": "48 on top, 23 and ? below; 48 − 23 = 25",
+    "mistake": "Writes 23 on top: mixes up the whole and a part."
+   },
+   "steps": {
+    "goal": "We find: how many balloons are left.",
+    "steps": [
+     "Read the story two times. Circle 48 and 23.",
+     "48 is all the balloons at the start. Write 48 on top.",
+     "23 pop. Write 23 in one part. Write ? in the other part.",
+     "A part is missing, so subtract: 48 − 23 = ?",
+     "So 48 − 23 = 25. 25 balloons are left."
+    ],
+    "why": "The whole take away one part is the other part. Check: 23 + 25 = 48.",
+    "say": [
+     "48 is the whole.",
+     "A part is missing.",
+     "48 − 23 = 25."
+    ],
+    "answer": "48 − 23 = 25. 25 balloons are left."
+   },
+   "materials": "Base 10: 4 rods and 8 cubes, cards 48, 23 and ?",
+   "show": {
+    "v": [
+     "23",
+     "?"
+    ],
+    "at": {
+     "0": "48"
+    }
+   }
+  }
+ }
+}

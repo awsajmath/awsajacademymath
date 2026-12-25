@@ -9,7 +9,7 @@
   {"n": 7, "say": "4 is double 2, so × 4 is double × 2.", "ask": "If 3 × 2 = 6, what is 3 × 4?", "look_for": {"right": "12, because double 6 is 12.", "mistake": "Doubles once and stops: says 6."}},
   {"n": 8, "say": "Let's count the rows and the counters in each row.", "ask": "What 4 facts match the array?", "look_for": {"right": "4 × 8 = 32, 8 × 4 = 32, 32 ÷ 4 = 8, 32 ÷ 8 = 4", "mistake": "Writes only one fact."}},
   {"n": 9, "say": "Find 6 × 2 first, then double it.", "ask": "What is 6 × 4?", "look_for": {"right": "6 × 2 = 12, so 6 × 4 = 24", "mistake": "Stops at 12: doubles only once."}},
-  {"n": 10, "say": "Add 4 each time.", "ask": "What are the missing numbers?", "look_for": {"right": "16, 20, 28, 36, 44", "mistake": "Writes 14 after 12: counts in 2s."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What are the missing numbers?", "look_for": {"right": "Dana: 16, 20, 28, 36, 44", "mistake": "Ali: counts on 2, not 4."}},
   {"n": 11, "say": "There are 7 plates with 4 apples on each.", "ask": "How many apples are there?", "look_for": {"right": "7 × 4 = 28", "mistake": "Writes 11: adds 7 + 4, not 7 groups of 4."}},
   {"n": 12, "say": "Let's count the rows and the counters in each row.", "ask": "What 4 facts match the array?", "look_for": {"right": "4 × 6 = 24, 6 × 4 = 24, 24 ÷ 4 = 6, 24 ÷ 6 = 4", "mistake": "Writes 4 ÷ 24: does not start with the total."}},
   {"n": 13, "say": "Find 11 × 2 first, then double it.", "ask": "What is 11 × 4?", "look_for": {"right": "11 × 2 = 22, so 11 × 4 = 44", "mistake": "Writes 33: adds 11 again."}},

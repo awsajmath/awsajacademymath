@@ -118,22 +118,22 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
-  "goal": "We find: the other half of the triangle.",
+  "goal": "We find: the other half of the triangle, and a line of symmetry.",
   "steps": [
-   "The top vertex is on the line. It stays.",
-   "Count the squares from the bottom left vertex across to the line.",
-   "Count the same number on the other side. Mark the new vertex.",
+   "Count the squares from the bottom left vertex to the line: 3.",
+   "Count 3 squares on the other side. Mark the new vertex.",
    "Join the new vertex to the top vertex.",
-   "So it is a triangle. The new vertex is 2 squares right of the line."
+   "Look at the pentagon. Try a fold across. The halves do not match.",
+   "So draw a vertical line down the middle of the pentagon. Both halves match."
   ],
   "why": "Each vertex has a partner the same distance from the line, on the other side.",
   "say": [
-   "The top vertex stays.",
-   "I count 2 squares each side.",
-   "I mark it, then join."
+   "3 squares on each side.",
+   "I mark it, then join.",
+   "The line goes down the middle."
   ],
-  "answer": "A triangle: the new vertex is 2 squares right of the line, on the bottom row, joined to the top vertex.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "The new vertex is 3 squares right of the line. The pentagon has a vertical line down the middle.",
+  "pic": {"make": [["Make the half triangle on a geoboard. Stand a mirror on the line.", {"k": "gk", "p": [["grid", 8, 5, {"p": [[[[4, 1], [1, 4], [4, 4]], "g"]], "a": [], "d": [], "m": 4}]]}], ["Fold a paper pentagon across. Do the halves match?", {"k": "gk", "p": [["grid", 8, 8, {"p": [[[[4, 0.4], [7.8, 3.2], [6.35, 7.6], [1.65, 7.6], [0.2, 3.2]], "y"]], "a": [[0, 3.2, 8, 3.2]]}]]}], ["Try another fold until both halves match.", {"k": "gk", "p": [["grid", 8, 8, {"p": [[[[4, 0.4], [7.8, 3.2], [6.35, 7.6], [1.65, 7.6], [0.2, 3.2]], "y"]]}]]}]], "see": [["Count the squares from the vertex to the line.", {"k": "gk", "p": [["grid", 8, 5, {"p": [[[[4, 1], [1, 4], [4, 4]], "g"]], "a": [[1, 4, 2, 4], [2, 4, 3, 4], [3, 4, 4, 4]], "d": [[1, 4, "r"]], "m": 4}]]}], ["Count the same on the other side. Mark a dot.", {"k": "gk", "p": [["grid", 8, 5, {"p": [[[[4, 1], [1, 4], [4, 4]], "g"]], "a": [[1, 4, 2, 4], [2, 4, 3, 4], [3, 4, 4, 4], [4, 4, 5, 4], [5, 4, 6, 4], [6, 4, 7, 4]], "d": [[1, 4, "r"], [7, 4, "b"]], "m": 4}]]}], ["Look at the pentagon. Find the top vertex.", {"k": "gk", "p": [["grid", 8, 9, {"p": [[[[4, 1.4], [7.8, 4.2], [6.35, 8.6], [1.65, 8.6], [0.2, 4.2]], "y"]], "a": [[4, 0, 4, 1.3]]}]]}]], "write": [{"k": "gk", "p": [["grid", 8, 5, {"p": [[[[4, 1], [1, 4], [4, 4]], "g"]], "a": [[1, 4, 2, 4], [2, 4, 3, 4], [3, 4, 4, 4]], "d": [[1, 4, "r"]], "m": 4}]]}, {"k": "gk", "p": [["grid", 8, 5, {"p": [[[[4, 1], [1, 4], [4, 4]], "g"]], "a": [[1, 4, 2, 4], [2, 4, 3, 4], [3, 4, 4, 4], [4, 4, 5, 4], [5, 4, 6, 4], [6, 4, 7, 4]], "d": [[1, 4, "r"], [7, 4, "b"]], "m": 4}]]}, {"k": "gk", "p": [["grid", 8, 5, {"p": [[[[4, 1], [1, 4], [4, 4]], "g"], [[[4, 1], [7, 4], [4, 4]], "b"]], "a": [], "d": [[7, 4, "b"]], "m": 4}]]}, {"k": "gk", "p": [["grid", 8, 8, {"p": [[[[4, 0.4], [7.8, 3.2], [6.35, 7.6], [1.65, 7.6], [0.2, 3.2]], "y"]], "a": [[0, 3.2, 8, 3.2]]}]]}, [{"k": "gk", "p": [["grid", 8, 8, {"p": [[[[4, 0.4], [7.8, 3.2], [6.35, 7.6], [1.65, 7.6], [0.2, 3.2]], "y"]], "m": 4}]]}]]}
  },
  "pre-1": {
   "goal": "We decide: do both halves match.",

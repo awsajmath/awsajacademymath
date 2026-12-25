@@ -1,0 +1,283 @@
+{
+ "id": "G4_Factors",
+ "module": "g4_factors",
+ "gap": "The Exit asks if 17 has no factors. No I Do shows a number with only 2 factors, 1 and itself.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Fill the 2 factor bugs. Which number has only 2 factors?\", svg=row(factor_bug(\"20\", [(None, None)] * 3, bh=54, gap=66), factor_bug(\"19\", [(None, None)], bh=54, gap=66), gap=60), work=AN(f'<p class=\"frame\">{BOX} has only 2 factors: {BOX} and {BOX}</p>', \"19\", \"1\", \"19\"), a=\"20: 1 × 20, 2 × 10, 4 × 5. 19: 1 × 19. 19 has only 2 factors: 1 and 19.\", notes=\"20: 1 × 20, 2 × 10, 3 no, 4 × 5, then the pairs repeat. 19: 1 × 19. Try 2, 3, 4 and more: none works. 19 has only 1 and itself.\")",
+   "g": {
+    "intro": "In this problem we find the factor pairs of 20 and of 19.",
+    "teach": "1 and the number itself are always factors. 20 has more pairs. 19 has only 1 × 19.",
+    "how": [
+     "20: 1 × 20, 2 × 10, 4 × 5.",
+     "19: 1 × 19.",
+     "Try 2, 3, 4 ... for 19. None works.",
+     "19 has only 2 factors: 1 and 19."
+    ],
+    "say": "1 and *the number itself* / are always factors. | 19 = [1] × [19]. / 19 has only [2] factors.",
+    "tier": "Fewer: do the bug for 19 only. Try to make 2, 3 and 4 equal rows with 19 counters.",
+    "watch": "Saying 19 has no factors. Response: “Can we make 1 row of 19?”",
+    "concrete": [
+     "Take 20 counters. Make 1 row, 2 rows and 4 rows.",
+     "Take 19 counters. Make 1 row.",
+     "Try 2, 3 and 4 rows of 19: counters are left over."
+    ],
+    "visual": [
+     "Draw the arrays of 20: 1 × 20, 2 × 10, 4 × 5.",
+     "Draw the only array of 19: 1 × 19."
+    ],
+    "words": "Every number has 1 and itself as factors. Some numbers have no more.",
+    "best": [
+     {
+      "k": "factorpairs",
+      "n": 19
+     },
+     {
+      "k": "factorpairs",
+      "n": 20
+     },
+     {
+      "k": "array",
+      "rows": 4,
+      "cols": 5,
+      "showTotal": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Try each number from 1 up. For 19, only 1 works.",
+    "ask": "What are the factors of 19?",
+    "right": "1 and 19",
+    "mistake": "Says 19 has no factors: forgets 1 and 19."
+   },
+   "steps": {
+    "goal": "We find: the number with only 2 factors, 20 or 19.",
+    "steps": [
+     "20: start at 1. 1 × 20, 2 × 10 and 4 × 5 work.",
+     "19: start at 1. 1 × 19 = 19.",
+     "Try 2 rows of 19, then 3 rows and 4 rows. Counters are left over.",
+     "No other number works for 19.",
+     "So 19 has only 2 factors: 1 and 19."
+    ],
+    "why": "1 and the number itself are always factors. 19 makes only 1 row.",
+    "say": [
+     "Start at 1.",
+     "1 × 19 is the only pair.",
+     "19 has 2 factors: 1 and 19."
+    ],
+    "answer": "19 has only 2 factors: 1 and 19.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Take 20 counters. Make equal rows. 4 rows of 5 work.",
+       {
+        "k": "arr",
+        "r": 4,
+        "c": 5,
+        "as": "dot",
+        "top": "5",
+        "side": "4"
+       }
+      ],
+      [
+       "2 rows of 10 work too. Now take 19 counters. Do 2 equal rows work?",
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 10,
+        "as": "dot",
+        "on": 19
+       }
+      ],
+      [
+       "No. 1 place is empty. Try 3 rows and 4 rows of 19.",
+       [
+        {
+         "k": "arr",
+         "r": 3,
+         "c": 7,
+         "as": "dot",
+         "on": 19
+        },
+        {
+         "k": "arr",
+         "r": 4,
+         "c": 5,
+         "as": "dot",
+         "on": 19
+        }
+       ]
+      ],
+      [
+       "They do not work. Which rows work for 19?",
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 19,
+        "as": "dot",
+        "top": "19",
+        "side": "1"
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw 20 dots in equal rows: 1 × 20, 2 × 10 and 4 × 5.",
+       [
+        {
+         "k": "arr",
+         "r": 1,
+         "c": 20,
+         "as": "dot",
+         "top": "1 × 20"
+        },
+        {
+         "k": "arr",
+         "r": 4,
+         "c": 5,
+         "as": "dot",
+         "top": "4 × 5"
+        }
+       ]
+      ],
+      [
+       "Write each pair in the bug for 20. Then draw 19 dots in 1 row.",
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 19,
+        "as": "dot",
+        "top": "19",
+        "side": "1"
+       }
+      ],
+      [
+       "Try 2, 3 and 4 rows of 19. Are all the rows full?",
+       [
+        {
+         "k": "arr",
+         "r": 2,
+         "c": 10,
+         "as": "dot",
+         "on": 19
+        },
+        {
+         "k": "arr",
+         "r": 4,
+         "c": 5,
+         "as": "dot",
+         "on": 19
+        }
+       ]
+      ],
+      [
+       "No. So how many pairs go in the bug for 19?",
+       [
+        {
+         "k": "arr",
+         "r": 1,
+         "c": 19,
+         "as": "dot",
+         "top": "19",
+         "side": "1"
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "? × ? = 19"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 10,
+        "as": "dot",
+        "top": "2 × 10"
+       },
+       {
+        "k": "arr",
+        "r": 4,
+        "c": 5,
+        "as": "dot",
+        "top": "4 × 5"
+       }
+      ],
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 19,
+       "as": "dot",
+       "top": "19",
+       "side": "1"
+      },
+      [
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 10,
+        "as": "dot",
+        "on": 19
+       },
+       {
+        "k": "arr",
+        "r": 4,
+        "c": 5,
+        "as": "dot",
+        "on": 19
+       }
+      ],
+      [
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 19,
+        "as": "dot",
+        "top": "19",
+        "side": "1"
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "19 = 1 × 19"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 19,
+        "as": "dot",
+        "top": "19",
+        "side": "1"
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "factors of 19: 1 and 19"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "20 counters",
+   "show": [
+    "1",
+    "20",
+    "4",
+    "5",
+    "1",
+    "19",
+    "2",
+    "10"
+   ]
+  }
+ }
+}

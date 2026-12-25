@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Each space is 50,000, so count up to the arrow.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What number does the arrow point to?",
    "look_for": {
-    "right": "300,000",
-    "mistake": "Writes 6 or 60,000: counts the spaces only."
+    "right": "Mariam: 300,000",
+    "mistake": "Majid: counts 6 spaces as 10,000 each."
    }
   },
   {

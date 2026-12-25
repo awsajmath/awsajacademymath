@@ -27,6 +27,7 @@
   "b11cee2499": "J and K have / the same *x*: [4]. / The line is x = [4]. | J (4, 2), K (4, 7). / A new point is [(4, 9)].",
   "8bd64f9c24": "Same *x* as (12, 10). / Same y as (4, 6). | The red corner is [(12, 6)].",
   "89fdd62d88": "I *add the digits*. / If the sum divides by 3, / the number divides by 3. | 4 + 2 = [6]. / 7 + 5 = [12]. / [42] and [75] divide by 3.",
-  "c072981505": "x goes *across*. / [y] goes *up*. | The axis that goes up / is [the y-axis]."
+  "c072981505": "x goes *across*. / [y] goes *up*. | The axis that goes up / is [the y-axis].",
+  "5ccfee102d": "I start at the *origin*. / Across first, then up. | A is [(6, 8)]. / B is [(3, 4)]. / C is [(0, 3)]."
  }
 }

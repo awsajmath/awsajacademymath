@@ -29,6 +29,8 @@
   "75375e02b1": "I multiply *each place* by 6. / I *exchange* 10 for 1. | 324 × 6 = [1,944].",
   "71128b04ed": "*Divide undoes multiply*. / [6] × 4 = 24. | 24 ÷ 4 = [6].",
   "fd10a6a935": "1 and 1 half times / is *1 group and a half group*. | Half of 12 is [6]. / 12 + [6] = [18]. / The side is [18] cm.",
-  "a9308f3e09": "I match the sides. / The *scale factor* is / how many times as long. | 20 ÷ 5 = [4]. / 2 × [4] = [8]. / The scale factor is [4]."
+  "a9308f3e09": "I match the sides. / The *scale factor* is / how many times as long. | 20 ÷ 5 = [4]. / 2 × [4] = [8]. / The scale factor is [4].",
+  "5e946bf71d": "*Scale factor 2*: / I double every side. / Same shape, new size. | The sides are [2], [4], [4], / [2], [2] and [2] squares.",
+  "c21295bff8": "To go *back* / to the original, / I divide by 4. | 32 ÷ 4 = [8] cm. / 12 ÷ 4 = [3] cm."
  }
 }

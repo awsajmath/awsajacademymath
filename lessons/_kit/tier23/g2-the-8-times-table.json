@@ -27,6 +27,8 @@
   "5173020213": "Choice of 2: show only 36 and 48. Count in 8s to see which one you say.",
   "3636ee4e7b": "Fewer: do only the big boats first, 5 × 8 = 40. Then the small boats.",
   "621e9a503c": "Smaller: 2 tables of 8 first (16), then 9 tables.",
-  "9060a42f06": "Prerequisite first: count in 4s to 40, then in 8s to 40. Ask, is 40 in both?"
+  "9060a42f06": "Prerequisite first: count in 4s to 40, then in 8s to 40. Ask, is 40 in both?",
+  "6765e7e99d": "Smaller: 3 jumps of 8 first (24), then 7 jumps.",
+  "b2593cffc8": "Do 4 × 8 only. Give the first step: 40 − 8 is written."
  }
 }

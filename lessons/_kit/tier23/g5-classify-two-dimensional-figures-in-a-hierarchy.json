@@ -27,6 +27,7 @@
   "0b9a0c0588": "Choice of 2: show only rhombus and square. Ask, does it have right angles?",
   "58338c514f": "Prerequisite first: say what makes a rhombus (4 equal sides). Then point to the square's sides.",
   "f6d4001cf6": "Choice of 2: show a long parallelogram and a rhombus. Ask, are all 4 sides equal?",
-  "a63169cba5": "Choice of 2: show only 4 right angles and 4 equal sides. Measure the rhombus's sides."
+  "a63169cba5": "Choice of 2: show only 4 right angles and 4 equal sides. Measure the rhombus's sides.",
+  "54bc4b2732": "Partly done: quadrilateral is checked. Student checks parallelogram, rhombus and square."
  }
 }

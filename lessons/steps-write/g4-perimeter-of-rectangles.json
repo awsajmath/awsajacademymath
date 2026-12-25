@@ -244,20 +244,21 @@
   "answer": "2 × 7 = 14."
  },
  "ido-1": {
-  "goal": "We find: the perimeter 2 ways.",
+  "goal": "We find: the length of 1 side.",
   "steps": [
-   "Add all 4 sides: 12 + 3 + 12 + 3 = 30.",
-   "Short cut: 2 long sides: 2 × 12 = 24.",
-   "2 short sides: 2 × 3 = 6. 24 + 6 = 30.",
-   "So the perimeter is 30 cm both ways."
+   "The square has 4 equal sides. They make 32 cm.",
+   "Share 32 into 4 equal parts: 32 ÷ 4.",
+   "Think: 4 × ? = 32. 4 × 8 = 32.",
+   "So 32 ÷ 4 = 8. 1 side is 8 cm."
   ],
-  "why": "2 × 12 + 2 × 3 adds the same 4 sides.",
+  "why": "The perimeter is all 4 sides. Sharing it into 4 equal parts gives 1 side.",
   "say": [
-   "2 × 12 = 24.",
-   "2 × 3 = 6.",
-   "24 + 6 = 30 cm."
+   "4 equal sides make 32.",
+   "32 ÷ 4 = 8.",
+   "1 side is 8 cm."
   ],
-  "answer": "30 cm both ways."
+  "answer": "1 side is 8 cm.",
+  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 8], [0, 8]], "sides": ["?", "?", "?", "?"], "ticks": [1, 1, 1, 1], "right": [0, 1, 2, 3], "trace": [0, 1, 2, 3]}]}, {"k": "gk", "p": [["t", "perimeter 32 cm", "k", 26]]}], [{"k": "bar", "rows": [{"n": [4, 8, "?", "o"], "top": "32 cm"}]}, {"k": "eq", "rows": ["32 ÷ 4 = ?"]}], [{"k": "bar", "rows": [{"n": [4, 8, "8", "o"], "top": "32 cm"}]}, {"k": "eq", "rows": ["4 × 8 = 32"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 8], [0, 8]], "sides": ["8 cm", "8 cm", "8 cm", "8 cm"], "ticks": [1, 1, 1, 1], "right": [0, 1, 2, 3], "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["32 ÷ 4 = 8"]}]]
  },
  "ido-2": {
   "goal": "We find: the perimeter of the square.",

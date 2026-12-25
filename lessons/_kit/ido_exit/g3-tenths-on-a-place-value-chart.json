@@ -1,0 +1,11 @@
+{
+ "id": "G3_Tenths_on_a_place_value_chart",
+ "module": "g3_tenths_on_a_place_value_chart",
+ "gap": "Exit question 2 asks what comes after 0.9. No I Do counts in tenths past 1.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

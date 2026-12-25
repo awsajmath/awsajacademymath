@@ -1,0 +1,383 @@
+{
+ "id": "G5_Introduction_to_long_division",
+ "module": "g5_introduction_to_long_division",
+ "gap": "The Exit asks for the missing divisor in 6,480 ÷ □ = 360. No I Do or We Do finds a missing divisor.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Find the missing number.\", svg=ldiv(594, 22, show=\"first\", mult=7), work=AN(fr(\"594 ÷ {B} = 22\"), \"27\"), a=\"27\",\n notes=\"59 tens ÷ 22 = 2 tens r 15. 22 × 2 = 44. 59 − 44 = 15. Bring down 4: 154. 22 × 7 = 154. 0 left. 594 ÷ 22 = 27, so 594 ÷ 27 = 22. Check: 22 × 27 = 594.\")",
+   "g": {
+    "intro": "In this problem we find the missing divisor.",
+    "teach": "594 ÷ ☐ = 22 means ☐ × 22 = 594. So 594 ÷ 22 gives the missing number.",
+    "how": [
+     "59 ÷ 22 = 2. 22 × 2 = 44. 59 − 44 = 15.",
+     "Bring down 4: 154.",
+     "154 ÷ 22 = 7. 594 ÷ 22 = 27.",
+     "Check: 22 × 27 = 594. Write 27."
+    ],
+    "say": "To find the *missing number*, / I divide 594 by 22. | 59 ÷ 22 = [2], [15] left. / 154 ÷ 22 = [7]. / The missing number is [27].",
+    "tier": "Smaller: 12 ÷ ☐ = 4 first. 12 ÷ 4 = 3, so the missing number is 3.",
+    "watch": "Multiplying 594 × 22. Response: “Which number is the biggest? 594 is the whole. Divide it.”",
+    "concrete": [
+     "Put 12 counters in groups of 3. 12 ÷ 3 = 4.",
+     "Now put them in groups of 4. 12 ÷ 4 = 3.",
+     "12 ÷ ? = 4 and 12 ÷ 4 have the same answer. For 594 ÷ ? = 22, use 594 ÷ 22."
+    ],
+    "visual": [
+     "Draw 594 as groups of 22.",
+     "Look at 59 tens. The biggest multiple of 22 up to 59 is 44: 2 × 22 = 44.",
+     "Take 44 from 59. 59 − 44 = 15.",
+     "Bring down the 4. Find 154 in the multiples: 7 × 22 = 154."
+    ],
+    "words": "The whole is 594. We know 1 factor, 22. Divide to find the other factor.",
+    "best": [
+     {
+      "k": "column",
+      "op": "÷",
+      "a": 594,
+      "b": 22,
+      "mode": "steps"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 220,
+      "step": 22,
+      "labels": "all"
+     },
+     {
+      "k": "pvchart",
+      "digits": "594",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "The missing number times 22 makes 594. So I divide 594 by 22.",
+    "ask": "What number times 22 makes 594?",
+    "right": "27, because 22 × 27 = 594.",
+    "mistake": "Writes 2: stops before bringing down the 4."
+   },
+   "steps": {
+    "goal": "We find: the missing number in 594 ÷ ? = 22.",
+    "steps": [
+     "594 ÷ ? = 22 means ? × 22 = 594. Divide 594 by 22.",
+     "59 ÷ 22: 2 × 22 = 44. Write 2 in the tens place.",
+     "59 − 44 = 15. Bring down the 4: 154.",
+     "154 ÷ 22: 7 × 22 = 154. Write 7 in the ones place.",
+     "So 594 ÷ 22 = 27, and 594 ÷ 27 = 22."
+    ],
+    "why": "Division facts come in pairs: 12 ÷ 3 = 4 and 12 ÷ 4 = 3. Check: 22 × 27 = 594.",
+    "say": [
+     "The whole is 594.",
+     "Divide it by 22.",
+     "The missing number is 27."
+    ],
+    "answer": "The missing number is 27: 594 ÷ 27 = 22.",
+    "pic": {
+     "make": [
+      [
+       "Put 12 counters in groups of 3. There are 4 groups. 12 ÷ 3 = 4.",
+       {
+        "k": "grp",
+        "n": 4,
+        "each": 3,
+        "as": "dot"
+       }
+      ],
+      [
+       "Now put the 12 counters in groups of 4. How many groups? 12 ÷ 4 = ?",
+       {
+        "k": "grp",
+        "n": 3,
+        "each": 4,
+        "as": "dot"
+       }
+      ],
+      [
+       "12 ÷ ? = 4 has the same answer as 12 ÷ 4. So what can we do for 594 ÷ ? = 22?",
+       {
+        "k": "tab",
+        "head": [
+         "missing number",
+         "divide"
+        ],
+        "rows": [
+         [
+          "12 ÷ ? = 4",
+          "12 ÷ 4"
+         ],
+         [
+          "594 ÷ ? = 22",
+          "594 ÷ ?"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "594 is the whole. Draw it as groups of 22. How many groups?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "594",
+          "parts": [
+           [
+            60,
+            "22",
+            "o"
+           ],
+           [
+            60,
+            "22",
+            "o"
+           ],
+           [
+            60,
+            "22",
+            "o"
+           ],
+           [
+            300,
+            "? groups of 22 in all",
+            "w",
+            "d"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Look at 59 tens. Which multiple of 22 is the biggest one up to 59?",
+       {
+        "k": "tab",
+        "head": [
+         "groups of 22",
+         "total"
+        ],
+        "rows": [
+         [
+          "1 × 22",
+          "22"
+         ],
+         [
+          "2 × 22",
+          "44"
+         ],
+         [
+          "3 × 22",
+          "66"
+         ]
+        ],
+        "hl": []
+       }
+      ],
+      [
+       "44 fits. It is 2 × 22. Take away 44 from 59. What is left?",
+       [
+        {
+         "k": "tab",
+         "head": [
+          "groups of 22",
+          "total"
+         ],
+         "rows": [
+          [
+           "1 × 22",
+           "22"
+          ],
+          [
+           "2 × 22",
+           "44"
+          ],
+          [
+           "3 × 22",
+           "66"
+          ]
+         ],
+         "hl": [
+          [
+           1,
+           0
+          ],
+          [
+           1,
+           1
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "59 − 44 = ?"
+         ],
+         "size": 36
+        }
+       ]
+      ],
+      [
+       "15 is left. Bring down the 4. Now we have 154. How many 22s make 154?",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "154",
+           "parts": [
+            [
+             60,
+             "22",
+             "o"
+            ],
+            [
+             60,
+             "22",
+             "o"
+            ],
+            [
+             300,
+             "? groups of 22 in all",
+             "w",
+             "d"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "154 ÷ 22 = ?"
+         ],
+         "size": 36
+        }
+       ]
+      ]
+     ]
+    },
+    "keep": [
+     {
+      "k": "eq",
+      "rows": [
+       "594 ÷ ? = 22",
+       "594 ÷ 22 = ?"
+      ],
+      "size": 36
+     },
+     {
+      "k": "tab",
+      "head": [
+       "groups of 22",
+       "total"
+      ],
+      "rows": [
+       [
+        "1 × 22",
+        "22"
+       ],
+       [
+        "2 × 22",
+        "44"
+       ],
+       [
+        "3 × 22",
+        "66"
+       ]
+      ],
+      "hl": [
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "59 − 44 = 15",
+       "Bring down 4: 154"
+      ],
+      "size": 36
+     },
+     {
+      "k": "tab",
+      "head": [
+       "groups of 22",
+       "total"
+      ],
+      "rows": [
+       [
+        "1 × 22",
+        "22"
+       ],
+       [
+        "2 × 22",
+        "44"
+       ],
+       [
+        "3 × 22",
+        "66"
+       ],
+       [
+        "4 × 22",
+        "88"
+       ],
+       [
+        "5 × 22",
+        "110"
+       ],
+       [
+        "6 × 22",
+        "132"
+       ],
+       [
+        "7 × 22",
+        "154"
+       ]
+      ],
+      "hl": [
+       [
+        6,
+        0
+       ],
+       [
+        6,
+        1
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "594 ÷ 22 = 27",
+       "594 ÷ 27 = 22"
+      ],
+      "size": 36
+     }
+    ]
+   },
+   "materials": "place value counters, squared paper",
+   "show": {
+    "v": [],
+    "at": {
+     "11": "7",
+     "28": "−",
+     "29": "1",
+     "30": "5",
+     "31": "4",
+     "36": "0"
+    }
+   }
+  }
+ }
+}

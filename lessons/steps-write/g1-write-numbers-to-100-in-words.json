@@ -63,21 +63,26 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
-  "goal": "We find: 83 in words.",
+  "goal": "We find: the number in numerals and in words.",
   "steps": [
-   "83 is 8 tens and 3 ones.",
-   "Say the tens word for 8 tens.",
-   "Say the ones word for 3.",
-   "Write them with a hyphen between.",
-   "So 83 is eighty-three."
+   "Count the tens in 10s.",
+   "Count on the ones.",
+   "Say the tens word, then the ones word.",
+   "So the number is 45: forty-five."
   ],
-  "why": "8 tens is eighty. 3 is three. A hyphen joins them.",
+  "why": "4 tens and 5 ones is 45. 4 tens is forty. 5 is five.",
   "say": [
-   "8 tens is eighty.",
-   "Three is the ones word.",
-   "83 is eighty-three."
+   "Count the tens, then the ones.",
+   "4 tens is forty.",
+   "45 is forty-five."
   ],
-  "answer": "83 in words is eighty-three."
+  "answer": "The number is 45: forty-five.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {"fp": "1sur9pd", "make": [["Put down rods and cubes, the same as the picture.", {"k": "gk", "p": [["b10", 0, 4, 5, {}]]}], ["Slide the rods left. Count in tens. What do they make?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "?"}], ["t", "+", "n", 36], ["b10", 0, 0, 5, {"lab": "ones"}]]]}], ["The rods make 40. The word is forty.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40: forty"}], ["t", "+", "n", 36], ["b10", 0, 0, 5, {"lab": "ones"}]]]}], ["Count the cubes. What is the ones word?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40: forty"}], ["t", "+", "n", 36], ["b10", 0, 0, 5, {"lab": "?"}]]]}]], "see": [["Look at the picture. See the rods and the cubes.", {"k": "own", "crop": [-6, -6, 174, 220]}], ["Count the rods in tens. What do they make?", [{"k": "own", "marks": [["path", "M0 0H118V208H0Z", "o"]], "crop": [-6, -6, 174, 220], "h": 230}, {"k": "gk", "p": [["trk", ["10", "20", "30", "?"], {}]]}]], ["4 rods make 40. The word is forty.", [{"k": "own", "marks": [["path", "M0 0H118V208H0Z", "o"]], "crop": [-6, -6, 174, 220], "h": 230}, {"k": "cards", "items": [["40", "forty"]]}]], ["Now count on the cubes. Start at 40.", [{"k": "own", "marks": [["path", "M131 83H161V204H131Z", "o"]], "crop": [-6, -6, 174, 220], "h": 230}, {"k": "gk", "p": [["trk", ["40", "41", "42", "", "", "?"], {}]]}]], ["So write the number. Then write forty, a hyphen, the ones word.", [{"k": "own", "crop": [-6, -6, 174, 220], "h": 210}, {"k": "cards", "items": [["?", "number"], ["forty-?", "words"]]}]]]},
+  "fill": [
+   "45",
+   "five"
+  ]
  },
  "wedo-2": {
   "goal": "We find: 39 in words.",
@@ -254,38 +259,21 @@
   }
  },
  "wedo-1": {
-  "goal": "We find: the number in numerals and in words.",
+  "goal": "We find: 83 in words.",
   "steps": [
-   "Count the tens in 10s.",
-   "Count on the ones.",
-   "Say the tens word, then the ones word.",
-   "So the number is 45: forty-five."
+   "83 is 8 tens and 3 ones.",
+   "Say the tens word for 8 tens.",
+   "Say the ones word for 3.",
+   "Write them with a hyphen between.",
+   "So 83 is eighty-three."
   ],
-  "why": "4 tens and 5 ones is 45. 4 tens is forty. 5 is five.",
+  "why": "8 tens is eighty. 3 is three. A hyphen joins them.",
   "say": [
-   "Count the tens, then the ones.",
-   "4 tens is forty.",
-   "45 is forty-five."
+   "8 tens is eighty.",
+   "Three is the ones word.",
+   "83 is eighty-three."
   ],
-  "answer": "The number is 45: forty-five.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "pic": {
-   "fp": "1sur9pd",
-   "make": [
-    ["Put down rods and cubes, the same as the picture.", {"k": "gk", "p": [["b10", 0, 4, 5, {}]]}],
-    ["Slide the rods left. Count in tens. What do they make?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "?"}], ["t", "+", "n", 36], ["b10", 0, 0, 5, {"lab": "ones"}]]]}],
-    ["The rods make 40. The word is forty.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40: forty"}], ["t", "+", "n", 36], ["b10", 0, 0, 5, {"lab": "ones"}]]]}],
-    ["Count the cubes. What is the ones word?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40: forty"}], ["t", "+", "n", 36], ["b10", 0, 0, 5, {"lab": "?"}]]]}]
-   ],
-   "see": [
-    ["Look at the picture. See the rods and the cubes.", {"k": "own", "crop": [-6, -6, 174, 220]}],
-    ["Count the rods in tens. What do they make?", [{"k": "own", "marks": [["path", "M0 0H118V208H0Z", "o"]], "crop": [-6, -6, 174, 220], "h": 230}, {"k": "gk", "p": [["trk", ["10", "20", "30", "?"], {}]]}]],
-    ["4 rods make 40. The word is forty.", [{"k": "own", "marks": [["path", "M0 0H118V208H0Z", "o"]], "crop": [-6, -6, 174, 220], "h": 230}, {"k": "cards", "items": [["40", "forty"]]}]],
-    ["Now count on the cubes. Start at 40.", [{"k": "own", "marks": [["path", "M131 83H161V204H131Z", "o"]], "crop": [-6, -6, 174, 220], "h": 230}, {"k": "gk", "p": [["trk", ["40", "41", "42", "", "", "?"], {}]]}]],
-    ["So write the number. Then write forty, a hyphen, the ones word.", [{"k": "own", "crop": [-6, -6, 174, 220], "h": 210}, {"k": "cards", "items": [["?", "number"], ["forty-?", "words"]]}]]
-   ]
-  },
-  "fill": ["45", "five"]
+  "answer": "83 in words is eighty-three."
  },
  "wedo-3": {
   "goal": "We find: how many cubes?",

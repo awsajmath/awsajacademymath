@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Work it out with your partner.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is 15 the whole or a part?",
    "look_for": {
-    "right": "9 (check: 9 + 6 = 15)",
-    "mistake": "Does the same operation, not the inverse: n = 21."
+    "right": "Khalid: 9 (check: 9 + 6 = 15)",
+    "mistake": "Amna: adds 6 and does not use the inverse."
    }
   },
   {

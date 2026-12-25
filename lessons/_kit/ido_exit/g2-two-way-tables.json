@@ -1,0 +1,11 @@
+{
+ "id": "G2_Two_way_tables",
+ "module": "g2_two_way_tables",
+ "gap": "Exit question 1 asks how many more. No I Do compares 2 rows.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-5"
+  ]
+ ]
+}

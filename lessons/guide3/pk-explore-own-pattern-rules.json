@@ -9,7 +9,7 @@
   {"n": 7, "say": "To copy a pattern, copy the rule again and again.", "ask": "What do we copy?", "look_for": {"right": "We copy the rule again and again.", "mistake": "Copies the things in a new order."}},
   {"n": 8, "say": "Look at the pattern in the sand.", "ask": "What comes after the stone?", "look_for": {"right": "This is a stone, shell pattern. The rule is stone, shell.", "mistake": "Says stone, stone: does not touch each one."}},
   {"n": 9, "say": "Let's copy the pattern and find the gap.", "ask": "What do we need next?", "look_for": {"right": "A shell, then stone, shell.", "mistake": "Puts a stone: does not look up at the rule."}},
-  {"n": 10, "say": "Chant the rule: purple, red, green.", "ask": "What color comes after purple?", "look_for": {"right": "Purple, red, green; purple, red, green.", "mistake": "Copies purple, green: leaves out red."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What color comes after purple?", "look_for": {"right": "Saad: Purple, red, green; purple, red, green.", "mistake": "Mariam: leaves out red."}},
   {"n": 11, "say": "Show the same rule with cubes.", "ask": "How many reds come first?", "look_for": {"right": "Red, red, blue: same, same, different.", "mistake": "Makes red, blue, red: one of each."}},
   {"n": 12, "say": "Copy the plate pattern around the outside.", "ask": "What comes after yellow?", "look_for": {"right": "Red, yellow, red, yellow, red, yellow, red, yellow.", "mistake": "Stops after 4 counters, before the outside is full."}},
   {"n": 13, "say": "Read each line with me.", "ask": "Which line is a pattern?", "look_for": {"right": "The top line is a pattern; the bottom line is not.", "mistake": "Picks the bottom line: does not check for a repeat."}},

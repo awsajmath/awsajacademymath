@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Count the circles, then the triangles.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is circles to triangles?",
    "look_for": {
-    "right": "4 : 5",
-    "mistake": "Writes 5 : 4: puts the triangles first."
+    "right": "Lulwa: 4 : 5",
+    "mistake": "Jassim: writes the triangles first."
    }
   },
   {

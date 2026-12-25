@@ -34,20 +34,22 @@
   "answer": "The missing numbers are 15, 20, 25 and 30."
  },
  "ido-2": {
-  "goal": "We find: the missing numbers. Count the rods in 10s.",
+  "goal": "We find: the numbers. Count in 10s from 46, forward and backward.",
   "steps": [
-   "Each rod is 10.",
-   "Touch each rod: 10, 20.",
-   "Jump +10: 30, 40, 50.",
-   "So the missing numbers are 30, 40 and 50."
+   "46 is 4 tens and 6 ones.",
+   "Forward: 1 more ten each time. 56, 66, 76.",
+   "Backward: 1 less ten each time. 36, 26, 16.",
+   "So forward is 56, 66, 76. Backward is 36, 26, 16."
   ],
-  "why": "There are 5 rods. 5 tens is 50.",
+  "why": "10 more or 10 less changes the tens. The ones stay 6.",
   "say": [
-   "Each rod is 10.",
-   "Count in 10s: add 10 each time.",
-   "10, 20, 30, 40, 50."
+   "The ones stay 6.",
+   "Forward: 56, 66, 76.",
+   "Backward: 36, 26, 16."
   ],
-  "answer": "The missing numbers are 30, 40 and 50."
+  "answer": "Forward: 56, 66, 76. Backward: 36, 26, 16.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 4, 6, {"lab": "46"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 6, {"lab": "46"}], ["b10", 0, 5, 6, {"lab": "56"}], ["b10", 0, 6, 6, {"lab": "66"}], ["b10", 0, 7, 6, {"lab": "76"}]]]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 6, {"lab": "46"}], ["b10", 0, 3, 6, {"lab": "36"}], ["b10", 0, 2, 6, {"lab": "26"}], ["b10", 0, 1, 6, {"lab": "16"}]]]}, {"k": "gk", "p": [["trk", ["46", "56", "66", "76"], {}], ["trk", ["46", "36", "26", "16"], {}]]}],
+  "pic": {"first": true, "make": [["Build 46: 4 rods and 6 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 4, 6, {"lab": "46"}]]]}], ["Add 1 rod. Say the number. Do it 2 more times.", {"k": "gk", "p": [["row", ["b10", 0, 4, 6, {"lab": "46"}], ["b10", 0, 5, 6, {"lab": "56"}]]]}], ["Build 46 again. Take 1 rod away. Say the number. Do it 2 more times.", {"k": "gk", "p": [["row", ["b10", 0, 4, 6, {"lab": "46"}], ["b10", 0, 3, 6, {"lab": "36"}]]]}]], "see": [["Find 46 on the line. Jump on 10 each time.", {"k": "gk", "p": [["nl", 46, 76, 10, {"j": [[46, 56, "+10", 0], [56, 66, "+10", 0], [66, 76, "+10", 0]], "m": {"46": "r", "56": "?", "66": "?", "76": "?"}, "l": 10}]]}], ["Go back to 46. Jump back 10 each time.", {"k": "gk", "p": [["nl", 16, 46, 10, {"j": [[46, 36, "−10", 0], [36, 26, "−10", 0], [26, 16, "−10", 0]], "m": {"46": "r", "36": "?", "26": "?", "16": "?"}, "l": 10}]]}]]}
  },
  "wedo-0": {
   "goal": "We find: the last number. Count the cubes in 2s.",

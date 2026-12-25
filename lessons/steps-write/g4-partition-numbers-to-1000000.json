@@ -112,21 +112,21 @@
   "answer": "21,067 = 20,000 + 1,000 + 60 + 7."
  },
  "ido-1": {
-  "goal": "We find: the parts of 204,539.",
+  "goal": "We find: the number for 600,000 + 40,000 + 5,000 + 200 + 7.",
   "steps": [
-   "Hundred thousands: 200,000. Ten thousands: 0, skip.",
-   "Thousands: 4,000. Hundreds: 500.",
-   "Tens: 30. Ones: 9.",
-   "So 204,539 = 200,000 + 4,000 + 500 + 30 + 9."
+   "600,000 is 6 hundred thousands. 40,000 is 4 ten thousands.",
+   "5,000 is 5 thousands. 200 is 2 hundreds.",
+   "7 is 7 ones.",
+   "No tens: write 0 there.",
+   "So 600,000 + 40,000 + 5,000 + 200 + 7 = 645,207."
   ],
-  "why": "A 0 digit gets no part.",
+  "why": "Each part fills one place; 0 holds the tens.",
   "say": [
-   "Find each digit.",
-   "Skip the 0.",
-   "Add the parts to check."
+   "Each part fills one place.",
+   "Write 0 in an empty place.",
+   "645,207."
   ],
-  "answer": "200,000, 4,000, 500, 30, 9",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "600,000 + 40,000 + 5,000 + 200 + 7 = 645,207."
  },
  "pre-0": {
   "goal": "We find: the value of the 3 in 231,465.",
@@ -300,21 +300,21 @@
   "answer": "The missing parts are 2,000 and 10."
  },
  "youdo-3": {
-  "goal": "We find: the number for 600,000 + 40,000 + 5,000 + 200 + 7.",
+  "goal": "We find: the parts of 204,539.",
   "steps": [
-   "600,000 is 6 hundred thousands. 40,000 is 4 ten thousands.",
-   "5,000 is 5 thousands. 200 is 2 hundreds.",
-   "7 is 7 ones.",
-   "No tens: write 0 there.",
-   "So 600,000 + 40,000 + 5,000 + 200 + 7 = 645,207."
+   "Hundred thousands: 200,000. Ten thousands: 0, skip.",
+   "Thousands: 4,000. Hundreds: 500.",
+   "Tens: 30. Ones: 9.",
+   "So 204,539 = 200,000 + 4,000 + 500 + 30 + 9."
   ],
-  "why": "Each part fills one place; 0 holds the tens.",
+  "why": "A 0 digit gets no part.",
   "say": [
-   "Each part fills one place.",
-   "Write 0 in an empty place.",
-   "645,207."
+   "Find each digit.",
+   "Skip the 0.",
+   "Add the parts to check."
   ],
-  "answer": "600,000 + 40,000 + 5,000 + 200 + 7 = 645,207."
+  "answer": "200,000, 4,000, 500, 30, 9",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
   "goal": "We find: the value of the 4 in 45,627.",

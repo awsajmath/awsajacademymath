@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: ten frame, ones, empty.", "ask": "What does “ten frame” mean?", "look_for": {"right": "Ten frame means 10 spaces.", "mistake": "Says a ten frame has 5 spaces: counts 1 row."}},
   {"n": 8, "say": "Let's see 17 on two ten frames.", "ask": "What goes in the box?", "look_for": {"right": "7", "mistake": "Writes 17: writes the whole, not the ones."}},
   {"n": 9, "say": "Let's count the ten and the ones.", "ask": "What is the number?", "look_for": {"right": "18", "mistake": "Writes 108: writes 10, then 8."}},
-  {"n": 10, "say": "Complete the sentence.", "ask": "What goes in the box?", "look_for": {"right": "9", "mistake": "Writes 1 (counts the empty space)."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What goes in the box?", "look_for": {"right": "Fatima: 9", "mistake": "Yousef: counts the empty space."}},
   {"n": 11, "say": "Let's write a teen number as 10 + ones.", "ask": "What goes in the boxes?", "look_for": {"right": "10 + 7 = 17", "mistake": "Writes 10 + 7 = 107: puts 10 and 7 side by side."}},
   {"n": 12, "say": "Let's count beads on a bead string.", "ask": "What is the number?", "look_for": {"right": "18", "mistake": "Counts all from 1 and loses count."}},
   {"n": 13, "say": "Let's choose the number for the ten frames.", "ask": "Which number do the ten frames show?", "look_for": {"right": "c) 19", "mistake": "Circles 17: miscounts the ones in the second frame."}},

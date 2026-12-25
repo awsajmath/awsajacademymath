@@ -34,6 +34,7 @@
   "f2c1537b13": "I *count back* / 1 for each jump. | Start at 19, / count back 13. / I end at [6].",
   "2ba2171394": "1 more is the *next* number. / 1 less is the number before. | 71 + 1 = [72]. / 86 − 1 = [85].",
   "a5b1355c3c": "I *count on* / 1 for each jump. | Start at 5, / count on 7. / I end at [12].",
-  "6b3583339c": "I *count back* / 1 for each jump. | Start at 18, / count back 5. / I end at [13]."
+  "6b3583339c": "I *count back* / 1 for each jump. | Start at 18, / count back 5. / I end at [13].",
+  "18da3b20d6": "3 + 5 = 8. / The *tens stay*. | 83 + 5 = [88]. / 53 + 5 = [58]."
  }
 }

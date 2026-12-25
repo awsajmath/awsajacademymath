@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: coin, note and value.", "ask": "What does “coin” mean?", "look_for": {"right": "Coin means round money.", "mistake": "Calls a coin “25” with no unit."}},
   {"n": 8, "say": "Let's name each coin.", "ask": "Which coin is 10 dh?", "look_for": {"right": "Circle the 10 dh coin. This is a 10 dirham coin.", "mistake": "Says 10 only: forgets to say dirhams."}},
   {"n": 9, "say": "Let's count coins and notes.", "ask": "How many coins and how many notes?", "look_for": {"right": "3 coins. 2 notes.", "mistake": "Writes 5 coins: counts the notes as coins."}},
-  {"n": 10, "say": "Let's find the 25 dh coin.", "ask": "Which coin is 25 dh?", "look_for": {"right": "the 2nd coin (25 dh)", "mistake": "Circles 5 dh: sees the 5 in 25."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which coin is 25 dh?", "look_for": {"right": "Reem: the 2nd coin (25 dh)", "mistake": "Khalid: sees only the 5 in 25."}},
   {"n": 11, "say": "Let's count the 5 dh coins.", "ask": "How many 5 dh coins?", "look_for": {"right": "3", "mistake": "Writes 5: counts all the coins."}},
   {"n": 12, "say": "Let's find the coin with the greatest value.", "ask": "Which coin has the greatest value?", "look_for": {"right": "the 50 dh coin", "mistake": "Circles the biggest coin: picks by size, not value."}},
   {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the 3rd coin", "mistake": "Guesses without looking at the picture."}},

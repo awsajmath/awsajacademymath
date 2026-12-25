@@ -62,20 +62,21 @@
   "answer": "42 ÷ 3 = 14."
  },
  "ido-1": {
-  "goal": "We find: 51 ÷ 3 = ?",
+  "goal": "We find: 84 ÷ 3 = ?",
   "steps": [
-   "30 is 3 tens. Share them into 3 groups.",
-   "21 ÷ 3: count in 3s to 21: 3, 6, 9, 12, 15, 18, 21.",
-   "So 30 ÷ 3 = 10 and 21 ÷ 3 = 7. 51 ÷ 3 = 10 + 7 = 17."
+   "84 has 8 tens. Count in 3s up to 8: 3, 6. One part is 60.",
+   "The other part is 84 − 60 = 24.",
+   "60 is 6 tens. Count in 3s to 6: 3, 6.",
+   "24 ÷ 3: count in 3s to 24: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "So 60 ÷ 3 = 20 and 24 ÷ 3 = 8. 84 ÷ 3 = 20 + 8 = 28."
   ],
-  "why": "We split 51 into parts that 3 divides. We divide each part, then add the answers.",
+  "why": "60 and 24 are both multiples of 3, so each part shares with none left.",
   "say": [
-   "Split into parts.",
+   "Choose 2 multiples of 3.",
    "Divide each part by 3.",
-   "Add the answers.",
-   "51 ÷ 3 = 17."
+   "84 ÷ 3 = 28."
   ],
-  "answer": "51 ÷ 3 = 17."
+  "answer": "84 ÷ 3 = 28."
  },
  "ido-2": {
   "goal": "We find: 96 ÷ 4 = ?",

@@ -1,0 +1,11 @@
+{
+ "id": "G4_Multi_step_addition_and_subtraction_problems",
+ "module": "g4_multi_step_addition_and_subtraction_problems",
+ "gap": "The Exit gives a total and 1 part, and asks for the difference between the parts. No I Do starts with a total and asks for a difference.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-4"
+  ]
+ ]
+}

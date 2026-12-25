@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "5 parts are 75.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the whole?",
    "look_for": {
-    "right": "15 and 120",
-    "mistake": "Writes 75 for the whole: multiplies 15 by 5, not by 8."
+    "right": "Reem: 15 and 120",
+    "mistake": "Ali: multiplies by 5 parts, not 8."
    }
   },
   {

@@ -189,19 +189,19 @@
   "answer": "5 × 6 = 30."
  },
  "ido-1": {
-  "goal": "We find: the perimeter of the regular pentagon.",
+  "goal": "We find: 1 side of a regular pentagon with a perimeter of 35 cm.",
   "steps": [
-   "The pentagon has 5 equal sides of 4 m.",
-   "Add: 4 + 4 + 4 + 4 + 4 = 20.",
-   "That is 5 groups of 4: 5 × 4 = 20.",
-   "So the perimeter is 20 m."
+   "A pentagon has 5 equal sides.",
+   "5 sides share 35 cm: 35 ÷ 5.",
+   "Count up in 5s to 35: 5, 10, 15, 20, 25, 30, 35. That is 7 jumps.",
+   "So 35 ÷ 5 = 7. 1 side is 7 cm."
   ],
-  "why": "5 sides of 4 m make 20 m.",
+  "why": "5 × 7 = 35.",
   "say": [
-   "5 sides of 4 m.",
-   "5 × 4 = 20 m."
+   "Divide by the number of sides.",
+   "35 ÷ 5 = 7 cm."
   ],
-  "answer": "20 m. 5 × 4 = 20 m."
+  "answer": "1 side is 7 cm."
  },
  "warm-1": {
   "goal": "We find: the area of the rectangle. Area = 6 × 3.",
@@ -262,19 +262,19 @@
   "answer": "The perimeter is 36 cm."
  },
  "youdo-5": {
-  "goal": "We find: 1 side of a regular pentagon with a perimeter of 35 cm.",
+  "goal": "We find: the perimeter of the regular pentagon.",
   "steps": [
-   "A pentagon has 5 equal sides.",
-   "5 sides share 35 cm: 35 ÷ 5.",
-   "Count up in 5s to 35: 5, 10, 15, 20, 25, 30, 35. That is 7 jumps.",
-   "So 35 ÷ 5 = 7. 1 side is 7 cm."
+   "The pentagon has 5 equal sides of 4 m.",
+   "Add: 4 + 4 + 4 + 4 + 4 = 20.",
+   "That is 5 groups of 4: 5 × 4 = 20.",
+   "So the perimeter is 20 m."
   ],
-  "why": "5 × 7 = 35.",
+  "why": "5 sides of 4 m make 20 m.",
   "say": [
-   "Divide by the number of sides.",
-   "35 ÷ 5 = 7 cm."
+   "5 sides of 4 m.",
+   "5 × 4 = 20 m."
   ],
-  "answer": "1 side is 7 cm."
+  "answer": "20 m. 5 × 4 = 20 m."
  },
  "youdo-6": {
   "goal": "We find: 1 side of the square and 1 side of the triangle. Both perimeters are 24 cm.",

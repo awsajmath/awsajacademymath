@@ -511,37 +511,22 @@
   "fill": ["add"]
  },
  "ido-2": {
-  "goal": "We find: 4,368 + 99.",
+  "goal": "We find: 4,250 + 99 and 4,250 − 99.",
   "steps": [
-   "99 is close to 100. Add 100 first.",
-   "4,368 + 100 = 4,468.",
-   "100 is 1 more than 99. We added 1 too many.",
-   "So 4,468 − 1 = 4,467. 4,368 + 99 = 4,467."
+   "99 is 1 less than 100. Use 100: it is easy.",
+   "Add 100: 4,250 + 100 = 4,350. That is 1 too many.",
+   "Take 1 away: 4,350 − 1 = 4,349.",
+   "Take away 100: 4,250 − 100 = 4,150. That is 1 too many gone.",
+   "So add 1 back: 4,150 + 1 = 4,151. The answers are 4,349 and 4,151."
   ],
-  "why": "Adding 100 is easy. Then we take away the extra 1.",
+  "why": "We used 100, not 99, so we fix the answer by 1.",
   "say": [
-   "99 is 1 less than 100.",
-   "Add 100.",
-   "Then take away 1."
+   "Add 100, then take 1 away.",
+   "Take away 100, then add 1.",
+   "4,349 and 4,151."
   ],
-  "answer": "4,368 + 99 = 4,467.",
-  "pic": {
-   "fp": "9wic1o",
-   "make": [
-    ["Make 4,368 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 3, "T": 6, "O": 8}]}],
-    ["99 is hard to add. 100 is easy. Add 1 hundred counter. What is the number now?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 4, "T": 6, "O": 8}], "add": {"H": 1}}],
-    ["The number is 4,468. How much more than 99 is 100?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 4, "T": 6, "O": 8}]}, {"k": "eq", "rows": ["99 + ? = 100"]}]],
-    ["100 is 1 more than 99. We added 1 too many. Take 1 one away. What is the number?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 4, "T": 6, "O": 8}]}, {"k": "eq", "rows": ["99 + 1 = 100", "4,468 − 1 = ?"]}]]
-   ],
-   "see": [
-    ["Look at the number line. We start at 4,368. Point to the 2 jumps.", {"k": "own", "marks": [["ring", 10, 192, 100, 48]]}],
-    ["99 is close to 100. Make the big jump first: 4,368 + 100 = ?", {"k": "own", "marks": [["t", 580, 214, "?", "g", 30]]}],
-    ["4,368 + 100 = 4,468. Only the hundreds digit changes.", {"k": "own", "marks": [["t", 580, 214, "4,468", "r", 28]]}],
-    ["100 is 1 more than 99. We jumped 1 too far. Look at the small jump back.", {"k": "own", "marks": [["t", 580, 214, "4,468", "r", 28], ["ring", 482, 160, 66, 26]]}],
-    ["So take away 1 from 4,468. Write the number where the small jump ends.", {"k": "own", "marks": [["t", 580, 214, "4,468", "r", 28], ["t", 450, 214, "?", "g", 30]]}]
-   ]
-  },
-  "fill": ["4,467"]
+  "answer": "4,250 + 99 = 4,349 and 4,250 − 99 = 4,151.",
+  "pic": {"first": 1, "make": [["Make 4,250 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 2, "T": 5}]}], ["Add 1 hundred. That is 1 more than 99.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 3, "T": 5}], "add": {"H": 1}}], ["Exchange 1 ten for 10 ones. Take 1 one away. What is the number?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 3, "T": 4, "O": 10}], "gone": {"O": 1}}], ["Make 4,250 again. Take away 1 hundred. That is 1 more than 99.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 2, "T": 5}], "gone": {"H": 1}}], ["We took away 1 too many. Put 1 one back. What is the number?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 1, "T": 5, "O": 1}], "add": {"O": 1}}]], "see": [["99 is close to 100. Make a big jump: 4,250 + 100.", {"k": "open", "stops": ["4,250", "4,350"], "jumps": [[0, 1, "+ 100"]]}], ["100 is 1 more than 99. Jump back 1.", {"k": "open", "stops": ["4,250", "?", "4,350"], "jumps": [[0, 2, "+ 100"], [2, 1, "− 1", "b"]], "at": [0, 75, 100]}], ["Now take away: 4,250 − 100.", {"k": "open", "stops": ["4,150", "4,250"], "jumps": [[1, 0, "− 100"]]}], ["So we took away 1 too many. Jump forward 1.", {"k": "open", "stops": ["4,150", "?", "4,250"], "jumps": [[2, 0, "− 100"], [0, 1, "+ 1", "b"]], "at": [0, 25, 100]}]], "write": [{"k": "eq", "rows": ["99 = 100 − 1"]}, {"k": "open", "stops": ["4,250", "4,350"], "jumps": [[0, 1, "+ 100"]]}, {"k": "open", "stops": ["4,250", "4,349", "4,350"], "jumps": [[0, 2, "+ 100"], [2, 1, "− 1", "b"]], "at": [0, 75, 100]}, {"k": "open", "stops": ["4,150", "4,250"], "jumps": [[1, 0, "− 100"]]}, [{"k": "open", "stops": ["4,150", "4,151", "4,250"], "jumps": [[2, 0, "− 100"], [0, 1, "+ 1", "b"]], "at": [0, 25, 100]}, {"k": "eq", "rows": ["4,250 + 99 = 4,349", "4,250 − 99 = 4,151"]}]]}
  },
  "wedo-2": {
   "goal": "We find: 3,241 − 999.",

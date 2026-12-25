@@ -65,22 +65,23 @@
   "keep": [{"k": "gk", "p": [["nl", 130, 160, 5, {"j": [], "m": {"130": "r", "160": "k"}, "n": {"130": "2:10", "135": "15", "140": "20", "145": "25", "150": "30", "155": "35", "160": "2:40"}}]]}, {"k": "gk", "p": [["nl", 130, 160, 5, {"j": [[130, 135, "", 1], [135, 140, "", 1], [140, 145, "", 1], [145, 150, "", 1], [150, 155, "", 1], [155, 160, "", 1]], "m": {"130": "r", "160": "k"}, "n": {"130": "2:10", "135": "15", "140": "20", "145": "25", "150": "30", "155": "35", "160": "2:40"}}]]}, {"k": "gk", "p": [["nl", 130, 160, 5, {"j": [[130, 135, "1", 1], [135, 140, "2", 1], [140, 145, "3", 1], [145, 150, "4", 1], [150, 155, "5", 1], [155, 160, "6", 1]], "m": {"130": "r", "160": "k"}, "n": {"130": "2:10", "135": "15", "140": "20", "145": "25", "150": "30", "155": "35", "160": "2:40"}}]]}, {"k": "gk", "p": [["nl", 130, 160, 30, {"j": [[130, 160, "30 min", 1]], "m": {"130": "r", "160": "k"}, "n": {"130": "2:10", "160": "2:40"}}]]}]
  },
  "ido-1": {
-  "goal": "We find: the minutes from 3:35 to 4:12.",
+  "goal": "We find: which is longer, A or B.",
   "steps": [
-   "Start at 3:35. Jump to the o’clock first.",
-   "Jump to 4:00: 25 minutes.",
-   "Jump to 4:12: 12 minutes.",
-   "Add the jumps: 25 + 12.",
-   "So 25 + 12 = 37. From 3:35 to 4:12 is 37 minutes."
+   "A: jump from 2:45 to 3:00. Then jump to 3:15.",
+   "15 + 15 = 30. A is 30 minutes.",
+   "B: jump from 2:35 to 3:00. Then jump to 3:10.",
+   "25 + 10 = 35. B is 35 minutes.",
+   "So B is longer: 35 minutes is more than 30 minutes."
   ],
-  "why": "The jumps 25 minutes + 12 minutes make 37 minutes.",
+  "why": "We compare how long each one is, not when it ends.",
   "say": [
-   "Start at 3:35.",
-   "Jump to the o’clock first.",
-   "It is 37 minutes."
+   "A is 30 minutes.",
+   "B is 35 minutes.",
+   "B is longer."
   ],
-  "answer": "25 + 12 = 37. From 3:35 to 4:12 is 37 minutes.",
-  "keep": [{"k": "open", "stops": ["3:35", "4:00", "4:12"], "at": [0.0, 67.6, 100.0]}, {"k": "open", "stops": ["3:35", "4:00", "4:12"], "at": [0.0, 67.6, 100.0], "jumps": [[0, 1, "25 min"]]}, {"k": "open", "stops": ["3:35", "4:00", "4:12"], "at": [0.0, 67.6, 100.0], "jumps": [[0, 1, "25 min"], [1, 2, "12 min"]]}, {"k": "open", "stops": ["3:35", "4:00", "4:12"], "at": [0.0, 67.6, 100.0], "jumps": [[0, 1, "25 min"], [1, 2, "12 min"], [0, 2, "?", "b"]]}, {"k": "open", "stops": ["3:35", "4:00", "4:12"], "at": [0.0, 67.6, 100.0], "jumps": [[0, 1, "25 min"], [1, 2, "12 min"], [0, 2, "37 min", "b"]]}]
+  "answer": "B is longer. A is 30 minutes and B is 35 minutes.",
+  "keep": [{"k": "open", "stops": ["2:45", "3:00", "3:15"], "at": [0, 50, 100], "jumps": [[0, 1, "15 min"], [1, 2, "15 min"]]}, {"k": "open", "stops": ["2:45", "3:00", "3:15"], "at": [0, 50, 100], "jumps": [[0, 1, "15 min"], [1, 2, "15 min"], [0, 2, "30 min", "b"]]}, {"k": "open", "stops": ["2:35", "3:00", "3:10"], "at": [0, 71.4, 100], "jumps": [[0, 1, "25 min"], [1, 2, "10 min"]]}, {"k": "open", "stops": ["2:35", "3:00", "3:10"], "at": [0, 71.4, 100], "jumps": [[0, 1, "25 min"], [1, 2, "10 min"], [0, 2, "35 min", "b"]]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[30, "30 min", "g"]]}, {"lab": "B", "parts": [[35, "35 min", "b"]]}]}],
+  "pic": {"first": true, "make": [["Set a clock to 2:45. Move it on to 3:15. Count the minutes for A.", {"k": "clock", "times": ["2:45", "3:15"], "names": ["start", "end"]}], ["Set it to 2:35. Move it on to 3:10. Count the minutes for B.", {"k": "clock", "times": ["2:35", "3:10"], "names": ["start", "end"]}]], "see": [["Look at line A. Add the 2 jumps.", {"k": "open", "stops": ["2:45", "3:00", "3:15"], "at": [0, 50, 100], "jumps": [[0, 1, "15 min"], [1, 2, "15 min"], [0, 2, "?", "b"]]}], ["Look at line B. Add the 2 jumps.", {"k": "open", "stops": ["2:35", "3:00", "3:10"], "at": [0, 71.4, 100], "jumps": [[0, 1, "25 min"], [1, 2, "10 min"], [0, 2, "?", "b"]]}], ["So draw a bar for each time. Which bar is longer?", {"k": "bar", "rows": [{"lab": "A", "parts": [[15, "15", "g"], [15, "15", "g"]]}, {"lab": "B", "parts": [[25, "25", "b"], [10, "10", "b"]]}]}]]}
  },
  "ido-2": {
   "goal": "We find: the hours and minutes from 1:20 to 2:45.",

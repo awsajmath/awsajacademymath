@@ -1,0 +1,11 @@
+{
+ "id": "K_Add_equal_groups",
+ "module": "k_add_equal_groups",
+ "gap": "The Exit asks students to write the whole number sentence from the picture. In both I Do problems the number sentence is already printed.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-4"
+  ]
+ ]
+}

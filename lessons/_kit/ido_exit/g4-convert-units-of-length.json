@@ -1,0 +1,102 @@
+{
+ "id": "G4_Convert_units_of_length",
+ "module": "g4_convert_units_of_length",
+ "gap": "The Exit changes a decimal number of meters (16.5 m) to centimeters. No I Do or We Do starts with a decimal.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Convert 12.5 m to centimeters.\", svg=table([\"m\", \"cm\"], [[1, \"100\"], [12, \"1,200\"], [\"12.5\", \"?\"]]), work=AN(fr(\"12.5 m = {B} cm\"), \"1,250\"), a=\"1,250 cm\", notes=\"12.5 × 100 = 1,250. 12 m is 1,200 cm. Half a meter is 50 cm.\")",
+   "g": {
+    "intro": "In this problem we convert m to cm. The number of meters is a decimal.",
+    "teach": "1 m = 100 cm, so multiply by 100. 12 m is 1,200 cm and 0.5 m is 50 cm more: 1,250 cm.",
+    "how": [
+     "Big to small: × 100.",
+     "Every digit moves 2 places to the left.",
+     "Write 0 in the empty ones.",
+     "12.5 × 100 = 1,250."
+    ],
+    "say": "Big unit to small unit, / I *multiply* by 100. | 12.5 × 100 = [1,250]. / 12.5 m = [1,250] cm.",
+    "tier": "Smaller: 0.5 m = 50 cm and 1.5 m = 150 cm first. Then 12.5 m.",
+    "watch": "Writing 125. Response: “× 100 is 2 places, not 1.”",
+    "concrete": [
+     "Lay a meter stick. It is 100 cm.",
+     "Find 0.5 m on it: halfway, 50 cm.",
+     "12 sticks and 1 half stick: 1,200 + 50 = 1,250 cm."
+    ],
+    "visual": [
+     "Write 12.5 on a place value chart.",
+     "Move every digit 2 places to the left.",
+     "Write 0 in the ones: 1,250."
+    ],
+    "words": "How many cm in 12 full meters? How many cm in half a meter?",
+    "best": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O",
+       "t"
+      ],
+      "digits": "12.5"
+     },
+     {
+      "k": "convert",
+      "pair": "m-cm",
+      "rows": [
+       1,
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "k": "ratiotable",
+      "rows": [
+       "m",
+       "cm"
+      ],
+      "pairs": [
+       [
+        1,
+        100
+       ],
+       [
+        2,
+        200
+       ],
+       [
+        12,
+        1200
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "1 m is 100 cm, so multiply by 100. The digits move 2 places left.",
+    "ask": "What is 12.5 m in cm?",
+    "right": "1,250 cm",
+    "mistake": "Writes 125: moves the digits only 1 place."
+   },
+   "steps": {
+    "goal": "We find: 12.5 m = ? cm.",
+    "steps": [
+     "1 m = 100 cm. Big to small: multiply by 100.",
+     "Write 12.5 in a place value chart.",
+     "× 100: every digit moves 2 places to the left.",
+     "The ones place is empty. Write 0.",
+     "So 12.5 m = 1,250 cm."
+    ],
+    "why": "12 m is 1,200 cm. Half a meter is 50 cm. 1,200 + 50 = 1,250.",
+    "say": [
+     "1 m = 100 cm.",
+     "Big to small: multiply.",
+     "12.5 m = 1,250 cm."
+    ],
+    "answer": "12.5 m = 1,250 cm."
+   },
+   "materials": "1 meter stick, 1 place value chart"
+  }
+ }
+}

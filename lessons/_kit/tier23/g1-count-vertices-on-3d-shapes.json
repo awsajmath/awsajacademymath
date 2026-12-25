@@ -27,6 +27,7 @@
   "d1f63485dd": "Give the fact: cylinder 0, cube 8 is written. Student says more or fewer.",
   "0d9464c437": "Give the fact: sphere 0, cone 1 is written. Student says more or fewer.",
   "4f2b07d836": "Pair it: count a cube's vertices (8), then the prism's. Ask, same or different?",
-  "4b3a33d2aa": "Give the first step: the counts 5, 6, 8, 1 are written. Student finds the one out of order."
+  "4b3a33d2aa": "Give the first step: the counts 5, 6, 8, 1 are written. Student finds the one out of order.",
+  "5a1cc0efa2": "Prerequisite first: count the cube's top 4, then bottom 4. Ask, is it 7 or 8?"
  }
 }

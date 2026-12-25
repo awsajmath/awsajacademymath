@@ -23,6 +23,7 @@
   "55d728b2a1": "*Notes* make the riyals. / Coins make the dirhams. | QR [3] and [20] dh.",
   "cda0d6e555": "5 dh is *5 ones*. | QR [4] and [5] dh.",
   "ed51b723fb": "*10 dh* is 1 ten. / 1 dh is 1 one. | 10 dh is [more]. / It is [False].",
-  "cd854a9e81": "QR 1 and 10 dh / is *110 dh*. | For example, / [50], [25], [25] / and [10] dh."
+  "cd854a9e81": "QR 1 and 10 dh / is *110 dh*. | For example, / [50], [25], [25] / and [10] dh.",
+  "b1e679aa5e": "Each note or coin / goes in its *column*. | Riyals: [1] ten, [3] ones. / Dirhams: [0] tens, [5] ones. / QR [13] and [5] dh."
  }
 }

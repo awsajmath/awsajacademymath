@@ -74,20 +74,22 @@
   "note": "The bar labels are only in the picture; they are taken from the guide and key."
  },
  "ido-1": {
-  "goal": "We find: the shaded part as a percent and as a decimal.",
+  "goal": "We find: each shaded part as a percent and a decimal. Then we compare.",
   "steps": [
-   "Count the full columns in 10s, then the squares in 1s.",
-   "Columns are tenths. Squares are hundredths.",
-   "Percent means out of 100.",
-   "So 45 out of 100 are shaded: 45% = 0.45."
+   "Percent means out of 100. A has 4 shaded squares: 4%.",
+   "4 squares are 4 hundredths. There are 0 tenths: 0.04.",
+   "B has 6 full columns and 4 squares: 64% = 0.64.",
+   "Write 0.04 as a percent: 4%. Compare 4% and 64%.",
+   "So 4% = 0.04, 64% = 0.64 and 0.04 < 64%."
   ],
-  "why": "45 of 100 shaded is 45% and 45 hundredths.",
+  "why": "4 columns are 4 tenths, but 4 squares are 4 hundredths.",
   "say": [
-   "45 out of 100.",
-   "45% is 0.45."
+   "4% is 0.04.",
+   "64% is 0.64.",
+   "0.04 is less than 64%."
   ],
-  "answer": "45 out of 100 are shaded: 45% = 0.45.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "answer": "4% = 0.04. 64% = 0.64. 0.04 < 64%.",
+  "pic": {"first": 1, "make": [["Put 4 counters on a hundred square. 4 out of 100 are covered.", {"k": "sq100", "n": 4, "names": ["A"]}], ["Now cover 64 squares: 6 full columns and 4 more.", {"k": "sq100", "n": [4, 64], "names": ["A", "B"]}], ["Which square has more covered?", {"k": "sq100", "n": [4, 64], "names": ["A", "B"]}]], "see": [["A has 4 small squares. Each small square is 1 hundredth.", {"k": "sq100", "n": 4, "names": ["A"]}], ["A has 0 full columns, so there are 0 tenths. Write a 0 in the tenths.", [{"k": "sq100", "n": 4, "names": ["A"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.0?"], "hl": ["t"]}]], ["B has 6 full columns and 4 small squares: 6 tenths and 4 hundredths.", [{"k": "sq100", "n": 64, "names": ["B"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.6?"]}]], ["So write each percent and decimal. Which one is less?", [{"k": "sq100", "n": [4, 64], "names": ["A", "B"]}, {"k": "eq", "rows": ["0.04 ? 64%"]}]]], "write": [[{"k": "sq100", "n": 4, "names": ["A"]}, {"k": "eq", "rows": ["4 out of 100 = 4%"]}], [{"k": "sq100", "n": 4, "names": ["A"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.04"]}], [{"k": "sq100", "n": 64, "names": ["B"]}, {"k": "eq", "rows": ["64% = 0.64"]}], {"k": "eq", "rows": ["0.04 = 4%", "4%  and  64%"]}, [{"k": "sq100", "n": [4, 64], "names": ["4% = 0.04", "64% = 0.64"]}, {"k": "eq", "rows": ["0.04 < 64%"]}]]}
  },
  "wedo-0": {
   "goal": "We find: 0.67 as hundredths and a percent.",

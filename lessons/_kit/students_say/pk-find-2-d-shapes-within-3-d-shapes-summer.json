@@ -17,6 +17,7 @@
   "91aa114930": "A [pyramid] has / *triangle* faces. | I circle / [the pyramid].",
   "de212c1549": "A cone has / 1 flat *face*. | I circle [the circle]. / It is a cone. / It has a [circle] face.",
   "3239f38d45": "A can has / [circle] *faces*. | I circle / [the circle].",
-  "bea60d7bf8": "A box has / [rectangle] *faces*. | The box prints / a [rectangle]."
+  "bea60d7bf8": "A box has / [rectangle] *faces*. | The box prints / a [rectangle].",
+  "d481ae1f0b": "2 circle *faces*. / 1 curved side. | It is a [cylinder], / like a can."
  }
 }

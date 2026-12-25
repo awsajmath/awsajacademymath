@@ -36,22 +36,22 @@
   "keep": [{"k": "gk", "p": [["pw", "?", ["4", "4"]]]}, {"k": "grid", "x": [0, 5], "y": [0, 2], "noax": true, "cir": [[0.5, 1.5, 0.32, "r"], [1.5, 1.5, 0.32, "r"], [2.5, 1.5, 0.32, "r"], [3.5, 1.5, 0.32, "r"], [0.5, 0.5, 0.32, "b"], [1.5, 0.5, 0.32, "b"], [2.5, 0.5, 0.32, "b"], [3.5, 0.5, 0.32, "b"]]}, [{"k": "grid", "x": [0, 5], "y": [0, 2], "noax": true, "cir": [[0.5, 1.5, 0.32, "r"], [1.5, 1.5, 0.32, "r"], [2.5, 1.5, 0.32, "r"], [3.5, 1.5, 0.32, "r"], [0.5, 0.5, 0.32, "b"], [1.5, 0.5, 0.32, "b"], [2.5, 0.5, 0.32, "b"], [3.5, 0.5, 0.32, "b"]]}, {"k": "eq", "rows": ["4 + 4 = ?"]}], [{"k": "grid", "x": [0, 5], "y": [0, 2], "noax": true, "cir": [[0.5, 1.5, 0.32, "r"], [1.5, 1.5, 0.32, "r"], [2.5, 1.5, 0.32, "r"], [3.5, 1.5, 0.32, "r"], [0.5, 0.5, 0.32, "b"], [1.5, 0.5, 0.32, "b"], [2.5, 0.5, 0.32, "b"], [3.5, 0.5, 0.32, "b"]]}, {"k": "eq", "rows": ["4 + 4 = 8", "4 is half of 8"]}]]
  },
  "ido-0": {
-  "goal": "We find: half of 8 candies.",
+  "goal": "We find: half of 18. Then we say it another way.",
   "steps": [
-   "Count the candies: 8.",
-   "Share 8 into 2 equal groups.",
+   "Count the candies: 18. This is the whole.",
    "Put 1 candy on each plate. Keep going until none are left.",
-   "Check: 4 and 4. The groups are equal.",
-   "Count 1 group: 4.",
-   "So half of 8 is 4."
+   "Check: 9 and 9. The groups are equal.",
+   "1 group is half. Half of 18 is 9.",
+   "Put the groups together: 9 and 9 make 18.",
+   "So 9 is half of 18."
   ],
-  "why": "8 shared into 2 equal groups is 4 and 4, and 1 group is half.",
+  "why": "Half is 1 of 2 equal groups. The 2 groups together make the whole.",
   "say": [
-   "Half is 1 of 2 equal groups.",
-   "4 and 4 are equal.",
-   "Half of 8 is 4."
+   "Half of 18 is 9.",
+   "9 and 9 make 18.",
+   "9 is half of 18."
   ],
-  "answer": "Half of 8 is 4."
+  "answer": "Half of 18 is 9. 9 is half of 18."
  },
  "wedo-0": {
   "goal": "We find: half of the 6 crayons.",

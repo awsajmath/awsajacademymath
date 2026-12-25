@@ -193,22 +193,22 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
-  "goal": "We find: 3.42 − 1.27.",
+  "goal": "We find: how much money Huda has left.",
   "steps": [
-   "Write 3.42 over 1.27. Line up the decimal points.",
-   "Hundredths: 2 is less than 7. Exchange 1 tenth for 10 hundredths: 12 − 7 = 5.",
-   "Tenths: 3 − 2 = 1.",
-   "Ones: 3 − 1 = 2.",
-   "So 3.42 − 1.27 = 2.15."
+   "Write 6.30 over 2.85. Line up the decimal points.",
+   "Hundredths: 0 is less than 5. Exchange 1 tenth for 10 hundredths: 10 − 5 = 5.",
+   "Tenths: 2 is less than 8. Exchange 1 one for 10 tenths: 12 − 8 = 4.",
+   "Ones: 5 − 2 = 3.",
+   "So 6.30 − 2.85 = 3.45. QR 3.45 is left."
   ],
-  "why": "1 of a place makes 10 of the place to its right. The number stays the same.",
+  "why": "1 of a place makes 10 of the place to its right. Check: 3.45 + 2.85 = 6.30.",
   "say": [
    "Points under points.",
-   "Not enough here: I exchange.",
-   "3.42 − 1.27 = 2.15."
+   "Not enough: I exchange.",
+   "QR 3.45 is left."
   ],
-  "answer": "3.42 − 1.27 = 2.15.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "QR 3.45 is left.",
+  "pic": {"first": 1, "make": [["Use counters: 6 ones are 6 riyals. 3 tenths are 30 dirhams.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 6, "t": 3}]}], ["We need to take 5 hundredths. Exchange 1 tenth for 10 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 6, "t": 2, "h": 10}], "add": {"h": 10}}], ["Take away 5 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 6, "t": 2, "h": 10}], "gone": {"h": 5}}], ["We need to take 8 tenths. Exchange 1 one for 10 tenths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 5, "t": 12, "h": 5}], "add": {"t": 10}}], ["Take away 8 tenths and 2 ones. Count what is left.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 5, "t": 12, "h": 5}], "gone": {"t": 8, "O": 2}}]], "see": [["Huda has QR 6.30. She spends one part. The other part is left.", {"k": "bar", "rows": [{"top": "QR 6.30", "parts": [[2.85, "spends QR 2.85", "g"], [3.45, "left ?", "o"]]}]}], ["Look at the hundredths: 0 − 5. Not enough. We must exchange.", {"k": "col", "op": "−", "rows": ["6.30", "2.85"], "ans": "", "heads": true, "hi": [-2]}], ["So look at the tenths after the exchange: 2 − 8. Exchange again.", {"k": "col", "op": "−", "rows": ["6.30", "2.85"], "ans": "", "heads": true, "hi": [-1], "ex": {"-1": "2", "-2": "10"}}]], "write": [{"k": "col", "op": "−", "rows": ["6.30", "2.85"], "ans": "", "heads": true}, {"k": "col", "op": "−", "rows": ["6.30", "2.85"], "ans": "?.?5", "heads": true, "hi": [-2], "ex": {"-1": "2", "-2": "10"}}, {"k": "col", "op": "−", "rows": ["6.30", "2.85"], "ans": "?.45", "heads": true, "hi": [-1], "ex": {"0": "5", "-1": "12", "-2": "10"}}, {"k": "col", "op": "−", "rows": ["6.30", "2.85"], "ans": "3.45", "heads": true, "hi": [0], "ex": {"0": "5", "-1": "12", "-2": "10"}}, [{"k": "col", "op": "−", "rows": ["6.30", "2.85"], "ans": "3.45", "heads": true, "ex": {"0": "5", "-1": "12", "-2": "10"}}, {"k": "eq", "rows": ["QR 3.45 is left"]}]]}
  },
  "pre-2": {
   "goal": "We find: 6.4 − 3.1.",

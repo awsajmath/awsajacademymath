@@ -1,0 +1,11 @@
+{
+ "id": "G4_Calculate_with_timetables",
+ "module": "g4_calculate_with_timetables",
+ "gap": "The Exit gives a time and asks for the next bus. The I Do names the bus, so students never see how to find the next one.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-8"
+  ]
+ ]
+}

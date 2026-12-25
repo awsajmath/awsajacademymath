@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Days are a smaller unit than weeks, so multiply by 7.",
-   "ask": "How many days are in 3 weeks?",
+   "say": "Each minute is 60 seconds.",
+   "ask": "How many seconds are in 5 minutes?",
    "look_for": {
-    "right": "21. 3 × 7 = 21 days.",
-    "mistake": "Writes 10: adds 3 + 7."
+    "right": "300 (5 × 60).",
+    "mistake": "Writes 500: uses 100 seconds."
    }
   },
   {
@@ -93,20 +93,20 @@
   },
   {
    "n": 11,
-   "say": "Each year is 12 months, so multiply by 12.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are the missing months?",
    "look_for": {
-    "right": "36, 48 (× 12).",
-    "mistake": "Counts on in 10s: writes 30, 40."
+    "right": "Fatima: 36, 48 (× 12).",
+    "mistake": "Talal: counts on in 10s, not 12s."
    }
   },
   {
    "n": 12,
-   "say": "Each minute is 60 seconds.",
-   "ask": "How many seconds are in 5 minutes?",
+   "say": "Days are a smaller unit than weeks, so multiply by 7.",
+   "ask": "How many days are in 3 weeks?",
    "look_for": {
-    "right": "300 (5 × 60).",
-    "mistake": "Writes 500: uses 100 seconds."
+    "right": "21. 3 × 7 = 21 days.",
+    "mistake": "Writes 10: adds 3 + 7."
    }
   },
   {

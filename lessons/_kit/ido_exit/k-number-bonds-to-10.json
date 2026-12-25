@@ -1,0 +1,11 @@
+{
+ "id": "K_Number_bonds_to_10",
+ "module": "k_number_bonds_to_10",
+ "gap": "The Exit gives one part and asks for the other part (3 + □ = 10). In both I Do problems, students can see and count both parts.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-4"
+  ]
+ ]
+}

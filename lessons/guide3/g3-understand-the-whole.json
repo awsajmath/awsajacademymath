@@ -10,7 +10,7 @@
   {"n": 8, "say": "I count the equal parts in the whole.", "ask": "What is each part worth?", "look_for": {"right": "4 equal parts; each part is 1/4.", "mistake": "Writes 1/3: counts the lines, not the parts."}},
   {"n": 9, "say": "All 8 parts are shaded.", "ask": "What fraction is all 8 parts?", "look_for": {"right": "8/8 = 1 whole", "mistake": "Writes 1/8: thinks the whole is 1 part."}},
   {"n": 10, "say": "3 of 5 parts are shaded.", "ask": "How many more fifths make 1 whole?", "look_for": {"right": "Shade 2 more: 3/5 + 2/5 = 1", "mistake": "Shades 5 more: adds the denominator."}},
-  {"n": 11, "say": "Let's check each shape for equal parts.", "ask": "Are all the parts the same size?", "look_for": {"right": "A and C", "mistake": "Circles B: it has 3 parts, but they are not the same size."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Are all the parts the same size?", "look_for": {"right": "Ali: A and C", "mistake": "Fatima: does not check the size of the parts."}},
   {"n": 12, "say": "3 of 7 parts are shaded.", "ask": "How many more sevenths make 1 whole?", "look_for": {"right": "Shade 4 more: 3/7 + 4/7 = 1", "mistake": "Shades 7 more: adds the denominator."}},
   {"n": 13, "say": "The whole is 1 and one part is 5/9.", "ask": "What goes with 5/9 to make 9/9?", "look_for": {"right": "4/9", "mistake": "Writes 14/9: adds 9 + 5, not takes away."}},
   {"n": 14, "say": "Wafa says 4 parts make fourths.", "ask": "Are the 4 parts equal?", "look_for": {"right": "No: the parts are not equal, so they are not fourths.", "mistake": "Says yes: counts 4 parts only."}},

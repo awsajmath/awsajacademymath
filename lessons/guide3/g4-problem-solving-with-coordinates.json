@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Use the x and y of the 2 known vertices.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are A and B?",
    "look_for": {
-    "right": "A (12, 10), B (4, 2)",
-    "mistake": "Writes A (10, 12): swaps x and y."
+    "right": "Amna: A (12, 10), B (4, 2)",
+    "mistake": "Talal: swaps x and y."
    }
   },
   {

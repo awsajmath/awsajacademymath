@@ -162,24 +162,24 @@
   "seePics": [-1, [{"k": "grp", "n": 5, "each": 3, "as": "dot", "c": "b", "names": ["3", "6", "9", "12", " "]}, {"k": "eq", "rows": ["3, 6, 9, 12, ?"]}], [{"k": "grp", "n": 5, "each": 3, "as": "dot", "c": "b", "names": ["3", "6", "9", "12", " "]}, {"k": "eq", "rows": ["5 groups of 3", "5 × 3 = ?"], "size": 32}]]
  },
  "ido-1": {
-  "goal": "We find: the groups sentence and the multiplication.",
+  "boxes": [
+   "3",
+   "5"
+  ],
+  "goal": "We find: a multiplication that makes 15.",
   "steps": [
-   "A pair is 2 shoes, so each pair is 1 group.",
-   "Count the pairs: 6.",
-   "Count in 1 group: 2.",
-   "Count in 2s: 2, 4, 6, 8, 10. Then 2 more.",
-   "So 6 groups of 2 = 12, and 6 × 2 = 12."
+   "Put 15 dots in rows of 5.",
+   "5, 10, 15: that is 3 rows.",
+   "None are left.",
+   "So 3 × 5 = 15."
   ],
-  "why": "The first number is the groups, the second is how many in each.",
+  "why": "3 equal groups of 5 make 15.",
   "say": [
-   "6 groups.",
-   "2 in each.",
-   "6 × 2 = 12."
+   "3 groups of 5.",
+   "5, 10, 15.",
+   "3 × 5 = 15."
   ],
-  "answer": "6 groups of 2 = 12. 6 × 2 = 12.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "keep": [-1, -1, {"k": "grp", "n": 6, "each": 2, "as": "dot", "c": "b", "ring": [0], "names": ["2", "", "", "", "", ""]}, 1, [{"k": "grp", "n": 6, "each": 2, "as": "dot", "c": "b", "names": ["2", "4", "6", "8", "10", "12"]}, {"k": "eq", "rows": ["6 groups of 2", "6 × 2 = 12"], "size": 30}]],
-  "seePics": [-1, [{"k": "grp", "n": 6, "each": 2, "as": "dot", "c": "b", "names": ["2", "4", "6", "8", "10", " "]}, {"k": "eq", "rows": ["2, 4, 6, 8, 10, ?"]}], [{"k": "grp", "n": 6, "each": 2, "as": "dot", "c": "b", "names": ["2", "4", "6", "8", "10", " "]}, {"k": "eq", "rows": ["6 groups of 2", "6 × 2 = ?"], "size": 32}]]
+  "answer": "3 × 5 = 15 (5 × 3, 1 × 15 and 15 × 1 are right too)."
  },
  "wedo-0": {
   "goal": "We find: the groups sentence and the multiplication.",
@@ -338,21 +338,24 @@
   "keep": [{"k": "gk", "p": [["arr", 2, 5, {}], ["eq", "2 rows of 5", 38]]}, {"k": "gk", "p": [["arr", 5, 2, {}], ["eq", "5 rows of 2", 38]]}, {"k": "gk", "p": [["row", ["col", ["arr", 2, 5, {}], ["eq", "{b:2} × {b:5} = 10", 38]], ["col", ["arr", 5, 2, {}], ["eq", "{b:5} × {b:2} = 10", 38]], {"gap": 70}]]}]
  },
  "youdo-7": {
-  "boxes": ["3", "5"],
-  "goal": "We find: a multiplication that makes 15.",
+  "goal": "We find: the groups sentence and the multiplication.",
   "steps": [
-   "Put 15 dots in rows of 5.",
-   "5, 10, 15: that is 3 rows.",
-   "None are left.",
-   "So 3 × 5 = 15."
+   "A pair is 2 shoes, so each pair is 1 group.",
+   "Count the pairs: 6.",
+   "Count in 1 group: 2.",
+   "Count in 2s: 2, 4, 6, 8, 10. Then 2 more.",
+   "So 6 groups of 2 = 12, and 6 × 2 = 12."
   ],
-  "why": "3 equal groups of 5 make 15.",
+  "why": "The first number is the groups, the second is how many in each.",
   "say": [
-   "3 groups of 5.",
-   "5, 10, 15.",
-   "3 × 5 = 15."
+   "6 groups.",
+   "2 in each.",
+   "6 × 2 = 12."
   ],
-  "answer": "3 × 5 = 15 (5 × 3, 1 × 15 and 15 × 1 are right too)."
+  "answer": "6 groups of 2 = 12. 6 × 2 = 12.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, -1, {"k": "grp", "n": 6, "each": 2, "as": "dot", "c": "b", "ring": [0], "names": ["2", "", "", "", "", ""]}, 1, [{"k": "grp", "n": 6, "each": 2, "as": "dot", "c": "b", "names": ["2", "4", "6", "8", "10", "12"]}, {"k": "eq", "rows": ["6 groups of 2", "6 × 2 = 12"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 6, "each": 2, "as": "dot", "c": "b", "names": ["2", "4", "6", "8", "10", " "]}, {"k": "eq", "rows": ["2, 4, 6, 8, 10, ?"]}], [{"k": "grp", "n": 6, "each": 2, "as": "dot", "c": "b", "names": ["2", "4", "6", "8", "10", " "]}, {"k": "eq", "rows": ["6 groups of 2", "6 × 2 = ?"], "size": 32}]]
  },
  "warm-2": {
   "goal": "We find: the coin worth the most.",

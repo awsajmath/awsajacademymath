@@ -21,6 +21,8 @@
   "483cd56475": "Count *all* / to find the whole. | 3 and 2. / The whole is [5].",
   "c5680c9152": "A loop / shows a *part*. | [2] is a part. / [2] is a part.",
   "0773d19c05": "Colors show / *2 parts*. | 1 red, 4 yellow. / The whole is [5].",
-  "619c9efd81": "The *whole* is 5. / 1 is a part. | 1 and [4] / make 5."
+  "619c9efd81": "The *whole* is 5. / 1 is a part. | 1 and [4] / make 5.",
+  "766a74fc1e": "The whole is 5. / One *part* is 4. | 4 and [1] / make 5.",
+  "3f721e7a46": "[3] is a part. / [1] is a part. | The *whole* is [4]."
  }
 }

@@ -95,21 +95,22 @@
   "answer": "3 ÷ 3 = 1. Each child gets 1 apple."
  },
  "ido-2": {
-  "goal": "We find: the fact family for 7, 1 and 7.",
+  "goal": "We decide: is 1 ÷ 2 the same as 2 ÷ 1?",
   "steps": [
-   "Start: 7 × 1 = 7.",
-   "Turn it around: 1 × 7 = 7.",
-   "Divide by 1: 7 ÷ 1 = 7.",
-   "Divide by itself: 7 ÷ 7 = 1.",
-   "So 1 × 7 = 7, 7 ÷ 1 = 7 and 7 ÷ 7 = 1."
+   "2 ÷ 1: share 2 cookies onto 1 plate. The plate gets 2.",
+   "1 ÷ 2: share 1 cookie onto 2 plates. Each plate gets 1/2.",
+   "Compare 2 and 1/2. They are not the same.",
+   "So circle No. In division, order matters."
   ],
-  "why": "One fact gives four. They use the same numbers: 7, 1, 7.",
+  "why": "The first number is what we share. 2 cookies are more than 1 cookie.",
   "say": [
-   "1 × 7 = 7.",
-   "7 ÷ 1 = 7.",
-   "7 ÷ 7 = 1."
+   "2 ÷ 1 = 2.",
+   "1 ÷ 2 is half.",
+   "I circle No."
   ],
-  "answer": "1 × 7 = 7, 7 ÷ 1 = 7, 7 ÷ 7 = 1."
+  "answer": "No. 2 ÷ 1 = 2, but 1 ÷ 2 = 1/2. Order matters in division.",
+  "keep": [[{"k": "grp", "n": 1, "each": 2, "as": "dot", "names": ["1 plate"]}, {"k": "gk", "p": [["eq", "2 ÷ 1 = 2", 36]]}], [{"k": "frac", "items": [[1, 2, "plate 1", "o"], [1, 2, "plate 2", "o"]], "as": "circle"}, {"k": "eq", "rows": ["1 ÷ 2 = 1/2"], "size": 36}], [{"k": "eq", "rows": ["2 ÷ 1 = 2", "1 ÷ 2 = 1/2"], "size": 36}, {"k": "gk", "p": [["t", "2 and half are not the same", "k", 28]]}], [{"k": "eq", "rows": ["2 ÷ 1 = 2", "1 ÷ 2 = 1/2"], "size": 36}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]],
+  "pic": {"first": true, "make": [["Take 2 paper cookies and 1 plate. Share the 2 cookies onto the plate. This is 2 ÷ 1.", {"k": "grp", "n": 1, "each": 2, "as": "dot", "names": ["1 plate"]}], ["Now take 1 paper cookie and 2 plates. This is 1 ÷ 2. How can you share it?", {"k": "frac", "items": [[1, 1, "1 cookie", "o"]], "as": "circle"}], ["Cut the cookie in half. Put 1 half on each plate.", {"k": "frac", "items": [[1, 2, "plate 1", "o"], [1, 2, "plate 2", "o"]], "as": "circle"}], ["Look at 1 plate each time. Do they get the same?", [{"k": "grp", "n": 1, "each": 2, "as": "dot", "names": ["1 plate"], "h": 150}, {"k": "frac", "items": [[1, 2, "plate 1", "o"], [1, 2, "plate 2", "o"]], "as": "circle", "h": 150}]]], "see": [["Look at 2 ÷ 1. 2 cookies are on 1 plate. How many does the plate get?", [{"k": "grp", "n": 1, "each": 2, "as": "dot", "names": ["1 plate"]}, {"k": "gk", "p": [["eq", "2 ÷ 1 = [?]", 36]]}]], ["Look at 1 ÷ 2. 1 cookie is cut for 2 plates. How much does each plate get?", [{"k": "frac", "items": [[1, 2, "plate 1", "o"], [1, 2, "plate 2", "o"]], "as": "circle"}, {"k": "gk", "p": [["eq", "1 ÷ 2 = [?]", 36]]}]], ["So compare 1 plate from each. Are they the same? Circle Yes or No.", [{"k": "grp", "n": 1, "each": 2, "as": "dot", "names": ["1 plate"], "h": 130}, {"k": "frac", "items": [[1, 2, "plate 1", "o"], [1, 2, "plate 2", "o"]], "as": "circle", "h": 130}, {"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 4}]]}]]]}
  },
  "pre-1": {
   "goal": "We find: 6 counters in groups of 2. 6 ÷ 2 = ?",

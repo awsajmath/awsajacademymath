@@ -127,24 +127,22 @@
   "seePics": [-1, {"k": "bar", "rows": [{"parts": [[2, "QR 2", "r"], [1, "QR 1", "b"]], "lab": "riyals", "top": "?"}, {"parts": [[65, "65 dh", "r"], [50, "50 dh", "b"]], "lab": "dirhams"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[2, "QR 2", "r"], [1, "QR 1", "b"]], "lab": "riyals", "top": "QR 3"}, {"parts": [[65, "65 dh", "r"], [50, "50 dh", "b"]], "lab": "dirhams", "top": "?"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[2, "QR 2", "r"], [1, "QR 1", "b"], [1, "QR 1", "g"]], "lab": "riyals", "top": "?"}, {"parts": [[100, "100 dh", "g"], [15, "15 dh", "b"]], "lab": "dirhams", "under": [[0, 0, "= QR 1"]]}], "fit": true}]
  },
  "ido-2": {
-  "goal": "We find: 500 dh − 252 dh = ?",
+  "goal": "We find: QR 7 − QR 2 and 40 dh.",
   "steps": [
-   "Draw a number line from 252 dh to 500 dh.",
-   "Jump from 252 dh to 260 dh: 8 dh.",
-   "Jump from 260 dh to 300 dh: 40 dh.",
-   "Jump from 300 dh to 500 dh: 200 dh.",
-   "So 8 dh + 40 dh + 200 dh = 248 dh: QR 2 and 48 dh."
+   "Draw a number line from QR 2 and 40 dh to QR 7.",
+   "Jump to the next riyal, QR 3: 60 dh.",
+   "Jump from QR 3 to QR 7: QR 4.",
+   "So the jumps make QR 4 and 60 dh."
   ],
-  "why": "We count up from the smaller amount. The jumps make the difference.",
+  "why": "The difference is the gap from the smaller amount to the bigger amount.",
   "say": [
-   "Jump to the next 10.",
-   "Then to the next 100.",
-   "248 dh."
+   "Jump to the next riyal.",
+   "Then jump to QR 7.",
+   "QR 4 and 60 dh."
   ],
-  "answer": "248 dh (QR 2 and 48 dh)",
-  "keep": [{"k": "open", "stops": ["252 dh", "500 dh"], "jumps": []}, {"k": "open", "stops": ["252 dh", "260 dh", "300 dh", "500 dh"], "jumps": [[0, 1, "8 dh"]]}, {"k": "open", "stops": ["252 dh", "260 dh", "300 dh", "500 dh"], "jumps": [[0, 1, "8 dh"], [1, 2, "40 dh"]]}, {"k": "open", "stops": ["252 dh", "260 dh", "300 dh", "500 dh"], "jumps": [[0, 1, "8 dh"], [1, 2, "40 dh"], [2, 3, "200 dh"]]}, {"k": "open", "stops": ["252 dh", "260 dh", "300 dh", "500 dh"], "jumps": [[0, 1, "8 dh"], [1, 2, "40 dh"], [2, 3, "200 dh"], [0, 3, "248 dh", "b"]]}],
-  "seePics": [-1, -1, -1, -1, {"k": "open", "stops": ["252 dh", "260 dh", "300 dh", "500 dh"], "jumps": [[0, 1, "?"], [1, 2, "?"], [2, 3, "?"], [0, 3, "?", "b"]]}],
-  "makePics": [-1, {"k": "open", "stops": ["252 dh", "500 dh"], "jumps": []}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1"], {}], ["t", "252 dh → 260 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10", "c10"], {}], ["t", "252 dh → 300 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10", "c10", "n1", "n1"], {}], ["t", "252 dh → 500 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10", "c10", "n1", "n1"], {}], ["t", "?", "r", 40]]}]
+  "answer": "QR 4 and 60 dh",
+  "keep": [{"k": "open", "stops": ["QR 2 and 40 dh", "QR 7"], "jumps": []}, {"k": "open", "stops": ["QR 2 and 40 dh", "QR 3", "QR 7"], "jumps": [[0, 1, "60 dh"]]}, {"k": "open", "stops": ["QR 2 and 40 dh", "QR 3", "QR 7"], "jumps": [[0, 1, "60 dh"], [1, 2, "QR 4"]]}, [{"k": "open", "stops": ["QR 2 and 40 dh", "QR 3", "QR 7"], "jumps": [[0, 1, "60 dh"], [1, 2, "QR 4"]]}, {"k": "gk", "p": [["t", "QR 4 and 60 dh", "b", 36]]}]],
+  "pic": {"first": true, "make": [["Put down QR 2 and 40 dh. This is the smaller amount.", {"k": "gk", "p": [["mon", ["n1", "n1", "c25", "c10", "c5"], {}], ["t", "QR 2 and 40 dh", "k", 28]]}], ["Add coins to make the next riyal, QR 3. How many dirhams?", {"k": "gk", "p": [["mon", ["c50", "c10"], {}], ["t", "QR 2 and 40 dh → QR 3", "b", 28]]}], ["That is 60 dh. Now add notes to make QR 7. How many riyals?", {"k": "gk", "p": [["mon", ["c50", "c10", "n1", "n1", "n1", "n1"], {}], ["t", "QR 2 and 40 dh → QR 7", "b", 28]]}], ["Count the money you added. That is the difference.", {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "c50", "c10"], {}], ["t", "?", "r", 40]]}]], "see": [["Draw a number line. Start at QR 2 and 40 dh. End at QR 7.", {"k": "open", "stops": ["QR 2 and 40 dh", "QR 7"], "jumps": []}], ["Jump to the next riyal, QR 3. How many dirhams?", {"k": "open", "stops": ["QR 2 and 40 dh", "QR 3", "QR 7"], "jumps": [[0, 1, "? dh"]]}], ["40 dh and 60 dh make QR 1. Now jump from QR 3 to QR 7. How many riyals?", {"k": "open", "stops": ["QR 2 and 40 dh", "QR 3", "QR 7"], "jumps": [[0, 1, "60 dh"], [1, 2, "QR ?"]]}], ["So put the 2 jumps together. Write the answer.", {"k": "open", "stops": ["QR 2 and 40 dh", "QR 3", "QR 7"], "jumps": [[0, 1, "60 dh"], [1, 2, "QR 4"], [0, 2, "?", "b"]]}]]}
  },
  "wedo-0": {
   "boxes": ["3", "50", "3", "50"],

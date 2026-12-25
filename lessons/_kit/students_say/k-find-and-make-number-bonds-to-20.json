@@ -29,6 +29,7 @@
   "b0606fe4ce": "8 needs 2 / to *make 10*. / Then 1 more ten. | 8 + [12] = 20.",
   "4feb640605": "Only *1 part* / gets the ten. | 13 + [7] = 20. / 13 + 17 is 30. / It is [false].",
   "ea9b73a86e": "*1 less* red, / 1 more yellow. | 12 + 8 = 20. / 11 + [9] = 20.",
-  "689d2db0c4": "I count the *empty* boxes. | 11 + [9] = 20."
+  "689d2db0c4": "I count the *empty* boxes. | 11 + [9] = 20.",
+  "65f8f0838e": "I count the *empty* boxes. | 15 and [5] / make 20."
  }
 }

@@ -29,6 +29,7 @@
   "63885ade40": "16 ones is / *1 ten* and 6 ones. | 1 ten and 16 ones / make [26]. / 10 + 16 = [26].",
   "31194d81d0": "I add *each one*, / then check. | 30 + 15 = 45: [True]. / 20 + 15 = [35]: [False]. / [35] + 10 = 45: [True].",
   "23c3d7c2a9": "*6 tens* is 60. | 6 + 4 = 10, not 64. / 64 = [60] + [4]. / Sara is [not right].",
-  "79816f2b0c": "I *exchange* 1 ten / for 10 ones. | 4 tens and [12] ones. / 52 = 40 + [12]."
+  "79816f2b0c": "I *exchange* 1 ten / for 10 ones. | 4 tens and [12] ones. / 52 = 40 + [12].",
+  "b843b1982a": "5 rods are *5 tens*, / worth 50. / 7 cubes are 7 ones. | 57 = 50 + [7]."
  }
 }

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The tens are the first column that is different.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which sign goes between 53,418 and 53,472?",
    "look_for": {
-    "right": "<",
-    "mistake": "Writes >: compares the ones, 8 and 2."
+    "right": "Mariam: <",
+    "mistake": "Jassim: compares the ones, 8 and 2."
    }
   },
   {
