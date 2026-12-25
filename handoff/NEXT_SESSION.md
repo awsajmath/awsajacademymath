@@ -31,6 +31,7 @@ Also run:
 - `python3 lessons/guide3/check_guide3.py`
 - `escape_scan_test.py`
 - `publish.py --check` (find them with `git ls-files | grep`)
+- `node lessons/_kit/tool_check.js` when a lesson's problems, answers or tools changed (Tim, 25 Dec). It opens every Best tool of the changed lessons and takes off the ones that do not end on the answer. Commit `lessons/_kit/tool_check.json`, `lessons/player/toolsoff.js` and `handoff/tool-check/to-fix.csv`. Read what it took off: fix the tool, or use `--fine` when the tool is right. The publish workflows run the same check for lessons nobody checked.
 
 Known failures already on main: simplify_bar and nopencil.
 

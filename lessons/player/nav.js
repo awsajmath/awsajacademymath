@@ -762,8 +762,8 @@ ${main}${tw}</body></html>`;
   // the best tools in print, as text in rank order: "1. Number line · 2. Fraction bars · 3. Area model (coming soon)"
   const bestText = P => { if (!P.best || P.best.dataset.src === 'tools') return ''; let l = [], m = {};
     try { l = JSON.parse(P.best.dataset.best || '[]'); } catch (e) { } try { m = JSON.parse(P.best.dataset.meta || '{}') || {}; } catch (e) { }
-    const T = (window.AwsajPlayer || {}).TOOLS || {};
-    return l.slice(0, 3).map((c, i) => `${i + 1}. ` + esc((T[c.k] ? T[c.k][0] : (m[c.k] && m[c.k].name) || c.k) + (c.label ? ' (' + c.label + ')' : '')) + (T[c.k] ? '' : ' (coming soon)')).join(' · '); };
+    const T = (window.AwsajPlayer || {}).TOOLS || {}, off = window.AwsajPlayer && AwsajPlayer.bestOff ? AwsajPlayer.bestOff(P.best) : [];   // tools the check took off
+    return l.slice(0, 3).filter((c, i) => !off.includes(i)).map((c, i) => `${i + 1}. ` + esc((T[c.k] ? T[c.k][0] : (m[c.k] && m[c.k].name) || c.k) + (c.label ? ' (' + c.label + ')' : '')) + (T[c.k] ? '' : ' (coming soon)')).join(' · '); };
   const notePartsOf = (html, intro) => { const box = shapedBox(html, intro); return parts(box); };
   // the Visual / concrete support card in print: its parts, and its tools by name
   function supportHtml(P) {

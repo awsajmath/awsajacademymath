@@ -2205,6 +2205,7 @@
   function setupFor(key) {
     const def = DEFS[key]; if (!def) return null;
     const keys = [key].concat(key === def.key ? (def.aliases || []).filter(a => !PIECES.includes(a)) : []);
+    try { if (window.AwsajPlayer.offNow().some(o => keys.includes(o.k) || keys.includes(o.was))) return null; } catch (e) { /* no player */ }      // taken off by the tool check: not with that set-up
     const list = [], add = (el, a) => { let l = []; try { l = JSON.parse(el.dataset[a] || '[]'); } catch (e) { l = []; } if (Array.isArray(l)) list.push(...l.filter(c => c && typeof c === 'object')); };
     try {
       document.querySelectorAll('#guide > .gbest-top, #guideBody > .gbest-top').forEach(el => add(el, 'best'));
