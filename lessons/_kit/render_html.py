@@ -367,7 +367,7 @@ def box_letters(v, letters):
 #  - "38 ___ 83: write < or >" becomes the instruction "Write < or >." over the problem "38 ___ 83";
 #  - a "Which ...?" with no way to answer gets one: "Which is greater: 46 or 64?" becomes "Which is greater? Circle."
 #    over the 2 numbers in boxes (or over the picture that shows them).
-_HOW = re.compile(r"\b(circle|write|tick|point|colou?r|underline|draw|show|say|explain|label|match|shade|fill|use|tell|put|choose|order|find)\b", re.I)
+_HOW = re.compile(r"\b(circle|write|check|point|colou?r|underline|draw|show|say|explain|label|match|shade|fill|use|tell|put|choose|order|find)\b", re.I)
 def _opts(t):
     """'10, 15 or 555' -> ['10', '15', '555'] (None if it does not look like a short list of choices)."""
     o = [x.strip(" .") for x in re.split(r",\s*|\s+or\s+", t.strip()) if x.strip(" .")]
@@ -376,7 +376,7 @@ def _boxes(o): return "".join(f'<span class="sch">{esc(x)}</span>' for x in o)
 def slide_text(t, has_pic):
     """a Check / Warm-up slide line -> (instruction HTML, problem HTML or "")."""
     t = H.unescape(t or "")
-    m = re.match(r"^(.*?_{3,}.*?)\s*:\s*((?:write|circle|fill|use|choose|tick|put)\b.*)$", t, re.I)
+    m = re.match(r"^(.*?_{3,}.*?)\s*:\s*((?:write|circle|fill|use|choose|check|put)\b.*)$", t, re.I)
     if m:
         ins, pr = m.group(2).strip(), esc(m.group(1).strip())
         c = re.match(r"(?:circle|choose)\s+(.+)$", ins, re.I)
@@ -384,7 +384,7 @@ def slide_text(t, has_pic):
         if o: return "Circle.", pr + "<br>" + _boxes(o)          # "5 + 5 + 5 = ___: circle 10, 15 or 555."
         ins = ins[0].upper() + ins[1:]
         return esc(ins if ins[-1] in ".?!" else ins + "."), pr     # "38 ___ 83: write < or >"
-    m = re.match(r"^((?:circle|choose|tick)\b[^:?]*?)\s*:\s*(.+?)\s*[.?]?$", t, re.I)
+    m = re.match(r"^((?:circle|choose|check)\b[^:?]*?)\s*:\s*(.+?)\s*[.?]?$", t, re.I)
     if m and "___" not in t:                                     # "Circle the time: 2 o'clock or half past 2?" (Tim, 4 Dec)
         o = _opts(m.group(2))
         # a list with "or", or a comma list ("Circle the greatest: 0.6, 0.06, 0.66.", "Circle the greater number: 17, 13.";
@@ -826,7 +826,7 @@ def build(L, youdo=None, extra=None, exits=None):
         return out
     S.append(slide("Check", bar("Check: what do I already know?", T, "Check") + f'<div class="cgrid">{check_cells(False)}</div>',
                    notes_text("Let's see what we already know.", do=f"Students answer the {len(L['prereq'])} checks on page 1. Note anyone who misses one.")))
-    S.append(slide("Check", bar("Check answers", T, "Check") + f'<div class="cgrid">{check_cells(True)}</div>', notes_text(do="Students tick their answers.")))
+    S.append(slide("Check", bar("Check answers", T, "Check") + f'<div class="cgrid">{check_cells(True)}</div>', notes_text(do="Students check their answers.")))
     # learn
     I = L["intro"]
     # vpics (rewrite-wordprob, Tim 6 Dec): a small picture FIRST, then the word, for lessons that give one per word
@@ -892,7 +892,7 @@ def build(L, youdo=None, extra=None, exits=None):
     ex = ""; xs = [L["exit"][i] for i in (range(len(L["exit"])) if exits is None else exits)]
     for i, p in enumerate(xs):
         ex += f'<div class="ecell"><b class="badge">{i+1}</b><div class="etxt">{which_prompt(plain(p["prompt"]), bool(p.get("img") or p.get("svg") or outer_svg(_wk(p))), bool(plain(strip_svgs(_wk(p)))))}</div>{exit_body(p)}</div>'
-    S.append(slide("Exit", bar("Exit ticket", T, "Exit") + f'<div class="egrid">{ex}</div><div class="tick">Then tick: ☐ I can do this. &nbsp; ☐ I need more practice.</div>',
+    S.append(slide("Exit", bar("Exit ticket", T, "Exit") + f'<div class="egrid">{ex}</div><div class="tick">Then check: ☐ I can do this. &nbsp; ☐ I need more practice.</div>',
                    notes_text("Show me what you learned today.", do="Students work alone. ANSWERS: " + " | ".join(p["a"] for p in xs)),
                    " | ".join(p["a"] for p in xs)))
     # Extra Practice: the You Do problems that did not fit on the sheet (they are on extra.pdf), one slide each

@@ -92,10 +92,10 @@ L["guide"] = {
 <div class="dnm"><b>Gate:</b> if students cannot count 1/5, 2/5, 3/5, practice counting in fractions up to 1 on a fraction strip before the lesson.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mixed number</b> = a whole number and a fraction, like 1 1/4</li><li><b>count on</b> = say the next number each time</li><li><b>whole number</b> = 0, 1, 2, 3</li></ul>
 <h4>Teacher words</h4><ul><li>“Say the whole number, then the parts.”</li><li>“After 1 comes 1 and 1/4.”</li><li>“How many parts make the next whole?”</li></ul>
-<h4>Routine</h4><p>Find the step size, count on with a finger on each tick, say each whole number out loud, write the mixed number.</p>""",
+<h4>Routine</h4><p>Find the step size, count on with a finger on each tick mark, say each whole number out loud, write the mixed number.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Read an arrow in fifths up to 1.</li><li>Count on in quarters past 1 on a 0 to 2 line.</li><li>Count on in 2/6 on a track past 1 and on to 2.</li></ol>
-<h4>Watch for</h4><ul><li><b>Starting again at 1/4 after 1:</b> “You still have the 1 whole. Say 1 and 1/4.”</li><li><b>Counting the ticks, not the jumps:</b> “Count the jumps.”</li></ul>""",
-    "We Do": """<h4>Partner talk</h4><p>Partners count aloud together, touching each tick; one writes, one checks.</p>
+<h4>Watch for</h4><ul><li><b>Starting again at 1/4 after 1:</b> “You still have the 1 whole. Say 1 and 1/4.”</li><li><b>Counting the tick marks, not the jumps:</b> “Count the jumps.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partners count aloud together, touching each tick mark; one writes, one checks.</p>
 <h4>Watch for</h4><ul><li><b>Missing the whole number (1 5/6, 2 1/6):</b> “What is 1 5/6 and 1/6 more?”</li><li><b>Counting back: 1 2/4, 1 3/4:</b> “Back means smaller.”</li></ul>
 <h4>If stuck</h4><p>Lay fraction strips end to end: one whole strip, then count parts on the second strip.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Number lines from 0 to 2 on the tables.</p>
@@ -108,7 +108,7 @@ L["warm_guide"] = warm_guide(["multiply facts", "subtract 3-digit numbers", "mon
                              "Read the boxes aloud. Have a multiplication chart, base ten blocks, plain QR notes and coins, shape cards.")
 L["learn_guide"] = _gd(intro="In this lesson we will count in fractions past 1 whole. After 1 we keep the 1 and count the parts again.",
     point="Counting past 1: the whole stays, the parts start again. 1 1/4 means 1 whole and 1 more quarter, 5 jumps of 1/4 from 0.",
-    ell="Pre-teach 3 words: mixed number (point to the 1 and the 1/4), count on (step forward), whole number (point to the big ticks).",
+    ell="Pre-teach 3 words: mixed number (point to the 1 and the 1/4), count on (step forward), whole number (point to the big tick marks).",
     student="“After 1 comes 1 and ___.” Rehearse: choral, partner, alone.",
     tier2="Walk a floor number line from 0 to 2 in quarters, saying each number. Lay fraction strips end to end: 1 whole strip, then parts.",
     watch="Students who say 1/4 after 1. Response: “You still have the 1 whole. Say 1 and 1/4.”")
@@ -142,7 +142,7 @@ _NOTES = {
     ],
     "wedo": [
         dict(intro="In this problem we count on in thirds past 1.", point="1/3, 2/3, 1, then keep the 1: 1 1/3, 1 2/3, 2.",
-             steps=["Touch each tick: 1/3, 2/3, 1.", "Keep the 1: 1 1/3.", "Then 1 2/3."],
+             steps=["Touch each tick mark: 1/3, 2/3, 1.", "Keep the 1: 1 1/3.", "Then 1 2/3."],
              ell="Partners count aloud together; A writes, B checks.", tier2="Count on fingers in thirds.",
              watch="Writing 4/3. Response: “Use the whole number: 1 and 1/3.”", tools=NL2(3, 2, [4, 5])),
         dict(intro="In this problem we read an arrow past 1.", point="5 steps make 1: fifths. Start at 1 and count on: 1 1/5, 1 2/5, 1 3/5.",
@@ -226,7 +226,7 @@ _SUP = {
           "Count in 1 sixth first, then jump 2 at a time.", [NL2(6, 2, [10, 12])[0], MXF(1, 4, 6)]),
     ],
     "wedo": [
-        S(["Lay 2 thirds strips end to end.", "Touch each part: 1/3, 2/3, 1, 1 1/3, 1 2/3, 2."], ["Draw a line from 0 to 2 in thirds.", "Write each number under its tick."],
+        S(["Lay 2 thirds strips end to end.", "Touch each part: 1/3, 2/3, 1, 1 1/3, 1 2/3, 2."], ["Draw a line from 0 to 2 in thirds.", "Write each number under its tick mark."],
           "“After 1, keep the 1 and count thirds again.”", "Count on fingers in thirds.", [NL2(3, 2, [4, 5])[0], MXF(1, 1, 3)]),
         S(["Lay 2 fifths strips end to end.", "Start at 1. Count fifths to the arrow: 3."], ["Mark 1 on the line.", "Jump on from 1: 1 1/5, 1 2/5, 1 3/5."],
           "“The arrow is after 1, so the number starts with 1.”", "Put a counter on 1 and jump it.", [NL2(5, 2, [8])[0], MXF(1, 3, 5)]),
@@ -244,7 +244,7 @@ _SUP = {
           "“The arrow is after 1, so it is 1 and some sixths.”", "Put a counter on 1 and jump it.", [NL2(6, 2, [11])[0], MXF(1, 5, 6)]),
         S(["Lay 3 fifths strips end to end.", "Count on in fifths from 1 2/5."], ["Draw a line from 1 to 3 in fifths.", "Mark 2. Count on past it."],
           "“5 fifths make a whole: 1 4/5, then 2.”", "Count in fifths aloud with a partner.", [NL2(5, 3, [9, 11])[0]]),
-        S(["Lay a whole strip, then a quarters strip.", "Count 2/4, 3/4, 1, then the next quarter."], ["Draw a line from 0 to 2 in quarters.", "Jump from 1 to the next tick."],
+        S(["Lay a whole strip, then a quarters strip.", "Count 2/4, 3/4, 1, then the next quarter."], ["Draw a line from 0 to 2 in quarters.", "Jump from 1 to the next check."],
           "“After 1 we still have 1 whole: 1 1/4.”", "Point to the 1 and the 1/4 as you say it.", [NL2(4, 2, [5])[0], MXF(1, 1, 4)]),
         S(["Take 3 eighths strips. Shade 2 1/8.", "Take away 1 eighth at a time."], ["Draw a line from 1 to 3 in eighths.", "Jump back from 2 1/8."],
           "“Back past 2: 1 and 7 eighths.”", "Count back in eighths aloud.", [NL2(8, 3, [17, 16, 15, 14])[0]]),

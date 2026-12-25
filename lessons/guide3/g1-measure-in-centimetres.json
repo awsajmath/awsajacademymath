@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer that matches.",
+   "say": "Check off each answer that matches.",
    "ask": "Is bottom to top the length or the height?",
    "look_for": {
     "right": "5: 4 cubes · 6: height · 7: 5",

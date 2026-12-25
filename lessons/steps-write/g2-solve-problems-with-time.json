@@ -47,13 +47,13 @@
   "answer": "Eman walks 39 minutes."
  },
  "ido-1": {
-  "goal": "We find: the end time of the film.",
+  "goal": "We find: the end time of the movie.",
   "steps": [
    "70 minutes is 50 and 20.",
    "Start at 4:10.",
    "Jump on 50 minutes to 5:00.",
    "Jump on 20 minutes. Where do you land?",
-   "So the film ends at 5:20. Draw the hands at 5:20."
+   "So the movie ends at 5:20. Draw the hands at 5:20."
   ],
   "why": "From 4:10 to 5:20 is 70 minutes.",
   "say": [
@@ -61,7 +61,7 @@
    "Jump to the o’clock first.",
    "It ends at 5:20."
   ],
-  "answer": "The film ends at 5:20.",
+  "answer": "The movie ends at 5:20.",
   "keep": [{"k": "gk", "p": [["pw", "70", ["50", "20"]]]}, {"k": "open", "stops": ["4:10", "", "?"], "at": [0.0, 71.4, 100.0]}, {"k": "open", "stops": ["4:10", "5:00", "?"], "at": [0.0, 71.4, 100.0], "jumps": [[0, 1, "+50 min"]]}, {"k": "open", "stops": ["4:10", "5:00", "?"], "at": [0.0, 71.4, 100.0], "jumps": [[0, 1, "+50 min"], [1, 2, "+20 min"]]}, {"k": "gk", "p": [["clk", 5, 20, {"lab": "5:20", "r": 100}]]}],
   "makePics": [-1, -1, {"k": "gk", "p": [["row", ["clk", 5, 0, {"a": [0, 20]}], ["t", "20 minutes later: ?", "k", 26], {"gap": 40}]]}]
  },
@@ -266,19 +266,19 @@
   "goal": "We find: how long Amna’s homework lasts.",
   "steps": [
    "90 minutes is 60 minutes and 30 minutes.",
-   "The film starts at 3:30. Jump 60 minutes to 4:30.",
-   "Jump 30 minutes to 5:00. The film ends.",
+   "The movie starts at 3:30. Jump 60 minutes to 4:30.",
+   "Jump 30 minutes to 5:00. The movie ends.",
    "Homework starts at 5:00. Jump to 6:00. How many minutes is that?",
    "So her homework lasts 60 minutes."
   ],
-  "why": "The film ends at 5:00, and 5:00 to 6:00 is one hour.",
+  "why": "The movie ends at 5:00, and 5:00 to 6:00 is one hour.",
   "say": [
    "90 minutes is 1 hour and 30.",
-   "The film ends at 5:00.",
+   "The movie ends at 5:00.",
    "Homework is 60 minutes."
   ],
   "answer": "Her homework lasts 60 minutes.",
-  "keep": [{"k": "gk", "p": [["bar", [["", [[60, "60 minutes", "r"], [30, "30 minutes", "b"]]]], {"top": "film: 90 minutes"}]]}, {"k": "gk", "p": [["nl", 210, 360, 30, {"j": [[210, 270, "+60", 1]], "m": {"210": "r"}, "l": [210, 360], "n": {"210": "3:30", "240": "4:00", "270": "4:30", "300": "5:00", "330": "5:30", "360": "6:00"}}]]}, {"k": "gk", "p": [["nl", 210, 360, 30, {"j": [[210, 270, "+60", 0], [270, 300, "+30", 1]], "m": {"300": "b"}, "l": [210, 360], "n": {"210": "3:30", "240": "4:00", "270": "4:30", "300": "5:00", "330": "5:30", "360": "6:00"}}]]}, {"k": "gk", "p": [["nl", 210, 360, 30, {"j": [[300, 360, "?", 1]], "m": {"300": "b"}, "l": [210, 360], "n": {"210": "3:30", "240": "4:00", "270": "4:30", "300": "5:00", "330": "5:30", "360": "6:00"}}]]}, {"k": "gk", "p": [["nl", 210, 360, 30, {"j": [[300, 360, "60 minutes", 1]], "m": {"300": "b", "360": "b"}, "l": [210, 360], "n": {"210": "3:30", "240": "4:00", "270": "4:30", "300": "5:00", "330": "5:30", "360": "6:00"}}]]}]
+  "keep": [{"k": "gk", "p": [["bar", [["", [[60, "60 minutes", "r"], [30, "30 minutes", "b"]]]], {"top": "movie: 90 minutes"}]]}, {"k": "gk", "p": [["nl", 210, 360, 30, {"j": [[210, 270, "+60", 1]], "m": {"210": "r"}, "l": [210, 360], "n": {"210": "3:30", "240": "4:00", "270": "4:30", "300": "5:00", "330": "5:30", "360": "6:00"}}]]}, {"k": "gk", "p": [["nl", 210, 360, 30, {"j": [[210, 270, "+60", 0], [270, 300, "+30", 1]], "m": {"300": "b"}, "l": [210, 360], "n": {"210": "3:30", "240": "4:00", "270": "4:30", "300": "5:00", "330": "5:30", "360": "6:00"}}]]}, {"k": "gk", "p": [["nl", 210, 360, 30, {"j": [[300, 360, "?", 1]], "m": {"300": "b"}, "l": [210, 360], "n": {"210": "3:30", "240": "4:00", "270": "4:30", "300": "5:00", "330": "5:30", "360": "6:00"}}]]}, {"k": "gk", "p": [["nl", 210, 360, 30, {"j": [[300, 360, "60 minutes", 1]], "m": {"300": "b", "360": "b"}, "l": [210, 360], "n": {"210": "3:30", "240": "4:00", "270": "4:30", "300": "5:00", "330": "5:30", "360": "6:00"}}]]}]
  },
  "exit-0": {
   "goal": "We find: the end time.",

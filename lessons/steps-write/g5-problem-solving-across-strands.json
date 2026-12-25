@@ -314,10 +314,10 @@
   "pic": {
    "fp": "fmrgtg",
    "make": [
-    ["Fill a jug to 2 liters. 2 liters = 2,000 ml.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 2000, "unit": "ml"}]}],
+    ["Fill a pitcher to 2 liters. 2 liters = 2,000 ml.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 2000, "unit": "ml"}]}],
     ["Pour 1 cup of 250 ml. The water goes down 1 mark, to 1,750 ml.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 1750, "unit": "ml"}]}],
     ["Pour 3 more cups. 4 cups take 1,000 ml. Half of the water is left.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 1000, "unit": "ml"}]}],
-    ["Keep pouring until the jug is empty. Count all the cups.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 0, "unit": "ml"}]}]
+    ["Keep pouring until the pitcher is empty. Count all the cups.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 0, "unit": "ml"}]}]
    ],
    "see": [
     ["Read the story two times. Circle 2 liters and 250 ml.", {"k": "story", "nums": ["2 liters", "250 ml"], "q": "How many cups can be filled?"}],

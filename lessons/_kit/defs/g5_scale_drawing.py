@@ -132,7 +132,7 @@ attach(L, {
         N("In this problem we divide.", "How many 5s make 30? 6.", ["Count in 5s to 30.", "6 jumps."], "Frame: “30 ÷ 5 = 6.”",
           "Multiplication chart: the 5 column.", "Writing 25. Response: “How many groups of 5?”", tools=[MC(5)]),
         N("In this problem we count squares.", "The long side touches 4 squares.", ["Put a finger on the first square.", "Count along the long side."],
-          "Frame: “The long side is 4 squares.”", "Tick each square as you count.", "Counting the lines (5). Response: “Count the squares, not the lines.”",
+          "Frame: “The long side is 4 squares.”", "Check off each square as you count.", "Counting the lines (5). Response: “Count the squares, not the lines.”",
           tools=[GRID(6, 4)]),
         N("In this problem we halve an odd number.", "15 ÷ 2: 14 ÷ 2 = 7 and 1 ÷ 2 = 0.5, so 7.5.", ["14 ÷ 2 = 7.", "1 ÷ 2 = 0.5.", "7.5."],
           "Frame: “Half of 15 is 7.5.”", "Fold a 15-square paper strip.", "Writing 7 r1. Response: “Half a square is fine.”"),

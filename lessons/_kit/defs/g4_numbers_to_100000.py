@@ -2,7 +2,7 @@
 Sources: WRM Year 5 Autumn Block 1 (Place value) Step 3 teaching slides, worksheet, answers and its Guide D teaching
 guide (Curriculum Hub). The new ten thousands place (TTh) sits left of the thousands; the value of each digit; read in
 groups of three at the comma; adding 30 or 300 changes the tens or hundreds (exchange at 10); the 0 placeholder
-(40,020); partition 65,048; place a number on a 60,000 to 70,000 number line. Simplified for Grade 4 (SPED / ELL).
+(40,020); break apart 65,048; place a number on a 60,000 to 70,000 number line. Simplified for Grade 4 (SPED / ELL).
 Test formats practised: 4-option multiple choice, circle all that apply, True / False, "Explain". Year build yb78."""
 import svg
 from defs._yb78 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, pvc, pwl, nline,
@@ -93,14 +93,14 @@ L["guide"] = guide(
     words=["“What number is shown?”", "“What is the value of this digit? How do you know?”", "“Read it in two parts. Where is the comma?”", "“Which places changed? Why?”"],
     routine="Read it, put it on the chart, say each digit's value, write it in numerals and words, explain the 0.",
     route=["Add the ten thousands place.", "Read 36,847 from counters, then in words.", "+ 30 and + 300: which places change?",
-           "Partition 65,048.", "Find the 6 in the thousands.", "Place 62,000 on a number line."],
+           "Break apart 65,048.", "Find the 6 in the thousands.", "Place 62,000 on a number line."],
     ido_watch=["<b>Says “thirty-six eight hundred ...”:</b> “Say thousand at the comma.”", "<b>Writes 36,1147:</b> “11 hundreds: exchange 10 for 1 thousand.”"],
     talk="Partner A reads the part before the comma, partner B reads the part after it; then swap.",
     wedo_watch=["<b>Writes 50 for the missing part:</b> “The 5 is in the thousands place.”", "<b>Counts marks wrong:</b> “What is each mark worth? Count in 1,000s.”"],
     stuck="Cover the ones part with a card. Read the thousands part. Then show the ones part.",
     indep="Check every student's first ★ problem within 2 minutes. Charts, counters and number lines on the tables.",
-    skip="Protect: read, value of a digit, partition. Leave the + 300 exchange and the Explain until reading is secure.",
-    exits=["fifty-eight thousand, thirty-six; 50,000. Shows: read in two parts and value of a digit.", "70,000 + 300. Shows: partition with 0 placeholders."],
+    skip="Protect: read, value of a digit, break apart. Leave the + 300 exchange and the Explain until reading is secure.",
+    exits=["fifty-eight thousand, thirty-six; 50,000. Shows: read in two parts and value of a digit.", "70,000 + 300. Shows: break apart with 0 placeholders."],
     show="Show 48,215, then take away 1 thousand counter. “What number now? Which digit changed?” (47,215.)",
     stems="“The value of the ___ in ___ is ___.” “There are ___ ten thousands, ___ thousands ...” “The 0 is a placeholder.”",
     support="A TTh Th H T O chart, counters, number lines, a card to cover part of a number.",
@@ -133,7 +133,7 @@ NOTES = {
           student="“The hundreds and the thousands changed.”", tools=[PVT(36847, C5)]),
     ],
     "wedo": [
-        N("In this problem we partition 65,048.", "6 ten thousands = 60,000; 5 thousands = 5,000; 0 hundreds; 4 tens; 8 ones.",
+        N("In this problem we break apart 65,048.", "6 ten thousands = 60,000; 5 thousands = 5,000; 0 hundreds; 4 tens; 8 ones.",
           ["Read each place.", "The 5 is in the thousands.", "Write 5,000."], "Frame: “The 5 is worth ___.”", "Part-whole model with counters.",
           "Writing 500. Response: “Count the places from the right.”", tools=[{"k": "partwhole", "whole": 65048, "parts": [60000, 5000, 40, 8]}]),
         N("In this problem we find a 6 in the thousands.", "The thousands is the 4th place from the right. Only 16,520 has a 6 there.",
@@ -178,8 +178,8 @@ NOTES = {
         N("In this problem we write words and a value.", "58 thousand, 36: fifty-eight thousand, thirty-six. The 5 is in the ten thousands: 50,000.",
           ["Read in 2 parts.", "Write the words.", "Write the value."], "Read the question aloud.", "Read aloud; no prompting.",
           "Writing five thousand or fifty-eight thousand, three hundred six. Note it.", reveals="Read in two parts and the value of a digit.", tools=[PVT(58036, C5)]),
-        N("In this problem we partition 70,300.", "7 ten thousands and 3 hundreds: 70,000 + 300.", ["Read each place.", "Write the 2 parts."], "Read aloud.",
-          "Read aloud.", "Writing 7,000 + 300 or 70,000 + 3. Note it.", reveals="Partition with 0 placeholders.", tools=[{"k": "partwhole", "whole": 70300, "parts": [70000, 300]}]),
+        N("In this problem we break apart 70,300.", "7 ten thousands and 3 hundreds: 70,000 + 300.", ["Read each place.", "Write the 2 parts."], "Read aloud.",
+          "Read aloud.", "Writing 7,000 + 300 or 70,000 + 3. Note it.", reveals="Break apart with 0 placeholders.", tools=[{"k": "partwhole", "whole": 70300, "parts": [70000, 300]}]),
     ],
 }
 

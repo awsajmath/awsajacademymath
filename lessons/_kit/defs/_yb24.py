@@ -1,5 +1,5 @@
 """Shared helpers for year batch yb24 (G2 W08: subtract a 2-digit number from a 3-digit number, compare and order
-unit and non-unit fractions, partition the whole; G3 W08: number lines with mixed numbers, partition a mixed number,
+unit and non-unit fractions, break apart the whole; G3 W08: number lines with mixed numbers, break apart a mixed number,
 add two 4-digit numbers with one and with more than one exchange, subtract two 4-digit numbers with one exchange,
 tenths as decimals). Not a lesson (the leading underscore keeps it from auto-loading).
 - fwords() / finish(): teacher wording never shows a slash fraction: "3/7" becomes "3 sevenths", "2 1/4" becomes
@@ -211,7 +211,7 @@ PVT = lambda v, cols=("Th", "H", "T", "O"): {"k": "pvchart", "cols": list(cols),
 COLT = lambda a, b, op="+": {"k": "column", "a": a, "b": b, "op": op}
 
 
-# ---------------------------------------------------------------- fraction bars (G2 compare and partition lessons)
+# ---------------------------------------------------------------- fraction bars (G2 compare and break apart lessons)
 from defs._w09_g3g4 import cmp as fcmp, xeq, fbars, R, cards2, order_row, row, col, C1, C2, C3, C4  # noqa: E402,F401
 FILLS = [C1, C2, C3, C4]
 

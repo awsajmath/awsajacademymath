@@ -18,7 +18,7 @@
   {"n": 16, "say": "This one needs 2 exchanges.", "ask": "How many books are left?", "look_for": {"right": "566 books (2 exchanges)", "mistake": "Writes 634: does no exchanges."}},
   {"n": 17, "say": "Work back from the answer to find each digit.", "ask": "What are the missing digits?", "look_for": {"right": "546 − 283 = 263 (4 and 2)", "mistake": "Writes 3 for the hundreds: forgets 1 hundred was exchanged."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "What are the missing digits in problem 3?", "look_for": {"right": "1: 273 · 2: 566 books · 3: 546 − 283 = 263 (4 and 2)", "mistake": "Writes 666 for 723 − 157: forgets to reduce the hundreds."}},
-  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is 418 − 153?", "look_for": {"right": "8 − 3 = 5 · 11 − 5 = 6 · 3 − 1 = 2 · 265", "mistake": "Writes 365: does not reduce the hundreds."}},
+  {"n": 19, "say": "Work alone, then check how you feel.", "ask": "What is 418 − 153?", "look_for": {"right": "8 − 3 = 5 · 11 − 5 = 6 · 3 − 1 = 2 · 265", "mistake": "Writes 365: does not reduce the hundreds."}},
   {"n": 20, "say": "Use the chart: exchange 1 hundred for 10 tens.", "ask": "What is 745 − 372?", "look_for": {"right": "6 hundreds 14 tens · 373", "mistake": "Writes 433: does 7 − 4 in the tens."}},
   {"n": 21, "say": "Take the ones, then the tens, then the hundreds.", "ask": "What is 836 − 396?", "look_for": {"right": "440", "mistake": "Writes 560: does 9 − 3 in the tens."}},
   {"n": 22, "say": "Look at each column to sort the calculations.", "ask": "Which calculation needs both exchanges?", "look_for": {"right": "No: 672 − 301 · A 10: 452 − 124 · A 100: 835 − 261 · Both: 532 − 247", "mistake": "Puts 532 − 247 in Exchange a 10: misses the exchange in the tens."}},

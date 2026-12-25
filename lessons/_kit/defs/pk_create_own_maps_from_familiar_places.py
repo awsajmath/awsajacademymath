@@ -1,5 +1,5 @@
 """PK4 · Create own maps from familiar places (WRM Reception Summer Block 5 Step 10).
-Sources: the teaching slides (Rashid draws a map of the journey to school on a blank road, built up in order: first the
+Sources: the teaching slides (Rashid draws a map of the trip to school on a blank road, built up in order: first the
 house, next some trees, then the park, finally the school; Your turn: draw a simple map of your own route to school),
 the step page (notes and guidance, key questions "Where does the ___ go?" and "Where did you find the treasure?",
 sentence stems "First, I need to ...", "Go straight until you get to the ___.", "The ___ is next to the ___.",
@@ -339,7 +339,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the dots and circle the number.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 6.", "Circle 6."],
           point="The last number we say tells how many. 6 dots: 2 rows of 3.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot as you count.",
           watch="Counting a dot twice and circling 7. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 6}],
-          support=_S(["Put 6 counters on the 6 dots.", "Move each one as you count: 1 to 6.", "Find the card 6."], ["Draw 6 dots.", "Tick each dot as you count."],
+          support=_S(["Put 6 counters on the 6 dots.", "Move each one as you count: 1 to 6.", "Find the card 6."], ["Draw 6 dots.", "Check off each dot as you count."],
                      "“The last number tells how many: 6.”", [{"k": "dotcards", "n": 6}, {"k": "numcards", "from": 5, "to": 7}])),
     _gd26(intro="In this box we find the square.", steps=["Look at the 3 shapes.", "Count the sides of each one.", "Circle the shape with 4 sides the same."],
           point="A square has 4 straight sides, all the same length, and 4 corners.", ell="Frame: “This is a square. It has 4 sides.”", tier2="Trace each shape with a finger.",

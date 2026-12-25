@@ -27,7 +27,7 @@ BANK = {
     "10 / 100 / 1,000 / 10,000 / 100,000 more or less": [
         Q("4.NBT.A.1", "Find 10,000 more than 245,300.", work=frame(B("255,300")), wrong=[("246,300", "added 1,000")]),
     ],
-    "Partition numbers to 1,000,000": [
+    "Break apart numbers to 1,000,000": [
         Q("4.NBT.A.2", "Fill in the expanded form of 251,846.",
           work=frame("200,000 + ", B("50,000"), " + 1,000 + ", B(800), " + 40 + 6"), wide=True, wrong=[("5,000 and 80", "one place off")]),
     ],

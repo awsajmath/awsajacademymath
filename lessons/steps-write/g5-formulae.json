@@ -502,7 +502,7 @@
   "fill": ["39"]
  },
  "youdo-7": {
-  "goal": "We decide: which formulae are right for a square with side t?",
+  "goal": "We decide: which formulas are right for a square with side t?",
   "steps": [
    "P = 4t: 4 equal sides, t + t + t + t = 4t. Yes.",
    "A = t × t: area is side × side. Yes.",

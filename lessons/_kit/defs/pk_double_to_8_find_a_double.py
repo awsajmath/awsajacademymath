@@ -1,6 +1,6 @@
 """PK4 · Double to 8 (find a double) (Block 9).
 Sources: WRM Reception Spring Block 3 (6, 7, 8) Step 7: the teaching slides (double or not double? 2 fingers and 2
-hands of 2: double, "Double 2 is 4"; 1 carrot and 3 carrots: not double; a dice of 4 and two dice of 4: "Double 4 is
+hands of 2: double, "Double 2 is 4"; 1 carrot and 3 carrots: not double; a die of 4 and two dice of 4: "Double 4 is
 8"; pencil pots: not double; dice of 3: "Double 3 is 6"; your turn: images of doubles and not doubles, how do you
 know?), the step page and its Guide D teaching guide. All pictures are redrawn."""
 from lessons import _gd
@@ -83,7 +83,7 @@ L["warm4"] = [
     W("How many fingers?", ahand(3, s=150, tone="dark"), "3", "How many fingers?", "Number", "fluency"),
     W("7 counters. 1 more. Circle how many.", stack(tenframe(7, s=40), one("counter", 40, "#3f9b3a"), numcards([6, 7, 8], w=50, h=58, fs=40, gap=14, write=False), gap=10),
       "8", "7 counters. 1 more. Circle how many.", "Number", "last week"),
-    W("Circle the <b>full</b> jug.", side(F(jug(water=1, w=110, h=140)), F(jug(water=0.4, w=110, h=140)), gap=24), "the jug on the left", "Circle the full jug.", "Capacity", "last month"),
+    W("Circle the <b>full</b> pitcher.", side(F(jug(water=1, w=110, h=140)), F(jug(water=0.4, w=110, h=140)), gap=24), "the pitcher on the left", "Circle the full pitcher.", "Capacity", "last month"),
     W("Circle the shape with 3 corners.", side(F(shape("square", 66)), F(shape("triangle", 70)), F(shape("circle", 70)), gap=20),
       "the triangle (in the middle)", "Circle the shape with 3 corners.", "Shape", "last term"),
 ]
@@ -120,7 +120,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Children do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Children point first, then circle. Help: show 3 fingers; add a real counter; fill a real jug; count the corners with a finger.")
+    tier2="Read every box aloud. Children point first, then circle. Help: show 3 fingers; add a real counter; fill a real pitcher; count the corners with a finger.")
 L["learn_guide"] = _gd(intro="In this lesson we will find doubles.",
                        point="A double is 2 groups that are the same.",
                        ell="Pre-teach 3 words: double (two hands the same), same (hands level), different (hands at different heights).",
@@ -152,17 +152,17 @@ attach(L,
             watch="Thumbs up because there are more. Response: “Double 1 is 1 and 1. Is the second group 1?”"),
     ],
     wedo=[
-        _gd(intro="In this problem we see a dice of 4, then two dice of 4.", steps=["Count each dice: 4 and 4.", "Same: thumbs up.", "Count all: 8.", "Say: “Double 4 is 8.”"],
+        _gd(intro="In this problem we see a die of 4, then two dice of 4.", steps=["Count each dice: 4 and 4.", "Same: thumbs up.", "Count all: 8.", "Say: “Double 4 is 8.”"],
             tools=[{"k": "tenframe", "count": 8}],
             point="Double 4 is 8: 4 and the same 4 again make 8.", say="“How do you know it is a double? How many in all?”", student="“Double 4 is 8.”",
             ell="Frame: “Double ___ is ___.”", tier2="Build 4 and 4 on a ten frame.",
-            watch="Counting one dice only. Response: “A double has 2 groups. Count both dice.”"),
+            watch="Counting one die only. Response: “A double has 2 groups. Count both dice.”"),
         _gd(intro="In this problem we look at pencil pots.", steps=["Count the pots: 3 and 2.", "Not the same.", "Thumbs down: not double."],
             tools=[{"k": "counters", "n": 5, "color": "red"}],
             point="Different amounts are not a double: 3 and 2 are not the same.", say="“Are the pots the same? How do you know?”", student="“It is not a double.”",
             ell="Hands at different heights: “different”.", tier2="Take real pencils out of 2 pots and line them up.",
             watch="Thumbs up because there are 2 pots. Response: “2 pots is not enough. Count each pot. 3 and 2: the same?”"),
-        _gd(intro="In this problem we see a dice of 3, then two dice of 3.", steps=["Count each dice: 3 and 3.", "Same: thumbs up.", "Count all: 6.", "Say: “Double 3 is 6.”"],
+        _gd(intro="In this problem we see a die of 3, then two dice of 3.", steps=["Count each dice: 3 and 3.", "Same: thumbs up.", "Count all: 6.", "Say: “Double 3 is 6.”"],
             tools=[{"k": "partwhole", "whole": 6, "parts": [3, 3]}],
             point="Double 3 is 6: 3 and the same 3 again.", say="“Double or not double? How many in all? How do you know?”", student="“Double 3 is 6.”",
             ell="Frame: “Double ___ is ___.”", tier2="Roll real dice with a partner.",
@@ -263,17 +263,17 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the fingers.", steps=["Touch each finger that is up.", "Say one number for each finger.", "The last number is how many: 3."],
           point="Each finger up is one. The last number tells how many: 3.", ell="Frame: “There are 3 fingers.”", tier2="Show the same fingers on your hand.",
           watch="Counting fingers that are down. Response: “Count only the fingers that are up.”", tools=[{"k": "fingers", "n": 3}],
-          support=_S(["Show 3 fingers on your hand.", "Touch each one and count: 1, 2, 3."], ["Draw 3 lines.", "Tick each one as you count."],
+          support=_S(["Show 3 fingers on your hand.", "Touch each one and count: 1, 2, 3."], ["Draw 3 lines.", "Check off each one as you count."],
                      "“3 fingers up: the last number is 3.”", [{"k": "fingers", "n": 3}, {"k": "dotcards", "n": 3}])),
     _gd26(intro="In this box we find 1 more than 7.", steps=["Count the 7 counters.", "Put 1 more.", "Count on: 8. Circle 8."],
           point="1 more is the next number: after 7 comes 8.", ell="Frame: “1 more than 7 is 8.”", tier2="Put real counters on a ten frame.",
           watch="Circling 7. Response: “We put 1 more. Count on from 7.”", tools=[{"k": "tenframe", "count": 7, "frames": 1}],
           support=_S(["Put 7 counters on a ten frame.", "Put 1 more. Count on from 7: 8."], ["Point to 7 on the track.", "Step 1 box along: 8."],
                      "“1 more than 7 is 8.”", [{"k": "tenframe", "count": 7, "frames": 1}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 7, "hide": [8]}])),
-    _gd26(intro="In this box we find the full jug.", steps=["Look at both jugs.", "Find the one with water to the top.", "Circle it."],
-          point="Full means it holds as much as it can: water to the top.", ell="Frame: “This jug is full.”", tier2="Fill a real jug with water to the top.",
-          watch="Circling the other jug. Response: “Is its water at the top?”", tools=[{"k": "jug", "scale": False, "jugs": [1, 0.4]}],
-          support=_S(["Fill a clear jug to the top.", "Fill another jug only a little. Which is full?"], ["Point to each jug.", "Circle the one with water to the top."],
+    _gd26(intro="In this box we find the full pitcher.", steps=["Look at both pitchers.", "Find the one with water to the top.", "Circle it."],
+          point="Full means it holds as much as it can: water to the top.", ell="Frame: “This pitcher is full.”", tier2="Fill a real pitcher with water to the top.",
+          watch="Circling the other pitcher. Response: “Is its water at the top?”", tools=[{"k": "jug", "scale": False, "jugs": [1, 0.4]}],
+          support=_S(["Fill a clear pitcher to the top.", "Fill another pitcher only a little. Which is full?"], ["Point to each pitcher.", "Circle the one with water to the top."],
                      "“Full means to the top.”", [{"k": "jug", "scale": False, "jugs": [1, 0.4]}])),
     _gd26(intro="In this box we find the shape with 3 corners.", steps=["Look at the 3 shapes.", "Count the corners.", "Circle the triangle."],
           point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 corners.”", tier2="Trace each shape with a finger.",
@@ -334,7 +334,7 @@ set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='fingers', prompt='Hold up the same number of fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'fingers', 'n': 3}),
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[7, 8, 9], answer=8, correct_when='Points to or taps 8: 8', tool={'k': 'tenframe', 'count': 7, 'count2': 1}),
-        dict(mode='point', prompt='Point to the full jug.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to the jug on the left', tool={'k': 'jug', 'scale': False, 'jugs': [1, 0.4]}),
+        dict(mode='point', prompt='Point to the full pitcher.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to the pitcher on the left', tool={'k': 'jug', 'scale': False, 'jugs': [1, 0.4]}),
         dict(mode='point', prompt='Point to the shape with 3 corners.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the triangle (in the middle)', tool={'k': 'shapes2d', 'shapes': ['square', 'triangle', 'circle'], 'show': ['vertices'], 'hideNames': True}),
     ],
     "prereq": [

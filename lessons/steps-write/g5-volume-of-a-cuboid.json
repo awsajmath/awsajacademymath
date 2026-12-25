@@ -140,7 +140,7 @@
   "answer": "3.25 − 1.1 = 2.15."
  },
  "exit-0": {
-  "goal": "We find: the volume of the cuboid.",
+  "goal": "We find: the volume of the rectangular prism.",
   "steps": [
    "The bottom layer is 5 cm by 4 cm: 5 × 4 = 20 cubes.",
    "The solid is 6 cm tall. That makes 6 layers.",
@@ -178,7 +178,7 @@
   "keep": [{"k": "box", "l": 9, "w": 8, "h": 7, "labs": ["9 m", "8 m", "7 m"]}, {"k": "story", "nums": ["7 m tall", "8 m wide", "9 m long"], "q": "What is the volume?"}, {"k": "box", "l": 9, "w": 8, "h": 1, "cubes": true, "labs": ["9 m", "8 m"], "t": "1 layer: 9 × 8 = 72 cubes"}, {"k": "box", "l": 9, "w": 8, "h": 7, "cubes": true, "labs": ["9 m", "8 m", "7 m"], "t": "7 layers of 72 cubes"}, [{"k": "area", "w": [70, 20], "wl": ["70", "2"], "h": [7], "cells": [["490", "14"]]}, {"k": "eq", "rows": ["490 + 14 = ?"], "size": 36}], [{"k": "box", "l": 9, "w": 8, "h": 7, "cubes": true, "labs": ["9 m", "8 m", "7 m"]}, {"k": "gk", "p": [["eq", "9 × 8 × 7 = {b:504} m³", 36]]}]]
  },
  "ido-1": {
-  "goal": "We find: the volume of the cuboid.",
+  "goal": "We find: the volume of the rectangular prism.",
   "steps": [
    "The bottom layer is 6 cm by 4 cm: 6 × 4 = 24 cubes.",
    "The solid is 8 cm tall. That makes 8 layers.",
@@ -212,7 +212,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
-  "goal": "We find: the volume of the cuboid.",
+  "goal": "We find: the volume of the rectangular prism.",
   "steps": [
    "The bottom layer is 5 cm by 3 cm: 5 × 3 = 15 cubes.",
    "The solid is 4 cm tall. That makes 4 layers.",
@@ -230,7 +230,7 @@
   "keep": [[{"k": "box", "l": 5, "w": 3, "h": 1, "cubes": true, "labs": ["5 cm", "3 cm"]}, {"k": "eq", "rows": ["5 × 3 = 15"], "size": 36}], [{"k": "box", "l": 5, "w": 3, "h": 4, "cubes": true, "labs": ["5 cm", "3 cm", "4 cm"], "t": "4 layers of 15 cubes"}], [{"k": "box", "l": 5, "w": 3, "h": 4, "cubes": true, "labs": ["5 cm", "3 cm", "4 cm"]}, {"k": "eq", "rows": ["15 × 4 = ?"], "size": 36}], [{"k": "box", "l": 5, "w": 3, "h": 4, "cubes": true, "labs": ["5 cm", "3 cm", "4 cm"]}, {"k": "eq", "rows": ["15 × 4 = 60", "5 × 3 × 4 = 60"], "size": 34}]]
  },
  "youdo-0": {
-  "goal": "We find: the volume of the cuboid.",
+  "goal": "We find: the volume of the rectangular prism.",
   "steps": [
    "The bottom layer is 3 cm by 2 cm: 3 × 2 = 6 cubes.",
    "The solid is 5 cm tall. That makes 5 layers.",
@@ -248,7 +248,7 @@
   "keep": [[{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "labs": ["3 cm", "2 cm"]}, {"k": "eq", "rows": ["3 × 2 = 6"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 5, "cubes": true, "labs": ["3 cm", "2 cm", "5 cm"], "t": "5 layers of 6 cubes"}], [{"k": "box", "l": 3, "w": 2, "h": 5, "cubes": true, "labs": ["3 cm", "2 cm", "5 cm"]}, {"k": "eq", "rows": ["6 × 5 = ?"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 5, "cubes": true, "labs": ["3 cm", "2 cm", "5 cm"]}, {"k": "eq", "rows": ["6 × 5 = 30", "3 × 2 × 5 = 30"], "size": 34}]]
  },
  "youdo-1": {
-  "goal": "We find: the volume of the cuboid.",
+  "goal": "We find: the volume of the rectangular prism.",
   "steps": [
    "The bottom layer is 10 cm by 4 cm: 10 × 4 = 40 cubes.",
    "The solid is 2 cm tall. That makes 2 layers.",
@@ -286,7 +286,7 @@
   "seePics": [{"k": "eq", "rows": ["6 cm long", "5 cm wide", "2 cm tall"], "size": 32}, {"k": "story", "nums": ["6", "5", "2"], "q": "What is the volume?"}, -1, -1, [{"k": "box", "l": 6, "w": 5, "h": 2, "labs": ["6 cm", "5 cm", "2 cm"], "cubes": true}, {"k": "eq", "rows": ["6 × 5 × 2 = ? cm³"]}]]
  },
  "youdo-3": {
-  "goal": "We find: the volume of the cuboid.",
+  "goal": "We find: the volume of the rectangular prism.",
   "steps": [
    "The bottom layer is 7 m by 5 m: 7 × 5 = 35 cubes.",
    "The solid is 3 m tall. That makes 3 layers.",
@@ -319,7 +319,7 @@
   "answer": "3"
  },
  "ido-0": {
-  "goal": "We find: the volume of the cuboid. We multiply the 3 lengths.",
+  "goal": "We find: the volume of the rectangular prism. We multiply the 3 lengths.",
   "steps": [
    "Look at the top layer: 3 rows of 4 cubes.",
    "1 layer: 4 × 3 = 12 cubes.",
@@ -337,7 +337,7 @@
   "keep": [[{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true, "t": "1 layer: 3 rows of 4"}], [{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true}, {"k": "eq", "rows": ["4 × 3 = 12"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true, "t": "2 layers of 12 cubes"}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = ?"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = 24", "4 × 3 × 2 = 24"], "size": 34}]]
  },
  "wedo-2": {
-  "goal": "We find: all the cuboids with a volume of 24 cm³.",
+  "goal": "We find: all the rectangular prisms with a volume of 24 cm³.",
   "steps": [
    "2 × 3 × 4: 6 × 4 = 24. Yes.",
    "6 × 2 × 2: 12 × 2 = 24. Yes.",
@@ -345,7 +345,7 @@
    "8 × 3 × 1: 24 × 1 = 24. Yes.",
    "So circle 2 × 3 × 4, 6 × 2 × 2 and 8 × 3 × 1."
   ],
-  "why": "Volume is the cubes in 1 layer × the number of layers. Different cuboids can have the same volume.",
+  "why": "Volume is the cubes in 1 layer × the number of layers. Different rectangular prisms can have the same volume.",
   "say": [
    "Find 1 layer.",
    "Multiply by the number of layers."
@@ -356,14 +356,14 @@
    "make": [
     ["Take 24 cubes. Start with 2 × 3 × 4. Build 1 layer: 2 × 3 = 6 cubes.", {"k": "box", "l": 2, "w": 3, "h": 4, "cubes": true, "fill": 1, "labs": ["2", "3", "4"]}],
     ["Build 4 layers. Count in 6s: 6, 12, 18, 24. Did you use all the cubes?", {"k": "box", "l": 2, "w": 3, "h": 4, "cubes": true, "labs": ["2", "3", "4"]}],
-    ["Build the other cuboids the same way. Here is 3 × 3 × 3. Do you need more cubes, or are some left?", {"k": "box", "l": 3, "w": 3, "h": 3, "cubes": true, "labs": ["3", "3", "3"]}]
+    ["Build the other rectangular prisms the same way. Here is 3 × 3 × 3. Do you need more cubes, or are some left?", {"k": "box", "l": 3, "w": 3, "h": 3, "cubes": true, "labs": ["3", "3", "3"]}]
    ],
    "see": [
     ["2 × 3 × 4: 1 layer is 2 × 3 = 6. There are 4 layers: 6 × 4 = 24.", {"k": "box", "l": 2, "w": 3, "h": 4, "cubes": true, "labs": ["2", "3", "4"]}],
     ["6 × 2 × 2: 1 layer is 6 × 2 = 12. There are 2 layers: 12 × 2 = 24.", {"k": "box", "l": 6, "w": 2, "h": 2, "cubes": true, "labs": ["6", "2", "2"]}],
     ["3 × 3 × 3: 1 layer is 3 × 3 = 9. There are 3 layers: 9 × 3 = 27.", {"k": "box", "l": 3, "w": 3, "h": 3, "cubes": true, "labs": ["3", "3", "3"]}],
     ["8 × 3 × 1: 1 layer is 8 × 3 = 24. There is only 1 layer.", {"k": "box", "l": 8, "w": 3, "h": 1, "cubes": true, "labs": ["8", "3", "1"]}],
-    ["So look at the 4 volumes. Circle every cuboid that has 24 cubes.", {"k": "cards", "items": ["2 × 3 × 4", "6 × 2 × 2", "3 × 3 × 3", "8 × 3 × 1"]}]
+    ["So look at the 4 volumes. Circle every rectangular prism that has 24 cubes.", {"k": "cards", "items": ["2 × 3 × 4", "6 × 2 × 2", "3 × 3 × 3", "8 × 3 × 1"]}]
    ]
   }
  },

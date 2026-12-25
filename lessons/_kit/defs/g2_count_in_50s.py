@@ -136,7 +136,7 @@ L = dict(
     tools=["numberline", "coins", "multchart", "pvchart"],
     grade="Grade 2",
     title="Count in 50s",
-    ican="I can count forwards and backwards in 50s.",
+    ican="I can count forward and backward in 50s.",
     ccss="2.NBT.A.2",
     wrm="WRM Year 3 · Autumn Block 1 · Step 14",
     warm_domains=["Add", "Time", "Place value", "More and less"],
@@ -223,8 +223,8 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Counting back turns around</b> (250, 200, 250): red −50 arrows, “Keep going down: 200, 150.”</li><li><b>Each mark is 1 or 10:</b> “Read 2 labels. 200, then 250. Each step is 50.”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is it 150 or 105?” Then drop to the 5s (15) and back to the 50s (150).</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a track marked in 50s on the board.</p>
-<h4>Skip if overloaded</h4><p>Protect: count forwards and backwards in 50s on a track. Leave the ★★★ money and find-the-mistake problems until counting is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50, 100, 150, 200, 250, 300, 350, 400, 450. Shows: counts forwards in 50s and crosses each hundred.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: count forward and backward in 50s on a track. Leave the ★★★ money and find-the-mistake problems until counting is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50, 100, 150, 200, 250, 300, 350, 400, 450. Shows: counts forward in 50s and crosses each hundred.</li></ul>
 <h4>Show call</h4><p>Show 9 boxes of 50 pencils. “How many pencils? How did you count?” (450: 2 boxes make 100, so 8 boxes make 400, and 50 more.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“50 more than ___ is ___.” “50 less than ___ is ___.” “2 fifties make 100.”</p><h4>Support</h4><p>A number line marked in 50s to 1,000 and play 50 dh coins on the tables.</p>""",
@@ -395,11 +395,11 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we count in 50s and fill the track.",
         steps=["Read 50, then 150, 200.", "The box after 50 is 100.", "Jump +50 to fill each box.", "Check: the track ends at 450."],
         tools=[NL50(0, 450, labels=[50, 150, 200, 350, 450], marks=[{"at": v, "show": "?"} for v in (100, 250, 300, 400)])],
-        point="Count forwards in 50s and cross each hundred.",
+        point="Count forward in 50s and cross each hundred.",
         ell="Read the prompt aloud. Point to the first box.",
         tier2="Allow the line marked in 50s.",
         watch="50, 100, 150, 200, 210. Response: “Add 50, not 10.”",
-        reveals="Counts forwards in 50s. Students who skip 150 or 250 need the 2 fifties make 100 track again."),
+        reveals="Counts forward in 50s. Students who skip 150 or 250 need the 2 fifties make 100 track again."),
     _gd(intro="In this problem we find 50 less and 50 more.",
         steps=["50 less than 200: jump back 50: 150.", "50 more than 950: jump forward 50.", "Write 1,000."],
         tools=[NL50(0, 1000, labels=[0, 500, 1000])],
@@ -411,7 +411,7 @@ for p, g in zip(L["exit"], [
 ]): p["guide"] = g
 
 L["warm4"] = WARM4
-L["student_intro"] = "In this lesson we will count forwards and backwards in 50s. 2 fifties make 100."
+L["student_intro"] = "In this lesson we will count forward and backward in 50s. 2 fifties make 100."
 
 
 # ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box

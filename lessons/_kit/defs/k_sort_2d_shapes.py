@@ -42,7 +42,7 @@ W4, WARM = w4([
     dict(q=big("5 − 1 ="), a="4", slide="5 − 1 = ___", strand="Subtract", when="fluency", calc=True),
     dict(q=f'Circle the <b>shorter</b> line.{vis(wlines(200, 110))}', a="the bottom line", slide="Circle the shorter line.", strand="Length", when="last term"),
     dict(q=f'Write the number <b>after</b> 29.{vis(trk([28, 29, None], cell=62, h=58, fs=27))}', a="30", slide="Write the number after 29: 28, 29, ___", strand="Number", when="last month"),
-    dict(q=f'Count backwards.{vis(trk([50, 49, 48, None], cell=62, h=58, fs=27))}', a="47", slide="Count backwards: 50, 49, 48, ___", strand="Counting", when="last week"),
+    dict(q=f'Count backward.{vis(trk([50, 49, 48, None], cell=62, h=58, fs=27))}', a="47", slide="Count backward: 50, 49, 48, ___", strand="Counting", when="last week"),
 ])
 
 L = dict(
@@ -304,7 +304,7 @@ L["warm4_guides"] = [
         watch="Writing 20 or 210. Response: “2 tens and 9, then 3 tens.”", tools=[NT(26, 30, hide=[30], marker=29)],
         support=S(["Show 2 ten frames full and 9 counters.", "Add 1: a new full ten. 3 tens: 30."], ["Draw the track 28, 29, ___.", "Jump on 1: 30."], "“1 more than 29 is 30.”",
                   [NT(26, 30, hide=[30], marker=29), {"k": "bundles", "tens": 2, "ones": 9}])),
-    _gd(intro="In this box we count backwards from 50.", steps=["Say 50, 49, 48.", "1 less each time.", "Write 47."],
+    _gd(intro="In this box we count backward from 50.", steps=["Say 50, 49, 48.", "1 less each time.", "Write 47."],
         point="Counting back, each number is 1 less.", ell="Frame: “50, 49, 48, 47.”", tier2="Point back along a number track.",
         watch="Writing 49 or 57. Response: “Back is 1 less.”", tools=[NT(50, 45, hide=[47], marker=48)],
         support=S(["Show 5 tens.", "Break 1 ten into 10 ones and take 1 away each time: 49, 48, 47."], ["Draw the track 50, 49, 48, ___.", "Jump back 1 box: 47."], "“Back 1 box is 1 less.”",

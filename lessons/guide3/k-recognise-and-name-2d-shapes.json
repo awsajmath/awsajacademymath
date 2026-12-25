@@ -24,6 +24,6 @@
   {"n": 22, "say": "Let's name a long thin shape.", "ask": "What is the name of this shape?", "look_for": {"right": "3 sides · triangle", "mistake": "Circles rectangle because it is long."}},
   {"n": 23, "say": "Laith says this shape is not a square.", "ask": "Is Laith right?", "look_for": {"right": "False. It is a square. It has 4 sides, all the same.", "mistake": "Says true: thinks turning a square changes its name."}},
   {"n": 24, "say": "Let's find the triangles.", "ask": "Which shapes are triangles?", "look_for": {"right": "B and C", "mistake": "Circles A: thinks the pointy house is a triangle."}},
-  {"n": 25, "say": "Let's find a flat shape on a box.", "ask": "What shape is on the front?", "look_for": {"right": "rectangle", "mistake": "Says cuboid: names the box, not the flat front."}},
+  {"n": 25, "say": "Let's find a flat shape on a box.", "ask": "What shape is on the front?", "look_for": {"right": "rectangle", "mistake": "Says rectangular prism: names the box, not the flat front."}},
   {"n": 26, "say": "Let's find a flat shape on a cube.", "ask": "What shape is on the cube?", "look_for": {"right": "square", "mistake": "Says cube: names the solid, not its flat face."}}
  ]}

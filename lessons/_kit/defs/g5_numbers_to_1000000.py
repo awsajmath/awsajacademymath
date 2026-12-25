@@ -2,7 +2,7 @@
 Sources: WRM Year 6 Autumn Block 1 (Place value) Step 1 teaching slides, worksheet, answers and its Guide D teaching
 guide (Curriculum Hub). The places O, T, H, Th, TTh, HTh (each 10 times the place to its right); read a 6-digit number
 from a grouped chart; change one place and say what changes; the 0 placeholder (Majid reads 308,105 as 38,105); the
-value of a digit; partition in place order and out of order (2,000 + 8 + 60,000 + 500 + 700,000). Words come in Step 3.
+value of a digit; break apart in place order and out of order (2,000 + 8 + 60,000 + 500 + 700,000). Words come in Step 3.
 Simplified for Grade 5 (SPED / ELL). Test formats practised: 4-option multiple choice, circle all that apply,
 True / False, compare with &lt; &gt;, "Explain". Year build yb78."""
 from defs._yb78 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, pvc, pwl, gat,
@@ -22,7 +22,7 @@ L = dict(
     tools=["pvchart", "partwhole", "numberline", "grid"],
     grade="Grade 5",
     title="Numbers to 1,000,000",
-    ican="I can read, show and partition numbers to 1,000,000 and say the value of each digit.",
+    ican="I can read, show and break apart numbers to 1,000,000 and say the value of each digit.",
     ccss="5.NBT.A.1, 4.NBT.A.2",
     wrm="WRM Year 6 · Autumn Block 1 · Step 1",
     prereq=[
@@ -40,7 +40,7 @@ L = dict(
     ido=[
         dict(prompt="Write the number shown.", svg=pvc(512407, C6, group=True), work=fr(bx("512,407")), a="512,407",
              notes="Thousands group: 5 hundreds, 1 ten, 2 ones = 512 thousand. Ones group: 4 hundreds, 0 tens, 7 ones = 407."),
-        dict(prompt="Partition 503,962.", svg=pvc(503962, C6, mode="digits", vals=True), work=fr("503,962 = 500,000 + {B} + 900 + 60 + 2"),
+        dict(prompt="Break apart 503,962.", svg=pvc(503962, C6, mode="digits", vals=True), work=fr("503,962 = 500,000 + {B} + 900 + 60 + 2"),
              a="3,000", notes="Each digit times its place. The ten thousands are empty, so there is no ten thousands part."),
     ],
     wedo=[
@@ -55,7 +55,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Write the number shown.", svg=pvc(430562, C6, group=True), work=fr(bx("430,562")), a="430,562"),
         dict(stars=1, prompt="Write the value of the 9 in 591,036.", work=fr(bx("90,000")), a="90,000"),
-        dict(stars=1, prompt="Partition 352,140.", svg=expand(352140, per=2)[0], work="", calc=False, a="300,000 + 50,000 + 2,000 + 100 + 40"),
+        dict(stars=1, prompt="Break apart 352,140.", svg=expand(352140, per=2)[0], work="", calc=False, a="300,000 + 50,000 + 2,000 + 100 + 40"),
         dict(stars=2, prompt="Circle all the numbers with a 4 worth 40,000.", work=choices(["142,300", "41,230", "400,123", "324,001"]),
              a="142,300 and 41,230"),
         dict(stars=2, prompt="Write &lt; or &gt;.", work=fr("409,999 {B} 410,000"), a="&lt;"),
@@ -69,7 +69,7 @@ L = dict(
         dict(wide=True, prompt="Complete.", work=fr("604,821 = 600,000 + {B} + {B} + 20 + 1"), a="4,000 and 800"),
     ],
 )
-L["student_intro"] = "In this lesson we will read and partition numbers to 1,000,000. We say the value of each digit."
+L["student_intro"] = "In this lesson we will read and break apart numbers to 1,000,000. We say the value of each digit."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, fraction strips for box 2, a right-angle checker for box 3 and a tenths strip for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 1 · Step 1 · Numbers to 1,000,000"
@@ -81,24 +81,24 @@ L["guide"] = guide(
     avoid="Number words (Step 3); 7-digit numbers (Step 2).",
     strands=["multiply (fluency)", "fractions (last term)", "angles (last term)", "decimals (last term)"],
     checks=["31,043 from a chart.", "42,305 = 40,000 + 2,000 + 300 + 5.", "The 3 in 42,305 is 300."],
-    gate="if students cannot draw or read 31,043 and partition 42,305, reteach 5-digit place value first (instructional assistant pre-teach).",
+    gate="if students cannot draw or read 31,043 and break apart 42,305, reteach 5-digit place value first (instructional assistant pre-teach).",
     vocab=[("place value", "what a digit is worth in its place"), ("placeholder", "a 0 that holds an empty place"), ("partition", "split into parts")],
     words=["“Which place is this? What is each counter worth here?”", "“Read it from the biggest place.”", "“The place is empty: what do we write?”"],
-    routine="Build it, read it in groups, say a digit's value, partition, check the 0s.",
-    route=["Read 512,407 from the grouped chart.", "Partition 503,962.", "We Do 1, partly worked: the 2 groups are read; students write 326,158.", "Majid forgets the 0.", "Add 2 thousands.",
+    routine="Build it, read it in groups, say a digit's value, break apart, check the 0s.",
+    route=["Read 512,407 from the grouped chart.", "Break apart 503,962.", "We Do 1, partly worked: the 2 groups are read; students write 326,158.", "Majid forgets the 0.", "Add 2 thousands.",
            "Parts out of order: 762,508.", "Value of the 6."],
     ido_watch=["<b>Reads 51,247:</b> “Count every place, even empty ones.”", "<b>Writes 40,000 for the 4:</b> “Which place is the 4 in?”"],
-    talk="Partner A builds a number, partner B partitions it; then swap.",
+    talk="Partner A builds a number, partner B breaks it apart; then swap.",
     wedo_watch=["<b>Agrees with Majid:</b> “Is the 3 worth 300,000 or 30,000?”", "<b>Adds the parts in the order given and loses track:</b> “Put each part in the chart first.”"],
     stuck="Write each part in the grouped chart, one digit per place, then read the number.",
     indep="Check every student's first ★ problem within 2 minutes. Grouped charts and counters on the tables.",
-    skip="Protect: read, value of a digit, standard partition. Leave the out-of-order True or False and the Explain until the chart is secure.",
-    exits=["400,000. Shows: value of a digit by place.", "4,000 and 800. Shows: partition by place."],
+    skip="Protect: read, value of a digit, standard way to break apart. Leave the out-of-order True or False and the Explain until the chart is secure.",
+    exits=["400,000. Shows: value of a digit by place.", "4,000 and 800. Shows: break apart by place."],
     show="Show a chart with an empty ten thousands place. “What number is this? Why must we write a 0?”",
     stems="“The value of the ___ in ___ is ___.” “The place is empty, so I write 0.” “Each place is 10 times the place to its right.”",
     support="A grouped place value chart, counters, a Gattegno chart, mini whiteboards.",
 )
-L["learn_guide"] = gd(intro="In this part we learn 3 words: place value, placeholder, partition.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: place value, placeholder, break apart.",
                       point="Each place is 10 times the place to its right, so the same digit 7 is 70,000 in one place and 7,000 in the next.",
                       ell="Point to each place and say it. Students echo. Arabic support on the vocab card.",
                       student="“The value of the 7 in 371,250 is 70,000.” Choral, partner, on your own.",
@@ -119,7 +119,7 @@ attach(L, {
         N("In this problem we read a 6-digit number.", "Thousands group 512, ones group 407: 512,407. The tens are empty: 0.",
           ["Count the thousands group: 512.", "Say “thousand”.", "Count the ones group: 407.", "Write 512,407."], "Point to each group.",
           "Cover one group.", "Writing 512,47. Response: “Every place needs a digit.”", say="“Start from the biggest place.”", tools=[PVT(512407, C6)]),
-        N("In this problem we partition.", "Each digit times its place: 500,000 + 3,000 + 900 + 60 + 2. No ten thousands part.",
+        N("In this problem we break apart.", "Each digit times its place: 500,000 + 3,000 + 900 + 60 + 2. No ten thousands part.",
           ["Read the values under the chart.", "The 3 is in the thousands: 3,000.", "Skip the 0."], "Frame: “The ___ is worth ___.”",
           "Values written under the digits.", "Writing 30,000. Response: “Which place is the 3 in?”", student="“We skip the empty place.”", tools=[PVT(503962, C6)]),
     ],
@@ -139,7 +139,7 @@ attach(L, {
           "Frame: “___ thousand, ___.”", "Cover a group.", "Writing 43,562. Response: “The thousands are empty: 0.”", tell="“Count every place.”", tools=[PVT(430562, C6)]),
         N("In this problem we find a value.", "The 9 is in the ten thousands: 90,000.", ["Find the 9.", "Count its place.", "Write the value."],
           "Frame: “The 9 is worth ___.”", "Chart.", "Writing 9,000. Response: “Count from the right.”", tell="“Find the place first.”", tools=[PVT(591036, C6)]),
-        N("In this problem we partition.", "300,000 + 50,000 + 2,000 + 100 + 40. No ones part.", ["Chart.", "Write each value.", "Skip the 0."],
+        N("In this problem we break apart.", "300,000 + 50,000 + 2,000 + 100 + 40. No ones part.", ["Chart.", "Write each value.", "Skip the 0."],
           "Frame: “The ___ is worth ___.”", "Values under a chart.", "Writing a part for the 0. Response: “0 ones is no part.”", tell="“One part for each digit that is not 0.”",
           tools=[PVT(352140, C6)]),
         N("In this problem we find a 4 worth 40,000.", "40,000 means a 4 in the ten thousands, 5th from the right: 142,300 and 41,230.",
@@ -148,13 +148,13 @@ attach(L, {
         N("In this problem we compare.", "Compare from the biggest place: both 4 HTh; 0 TTh vs 1 TTh. 409,999 &lt; 410,000.", ["Line up the places.", "Find the first different digit.", "Write &lt;."],
           "Frame: “___ is less than ___.”", "Both in charts.", "Writing &gt; because of the 9s. Response: “Look at the biggest place first.”",
           tell="“Start at the biggest place.”", tools=[PVT(410000, C6)]),
-        N("In this problem we partition 1 million.", "1,000,000 = 10 hundred thousands. 900,000 is 9 of them, so 1 more: 100,000.", ["Count in hundred thousands.", "9 + 1 = 10.", "100,000."],
+        N("In this problem we break apart 1 million.", "1,000,000 = 10 hundred thousands. 900,000 is 9 of them, so 1 more: 100,000.", ["Count in hundred thousands.", "9 + 1 = 10.", "100,000."],
           "Frame: “900,000 + ___ = 1,000,000.”", "Number line in 100,000s.", "Writing 10,000. Response: “Count in hundred thousands.”",
           tell="“Count in 100,000s.”", tools=[{"k": "partwhole", "whole": 1000000, "parts": [900000, 100000]}]),
         N("In this problem the parts are out of order.", "300,000 + 5,000 + 40 + 7: 3 HTh, 0 TTh, 5 Th, 0 H, 4 T, 7 O = 305,047. True.",
           ["Write each part in a chart.", "Read the number.", "Circle True."], "Frame: “It is true because ___.”", "Chart.",
           "Circling False because of the order. Response: “Does the order matter when we add?”", tell="“Put each part in its place.”",
-          reveals="Partition out of order. Skip if overloaded.", tools=[PVT(305047, C6)]),
+          reveals="Break apart out of order. Skip if overloaded.", tools=[PVT(305047, C6)]),
         N("In this problem we explain.", "The 7 is in the ten thousands in 274,815 (70,000) and in the thousands in 27,481 (7,000).",
           ["Find each 7.", "Name each place.", "Write the reason."], "Frame: “The 7 is in a different ___.”", "Two charts.",
           "Saying “the numbers are different”. Response: “Use the word place.”", tell="“Use the word place.”", tools=[PVT(274815, C6)]),
@@ -162,8 +162,8 @@ attach(L, {
     "exit": [
         N("In this problem we find a value.", "The 4 is in the hundred thousands: 400,000.", ["Find the place.", "Write the value."], "Read the question aloud.",
           "Read aloud; no prompting.", "Writing 40,000. Note it.", reveals="Value of a digit from its place.", tools=[{"k": "pvchart", "digits": 472692, "show": "hidden", "cols": ["HTh", "TTh", "Th", "H", "T", "O"]}]),
-        N("In this problem we partition.", "604,821 = 600,000 + 4,000 + 800 + 20 + 1.", ["Find the thousands and hundreds.", "Write the values."], "Read aloud.",
-          "Read aloud.", "Writing 4 and 8. Note it.", reveals="Partition by place.", tools=[{"k": "pvchart", "digits": 604821, "show": "hidden", "cols": ["HTh", "TTh", "Th", "H", "T", "O"]}, {"k": "partwhole", "whole": 604821, "parts": [600000, 4000, 800, 21]}]),
+        N("In this problem we break apart.", "604,821 = 600,000 + 4,000 + 800 + 20 + 1.", ["Find the thousands and hundreds.", "Write the values."], "Read aloud.",
+          "Read aloud.", "Writing 4 and 8. Note it.", reveals="Break apart by place.", tools=[{"k": "pvchart", "digits": 604821, "show": "hidden", "cols": ["HTh", "TTh", "Th", "H", "T", "O"]}, {"k": "partwhole", "whole": 604821, "parts": [600000, 4000, 800, 21]}]),
     ],
 })
 
@@ -369,11 +369,11 @@ for _i, _n in ((1, 274031), (2, 605280)):
                      watch=f"Dropping a 0. Response: “Is every place filled? Count 6 digits.”",
                      stuck="Reteach the prerequisite: an empty place needs a 0. Build 305 with counters and write it.", tools=[PVT(_n, C6)]),
                 _s, best=_b, tools=_t, at=_i)
-set_stars(L["youdo"][3], 2)     # the value of the 9 and the partition follow as ★★
+set_stars(L["youdo"][3], 2)     # the value of the 9 and the way to break apart follow as ★★
 set_stars(L["youdo"][4], 2)
 _V = "Reteach the prerequisite: the value of a digit. Build 42,305 with counters and point to each column: “The 3 is in the hundreds, so it is 300.”"
 _R = "Reteach the prerequisite: read a 5-digit number in 2 groups. Build 31,043 with counters: 31 thousand, 43."
-_P = "Reteach the prerequisite: partition a 5-digit number. Write 42,305 in a chart and write the value under each digit."
+_P = "Reteach the prerequisite: break apart a 5-digit number. Write 42,305 in a chart and write the value under each digit."
 _Z = "Reteach the prerequisite: an empty place needs a 0. Build 308 with counters: no tens, so write 0."
 fill_teacher(L, {
     "prereq": [("“Count each place. What do we write for an empty place?”", None), ("“Which place is the 2 in? What is it worth?”", _V), ("“Which place is the 3 in?”", "Reteach the prerequisite: the places O, T, H. Build 305 with base 10 and name each place.")],

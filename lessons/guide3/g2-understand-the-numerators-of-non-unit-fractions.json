@@ -21,7 +21,7 @@
   {"n": 19, "say": "A non-unit fraction has a top number more than 1.", "ask": "Which fractions are non-unit fractions?", "look_for": {"right": "4/7, 3/10 and 6/9", "mistake": "Circles 1/9: looks at the big bottom number."}},
   {"n": 20, "say": "Count all the parts in the whole shape.", "ask": "Which fraction is shaded?", "look_for": {"right": "3/8", "mistake": "Circles 3/5: uses the white parts as the bottom number."}},
   {"n": 21, "say": "Let's check your You Do answers.", "ask": "Which fraction is shaded in problem 6?", "look_for": {"right": "1: 5 out of 8 · 2: 2/5 · 3: 4 and 3 · 4: Any 2 of the 5 parts shaded in each shape. · 5: 4/7 , 3/10 and 6/9 · 6: 3/8", "mistake": "Circles 3/5 for 6: uses the white parts as the bottom number."}},
-  {"n": 22, "say": "Work alone, then tick how you feel.", "ask": "What fraction is shaded?", "look_for": {"right": "1: 5 sevenths · 2: 5", "mistake": "Writes 5 halves: shaded over white."}},
+  {"n": 22, "say": "Work alone, then check how you feel.", "ask": "What fraction is shaded?", "look_for": {"right": "1: 5 sevenths · 2: 5", "mistake": "Writes 5 halves: shaded over white."}},
   {"n": 23, "say": "Count the shaded parts, then all the parts.", "ask": "What fraction is shaded?", "look_for": {"right": "4/9", "mistake": "Writes 5/9: counts the white parts."}},
   {"n": 24, "say": "Count all the parts in the whole bar.", "ask": "What was Reem's mistake?", "look_for": {"right": "Reem counted the parts not shaded. The denominator is all 8 parts.", "mistake": "Agrees with Reem: thinks 3/5 is right."}}
  ]}

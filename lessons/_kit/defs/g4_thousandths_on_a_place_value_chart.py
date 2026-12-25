@@ -47,7 +47,7 @@ L = dict(
     wedo=[
         dict(prompt="Count the thousandths. Complete.", svg=pvd([0, 0, 0, 10], cw=100, r=19, per=5),
              work=frs("10 thousandths = {B} hundredth", "The number is {B}"), a="1. 0.01 (or 0.010)."),
-        dict(prompt="Partition 0.016. Complete.", work=frs("0.016 = 0.01 + {B}", "0.016 = {B} thousandths"), a="0.006. 16 thousandths."),
+        dict(prompt="Break apart 0.016. Complete.", work=frs("0.016 = 0.01 + {B}", "0.016 = {B} thousandths"), a="0.006. 16 thousandths."),
         dict(prompt="Ebtisam writes 45 thousandths as 0.0045. Is Ebtisam right?", svg=svg.speech("Ebtisam", "45 thousandths|is 0.0045", 170),
              work=yes_no() + fr("The number is {B}"), a="No. 0.045 (4 hundredths and 5 thousandths)."),
         dict(prompt="Draw counters to show 0.508.", svg=pvd(["", "", "", ""], mode="blank", cw=100), work="",
@@ -58,7 +58,7 @@ L = dict(
         dict(stars=1, prompt="Write the number: 5 tenths and 7 thousandths.", work=fr("The number is {B}"), a="0.507"),
         dict(stars=1, prompt="Write 1.057 in the chart. One digit in each column.", svg=pvrows([], blank_rows=1, cw=100), work="",
              a="Ones 1, tenths 0, hundredths 5, thousandths 7"),
-        dict(stars=2, prompt="Partition 0.235 in 2 ways. Complete.", work=frs("0.235 = 0.2 + 0.03 + {B}", "0.235 = 0.2 + {B} + 0.015"),
+        dict(stars=2, prompt="Break apart 0.235 in 2 ways. Complete.", work=frs("0.235 = 0.2 + 0.03 + {B}", "0.235 = 0.2 + {B} + 0.015"),
              a="0.005. 0.02."),
         dict(stars=2, prompt="Circle all the numbers with 4 thousandths.", work=choices(["0.004", "0.4", "1.024", "0.040", "3.104"]),
              a="0.004, 1.024 and 3.104"),
@@ -73,7 +73,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Write the number: 6 tenths and 3 thousandths.", work=fr("The number is {B}"), a="0.603"),
-        dict(wide=True, prompt="Partition 0.348 in 2 ways. Complete.", work=frs("0.348 = 0.3 + {B} + {B}", "0.348 = 0.3 + 0.03 + {B}"),
+        dict(wide=True, prompt="Break apart 0.348 in 2 ways. Complete.", work=frs("0.348 = 0.3 + {B} + {B}", "0.348 = 0.3 + 0.03 + {B}"),
              a="0.04 + 0.008. 0.018."),
     ],
 )
@@ -88,7 +88,7 @@ L["guide"] = {
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts (fluency), hundredths as decimals (last week), unit fraction of an amount (last month), subtract across zeros (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>The chart shows 0.42.</li><li>1 tenth = 10 hundredths.</li><li>The 7 in 3.07 is 0.07.</li></ul>
 <div class="dnm"><b>Gate:</b> if students think 0.2 is less than 0.15, stop: build 0.2 = 0.20 on the chart first.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>thousandth</b> = 1 of 1,000 equal parts: 0.001</li><li><b>column</b> = each place on the chart</li><li><b>partition</b> = split a number into parts</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>thousandth</b> = 1 of 1,000 equal parts: 0.001</li><li><b>column</b> = each place on the chart</li><li><b>break apart</b> = split a number into parts</li></ul>
 <h4>Teacher words</h4><ul><li>“How many thousandths make 1 hundredth?”</li><li>“What do you write when a column is empty?”</li></ul>
 <h4>Routine</h4><p>Build it on the chart → count each column → write one digit per column → 0 for an empty column → read it.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Read 1.246 column by column.</li><li>3.102: the hundredths column is empty, so write 0.</li></ol>
@@ -97,13 +97,13 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>0.0045 for 45 thousandths:</b> “Put 45 thousandths on the chart: 4 hundredths and 5 thousandths. 0.045.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Charts and counters on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: read a chart, write numbers with an empty column. Leave the digit cards (★★★) until reading is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 tenths and 3 thousandths = 0.603: placeholder zero.</li><li>0.348 partitioned 2 ways: flexible partitioning.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 tenths and 3 thousandths = 0.603: placeholder zero.</li><li>0.348 broken apart 2 ways: breaking apart in different ways.</li></ul>
 <h4>Show call</h4><p>Show Ebtisam's “45 thousandths is 0.0045.” “Do you agree? Explain.” (No: 0.045.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ ones, ___ tenths, ___ hundredths and ___ thousandths.” “The column is empty, so I write a 0.”</p><h4>Support</h4><p>Place value chart to thousandths, counters (1, 0.1, 0.01, 0.001).</p>""",
 }
 L["warm_guide"] = warm_guide("Multiplication chart for box 1; place value chart for box 2; bar model for box 3; place value counters for box 4.")
-L["learn_guide"] = _gd(intro="In this part we learn 3 words: thousandth, column and partition.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: thousandth, column and break apart.",
                        point="Each column is worth 10 of the column on its right: 10 thousandths make 1 hundredth.",
                        ell="Say “thousandth” and “thousand” slowly with the value: “one thousandth, zero point zero zero one.”",
                        student="“There are 1 one, 2 tenths, 4 hundredths and 6 thousandths. The number is 1.246.”",
@@ -136,7 +136,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we exchange thousandths.", point="10 thousandths = 1 hundredth, so the chart shows 0.010 = 0.01.",
         say="“We have 10 thousandths. Can we exchange?”", ell="Frame: “10 thousandths make 1 hundredth.”",
         tier2="Exchange ten 0.001 counters for one 0.01 counter.", watch="Writing 0.10. Response: “Exchange to the next column only: hundredths.”", tools=[PV("0.010")]),
-    _gd(intro="In this problem we partition 0.016.", point="0.016 = 0.01 + 0.006, and 1 hundredth = 10 thousandths, so 0.016 is 16 thousandths.",
+    _gd(intro="In this problem we break apart 0.016.", point="0.016 = 0.01 + 0.006, and 1 hundredth = 10 thousandths, so 0.016 is 16 thousandths.",
         say="“How many thousandths is 1 hundredth?”", ell="Frame: “0.016 is ___ thousandths.”", tier2="Exchange the 0.01 counter and count all the thousandths.",
         watch="Writing 0.6. Response: “6 thousandths is 0.006.”", tools=[PV("0.016")]),
     _gd(intro="In this problem we check Ebtisam's number.", point="45 thousandths = 4 hundredths and 5 thousandths = 0.045. The last digit is in the thousandths.",
@@ -160,8 +160,8 @@ for p, g in zip(L["youdo"], [
         steps="1. Find the point. 2. The digit before it goes in Ones. 3. Write the digits after it in order.",
         tell="“The 0 goes in the chart too.”", ell="Frame: “The ___ goes in the ___ column.”", tier2="Say each column name as you write.",
         watch="Leaving tenths empty. Response: “0 is a digit. Write it.”", tools=[PV("1.057")]),
-    _gd(intro="In this problem we partition 0.235 in 2 ways.", point="★★ 0.2 + 0.03 + 0.005. Change 1 hundredth into 10 thousandths: 0.2 + 0.02 + 0.015.",
-        steps="1. Partition by column. 2. Then take 1 hundredth away. 3. Add 10 thousandths to the 5.",
+    _gd(intro="In this problem we break apart 0.235 in 2 ways.", point="★★ 0.2 + 0.03 + 0.005. Change 1 hundredth into 10 thousandths: 0.2 + 0.02 + 0.015.",
+        steps="1. Break apart by column. 2. Then take 1 hundredth away. 3. Add 10 thousandths to the 5.",
         tell="“Check: add your parts. Is it 0.235?”", ell="Frame: “0.235 = ___ + ___ + ___.”", tier2="Exchange a 0.01 counter for ten 0.001 counters.",
         watch="Writing 0.03 again in line 2. Response: “Add 0.2 + 0.03 + 0.015. Is it 0.235?”", tools=[PV("0.235")]),
     _gd(intro="In this problem we circle all the numbers with 4 thousandths.", point="★★ The 4 must be in the third place after the point: 0.004, 1.024, 3.104.",
@@ -184,7 +184,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we write a number from words.", point="6 tenths, 0 hundredths, 3 thousandths = 0.603.", reveals="Placeholder zero in an empty column.",
         ell="Read it aloud.", tier2="Allow a chart.", watch="Writing 0.63. Note it; reteach the empty column."),
-    _gd(intro="In this problem we partition 0.348 in 2 ways.", point="0.3 + 0.04 + 0.008, or 0.3 + 0.03 + 0.018.", reveals="Flexible partitioning to 3 places.",
+    _gd(intro="In this problem we break apart 0.348 in 2 ways.", point="0.3 + 0.04 + 0.008, or 0.3 + 0.03 + 0.018.", reveals="Breaking apart in different ways to 3 places.",
         ell="Read it aloud. Point to the boxes.", tier2="Allow counters.", watch="Writing 0.008 in line 2. Note it; reteach the exchange."),
 ]): p["guide"] = g
 big_boxes(L)

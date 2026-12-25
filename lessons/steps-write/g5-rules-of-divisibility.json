@@ -481,14 +481,14 @@
   "fill": [null, "Yes", "No"]
  },
  "wedo-3": {
-  "goal": "We decide: which boxes get a tick for 36 and 93?",
+  "goal": "We decide: which boxes get a check mark for 36 and 93?",
   "steps": [
-   "36: 3 + 6 = 9. 9 is divisible by 3. Tick ÷ 3.",
-   "93: 9 + 3 = 12. 12 is divisible by 3. Tick ÷ 3.",
-   "36 ÷ 4 = 9. Tick ÷ 4 for 36.",
-   "93 ÷ 4 = 23 r 1. 93 gets no tick for ÷ 4.",
+   "36: 3 + 6 = 9. 9 is divisible by 3. Check ÷ 3.",
+   "93: 9 + 3 = 12. 12 is divisible by 3. Check ÷ 3.",
+   "36 ÷ 4 = 9. Check ÷ 4 for 36.",
+   "93 ÷ 4 = 23 r 1. 93 gets no tick mark for ÷ 4.",
    "÷ 12 needs both ÷ 3 and ÷ 4.",
-   "So 36 gets 3 ticks: ÷ 3, ÷ 4, ÷ 12. 93 gets 1 tick: ÷ 3."
+   "So 36 gets 3 tick marks: ÷ 3, ÷ 4, ÷ 12. 93 gets 1 tick mark: ÷ 3."
   ],
   "why": "12 = 3 × 4. A number is divisible by 12 when it is divisible by 3 and by 4.",
   "say": [
@@ -513,7 +513,7 @@
     ["÷ 4: try to share 36 and 93 into 4 equal parts. How many in each part?", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "36", "n": [4, 9, "?"]}, {"lab": "93", "n": [4, 23.25, "?"]}]}]],
     ["36 makes 4 parts of 9. 93 makes 4 parts of 23, and 1 is left over.", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "36", "n": [4, 9, "9"]}, {"lab": "93", "parts": [[23, "23"], [23, "23"], [23, "23"], [23, "23"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}]],
     ["÷ 12 needs ÷ 3 and ÷ 4. Look along each row.", {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]}],
-    ["So put a tick in each box that works.", {"k": "own", "marks": []}]
+    ["So put a check mark in each box that works.", {"k": "own", "marks": []}]
    ],
    "write": [
     [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["3 + 6 = ?", "9 + 3 = ?"]}],
@@ -594,14 +594,14 @@
   }
  },
  "youdo-4": {
-  "goal": "We decide: which boxes get a tick for 84, 156 and 448?",
+  "goal": "We decide: which boxes get a check mark for 84, 156 and 448?",
   "steps": [
    "The digit sums are 12, 12 and 16.",
-   "12 ÷ 3 = 4. 84 and 156 get a tick for ÷ 3.",
-   "16 ÷ 3 = 5 r 1. 448 gets no tick for ÷ 3.",
+   "12 ÷ 3 = 4. 84 and 156 get a tick mark for ÷ 3.",
+   "16 ÷ 3 = 5 r 1. 448 gets no tick mark for ÷ 3.",
    "Halve two times: 84, 42, 21. 156, 78, 39. 448, 224, 112.",
-   "No halves are left over. All 3 numbers get a tick for ÷ 4.",
-   "So 84 and 156 get 3 ticks: ÷ 3, ÷ 4, ÷ 12. 448 gets 1 tick: ÷ 4."
+   "No halves are left over. All 3 numbers get a tick mark for ÷ 4.",
+   "So 84 and 156 get 3 tick marks: ÷ 3, ÷ 4, ÷ 12. 448 gets 1 tick mark: ÷ 4."
   ],
   "why": "12 = 3 × 4. A number is divisible by 12 when it is divisible by 3 and by 4.",
   "say": [
@@ -626,7 +626,7 @@
     ["÷ 4: halve each number. Then halve again.", [{"k": "own", "marks": [["path", "M230,54 H326 V204 H230 Z", "r"]], "h": 160}, {"k": "tab", "head": ["Number", "half", "half again"], "rows": [["84", "?", "?"], ["156", "?", "?"], ["448", "?", "?"]], "first": true}]],
     ["Look at the halves. Is every number a whole number?", [{"k": "own", "marks": [["path", "M230,54 H326 V204 H230 Z", "r"]], "h": 160}, {"k": "tab", "head": ["Number", "half", "half again"], "rows": [["84", "42", "21"], ["156", "78", "39"], ["448", "224", "112"]], "first": true}]],
     ["÷ 12 needs ÷ 3 and ÷ 4. Look along each row.", {"k": "own", "marks": [["path", "M326,54 H422 V204 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"], ["arrow", 150, 194, 320, 194, "p"]]}],
-    ["So put a tick in each box that works.", {"k": "own", "marks": []}]
+    ["So put a check mark in each box that works.", {"k": "own", "marks": []}]
    ],
    "write": [
     [{"k": "own", "marks": [["path", "M134,54 H230 V204 H134 Z", "r"]], "h": 160}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "pts": [[12, "12", "r"], [16, "16", "r"]]}],
@@ -696,14 +696,14 @@
   "ask": "Is it true or false? Circle. // Every number divisible by 3 is divisible by 6. {True|*False}"
  },
  "youdo-9": {
-  "goal": "We decide: which boxes get a tick for 48 and 69?",
+  "goal": "We decide: which boxes get a check mark for 48 and 69?",
   "steps": [
-   "48: 4 + 8 = 12. 12 is divisible by 3. Tick ÷ 3.",
-   "69: 6 + 9 = 15. 15 is divisible by 3. Tick ÷ 3.",
-   "48 ÷ 4 = 12. Tick ÷ 4 for 48.",
-   "69 ÷ 4 = 17 r 1. 69 gets no tick for ÷ 4.",
+   "48: 4 + 8 = 12. 12 is divisible by 3. Check ÷ 3.",
+   "69: 6 + 9 = 15. 15 is divisible by 3. Check ÷ 3.",
+   "48 ÷ 4 = 12. Check ÷ 4 for 48.",
+   "69 ÷ 4 = 17 r 1. 69 gets no tick mark for ÷ 4.",
    "÷ 12 needs both ÷ 3 and ÷ 4.",
-   "So 48 gets 3 ticks: ÷ 3, ÷ 4, ÷ 12. 69 gets 1 tick: ÷ 3."
+   "So 48 gets 3 tick marks: ÷ 3, ÷ 4, ÷ 12. 69 gets 1 tick mark: ÷ 3."
   ],
   "why": "12 = 3 × 4. A number is divisible by 12 when it is divisible by 3 and by 4.",
   "say": [
@@ -712,6 +712,6 @@
    "÷ 12 needs both."
   ],
   "answer": "48: ÷ 3, ÷ 4 and ÷ 12. 69: only ÷ 3.",
-  "pic": {"fp": "2v5g0l", "make": [["Take 48 counters. Make 3 equal rows. Do any counters stay?", {"k": "arr", "r": 3, "c": 16, "as": "dot", "side": "3 rows"}], ["Now make 4 equal rows with the 48 counters. Do any stay?", {"k": "arr", "r": 4, "c": 12, "as": "dot", "side": "4 rows"}], ["Now start 12 equal groups with the 48 counters. Put 4 in each. Do they fit?", {"k": "grp", "n": 12, "each": 4, "done": 4}], ["Take 69 counters. Make 3 equal rows. Do any stay?", {"k": "arr", "r": 3, "c": 23, "as": "dot", "side": "3 rows"}], ["Now make 4 equal rows with the 69 counters. Do any stay? Look below the rows.", [{"k": "arr", "r": 4, "c": 17, "as": "dot", "side": "4 rows"}, {"k": "arr", "r": 1, "c": 1, "as": "dot"}]]], "see": [["Look at the table. We test 48 and 69 for ÷ 3, ÷ 4 and ÷ 12.", {"k": "own", "marks": []}], ["÷ 3: add the digits of each number.", [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["4 + 8 = ?", "6 + 9 = ?"]}]], ["The digit sums are 12 and 15. Do jumps of 3 land on 12? On 15?", [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [12, 15]}]], ["÷ 4: try to share 48 and 69 into 4 equal parts. How many in each part?", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "?"]}, {"lab": "69", "n": [4, 17.25, "?"]}]}]], ["48 makes 4 parts of 12. 69 makes 4 parts of 17, and 1 is left over.", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "12"]}, {"lab": "69", "parts": [[17, "17"], [17, "17"], [17, "17"], [17, "17"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}]], ["÷ 12 needs ÷ 3 and ÷ 4. Look along each row.", {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]}], ["So put a tick in each box that works.", {"k": "own", "marks": []}]], "write": [[{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["4 + 8 = ?", "6 + 9 = ?"]}], [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [12, 15]}], [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "12"]}, {"lab": "69", "parts": [[17, "17"], [17, "17"], [17, "17"], [17, "17"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}], [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "12"]}, {"lab": "69", "parts": [[17, "17"], [17, "17"], [17, "17"], [17, "17"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}], {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]}, {"k": "own", "marks": [["path", "M169,80 l9,10 l18,-22", "b"], ["path", "M265,80 l9,10 l18,-22", "b"], ["path", "M361,80 l9,10 l18,-22", "b"], ["path", "M169,130 l9,10 l18,-22", "b"]]}]}
+  "pic": {"fp": "2v5g0l", "make": [["Take 48 counters. Make 3 equal rows. Do any counters stay?", {"k": "arr", "r": 3, "c": 16, "as": "dot", "side": "3 rows"}], ["Now make 4 equal rows with the 48 counters. Do any stay?", {"k": "arr", "r": 4, "c": 12, "as": "dot", "side": "4 rows"}], ["Now start 12 equal groups with the 48 counters. Put 4 in each. Do they fit?", {"k": "grp", "n": 12, "each": 4, "done": 4}], ["Take 69 counters. Make 3 equal rows. Do any stay?", {"k": "arr", "r": 3, "c": 23, "as": "dot", "side": "3 rows"}], ["Now make 4 equal rows with the 69 counters. Do any stay? Look below the rows.", [{"k": "arr", "r": 4, "c": 17, "as": "dot", "side": "4 rows"}, {"k": "arr", "r": 1, "c": 1, "as": "dot"}]]], "see": [["Look at the table. We test 48 and 69 for ÷ 3, ÷ 4 and ÷ 12.", {"k": "own", "marks": []}], ["÷ 3: add the digits of each number.", [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["4 + 8 = ?", "6 + 9 = ?"]}]], ["The digit sums are 12 and 15. Do jumps of 3 land on 12? On 15?", [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [12, 15]}]], ["÷ 4: try to share 48 and 69 into 4 equal parts. How many in each part?", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "?"]}, {"lab": "69", "n": [4, 17.25, "?"]}]}]], ["48 makes 4 parts of 12. 69 makes 4 parts of 17, and 1 is left over.", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "12"]}, {"lab": "69", "parts": [[17, "17"], [17, "17"], [17, "17"], [17, "17"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}]], ["÷ 12 needs ÷ 3 and ÷ 4. Look along each row.", {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]}], ["So put a check mark in each box that works.", {"k": "own", "marks": []}]], "write": [[{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["4 + 8 = ?", "6 + 9 = ?"]}], [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [12, 15]}], [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "12"]}, {"lab": "69", "parts": [[17, "17"], [17, "17"], [17, "17"], [17, "17"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}], [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "12"]}, {"lab": "69", "parts": [[17, "17"], [17, "17"], [17, "17"], [17, "17"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}], {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]}, {"k": "own", "marks": [["path", "M169,80 l9,10 l18,-22", "b"], ["path", "M265,80 l9,10 l18,-22", "b"], ["path", "M361,80 l9,10 l18,-22", "b"], ["path", "M169,130 l9,10 l18,-22", "b"]]}]}
  }
 }

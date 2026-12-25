@@ -383,7 +383,7 @@
   "answer": "No. 180 = 18 tens."
  },
  "youdo-8": {
-  "goal": "We find: 2 new ways to partition 352.",
+  "goal": "We find: 2 new ways to break apart 352.",
   "steps": [
    "Start: 352 = 300 + 50 + 2.",
    "Exchange 1 hundred for 10 tens. How much is each part?",

@@ -1,5 +1,5 @@
 """Shared helpers for year batch yb54 (G4 W23 estimate area, cubic centimetres; G5 W23 area of a parallelogram,
-volume counting cubes, volume of a cuboid; K W24 represent objects; G2 W24 interpret bar charts, turns and angles,
+volume counting cubes, volume of a rectangular prism; K W24 represent objects; G2 W24 interpret bar charts, turns and angles,
 compare angles, right angles). Not a lesson (the leading underscore keeps it from auto-loading).
 Big, plain pictures for SPED / ELL students: curved shapes on a square grid (with their area worked out, so the
 answers are right), parallelograms on a grid and with labels, isometric dot paper, bar charts (vertical and
@@ -199,7 +199,7 @@ def cuboid(l, w, h, s=34, col="A"):
 
 
 def layers(l, w, n, s=30, gap=18, col="A", across=False):
-    """a cuboid shown as n separate layers, one above the other (pulled apart)."""
+    """a rectangular prism shown as n separate layers, one above the other (pulled apart)."""
     pics = [solid((0, 0, 0, l, w, 1, col), s=s) for _ in range(n)]
     if across:
         return lettered(pics, letters=[f"layer {i + 1}" for i in range(n)], gap=gap, fs=22)

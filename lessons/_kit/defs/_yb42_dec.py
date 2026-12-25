@@ -73,9 +73,9 @@ def _fmt(v, dp):
 
 
 def nline(lo, hi, n=10, dp=3, w=660, fs=22, labels="ends", letters=None, arrows=None, boxes=(), top=70, mid=None):
-    """a number line from lo to hi split into n equal steps. labels: "ends", "all" or a set of tick indexes.
+    """a number line from lo to hi split into n equal steps. labels: "ends", "all" or a set of check indexes.
     letters {value: "A"}: a red dot with a letter above. arrows {value: "A"}: an arrow from above with a letter.
-    boxes: tick indexes with a write-in box under the line. mid: one middle tick index drawn longer."""
+    boxes: check indexes with a write-in box under the line. mid: one middle check mark index drawn longer."""
     x0, x1 = 40, w - 40
     st = (x1 - x0) / n
     y = top

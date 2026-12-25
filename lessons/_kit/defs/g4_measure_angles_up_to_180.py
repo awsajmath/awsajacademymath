@@ -228,7 +228,7 @@ _add_support(L, {
               _sup(["Estimate: hold a paper right angle in it. A bit smaller: about 70° to 80°.", "Measure with a real protractor: center on the vertex, 0 on one arm: 75°."],
                    ["Sketch half a right angle (45°) and a right angle (90°). The angle is between, near 90: about 75°."], "“Estimate first, then measure.”", [PR(75), AN(75)]),
               _sup(["Hold a paper right angle in each angle.", "A and C are wider: more than 90°.", "D fits the corner exactly: 90°, not bigger."],
-                   ["Draw a square corner on each. Tick the ones wider than the corner."], "“Bigger than 90° means wider than a square corner.”", [AN(110), AN(160), AN(90)])],
+                   ["Draw a square corner on each. Check the ones wider than the corner."], "“Bigger than 90° means wider than a square corner.”", [AN(110), AN(160), AN(90)])],
     "exit": [_meas(55, "left"), _meas(120)],
 })
 

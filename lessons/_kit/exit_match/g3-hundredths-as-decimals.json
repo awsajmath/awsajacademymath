@@ -3,7 +3,7 @@
  "module": "g3_hundredths_as_decimals",
  "new": {
   "youdo-1": {
-   "item": "dict(stars=1, prompt=\"Partition 0.58 into tenths and hundredths.\", svg=g(58), work=frame(f'0.58 = {BOX} + 0.08'), a=\"0.5\")",
+   "item": "dict(stars=1, prompt=\"Break apart 0.58 into tenths and hundredths.\", svg=g(58), work=frame(f'0.58 = {BOX} + 0.08'), a=\"0.5\")",
    "num": {
     "0.36": "0.58",
     "0.3": "0.5",
@@ -27,7 +27,7 @@
     ]
    },
    "g3": {
-    "say": "In this problem we partition 0.58.",
+    "say": "In this problem we break apart 0.58.",
     "ask": "How many full columns are shaded?",
     "right": "0.5",
     "mistake": "Writes 5: gives the digit, not its value."

@@ -3,7 +3,7 @@ Sources: WRM Y1 Spring Block 5 (Mass and volume) Step 5 teaching slides, workshe
 pre-teach, TA worksheet and its Guide D teaching guide (Curriculum Hub). Compare the water inside two or more
 containers with more and less (no numbers or units), say it both ways, find a possible volume, half full, and the
 width trap (same level, wider glass, more water). Test formats added: true or false (Eman), order, circle. Pictures
-are our own: plain clear glasses, bottles and jugs. Year build yb52 (24 Nov)."""
+are our own: plain clear glasses, bottles and pitchers. Year build yb52 (24 Nov)."""
 from defs._yb52 import (N, attach, finish_warm, guide, gd, finish, big, fr, choices, TF, wq, Wm, nc, svg, glass, eglass,
                         glasses_ab, cglass, JUG, CT, NT, cube_scale)
 from defs._yb38 import domino, towers
@@ -73,7 +73,7 @@ L = dict(
         dict(stars=1, prompt="Circle the glass that is half full.", svg=glasses_ab([1, 0.5, 0.1], s=1.05, gap=40), work=choices(["A", "B", "C"]), a="B"),
         dict(stars=2, prompt="Circle the glass with the least water.", svg=glasses_ab([0.6, 0.15, 0.9, 0.4], s=0.95, gap=32),
              work=choices(["A", "B", "C", "D"]), a="B"),
-        dict(stars=2, prompt="Jug B has ___ water than jug A. Circle the word.", svg=glasses_ab([0.75, 0.35], ["jug", "jug"], s=1.0), work=ML, a="less"),
+        dict(stars=2, prompt="Pitcher B has ___ water than pitcher A. Circle the word.", svg=glasses_ab([0.75, 0.35], ["jug", "jug"], s=1.0), work=ML, a="less"),
         dict(stars=2, prompt="Order from least to most water. Write the letters. Least first.", svg=glasses_ab([0.6, 0.2, 0.9], s=1.0, gap=40),
              work=fr("{S} {S} {S}"), a="B, A, C"),
         dict(stars=3, prompt="Tariq says: “They have the same water.” Circle True or False.",
@@ -96,7 +96,7 @@ L["guide"] = guide(
     one="We compare the water inside containers and say “Glass A has more / less water than glass B”, using the amount inside, not the size of the glass.",
     dnm="say it both ways (A has more, B has less). Same height of water in a wider glass is more water. Half full means halfway up.",
     model="Two identical clear glasses side by side with different amounts of water, then two glasses of different widths.",
-    avoid="Numbers, mL and L, measuring jugs.",
+    avoid="Numbers, mL and L, measuring pitchers.",
     strands=["add within 10 (fluency)", "full and empty (last week)", "compare mass (last week)", "difference (last term)"],
     checks=["Is the glass empty or full?", "Nearly empty or nearly full?", "Which is bigger, 4 or 7?"],
     gate="if a child cannot describe one glass as empty, nearly empty, nearly full or full, stay there: run the instructional assistant pre-teach (2 identical glasses, fill one, “What do you notice?”).",
@@ -117,7 +117,7 @@ L["guide"] = guide(
     exits=["More: compares nearly full and nearly empty.", "Half full: draws the water halfway up."],
     show="Two same-height glasses of different widths, filled to the same level. “Same volume? How do you know?” Listen for “different widths”.",
     stems="“Glass A has more water than glass B.” “Glass B has less water than glass A.” “The glass is half full.” “They have different widths, so the volume is different.”",
-    support="Two identical clear glasses, one wide and one thin glass, a jug of water, word cards: more, less, half full.",
+    support="Two identical clear glasses, one wide and one thin glass, a pitcher of water, word cards: more, less, half full.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: more, less, half full.",
                       point="When the glasses are the same, the higher water is more water. Volume is the amount inside, not the size of the glass.",
@@ -166,8 +166,8 @@ attach(L, {
         N("In this problem we find the least water.", "The lowest water is the least: B.", ["Look at all 4.", "Find the lowest.", "Circle B."],
           "Frame: “Glass B has the least water.”", "Line up real glasses.", "Circling C (most). Response: “Least is the lowest.”",
           tell="“Least: the lowest water.”", tools=[JUG(0.6, 0.15, 0.9)]),
-        N("In this problem we compare 2 jugs.", "Jug B's water is lower: B has less.", ["Read: jug B.", "B is lower.", "Circle less."], "Frame: “Jug B has less water than jug A.”",
-          "Point to B first.", "Answering for A (more). Response: “The sentence starts with B.”", tell="“Read which jug comes first.”", tools=[JUG(0.75, 0.35)]),
+        N("In this problem we compare 2 pitchers.", "Pitcher B's water is lower: B has less.", ["Read: pitcher B.", "B is lower.", "Circle less."], "Frame: “Pitcher B has less water than pitcher A.”",
+          "Point to B first.", "Answering for A (more). Response: “The sentence starts with B.”", tell="“Read which pitcher comes first.”", tools=[JUG(0.75, 0.35)]),
         N("In this problem we order 3 glasses.", "Least to most: B, A, C.", ["Find the lowest: B.", "Then A.", "Then C."], "Frame: “B has the least. C has the most.”",
           "Line up real glasses.", "Starting with the most. Response: “Least first.”", tell="“Start with the lowest water.”", tools=[JUG(0.6, 0.2, 0.9)]),
         N("In this problem Tariq thinks the same height is the same water.", "A is wider, so A has more water.", ["Same height.", "A is wider.", "Circle False."],
@@ -230,7 +230,7 @@ _SUP = {
               dict(concrete=["Fill 4 same cups to different heights.", "Line them up.", "Find the lowest water: B."],
                    visual=["Draw a line at each water top.", "Ring the lowest line: B."], say="“Same glasses: the lowest water is the least water.”",
                    tools=[JUG(0.6, 0.15, 0.4)]),
-              _two(0.75, 0.35, "jug A", "jug B"),
+              _two(0.75, 0.35, "pitcher A", "pitcher B"),
               dict(concrete=["Fill 3 same cups like A, B and C.", "Move the lowest (B) to the left.", "Then A, then the highest (C)."],
                    visual=["Draw a line at each water top.", "Number them 1, 2, 3 from lowest to highest: B, A, C."], say="“Least first: B, then A, then C.”",
                    tools=[JUG(0.6, 0.2, 0.9)]),
@@ -382,7 +382,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the more card or the less card.', choices=['more', 'less'], answer='less', correct_when='Shows less: less', tool={'k': 'jug', 'scale': False, 'jugs': [0.3, 0.9]}),
         dict(mode='point', prompt='Point to the glass with the most water.', at=2, correct_when='Points to B', tool={'k': 'jug', 'scale': False, 'jugs': [0.5, 0.9, 0.2]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Eman right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. B is wider, so B has more water.', tool={'k': 'jug', 'scale': False, 'jugs': [0.5, 0.5]}),
-        dict(mode='build', prompt='Use water in the jug to show the water in glass B.', correct_when="Builds it: any water lower than A's", tool={'k': 'jug', 'scale': False, 'jugs': [0.8, 0.3]}),
+        dict(mode='build', prompt='Use water in the pitcher to show the water in glass B.', correct_when="Builds it: any water lower than A's", tool={'k': 'jug', 'scale': False, 'jugs': [0.8, 0.3]}),
     ],
     "youdo": [
         dict(mode='hold_up', card='word', prompt='Show the more card, the fewer card or the same card.', choices=['more', 'fewer', 'same'], answer='more', correct_when='Shows more: more', tool={'k': 'jug', 'scale': False, 'jugs': [0.9, 0.2]}),
@@ -392,10 +392,10 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the more card or the less card.', choices=['more', 'less'], answer='less', correct_when='Shows less: less', tool={'k': 'jug', 'scale': False, 'jugs': [0.75, 0.35]}),
         dict(mode='tap', card='word', prompt='Point to them in order.', steps=[{'prompt': 'Point to the first one.', 'choices': ['A', 'B', 'C'], 'answer': 'B', 'card': 'word'}, {'prompt': 'Point to the second one.', 'choices': ['A', 'B', 'C'], 'answer': 'A', 'card': 'word'}, {'prompt': 'Point to the third one.', 'choices': ['A', 'B', 'C'], 'answer': 'C', 'card': 'word'}], correct_when='Points to them in order: B, A, C', tool={'k': 'jug', 'scale': False, 'jugs': [0.6, 0.2, 0.9]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tariq right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A is wider, so A has more water.', tool={'k': 'jug', 'scale': False, 'jugs': [0.6, 0.6]}),
-        dict(mode='build', prompt='Use water in the jug to show the water in glass A.', correct_when="Builds it: any water lower than B's", tool={'k': 'jug', 'scale': False, 'jugs': [0.3, 0.7]}),
+        dict(mode='build', prompt='Use water in the pitcher to show the water in glass A.', correct_when="Builds it: any water lower than B's", tool={'k': 'jug', 'scale': False, 'jugs': [0.3, 0.7]}),
     ],
     "exit": [
         dict(mode='hold_up', card='word', prompt='Show the more card, the fewer card or the same card.', choices=['more', 'fewer', 'same'], answer='more', correct_when='Shows more: more', tool={'k': 'jug', 'scale': False, 'jugs': [0.88, 0.12]}),
-        dict(mode='build', prompt='Use water in the jug to make the glass half full.', correct_when='Builds it: water halfway up', tool={'k': 'jug', 'scale': False, 'jugs': [0.5]}),
+        dict(mode='build', prompt='Use water in the pitcher to make the glass half full.', correct_when='Builds it: water halfway up', tool={'k': 'jug', 'scale': False, 'jugs': [0.5]}),
     ],
 })

@@ -16,7 +16,7 @@
   {"n": 14, "say": "Multiply the ones, then the tens.", "ask": "What is 33 × 3?", "look_for": {"right": "b) 99", "mistake": "Circles 36: adds 33 + 3, not multiplies."}},
   {"n": 15, "say": "Multiply first, then take away the 9 pens.", "ask": "How many pens does he have now?", "look_for": {"right": "39; 39 − 9 = 30 pens", "mistake": "Writes 39: forgets to take away the 9 pens."}},
   {"n": 16, "say": "Let's check your You Do answers.", "ask": "How many pens are left now?", "look_for": {"right": "1: 6; 90; 96 · 2: b) 99 · 3: 39; 39 − 9 = 30 pens", "mistake": "Writes 39 for 3: forgets to take away the 9 pens."}},
-  {"n": 17, "say": "Work alone, then tick how you feel.", "ask": "What is 23 × 2?", "look_for": {"right": "1: 40; 6; 46 · 2: 28", "mistake": "Writes 4 for 2 × 20: forgets the 2 is 2 tens."}},
+  {"n": 17, "say": "Work alone, then check how you feel.", "ask": "What is 23 × 2?", "look_for": {"right": "1: 40; 6; 46 · 2: 28", "mistake": "Writes 4 for 2 × 20: forgets the 2 is 2 tens."}},
   {"n": 18, "say": "Multiply the ones, then the tens, then add.", "ask": "What is 21 × 4?", "look_for": {"right": "4; 80; 84", "mistake": "Writes 8 for 20 × 4: forgets the 2 is 2 tens."}},
   {"n": 19, "say": "Multiply the ones, then the tens.", "ask": "What is 43 × 2?", "look_for": {"right": "86; 48", "mistake": "Writes 46 for 43 × 2: doubles only the ones."}},
   {"n": 20, "say": "Check each one: multiply the ones, then the tens.", "ask": "Is 23 × 3 = 66 true?", "look_for": {"right": "True, True, False (69)", "mistake": "Circles True for 23 × 3 = 66: multiplies 2 × 3 for the ones."}},

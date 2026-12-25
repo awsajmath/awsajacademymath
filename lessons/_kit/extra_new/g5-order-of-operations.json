@@ -10,7 +10,7 @@
    "steps": {
     "goal": "We find: 12 − 5 + 3.",
     "steps": [
-     "The signs are − and +. There are no brackets.",
+     "The signs are − and +. There are no parentheses.",
      "− and + are on the same level. Go from left to right.",
      "Step 1: 12 − 5 = 7.",
      "Step 2: add 7 and 3.",

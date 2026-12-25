@@ -58,13 +58,13 @@
   "answer": "8 × 4 = 32."
  },
  "youdo-6": {
-  "goal": "We find: how much juice is left in the jug.",
+  "goal": "We find: how much juice is left in the pitcher.",
   "steps": [
    "Draw a bar model. The whole is 900 ml.",
    "Put 2 equal parts of 258 ml in it.",
    "2 × 258 = 516 ml. That is 258 + 258.",
    "Take that away: 900 − 516.",
-   "So 384 ml is left in the jug."
+   "So 384 ml is left in the pitcher."
   ],
   "why": "First we find the juice Mo pours, then we take it away from the whole.",
   "say": [

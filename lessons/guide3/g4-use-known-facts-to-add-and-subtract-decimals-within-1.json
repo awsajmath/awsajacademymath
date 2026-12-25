@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the 3 worth in 0.34?",
    "look_for": {
     "right": "5: b) 3 tenths · 6: 10 · 7: 49",

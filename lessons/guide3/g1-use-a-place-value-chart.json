@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What comes after 30 in 10s?", "look_for": {"right": "1: 13 · 2: 3 tens and 4 ones · 3: 11 · 4: 40", "mistake": "Box 2: writes 4 tens and 3 ones, exchanging."}},
   {"n": 4, "say": "Look at our path: today we show a number in a place value chart.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to count tens and ones and write the number.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about tens.", "ask": "What is 2 tens and 6 ones?", "look_for": {"right": "5: 26 · 6: 4 tens and 3 ones · 7: 70", "mistake": "5: writes 62, swapping."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "What comes after 60 in 10s?", "look_for": {"right": "5: 26 · 6: 4 tens and 3 ones · 7: 70", "mistake": "6: writes 3 tens and 4 ones, exchanging."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "What comes after 60 in 10s?", "look_for": {"right": "5: 26 · 6: 4 tens and 3 ones · 7: 70", "mistake": "6: writes 3 tens and 4 ones, exchanging."}},
   {"n": 7, "say": "Write 1 digit in each column.", "ask": "What number do the rods and cubes show?", "look_for": {"right": "64. 6 tens and 4 ones.", "mistake": "Writes 46: reads the Ones column first."}},
   {"n": 8, "say": "Read the Tens column first.", "ask": "How many tens are there?", "look_for": {"right": "5 tens and 3 ones. 53.", "mistake": "Writes 35, swapping tens and ones."}},
   {"n": 9, "say": "Rods go in Tens and cubes go in Ones.", "ask": "How many rods show 25?", "look_for": {"right": "2 rods in Tens. 5 cubes in Ones.", "mistake": "Draws 5 rods and 2 cubes."}},

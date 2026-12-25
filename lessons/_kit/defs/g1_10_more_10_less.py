@@ -331,7 +331,7 @@ _sup(L["wedo"][1], concrete=["Build 33 with rods and cubes.", "Add 1 cube: 34. T
      visual=["On the hundred square, find 33.", "Right 1 square is 34: 1 more.", "Down 1 row is 43: 10 more."],
      say="“A cube is 1. A rod is 10. Dana moved 1, not 10.”", tools=[_b(33), _HS(21, 50, shade=[23, 33, 43])])
 _sup(L["wedo"][2], concrete=["Build 23. Add 1 rod: 33. Take 1 rod from 23: 13.", "Build 43. Take 1 rod: 33. So 10 more than 33 is 43.", "Build 73. Add 1 rod: 83."],
-     visual=["Draw a jump of +10 on a number line from 33 to 43.", "Read the jump backwards to find the start."],
+     visual=["Draw a jump of +10 on a number line from 33 to 43.", "Read the jump backward to find the start."],
      say="“The start is missing. We undo the 10.”", tools=[_b(43), {"k": "numberline", "from": 0, "to": 90, "step": 10, "labels": "all", "jumps": [[33, 43, "+10"], [83, 73, "−10"]]}])
 _sup(L["wedo"][3], concrete=["Make 15 dh with a 10 dh coin and 5 dh coins.", "Take the 10 dh coin away: 5 dh left.", "Do the same for 22, 35 and 86."],
      visual=["Draw each price as tens sticks and ones dots.", "Cross out 1 stick for each price."],

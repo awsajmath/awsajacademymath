@@ -12,7 +12,7 @@ papers are not made again from scratch (that would change every question), so th
              are cut off, an answer box in the wrong column of a place value chart
   words      "shares 27 stickers equally with 3 friends" (4 people?): between 3 friends
   one page   a bar chart drawn lower where the paper ran one line on to a second page (ONE_PAGE)
-  steps      "change the tens digit" when 2 digits change; "to the arrow" on a jug, which has no arrow; fractions made
+  steps      "change the tens digit" when 2 digits change; "to the arrow" on a pitcher, which has no arrow; fractions made
              simpler than the ones on the page; the faces and edges you can see on a triangular prism; and the like
 After it: python3 lessons/_kit/publish.py --write (the papers are in the lesson bundles).
 """

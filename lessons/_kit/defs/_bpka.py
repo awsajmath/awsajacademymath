@@ -1,7 +1,7 @@
 """Short tool-setup builders for the PK best-tools wave (set_best / set_support_tools blocks at the end of PK defs).
 Each returns one tool setup dict for lessons/_kit/tools_catalog.py (built and planned keys). Brief:
 handoff/team/BESTTOOLS.md (PK and K section). Planned keys here: countmat, flashdots, storymat, matchline, numeralwrite,
-partmat, equationbalance, geoboard, partition, sharemat, pour, placescene, shapehunt, sequence, shapepicture."""
+partmat, equationbalance, geoboard, break apart, sharemat, pour, placescene, shapehunt, sequence, shapepicture."""
 
 
 def _d(k, **kw):

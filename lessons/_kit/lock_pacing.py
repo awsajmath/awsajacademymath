@@ -13,7 +13,7 @@ What it applies (decision ids as in QUESTIONS.md; the tables below are the whole
                 that grade's calendar (all pacings, review copies too). Its folder, pathway rungs and pills stay.
   P2   G2 x     the Grade 2 lessons that teach with the x sign leave Grade 2 (x starts in Grade 3). Three days get a
                 x-free lesson (REPLACE); the others become support blocks.
-  P7   G2 graphs  scaled pictograms (keys 2, 5, 10) leave Grade 2 (they are already on Grade 3); Grade 2 gets the key-of-1
+  P7   G2 graphs  scaled picture graphs (keys 2, 5, 10) leave Grade 2 (they are already on Grade 3); Grade 2 gets the key-of-1
                 lessons in the same slots.
   Q18  ADD      the 24 off-calendar key lessons, each in its CCSS grade and domain block.
   P1/P6/Q25  ADD  the pill-only RELABEL lessons: 5 division facts (G3 OA), liquid volume problems (G3 MD), 3 Grade 5 days.
@@ -71,7 +71,7 @@ REMOVE = [
     ('G2', 'Count squares', 'G3', 'P2', 'Grade 3 lesson that writes rows as x (3.MD.C.6); 2.G.A.2 is taught by Partition a rectangle into rows and columns of squares'),
     # Grade 3: Grade 2 place value, Grade 2 review copies, money (Grade 2 and Grade 4 standards)
     ('G3', 'Represent numbers to 1,000', None, 'D3', 'Grade 2 content (2.NBT.A.1, 2.NBT.A.3)'),
-    ('G3', 'Partition numbers to 1,000', None, 'D3', 'Grade 2 content (2.NBT.A.1, 2.NBT.A.3)'),
+    ('G3', 'Break apart numbers to 1,000', None, 'D3', 'Grade 2 content (2.NBT.A.1, 2.NBT.A.3)'),
     ('G3', 'Number line to 1,000', None, 'D3', 'Grade 2 content (2.MD.B.6, 2.NBT.A.1)'),
     ('G3', 'Add two numbers (across a 100)', 'G2', 'D3', 'Grade 2 review lesson (2.NBT.B.7)'),
     ('G3', 'Subtract two numbers (across a 100)', 'G2', 'D3', 'Grade 2 review lesson (2.NBT.B.7)'),
@@ -118,9 +118,9 @@ REPLACE = [
      'Multiples of 2 writes n x 2; its day goes to Add equal groups (repeated addition, no x sign)'),
     ('G2', 'Multiples of 5 and 10', None, 'k-make-arrays', ['2.OA.C.4'], 'P2',
      'Multiples of 5 and 10 writes x facts; its day goes to Make arrays (rows and columns, no x sign)'),
-    ('G2', 'Interpret pictograms', None, 'g1-interpret-pictograms-1-1', ['2.MD.D.10'], 'P7',
+    ('G2', 'Interpret picture graphs', None, 'g1-interpret-pictograms-1-1', ['2.MD.D.10'], 'P7',
      'keys of 2, 5 and 10 are Grade 3 (3.MD.B.3, already on Grade 3 W25); Grade 2 keeps 1 picture = 1'),
-    ('G2', 'Draw pictograms', None, 'g1-draw-pictograms-1-1', ['2.MD.D.10'], 'P7',
+    ('G2', 'Draw picture graphs', None, 'g1-draw-pictograms-1-1', ['2.MD.D.10'], 'P7',
      'keys of 2, 5 and 10 are Grade 3 (3.MD.B.3, already on Grade 3 W25); Grade 2 keeps 1 picture = 1'),
 ]
 
@@ -152,7 +152,7 @@ ADD = [
     ('G3', 'g2-what-is-perimeter', ['3.MD.D.8'], 'before', ('Perimeter on a grid', None), 'spe', 'Q18', 'what perimeter is, before perimeter on a grid'),
     ('G3', 'g2-use-scales', ['3.MD.A.2'], 'before', ('Measure and estimate mass and liquid volume (g, kg, ml, l)', None), 'spe', 'Q18', 'what 1 interval is worth'),
     ('G3', 'g2-measure-mass-in-kilograms-and-grams', ['3.MD.A.2'], 'after', 'g2-use-scales', 'spe', 'Q18', 'read a mass in kg and g'),
-    ('G3', 'g2-measure-capacity-and-volume-in-litres-and-millilitres', ['3.MD.A.2'], 'after', 'g2-measure-mass-in-kilograms-and-grams', 'spe', 'Q18', 'read a jug in L and mL'),
+    ('G3', 'g2-measure-capacity-and-volume-in-litres-and-millilitres', ['3.MD.A.2'], 'after', 'g2-measure-mass-in-kilograms-and-grams', 'spe', 'Q18', 'read a pitcher in L and mL'),
     ('G3', 'g1-four-operations-with-volume-and-capacity', ['3.MD.A.2'], 'after', ('Add and subtract mass', 'G2'), 'sp', 'Q25',
      'one-step problems with liquid volume (pill-only RELABEL)'),
     ('G3', 'g2-tell-the-time-to-the-minute', ['3.MD.A.1'], 'after', ('Hours, minutes and seconds', None), 'spe', 'Q18', 'time to the minute'),
@@ -162,7 +162,7 @@ ADD = [
     ('G4', 'g3-multiply-a-2-digit-number-by-a-1-digit-number', ['4.NBT.B.5'], 'before', ('Multiply up to a 4-digit number by a 1-digit number', None), 'spe', 'Q18',
      '2-digit x 1-digit with partial products'),
     ('G4', 'g3-multiply-a-3-digit-number-by-a-1-digit-number', ['4.NBT.B.5'], 'after', 'g3-multiply-a-2-digit-number-by-a-1-digit-number', 'spe', 'Q18', '3-digit x 1-digit, column method'),
-    ('G4', 'g3-divide-a-3-digit-number-by-a-1-digit-number', ['4.NBT.B.6'], 'before', ('Divide with an area model', None), 'spe', 'Q18', 'division by partitioning'),
+    ('G4', 'g3-divide-a-3-digit-number-by-a-1-digit-number', ['4.NBT.B.6'], 'before', ('Divide with an area model', None), 'spe', 'Q18', 'division by breaking apart'),
     ('G4', 'g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders', ['4.NBT.B.6', '4.OA.A.3'], 'before', ('Divide with remainders', None), 'spe', 'Q18',
      'what a remainder is, with small numbers'),
     ('G4', 'g3-subtract-two-fractions', ['4.NF.B.3.A'], 'after', ('Add two or more fractions', 'G3'), 'spe', 'Q18', 'subtract fractions with the same denominator'),

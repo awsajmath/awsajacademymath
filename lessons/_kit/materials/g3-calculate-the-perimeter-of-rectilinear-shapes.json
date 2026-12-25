@@ -87,7 +87,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Grid paper, a ruler, string to go around a shape, a colored pencil to tick sides, a column method card.",
+   "example": "Grid paper, a ruler, string to go around a shape, a colored pencil to check off sides, a column method card.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -117,7 +117,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Grid paper, a ruler, string to go around a shape, a colored pencil to tick sides, a column method card.",
+   "example": "Grid paper, a ruler, string to go around a shape, a colored pencil to check off sides, a column method card.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -213,6 +213,6 @@
    "name": "Bar model (tape diagram)"
   }
  ],
- "support_line": "Grid paper, a ruler, string to go around a shape, a colored pencil to tick sides, a column method card.",
+ "support_line": "Grid paper, a ruler, string to go around a shape, a colored pencil to check off sides, a column method card.",
  "problems_scanned": 35
 }

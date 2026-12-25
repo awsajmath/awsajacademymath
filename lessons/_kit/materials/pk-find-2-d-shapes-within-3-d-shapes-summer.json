@@ -24,7 +24,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Give a real tin. Touch the top and the bottom: 2 flat circles.",
+   "example": "Give a real can. Touch the top and the bottom: 2 flat circles.",
    "sources": [
     "We Do (slide 10)"
    ]
@@ -39,7 +39,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Give a real tin, a cube and a cone.",
+   "example": "Give a real can, a cube and a cone.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
@@ -76,7 +76,7 @@
    "type": "real",
    "print_instead": "nets printed on card",
    "used_in": "lesson",
-   "example": "Give a real tin, a cube and a cone.",
+   "example": "Give a real can, a cube and a cone.",
    "sources": [
     "Check 5",
     "I Do (slide 9)",
@@ -111,7 +111,7 @@
    "type": "real",
    "print_instead": "sorting mat (2 or 3 squares on a sheet)",
    "used_in": "lesson",
-   "example": "Put a cube and a tin in a feely bag.",
+   "example": "Put a cube and a can in a feely bag.",
    "sources": [
     "I Do (slide 8)",
     "I Do (slide 9)"

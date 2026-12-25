@@ -51,7 +51,7 @@ L = dict(
              notes="Inside: 4 rows of 6 squares, 6 × 4 = 24 square cm. Around: 4 sides, 20 cm. Different units."),
         dict(wide=True, prompt="Find the area and the perimeter of the rectilinear shape.", svg=LA, work=AP(),
              a="Area: 7 × 3 = 21 and 3 × 3 = 9, so 30 square cm. Perimeter: 7 + 3 + 4 + 3 + 3 + 6 = 26 cm.",
-             notes="Area: split into 2 rectangles, 7 by 3 and 3 by 3. Add the areas. Perimeter: add all 6 sides, tick each one."),
+             notes="Area: split into 2 rectangles, 7 by 3 and 3 by 3. Add the areas. Perimeter: add all 6 sides, check off each one."),
         dict(wide=True, work=True, prompt="A rectangle has an area of 32 square cm. It is 8 cm long. 1. Find the width. 2. Find the perimeter.",
              svg=rect(8, 4, "8 cm", "?", unit=46, fs=28, letter="32 square cm"),  # picture fixes (G5): the rectangle the words describe
              a="8 × ___ = 32, so the width is 4 cm. Perimeter: 8 + 4 + 8 + 4 = 24 cm.", notes="Work back from the area: 32 ÷ 8 = 4. Then add the 4 sides."),
@@ -61,7 +61,7 @@ L = dict(
              a="Area: 35 square cm. Perimeter: 24 cm.", notes="7 × 5 = 35. 7 + 5 + 7 + 5 = 24."),
         dict(wide=True, prompt="Find the area and the perimeter of the rectilinear shape.", svg=LB, work=AP(),
              a="Area: 4 × 6 = 24 and 4 × 3 = 12, so 36 square cm. Perimeter: 4 + 3 + 4 + 3 + 8 + 6 = 28 cm.",
-             notes="Split with a line: a 4 by 6 rectangle and a 4 by 3 rectangle. 24 + 12 = 36. Tick all 6 sides: 28."),
+             notes="Split with a line: a 4 by 6 rectangle and a 4 by 3 rectangle. 24 + 12 = 36. Check all 6 sides: 28."),
         dict(prompt="Rectangle A is 6 cm by 2 cm. Rectangle B is 4 cm by 3 cm. Which has the longer perimeter? Circle one.",
              work=mc(["A", "B", "They are the same."]), a="a) A: 16 cm. B: 14 cm. Both have an area of 12 square cm.",
              notes="Same area (12), different perimeters: A 6 + 2 + 6 + 2 = 16, B 4 + 3 + 4 + 3 = 14."),
@@ -99,24 +99,24 @@ L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 5 · Step 2 · Area and p
 L["guide_url"] = "https://drive.google.com/file/d/1ZL80SXtw6uSLuDbAJoPHrudsT1hebYEM/view"
 L["guide"] = guide(
     one="Area is the space inside (multiply, square units) and perimeter is the distance around (add every side, units): “The area is 24 square cm because 6 × 4 = 24. The perimeter is 20 cm.”",
-    dnm="area and perimeter are different measures with different units; shapes with the same area can have different perimeters. Tick every side when adding.",
-    model="A rectilinear shape split by a line into 2 rectangles for area; every side ticked for perimeter.",
+    dnm="area and perimeter are different measures with different units; shapes with the same area can have different perimeters. Check off every side when adding.",
+    model="A rectilinear shape split by a line into 2 rectangles for area; every side checked for perimeter.",
     avoid="Area of triangles (next steps). Formulas without the picture of rows of squares.",
     strands=["multiplication (fluency)", "measurement (last week)", "fractions as decimals (last month)", "multiplication (last term)"],
     checks=["Area of 5 by 4: 20 square cm.", "Perimeter of 5 by 4: 18 cm.", "Around is perimeter."],
     gate="if students mix up area and perimeter, stop: shade the inside and trace the outside of one rectangle with 2 colors.",
     vocab=[("area", "the space inside a shape, in square units"), ("perimeter", "the distance around a shape"), ("rectilinear", "a shape with only right angles and straight sides")],
-    words=["“Inside or around?”", "“Split it into rectangles.”", "“Did you tick every side?”", "“Which unit: cm or square cm?”"],
-    routine="Area: split → multiply each rectangle → add. Perimeter: find missing sides → tick and add every side. Write both units.",
-    route=["Rectangle: area 24 square cm, perimeter 20 cm.", "Rectilinear shape: split for area, tick 6 sides for perimeter.",
+    words=["“Inside or around?”", "“Split it into rectangles.”", "“Did you check off every side?”", "“Which unit: cm or square cm?”"],
+    routine="Area: split → multiply each rectangle → add. Perimeter: find missing sides → check and add every side. Write both units.",
+    route=["Rectangle: area 24 square cm, perimeter 20 cm.", "Rectilinear shape: split for area, check off 6 sides for perimeter.",
            "Missing width from the area, then the perimeter.", "Same area, different perimeters."],
-    ido_watch=["<b>Multiplies 2 outer sides of an L shape:</b> “Is it a whole rectangle? Split it.”", "<b>Misses a side:</b> “Tick each side as you add.”"],
+    ido_watch=["<b>Multiplies 2 outer sides of an L shape:</b> “Is it a whole rectangle? Split it.”", "<b>Misses a side:</b> “Check off each side as you add.”"],
     talk="Partner A shades the area; partner B traces the perimeter. Each says the stem for their measure.",
     wedo_watch=["<b>Thinks same area means same perimeter:</b> “Work out both. Compare.”", "<b>Wrong units:</b> “Area is squares: square cm.”"],
-    stuck="Draw the split line for them; give the rectangle sizes; tick the first 2 sides together.",
+    stuck="Draw the split line for them; give the rectangle sizes; check off the first 2 sides together.",
     indep="Check every student's first ★ problem within 2 minutes. ★★ and ★★★ problems with grid paper: write each step.",
     skip="Protect: area and perimeter of a rectangle and one rectilinear shape. Leave the fence and same-area problems (★★★) until both measures are secure.",
-    exits=["7 by 4: 28 square cm and 22 cm.", "Rectilinear: 39 square cm and 28 cm: splits and ticks."],
+    exits=["7 by 4: 28 square cm and 22 cm.", "Rectilinear: 39 square cm and 28 cm: splits and tick marks."],
     show="Show A (6 by 2) and B (4 by 3). “Same area. Same perimeter?”",
     stems="“The area is ___ square cm because ___ × ___ = ___.” “The perimeter is ___ cm.” “I split the shape into ___ and ___.”",
     support="1 cm squared paper, square tiles, string, multiplication chart.",
@@ -132,7 +132,7 @@ attach(L, {
     "prereq": [
         N("In this problem we find an area.", "4 rows of 5: 5 × 4 = 20 square cm.", ["5 × 4.", "20 square cm."], "Frame: “The area is 20 square cm.”", "Draw the rows.",
           "Writing 18. Response: “Inside: multiply.”", tools=[AR(4, 5)]),
-        N("In this problem we find a perimeter.", "Around: 5 + 4 + 5 + 4 = 18 cm.", ["Add 4 sides.", "18 cm."], "Frame: “The perimeter is 18 cm.”", "Tick each side.",
+        N("In this problem we find a perimeter.", "Around: 5 + 4 + 5 + 4 = 18 cm.", ["Add 4 sides.", "18 cm."], "Frame: “The perimeter is 18 cm.”", "Check off each side.",
           "Writing 20. Response: “Around: add.”", tools=[GR(7, 6)]),
         N("In this problem we choose the word.", "Around is perimeter.", ["Trace around.", "Circle perimeter."], "Gesture around with a finger.", "Trace a book.",
           "Circling area. Response: “Area is inside.”", stuck="Gate: if area and perimeter are mixed, shade and trace with 2 colors first.", tools=[GR(6, 4)]),
@@ -142,7 +142,7 @@ attach(L, {
           ["Area: 6 × 4 = 24.", "Perimeter: 6 + 4 + 6 + 4 = 20.", "Write both units."], "Shade, then trace. Echo: “area”, “perimeter”.", "Square tiles.",
           "Writing 24 cm for both. Response: “Inside or around?”", say="“Inside or around?”", student="“The area is 24 square cm.”", tools=[AR(4, 6)]),
         N("In this problem we use a rectilinear shape.", "It is not 1 rectangle, so we split it into 2 and add their areas. For perimeter every side counts once.",
-          ["Draw a split line.", "7 × 3 = 21; 3 × 3 = 9.", "Area: 30.", "Tick 6 sides: 26."], "Frame: “I split the shape into ___ and ___.”", "Cut a paper L shape in 2.",
+          ["Draw a split line.", "7 × 3 = 21; 3 × 3 = 9.", "Area: 30.", "Check off 6 sides: 26."], "Frame: “I split the shape into ___ and ___.”", "Cut a paper L shape in 2.",
           "7 × 6 = 42. Response: “Is it a whole rectangle?”", tools=[GR(8, 7)]),
         N("In this problem we work back from the area.", "8 × ? = 32, so the width is 4; then add 4 sides: 24 cm.", ["32 ÷ 8 = 4.", "8 + 4 + 8 + 4 = 24."],
           "Frame: “8 times ___ is 32.”", "32 tiles in rows of 8.", "Writing 24 for the width (32 − 8). Response: “8 times what?”", tools=[AR(4, 8)]),
@@ -150,8 +150,8 @@ attach(L, {
     "wedo": [
         N("In this problem we find both measures.", "35 square cm and 24 cm.", ["7 × 5.", "7 + 5 + 7 + 5."], "Partner A: area; B: perimeter.", "Tiles.",
           "Mixing them. Response: “Inside or around?”", tools=[AR(5, 7)]),
-        N("In this problem we split a shape.", "4 by 6 and 4 by 3: 24 + 12 = 36 square cm. 6 sides: 28 cm.", ["Split.", "24 + 12 = 36.", "Tick 6 sides: 28."],
-          "Frame: “I split the shape into ___ and ___.”", "Draw the split line for them.", "Missing a side. Response: “Tick each side.”", tools=[GR(9, 7)]),
+        N("In this problem we split a shape.", "4 by 6 and 4 by 3: 24 + 12 = 36 square cm. 6 sides: 28 cm.", ["Split.", "24 + 12 = 36.", "Check off 6 sides: 28."],
+          "Frame: “I split the shape into ___ and ___.”", "Draw the split line for them.", "Missing a side. Response: “Check off each side.”", tools=[GR(9, 7)]),
         N("In this problem we compare perimeters.", "Both have area 12, but A is 16 cm around and B is 14 cm.", ["A: 6 + 2 + 6 + 2 = 16.", "B: 4 + 3 + 4 + 3 = 14.", "A."],
           "Read the choices aloud.", "Build both with 12 tiles.", "Choosing c). Response: “Work out both.”", reveals="Area and perimeter are independent.", tools=[GR(8, 5)]),
         N("In this problem we decide true or false.", "Same area can have different perimeters (A and B). 5 × 5 = 25.", ["False.", "True."],
@@ -164,7 +164,7 @@ attach(L, {
           "Writing 10 for perimeter. Response: “4 sides.”", tell="“A square has 4 equal sides.”", tools=[AR(5, 5)]),
         N("In this problem we choose the measure.", "A fence goes around: perimeter.", ["Around?", "Perimeter."], "Gesture around.", "Picture a fence.",
           "Circling area. Response: “Does a fence cover the grass or go around?”", tell="“Around or inside?”", tools=[GR(6, 4)]),
-        N("In this problem we split a shape.", "9 by 3 and 5 by 3: 27 + 15 = 42 square m. 6 sides: 30 m.", ["Split.", "27 + 15 = 42.", "Tick 6 sides: 30."],
+        N("In this problem we split a shape.", "9 by 3 and 5 by 3: 27 + 15 = 42 square m. 6 sides: 30 m.", ["Split.", "27 + 15 = 42.", "Check off 6 sides: 30."],
           "Frame: “I split the shape into ___ and ___.”", "Draw the split line.", "9 × 6 = 54. Response: “Is it a whole rectangle?”", tell="“Split it into rectangles.”", tools=[GR(9, 7)]),
         N("In this problem we work back from the area.", "36 ÷ 9 = 4 cm; 9 + 4 + 9 + 4 = 26 cm.", ["Width: 36 ÷ 9.", "Perimeter: add 4 sides."], "Frame: “9 times ___ is 36.”",
           "Tiles in rows of 9.", "Writing 27 (36 − 9). Response: “9 times what?”", tell="“Write each step on the grid.”", tools=[AR(4, 9)]),
@@ -179,7 +179,7 @@ attach(L, {
     "exit": [
         N("In this problem we find both alone.", "28 square cm, 22 cm.", ["7 × 4; add 4 sides."], "Read aloud.", "Read aloud; no prompting.", "Mixing units. Note it.",
           reveals="Tells area from perimeter."),
-        N("In this problem we split alone.", "39 square cm, 28 cm.", ["Split; add.", "Tick 6 sides."], "Read aloud.", "Read aloud.", "8 × 6 = 48. Note it for tomorrow.",
+        N("In this problem we split alone.", "39 square cm, 28 cm.", ["Split; add.", "Check off 6 sides."], "Read aloud.", "Read aloud.", "8 × 6 = 48. Note it for tomorrow.",
           reveals="Splits rectilinear shapes."),
     ],
 })
@@ -196,8 +196,8 @@ def _RECT(l, w, u="cm"):
               f"“Inside: {l * w} square {u}. Around: {2 * (l + w)} {u}.”", [AR(w, l), GR(l + 2, w + 2)])
 def _RL(a, b, c, d, area, per, u="cm"):
     return _S([f"Build the shape with square tiles.", f"Split it into 2 rectangles: {a} and {b}.", f"Add the tiles: {area}.", f"Lay string around every side and add: {per} {u}."],
-              ["Draw a split line on the shape.", f"Write each area: {c}.", f"Tick each side as you add: {d}."],
-              "“Split for area. Tick every side for perimeter.”", [GR(10, 8)])
+              ["Draw a split line on the shape.", f"Write each area: {c}.", f"Check off each side as you add: {d}."],
+              "“Split for area. Check off every side for perimeter.”", [GR(10, 8)])
 _SUP = {
     "prereq": [
         _S(["Lay square tiles in 4 rows of 5.", "Count the tiles: 20."], ["Draw 4 rows of 5 squares.", "4 × 5 = 20."], "“Area counts the squares inside.”", [AR(4, 5)]),

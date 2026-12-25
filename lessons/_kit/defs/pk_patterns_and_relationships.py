@@ -291,7 +291,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count dots.", steps=["Touch each dot once.", "Say one number for each dot.", "Circle or say the last number: 6."],
           point="The last number we say tells how many: 6.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot as you count.",
           watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 6}],
-          support=_S(["Put a counter on each dot.", "Move each counter as you count: 1 to 6."], ["Point to each dot.", "Tick each dot as you count."],
+          support=_S(["Put a counter on each dot.", "Move each counter as you count: 1 to 6."], ["Point to each dot.", "Check off each dot as you count."],
                      "“One number for each dot. The last number is how many.”", [{"k": "dotcards", "n": 6}, {"k": "counters", "n": 6, "color": "red"}])),
     _gd26(intro="In this box we find the lighter one.", steps=["Look at the balance.", "Find the side that is up.", "Circle the feather."],
           point="The heavier thing pushes its side down, so the lighter one goes up.", ell="Frame: “The feather is lighter.”",
@@ -308,7 +308,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count ducks.", steps=["Touch each duck once.", "Count: 1 to 9.", "Circle 9."],
           point="The last number we say is how many: 9.", ell="Frame: “There are 9 ducks.”", tier2="Put a counter on each duck, then count the counters.",
           watch="Circling 10. Response: “Touch each duck once. Count again.”", tools=[{"k": "objects", "kind": "fish", "n": 9}, {"k": "tenframe", "count": 9}],
-          support=_S(["Put a counter on each duck.", "Move the counters to a ten frame.", "Count: 9. 1 box is empty."], ["Point to each duck.", "Tick each one as you count."],
+          support=_S(["Put a counter on each duck.", "Move the counters to a ten frame.", "Count: 9. 1 box is empty."], ["Point to each duck.", "Check off each one as you count."],
                      "“9 ducks: the ten frame has 1 empty box.”", [{"k": "tenframe", "count": 9}, {"k": "numcards", "from": 8, "to": 10}])),
 ]
 

@@ -43,10 +43,10 @@
   {
    "id": "G4_Thousandths_on_a_place_value_chart-exit-2",
    "n": 2,
-   "prompt": "Partition 0.348 in 2 ways. Complete.",
+   "prompt": "Break apart 0.348 in 2 ways. Complete.",
    "kind": "text",
    "answer_line": "0.348 = 0.3 + ___ + ___\n0.348 = 0.3 + 0.03 + ___",
-   "read_aloud": "Say: \"Partition 0.348 in 2 ways. Complete.\"",
+   "read_aloud": "Say: \"Break apart 0.348 in 2 ways. Complete.\"",
    "ccss": "4.NBT.A.1, 5.NBT.A.3",
    "source_lesson": {
     "title": "Thousandths on a place value chart",
@@ -57,7 +57,7 @@
    "answer_full": "0.04 + 0.008. 0.018.",
    "work": "<p class=\"frame\">0.348 = 0.3 + <span class=\"box\"></span> + <span class=\"box\"></span></p><p class=\"frame\">0.348 = 0.3 + 0.03 + <span class=\"box\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we partition 0.348 in 2 ways.",
+    "introduce": "In this problem we break apart 0.348 in 2 ways.",
     "ell": "Read it aloud. Point to the boxes.",
     "tier2": "Allow counters."
    }

@@ -2,7 +2,7 @@
 Sources: WRM Y5 Summer Block 2 (Position and direction) Step 4 teaching slides and its Guide D teaching guide
 (Curriculum Hub). A translation slides a point or shape: left or right changes only the x-coordinate, up or down
 changes only the y-coordinate; right and up add, left and down subtract; translate a shape by moving every vertex the
-same way; work without a grid and backwards to the start. CCSS 4.G.A.1, 5.G.A.1. Test formats: 4-option multiple
+same way; work without a grid and backward to the start. CCSS 4.G.A.1, 5.G.A.1. Test formats: 4-option multiple
 choice, True / False, "Explain why", multi-step on grid paper. Simplified for Grade 4 (SPED / ELL).
 Pictures are our own. Year build yb56."""
 from defs._yb56 import (N, attach, finish_warm, guide, gd, big, fr, choices, TF, wq, Wm, calc, mc, mgrid, move, pbox, pboxes,
@@ -58,7 +58,7 @@ L = dict(
         dict(prompt="Badr translates (3, 2) 4 squares right. Badr says: “The new point is (3, 6).” Circle True or False.", svg=None, work=TF,
              a="False. Right changes x: (7, 2). Badr changed y."),
         dict(prompt="A point is translated 5 right and 2 up. Now it is at (8, 9). Find where it started.", svg=None, work=True, multistep=True,
-             a="Work backwards: 5 left, 2 down. 8 − 5 = 3, 9 − 2 = 7. It started at (3, 7)."),
+             a="Work backward: 5 left, 2 down. 8 − 5 = 3, 9 − 2 = 7. It started at (3, 7)."),
     ],
     youdo=[
         dict(stars=1, prompt="Translate (2, 3) 3 squares right. Write the new coordinates.", svg=None, work=f'<div class="vis">{pbox("", bh=64, fs=34)}</div>', a="(5, 3)"),
@@ -109,12 +109,12 @@ L["guide"] = guide(
            "“Move 1 vertex. Do the others move the same way?”"],
     routine="Read the move, change x for left or right, change y for up or down, write the new point, check on the grid.",
     route=["Recap: plot (x, y), across then up.", "Slide a point right: x changes, y stays.", "Slide a point up: y changes, x stays.",
-           "Count the jumps on the grid to read the new point.", "Combine: right and up in one move.", "Shapes: move 1 vertex, the rest follow.", "No grid: add or subtract; work backwards."],
+           "Count the jumps on the grid to read the new point.", "Combine: right and up in one move.", "Shapes: move 1 vertex, the rest follow.", "No grid: add or subtract; work backward."],
     ido_watch=["<b>Changes y for a right move:</b> “Right is across: the first number.”",
                "<b>Counts the start square as 1:</b> “Count the jumps between the lines.”"],
     talk="Partner A reads the move; partner B says “x changes by ___, y changes by ___” and writes the point. Swap.",
     wedo_watch=["<b>Agrees with Badr (3, 6):</b> “Right is across. Which number changes?”",
-                "<b>Adds when working backwards:</b> “To undo 5 right, move 5 left: subtract.”"],
+                "<b>Adds when working backward:</b> “To undo 5 right, move 5 left: subtract.”"],
     stuck="Use the grid map tool to move the bug; say each jump aloud. Do 1 direction at a time.",
     indep="Check every student's first ★ problem within 2 minutes. Grids on desks for checking. Read each question aloud.",
     skip="Protect: right/left changes x, up/down changes y, with a grid. Leave the no-grid ★★ and the ★★★ problems until counting is secure.",
@@ -156,7 +156,7 @@ attach(L, {
           "Sketch a quick grid if needed.", "Writing (6, 10). Response: “Down subtracts.”", tools=[GM((2, 7), "4 right, 3 down")]),
         N("In this problem we check Badr.", "Right changes x, so (3, 2) becomes (7, 2), not (3, 6).", ["Right: x changes.", "3 + 4 = 7.", "Circle False."], "Frame: “Right changes the x-coordinate.”",
           "Jump it on the grid.", "Circling True. Response: “Did it go up?”", tools=[GM((3, 2), "4 right")]),
-        N("In this problem we work backwards.", "To undo 5 right and 2 up, go 5 left and 2 down: (3, 7).", ["Undo right: 8 − 5 = 3.", "Undo up: 9 − 2 = 7.", "Write (3, 7)."],
+        N("In this problem we work backward.", "To undo 5 right and 2 up, go 5 left and 2 down: (3, 7).", ["Undo right: 8 − 5 = 3.", "Undo up: 9 − 2 = 7.", "Write (3, 7)."],
           "Frame: “To undo a move, do the opposite.”", "Draw a grid on the work paper and jump back.", "Adding: (13, 11). Response: “Go back the other way.”", tools=[CG([(8, 9, "end")], 10, 10)]),
     ],
     "youdo": [

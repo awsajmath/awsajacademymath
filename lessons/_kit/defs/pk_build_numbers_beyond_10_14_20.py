@@ -264,7 +264,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the counters.", steps=["Touch each counter.", "Say one number for each.", "The last number is how many: 9."],
           point="A full ten frame is 10. 1 box is empty, so there are 9.", ell="Frame: “There are 9 counters.”", tier2="Put a finger on each counter as you count.",
           watch="Counting the empty box. Response: “Count only the counters.”", tools=[{"k": "tenframe", "count": 9}],
-          support=_S(["Put 9 counters on a ten frame.", "Count them: 1 to 9.", "1 box is empty."], ["Point to each counter in the picture.", "Tick each one as you count."],
+          support=_S(["Put 9 counters on a ten frame.", "Count them: 1 to 9.", "1 box is empty."], ["Point to each counter in the picture.", "Check off each one as you count."],
                      "“The last number tells how many: 9.”", [{"k": "tenframe", "count": 9}])),
     _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
           point="The heavier one pushes its side of the balance down.", ell="Frame: “The brick is heavier.”", tier2="Hold a brick in one hand and a feather in the other.",

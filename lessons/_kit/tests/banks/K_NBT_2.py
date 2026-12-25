@@ -22,7 +22,7 @@ BANK = {
         Q("K.CC.A.2", "What number is the arrow on?", svg=NL(70, 80, 74), work=frame(B(74)), wide=True,
           wrong=[("4", "counted the jumps from 70")]),
     ],
-    "Partition into tens and ones": [
+    "Break apart into tens and ones": [
         Q("K.NBT.A.1", "Fill in.", svg=ten_frames(1, 6), work=frame("16 = 10 + ", B(6)), wide=True, wrong=[("16", "copied the total")]),
     ],
 }

@@ -284,7 +284,7 @@ warm(L, [
     W("In this box we count the sides of a pentagon.", ["Put a dot on one side.", "Count each side once.", "Stop at the dot: 5."], "A pentagon has 5 straight sides.",
       "Frame: “A pentagon has ___ sides.”", "Trace each side of a pentagon card with a finger.", "Counting a side twice. Response: “Mark where you start.”",
       [SH2(["pentagon"])],
-      S(["Make a pentagon with 5 straws. Count the straws."], ["Draw a pentagon. Tick each side."], "“5 sides: a pentagon.”", [SH2(["pentagon"])])),
+      S(["Make a pentagon with 5 straws. Count the straws."], ["Draw a pentagon. Check off each side."], "“5 sides: a pentagon.”", [SH2(["pentagon"])])),
 ])
 
 # Off-grade audit (27 Nov): restored and adapted (Tim: "as long as it does not add to our CCSS gaps"): halves, thirds and

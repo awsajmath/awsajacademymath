@@ -33,7 +33,7 @@ def strand(stage, name):
     s = name.lower()
     if re.search(r'fraction|decimal|half of', s): return 'fdp'
     if re.search(r'times table|×|÷|multipl|divi|factor|related facts|tables', s): return 'muldiv'
-    if re.search(r'compare|round|partition|hundreds|how many; 100|how many \(to 100\)', s): return 'pv'
+    if re.search(r'compare|round|break apart|hundreds|how many; 100|how many \(to 100\)', s): return 'pv'
     if re.search(r'subitiz|how many|count|more|less|10 and a bit|odd', s): return 'count'
     return 'addsub'
 

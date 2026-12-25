@@ -1,7 +1,7 @@
 """G4 · Efficient strategies for adding and subtracting decimals.
 Sources: WRM Y5 Summer Block 3 (Decimals) Step 8 teaching slides, worksheet, answers, TA pre-teach and its Guide D
 teaching guide (Curriculum Hub). Look at the numbers before choosing a method: a whole number and a decimal can be
-partitioned and counted on or back on an empty number line (3 + 1.76: + 1, + 0.7, + 0.06); a number close to a whole
+broken apart and counted on or back on an empty number line (3 + 1.76: + 1, + 0.7, + 0.06); a number close to a whole
 can be rounded and adjusted (16 − 6.33: 16 − 6 = 10, 10 − 0.33 = 9.67; 4.99 + 2.3 = 5 + 2.3 − 0.01); awkward numbers with
 many exchanges use the column method. Students say which method they used and why. Money is Qatari riyals with
 dirhams. Pictures are our own (empty number lines with labeled jumps). Test formats: column (vertical) addition,
@@ -81,7 +81,7 @@ L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 3 · Step 8 · Efficient 
 L["guide_url"] = "https://drive.google.com/file/d/1uu483eg9KmSExVoJE0Rbj16Hmc4Qosjf/view"
 L["guide"] = guide(
     one="Look at the numbers first, then choose a method: in your head, jumps on a number line, or the column method: “___ is close to ___, so I can change it to ___.” “I will use ___ because ___.”",
-    dnm="do not always use the column method. Whole + decimal: partition and jump. Close to a whole: round and adjust. Many exchanges: column method.",
+    dnm="do not always use the column method. Whole + decimal: break apart and jump. Close to a whole: round and adjust. Many exchanges: column method.",
     model="An empty number line: jump the ones, then the tenths, then the hundredths; round to the whole, then adjust.",
     avoid="Teaching one fixed method. The column method for simple calculations like 7 − 0.5.",
     strands=["multiply facts (fluency)", "subtract (last week)", "rounding (last month)", "add (last term)"],
@@ -91,7 +91,7 @@ L["guide"] = guide(
     words=["“What do you notice about the numbers?”", "“Which method fits these numbers?”", "“Is it close to a whole?”",
            "“Jump the ones first, then the tenths.”"],
     routine="Look at the numbers → choose: in your head, number line, or columns → work it out → say “I used ___ because ___.”",
-    route=["Look at the numbers: what do you notice?", "Whole + decimal: partition and jump on a number line.", "Close to a whole: round, then adjust.",
+    route=["Look at the numbers: what do you notice?", "Whole + decimal: break apart and jump on a number line.", "Close to a whole: round, then adjust.",
            "Start with the greater number when adding.", "Awkward numbers: the column method.", "Say which method and why."],
     ido_watch=["<b>Adds 0.7 as 7:</b> “What is the 7 worth in 1.76? 7 tenths.”", "<b>16 − 6.33 = 10.33:</b> “Subtract the 0.33 too: jump back.”"],
     talk="A says the method: “It is close to 5, so I round.” B works it out and checks with a different method. Swap.",
@@ -114,7 +114,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: mental, number line 
 
 attach(L, {
     "prereq": [
-        N("In this problem we partition a decimal.", "2.3 is 2 ones and 3 tenths: 2 + 0.3.", ["Find the ones: 2.", "Find the tenths: 0.3."], "Frame: “2.3 = 2 + 0.3.”",
+        N("In this problem we break apart a decimal.", "2.3 is 2 ones and 3 tenths: 2 + 0.3.", ["Find the ones: 2.", "Find the tenths: 0.3."], "Frame: “2.3 = 2 + 0.3.”",
           "Put 2.3 in a place value chart.", "Writing 3. Response: “3 what? 3 tenths: 0.3.”", tools=[{"k": "pvchart", "cols": ["O", "t"], "digits": "2.3"}]),
         N("In this problem we add a whole number.", "6 + 3 = 9 ones, and the 0.4 stays: 9.4.", ["Add the ones: 6 + 3 = 9.", "Add the tenths: 9.4."], "Frame: “6 + 3.4 = 9.4.”",
           "Jump 3, then 0.4 on a number line.", "Writing 6.7 (6 + 0.4 + 0.3?). Response: “Add the ones to the ones.”", tools=[NL(6, 10, 1)]),
@@ -123,9 +123,9 @@ attach(L, {
           stuck="Gate: if counting on and back is not secure, practice jumps on a blank line first.", tools=[NL(9, 10, 0.1)]),
     ],
     "ido": [
-        N("In this problem we jump on a number line.", "Partition 1.76 into 1 + 0.7 + 0.06 and jump each part: 4, 4.7, 4.76.",
+        N("In this problem we jump on a number line.", "Break apart 1.76 into 1 + 0.7 + 0.06 and jump each part: 4, 4.7, 4.76.",
           ["Start at 3.", "Jump 1 one: 4.", "Jump 7 tenths: 4.7.", "Jump 6 hundredths: 4.76."], "Frame: “I jump 1, then 0.7, then 0.06.”",
-          "Use a place value chart to partition 1.76.", "Jumping 7 instead of 0.7. Response: “What is the 7 worth?”",
+          "Use a place value chart to break apart 1.76.", "Jumping 7 instead of 0.7. Response: “What is the 7 worth?”",
           say="“Jump the ones first, then the tenths, then the hundredths.”", tools=[NL(3, 5, 0.1)]),
         N("In this problem we jump back.", "16 − 6 = 10 is easy. Then take the rest, 0.33, from 10: 9.67.", ["Start at 16.", "Jump back 6: 10.", "Jump back 0.33: 9.67."],
           "Frame: “16 − 6 = 10. 10 − 0.33 = 9.67.”", "Use dirham coins: 10 riyals − 33 dirhams.", "Stopping at 10. Response: “Did you take all of 6.33?”",
@@ -168,7 +168,7 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we subtract.", "15 − 4 = 11, 11 − 0.25 = 10.75.", ["Jump back 4, then 0.25."], "Read it aloud.", "Allow a number line.",
-          "Writing 11.25. Note it; reteach the 2 jumps.", reveals="Partitions to subtract.", tools=[NL(10, 15, 1)]),
+          "Writing 11.25. Note it; reteach the 2 jumps.", reveals="Breaks apart to subtract.", tools=[NL(10, 15, 1)]),
         N("In this problem we round and adjust.", "3 + 1.4 = 4.4, 4.4 − 0.01 = 4.39.", ["Round, add, adjust."], "Read it aloud.", "Allow dirham coins.",
           "Writing 4.41. Note it for tomorrow.", reveals="Rounds and adjusts.", tools=[NL(4.3, 4.5, 0.01)]),
     ],
@@ -189,7 +189,7 @@ SUP = {
         sup(["Decimal grid as 1 whole: 10 wholes, take away half of one."], ["Number line 9 to 10: jump back 0.5 from 10."], "“0.5 is half of 1.”", [NL(9, 10, 0.1), {"k": "decimalgrid", "shaded": 50}]),
     ],
     "ido": [
-        sup([DC, "Make 3. Add 1 one, then 7 tenths, then 6 hundredths."], ["Draw 3 jumps on an empty line: + 1, + 0.7, + 0.06."], "“Partition 1.76 and add one part at a time.”",
+        sup([DC, "Make 3. Add 1 one, then 7 tenths, then 6 hundredths."], ["Draw 3 jumps on an empty line: + 1, + 0.7, + 0.06."], "“Break apart 1.76 and add one part at a time.”",
             [PVD("1.76"), {"k": "numberline", "from": 3, "to": 5, "step": 0.1, "decimals": 2, "open": True, "jumps": [[3, 4, "+ 1"], [4, 4.7, "+ 0.7"], [4.7, 4.76, "+ 0.06"]]}]),
         sup(["Play money: QR 16. Take QR 6 (QR 10 left), then 33 dirhams."], ["Empty line: jump back 6, then 0.33."], "“16 − 6 is easy; then take the rest.”",
             [{"k": "coins", "bills": [10, 5, 1], "price": "QR 6.33"}, {"k": "numberline", "from": 9, "to": 16, "open": True, "jumps": [[16, 10, "− 6"], [10, 9.67, "− 0.33"]]}]),

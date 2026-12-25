@@ -10,7 +10,7 @@ It is NOT checkable when it is:
             ("Count the dots. Explain what you see." -> "There are 6 here and 3 here ...");
             "Round 4,712,300. Explain how you know." -> "5,000,000: ..." stays checkable (the number is marked)
   open      many right answers: the key says any, accept, e.g., for example, "4 or 5", or the problem asks for the
-            student's own choice ("Write 2 numbers between 10 and 15", "Partition 352 in 2 new ways", "What could it be?")
+            student's own choice ("Write 2 numbers between 10 and 15", "Break apart 352 in 2 new ways", "What could it be?")
   pk_open   a PK talk or play task with no answer to mark ("Find the parts. The whole is 5." -> "2 is a part and 3 is a
             part"; "Find your partner: the same amount.")
   no_answer the lesson gives no answer
@@ -54,7 +54,7 @@ OPEN_ANS = re.compile(r"\b(?:any|accept|e\.g\.|for example|answers vary|many ans
 OPEN_TEXT = re.compile(r"\bWrite (?:a|an|2|two|3|three|any) numbers?\b(?! (?:before|after))|could (?:it|the number|\w+'?s? number|\w+) be|"
                        r"What could|How many .* could|could \w+ have|Find (?:a partner)|your own|Choose|Pick (?:a|any)|(?-i:Make) (?:a|your|\d) |"
                        r"all the digits that work", re.I)
-# "a different way", "in 2 ways": open, unless the work line fixes the parts ("Partition 34 a different way. | 34 = 20 + __")
+# "a different way", "in 2 ways": open, unless the work line fixes the parts ("Break apart 34 a different way. | 34 = 20 + __")
 OPEN_WAYS = re.compile(r"\bin \d ways\b|\b\d ways to\b|(?:a|another|new|different) ways?\b|Find (?:another|a different|new)", re.I)
 # a PK / K play or talk task: the answer is what the child says or does, with nothing to mark
 TALK_ANS = re.compile(r"^\W{0,3}(?:“|\"|I |We |The child|Children|Each child|Touch|Point|Say|Show)", re.I)

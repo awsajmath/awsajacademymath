@@ -206,13 +206,13 @@
   ],
   "why": "Each box is 1 less: 73, then 72, 71, 70.",
   "say": [
-   "Backwards is 1 less each time.",
+   "Backward is 1 less each time.",
    "75, 74, 73, 72, 71, 70."
   ],
   "answer": "The missing numbers are 72, 71 and 70."
  },
  "youdo-0": {
-  "goal": "We find: the 3 empty boxes when Amir counts forwards from 50.",
+  "goal": "We find: the 3 empty boxes when Amir counts forward from 50.",
   "steps": [
    "Read the track: 50, 51, 52.",
    "Each box is 1 more. Jump +1.",
@@ -245,7 +245,7 @@
   "answer": "The missing numbers are 59, 60, 61, 62 and 63."
  },
  "youdo-1": {
-  "goal": "We find: the 3 empty boxes when Aisha counts backwards from 85.",
+  "goal": "We find: the 3 empty boxes when Aisha counts backward from 85.",
   "steps": [
    "Read the track: 85, 84, 83.",
    "Each box is 1 less. Jump −1.",
@@ -255,7 +255,7 @@
   ],
   "why": "Each box is 1 less: 83, then 82, 81, 80.",
   "say": [
-   "Backwards is 1 less each time.",
+   "Backward is 1 less each time.",
    "85, 84, 83, 82, 81, 80."
   ],
   "answer": "The empty boxes are 82, 81 and 80."
@@ -317,7 +317,7 @@
   "answer": "The missing numbers are 81, 82, 83 and 85."
  },
  "youdo-4": {
-  "goal": "We find: the missing numbers when we count backwards.",
+  "goal": "We find: the missing numbers when we count backward.",
   "steps": [
    "Read the track: 95, 94, 93.",
    "Each box is 1 less. Jump −1.",
@@ -327,7 +327,7 @@
   ],
   "why": "Each box is 1 less: 93, then 92, 91, 90.",
   "say": [
-   "Backwards is 1 less each time.",
+   "Backward is 1 less each time.",
    "95, 94, 93, 92, 91, 90."
   ],
   "answer": "The missing numbers are 92, 91 and 90."
@@ -516,7 +516,7 @@
   ],
   "why": "Each box is 1 less: 63, then 62, 61, 60.",
   "say": [
-   "Backwards is 1 less each time.",
+   "Backward is 1 less each time.",
    "65, 64, 63, 62, 61, 60."
   ],
   "answer": "The missing numbers are 62, 61 and 60."

@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the area of the shape?",
    "look_for": {
     "right": "5: 6 cm² · 6: 1 · 7: 12 cm²",

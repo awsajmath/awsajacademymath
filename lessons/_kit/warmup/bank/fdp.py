@@ -3,7 +3,7 @@
 Phase 1: Grade 2 (16 lessons, WRM Year 3 Fractions A and B, and the rows-and-columns lesson) and the review domains a
 Grade 2 paper asks for ('halves': K and G1 content, 'fractions': G1 content). Question types follow the lessons' own
 problems (defs/g2_*.py): bar models, shapes in equal parts, fractions of a set in equal groups, 0 to 1 number lines,
-jugs and meter sticks, equivalent fractions on two bars or two lines. Numbers, words and drawings are our own
+pitchers and meter sticks, equivalent fractions on two bars or two lines. Numbers, words and drawings are our own
 (fdp_draw.py). Every item has 'calc' (the numbers) and the picture carries data-* marks, so solve() counts what the
 picture shows (parts, shaded parts, marks, objects, groups) and works the answer out again.
 
@@ -31,13 +31,13 @@ SKILLS = {
     'numline': 'the fraction at the arrow on a 0 to 1 number line',
     'eqline': 'equivalent fractions on two number lines',
     'eqbar': 'equivalent fractions on two bars',
-    'scale': 'read a 1 liter jug or a 1 meter stick as a fraction',
+    'scale': 'read a 1 liter pitcher or a 1 meter stick as a fraction',
     'unitset': 'a unit fraction of an amount (groups or a bar model)',
     'nonunitset': 'a non-unit fraction of an amount',
     'reason': 'fraction of an amount word problems (the rest, what is left, the whole)',
     'add': 'add fractions with the same denominator',
     'sub': 'subtract fractions with the same denominator (and from 1 whole)',
-    'partwhole': 'partition the whole: the fraction that makes 1 whole with a given part',
+    'partwhole': 'break apart the whole: the fraction that makes 1 whole with a given part',
     'halfshape': 'circle the shape cut in halves / quarters / thirds (review)',
     'halfset': 'half / a quarter / a third of a small amount (review)',
 }
@@ -50,7 +50,7 @@ ORD = {1: ('whole', 'wholes'), 2: ('half', 'halves'), 3: ('third', 'thirds'), 4:
 NAMES = ['Mariam', 'Ahmed', 'Fatima', 'Khalid', 'Noor', 'Hamad', 'Aisha', 'Omar', 'Salma', 'Yousef']
 HE = {'Mariam': 'she', 'Fatima': 'she', 'Noor': 'she', 'Aisha': 'she', 'Salma': 'she'}
 
-RULES = [('partition the whole', 'partwhole'), ('add fraction', 'add'), ('subtract fraction', 'sub'), ('compare and order non-unit', 'cmpnon'),
+RULES = [('break apart the whole', 'partwhole'), ('add fraction', 'add'), ('subtract fraction', 'sub'), ('compare and order non-unit', 'cmpnon'),
          ('compare and order unit', 'cmpunit'), ('count in fractions', 'countfr'), ('equivalent fractions as bar', 'eqbar'),
          ('equivalent fractions on a number line', 'eqline'), ('scales', 'scale'), ('fractions on a number line', 'numline'),
          ('non-unit fractions of a set', 'nonunitset'), ('unit fractions of a set', 'unitset'), ('rows and columns', 'grid'),
@@ -324,10 +324,10 @@ def make(skill, grade, level, rng, title=''):
         d = rng.choice([2, 3, 4]) if sup else rng.choice([4, 5, 6, 8] if use_jug else [3, 4, 5, 6, 8, 10])
         k = rng.randint(1, d - 1)
         if use_jug:
-            return mk(skill, g, level, 'How much water is in the jug?', FR(k, d), D.jug(d, k), read='How much water is in the jug? Write it as a fraction of 1 liter.',
+            return mk(skill, g, level, 'How much water is in the pitcher?', FR(k, d), D.jug(d, k), read='How much water is in the pitcher? Write it as a fraction of 1 liter.',
                       mistakes=f'{k}/{d + 1}: counted the lines from the bottom. {k} liters: forgot the whole is 1 liter.',
-                      say='The top line is 1 liter. Count the equal parts. Count up to the water.', stuck='Count the parts from the bottom of the jug. Reteach: fractions and scales.',
-                      ell='Point: "1 liter" (top line), "water". Students count the parts up to the water.', tier2='Hold a fraction strip upright next to the jug; shade up to the water.',
+                      say='The top line is 1 liter. Count the equal parts. Count up to the water.', stuck='Count the parts from the bottom of the pitcher. Reteach: fractions and scales.',
+                      ell='Point: "1 liter" (top line), "water". Students count the parts up to the water.', tier2='Hold a fraction strip upright next to the pitcher; shade up to the water.',
                       calc=dict(d=d, k=k, kind='jug'),
                       steps=[S('The top line is 1 liter. Count the equal parts.', d), S('Count the parts up to the water.', k), S(f'There is {k}/{d} liter.', f'{k}/{d}')])
         return mk(skill, g, level, 'How long is the ribbon?', FR(k, d), D.ribbon(d, k), read='How long is the ribbon? Write it as a fraction of 1 meter.',
@@ -409,7 +409,7 @@ def make(skill, grade, level, rng, title=''):
         return mk(skill, g, level, 'What fraction makes 1 whole?' if sup else f'{a}/{d} + ? = 1', FR(r, d), pic, focus=sup,
                   read=f'{fw(a, d)} plus what equals 1 whole?',
                   mistakes=f'{a}/{d}: wrote the part given. {r}/{d + r}: changed the denominator. 1/{d}: one part only.',
-                  say=f'1 whole is {d}/{d}. How many more {ORD[d][1]} make {d}/{d}?', stuck=f'Count the white parts of a bar in {d}. Reteach: partition the whole.',
+                  say=f'1 whole is {d}/{d}. How many more {ORD[d][1]} make {d}/{d}?', stuck=f'Count the white parts of a bar in {d}. Reteach: break apart the whole.',
                   ell=f'Point: "1 whole" (sweep the bar), "part". Say "{d} {ORD[d][1]} make 1 whole".', tier2=f'Use a strip in {d} parts: shade {a}, count the rest.',
                   calc=dict(a=a, d=d),
                   steps=[S(f'1 whole is {d}/{d}.', f'1 = {d}/{d}'), S('Find the missing parts.', f'{d} − {a} = {r}'),

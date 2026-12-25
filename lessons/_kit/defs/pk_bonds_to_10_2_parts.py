@@ -185,7 +185,7 @@ for p, g in zip(L["wedo"], [
         point="The gaps show how many more make 10. 6 eggs and 4 gaps: 4 more fill the box.", say="“How many more to make 10? How do you know?”", student="“4 more. 6 and 4 make 10.”",
         ell="Frame: “___ more to make 10.”", tier2="Fill a real egg box.", watch="Saying 6. Response: “6 is how many are there. The empty holes are how many more. Count them.”"),
     _gd(intro="10 cars in two car parks.",
-        steps=["Count each car park: 9 and 1.", "Count all: 10.", "Move a car: 8 and 2.", "Say each bond."],
+        steps=["Count each parking lot: 9 and 1.", "Count all: 10.", "Move a car: 8 and 2.", "Say each bond."],
         tools=[PW(9, 1), TF(9, 1)],
         point="The 10 cars can be split many ways. Each way is a bond to 10 because there are always 10 cars.", say="“How many different bonds to 10 can you find?”", student="“9 and 1 are a bond to 10.”",
         ell="Partner talk with the stem.", tier2="Move real toy cars.", watch="Losing a car when moving. Response: “Count all. Still 10? We only move cars, so it must be 10.”"),
@@ -295,9 +295,9 @@ _add26(L, {
 
 L["warm4_guides"] = [
     _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 5."],
-          point="We see 5 dots like a dice: 4 corners and 1 in the middle.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot.",
+          point="We see 5 dots like a die: 4 corners and 1 in the middle.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot.",
           watch="Counting the middle dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 5}],
-          support=_S(["Put 5 counters on the dots.", "Move each one as you count: 1 to 5."], ["Draw the 5 dots.", "Tick each one as you count."],
+          support=_S(["Put 5 counters on the dots.", "Move each one as you count: 1 to 5."], ["Draw the 5 dots.", "Check off each one as you count."],
                      "“The last number tells how many: 5.”", [{"k": "dotcards", "n": 5}, {"k": "fingers", "n": 5}])),
     _gd26(intro="In this box we find what happens first.", steps=["Look at the 2 pictures.", "A seed grows: first a small sprout, then a big plant.", "Circle the sprout."],
           point="First is what happens before. A plant starts small, then grows.", ell="Frame: “First the sprout. Then the plant.”", tier2="Act it out: crouch small, then grow tall.",

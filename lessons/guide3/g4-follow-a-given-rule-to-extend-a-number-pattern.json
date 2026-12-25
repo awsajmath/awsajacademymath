@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What are the next 2 numbers?",
    "look_for": {
     "right": "5: 25, 30 · 6: 53 · 7: 52",
@@ -241,7 +241,7 @@
    "ask": "How do we get from 35 to 31?",
    "look_for": {
     "right": "Subtract 4. 19, 15",
-    "mistake": "Says add 4: reads the pattern backwards."
+    "mistake": "Says add 4: reads the pattern backward."
    }
   },
   {

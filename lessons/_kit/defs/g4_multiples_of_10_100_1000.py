@@ -184,7 +184,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Find the fact: 3 × 3 = 9. 2. Use place value: 300 × 30 is 3 × 3 × 1,000. 3. Write the missing number.",
         tell="“Use the times table, then place value.”", ell="Frame: “300 times ___ is 9,000.”",
         tier2="Multiplication chart.", watch="Writing 3. Response: “300 × 3 = 900.”",
-        reveals="Works backwards from place value."),
+        reveals="Works backward from place value."),
     _gd(point="★★★ Match calculations.", student="“8 × 40 = 320.”",
         steps="1. Work out each in two steps. 2. Draw a line to the answer. 3. Check with the inverse.",
         tell="“Do the ÷ ones in two division steps.”", ell="Frame: “___ matches ___.”",

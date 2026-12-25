@@ -10,12 +10,12 @@ U = dict(
         dict(id="S2", name="Count in tens to 100", steps=["Tens to 100"], ccss="K.CC.A.1", type="fill blanks", anchor=True),
         dict(id="S3", name="Number line to 100", steps=["The number line to 100"], ccss="K.CC.A.2", type="write numeral"),
         dict(id="S4", name="1 more", steps=["1 more, 1 less"], ccss="K.CC.A.2", type="fill blank", anchor=True),
-        dict(id="S5", name="Teen numbers: 10 and some ones", steps=["Partition into tens and ones"], ccss="K.NBT.A.1",
+        dict(id="S5", name="Teen numbers: 10 and some ones", steps=["Break apart into tens and ones"], ccss="K.NBT.A.1",
              type="fill blank", exam=["K NBT Q1", "K NBT Q3"]),
         dict(id="S6", name="Count a group (how many?)", steps=["Count from 50 to 100"], ccss="K.CC.B.4", type="write numeral"),
     ],
     not_tested=[("Compare numbers with the same number of tens; compare any two numbers", "1.NBT.B.3 (Grade 1)"),
-                ("Partition 2-digit numbers above 20 into tens and ones", "1.NBT.B.2 (Grade 1)")],
+                ("Break apart 2-digit numbers above 20 into tens and ones", "1.NBT.B.2 (Grade 1)")],
 )
 
 NL = lambda lo, hi, a: nline(lo, hi, 1, labels=[lo, hi], arrow=a, fs=28)
@@ -26,7 +26,7 @@ U["pre"] = [
     I("S1", "new", "Write the missing numbers.", work=big("57, 58, ", B(59), ", ", B(60))),
     I("S2", "new", "Count in tens.", work=big("50, 60, ", B(70), ", ", B(80))),
     I("S3", "new", "What number is the arrow on?", svg=NL(70, 80, 74), work=frame(B(74)), wide=True,
-      wrong=[("75 or 73", "counted the ticks from the wrong end")]),
+      wrong=[("75 or 73", "counted the tick marks from the wrong end")]),
     I("S5", "new", "Fill in.", svg=ten_frames(1, 8), work=frame("18 = 10 + ", B(8)), wide=True, wrong=[("18", "copied the total")]),
     I("S6", "new", "How many?", svg=counters(13), work=frame(B(13))),
 ]

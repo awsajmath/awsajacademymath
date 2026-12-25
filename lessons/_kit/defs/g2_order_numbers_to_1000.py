@@ -260,7 +260,7 @@ L["warm4_guides"] = [
     gd(intro="In this box we count the sides of a hexagon.", steps=["Put a finger on 1 side.", "Count each side once: 6.", "Write 6."],
        point="A hexagon is a shape with 6 straight sides.", ell="Frame: “A hexagon has ___ sides.”", tier2="Give a paper hexagon.",
        watch="Counting a side twice. Response: “Mark each side as you count.”", tools=[{"k": "shapes2d", "shapes": ["hexagon"]}],
-       support=S(["Hold a hexagon pattern block. Run a finger along each side.", "Count: 6."], ["Draw a hexagon. Tick each side as you count."], "“Hex means 6.”",
+       support=S(["Hold a hexagon pattern block. Run a finger along each side.", "Count: 6."], ["Draw a hexagon. Check off each side as you count."], "“Hex means 6.”",
                  [{"k": "patternblocks", "pieces": ["hexagon"]}])),
     gd(intro="In this box we add 45 + 30.", steps=["30 is 3 tens.", "Count on in tens: 55, 65, 75.", "Write 75."],
        point="Adding tens changes only the tens digit: 4 tens + 3 tens = 7 tens.", ell="Frame: “45 and 3 tens is ___.”", tier2="Use base 10 rods.",

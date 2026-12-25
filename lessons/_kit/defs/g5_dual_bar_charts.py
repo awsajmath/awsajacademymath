@@ -24,7 +24,7 @@ WARM4 = [
     calc("48 ÷ 6 =", "8", "Divide", "fluency"),
     Wm(wq("Find the volume of a rectangular prism 4 cm long, 3 cm wide and 2 cm tall.", None, "{B} cm³"), "24", "Volume of 4 cm × 3 cm × 2 cm?",
        "Volume", "last week"),
-    Wm(wq("Find the volume. The cuboid is 6 cm by 4 cm by 2 cm.", None, "{B} cm³"), "48", "Cuboid: 6 cm by 4 cm by 2 cm. Volume?",
+    Wm(wq("Find the volume. The rectangular prism is 6 cm by 4 cm by 2 cm.", None, "{B} cm³"), "48", "Rectangular prism: 6 cm by 4 cm by 2 cm. Volume?",
        "Volume", "last month"),   # off-grade audit 27 Nov: was the area of a triangle (6.G.A.1)
     dict(q='<p class="big">3,425 + 2,750 =</p>', a="6,175", slide="3,425 + 2,750 = ___", strand="Addition", when="last term", calc=True),
 ]
@@ -251,11 +251,11 @@ L["warm4_guides"] = [
           watch="Writing 9 (added the sides). Response: “How many cubes in one layer?”", tools=[{"k": "volume", "l": 4, "w": 3, "h": 2, "layers": True}],
           support=_S(["Build one layer of 4 by 3 cubes: 12.", "Add a second layer: 24."], ["Draw the prism. Count 1 layer, then double it."], "“Count the cubes in a layer, then the layers.”",
                      [{"k": "volume", "l": 4, "w": 3, "h": 2, "layers": True}])),
-    _gd26(intro="In this box we find the volume of a cuboid.", steps=["1 layer: 6 × 4 = 24 cubes.", "2 layers: 24 × 2 = 48.", "Write 48 cm³."],
+    _gd26(intro="In this box we find the volume of a rectangular prism.", steps=["1 layer: 6 × 4 = 24 cubes.", "2 layers: 24 × 2 = 48.", "Write 48 cm³."],
           point="Volume = length × width × height: count the cubes in a layer, then the layers.", ell="Frame: “The volume is ___ cubic centimeters.”", tier2="Build 1 layer of 6 by 4 cubes.",
           watch="Writing 12 (added 6 + 4 + 2). Response: “Volume counts cubes: multiply.”", tools=[{"k": "volume", "l": 6, "w": 4, "h": 2, "layers": True}],
           support=_S(["Build 1 layer of 6 by 4 cubes: 24.", "Add a second layer: 48."],
-                     ["Draw the cuboid. Count 1 layer, then double it."], "“24 cubes in a layer, 2 layers: 48.”", [{"k": "volume", "l": 6, "w": 4, "h": 2, "layers": True}])),
+                     ["Draw the rectangular prism. Count 1 layer, then double it."], "“24 cubes in a layer, 2 layers: 48.”", [{"k": "volume", "l": 6, "w": 4, "h": 2, "layers": True}])),
     _gd26(intro="In this box we add 3,425 and 2,750.", steps=["Line up the places.", "Add ones, tens, hundreds, thousands.", "Exchange 10 tens for 1 hundred, 10 hundreds for 1 thousand: 6,175."],
           point="We add each place; 10 of one place make 1 of the next.", ell="Frame: “The total is ___.”", tier2="Place value counters on a chart.",
           watch="Writing 5,175 (forgot the exchanged thousand). Response: “11 hundreds: exchange 10 for 1 thousand.”", tools=[{"k": "column", "op": "+", "a": "3,425", "b": "2,750"}],

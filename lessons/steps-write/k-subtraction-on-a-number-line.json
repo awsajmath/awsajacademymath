@@ -268,14 +268,14 @@
   }
  },
  "pre-0": {
-  "goal": "We find: the number after 8, 7, 6 when we count backwards.",
+  "goal": "We find: the number after 8, 7, 6 when we count backward.",
   "steps": [
    "Say 8, 7, 6.",
    "Each number is 1 less.",
    "Go back 1 from 6.",
    "So the next number is 5. Write 5."
   ],
-  "why": "When we count backwards, each number is 1 less.",
+  "why": "When we count backward, each number is 1 less.",
   "say": [
    "8, 7, 6 ...",
    "1 less than 6 is 5."
@@ -319,7 +319,7 @@
   "goal": "We decide: Khadija says 5 − 2 = 7. True or False?",
   "steps": [
    "Start at 5.",
-   "Take away means jump back, not forwards.",
+   "Take away means jump back, not forward.",
    "Jump back 2. The first jump lands on 4.",
    "So Khadija is wrong. Circle False. 5 − 2 = 3."
   ],
@@ -329,7 +329,7 @@
    "Jump back 2: 4, 3.",
    "5 − 2 = 3."
   ],
-  "answer": "It is False. Khadija jumped forwards. 5 − 2 = 3.",
+  "answer": "It is False. Khadija jumped forward. 5 − 2 = 3.",
   "pic": {
    "fp": "1cmtt1w",
    "make": [
@@ -339,7 +339,7 @@
    ],
    "see": [
     ["Look at the line. The start is 5.", {"k": "own"}],
-    ["Khadija jumped 2 forwards and landed on 7.", {"k": "own", "marks": [["path", "M309,71 Q334.0,20 359,70 M359,70 l-11,-4 M359,70 l0,-13", "r"], ["t", 334.0, 30, "1", "r", 22], ["path", "M365,71 Q390.0,20 415,70 M415,70 l-11,-4 M415,70 l0,-13", "r"], ["t", 390.0, 30, "2", "r", 22]]}],
+    ["Khadija jumped 2 forward and landed on 7.", {"k": "own", "marks": [["path", "M309,71 Q334.0,20 359,70 M359,70 l-11,-4 M359,70 l0,-13", "r"], ["t", 334.0, 30, "1", "r", 22], ["path", "M365,71 Q390.0,20 415,70 M415,70 l-11,-4 M415,70 l0,-13", "r"], ["t", 390.0, 30, "2", "r", 22]]}],
     ["Take away means jump back. Jump 1 lands on 4.", {"k": "own", "marks": [["path", "M303,71 Q278.0,20 253,70 M253,70 l11,-4 M253,70 l0,-13", "g"], ["t", 278.0, 30, "1", "g", 22]]}],
     ["Jump back 1 more. Where do you land?", {"k": "own", "marks": [["path", "M303,71 Q278.0,20 253,70 M253,70 l11,-4 M253,70 l0,-13", "g"], ["t", 278.0, 30, "1", "g", 22], ["path", "M247,71 Q222.0,20 197,70 M197,70 l11,-4 M197,70 l0,-13", "g"], ["t", 222.0, 30, "2", "g", 22], ["fill", 172.0, 103, 44, 34, "w"], ["t", 194, 121, "?", "b", 34]]}],
     ["So circle True or False. Write where you land.", [{"k": "own", "h": 150, "marks": [["path", "M303,71 Q278.0,20 253,70 M253,70 l11,-4 M253,70 l0,-13", "g"], ["t", 278.0, 30, "1", "g", 22], ["path", "M247,71 Q222.0,20 197,70 M197,70 l11,-4 M197,70 l0,-13", "g"], ["t", 222.0, 30, "2", "g", 22], ["fill", 172.0, 103, 44, 34, "w"], ["t", 194, 121, "?", "b", 34]]}, {"k": "gk", "p": [["eq", "5 − 2 = 7", 38], ["eq", "5 − 2 = [?]", 38], ["opt", ["True", "False"]]]}]]
@@ -458,13 +458,13 @@
   "steps": [
    "We land on 4.",
    "We jumped back 5 to get there.",
-   "Go the other way: jump forwards 5 from 4.",
+   "Go the other way: jump forward 5 from 4.",
    "So the start is 9. 9 − 5 = 4."
   ],
-  "why": "Jumping forwards 5 undoes jumping back 5.",
+  "why": "Jumping forward 5 undoes jumping back 5.",
   "say": [
    "We land on 4.",
-   "Jump forwards 5.",
+   "Jump forward 5.",
    "The start is 9."
   ],
   "answer": "The missing number is 9. 9 − 5 = 4.",
@@ -472,13 +472,13 @@
    "fp": "7hjps1",
    "make": [
     ["Stand on 4. This is where we land.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[4, "land"]]}],
-    ["We stepped back 5 to get here. Step forwards 1.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[4]], "jumps": [[4, 5, "1"]]}],
-    ["Step forwards until you have 5 steps. Where are you?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[4]], "ask": [9], "jumps": [[4, 5, "1"], [5, 6, "2"], [6, 7, "3"], [7, 8, "4"], [8, 9, "5"]]}]
+    ["We stepped back 5 to get here. Step forward 1.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[4]], "jumps": [[4, 5, "1"]]}],
+    ["Step forward until you have 5 steps. Where are you?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[4]], "ask": [9], "jumps": [[4, 5, "1"], [5, 6, "2"], [6, 7, "3"], [7, 8, "4"], [8, 9, "5"]]}]
    ],
    "see": [
     ["Find 4 on the line. This is where we land.", [{"k": "own", "crop": [0, 0, 612, 154], "marks": [["path", "M223,121 a27,27 0 1,0 54,0 a27,27 0 1,0 -54,0", "b"]]}, {"k": "gk", "p": [["eq", "[?] − 5 = {b:4}", 44]]}]],
     ["We jumped back 5 to land on 4. Go the other way.", [{"k": "own", "crop": [0, 0, 612, 154], "marks": [["path", "M223,121 a27,27 0 1,0 54,0 a27,27 0 1,0 -54,0", "b"], ["path", "M253,71 Q278.0,20 303,70 M303,70 l-11,-4 M303,70 l0,-13", "g"], ["t", 278.0, 30, "1", "g", 22]]}, {"k": "gk", "p": [["eq", "[?] − 5 = {b:4}", 44]]}]],
-    ["Jump forwards 5. Where do you stop?", [{"k": "own", "crop": [0, 0, 612, 154], "marks": [["path", "M223,121 a27,27 0 1,0 54,0 a27,27 0 1,0 -54,0", "b"], ["path", "M253,71 Q278.0,20 303,70 M303,70 l-11,-4 M303,70 l0,-13", "g"], ["t", 278.0, 30, "1", "g", 22], ["path", "M309,71 Q334.0,20 359,70 M359,70 l-11,-4 M359,70 l0,-13", "g"], ["t", 334.0, 30, "2", "g", 22], ["path", "M365,71 Q390.0,20 415,70 M415,70 l-11,-4 M415,70 l0,-13", "g"], ["t", 390.0, 30, "3", "g", 22], ["path", "M421,71 Q446.0,20 471,70 M471,70 l-11,-4 M471,70 l0,-13", "g"], ["t", 446.0, 30, "4", "g", 22], ["path", "M477,71 Q502.0,20 527,70 M527,70 l-11,-4 M527,70 l0,-13", "g"], ["t", 502.0, 30, "5", "g", 22], ["fill", 508.0, 103, 44, 34, "w"], ["t", 530, 121, "?", "b", 34]]}, {"k": "gk", "p": [["eq", "[?] − 5 = {b:4}", 44]]}]],
+    ["Jump forward 5. Where do you stop?", [{"k": "own", "crop": [0, 0, 612, 154], "marks": [["path", "M223,121 a27,27 0 1,0 54,0 a27,27 0 1,0 -54,0", "b"], ["path", "M253,71 Q278.0,20 303,70 M303,70 l-11,-4 M303,70 l0,-13", "g"], ["t", 278.0, 30, "1", "g", 22], ["path", "M309,71 Q334.0,20 359,70 M359,70 l-11,-4 M359,70 l0,-13", "g"], ["t", 334.0, 30, "2", "g", 22], ["path", "M365,71 Q390.0,20 415,70 M415,70 l-11,-4 M415,70 l0,-13", "g"], ["t", 390.0, 30, "3", "g", 22], ["path", "M421,71 Q446.0,20 471,70 M471,70 l-11,-4 M471,70 l0,-13", "g"], ["t", 446.0, 30, "4", "g", 22], ["path", "M477,71 Q502.0,20 527,70 M527,70 l-11,-4 M527,70 l0,-13", "g"], ["t", 502.0, 30, "5", "g", 22], ["fill", 508.0, 103, 44, 34, "w"], ["t", 530, 121, "?", "b", 34]]}, {"k": "gk", "p": [["eq", "[?] − 5 = {b:4}", 44]]}]],
     ["So write the start number. Then jump back 5 to check.", [{"k": "own", "crop": [0, 0, 612, 154], "marks": [["path", "M253,71 Q278.0,20 303,70 M303,70 l-11,-4 M303,70 l0,-13", "g"], ["t", 278.0, 30, "1", "g", 22], ["path", "M309,71 Q334.0,20 359,70 M359,70 l-11,-4 M359,70 l0,-13", "g"], ["t", 334.0, 30, "2", "g", 22], ["path", "M365,71 Q390.0,20 415,70 M415,70 l-11,-4 M415,70 l0,-13", "g"], ["t", 390.0, 30, "3", "g", 22], ["path", "M421,71 Q446.0,20 471,70 M471,70 l-11,-4 M471,70 l0,-13", "g"], ["t", 446.0, 30, "4", "g", 22], ["path", "M477,71 Q502.0,20 527,70 M527,70 l-11,-4 M527,70 l0,-13", "g"], ["t", 502.0, 30, "5", "g", 22], ["fill", 508.0, 103, 44, 34, "w"], ["t", 530, 121, "?", "b", 34]]}, {"k": "gk", "p": [["eq", "[?] − 5 = 4", 44]]}]]
    ]
   },

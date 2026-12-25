@@ -253,7 +253,7 @@
    },
    {
     "slug": "g2-hundreds-tens-and-ones",
-    "why": "moved up: chart before partition"
+    "why": "moved up: chart before break apart"
    },
    {
     "slug": "g2-partition-numbers-to-1000",
@@ -261,7 +261,7 @@
    },
    {
     "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
-    "why": "moved after partition"
+    "why": "moved after break apart"
    },
    {
     "slug": "g2-flexible-partitioning-of-numbers-to-1000",
@@ -1859,7 +1859,7 @@
    },
    {
     "slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
-    "why": "L and mL on one jug"
+    "why": "L and mL on one pitcher"
    },
    {
     "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",

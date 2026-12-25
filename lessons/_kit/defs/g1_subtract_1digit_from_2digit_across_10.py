@@ -119,9 +119,9 @@ L["guide"] = {
 <h4>Key model</h4><p>Part-whole (split the number taken away) and a 2-jump number line; base 10 for the exchange.</p>
 <h4>Avoid</h4><p>Column subtraction and borrowing notation. One big uncontrolled jump.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Each box reviews an earlier skill (last week, last month, last term, fluency).</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Subtract from a multiple of 10: 40 − 6 = 34.</li><li>Partition: 8 is 6 and 2.</li><li>Reach the ten: 15 − 5 = 10.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Subtract from a multiple of 10: 40 − 6 = 34.</li><li>Break apart: 8 is 6 and 2.</li><li>Reach the ten: 15 − 5 = 10.</li></ul>
 <div class="dnm"><b>Gate:</b> bridging fails if students cannot reach the ten. Secure “how many to get to the ten?” first (32 to 30 is 2). Use the instructional assistant pre-teach number line.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partition</b> = split into parts</li><li><b>cross a ten</b> = stop on the ten on the way</li><li><b>exchange</b> = swap a ten for ten ones</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>break apart</b> = split into parts</li><li><b>cross a ten</b> = stop on the ten on the way</li><li><b>exchange</b> = swap a ten for ten ones</li></ul>
 <h4>Teacher words</h4><ul><li>“How many do we subtract to get to the ten?”</li><li>“Split the number. What are the two parts?”</li><li>“Now subtract what is left. Where do we land?”</li><li>“Not enough ones? What can we exchange?”</li></ul>
 <h4>Routine</h4><p>Find the ten, split, jump to the ten, jump the rest, say it. Rehearse: choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Count back across a ten (33 − 5); link to 13 − 5.</li><li>Find how many to get to the ten (45 to 40 is 5).</li><li>Split the number taken away (8 = 5 and 3).</li><li>Jump to the ten, then the rest.</li><li>Show the base 10 exchange; compare methods.</li></ol>
@@ -131,7 +131,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Give the small fact first (13 − 5), then add a ten and repeat (23 − 5).</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10, part-whole mats and 0 to 100 number lines on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: split, jump to the ten, subtract the rest. Leave base 10 (★★) and the bigger numbers until bridging is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>36 − 8: 8 = 6 and 2, 30, 28. Shows: partitions and bridges the ten.</li><li>46 − 9 = 37 and a method choice. Shows: chooses an efficient method.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>36 − 8: 8 = 6 and 2, 30, 28. Shows: breaks apart and bridges the ten.</li><li>46 − 9 = 37 and a method choice. Shows: chooses an efficient method.</li></ul>
 <h4>Show call</h4><p>Show 53 − 6: “How do we split 6 to reach 50? Where do we land?” (3 and 3, 50, 47)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“I subtract ___ to reach the ten, then subtract another ___.”</p><h4>Support</h4><p>Base 10, part-whole mats and number lines on the tables.</p>""",
@@ -147,7 +147,7 @@ for p, g in zip(L["prereq"], [
         stuck="Gate: if reaching the ten is not secure, practice “32 to 30 is 2” on the instructional assistant pre-teach number line."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Split the number you take away so the first jump lands on the ten.",
-                       ell="Pre-teach 3 words only: partition, cross a ten, exchange. Point to the ringed ten on the line.",
+                       ell="Pre-teach 3 words only: break apart, cross a ten, exchange. Point to the ringed ten on the line.",
                        student="“I subtract 5 to reach the ten, then subtract another 2.” Rehearse: choral, partner, on your own.",
                        tier2="Model with a real number line and 2 colored jumps. Keep the part-whole beside it.")
 for p, g in zip(L["ido"], [
@@ -202,7 +202,7 @@ for p, g in zip(L["youdo"], [
         reveals="Reasons about size. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="Partition and bridge the ten.", reveals="Splits 8 into 6 and 2, lands on 30, then 28.", ell="Read the question aloud. Point to the ringed 30.",
+    _gd(point="Break apart and bridge the ten.", reveals="Splits 8 into 6 and 2, lands on 30, then 28.", ell="Read the question aloud. Point to the ringed 30.",
         tier2="Read aloud; allow a part-whole mat.", watch="One big jump to 27 or 29. Note it; do not correct during the exit ticket."),
     _gd(point="Choose an efficient method.", reveals="Finds 37 and explains a choice.", ell="Teach “choose” and “why”. Frame: “I chose ___ because ___.”",
         tier2="Read aloud; allow base 10.", watch="46 − 9 = 43 (9 − 6). Note it for tomorrow."),

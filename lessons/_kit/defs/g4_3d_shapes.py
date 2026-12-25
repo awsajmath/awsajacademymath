@@ -200,7 +200,7 @@ def _add_support(L, sup):
 F3 = lambda *n: {"k": "shapes3d", "shapes": list(n), "show": ["faces", "edges", "vertices"]}
 _add_support(L, {
     "prereq": [
-        _sup(["Hold a real cube (a dice or a box).", "Touch each face: all squares, all the same size.", "Say: “It is a cube.”"],
+        _sup(["Hold a real cube (a die or a box).", "Touch each face: all squares, all the same size.", "Say: “It is a cube.”"],
              ["Look at the picture.", "Trace the front face: a square.", "All 6 faces are equal squares."],
              "“A cube is solid. Every face is the same square.”", [S3("cube")]),
         _sup(["Make a pentagon with 5 straws or sticks.", "Touch and count each side: 1, 2, 3, 4, 5."],

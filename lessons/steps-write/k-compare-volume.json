@@ -120,19 +120,19 @@
   "answer": "B has the least water."
  },
  "youdo-4": {
-  "goal": "We decide: does jug B have more or less water than jug A?",
+  "goal": "We decide: does pitcher B have more or less water than pitcher A?",
   "steps": [
-   "The jugs are the same.",
-   "Find the water line in jug B and in jug A.",
-   "The water in jug B is lower.",
-   "So circle less. Jug B has less water than jug A."
+   "The pitchers are the same.",
+   "Find the water line in pitcher B and in pitcher A.",
+   "The water in pitcher B is lower.",
+   "So circle less. Pitcher B has less water than pitcher A."
   ],
   "why": "In the same containers, the higher water is more.",
   "say": [
    "Lower water is less.",
-   "Jug B has less."
+   "Pitcher B has less."
   ],
-  "answer": "Jug B has less water than jug A."
+  "answer": "Pitcher B has less water than pitcher A."
  },
  "youdo-5": {
   "goal": "We find: the glasses in order, least water first.",

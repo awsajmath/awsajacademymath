@@ -47,8 +47,8 @@
    "q": "Circle the cylinder.",
    "seen_in": "pk-3-d-shapes-patterns/priority-pre 5",
    "why": "The key also answered a step that is not in the question.",
-   "note": "the tin (in the middle): a curved surface and circle faces",
-   "full": "the tin (in the middle): a curved surface and circle faces"
+   "note": "the can (in the middle): a curved surface and circle faces",
+   "full": "the can (in the middle): a curved surface and circle faces"
   },
   {
    "sig": "bc2d0950f2e5",
@@ -1082,11 +1082,11 @@
   },
   {
    "sig": "fa5f71f03fc5",
-   "q": "Draw stones. Fill the jug to the top.",
+   "q": "Draw stones. Fill the pitcher to the top.",
    "seen_in": "pk-mass-capacity/priority-post 4",
    "why": "The online words asked to pick one (or a place), but this is a drawing or coloring task.",
    "online": {
-    "form_prompt": "Draw stones. Fill the jug to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form_prompt": "Draw stones. Fill the pitcher to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
     "kind": "number",
     "answer": "1",
     "accept": [
@@ -1936,16 +1936,16 @@
      "the cube",
      "a cube",
      "cuboid",
-     "the cuboid",
-     "a cuboid",
+     "the rectangular prism",
+     "a rectangular prism",
      "rectangular prism",
      "the rectangular prism",
      "a rectangular prism",
-     "cube or cuboid",
-     "the cube or the cuboid",
-     "cube and cuboid",
-     "cuboid and cube",
-     "cuboid or cube",
+     "cube or rectangular prism",
+     "the cube or the rectangular prism",
+     "cube and rectangular prism",
+     "rectangular prism and cube",
+     "rectangular prism or cube",
      "box",
      "a box",
      "the box",
@@ -2731,11 +2731,11 @@
   },
   {
    "sig": "ed2381e030c0",
-   "q": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+   "q": "The bus moves 2 squares forward. Draw a dot where it stops.",
    "seen_in": "domain-k-g/post 1",
    "why": "The online question took only one full sentence, not the number of the square.",
    "online": {
-    "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops. Which square is the dot in? Count from the left. Type the number.",
+    "form_prompt": "The bus moves 2 squares forward. Draw a dot where it stops. Which square is the dot in? Count from the left. Type the number.",
     "kind": "number",
     "answer": "3",
     "accept": [
@@ -2757,11 +2757,11 @@
   },
   {
    "sig": "c5d1c0dc0ab5",
-   "q": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+   "q": "The bus moves 2 squares forward. Draw a dot where it stops.",
    "seen_in": "quiz-k-essential/w20 3",
    "why": "The online question took only one full sentence, not the number of the square.",
    "online": {
-    "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops. Which square is the dot in? Count from the left. Type the number.",
+    "form_prompt": "The bus moves 2 squares forward. Draw a dot where it stops. Which square is the dot in? Count from the left. Type the number.",
     "kind": "number",
     "answer": "4",
     "accept": [
@@ -2783,11 +2783,11 @@
   },
   {
    "sig": "b74cc9d8b49b",
-   "q": "The bus moves 3 squares backwards. Draw a dot where it stops.",
+   "q": "The bus moves 3 squares backward. Draw a dot where it stops.",
    "seen_in": "quiz-k-priority/w20 4",
    "why": "The online question took only one full sentence, not the number of the square.",
    "online": {
-    "form_prompt": "The bus moves 3 squares backwards. Draw a dot where it stops. Which square is the dot in? Count from the left. Type the number.",
+    "form_prompt": "The bus moves 3 squares backward. Draw a dot where it stops. Which square is the dot in? Count from the left. Type the number.",
     "kind": "number",
     "answer": "6",
     "accept": [
@@ -3148,10 +3148,10 @@
    "sig_now": "560f19cf7a50",
    "q": "10 candies. Sam has 2. Mo has the rest. How many candies does Mo have?",
    "seen_in": "quiz-k-priority/w26 5",
-   "why": "The question says candies but the answer line said sweets.",
+   "why": "The question says candies but the answer line said candies.",
    "student": [
     [
-     " sweets.",
+     " candies.",
      " candies."
     ]
    ],
@@ -3171,10 +3171,10 @@
    "sig_now": "8b63f000b3f4",
    "q": "10 candies. Sam has 3. Mo has the rest. How many candies does Mo have?",
    "seen_in": "quiz-k-essential/w23 1",
-   "why": "The question says candies but the answer line said sweets.",
+   "why": "The question says candies but the answer line said candies.",
    "student": [
     [
-     " sweets.",
+     " candies.",
      " candies."
     ]
    ],
@@ -9230,7 +9230,7 @@
   },
   {
    "sig": "3671dd4a65a9",
-   "q": "Shade the jug to show 950 mL.",
+   "q": "Shade the pitcher to show 950 mL.",
    "seen_in": "quiz-g3-priority/w26 5",
    "why": "The 3rd mark is 750 mL, not 950 mL.",
    "note": "Shade to just below the 1 L mark (950 mL).",
@@ -9840,11 +9840,11 @@
   },
   {
    "sig": "4e94ccd0730e",
-   "q": "Partition 63. Then divide by 3.",
+   "q": "Break apart 63. Then divide by 3.",
    "seen_in": "domain-g3-oa/pre 12",
    "why": "The online answer was only the first step.",
    "online": {
-    "form_prompt": "Partition 63. Then divide by 3. 63 ÷ 3 = ___",
+    "form_prompt": "Break apart 63. Then divide by 3. 63 ÷ 3 = ___",
     "kind": "number",
     "answer": "21",
     "accept": [
@@ -9872,7 +9872,7 @@
   },
   {
    "sig": "b076296575e4",
-   "q": "Work out 18 × 4. Partition 18 into 10 and 8.",
+   "q": "Work out 18 × 4. Break apart 18 into 10 and 8.",
    "seen_in": "quiz-g3-standard/w12 4",
    "why": "The online question asked for 5 numbers but took only the last sentence, and the key boxes were empty.",
    "fill": [
@@ -9884,7 +9884,7 @@
    ],
    "full": "10 × 4 = 40, 8 × 4 = 32. 40 + 32 = 72",
    "online": {
-    "form_prompt": "Work out 18 × 4. Partition 18 into 10 and 8. 10 × 4 = (a) ___ 8 × 4 = (b) ___ (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them.",
+    "form_prompt": "Work out 18 × 4. Break apart 18 into 10 and 8. 10 × 4 = (a) ___ 8 × 4 = (b) ___ (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them.",
     "kind": "text",
     "answer": "40; 32; 40; 32; 72",
     "accept": [
@@ -10456,7 +10456,7 @@
   },
   {
    "sig": "f68fd0f70738",
-   "q": "Find 15 × 3. Partition 15 into 10 and 5.",
+   "q": "Find 15 × 3. Break apart 15 into 10 and 5.",
    "seen_in": "quiz-g3-essential/w08 1",
    "why": "The key left the two boxes in the picture empty.",
    "pic": [
@@ -10743,11 +10743,11 @@
   },
   {
    "sig": "968ff804a1cf",
-   "q": "Partition 364.",
+   "q": "Break apart 364.",
    "seen_in": "quiz-path-counting-place-value-g3/w01 3",
    "why": "The student writes 2 numbers, but the online answer was a full sentence.",
    "online": {
-    "form_prompt": "Partition 364. 364 = 300 + (a) ___ + (b) ___ Type the answers in order, with a ; between them.",
+    "form_prompt": "Break apart 364. 364 = 300 + (a) ___ + (b) ___ Type the answers in order, with a ; between them.",
     "kind": "text",
     "answer": "60; 4",
     "accept": [
@@ -10762,11 +10762,11 @@
   },
   {
    "sig": "8b2a1d670b23",
-   "q": "Write the number shown. Partition it.",
+   "q": "Write the number shown. Break it apart.",
    "seen_in": "quiz-path-counting-place-value-g3/w01 4",
    "why": "The student writes 4 numbers, but the online answer was a full sentence.",
    "online": {
-    "form_prompt": "Write the number shown. Partition it. (a) ___ = (b) ___ + (c) ___ + (d) ___ Type the answers in order, with a ; between them.",
+    "form_prompt": "Write the number shown. Break it apart. (a) ___ = (b) ___ + (c) ___ + (d) ___ Type the answers in order, with a ; between them.",
     "kind": "text",
     "answer": "216; 200; 10; 6",
     "accept": [
@@ -15535,11 +15535,11 @@
   },
   {
    "sig": "6dcb226fea74",
-   "q": "Multiply 1 1/6 × 4. Partition first.",
+   "q": "Multiply 1 1/6 × 4. Break apart first.",
    "seen_in": "g4-fractions-b/standard-post 3",
    "why": "The online words asked for 2 values, but only the mixed number in one piece was accepted.",
    "online": {
-    "form_prompt": "Multiply 1 1/6 × 4. Partition first. 1 1/6 × 4 = ___ Type the mixed number, like 2 1/3.",
+    "form_prompt": "Multiply 1 1/6 × 4. Break apart first. 1 1/6 × 4 = ___ Type the mixed number, like 2 1/3.",
     "kind": "text",
     "answer": "4 4/6",
     "accept": [
@@ -15558,11 +15558,11 @@
   },
   {
    "sig": "b2f3fffb1113",
-   "q": "Multiply 1 1/6 × 4. Partition first.",
+   "q": "Multiply 1 1/6 × 4. Break apart first.",
    "seen_in": "quiz-g4-standard/w16 3",
    "why": "The online words asked for 2 values, but only the mixed number in one piece was accepted.",
    "online": {
-    "form_prompt": "Multiply 1 1/6 × 4. Partition first. 1 1/6 × 4 = ___ Type the mixed number, like 2 1/3.",
+    "form_prompt": "Multiply 1 1/6 × 4. Break apart first. 1 1/6 × 4 = ___ Type the mixed number, like 2 1/3.",
     "kind": "text",
     "answer": "4 4/6",
     "accept": [
@@ -15581,11 +15581,11 @@
   },
   {
    "sig": "b0a77fdbd5f3",
-   "q": "Multiply 1 1/9 × 4. Partition first.",
+   "q": "Multiply 1 1/9 × 4. Break apart first.",
    "seen_in": "g4-fractions-b/standard-pre 3",
    "why": "The online words asked for 2 values, but only the mixed number in one piece was accepted.",
    "online": {
-    "form_prompt": "Multiply 1 1/9 × 4. Partition first. 1 1/9 × 4 = ___ Type the mixed number, like 2 1/3.",
+    "form_prompt": "Multiply 1 1/9 × 4. Break apart first. 1 1/9 × 4 = ___ Type the mixed number, like 2 1/3.",
     "kind": "text",
     "answer": "4 4/9",
     "accept": [
@@ -16095,11 +16095,11 @@
   },
   {
    "sig": "0f83fd6a6ea6",
-   "q": "Partition 438,390.",
+   "q": "Break apart 438,390.",
    "seen_in": "quiz-g4-essential/w03 3",
    "why": "The online question asked for a ; between the 5 numbers but did not accept it.",
    "online": {
-    "form_prompt": "Partition 438,390. 438,390 = (a) ___ + (b) ___ + (c) ___ + (d) ___ + (e) ___ Type the answers in order, with a ; between them.",
+    "form_prompt": "Break apart 438,390. 438,390 = (a) ___ + (b) ___ + (c) ___ + (d) ___ + (e) ___ Type the answers in order, with a ; between them.",
     "kind": "text",
     "answer": "400,000; 30,000; 8,000; 300; 90",
     "accept": [
@@ -18020,7 +18020,7 @@
   },
   {
    "sig": "014cf0aa4b1f",
-   "q": "Find the input. Work backwards.",
+   "q": "Find the input. Work backward.",
    "seen_in": "domain-g5-oa/pre 2",
    "why": "The input box and the work-backwards box in the picture were empty on the key.",
    "pic": [
@@ -18042,7 +18042,7 @@
   },
   {
    "sig": "bbf8d19ea124",
-   "q": "Find the input. Work backwards.",
+   "q": "Find the input. Work backward.",
    "seen_in": "domain-g5-oa/post 2",
    "why": "The input box and the work-backwards box in the picture were empty on the key.",
    "pic": [
@@ -18064,7 +18064,7 @@
   },
   {
    "sig": "a77b9571914e",
-   "q": "Find the input. Work backwards.",
+   "q": "Find the input. Work backward.",
    "seen_in": "quiz-path-operations-algebra-g5/w02 2",
    "why": "The input box and the work-backwards box in the picture were empty on the key.",
    "pic": [
@@ -20266,11 +20266,11 @@
   },
   {
    "sig": "2adf51da795c",
-   "q": "Partition the mixed number. Multiply each part.",
+   "q": "Break apart the mixed number. Multiply each part.",
    "seen_in": "g5-fractions-b/standard-post 1",
    "why": "The accepted answer was the whole working, so the plain right answer was marked wrong.",
    "online": {
-    "form_prompt": "Partition the mixed number. Multiply each part. 2 × 3 = (a) ___ 2/5 × 3 = (b) ___ 2 2/5 × 3 = (c) ___. Type the answers in order, with a ; between them.",
+    "form_prompt": "Break apart the mixed number. Multiply each part. 2 × 3 = (a) ___ 2/5 × 3 = (b) ___ 2 2/5 × 3 = (c) ___. Type the answers in order, with a ; between them.",
     "kind": "text",
     "answer": "6; 6/5; 7 1/5",
     "accept": [
@@ -20855,16 +20855,16 @@
   },
   {
    "sig": "3882222985e9",
-   "q": "A coach seats 24 people. 768 people travel. How many coaches are needed?",
+   "q": "A bus seats 24 people. 768 people travel. How many buses are needed?",
    "seen_in": "domain-g5-nbt/post 5",
-   "why": "The online words asked for 2 answers, but only \"32 coaches\" was accepted.",
+   "why": "The online words asked for 2 answers, but only \"32 buses\" was accepted.",
    "online": {
-    "form_prompt": "A coach seats 24 people. 768 people travel. How many coaches are needed? 768 ÷ 24 = ___",
+    "form_prompt": "A bus seats 24 people. 768 people travel. How many buses are needed? 768 ÷ 24 = ___",
     "kind": "number",
     "answer": "32",
     "accept": [
      "32",
-     "32 coaches"
+     "32 buses"
     ],
     "scoring": "auto",
     "choices": []
@@ -22233,7 +22233,7 @@
    "sig": "88587093a4a2",
    "q": "The bar has 6 equal parts. Paint covers 3 parts. What fractions could be shaded? Circle all.",
    "seen_in": "rung-fractions-decimals-percentages-g3/rung-pre 2",
-   "why": "The right choices were not circled; online has one tick for each.",
+   "why": "The right choices were not circled; online has one tick mark for each.",
    "mark": [
     "1/6",
     "2/6",
@@ -22445,20 +22445,20 @@
   },
   {
    "sig": "53f0132b19bb",
-   "q": "Which jug holds more? Circle it.",
+   "q": "Which pitcher holds more? Circle it.",
    "seen_in": "rung-measurement-pk/rung-pre 7",
-   "why": "Online only accepted \"the big jug\".",
+   "why": "Online only accepted \"the big pitcher\".",
    "online": {
-    "form_prompt": "Which jug holds more? Circle it.",
+    "form_prompt": "Which pitcher holds more? Circle it.",
     "kind": "text",
-    "answer": "the big jug",
+    "answer": "the big pitcher",
     "accept": [
-     "the big jug",
-     "The big jug",
+     "the big pitcher",
+     "The big pitcher",
      "big",
      "Big",
-     "big jug",
-     "Big jug"
+     "big pitcher",
+     "Big pitcher"
     ],
     "scoring": "auto",
     "choices": [],
@@ -22467,20 +22467,20 @@
   },
   {
    "sig": "51da47a3f740",
-   "q": "Which jug holds more? Circle it.",
+   "q": "Which pitcher holds more? Circle it.",
    "seen_in": "rung-measurement-pk/rung-pre 8",
-   "why": "Online only accepted \"the big jug\".",
+   "why": "Online only accepted \"the big pitcher\".",
    "online": {
-    "form_prompt": "Which jug holds more? Circle it.",
+    "form_prompt": "Which pitcher holds more? Circle it.",
     "kind": "text",
-    "answer": "the big jug",
+    "answer": "the big pitcher",
     "accept": [
-     "the big jug",
-     "The big jug",
+     "the big pitcher",
+     "The big pitcher",
      "big",
      "Big",
-     "big jug",
-     "Big jug"
+     "big pitcher",
+     "Big pitcher"
     ],
     "scoring": "auto",
     "choices": [],
@@ -23796,7 +23796,7 @@
    "why": "The answer line said \"sweets\"; the question says candies.",
    "student": [
     [
-     " sweets.",
+     " candies.",
      " candies."
     ]
    ],
@@ -23821,7 +23821,7 @@
    "why": "The answer line said \"sweets\"; the question says candies.",
    "student": [
     [
-     " sweets.",
+     " candies.",
      " candies."
     ]
    ],
@@ -23846,7 +23846,7 @@
    "why": "The answer line said \"sweets\"; the question says candies. The key boxes were empty.",
    "student": [
     [
-     "</span> sweets</span>",
+     "</span> candies</span>",
      "</span> candies</span>"
     ]
    ],
@@ -24489,7 +24489,7 @@
    "why": "\"Cuboid\" is a UK word.",
    "student": [
     [
-     "A cuboid <span class=\"nw\">has ",
+     "A rectangular prism <span class=\"nw\">has ",
      "It <span class=\"nw\">has "
     ]
    ],
@@ -24966,14 +24966,14 @@
    "seen_in": "quiz-path-measurement-pk/w02 7",
    "why": "Online only accepted a whole sentence.",
    "online": {
-    "form_prompt": "Count the cups. Glass: 2 cups. Jug: 4 cups. Bottle: 3 cups. Which one holds the most? Type glass, jug or bottle.",
+    "form_prompt": "Count the cups. Glass: 2 cups. Pitcher: 4 cups. Bottle: 3 cups. Which one holds the most? Type glass, pitcher or bottle.",
     "kind": "text",
-    "answer": "jug",
+    "answer": "pitcher",
     "accept": [
      "jug",
-     "the jug",
+     "the pitcher",
      "Jug",
-     "The jug"
+     "The pitcher"
     ],
     "scoring": "auto",
     "choices": [],
@@ -24986,7 +24986,7 @@
    "seen_in": "quiz-path-measurement-pk/w02 8",
    "why": "Online asked the teacher to check a choice.",
    "online": {
-    "form_prompt": "Which one holds more? Type jug or bucket.",
+    "form_prompt": "Which one holds more? Type pitcher or bucket.",
     "kind": "text",
     "answer": "bucket",
     "accept": [
@@ -25555,7 +25555,7 @@
    "sig": "4d6cb38ce35e",
    "q": "Three layers. Work from the inside out.",
    "seen_in": "quiz-path-operations-algebra-g5/w01 4",
-   "why": "Online only accepted the whole line with brackets.",
+   "why": "Online only accepted the whole line with parentheses.",
    "online": {
     "form_prompt": "Find {50 − [4 × (2 + 3)]} ÷ 3. Work from the inside out. ( ) = (a) ___ [ ] = (b) ___ { } = (c) ___ Answer = (d) ___ Type the answers in order, with a ; between them.",
     "kind": "text",

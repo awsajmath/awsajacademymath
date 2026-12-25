@@ -26,7 +26,7 @@ DOTS = {"k": "dots"}
 W4, WARM = w4([
     dict(q=big("4 + 1 = {B}"), a="5", slide="4 + 1 = ___", strand="Add", when="fluency", calc=True),
     dict(q=f'Circle the <b>longer</b> line.{vis(svg.two_lines(True))}', a="the top line", slide="Circle the longer line.", strand="Length", when="last month"),
-    dict(q=f'Count backwards.{vis(trk([20, 19, 18, None], cell=56, h=56, fs=30))}', a="17", slide="Count backwards: 20, 19, 18, ___", strand="Counting", when="last term"),
+    dict(q=f'Count backward.{vis(trk([20, 19, 18, None], cell=56, h=56, fs=30))}', a="17", slide="Count backward: 20, 19, 18, ___", strand="Counting", when="last term"),
     dict(q=f'Count. How many?{vis(svg.frames(1, 5, cell=20))}{big("{B}")}', a="15", slide="1 full ten frame and 5 more. How many?", strand="Place value", when="last term"),
 ])
 

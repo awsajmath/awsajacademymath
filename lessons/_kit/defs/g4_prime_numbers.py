@@ -198,7 +198,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★★ Use clues to find a prime.", student="“37 is 36 + 1 and 40 − 3.”",
         steps="1. List primes 11 to 37. 2. Keep 1 more than 6s: 13, 19, 31, 37. 3. Check 3 less than 10s: 37.",
         tell="“Use one clue at a time and cross out.”", ell="Pre-teach “multiple of 6”.",
-        tier2="Give the primes list to tick.", watch="Stopping at 13. Response: “Check the last clue: 13 + 3 = 16.”",
+        tier2="Give the primes list to tick mark.", watch="Stopping at 13. Response: “Check the last clue: 13 + 3 = 16.”",
         reveals="Combines primes with multiples."),
     _gd(point="★★★ Two clues: multiples and factors.", student="“23 is 22 + 1 and 23 + 1 = 24, a factor of 48.”",
         steps="1. Factors of 48 minus 1: 1, 2, 3, 5, 7, 11, 15, 23, 47. 2. Which is 1 more than a multiple of 11? 3. 23.",

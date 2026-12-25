@@ -7,7 +7,7 @@ BANK = {
     "Represent numbers to 100": [
         Q("2.NBT.A.1", "What number is shown?", svg=b10(0, 6, 3, s=10), work=frame(B(63)), wrong=[("36", "read the ones first")]),
     ],
-    "Partition numbers to 100": [
+    "Break apart numbers to 100": [
         Q("2.NBT.A.3", "Fill in.", work=frame("85 = ", B(80), " + ", B(5)), wrong=[("8 + 5", "wrote the digits, not their values")]),
     ],
     "Hundreds": [
@@ -18,11 +18,11 @@ BANK = {
         Q("2.NBT.A.1", "What number is shown?", svg=b10(3, 4, 6, s=8), work=frame(B(346)),
           wrong=[("643", "read the ones first"), ("13", "counted the blocks, not their value")]),
     ],
-    "Partition numbers to 1,000": [
-        Q("2.NBT.A.3", "Partition 361.", work=frame("361 = ", B(300), " + ", B(60), " + ", B(1)),
+    "Break apart numbers to 1,000": [
+        Q("2.NBT.A.3", "Break apart 361.", work=frame("361 = ", B(300), " + ", B(60), " + ", B(1)),
           wrong=[("3 + 6 + 1", "wrote the digits, not their values")]),
     ],
-    "Flexible partitioning of numbers to 1,000": [
+    "Break apart numbers to 1,000 in different ways": [
         Q("2.NBT.A.3", "Fill in.", work=frame("452 = 400 + ", B(40), " + 12"), wrong=[("50", "used 400 + 50 + 2")]),
     ],
     "Read and write numbers to 1,000 in words, numerals and expanded form": [

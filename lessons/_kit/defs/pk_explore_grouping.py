@@ -196,7 +196,7 @@ _sup26(L, {
     "prereq": [
         _S(["Put 3 cookies on each of 2 plates.", "Take one from each plate at the same time.", "Both run out together: equal."], ["Draw a line from each cookie to one on the other plate.", "No cookie left alone: circle yes."],
            "“3 and 3: the plates are equal.”", EG(2, 3, "cookies")),
-        _S(["Put a counter on each sheep.", "Move each counter off as you count: 1 to 8."], ["Tick each sheep as you count.", "Say the last number: 8."],
+        _S(["Put a counter on each sheep.", "Move each counter off as you count: 1 to 8."], ["Check off each sheep as you count.", "Say the last number: 8."],
            "“The last number tells how many: 8.”", [{"k": "counters", "n": 8, "color": "red", "rows": 4}, {"k": "objects", "kind": "teddy", "n": 8}]),
     ],
     "ido": [
@@ -237,12 +237,12 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 4."],
           point="The last number we say tells how many: 4.", ell="Frame: “There are 4 dots.”", tier2="Put a counter on each dot as you count.",
           watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 4}],
-          support=_S(["Put a counter on each of the 4 dots.", "Move each one off as you count."], ["Draw the 4 dots.", "Tick each dot as you count."],
+          support=_S(["Put a counter on each of the 4 dots.", "Move each one off as you count."], ["Draw the 4 dots.", "Check off each dot as you count."],
                      "“The last number tells how many: 4.”", [{"k": "dotcards", "n": 4}, {"k": "counters", "n": 4, "color": "red", "rows": 2}])),
     _gd26(intro="In this box we find the copy that is the same.", steps=["Look at the house at the top.", "Look at each copy: the door, the window, the roof.", "Circle the copy with the window."],
           point="The same means every shape is there, in the same place.", ell="Frame: “This one is the same. It has a window.”", tier2="Point to each shape in the top house, then find it in each copy.",
           watch="Circling the copy with no window. Response: “Look for the window. Is it there?”", tools=[{"k": "patternblocks", "set": "blocks", "pieces": ["square", "triangle"]}],
-          support=_S(["Build the house with a square and a triangle block.", "Add a small square for the window.", "Hold it by each copy: which one matches?"], ["Point to each shape in the top house.", "Tick it in each copy.", "Circle the copy with every tick."],
+          support=_S(["Build the house with a square and a triangle block.", "Add a small square for the window.", "Hold it by each copy: which one matches?"], ["Point to each shape in the top house.", "Check off it in each copy.", "Circle the copy with every tick mark."],
                      "“Every shape is there, so it is the same.”", [{"k": "patternblocks", "set": "blocks", "pieces": ["square", "triangle", "square"]}])),
     _gd26(intro="In this box we find the missing number.", steps=["Say the numbers: 20, 21.", "Say the next number: 22.", "Check: 22, then 23, 24."],
           point="Each number on the track is 1 more than the one before: after 21 comes 22.", ell="Frame: “The missing number is 22.”", tier2="Count along the track with a finger.",

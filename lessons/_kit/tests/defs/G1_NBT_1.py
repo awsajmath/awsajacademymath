@@ -8,7 +8,7 @@ U = dict(
         dict(id="S1", name="Tens and ones (base ten)", steps=["Recognize tens and ones"], ccss="1.NBT.B.2", type="write 'tens / ones'",
              exam=["G1 NBT Q3"], anchor=True),
         dict(id="S2", name="Place value chart", steps=["Use a place value chart"], ccss="1.NBT.B.2", type="write numeral"),
-        dict(id="S3", name="Partition (and flexibly)", steps=["Partition numbers to 100", "Flexibly partition numbers to 100",
+        dict(id="S3", name="Break apart (and flexibly)", steps=["Break apart numbers to 100", "Break apart numbers to 100 in different ways",
              "Write numbers to 100 in expanded form"], ccss="1.NBT.B.2", type="fill blank", anchor=True),
         dict(id="S4", name="Count on to 120", steps=["Numbers to 20", "Count on to 120"], ccss="1.NBT.A.1", type="fill blanks",
              exam=["G1 NBT Q1"]),

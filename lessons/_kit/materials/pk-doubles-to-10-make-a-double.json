@@ -76,7 +76,7 @@
    "type": "real",
    "print_instead": "printed spinner with a pencil and paper clip",
    "used_in": "lesson",
-   "example": "Roll a dice: 4.",
+   "example": "Roll a die: 4.",
    "sources": [
     "I Do (slide 8)",
     "I Do (slide 9)"

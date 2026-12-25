@@ -93,7 +93,7 @@ L["guide"] = {
 <h4>SPED access (M.EE.4.OA.5)</h4><p>Predict what comes next in a shape pattern; copy a step with tiles before drawing.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, fractions, time, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count squares in a figure.</li><li>Extend an add rule.</li><li>Continue a repeating pattern.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting squares is not accurate, tick each square as it is counted, or build with tiles.</div>""",
+<div class="dnm"><b>Gate:</b> if counting squares is not accurate, check off each square as it is counted, or build with tiles.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>step</b> = one picture in the pattern</li><li><b>growing pattern</b> = each step gets bigger by the same rule</li><li><b>added</b> = the new squares</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the same? What is new?”</li><li>“Where do the new squares go?”</li><li>“How many are added each step?”</li></ul>
 <h4>Routine</h4><p>Count each step, find the new squares, say the rule, draw the next step, count to check.</p>""",
@@ -117,7 +117,7 @@ L["learn_guide"] = _gd(point="Find what is added each step, then add it again.",
                        tier2="Build each step with tiles; add the new tiles in another color (M.EE.4.OA.5).")
 for p, g in zip(L["prereq"], [
     _gd(point="Count squares in a figure.", say="“Touch and count each square once.”",
-        ell="Frame: “There are ___ squares.”", tier2="Tick each square as you count.",
+        ell="Frame: “There are ___ squares.”", tier2="Check off each square as you count.",
         watch="Counting the corner twice (6). Response: “Touch each square once.”",
         stuck="Gate: if counting is not accurate, build the figure with tiles first."),
     _gd(point="Extend an add rule.", say="“5, 7, 9: what is added?”",
@@ -183,7 +183,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Count the orange squares: 3. 2. 10 + 3 = 13.",
         tell="“One new square on each end and one at the bottom.”", ell="Frame: “Step 4 has ___.”",
         tier2="Point to each orange square.", watch="Writing 12. Response: “Count the orange squares again.”"),
-    _gd(point="★★★ Work backwards to a step.", student="“Step 7 has 15 squares.”",
+    _gd(point="★★★ Work backward to a step.", student="“Step 7 has 15 squares.”",
         steps="1. Write 3, 5, 7, 9… 2. Count steps until 15. 3. Write the step.",
         tell="“Make a table and keep going.”", ell="Frame: “Step ___ has 15 squares.”",
         tier2="Give a step table to 8.", watch="Writing 15 ÷ 2. Response: “Make the table: 3, 5, 7, 9, 11, 13, 15.”",

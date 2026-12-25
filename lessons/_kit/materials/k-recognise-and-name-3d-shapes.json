@@ -89,7 +89,7 @@
    "type": "real",
    "print_instead": "printed spinner with a pencil and paper clip",
    "used_in": "lesson",
-   "example": "A set of real solids, a feely bag, a ball, a can, a box, a dice, a party hat.",
+   "example": "A set of real solids, a feely bag, a ball, a can, a box, a die, a party hat.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -147,7 +147,7 @@
    "type": "real",
    "print_instead": "sorting mat (2 or 3 squares on a sheet)",
    "used_in": "lesson",
-   "example": "A set of real solids, a feely bag, a ball, a can, a box, a dice, a party hat.",
+   "example": "A set of real solids, a feely bag, a ball, a can, a box, a die, a party hat.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -170,13 +170,13 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
    "per": "group",
    "per_amount": 2,
    "class_total": 8,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "warm-up or check only",
    "example": "Put a little water in another cup.",
    "sources": [
@@ -215,6 +215,6 @@
    "name": "Timer"
   }
  ],
- "support_line": "A set of real solids, a feely bag, a ball, a can, a box, a dice, a party hat.",
+ "support_line": "A set of real solids, a feely bag, a ball, a can, a box, a die, a party hat.",
  "problems_scanned": 35
 }

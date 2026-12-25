@@ -94,7 +94,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1tsrI5Ozt4g53ZzWoq-YbdazlGO-Ai
 L["guide"] = guide(
     one="Liters measure big amounts of liquid; read the liter scale by finding what each line is worth first: “Each line is worth ___ L. The volume of ___ in the ___ is ___ liters.”",
     dnm="not every scale goes up in 1: read 2 numbers and count the lines between them first. Liters for big amounts, milliliters for small.",
-    model="A bucket or big jug with a liter scale; real 1 L and 2 L bottles beside a small can.",
+    model="A bucket or big pitcher with a liter scale; real 1 L and 2 L bottles beside a small can.",
     avoid="1 L = 1,000 mL and changing units; numbers over 100; reading the top of the bucket instead of the water.",
     strands=["add within 20 (fluency)", "mass (last week)", "count in 5s (last month)", "subtract within 20 (last term)"],
     checks=["40 mL on a beaker.", "2, 4, 6, 8.", "A full glass."],
@@ -316,7 +316,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Line = ___ L.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': 'Volume = ___ L.', 'choices': [13, 14, 15], 'answer': 14, 'card': 'number'}], correct_when='Says 2 and 14 (or holds up the cards): 2 L; 14 L', tool={'k': 'jug', 'value': 14, 'max': 20, 'step': 2, 'minor': 1, 'unit': 'l'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[34, 35, 36], answer=35, correct_when='Shows 35 (the number cards): 35 L (halfway between 30 and 40)', tool={'k': 'jug', 'value': 35, 'max': 50, 'step': 10, 'minor': 1, 'unit': 'l'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[29, 30, 31], answer=30, correct_when='Shows 30 (the number cards): 30 L', tool={'k': 'barmodel', 'mode': 'equal', 'groups': 3, 'each': 10, 'total': 30, 'unit': 'L'}),
-        dict(mode='build', prompt='Use water in the jug to show 6 L.', correct_when='Builds it: Shade up to the 6 L line (the 3rd line).', tool={'k': 'jug', 'value': 6, 'max': 10, 'step': 2, 'minor': 1, 'unit': 'l'}),
+        dict(mode='build', prompt='Use water in the pitcher to show 6 L.', correct_when='Builds it: Shade up to the 6 L line (the 3rd line).', tool={'k': 'jug', 'value': 6, 'max': 10, 'step': 2, 'minor': 1, 'unit': 'l'}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. Each line is worth 2 L, so the volume is 6 L.', tool={'k': 'jug', 'value': 6, 'max': 10, 'step': 2, 'minor': 1, 'unit': 'l'}),
     ],
     "exit": [

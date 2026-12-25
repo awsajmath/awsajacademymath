@@ -21,10 +21,10 @@
   {
    "id": "G3_Efficient_multiplication-exit-1",
    "n": 1,
-   "prompt": "Work out 17 × 4. Partition 17 into 10 and 7.",
+   "prompt": "Work out 17 × 4. Break apart 17 into 10 and 7.",
    "kind": "text",
    "answer_line": "10 × 4 = ___   7 × 4 = ___\n___ + ___ = ___",
-   "read_aloud": "Say: \"Work out 17 × 4. Partition 17 into 10 and 7.\"",
+   "read_aloud": "Say: \"Work out 17 × 4. Break apart 17 into 10 and 7.\"",
    "ccss": "3.OA.B.5",
    "source_lesson": {
     "title": "Efficient multiplication",
@@ -35,7 +35,7 @@
    "answer_full": "40 + 28 = 68",
    "work": "<p class=\"frame\">10 × 4 = <span class=\"box\"></span> &nbsp; 7 × 4 = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> + <span class=\"box\"></span> = <span class=\"box\"></span></p>",
    "teacher": {
-    "introduce": "Partition 17 into 10 and 7.",
+    "introduce": "Break apart 17 into 10 and 7.",
     "ell": "Read the task aloud once.",
     "tier2": "No prompting."
    }

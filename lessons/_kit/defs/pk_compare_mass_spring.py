@@ -266,7 +266,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the fish.", steps=["Touch each fish.", "Count: 1, 2, 3, 4.", "Say 4."],
           point="One number for each fish. The last number is how many: 4.", ell="Frame: “There are 4 fish.”", tier2="Put a counter on each fish.",
           watch="Counting a fish twice. Response: “Touch each fish once.”", tools=[{"k": "objects", "kind": "fish", "n": 4, "color": "orange"}],
-          support=_S(["Put a counter on each fish.", "Move each one as you count: 1, 2, 3, 4."], ["Draw 4 dots.", "Tick each dot as you count."],
+          support=_S(["Put a counter on each fish.", "Move each one as you count: 1, 2, 3, 4."], ["Draw 4 dots.", "Check off each dot as you count."],
                      "“The last number tells how many: 4.”", [{"k": "counters", "n": 4, "color": "red"}, {"k": "fingers", "n": 4}])),
     _gd26(intro="In this box we find the plate with 0.", steps=["Look at both plates.", "Find the plate with nothing on it.", "Circle it."],
           point="0 means none: nothing is there.", ell="Frame: “This plate has 0.”", tier2="Show a real empty plate.",

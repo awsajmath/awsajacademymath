@@ -1,7 +1,7 @@
 """Kindergarten · Patterns with 2D and 3D shapes.
 Sources: WRM Y1 Autumn Block 3 (Shape) Step 5 teaching slides, worksheet, answers, true or false, TA pre-teach and TA
 worksheet, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: rows of plain 2D shapes (circle,
-square, triangle, rectangle) and clean 3D shapes (cube, cuboid, pyramid, sphere, cylinder, cone) with dashed empty
+square, triangle, rectangle) and clean 3D shapes (cube, rectangular prism, pyramid, sphere, cylinder, cone) with dashed empty
 boxes where students draw the next shape, and lettered options (A, B, C) to choose from. Big and uncluttered for
 SPED / ELL Kindergarten students. Year build yb31 (24 Nov): new design from the start."""
 from lessons import yes_no
@@ -313,7 +313,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count balls.", steps=["Touch each ball once.", "Say one number for each ball.", "Write the last number: 7."],
         point="The last number we say tells how many: 7.", ell="Frame: “There are 7 balls.”", tier2="Put a counter on each ball as you count.",
         watch="Counting a ball twice. Response: “Touch each ball once.”", tools=[{"k": "objects", "kind": "ball", "n": 7}],
-        support=S(["Put 7 counters in a line.", "Move each one as you count: 1 to 7."], ["Draw 7 dots.", "Tick each dot as you count."],
+        support=S(["Put 7 counters in a line.", "Move each one as you count: 1 to 7."], ["Draw 7 dots.", "Check off each dot as you count."],
                   "“The last number tells how many: 7.”", [{"k": "objects", "kind": "ball", "n": 7}, {"k": "tenframe", "count": 7}])),
     _gd(intro="In this box we find the longer pencil.", steps=["Look at the left ends: they line up.", "Look at the right ends.", "Circle A: it goes further."],
         point="When the ends line up, the longer pencil goes further at the other end.", ell="Frame: “Pencil A is longer.”",

@@ -89,7 +89,7 @@ L = dict(
              work=TF + fr("4 waffles need {B} mL milk."), a="False. 4 waffles need 100 mL milk. Mo has only 70 mL."),
     ],
     exit=[
-        dict(wide=True, prompt="Flapjacks for 10 use 200 g butter and 360 g oats. Find the amounts for 5 flapjacks.",
+        dict(wide=True, prompt="Oat bars for 10 use 200 g butter and 360 g oats. Find the amounts for 5 oat bars.",
              work=frs("{B} g butter", "{B} g oats"), a="100 g; 180 g"),
         dict(wide=True, prompt="6 cookies use 60 g chocolate chips. Amir has 240 g. Find the greatest number of cookies.",
              work=fr("{B} cookies"), a="24 (240 ÷ 60 = 4; 6 × 4 = 24)", multistep=True),
@@ -164,7 +164,7 @@ attach(L, {
           "Frame: “12 ÷ 2 = 6, so 300 ÷ 2 = ___.”", "Half of 300: 150.", "Writing 294 (300 − 6). Response: “12 to 6: ÷ 2.”"),
         N("In this problem we check Ali's amounts.", "8 people is × 2. Eggs: 4, and milk must be × 2 too: 600 mL. Ali scaled 1 ingredient only.",
           ["Scale: × 2.", "Milk: 300 × 2 = 600.", "Circle False."], "Frame: “Every ingredient is × 2.”",
-          "Tick each line as you scale it.", "Circling True. Response: “Did the milk change?”"),
+          "Check off each line as you scale it.", "Circling True. Response: “Did the milk change?”"),
         N("In this problem we choose the amount.", "3 to 9 is × 3: 6 × 3 = 18 tomatoes.", ["3 × 3 = 9.", "6 × 3 = 18.", "Circle b)."],
           "Frame: “3 to 9 is × 3.”", "Multiplication chart: the 6 column.", "Circling a) 12 (added 6). Response: “Is 3 to 9 + 6 or × 3?”"),
     ],
@@ -173,7 +173,7 @@ attach(L, {
           "Frame: “I multiply by 2.”", "Count in 100s.", "Writing 102. Response: “× 2, not + 2.”", tell="“Use the arrow on both sides.”",
           tools=[RT("× 2", [100])]),
         N("In this problem we complete a table.", "4 to 8 is × 2: flour 400 g, eggs 4.", ["1. × 2.", "2. 200 × 2 = 400.", "3. 2 × 2 = 4."],
-          "Frame: “Every ingredient × 2.”", "Tick each column.", "Scaling only the flour. Response: “Scale the eggs too.”",
+          "Frame: “Every ingredient × 2.”", "Check off each column.", "Scaling only the flour. Response: “Scale the eggs too.”",
           tell="“Fill every box in the row.”", tools=[RT("× 2", [200, 2])]),
         N("In this problem we halve a recipe.", "4 to 2 people is ÷ 2: 100 g flour, 1 egg, 150 mL milk.", ["1. ÷ 2.", "2. Halve each line.", "3. Write each amount."],
           "Frame: “I divide each ingredient by 2.”", "Half of 300: 150.", "Writing 198 g (200 − 2). Response: “Halve means ÷ 2.”",
@@ -279,7 +279,7 @@ _cards("youdo", [SC_("2 people", "4 people", [("chickpeas", 100, "g")], "×", 2)
                  _sup(["Put 200 g sugar as 4 bags of 50 g.", "Each 50 g bag makes 4 cakes.", "4 bags × 4 cakes = 16 cakes."], ["Bar of 200 in 4 parts of 50; 4 cakes under each."],
                       "“How many recipes fit? Then how many cakes.”", [{"k": "barmodel", "mode": "group", "total": 200, "each": 50, "groups": "?", "answer": 4}]),
                  SC_("8 waffles", "4 waffles", [("flour", 140, "g"), ("eggs", 4, ""), ("milk", 200, "mL")], "÷", 2, "Mo has only 70 mL milk, not 100 mL: false.")])
-_cards("exit", [SC_("10 flapjacks", "5 flapjacks", [("butter", 200, "g"), ("oats", 360, "g")], "÷", 2),
+_cards("exit", [SC_("10 oat bars", "5 oat bars", [("butter", 200, "g"), ("oats", 360, "g")], "÷", 2),
                 _sup(["Put 240 g as 4 bags of 60 g.", "Each bag makes 6 cookies.", "4 × 6 = 24 cookies."], ["Bar of 240 in parts of 60."], "“How many recipes fit?”",
                      [{"k": "barmodel", "mode": "group", "total": 240, "each": 60, "groups": "?", "answer": 4}])])
 

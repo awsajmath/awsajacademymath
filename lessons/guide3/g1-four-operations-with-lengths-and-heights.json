@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 37 − 12?", "look_for": {"right": "1: 12 · 2: B · 3: 20 · 4: 25", "mistake": "Box 2: picks C, the longest line."}},
   {"n": 4, "say": "Look at our path: today we add, subtract, double and halve lengths.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to order lengths and heights.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 50 + 30?", "look_for": {"right": "5: 80 · 6: 3 · 7: 15", "mistake": "7: writes 8, adding 3 and 5."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "What is half of 6?", "look_for": {"right": "5: 80 · 6: 3 · 7: 15", "mistake": "6: writes 4, taking away 2."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "What is half of 6?", "look_for": {"right": "5: 80 · 6: 3 · 7: 15", "mistake": "6: writes 4, taking away 2."}},
   {"n": 7, "say": "Read the words to know if we add, subtract, double or halve.", "ask": "What does altogether tell us to do?", "look_for": {"right": "Add. Altogether means put the lengths together.", "mistake": "Takes away when it says altogether."}},
   {"n": 8, "say": "Join the parts to find the whole ribbon.", "ask": "What is 50 + 30?", "look_for": {"right": "80 cm", "mistake": "Writes 20 cm, taking away."}},
   {"n": 9, "say": "How much taller means subtract.", "ask": "What is 7 − 3?", "look_for": {"right": "4 cm", "mistake": "Writes 10 cm, adding."}},

@@ -376,14 +376,14 @@
   "goal": "We decide: is 3 × [2 + (8 − 6)] equal to 8?",
   "steps": [
    "Parentheses first: 8 − 6 = 2.",
-   "Then the brackets: 2 + 2 = 4.",
-   "Jaber did 3 × 2 + 2 = 8. Jaber did not work inside the brackets first.",
+   "Then the parentheses: 2 + 2 = 4.",
+   "Jaber did 3 × 2 + 2 = 8. Jaber did not work inside the parentheses first.",
    "So 3 × 4 = 12, not 8. Jaber is not correct. Circle No."
   ],
-  "why": "The 3 multiplies everything inside the brackets, not only the first 2.",
+  "why": "The 3 multiplies everything inside the parentheses, not only the first 2.",
   "say": [
    "Parentheses first.",
-   "Then brackets.",
+   "Then parentheses.",
    "3 times 4 is 12, not 8."
   ],
   "answer": "No. 3 × [2 + (8 − 6)] = 12, not 8.",
@@ -454,11 +454,11 @@
    "Put ( ) round 3 + 4. Put [ ] round all of 3 + 4 − 1.",
    "So 2 × [(3 + 4) − 1] = 2 × [7 − 1] = 2 × 6 = 12."
   ],
-  "why": "The brackets make us do 3 + 4 − 1 before we multiply by 2.",
+  "why": "The parentheses make us do 3 + 4 − 1 before we multiply by 2.",
   "say": [
    "2 times 6 is 12.",
    "3 plus 4 minus 1 is 6.",
-   "Brackets go around this part."
+   "Parentheses go around this part."
   ],
   "answer": "2 × [(3 + 4) − 1] = 12.",
   "pic": {

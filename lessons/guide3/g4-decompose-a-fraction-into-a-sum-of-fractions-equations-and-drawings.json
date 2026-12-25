@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the missing number in 5 = 2 + ___?",
    "look_for": {
     "right": "5: 3 eighths ( 3/8 ) · 6: 5/5 · 7: 3",

@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the value of the 5 in 2,050?",
    "look_for": {
     "right": "5: 6 · 6: 10 · 7: 50 (5 tens)",

@@ -77,7 +77,7 @@
    "steps": true
   },
   "branch": null,
-  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "note": "Stepper peels parentheses inside out, one value per line; coming-soon chip.",
   "new_model": "layered expression peeled inside out, one value per layer (expression)"
  },
  {
@@ -92,7 +92,7 @@
    "steps": true
   },
   "branch": null,
-  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "note": "Stepper peels parentheses inside out, one value per line; coming-soon chip.",
   "new_model": "layered expression peeled inside out, one value per layer (expression)"
  },
  {
@@ -107,7 +107,7 @@
    "steps": true
   },
   "branch": null,
-  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "note": "Stepper peels parentheses inside out, one value per line; coming-soon chip.",
   "new_model": "layered expression peeled inside out, one value per layer (expression)"
  },
  {
@@ -122,7 +122,7 @@
    "steps": true
   },
   "branch": null,
-  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "note": "Stepper peels parentheses inside out, one value per line; coming-soon chip.",
   "new_model": "layered expression peeled inside out, one value per layer (expression)"
  },
  {
@@ -137,7 +137,7 @@
    "steps": true
   },
   "branch": null,
-  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "note": "Stepper peels parentheses inside out, one value per line; coming-soon chip.",
   "new_model": "layered expression peeled inside out, one value per layer (expression)"
  },
  {
@@ -411,7 +411,7 @@
    "steps": true
   },
   "branch": null,
-  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "note": "Stepper peels parentheses inside out, one value per line; coming-soon chip.",
   "new_model": "bracket expression steps: (5 + 2) then x 3 (expression)"
  },
  {
@@ -441,7 +441,7 @@
    "steps": true
   },
   "branch": null,
-  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "note": "Stepper peels parentheses inside out, one value per line; coming-soon chip.",
   "new_model": "layered bracket expression, inside out (expression)"
  },
  {
@@ -456,7 +456,7 @@
    "steps": true
   },
   "branch": null,
-  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "note": "Stepper peels parentheses inside out, one value per line; coming-soon chip.",
   "new_model": "layered bracket expression, 3 layers (expression)"
  },
  {
@@ -471,7 +471,7 @@
    "steps": true
   },
   "branch": null,
-  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "note": "Stepper peels parentheses inside out, one value per line; coming-soon chip.",
   "new_model": "layered bracket expression, / waits outside (expression)"
  },
  {
@@ -486,7 +486,7 @@
    "steps": true
   },
   "branch": null,
-  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "note": "Stepper peels parentheses inside out, one value per line; coming-soon chip.",
   "new_model": "layered bracket expression: 2 x [12 - (4 + 5)] (expression)"
  },
  {
@@ -501,7 +501,7 @@
    "steps": true
   },
   "branch": null,
-  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "note": "Stepper peels parentheses inside out, one value per line; coming-soon chip.",
   "new_model": "layered bracket expression: [(9 - 3) x 5] / 3 (expression)"
  },
  {
@@ -516,7 +516,7 @@
    "steps": true
   },
   "branch": null,
-  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "note": "Stepper peels parentheses inside out, one value per line; coming-soon chip.",
   "new_model": "layered bracket expression, 3 layers then x 5 (expression)"
  },
  {
@@ -531,8 +531,8 @@
    "steps": true
   },
   "branch": null,
-  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
-  "new_model": "nested brackets peeled one layer at a time (inside out), each layer's value shown; key expression"
+  "note": "Stepper peels parentheses inside out, one value per line; coming-soon chip.",
+  "new_model": "nested parentheses peeled one layer at a time (inside out), each layer's value shown; key expression"
  },
  {
   "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
@@ -546,8 +546,8 @@
    "steps": true
   },
   "branch": null,
-  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
-  "new_model": "nested brackets peeled one layer at a time (inside out), each layer's value shown; key expression"
+  "note": "Stepper peels parentheses inside out, one value per line; coming-soon chip.",
+  "new_model": "nested parentheses peeled one layer at a time (inside out), each layer's value shown; key expression"
  },
  {
   "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
@@ -561,8 +561,8 @@
    "steps": true
   },
   "branch": null,
-  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
-  "new_model": "nested brackets peeled one layer at a time (inside out), each layer's value shown; key expression"
+  "note": "Stepper peels parentheses inside out, one value per line; coming-soon chip.",
+  "new_model": "nested parentheses peeled one layer at a time (inside out), each layer's value shown; key expression"
  },
  {
   "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
@@ -576,8 +576,8 @@
    "steps": true
   },
   "branch": null,
-  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
-  "new_model": "nested brackets peeled one layer at a time (inside out), each layer's value shown; key expression"
+  "note": "Stepper peels parentheses inside out, one value per line; coming-soon chip.",
+  "new_model": "nested parentheses peeled one layer at a time (inside out), each layer's value shown; key expression"
  },
  {
   "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
@@ -591,8 +591,8 @@
    "steps": true
   },
   "branch": null,
-  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
-  "new_model": "nested brackets peeled one layer at a time (inside out), each layer's value shown; key expression"
+  "note": "Stepper peels parentheses inside out, one value per line; coming-soon chip.",
+  "new_model": "nested parentheses peeled one layer at a time (inside out), each layer's value shown; key expression"
  },
  {
   "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
@@ -606,8 +606,8 @@
    "steps": true
   },
   "branch": null,
-  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
-  "new_model": "nested brackets peeled one layer at a time (inside out), each layer's value shown; key expression"
+  "note": "Stepper peels parentheses inside out, one value per line; coming-soon chip.",
+  "new_model": "nested parentheses peeled one layer at a time (inside out), each layer's value shown; key expression"
  },
  {
   "slug": "k-days-of-the-week",

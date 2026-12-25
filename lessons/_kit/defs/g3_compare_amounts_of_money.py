@@ -272,7 +272,7 @@ done(L, warm=[
     W("In this box we find the perimeter of a rectangle 5 cm by 3 cm.", ["Label all 4 sides: 5, 3, 5, 3.", "Add them: 5 + 3 + 5 + 3.", "16 cm."],
       "Perimeter is the distance all the way around: add every side.", "Frame: “The perimeter is ___ cm.”", "Draw the rectangle on cm grid paper and count around the edge.",
       "Writing 8 (2 sides only) or 15 (multiplied). Response: “Walk a finger around. How many sides?”", [GRID(5, 3)],
-      S(["Make the rectangle with straws: 2 straws of 5 cm and 2 of 3 cm.", "Lay the straws end to end. Measure: 16 cm."], ["Draw the rectangle. Write 5, 3, 5, 3 on the sides.", "Tick each side as you add it."],
+      S(["Make the rectangle with straws: 2 straws of 5 cm and 2 of 3 cm.", "Lay the straws end to end. Measure: 16 cm."], ["Draw the rectangle. Write 5, 3, 5, 3 on the sides.", "Check off each side as you add it."],
         "“All 4 sides. Opposite sides are equal.”", [GRID(5, 3)])),
     W("In this box we round 2,748 to the nearest 10.", ["2,748 is between 2,740 and 2,750.", "The ones digit is 8: 5 or more rounds up.", "2,750."],
       "Find the two tens on each side. Which is nearer?", "Frame: “2,748 is nearer ___.”", "Use a number line from 2,740 to 2,750.",

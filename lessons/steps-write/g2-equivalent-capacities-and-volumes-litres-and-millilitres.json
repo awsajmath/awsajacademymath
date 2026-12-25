@@ -155,14 +155,14 @@
  "wedo-0": {
   "goal": "We find: how many more mL make 1 L.",
   "steps": [
-   "Read the jug: 350 mL.",
+   "Read the pitcher: 350 mL.",
    "1 L = 1,000 mL. Count on from 350.",
    "Jump 50 to 400. Jump 600 to 1,000.",
    "So 650 mL more make 1 L."
   ],
   "why": "350 + 650 = 1,000 mL, and 1,000 mL = 1 L.",
   "say": [
-   "The jug has 350 mL.",
+   "The pitcher has 350 mL.",
    "Count on to 1,000.",
    "650 mL more."
   ],
@@ -171,12 +171,12 @@
   "pic": {
    "fp": "1lch5ha",
    "make": [
-    ["Take a 1 L jug. Pour in 350 mL of water.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "lev": 350, "unit": "mL", "t": "350 mL"}]}],
+    ["Take a 1 L pitcher. Pour in 350 mL of water.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "lev": 350, "unit": "mL", "t": "350 mL"}]}],
     ["Add 50 mL. Now the water is at 400 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "lev": 400, "unit": "mL", "t": "400 mL"}]}],
     ["Add 100 mL cups. Stop at 1,000 mL. That is 1 L. How many mL did you add?", [{"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "lev": 400, "unit": "mL", "t": "400 mL"}]}, {"k": "cards", "items": [["100 mL", "1 cup"], ["100 mL", "1 more cup"], ["?", "more cups"]]}]]
    ],
    "see": [
-    ["Look at the jug. The water is halfway from 300 to 400. It is 350 mL.", {"k": "own", "marks": [["ring", 134, 375.1, 196, 44]]}],
+    ["Look at the pitcher. The water is halfway from 300 to 400. It is 350 mL.", {"k": "own", "marks": [["ring", 134, 375.1, 196, 44]]}],
     ["1 L is 1,000 mL. Jump from 350 mL to 400 mL. It is 50 mL.", [{"k": "own", "marks": [["ring", 134, 375.1, 196, 44]], "h": 170}, {"k": "line", "lo": 300, "hi": 1000, "step": 50, "lab": [350, 400, 1000], "jumps": [[350, 400, "50"]]}]],
     ["Jump from 400 mL to 1,000 mL. It is 600 mL.", [{"k": "own", "marks": [["ring", 134, 28, 196, 44]], "h": 170}, {"k": "line", "lo": 300, "hi": 1000, "step": 50, "lab": [350, 400, 1000], "jumps": [[350, 400, "50"], [400, 1000, "600"]]}]],
     ["So add the 2 jumps. Write how many more mL.", [{"k": "own", "marks": [["path", "M340,397.1 L352,397.1 L352,50 L340,50", "r"]], "h": 170}, {"k": "line", "lo": 300, "hi": 1000, "step": 50, "lab": [350, 400, 1000], "jumps": [[350, 400, "50"], [400, 1000, "600"], [350, 1000, "?", "b"]]}]]
@@ -292,14 +292,14 @@
  "youdo-4": {
   "goal": "We find: how many more mL make 1 L.",
   "steps": [
-   "Read the jug: 450 mL.",
+   "Read the pitcher: 450 mL.",
    "1 L = 1,000 mL. Jump 50 from 450 to 500.",
    "Jump 500 from 500 to 1,000.",
    "So 550 mL more make 1 L."
   ],
   "why": "50 + 500 = 550, and 450 + 550 = 1,000.",
   "say": [
-   "The jug has 450 mL.",
+   "The pitcher has 450 mL.",
    "Count on to 1,000.",
    "550 mL more."
   ],
@@ -308,12 +308,12 @@
   "pic": {
    "fp": "1lch5ha",
    "make": [
-    ["Take a 1 L jug. Pour in 450 mL of water.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "lev": 450, "unit": "mL", "t": "450 mL"}]}],
+    ["Take a 1 L pitcher. Pour in 450 mL of water.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "lev": 450, "unit": "mL", "t": "450 mL"}]}],
     ["Add 50 mL. Now the water is at 500 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "lev": 500, "unit": "mL", "t": "500 mL"}]}],
     ["Add 100 mL cups. Stop at 1,000 mL. That is 1 L. How many mL did you add?", [{"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "lev": 500, "unit": "mL", "t": "500 mL"}]}, {"k": "cards", "items": [["100 mL", "1 cup"], ["100 mL", "1 more cup"], ["?", "more cups"]]}]]
    ],
    "see": [
-    ["Look at the jug. The water is halfway from 400 to 500. It is 450 mL.", {"k": "own", "marks": [["ring", 134, 321.7, 196, 44]]}],
+    ["Look at the pitcher. The water is halfway from 400 to 500. It is 450 mL.", {"k": "own", "marks": [["ring", 134, 321.7, 196, 44]]}],
     ["1 L is 1,000 mL. Jump from 450 mL to 500 mL. It is 50 mL.", [{"k": "own", "marks": [["ring", 134, 321.7, 196, 44]], "h": 170}, {"k": "line", "lo": 400, "hi": 1000, "step": 50, "lab": [450, 500, 1000], "jumps": [[450, 500, "50"]]}]],
     ["Jump from 500 mL to 1,000 mL. It is 500 mL.", [{"k": "own", "marks": [["ring", 134, 28, 196, 44]], "h": 170}, {"k": "line", "lo": 400, "hi": 1000, "step": 50, "lab": [450, 500, 1000], "jumps": [[450, 500, "50"], [500, 1000, "500"]]}]],
     ["So add the 2 jumps. Write how many more mL.", [{"k": "own", "marks": [["path", "M340,343.7 L352,343.7 L352,50 L340,50", "r"]], "h": 170}, {"k": "line", "lo": 400, "hi": 1000, "step": 50, "lab": [450, 500, 1000], "jumps": [[450, 500, "50"], [500, 1000, "500"], [450, 1000, "?", "b"]]}]]
@@ -437,7 +437,7 @@
   ],
   "answer": "b) and d) make 1 L.",
   "ask": "Circle all that make 1 L. {a) 700 mL + 200 mL|*b) 400 mL + 600 mL} // {c) 350 mL + 550 mL|*d) 650 mL + 350 mL}",
-  "pic": {"fp": "1g7qn37", "first": true, "make": [["a) Pour 700 mL into a 1 L jug.", {"k": "gk", "p": [["jug", 1000, 100, 700, {"u": "mL", "l": 200, "lab": "700 mL"}]]}], ["Add 200 mL more. Is the jug full?", {"k": "gk", "p": [["jug", 1000, 100, 900, {"u": "mL", "l": 200, "lab": "700 mL + 200 mL"}]]}], ["Do the same for b), c) and d). Which ones fill the 1 L jug?", {"k": "gk", "p": [["row", ["jug", 1000, 100, 0, {"u": "mL", "l": 200, "lab": "b) ?"}], ["jug", 1000, 100, 0, {"u": "mL", "l": 200, "lab": "c) ?"}], ["jug", 1000, 100, 0, {"u": "mL", "l": 200, "lab": "d) ?"}]]]}]], "see": [["1 L is 1,000 mL. Find 1,000 on the line.", {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 800], "m": {"1000": "g"}, "j": [], "n": {"1000": "1 L"}}]]}], ["a) Jump 700, then 200. Do you land on 1,000?", {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 800], "m": {"1000": "g", "900": "r"}, "j": [[0, 700, "+700", 0], [700, 900, "+200", 1]], "n": {"1000": "1 L"}}]]}], ["b) Jump 400, then 600. Do you land on 1,000?", {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 800], "m": {"1000": "g"}, "j": [[0, 400, "+400", 0], [400, 1000, "+600", 1]], "n": {"1000": "1 L"}}]]}], ["c) Jump 350, then 550. Do you land on 1,000?", {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 800], "m": {"1000": "g", "900": "r"}, "j": [[0, 350, "+350", 0], [350, 900, "+550", 1]], "n": {"1000": "1 L"}}]]}], ["So try d) too. Circle every pair that lands on 1,000.", {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 800], "m": {"1000": "g"}, "j": [[0, 650, "+650", 0], [650, 1000, "+350", 1]], "n": {"1000": "1 L"}}]]}]], "write": [{"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 800], "m": {"1000": "g", "900": "r"}, "j": [[0, 700, "+700", 0], [700, 900, "+200", 1]], "n": {"1000": "1 L"}}], ["eq", "700 + 200 = 900", 34]]}, {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 800], "m": {"1000": "g"}, "j": [[0, 400, "+400", 0], [400, 1000, "+600", 1]], "n": {"1000": "1 L"}}], ["eq", "400 + 600 = 1,000", 34]]}, {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 800], "m": {"1000": "g", "900": "r"}, "j": [[0, 350, "+350", 0], [350, 900, "+550", 1]], "n": {"1000": "1 L"}}], ["eq", "350 + 550 = 900", 34]]}, {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 800], "m": {"1000": "g"}, "j": [[0, 650, "+650", 0], [650, 1000, "+350", 1]], "n": {"1000": "1 L"}}], ["eq", "650 + 350 = 1,000", 34]]}, {"k": "eq", "rows": ["a) 900 mL", "b) 1,000 mL = 1 L", "c) 900 mL", "d) 1,000 mL = 1 L"], "hi": [1, 3]}]}
+  "pic": {"fp": "1g7qn37", "first": true, "make": [["a) Pour 700 mL into a 1 L pitcher.", {"k": "gk", "p": [["jug", 1000, 100, 700, {"u": "mL", "l": 200, "lab": "700 mL"}]]}], ["Add 200 mL more. Is the pitcher full?", {"k": "gk", "p": [["jug", 1000, 100, 900, {"u": "mL", "l": 200, "lab": "700 mL + 200 mL"}]]}], ["Do the same for b), c) and d). Which ones fill the 1 L pitcher?", {"k": "gk", "p": [["row", ["jug", 1000, 100, 0, {"u": "mL", "l": 200, "lab": "b) ?"}], ["jug", 1000, 100, 0, {"u": "mL", "l": 200, "lab": "c) ?"}], ["jug", 1000, 100, 0, {"u": "mL", "l": 200, "lab": "d) ?"}]]]}]], "see": [["1 L is 1,000 mL. Find 1,000 on the line.", {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 800], "m": {"1000": "g"}, "j": [], "n": {"1000": "1 L"}}]]}], ["a) Jump 700, then 200. Do you land on 1,000?", {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 800], "m": {"1000": "g", "900": "r"}, "j": [[0, 700, "+700", 0], [700, 900, "+200", 1]], "n": {"1000": "1 L"}}]]}], ["b) Jump 400, then 600. Do you land on 1,000?", {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 800], "m": {"1000": "g"}, "j": [[0, 400, "+400", 0], [400, 1000, "+600", 1]], "n": {"1000": "1 L"}}]]}], ["c) Jump 350, then 550. Do you land on 1,000?", {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 800], "m": {"1000": "g", "900": "r"}, "j": [[0, 350, "+350", 0], [350, 900, "+550", 1]], "n": {"1000": "1 L"}}]]}], ["So try d) too. Circle every pair that lands on 1,000.", {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 800], "m": {"1000": "g"}, "j": [[0, 650, "+650", 0], [650, 1000, "+350", 1]], "n": {"1000": "1 L"}}]]}]], "write": [{"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 800], "m": {"1000": "g", "900": "r"}, "j": [[0, 700, "+700", 0], [700, 900, "+200", 1]], "n": {"1000": "1 L"}}], ["eq", "700 + 200 = 900", 34]]}, {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 800], "m": {"1000": "g"}, "j": [[0, 400, "+400", 0], [400, 1000, "+600", 1]], "n": {"1000": "1 L"}}], ["eq", "400 + 600 = 1,000", 34]]}, {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 800], "m": {"1000": "g", "900": "r"}, "j": [[0, 350, "+350", 0], [350, 900, "+550", 1]], "n": {"1000": "1 L"}}], ["eq", "350 + 550 = 900", 34]]}, {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 800], "m": {"1000": "g"}, "j": [[0, 650, "+650", 0], [650, 1000, "+350", 1]], "n": {"1000": "1 L"}}], ["eq", "650 + 350 = 1,000", 34]]}, {"k": "eq", "rows": ["a) 900 mL", "b) 1,000 mL = 1 L", "c) 900 mL", "d) 1,000 mL = 1 L"], "hi": [1, 3]}]}
  },
  "youdo-9": {
   "goal": "We decide: is 200 mL = 1 L true?",
@@ -454,6 +454,6 @@
   ],
   "answer": "Circle False. 1 L = 1,000 mL.",
   "ask": "Sara says: “200 mL = 1 L.” {True|*False} // 1 L = [1,000] mL",
-  "pic": {"fp": "xtxzub", "first": true, "make": [["Pour 1 cup of 200 mL into a 1 L jug. Is it full?", {"k": "gk", "p": [["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "1 cup"}]]}], ["Pour more cups of 200 mL. Count: 200, 400, 600.", {"k": "gk", "p": [["jug", 1000, 200, 600, {"u": "mL", "l": 1, "lab": "3 cups"}]]}], ["Pour until the jug is full. How many mL now?", {"k": "gk", "p": [["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "? mL"}]]}]], "see": [["This is 200 mL in a 1 L jug.", {"k": "gk", "p": [["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "200 mL"}]]}], ["This is a full 1 L jug.", {"k": "gk", "p": [["row", ["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "200 mL"}], ["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1 L"}]]]}], ["Sara says they are equal. Look at the water.", {"k": "gk", "p": [["row", ["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "200 mL"}], ["t", "= ?", "k", 44], ["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1 L"}]]]}], ["So circle True or False. Write how many mL make 1 L.", {"k": "gk", "p": [["row", ["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "200 mL"}], ["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1 L"}]], ["eq", "1 L = [?] mL", 34]]}]], "write": [{"k": "gk", "p": [["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1 L = 1,000 mL"}]]}, {"k": "gk", "p": [["row", ["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "200 mL"}], ["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1,000 mL"}]]]}, {"k": "gk", "p": [["row", ["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "200 mL"}], ["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1 L"}]], ["eq", "1 L = [1,000] mL", 34]]}]}
+  "pic": {"fp": "xtxzub", "first": true, "make": [["Pour 1 cup of 200 mL into a 1 L pitcher. Is it full?", {"k": "gk", "p": [["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "1 cup"}]]}], ["Pour more cups of 200 mL. Count: 200, 400, 600.", {"k": "gk", "p": [["jug", 1000, 200, 600, {"u": "mL", "l": 1, "lab": "3 cups"}]]}], ["Pour until the pitcher is full. How many mL now?", {"k": "gk", "p": [["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "? mL"}]]}]], "see": [["This is 200 mL in a 1 L pitcher.", {"k": "gk", "p": [["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "200 mL"}]]}], ["This is a full 1 L pitcher.", {"k": "gk", "p": [["row", ["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "200 mL"}], ["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1 L"}]]]}], ["Sara says they are equal. Look at the water.", {"k": "gk", "p": [["row", ["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "200 mL"}], ["t", "= ?", "k", 44], ["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1 L"}]]]}], ["So circle True or False. Write how many mL make 1 L.", {"k": "gk", "p": [["row", ["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "200 mL"}], ["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1 L"}]], ["eq", "1 L = [?] mL", 34]]}]], "write": [{"k": "gk", "p": [["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1 L = 1,000 mL"}]]}, {"k": "gk", "p": [["row", ["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "200 mL"}], ["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1,000 mL"}]]]}, {"k": "gk", "p": [["row", ["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "200 mL"}], ["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1 L"}]], ["eq", "1 L = [1,000] mL", 34]]}]}
  }
 }

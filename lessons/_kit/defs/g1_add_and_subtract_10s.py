@@ -197,7 +197,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Jump back in 10s to subtract tens.", say="“30 is 3 tens. 3 jumps back.”",
         ell="Teach “jump back” with a hand jump to the left. Partners count back together: “77, 67, 57.”",
         tier2="Use a hundred square: move up 3 rows from 87, saying each number.",
-        watch="Jumping forwards (117). Response: “Subtract means back. Which way is back on the line?”"),
+        watch="Jumping forward (117). Response: “Subtract means back. Which way is back on the line?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Packs of 10: add 3 tens.",
@@ -240,7 +240,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Start at 6. 2. Add 10 each day: 16, 26, 36… 3. Count 8 jumps and write the last number.",
         tell="“Count the days. Make sure you add 10 eight times.”",
         ell="Pre-teach “every day”. Frame: “After 8 days, Majid has ___ stickers.”",
-        tier2="Use the number line tool in jumps of 10. Tick a finger for each day.",
+        tier2="Use the number line tool in jumps of 10. Check a finger for each day.",
         watch="Stopping after 5 days (the first track only). Response: “There are 8 days. Fill both tracks.”",
         reveals="Counts in tens from a number that is not a multiple of 10. Skip if overloaded."),
     _gd(point="★★★ Use values to add and subtract tens.",

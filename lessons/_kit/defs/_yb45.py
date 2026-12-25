@@ -3,7 +3,7 @@ decimals; G5 W20: metric measures, convert metric measures, calculate with metri
 measure capacity, before and after, days of the week). Not a lesson (the leading underscore keeps it from auto-loading).
 Re-exports the yb18 / yb37 / yb38 note and sheet helpers and adds big, plain pictures: percent bars (10 parts with
 10% or 0.1 labels), a three-column metric unit chart, a conversion ladder (× going down to the smaller unit, ÷ going
-up), part-whole bars with measures, a measuring cup row next to a jug, routine picture cards in a row and a week strip
+up), part-whole bars with measures, a measuring cup row next to a pitcher, routine picture cards in a row and a week strip
 that starts on Sunday (the school week in Qatar; the weekend is Friday and Saturday). Every picture uses svg._svg."""
 import re
 import svg

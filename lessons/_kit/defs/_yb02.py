@@ -124,7 +124,7 @@ _POS = {
 
 
 def plates(n, per, r=12, per_row=5, gap=16, color=BLUE, shape="plate", labels=False):
-    """n equal groups (plates, or boxes for shape="box"), `per` counters each in a dice pattern.
+    """n equal groups (plates, or boxes for shape="box"), `per` counters each in a die pattern.
     labels=True writes the running count (2, 4, 6 ...) under each group."""
     S = 4.6 * r + 14 if per <= 4 else 5 * r + 18
     lab = 30 if labels else 0

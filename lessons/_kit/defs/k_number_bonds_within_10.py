@@ -130,7 +130,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     ell="Point to each picture as you read. Frames: “There are ___.” “This line is longer.”",
-    tier2="Touch each ball once; lay a pencil along each line; count backwards on a number track; build 4 and 7 with cubes.")
+    tier2="Touch each ball once; lay a pencil along each line; count backward on a number track; build 4 and 7 with cubes.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count the cubes.", steps=['Touch each cube once.', 'Say the numbers: 1, 2, 3, 4.', 'Write 4.'], tools=[{"k": "counters", "n": 4}],
         point="Count a set once; the last number is how many.", say="“Touch and count. How many cubes?”", watch="Counting a cube twice. Response: “Touch each cube once as you count.”",
@@ -202,7 +202,7 @@ for p, g in zip(L["youdo"], [
         ell="Show an empty hand: “zero, nothing left.”", tier2="Give 7 cubes: all go in one part. How many in the other?",
         watch="Writing 7 or 14. Response: “The part is already 7, all of it. How many are left?”"),
     _gd(intro="In this problem we make our own bond to 8.", tools=[{"k": "tenframe", "count": 8}, {"k": "partwhole", "whole": 8, "parts": ["?", "?"]}],
-        point="★★★ Make your own bond.", tier2="Use 2 colors of counters, then color.", reveals="Can partition 8. Skip if overloaded.",
+        point="★★★ Make your own bond.", tier2="Use 2 colors of counters, then color.", reveals="Can break apart 8. Skip if overloaded.",
         steps=["Color 8 squares only.", "Use 2 colors.", "Count each color.", "Write ___ + ___ = 8."], tell="“Color 8 squares, not the whole frame.”",
         ell="Frame: “___ and ___ are a number bond to 8.” Partners compare.", watch="Filling all 10 squares. Response: “The whole is 8. Count your colored squares.”"),
 ]): p["guide"] = g
@@ -223,7 +223,7 @@ from defs._k_w11 import tower as _tw
 L["warm4"], L["warm"] = w4([
     wpics("ball", 8, "balls"),
     dict(q=f'Circle the <b>longer</b> line.{vis(wlines(130, 220))}', a="the bottom line", slide="Circle the longer line.", strand="Length", when="earlier grade"),
-    wtrack("Count backwards.", [8, 7, 6, None], 5, strand="Count back", when="last month"),
+    wtrack("Count backward.", [8, 7, 6, None], 5, strand="Count back", when="last month"),
     dict(wcmp("greater", [4, 7], 7), when="last month"),
 ])
 L["warm_domains"] = ["Counting", "Length", "Count back", "Compare"]
@@ -273,7 +273,7 @@ def BV(a, b):
 
 add_support(L, {
     "prereq": [
-        S(["Build a tower of 4 cubes.", "Move each cube aside as you count: 4."], ["Draw 4 squares.", "Tick each one."], "“The last number tells how many: 4.”", [{"k": "objects", "kind": "cube", "n": 4}]),
+        S(["Build a tower of 4 cubes.", "Move each cube aside as you count: 4."], ["Draw 4 squares.", "Check off each one."], "“The last number tells how many: 4.”", [{"k": "objects", "kind": "cube", "n": 4}]),
         S(["Put 5 counters in one part circle and 3 in the other.", "Slide them all into the whole. Count: 8."], BV(5, 3), "“The parts go together to make the whole: 8.”", [PWT("?", 5, 3, answer=8)]),
         S(["Put 3 red and 7 yellow counters on a ten frame.", "Count on from 7: 8, 9, 10."], ["Draw a ten frame: 3 red, 7 yellow.", "Every square is full: 10."], "“3 and 7 fill the frame: 10.”", [{"k": "tenframe", "count": 10}]),
     ],
@@ -304,7 +304,7 @@ add_support(L, {
 L["warm4_guides"] = [
     WG("In this box we count balls.", ["Touch each ball.", "Say one number for each.", "Write 8."], "The last number we say is how many: 8.",
        "Frame: “There are 8 balls.”", "Put a counter on each ball.", "Counting a ball twice. Response: “Touch each one once.”", [{"k": "objects", "kind": "ball", "n": 8}],
-       S(["Put 8 counters on a ten frame.", "Say 5 for the full row, then 6, 7, 8."], ["Draw 8 dots.", "Tick each dot."], "“5 and 3 more is 8.”", [{"k": "tenframe", "count": 8}])),
+       S(["Put 8 counters on a ten frame.", "Say 5 for the full row, then 6, 7, 8."], ["Draw 8 dots.", "Check off each dot."], "“5 and 3 more is 8.”", [{"k": "tenframe", "count": 8}])),
     WG("In this box we find the longer line.", ["Line up the ends.", "Look at the other ends.", "Circle the line that goes further."], "Same start, so the line that goes further is longer.",
        "Frame: “This line is longer.”", "Lay 2 pencils along the lines.", "Circling the shorter line. Response: “Which goes further?”",
        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 4}, {"name": "B", "len": 7}]}],

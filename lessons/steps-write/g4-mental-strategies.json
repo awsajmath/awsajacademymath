@@ -173,7 +173,7 @@
   "fill": ["120", "1,200", "12,000"]
  },
  "ido-1": {
-  "goal": "We find: 502 + 305. We partition.",
+  "goal": "We find: 502 + 305. We break apart.",
   "steps": [
    "502 is 500 and 2. 305 is 300 and 5.",
    "Add the hundreds: 500 + 300 = 800.",
@@ -195,7 +195,7 @@
     ["Put the ones together: 2 ones and 5 ones are 7 ones. Now read all the counters.", {"+": 1, "hl": ["O"]}]
    ],
    "see": [
-    ["Partition 502 into 500 and 2. Partition 305 into 300 and 5.", {"k": "tab", "head": ["number", "hundreds", "ones"], "rows": [["502", "500", "2"], ["305", "300", "5"]], "first": true}],
+    ["Break apart 502 into 500 and 2. Break apart 305 into 300 and 5.", {"k": "tab", "head": ["number", "hundreds", "ones"], "rows": [["502", "500", "2"], ["305", "300", "5"]], "first": true}],
     ["Add the hundreds. 500 + 300 = 800.", {"k": "tab", "head": ["number", "hundreds", "ones"], "rows": [["502", "500", "2"], ["305", "300", "5"], ["total", "800", ""]], "first": true, "hc": [1]}],
     ["Add the ones. 2 + 5 = 7.", {"k": "tab", "head": ["number", "hundreds", "ones"], "rows": [["502", "500", "2"], ["305", "300", "5"], ["total", "800", "7"]], "first": true, "hc": [2]}],
     ["So put the 2 parts together. Write the total.", {"k": "tab", "head": ["hundreds", "ones", "all together"], "rows": [["800", "7", "?"]]}]
@@ -257,7 +257,7 @@
   "fill": ["400", "40,000"]
  },
  "wedo-1": {
-  "goal": "We find: 9,070 − 3,060. We partition.",
+  "goal": "We find: 9,070 − 3,060. We break apart.",
   "steps": [
    "9,070 is 9,000 and 70. 3,060 is 3,000 and 60.",
    "Subtract the thousands: 9,000 − 3,000 = 6,000.",
@@ -279,7 +279,7 @@
     ["Take away 6 tens. How many tens are left? Now read all that is left.", {"+": 1, "gone": {"Th": 3, "T": 6}, "hl": ["T"]}]
    ],
    "see": [
-    ["Partition 9,070 and 3,060 into thousands and tens.", {"k": "tab", "head": ["number", "thousands", "tens"], "rows": [["9,070", "9,000", "70"], ["3,060", "3,000", "60"]], "first": true}],
+    ["Break apart 9,070 and 3,060 into thousands and tens.", {"k": "tab", "head": ["number", "thousands", "tens"], "rows": [["9,070", "9,000", "70"], ["3,060", "3,000", "60"]], "first": true}],
     ["Subtract the thousands: 9,000 − 3,000 = 6,000.", {"k": "tab", "head": ["number", "thousands", "tens"], "rows": [["9,070", "9,000", "70"], ["3,060", "3,000", "60"], ["left", "6,000", ""]], "first": true, "hc": [1]}],
     ["Subtract the tens: 70 − 60 = 10.", {"k": "tab", "head": ["number", "thousands", "tens"], "rows": [["9,070", "9,000", "70"], ["3,060", "3,000", "60"], ["left", "6,000", "10"]], "first": true, "hc": [2]}],
     ["So put the 2 parts together. Write what is left.", {"k": "tab", "head": ["thousands", "tens", "all together"], "rows": [["6,000", "10", "?"]]}]

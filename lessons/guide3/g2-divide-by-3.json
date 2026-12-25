@@ -17,7 +17,7 @@
   {"n": 15, "say": "Draw jumps of 3 from 0 to 27 and count them.", "ask": "How many boxes do we need?", "look_for": {"right": "9 boxes. 27 ÷ 3 = 9.", "mistake": "Writes 27: gives the last number, not the number of jumps."}},
   {"n": 16, "say": "Make groups of 3 to check Khadija.", "ask": "Is Khadija right that 15 ÷ 3 = 12?", "look_for": {"right": "No. Khadija took away 3. 15 ÷ 3 = 5.", "mistake": "Says yes: thinks ÷ 3 means take away 3, like Khadija."}},
   {"n": 17, "say": "Let's check your You Do answers.", "ask": "Is Khadija right that 15 ÷ 3 = 12?", "look_for": {"right": "1: 5 in each pot. 15 ÷ 3 = 5. · 2: 9 boxes. 27 ÷ 3 = 9. · 3: No", "mistake": "Says yes: thinks ÷ 3 means take away 3, like Khadija."}},
-  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 12 ÷ 3?", "look_for": {"right": "1: 4 · 2: 11", "mistake": "Writing 9: taking away 3."}},
+  {"n": 18, "say": "Work alone, then check how you feel.", "ask": "What is 12 ÷ 3?", "look_for": {"right": "1: 4 · 2: 11", "mistake": "Writing 9: taking away 3."}},
   {"n": 19, "say": "Share 33 into 3 equal parts.", "ask": "What is 33 ÷ 3?", "look_for": {"right": "11 in each part. 33 ÷ 3 = 11.", "mistake": "Writing 30: taking away 3."}},
   {"n": 20, "say": "Check each one with groups of 3.", "ask": "Is 21 ÷ 3 = 6 true or false?", "look_for": {"right": "False (21 ÷ 3 = 7). True. True.", "mistake": "Circles True for 21 ÷ 3 = 6: counts in 3s and stops one jump short."}},
   {"n": 21, "say": "Circle groups of 3 and count them.", "ask": "What is 12 ÷ 3?", "look_for": {"right": "4 groups. 12 ÷ 3 = 4.", "mistake": "Writes 3: writes the group size, not the number of groups."}},

@@ -94,7 +94,7 @@ L["guide"] = guide(
            "“Why do we not use the slant side?”"],
     routine="Find the base, find the dashed height (right angle mark), multiply, write cm².",
     route=["Recap: area of a rectangle.", "Cut a paper parallelogram along the height; move the triangle: a rectangle.", "Same on a grid: base × height.",
-           "Labeled shapes: ignore the slant side.", "Work backwards: area ÷ base = height."],
+           "Labeled shapes: ignore the slant side.", "Work backward: area ÷ base = height."],
     ido_watch=["<b>Uses the slant side:</b> “Is that line at a right angle to the base? Find the dashed line.”",
                "<b>Thinks the area changed:</b> “Did we lose any squares? We only moved them.”"],
     talk="Partner A points to the base and says it. Partner B points to the perpendicular height. Together say “Area = ___ × ___ = ___ cm².” Swap.",
@@ -102,7 +102,7 @@ L["guide"] = guide(
     stuck="Give a paper parallelogram and scissors: cut along the dashed line and make the rectangle.",
     indep="Check every student's first ★ problem within 2 minutes. Grid paper, paper parallelograms and scissors on the tables. Read each question aloud. The ★★★ problem has grid paper.",
     skip="Protect: base × perpendicular height, not the slant. Leave the missing lengths and the ★★★ problems until the formula with the picture is secure.",
-    exits=["6 × 5 = 30 cm²: ignores the 7 cm slant side.", "Height 4 cm: works backwards from the area."],
+    exits=["6 × 5 = 30 cm²: ignores the 7 cm slant side.", "Height 4 cm: works backward from the area."],
     show="Show Luay's problem. “Luay used 9 × 6. Which length is the height? How do you know?” (5 cm, the dashed line at a right angle.)",
     stems="“The base is ___ cm.” “The perpendicular height is ___ cm.” “Area = ___ × ___ = ___ cm².” “I do not use the slant side because ___.”",
     support="Paper parallelograms and scissors, 1 cm grid paper, a right-angle checker (a folded paper corner).",
@@ -176,7 +176,7 @@ attach(L, {
         N("In this problem we find the area.", "6 × 5 = 30 cm².", ["Base × height."], "Read the question aloud.", "Read aloud.",
           "Writing 42 (6 × 7). Note it; reteach the perpendicular height.", reveals="Ignores the slant side."),
         N("In this problem we find a missing height.", "4 cm.", ["3 × ___ = 12."], "Read the question aloud.", "Read aloud.",
-          "Writing 9. Note it for tomorrow.", reveals="Works backwards from the area."),
+          "Writing 9. Note it for tomorrow.", reveals="Works backward from the area."),
     ],
 })
 big_boxes(L)

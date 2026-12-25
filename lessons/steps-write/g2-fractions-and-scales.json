@@ -327,29 +327,29 @@
   "fill": ["1", "1"]
  },
  "wedo-1": {
-  "goal": "We find: how much water is in the jug.",
+  "goal": "We find: how much water is in the pitcher.",
   "steps": [
    "Count all the equal parts: 4. This is the bottom number.",
    "Count the parts with water: 3. This is the top number.",
-   "So write 3/4. The jug has 3/4 liter."
+   "So write 3/4. The pitcher has 3/4 liter."
   ],
-  "why": "The jug is cut into equal parts from the bottom to 1 liter. We count the parts with water.",
+  "why": "The pitcher is cut into equal parts from the bottom to 1 liter. We count the parts with water.",
   "say": [
    "4 equal parts.",
    "3 parts with water.",
    "It is 3 fourths of a liter."
   ],
-  "answer": "The jug has 3/4 liter.",
+  "answer": "The pitcher has 3/4 liter.",
   "pic": {
    "fp": "zk0xv7",
    "make": [
     ["Take a paper strip. The whole strip is 1 liter.", {"k": "frac", "items": [[0, 1, "1 liter"]]}],
     ["Fold it into 4 equal parts. Open it.", {"k": "frac", "items": [[0, 4]]}],
-    ["Stand the strip next to the jug. Start at the bottom. Color the first part.", {"k": "own", "marks": [["fill", -50, 265.0, 34, 65.0, "o"], ["path", "M-50,70 H-16 V330 H-50 Z", "n"], ["line", -50, 265.0, -16, 265.0, "n"], ["line", -50, 200.0, -16, 200.0, "n"], ["line", -50, 135.0, -16, 135.0, "n"]], "crop": [-70, 0, 350, 344]}],
+    ["Stand the strip next to the pitcher. Start at the bottom. Color the first part.", {"k": "own", "marks": [["fill", -50, 265.0, 34, 65.0, "o"], ["path", "M-50,70 H-16 V330 H-50 Z", "n"], ["line", -50, 265.0, -16, 265.0, "n"], ["line", -50, 200.0, -16, 200.0, "n"], ["line", -50, 135.0, -16, 135.0, "n"]], "crop": [-70, 0, 350, 344]}],
     ["Color from the bottom up to the water line. Now count: how many parts do you color?", {"k": "own", "marks": [["fill", -50, 265.0, 34, 65.0, "o"], ["path", "M-50,70 H-16 V330 H-50 Z", "n"], ["line", -50, 265.0, -16, 265.0, "n"], ["line", -50, 200.0, -16, 200.0, "n"], ["line", -50, 135.0, -16, 135.0, "n"], ["t", -33, 167.5, "?", "r", 26]], "crop": [-70, 0, 350, 344]}]
    ],
    "see": [
-    ["Look at the jug. The top line is 1 liter. The blue part is water.", {"k": "own", "h": 300}],
+    ["Look at the pitcher. The top line is 1 liter. The blue part is water.", {"k": "own", "h": 300}],
     ["Count all the equal parts up to 1 liter: 1, 2, 3, 4. Write 4 at the bottom.", [{"k": "own", "marks": [["t", 140, 297.5, "1", "n", 26], ["t", 140, 232.5, "2", "n", 26], ["t", 140, 167.5, "3", "n", 26], ["t", 140, 102.5, "4", "n", 26]], "h": 260}, {"k": "cards", "items": ["?/4 liter"]}]],
     ["Start at the bottom. The first part is 1 fourth of a liter.", [{"k": "own", "marks": [["fill", 30, 265.0, 170, 65.0, "g"], ["t", 140, 297.5, "1", "n", 26]], "h": 260}, {"k": "cards", "items": ["?/4 liter"]}]],
     ["So count the parts with water. Write the top number.", [{"k": "own", "marks": [["fill", 30, 265.0, 170, 65.0, "g"], ["t", 140, 297.5, "1", "n", 26], ["t", 140, 167.5, "?", "r", 26]], "h": 260}, {"k": "cards", "items": ["?/4 liter"]}]]
@@ -358,29 +358,29 @@
   "fill": ["3", "3"]
  },
  "youdo-2": {
-  "goal": "We find: how much water is in the jug.",
+  "goal": "We find: how much water is in the pitcher.",
   "steps": [
    "Count all the equal parts: 3. This is the bottom number.",
    "Count the parts with water: 2. This is the top number.",
-   "So write 2/3. The jug has 2/3 liter."
+   "So write 2/3. The pitcher has 2/3 liter."
   ],
-  "why": "The jug is cut into equal parts from the bottom to 1 liter. We count the parts with water.",
+  "why": "The pitcher is cut into equal parts from the bottom to 1 liter. We count the parts with water.",
   "say": [
    "3 equal parts.",
    "2 parts with water.",
    "It is 2 thirds of a liter."
   ],
-  "answer": "The jug has 2/3 liter.",
+  "answer": "The pitcher has 2/3 liter.",
   "pic": {
    "fp": "zk0xv7",
    "make": [
     ["Take a paper strip. The whole strip is 1 liter.", {"k": "frac", "items": [[0, 1, "1 liter"]]}],
     ["Fold it into 3 equal parts. Open it.", {"k": "frac", "items": [[0, 3]]}],
-    ["Stand the strip next to the jug. Start at the bottom. Color the first part.", {"k": "own", "marks": [["fill", -50, 243.33333333333331, 34, 86.66666666666667, "o"], ["path", "M-50,70 H-16 V330 H-50 Z", "n"], ["line", -50, 243.3, -16, 243.3, "n"], ["line", -50, 156.7, -16, 156.7, "n"]], "crop": [-70, 0, 350, 344]}],
+    ["Stand the strip next to the pitcher. Start at the bottom. Color the first part.", {"k": "own", "marks": [["fill", -50, 243.33333333333331, 34, 86.66666666666667, "o"], ["path", "M-50,70 H-16 V330 H-50 Z", "n"], ["line", -50, 243.3, -16, 243.3, "n"], ["line", -50, 156.7, -16, 156.7, "n"]], "crop": [-70, 0, 350, 344]}],
     ["Color from the bottom up to the water line. Now count: how many parts do you color?", {"k": "own", "marks": [["fill", -50, 243.33333333333331, 34, 86.66666666666667, "o"], ["path", "M-50,70 H-16 V330 H-50 Z", "n"], ["line", -50, 243.3, -16, 243.3, "n"], ["line", -50, 156.7, -16, 156.7, "n"], ["t", -33, 200.0, "?", "r", 26]], "crop": [-70, 0, 350, 344]}]
    ],
    "see": [
-    ["Look at the jug. The top line is 1 liter. The blue part is water.", {"k": "own", "h": 300}],
+    ["Look at the pitcher. The top line is 1 liter. The blue part is water.", {"k": "own", "h": 300}],
     ["Count all the equal parts up to 1 liter: 1, 2, 3. Write 3 at the bottom.", [{"k": "own", "marks": [["t", 140, 286.7, "1", "n", 26], ["t", 140, 200.0, "2", "n", 26], ["t", 140, 113.3, "3", "n", 26]], "h": 260}, {"k": "cards", "items": ["?/3 liter"]}]],
     ["Start at the bottom. The first part is 1 third of a liter.", [{"k": "own", "marks": [["fill", 30, 243.3, 170, 86.7, "g"], ["t", 140, 286.7, "1", "n", 26]], "h": 260}, {"k": "cards", "items": ["?/3 liter"]}]],
     ["So count the parts with water. Write the top number.", [{"k": "own", "marks": [["fill", 30, 243.3, 170, 86.7, "g"], ["t", 140, 286.7, "1", "n", 26], ["t", 140, 200.0, "?", "r", 26]], "h": 260}, {"k": "cards", "items": ["?/3 liter"]}]]
@@ -516,64 +516,64 @@
   }
  },
  "youdo-6": {
-  "goal": "We decide: does jug A have more water than jug B?",
+  "goal": "We decide: does pitcher A have more water than pitcher B?",
   "steps": [
-   "Both jugs hold 1 liter. Each jug has 2 equal parts.",
-   "Jug A: the water fills 1 of 2 parts.",
-   "Jug B: the water fills 1 of 2 parts.",
-   "So circle False. Both jugs have 1/2 liter."
+   "Both pitchers hold 1 liter. Each pitcher has 2 equal parts.",
+   "Pitcher A: the water fills 1 of 2 parts.",
+   "Pitcher B: the water fills 1 of 2 parts.",
+   "So circle False. Both pitchers have 1/2 liter."
   ],
-  "why": "The jugs have different shapes, but both hold 1 liter and both are half full.",
+  "why": "The pitchers have different shapes, but both hold 1 liter and both are half full.",
   "say": [
    "Both hold 1 liter.",
    "Both are half full.",
    "Circle False."
   ],
-  "answer": "False. Both jugs have 1/2 liter.",
+  "answer": "False. Both pitchers have 1/2 liter.",
   "pic": {
    "fp": "18l0vk8",
    "make": [
-    ["Take 2 different jugs, A and B. Each one holds 1 liter. Fill each to its middle line.", {"k": "own"}],
-    ["Take 2 jugs that are the same. They are empty.", {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from jug A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from jug B", "lab": 1}]}],
-    ["Pour the water from jug A into the first one.", {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0.5, "unit": "liter", "t": "from jug A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from jug B", "lab": 1}]}],
-    ["Now pour the water from jug B into the second one. Where does the water stop?", [{"k": "own", "crop": [300, 150, 308, 278], "h": 170}, {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0.5, "unit": "liter", "t": "from jug A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from jug B", "lab": 1}]}]]
+    ["Take 2 different pitchers, A and B. Each one holds 1 liter. Fill each to its middle line.", {"k": "own"}],
+    ["Take 2 pitchers that are the same. They are empty.", {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from pitcher A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from pitcher B", "lab": 1}]}],
+    ["Pour the water from pitcher A into the first one.", {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0.5, "unit": "liter", "t": "from pitcher A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from pitcher B", "lab": 1}]}],
+    ["Now pour the water from pitcher B into the second one. Where does the water stop?", [{"k": "own", "crop": [300, 150, 308, 278], "h": 170}, {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0.5, "unit": "liter", "t": "from pitcher A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from pitcher B", "lab": 1}]}]]
    ],
    "see": [
-    ["Lulwa says: jug A has more water. Each jug holds 1 liter. Look at the blue water.", {"k": "own"}],
-    ["Jug A has 2 equal parts. The water fills 1 part. This is 1/2 liter.", {"k": "own", "marks": [["t", 89, 295.0, "1", "n", 26], ["t", 89, 145.0, "2", "n", 26]]}],
-    ["Jug B has 2 equal parts too. How many parts have water?", {"k": "own", "marks": [["t", 419, 332.5, "1", "n", 26], ["t", 419, 257.5, "2", "n", 26]]}],
-    ["So compare the 2 jugs. Is Lulwa right? Circle True or False. Then circle liter or meter.", [{"k": "own", "h": 230}, {"k": "cards", "items": ["True", "False", "liter", "meter"]}]]
+    ["Lulwa says: pitcher A has more water. Each pitcher holds 1 liter. Look at the blue water.", {"k": "own"}],
+    ["Pitcher A has 2 equal parts. The water fills 1 part. This is 1/2 liter.", {"k": "own", "marks": [["t", 89, 295.0, "1", "n", 26], ["t", 89, 145.0, "2", "n", 26]]}],
+    ["Pitcher B has 2 equal parts too. How many parts have water?", {"k": "own", "marks": [["t", 419, 332.5, "1", "n", 26], ["t", 419, 257.5, "2", "n", 26]]}],
+    ["So compare the 2 pitchers. Is Lulwa right? Circle True or False. Then circle liter or meter.", [{"k": "own", "h": 230}, {"k": "cards", "items": ["True", "False", "liter", "meter"]}]]
    ]
   }
  },
  "exit-1": {
-  "goal": "We decide: which jug has more water?",
+  "goal": "We decide: which pitcher has more water?",
   "steps": [
-   "Both jugs hold 1 liter. Each jug has 2 equal parts.",
-   "Jug A: the water fills 1 of 2 parts.",
-   "Jug B: the water fills 1 of 2 parts.",
-   "So circle the same. Both jugs have 1/2 liter."
+   "Both pitchers hold 1 liter. Each pitcher has 2 equal parts.",
+   "Pitcher A: the water fills 1 of 2 parts.",
+   "Pitcher B: the water fills 1 of 2 parts.",
+   "So circle the same. Both pitchers have 1/2 liter."
   ],
-  "why": "The jugs have different shapes, but both hold 1 liter and both are half full.",
+  "why": "The pitchers have different shapes, but both hold 1 liter and both are half full.",
   "say": [
    "Both hold 1 liter.",
    "Both are half full.",
    "Circle the same."
   ],
-  "answer": "The jugs have the same amount of water: 1/2 liter each.",
+  "answer": "The pitchers have the same amount of water: 1/2 liter each.",
   "pic": {
    "fp": "ak4fax",
    "make": [
-    ["Take 2 different jugs, A and B. Each one holds 1 liter. Fill each to its middle line.", {"k": "own"}],
-    ["Take 2 jugs that are the same. They are empty.", {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from jug A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from jug B", "lab": 1}]}],
-    ["Pour the water from jug A into the first one.", {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0.5, "unit": "liter", "t": "from jug A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from jug B", "lab": 1}]}],
-    ["Now pour the water from jug B into the second one. Where does the water stop?", [{"k": "own", "crop": [400, 0, 208, 428], "h": 200}, {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0.5, "unit": "liter", "t": "from jug A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from jug B", "lab": 1}]}]]
+    ["Take 2 different pitchers, A and B. Each one holds 1 liter. Fill each to its middle line.", {"k": "own"}],
+    ["Take 2 pitchers that are the same. They are empty.", {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from pitcher A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from pitcher B", "lab": 1}]}],
+    ["Pour the water from pitcher A into the first one.", {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0.5, "unit": "liter", "t": "from pitcher A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from pitcher B", "lab": 1}]}],
+    ["Now pour the water from pitcher B into the second one. Where does the water stop?", [{"k": "own", "crop": [400, 0, 208, 428], "h": 200}, {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0.5, "unit": "liter", "t": "from pitcher A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from pitcher B", "lab": 1}]}]]
    ],
    "see": [
-    ["Look at jug A and jug B. Each jug holds 1 liter. Look at the blue water.", {"k": "own"}],
-    ["Jug A has 2 equal parts. The water fills 1 part. This is 1/2 liter.", {"k": "own", "marks": [["t", 149, 332.5, "1", "n", 26], ["t", 149, 257.5, "2", "n", 26]]}],
-    ["Jug B has 2 equal parts too. How many parts have water?", {"k": "own", "marks": [["t", 479, 295.0, "1", "n", 26], ["t", 479, 145.0, "2", "n", 26]]}],
-    ["So compare the 2 jugs. Which has more water? Circle A, B or the same.", [{"k": "own", "h": 230}, {"k": "cards", "items": ["A", "B", "the same"]}]]
+    ["Look at pitcher A and pitcher B. Each pitcher holds 1 liter. Look at the blue water.", {"k": "own"}],
+    ["Pitcher A has 2 equal parts. The water fills 1 part. This is 1/2 liter.", {"k": "own", "marks": [["t", 149, 332.5, "1", "n", 26], ["t", 149, 257.5, "2", "n", 26]]}],
+    ["Pitcher B has 2 equal parts too. How many parts have water?", {"k": "own", "marks": [["t", 479, 295.0, "1", "n", 26], ["t", 479, 145.0, "2", "n", 26]]}],
+    ["So compare the 2 pitchers. Which has more water? Circle A, B or the same.", [{"k": "own", "h": 230}, {"k": "cards", "items": ["A", "B", "the same"]}]]
    ]
   }
  },

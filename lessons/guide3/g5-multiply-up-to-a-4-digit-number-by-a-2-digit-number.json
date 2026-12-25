@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is 12 × 60?",
    "look_for": {
     "right": "5: 882 · 6: 720 · 7: 43,452",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 312 × 23?",
    "look_for": {
     "right": "1: 936; 6,240; 7,176 · 2: 2,580",

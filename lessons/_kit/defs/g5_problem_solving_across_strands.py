@@ -44,7 +44,7 @@ L = dict(
         dict(wide=True, prompt="A garden is 8 m long and 5 m wide. Find the area and the perimeter.", svg=rect_lab(8, 5, "m"),
              work=frs("Area = {B} m²", "Perimeter = {B} m"), a="40 m²; 26 m",
              notes="Area: 8 × 5 = 40 square meters. Perimeter: 8 + 5 + 8 + 5 = 26 meters. 2 different questions about 1 garden."),
-        dict(prompt="A jug holds 2 liters. A cup holds 250 ml. How many cups can be filled?", work=fr("{B} cups"),
+        dict(prompt="A pitcher holds 2 liters. A cup holds 250 ml. How many cups can be filled?", work=fr("{B} cups"),
              a="8 (2 liters = 2,000 ml; 2,000 ÷ 250 = 8)", multistep=True,
              notes="Step 1: change liters to ml: 2,000 ml. Step 2: 2,000 ÷ 250 = 8. Same unit first."),
     ],
@@ -132,7 +132,7 @@ attach(L, {
           ["Area = length × width.", "Perimeter = all 4 sides.", "Write the units."], "Frame: “Area is inside. Perimeter is around.”",
           "Shade the inside, trace the outside.", "Mixing them up. Response: “Is it inside (area) or around (perimeter)?”", tools=[GRID]),
         N("In this problem we change units.", "Make the units the same: 2 liters = 2,000 ml. Then 2,000 ÷ 250 = 8 cups.",
-          ["2 liters = 2,000 ml.", "2,000 ÷ 250 = 8.", "Check: 8 × 250 = 2,000."], "Frame: “First I change liters to ml.”", "Jug picture: 250 ml marks.",
+          ["2 liters = 2,000 ml.", "2,000 ÷ 250 = 8.", "Check: 8 × 250 = 2,000."], "Frame: “First I change liters to ml.”", "Pitcher picture: 250 ml marks.",
           "Writing 0.008. Response: “Are the units the same?”", tools=[{"k": "jug", "value": 2000, "max": 2000, "step": 250}]),
     ],
     "wedo": [
@@ -166,7 +166,7 @@ attach(L, {
           "Calendar: count 14 days.", "Writing 250 (125 × 2). Response: “2 weeks or 2 days?”", tell="“How many days in 2 weeks?”",
           tools=[{"k": "column", "op": "x", "a": 125, "b": 14}]),
         N("In this problem we take away, then add.", "3.5 − 1.75 = 1.75. 1.75 + 0.8 = 2.55 liters.", ["3.50 − 1.75 = 1.75.", "1.75 + 0.80 = 2.55."],
-          "Frame: “First used, then added.”", "Jug picture: mark each step.", "Writing 6.05 (added all). Response: “Used means take away.”",
+          "Frame: “First used, then added.”", "Pitcher picture: mark each step.", "Writing 6.05 (added all). Response: “Used means take away.”",
           tell="“Used: subtract. Added: add.”", reveals="Keeps track of 2 changes.", tools=[{"k": "column", "op": "-", "a": "3.50", "b": "1.75"}]),
         N("In this problem we use 2 fractions.", "1/4 of 240 = 60 in Grade 5. 1/3 of 60 = 20 play football.", ["240 ÷ 4 = 60.", "60 ÷ 3 = 20."],
           "Frame: “First 1/4 of 240. Then 1/3 of that.”", "Bar of 240 in 4; split one part in 3.", "Writing 80 (1/3 of 240). Response: “1/3 of the Grade 5 students.”",
@@ -223,7 +223,7 @@ _SUP = {
            [{"k": "array", "rows": 6, "cols": 8, "showTotal": True}]),
         _S(["Count 14 days on a calendar (2 weeks).", "Make 14 groups of 125 with place value counters: 1,750."], ["Area model: 100, 20, 5 across, 10 and 4 down."], "“2 weeks is 14 days.”",
            [{"k": "calendar", "month": "March", "from": 1, "to": 15}, {"k": "column", "op": "x", "a": 125, "b": 14}]),
-        _S(["Fill a jug to 3.5 liters. Pour out 1.75: 1.75 left.", "Add 0.8: 2.55."], ["Draw the jug level after each step."], "“Used: take away. Added: add.”", [{"k": "jug", "value": 3500, "max": 4000, "step": 500, "unit": "ml"}]),
+        _S(["Fill a pitcher to 3.5 liters. Pour out 1.75: 1.75 left.", "Add 0.8: 2.55."], ["Draw the pitcher level after each step."], "“Used: take away. Added: add.”", [{"k": "jug", "value": 3500, "max": 4000, "step": 500, "unit": "ml"}]),
         _S(["Take 240 counters in 4 equal groups: 60 in Grade 5.", "Split the 60 into 3 groups: 20."], ["Bar of 240 in 4 parts. Split 1 part in 3."], "“Find Grade 5 first.”",
            [BM(mode="share", total=240, groups=4, each=60), BM(mode="share", total=60, groups=3, each=20)]),
     ],
@@ -260,7 +260,7 @@ for _w, _g in zip(L["warm4"], L["warm4_guides"]):
     _w["guide"] = _g
 
 # ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
-# barmodel column coins grid convert jug (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+# barmodel column coins grid convert pitcher (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
 from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
 _sb(L, {
     "warm": [
@@ -277,7 +277,7 @@ _sb(L, {
     "ido": [
         [{"k": "barbuilder", "story": "Sara buys 3 books. Each book costs QR 12.50. She pays with QR 50. Find her change.", "target": {"mode": "partwhole", "whole": 50, "parts": [37.5, "?"], "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [37.5, "?"]}, {"k": "coins", "bills": [10, 10, 10, 10, 10]}],
         [{"k": "grid"}, {"k": "array", "rows": 5, "cols": 8, "showTotal": True}, {"k": "multchart", "col": 8, "hit": [5, 8]}],
-        [{"k": "barbuilder", "story": "A jug holds 2 liters. A cup holds 250 ml. How many cups can be filled?", "target": {"mode": "group", "total": 2000, "each": 250, "groups": 8, "k": "barmodel"}}, {"k": "barmodel", "mode": "group", "total": 2000, "each": 250, "groups": 8}, {"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}],
+        [{"k": "barbuilder", "story": "A pitcher holds 2 liters. A cup holds 250 ml. How many cups can be filled?", "target": {"mode": "group", "total": 2000, "each": 250, "groups": 8, "k": "barmodel"}}, {"k": "barmodel", "mode": "group", "total": 2000, "each": 250, "groups": 8}, {"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}],
     ],
     "wedo": [
         [{"k": "barbuilder", "target": {"mode": "equal", "groups": 5, "each": 6, "total": 30, "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 6, "total": 30}, {"k": "equalgroups", "groups": 5, "each": 6, "total": 30}],

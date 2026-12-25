@@ -110,7 +110,7 @@
    "type": "real",
    "print_instead": "printed spinner with a pencil and paper clip",
    "used_in": "lesson",
-   "example": "A 0 to 10 number track, ten frames, counters, a dice for starting numbers.",
+   "example": "A 0 to 10 number track, ten frames, counters, a die for starting numbers.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -184,6 +184,6 @@
    "name": "Dice"
   }
  ],
- "support_line": "A 0 to 10 number track, ten frames, counters, a dice for starting numbers.",
+ "support_line": "A 0 to 10 number track, ten frames, counters, a die for starting numbers.",
  "problems_scanned": 37
 }

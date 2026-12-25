@@ -24,7 +24,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Hold a real cube (a dice or a box).",
+   "example": "Hold a real cube (a die or a box).",
    "sources": [
     "Check 5",
     "Check 7",
@@ -156,7 +156,7 @@
    "type": "real",
    "print_instead": "printed spinner with a pencil and paper clip",
    "used_in": "warm-up or check only",
-   "example": "Hold a real cube (a dice or a box).",
+   "example": "Hold a real cube (a die or a box).",
    "sources": [
     "Check 5"
    ]

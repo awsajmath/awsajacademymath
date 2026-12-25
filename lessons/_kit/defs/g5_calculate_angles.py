@@ -100,7 +100,7 @@ L["guide"] = guide(
     one="Missing angles are calculated from a fact, not measured: “These angles are ___, so they add to ___°. The missing angle is ___° − the known parts.”",
     dnm="name the fact first (90°, 180° or 360°) and check the angles really share the point (and the line). Then add the known parts and subtract.",
     model="A whole-and-parts bar: the whole is the fact (90, 180 or 360), the parts are the angles, the gap is the missing angle.",
-    avoid="Measuring with a protractor (these are calculated); vertically opposite angles (next step); the pie chart.",
+    avoid="Measuring with a protractor (these are calculated); vertical angles (next step); the pie chart.",
     strands=["multiplication facts (fluency)", "the mean (last week)", "area (last month)", "fraction of an amount (last term)"],
     checks=["180 − 98 = 82.", "360 − 275 = 85.", "Angles on a straight line: 180°."],
     gate="if the 3 facts (90, 180, 360) are not automatic, build them first: 2 right angles make a straight line, 4 make a full turn.",
@@ -245,7 +245,7 @@ _add_support(L, {
     ],
     "ido": [_cs(90, [23]), _cs(180, [98]), _cs(360, [162, 113])],
     "wedo": [
-        _sup(["Stand up. Point forwards and turn all the way around.", "That is a full turn: 360°.", "4 paper right angles fit around the point."],
+        _sup(["Stand up. Point forward and turn all the way around.", "That is a full turn: 360°.", "4 paper right angles fit around the point."],
              ["Draw 4 square corners around a point.", "4 × 90 = 360."], "“All the way around one point is 360°.”", [ANG(180, 90), BAR(360, [90, 90, 90, 90])]),
         _cs(180, [35, 70]), _cs(360, [90, 125]), _cs(155, [75], fact=False),
     ],

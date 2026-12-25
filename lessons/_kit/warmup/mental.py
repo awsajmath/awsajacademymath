@@ -1,7 +1,7 @@
 """Mental number skills: the rotating half of every Quick facts row and homework Facts section (Tim, 4 Dec,
 handoff/warmups-all/MIXED_SKILLS.md). The idea of a rotating mix of key number skills is from Mr Barton's Plenty in 20;
 the FORMS follow handoff/warmups-all/PLENTY_IN_20_QUESTION_TYPES.md (the answer box anywhere in the sentence,
-"k more/less than n", a sequence with a gap, words to figures, non-standard partitions, compare), with our own numbers
+"k more/less than n", a sequence with a gap, words to figures, non-standard ways to break apart, compare), with our own numbers
 and CCSS grade ranges. About 40% of the items cross a ten or a hundred or need an exchange.
 
 SKILLS[grade] = [(skill, name)], in groups of about 3 by position: the week's group is week % k (k = len // 3), so each
@@ -31,7 +31,7 @@ SKILLS = {
     'G4': [('more10000', 'up to 10,000 more or less'), ('round', 'round to 10, 100, 1,000'), ('x100', '× and ÷ by 10 and 100'),
            ('factor', 'factor pairs and missing factors'), ('tenths', 'tenths and hundredths'), ('compare', 'compare with <, > or =')],
     'G5': [('x1000', '× and ÷ by 10, 100, 1,000'), ('round', 'rounding'), ('decimals', 'decimal bonds and steps'),
-           ('related', 'related facts (40 × 3, 240 ÷ 6)'), ('fracof', 'fractions of amounts'), ('partition', 'non-standard partitions')],
+           ('related', 'related facts (40 × 3, 240 ÷ 6)'), ('fracof', 'fractions of amounts'), ('partition', 'non-standard ways to break apart')],
 }
 
 

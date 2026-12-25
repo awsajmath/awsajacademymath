@@ -250,14 +250,14 @@
   }
  },
  "youdo-1": {
-  "goal": "We find: where to draw the X for each jug.",
+  "goal": "We find: where to draw the X for each pitcher.",
   "steps": [
    "1/2 comes 1 time: 1 X.",
    "1 comes 3 times: 3 X marks, one on top of the other.",
    "1 1/2 comes 1 time: 1 X. 2 comes 1 time: 1 X.",
    "So the plot has 1 X at 1/2, 3 at 1, 1 at 1 1/2 and 1 at 2."
   ],
-  "why": "Each X is 1 jug. The same amount goes in the same place, one X on top of the other.",
+  "why": "Each X is 1 pitcher. The same amount goes in the same place, one X on top of the other.",
   "say": [
    "Read an amount.",
    "Find it on the scale.",
@@ -270,7 +270,7 @@
     ["Put a paper line on the table, 0 to 2. Look at the marks: each 1 is cut into halves.", {"k": "own", "marks": [], "crop": [510, 40, 480, 249]}],
     ["Read the first number, 1/2. Put 1 cube above 1/2. Cross the number off.", [{"k": "own", "marks": [["x", 112.30000000000001, 46, 52, 70]], "crop": [70, 8, 340, 210], "h": 150}, {"k": "own", "marks": [["fill", 634, 132, 32, 32, "o"], ["path", "M634,132 h32 v32 h-32 Z", "o"]], "crop": [510, 40, 480, 249]}]],
     ["Next is 1, then 1 again. Put the second cube on top of the first one.", [{"k": "own", "marks": [["x", 112.30000000000001, 46, 52, 70], ["x", 213.9, 46, 52, 70], ["x", 315.4, 46, 52, 70]], "crop": [70, 8, 340, 210], "h": 150}, {"k": "own", "marks": [["fill", 634, 132, 32, 32, "o"], ["path", "M634,132 h32 v32 h-32 Z", "o"], ["fill", 734, 132, 32, 32, "o"], ["path", "M734,132 h32 v32 h-32 Z", "o"], ["fill", 734, 98, 32, 32, "o"], ["path", "M734,98 h32 v32 h-32 Z", "o"]], "crop": [510, 40, 480, 249]}]],
-    ["Do the same with the numbers that are left. Count the cubes: 1 cube for each jug.", [{"k": "own", "marks": [["x", 112.30000000000001, 46, 52, 70], ["x", 213.9, 46, 52, 70], ["x", 315.4, 46, 52, 70], ["ring", 86.30000000000001, 125, 90, 82]], "crop": [70, 8, 340, 210], "h": 150}, {"k": "own", "marks": [["fill", 634, 132, 32, 32, "o"], ["path", "M634,132 h32 v32 h-32 Z", "o"], ["fill", 734, 132, 32, 32, "o"], ["path", "M734,132 h32 v32 h-32 Z", "o"], ["fill", 734, 98, 32, 32, "o"], ["path", "M734,98 h32 v32 h-32 Z", "o"], ["ring", 807, 178, 84, 76]], "crop": [510, 40, 480, 249]}]]
+    ["Do the same with the numbers that are left. Count the cubes: 1 cube for each pitcher.", [{"k": "own", "marks": [["x", 112.30000000000001, 46, 52, 70], ["x", 213.9, 46, 52, 70], ["x", 315.4, 46, 52, 70], ["ring", 86.30000000000001, 125, 90, 82]], "crop": [70, 8, 340, 210], "h": 150}, {"k": "own", "marks": [["fill", 634, 132, 32, 32, "o"], ["path", "M634,132 h32 v32 h-32 Z", "o"], ["fill", 734, 132, 32, 32, "o"], ["path", "M734,132 h32 v32 h-32 Z", "o"], ["fill", 734, 98, 32, 32, "o"], ["path", "M734,98 h32 v32 h-32 Z", "o"], ["ring", 807, 178, 84, 76]], "crop": [510, 40, 480, 249]}]]
    ],
    "see": [
     ["Look at the data. There are 6 numbers. Look at the scale on the line plot.", [{"k": "own", "marks": [], "crop": [70, 8, 340, 210], "h": 150}, {"k": "own", "marks": [], "crop": [510, 40, 480, 249]}]],

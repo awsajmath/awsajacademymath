@@ -19,7 +19,7 @@
   {"n": 17, "say": "Each third is 3 ninths, so shade 2 thirds.", "ask": "How many ninths show the same as 2 thirds?", "look_for": {"right": "6/9", "mistake": "Writes 2/9: keeps the numerator 2."}},
   {"n": 18, "say": "The bar must split into fourths with no part left.", "ask": "Which bars can show 3 fourths?", "look_for": {"right": "A (6/8) and C (9/12). B does not work.", "mistake": "Circles B: 6 parts cannot make 4 equal groups."}},
   {"n": 19, "say": "Let's check your You Do answers.", "ask": "Which bars can show 3 fourths?", "look_for": {"right": "1: 2/4 · 2: 2/6 · 3: 6/9 · 4: A (6/8) and C (9/12). B does not work: 6 parts cannot make 3/4.", "mistake": "Circles B for 4: shades 3 of 6 parts, which is 1 half, not 3 fourths."}},
-  {"n": 20, "say": "Work alone, then tick how you feel.", "ask": "What fraction is the same as 1 fourth?", "look_for": {"right": "2/8", "mistake": "Writes 1/8: keeps the 1 and does not count the shaded eighths."}},
+  {"n": 20, "say": "Work alone, then check how you feel.", "ask": "What fraction is the same as 1 fourth?", "look_for": {"right": "2/8", "mistake": "Writes 1/8: keeps the 1 and does not count the shaded eighths."}},
   {"n": 21, "say": "Shade the same amount as the top bar.", "ask": "What fraction is shaded?", "look_for": {"right": "3/6", "mistake": "Writes 2/6: copies the 2 from 1/2."}},
   {"n": 22, "say": "Look straight down the fraction wall.", "ask": "Is 1 fourth equivalent to 2 tenths?", "look_for": {"right": "is not (2/10 is less than 1/4)", "mistake": "Circling is because they look close."}},
   {"n": 23, "say": "Look straight down the fraction wall.", "ask": "What fraction is the same amount?", "look_for": {"right": "4/10", "mistake": "Writes 2/10: copies the 2 from 2/5."}},

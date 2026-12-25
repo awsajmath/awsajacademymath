@@ -200,7 +200,7 @@ add_support(L, {
     "prereq": [
         S(["Fold a paper square in half, then in half again.", "Open it: 4 equal parts. Color 1."], ["Draw a square with 4 equal parts.", "Shade 1 part."], "“A quarter is 1 of 4 equal parts.”", [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "partition"}]),
         S(["Put 2 plates out. Share 8 cubes: 1 each, again and again.", "Count 1 plate: 4."], ["Draw 2 circles. Share 8 dots.", "Count 1 circle: 4."], "“Half is 1 of 2 equal groups.”", [{"k": "equalgroups", "groups": 2, "each": 4, "total": 8}]),
-        S(["Put out 12 counters in 2 rows of 6.", "Touch each one: 1 to 12."], ["Draw 12 dots in 2 rows.", "Tick each dot as you count."], "“In all means all of them: 12.”", [{"k": "counters", "n": 12, "rows": 6}]),
+        S(["Put out 12 counters in 2 rows of 6.", "Touch each one: 1 to 12."], ["Draw 12 dots in 2 rows.", "Check off each dot as you count."], "“In all means all of them: 12.”", [{"k": "counters", "n": 12, "rows": 6}]),
     ],
     "ido": [
         S(SH(12), SV(12), "“12 shared equally into 4 groups is 3 in each. 1 group is a quarter: 3.”", [EG(3)]),

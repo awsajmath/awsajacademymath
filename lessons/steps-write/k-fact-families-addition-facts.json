@@ -7,7 +7,7 @@
    "The next number is 1 more than 6.",
    "So the next number is 7."
   ],
-  "why": "Counting forwards, each number is 1 more.",
+  "why": "Counting forward, each number is 1 more.",
   "say": [
    "Each number is 1 more.",
    "4, 5, 6, 7."

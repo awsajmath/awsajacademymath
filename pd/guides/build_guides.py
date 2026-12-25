@@ -77,7 +77,7 @@ add(2, 'guide-2-pick-your-path', 'Pick your path', 'The two pathways, units and 
 <li><b>The lessons</b>, in order (open the row to see them).</li>
 <li><b>Last day, STOP</b>: the rung post-assessment.</li>
 </ol>
-<p>Each rung has a <b>Checklist</b> (0 of 3) to tick as you go.</p>
+<p>Each rung has a <b>Checklist</b> (0 of 3) to tick mark as you go.</p>
 <h2>4. The sequence bar</h2>
 <p>At the foot of every lesson: the units in order, a dot per lesson and a big ring for this one. The diamonds:</p>
 <table class="grid">
@@ -146,23 +146,23 @@ add(3, 'guide-3-show-what-you-know', 'Show what you know', 'Assessments: what, w
 
 # ---------------------------------------------------------------- 4
 add(4, 'guide-4-hot-off-the-press', 'Hot off the press', 'Printing',
- 'Tick the parts you want; they open as one document in a new tab, ready to print or save as a PDF.', f"""
+ 'Check off the parts you want; they open as one document in a new tab, ready to print or save as a PDF.', f"""
 <h2>1. Today's pack: the quick way</h2>
 <ul>
-<li>Home, the Today card: <b>Print today's pack</b>. Tick the parts once (Warm-up, Sheet, Exit ticket, Extra Practice); it remembers them.</li>
+<li>Home, the Today card: <b>Print today's pack</b>. Check off the parts once (Warm-up, Sheet, Exit ticket, Extra Practice); it remembers them.</li>
 <li><b>Print this week's pack</b>: all 5 lessons in one PDF.</li>
 </ul>
 <h2>2. The print checklist</h2>
 <ol>
 <li>In a lesson: <b>Print</b> at the top right, or <b>Shift+P</b>. On your grade page: <b>Print</b> on the lesson's row.</li>
-<li>Pick a preset: <b>Lesson only</b>, <b>Everything</b>, or <b>Clear</b> (it unticks every part) and tick your own.</li>
+<li>Pick a preset: <b>Lesson only</b>, <b>Everything</b>, or <b>Clear</b> (it unticks every part) and check your own.</li>
 <li><b>Student pages</b>: Warm-up, I Do, We Do, You Do, Exit ticket. When the lesson has them: No writing access answer cards and Concrete/visual pages.</li>
 <li><b>Teacher wording</b>: <b>Core only</b> or <b>Everything</b>, as <b>Cards</b> (2 per row) or a <b>Table</b> (a row per problem).</li>
 <li><b>Open in new tab</b>, then print or save as a PDF.</li>
 </ol>
-<h2>3. What each tick prints</h2>
+<h2>3. What each tick mark prints</h2>
 <table class="grid">
-<tr><th>Tick</th><th>What you get</th></tr>
+<tr><th>Check</th><th>What you get</th></tr>
 <tr><td><b>Warm-up / prerequisites</b></td><td>The warm-up and the "what do I already know?" check.</td></tr>
 <tr><td><b>Lesson (student sheet)</b></td><td>I Do, We Do, You Do and the exit ticket.</td></tr>
 <tr><td><b>Extra Practice</b></td><td>More problems for early finishers or another day.</td></tr>
@@ -178,7 +178,7 @@ add(4, 'guide-4-hot-off-the-press', 'Hot off the press', 'Printing',
 <tr><td><b>Homework, quizzes, assessments</b></td><td>The paper player: <b>Print</b> or <b>Print key</b>. Homework: <b>HW</b> on the lesson's row.</td></tr>
 <tr><td><b>No writing access cards</b></td><td>More (…), <b>Answer cards</b> (Guide 6).</td></tr>
 </table>
-<div class="tips"><b>Tips.</b> Lesson only is the usual daily pick. Your ticks are remembered on this device, so check them before you print. Today's pack has no homework yet: print it from <b>HW</b>. The Options buttons and your pen never print.</div>
+<div class="tips"><b>Tips.</b> Lesson only is the usual daily pick. Your tick marks are remembered on this device, so check them before you print. Today's pack has no homework yet: print it from <b>HW</b>. The Options buttons and your pen never print.</div>
 """)
 
 # ---------------------------------------------------------------- 5
@@ -411,7 +411,7 @@ add(10, 'guide-10-cheat-codes', 'Cheat codes', 'Shortcuts and common mistakes',
 <li><b>Clear has no "Are you sure?"</b> Ctrl+Z or Undo brings it back.</li>
 <li><b>Magic marks are not saved.</b> They vanish on reload.</li>
 <li><b>Two Clears.</b> The print checklist's Clear unticks parts; it does not touch your ink.</li>
-<li><b>Settings live on one device.</b> Pins, pen size, panel folds, text size, timer plan and print ticks stay in this browser.</li>
+<li><b>Settings live on one device.</b> Pins, pen size, panel folds, text size, timer plan and print tick marks stay in this browser.</li>
 <li><b>Caps Lock.</b> With it on, P opens Print instead of the pen, and A, N, G do nothing.</li>
 <li><b>Arrows go by problem.</b> On a slide with boxes, → goes to the next box. Space or Next for the next slide.</li>
 <li><b>Show answer on a warm-up shows all four.</b> One box only: its Options, Answer.</li>

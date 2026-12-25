@@ -193,7 +193,7 @@ for p, g in zip(L["prereq"], [
         steps=["Show 5 fingers.", "Add 1 more finger.", "Say the next number: 6."],
         tools=[{"k": "numbertrack", "from": 3, "to": 8, "hide": [6], "marker": 5}, {"k": "tenframe", "count": 5}],
         point="1 more is the next number when we count. Adding more always starts here.", say="“5. 1 more. Next number?”", ell="Hold up 1 finger and say “1 more”. Frame: “1 more than 5 is ___.”",
-        tier2="5 counters on a ten frame; add 1 and say the new number.", watch="Writing 4 (1 less). Response: “More is bigger. Count forwards: 5, 6.”",
+        tier2="5 counters on a ten frame; add 1 and say the new number.", watch="Writing 4 (1 less). Response: “More is bigger. Count forward: 5, 6.”",
         stuck="Gate: if 1 more is not secure, practice on a number track before the main lesson."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this lesson we will add more. We start with a group and it gets bigger.",
@@ -387,7 +387,7 @@ L["warm4_guides"] = [
         point="The last number we say tells how many. 8 is 5 and 3 more on the ten frame.", ell="Frame: “There are 8 counters.”",
         tier2="Count the full row of 5, then count on: 6, 7, 8.", watch="Counting a counter twice. Response: “Touch each one once.”",
         tools=[{"k": "tenframe", "count": 8}],
-        support=S(["Put 8 counters on a ten frame.", "Count the top row: 5. Count on: 6, 7, 8."], ["Draw 8 dots on a ten frame.", "Tick each dot as you count."],
+        support=S(["Put 8 counters on a ten frame.", "Count the top row: 5. Count on: 6, 7, 8."], ["Draw 8 dots on a ten frame.", "Check off each dot as you count."],
                   "“A full row is 5. 5 and 3 more is 8.”", [{"k": "tenframe", "count": 8}])),
     _gd(intro="In this box we find the triangle.", steps=["Look at each shape.", "Count the sides.", "Circle the shape with 3 sides."],
         point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”",

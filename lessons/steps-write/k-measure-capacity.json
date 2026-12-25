@@ -46,7 +46,7 @@
  "wedo-3": {
   "goal": "We decide: which has the greater capacity?",
   "steps": [
-   "Count the cups that fill A, the jug: 4.",
+   "Count the cups that fill A, the pitcher: 4.",
    "Count the cups that fill B, the bottle: 2.",
    "4 is more than 2.",
    "So circle A. It has the greater capacity."
@@ -62,7 +62,7 @@
   "goal": "We decide: which has the greater capacity?",
   "steps": [
    "Count the cups that fill A, the tank: 9.",
-   "Count the cups that fill B, the jug: 4.",
+   "Count the cups that fill B, the pitcher: 4.",
    "9 is more than 4.",
    "So circle A. It has the greater capacity."
   ],
@@ -76,46 +76,46 @@
  "youdo-7": {
   "goal": "We find: how many cups fill the bucket?",
   "steps": [
-   "1 jug is 5 cups.",
-   "The bucket is 3 jugs.",
+   "1 pitcher is 5 cups.",
+   "The bucket is 3 pitchers.",
    "Count in 5s, 3 times: 5, 10, 15.",
    "So 15 cups fill the bucket."
   ],
   "why": "3 groups of 5 is 15.",
   "say": [
-   "1 jug is 5 cups.",
+   "1 pitcher is 5 cups.",
    "5, 10, 15.",
    "15 cups fill the bucket."
   ],
   "answer": "15 cups fill the bucket."
  },
  "ido-0": {
-  "goal": "We find: how many cups fill the jug.",
+  "goal": "We find: how many cups fill the pitcher.",
   "steps": [
    "Look at the cups. Each cup is full.",
    "Touch each cup once. Count.",
-   "So 4 cups fill the jug. The capacity is 4 cups."
+   "So 4 cups fill the pitcher. The capacity is 4 cups."
   ],
-  "why": "Capacity is how much the jug holds. We count full cups.",
+  "why": "Capacity is how much the pitcher holds. We count full cups.",
   "say": [
    "Each cup is full.",
-   "4 cups fill the jug.",
+   "4 cups fill the pitcher.",
    "The capacity is 4 cups."
   ],
-  "answer": "The capacity of the jug is 4 cups.",
+  "answer": "The capacity of the pitcher is 4 cups.",
   "pic": {
    "fp": "p3oe3d",
    "make": [
-    ["Fill 1 cup to the top. The jug is empty.", {"k": "own", "marks": [["fill", 12, 25, 106, 133, "w"], ["fill", 361, -20, 732, 234, "w"], ["fill", 206, -20, 44, 234, "w"], ["line", 257, 98, 339, 98, "r"]]}],
-    ["Pour it into the jug. Put down 1 cube.", {"k": "own", "marks": [["fill", 12, 25, 106, 99.75, "w"], ["fill", 191, -20, 732, 234, "w"], ["fill", 246, 63.0, 48, 48, "y"], ["fill", 246, 63.0, 48, 48, "y"], ["path", "M246,63.0 h48 v48 h-48 Z", "k"]]}],
+    ["Fill 1 cup to the top. The pitcher is empty.", {"k": "own", "marks": [["fill", 12, 25, 106, 133, "w"], ["fill", 361, -20, 732, 234, "w"], ["fill", 206, -20, 44, 234, "w"], ["line", 257, 98, 339, 98, "r"]]}],
+    ["Pour it into the pitcher. Put down 1 cube.", {"k": "own", "marks": [["fill", 12, 25, 106, 99.75, "w"], ["fill", 191, -20, 732, 234, "w"], ["fill", 246, 63.0, 48, 48, "y"], ["fill", 246, 63.0, 48, 48, "y"], ["path", "M246,63.0 h48 v48 h-48 Z", "k"]]}],
     ["Pour 1 more full cup. Put down 1 more cube.", {"k": "own", "marks": [["fill", 12, 25, 106, 66.5, "w"], ["fill", 191, -20, 732, 234, "w"], ["fill", 246, 63.0, 48, 48, "y"], ["fill", 246, 63.0, 48, 48, "y"], ["path", "M246,63.0 h48 v48 h-48 Z", "k"], ["fill", 304, 63.0, 48, 48, "y"], ["fill", 304, 63.0, 48, 48, "y"], ["path", "M304,63.0 h48 v48 h-48 Z", "k"]]}],
-    ["Pour until the jug is full. Count the cubes.", {"k": "own", "marks": [["fill", 191, -20, 732, 234, "w"], ["fill", 246, 63.0, 48, 48, "y"], ["fill", 246, 63.0, 48, 48, "y"], ["path", "M246,63.0 h48 v48 h-48 Z", "k"], ["fill", 304, 63.0, 48, 48, "y"], ["fill", 304, 63.0, 48, 48, "y"], ["path", "M304,63.0 h48 v48 h-48 Z", "k"], ["t", 392, 87.0, "?", "b", 34]]}]
+    ["Pour until the pitcher is full. Count the cubes.", {"k": "own", "marks": [["fill", 191, -20, 732, 234, "w"], ["fill", 246, 63.0, 48, 48, "y"], ["fill", 246, 63.0, 48, 48, "y"], ["path", "M246,63.0 h48 v48 h-48 Z", "k"], ["fill", 304, 63.0, 48, 48, "y"], ["fill", 304, 63.0, 48, 48, "y"], ["path", "M304,63.0 h48 v48 h-48 Z", "k"], ["t", 392, 87.0, "?", "b", 34]]}]
    ],
    "see": [
-    ["Point to the jug. Point to the cups.", {"k": "own"}],
+    ["Point to the pitcher. Point to the cups.", {"k": "own"}],
     ["Look at the red lines. Is each cup full?", {"k": "own", "marks": [["line", 257, 98, 339, 98, "r"], ["line", 375, 98, 457, 98, "r"], ["line", 493, 98, 575, 98, "r"], ["line", 611, 98, 693, 98, "r"]]}],
     ["Touch each cup once. Count.", {"k": "own", "marks": [["t", 298.0, 126.0, "1", "k", 28], ["t", 416.0, 126.0, "2", "k", 28], ["t", 534.0, 126.0, "3", "k", 28], ["t", 652.0, 126.0, "?", "k", 28]]}],
-    ["So write how many cups fill the jug.", {"k": "own", "marks": [["t", 65.0, 91.5, "?", "b", 34]]}]
+    ["So write how many cups fill the pitcher.", {"k": "own", "marks": [["t", 65.0, 91.5, "?", "b", 34]]}]
    ]
   },
   "fill": ["4"]
@@ -377,33 +377,33 @@
   }
  },
  "wedo-2": {
-  "goal": "We find: how many cups fill 2 jugs.",
+  "goal": "We find: how many cups fill 2 pitchers.",
   "steps": [
-   "4 cups fill the first jug.",
-   "4 more cups fill the next jug.",
+   "4 cups fill the first pitcher.",
+   "4 more cups fill the next pitcher.",
    "Start at 4. Count on 4.",
-   "So 4 + 4 = 8. 8 cups fill 2 jugs."
+   "So 4 + 4 = 8. 8 cups fill 2 pitchers."
   ],
-  "why": "Each jug needs the same number of cups. 2 jugs need 4 and 4 more.",
+  "why": "Each pitcher needs the same number of cups. 2 pitchers need 4 and 4 more.",
   "say": [
-   "4 cups for 1 jug.",
-   "4 more for the next jug.",
+   "4 cups for 1 pitcher.",
+   "4 more for the next pitcher.",
    "8 cups in all."
   ],
-  "answer": "8 cups fill 2 jugs.",
+  "answer": "8 cups fill 2 pitchers.",
   "pic": {
    "fp": "cxz49e",
    "make": [
-    ["Put 4 full cups by 1 jug.", {"k": "own", "h": 170, "marks": [["t", 58.1, 81.15, "1", "k", 26]]}],
-    ["Get jug 2. Put 4 more cups by it.", [{"k": "own", "h": 170, "marks": [["t", 58.1, 81.15, "1", "k", 26]]}, {"k": "own", "h": 170, "marks": [["t", 58.1, 81.15, "2", "k", 26]]}]],
+    ["Put 4 full cups by 1 pitcher.", {"k": "own", "h": 170, "marks": [["t", 58.1, 81.15, "1", "k", 26]]}],
+    ["Get pitcher 2. Put 4 more cups by it.", [{"k": "own", "h": 170, "marks": [["t", 58.1, 81.15, "1", "k", 26]]}, {"k": "own", "h": 170, "marks": [["t", 58.1, 81.15, "2", "k", 26]]}]],
     ["Put 1 cube in each cup. Then count the cubes.", [{"k": "own", "h": 170, "marks": [["t", 58.1, 81.15, "1", "k", 26], ["fill", 262, 101, 22, 22, "y"], ["fill", 262, 101, 22, 22, "y"], ["path", "M262,101 h22 v22 h-22 Z", "k"], ["fill", 368, 101, 22, 22, "y"], ["fill", 368, 101, 22, 22, "y"], ["path", "M368,101 h22 v22 h-22 Z", "k"], ["fill", 474, 101, 22, 22, "y"], ["fill", 474, 101, 22, 22, "y"], ["path", "M474,101 h22 v22 h-22 Z", "k"], ["fill", 580, 101, 22, 22, "y"], ["fill", 580, 101, 22, 22, "y"], ["path", "M580,101 h22 v22 h-22 Z", "k"]]}, {"k": "own", "h": 170, "marks": [["t", 58.1, 81.15, "2", "k", 26], ["fill", 262, 101, 22, 22, "y"], ["fill", 262, 101, 22, 22, "y"], ["path", "M262,101 h22 v22 h-22 Z", "k"], ["fill", 368, 101, 22, 22, "y"], ["fill", 368, 101, 22, 22, "y"], ["path", "M368,101 h22 v22 h-22 Z", "k"], ["fill", 474, 101, 22, 22, "y"], ["fill", 474, 101, 22, 22, "y"], ["path", "M474,101 h22 v22 h-22 Z", "k"], ["fill", 580, 101, 22, 22, "y"], ["fill", 580, 101, 22, 22, "y"], ["path", "M580,101 h22 v22 h-22 Z", "k"]]}]]
    ],
    "see": [
-    ["Point to the jug. Point to the cups that fill it.", {"k": "own"}],
-    ["4 cups fill jug 1.", {"k": "own", "marks": [["t", 58.1, 81.15, "1", "k", 26], ["path", "M237,73 h412 v66 h-412 Z", "b"]]}],
-    ["Now fill jug 2. It needs 4 more cups.", [{"k": "own", "h": 170, "marks": [["t", 58.1, 81.15, "1", "k", 26], ["path", "M237,73 h412 v66 h-412 Z", "b"]]}, {"k": "own", "h": 170, "marks": [["t", 58.1, 81.15, "2", "k", 26], ["path", "M237,73 h412 v66 h-412 Z", "b"]]}]],
-    ["Start at 4. Count on the cups for jug 2.", [{"k": "own", "h": 170, "marks": [["t", 58.1, 81.15, "1", "k", 26], ["t", 591.0, 111.0, "4", "k", 28]]}, {"k": "own", "h": 170, "marks": [["t", 58.1, 81.15, "2", "k", 26], ["t", 273.0, 111.0, "5", "k", 28], ["t", 379.0, 111.0, "6", "k", 28], ["t", 485.0, 111.0, "7", "k", 28], ["t", 591.0, 111.0, "?", "k", 28]]}]],
-    ["So write how many cups fill 2 jugs.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "{b:4} + {b:4} = [?]", 44]]}]]
+    ["Point to the pitcher. Point to the cups that fill it.", {"k": "own"}],
+    ["4 cups fill pitcher 1.", {"k": "own", "marks": [["t", 58.1, 81.15, "1", "k", 26], ["path", "M237,73 h412 v66 h-412 Z", "b"]]}],
+    ["Now fill pitcher 2. It needs 4 more cups.", [{"k": "own", "h": 170, "marks": [["t", 58.1, 81.15, "1", "k", 26], ["path", "M237,73 h412 v66 h-412 Z", "b"]]}, {"k": "own", "h": 170, "marks": [["t", 58.1, 81.15, "2", "k", 26], ["path", "M237,73 h412 v66 h-412 Z", "b"]]}]],
+    ["Start at 4. Count on the cups for pitcher 2.", [{"k": "own", "h": 170, "marks": [["t", 58.1, 81.15, "1", "k", 26], ["t", 591.0, 111.0, "4", "k", 28]]}, {"k": "own", "h": 170, "marks": [["t", 58.1, 81.15, "2", "k", 26], ["t", 273.0, 111.0, "5", "k", 28], ["t", 379.0, 111.0, "6", "k", 28], ["t", 485.0, 111.0, "7", "k", 28], ["t", 591.0, 111.0, "?", "k", 28]]}]],
+    ["So write how many cups fill 2 pitchers.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "{b:4} + {b:4} = [?]", 44]]}]]
    ],
    "write": [
     {"k": "own", "marks": [["t", 58.1, 81.15, "1", "k", 26], ["path", "M237,73 h412 v66 h-412 Z", "b"]]},
@@ -608,7 +608,7 @@
   "goal": "We decide: which has the greater capacity?",
   "steps": [
    "Count the cups that fill A, the bottle: 3.",
-   "Count the cups that fill B, the jug: 5.",
+   "Count the cups that fill B, the pitcher: 5.",
    "5 is more than 3.",
    "So circle B. It has the greater capacity."
   ],

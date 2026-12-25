@@ -33,7 +33,7 @@
    "say": "Look at our path: today we read and write numbers to 10,000,000 in words and in digits.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to read, write and partition numbers to 10,000,000.",
+    "right": "We learned to read, write and break apart numbers to 10,000,000.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is the 2 worth in 2,046,143?",
    "look_for": {
     "right": "5: three hundred twenty-six · 6: 4,326,509 · 7: 2,000,000",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is two million, eighty-three thousand, twelve in digits?",
    "look_for": {
     "right": "1: 2,083,012; 500,000 · 2: four million, five hundred five thousand, six hundred four",

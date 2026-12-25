@@ -229,7 +229,7 @@ done(L, warm=[
     "prereq": [
         fold("heart", "Yes: the halves match.", [SY("heart")]),
         S(["Hold 3 straws: one up and down, one across, one on a slant.", "The slanted straw is diagonal."], ["Draw a vertical line, a horizontal line and a slanted line.", "Label the slanted one diagonal."], "“Diagonal lines slant from corner to corner.”", [GRID(4, 4)]),
-        S(["Make a pentagon with 5 straws.", "Count the straws: 5."], ["Draw a pentagon. Tick each side.", "5 ticks."], "“A pentagon has 5 sides.”", [SH("pentagon")]),
+        S(["Make a pentagon with 5 straws.", "Count the straws: 5."], ["Draw a pentagon. Check off each side.", "5 tick marks."], "“A pentagon has 5 sides.”", [SH("pentagon")]),
     ],
     "ido": [
         fold("rectangle", "Fold on the diagonal: the halves do not match. No.", [SY("rectangle")]),

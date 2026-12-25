@@ -66,7 +66,7 @@ L = dict(
              notes="The angles in a triangle sum to 180°, so the top angle should be 70°. If you measure about 70°, your drawing is accurate."),
     ],
     wedo=[
-        dict(prompt="Draw a right-angled triangle. The 2 short sides are 5 squares and 3 squares.", svg=sqgrid(12, 8), work="", a="A right triangle with sides 5 and 3 squares at the right angle."),
+        dict(prompt="Draw a right triangle. The 2 short sides are 5 squares and 3 squares.", svg=sqgrid(12, 8), work="", a="A right triangle with sides 5 and 3 squares at the right angle."),
         dict(prompt="You draw this triangle. What do you draw first? Circle.", svg=sketch(50, 60, 6), work=mc(["the 50° angle", "the 6 cm base", "the 3rd side"]),
              a="b) the 6 cm base"),
         dict(wide=True, prompt="Draw a triangle. The base is 6 cm. The angles at the base are 50° and 60°.", svg=None, work=DB + fr("The 3rd angle is {B}°."), a="70"),
@@ -75,7 +75,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Draw a square with sides of 5 squares.", svg=sqgrid(12, 8), work="", a="A 5 by 5 square on the squares."),
-        dict(stars=1, prompt="Draw a right-angled triangle. The 2 short sides are 4 squares and 6 squares.", svg=sqgrid(12, 8), work="", a="A right triangle with sides 4 and 6 squares."),
+        dict(stars=1, prompt="Draw a right triangle. The 2 short sides are 4 squares and 6 squares.", svg=sqgrid(12, 8), work="", a="A right triangle with sides 4 and 6 squares."),
         dict(stars=1, wide=True, prompt="Draw a line 7 cm long. Draw an angle of 70° at one end.", svg=ruler_mm(cm=10, ppc=46), work=DB, a="A 7 cm line with a 70° angle at one end."),
         dict(stars=2, wide=True, prompt="Draw a triangle. The base is 7 cm. The angles at the base are 40° and 60°. Measure the 3rd angle.", svg=None,
              work=DB + fr("The 3rd angle is {B}°."), a="80"),
@@ -150,7 +150,7 @@ attach(L, {
           "Frame: “It should be 70°. I measured ___°.”", "Measure with the protractor tool first.", "Writing 80. Response: “Take away both base angles.”", tools=[PR(70)]),
     ],
     "wedo": [
-        N("In this problem we draw a right-angled triangle.", "The square corner of the grid makes the right angle; count 5 along and 3 up, then join the ends.", ["Count 5 along.", "Count 3 up from the same corner.", "Join the ends."],
+        N("In this problem we draw a right triangle.", "The square corner of the grid makes the right angle; count 5 along and 3 up, then join the ends.", ["Count 5 along.", "Count 3 up from the same corner.", "Join the ends."],
           "Frame: “The right angle is at the corner.”", "Count aloud together.", "Sides not at the same corner. Response: “Both short sides start at the corner.”", tools=[{"k": "grid", "cols": 12, "rows": 8}]),
         N("In this problem we choose what to draw first.", "Both angles sit on the base, so the base comes first.", ["The angles need a line.", "So the base first.", "Circle b."], "Frame: “I draw the 6 cm base first.”",
           "Point to each angle: which line does it touch?", "Circling the angle. Response: “Where do you put the protractor?”", tools=[RU(6)]),
@@ -163,7 +163,7 @@ attach(L, {
     "youdo": [
         N("In this problem we draw a square.", "Count 5 squares on each side; the grid gives right angles.", ["Count 5 along.", "Count 5 up.", "Join."], "Frame: “All sides are 5 squares.”",
           "Count aloud.", "4 by 5. Response: “Check every side.”", tell="“Count squares, not lines.”", tools=[{"k": "grid", "cols": 12, "rows": 8}]),
-        N("In this problem we draw a right-angled triangle.", "4 along and 6 up from one corner, then join.", ["4 along.", "6 up from the same corner.", "Join."], "Frame: “The right angle is at the corner.”",
+        N("In this problem we draw a right triangle.", "4 along and 6 up from one corner, then join.", ["4 along.", "6 up from the same corner.", "Join."], "Frame: “The right angle is at the corner.”",
           "Count aloud.", "Sides from different corners. Response: “Start both at one corner.”", tell="“Both short sides start at one corner.”", tools=[{"k": "grid", "cols": 12, "rows": 8}]),
         N("In this problem we draw a line and an angle.", "A 7 cm line from 0; protractor center on the end, 0 on the line, mark 70°, join.", ["Ruler from 0: 7 cm.", "Center on the end.", "Mark 70°. Join."],
           "Frame: “I put 0 on my line and marked 70°.”", "Base line ready.", "Marking 110°. Response: “70° is acute.”", tell="“Start the ruler at 0.”", tools=[PR(70), RU(7)]),

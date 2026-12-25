@@ -224,7 +224,7 @@ SUPPORT = {
                "“At quarter to 5 the hour hand has nearly reached 5, so it is between 4 and 5.”", [CLK(4, 45)])],
     "youdo": [S_qp(2), S_qt(10), S_qt(6), S_qt(8), S_qp(11),
               S(["Set student clocks to 1:15, 3:45, 7:15 and 9 o’clock.", "Put a sticker on the 3 of each face.", "Keep the clocks whose long hand is on the sticker."],
-                ["Draw a dot on the 3 of each clock picture.", "Tick the clocks whose long hand touches the dot."], "“Quarter past always has the long hand on 3.”",
+                ["Draw a dot on the 3 of each clock picture.", "Check off the clocks whose long hand touches the dot."], "“Quarter past always has the long hand on 3.”",
                 [CLK(1, 15), CLK(7, 15), CLK(3, 45)]),
               S(["Set a geared clock to quarter to 4.", "Turn on to 4 o’clock.", "Turn on to quarter past 4.", "Say the 3 times in that order."],
                 ["Draw a time line 3 to 5.", "Mark quarter to 4 just before 4.", "Mark 4 o’clock, then quarter past 4 just after."],

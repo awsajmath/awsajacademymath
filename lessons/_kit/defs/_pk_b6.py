@@ -6,7 +6,7 @@ import svg
 from defs._pk_a import pkpic, INK, BLU, side, stack, frame, caption, _F
 from defs._k_addition import RED, YEL, GRN, K
 from defs._w07_k import _w
-from defs._g1_shapes import solid  # noqa: F401  (3-D solids: cube, cuboid, tall, pyramid, tetra, prism, cylinder, cone, sphere)
+from defs._g1_shapes import solid  # noqa: F401  (3-D solids: cube, rectangular prism, tall, pyramid, tetra, prism, cylinder, cone, sphere)
 
 COL = {"G": "#4caf50", "B": "#2f8fd8", "Y": "#f2d02a", "P": "#e85d9a", "R": "#d62828", "O": "#f08a24", "V": "#7b4bb7"}
 
@@ -151,7 +151,7 @@ def dicedots(n, cx, cy, step, r, col=INK):
 
 
 def train(dots, s=120, q=None):
-    """a train: an engine then carriages with dice dots; a None carriage shows a dashed ? (q)."""
+    """a train: an engine then train cars with dice dots; a None train car shows a dashed ? (q)."""
     body, x = "", 4
     eng = s * 0.9
     body += (f'<rect x="{x}" y="{s*0.25}" width="{eng}" height="{s*0.75}" rx="10" fill="{RED}" stroke="{INK}" stroke-width="2.6"/>'
@@ -196,7 +196,7 @@ def _spots(n, cx, cy, w, h, r):
 
 
 def ladybird(l, r, s=200, write=False):
-    """a ladybird seen from above: l spots on the left wing, r on the right."""
+    """a ladybug seen from above: l spots on the left wing, r on the right."""
     W, H = s, s * 1.08
     cx, cy = W / 2, H * 0.58
     rx, ry = W * 0.44, H * 0.4
@@ -298,7 +298,7 @@ def alien(eyes=2, teeth=0, spots=0, arms=0, hairs=0, s=220, col="#4f7fd8", write
 
 # ---------- 2-D and 3-D shapes ----------
 def solid3(kind, s=130, col="blue"):
-    """a 3-D solid for 4-year-olds (no dashed hidden edges): cube, cuboid, tall, pyramid, cylinder, cone, sphere."""
+    """a 3-D solid for 4-year-olds (no dashed hidden edges): cube, rectangular prism, tall, pyramid, cylinder, cone, sphere."""
     return solid(kind, s, col, hidden=False)
 
 
@@ -342,7 +342,7 @@ def obj(kind, s=140):
         return out
     if kind == "gift":
         return solid("cube", s * 0.75, "pink", hidden=False)
-    if kind == "box":                    # a cereal box (cuboid) with a bowl on the front
+    if kind == "box":                    # a cereal box (rectangular prism) with a bowl on the front
         w, h, d = s * 0.5, s * 0.8, s * 0.18
         b = (f'<polygon points="4,{4+d} {4+d},4 {4+w+d},4 {4+w},{4+d}" fill="#ffcf73" {K2}/>'
              f'<polygon points="{4+w},{4+d} {4+w+d},4 {4+w+d},{4+h} {4+w},{4+h+d}" fill="#c9782a" {K2}/>'

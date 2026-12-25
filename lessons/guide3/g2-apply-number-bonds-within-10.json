@@ -17,7 +17,7 @@
   {"n": 15, "say": "Use a bond you know to find each missing part.", "ask": "Which part goes with 60 to make 100?", "look_for": {"right": "40 · 70", "mistake": "Writes 160: adds 100 and 60, not finds the missing part."}},
   {"n": 16, "say": "Use bonds to 7 to make tens that add to 70.", "ask": "What are 3 additions that make 70?", "look_for": {"right": "Any 3, e.g. 10 + 60, 20 + 50, 30 + 40 (from bonds to 7)", "mistake": "Writing 35 + 35, which is not tens."}},
   {"n": 17, "say": "Let's check your You Do answers.", "ask": "What is 4 tens + 3 tens?", "look_for": {"right": "1: 70 (4 tens + 3 tens = 7 tens) · 2: 40 · 70 · 3: Any 3, e.g. 10 + 60, 20 + 50, 30 + 40 (from bonds to 7)", "mistake": "Writing 7 for 40 + 30."}},
-  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 700 + 200?", "look_for": {"right": "900", "mistake": "Writes 9: forgets that 7 + 2 here is 7 hundreds + 2 hundreds."}},
+  {"n": 18, "say": "Work alone, then check how you feel.", "ask": "What is 700 + 200?", "look_for": {"right": "900", "mistake": "Writes 9: forgets that 7 + 2 here is 7 hundreds + 2 hundreds."}},
   {"n": 19, "say": "Use a bond you know to find the missing part.", "ask": "What is the missing part?", "look_for": {"right": "60", "mistake": "Writes 140: adds 100 and 40 instead of finding the missing part."}},
   {"n": 20, "say": "Count the hundreds in each group, then add them.", "ask": "What is 200 + 500?", "look_for": {"right": "700 (2 hundreds + 5 hundreds = 7 hundreds)", "mistake": "Writing 7 for 200 + 500."}},
   {"n": 21, "say": "Use 8 − 5 = 3 to help with the tens and the hundreds.", "ask": "What is 800 − 500?", "look_for": {"right": "30 · 300", "mistake": "Writing 3 for 800 − 500."}},

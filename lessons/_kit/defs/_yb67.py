@@ -1,4 +1,4 @@
-"""Shared helpers for year batch yb67 (G5 W33: formulae, recipes, substitution; G1 W34: four operations with mass,
+"""Shared helpers for year batch yb67 (G5 W33: formulas, recipes, substitution; G1 W34: four operations with mass,
 measure in litres; G2 W34: measure capacity and volume in millilitres; G3 W34: tenths on a number line; G4 W34: add and
 subtract decimals across 1, use known facts to add and subtract decimals within 1; G5 W34: solve 1-step equations).
 Not a lesson (the leading underscore keeps it from auto-loading).

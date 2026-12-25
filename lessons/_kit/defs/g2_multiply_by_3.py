@@ -188,7 +188,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Count the groups. 2. Write one 3 for each group. 3. Add. 4. Write groups × 3.",
         tell="“Write one 3 for each plate. Touch the plate as you write.”",
         ell="Frame: “3 groups of 3 is ___.” Say it, then write it.",
-        tier2="Give 9 counters on 3 plates. Tick each plate as a 3 is written.",
+        tier2="Give 9 counters on 3 plates. Check off each plate as a 3 is written.",
         watch="3 × 3 = 6 (adding only two 3s). Response: “Count your 3s. How many plates?”"),
     _gd(point="★★ Bar model: 7 parts of 3.",
         steps="1. Count the parts. 2. Each part is 3. 3. Count in 3s to find the total. 4. Write it both ways.",

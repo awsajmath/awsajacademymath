@@ -1,6 +1,6 @@
 """Grade 2 · Recognise and describe 3D shapes.
 Sources: WRM Y3 Summer Block 4 (Shape) Step 9 teaching slides, worksheet, answers, true or false, TA pre-teach and its
-Guide D teaching guide (Curriculum Hub). Name cube, rectangular prism (WRM: cuboid), sphere, cylinder, cone, pyramid
+Guide D teaching guide (Curriculum Hub). Name cube, rectangular prism (WRM: rectangular prism), sphere, cylinder, cone, pyramid
 and triangular prism; describe them by faces (flat surfaces), edges (where 2 faces meet) and vertices (where edges
 meet); count hidden faces too; a cube is a special rectangular prism. Nets and volume are not taught here.
 Support-block lesson: the site lists no CCSS code; it serves 2.G.A.1 (the G2 Geometry test asks to name a cube).

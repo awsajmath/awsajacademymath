@@ -3,8 +3,8 @@
 The base module (algebra.py) makes the right question for every Grade 5 algebra lesson. This module keeps those items
 and mends four things on the Grade 5 papers:
 
-  brackets   the Support item, (3 + 4) x 2, had no picture: it now shows 2 rows of 3 blue and 4 orange counters,
-             so the brackets are one row and the x 2 is the number of rows
+  parentheses   the Support item, (3 + 4) x 2, had no picture: it now shows 2 rows of 3 blue and 4 orange counters,
+             so the parentheses are one row and the x 2 is the number of rows
   formeq     the Support prompt was only "?x + 2 = 8" next to the cubes: it now says "Each cube is x." first
   ratioprob  "For every 1 cows there are 1 sheep" now reads "For every 1 cow there is 1 sheep"
   ratio tables (ratioprob, recipe, proportion): the "x 3" beside the arrows ran off the edge of the picture; the

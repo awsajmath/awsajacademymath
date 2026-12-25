@@ -1,4 +1,4 @@
-"""Shared helpers for year batch yb04 (G3 W11: number line, partition, represent numbers to 1,000, subtract from mixed numbers
+"""Shared helpers for year batch yb04 (G3 W11: number line, break apart, represent numbers to 1,000, subtract from mixed numbers
 and whole amounts, multiply three numbers, divide by 10, informal written methods for multiplication, multiply a 3-digit
 number by a 1-digit number; G4: multi-step addition and subtraction problems).
 Not a lesson (the leading underscore keeps it from auto-loading). Big, plain, uncluttered pictures for SPED / ELL students.
@@ -305,7 +305,7 @@ def jumpline(start, jumps, W=560, fs=24, write=False, show_ends=True, last=None)
 
 
 def split_mult(n, m, show=False, fs=34):
-    """partition a 2-digit number into tens and ones, then multiply each part by m: a part-whole tree with
+    """break apart a 2-digit number into tens and ones, then multiply each part by m: a part-whole tree with
     '× m =' and write-in boxes (show=True fills the answers in)."""
     t, o = n // 10 * 10, n % 10
     W, cx = 460, 230

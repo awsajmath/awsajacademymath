@@ -70,7 +70,7 @@ def scale100(n, d, k, show=("k", "n2"), fs=40, pct=True):
 
 
 def fdp_line(marks=(), boxes=(), w=600, fs=28, labels="ends", half=True):
-    """a 0 to 1 number line with a tick at every tenth; marks: [(value, label html-free text)] shown as a red dot with the
+    """a 0 to 1 number line with a tick mark at every tenth; marks: [(value, label html-free text)] shown as a red dot with the
     label above (labels may be '3/4' drawn stacked); boxes: values with an empty box above (students write the letter)."""
     x0, x1, y = 40, w - 40, 110
     X = lambda v: x0 + (x1 - x0) * v

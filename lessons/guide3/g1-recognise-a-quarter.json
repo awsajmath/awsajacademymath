@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 60 − 20?", "look_for": {"right": "1: 16 · 2: 53 · 3: 20 · 4: 40", "mistake": "Box 3: writes 16, counting in 1s."}},
   {"n": 4, "say": "Look at our path: today we find 1 fourth of a shape.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find half of an amount.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about parts.", "ask": "How many equal parts are there?", "look_for": {"right": "5: no · 6: 4 · 7: yes", "mistake": "5: says yes without checking the sizes."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "Is 1 half shaded?", "look_for": {"right": "5: no · 6: 4 · 7: yes", "mistake": "6: counts 3 parts, missing one."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "Is 1 half shaded?", "look_for": {"right": "5: no · 6: 4 · 7: yes", "mistake": "6: counts 3 parts, missing one."}},
   {"n": 7, "say": "1 of 4 equal parts is a fourth.", "ask": "Is 1 of 4 unequal parts a fourth?", "look_for": {"right": "No. The parts must be equal.", "mistake": "Says yes because there are 4 parts."}},
   {"n": 8, "say": "Let's check the parts are equal, then count them.", "ask": "How many equal parts are there?", "look_for": {"right": "4 equal parts. 1 part shaded. 1 fourth.", "mistake": "Says one half because 1 part is shaded."}},
   {"n": 9, "say": "The parts must be equal.", "ask": "Are the 4 parts equal?", "look_for": {"right": "No. There are 4 parts, but they are not equal.", "mistake": "Says Yes because there are 4 parts."}},

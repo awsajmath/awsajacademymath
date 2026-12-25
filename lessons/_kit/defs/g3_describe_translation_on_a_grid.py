@@ -30,7 +30,7 @@ TM = [(2, 1), (4, 1), (3, 3)]
 
 WARM4 = [
     calc("7 × 6 =", "42", "Multiplication facts", "fluency"),
-    Wm(wq("A film starts at 3:15. It ends at 4:00. How many minutes long is it?") + fr("{B} minutes"), "45 minutes",
+    Wm(wq("A movie starts at 3:15. It ends at 4:00. How many minutes long is it?") + fr("{B} minutes"), "45 minutes",
        "3:15 to 4:00. How many minutes?", "Problems with time", "last week") | dict(multistep=False),   # one step: no grid (lighter page 1)
     Wm(wq("Find the total of QR 250 and QR 125.") + fr("QR {B}"), "QR 375", "QR 250 + QR 125", "Money", "last month"),
     Wm(wq("Round 367 to the nearest 10.") + big("{B}"), "370", "Round 367 to the nearest 10.", "Rounding", "last term"),
@@ -237,7 +237,7 @@ done(L, warm=[
 ], sup={
     "prereq": [
         S(["Put a counter on 0. Walk it 3 across, then 2 up.", "Across first, then up: (3, 2)."], ["Draw a dashed line down from A to the bottom: 3.", "Draw a dashed line across to the side: 2."],
-          "“Along the corridor, then up the stairs.”", [CG((3, 2, "A"))]),
+          "“Along the hallway, then up the stairs.”", [CG((3, 2, "A"))]),
         S(["Put a counter on (1, 3).", "Slide it 2 squares right: (3, 3)."], ["Draw an arrow 2 squares right.", "Only the first number changes."], "“Right adds to the first number.”", [CG((1, 3, "A"), (3, 3, "?"))]),
         S(["Put a counter on A. Slide it to B, counting each square.", "4 squares."], ["Draw the arrow from A to B.", "Count the squares, not the lines."], "“Count the jumps, not the dots.”", [CG((1, 2, "A"), (5, 2, "B"))]),
     ],

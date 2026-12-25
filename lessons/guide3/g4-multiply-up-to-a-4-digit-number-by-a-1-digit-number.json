@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "How many hundreds are in 10 tens?",
    "look_for": {
     "right": "5: 729 · 6: 1 · 7: 800",

@@ -112,7 +112,7 @@ def turn_arrow(s=60):
 
 
 def thumbs(s=90):
-    """a yes card (green tick) and a no card (red cross), to circle one."""
+    """a yes card (green check) and a no card (red cross), to circle one."""
     def one(up):
         c = "#3f9b3a" if up else "#d33"
         m = s / 2 + 4
@@ -253,7 +253,7 @@ def pic(items, u=60, write=False):
 
 # ---------- 3-D shapes ----------
 def solid(kind, size=130, color="blue"):
-    """a clean 3-D shape (cube, cuboid, tall, pyramid, prism, cylinder, cone, sphere), no hidden edges (PK4)."""
+    """a clean 3-D shape (cube, rectangular prism, tall, pyramid, prism, cylinder, cone, sphere), no hidden edges (PK4)."""
     from defs._g1_shapes import solid as _solid
     return _solid(kind, size=size, color=color, hidden=False)
 
@@ -602,7 +602,7 @@ def _warms():
         "copy": (W4("Circle the copy that is the same.", stack(frame(pic(house(), u=50), pad=8, fill="#fff7d6"), opts(pic(house(window=False), u=40), pic(house(), u=40), gap=30), gap=20),
                     "the house on the right (with the window)", "Circle the copy that is the same.", "Shape", "last week"), "Point to each shape in turn."),
         "cube": (W4("Circle the cube.", opts(solid("cylinder", 80), solid("cube", 80), solid("cone", 80), gap=16), "the cube (in the middle)", "Circle the cube.", "Shape", "last month"),
-                 "Hold a real cube and a tin."),
+                 "Hold a real cube and a can."),
     }
     return w
 

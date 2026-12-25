@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What comes after 77?", "look_for": {"right": "1: 15 · 2: 78, 79 · 3: 40 · 4: 40", "mistake": "Box 1: writes 14 for 7 + 8, counting 7 again."}},
   {"n": 4, "say": "Look at our path: today we count the vertices of a 2D shape.", "ask": "What did we learn last lesson?", "look_for": {"right": "Count the sides of a 2D shape and use them to name the shape.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about shapes.", "ask": "How many sides does a rectangle have?", "look_for": {"right": "5: 4 · 6: hexagon · 7: Yes", "mistake": "B: calls a hexagon a pentagon."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "Is the red line a side?", "look_for": {"right": "5: 4 · 6: hexagon · 7: Yes", "mistake": "A: says 2, counting only the long sides."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "Is the red line a side?", "look_for": {"right": "5: 4 · 6: hexagon · 7: Yes", "mistake": "A: says 2, counting only the long sides."}},
   {"n": 7, "say": "Circle each vertex as you count, and stop at the start.", "ask": "How many vertices does a square have?", "look_for": {"right": "4 vertices.", "mistake": "Counts the first vertex again and says 5."}},
   {"n": 8, "say": "A vertex is where two sides meet.", "ask": "How many vertices does an octagon have?", "look_for": {"right": "square 4 · pentagon 5 · triangle 3 · octagon 8. An octagon has 8 vertices.", "mistake": "Counts the first vertex again and says 9."}},
   {"n": 9, "say": "Mark each vertex so you do not miss one.", "ask": "How many dots are there?", "look_for": {"right": "5 vertices", "mistake": "Counts a dot twice and says 6."}},

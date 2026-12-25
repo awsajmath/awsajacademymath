@@ -50,7 +50,7 @@ RULES = [
 LN_NUM = r"[\d,.]+"
 LN_EQ = r"\d+ [×÷] \d+ = \d+"
 LN_LEADS = (r"(?:Complete\.(?: What do you notice\?| Then explain (?:how|why) [a-z0-9 ]+\.)?|Complete the division\.|Complete the fact family for \d+\.|Write the fact family\."
-            r"|Work out\.|Work out \d+ × \d+(?: from \d+ × 10| in your head)?\.(?: Partition \d+ into \d+ and \d+\.| Use factors or double and halve\.)?"
+            r"|Work out\.|Work out \d+ × \d+(?: from \d+ × 10| in your head)?\.(?: Break apart \d+ into \d+ and \d+\.| Use factors or double and halve\.)?"
             r"|(?:Find|Write|Fill in) the missing numbers?\.|Use " + LN_EQ + r"(?: to work these out)?\.(?: Make it 10 times bigger\.| Add 1 row of \d+\.| Find \d+ × \d+\.)?|" + LN_EQ + r"\. Use it\."
             r"|Use a factor pair of \d+\. Complete\.|Use the array\. Complete\.|Split \d+ into \d+ × \d+\. Complete\.|Write the multiplications for the arrays\."
             r"|Find [\d,.]+ [×÷] [\d,.]+\.(?: Split \d+ into \d+ (?:× \d+|\+ \d+|and \d+)\.| Then divide\.| Multiply by \d+, then by [\d,]+\.| Divide by \d+, then by \d+\.| Look at the groups of \d+\.| Which columns? (?:is|are) empty\?)?"

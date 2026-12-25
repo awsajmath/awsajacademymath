@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What times 4 makes 96?",
    "look_for": {
     "right": "5: Yes: 4 × 24 = 96 · 6: 2 · 7: 9",
@@ -124,7 +124,7 @@
    "ask": "Is 93 divisible by 4?",
    "look_for": {
     "right": "36: ÷3 ✓, ÷4 ✓, ÷12 ✓. 93: ÷3 ✓, ÷4 ✗, ÷12 ✗.",
-    "mistake": "Ticks 93 for 12 because it divides by 3."
+    "mistake": "Tick marks 93 for 12 because it divides by 3."
    }
   },
   {
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "Is 14 divisible by 4?",
    "look_for": {
     "right": "1: Yes to all. Digit sum 9 (÷3, ÷9); even and ÷3, so ÷6. · 2: False. 14 ends in 4 but 14 ÷ 4 = 3 r 2.",
@@ -196,7 +196,7 @@
    "ask": "Is 69 divisible by 4?",
    "look_for": {
     "right": "48: ÷3 ✓, ÷4 ✓, ÷12 ✓. 69: ÷3 ✓, ÷4 ✗, ÷12 ✗.",
-    "mistake": "Ticks 69 for 12 because it divides by 3."
+    "mistake": "Tick marks 69 for 12 because it divides by 3."
    }
   },
   {
@@ -214,7 +214,7 @@
    "ask": "Is 448 divisible by 3?",
    "look_for": {
     "right": "84: ✓ ✓ ✓. 156: ✓ ✓ ✓. 448: ✗ ✓ ✗.",
-    "mistake": "Ticks 448 for 3: does not add the digits."
+    "mistake": "Tick marks 448 for 3: does not add the digits."
    }
   },
   {

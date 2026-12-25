@@ -74,7 +74,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A 4-digit number goes in a place value chart and we read each digit's value: “There are ___ thousands, ___ hundreds, ___ tens and ___ ones. The number is ___.”</p>
 <div class="dnm"><b>Do not miss:</b> a digit's value depends on its place (Th H T O). An empty place needs a 0: 3,042, not 342.</div>
 <h4>Key model</h4><p>The Thousands | Hundreds | Tens | Ones chart with base-10 or place value counters.</p>
-<h4>Avoid</h4><p>Partitioning, comparing or rounding. They are later steps.</p>""",
+<h4>Avoid</h4><p>Breaking apart, comparing or rounding. They are later steps.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, fractions, multiply, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Thousands: 10 hundreds make 1,000.</li><li>Read a 3-digit chart: 413.</li><li>Zero as a placeholder: the tens digit of 807 is 0.</li></ul>
 <div class="dnm"><b>Gate:</b> if the Th H T O places are not secure, stay here. Run the instructional assistant pre-teach: on a counting stick, count in thousands to 10,000 and in hundreds through 2,000, cover a number and ask “What number is missing? How do you know?”</div>""",

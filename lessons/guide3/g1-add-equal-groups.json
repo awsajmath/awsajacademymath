@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "How many dirhams is 10 + 5 + 1?", "look_for": {"right": "1: 12 · 2: 40 · 3: 46 · 4: 16 dirhams", "mistake": "Box 4: writes 3, counting the coins, not the dirhams."}},
   {"n": 4, "say": "Look at our path: today we add equal groups to find the total.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to make equal groups.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about groups.", "ask": "How many are in each group?", "look_for": {"right": "5: 3 in each group · 6: 15 · 7: 8, 10", "mistake": "6: circles 555, writing the 5s side by side."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "What comes after 6 when we count in 2s?", "look_for": {"right": "5: 3 in each group · 6: 15 · 7: 8, 10", "mistake": "7: writes 7 and 8, counting in 1s."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "What comes after 6 when we count in 2s?", "look_for": {"right": "5: 3 in each group · 6: 15 · 7: 8, 10", "mistake": "7: writes 7 and 8, counting in 1s."}},
   {"n": 7, "say": "Add the same number for each group.", "ask": "What is 4 + 4 + 4?", "look_for": {"right": "12. 3 groups of 4 make 12.", "mistake": "Writes 3 + 4 = 7, adding the groups and the size."}},
   {"n": 8, "say": "Write one 6 for each box.", "ask": "How many boxes are there?", "look_for": {"right": "3 equal groups of 6 · 6 + 6 + 6 = 18", "mistake": "Writes 3 + 6 = 9, adding the number of boxes."}},
   {"n": 9, "say": "Draw one group for each 3.", "ask": "How many 3s are there?", "look_for": {"right": "5 circles with 3 in each · 5 equal groups of 3", "mistake": "Draws 3 groups of 5, swapping groups and size."}},

@@ -1,7 +1,7 @@
 """Grade 3 · Quadrilaterals.
 Sources: WRM Y4 Summer Block 4 (Shape) Step 5 teaching slides, worksheet, answers, true / false and its Guide D teaching
 guide (Curriculum Hub). A quadrilateral is a closed 2D shape with 4 straight sides and 4 vertices. Square, rectangle,
-rhombus, parallelogram, trapezoid (US for trapezium) and kite are told apart by equal sides (tick marks), right angles
+rhombus, parallelogram, trapezoid (US for trapezoid) and kite are told apart by equal sides (tick marks), right angles
 (square marks) and parallel sides (arrows). A square is a special rectangle and a special rhombus. Simplified for Grade 3
 (SPED / ELL). CCSS test types added (gaps_by_lesson, G3 Geometry test, 3.G.A.1): circle all the quadrilaterals in a
 mixed set (We Do), write 2 attributes of a shape (We Do, You Do), circle all the rectangles, rhombuses and squares (You Do
@@ -57,7 +57,7 @@ L = dict(
         dict(prompt="Circle the name of the shape.", svg=qshape("rectangle", 120), work=fr(pick("square", "rectangle", "rhombus")), a="rectangle",
              notes="4 right angles. Opposite sides are equal, but not all 4 sides."),
         dict(prompt="Circle the name of the shape.", svg=qshape("rhombus", 130), work=fr(pick("square", "rectangle", "rhombus")), a="rhombus",
-             notes="4 equal sides (the ticks), but no right angles."),
+             notes="4 equal sides (the tick marks), but no right angles."),
     ],
     wedo=[
         dict(wide=True, prompt="Circle all the quadrilaterals.",
@@ -151,7 +151,7 @@ attach(L, {
         N("In this problem we name a rectangle.", "4 right angles and opposite sides equal: a rectangle.", ["Check the corners: 4 right angles.", "Check the sides: not all equal.", "Circle rectangle."],
           "Frame: “It is a rectangle because it has 4 right angles.”", "Use the checker on each corner.", "Circling square. Response: “Are all 4 sides equal?”",
           tools=[SH("rectangle")]),
-        N("In this problem we name a rhombus.", "4 equal sides (the ticks) but no right angles: a rhombus.", ["Look at the ticks: 4 equal sides.", "Check the corners: no right angles.", "Circle rhombus."],
+        N("In this problem we name a rhombus.", "4 equal sides (the tick marks) but no right angles: a rhombus.", ["Look at the tick marks: 4 equal sides.", "Check the corners: no right angles.", "Circle rhombus."],
           "Frame: “It is a rhombus because it has 4 equal sides and no right angles.”", "Put the checker on a corner.", "Circling square. Response: “Is there a right angle?”",
           student="“A rhombus has 4 equal sides.”", tools=[SH("rhombus")]),
     ],
@@ -171,7 +171,7 @@ attach(L, {
           "Writing “it is long”. Response: “Count sides or angles.”", tools=[SH("rectangle")]),
     ],
     "youdo": [
-        N("In this problem we name a shape.", "4 equal sides and 4 right angles: a square.", ["1. Look at the ticks.", "2. Look at the corners.", "3. Circle square."],
+        N("In this problem we name a shape.", "4 equal sides and 4 right angles: a square.", ["1. Look at the tick marks.", "2. Look at the corners.", "3. Circle square."],
           "Frame: “It is a square.”", "Use the checker.", "Circling rhombus. Response: “Are there right angles?”", tell="“Check the sides and the corners.”",
           tools=[SH("square")]),
         N("In this problem we name a shape.", "2 pairs of parallel sides, sides not all equal, no right angles: a parallelogram.",
@@ -216,7 +216,7 @@ TEST = "Fold a paper corner to test for right angles. Lay a ruler on the sides t
 def nm(shape, clues):
     """support card: name one quadrilateral from its attributes."""
     return S([f"Make the shape on a geoboard or with straws.", TEST, f"Check the clues: {clues}. It is a {shape}."],
-             ["Trace the shape. Mark equal sides with the same tick. Mark right angles with a small square.", "Read the marks to name it."],
+             ["Trace the shape. Mark equal sides with the same tick mark. Mark right angles with a small square.", "Read the marks to name it."],
              "“Count the sides. Check the angles. Check which sides are equal.”", [SA(shape)])
 
 
@@ -237,17 +237,17 @@ done(L, warm=[
       S(["Make a floor line from 4,300 to 4,400. Stand on 4,385.", "Walk to the nearer end: 4,400."], ["Draw the line. Mark the halfway 4,350.", "4,385 is past halfway."], "“4,385 is nearer 4,400.”", [NL(4300, 4400, 10, labels=[4300, 4350, 4400], marks=[4350, 4385])])),
 ], sup={
     "prereq": [
-        S(["Make the shape with straws.", "Count the straws: 5."], ["Trace it. Tick each side.", "5 ticks."], "“Count each side once.”", [SH("pentagon")]),
+        S(["Make the shape with straws.", "Count the straws: 5."], ["Trace it. Check off each side.", "5 tick marks."], "“Count each side once.”", [SH("pentagon")]),
         S(["Put a paper corner in each corner of a book.", "It fits 4 times."], ["Draw a rectangle. Draw a small square in each corner.", "Count: 4."], "“A rectangle has 4 right angles.”", [SA("rectangle")]),
-        S(["Make the shape with 3 straws.", "3 sides, 3 corners: a triangle."], ["Trace it. Tick each side: 3.", "Tri means 3."], "“3 sides is a triangle.”", [SH("triangle")]),
+        S(["Make the shape with 3 straws.", "3 sides, 3 corners: a triangle."], ["Trace it. Check off each side: 3.", "Tri means 3."], "“3 sides is a triangle.”", [SH("triangle")]),
     ],
     "ido": [
-        S(["Make each shape with straws. Count the straws.", "4 straws and closed: a quadrilateral."], ["Trace each shape. Tick each side.", "Circle the shapes with 4 ticks and no gaps."], "“Quad means 4: 4 straight sides.”", [SH("pentagon", "square", show=("sides", "vertices"))]),
+        S(["Make each shape with straws. Count the straws.", "4 straws and closed: a quadrilateral."], ["Trace each shape. Check off each side.", "Circle the shapes with 4 tick marks and no gaps."], "“Quad means 4: 4 straight sides.”", [SH("pentagon", "square", show=("sides", "vertices"))]),
         nm("rectangle", "4 sides, 4 right angles, opposite sides equal"),
         nm("rhombus", "4 equal sides, no right angles"),
     ],
     "wedo": [
-        S(["Make each shape with straws. Count the straws.", "Keep the shapes with 4 straight sides."], ["Trace each shape. Tick each side.", "Circle the shapes with 4 ticks."], "“4 straight sides: a quadrilateral.”", [SH("square", "kite", "hexagon", "trapezoid")]),
+        S(["Make each shape with straws. Count the straws.", "Keep the shapes with 4 straight sides."], ["Trace each shape. Check off each side.", "Circle the shapes with 4 tick marks."], "“4 straight sides: a quadrilateral.”", [SH("square", "kite", "hexagon", "trapezoid")]),
         nm("trapezoid", "4 sides, 1 pair of parallel sides"),
         S(["Make a square and a rectangle with straws.", "Test the corners of the square: 4 right angles, just like a rectangle."], ["Draw both. Mark the right angles.", "The square has every rectangle mark, and its sides are equal too."], "“A square is a special rectangle.”", [SA("square", "rectangle")]),
         S(["Make the shape with straws.", TEST], ["Trace it. Mark equal sides and right angles.", "Write 2 things you see: 4 sides, 4 right angles."], "“Attributes are the sides and angles.”", [SA("rectangle")]),
@@ -259,7 +259,7 @@ done(L, warm=[
         S(["Make each shape with straws.", TEST, "Keep the rectangles, rhombuses and squares."], ["Trace each shape. Mark equal sides and right angles.", "Circle the shapes you keep."], "“Check the sides and the angles.”", [SA("rectangle", "rhombus", "square", "kite")]),
         S(["Make the shape with straws.", "Lay a ruler along the top and the bottom: they never meet."], ["Trace it. Draw arrows on the parallel sides.", "Write: 4 sides, 1 pair of parallel sides."], "“Parallel sides never meet.”", [SA("trapezoid")]),
         S(["Make the shape with 4 equal straws.", "Test the corners: no right angles."], ["Draw a square and a rhombus.", "Both have 4 equal sides. Only the square has right angles."], "“4 equal sides is not enough for a square.”", [SA("rhombus", "square")]),
-        S(["Make 2 shapes with 4 straws each: a square and a kite.", "Make 2 shapes with 3 and 5 straws."], ["Draw them on dot paper.", "Tick the sides to check."], "“A quadrilateral has 4 sides.”", [{"k": "dots"}]),
+        S(["Make 2 shapes with 4 straws each: a square and a kite.", "Make 2 shapes with 3 and 5 straws."], ["Draw them on dot paper.", "Check off the sides to check."], "“A quadrilateral has 4 sides.”", [{"k": "dots"}]),
         S(["Make the shape: 4 sides, 4 right angles, sides not all equal.", "That is a rectangle, not a square."], ["Draw it on grid paper: 2 long sides, 2 short sides.", "Mark the right angles."], "“4 right angles and unequal sides: a rectangle.”", [SA("square", "rectangle", "rhombus")]),
     ],
     "exit": [

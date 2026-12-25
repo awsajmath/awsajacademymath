@@ -116,7 +116,7 @@ TC = "“Add all, then divide by how many numbers.”"
 attach(L, {
     "prereq": [
         N("In this problem we add 3 numbers.", "7 + 3 + 5: make 10 first (7 + 3), then 15.", ["7 + 3 = 10.", "10 + 5 = 15."], "Frame: “The total is 15.”", "Cube towers.",
-          "Adding 2 numbers only. Response: “Tick each number.”", tools=[CUBES([7, 3, 5])], stuck="Gate: if adding or dividing is shaky, practice both first."),
+          "Adding 2 numbers only. Response: “Check off each number.”", tools=[CUBES([7, 3, 5])], stuck="Gate: if adding or dividing is shaky, practice both first."),
         N("In this problem we divide.", "15 shared into 3 equal parts is 5.", ["3 × 5 = 15.", "So 15 ÷ 3 = 5."], "Frame: “15 shared into 3 is 5.”", "15 cubes into 3 towers.",
           "Writing 45. Response: “Share, not multiply.”", tools=[SHR(15, 3)]),
         N("In this problem we multiply.", "6 × 4 = 24.", ["6 × 4 = 24."], "Frame: “6 fours are 24.”", "Multiplication chart.", "Writing 10. Response: “Groups of, not add.”",

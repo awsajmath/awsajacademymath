@@ -49,8 +49,8 @@ SIMPLE = [(rx(L + p + R), n) for p, n in [
     (r'rubbers', 'erasers'), (r'rubber(?! band)', 'eraser')]]
 SIMPLE = [(r, n) for r, n in SIMPLE if n != 'Park Road']
 FIRST = [(rx(L + p), n) for p, n in [
-    (r'(flexible partitioning of numbers) to ([\d,]+)', lambda m: case(m[1], 'break apart numbers') + f' to {m[2]} in different ways'),
-    (r'(flexibly partition) (numbers to [\d,]+|decimals)', lambda m: case(m[1], 'break apart') + f' {m[2]} in different ways'),
+    (r'(flexible partitioning of numbers) to (\d[\d,]*(?: 000)*)', lambda m: case(m[1], 'break apart numbers') + f' to {m[2]} in different ways'),
+    (r'(flexibly partition) (numbers to \d[\d,]*(?: 000)*|decimals)', lambda m: case(m[1], 'break apart') + f' {m[2]} in different ways'),
     (r'(flexible partitioning of numbers)' + R, lambda m: case(m[1], 'breaking apart numbers in different ways')),
     (r'(flexible partitioning)' + R, lambda m: case(m[1], 'breaking apart in different ways')),
     (r'(flexible partitions?)' + R, lambda m: case(m[1], 'different ways to break apart')),
@@ -135,6 +135,7 @@ def fix(t, slug='', js=False):
     def put(m): hold.append(m[0]); return f'\x01{len(hold) - 1}\x02'
     t = KEEP.sub(put, t)
     def single(m):
+        if m[2].lower() not in ('forwards', 'backwards') and re.match(r'\s*:', t[m.end():m.end() + 3]): return put(m)
         a = t[max(0, m.start() - 400):m.start()]
         f = re.search(r'([\w-]+)' + Q + r'?\s*:\s*(?:\[[^{}:]*)?$', a)
         if f and re.fullmatch(SHOWN, f[1]) and not js:

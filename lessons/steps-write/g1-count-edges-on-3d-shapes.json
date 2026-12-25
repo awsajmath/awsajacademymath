@@ -66,22 +66,22 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
-  "goal": "We find: how many edges a cuboid has.",
+  "goal": "We find: how many edges a rectangular prism has.",
   "steps": [
    "An edge is a line where 2 surfaces meet. Count the dashed edges too.",
    "Count the edges around the top: 4.",
    "Count the edges around the bottom: 4.",
    "Count the edges that go up the sides: 4.",
    "Add the 3 numbers.",
-   "So 4 + 4 + 4 = 12. A cuboid has 12 edges."
+   "So 4 + 4 + 4 = 12. A rectangular prism has 12 edges."
   ],
   "why": "Counting in parts, dashed edges too, counts each edge once.",
   "say": [
    "Top, bottom, then sides.",
    "4 + 4 + 4 = 12.",
-   "A cuboid has 12 edges."
+   "A rectangular prism has 12 edges."
   ],
-  "answer": "Top 4 + bottom 4 + sides 4 = 12. A cuboid has 12 edges."
+  "answer": "Top 4 + bottom 4 + sides 4 = 12. A rectangular prism has 12 edges."
  },
  "ido-1": {
   "goal": "We find: how many edges a square-based pyramid has.",
@@ -101,21 +101,21 @@
   "answer": "A square-based pyramid has 8 edges: 4 on the bottom and 4 going up to the top."
  },
  "pre-0": {
-  "goal": "We find: how many faces a cuboid has.",
+  "goal": "We find: how many faces a rectangular prism has.",
   "steps": [
    "A face is a flat surface. Count the faces at the back too.",
    "Count the top and the bottom: 2.",
    "Count the faces around the sides: 4.",
    "Add the 2 numbers.",
-   "So 2 + 4 = 6. A cuboid has 6 faces."
+   "So 2 + 4 = 6. A rectangular prism has 6 faces."
   ],
   "why": "Counting in parts, hidden faces too, counts each face once.",
   "say": [
    "Top and bottom, then around.",
    "2 + 4 = 6.",
-   "A cuboid has 6 faces."
+   "A rectangular prism has 6 faces."
   ],
-  "answer": "A cuboid has 6 faces."
+  "answer": "A rectangular prism has 6 faces."
  },
  "wedo-2": {
   "goal": "We find: how many edges a triangle-based pyramid has.",
@@ -170,22 +170,22 @@
   "answer": "A cube has 12 edges."
  },
  "youdo-1": {
-  "goal": "We find: how many edges a cuboid has.",
+  "goal": "We find: how many edges a rectangular prism has.",
   "steps": [
    "An edge is a line where 2 surfaces meet. Count the dashed edges too.",
    "Count the edges around the top: 4.",
    "Count the edges around the bottom: 4.",
    "Count the edges that go up the sides: 4.",
    "Add the 3 numbers.",
-   "So 4 + 4 + 4 = 12. A cuboid has 12 edges."
+   "So 4 + 4 + 4 = 12. A rectangular prism has 12 edges."
   ],
   "why": "Counting in parts, dashed edges too, counts each edge once.",
   "say": [
    "Top, bottom, then sides.",
    "4 + 4 + 4 = 12.",
-   "A cuboid has 12 edges."
+   "A rectangular prism has 12 edges."
   ],
-  "answer": "A cuboid has 12 edges."
+  "answer": "A rectangular prism has 12 edges."
  },
  "youdo-2": {
   "goal": "We find: how many edges a sphere has.",
@@ -326,7 +326,7 @@
   "goal": "We decide: is Huda right that both have the same number of edges?",
   "steps": [
    "Cube: 4 + 4 + 4 = 12 edges.",
-   "Cuboid: 4 + 4 + 4 = 12 edges.",
+   "Rectangular prism: 4 + 4 + 4 = 12 edges.",
    "So both have 12 edges. Huda is right. Circle Yes."
   ],
   "why": "Both shapes have 4 edges at the bottom, 4 going up and 4 at the top.",
@@ -339,7 +339,7 @@
   "pic": {
    "fp": "1pkilyt",
    "make": [
-    ["Hold a cube and a cuboid.", {"k": "own"}],
+    ["Hold a cube and a rectangular prism.", {"k": "own"}],
     ["Put a sticker on each bottom edge. Count.", {"k": "own", "marks": [["dot", 50.5, 81.7, "g"], ["dot", 60.5, 97.8, "g"], ["dot", 103.4, 94.1, "g"], ["dot", 93.5, 78.0, "g"], ["dot", 196.3, 82.5, "g"], ["dot", 220.7, 96.7, "g"], ["dot", 265.7, 96.3, "g"], ["dot", 241.3, 82.2, "g"]]}],
     ["Put stickers on the edges going up. Do the top too.", {"k": "own", "marks": [["dot", 50.5, 81.7, "g"], ["dot", 60.5, 97.8, "g"], ["dot", 103.4, 94.1, "g"], ["dot", 93.5, 78.0, "g"], ["dot", 196.3, 82.5, "g"], ["dot", 220.7, 96.7, "g"], ["dot", 265.7, 96.3, "g"], ["dot", 241.3, 82.2, "g"], ["dot", 67.0, 42.9, "g"], ["dot", 34.0, 62.7, "g"], ["dot", 86.9, 75.1, "g"], ["dot", 119.9, 55.3, "g"], ["dot", 206.6, 58.1, "g"], ["dot", 186.0, 72.7, "g"], ["dot", 255.4, 86.4, "g"], ["dot", 276.0, 71.9, "g"]]}]
    ],

@@ -205,7 +205,7 @@ def cmp_chart(a, b_, cw=78, rh=62, fs=40, ring=None):
 
 def nline(lo, hi, steps=10, marks=(), labels=None, boxes=(), w=620, fs=22):
     """A number line from lo to hi with `steps` equal intervals. marks: [(value, name)] arrows above the line;
-    labels: {tick: text} (None: every tick); boxes: tick indexes with a write-in box under them."""
+    labels: {check: text} (None: every check mark); boxes: check indexes with a write-in box under them."""
     x0, y = 36, 74
     X = lambda v: x0 + w * (v - lo) / (hi - lo)
     b = f'<line x1="{x0 - 14}" y1="{y}" x2="{x0 + w + 14}" y2="{y}" stroke="{INK}" stroke-width="3"/>'

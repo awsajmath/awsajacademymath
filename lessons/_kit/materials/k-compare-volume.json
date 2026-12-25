@@ -47,7 +47,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Two identical clear glasses, one wide and one thin glass, a jug of water, word cards: more, less, half full.",
+   "example": "Two identical clear glasses, one wide and one thin glass, a pitcher of water, word cards: more, less, half full.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -72,13 +72,13 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
    "per": "group",
    "per_amount": 2,
    "class_total": 8,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "lesson",
    "example": "Point to the water top.",
    "sources": [
@@ -176,7 +176,7 @@
  "screen_tools": [
   {
    "id": "jug",
-   "name": "Measuring jug"
+   "name": "Measuring pitcher"
   },
   {
    "id": "cube",
@@ -187,6 +187,6 @@
    "name": "Two-color counters"
   }
  ],
- "support_line": "Two identical clear glasses, one wide and one thin glass, a jug of water, word cards: more, less, half full.",
+ "support_line": "Two identical clear glasses, one wide and one thin glass, a pitcher of water, word cards: more, less, half full.",
  "problems_scanned": 36
 }

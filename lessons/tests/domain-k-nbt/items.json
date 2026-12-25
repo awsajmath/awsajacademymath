@@ -115,7 +115,7 @@
     },
     {
      "id": "K_Partition_into_tens_and_ones",
-     "title": "Partition into tens and ones",
+     "title": "Break apart into tens and ones",
      "week": "W12",
      "codes": [
       "K.NBT.A.1",
@@ -634,7 +634,7 @@
        "image": "/lessons/tests/domain-k-nbt/img/DOMAIN_K_NBT-domain-pre-8.png",
        "source_lesson": {
         "id": "K_Partition_into_tens_and_ones",
-        "title": "Partition into tens and ones",
+        "title": "Break apart into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
         "week": "W12",
         "problem": "You Do 4",
@@ -1056,7 +1056,7 @@
        "image": "/lessons/tests/domain-k-nbt/img/DOMAIN_K_NBT-domain-post-8.png",
        "source_lesson": {
         "id": "K_Partition_into_tens_and_ones",
-        "title": "Partition into tens and ones",
+        "title": "Break apart into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
         "week": "W12",
         "problem": "You Do 4",

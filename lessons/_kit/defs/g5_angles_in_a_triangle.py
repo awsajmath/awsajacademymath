@@ -162,7 +162,7 @@ attach(L, {
           ["Add each set.", "Circle every set that makes 180."], "Frame: “It works because it adds to 180°.”", "Add each set on the grid.",
           "Circling only one. Response: “Circle all. There may be more than 1.”", tell="“Check every set.”"),
         N("In this problem we check Amna.", "Amna took away only 45. Take both: 45 + 60 = 105; x = 75°.", ["Add both known angles.", "x = 180 − 105 = 75.", "Circle False."],
-          "Frame: “Amna left out ___.”", "Tick each angle as you use it.", "Agreeing with Amna. Response: “How many angles did Amna use?”",
+          "Frame: “Amna left out ___.”", "Check off each angle as you use it.", "Agreeing with Amna. Response: “How many angles did Amna use?”",
           tell="“Use both known angles.”"),
         N("In this problem 2 angles are equal.", "180 − 90 = 90 is left for 2 equal angles: 90 ÷ 2 = 45°.", ["180 − 90 = 90.", "Share 90 into 2 equal parts.", "a = 45°."],
           "Frame: “2 equal angles share ___.”", "Fold a paper square on its diagonal.", "a = 90. Response: “There are 2 a angles.”",

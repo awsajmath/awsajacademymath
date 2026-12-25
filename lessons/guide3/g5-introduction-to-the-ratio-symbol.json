@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "8 is how many times as many as 4?",
    "look_for": {
     "right": "5: 2 · 6: 2 · 7: 3",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is yellow to red?",
    "look_for": {
     "right": "1: 4 : 5 and 5 : 4 · 2: False. The order shows which amount comes first.",

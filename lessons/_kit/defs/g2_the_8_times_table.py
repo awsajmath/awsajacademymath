@@ -88,7 +88,7 @@ L["guide"] = guide(
            ("fact family", "the × and ÷ facts made from 3 numbers")],
     words=["“Count in 8s from 0.”", "“What fact do you know? How many more 8s?”", "“What is the double of the 4s fact?”", "“What division goes with it?”"],
     routine="Count in 8s, find the fact, say the family (×, ×, ÷, ÷), check with the 4s doubled.",
-    route=["Count in 8s on a track (forwards and back).", "Arrays: the 4 facts in a family.", "Anchor facts: 5 × 8 = 40, 10 × 8 = 80.",
+    route=["Count in 8s on a track (forward and back).", "Arrays: the 4 facts in a family.", "Anchor facts: 5 × 8 = 40, 10 × 8 = 80.",
            "Derive: 7 × 8 = 40 + 16 = 56.", "Number line: 7 jumps of 8 from 0."],
     ido_watch=["<b>Adds 8 wrongly at the tens (24 → 31)</b>: “Make 10: 24 + 6 + 2.”", "<b>Starts the number line at 1</b>: “Jumps start at 0.”"],
     talk="Partner A says an 8s fact. Partner B says a division in the same family. Swap.",

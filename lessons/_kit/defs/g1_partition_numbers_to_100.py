@@ -1,7 +1,7 @@
-"""G1 · Partition numbers to 100 (support block, W12).
+"""G1 · Break apart numbers to 100 (support block, W12).
 Sources: WRM Y2 Autumn Block 1 Step 5 teaching slides, worksheet, answers, TA pre-teach and its Guide D teaching
-guide (Curriculum Hub). Pictures redrawn for SPED/ELL: base 10 beside a big part-whole model. Standard partition only
-(tens and ones); flexible partitioning (63 = 50 + 13) is a later step."""
+guide (Curriculum Hub). Pictures redrawn for SPED/ELL: base 10 beside a big part-whole model. Standard way to break apart only
+(tens and ones); breaking apart in different ways (63 = 50 + 13) is a later step."""
 import svg
 from lessons import _gd, yes_no
 from defs._k_w09 import trk
@@ -62,8 +62,8 @@ L = dict(
     id="G1_Partition_numbers_to_100", warm_h=30, check_h=46,
     tools=["partwhole", "bundles", "pvchart", "rod", "cube"],
     grade="Grade 1",
-    title="Partition numbers to 100",
-    ican="I can partition a number into tens and ones.",
+    title="Break apart numbers to 100",
+    ican="I can break apart a number into tens and ones.",
     ccss="1.NBT.B.2",
     wrm="WRM Year 2 · Autumn Block 1 · Step 5",
     warm_domains=["Add", "Counting", "Length", "Subtract"],
@@ -76,13 +76,13 @@ L = dict(
     intro=dict(
         vocab=[("partition", "split a number into parts"), ("tens", "groups of 10: a rod"), ("ones", "single cubes")],
         svg=svg.side_by_side(svg.base10(6, 3, s=13), PW(63, [60, 3], r=36), gap=40),
-        rule="Partition a number into tens and ones. 63 = 60 + 3.",
+        rule="Break apart a number into tens and ones. 63 = 60 + 3.",
         stem="There are ___ tens and ___ ones. The number is ___.",
     ),
     ido=[
-        dict(prompt="Partition 25.", svg=BPW(2, 5, 25, [None, None]), a="20 and 5 (25 = 20 + 5)",
+        dict(prompt="Break apart 25.", svg=BPW(2, 5, 25, [None, None]), a="20 and 5 (25 = 20 + 5)",
              notes="DO: Point to the rods: “2 tens is 20.” Point to the cubes: “5 ones is 5.” Write 20 and 5 in the parts. SAY: “The tens are one part. The ones are the other part.”"),
-        dict(prompt="Partition 63. Write the parts as numbers.", svg=PW(63, ["6 tens", "3 ones"]), work=frs("6 tens = {B}", "3 ones = {B}"), a="60 · 3 (63 = 60 + 3)",
+        dict(prompt="Break apart 63. Write the parts as numbers.", svg=PW(63, ["6 tens", "3 ones"]), work=frs("6 tens = {B}", "3 ones = {B}"), a="60 · 3 (63 = 60 + 3)",
              notes="SAY: “6 tens. What is that worth? Sixty.” “3 ones is 3.” Swap the words for numbers: 60 and 3. ASK: “Does 60 + 3 make 63?”"),
     ],
     wedo=[
@@ -90,7 +90,7 @@ L = dict(
              notes="ASK: “How many tens? How many ones?” Partners say the stem. Write 40, not 4: 4 tens is worth 40."),
         dict(prompt="Complete the sentence.", work=fr("79 has {B} tens and {B} ones."), a="7 tens and 9 ones (79 = 70 + 9)",
              notes="ASK: “Which digit is the tens? What is it worth?” Show it on a place value chart: T 7, O 9."),
-        dict(prompt="Faisal partitions 32 into 3 and 2. Is Faisal right? Circle.", svg=PW(32, [3, 2]), work=yes_no() + fr("32 = {B} + 2"), a="No. 32 = 30 + 2",
+        dict(prompt="Faisal breaks apart 32 into 3 and 2. Is Faisal right? Circle.", svg=PW(32, [3, 2]), work=yes_no() + fr("32 = {B} + 2"), a="No. 32 = 30 + 2",
              notes="SAY: “3 and 2 make 5, not 32.” Build 32: 3 rods are worth 30. The tens part is 30."),
         dict(prompt="Circle the one that makes 87.", work=choices(["8 + 7", "80 + 7", "70 + 8"]), a="80 + 7",
              notes="ASK: “87: how many tens? What are they worth?” (80.) 8 + 7 is only 15."),
@@ -105,27 +105,27 @@ L = dict(
         dict(stars=3, wide=True, prompt="Circle the models that show 45.",
              svg=models([(45, ["4 tens", "5 ones"]), (45, [40, 5]), (45, [50, 4]), (45, ["5 ones", "4 tens"])], r=44),
              work=choices(["A", "B", "C", "D"]), a="A, B and D"),
-        dict(stars=3, prompt="Use 2 cards. Make a number. Partition it.", svg=svg.digit_cards([1, 5, 9], w=58, h=66),
+        dict(stars=3, prompt="Use 2 cards. Make a number. Break it apart.", svg=svg.digit_cards([1, 5, 9], w=58, h=66),
              work=fr("{B} = {B} + {B}"), a="15 = 10 + 5, 19 = 10 + 9, 51 = 50 + 1, 59 = 50 + 9, 91 = 90 + 1 or 95 = 90 + 5"),
     ],
     exit=[
-        dict(wide=True, calc=False, prompt="Partition 74.", work=frs("74 has {B} tens and {B} ones.", "74 = {B} + {B}"), a="7 tens and 4 ones · 70 + 4"),
+        dict(wide=True, calc=False, prompt="Break apart 74.", work=frs("74 has {B} tens and {B} ones.", "74 = {B} + {B}"), a="7 tens and 4 ones · 70 + 4"),
         dict(wide=True, calc=False, prompt="Find the number.", work=fr("{B} has 5 tens and 8 ones."), a="58"),
     ],
 )
 
 # ---------- Guide D (Y2 Aut B1 Step 5), keyed to problem types ----------
-L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 5 · Partition numbers to 100"
+L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 5 · Break apart numbers to 100"
 L["guide_url"] = "https://drive.google.com/file/d/1nun28JREJMfA-5YMxVS1YSUUstcJ9bhm/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A 2-digit number splits into its tens and its ones: “There are ___ tens and ___ ones. The number is ___.” 63 = 60 + 3.</p>
 <div class="dnm"><b>Do not miss:</b> write the tens part as its value (60), not the digit (6). The order of the parts does not change the whole.</div>
 <h4>Key model</h4><p>Base 10, then the part-whole model, then the place value chart (T | O).</p>
-<h4>Avoid</h4><p>Flexible partitioning (63 = 50 + 13): a later step.</p>""",
+<h4>Avoid</h4><p>Breaking apart in different ways (63 = 50 + 13): a later step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, counting, length, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a number from base 10: 35.</li><li>Tens in a number: 67 has 6 tens.</li><li>A missing part: 17 = 12 + 5.</li></ul>
 <div class="dnm"><b>Gate:</b> if reading tens and ones from base 10 is not secure, run the instructional assistant pre-teach first (build 23 and 28, numbers to 50).</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partition</b> = split a number into parts</li><li><b>tens</b> = groups of 10: a rod</li><li><b>ones</b> = single cubes</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>break apart</b> = split a number into parts</li><li><b>tens</b> = groups of 10: a rod</li><li><b>ones</b> = single cubes</li></ul>
 <h4>Teacher words</h4><ul><li>“How many tens? How many ones?”</li><li>“6 tens: what is that worth? Say sixty.”</li><li>“The whole goes on top. The parts go below.”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Choral, partner, alone.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Read the number from base 10.</li><li>Put the whole in the top circle.</li><li>Tens in one part, ones in the other.</li><li>Say the stem.</li><li>Swap words (6 tens) for numbers (60).</li></ol>
@@ -133,8 +133,8 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A points to the tens and says the value; B points to the ones. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Swaps tens and ones (57 as 7 tens 5 ones):</b> “Which place is the tens? Point on the chart.”</li><li><b>Faisal's 3 and 2:</b> rebuild 32 with base 10.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a part-whole mat on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: read, partition into tens and ones, say the stem. Leave the digit cards until base 10 and the model are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>74 has 7 tens and 4 ones; 74 = 70 + 4. Shows: partitions into tens and ones.</li><li>5 tens and 8 ones is 58. Shows: puts the parts back together.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: read, break apart into tens and ones, say the stem. Leave the digit cards until base 10 and the model are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>74 has 7 tens and 4 ones; 74 = 70 + 4. Shows: breaks apart into tens and ones.</li><li>5 tens and 8 ones is 58. Shows: puts the parts back together.</li></ul>
 <h4>Show call</h4><p>Show a model with whole 39 and parts 90 and 3. “What mistake is here?” (90 + 3 = 93.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ tens and ___ ones. The number is ___.” “___ tens is worth ___.”</p><h4>Support</h4><p>Base 10 rods and cubes, a part-whole mat, a T | O place value chart.</p>""",
@@ -167,16 +167,16 @@ for p, g in zip(L["prereq"], [
         ell="Point and say: “whole”, “part”.", tier2="Build 17 counters; take 5 away.",
         watch="Writing 22. Response: “The parts are smaller than the whole.”"),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(intro="In this part we learn 3 words: partition, tens, ones.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: break apart, tens, ones.",
     steps=["Point to the rods: “6 tens is 60.”", "Point to the cubes: “3 ones is 3.”", "Say: “63 = 60 + 3.”"],
     tools=[T_B(63), T_PW(63, [60, 3])],
     point="The tens are one part and the ones are the other part, because the rods and the cubes together make the whole number.",
-    ell="Pre-teach 3 words: partition, tens, ones. Hold up a rod (“ten”) and a cube (“one”).",
+    ell="Pre-teach 3 words: break apart, tens, ones. Hold up a rod (“ten”) and a cube (“one”).",
     student="“There are ___ tens and ___ ones. The number is ___.” Rehearse: choral, partner, on your own.",
     tier2="Build on a part-whole mat: move the rods into one part, the cubes into the other.",
     watch="Saying “6” for 6 tens. Response: “6 tens: count them, 10, 20 ... 60.”")
 for p, g in zip(L["ido"], [
-    _gd(intro="In this problem we partition 25 into tens and ones.",
+    _gd(intro="In this problem we break apart 25 into tens and ones.",
         steps=["Count the rods: 2 tens is 20.", "Count the cubes: 5 ones.", "Write 20 and 5 in the parts.", "Say: “25 = 20 + 5.”"],
         tools=[T_B(25), T_PW(25, ["?", "?"])],
         point="The parts are the tens and the ones.", say="“2 tens is worth 20. 5 ones is worth 5.”",
@@ -192,13 +192,13 @@ for p, g in zip(L["ido"], [
         watch="Writing 63 = 6 + 3. Response: “Does 6 + 3 make 63? 6 tens is 60.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we partition 48.",
+    _gd(intro="In this problem we break apart 48.",
         steps=["Count 4 rods: 40.", "Count 8 cubes: 8.", "Write 40 and 8.", "Say: “48 = 40 + 8.”"],
         tools=[T_B(48), T_PW(48, ["?", "?"])],
         point="Base 10 shows the 2 parts.", say="“How many tens? What are they worth?”",
         student="“There are 4 tens and 8 ones.”", ell="Partners: A says the tens, B says the ones.",
         tier2="Build 48 and split it on a mat.", watch="Writing 4 and 8. Response: “4 tens is worth 40.”"),
-    _gd(intro="In this problem we partition 79 with no picture.",
+    _gd(intro="In this problem we break apart 79 with no picture.",
         steps=["The tens digit is 7: 7 tens.", "The ones digit is 9: 9 ones.", "Say: “79 = 70 + 9.”"],
         tools=[T_PV(79), T_PW(79, [70, 9])],
         point="The digits tell the tens and ones; the tens are worth 70.", say="“Which digit is the tens?”",
@@ -218,7 +218,7 @@ for p, g in zip(L["wedo"], [
         watch="Circling 70 + 8. Response: “Which digit is the tens in 87?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(intro="In this problem we partition 34.",
+    _gd(intro="In this problem we break apart 34.",
         steps=["Count the rods: 3 tens is 30.", "Count the cubes: 4.", "Write 30 and 4."],
         tools=[T_B(34), T_PW(34, ["?", "?"])],
         point="★ Tens in one part, ones in the other.", tell="“Write what the tens are worth, not just the digit.”",
@@ -236,10 +236,10 @@ for p, g in zip(L["youdo"], [
         point="★ The missing part is the ones.", tell="“80 is the tens. What are the ones?”",
         ell="Frame: “86 = 80 + ___.”", tier2="Build 86; cover the rods.",
         watch="Writing 8. Response: “8 is the tens digit. Look at the ones.”"),
-    _gd(intro="In this problem we partition 93 and build 85 from its parts.",
+    _gd(intro="In this problem we break apart 93 and build 85 from its parts.",
         steps=["93: 9 tens and 3 ones.", "8 tens and 5 ones: 80 + 5.", "Write 85."],
         tools=[T_PV(93), T_B(85)],
-        point="★★ Partition, then put back together.", tell="“The second line goes backwards: build the number.”",
+        point="★★ Break apart, then put back together.", tell="“The second line goes backward: build the number.”",
         ell="Read both lines aloud first.", tier2="Build each number with base 10.",
         watch="Writing 58. Response: “8 tens comes first: eighty-five.”"),
     _gd(intro="In this problem we find the whole from 50 and 9.",
@@ -261,18 +261,18 @@ for p, g in zip(L["youdo"], [
         tell="“Look out: the parts can swap places.”",
         ell="Read each model aloud.", tier2="Check one model at a time with base 10.",
         watch="Leaving out D (parts swapped). Response: “Does 4 tens and 5 ones still make 45?”", stuck="Reteach the prerequisite: the parts can swap places. Put 4 rods in one circle and 5 cubes in the other, then swap them: still 45. Skip if overloaded."),
-    _gd(intro="In this problem we make a number with 2 cards and partition it.",
+    _gd(intro="In this problem we make a number with 2 cards and break it apart.",
         steps=["Pick 2 cards: a tens digit and a ones digit.", "Say the number.", "Write it as tens + ones."],
         tools=[T_PV(59), T_PW(59, [50, 9])],
         point="★★★ The place of a digit gives its value.", tell="“The first card is the tens.”",
         ell="Frame: “___ = ___ + ___.”", tier2="Build the number with base 10.",
-        watch="59 = 5 + 9. Response: “5 tens is worth 50.”", reveals="Partitions any 2-digit number. Skip if overloaded."),
+        watch="59 = 5 + 9. Response: “5 tens is worth 50.”", reveals="Breaks apart any 2-digit number. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we partition 74.",
+    _gd(intro="In this problem we break apart 74.",
         steps=["7 tens and 4 ones.", "7 tens is 70.", "Write 74 = 70 + 4."],
         tools=[T_B(74), T_PW(74, [70, 4])],
-        point="Partitions into tens and ones.", ell="Read aloud.", tier2="Allow base 10.",
+        point="Breaks apart into tens and ones.", ell="Read aloud.", tier2="Allow base 10.",
         watch="74 = 7 + 4. Note it; do not correct during the exit ticket.", reveals="70 + 4: knows the value of the tens."),
     _gd(intro="In this problem we find the number with 5 tens and 8 ones.",
         steps=["5 tens is 50.", "8 ones is 8.", "Write 58."],
@@ -281,7 +281,7 @@ for p, g in zip(L["exit"], [
         watch="Writing 85 or 13. Note it for tomorrow.", reveals="58: recombines tens and ones."),
 ]): p["guide"] = g
 
-L["student_intro"] = "In this lesson we will partition a number into tens and ones."
+L["student_intro"] = "In this lesson we will break apart a number into tens and ones."
 
 
 # ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides
@@ -292,7 +292,7 @@ def S(concrete, visual, say, tools, ideas=None):
 
 
 def S_part(n):
-    """support card: partition n into tens and ones with rods and cubes, then a part-whole sketch."""
+    """support card: break apart n into tens and ones with rods and cubes, then a part-whole sketch."""
     t, o = n // 10, n % 10
     return S([f"Build {n} with {t} ten rods and {o} one cubes.", "Put the rods in one part circle on a mat.", "Put the cubes in the other part circle.",
               f"Count the rods in tens: {', '.join(str(10 * i) for i in range(1, t + 1))}. Count the cubes: {o}."],
@@ -328,7 +328,7 @@ SUPPORT = {
                 "“Put the parts back together: 50 and 9 is 59.”", [T_PW("?", [50, 9]), T_B(59)]),
               S(["Take 9 rods (90) and 3 cubes.", "Count in tens: 10 ... 90.", "Count on: 91, 92, 93."], ["Draw 9 sticks and 3 dots.", "Write 93 on top.", "Compare with 39: 3 sticks and 9 dots."],
                 "“90 is 9 tens, so the tens digit is 9: 93.”", [T_PW("?", [90, 3]), T_B(93), T_B(39)]),
-              S(["Build 45: 4 rods, 5 cubes.", "Lay each model on a mat with the rods and cubes.", "Swap the 2 parts: still 45."], ["Draw 4 sticks and 5 dots.", "Write 40 and 5 or 4 tens and 5 ones.", "Tick each model that matches."],
+              S(["Build 45: 4 rods, 5 cubes.", "Lay each model on a mat with the rods and cubes.", "Swap the 2 parts: still 45."], ["Draw 4 sticks and 5 dots.", "Write 40 and 5 or 4 tens and 5 ones.", "Check off each model that matches."],
                 "“The order of the parts does not change the whole.”", [T_PW(45, [40, 5]), T_PW(45, [5, 40]), T_B(45)]),
               S(["Pick 2 digit cards, e.g. 5 and 9.", "Build 59: 5 rods, 9 cubes.", "Split into 50 and 9."], ["Draw a T | O chart.", "Put the first card in T, the second in O.", "Write tens + ones."],
                 "“The first card is the tens, so it is worth tens.”", [T_PV(59), T_PW(59, [50, 9]), T_B(15)])],
@@ -493,16 +493,16 @@ _TENS = "Reteach the prerequisite: count rods in tens. Touch each rod: 10, 20, 3
 
 
 def _bpw(n, sec, at, wedo=False):
-    """partition n with base 10 beside a part-whole model (the I Do 1 type). wedo: partly worked, the tens part is written."""
+    """break apart n with base 10 beside a part-whole model (the I Do 1 type). wedo: partly worked, the tens part is written."""
     t, o = n // 10, n % 10
     if wedo:
-        prob = dict(prompt=f"Partition {n}.", svg=BPW(t, o, n, [t * 10, None]), work=fr(f"{t} tens is {t * 10}. Now the ones."), a=f"{o} ({n} = {t * 10} + {o})",
+        prob = dict(prompt=f"Break apart {n}.", svg=BPW(t, o, n, [t * 10, None]), work=fr(f"{t} tens is {t * 10}. Now the ones."), a=f"{o} ({n} = {t * 10} + {o})",
                     notes=f"Partly worked: the tens part ({t * 10}) is written. Students count the ones and write {o}.")
         note = dict(intro="In this problem we finish the last step.", say=f"“{t} tens is {t * 10}. It is done. Count the ones. Write the other part.”",
                     student=f"“There are {t} tens and {o} ones. The number is {n}.”")
     else:
         prob = dict(stars=1, prompt="Complete the part-whole model.", svg=BPW(t, o, n, [None, None]), a=f"{t * 10} · {o}")
-        note = dict(intro=f"In this problem we partition {n}.", tell="“Write what the tens are worth, not just the digit.”")
+        note = dict(intro=f"In this problem we break apart {n}.", tell="“Write what the tens are worth, not just the digit.”")
     note.update(point=f"★ Tens in one part, ones in the other: {n} = {t * 10} + {o}." if not wedo else f"The tens are one part ({t * 10}). The ones are the other part ({o}).",
                 steps=[f"Count the rods: {t} tens is {t * 10}.", f"Count the cubes: {o}.", f"Write {t * 10} and {o}."],
                 ell=f"Frame: “There are {t} tens and {o} ones.”", tier2=f"Build {n}; move the rods and cubes apart on a mat.",

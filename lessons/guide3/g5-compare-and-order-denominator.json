@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "Which is greater, 3/8 or 5/8?",
    "look_for": {
     "right": "5: 8/20 · 6: 12 · 7: 3/8 < 5/8",
@@ -210,7 +210,7 @@
   },
   {
    "n": 24,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "Which is greater, 9/15 or 10/15?",
    "look_for": {
     "right": "1: 9/15 < 10/15 , so 3/5 < 2/3 · 2: True (for example 3/5 > 2/5 )",

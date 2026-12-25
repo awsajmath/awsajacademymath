@@ -40,7 +40,7 @@ def _sol(it, size):
 # ---------------------------------------------------------------- 3D shapes
 def row3(items, size=96, gap=30, letters=True, box=False, ticks=False, per=None):
     """solids in rows of `per` (default: all in one row) on a shared baseline per row. letters A, B, C above;
-    box=True puts a write box under each (ticks=True: a small square box to tick)."""
+    box=True puts a write box under each (ticks=True: a small square box to check mark)."""
     per = per or len(items)
     parts = [_sol(it, size) for it in items]
     dims = [_dims(p) for p in parts]
@@ -245,7 +245,7 @@ def tf2s(ns, cell=30, gap=26, boxes=False, horiz=False, write=None):
 
 
 def nl2(lo=0, hi=20, start=None, jumps=0, step=2, back=False, circles=(), blanks=(), unit=34, fs=22, label=True, write=None, every=1):
-    """number line lo..hi with a tick for every number. `jumps` arcs of `step` from `start` (forwards, or back=True),
+    """number line lo..hi with a tick mark for every number. `jumps` arcs of `step` from `start` (forward, or back=True),
     each with an arrowhead on its end; '+2' (or '-2') over each arc. Numbers in `circles` are ringed;
     numbers in `blanks` are shown as an empty box to write in."""
     n = hi - lo

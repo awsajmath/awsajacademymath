@@ -194,14 +194,14 @@
  "warm-1": {
   "goal": "We find: 34 × 2 = .",
   "steps": [
-   "Partition 34: 30 + 4.",
+   "Break apart 34: 30 + 4.",
    "30 × 2 = 60. 4 × 2 = 8.",
    "60 + 8 = 68.",
    "So 34 × 2 = 68."
   ],
   "why": "Multiplying each part by 2 and adding gives the same as multiplying all of 34.",
   "say": [
-   "Partition 34: 30 + 4.",
+   "Break apart 34: 30 + 4.",
    "Multiply each part by 2.",
    "Add the parts: 68."
   ],

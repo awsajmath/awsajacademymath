@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "In this problem we partition 0.47.",
+   "say": "In this problem we break apart 0.47.",
    "ask": "What do you do first?",
    "look_for": {
     "right": "0.4",

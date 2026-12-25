@@ -276,7 +276,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count cubes.", steps=["Touch each cube.", "Say one number for each cube.", "Write 6."],
         point="The last number we say tells how many: 6.", ell="Frame: “There are 6 cubes.”", tier2="Build the tower with real cubes.",
         watch="Counting a cube twice. Response: “Touch each cube once.”", tools=[{"k": "objects", "kind": "cube", "n": 6, "color": "red"}],
-        support=S(["Build a tower of 6 cubes.", "Take each cube off as you count: 1 to 6."], ["Draw 6 squares in a tower.", "Tick each as you count."], "“The last number tells how many.”",
+        support=S(["Build a tower of 6 cubes.", "Take each cube off as you count: 1 to 6."], ["Draw 6 squares in a tower.", "Check off each as you count."], "“The last number tells how many.”",
                   [{"k": "objects", "kind": "cube", "n": 6, "color": "red"}])),
     _gd(intro="In this box we find the circle.", steps=["Look at the 3 shapes.", "Find the round one with no corners.", "Circle it."],
         point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”", tier2="Trace each shape with a finger.",

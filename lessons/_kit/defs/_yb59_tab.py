@@ -1,8 +1,8 @@
-"""Helpers for year batch yb59, G4 W27 tables and timetables (read and interpret tables; read and interpret
-timetables). Not a lesson (the leading underscore keeps it from auto-loading).
+"""Helpers for year batch yb59, G4 W27 tables and schedules (read and interpret tables; read and interpret
+schedules). Not a lesson (the leading underscore keeps it from auto-loading).
 Big, plain tables for SPED / ELL students: a shaded heading row and (optionally) a shaded first column, large digits,
 few rows; cells can be ringed in red (the cell we read) and whole rows or columns lightly highlighted (finger on the
-label, slide across); '?' cells are red; None cells are write-in boxes. Plus the shared tables and timetables used in
+label, slide across); '?' cells are red; None cells are write-in boxes. Plus the shared tables and schedules used in
 the two lessons. Every picture uses svg._svg."""
 from defs._yb59 import T, INK, RED, svgw, W, nc  # noqa: F401
 from defs._yb56 import tline  # noqa: F401
@@ -137,7 +137,7 @@ def fruit():
     return tab(["Fruit", "Children"], [["apple", "8"], ["banana", "12"], ["mango", "6"]], cw=[170, 170], rh=52, fs=30)
 
 
-# ---------------------------------------------------------------- data for "Read and interpret timetables"
+# ---------------------------------------------------------------- data for "Read and interpret schedules"
 BUS = [["Bus station", "12:30", "13:30", "14:30"],
        ["School", "12:37", "13:37", "14:37"],
        ["Pool", "13:03", "14:03", "15:03"],
@@ -146,7 +146,7 @@ BUS = [["Bus station", "12:30", "13:30", "14:30"],
 
 
 def bus(ring=(), hrow=None, hcol=None):
-    """a city bus timetable: one row per stop, one column per bus (read down a column to follow one bus)."""
+    """a city bus schedule: one row per stop, one column per bus (read down a column to follow one bus)."""
     return tab(None, BUS, cw=[100, 100, 100, 100], rh=54, fs=36, ring=ring, hrow=hrow, hcol=hcol, pad=24)
 
 
@@ -158,7 +158,7 @@ TRAIN = [["Al Bahar", "08:10", "08:30", "09:10", "09:30"],
 
 
 def train(ring=(), hrow=None, hcol=None):
-    """a metro-style train timetable (made-up station names); '–' = the train does not stop there."""
+    """a metro-style train schedule (made-up station names); '–' = the train does not stop there."""
     return tab(None, TRAIN, cw=[100] * 5, rh=54, fs=36, ring=ring, hrow=hrow, hcol=hcol, pad=24)
 
 
@@ -169,12 +169,12 @@ SBUS = [["Palm Street", "06:40", "07:00", "07:20"],
 
 
 def sbus(ring=(), hcol=None):
-    """a small school bus timetable: 4 stops, 3 buses."""
+    """a small school bus schedule: 4 stops, 3 buses."""
     return tab(None, SBUS, cw=[100] * 4, rh=58, fs=38, ring=ring, hcol=hcol, pad=24)
 
 
 def day_plan():
-    """a school day timetable (Grade 4, Sunday)."""
+    """a school day schedule (Grade 4, Sunday)."""
     return tab(["Time", "Lesson"], [["08:00", "Math"], ["08:50", "English"], ["09:40", "Break"], ["10:00", "Science"]],
                cw=[150, 200], rh=52, fs=30)
 

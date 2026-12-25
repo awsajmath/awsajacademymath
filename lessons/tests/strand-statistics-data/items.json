@@ -470,7 +470,7 @@
        ],
        "prompt": "Find how long the 07:45 train takes from Al Bahar to City Center.",
        "form_prompt": "Find how long the 07:45 train takes from Al Bahar to City Center.",
-       "help": "Look at the timetable. Read down the 07:45 column. The train leaves Al Bahar at 07:45 and gets to City Center at 09:20. How long does the trip take?",
+       "help": "Look at the schedule. Read down the 07:45 column. The train leaves Al Bahar at 07:45 and gets to City Center at 09:20. How long does the trip take?",
        "kind": "time",
        "choices": [],
        "answer": "1 hour 35 minutes",
@@ -485,8 +485,8 @@
         "95 mins",
         "95"
        ],
-       "read_aloud": "Look at the timetable. Read down the 07:45 column. The train leaves Al Bahar at 07:45 and gets to City Center at 09:20. How long does the trip take?",
-       "picture": "A train timetable grid, no heading row, stations down and trains across: Al Bahar 07:45, 08:05, 08:45, 09:05; Souq Road 08:14, -, 09:14, 09:36; Park 08:38, 08:57, 09:38, 09:59; Museum 08:55, -, -, 10:15; City Center 09:20, 09:31, 10:22, 10:34 (a dash means the train does not stop)",
+       "read_aloud": "Look at the schedule. Read down the 07:45 column. The train leaves Al Bahar at 07:45 and gets to City Center at 09:20. How long does the trip take?",
+       "picture": "A train schedule grid, no heading row, stations down and trains across: Al Bahar 07:45, 08:05, 08:45, 09:05; Souq Road 08:14, -, 09:14, 09:36; Park 08:38, 08:57, 09:38, 09:59; Museum 08:55, -, -, 10:15; City Center 09:20, 09:31, 10:22, 10:34 (a dash means the train does not stop)",
        "image": "/lessons/tests/strand-statistics-data/paper/STA-G4-A3.png",
        "source_lesson": "g4-read-and-interpret-timetables"
       }
@@ -1012,7 +1012,7 @@
        ],
        "prompt": "Find how long the 09:50 train takes from Al Bahar to City Center.",
        "form_prompt": "Find how long the 09:50 train takes from Al Bahar to City Center.",
-       "help": "Look at the timetable. Read down the 09:50 column. The train leaves Al Bahar at 09:50 and gets to City Center at 11:15. How long does the trip take?",
+       "help": "Look at the schedule. Read down the 09:50 column. The train leaves Al Bahar at 09:50 and gets to City Center at 11:15. How long does the trip take?",
        "kind": "time",
        "choices": [],
        "answer": "1 hour 25 minutes",
@@ -1027,8 +1027,8 @@
         "85 mins",
         "85"
        ],
-       "read_aloud": "Look at the timetable. Read down the 09:50 column. The train leaves Al Bahar at 09:50 and gets to City Center at 11:15. How long does the trip take?",
-       "picture": "A train timetable grid, no heading row, stations down and trains across: Al Bahar 09:20, 09:50, 10:20, 10:40; Souq Road 09:49, -, 10:51, 11:12; Park 10:11, 10:34, 11:14, 11:35; Museum 10:27, -, -, 11:52; City Center 10:48, 11:15, 12:06, 12:10 (a dash means the train does not stop)",
+       "read_aloud": "Look at the schedule. Read down the 09:50 column. The train leaves Al Bahar at 09:50 and gets to City Center at 11:15. How long does the trip take?",
+       "picture": "A train schedule grid, no heading row, stations down and trains across: Al Bahar 09:20, 09:50, 10:20, 10:40; Souq Road 09:49, -, 10:51, 11:12; Park 10:11, 10:34, 11:14, 11:35; Museum 10:27, -, -, 11:52; City Center 10:48, 11:15, 12:06, 12:10 (a dash means the train does not stop)",
        "image": "/lessons/tests/strand-statistics-data/paper/STA-G4-B3.png",
        "source_lesson": "g4-read-and-interpret-timetables"
       }

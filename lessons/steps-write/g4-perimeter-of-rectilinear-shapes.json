@@ -19,7 +19,7 @@
   "steps": [
    "Count the square sides on each side: 2, 4, 3, 2, 5, 6.",
    "Count the sides as you go around. Write how many.",
-   "Tick each side as you add it: 2 + 4 = 6. 6 + 3 = 9.",
+   "Check off each side as you add it: 2 + 4 = 6. 6 + 3 = 9.",
    "Keep going: 9 + 2 = 11. 11 + 5 = 16.",
    "So 16 + 6 = 22. The shape has 6 sides. The perimeter is 22 cm."
   ],
@@ -69,7 +69,7 @@
   "goal": "We find: the perimeter of the shape.",
   "steps": [
    "Count the square sides on each side: 6, 2, 2, 3, 2, 3, 2, 2.",
-   "Tick each side as you add it: 6 + 2 = 8. 8 + 2 = 10.",
+   "Check off each side as you add it: 6 + 2 = 8. 8 + 2 = 10.",
    "Keep going: 10 + 3 = 13. 13 + 2 = 15.",
    "Keep going: 15 + 3 = 18. 18 + 2 = 20.",
    "So 20 + 2 = 22. The perimeter is 22 cm."
@@ -117,7 +117,7 @@
   "goal": "We find: the perimeter of the shape.",
   "steps": [
    "Count the square sides on each side: 4, 1, 1, 3, 5, 4.",
-   "Tick each side as you add it: 4 + 1 = 5. 5 + 1 = 6.",
+   "Check off each side as you add it: 4 + 1 = 5. 5 + 1 = 6.",
    "Keep going: 6 + 3 = 9. 9 + 5 = 14.",
    "So 14 + 4 = 18. The perimeter is 18 cm."
   ],
@@ -320,7 +320,7 @@
   "why": "We can add in any order. Small steps are easier.",
   "say": [
    "Add 2 numbers at a time.",
-   "Tick each number.",
+   "Check off each number.",
    "Then add the totals."
   ],
   "answer": "5 + 2 + 3 + 4 + 8 + 6 = 28.",

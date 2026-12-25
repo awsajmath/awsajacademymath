@@ -4859,7 +4859,7 @@
     }
    ],
    "why": [
-    "add partition: 1 line through the center cuts the circle into 2 equal half circles"
+    "add break apart: 1 line through the center cuts the circle into 2 equal half circles"
    ],
    "by": "helper"
   }
@@ -5118,8 +5118,8 @@
    "q": "youdo[1]",
    "src": "best",
    "ctx": [
-    "Count the edges of a cuboid.",
-    "A tall cuboid still has 12 edges."
+    "Count the edges of a rectangular prism.",
+    "A tall rectangular prism still has 12 edges."
    ],
    "old": [
     {
@@ -5162,7 +5162,7 @@
     }
    ],
    "why": [
-    "add partwhole: top 4, bottom 4, sides 4 make ? (12): a tall cuboid still has 12"
+    "add partwhole: top 4, bottom 4, sides 4 make ? (12): a tall rectangular prism still has 12"
    ],
    "by": "helper"
   },
@@ -5264,7 +5264,7 @@
       "Pyramid",
       "Cone",
       "Cylinder",
-      "Cuboid"
+      "Rectangular prism"
      ],
      "data": [
       [
@@ -12747,7 +12747,7 @@
    "src": "best",
    "ctx": [
     "In this problem we check Tiny",
-    "A cuboid and a cube have the same number"
+    "A rectangular prism and a cube have the same number"
    ],
    "old": [
     {
@@ -12793,8 +12793,8 @@
    "q": "youdo[1]",
    "src": "best",
    "ctx": [
-    "In this problem we count the vertices of a cuboid and a cyli",
-    "A cuboid has 8 vertices"
+    "In this problem we count the vertices of a rectangular prism and a cyli",
+    "A rectangular prism has 8 vertices"
    ],
    "old": [
     {
@@ -12832,8 +12832,8 @@
     }
    ],
    "why": [
-    "add partwhole: the cuboid's 4 top and 4 bottom vertices make 8 (other_tools' cylinder set-up is shapes3d, already in the row)",
-    "checker note: 4 + 4: a cuboid has 4 vertices on top, 4 on the bottom"
+    "add partwhole: the rectangular prism's 4 top and 4 bottom vertices make 8 (other_tools' cylinder set-up is shapes3d, already in the row)",
+    "checker note: 4 + 4: a rectangular prism has 4 vertices on top, 4 on the bottom"
    ],
    "by": "helper"
   },
@@ -13234,8 +13234,8 @@
    "q": "ido[1]",
    "src": "best",
    "ctx": [
-    "In this problem the counter moves forwards.",
-    "The arrow points up, so forwards is up."
+    "In this problem the counter moves forward.",
+    "The arrow points up, so forward is up."
    ],
    "old": [
     {
@@ -13289,7 +13289,7 @@
     }
    ],
    "why": [
-    "add turns: arrow pointing up, the direction word hidden to say: it faces up, so forwards is up"
+    "add turns: arrow pointing up, the direction word hidden to say: it faces up, so forward is up"
    ],
    "by": "helper"
   },
@@ -13359,7 +13359,7 @@
    "src": "best",
    "ctx": [
     "In this problem the counter faces left.",
-    "Forwards is the way it faces"
+    "Forward is the way it faces"
    ],
    "old": [
     {
@@ -13413,7 +13413,7 @@
     }
    ],
    "why": [
-    "add turns: arrow pointing left, the direction word hidden to say: it faces left, so forwards is left"
+    "add turns: arrow pointing left, the direction word hidden to say: it faces left, so forward is left"
    ],
    "by": "helper"
   },
@@ -13603,7 +13603,7 @@
    "src": "best",
    "ctx": [
     "In this problem the counter faces right.",
-    "Forwards is right. 3 squares."
+    "Forward is right. 3 squares."
    ],
    "old": [
     {
@@ -13657,7 +13657,7 @@
     }
    ],
    "why": [
-    "add turns: arrow pointing right, the direction word hidden to say: it faces right, so forwards is right"
+    "add turns: arrow pointing right, the direction word hidden to say: it faces right, so forward is right"
    ],
    "by": "helper"
   },
@@ -13665,8 +13665,8 @@
    "q": "youdo[4]",
    "src": "best",
    "ctx": [
-    "In this problem the counter moves backwards.",
-    "It faces left, so backwards is right. 2"
+    "In this problem the counter moves backward.",
+    "It faces left, so backward is right. 2"
    ],
    "old": [
     {
@@ -13722,7 +13722,7 @@
     }
    ],
    "why": [
-    "add turns: faces left, a half turn shows the other way (right) = backwards, word hidden"
+    "add turns: faces left, a half turn shows the other way (right) = backward, word hidden"
    ],
    "by": "helper"
   },
@@ -13731,7 +13731,7 @@
    "src": "best",
    "ctx": [
     "In this problem we compare 2 ways to say a move.",
-    "It faces up, so forwards is up. 2 square"
+    "It faces up, so forward is up. 2 square"
    ],
    "old": [
     {
@@ -13793,7 +13793,7 @@
     }
    ],
    "why": [
-    "add turns: arrow pointing up, the direction word hidden to say: it faces up, so forwards is up"
+    "add turns: arrow pointing up, the direction word hidden to say: it faces up, so forward is up"
    ],
    "by": "helper"
   },
@@ -13802,7 +13802,7 @@
    "src": "best",
    "ctx": [
     "In this problem we read the facing.",
-    "It faces down, so forwards is down on th"
+    "It faces down, so forward is down on th"
    ],
    "old": [
     {
@@ -13856,7 +13856,7 @@
     }
    ],
    "why": [
-    "add turns: arrow pointing down, the direction word hidden to say: it faces down, so forwards is down"
+    "add turns: arrow pointing down, the direction word hidden to say: it faces down, so forward is down"
    ],
    "by": "helper"
   }
@@ -13934,7 +13934,7 @@
       3,
       0
      ],
-     "route": "3 forwards"
+     "route": "3 forward"
     },
     {
      "k": "turns",
@@ -13959,7 +13959,7 @@
       3,
       0
      ],
-     "route": "3 forwards"
+     "route": "3 forward"
     },
     {
      "k": "turns",
@@ -14005,7 +14005,7 @@
       3,
       0
      ],
-     "route": "3 forwards"
+     "route": "3 forward"
     },
     {
      "k": "turns",
@@ -14030,7 +14030,7 @@
       3,
       0
      ],
-     "route": "3 forwards"
+     "route": "3 forward"
     },
     {
      "k": "turns",
@@ -15181,7 +15181,7 @@
     }
    ],
    "why": [
-    "add pictogram: 40 votes with key 1 circle = 5, only 8 circles"
+    "add picture graph: 40 votes with key 1 circle = 5, only 8 circles"
    ],
    "by": "helper"
   },
@@ -18304,7 +18304,7 @@
     }
    ],
    "why": [
-    "add pictogram: Saad's row, 4 circles with key 1 circle = 2",
+    "add picture graph: Saad's row, 4 circles with key 1 circle = 2",
     "add equalgroups: 4 circles as 4 groups of 2 (Tier 2-3: 2 cubes on each circle), total ?"
    ],
    "by": "helper"
@@ -18354,7 +18354,7 @@
     }
    ],
    "why": [
-    "add pictogram: tuna row, 5 triangles with key 5",
+    "add picture graph: tuna row, 5 triangles with key 5",
     "add equalgroups: 5 groups of 5, total ?"
    ],
    "by": "helper"
@@ -18438,7 +18438,7 @@
     }
    ],
    "why": [
-    "add pictogram: the three rows 4, 8, 10 with key 2 (add goals, not circles)",
+    "add picture graph: the three rows 4, 8, 10 with key 2 (add goals, not circles)",
     "add numberline: 4 + 8 = 12, 12 + 10 = 22 as jumps, total a ?"
    ],
    "by": "helper"
@@ -18488,7 +18488,7 @@
     }
    ],
    "why": [
-    "add pictogram: football row, 3 circles with key 10",
+    "add picture graph: football row, 3 circles with key 10",
     "add equalgroups: 3 groups of 10, total ?"
    ],
    "by": "helper"
@@ -18538,7 +18538,7 @@
     }
    ],
    "why": [
-    "add pictogram: tennis row, 2 circles with key 10",
+    "add picture graph: tennis row, 2 circles with key 10",
     "add equalgroups: 2 groups of 10, total ?"
    ],
    "by": "helper"
@@ -18590,7 +18590,7 @@
     }
    ],
    "why": [
-    "add pictogram: 1 and a half circles with key 10 (the half picture is cut)",
+    "add picture graph: 1 and a half circles with key 10 (the half picture is cut)",
     "add partwhole: 1 circle 10 + half circle 5 = ?"
    ],
    "by": "helper"
@@ -18636,7 +18636,7 @@
     }
    ],
    "why": [
-    "add pictogram: football 30, tennis 20, rugby 25 to check 'more than 20' (switches to bars too)"
+    "add picture graph: football 30, tennis 20, rugby 25 to check 'more than 20' (switches to bars too)"
    ],
    "by": "helper"
   },
@@ -18767,7 +18767,7 @@
     }
    ],
    "why": [
-    "add pictogram: 4 symbols with key 2",
+    "add picture graph: 4 symbols with key 2",
     "add equalgroups: 4 groups of 2 (2 cubes on each star), total ?"
    ],
    "by": "helper"
@@ -18817,7 +18817,7 @@
     }
    ],
    "why": [
-    "add pictogram: cheese row, 4 triangles with key 5",
+    "add picture graph: cheese row, 4 triangles with key 5",
     "add equalgroups: 4 groups of 5, total ?"
    ],
    "by": "helper"
@@ -19829,7 +19829,7 @@
     }
    ],
    "why": [
-    "add geoboard: right-angled and isosceles triangles on pegs; stretch a vertical band to test each (peg coordinates)"
+    "add geoboard: right and isosceles triangles on pegs; stretch a vertical band to test each (peg coordinates)"
    ],
    "by": "helper"
   },
@@ -20270,7 +20270,7 @@
    "src": "tools",
    "ctx": [
     "In this problem we check a triangle for a line of symmetry.",
-    "A right-angled triangle has no vertical"
+    "A right triangle has no vertical"
    ],
    "old": [
     {
@@ -20319,7 +20319,7 @@
     }
    ],
    "why": [
-    "add geoboard: a right-angled triangle; any vertical band gives halves that don't match (peg coordinates)"
+    "add geoboard: a right triangle; any vertical band gives halves that don't match (peg coordinates)"
    ],
    "by": "helper"
   }
@@ -33337,8 +33337,8 @@
     }
    ],
    "why": [
-    "add sorter: the 3 cylinders and the cuboid sorted by curved surface; the cuboid is alone",
-    "add shapehunt: real tins and a box (the Tier 2-3 real cylinders and one box) into cylinder and cuboid hoops"
+    "add sorter: the 3 cylinders and the rectangular prism sorted by curved surface; the rectangular prism is alone",
+    "add shapehunt: real cans and a box (the Tier 2-3 real cylinders and one box) into cylinder and rectangular prism hoops"
    ],
    "by": "helper"
   },
@@ -33807,7 +33807,7 @@
    "q": "youdo[7]",
    "src": "best",
    "ctx": [
-    "In this problem we explain why the cube and cuboid go togeth"
+    "In this problem we explain why the cube and rectangular prism go togeth"
    ],
    "old": [
     {
@@ -33856,7 +33856,7 @@
      ],
      "rows": [
       "cube",
-      "cuboid"
+      "rectangular prism"
      ],
      "data": [
       [
@@ -33877,7 +33877,7 @@
     }
    ],
    "why": [
-    "add datatable: write the faces and vertices of the cube and the cuboid side by side: 6 and 8 for both"
+    "add datatable: write the faces and vertices of the cube and the rectangular prism side by side: 6 and 8 for both"
    ],
    "by": "helper"
   },
@@ -40059,7 +40059,7 @@
     }
    ],
    "why": [
-    "add geoboard: a hexagon band, tick each of its 6 sides once"
+    "add geoboard: a hexagon band, check off each of its 6 sides once"
    ],
    "by": "helper"
   }
@@ -40301,8 +40301,8 @@
    "q": "prereq[0]",
    "src": "tools",
    "ctx": [
-    "In this problem we read a jug.",
-    "The jug goes up in 100 mL. The water is"
+    "In this problem we read a pitcher.",
+    "The pitcher goes up in 100 mL. The water is"
    ],
    "old": [
     {
@@ -40410,7 +40410,7 @@
     }
    ],
    "why": [
-    "add jug full to 1,000 mL: 10 marks of 100",
+    "add pitcher full to 1,000 mL: 10 marks of 100",
     "add doublenumberline L/mL: 1 L = ? mL"
    ],
    "by": "helper"
@@ -40466,7 +40466,7 @@
    "q": "ido[0]",
    "src": "tools",
    "ctx": [
-    "In this problem we pour 2 jugs together.",
+    "In this problem we pour 2 pitchers together.",
     "Both amounts are in mL, so we can add"
    ],
    "old": [
@@ -40727,7 +40727,7 @@
     }
    ],
    "why": [
-    "add jug at 450 mL (other_tools had 300, the answer): pour out 150",
+    "add pitcher at 450 mL (other_tools had 300, the answer): pour out 150",
     "add numberline from other_tools: jump back 150 in 50s"
    ],
    "by": "helper"
@@ -43898,7 +43898,7 @@
     }
    ],
    "why": [
-    "add perimeter: the L shape with sides 6, 5, 2, 3, 4, 2 (the problem's 6 sides, same shape) to tick and add",
+    "add perimeter: the L shape with sides 6, 5, 2, 3, 4, 2 (the problem's 6 sides, same shape) to tick mark and add",
     "add barmodel: the 6 side lengths as parts, perimeter ? (22 hidden)"
    ],
    "by": "helper"
@@ -44326,7 +44326,7 @@
     }
    ],
    "why": [
-    "add perimeter: the L shape with sides 7, 5, 3, 3, 4, 2 (the problem's 6 sides) to tick and add",
+    "add perimeter: the L shape with sides 7, 5, 3, 3, 4, 2 (the problem's 6 sides) to tick mark and add",
     "add barmodel: the 6 side lengths as parts, perimeter ? (24 hidden)"
    ],
    "by": "helper"
@@ -46896,7 +46896,7 @@
    "q": "prereq[2]",
    "src": "tools",
    "ctx": [
-    "In this problem we read a jug.",
+    "In this problem we read a pitcher.",
     "Each long mark is 100 mL"
    ],
    "old": [
@@ -47067,7 +47067,7 @@
    "q": "wedo[1]",
    "src": "tools",
    "ctx": [
-    "In this problem the jugs have different scales.",
+    "In this problem the pitchers have different scales.",
     "Read the numbers, not the height"
    ],
    "old": [
@@ -47153,7 +47153,7 @@
    ],
    "why": [
     "add convert: 1 L = ? mL",
-    "add jug: 500 mL in a 1 L jug, half full (Tier 2-3 note)"
+    "add pitcher: 500 mL in a 1 L pitcher, half full (Tier 2-3 note)"
    ],
    "by": "helper"
   },
@@ -47227,7 +47227,7 @@
    "q": "youdo[0]",
    "src": "tools",
    "ctx": [
-    "In this problem we read a jug.",
+    "In this problem we read a pitcher.",
     "The water is at 400 mL."
    ],
    "old": [
@@ -47319,7 +47319,7 @@
    "q": "youdo[3]",
    "src": "tools",
    "ctx": [
-    "In this problem the jugs have different scales.",
+    "In this problem the pitchers have different scales.",
     "Read the numbers"
    ],
    "old": [
@@ -51547,7 +51547,7 @@
    ],
    "why": [
     "add barmodel: 63 shared into 3 equal parts, each ? (21)",
-    "add areamodel: 63 ÷ 3 built in chunks of 3 (partial quotients), the same idea as the flexible partition"
+    "add areamodel: 63 ÷ 3 built in chunks of 3 (partial quotients), the same idea as the different ways to break apart"
    ],
    "by": "helper"
   },
@@ -51555,7 +51555,7 @@
    "q": "ido[1]",
    "src": "tools",
    "ctx": [
-    "In this problem we partition into multiples of 3."
+    "In this problem we break apart into multiples of 3."
    ],
    "old": [
     {
@@ -51594,7 +51594,7 @@
     }
    ],
    "why": [
-    "add areamodel: 51 ÷ 3 built in chunks of 3 (partial quotients), the same idea as the flexible partition",
+    "add areamodel: 51 ÷ 3 built in chunks of 3 (partial quotients), the same idea as the different ways to break apart",
     "add multchart: find 21 in the 3 column (7 × 3), the Tier 2-3 step"
    ],
    "by": "helper"
@@ -51603,7 +51603,7 @@
    "q": "ido[2]",
    "src": "tools",
    "ctx": [
-    "In this problem we partition into multiples of 4.",
+    "In this problem we break apart into multiples of 4.",
     "9 tens do not share into 4 groups. 80 an"
    ],
    "old": [
@@ -51640,7 +51640,7 @@
     }
    ],
    "why": [
-    "add areamodel: 96 ÷ 4 built in chunks of 4 (partial quotients), the same idea as the flexible partition",
+    "add areamodel: 96 ÷ 4 built in chunks of 4 (partial quotients), the same idea as the different ways to break apart",
     "add countingstick: count in 4s to 16 (Tier 2-3), 16 as ?"
    ],
    "by": "helper"
@@ -51689,7 +51689,7 @@
     }
    ],
    "why": [
-    "add areamodel: 48 ÷ 3 built in chunks of 3 (partial quotients), the same idea as the flexible partition",
+    "add areamodel: 48 ÷ 3 built in chunks of 3 (partial quotients), the same idea as the different ways to break apart",
     "add multchart: 18 in the 3 column (6 × 3), the Tier 2-3 step"
    ],
    "by": "helper"
@@ -51737,7 +51737,7 @@
     }
    ],
    "why": [
-    "add areamodel: 72 ÷ 4 built in chunks of 4 (partial quotients), the same idea as the flexible partition",
+    "add areamodel: 72 ÷ 4 built in chunks of 4 (partial quotients), the same idea as the different ways to break apart",
     "add barmodel: 72 shared into 4 equal parts, each ? (18)"
    ],
    "by": "helper"
@@ -51746,7 +51746,7 @@
    "q": "wedo[2]",
    "src": "tools",
    "ctx": [
-    "In this problem we choose a partition.",
+    "In this problem we choose a way to break apart.",
     "Both parts must be multiples of 3. 30 an"
    ],
    "old": [
@@ -51842,7 +51842,7 @@
     }
    ],
    "why": [
-    "add areamodel: 78 ÷ 3 built in chunks of 3 (partial quotients), the same idea as the flexible partition (60 and 18, not 70 and 8)",
+    "add areamodel: 78 ÷ 3 built in chunks of 3 (partial quotients), the same idea as the different ways to break apart (60 and 18, not 70 and 8)",
     "add countingstick: count in 3s to 18 (Tier 2-3), 18 as ?"
    ],
    "by": "helper"
@@ -51890,7 +51890,7 @@
     }
    ],
    "why": [
-    "add areamodel: 45 ÷ 3 built in chunks of 3 (partial quotients), the same idea as the flexible partition",
+    "add areamodel: 45 ÷ 3 built in chunks of 3 (partial quotients), the same idea as the different ways to break apart",
     "add multchart: the 3 column (Tier 2-3), 15 = 5 × 3"
    ],
    "by": "helper"
@@ -51935,7 +51935,7 @@
     }
    ],
    "why": [
-    "add areamodel: 56 ÷ 4 built in chunks of 4 (partial quotients), the same idea as the flexible partition",
+    "add areamodel: 56 ÷ 4 built in chunks of 4 (partial quotients), the same idea as the different ways to break apart",
     "add countingstick: count in 4s to 16 (Tier 2-3), 16 as ?"
    ],
    "by": "helper"
@@ -51980,7 +51980,7 @@
     }
    ],
    "why": [
-    "add areamodel: 38 ÷ 2 built in chunks of 2 (partial quotients), the same idea as the flexible partition",
+    "add areamodel: 38 ÷ 2 built in chunks of 2 (partial quotients), the same idea as the different ways to break apart",
     "add base10: 3 rods and 8 cubes, exchange 1 rod to make 20 and 18 (the Tier 2-3 step)"
    ],
    "by": "helper"
@@ -52089,7 +52089,7 @@
     }
    ],
    "why": [
-    "add areamodel: 57 ÷ 3 built in chunks of 3 (partial quotients), the same idea as the flexible partition",
+    "add areamodel: 57 ÷ 3 built in chunks of 3 (partial quotients), the same idea as the different ways to break apart",
     "add multchart: 27 in the 3 column (9 × 3)"
    ],
    "by": "helper"
@@ -52136,7 +52136,7 @@
     }
    ],
    "why": [
-    "add areamodel: 75 ÷ 5 built in chunks of 5 (partial quotients), the same idea as the flexible partition",
+    "add areamodel: 75 ÷ 5 built in chunks of 5 (partial quotients), the same idea as the different ways to break apart",
     "add partwhole: 75 split into 50 and 25, both divide by 5"
    ],
    "by": "helper"
@@ -52183,7 +52183,7 @@
     }
    ],
    "why": [
-    "add areamodel: 92 ÷ 4 built in chunks of 4 (partial quotients), the same idea as the flexible partition",
+    "add areamodel: 92 ÷ 4 built in chunks of 4 (partial quotients), the same idea as the different ways to break apart",
     "add partwhole: 92 split into 80 and 12, both divide by 4"
    ],
    "by": "helper"
@@ -52229,7 +52229,7 @@
     }
    ],
    "why": [
-    "add areamodel: 75 ÷ 3 built in chunks of 3 (partial quotients), the same idea as the flexible partition (60 and 15, not 70 and 5)",
+    "add areamodel: 75 ÷ 3 built in chunks of 3 (partial quotients), the same idea as the different ways to break apart (60 and 15, not 70 and 5)",
     "add countingstick: count in 3s to 15 (Tier 2-3), 15 as ?"
    ],
    "by": "helper"
@@ -52238,7 +52238,7 @@
    "q": "exit[0]",
    "src": "tools",
    "ctx": [
-    "In this problem we partition and divide.",
+    "In this problem we break apart and divide.",
     "60 and 21 are multiples of 3. 20"
    ],
    "old": [
@@ -52278,7 +52278,7 @@
     }
    ],
    "why": [
-    "add areamodel: 81 ÷ 3 built in chunks of 3 (partial quotients), the same idea as the flexible partition",
+    "add areamodel: 81 ÷ 3 built in chunks of 3 (partial quotients), the same idea as the different ways to break apart",
     "add barmodel: 81 shared into 3 equal parts, each ? (27)"
    ],
    "by": "helper"
@@ -52287,7 +52287,7 @@
    "q": "exit[1]",
    "src": "tools",
    "ctx": [
-    "In this problem we explain the partition.",
+    "In this problem we explain the way to break apart.",
     "60 and 27 are both multiples of 3, so bo"
    ],
    "old": [
@@ -52553,7 +52553,7 @@
    "q": "youdo[2]",
    "src": "tools",
    "ctx": [
-    "In this problem we partition, then divide.",
+    "In this problem we break apart, then divide.",
     "86 is 80 and 6. 80"
    ],
    "old": [
@@ -54868,7 +54868,7 @@
    ],
    "why": [
     "add doublenumberline: 1 L lined up with '?' mL (1,000)",
-    "add jug: a 1 L jug marked in 100 mL steps, ten 100 mL cups fill it (Tier 2-3 'pour ten 100 mL cups')"
+    "add pitcher: a 1 L pitcher marked in 100 mL steps, ten 100 mL cups fill it (Tier 2-3 'pour ten 100 mL cups')"
    ],
    "by": "helper"
   },
@@ -55146,7 +55146,7 @@
    ],
    "why": [
     "add doublenumberline: 1 L lined up with '?' mL (1,000, not 100)",
-    "add jug: 100 mL in a 1 L jug is only 1 small step, so 100 mL is not 1 L (Tier 2-3 'pour one 100 mL cup')"
+    "add pitcher: 100 mL in a 1 L pitcher is only 1 small step, so 100 mL is not 1 L (Tier 2-3 'pour one 100 mL cup')"
    ],
    "by": "helper"
   },
@@ -57776,7 +57776,7 @@
    "q": "ido[2]",
    "src": "tools",
    "ctx": [
-    "In this problem we partition 52 mm into cm and mm."
+    "In this problem we break apart 52 mm into cm and mm."
    ],
    "old": [
     {
@@ -58796,7 +58796,7 @@
    "q": "ido[2]",
    "src": "tools",
    "ctx": [
-    "In this problem we partition 316 cm into m and cm."
+    "In this problem we break apart 316 cm into m and cm."
    ],
    "old": [
     {
@@ -63806,7 +63806,7 @@
    ],
    "why": [
     "add paperfold: fold a strip into 4 and count the parts (the Gate)",
-    "add partition: 3 cut lines make 4 equal parts, count the parts not the lines"
+    "add break apart: 3 cut lines make 4 equal parts, count the parts not the lines"
    ],
    "by": "helper"
   },
@@ -63912,7 +63912,7 @@
    "q": "wedo[1]",
    "src": "tools",
    "ctx": [
-    "In this problem we read a jug.",
+    "In this problem we read a pitcher.",
     "The top line is 1 liter, cut into 4 equa"
    ],
    "old": [
@@ -64109,7 +64109,7 @@
    "q": "youdo[2]",
    "src": "tools",
    "ctx": [
-    "In this problem we read a jug in thirds.",
+    "In this problem we read a pitcher in thirds.",
     "1 liter in 3 equal parts"
    ],
    "old": [
@@ -64350,7 +64350,7 @@
    ],
    "why": [
     "add fractionbar: two 1-liter wholes each in 2 parts with 1 shaded: both are 1 half",
-    "add numberline: 0 to 1 in halves, both jugs read 1/2"
+    "add numberline: 0 to 1 in halves, both pitchers read 1/2"
    ],
    "by": "helper"
   },
@@ -64569,7 +64569,7 @@
    ],
    "why": [
     "add paperfold: fold a strip into 5 first (the Gate) and count the parts",
-    "add partition: 5 equal parts made by 4 lines; count the spaces"
+    "add break apart: 5 equal parts made by 4 lines; count the spaces"
    ],
    "by": "helper"
   },
@@ -65057,7 +65057,7 @@
     }
    ],
    "why": [
-    "add partition: 6 equal parts made by 5 cut lines"
+    "add break apart: 6 equal parts made by 5 cut lines"
    ],
    "by": "helper"
   },
@@ -65310,7 +65310,7 @@
    "why": [
     "add numberline (from other_tools): 0 to 1 in 5 parts",
     "add fractionbar (from other_tools): 5 equal parts",
-    "add partition: 5 equal parts need 4 cut lines"
+    "add break apart: 5 equal parts need 4 cut lines"
    ],
    "by": "helper"
   }
@@ -70653,7 +70653,7 @@
     }
    ],
    "why": [
-    "add jug: 1 L jug filled to 1,000 mL",
+    "add pitcher: 1 L pitcher filled to 1,000 mL",
     "add doublenumberline: L over mL, 1 L = ? mL (1,000)"
    ],
    "by": "helper"
@@ -71009,7 +71009,7 @@
    "q": "wedo[2]",
    "src": "tools",
    "ctx": [
-    "In this problem we shade a jug.",
+    "In this problem we shade a pitcher.",
     "Each interval is 200 mL"
    ],
    "old": [
@@ -71380,7 +71380,7 @@
    "q": "youdo[5]",
    "src": "tools",
    "ctx": [
-    "In this problem we shade a jug.",
+    "In this problem we shade a pitcher.",
     "Each interval is 250 mL"
    ],
    "old": [
@@ -71429,7 +71429,7 @@
    "q": "youdo[7]",
    "src": "tools",
    "ctx": [
-    "In this problem we compare 2 jugs.",
+    "In this problem we compare 2 pitchers.",
     "A is 700 mL"
    ],
    "old": [
@@ -71513,7 +71513,7 @@
     }
    ],
    "why": [
-    "add jug (from other_tools): 750 mL, 4 intervals",
+    "add pitcher (from other_tools): 750 mL, 4 intervals",
     "add barmodel: 1,000 shared into 4, ? each (250)",
     "add countingstick: count in 250s, the 3rd mark ? (750)"
    ],
@@ -71565,7 +71565,7 @@
     }
    ],
    "why": [
-    "add jug (from other_tools): 1,200 mL",
+    "add pitcher (from other_tools): 1,200 mL",
     "add countingstick: from 1,000 count on 200, the 1st mark ? (1,200)",
     "add numberline: 0 to 2,000 mL in 200s, ? at 1,200"
    ],
@@ -71630,7 +71630,7 @@
     }
    ],
    "why": [
-    "add jug: a full 1 L jug whose top mark reads 1,000 mL (the Tier 2-3 labeled bottle)",
+    "add pitcher: a full 1 L pitcher whose top mark reads 1,000 mL (the Tier 2-3 labeled bottle)",
     "add doublenumberline: 1 L lined up with ? mL (1,000 hidden)"
    ],
    "by": "helper"
@@ -71739,7 +71739,7 @@
    ],
    "why": [
     "add countingstick: count in 50s, the 4th mark is ? (200)",
-    "add jug: a scale in 50s with water at 200 mL, counting 50, 100, 150, 200 up the marks"
+    "add pitcher: a scale in 50s with water at 200 mL, counting 50, 100, 150, 200 up the marks"
    ],
    "by": "helper"
   },
@@ -71789,7 +71789,7 @@
    ],
    "why": [
     "add barmodel: 1,000 mL shared into 10 parts, each ? (100)",
-    "add countingstick: 10 sections of 100 like the jug, mark 7 is ? (700)"
+    "add countingstick: 10 sections of 100 like the pitcher, mark 7 is ? (700)"
    ],
    "by": "helper"
   },
@@ -71845,7 +71845,7 @@
    ],
    "why": [
     "add barmodel: 1,000 mL shared into 4 parts, each ? (250)",
-    "add numberline: the jug scale laid flat in 250s, the water mark is ? (750)"
+    "add numberline: the pitcher scale laid flat in 250s, the water mark is ? (750)"
    ],
    "by": "helper"
   },
@@ -71891,7 +71891,7 @@
     }
    ],
    "why": [
-    "add numberline: 600 to 700 with the halfway tick, water at ? (650) (Tier 2-3)",
+    "add numberline: 600 to 700 with the halfway tick mark, water at ? (650) (Tier 2-3)",
     "add estimateline: place 650 halfway between 600 and 700, then check"
    ],
    "by": "helper"
@@ -71947,7 +71947,7 @@
    ],
    "why": [
     "add barmodel: 1,000 mL shared into 5 parts, each ? (200)",
-    "add numberline: the jug scale laid flat in 200s, the water mark is ? (600)"
+    "add numberline: the pitcher scale laid flat in 200s, the water mark is ? (600)"
    ],
    "by": "helper"
   },
@@ -72005,7 +72005,7 @@
    "q": "wedo[2]",
    "src": "tools",
    "ctx": [
-    "In this problem we shade a jug.",
+    "In this problem we shade a pitcher.",
     "Each interval is 100 mL. 300 mL is the 3"
    ],
    "old": [
@@ -72118,7 +72118,7 @@
    ],
    "why": [
     "add barmodel: 1,000 mL shared into 4 parts, each ? (250)",
-    "add numberline: the jug scale laid flat in 250s, the water mark is ? (500)"
+    "add numberline: the pitcher scale laid flat in 250s, the water mark is ? (500)"
    ],
    "by": "helper"
   },
@@ -72172,8 +72172,8 @@
     }
    ],
    "why": [
-    "add countingstick: 10 sections of 100 like the jug, mark 3 is ? (300)",
-    "add numberline: the jug scale laid flat in 100s, the water mark is ? (300)"
+    "add countingstick: 10 sections of 100 like the pitcher, mark 3 is ? (300)",
+    "add numberline: the pitcher scale laid flat in 100s, the water mark is ? (300)"
    ],
    "by": "helper"
   },
@@ -72351,7 +72351,7 @@
    ],
    "why": [
     "add barmodel: 1,000 mL shared into 4 parts, each ? (250)",
-    "add numberline: the jug scale laid flat in 250s, the water mark is ? (500)"
+    "add numberline: the pitcher scale laid flat in 250s, the water mark is ? (500)"
    ],
    "by": "helper"
   },
@@ -72508,7 +72508,7 @@
     }
    ],
    "why": [
-    "add numberline: 400 to 600 with the middle tick, water at ? (500) (Tier 2-3)",
+    "add numberline: 400 to 600 with the middle tick mark, water at ? (500) (Tier 2-3)",
     "add estimateline: place 500 halfway between 400 and 600"
    ],
    "by": "helper"
@@ -72624,7 +72624,7 @@
     }
    ],
    "why": [
-    "add jug (from other_tools): 100 mL scale at the 4th mark",
+    "add pitcher (from other_tools): 100 mL scale at the 4th mark",
     "add numberline (from other_tools, answer now hidden): the scale laid flat, ? at 400",
     "add countingstick: count in 100s, the 4th mark is ? (400)"
    ],
@@ -72662,7 +72662,7 @@
     }
    ],
    "why": [
-    "add jug (from other_tools): 200 mL scale in 20s, water between 60 and 80",
+    "add pitcher (from other_tools): 200 mL scale in 20s, water between 60 and 80",
     "add numberline (from other_tools, answer now hidden): halfway between 60 and 80 is ?",
     "add estimateline: place 70 halfway between 60 and 80"
    ],
@@ -73643,7 +73643,7 @@
    "q": "warm2",
    "src": "tools",
    "ctx": [
-    "In this box we read the jug.",
+    "In this box we read the pitcher.",
     "Read the number at the top of the water."
    ],
    "old": [
@@ -74119,7 +74119,7 @@
    ],
    "why": [
     "add estimateline: place 650 halfway between 600 and 700, then check",
-    "add numberline: 600 to 700 with the middle tick to find before drawing"
+    "add numberline: 600 to 700 with the middle tick mark to find before drawing"
    ],
    "by": "helper"
   },
@@ -74296,7 +74296,7 @@
     }
    ],
    "why": [
-    "add numberline: 400 to 500 with the middle tick, ? at 450 (Tier 2-3)",
+    "add numberline: 400 to 500 with the middle tick mark, ? at 450 (Tier 2-3)",
     "add estimateline: place 450 halfway between 400 and 500"
    ],
    "by": "helper"
@@ -77307,7 +77307,7 @@
    "q": "prereq[1]",
    "src": "tools",
    "ctx": [
-    "In this problem we partition 24."
+    "In this problem we break apart 24."
    ],
    "old": [
     {
@@ -77717,7 +77717,7 @@
    "q": "exit[0]",
    "src": "none",
    "ctx": [
-    "In this problem we partition 23."
+    "In this problem we break apart 23."
    ],
    "old": [],
    "new": [
@@ -78061,7 +78061,7 @@
    "q": "wedo[2]",
    "src": "tools",
    "ctx": [
-    "In this problem we use a partition tree.",
+    "In this problem we use a break-apart tree.",
     "4 groups of 14 is 4 groups of 10 and 4 g"
    ],
    "old": [
@@ -85180,7 +85180,7 @@
     }
    ],
    "why": [
-    "add shapehunt: sort cylinders (tin, drum) from a cone (party hat)"
+    "add shapehunt: sort cylinders (can, drum) from a cone (party hat)"
    ],
    "by": "helper"
   },
@@ -85330,7 +85330,7 @@
     }
    ],
    "why": [
-    "add pictogram: the same toys data as pictures, find Noor's row"
+    "add picture graph: the same toys data as pictures, find Noor's row"
    ],
    "by": "helper"
   },
@@ -87488,7 +87488,7 @@
     }
    ],
    "why": [
-    "add partition: half way around = half past; hour hand half way"
+    "add break apart: half way around = half past; hour hand half way"
    ],
    "by": "helper"
   },
@@ -90960,7 +90960,7 @@
    "q": "youdo[6]",
    "src": "tools",
    "ctx": [
-    "In this problem Amna watches a film, then does homework.",
+    "In this problem Amna watches a movie, then does homework.",
     "Two steps"
    ],
    "old": [
@@ -91017,7 +91017,7 @@
     }
    ],
    "why": [
-    "add numberline: minutes from 3:30, film 90 then homework to 150 (6:00)"
+    "add numberline: minutes from 3:30, movie 90 then homework to 150 (6:00)"
    ],
    "by": "helper"
   },
@@ -96139,7 +96139,7 @@
     }
    ],
    "why": [
-    "add partition: 3 unequal parts beside 3 equal parts, with the Equal? check",
+    "add break apart: 3 unequal parts beside 3 equal parts, with the Equal? check",
     "add fractionbar (from other_tools): 3 equal parts to compare against",
     "add paperfold: fold a strip into 3 equal parts (the gate: fold paper strips first)"
    ],
@@ -96260,7 +96260,7 @@
     }
    ],
    "why": [
-    "add partition: 4 equal parts beside a 4 unequal parts non-example (like B)",
+    "add break apart: 4 equal parts beside a 4 unequal parts non-example (like B)",
     "add paperfold: a square folded half then half: 4 equal parts"
    ],
    "by": "helper"
@@ -96292,7 +96292,7 @@
     }
    ],
    "why": [
-    "add partition: 3 unequal parts beside 3 equal parts, with the Equal? check",
+    "add break apart: 3 unequal parts beside 3 equal parts, with the Equal? check",
     "add fractionbar (from other_tools): real thirds to compare with Tiny's parts",
     "add paperfold: fold a strip into 3 equal parts to lay over the parts"
    ],
@@ -99387,7 +99387,7 @@
     }
    ],
    "why": [
-    "add shapes2d (other_tools): the square, tick each side",
+    "add shapes2d (other_tools): the square, check off each side",
     "add geoboard: 4 by 4 square, perimeter tap-to-show",
     "add barmodel: 4 sides of 4, total ?"
    ],
@@ -100644,7 +100644,7 @@
    "q": "wedo[2]",
    "src": "tools",
    "ctx": [
-    "In this problem we partition a fraction to jump to the next",
+    "In this problem we break apart a fraction to jump to the next",
     "1 and 4 sevenths needs 3 sevenths to rea"
    ],
    "old": [
@@ -111795,7 +111795,7 @@
    "q": "prereq[2]",
    "src": "tools",
    "ctx": [
-    "In this problem we partition 73."
+    "In this problem we break apart 73."
    ],
    "old": [
     {
@@ -112613,7 +112613,7 @@
    "q": "prereq[2]",
    "src": "tools",
    "ctx": [
-    "In this problem we partition 844."
+    "In this problem we break apart 844."
    ],
    "old": [
     {
@@ -123794,7 +123794,7 @@
    "src": "tools",
    "ctx": [
     "In this problem we use Saad",
-    "Saad partitions, multiplies each part, t"
+    "Saad breaks apart, multiplies each part, t"
    ],
    "old": [
     {
@@ -123928,7 +123928,7 @@
    "src": "tools",
    "ctx": [
     "In this problem we find 31",
-    "Partition 31"
+    "Break apart 31"
    ],
    "old": [
     {
@@ -123976,7 +123976,7 @@
    "src": "tools",
    "ctx": [
     "In this problem we find 36",
-    "Partition 36"
+    "Break apart 36"
    ],
    "old": [
     {
@@ -124071,7 +124071,7 @@
    "src": "tools",
    "ctx": [
     "In this problem we find 28",
-    "Partition 28"
+    "Break apart 28"
    ],
    "old": [
     {
@@ -126945,7 +126945,7 @@
     }
    ],
    "why": [
-    "add partition: octagon cut from the center at each corner: the 4 corner-to-corner lines"
+    "add break apart: octagon cut from the center at each corner: the 4 corner-to-corner lines"
    ],
    "by": "helper"
   }
@@ -127329,7 +127329,7 @@
    "q": "ido[1]",
    "src": "best",
    "ctx": [
-    "In this problem we read the liquid volume in a jug.",
+    "In this problem we read the liquid volume in a pitcher.",
     "The labels go up in 200s with lines betw"
    ],
    "old": [
@@ -135473,7 +135473,7 @@
    "q": "youdo[7]",
    "src": "tools",
    "ctx": [
-    "In this problem we partition 2 and 5 eighths in three ways."
+    "In this problem we break apart 2 and 5 eighths in three ways."
    ],
    "old": [
     {
@@ -135512,7 +135512,7 @@
     }
    ],
    "why": [
-    "add partwhole: 2 5/8 with 2 open parts to try each partition"
+    "add partwhole: 2 5/8 with 2 open parts to try each way to break apart"
    ],
    "by": "helper"
   },
@@ -141493,7 +141493,7 @@
     }
    ],
    "why": [
-    "add arrowcards: 59 pulled apart into 50 + 9, the partition the text uses (L + IX)"
+    "add arrowcards: 59 pulled apart into 50 + 9, the way to break apart the text uses (L + IX)"
    ],
    "by": "helper"
   },
@@ -145141,7 +145141,7 @@
    "src": "tools",
    "ctx": [
     "In this problem we subtract 5 sixths from 4 and 2 sixths on",
-    "Partition 5 sixths into 2 sixths and 3 s"
+    "Break apart 5 sixths into 2 sixths and 3 s"
    ],
    "old": [
     {
@@ -148166,7 +148166,7 @@
    "src": "tools",
    "ctx": [
     "In this problem we count on in 1,000s on a number track.",
-    "Count forwards in 1,000s."
+    "Count forward in 1,000s."
    ],
    "old": [
     {
@@ -148585,7 +148585,7 @@
    "src": "tools",
    "ctx": [
     "In this problem we count on in 1,000s.",
-    "Count forwards in 1,000s."
+    "Count forward in 1,000s."
    ],
    "old": [
     {
@@ -151865,7 +151865,7 @@
    "q": "prereq[2]",
    "src": "best",
    "ctx": [
-    "In this problem we partition.",
+    "In this problem we break apart.",
     "0.5 is 0.2 and 0.3."
    ],
    "old": [
@@ -152820,7 +152820,7 @@
    "q": "ido[2]",
    "src": "best",
    "ctx": [
-    "In this problem we find a journey time."
+    "In this problem we find a trip time."
    ],
    "old": [
     {
@@ -156166,7 +156166,7 @@
    "q": "wedo[1]",
    "src": "tools",
    "ctx": [
-    "In this problem we compare 2 cuboids."
+    "In this problem we compare 2 rectangular prisms."
    ],
    "old": [
     {
@@ -156422,7 +156422,7 @@
    "q": "youdo[5]",
    "src": "tools",
    "ctx": [
-    "In this problem we compare 2 cuboids."
+    "In this problem we compare 2 rectangular prisms."
    ],
    "old": [
     {
@@ -156819,7 +156819,7 @@
     }
    ],
    "why": [
-    "add barmodel (from other_tools): 85 split into groups of 5 for the backwards step, 17"
+    "add barmodel (from other_tools): 85 split into groups of 5 for the backward step, 17"
    ],
    "by": "helper"
   }
@@ -160924,7 +160924,7 @@
    "q": "wedo[0]",
    "src": "best",
    "ctx": [
-    "In this problem we partition 0.83.",
+    "In this problem we break apart 0.83.",
     "0.83 is 8 tenths and 3 hundredths"
    ],
    "old": [
@@ -163187,7 +163187,7 @@
    "q": "prereq[0]",
    "src": "best",
    "ctx": [
-    "In this problem we partition a decimal.",
+    "In this problem we break apart a decimal.",
     "2.3 is 2 ones and 3 tenths"
    ],
    "old": [
@@ -163631,7 +163631,7 @@
    "q": "youdo[7]",
    "src": "best",
    "ctx": [
-    "In this problem we partition 4.27."
+    "In this problem we break apart 4.27."
    ],
    "old": [
     {
@@ -164394,7 +164394,7 @@
     }
    ],
    "why": [
-    "add jug: 1 L bottle as 1,000 mL with 200 mL marks; take 3 glasses of 200 off"
+    "add pitcher: 1 L bottle as 1,000 mL with 200 mL marks; take 3 glasses of 200 off"
    ],
    "by": "helper"
   }
@@ -165126,7 +165126,7 @@
     }
    ],
    "why": [
-    "add equalgroups: bucket = 3 jugs of 1,000 cm³, total ?"
+    "add equalgroups: bucket = 3 pitchers of 1,000 cm³, total ?"
    ],
    "by": "helper"
   },
@@ -167795,7 +167795,7 @@
    "src": "best",
    "ctx": [
     "In this problem we estimate a capacity.",
-    "A cup holds about a quarter of a 1 L jug"
+    "A cup holds about a quarter of a 1 L pitcher"
    ],
    "old": [
     {
@@ -167885,7 +167885,7 @@
     },
     {
      "k": "barbuilder",
-     "story": "A jug has 2 L of juice. Ali pours 3 glasses. Each glass holds 300 mL. Find how much juice is left.",
+     "story": "A pitcher has 2 L of juice. Ali pours 3 glasses. Each glass holds 300 mL. Find how much juice is left.",
      "target": {
       "mode": "partwhole",
       "whole": 2000,
@@ -167914,7 +167914,7 @@
     },
     {
      "k": "barbuilder",
-     "story": "A jug has 2 L of juice. Ali pours 3 glasses. Each glass holds 300 mL. Find how much juice is left.",
+     "story": "A pitcher has 2 L of juice. Ali pours 3 glasses. Each glass holds 300 mL. Find how much juice is left.",
      "target": {
       "mode": "partwhole",
       "whole": 2000,
@@ -173788,7 +173788,7 @@
     }
    ],
    "why": [
-    "add functionmachine: ? ÷ 10 = 4.32, run it backwards (Tier 2-3 step)"
+    "add functionmachine: ? ÷ 10 = 4.32, run it backward (Tier 2-3 step)"
    ],
    "by": "helper"
   },
@@ -173796,7 +173796,7 @@
    "q": "youdo[6]",
    "src": "best",
    "ctx": [
-    "In this problem we work backwards through 2 steps."
+    "In this problem we work backward through 2 steps."
    ],
    "old": [
     {
@@ -173851,7 +173851,7 @@
     }
    ],
    "why": [
-    "add functionmachine: the 2-step machine ending at 37.2, undo backwards"
+    "add functionmachine: the 2-step machine ending at 37.2, undo backward"
    ],
    "by": "helper"
   }
@@ -174139,7 +174139,7 @@
    "q": "wedo[2]",
    "src": "best",
    "ctx": [
-    "In this problem we partition 2,607.",
+    "In this problem we break apart 2,607.",
     "2,607 is 2 thousands, 6 hundreds, 0 tens"
    ],
    "old": [
@@ -174593,7 +174593,7 @@
    "q": "wedo[4]",
    "src": "best",
    "ctx": [
-    "In this problem we partition 124,306.",
+    "In this problem we break apart 124,306.",
     "1 hundred thousand, 2 ten thousands, 4 t"
    ],
    "old": [
@@ -175949,7 +175949,7 @@
     }
    ],
    "why": [
-    "add numberline: a thirtieths line with 3/5 = 18/30 and 9/10 = 27/30 marked; every 2 ticks is a fifteenth, so 10/15 to 13/15 sit between (the lesson's step 2)"
+    "add numberline: a thirtieths line with 3/5 = 18/30 and 9/10 = 27/30 marked; every 2 tick marks is a fifteenth, so 10/15 to 13/15 sit between (the lesson's step 2)"
    ],
    "by": "helper"
   },
@@ -176445,7 +176445,7 @@
    "q": "exit[1]",
    "src": "best",
    "ctx": [
-    "In this problem we work backwards."
+    "In this problem we work backward."
    ],
    "old": [
     {
@@ -187212,7 +187212,7 @@
    "q": "wedo[3]",
    "src": "tools",
    "ctx": [
-    "In this problem we work backwards.",
+    "In this problem we work backward.",
     "To undo 5 right and 2 up, go 5 left and"
    ],
    "old": [
@@ -189698,7 +189698,7 @@
    "src": "best",
    "ctx": [
     "In this problem we find the input. We undo the last box firs",
-    "Run backwards"
+    "Run backward"
    ],
    "old": [
     {
@@ -189769,7 +189769,7 @@
    "src": "best",
    "ctx": [
     "In this problem we find the input. We undo",
-    "Backwards with"
+    "Backward with"
    ],
    "old": [
     {
@@ -191839,7 +191839,7 @@
    "q": "warm3",
    "src": "tools",
    "ctx": [
-    "In this box we find the volume of a cuboid.",
+    "In this box we find the volume of a rectangular prism.",
     "Volume counts cubes"
    ],
    "old": [
@@ -195392,7 +195392,7 @@
    "q": "warm2",
    "src": "tools",
    "ctx": [
-    "We find a vertically opposite angle.",
+    "We find a vertical angle.",
     "Each angle and its neighbor make a strai"
    ],
    "old": [
@@ -195441,7 +195441,7 @@
    "q": "warm3",
    "src": "tools",
    "ctx": [
-    "We find the volume of a cuboid.",
+    "We find the volume of a rectangular prism.",
     "Volume counts the cubes inside"
    ],
    "old": [
@@ -209476,7 +209476,7 @@
    "src": "best",
    "ctx": [
     "In this problem we find a missing numerator.",
-    "Work backwards"
+    "Work backward"
    ],
    "old": [
     {
@@ -210345,7 +210345,7 @@
     }
    ],
    "why": [
-    "add sorter: the word cards sorted into metric and imperial (the Tier 2-3 step); the third word is not in the note"
+    "add sorter: the word cards sorted into metric and customary (the Tier 2-3 step); the third word is not in the note"
    ],
    "by": "helper"
   },
@@ -210414,7 +210414,7 @@
     }
    ],
    "why": [
-    "add sorter: the 6 units sorted into metric and imperial (Tier 2-3 word cards)"
+    "add sorter: the 6 units sorted into metric and customary (Tier 2-3 word cards)"
    ],
    "by": "helper"
   },
@@ -216140,7 +216140,7 @@
    "q": "youdo[4]",
    "src": "tools",
    "ctx": [
-    "In this problem a lift goes down."
+    "In this problem an elevator goes down."
    ],
    "old": [
     {
@@ -218204,7 +218204,7 @@
    "q": "youdo[3]",
    "src": "best",
    "ctx": [
-    "In this problem we partition."
+    "In this problem we break apart."
    ],
    "old": [
     {
@@ -218386,7 +218386,7 @@
    "q": "youdo[3]",
    "src": "best",
    "ctx": [
-    "In this problem we complete partitions."
+    "In this problem we complete ways to break apart."
    ],
    "old": [
     {
@@ -228580,7 +228580,7 @@
    "q": "wedo[3]",
    "src": "tools",
    "ctx": [
-    "In this problem we run a machine backwards.",
+    "In this problem we run a machine backward.",
     "The input"
    ],
    "old": [
@@ -228724,7 +228724,7 @@
     }
    ],
    "why": [
-    "add functionmachine: m − 4 = 10, run it backwards with + 4",
+    "add functionmachine: m − 4 = 10, run it backward with + 4",
     "add equationbalance: m balances 10 + 4 (no minus sign, the inverse form)"
    ],
    "by": "helper"
@@ -228773,7 +228773,7 @@
     }
    ],
    "why": [
-    "add functionmachine: p − 6 = 12 backwards",
+    "add functionmachine: p − 6 = 12 backward",
     "add equationbalance: 12 + 6 balances p (= works both ways)"
    ],
    "by": "helper"
@@ -228822,7 +228822,7 @@
    "why": [
     "add barmodel (other_tools): x is the whole of 20 and 8",
     "add numberline (other_tools): 20 + 8 = 28",
-    "add functionmachine: x − 8 = 20 backwards with + 8"
+    "add functionmachine: x − 8 = 20 backward with + 8"
    ],
    "by": "helper"
   },
@@ -228921,7 +228921,7 @@
     }
    ],
    "why": [
-    "add functionmachine: d − 9 = 23 backwards",
+    "add functionmachine: d − 9 = 23 backward",
     "add equationbalance: d balances 23 + 9"
    ],
    "by": "helper"
@@ -229416,7 +229416,7 @@
     }
    ],
    "why": [
-    "add functionmachine: 3b + 10 = 46 backwards"
+    "add functionmachine: 3b + 10 = 46 backward"
    ],
    "by": "helper"
   },
@@ -229461,7 +229461,7 @@
     }
    ],
    "why": [
-    "add functionmachine: 2a + 9 = 21 backwards"
+    "add functionmachine: 2a + 9 = 21 backward"
    ],
    "by": "helper"
   },
@@ -229554,7 +229554,7 @@
    ],
    "why": [
     "add barmodel: perimeter 40 = 2 widths (10) + 2 lengths (hidden 30)",
-    "add functionmachine: length 2x + 1 = 15 backwards"
+    "add functionmachine: length 2x + 1 = 15 backward"
    ],
    "by": "helper"
   },
@@ -229600,7 +229600,7 @@
     }
    ],
    "why": [
-    "add functionmachine: 2y + 3 = 25 backwards"
+    "add functionmachine: 2y + 3 = 25 backward"
    ],
    "by": "helper"
   }
@@ -229702,7 +229702,7 @@
    "old": [
     {
      "k": "barbuilder",
-     "story": "A coach has 55 seats. A minibus has 17 seats. A school books 6 coaches and 8 minibuses. 431 people go. How many spare seats?",
+     "story": "A bus has 55 seats. A van has 17 seats. A school books 6 buses and 8 vans. 431 people go. How many spare seats?",
      "target": {
       "mode": "equal",
       "groups": 6,
@@ -229710,7 +229710,7 @@
       "total": "?",
       "unit": "seats",
       "answer": 330,
-      "label": "Step 1: coach seats",
+      "label": "Step 1: bus seats",
       "k": "barmodel"
      }
     },
@@ -229722,13 +229722,13 @@
      "total": "?",
      "unit": "seats",
      "answer": 330,
-     "label": "Step 1: coach seats"
+     "label": "Step 1: bus seats"
     }
    ],
    "new": [
     {
      "k": "barbuilder",
-     "story": "A coach has 55 seats. A minibus has 17 seats. A school books 6 coaches and 8 minibuses. 431 people go. How many spare seats?",
+     "story": "A bus has 55 seats. A van has 17 seats. A school books 6 buses and 8 vans. 431 people go. How many spare seats?",
      "target": {
       "mode": "equal",
       "groups": 6,
@@ -229736,7 +229736,7 @@
       "total": "?",
       "unit": "seats",
       "answer": 330,
-      "label": "Step 1: coach seats",
+      "label": "Step 1: bus seats",
       "k": "barmodel"
      }
     },
@@ -229748,7 +229748,7 @@
      "total": "?",
      "unit": "seats",
      "answer": 330,
-     "label": "Step 1: coach seats"
+     "label": "Step 1: bus seats"
     },
     {
      "k": "areamodel",
@@ -230156,7 +230156,7 @@
       "groups": 16,
       "each": 12,
       "total": "?",
-      "unit": "sweets",
+      "unit": "candies",
       "answer": 192,
       "label": "Step 1: 16 bags",
       "k": "barmodel"
@@ -230168,7 +230168,7 @@
      "groups": 16,
      "each": 12,
      "total": "?",
-     "unit": "sweets",
+     "unit": "candies",
      "answer": 192,
      "label": "Step 1: 16 bags"
     }
@@ -230182,7 +230182,7 @@
       "groups": 16,
       "each": 12,
       "total": "?",
-      "unit": "sweets",
+      "unit": "candies",
       "answer": 192,
       "label": "Step 1: 16 bags",
       "k": "barmodel"
@@ -230194,7 +230194,7 @@
      "groups": 16,
      "each": 12,
      "total": "?",
-     "unit": "sweets",
+     "unit": "candies",
      "answer": 192,
      "label": "Step 1: 16 bags"
     },
@@ -231000,7 +231000,7 @@
     }
    ],
    "why": [
-    "add functionmachine: ? → × 3 → + 2 → 32, work backwards",
+    "add functionmachine: ? → × 3 → + 2 → 32, work backward",
     "add equalgroups: 30 in 3 equal groups, each ?"
    ],
    "by": "helper"
@@ -235763,7 +235763,7 @@
    "q": "warm3",
    "src": "tools",
    "ctx": [
-    "In this box we find the volume of a cuboid.",
+    "In this box we find the volume of a rectangular prism.",
     "One layer is 6"
    ],
    "old": [
@@ -235857,7 +235857,7 @@
    "src": "tools",
    "ctx": [
     "In this problem the 2 a angles add to 140",
-    "Vertically opposite angles are equal, so"
+    "Vertical angles are equal, so"
    ],
    "old": [
     {
@@ -236942,7 +236942,7 @@
    "q": "warm4",
    "src": "best",
    "ctx": [
-    "In this box we count forwards from 47.",
+    "In this box we count forward from 47.",
     "After 49 we start a new ten"
    ],
    "old": [
@@ -237176,8 +237176,8 @@
    "q": "warm2",
    "src": "best",
    "ctx": [
-    "In this box we find how many cups fill the jug.",
-    "We measure the jug with cups"
+    "In this box we find how many cups fill the pitcher.",
+    "We measure the pitcher with cups"
    ],
    "old": [
     {
@@ -237237,7 +237237,7 @@
     }
    ],
    "why": [
-    "add pourfill: pour cups into the jug and count 3 to fill it"
+    "add pourfill: pour cups into the pitcher and count 3 to fill it"
    ],
    "by": "helper"
   }
@@ -237247,8 +237247,8 @@
    "q": "warm3",
    "src": "best",
    "ctx": [
-    "How many cups fill the jug?",
-    "We measure how much a jug holds by count"
+    "How many cups fill the pitcher?",
+    "We measure how much a pitcher holds by count"
    ],
    "old": [
     {
@@ -237310,7 +237310,7 @@
     }
    ],
    "why": [
-    "add pourfill: pour cups into the jug and count 4 to fill it"
+    "add pourfill: pour cups into the pitcher and count 4 to fill it"
    ],
    "by": "helper"
   }
@@ -242034,7 +242034,7 @@
     }
    ],
    "why": [
-    "add shapehunt: find the cube (like a dice) among a sphere and a cone"
+    "add shapehunt: find the cube (like a die) among a sphere and a cone"
    ],
    "by": "helper"
   }
@@ -243629,7 +243629,7 @@
     }
    ],
    "why": [
-    "add shapehunt: ball and orange (round all over) vs tin and drum"
+    "add shapehunt: ball and orange (round all over) vs can and drum"
    ],
    "by": "helper"
   },
@@ -243929,7 +243929,7 @@
     }
    ],
    "why": [
-    "add sorter: all faces squares or not, to pick the cube from the cuboid"
+    "add sorter: all faces squares or not, to pick the cube from the rectangular prism"
    ],
    "by": "helper"
   },
@@ -246003,7 +246003,7 @@
       "cylinder",
       "sphere",
       "sphere",
-      "cuboid",
+      "rectangular prism",
       "cone"
      ]
     }
@@ -246405,7 +246405,7 @@
    "q": "youdo[3]",
    "src": "best",
    "ctx": [
-    "In this problem we draw a cuboid from our classroom."
+    "In this problem we draw a rectangular prism from our classroom."
    ],
    "old": [
     {
@@ -246470,18 +246470,18 @@
      ],
      "groups": [
       "cuboid",
-      "not a cuboid"
+      "not a rectangular prism"
      ],
      "answers": [
-      "cuboid",
-      "cuboid",
-      "cuboid",
-      "not a cuboid"
+      "rectangular prism",
+      "rectangular prism",
+      "rectangular prism",
+      "not a rectangular prism"
      ]
     }
    ],
    "why": [
-    "add sorter: things with flat faces like a box are cuboids"
+    "add sorter: things with flat faces like a box are rectangular prisms"
    ],
    "by": "helper"
   }
@@ -251133,7 +251133,7 @@
    "src": "best",
    "ctx": [
     "In this box we find the best shape for the bottom.",
-    "A cuboid has flat faces, so other shapes"
+    "A rectangular prism has flat faces, so other shapes"
    ],
    "old": [
     {
@@ -251191,8 +251191,8 @@
     }
    ],
    "why": [
-    "add sorter: cone and cuboid into flat top to stack on / point on top",
-    "add shapehunt: the cuboid is a box, the cone a party hat, so students link the shapes to real things to stack"
+    "add sorter: cone and rectangular prism into flat top to stack on / point on top",
+    "add shapehunt: the rectangular prism is a box, the cone a party hat, so students link the shapes to real things to stack"
    ],
    "by": "helper"
   }
@@ -257012,7 +257012,7 @@
     }
    ],
    "why": [
-    "add pour: the cups from the picture to pour and check which is full (levels copied from the row's jug set-up)"
+    "add pour: the cups from the picture to pour and check which is full (levels copied from the row's pitcher set-up)"
    ],
    "by": "helper"
   }
@@ -257079,7 +257079,7 @@
     }
    ],
    "why": [
-    "add pour: the cups from the picture to pour and check which is full (levels copied from the row's jug set-up)"
+    "add pour: the cups from the picture to pour and check which is full (levels copied from the row's pitcher set-up)"
    ],
    "by": "helper"
   }
@@ -257146,7 +257146,7 @@
     }
    ],
    "why": [
-    "add pour: the cups from the picture to pour and check which is empty (levels copied from the row's jug set-up)"
+    "add pour: the cups from the picture to pour and check which is empty (levels copied from the row's pitcher set-up)"
    ],
    "by": "helper"
   },
@@ -257532,7 +257532,7 @@
     }
    ],
    "why": [
-    "add pour: the cups from the picture to pour and check which is empty (levels copied from the row's jug set-up)"
+    "add pour: the cups from the picture to pour and check which is empty (levels copied from the row's pitcher set-up)"
    ],
    "by": "helper"
   },
@@ -257674,7 +257674,7 @@
     }
    ],
    "why": [
-    "add shapehunt: everyday cube, cylinder and cone (dice, tin, party hat) to sort; the cube has flat faces"
+    "add shapehunt: everyday cube, cylinder and cone (dice, can, party hat) to sort; the cube has flat faces"
    ],
    "by": "helper"
   },
@@ -257823,7 +257823,7 @@
     }
    ],
    "why": [
-    "add shapehunt: the tin and the box from the problem with the cylinder and cuboid drawn over them"
+    "add shapehunt: the can and the box from the problem with the cylinder and rectangular prism drawn over them"
    ],
    "by": "helper"
   }
@@ -258350,7 +258350,7 @@
     }
    ],
    "why": [
-    "add shapehunt: a tin and a drum are cylinders: 2 circle faces and a curved side"
+    "add shapehunt: a can and a drum are cylinders: 2 circle faces and a curved side"
    ],
    "by": "helper"
   },
@@ -263385,7 +263385,7 @@
     }
    ],
    "why": [
-    "add shapehunt: the ball and the box into sphere / cuboid hoops"
+    "add shapehunt: the ball and the box into sphere / rectangular prism hoops"
    ],
    "by": "helper"
   },
@@ -263593,7 +263593,7 @@
     }
    ],
    "why": [
-    "add shapehunt: tin and drum are cylinders, flat faces lit"
+    "add shapehunt: can and drum are cylinders, flat faces lit"
    ],
    "by": "helper"
   },
@@ -263729,7 +263729,7 @@
     }
    ],
    "why": [
-    "add shapehunt: tin, party hat, dice, drum: find the cylinders"
+    "add shapehunt: can, party hat, dice, drum: find the cylinders"
    ],
    "by": "helper"
   },
@@ -263941,7 +263941,7 @@
     }
    ],
    "why": [
-    "add shapehunt: can (tin), ball, box into cylinder, sphere, cuboid hoops"
+    "add shapehunt: can (can), ball, box into cylinder, sphere, rectangular prism hoops"
    ],
    "by": "helper"
   },
@@ -264304,7 +264304,7 @@
     }
    ],
    "why": [
-    "add pour: full cup poured into the jug, jug not full: the jug holds more"
+    "add pour: full cup poured into the pitcher, pitcher not full: the pitcher holds more"
    ],
    "by": "helper"
   },
@@ -266390,7 +266390,7 @@
     }
    ],
    "why": [
-    "add pour: 3 cups (almost full, empty, half full, as the first jug set-up); ask empty: find the cup with no water (levels are fractions full)"
+    "add pour: 3 cups (almost full, empty, half full, as the first pitcher set-up); ask empty: find the cup with no water (levels are fractions full)"
    ],
    "by": "helper"
   }
@@ -266673,7 +266673,7 @@
     }
    ],
    "why": [
-    "add shapehunt: dice, tin, ball to the cube, cylinder, sphere hoops; find the cylinder (like a tin)"
+    "add shapehunt: dice, can, ball to the cube, cylinder, sphere hoops; find the cylinder (like a can)"
    ],
    "by": "helper"
   },
@@ -266807,7 +266807,7 @@
     }
    ],
    "why": [
-    "add shapehunt: a tin and a cereal box; find the cuboid, the box with all flat faces"
+    "add shapehunt: a can and a cereal box; find the rectangular prism, the box with all flat faces"
    ],
    "by": "helper"
   },
@@ -266877,7 +266877,7 @@
     }
    ],
    "why": [
-    "add shapehunt: ball, party hat, tin, real things with curved surfaces that roll, matched to sphere, cone, cylinder"
+    "add shapehunt: ball, party hat, can, real things with curved surfaces that roll, matched to sphere, cone, cylinder"
    ],
    "by": "helper"
   },
@@ -266886,7 +266886,7 @@
    "src": "best",
    "ctx": [
     "In this problem we look at shapes with flat faces.",
-    "A cube, a cuboid and a pyramid have only"
+    "A cube, a rectangular prism and a pyramid have only"
    ],
    "old": [
     {
@@ -266952,7 +266952,7 @@
     }
    ],
    "why": [
-    "add shapehunt: dice and a cereal box, real things with only flat faces (they do not roll), matched to cube and cuboid"
+    "add shapehunt: dice and a cereal box, real things with only flat faces (they do not roll), matched to cube and rectangular prism"
    ],
    "by": "helper"
   },
@@ -267019,7 +267019,7 @@
     }
    ],
    "why": [
-    "add shapehunt: a ball and an orange (spheres, curved, roll) and a dice (cube, flat, stays); size does not matter"
+    "add shapehunt: a ball and an orange (spheres, curved, roll) and a die (cube, flat, stays); size does not matter"
    ],
    "by": "helper"
   },
@@ -267103,7 +267103,7 @@
     }
    ],
    "why": [
-    "add shapehunt: a brick, tin and ball; find the cuboid, the brick with a flat top and bottom for the bottom of a tower"
+    "add shapehunt: a brick, can and ball; find the rectangular prism, the brick with a flat top and bottom for the bottom of a tower"
    ],
    "by": "helper"
   },
@@ -267245,7 +267245,7 @@
     }
    ],
    "why": [
-    "add shapehunt: tin and drum (cylinders, curved surface, roll) and a dice (cube); find the cylinder"
+    "add shapehunt: can and drum (cylinders, curved surface, roll) and a die (cube); find the cylinder"
    ],
    "by": "helper"
   },
@@ -267317,7 +267317,7 @@
     }
    ],
    "why": [
-    "add shapehunt: a ball and a dice; find the sphere, the ball-game shape curved all over"
+    "add shapehunt: a ball and a die; find the sphere, the ball-game shape curved all over"
    ],
    "by": "helper"
   },
@@ -267388,7 +267388,7 @@
     }
    ],
    "why": [
-    "add shapehunt: ball (sphere, rolls), dice and cereal box (cube and cuboid, flat, stack) to their shape hoops"
+    "add shapehunt: ball (sphere, rolls), dice and cereal box (cube and rectangular prism, flat, stack) to their shape hoops"
    ],
    "by": "helper"
   },
@@ -267643,7 +267643,7 @@
    "q": "warm3",
    "src": "best",
    "ctx": [
-    "In this box we find the empty jug.",
+    "In this box we find the empty pitcher.",
     "Empty means nothing inside."
    ],
    "old": [
@@ -267699,7 +267699,7 @@
     }
    ],
    "why": [
-    "add pour: 3 jugs (half full, empty, full, as the first jug set-up); ask empty (levels are fractions full)"
+    "add pour: 3 pitchers (half full, empty, full, as the first pitcher set-up); ask empty (levels are fractions full)"
    ],
    "by": "helper"
   },

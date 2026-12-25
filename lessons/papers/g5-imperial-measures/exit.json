@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Imperial measures",
+  "subtitle": "Customary measures",
   "grade": "G5",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"1 foot = 12 inches. Convert 7 feet to inches.\"",
    "ccss": "5.MD.A.1",
    "source_lesson": {
-    "title": "Imperial measures",
+    "title": "Customary measures",
     "url": "lessons/g5-imperial-measures/",
     "problem": "Exit 1"
    },
@@ -50,7 +50,7 @@
    "read_aloud": "Say: \"1 pound = 16 ounces. Convert 160 ounces to pounds.\"",
    "ccss": "5.MD.A.1",
    "source_lesson": {
-    "title": "Imperial measures",
+    "title": "Customary measures",
     "url": "lessons/g5-imperial-measures/",
     "problem": "Exit 2"
    },

@@ -168,7 +168,7 @@
    "fp": "cn0g7j",
    "make": [
     ["Build 3 1/4. Put down 3 whole circles and 1 fourth.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 4, "", "g"]], "as": "circle"}],
-    ["Partition means split into parts. Put the wholes together. How many wholes?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 4, "", "g"]], "as": "circle", "ring": [0, 1, 2]}],
+    ["Break apart means split into parts. Put the wholes together. How many wholes?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 4, "", "g"]], "as": "circle", "ring": [0, 1, 2]}],
     ["There are 3 wholes. This is the whole number part.", [{"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 4, "", "g"]], "as": "circle", "ring": [0, 1, 2]}, {"k": "eq", "rows": ["3 + ?/?"]}]],
     ["Look at the piece that is left. What fraction is it?", [{"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 4, "", "g"]], "as": "circle", "ring": [3]}, {"k": "eq", "rows": ["3 + ?/?"]}]]
    ],
@@ -183,7 +183,7 @@
   "fill": ["1/4", "1", "4"]
  },
  "ido-2": {
-  "goal": "We find: 2 ways to partition 4 2/5.",
+  "goal": "We find: 2 ways to break apart 4 2/5.",
   "steps": [
    "4 2/5 is 4 wholes and 2 fifths.",
    "First way: take all 4 wholes. The fraction is left.",
@@ -501,7 +501,7 @@
   "fill": ["2 7/9", "7"]
  },
  "youdo-6": {
-  "goal": "We decide: who partitions 6 4/7 correctly?",
+  "goal": "We decide: who breaks apart 6 4/7 correctly?",
   "steps": [
    "Jassim: 6 + 4/7 = 6 4/7.",
    "Saad: add the wholes first. 2 + 4 = 6.",
@@ -581,7 +581,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: 3 different ways to partition 2 5/8.",
+  "goal": "We find: 3 different ways to break apart 2 5/8.",
   "steps": [
    "2 5/8 is 2 wholes and 5 eighths.",
    "First way: take 2 wholes. The 5 eighths are left.",

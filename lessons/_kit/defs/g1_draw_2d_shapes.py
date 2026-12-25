@@ -171,7 +171,7 @@ for p, g in zip(L["youdo"], [
         watch="Agreeing with Saad by look. Response: “Count the sides. A triangle has 3.”"),
     _gd(intro="In this problem we draw a shape with 8 vertices.", point="★★★ 8 vertices means 8 sides: an octagon.", steps="1. 8 vertices means 8 sides. 2. Draw, counting each side. 3. Join to the start. 4. Name it.", tell="“It can be any shape with 8 straight sides.”",
         ell="Word bank: octagon = 8.", tier2="Put 8 counters on dots first.",
-        watch="Losing count of the sides. Response: “Mark each side with a tick as you draw.”", reveals="Skip if overloaded."),
+        watch="Losing count of the sides. Response: “Mark each side with a tick mark as you draw.”", reveals="Skip if overloaded."),
     _gd(intro="In this problem we draw 3 shapes in the right places.", point="★★★ Follow position words: middle, above, below.", steps="1. Read one sentence. 2. Draw that shape. 3. Read the next. 4. Check the place: above, below.", tell="“Read all three before you start. Leave room above and below.”",
         ell="Teach above and below with a gesture.", tier2="Read one instruction at a time and cover the rest.",
         watch="Mixing up above and below. Response: “Above is higher up the page.”", reveals="Skip if overloaded."),
@@ -211,7 +211,7 @@ def S(concrete, visual, say, tools, ideas=None):
 def DRAW(name, n, paper=GR(), extra=None):
     """support card for drawing a shape with n straight sides."""
     return S([f"Make the {name} on a geoboard with an elastic band.", f"Touch and count each side: 1 to {n}.", f"Put a counter on each vertex: {n}."],
-             ["Draw it on squared or dotty paper, dot to dot.", "Make a tick on each side as you count.", "Check: is it joined back to the start?"],
+             ["Draw it on squared or dotty paper, dot to dot.", "Make a tick mark on each side as you count.", "Check: is it joined back to the start?"],
              f"“A {name} has {n} straight sides and {n} vertices. We count them to check.”", [SH(name), paper] + (extra or []))
 
 
@@ -227,7 +227,7 @@ SUP = {
     "prereq": [
         S(["Hold a square tile. Turn it.", "Count the sides: still 4, all the same length."], ["Draw a square. Draw it again, tilted.", "Count the sides of both."],
           "“Turning a shape does not change it. It is still a square.”", [SH({"name": "square", "rotate": 30})]),
-        S(["Hold a hexagon pattern block.", "Put a finger on one side. Count each side round to the start: 6."], ["Make a tick on each side of the picture.", "Count the ticks."],
+        S(["Hold a hexagon pattern block.", "Put a finger on one side. Count each side round to the start: 6."], ["Make a tick mark on each side of the picture.", "Count the tick marks."],
           "“Start at one side, go around, stop at the start.”", [SH("hexagon"), {"k": "patternblocks", "pieces": ["hexagon"]}]),
         S(["Hold a triangle tile.", "Put a counter on each corner: 3."], ["Draw a dot on each vertex of the picture.", "Count the dots."],
           "“A vertex is where 2 sides meet.”", [SH("triangle")]),
@@ -240,7 +240,7 @@ SUP = {
         S(["Put 4 counters on dots, not in a box shape.", "Join them with an elastic band on a geoboard.", "Count: 4 sides, 4 vertices."],
           ["Draw 4 dots, then join them.", "Check: are the sides equal? Square corners? If not, it is not a square or a rectangle."],
           "“4 vertices means 4 sides. Many shapes have 4 sides.”", [DT, SH("kite", "trapezoid")]),
-        S(["Cover part of a pentagon tile with paper.", "Count the sides you can see: 4.", "Take the paper off: 5 sides."], ["Tick each side you can see in the picture.", "Count the ticks: 4. A triangle has only 3."],
+        S(["Cover part of a pentagon tile with paper.", "Count the sides you can see: 4.", "Take the paper off: 5 sides."], ["Check off each side you can see in the picture.", "Count the tick marks: 4. A triangle has only 3."],
           "“It has at least 4 sides, so it cannot be a triangle.”", [SH("triangle", "pentagon")]),
     ],
     "youdo": [
@@ -251,7 +251,7 @@ SUP = {
         S(["Make a small square and a big square on a geoboard.", "Count the sides of each: 4."], ["Draw a 2 by 2 square and a 4 by 4 square.", "Count the squares on each side: all the same."],
           "“A square can be big or small. It always has 4 equal sides.”", [GR(), SH("square")]),
         DRAW("hexagon", 6, DT),
-        S(["Make Saad's shape on a geoboard.", "Count the sides with a finger: 4."], ["Tick each side in the picture.", "Count the ticks: 4, not 3."],
+        S(["Make Saad's shape on a geoboard.", "Count the sides with a finger: 4."], ["Check off each side in the picture.", "Count the tick marks: 4, not 3."],
           "“It looks pointed, but it has 4 sides. A triangle has 3.”", [SH("triangle")]),
         DRAW("octagon", 8, GR(20, 6)),
         S(["Put a rectangle tile in the middle of the table.", "Put a triangle above it, a square below it."], ["Draw the rectangle first, in the middle.", "Then draw above, then below."],

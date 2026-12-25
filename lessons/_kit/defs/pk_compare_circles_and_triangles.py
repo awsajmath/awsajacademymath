@@ -259,7 +259,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Say one number for each finger.", "The last number is how many: 3."],
           point="One number for each finger. The last number we say is how many.", ell="Frame: “There are 3 fingers.”", tier2="Show 3 fingers and count them together.",
           watch="Counting a finger twice. Response: “Touch each finger once.”", tools=[{"k": "fingers", "n": 3, "hide": True}],
-          support=_S(["Hold up 3 fingers.", "Touch each one and count: 1, 2, 3."], ["Draw 3 dots.", "Tick each dot as you count."],
+          support=_S(["Hold up 3 fingers.", "Touch each one and count: 1, 2, 3."], ["Draw 3 dots.", "Check off each dot as you count."],
                      "“The last number tells how many: 3.”", [{"k": "fingers", "n": 3}, {"k": "dotcards", "n": 3}])),
     _gd26(intro="In this box we find the mistake in the pattern.", steps=["Say the pattern: cat, dog, cat, dog ...", "Find where it goes wrong.", "Circle the dog that should be a cat."],
           point="An AB pattern repeats: cat, dog, cat, dog. The 5th picture should be a cat.", ell="Say it like a song and clap each picture.", tier2="Lay out cat and dog cards and say them.",
@@ -269,12 +269,12 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Count: 1, 2.", "Circle 2."],
           point="We can see 2 dots at once. Count to check: 1, 2.", ell="Frame: “There are 2 dots.”", tier2="Put a counter on each dot.",
           watch="Circling 3. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 2}],
-          support=_S(["Put a counter on each dot.", "Count: 1, 2."], ["Draw 2 dots.", "Tick each one as you count."], "“The last number tells how many: 2.”",
+          support=_S(["Put a counter on each dot.", "Count: 1, 2."], ["Draw 2 dots.", "Check off each one as you count."], "“The last number tells how many: 2.”",
                      [{"k": "dotcards", "n": 2}, {"k": "numcards", "from": 1, "to": 3}])),
     _gd26(intro="In this box we count the chicks.", steps=["Touch each chick.", "Count: 1, 2, 3.", "Circle 3."],
           point="One number for each chick. The last number is how many: 3.", ell="Frame: “There are 3 chicks.”", tier2="Put a counter on each chick.",
           watch="Counting a chick twice. Response: “Touch each chick once.”", tools=[{"k": "counters", "n": 3, "color": "yellow"}],
-          support=_S(["Put a counter on each chick.", "Move each one as you count: 1, 2, 3."], ["Draw 3 dots.", "Tick each dot as you count."],
+          support=_S(["Put a counter on each chick.", "Move each one as you count: 1, 2, 3."], ["Draw 3 dots.", "Check off each dot as you count."],
                      "“The last number tells how many: 3.”", [{"k": "counters", "n": 3, "color": "yellow"}, {"k": "numcards", "from": 1, "to": 3}])),
 ]
 

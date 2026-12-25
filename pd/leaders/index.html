@@ -226,7 +226,7 @@ body.board #app.folded~#mini{display:block}
     header();
     const s = STAGES[st.stage];
     let h = (BOARD ? presHtml() : '') + `<div class="shead" style="background:color-mix(in srgb,${s.color} 24%,#fff)"><span class="pill" style="background:color-mix(in srgb,${s.color} 62%,#000)">Stage ${s.n} · ${s.min} min</span><div class="k" style="color:color-mix(in srgb,${s.color} 55%,#000)">${s.badge[0]} Badge: ${esc(s.badge[1])}</div><h2>${esc(s.title)}</h2><p>${esc(s.why)}</p></div>`;
-    if (s.solo) h += '<div class="tip" style="margin:0 0 12px"><b>🚀 On your own</b><br>Go to <b>your own grade</b> on the right. Tick each one when you can do it without help. The presenter is not giving hints now!</div>';
+    if (s.solo) h += '<div class="tip" style="margin:0 0 12px"><b>🚀 On your own</b><br>Go to <b>your own grade</b> on the right. Check off each one when you can do it without help. The presenter is not giving hints now!</div>';
     h += s.wrap ? wrapHtml() : s.missions.map((m, i) => missionHtml(s, m, i)).join('');
     $('body').innerHTML = h; $('body').scrollTop = 0;
     if (BOARD) bindPres();
@@ -265,7 +265,7 @@ body.board #app.folded~#mini{display:block}
       return;
     }
     if (t.dataset.pick) { const p = t.dataset.pick; st.pick = st.pick.includes(p) ? st.pick.filter(x => x !== p) : st.pick.concat(p).slice(-2); save(); render(); return; }
-    if (t.id === 'resetAll') { if (confirm('Start the PD over on this laptop? Your ticks and badges go.')) { localStorage.removeItem(KEY); location.reload(); } }
+    if (t.id === 'resetAll') { if (confirm('Start the PD over on this laptop? Your tick marks and badges go.')) { localStorage.removeItem(KEY); location.reload(); } }
   });
   $('stages').addEventListener('click', e => { const b = e.target.closest('[data-st]'); if (b) go(+b.dataset.st); });
   $('prev').onclick = () => go(st.stage - 1);
@@ -274,7 +274,7 @@ body.board #app.folded~#mini{display:block}
   $('fold').onclick = () => setFold(!$('app').classList.contains('folded'));
 
   // ---------- presenter: the stage timer and the volunteer spinner
-  let tick = null;
+  let check = null;
   const T = () => st.timer || (st.timer = { left: STAGES[st.stage].min * 60, end: 0 });
   const running = () => !!(st.timer && st.timer.end);
   const left = () => { const t = T(); return t.end ? Math.round((t.end - Date.now()) / 1000) : t.left; };
@@ -295,7 +295,7 @@ body.board #app.folded~#mini{display:block}
     $('names').oninput = e => { st.names = e.target.value; save(); $('namesEd').textContent = 'Names (' + st.names.split(/\n|,/).map(x => x.trim()).filter(Boolean).length + ')'; };
     tShow();
   }
-  if (BOARD) { tick = setInterval(tShow, 500); document.title = 'Presenter · ' + document.title; }
+  if (BOARD) { check = setInterval(tShow, 500); document.title = 'Presenter · ' + document.title; }
 
   // ---------- start
   setFold(!!st.fold);

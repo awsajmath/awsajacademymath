@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is double 18?",
    "look_for": {
     "right": "5: 40 · 6: 36 · 7: 53",
@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "Choose a strategy: partition, round and adjust, same difference, or double and halve.",
+   "say": "Choose a strategy: break apart, round and adjust, same difference, or double and halve.",
    "ask": "What is 40 + 13 − 1?",
    "look_for": {
     "right": "52",
@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "Partition, or round and adjust.",
+   "say": "Break apart, or round and adjust.",
    "ask": "What is 39 + 13?",
    "look_for": {
     "right": "52",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 57 + 35?",
    "look_for": {
     "right": "92 (e.g. 50 + 30 = 80, 7 + 5 = 12, 80 + 12 = 92)",

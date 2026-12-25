@@ -182,7 +182,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Factors of 44: 1, 2, 4, 11, 22, 44. 2. Factors of 49: 1, 7, 49. 3. Count and compare.",
         tell="“Find all of each, then count.”", ell="Frame: “___ has more factors than ___.”",
         tier2="Factor bugs for both.", watch="Saying 49 because it is bigger. Response: “Count the factors.”"),
-    _gd(point="★★★ Work backwards from factors.", student="“2 × 3 × 7 = 42, so 42 works.”",
+    _gd(point="★★★ Work backward from factors.", student="“2 × 3 × 7 = 42, so 42 works.”",
         steps="1. 2 × 3 × 7 = 42. 2. Is 42 2-digit? Yes. 3. Next: 84. 4. 126 is too big.",
         tell="“Which number has all of these factors?”", ell="Frame: “___ has factors 1, 2, 3 and 7.”",
         tier2="Check 21: is 2 a factor?", watch="Writing 21. Response: “Is 2 a factor of 21?”",

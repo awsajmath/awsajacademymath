@@ -6,13 +6,13 @@ figures in a hierarchy based on properties"), and the EE M.EE.5.G.3 / M.EE.5.G.4
 identify the attributes, including number of angles, sides, or corners that they have in common") for the Tier 2
 access. The hierarchy is the quadrilateral family: quadrilateral, parallelogram, rectangle and rhombus, square
 (trapezoids and kites are shown only as quadrilaterals, so no definition question about trapezoids comes up).
-Every picture is our own: shapes with equal-side ticks (red), parallel arrows (blue) and right-angle squares."""
+Every picture is our own: shapes with equal-side tick marks (red), parallel arrows (blue) and right-angle squares."""
 from lessons import BOX, SBOX, choices, lines, _gd  # noqa: F401
 from defs._cc_b1 import dotgrid
 from defs._cc_b6 import quad, quads_row, tree, cubes, triangle_angles, frame, vis, finish, sheet_guide, warm_guide
 from defs._yb56 import big_pic
 
-# picture fixes (G5): the shapes print large on the sheet, so their ticks, arrows and right-angle marks can be read
+# picture fixes (G5): the shapes print large on the sheet, so their tick marks, arrows and right-angle marks can be read
 _quad0, _quads_row0 = quad, quads_row
 quad = lambda *a, **k: big_pic(_quad0(*a, **k), 4)
 quads_row = lambda *a, **k: big_pic(_quads_row0(*a, **k), 4)
@@ -108,14 +108,14 @@ L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Quadrilaterals sit in a family tree: “A shape has all the properties of the shapes above it”, so one shape can have many names.</p>
 <div class="dnm"><b>Do not miss:</b> a square is a rectangle (4 right angles) and a rhombus (4 equal sides). The arrow goes one way: all squares are rectangles, but not all rectangles are squares.</div>
-<h4>Key model</h4><p>The family tree: quadrilateral, parallelogram, rectangle and rhombus, square. Shapes carry red ticks for equal sides, blue arrows for parallel sides and small squares for right angles.</p>
+<h4>Key model</h4><p>The family tree: quadrilateral, parallelogram, rectangle and rhombus, square. Shapes carry red tick marks for equal sides, blue arrows for parallel sides and small squares for right angles.</p>
 <h4>Avoid</h4><p>Naming a shape by how it is turned (a square on its corner is still a square). Questions about whether a trapezoid is a parallelogram: books disagree, so we leave it out.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply, volume, angles, fractions.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Right angles: a rectangle has 4.</li><li>Parallel sides: the blue arrows show them.</li><li>Equal sides: the red ticks show them.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Right angles: a rectangle has 4.</li><li>Parallel sides: the blue arrows show them.</li><li>Equal sides: the red tick marks show them.</li></ul>
 <div class="dnm"><b>Gate:</b> if students do not know the marks, teach them first with a paper rectangle: fold to check equal sides, use a corner of paper to check right angles.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>quadrilateral</b> = a 2D shape with 4 sides</li><li><b>parallelogram</b> = a quadrilateral with 2 pairs of parallel sides</li><li><b>hierarchy</b> = a family tree of shapes</li></ul>
 <h4>Teacher words</h4><ul><li>“What properties does it have?”</li><li>“Is it a rectangle? Check the right angles.”</li><li>“Is it a rhombus? Check the sides.”</li></ul>
-<h4>Routine</h4><p>Count the sides, look for arrows, ticks and right angles, then walk down the tree. Say the stem: choral, partner, alone.</p>""",
+<h4>Routine</h4><p>Count the sides, look for arrows, tick marks and right angles, then walk down the tree. Say the stem: choral, partner, alone.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>One square, 5 names: check each box of the tree.</li><li>Fill the tree: rectangle (right angles) and rhombus (equal sides) both lead to square.</li></ol>
 <h4>Watch for</h4><ul><li><b>“It is a square, not a rectangle”</b>: “Does it have 4 right angles? Then it is a rectangle too.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says a property, partner B finds it on the shape. Stem: “A ___ is a ___ because it has ___.”</p>
@@ -147,9 +147,9 @@ finish(L, {
              steps=["Look at the arrows on each shape.", "A: 1 pair. B: 2 pairs.", "Circle B."],
              ell="Gesture: 2 arms side by side, never meeting: “parallel”.", tier2="Trace each pair of arrows in a different color.",
              watch="Circling A (one pair). Response: “How many pairs of arrows? We need 2.”", tools=[S2("trapezoid", "parallelogram", show=("sides",))]),
-        dict(intro="We count the equal sides of a rhombus.", point="Red ticks show equal sides.",
-             steps=["Find the red ticks.", "Count the sides with 1 tick: 4."], ell="Frame: “It has ___ equal sides.”",
-             tier2="Measure each side with a strip of paper.", watch="Writing 2. Response: “Count every side with a tick.”",
+        dict(intro="We count the equal sides of a rhombus.", point="Red tick marks show equal sides.",
+             steps=["Find the red tick marks.", "Count the sides with 1 tick mark: 4."], ell="Frame: “It has ___ equal sides.”",
+             tier2="Measure each side with a strip of paper.", watch="Writing 2. Response: “Count every side with a tick mark.”",
              tools=[S2("rhombus", show=("sides",))]),
     ],
     "ido": [
@@ -170,7 +170,7 @@ finish(L, {
         dict(intro="We find every name for a rectangle.", point="4 sides, 2 pairs of parallel sides, 4 right angles: 3 names.",
              steps=["Quadrilateral: yes.", "Parallelogram: yes.", "Rectangle: yes.", "Rhombus: the sides are not all equal: no.", "Square: no."],
              ell="Partners: A reads a name, B checks the marks. Frame: “It is not a ___ because ___.”",
-             tier2="Name cards: yes pile and no pile.", watch="Circling square. Response: “Are all 4 sides equal? Look at the ticks.”",
+             tier2="Name cards: yes pile and no pile.", watch="Circling square. Response: “Are all 4 sides equal? Look at the tick marks.”",
              tools=[S2("rectangle")]),
         dict(intro="We think: are all squares rectangles?", point="True: every square has 4 right angles.",
              steps=["What makes a rectangle? 4 right angles.", "Does every square have 4 right angles? Yes.", "Circle True."],
@@ -232,10 +232,10 @@ finish(L, {
              reveals="Uses properties to draw and name quadrilaterals.", tools=[{"k": "dots"}, S2("square", "rectangle", "parallelogram")]),
         dict(intro="Circle every name for the parallelogram.", point="Quadrilateral, parallelogram: 2 pairs of parallel sides, but no right angles and sides not all equal.",
              ell="Read the names aloud.", tier2="Allow the family tree poster.",
-             watch="Circling rhombus. Response: “Are all 4 sides equal? Look at the ticks.”", reveals="Checks each name against the properties.",
+             watch="Circling rhombus. Response: “Are all 4 sides equal? Look at the tick marks.”", reveals="Checks each name against the properties.",
              tools=[S2("parallelogram")]),
         dict(intro="Think: are all squares rhombuses?", point="True: a rhombus needs only 4 equal sides, and every square has 4 equal sides.",
-             ell="Frame: “All squares are rhombuses because ___.”", tier2="Point to the ticks on both shapes.",
+             ell="Frame: “All squares are rhombuses because ___.”", tier2="Point to the tick marks on both shapes.",
              watch="False because the rhombus has no right angles. Response: “Does a rhombus need right angles? No, only equal sides.”",
              reveals="Uses the property that defines the category.", tools=[S2("square", "rhombus", show=("sides",))]),
     ],
@@ -268,7 +268,7 @@ L["youdo"][6]["guide"] = _gd(
     intro="We find every name for a parallelogram.", point="★★ quadrilateral, parallelogram: 2 pairs of parallel sides, but no right angles and the sides are not all equal.",
     steps=["1. 4 sides: quadrilateral.", "2. 2 pairs of parallel sides: parallelogram.", "3. No right angles: not a rectangle or a square.", "4. Sides not all equal: not a rhombus."],
     tell="“Check each name. Is it true for this shape?”", ell="Read the names aloud. Frame: “It is not a ___ because ___.”", tier2="Name cards: yes pile and no pile.",
-    watch="Circling rhombus. Response: “Are all 4 sides equal? Look at the ticks.”", tools=[S2("parallelogram")])
+    watch="Circling rhombus. Response: “Are all 4 sides equal? Look at the tick marks.”", tools=[S2("parallelogram")])
 
 
 def _sup(concrete, visual, say, tools, ideas=None):
@@ -305,8 +305,8 @@ _add_support(L, {
         _sup(["Lay 2 pencils along opposite sides of each paper shape.", "Slide one: if they stay the same distance apart, they are parallel.", "B has 2 pairs."],
              ["Trace each pair of parallel sides in its own color.", "A: 1 color. B: 2 colors."], "“Parallel sides never meet.”",
              [S2("trapezoid", "parallelogram", show=("sides",))]),
-        _sup(["Cut a strip of paper the length of 1 side.", "Check the other sides: all 4 match."], ["Put a tick on each side that matches.", "Count the ticks: 4."],
-             "“Ticks show sides of the same length.”", [S2("rhombus", show=("sides",))]),
+        _sup(["Cut a strip of paper the length of 1 side.", "Check the other sides: all 4 match."], ["Put a tick mark on each side that matches.", "Count the tick marks: 4."],
+             "“Tick marks show sides of the same length.”", [S2("rhombus", show=("sides",))]),
     ],
     "ido": [
         _names("square", "all 5", "none: the square fits every box"),
@@ -330,7 +330,7 @@ _add_support(L, {
         _sup(["Cut out the 5 shapes A to E.", "Lay 2 pencils on each pair of opposite sides: parallel?", "A, C and E have 2 parallel pairs."],
              ["Draw arrows on each pair of parallel sides.", "Circle each shape with 2 pairs of arrows."], "“Squares, rhombuses and rectangles are parallelograms too.”",
              [S2("square", "trapezoid", "rhombus", "kite", "rectangle", show=("sides",))]),
-        _sup(["Turn a paper square on its corner.", "Measure the 4 sides with a strip: all equal.", "So it is a rhombus."], ["Put a tick on each side.", "4 ticks: 4 equal sides: rhombus."],
+        _sup(["Turn a paper square on its corner.", "Measure the 4 sides with a strip: all equal.", "So it is a rhombus."], ["Put a tick mark on each side.", "4 tick marks: 4 equal sides: rhombus."],
              "“What makes a rhombus? 4 equal sides.”", [S2({"name": "square", "rotate": 45}, "rhombus", show=("sides",))]),
         _names("parallelogram", "quadrilateral, parallelogram", "no right angles and the sides are not all equal"),
         _sup(["Put a paper square on a paper rectangle at one corner.", "Test the square's corners with a paper corner: 4 right angles.", "A rectangle only needs 4 right angles."],

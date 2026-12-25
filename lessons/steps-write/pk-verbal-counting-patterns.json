@@ -48,19 +48,19 @@
   }
  },
  "warm-2": {
-  "goal": "We find: the empty jug.",
+  "goal": "We find: the empty pitcher.",
   "steps": [
-   "Look at the 3 jugs.",
+   "Look at the 3 pitchers.",
    "Look inside. Find the water.",
-   "So jug B is empty. Circle it."
+   "So pitcher B is empty. Circle it."
   ],
   "why": "Empty means nothing is inside.",
   "say": [
-   "Jug A has water.",
-   "Jug C has water.",
-   "Jug B is empty."
+   "Pitcher A has water.",
+   "Pitcher C has water.",
+   "Pitcher B is empty."
   ],
-  "answer": "Jug B, in the middle, is empty.",
+  "answer": "Pitcher B, in the middle, is empty.",
   "pic": {
    "fp": "54znmi",
    "first": true,

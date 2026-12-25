@@ -59,7 +59,7 @@ L = dict(
         dict(wide=True, prompt="Sort the objects. " + LET,
              svg=__import__("svg").stack(OBJ(["ball", "box", "can", "dice"]), hoops3([[], []], [FLAT, CURVED], w=250, h=150), gap=22).replace("<svg ", '<svg data-write="1" ', 1),
              work="", a=f"{FLAT}: B, D · {CURVED}: A, C",
-             notes="Name each shape: ball is a sphere, box is a cuboid, can is a cylinder, dice is a cube. Feel for a curved surface. The can has a curved surface too."),
+             notes="Name each shape: ball is a sphere, box is a rectangular prism, can is a cylinder, dice is a cube. Feel for a curved surface. The can has a curved surface too."),
     ],
     wedo=[
         dict(prompt="Circle the odd one out.", svg=row3([("cube", "red"), ("cube", "blue"), ("sphere", "yellow"), ("cube", "green")], per=2, size=80),
@@ -73,7 +73,7 @@ L = dict(
              a="False. A turned cylinder is still a cylinder.", notes="Turn a real can. It has the same faces and the same curved surface."),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle the odd one out.", svg=row3([("cylinder", "teal"), ("cuboid", "teal"), ("cylinder", "teal")], size=86), a="B, the cuboid"),
+        dict(stars=1, prompt="Circle the odd one out.", svg=row3([("cylinder", "teal"), ("cuboid", "teal"), ("cylinder", "teal")], size=86), a="B, the rectangular prism"),
         dict(stars=1, prompt="Which objects roll? Circle all.", svg=OBJ(["can", "box", "ball"]), work=choices(["A", "B", "C"]), a="A and C"),
         dict(stars=1, prompt="Circle the shape in the wrong group.", svg=hoops3([[("sphere", "red"), ("sphere", "blue"), ("cube", "red")], [("cone", "green"), ("cone", "yellow")]], ["spheres", "cones"], w=230, h=170, size=56),
              a="the cube in the spheres hoop"),
@@ -157,8 +157,8 @@ fin(L, {
           "Frame: “It is still a cylinder.”", "Turn a real can in your hands.", "Circling True. Response: “Did the shape change?”", tools=[S3("cylinder")]),
     ],
     "youdo": [
-        N("In this problem we find the odd one out.", "2 cylinders and a cuboid: the cuboid.", ["1. Name each shape.", "2. Find the different one.", "3. Circle B."],
-          "Frame: “The cuboid is the odd one out.”", "Real solids.", "Circling a cylinder. Response: “Which is different?”", tell="“Look at the shape, not the color.”", tools=[S3("cylinder", "cuboid")]),
+        N("In this problem we find the odd one out.", "2 cylinders and a rectangular prism: the rectangular prism.", ["1. Name each shape.", "2. Find the different one.", "3. Circle B."],
+          "Frame: “The rectangular prism is the odd one out.”", "Real solids.", "Circling a cylinder. Response: “Which is different?”", tell="“Look at the shape, not the color.”", tools=[S3("cylinder", "cuboid")]),
         N("In this problem we find what rolls.", "The can and the ball have curved surfaces.", ["1. Which has a curved surface?", "2. Circle A and C."], "Frame: “It rolls because it is curved.”",
           "Roll real objects.", "Circling only the ball. Response: “Does a can roll?”", tell="“Circle ALL that roll.”", tools=[S3("cylinder", "cuboid", "sphere")]),
         N("In this problem we find the shape in the wrong group.", "The cube is not a sphere.", ["1. Read the labels.", "2. Check each shape.", "3. Circle the cube."],
@@ -221,13 +221,13 @@ def sort2(items, ans):
 
 for p, s in zip(L["prereq"], [
     _S(["Hold a ball and a can. The ball is round all over: a sphere."], ["Ring the shape that is round all over."], "“A sphere is round all over, like a ball.”", [S3("sphere", "cylinder")]),
-    _S(["Hold a can and a dice. The can has 2 flat circle faces and a curved surface: a cylinder."], ["Trace the circle faces at the ends."], "“A cylinder is like a can.”", [S3("cylinder", "cube")]),
-    _S(["Roll a dice and a ball on the table.", "The ball rolls: it has a curved surface."], ["Draw an arrow by the one that rolls."], "“Curved surfaces roll. Flat faces do not.”", [S3("cube", "sphere")]),
+    _S(["Hold a can and a die. The can has 2 flat circle faces and a curved surface: a cylinder."], ["Trace the circle faces at the ends."], "“A cylinder is like a can.”", [S3("cylinder", "cube")]),
+    _S(["Roll a die and a ball on the table.", "The ball rolls: it has a curved surface."], ["Draw an arrow by the one that rolls."], "“Curved surfaces roll. Flat faces do not.”", [S3("cube", "sphere")]),
 ]): _add(p, s)
 _add(L["ido"][0], sort2(["sphere", "cuboid", "cylinder", "cube"], "only flat faces: box and dice; curved surface: ball and can"))
 for p, s in zip(L["wedo"], [
     odd("cube", "sphere"),
-    _S(["Try to stack a box, a ball and a dice.", "The box and the dice stack: flat faces. The ball rolls off."], ["Ring the shapes with flat faces to stand on."],
+    _S(["Try to stack a box, a ball and a die.", "The box and the dice stack: flat faces. The ball rolls off."], ["Ring the shapes with flat faces to stand on."],
        "“Flat faces let shapes stack. A curved surface rolls.”", [S3("cuboid", "sphere", "cube")]),
     _S(["Make 2 hoops: 2 cones in one, 2 cylinders in the other, mixed colors.", "Ask: same color in a hoop? No. Same shape? Yes."],
        ["Write the shape name under each hoop: cones, cylinders."], "“The colors are mixed, so the rule is the name of the shape.”", [S3("cone", "cylinder")]),
@@ -247,7 +247,7 @@ for p, s in zip(L["youdo"], [
        [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"]}, S3("cube", "cylinder", "cone")]),
     _S(["Put the shapes in 2 hoops as in the picture.", "Roll each one: one hoop rolls, the other does not."], ["Write “flat” or “curved” under each hoop."],
        "“The colors and sizes are mixed. One hoop has only flat faces; the other has a curved surface.”", [S3("cube", "cuboid", "square pyramid", "sphere", "cone")]),
-    _S(["Hold 2 balls, a dice and a can. Which are round all over? The balls."], ["Ring each ball. A can is a cylinder, not a sphere."],
+    _S(["Hold 2 balls, a die and a can. Which are round all over? The balls."], ["Ring each ball. A can is a cylinder, not a sphere."],
        "“A sphere is round all over. A can has flat faces too, so it is a cylinder.”", [S3("sphere", "cube", "cylinder")]),
 ]): _add(p, s)
 for p, s in zip(L["exit"], [odd("cone", "cube", 2), roll(["ball", "dice", "can"], ["the ball", "the can"])]): _add(p, s)
@@ -261,9 +261,9 @@ L["warm4_guides"] = [
     _lgd(intro="In this box we add 5 and 5.", steps=["Show 5 fingers.", "Show 5 more.", "Count all: 10.", "Write 10."], point="5 and 5 fill a ten frame: 10.",
          ell="Frame: “5 and 5 make ___.”", tier2="Use 2 hands.", watch="Writing 55. Response: “Count both hands.”", tools=[{"k": "tenframe", "count": 5, "count2": 5}],
          support=_S(["Put 5 red and 5 yellow counters on a ten frame."], ["Draw a full ten frame: 2 rows of 5."], "“2 rows of 5 fill the frame: 10.”", [{"k": "tenframe", "count": 5, "count2": 5}])),
-    _lgd(intro="In this box we find the cube.", steps=["Look at each shape.", "A cube has square faces, like a dice.", "Circle B."], point="A cube has 6 square faces.",
+    _lgd(intro="In this box we find the cube.", steps=["Look at each shape.", "A cube has square faces, like a die.", "Circle B."], point="A cube has 6 square faces.",
          ell="Frame: “B is a cube.”", tier2="Hold a real dice.", watch="Circling the sphere. Response: “Does it have flat square faces?”", tools=[S3("sphere", "cube", "cone")],
-         support=_S(["Hold a dice. Feel the flat square faces.", "Find the picture that looks like the dice."], ["Trace a square face on the cube picture."], "“A cube is like a dice: all square faces.”",
+         support=_S(["Hold a die. Feel the flat square faces.", "Find the picture that looks like the dice."], ["Trace a square face on the cube picture."], "“A cube is like a die: all square faces.”",
                     [S3("sphere", "cube", "cone")])),
     _lgd(intro="In this box we find the greater number.", steps=["Read 15 and 51.", "15 has 1 ten. 51 has 5 tens.", "Circle 51."], point="The tens tell more: 5 tens is more than 1 ten.",
          ell="Frame: “51 is greater than 15.”", tier2="Build both with ten rods and cubes.", watch="Circling 15. Response: “How many tens in each?”",
@@ -361,7 +361,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Khadija right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A turned cylinder is still a cylinder.', tool={'k': 'shapes3d', 'shapes': ['cylinder'], 'show': ['faces']}),
     ],
     "youdo": [
-        dict(mode='point', prompt='Point to the odd one out.', at=2, correct_when='Points to B, the cuboid', tool={'k': 'sorter', 'items': ['cylinder', 'cuboid', 'cylinder'], 'groups': ['cylinders', 'not a cylinder']}),
+        dict(mode='point', prompt='Point to the odd one out.', at=2, correct_when='Points to B, the rectangular prism', tool={'k': 'sorter', 'items': ['cylinder', 'cuboid', 'cylinder'], 'groups': ['cylinders', 'not a cylinder']}),
         dict(mode='point', prompt='Point to the objects that roll.', correct_when='Points to A and C', tool={'k': 'sorter', 'items': ['A can', 'B box', 'C ball'], 'groups': ['rolls', 'does not roll']}),
         dict(mode='point', prompt='Point to the shape in the wrong group.', correct_when='Points to the cube in the spheres hoop', tool={'k': 'sorter', 'items': ['sphere', 'sphere', 'cube'], 'groups': ['spheres', 'not a sphere']}),
         dict(mode='sort', prompt='Move each one to its group.', groups={'only flat faces': ['B', 'D'], 'curved surface': ['A', 'C']}, correct_when='Sorts them: only flat faces: B, D · curved surface: A, C', tool={'k': 'sorter', 'items': ['A cone', 'B cube', 'C cylinder', 'D pyramid'], 'groups': ['only flat faces', 'curved surface']}),

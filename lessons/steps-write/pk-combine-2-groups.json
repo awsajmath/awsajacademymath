@@ -48,18 +48,18 @@
   }
  },
  "warm-2": {
-  "goal": "We find: how many stones fill the jug.",
+  "goal": "We find: how many stones fill the pitcher.",
   "steps": [
-   "Look at the stones in the jug.",
+   "Look at the stones in the pitcher.",
    "Count the stones. How many?",
-   "So 3 stones fill the jug. Circle 3."
+   "So 3 stones fill the pitcher. Circle 3."
   ],
   "why": "The last number we say tells how many.",
   "say": [
    "1, 2, 3.",
-   "3 stones fill the jug."
+   "3 stones fill the pitcher."
   ],
-  "answer": "3 stones fill the jug.",
+  "answer": "3 stones fill the pitcher.",
   "pic": {
    "fp": "rxyd3z",
    "first": true,

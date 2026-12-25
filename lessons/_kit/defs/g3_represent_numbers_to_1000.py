@@ -40,7 +40,7 @@ L = dict(
     ],
     wedo=[
         dict(wide=True, prompt="The pieces are mixed up. Write the number shown.", svg=base10_jumble(3, 4, 7, s=9, maxw=620), work=HTO + NUM, a="3 hundreds, 4 tens, 7 ones. 347.",
-             notes="ASK: 'Which pieces are hundreds?' Partners sort the pieces (or point and tick): flats first, then rods, then cubes. Then the stem."),
+             notes="ASK: 'Which pieces are hundreds?' Partners sort the pieces (or point and check): flats first, then rods, then cubes. Then the stem."),
         dict(prompt="Count the candies.", svg=objects_hto(6, 5, 0), work=NUM, a="6 hundreds, 5 tens, 0 ones. 650.",
              notes="ASK: 'Are there any loose candies?' (No.) 'So how many ones?' (0). SAY: 'There are no ones, so we use 0 as a place holder: 650.'"),
         dict(prompt="Write the number shown.", svg=svg.pv_counters(5, 2, 3, r=19), work=NUM, a="5 hundreds, 2 tens, 3 ones. 523.",
@@ -84,7 +84,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Recap the value of 100, 10 and 1.</li><li>Count hundreds, then tens, then ones; say the stem; write and check.</li><li>Introduce the place holder 0 (no tens).</li></ol>
 <h4>Watch for</h4><ul><li><b>204 written as 24:</b> “No tens: write 0 to hold the tens place.”</li><li><b>421 written as 400201:</b> “One digit in each column: 421.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A sorts or points, partner B says the stem; swap.</p>
-<h4>Watch for</h4><ul><li><b>Miscounting jumbled pieces:</b> move or tick the pieces into columns first, then count.</li><li><b>Counting counters, not values:</b> “Read the value on each counter. 100 or 1?”</li></ul>
+<h4>Watch for</h4><ul><li><b>Miscounting jumbled pieces:</b> move or check off the pieces into columns first, then count.</li><li><b>Counting counters, not values:</b> “Read the value on each counter. 100 or 1?”</li></ul>
 <h4>If stuck</h4><p>Start with ordered pieces before jumbled ones, or a smaller number, then return.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10, counters and an H | T | O chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read, say the stem and write from base 10 and counters, with the place holder 0. Leave the ★★★ reasoning until the first models are secure.</p>""",
@@ -126,10 +126,10 @@ for p, g in zip(L["ido"], [
         watch="Writing 24. Response: “Is 24 the same as 2 hundreds and 4? Where did the hundreds go?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Jumbled pieces: sort by value first.", say="“Which pieces are hundreds? Tick them.”",
+    _gd(point="Jumbled pieces: sort by value first.", say="“Which pieces are hundreds? Check off them.”",
         ell="Teach “sort”. Partners say: “These are hundreds. These are tens. These are ones.”",
         tier2="Students sort real base 10 into a chart.",
-        watch="Missing a rod or cube when counting. Response: “Tick each piece as you count it.”"),
+        watch="Missing a rod or cube when counting. Response: “Check off each piece as you count it.”"),
     _gd(point="No ones: 650.", say="“Any loose candies? So the ones digit is…?”", student="“There are no ones, so I write 0.”",
         ell="Frame: “There are ___ hundreds, ___ tens and no ones. The number is ___.”",
         tier2="Point to the empty ones column on an H | T | O chart before writing.",
@@ -160,7 +160,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Find the 100 counters: 4. 2. Find the 10 counters: 1. 3. Find the 1 counters: 7. 4. Write 417.",
         tell="“Read the number on each counter. That is what it is worth.”",
         ell="Point and say each counter's value: “hundred, hundred…”.",
-        tier2="Tick each counter as you count it into a column.",
+        tier2="Check off each counter as you count it into a column.",
         watch="Writing 12 (the number of counters). Response: “Read the number on each counter. What is it worth?”"),
     _gd(point="★★ No ones: 310.",
         steps="1. Count the flats: 3. 2. Count the rods: 1. 3. Count the cubes: none, so 0. 4. Write 310.",
@@ -172,7 +172,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Sort the counters: 100s, 10s, 1s. 2. Count the 100s: 5. 3. 10s: none, write 0. 4. 1s: 8. Write 508.",
         tell="“The counters are mixed up. Sort them first, then check for an empty column.”",
         ell="Frame: “There are 5 hundreds, no tens and 8 ones. The number is ___.”",
-        tier2="Tick each counter in a color for its column: hundreds one color, ones another.",
+        tier2="Check off each counter in a color for its column: hundreds one color, ones another.",
         watch="Writing 58 or 85. Response: “Are there any tens? What holds the tens place?”", reveals="Sorts by value and uses the place holder."),
     _gd(point="★★ Draw 606: the tens column stays empty.",
         steps="1. Read 606: 6 hundreds, 0 tens, 6 ones. 2. Draw 6 hundred counters. 3. Leave the tens column empty. 4. Draw 6 one counters.",

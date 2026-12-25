@@ -336,7 +336,7 @@ def scale(left, right, op_l, op_r, fs=30, w=150, blank_right=False):
 
 # ---------------------------------------------------------------- rounding number line
 def round_line(a, b, step, mark, near=None, w=460, fs=26, blank=False):
-    """a number line from a to b with ticks every step; an arrow at mark; ring the nearest tick (near)."""
+    """a number line from a to b with tick marks every step; an arrow at mark; ring the nearest check (near)."""
     body = ""
     x0, x1, y = 50, w - 50, 64
     sc = lambda v: x0 + (v - a) / (b - a) * (x1 - x0)

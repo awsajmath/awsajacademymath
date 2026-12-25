@@ -2,7 +2,7 @@
 Sources: WRM Year 6 Autumn Block 1 (Place value) Step 2 teaching slides, worksheet, answers and its Guide D teaching
 guide (Curriculum Hub). A million is a unit like a thousand: a 7-digit number is read in 3 groups (millions,
 thousands, ones) split by commas; commas go in groups of 3 from the right (Amir's meter 367842 is 367,842, not
-3,678,42); 0 placeholders (2,080,201); the value of a digit; partition with a part-whole model. Comparing and rounding
+3,678,42); 0 placeholders (2,080,201); the value of a digit; break apart with a part-whole model. Comparing and rounding
 come later. Simplified for Grade 5 (SPED / ELL). Test formats practised: 4-option multiple choice, circle all that
 apply, True / False, "Explain". Year build yb78."""
 from defs._yb78 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, pvc, pwl,
@@ -24,7 +24,7 @@ L = dict(
     tools=["pvchart", "partwhole", "grid"],
     grade="Grade 5",
     title="Numbers to 10,000,000",
-    ican="I can read, write and partition numbers to 10,000,000 and say the value of each digit.",
+    ican="I can read, write and break apart numbers to 10,000,000 and say the value of each digit.",
     ccss="5.NBT.A.1, 4.NBT.A.2",
     wrm="WRM Year 6 · Autumn Block 1 · Step 2",
     prereq=[
@@ -60,7 +60,7 @@ L = dict(
         dict(stars=2, prompt="Circle all the numbers with a 3 worth 30,000.", work=choices(["2,437,105", "5,031,284", "3,300,000", "8,130,562"]),
              a="2,437,105, 5,031,284 and 8,130,562"),
         dict(stars=2, prompt="Complete.", svg=pwl("6,040,300", [None, "40,000", None]), work=fr("6,040,300 = {B} + 40,000 + {B}"), a="6,000,000 and 300"),
-        dict(stars=3, prompt="Partition 7,305,062.", svg=expand(7305062, per=2)[0], work="", calc=False, a="7,000,000 + 300,000 + 5,000 + 60 + 2"),
+        dict(stars=3, prompt="Break apart 7,305,062.", svg=expand(7305062, per=2)[0], work="", calc=False, a="7,000,000 + 300,000 + 5,000 + 60 + 2"),
         dict(stars=3, prompt="Explain why 5,002,000 needs 2 zeros between the 5 and the 2.", work=fr("The {B} and the {B} places are empty.") + lines(1),
              a="hundred thousands and ten thousands. Without the zeros the 5 moves to the wrong place (fifty-two thousand)."),
     ],
@@ -89,13 +89,13 @@ L["guide"] = guide(
     words=["“How many millions? How many thousands? How many ones?”", "“Group the digits in 3s from the right. Where do the commas go?”", "“What does this 0 do?”"],
     routine="Build it, group in 3s from the right, write the commas, read each group, say a digit's value.",
     route=["Add the millions place.", "Read 2,080,201 in 3 groups.", "We Do 1, partly worked: the 3 groups are read; students write 4,317,052.", "Amir's commas: group from the right.", "Value of the 4 in 1,432,310.",
-           "Partition 4,260,800.", "52 hundred thousands in 5,200,000."],
+           "Break apart 4,260,800.", "52 hundred thousands in 5,200,000."],
     ido_watch=["<b>Writes 2,8,201:</b> “Each group has 3 places. Fill empty places with 0.”", "<b>Groups from the left:</b> “Start at the ones. Count 3.”"],
     talk="Partner A writes a 7-digit number without commas, partner B puts the commas in and reads it; then swap.",
     wedo_watch=["<b>Says 40,000 for the 4:</b> “Point to its place. Which group?”", "<b>Says False for 52 hundred thousands:</b> “Build 5,200,000. Count the hundred thousands.”"],
     stuck="Write the digits in the grouped chart first, from the ones. Cover 2 groups, read 1 group.",
     indep="Check every student's first ★ problem within 2 minutes. Grouped charts and counters on the tables.",
-    skip="Protect: read in 3 groups, commas, value of a digit. Leave the 7-part partition and the Explain until reading is secure.",
+    skip="Protect: read in 3 groups, commas, value of a digit. Leave the 7-part way to break apart and the Explain until reading is secure.",
     exits=["3,020,503. Shows: groups, 0 placeholders and commas.", "40,000. Shows: value of a digit in a 7-digit number."],
     show="Show 6,500,000 on the chart. “How many hundred thousands are there? Prove it.” (65.)",
     stems="“There are ___ millions, ___ thousands and ___ ones.” “The value of the ___ is ___.” “The 0 holds the ___ place.”",
@@ -130,7 +130,7 @@ attach(L, {
     "wedo": [
         N("In this problem we find a value.", "1,432,310: the 4 is in the hundred thousands: 400,000.", ["Find the 4.", "Name its group and place.", "Write the value."],
           "Frame: “The 4 is in the ___ place.”", "Grouped chart.", "Writing 4,000,000. Response: “Is it in the millions group?”", tools=[PVT(1432310, C7)]),
-        N("In this problem we partition.", "4,260,800: 4 millions, 2 hundred thousands, 6 ten thousands, 8 hundreds. Missing: 200,000.",
+        N("In this problem we break apart.", "4,260,800: 4 millions, 2 hundred thousands, 6 ten thousands, 8 hundreds. Missing: 200,000.",
           ["Read each place.", "The 2 is in the hundred thousands.", "200,000."], "Frame: “The 2 is worth ___.”", "Part-whole model.",
           "Writing 2,000. Response: “Count the places.”", tools=[{"k": "partwhole", "whole": 4260800, "parts": [4000000, 200000, 60000, 800]}]),
         N("In this problem we put in commas.", "From the right: 053, 104, 4: 4,104,053.", ["Start at the ones.", "Count 3: comma.", "Count 3: comma."],
@@ -156,9 +156,9 @@ attach(L, {
         N("In this problem we find 2 missing parts.", "6,040,300 = 6,000,000 + 40,000 + 300.", ["Read each place.", "Write the millions part.", "Write the hundreds part."],
           "Frame: “The 6 is worth ___.”", "Part-whole model.", "Writing 6,000 and 3. Response: “Which places?”", tell="“Each part is one place.”",
           tools=[{"k": "partwhole", "whole": 6040300, "parts": [6000000, 40000, 300]}]),
-        N("In this problem we partition a 7-digit number.", "7,000,000 + 300,000 + 5,000 + 60 + 2. 0s make no part.", ["Chart.", "Write each value.", "Skip the 0s."],
+        N("In this problem we break apart a 7-digit number.", "7,000,000 + 300,000 + 5,000 + 60 + 2. 0s make no part.", ["Chart.", "Write each value.", "Skip the 0s."],
           "Frame: “The ___ is worth ___.”", "Values under a chart.", "Writing 50,000 for the 5. Response: “Count the places.”", tell="“5 digits are not 0: 5 parts.”",
-          reveals="Partition of a 7-digit number. Skip if overloaded.", tools=[PVT(7305062, C7)]),
+          reveals="Break apart of a 7-digit number. Skip if overloaded.", tools=[PVT(7305062, C7)]),
         N("In this problem we explain the 0s.", "5,002,000: 5 millions, 0 hundred thousands, 0 ten thousands, 2 thousands. Without the 0s we get 52,000.",
           ["Write it in a chart.", "Find the empty places.", "Write the reason."], "Frame: “The ___ and the ___ places are empty.”", "Chart.",
           "Saying “0 is nothing”. Response: “Take the 0s away. What number is left?”", tell="“Use place words.”", tools=[PVT(5020000, C7)]),
@@ -377,7 +377,7 @@ set_stars(L["youdo"][4], 2)
 _V = "Reteach the prerequisite: the value of a digit. Build 415,208 with counters: the 4 is in the hundred thousands, so it is 400,000."
 _G = "Reteach the prerequisite: read a 6-digit number in 2 groups. Build 367,842 with counters: 367 thousand, 842."
 _C = "Reteach the prerequisite: group in 3s from the right. Put digit cards in a chart and ring 3 cards from the ones."
-_P = "Reteach the prerequisite: partition a 6-digit number. Write 302,530 in a chart and write the value under each digit."
+_P = "Reteach the prerequisite: break apart a 6-digit number. Write 302,530 in a chart and write the value under each digit."
 fill_teacher(L, {
     "prereq": [("“Find the 4. Which place is it in?”", None), ("“Say the places from the right. What comes next?”", "Reteach the prerequisite: 10 of one place make 1 of the next. Swap 10 hundred thousand counters for 1 million."),
                ("“Write it in a chart. Which place is empty?”", "Reteach the prerequisite: an empty place needs a 0. Build 302 with base 10: no tens.")],

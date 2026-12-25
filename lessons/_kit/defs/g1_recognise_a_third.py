@@ -247,7 +247,7 @@ SUPPORT = {
     "youdo": [S3("circle"), S3("rectangle"),
               S(["Fold a paper circle in half.", "Count the parts: 2.", "1 part is 1 half."], ["Draw the circle with 1 line.", "Shade 1. Write 1 of 2 equal parts."],
                 "“2 equal parts make halves, not thirds.”", [FB(2), FB(3)]),
-              S(["Make each shape from paper.", "Count the parts. Lay them on top of each other.", "Keep the shapes with 3 equal parts and 1 colored."], ["Write the number of parts under each shape.", "Tick the ones with 3 equal parts."],
+              S(["Make each shape from paper.", "Count the parts. Lay them on top of each other.", "Keep the shapes with 3 equal parts and 1 colored."], ["Write the number of parts under each shape.", "Check the ones with 3 equal parts."],
                 "“A third needs 3 parts AND equal parts.”", [FB(3), FB(4), SH("square", "triangle")]),
               S(["Fold a paper circle in half and in half again.", "Count: 4 parts.", "4 equal parts are quarters."], ["Draw the circle.", "Number the parts 1 to 4."],
                 "“4 equal parts: quarters.”", [FB(4)]),

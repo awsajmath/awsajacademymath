@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is double 150 g?",
    "look_for": {
     "right": "5: 3 · 6: 2 · 7: 300 g",
@@ -174,8 +174,8 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "How much butter and oats for 5 flapjacks?",
+   "say": "Do the exit ticket on your own, then check how you feel.",
+   "ask": "How much butter and oats for 5 oat bars?",
    "look_for": {
     "right": "100 g; 180 g",
     "mistake": "Halving only the butter."

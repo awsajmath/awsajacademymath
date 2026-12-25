@@ -31,7 +31,7 @@
    "lessons": [
     {
      "id": "G4_Read_and_interpret_timetables",
-     "title": "Read and interpret timetables",
+     "title": "Read and interpret schedules",
      "week": "W29",
      "codes": [
       "4.MD.A.2"
@@ -128,7 +128,7 @@
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W29",
         "problem": "Exit ticket 2",
@@ -166,7 +166,7 @@
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W29",
         "problem": "You Do 1",
@@ -301,7 +301,7 @@
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W29",
         "problem": "You Do 2",
@@ -339,7 +339,7 @@
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W29",
         "problem": "You Do 3",
@@ -438,7 +438,7 @@
    "lessons": [
     {
      "id": "G4_Read_and_interpret_timetables",
-     "title": "Read and interpret timetables",
+     "title": "Read and interpret schedules",
      "week": "W28",
      "codes": [
       "4.MD.A.2"
@@ -535,7 +535,7 @@
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W28",
         "problem": "Exit ticket 2",
@@ -573,7 +573,7 @@
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W28",
         "problem": "You Do 1",
@@ -708,7 +708,7 @@
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-1.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W28",
         "problem": "You Do 2",
@@ -746,7 +746,7 @@
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-2.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W28",
         "problem": "You Do 3",
@@ -854,7 +854,7 @@
     },
     {
      "id": "G4_Read_and_interpret_timetables",
-     "title": "Read and interpret timetables",
+     "title": "Read and interpret schedules",
      "week": "W32",
      "codes": [
       "4.MD.A.2"
@@ -1021,7 +1021,7 @@
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W32",
         "problem": "Exit ticket 2",
@@ -1059,7 +1059,7 @@
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W32",
         "problem": "You Do 1",
@@ -1194,7 +1194,7 @@
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W32",
         "problem": "You Do 2",
@@ -1232,7 +1232,7 @@
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "week": "W32",
         "problem": "You Do 3",
@@ -1262,7 +1262,7 @@
    {
     "n": 1,
     "key_lesson": "G4_Read_and_interpret_timetables",
-    "key_title": "Read and interpret timetables",
+    "key_title": "Read and interpret schedules",
     "key_slug": "g4-read-and-interpret-timetables",
     "ccss": [
      "4.MD.A.2"

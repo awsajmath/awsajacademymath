@@ -994,7 +994,7 @@ KEEP_AS_LESSON = {
     ('G4_Round_to_check_answers', 'You Do 5'): 'always 6,811 + 1,2_5 with only the wrong total changed',
     ('G1_Describe_movement', 'You Do 2'): 'the star moved below the grid, off the squares (keyed 4 or 5, the grid shows 3)',
     ('G1_Describe_movement', 'You Do 6'): 'the counter moved below the grid, so the squares up could not be counted',
-    ('G1_Interpret_pictograms_1_1', 'You Do 6'): 'the number sentence changed (4 − 1, 7 − 1) but the pictogram still shows 6 yellow and 1 green',
+    ('G1_Interpret_pictograms_1_1', 'You Do 6'): 'the number sentence changed (4 − 1, 7 − 1) but the picture graph still shows 6 yellow and 1 green',
     ('G2_Metres_centimetres_and_millimetres', 'Exit ticket 1'): "the key's working said 1 m = 140 cm",
     ('G2_Compare_lengths', 'Exit ticket 2'): '70 mm and 7 cm were both in the list (equal lengths to order)',
     ('G2_Add_and_subtract_on_a_number_line', 'You Do 1'): 'the picture keeps its own number of +10 jumps (2 jumps for + 30)',

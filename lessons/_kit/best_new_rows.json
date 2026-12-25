@@ -862,7 +862,7 @@
        [
         "1 L",
         "jug",
-        "a measuring jug"
+        "a measuring pitcher"
        ]
       ],
       "th": [
@@ -870,7 +870,7 @@
         "p": "bath",
         "n": "a bath",
         "i": 1,
-        "why": "A bath needs many jugs of water. A bath is big."
+        "why": "A bath needs many pitchers of water. A bath is big."
        }
       ],
       "opts": [
@@ -972,7 +972,7 @@
        [
         "1 L",
         "jug",
-        "a measuring jug"
+        "a measuring pitcher"
        ]
       ],
       "th": [
@@ -980,7 +980,7 @@
         "p": "can",
         "n": "a can",
         "i": 0,
-        "why": "A can is small. It fills only a part of the jug, like a cup."
+        "why": "A can is small. It fills only a part of the pitcher, like a cup."
        }
       ],
       "opts": [
@@ -3258,7 +3258,7 @@
       "lab": "1,000 mL",
       "say": [
        "The whole bar is [y|1 L]. That is [y|1,000 mL].",
-       "The jug has [o|350 mL]. Look at the part that is left.",
+       "The pitcher has [o|350 mL]. Look at the part that is left.",
        "1,000 − 350 = 650. We need [a|650 mL] more."
       ],
       "why": "350 + 650 = 1,000.",
@@ -3306,7 +3306,7 @@
       "lab": "1,000 mL",
       "say": [
        "The whole bar is [y|1 L]. That is [y|1,000 mL].",
-       "The jug has [o|450 mL]. Look at the part that is left.",
+       "The pitcher has [o|450 mL]. Look at the part that is left.",
        "1,000 − 450 = 550. We need [a|550 mL] more."
       ],
       "why": "450 + 550 = 1,000.",
@@ -12613,7 +12613,7 @@
       "items": [
        "cone orange",
        "sphere pink",
-       "cuboid blue"
+       "rectangular prism blue"
       ],
       "by": "surface",
       "want": "only flat"
@@ -12662,7 +12662,7 @@
       "t": "pick",
       "items": [
        "cube blue",
-       "cuboid orange",
+       "rectangular prism orange",
        "cylinder green"
       ],
       "by": "surface",
@@ -19063,11 +19063,11 @@
        ]
       ],
       "say": [
-       "Partition {683}: 600 + 80 + 3.",
+       "Break apart {683}: 600 + 80 + 3.",
        "600 is 500 + 100: |DC|.",
        "80 is 50 + 10 + 10 + 10: ~LXXX~.",
        "3 is 1 + 1 + 1: |III|.",
-       "Put the letters together: [DCLXXXIII]. // Write the biggest part first. // Partition. Write each part. *Join them*."
+       "Put the letters together: [DCLXXXIII]. // Write the biggest part first. // Break apart. Write each part. *Join them*."
       ],
       "eq": [
        "683 =",
@@ -19259,7 +19259,7 @@
   {
    "q": "ido-1",
    "pre": "",
-   "post": "<h4>Introduce</h4><p>In this problem we partition 974.</p><h4>Teaching point</h4><p>974 = ",
+   "post": "<h4>Introduce</h4><p>In this problem we break apart 974.</p><h4>Teaching point</h4><p>974 = ",
    "row": [
     {
      "k": "datatable",
@@ -19322,11 +19322,11 @@
        ]
       ],
       "say": [
-       "Partition {974}: 900 + 70 + 4.",
+       "Break apart {974}: 900 + 70 + 4.",
        "900 is 1,000 − 100: |CM|.",
        "70 is 50 + 10 + 10: ~LXX~.",
        "4 is 5 − 1: |IV|.",
-       "Put the letters together: [CMLXXIV]. // Write the biggest part first. // Partition. Write each part. *Join them*."
+       "Put the letters together: [CMLXXIV]. // Write the biggest part first. // Break apart. Write each part. *Join them*."
       ],
       "eq": [
        "974 =",
@@ -19504,11 +19504,11 @@
        ]
       ],
       "say": [
-       "Partition {238}: 200 + 30 + 8.",
+       "Break apart {238}: 200 + 30 + 8.",
        "200 is 100 + 100: |CC|.",
        "30 is 10 + 10 + 10: ~XXX~.",
        "8 is 5 + 1 + 1 + 1: |VIII|.",
-       "Put the letters together: [CCXXXVIII]. // Write the biggest part first. // Partition. Write each part. *Join them*."
+       "Put the letters together: [CCXXXVIII]. // Write the biggest part first. // Break apart. Write each part. *Join them*."
       ],
       "eq": [
        "238 =",
@@ -19546,7 +19546,7 @@
   {
    "q": "wedo-2",
    "pre": "",
-   "post": "<h4>Introduce</h4><p>In this problem we check Nouf.</p><h4>Teaching point</h4><p>Partition",
+   "post": "<h4>Introduce</h4><p>In this problem we check Nouf.</p><h4>Teaching point</h4><p>Break apart",
    "row": [
     {
      "k": "datatable",
@@ -19599,7 +19599,7 @@
        ]
       ],
       "say": [
-       "Partition {99}: 90 + 9.",
+       "Break apart {99}: 90 + 9.",
        "90 is 100 − 10: |XC|.",
        "9 is 10 − 1: ~IX~.",
        "99 is [XCIX], not IC. It is [False]. // I goes only before V and X. // 90 and 9: *XC, then IX*."
@@ -19701,11 +19701,11 @@
        ]
       ],
       "say": [
-       "Partition {456}: 400 + 50 + 6.",
+       "Break apart {456}: 400 + 50 + 6.",
        "400 is 500 − 100: |CD|.",
        "50 is 1 letter: ~L~.",
        "6 is 5 + 1: |VI|.",
-       "Put the letters together: [CDLVI]. // Write the biggest part first. // Partition. Write each part. *Join them*."
+       "Put the letters together: [CDLVI]. // Write the biggest part first. // Break apart. Write each part. *Join them*."
       ],
       "eq": [
        "456 =",
@@ -20037,7 +20037,7 @@
        ]
       ],
       "say": [
-       "Partition {444}: 400 + 40 + 4.",
+       "Break apart {444}: 400 + 40 + 4.",
        "400 is 500 − 100: |CD|.",
        "40 is 50 − 10: ~XL~.",
        "4 is 5 − 1: |IV|.",
@@ -22372,9 +22372,9 @@
      "deg": 75,
      "rot": 52.5,
      "tri": 1,
-     "words": "a faces 75°, so a = 75°. Circle *b) vertically opposite angles are equal*.",
+     "words": "a faces 75°, so a = 75°. Circle *b) vertical angles are equal*.",
      "lb": "The reason:",
-     "v": "b) vertically opposite"
+     "v": "b) vertical angles"
     },
     {
      "k": "turns",
@@ -22382,9 +22382,9 @@
      "ask": "find",
      "deg": 75,
      "rot": 52.5,
-     "words": "The angle across the point is the same size. Circle *b) vertically opposite angles are equal*.",
+     "words": "The angle across the point is the same size. Circle *b) vertical angles are equal*.",
      "lb": "The reason:",
-     "v": "b) vertically opposite"
+     "v": "b) vertical angles"
     }
    ]
   }
@@ -23192,7 +23192,7 @@
      ],
      "rows": [
       "cube",
-      "cuboid",
+      "rectangular prism",
       "triangular prism"
      ],
      "data": [
@@ -23229,7 +23229,7 @@
         "0"
        ],
        [
-        "cuboid",
+        "rectangular prism",
         "2",
         "4",
         "0"
@@ -23254,11 +23254,11 @@
        "The net has {4 rectangles} and {2 squares}.",
        "Look at the faces of each shape in the table. Find the same numbers.",
        "A cube has 6 squares. A triangular prism has triangles. They |do not match|.",
-       "The net makes [a cuboid]. // A cuboid has 6 faces: 4 rectangles and 2 squares. // *4* rectangles, *2* squares: a cuboid."
+       "The net makes [a rectangular prism]. // A rectangular prism has 6 faces: 4 rectangles and 2 squares. // *4* rectangles, *2* squares: a rectangular prism."
       ],
       "eq": [
        "The net makes:",
-       "a cuboid"
+       "a rectangular prism"
       ]
      }
     }
@@ -23713,7 +23713,7 @@
      ],
      "rows": [
       "cube",
-      "cuboid",
+      "rectangular prism",
       "triangular prism",
       "square-based pyramid"
      ],
@@ -23756,7 +23756,7 @@
         "0"
        ],
        [
-        "cuboid",
+        "rectangular prism",
         "2",
         "4",
         "0"
@@ -23788,11 +23788,11 @@
        "The net has {4 rectangles} and {2 squares}.",
        "Look at the faces of each shape in the table. Find the same numbers.",
        "A cube has 6 squares. The other 2 shapes have triangles. They |do not match|.",
-       "The net makes [a cuboid]. // A cuboid has 6 faces: 4 rectangles and 2 squares. // *4* rectangles, *2* squares: a cuboid."
+       "The net makes [a rectangular prism]. // A rectangular prism has 6 faces: 4 rectangles and 2 squares. // *4* rectangles, *2* squares: a rectangular prism."
       ],
       "eq": [
        "The net makes:",
-       "a cuboid"
+       "a rectangular prism"
       ]
      }
     }
@@ -23912,7 +23912,7 @@
      ],
      "rows": [
       "cube",
-      "cuboid",
+      "rectangular prism",
       "square-based pyramid"
      ],
      "data": [
@@ -23949,7 +23949,7 @@
         "0"
        ],
        [
-        "cuboid",
+        "rectangular prism",
         "2",
         "4",
         "0"
@@ -23974,11 +23974,11 @@
        "Count the faces of the net: {4 rectangles} and {2 squares}.",
        "Look at the faces of each shape in the table. Find the same numbers.",
        "A cube has only squares. The pyramid has triangles. They |do not match|.",
-       "The net makes [a cuboid]. // It has 6 faces, and not all are squares. // *4* rectangles, *2* squares: a cuboid."
+       "The net makes [a rectangular prism]. // It has 6 faces, and not all are squares. // *4* rectangles, *2* squares: a rectangular prism."
       ],
       "eq": [
        "The net makes:",
-       "a cuboid"
+       "a rectangular prism"
       ]
      }
     }
@@ -29386,7 +29386,7 @@
        "b2": 220
       }
      ],
-     "words": "*No*. 1 line is bent, so they are not vertically opposite."
+     "words": "*No*. 1 line is bent, so they are not vertical angles."
     }
    ]
   },

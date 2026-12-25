@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What times 6 makes 24?",
    "look_for": {
     "right": "5: 24 cm² · 6: 36 · 7: 4",
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is the height when the area is 45 and the base is 9?",
    "look_for": {
     "right": "1: 9 × 4 = 36 cm² · 2: 5 cm",

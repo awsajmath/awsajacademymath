@@ -1,7 +1,7 @@
 """G1 · Missing number problems (support block).
 Sources: WRM Y2 Autumn Block 2 Step 21 worksheet, answers, TA pre-teach and its Guide D teaching guide (Curriculum
 Hub). Pictures are redrawn for SPED/ELL: the two sides of = as ten frames side by side (make both sides look the
-same), part-whole models to partition one number, and speech bubbles for Khadija and Amna."""
+same), part-whole models to break apart one number, and speech bubbles for Khadija and Amna."""
 import svg
 from lessons import yes_no, coins_svg, _gd
 from defs._yb02 import say, eq, calc, picks, W, guides, tf, sides, BLUE, GRN
@@ -39,14 +39,14 @@ L = dict(
         dict(prompt="Find the missing number. Make both sides the same.", svg=frames(10, 6, 12),
              work=eq("10 + 6 = 12 + {B}"), a="4",
              notes="DO: Read it: '10 plus 6 is equal to 12 plus something.' Point: the left side has 16. The right side has 12. SAY: 'How many more to make 16? 4.' Then the stem: '12 is 2 more than 10, so the missing number is 2 less than 6.'"),
-        dict(prompt="Partition 7 to find the missing number.", svg=PW(7, 3),
+        dict(prompt="Break apart 7 to find the missing number.", svg=PW(7, 3),
              work=eq("10 + 7 = 13 + {B}"), a="4",
-             notes="THINK ALOUD: '13 is 10 and 3. I partition 7 into 3 and 4. 10 + 3 + 4 is the same as 13 + 4.' Write 4. Check: 17 = 17."),
+             notes="THINK ALOUD: '13 is 10 and 3. I break apart 7 into 3 and 4. 10 + 3 + 4 is the same as 13 + 4.' Write 4. Check: 17 = 17."),
     ],
     wedo=[
         dict(prompt="Complete the part-whole model. Then find the missing number.", svg=PW(8, 4),
              work=eq("10 + 8 = 14 + {B}"), a="4 (8 = 4 + 4)",
-             notes="ASK: '14 is 10 and how many more?' (4.) 'Partition 8 into 4 and ...?' Partners say the stem."),
+             notes="ASK: '14 is 10 and how many more?' (4.) 'Break apart 8 into 4 and ...?' Partners say the stem."),
         dict(prompt="Complete the part-whole model. Then find the missing number.", svg=PW(6, 3),
              work=eq("20 + 6 = 23 + {B}"), a="3",
              notes="ASK: '23 is 20 and 3. What is left of the 6?' Choral: '23 is 3 more than 20, so the missing number is 3 less than 6.'"),
@@ -101,17 +101,17 @@ L["guide_url"] = "https://drive.google.com/file/d/15vzfHtRa7gL-DSHEDrhhiCganYbfv
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Both sides of = must be equal, so we find a missing number by matching the parts: “13 is 3 more than 10, so the missing number is 3 less than 6.”</p>
 <div class="dnm"><b>Do not miss:</b> the direction. If one part is more, the other part must be less to stay equal (for addition).</div>
-<h4>Key model</h4><p>Ten frames for both sides; a part-whole model to partition one number.</p>
+<h4>Key model</h4><p>Ten frames for both sides; a part-whole model to break apart one number.</p>
 <h4>Avoid</h4><p>Reading = as “makes” or “the answer is”. Column methods. A letter for the unknown.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add (fluency), place value, subtract tens, tens and ones.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Find a missing part: 7 is 3 and 4.</li><li>Subtract within 20: 14 − 7 = 7.</li><li>= means the same on both sides: 10 + 6 = 12 + 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot find a missing part of a part-whole model within 20, rebuild that first with cubes.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equal to</b> = the same on both sides</li><li><b>partition</b> = split a number into parts</li><li><b>missing number</b> = the number we find</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equal to</b> = the same on both sides</li><li><b>break apart</b> = split a number into parts</li><li><b>missing number</b> = the number we find</li></ul>
 <h4>Teacher words</h4><ul><li>“Read it: ___ plus ___ is equal to ___ plus something.”</li><li>“What do you know? Show it.”</li><li>“How can you make both sides the same?”</li></ul>
 <h4>Routine</h4><p>Read it, show what you know, match the parts, say the stem, check both sides.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Ten frames: make both sides look the same.</li><li>Partition one number to match the other side.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Ten frames: make both sides look the same.</li><li>Break apart one number to match the other side.</li></ol>
 <h4>Watch for</h4><ul><li><b>“12 is 2 more, so add 2 more”:</b> “This side grew by 2, so the other part must shrink by 2.”</li></ul>""",
-    "We Do": """<h4>Partner talk</h4><p>A reads the line with “is equal to”, B partitions; both say the stem; check both sides.</p>
+    "We Do": """<h4>Partner talk</h4><p>A reads the line with “is equal to”, B breaks apart; both say the stem; check both sides.</p>
 <h4>Watch for</h4><ul><li><b>Subtraction direction:</b> “30 is 4 less than 34, so take away 4 less.”</li><li><b>Reads = as the answer:</b> “Read it: is equal to.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, counters and part-whole mats on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read it, represent, match the part (addition within 20). Leave subtraction and the ★★★ problems until addition is secure.</p>""",
@@ -124,7 +124,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     tier2="Read every box aloud. Allow cubes, a ten frame and rods.")
-L["learn_guide"] = _gd(intro="In this part we learn 3 words: equal to, partition, missing number.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: equal to, break apart, missing number.",
     point="= means both sides have the same value, like a balance. 10 + 6 and 12 + 4 are both 16.",
     ell="Pre-teach 3 words. Show a balance with hands level for “equal to”.",
     student="“___ is ___ more than ___, so the missing number is ___ less.” Rehearse: choral, partner, on your own.",
@@ -152,22 +152,22 @@ guides(L, "ido", [
         say="“Both frames must show the same.”", student="“12 is 2 more than 10, so the missing number is 2 less than 6.”",
         ell="Point to each side of = as you read it.", tier2="Put counters on the right frame until both match.",
         watch="Writing 8 (2 more than 6). Response: “The right side already has 2 more. So add 2 less.”"),
-    _gd(intro="In this problem we partition 7 to match 13.",
-        steps=["13 is 10 and 3.", "Partition 7 into 3 and 4.", "10 + 3 + 4 is the same as 13 + 4.", "Write 4."],
-        tools=[PWT(7, 3)], point="Partition the number so one part matches the other side.", say="“Which part is already on the other side?”",
-        student="“7 can be partitioned into 3 and 4.”", ell="Frame: “___ can be partitioned into ___ and ___.”", tier2="Split 7 cubes into 3 and 4.",
+    _gd(intro="In this problem we break apart 7 to match 13.",
+        steps=["13 is 10 and 3.", "Break apart 7 into 3 and 4.", "10 + 3 + 4 is the same as 13 + 4.", "Write 4."],
+        tools=[PWT(7, 3)], point="Break apart the number so one part matches the other side.", say="“Which part is already on the other side?”",
+        student="“7 can be broken apart into 3 and 4.”", ell="Frame: “___ can be broken apart into ___ and ___.”", tier2="Split 7 cubes into 3 and 4.",
         watch="Working out 17 then 17 − 13 slowly. Response: “That works too. Now try matching the parts.”"),
 ])
 guides(L, "wedo", [
-    _gd(intro="In this problem we partition 8 to match 14.", steps=["14 is 10 and 4.", "Partition 8 into 4 and 4.", "Write 4."],
+    _gd(intro="In this problem we break apart 8 to match 14.", steps=["14 is 10 and 4.", "Break apart 8 into 4 and 4.", "Write 4."],
         tools=[PWT(8, 4)], point="Match the part that is already on the other side.", say="“14 is 10 and how many more?”",
         student="“14 is 4 more than 10, so the missing number is 4 less than 8.”", ell="Choral read the line.", tier2="Use cubes in a part-whole mat.",
         watch="Writing 12. Response: “Read it again: 14 plus something is equal to 18.”"),
-    _gd(intro="In this problem we partition 6 to match 23.", steps=["23 is 20 and 3.", "Partition 6 into 3 and 3.", "Write 3."],
+    _gd(intro="In this problem we break apart 6 to match 23.", steps=["23 is 20 and 3.", "Break apart 6 into 3 and 3.", "Write 3."],
         tools=[PWT(6, 3)], point="Same idea with tens: 23 is 3 more than 20.", say="“What is left of the 6?”",
         student="“23 is 3 more than 20, so the missing number is 3 less than 6.”", ell="Frame: “___ is ___ more than ___.”", tier2="Use base 10.",
         watch="Writing 9. Response: “The right side is already 3 more. Add 3 less.”"),
-    _gd(intro="In this problem we find a missing number in subtraction.", steps=["34 is 4 more than 30.", "Partition 7 into 4 and 3.", "Take away 3 from 30.", "Check: 27 = 27."],
+    _gd(intro="In this problem we find a missing number in subtraction.", steps=["34 is 4 more than 30.", "Break apart 7 into 4 and 3.", "Take away 3 from 30.", "Check: 27 = 27."],
         tools=[PWT(7, 4), {"k": "numberline", "from": 25, "to": 35}], point="Start with 4 less, so take away 4 less.",
         say="“30 has 4 fewer. Take away 4 less.”", student="“30 is 4 less than 34, so take away 4 less than 7.”", ell="Point down for “less”.",
         tier2="Check both sides on a number line.", watch="Writing 11. Response: “Check: 30 − 11 is 19, not 27.”"),
@@ -180,16 +180,16 @@ guides(L, "youdo", [
     _gd(intro="In this problem we make both sides the same.", steps=["1. The left side shows 14.", "2. The right side shows 12.", "3. How many more to make 14?", "4. Write it."],
         tools=[TF(14, 12)], point="= means both sides have the same value, so 12 + ? must make 14, like 10 + 4.", tell="“Count the empty boxes you need.”",
         ell="Frame: “12 and ___ make 14.”", tier2="Put counters on the right frame.", watch="Writing 4. Response: “12 + 4 is 16. Is that 14?”"),
-    _gd(intro="In this problem we partition 9 to match 15.", steps=["1. 15 is 10 and 5.", "2. Partition 9 into 5 and ___.", "3. Write the missing number."],
-        tools=[PWT(9, 5)], point="15 is 10 and 5 more, so partition 9 into 5 and 4: the missing number is 4.", tell="“Find the part that is already on the other side.”",
-        ell="Frame: “9 can be partitioned into 5 and ___.”", tier2="Use 9 cubes.", watch="Writing 5. Response: “5 is the part we match. What is the other part?”"),
+    _gd(intro="In this problem we break apart 9 to match 15.", steps=["1. 15 is 10 and 5.", "2. Break apart 9 into 5 and ___.", "3. Write the missing number."],
+        tools=[PWT(9, 5)], point="15 is 10 and 5 more, so break apart 9 into 5 and 4: the missing number is 4.", tell="“Find the part that is already on the other side.”",
+        ell="Frame: “9 can be broken apart into 5 and ___.”", tier2="Use 9 cubes.", watch="Writing 5. Response: “5 is the part we match. What is the other part?”"),
     _gd(intro="In this problem the missing number is on the left.", steps=["1. 10 + 5 = 15.", "2. 12 and what make 15?", "3. Write it."],
         tools=[TF(12, 15)], point="The missing number can be on either side.", tell="“Read the whole line first.”",
         ell="Choral: “12 plus something is equal to 10 plus 5.”", tier2="Work out 10 + 5 first.", watch="Writing 15. Response: “Read it again. Both sides must be 15.”"),
     _gd(intro="In this problem we find a missing number to take away.", steps=["1. 10 + 2 = 12.", "2. 17 take away what is 12?", "3. Write it."],
         tools=[{"k": "numberline", "from": 10, "to": 17}], point="★★ 17 take away the missing number must leave 12, the value of the other side.", tell="“Work out the side you know first.”",
         ell="Frame: “17 take away ___ is 12.”", tier2="Count back on a number line.", watch="Writing 12. Response: “17 − 12 is 5, not 12.”"),
-    _gd(intro="In this problem we partition 9 in subtraction.", steps=["1. 56 is 6 more than 50.", "2. Partition 9 into 6 and 3.", "3. Take away 3 from 50."],
+    _gd(intro="In this problem we break apart 9 in subtraction.", steps=["1. 56 is 6 more than 50.", "2. Break apart 9 into 6 and 3.", "3. Take away 3 from 50."],
         tools=[PWT(9, 6)], point="★★ Start with 6 less, so take away 6 less.", tell="“Take away less when you start with less.”",
         ell="Frame: “50 is 6 less than 56.”", tier2="Check: 47 = 47.", watch="Writing 15. Response: “Check both sides.”"),
     _gd(intro="In this problem we find the missing number in subtraction.", steps=["1. 25 is 3 less than 28.", "2. Take away 3 less than 6.", "3. Write 3.", "4. Check: 22 = 22."],

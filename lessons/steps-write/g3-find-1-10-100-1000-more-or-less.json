@@ -118,14 +118,14 @@
   "goal": "We decide: 3,562 is 1,000 more than what number? Is Wafa correct?",
   "steps": [
    "The missing number is smaller than 3,562.",
-   "Work backwards: take 1,000 away.",
+   "Work backward: take 1,000 away.",
    "3 thousands − 1 thousand = 2 thousands.",
    "Wafa added 1,000 instead.",
    "So circle No. The number is 2,562."
   ],
   "why": "1,000 more than 2,562 is 3,562.",
   "say": [
-   "I work backwards.",
+   "I work backward.",
    "3,562 − 1,000 = 2,562.",
    "Wafa is not right."
   ],
@@ -290,7 +290,7 @@
   ],
   "why": "1,000 less undoes 1,000 more: 3,942 − 1,000 = 2,942.",
   "say": [
-   "I work backwards.",
+   "I work backward.",
    "I take 1,000 away.",
    "Rashid's number is 2,942."
   ],

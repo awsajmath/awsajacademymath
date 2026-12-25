@@ -347,7 +347,7 @@
   "goal": "We find: 1 more than 8. Color it.",
   "steps": [
    "Find 8 on the track.",
-   "The track goes backwards. Look for the next number after 8.",
+   "The track goes backward. Look for the next number after 8.",
    "So color 9."
   ],
   "why": "9 comes just after 8.",

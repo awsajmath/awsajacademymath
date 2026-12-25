@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Convert between metric and imperial units",
+  "subtitle": "Convert between metric and customary units",
   "grade": "G4",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"1 inch ≈ 2.5 cm. Convert.\"",
    "ccss": "4.MD.A.1, 4.MD.A.2",
    "source_lesson": {
-    "title": "Convert between metric and imperial units",
+    "title": "Convert between metric and customary units",
     "url": "lessons/g4-convert-between-metric-and-imperial-units/",
     "problem": "Exit 1"
    },
@@ -50,7 +50,7 @@
    "read_aloud": "Say: \"1 kg ≈ 2.2 lb. Convert.\"",
    "ccss": "4.MD.A.1, 4.MD.A.2",
    "source_lesson": {
-    "title": "Convert between metric and imperial units",
+    "title": "Convert between metric and customary units",
     "url": "lessons/g4-convert-between-metric-and-imperial-units/",
     "problem": "Exit 2"
    },

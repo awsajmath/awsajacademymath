@@ -27,7 +27,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "A 1 liter jug, a 500 mL jug, water, a place value chart, sticky notes for the water line.",
+   "example": "A 1 liter pitcher, a 500 mL pitcher, water, a place value chart, sticky notes for the water line.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -53,15 +53,15 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "4 per group of 3 or 4 (16 for the class with the teacher set)",
    "per": "group",
    "per_amount": 4,
    "class_total": 16,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "lesson",
-   "example": "Show a 1,000 mL jug with water to 600.",
+   "example": "Show a 1,000 mL pitcher with water to 600.",
    "sources": [
     "Check 6",
     "Check 7",
@@ -164,7 +164,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "warm-up or check only",
-   "example": "Fill a 1 liter jug with a 100 mL cup.",
+   "example": "Fill a 1 liter pitcher with a 100 mL cup.",
    "sources": [
     "Warm-up 1",
     "Check 6"
@@ -221,7 +221,7 @@
  "screen_tools": [
   {
    "id": "jug",
-   "name": "Measuring jug"
+   "name": "Measuring pitcher"
   },
   {
    "id": "compare",
@@ -232,6 +232,6 @@
    "name": "Number line (open, fractions, decimals, jumps)"
   }
  ],
- "support_line": "A 1 liter jug, a 500 mL jug, water, a place value chart, sticky notes for the water line.",
+ "support_line": "A 1 liter pitcher, a 500 mL pitcher, water, a place value chart, sticky notes for the water line.",
  "problems_scanned": 34
 }

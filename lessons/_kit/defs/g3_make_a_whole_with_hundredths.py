@@ -249,7 +249,7 @@ for p, g in zip(L["youdo"], [
         point="★★★ Add the known parts, then find the bond to 1.",
         tell="“Add the two 0.25 first.”", ell="Frame: “25 hundredths and 25 hundredths make ___.”",
         tier2="Shade 25 and 25 on a grid.", watch="Writing 0.75. Response: “There are two 0.25 parts.”",
-        reveals="Partitions 1 into 3 parts."),
+        reveals="Breaks apart 1 into 3 parts."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we write a bond to 1 two ways.",

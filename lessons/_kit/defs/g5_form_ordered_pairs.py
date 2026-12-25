@@ -318,10 +318,10 @@ L["warm4_guides"] = [
        [{"k": "barmodel", "mode": "share", "total": 24, "groups": 4, "each": "?", "answer": 6}, {"k": "fractionbar", "den": 4, "shaded": 3}],
        (["Take 24 counters.", "Share them into 4 equal groups: 6 each.", "Take 3 groups: 18."], ["Draw a bar of 24 in 4 equal parts.", "Shade 3 parts: 6 + 6 + 6."], "“Find one quarter first, then take 3.”")),
     _W("In this box we change 2 L 400 mL to mL.", ["2 L = 2,000 mL.", "Add 400 mL.", "Write 2,400."],
-       "A liter is 1,000 mL, so 2 liters is 2,000 mL, and 400 mL more makes 2,400.", "Frame: “2 liters 400 milliliters is ___ milliliters.”", "A measuring jug and a conversion table.",
+       "A liter is 1,000 mL, so 2 liters is 2,000 mL, and 400 mL more makes 2,400.", "Frame: “2 liters 400 milliliters is ___ milliliters.”", "A measuring pitcher and a conversion table.",
        "Writing 2,004 or 240. Response: “2 L is 2,000 mL. Then add 400.”",
        [{"k": "convert", "pair": "l-ml", "rows": [1, 2]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1000, 1000, 400], "answer": 2400, "unit": "mL"}],
-       (["Fill 2 jugs of 1 L and one to 400 mL.", "Count: 1,000, 2,000, 2,400 mL."], ["Bar: 1,000 + 1,000 + 400.", "Total 2,400 mL."], "“Each liter is 1,000 milliliters.”")),
+       (["Fill 2 pitchers of 1 L and one to 400 mL.", "Count: 1,000, 2,000, 2,400 mL."], ["Bar: 1,000 + 1,000 + 400.", "Total 2,400 mL."], "“Each liter is 1,000 milliliters.”")),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 

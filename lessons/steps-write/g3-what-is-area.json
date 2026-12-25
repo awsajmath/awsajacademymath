@@ -253,7 +253,7 @@
  "warm-1": {
   "goal": "We find: 23 × 3 = .",
   "steps": [
-   "Partition 23: 20 + 3.",
+   "Break apart 23: 20 + 3.",
    "20 × 3 = 60.",
    "3 × 3 = 9.",
    "Add the parts: 60 + 9 = 69.",
@@ -261,7 +261,7 @@
   ],
   "why": "23 is 20 and 3, so 3 groups of 23 are 3 groups of 20 and 3 groups of 3.",
   "say": [
-   "Partition 23 into 20 and 3.",
+   "Break apart 23 into 20 and 3.",
    "Multiply each part by 3.",
    "60 + 9 = 69."
   ],

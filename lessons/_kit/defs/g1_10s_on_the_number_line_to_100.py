@@ -94,7 +94,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Reading 1s between the 10s: that is the next step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, place value, shape, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 10s: 10, 20, 30, 40.</li><li>10 more than 60 is 70.</li><li>Count the intervals on a 0 to 50 line: 5.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting in 10s from 40 or 60 is shaky, stay here: run the instructional assistant pre-teach with base 10 rods (count forwards and back) before any partly labeled line.</div>""",
+<div class="dnm"><b>Gate:</b> if counting in 10s from 40 or 60 is shaky, stay here: run the instructional assistant pre-teach with base 10 rods (count forward and back) before any partly labeled line.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the gap between two marks</li><li><b>start and end</b> = the first and last numbers</li><li><b>multiple of 10</b> = 10, 20, 30 ...</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the start? What is the end?”</li><li>“How many intervals? What is each one worth?”</li><li>“Count in 10s. Point to each mark.”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Choral, partner, alone.</p>""",

@@ -110,7 +110,7 @@
   "answer": "The input is 36. 45 − 9 = 36."
  },
  "ido-2": {
-  "goal": "We find: the input. We work backwards.",
+  "goal": "We find: the input. We work backward.",
   "steps": [
    "The output is 46. Start at the output.",
    "The machine did − 3. The opposite is + 3.",
@@ -143,7 +143,7 @@
   "answer": "27 + 9 = 36. The output is 36."
  },
  "wedo-1": {
-  "goal": "We find: the input. We work backwards.",
+  "goal": "We find: the input. We work backward.",
   "steps": [
    "The output is 32. Start at the output.",
    "The machine did + 15. The opposite is − 15.",
@@ -176,7 +176,7 @@
   "answer": "50 − 7 = 43. The output is 43."
  },
  "youdo-3": {
-  "goal": "We find: the input. We work backwards.",
+  "goal": "We find: the input. We work backward.",
   "steps": [
    "The output is 21. Start at the output.",
    "The machine did − 2. The opposite is + 2.",
@@ -193,7 +193,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
-  "goal": "We find: the input. We work backwards.",
+  "goal": "We find: the input. We work backward.",
   "steps": [
    "The output is 350. Start at the output.",
    "The machine did × 10. The opposite is ÷ 10.",
@@ -249,7 +249,7 @@
   "steps": [
    "Every input goes through the same machine: + 10.",
    "For each input, do + 10: 8 and 25.",
-   "For an output with no input, work backwards from 14 and 40: do − 10.",
+   "For an output with no input, work backward from 14 and 40: do − 10.",
    "So 8 + 10 = 18, 25 + 10 = 35, 14 − 10 = 4 and 40 − 10 = 30."
   ],
   "why": "The machine does + 10. − 10 takes an output back to its input.",

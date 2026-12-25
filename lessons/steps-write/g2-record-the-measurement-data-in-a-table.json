@@ -97,16 +97,16 @@
   "goal": "We find: how many of each length.",
   "steps": [
    "The lengths are 6, 4, 6, 5, 6.",
-   "Find each 4 and tick it. 4 is there 1 time.",
-   "Find each 5 and tick it. 5 is there 1 time.",
-   "Find each 6 and tick it. 6 is there 3 times.",
+   "Find each 4 and check off it. 4 is there 1 time.",
+   "Find each 5 and check off it. 5 is there 1 time.",
+   "Find each 6 and check off it. 6 is there 3 times.",
    "Check: 1 + 1 + 3 = 5 lengths.",
    "So 4 inches: 1, 5 inches: 1 and 6 inches: 3."
   ],
   "why": "We count each length once, so the counts add up to all 5 lengths.",
   "say": [
    "Count each length.",
-   "Tick each one you count.",
+   "Check off each one you count.",
    "1 + 1 + 3 = 5 lengths."
   ],
   "answer": "4 inches: 1. 5 inches: 1. 6 inches: 3."
@@ -133,16 +133,16 @@
   "goal": "We find: how many of each length.",
   "steps": [
    "The lengths are 3, 5, 3, 4, 3.",
-   "Find each 3 and tick it. 3 is there 3 times.",
-   "Find each 4 and tick it. 4 is there 1 time.",
-   "Find each 5 and tick it. 5 is there 1 time.",
+   "Find each 3 and check off it. 3 is there 3 times.",
+   "Find each 4 and check off it. 4 is there 1 time.",
+   "Find each 5 and check off it. 5 is there 1 time.",
    "Check: 3 + 1 + 1 = 5 lengths.",
    "So 3 inches: 3, 4 inches: 1 and 5 inches: 1."
   ],
   "why": "We count each length once, so the counts add up to all 5 lengths.",
   "say": [
    "Count each length.",
-   "Tick each one you count.",
+   "Check off each one you count.",
    "3 + 1 + 1 = 5 lengths."
   ],
   "answer": "3 inches: 3. 4 inches: 1. 5 inches: 1."
@@ -172,7 +172,7 @@
   "steps": [
    "Each row is one child.",
    "Look down the Length column: 24, 25, 24, 24, 23.",
-   "Tick the same lengths together. How many times is one there?",
+   "Check off the same lengths together. How many times is one there?",
    "Find the length that is there the most times.",
    "So 24 is there 3 times. Most children write 24 inches."
   ],

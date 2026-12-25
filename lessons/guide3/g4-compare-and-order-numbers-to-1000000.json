@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "Which sign goes between 1,003 and 978?",
    "look_for": {
     "right": "5: > · 6: 40,000 · 7: 15,120",

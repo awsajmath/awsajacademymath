@@ -43,7 +43,7 @@ WRONG = {
         (r"on each plate", "equal groups, not counting"),
         (r"How many \w+\? How many dots|1\. Count .* 2\. Find|Count the cars\. Count the counters", "two counts to match, not one count"),
         (r"points for each", "word problem (groups of 10), not counting"),
-        (r"\d+ = (10|20) \+", "partition, not counting"),
+        (r"\d+ = (10|20) \+", "break apart, not counting"),
         (r"greatest first", "order numbers, not counting"),
     ],
     "sequence": [
@@ -56,7 +56,7 @@ WRONG = {
         (r"does not belong|in both counts|What do you see", "reasoning, not a number track"),
         (r"interval|÷", "number line: work out what each interval is worth"),
         (r"What comes after ten thousands", "place value names, not a number track"),
-        (r"\[PIC\]\[PIC\]\[PIC\]\[PIC\] \|\| *$|Find the missing numbers\. \| \[PIC\]", "partition (missing parts), not a number track"),
+        (r"\[PIC\]\[PIC\]\[PIC\]\[PIC\] \|\| *$|Find the missing numbers\. \| \[PIC\]", "break apart (missing parts), not a number track"),
         (r"^\| Count in (10|100)s\. \[PIC\]$|How many\? Count in", "count a picture in tens or hundreds (how many), not a number track"),
     ],
     "numberline": [
@@ -87,9 +87,9 @@ WRONG = {
         (r"more ten than", "1 more ten = 10 more, written as tens (the rule read it as 1 more)"),
     ],
     "partition": [
-        (r"in \d ways|\d ways to|new way|Break 1 ten|Exchange 1 hundred|new ways|= \+ \d[1-9]\b", "flexible partition (not place value parts)"),
-        (r"Find the whole|^\| *= \d|\| \d+ \+ \d+ =", "find the whole from its parts (inverse), not partition"),
-        (r"Use (2|all 3) cards", "an open task, not partition"),
+        (r"in \d ways|\d ways to|new way|Break 1 ten|Exchange 1 hundred|new ways|= \+ \d[1-9]\b", "different ways to break apart (not place value parts)"),
+        (r"Find the whole|^\| *= \d|\| \d+ \+ \d+ =", "find the whole from its parts (inverse), not break apart"),
+        (r"Use (2|all 3) cards", "an open task, not break apart"),
     ],
     "tensones": [
         (r"in words", "number words, not tens and ones"),
@@ -116,7 +116,7 @@ WRONG = {
 }
 WRONG = {k: [(re.compile(p, re.I), why) for p, why in v] for k, v in WRONG.items()}
 CHOOSE = re.compile(r"Circle|\ba\)|Point to|card\b", re.I)
-TWO = re.compile(r"\bThen\b|\b2\. |each number|each word|and in words|Write 1 (less|more) and|1 more and 1 less|Write the number shown\. Partition|"
+TWO = re.compile(r"\bThen\b|\b2\. |each number|each word|and in words|Write 1 (less|more) and|1 more and 1 less|Write the number shown\. Break apart|"
                  r"nearest 10, 100|Then to the nearest|What number\? \||How many \w+\? How many|at each arrow|at the arrows|arrows point|"
                  r"in each number|\. Round it", re.I)
 
@@ -194,7 +194,7 @@ def key_number(t, r):
     elif t == "digitvalue":
         m = re.search(r" in ([\d,]+)", text)
     elif t == "partition":
-        m = re.search(r"(?:Partition|Write) ([\d,]+)", text)
+        m = re.search(r"(?:Break apart|Write) ([\d,]+)", text)
     if m:
         return int(m.group(1).replace(",", ""))
     m = t == "tensones" and re.search(r"(?:(\d+) hundreds?\W+)?(\d+) tens?\W+(?:and )?(\d+) ones?", a)

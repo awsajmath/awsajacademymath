@@ -21,10 +21,10 @@
   {
    "id": "G3_Divide_a_3_digit_number_by_a_1_digit_number-exit-1",
    "n": 1,
-   "prompt": "Find 636 ÷ 6. Partition.",
+   "prompt": "Find 636 ÷ 6. Break apart.",
    "kind": "text",
    "answer_line": "600 ÷ 6 = ___    36 ÷ 6 = ___    636 ÷ 6 = ___",
-   "read_aloud": "Say: \"Find 636 ÷ 6. Partition.\"",
+   "read_aloud": "Say: \"Find 636 ÷ 6. Break apart.\"",
    "ccss": "4.NBT.B.6",
    "source_lesson": {
     "title": "Divide a 3-digit number by a 1-digit number",

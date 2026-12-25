@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What are the factors of 9?",
    "look_for": {
     "right": "5: 1 (just 1) · 6: 1, 3, 9 · 7: 1, 17",

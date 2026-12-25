@@ -33,7 +33,7 @@
    "say": "Look at our path: today we read and write thousandths as decimals.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to read, write and partition thousandths as fractions.",
+    "right": "We learned to read, write and break apart thousandths as fractions.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is 23 hundredths as a decimal?",
    "look_for": {
     "right": "5: 0.23 · 6: 1 · 7: 0.04",

@@ -2,7 +2,7 @@
 Sources: WRM Y5 Summer Block 3 (Decimals) Step 3 teaching slides, worksheet, TA pre-teach and its Guide D teaching guide
 (Curriculum Hub). To cross 1 we bridge through it, the same way we bridge 10 with whole numbers: complete to 1, then add
 the rest (0.8 + 0.5: 0.8 + 0.2 = 1, 1 + 0.3 = 1.3); to subtract, take away down to 1, then the rest (1.3 − 0.7: 1.3 −
-0.3 = 1, 1 − 0.4 = 0.6). 10 tenths make 1 whole, so 0.8 + 0.5 is never 0.13. With hundredths, partition the second
+0.3 = 1, 1 − 0.4 = 0.6). 10 tenths make 1 whole, so 0.8 + 0.5 is never 0.13. With hundredths, break apart the second
 number so one part makes 1 (0.78 + 0.47 = 0.78 + 0.22 + 0.25). No column algorithm. Pictures are our own: ten frames of
 tenth counters, number lines with 2 labeled jumps and 1 marked in red, part-whole models. Test formats practiced:
 multiple choice, "circle all that apply", True / False with "Explain", a multi-step word problem with its own working
@@ -69,7 +69,7 @@ L = dict(
              a="0.9 (jumps: 0.5 back to 1, then 0.1 more)"),
         dict(prompt="Khawla says: “0.9 + 0.4 = 0.13.” Circle True or False. Explain.", work=TF + frs("0.9 + 0.1 = 1", "0.9 + 0.4 = {B}"),
              a="1.3 · False: 10 tenths make 1 whole"),
-        dict(prompt="Add 0.78 + 0.47. Partition 0.47 to make 1.", svg=pwhole("0.47", ["0.22", None]), work=frs("0.78 + 0.22 = 1", "1 + {B} = {B}"),
+        dict(prompt="Add 0.78 + 0.47. Break apart 0.47 to make 1.", svg=pwhole("0.47", ["0.22", None]), work=frs("0.78 + 0.22 = 1", "1 + {B} = {B}"),
              a="0.25; 1.25"),
     ],
     youdo=[
@@ -98,17 +98,17 @@ L["guide_url"] = "https://drive.google.com/file/d/1N2_ZdFK8AdBPjKBnIxw6upy5KfbkH
 L["guide"] = guide(
     one="To cross 1 we bridge through it: complete to 1, then add or subtract the rest: “0.8 is 0.2 away from 1; 1 + 0.3 = 1.3, so 0.8 + 0.5 = 1.3.”",
     dnm="10 tenths make 1 whole, so 0.8 + 0.5 is 1.3, never 0.13. Subtract down to 1 first, then the rest (do not reverse the 2 jumps).",
-    model="2 ten frames of tenth counters (fill the first to 1), then a number line with 1 marked and 2 jumps, then a part-whole model to partition.",
+    model="2 ten frames of tenth counters (fill the first to 1), then a number line with 1 marked and 2 jumps, then a part-whole model to break apart.",
     avoid="The column algorithm before the make-1 idea is secure; adding digits with no exchange; mixing tenths and hundredths.",
     strands=["multiplication facts (fluency)", "add decimals (last week)", "rounding (last month)", "subtract 3-digit numbers (last term)"],
     checks=["0.8 + 0.2 = 1.", "8 + 5: 8 + 2 = 10, then 3: 13.", "0.5 is 0.2 and 0.3."],
     gate="if complements to 1 are shaky, bridging fails: practice “0.8 and ___ make 1” on a ten frame before any crossing.",
     vocab=[("complement", "the number that makes 1: 0.8 and 0.2"), ("partition", "split a number into parts"), ("whole", "1 whole is 10 tenths")],
     words=["“How far is this number from 1?”", "“Make 1 first, then add the rest.”",
-           "“Subtract down to 1, then take away what is left.”", "“How can you partition the second number to make 1?”"],
-    routine="Find how far the first number is from 1. Partition the second number. Jump to 1. Jump the rest. Say both jumps.",
+           "“Subtract down to 1, then take away what is left.”", "“How can you break apart the second number to make 1?”"],
+    routine="Find how far the first number is from 1. Break apart the second number. Jump to 1. Jump the rest. Say both jumps.",
     route=["Same as 8 + 5 = 13: 0.8 + 0.5 = 1.3.", "Ten frames: fill the first frame to 1 (0.7 + 0.5).", "Number line: jump to 1, then the rest (0.8 + 0.7).",
-           "Subtract: down to 1, then the rest (1.3 − 0.7).", "Hundredths: partition to make 1 (0.78 + 0.47).", "Word problems and “more or less than 1?”"],
+           "Subtract: down to 1, then the rest (1.3 − 0.7).", "Hundredths: break apart to make 1 (0.78 + 0.47).", "Word problems and “more or less than 1?”"],
     ido_watch=["<b>Writes 0.12 for 0.7 + 0.5:</b> “10 tenths fill the frame: that is 1 whole.”", "<b>Stops at 1:</b> “You reached 1. What is left to add?”"],
     talk="Partner A says how far the number is from 1. Partner B says both jumps and the answer. Swap.",
     wedo_watch=["<b>Agrees with Khawla:</b> “Count the tenths: 9 and 4 is 13 tenths. How many wholes?”", "<b>Takes 0.6 from 1:</b> “First take 1.5 down to 1.”"],
@@ -117,12 +117,12 @@ L["guide"] = guide(
     skip="Protect: bridge 1 with tenths, adding and subtracting (★ 1 to 3). Leave “circle all” (★★ 6) and Khadija's claim (★★★ 8) until tenths are secure.",
     exits=["1 and 1.3: bridges 1 when adding.", "0.5: bridges 1 when subtracting (1.4 − 0.4 − 0.5)."],
     show="Show 1.78 − 0.8. “Will the answer be more or less than 1? How do you know?” Less: 0.8 is more than 0.78.",
-    stems="“0.__ is 0.__ away from 1.” “0.__ can be partitioned into 0.__ and 0.__.” “1 + 0.__ = 1.__.” “I subtracted to 1, then the rest.”",
+    stems="“0.__ is 0.__ away from 1.” “0.__ can be broken apart into 0.__ and 0.__.” “1 + 0.__ = 1.__.” “I subtracted to 1, then the rest.”",
     support="2 ten frames and tenth counters, a 0 to 2 number line in tenths with 1 marked, part-whole mats.",
 )
-L["learn_guide"] = gd(intro="In this part we learn 3 words: complement, partition and whole.",
-                      point="0.8 needs 0.2 to make 1 whole (10 tenths fill the frame). So we partition 0.5 into 0.2 and 0.3: 1 whole and 3 tenths is 1.3.",
-                      ell="Point to the full frame: “1 whole”. Move 2 counters: “complement”. Split 0.5: “partition”. Students echo.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: complement, break apart and whole.",
+                      point="0.8 needs 0.2 to make 1 whole (10 tenths fill the frame). So we break apart 0.5 into 0.2 and 0.3: 1 whole and 3 tenths is 1.3.",
+                      ell="Point to the full frame: “1 whole”. Move 2 counters: “complement”. Split 0.5: “break apart”. Students echo.",
                       student="“0.8 is 0.2 away from 1. 1 + 0.3 = 1.3.” Choral, partner, alone.",
                       tier2="Use real tenth counters: fill the first frame, then put the rest in the second frame.",
                       watch="Students who write 0.13. Response: “How many tenths fill a frame? What do 10 tenths make?”")
@@ -133,7 +133,7 @@ attach(L, {
           "Ten frame with 8 counters.", "Writing 0.12 or 2. Response: “How many tenths fill the frame?”", tools=[TF10(8, 0)]),
         N("In this problem we make 10.", "8 + 2 = 10, then 3 more: 13.", ["8 + 2 = 10.", "10 + 3 = 13."], "Frame: “8 and 2 make 10.”",
           "2 ten frames.", "Counting on in 1s. Response: “Fill the frame first.”", tools=[TF10(8, 5)]),
-        N("In this problem we partition.", "0.5 is 0.2 and 0.3.", ["5 = 2 + 3.", "0.3."], "Frame: “0.5 is 0.2 and ___.”",
+        N("In this problem we break apart.", "0.5 is 0.2 and 0.3.", ["5 = 2 + 3.", "0.3."], "Frame: “0.5 is 0.2 and ___.”",
           "5 tenth counters split into 2 groups.", "Writing 0.7 (added). Response: “The parts make the whole.”", tools=[PW(0.5, [0.2, "?"])]),
     ],
     "ido": [
@@ -157,7 +157,7 @@ attach(L, {
         N("In this problem we check Khawla's sum.", "9 tenths + 4 tenths = 13 tenths. 10 tenths make 1 whole: 1.3, not 0.13.",
           ["0.9 + 0.1 = 1.", "0.3 left.", "1.3: circle False."], "Frame: “10 tenths make 1 whole.”",
           "2 ten frames.", "Circling True. Response: “Is 0.13 more or less than 0.9?”", tools=[TF10(9, 4)]),
-        N("In this problem we partition hundredths.", "0.78 needs 0.22 to make 1. 0.47 is 0.22 and 0.25. 1 + 0.25 = 1.25.",
+        N("In this problem we break apart hundredths.", "0.78 needs 0.22 to make 1. 0.47 is 0.22 and 0.25. 1 + 0.25 = 1.25.",
           ["0.78 + 0.22 = 1.", "0.47 − 0.22 = 0.25.", "1.25."], "Frame: “0.47 is 0.22 and 0.25.”",
           "Hundred square: fill to 1.", "Writing 1.115 or 0.125. Response: “Hundredths with hundredths.”", tools=[PW(0.47, [0.22, "?"])]),
     ],

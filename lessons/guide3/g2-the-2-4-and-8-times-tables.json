@@ -16,7 +16,7 @@
   {"n": 14, "say": "The 8s facts are double the 4s facts.", "ask": "Which fact is double 6 × 4?", "look_for": {"right": "b) 6 × 8", "mistake": "Circles a) 6 × 2: halves, not doubles."}},
   {"n": 15, "say": "Find 6 × 8 first, then take away 20.", "ask": "How many stickers are left?", "look_for": {"right": "48; 48 − 20 = 28 stickers", "mistake": "Stops at 48 and forgets the 20 she used."}},
   {"n": 16, "say": "Let's check your You Do answers.", "ask": "How many stickers are left in problem 3?", "look_for": {"right": "1: 16; 32 · 2: b) 6 × 8 · 3: 48; 48 − 20 = 28 stickers", "mistake": "Writes 48 for 3: forgets the 20 she used."}},
-  {"n": 17, "say": "Work alone, then tick how you feel.", "ask": "What is 5 × 8?", "look_for": {"right": "1: 24; 48 · 2: 10; 20; 40", "mistake": "Writes 6 × 8 = 36: adds 24 + 12."}},
+  {"n": 17, "say": "Work alone, then check how you feel.", "ask": "What is 5 × 8?", "look_for": {"right": "1: 24; 48 · 2: 10; 20; 40", "mistake": "Writes 6 × 8 = 36: adds 24 + 12."}},
   {"n": 18, "say": "Use doubles: 4s are double 2s, and 8s are double 4s.", "ask": "What is 9 × 8?", "look_for": {"right": "24; 72", "mistake": "Writes 64 for 9 × 8: mixes it up with 8 × 8."}},
   {"n": 19, "say": "Double 10 × 2 to get 10 × 4.", "ask": "What is 10 × 8?", "look_for": {"right": "40; 80", "mistake": "Writes 18 for 10 × 8: adds, not multiplies."}},
   {"n": 20, "say": "Ask how many 8s make 40.", "ask": "What are the missing numbers?", "look_for": {"right": "5; 8", "mistake": "Writes 32: does 40 − 8."}},

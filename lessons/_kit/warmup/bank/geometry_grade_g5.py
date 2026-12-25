@@ -9,7 +9,7 @@ shapes, coordinates in the first quadrant and in all 4 quadrants, reflections in
 Core and Support (Support: rounder or smaller numbers, a picture that shows the numbers, fewer words, 2 choices).
 
 Drawings are our own SVG: geometry_grade_g4.py (fan of angles, protractor, poly_pic: a polygon drawn to scale with its
-angles, side labels, equal-side ticks and a side carried on past a corner), geometry_g3.py (the first-quadrant grid)
+angles, side labels, equal-side tick marks and a side carried on past a corner), geometry_g3.py (the first-quadrant grid)
 and, here, a 4-quadrant grid (qgrid), nets (net_pic, cube_net), circles (circle_pic) and rectangles at one scale
 (rects_pic). Elements the answer is read from carry a class, so solve() measures the answer again from the PICTURE
 where it can: polygon.shp (a shape's corners), line.ar (a fan's rays), line.ray (protractor arms), line.qaxis data-ox
@@ -46,7 +46,7 @@ SKILLS = {
     'coordprob5': 'missing coordinates with negative numbers: a rectangle\'s 4th vertex, a side length, a point on a line',
     'quad1': 'the first quadrant: read and plot coordinates; points on an axis',
     'trans5': 'translate points in 4 quadrants; describe a translation',
-    'vertopp': 'vertically opposite angles are equal; with angles on a straight line',
+    'vertopp': 'vertical angles are equal; with angles on a straight line',
 }
 MIN_H = {   # mm: the smallest height each picture can print at and still be read (labels about 3 mm)
     'tri180': 30, 'tri2step': 32, 'triiso': 30, 'polysum': 28, 'quad360': 30, 'anglecalc': 30, 'circles5': 26, 'hier': 26,
@@ -76,7 +76,7 @@ RULES = [('missing angles', 'tri2step'), ('special cases', 'triiso'), ('angles i
          ('circles', 'circles5'), ('hierarchy', 'hier'), ('draw shapes', 'drawshape'), ('measure and classify', 'measclass'),
          ('nets', 'nets'), ('four quadrants', 'quad4'), ('reflections', 'reflect5'), ('similar', 'similar'),
          ('problems with coordinates', 'coordprob5'), ('first quadrant', 'quad1'), ('translations', 'trans5'),
-         ('vertically opposite', 'vertopp')]
+         ('vertical angles', 'vertopp')]
 
 
 def an(w, cap=False):
@@ -530,7 +530,7 @@ def quad360(grade, level, rng):
               steps=[S('Add the 3 angles you know.', ' + '.join(map(str, known)) + f' = {sum(known)}'), S('Subtract from 360.', f'360 − {sum(known)} = {ans}'), S('x =', f'{ans}°')])
 
 
-# ================================================================ calculate angles; vertically opposite
+# ================================================================ calculate angles; vertical angles
 def anglecalc(grade, level, rng):
     sup = level == 'Support'
     r = rng.random()
@@ -593,11 +593,11 @@ def vertopp(grade, level, rng):
         secs = [s_ for s_ in secs if s_[2]]
         pic = G4.fan(rays, secs, 260, 220)
         opts = ['Yes', 'No']
-        return mk('vertopp', grade, level, 'Are angles a and b vertically opposite?', choice(opts, 0 if opp else 1), pic,
-                  mistakes='Yes: a and b are next to each other on a straight line. Vertically opposite angles face each other across the point.' if not opp else
-                  'No: a and b face each other across the crossing point, so they are vertically opposite.',
-                  say='Vertically opposite angles face each other across the point where 2 straight lines cross.',
-                  stuck='Cross 2 pencils. Point to the angles that face each other. Reteach: vertically opposite angles.',
+        return mk('vertopp', grade, level, 'Are angles a and b vertical angles?', choice(opts, 0 if opp else 1), pic,
+                  mistakes='Yes: a and b are next to each other on a straight line. Vertical angles face each other across the point.' if not opp else
+                  'No: a and b face each other across the crossing point, so they are vertical angles.',
+                  say='Vertical angles face each other across the point where 2 straight lines cross.',
+                  stuck='Cross 2 pencils. Point to the angles that face each other. Reteach: vertical angles.',
                   ell='Say "opposite: across from each other".', tier2='Put a finger on a. Go straight across the point. Do you land on b?',
                   calc=dict(i=i, j=j),
                   steps=[S('Find the crossing point.', ''), S('Go straight across the point from a.', ''), S('Yes, they face each other.' if opp else 'No, they are next to each other.', 'Yes' if opp else 'No')])
@@ -611,8 +611,8 @@ def vertopp(grade, level, rng):
               read='2 straight lines cross. Find angle a.',
               mistakes=(f'{180 - size[give]}: a is opposite the {size[give]}° angle, so it is equal.' if opp else
                         f'{size[give]}: a is next to the {size[give]}° angle on a straight line. They add to 180°.'),
-              say='Vertically opposite angles are equal. Angles next to each other on a straight line add to 180°.',
-              stuck='Cross 2 pencils and look at the angles that face each other. Reteach: vertically opposite angles.',
+              say='Vertical angles are equal. Angles next to each other on a straight line add to 180°.',
+              stuck='Cross 2 pencils and look at the angles that face each other. Reteach: vertical angles.',
               ell='Say "opposite: equal". Point across the crossing.', tier2='Is a across from the angle, or next to it?',
               calc=dict(i=ask, j=(ask + 1) % 4),
               steps=[S('a is opposite the angle we know.' if opp else 'a is on a straight line with the angle we know.', ''),
@@ -799,7 +799,7 @@ def hier(grade, level, rng):
                   mistakes='A true name, but not the best one. The best name tells the most about the shape.',
                   say='The best name is the one lowest in the family tree that still fits.',
                   stuck='Draw the shape. Check the sides and the angles. Reteach: classify two-dimensional figures.',
-                  ell='Say "best name". Point to the family tree.', tier2='Tick the properties: equal sides? right angles?',
+                  ell='Say "best name". Point to the family tree.', tier2='Check off the properties: equal sides? right angles?',
                   calc=dict(props=RIDDLE5[k]),
                   steps=[S('Read the clues.', RIDDLE5[k]), S('Find the shape lowest in the tree that fits.', ''), S('My best name:', k)])
     k = rng.choice(['square', 'rectangle', 'rhombus', 'parallelogram'])
@@ -808,9 +808,9 @@ def hier(grade, level, rng):
     pic = G3.mshape(G3.QUAD[k], 260, 200, fill=rng.choice(D.FILLS), rot=rng.choice([0, 0, 15]), par=k in ('parallelogram', 'rhombus'))
     return mk('hier', grade, level, 'Circle the best name for the shape.', choice(names, names.index(k)), pic,
               mistakes='A true name, but not the best one: look at all the marks.',
-              say='Check the marks: equal sides (ticks), right angles (squares), parallel sides (arrows). The best name tells the most.',
+              say='Check the marks: equal sides (tick marks), right angles (squares), parallel sides (arrows). The best name tells the most.',
               stuck='Check each mark on the shape. Use the family tree. Reteach: classify two-dimensional figures.',
-              ell=f'Use the frame: "It is a {k} because it has ___."', tier2='Count the ticks and the square corners.',
+              ell=f'Use the frame: "It is a {k} because it has ___."', tier2='Count the tick marks and the square corners.',
               calc=dict(),
               steps=[S('Look at the marks.', ''), S('Find the name lowest in the tree that fits.', ''), S('It is a', k)])
 

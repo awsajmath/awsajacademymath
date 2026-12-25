@@ -35,8 +35,8 @@
   {
    "type": "tiny_partition",
    "grades": "K G1 G2 G3",
-   "match": "Tiny says:? “?The parts of \\d+ are \\d and \\d\\b|Tiny partitions \\d+ into \\d and \\d\\b|Tiny says:? “?\\d+ = (\\d0 \\+ [1-9]|\\d \\+ \\d( \\+ \\d)?)\\b",
-   "number": "(?:parts of|partitions|Tiny says:? “?)\\s*(\\d+)"
+   "match": "Tiny says:? “?The parts of \\d+ are \\d and \\d\\b|Tiny breaks apart \\d+ into \\d and \\d\\b|Tiny says:? “?\\d+ = (\\d0 \\+ [1-9]|\\d \\+ \\d( \\+ \\d)?)\\b",
+   "number": "(?:parts of|breaks apart|Tiny says:? “?)\\s*(\\d+)"
   },
   {
    "type": "tiny_compare",

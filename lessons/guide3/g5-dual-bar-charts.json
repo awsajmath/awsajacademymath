@@ -22,7 +22,7 @@
   {
    "n": 3,
    "say": "Check each box and fix any mistake.",
-   "ask": "What is the volume of a 6 by 4 by 2 cuboid?",
+   "ask": "What is the volume of a 6 by 4 by 2 rectangular prism?",
    "look_for": {
     "right": "1: 8 · 2: 24 · 3: 48 · 4: 6,175",
     "mistake": "Adding: 12."
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "How many more is 13 than 8?",
    "look_for": {
     "right": "5: 8 · 6: 8 · 7: 5",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "How many had school lunch on Thursday?",
    "look_for": {
     "right": "15",

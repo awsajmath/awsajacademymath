@@ -1,7 +1,7 @@
 """G2 · Measure perimeter.
 Sources: WRM Y3 Spring Block 2 (Length and perimeter) Step 11 teaching slides, worksheet and its Guide D teaching guide
 (Curriculum Hub). Pictures are redrawn (defs/_yb34.py): rectangles with a cm ruler under the bottom side and one up the
-left side (0 at the corner), so the side lengths are read from the rulers on any printer; squares with equal-side ticks.
+left side (0 at the corner), so the side lengths are read from the rulers on any printer; squares with equal-side tick marks.
 Real measuring is done on real objects (a sticky note, an eraser) with the students' own rulers. Measure each side,
 then add; equal sides measured once. No formula yet.
 Built by year batch yb34 in the new design (warm4, intros, tools, calc cells, test formats, work areas)."""
@@ -81,17 +81,17 @@ L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 11 · Measure p
 L["guide_url"] = "https://drive.google.com/file/d/1Xwo3lN7o8Wzx4VJY462BXb1hvMRAzwCd/view"
 L["guide"] = guide(
     one="To find a perimeter, measure every side with a ruler and add them all: “I measured each side and added them: 6 + 4 + 6 + 4 = 20 cm.”",
-    dnm="0 lines up with the end of the side; measure every side once (tick it); opposite sides of a rectangle are equal.",
+    dnm="0 lines up with the end of the side; measure every side once (check off it); opposite sides of a rectangle are equal.",
     model="A ruler laid along one side at a time (0 at the corner), the lengths written on the sides, then added.",
     avoid="Guessing lengths. A “× 4” or “2 × (l + w)” rule: that is the next step.",
     strands=[], checks=["A square has 4 sides.", "22 + 22 = 44.", "A ruler starts at 0."],
     gate="ruler use must be secure: 0 at the end of the side. If students start at 1 or at the ruler's edge, reteach 0 first.",
     vocab=[("measure", "find the length with a ruler"), ("side", "one straight edge"), ("total", "all the sides added")],
-    words=["“Line up 0 with the corner.”", "“Read the cm at the other end.”", "“Tick each side as you measure it.”", "“Add all the sides.”"],
-    routine="Line up 0 → read the cm → write it on the side → tick it → move around → add all the sides.",
+    words=["“Line up 0 with the corner.”", "“Read the cm at the other end.”", "“Check off each side as you measure it.”", "“Add all the sides.”"],
+    routine="Line up 0 → read the cm → write it on the side → check off it → move around → add all the sides.",
     route=["Rectangle with rulers: 6, 4, 6, 4 = 20 cm.", "Square of 6 m: equal sides, 6 + 6 + 6 + 6 = 24 m.", "Then (You Do ★★★): draw a square with a given perimeter."],
     ido_watch=["<b>Starts at 1:</b> “Where is 0? Put 0 on the corner.”", "<b>Adds only 2 sides:</b> “Perimeter is all the sides: 4 of them.”"],
-    talk="A measures and says the length. B writes it on the side and ticks it. Swap for the next side.",
+    talk="A measures and says the length. B writes it on the side and checks it. Swap for the next side.",
     wedo_watch=["<b>Opposite sides not equal (Faisal):</b> “Opposite sides of a rectangle are equal: measure again.”", "<b>Circles 8 cm:</b> “Count the sides you added.”"],
     stuck="Give the shape with 2 sides already labeled; the student finds the other 2 and adds.",
     indep="Check every student's first ★ problem within 2 minutes. Every student has a cm ruler, a sticky note and an eraser.",
@@ -104,7 +104,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: measure, side and to
                       point="The perimeter is all the side lengths added. A ruler gives each length; 0 must sit on the corner.",
                       ell="Gesture: slide a finger along one side for “side”. Frame: “I measured each side and added them.”",
                       student="“I measured each side and added them.” Choral, partner, alone.",
-                      tier2="Measure a real sticky note together: one side at a time, a tick on each.")
+                      tier2="Measure a real sticky note together: one side at a time, a tick mark on each.")
 finish_warm(L, [
     wcalc("7 + 7 =", "14", "Doubles", "fluency"),
     Wm(big("36 cm + 20 cm = {B} cm"), "56 cm", "36 cm + 20 cm = ___ cm", "Add lengths", "last week"),
@@ -207,7 +207,7 @@ add_support(L, {
     "wedo": [rr(5, 3),
              S(["Line up 0 with one edge of the sticky note.", "Read the other edge. Do the next side.", "Add all 4 sides."], ["Draw the sticky note. Write each side you measure.", "Add the 4 sides."],
                "“Measure each side, then add them all.”", [RULER(0, 8, 15, "stick"), SHAPE("square")]),
-             S(["Cut a paper rectangle. Fold it so the top meets the bottom.", "They match: the same length."], ["Draw a rectangle. Mark the top and bottom with the same tick.", "8 and 6 cannot both be right."],
+             S(["Cut a paper rectangle. Fold it so the top meets the bottom.", "They match: the same length."], ["Draw a rectangle. Mark the top and bottom with the same tick mark.", "8 and 6 cannot both be right."],
                "“Opposite sides of a rectangle are equal.”", [SHAPE("rectangle")]),
              S(["Make a square with 4 straws of 4 cm.", "Lay them in a line on a ruler: 16 cm."], ["Draw the square. Write 4 cm on each side.", "Count on: 4, 8, 12, 16."],
                "“4 sides of 4 cm.”", [SHAPE("square"), RULER(0, 16, 20, "stick")])],

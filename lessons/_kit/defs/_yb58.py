@@ -167,7 +167,7 @@ def tri(A, B, labels, base=560, fs=56, r=52, right=None, names=None, ext=None, e
         pE = (base + ext, 0)
         segs.append((pB, pE))
         marks.append((pB, pE, pC, ext_lab, "arc", r + 8))
-    if topx:      # the 2 sides carry on past the top vertex: the vertically opposite angle above it
+    if topx:      # the 2 sides carry on past the top vertex: the vertical angle above it
         k = 0.45
         pX1 = (pC[0] + (pC[0] - pA[0]) * k, pC[1] + (pC[1] - pA[1]) * k)
         pX2 = (pC[0] + (pC[0] - pB[0]) * k, pC[1] + (pC[1] - pB[1]) * k)
@@ -246,7 +246,7 @@ def mixrow(items, size=86, gap=34, letters=True, per=None):
 
 
 def thing3d(kind, size=120):
-    """an everyday object that has a 3D shape: ball (sphere), can (cylinder), box (cuboid), dice (cube),
+    """an everyday object that has a 3D shape: ball (sphere), can (cylinder), box (rectangular prism), dice (cube),
     party hat (cone), tent (pyramid)."""
     s = size
     st = f'stroke="{INK}" stroke-width="3" data-cell="0"'
@@ -275,7 +275,7 @@ def thing3d(kind, size=120):
     kinds = {"box": ("cuboid", "orange"), "dice": ("cube", "#f4f4f4"), "tent": ("pyramid", "green")}
     k, c = kinds[kind]
     out = solid(k, s, c, pad=6)
-    if kind == "dice":       # dots on the front face would clutter; a plain white cube with one dot reads as a dice
+    if kind == "dice":       # dots on the front face would clutter; a plain white cube with one dot reads as a die
         out = out.replace('</svg>', f'<circle cx="{s * 0.42:.0f}" cy="{s * 0.62:.0f}" r="{s * 0.07:.0f}" fill="{INK}"/></svg>')
     return nc(out)
 

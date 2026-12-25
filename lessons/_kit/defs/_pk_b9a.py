@@ -1,6 +1,6 @@
 """Shared drawings for the PK4 (WRM Reception) lessons of batch 9a: Summer Block 4 Steps 4, 5 and 6
 (Grouping, Even and odd sharing, Play with and build doubles).
-Not a lesson (name starts with _). Big, simple, uncluttered pictures for 4-year-olds (SPED / ELL): biscuits with
+Not a lesson (name starts with _). Big, simple, uncluttered pictures for 4-year-olds (SPED / ELL): cookies with
 raisins, plant pots with seeds, plates and mats to share onto, a left-over ring, even / odd cards, cube towers,
 a bingo board and a caterpillar track."""
 import svg
@@ -33,7 +33,7 @@ def _biscuit(cx, cy, r, n=0):
 
 
 def biscuits(nb, per=0, s=130, gap=26, empty=0):
-    """nb round biscuits with `per` raisins on each, then `empty` plain biscuits (to draw on)."""
+    """nb round cookies with `per` raisins on each, then `empty` plain cookies (to draw on)."""
     r = s / 2
     body = "".join(_biscuit(4 + r + i * (s + gap), 4 + r, r, per if i < nb else 0) for i in range(nb + empty))
     return svg._svg(8 + (nb + empty) * (s + gap) - gap, s + 8, body)
@@ -79,7 +79,7 @@ def counters(n, s=56, gap=14, col=RED, per=None):
 
 
 def plate(n=0, s=48, pw=210, col=RED, sp=None):
-    """one paper plate (seen from above) with n counters on it in a dice pattern (0 = empty, to draw on).
+    """one paper plate (seen from above) with n counters on it in a die pattern (0 = empty, to draw on).
     sp = the dice-pattern spacing (default s * 0.62, where neighbours touch; pass a bigger sp to space them apart)."""
     ph = pw * 0.7
     b = (f'<ellipse cx="{4+pw/2}" cy="{4+ph/2}" rx="{pw/2}" ry="{ph/2}" fill="white" stroke="{INK}" stroke-width="2.6"/>'

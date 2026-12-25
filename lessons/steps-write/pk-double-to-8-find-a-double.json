@@ -74,19 +74,19 @@
   }
  },
  "warm-2": {
-  "goal": "We find: the full jug.",
+  "goal": "We find: the full pitcher.",
   "steps": [
-   "Look at the 2 jugs.",
+   "Look at the 2 pitchers.",
    "Look at the water. Is it at the top?",
-   "So the jug on the left is full. Circle it."
+   "So the pitcher on the left is full. Circle it."
   ],
   "why": "Full means the water comes up to the top.",
   "say": [
    "Look at the water.",
    "It is at the top.",
-   "This jug is full."
+   "This pitcher is full."
   ],
-  "answer": "The jug on the left is full.",
+  "answer": "The pitcher on the left is full.",
   "pic": {
    "fp": "ogf5fn",
    "first": true,

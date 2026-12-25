@@ -2,7 +2,7 @@
 across a 10, subtract 1s across a 10; G5 W05: place value within 1, place value - integers and decimals, reason from
 known facts, solve problems with division). Not a lesson (the leading underscore keeps it from auto-loading).
 Re-exports the yb64 note and sheet helpers and adds big, plain pictures:
-  nlj        a number line with a tick at every whole number, labels under the ticks, jumps drawn as arcs above
+  nlj        a number line with a tick mark at every whole number, labels under the tick marks, jumps drawn as arcs above
              (a label or a write-in box on each arc); counting back jumps go to the left
   frames     two ten frames side by side: counters in 2 colors that fill the first frame, the rest in the second
              (make 10 / bridge 10); crossed counters for taking away
@@ -28,8 +28,8 @@ HUN_T = lambda **k: dict({"k": "hundred"}, **k)
 
 # ---------------------------------------------------------------- number line with jumps
 def nlj(lo, hi, jumps=(), show=None, boxes=(), w=640, fs=28, arc_fs=None, dot=None):
-    """a number line from lo to hi with a tick at every whole number. show: the tick values to label (default: all
-    when there are 12 or fewer, else the ends and the jump ends). boxes: tick values that get a write-in box instead of
+    """a number line from lo to hi with a tick mark at every whole number. show: the tick mark values to label (default: all
+    when there are 12 or fewer, else the ends and the jump ends). boxes: check values that get a write-in box instead of
     a label. jumps: [(from, to, label)], label None = a write-in box on the arc. dot: a value marked with a red dot."""
     n = hi - lo
     x0, x1 = 34, w - 34

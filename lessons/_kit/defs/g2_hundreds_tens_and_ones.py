@@ -105,7 +105,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>“A bigger counter is worth more.” Writing the parts in the order they are said (263 for 2 tens, 6 ones, 3 hundreds).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: length, shapes, money, word problems.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>200 + 50 = 250.</li><li>The 8 in 384 is worth 80.</li><li>500 is 5 hundreds.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot partition a 3-digit number into hundreds, tens and ones with base 10, run the instructional assistant pre-teach first.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot break apart a 3-digit number into hundreds, tens and ones with base 10, run the instructional assistant pre-teach first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>place value chart</b> = Hundreds, Tens, Ones columns</li><li><b>digit</b> = one symbol: 0 to 9</li><li><b>value</b> = what a digit is worth</li></ul>
 <h4>Teacher words</h4><ul><li>“Which column shows hundreds?”</li><li>“What is this counter worth? How do you know?”</li><li>“What is the same about base 10 and the counters? What is different?”</li></ul>
 <h4>Routine</h4><p>Point to the column, say the parts, write the number. Choral, partner, on your own.</p>""",
@@ -134,7 +134,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we add 200 and 50.", steps=["200 is 2 hundreds.", "50 is 5 tens.", "Write 250."],
         tools=[{"k": "pvchart", "digits": 250}], point="Hundreds and tens join to make one number.",
         say="“2 hundreds and 5 tens. What number?”", ell="Frame: “200 and 50 make ___.”", tier2="Build it with base 10.",
-        watch="Writing 2050. Response: “Say it: 2 hundreds, 5 tens. How many digits?”", stuck="Gate: if partitioning is not secure, run the instructional assistant pre-teach."),
+        watch="Writing 2050. Response: “Say it: 2 hundreds, 5 tens. How many digits?”", stuck="Gate: if breaking apart is not secure, run the instructional assistant pre-teach."),
     _gd(intro="In this problem we find the value of the 8 in 384.", steps=["384: the 8 is in the tens place.", "8 tens is 80.", "Write 80."],
         tools=[{"k": "pvchart", "digits": 384}], point="The tens digit 8 is worth 80.", say="“What is the 8 worth?”",
         ell="Frame: “The 8 is worth ___.”", tier2="Use a place value chart.", watch="Writing 8. Response: “8 tens. What is that worth?”"),

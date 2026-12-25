@@ -92,7 +92,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>10 less than 208 is 108 or 2-10-8:</b> “No tens. Exchange 1 hundred for 10 tens first.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep place value counters and a chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: 1, 10 and 100 more and less with no boundary, naming the digit. Leave boundary and ★★★ problems until those are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>99. Shows: the right column and a boundary.</li><li>698, ones. Shows: works backwards and names the digit.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>99. Shows: the right column and a boundary.</li><li>698, ones. Shows: works backward and names the digit.</li></ul>
 <h4>Show call</h4><p>Show 264 on the chart. “Show me 10 more, then 100 less. Which digit changed each time?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ more than ___ is ___.” “The ___ digit changes.” “There are 10 ones, so I exchange for a ten.”</p><h4>Support</h4><p>Place value counters on a hundreds / tens / ones chart; base-10 blocks.</p>""",
@@ -151,7 +151,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find 100 more and the digit that changes.", steps=["100 more than 718: 818.", "The hundreds digit changes.", "Circle hundreds."], tools=[PV(718)],
         point="★★ Name the digit that changes.", tell="“100: which column?”", ell="Read the choices aloud.", tier2="Use counters.", watch="Circling ones. Response: “100 is in the hundreds column.”"),
     _gd(intro="In this problem we know the answer: 297.", steps=["297 is 10 more than the number.", "So the number is 10 less than 297.", "Write 287."], tools=[PV(297)],
-        point="★★★ Work backwards.", tell="“The answer is 297. What was the start?”", ell="Frame: “10 more than ___ is 297.”", tier2="Build 297. Take away 1 ten.",
+        point="★★★ Work backward.", tell="“The answer is 297. What was the start?”", ell="Frame: “10 more than ___ is 297.”", tier2="Build 297. Take away 1 ten.",
         watch="Writing 307. Response: “Check: is 10 more than 307 equal to 297?”", reveals="Uses the inverse. Skip if overloaded."),
     _gd(intro="In this problem Lulwa says 1 more than 459 is 4510.", steps=["Add 1 one: 10 ones.", "Exchange: 6 tens, 0 ones.", "Circle No. Write 460."], tools=[PV(459)],
         point="★★★ Spot the exchange mistake.", tell="“A place holds only one digit.”", ell="Frame: “Lulwa is wrong. It is 460.”", tier2="Do it with counters.",

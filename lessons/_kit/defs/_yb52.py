@@ -1,8 +1,8 @@
 """Shared helpers for year batch yb52 (K W23: compare mass, compare volume, full and empty; G1 W23: draw and interpret
-pictograms (1-1 and 2, 5 and 10); G2 W23: draw pictograms, interpret pictograms, measure and draw accurately).
+picture graphs (1-1 and 2, 5 and 10); G2 W23: draw picture graphs, interpret picture graphs, measure and draw accurately).
 Not a lesson (the leading underscore keeps it from auto-loading).
 Re-exports the yb36 / yb38 / yb16 note and sheet helpers and adds big, plain pictures: a level seesaw scale with an
-object on one side and a tower of cubes on the other (mass in cubes), pictograms (a table with a key, the same symbol
+object on one side and a tower of cubes on the other (mass in cubes), picture graphs (a table with a key, the same symbol
 in every row, half symbols, empty rows to draw in), and empty glasses to draw a water level in. Every picture uses
 svg._svg (width, height, viewBox)."""
 import math
@@ -14,7 +14,7 @@ from defs._yb38 import glass, glasses, thing, balance, pics, T  # noqa: F401
 from defs._yb16 import on_ruler, draw_on  # noqa: F401
 
 CUBE = "#e04f4f"
-SLOT = 1.3          # invisible size slot per pictogram row, in row heights (bigger = the pictogram plans smaller)
+SLOT = 1.3          # invisible size slot per picture graph row, in row heights (bigger = the picture graph plans smaller)
 SYMCOL = {"circle": "#f2c300", "square": "#5fb5ee", "triangle": "#7cc16b", "star": "#f6a04d", "heart": "#e46b8f"}
 
 
@@ -61,12 +61,12 @@ def eglass(kind="glass", s=1.3, label=None):
     return W(glass(0, kind, s, label=label))
 
 
-# ---------------------------------------------------------------- pictograms
+# ---------------------------------------------------------------- picture graphs
 _CLIP = [0]
 
 
 def _sym(kind, cx, cy, s, col, part=1.0):
-    """one pictogram symbol; part < 1 keeps only the left part (a half symbol)."""
+    """one picture graph symbol; part < 1 keeps only the left part (a half symbol)."""
     h = s / 2
     st = f'stroke="{INK}" stroke-width="2.2" data-cell="0"'
     if kind == "circle":
@@ -108,7 +108,7 @@ def _sym(kind, cx, cy, s, col, part=1.0):
 
 
 def key_svg(sym, text, s=40, fs=28, col=None, blank=False):
-    """a pictogram key on its own: Key, the symbol, = text (blank: = an empty box to write in)."""
+    """a picture graph key on its own: Key, the symbol, = text (blank: = an empty box to write in)."""
     col = col or SYMCOL.get(sym, "#f2c300")
     b = T(6, s / 2 + 10 + fs * 0.36, "Key:", fs, anchor="start")
     x = 6 + fs * 2.4
@@ -129,11 +129,11 @@ def key_svg(sym, text, s=40, fs=28, col=None, blank=False):
 
 def pictogram(cats, vals, sym="circle", key="1 child", head=("Fruit", "Number of children"), s=40, fs=26, cw0=None,
               slots=None, col=None, key_blank=False, show_key=True, rh=None, given=None, ghead="Number", slot=True):
-    """a pictogram: a table with the category on the left and the same symbol repeated on the right, a key above it.
+    """a picture graph: a table with the category on the left and the same symbol repeated on the right, a key above it.
     vals: symbols per row (x.5 = a half symbol), or None for an empty row to draw in. slots: room for this many
     symbols per row (default: the most in any row, at least 5). key_blank: the key value is an empty box.
     given: the data in a middle column (numbers, or ("t", n) for tally marks), so one picture holds the table and the
-    pictogram to draw (ghead: its heading, "Number" or "Tally")."""
+    picture graph to draw (ghead: its heading, "Number" or "Tally")."""
     from defs._yb36 import tally_marks
     col = col or SYMCOL.get(sym, "#f2c300")
     rh = rh or s + 20
@@ -174,7 +174,7 @@ def pictogram(cats, vals, sym="circle", key="1 child", head=("Fruit", "Number of
                 b += f'<g transform="translate({2 + cw0 + (cg - tw_) / 2:.1f},{y + rh * 0.19:.1f})">{tb}</g>'
             else:
                 b += f'<text x="{2 + cw0 + cg / 2}" y="{y + rh / 2 + fs * 0.36:.1f}" {F} font-size="{fs}" text-anchor="middle">{g}</text>'
-        # one invisible symbol-sized slot per row: the sheet sizes the pictogram so a symbol prints at the number space
+        # one invisible symbol-sized slot per row: the sheet sizes the picture graph so a symbol prints at the number space
         if slot: b += f'<rect x="{xs + 4}" y="{y + 1}" width="{1.5 * rh * SLOT:.0f}" height="{rh * SLOT:.0f}" fill="white" fill-opacity="0" stroke="none" data-cell="1"/>'
         if v is None:
             write = True

@@ -267,7 +267,7 @@ _cards = {
                  [{"k": "tenframe", "count": 10, "count2": 7, "frames": 2}, {"k": "bundles", "tens": 1, "ones": 7}])],
     "ido": [LINE(10, 20, (16, 17, 18, 19, 20)), LINE(10, 20, (10, 11, 12, 13), "back"), LINE(8, 16, (8, 9, 10, 14, 15, 16), "both")],
     "wedo": [LINE(10, 20, (13, 17)),
-             S(["Stand on 13 on a floor number line.", "Walk forwards: every number you step on is after 13.", "Hold up the cards 9, 12, 16: only 16 is ahead of you."],
+             S(["Stand on 13 on a floor number line.", "Walk forward: every number you step on is after 13.", "Hold up the cards 9, 12, 16: only 16 is ahead of you."],
                ["Put a finger on 13.", "Color the line to the right of 13.", "Circle the card that is in the colored part: 16."], "“After 13 means to the right: 14 to 20.”",
                [NL(10, 20, marks=[13]), {"k": "numbertrack", "from": 10, "to": 20, "marker": 13}]),
              LINE(5, 12, (6, 10, 11, 12)),

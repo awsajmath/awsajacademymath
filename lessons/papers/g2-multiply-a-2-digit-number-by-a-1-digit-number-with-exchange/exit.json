@@ -59,7 +59,7 @@
    "teacher": {
     "introduce": "In this problem we work out 45 × 3.",
     "ell": "Frame: “45 × 3 is ___.”",
-    "tier2": "Allow a partition tree."
+    "tier2": "Allow a break-apart tree."
    }
   }
  ]

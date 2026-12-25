@@ -1,7 +1,7 @@
 """G4 · Subtract from a mixed number. WRM Y5 Autumn Block 4 (Fractions A) Step 15.
 Sources: the step's Guide D teaching guide, teaching slides (2 1/3 − 1/12 and 2 1/3 − 1 on bar models, Rashid's
 1 3/4 − 5/8, the difference 8 − 7 5/8 by counting on, Luay converting to an improper fraction) and worksheet.
-Partition the mixed number: subtract a whole (keep the fraction) or a fraction (keep the whole); no breaking a whole
+Break apart the mixed number: subtract a whole (keep the fraction) or a fraction (keep the whole); no breaking a whole
 yet (next step). Pictures are our own: every whole is one bar cut into the common denominator; what we take away is
 crossed out. Year build yb33."""
 from fractions import Fraction as Fr
@@ -30,7 +30,7 @@ L = dict(
         calc("723 − 458 =", "265", strand="Subtract", when="last term"),
     ],
     prereq=[
-        dict(q=f'Partition the mixed number.<div class="vis">{E(M(3, 4, 5), "=", "box", "+", (None, 5), fs=40)}</div>', a="3 + 4/5",
+        dict(q=f'Break apart the mixed number.<div class="vis">{E(M(3, 4, 5), "=", "box", "+", (None, 5), fs=40)}</div>', a="3 + 4/5",
              slide="3 4/5 = ___ + ___"),
         calc("4/5 − 1/5 =", "3/5"),
         dict(q=f'Complete.<div class="vis">{E((1, 4), "=", (None, 8), fs=44)}</div>', a="2/8", slide="1/4 = ___/8"),
@@ -39,7 +39,7 @@ L = dict(
         vocab=[("mixed number", "a whole number and a fraction: 2 1/3"), ("partition", "split a number into parts: 2 1/3 = 2 + 1/3"),
                ("subtract", "take away: −")],
         svg=col(take_bars(M(2, 1, 3), 1), E(M(2, 1, 3), "−", "1", "=", M(1, 1, 3), fs=34), gap=16),
-        rule="Partition the mixed number. Take a whole from the wholes, or a fraction from the fraction. The other part stays the same.",
+        rule="Break apart the mixed number. Take a whole from the wholes, or a fraction from the fraction. The other part stays the same.",
         stem="I subtract from the ___. The ___ stays the same.",
     ),
     ido=[
@@ -85,10 +85,10 @@ L["guide"] = guide(
     model="Bars: one bar for each whole, cut into the common denominator; cross out what we take away. A number line to count on for a difference.",
     avoid="Changing the whole mixed number to an improper fraction (not needed here). Taking a whole from the numerator.",
     strands=["multiply facts (fluency)", "factors (last month)", "perimeter (earlier grade)", "column subtraction (last term)"],
-    checks=["Partition 3 4/5 = 3 + 4/5.", "Subtract the same denominator: 4/5 − 1/5.", "Equivalent: 1/4 = 2/8."],
-    gate="if partitioning or same-denominator subtraction is shaky, run the instructional assistant pre-teach (2 1/4 − 1, then 2 4/5 − 1/5) on bars first.",
+    checks=["Break apart 3 4/5 = 3 + 4/5.", "Subtract the same denominator: 4/5 − 1/5.", "Equivalent: 1/4 = 2/8."],
+    gate="if breaking apart or same-denominator subtraction is shaky, run the instructional assistant pre-teach (2 1/4 − 1, then 2 4/5 − 1/5) on bars first.",
     vocab=[("mixed number", "a whole number and a fraction"), ("partition", "split a number into parts"), ("subtract", "take away")],
-    words=["“How can we partition the mixed number?”", "“Are we subtracting a whole or a fraction?”",
+    words=["“How can we break apart the mixed number?”", "“Are we subtracting a whole or a fraction?”",
            "“Are the denominators the same? What do we do first?”", "“What stays the same?”"],
     routine="Point, then say: point to the part we take from, say “whole” or “fraction”, then work. Choral, partner, alone.",
     route=["2 1/3 − 1/12: 1/3 = 4/12, take 1/12, keep the 2: 2 3/12.", "2 1/3 − 1: take 1 whole, keep 1/3: 1 1/3.",
@@ -109,14 +109,14 @@ L["warm_guide"] = warm_guide(["multiply facts", "factors", "perimeter", "column 
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will subtract a whole or a fraction from a mixed number.",
     point="2 1/3 is 2 wholes and 1/3. Taking 1 whole changes only the wholes: 1 1/3. The fraction stays because we did not take any thirds.",
-    ell="Pre-teach mixed number, partition, subtract. Point to the whole bars, then the part bar. Frame: “I subtract from the wholes.”",
+    ell="Pre-teach mixed number, break apart, subtract. Point to the whole bars, then the part bar. Frame: “I subtract from the wholes.”",
     student="“2 1/3 − 1 = 1 1/3. I subtract from the wholes. The fraction stays the same.” Choral, partner, alone.",
     tier2="Real fraction strips: lay 2 wholes and 1/3, take 1 whole strip away, read what is left.",
     watch="Students who take 1 from the numerator (2 0/3). Response: “Is 1 a whole or a third? Take it from the wholes.”")
 
 finish(L, {
     "prereq": [
-        n_gen("We partition 3 4/5.", "A mixed number is a whole part and a fraction part: 3 4/5 = 3 + 4/5.",
+        n_gen("We break apart 3 4/5.", "A mixed number is a whole part and a fraction part: 3 4/5 = 3 + 4/5.",
               ["Find the whole number: 3.", "Find the fraction: 4/5.", "Write 3 + 4/5."], "Frame: “The whole is ___. The fraction is ___.”",
               "Bars: 3 full bars and 4/5 of a bar.", "Writing 3 + 4. Response: “4 what? 4 fifths.”", [tools_mx(3, 4, 5)], you=False),
         n_gen("We subtract fifths.", "Same denominator: 4 fifths − 1 fifth = 3 fifths, 3/5.", ["Both are fifths.", "4 − 1 = 3.", "Write 3/5."],
@@ -158,7 +158,7 @@ finish(L, {
               tell="“Two steps. Do one at a time.”", reveals="Multi-step: whole, then fraction."),
         n_gen("We find the difference between 7 5/8 and 8.", "Count on from 7 5/8 to 8 in eighths: 6/8, 7/8, 8/8. That is 3 jumps, so the difference is 3/8.",
               ["Find 7 5/8 on the line.", "Count on to 8 in eighths.", "3 jumps: write 3/8."], "Frame: “From 7 5/8 to 8 is ___ eighths.”",
-              "Count each tick with a finger from the dot to 8.", "Writing 5/8 (the part shaded). Response: “How far is it to 8?”",
+              "Count each tick mark with a finger from the dot to 8.", "Writing 5/8 (the part shaded). Response: “How far is it to 8?”",
               [{"k": "numberline", "from": 7, "to": 8, "den": 8, "marks": ["7 5/8"]}], tell="“Count on to the next whole.”",
               reveals="Finds a difference by counting on."),
     ],
@@ -199,7 +199,7 @@ def _ms_tools(a, b):
 
 
 def sup_sub(a, b, ctx=None):
-    """the Visual / concrete support card for a − b (a mixed, b whole / fraction / mixed), worked by partitioning."""
+    """the Visual / concrete support card for a − b (a mixed, b whole / fraction / mixed), worked by breaking apart."""
     r = _mcalc(a, b); D = r["D"]
     w1, n1, d1 = _parts(a); w2, n2, d2 = _parts(b)
     A, B = _ft(a), _ft(b)

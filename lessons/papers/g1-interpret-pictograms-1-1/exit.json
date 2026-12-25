@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Interpret pictograms (1-1)",
+  "subtitle": "Interpret picture graphs (1-1)",
   "grade": "G1",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"Which lunch did the most teachers have? Circle.\" Point to the picture.",
    "ccss": "1.MD.C.4, 2.MD.D.10",
    "source_lesson": {
-    "title": "Interpret pictograms (1-1)",
+    "title": "Interpret picture graphs (1-1)",
     "url": "lessons/g1-interpret-pictograms-1-1/",
     "problem": "Exit 1"
    },
@@ -50,7 +50,7 @@
    "read_aloud": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture.",
    "ccss": "1.MD.C.4, 2.MD.D.10",
    "source_lesson": {
-    "title": "Interpret pictograms (1-1)",
+    "title": "Interpret picture graphs (1-1)",
     "url": "lessons/g1-interpret-pictograms-1-1/",
     "problem": "Exit 2"
    },

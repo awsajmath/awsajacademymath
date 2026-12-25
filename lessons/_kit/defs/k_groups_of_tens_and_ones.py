@@ -107,7 +107,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A number is made of tens and ones: count the tens first, then count on the ones: “There are ___ tens and ___ ones. There are ___ in total.”</p>
 <div class="dnm"><b>Do not miss:</b> a full ten frame, a pack of 10 or a rod is 1 ten: say “10” for it, do not count by ones. When the ones are written first (4 ones and 2 tens), the tens still go first in the number: 24.</div>
 <h4>Key model</h4><p>Full ten frames, packs of 10, base 10 rods and cubes.</p>
-<h4>Avoid</h4><p>Partitioning with a part-whole model (next step). Numbers above 50.</p>""",
+<h4>Avoid</h4><p>Breaking apart with a part-whole model (next step). Numbers above 50.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), shape (last term), compare (last month), part-whole (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count 14 counters on 2 ten frames.</li><li>Count on past a ten: 37, 38, 39, 40.</li><li>Count in 10s: 5 tens is 50.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting in 10s to 50 is not secure, practice it with rods first (instructional assistant pre-teach).</div>""",
@@ -136,7 +136,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count the counters on 2 ten frames.", steps=["The full frame is 10.", "Count on: 11, 12, 13, 14.", "Write 14."], tools=[{"k": "tenframe", "count": 10, "count2": 4}],
         point="A full ten frame is 10: count on from 10.", ell="Frame: “There are 14 counters.”", tier2="Touch each counter on the second frame.",
         watch="Counting all from 1 and losing count. Response: “The full frame is 10. Count on.”"),
-    _gd(intro="In this problem we count forwards past 39.", steps=["Read 38, 39.", "The number after 39 is 40.", "Write 40."], tools=[{"k": "numbertrack", "from": 37, "to": 40, "hide": [40]}],
+    _gd(intro="In this problem we count forward past 39.", steps=["Read 38, 39.", "The number after 39 is 40.", "Write 40."], tools=[{"k": "numbertrack", "from": 37, "to": 40, "hide": [40]}],
         point="After 39 comes a new ten: 40.", ell="Frame: “After 39 comes 40.”", tier2="Use a hundred square.",
         watch="Writing 310. Response: “After 39 comes forty.”"),
     _gd(intro="In this problem we count 5 tens in 10s.", steps=["Touch each rod.", "Say 10, 20, 30, 40, 50.", "Write 50."], tools=[BU(5, 0)],
@@ -311,7 +311,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count balls.", steps=["Touch each ball once.", "Say one number for each ball.", "Write the last number: 6."],
         point="The last number we say tells how many: 6.", ell="Frame: “There are 6 balls.”", tier2="Put a counter on each ball as you count.",
         watch="Counting a ball twice. Response: “Touch each ball once.”", tools=[{"k": "objects", "kind": "ball", "n": 6}],
-        support=S(["Put 6 real balls or counters in a line.", "Move each one as you count: 1 to 6."], ["Draw 6 dots.", "Tick each dot as you count."],
+        support=S(["Put 6 real balls or counters in a line.", "Move each one as you count: 1 to 6."], ["Draw 6 dots.", "Check off each dot as you count."],
                   "“The last number tells how many: 6.”", [{"k": "objects", "kind": "ball", "n": 6}, {"k": "tenframe", "count": 6}])),
     _gd(intro="In this box we find the circle.", steps=["Look at the 3 shapes.", "Find the shape that is round, with no corners.", "Circle the circle."],
         point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”",

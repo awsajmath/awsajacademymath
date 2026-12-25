@@ -6,7 +6,7 @@ F = 'font-family="Andika, sans-serif"'
 
 
 def timeline(start, end, step=5, labels=None, w=640, fs=26):
-    """an elapsed-time number line from start to end ("3:40", "4:15"): a tick every `step` minutes, the start and end
+    """an elapsed-time number line from start to end ("3:40", "4:15"): a check off every `step` minutes, the start and end
     times written under the line, plus every whole hour and any time in `labels`. Students draw their jumps above it."""
     def mins(t):
         h, m = t.split(":"); return int(h) * 60 + int(m)

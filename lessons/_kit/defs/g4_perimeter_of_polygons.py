@@ -45,7 +45,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="Find the perimeter of the triangle.", svg=pshape("tri_scalene", 119, labels=[9, 7, 5], fs=46), work=P(), a="21",
-             notes="Irregular: add every side once. Start at one vertex, tick each side: 5 + 9 + 7 = 21 cm."),
+             notes="Irregular: add every side once. Start at one vertex, check off each side: 5 + 9 + 7 = 21 cm."),
         dict(prompt="A regular octagon has sides of 3 cm. Find the perimeter.", svg=pshape("octagon", 119, ticks=True, labels=[3] + [None] * 7, fs=46), work=P(), a="24",
              notes="Regular: all 8 sides are 3 cm. Adding 3 eight times is 3 × 8 = 24 cm: multiplying is faster."),
     ],
@@ -87,8 +87,8 @@ L["guide_src"] = "Guide D · WRM Y5 · Spring · Block 4 · Step 3 · Perimeter 
 L["guide_url"] = "https://drive.google.com/file/d/1qlwYzxQs0xwuqfuVEwXci-2bMp4r5w7k/view"
 L["guide"] = guide(
     one="The perimeter of any polygon is the distance all the way around: add every side once, and for a regular polygon multiply one side by the number of sides.",
-    dnm="decide first: regular or irregular? Regular: side × number of sides. Irregular: add every side, ticking each one. Every side once, none missed.",
-    model="The shape with each side length written on it and ticked as it is added; a bar model split into equal sides to work back.",
+    dnm="decide first: regular or irregular? Regular: side × number of sides. Irregular: add every side, checking off each one. Every side once, none missed.",
+    model="The shape with each side length written on it and checked as it is added; a bar model split into equal sides to work back.",
     avoid="Any area. Using side × sides on an irregular shape. Adding the 2 labeled sides of a rectangle only.",
     strands=["times tables (fluency)", "symmetry (last week)", "add (last month)", "subtract 3-digit numbers (last term)"],
     checks=["Rectangle 8 cm by 3 cm: 22 cm.", "A hexagon with equal-side marks is regular.", "90 ÷ 5 = 18."],
@@ -97,13 +97,13 @@ L["guide"] = guide(
            ("irregular", "the sides are not all equal")],
     words=["“Perimeter is the distance all the way around the outside.”", "“Is this polygon regular or irregular? How do you know?”",
            "“Have you used every side exactly once?”", "“It is regular: can you multiply one side by the number of sides?”"],
-    routine="Trace the outside, decide regular or irregular, tick each side as you add (or multiply), say the stem, check no side is missed.",
-    route=["Perimeter = around the outside: trace it.", "Regular or irregular?", "Irregular: add every side, ticking each.", "Regular: side × number of sides.",
+    routine="Trace the outside, decide regular or irregular, check off each side as you add (or multiply), say the stem, check no side is missed.",
+    route=["Perimeter = around the outside: trace it.", "Regular or irregular?", "Irregular: add every side, checking off each.", "Regular: side × number of sides.",
            "Work back: perimeter ÷ number of sides = 1 side (bar model).", "Then joined shapes and missing sides."],
-    ido_watch=["<b>Misses a side:</b> “Start at one vertex. Tick each side.”", "<b>Adds 3 + 8:</b> “How many sides of 3 cm are there?”"],
+    ido_watch=["<b>Misses a side:</b> “Start at one vertex. Check off each side.”", "<b>Adds 3 + 8:</b> “How many sides of 3 cm are there?”"],
     talk="Partner A says “regular” or “irregular” and why; partner B chooses add or multiply. Swap.",
     wedo_watch=["<b>Rectangle 8 + 3 = 11:</b> “A rectangle has 4 sides: 8 + 3 + 8 + 3.”", "<b>90 × 5:</b> “We know the whole; split it into 5 equal parts.”"],
-    stuck="Write each side length on its side and tick it as you add. Draw the bar for the perimeter.",
+    stuck="Write each side length on its side and check off it as you add. Draw the bar for the perimeter.",
     indep="Check every student's first ★ problem within 2 minutes. Grid paper for the ★★★ problems. Read each question aloud.",
     skip="Protect: add all sides, then regular side × sides. Leave the joined squares and the 3-sides octagon until these are secure.",
     exits=["Regular pentagon, 5 cm: 5 × 5 = 25 cm.", "Triangle 6, 10, 8: 24 cm."],
@@ -115,10 +115,10 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: perimeter, regular, 
                       point="Perimeter adds lengths around the outside; when all sides are equal, adding the same length many times is multiplying.",
                       ell="Trace the outside of a desk: “perimeter”. Point to the equal-side marks: “regular”. Students echo.",
                       student="“The perimeter is 30 cm because 6 sides × 5 cm.” Rehearse: choral, partner, on your own.",
-                      tier2="Lay string around the shape, then measure the string; tick each side as it is added.",
+                      tier2="Lay string around the shape, then measure the string; check off each side as it is added.",
                       watch="Students who confuse perimeter with area. Response: “Perimeter is the fence, not the field.”")
 
-TT = "“Tick each side as you add it.”"
+TT = "“Check off each side as you add it.”"
 TR = "“Regular or irregular first.”"
 attach(L, {
     "prereq": [
@@ -130,8 +130,8 @@ attach(L, {
           "Writing 450. Response: “Divide, not multiply.”", tools=[{"k": "barmodel", "mode": "share", "total": 90, "groups": 5, "each": "?"}]),
     ],
     "ido": [
-        N("In this problem we add the sides of a triangle.", "Irregular: add every side once: 5 + 9 + 7 = 21 cm.", ["Start at a vertex.", "Tick each side as you add.", "5 + 9 + 7 = 21."],
-          "Trace and tick together.", "String around the triangle.", "Writing 14 (2 sides). Response: " + TT, say="“Have you used every side exactly once?”",
+        N("In this problem we add the sides of a triangle.", "Irregular: add every side once: 5 + 9 + 7 = 21 cm.", ["Start at a vertex.", "Check off each side as you add.", "5 + 9 + 7 = 21."],
+          "Trace and check off together.", "String around the triangle.", "Writing 14 (2 sides). Response: " + TT, say="“Have you used every side exactly once?”",
           student="“I add every side once: 5 + 9 + 7 = 21.”", tools=[SH("triangle")]),
         N("In this problem we multiply for a regular octagon.", "All 8 sides are 3 cm; adding 3 eight times is 3 × 8 = 24 cm.",
           ["Regular: all sides 3 cm.", "Count the sides: 8.", "3 × 8 = 24."], "Frame: “1 side × number of sides = the perimeter.”",
@@ -145,11 +145,11 @@ attach(L, {
         N("In this problem we work back to 1 side.", "The perimeter is split into 5 equal sides: 90 ÷ 5 = 18 cm.", ["Draw the bar: 90 cm.", "Split into 5.", "90 ÷ 5 = 18."],
           "Frame: “The perimeter ÷ number of sides gives 1 side.”", "Bar model with 5 equal parts.", "Writing 450. Response: “We know the whole.”",
           tools=[{"k": "barmodel", "mode": "share", "total": 90, "groups": 5, "each": "?"}]),
-        N("In this problem we add decimal sides.", "Irregular: add all 5 sides: 3.5 + 3.5 = 7; 7 + 4 + 5 + 6 = 22 cm.", ["Tick each side.", "Pair 3.5 and 3.5: 7.", "7 + 4 + 5 + 6 = 22."],
+        N("In this problem we add decimal sides.", "Irregular: add all 5 sides: 3.5 + 3.5 = 7; 7 + 4 + 5 + 6 = 22 cm.", ["Check off each side.", "Pair 3.5 and 3.5: 7.", "7 + 4 + 5 + 6 = 22."],
           "Frame: “I add every side once.”", "Column addition on the grid.", "Multiplying 3.5 × 5. Response: " + TR, tools=[SH("pentagon")]),
     ],
     "youdo": [
-        N("In this problem we add the sides of a triangle.", "4 + 8 + 6 = 18 cm.", ["1. Tick each side.", "2. Add: 18."], "Frame: “The perimeter is 18 cm.”", "String around it.",
+        N("In this problem we add the sides of a triangle.", "4 + 8 + 6 = 18 cm.", ["1. Check off each side.", "2. Add: 18."], "Frame: “The perimeter is 18 cm.”", "String around it.",
           "Missing a side. Response: " + TT, tell=TT, tools=[SH("triangle")]),
         N("In this problem we multiply for a regular hexagon.", "6 × 4 = 24 cm.", ["1. Regular: all 4 cm.", "2. 6 sides.", "3. 6 × 4 = 24."], "Frame: “6 sides × 4 cm.”",
           "Skip count in 4s.", "Writing 10. Response: “6 sides of 4.”", tell=TR, tools=[SH("hexagon")]),
@@ -232,7 +232,7 @@ _sup(L, {
         S(["Use 6 straws of 4 cm."], ["Bar model: 6 equal parts of 4."], "“6 × 4 = 24.”", [EQ(6, 4)], ptools=[SH("hexagon"), EQ(6, 4)]),
         S(["Draw a 6 cm square on grid paper.", "Count the cm all around: 24."], ["Bar model: 4 equal parts of 6."], "“4 sides × 6 cm.”", [G(6, 6), EQ(4, 6)]),
         S(["Cut 56 cm of string into 8 equal pieces.", "Measure 1 piece: 7 cm."], ["Bar model: 56 in 8 equal parts."], "“56 ÷ 8 = 7.”", [BM(56, 8)], ptools=[BM(56, 8)]),
-        S(["Hold each shape. Measure every side with a ruler.", "Are all sides the same?"], ["Mark equal sides with ticks. Circle the shapes with every side ticked."],
+        S(["Hold each shape. Measure every side with a ruler.", "Are all sides the same?"], ["Mark equal sides with tick marks. Circle the shapes with every side checked."],
           "“All sides equal: we can multiply.”", [SH("square", "rectangle", "hexagon", "triangle", "pentagon", "rhombus")]),
         S(["Make a 12 by 5 rectangle on grid paper.", "Count the cm all around: 34."], ["Write 12, 5, 12, 5. Add."], "“17 is only 2 sides. 60 is the space inside.”", [G(12, 5)]),
         S(["Cut 2 paper squares of 5 cm. Join them.", "Trace the outside with a finger. Measure it: 30 cm."], ["Draw the joined shape. Cross out the 2 inside sides."],

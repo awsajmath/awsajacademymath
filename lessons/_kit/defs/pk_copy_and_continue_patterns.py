@@ -85,7 +85,7 @@ L = dict(
 L["warm4"] = [
     dict(q=f'Circle the <b>triangle</b> shape.{V(side(flat("square", 80, "#f2c418"), flat("circle", 80, "#f2c418"), flat("triangle", 80, "#f2c418"), gap=30))}', a="the triangle",
          slide="Circle the triangle.", strand="Shape: 2-D", when="last term", calc=False),
-    dict(q=f'Circle the best shape for the bottom.{V(row_fit([solid3("cone", 110, "green"), solid3("cuboid", 110, "orange")], cw=110, ch=100, gap=50))}', a="the cuboid",
+    dict(q=f'Circle the best shape for the bottom.{V(row_fit([solid3("cone", 110, "green"), solid3("cuboid", 110, "orange")], cw=110, ch=100, gap=50))}', a="the rectangular prism",
          slide="Circle the best shape for the bottom.", strand="Shape: 3-D", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will copy and continue patterns."
@@ -287,7 +287,7 @@ _add26(L, {
 
 L["warm4_guides"] = [
     _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is 6."],
-          point="One touch, one number. 6 on a dice is 2 lines of 3.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot.",
+          point="One touch, one number. 6 on a die is 2 lines of 3.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot.",
           watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 6, "layout": "dice"}],
           support=_S(["Put a counter on each dot.", "Move them into a line and count: 1 to 6."], ["Look: 3 and 3 make 6."],
                      "“3 and 3: 6 dots.”", [{"k": "dotcards", "n": 6, "layout": "dice"}, {"k": "dice", "n": 1, "value": 6}])),
@@ -301,11 +301,11 @@ L["warm4_guides"] = [
           watch="Missing a duck. Response: “Put a counter on each duck. Count the counters.”", tools=[{"k": "counters", "n": 8, "color": "yellow"}, {"k": "tenframe", "count": 8}],
           support=_S(["Put a counter on each duck.", "Move the counters into a ten frame: 5 and 3."], ["Count the frame: 5, then 6, 7, 8.", "Circle 8."],
                      "“5 and 3 more: 8 ducks.”", [{"k": "counters", "n": 8, "color": "yellow"}, {"k": "tenframe", "count": 8}])),
-    _gd26(intro="In this box we find the best shape for the bottom.", steps=["Look at the cone and the cuboid.", "Which has a flat face to stand on and to stack on?", "Circle the cuboid."],
-          point="A cuboid has flat faces, so other shapes can stand on it. A cone has a point on top.", ell="Frame: “The cuboid is best. It has flat faces.”", tier2="Try to stack a block on a real cone and a real box.",
+    _gd26(intro="In this box we find the best shape for the bottom.", steps=["Look at the cone and the rectangular prism.", "Which has a flat face to stand on and to stack on?", "Circle the rectangular prism."],
+          point="A rectangular prism has flat faces, so other shapes can stand on it. A cone has a point on top.", ell="Frame: “The rectangular prism is best. It has flat faces.”", tier2="Try to stack a block on a real cone and a real box.",
           watch="Circling the cone. Response: “Can a block stand on the point?”", tools=[{"k": "shapes3d", "shapes": ["cone", "cuboid"], "show": ["faces2d"]}],
-          support=_S(["Put a block on top of a real box: it stays.", "Put a block on a cone: it falls."], ["Point to the flat top of the cuboid.", "Circle the cuboid."],
-                     "“Flat faces stack. The cuboid is best for the bottom.”", [{"k": "shapes3d", "shapes": ["cone", "cuboid"], "show": ["faces2d"]}])),
+          support=_S(["Put a block on top of a real box: it stays.", "Put a block on a cone: it falls."], ["Point to the flat top of the rectangular prism.", "Circle the rectangular prism."],
+                     "“Flat faces stack. The rectangular prism is best for the bottom.”", [{"k": "shapes3d", "shapes": ["cone", "cuboid"], "show": ["faces2d"]}])),
 ]
 
 
@@ -345,7 +345,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many dots on your fingers.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'dotcards', 'n': 6, 'layout': 'dice'}),
         dict(mode='point', prompt='Point to the triangle.', correct_when='Points to the triangle', tool={'k': 'shapes2d', 'shapes': ['square', 'circle', 'triangle'], 'show': ['vertices'], 'hideNames': True}),
         dict(mode='tap', card='number', prompt='Point to the number that shows how many ducks.', choices=[7, 8, 9], answer=8, correct_when='Points to or taps 8: 8', tool={'k': 'countmat', 'n': 8, 'kind': 'duck', 'layout': 'scatter'}),
-        dict(mode='point', prompt='Point to the best shape for the bottom.', correct_when='Points to the cuboid', tool={'k': 'shapes3d', 'shapes': ['cone', 'cuboid'], 'show': ['faces2d'], 'hideNames': True}),
+        dict(mode='point', prompt='Point to the best shape for the bottom.', correct_when='Points to the rectangular prism', tool={'k': 'shapes3d', 'shapes': ['cone', 'cuboid'], 'show': ['faces2d'], 'hideNames': True}),
     ],
     "prereq": [
         dict(mode='tap', card='picture', prompt='Point to what comes next.', choices=['red', 'blue'], answer='red', correct_when='Points to or taps red: red', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'colors', 'blanks': 1, 'repeats': 2}),

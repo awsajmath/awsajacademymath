@@ -5,7 +5,7 @@ ones (1,207 × 6 = 7,242), then by the tens with a 0 placeholder (1,207 × 30 = 
 first; 43 × 6 = 258 so 43 × 60 = 2,580. Pictures: a place value column grid (HTh TTh Th H T O) with each partial
 product labeled. Simplified for Grade 5 (SPED / ELL). Test formats practised (CCSS NBT test Q6): 3-digit × 2-digit and
 4-digit × 2-digit in columns (356 × 47, 4,958 × 26), 4-option multiple choice, compare with &lt; &gt; =, True / False,
-2-step word problems with their own working grid (car park, tiles in QR), "Explain". Year build yb76."""
+2-step word problems with their own working grid (parking lot, tiles in QR), "Explain". Year build yb76."""
 from defs._yb76 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, LM, q, digit_cards,
                         MC_T, PV_T, COL_T, GRID_T)
 
@@ -67,7 +67,7 @@ L = dict(
         dict(stars=2, prompt="Which is the best estimate for 2,031 × 29? Circle.", work=mc(["600", "6,000", "60,000", "600,000"]),
              a="c) 60,000 (2,000 × 30)"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=fr("1,247 × 37 {B} 2,031 × 29"), a="&lt;", multistep=True),
-        dict(stars=2, prompt="A car park has 230 rows of 17 spaces. 1,250 cars are parked. Find the number of empty spaces.",
+        dict(stars=2, prompt="A parking lot has 230 rows of 17 spaces. 1,250 cars are parked. Find the number of empty spaces.",
              work=frs("230 × 17 = {B}", "Empty spaces: {B}"), a="3,910; 2,660", multistep=True),
         dict(stars=3, prompt="A floor has 25 rows of 25 tiles. Each tile costs QR 18. Find the cost of all the tiles.",
              work=frs("25 × 25 = {B} tiles", "{B} × 18 = QR {B}"), a="625; QR 11,250", multistep=True),
@@ -295,7 +295,7 @@ _sb(L, {
         [{"k": "areamodel", "a": 4958, "b": 26, "split": "place"}, {"k": "column", "op": "×", "a": "4958", "b": "26", "mode": "steps"}, {"k": "pvchart", "digits": "4958", "cols": ["Th", "H", "T", "O"]}],
         [{"k": "areamodel", "a": 2031, "b": 29, "split": "place"}, {"k": "column", "op": "x", "a": "2,031", "b": "29", "mode": "steps"}, {"k": "pvchart", "digits": "2,031", "cols": ["Th", "H", "T", "O"]}],
         [{"k": "areamodel", "a": 1247, "b": 37, "split": "place"}, {"k": "column", "op": "×", "a": "1247", "b": "37", "mode": "steps"}, {"k": "pvchart", "digits": "1247", "cols": ["Th", "H", "T", "O"]}],
-        [{"k": "barbuilder", "story": "A car park has 230 rows of 17 spaces. 1,250 cars are parked. Find the number of empty spaces.", "target": {"mode": "partwhole", "whole": 3910, "parts": [1250, "?"], "answer": 2660, "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 3910, "parts": [1250, "?"], "answer": 2660}, {"k": "areamodel", "a": 230, "b": 17, "split": "place"}],
+        [{"k": "barbuilder", "story": "A parking lot has 230 rows of 17 spaces. 1,250 cars are parked. Find the number of empty spaces.", "target": {"mode": "partwhole", "whole": 3910, "parts": [1250, "?"], "answer": 2660, "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 3910, "parts": [1250, "?"], "answer": 2660}, {"k": "areamodel", "a": 230, "b": 17, "split": "place"}],
         [{"k": "areamodel", "a": 625, "b": 18, "split": "place"}, {"k": "column", "op": "×", "a": "625", "b": "18", "mode": "steps"}, {"k": "pvchart", "digits": "625", "cols": ["H", "T", "O"]}],
         [{"k": "areamodel", "a": 1000, "b": 10, "split": "place"}, {"k": "column", "op": "x", "a": "1,000", "b": "10", "mode": "steps"}, {"k": "pvchart", "digits": 10000}],
     ],

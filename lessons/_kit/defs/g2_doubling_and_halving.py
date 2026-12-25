@@ -164,7 +164,7 @@ SP = "&nbsp;" * 7
 
 
 def roomy(pic):
-    """mark a key picture so the sheet gives it the bigger minimum height (students may circle or tick on it)."""
+    """mark a key picture so the sheet gives it the bigger minimum height (students may circle or check on it)."""
     return pic if 'data-write' in pic[:200] else pic.replace('<svg ', '<svg data-write="1" ', 1)
 
 

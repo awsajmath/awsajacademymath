@@ -244,7 +244,7 @@ add_support(L, {
           "“5 comes after 3 when we count, so 5 is greater.”", [{"k": "compare", "a": 5, "b": 3}]),
     ],
     "ido": [
-        S([CUPS, "Jug A: 5 cups. Glass B: 3 cups.", "Line up 5 counters and 3 counters. A has more."],
+        S([CUPS, "Pitcher A: 5 cups. Glass B: 3 cups.", "Line up 5 counters and 3 counters. A has more."],
           ["Draw A and B.", "Draw 5 cups under A and 3 under B.", "Match cup to cup: A has 2 left over."],
           "“More cups to fill it means it holds more.”", [JUG(0.9, 0.5), {"k": "compare", "a": 5, "b": 3}]),
         S(["Fill a tall thin bottle (2 cups) and a wide bowl (4 cups).", "Put a counter down for each cup.", "4 counters beat 2: the bowl holds more."],
@@ -258,7 +258,7 @@ add_support(L, {
         S(["Build a tower of 4 and a tower of 6 cubes.", "The 4 tower is shorter.", "Say: “4 is less than 6.” Write &lt;."],
           ["Draw 4 cups and 6 cups in 2 rows.", "Match them with lines.", "The open side of &lt; faces the 6."],
           "“The mug holds less than the bucket: 4 &lt; 6.”", [{"k": "compare", "a": 4, "b": 6}, CT(10)]),
-        S([CUPS, "Mug A: 2 cups. Jug B: 5 cups.", "Fewer cups: A holds less."],
+        S([CUPS, "Mug A: 2 cups. Pitcher B: 5 cups.", "Fewer cups: A holds less."],
           ["Draw 2 cups and 5 cups in 2 rows.", "Match them with lines.", "Circle the shorter row: A."],
           "“Smaller capacity means fewer cups.”", [JUG(0.3, 0.9), {"k": "compare", "a": 2, "b": 5}]),
         S(["Fill one glass with marbles, one with cubes.", "Show a marble and a cube: not the same size.", "Say: “Not the same unit. We cannot compare.”"],
@@ -266,7 +266,7 @@ add_support(L, {
           "“We must use the same cup for both.”", [{"k": "objects", "items": [{"kind": "ball", "n": 6, "color": "blue"}, {"kind": "cube", "n": 4, "color": "red"}]}]),
     ],
     "youdo": [
-        S([CUPS, "Glass A: 2 cups. Jug B: 5 cups.", "More cups: B."],
+        S([CUPS, "Glass A: 2 cups. Pitcher B: 5 cups.", "More cups: B."],
           ["Draw 2 cups and 5 cups in 2 rows.", "Match with lines.", "Circle the longer row: B."],
           "“5 cups is more than 2. B holds more.”", [JUG(0.4, 0.9), {"k": "compare", "a": 2, "b": 5}]),
         S([CUPS, "Bucket A: 6 cups. Mug B: 3 cups.", "More cups: A."],
@@ -292,7 +292,7 @@ add_support(L, {
           "“We check by counting, not by looking at the height.”", [JUG(0.5, 0.9), {"k": "compare", "a": 3, "b": 5}]),
     ],
     "exit": [
-        S([CUPS, "Jug A: 5 cups. Cup B: 2 cups.", "More cups: A. (Reteach after the exit ticket.)"],
+        S([CUPS, "Pitcher A: 5 cups. Cup B: 2 cups.", "More cups: A. (Reteach after the exit ticket.)"],
           ["Draw 5 cups and 2 cups.", "Match with lines.", "Circle A."], "“5 cups is more than 2 cups.”", [JUG(0.9, 0.3), {"k": "compare", "a": 5, "b": 2}],
           ptools=[JUG(0.9, 0.3)]),
         S(["Build towers of 7 and 2 cubes.", "7 is taller.", "Write &gt;. (Reteach after the exit ticket.)"],

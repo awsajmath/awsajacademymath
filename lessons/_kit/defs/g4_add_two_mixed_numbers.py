@@ -1,7 +1,7 @@
 """G4 · Add two mixed numbers. WRM Y5 Autumn Block 4 (Fractions A) Step 13.
-Sources: the step's Guide D teaching guide, teaching slides (2 1/5 + 3 3/5 two ways, partition method on bars,
+Sources: the step's Guide D teaching guide, teaching slides (2 1/5 + 3 3/5 two ways, break apart method on bars,
 1 2/3 + 2 7/9 crossing a whole) and worksheet (Talal and Mo, Rashid's error 2 3/5 + 1 7/10 = 3 13/10, ribbons, totals).
-We teach the partition method (wholes, then parts, then put back together); the improper-fraction method is mentioned in
+We teach the way to break apart method (wholes, then parts, then put back together); the improper-fraction method is mentioned in
 the guide only. Pictures are our own: whole bars and part bars for each mixed number."""
 from defs._yb17 import (BOX, SBOX, choices, finish, warm_guide, guide, learn_guide, xeq, fbars, R, col, C1, C2,
                         n_gen, tools_fb, tools_fl, tools_mx, tools_imp, stack, MC, markall, vis, M, mixbars, mwork, pmix,
@@ -38,7 +38,7 @@ L = dict(
                ("improper fraction", "the numerator is greater than the denominator: 13/9")],
         svg=stack(mixbars(M(2, 1, 5), M(3, 3, 5)), col(E("2", "+", "3", "=", "5", fs=30), E((1, 5), "+", (3, 5), "=", (4, 5), fs=30),
                                                        E("=", M(5, 4, 5), fs=30), gap=2)),
-        rule="Partition both mixed numbers. Add the wholes. Add the parts. Put them back together.",
+        rule="Break apart both mixed numbers. Add the wholes. Add the parts. Put them back together.",
         stem="I add the wholes: ___. I add the parts: ___. The total is ___.",
     ),
     ido=[
@@ -75,16 +75,16 @@ markall(L)
 L["guide_src"] = "Guide D · WRM Y5 · Autumn · Block 4 · Step 13 · Add two mixed numbers"
 L["guide_url"] = "https://drive.google.com/file/d/1XyxpeK0wrasmJbEFAgBHsuA-RE-nZT9x/view"
 L["guide"] = guide(
-    one="Partition both mixed numbers, add the wholes, add the parts, then put them back together: “I add the wholes, then the parts, then I put them together.”",
+    one="Break apart both mixed numbers, add the wholes, add the parts, then put them back together: “I add the wholes, then the parts, then I put them together.”",
     dnm="when the parts add to more than 1, change them to a mixed number and add the new whole (3 13/10 = 4 3/10). Make the denominators the same before adding the parts.",
     model="Fraction bars: full bars for the wholes, part bars for the fractions. The working has 3 lines: wholes, parts, total.",
-    avoid="Leaving an improper fraction part (3 13/10). Adding the denominators. Saying you must change to improper fractions first: partition is often quicker.",
+    avoid="Leaving an improper fraction part (3 13/10). Adding the denominators. Saying you must change to improper fractions first: break apart is often quicker.",
     strands=["multiply facts", "factors", "perimeter", "add 3-digit numbers"],
     checks=["Add a whole: 4 1/3 + 2.", "Add the same denominator: 2/7 + 3/7.", "Improper to mixed: 13/9 = 1 4/9."],
     gate="if adding to a mixed number is not secure, do 4 1/3 + 2 and 2/5 + 3 1/5 with a part-whole model first (instructional assistant pre-teach).",
     vocab=[("mixed number", "a whole number and a fraction: 2 1/5"), ("partition", "split a number into parts: 2 1/5 = 2 + 1/5"),
            ("improper fraction", "numerator greater than the denominator: 13/9")],
-    words=["“Partition both mixed numbers.”", "“Add the wholes. Then add the parts.”", "“Are the denominators the same?”",
+    words=["“Break apart both mixed numbers.”", "“Add the wholes. Then add the parts.”", "“Are the denominators the same?”",
            "“Are the parts more than 1 whole? Make a new whole.”"],
     routine="Line 1 the wholes, line 2 the parts, line 3 the total; check: are the parts more than 1? Choral, partner, alone.",
     route=["2 1/5 + 3 3/5 on bars: 5 wholes and 4/5.", "1 2/3 + 2 7/9: change thirds to ninths; 13/9 = 1 4/9; total 4 4/9.",
@@ -94,10 +94,10 @@ L["guide"] = guide(
     wedo_watch=["<b>Forgetting to change</b> the thirds: “Are the parts the same size?”", "<b>Agreeing with Rashid</b>: “Is 13/10 less than 1?”"],
     stuck="Forced choice: “Are the parts less than 1 or more than 1?” Then ask what to do next.",
     indep="Check every student's first ★ problem within 2 minutes. Fraction strips and the Mixed numbers tool ready.",
-    skip="Protect: the partition method with the same denominator and parts under 1. Leave crossing a whole and the missing number for later.",
-    exits=["2 2/5 + 2 3/10 = 4 7/10. Shows: partition and change fifths to tenths.",
+    skip="Protect: the way to break apart method with the same denominator and parts under 1. Leave crossing a whole and the missing number for later.",
+    exits=["2 2/5 + 2 3/10 = 4 7/10. Shows: break apart and change fifths to tenths.",
            "3 2/3 + 2 7/12 = 5 15/12 = 6 3/12. Shows: crosses a whole and makes a new whole."],
-    show="True or false: “To add two mixed numbers you must change them to improper fractions first.” (False: partition is often quicker.)",
+    show="True or false: “To add two mixed numbers you must change them to improper fractions first.” (False: break apart is often quicker.)",
     stems="“I add the wholes: ___. I add the parts: ___.” · “The parts are more than 1, so ___.”",
     support="Fraction strips (several wholes), the Mixed numbers tool, colored pencils, multiplication chart.",
 )
@@ -106,7 +106,7 @@ L["warm_guide"] = warm_guide(["multiply facts", "factors", "perimeter", "add 3-d
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will add two mixed numbers.",
     point="Each mixed number is wholes and a part. Add the wholes (2 + 3 = 5), add the parts (1/5 + 3/5 = 4/5), then put them together: 5 4/5.",
-    ell="Pre-teach mixed number, partition, improper fraction. Point to the full bars (wholes) and the part bars. Frame: “I add the wholes: ___.”",
+    ell="Pre-teach mixed number, break apart, improper fraction. Point to the full bars (wholes) and the part bars. Frame: “I add the wholes: ___.”",
     student="“2 + 3 = 5. 1/5 + 3/5 = 4/5. The total is 5 4/5.” Choral, partner, alone.",
     tier2="Real fraction strips: line up the full strips (5), then the fifths (4). Count each group.",
     watch="Students who add everything as one (2 1/5 + 3 3/5 = 5 4/10). Response: “The denominator names the parts. It stays 5.”")
@@ -151,7 +151,7 @@ finish(L, {
               [tools_mx(4, 4, 5)], tell="“Work on the wholes, then the parts.”", reveals="Works back from the total."),
     ],
     "exit": [
-        n_mix(M(2, 2, 5), M(2, 3, 10), you=False, reveals="Partitions and changes fifths to tenths."),
+        n_mix(M(2, 2, 5), M(2, 3, 10), you=False, reveals="Breaks apart and changes fifths to tenths."),
         n_mix(M(3, 2, 3), M(2, 7, 12), you=False, reveals="Crosses a whole and makes a new whole."),
     ],
 })

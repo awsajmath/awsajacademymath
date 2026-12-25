@@ -95,7 +95,7 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“How many can you see?”</li><li>“How many in all?”</li><li>“Where else can you find 7?”</li></ul>
 <h4>Routine</h4><p>Touch, count, say the last number, say the stem.</p>
 <h4>Resources</h4><p>Ten frames, counters, dice, picture cards of 6, 7 and 8, 3 hoops, numeral cards 6, 7, 8, a pencil pot, buttons.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Count 8 on a ten frame: “I can see 8.”</li><li>6 chicks and a dice of 6: both 6.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Count 8 on a ten frame: “I can see 8.”</li><li>6 chicks and a die of 6: both 6.</li></ol>
 <h4>Watch for</h4><ul><li><b>Recounts to answer “how many”:</b> “You said 8 last. There are 8.”</li></ul>""",
     "We Do": """<h4>Whole-class activities</h4><p>We Do 1 is partly worked: the top row of a ten frame is counted (1 to 5); children count on 6, 7 and circle 7. Then count 7 fingers, 8 pencils, sort cards into 6, 7 and 8 hoops, count out 6 from a pile.</p>
 <h4>Watch for</h4><ul><li><b>Spread out means more:</b> spread 6 buttons, then bunch them. “Count: still 6.”</li></ul>""",
@@ -126,7 +126,7 @@ attach(L,
         _gd(intro="In this problem we find the number 5.", steps=["Look at each card.", "Say each number.", "Circle 5."],
             tools=[{"k": "numbertrack", "from": 1, "to": 5, "marker": 5}],
             point="The numeral 5 stands for 5 things: 5 fingers, 5 dots.", say="“Show me the 5. How many fingers is that?”", ell="Hold up 5 fingers and say “five”.",
-            tier2="Match a dice of 5 to the 5 card.",
+            tier2="Match a die of 5 to the 5 card.",
             watch="Circling 2. Response: “Count 5 fingers. Which card says five?”",
             stuck="Gate: if numerals to 5 are not secure, match dot plates to numeral cards 1 to 5 first."),
     ],
@@ -255,7 +255,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 4."],
         point="The last number we say tells how many: 4.", ell="Frame: “There are 4 dots.”", tier2="Put a counter on each dot.",
         watch="Counting a dot twice. Response: “One touch, one number.”", tools=[{"k": "dice", "n": 1, "value": 4}],
-        support=_S(["Put a counter on each dot.", "Count: 1, 2, 3, 4."], ["Draw 4 dots like the dice.", "Tick each dot as you count."], "“The last number tells how many: 4.”",
+        support=_S(["Put a counter on each dot.", "Count: 1, 2, 3, 4."], ["Draw 4 dots like the dice.", "Check off each dot as you count."], "“The last number tells how many: 4.”",
                    [{"k": "dotcards", "n": 4}, {"k": "fingers", "n": 4}])),
     _gd(intro="In this box we see how many without counting.", steps=["Look at the 2 groups.", "See 3 and see 2.", "Say: “5.”"],
         point="We know small groups by sight: 3 and 2 make 5.", ell="Frame: “I see 3 and 2. That is 5.”", tier2="Flash 3 fingers and 2 fingers.",

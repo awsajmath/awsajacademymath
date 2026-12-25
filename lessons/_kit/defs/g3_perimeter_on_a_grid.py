@@ -48,7 +48,7 @@ def per_of(cells):
 
 def pgrid(cells=(), gw=None, gh=None, s=34, labels=False, ticks=False, unit="cm", write=True, margin=1, fs=22, fill=SHADE):
     """a square grid (each square 1 unit) with a shaded shape. labels: write each side length outside it;
-    ticks: a red tally mark on every unit of the outline (count each side once)."""
+    tick marks: a red tally mark on every unit of the outline (count each side once)."""
     cells = set(cells)
     if cells:
         xs = [x for x, _ in cells]; ys = [y for _, y in cells]
@@ -276,8 +276,8 @@ attach(L, {
           "Adding only 9 + 3. Response: “How many sides? Add them all.”", say="“Add every side, not just 2.”", student="“The perimeter is 24 cm.”",
           tools=[GRID(11, 5), NLA(24, [(0, 9), (9, 12), (12, 21), (21, 24)])],
           support=SP(["Make the rectangle with straws: 2 of 9 cm and 2 of 3 cm.", "Put the 4 straws end to end in a line.", "Measure the line: 24 cm."],
-                     ["Write the length on each of the 4 sides.", "Tick each side as you add it.", "9 + 3 + 9 + 3 = 24 cm."],
-                     "“The perimeter is all 4 sides put in one line: 24 cm.”", "Partner A says each side, partner B ticks it.",
+                     ["Write the length on each of the 4 sides.", "Check off each side as you add it.", "9 + 3 + 9 + 3 = 24 cm."],
+                     "“The perimeter is all 4 sides put in one line: 24 cm.”", "Partner A says each side, partner B checks it.",
                      [NLA(24, [(0, 9), (9, 12), (12, 21), (21, 24)]), GRID(11, 5)])),
         N("In this problem there are no labels.", "Each square is 1 cm, so each side is the number of squares along it: 4, 2, 4, 2.",
           ["Count the top: 4.", "Count the side: 2.", "The bottom is 4, the other side 2.", "4 + 2 + 4 + 2 = 12 cm."],

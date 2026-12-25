@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What time is it?", "look_for": {"right": "1: 14 · 2: 43 · 3: 17 · 4: 4 o’clock", "mistake": "Box 4: reads the minute hand and says 12 o'clock."}},
   {"n": 4, "say": "Look at our path: today we double a number and halve a number.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to count on and count back in 3s.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about equal parts.", "ask": "What is 4 × 2?", "look_for": {"right": "5: 10 · 6: 8 · 7: No (4 and 2)", "mistake": "7: says Yes because there are 2 parts."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "Are 4 and 2 equal?", "look_for": {"right": "5: 10 · 6: 8 · 7: No (4 and 2)", "mistake": "5: writes 55, putting the digits side by side."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "Are 4 and 2 equal?", "look_for": {"right": "5: 10 · 6: 8 · 7: No (4 and 2)", "mistake": "5: writes 55, putting the digits side by side."}},
   {"n": 7, "say": "Double is the same again, and half is 2 equal parts.", "ask": "What is half of 10?", "look_for": {"right": "5. 10 shared into 2 equal parts.", "mistake": "Says 8, taking away 2."}},
   {"n": 8, "say": "3 and the same again.", "ask": "What is 3 + 3?", "look_for": {"right": "3 + 3 = 6, double 3 = 6", "mistake": "Writes 5, adding 2 instead of 3."}},
   {"n": 9, "say": "Make 2 equal parts.", "ask": "How many are in one part?", "look_for": {"right": "10 ÷ 2 = 5 (half of 10 = 5)", "mistake": "Writes 8, taking away 2."}},

@@ -121,7 +121,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Let students point first. Help: touch and count each picture once; trace each shape with a finger; count all the apples; count forwards from 19 on a number track.")
+    tier2="Read every box aloud. Let students point first. Help: touch and count each picture once; trace each shape with a finger; count all the apples; count forward from 19 on a number track.")
 for p, g in zip(L["prereq"], [
     _gd(point="Read a number line to 50.", say="“Count on from 43.”", ell="Touch each mark and say it together.", tier2="Put a counter on each mark from 41.",
         watch="Writing 45 (skipping a mark). Response: “Touch every mark.”"),

@@ -1,8 +1,8 @@
-"""The lesson's own timetable or time line, as params for the timetable types (lessons/regen/strands/timetable.js).
+"""The lesson's own schedule or time line, as params for the schedule types (lessons/regen/strands/timetable.js).
 
 coverage_strands calls
     ok(type, text, svg)                      the match stands only when the lesson's picture is the one the type draws:
-                                             tt_read / tt_long a timetable of one of the lessons' own networks (_yb63.ttable
+                                             tt_read / tt_long a schedule of one of the lessons' own networks (_yb63.ttable
                                              or the Read lesson's tables); tt_line / tt_later a time line (_yb63.tline orange,
                                              _yb56.tline blue). The day plan (Time / Lesson) and a picture-less word problem: left out.
     wording(type, text, answer, pic, grade)  net, q (the lesson's own question), ring, span, fw, st, strat, labs, mid, fr and
@@ -27,7 +27,7 @@ def _texts(svg):
 
 
 def net(svg):
-    """the lesson's network, from the stop names down the side of its table (None: not one of the lessons' timetables)"""
+    """the lesson's network, from the stop names down the side of its table (None: not one of the lessons' schedules)"""
     ts = _texts(svg)
     for stops, name in NETS.items():
         if all(s in ts for s in stops) and (("#dcebfa" in svg) == (name in ("metro", "bus"))):
@@ -119,7 +119,7 @@ def wording(t, text, answer="", pic=(), grade="G4"):
     mids = [_mins(x) for x in times[1:-1]]
     P["st"] = look
     if not mids and look == "bl" and d >= 60:
-        P.update(strat="hr", mid="blank")  # the Read lesson: the whole hours first, a box under the middle tick
+        P.update(strat="hr", mid="blank")  # the Read lesson: the whole hours first, a box under the middle check mark
     elif not mids and s // 60 == e // 60:
         P["strat"] = "one"
     elif mids and all(m % 60 for m in mids):

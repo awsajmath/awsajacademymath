@@ -1,6 +1,6 @@
 """Grade 5 · Solve problems with division (G5 W05).
 Sources: WRM Year 6 Autumn Block 2 (Addition, subtraction, multiplication and division) Step 13 teaching slides and its
-Guide D teaching guide (Curriculum Hub). Choose a smart way to divide: partition the number into parts that divide
+Guide D teaching guide (Curriculum Hub). Choose a smart way to divide: break apart the number into parts that divide
 easily (part-whole model), divide by factors (÷ 6 is ÷ 2 then ÷ 3), or use known facts; then answer the question,
 deciding what a remainder means (round up for buses, down for full boxes). Test formats practised: 4-option multiple
 choice, "circle all that are true", "Explain". Qatari money. Simplified for Grade 5 (SPED / ELL). Year build yb73."""
@@ -33,8 +33,8 @@ L = dict(
         vocab=[("partition", "split a number into parts"), ("factor", "a number that divides another with no remainder"),
                ("remainder", "the amount left over after we divide")],
         svg=pw(780, [600, 180]),
-        rule="Partition the number into parts you can divide. Divide each part. Add the answers. Then answer the question.",
-        stem="I partition ___ into ___ and ___ because both divide by ___.",
+        rule="Break apart the number into parts you can divide. Divide each part. Add the answers. Then answer the question.",
+        stem="I break apart ___ into ___ and ___ because both divide by ___.",
     ),
     ido=[
         dict(prompt="Use a part-whole model: 560 ÷ 4.", svg=pw(560, [400, 160]), work=PART(400, 160, 4, 560), a="100; 40; 140",
@@ -69,15 +69,15 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Use a part-whole model: 868 ÷ 4.", svg=pw(868, [800, 68]), work=PART(800, 68, 4, 868), a="200; 17; 217"),
-        dict(wide=True, prompt="A coach seats 24 people. 768 people travel. How many coaches are needed?",
-             work=frs("768 ÷ 24 = {B}", "{B} coaches are needed."), a="32 coaches", multistep=True),
+        dict(wide=True, prompt="A bus seats 24 people. 768 people travel. How many buses are needed?",
+             work=frs("768 ÷ 24 = {B}", "{B} buses are needed."), a="32 buses", multistep=True),
     ],
 )
 L["student_intro"] = "In this lesson we will choose a smart way to divide. Then we answer the question."
 L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 2 · Step 13 · Solve problems with division"
 L["guide_url"] = "https://drive.google.com/file/d/1OKR8IXjBIlBA-udl3cE4iOMbD5Jxu9vP/view"
 L["guide"] = guide(
-    one="The same division can be done in different ways; choose the smartest: partition into friendly parts, divide by factors, or use a fact: “I partition ___ into ___ and ___ because both divide by ___.”",
+    one="The same division can be done in different ways; choose the smartest: break apart into friendly parts, divide by factors, or use a fact: “I break apart ___ into ___ and ___ because both divide by ___.”",
     dnm="Pick the parts so EACH divides easily (560 = 400 + 160 for ÷ 4). Then read the question: a remainder may mean 1 more (buses) or none (full boxes).",
     model="A part-whole model: the whole on top, friendly parts below, ÷ under each part.",
     avoid="Long division on every problem; ÷ 6 as ÷ 2, ÷ 2, ÷ 2; ignoring the remainder (22 r 4 is 22 buses).",
@@ -90,22 +90,22 @@ L["guide"] = guide(
     routine="Look at the numbers → choose a way → divide → read the question again → decide about the remainder.",
     route=["Part-whole: 560 = 400 + 160; 100 + 40 = 140.", "Factors: 720 ÷ 6 = 720 ÷ 2 ÷ 3.", "Facts: 68,000 ÷ 20 from 68 ÷ 2.",
            "Remainders in stories: buses round up, full boxes round down."],
-    ido_watch=["<b>Partitions 560 as 500 + 60:</b> “Does 500 divide by 4 easily? Find parts that do.”", "<b>Answers 3 buses:</b> “Where do the 10 extra people sit?”"],
-    talk="Partner A says: “I partition 780 into 600 and 180.” Partner B says: “Both divide by 6.” Swap.",
+    ido_watch=["<b>Breaks apart 560 as 500 + 60:</b> “Does 500 divide by 4 easily? Find parts that do.”", "<b>Answers 3 buses:</b> “Where do the 10 extra people sit?”"],
+    talk="Partner A says: “I break apart 780 into 600 and 180.” Partner B says: “Both divide by 6.” Swap.",
     wedo_watch=["<b>Agrees with Rashid:</b> “2 × 2 × 2 = ? That divides by 8, not 6.”", "<b>Circles 34,000:</b> “68 ÷ 2 = 34. How many thousands? Then ÷ 10.”"],
     stuck="Give the parts: write 600 and 180 under 780. The student only divides each part.",
     indep="Check every student's first ★ problem within 2 minutes. Part-whole mats and multiplication charts on the tables.",
     skip="Protect: the part-whole problems (★). Leave the ★★★ story problems if needed.",
-    exits=["217. Shows: partitions, divides the parts, adds.", "32 coaches. Shows: chooses a method and answers the question."],
+    exits=["217. Shows: breaks apart, divides the parts, adds.", "32 buses. Shows: chooses a method and answers the question."],
     show="Display 68,000 ÷ 20 and 2,815 ÷ 4. “Which is mental and which is written? How do you know?”",
-    stems="“I partition ___ into ___ and ___ because both divide by ___.” “The remainder means ___, so the answer is ___.”",
+    stems="“I break apart ___ into ___ and ___ because both divide by ___.” “The remainder means ___, so the answer is ___.”",
     support="Part-whole mats, place value counters, a multiplication chart, grid paper for written methods.",
 )
 finish_warm(L, WARM4, "A times-table chart for box 1; grid paper for boxes 2 and 3; a number line for box 4.")
-L["learn_guide"] = gd(intro="In this part we learn 3 words: partition, factor, remainder.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: break apart, factor, remainder.",
                       point="Dividing the parts gives the same answer as dividing the whole, because the parts make the whole: 780 ÷ 6 = 600 ÷ 6 + 180 ÷ 6.",
-                      ell="Point to the whole, then each part: “partition”. Show 6 = 2 × 3: “factors”. Choral, partner, alone.",
-                      student="“I partition 780 into 600 and 180 because both divide by 6.”",
+                      ell="Point to the whole, then each part: “break apart”. Show 6 = 2 × 3: “factors”. Choral, partner, alone.",
+                      student="“I break apart 780 into 600 and 180 because both divide by 6.”",
                       tier2="Part-whole mat with the parts already written. Place value counters to share each part.",
                       watch="Students who split into parts that do not divide. Response: “Does this part divide by 6 easily?”")
 
@@ -115,15 +115,15 @@ attach(L, {
           "Hundreds counters.", "Writing 1. Response: “1 what? 1 hundred.”", tools=[EQG_T(6, 100)]),
         N("In this problem we divide tens.", "18 tens ÷ 6 = 3 tens = 30.", ["18 ÷ 6 = 3.", "3 tens."], "Frame: “18 tens ÷ 6 = ___ tens.”",
           "Tens counters.", "Writing 3. Response: “3 tens.”", tools=[EQG_T(6, 30)]),
-        N("In this problem we partition to divide.", "84 = 80 + 4; 80 ÷ 4 = 20, 4 ÷ 4 = 1: 21.", ["80 ÷ 4 = 20.", "4 ÷ 4 = 1.", "21."], "Frame: “84 ÷ 4 = ___.”",
+        N("In this problem we break apart to divide.", "84 = 80 + 4; 80 ÷ 4 = 20, 4 ÷ 4 = 1: 21.", ["80 ÷ 4 = 20.", "4 ÷ 4 = 1.", "21."], "Frame: “84 ÷ 4 = ___.”",
           "Part-whole mat.", "Writing 2 or 12. Response: “Divide the tens, then the ones.”",
           stuck="Gate: if dividing tens is not secure, use place value counters first.", tools=[PW_T(84, [80, 4])]),
     ],
     "ido": [
         N("In this problem we use a part-whole model.", "400 and 160 both divide by 4, and they make 560, so 560 ÷ 4 = 100 + 40.",
-          ["Partition 560 into 400 and 160.", "400 ÷ 4 = 100.", "160 ÷ 4 = 40.", "100 + 40 = 140."],
-          "Point to the whole and the parts. Frame: “I partition 560 into ___ and ___.”", "Part-whole mat with the parts written.",
-          "Partitioning 500 + 60. Response: “Does 500 divide by 4 easily?”", say="“Which parts divide easily?”", tools=[PW_T(560, [400, 160])]),
+          ["Break apart 560 into 400 and 160.", "400 ÷ 4 = 100.", "160 ÷ 4 = 40.", "100 + 40 = 140."],
+          "Point to the whole and the parts. Frame: “I break apart 560 into ___ and ___.”", "Part-whole mat with the parts written.",
+          "Breaking apart 500 + 60. Response: “Does 500 divide by 4 easily?”", say="“Which parts divide easily?”", tools=[PW_T(560, [400, 160])]),
         N("In this problem we divide by factors.", "6 = 2 × 3, so dividing by 2 and then by 3 is the same as dividing by 6.",
           ["6 = 2 × 3.", "720 ÷ 2 = 360.", "360 ÷ 3 = 120."], "Frame: “÷ 6 is ÷ 2, then ÷ 3.”", "Halve 720 first with counters.",
           "Dividing by 2 three times. Response: “2 × 2 × 2 = 8, not 6.”", say="“Is there a quicker way?”", tools=[{"k": "multchart", "col": 6}]),
@@ -149,7 +149,7 @@ attach(L, {
         N("In this problem we divide by factors.", "480 ÷ 2 = 240, then 240 ÷ 3 = 80.", ["÷ 2.", "÷ 3."], "Frame: “480 ÷ 2 = ___.”", "Halve with counters.",
           "Dividing by 3 twice. Response: “6 = 2 × 3.”", tell="“÷ 2 first, then ÷ 3.”", tools=[{"k": "multchart", "col": 3}]),
         N("In this problem we choose the parts.", "700 divides by 7: 100. The rest, 252, is 7 × 36. 136.", ["Choose 700.", "952 − 700 = 252.", "252 ÷ 7 = 36.", "136."],
-          "Frame: “I partition 952 into ___ and ___.”", "Give 700 as the first part.", "Choosing 900 + 52. Response: “Does 900 divide by 7?”",
+          "Frame: “I break apart 952 into ___ and ___.”", "Give 700 as the first part.", "Choosing 900 + 52. Response: “Does 900 divide by 7?”",
           tell="“Find a part that is a multiple of 7.”", tools=[PW_T(952, [700, 252])]),
         N("In this problem we check 4 facts.", "500 ÷ 200 = 2.5 (true); 1,200 ÷ 300 = 4 (true); 4,800 ÷ 60 = 80 (false); 90 ÷ 5 = 18 (true).",
           ["Check each with a fact.", "Circle a), b) and d)."], "Frame: “It is true because ___.”", "Multiplication chart.",
@@ -168,8 +168,8 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we use a part-whole model.", "800 ÷ 4 = 200, 68 ÷ 4 = 17: 217.", ["Divide each part, add."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 2,017 or 27. Note it.", reveals="Partitions, divides the parts, adds."),
-        N("In this problem we find how many coaches.", "768 ÷ 24 = 32 (24 × 32 = 768), no remainder: 32 coaches.", ["Choose a method.", "Check the remainder."],
+          "Read aloud; no prompting.", "Writing 2,017 or 27. Note it.", reveals="Breaks apart, divides the parts, adds."),
+        N("In this problem we find how many buses.", "768 ÷ 24 = 32 (24 × 32 = 768), no remainder: 32 buses.", ["Choose a method.", "Check the remainder."],
           "Read the question aloud.", "Read aloud.", "Writing 33. Note it.", reveals="Chooses a method and interprets the answer."),
     ],
 })
@@ -219,8 +219,8 @@ _SUP = {
     ],
     "exit": [_PW(868, 800, 68, 4), _RM(768, 24, "coach", True)],
 }
-_SUP["exit"][1]["concrete"][2] = "No people are left: 32 coaches."
-_SUP["exit"][1]["visual"] = ["Bar model: 32 full bars of 24.", "No part bar: exactly 32 coaches."]
+_SUP["exit"][1]["concrete"][2] = "No people are left: 32 buses."
+_SUP["exit"][1]["visual"] = ["Bar model: 32 full bars of 24.", "No part bar: exactly 32 buses."]
 for _k, _rows in _SUP.items():
     assert len(_rows) == len(L[_k]), (_k, len(_rows), len(L[_k]))
     for _p, _s in zip(L[_k], _rows):
@@ -286,7 +286,7 @@ _sb(L, {
     ],
     "exit": [
         [{"k": "barmodel", "mode": "partwhole", "whole": 868, "parts": [800, 68]}, {"k": "partwhole", "whole": 868, "parts": [800, 68]}, {"k": "equalgroups", "groups": 4, "each": 217, "total": 868}],
-        [{"k": "barbuilder", "story": "A coach seats 24 people. 768 people travel. How many coaches are needed?", "target": {"mode": "group", "total": 768, "each": 24, "groups": 32, "k": "barmodel"}}, {"k": "barmodel", "mode": "group", "total": 768, "each": 24, "groups": 32}, {"k": "column", "op": "÷", "a": 768, "b": 24}],
+        [{"k": "barbuilder", "story": "A bus seats 24 people. 768 people travel. How many buses are needed?", "target": {"mode": "group", "total": 768, "each": 24, "groups": 32, "k": "barmodel"}}, {"k": "barmodel", "mode": "group", "total": 768, "each": 24, "groups": 32}, {"k": "column", "op": "÷", "a": 768, "b": 24}],
     ],
 })
 _sst(L, {

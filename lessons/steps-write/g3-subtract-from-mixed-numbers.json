@@ -316,7 +316,7 @@
  "wedo-3": {
   "goal": "We find: 4 2/6 − 5/6.",
   "steps": [
-   "Partition 5/6. 5/6 = 2/6 + 3/6.",
+   "Break apart 5/6. 5/6 = 2/6 + 3/6.",
    "Take away the first part. 4 2/6 − 2/6 = 4.",
    "Take away the other part from 4. Count back 3 sixths.",
    "So 4 − 3/6 = 3 3/6. 4 2/6 − 5/6 = 3 3/6."
@@ -390,7 +390,7 @@
  "youdo-6": {
   "goal": "We find: 2 2/9 − 7/9.",
   "steps": [
-   "Partition 7/9. 7/9 = 2/9 + 5/9.",
+   "Break apart 7/9. 7/9 = 2/9 + 5/9.",
    "Take away the first part. 2 2/9 − 2/9 = 2.",
    "Take away the other part from 2.",
    "So 2 − 5/9 = 1 4/9. 2 2/9 − 7/9 = 1 4/9."
@@ -411,7 +411,7 @@
     ["Take 5 of these parts away. What is left: how many whole strips and how many parts?", {"k": "frac", "items": [[1, 1, "1"], [9, 9, "9/9", "g"], [5, 9, "take", "y"]]}]
    ],
    "see": [
-    ["Look at the picture. Nouf partitions 7/9 into 2 parts.", {"k": "own"}],
+    ["Look at the picture. Nouf breaks apart 7/9 into 2 parts.", {"k": "own"}],
     ["7/9 is too much to take from 2/9. Take 2/9 first. 7/9 = 2/9 + ?", [{"k": "own", "h": 170, "crop": [55, -3, 212, 202], "marks": [["t", 214.5, 152, "?", "r", 26]]}, {"k": "bar", "rows": [{"top": "7/9", "parts": [[2, "2/9", "g"], [5, "?", "w"]]}]}]],
     ["2/9 + 5/9 = 7/9. Now we have 2 parts to take away.", [{"k": "own", "h": 170, "crop": [55, -3, 212, 202], "marks": [["t", 214.5, 152, "5/9", "r", 22]]}, {"k": "bar", "rows": [{"top": "7/9", "parts": [[2, "2/9", "g"], [5, "5/9", "y"]]}]}]],
     ["Start at 2 2/9. Jump back 2/9. Where do you land?", {"k": "line", "lo": 1, "hi": 3, "step": 0.1111111111111111, "lab": [1, 3], "pts": [[2.2222222222222223, "2 2/9", "r"]], "jumps": [[2.2222222222222223, 2, "2/9"]], "ask": [2]}],
@@ -429,7 +429,7 @@
  "exit-1": {
   "goal": "We find: 2 3/5 − 4/5.",
   "steps": [
-   "Partition 4/5. 4/5 = 3/5 + 1/5.",
+   "Break apart 4/5. 4/5 = 3/5 + 1/5.",
    "Take away the first part. 2 3/5 − 3/5 = 2.",
    "Take away the other part from 2.",
    "So 2 − 1/5 = 1 4/5. 2 3/5 − 4/5 = 1 4/5."
@@ -518,7 +518,7 @@
  "youdo-8": {
   "goal": "We find: 3 2/7 − 6/7.",
   "steps": [
-   "Partition 6/7. 6/7 = 2/7 + 4/7.",
+   "Break apart 6/7. 6/7 = 2/7 + 4/7.",
    "Take away the first part. 3 2/7 − 2/7 = 3.",
    "Take away the other part, 4/7, from 3. Count back 4 sevenths.",
    "So 3 2/7 − 6/7 = 2 3/7. It is the same as 17/7."
@@ -531,6 +531,6 @@
   ],
   "answer": "3 2/7 − 6/7 = 2 3/7. We land on 3 first.",
   "pic": {"fp": "z82tew", "make": [["Make 3 2/7 with strips: 3 whole strips and 2 sevenths. We need to take 6/7 away.", {"k": "frac", "items": [[3, 1, "3"], [2, 7, "2/7", "g"]]}], ["There are only 2 loose sevenths. Take those 2 first. How many sevenths must you still take?", {"k": "bar", "rows": [{"lab": "6/7", "parts": [[2, "2/7", "g"], [4, "?", "w"]]}]}], ["6/7 is 2/7 and 4/7. Now 3 whole strips are left. Cut one strip into sevenths.", {"k": "frac", "items": [[2, 1, "2"], [7, 7, "7/7", "g"]]}], ["Take 4 of these sevenths away. How many whole strips are left? How many sevenths?", {"k": "frac", "items": [[2, 1, "2"], [7, 7, "7/7", "g"], [4, 7, "take", "y"]]}]], "see": [["Look at the number line. The blue dot is at 3 2/7. Each small jump is 1/7.", {"k": "own"}], ["6/7 is 2/7 and 4/7. First jump back 2/7. 3 2/7 − 2/7 = ?", {"k": "own", "marks": [["line", 260, 40, 325.7, 40, "r"], ["t", 293, 8, "2/7", "r", 26], ["t", 260, 140, "?", "r", 22]], "crop": [0, -24, 520, 190]}], ["We land on 3. That is a whole number.", {"k": "own", "marks": [["line", 260, 40, 325.7, 40, "r"], ["t", 293, 8, "2/7", "r", 26], ["path", "M246 122 h28 v28 h-28 Z", "r"]], "crop": [0, -24, 520, 190]}], ["Now jump back 4/7 more. 3 − 4/7 = ?", {"k": "own", "marks": [["line", 260, 40, 325.7, 40, "r"], ["t", 293, 8, "2/7", "r", 26], ["line", 128.6, 40, 250, 40, "p"], ["t", 194, 8, "4/7", "p", 26], ["t", 128.6, 132, "?", "r", 22]], "crop": [0, -24, 520, 190]}], ["So count the sevenths after 2 to find where you land. Write the 2 answers.", {"k": "own", "marks": [["line", 128.6, 40, 250, 40, "p"], ["t", 194, 8, "4/7", "p", 26], ["t", 128.6, 132, "?", "r", 22]], "crop": [0, -24, 520, 190]}]], "write": [[{"k": "own", "marks": [], "h": 90}, {"k": "bar", "rows": [{"top": "6/7", "parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "p"], [1, "1/7", "p"], [1, "1/7", "p"], [1, "1/7", "p"]], "under": [[0, 1, "2/7"], [2, 5, "4/7"]]}]}], {"k": "own", "marks": [["line", 260, 40, 325.7, 40, "r"], ["t", 293, 8, "2/7", "r", 26], ["path", "M246 122 h28 v28 h-28 Z", "r"]], "crop": [0, -24, 520, 190]}, {"k": "own", "marks": [["line", 260, 40, 325.7, 40, "r"], ["t", 293, 8, "2/7", "r", 26], ["line", 128.6, 40, 250, 40, "p"], ["t", 194, 8, "4/7", "p", 26], ["t", 128.6, 132, "?", "r", 22]], "crop": [0, -24, 520, 190]}, [{"k": "own", "marks": [["t", 805.2, 83.2, "2", "b", 38], ["t", 860.5, 60.4, "3", "b", 27]], "h": 85, "crop": [540, 28, 354, 112]}, {"k": "own", "marks": [["line", 260, 40, 325.7, 40, "r"], ["t", 293, 8, "2/7", "r", 26], ["line", 128.6, 40, 250, 40, "p"], ["t", 194, 8, "4/7", "p", 26], ["t", 128.6, 134, "2 3/7", "b", 26]], "crop": [0, -24, 520, 190], "h": 190}]]},
-  "ask": "3 2/7 − 6/7 on a number line. Partition 6/7 into 2/7 and 4/7. // 3 2/7 − 2/7 = [3] then 3 − 4/7 = [2 3/7]"
+  "ask": "3 2/7 − 6/7 on a number line. Break apart 6/7 into 2/7 and 4/7. // 3 2/7 − 2/7 = [3] then 3 − 4/7 = [2 3/7]"
  }
 }

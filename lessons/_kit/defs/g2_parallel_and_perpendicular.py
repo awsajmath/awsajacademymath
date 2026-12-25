@@ -302,7 +302,7 @@ warm(L, [
     Wn("In this box we count the sides of a pentagon.", ["Put a dot on one side.", "Count each side once.", "Stop at the dot: 5."],
        "A pentagon has 5 straight sides.", "Frame: “A pentagon has ___ sides.”", "Trace each side of a pentagon card with a finger.",
        "Counting a side twice. Response: “Mark where you start.”", [SH2(["pentagon"])],
-       S(["Make a pentagon with 5 straws.", "Count the straws: 5."], ["Draw a pentagon. Tick each side."], "“5 sides: a pentagon.”", [SH2(["pentagon"])])),
+       S(["Make a pentagon with 5 straws.", "Count the straws: 5."], ["Draw a pentagon. Check off each side."], "“5 sides: a pentagon.”", [SH2(["pentagon"])])),
     Wn("In this box we find the vertical line.", ["Vertical goes straight up and down.", "Look at A, B and C.", "B goes straight up: B."],
        "Vertical lines go straight up and down, like a flag pole.", "Frame: “Line ___ is vertical.”", "Hold a pencil straight up. Match it to each line.",
        "Circling the slanted line. Response: “Straight up, like a wall.”", [GRID(9, 5)],

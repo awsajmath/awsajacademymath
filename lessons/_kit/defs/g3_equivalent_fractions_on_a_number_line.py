@@ -100,17 +100,17 @@ L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 3 · Step 9 · Equivalent
 L["guide_url"] = "https://drive.google.com/file/d/1Q3twBNUoeG9HSu75ufjw-t98l-5p6m2Q/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Equivalent fractions sit at the same point on the number line: when two lines of the same length are split into different equal parts, the marks that line up name the same value. “___ and ___ are at the same point, so ___ = ___.”</p>
-<div class="dnm"><b>Do not miss:</b> the lines must be the same length with the whole numbers lined up. Match by position, not by counting ticks.</div>
+<div class="dnm"><b>Do not miss:</b> the lines must be the same length with the whole numbers lined up. Match by position, not by counting tick marks.</div>
 <h4>Key model</h4><p>A double number line (0 to 1, then 1 to 3) with a ruler straight down.</p>
 <h4>Avoid</h4><p>A written “× top and bottom” rule (later). Lines of different lengths, except as Amna's mistake to spot.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: shapes, add and subtract, times, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in unit fractions on a line.</li><li>Equivalent = the same value.</li><li>Mixed numbers on a line between 1 and 2.</li></ul>
-<div class="dnm"><b>Gate:</b> if students count ticks instead of jumps, stay here. Count the jumps from 0 to 1 aloud on a printed line first.</div>""",
+<div class="dnm"><b>Gate:</b> if students count tick marks instead of jumps, stay here. Count the jumps from 0 to 1 aloud on a printed line first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equivalent</b> = the same value</li><li><b>equal divisions</b> = equal parts between whole numbers</li><li><b>line up</b> = same point, straight down</li></ul>
 <h4>Teacher words</h4><ul><li>“Are both lines the same length? Are the whole numbers lined up?”</li><li>“Which mark lines up with this one?”</li><li>“Same point, so what can you say?”</li><li>“How many equal divisions between the whole numbers?”</li></ul>
 <h4>Routine</h4><p>Check the lines, find the mark, go straight down, read it, say it.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>0 to 1: thirds over twelfths.</li><li>1 to 3: quarters over eighths with mixed numbers.</li><li>An unlabeled line: count the divisions first.</li></ol>
-<h4>Watch for</h4><ul><li><b>Matches by counting ticks:</b> “Use the ruler. Same point?”</li><li><b>Misreads the unit:</b> “How many equal divisions between 1 and 2?”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Matches by counting tick marks:</b> “Use the ruler. Same point?”</li><li><b>Misreads the unit:</b> “How many equal divisions between 1 and 2?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A runs a finger or ruler down; partner B reads the bottom line; both say the stem.</p>
 <h4>Watch for</h4><ul><li><b>Amna (lines of different lengths):</b> “Line up 0 and 1 first.”</li><li><b>Improper unsure:</b> “Same lines, same method.”</li></ul>
 <h4>If stuck</h4><p>Give printed lines of the same length and a ruler.</p>""",
@@ -128,9 +128,9 @@ L["learn_guide"] = _gd(point="Same point on lines of the same length = equivalen
                        tier2="Give a ruler to lay straight down. Keep the lines visible.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count in unit fractions on a line.", say="“1 fifth, 2 fifths…”",
-        ell="Choral count with a finger on each jump.", tier2="Count jumps, not ticks, with a finger.",
+        ell="Choral count with a finger on each jump.", tier2="Count jumps, not tick marks, with a finger.",
         watch="Writing 2/4. Response: “The bottom stays 5. Count on the top.”",
-        stuck="Gate: if students count ticks not jumps, practice on a 0 to 1 line first."),
+        stuck="Gate: if students count tick marks not jumps, practice on a 0 to 1 line first."),
     _gd(point="Equivalent means the same value.", say="“3 + 3 is equivalent to 5 + 1. Same value.”",
         ell="Pre-teach “value”: how much. Gesture equal with flat hands.", tier2="Forced choice: two options read aloud.",
         watch="Choosing “same numbers”. Response: “1/2 and 2/4: different numbers, same value.”"),
@@ -143,7 +143,7 @@ for p, g in zip(L["ido"], [
         student="“2/3 and 8/12 are at the same point, so 2/3 is equivalent to 8/12.”",
         ell="Gesture straight down. Frame: “___ is equivalent to ___.”", tier2="Lay a ruler straight down from 2/3.",
         steps="1. Check: same length, 0 and 1 lined up. 2. Find 2/3. 3. Go straight down. 4. Read 8/12. 5. Go up from 4/12: 1/3.",
-        watch="Counting 2 ticks on the bottom (2/12). Response: “Go straight down, not two ticks along.”"),
+        watch="Counting 2 tick marks on the bottom (2/12). Response: “Go straight down, not two tick marks along.”"),
     _gd(point="Lines from 1 to 3 with mixed numbers.", say="“Line up the whole numbers first.”",
         student="“1 2/4 is equivalent to 1 4/8.”",
         ell="Point to 1, 2, 3 on both lines.", tier2="Cover the part of the line you do not need.",
@@ -153,7 +153,7 @@ for p, g in zip(L["ido"], [
         student="“There are 12 equal divisions, so it counts in twelfths.”",
         ell="Frame: “There are ___ equal divisions, so it counts in ___.”", tier2="Count jumps from 1 to 2 with a finger.",
         steps="1. Count jumps from 1 to 2: 12. 2. Twelfths. 3. Count down the frame: 1 9/12.",
-        watch="Counting ticks including 1 (13). Response: “Count the jumps, not the lines.”"),
+        watch="Counting tick marks including 1 (13). Response: “Count the jumps, not the lines.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Fifths and tenths.", say="“Which tenth lines up with 1/5?”", student="“1/5 and 2/10 are at the same point.”",
@@ -173,7 +173,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="Thirds and sixths.",
         steps="1. Find 1/3 on top. 2. Straight down. 3. Read the sixth. 4. Write it.",
         tell="“Use the red frame. Read straight down.”", ell="Frame: “1/3 is equivalent to ___.”",
-        tier2="Lay a ruler in the frame.", watch="Writing 1/6. Response: “Go straight down, not one tick along.”"),
+        tier2="Lay a ruler in the frame.", watch="Writing 1/6. Response: “Go straight down, not one tick mark along.”"),
     _gd(point="Quarters and eighths.",
         steps="1. Find 1/4. 2. Lay the ruler straight down. 3. Read the eighth. 4. Repeat for 3/4.",
         tell="“No frames this time. Use your ruler.”", ell="Frame: “3/4 is equivalent to ___.”",

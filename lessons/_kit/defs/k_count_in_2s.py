@@ -72,7 +72,7 @@ L = dict(
              a="16, 18, 20",
              notes="Point to each colored number: “2, 4, 6 ...” ASK: “What do you notice?” (skip 1 number each time). Color 16, 18, 20."),
         dict(prompt="Count back in 2s. Complete the track.", svg=T([20, 18, None, 14, None, 10]), a="16, 12",
-             notes="ASK: “Forwards or back?” (back). SAY: “2 less each time: 20, 18, 16, 14, 12, 10.” Walk back on the number line."),
+             notes="ASK: “Forward or back?” (back). SAY: “2 less each time: 20, 18, 16, 14, 12, 10.” Walk back on the number line."),
         dict(prompt="Esraa counts back in 2s. Circle Esraa's mistake.", svg=T([20, 18, 16, 14, 13]), a="13. It should be 12.",
              notes="Count back together: 20, 18, 16, 14 ... ASK: “2 less than 14?” (12). SAY: “Esraa took 1 away, not 2.”"),
     ],
@@ -99,7 +99,7 @@ L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 1 · Step 1 · Count in 2
 L["guide_url"] = "https://drive.google.com/file/d/1sl2IZ08soJSB8sBAYcSZdZ-6j18dDUHV/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Counting in 2s means adding 2 each time (2, 4, 6, 8, 10): “There are ___ equal groups of 2. There are ___ in all.”</p>
-<div class="dnm"><b>Do not miss:</b> count the things, not the pairs: 7 pairs of socks is 14 socks. Each step forwards is 2 more; each step back is 2 less.</div>
+<div class="dnm"><b>Do not miss:</b> count the things, not the pairs: 7 pairs of socks is 14 socks. Each step forward is 2 more; each step back is 2 less.</div>
 <h4>Key model</h4><p>Ten frames filled 2 at a time, then a 0 to 20 number line with jumps of 2.</p>
 <h4>Avoid</h4><p>The × sign, “times” or “multiply” (later). Counting the objects in 1s.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, place value, compare, counting.</p>""",
@@ -113,7 +113,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A touches each pair, B says the 2s. Swap and count back.</p>
 <h4>Watch for</h4><ul><li><b>Says 6 for 6 pairs of socks:</b> “Count every sock: 2, 4, 6 ...”</li><li><b>Says 13 after 14 (Esraa):</b> “2 less than 14 is 12.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 20 number line and a hundred square with the 2s colored on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: pairs and forwards tracks to 20. Leave counting back from 30 and Huda's mistake until forwards is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: pairs and forward tracks to 20. Leave counting back from 30 and Huda's mistake until forward is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8, 10, 12, 14, 16, 18. Shows: counts on in 2s from a given number.</li><li>20, 18, 16, 14, 12. Shows: counts back in 2s.</li></ul>
 <h4>Show call</h4><p>“8 pairs of socks is 8 socks. True or false?” (False: 2, 4, 6 ... 16 socks.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -128,7 +128,7 @@ for p, g in zip(L["prereq"], [
         point="Count on in 1s from 10.", say="“10, 11, 12, what comes next?”", ell="Count aloud together.", tier2="Point on a number track.",
         watch="Writing 14. Response: “Say each number. Point to each one.”"),
     _gd(intro="In this problem we find 2 more than 6.", steps=["Put a finger on 6.", "Jump 1: 7. Jump 1 more: 8.", "Write 8."], tools=[NL(6, 8, 0, 10)],
-        point="2 more: 2 jumps forwards.", say="“Start at 6. 2 more.”", ell="Frame: “2 more than 6 is 8.”", tier2="Use the number line; jump with a finger.",
+        point="2 more: 2 jumps forward.", say="“Start at 6. 2 more.”", ell="Frame: “2 more than 6 is 8.”", tier2="Use the number line; jump with a finger.",
         watch="Writing 7 (1 more). Response: “2 more: jump 2 times.”", stuck="Gate: if 2 more is not secure, practice +2 on a 0 to 20 number line before the lesson."),
     _gd(intro="In this problem we count the socks in 1 pair.", steps=["Touch each sock.", "Count: 1, 2.", "Write 2."], tools=[{"k": "objects", "kind": "sock", "n": 2}],
         point="A pair is 2.", say="“How many socks in a pair?”", ell="Teach “pair” with real socks.", tier2="Hold 2 real socks.",
@@ -181,7 +181,7 @@ for p, g in zip(L["youdo"], [
         point="★★ Pairs and the total.", tell="“Count the pairs. Then count every shoe.”", ell="Say the stem with a partner.", tier2="Cross off each pair as you count.",
         watch="Writing 8 for the shoes. Response: “8 pairs. How many shoes?”"),
     _gd(intro="In this problem we find missing numbers on a number line.", steps=["Follow the jumps: 2, 4, 6.", "The next jump lands on 8.", "Keep going to 14."], tools=[NL(0, 20)],
-        point="★★ Each jump is 2.", tell="“Read the numbers under the jumps.”", ell="Point to each jump: “+2.”", tier2="Count each tick in 1s, then the jumps in 2s.",
+        point="★★ Each jump is 2.", tell="“Read the numbers under the jumps.”", ell="Point to each jump: “+2.”", tier2="Count each tick mark in 1s, then the jumps in 2s.",
         watch="Writing 7 or 9. Response: “Look at the jump. Where does it land?”"),
     _gd(intro="In this problem we count back from 30.", steps=["Start at 30, 28.", "2 less: 26.", "2 less: 24.", "Check: 22."], tools=[NL(30, 22, 20, 30)],
         point="★★★ Count back past 30.", tell="“2 less each time.”", ell="Frame: “2 less than 28 is 26.”", tier2="Hundred square window 21 to 30.",
@@ -223,7 +223,7 @@ def track_card(vals, ans, back=False):  # complete a track counting in 2s
     st = "2 less" if back else "2 more"
     return _S([f"Build a cube tower for {a}, or put {a} counters on ten frames.", f"{'Take away' if back else 'Add'} 2 cubes each time and say the number.",
                f"Write the missing numbers: {ans}."],
-              [f"Draw a number line from {min(a, b)} to {max(a, b)}.", f"Draw jumps of 2 {'back' if back else 'forwards'} from {a}.", f"Each jump lands on the next number: {st}."],
+              [f"Draw a number line from {min(a, b)} to {max(a, b)}.", f"Draw jumps of 2 {'back' if back else 'forward'} from {a}.", f"Each jump lands on the next number: {st}."],
               f"“Counting in 2s {'back' if back else 'on'} is {st} each time. We skip 1 number.”", [NL(a, b, min(a, b) - (min(a, b) % 10), max(10, max(a, b) + (-max(a, b)) % 10))])
 
 

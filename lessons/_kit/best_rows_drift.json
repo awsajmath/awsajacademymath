@@ -5675,7 +5675,7 @@
 ]
 }
 ],
-"note": "<h4>Introduce</h4><p>In this problem we check Lulwa's idea.</p><h4>Teaching point</h4><p>★★★ Both jugs are 1 liter and both are half full, so both have 1 half liter; the shape does not change the amount.</p><h4>How to do it</h4><ol><li>1. Each jug: 2 equal parts.</li><li>2. Each is filled to 1 part."
+"note": "<h4>Introduce</h4><p>In this problem we check Lulwa's idea.</p><h4>Teaching point</h4><p>★★★ Both pitchers are 1 liter and both are half full, so both have 1 half liter; the shape does not change the amount.</p><h4>How to do it</h4><ol><li>1. Each pitcher: 2 equal parts.</li><li>2. Each is filled to 1 part."
 }
 ],
 "g2-fractions-on-a-number-line": [
@@ -22189,7 +22189,7 @@ null
 }
 ],
 "pre": "quot;then&quot;: &quot;a and b make a straight line: 180° − 70°.&quot;}]\"></div>",
-"post": "<h4>Introduce</h4><p>In this problem the 2 a angles add to 140°.</p><h4>Teaching point</h4><p>Vertically opposite angles are equal, so each a is 140 ÷ 2 = 70°. "
+"post": "<h4>Introduce</h4><p>In this problem the 2 a angles add to 140°.</p><h4>Teaching point</h4><p>Vertical angles are equal, so each a is 140 ÷ 2 = 70°. "
 },
 {
 "from": [
@@ -23039,7 +23039,7 @@ null
 "total": 8,
 "groups": 2,
 "each": "?",
-"unit": "sweets"
+"unit": "candies"
 },
 {
 "k": "equalgroups",

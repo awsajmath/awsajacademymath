@@ -95,7 +95,7 @@ L["guide"] = guide(
            "“Say it two ways.”"],
     routine="Read the number, find the column, change one digit, say the stem, check for an exchange.",
     route=["Name the column for each power of 10.", "10 more: tens + 1 (312,378).", "10,000 less: ten thousands − 1 (302,368).",
-           "A boundary: 10 more than 2,090 is 2,100.", "Count in 100s and 1,000s; then backwards.", "Fix Faisal: 100 less than 2,062 is 1,962."],
+           "A boundary: 10 more than 2,090 is 2,100.", "Count in 100s and 1,000s; then backward.", "Fix Faisal: 100 less than 2,062 is 1,962."],
     ido_watch=["<b>Writes 32,368 for 10,000 less:</b> “The ten thousands digit becomes 0. Keep the 0.”",
                "<b>Writes 3,000 for 10 more than 2,090:</b> “90 + 10 = 100. Only the hundreds changes.”"],
     talk="Partner A says a number and an amount (“1,000 less”). Partner B points to the column, then says the stem both ways.",

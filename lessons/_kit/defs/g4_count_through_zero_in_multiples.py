@@ -2,7 +2,7 @@
 Sources: WRM Year 5 Summer Block 4 (Negative numbers) Step 3 teaching slides, worksheet, answers, true or false, TA
 pre-teach and its Guide D teaching guide (Curriculum Hub). A count in 2s, 3s, 4s or 5s keeps the same step as it
 crosses 0 into the negative numbers; the negatives mirror the positives about 0. Find the step (range ÷ gaps),
-decide the direction (decreasing = count back), partition the step to land on 0 (back in 5s from 2: 2, then 3 more).
+decide the direction (decreasing = count back), break apart the step to land on 0 (back in 5s from 2: 2, then 3 more).
 Numbers use a true minus sign (−4). Pictures: horizontal number lines with jump arcs and write-in boxes.
  Test formats practised: 4-option multiple choice, circle all that apply, True / False,
 Explain why, a 2-step word problem with its own working grid. Year build yb70."""
@@ -25,7 +25,7 @@ L = dict(
     tools=["numberline", "hundred", "multchart", "grid"],
     grade="Grade 4",
     title="Count through zero in multiples",
-    ican="I can count forwards and backwards in multiples through zero.",
+    ican="I can count forward and backward in multiples through zero.",
     ccss="6.NS.C.6",
     wrm="WRM Year 5 · Summer Block 4 · Step 3",
     prereq=[
@@ -50,9 +50,9 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Count back in 3s. Write the missing numbers.", wide=True, svg=NLN(-12, 6, 3, boxes=(-3, -6, -9, -12)), a="−3, −6, −9, −12"),
-        dict(prompt="Write the next 3 numbers. Circle forwards or backwards.", work=SEQ("−22", "−24", "−26") + fr(pick("forwards", "backwards")),
-             a="−28, −30, −32; backwards (decreasing)"),
-        dict(prompt="Circle True or False. “−7, −4, −1, 2, 5 counts forwards in 3s.”", work=TF, a="True: +3 each time, through 0."),
+        dict(prompt="Write the next 3 numbers. Circle forward or backward.", work=SEQ("−22", "−24", "−26") + fr(pick("forward", "backward")),
+             a="−28, −30, −32; backward (decreasing)"),
+        dict(prompt="Circle True or False. “−7, −4, −1, 2, 5 counts forward in 3s.”", work=TF, a="True: +3 each time, through 0."),
         dict(prompt="A diver is at −15 m. She goes up 3 m every minute. How many minutes until she reaches 0 m?", svg=nline(-15, 0, 3, w=380, fs=30, arrows=[(-15, "diver")]),
              work=fr("{B} minutes"), a="5 minutes (−15, −12, −9, −6, −3, 0)", multistep=True),
     ],
@@ -82,7 +82,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1dRsW6nst_HOaJ0PVlEoxBzwucEmqg
 L["guide"] = guide(
     one="A count in a multiple keeps the same step as it crosses 0, and the negatives mirror the positives: “The numbers are decreasing, so I count back the same step: ___, 0, −___, −___.”",
     dnm="the step stays the same through 0 (1, −3 in 4s, not 1, −1). 6 to −6 is a jump of 12: 6 to 0, then 0 to −6.",
-    model="A number line through 0 with equal jumps of the multiple; partition the step to land on 0 when the count misses 0.",
+    model="A number line through 0 with equal jumps of the multiple; break apart the step to land on 0 when the count misses 0.",
     avoid="Saying “minus four” for −4 (say “negative four”). Comparing, ordering and finding differences of negatives (later steps).",
     strands=["multiply (fluency)", "subtract (last week)", "rounding (last month)", "area (last term)"],
     checks=["2, 1, 0, −1.", "0, 3, 6, 9.", "20 ÷ 4 = 5."],
@@ -99,7 +99,7 @@ L["guide"] = guide(
     stuck="Use a counting stick with 0 in the middle. Count in 1s through 0 first, then in the multiple.",
     indep="Check every student's first ★ problem within 2 minutes. Number lines through 0 on the tables.",
     skip="Protect: the number lines (★) and the sequences (★★). Leave the Explain items (★★★) until the step is secure.",
-    exits=["0, −4, −8, −12. Shows: same step through 0.", "−5, 0, 5. Shows: counts forwards through 0."],
+    exits=["0, −4, −8, −12. Shows: same step through 0.", "−5, 0, 5. Shows: counts forward through 0."],
     show="“9, 5, 1, −1.” Is that counting back in 4s? (No: 1 − 4 = −3.)",
     stems="“The step is ___.” “The numbers are decreasing, so I count back.” “I split ___ into ___ and ___ to land on 0.” “−___ is as far from 0 as ___.”",
     support="Number lines through 0 (−20 to 20), a counting stick, a thermometer, grid paper.",
@@ -140,9 +140,9 @@ attach(L, {
           ["Read 6, 3, 0.", "Jump 3 back: −3.", "Keep going."], "Frame: “Left of 0 is negative.”", "A number line with 0 in the middle.", "Writing 3 again below 0. Response: “Below 0 is negative.”",
           tools=[NL_T(-12, 6, 3, hide=(-3, -6, -9, -12))]),
         N("In this problem we continue a sequence.", "The numbers are decreasing by 2, so we count back: −28, −30, −32.",
-          ["Find the step: 2.", "Decreasing: count back.", "−28, −30, −32."], "Frame: “The numbers are decreasing, so I count backwards.”",
+          ["Find the step: 2.", "Decreasing: count back.", "−28, −30, −32."], "Frame: “The numbers are decreasing, so I count backward.”",
           "A number line −40 to 0.", "Writing −24, −22 (wrong way). Response: “−28 is less than −26.”", tools=[NL_T(-40, 0, 2)]),
-        N("In this problem we check a statement.", "−7 + 3 = −4, −4 + 3 = −1, −1 + 3 = 2, 2 + 3 = 5. Jumps of 3 forwards. True.",
+        N("In this problem we check a statement.", "−7 + 3 = −4, −4 + 3 = −1, −1 + 3 = 2, 2 + 3 = 5. Jumps of 3 forward. True.",
           ["Jump from −7 to −4: 3.", "Check each jump.", "Circle True."], "Frame: “It is true because ___.”", "Draw the jumps on a line.",
           "Thinks −1 to 2 is 1. Response: “−1 to 0 is 1, 0 to 2 is 2.”", tools=[NL_T(-7, 5, 1, jumps=[[-7, -4, "+3"], [-4, -1, "+3"], [-1, 2, "+3"], [2, 5, "+3"]])]),
         N("In this problem the diver goes up 3 m a minute.", "−15 to 0 is 15 m. 15 ÷ 3 = 5, so 5 minutes.",
@@ -173,14 +173,14 @@ attach(L, {
           tools=[NL_T(-8, 10, 1, jumps=[[9, 5, "4"], [5, 1, "4"], [1, -3, "4"], [-3, -7, "4"]])]),
         N("In this problem we explain Jassim's split.", "2 is the distance to 0, so 5 = 2 + 3 lands on 0 first, then 3 more is −3. Next −8.",
           ["2 back: 0.", "3 more: −3.", "Jump 5: −8."], "Frame: “Jassim splits 5 because ___.”", "Draw 2 small jumps inside 1 jump.",
-          "Writing −5. Response: “Start at 2.”", tell="“How far is 2 from 0?”", reveals="Partitions the step at 0. Skip if overloaded.",
+          "Writing −5. Response: “Start at 2.”", tell="“How far is 2 from 0?”", reveals="Breaks apart the step at 0. Skip if overloaded.",
           tools=[NL_T(-10, 5, 1, jumps=[[2, 0, "2"], [0, -3, "3"], [-3, -8, "5"]])]),
     ],
     "exit": [
         N("In this problem we count back in 4s.", "8, 4, 0, −4, −8, −12: the jump stays 4 through 0.", ["Step 4, back through 0."], "Read the question aloud.", "Read aloud; no prompting.",
           "Writing −1 or −2 after 0. Note it.", reveals="Same step through 0.", tools=[NL_T(-12, 8, 4, hide=(0, -4, -8, -12))]),
         N("In this problem we continue a sequence.", "−20, −15, −10 go up 5: −5, 0, 5.", ["Step 5, count on through 0."], "Read the question aloud.", "Read aloud.",
-          "Writing −15 (wrong way). Note it.", reveals="Counts forwards through 0.", tools=[NL_T(-20, 10, 5)]),
+          "Writing −15 (wrong way). Note it.", reveals="Counts forward through 0.", tools=[NL_T(-20, 10, 5)]),
     ],
 })
 
@@ -206,7 +206,7 @@ SUP = {
     ],
     "wedo": [
         sup([FLOOR, "Start on 6 and step back 3 each jump."], ["Draw the jumps of 3 left past 0."], "“The jump is 3 every time, past 0 too.”", [NL_T(-12, 6, 3, hide=(-3, -6, -9, -12))]),
-        sup(["Number cards −34 to −20 in a row; step back 2 cards each time."], ["Draw −26 on a line and jumps of 2 to the left."], "“The numbers get smaller, so we count backwards.”", [NL_T(-34, -20, 2, jumps=[[-26, -28, "−2"], [-28, -30, "−2"], [-30, -32, "−2"]])]),
+        sup(["Number cards −34 to −20 in a row; step back 2 cards each time."], ["Draw −26 on a line and jumps of 2 to the left."], "“The numbers get smaller, so we count backward.”", [NL_T(-34, -20, 2, jumps=[[-26, -28, "−2"], [-28, -30, "−2"], [-30, -32, "−2"]])]),
         sup([FLOOR, "Stand on −7 and step 3 at a time: −4, −1, 2, 5."], ["Draw jumps of 3 from −7 to 5 and count each jump."], "“−1 to 2 is 1 to 0 and 2 more: 3.”", [NL_T(-7, 5, 1, jumps=[[-7, -4, "+3"], [-4, -1, "+3"], [-1, 2, "+3"], [2, 5, "+3"]])]),
         sup(["Hold a ruler upright: the diver clip at −15.", "Move it up 3 at a time, one cube for each minute."], ["Draw a vertical line −15 to 0 with jumps of 3; count the jumps."], "“1 jump is 1 minute. 5 jumps is 5 minutes.”", [NL_T(-15, 0, 3, jumps=[[-15, -12, "1"], [-12, -9, "2"], [-9, -6, "3"], [-6, -3, "4"], [-3, 0, "5"]])]),
     ],

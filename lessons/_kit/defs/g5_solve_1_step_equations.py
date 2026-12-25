@@ -2,7 +2,7 @@
 Sources: WRM Y6 Spring Block 2 (Algebra) Step 7 teaching slides, worksheet, TA pre-teach and its Guide D teaching guide
 (Curriculum Hub). An equation is balanced: both sides are worth the same. To solve it we do the same to both sides with
 the inverse operation (+ and −, × and ÷): x + 3 = 8, take 3 from both sides, x = 5. Models in order: a balance with
-letter cubes and counters, then a bar model (the whole on top), then a function machine run backwards. Check by
+letter cubes and counters, then a bar model (the whole on top), then a function machine run backward. Check by
 substituting. Only 1-step equations. Pictures are our own. Test formats practiced: multiple choice, True / False with
 "Explain", multi-step problems with their own working grid. Year build yb67."""
 from defs._yb67 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, abal, ebar, machine)
@@ -88,7 +88,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1nmhoLnmyYBYr5JfxMc1-saLABC47v
 L["guide"] = guide(
     one="An equation is balanced, so to solve it we do the same to both sides with the inverse operation: “The inverse of ___ is ___. Whatever I do to one side, I do to the other.”",
     dnm="use the inverse, not the same operation (x + 3 = 5 gives x = 2, not 8). Do it to BOTH sides. Check by substituting the answer back.",
-    model="A balance with letter cubes and counters, then a bar model (the whole on top), then a function machine run backwards.",
+    model="A balance with letter cubes and counters, then a bar model (the whole on top), then a function machine run backward.",
     avoid="Guessing; 2-step equations and formal rearranging (later); carrying a solved x into the next equation.",
     strands=["division facts (fluency)", "area (last week)", "proportion (last month)", "subtraction (last term)"],
     checks=["The inverse of × 3 is ÷ 3.", "7 + 5 = 12.", "3 equal parts make 15: 3a = 15."],
@@ -99,11 +99,11 @@ L["guide"] = guide(
            "“What is the inverse of + 9? Of × 3?”", "“Don't guess. Use the inverse. Then check.”"],
     routine="Read the equation. Say what was done to the letter. Say the inverse. Do it to both sides. Check by substituting.",
     route=["Recall forming an equation from a bar model.", "Balance: both sides are equal.", "Take the same off both sides: x + 3 = 8.",
-           "Share both sides: 3c = 9.", "Bar model: the whole on top; q ÷ 4 = 5 means q = 4 × 5.", "Function machine backwards: input + 9 = 20."],
+           "Share both sides: 3c = 9.", "Bar model: the whole on top; q ÷ 4 = 5 means q = 4 × 5.", "Function machine backward: input + 9 = 20."],
     ido_watch=["<b>Adds instead (x + 3 = 8 gives 11):</b> “3 was added to x. What undoes + 3?”",
                "<b>Changes one side only:</b> “Take 3 off the other side too. Does it balance?”"],
     talk="Partner A says the inverse. Partner B says “I ___ both sides” and the answer. Swap and check by substituting.",
-    wedo_watch=["<b>Agrees with Talal (x = 8):</b> “Check: is 8 + 3 = 5?”", "<b>Writes the output as the input:</b> “Go backwards: undo + 9.”"],
+    wedo_watch=["<b>Agrees with Talal (x = 8):</b> “Check: is 8 + 3 = 5?”", "<b>Writes the output as the input:</b> “Go backward: undo + 9.”"],
     stuck="Give the fact family first: ___ + 3 = 5, so 5 − 3 = ___. Then the balance with real counters.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. The rice problem has a grid to work on.",
     skip="Protect: the balance idea and the inverse for + and ×. Leave 12 = p − 6 (★★ 5) and the rice problem (★★★ 8) until inverses are secure.",
@@ -150,9 +150,9 @@ attach(L, {
         N("In this problem we check Talal's answer.", "3 was added to x, so we take 3 away: 5 − 3 = 2. Talal added. Check 8: 8 + 3 = 11, not 5.",
           ["Inverse of + 3: − 3.", "5 − 3 = 2.", "Circle False."], "Frame: “The inverse of + 3 is − 3.”",
           "Substitute 8 to check.", "Circling True. Response: “Check: is 8 + 3 = 5?”"),
-        N("In this problem we run a machine backwards.", "The input + 9 gives 20. Undo + 9: 20 − 9 = 11. That is the equation n + 9 = 20.",
-          ["Start at the output: 20.", "Inverse of + 9: − 9.", "20 − 9 = 11."], "Frame: “I go backwards and do − 9.”",
-          "Draw the arrow backwards.", "Writing 29. Response: “Is 29 + 9 = 20?”", tools=[{"k": "ruletable", "rule": "+ 9", "inputs": ["?"], "outputs": [20]}]),
+        N("In this problem we run a machine backward.", "The input + 9 gives 20. Undo + 9: 20 − 9 = 11. That is the equation n + 9 = 20.",
+          ["Start at the output: 20.", "Inverse of + 9: − 9.", "20 − 9 = 11."], "Frame: “I go backward and do − 9.”",
+          "Draw the arrow backward.", "Writing 29. Response: “Is 29 + 9 = 20?”", tools=[{"k": "ruletable", "rule": "+ 9", "inputs": ["?"], "outputs": [20]}]),
     ],
     "youdo": [
         N("In this problem we solve an add equation.", "Inverse of + 7 is − 7: 15 − 7 = 8.", ["1. Say the inverse: − 7.", "2. 15 − 7 = 8.", "3. Check: 8 + 7 = 15."],
@@ -260,8 +260,8 @@ _add_support(L, {
     "wedo": [AS("y", 6, 13, 7), MS("a", 4, 20, 5),
              _S(["Plate 1: a cup (x) and 3 counters. Plate 2: 5 counters.", "Take 3 off both plates: the cup is 2.", "Try Talal's 8: 8 + 3 is 11, not 5."], ["Bar: whole 5, parts x and 3."],
                 "“Talal added 3. The inverse of + 3 is − 3.”", [BM(5, ["x", 3]), {"k": "numberline", "from": 0, "to": 12, "jumps": [[2, 5, "+ 3"]]}]),
-             _S(["Hold 20 counters (the output).", "The machine added 9. Take 9 away: 11.", "Check: 11 + 9 = 20."], ["Draw the machine with a backwards arrow: − 9."],
-                "“Go backwards: undo + 9 with − 9.”", [{"k": "ruletable", "rule": "+ 9", "inputs": [11], "outputs": ["?"]}, BM(20, ["n", 9])])],
+             _S(["Hold 20 counters (the output).", "The machine added 9. Take 9 away: 11.", "Check: 11 + 9 = 20."], ["Draw the machine with a backward arrow: − 9."],
+                "“Go backward: undo + 9 with − 9.”", [{"k": "ruletable", "rule": "+ 9", "inputs": [11], "outputs": ["?"]}, BM(20, ["n", 9])])],
     "youdo": [AS("a", 7, 15, 8), MS("b", 5, 35, 7), WS("m", 4, 10, "−", 14), MS("n", 6, 42, 7), WS("p", 6, 12, "−", 18), WS("q", 3, 9, "÷", 27),
               _S(["Put out 20 counters. Nouf's x had 8 taken away to leave 20.", "Put the 8 back: 28.", "Try Nouf's 12: 12 − 8 is 4, not 20."], ["Bar: whole x, parts 20 and 8."],
                  "“The inverse of − 8 is + 8.”", [BM("?", [20, 8]), {"k": "numberline", "from": 0, "to": 30, "step": 2, "jumps": [[20, 28, "+ 8"]]}]),

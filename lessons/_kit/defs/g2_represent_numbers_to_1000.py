@@ -237,7 +237,7 @@ for p, g in zip(L["youdo"], [
         tools=[{"k": "partwhole", "whole": 540, "parts": [500, "?"], "answer": 40}],
         point="★★★ The whole is the parts together: 540 is 500 and 40.", tell="“What do you add to 500 to make 540?”",
         ell="Frame: “500 and ___ make 540.”", tier2="Build 540 and take away the 5 flats.",
-        watch="Writing 4. Response: “4 tens. What is that worth?”", reveals="Partitions into hundreds and tens."),
+        watch="Writing 4. Response: “4 tens. What is that worth?”", reveals="Breaks apart into hundreds and tens."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we read base 10.", steps=["Count the flats, rods, cubes.", "Write 2, 5, 8.", "Write 258."],
@@ -313,7 +313,7 @@ warm(L, [
     W("In this box we find the triangle.", ["Count the sides of each shape.", "A triangle has 3 sides.", "Circle it."],
       "A triangle has 3 straight sides and 3 corners.", "Frame: “This is a triangle. It has 3 sides.”", "Give shape cards to hold.",
       "Circling a shape with 4 sides. Response: “Count the sides. A triangle has 3.”", [SH2(["triangle", "square", "pentagon"])],
-      S(["Make a triangle with 3 straws."], ["Draw a triangle. Tick its 3 sides."], "“3 sides: a triangle.”", [SH2(["triangle"])])),
+      S(["Make a triangle with 3 straws."], ["Draw a triangle. Check its 3 sides."], "“3 sides: a triangle.”", [SH2(["triangle"])])),
     W("In this box we count the money.", ["Start with 50.", "Count on: 60, 70, 75.", "Write 75 dirhams."],
       "Count the biggest coins first, then count on.", "Frame: “There are ___ dirhams.”", "Real coins. Touch each one as you count.",
       "Writing 4 (coins). Response: “Read the value on each coin.”", [MONEY(coins=[50, 10, 10, 5])],

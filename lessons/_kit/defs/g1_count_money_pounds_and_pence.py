@@ -151,7 +151,7 @@ attach(L, {
           "Frame: “The riyals are ___.”", "Cross out each one as you count.", "Missing a QR 1. Response: “Cross out as you count.”", tell="“Sort first. Cross out as you count.”",
           tools=[CO((5, 1, 1), (25, 10, 5))]),
         N("In this problem the money is written.", "Riyals: QR 1, QR 1. Dirhams: 25, 50, 60, 65, 66.", ["Riyals: QR 2.", "Dirhams: 66.", "QR 2 and 66 dh."], "Read the list aloud.",
-          "Tick each one.", "Writing 68. Response: “Which are riyals?”", tell="“Find QR first. Then dh.”", tools=[CO((1, 1), (25, 25, 10, 5, 1))]),
+          "Check off each one.", "Writing 68. Response: “Which are riyals?”", tell="“Find QR first. Then dh.”", tools=[CO((1, 1), (25, 25, 10, 5, 1))]),
         N("In this problem a note is missing.", "The riyals make QR 11; QR 10 and QR 1 make 11.", ["Riyals: QR 11.", "10 + ? = 11.", "QR 1."], "Frame: “The missing note is ___.”",
           "Use a part-whole.", "Writing QR 11. Response: “What goes with 10 to make 11?”", tell="“Look at the riyals only.”", tools=[PW("QR 11", "QR 10", "?")]),
         N("In this problem we compare 2 amounts.", "Huda QR 5 and 50 dh; Ali QR 3 and 75 dh. Compare the riyals first: 5 is more than 3.", ["Huda: QR 5 and 50 dh.", "Ali: QR 3 and 75 dh.", "Huda."],

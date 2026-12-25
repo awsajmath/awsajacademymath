@@ -146,18 +146,18 @@
  "ido-0": {
   "goal": "We find: what is the same.",
   "steps": [
-   "Look at the tin and the cylinder.",
+   "Look at the can and the cylinder.",
    "Touch the tops. What shape are they?",
    "They are circles. Now trace the sides.",
-   "So the tin is a cylinder."
+   "So the can is a cylinder."
   ],
   "why": "Both have a curved side and flat circles.",
   "say": [
    "The side is curved.",
    "The ends are circles.",
-   "The tin is a cylinder."
+   "The can is a cylinder."
   ],
-  "answer": "The tin is a cylinder. It has a curved side and circle faces.",
+  "answer": "The can is a cylinder. It has a curved side and circle faces.",
   "pic": {
    "fp": "y0hxcm",
    "first": true,
@@ -196,7 +196,7 @@
     {"k": "own", "crop": [-10, -10, 480, 281], "marks": [["path", "M19 25h133a14 14 0 0 1 14 14v140a14 14 0 0 1 -14 14h-133a14 14 0 0 1 -14 -14v-140a14 14 0 0 1 14 -14Z", "b"], ["line", 168, 120, 262, 120, "b"]]}
    ]
   },
-  "note": "A long box, like a cereal box, has rectangle faces. It is a cuboid, not a cube."
+  "note": "A long box, like a cereal box, has rectangle faces. It is a rectangular prism, not a cube."
  },
  "wedo-0": {
   "goal": "We find: the cylinders and the spheres on the shelf.",
@@ -208,12 +208,12 @@
   ],
   "why": "A cylinder has circle ends. A sphere is round all over.",
   "say": [
-   "The tin is a cylinder.",
+   "The can is a cylinder.",
    "The drum is a cylinder.",
    "The ball is a sphere.",
    "The orange is a sphere."
   ],
-  "answer": "The tin and the drum are cylinders. The ball and the orange are spheres.",
+  "answer": "The can and the drum are cylinders. The ball and the orange are spheres.",
   "pic": {
    "fp": "q4svpc",
    "first": true,
@@ -361,14 +361,14 @@
   "steps": [
    "Look at the 3 things.",
    "Look at the tops. Which is a flat circle?",
-   "So the tin is a cylinder. Circle it."
+   "So the can is a cylinder. Circle it."
   ],
   "why": "A cylinder has a curved side and flat circle ends.",
   "say": [
    "The top is a flat circle.",
-   "The tin is a cylinder."
+   "The can is a cylinder."
   ],
-  "answer": "The tin is the cylinder.",
+  "answer": "The can is the cylinder.",
   "pic": {
    "fp": "2rdbrn",
    "first": true,
@@ -405,20 +405,20 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: something in our room that is a cuboid.",
+  "goal": "We find: something in our room that is a rectangular prism.",
   "steps": [
-   "Look at this shape. It is a cuboid.",
+   "Look at this shape. It is a rectangular prism.",
    "Find a long box in our room.",
    "Draw the front. It is a rectangle.",
    "So here is 1 way: a brick."
   ],
-  "why": "A cuboid has flat faces, like a long box.",
+  "why": "A rectangular prism has flat faces, like a long box.",
   "say": [
    "It is a long box.",
    "It has flat faces.",
-   "It is a cuboid."
+   "It is a rectangular prism."
   ],
-  "answer": "A brick is a cuboid.",
+  "answer": "A brick is a rectangular prism.",
   "pic": {
    "fp": "1gjzi7l",
    "first": true,

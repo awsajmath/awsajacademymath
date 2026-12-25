@@ -237,7 +237,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 2."],
           point="The last number we say tells how many: 2.", ell="Frame: “There are 2 dots.”", tier2="Put a counter on each dot.",
           watch="Saying 1, 2, 3. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 2}],
-          support=_S(["Put a counter on each dot.", "Count: 1, 2."], ["Draw 2 dots.", "Tick each dot as you count."], "“The last number tells how many: 2.”",
+          support=_S(["Put a counter on each dot.", "Count: 1, 2."], ["Draw 2 dots.", "Check off each dot as you count."], "“The last number tells how many: 2.”",
                      [{"k": "dotcards", "n": 2}, {"k": "fingers", "n": 2}])),
     _gd26(intro="In this box we find the one that is different.", steps=["Look at each picture.", "3 are teddies.", "Circle the ball: it is different."],
           point="Things that are the same go together; the ball is not a teddy, so it is different.", ell="Frame: “The ball is different.”", tier2="Use 3 real teddies and a ball.",

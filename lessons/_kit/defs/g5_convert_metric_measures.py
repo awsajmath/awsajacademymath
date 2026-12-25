@@ -110,7 +110,7 @@ L["guide"] = guide(
     exits=["4 km = 4,000 m and 900 cm = 9 m: chooses × or ÷.", "1.5 m = 150 cm > 15 cm: same unit before comparing."],
     show="Show the flour problem. “3 bags of 200 g: how many kg? Why did we divide by 1,000 at the end?”",
     stems="“There are ___ in 1 ___, so to go from ___ to ___ I ___ by ___.” “Big to small, so I multiply.” “Small to big, so I divide.”",
-    support="Conversion ladder, a place value chart, a meter stick (cm and mm), a 1 L jug, a 1 kg bag.",
+    support="Conversion ladder, a place value chart, a meter stick (cm and mm), a 1 L pitcher, a 1 kg bag.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: convert, kilogram and liter.",
                       point="1 big unit holds many small units (1 m holds 100 cm), so changing to a smaller unit gives a bigger number: multiply. The amount does not change.",

@@ -200,7 +200,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find the bond Eman missed.", tools=[{"k": "counters", "n": 5}, {"k": "partwhole", "whole": 5, "parts": ["?", "?"]}],
         point="★★★ Put a jumbled list in order to find the gap.", tier2="Write each bond on a card and put the cards in order.", reveals="Values working in order. Skip if overloaded.",
         steps=["Start the list at 5 + 0.", "Find 4 + 1, then 3 + 2, in Eman's list.", "Keep going in order.", "The one not there is 2 + 3."], tell="“Eman's list is jumbled. Put it in order, then look for the gap.”",
-        ell="Teach “jumbled” (mix your hands up) and “in order” (staircase).", watch="Picking a bond Eman already has. Response: “Tick each one you find. Which is not ticked?”"),
+        ell="Teach “jumbled” (mix your hands up) and “in order” (staircase).", watch="Picking a bond Eman already has. Response: “Check off each one you find. Which is not checked?”"),
     _gd(intro="In this problem we find all the bonds to 7.", tools=[{"k": "counters", "n": 7}, {"k": "tenframe", "count": 7}],
         point="★★★ Find all the bonds to 7 alone.", reveals="Generates a complete ordered set. Skip if overloaded.",
         steps=["Start with all red: 7 + 0.", "One more yellow each row.", "End with all yellow: 0 + 7.", "Count: 8 bonds."], tell="“Start all red and end all yellow. Then you miss none.”",
@@ -276,7 +276,7 @@ def LADV(n):
 add_support(L, {
     "prereq": [
         S(["Put 6 counters in one part and 3 in the other.", "Slide them into the whole. Count on from 6: 7, 8, 9."], ["Draw 6 dots and 3 dots.", "Count on from 6: 9."], "“6 and 3 make 9.”", [PWT("?", 6, 3, answer=9)]),
-        S(["Put a counter on each dot.", "Move each one as you count: 7."], ["Draw the 7 dots: 4 and 3.", "Tick each dot."], "“4 and 3 more is 7.”", [{"k": "dotcards", "n": 7, "parts": [4, 3]}]),
+        S(["Put a counter on each dot.", "Move each one as you count: 7."], ["Draw the 7 dots: 4 and 3.", "Check off each dot."], "“4 and 3 more is 7.”", [{"k": "dotcards", "n": 7, "parts": [4, 3]}]),
         S(["Put 5 red and 2 yellow counters on a ten frame.", "Cover the red. Count the yellow: 2."], ["Draw 5 red dots and 2 yellow dots.", "Ring the yellow: 2."], "“5 and 2 make 7.”", [{"k": "tenframe", "count": 7}, PWT(7, 5, "?", answer=2)]),
     ],
     "ido": [
@@ -293,7 +293,7 @@ add_support(L, {
         S(LAD(2), LADV(2), "“2 + 0, 1 + 1, 0 + 2: 3 bonds.”", [{"k": "counters", "n": 2}]),
         S(["Line up 9 counters: 5 red, 4 yellow.", "Turn 1 over: 4 red, 5 yellow."], ["Draw the rows in order to the gap.", "After 5 + 4 draw 4 red, 5 yellow."], "“After 5 + 4 comes 4 + 5.”", [{"k": "tenframe", "count": 9}, PWT(9, 4, 5)]),
         S(["Line up 6 counters: 2 red, 4 yellow.", "Turn 1: 1 + 5. Turn the last: 0 + 6."], ["Draw the row 2 red, 4 yellow.", "Draw 2 more rows, 1 more yellow each time."], "“Each row has 1 more yellow. End with all yellow.”", [{"k": "counters", "n": 6}, PWT(6, 1, 5)]),
-        S(["Write each of Eman's bonds on a card.", "Put the cards in order from 5 + 0.", "Find the gap: 2 + 3."], ["Draw the counter rows 5 + 0 to 0 + 5 in order.", "Tick each one Eman has. 2 + 3 has no tick."], "“Put the list in order. Then the gap shows.”", [{"k": "counters", "n": 5}, PWT(5, 2, 3)]),
+        S(["Write each of Eman's bonds on a card.", "Put the cards in order from 5 + 0.", "Find the gap: 2 + 3."], ["Draw the counter rows 5 + 0 to 0 + 5 in order.", "Check off each one Eman has. 2 + 3 has no tick mark."], "“Put the list in order. Then the gap shows.”", [{"k": "counters", "n": 5}, PWT(5, 2, 3)]),
     ],
     "exit": [
         S(["Line up 5 counters: 2 red, 3 yellow.", "Turn 1: 1 + 4. Turn the last: 0 + 5."], ["Draw the row 2 red, 3 yellow.", "Draw 2 more rows, 1 more yellow each time."], "“End with all yellow: 0 + 5.”", [{"k": "counters", "n": 5}, PWT(5, 1, 4)]),
@@ -304,7 +304,7 @@ add_support(L, {
 L["warm4_guides"] = [
     WG("In this box we count counters.", ["Touch each counter.", "Say one number for each.", "Write 9."], "The last number we say is how many: 9. 1 box is empty.",
        "Frame: “There are 9 counters.”", "Put real counters on a ten frame.", "Writing 10. Response: “Count the counters, not the boxes.”", [{"k": "tenframe", "count": 9}],
-       S(["Put 9 counters on a ten frame.", "Say 5 for the full row, then 6, 7, 8, 9."], ["Draw 9 dots on a ten frame.", "Tick each one."], "“1 box is empty: 9.”", [{"k": "tenframe", "count": 9}])),
+       S(["Put 9 counters on a ten frame.", "Say 5 for the full row, then 6, 7, 8, 9."], ["Draw 9 dots on a ten frame.", "Check off each one."], "“1 box is empty: 9.”", [{"k": "tenframe", "count": 9}])),
     WG("In this box we find the square.", ["Look at the 3 shapes.", "Count the sides.", "Circle the shape with 4 sides the same."], "A square has 4 straight sides, all the same length.",
        "Frame: “This is a square.”", "Trace each shape with a finger.", "Circling the triangle. Response: “Count the sides.”",
        [{"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "hideNames": True}],

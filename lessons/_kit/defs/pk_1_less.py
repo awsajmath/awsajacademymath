@@ -55,7 +55,7 @@ def _rocket(s=200):
 
 def _drive_away(n=4, s=80):
     """n parking spaces: n-1 cars stay, the last space shows a dashed ghost, and 1 blue car drives away out of the
-    car park (red arrow out over the top), the same look as the fish and apples that go away (_take1)."""
+    parking lot (red arrow out over the top), the same look as the fish and apples that go away (_take1)."""
     oy = 40                                     # room above the spaces for the arrow
     bw = s * 1.18
     body = ""
@@ -178,7 +178,7 @@ L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Boxes 1 and 2 
                       tier2="Read every question aloud. Let children point before they circle. Help: pour water into real bottles; put a real ball on and under a table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count back from 5. Each number is 1 less than the one before.", say="“5, 4, 3, ... what comes next? Fold a finger down: we have 1 less each time.”", ell="Fold 1 finger down for each number: “One goes down. 1 less.”",
-        tier2="Walk backwards along a floor track from 5.",
+        tier2="Walk backward along a floor track from 5.",
         watch="Saying 4 again or jumping to 1. Response: “Fold one finger with each number. 5, 4, 3 ... how many fingers up now? 2.”"),
     _gd(point="Fewer means not as many. Count each group: the smaller number is fewer.", say="“Which group has fewer buns? How do you know?”", ell="Teach “fewer” with hands: one hand lower. Frame: “This group has fewer because ___.”",
         tier2="Match buns one to one with counters. The group with buns left over has more; the other has fewer.",
@@ -322,7 +322,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count fingers.", steps=["Touch each finger.", "Say one number for each finger.", "The last number is how many: 4."],
           point="The last number we say tells how many fingers: 4.", ell="Frame: “I see 4 fingers.”", tier2="Show the same fingers on your own hand. Count them.",
           watch="Counting the thumb that is down. Response: “Count only the fingers that are up.”", tools=[FG(4)],
-          support=_S(["Show 4 fingers on your hand.", "Touch each one and count: 1, 2, 3, 4."], ["Draw 4 dots.", "Tick each dot as you count."],
+          support=_S(["Show 4 fingers on your hand.", "Touch each one and count: 1, 2, 3, 4."], ["Draw 4 dots.", "Check off each dot as you count."],
                      "“The last number tells how many: 4.”", [FG(4), {"k": "dotcards", "n": 4}])),
     _gd26(intro="In this box we find the empty bucket.", steps=["Look at the 2 buckets.", "Find the bucket with no water.", "Circle it."],
           point="Empty means nothing inside. Full means it is to the top.", ell="Frame: “This bucket is empty.”", tier2="Pour water out of a real cup: now it is empty.",

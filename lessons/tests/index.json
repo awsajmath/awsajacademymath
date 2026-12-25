@@ -2345,7 +2345,7 @@
      "skills": [
       "1 more and 1 less",
       "Count from 50 to 100",
-      "Partition into tens and ones"
+      "Break apart into tens and ones"
      ],
      "items": 3,
      "thin": true
@@ -5497,7 +5497,7 @@
      ],
      "skills": [
       "Powers of 10",
-      "Partition numbers to 1,000,000",
+      "Break apart numbers to 1,000,000",
       "Round to the nearest 10, 100 or 1,000"
      ],
      "items": 8,
@@ -6461,7 +6461,7 @@
       "G3"
      ],
      "skills": [
-      "Read and interpret timetables",
+      "Read and interpret schedules",
       "Angles are additive: find an unknown angle in a decomposed angle"
      ],
      "items": 6,

@@ -6,7 +6,7 @@ Our own SVG (no White Rose, Corbett or K5 Learning art). Line graphs are drawn 3
 smallest print size (min_h_mm 47, about 51 mm wide, which fits a 58 mm homework card) every label is at least 3.5 mm.
 Markers for the readers: gridlines <line class="g">, scale labels <text class="s">, x labels <text class="xl" data-i>,
 points <circle class="pt" data-i>, candidate points <g class="cand" data-l="A">, the boxed scale label <g class="mbox">;
-line plot tick labels <g class="tk"> (whole <text class="tw">, numerator "tn", denominator "td"), X marks <g class="x">.
+line plot check labels <g class="tk"> (whole <text class="tw">, numerator "tn", denominator "td"), X marks <g class="x">.
 """
 import re
 from fractions import Fraction as Fr
@@ -126,7 +126,7 @@ LP_MIN_H = 37
 
 
 def _flabel(x, y, v, d, simplify):
-    """a tick label: the whole number big, the fraction stacked (numerator over denominator)."""
+    """a tick mark label: the whole number big, the fraction stacked (numerator over denominator)."""
     w, f = int(v), v - int(v)
     if not f:
         return f'<g class="tk" data-x="{x:.1f}">' + text(x, y + 20, w, 26, cls='tw') + '</g>'
@@ -142,7 +142,7 @@ def _flabel(x, y, v, d, simplify):
 
 
 def frac_plot(lo, hi, d, xs, unit, simplify=True, W=360):
-    """A line plot from lo to hi (Fractions) with a tick every 1/d, an X over the tick for each value in xs.
+    """A line plot from lo to hi (Fractions) with a check off every 1/d, an X over the tick mark for each value in xs.
     simplify False: the labels keep the plot's denominator (G4 eighths: 2/8, 4/8, 6/8)."""
     ticks = [lo + Fr(m, d) for m in range(int((hi - lo) * d) + 1)]
     x0, span = 30, W - 60
@@ -166,7 +166,7 @@ def frac_plot(lo, hi, d, xs, unit, simplify=True, W=360):
 
 
 def decode_frac_plot(s):
-    """{value (Fraction): number of X marks over it}, the values read from the printed tick labels."""
+    """{value (Fraction): number of X marks over it}, the values read from the printed check labels."""
     ticks = []
     for x, g in re.findall(r'<g class="tk" data-x="([0-9.]+)">(.*?)</g>', s, flags=re.S):
         w = re.search(r'class="tw"[^>]*>(\d+)<', g)

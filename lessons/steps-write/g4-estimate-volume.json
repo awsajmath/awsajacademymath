@@ -333,30 +333,30 @@
  "youdo-6": {
   "goal": "We find: about how much the bucket holds.",
   "steps": [
-   "1 jug is 4 cups: 4 × 250 = 1,000 cm³.",
-   "1 bucket is 3 jugs. Each jug is about 1,000 cm³.",
+   "1 pitcher is 4 cups: 4 × 250 = 1,000 cm³.",
+   "1 bucket is 3 pitchers. Each pitcher is about 1,000 cm³.",
    "So 3 × 1,000 = 3,000. The volume of the bucket is about 3,000 cm³."
   ],
-  "why": "We use a volume we know to build a bigger one: cup, then jug, then bucket.",
+  "why": "We use a volume we know to build a bigger one: cup, then pitcher, then bucket.",
   "say": [
-   "4 cups fill 1 jug.",
-   "3 jugs fill 1 bucket.",
+   "4 cups fill 1 pitcher.",
+   "3 pitchers fill 1 bucket.",
    "Multiply 2 times."
   ],
   "answer": "The volume of the bucket is about 3,000 cm³.",
   "pic": {
    "fp": "s4fhbb",
    "make": [
-    ["Take a cup and an empty jug. The cup holds about 250 cm³. How many cups fill the jug?", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 0, "t": "empty jug"}]}],
-    ["Pour 1 cup into the jug. The water goes up to 250.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 250, "t": "1 cup"}]}],
-    ["Pour 3 more cups. Count: 250, 500, 750, 1,000. Now the jug is full.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 1000, "t": "4 cups"}]}],
-    ["Pour 3 full jugs into the bucket. Count the water in the bucket.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 1000, "t": "jug 1"}, {"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 1000, "t": "jug 2"}, {"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 1000, "t": "jug 3"}]}]
+    ["Take a cup and an empty pitcher. The cup holds about 250 cm³. How many cups fill the pitcher?", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 0, "t": "empty pitcher"}]}],
+    ["Pour 1 cup into the pitcher. The water goes up to 250.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 250, "t": "1 cup"}]}],
+    ["Pour 3 more cups. Count: 250, 500, 750, 1,000. Now the pitcher is full.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 1000, "t": "4 cups"}]}],
+    ["Pour 3 full pitchers into the bucket. Count the water in the bucket.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 1000, "t": "pitcher 1"}, {"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 1000, "t": "pitcher 2"}, {"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 1000, "t": "pitcher 3"}]}]
    ],
    "see": [
-    ["Read the story two times. Circle 250 cm³, 4 cups and 3 jugs.", {"k": "story", "nums": ["250 cm³", "4 cups", "3 jugs"], "q": "What is the volume of the bucket?"}],
-    ["Draw 1 jug. It holds 4 cups. Each cup is 250 cm³.", {"k": "bar", "rows": [{"lab": "jug", "top": "?", "n": [4, 250, "250", "o"]}]}],
-    ["Add the 4 cups: 4 × 250 = 1,000. 1 jug holds about 1,000 cm³.", {"+": 1, "rows": [{"lab": "jug", "top": "1,000", "n": [4, 250, "250", "o"]}]}],
-    ["Draw the bucket. It holds 3 jugs. Each jug is 1,000 cm³.", {"k": "bar", "rows": [{"lab": "bucket", "top": "?", "n": [3, 1000, "1,000", "g"]}]}],
+    ["Read the story two times. Circle 250 cm³, 4 cups and 3 pitchers.", {"k": "story", "nums": ["250 cm³", "4 cups", "3 pitchers"], "q": "What is the volume of the bucket?"}],
+    ["Draw 1 pitcher. It holds 4 cups. Each cup is 250 cm³.", {"k": "bar", "rows": [{"lab": "pitcher", "top": "?", "n": [4, 250, "250", "o"]}]}],
+    ["Add the 4 cups: 4 × 250 = 1,000. 1 pitcher holds about 1,000 cm³.", {"+": 1, "rows": [{"lab": "pitcher", "top": "1,000", "n": [4, 250, "250", "o"]}]}],
+    ["Draw the bucket. It holds 3 pitchers. Each pitcher is 1,000 cm³.", {"k": "bar", "rows": [{"lab": "bucket", "top": "?", "n": [3, 1000, "1,000", "g"]}]}],
     ["So find 3 × 1,000. Write it with cm³.", {"+": 1}]
    ]
   },

@@ -79,7 +79,7 @@
   "keep": [{"k": "bar", "rows": [{"n": [5, 10, "", "y"], "top": "50 children"}]}, {"k": "bar", "rows": [{"n": [5, 10, "?", "y"], "top": "50 children"}]}, [{"k": "bar", "rows": [{"n": [5, 10, "?", "y"], "top": "50 children"}]}, {"k": "eq", "rows": ["50 ÷ 5 = ?"]}], [{"k": "bar", "rows": [{"n": [5, 10, "10", "y"], "top": "50 children"}]}, {"k": "eq", "rows": ["50 ÷ 5 = 10", "1 square = 10 children"]}]]
  },
  "wedo-0": {
-  "goal": "We find: the key for Eman's pictogram.",
+  "goal": "We find: the key for Eman's picture graph.",
   "steps": [
    "4 triangles show 8 children.",
    "Each triangle shows the same number.",

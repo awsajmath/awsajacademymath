@@ -2470,8 +2470,8 @@
        "ccss": [
         "3.OA.C.7"
        ],
-       "prompt": "Find 15 × 3. Partition 15 into 10 and 5.",
-       "form_prompt": "Find 15 × 3. Partition 15 into 10 and 5. 15 × 3 = ___",
+       "prompt": "Find 15 × 3. Break apart 15 into 10 and 5.",
+       "form_prompt": "Find 15 × 3. Break apart 15 into 10 and 5. 15 × 3 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -2482,8 +2482,8 @@
        "paper_answer": "10 × 3 = 30, 5 × 3 = 15",
        "answer_full": "10 × 3 = 30, 5 × 3 = 15. 30 + 15 = 45.",
        "points": 1,
-       "help": "Find 15 × 3. Partition 15 into 10 and 5. What is 15 times 3?",
-       "read_aloud": "Find 15 × 3. Partition 15 into 10 and 5. What is 15 times 3?",
+       "help": "Find 15 × 3. Break apart 15 into 10 and 5. What is 15 times 3?",
+       "read_aloud": "Find 15 × 3. Break apart 15 into 10 and 5. What is 15 times 3?",
        "model_boxes": false,
        "answer_line": "15 × 3 = ___",
        "scoring": "auto",
@@ -4054,8 +4054,8 @@
        "ccss": [
         "3.OA.B.5"
        ],
-       "prompt": "Work out 18 × 4. Partition 18 into 10 and 8.",
-       "form_prompt": "Work out 18 × 4. Partition 18 into 10 and 8. 10 × 4 = (a) ___ 8 × 4 = (b) ___ (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Work out 18 × 4. Break apart 18 into 10 and 8.",
+       "form_prompt": "Work out 18 × 4. Break apart 18 into 10 and 8. 10 × 4 = (a) ___ 8 × 4 = (b) ___ (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -4069,8 +4069,8 @@
        "paper_answer": "10 × 4 = 40, 8 × 4 = 32. 40 + 32 = 72",
        "answer_full": "10 × 4 = 40, 8 × 4 = 32. 40 + 32 = 72",
        "points": 1,
-       "help": "Work out 18 × 4. Partition 18 into 10 and 8. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
-       "read_aloud": "Work out 18 × 4. Partition 18 into 10 and 8. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "help": "Work out 18 × 4. Break apart 18 into 10 and 8. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "read_aloud": "Work out 18 × 4. Break apart 18 into 10 and 8. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
        "model_boxes": false,
        "answer_line": "10 × 4 = ___ 8 × 4 = ___ ___ + ___ = ___",
        "scoring": "auto",
@@ -8081,8 +8081,8 @@
        "ccss": [
         "3.MD.A.2"
        ],
-       "prompt": "A jug has 75 mL. Ali adds 22 mL. Add in columns.",
-       "form_prompt": "A jug has 75 mL. Ali adds 22 mL. Add in columns.",
+       "prompt": "A pitcher has 75 mL. Ali adds 22 mL. Add in columns.",
+       "form_prompt": "A pitcher has 75 mL. Ali adds 22 mL. Add in columns.",
        "form": "as on paper",
        "kind": "measure",
        "choices": [],
@@ -8094,8 +8094,8 @@
        "paper_answer": "97 mL",
        "answer_full": "97 mL",
        "points": 1,
-       "help": "A jug has 75 mL. Ali adds 22 mL. Add in columns.",
-       "read_aloud": "A jug has 75 mL. Ali adds 22 mL. Add in columns.",
+       "help": "A pitcher has 75 mL. Ali adds 22 mL. Add in columns.",
+       "read_aloud": "A pitcher has 75 mL. Ali adds 22 mL. Add in columns.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -9345,12 +9345,12 @@
       {
        "slug": "g2-draw-pictograms",
        "id": "G2_Draw_pictograms",
-       "title": "Draw pictograms"
+       "title": "Draw picture graphs"
       },
       {
        "slug": "g2-interpret-pictograms",
        "id": "G2_Interpret_pictograms",
-       "title": "Interpret pictograms"
+       "title": "Interpret picture graphs"
       },
       {
        "slug": "g3-interpret-charts",
@@ -9437,7 +9437,7 @@
        "picture_ref": null,
        "source_lesson": {
         "id": "G2_Draw_pictograms",
-        "title": "Draw pictograms",
+        "title": "Draw picture graphs",
         "url": "/lessons/g2-draw-pictograms/",
         "slug": "g2-draw-pictograms",
         "week": "W29",
@@ -9494,7 +9494,7 @@
        },
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
-        "title": "Interpret pictograms",
+        "title": "Interpret picture graphs",
         "url": "/lessons/g2-interpret-pictograms/",
         "slug": "g2-interpret-pictograms",
         "week": "W29",
@@ -9721,8 +9721,8 @@
        "ccss": [
         "3.MD.A.2"
        ],
-       "prompt": "A jug has 55 mL. Ali adds 42 mL. Add in columns.",
-       "form_prompt": "A jug has 55 mL. Ali adds 42 mL. Add in columns.",
+       "prompt": "A pitcher has 55 mL. Ali adds 42 mL. Add in columns.",
+       "form_prompt": "A pitcher has 55 mL. Ali adds 42 mL. Add in columns.",
        "form": "as on paper",
        "kind": "measure",
        "choices": [],
@@ -9734,8 +9734,8 @@
        "paper_answer": "97 mL",
        "answer_full": "97 mL",
        "points": 1,
-       "help": "A jug has 55 mL. Ali adds 42 mL. Add in columns.",
-       "read_aloud": "A jug has 55 mL. Ali adds 42 mL. Add in columns.",
+       "help": "A pitcher has 55 mL. Ali adds 42 mL. Add in columns.",
+       "read_aloud": "A pitcher has 55 mL. Ali adds 42 mL. Add in columns.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",

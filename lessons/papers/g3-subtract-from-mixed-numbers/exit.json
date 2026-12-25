@@ -44,10 +44,10 @@
   {
    "id": "G3_Subtract_from_mixed_numbers-exit-2",
    "n": 2,
-   "prompt": "Find 2 3/5 − 4/5. Partition 4/5 to help.",
+   "prompt": "Find 2 3/5 − 4/5. Break apart 4/5 to help.",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Find 2 3/5 − 4/5. Partition 4/5 to help.\" Point to the picture.",
+   "read_aloud": "Say: \"Find 2 3/5 − 4/5. Break apart 4/5 to help.\" Point to the picture.",
    "ccss": "3.NF.A.1, 4.NF.B.3",
    "source_lesson": {
     "title": "Subtract from mixed numbers",
@@ -60,7 +60,7 @@
    "inline_answer": true,
    "teacher": {
     "introduce": "In this problem we subtract 4 fifths from 2 and 3 fifths.",
-    "ell": "Point to “partition” on the word wall before students start.",
+    "ell": "Point to “break apart” on the word wall before students start.",
     "tier2": "Strips allowed; no prompt to break a whole."
    }
   }

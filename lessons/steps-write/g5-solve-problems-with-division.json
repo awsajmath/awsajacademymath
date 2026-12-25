@@ -247,33 +247,33 @@
   "answer": "5,000 − 1,236 = 3,764."
  },
  "exit-1": {
-  "goal": "We find: how many coaches are needed.",
+  "goal": "We find: how many buses are needed.",
   "steps": [
    "Find how many 24s are in 768.",
    "30 × 24 = 720.",
    "768 − 720 = 48, and 48 = 2 × 24.",
-   "Add the coaches: 30 and 2.",
-   "So 768 ÷ 24 = 32. 32 coaches are needed."
+   "Add the buses: 30 and 2.",
+   "So 768 ÷ 24 = 32. 32 buses are needed."
   ],
-  "why": "Nobody is left over, and every coach is full.",
+  "why": "Nobody is left over, and every bus is full.",
   "say": [
    "How many 24s are in 768?",
-   "30 coaches, then 2 more."
+   "30 buses, then 2 more."
   ],
-  "answer": "768 ÷ 24 = 32. 32 coaches are needed.",
+  "answer": "768 ÷ 24 = 32. 32 buses are needed.",
   "pic": {
    "fp": "1v6p2pb",
    "make": [
-    ["Make 24 with counters. This is 1 full coach.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 2, "O": 4}]}],
-    ["10 coaches seat 10 times as many: 240 people. Make 240.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 4}]}],
-    ["Make 240 three times: 30 coaches, 720 people.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 4}, {"H": 2, "T": 4}, {"H": 2, "T": 4}]}],
+    ["Make 24 with counters. This is 1 full bus.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 2, "O": 4}]}],
+    ["10 buses seat 10 times as many: 240 people. Make 240.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 4}]}],
+    ["Make 240 three times: 30 buses, 720 people.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 4}, {"H": 2, "T": 4}, {"H": 2, "T": 4}]}],
     ["768 people travel. 48 more people need a seat. Make groups of 24 with 48.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 4, "O": 8}]}]
    ],
    "see": [
-    ["Read the story two times. Circle 24 and 768.", {"k": "story", "nums": ["24 people", "768 people"], "q": "How many coaches are needed?"}],
-    ["How many 24s are in 768? 10 coaches take 240 people. Fill a table.", {"k": "tab", "rows": [["10", "240"], ["20", "480"], ["30", "720"], ["?", "768"]], "head": ["coaches", "people"]}],
-    ["Draw 768 as a bar. 30 coaches take 720. 768 − 720 = 48 people are left.", {"k": "bar", "rows": [{"top": "768 people", "parts": [[240, "240"], [240, "240"], [240, "240"], [48, "48", "g"]], "under": [[0, 0, "10 coaches"], [1, 1, "10 coaches"], [2, 2, "10 coaches"], [3, 3, "?"]]}]}],
-    ["So find how many coaches take 48 people. Add them to 30. Is anyone left?", [{"k": "bar", "rows": [{"top": "768 people", "parts": [[240, "240"], [240, "240"], [240, "240"], [48, "48", "g"]], "under": [[0, 0, "10 coaches"], [1, 1, "10 coaches"], [2, 2, "10 coaches"], [3, 3, "?"]]}]}, {"k": "eq", "rows": ["30 + ? = 768 ÷ 24"]}]]
+    ["Read the story two times. Circle 24 and 768.", {"k": "story", "nums": ["24 people", "768 people"], "q": "How many buses are needed?"}],
+    ["How many 24s are in 768? 10 buses take 240 people. Fill a table.", {"k": "tab", "rows": [["10", "240"], ["20", "480"], ["30", "720"], ["?", "768"]], "head": ["buses", "people"]}],
+    ["Draw 768 as a bar. 30 buses take 720. 768 − 720 = 48 people are left.", {"k": "bar", "rows": [{"top": "768 people", "parts": [[240, "240"], [240, "240"], [240, "240"], [48, "48", "g"]], "under": [[0, 0, "10 buses"], [1, 1, "10 buses"], [2, 2, "10 buses"], [3, 3, "?"]]}]}],
+    ["So find how many buses take 48 people. Add them to 30. Is anyone left?", [{"k": "bar", "rows": [{"top": "768 people", "parts": [[240, "240"], [240, "240"], [240, "240"], [48, "48", "g"]], "under": [[0, 0, "10 buses"], [1, 1, "10 buses"], [2, 2, "10 buses"], [3, 3, "?"]]}]}, {"k": "eq", "rows": ["30 + ? = 768 ÷ 24"]}]]
    ]
   },
   "fill": ["2", "2"]

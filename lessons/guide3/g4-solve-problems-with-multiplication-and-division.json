@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "Is box A × or ÷?",
    "look_for": {
     "right": "5: × (4 × 6 = 24 candies) · 6: 21 · 7: 6 r 2",

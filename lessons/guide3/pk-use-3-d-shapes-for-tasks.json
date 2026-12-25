@@ -42,7 +42,7 @@
    "say": "Show me what you know.",
    "ask": "Which shape is the cone?",
    "look_for": {
-    "right": "5: the cone (in the middle) · 6: the cuboid",
+    "right": "5: the cone (in the middle) · 6: the rectangular prism",
     "mistake": "Circles the cube: mixes up the shape names."
    }
   },
@@ -51,7 +51,7 @@
    "say": "Let's check our answers.",
    "ask": "Which shape has only flat faces?",
    "look_for": {
-    "right": "5: the cone (in the middle) · 6: the cuboid",
+    "right": "5: the cone (in the middle) · 6: the rectangular prism",
     "mistake": "Circles the cylinder: it has a curved surface."
    }
   },
@@ -105,7 +105,7 @@
    "say": "Choose a shape for the bottom of the tower.",
    "ask": "Which has a flat top and bottom?",
    "look_for": {
-    "right": "The cuboid: it has a flat top and bottom.",
+    "right": "The rectangular prism: it has a flat top and bottom.",
     "mistake": "Chooses the pyramid: nothing can stack on its point."
    }
   },
@@ -141,7 +141,7 @@
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
-    "right": "sphere to rolls; cube and cuboid to stacks",
+    "right": "sphere to rolls; cube and rectangular prism to stacks",
     "mistake": "Guesses without looking at the picture."
    }
   },
@@ -150,7 +150,7 @@
    "say": "Let's check our answers.",
    "ask": "Which shapes stack?",
    "look_for": {
-    "right": "1: the cylinder · 2: the sphere · 3: sphere to rolls; cube and cuboid to stacks",
+    "right": "1: the cylinder · 2: the sphere · 3: sphere to rolls; cube and rectangular prism to stacks",
     "mistake": "Matches the sphere to stacks."
    }
   },
@@ -159,7 +159,7 @@
    "say": "Find a shape for a tower and say why.",
    "ask": "Why did you choose it?",
    "look_for": {
-    "right": "The cube or the cuboid, because it has flat faces.",
+    "right": "The cube or the rectangular prism, because it has flat faces.",
     "mistake": "Chooses the sphere and cannot say why."
    }
   },
@@ -186,7 +186,7 @@
    "say": "Put flat shapes at the bottom.",
    "ask": "Which shapes stack in your tower?",
    "look_for": {
-    "right": "A tower of cubes or cuboids (a cone only on top).",
+    "right": "A tower of cubes or rectangular prisms (a cone only on top).",
     "mistake": "Draws a sphere or cone at the bottom."
    }
   }

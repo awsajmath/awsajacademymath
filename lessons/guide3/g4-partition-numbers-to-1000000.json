@@ -3,10 +3,10 @@
  "slides": [
   {
    "n": 1,
-   "say": "Today we learn to partition numbers to 1,000,000 in different ways.",
+   "say": "Today we learn to break apart numbers to 1,000,000 in different ways.",
    "ask": "What will we learn today?",
    "look_for": {
-    "right": "We learn to partition numbers to 1,000,000 in different ways.",
+    "right": "We learn to break apart numbers to 1,000,000 in different ways.",
     "mistake": "Writes the digits, not their values: writes 2 + 1 + 6 + 7 for 21,067."
    }
   },
@@ -30,7 +30,7 @@
   },
   {
    "n": 4,
-   "say": "Look at our path: today we partition numbers to 1,000,000 in different ways.",
+   "say": "Look at our path: today we break apart numbers to 1,000,000 in different ways.",
    "ask": "What did we learn last lesson?",
    "look_for": {
     "right": "We learned to find 10, 100, 1,000, 10,000 or 100,000 more or less than a number.",
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the 3 worth in 231,465?",
    "look_for": {
     "right": "5: 30,000 · 6: 789 · 7: 1,000",
@@ -58,7 +58,7 @@
   {
    "n": 7,
    "say": "Say each new word with me, then we read the rule.",
-   "ask": "How do we partition a number?",
+   "ask": "How do we break apart a number?",
    "look_for": {
     "right": "Write the value of each digit and join them with +.",
     "mistake": "Writes 2 + 1 + 6 + 7 for 21,067: writes the digits, not their values."
@@ -67,7 +67,7 @@
   {
    "n": 8,
    "say": "Read the value of each column.",
-   "ask": "How do you partition 21,067?",
+   "ask": "How do you break apart 21,067?",
    "look_for": {
     "right": "20,000 + 1,000 + 60 + 7",
     "mistake": "Writes 2 + 1 + 6 + 7: writes the digits, not their values."
@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "Work alone and show me what you learned today.",
-   "ask": "How do you partition 438,390?",
+   "ask": "How do you break apart 438,390?",
    "look_for": {
     "right": "1: 400,000 + 30,000 + 8,000 + 300 + 90 · 2: 70,509",
     "mistake": "Writes 40,000 for the 4: counts the places wrong."

@@ -30,7 +30,7 @@
    "lessons": [
     {
      "id": "G2_Interpret_pictograms",
-     "title": "Interpret pictograms",
+     "title": "Interpret picture graphs",
      "week": "W00",
      "codes": [
       "2.MD.D.10"
@@ -312,7 +312,7 @@
        "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-pre-1.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
-        "title": "Interpret pictograms",
+        "title": "Interpret picture graphs",
         "url": "/lessons/g2-interpret-pictograms/",
         "week": "W00",
         "problem": "Exit ticket 1",
@@ -354,7 +354,7 @@
        "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-pre-2.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
-        "title": "Interpret pictograms",
+        "title": "Interpret picture graphs",
         "url": "/lessons/g2-interpret-pictograms/",
         "week": "W00",
         "problem": "You Do 2",
@@ -653,7 +653,7 @@
        "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-post-1.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
-        "title": "Interpret pictograms",
+        "title": "Interpret picture graphs",
         "url": "/lessons/g2-interpret-pictograms/",
         "week": "W00",
         "problem": "Exit ticket 1",
@@ -695,7 +695,7 @@
        "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-post-2.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
-        "title": "Interpret pictograms",
+        "title": "Interpret picture graphs",
         "url": "/lessons/g2-interpret-pictograms/",
         "week": "W00",
         "problem": "You Do 2",
@@ -995,7 +995,7 @@
        "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-postb-1.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
-        "title": "Interpret pictograms",
+        "title": "Interpret picture graphs",
         "url": "/lessons/g2-interpret-pictograms/",
         "week": "W00",
         "problem": "You Do 3",
@@ -1045,7 +1045,7 @@
        "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-postb-2.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
-        "title": "Interpret pictograms",
+        "title": "Interpret picture graphs",
         "url": "/lessons/g2-interpret-pictograms/",
         "week": "W00",
         "problem": "You Do 5",
@@ -1317,7 +1317,7 @@
   {
    "skill": 1,
    "step": "g2-interpret-pictograms",
-   "title": "Interpret pictograms",
+   "title": "Interpret picture graphs",
    "ccss": "2.MD.D.10",
    "role": "key skill",
    "lessons": [

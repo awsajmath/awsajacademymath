@@ -182,7 +182,7 @@
    "Rami counts back: 43, 42, 41, 40.",
    "Counting back is 1 less each time.",
    "After 40, Rami says 41. That is 1 more.",
-   "Rami turns around and counts forwards.",
+   "Rami turns around and counts forward.",
    "1 less than 40 is 39.",
    "So Rami turns around at 40. Counting back, after 40 comes 39."
   ],
@@ -204,7 +204,7 @@
   ],
   "why": "Each box is 1 more. 1 more than 29 is 30.",
   "say": [
-   "I count forwards past 30.",
+   "I count forward past 30.",
    "After 29 comes a new ten.",
    "28, 29, 30, 31."
   ],
@@ -375,7 +375,7 @@
   "answer": "Before 31 is 30, after 47 is 48, and after 39 is 40."
  },
  "youdo-7": {
-  "goal": "We find: the missing numbers on the backwards track.",
+  "goal": "We find: the missing numbers on the backward track.",
   "steps": [
    "Read the track: 24, 23. It counts back.",
    "Going left, each box is 1 more: 25, 26, 27.",
@@ -402,7 +402,7 @@
   ],
   "why": "29 is between 21 and 36, so both counts pass it.",
   "say": [
-   "Forwards or backwards,",
+   "Forward or backward,",
    "the numbers are the same.",
    "Both say 29."
   ],
@@ -523,7 +523,7 @@
    "Ali counts back: 33, 32, 31, 30.",
    "Counting back is 1 less each time.",
    "After 30, Ali says 31. That is 1 more.",
-   "Ali turns around and counts forwards.",
+   "Ali turns around and counts forward.",
    "1 less than 30 is 29.",
    "So Ali turns around at 30. Counting back, after 30 comes 29."
   ],

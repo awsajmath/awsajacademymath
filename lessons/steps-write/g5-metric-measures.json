@@ -110,7 +110,7 @@
    "fp": "147fkkm",
    "see": [
     ["Mass is how heavy a thing is. We find mass on a scale like this.", {"k": "dial", "max": 10, "step": 1}],
-    ["Look at each tool. What does it tell? Which unit is on it?", {"k": "tab", "head": ["Tool", "It tells", "Unit"], "rows": [["ruler", "how long", "cm"], ["jug", "how much liquid", "mL"], ["scale", "how heavy", "?"]], "hr": [2]}],
+    ["Look at each tool. What does it tell? Which unit is on it?", {"k": "tab", "head": ["Tool", "It tells", "Unit"], "rows": [["ruler", "how long", "cm"], ["pitcher", "how much liquid", "mL"], ["scale", "how heavy", "?"]], "hr": [2]}],
     ["So circle the unit that tells how heavy.", {"k": "cards", "items": ["cm", "kg", "mL"]}]
    ]
   }
@@ -225,8 +225,8 @@
    "make": [
     ["Take a ruler. It tells how long a thing is. That is length.", {"k": "rule", "hi": 20, "unit": "", "obj": [0, 15, "pencil"]}],
     ["Look at a scale. It tells how heavy. That is mass, not length.", {"k": "dial", "max": 10, "step": 1, "val": 3}],
-    ["Look at a jug. It tells how much liquid. That is capacity, not length.", {"k": "jug", "jugs": [{"max": 10, "step": 1, "lev": 6, "lab": 5}]}],
-    ["Put the 7 unit cards on the table. Put each card next to its tool.", [{"k": "cards", "items": ["cm", "kg", "km", "mL", "mm", "L", "m"]}, {"k": "tab", "head": ["ruler", "scale", "jug"], "rows": [["?", "?", "?"]]}]]
+    ["Look at a pitcher. It tells how much liquid. That is capacity, not length.", {"k": "jug", "jugs": [{"max": 10, "step": 1, "lev": 6, "lab": 5}]}],
+    ["Put the 7 unit cards on the table. Put each card next to its tool.", [{"k": "cards", "items": ["cm", "kg", "km", "mL", "mm", "L", "m"]}, {"k": "tab", "head": ["ruler", "scale", "pitcher"], "rows": [["?", "?", "?"]]}]]
    ],
    "see": [
     ["Read all 7 units. For each one ask: how long, how heavy or how much liquid?", [{"k": "cards", "items": ["cm", "kg", "km", "mL", "mm", "L", "m"]}, {"k": "tab", "head": ["how long", "how heavy", "how much liquid"], "rows": [["", "", ""]]}]],
@@ -286,7 +286,7 @@
   "pic": {
    "fp": "1hxdoay",
    "make": [
-    ["Fill a small spoon with water. Pour it into a tiny jug and read the water.", {"k": "jug", "jugs": [{"max": 20, "step": 5, "lev": 5, "unit": "mL", "t": "1 spoon"}]}],
+    ["Fill a small spoon with water. Pour it into a tiny pitcher and read the water.", {"k": "jug", "jugs": [{"max": 20, "step": 5, "lev": 5, "unit": "mL", "t": "1 spoon"}]}],
     ["Stand 1 m sticks next to a door. The door is about 2 sticks tall.", {"k": "shape", "shapes": [{"p": [[0, 0], [0.9, 0], [0.9, 2], [0, 2]], "sides": ["", "", "", ""], "t": "door", "c": "o"}, {"p": [[0, 0], [0.2, 0], [0.2, 1], [0.2, 2], [0, 2], [0, 1]], "sides": ["", "1 m", "1 m", "", "", ""], "cut": [[2, 5]], "c": "y"}]}],
     ["1 t is 1,000 kg. Put out 10 cards of 100 kg. Is a small car about this heavy?", {"k": "cards", "items": ["100 kg", "100 kg", "100 kg", "100 kg", "100 kg", "100 kg", "100 kg", "100 kg", "100 kg", "100 kg"], "w": 5}]
    ],
@@ -410,8 +410,8 @@
   "pic": {
    "fp": "93a5ms",
    "make": [
-    ["Put a ruler, a balance and a jug on the table. What does each one measure?", {"k": "gk", "p": [["ruler", 10, {"u": "cm"}], ["row", ["bal", "", "", 0], ["jug", 10, 1, 0, {"u": "", "l": 20}]]]}],
-    ["The ruler is for length. The balance is for mass. The jug is for capacity.", [{"k": "gk", "p": [["ruler", 10, {"u": "cm"}], ["row", ["bal", "", "", 0], ["jug", 10, 1, 0, {"u": "", "l": 20}]]]}, {"k": "cards", "items": [["ruler", "how long"], ["balance", "how heavy"], ["jug", "how much it holds"]], "w": 3}]],
+    ["Put a ruler, a balance and a pitcher on the table. What does each one measure?", {"k": "gk", "p": [["ruler", 10, {"u": "cm"}], ["row", ["bal", "", "", 0], ["jug", 10, 1, 0, {"u": "", "l": 20}]]]}],
+    ["The ruler is for length. The balance is for mass. The pitcher is for capacity.", [{"k": "gk", "p": [["ruler", 10, {"u": "cm"}], ["row", ["bal", "", "", 0], ["jug", 10, 1, 0, {"u": "", "l": 20}]]]}, {"k": "cards", "items": [["ruler", "how long"], ["balance", "how heavy"], ["jug", "how much it holds"]], "w": 3}]],
     ["Make 9 unit cards. Take one card at a time. Which tool does it go with?", [{"k": "cards", "items": [["ruler", "length"], ["balance", "mass"], ["jug", "capacity"]]}, {"k": "cards", "items": ["mm", "g", "L", "km", "kg", "mL", "cm", "t", "m"], "w": 9}]]
    ],
    "see": [
@@ -478,15 +478,15 @@
   "pic": {
    "fp": "dodozc",
    "make": [
-    ["Fill a glass with water. Put an empty 1 L jug next to it.", [{"k": "own", "marks": [], "crop": [-60, 0, 243, 172], "h": 150}, {"k": "jug", "jugs": [{"max": 10, "step": 1, "lab": 20, "lev": 0, "t": "1 L jug"}]}]],
-    ["Pour the water into the jug. Does it fill the jug?", [{"k": "own", "marks": [], "crop": [-60, 0, 243, 172], "h": 150}, {"k": "jug", "jugs": [{"max": 10, "step": 1, "lab": 20, "lev": 0, "t": "1 L jug"}]}]],
-    ["The water fills only a small part of the 1 L jug.", {"k": "jug", "jugs": [{"max": 10, "step": 1, "lab": 20, "lev": 2, "t": "1 L jug"}]}]
+    ["Fill a glass with water. Put an empty 1 L pitcher next to it.", [{"k": "own", "marks": [], "crop": [-60, 0, 243, 172], "h": 150}, {"k": "jug", "jugs": [{"max": 10, "step": 1, "lab": 20, "lev": 0, "t": "1 L pitcher"}]}]],
+    ["Pour the water into the pitcher. Does it fill the pitcher?", [{"k": "own", "marks": [], "crop": [-60, 0, 243, 172], "h": 150}, {"k": "jug", "jugs": [{"max": 10, "step": 1, "lab": 20, "lev": 0, "t": "1 L pitcher"}]}]],
+    ["The water fills only a small part of the 1 L pitcher.", {"k": "jug", "jugs": [{"max": 10, "step": 1, "lab": 20, "lev": 2, "t": "1 L pitcher"}]}]
    ],
    "see": [
     ["Look at the glass of water. Capacity is how much it can hold.", {"k": "own", "marks": [], "crop": [-60, 0, 243, 172]}],
     ["Look at the 2 units. 1 mL is very small. 1 L is a big bottle.", [{"k": "own", "marks": [], "crop": [-60, 0, 243, 172], "h": 150}, {"k": "cards", "items": [["1 mL", "about 20 drops"], ["1 L", "a big bottle"]]}]],
-    ["Think: does the glass hold more than 1 L or less than 1 L?", [{"k": "own", "marks": [], "crop": [-60, 0, 243, 172], "h": 150}, {"k": "jug", "jugs": [{"max": 10, "step": 1, "lab": 20, "lev": 0, "t": "1 L jug"}]}]],
-    ["The glass holds less than 1 L.", [{"k": "own", "marks": [], "crop": [-60, 0, 243, 172], "h": 150}, {"k": "jug", "jugs": [{"max": 10, "step": 1, "lab": 20, "lev": 2, "t": "1 L jug"}]}]],
+    ["Think: does the glass hold more than 1 L or less than 1 L?", [{"k": "own", "marks": [], "crop": [-60, 0, 243, 172], "h": 150}, {"k": "jug", "jugs": [{"max": 10, "step": 1, "lab": 20, "lev": 0, "t": "1 L pitcher"}]}]],
+    ["The glass holds less than 1 L.", [{"k": "own", "marks": [], "crop": [-60, 0, 243, 172], "h": 150}, {"k": "jug", "jugs": [{"max": 10, "step": 1, "lab": 20, "lev": 2, "t": "1 L pitcher"}]}]],
     ["So circle the unit for a small amount.", [{"k": "own", "marks": [], "crop": [-60, 0, 243, 172], "h": 150}, {"k": "cards", "items": ["mL", "L"]}]]
    ]
   }
@@ -635,13 +635,13 @@
   ],
   "answer": "Circle mL. A glass holds about 250 mL.",
   "pic": {"fp": "1jvqc6q", "make": [
-    ["Take a glass of water and an empty 1 L jug.", [{"k": "gk", "p": [["sh", [[12, 0], [88, 0], [76, 100], [24, 100]], {"c": "b", "lab": "1 glass of water", "z": 110}]]}, {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0, "t": "1 L jug"}]}]],
-    ["Pour the water into the jug. Is the jug full?", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.25, "t": "1 glass"}]}],
-    ["No. Keep pouring. 4 glasses fill the jug: 1 L.", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.25, "t": "1 glass"}, {"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.5, "t": "2"}, {"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.75, "t": "3"}, {"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 1, "t": "4 glasses"}]}],
+    ["Take a glass of water and an empty 1 L pitcher.", [{"k": "gk", "p": [["sh", [[12, 0], [88, 0], [76, 100], [24, 100]], {"c": "b", "lab": "1 glass of water", "z": 110}]]}, {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0, "t": "1 L pitcher"}]}]],
+    ["Pour the water into the pitcher. Is the pitcher full?", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.25, "t": "1 glass"}]}],
+    ["No. Keep pouring. 4 glasses fill the pitcher: 1 L.", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.25, "t": "1 glass"}, {"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.5, "t": "2"}, {"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.75, "t": "3"}, {"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 1, "t": "4 glasses"}]}],
     ["Look at 1 glass again. Is it more than 1 L or less than 1 L?", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.25, "t": "1 glass"}, {"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 1, "t": "1 L"}]}]], "see": [
     ["Capacity is how much a glass holds. Which units measure that?", [{"k": "gk", "p": [["sh", [[12, 0], [88, 0], [76, 100], [24, 100]], {"c": "b", "lab": "1 glass of water", "z": 110}]]}, {"k": "cards", "items": ["cm", "L", "mL", "g"]}]],
     ["cm is for length. g is for how heavy. They do not fit.", [{"k": "gk", "p": [["sh", [[12, 0], [88, 0], [76, 100], [24, 100]], {"c": "b", "lab": "1 glass of water", "z": 110}]]}, {"k": "cards", "items": [["cm", "length"], ["L", "capacity"], ["mL", "capacity"], ["g", "mass"]], "dim": [0, 3]}]],
-    ["This jug holds 1 L. Does 1 glass fill it?", [{"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.25, "t": "1 glass of water"}]}, {"k": "cards", "items": ["L", "mL"]}]],
+    ["This pitcher holds 1 L. Does 1 glass fill it?", [{"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.25, "t": "1 glass of water"}]}, {"k": "cards", "items": ["L", "mL"]}]],
     ["1 L is 1,000 mL. A glass holds about 250 of these small parts.", [{"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "lev": 250, "t": "1 glass of water"}]}, {"k": "cards", "items": ["L", "mL"]}]],
     ["So circle the best unit for a glass.", [{"k": "eq", "rows": ["A glass holds about 250 ?"]}, {"k": "cards", "items": ["cm", "L", "mL", "g"]}]]]}
  }

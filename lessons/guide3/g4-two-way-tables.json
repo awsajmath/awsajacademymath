@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "How many blue pencils are there?",
    "look_for": {
     "right": "5: 9 · 6: 34 · 7: 19",

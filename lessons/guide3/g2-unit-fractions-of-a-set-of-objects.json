@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Work alone, then tick how you feel.",
+   "say": "Work alone, then check how you feel.",
    "ask": "What is 1 fifth of 20?",
    "look_for": {
     "right": "4",

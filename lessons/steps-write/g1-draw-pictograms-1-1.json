@@ -446,7 +446,7 @@
   }
  },
  "youdo-4": {
-  "goal": "We decide: what is missing from Tamim's pictogram?",
+  "goal": "We decide: what is missing from Tamim's picture graph?",
   "steps": [
    "Check the rows. All 3 foods have a row.",
    "Check the symbols. Every row has triangles.",
@@ -468,10 +468,10 @@
     ["Try 1 triangle = 2 children. Fish shows 6 children. Which is right? We cannot tell.", [{"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 80}], ["eq", "= 2 children", 36], {"gap": 30}]]}, {"k": "own", "marks": [["t", 350, 151, "6 children", "b", 22]], "crop": [0, 122, 452, 62], "h": 130}]]
    ],
    "see": [
-    ["Look at Tamim's pictogram. Read the 3 foods.", {"k": "own"}],
+    ["Look at Tamim's picture graph. Read the 3 foods.", {"k": "own"}],
     ["Is a row missing? Rice, fish and salad each have a row.", {"k": "own", "marks": [["ring", 4, 64, 442, 56], ["ring", 4, 124, 442, 56], ["ring", 4, 184, 442, 56]], "crop": [-4, -4, 460, 256]}],
     ["Is a symbol missing? Each row has triangles.", {"k": "own", "marks": [["path", "M137 65H445V239H137Z", "o"]], "crop": [-4, -4, 460, 256]}],
-    ["What does 1 triangle show? Look above the pictogram.", {"k": "own", "marks": [["path", "M150 -14L164 -40L178 -14Z", "g"], ["t", 212, -26, "=", "n", 26], ["t", 272, -26, "?", "o", 30]], "crop": [0, -62, 452, 312]}],
+    ["What does 1 triangle show? Look above the picture graph.", {"k": "own", "marks": [["path", "M150 -14L164 -40L178 -14Z", "g"], ["t", 212, -26, "=", "n", 26], ["t", 272, -26, "?", "o", 30]], "crop": [0, -62, 452, 312]}],
     ["So circle the thing that is missing.", [{"k": "own", "marks": [["path", "M150 -14L164 -40L178 -14Z", "g"], ["t", 212, -26, "=", "n", 26], ["t", 272, -26, "?", "o", 30]], "crop": [0, -62, 452, 312], "h": 230}, {"k": "cards", "items": ["a key", "a row", "a symbol"]}]]
    ],
    "write": [

@@ -46,7 +46,7 @@
       {
        "slug": "g2-partition-numbers-to-100",
        "id": "G2_Partition_numbers_to_100",
-       "title": "Partition numbers to 100"
+       "title": "Break apart numbers to 100"
       }
      ],
      "gate": {
@@ -163,7 +163,7 @@
        },
        "source_lesson": {
         "id": "G2_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
+        "title": "Break apart numbers to 100",
         "url": "/lessons/g2-partition-numbers-to-100/",
         "slug": "g2-partition-numbers-to-100",
         "week": "W01",
@@ -212,7 +212,7 @@
       {
        "slug": "g2-partition-numbers-to-1000",
        "id": "G2_Partition_numbers_to_1000",
-       "title": "Partition numbers to 1,000"
+       "title": "Break apart numbers to 1,000"
       },
       {
        "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
@@ -222,7 +222,7 @@
       {
        "slug": "g2-flexible-partitioning-of-numbers-to-1000",
        "id": "G2_Flexible_partitioning_of_numbers_to_1000",
-       "title": "Flexible partitioning of numbers to 1,000"
+       "title": "Break apart numbers to 1,000 in different ways"
       }
      ],
      "gate": {
@@ -400,7 +400,7 @@
        "picture_ref": null,
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
-        "title": "Partition numbers to 1,000",
+        "title": "Break apart numbers to 1,000",
         "url": "/lessons/g2-partition-numbers-to-1000/",
         "slug": "g2-partition-numbers-to-1000",
         "week": "W02",
@@ -496,7 +496,7 @@
        },
        "source_lesson": {
         "id": "G2_Flexible_partitioning_of_numbers_to_1000",
-        "title": "Flexible partitioning of numbers to 1,000",
+        "title": "Break apart numbers to 1,000 in different ways",
         "url": "/lessons/g2-flexible-partitioning-of-numbers-to-1000/",
         "slug": "g2-flexible-partitioning-of-numbers-to-1000",
         "week": "W02",
@@ -601,7 +601,7 @@
        },
        "source_lesson": {
         "id": "G2_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
+        "title": "Break apart numbers to 100",
         "url": "/lessons/g2-partition-numbers-to-100/",
         "slug": "g2-partition-numbers-to-100",
         "week": "W01",
@@ -930,7 +930,7 @@
        },
        "source_lesson": {
         "id": "G2_Flexible_partitioning_of_numbers_to_1000",
-        "title": "Flexible partitioning of numbers to 1,000",
+        "title": "Break apart numbers to 1,000 in different ways",
         "url": "/lessons/g2-flexible-partitioning-of-numbers-to-1000/",
         "slug": "g2-flexible-partitioning-of-numbers-to-1000",
         "week": "W02",
@@ -983,7 +983,7 @@
        },
        "source_lesson": {
         "id": "G2_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
+        "title": "Break apart numbers to 100",
         "url": "/lessons/g2-partition-numbers-to-100/",
         "slug": "g2-partition-numbers-to-100",
         "week": "W01",
@@ -1512,8 +1512,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
-       "prompt": "Partition 67 a different way.",
-       "form_prompt": "Partition 67 a different way. 67 = 50 + ___",
+       "prompt": "Break apart 67 a different way.",
+       "form_prompt": "Break apart 67 a different way. 67 = 50 + ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1524,8 +1524,8 @@
        "paper_answer": "17",
        "answer_full": "17",
        "points": 1,
-       "help": "Partition 67 a different way. What number is missing in 67 equals 50 plus box?",
-       "read_aloud": "Partition 67 a different way. What number is missing in 67 equals 50 plus box?",
+       "help": "Break apart 67 a different way. What number is missing in 67 equals 50 plus box?",
+       "read_aloud": "Break apart 67 a different way. What number is missing in 67 equals 50 plus box?",
        "model_boxes": false,
        "answer_line": "67 = 50 + ___",
        "scoring": "auto",
@@ -1534,7 +1534,7 @@
        "picture_ref": null,
        "source_lesson": {
         "id": "G2_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
+        "title": "Break apart numbers to 100",
         "url": "/lessons/g2-partition-numbers-to-100/",
         "slug": "g2-partition-numbers-to-100",
         "week": "W01",
@@ -6149,7 +6149,7 @@
       {
        "slug": "g1-interpret-pictograms-1-1",
        "id": "G1_Interpret_pictograms_1_1",
-       "title": "Interpret pictograms (1-1)"
+       "title": "Interpret picture graphs (1-1)"
       }
      ],
      "gate": {
@@ -6236,7 +6236,7 @@
        },
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
-        "title": "Interpret pictograms (1-1)",
+        "title": "Interpret picture graphs (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "slug": "g1-interpret-pictograms-1-1",
         "week": "W21",
@@ -6375,7 +6375,7 @@
       {
        "slug": "g1-draw-pictograms-1-1",
        "id": "G1_Draw_pictograms_1_1",
-       "title": "Draw pictograms (1-1)"
+       "title": "Draw picture graphs (1-1)"
       },
       {
        "slug": "g2-interpret-bar-charts",
@@ -6424,8 +6424,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Complete the pictogram. Use the numbers.",
-       "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Complete the picture graph. Use the numbers.",
+       "form_prompt": "Complete the picture graph. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -6436,8 +6436,8 @@
        "paper_answer": "cat 2, dog 3 circles",
        "answer_full": "cat 2, dog 3 circles",
        "points": 1,
-       "help": "Complete the pictogram. Use the numbers.",
-       "read_aloud": "Complete the pictogram. Use the numbers.",
+       "help": "Complete the picture graph. Use the numbers.",
+       "read_aloud": "Complete the picture graph. Use the numbers.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -6449,7 +6449,7 @@
        },
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
-        "title": "Draw pictograms (1-1)",
+        "title": "Draw picture graphs (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
         "slug": "g1-draw-pictograms-1-1",
         "week": "W22",
@@ -6832,7 +6832,7 @@
        "picture_ref": null,
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
-        "title": "Draw pictograms (1-1)",
+        "title": "Draw picture graphs (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
         "slug": "g1-draw-pictograms-1-1",
         "week": "W22",
@@ -7025,8 +7025,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Complete the pictogram. Use the tally chart.",
-       "form_prompt": "Complete the pictogram. Use the tally chart. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Complete the picture graph. Use the tally chart.",
+       "form_prompt": "Complete the picture graph. Use the tally chart. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -7037,8 +7037,8 @@
        "paper_answer": "pencil 3, eraser 5, ruler 4 circles",
        "answer_full": "pencil 3, eraser 5, ruler 4 circles",
        "points": 1,
-       "help": "Complete the pictogram. Use the tally chart.",
-       "read_aloud": "Complete the pictogram. Use the tally chart.",
+       "help": "Complete the picture graph. Use the tally chart.",
+       "read_aloud": "Complete the picture graph. Use the tally chart.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -7050,7 +7050,7 @@
        },
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
-        "title": "Draw pictograms (1-1)",
+        "title": "Draw picture graphs (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
         "slug": "g1-draw-pictograms-1-1",
         "week": "W22",
@@ -7391,7 +7391,7 @@
        },
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
-        "title": "Draw pictograms (1-1)",
+        "title": "Draw picture graphs (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
         "slug": "g1-draw-pictograms-1-1",
         "week": "W22",

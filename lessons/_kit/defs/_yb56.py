@@ -255,7 +255,7 @@ def move(pts, dx, dy):
 
 # ---------------------------------------------------------------- volume
 def layer_solid(l, w, h, s=30, col="A"):
-    """a cuboid built from unit cubes (every cube drawn)."""
+    """a rectangular prism built from unit cubes (every cube drawn)."""
     return nc(cubes([(0, 0, 0, l, w, h, col)], s=s))
 
 

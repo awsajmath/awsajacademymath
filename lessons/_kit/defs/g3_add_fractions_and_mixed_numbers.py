@@ -14,7 +14,7 @@ g3_convert_improper_fractions_to_mixed_numbers):
   STORY(*lines) a short story: each line a list of words and tokens (fractions stay stacked)
   SAYS(name, tokens)  a speech bubble with a name
   PW(whole, parts)    part-whole model
-  NL(d, lo, hi, ...)  a number line with jumps (one color per group), marks under ticks
+  NL(d, lo, hi, ...)  a number line with jumps (one color per group), marks under tick marks
   BARS(d, parts)      bars cut into d equal parts, colored by part, crossed-out parts
   wf / wm       fractions in words for answers and notes ("6 sevenths", "1 and 6 sevenths")"""
 import re
@@ -226,7 +226,7 @@ def PW(whole, parts, fs=34, r=None, gap=34):
 def NL(d, lo, hi, start=None, hops=(), marks=None, w=640, fs=42, back=False, dot=True):
     """number line from lo to hi (whole numbers), each whole cut into d equal steps.
     start: the step (from lo) where the jumps begin; hops: [(k, color, label token or None), ...] groups of k unit jumps
-    (forward, or back when back=True); marks: {step: token} under a tick (e.g. a mixed number)."""
+    (forward, or back when back=True); marks: {step: token} under a tick mark (e.g. a mixed number)."""
     steps = d * (hi - lo)
     x0 = 36
     X = lambda i: x0 + w * i / steps
@@ -344,7 +344,7 @@ L = dict(
              a="1 and 2 fifths"),
         dict(prompt="Add. Keep the whole. Add the sevenths.", svg=pic(BARS(7, [10, 3]), EQ(M(1, 3, 7), "+", (3, 7), "=", M(None, None, 7))), work="",
              a="1 and 6 sevenths"),
-        dict(wide=True, prompt="Start on the mixed number. Partition the fraction. Jump to the next whole, then jump again.",
+        dict(wide=True, prompt="Start on the mixed number. Break apart the fraction. Jump to the next whole, then jump again.",
              svg=side(NL(8, 2, 4, start=6, hops=[(2, ORANGE, (2, 8)), (3, GREEN, (3, 8))], marks={6: M(2, 6, 8)}, w=560),
                       EQ(M(2, 6, 8), "+", (5, 8), "=", M(None, None, 8))), work="",
              a="3 and 3 eighths (5 eighths = 2 eighths + 3 eighths)"),
@@ -355,10 +355,10 @@ L = dict(
         dict(prompt="Find the total. Circle the answer.",
              wide=True, svg=side(EQ(M(1, 1, 5), "+", (3, 5), "=", "?"), MC([M(1, 4, 5), (4, 5), M(1, 4, 10), M(2, 4, 5)], per=2)), work="",
              a="a) 1 and 4 fifths"),
-        dict(wide=True, prompt="Partition the fraction to jump to the next whole. Complete.",
+        dict(wide=True, prompt="Break apart the fraction to jump to the next whole. Complete.",
              svg=side(NL(7, 1, 3, start=4, hops=[(3, ORANGE, (None, 7)), (3, GREEN, (None, 7))], marks={4: M(1, 4, 7)}, w=560),
                       EQ(M(1, 4, 7), "+", (6, 7), "=", M(None, None, 7))), work="",
-             a="Partition 6 sevenths into 3 sevenths and 3 sevenths. The total is 2 and 3 sevenths."),
+             a="Break apart 6 sevenths into 3 sevenths and 3 sevenths. The total is 2 and 3 sevenths."),
         dict(prompt="Wafa adds. Is Wafa right? Explain why.",
              svg=side(SAYS("Wafa", [M(1, 4, 9), "+", (2, 9), "=", (7, 9)]), EQ(M(1, 4, 9), "+", (2, 9), "=", M(None, None, 9), fs=40)),
              work=yes_no() + fr("Wafa is not right because") + lines(1),
@@ -404,12 +404,12 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> in 1 and 3 sevenths the 1 is 1 whole, not part of the fraction. Do not leave 1 and 6 fifths: 6 fifths is 1 whole and 1 fifth, so the total is 2 and 1 fifth.</div>
 <h4>Key model</h4><p>Bars (one bar for each whole) and a number line that starts on the mixed number (best for crossing a whole).</p>
 <h4>Avoid</h4><p>Subtracting fractions and different denominators. They come later.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Partition a mixed number: 3 and 2 fifths = 3 + 2 fifths.</li><li>Add fractions with the same denominator: 2 fifths + 2 fifths = 4 fifths.</li><li>Improper fraction to mixed number: 7 fifths = 1 and 2 fifths.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot partition a mixed number into a whole number and a fraction, stop and run the WR instructional assistant pre-teach first. Every method here depends on it.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mixed number</b> = a whole number and a fraction</li><li><b>partition</b> = split into parts</li><li><b>improper fraction</b> = the numerator is equal to or greater than the denominator</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Break apart a mixed number: 3 and 2 fifths = 3 + 2 fifths.</li><li>Add fractions with the same denominator: 2 fifths + 2 fifths = 4 fifths.</li><li>Improper fraction to mixed number: 7 fifths = 1 and 2 fifths.</li></ul>
+<div class="dnm"><b>Gate:</b> if students cannot break apart a mixed number into a whole number and a fraction, stop and run the WR instructional assistant pre-teach first. Every method here depends on it.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mixed number</b> = a whole number and a fraction</li><li><b>break apart</b> = split into parts</li><li><b>improper fraction</b> = the numerator is equal to or greater than the denominator</li></ul>
 <h4>Teacher words</h4><ul><li>“Are the denominators the same? Why does that matter?”</li><li>“Keep the whole number. Now add only the fractions.”</li><li>“Start on the mixed number, then jump forward.”</li><li>“Do you have an improper fraction? Write it as a mixed number.”</li></ul>
 <h4>Routine</h4><p>Read, model, say the structure, solve, explain. Say “one and three sevenths”, not “one three sevenths”.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Add a fraction to a whole number (1 + 2 fifths).</li><li>Add a fraction to a mixed number without crossing a whole (bars).</li><li>Cross a whole on a number line: start on the mixed number; partition the fraction to make the next whole.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Add a fraction to a whole number (1 + 2 fifths).</li><li>Add a fraction to a mixed number without crossing a whole (bars).</li><li>Cross a whole on a number line: start on the mixed number; break apart the fraction to make the next whole.</li></ol>
 <h4>Watch for</h4><ul><li><b>Adding the whole number to the numerator:</b> “The 1 is 1 whole, not 1 tenth.”</li><li><b>Counting forward from 0:</b> “Start on the mixed number, then jump.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says “Keep the whole”; partner B adds the fractions; swap.</p>
 <h4>Watch for</h4><ul><li><b>Leaving an improper fraction:</b> “6 fifths is more than 1 whole: 1 and 1 fifth.”</li><li><b>Adding the denominators:</b> “The parts are still fifths.”</li></ul>
@@ -420,14 +420,14 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1 and 4 fifths + 3 fifths = 2 and 2 fifths. Shows: crossing a whole and regrouping.</li><li>2 and 3 tenths + 6 tenths = 2 and 9 tenths. Shows: adding to a mixed number, no crossing.</li></ul>
 <h4>Show call</h4><p>Wafa: 1 and 2 fifths + 1 fifth = 4 fifths. “What mistake has Wafa made?” (Wafa added the whole number to the numerator; the total is 1 and 3 fifths.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“The denominators are the same, so I add the numerators.” · “I can partition ___ into ___ and ___.”</p><h4>Support</h4><p>Fraction strips and a number line.</p>""",
+<h4>Sentence stems</h4><p>“The denominators are the same, so I add the numerators.” · “I can break apart ___ into ___ and ___.”</p><h4>Support</h4><p>Fraction strips and a number line.</p>""",
 }
 warm_text(L, "money (last term), multiply facts (fluency), column addition (last term), a 2-step problem (last month)")
 L["warm_guide"] = warm_guide("Play QR notes for box 1; a multiplication chart for box 2; grid paper for box 3; 3 cups of 8 counters for box 4.")
 L["learn_guide"] = _gd(intro="In this lesson we will add a fraction to a whole number or to a mixed number.",
                        point="Keep the whole; add only the fractions; regroup when the fractions make a whole. The denominator names the size of the parts, so it stays the same.",
-                       ell="Pre-teach 3 words only: mixed number, partition, improper fraction. Say “one and two sixths”: stress the word “and”.",
-                       student="“The denominators are the same, so I add the numerators.” · “I can partition ___ into ___ and ___.”",
+                       ell="Pre-teach 3 words only: mixed number, break apart, improper fraction. Say “one and two sixths”: stress the word “and”.",
+                       student="“The denominators are the same, so I add the numerators.” · “I can break apart ___ into ___ and ___.”",
                        tier2="Model before procedure: lay fraction strips so students see the whole stay and the fractions join. Keep the strips out all lesson.")
 
 for p, g in zip(L["prereq"], [
@@ -457,10 +457,10 @@ for p, g in zip(L["ido"], [
         ell="Point to the whole bar: “keep”; point to the sevenths: “add”. Choral: “Keep the whole. Add the fractions.”",
         tier2="Cover the whole bar with a card so only the sevenths show; add 3 + 3, then uncover the whole.",
         watch="Writing 4 sevenths or 6 fourteenths. Response: “Did the whole change? Are the parts still sevenths?”"),
-    _gd(point="Crossing a whole: start on 2 and 6 eighths. 2 more eighths make 3, so partition 5 eighths into 2 eighths and 3 eighths: 3 and 3 eighths.",
-        say="“2 more eighths make 3. Then 3 more.”", student="“I can partition 5 eighths into 2 eighths and 3 eighths.”",
+    _gd(point="Crossing a whole: start on 2 and 6 eighths. 2 more eighths make 3, so break apart 5 eighths into 2 eighths and 3 eighths: 3 and 3 eighths.",
+        say="“2 more eighths make 3. Then 3 more.”", student="“I can break apart 5 eighths into 2 eighths and 3 eighths.”",
         steps="1. Put a finger on 2 and 6 eighths. 2. Jump 2 eighths to 3 (orange). 3. Jump the last 3 eighths (green). 4. Write 3 and 3 eighths.",
-        ell="Pre-teach “partition” with a hand chop: split 5 eighths into two jumps. Students repeat the stem.",
+        ell="Pre-teach “break apart” with a hand chop: split 5 eighths into two jumps. Students repeat the stem.",
         tier2="Keep the number line visible; jump with a finger and say each eighth aloud.",
         watch="Leaving 2 and 11 eighths. Response: “11 eighths is more than 1 whole. Make the next whole first.”"),
 ]): p["guide"] = g
@@ -473,9 +473,9 @@ for p, g in zip(L["wedo"], [
         ell="Read the 4 choices aloud. Frame: “The answer is ___ because I kept the ___.”",
         tier2="Cross out the choices that lost the whole (b) or changed the denominator (c) first.",
         watch="Circling c (adding the denominators) or b (losing the whole). Response: “Are the parts still fifths? Where is the 1 whole?”"),
-    _gd(point="1 and 4 sevenths needs 3 sevenths to reach 2, so partition 6 sevenths into 3 sevenths and 3 sevenths: 2 and 3 sevenths.",
+    _gd(point="1 and 4 sevenths needs 3 sevenths to reach 2, so break apart 6 sevenths into 3 sevenths and 3 sevenths: 2 and 3 sevenths.",
         say="“How many sevenths to get to 2?”", steps="1. Count the jumps from 1 and 4 sevenths to 2: 3. 2. 6 sevenths = 3 sevenths + 3 sevenths. 3. Write 3 sevenths over each jump. 4. Jump 3 more past 2: 2 and 3 sevenths.",
-        ell="Frame on the board: “I can partition 6 sevenths into ___ and ___.” Partners say it before writing.",
+        ell="Frame on the board: “I can break apart 6 sevenths into ___ and ___.” Partners say it before writing.",
         tier2="Use bars: fill the second bar first, then put the sevenths that are left on the next bar.",
         watch="One big jump that miscounts across the whole. Response: “Stop at 2 first. How many jumps are left?”",
         stuck="Use the bars: fill the second bar first."),
@@ -511,10 +511,10 @@ for p, g in zip(L["youdo"], [
         ell="Point to “shade” and do the coloring gesture. Frame: “I shaded ___ bars and ___ eighths.”",
         tier2="Shade the 2 full bars with the student first.",
         watch="Shading 4 parts in each bar. Response: “2 means 2 whole bars. Color every part of them.”"),
-    _gd(point="★★★ Jump to 2 first: 1 and 7 ninths needs 2 ninths. Partition 5 ninths into 2 ninths and 3 ninths: 2 and 3 ninths.",
+    _gd(point="★★★ Jump to 2 first: 1 and 7 ninths needs 2 ninths. Break apart 5 ninths into 2 ninths and 3 ninths: 2 and 3 ninths.",
         steps="1. Put a finger on 1 and 7 ninths. 2. Jump 2 ninths to 2. 3. Jump the last 3 ninths. 4. Write 2 ninths and 3 ninths over the jumps. 5. Write 2 and 3 ninths.",
         tell="“Start on 1 and 7 ninths, not on 1. Stop at 2, then keep jumping.”",
-        ell="Frame: “I can partition 5 ninths into ___ and ___.” Say it to a partner first.",
+        ell="Frame: “I can break apart 5 ninths into ___ and ___.” Say it to a partner first.",
         tier2="Draw each jump as an arc and count the arcs aloud; stop at 5.",
         watch="Starting at 0 or at 1. Response: “Put your finger on 1 and 7 ninths first. Jump from there.”", reveals="Starts on the mixed number and regroups."),
     _gd(point="★★ Multiple choice: 3 sixths + 5 sixths = 8 sixths = 1 and 2 sixths, so 4 + 1 and 2 sixths = 5 and 2 sixths (b).",
@@ -547,7 +547,7 @@ for p, g in zip(L["exit"], [
         reveals="Keeps the whole number."),
     _gd(point="Cross a whole: 1 and 4 fifths + 1 fifth = 2, then 2 fifths more: 2 and 2 fifths.",
         ell="Read the problem aloud once. Students may say “Start on 1 and 4 fifths” in their head.",
-        tier2="Allow a number line or fraction strips. Do not prompt the partition.",
+        tier2="Allow a number line or fraction strips. Do not prompt the way to break apart.",
         watch="Writing 1 and 7 fifths. Note it; that student needs the regrouping step again.",
         reveals="Crosses a whole and regroups."),
 ]): p["guide"] = g
@@ -557,7 +557,7 @@ add_intros(L,
     ido=["In this problem we add a whole number and a fraction.", "In this problem we add a fraction to a mixed number.",
          "In this problem we jump to the next whole on a number line."],
     wedo=["In this problem we add to a mixed number with 3 wholes.", "In this problem we choose the right total.",
-          "In this problem we partition a fraction to jump to the next whole.", "In this problem we check Wafa's answer and explain why."],
+          "In this problem we break apart a fraction to jump to the next whole.", "In this problem we check Wafa's answer and explain why."],
     youdo=["In this problem we keep the whole and add the eighths.", "In this problem we add a whole number and a fraction.",
            "In this problem we check if each equation is true.", "In this problem we shade the bars and add.",
            "In this problem we jump to 2 on the number line.", "In this problem we choose the right total.",

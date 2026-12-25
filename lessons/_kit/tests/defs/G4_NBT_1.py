@@ -11,7 +11,7 @@ U = dict(
         dict(id="S2", name="Value of a digit; 10 times and one tenth", steps=["Powers of 10",
              "Place value: 10 times and one tenth of a digit's value"], ccss="4.NBT.A.1", type="circle letter",
              exam=["G4 NBT Q2"], anchor=True),
-        dict(id="S3", name="Expanded form and number names", steps=["Partition numbers to 1,000,000", "Read and write numbers to 1,000,000"],
+        dict(id="S3", name="Expanded form and number names", steps=["Break apart numbers to 1,000,000", "Read and write numbers to 1,000,000"],
              ccss="4.NBT.A.2", type="write forms", exam=["G4 NBT Q3"]),
         dict(id="S4", name="10 / 100 / 1,000 / 10,000 / 100,000 more or less",
              steps=["10 / 100 / 1,000 / 10,000 / 100,000 more or less"], ccss="4.NBT.A.2", type="fill blank"),
@@ -46,7 +46,7 @@ U["pre"] = [
     I("S5", "new", "Write &lt;, &gt; or =.", work=big("438,207 ", BS("&gt;"), " 437,207")),
     I("S7", "new", "Round 362,718 to the nearest 1,000.", work=frame(B("363,000")), wrong=[("362,000", "rounded down")]),
     I("S8", "new", "Write the number at the arrow.", svg=NLM(700000), work=frame(B("700,000")), wide=True,
-      wrong=[("7", "counted the ticks"), ("70,000", "one place off")]),
+      wrong=[("7", "counted the tick marks"), ("70,000", "one place off")]),
     I("S6", "new", "Write in order. Start with the smallest.", svg=numbers_row([74311, 74131, 71431], fs=34),
       work=frame(B("71,431")) + frame(B("74,131")) + frame(B("74,311")), wide=True),
 ]

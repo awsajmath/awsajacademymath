@@ -1,9 +1,9 @@
 """PK4 · Composition of 6, 7 and 8 (Block 9).
-Sources: WRM Reception Spring Block 3 (6, 7, 8) Step 5: the teaching slides (place counters on the ladybird to match a
+Sources: WRM Reception Spring Block 3 (6, 7, 8) Step 5: the teaching slides (place counters on the ladybug to match a
 numeral card; "___ is a part and ___ is a part. The whole is ___." for 6 (3 and 3, 4 and 2), 8 (4 and 4, 5 and 3) and
-7 (5 and 2, 4 and 3); "Can you find another way?"; "What is the same? What is different?"; your turn: blank ladybird
+7 (5 and 2, 4 and 3); "Can you find another way?"; "What is the same? What is different?"; your turn: blank ladybug
 templates with 6, 7 or 8 spots, compare with a partner), the step page and its Guide D teaching guide. Redrawn; the
-ladybird is called a ladybug (US English)."""
+ladybug is called a ladybug (US English)."""
 from lessons import _gd
 from defs._pk_a import side, stack, numcard, numcards, grid_of, pos, one
 from defs._w07_k import _w
@@ -369,7 +369,7 @@ _P2 = "Reteach the prerequisite: part and whole. Cover one wing: a part. Sweep t
 _O = "Reteach the prerequisite: count on from a part. Hold up 5 fingers and count on to 7: 6, 7."
 _M = "Reteach the prerequisite: moving spots does not change the whole. Count 6 counters, move 1 across, count again: still 6."
 fill_teacher(L, {
-    "prereq": [(None, None), (None, "Reteach the prerequisite: see small groups. Flash a dice of 3 and a dice of 2. Say each one.")],
+    "prereq": [(None, None), (None, "Reteach the prerequisite: see small groups. Flash a die of 3 and a die of 2. Say each one.")],
     "ido": [(None, _P2), (None, _M)],
     "wedo": [(None, None), (None, _C), (None, _M), (None, _C), (None, _M)],
     "youdo": [(None, _C), (None, _C), (None, _C), (None, _O), (None, _O), (None, _M)],

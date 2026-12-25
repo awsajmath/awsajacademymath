@@ -60,9 +60,9 @@ L = dict(
              notes="Say DMSB together. At the end: '23 ÷ 6 = 3 r 5. Is 5 less than 6? Yes.' Answer 1,623 r 5. CHECK: 1,623 × 6 + 5."),
         dict(prompt="What is the greatest remainder you can have?", work=S("Dividing by 7: □", "Dividing by 4: □", "Dividing by 9: □"), a="6 · 3 · 8",
              notes="ASK: 'If the remainder was 7 when dividing by 7, what could we do?' (Make another group.) SAY: 'The greatest remainder is 1 less than the divisor.'"),
-        dict(prompt="254 students go on a trip. Each minibus holds 8 students. How many minibuses are needed?", svg=B("254", 8),
-             work=f'<p class="frame">{BOX} minibuses</p>', a="254 ÷ 8 = 31 r 6. 31 minibuses are full, 6 students are left, so 32 minibuses",
-             notes="Divide: 31 r 6. ASK: 'What does the 6 mean?' (6 students with no seat.) 'Can they stay at school?' (No: one more minibus.) Answer 32."),
+        dict(prompt="254 students go on a trip. Each van holds 8 students. How many vans are needed?", svg=B("254", 8),
+             work=f'<p class="frame">{BOX} vans</p>', a="254 ÷ 8 = 31 r 6. 31 vans are full, 6 students are left, so 32 vans",
+             notes="Divide: 31 r 6. ASK: 'What does the 6 mean?' (6 students with no seat.) 'Can they stay at school?' (No: one more van.) Answer 32."),
     ],
     youdo=[
         dict(stars=1, prompt="Ring groups of 4. Then complete.", svg=dotset(27, 8), work=f'<p class="frame">27 ÷ 4 = {BOX} r {BOX}</p>', a="27 ÷ 4 = 6 r 3"),
@@ -103,7 +103,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>17 sticks into triangles: 5 r 2.</li><li>6,253 ÷ 4: a remainder at the end.</li><li>Mo's 924 r 8: the remainder is too big.</li></ol>
 <h4>Watch for</h4><ul><li><b>Remainder too big:</b> “Can you make another group?”</li><li><b>Remainder written in the ones:</b> “The r goes after the answer.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says D and M, partner B says S and B. Both check the remainder.</p>
-<h4>Watch for</h4><ul><li><b>Says 31 minibuses:</b> “Where do the 6 students sit?”</li><li><b>Greatest remainder = divisor:</b> “A remainder of 7 makes another 7.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Says 31 vans:</b> “Where do the 6 students sit?”</li><li><b>Greatest remainder = divisor:</b> “A remainder of 7 makes another 7.”</li></ul>
 <h4>If stuck</h4><p>Counters: make groups of the divisor and look at what is left.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters, DMSB cards and multiplication charts on the tables (read the chart down the column).</p>
 <h4>Skip if overloaded</h4><p>Protect: short division with a remainder. Leave the ★★★ problems until two ★★ problems are correct.</p>""",
@@ -138,7 +138,7 @@ for p, g in zip(L["ido"], [
         watch="Writing 5 r 3. Response: “3 sticks make another triangle.”"),
     _gd(point="The remainder at the end.", say="“No next place, so it is the remainder.”",
         student="“6,253 divided by 4 is 1,563 remainder 1.”",
-        ell="Frame: “There is ___ left over.”", tier2="DMSB card: tick each step.",
+        ell="Frame: “There is ___ left over.”", tier2="DMSB card: check off each step.",
         steps="1. 6 ÷ 4 = 1 r 2. 2. 22 ÷ 4 = 5 r 2. 3. 25 ÷ 4 = 6 r 1. 4. 13 ÷ 4 = 3 r 1.",
         watch="Writing 15,631. Response: “The 1 is the remainder: write r 1.”"),
     _gd(point="Remainder too big (Mo).", say="“Can the remainder be 8 when we divide by 5?”",
@@ -157,8 +157,8 @@ for p, g in zip(L["wedo"], [
     _gd(point="Greatest remainder = divisor − 1.", say="“What if the remainder was 7?”", student="“The greatest remainder is 1 less than the divisor.”",
         ell="Frame: “When I divide by 7, the greatest remainder is ___.”", tier2="Counters: 7 left makes a group.",
         watch="Writing 7. Response: “7 makes another group of 7.”"),
-    _gd(point="Use the remainder in a story.", say="“What does the 6 mean?”", student="“We need 32 minibuses.”",
-        ell="Key words: each, needed. Frame: “___ students are left, so ___.”", tier2="Draw the last minibus.",
+    _gd(point="Use the remainder in a story.", say="“What does the 6 mean?”", student="“We need 32 vans.”",
+        ell="Key words: each, needed. Frame: “___ students are left, so ___.”", tier2="Draw the last van.",
         watch="Answering 31 or 31 r 6. Response: “Can the 6 students stay behind?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -191,7 +191,7 @@ for p, g in zip(L["youdo"], [
         tell="“What does the remainder mean here?”", ell="Key words: full packs, not packed.",
         tier2="Check: 1,080 × 6 + 5.", watch="Writing 18 r 5. Response: “What goes in the hundreds and ones?”",
         reveals="Interprets the remainder."),
-    _gd(point="★★★ Work backwards.", student="“303 divided by 7 is 43 remainder 2.”",
+    _gd(point="★★★ Work backward.", student="“303 divided by 7 is 43 remainder 2.”",
         steps="1. List multiples of 7 near 300: 301, 308, 315, 322. 2. Add 2. 3. Pick one from 300 to 330.",
         tell="“A multiple of 7, then add 2.”", ell="Frame: “___ divided by 7 is ___ remainder 2.”",
         tier2="Multiplication chart: 7 × 43 = 301.", watch="Choosing 302. Response: “Is 300 a multiple of 7?”",
@@ -235,7 +235,7 @@ intros(L,
     ido=["In this problem we make triangles with 17 sticks.", "In this problem we divide 6,253 by 4.",
          "In this problem we check Mo's remainder."],
     wedo=["In this problem we start with no groups in the thousands.", "In this problem we divide 9,743 by 6.",
-          "In this problem we find the greatest remainder.", "In this problem we find how many minibuses are needed."],
+          "In this problem we find the greatest remainder.", "In this problem we find how many vans are needed."],
     youdo=["In this problem we ring groups of 4.", "In this problem we divide 3,947 by 3.",
            "In this problem we divide 5,862 by 5.", "In this problem we divide 7,415 by 8.",
            "In this problem we find the answer that is wrong.", "In this problem we circle all the numbers with remainder 1.",
@@ -293,7 +293,7 @@ SUP = {
         dsup(9743, 6, 1623, 5, "“5 is less than 6, so it is the remainder.”"),
         sup(["Counters in groups of 7: with 6 left no new group; with 7 left a new group.", "Try groups of 4 and 9 the same way."], ["Draw dots; the most left over is 1 less than the group size."],
             "“The greatest remainder is 1 less than the divisor.”", [EG(13, 7), EG(17, 9)]),
-        sup(["Counters for students: groups of 8 for each minibus.", "31 full groups, 6 left: they need 1 more minibus."], ["Bar model: 254 in groups of 8."], "“Every student needs a seat.”",
+        sup(["Counters for students: groups of 8 for each van.", "31 full groups, 6 left: they need 1 more van."], ["Bar model: 254 in groups of 8."], "“Every student needs a seat.”",
             [{"k": "barmodel", "mode": "group", "total": 254, "each": 8, "groups": "?", "answer": 32}]),
     ],
     "youdo": [

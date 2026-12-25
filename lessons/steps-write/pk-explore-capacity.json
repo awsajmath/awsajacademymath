@@ -145,18 +145,18 @@
   }
  },
  "ido-0": {
-  "goal": "We find: how many stones the jug holds.",
+  "goal": "We find: how many stones the pitcher holds.",
   "steps": [
-   "Look at the top. The jug is full.",
+   "Look at the top. The pitcher is full.",
    "Count the stones. How many?",
-   "So the jug holds 3 stones."
+   "So the pitcher holds 3 stones."
   ],
-  "why": "The jug is full with 3 stones in it.",
+  "why": "The pitcher is full with 3 stones in it.",
   "say": [
    "Fill it up. Count.",
-   "The jug holds 3 stones."
+   "The pitcher holds 3 stones."
   ],
-  "answer": "The jug holds 3 stones.",
+  "answer": "The pitcher holds 3 stones.",
   "pic": {
    "fp": "vs2szu",
    "first": true,
@@ -169,18 +169,18 @@
   }
  },
  "ido-1": {
-  "goal": "We find: how many pine cones the jug holds.",
+  "goal": "We find: how many pine cones the pitcher holds.",
   "steps": [
-   "Look at the top. The jug is full.",
+   "Look at the top. The pitcher is full.",
    "Count the pine cones. How many?",
-   "So the jug holds 5 pine cones."
+   "So the pitcher holds 5 pine cones."
   ],
-  "why": "The jug is full with 5 pine cones in it.",
+  "why": "The pitcher is full with 5 pine cones in it.",
   "say": [
    "Fill it up. Count.",
-   "The jug holds 5 pine cones."
+   "The pitcher holds 5 pine cones."
   ],
-  "answer": "The jug holds 5 pine cones.",
+  "answer": "The pitcher holds 5 pine cones.",
   "pic": {
    "fp": "1c7ewk5",
    "first": true,
@@ -193,18 +193,18 @@
   }
  },
  "wedo-0": {
-  "goal": "We find: how many bricks the jug holds.",
+  "goal": "We find: how many bricks the pitcher holds.",
   "steps": [
-   "Look at the top. The jug is full.",
+   "Look at the top. The pitcher is full.",
    "Count the bricks. How many?",
-   "So the jug holds 3 bricks."
+   "So the pitcher holds 3 bricks."
   ],
-  "why": "The jug is full with 3 bricks in it.",
+  "why": "The pitcher is full with 3 bricks in it.",
   "say": [
    "Fill it up. Count.",
-   "The jug holds 3 bricks."
+   "The pitcher holds 3 bricks."
   ],
-  "answer": "The jug holds 3 bricks.",
+  "answer": "The pitcher holds 3 bricks.",
   "pic": {
    "fp": "vr8oe7",
    "first": true,
@@ -217,11 +217,11 @@
   }
  },
  "wedo-1": {
-  "goal": "We decide: if the jug is full.",
+  "goal": "We decide: if the pitcher is full.",
   "steps": [
-   "Look at the jug.",
+   "Look at the pitcher.",
    "Look at the top. Can more fit in?",
-   "So the jug is not full. Put in more."
+   "So the pitcher is not full. Put in more."
   ],
   "why": "Full means no more can fit in.",
   "say": [
@@ -229,7 +229,7 @@
    "More stones can fit.",
    "It is not full."
   ],
-  "answer": "No. The jug is not full. More stones can go in.",
+  "answer": "No. The pitcher is not full. More stones can go in.",
   "pic": {
    "fp": "1lfy10v",
    "first": true,
@@ -292,18 +292,18 @@
   }
  },
  "youdo-2": {
-  "goal": "We find: how to make the jug full.",
+  "goal": "We find: how to make the pitcher full.",
   "steps": [
-   "Look at the jug. Can more fit in?",
+   "Look at the pitcher. Can more fit in?",
    "Draw 1 more stone. Is it full?",
-   "So draw 1 more. Now the jug is full."
+   "So draw 1 more. Now the pitcher is full."
   ],
   "why": "Full means no more can fit in.",
   "say": [
    "Draw stones to the top.",
-   "Now the jug is full."
+   "Now the pitcher is full."
   ],
-  "answer": "The jug is full of stones.",
+  "answer": "The pitcher is full of stones.",
   "pic": {
    "fp": "106criu",
    "first": true,
@@ -345,18 +345,18 @@
   "note": "The number of stones will be different with a real cup. Any correct count is right."
  },
  "youdo-1": {
-  "goal": "We find: how many shells are in the jug.",
+  "goal": "We find: how many shells are in the pitcher.",
   "steps": [
-   "Look at the shells in the jug.",
+   "Look at the shells in the pitcher.",
    "Touch and count. How many?",
    "So there are 4 shells. Circle 4."
   ],
   "why": "The last number we say tells how many.",
   "say": [
    "1, 2, 3, 4.",
-   "The jug holds 4 shells."
+   "The pitcher holds 4 shells."
   ],
-  "answer": "There are 4 shells in the jug.",
+  "answer": "There are 4 shells in the pitcher.",
   "pic": {
    "fp": "120nxrf",
    "first": true,
@@ -369,19 +369,19 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: which jug holds more.",
+  "goal": "We find: which pitcher holds more.",
   "steps": [
-   "Look at the 2 jugs.",
-   "Count the stones. Which jug has more?",
-   "So the big jug holds more. Circle it."
+   "Look at the 2 pitchers.",
+   "Count the stones. Which pitcher has more?",
+   "So the big pitcher holds more. Circle it."
   ],
   "why": "6 stones is more than 2 stones.",
   "say": [
-   "The small jug holds 2.",
-   "The big jug holds 6.",
+   "The small pitcher holds 2.",
+   "The big pitcher holds 6.",
    "6 is more."
   ],
-  "answer": "The big jug holds more. It holds 6 stones.",
+  "answer": "The big pitcher holds more. It holds 6 stones.",
   "pic": {
    "fp": "19x4t7r",
    "first": true,

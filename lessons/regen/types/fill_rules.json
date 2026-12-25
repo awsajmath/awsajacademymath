@@ -10,7 +10,7 @@
  {"type": "fl_table", "match": "^Fill in the table\\. \\|$", "grades": "K", "answer": "^[2-4]\\d and [2-5]\\d$", "params": {"rows": 1, "blank": "both", "tier": 3}, "nparam": "x"},
  {"type": "fl_track", "match": "^1 less each time\\. Write the numbers\\. \\|$", "grades": "K", "answer": "^[1-8], ", "params": {"step": 1, "dir": "back", "pat": "GG_G__", "q": "less", "tier": 0}, "nparam": "x"},
  {"type": "fl_track", "match": "^Fill in the track\\. \\|$", "grades": "K", "answer": "^1\\d and 1\\d$", "params": {"step": 1, "dir": "on", "pat": "GG__G", "q": "fill", "tier": 1}, "nparam": "x"},
- {"type": "fl_track", "match": "^This track counts backwards\\. Complete it\\. \\|$", "grades": "K", "answer": "^[2-4]\\d, ", "params": {"step": 1, "dir": "back", "pat": "___GG___", "q": "back", "tier": 2}, "nparam": "x"},
+ {"type": "fl_track", "match": "^This track counts backward\\. Complete it\\. \\|$", "grades": "K", "answer": "^[2-4]\\d, ", "params": {"step": 1, "dir": "back", "pat": "___GG___", "q": "back", "tier": 2}, "nparam": "x"},
  {"type": "fl_track", "match": "^Count in tens\\. Complete the track\\. \\|$", "grades": "K", "answer": "^[1-4]0, [2-5]0$", "params": {"step": 10, "dir": "on", "pat": "G_G_G", "q": "tens", "tier": 0}, "nparam": "x"},
  {"type": "fl_track", "match": "^1\\. Complete the number track\\. 2\\. Say: “The number after [4-8]9 is ___\\.” \\|$", "grades": "K", "params": {"step": 1, "dir": "on", "pat": "GG_____", "q": "say", "sayw": "after", "tier": 3}, "nparam": "x"},
  {"type": "fl_track", "match": "^1\\. Complete the number track\\. 2\\. Say: “The number after 99 is ___\\.” \\|$", "grades": "K", "params": {"step": 1, "dir": "on", "pat": "GG_____", "q": "say", "sayw": "after", "tier": 4}, "nparam": "x"},

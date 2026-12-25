@@ -19,13 +19,13 @@ BANK = {
     "Use a place value chart": [
         Q("1.NBT.B.2", "What number is shown?", svg=pvchart("72", ["T", "O"], cw=90), work=frame(B(72)), wrong=[("27", "read the ones first")]),
     ],
-    "Partition numbers to 100": [
+    "Break apart numbers to 100": [
         Q("1.NBT.B.2", "Fill in.", work=frame("64 = ", B(60), " + ", B(4)), wrong=[("6 + 4", "wrote the digit, not the value of the tens")]),
     ],
     "Write numbers to 100 in words": [
         Q("1.NBT.A.1", "Write the number.", work=frame("eighty-three = ", B(83)), wrong=[("803", "wrote 80 and 3 side by side")]),
     ],
-    "Flexibly partition numbers to 100": [
+    "Break apart numbers to 100 in different ways": [
         Q("1.NBT.B.2", "Fill in.", work=frame("73 = 60 + ", B(13)), wrong=[("3", "used 70 + 3, not 60")]),
     ],
     "Write numbers to 100 in expanded form": [

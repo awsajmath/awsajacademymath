@@ -487,7 +487,7 @@
   ],
   "why": "First find what is poured. Then take it away from the start.",
   "say": [
-   "3 jugs take 9 fourths.",
+   "3 pitchers take 9 fourths.",
    "That is 2 and 1 fourth liters.",
    "1 and 3 fourths liters are left."
   ],
@@ -495,19 +495,19 @@
   "pic": {
    "fp": "fgk1b6",
    "make": [
-    ["Fill 4 jugs with water. Each jug has 1 liter. This is Talal's juice.", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}]}],
-    ["Take a new jug. Pour 3/4 of a liter from the first jug into it. How much is left in the first jug?", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "?"}, {"max": 1, "step": 0.25, "lev": 0.75, "unit": "L", "lab": 1, "t": "new jug: 3/4 L"}]}],
+    ["Fill 4 pitchers with water. Each pitcher has 1 liter. This is Talal's juice.", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}]}],
+    ["Take a new pitcher. Pour 3/4 of a liter from the first pitcher into it. How much is left in the first pitcher?", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "?"}, {"max": 1, "step": 0.25, "lev": 0.75, "unit": "L", "lab": 1, "t": "new pitcher: 3/4 L"}]}],
     ["1/4 of a liter is left in it. Pour 3/4 of a liter 2 more times. Then count what is left.", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "1/4 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}]}]
    ],
    "see": [
-    ["Read the story two times. Circle 4 liters, 3/4 and 3 jugs. Each bar is 1 liter.", {"k": "own"}],
-    ["First find how much Talal pours. 3 jugs of 3/4. 3 + 3 + 3 = ? fourths", [{"k": "own", "h": 150}, {"k": "frac", "items": [[3, 4, "jug 1", "g"], [3, 4, "jug 2", "g"], [3, 4, "jug 3", "g"]]}]],
+    ["Read the story two times. Circle 4 liters, 3/4 and 3 pitchers. Each bar is 1 liter.", {"k": "own"}],
+    ["First find how much Talal pours. 3 pitchers of 3/4. 3 + 3 + 3 = ? fourths", [{"k": "own", "h": 150}, {"k": "frac", "items": [[3, 4, "pitcher 1", "g"], [3, 4, "pitcher 2", "g"], [3, 4, "pitcher 3", "g"]]}]],
     ["3 + 3 + 3 = 9. Talal pours 9/4. How many whole liters are in 9/4?", [{"k": "own", "h": 150}, {"k": "frac", "items": [[9, 4, "9/4", "g"]]}]],
     ["4/4 make 1 liter. 9/4 is 2 liters and 1/4. Talal pours 2 1/4 liters.", [{"k": "own", "h": 150}, {"k": "frac", "items": [[9, 4, "2 1/4", "g"]]}]],
     ["So take 2 1/4 liters away from the 4 liters. Write how many liters are left.", [{"k": "own", "h": 190}, {"k": "frac", "items": [[9, 4, "2 1/4", "g"]]}]]
    ],
    "write": [
-    [{"k": "own", "h": 150}, {"k": "frac", "items": [[3, 4, "jug 1", "g"], [3, 4, "jug 2", "g"], [3, 4, "jug 3", "g"]]}],
+    [{"k": "own", "h": 150}, {"k": "frac", "items": [[3, 4, "pitcher 1", "g"], [3, 4, "pitcher 2", "g"], [3, 4, "pitcher 3", "g"]]}],
     [{"k": "own", "h": 150}, {"k": "frac", "items": [[9, 4, "2 1/4", "g"]]}],
     [{"k": "frac", "items": [[16, 4, "4 liters", "b"]], "x": [0, 8]}, {"k": "gk", "p": [["eq", "4 − 2 = 2", 34]]}],
     [{"k": "frac", "items": [[16, 4, "4 liters", "b"]], "x": [0, 9]}, {"k": "gk", "p": [["eq", "4 − 2 1/4 = {b:1 3/4} liters", 34]]}]

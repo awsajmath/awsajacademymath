@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is 2,313 × 30?",
    "look_for": {
     "right": "5: 4,626 · 6: 69,390 · 7: 60,000",

@@ -58,7 +58,7 @@
       {
        "slug": "g4-read-and-interpret-timetables",
        "id": "G4_Read_and_interpret_timetables",
-       "title": "Read and interpret timetables"
+       "title": "Read and interpret schedules"
       }
      ],
      "gate": {
@@ -395,7 +395,7 @@
        },
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "slug": "g4-read-and-interpret-timetables",
         "week": "Week 1",
@@ -443,7 +443,7 @@
        },
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
+        "title": "Read and interpret schedules",
         "url": "/lessons/g4-read-and-interpret-timetables/",
         "slug": "g4-read-and-interpret-timetables",
         "week": "Week 1",

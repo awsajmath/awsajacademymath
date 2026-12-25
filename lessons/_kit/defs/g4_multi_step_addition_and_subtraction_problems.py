@@ -241,7 +241,7 @@ finish(L, {
           ["6,484 − 1,200 = 5,284.", "5,284 ÷ 2 = 2,642.", "2,642 + 1,200 = 3,842."],
           "Frame: “The numbers are ___ and ___.”", "Two strips, one longer by 1,200.",
           "Halving 6,484. Response: “Take off the extra first.”", tell="“Take off the difference first.”",
-          tools=[CM(2642, 3842, "A", "B")], reveals="Uses the bar to work backwards."),
+          tools=[CM(2642, 3842, "A", "B")], reveals="Uses the bar to work backward."),
     ],
     "exit": [
         N("In this problem we find Huda's laps altogether.", "Tuesday is hidden: 53. Then 98.", ["Tuesday: 45 + 8 = 53.", "Altogether: 45 + 53 = 98."],

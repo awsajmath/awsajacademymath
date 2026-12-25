@@ -1,6 +1,6 @@
 """Kindergarten · Find a quarter of an object or a shape.
 Sources: WRM Y1 Summer Block 2 (Fractions) Step 6 teaching slides, worksheet (color a quarter of each shape; split a
-pizza, a dice and a book into quarters; show a quarter in 4 ways; draw the whole from a quarter), TA pre-teach, answers
+pizza, a die and a book into quarters; show a quarter in 4 ways; draw the whole from a quarter), TA pre-teach, answers
 and its Guide D teaching guide (Curriculum Hub). Support-block lesson: a quarter is 1 of 4 equal parts; split the whole
 into 4 equal parts and color 1. No ¼ symbol and no quarter of a quantity yet. Pictures are our own: big plain shapes
 and foods to split, shapes in 4 equal (and unequal) parts. Year build yb33."""

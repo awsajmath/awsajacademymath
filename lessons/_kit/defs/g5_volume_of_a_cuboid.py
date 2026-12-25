@@ -1,7 +1,7 @@
-"""G5 · Volume of a cuboid. Lesson (G5 W23), CCSS 5.MD.C.5.
+"""G5 · Volume of a rectangular prism. Lesson (G5 W23), CCSS 5.MD.C.5.
 Sources: WRM Y6 Spring Block 5 (Area, perimeter and volume) Step 8 teaching slides, worksheet, TA pre-teach, answers,
-true or false and its Guide D teaching guide (Curriculum Hub). Pictures are our own: cuboids (rectangular prisms) of
-unit cubes and labelled cuboids. CCSS test formats added: give one set of lengths for a given volume (48 cubic inches),
+true or false and its Guide D teaching guide (Curriculum Hub). Pictures are our own: rectangular prisms (rectangular prisms) of
+unit cubes and labelled rectangular prisms. CCSS test formats added: give one set of lengths for a given volume (48 cubic inches),
 and a volume word problem with no picture (a classroom). Year build yb54 (24 Nov)."""
 from lessons import yes_no, lines
 from defs._yb54 import (cuboid, box, fr, frs, big, calc, Wm, vis, W, choices, tf_rows, big_boxes, finish,
@@ -75,7 +75,7 @@ L = dict(
 L["ido"][2].pop("svg")
 L["student_intro"] = "In this lesson we will find the volume of a cuboid. We multiply length × width × height."
 
-L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 5 · Step 8 · Volume of a cuboid"
+L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 5 · Step 8 · Volume of a rectangular prism"
 L["guide_url"] = "https://drive.google.com/file/d/1yzJyOFV0Fcg11E5doe7F414xiFllKpb7/view"
 L["guide"] = guide(
     one="The volume of a cuboid is the number of unit cubes that fill it; length × width is the cubes in 1 layer and the height is the number of layers, so “Volume = length × width × height”, in cm³.",
@@ -90,7 +90,7 @@ L["guide"] = guide(
     words=["“How many cubes in 1 layer? How do you know?”", "“How many layers?”", "“Which 3 lengths do we multiply?”", "“What is the unit?”"],
     routine="Find length, width and height; multiply 2 of them (1 layer), then the third; write the cubed unit.",
     route=["Recap: cubes in 1 layer × layers.", "Label the 3 lengths: length × width = 1 layer, height = layers.", "Use the formula on labeled cuboids.",
-           "Work backwards: volume ÷ 1 layer = height.", "Word problems with no picture: sketch the box."],
+           "Work backward: volume ÷ 1 layer = height.", "Word problems with no picture: sketch the box."],
     ido_watch=["<b>Adds the lengths:</b> “Volume is cubes. Is 1 layer 4 + 3 or 4 × 3?”", "<b>Writes cm²:</b> “3 lengths multiplied: cm × cm × cm = cm³.”"],
     talk="Partner A reads the 3 lengths. Partner B says “1 layer is ___. ___ layers. The volume is ___ cm³.” Swap.",
     wedo_watch=["<b>Agrees with Tariq:</b> “Build 1 layer: is it 12 cubes or 20?”", "<b>Circles only one:</b> “Circle all that apply. Check each one.”"],
@@ -201,7 +201,7 @@ VOLT = lambda l, w, h, u="cm³": {"k": "volume", "l": l, "w": w, "h": h, "unit":
 
 
 def VC(l, w, h, u="cm³", extra=None, tool=True):
-    """support: volume of an l by w by h cuboid by layers."""
+    """support: volume of an l by w by h rectangular prism by layers."""
     return _sup([f"Build 1 layer with cubes: {l} by {w} = {l * w} cubes.", f"Stack {h} layer{'s' if h > 1 else ''}: {l * w} × {h} = {l * w * h}.",
                  f"Each cube is 1 {u[:-1]}³, so the volume is {l * w * h} {u}."] + ([extra] if extra else []),
                 [f"Draw the bottom layer as a {l} by {w} array.", f"Write {h} layers: {l * w} + {l * w} ... or {l * w} × {h}."],

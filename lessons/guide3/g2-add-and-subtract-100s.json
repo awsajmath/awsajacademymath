@@ -17,7 +17,7 @@
   {"n": 15, "say": "The whole is 872 and one part is 572.", "ask": "What is the missing part?", "look_for": {"right": "300", "mistake": "Writes 3: gives the hundreds digit, not the number 300."}},
   {"n": 16, "say": "First find 731 − 300, then find what Tamim adds.", "ask": "How many did Tamim add to 231?", "look_for": {"right": "431 · 231 + 200 = 431 · Tamim added 200", "mistake": "Writes 431: gives Eman's number, not what Tamim added."}},
   {"n": 17, "say": "Let's check your You Do answers.", "ask": "How many did Tamim add?", "look_for": {"right": "1: 651 stickers · 2: 300 · 3: 431 · 231 + 200 = 431 · Tamim added 200", "mistake": "Writing 500: finding 731 − 231."}},
-  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 845 − 800?", "look_for": {"right": "762 · 45", "mistake": "Writes 045: keeps the 0 hundreds in front."}},
+  {"n": 18, "say": "Work alone, then check how you feel.", "ask": "What is 845 − 800?", "look_for": {"right": "762 · 45", "mistake": "Writes 045: keeps the 0 hundreds in front."}},
   {"n": 19, "say": "Cross out 4 hundred flats.", "ask": "What is 726 − 400?", "look_for": {"right": "326", "mistake": "Crossing out rods and getting 686."}},
   {"n": 20, "say": "4 hundreds plus 3 hundreds is 7 hundreds.", "ask": "What is 400 + 300?", "look_for": {"right": "700", "mistake": "Writing 7, not 700."}},
   {"n": 21, "say": "Look at the hundreds digit to find what changed.", "ask": "What is the missing number in 148 + ___ = 648?", "look_for": {"right": "500 · 200", "mistake": "Writes 5: gives the hundreds digit, not the number 500."}},

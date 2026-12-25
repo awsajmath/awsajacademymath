@@ -44,21 +44,21 @@
   {
    "id": "G5_Solve_problems_with_division-exit-2",
    "n": 2,
-   "prompt": "A coach seats 24 people. 768 people travel. How many coaches are needed?",
+   "prompt": "A bus seats 24 people. 768 people travel. How many buses are needed?",
    "kind": "text",
-   "answer_line": "768 ÷ 24 = ___\n___ coaches are needed.",
-   "read_aloud": "Say: \"A coach seats 24 people. 768 people travel. How many coaches are needed?\"",
+   "answer_line": "768 ÷ 24 = ___\n___ buses are needed.",
+   "read_aloud": "Say: \"A bus seats 24 people. 768 people travel. How many buses are needed?\"",
    "ccss": "5.NBT.B.6, 4.OA.A.3",
    "source_lesson": {
     "title": "Solve problems with division",
     "url": "lessons/g5-solve-problems-with-division/",
     "problem": "Exit 2"
    },
-   "answer": "32 coaches",
-   "answer_full": "32 coaches",
-   "work": "<p class=\"frame\">768 ÷ 24 = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> coaches are needed.</p>",
+   "answer": "32 buses",
+   "answer_full": "32 buses",
+   "work": "<p class=\"frame\">768 ÷ 24 = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> buses are needed.</p>",
    "teacher": {
-    "introduce": "In this problem we find how many coaches.",
+    "introduce": "In this problem we find how many buses.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud."
    }

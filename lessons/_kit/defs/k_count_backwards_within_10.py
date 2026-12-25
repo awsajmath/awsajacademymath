@@ -1,4 +1,4 @@
-"""Kindergarten · Count backwards within 10. Support block lesson (K W33).
+"""Kindergarten · Count backward within 10. Support block lesson (K W33).
 Sources: WRM Y1 Autumn Block 1 (Place value within 10) Step 8 teaching slides, worksheet, answers, true or false, TA
 pre-teach and its Guide D teaching guide (Curriculum Hub). Count back 1 each time with shrinking cube towers and number
 tracks; find the number that comes before; go all the way to 0 (do not stop at 1). Oral counting only: no subtraction
@@ -32,8 +32,8 @@ L = dict(
     id="K_Count_backwards_within_10", warm_h=30, check_h=48,
     tools=["numbertrack", "cube", "tenframe", "fingers"],
     grade="Kindergarten",
-    title="Count backwards within 10",
-    ican="I can count backwards from 10 to 0.",
+    title="Count backward within 10",
+    ican="I can count backward from 10 to 0.",
     ccss="",
     wrm="WRM Year 1 · Autumn Block 1 · Step 8",
     prereq=[
@@ -42,7 +42,7 @@ L = dict(
         dict(q=wq("Write the missing number.", TRK([1, 2, 3, None, 5])), a="4", slide="1, 2, 3, ___, 5"),
     ],
     intro=dict(
-        vocab=[("backwards", "counting down: 5, 4, 3"), ("before", "the number just in front: before 5 is 4"),
+        vocab=[("backward", "counting down: 5, 4, 3"), ("before", "the number just in front: before 5 is 4"),
                ("zero", "none left: 0")],
         svg=TOW(5, 4, 3, 2, 1),
         rule="Take 1 cube away each time. Say the number. 5, 4, 3, 2, 1, 0. Keep going to 0.",
@@ -78,19 +78,19 @@ L = dict(
         dict(wide=True, prompt="What comes before 8?", work=fr("Before 8 is {B}."), a="7"),
     ],
 )
-L["student_intro"] = "In this lesson we will count backwards. We count down 1 each time, all the way to 0."
+L["student_intro"] = "In this lesson we will count backward. We count down 1 each time, all the way to 0."
 
-L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 1 · Step 8 · Count backwards within 10"
+L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 1 · Step 8 · Count backward within 10"
 L["guide_url"] = "https://drive.google.com/file/d/1ERDzh5NpxqYidJVFpV7kughn7gKPhIjt/view"
 L["guide"] = guide(
-    one="Counting backwards says the numbers in reverse, 1 less each time, down to 0: “The number that comes before ___ is ___.”",
+    one="Counting backward says the numbers in reverse, 1 less each time, down to 0: “The number that comes before ___ is ___.”",
     dnm="go all the way to 0: before 1 is 0. The number before is 1 less, so the tower is 1 cube shorter.",
     model="Shrinking cube towers (take 1 off each time) beside a 0 to 10 number track.",
     avoid="The − sign and the word subtract (later). Stopping at 1.",
     strands=["counting (fluency)", "shape (last month)", "count in 5s (last week)", "addition (last term)"],
     checks=["After 8 is 9.", "Count 6 cubes.", "1, 2, 3, 4, 5."],
-    gate="if children cannot count forwards to 10, stay there. Point along the track together first.",
-    vocab=[("backwards", "counting down: 5, 4, 3"), ("before", "the number just in front: before 5 is 4"), ("zero", "none left: 0")],
+    gate="if children cannot count forward to 10, stay there. Point along the track together first.",
+    vocab=[("backward", "counting down: 5, 4, 3"), ("before", "the number just in front: before 5 is 4"), ("zero", "none left: 0")],
     words=["“Count back with me from 10.”", "“What comes before ___?”", "“What comes after 1 when we count back?”", "“How do you know?”"],
     routine="Point to the number, step back 1, say it; take 1 cube off the tower; say the stem.",
     route=["Chant back from 10 with towers: take 1 cube off each time.", "Count back on a number track.", "Find the number before: before 3, before 7.",
@@ -107,9 +107,9 @@ L["guide"] = guide(
     support="Cubes, a 0 to 10 number track, ten frames.",
 )
 finish_warm(L, WARM4, "Touch each counter; trace the triangle; count in 5s on fingers; count on 2 from 3 with counters.")
-L["learn_guide"] = gd(intro="In this part we learn 3 words: backwards, before and zero.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: backward, before and zero.",
                       point="Each tower is 1 cube shorter, so each number is 1 less: 5, 4, 3, 2, 1. When no cubes are left we say 0.",
-                      ell="Take 1 cube off and say the number. Students echo. Point down for “backwards”.",
+                      ell="Take 1 cube off and say the number. Students echo. Point down for “backward”.",
                       student="“5, 4, 3, 2, 1, 0.” Choral, partner, alone.",
                       tier2="Each child has a tower of 5 cubes. Take 1 off at a time and say the number.",
                       watch="Children who count up. Response: “The tower gets shorter. The numbers get smaller.”")

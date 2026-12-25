@@ -366,7 +366,7 @@ for sec, lst in TOOLS.items():
 def M(obj, n, unit="cubes"):
     one = unit[:-1]
     return S([f"Put a real {obj} on the table.", f"Put the first {one} level with its end.", f"Lay {unit} end to end, no gaps. Count: {n}."],
-             [f"Draw the {obj}.", f"Draw {n} {unit} under it, touching.", "Tick each one as you count."],
+             [f"Draw the {obj}.", f"Draw {n} {unit} under it, touching.", "Check off each one as you count."],
              f"“The {unit} cover the {obj} with no gaps, so the {obj} is {n} {unit} long.”", None)
 
 
@@ -380,7 +380,7 @@ def add_support(L, cards):
 
 add_support(L, {
     "prereq": [
-        S(["Give 6 real cubes in a row.", "Move each cube as you count: 1 to 6."], ["Draw 6 squares.", "Tick each one as you count."], "“Touch each cube once. The last number is 6.”", None),
+        S(["Give 6 real cubes in a row.", "Move each cube as you count: 1 to 6."], ["Draw 6 squares.", "Check off each one as you count."], "“Touch each cube once. The last number is 6.”", None),
         S(["Lay 2 paper strips like the ribbons.", "Line up the left ends.", "The one that sticks out is longer."], ["Draw 2 lines from one start line.", "Ring the one that goes further."],
           "“Same start. The longer one goes further.”", None),
         S(["Build towers of 3 and 6 cubes.", "Stand them on the table side by side.", "The top that is higher is taller."], ["Draw 2 towers on one line.", "Ring the higher top."],

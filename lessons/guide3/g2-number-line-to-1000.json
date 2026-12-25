@@ -19,7 +19,7 @@
   {"n": 17, "say": "Each interval from 100 to 200 is worth 10.", "ask": "What are the missing numbers?", "look_for": {"right": "130 and 180", "mistake": "Writes 300 and 800: counts each mark as 100, not 10."}},
   {"n": 18, "say": "Share the gap by the number of intervals.", "ask": "What is each interval worth?", "look_for": {"right": "10", "mistake": "Writes 100: takes the jump from 400 to 500 as one interval."}},
   {"n": 19, "say": "Let's check your You Do answers.", "ask": "What is each interval worth in problem 2?", "look_for": {"right": "1: 200, 500, 800 · 2: 130 and 180 · 3: 10", "mistake": "Writes 300 and 800 for 2: counts each mark as 100, not 10."}},
-  {"n": 20, "say": "Work alone, then tick how you feel.", "ask": "What is each interval worth?", "look_for": {"right": "1: 100 · 2: 300", "mistake": "Writes 10 for 1: counts the marks, not 1,000 ÷ 10."}},
+  {"n": 20, "say": "Work alone, then check how you feel.", "ask": "What is each interval worth?", "look_for": {"right": "1: 100 · 2: 300", "mistake": "Writes 10 for 1: counts the marks, not 1,000 ÷ 10."}},
   {"n": 21, "say": "Find what each interval is worth, then count from 0.", "ask": "Where does the arrow go?", "look_for": {"right": "An arrow at the 7th mark", "mistake": "Counting 0 as 100 and using the 8th mark."}},
   {"n": 22, "say": "Find the number in the middle of the two ends.", "ask": "What number is halfway?", "look_for": {"right": "500", "mistake": "Writes 400: counts one jump from 300, not to the middle."}},
   {"n": 23, "say": "Find the middle mark between the two hundreds.", "ask": "What number is halfway?", "look_for": {"right": "350", "mistake": "Writes 305: adds 5, not half of 100."}},

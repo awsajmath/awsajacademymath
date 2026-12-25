@@ -136,7 +136,7 @@
    "The can has a curved side.",
    "The box is all flat."
   ],
-  "answer": "The cuboid (the box shape) has only flat faces.",
+  "answer": "The rectangular prism (the box shape) has only flat faces.",
   "pic": {
    "fp": "1gglux4",
    "first": true,
@@ -267,7 +267,7 @@
    "It has a flat bottom.",
    "The box is best."
   ],
-  "answer": "The cuboid is best for the bottom. \"I have chosen this shape because it has a flat top and bottom.\"",
+  "answer": "The rectangular prism is best for the bottom. \"I have chosen this shape because it has a flat top and bottom.\"",
   "pic": {
    "fp": "w6m9h1",
    "first": true,
@@ -367,7 +367,7 @@
    "The cube stacks.",
    "The box stacks."
   ],
-  "answer": "The sphere rolls. The cube and the cuboid stack.",
+  "answer": "The sphere rolls. The cube and the rectangular prism stack.",
   "pic": {
    "fp": "pqkz0l",
    "first": true,
@@ -403,7 +403,7 @@
     {"k": "own", "marks": [["path", "M184 8h80a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-80a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "b"]], "crop": [-10, -10, 628.0, 148.0]}
    ]
   },
-  "note": "The cuboid is right too. The sphere rolls off; the cone only works on top."
+  "note": "The rectangular prism is right too. The sphere rolls off; the cone only works on top."
  },
  "youdo-3": {
   "goal": "We find: a tower of shapes that stack.",
@@ -419,7 +419,7 @@
    "A cube on it.",
    "A cone on top."
   ],
-  "answer": "A tower of a cuboid, a cube and a cone on top.",
+  "answer": "A tower of a rectangular prism, a cube and a cone on top.",
   "pic": {
    "fp": "thshwv",
    "first": true,
@@ -431,7 +431,7 @@
     {"k": "own", "marks": [["paint", "M90.0 320.0L280.0 320.0L280.0 410.0L90.0 410.0Z", "o", 1], ["paint", "M90.0 320.0L140.0 290.0L330.0 290.0L280.0 320.0Z", "o"], ["paint", "M280.0 320.0L330.0 290.0L330.0 380.0L280.0 410.0Z", "o", 1], ["paint", "M135.0 210.0L245.0 210.0L245.0 320.0L135.0 320.0Z", "b", 1], ["paint", "M135.0 210.0L175.0 186.0L285.0 186.0L245.0 210.0Z", "b"], ["paint", "M245.0 210.0L285.0 186.0L285.0 296.0L245.0 320.0Z", "b", 1], ["paint", "M200 50L142 178A58 17 0 0 0 258 178Z", "g", 1]], "crop": [-10, -10, 428.0, 468.0]}
    ]
   },
-  "note": "Any tower of cubes or cuboids is right; a cone or a pyramid only on top."
+  "note": "Any tower of cubes or rectangular prisms is right; a cone or a pyramid only on top."
  },
  "youdo-4": {
   "goal": "We find: the best shape for the bottom of a tower.",

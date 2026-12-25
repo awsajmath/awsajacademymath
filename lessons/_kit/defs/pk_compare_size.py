@@ -259,7 +259,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Count: 1, 2.", "Say 2."],
           point="One number for each finger. The last number is how many: 2.", ell="Frame: “There are 2 fingers.”", tier2="Show 2 fingers and count them together.",
           watch="Saying 3. Response: “Touch each finger once.”", tools=[{"k": "fingers", "n": 2, "hide": True}],
-          support=_S(["Hold up 2 fingers.", "Touch each one and count: 1, 2."], ["Draw 2 dots.", "Tick each dot as you count."],
+          support=_S(["Hold up 2 fingers.", "Touch each one and count: 1, 2."], ["Draw 2 dots.", "Check off each dot as you count."],
                      "“The last number tells how many: 2.”", [{"k": "fingers", "n": 2}, {"k": "dotcards", "n": 2}])),
     _gd26(intro="In this box we find the one that is the same.", steps=["Look at the star at the top.", "Look at the 3 pictures.", "Circle the star."],
           point="The same means it looks just like it: same shape, same kind.", ell="Frame: “This is the same. It is a star.”", tier2="Hold up a real star shape to match.",

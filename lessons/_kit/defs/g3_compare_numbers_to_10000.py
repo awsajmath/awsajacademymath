@@ -106,7 +106,7 @@ L["guide"] = guide(
                "<b>Mixes up &lt; and &gt;:</b> “The open side faces the greater number.”"],
     talk="Partner A says the thousands, partner B the next place; swap until the digits are different. Both say the stem.",
     wedo_watch=["<b>4,499 circled as greater than 4,500:</b> “Same thousands. Look at the hundreds: 4 and 5.”",
-                "<b>Reads the phrase backwards:</b> read the whole sentence aloud, left to right."],
+                "<b>Reads the phrase backward:</b> read the whole sentence aloud, left to right."],
     stuck="Build both numbers with place value counters, one row each, and compare column by column.",
     indep="Check every student's first ★ problem within 2 minutes. Place value charts and counters on the tables.",
     skip="Protect: line up, start at the thousands, write the sign. Leave the ★★★ missing digit and digit card problems until 3 compares are correct.",

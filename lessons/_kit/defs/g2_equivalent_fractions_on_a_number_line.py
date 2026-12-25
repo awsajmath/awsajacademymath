@@ -19,9 +19,9 @@ FNT = 'font-family="Andika, sans-serif"'
 
 def lines(ds, w=340, fs=None, ring=(), boxes=None, hide=None, gap=None, lens=None, x0=24):
     """Number lines from 0 to 1 stacked one under another, all the same length (w) with 0 and 1 lined up.
-    ds: the denominator of each line (top first). Every tick is labeled below as a stacked fraction; 0 and 1 are
+    ds: the denominator of each line (top first). Every tick mark is labeled below as a stacked fraction; 0 and 1 are
     whole numbers. ring: fractions (n, d) to mark with an orange dashed line straight down through every line.
-    boxes: {row: {tick, ...}} write-in boxes instead of labels. hide: {row: {tick, ...}} no label.
+    boxes: {row: {check, ...}} write-in boxes instead of labels. hide: {row: {check, ...}} no label.
     lens: a different length for each line (a WRONG drawing, for a mistake problem)."""
     boxes, hide = boxes or {}, hide or {}
     fs = fs or {12: 18, 10: 21, 9: 22, 8: 24}.get(max(ds), 26)

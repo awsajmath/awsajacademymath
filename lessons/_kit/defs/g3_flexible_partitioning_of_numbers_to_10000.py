@@ -1,6 +1,6 @@
-"""G3 · Flexible partitioning of numbers to 10,000. Year build yb61 (G3 W30).
+"""G3 · Break apart numbers to 10,000 in different ways. Year build yb61 (G3 W30).
 Sources: WRM Y4 Autumn Block 1 Step 7 teaching slides, worksheet, TA pre-teach, TA worksheet, answers, true or false
-and its Guide D teaching guide (Curriculum Hub). The same number partitioned in more than one way by exchanging
+and its Guide D teaching guide (Curriculum Hub). The same number broken apart in more than one way by exchanging
 (1 thousand for 10 hundreds, 1 hundred for 10 tens); the parts still total the number. Pictures are our own:
 place value counters on a Th | H | T | O chart that holds more than 9 in a column (exchanged numbers) and part-whole
 models with non-standard parts. CCSS test formats: circle all, true / false equations, compare with <, > or =, explain."""
@@ -28,8 +28,8 @@ L = dict(
     id="G3_Flexible_partitioning_of_numbers_to_10000", warm_h=30, check_h=46,
     tools=["pvchart", "pv100", "pv10", "partwhole", "flat"],
     grade="Grade 3",
-    title="Flexible partitioning of numbers to 10,000",
-    ican="I can partition a 4-digit number in more than one way.",
+    title="Break apart numbers to 10,000 in different ways",
+    ican="I can break apart a 4-digit number in more than one way.",
     ccss="4.NBT.A.2",
     wrm="WRM Year 4 · Autumn Block 1 · Step 7",
     prereq=[
@@ -69,7 +69,7 @@ L = dict(
              a="46 hundreds, 4,000 + 600, 3 thousands and 16 hundreds (460 ones is only 460)"),
         dict(stars=2, wide=True, prompt="Circle True or False for each one.",
              work=tf_rows("20 hundreds = 2,000", "32 tens = 32", "7,500 = 6,000 + 1,500"), a="True. False (32 tens = 320). True."),
-        dict(stars=3, wide=True, prompt="Partition 3,472 in 2 new ways.", work=frs("3,472 = {B} + {B} + {B}", "3,472 = {B} + {B} + {B}"),
+        dict(stars=3, wide=True, prompt="Break apart 3,472 in 2 new ways.", work=frs("3,472 = {B} + {B} + {B}", "3,472 = {B} + {B} + {B}"),
              a="For example 3,000 + 400 + 72 and 2,000 + 1,400 + 72"),
         dict(stars=3, wide=True, work=True, multistep=True,
              prompt="Esraa says 5,000 + 1,400 + 20 + 9 = 51,429. 1. Find the total. 2. Is Esraa right? Explain.",
@@ -81,44 +81,44 @@ L = dict(
              a="False. 10 tens = 100, so 50 tens = 500, not 5,000."),
     ],
 )
-L["student_intro"] = "In this lesson we will partition a 4-digit number in more than one way."
+L["student_intro"] = "In this lesson we will break apart a 4-digit number in more than one way."
 
-L["guide_src"] = "Guide D · WRM Y4 · Autumn · Block 1 · Step 7 · Flexible partitioning of numbers to 10,000"
+L["guide_src"] = "Guide D · WRM Y4 · Autumn · Block 1 · Step 7 · Break apart numbers to 10,000 in different ways"
 L["guide_url"] = "https://drive.google.com/file/d/1uDetzOsWSkI2sVfBO6WB8DOFzkUa6dW1/view"
 L["guide"] = guide(
-    one="The same number can be partitioned in many ways by exchanging: “2,239 = 2,000 + 200 + 30 + 9, and also 2,000 + 100 + 130 + 9. It is still the same number.”",
-    dnm="1 thousand = 10 hundreds and 1 hundred = 10 tens. A part can be more than 9 of its unit (130, 1,200, 13). Every partition must still total the number: add the parts back.",
+    one="The same number can be broken apart in many ways by exchanging: “2,239 = 2,000 + 200 + 30 + 9, and also 2,000 + 100 + 130 + 9. It is still the same number.”",
+    dnm="1 thousand = 10 hundreds and 1 hundred = 10 tens. A part can be more than 9 of its unit (130, 1,200, 13). Every way to break apart must still total the number: add the parts back.",
     model="Place value counters on a Thousands | Hundreds | Tens | Ones chart: exchange 1 counter for 10 in the next column, then a part-whole model with the new parts.",
     avoid="Saying there is only one way. Reading 5,000 + 1,400 + 20 + 9 as 51,429 (join the values, not the digits).",
     strands=["multiply (fluency)", "angles (last week)", "time (last month)", "subtract (last term)"],
     checks=["10 hundreds = 1,000.", "30 ones = 3 tens.", "3,628 = 3,000 + 600 + 20 + 8."],
-    gate="if exchanging is not secure, stay here: swap 10 tens for 1 hundred and back with real counters, naming it, before any flexible partition.",
+    gate="if exchanging is not secure, stay here: swap 10 tens for 1 hundred and back with real counters, naming it, before any different ways to break apart.",
     vocab=[("partition", "split a number into parts"), ("exchange", "swap for the same value: 1 hundred for 10 tens"),
            ("total", "all the parts added together")],
     words=["“Is this still the same number? Prove it.”", "“Exchange 1 thousand. How many hundreds now?”",
-           "“Can you partition it a different way?”", "“Do the parts still add up to the total?”"],
+           "“Can you break it apart a different way?”", "“Do the parts still add up to the total?”"],
     routine="Read it, exchange on the chart, say the swap (“1 hundred for 10 tens”), write the new parts, add back to check.",
-    route=["Recap the standard partition of 2,239.", "Exchange 1 hundred for 10 tens: 2,000 + 100 + 130 + 9.", "Exchange 1 thousand for 10 hundreds: 1,000 + 1,200 + 30 + 9.",
+    route=["Recap the standard way to break apart of 2,239.", "Exchange 1 hundred for 10 tens: 2,000 + 100 + 130 + 9.", "Exchange 1 thousand for 10 hundreds: 1,000 + 1,200 + 30 + 9.",
            "Add the parts back: still 2,239.", "20 hundreds is 2,000.", "Non-standard parts in part-whole models; compare and true or false."],
     ido_watch=["<b>Parts no longer total the number:</b> “Add the parts. Do they make 2,239? Count the counters again.”",
                "<b>Exchanges the wrong amount (1 hundred = 100 tens):</b> “Show 1 hundred as 10 tens on the chart.”"],
-    talk="Partner A partitions the number one way. Partner B exchanges 1 counter and writes a new way. Both add the parts back: “It is still ___ because the parts total ___.”",
+    talk="Partner A breaks apart the number one way. Partner B exchanges 1 counter and writes a new way. Both add the parts back: “It is still ___ because the parts total ___.”",
     wedo_watch=["<b>Thinks there is only one way:</b> “Do you agree that there is only one way? Exchange 1 hundred and see.”",
                 "<b>30 tens + 2 ones read as 32:</b> “30 tens is 300. Build it.”"],
     stuck="Exchange one column only and keep the others the same. Use a 3-digit number first (342 = 200 + 140 + 2).",
     indep="Check every student's first ★ problem within 2 minutes. Keep counters and a chart mat on every table. Read each question aloud. The ★★★ 2-step problem has grid paper.",
-    skip="Protect: same number, exchange one column, rewrite, add back to check. Leave the ★★★ problems until one clean flexible partition is secure.",
+    skip="Protect: same number, exchange one column, rewrite, add back to check. Leave the ★★★ problems until one clean different ways to break apart is secure.",
     exits=["2,339 = 2,000 + 300 + 20 + 19: exchanges to make a non-standard part.", "50 tens = 5,000 (false: 50 tens is 500): renames across units."],
     show="Show “7,500 = 6 thousands + 15 hundreds.” “True or false? How do you know?” (True: 6,000 + 1,500 = 7,500.)",
-    stems="“I exchange 1 ___ for 10 ___.” “It is still ___ because the parts total ___.” “There is more than one way to partition it.”",
+    stems="“I exchange 1 ___ for 10 ___.” “It is still ___ because the parts total ___.” “There is more than one way to break it apart.”",
     support="Place value counters, a Th | H | T | O chart mat, base-10, mini whiteboards.",
 )
 finish_warm(L, WARM4, "Counters in 9 groups of 4 for box 1; a paper right-angle checker for box 2; a clock and a 24-hour number line for box 3; a number line or counters for box 4.")
-L["learn_guide"] = gd(intro="In this part we learn 3 words: partition, exchange and total.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: break apart, exchange and total.",
                       point="1 hundred is worth the same as 10 tens, so exchanging changes the parts but not the total: the number stays the same.",
                       ell="Gesture the swap: one counter out, 10 in. Chorus: “1 hundred = 10 tens.” Frame: “I exchange 1 ___ for 10 ___.”",
                       student="“It is still 2,239 because the parts total 2,239.” Choral, partner, alone.",
-                      tier2="Do the swap with real counters on a chart mat before any writing. Keep both partitions side by side.",
+                      tier2="Do the swap with real counters on a chart mat before any writing. Keep both ways to break apart side by side.",
                       watch="Saying the number got bigger (13 tens). Response: “Add the parts back. Is it still 2,239?”")
 
 _NOTES = {
@@ -177,10 +177,10 @@ _NOTES = {
         N("In this problem we check 3 equations.", "★★ 20 hundreds = 2,000 is true; 32 tens is 320, so false; 6,000 + 1,500 = 7,500 is true.",
           ["Find the value of each side.", "Same value: True.", "Not the same: False."], "Teach True = the same, False = not the same.", "Build with counters.",
           "Calling 32 tens = 32 true. Response: “1 ten is 10. 32 tens?”", tell="“Find the value of both sides.”", tools=[PV(320)]),
-        N("In this problem we partition in 2 new ways.", "★★★ Exchange a different column each time: 3,000 + 400 + 72 or 2,000 + 1,400 + 72.",
+        N("In this problem we break apart in 2 new ways.", "★★★ Exchange a different column each time: 3,000 + 400 + 72 or 2,000 + 1,400 + 72.",
           ["Exchange 1 thousand or 1 hundred.", "Write the new parts.", "Add back to check."], "Frame: “3,472 = ___ + ___ + ___.”",
           "Use counters to exchange.", "Parts that do not total 3,472. Response: “Add them back.”", tell="“Check each way: add the parts.”",
-          reveals="Many partitions. Skip if overloaded.", tools=[PV(3472)]),
+          reveals="Many ways to break apart. Skip if overloaded.", tools=[PV(3472)]),
         N("In this problem we solve a 2-step problem.", "★★★ 5,000 + 1,400 = 6,400, then + 20 + 9 = 6,429. Esraa joined the digits.",
           ["Step 1: 5,000 + 1,400 = 6,400.", "Step 2: 6,400 + 29 = 6,429.", "Esraa is not right."], "Frame: “Esraa is not right because the total is ___.”",
           "Build 1,400 on a chart: 1 thousand and 4 hundreds.", "Agreeing with Esraa. Response: “Can 1,400 fit in the hundreds column?”",

@@ -241,7 +241,7 @@ up(L,
    ],
    student_intro="In this lesson we will find all the factors of a number. We find the factor pairs in order.",
    strands=["place value", "add and subtract", "fractions", "measurement"],
-   tier2="Read each box aloud. Allow a place value chart, fraction strips and a measuring jug picture.",
+   tier2="Read each box aloud. Allow a place value chart, fraction strips and a measuring pitcher picture.",
    learn_intro="In this part we learn 3 words: factor, factor pair and product.",
    prereq=["In this problem we recall a times table fact.", "In this problem we find a factor pair of 12.",
            "In this problem we share 20 into 5 equal groups."],
@@ -334,10 +334,10 @@ L["warm4_guides"] = [
        [{"k": "fractionbar", "den": 8, "shaded": 24, "bars": 3}, {"k": "numberline", "from": 0, "to": 3, "den": 8, "jumps": [[3, 2, "− 1"], [2, 1.875, "− 1 eighth"]]}],
        (["Lay out 3 whole strips.", "Take 1 whole away.", "Cut 1 strip into 8 eighths and take 1 away: 1 whole and 7 eighths."], ["Draw 3 bars. Cross out 1 bar.", "Cut the next bar into 8. Cross out 1 part."], "“1 whole is 8 eighths. Take 1: 7 eighths are left.”")),
     _W("In this box we subtract 350 mL from 1 L.", ["1 L = 1,000 mL.", "1,000 − 350 = 650.", "Write 650 mL."],
-       "We change liters to milliliters so both amounts use the same unit.", "Frame: “1 liter minus 350 milliliters is ___ milliliters.”", "A measuring jug to 1,000 mL.",
+       "We change liters to milliliters so both amounts use the same unit.", "Frame: “1 liter minus 350 milliliters is ___ milliliters.”", "A measuring pitcher to 1,000 mL.",
        "Writing 750 or 0.65. Response: “1 liter is 1,000 mL. Count on from 350 to 1,000.”",
        [{"k": "jug", "value": 650, "max": 1000, "step": 100, "unit": "ml"}, {"k": "numberline", "from": 300, "to": 1000, "step": 50, "jumps": [[350, 400, "50"], [400, 1000, "600"]]}],
-       (["Fill a jug to 1,000 mL.", "Pour out 350 mL.", "Read the jug: 650 mL."], ["Number line 350 to 1,000.", "Jump 50 to 400, then 600 to 1,000: 650."], "“Same unit first: 1 L is 1,000 mL.”")),
+       (["Fill a pitcher to 1,000 mL.", "Pour out 350 mL.", "Read the pitcher: 650 mL."], ["Number line 350 to 1,000.", "Jump 50 to 400, then 600 to 1,000: 650."], "“Same unit first: 1 L is 1,000 mL.”")),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 

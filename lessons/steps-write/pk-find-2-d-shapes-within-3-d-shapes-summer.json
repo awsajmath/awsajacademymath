@@ -177,14 +177,14 @@
   "steps": [
    "Listen to the clue: all rectangles.",
    "Which shape has rectangle faces?",
-   "So it is a box shape, a cuboid."
+   "So it is a box shape, a rectangular prism."
   ],
-  "why": "All the faces of a cuboid are rectangles.",
+  "why": "All the faces of a rectangular prism are rectangles.",
   "say": [
    "The faces are rectangles.",
-   "It is a cuboid."
+   "It is a rectangular prism."
   ],
-  "answer": "It is a cuboid because the faces are rectangles.",
+  "answer": "It is a rectangular prism because the faces are rectangles.",
   "pic": {
    "fp": "16jsn9a",
    "first": true,
@@ -278,10 +278,10 @@
   ],
   "why": "Each print has the same shape as the flat face.",
   "say": [
-   "Tin, circle.",
+   "Can, circle.",
    "Box, rectangle."
   ],
-  "answer": "The tin prints a circle. The box prints a rectangle.",
+  "answer": "The can prints a circle. The box prints a rectangle.",
   "pic": {
    "fp": "ektvl0",
    "first": true,
@@ -367,18 +367,18 @@
   }
  },
  "youdo-1": {
-  "goal": "We find: the shape of the flat face on the tin.",
+  "goal": "We find: the shape of the flat face on the can.",
   "steps": [
-   "Look at the tin.",
+   "Look at the can.",
    "Touch the flat top. What shape is it?",
    "So it is a circle, C. Circle it."
   ],
-  "why": "The flat face of a tin is a circle.",
+  "why": "The flat face of a can is a circle.",
   "say": [
    "Touch the flat top.",
    "It is a circle."
   ],
-  "answer": "The face of the tin is a circle (C).",
+  "answer": "The face of the can is a circle (C).",
   "pic": {
    "fp": "42g1ky",
    "first": true,

@@ -1804,8 +1804,8 @@
        "ccss": [
         "3.OA.C.7"
        ],
-       "prompt": "Find 15 × 3. Partition 15 into 10 and 5.",
-       "form_prompt": "Find 15 × 3. Partition 15 into 10 and 5. 15 × 3 = ___",
+       "prompt": "Find 15 × 3. Break apart 15 into 10 and 5.",
+       "form_prompt": "Find 15 × 3. Break apart 15 into 10 and 5. 15 × 3 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1816,8 +1816,8 @@
        "paper_answer": "10 × 3 = 30, 5 × 3 = 15",
        "answer_full": "10 × 3 = 30, 5 × 3 = 15. 30 + 15 = 45.",
        "points": 1,
-       "help": "Find 15 × 3. Partition 15 into 10 and 5. What is 15 times 3?",
-       "read_aloud": "Find 15 × 3. Partition 15 into 10 and 5. What is 15 times 3?",
+       "help": "Find 15 × 3. Break apart 15 into 10 and 5. What is 15 times 3?",
+       "read_aloud": "Find 15 × 3. Break apart 15 into 10 and 5. What is 15 times 3?",
        "model_boxes": false,
        "answer_line": "15 × 3 = ___",
        "scoring": "auto",
@@ -7239,8 +7239,8 @@
        "ccss": [
         "3.MD.A.2"
        ],
-       "prompt": "Shade the jug to show 950 mL.",
-       "form_prompt": "Shade the jug to show 950 mL. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Shade the pitcher to show 950 mL.",
+       "form_prompt": "Shade the pitcher to show 950 mL. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -7251,8 +7251,8 @@
        "paper_answer": "Shade to just below the 1 L mark (950 mL).",
        "answer_full": "Shade to just below the 1 L mark (950 mL).",
        "points": 1,
-       "help": "Shade the jug to show 950 mL.",
-       "read_aloud": "Shade the jug to show 950 mL.",
+       "help": "Shade the pitcher to show 950 mL.",
+       "read_aloud": "Shade the pitcher to show 950 mL.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",

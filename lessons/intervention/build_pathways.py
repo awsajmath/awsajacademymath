@@ -24,7 +24,7 @@ STRANDS = [
     ('fractions-decimals-percentages', 'Fractions, Decimals and Percentages', 'bars', 'Equal parts, unit and non-unit fractions, equivalence, operations, decimals and percentages.'),
     ('measurement', 'Measurement', 'ruler', 'Length, mass, capacity, money, time, perimeter, area and volume.'),
     ('geometry', 'Geometry', 'shape', 'Shapes, angles, position and the coordinate plane.'),
-    ('statistics-data', 'Statistics and Data', 'chart', 'Sorting and classifying, tally charts, tables, pictograms, bar charts and line plots.'),
+    ('statistics-data', 'Statistics and Data', 'chart', 'Sorting and classifying, tally charts, tables, picture graphs, bar charts and line plots.'),
     # 8th and final strand (Tim, 4 Dec): split from strand 3, which keeps its slug
     ('operations-algebra', 'Operations and Algebra', 'algebra', 'Patterns and rules, properties, order of operations, expressions, and problems with more than one step.'),
 ]

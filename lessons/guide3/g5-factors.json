@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "Is any left over when 20 is shared into 5 groups?",
    "look_for": {
     "right": "5: 24 · 6: 1 × 12, 2 × 6 or 3 × 4 · 7: No: 20 ÷ 5 = 4",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What are the factors of 32?",
    "look_for": {
     "right": "1: 1, 2, 4, 8, 16, 32 · 2: No. Factors are whole numbers. 11 has only 1 and 11.",

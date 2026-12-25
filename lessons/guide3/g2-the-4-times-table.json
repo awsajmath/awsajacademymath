@@ -18,7 +18,7 @@
   {"n": 16, "say": "Count the rows and the counters in each row.", "ask": "What 4 facts match the array?", "look_for": {"right": "4 × 5 = 20, 5 × 4 = 20, 20 ÷ 4 = 5, 20 ÷ 5 = 4", "mistake": "Writes 4 ÷ 20: does not start with the total."}},
   {"n": 17, "say": "Work out both sides, then compare.", "ask": "Which is more, 15 × 4 or 17 × 4?", "look_for": {"right": "= · < · >", "mistake": "Writes = for 15 × 4 and 17 × 4: sees × 4 in both."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "Which is more, 15 × 4 or 17 × 4?", "look_for": {"right": "1: 5 groups of 4 = 20. 5 × 4 = 20 · 2: 12, 20, 28 · 3: 4 × 5 = 20, 5 × 4 = 20, 20 ÷ 4 = 5, 20 ÷ 5 = 4 · 4: = · < · >", "mistake": "Writes = for 4: sees × 4 in both and stops."}},
-  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What × fact and ÷ fact match 4 rows of 7?", "look_for": {"right": "4 × 7 = 28 · 28 ÷ 4 = 7", "mistake": "Writes 4 ÷ 28: does not start with the total."}},
+  {"n": 19, "say": "Work alone, then check how you feel.", "ask": "What × fact and ÷ fact match 4 rows of 7?", "look_for": {"right": "4 × 7 = 28 · 28 ÷ 4 = 7", "mistake": "Writes 4 ÷ 28: does not start with the total."}},
   {"n": 20, "say": "Count in 4s for each fact.", "ask": "What is 10 × 4?", "look_for": {"right": "8 · 20 · 40", "mistake": "Writes 14 for 10 × 4: adds."}},
   {"n": 21, "say": "Find 9 × 2 first, then double it.", "ask": "What is 9 × 4?", "look_for": {"right": "9 × 2 = 18, so 9 × 4 = 36", "mistake": "Stops at 18: doubles only once."}},
   {"n": 22, "say": "Ask how many 4s make each number.", "ask": "What number times 4 makes 48?", "look_for": {"right": "7 · 12 · 6", "mistake": "Writes 44 for 4 × ___ = 48: subtracts."}},

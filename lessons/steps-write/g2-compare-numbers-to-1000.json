@@ -367,20 +367,20 @@
   "keep": [0, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "9", "2"], ["3", "9", "2"]], {"names": ["392", "parts"]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "9", "2"], ["3", "9", "2"]], {"names": ["392", "parts"]}], ["eq", "{r:392} = {b:300 + 90 + 2}", 40]]}]
  },
  "youdo-7": {
-  "goal": "We find: which film is longer.",
+  "goal": "We find: which movie is longer.",
   "steps": [
-   "Film A: 200 minutes. Film B: 185 minutes.",
+   "Movie A: 200 minutes. Movie B: 185 minutes.",
    "Hundreds: 2 and 1. 2 hundreds is more than 1 hundred.",
-   "So Film A is longer."
+   "So Movie A is longer."
   ],
   "why": "200 has 2 hundreds and 185 has 1 hundred, so 200 > 185.",
   "say": [
    "Compare the hundreds.",
    "2 hundreds is more.",
-   "Film A is longer."
+   "Movie A is longer."
   ],
-  "answer": "Film A is longer: 200 > 185.",
-  "keep": [1, 3, {"k": "gk", "p": [["bar", [["Film A", [[200, "200 minutes", "r"]]], ["Film B", [[185, "185 minutes", "b"]]]], {}], ["eq", "200 {b:>} 185", 38], ["eq", "Film {b:A} is longer.", 30]]}]
+  "answer": "Movie A is longer: 200 > 185.",
+  "keep": [1, 3, {"k": "gk", "p": [["bar", [["Movie A", [[200, "200 minutes", "r"]]], ["Movie B", [[185, "185 minutes", "b"]]]], {}], ["eq", "200 {b:>} 185", 38], ["eq", "Movie {b:A} is longer.", 30]]}]
  },
  "youdo-8": {
   "goal": "We find: a digit that makes 621 > 6?4 true.",

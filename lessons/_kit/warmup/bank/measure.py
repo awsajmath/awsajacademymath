@@ -28,8 +28,8 @@ SKILLS = {
     'perim_measure': 'perimeter: add the labeled sides', 'perim_calc': 'perimeter of a rectangle from 2 sides',
     'table': 'read a table of lengths', 'scale': 'read a scale (what is 1 interval worth?)',
     'scale_g': 'read a weighing scale in g', 'scale_kg': 'read a weighing scale in kg and g',
-    'cmp_mass': 'heavier / lighter', 'addsub_mass': 'add and subtract mass', 'jug_ml': 'read a jug in mL',
-    'jug_l': 'read a jug in L and mL', 'cmp_cap': 'more / less (jugs or mixed units)', 'addsub_cap': 'add and subtract volume',
+    'cmp_mass': 'heavier / lighter', 'addsub_mass': 'add and subtract mass', 'jug_ml': 'read a pitcher in mL',
+    'jug_l': 'read a pitcher in L and mL', 'cmp_cap': 'more / less (pitchers or mixed units)', 'addsub_cap': 'add and subtract volume',
     'count_money': 'how much money? (notes and coins)', 'add_money': 'add money', 'sub_money': 'subtract money',
     'change': 'find change', 'time': 'read an analog clock (5 minutes, the minute)', 'digital': 'circle the clock that shows a digital time',
     'ampm': 'a.m. and p.m.', 'duration': 'end time after a duration', 'start_end': 'minutes from start to end',
@@ -38,7 +38,7 @@ SKILLS = {
     # long-term review (earlier grades)
     'rv_longer': 'PK: longer or shorter (lined up)', 'rv_taller': 'PK: taller or shorter tower', 'rv_cubes': 'K: how many cubes long?',
     'rv_heavier': 'PK: heavier on a balance', 'rv_balance': 'K: how many cubes balance it?', 'rv_kg': 'G1: read a scale in kg',
-    'rv_full': 'PK: full, half full, empty', 'rv_holds': 'K: which holds more?', 'rv_litres': 'G1: read a jug in L',
+    'rv_full': 'PK: full, half full, empty', 'rv_holds': 'K: which holds more?', 'rv_litres': 'G1: read a pitcher in L',
     'rv_oclock': "K: o'clock and half past", 'rv_time': 'G1: half past, quarter past and to', 'rv_coins': 'G1: count coins',
 }
 
@@ -448,7 +448,7 @@ def addsub_mass(g, lv, rng, title=''):
 def addsub_cap(g, lv, rng, title=''):
     if rng.random() < .5:
         return _word_ops('addsub_cap', g, lv, rng, 'mL', ('juice', 'water'), '+', 100, 900, 100 if sup(lv) else 10)
-    return _word_ops('addsub_cap', g, lv, rng, 'mL', ('', '', 'How much water is left when {n} pours {b} {u} out of a jug with {a} {u}?'), '-', 100, 900, 100 if sup(lv) else 10)
+    return _word_ops('addsub_cap', g, lv, rng, 'mL', ('', '', 'How much water is left when {n} pours {b} {u} out of a pitcher with {a} {u}?'), '-', 100, 900, 100 if sup(lv) else 10)
 
 
 def _cmpbar(skill, g, lv, rng, longer):
@@ -560,7 +560,7 @@ def perim_measure(g, lv, rng, title=''):
     P = sum(sides)
     pic = D.poly_labeled(pts, sides)
     return mk('perim_measure', g, lv, 'What is the perimeter?', dig(P, 'cm'), pic, calc=dict(sides=sides),
-              mistakes=f'{P - sides[-1]}: missed one side.', say='Add all the sides.', stuck='Tick each side as you add it.',
+              mistakes=f'{P - sides[-1]}: missed one side.', say='Add all the sides.', stuck='Check off each side as you add it.',
               ell='Point to each side and say its length.', tier2='Trace each side with a finger; add on a number line.',
               steps=[('Find every side.', ' + '.join(map(str, sides))), ('Add them all.', f'{" + ".join(map(str, sides))} = {P}'), (f'The perimeter is {P} cm.', f'{P} cm')], min_h=30)
 
@@ -667,7 +667,7 @@ def jug_ml(g, lv, rng, title=''):
     return mk('jug_ml', g, lv, 'How much water?', dig(v, 'mL'), pic, calc=dict(unit='mL'),
               mistakes=f'{k * 10 if maxv // n != 10 else k * 100}: thought each mark is {10 if maxv // n != 10 else 100} mL.',
               say='Find what 1 interval is worth. Count up to the top of the water.', stuck=f'{maxv:,} ÷ {n} = {maxv // n}. Count in {maxv // n}s.',
-              ell=f'Say: "There are {v} milliliters."', tier2='Pour water into a real measuring jug and read it at eye level.',
+              ell=f'Say: "There are {v} milliliters."', tier2='Pour water into a real measuring pitcher and read it at eye level.',
               steps=_scale_steps(0, maxv, n, k, 'mL', 'the top of the water'), min_h=40)
 
 
@@ -676,8 +676,8 @@ def jug_l(g, lv, rng, title=''):
         k = rng.randint(1, 4)
         pic = D.jug(k, 5, 5, [1, 2, 3, 4, 5], unit='L')
         return mk('jug_l', g, lv, 'How much water?', dig(k, 'L'), pic, calc=dict(unit='L'),
-                  mistakes=f'{k + 1}: read the next mark.', say='Read the mark at the top of the water.', stuck='Count 1 L, 2 L … up the jug.',
-                  ell=f'Say: "{k} liters."', tier2='Fill a jug 1 liter at a time.', steps=_scale_steps(0, 5, 5, k, 'L', 'the top of the water'), min_h=40)
+                  mistakes=f'{k + 1}: read the next mark.', say='Read the mark at the top of the water.', stuck='Count 1 L, 2 L … up the pitcher.',
+                  ell=f'Say: "{k} liters."', tier2='Fill a pitcher 1 liter at a time.', steps=_scale_steps(0, 5, 5, k, 'L', 'the top of the water'), min_h=40)
     per = rng.choice([2, 4, 5, 10])
     n = 2 * per
     k = rng.choice([x for x in range(1, n) if x % per])
@@ -685,7 +685,7 @@ def jug_l(g, lv, rng, title=''):
     pic = D.jug(v, 2000, n, [per, n], lab=lambda x: f'{D.fmt(x / 1000)} L')
     return mk('jug_l', g, lv, 'How many mL of water?', dig(v, 'mL'), pic, calc=dict(unit='mL'),
               mistakes=f'{k * 100}: thought each interval is 100 mL.', say=f'1 L = 1,000 mL. Each L has {per} intervals.',
-              stuck=f'1,000 ÷ {per} = {1000 // per}. Count in {1000 // per}s.', ell=f'Say: "{v:,} milliliters."', tier2='Use a 1 L bottle and a jug marked in mL.',
+              stuck=f'1,000 ÷ {per} = {1000 // per}. Count in {1000 // per}s.', ell=f'Say: "{v:,} milliliters."', tier2='Use a 1 L bottle and a pitcher marked in mL.',
               steps=[(f'Each liter has {per} intervals.', f'1,000 ÷ {per} = {1000 // per} mL'), (f'Count {k} intervals.', f'{k} × {1000 // per}'), (f'There are {v:,} mL.', f'{v:,} mL')], min_h=40)
 
 
@@ -714,9 +714,9 @@ def cmp_mass(g, lv, rng, title=''):
         a, b = rng.sample(range(1, 10), 2)
         opts = [D.parcel(f'{a * 100} g'), D.parcel(f'{b * 100} g')]
         r = [a, b].index(max(a, b) if want == 'heavier' else min(a, b))
-        return mk('cmp_mass', g, lv, f'Circle the {want} parcel.', circle(opts, r), calc=dict(want=want, more='heavier'),
+        return mk('cmp_mass', g, lv, f'Circle the {want} package.', circle(opts, r), calc=dict(want=want, more='heavier'),
                   mistakes='Picked the other one: more grams is heavier.', say='More grams means heavier.', stuck='Compare the hundreds digits.',
-                  ell=f'Say: "heavier, lighter". Point to the {want} one.', tier2='Hold two real parcels; which pulls down more?',
+                  ell=f'Say: "heavier, lighter". Point to the {want} one.', tier2='Hold two real packages; which pulls down more?',
                   steps=[('Read both masses.', f'{a * 100} g and {b * 100} g'), ('More grams is heavier.', ''), (f'Circle the {want} one.', f'{(max(a, b) if want == "heavier" else min(a, b)) * 100} g')], min_h=25)
     return _cmp_units('cmp_mass', g, lv, rng, 'kg', 'g', 'heavier', 'lighter', 'mass')
 
@@ -728,11 +728,11 @@ def cmp_cap(g, lv, rng, title=''):
         while abs(a - b) < 2: a, b = rng.sample(range(2, 10), 2)
         opts = [D.jug(a * 100, 1000, 10, [5, 10]), D.jug(b * 100, 1000, 10, [5, 10])]
         r = [a, b].index(max(a, b) if want == 'more' else min(a, b))
-        return mk('cmp_cap', g, lv, f'Circle the jug with {want} water.', circle(opts, r), calc=dict(want=want, more='more'),
-                  mistakes='Picked the other jug.', say='The jugs are the same. Look at how high the water is.',
-                  stuck='Put a finger on the top of the water in each jug.', ell=f'Say: "more water, less water".',
-                  tier2='Pour water into two same jugs and compare.',
-                  steps=[('Read each jug.', f'{a * 100} mL and {b * 100} mL'), (f'Find the one with {want}.', ''), ('Circle it.', '')], min_h=40)
+        return mk('cmp_cap', g, lv, f'Circle the pitcher with {want} water.', circle(opts, r), calc=dict(want=want, more='more'),
+                  mistakes='Picked the other pitcher.', say='The pitchers are the same. Look at how high the water is.',
+                  stuck='Put a finger on the top of the water in each pitcher.', ell=f'Say: "more water, less water".',
+                  tier2='Pour water into two same pitchers and compare.',
+                  steps=[('Read each pitcher.', f'{a * 100} mL and {b * 100} mL'), (f'Find the one with {want}.', ''), ('Circle it.', '')], min_h=40)
     return _cmp_units('cmp_cap', g, lv, rng, 'L', 'mL', 'more', 'less', 'amount')
 
 
@@ -969,7 +969,7 @@ def start_end(g, lv, rng, title=''):
 def time_problem(g, lv, rng, title=''):
     if sup(lv) or rng.random() < .35: return duration(g, lv, rng, title) | {'skill': 'time_problem'}
     if rng.random() < .5: return start_end(g, lv, rng, title) | {'skill': 'time_problem'}
-    act = rng.choice(['A film', 'A party', 'A football game', 'A trip'])
+    act = rng.choice(['A movie', 'A party', 'A football game', 'A trip'])
     eh, em = rng.randint(3, 9), rng.choice([10, 20, 25, 40, 50])
     dh_, dm = rng.choice([0, 1]), rng.choice([20, 30, 40])
     sh_, sm = add_min(eh, em, -(dh_ * 60 + dm))
@@ -1171,7 +1171,7 @@ def rv_litres(g, lv, rng, title=''):
     pic = D.jug(k, maxv, n, labs, unit='L')
     return mk('rv_litres', g, lv, 'How many liters?', dig(k, 'L'), pic, calc=dict(unit='L'),
               mistakes=f'{k + 1}: read the next mark.', say='Read the mark at the top of the water.', stuck='Count the marks up from the bottom.',
-              ell=f'Say: "{k} liters."', tier2='Fill a jug 1 liter at a time.', steps=_scale_steps(0, maxv, n, k, 'L', 'the top of the water'), min_h=40)
+              ell=f'Say: "{k} liters."', tier2='Fill a pitcher 1 liter at a time.', steps=_scale_steps(0, maxv, n, k, 'L', 'the top of the water'), min_h=40)
 
 
 def rv_oclock(g, lv, rng, title=''):

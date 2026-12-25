@@ -175,7 +175,7 @@ for p, g in zip(L["youdo"], [
         point="★★ The same bar model gives 2 more facts with the whole first: 4 facts make the fact family.", reveals="Knows a fact family has 4 facts.",
         steps="1. The whole is 3. Write it first. 2. Write 3 = 2 + 1. 3. Swap the parts: 3 = 1 + 2. 4. Count all your facts for 3: 4.",
         tell="“Start with the whole: 3 is equal to …”", ell="Frame: “3 is equal to ___ plus ___.”",
-        tier2="Give a checklist of 4 boxes to tick with the facts from the problem before.", watch="Writing 2 = 3 + 1. Response: “Is 2 all of it? The whole goes first.”"),
+        tier2="Give a checklist of 4 boxes to check mark with the facts from the problem before.", watch="Writing 2 = 3 + 1. Response: “Is 2 all of it? The whole goes first.”"),
     _gd(intro="In this problem we use 3 cards: 6, 9 and 3.", tools=[{"k": "partwhole", "whole": "?", "parts": [6, 3], "answer": 9}, {"k": "numcards", "from": 0, "to": 10}],
         point="★★★ Digit cards: find the whole first. It is the biggest number.", say="“Which card is the biggest? That is the whole.”", reveals="Finds the whole from 3 numbers. Skip if overloaded.",
         steps="1. Find the biggest card: 9. That is the whole. 2. The parts are 6 and 3. 3. Write the whole first: 9. 4. Write the parts: 9 = 6 + 3.",
@@ -196,7 +196,7 @@ for p, g in zip(L["exit"], [
 # ---------- yb01 (24 Nov): spaced 4-box warm-up, student line, pictures beside the sentences
 from defs._yb01 import w4, wtrack, wcmp, warrow, two_rows, vis, beside
 L["warm4"], L["warm"] = w4([
-    wtrack("Count forwards.", [4, 5, 6, None], 7, when="fluency"),
+    wtrack("Count forward.", [4, 5, 6, None], 7, when="fluency"),
     dict(q=f'Circle the row with <b>more</b>.{vis(two_rows(6, 4))}', a="the top row (6)", slide="Circle the row with more.", strand="Compare", when="last term"),
     wcmp("bigger", [17, 12], 17),
     warrow(70),
@@ -262,7 +262,7 @@ e2 = _S(["Put 3 and 2 counters in the parts of a mat. Slide them into the whole:
 for p, s in zip(L["exit"], [swap(6, 1, "whole"), e2]): p["guide"] += _gd(support=s)
 
 L["warm4_guides"] = [
-    _gd(intro="In this box we count forwards.", steps=["Read 4, 5, 6.", "Say the next number: 7.", "Write 7."], point="Counting forwards, each number is 1 more.",
+    _gd(intro="In this box we count forward.", steps=["Read 4, 5, 6.", "Say the next number: 7.", "Write 7."], point="Counting forward, each number is 1 more.",
         ell="Frame: “After 6 comes ___.”", tier2="Count along a number track with a finger.", watch="Writing 8. Response: “Say each number. Touch each box.”",
         tools=[{"k": "numbertrack", "from": 1, "to": 10, "marker": 6}],
         support=_S(["Build towers of 4, 5 and 6 cubes.", "Make the next tower: 1 more cube, 7."], ["Number track 1 to 10: step 1 right from 6."],

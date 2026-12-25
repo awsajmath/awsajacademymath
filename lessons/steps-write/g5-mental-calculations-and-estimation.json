@@ -219,7 +219,7 @@
     ["So circle the strategy. Write where you land.", [{"k": "cards", "items": ["Partition", "Round and adjust"]}, {"k": "line", "lo": 36, "hi": 62, "step": 1, "lab": [38], "pts": [[38]], "ask": [59], "jumps": [[38, 58, "+ 20"], [58, 59, "+ 1"]]}]]
    ]
   },
-  "note": "Partition works too: 30 + 20 = 50, 8 + 1 = 9.",
+  "note": "Break apart works too: 30 + 20 = 50, 8 + 1 = 9.",
   "fill": ["59"]
  },
  "wedo-1": {
@@ -284,7 +284,7 @@
   "fill": ["210"]
  },
  "youdo-0": {
-  "goal": "We find: 25 + 48. We partition.",
+  "goal": "We find: 25 + 48. We break apart.",
   "steps": [
    "25 is 20 and 5. 48 is 40 and 8.",
    "Add the tens: 20 + 40 = 60.",
@@ -306,7 +306,7 @@
     ["Put the ones together: 5 ones and 8 ones. How many ones? 10 of them make 1 more ten.", {"+": 1, "hl": ["O"]}]
    ],
    "see": [
-    ["Partition each number into tens and ones.", {"k": "bar", "rows": [{"parts": [[20, "20", "o"], [5, "5", "g"]], "lab": "25"}, {"parts": [[40, "40", "o"], [8, "8", "g"]], "lab": "48"}]}],
+    ["Break apart each number into tens and ones.", {"k": "bar", "rows": [{"parts": [[20, "20", "o"], [5, "5", "g"]], "lab": "25"}, {"parts": [[40, "40", "o"], [8, "8", "g"]], "lab": "48"}]}],
     ["Put the tens together: 20 + 40 = 60.", {"k": "bar", "rows": [{"parts": [[20, "20", "o"], [40, "40", "o"], [5, "5", "g"], [8, "8", "g"]], "under": [[0, 1, "60"]]}]}],
     ["Put the ones together: 5 + 8 = 13.", {"k": "bar", "rows": [{"parts": [[20, "20", "o"], [40, "40", "o"], [5, "5", "g"], [8, "8", "g"]], "under": [[0, 1, "60"], [2, 3, "13"]]}]}],
     ["So add 60 and 13. Write the total.", {"k": "bar", "rows": [{"parts": [[60, "60", "o"], [13, "13", "g"]], "top": "?"}]}]
@@ -432,7 +432,7 @@
    ],
    "see": [
     ["Look at the 2 ways. Each way makes 39 + 13 easy.", {"k": "own", "marks": []}],
-    ["Way 1: Partition. Add the tens, then the ones. 30 + 10 = ? and 9 + 3 = ?", [{"k": "own", "marks": [["ring", 8, 8, 372, 70]], "h": 150}, {"k": "bar", "rows": [{"parts": [[30, "30", "o"], [10, "10", "o"], [9, "9", "g"], [3, "3", "g"]], "under": [[0, 1, "?"], [2, 3, "?"]]}]}]],
+    ["Way 1: Break apart. Add the tens, then the ones. 30 + 10 = ? and 9 + 3 = ?", [{"k": "own", "marks": [["ring", 8, 8, 372, 70]], "h": 150}, {"k": "bar", "rows": [{"parts": [[30, "30", "o"], [10, "10", "o"], [9, "9", "g"], [3, "3", "g"]], "under": [[0, 1, "?"], [2, 3, "?"]]}]}]],
     ["30 + 10 = 40 and 9 + 3 = 12. Then add 40 + 12.", [{"k": "own", "marks": [["ring", 8, 8, 372, 70]], "h": 150}, {"k": "bar", "rows": [{"parts": [[30, "30", "o"], [10, "10", "o"], [9, "9", "g"], [3, "3", "g"]], "under": [[0, 1, "40"], [2, 3, "12"]], "top": "?"}]}]],
     ["Way 2: Round and adjust. 39 is nearly 40. Start at 40. 40 + 13 = ?", [{"k": "own", "marks": [["ring", 8, 92, 372, 70]], "h": 150}, {"k": "line", "lo": 36, "hi": 56, "step": 1, "lab": [36, 40], "jumps": [[40, 53, "+ 13"]], "pts": [[53, "?", "r"]]}]],
     ["40 + 13 = 53. But 40 is 1 more than 39.", [{"k": "own", "marks": [["ring", 8, 92, 372, 70]], "h": 150}, {"k": "line", "lo": 36, "hi": 56, "step": 1, "lab": [36, 40, 53], "jumps": [[40, 53, "+ 13"]], "pts": [[39, "39", "o"]]}]],

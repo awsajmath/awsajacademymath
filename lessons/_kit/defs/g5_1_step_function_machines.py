@@ -15,7 +15,7 @@ L = dict(
     tools=["multchart", "numberline", "counters", "grid"],
     grade="Grade 5",
     title="1-step function machines",
-    ican="I can use a function machine to find the output. I can work backwards to find the input.",
+    ican="I can use a function machine to find the output. I can work backward to find the input.",
     ccss="5.OA.A.2",
     wrm="WRM Year 6 · Spring Block 2 · Step 1",
     warm_domains=["Number", "Add", "Measurement", "Fractions"],
@@ -48,15 +48,15 @@ L = dict(
         dict(prompt="Find the output.", svg=machine(5, ["× 6"], None),
              work=f'<p class="frame">5 × 6 = {SBOX}</p>', a="30",
              notes="Point: 'Input, function, output. In the front, out the back.' SAY: '5 goes in. The rule is × 6. 5 × 6 is 30. If the input is 5, then the output is 30.' Link: the machine is just the calculation 5 × 6."),
-        dict(prompt="Find the input. Work backwards.", svg=machine(None, ["− 3"], 46, back=["+ 3"]),
+        dict(prompt="Find the input. Work backward.", svg=machine(None, ["− 3"], 46, back=["+ 3"]),
              work=f'<p class="frame">46 + 3 = {SBOX}</p>', a="49",
-             notes="SAY: 'We know the output, 46. We go backwards.' Trace the red arrow. 'The machine took away 3. What undoes − 3? + 3.' 46 + 3 = 49. Check forwards: 49 − 3 = 46."),
+             notes="SAY: 'We know the output, 46. We go backward.' Trace the red arrow. 'The machine took away 3. What undoes − 3? + 3.' 46 + 3 = 49. Check forward: 49 − 3 = 46."),
     ],
     wedo=[
         dict(prompt="Find the output.", svg=machine(27, ["+ 9"], None),
              work=f'<p class="frame">27 + 9 = {SBOX}</p>', a="36",
              notes="Partner A reads the input and the rule. Partner B says: 'If the input is 27, then the output is 36.' Swap."),
-        dict(prompt="Find the input. Work backwards.", svg=machine(None, ["+ 15"], 32, back=[None]),
+        dict(prompt="Find the input. Work backward.", svg=machine(None, ["+ 15"], 32, back=[None]),
              work=f'<p class="frame">The input is {SBOX}</p>', a="32 − 15 = 17",
              notes="ASK: 'The rule is + 15. What undoes + 15?' (− 15). Students write − 15 in the red box. 32 − 15 = 17. Check: 17 + 15 = 32."),
         dict(prompt="Find the missing function.", svg=tall_machine([(60, 75), (112, 127)], [None]),
@@ -75,9 +75,9 @@ L = dict(
         dict(stars=1, prompt="Each bicycle has 2 wheels. Complete the table.",
              svg=io_table([1, 2, 5, None, 16], [2, None, None, 18, None], ("Bicycles", "Wheels")),
              work="", a="4, 10, 9, 32"),
-        dict(stars=2, prompt="Find the input. Work backwards.", svg=machine(None, ["− 2"], 21, back=[None]),
+        dict(stars=2, prompt="Find the input. Work backward.", svg=machine(None, ["− 2"], 21, back=[None]),
              work=f'<p class="frame">The input is {SBOX}</p>', a="21 + 2 = 23"),
-        dict(stars=2, prompt="Find the input. Work backwards.", svg=machine(None, ["× 10"], 350, back=[None]),
+        dict(stars=2, prompt="Find the input. Work backward.", svg=machine(None, ["× 10"], 350, back=[None]),
              work=f'<p class="frame">The input is {SBOX}</p>', a="350 ÷ 10 = 35"),
         dict(stars=2, prompt="Complete the function machine.",
              svg=tall_machine([(8, None), (None, 14), (25, None), (None, 40)], ["+ 10"]),
@@ -101,8 +101,8 @@ L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 2 · Step 1 · 1-step fun
 L["guide_url"] = "https://drive.google.com/file/d/1mxYGAJmF-SqKIIoVrTaueQ7KM53YNYzv/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A function machine does one operation to an input to give an output: “If the input is ___, then the output is ___. To find the input, I do the inverse.”</p>
-<div class="dnm"><b>Do not miss:</b> input → [ rule ] → output. The machine does the same rule to every input. Forwards: do the rule. Backwards: do the inverse.</div>
-<h4>Key model</h4><p>A labeled machine: blue input box, yellow function box, red output box. Red curved arrows underneath for going backwards with the inverse.</p>
+<div class="dnm"><b>Do not miss:</b> input → [ rule ] → output. The machine does the same rule to every input. Forward: do the rule. Backward: do the inverse.</div>
+<h4>Key model</h4><p>A labeled machine: blue input box, yellow function box, red output box. Red curved arrows underneath for going backward with the inverse.</p>
 <h4>Avoid</h4><p>Letters and expressions (Step 3), 2-step machines (Step 2), and negative numbers from subtraction this step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: times facts (fluency), primes (last week), common factors (last month), division (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Number facts: 45 − 9 = 36.</li><li>Inverse operations: + 9 is undone by − 9.</li><li>Missing-number calculations: 12 × 7 = 84.</li></ul>
@@ -110,13 +110,13 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>input</b> = the number that goes in</li><li><b>function</b> = the rule</li><li><b>output</b> = the number that comes out</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the input? What is the function? What is the output?”</li><li>“Do the rule. What comes out?”</li><li>“This machine is just a calculation. Which one?”</li><li>“We know the output. How do we get back to the input?”</li><li>“Which operation undoes this one?”</li></ul>
 <h4>Routine</h4><p>Read it, point to the machine, say the rule, solve it, check it. Rehearse: choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Find a rule from a table (dogs × 4).</li><li>Name the three parts: input, function, output.</li><li>Run forwards: do the operation to the input.</li><li>Link it to a calculation (the machine is 5 × 6).</li><li>Run backwards: to find an input, do the inverse.</li><li>Then find the missing function from input and output pairs.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Find a rule from a table (dogs × 4).</li><li>Name the three parts: input, function, output.</li><li>Run forward: do the operation to the input.</li><li>Link it to a calculation (the machine is 5 × 6).</li><li>Run backward: to find an input, do the inverse.</li><li>Then find the missing function from input and output pairs.</li></ol>
 <h4>Watch for</h4><ul><li><b>Doing the same operation to go back (46 − 3):</b> “The machine took away 3. What undoes − 3?”</li><li><b>Mixing up input and output:</b> “In the front, out the back.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to input, function, output. Partner B says the stem; swap.</p>
 <h4>Watch for</h4><ul><li><b>32 + 15 to find the input:</b> “+ 15 got us there. What undoes + 15?”</li><li><b>Guessing a rule from one pair:</b> “Does it work for the next pair too?”</li><li><b>Only trying + and −:</b> 5 → 15 can be + 10 or × 3. Check them all.</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Add or subtract to undo it?” Then ask the student to explain.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the machine drawing visible while they write the calculation.</p>
-<h4>Skip if overloaded</h4><p>Protect: name the parts and run machines forwards. Reduce or skip: inputs by inverse, missing functions and the Dana / Dhiyab reasoning until forward machines are secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: name the parts and run machines forward. Reduce or skip: inputs by inverse, missing functions and the Dana / Dhiyab reasoning until forward machines are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50 → × 2 → 100. Shows: does the operation to the input.</li></ul>
 <h4>Show call</h4><p>True or false: “If the function changes and the input stays the same, the output will change.” False: 2 + 2 = 4 and 2 × 2 = 4. It depends on the new function.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -149,23 +149,23 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: input, function and
 for p, g in zip(L["ido"], [
     _gd(point="A function is a rule that works for every input: dogs × 4 = legs.", say="“What do we do to the number of dogs to get the legs?”", student="“The rule is × 4 because 1 dog has 4 legs.”",
         ell="Point to each column: dogs, legs. Say “1 dog, 4 legs”.", tier2="Draw 4 legs under each dog if needed.", watch="Adding 4 each time from the last answer and losing track at 10 dogs: “Use the rule: 10 × 4.”"),
-    _gd(point="Run forwards: do the operation to the input.", say="“5 goes in. The rule is × 6. 5 × 6 is 30.”", student="“If the input is 5, then the output is 30.”",
+    _gd(point="Run forward: do the operation to the input.", say="“5 goes in. The rule is × 6. 5 × 6 is 30.”", student="“If the input is 5, then the output is 30.”",
         ell="Point: input, function, output. In the front, out the back.",
         tier2="Act it out: a student passes 5 on a whiteboard, you are the “× 6” machine and pass back 30.",
         watch="Writing 11 (5 + 6) by reading the sign wrong. Say: “Read the sign first. Times or plus?”",
         reveals="The machine is a calculation in disguise: 5 × 6."),
-    _gd(point="Run backwards: start at the output and do the inverse.", say="“The machine took away 3. What undoes − 3? Add 3.”", student="“To find the input, I do the inverse: 46 + 3 = 49.”",
-        ell="Pre-teach “backwards” and “inverse” with a gesture: hand moves right, then back left along the red arrow.",
+    _gd(point="Run backward: start at the output and do the inverse.", say="“The machine took away 3. What undoes − 3? Add 3.”", student="“To find the input, I do the inverse: 46 + 3 = 49.”",
+        ell="Pre-teach “backward” and “inverse” with a gesture: hand moves right, then back left along the red arrow.",
         tier2="Trace the red arrow with a finger from the output back to the input.", watch="46 − 3 = 43 (the same operation). Check: 43 − 3 is not 46."),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Run forwards with +.", student="“If the input is 27, then the output is 36.”", ell="Partner A points, partner B says the stem.",
+    _gd(point="Run forward with +.", student="“If the input is 27, then the output is 36.”", ell="Partner A points, partner B says the stem.",
         tier2="Number line: jump + 10 to 37, then back 1 to 36.",
         watch="Writing 35 or 37 from a slip with + 9. Say: “Add 10, take 1 back.”"),
-    _gd(point="Run backwards: the inverse of + 15 is − 15.", say="“+ 15 got us to 32. What undoes + 15?”", student="“To find the input, I do the inverse: 32 − 15 = 17.”",
+    _gd(point="Run backward: the inverse of + 15 is − 15.", say="“+ 15 got us to 32. What undoes + 15?”", student="“To find the input, I do the inverse: 32 − 15 = 17.”",
         ell="Point to the red box and say “undo”. Frame: “− 15 undoes + 15.”",
         tier2="Number line from 32: jump back 10 to 22, then back 5 to 17.",
-        watch="32 + 15 = 47 (the same operation).", stuck="Forced choice: “Add or subtract to undo it?” Then check forwards: 17 + 15 = 32."),
+        watch="32 + 15 = 47 (the same operation).", stuck="Forced choice: “Add or subtract to undo it?” Then check forward: 17 + 15 = 32."),
     _gd(point="Find the missing function from input and output pairs.", say="“Did the number get bigger or smaller? By how much?”", student="“The rule is + 15 because 60 → 75 and 112 → 127.”",
         ell="Pre-teach “bigger” and “smaller” with hands moving apart and together. Frame: “It got bigger by ___.”",
         tier2="Cover the second row. Find the change for 60 → 75 first, then uncover and test it.",
@@ -177,35 +177,35 @@ for p, g in zip(L["wedo"], [
         reveals="Students who only try + and − need the reminder: check ×, ÷ too."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="★ Run forwards with −: 50 − 7.",
+    _gd(point="★ Run forward with −: 50 − 7.",
         steps="1. Read the input: 50. 2. Read the rule: − 7. 3. Do it: 50 − 7 = 43. 4. Say “If the input is 50, then the output is 43.”",
         tell="“Read the sign in the middle box first. Minus makes the number smaller.”",
         ell="Point to “−” and say “minus, take away”. Frame: “If the input is 50, then the output is ___.”",
         tier2="Count back on a number line: 50 − 10 + 3.", watch="Doing − 7 as + 7 (57). Say: “Minus makes it smaller. Is 57 smaller than 50?”"),
-    _gd(point="★ Run forwards with ÷: 50 ÷ 10.",
+    _gd(point="★ Run forward with ÷: 50 ÷ 10.",
         steps="1. Read the input: 50. 2. Read the rule: ÷ 10. 3. Ask “How many 10s in 50?” 4. Write the output: 5.",
         tell="“÷ means share or split. The output will be smaller than the input.”",
         ell="Pre-teach “divide”: one hand chops into the other. Say “50 divided by 10 is ___.”",
         watch="50 ÷ 10 written as 500 (multiplying). Say: “Divide makes it smaller. Is 500 smaller?”", tier2="Times table square on the table: how many 10s in 50?"),
     _gd(point="★ A table is a function machine: wheels = bicycles × 2.",
-        steps="1. Find the rule: 1 bicycle, 2 wheels, so × 2. 2. Go forwards for the wheels: × 2. 3. For the blank bicycles, go backwards: ÷ 2.",
+        steps="1. Find the rule: 1 bicycle, 2 wheels, so × 2. 2. Go forward for the wheels: × 2. 3. For the blank bicycles, go backward: ÷ 2.",
         tell="“Look at which box is empty. Empty wheels: × 2. Empty bicycles: ÷ 2.”",
         tier2="Draw 2 wheels for each bicycle, or count in 2s on fingers.",
-        watch="The blank input (18 wheels): go backwards, 18 ÷ 2 = 9.", ell="Say: “1 bicycle, 2 wheels.”"),
-    _gd(point="★★ Backwards: − 2 is undone by + 2.",
-        steps="1. Start at the output: 21. 2. Find the rule: − 2. 3. Write the inverse in the red box: + 2. 4. 21 + 2 = 23. 5. Check forwards: 23 − 2 = 21.",
-        tell="“The input box is empty, so go backwards. Do the opposite of the rule.”",
-        ell="Trace the red arrow and say “backwards, undo”. Frame: “To find the input, I do the inverse: ___.”",
+        watch="The blank input (18 wheels): go backward, 18 ÷ 2 = 9.", ell="Say: “1 bicycle, 2 wheels.”"),
+    _gd(point="★★ Backward: − 2 is undone by + 2.",
+        steps="1. Start at the output: 21. 2. Find the rule: − 2. 3. Write the inverse in the red box: + 2. 4. 21 + 2 = 23. 5. Check forward: 23 − 2 = 21.",
+        tell="“The input box is empty, so go backward. Do the opposite of the rule.”",
+        ell="Trace the red arrow and say “backward, undo”. Frame: “To find the input, I do the inverse: ___.”",
         tier2="Forced choice: “Add 2 or take away 2 to undo it?”",
-        student="“To find the input, I do the inverse: 21 + 2 = 23.”", watch="21 − 2 = 19 (the same operation). Check forwards: 19 − 2 is not 21."),
-    _gd(point="★★ Backwards: × 10 is undone by ÷ 10.",
+        student="“To find the input, I do the inverse: 21 + 2 = 23.”", watch="21 − 2 = 19 (the same operation). Check forward: 19 − 2 is not 21."),
+    _gd(point="★★ Backward: × 10 is undone by ÷ 10.",
         steps="1. Start at the output: 350. 2. The rule is × 10, so the inverse is ÷ 10. 3. 350 ÷ 10 = 35. 4. Check: 35 × 10 = 350.",
-        tell="“Going backwards, the inverse of × is ÷. Look out: your answer should be smaller than 350.”",
+        tell="“Going backward, the inverse of × is ÷. Look out: your answer should be smaller than 350.”",
         ell="Say the pair together: “times 10, divide by 10”. Gesture hand forward, hand back.",
         tier2="Place value chart: slide the digits of 350 one place right to show ÷ 10.",
-        watch="350 × 10 = 3,500 (the same operation).", stuck="Check forwards: does 35 × 10 make 350?"),
-    _gd(point="★★ One rule for every row: forwards (+ 10) and backwards (− 10).",
-        steps="1. Read the rule: + 10. 2. Row has an input: + 10 forwards. 3. Row has an output: − 10 backwards. 4. Check each row forwards.",
+        watch="350 × 10 = 3,500 (the same operation).", stuck="Check forward: does 35 × 10 make 350?"),
+    _gd(point="★★ One rule for every row: forward (+ 10) and backward (− 10).",
+        steps="1. Read the rule: + 10. 2. Row has an input: + 10 forward. 3. Row has an output: − 10 backward. 4. Check each row forward.",
         tell="“Look at each row on its own. Is the input or the output missing?”",
         ell="Point to “in” and “out” in each row. Frame: “The input is missing, so I do − 10.”",
         watch="Doing + 10 on the rows where the output is given. Say: “Is the empty box in or out?”", tier2="Cover the rows you are not working on."),
@@ -223,16 +223,16 @@ for p, g in zip(L["youdo"], [
         student="“Both are correct because 6 + 9 = 15 and 6 × 2.5 = 15.”", reveals="With one input and output, more than one function can fit.", tier2="Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="Run forwards: 50 × 2 = 100.",
+    _gd(point="Run forward: 50 × 2 = 100.",
         ell="Read the stem aloud once: “The output is ___.” No new words.",
         tier2="Allow doubling: 50 and 50. Times table square on the table.",
         watch="Writing 52 (50 + 2). Note it: re-teach reading the sign tomorrow.",
         reveals="Does the operation to the input."),
-    _gd(point="Run backwards: 45 − 9 = 36.",
-        ell="Point to the red arrow and say “backwards” once before they start.",
+    _gd(point="Run backward: 45 − 9 = 36.",
+        ell="Point to the red arrow and say “backward” once before they start.",
         tier2="Number line from 45: jump back 10, then forward 1.",
         watch="54 (45 + 9, the same operation). Note who writes it for the pre-teach.",
-        reveals="Uses the inverse to find the input. Students who write 54 need the backwards routine again with the red arrow."),
+        reveals="Uses the inverse to find the input. Students who write 54 need the backward routine again with the red arrow."),
 ]): p["guide"] = g
 
 
@@ -242,7 +242,7 @@ FM = lambda inp, rule, out, **k: dict(k="ruletable", rule=rule, inputs=[inp], ou
 add_intros(L,
     prereq=["In this problem we subtract 9 from 45.", "In this problem we find what undoes + 9.", "In this problem we find a missing number."],
     ido=["In this problem we find the rule for dogs and legs.", "In this problem we find the output. The rule is × 6.",
-         "In this problem we find the input. We work backwards."],
+         "In this problem we find the input. We work backward."],
     wedo=["In this problem we find the output. The rule is + 9.", "In this problem we find the input. We undo + 15.",
           "In this problem we find the missing rule.", "In this problem we check Lulwa's rule. We look for another rule."],
     youdo=["In this problem we find the output. The rule is − 7.", "In this problem we find the output. The rule is ÷ 10.",
@@ -275,7 +275,7 @@ L["warm4"] = [
     dict(q=f'Circle the common factors of 12 and 18.{choices([2, 4, 6, 9])}', a="2 and 6", slide="Which are common factors of 12 and 18: 2, 4, 6, 9?", strand="Common factors", when="last month", calc=False),
     dict(q=f'<p class="big">672 ÷ 4 = {BOX}</p>', a="168", slide="672 ÷ 4 = ___", strand="Division", when="last term", calc=True),
 ]
-L["student_intro"] = "In this lesson we will use function machines. We find the output. We work backwards to find the input."
+L["student_intro"] = "In this lesson we will use function machines. We find the output. We work backward to find the input."
 
 
 # ---------- 26 Nov: visual / concrete support card on every problem + warm-up guides (def-only) ----------
@@ -341,7 +341,7 @@ _add_support(L, {
            ["Draw a bar of 50 cut into 10s.", "Count the parts: 5."],
            "“÷ 10: how many 10s are in 50?”", [{"k": "equalgroups", "groups": 5, "each": 10, "item": "cubes"}, {"k": "barmodel", "mode": "group", "total": 50, "each": 10, "groups": "?", "answer": 5}]),
         _S(["Give each bicycle card 2 counters for wheels.", "Count the counters for 2 and 5 bicycles.", "For 18 wheels: put 18 counters in pairs. Count the pairs: 9."],
-           ["Draw 2 wheels under each bicycle.", "Fill the table: × 2 forwards, ÷ 2 backwards."],
+           ["Draw 2 wheels under each bicycle.", "Fill the table: × 2 forward, ÷ 2 backward."],
            "“Each bicycle adds 2 wheels. The rule is × 2.”", [RT("× 2", [1, 2, 5, 9, 16], [2, "?", "?", 18, "?"]), {"k": "equalgroups", "groups": 9, "each": 2, "item": "wheels"}]),
         _S(["Show 21 with 2 rods and 1 cube.", "The machine took 2 away. Put 2 cubes back.", "23 cubes in all."],
            ["Number line 18 to 25.", "Start at 21. Jump + 2 to 23."],
@@ -351,7 +351,7 @@ _add_support(L, {
            "“× 10 made it 10 times as big. ÷ 10 undoes it.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 350}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 35}]),
         _S(["Make each input with rods and cubes.", "Rows with an input: add 1 rod (+ 10).", "Rows with an output: take 1 rod away (− 10)."],
            ["Number line 0 to 40 in 10s.", "Jump + 10 from 8 and 25; jump − 10 from 14 and 40."],
-           "“Is the input or the output empty? Then go forwards or backwards.”", [RT("+ 10", [8, 4, 25, 30], ["?", 14, "?", 40]), {"k": "numberline", "from": 0, "to": 40, "step": 2, "jumps": [[8, 18, "+ 10"], [14, 4, "− 10"], [25, 35, "+ 10"], [40, 30, "− 10"]]}]),
+           "“Is the input or the output empty? Then go forward or backward.”", [RT("+ 10", [8, 4, 25, 30], ["?", 14, "?", 40]), {"k": "numberline", "from": 0, "to": 40, "step": 2, "jumps": [[8, 18, "+ 10"], [14, 4, "− 10"], [25, 35, "+ 10"], [40, 30, "− 10"]]}]),
         _S(["Make 2 groups of 5 cubes: 10.", "Make 5 groups of 5: 25. 10 groups of 5: 50.", "The same × 5 every time."],
            ["Draw arrays 2 × 5, 5 × 5 and 10 × 5.", "Test + 8: 5 + 8 = 13, not 25."],
            "“A rule must work for every pair.”", [RT("× 5", [2, 5, 10], [10, 25, 50], hideRule=True), {"k": "multchart", "col": 5}]),

@@ -266,20 +266,20 @@
   "seePics": [-1, -1, [{"k": "own", "marks": [["dot", 60, 379.68, "b"], ["dot", 60, 68.46000000000001, "r"], ["arrow", 2, 379.68, 2, 246.3, "b"], ["t", -22, 313.0, "6", "b", 30], ["line", -12, 246.3, 60, 246.3, "k"], ["arrow", 2, 246.3, 2, 68.46000000000001, "r"], ["t", -22, 157.4, "8", "r", 30]], "crop": [-60, 0, 264, 482], "h": 300}, {"k": "eq", "rows": ["6 + 8 = ?"]}], {"k": "eq", "rows": ["difference: ? degrees"]}]
  },
  "youdo-4": {
-  "goal": "We find: the floor the lift is on now.",
+  "goal": "We find: the floor the elevator is on now.",
   "steps": [
    "Read the story two times.",
    "Circle 3 and 5.",
    "Start at 3 on the lift line. Down means go down the line.",
    "Jump down to 0 first: 3 jumps of 1 floor.",
    "5 is 3 and 2. Jump down 2 more, 1 at a time, below 0.",
-   "So −1, −2. The lift is on floor −2."
+   "So −1, −2. The elevator is on floor −2."
   ],
   "why": "Down means count back. 3 jumps reach 0, then the rest go below 0.",
   "say": [
    "I jump down to 0.",
    "Then I jump past 0.",
-   "The lift is on floor −2."
+   "The elevator is on floor −2."
   ],
   "answer": "floor −2",
   "keep": [{"k": "story", "nums": ["lift"], "q": "Which floor is it on now?"}, {"k": "story", "nums": ["floor 3", "down 5"], "q": "Which floor is it on now?"}, {"k": "line", "lo": -4, "hi": 5, "vert": true, "pts": [[3, "start", "r"]], "jumps": []}, {"k": "line", "lo": -4, "hi": 5, "vert": true, "pts": [[3, "start", "r"]], "jumps": [[3, 2, "1"], [2, 1, "2"], [1, 0, "3"]]}, {"k": "line", "lo": -4, "hi": 5, "vert": true, "pts": [[3, "start", "r"]], "jumps": [[3, 2, "1"], [2, 1, "2"], [1, 0, "3"], [0, -1, "4"], [-1, -2, "5"]], "ask": [-2]}, [{"k": "line", "lo": -4, "hi": 5, "vert": true, "pts": [[3, "start", "r"], [-2, "", "b"]], "jumps": [[3, 2, "1"], [2, 1, "2"], [1, 0, "3"], [0, -1, "4"], [-1, -2, "5"]]}, {"k": "eq", "rows": ["3 − 5 = −2", "floor −2"]}]],

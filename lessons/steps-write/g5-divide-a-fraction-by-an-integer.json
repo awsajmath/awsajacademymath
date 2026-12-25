@@ -402,7 +402,7 @@
   "pic": {
    "fp": "1umgyep",
    "make": [
-    ["Pour 8/10 of a liter of water into a jug. Each mark is 1/10 of a liter.", {"k": "jug", "jugs": [{"max": 1, "step": 0.1, "lev": 0.8, "unit": "L", "lab": 0.5}]}],
+    ["Pour 8/10 of a liter of water into a pitcher. Each mark is 1/10 of a liter.", {"k": "jug", "jugs": [{"max": 1, "step": 0.1, "lev": 0.8, "unit": "L", "lab": 0.5}]}],
     ["Omar drinks 2/10. Pour 2/10 out. How much is left?", {"k": "jug", "jugs": [{"max": 1, "step": 0.1, "lev": 0.6, "unit": "L", "lab": 0.5}]}],
     ["6 tenths are left. Share them into 3 equal cups.", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "1/10 + 1/10", "names": "cup"}]
    ],

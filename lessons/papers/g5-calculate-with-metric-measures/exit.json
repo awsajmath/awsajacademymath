@@ -21,10 +21,10 @@
   {
    "id": "G5_Calculate_with_metric_measures-exit-1",
    "n": 1,
-   "prompt": "A parcel has a mass of 440 g. Find the mass of 3 parcels in kg.",
+   "prompt": "A package has a mass of 440 g. Find the mass of 3 packages in kg.",
    "kind": "text",
    "answer_line": "___ kg",
-   "read_aloud": "Say: \"A parcel has a mass of 440 g. Find the mass of 3 parcels in kg.\"",
+   "read_aloud": "Say: \"A package has a mass of 440 g. Find the mass of 3 packages in kg.\"",
    "ccss": "5.MD.A.1",
    "source_lesson": {
     "title": "Calculate with metric measures",

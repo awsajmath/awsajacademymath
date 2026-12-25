@@ -174,7 +174,7 @@ L["guide"] = guide(
     one="A ratio says how 2 amounts compare: for every 2 juice, there are 3 water. In a ratio table we multiply both rows by the same number.",
     dnm="Equal ratios come from multiplying both amounts by the same number, never from adding the same number. Find the × from the row we know, then do it to the other row.",
     model="A ratio table: one row per amount with a color chip, the ratio in the first column, the problem's amount in the next column, orange × arrows over and under. Equal groups of colored squares (the tape) show the same ratio.",
-    avoid="Adding the same number to both rows (2 to 3 becomes 4 to 5), mixing up the rows, and reading a ratio backwards.",
+    avoid="Adding the same number to both rows (2 to 3 becomes 4 to 5), mixing up the rows, and reading a ratio backward.",
     strands=["multiply facts", "multiply facts", "divide facts", "count in steps"],
     checks=["2 × 4 = 8.", "3 × 5 = 15.", "5 × 6 = 30."],
     gate="if the facts to 10 × 10 are not secure, give a multiplication chart for every problem and keep to × 2, 3, 4, 5.",

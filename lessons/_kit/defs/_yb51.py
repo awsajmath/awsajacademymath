@@ -1,6 +1,6 @@
 """Shared helpers for year batch yb51 (G4 W22: draw lines and angles accurately, measure angles up to 180°, area of
-rectangles, perimeter of rectangles, convert between metric and imperial units; G5 W22: area and perimeter, area of a
-right-angled triangle, area of a triangle (counting squares), area of any triangle; K W23: fewer, more, same).
+rectangles, perimeter of rectangles, convert between metric and customary units; G5 W22: area and perimeter, area of a
+right triangle, area of a triangle (counting squares), area of any triangle; K W23: fewer, more, same).
 Not a lesson (the leading underscore keeps it from auto-loading).
 Re-exports the yb41 note and sheet helpers and adds big, plain pictures: a protractor with an inner and an outer
 scale, plain angles, a start line to draw on, rectangles and rectilinear shapes with side lengths, triangles on
@@ -283,7 +283,7 @@ def grid_shape(cols, rows, polys, cell=36, key=True, fs=20, dashed=(), write=Fal
 def tri(pts, base=None, height=None, foot=None, top=None, sides=None, unit=34, fill="b", fs=24, letter=None, extra=()):
     """a triangle with a base label (edge 0 = pts[0] to pts[1]), a dashed perpendicular height from `top` to `foot`
     (both in units) with its label beside it, and a right-angle mark at the foot. sides: {edge: label} for the other
-    (slanted) sides. A right-angled triangle: give foot=None and put the height on an edge in `sides`."""
+    (slanted) sides. A right triangle: give foot=None and put the height on an edge in `sides`."""
     lab = dict(sides or {})
     if base is not None:
         lab[0] = base

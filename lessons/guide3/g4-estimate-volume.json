@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "About how many students are in a class?",
    "look_for": {
     "right": "5: 6 · 6: 24 · 7: 25",
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Find 1 jug first, 250 × 4, then multiply by 3 jugs.",
+   "say": "Find 1 pitcher first, 250 × 4, then multiply by 3 pitchers.",
    "ask": "About how much does the bucket hold?",
    "look_for": {
     "right": "about 3,000 cm³ (250 × 4 = 1,000; 1,000 × 3 = 3,000)",
-    "mistake": "Writes 1,000 cm³: stops after 1 jug and forgets the 3 jugs."
+    "mistake": "Writes 1,000 cm³: stops after 1 pitcher and forgets the 3 pitchers."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 30 · 2: about 30 · 3: C (the can has curved sides) · 4: about 108 · 5: 250 × 4 = 1,000 cm³ (1 jug). 1,000 × 3 = about 3,000 cm³.",
+    "right": "1: 30 · 2: about 30 · 3: C (the can has curved sides) · 4: about 108 · 5: 250 × 4 = 1,000 cm³ (1 pitcher). 1,000 × 3 = about 3,000 cm³.",
     "mistake": "Counts only the cubes it can see, not the hidden layers."
    }
   },

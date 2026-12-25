@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "How many tens and ones do you see?", "look_for": {"right": "1: 15 · 2: 3 tens 6 ones (36) · 3: 57 · 4: the square", "mistake": "Box 1: writes 14 for 8 + 7, counting 8 again."}},
   {"n": 4, "say": "Look at our path: today we compare two number sentences with or =.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to subtract across 10.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about comparing.", "ask": "Which is greater, 26 or 28?", "look_for": {"right": "5: 28 · 6: 39 · 7: Yes", "mistake": "6: writes 93: puts the tens and ones in the wrong places."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "Is 40 + 5 the same as 45?", "look_for": {"right": "5: 28 · 6: 39 · 7: Yes", "mistake": "7: says No because 40 + 5 looks different from 45."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "Is 40 + 5 the same as 45?", "look_for": {"right": "5: 28 · 6: 39 · 7: Yes", "mistake": "7: says No because 40 + 5 looks different from 45."}},
   {"n": 7, "say": "Compare the whole side, not one number.", "ask": "Is 5 + 4 equal to 6 + 3?", "look_for": {"right": "Yes. Both are 9, so 5 + 4 = 6 + 3.", "mistake": "Says 6 + 3 is more because 6 is bigger than 5."}},
   {"n": 8, "say": "Look at the whole bar, not one part.", "ask": "What is 3 + 6?", "look_for": {"right": "3 + 6 > 7 + 1 (9 > 8)", "mistake": "Writes < because 7 is bigger than 3."}},
   {"n": 9, "say": "Both have 14, so compare 7 and 9.", "ask": "Which adds more, 7 or 9?", "look_for": {"right": "14 + 7 < 14 + 9", "mistake": "Writes >: turns the open side to the smaller side."}},

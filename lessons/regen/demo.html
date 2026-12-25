@@ -156,8 +156,8 @@ const DEMO = [
                              { label: 'G4, 1,000 less', params: { grade: 'G4', delta: 1000, dir: 'less' }, values: { n: 45318, m: 44318, pic: true }, src: 'Grade 4 · 10, 100, 1,000, 10,000, 100,000 more or less (modeled)' }] },
   { type: 'tensones', opts: [{ label: 'G3, hundreds, tens, ones', params: { grade: 'G3', tier: 3 }, values: { n: 523 }, src: 'Grade 3 · Represent numbers to 1,000 · We Do 3: "Write the number shown." 523 (exact)' },
                              { label: 'G1, tens and ones', params: { grade: 'G1' }, values: { n: 47 }, src: 'Grade 1 · Recognise tens and ones (modeled)' }] },
-  { type: 'partition', opts: [{ label: 'K, tens and ones', params: { grade: 'K', tier: 2 }, values: { n: 35, pic: true }, src: 'KG · Partition into tens and ones · We Do 2: "Partition 35 into tens and ones." (exact)' },
-                              { label: 'G3, partition 259', params: { grade: 'G3', tier: 3 }, values: { n: 259, pic: true }, src: 'Grade 3 · Partition numbers to 1,000: "Partition 259." (exact)' }] },
+  { type: 'partition', opts: [{ label: 'K, tens and ones', params: { grade: 'K', tier: 2 }, values: { n: 35, pic: true }, src: 'KG · Break apart into tens and ones · We Do 2: "Break apart 35 into tens and ones." (exact)' },
+                              { label: 'G3, break apart 259', params: { grade: 'G3', tier: 3 }, values: { n: 259, pic: true }, src: 'Grade 3 · Break apart numbers to 1,000: "Break apart 259." (exact)' }] },
   { type: 'compare', opts: [{ label: 'K, count and compare', params: { grade: 'K', tier: 2 }, values: { a: 7, b: 9, pic: true }, src: 'KG · Less than, greater than, equal to · We Do 1: 7 and 9 (exact)' },
                             { label: 'G2, compare to 1,000', params: { grade: 'G2', tier: 6 }, values: { a: 538, b: 583, pic: false }, src: 'Grade 2 · Compare numbers to 1,000: 538 and 583 (exact)' },
                             { label: 'K, circle the greater number', params: { grade: 'K', form: 'circle', which: 'greater', tier: 0 }, values: { a: 2, b: 5, pic: true }, src: 'KG · Fewer, more, same · Check 3: "Which number is bigger? Circle it." 2 and 5 (exact; circle in place)' },
@@ -168,7 +168,7 @@ const DEMO = [
                                { label: 'G2, 0 to 1,000', params: { grade: 'G2' }, values: { a: 0, step: 100, count: 10, labels: [0, 10], at: 6 }, src: 'Grade 2 · Number line to 1,000 (modeled)' }] },
   { type: 'round', opts: [{ label: 'G3, nearest 10', params: { grade: 'G3', place: 10, tier: 3 }, values: { n: 144, ans: 140 }, src: 'Grade 3 · Round to the nearest 10 · I Do 3: "Round 144 to the nearest 10." (exact)' },
                           { label: 'G4, nearest 1,000', params: { grade: 'G4', place: 1000 }, values: { n: 21075, ans: 21000 }, src: 'Grade 4 · Round to the nearest 10, 100 or 1,000: 21,075 (exact)' }] },
-  { type: 'digitvalue', opts: [{ label: 'G2, value of a digit', params: { grade: 'G2', tier: 3 }, values: { n: 462, k: 1, chart: false }, src: 'Grade 2 · Partition numbers to 1,000 · We Do 3: the 6 in 462 (exact)' },
+  { type: 'digitvalue', opts: [{ label: 'G2, value of a digit', params: { grade: 'G2', tier: 3 }, values: { n: 462, k: 1, chart: false }, src: 'Grade 2 · Break apart numbers to 1,000 · We Do 3: the 6 in 462 (exact)' },
                                { label: 'G4, value of a digit', params: { grade: 'G4' }, values: { n: 83145, k: 3, chart: false }, src: 'Grade 4: the 3 in 83,145 (exact)' },
                                { label: 'G2, circle the value', params: { grade: 'G2', form: 'circle', tier: 2 }, values: { n: 462, k: 1, chart: false }, src: 'Grade 2 · Partition numbers to 1,000 · We Do 3: "Circle the value of the 6 in 462." 6, 60, 600 (exact; circle in place)' },
                                { label: 'G5, circle the value', params: { grade: 'G5', form: 'circle', tier: 8 }, values: { n: 362415, k: 4, chart: false }, src: 'Grade 5 · Numbers to 1,000,000 · We Do 5: "Circle the value of the 6 in 362,415." (exact; the lesson\'s a) to d) list becomes circle in place)' }] },
@@ -176,7 +176,7 @@ const DEMO = [
                             { label: 'G4, × 100', params: { grade: 'G4', op: '×', power: 2 }, values: { a: '513', ans: '51300' }, src: 'Grade 4 · Powers of 10 · I Do 1: 513 × 100 (exact)' },
                             { label: 'G5, ÷ 100 (decimals)', params: { grade: 'G5', op: '÷', power: 2, tier: 7 }, values: { a: '47', ans: '0.47' }, src: 'Grade 5 (stretch): decimal answer with circles (modeled)' }] },
   { type: 'sequence', opts: [{ label: 'G1, count in 5s', params: { grade: 'G1', step: 5 }, values: { seq: [15, 20, 25, 30, 35, 40], blanks: [3, 4], back: false }, src: 'Grade 1 · Count in 2s, 5s and 10s (modeled)' },
-                             { label: 'K, count back in 1s', params: { grade: 'K', step: 1, tier: 2 }, values: { seq: [16, 15, 14, 13, 12, 11], blanks: [4], back: true }, src: 'KG · Count backwards within 20 (modeled)' }] },
+                             { label: 'K, count back in 1s', params: { grade: 'K', step: 1, tier: 2 }, values: { seq: [16, 15, 14, 13, 12, 11], blanks: [4], back: true }, src: 'KG · Count backward within 20 (modeled)' }] },
   { type: 'numwords', opts: [{ label: 'G2, words to numerals', params: { grade: 'G2' }, values: { n: 947 }, src: 'Grade 2 · Read and write numbers to 1,000 in words (modeled)' },
                              { label: 'G5, millions', params: { grade: 'G5' }, values: { n: 4505604 }, src: 'Grade 5 · Read and write numbers to 10,000,000 (modeled)' }] }
 ];

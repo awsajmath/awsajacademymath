@@ -1,4 +1,4 @@
-"""G1 · Flexibly partition numbers to 100 (support block; WRM Year 2 content, W33).
+"""G1 · Break apart numbers to 100 in different ways (support block; WRM Year 2 content, W33).
 Sources: WRM Y2 Autumn Block 1 (Place value) Step 7 teaching slides, worksheet, answers, true or false, TA pre-teach and
 its Guide D teaching guide (Curriculum Hub). A number can be split into tens and ones in more than one way: break 1 ten
 into 10 ones and the whole stays the same (35 = 30 + 5 = 20 + 15). Pictures are our own: tens rods and ones cubes,
@@ -35,7 +35,7 @@ L = dict(
     id="G1_Flexibly_partition_numbers_to_100", warm_h=30, check_h=46,
     tools=["bundles", "partwhole", "pvchart", "hundred"],
     grade="Grade 1",
-    title="Flexibly partition numbers to 100",
+    title="Break apart numbers to 100 in different ways",
     ican="I can split a 2-digit number into tens and ones in different ways.",
     ccss="1.NBT.B.2, 2.NBT.A.1",
     wrm="WRM Year 2 · Autumn Block 1 · Step 7",
@@ -51,7 +51,7 @@ L = dict(
         stem="___ is ___ tens and ___ ones. ___ = ___ + ___.",
     ),
     ido=[
-        dict(prompt="Partition 35 into tens and ones.", svg=tpw(3, 5, 35, [30, None]), work=big("35 = 30 + {B}"), a="5",
+        dict(prompt="Break apart 35 into tens and ones.", svg=tpw(3, 5, 35, [30, None]), work=big("35 = 30 + {B}"), a="5",
              notes="Count the tens: 3 tens is 30. Count the ones: 5. 35 = 30 + 5."),
         dict(prompt="1 ten is broken into 10 ones. Complete.", svg=tpw(2, 15, 35, [20, None]), work=big("35 = 20 + {B}"), a="15",
              notes="Unbundle 1 ten: now 2 tens and 15 ones. Count them all: still 35. 35 = 20 + 15."),
@@ -67,8 +67,8 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Count. Complete.", svg=TO(1, 17, s=44), work=big("27 = 10 + {B}"), a="17"),
         dict(stars=1, prompt="Complete the part-whole model.", svg=PW(38, [20, None], r=50), work=big("38 = 20 + {B}"), a="18"),
-        dict(stars=1, prompt="Partition 45 in 2 ways.", work=big("45 = 40 + {B}") + big("45 = 30 + {B}"), a="5 · 15"),
-        dict(stars=2, prompt="Partition 63 in 2 ways.", work=big("63 = 50 + {B}") + big("63 = 40 + {B}"), a="13 · 23"),
+        dict(stars=1, prompt="Break apart 45 in 2 ways.", work=big("45 = 40 + {B}") + big("45 = 30 + {B}"), a="5 · 15"),
+        dict(stars=2, prompt="Break apart 63 in 2 ways.", work=big("63 = 50 + {B}") + big("63 = 40 + {B}"), a="13 · 23"),
         dict(stars=2, prompt="Circle all the ways to make 52.", work=choices(["40 + 12", "30 + 22", "50 + 20", "20 + 32"]),
              a="40 + 12, 30 + 22 and 20 + 32"),
         dict(stars=2, prompt="2 tens and 15 ones. Which number is it? Circle it.", work=mc(["215", "35", "25"]), a="b) 35"),
@@ -77,17 +77,17 @@ L = dict(
              work=TF + fr("2 tens and 13 ones is {B}."), a="False. It is 33."),
     ],
     exit=[
-        dict(wide=True, prompt="Partition 53 in 2 ways.", work=big("53 = 50 + {B}") + big("53 = 40 + {B}"), a="3 · 13"),
+        dict(wide=True, prompt="Break apart 53 in 2 ways.", work=big("53 = 50 + {B}") + big("53 = 40 + {B}"), a="3 · 13"),
         dict(wide=True, prompt="Luay says: “74 = 30 + 40.” Circle True or False.", work=TF, a="False. 30 + 40 = 70, not 74."),
     ],
 )
 L["student_intro"] = "In this lesson we will split numbers into tens and ones in different ways. The number stays the same."
 finish_warm(L, WARM4, "Count on from 6 for box 1; build 8 and 8 with cubes for box 2; touch each rod, then each cube for box 3; use a geared clock for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 7 · Flexibly partition numbers to 100"
+L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 7 · Break apart numbers to 100 in different ways"
 L["guide_url"] = "https://drive.google.com/file/d/1b3k6ZwEr5bgsLnGsuYXY9y4dSW9czTir/view"
 L["guide"] = guide(
-    one="A 2-digit number can be partitioned in more than one way: break 1 ten into 10 ones and the whole stays the same: “___ is ___ tens and ___ ones.”",
+    one="A 2-digit number can be broken apart in more than one way: break 1 ten into 10 ones and the whole stays the same: “___ is ___ tens and ___ ones.”",
     dnm="unbundle a REAL ten into 10 ones: the parts change, the whole does not. 15 ones is fine: “1 ten and 17 ones is still 27.”",
     model="Bundled straws or tens rods, then a part-whole model with the same number.",
     avoid="Adding or subtracting across 10 (later). Writing digits side by side (2 tens 15 ones as “215”).",
@@ -97,21 +97,21 @@ L["guide"] = guide(
     vocab=[("partition", "split a number into parts"), ("tens", "groups of 10"), ("ones", "single cubes")],
     words=["“How many tens? How many ones?”", "“Break 1 ten. How many ones now?”", "“Is it still the same number? How do you know?”",
            "“Can you find another way?”"],
-    routine="Read the number as tens and ones, write the usual partition, unbundle 1 ten, count again, write the new partition, say the stem.",
-    route=["Read the number as tens and ones.", "Show the usual partition in a part-whole model.", "Unbundle 1 ten into 10 ones.",
+    routine="Read the number as tens and ones, write the usual way to break apart, unbundle 1 ten, count again, write the new way to break apart, say the stem.",
+    route=["Read the number as tens and ones.", "Show the usual way to break apart in a part-whole model.", "Unbundle 1 ten into 10 ones.",
            "Count again: same whole, new parts (30 + 5 to 20 + 15).", "Say the stem for each way.", "Then list more ways and spot the pattern."],
     ido_watch=["<b>Thinks ones must be 9 or fewer:</b> “1 ten and 17 ones is still 27. Count them all.”", "<b>Writes 6 for 46 = 30 + ?:</b> “Where did the other ten go?”"],
     talk="Partner A takes 1 ten and swaps it for 10 ones. Partner B says the new tens and ones and checks the total.",
     wedo_watch=["<b>Agrees with Bilal:</b> “Build 40 and 6. Is it 56?”", "<b>Writes 4 for 64 = 50 + ?:</b> “64 has 6 tens. Where is the 6th ten?”"],
     stuck="Give real tens rods and ones cubes. Swap 1 rod for 10 cubes and count everything again.",
     indep="Check every child's first ★ problem within 2 minutes. Base 10 on every table. Read each question aloud.",
-    skip="Protect: 2 ways to partition with base 10. Leave 81 = ___ + 21 and Joud (★★★) until unbundling is secure.",
+    skip="Protect: 2 ways to break apart with base 10. Leave 81 = ___ + 21 and Joud (★★★) until unbundling is secure.",
     exits=["53 = 50 + 3 and 53 = 40 + 13.", "False: 30 + 40 = 70."],
     show="Show 2 tens and 15 ones. “Luay says 215. What is it really? How do you know?” (35.)",
     stems="“___ is ___ tens and ___ ones.” “___ = ___ + ___.” “It is still ___ because ___.”",
     support="Base 10, bundled straws, part-whole mats, a hundred square.",
 )
-L["learn_guide"] = gd(intro="In this part we learn 3 words: partition, tens and ones.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: break apart, tens and ones.",
                       point="3 tens and 5 ones is 35. Break 1 ten into 10 ones: 2 tens and 15 ones. We did not add or take away any cubes, so it is still 35.",
                       ell="Point to a rod: “1 ten.” Point to a cube: “1 one.” Break a ten with hands apart: “break”. Students echo.",
                       student="“35 is 2 tens and 15 ones.” Choral, partner, alone.",
@@ -122,13 +122,13 @@ attach(L, {
     "prereq": [
         N("In this problem we count tens and ones.", "4 rods are 4 tens; 5 cubes are 5 ones.", ["Count the rods: 4.", "Count the cubes: 5."],
           "Frame: “4 tens and 5 ones.”", "Touch each rod, then each cube.", "Counting rods as ones. Response: “Each rod is 10.”", tools=[BUN(4, 5)]),
-        N("In this problem we partition 45.", "45 is 4 tens and 5 ones: 40 + 5.", ["40 is the tens.", "5 is the ones."], "Frame: “45 = 40 + 5.”",
+        N("In this problem we break apart 45.", "45 is 4 tens and 5 ones: 40 + 5.", ["40 is the tens.", "5 is the ones."], "Frame: “45 = 40 + 5.”",
           "Base 10.", "Writing 4. Response: “4 tens is 40. What is left?”", tools=[PWT(45, [40, 5])]),
         N("In this problem we write the number.", "3 tens and 2 ones is 32.", ["3 tens: 30.", "2 ones: 32."], "Frame: “3 tens and 2 ones is 32.”",
           "Count in 10s, then 1s.", "Writing 23. Response: “Tens first.”", tools=[BUN(3, 2)]),
     ],
     "ido": [
-        N("In this problem we partition into tens and ones.", "3 tens is 30 and 5 ones is 5: 35 = 30 + 5.", ["Count the tens: 30.", "Count the ones: 5.", "Write 5."],
+        N("In this problem we break apart into tens and ones.", "3 tens is 30 and 5 ones is 5: 35 = 30 + 5.", ["Count the tens: 30.", "Count the ones: 5.", "Write 5."],
           "Frame: “35 is 3 tens and 5 ones.”", "Build 35 with base 10.", "Writing 3. Response: “How many ones?”",
           say="“How many tens? How many ones?”", tools=[BUN(3, 5)]),
         N("In this problem we break a ten.", "1 ten is now 10 ones: 2 tens and 15 ones. We still have 35.", ["Count the tens: 20.", "Count the ones: 15.", "35 = 20 + 15."],
@@ -149,9 +149,9 @@ attach(L, {
           "Base 10.", "Writing 7. Response: “Count all the ones.”", tell="“More than 9 ones is OK.”", tools=[BUN(1, 17)]),
         N("In this problem we use 2 tens for 38.", "38 has 3 tens. Use 2 tens; 1 ten joins the ones: 18.", ["38 = 30 + 8.", "Break 1 ten: 20 + 18."],
           "Frame: “38 = 20 + 18.”", "Build 38, break 1 rod.", "Writing 8. Response: “Where is the 3rd ten?”", tell="“The whole stays the same.”", tools=[PWT(38, [20, 18])]),
-        N("In this problem we partition 45 in 2 ways.", "40 + 5, then break a ten: 30 + 15.", ["45 = 40 + 5.", "Break 1 ten: 30 + 15."],
+        N("In this problem we break apart 45 in 2 ways.", "40 + 5, then break a ten: 30 + 15.", ["45 = 40 + 5.", "Break 1 ten: 30 + 15."],
           "Frame: “45 = 30 + 15.”", "Base 10.", "Writing 5 both times. Response: “30 is 1 ten less.”", tell="“1 ten less means 10 more ones.”", tools=[BUN(3, 15)]),
-        N("In this problem we partition 63 in 2 ways.", "50 + 13, and 40 + 23.", ["63 = 50 + 13.", "63 = 40 + 23."], "Frame: “63 = 40 + 23.”",
+        N("In this problem we break apart 63 in 2 ways.", "50 + 13, and 40 + 23.", ["63 = 50 + 13.", "63 = 40 + 23."], "Frame: “63 = 40 + 23.”",
           "Base 10.", "Writing 3 and 3. Response: “How many ones now?”", tell="“Check: count it all back to 63.”", tools=[BUN(4, 23)]),
         N("In this problem we circle all the ways.", "40 + 12, 30 + 22 and 20 + 32 all make 52. 50 + 20 is 70.", ["Add each card.", "Circle every 52."],
           "Frame: “40 + 12 = 52.”", "Base 10 for each.", "Circling only 1. Response: “There may be more than 1.”", tell="“Check every card.”", tools=[BUN(4, 12)]),
@@ -165,8 +165,8 @@ attach(L, {
           reveals="Knows digits are not just written side by side.", tools=[BUN(2, 13)]),
     ],
     "exit": [
-        N("In this problem we partition 53 in 2 ways.", "50 + 3 and 40 + 13.", ["53 = 50 + 3.", "Break a ten: 40 + 13."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 3 and 3. Note it.", reveals="Standard and unbundled partitions.", tools=[BUN(5, 3), BUN(4, 13)]),
+        N("In this problem we break apart 53 in 2 ways.", "50 + 3 and 40 + 13.", ["53 = 50 + 3.", "Break a ten: 40 + 13."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 3 and 3. Note it.", reveals="Standard and unbundled ways to break apart.", tools=[BUN(5, 3), BUN(4, 13)]),
         N("In this problem we check Luay.", "30 + 40 = 70, not 74.", ["Add 30 + 40.", "Circle False."], "Read the question aloud.", "Read aloud.",
           "Circling True. Note it.", reveals="Keeps the whole the same.", tools=[BUN(7, 4), PWT(74, [70, 4])]),
     ],
@@ -397,7 +397,7 @@ add_problem(L, "youdo", dict(stars=1, prompt="Count. Complete.", svg=TO(2, 16, s
             tools=({"k": "base10", "a": 36, "op": "show", "cols": ["T", "O"]}, PWT(36, [20, 16])),
             nopencil=dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[15, 16, 17], answer=16,
                           correct_when='Shows 16 (the number cards): 16', tool=PWT(36, [20, 16])), at=1)
-set_stars(L["youdo"][3], 2)     # "Partition 45 in 2 ways" follows as ★★, next to "Partition 63 in 2 ways"
+set_stars(L["youdo"][3], 2)     # "Break apart 45 in 2 ways" follows as ★★, next to "Break apart 63 in 2 ways"
 _U = "Reteach the prerequisite: 10 ones make 1 ten. Swap a real rod for 10 cubes and count them all."
 _TO = "Reteach the prerequisite: read a number as tens and ones. Build it with rods and cubes: count the rods in 10s, then the cubes."
 _PW = "Reteach the prerequisite: a part-whole model. Put the cubes for each part on a mat, then push them together: the whole."

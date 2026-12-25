@@ -256,7 +256,7 @@ _even = lambda n, what: _S([f"Count out {n} cubes, one for each {what}.", "Make 
                            f"“Everyone has a partner, so {n} is even.”", _P(n))
 _sup26(L, {
     "prereq": [
-        _S(["Put a cube on each car.", "Move each cube off as you count: 1 to 8."], ["Tick each car as you count.", "Say the last number: 8."],
+        _S(["Put a cube on each car.", "Move each cube off as you count: 1 to 8."], ["Check off each car as you count.", "Say the last number: 8."],
            "“The last number tells how many: 8.”", [{"k": "counters", "n": 8, "color": "red", "rows": 4}, {"k": "objects", "kind": "car", "n": 8}]),
         _S(["Make 2 rows of 3 apples and 2 rows of 3 and 2.", "Match them one to one.", "3 and 3: every apple has a match."], ["Draw a line from each apple to one in the other group.", "Circle the box where none is left alone."],
            "“3 and 3 match, so the groups are the same.”", [{"k": "partwhole", "whole": 6, "parts": [3, 3]}, {"k": "objects", "items": [{"kind": "apple", "n": 3, "color": "red"}, {"kind": "apple", "n": 3, "color": "green"}]}]),
@@ -283,7 +283,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 6."],
           point="The last number we say tells how many. 6 dots: 2 rows of 3.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot as you count.",
           watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 6}],
-          support=_S(["Put a counter on each of the 6 dots.", "Move each one off as you count."], ["Draw the 6 dots.", "Tick each dot as you count."],
+          support=_S(["Put a counter on each of the 6 dots.", "Move each one off as you count."], ["Draw the 6 dots.", "Check off each dot as you count."],
                      "“The last number tells how many: 6.”", [{"k": "dotcards", "n": 6}, {"k": "counters", "n": 6, "color": "red", "rows": 3}])),
     _gd26(intro="In this box we find the square.", steps=["Look at the 3 shapes.", "Count the sides of each one.", "Circle the square: 4 sides the same."],
           point="A square has 4 straight sides, all the same length.", ell="Frame: “This is a square.”", tier2="Trace each shape with a finger.",
@@ -293,7 +293,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the stars and circle the number.", steps=["Touch each star.", "Say one number for each star.", "The last number is 9. Circle 9."],
           point="Touch each star once. The last number tells how many: 9.", ell="Frame: “There are 9 stars.”", tier2="Cross out each star as you count it.",
           watch="Missing a star and circling 8. Response: “Touch each star once. Count again.”", tools=[{"k": "objects", "kind": "star", "n": 9}, {"k": "numcards", "from": 8, "to": 10}],
-          support=_S(["Put a counter on each star.", "Move the counters into a ten frame as you count: 9."], ["Tick each star as you count.", "Find the card 9."],
+          support=_S(["Put a counter on each star.", "Move the counters into a ten frame as you count: 9."], ["Check off each star as you count.", "Find the card 9."],
                      "“9 stars: one empty box on the ten frame.”", [{"k": "tenframe", "count": 9}, {"k": "numcards", "from": 8, "to": 10}])),
     _gd26(intro="In this box we find double 4.", steps=["Count the fingers on one hand: 4.", "Count on with the other hand: 5, 6, 7, 8.", "Circle 8."],
           point="Double 4 means 4 and 4 more: 8.", ell="Frame: “Double 4 is 8.”", tier2="Show 4 fingers on each hand and count them all.",

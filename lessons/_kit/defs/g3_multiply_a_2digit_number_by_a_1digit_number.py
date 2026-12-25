@@ -32,7 +32,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'3 × 20 = ? Circle.{choices(["6", "23", "60"])}', a="60", slide="3 × 20 = ? 6, 23 or 60?"),
-        dict(q=f'Partition 34.{big(f"34 = {BOX} tens and {BOX} ones")}', a="3 tens and 4 ones", slide="34 = ___ tens and ___ ones"),
+        dict(q=f'Break apart 34.{big(f"34 = {BOX} tens and {BOX} ones")}', a="3 tens and 4 ones", slide="34 = ___ tens and ___ ones"),
         dict(q=f'4 × 6 = ? Circle.{choices(["10", "24", "46"])}', a="24", slide="4 × 6 = ? 10, 24 or 46?"),
     ],
     intro=dict(
@@ -65,7 +65,7 @@ L = dict(
              notes="ASK: “2 ones × 8?” (16.) “Where does the 1 ten go?” Amal forgot the exchanged ten. 33 tens: 336."),
         dict(prompt="Tickets cost QR 5 each. 56 tickets are sold. How much money is that?", work=fr(f"QR {BOX}"),
              a="56 × 5: 6 × 5 = 30, 50 × 5 = 250, 30 + 250 = 280. QR 280.",
-             notes="ASK: “Add or multiply? Why?” (56 groups of 5.) Partition: 6 × 5 = 30, 50 × 5 = 250. 280. Answer in riyals: QR 280."),
+             notes="ASK: “Add or multiply? Why?” (56 groups of 5.) Break apart: 6 × 5 = 30, 50 × 5 = 250. 280. Answer in riyals: QR 280."),
     ],
     youdo=[
         dict(stars=1, prompt="Find 4 × 23. Use the chart.", svg=CH(2, 3, 4), work=fr(f"4 × 23 = {BOX}"), a="92 (12 + 80)"),
@@ -87,7 +87,7 @@ L = dict(
 L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 1 · Step 9 · Multiply a 2-digit number by a 1-digit number"
 L["guide_url"] = "https://drive.google.com/file/d/11XCTq1iUBqoW2OuUDNFzRt75e8NOyp-i/view"
 L["guide"] = guide(
-    one="Multiply a 2-digit number by a 1-digit number by partitioning into tens and ones, multiplying each part, then adding the partial products: “___ ones × ___, ___ tens × ___, then add the parts.”",
+    one="Multiply a 2-digit number by a 1-digit number by breaking apart into tens and ones, multiplying each part, then adding the partial products: “___ ones × ___, ___ tens × ___, then add the parts.”",
     dnm="Start in the ones. 3 tens × 4 is 12 TENS = 120, not 12. Exchange when a column has 10 or more.",
     model="Place value counters in a chart (one row per group) beside the expanded column method with partial products; then the short method.",
     avoid="Jumping to the short method before the expanded method makes sense. Dropping the 0 on the tens product.",
@@ -95,7 +95,7 @@ L["guide"] = guide(
     checks=["3 × 20 = 60 from 3 × 2 = 6.", "34 = 3 tens and 4 ones.", "4 × 6 = 24."],
     gate="if a student cannot say 3 × 20 = 60 from 3 × 2 = 6, stay here: 2 × 4, then 2 × 40, with counters (instructional assistant pre-teach).",
     vocab=[("partition", "split into tens and ones"), ("partial product", "the answer for one part"), ("exchange", "swap 10 for 1 of the next column")],
-    words=["“Partition it: how many tens, how many ones?”", "“Start in the ones column. What is ones × ___?”",
+    words=["“Break it apart: how many tens, how many ones?”", "“Start in the ones column. What is ones × ___?”",
            "“Now the tens. Do we need to exchange?”", "“Add the parts. What is the total?”"],
     routine="Read it, build it in the chart, say each part, record it, add and check.",
     route=["21 × 4 in the chart: no exchange, 84.", "32 × 4 expanded: 8 + 120 = 128.", "24 × 4 short: 16 ones, exchange 1 ten, 96."],
@@ -104,7 +104,7 @@ L["guide"] = guide(
     wedo_watch=["<b>Forgets the exchanged ten</b> (Amal, 326): “Where did the 1 ten go?”", "<b>Adds instead of multiplying</b> (56 + 5): “56 groups of 5.”"],
     stuck="Back to the expanded method: write the 2 partial products before the short method. Give a multiplication chart.",
     indep="Check every student's first ★ problem within 2 minutes. Place value counters, charts and a multiplication chart on the tables.",
-    skip="Protect: partition, multiply each part, add (★ problems). Leave the ★★★ 2-step flowers problem until the method is secure.",
+    skip="Protect: break apart, multiply each part, add (★ problems). Leave the ★★★ 2-step flowers problem until the method is secure.",
     exits=["34 × 6 = 204. Shows: multiplies each part and exchanges.", "71 × 3 = 213. Shows: the column method with place value."],
     show="Show 43 × 3 in a chart. “Which column do we start in? Do we exchange?” (Ones first; 12 tens = 1 hundred 2 tens; 129.)",
     stems="“32 is 3 tens and 2 ones.” “2 ones × 4 is 8 ones.” “3 tens × 4 is 12 tens, so I exchange for 1 hundred.” “8 + 120 is 128.”",
@@ -115,7 +115,7 @@ for p, g in zip(L["prereq"], [
     dict(intro="In this problem we multiply by a multiple of 10.", point="3 × 2 = 6, so 3 × 2 tens = 6 tens = 60.", ell="Frame: “3 × 2 tens = ___ tens.”",
          tier2="3 rows of 2 ten counters.", watch="Circling 6. Response: “6 what? 6 tens.”", stuck="Gate: if this is not secure, run the instructional assistant pre-teach.",
          tools=[PV_T(60, H), MC_T(3)]),
-    dict(intro="In this problem we partition 34.", point="34 = 3 tens and 4 ones = 30 + 4.", ell="Frame: “34 is ___ tens and ___ ones.”",
+    dict(intro="In this problem we break apart 34.", point="34 = 3 tens and 4 ones = 30 + 4.", ell="Frame: “34 is ___ tens and ___ ones.”",
          tier2="Build 34 with counters.", watch="Writing 4 tens. Response: “Which digit is in the tens place?”", tools=[PV_T(34, H)]),
     dict(intro="In this problem we recall a fact.", point="4 × 6 = 24.", ell="Frame: “4 × 6 = ___.”", tier2="Multiplication chart: column 4, down to 6.",
          watch="Circling 10 (adds). Response: “× means groups of.”", tools=[MC_T(4)]),
@@ -202,7 +202,7 @@ done(L, ["multiply facts", "rounding", "improper fractions", "money"],
      "Read the boxes aloud. Have a multiplication chart, a number line 400 to 500, fraction strips and play coins.",
      dict(intro="In this lesson we will multiply a 2-digit number. We multiply the ones, then the tens, then add the parts.",
           point="32 × 4 is 4 groups of 32. Each group has 3 tens and 2 ones, so we multiply each part and add. The chart shows why 3 tens × 4 is 120.",
-          ell="Pre-teach 3 words: partition (split hands apart), partial product (point to one row), exchange (swap gesture).",
+          ell="Pre-teach 3 words: break apart (split hands apart), partial product (point to one row), exchange (swap gesture).",
           student="“___ ones × ___ = ___. ___ tens × ___ = ___. ___ + ___ = ___.” Choral, partner, alone.",
           tier2="Place value counters in a chart beside the written method. Give a multiplication chart so facts do not block the method.",
           watch="Students who write 12 for 3 tens × 4. Response: “12 what? 12 tens. That is 120.”"))

@@ -36,7 +36,7 @@ FIX = [
  ('g5-line-graphs', r'Draw a dashed line across from 11 to the blue line', 'Draw a dashed line across from 15 to the blue line'),
  # Kindergarten, PK4
  ('k-before-and-after', r'Point to brush teeth\. It has the sun\.</li><li>Point to bed\. It has the moon\.', 'Point to brush teeth. Point to bed. Both have the moon.</li><li>Ask: which do you do first?'),
- ('k-add-by-counting-on-within-20', r'cars park in a car park', 'cars park in a parking lot'),
+ ('k-add-by-counting-on-within-20', r'cars park in a parking lot', 'cars park in a parking lot'),
  ('pk-take-away', r'so the empty boxes show what went\.', 'so the counters that are left show how many are left.'),
  ('pk-take-away', r'“The empty boxes show what went\. First 9', '“Count the counters that are left. First 9'),
  ('pk-take-away', r'“The \*empty boxes\* / show what went\.', '“Count the counters / that *are left*.'),

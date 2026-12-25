@@ -1363,7 +1363,7 @@
  "warm-3": {
   "goal": "We find: the cube.",
   "steps": [
-   "A has long faces. It is a cuboid.",
+   "A has long faces. It is a rectangular prism.",
    "C has a curved surface. It is a cylinder.",
    "A cube has only square faces.",
    "So B is the cube. Circle B."
@@ -1921,14 +1921,14 @@
  "ido-0": {
   "goal": "We find: the odd one out.",
   "steps": [
-   "A, B and D are cuboids.",
-   "A cuboid has only flat faces.",
-   "One shape is not a cuboid. It has a curved surface.",
+   "A, B and D are rectangular prisms.",
+   "A rectangular prism has only flat faces.",
+   "One shape is not a rectangular prism. It has a curved surface.",
    "So C is the odd one out. Circle C, the cylinder."
   ],
   "why": "The odd one out does not match the others.",
   "say": [
-   "3 shapes are cuboids.",
+   "3 shapes are rectangular prisms.",
    "C is a cylinder.",
    "C is the odd one out."
   ],
@@ -2132,7 +2132,7 @@
      }
     ],
     [
-     "Yes. A and B are cuboids.",
+     "Yes. A and B are rectangular prisms.",
      {
       "k": "own",
       "crop": [
@@ -2176,7 +2176,7 @@
      }
     ],
     [
-     "Look at C and D. Which one is not a cuboid?",
+     "Look at C and D. Which one is not a rectangular prism?",
      {
       "k": "own",
       "crop": [
@@ -3214,13 +3214,13 @@
    "B is a cube. It has only flat faces. It does not roll.",
    "C is a cylinder. It has a curved surface. It rolls.",
    "D is a pyramid. It has only flat faces. It does not roll.",
-   "So tick A and C."
+   "So check A and C."
   ],
   "why": "A curved surface can roll.",
   "say": [
    "The sphere rolls.",
    "The cylinder rolls.",
-   "Tick A and C."
+   "Check A and C."
   ],
   "answer": "A, the sphere, and C, the cylinder, roll.",
   "pic": {
@@ -4370,7 +4370,7 @@
      }
     ],
     [
-     "So tick each shape with a curved surface.",
+     "So check off each shape with a curved surface.",
      {
       "k": "own"
      }
@@ -4394,17 +4394,17 @@
  "youdo-2": {
   "goal": "We find: the shapes that roll.",
   "steps": [
-   "A is a cuboid. It has only flat faces. It does not roll.",
+   "A is a rectangular prism. It has only flat faces. It does not roll.",
    "B is a sphere. It has a curved surface. It rolls.",
    "C is a pyramid. It has only flat faces. It does not roll.",
    "D is a cylinder. It has a curved surface. It rolls.",
-   "So tick B and D."
+   "So check B and D."
   ],
   "why": "A curved surface can roll.",
   "say": [
    "The sphere rolls.",
    "The cylinder rolls.",
-   "Tick B and D."
+   "Check B and D."
   ],
   "answer": "B, the sphere, and D, the cylinder, roll.",
   "pic": {
@@ -5482,7 +5482,7 @@
      }
     ],
     [
-     "So tick each shape with a curved surface.",
+     "So check off each shape with a curved surface.",
      {
       "k": "own"
      }
@@ -5501,17 +5501,17 @@
   "steps": [
    "A is a cube. It has a flat top. It stacks.",
    "B is a sphere. It has no flat face. It does not stack.",
-   "C is a cuboid. It has a flat top. It stacks.",
+   "C is a rectangular prism. It has a flat top. It stacks.",
    "D is a cone. It has a point at the top. It does not stack.",
-   "So tick A and C."
+   "So check A and C."
   ],
   "why": "A block stays on a flat top.",
   "say": [
    "The cube stacks.",
-   "The cuboid stacks.",
-   "Tick A and C."
+   "The rectangular prism stacks.",
+   "Check A and C."
   ],
-  "answer": "A, the cube, and C, the cuboid, stack.",
+  "answer": "A, the cube, and C, the rectangular prism, stack.",
   "pic": {
    "fp": "c88z7h",
    "make": [
@@ -6023,7 +6023,7 @@
      }
     ],
     [
-     "So tick each shape with a flat top.",
+     "So check off each shape with a flat top.",
      {
       "k": "own"
      }
@@ -6328,7 +6328,7 @@
   "steps": [
    "The second hoop has red, yellow and blue shapes. It is not one color.",
    "The first hoop: a sphere, a cylinder and a cone. They all have a curved surface.",
-   "The second hoop: a cube, a cuboid and a pyramid. They have only flat faces.",
+   "The second hoop: a cube, a rectangular prism and a pyramid. They have only flat faces.",
    "So the rule is curved or flat. Circle “curved or flat”."
   ],
   "why": "The rule is what is the same in every hoop.",
@@ -6862,17 +6862,17 @@
    "A is a sphere. It has no flat face. It does not stack.",
    "B is a cube. It has a flat top. It stacks.",
    "C is a cone. It has a point at the top. It does not stack.",
-   "D is a cuboid. It has a flat top. It stacks.",
-   "So tick B and D."
+   "D is a rectangular prism. It has a flat top. It stacks.",
+   "So check B and D."
   ],
   "why": "A block stays on a flat top.",
   "say": [
    "The cube stacks.",
-   "The cuboid stacks.",
-   "Tick B and D."
+   "The rectangular prism stacks.",
+   "Check B and D."
   ],
-  "answer": "B, the cube, and D, the cuboid, stack.",
-  "pic": {"fp": "c88z7h", "make": [["Put 4 real shapes on a tray like this.", {"k": "own"}], ["Put a block on top of A. Does it stay?", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["fill", 43, 0, 30, 30, "w"], ["t", 16, 18, "A", "k", 38], ["fill", 39.0, 8, 34, 34, "w"], ["fill", 49.0, -2, 34, 10, "w"], ["fill", 73.0, 1, 10, 31, "w"], ["fill", 39.0, 8, 34, 34, "o"], ["path", "M39.0,8 h34 v34 h-34 Z M39.0,8 l10,-10 h34 l-10,10 M73.0,42 l10,-10 v-34", "n"], ["t", 104, 17, "?", "b", 30]]}], ["It falls off. A has a curved top.", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["t", 98, 20, "falls", "k", 25], ["path", "M98,46 Q112,60 108,92", "b"], ["fill", 91.0, 102, 30, 30, "w"], ["fill", 101.0, 92, 30, 10, "w"], ["fill", 121.0, 95, 10, 27, "w"], ["fill", 91.0, 102, 30, 30, "o"], ["path", "M91.0,102 h30 v30 h-30 Z M91.0,102 l10,-10 h30 l-10,10 M121.0,132 l10,-10 v-30", "n"]]}], ["Now put the block on B. Does it stay?", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["fill", 159, 0, 30, 30, "w"], ["t", 132, 18, "B", "k", 38], ["fill", 153.0, 18, 34, 34, "w"], ["fill", 163.0, 8, 34, 10, "w"], ["fill", 187.0, 11, 10, 31, "w"], ["fill", 153.0, 18, 34, 34, "o"], ["path", "M153.0,18 h34 v34 h-34 Z M153.0,18 l10,-10 h34 l-10,10 M187.0,52 l10,-10 v-34", "n"], ["t", 220, 17, "?", "b", 30]]}], ["Now try C and D. Does the block stay?", {"k": "own", "crop": [-6, 190, 258, 200], "marks": [["fill", 43, 202, 30, 30, "w"], ["t", 16, 220, "C", "k", 38], ["fill", 39.0, 211, 34, 34, "w"], ["fill", 49.0, 201, 34, 10, "w"], ["fill", 73.0, 204, 10, 31, "w"], ["fill", 39.0, 211, 34, 34, "o"], ["path", "M39.0,211 h34 v34 h-34 Z M39.0,211 l10,-10 h34 l-10,10 M73.0,245 l10,-10 v-34", "n"], ["fill", 159, 202, 30, 30, "w"], ["t", 132, 220, "D", "k", 38], ["fill", 153.0, 241, 34, 34, "w"], ["fill", 163.0, 231, 34, 10, "w"], ["fill", 187.0, 234, 10, 31, "w"], ["fill", 153.0, 241, 34, 34, "o"], ["path", "M153.0,241 h34 v34 h-34 Z M153.0,241 l10,-10 h34 l-10,10 M187.0,275 l10,-10 v-34", "n"], ["t", 104, 219, "?", "b", 30], ["t", 220, 219, "?", "b", 30]]}]], "see": [["Point to each shape. Say its name.", {"k": "own"}], ["Look at the top of A and B. Is it flat?", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["ring", 15, 36, 86, 86], ["ring", 131.5, 35, 84.5, 88], ["t", 89, 20, "?", "k", 30], ["t", 205, 20, "?", "k", 30]]}], ["B has a flat top. A has a curved top.", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["ring", 15, 36, 86, 86], ["ring", 131.5, 35, 84.5, 88], ["t", 98, 20, "curved", "k", 25], ["t", 214, 20, "flat", "k", 25]]}], ["Look at the top of C and D. Is it flat?", {"k": "own", "crop": [-6, 190, 258, 200], "marks": [["ring", 20, 238, 76, 85], ["ring", 130, 260, 88, 66], ["t", 89, 222, "?", "k", 30], ["t", 205, 222, "?", "k", 30]]}], ["So tick each shape with a flat top.", {"k": "own"}]], "w": [2, 2, 3, 3, 4]},
+  "answer": "B, the cube, and D, the rectangular prism, stack.",
+  "pic": {"fp": "c88z7h", "make": [["Put 4 real shapes on a tray like this.", {"k": "own"}], ["Put a block on top of A. Does it stay?", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["fill", 43, 0, 30, 30, "w"], ["t", 16, 18, "A", "k", 38], ["fill", 39.0, 8, 34, 34, "w"], ["fill", 49.0, -2, 34, 10, "w"], ["fill", 73.0, 1, 10, 31, "w"], ["fill", 39.0, 8, 34, 34, "o"], ["path", "M39.0,8 h34 v34 h-34 Z M39.0,8 l10,-10 h34 l-10,10 M73.0,42 l10,-10 v-34", "n"], ["t", 104, 17, "?", "b", 30]]}], ["It falls off. A has a curved top.", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["t", 98, 20, "falls", "k", 25], ["path", "M98,46 Q112,60 108,92", "b"], ["fill", 91.0, 102, 30, 30, "w"], ["fill", 101.0, 92, 30, 10, "w"], ["fill", 121.0, 95, 10, 27, "w"], ["fill", 91.0, 102, 30, 30, "o"], ["path", "M91.0,102 h30 v30 h-30 Z M91.0,102 l10,-10 h30 l-10,10 M121.0,132 l10,-10 v-30", "n"]]}], ["Now put the block on B. Does it stay?", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["fill", 159, 0, 30, 30, "w"], ["t", 132, 18, "B", "k", 38], ["fill", 153.0, 18, 34, 34, "w"], ["fill", 163.0, 8, 34, 10, "w"], ["fill", 187.0, 11, 10, 31, "w"], ["fill", 153.0, 18, 34, 34, "o"], ["path", "M153.0,18 h34 v34 h-34 Z M153.0,18 l10,-10 h34 l-10,10 M187.0,52 l10,-10 v-34", "n"], ["t", 220, 17, "?", "b", 30]]}], ["Now try C and D. Does the block stay?", {"k": "own", "crop": [-6, 190, 258, 200], "marks": [["fill", 43, 202, 30, 30, "w"], ["t", 16, 220, "C", "k", 38], ["fill", 39.0, 211, 34, 34, "w"], ["fill", 49.0, 201, 34, 10, "w"], ["fill", 73.0, 204, 10, 31, "w"], ["fill", 39.0, 211, 34, 34, "o"], ["path", "M39.0,211 h34 v34 h-34 Z M39.0,211 l10,-10 h34 l-10,10 M73.0,245 l10,-10 v-34", "n"], ["fill", 159, 202, 30, 30, "w"], ["t", 132, 220, "D", "k", 38], ["fill", 153.0, 241, 34, 34, "w"], ["fill", 163.0, 231, 34, 10, "w"], ["fill", 187.0, 234, 10, 31, "w"], ["fill", 153.0, 241, 34, 34, "o"], ["path", "M153.0,241 h34 v34 h-34 Z M153.0,241 l10,-10 h34 l-10,10 M187.0,275 l10,-10 v-34", "n"], ["t", 104, 219, "?", "b", 30], ["t", 220, 219, "?", "b", 30]]}]], "see": [["Point to each shape. Say its name.", {"k": "own"}], ["Look at the top of A and B. Is it flat?", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["ring", 15, 36, 86, 86], ["ring", 131.5, 35, 84.5, 88], ["t", 89, 20, "?", "k", 30], ["t", 205, 20, "?", "k", 30]]}], ["B has a flat top. A has a curved top.", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["ring", 15, 36, 86, 86], ["ring", 131.5, 35, 84.5, 88], ["t", 98, 20, "curved", "k", 25], ["t", 214, 20, "flat", "k", 25]]}], ["Look at the top of C and D. Is it flat?", {"k": "own", "crop": [-6, 190, 258, 200], "marks": [["ring", 20, 238, 76, 85], ["ring", 130, 260, 88, 66], ["t", 89, 222, "?", "k", 30], ["t", 205, 222, "?", "k", 30]]}], ["So check off each shape with a flat top.", {"k": "own"}]], "w": [2, 2, 3, 3, 4]},
   "box": [null, "✓", null, "✓"]
  },
  "youdo-7": {
@@ -6881,7 +6881,7 @@
    "D is a pyramid. It has only flat faces. It does not roll. Write D.",
    "C is a cylinder. E is a cone. They have a curved surface.",
    "A is a sphere. It has a curved surface.",
-   "B is a cube. F is a cuboid. They have only flat faces.",
+   "B is a cube. F is a rectangular prism. They have only flat faces.",
    "So rolls: A, C, E. Does not roll: B, D, F."
   ],
   "why": "A shape with a curved surface can roll. A shape with only flat faces does not roll.",

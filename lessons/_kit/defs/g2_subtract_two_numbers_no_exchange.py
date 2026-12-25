@@ -244,7 +244,7 @@ sup(L, {
               S(["Build 486. Take away 125: 361.", "Take away 140: 221 books left."], ["Draw a bar of 486. Cut off 125, then 140. 221 is left."], "“One day at a time.”",
                 [COL("-", 486, 125), COL("-", 361, 140)])],
     "exit": [_cs(678, 345),
-             S(["Build 579. Take away 236.", "9 − 6, 7 − 3, 5 − 2: every top digit is big enough. 343."], ["Write the columns. Tick each column: top bigger than bottom."],
+             S(["Build 579. Take away 236.", "9 − 6, 7 − 3, 5 − 2: every top digit is big enough. 343."], ["Write the columns. Check off each column: top bigger than bottom."],
                "“No exchange because each top digit is bigger.”", [PV(579), COL("-", 579, 236)])],
 })
 

@@ -2,7 +2,7 @@
 and Step 8 (Explore mapping).
 Not a lesson (name starts with _). Big, simple, uncluttered pictures for 4-year-olds (SPED / ELL): a small-world farm
 scene (tree, fence pen, hay, animals placed by position words), two matching scenes with a screen between them, mini
-hay scenes, cube towers, and a top-down school map (car park, road, school, playground, pitch, garden) with rings,
+hay scenes, cube towers, and a top-down school map (parking lot, road, school, playground, pitch, garden) with rings,
 routes and a pointing marker."""
 import svg
 import pictures
@@ -124,7 +124,7 @@ def pencil_h(L, col=BLU, h=34):
 # ---------- the school map (Explore mapping): seen from above ----------
 MAPW, MAPH = 400, 520
 AREAS = {   # name: (x, y, w, h)
-    "car park": (14, 14, 240, 110), "garden": (268, 14, 118, 110), "road": (0, 138, 400, 60),
+    "parking lot": (14, 14, 240, 110), "garden": (268, 14, 118, 110), "road": (0, 138, 400, 60),
     "school": (14, 226, 180, 140), "playground": (208, 226, 146, 140), "pitch": (14, 382, 372, 124)}
 
 
@@ -151,7 +151,7 @@ def school_map(rings=(), route=None, hand=None, blank=None, cars=5, write=False,
     """a school in Qatar seen from above. rings: area names to ring in blue; route: list of (x, y) for a dashed path
     with an arrow; hand: an area name to point at (a big blue arrow); blank: an area name left as plain sand (to draw in)."""
     b = f'<rect x="0" y="0" width="{W}" height="{H}" fill="#efe3c6" stroke="{INK}" stroke-width="3"/>'
-    x, y, w, h = AREAS["car park"]
+    x, y, w, h = AREAS["parking lot"]
     b += f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#b9bec5" stroke="{INK}" stroke-width="2"/>'
     for i in range(6):
         b += f'<line x1="{x+12+i*43}" y1="{y+6}" x2="{x+12+i*43}" y2="{y+68}" stroke="white" stroke-width="3"/>'

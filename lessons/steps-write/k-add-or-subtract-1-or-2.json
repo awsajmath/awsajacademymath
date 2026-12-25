@@ -379,14 +379,14 @@
   "box": ["40"]
  },
  "pre-1": {
-  "goal": "We find: the next number when we count backwards.",
+  "goal": "We find: the next number when we count backward.",
   "steps": [
    "Say 8, 7, 6.",
    "Each number is 1 less.",
    "The next number is 1 less than 6.",
    "So the next number is 5."
   ],
-  "why": "Counting backwards means 1 less each time.",
+  "why": "Counting backward means 1 less each time.",
   "say": [
    "8, 7, 6 ...",
    "1 less than 6.",

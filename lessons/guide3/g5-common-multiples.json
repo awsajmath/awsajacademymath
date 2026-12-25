@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "Is 12 a factor or a multiple of 3?",
    "look_for": {
     "right": "5: 21 · 6: Yes: 6 × 4 = 24 · 7: multiple",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "When will Nia and Khadija next play on the same day?",
    "look_for": {
     "right": "1: 8, 16, 24 · 2: 12 days",

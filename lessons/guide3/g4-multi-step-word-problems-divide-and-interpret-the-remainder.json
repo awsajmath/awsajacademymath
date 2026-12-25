@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is 29 ÷ 6?",
    "look_for": {
     "right": "5: 3 r 2 · 6: 4 r 5 · 7: 1/4",

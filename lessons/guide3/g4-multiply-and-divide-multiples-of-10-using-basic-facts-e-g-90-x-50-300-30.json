@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is 10 × 45?",
    "look_for": {
     "right": "5: 42 · 6: 450 · 7: 9",

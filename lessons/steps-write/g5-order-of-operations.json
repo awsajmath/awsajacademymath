@@ -55,14 +55,14 @@
   "answer": "9 × 7 = 63."
  },
  "exit-1": {
-  "goal": "We find: where to draw brackets so 5 + 5 × 5 = 50.",
+  "goal": "We find: where to draw parentheses so 5 + 5 × 5 = 50.",
   "steps": [
-   "Without brackets: 5 × 5 = 25, then 5 + 25 = 30.",
-   "Try brackets around 5 + 5: (5 + 5) × 5.",
+   "Without parentheses: 5 × 5 = 25, then 5 + 25 = 30.",
+   "Try parentheses around 5 + 5: (5 + 5) × 5.",
    "10 × 5 = 50.",
    "So (5 + 5) × 5 = 50."
   ],
-  "why": "Brackets tell us to add first.",
+  "why": "Parentheses tell us to add first.",
   "say": [
    "(5 + 5) × 5.",
    "10 × 5 = 50."
@@ -117,15 +117,15 @@
   "answer": "24."
  },
  "wedo-2": {
-  "goal": "We decide: is Lulwa right that 10 + 6 × 2 = 32? We add brackets to make 32.",
+  "goal": "We decide: is Lulwa right that 10 + 6 × 2 = 32? We add parentheses to make 32.",
   "steps": [
    "× has priority: 6 × 2 = 12.",
    "Then 10 + 12 = 22, not 32.",
-   "Lulwa added first. Brackets do that: (10 + 6) × 2.",
+   "Lulwa added first. Parentheses do that: (10 + 6) × 2.",
    "16 × 2 = 32.",
    "So circle No. 10 + 6 × 2 = 22, and (10 + 6) × 2 = 32."
   ],
-  "why": "Brackets change the order, so they change the value.",
+  "why": "Parentheses change the order, so they change the value.",
   "say": [
    "6 × 2 = 12.",
    "10 + 12 = 22, not 32.",
@@ -159,7 +159,7 @@
    "Work it out: 4 × 3 = 12.",
    "So circle b) 4 × (1 + 2) = 12."
   ],
-  "why": "The brackets keep each row together: 4 rows of 3.",
+  "why": "The parentheses keep each row together: 4 rows of 3.",
   "say": [
    "4 rows of 3.",
    "4 × (1 + 2) = 12.",
@@ -217,7 +217,7 @@
   "why": "Each of the 6 bags gets 1 more apple. 6 × 5 + 1 would add only 1 apple.",
   "say": [
    "Each bag gets 1 more.",
-   "Brackets come first.",
+   "Parentheses come first.",
    "5 + 1 = 6.",
    "6 × 6 = 36."
   ],
@@ -242,15 +242,15 @@
  "wedo-0": {
   "goal": "We find: 3 × (2 + 1).",
   "steps": [
-   "The signs are × and +. There are brackets.",
-   "Brackets first: step 1 is 2 + 1.",
+   "The signs are × and +. There are parentheses.",
+   "Parentheses first: step 1 is 2 + 1.",
    "Step 1: 2 + 1 = 3.",
    "Step 2: multiply 3 by 3.",
    "So step 2: 3 × 3 = 9. 3 × (2 + 1) = 9."
   ],
-  "why": "Brackets come first in the order, then × and ÷, then + and −.",
+  "why": "Parentheses come first in the order, then × and ÷, then + and −.",
   "say": [
-   "Brackets come first.",
+   "Parentheses come first.",
    "2 + 1 = 3.",
    "3 × 3 = 9."
   ],
@@ -262,7 +262,7 @@
  "wedo-1": {
   "goal": "We find: 20 − 12 ÷ 4.",
   "steps": [
-   "The signs are − and ÷. There are no brackets.",
+   "The signs are − and ÷. There are no parentheses.",
    "÷ comes before −: step 1 is 12 ÷ 4.",
    "Step 1: 12 ÷ 4 = 3.",
    "Step 2: take 3 away from 20.",
@@ -282,7 +282,7 @@
  "wedo-3": {
   "goal": "We find: 10 − 3 + 4.",
   "steps": [
-   "The signs are − and +. There are no brackets.",
+   "The signs are − and +. There are no parentheses.",
    "− and + are on the same level. Go from left to right.",
    "Step 1: 10 − 3 = 7.",
    "Step 2: add 7 and 4.",
@@ -302,7 +302,7 @@
  "youdo-0": {
   "goal": "We find: 4 + 3 × 5.",
   "steps": [
-   "The signs are + and ×. There are no brackets.",
+   "The signs are + and ×. There are no parentheses.",
    "× comes before +: step 1 is 3 × 5.",
    "Step 1: 3 × 5 = 15.",
    "Step 2: add 4 and 15.",
@@ -322,15 +322,15 @@
  "youdo-1": {
   "goal": "We find: 45 ÷ (17 − 8).",
   "steps": [
-   "The signs are ÷ and −. There are brackets.",
-   "Brackets first: step 1 is 17 − 8.",
+   "The signs are ÷ and −. There are parentheses.",
+   "Parentheses first: step 1 is 17 − 8.",
    "Step 1: 17 − 8 = 9.",
    "Step 2: divide 45 by 9.",
    "So step 2: 45 ÷ 9 = 5. 45 ÷ (17 − 8) = 5."
   ],
-  "why": "Brackets come first. The ÷ waits until 17 − 8 is one number.",
+  "why": "Parentheses come first. The ÷ waits until 17 − 8 is one number.",
   "say": [
-   "Brackets come first.",
+   "Parentheses come first.",
    "17 − 8 = 9.",
    "45 ÷ 9 = 5."
   ],
@@ -342,15 +342,15 @@
  "youdo-2": {
   "goal": "We find: (4 + 3) × 5.",
   "steps": [
-   "The signs are + and ×. There are brackets.",
-   "Brackets first: step 1 is 4 + 3.",
+   "The signs are + and ×. There are parentheses.",
+   "Parentheses first: step 1 is 4 + 3.",
    "Step 1: 4 + 3 = 7.",
    "Step 2: multiply 7 by 5.",
    "So step 2: 7 × 5 = 35. (4 + 3) × 5 = 35."
   ],
-  "why": "Brackets come first. We add 4 + 3 before we multiply.",
+  "why": "Parentheses come first. We add 4 + 3 before we multiply.",
   "say": [
-   "Brackets come first.",
+   "Parentheses come first.",
    "4 + 3 = 7.",
    "7 × 5 = 35."
   ],
@@ -367,7 +367,7 @@
    "Multiply first: 3 × 7 = 21.",
    "So 35 − 21 = 14. Amna has 14 stickers left."
   ],
-  "why": "We multiply before we subtract. No brackets are needed.",
+  "why": "We multiply before we subtract. No parentheses are needed.",
   "say": [
    "3 groups of 7 is 21.",
    "Multiply first, then subtract."
@@ -437,16 +437,16 @@
   "steps": [
    "Top: × is first. 2 × 3 = 6.",
    "Then subtract. 8 − 6 = 2.",
-   "Bottom: the brackets are first. 8 − 2 = 6.",
-   "So 6 × 3 = 18. The answers are 2 and 18, because the brackets change the order."
+   "Bottom: the parentheses are first. 8 − 2 = 6.",
+   "So 6 × 3 = 18. The answers are 2 and 18, because the parentheses change the order."
   ],
-  "why": "We do × before −. Brackets tell us to do − first.",
+  "why": "We do × before −. Parentheses tell us to do − first.",
   "say": [
-   "No brackets: multiply first.",
-   "Brackets: do them first.",
+   "No parentheses: multiply first.",
+   "Parentheses: do them first.",
    "The order changes the answer."
   ],
-  "answer": "8 − 2 × 3 = 2 and (8 − 2) × 3 = 18. The brackets change the order.",
+  "answer": "8 − 2 × 3 = 2 and (8 − 2) × 3 = 18. The parentheses change the order.",
   "pic": {
    "fp": "1jz31bh",
    "make": [
@@ -457,17 +457,17 @@
    ],
    "see": [
     ["Look at the two rows. The numbers are the same. Circles 1 and 2 show the order.", {"k": "own", "marks": []}],
-    ["Top row: there are no brackets, so × is first. 2 × 3 = ?", {"k": "own", "marks": [["path", "M98,14 H206 V64 H98 Z", "r"]]}],
+    ["Top row: there are no parentheses, so × is first. 2 × 3 = ?", {"k": "own", "marks": [["path", "M98,14 H206 V64 H98 Z", "r"]]}],
     ["2 × 3 = 6. Then take the 6 away from 8.", [{"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["path", "M98,14 H206 V64 H98 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[2, "?", "w"], [6, "6", "n", "x"]], "top": "8"}]}]],
-    ["Bottom row: the brackets are first. 8 − 2 = ?", {"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["path", "M8,136 H148 V188 H8 Z", "r"]]}],
+    ["Bottom row: the parentheses are first. 8 − 2 = ?", {"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["path", "M8,136 H148 V188 H8 Z", "r"]]}],
     ["8 − 2 = 6. Then make 3 groups of 6.", [{"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["t", 311, 164, "?", "r", 34], ["path", "M8,136 H148 V188 H8 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"n": [3, 6, "6"], "top": "?"}]}]],
-    ["So write both answers. Say what the brackets change.", [{"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["t", 311, 164, "?", "r", 34]], "h": 170}, {"k": "eq", "rows": ["8 − 6 = ?", "6 × 3 = ?"]}]]
+    ["So write both answers. Say what the parentheses change.", [{"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["t", 311, 164, "?", "r", 34]], "h": 170}, {"k": "eq", "rows": ["8 − 6 = ?", "6 × 3 = ?"]}]]
    ]
   },
   "fill": ["2", "18", "2", "18"]
  },
  "youdo-3": {
-  "goal": "We find: where the brackets go.",
+  "goal": "We find: where the parentheses go.",
   "steps": [
    "Top: try − first. 35 − 27 = 8.",
    "Check: 8 ÷ 2 = 4. This is true.",
@@ -475,9 +475,9 @@
    "Check: 5 × 4 = 20. This is true.",
    "So (35 − 27) ÷ 2 = 4 and (3 + 2) × 4 = 20."
   ],
-  "why": "We do the part in brackets first. The brackets change the order.",
+  "why": "We do the part in parentheses first. The parentheses change the order.",
   "say": [
-   "Do the brackets first.",
+   "Do the parentheses first.",
    "Then do the other step.",
    "Check the answer."
   ],
@@ -497,7 +497,7 @@
     ["35 − 27 = 8. Then 8 ÷ 2 = ? Is it 4?", [{"k": "own", "marks": [["path", "M8,16 H148 V64 H8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"n": [2, 4, "?"], "top": "8"}]}]],
     ["8 ÷ 2 = 4. Yes. Now the bottom row. × is first. 2 × 4 = ?", [{"k": "own", "marks": [["path", "M80,102 H180 V150 H80 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[3, "3", "g"], [4, "4", "o"], [4, "4", "o"]], "under": [[1, 2, "?"]]}]}]],
     ["2 × 4 = 8. Then 3 + 8 = ? Is it 20?", [{"k": "own", "marks": [["path", "M80,102 H180 V150 H80 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[3, "3", "g"], [8, "8", "o"]], "top": "?"}]}]],
-    ["So 3 + 8 = 11 is not 20. Try + first. Then draw brackets in both rows and check.", [{"k": "own", "marks": [["path", "M16,102 H112 V150 H16 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["3 + 2 = ?", "? × 4 = 20"]}]]
+    ["So 3 + 8 = 11 is not 20. Try + first. Then draw parentheses in both rows and check.", [{"k": "own", "marks": [["path", "M16,102 H112 V150 H16 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["3 + 2 = ?", "? × 4 = 20"]}]]
    ],
    "write": [
     [{"k": "own", "marks": [["path", "M8,16 H148 V64 H8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[27, "27", "n", "x"], [8, "8", "o"]], "top": "35"}]}],
@@ -511,7 +511,7 @@
  "youdo-8": {
   "goal": "We find: 12 − 5 + 3.",
   "steps": [
-   "The signs are − and +. There are no brackets.",
+   "The signs are − and +. There are no parentheses.",
    "− and + are on the same level. Go from left to right.",
    "Step 1: 12 − 5 = 7.",
    "Step 2: add 7 and 3.",

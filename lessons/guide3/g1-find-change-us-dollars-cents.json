@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What comes after 50 in 10s?", "look_for": {"right": "1: 7 · 2: 4 · 3: 60, 70 · 4: 7", "mistake": "Box 2: says half past 5, reading the next hour."}},
   {"n": 4, "say": "Look at our path: today we find change from QR 1 and from riyals.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to make 1 riyal with coins.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about money.", "ask": "How many dirhams make QR 1?", "look_for": {"right": "5: 100 dh · 6: 40 · 7: 40", "mistake": "5: writes 10 dh: mixes up QR 1 with a 10 dh coin."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "What is 100 − 60?", "look_for": {"right": "5: 100 dh · 6: 40 · 7: 40", "mistake": "6: writes 4: uses 6 + 4 = 10, not 60 + 40 = 100."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "What is 100 − 60?", "look_for": {"right": "5: 100 dh · 6: 40 · 7: 40", "mistake": "6: writes 4: uses 6 + 4 = 10, not 60 + 40 = 100."}},
   {"n": 7, "say": "To find the change, take the cost away from what we pay.", "ask": "What is 100 − 30?", "look_for": {"right": "70. The change is 70 dh.", "mistake": "Writes 130, adding the cost."}},
   {"n": 8, "say": "The money left is the change.", "ask": "What is 70 − 63?", "look_for": {"right": "7 dh", "mistake": "Writes 13: takes 0 from 3 in the ones, not 3 from 0."}},
   {"n": 9, "say": "Count on to the next ten first.", "ask": "What is 28 + 2?", "look_for": {"right": "72 dh", "mistake": "Writes 70 dh: forgets the first jump of 2."}},

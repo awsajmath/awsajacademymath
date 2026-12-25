@@ -553,7 +553,7 @@
    "fp": "o0sz38",
    "make": [
     [
-     "Take a cube, a cuboid and a sphere.",
+     "Take a cube, a rectangular prism and a sphere.",
      {
       "k": "gk",
       "p": [
@@ -2063,21 +2063,21 @@
   "steps": [
    "The sphere is round all over. Find a round thing.",
    "The cylinder has 2 circle ends. Find a thing with circle ends.",
-   "The cuboid has flat faces. Find a thing with flat faces.",
-   "So match sphere to ball, cylinder to can, cuboid to box."
+   "The rectangular prism has flat faces. Find a thing with flat faces.",
+   "So match sphere to ball, cylinder to can, rectangular prism to box."
   ],
   "why": "Things around us have the same shapes as the solids.",
   "say": [
    "A ball is a sphere.",
    "A can is a cylinder.",
-   "A box is a cuboid."
+   "A box is a rectangular prism."
   ],
-  "answer": "The sphere matches the ball. The cylinder matches the can. The cuboid matches the box.",
+  "answer": "The sphere matches the ball. The cylinder matches the can. The rectangular prism matches the box.",
   "pic": {
    "fp": "92wtcf",
    "make": [
     [
-     "Take a sphere, a cylinder and a cuboid.",
+     "Take a sphere, a cylinder and a rectangular prism.",
      {
       "k": "gk",
       "p": [
@@ -2189,7 +2189,7 @@
      }
     ],
     [
-     "Pick up the cuboid. Which thing feels the same?",
+     "Pick up the rectangular prism. Which thing feels the same?",
      {
       "k": "own",
       "crop": [
@@ -2228,7 +2228,7 @@
    ],
    "see": [
     [
-     "Point to the 3 shapes. Say sphere, cylinder, cuboid.",
+     "Point to the 3 shapes. Say sphere, cylinder, rectangular prism.",
      {
       "k": "own",
       "crop": [
@@ -2322,7 +2322,7 @@
      }
     ],
     [
-     "Look at the cuboid. It has flat faces. What else has them?",
+     "Look at the rectangular prism. It has flat faces. What else has them?",
      {
       "k": "own",
       "crop": [
@@ -2571,7 +2571,7 @@
   ],
   "why": "Things around us have the same shapes as the solids.",
   "say": [
-   "A dice is a cube.",
+   "A die is a cube.",
    "A party hat is a cone.",
    "A ball is a sphere."
   ],
@@ -2606,7 +2606,7 @@
      }
     ],
     [
-     "Take a party hat, a dice and a ball. Put them under the solids.",
+     "Take a party hat, a die and a ball. Put them under the solids.",
      {
       "k": "own",
       "crop": [
@@ -3049,19 +3049,19 @@
   }
  },
  "wedo-1": {
-  "goal": "We decide: is it a cube or a cuboid?",
+  "goal": "We decide: is it a cube or a rectangular prism?",
   "steps": [
    "Look at the faces.",
    "Some faces are long. They are not squares.",
-   "So it is a cuboid."
+   "So it is a rectangular prism."
   ],
-  "why": "All the faces of a cube are squares. A cuboid can have long faces, like a box.",
+  "why": "All the faces of a cube are squares. A rectangular prism can have long faces, like a box.",
   "say": [
    "Look at the faces.",
    "Some faces are long.",
-   "It is a cuboid."
+   "It is a rectangular prism."
   ],
-  "answer": "It is a cuboid.",
+  "answer": "It is a rectangular prism.",
   "pic": {
    "fp": "lg8ise",
    "make": [
@@ -3272,7 +3272,7 @@
      }
     ],
     [
-     "All the faces of a cube are squares. A cuboid can have long faces.",
+     "All the faces of a cube are squares. A rectangular prism can have long faces.",
      [
       {
        "k": "own",
@@ -3469,13 +3469,13 @@
   }
  },
  "youdo-2": {
-  "goal": "We decide: is it a cube or a cuboid?",
+  "goal": "We decide: is it a cube or a rectangular prism?",
   "steps": [
    "Look at the faces.",
    "All the faces are squares.",
    "So it is a cube."
   ],
-  "why": "All 6 faces of a cube are squares, like a dice.",
+  "why": "All 6 faces of a cube are squares, like a die.",
   "say": [
    "Look at the faces.",
    "All the faces are squares.",
@@ -3675,7 +3675,7 @@
      }
     ],
     [
-     "All the faces of a cube are squares. A cuboid can have long faces.",
+     "All the faces of a cube are squares. A rectangular prism can have long faces.",
      [
       {
        "k": "own",
@@ -3832,15 +3832,15 @@
    "Look at the faces.",
    "Some faces are long. They are not squares.",
    "A cube has only square faces.",
-   "So No. Rania is not right. It is a cuboid."
+   "So No. Rania is not right. It is a rectangular prism."
   ],
-  "why": "All the faces of a cube are squares. A cuboid can have long faces, like a box.",
+  "why": "All the faces of a cube are squares. A rectangular prism can have long faces, like a box.",
   "say": [
    "Look at the faces.",
    "Some faces are long.",
-   "It is a cuboid."
+   "It is a rectangular prism."
   ],
-  "answer": "No. Rania is not right. It is a cuboid: not all the faces are squares.",
+  "answer": "No. Rania is not right. It is a rectangular prism: not all the faces are squares.",
   "pic": {
    "fp": "z7zfv1",
    "make": [
@@ -4065,7 +4065,7 @@
      ]
     ],
     [
-     "All the faces of a cube are squares. A cuboid can have long faces.",
+     "All the faces of a cube are squares. A rectangular prism can have long faces.",
      [
       {
        "k": "own",
@@ -4262,19 +4262,19 @@
   }
  },
  "exit-1": {
-  "goal": "We decide: is it a cube or a cuboid?",
+  "goal": "We decide: is it a cube or a rectangular prism?",
   "steps": [
    "Look at the faces.",
    "Some faces are long. They are not squares.",
-   "So it is a cuboid."
+   "So it is a rectangular prism."
   ],
-  "why": "All the faces of a cube are squares. A cuboid can have long faces, like a box.",
+  "why": "All the faces of a cube are squares. A rectangular prism can have long faces, like a box.",
   "say": [
    "Look at the faces.",
    "Some faces are long.",
-   "It is a cuboid."
+   "It is a rectangular prism."
   ],
-  "answer": "It is a cuboid.",
+  "answer": "It is a rectangular prism.",
   "pic": {
    "fp": "lg8ise",
    "make": [
@@ -4485,7 +4485,7 @@
      }
     ],
     [
-     "All the faces of a cube are squares. A cuboid can have long faces.",
+     "All the faces of a cube are squares. A rectangular prism can have long faces.",
      [
       {
        "k": "own",
@@ -5160,7 +5160,7 @@
   "steps": [
    "A, a square, is flat. B, a cone, is solid.",
    "C, a hexagon, is flat. D, a prism, is solid.",
-   "E, a triangle, is flat. F, a cuboid, is solid.",
+   "E, a triangle, is flat. F, a rectangular prism, is solid.",
    "So color A, C and E blue. Color B, D and F red."
   ],
   "why": "A flat shape lies on paper. You can hold a solid shape.",
@@ -6312,7 +6312,7 @@
    "A is a cone. It is solid: red.",
    "B is a square. It is flat: blue.",
    "C is a circle. It is flat: blue.",
-   "D is a cuboid. It is solid: red.",
+   "D is a rectangular prism. It is solid: red.",
    "So color B and C blue. Color A and D red."
   ],
   "why": "A flat shape lies on paper. You can hold a solid shape.",

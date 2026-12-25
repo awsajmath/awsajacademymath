@@ -18,7 +18,7 @@ FILL = "#dcebfa"
 
 def jline(points, jumps, w=560, fs=22):
     """a number line for time (or money). points: [(x 0..1, "label")]; "?" = an empty box to write in.
-    jumps: [(i, j, "label")] arcs from point i to point j (blue, forwards)."""
+    jumps: [(i, j, "label")] arcs from point i to point j (blue, forward)."""
     y0, L = 110, w - 60
     X = lambda t: 30 + t * L
     b = f'<line x1="10" y1="{y0}" x2="{w-10}" y2="{y0}" stroke="{INK}" stroke-width="3"/>'
@@ -88,7 +88,7 @@ def gm(notes=(), coins=()):
 
 def tri(pts, s=60, fs=26, labels=None, ticks=None, right=None, fill=FILL, write=False, angles=None, dash=(), marks=()):
     """a triangle (or any polygon) from unit points (y down). labels per side (None = none), placed outside each side;
-    ticks = equal-side marks per side; right = index of a right-angle vertex; dash = dashed red lines ((x1, y1), (x2, y2))
+    tick marks = equal-side marks per side; right = index of a right-angle vertex; dash = dashed red lines ((x1, y1), (x2, y2))
     in unit points (split lines, cut-outs); marks = [(x, y, "A")] region letters."""
     n = len(pts)
     P = [(x * s, y * s) for x, y in pts]
@@ -222,7 +222,7 @@ def letters(txt, fs=72, gap=46):
 
 
 def rline(lo, hi, t, lab, mid=None, w=460, fs=34, blank=False):
-    """a rounding number line from lo to hi (labels), the halfway point (mid label, dashed tick) and a red arrow at
+    """a rounding number line from lo to hi (labels), the halfway point (mid label, dashed check) and a red arrow at
     t (0..1) with its amount above. blank=True leaves an empty box over the arrow instead (write the amount)."""
     y0, x0, L = 130, 66, w - 132
     X = lambda u: x0 + u * L

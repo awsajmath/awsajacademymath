@@ -8,7 +8,7 @@ defs/_w09_g3g4.py (imported, never edited):
   area      a rectangle of unit squares (or plain) with side lengths, an optional split into two colored parts
   lshape    a rectilinear (L) shape made of two rectangles, with side lengths and an optional split line
   dial      a kitchen scale with a round dial (g or kg)
-  jug       a measuring jug with a scale in ml (or l)
+  pitcher       a measuring pitcher with a scale in ml (or l)
   ruler_in  an inch ruler with half and quarter inch marks and an object lined up at 0
   icon      simple pictures of everyday objects (apple, clip, melon, book, rice, cup, bucket, bottle, spoon ...)
 """
@@ -105,7 +105,7 @@ def iotable(ins, outs, heads=("In", "Out"), cw=78, ch=62, hw=86, fs=30, rule=Non
 # ---------------------------------------------------------------- bar models
 def bar(segs, whole=None, w=480, h=58, fs=26, below=None, x0=10, fills=None):
     """A bar model. segs: list of (size, label) (or (size, label, fill)); sizes set the widths.
-    whole: the label for a bracket over the whole bar ("?" or "450"). below: [(from_seg, to_seg, label)] brackets
+    whole: the label for a bracket over the whole bar ("?" or "450"). below: [(from_seg, to_seg, label)] parentheses
     under the bar over a run of segments (for a two-step problem: the part found in step 1)."""
     tot = sum(s[0] for s in segs)
     top = 54 if whole is not None else 8
@@ -263,7 +263,7 @@ def dial(value, maxv=1000, major=100, minor=50, unit="g", r=110, label_every=Non
 
 
 def jug(value, maxv=1000, major=100, minor=50, unit="mL", h=230, w=170, label_every=None, write=False):
-    """A measuring jug with a scale on the left side; blue liquid up to value (None: empty)."""
+    """A measuring pitcher with a scale on the left side; blue liquid up to value (None: empty)."""
     x0, y0 = 76, 20
     b = f'<path d="M{x0 + w} {y0 + 40} C{x0 + w + 60} {y0 + 40} {x0 + w + 60} {y0 + h * .55} {x0 + w} {y0 + h * .6}" fill="none" stroke="{INK}" stroke-width="10"/>'
     b += f'<path d="M{x0 + w} {y0 + 40} C{x0 + w + 60} {y0 + 40} {x0 + w + 60} {y0 + h * .55} {x0 + w} {y0 + h * .6}" fill="none" stroke="#eef3f8" stroke-width="5"/>'

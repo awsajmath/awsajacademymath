@@ -22,7 +22,7 @@
   {
    "n": 3,
    "say": "Check each box and fix any mistake.",
-   "ask": "What angle is vertically opposite 40°?",
+   "ask": "What angle is vertical to 40°?",
    "look_for": {
     "right": "1: 96 · 2: 40 · 3: 30 · 4: 15",
     "mistake": "Writes 140° for 2: finds the angle next to 40°, not across from it."
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is x when the triangle has 70° and 50°?",
    "look_for": {
     "right": "5: 180 · 6: 60 · 7: 75",
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is a?",
    "look_for": {
     "right": "1: 97 · 2: 50",

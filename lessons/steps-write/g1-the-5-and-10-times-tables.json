@@ -389,7 +389,7 @@
     ["Count in 10s. What is the ones digit?", {"k": "tab", "head": ["", "Numbers", "Ones digit"], "rows": [["5s", "5, 10, 15, 20", "5 or 0"], ["10s", "10, 20, 30, 40", "?"]], "first": true}],
     ["The 10s end in 0.", {"k": "tab", "head": ["", "Numbers", "Ones digit"], "rows": [["5s", "5, 10, 15, 20", "5 or 0"], ["10s", "10, 20, 30, 40", "0"]], "first": true}],
     ["Look at the ones digits of 35, 80 and 65.", {"k": "own", "marks": [["line", 56, 90, 70, 90, "r"], ["line", 56, 138, 70, 138, "r"], ["line", 56, 186, 70, 186, "r"]]}],
-    ["So tick 1 box for each number.", [{"k": "own", "h": 210}, {"k": "tab", "head": ["", "Numbers", "Ones digit"], "rows": [["5s", "5, 10, 15, 20", "5 or 0"], ["10s", "10, 20, 30, 40", "0"]], "first": true}]]
+    ["So check 1 box for each number.", [{"k": "own", "h": 210}, {"k": "tab", "head": ["", "Numbers", "Ones digit"], "rows": [["5s", "5, 10, 15, 20", "5 or 0"], ["10s", "10, 20, 30, 40", "0"]], "first": true}]]
    ],
    "write": [
     [{"k": "own", "marks": [["line", 56, 90, 70, 90, "r"], ["path", "M140 76L150 87L169 63", "g"]], "h": 210}, {"k": "tab", "head": ["", "Numbers", "Ones digit"], "rows": [["5s", "5, 10, 15, 20", "5 or 0"], ["10s", "10, 20, 30, 40", "0"]], "first": true}],

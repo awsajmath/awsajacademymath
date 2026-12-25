@@ -1,6 +1,6 @@
 {
  "slug": "g1-draw-pictograms-1-1",
- "title": "Draw pictograms (1-1)",
+ "title": "Draw picture graphs (1-1)",
  "grade": "G1",
  "class_size": 10,
  "manipulatives": [
@@ -66,7 +66,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Counters, small stickers, a printed pictogram frame with the key written, tally charts.",
+   "example": "Counters, small stickers, a printed picture graph frame with the key written, tally charts.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -183,6 +183,6 @@
    "name": "Bar model (tape diagram)"
   }
  ],
- "support_line": "Counters, small stickers, a printed pictogram frame with the key written, tally charts.",
+ "support_line": "Counters, small stickers, a printed picture graph frame with the key written, tally charts.",
  "problems_scanned": 35
 }

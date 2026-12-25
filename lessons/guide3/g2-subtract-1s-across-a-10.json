@@ -16,7 +16,7 @@
   {"n": 14, "say": "Jump back to 520 first, then 3 more.", "ask": "What is 526 − 9?", "look_for": {"right": "−6 to 520, −3 to 517. 517.", "mistake": "Writes 523: does 9 − 6 in the ones."}},
   {"n": 15, "say": "Take away the pen first, then the ruler.", "ask": "How much money does Omar have left?", "look_for": {"right": "67; 67 − 4 = 63. 63 dh.", "mistake": "Writes 67 dh: takes away the pen but not the ruler."}},
   {"n": 16, "say": "Let's check your You Do answers.", "ask": "How much money does Omar have left?", "look_for": {"right": "1: 58 · 2: −6 to 520, −3 to 517. 517. · 3: 67; 67 − 4 = 63. 63 dh.", "mistake": "Writes 67 dh: takes away the pen but not the ruler."}},
-  {"n": 17, "say": "Work alone, then tick how you feel.", "ask": "What is 452 − 6?", "look_for": {"right": "−2 to 450, −4 to 446. 446.", "mistake": "Writes 456: counts on 4 from 452, not back."}},
+  {"n": 17, "say": "Work alone, then check how you feel.", "ask": "What is 452 − 6?", "look_for": {"right": "−2 to 450, −4 to 446. 446.", "mistake": "Writes 456: counts on 4 from 452, not back."}},
   {"n": 18, "say": "Take 4 to get to 20, then 2 more.", "ask": "What is 24 − 6?", "look_for": {"right": "20; 18", "mistake": "Writing 22: doing 6 − 4."}},
   {"n": 19, "say": "Jump back to 370 first, then take the rest.", "ask": "What is 371 − 4?", "look_for": {"right": "−1, −3. 367.", "mistake": "Writes −4 on jump 1: does not stop at 370."}},
   {"n": 20, "say": "Jump back to the 10 first, then take the rest.", "ask": "What is 254 − 7?", "look_for": {"right": "b) 247", "mistake": "Circling 253: doing 7 − 4."}},

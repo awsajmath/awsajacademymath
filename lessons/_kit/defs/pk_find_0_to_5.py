@@ -225,13 +225,13 @@ _sup26(L, {
     "prereq": [
         _S(["Show 3 cards: 2 dots, no dots, 4 dots.", "Touch the dots on each card and count.", "The card with nothing to touch is 0."], ["Point to each card: are there dots?", "Circle the empty card: 0."],
            "“Nothing there: zero.”", [{"k": "dotcards", "n": 0}, {"k": "tenframe", "count": 0}]),
-        _S(["Hold up 3 fingers.", "Touch each one as you count: 1, 2, 3."], ["Draw 3 lines for the fingers.", "Tick each line as you count."],
+        _S(["Hold up 3 fingers.", "Touch each one as you count: 1, 2, 3."], ["Draw 3 lines for the fingers.", "Check off each line as you count."],
            "“The last number tells how many: 3.”", [{"k": "fingers", "n": 3, "hide": True}, {"k": "counters", "n": 3, "color": "red"}]),
     ],
     "ido": [
-        _S(["Put a counter on each dot.", "Move each one onto a five frame as you count: 1 to 5."], ["Tick each dot as you count.", "Show 5 fingers and the 5 card."],
+        _S(["Put a counter on each dot.", "Move each one onto a five frame as you count: 1 to 5."], ["Check off each dot as you count.", "Show 5 fingers and the 5 card."],
            "“5 dots, 5 counters, 5 fingers: I can see 5.”", [{"k": "dotcards", "n": 5}, {"k": "tenframe", "count": 5}, {"k": "fingers", "n": 5}]),
-        _S(["Put out 4 real strawberries (or red cubes).", "Move each one as you count: 1 to 4."], ["Tick each strawberry as you count.", "Find 4 on the number track."],
+        _S(["Put out 4 real strawberries (or red cubes).", "Move each one as you count: 1 to 4."], ["Check off each strawberry as you count.", "Find 4 on the number track."],
            "“The last number tells how many: 4.”", [{"k": "tenframe", "count": 4}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 4}]),
     ],
     "wedo": [
@@ -243,13 +243,13 @@ _sup26(L, {
            "“I counted 3. You have 3. The same amount.”", [{"k": "dotcards", "n": 3}, {"k": "fingers", "n": 3}, {"k": "numcards", "from": 0, "to": 5}]),
     ],
     "youdo": [
-        _S(["Put 2 real balls on the table.", "Touch and count: 1, 2.", "Find the card 2."], ["Tick each ball as you count.", "Circle 2."],
+        _S(["Put 2 real balls on the table.", "Touch and count: 1, 2.", "Find the card 2."], ["Check off each ball as you count.", "Circle 2."],
            "“The last number tells how many: 2.”", [{"k": "objects", "kind": "ball", "n": 2}, {"k": "numcards", "from": 1, "to": 3}]),
         _S(["Put 3 dates, 0 dates and 1 date on 3 real plates.", "Point to the plate with nothing on it."], ["Count the dates on each plate: 3, 0, 1.", "Circle the empty plate: 0."],
            "“No dates on the plate: 0.”", [{"k": "tenframe", "count": 0}, {"k": "numcards", "from": 0, "to": 3}]),
         _S(["Hold up 2 fingers, then a blank card.", "Count each: 2, and nothing: 0.", "Put each by its number card."], ["Count the fingers: 2.", "The blank card has nothing: 0. Draw the lines."],
            "“2 fingers go with 2. Nothing goes with 0.”", [{"k": "fingers", "n": 2}, {"k": "dotcards", "n": 0}]),
-        _S(["Show an empty fish bowl (or a bowl with water and no toy fish).", "Ask: how many fish? None."], ["Look in the bowl: no fish to tick.", "Circle 0."],
+        _S(["Show an empty fish bowl (or a bowl with water and no toy fish).", "Ask: how many fish? None."], ["Look in the bowl: no fish to tick mark.", "Circle 0."],
            "“There are no fish, so the number is 0.”", [{"k": "numbertrack", "from": 0, "to": 5, "marker": 0}, {"k": "numcards", "from": 0, "to": 2}]),
     ],
     "exit": [
@@ -267,7 +267,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 4."],
           point="The last number we say tells how many: 4.", ell="Frame: “There are 4 dots.”", tier2="Put a counter on each dot as you count.",
           watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 4}],
-          support=_S(["Put a counter on each of the 4 dots.", "Move each one off as you count."], ["Draw the 4 dots.", "Tick each dot as you count."],
+          support=_S(["Put a counter on each of the 4 dots.", "Move each one off as you count."], ["Draw the 4 dots.", "Check off each dot as you count."],
                      "“The last number tells how many: 4.”", [{"k": "dotcards", "n": 4}, {"k": "tenframe", "count": 4}])),
     _gd26(intro="In this box we find the square.", steps=["Look at the 3 shapes.", "Count the sides of each one.", "Circle the square: 4 sides the same."],
           point="A square has 4 straight sides, all the same length.", ell="Frame: “This is a square.”", tier2="Trace each shape with a finger.",

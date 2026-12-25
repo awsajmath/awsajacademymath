@@ -60,7 +60,7 @@
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 326 191\" width=\"326\" height=\"191\"><line x1=\"163.0\" y1=\"35.5\" x2=\"79.0\" y2=\"155.2\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"163.0\" y1=\"35.5\" x2=\"247.0\" y2=\"155.2\" stroke=\"#222\" stroke-width=\"2.4\"/><ellipse cx=\"163.0\" cy=\"35.5\" rx=\"72.8\" ry=\"31.5\" fill=\"#fff3cf\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"163.0\" y=\"46.3\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">70,300</text><ellipse cx=\"79.0\" cy=\"155.2\" rx=\"75.0\" ry=\"31.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><ellipse cx=\"247.0\" cy=\"155.2\" rx=\"75.0\" ry=\"31.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/></svg>",
    "work": "<p class=\"frame\">70,300 = <span class=\"box\" data-aw=\"4\"></span> + <span class=\"box\" data-aw=\"4\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we partition 70,300.",
+    "introduce": "In this problem we break apart 70,300.",
     "say": "“Read it yourself. One part for each place that is not 0.”",
     "ell": "Read aloud.",
     "tier2": "Read aloud.",

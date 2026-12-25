@@ -112,8 +112,8 @@ DS = lambda r, c, top: S([f"Build {r} rows of {c} counters.", f"Lay a ruler unde
                          [f"Draw {r} rows of {c} dots.", f"Draw a red line after row {top}.", f"Write {top * c} + {(r - top) * c} = {r * c}."],
                          f"“Split into facts we know, then add. No counters are lost: {r} × {c} = {r * c}.”", "Use 5 rows: the 5s are easy.", AR(r, c, top))
 BR = lambda a, b, c: S([f"Build {a} rows of {b + c} counters.", f"Lay a ruler after {b} counters in each row.", f"The 2 parts are {a} × {b} and {a} × {c}: the same counters."],
-                       [f"Draw {a} rows of {b + c} dots.", f"Draw a line after {b} dots.", "Write the 2 parts with brackets."],
-                       f"“Same rows, same dots, just split: the answer is {a * (b + c)}.”", "Point to each part as you read the brackets.", [{"k": "array", "rows": a, "cols": b + c, "split": b, "showTotal": True}])
+                       [f"Draw {a} rows of {b + c} dots.", f"Draw a line after {b} dots.", "Write the 2 parts with parentheses."],
+                       f"“Same rows, same dots, just split: the answer is {a * (b + c)}.”", "Point to each part as you read the parentheses.", [{"k": "array", "rows": a, "cols": b + c, "split": b, "showTotal": True}])
 SUP = {
     "prereq": [S(["Make 6 groups of 4 counters.", "Count in 4s: 24."], ["Draw 6 rows of 4 dots."], "“6 groups of 4 is 24.”", "Double 3 × 4 = 12.", AR(6, 4)),
                S(["Build 3 rows of 5 counters.", "Count in 5s: 15."], ["Ring each row of 5."], "“3 rows of 5 is 3 × 5.”", "Count 1 by 1 to check.", AR(3, 5)),
@@ -238,15 +238,15 @@ finish(L, _NOTES)
 from defs._tgaps import exit_swap
 L["youdo"].insert(3, dict(stars=2, wide=True, prompt="3 × (5 + 2) = 21. Do not work it out. Complete.",
     work=f'<p class="big">(3 × 5) + (3 × 2) = {SBOX}</p>', a="21 (the same: 3 rows of 7 split into 5 and 2)", calc=False,
-    guide=_gd(intro="In this problem the brackets show a split array: 3 rows of (5 + 2).",
+    guide=_gd(intro="In this problem the parentheses show a split array: 3 rows of (5 + 2).",
         point="★★ Distributive property: 3 × (5 + 2) is 3 rows of 7. Splitting each row into 5 and 2 gives (3 × 5) + (3 × 2). "
               "The dots do not change, only how we group them, so the answer is the same: 21.",
-        steps=["Read the brackets first: 5 + 2 is one group of 7.", "3 × (5 + 2) means 3 rows of 7.",
+        steps=["Read the parentheses first: 5 + 2 is one group of 7.", "3 × (5 + 2) means 3 rows of 7.",
                "(3 × 5) + (3 × 2) is the same array, split into 5 and 2.", "Same array, same answer: write 21."],
         tools=[{"k": "grid", "rows": 3, "cols": 7, "split": 5}, {"k": "counters", "n": 21}],
         tell="“Same rows, same dots. The answer does not change.”",
-        ell="Teach “brackets”: do this part together. Frame: “3 × (5 + 2) is the same as (3 × 5) + (3 × 2).”",
-        tier2="Draw a 3 by 7 array. Draw a line after 5 columns. Point to each part as you read the brackets.",
+        ell="Teach “parentheses”: do this part together. Frame: “3 × (5 + 2) is the same as (3 × 5) + (3 × 2).”",
+        tier2="Draw a 3 by 7 array. Draw a line after 5 columns. Point to each part as you read the parentheses.",
         watch="Working it out (15 + 6) and making an error. Response: “Look at the first line. It is the same array. What is the answer?”")))
 exit_swap(L, dict(wide=True, prompt="4 × (7 + 5) = 48. Do not work it out. Complete.",
     work=f'<p class="big">(4 × 7) + (4 × 5) = {SBOX}</p>', a="48", calc=False,
@@ -255,7 +255,7 @@ exit_swap(L, dict(wide=True, prompt="4 × (7 + 5) = 48. Do not work it out. Comp
         tools=[{"k": "grid", "rows": 4, "cols": 12, "split": 7}],
         point="Splitting a factor does not change the product.",
         reveals="48. Students who calculate (28 + 20) are correct but do not yet trust the property.",
-        ell="Read the brackets aloud: “4 times 7 plus 5.”", tier2="Read aloud; give a 4 by 12 grid to split.",
+        ell="Read the parentheses aloud: “4 times 7 plus 5.”", tier2="Read aloud; give a 4 by 12 grid to split.",
         watch="Writing a different number. Note it for tomorrow.")), steps=["Read the fact: 5 × 7 = 35.", "Switch the factors: 7 × 5.", "Same array turned, same product: 35."])
 
 # support cards for You Do and exit after the test-gap insert / exit swap (order: final You Do, final exit)

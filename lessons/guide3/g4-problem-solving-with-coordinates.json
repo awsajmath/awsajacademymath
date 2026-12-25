@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the y-coordinate of (6, 8)?",
    "look_for": {
     "right": "5: 8 · 6: x · 7: 8",

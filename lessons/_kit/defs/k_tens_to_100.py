@@ -281,7 +281,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count counters.", steps=["Touch each counter.", "Say one number for each.", "Write 8."],
         point="The last number we say tells how many: 8.", ell="Frame: “There are 8 counters.”", tier2="Touch and slide each counter.",
         watch="Counting the empty spaces. Response: “Count only the counters.”", tools=[{"k": "tenframe", "count": 8}],
-        support=S(["Put 8 counters on a ten frame.", "5 on top, 3 below: 8."], ["Draw 8 dots on a ten frame.", "Tick each dot as you count."], "“5 and 3 more is 8.”", [{"k": "tenframe", "count": 8}])),
+        support=S(["Put 8 counters on a ten frame.", "5 on top, 3 below: 8."], ["Draw 8 dots on a ten frame.", "Check off each dot as you count."], "“5 and 3 more is 8.”", [{"k": "tenframe", "count": 8}])),
     _gd(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Count the sides: 3 is a triangle.", "Circle it."],
         point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”", tier2="Trace each shape with a finger.",
         watch="Circling the square. Response: “Count the sides: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"], "hideNames": True}],

@@ -267,23 +267,23 @@
   "keep": [{"k": "open", "stops": ["7:40", "8:00", "8:15"], "at": [0.0, 57.1, 100.0]}, {"k": "open", "stops": ["7:40", "8:00", "8:15"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "20 min"]]}, {"k": "open", "stops": ["7:40", "8:00", "8:15"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "20 min"], [1, 2, "15 min"]]}, {"k": "open", "stops": ["7:40", "8:00", "8:15"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "20 min"], [1, 2, "15 min"], [0, 2, "?", "b"]]}, {"k": "open", "stops": ["7:40", "8:00", "8:15"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "20 min"], [1, 2, "15 min"], [0, 2, "35 min", "b"]]}]
  },
  "youdo-6": {
-  "goal": "We find: how long each film is, and the longer film.",
+  "goal": "We find: how long each movie is, and the longer movie.",
   "steps": [
-   "Film A: 5:15 to 6:15 is 1 hour.",
-   "6:15 to 6:50 is 35 minutes. Film A is 1 hour and 35 minutes.",
-   "Film B: 4:55 to 5:55 is 1 hour.",
-   "5:55 to 6:40 is 45 minutes. Film B is 1 hour and 45 minutes.",
+   "Movie A: 5:15 to 6:15 is 1 hour.",
+   "6:15 to 6:50 is 35 minutes. Movie A is 1 hour and 35 minutes.",
+   "Movie B: 4:55 to 5:55 is 1 hour.",
+   "5:55 to 6:40 is 45 minutes. Movie B is 1 hour and 45 minutes.",
    "Both have 1 hour. 45 minutes is more than 35 minutes.",
-   "So circle Film B. It is 10 minutes longer."
+   "So circle Movie B. It is 10 minutes longer."
   ],
-  "why": "The hours are the same, and film B has more minutes.",
+  "why": "The hours are the same, and movie B has more minutes.",
   "say": [
    "A: 1 hour 35 minutes.",
    "B: 1 hour 45 minutes.",
-   "Film B is longer."
+   "Movie B is longer."
   ],
-  "answer": "Film A is 1 hour and 35 minutes. Film B is 1 hour and 45 minutes. Film B is longer.",
-  "keep": [{"k": "line", "lo": 315, "hi": 410, "step": 5, "lab": [315, 375, 410], "fmt": "t", "jumps": [[315, 375, "1 hour"]], "pts": [[315, "", "r"], [410, "", "r"]]}, {"k": "line", "lo": 315, "hi": 410, "step": 5, "lab": [315, 375, 410], "fmt": "t", "jumps": [[315, 375, "1 hour"], [375, 410, "35 min"]], "pts": [[315, "", "r"], [410, "", "r"]]}, {"k": "line", "lo": 295, "hi": 400, "step": 5, "lab": [295, 355, 400], "fmt": "t", "jumps": [[295, 355, "1 hour"]], "pts": [[295, "", "b"], [400, "", "b"]]}, {"k": "line", "lo": 295, "hi": 400, "step": 5, "lab": [295, 355, 400], "fmt": "t", "jumps": [[295, 355, "1 hour"], [355, 400, "45 min"]], "pts": [[295, "", "b"], [400, "", "b"]]}, {"k": "gk", "p": [["bar", [["Film A", [[60, "1 hour", "r"], [35, "35 min", "y"]]], ["Film B", [[60, "1 hour", "b"], [45, "45 min", "y"]]]], {}]]}, {"k": "gk", "p": [["bar", [["Film A", [[60, "1 hour", "r"], [35, "35 min", "y"]]], ["Film B", [[60, "1 hour", "b"], [45, "45 min", "y"]]]], {}], ["t", "A: 1 hour 35 min     B: 1 hour 45 min", "b", 24], ["opt", ["Film A", "Film B"], {}]]}]
+  "answer": "Movie A is 1 hour and 35 minutes. Movie B is 1 hour and 45 minutes. Movie B is longer.",
+  "keep": [{"k": "line", "lo": 315, "hi": 410, "step": 5, "lab": [315, 375, 410], "fmt": "t", "jumps": [[315, 375, "1 hour"]], "pts": [[315, "", "r"], [410, "", "r"]]}, {"k": "line", "lo": 315, "hi": 410, "step": 5, "lab": [315, 375, 410], "fmt": "t", "jumps": [[315, 375, "1 hour"], [375, 410, "35 min"]], "pts": [[315, "", "r"], [410, "", "r"]]}, {"k": "line", "lo": 295, "hi": 400, "step": 5, "lab": [295, 355, 400], "fmt": "t", "jumps": [[295, 355, "1 hour"]], "pts": [[295, "", "b"], [400, "", "b"]]}, {"k": "line", "lo": 295, "hi": 400, "step": 5, "lab": [295, 355, 400], "fmt": "t", "jumps": [[295, 355, "1 hour"], [355, 400, "45 min"]], "pts": [[295, "", "b"], [400, "", "b"]]}, {"k": "gk", "p": [["bar", [["Movie A", [[60, "1 hour", "r"], [35, "35 min", "y"]]], ["Movie B", [[60, "1 hour", "b"], [45, "45 min", "y"]]]], {}]]}, {"k": "gk", "p": [["bar", [["Movie A", [[60, "1 hour", "r"], [35, "35 min", "y"]]], ["Movie B", [[60, "1 hour", "b"], [45, "45 min", "y"]]]], {}], ["t", "A: 1 hour 35 min     B: 1 hour 45 min", "b", 24], ["opt", ["Movie A", "Movie B"], {}]]}]
  },
  "exit-0": {
   "goal": "We find: the minutes from 7:35 a.m. to 8:21 a.m.",

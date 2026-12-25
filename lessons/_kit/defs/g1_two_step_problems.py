@@ -159,7 +159,7 @@ attach(L, {
           "Frame: “False. The change is 25 dh because ___.”", "Act it: pay QR 1 with play coins.", "Saying true. Response: “Is 75 dh the cost or the change?”",
           reveals="Sees a one-step answer is not enough.", tools=[BM(100, [75, None], "dh")]),
         N("In this problem we add 3 prices.", "Add 2 first, ring it, add the third: 57 + 19 = 76.", ["25 + 32 = 57.", "Ring 57.", "57 + 19 = 76.", "QR 76."],
-          "Frame: “First I add ___. Then I add ___.”", "Use base 10.", "Forgetting the kite. Response: “Tick each price.”",
+          "Frame: “First I add ___. Then I add ___.”", "Use base 10.", "Forgetting the kite. Response: “Check off each price.”",
           reveals="3 addends (assessment type).", tools=[BM(None, [25, 32, 19])]),
         N("In this problem we subtract in columns.", "64 − 28: exchange 1 ten for 10 ones. 14 − 8 = 6, 5 − 2 = 3.", ["Ones: 4 − 8? Exchange.", "14 − 8 = 6.", "Tens: 5 − 2 = 3.", "QR 36."],
           "Say “exchange”.", "Build 64 with base 10.", "Writing 44 (8 − 4). Response: “Top number first: 4 − 8.”", tools=[{"k": "column", "op": "-", "a": 64, "b": 28}]),

@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What number is XV?",
    "look_for": {
     "right": "5: a) 15 · 6: 300 + 40 + 6 · 7: a) 9",
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "Partition 974 first, then write each part.",
+   "say": "Break apart 974 first, then write each part.",
    "ask": "What is 974 in Roman numerals?",
    "look_for": {
     "right": "CM; LXX; IV; CMLXXIV",
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Partition 238 into 200, 30 and 8.",
+   "say": "Break apart 238 into 200, 30 and 8.",
    "ask": "What is 238 in Roman numerals?",
    "look_for": {
     "right": "CC; XXX; VIII; CCXXXVIII",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Partition 99 into 90 and 9 first.",
+   "say": "Break apart 99 into 90 and 9 first.",
    "ask": "Is Nouf right?",
    "look_for": {
     "right": "False. 99 = XCIX.",
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Partition 444 into 400, 40 and 4 first.",
+   "say": "Break apart 444 into 400, 40 and 4 first.",
    "ask": "How do you write 400, 40 and 4 in Roman numerals?",
    "look_for": {
     "right": "b) CDXLIV",

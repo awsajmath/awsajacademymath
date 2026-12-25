@@ -19,7 +19,7 @@
   {"n": 17, "say": "Draw 1 circle for each child, all the same size.", "ask": "How many circles go in each row?", "look_for": {"right": "4, 6 and 2 circles", "mistake": "Draws circles of different sizes far apart."}},
   {"n": 18, "say": "Draw 1 circle for each vote and add the key.", "ask": "How many circles go in the Yellow row?", "look_for": {"right": "6, 7, 5 and 2 circles", "mistake": "Forgets the key, or draws 6 circles for Yellow."}},
   {"n": 19, "say": "Let's check your You Do answers.", "ask": "How many chose blue?", "look_for": {"right": "1: 1 group of 5 and 3 more · 2: 6; 9 · 3: 5 · 4: 4, 6 and 2 circles · 5: 6, 7, 5 and 2 circles", "mistake": "Reading the Red row."}},
-  {"n": 20, "say": "Work alone, then tick how you feel.", "ask": "How many circles show 5 children?", "look_for": {"right": "1: 2 groups of 5 and 3 more · 2: 5", "mistake": "Drawing 13 marks in a row."}},
+  {"n": 20, "say": "Work alone, then check how you feel.", "ask": "How many circles show 5 children?", "look_for": {"right": "1: 2 groups of 5 and 3 more · 2: 5", "mistake": "Drawing 13 marks in a row."}},
   {"n": 21, "say": "Make 1 tally mark for each shape.", "ask": "How many circles are there?", "look_for": {"right": "circle 6, star 4", "mistake": "Says 5 circles: misses one circle in the bottom row."}},
   {"n": 22, "say": "Put together to find all; compare to find how many more.", "ask": "How many more chose Dog than Cat?", "look_for": {"right": "13; 3", "mistake": "Writing 11: adding 7 + 4."}},
   {"n": 23, "say": "Add every row for the total.", "ask": "How many children voted?", "look_for": {"right": "20; 5", "mistake": "Says 13 children: adds only the Blue and Yellow rows."}}

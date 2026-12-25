@@ -62,7 +62,7 @@
    "boxes": 2,
    "teacher": {
     "introduce": "In this problem we find the input.",
-    "ell": "Point to the red arrow and say “backwards” once before they start.",
+    "ell": "Point to the red arrow and say “backward” once before they start.",
     "tier2": "Number line from 45: jump back 10, then forward 1."
    }
   }

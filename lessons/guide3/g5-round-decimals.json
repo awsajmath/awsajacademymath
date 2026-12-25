@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is 4,372 to the nearest 100?",
    "look_for": {
     "right": "5: 4,400 · 6: 2.7 · 7: 3",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 22.745 to the nearest hundredth?",
    "look_for": {
     "right": "1: 7; 6.8 · 2: 22.75",

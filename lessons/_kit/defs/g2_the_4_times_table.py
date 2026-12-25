@@ -247,7 +247,7 @@ for p, g in zip(L["wedo"], [
         watch="Division facts the wrong way around (4 ÷ 24). Response: “Start with the total, 24.”"),
     _gd(point="Double the 2s fact to get the 4s fact.", say="“11 × 2? Now double it.”", student="“11 × 4 is double 11 × 2, so it is 44.”",
         ell="Frame: “11 × 2 is ___. Double ___ is ___.”",
-        tier2="Partition: double 10 is 20, double 1 is 2, so 22. Then double 22 the same way.",
+        tier2="Break apart: double 10 is 20, double 1 is 2, so 22. Then double 22 the same way.",
         watch="Writing 33 (adding 11 again). Response: “Double means the same again: 22 and 22.”",
         stuck="Forced choice: “Is 11 × 4 nearer 22 or 44?” Then explain with doubling."),
 ]): p["guide"] = g
@@ -281,7 +281,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Find 9 × 2. 2. Double the answer. 3. Write 9 × 4.",
         tell="“Two steps. Do not stop at 9 × 2.”",
         ell="Frame: “9 × 2 is ___. Double ___ is ___.”",
-        tier2="Build 18 and 18 on ten frames, or partition: double 10 is 20, double 8 is 16.",
+        tier2="Build 18 and 18 on ten frames, or break apart: double 10 is 20, double 8 is 16.",
         watch="Stopping at 18. Response: “18 is 9 × 2. Double it for 9 × 4.”",
         reveals="Double-double is secure."),
     _gd(point="★★ Missing numbers and ÷ 4.",

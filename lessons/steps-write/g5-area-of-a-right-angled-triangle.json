@@ -229,7 +229,7 @@
    "d) 4 × 3 = 12. 12 ÷ 2 = 6. No.",
    "So circle a), b) and c)."
   ],
-  "why": "A right-angled triangle is half of a rectangle.",
+  "why": "A right triangle is half of a rectangle.",
   "say": [
    "I multiply the 2 sides.",
    "Then I find half.",
@@ -591,7 +591,7 @@
   "keep": [{"k": "own"}, [{"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 6], [0, 6]], "sides": ["10 cm", "6 cm", "", ""], "cut": [[0, 6, 10, 0]], "c": "o"}]}, {"k": "eq", "rows": ["10 × 6 = 60"]}], [{"k": "own"}, {"k": "eq", "rows": ["60 ÷ 2 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["10 × 6 ÷ 2 = 30"]}]]
  },
  "exit-1": {
-  "goal": "We find: the area of the right-angled triangle.",
+  "goal": "We find: the area of the right triangle.",
   "steps": [
    "The base is 5 cm. The height is 4 cm.",
    "Draw a rectangle around the triangle. Its area is 5 × 4 = 20 square cm.",

@@ -398,7 +398,7 @@
         "Rectangle"
        ],
        "read_aloud": "Look at the sides and the angles. Is this shape a square, a rectangle or a rhombus?",
-       "picture": "The lesson picture with a new shape: qshape(\"tallrect\", 120): a tall rectangle standing up, with equal-side ticks and a right-angle square at every corner, no lengths",
+       "picture": "The lesson picture with a new shape: qshape(\"tallrect\", 120): a tall rectangle standing up, with equal-side tick marks and a right-angle square at every corner, no lengths",
        "image": "/lessons/tests/strand-geometry/paper/GEO-G3-A2.png",
        "source_lesson": "g3-quadrilaterals"
       },
@@ -962,7 +962,7 @@
         "Rhombus"
        ],
        "read_aloud": "Look at the sides and the angles. Is this shape a square, a rectangle or a rhombus?",
-       "picture": "The lesson picture, turned: qshape(\"rhombus\", 130, rot=90): a rhombus turned to stand up, with an equal-side tick on all 4 sides and no right-angle marks",
+       "picture": "The lesson picture, turned: qshape(\"rhombus\", 130, rot=90): a rhombus turned to stand up, with an equal-side tick mark on all 4 sides and no right-angle marks",
        "image": "/lessons/tests/strand-geometry/paper/GEO-G3-B2.png",
        "source_lesson": "g3-quadrilaterals"
       },
