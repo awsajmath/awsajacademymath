@@ -32,6 +32,7 @@ const KIDS = [['passes all', [3, 3, 3, 3, 3, 3, 3], '', 21], ['one slip in Kinde
     while (await p.locator('[data-mark]').count()) { await mark(seq[n] === undefined ? false : seq[n]); n++; if (n > 21) break; }
     const place = await p.getAttribute('[data-place]', 'data-place'); ok(place === start && n === asked, `${what}: start ${start || 'none'}, ${asked} questions (got ${place || 'none'}, ${n})`);
     if (start) { await p.waitForSelector('[data-lesson] a'); const h = await p.getAttribute('[data-lesson] a', 'href'); const r = await p.request.get(new URL(h, p.url()).href); ok(r.ok(), `${what}: the first lesson opens (${h})`); }
+    ok(start ? new RegExp('/geometry/#catch=' + start + '$').test(await p.getAttribute('[data-catch]', 'href')) : !await p.locator('[data-catch]').count(), `${what}: the Catch-up link ${start ? 'has the grade' : 'is not shown'}`);
   }
   // every strand and grade has a first lesson; Back, Stop, Go on, Next student
   await open('measurement', 'B'); await mark(false); await mark(true); await p.click('[data-back]'); ok(/Now: 2 of 3/.test(await p.innerText('.gs-tiles')), 'Back: one question back');
@@ -40,6 +41,13 @@ const KIDS = [['passes all', [3, 3, 3, 3, 3, 3, 3], '', 21], ['one slip in Kinde
   await p.click('[data-stop]'); await p.click('[data-next]'); await p.click('[data-start]'); await p.waitForSelector('.gs-say p'); ok(/Now: 1 of 3/.test(await p.innerText('.gs-tiles')) && await p.isDisabled('[data-back]'), 'Next student: starts again at PK4, nothing left over');
   const st = await p.evaluate(() => JSON.stringify([{ ...localStorage }, { ...sessionStorage }, document.cookie, location.href]));
   ok(!/mark|student|G[1-5]|right/i.test(st.replace(/"href.*/, '')) && !sent.length, 'nothing is saved or sent: ' + st + sent.join());
+  // the Catch-up link opens the Catch-up view at that grade, on every strand (a strand with no lesson there opens at the next grade)
+  const ORDER = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
+  for (const s of S) for (const g of ORDER) {
+    await p.goto('about:blank'); await p.goto(BASE + `lessons/intervention/${s}/#catch=${g}`); await p.waitForSelector('.cu-sec');
+    const at = await p.inputValue('[data-cu-start-grade]'), first = await p.getAttribute('.cu-sec', 'data-cu-grade'), all = await p.$$eval('[data-cu-start-grade] option', o => o.map(x => x.value));
+    const want = all.find(x => ORDER.indexOf(x) >= ORDER.indexOf(g)) || all[0]; ok(at === want && first === want, `${s} #catch=${g}: opens at ${want} (got ${at}, ${first})`);
+  }
   // the button
   await p.goto(BASE + 'lessons/intervention/geometry/'); await p.waitForSelector('.pw-start .ab3-gd'); ok(/strand=geometry&form=A$/.test(await p.getAttribute('.pw-start .ab3-gd', 'href')), 'strand page: the Guided button, Form A');
   await p.click('.pw-start [data-ab3-i="1"]'); ok(/form=B$/.test(await p.getAttribute('.pw-start .ab3-gd', 'href')), 'strand page: Form B');
