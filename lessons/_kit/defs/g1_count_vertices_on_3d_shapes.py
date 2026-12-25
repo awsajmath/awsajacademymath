@@ -519,13 +519,13 @@ _sb(L, {
     ],
     "prereq": [
         [{"k": "shapes3d", "shape": "cube", "show": ["faces"]}, {"k": "nets", "shape": "cube"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "objects": ["dice"]}],
-        [{"k": "shapes3d", "shapes": ["cone", "cylinder"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cone", "cylinder"], "objects": ["party hat", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["cone", "cylinder"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cone", "cylinder"], "objects": ["party hat", "can"]}],
         [{"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["triangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]]], "show": ["vertices"]}],
     ],
     "ido": [
         [{"k": "shapes3d", "shape": "cube", "show": ["vertices"]}, {"k": "nets", "shape": "cube"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "objects": ["dice"]}],
         [{"k": "shapes3d", "shape": "triangular prism", "show": ["vertices"]}, {"k": "nets", "shape": "triangular prism"}, {"k": "shapehunt", "mode": "3d", "shapes": ["triangular prism"], "objects": ["box"]}],
-        [{"k": "shapes3d", "shapes": ["sphere", "cylinder"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere", "cylinder"], "objects": ["ball", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["sphere", "cylinder"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere", "cylinder"], "objects": ["ball", "can"]}],
     ],
     "wedo": [
         [{"k": "shapes3d", "shape": "cube", "show": ["vertices"]}, {"k": "nets", "shape": "cube"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "objects": ["dice"]}],
@@ -545,7 +545,7 @@ _sb(L, {
     ],
     "exit": [
         [{"k": "shapes3d", "shape": "square pyramid", "show": ["vertices"]}, {"k": "nets", "shape": "square pyramid"}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid"], "objects": ["box"]}],
-        [{"k": "shapes3d", "shapes": ["cylinder", "cube"]}, {"k": "nets", "shape": "cube"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cube"], "objects": ["dice", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["cylinder", "cube"]}, {"k": "nets", "shape": "cube"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cube"], "objects": ["dice", "can"]}],
     ],
 })
 _sst(L, {
@@ -557,13 +557,13 @@ _sst(L, {
     ],
     "prereq": [
         ({"k": "shapes3d", "shape": "cube", "show": ["faces", "net"]}, {"k": "shapes3d", "shape": "cube", "show": ["faces"]}),
-        ({"k": "shapes3d", "shapes": ["cone", "cylinder"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cone", "cylinder"], "objects": ["party hat", "tin"]}),
+        ({"k": "shapes3d", "shapes": ["cone", "cylinder"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cone", "cylinder"], "objects": ["party hat", "can"]}),
         ({"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]]], "show": ["vertices"]}),
     ],
     "ido": [
         ({"k": "shapes3d", "shape": "cube", "show": ["vertices"]}, {"k": "dotcards", "n": 8, "layout": "scatter"}),
         ({"k": "shapes3d", "shape": "triangular prism", "show": ["vertices"]}, {"k": "dotcards", "n": 6, "layout": "scatter"}),
-        ({"k": "shapes3d", "shapes": ["sphere", "cylinder"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere", "cylinder"], "objects": ["ball", "tin"]}),
+        ({"k": "shapes3d", "shapes": ["sphere", "cylinder"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere", "cylinder"], "objects": ["ball", "can"]}),
     ],
     "wedo": [
         ({"k": "shapes3d", "shape": "cube", "show": ["vertices"]}, {"k": "dotcards", "n": 8, "layout": "scatter"}),

@@ -54,7 +54,7 @@
     "problem": "Exit 2"
    },
    "answer": "rectangular prism",
-   "answer_full": "cuboid",
+   "answer_full": "rectangular prism",
    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 132 96\" width=\"132\" height=\"96\"><polygon points=\"126.0,70.1 126.0,24.4 98.5,43.8 98.5,89.5\" fill=\"#b69312\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><polygon points=\"6.0,71.1 98.5,89.5 98.5,43.8 6.0,25.4\" fill=\"#f3c724\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><polygon points=\"33.5,6.0 126.0,24.4 98.5,43.8 6.0,25.4\" fill=\"#f7dc74\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><line x1=\"33.5\" y1=\"51.7\" x2=\"33.5\" y2=\"6.0\" stroke=\"#1d2a36\" stroke-opacity=\"0.55\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\"/><line x1=\"33.5\" y1=\"51.7\" x2=\"6.0\" y2=\"71.1\" stroke=\"#1d2a36\" stroke-opacity=\"0.55\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\"/><line x1=\"33.5\" y1=\"51.7\" x2=\"126.0\" y2=\"70.1\" stroke=\"#1d2a36\" stroke-opacity=\"0.55\" stroke-width=\"2.4\" stroke-dasharray=\"7 6\"/></svg>",
    "work": "<p class=\"choices\"><span class=\"ch\">cube</span><span class=\"ch\">rectangular prism</span></p>",
    "teacher": {

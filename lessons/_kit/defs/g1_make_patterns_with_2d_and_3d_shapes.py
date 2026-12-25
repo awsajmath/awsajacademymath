@@ -307,7 +307,7 @@ _sb(L, {
     ],
     "prereq": [
         [{"k": "shapes2d", "shapes": ["triangle"]}, {"k": "shapes3d", "shapes": ["square pyramid"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
-        [{"k": "shapes3d", "shapes": ["cylinder", "cone", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cone", "square pyramid"], "objects": ["box", "party hat", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["cylinder", "cone", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cone", "square pyramid"], "objects": ["box", "party hat", "can"]}],
         [{"k": "patternmaker", "pattern": "AB", "items": "colors"}, {"k": "actionpattern", "pattern": "AB", "actions": ["clap", "stamp"], "repeats": 2}],
     ],
     "ido": [
@@ -344,7 +344,7 @@ _sst(L, {
     ],
     "prereq": [
         ({"k": "shapes3d", "shapes": ["square pyramid"]}, {"k": "shapes2d", "shapes": ["triangle"]}),
-        ({"k": "shapes3d", "shapes": ["cylinder", "cone", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cone", "square pyramid"], "objects": ["box", "party hat", "tin"]}),
+        ({"k": "shapes3d", "shapes": ["cylinder", "cone", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cone", "square pyramid"], "objects": ["box", "party hat", "can"]}),
         ({"k": "patternmaker", "pattern": "AB", "items": "colors"}, {"k": "actionpattern", "pattern": "AB", "actions": ["clap", "stamp"], "repeats": 2}),
     ],
     "ido": [

@@ -1935,7 +1935,7 @@
      "cube",
      "the cube",
      "a cube",
-     "cuboid",
+     "rectangular prism",
      "the rectangular prism",
      "a rectangular prism",
      "rectangular prism",
@@ -24970,7 +24970,7 @@
     "kind": "text",
     "answer": "pitcher",
     "accept": [
-     "jug",
+     "pitcher",
      "the pitcher",
      "Jug",
      "The pitcher"

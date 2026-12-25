@@ -309,7 +309,7 @@ _sb(L, {
     ],
     "prereq": [
         [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["square", "triangle", "circle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 4], [4, 4], [2, 0]]], "show": ["sides"]}],
-        [{"k": "shapes3d", "shapes": ["cube", "sphere", "cylinder"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "sphere", "cylinder"], "objects": ["ball", "dice", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["cube", "sphere", "cylinder"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "sphere", "cylinder"], "objects": ["ball", "dice", "can"]}],
         [{"k": "shapes2d", "shapes": ["pentagon", "hexagon"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["pentagon", "hexagon"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]], [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}],
     ],
     "ido": [
@@ -317,14 +317,14 @@ _sb(L, {
         [{"k": "shapes2d", "shapes": ["hexagon", {"name": "hexagon", "rotate": 30}, {"name": "hexagon", "regular": False}, "pentagon"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["hexagon", "hexagon", "hexagon"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}],
     ],
     "wedo": [
-        [{"k": "shapes3d", "shapes": ["square pyramid", "cylinder", "cube"]}, {"k": "shapes2d", "shapes": ["triangle", "circle", "square"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid", "cylinder", "cube"], "objects": ["box", "dice", "tin"]}],
-        [{"k": "shapes3d", "shapes": ["sphere", "cone", "cylinder"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere", "cone", "cylinder"], "objects": ["ball", "party hat", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["square pyramid", "cylinder", "cube"]}, {"k": "shapes2d", "shapes": ["triangle", "circle", "square"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid", "cylinder", "cube"], "objects": ["box", "dice", "can"]}],
+        [{"k": "shapes3d", "shapes": ["sphere", "cone", "cylinder"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere", "cone", "cylinder"], "objects": ["ball", "party hat", "can"]}],
         [{"k": "shapes3d", "shapes": ["cube", "cuboid", "square pyramid"]}, {"k": "shapes2d", "shapes": ["triangle"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "cuboid", "square pyramid"], "objects": ["box", "dice"]}],
         [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "shapes2d", "shapes": ["square"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "objects": ["dice"]}],
     ],
     "youdo": [
         [{"k": "shapes2d", "shapes": ["circle", "rectangle", "pentagon", "hexagon"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["circle", "rectangle", "pentagon"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]], [[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]], [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}],
-        [{"k": "shapes3d", "shapes": ["cylinder"]}, {"k": "shapes2d", "shapes": ["circle", "rectangle"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder"], "objects": ["tin"]}],
+        [{"k": "shapes3d", "shapes": ["cylinder"]}, {"k": "shapes2d", "shapes": ["circle", "rectangle"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder"], "objects": ["can"]}],
         [{"k": "shapes3d", "shapes": ["cube", "square pyramid", "cuboid"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "square pyramid", "cuboid"], "objects": ["box", "dice"]}],
         [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "shapes2d", "shapes": ["square"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "objects": ["dice"]}],
         [{"k": "shapes3d", "shapes": ["cone", "sphere", "cuboid"]}, {"k": "shapes2d", "shapes": ["rectangle", "triangle", "hexagon"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cone", "sphere", "cuboid"], "objects": ["ball", "box", "party hat"]}],
@@ -334,7 +334,7 @@ _sb(L, {
     ],
     "exit": [
         [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "objects": ["dice"]}],
-        [{"k": "shapes3d", "shapes": ["cylinder", "cube"]}, {"k": "shapes2d", "shapes": ["triangle", "circle"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cube"], "objects": ["dice", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["cylinder", "cube"]}, {"k": "shapes2d", "shapes": ["triangle", "circle"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cube"], "objects": ["dice", "can"]}],
     ],
 })
 _sst(L, {
@@ -346,7 +346,7 @@ _sst(L, {
     ],
     "prereq": [
         ({"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}, {"k": "shapes2d", "shapes": ["square", "triangle", "circle"]}),
-        ({"k": "shapes3d", "shapes": ["cube", "sphere", "cylinder"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "sphere", "cylinder"], "objects": ["ball", "dice", "tin"]}),
+        ({"k": "shapes3d", "shapes": ["cube", "sphere", "cylinder"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "sphere", "cylinder"], "objects": ["ball", "dice", "can"]}),
         ({"k": "shapes2d", "shapes": ["pentagon", "hexagon"], "show": ["sides"]}, {"k": "shapes2d", "shapes": ["pentagon", "hexagon"]}),
     ],
     "ido": [

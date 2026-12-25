@@ -366,7 +366,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='point', prompt='Point to the cubes.', correct_when='Points to A and C', tool={'k': 'shapes3d', 'shapes': ['cube', 'cuboid', 'sphere'], 'show': ['faces']}),
-        dict(mode='match', prompt='Move each one to its match.', pairs=[['sphere', 'ball'], ['cylinder', 'can'], ['cuboid', 'box']], correct_when='Moves or points each one to its match: sphere to ball; cylinder to can; rectangular prism to box', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cylinder', 'cuboid'], 'show': ['faces']}),
+        dict(mode='match', prompt='Move each one to its match.', pairs=[['sphere', 'ball'], ['cylinder', 'can'], ['rectangular prism', 'box']], correct_when='Moves or points each one to its match: sphere to ball; cylinder to can; rectangular prism to box', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cylinder', 'cuboid'], 'show': ['faces']}),
     ],
     "wedo": [
         dict(mode='point', prompt='Point to the cylinders.', correct_when='Points to A and C', tool={'k': 'shapes3d', 'shapes': ['cylinder', 'cone', 'cube'], 'show': ['faces']}),

@@ -298,7 +298,7 @@ _sb(L, {
         [{"k": "compare", "a": 7, "b": 4, "towers": False}, {"k": "cube", "towers": [7, 4]}, {"k": "counters", "n": 7, "rows": 7}],
     ],
     "ido": [
-        [{"k": "jug", "scale": False, "jugs": [0.5]}, {"k": "pour", "containers": ["jug"], "levels": [0.5], "mode": "pour"}],
+        [{"k": "jug", "scale": False, "jugs": [0.5]}, {"k": "pour", "containers": ["pitcher"], "levels": [0.5], "mode": "pour"}],
         [{"k": "jug", "scale": False, "jugs": [0.8, 0.3]}, {"k": "pour", "containers": ["glass", "glass"], "levels": [0.8, 0.3], "mode": "pour"}],
         [{"k": "jug", "scale": False, "jugs": [0.2, 0.9]}, {"k": "pour", "containers": ["glass", "glass"], "levels": [0.2, 0.9], "mode": "pour"}],
     ],
@@ -336,7 +336,7 @@ _sst(L, {
         ({"k": "cube", "towers": [7, 4]}, {"k": "dotcards", "n": 7, "layout": "scatter"}),
     ],
     "ido": [
-        ({"k": "pour", "containers": ["jug"], "levels": [0.5], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.5]}),
+        ({"k": "pour", "containers": ["pitcher"], "levels": [0.5], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.5]}),
         ({"k": "pour", "containers": ["glass", "glass"], "levels": [0.8, 0.3], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.8, 0.3]}),
         ({"k": "pour", "containers": ["glass", "glass"], "levels": [0.2, 0.9], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.2, 0.9]}),
     ],

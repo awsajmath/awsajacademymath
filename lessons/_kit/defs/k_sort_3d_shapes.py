@@ -374,7 +374,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the one that is a different color.', at=3, correct_when='Points to C', tool={'k': 'objects', 'items': [{'kind': 'ball', 'n': 3, 'color': 'red'}, {'kind': 'ball', 'n': 1, 'color': 'blue'}]}),
     ],
     "ido": [
-        dict(mode='point', prompt='Point to the odd one out.', at=3, correct_when='Points to C, the cylinder. It has a curved surface.', tool={'k': 'sorter', 'items': ['cuboid', 'cuboid', 'cylinder', 'cuboid'], 'groups': ['cuboids', 'odd one out']}),
+        dict(mode='point', prompt='Point to the odd one out.', at=3, correct_when='Points to C, the cylinder. It has a curved surface.', tool={'k': 'sorter', 'items': ['cuboid', 'cuboid', 'cylinder', 'cuboid'], 'groups': ['rectangular prisms', 'odd one out']}),
         dict(mode='sort', prompt='Move each one to its group.', groups={'flat faces': ['A', 'C'], 'curved surface': ['B', 'D']}, correct_when='Sorts them: flat faces: A, C · curved surface: B, D', tool={'k': 'sorter', 'items': ['A cube', 'B sphere', 'C pyramid', 'D cylinder'], 'groups': ['flat faces', 'curved surface']}),
     ],
     "wedo": [
