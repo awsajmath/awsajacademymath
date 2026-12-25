@@ -289,9 +289,9 @@
   // the parts row: its pieces get tighter until they fit (Paper words, then the dots' gaps, then the Homework count)
   function fitRow() {
     const pb = $('#coachRow #partbar'); if (!pb) return;
-    pb.classList.remove('ly-t1', 'ly-t2', 'ly-t3', 'ly-t4', 'ly-t5', 'ly-t6');
+    pb.classList.remove('ly-t1', 'ly-t2', 'ly-t3', 'ly-t4', 'ly-t5', 'ly-t6', 'ly-t7');
     const over = () => { const t = pb.querySelector('.pb-track'); return t && t.scrollWidth > t.clientWidth + 1 || pb.scrollWidth > pb.clientWidth + 1; };
-    ['ly-t1', 'ly-t2', 'ly-t3', 'ly-t4', 'ly-t5', 'ly-t6'].forEach(c => { if (over()) pb.classList.add(c); });
+    ['ly-t1', 'ly-t2', 'ly-t3', 'ly-t4', 'ly-t5', 'ly-t6', 'ly-t7'].forEach(c => { if (over()) pb.classList.add(c); });
   }
 
   window.AwsajFitParts = fitRow;      // partbar.js: after it draws the parts again (the "slide 9 of 14" chip moves to another part)
@@ -485,7 +485,7 @@
     M.ready = true;
     // wave 3 (Team Flow): the first-visit tour, the End of lesson card, the Lesson | Number Fluency switch
     if (DIR) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = DIR + 'flow.css'; document.head.appendChild(l);
-      ['tour', 'endlesson', 'nfswitch'].forEach(n => { const sc = document.createElement('script'); sc.src = DIR + n + '.js'; document.body.appendChild(sc); }); }
+      ['tour', 'endlesson', 'nfswitch', 'twodays'].forEach(n => { const sc = document.createElement('script'); sc.src = DIR + n + '.js'; document.body.appendChild(sc); }); }
   })();
   Object.assign(M, { items: ITEMS, rect, open: openMap, close: closeMap, setView, view: curView });
 })();

@@ -3639,6 +3639,9 @@
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'cpa.js'; document.body.appendChild(sc); }
   // the standard on the opening slide and on every slide's title bar (standard.js, Tim 25 Dec)
   if (PLAYER_DIR && !window.AwsajStandard) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'standard.js'; document.body.appendChild(sc); }
+  // the key words on a slide are highlighted and open their word card (wordcards.js, Tim 25 Dec)
+  if (PLAYER_DIR && !window.AwsajWords) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'wordcards.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'wordcards.js'; document.body.appendChild(sc); }
   // the lesson part bar in the top bar (partbar.js, Tim 4 Dec, Simplify item 6, option B)
   if (PLAYER_DIR && !window.AwsajParts) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'partbar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'partbar.js'; document.body.appendChild(sc); }

@@ -35,7 +35,8 @@
   const COLORS = { 'Warm-up': '#D9731A', 'Where we are': '#1F4E8C', Check: '#6A4C93', Learn: '#1E8C80', 'I Do': '#1F5FA8', 'We Do': '#2E7D32', 'You Do': '#B8860B', Exit: '#C0392B', XP: '#8E3B8E', HW: '#1E6B2E' };
   const isXpLabel = l => /^Extra Practice/i.test(l || '');
   const num = k => +((k.match(/-(\d+)$/) || [])[1] || 0);
-  const cleanText = el => { if (!el) return ''; const c = el.cloneNode(true); c.querySelectorAll('.badge, .aval, .a, svg, img').forEach(x => x.remove());
+  const cleanText = el => { if (!el) return ''; const c = el.cloneNode(true); c.querySelectorAll('.badge, .aval, .a, svg, img, .pm').forEach(x => x.remove());   // .pm = a problem's own Feedback and + buttons (probmenu.js)
+    c.querySelectorAll('.sfrac').forEach(f => { const n = f.querySelector('.fn'), m = f.querySelector('.fd'), p = f.previousSibling; if (n && m) f.replaceWith((p && /\d$/.test(p.textContent) ? ' ' : '') + n.textContent.trim() + '/' + m.textContent.trim()); });   // a stacked fraction is "3/8", never "38"
     c.querySelectorAll('.wtag').forEach(x => x.after(': ')); c.querySelectorAll('div, p, li, br, small').forEach(x => x.after(' '));
     return c.textContent.replace(/\s+/g, ' ').trim(); };
   const slideText = i => { const s = slides[i]; if (!s) return ''; return cleanText(s.querySelector('.prompt, .frame, .rule')); };
@@ -797,7 +798,9 @@ ${main}${tw}</body></html>`;
     c.querySelectorAll('img, svg, canvas').forEach(x => { if (!twOn('toolpics')) x.remove(); else x.classList.add('tw-toolpics'); });
   }
   const twOther = P => P.other.filter(o => !TW_NW.test(o.label) || twOn('nowrite')).map(o => Object.assign({}, o, { nw: TW_NW.test(o.label) }));
-  const twAcc = P => (twOn('ell') ? P.ell.map(x => `<span class="tw-ell"><b>ELL access:</b> ${x}</span>`) : [])
+  // the Class echo marks (*key word*, [answer], | a new line) are for the screen: on paper the words only
+  const noMarks = x => x.replace(/\*([^*<>]+)\*/g, '$1').replace(/\[([^\]<>]+)\]/g, '$1').replace(/\s+\|\s+/g, ' / ');
+  const twAcc = P => (twOn('ell') ? P.ell.map(x => `<span class="tw-ell"><b>ELL access:</b> ${noMarks(x)}</span>`) : [])
     .concat(twOn('tier2') ? P.tier2.map(x => `<span class="tw-tier2"><b>Tier 2-3 access:</b> ${x}</span>`) : []);
   // one entry per problem: { label, q, P, same } (P = the note in parts; same = the label of the problem with the same note)
   function entries(p) {
