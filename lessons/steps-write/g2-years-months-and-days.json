@@ -189,6 +189,7 @@
   "fill": ["December"]
  },
  "wedo-2": {
+  "boxes": ["="],
   "goal": "We find: 2 weeks ? 14 days",
   "steps": [
    "1 week has 7 days.",

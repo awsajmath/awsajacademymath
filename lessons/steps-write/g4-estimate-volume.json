@@ -454,6 +454,7 @@
   }
  },
  "youdo-7": {
+  "boxes": ["gaps", "about"],
   "goal": "We find: why the real volume is not exactly 40 cm³.",
   "steps": [
    "Cubes have flat sides. The can is round.",

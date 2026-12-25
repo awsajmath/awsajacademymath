@@ -371,6 +371,7 @@
   "fill": ["0.06"]
  },
  "youdo-5": {
+  "boxes": ["3.60", "1.40"],
   "goal": "We find: Esraa's change.",
   "steps": [
    "Cost: 2.40 × 1.5. Use whole numbers: 24 × 15 = 360.",

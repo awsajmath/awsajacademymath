@@ -339,6 +339,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["girl"],
   "goal": "We find: who is taller.",
   "steps": [
    "Look at the girl and the boy.",

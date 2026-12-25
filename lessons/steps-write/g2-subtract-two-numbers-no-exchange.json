@@ -443,6 +443,7 @@
   "mid": {"3": ["3", null]}
  },
  "youdo-6": {
+  "boxes": ["324", "6"],
   "goal": "We find: the 2 missing digits, and check with addition.",
   "steps": [
    "Hundreds: 8 − 3 = 5. This is right.",

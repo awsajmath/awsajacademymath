@@ -62,6 +62,7 @@
   "answer": "10 and 2 more is 12."
  },
  "exit-0": {
+  "boxes": ["above"],
   "goal": "We decide: is the heart above or below the star.",
   "steps": [
    "Put your finger on the star.",

@@ -76,6 +76,7 @@
   "answer": "7 ninths (7/9)"
  },
  "exit-1": {
+  "boxes": ["2", "1", "3"],
   "goal": "We find: how many dates each child gets.",
   "steps": [
    "Read the story two times. Circle 3 and 7.",
@@ -170,6 +171,7 @@
   "answer": "4/5 = 0.8."
  },
  "wedo-2": {
+  "boxes": ["5", "2", "4", "5", "6"],
   "goal": "We find: each child's share of 22 dates, and the 2 whole numbers around it.",
   "steps": [
    "Read the story two times. Circle 4 and 22.",

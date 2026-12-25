@@ -165,6 +165,7 @@
   "fill": ["5"]
  },
  "ido-0": {
+  "boxes": ["6", "4", "8"],
   "goal": "We find: the full squares, the half squares and the area.",
   "steps": [
    "Count the full squares in each row: 3 + 2 + 1 = 6.",
@@ -202,6 +203,7 @@
   }
  },
  "ido-1": {
+  "boxes": ["6", "6", "9"],
   "goal": "We find: the full squares, the half squares and the area.",
   "steps": [
    "Count the full squares in each row: 4 + 2 = 6.",
@@ -239,6 +241,7 @@
   }
  },
  "wedo-0": {
+  "boxes": ["15", "6", "18"],
   "goal": "We find: the full squares, the half squares and the area.",
   "steps": [
    "Count the full squares in each row: 5 + 4 + 3 + 2 + 1 = 15.",
@@ -276,6 +279,7 @@
   }
  },
  "wedo-1": {
+  "boxes": ["1", "2", "2"],
   "goal": "We find: the full squares, the half squares and the area.",
   "steps": [
    "1 square is all inside the triangle.",

@@ -159,6 +159,7 @@
   "answer": "4/5 = 80%."
  },
  "youdo-6": {
+  "boxes": ["36", "36"],
   "goal": "We decide: who is right, Juan or Dana?",
   "steps": [
    "18/50: make the denominator 100. 50 × 2 = 100.",

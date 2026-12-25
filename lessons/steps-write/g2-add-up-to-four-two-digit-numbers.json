@@ -482,6 +482,7 @@
   "fill": ["66"]
  },
  "exit-0": {
+  "boxes": ["80", "10", "80", "10", "90"],
   "goal": "We find: the total of 34, 12, 21 and 23.",
   "steps": [
    "Split each number into tens and ones.",

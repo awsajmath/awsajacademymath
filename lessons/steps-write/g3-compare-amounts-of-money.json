@@ -467,6 +467,7 @@
   "box": ["D", "B", "C", "A"]
  },
  "exit-0": {
+  "boxes": [">"],
   "goal": "We decide: <, > or = for the 2 amounts.",
   "steps": [
    "Read the 2 amounts: QR 40 and 7 dh, QR 40 and 3 dh.",
@@ -484,6 +485,7 @@
   "keep": [{"k": "eq", "rows": ["QR 40 and 7 dh _ QR 40 and 3 dh"], "size": 30}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["left", "40", "7"], ["right", "40", "3"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["left", "40", "7"], ["right", "40", "3"]], "first": true, "hc": [2]}, [{"k": "tab", "head": ["", "QR", "dh"], "rows": [["left", "40", "7"], ["right", "40", "3"]], "first": true, "hc": [2], "h": 210}, {"k": "eq", "rows": ["QR 40 and 7 dh [>] QR 40 and 3 dh"], "size": 30}]]
  },
  "exit-1": {
+  "boxes": ["B", "A", "D", "C"],
   "goal": "We find: the order from smallest to greatest.",
   "steps": [
    "Read each amount: A, B, C and D.",

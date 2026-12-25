@@ -78,6 +78,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "wedo-1": {
+  "boxes": ["6", "10"],
   "goal": "We find: 0.6 on the bar, and as a fraction.",
   "steps": [
    "0.6 is 6 tenths.",

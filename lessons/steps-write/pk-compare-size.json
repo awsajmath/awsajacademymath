@@ -373,6 +373,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["big apple", "small apple"],
   "goal": "We find: the bigger apple and the smaller apple.",
   "steps": [
    "Look at the 2 apples.",

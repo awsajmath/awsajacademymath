@@ -205,6 +205,7 @@
   "answer": "4³ = 64."
  },
  "youdo-3": {
+  "boxes": [">", "="],
   "goal": "We decide: <, > or = for 3² and 2³, and for 4² and 2⁴.",
   "steps": [
    "3² = 3 × 3 = 9.",
@@ -545,6 +546,7 @@
   "pic": {"first": true, "make": [["Make 1 row of 9 tiles.", {"k": "arr", "r": 1, "c": 9, "as": "sq"}], ["Make 9 rows of 9. It is a full square.", {"k": "arr", "r": 9, "c": 9, "as": "sq", "side": "9", "top": "9"}], ["Count by 9s, one row at a time. How many tiles?", {"k": "arr", "r": 9, "c": 9, "as": "sq", "side": "9", "top": "9"}]], "see": [["Look at the picture. There are 9 rows and 9 columns.", {"k": "own", "marks": []}], ["9² means 9 × 9.", {"k": "eq", "rows": ["9² = 9 × 9"]}], ["So count 9 rows of 9. Write the number.", [{"k": "arr", "r": 9, "c": 9, "as": "sq", "side": "9", "top": "9"}, {"k": "eq", "rows": ["9 × 9 = ?"]}]]], "write": [{"k": "eq", "rows": ["9² = 9 × 9"]}, {"k": "own", "marks": []}, [{"k": "arr", "r": 9, "c": 9, "as": "sq", "side": "9", "top": "9"}, {"k": "eq", "rows": ["9 × 9 = ?"]}]]}
  },
  "youdo-9": {
+  "boxes": ["<", "="],
   "goal": "We find: the sign for each line.",
   "steps": [
    "5² = 5 × 5 = 25.",

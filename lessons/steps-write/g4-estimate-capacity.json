@@ -89,6 +89,7 @@
   "answer": "1,000 ÷ 2 = 500."
  },
  "youdo-6": {
+  "boxes": ["600", "600", "400"],
   "goal": "We find: how much water is left in the bottle.",
   "steps": [
    "Change 1 L to mL: 1 L is 1,000 mL.",

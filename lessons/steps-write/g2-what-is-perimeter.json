@@ -235,6 +235,7 @@
   "answer": "5 + 5 + 5 + 5 = 20."
  },
  "exit-1": {
+  "boxes": ["gap", "around"],
   "goal": "We find: why does an open shape have no perimeter?",
   "steps": [
    "Perimeter is the length all around a shape.",

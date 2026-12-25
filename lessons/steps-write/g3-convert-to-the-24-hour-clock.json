@@ -295,6 +295,7 @@
   "keep": [{"k": "open", "stops": ["7:30", "", "?"], "at": [0.0, 79.4, 100.0]}, {"k": "open", "stops": ["7:30", "1:30", "?"], "at": [0.0, 79.4, 100.0], "jumps": [[0, 1, "+6 h"]]}, {"k": "open", "stops": ["7:30", "1:30", "2:00"], "at": [0.0, 79.4, 100.0], "jumps": [[0, 1, "+6 h"], [1, 2, "+30 min"]]}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "2", "00", "p.m."], ["24-hour", "?", "00", ""]], "first": true}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "2", "00", "p.m."], ["24-hour", "14", "00", ""]], "first": true}]
  },
  "youdo-7": {
+  "boxes": ["08:00", "p.m."],
   "goal": "We decide: why ‘always add 12’ is wrong.",
   "steps": [
    "Try 8:00 a.m. It is before 12 noon.",

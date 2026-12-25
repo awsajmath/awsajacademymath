@@ -111,6 +111,7 @@
   "answer": "7,000 and 4,526."
  },
  "wedo-2": {
+  "boxes": ["is greater than", "is greater than"],
   "goal": "We decide: is 4,720 less than or greater than 4,635?",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -358,6 +359,7 @@
   }
  },
  "youdo-6": {
+  "boxes": ["6", "6", "7", "8", "9"],
   "goal": "We find: all the digits that make 4,632 < 4,?38 true.",
   "steps": [
    "Thousands: 4 and 4. The same.",

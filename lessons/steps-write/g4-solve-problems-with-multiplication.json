@@ -670,6 +670,7 @@
   "fill": ["416"]
  },
  "exit-0": {
+  "boxes": ["5,100", "5,100", "51", "5,049"],
   "goal": "We find: 51 × 99 in a quick way.",
   "steps": [
    "99 is 1 less than 100. Use 100 groups first.",

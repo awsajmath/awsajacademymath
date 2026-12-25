@@ -431,6 +431,7 @@
   "fill": ["3"]
  },
  "youdo-5": {
+  "boxes": ["36 × 4 = 124", "864"],
   "goal": "We find: Majid's mistake and the right answer.",
   "steps": [
    "Check the first row. The ones: 6 × 4 = 24.",

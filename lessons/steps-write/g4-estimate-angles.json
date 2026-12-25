@@ -522,6 +522,7 @@
   }
  },
  "youdo-7": {
+  "boxes": ["more", "120"],
   "goal": "We find: why Mo is wrong, and a better estimate.",
   "steps": [
    "60° is less than a right angle.",

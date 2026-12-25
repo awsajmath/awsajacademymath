@@ -247,6 +247,7 @@
   "answer": "20 hundreds is 2,000."
  },
  "wedo-3": {
+  "boxes": ["=", ">"],
   "goal": "We decide: <, > or = for 32 hundreds and 3,200, then 30 tens + 2 ones and 32.",
   "steps": [
    "32 hundreds = 3,200. 3,200 = 3,200.",

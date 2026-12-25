@@ -234,6 +234,7 @@
   }
  },
  "youdo-1": {
+  "boxes": ["="],
   "goal": "We decide: how 1/2 and 50% compare.",
   "steps": [
    "The whole is 100%.",
@@ -601,6 +602,7 @@
   "keep": [[{"k": "eq", "rows": ["4/5 ○ 85%"]}, {"k": "sq100", "n": [80, 85], "names": ["4/5 = ?%", "85%"]}], [{"k": "sq100", "n": [80, 85], "names": ["4/5 = 80%", "85%"]}, {"k": "gk", "p": [["eq", "4/5 {b:<} 85%", 36]]}]]
  },
  "exit-1": {
+  "boxes": ["13/100", "21%", "7/10", "0.9"],
   "goal": "We find: the 4 amounts in order from smallest to greatest.",
   "steps": [
    "Look at the 4 amounts: 21%, 0.9, 7/10 and 13/100.",

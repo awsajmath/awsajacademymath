@@ -820,13 +820,13 @@
      "week": 4,
      "unit_week": 4,
      "block": "Number & Operations in Base Ten",
-     "subtitle": "Multiplication and division",
+     "subtitle": "Measurement",
      "paper": "quiz-g3-standard/w04.pdf",
      "key": "quiz-g3-standard/w04-key.pdf",
      "html": "quiz-g3-standard/w04.html",
      "key_html": "quiz-g3-standard/w04-key.html",
-     "pages": 2,
-     "minutes": 8,
+     "pages": 1,
+     "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -835,27 +835,29 @@
        "slug": "g3-estimate-with-money-us-dollars-cents",
        "id": "G3_Estimate_with_money",
        "title": "Estimate with money (riyals and dirhams)"
-      },
-      {
-       "slug": "g3-multiply-by-10",
-       "id": "G3_Multiply_by_10",
-       "title": "Multiply by 10"
-      },
-      {
-       "slug": "g3-related-facts-multiplication-and-division",
-       "id": "G3_Related_facts_multiplication_and_division",
-       "title": "Related facts - multiplication and division"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g3-standard W04",
         "rule": "count",
-        "msg": "5 questions (aim 7)"
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-standard W04",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-standard W04",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -865,25 +867,19 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g3-standard W04 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g3-standard W04 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-standard W04 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-standard W04 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
@@ -937,104 +933,6 @@
       {
        "id": "quiz-g3-standard-w04-2",
        "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.NBT.A.3"
-       ],
-       "prompt": "Work out 20 × 5.",
-       "form_prompt": "Work out 20 × 5. 20 × 5 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "100",
-       "accept": [
-        "100"
-       ],
-       "paper_answer": "100",
-       "answer_full": "100",
-       "points": 1,
-       "help": "Work out 20 × 5. What is 20 times 5?",
-       "read_aloud": "Work out 20 × 5. What is 20 times 5?",
-       "model_boxes": false,
-       "answer_line": "20 × 5 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G3_Multiply_by_10",
-        "title": "Multiply by 10",
-        "url": "/lessons/g3-multiply-by-10/",
-        "slug": "g3-multiply-by-10",
-        "week": "W04",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "4": "5",
-        "50": "20",
-        "200": "100"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-standard-w04-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.NBT.A.3"
-       ],
-       "prompt": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?",
-       "form_prompt": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read? ___ pages",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "180",
-       "accept": [
-        "180"
-       ],
-       "paper_answer": "180 pages",
-       "answer_full": "180 pages",
-       "points": 1,
-       "help": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?",
-       "read_aloud": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?",
-       "model_boxes": false,
-       "answer_line": "___ pages",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G3_Multiply_by_10",
-        "title": "Multiply by 10",
-        "url": "/lessons/g3-multiply-by-10/",
-        "slug": "g3-multiply-by-10",
-        "week": "W04",
-        "problem": "You Do 3",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "reuse": "swapped in for a question above the grade or not taught yet",
-       "numbers_changed": {
-        "7": "6",
-        "40": "30",
-        "280": "180"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-standard-w04-4",
-       "n": 4,
        "section": "review",
        "review_of": {
         "week": 2,
@@ -1086,8 +984,8 @@
        }
       },
       {
-       "id": "quiz-g3-standard-w04-5",
-       "n": 5,
+       "id": "quiz-g3-standard-w04-3",
+       "n": 3,
        "section": "review",
        "review_of": {
         "week": 1,
@@ -1118,7 +1016,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-standard/w04.html",
-        "cell": "youdo-4"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
@@ -1138,7 +1036,7 @@
        }
       }
      ],
-     "topic": "Estimate with money; multiply by 10"
+     "topic": "Estimate with money"
     },
     "w05": {
      "name": "Week 1 quiz",
@@ -1418,7 +1316,7 @@
      "week": 6,
      "unit_week": 2,
      "block": "Operations & Algebraic Thinking",
-     "subtitle": "Operations and algebraic thinking",
+     "subtitle": "Multiplication and division",
      "paper": "quiz-g3-standard/w06.pdf",
      "key": "quiz-g3-standard/w06-key.pdf",
      "html": "quiz-g3-standard/w06.html",
@@ -1728,7 +1626,7 @@
         "url": "/lessons/g1-the-5-and-10-times-tables/",
         "slug": "g1-the-5-and-10-times-tables",
         "week": "W06",
-        "problem": "You Do 1",
+        "problem": "You Do 5",
         "helper": "coins_row"
        },
        "how": "as in the lesson, no number to change",
@@ -1746,40 +1644,38 @@
        "review_of": {
         "week": 4,
         "gap": 2,
-        "lesson": "G3_Related_facts_multiplication_and_division"
+        "lesson": "G3_Estimate_with_money"
        },
        "ccss": [
-        "3.NBT.A.3",
-        "3.OA.B.6"
+        "3.NBT.A.1"
        ],
-       "prompt": "I know 21 ÷ 7 = 3. Complete.",
-       "form_prompt": "I know 21 ÷ 7 = 3. Complete. 21 tens ÷ 7 = (a) ___ tens 210 ÷ 7 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Estimate: QR 4 and 85 dh + QR 2 and 70 dh. Round to the nearest riyal.",
+       "form_prompt": "Estimate: QR 4 and 85 dh + QR 2 and 70 dh. Round to the nearest riyal. about QR ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3; 30",
+       "answer": "8",
        "accept": [
-        "3; 30",
-        "3, 30"
+        "8"
        ],
-       "paper_answer": "30",
-       "answer_full": "3 tens. 30.",
+       "paper_answer": "QR 8",
+       "answer_full": "QR 8",
        "points": 1,
-       "help": "I know 21 ÷ 7 = 3. Complete. What is 210 divided by 7?",
-       "read_aloud": "I know 21 ÷ 7 = 3. Complete. What is 210 divided by 7?",
+       "help": "Estimate: QR 4 and 85 dh + QR 2 and 70 dh. Round to the nearest riyal.",
+       "read_aloud": "Estimate: QR 4 and 85 dh + QR 2 and 70 dh. Round to the nearest riyal.",
        "model_boxes": false,
-       "answer_line": "21 tens ÷ 7 = ___ tens 210 ÷ 7 = ___",
+       "answer_line": "about QR ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Related_facts_multiplication_and_division",
-        "title": "Related facts - multiplication and division",
-        "url": "/lessons/g3-related-facts-multiplication-and-division/",
-        "slug": "g3-related-facts-multiplication-and-division",
+        "id": "G3_Estimate_with_money",
+        "title": "Estimate with money (riyals and dirhams)",
+        "url": "/lessons/g3-estimate-with-money-us-dollars-cents/",
+        "slug": "g3-estimate-with-money-us-dollars-cents",
         "week": "W04",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1859,6 +1755,11 @@
      "left_out": [],
      "lessons": [
       {
+       "slug": "g3-multiply-by-10",
+       "id": "G3_Multiply_by_10",
+       "title": "Multiply by 10"
+      },
+      {
        "slug": "g1-divide-by-5",
        "id": "G1_Divide_by_5",
        "title": "Divide by 5"
@@ -1869,14 +1770,9 @@
        "title": "Divide by 10"
       },
       {
-       "slug": "g2-the-8-times-table",
-       "id": "G2_The_8_times_table",
-       "title": "The 8 times-table"
-      },
-      {
-       "slug": "g2-the-2-4-and-8-times-tables",
-       "id": "G2_The_2_4_and_8_times_tables",
-       "title": "The 2, 4 and 8 times-tables"
+       "slug": "g3-related-facts-multiplication-and-division",
+       "id": "G3_Related_facts_multiplication_and_division",
+       "title": "Related facts - multiplication and division"
       },
       {
        "slug": "g2-the-4-times-table",
@@ -1886,17 +1782,11 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-g3-standard W07 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-standard W07 3",
+        "where": "quiz-g3-standard W07 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -1929,6 +1819,55 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "3.NBT.A.3"
+       ],
+       "prompt": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?",
+       "form_prompt": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read? ___ pages",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "480",
+       "accept": [
+        "480"
+       ],
+       "paper_answer": "480 pages",
+       "answer_full": "480 pages",
+       "points": 1,
+       "help": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?",
+       "read_aloud": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?",
+       "model_boxes": false,
+       "answer_line": "___ pages",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Multiply_by_10",
+        "title": "Multiply by 10",
+        "url": "/lessons/g3-multiply-by-10/",
+        "slug": "g3-multiply-by-10",
+        "week": "W07",
+        "problem": "You Do 3",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "7": "8",
+        "40": "60",
+        "280": "480"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-standard-w07-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
         "3.OA.A.2",
         "3.OA.C.7"
        ],
@@ -1953,7 +1892,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-standard/w07.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G1_Divide_by_5",
@@ -1973,52 +1912,6 @@
        }
       },
       {
-       "id": "quiz-g3-standard-w07-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.OA.C.7",
-        "3.OA.A.3"
-       ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "6",
-       "answer_full": "48. 6.",
-       "points": 1,
-       "help": "Complete. What is 8 times 6? What is 48 divided by 8?",
-       "read_aloud": "Complete. What is 8 times 6? What is 48 divided by 8?",
-       "model_boxes": false,
-       "answer_line": "8 × 6 = ___ 48 ÷ 8 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G2_The_8_times_table",
-        "title": "The 8 times-table",
-        "url": "/lessons/g2-the-8-times-table/",
-        "slug": "g2-the-8-times-table",
-        "week": "W07",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-g3-standard-w07-3",
        "n": 3,
        "section": "week",
@@ -2027,41 +1920,37 @@
         "3.OA.C.7",
         "3.OA.A.3"
        ],
-       "prompt": "Count back in 8s. Complete the track.",
-       "form_prompt": "Count back in 8s. Complete the track. Type the 4 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Divide by 10.",
+       "form_prompt": "30 ÷ 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "72; 64; 56; 48",
+       "answer": "3",
        "accept": [
-        "72; 64; 56; 48",
-        "72, 64, 56, 48"
+        "3"
        ],
-       "paper_answer": "72, 64, 56, 48",
-       "answer_full": "72, 64, 56, 48",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Count back in 8s. Complete the track.",
-       "read_aloud": "Count back in 8s. Complete the track.",
+       "help": "Divide by 10. What is 30 divided by 10?",
+       "read_aloud": "Divide by 10. What is 30 divided by 10?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "30 ÷ 10 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-standard/w07.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G2_The_8_times_table",
-        "title": "The 8 times-table",
-        "url": "/lessons/g2-the-8-times-table/",
-        "slug": "g2-the-8-times-table",
+        "id": "G3_Divide_by_10",
+        "title": "Divide by 10",
+        "url": "/lessons/g3-divide-by-10/",
+        "slug": "g3-divide-by-10",
         "week": "W07",
         "problem": "You Do 1",
-        "helper": "ctrack"
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2074,41 +1963,39 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "3.OA.B.5",
-        "3.OA.C.7"
+        "3.NBT.A.3",
+        "3.OA.B.6"
        ],
-       "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. 10 × 4 = (a) ___ 10 × 8 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "I know 8 × 6 = 48. Complete.",
+       "form_prompt": "I know 8 × 6 = 48. Complete. 80 × 6 = (a) ___ 8 × 60 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "40; 80",
+       "answer": "480; 480",
        "accept": [
-        "40; 80",
-        "40, 80"
+        "480; 480",
+        "480;480",
+        "480, 480"
        ],
-       "paper_answer": "80",
-       "answer_full": "40; 80",
+       "paper_answer": "480; 480",
+       "answer_full": "480; 480",
        "points": 1,
-       "help": "Complete the table. What numbers are missing in the number sentence?",
-       "read_aloud": "Complete the table. What numbers are missing in the number sentence?",
+       "help": "I know 8 × 6 = 48. Complete. What is 80 times 6? What is 8 times 600?",
+       "read_aloud": "I know 8 × 6 = 48. Complete. What is 80 times 6? What is 8 times 600?",
        "model_boxes": false,
-       "answer_line": "10 × 4 = ___ 10 × 8 = ___",
+       "answer_line": "80 × 6 = ___ 8 × 60 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-standard/w07.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G2_The_2_4_and_8_times_tables",
-        "title": "The 2, 4 and 8 times-tables",
-        "url": "/lessons/g2-the-2-4-and-8-times-tables/",
-        "slug": "g2-the-2-4-and-8-times-tables",
+        "id": "G3_Related_facts_multiplication_and_division",
+        "title": "Related facts - multiplication and division",
+        "url": "/lessons/g3-related-facts-multiplication-and-division/",
+        "slug": "g3-related-facts-multiplication-and-division",
         "week": "W07",
-        "problem": "You Do 3",
-        "helper": "TAB"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2186,23 +2073,23 @@
         "3.OA.B.6",
         "3.OA.C.7"
        ],
-       "prompt": "Use 8 ÷ 2 = 4.",
-       "form_prompt": "Use 8 ÷ 2 = 4. 80 ÷ 2 = (a) ___ 80 ÷ 4 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Use 5 × 4 = 20.",
+       "form_prompt": "Use 5 × 4 = 20. 5 × 40 = (a) ___ 50 × 4 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "40; 20",
+       "answer": "200; 200",
        "accept": [
-        "40; 20",
-        "40, 20"
+        "200; 200",
+        "200, 200"
        ],
-       "paper_answer": "20",
-       "answer_full": "40; 20",
+       "paper_answer": "200",
+       "answer_full": "200; 200",
        "points": 1,
-       "help": "Use 8 ÷ 2 = 4. What is 80 divided by 2? What is 80 divided by 4?",
-       "read_aloud": "Use 8 ÷ 2 = 4. What is 80 divided by 2? What is 80 divided by 4?",
+       "help": "Use 5 × 4 = 20. What is 5 times 40? What is 50 times 4?",
+       "read_aloud": "Use 5 × 4 = 20. What is 5 times 40? What is 50 times 4?",
        "model_boxes": false,
-       "answer_line": "80 ÷ 2 = ___ 80 ÷ 4 = ___",
+       "answer_line": "5 × 40 = ___ 50 × 4 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -2213,11 +2100,11 @@
         "url": "/lessons/g2-link-multiplication-and-division/",
         "slug": "g2-link-multiplication-and-division",
         "week": "W06",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2282,7 +2169,7 @@
        }
       }
      ],
-     "topic": "Divide by 5; 2, 4 and 8 times tables"
+     "topic": "Multiply and divide by 5 and 10; 4 times table"
     },
     "w08": {
      "name": "Week 4 quiz",
@@ -2294,7 +2181,7 @@
      "key": "quiz-g3-standard/w08-key.pdf",
      "html": "quiz-g3-standard/w08.html",
      "key_html": "quiz-g3-standard/w08-key.html",
-     "pages": 3,
+     "pages": 2,
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
@@ -2306,24 +2193,24 @@
        "title": "Divide by 4"
       },
       {
+       "slug": "g2-the-8-times-table",
+       "id": "G2_The_8_times_table",
+       "title": "The 8 times-table"
+      },
+      {
        "slug": "g2-divide-by-8",
        "id": "G2_Divide_by_8",
        "title": "Divide by 8"
       },
       {
+       "slug": "g2-the-2-4-and-8-times-tables",
+       "id": "G2_The_2_4_and_8_times_tables",
+       "title": "The 2, 4 and 8 times-tables"
+      },
+      {
        "slug": "g3-multiples-of-3",
        "id": "G3_Multiples_of_3",
        "title": "Multiples of 3"
-      },
-      {
-       "slug": "g2-the-3-times-table",
-       "id": "G2_The_3_times_table",
-       "title": "The 3 times table"
-      },
-      {
-       "slug": "g2-divide-by-3",
-       "id": "G2_Divide_by_3",
-       "title": "Divide by 3"
       }
      ],
      "gate": {
@@ -2368,7 +2255,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 5
+      "layout_warn": 1
      },
      "items": [
       {
@@ -2426,6 +2313,56 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "3.OA.C.7",
+        "3.OA.A.3"
+       ],
+       "prompt": "Count back in 8s. Complete the track.",
+       "form_prompt": "Count back in 8s. Complete the track. Type the 4 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "72; 64; 56; 48",
+       "accept": [
+        "72; 64; 56; 48",
+        "72, 64, 56, 48"
+       ],
+       "paper_answer": "72, 64, 56, 48",
+       "answer_full": "72, 64, 56, 48",
+       "points": 1,
+       "help": "Count back in 8s. Complete the track.",
+       "read_aloud": "Count back in 8s. Complete the track.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-standard/w08.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_The_8_times_table",
+        "title": "The 8 times-table",
+        "url": "/lessons/g2-the-8-times-table/",
+        "slug": "g2-the-8-times-table",
+        "week": "W08",
+        "problem": "You Do 1",
+        "helper": "ctrack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-standard-w08-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
         "3.OA.A.2",
         "3.OA.C.7"
        ],
@@ -2450,7 +2387,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-standard/w08.html",
-        "cell": "youdo-1"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G2_Divide_by_8",
@@ -2470,8 +2407,58 @@
        }
       },
       {
-       "id": "quiz-g3-standard-w08-3",
-       "n": 3,
+       "id": "quiz-g3-standard-w08-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.B.5",
+        "3.OA.C.7"
+       ],
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. 10 × 4 = (a) ___ 10 × 8 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "40; 80",
+       "accept": [
+        "40; 80",
+        "40, 80"
+       ],
+       "paper_answer": "80",
+       "answer_full": "40; 80",
+       "points": 1,
+       "help": "Complete the table. What numbers are missing in the number sentence?",
+       "read_aloud": "Complete the table. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "10 × 4 = ___ 10 × 8 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-standard/w08.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_The_2_4_and_8_times_tables",
+        "title": "The 2, 4 and 8 times-tables",
+        "url": "/lessons/g2-the-2-4-and-8-times-tables/",
+        "slug": "g2-the-2-4-and-8-times-tables",
+        "week": "W08",
+        "problem": "You Do 3",
+        "helper": "TAB"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-standard-w08-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2498,7 +2485,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-standard/w08.html",
-        "cell": "youdo-2"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G3_Multiples_of_3",
@@ -2508,111 +2495,6 @@
         "week": "W08",
         "problem": "You Do 5",
         "helper": "split_mult"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-standard-w08-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.OA.C.7"
-       ],
-       "prompt": "An array has 6 groups of 3. Write one × fact and one ÷ fact.",
-       "form_prompt": "An array has 6 groups of 3. Write one × fact and one ÷ fact. (a) ___ × (b) ___ = (c) ___ (d) ___ ÷ (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 3; 18; 18; 3; 6",
-       "accept": [
-        "6; 3; 18; 18; 3; 6",
-        "3; 6; 18; 18; 3; 6",
-        "6; 3; 18; 18; 6; 3",
-        "3; 6; 18; 18; 6; 3",
-        "6, 3, 18, 18, 3, 6",
-        "3, 6, 18, 18, 3, 6",
-        "6, 3, 18, 18, 6, 3",
-        "3, 6, 18, 18, 6, 3"
-       ],
-       "paper_answer": "6 × 3 = 18",
-       "answer_full": "6 × 3 = 18 (or 3 × 6 = 18), 18 ÷ 3 = 6 (or 18 ÷ 6 = 3)",
-       "points": 1,
-       "help": "An array has 6 groups of 3. Write one × fact and one ÷ fact. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
-       "read_aloud": "An array has 6 groups of 3. Write one × fact and one ÷ fact. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-standard/w08.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G2_The_3_times_table",
-        "title": "The 3 times table",
-        "url": "/lessons/g2-the-3-times-table/",
-        "slug": "g2-the-3-times-table",
-        "week": "W08",
-        "problem": "Exit ticket 1",
-        "helper": "label"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-standard-w08-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.OA.A.2",
-        "3.OA.C.7"
-       ],
-       "prompt": "Share 15 pencils into 3 pots. Draw them.",
-       "form_prompt": "Share 15 pencils into 3 pots. Draw them. There are (a) ___ pencils in each pot. 15 ÷ 3 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 5",
-       "accept": [
-        "5; 5",
-        "5, 5"
-       ],
-       "paper_answer": "5",
-       "answer_full": "5 in each pot. 15 ÷ 3 = 5.",
-       "points": 1,
-       "help": "Share 15 pencils into 3 pots. Draw them. How many pencils in each pot? What is 15 divided by 3?",
-       "read_aloud": "Share 15 pencils into 3 pots. Draw them. How many pencils in each pot? What is 15 divided by 3?",
-       "model_boxes": false,
-       "answer_line": "There are ___ pencils in each pot. 15 ÷ 3 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-standard/w08.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G2_Divide_by_3",
-        "title": "Divide by 3",
-        "url": "/lessons/g2-divide-by-3/",
-        "slug": "g2-divide-by-3",
-        "week": "W08",
-        "problem": "You Do 1",
-        "helper": "uniq"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2686,20 +2568,20 @@
        "ccss": [
         "3.NBT.A.1"
        ],
-       "prompt": "Round QR 6 and 55 dh to the nearest riyal.",
-       "form_prompt": "Round QR 6 and 55 dh to the nearest riyal. about QR ___",
+       "prompt": "Estimate the total. Round to the nearest riyal. QR 3 and 10 dh + QR 4 and 95 dh",
+       "form_prompt": "Estimate the total. Round to the nearest riyal. QR 3 and 10 dh + QR 4 and 95 dh about QR ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "8",
        "accept": [
-        "7"
+        "8"
        ],
-       "paper_answer": "QR 7",
-       "answer_full": "QR 7",
+       "paper_answer": "about QR 8",
+       "answer_full": "about QR 8 (QR 3 + QR 5)",
        "points": 1,
-       "help": "Round QR 6 and 55 dh to the nearest riyal.",
-       "read_aloud": "Round QR 6 and 55 dh to the nearest riyal.",
+       "help": "Estimate the total. Round to the nearest riyal. QR 3 and 10 dh + QR 4 and 95 dh.",
+       "read_aloud": "Estimate the total. Round to the nearest riyal. QR 3 and 10 dh + QR 4 and 95 dh.",
        "model_boxes": false,
        "answer_line": "about QR ___",
        "scoring": "auto",
@@ -2712,7 +2594,7 @@
         "url": "/lessons/g3-estimate-with-money-us-dollars-cents/",
         "slug": "g3-estimate-with-money-us-dollars-cents",
         "week": "W04",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -2724,7 +2606,7 @@
        }
       }
      ],
-     "topic": "Divide by 4 and 8; 3 times table"
+     "topic": "2, 4 and 8 times tables; divide by 4 and 8"
     },
     "w09": {
      "name": "Week 5 quiz",
@@ -2736,12 +2618,22 @@
      "key": "quiz-g3-standard/w09-key.pdf",
      "html": "quiz-g3-standard/w09.html",
      "key_html": "quiz-g3-standard/w09-key.html",
-     "pages": 2,
+     "pages": 3,
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
+      {
+       "slug": "g2-the-3-times-table",
+       "id": "G2_The_3_times_table",
+       "title": "The 3 times table"
+      },
+      {
+       "slug": "g2-divide-by-3",
+       "id": "G2_Divide_by_3",
+       "title": "Divide by 3"
+      },
       {
        "slug": "g3-multiply-and-divide-by-6",
        "id": "G3_Multiply_and_divide_by_6",
@@ -2756,16 +2648,6 @@
        "slug": "g3-multiply-and-divide-by-9",
        "id": "G3_Multiply_and_divide_by_9",
        "title": "Multiply and divide by 9"
-      },
-      {
-       "slug": "g3-9-times-table-and-division-facts",
-       "id": "G3_9_times_table_and_division_facts",
-       "title": "9 times-table and division facts"
-      },
-      {
-       "slug": "g3-the-3-6-and-9-times-tables",
-       "id": "G3_The_3_6_and_9_times_tables",
-       "title": "The 3, 6 and 9 times-tables"
       }
      ],
      "gate": {
@@ -2810,12 +2692,117 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 4
      },
      "items": [
       {
        "id": "quiz-g3-standard-w09-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.C.7"
+       ],
+       "prompt": "An array has 6 groups of 3. Write one × fact and one ÷ fact.",
+       "form_prompt": "An array has 6 groups of 3. Write one × fact and one ÷ fact. (a) ___ × (b) ___ = (c) ___ (d) ___ ÷ (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 3; 18; 18; 3; 6",
+       "accept": [
+        "6; 3; 18; 18; 3; 6",
+        "3; 6; 18; 18; 3; 6",
+        "6; 3; 18; 18; 6; 3",
+        "3; 6; 18; 18; 6; 3",
+        "6, 3, 18, 18, 3, 6",
+        "3, 6, 18, 18, 3, 6",
+        "6, 3, 18, 18, 6, 3",
+        "3, 6, 18, 18, 6, 3"
+       ],
+       "paper_answer": "6 × 3 = 18",
+       "answer_full": "6 × 3 = 18 (or 3 × 6 = 18), 18 ÷ 3 = 6 (or 18 ÷ 6 = 3)",
+       "points": 1,
+       "help": "An array has 6 groups of 3. Write one × fact and one ÷ fact. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "read_aloud": "An array has 6 groups of 3. Write one × fact and one ÷ fact. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-standard/w09.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_The_3_times_table",
+        "title": "The 3 times table",
+        "url": "/lessons/g2-the-3-times-table/",
+        "slug": "g2-the-3-times-table",
+        "week": "W09",
+        "problem": "Exit ticket 1",
+        "helper": "label"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-standard-w09-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.2",
+        "3.OA.C.7"
+       ],
+       "prompt": "Share 15 pencils into 3 pots. Draw them.",
+       "form_prompt": "Share 15 pencils into 3 pots. Draw them. There are (a) ___ pencils in each pot. 15 ÷ 3 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 5",
+       "accept": [
+        "5; 5",
+        "5, 5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5 in each pot. 15 ÷ 3 = 5.",
+       "points": 1,
+       "help": "Share 15 pencils into 3 pots. Draw them. How many pencils in each pot? What is 15 divided by 3?",
+       "read_aloud": "Share 15 pencils into 3 pots. Draw them. How many pencils in each pot? What is 15 divided by 3?",
+       "model_boxes": false,
+       "answer_line": "There are ___ pencils in each pot. 15 ÷ 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-standard/w09.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Divide_by_3",
+        "title": "Divide by 3",
+        "url": "/lessons/g2-divide-by-3/",
+        "slug": "g2-divide-by-3",
+        "week": "W09",
+        "problem": "You Do 1",
+        "helper": "uniq"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-standard-w09-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2867,8 +2854,8 @@
        }
       },
       {
-       "id": "quiz-g3-standard-w09-2",
-       "n": 2,
+       "id": "quiz-g3-standard-w09-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2913,8 +2900,8 @@
        }
       },
       {
-       "id": "quiz-g3-standard-w09-3",
-       "n": 3,
+       "id": "quiz-g3-standard-w09-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2942,7 +2929,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-standard/w09.html",
-        "cell": "youdo-2"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_9",
@@ -2952,99 +2939,6 @@
         "week": "W09",
         "problem": "You Do 1",
         "helper": "frames"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-standard-w09-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "prompt": "Write the missing numbers.",
-       "form_prompt": "Write the missing numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "9",
-       "answer_full": "9; 9",
-       "points": 1,
-       "help": "Write the missing numbers. What number is missing in box times 9 equals 81? What number is missing in 72 divided by box equals 8?",
-       "read_aloud": "Write the missing numbers. What number is missing in box times 9 equals 81? What number is missing in 72 divided by box equals 8?",
-       "model_boxes": false,
-       "answer_line": "___ × 9 = 81 72 ÷ ___ = 8",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G3_9_times_table_and_division_facts",
-        "title": "9 times-table and division facts",
-        "url": "/lessons/g3-9-times-table-and-division-facts/",
-        "slug": "g3-9-times-table-and-division-facts",
-        "week": "W09",
-        "problem": "You Do 5",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-standard-w09-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.OA.C.7",
-        "3.OA.D.9"
-       ],
-       "prompt": "Divide.",
-       "form_prompt": "Divide. 18 ÷ 6 = (a) ___ 72 ÷ 9 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3; 8",
-       "accept": [
-        "3; 8",
-        "3, 8"
-       ],
-       "paper_answer": "8",
-       "answer_full": "3; 8",
-       "points": 1,
-       "help": "Divide. What is 18 divided by 6? What is 72 divided by 9?",
-       "read_aloud": "Divide. What is 18 divided by 6? What is 72 divided by 9?",
-       "model_boxes": false,
-       "answer_line": "18 ÷ 6 = ___ 72 ÷ 9 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G3_The_3_6_and_9_times_tables",
-        "title": "The 3, 6 and 9 times-tables",
-        "url": "/lessons/g3-the-3-6-and-9-times-tables/",
-        "slug": "g3-the-3-6-and-9-times-tables",
-        "week": "W09",
-        "problem": "Exit ticket 2",
-        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3165,7 +3059,7 @@
        }
       }
      ],
-     "topic": "3, 6 and 9 times tables"
+     "topic": "3 and 6 times tables; divide by 3"
     },
     "w10": {
      "name": "Week 6 quiz",
@@ -3178,11 +3072,21 @@
      "html": "quiz-g3-standard/w10.html",
      "key_html": "quiz-g3-standard/w10-key.html",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
+      {
+       "slug": "g3-9-times-table-and-division-facts",
+       "id": "G3_9_times_table_and_division_facts",
+       "title": "9 times-table and division facts"
+      },
+      {
+       "slug": "g3-the-3-6-and-9-times-tables",
+       "id": "G3_The_3_6_and_9_times_tables",
+       "title": "The 3, 6 and 9 times-tables"
+      },
       {
        "slug": "g3-multiply-and-divide-by-7",
        "id": "G3_Multiply_and_divide_by_7",
@@ -3201,14 +3105,8 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g3-standard W10",
-        "rule": "count",
-        "msg": "5 questions (aim 7)"
-       },
        {
         "level": "WARN",
         "where": "quiz-g3-standard W10 1",
@@ -3238,15 +3136,120 @@
         "where": "quiz-g3-standard W10 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-standard W10 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-standard W10 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 5
+      "layout_warn": 4
      },
      "items": [
       {
        "id": "quiz-g3-standard-w10-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.B.6",
+        "3.OA.C.7"
+       ],
+       "prompt": "Write the missing numbers.",
+       "form_prompt": "Write the missing numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "9",
+       "answer_full": "9; 9",
+       "points": 1,
+       "help": "Write the missing numbers. What number is missing in box times 9 equals 81? What number is missing in 72 divided by box equals 8?",
+       "read_aloud": "Write the missing numbers. What number is missing in box times 9 equals 81? What number is missing in 72 divided by box equals 8?",
+       "model_boxes": false,
+       "answer_line": "___ × 9 = 81 72 ÷ ___ = 8",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_9_times_table_and_division_facts",
+        "title": "9 times-table and division facts",
+        "url": "/lessons/g3-9-times-table-and-division-facts/",
+        "slug": "g3-9-times-table-and-division-facts",
+        "week": "W10",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-standard-w10-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.C.7",
+        "3.OA.D.9"
+       ],
+       "prompt": "Divide.",
+       "form_prompt": "Divide. 18 ÷ 6 = (a) ___ 72 ÷ 9 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 8",
+       "accept": [
+        "3; 8",
+        "3, 8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "3; 8",
+       "points": 1,
+       "help": "Divide. What is 18 divided by 6? What is 72 divided by 9?",
+       "read_aloud": "Divide. What is 18 divided by 6? What is 72 divided by 9?",
+       "model_boxes": false,
+       "answer_line": "18 ÷ 6 = ___ 72 ÷ 9 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_The_3_6_and_9_times_tables",
+        "title": "The 3, 6 and 9 times-tables",
+        "url": "/lessons/g3-the-3-6-and-9-times-tables/",
+        "slug": "g3-the-3-6-and-9-times-tables",
+        "week": "W10",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-standard-w10-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -3292,31 +3295,32 @@
        }
       },
       {
-       "id": "quiz-g3-standard-w10-2",
-       "n": 2,
+       "id": "quiz-g3-standard-w10-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
         "3.OA.B.6",
         "3.OA.C.7"
        ],
-       "prompt": "Circle True or False.",
-       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Fill in each blank.",
+       "form_prompt": "Fill in each blank. 7 × (a) ___ = 77 24 ÷ (b) ___ = 8 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "11; 3",
        "accept": [
-        "1"
+        "11; 3",
+        "11, 3"
        ],
-       "paper_answer": "True; False",
-       "answer_full": "True; False (8); True",
+       "paper_answer": "11; 3",
+       "answer_full": "11; 3",
        "points": 1,
-       "help": "Circle True or False.",
-       "read_aloud": "Circle True or False.",
+       "help": "Fill in each blank. What number is missing in 7 times box equals 77? What number is missing in 24 divided by box equals 8?",
+       "read_aloud": "Fill in each blank. What number is missing in 7 times box equals 77? What number is missing in 24 divided by box equals 8?",
        "model_boxes": false,
-       "answer_line": "7 × 7 = 49 True False 56 ÷ 7 = 7 True False 8 × 7 = 7 × 8 True False",
-       "scoring": "auto",
+       "answer_line": "7 × ___ = 77 24 ÷ ___ = 8",
+       "scoring": "teacher",
        "picture": false,
        "image": null,
        "picture_ref": null,
@@ -3326,7 +3330,7 @@
         "url": "/lessons/g3-7-times-table-and-division-facts/",
         "slug": "g3-7-times-table-and-division-facts",
         "week": "W10",
-        "problem": "You Do 6",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -3338,41 +3342,45 @@
        }
       },
       {
-       "id": "quiz-g3-standard-w10-3",
-       "n": 3,
+       "id": "quiz-g3-standard-w10-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
         "3.OA.B.5"
        ],
-       "prompt": "Work out.",
-       "form_prompt": "Work out. 2 × 3 × 6 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Write the multiplications for the arrays.",
+       "form_prompt": "Write the multiplications for the arrays. 2 × 5 = (a) ___ (b) ___ × 2 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "36",
+       "answer": "10; 10; 20",
        "accept": [
-        "36"
+        "10; 10; 20",
+        "10, 10, 20"
        ],
-       "paper_answer": "36",
-       "answer_full": "36 (2 × 3 = 6, 6 × 6 = 36)",
+       "paper_answer": "2 × 5 = 10. 10 × 2 = 20.",
+       "answer_full": "2 × 5 = 10. 10 × 2 = 20.",
        "points": 1,
-       "help": "Work out.",
-       "read_aloud": "Work out.",
+       "help": "Write the multiplications for the arrays. What is 2 times 5? What numbers are missing in the number sentence?",
+       "read_aloud": "Write the multiplications for the arrays. What is 2 times 5? What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "2 × 3 × 6 =",
+       "answer_line": "2 × 5 = ___ ___ × 2 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g3-standard/w10.html",
+        "cell": "youdo-4"
+       },
        "source_lesson": {
         "id": "G3_Multiply_three_numbers",
         "title": "Multiply three numbers",
         "url": "/lessons/g3-multiply-three-numbers/",
         "slug": "g3-multiply-three-numbers",
         "week": "W10",
-        "problem": "You Do 2",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "arr_groups"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3383,53 +3391,49 @@
        }
       },
       {
-       "id": "quiz-g3-standard-w10-4",
-       "n": 4,
+       "id": "quiz-g3-standard-w10-6",
+       "n": 6,
        "section": "review",
        "review_of": {
         "week": 8,
         "gap": 2,
-        "lesson": "G3_Multiples_of_3"
+        "lesson": "G2_Divide_by_8"
        },
        "ccss": [
+        "3.OA.A.2",
         "3.OA.C.7"
        ],
-       "prompt": "Circle all the multiples of 3.",
-       "form_prompt": "Choose all the multiples of 3.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "9",
-        "14",
-        "15",
-        "20",
-        "18"
-       ],
-       "answer": "9; 15; 18",
+       "prompt": "Complete the bar model.",
+       "form_prompt": "Complete the bar model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "9",
-        "15",
-        "18"
+        "1"
        ],
-       "paper_answer": "9, 15 and 18",
-       "answer_full": "9, 15 and 18",
+       "paper_answer": "8",
+       "answer_full": "4. 8.",
        "points": 1,
-       "help": "Circle all the multiples of 3.",
-       "read_aloud": "Circle all the multiples of 3.",
+       "help": "Complete the bar model. What is 32 divided by 8? What is 32 divided by 4?",
+       "read_aloud": "Complete the bar model. What is 32 divided by 8? What is 32 divided by 4?",
        "model_boxes": false,
-       "answer_line": "9 14 15 20 18",
+       "answer_line": "32 ÷ 8 = ___ 32 ÷ 4 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g3-standard/w10.html",
+        "cell": "youdo-5"
+       },
        "source_lesson": {
-        "id": "G3_Multiples_of_3",
-        "title": "Multiples of 3",
-        "url": "/lessons/g3-multiples-of-3/",
-        "slug": "g3-multiples-of-3",
+        "id": "G2_Divide_by_8",
+        "title": "Divide by 8",
+        "url": "/lessons/g2-divide-by-8/",
+        "slug": "g2-divide-by-8",
         "week": "W08",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "numbar"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3437,12 +3441,11 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
+       }
       },
       {
-       "id": "quiz-g3-standard-w10-5",
-       "n": 5,
+       "id": "quiz-g3-standard-w10-7",
+       "n": 7,
        "section": "review",
        "review_of": {
         "week": 6,
@@ -3491,7 +3494,7 @@
        }
       }
      ],
-     "topic": "7 times table; multiply three numbers"
+     "topic": "7 and 9 times tables; multiply three numbers"
     },
     "w11": {
      "name": "Week 7 quiz",

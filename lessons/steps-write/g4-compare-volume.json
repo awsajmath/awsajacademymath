@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "boxes": ["="],
   "goal": "We find: <, > or = for the volumes of A and B.",
   "steps": [
    "Count the cubes in A: 6 cm³.",

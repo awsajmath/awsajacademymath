@@ -186,6 +186,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "exit-0": {
+  "boxes": ["B", "A", "C"],
   "goal": "We find: the lines in order, longest to shortest.",
   "steps": [
    "They start at the same line.",

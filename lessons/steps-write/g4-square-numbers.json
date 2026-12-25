@@ -257,6 +257,7 @@
   "answer": "No. 5 × 5 = 25 and 6 × 6 = 36, and 30 is between them."
  },
  "youdo-6": {
+  "boxes": ["81", "81", "31"],
   "goal": "We find: how many more tiles the garden needs.",
   "steps": [
    "The garden is 9 m by 9 m. It needs 9² tiles.",

@@ -413,6 +413,7 @@
   "fill": ["15.65"]
  },
  "youdo-7": {
+  "boxes": ["2", "5"],
   "goal": "We find: the 2 missing digits.",
   "steps": [
    "Line up the points. Work in one place at a time.",

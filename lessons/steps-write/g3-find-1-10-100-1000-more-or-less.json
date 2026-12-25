@@ -115,6 +115,7 @@
   "box": ["3,467", "3,557", "3,577", "3,667"]
  },
  "wedo-3": {
+  "boxes": ["2,562", "2,562"],
   "goal": "We decide: 3,562 is 1,000 more than what number? Is Wafa correct?",
   "steps": [
    "The missing number is smaller than 3,562.",

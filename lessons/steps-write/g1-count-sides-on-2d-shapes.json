@@ -43,6 +43,7 @@
     ["So write how many sides. Then write the name.", [{"k": "own", "marks": [["line", 31.1, 18, 161.8, 37.6, "r"], ["line", 161.8, 37.6, 188, 122.6, "r"], ["line", 188, 122.6, 83.4, 161.8, "r"], ["line", 83.4, 161.8, 18, 103, "r"], ["line", 18, 103, 31.1, 18, "r"], ["dot", 31.1, 18, "g"]], "h": 230}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["4", "quadrilateral"], ["?", "?"]]}]]]}
  },
  "exit-1": {
+  "boxes": ["6", "hexagon"],
   "goal": "We decide: is Khadija right that it is a square?",
   "steps": [
    "Put a dot at one corner. Mark each side as you count.",
@@ -254,6 +255,7 @@
   }
  },
  "youdo-2": {
+  "boxes": ["hexagon", "6"],
   "goal": "We find: the number of sides and the name.",
   "steps": [
    "Put a dot at the start corner.",
@@ -375,6 +377,7 @@
   "box": ["6", "5", "8", "3", "D", "B", "A", "C"]
  },
  "youdo-7": {
+  "boxes": ["5", "5", "5"],
   "goal": "We find: 3 shapes that use all 15 sticks.",
   "steps": [
    "1 stick is 1 side.",
@@ -524,6 +527,7 @@
   }
  },
  "youdo-8": {
+  "boxes": ["5", "pentagon"],
   "goal": "We decide: is Yousef right that it is a rectangle?",
   "steps": [
    "Put a dot at one corner.",

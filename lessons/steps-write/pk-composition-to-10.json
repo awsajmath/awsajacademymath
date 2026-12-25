@@ -216,6 +216,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["5", "3"],
   "goal": "We find: 2 plates that make 8.",
   "steps": [
    "Say the whole: 8.",

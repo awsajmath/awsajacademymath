@@ -218,6 +218,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["7", "100"],
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "Look at the first column. It is not full. There are no full columns.",

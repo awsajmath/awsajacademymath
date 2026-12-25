@@ -96,6 +96,7 @@
   "answer": "500 − 125 = 375."
  },
  "youdo-7": {
+  "boxes": ["greater", "less"],
   "goal": "We find: is every obtuse angle greater than every acute angle?",
   "steps": [
    "An obtuse angle is greater than a right angle.",
@@ -568,6 +569,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["C", "A", "B"],
   "goal": "We find: the order from the smallest angle to the greatest.",
   "steps": [
    "Look at the turn between the 2 lines of each angle.",

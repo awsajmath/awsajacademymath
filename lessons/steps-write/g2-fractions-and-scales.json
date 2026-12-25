@@ -610,6 +610,7 @@
   "fill": ["3"]
  },
  "exit-0": {
+  "boxes": ["2/3"],
   "goal": "We find: how heavy the bag is.",
   "steps": [
    "Count the equal parts from 0 to 1 kg. There are 3.",

@@ -174,6 +174,7 @@
   "fill": ["70°", "70°"]
  },
  "youdo-3": {
+  "boxes": ["n + 4", "2n", "3n"],
   "goal": "We find: an expression for each one.",
   "steps": [
    "4 more than n: start with n and add 4.",
@@ -263,6 +264,7 @@
   }
  },
  "ido-1": {
+  "boxes": ["2", "3", "2x + 3"],
   "goal": "We find: an expression for the cubes and ones.",
   "steps": [
    "Count the cubes: 2 cubes are x + x. We write 2x.",
@@ -329,6 +331,7 @@
   }
  },
  "wedo-1": {
+  "boxes": ["3", "3", "3x + 3"],
   "goal": "We find: an expression for the cubes and ones.",
   "steps": [
    "Count the cubes: 3 cubes are x + x + x. We write 3x.",
@@ -365,6 +368,7 @@
   "fill": ["3x+3"]
  },
  "wedo-2": {
+  "boxes": ["2x", "x + 2"],
   "goal": "We decide: do × 2 and + 2 give the same output?",
   "steps": [
    "Top machine: x × 2 is 2 groups of x. We write 2x.",
@@ -399,6 +403,7 @@
   "fill": ["2x", "x+2"]
  },
  "youdo-0": {
+  "boxes": ["3", "5", "3x + 5"],
   "goal": "We find: an expression for the cubes and ones.",
   "steps": [
    "3 cubes are x + x + x. We write 3x.",
@@ -435,6 +440,7 @@
   "fill": ["3x+5"]
  },
  "youdo-1": {
+  "boxes": ["1", "3", "x + 3"],
   "goal": "We find: an expression for the cube and ones.",
   "steps": [
    "There is 1 cube. We write x, not 1x.",
@@ -560,6 +566,7 @@
   }
  },
  "youdo-7": {
+  "boxes": ["a", "b", "2a + 2b"],
   "goal": "We find: the perimeter, first the long way, then the short way.",
   "steps": [
    "Write all 4 sides in a line: a, b, a, b.",
@@ -600,6 +607,7 @@
   "fill": ["a", "b", "2a+2b"]
  },
  "exit-0": {
+  "boxes": ["y + 5", "2y"],
   "goal": "We find: an expression for each one.",
   "steps": [
    "y is a number we do not know. Draw a bar for y.",

@@ -378,6 +378,7 @@
   }
  },
  "youdo-7": {
+  "boxes": ["20", "10"],
   "goal": "We find: what time the lesson ends.",
   "steps": [
    "The start is 10 minutes past 9.",

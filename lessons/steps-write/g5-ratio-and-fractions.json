@@ -65,6 +65,7 @@
   "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "blue", "b"], [1, "blue", "b"], [1, "green", "g"], [1, "green", "g"], [1, "green", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "blue", "b"], [1, "blue", "b"], [1, "green", "g"], [1, "green", "g"], [1, "green", "g"]], "top": "? parts"}]}, {"k": "eq", "rows": ["2 + 3 = ?"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "blue", "b"], [1, "blue", "b"], [1, "green", "g"], [1, "green", "g"], [1, "green", "g"]], "top": "5 parts"}]}, {"k": "eq", "rows": ["blue = 2 out of 5"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "blue", "b"], [1, "blue", "b"], [1, "green", "g"], [1, "green", "g"], [1, "green", "g"]], "top": "5 parts"}]}, {"k": "gk", "p": [["eq", "{b:5} parts,  blue = {b:2/5}", 36]]}]]
  },
  "ido-0": {
+  "boxes": ["3", "4", "7", "3", "7"],
   "goal": "We find: red : yellow, the parts altogether and the fractions.",
   "steps": [
    "Bar: 3 boxes for red, 4 boxes for yellow.",

@@ -421,6 +421,7 @@
   }
  },
  "youdo-7": {
+  "boxes": ["1.95", "1.15"],
   "goal": "We find: each share, then the money each friend has left.",
   "steps": [
    "Share QR 9.75 equally: 9.75 ÷ 5.",

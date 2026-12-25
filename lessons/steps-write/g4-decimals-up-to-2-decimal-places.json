@@ -494,6 +494,7 @@
   }
  },
  "youdo-6": {
+  "boxes": ["4", "0.04", "40"],
   "goal": "We find: the value of the 4 in each number.",
   "steps": [
    "Write each number in a place value chart. Find the 4.",

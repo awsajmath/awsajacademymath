@@ -417,6 +417,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["striped"],
   "goal": "We find: a pattern. We say its name.",
   "steps": [
    "Look at the T-shirts. Pick 1.",

@@ -385,6 +385,7 @@
   }
  },
  "youdo-3": {
+  "boxes": ["6", "12"],
   "goal": "We decide: does the 3rd column give (6, 3)?",
   "steps": [
    "Find the 3rd column. The top is x: 6.",

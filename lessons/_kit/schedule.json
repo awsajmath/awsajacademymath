@@ -808,7 +808,7 @@
 ],
 [
 27,
-"Build numbers beyond 10 (10-13)",
+"Build numbers beyond 10 (10 -13)",
 [
 "K.CC.B.5",
 "K.NBT.A.1"
@@ -2231,11 +2231,27 @@
 ],
 [
 6,
+"Bonds to 10",
+[
+"1.OA.C.6",
+"K.OA.A.4"
+]
+],
+[
+6,
 "Bonds to 100 (tens)",
 [
 "1.NBT.B.2",
 "1.NBT.C.4",
 "K.OA.A.4"
+]
+],
+[
+6,
+"Add by making 10",
+[
+"1.OA.B.3",
+"1.OA.C.6"
 ]
 ],
 [
@@ -2247,7 +2263,7 @@
 ]
 ],
 [
-6,
+7,
 "Add across a 10",
 [
 "1.NBT.C.4",
@@ -2255,7 +2271,7 @@
 ]
 ],
 [
-6,
+7,
 "10 more, 10 less",
 [
 "1.NBT.C.5"
@@ -2267,14 +2283,6 @@
 [
 "1.NBT.C.4",
 "1.NBT.C.6"
-]
-],
-[
-7,
-"Count objects to 100 by making 10s",
-[
-"1.NBT.A.1",
-"1.NBT.B.2"
 ]
 ],
 [
@@ -4395,22 +4403,6 @@
 ]
 ],
 [
-4,
-"Multiply by 10",
-[
-"3.NBT.A.3",
-"4.NBT.A.1"
-]
-],
-[
-4,
-"Related facts - multiplication and division",
-[
-"3.NBT.A.3",
-"3.OA.B.6"
-]
-],
-[
 5,
 "Multiplication - equal groups",
 [
@@ -4473,6 +4465,14 @@
 ],
 [
 7,
+"Multiply by 10",
+[
+"3.NBT.A.3",
+"4.NBT.A.1"
+]
+],
+[
+7,
 "Divide by 5",
 [
 "3.OA.C.7"
@@ -4487,17 +4487,10 @@
 ],
 [
 7,
-"The 8 times-table",
+"Related facts - multiplication and division",
 [
-"3.OA.C.7"
-]
-],
-[
-7,
-"The 2, 4 and 8 times-tables",
-[
-"3.OA.B.5",
-"3.OA.C.7"
+"3.NBT.A.3",
+"3.OA.B.6"
 ]
 ],
 [
@@ -4516,8 +4509,23 @@
 ],
 [
 8,
+"The 8 times-table",
+[
+"3.OA.C.7"
+]
+],
+[
+8,
 "Divide by 8",
 [
+"3.OA.C.7"
+]
+],
+[
+8,
+"The 2, 4 and 8 times-tables",
+[
+"3.OA.B.5",
 "3.OA.C.7"
 ]
 ],
@@ -4530,14 +4538,14 @@
 ]
 ],
 [
-8,
+9,
 "The 3 times table",
 [
 "3.OA.C.7"
 ]
 ],
 [
-8,
+9,
 "Divide by 3",
 [
 "3.OA.C.7"
@@ -4568,7 +4576,7 @@
 ]
 ],
 [
-9,
+10,
 "9 times-table and division facts",
 [
 "3.OA.B.6",
@@ -4576,7 +4584,7 @@
 ]
 ],
 [
-9,
+10,
 "The 3, 6 and 9 times-tables",
 [
 "3.OA.C.7",
@@ -6158,13 +6166,42 @@
 ],
 [
 22,
+"Understand angles as turns",
+[
+"4.MD.C.5"
+]
+],
+[
+22,
+"Identify angles",
+[
+"3.G.A.1",
+"4.MD.C.5"
+]
+],
+[
+22,
 "Classify angles",
 [
 "4.G.A.1"
 ]
 ],
 [
-22,
+23,
+"Understand and use degrees",
+[
+"4.MD.C.6"
+]
+],
+[
+23,
+"Measure angles up to 180°",
+[
+"4.MD.C.6"
+]
+],
+[
+23,
 "Draw lines and angles accurately",
 [
 "4.G.A.1",
@@ -6172,7 +6209,7 @@
 ]
 ],
 [
-22,
+23,
 "Parallel and perpendicular",
 [
 "2.G.A.1",
@@ -6188,43 +6225,28 @@
 ]
 ],
 [
-23,
+24,
 "Sort shapes by lines and angles",
 [
 "4.G.A.2"
 ]
 ],
 [
-23,
-"Classify angles",
-[
-"4.G.A.1"
-]
-],
-[
-23,
-"Draw lines and angles accurately",
-[
-"4.G.A.1",
-"4.MD.C.6"
-]
-],
-[
-23,
+25,
 "Lines of symmetry",
 [
 "4.G.A.3"
 ]
 ],
 [
-23,
+25,
 "Lines of symmetry",
 [
 "4.G.A.3"
 ]
 ],
 [
-24,
+25,
 "Lengths and angles in shapes",
 [
 "4.G.A.2",
@@ -6237,45 +6259,16 @@
 []
 ],
 [
-25,
-"Write money using decimals",
-[
-"4.MD.A.2",
-"4.NF.C.6"
-]
-],
-[
-25,
+26,
 "Strand placement assessment · Geometry",
 []
 ],
 [
-25,
-"Understand angles as turns",
-[
-"4.MD.C.5"
-]
-],
-[
 26,
-"Identify angles",
+"Write money using decimals",
 [
-"3.G.A.1",
-"4.MD.C.5"
-]
-],
-[
-26,
-"Understand and use degrees",
-[
-"4.MD.C.6"
-]
-],
-[
-26,
-"Measure angles up to 180°",
-[
-"4.MD.C.6"
+"4.MD.A.2",
+"4.NF.C.6"
 ]
 ],
 [
@@ -6293,7 +6286,7 @@
 ]
 ],
 [
-27,
+26,
 "Calculate angles on a straight line",
 [
 "4.MD.C.7"

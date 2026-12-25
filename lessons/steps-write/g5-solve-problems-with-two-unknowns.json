@@ -252,6 +252,7 @@
   "answer": "s = 6, r = 12."
  },
  "youdo-3": {
+  "boxes": ["14", "26"],
   "goal": "We find: 2 numbers with a sum of 40 when one is 12 more.",
   "steps": [
    "Draw 2 bars. The smaller number is the short bar. The larger number is as long as the smaller number, and 12 more.",

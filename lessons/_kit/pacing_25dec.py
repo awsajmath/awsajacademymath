@@ -12,6 +12,10 @@
    Weeks 7 on do not change, so the Geometry lessons are still taught before the Geometry domain assessment.
 2. A "review" of a lesson the pacing never taught is not a review. Its rv mark goes, so the page says "New lesson" and the
    weekly quiz asks about it. (Priority and Essential: the first copy was trimmed, the late one stayed.)
+3. First steps before harder steps (Tim's card, "Yes, all three grades"): Grade 1 makes 10 before it adds across a 10,
+   Grade 3 (Standard, Priority) meets equal groups and the x symbol before times 10 and related facts, and 4 before 8,
+   Grade 4 (Standard, Priority) learns turns, degrees and measuring before it draws angles. No lesson is dropped; review
+   copies make room. Grade 3 and 4 Essential change with their must-teach lists.
 Safe to run again. even_pacing.py must not be run after it: it would trim the 4 lessons again.
 """
 import base64, copy, gzip, json, os, sys
@@ -39,7 +43,7 @@ def g1_essential(P, log):
     for wk in G1_ESS:
         for s in W[wk]['t']['essential'].get('st', []):
             pool[(s.get('k'), s.get('u')) if s.get('f') == 'test' else s['n']] = s
-    if all(n in pool for n in BACK): return
+    if any(s.get('n') == BACK[0] for s in W['W01']['t']['essential'].get('st', [])): return
     for w in P['grades']['G1']['weeks']:
         for s in w['t']['standard'].get('st', []):
             if s.get('n') in BACK and s['n'] not in pool and not s.get('rv'): pool[s['n']] = copy.deepcopy(s)
@@ -50,6 +54,93 @@ def g1_essential(P, log):
         t['st'] = [pool[x] for x in v]
         t['sup'] = max(0, L.days(P, wk) - len(v))
         log.append(f'G1 essential {wk}: ' + ' | '.join(s['n'] for s in t['st']) + f' (+{t["sup"]} support)')
+
+
+# (grade, track): {week: steps in order}; "(R) " is the review copy, a tuple is a test, 'exam' the domain exam
+EXAM = 'exam'
+ORDER = {
+    ('G1', 'standard'): {
+        'W06': [(PRE, 'G1.OA.1'), 'Bonds to 10', 'Bonds to 100 (tens)', 'Add by making 10', 'Add to the next 10'],
+        'W07': ['Add across a 10', '10 more, 10 less', 'Add and subtract 10s', '(R) Numbers to 20'],
+    },
+    ('G1', 'priority'): {
+        'W06': [(PRE, 'G1.OA.1'), 'Bonds to 10', 'Bonds to 100 (tens)', 'Add by making 10', 'Add to the next 10'],
+        'W07': ['Add across a 10', '10 more, 10 less', 'Add and subtract 10s'],
+    },
+    ('G1', 'essential'): {
+        'W05': [(PRE, 'G1.OA.1'), 'Bonds to 10', 'Add by making 10'],
+        'W06': ['Bonds to 100 (tens)', 'Add across a 10', '10 more, 10 less', 'Add and subtract 10s'],
+    },
+    ('G3', 'standard'): {
+        'W04': [(POST, 'G3.NBT.2'), 'Estimate with money (riyals and dirhams)'],
+        'W07': ['Multiply by 10', 'Divide by 5', 'Divide by 10', 'Related facts - multiplication and division', 'The 4 times-table'],
+        'W08': ['Divide by 4', 'The 8 times-table', 'Divide by 8', 'The 2, 4 and 8 times-tables', 'Multiples of 3'],
+        'W09': ['The 3 times table', 'Divide by 3', 'Multiply and divide by 6', '6 times-table and division facts', 'Multiply and divide by 9'],
+        'W10': ['9 times-table and division facts', 'The 3, 6 and 9 times-tables', 'Multiply and divide by 7',
+                '7 times-table and division facts', 'Multiply three numbers'],
+    },
+    ('G3', 'priority'): {
+        'W03': ['Solve addition and subtraction word problems within 1,000 using bar models', (STRAND, 'G3.OA.1')],
+        'W04': [(PRE, 'G3.OA.1'), 'Multiplication - equal groups', 'Introduce the multiplication symbol'],
+        'W05': ['Make equal groups – grouping', (STRAND, 'G3.OA.1'), 'Make equal groups – sharing'],
+        'W06': ['The 5 and 10 times-tables', 'Multiply by 10', 'Divide by 5'],
+        'W07': ['Related facts - multiplication and division', 'The 4 times-table', 'The 8 times-table', 'The 2, 4 and 8 times-tables'],
+        'W08': ['Multiples of 3', 'The 3 times table', 'Multiply and divide by 6', '6 times-table and division facts'],
+        'W09': ['Multiply and divide by 9', '9 times-table and division facts', 'The 3, 6 and 9 times-tables'],
+        'W10': ['Multiply and divide by 7', '7 times-table and division facts', (POST, 'G3.OA.1')],
+    },
+    ('G4', 'standard'): {
+        'W22': [(PRE, 'G4.G.1'), 'Points, lines, line segments and rays', 'Understand angles as turns', 'Identify angles', 'Classify angles'],
+        'W23': ['Understand and use degrees', 'Measure angles up to 180°', 'Draw lines and angles accurately',
+                'Parallel and perpendicular', 'Regular and irregular polygons'],
+        'W24': ['Sort shapes by lines and angles'],
+        'W25': ['Lines of symmetry', 'Lines of symmetry', 'Lengths and angles in shapes', EXAM],
+        'W26': [(STRAND, 'G4.G.1'), 'Write money using decimals', 'Estimate angles', 'Calculate angles around a point',
+                'Calculate angles on a straight line'],
+        'W27': [(POST, 'G4.G.1'), (STRAND, 'G4.MD.1')],
+    },
+    ('G4', 'priority'): {
+        'W21': [EXAM, (STRAND, 'G4.G.1'), (PRE, 'G4.G.1'), 'Points, lines, line segments and rays', 'Understand angles as turns'],
+        'W22': ['Identify angles', 'Classify angles', 'Understand and use degrees', 'Measure angles up to 180°'],
+        'W23': ['Draw lines and angles accurately', 'Parallel and perpendicular', 'Regular and irregular polygons',
+                'Sort shapes by lines and angles'],
+        'W24': ['Lines of symmetry'],
+        'W25': ['Lengths and angles in shapes', EXAM, (STRAND, 'G4.G.1'), 'Write money using decimals'],
+        'W26': ['Calculate angles around a point', 'Perimeter of rectangles'],
+        'W27': ['Area of rectangles'],
+    },
+}
+# taught early now, so the later copy is a review
+LATER = ['Bonds to 10', 'Add by making 10']
+
+
+def tag(s):
+    if s.get('f') == 'test': return (s.get('k'), s.get('u'))
+    if s.get('f') == 'exam': return EXAM
+    return ('(R) ' if s.get('rv') else '') + s['n']
+
+
+def first_steps_first(P, log):
+    for (g, tr), plan in ORDER.items():
+        W = {w['wk']: w for w in P['grades'][g]['weeks']}
+        if all([tag(s) for s in W[wk]['t'][tr].get('st', [])] == v for wk, v in plan.items()): continue
+        pool = {}
+        for wk in plan:
+            for s in W[wk]['t'][tr].get('st', []): pool.setdefault(tag(s), []).append((wk, s))
+        for wk, v in plan.items():
+            st = []
+            for x in v:
+                own = next((i for i, (w0, _) in enumerate(pool.get(x, [])) if w0 == wk), 0)      # a test keeps its own week
+                if pool.get(x): st.append(pool[x].pop(own)[1]); continue
+                assert x in LATER, (g, tr, wk, x)
+                late = next(s for w in P['grades'][g]['weeks'] for s in w['t'][tr].get('st', []) if s.get('n') == x and not s.get('rv'))
+                st.append(copy.deepcopy(late)); late['rv'] = 1
+            t = W[wk]['t'][tr]; t['st'] = st; t['sup'] = max(0, L.days(P, wk) - len(st))
+            log.append(f'{g} {tr} {wk}: ' + ' | '.join(s['n'] for s in st) + f' (+{t["sup"]} support)')
+        for x, left in pool.items():
+            for wk, s in left:
+                assert s.get('rv'), ('a lesson would be dropped', g, tr, wk, x)
+                log.append(f'{g} {tr} {wk}: review copy "{s["n"]}" makes room')
 
 
 def not_a_review(P, log):
@@ -68,14 +159,16 @@ def main():
     dry = '--dry' in sys.argv
     text = open(L.SITE, encoding='utf-8').read(); m, D = L.load_site(text)
     log = []; P = D['PACING']
-    g1_essential(P, log); not_a_review(P, log)
+    g1_essential(P, log); first_steps_first(P, log); not_a_review(P, log)
     print(len(log), 'changes'); print('\n'.join('  ' + x for x in log))
     if dry or not log: return
     Pj = json.load(open(L.PJ, encoding='utf-8'))
-    for g in ('G1', 'G2', 'G3', 'G4', 'G5'): Pj['grades'][g] = json.loads(json.dumps(P['grades'][g]))      # the copy follows the site
+    for g in P['grades']: Pj['grades'][g] = json.loads(json.dumps(P['grades'][g]))      # the copy follows the site
     blob = base64.b64encode(gzip.compress(json.dumps(D, ensure_ascii=False, separators=(',', ':')).encode('utf-8'), 9, mtime=0)).decode()
     open(L.SITE, 'w', encoding='utf-8').write(text[:m.start(2)] + blob + text[m.end(2):])
     json.dump(Pj, open(L.PJ, 'w', encoding='utf-8'), ensure_ascii=False)
+    import spaced
+    json.dump(spaced.build_schedule(L.PJ), open(spaced.SCHEDULE, 'w', encoding='utf-8'), indent=0, ensure_ascii=False)
 
 
 if __name__ == '__main__':

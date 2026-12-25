@@ -407,6 +407,7 @@
   "answer": "48 + 30 = 78."
  },
  "youdo-8": {
+  "boxes": ["30", "40", "30"],
   "goal": "We find: the 2 marks the arrow is between, and about what number it shows.",
   "steps": [
    "The arrow is between 30 and 40.",

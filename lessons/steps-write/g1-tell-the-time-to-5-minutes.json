@@ -406,6 +406,7 @@
   "fill": ["20"]
  },
  "youdo-7": {
+  "boxes": ["to", "15"],
   "goal": "We find: 2 ways to say the time.",
   "steps": [
    "The long hand is on 9. It is on the left side.",

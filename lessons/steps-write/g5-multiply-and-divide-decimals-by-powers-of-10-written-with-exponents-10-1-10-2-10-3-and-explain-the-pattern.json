@@ -64,6 +64,7 @@
   "keep": [[{"k": "eq", "rows": ["10² = 10 × 10 = 100"]}, {"k": "pv", "cols": "H T O . t", "rows": [["start", "6.3"], ["× 100", ""]], "same": true}], [{"k": "pv", "cols": "H T O . t", "rows": [["start", "6.3"], ["× 100", "???"]], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["2 places to the left"]}], [{"k": "pv", "cols": "H T O . t", "rows": [["start", "6.3"], ["× 100", "630"]], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["6 ones → 6 hundreds", "3 tenths → 3 tens"]}], [{"k": "pv", "cols": "H T O . t", "rows": [["start", "6.3"], ["× 100", "630"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "6.3 × 10² = {b:630}", 36]]}]]
  },
  "ido-0": {
+  "pic": {"first": true, "fp": "18cewje", "make": [["Show 6 with counters in the ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 6}]}], ["× 10¹ is × 10 one time. Every counter moves 1 column left. What number is it now?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"O": 6}]}, {"k": "eq", "rows": ["6 × 10^1 = ?"]}]], ["It is 60. Move 1 column left again. That is 6 × 10 × 10 = 6 × 10². What number is it now?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"T": 6}]}, {"k": "eq", "rows": ["6 × 10^1 = 60", "6 × 10^2 = ?"]}]], ["It is 600. Move 1 more column left. That is 6 × 10³. What number is it now?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 6}]}, {"k": "eq", "rows": ["6 × 10^1 = 60", "6 × 10^2 = 600", "6 × 10^3 = ?"]}]]], "see": [["Look at the small number: 1, 2, 3.", {"k": "eq", "rows": ["6 × 10^1 = ?", "6 × 10^2 = ?", "6 × 10^3 = ?"]}], ["10¹ is one 10. How much is 6 × 10?", {"k": "eq", "rows": ["6 × 10^1 = ?"]}], ["It is 60. 10² = 100. How much is 6 × 100?", {"k": "eq", "rows": ["6 × 10^1 = 60", "6 × 10^2 = ?"]}], ["It is 600. 10³ = 1,000. How much is 6 × 1,000?", {"k": "eq", "rows": ["6 × 10^1 = 60", "6 × 10^2 = 600", "6 × 10^3 = ?"]}]], "write": [{"k": "eq", "rows": ["6 × 10^1 = 60", "6 × 10^2 = ?", "6 × 10^3 = ?"]}, {"k": "eq", "rows": ["6 × 10^1 = 60", "6 × 10^2 = 600", "6 × 10^3 = ?"]}, {"k": "eq", "rows": ["6 × 10^1 = 60", "6 × 10^2 = 600", "6 × 10^3 = 6,000"]}, {"k": "eq", "rows": ["6 × 10^1 = 60", "6 × 10^2 = 600", "6 × 10^3 = 6,000"]}, {"k": "eq", "rows": ["6 × 10^1 = 60", "6 × 10^2 = 600", "6 × 10^3 = 6,000"]}]},
   "goal": "We find: 6 × 10¹, 6 × 10² and 6 × 10³. We find the pattern.",
   "steps": [
    "10¹ = 10, so 6 × 10 = 60.",
@@ -642,6 +643,7 @@
   "fill": ["0", "5", "5", "5", "6.5", "65", "650"]
  },
  "exit-1": {
+  "boxes": ["0.045", "3", "right"],
   "goal": "We find: 45 ÷ 10³, and how the digits move.",
   "steps": [
    "10³ = 10 × 10 × 10 = 1,000.",
