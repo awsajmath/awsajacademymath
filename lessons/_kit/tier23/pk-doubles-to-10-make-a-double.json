@@ -21,6 +21,7 @@
   "03823db827": "Partly done: 2 dots are drawn. Child draws 2 more, then counts all.",
   "a59bba0b9b": "Smaller: a wing with 1 spot first. Then 3 spots.",
   "9e9f1bff80": "Smaller: a domino with 2 dots first. Then 4.",
-  "2d9eccc14d": "Smaller: share 4 onto 2 plates first: 2 and 2. Then 6."
+  "2d9eccc14d": "Smaller: share 4 onto 2 plates first: 2 and 2. Then 6.",
+  "1aa0c238e9": "Give the first step: say the top has 4. Child adds 1 at a time to the bottom until it matches."
  }
 }

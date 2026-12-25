@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Multiply the tops and the bottoms.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 2/3 × 1/2?",
    "look_for": {
-    "right": "2/6 square units",
-    "mistake": "Writes 3/5: adds the tops and adds the bottoms."
+    "right": "Nasser: 2/6 square units",
+    "mistake": "Aisha: adds the tops and adds the bottoms."
    }
   },
   {

@@ -84,20 +84,20 @@
   },
   {
    "n": 10,
-   "say": "Is means equals.",
-   "ask": "What is the equation?",
+   "say": "Times as much money means copies of QR 8.",
+   "ask": "How much does Jaber have?",
    "look_for": {
-    "right": "24 = 6 × 4",
-    "mistake": "Writes 24 = 6 + 4."
+    "right": "j = 4 × 8 = 32. Jaber has QR 32.",
+    "mistake": "Writes QR 12: adds 4 + 8."
    }
   },
   {
    "n": 11,
-   "say": "Count the cells, then see what is in each one.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are the sentence and the equation?",
    "look_for": {
-    "right": "10 is 5 times as many as 2. 10 = 5 × 2.",
-    "mistake": "Writes 10 = 2 + 8: adds."
+    "right": "Jassim: 10 is 5 times as many as 2. 10 = 5 × 2.",
+    "mistake": "Sara: finds how many more, 10 − 2 = 8."
    }
   },
   {
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Times as much money means copies of QR 8.",
-   "ask": "How much does Jaber have?",
+   "say": "Is means equals.",
+   "ask": "What is the equation?",
    "look_for": {
-    "right": "j = 4 × 8 = 32. Jaber has QR 32.",
-    "mistake": "Writes QR 12: adds 4 + 8."
+    "right": "24 = 6 × 4",
+    "mistake": "Writes 24 = 6 + 4."
    }
   },
   {

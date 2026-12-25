@@ -27,6 +27,7 @@
   "d1f63485dd": "I count, / then *compare*. | Cylinder [0], cube [8]. / [0] is [less] than [8]. / A cylinder has [fewer].",
   "0d9464c437": "The cone's *point* / is a vertex. | Sphere [0], cone [1]. / [0] is [less] than [1]. / A sphere has [fewer].",
   "4f2b07d836": "3 on the front, / 3 on the *back*. | 3 + 3 = [6]. / Aisha is [not right].",
-  "4b3a33d2aa": "Vertices should / *go up* in order. | The cone has [1]. / It goes first. / I circle [D]."
+  "4b3a33d2aa": "Vertices should / *go up* in order. | The cone has [1]. / It goes first. / I circle [D].",
+  "5a1cc0efa2": "A picture *hides* / a vertex at the back. | A cube has [8] vertices, / not 7. / Rashid is [not right]."
  }
 }

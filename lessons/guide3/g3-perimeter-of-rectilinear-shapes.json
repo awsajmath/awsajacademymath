@@ -10,7 +10,7 @@
   {"n": 8, "say": "I count the sides on the grid, then add them.", "ask": "How many sides does the shape have?", "look_for": {"right": "6 sides; 18 cm", "mistake": "Counts the squares inside: finds the area."}},
   {"n": 9, "say": "I add all 6 sides once.", "ask": "What is 6 + 2 + 3 + 3 + 3 + 5?", "look_for": {"right": "22 cm", "mistake": "Writes 19 cm: misses one 3 cm side."}},
   {"n": 10, "say": "I check off each side as I add it.", "ask": "How many sides does the shape have?", "look_for": {"right": "8 sides; 24 cm", "mistake": "Counts 6 sides: misses the step sides."}},
-  {"n": 11, "say": "Let's count the side lengths on the grid.", "ask": "What is the perimeter?", "look_for": {"right": "16 cm", "mistake": "Counts the squares inside instead of the edges."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is the perimeter?", "look_for": {"right": "Lulwa: 16 cm", "mistake": "Omar: counts the squares inside."}},
   {"n": 12, "say": "Let's start at a corner and add every side.", "ask": "What is 8 + 3 + 5 + 3 + 3 + 6?", "look_for": {"right": "28 m", "mistake": "Writes 25 m: misses a 3 m side."}},
   {"n": 13, "say": "Dana adds 5 sides and says the perimeter is 16 cm.", "ask": "Is Dana right?", "look_for": {"right": "False: Dana missed a 2 cm side, so it is 18 cm.", "mistake": "Says true: does not count the sides."}},
   {"n": 14, "say": "Let's add every side, then pick the answer.", "ask": "Which is the perimeter?", "look_for": {"right": "c) 18 cm", "mistake": "Picks b) 16 cm: misses a 2 cm side."}},

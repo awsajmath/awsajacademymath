@@ -59,21 +59,21 @@
   "answer": "69 ÷ 3 = 23."
  },
  "ido-1": {
-  "goal": "We find: 742 ÷ 2 = ?",
+  "goal": "We find: 296 ÷ 4 = ?",
   "steps": [
-   "Write 742 under the division bar and 2 in front.",
-   "Hundreds: 7 ÷ 2 = 3 r 1. Write 3 above. Exchange: 1 small before the next digit.",
-   "Tens: 14 ÷ 2 = 7. Write 7 above.",
-   "Ones: 2 ÷ 2 = 1. Write 1 above.",
-   "So 742 ÷ 2 = 371."
+   "Write 296 under the bar and 4 in front.",
+   "Hundreds: 2 is less than 4. Leave its box empty. Start with 29.",
+   "Tens: 29 ÷ 4 = 7 r 1. Write 7 above. Exchange: 1 small before the next digit.",
+   "Ones: 16 ÷ 4 = 4. Write 4 above.",
+   "So 296 ÷ 4 = 74."
   ],
   "why": "We divide each place from the left. What is left is exchanged into the next place.",
   "say": [
    "Divide each place from the left.",
    "Write what is left small.",
-   "742 ÷ 2 = 371."
+   "296 ÷ 4 = 74."
   ],
-  "answer": "742 ÷ 2 = 371."
+  "answer": "296 ÷ 4 = 74."
  },
  "ido-2": {
   "goal": "We find: 624 ÷ 6 = ?",
@@ -127,21 +127,21 @@
   "answer": "756 ÷ 6 = 126."
  },
  "wedo-2": {
-  "goal": "We find: 296 ÷ 4 = ?",
+  "goal": "We find: 742 ÷ 2 = ?",
   "steps": [
-   "Write 296 under the bar and 4 in front.",
-   "Hundreds: 2 is less than 4. Leave its box empty. Start with 29.",
-   "Tens: 29 ÷ 4 = 7 r 1. Write 7 above. Exchange: 1 small before the next digit.",
-   "Ones: 16 ÷ 4 = 4. Write 4 above.",
-   "So 296 ÷ 4 = 74."
+   "Write 742 under the division bar and 2 in front.",
+   "Hundreds: 7 ÷ 2 = 3 r 1. Write 3 above. Exchange: 1 small before the next digit.",
+   "Tens: 14 ÷ 2 = 7. Write 7 above.",
+   "Ones: 2 ÷ 2 = 1. Write 1 above.",
+   "So 742 ÷ 2 = 371."
   ],
   "why": "We divide each place from the left. What is left is exchanged into the next place.",
   "say": [
    "Divide each place from the left.",
    "Write what is left small.",
-   "296 ÷ 4 = 74."
+   "742 ÷ 2 = 371."
   ],
-  "answer": "296 ÷ 4 = 74."
+  "answer": "742 ÷ 2 = 371."
  },
  "youdo-1": {
   "goal": "We find: 78 ÷ 3 = ?",

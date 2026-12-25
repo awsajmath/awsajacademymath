@@ -274,37 +274,23 @@
   "fill": ["3", "4"]
  },
  "ido-1": {
-  "goal": "We find: how many orange there are for every 1 blue.",
+  "goal": "We find: how many blue counters go with 18 orange.",
   "steps": [
-   "Look in 1 ring.",
-   "Count the blue: 1.",
-   "Every ring is the same.",
-   "So count the orange: 2. For every 1 blue, there are 2 orange."
+   "1 group has 1 blue and 6 orange.",
+   "There are 18 orange. How many groups of 6?",
+   "18 ÷ 6 = 3. There are 3 groups.",
+   "So put 1 blue with each group. There are 3 blue counters."
   ],
-  "why": "All the rings have the same number of blue and orange. The ring shows the ratio.",
+  "why": "Every group has 1 blue, so the number of groups is the number of blue.",
   "say": [
-   "1 blue in each ring.",
-   "2 orange in each ring.",
-   "For every 1 blue, 2 orange."
+   "1 blue for 6 orange.",
+   "18 orange make 3 groups.",
+   "3 groups: 3 blue."
   ],
-  "answer": "For every 1 blue, there are 2 orange.",
-  "pic": {
-   "fp": "dyo59y",
-   "make": [
-    ["Take 4 blue counters and 8 orange counters.", {"k": "gk", "p": [["cu", [[4, "b"]], {"per": 11}], ["cu", [[8, "o"]], {"per": 11}]]}],
-    ["Look at 1 ring on the card. Put the same counters in cup 1.", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "b"], [2, "o"]]], ["t", "cup 1", "k", 20]], ["col", ["cu", [[3, "e"]]], ["t", "cup 2", "k", 20]]], ["cu", [[3, "b"]], {"per": 11}], ["cu", [[6, "o"]], {"per": 11}]]}],
-    ["Fill cup 2 the same way. Keep going until no counters are left.", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "b"], [2, "o"]]], ["t", "cup 1", "k", 20]], ["col", ["cu", [[1, "b"], [2, "o"]]], ["t", "cup 2", "k", 20]]], ["cu", [[2, "b"]], {"per": 11}], ["cu", [[4, "o"]], {"per": 11}]]}],
-    ["Look in any cup. How many blue? How many orange? Is every cup the same?", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "b"], [2, "o"]]], ["t", "cup 1", "k", 20]], ["col", ["cu", [[1, "b"], [2, "o"]]], ["t", "cup 2", "k", 20]], ["col", ["cu", [[1, "b"], [2, "o"]]], ["t", "cup 3", "k", 20]], ["col", ["cu", [[1, "b"], [2, "o"]]], ["t", "cup 4", "k", 20]]], ["t", "? blue    ? orange", "k", 24]]}]
-   ],
-   "see": [
-    ["Look at the rings. Every counter is in a ring.", {"k": "own", "marks": [], "crop": [-90, -4, 482, 306]}],
-    ["Look in the first ring. Count the blue. How many?", {"k": "own", "marks": [["ring", 42, 12, 60, 60]], "crop": [-90, -4, 482, 306]}],
-    ["There is 1 blue. Now count the orange in the same ring. How many?", {"k": "own", "marks": [["ring", 10, 71, 124, 62], ["t", 118, 42.0, "1", "b", 28]], "crop": [-90, -4, 482, 306]}],
-    ["Look at the next ring. Count blue, then orange. Is it the same as the first ring?", {"k": "own", "marks": [["path", "M180,6 h100 q16,0 16,16 v100 q0,16 -16,16 h-100 q-16,0 -16,-16 v-100 q0,-16 16,-16 z", "r"]], "crop": [-90, -4, 482, 306]}],
-    ["So complete the sentence. Write blue first, then orange.", [{"k": "own", "marks": [["path", "M22,6 h100 q16,0 16,16 v100 q0,16 -16,16 h-100 q-16,0 -16,-16 v-100 q0,-16 16,-16 z", "r"]], "crop": [-90, -4, 482, 306], "h": 250}, {"k": "eq", "rows": ["every ? blue : ? orange"]}]]
-   ]
-  },
-  "fill": ["1", "2"]
+  "answer": "18 ÷ 6 = 3 groups. There are 3 blue counters.",
+  "keep": [{"k": "tab", "head": ["blue", "orange"], "rows": [["1", "6"]]}, [{"k": "tab", "head": ["blue", "orange"], "rows": [["1", "6"], ["?", "18"]]}, {"k": "eq", "rows": ["18 ÷ 6 = ?"], "size": 36}], [{"k": "gk", "p": [["row", ["col", ["cu", [[1, "e"]]], ["cu", [[6, "o"]], {"per": 3}]], ["col", ["cu", [[1, "e"]]], ["cu", [[6, "o"]], {"per": 3}]], ["col", ["cu", [[1, "e"]]], ["cu", [[6, "o"]], {"per": 3}]]]]}, {"k": "eq", "rows": ["18 ÷ 6 = 3 groups"], "size": 36}], {"k": "gk", "p": [["row", ["col", ["cu", [[1, "b"]]], ["cu", [[6, "o"]], {"per": 3}]], ["col", ["cu", [[1, "b"]]], ["cu", [[6, "o"]], {"per": 3}]], ["col", ["cu", [[1, "b"]]], ["cu", [[6, "o"]], {"per": 3}]]]]}],
+  "makePics": [{"k": "gk", "p": [["cu", [[18, "o"]], {"per": 9}]]}, {"k": "gk", "p": [["row", ["col", ["cu", [[1, "e"]]], ["cu", [[6, "o"]], {"per": 3}]], ["col", ["cu", [[1, "e"]]], ["cu", [[6, "o"]], {"per": 3}]], ["col", ["cu", [[1, "e"]]], ["cu", [[6, "o"]], {"per": 3}]]]]}],
+  "seePics": [-1, -1]
  },
  "wedo-0": {
   "goal": "We find: how many blue there are for every 2 red.",

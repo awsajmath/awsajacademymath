@@ -1,0 +1,11 @@
+{
+ "id": "G4_Round_to_the_nearest_whole_number",
+ "module": "g4_round_to_the_nearest_whole_number",
+ "gap": "The Exit rounds 6.85 and 5.38. All the I Do numbers have only tenths.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

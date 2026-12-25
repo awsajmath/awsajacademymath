@@ -224,43 +224,23 @@
   }
  },
  "ido-1": {
-  "goal": "We find: how many circles to draw for each fruit.",
+  "goal": "We find: the key. Then we draw the circles.",
   "steps": [
-   "Read the key: 1 circle = 2 pieces. Half a circle = 1 piece.",
-   "Apple 6 is 3 groups of 2. Orange 8 is 4 groups of 2.",
-   "Banana 3 is 1 group of 2 and 1 more.",
-   "Pear 5 is 2 groups of 2 and 1 more.",
-   "So draw apple 3, orange 4, banana 1 and a half, pear 2 and a half circles."
+   "5 circles show 10 apples. Share 10 into 5: 2 for each circle.",
+   "1 circle = 2 pieces. Write 2 in the key.",
+   "Orange 6 is 3 groups of 2. Draw 3 circles.",
+   "Banana 11 is 5 groups of 2 and 1 more.",
+   "So draw 5 and a half circles for banana."
   ],
-  "why": "Each circle is 2 pieces, and 1 piece is half of 2.",
+  "why": "Every circle is worth the same. 5 × 2 = 10, so the key is 2.",
   "say": [
-   "Count in 2s.",
+   "5 circles show 10.",
    "1 circle is 2.",
    "Half a circle is 1."
   ],
-  "answer": "Apple 3, orange 4, banana 1 and a half, pear 2 and a half circles.",
-  "pic": {
-   "fp": "1c4fj0e",
-   "make": [
-    ["Read the first row. The apple row says 6. Put 6 cubes in groups of 2.", {"k": "grp", "n": 3, "each": 2, "as": "cube"}],
-    ["The key says 1 circle = 2 pieces of fruit. Put 1 paper circle on each group. Start with 2.", {"k": "own", "crop": [-2, -2, 525, 182], "marks": [["fill", -10, 63, 541, 329, "w"], ["path", "M183.5,146 h26 v26 h-26 Z", "r"], ["path", "M183.5,120 h26 v26 h-26 Z", "r"], ["path", "M178.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M247.5,146 h26 v26 h-26 Z", "r"], ["path", "M247.5,120 h26 v26 h-26 Z", "r"], ["path", "M242.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M311.5,146 h26 v26 h-26 Z", "r"], ["path", "M311.5,120 h26 v26 h-26 Z", "r"], ["path", "M249,2 h270 v56 h-270 Z", "r"]]}],
-    ["Now do the banana row: 3. Make groups of 2. 1 cube is left. What part of a circle is it?", {"k": "grp", "n": 1, "each": 2, "as": "cube", "left": 1}]
-   ],
-   "see": [
-    ["Look at the key. 1 circle is 2 pieces of fruit.", {"k": "own", "marks": [["path", "M249,2 h270 v56 h-270 Z", "r"]], "crop": [-2, -2, 525, 393]}],
-    ["The apple row says 6. Draw 1 circle for every 2. Count: 2, 4. Keep going to 6.", {"k": "own", "marks": [["path", "M3,129 h515 v58 h-515 Z", "r"], ["path", "M265.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 158, "2", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "4", "n", 18], ["t", 386.6, 158, "?", "r", 24]], "crop": [-2, -2, 525, 393]}],
-    ["1 circle is 2. Then half a circle is 1.", {"k": "own", "marks": [["path", "M249,2 h270 v56 h-270 Z", "r"], ["path", "M51,12 A18,18 0 0 0 51,48 Z", "o"], ["t", 101, 30, "= 1", "o", 26]], "crop": [-2, -2, 525, 393]}],
-    ["The banana row says 3. Count in 2s: 2. 1 more is left. What do you draw for it?", {"k": "own", "marks": [["path", "M3,249 h515 v58 h-515 Z", "r"], ["path", "M51,12 A18,18 0 0 0 51,48 Z", "o"], ["t", 101, 30, "= 1", "o", 26], ["path", "M265.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 158, "2", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "4", "n", 18], ["t", 386.6, 158, "?", "r", 24], ["path", "M265.0,278 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 278, "2", "n", 18], ["t", 337.8, 278, "?", "r", 24]], "crop": [-2, -2, 525, 393]}],
-    ["So finish every row. Check: count the circles in 2s.", {"k": "own", "marks": [["path", "M51,12 A18,18 0 0 0 51,48 Z", "o"], ["t", 101, 30, "= 1", "o", 26], ["path", "M265.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 158, "2", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "4", "n", 18], ["t", 386.6, 158, "?", "r", 24], ["path", "M265.0,278 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 278, "2", "n", 18], ["t", 337.8, 278, "?", "r", 24], ["t", 283.0, 218, "?", "r", 24], ["t", 283.0, 338, "?", "r", 24]], "crop": [-2, -2, 525, 393]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["path", "M249,2 h270 v56 h-270 Z", "r"], ["path", "M51,12 A18,18 0 0 0 51,48 Z", "o"], ["t", 101, 30, "= 1", "o", 26]], "crop": [-2, -2, 525, 393]},
-    {"k": "own", "marks": [["path", "M3,129 h515 v58 h-515 Z", "r"], ["path", "M265.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 158, "2", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "4", "n", 18], ["t", 386.6, 158, "?", "r", 24]], "crop": [-2, -2, 525, 393]},
-    {"k": "own", "marks": [["path", "M3,249 h515 v58 h-515 Z", "r"], ["path", "M51,12 A18,18 0 0 0 51,48 Z", "o"], ["t", 101, 30, "= 1", "o", 26], ["path", "M265.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 158, "2", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "4", "n", 18], ["t", 386.6, 158, "?", "r", 24], ["path", "M265.0,278 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 278, "2", "n", 18], ["t", 337.8, 278, "?", "r", 24]], "crop": [-2, -2, 525, 393]},
-    {"k": "own", "marks": [["path", "M3,309 h515 v58 h-515 Z", "r"], ["path", "M51,12 A18,18 0 0 0 51,48 Z", "o"], ["t", 101, 30, "= 1", "o", 26], ["path", "M265,338 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283, 338, "2", "n", 18], ["path", "M313.8,338 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 338, "4", "n", 18], ["t", 386.6, 338, "?", "r", 24], ["path", "M265,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283, 158, "2", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "4", "n", 18], ["t", 386.6, 158, "?", "r", 24], ["path", "M265,278 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283, 278, "2", "n", 18], ["t", 337.8, 278, "?", "r", 24]], "crop": [-2, -2, 525, 393]},
-    {"k": "own", "marks": [["path", "M51,12 A18,18 0 0 0 51,48 Z", "o"], ["t", 101, 30, "= 1", "o", 26], ["path", "M265,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283, 158, "2", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "4", "n", 18], ["path", "M362.6,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 380.6, 158, "6", "n", 18], ["path", "M265,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283, 218, "2", "n", 18], ["path", "M313.8,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 218, "4", "n", 18], ["path", "M362.6,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 380.6, 218, "6", "n", 18], ["path", "M411.4,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 429.4, 218, "8", "n", 18], ["path", "M265,278 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283, 278, "2", "n", 18], ["path", "M331.8,260 A18,18 0 0 0 331.8,296 Z", "o"], ["path", "M265,338 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283, 338, "2", "n", 18], ["path", "M313.8,338 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 338, "4", "n", 18], ["path", "M380.6,320 A18,18 0 0 0 380.6,356 Z", "o"]], "crop": [-2, -2, 525, 393]}
-   ]
-  }
+  "answer": "1 circle = 2 pieces. Orange 3 circles, banana 5 and a half circles.",
+  "keep": [[{"k": "grp", "n": 5, "each": 2, "as": "dot"}, {"k": "eq", "rows": ["10 ÷ 5 = 2"]}], [{"k": "grp", "n": 5, "each": 2, "as": "dot", "names": ["2", "2", "2", "2", "2"]}, {"k": "eq", "rows": ["1 circle = 2 pieces"]}], [{"k": "grp", "n": 3, "each": 2, "as": "dot"}, {"k": "eq", "rows": ["6 = 2 + 2 + 2"]}], {"k": "grp", "n": 5, "each": 2, "as": "dot", "left": 1}, [{"k": "grp", "n": 5, "each": 2, "as": "dot", "left": 1}, {"k": "eq", "rows": ["11 is 5 and a half circles"]}]],
+  "pic": {"first": true, "make": [["Take 10 cubes and 5 paper circles. Share the cubes. How many on each circle?", {"k": "grp", "n": 5, "each": 2, "as": "cube", "done": 1}], ["There are 2 cubes on each circle. 1 circle is 2 pieces.", {"k": "grp", "n": 5, "each": 2, "as": "cube"}], ["Take 11 cubes for banana. Make groups of 2. 1 cube is left.", {"k": "grp", "n": 5, "each": 2, "as": "cube", "left": 1}]], "see": [["Look at the apple row. 5 circles show 10. Draw the 5 circles.", {"k": "grp", "n": 5, "each": 2, "as": "dot", "done": 0}], ["Share 10 dots into the 5 circles. Write the number for 1 circle in the key.", {"k": "grp", "n": 5, "each": 2, "as": "dot"}], ["Orange is 6. Count in 2s: 2, 4, 6. Draw 1 circle for each 2.", {"k": "grp", "n": 3, "each": 2, "as": "dot"}], ["So do banana: 11. 1 is left after 5 circles. What do you draw for 1?", {"k": "grp", "n": 5, "each": 2, "as": "dot", "left": 1}]]}
  },
  "wedo-1": {
   "goal": "We find: how many circles to draw in each row.",

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "A dash means the train does not stop.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which train does not stop at Souq Road?",
    "look_for": {
-    "right": "b) 08:30",
-    "mistake": "Circles a) 08:10: does not look for the dash."
+    "right": "Hessa: b) 08:30",
+    "mistake": "Khalid: does not look for the dash."
    }
   },
   {

@@ -1434,48 +1434,51 @@
        "id": "DOMAIN_G2_NBT-domain-pre-12",
        "n": 12,
        "ccss": [
-        "2.NBT.B.5",
         "2.NBT.B.9"
        ],
        "review": false,
-       "ccss_label": "2.NBT.B.5 · 2.NBT.B.9",
-       "prompt": "Use the bar model. Write 2 subtraction facts.",
-       "form_prompt": "Use the bar model. Write 2 subtraction facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "ccss_label": "2.NBT.B.9",
+       "prompt": "Ali finds 90 − 50. Ali thinks: 50 + 40 = 90. Why does this work? Circle one.",
+       "form_prompt": "Ali finds 90 − 50. Ali thinks: 50 + 40 = 90. Why does this work? Circle one.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) Adding undoes subtracting",
+        "b) 90 is greater than 40",
+        "c) 50 and 40 are both tens"
        ],
-       "paper_answer": "40",
-       "answer_full": "40. 50.",
+       "answer": "a) Adding undoes subtracting",
+       "accept": [
+        "a) Adding undoes subtracting",
+        "a",
+        "Adding undoes subtracting",
+        "a) adding undoes subtracting"
+       ],
+       "paper_answer": "a) Adding undoes subtracting",
+       "answer_full": "a) Adding undoes subtracting.",
        "points": 1,
-       "help": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"90 − 50 = blank 90 − 40 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"90 − 50 = blank 90 − 40 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Ali finds 90 − 50. Ali thinks: 50 + 40 = 90. Why does this work? Circle one.\" Point to the picture. Read the choices: \"a) Adding undoes subtracting.\", \"b) 90 is greater than 40.\", \"c) 50 and 40 are both tens.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Ali finds 90 − 50. Ali thinks: 50 + 40 = 90. Why does this work? Circle one.\" Point to the picture. Read the choices: \"a) Adding undoes subtracting.\", \"b) 90 is greater than 40.\", \"c) 50 and 40 are both tens.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "90 − 50 = ___ 90 − 40 = ___",
-       "scoring": "teacher",
+       "answer_line": "a) Adding undoes subtracting. b) 90 is greater than 40. c) 50 and 40 are both tens.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-12.png",
        "source_lesson": {
-        "id": "G2_Make_connections",
-        "title": "Make connections",
-        "url": "/lessons/g2-make-connections/",
-        "week": "W06",
-        "problem": "You Do 2",
-        "helper": "len_bars",
-        "slug": "g2-make-connections"
+        "id": "G2_Inverse_operations",
+        "title": "Inverse operations",
+        "url": "/lessons/g2-inverse-operations/",
+        "week": "W08",
+        "problem": "New question",
+        "helper": "WR",
+        "slug": "g2-inverse-operations"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "30": "40",
-        "40": "50",
-        "70": "90"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
        "pacings": [
         "S",
-        "P"
+        "P",
+        "E"
        ],
        "blocks": [
         {
@@ -2196,48 +2199,51 @@
        "id": "DOMAIN_G2_NBT-domain-post-12",
        "n": 12,
        "ccss": [
-        "2.NBT.B.5",
         "2.NBT.B.9"
        ],
        "review": false,
-       "ccss_label": "2.NBT.B.5 · 2.NBT.B.9",
-       "prompt": "Use the bar model. Write 2 subtraction facts.",
-       "form_prompt": "Use the bar model. Write 2 subtraction facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "ccss_label": "2.NBT.B.9",
+       "prompt": "Sara finds 80 − 60. Sara thinks: 60 + 20 = 80. Why does this work? Circle one.",
+       "form_prompt": "Sara finds 80 − 60. Sara thinks: 60 + 20 = 80. Why does this work? Circle one.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 80 is greater than 20",
+        "b) 60 and 20 are both tens",
+        "c) Adding undoes subtracting"
        ],
-       "paper_answer": "20",
-       "answer_full": "20. 60.",
+       "answer": "c) Adding undoes subtracting",
+       "accept": [
+        "c) Adding undoes subtracting",
+        "c",
+        "Adding undoes subtracting",
+        "c) adding undoes subtracting"
+       ],
+       "paper_answer": "c) Adding undoes subtracting",
+       "answer_full": "c) Adding undoes subtracting.",
        "points": 1,
-       "help": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"80 − 60 = blank 80 − 20 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"80 − 60 = blank 80 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Sara finds 80 − 60. Sara thinks: 60 + 20 = 80. Why does this work? Circle one.\" Point to the picture. Read the choices: \"a) 80 is greater than 20.\", \"b) 60 and 20 are both tens.\", \"c) Adding undoes subtracting.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Sara finds 80 − 60. Sara thinks: 60 + 20 = 80. Why does this work? Circle one.\" Point to the picture. Read the choices: \"a) 80 is greater than 20.\", \"b) 60 and 20 are both tens.\", \"c) Adding undoes subtracting.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "80 − 60 = ___ 80 − 20 = ___",
-       "scoring": "teacher",
+       "answer_line": "a) 80 is greater than 20. b) 60 and 20 are both tens. c) Adding undoes subtracting.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-12.png",
        "source_lesson": {
-        "id": "G2_Make_connections",
-        "title": "Make connections",
-        "url": "/lessons/g2-make-connections/",
-        "week": "W06",
-        "problem": "You Do 2",
-        "helper": "len_bars",
-        "slug": "g2-make-connections"
+        "id": "G2_Inverse_operations",
+        "title": "Inverse operations",
+        "url": "/lessons/g2-inverse-operations/",
+        "week": "W08",
+        "problem": "New question",
+        "helper": "WR",
+        "slug": "g2-inverse-operations"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "30": "20",
-        "40": "60",
-        "70": "80"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
        "pacings": [
         "S",
-        "P"
+        "P",
+        "E"
        ],
        "blocks": [
         {

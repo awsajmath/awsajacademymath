@@ -49,21 +49,22 @@
   "answer": "6 faces, 12 edges, 8 vertices."
  },
  "ido-1": {
-  "goal": "We find: how many faces, edges and vertices the triangular prism has.",
+  "goal": "We find: how many edges and vertices the sphere has.",
   "steps": [
-   "Look at the triangular prism. Count the hidden ones too.",
-   "Faces: 2 triangles at the ends, 3 rectangles around.",
-   "Edges: front 3, back 3, joining 3.",
-   "Vertices: front 3, back 3.",
-   "Add the numbers for each one.",
-   "So 2 + 3 = 5 faces, 3 + 3 + 3 = 9 edges and 3 + 3 = 6 vertices."
+   "The sphere has one curved surface and no flat faces.",
+   "Edges: look for a line where 2 faces meet.",
+   "Vertices: look for a corner or a point.",
+   "So there is none of each. A sphere has 0 edges and 0 vertices."
   ],
-  "why": "Counting each part in groups, hidden ones too, counts each one once.",
+  "why": "No faces meet on a sphere, and it has no corners.",
   "say": [
-   "I count the hidden ones too.",
-   "5 faces, 9 edges, 6 vertices."
+   "A sphere has 1 curved surface.",
+   "No faces meet.",
+   "0 edges and 0 vertices."
   ],
-  "answer": "5 faces, 9 edges, 6 vertices."
+  "answer": "Edges: 0. Vertices: 0.",
+  "seePics": [-1, {"k": "own", "marks": [["t", 69.0, 146.7, "edges: ?", "b", 30]], "crop": [0.0, 0.0, 138.0, 155.4]}, {"k": "own", "marks": [["t", 69.0, 146.7, "vertices: ?", "b", 30]], "crop": [0.0, 0.0, 138.0, 155.4]}, [{"k": "own", "marks": [], "crop": [0.0, 0.0, 138.0, 138.0], "h": 200}, {"k": "eq", "rows": ["edges: ?", "vertices: ?"]}]],
+  "keep": [0, {"k": "own", "marks": [["t", 69.0, 146.7, "edges: 0", "b", 30]], "crop": [0.0, 0.0, 138.0, 155.4]}, 2, [{"k": "own", "marks": [], "crop": [0.0, 0.0, 138.0, 138.0], "h": 200}, {"k": "eq", "rows": ["edges: 0", "vertices: 0"]}]]
  },
  "pre-2": {
   "goal": "We find: what shape each face of a cube is.",
@@ -116,22 +117,21 @@
   "answer": "6 faces, 12 edges, 8 vertices."
  },
  "wedo-2": {
-  "goal": "We find: how many edges and vertices the sphere has.",
+  "goal": "We find: how many faces, edges and vertices the triangular prism has.",
   "steps": [
-   "The sphere has one curved surface and no flat faces.",
-   "Edges: look for a line where 2 faces meet.",
-   "Vertices: look for a corner or a point.",
-   "So there is none of each. A sphere has 0 edges and 0 vertices."
+   "Look at the triangular prism. Count the hidden ones too.",
+   "Faces: 2 triangles at the ends, 3 rectangles around.",
+   "Edges: front 3, back 3, joining 3.",
+   "Vertices: front 3, back 3.",
+   "Add the numbers for each one.",
+   "So 2 + 3 = 5 faces, 3 + 3 + 3 = 9 edges and 3 + 3 = 6 vertices."
   ],
-  "why": "No faces meet on a sphere, and it has no corners.",
+  "why": "Counting each part in groups, hidden ones too, counts each one once.",
   "say": [
-   "A sphere has 1 curved surface.",
-   "No faces meet.",
-   "0 edges and 0 vertices."
+   "I count the hidden ones too.",
+   "5 faces, 9 edges, 6 vertices."
   ],
-  "answer": "Edges: 0. Vertices: 0.",
-  "seePics": [-1, {"k": "own", "marks": [["t", 69.0, 146.7, "edges: ?", "b", 30]], "crop": [0.0, 0.0, 138.0, 155.4]}, {"k": "own", "marks": [["t", 69.0, 146.7, "vertices: ?", "b", 30]], "crop": [0.0, 0.0, 138.0, 155.4]}, [{"k": "own", "marks": [], "crop": [0.0, 0.0, 138.0, 138.0], "h": 200}, {"k": "eq", "rows": ["edges: ?", "vertices: ?"]}]],
-  "keep": [0, {"k": "own", "marks": [["t", 69.0, 146.7, "edges: 0", "b", 30]], "crop": [0.0, 0.0, 138.0, 155.4]}, 2, [{"k": "own", "marks": [], "crop": [0.0, 0.0, 138.0, 138.0], "h": 200}, {"k": "eq", "rows": ["edges: 0", "vertices: 0"]}]]
+  "answer": "5 faces, 9 edges, 6 vertices."
  },
  "youdo-1": {
   "goal": "We find: how many faces, edges and vertices the triangular pyramid has.",

@@ -1,0 +1,11 @@
+{
+ "id": "PK_Identify_a_set",
+ "module": "pk_identify_a_set",
+ "gap": "The Exit shows a lunch box that is not a set and asks why. Both I Do problems show only boxes that are sets.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

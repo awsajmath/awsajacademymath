@@ -166,34 +166,21 @@
   }
  },
  "ido-1": {
-  "goal": "We find: the smaller angle.",
+  "goal": "We decide: is Faisal right that A is greater?",
   "steps": [
-   "A and B are both acute. We must compare the turns.",
-   "Trace B. Lay it on A with the corners together.",
-   "The other line of B is inside A.",
-   "So B turns less than A. Circle B."
+   "Faisal looks at the lines. The lines of A are longer.",
+   "The size of an angle is the turn, not the length of the lines.",
+   "Trace A and lay it on B. A fits inside B.",
+   "So B turns more than A. B is greater. Circle False."
   ],
-  "why": "When one angle fits inside another angle, it is smaller.",
+  "why": "Long lines do not make a greater angle. Only the turn matters.",
   "say": [
-   "Both angles are acute.",
-   "I lay one on the other.",
-   "The smaller angle fits inside."
+   "An angle is a turn.",
+   "A fits inside B.",
+   "B turns more."
   ],
-  "answer": "B is the smaller angle.",
-  "pic": {
-   "fp": "2yfud3",
-   "make": [
-    ["Join 2 paper strips with a pin. Open them to fit A.", {"k": "angle", "parts": [[70, "A", "r"]]}],
-    ["Now fit the strips to B. Do you open them more, or close them a little?", {"k": "angle", "angles": [{"parts": [[70, "", "r"]], "t": "A"}, {"parts": [[30, "", "b"]], "t": "B"}]}]
-   ],
-   "see": [
-    ["Put the checker on A and B. Both open less than a right angle. Both are acute.", {"k": "own", "marks": [["path", "M73.6 108.7 L102.3 67.7 L61.3 39.1 L32.6 80.0 Z", "g"], ["path", "M244.3 108.9 L257.2 60.6 L208.9 47.7 L196.0 96.0 Z", "g"]], "crop": [-10, -6, 338, 190]}],
-    ["Trace the 2 lines of B in red.", {"k": "own", "marks": [["line", 244.3, 108.9, 266.9, 24.6, "r"], ["line", 244.3, 108.9, 221.7, 24.6, "r"]], "crop": [-10, -6, 338, 190]}],
-    ["Lay the red tracing on A. Put the corners together. Put one line on one line.", {"k": "own", "marks": [["line", 73.6, 108.7, 123.7, 37.2, "r"], ["line", 73.6, 108.7, 81.2, 21.7, "r"]], "crop": [-10, -6, 338, 190]}],
-    ["Look at the other red line. Is it inside A, or outside A?", {"k": "own", "marks": [["line", 73.6, 108.7, 123.7, 37.2, "r"], ["line", 73.6, 108.7, 81.2, 21.7, "r"], ["ring", 60, 16, 52, 40]], "crop": [-10, -6, 338, 190]}],
-    ["So circle the angle that turns less.", {"k": "own", "crop": [-10, -6, 338, 190]}]
-   ]
-  }
+  "answer": "False: B is greater because it turns more.",
+  "pic": {"fp": "h2zreb", "make": [["Join 2 short strips with a pin. Open them to fit A, corner on corner.", {"k": "own", "marks": [["line", 89.6, 167, 118.3, 105.4, "r"], ["line", 89.6, 167, 60.9, 105.4, "r"]]}], ["Do not move the strips. Lift them and put them on B.", {"k": "own", "marks": [["line", 89.6, 167, 118.3, 105.4, "r"], ["line", 89.6, 167, 60.9, 105.4, "r"], ["arrow", 150, 130, 240, 130, "g"]]}], ["Look at your strips on B. Must you open them more to fit B?", {"k": "own", "marks": [["line", 292.5, 166.6, 336.2, 114.5, "r"], ["line", 292.5, 166.6, 280.7, 99.6, "r"]]}]], "see": [["Look at what Faisal looks at. The lines of A are longer than the lines of B.", {"k": "own", "marks": [["line", 89.6, 167, 157.2, 22.0, "r"], ["line", 89.6, 167, 22.0, 22.0, "r"], ["line", 292.5, 166.6, 337.5, 113.0, "b"], ["line", 292.5, 166.6, 247.5, 113.0, "b"]]}], ["An angle is the turn between the lines. Look near each corner.", {"k": "own", "marks": [["ring", 54, 112, 72, 68], ["ring", 246, 112, 92, 68]]}], ["Trace the lines of A in red, but only near the corner.", {"k": "own", "marks": [["line", 89.6, 167, 118.3, 105.4, "r"], ["line", 89.6, 167, 60.9, 105.4, "r"]]}], ["Lay the red tracing on B. Put the corners and one line together.", {"k": "own", "marks": [["line", 292.5, 166.6, 336.2, 114.5, "r"], ["line", 292.5, 166.6, 280.7, 99.6, "r"]]}], ["So decide: does A turn more than B? Circle True or False.", [{"k": "own", "marks": [["line", 292.5, 166.6, 336.2, 114.5, "r"], ["line", 292.5, 166.6, 280.7, 99.6, "r"]]}, {"k": "cards", "items": ["True", "False"]}]]]}
  },
  "ido-2": {
   "goal": "We find: the order from smallest to greatest.",
@@ -538,35 +525,21 @@
   }
  },
  "youdo-5": {
-  "goal": "We decide: is Faisal right that A is greater?",
+  "goal": "We find: the smaller angle.",
   "steps": [
-   "Faisal looks at the lines. The lines of A are longer.",
-   "The size of an angle is the turn, not the length of the lines.",
-   "Trace A and lay it on B. A fits inside B.",
-   "So B turns more than A. B is greater. Circle False."
+   "A and B are both acute. We must compare the turns.",
+   "Trace B. Lay it on A with the corners together.",
+   "The other line of B is inside A.",
+   "So B turns less than A. Circle B."
   ],
-  "why": "Long lines do not make a greater angle. Only the turn matters.",
+  "why": "When one angle fits inside another angle, it is smaller.",
   "say": [
-   "An angle is a turn.",
-   "A fits inside B.",
-   "B turns more."
+   "Both angles are acute.",
+   "I lay one on the other.",
+   "The smaller angle fits inside."
   ],
-  "answer": "False: B is greater because it turns more.",
-  "pic": {
-   "fp": "h2zreb",
-   "make": [
-    ["Join 2 short strips with a pin. Open them to fit A, corner on corner.", {"k": "own", "marks": [["line", 89.6, 167, 118.3, 105.4, "r"], ["line", 89.6, 167, 60.9, 105.4, "r"]]}],
-    ["Do not move the strips. Lift them and put them on B.", {"k": "own", "marks": [["line", 89.6, 167, 118.3, 105.4, "r"], ["line", 89.6, 167, 60.9, 105.4, "r"], ["arrow", 150, 130, 240, 130, "g"]]}],
-    ["Look at your strips on B. Must you open them more to fit B?", {"k": "own", "marks": [["line", 292.5, 166.6, 336.2, 114.5, "r"], ["line", 292.5, 166.6, 280.7, 99.6, "r"]]}]
-   ],
-   "see": [
-    ["Look at what Faisal looks at. The lines of A are longer than the lines of B.", {"k": "own", "marks": [["line", 89.6, 167, 157.2, 22.0, "r"], ["line", 89.6, 167, 22.0, 22.0, "r"], ["line", 292.5, 166.6, 337.5, 113.0, "b"], ["line", 292.5, 166.6, 247.5, 113.0, "b"]]}],
-    ["An angle is the turn between the lines. Look near each corner.", {"k": "own", "marks": [["ring", 54, 112, 72, 68], ["ring", 246, 112, 92, 68]]}],
-    ["Trace the lines of A in red, but only near the corner.", {"k": "own", "marks": [["line", 89.6, 167, 118.3, 105.4, "r"], ["line", 89.6, 167, 60.9, 105.4, "r"]]}],
-    ["Lay the red tracing on B. Put the corners and one line together.", {"k": "own", "marks": [["line", 292.5, 166.6, 336.2, 114.5, "r"], ["line", 292.5, 166.6, 280.7, 99.6, "r"]]}],
-    ["So decide: does A turn more than B? Circle True or False.", [{"k": "own", "marks": [["line", 292.5, 166.6, 336.2, 114.5, "r"], ["line", 292.5, 166.6, 280.7, 99.6, "r"]]}, {"k": "cards", "items": ["True", "False"]}]]
-   ]
-  }
+  "answer": "B is the smaller angle.",
+  "pic": {"fp": "2yfud3", "make": [["Join 2 paper strips with a pin. Open them to fit A.", {"k": "angle", "parts": [[70, "A", "r"]]}], ["Now fit the strips to B. Do you open them more, or close them a little?", {"k": "angle", "angles": [{"parts": [[70, "", "r"]], "t": "A"}, {"parts": [[30, "", "b"]], "t": "B"}]}]], "see": [["Put the checker on A and B. Both open less than a right angle. Both are acute.", {"k": "own", "marks": [["path", "M73.6 108.7 L102.3 67.7 L61.3 39.1 L32.6 80.0 Z", "g"], ["path", "M244.3 108.9 L257.2 60.6 L208.9 47.7 L196.0 96.0 Z", "g"]], "crop": [-10, -6, 338, 190]}], ["Trace the 2 lines of B in red.", {"k": "own", "marks": [["line", 244.3, 108.9, 266.9, 24.6, "r"], ["line", 244.3, 108.9, 221.7, 24.6, "r"]], "crop": [-10, -6, 338, 190]}], ["Lay the red tracing on A. Put the corners together. Put one line on one line.", {"k": "own", "marks": [["line", 73.6, 108.7, 123.7, 37.2, "r"], ["line", 73.6, 108.7, 81.2, 21.7, "r"]], "crop": [-10, -6, 338, 190]}], ["Look at the other red line. Is it inside A, or outside A?", {"k": "own", "marks": [["line", 73.6, 108.7, 123.7, 37.2, "r"], ["line", 73.6, 108.7, 81.2, 21.7, "r"], ["ring", 60, 16, 52, 40]], "crop": [-10, -6, 338, 190]}], ["So circle the angle that turns less.", {"k": "own", "crop": [-10, -6, 338, 190]}]]}
  },
  "exit-0": {
   "boxes": ["C", "A", "B"],

@@ -96,20 +96,20 @@
   "answer": "(6, 4)"
  },
  "ido-1": {
-  "goal": "We find: the new coordinates after the move.",
+  "goal": "We find: how many squares left and down from A to B.",
   "steps": [
-   "Find (2, 4): 2 across, 4 up. The move starts here.",
-   "There is no move right or left. The x-coordinate stays 2.",
-   "Down changes the y-coordinate: 4 − 3 = 1.",
-   "So the new coordinates are (2, 1)."
+   "Start at A. Count the squares left until you are above B: 4.",
+   "Then count the squares down to B: 4.",
+   "So from A to B: 4 squares left, 4 squares down."
   ],
-  "why": "A move down changes only the second number, and down makes it smaller.",
+  "why": "Every move on the grid is a move across and a move up or down.",
   "say": [
-   "I move down.",
-   "The second number changes.",
-   "The new point is (2, 1)."
+   "Start at A.",
+   "Count left, then down.",
+   "4 left, 4 down."
   ],
-  "answer": "(2, 1)"
+  "answer": "4 squares left; 4 squares down",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-2": {
   "goal": "We find: the new vertices of the rectangle.",
@@ -275,20 +275,20 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-5": {
-  "goal": "We find: how many squares left and down from A to B.",
+  "goal": "We find: the new coordinates after the move.",
   "steps": [
-   "Start at A. Count the squares left until you are above B: 4.",
-   "Then count the squares down to B: 4.",
-   "So from A to B: 4 squares left, 4 squares down."
+   "Find (2, 4): 2 across, 4 up. The move starts here.",
+   "There is no move right or left. The x-coordinate stays 2.",
+   "Down changes the y-coordinate: 4 − 3 = 1.",
+   "So the new coordinates are (2, 1)."
   ],
-  "why": "Every move on the grid is a move across and a move up or down.",
+  "why": "A move down changes only the second number, and down makes it smaller.",
   "say": [
-   "Start at A.",
-   "Count left, then down.",
-   "4 left, 4 down."
+   "I move down.",
+   "The second number changes.",
+   "The new point is (2, 1)."
   ],
-  "answer": "4 squares left; 4 squares down",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "(2, 1)"
  },
  "youdo-7": {
   "goal": "We find: the 4 new vertices of the rectangle.",

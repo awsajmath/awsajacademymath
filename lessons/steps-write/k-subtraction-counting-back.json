@@ -111,21 +111,20 @@
   "answer": "9 − 4 = 5. 5 cookies are left."
  },
  "ido-1": {
-  "goal": "We find: 8 − 5.",
+  "goal": "We find: 10 − ? = 4.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 8 and 5.",
-   "Start at 8 on the number line. Circle it.",
-   "Jump back 1, 5 times. Say each number.",
-   "So 8 − 5 = 3. 3 are left."
+   "Start at 10 on the number line. Circle it.",
+   "Jump back 1 at a time. Stop at 4.",
+   "Count the jumps.",
+   "So there are 6 jumps. 10 − 6 = 4."
   ],
-  "why": "Each jump back takes away 1. We start at 8 and count back 5.",
+  "why": "Each jump back takes away 1. The jumps from 10 to 4 show how many we take away.",
   "say": [
-   "Start at 8.",
-   "Jump back 5.",
-   "8 − 5 = 3."
+   "Start at 10. Stop at 4.",
+   "6 jumps back.",
+   "10 − 6 = 4."
   ],
-  "answer": "8 − 5 = 3. 3 are left."
+  "answer": "10 − 6 = 4. 6 jumps back from 10 to 4."
  },
  "ido-2": {
   "goal": "We find: 10 − 6.",
@@ -330,20 +329,21 @@
   "keep": [{"k": "line", "lo": 3, "hi": 9, "step": 1, "lab": 1, "ring": [8]}, {"k": "line", "lo": 3, "hi": 9, "step": 1, "lab": 1, "ring": [8, 4], "jumps": [[8, 7, ""], [7, 6, ""], [6, 5, ""], [5, 4, ""]]}, {"k": "line", "lo": 3, "hi": 9, "step": 1, "lab": 1, "ring": [8, 4], "jumps": [[8, 7, "1"], [7, 6, "2"], [6, 5, "3"], [5, 4, "?"]]}, [{"k": "line", "lo": 3, "hi": 9, "step": 1, "lab": 1, "ring": [8, 4], "jumps": [[8, 7, "1"], [7, 6, "2"], [6, 5, "3"], [5, 4, "4"]]}, {"k": "gk", "p": [["eq", "8 − {b:4} = 4", 38]]}]]
  },
  "youdo-6": {
-  "goal": "We find: 10 − ? = 4.",
+  "goal": "We find: 8 − 5.",
   "steps": [
-   "Start at 10 on the number line. Circle it.",
-   "Jump back 1 at a time. Stop at 4.",
-   "Count the jumps.",
-   "So there are 6 jumps. 10 − 6 = 4."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 8 and 5.",
+   "Start at 8 on the number line. Circle it.",
+   "Jump back 1, 5 times. Say each number.",
+   "So 8 − 5 = 3. 3 are left."
   ],
-  "why": "Each jump back takes away 1. The jumps from 10 to 4 show how many we take away.",
+  "why": "Each jump back takes away 1. We start at 8 and count back 5.",
   "say": [
-   "Start at 10. Stop at 4.",
-   "6 jumps back.",
-   "10 − 6 = 4."
+   "Start at 8.",
+   "Jump back 5.",
+   "8 − 5 = 3."
   ],
-  "answer": "10 − 6 = 4. 6 jumps back from 10 to 4."
+  "answer": "8 − 5 = 3. 3 are left."
  },
  "warm-3": {
   "goal": "We find: the number the arrow is on.",

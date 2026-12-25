@@ -27,6 +27,7 @@
   "2eb4640399": "*Different* shapes can have / the same perimeter. | 6 + 4 = [10]. / 8 + 2 = [10]. / A and B are both [20] cm.",
   "403314de54": "Take away the 2 lengths, / then *halve*. | 2 × 11 = [22]. / 30 − [22] = [8]. / [8] ÷ 2 = [4] cm.",
   "d8de4c7552": "Perimeter needs / 2 lengths and *2 widths*. | 2 × (9 + 5) / = [28] cm. / I circle [d].",
-  "2a0dacc8aa": "A square has / 4 *equal* sides. | 4 × 7 = [28] m. / It is [False]."
+  "2a0dacc8aa": "A square has / 4 *equal* sides. | 4 × 7 = [28] m. / It is [False].",
+  "76d6da89d6": "2 lengths and *2 widths*. | 2 × 7 = [14]. / 2 × 5 = [10]. / [14] + [10] = [24] cm."
  }
 }

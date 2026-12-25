@@ -143,21 +143,21 @@
   }
  },
  "ido-1": {
-  "goal": "We find: 4 × 6 = ? (use 4 × 3 = 12)",
+  "goal": "We find: 6 × ? = 24, 24 ÷ 6 = ? and ? ÷ 4 = 6.",
   "steps": [
-   "6 is double 3.",
-   "Read the 3s fact: 4 × 3 = 12.",
-   "Double 12: 12 + 12 = 24.",
-   "So 4 × 6 = 24."
+   "6 × ? = 24. Count in 6s: 6, 12, 18, 24.",
+   "That is 4 rows of 6. 6 × 4 = 24.",
+   "24 ÷ 6: how many 6s are in 24? 4.",
+   "? ÷ 4 = 6. The total comes first. Go back: 6 × 4 = 24.",
+   "So 6 × 4 = 24, 24 ÷ 6 = 4 and 24 ÷ 4 = 6."
   ],
-  "why": "Each row of 6 is 2 groups of 3, so 4 × 6 is double 12.",
+  "why": "Divide undoes multiply. 4 rows of 6 make 24, so 24 makes 4 groups of 6.",
   "say": [
-   "6 is double 3.",
-   "4 × 3 = 12.",
-   "Double 12 is 24.",
-   "4 × 6 = 24."
+   "Count in 6s to 24.",
+   "That is 4 rows.",
+   "24 ÷ 6 = 4."
   ],
-  "answer": "4 × 6 = 24."
+  "answer": "6 × 4 = 24, 24 ÷ 6 = 4 and 24 ÷ 4 = 6."
  },
  "wedo-0": {
   "goal": "We find: the missing numbers when we count back in 6s.",

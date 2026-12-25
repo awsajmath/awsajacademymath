@@ -1,0 +1,275 @@
+{
+ "id": "G1_Recognise_equal_groups",
+ "module": "g1_recognise_equal_groups",
+ "gap": "The Exit asks students to draw the equal groups from words. The I Dos only describe groups that are already drawn.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Draw 2 equal groups of 6. Complete the sentences.\", work=DRAW + AN(STEM3, \"2\", \"6\", \"12\"), a=\"2 circles with 6 in each · 2 equal groups of 6 · 12 altogether\", notes=\"Draw 2 circles: 2 groups. Draw 6 dots in each circle. Count all the dots: 6, then 7 to 12. There are 2 equal groups of 6. There are 12 altogether.\")",
+   "g": {
+    "intro": "In this problem we draw 2 equal groups of 6.",
+    "teach": "The first number tells how many groups. The second number tells how many in each group.",
+    "how": [
+     "Draw 2 circles: 2 groups.",
+     "Draw 6 dots in each circle.",
+     "Count all the dots: 12.",
+     "Write 2, 6 and 12."
+    ],
+    "say": "Groups first, / then *in each*. | [2] equal groups of [6]. / [12] altogether.",
+    "tier": "Partly done: draw the 2 circles. Student draws 6 dots in each.",
+    "watch": "Drawing 6 groups of 2. Response: “How many groups? 2 circles first.”",
+    "concrete": [
+     "Put 2 paper plates on the table.",
+     "Put 6 cubes on each plate.",
+     "Count all the cubes: 12."
+    ],
+    "visual": [
+     "Draw 2 big circles.",
+     "Draw 6 dots in each circle.",
+     "Count all the dots: 12."
+    ],
+    "words": "How many groups? How many in each? Are they equal?",
+    "best": [
+     {
+      "k": "equalgroups",
+      "groups": 2,
+      "each": 6,
+      "total": 12
+     },
+     {
+      "k": "array",
+      "rows": 2,
+      "cols": 6
+     },
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 2,
+      "each": 6,
+      "total": "?",
+      "answer": 12
+     }
+    ]
+   },
+   "g3": {
+    "say": "Draw the groups first. Then draw the same number in each.",
+    "ask": "How many circles do I draw?",
+    "right": "2 circles with 6 in each · 2 · 6 · 12",
+    "mistake": "Draws 6 circles with 2 in each: swaps the numbers."
+   },
+   "steps": {
+    "goal": "We find: how many altogether in 2 equal groups of 6.",
+    "steps": [
+     "Draw 2 circles. These are the 2 groups.",
+     "Draw 6 dots in each circle.",
+     "Count all the dots: 6, and 6 more.",
+     "So 2 equal groups of 6 make 12 altogether."
+    ],
+    "why": "6 + 6 = 12.",
+    "say": [
+     "2 groups.",
+     "6 in each group.",
+     "12 altogether."
+    ],
+    "answer": "2 equal groups of 6. 12 altogether.",
+    "pic": {
+     "make": [
+      [
+       "Put 2 paper plates on the table.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grp",
+          2,
+          6,
+          {
+           "k": "ring",
+           "t": " ",
+           "lab": [
+            "1",
+            "2"
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put 6 cubes on each plate.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grp",
+          2,
+          6,
+          {
+           "k": "ring"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count all the cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grp",
+          2,
+          6,
+          {
+           "k": "ring",
+           "lab": [
+            "6",
+            "?"
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw 2 big circles.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grp",
+          2,
+          6,
+          {
+           "k": "ring",
+           "t": " ",
+           "lab": [
+            "1",
+            "2"
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw 6 dots in each circle.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grp",
+          2,
+          6,
+          {
+           "k": "ring"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "How many dots altogether?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grp",
+          2,
+          6,
+          {
+           "k": "ring",
+           "lab": [
+            "6",
+            "?"
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grp",
+         2,
+         6,
+         {
+          "k": "ring",
+          "t": " ",
+          "lab": [
+           "1",
+           "2"
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grp",
+         2,
+         6,
+         {
+          "k": "ring"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grp",
+         2,
+         6,
+         {
+          "k": "ring",
+          "lab": [
+           "6",
+           "?"
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grp",
+         2,
+         6,
+         {
+          "k": "ring",
+          "lab": [
+           "6",
+           "12"
+          ]
+         }
+        ],
+        [
+         "eq",
+         "{b:2} equal groups of {b:6}",
+         34
+        ],
+        [
+         "eq",
+         "{b:12} altogether",
+         34
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "materials": "2 paper plates, 12 cubes"
+  }
+ }
+}

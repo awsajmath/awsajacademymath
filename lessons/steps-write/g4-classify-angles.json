@@ -152,24 +152,22 @@
   "answer": "The angle is acute."
  },
  "ido-1": {
-  "goal": "We decide: the name of the angle.",
+  "goal": "We decide: what is the name of each angle in the shape?",
   "steps": [
-   "Put a paper corner on the angle, one side on a line.",
-   "The gold line is a straight line: 2 right angles.",
-   "Acute is smaller than a right angle. Obtuse is between a right angle and a straight line. Reflex is bigger than a straight line.",
-   "The angle is bigger than the paper corner. It is smaller than the straight line.",
-   "So the angle is obtuse. Circle obtuse."
+   "A has a small square, 90°: right.",
+   "B is bigger than a square corner: obtuse.",
+   "C is smaller than a square corner: acute.",
+   "D has a small square, 90°: right.",
+   "So A is right, B is obtuse, C is acute and D is right."
   ],
-  "why": "An obtuse angle is bigger than a right angle and smaller than a straight line.",
+  "why": "We compare each corner of the shape with a square corner.",
   "say": [
-   "Check the corner and the straight line.",
-   "It is between them.",
-   "It is obtuse."
+   "The small square means right.",
+   "Bigger than the corner: obtuse.",
+   "Smaller than the corner: acute."
   ],
-  "answer": "The angle is obtuse.",
-  "keep": [{"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"]], "crop": [-30.0, -6.0, 307.0, 147.0]}, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M39.0,116.4 L130.6,83.0", "o"]], "crop": [-30.0, -6.0, 307.0, 147.0]}, 2, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M39.0,116.4 L130.6,83.0", "o"], ["t", 123.5, 154.2, "bigger than the corner, smaller than the line", "b", 24]], "crop": [-47.8, -6.0, 342.7, 173.4]}, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M39.0,116.4 L130.6,83.0", "o"], ["t", 123.5, 152.8, "obtuse", "b", 30]], "crop": [-30.0, -6.0, 307.0, 170.6]}],
-  "seePics": [-1, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M39.0,116.4 L130.6,83.0", "o"]], "crop": [-30.0, -6.0, 307.0, 147.0]}, -1, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M39.0,116.4 L130.6,83.0", "o"], ["t", 123.5, 154.2, "bigger than the corner? bigger than the line?", "r", 24]], "crop": [-47.8, -6.0, 342.7, 173.4]}, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M39.0,116.4 L130.6,83.0", "o"], ["t", 123.5, 152.8, "What is its name?", "r", 30]], "crop": [-30.0, -6.0, 307.0, 170.6]}],
-  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "c": "y", "t": "folded paper: a square corner"}]}, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"]], "crop": [-30.0, -6.0, 307.0, 147.0]}, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M130.6,83.0 L85.5,99.4 L69.1,54.3 L114.2,37.9 Z", "g"], ["path", "M39.0,116.4 L130.6,83.0", "o"]], "crop": [-30.0, -6.0, 307.0, 147.0]}]
+  "answer": "A is right, B is obtuse, C is acute, D is right.",
+  "pic": {"fp": "uz6m91", "make": [["Fold a sheet of paper twice. You have a paper corner. It is a right angle, 90°.", {"k": "angle", "parts": [[90, "90°", "y"]]}], ["Put the paper corner inside A. Then put it inside D. Does it fit?", {"k": "own", "marks": [["path", "M42,42 L86.0,42.0 L86.0,86.0 L42.0,86.0 Z", "g"], ["path", "M42,192 L86.0,192.0 L86.0,148.0 L42.0,148.0 Z", "g"]]}], ["Put it inside B. Does the shape open more than the paper?", {"k": "own", "marks": [["path", "M207,42 L163.0,42.0 L163.0,86.0 L207.0,86.0 Z", "g"]]}], ["Put it inside C. Does the shape open more or less than the paper?", {"k": "own", "marks": [["path", "M297,192 L253.0,192.0 L253.0,148.0 L297.0,148.0 Z", "g"]]}]], "see": [["Look at A and D. Each has a small square mark. What does this mark mean?", {"k": "own", "marks": [["ring", 36, 36, 32, 32], ["ring", 36, 166, 32, 32]]}], ["Look at B. Draw a square corner in it. Is angle B smaller or bigger?", {"k": "own", "marks": [["path", "M207,42 L163.0,42.0 L163.0,86.0 L207.0,86.0 Z", "g"]]}], ["Look at C. Draw a square corner in it. Is angle C smaller or bigger?", {"k": "own", "marks": [["path", "M207,42 L163.0,42.0 L163.0,86.0 L207.0,86.0 Z", "g"], ["path", "M297,192 L253.0,192.0 L253.0,148.0 L297.0,148.0 Z", "g"]]}], ["So choose a name for each angle: A, B, C and D.", [{"k": "own", "marks": []}, {"k": "cards", "items": ["acute", "right", "obtuse"]}]]]}
  },
  "ido-2": {
   "goal": "We decide: the name of the angle.",
@@ -431,36 +429,24 @@
   "note": "Many answers are possible. Any acute angle is less than 90°. Any obtuse angle is between 90° and 180°."
  },
  "youdo-4": {
-  "goal": "We decide: what is the name of each angle in the shape?",
+  "goal": "We decide: the name of the angle.",
   "steps": [
-   "A has a small square, 90°: right.",
-   "B is bigger than a square corner: obtuse.",
-   "C is smaller than a square corner: acute.",
-   "D has a small square, 90°: right.",
-   "So A is right, B is obtuse, C is acute and D is right."
+   "Put a paper corner on the angle, one side on a line.",
+   "The gold line is a straight line: 2 right angles.",
+   "Acute is smaller than a right angle. Obtuse is between a right angle and a straight line. Reflex is bigger than a straight line.",
+   "The angle is bigger than the paper corner. It is smaller than the straight line.",
+   "So the angle is obtuse. Circle obtuse."
   ],
-  "why": "We compare each corner of the shape with a square corner.",
+  "why": "An obtuse angle is bigger than a right angle and smaller than a straight line.",
   "say": [
-   "The small square means right.",
-   "Bigger than the corner: obtuse.",
-   "Smaller than the corner: acute."
+   "Check the corner and the straight line.",
+   "It is between them.",
+   "It is obtuse."
   ],
-  "answer": "A is right, B is obtuse, C is acute, D is right.",
-  "pic": {
-   "fp": "uz6m91",
-   "make": [
-    ["Fold a sheet of paper twice. You have a paper corner. It is a right angle, 90°.", {"k": "angle", "parts": [[90, "90°", "y"]]}],
-    ["Put the paper corner inside A. Then put it inside D. Does it fit?", {"k": "own", "marks": [["path", "M42,42 L86.0,42.0 L86.0,86.0 L42.0,86.0 Z", "g"], ["path", "M42,192 L86.0,192.0 L86.0,148.0 L42.0,148.0 Z", "g"]]}],
-    ["Put it inside B. Does the shape open more than the paper?", {"k": "own", "marks": [["path", "M207,42 L163.0,42.0 L163.0,86.0 L207.0,86.0 Z", "g"]]}],
-    ["Put it inside C. Does the shape open more or less than the paper?", {"k": "own", "marks": [["path", "M297,192 L253.0,192.0 L253.0,148.0 L297.0,148.0 Z", "g"]]}]
-   ],
-   "see": [
-    ["Look at A and D. Each has a small square mark. What does this mark mean?", {"k": "own", "marks": [["ring", 36, 36, 32, 32], ["ring", 36, 166, 32, 32]]}],
-    ["Look at B. Draw a square corner in it. Is angle B smaller or bigger?", {"k": "own", "marks": [["path", "M207,42 L163.0,42.0 L163.0,86.0 L207.0,86.0 Z", "g"]]}],
-    ["Look at C. Draw a square corner in it. Is angle C smaller or bigger?", {"k": "own", "marks": [["path", "M207,42 L163.0,42.0 L163.0,86.0 L207.0,86.0 Z", "g"], ["path", "M297,192 L253.0,192.0 L253.0,148.0 L297.0,148.0 Z", "g"]]}],
-    ["So choose a name for each angle: A, B, C and D.", [{"k": "own", "marks": []}, {"k": "cards", "items": ["acute", "right", "obtuse"]}]]
-   ]
-  }
+  "answer": "The angle is obtuse.",
+  "keep": [{"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"]], "crop": [-30.0, -6.0, 307.0, 147.0]}, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M39.0,116.4 L130.6,83.0", "o"]], "crop": [-30.0, -6.0, 307.0, 147.0]}, 2, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M39.0,116.4 L130.6,83.0", "o"], ["t", 123.5, 154.2, "bigger than the corner, smaller than the line", "b", 24]], "crop": [-47.8, -6.0, 342.7, 173.4]}, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M39.0,116.4 L130.6,83.0", "o"], ["t", 123.5, 152.8, "obtuse", "b", 30]], "crop": [-30.0, -6.0, 307.0, 170.6]}],
+  "seePics": [-1, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M39.0,116.4 L130.6,83.0", "o"]], "crop": [-30.0, -6.0, 307.0, 147.0]}, -1, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M39.0,116.4 L130.6,83.0", "o"], ["t", 123.5, 154.2, "bigger than the corner? bigger than the line?", "r", 24]], "crop": [-47.8, -6.0, 342.7, 173.4]}, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M39.0,116.4 L130.6,83.0", "o"], ["t", 123.5, 152.8, "What is its name?", "r", 30]], "crop": [-30.0, -6.0, 307.0, 170.6]}],
+  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "c": "y", "t": "folded paper: a square corner"}]}, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"]], "crop": [-30.0, -6.0, 307.0, 147.0]}, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M130.6,83.0 L85.5,99.4 L69.1,54.3 L114.2,37.9 Z", "g"], ["path", "M39.0,116.4 L130.6,83.0", "o"]], "crop": [-30.0, -6.0, 307.0, 147.0]}]
  },
  "youdo-6": {
   "goal": "We find: a shape with 2 acute angles and a shape with 2 obtuse angles.",

@@ -1,0 +1,252 @@
+{
+ "id": "G4_Perimeter_of_rectangles",
+ "module": "g4_perimeter_of_rectangles",
+ "gap": "The second Exit problem gives the perimeter of a square and asks for 1 side. The I Do problems only go from the sides to the perimeter.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"A square has a perimeter of 32 cm. Find the length of 1 side.\", svg=rect(4, 4, \"? cm\", None, unit=44), work=AN(big(\"32 ÷ 4 = {B} cm\") + big(\"Check: 4 × {B} = 32\"), \"8\", \"8\"), a=\"32 ÷ 4 = 8 cm. Check: 4 × 8 = 32.\", notes=\"A square has 4 equal sides. The 4 sides make 32 cm. 32 ÷ 4 = 8, so 1 side is 8 cm. Check: 4 × 8 = 32.\")",
+   "g": {
+    "intro": "In this problem we know the perimeter. We find 1 side.",
+    "teach": "A square has 4 equal sides, so we share the perimeter into 4 equal parts: 32 ÷ 4 = 8 cm.",
+    "how": [
+     "4 equal sides make 32 cm.",
+     "32 ÷ 4 = 8.",
+     "1 side is 8 cm.",
+     "Check: 4 × 8 = 32."
+    ],
+    "say": "A square has / 4 *equal sides*. | 32 ÷ 4 = [8]. / 1 side is [8] cm.",
+    "tier": "Smaller: a square with a perimeter of 12 cm first. Fold a 12 cm string into 4 equal parts.",
+    "watch": "Writing 128 (4 × 32). Response: “Is 1 side longer than the whole way around?”",
+    "concrete": [
+     "Cut a string 32 cm long.",
+     "Fold it into 4 equal parts. Make a square.",
+     "Measure 1 part: 8 cm."
+    ],
+    "visual": [
+     "Draw a square. Write ? on each side.",
+     "Draw a bar: 32 in 4 equal parts."
+    ],
+    "words": "The perimeter is all 4 sides. We want only 1 side, so we divide by 4.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 4,
+      "each": "?",
+      "total": 32,
+      "answer": 8,
+      "unit": "cm"
+     },
+     {
+      "k": "barbuilder",
+      "story": "A square has a perimeter of 32 cm. How long is 1 side?",
+      "target": {
+       "mode": "equal",
+       "groups": 4,
+       "each": "?",
+       "total": 32,
+       "answer": 8,
+       "unit": "cm"
+      }
+     },
+     {
+      "k": "multchart",
+      "col": 4,
+      "hit": [
+       8,
+       4
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "The 4 equal sides make 32 cm, so I share 32 into 4 parts.",
+    "ask": "How long is 1 side?",
+    "right": "8 cm",
+    "mistake": "Writes 128: multiplies by 4, does not divide."
+   },
+   "steps": {
+    "goal": "We find: the length of 1 side.",
+    "steps": [
+     "The square has 4 equal sides. They make 32 cm.",
+     "Share 32 into 4 equal parts: 32 ÷ 4.",
+     "Think: 4 × ? = 32. 4 × 8 = 32.",
+     "So 32 ÷ 4 = 8. 1 side is 8 cm."
+    ],
+    "why": "The perimeter is all 4 sides. Sharing it into 4 equal parts gives 1 side.",
+    "say": [
+     "4 equal sides make 32.",
+     "32 ÷ 4 = 8.",
+     "1 side is 8 cm."
+    ],
+    "answer": "1 side is 8 cm.",
+    "keep": [
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           8,
+           0
+          ],
+          [
+           8,
+           8
+          ],
+          [
+           0,
+           8
+          ]
+         ],
+         "sides": [
+          "?",
+          "?",
+          "?",
+          "?"
+         ],
+         "ticks": [
+          1,
+          1,
+          1,
+          1
+         ],
+         "right": [
+          0,
+          1,
+          2,
+          3
+         ],
+         "trace": [
+          0,
+          1,
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "perimeter 32 cm",
+         "k",
+         26
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          4,
+          8,
+          "?",
+          "o"
+         ],
+         "top": "32 cm"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "32 ÷ 4 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          4,
+          8,
+          "8",
+          "o"
+         ],
+         "top": "32 cm"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 × 8 = 32"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           8,
+           0
+          ],
+          [
+           8,
+           8
+          ],
+          [
+           0,
+           8
+          ]
+         ],
+         "sides": [
+          "8 cm",
+          "8 cm",
+          "8 cm",
+          "8 cm"
+         ],
+         "ticks": [
+          1,
+          1,
+          1,
+          1
+         ],
+         "right": [
+          0,
+          1,
+          2,
+          3
+         ],
+         "trace": [
+          0,
+          1,
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "32 ÷ 4 = 8"
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "1 string 32 cm long, 1 ruler"
+  }
+ }
+}

@@ -22,6 +22,7 @@
   "6e5f2788f6": "Choice of 2: show only the 6 and 8 cards. Count, then pick.",
   "b5614ecf60": "Choice of 2: show only the 8 frame and one other. Say 5 for the full row, then count on.",
   "8ee26d4c3f": "Smaller: color 3 circles and stop. Then color 7.",
-  "35af716bc2": "Fewer: match 1 card first, the dice to 6. Then the other 2."
+  "35af716bc2": "Fewer: match 1 card first, the dice to 6. Then the other 2.",
+  "c84f50540c": "Partly done: the top row of 5 is counted. Child counts on 6, 7 only."
  }
 }

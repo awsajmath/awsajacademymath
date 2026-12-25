@@ -336,36 +336,22 @@
   "fill": ["5"]
  },
  "ido-1": {
-  "goal": "We find: 2 shapes with the same y-coordinate.",
+  "goal": "We find: the point at (1, 3).",
   "steps": [
-   "The y-coordinate tells how far up.",
-   "The square is 2 up. The triangle is 1 up.",
-   "The star is at (1, 4). It is 4 up.",
-   "So look for 4 up again. The hexagon (5, 4) matches the star."
+   "(1, 3): the first number is across, the second is up. Start at 0.",
+   "Go 1 across.",
+   "Go 3 up. Read the letter.",
+   "So the point at (1, 3) is A."
   ],
-  "why": "Shapes on the same horizontal line have the same y-coordinate.",
+  "why": "We go across first, then up. B is at (3, 1), not (1, 3).",
   "say": [
-   "The y-coordinate tells how far up.",
-   "The star is 4 up.",
-   "The hexagon is 4 up too."
+   "Across first, then up.",
+   "1 across, 3 up.",
+   "The point is A."
   ],
-  "answer": "The star (1, 4) and the hexagon (5, 4) have the same y-coordinate.",
-  "pic": {
-   "fp": "1c0dxg1",
-   "make": [
-    ["Make a floor grid. Put a cone on the grid for each shape.", {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[1, 4, "star", "g"], [5, 4, "hexagon", "b"], [3, 2, "square", "o"], [6, 1, "triangle", "p"]]}],
-    ["Stand at the bottom under the square. Count the steps up to it. Do the same for the triangle.", {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[1, 4, "star", "g"], [5, 4, "hexagon", "b"], [3, 2, "square", "o"], [6, 1, "triangle", "p"]], "arrows": [[3, 0, 3, 2, "2 up"], [6, 0, 6, 1, "1 up"]]}],
-    ["Put a long stick flat across the grid. Move it up. Stop when it touches 2 shapes.", {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[1, 4, "star", "g"], [5, 4, "hexagon", "b"], [3, 2, "square", "o"], [6, 1, "triangle", "p"]], "arrows": [[0, 3, 8, 3, "stick"]]}]
-   ],
-   "see": [
-    ["Look at the 4 shapes. The y-coordinate tells how far up a shape is.", {"k": "own", "marks": [["ring", 27, 30, 28, 288]], "crop": [-4, -26, 400, 398]}],
-    ["Go from the square to the y-axis. Read 2. The square is 2 up.", {"k": "own", "marks": [["arrow", 147, 256, 59, 256, "r"], ["ring", 28, 238, 28, 34]], "crop": [-4, -26, 400, 398]}],
-    ["Go from the triangle to the y-axis. Read 1. The triangle is 1 up.", {"k": "own", "marks": [["arrow", 253, 292, 59, 292, "r"], ["ring", 28, 274, 28, 34]], "crop": [-4, -26, 400, 398]}],
-    ["Now find the y-coordinate of the star and of the hexagon.", {"k": "own", "marks": [["ring", 74, 167, 34, 34], ["ring", 215, 164, 40, 40]], "crop": [-4, -26, 400, 398]}],
-    ["So find 2 shapes with the same y-coordinate. Write their names.", {"k": "own"}]
-   ]
-  },
-  "box": ["star", "hexagon"]
+  "answer": "The point at (1, 3) is A.",
+  "keep": [{"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 3, "A", "b"], [3, 1, "B", "o"]]}, {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 3, "A", "b"], [3, 1, "B", "o"]], "arrows": [[0, 0, 1, 0, "1"]]}, {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 3, "A", "b"], [3, 1, "B", "o"]], "arrows": [[0, 0, 1, 0, "1"], [1, 0, 1, 3, "3"]]}, [{"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 3, "A", "b"], [3, 1, "B", "o"]], "arrows": [[0, 0, 1, 0, "1"], [1, 0, 1, 3, "3"]]}, {"k": "gk", "p": [["eq", "(1, 3) is point {b:A}", 36]]}]],
+  "pic": {"first": true, "make": [["Put a counter on 0 on a printed grid.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 3, "A", "b"], [3, 1, "B", "o"], [0, 0, "start", "r"]]}], ["Slide the counter 1 across.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 3, "A", "b"], [3, 1, "B", "o"]], "arrows": [[0, 0, 1, 0, "1"]]}], ["Slide it 3 up. Which letter is there?", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 3, "A", "b"], [3, 1, "B", "o"]], "arrows": [[0, 0, 1, 0, "1"], [1, 0, 1, 3, "3"]]}]], "see": [["Look at (1, 3). Which number tells how far across?", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 3, "A", "b"], [3, 1, "B", "o"]]}], ["The first number is 1. Draw an arrow 1 across.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 3, "A", "b"], [3, 1, "B", "o"]], "arrows": [[0, 0, 1, 0, "1"]]}], ["The second number is 3. Draw an arrow 3 up.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 3, "A", "b"], [3, 1, "B", "o"]], "arrows": [[0, 0, 1, 0, "1"], [1, 0, 1, 3, "3"]]}], ["So read the letter where the arrows end. Write it.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 3, "A", "b"], [3, 1, "B", "o"]], "arrows": [[0, 0, 1, 0, "1"], [1, 0, 1, 3, "3"]]}]]}
  },
  "wedo-0": {
   "goal": "We decide: who is right about the hexagon, Sara or Omar?",

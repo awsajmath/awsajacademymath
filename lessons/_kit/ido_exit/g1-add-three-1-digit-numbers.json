@@ -1,0 +1,91 @@
+{
+ "id": "G1_Add_three_1digit_numbers",
+ "module": "g1_add_three_1digit_numbers",
+ "gap": "The Exit and You Do 2 ask for a missing number (8 + □ = 15). No I Do or We Do finds a missing number.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Find the missing number.\", svg=tf_row(tf2(7, cell=34), tf2(0, cell=34), gap=24), work=AN(fr(\"7 + {S} = 11\"), \"4\"), a=\"4 (7 + 3 = 10, 10 + 1 = 11)\", notes=\"7 and 3 make 10. 1 more is 11. 3 + 1 = 4, so 7 + 4 = 11.\")",
+   "g": {
+    "intro": "In this problem we find a missing number.",
+    "teach": "11 is the total. We make 10 first: 7 + 3 = 10. Then 1 more makes 11.",
+    "how": [
+     "Put 3 counters in the first frame. It is full: 10.",
+     "Put 1 more in the next frame: 11.",
+     "3 + 1 = 4. We put in 4 counters.",
+     "Write 4. 7 + 4 = 11."
+    ],
+    "say": "7 needs 3 / to make *10*. / 1 more makes 11. | 3 + 1 = [4]. / 7 + [4] = 11.",
+    "tier": "Smaller: 7 + ? = 10 first. Then 7 + ? = 11.",
+    "watch": "Writing 18 (adding 7 + 11). Response: “11 is the total.”",
+    "concrete": [
+     "Put 7 red counters on a ten frame.",
+     "Add yellow counters until there are 11.",
+     "Count the yellow counters: 4."
+    ],
+    "visual": [
+     "Draw a number line from 7 to 11.",
+     "Jump 3 to 10. Then jump 1 to 11.",
+     "3 + 1 = 4."
+    ],
+    "words": "The total is 11. How many more do we need?",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 7,
+      "frames": 2,
+      "count2": 4
+     },
+     {
+      "k": "partwhole",
+      "whole": 11,
+      "parts": [
+       7,
+       4
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 7,
+      "to": 11,
+      "jumps": [
+       [
+        7,
+        10,
+        "+3"
+       ],
+       [
+        10,
+        11,
+        "+1"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Make 10 first, then go on to the total, 11.",
+    "ask": "How many more does 7 need to make 11?",
+    "right": "4. 7 + 3 = 10, 10 + 1 = 11, 3 + 1 = 4.",
+    "mistake": "Writes 3: stops at 10."
+   },
+   "steps": {
+    "goal": "We find: 7 + ? = 11",
+    "steps": [
+     "Look at the ten frame. There are 7. The total is 11.",
+     "Fill the frame first: 7 + 3 = 10.",
+     "Put 1 more in the next frame: 10 + 1 = 11.",
+     "We put in 3 and 1 more. 3 + 1 = 4.",
+     "So 7 + 4 = 11. The missing number is 4."
+    ],
+    "why": "7 and 4 make 11. Check: 11 − 7 = 4.",
+    "say": [
+     "7 + 3 = 10.",
+     "10 + 1 = 11.",
+     "3 + 1 = 4. 7 + 4 = 11."
+    ],
+    "answer": "7 + 4 = 11. The missing number is 4."
+   },
+   "materials": "2 ten frames, 7 red counters, 4 yellow counters"
+  }
+ }
+}

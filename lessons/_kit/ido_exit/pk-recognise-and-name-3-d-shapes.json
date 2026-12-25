@@ -1,0 +1,335 @@
+{
+ "id": "PK_Recognise_and_name_3_D_shapes",
+ "module": "pk_recognise_and_name_3_d_shapes",
+ "gap": "The Exit asks \"roll or stack?\" and uses a curved surface. Both I Do shapes have only flat faces, and no I Do or We Do talks about rolling or stacking.",
+ "new": {
+  "ido-1": {
+   "item": "(lambda g, b: dict(wide=True, prompt=\"Find the shape names. Explain: roll or stack?\", svg=side(caption(g[\"svg\"]._svg(430, 226, '<g transform=\"translate(0,8.0)\"><polygon points=\"16.0,92.0 112.0,46.0 426.0,166.0 330.0,212.0\" fill=\"#f3dfae\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"16.0,92.0 330.0,212.0 16.0,212.0\" fill=\"#dcb96a\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M143.1,119.0 L224.7,79.9 A40,40 0 0 0 190.1,7.7 L108.5,46.8 Z\" fill=\"#a98be0\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"125.8\" cy=\"82.9\" r=\"40\" fill=\"#d3c3f2\" stroke=\"#222\" stroke-width=\"3\"/></g>'), \"cylinder\", fs=30), caption(g[\"svg\"]._svg(218, 232, g[\"_place\"](b, 0, 72) + g[\"_place\"](b, 0, 0)), \"rectangular prism\", fs=30), gap=50, valign=\"bottom\"), a=\"The cylinder rolls. It has a curved surface. The rectangular prism stacks. It has flat faces.\", notes=\"Hold a real can and 2 boxes. Put the can on its side on a ramp and let go: 'It rolls. It has a curved surface.' Put 1 box on the other box: 'It stacks. It has flat faces.' Stand the can up: 'The can has flat faces too, so it can also stack.' All say: 'The cylinder rolls. The rectangular prism stacks.'\"))(side.__globals__, solid3(\"cuboid\", 190, \"blue\"))",
+   "g": {
+    "intro": "In this problem we name 2 shapes and say: roll or stack.",
+    "teach": "A curved surface can roll. Flat faces can stack.",
+    "how": [
+     "Say the names: cylinder, rectangular prism.",
+     "Feel the cylinder: curved. It rolls.",
+     "Feel the prism: flat. It stacks."
+    ],
+    "say": "It has a / *curved surface*. / It [rolls]. | It has *flat faces*. / It [stacks].",
+    "tier": "Try it: push a can and a box. Which one rolls?",
+    "watch": "Saying the box rolls. Response: “Push it. It slides. Its faces are flat.”",
+    "concrete": [
+     "Put a can on its side on a ramp. It rolls.",
+     "Put a box on a box. They stack.",
+     "Stand the can up. It stacks on its flat face."
+    ],
+    "visual": [
+     "Trace the curved part of the cylinder.",
+     "Trace a flat face of the rectangular prism."
+    ],
+    "words": "Is it curved or flat? Does it roll or stack? How do you know?",
+    "best": [
+     {
+      "k": "shapes3d",
+      "shapes": [
+       "cylinder",
+       "cuboid"
+      ]
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "cylinder",
+       "rectangular prism"
+      ],
+      "groups": [
+       "rolls",
+       "stacks"
+      ],
+      "answers": [
+       0,
+       1
+      ]
+     },
+     {
+      "k": "shapehunt",
+      "mode": "3d",
+      "shapes": [
+       "cylinder",
+       "cuboid"
+      ],
+      "objects": [
+       "can",
+       "box",
+       "drum"
+      ],
+      "ask": "cylinder"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Curved surfaces roll. Flat faces stack.",
+    "ask": "Does the cylinder roll or stack? Why?",
+    "right": "It rolls. It has a curved surface.",
+    "mistake": "Says the prism rolls: does not look for a curved surface."
+   },
+   "steps": {
+    "goal": "We find: which shape rolls and which shape stacks.",
+    "steps": [
+     "This is a cylinder. Touch the side. Flat or curved?",
+     "It is curved, so it rolls. Now look at the rectangular prisms.",
+     "The faces are flat. Do they roll or stack?",
+     "So the cylinder rolls and the rectangular prism stacks."
+    ],
+    "why": "A curved surface can roll. Flat faces can stack.",
+    "say": [
+     "The cylinder is curved. It rolls.",
+     "The prism is flat. It stacks."
+    ],
+    "answer": "The cylinder rolls. The rectangular prism stacks.",
+    "note": "A cylinder can stack too when it stands on its flat face.",
+    "keep": [
+     {
+      "k": "own",
+      "crop": [
+       -8,
+       -8,
+       776.5,
+       293.4
+      ],
+      "marks": [
+       [
+        "path",
+        "M143.1 133.4 L224.7 94.3 A40 40 0 0 0 190.1 22.1 L108.5 61.2",
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -8,
+       -8,
+       776.5,
+       293.4
+      ],
+      "marks": [
+       [
+        "arrow",
+        259.41752969676725,
+        64.17819267575734,
+        371.5107533661507,
+        107.01636732647714,
+        "b"
+       ],
+       [
+        "ring",
+        507.25,
+        -4.0,
+        226.0,
+        240.4
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -8,
+       -8,
+       776.5,
+       341.4
+      ],
+      "marks": [
+       [
+        "arrow",
+        259.41752969676725,
+        64.17819267575734,
+        371.5107533661507,
+        107.01636732647714,
+        "b"
+       ],
+       [
+        "ring",
+        507.25,
+        -4.0,
+        226.0,
+        240.4
+       ],
+       [
+        "t",
+        620.25,
+        305.4,
+        "?",
+        "k",
+        34
+       ],
+       [
+        "t",
+        215.0,
+        305.4,
+        "rolls",
+        "k",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -8,
+       -8,
+       776.5,
+       341.4
+      ],
+      "marks": [
+       [
+        "arrow",
+        259.41752969676725,
+        64.17819267575734,
+        371.5107533661507,
+        107.01636732647714,
+        "b"
+       ],
+       [
+        "t",
+        215.0,
+        305.4,
+        "rolls",
+        "b",
+        38
+       ],
+       [
+        "t",
+        620.25,
+        305.4,
+        "stacks",
+        "b",
+        38
+       ]
+      ]
+     }
+    ]
+   },
+   "keep": [
+    {
+     "k": "own",
+     "crop": [
+      -8,
+      -8,
+      776.5,
+      293.4
+     ],
+     "marks": [
+      [
+       "path",
+       "M143.1 133.4 L224.7 94.3 A40 40 0 0 0 190.1 22.1 L108.5 61.2",
+       "r"
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      -8,
+      -8,
+      776.5,
+      293.4
+     ],
+     "marks": [
+      [
+       "arrow",
+       259.41752969676725,
+       64.17819267575734,
+       371.5107533661507,
+       107.01636732647714,
+       "b"
+      ],
+      [
+       "ring",
+       507.25,
+       -4.0,
+       226.0,
+       240.4
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      -8,
+      -8,
+      776.5,
+      341.4
+     ],
+     "marks": [
+      [
+       "arrow",
+       259.41752969676725,
+       64.17819267575734,
+       371.5107533661507,
+       107.01636732647714,
+       "b"
+      ],
+      [
+       "ring",
+       507.25,
+       -4.0,
+       226.0,
+       240.4
+      ],
+      [
+       "t",
+       620.25,
+       305.4,
+       "?",
+       "k",
+       34
+      ],
+      [
+       "t",
+       215.0,
+       305.4,
+       "rolls",
+       "k",
+       34
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      -8,
+      -8,
+      776.5,
+      341.4
+     ],
+     "marks": [
+      [
+       "arrow",
+       259.41752969676725,
+       64.17819267575734,
+       371.5107533661507,
+       107.01636732647714,
+       "b"
+      ],
+      [
+       "t",
+       215.0,
+       305.4,
+       "rolls",
+       "b",
+       38
+      ],
+      [
+       "t",
+       620.25,
+       305.4,
+       "stacks",
+       "b",
+       38
+      ]
+     ]
+    }
+   ],
+   "materials": "1 can, 2 boxes, 1 ramp"
+  }
+ }
+}

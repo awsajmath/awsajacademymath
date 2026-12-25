@@ -1,0 +1,560 @@
+{
+ "id": "G5_Understand_percentages",
+ "module": "g5_understand_percentages",
+ "gap": "The Exit asks for the percent NOT shaded, and for 2 shaded parts of a bar. The I Dos only find 1 part and the shaded squares.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"The bar is 100%. Find the percent that is shaded and the percent that is <b>not</b> shaded.\", svg=pbar(3, parts=4, lab=None, top=\"100%\"), work=AN(frs(\"1 part: 100% ÷ 4 = {B}%\", \"Shaded: {B}%\", \"Not shaded: {B}%\"), \"25\", \"75\", \"25\"), a=\"1 part is 25%. Shaded: 75%. Not shaded: 25%.\", notes=\"100 ÷ 4 = 25. 3 parts are shaded: 3 × 25% = 75%. The rest is 100% − 75% = 25%.\")",
+   "g": {
+    "intro": "In this problem we find the percent shaded and not shaded.",
+    "teach": "4 equal parts of 100%: each part is 25%. 3 parts are 75%. The rest of 100% is 25%.",
+    "how": [
+     "1 part: 100% ÷ 4 = 25%.",
+     "3 parts shaded: 3 × 25% = 75%.",
+     "Not shaded: 100% − 75% = 25%.",
+     "Check: 75% + 25% = 100%."
+    ],
+    "say": "The whole bar is *100%*. / 1 part is [25]%. | 3 parts are shaded: [75]%. / Not shaded: / 100% − 75% = [25]%.",
+    "tier": "Prerequisite first: 2 equal parts of 100% are 50% each. Then 4 equal parts, 1 part, then 3 parts.",
+    "watch": "Writing 3%. Response: “How much is 1 part? Count 3 of them.”",
+    "concrete": [
+     "Cut a 100 cm strip into 4 equal parts: 25 cm each. Each part is 25%.",
+     "Color 3 parts: 25, 50, 75 cm. That is 75%.",
+     "1 part has no color: 25%."
+    ],
+    "visual": [
+     "Draw a bar of 100% in 4 parts. Write 25% in each part.",
+     "Shade 3 parts. Count 25, 50, 75."
+    ],
+    "words": "Find 1 part first. Shaded and not shaded make 100% together.",
+    "best": [
+     {
+      "k": "percentgrid",
+      "shaded": 75
+     },
+     {
+      "k": "fractionbar",
+      "den": 4,
+      "shaded": 3
+     },
+     {
+      "k": "decimalgrid",
+      "grid": 100,
+      "shaded": 75
+     }
+    ]
+   },
+   "g3": {
+    "say": "1 part is 25%. I count the 3 shaded parts: 25%, 50%, 75%.",
+    "ask": "What percent is not shaded?",
+    "right": "25%, because 100% − 75% = 25%.",
+    "mistake": "Writes 3% shaded: counts the parts, not the percent."
+   },
+   "steps": {
+    "goal": "We find: the percent shaded and the percent not shaded.",
+    "steps": [
+     "The whole bar is 100%. It has 4 equal parts.",
+     "Find 1 part: 100% ÷ 4 = 25%.",
+     "3 parts are shaded: 3 × 25% = 75%.",
+     "The rest is not shaded: 100% − 75% = 25%.",
+     "So 75% is shaded and 25% is not shaded."
+    ],
+    "why": "Shaded and not shaded make the whole bar: 75% + 25% = 100%.",
+    "say": [
+     "1 part is 25%.",
+     "3 parts are 75%.",
+     "The rest is 25%."
+    ],
+    "answer": "1 part is 25%. Shaded: 75%. Not shaded: 25%.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          25,
+          "",
+          "b"
+         ],
+         [
+          25,
+          "",
+          "b"
+         ],
+         [
+          25,
+          "",
+          "b"
+         ],
+         [
+          25,
+          "",
+          "w"
+         ]
+        ],
+        "top": "100%"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          25,
+          "25%",
+          "b"
+         ],
+         [
+          25,
+          "25%",
+          "b"
+         ],
+         [
+          25,
+          "25%",
+          "b"
+         ],
+         [
+          25,
+          "25%",
+          "w"
+         ]
+        ],
+        "top": "100%"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          25,
+          "25%",
+          "b"
+         ],
+         [
+          25,
+          "25%",
+          "b"
+         ],
+         [
+          25,
+          "25%",
+          "b"
+         ],
+         [
+          25,
+          "25%",
+          "w"
+         ]
+        ],
+        "top": "100%",
+        "under": [
+         [
+          0,
+          2,
+          "75%"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          25,
+          "25%",
+          "b"
+         ],
+         [
+          25,
+          "25%",
+          "b"
+         ],
+         [
+          25,
+          "25%",
+          "b"
+         ],
+         [
+          25,
+          "25%",
+          "w"
+         ]
+        ],
+        "top": "100%",
+        "under": [
+         [
+          0,
+          2,
+          "75%"
+         ],
+         [
+          3,
+          3,
+          "25%"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "Shaded: 75%",
+       "Not shaded: 25%"
+      ]
+     }
+    ],
+    "pic": {
+     "make": [
+      [
+       "Take a paper strip 100 cm long. It is 100%. Fold it into 4 equal parts.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           4,
+           25,
+           "",
+           "w"
+          ],
+          "top": "100% (100 cm)"
+         }
+        ]
+       }
+      ],
+      [
+       "Measure 1 part. How many cm? How many percent?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           4,
+           25,
+           "?",
+           "w"
+          ],
+          "top": "100% (100 cm)"
+         }
+        ]
+       }
+      ],
+      [
+       "Color 3 parts. Count: 25%, 50%, ...",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            25,
+            "25%",
+            "b"
+           ],
+           [
+            25,
+            "50%",
+            "b"
+           ],
+           [
+            25,
+            "?",
+            "b"
+           ],
+           [
+            25,
+            "",
+            "w"
+           ]
+          ],
+          "top": "100%"
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the bar. Find 1 part first: 100% ÷ 4 = ?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            25,
+            "?",
+            "b"
+           ],
+           [
+            25,
+            "",
+            "b"
+           ],
+           [
+            25,
+            "",
+            "b"
+           ],
+           [
+            25,
+            "",
+            "w"
+           ]
+          ],
+          "top": "100%"
+         }
+        ]
+       }
+      ],
+      [
+       "Each part is 25%. How much are the 3 shaded parts?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            25,
+            "25%",
+            "b"
+           ],
+           [
+            25,
+            "25%",
+            "b"
+           ],
+           [
+            25,
+            "25%",
+            "b"
+           ],
+           [
+            25,
+            "25%",
+            "w"
+           ]
+          ],
+          "top": "100%",
+          "under": [
+           [
+            0,
+            2,
+            "?"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "The rest is not shaded. What is 100% − 75%?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            25,
+            "25%",
+            "b"
+           ],
+           [
+            25,
+            "25%",
+            "b"
+           ],
+           [
+            25,
+            "25%",
+            "b"
+           ],
+           [
+            25,
+            "?",
+            "w"
+           ]
+          ],
+          "top": "100%",
+          "under": [
+           [
+            0,
+            2,
+            "75%"
+           ],
+           [
+            3,
+            3,
+            "?"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           25,
+           "",
+           "b"
+          ],
+          [
+           25,
+           "",
+           "b"
+          ],
+          [
+           25,
+           "",
+           "b"
+          ],
+          [
+           25,
+           "",
+           "w"
+          ]
+         ],
+         "top": "100%"
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           25,
+           "25%",
+           "b"
+          ],
+          [
+           25,
+           "25%",
+           "b"
+          ],
+          [
+           25,
+           "25%",
+           "b"
+          ],
+          [
+           25,
+           "25%",
+           "w"
+          ]
+         ],
+         "top": "100%"
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           25,
+           "25%",
+           "b"
+          ],
+          [
+           25,
+           "25%",
+           "b"
+          ],
+          [
+           25,
+           "25%",
+           "b"
+          ],
+          [
+           25,
+           "25%",
+           "w"
+          ]
+         ],
+         "top": "100%",
+         "under": [
+          [
+           0,
+           2,
+           "75%"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           25,
+           "25%",
+           "b"
+          ],
+          [
+           25,
+           "25%",
+           "b"
+          ],
+          [
+           25,
+           "25%",
+           "b"
+          ],
+          [
+           25,
+           "25%",
+           "w"
+          ]
+         ],
+         "top": "100%",
+         "under": [
+          [
+           0,
+           2,
+           "75%"
+          ],
+          [
+           3,
+           3,
+           "25%"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "Shaded: 75%",
+        "Not shaded: 25%"
+       ]
+      }
+     ]
+    }
+   },
+   "materials": "1 paper strip 100 cm long, 1 marker"
+  }
+ }
+}

@@ -91,7 +91,7 @@
       var a = X(start + sg * i) + sg * gap, b = X(start + sg * (i + 1)) - sg * gap, m = (a + b) / 2, top = y - 10 - hopH;
       // the arc ends where the arrowhead's base starts; the tip sits short of the next hop
       body += '<g data-part="hop"><path d="M' + a.toFixed(2) + ' ' + (y - 6) + ' Q' + m.toFixed(2) + ' ' + top.toFixed(2) + ' ' + b.toFixed(2) + ' ' + (y - 12) + '" fill="none" stroke="#C45500" stroke-width="3.5"/>' +
-        '<polygon points="' + (b - 6).toFixed(2) + ',' + (y - 15) + ' ' + (b + 6).toFixed(2) + ',' + (y - 15) + ' ' + b.toFixed(2) + ',' + (y - 4) + '" fill="#C45500"/></g>';
+        '<polygon points="' + jumpHead(a, y - 6, m, top, b, y - 4, 3.5, 0) + '" fill="#C45500"/></g>';
     }
     return svgWrap(W, y + 58, body, 'number line with jumps');
   }
@@ -698,6 +698,14 @@
   // Tim, 4 Dec (choice C): one card, one number line, the start number in the middle, a minus hop (red) and a plus hop
   // (green), and the answer boxes where each hop lands. The boxes sit in the picture: <foreignObject data-slot="i">
   // (meta.slots), which the demo fills with answer box i.
+  // the arrowhead of a jump drawn M x1 y1 Q cx cy x2 y2, sw wide: its tip `over` past the end of the curve, pointing the way the
+  // curve comes in (the same head as lessons/_kit/jump_heads.py)
+  function jumpHead(x1, y1, cx, cy, x2, y2, sw, over) {
+    var L = Math.min(Math.max(Math.min(4.2 * sw, 9 + 2.2 * sw), 9), Math.max(Math.abs(x2 - x1) * .45, 5)), t = 1, dx = 0, dy = 0, d = 0;
+    while (t > .02 && d < L) { t -= .02; var u = 1 - t; dx = x2 - (u * u * x1 + 2 * t * u * cx + t * t * x2); dy = y2 - (u * u * y1 + 2 * t * u * cy + t * t * y2); d = Math.sqrt(dx * dx + dy * dy); }
+    dx /= d || 1; dy /= d || 1; var x = x2 + dx * over, y = y2 + dy * over, p = function (k) { return (x - dx * L + dy * L * k).toFixed(1) + ',' + (y - dy * L - dx * L * k).toFixed(1); };
+    return p(.5) + ' ' + p(-.5) + ' ' + x.toFixed(2) + ',' + y.toFixed(2);
+  }
   var LM_TIERS = [{ d: 1, lo: 2, hi: 9, simple: 1 }, { d: 1, lo: 11, hi: 19, simple: 1 }, { d: 1, lo: 21, hi: 98, simple: 1 },
     { d: 10, lo: 11, hi: 89, simple: 1 }, { d: 10, lo: 101, hi: 989 }, { d: 100, lo: 101, hi: 899 }];
   var LM_RED = '#C62828', LM_GREEN = '#2E7D32';
@@ -706,9 +714,8 @@
       return '<g data-part="' + name + '"><text x="' + ((x + M) / 2) + '" y="36" text-anchor="middle" font-size="30" font-weight="700" fill="' + c + '" ' + F + '>' + t + '</text></g>';
     };
     var hop = function (x, c, name) {
-      var dir = x < M ? 1 : -1; // arrowhead points down at the landing tick
       return '<g data-part="' + name + '" data-from="' + M + '" data-to="' + x + '"><path d="M' + M + ',' + (y - 2) + ' Q' + ((x + M) / 2) + ',' + (y - 104) + ' ' + x + ',' + (y - 4) + '" fill="none" stroke="' + c + '" stroke-width="4.5"/>' +
-        '<polygon points="' + x + ',' + (y - 2) + ' ' + (x + dir * 3 - 9) + ',' + (y - 20) + ' ' + (x + dir * 3 + 9) + ',' + (y - 16) + '" fill="' + c + '"/></g>';
+        '<polygon points="' + jumpHead(M, y - 2, (x + M) / 2, y - 104, x, y - 4, 4.5, 2) + '" fill="' + c + '"/></g>';
     };
     return svgWrap(440, 200,
       '<line x1="12" y1="' + y + '" x2="428" y2="' + y + '" stroke="#222" stroke-width="4"/>' +

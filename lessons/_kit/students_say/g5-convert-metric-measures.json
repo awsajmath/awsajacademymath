@@ -25,6 +25,8 @@
   "7a28795fb1": "I convert 1.5 m / to the *same unit*. | 1.5 m = [150] cm. / 1.5 m = [1,500] mm. / I circle [150 cm] and [1,500 mm].",
   "df1d6a45e3": "× 100 then × 10 / is the [same as] × 1,000. | 1.05 m = [1,050] mm. / [Both] are right.",
   "06729add12": "Big to small: *multiply*. / Small to big: *divide*. | 4 km = [4,000] m. / 900 cm = [9] m.",
-  "4d3a647d3d": "L to mL is *big to small*: / multiply by 1,000. | 4 L = [4,000] mL. / Yousef is [not right]."
+  "4d3a647d3d": "L to mL is *big to small*: / multiply by 1,000. | 4 L = [4,000] mL. / Yousef is [not right].",
+  "72d0ce078e": "*Kilo* means 1,000. / 1 kg = [1,000] g. / 1 L = [1,000] mL. | 1 m = [100] cm. / 1 cm = [10] mm.",
+  "78dbd13cc5": "Big unit to small unit: / I *multiply* by 100. | 4.2 m = [420] cm. / 420 cm is *greater* than 45 cm. / [4.2 m] is greater."
  }
 }

@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "The vertex nearest the line stays nearest the line.",
-   "ask": "Where are the image vertices?",
+   "say": "The line is vertical, so each vertex moves across, not up or down.",
+   "ask": "Which coordinate of A stays the same?",
    "look_for": {
-    "right": "Image vertices (9, 2), (7, 2), (7, 5).",
-    "mistake": "Slides the triangle across without flipping it."
+    "right": "The y-coordinate: (1, 6) and (9, 6).",
+    "mistake": "Says the x-coordinate: mixes up across and up."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "A reflection flips the shape; it does not slide.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which one is the correct reflection?",
    "look_for": {
-    "right": "A. B is a slide, not a flip.",
-    "mistake": "Circles B: that shape only slides."
+    "right": "Majid: A. B is a slide, not a flip.",
+    "mistake": "Hessa: picks the shape that only slides."
    }
   },
   {

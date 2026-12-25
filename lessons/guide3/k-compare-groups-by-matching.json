@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: match, each, enough.", "ask": "What does “match” mean?", "look_for": {"right": "Match means 1 with 1.", "mistake": "Says the spread-out row has more."}},
   {"n": 8, "say": "Let's see a match.", "ask": "Can each bird have a worm?", "look_for": {"right": "Yes", "mistake": "Counts the lines only."}},
   {"n": 9, "say": "Let's match each dog to a bone.", "ask": "Can each dog have a bone?", "look_for": {"right": "No", "mistake": "Circles Yes: does not see the dog left over."}},
-  {"n": 10, "say": "3 lines are drawn.", "ask": "Can each cat have a ball?", "look_for": {"right": "Yes", "mistake": "Draws 2 lines to 1 ball."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Can each cat have a ball?", "look_for": {"right": "Dana: Yes", "mistake": "Yousef: does not draw the last line."}},
   {"n": 11, "say": "Let's draw the lines.", "ask": "Can each child have an apple?", "look_for": {"right": "No (1 child has no apple)", "mistake": "Draws 2 lines to 1 apple."}},
   {"n": 12, "say": "Let's draw a line from each cat.", "ask": "Can each cat have a ball?", "look_for": {"right": "Yes (2 balls are left over)", "mistake": "Circles No because balls are left."}},
   {"n": 13, "say": "The worms are spread out.", "ask": "Can each bird have a worm?", "look_for": {"right": "Yes", "mistake": "Says there are more worms."}},

@@ -172,30 +172,20 @@
   }
  },
  "ido-1": {
-  "goal": "We find: what I do at night.",
+  "goal": "We find: what I do first at night, and then.",
   "steps": [
-   "Look at the picture.",
-   "Point to the moon. It is night.",
-   "Point to the child. Asleep or awake?",
-   "So at night, I go to sleep."
+   "Look at the moon. It is night.",
+   "Look at the first card. What do I do?",
+   "I put on my pajamas. Then what?",
+   "So first I put on my pajamas, then I go to sleep."
   ],
-  "why": "We sleep at night, when it is dark.",
+  "why": "We put on pajamas before we sleep.",
   "say": [
-   "I see the moon.",
-   "At night, I go to sleep."
+   "First I put on my pajamas.",
+   "Then I go to sleep."
   ],
-  "answer": "At night, I go to sleep.",
-  "pic": {
-   "fp": "fmivoo",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 268, 229]},
-    {"k": "own", "crop": [-4, -4, 268, 229], "marks": [["oval", 183, 14, 62, 62]]},
-    {"k": "own", "crop": [-4, -4, 268, 229], "marks": [["oval", 183, 14, 62, 62], ["path", "M62 97h110a14 14 0 0 1 14 14v22a14 14 0 0 1 -14 14h-110a14 14 0 0 1 -14 -14v-22a14 14 0 0 1 14 -14Z", "y"]]},
-    {"k": "own", "crop": [-4, -4, 268, 229], "marks": [["oval", 183, 14, 62, 62], ["path", "M62 97h110a14 14 0 0 1 14 14v22a14 14 0 0 1 -14 14h-110a14 14 0 0 1 -14 -14v-22a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "First I put on my pajamas, then I go to sleep.",
+  "keep": [{"k": "own", "crop": [-8, -8, 554, 360.5], "marks": [["ring", 201.0, -3, 136, 110]]}, {"k": "own", "crop": [-8, -8, 554, 360.5], "marks": [["ring", 3, 121.0, 204, 172.5]]}, {"k": "own", "crop": [-8, -8, 554, 360.5], "marks": [["ring", 331, 121.0, 204, 172.5]]}, {"k": "own", "crop": [-8, -8, 554, 360.5], "marks": [["ring", 3, 121.0, 204, 172.5, "b"], ["ring", 331, 121.0, 204, 172.5, "b"]]}]
  },
  "wedo-0": {
   "goal": "We find: what is day and what is night.",

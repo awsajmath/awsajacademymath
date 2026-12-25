@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Each small line is worth 5.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How much did the heart rate go up?",
    "look_for": {
-    "right": "70 − 60 = 10",
-    "mistake": "Reads 65 for 70: counts small lines as 1."
+    "right": "Hessa: 70 − 60 = 10",
+    "mistake": "Yousef: counts each small line as 1."
    }
   },
   {

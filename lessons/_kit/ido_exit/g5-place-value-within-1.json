@@ -1,0 +1,11 @@
+{
+ "id": "G5_Place_value_within_1",
+ "module": "g5_place_value_within_1",
+ "gap": "The Exit asks students to break apart 0.573 into 3 parts. No I Do breaks a decimal apart.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

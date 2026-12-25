@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: move forward, move backward, front.", "ask": "What does “move forward” mean?", "look_for": {"right": "Move forward means go the way it faces.", "mistake": "Says forward is always to the right."}},
   {"n": 8, "say": "Let's find the front of the car.", "ask": "Forward or backward, and how many squares?", "look_for": {"right": "forward; 3", "mistake": "Writes 4: counts the start square."}},
   {"n": 9, "say": "Let's find the front of the bus.", "ask": "Forward or backward, and how many squares?", "look_for": {"right": "backward; 2", "mistake": "Circles forward: thinks moving right is forward."}},
-  {"n": 10, "say": "The car moves to the left.", "ask": "Forward or backward, and how many squares?", "look_for": {"right": "backward; 2", "mistake": "Says left, not backward."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Forward or backward, and how many squares?", "look_for": {"right": "Majid: backward; 2", "mistake": "Sara: does not look at the front."}},
   {"n": 11, "say": "Let's find the front of the bus.", "ask": "Where does the bus stop?", "look_for": {"right": "a dot in the 3rd square", "mistake": "Draws the dot to the right: thinks forward is right."}},
   {"n": 12, "say": "The car moves backward.", "ask": "Where does the car stop?", "look_for": {"right": "a dot in the 2nd square", "mistake": "Draws the dot to the right: goes the way the car faces."}},
   {"n": 13, "say": "Let's check Amal's idea.", "ask": "Is Amal right?", "look_for": {"right": "False. The bus faces left, so forward is to the left.", "mistake": "Thinks forward is always to the right."}},

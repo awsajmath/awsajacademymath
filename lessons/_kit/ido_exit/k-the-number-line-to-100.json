@@ -1,0 +1,11 @@
+{
+ "id": "K_The_number_line_to_100",
+ "module": "k_the_number_line_to_100",
+ "gap": "The Exit has an arrow on a line with only the 2 end numbers. No I Do reads an arrow.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

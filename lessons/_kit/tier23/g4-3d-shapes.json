@@ -25,6 +25,7 @@
   "df4806fd9a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "4d43b3ecb0": "Choice of 2: show a cube and a sphere. Ask, which one has no corners? Then say true or false.",
   "d045d23a97": "Fewer: do A and B only. Count the vertices, then ask, is it even?",
-  "1e44027bba": "Give the first step: 3 + 3 = 6 triangle edges is written. Student finds the 3 joining edges."
+  "1e44027bba": "Give the first step: 3 + 3 = 6 triangle edges is written. Student finds the 3 joining edges.",
+  "b1839c3e54": "Fewer: count only the faces: 1 square + 4 triangles = 5. Then the vertices: 4 + 1."
  }
 }

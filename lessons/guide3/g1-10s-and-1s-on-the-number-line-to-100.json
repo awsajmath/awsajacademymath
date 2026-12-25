@@ -9,7 +9,7 @@
   {"n": 7, "say": "Read the start and the end, then count on in 1s.", "ask": "From 20 to 30, what is each interval worth?", "look_for": {"right": "1. There are 10 intervals, so each is worth 1.", "mistake": "Says each interval is worth 10."}},
   {"n": 8, "say": "From 20 to 30 there are ten 1s.", "ask": "What number comes after 22?", "look_for": {"right": "23, 24 · 26, 27, 28, 29", "mistake": "Writes 30, 40, counting in 10s."}},
   {"n": 9, "say": "Start at 40 and count on to the arrow.", "ask": "What two 10s is the arrow between?", "look_for": {"right": "Between 40 and 50. It is 47.", "mistake": "Says 48: counts the 40 mark as 1."}},
-  {"n": 10, "say": "Count on from 60 to the arrow.", "ask": "What number is the arrow on?", "look_for": {"right": "64", "mistake": "Writes 46, swapping the digits."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What number is the arrow on?", "look_for": {"right": "Reem: 64", "mistake": "Jassim: swaps the tens and the ones."}},
   {"n": 11, "say": "Find the two 10s, then count on.", "ask": "Is 78 nearer to 70 or 80?", "look_for": {"right": "72 and 78", "mistake": "Writes 73 and 79: counts the 70 mark as 1."}},
   {"n": 12, "say": "Asma says 58, so let's check what each interval is worth.", "ask": "Is each interval worth 10 or 1?", "look_for": {"right": "Asma counted in 10s. Each interval is 1, so the arrow is on 31.", "mistake": "Agrees with Asma and says 58."}},
   {"n": 13, "say": "Look for where the 10 is on this line.", "ask": "What number comes after 49?", "look_for": {"right": "48, 49 · 51, 52, 53, 54", "mistake": "Writes 410 or 59 after 49."}},

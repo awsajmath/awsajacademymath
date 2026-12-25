@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Think about what percent means, then compare.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which sign goes between 41% and 41/100?",
    "look_for": {
-    "right": "41/100. 41% = 41/100 (=).",
-    "mistake": "Writes <: thinks the fraction is bigger."
+    "right": "Omar: 41/100. 41% = 41/100 (=).",
+    "mistake": "Sara: thinks the fraction is bigger."
    }
   },
   {

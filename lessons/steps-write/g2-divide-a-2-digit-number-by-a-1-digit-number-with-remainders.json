@@ -47,21 +47,24 @@
   "answer": "9 ÷ 4 = 2 r 1."
  },
  "ido-1": {
-  "goal": "We find: 25 ÷ 3 = ? r ?",
+  "goal": "We decide: can the remainder be 3? Then we find 16 ÷ 3.",
   "steps": [
-   "Draw a number line from 0 to 25.",
-   "Jump 3 at a time: 3, 6, 9 ... 24.",
-   "The next jump, 27, passes 25. The gap from 24 to 25 is left over.",
-   "So 8 jumps, 1 left over. 25 ÷ 3 = 8 r 1."
+   "We make groups of 3. If 3 are left, they make 1 more group.",
+   "So the remainder cannot be 3. Circle No.",
+   "Jump in 3s from 0: 3, 6, 9, 12, 15. That is 5 jumps.",
+   "From 15 to 16 is 1. 1 is left.",
+   "So 16 ÷ 3 = 5 r 1."
   ],
-  "why": "Each jump is a group of 3. The gap at the end is the remainder.",
+  "why": "The remainder is always less than the number we divide by. 1 is less than 3.",
   "say": [
-   "Jump 3 at a time.",
-   "Stop before you pass 25.",
-   "Count the jumps.",
-   "25 ÷ 3 = 8 r 1."
+   "3 left makes 1 more group.",
+   "The remainder is less than 3.",
+   "16 ÷ 3 = 5 r 1."
   ],
-  "answer": "25 ÷ 3 = 8 r 1."
+  "answer": "No. 16 ÷ 3 = 5 r 1.",
+  "keep": [[{"k": "grp", "n": 1, "each": 3, "as": "dot", "names": ["1 more group"]}], {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]]]]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": 1, "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"]]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": 1, "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 16, "1"]], "ring": [16]}, [{"k": "grp", "n": 5, "each": 3, "as": "dot", "left": 1}, {"k": "eq", "rows": ["16 ÷ 3 = 5 r 1"]}]],
+  "ask": "Can 16 ÷ 3 have a remainder of 3? {Yes|*No} // 16 ÷ 3 = [5] r [1]",
+  "pic": {"first": true, "make": [["Take 16 counters. Make groups of 3.", {"k": "grp", "n": 4, "each": 3, "as": "dot", "left": 4}], ["Are 3 or more left? Then make 1 more group.", {"k": "grp", "n": 5, "each": 3, "as": "dot", "left": 1}], ["Count the groups. Count what is left.", {"k": "grp", "n": 5, "each": 3, "as": "dot", "left": 1, "names": ["1", "2", "3", "4", "?"]}]], "see": [["Start at 0. Jump on 3 each time.", {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": 1, "jumps": [[0, 3, "+3"], [3, 6, "+3"]]}], ["Keep going. Stop before you pass 16.", {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": 1, "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"]]}], ["So look at the gap. How many are left?", {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": 1, "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 16, "?"]]}]]}
  },
  "ido-2": {
   "goal": "We find: 47 ÷ 4 = ? r ?",
