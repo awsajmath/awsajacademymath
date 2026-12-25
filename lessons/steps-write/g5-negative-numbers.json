@@ -270,7 +270,7 @@
   "steps": [
    "Read the story two times.",
    "Circle 3 and 5.",
-   "Start at 3 on the lift line. Down means go down the line.",
+   "Start at 3 on the elevator line. Down means go down the line.",
    "Jump down to 0 first: 3 jumps of 1 floor.",
    "5 is 3 and 2. Jump down 2 more, 1 at a time, below 0.",
    "So −1, −2. The elevator is on floor −2."
@@ -282,7 +282,7 @@
    "The elevator is on floor −2."
   ],
   "answer": "floor −2",
-  "keep": [{"k": "story", "nums": ["lift"], "q": "Which floor is it on now?"}, {"k": "story", "nums": ["floor 3", "down 5"], "q": "Which floor is it on now?"}, {"k": "line", "lo": -4, "hi": 5, "vert": true, "pts": [[3, "start", "r"]], "jumps": []}, {"k": "line", "lo": -4, "hi": 5, "vert": true, "pts": [[3, "start", "r"]], "jumps": [[3, 2, "1"], [2, 1, "2"], [1, 0, "3"]]}, {"k": "line", "lo": -4, "hi": 5, "vert": true, "pts": [[3, "start", "r"]], "jumps": [[3, 2, "1"], [2, 1, "2"], [1, 0, "3"], [0, -1, "4"], [-1, -2, "5"]], "ask": [-2]}, [{"k": "line", "lo": -4, "hi": 5, "vert": true, "pts": [[3, "start", "r"], [-2, "", "b"]], "jumps": [[3, 2, "1"], [2, 1, "2"], [1, 0, "3"], [0, -1, "4"], [-1, -2, "5"]]}, {"k": "eq", "rows": ["3 − 5 = −2", "floor −2"]}]],
+  "keep": [{"k": "story", "nums": ["elevator"], "q": "Which floor is it on now?"}, {"k": "story", "nums": ["floor 3", "down 5"], "q": "Which floor is it on now?"}, {"k": "line", "lo": -4, "hi": 5, "vert": true, "pts": [[3, "start", "r"]], "jumps": []}, {"k": "line", "lo": -4, "hi": 5, "vert": true, "pts": [[3, "start", "r"]], "jumps": [[3, 2, "1"], [2, 1, "2"], [1, 0, "3"]]}, {"k": "line", "lo": -4, "hi": 5, "vert": true, "pts": [[3, "start", "r"]], "jumps": [[3, 2, "1"], [2, 1, "2"], [1, 0, "3"], [0, -1, "4"], [-1, -2, "5"]], "ask": [-2]}, [{"k": "line", "lo": -4, "hi": 5, "vert": true, "pts": [[3, "start", "r"], [-2, "", "b"]], "jumps": [[3, 2, "1"], [2, 1, "2"], [1, 0, "3"], [0, -1, "4"], [-1, -2, "5"]]}, {"k": "eq", "rows": ["3 − 5 = −2", "floor −2"]}]],
   "seePics": [-1, -1, -1, -1, -1, {"k": "line", "lo": -4, "hi": 5, "vert": true, "pts": [[3, "start", "r"]], "jumps": [[3, 2, "1"], [2, 1, "2"], [1, 0, "3"], [0, -1, "4"], [-1, -2, "5"]], "ask": [-2]}, {"k": "eq", "rows": ["floor: ?"]}]
  },
  "youdo-5": {

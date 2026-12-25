@@ -411,8 +411,8 @@
    "fp": "93a5ms",
    "make": [
     ["Put a ruler, a balance and a pitcher on the table. What does each one measure?", {"k": "gk", "p": [["ruler", 10, {"u": "cm"}], ["row", ["bal", "", "", 0], ["jug", 10, 1, 0, {"u": "", "l": 20}]]]}],
-    ["The ruler is for length. The balance is for mass. The pitcher is for capacity.", [{"k": "gk", "p": [["ruler", 10, {"u": "cm"}], ["row", ["bal", "", "", 0], ["jug", 10, 1, 0, {"u": "", "l": 20}]]]}, {"k": "cards", "items": [["ruler", "how long"], ["balance", "how heavy"], ["jug", "how much it holds"]], "w": 3}]],
-    ["Make 9 unit cards. Take one card at a time. Which tool does it go with?", [{"k": "cards", "items": [["ruler", "length"], ["balance", "mass"], ["jug", "capacity"]]}, {"k": "cards", "items": ["mm", "g", "L", "km", "kg", "mL", "cm", "t", "m"], "w": 9}]]
+    ["The ruler is for length. The balance is for mass. The pitcher is for capacity.", [{"k": "gk", "p": [["ruler", 10, {"u": "cm"}], ["row", ["bal", "", "", 0], ["jug", 10, 1, 0, {"u": "", "l": 20}]]]}, {"k": "cards", "items": [["ruler", "how long"], ["balance", "how heavy"], ["pitcher", "how much it holds"]], "w": 3}]],
+    ["Make 9 unit cards. Take one card at a time. Which tool does it go with?", [{"k": "cards", "items": [["ruler", "length"], ["balance", "mass"], ["pitcher", "capacity"]]}, {"k": "cards", "items": ["mm", "g", "L", "km", "kg", "mL", "cm", "t", "m"], "w": 9}]]
    ],
    "see": [
     ["Look at the 3 columns. We put 9 units in them.", [{"k": "own", "marks": [], "h": 150}, {"k": "cards", "items": ["mm", "g", "L", "km", "kg", "mL", "cm", "t", "m"], "w": 9}]],

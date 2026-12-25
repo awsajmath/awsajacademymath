@@ -103,7 +103,7 @@ L["guide"] = guide(
     ido_watch=["<b>Misses a side:</b> “Start at one vertex. Check off each side.”", "<b>Adds 3 + 8:</b> “How many sides of 3 cm are there?”"],
     talk="Partner A says “regular” or “irregular” and why; partner B chooses add or multiply. Swap.",
     wedo_watch=["<b>Rectangle 8 + 3 = 11:</b> “A rectangle has 4 sides: 8 + 3 + 8 + 3.”", "<b>90 × 5:</b> “We know the whole; split it into 5 equal parts.”"],
-    stuck="Write each side length on its side and check off it as you add. Draw the bar for the perimeter.",
+    stuck="Write each side length on its side and check it off as you add. Draw the bar for the perimeter.",
     indep="Check every student's first ★ problem within 2 minutes. Grid paper for the ★★★ problems. Read each question aloud.",
     skip="Protect: add all sides, then regular side × sides. Leave the joined squares and the 3-sides octagon until these are secure.",
     exits=["Regular pentagon, 5 cm: 5 × 5 = 25 cm.", "Triangle 6, 10, 8: 24 cm."],

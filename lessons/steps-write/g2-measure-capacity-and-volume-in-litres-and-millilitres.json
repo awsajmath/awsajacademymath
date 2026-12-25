@@ -364,7 +364,7 @@
   ],
   "answer": "The pitcher is shaded up to the 600 mL mark, the 3rd mark.",
   "pic": {
-   "fp": "wr50nr",
+   "fp": "wnndxx",
    "make": [
     ["Take a pitcher. Pour in 200 mL of water. It goes up to the first mark.", {"k": "own", "marks": [["fill", 138, 269.2, 150, 54.80000000000001, "b"]]}],
     ["Pour in 200 mL more. Now there are 400 mL.", {"k": "own", "marks": [["fill", 138, 214.4, 150, 109.6, "b"]]}],
@@ -400,7 +400,7 @@
   ],
   "answer": "The pitcher is shaded up to the 750 mL mark, the 3rd mark.",
   "pic": {
-   "fp": "wryad9",
+   "fp": "wognnf",
    "make": [
     ["Take a pitcher. Pour in 250 mL of water. It goes up to the first mark.", {"k": "own", "marks": [["fill", 138, 255.5, 150, 68.5, "b"]]}],
     ["Pour in 250 mL more. Now there are 500 mL.", {"k": "own", "marks": [["fill", 138, 187, 150, 137, "b"]]}],
@@ -436,7 +436,7 @@
   ],
   "answer": "A has 700 mL. B has 1 L 200 mL. Circle B: 1 L is 1,000 mL, and that is more than 700 mL.",
   "pic": {
-   "fp": "mw478h",
+   "fp": "1bghx07",
    "make": [
     ["Fill 2 pitchers as in the picture. The top of pitcher A is 1 L. The top of pitcher B is 2 L.", {"k": "own", "marks": [["ring", 82, 33, 56, 34], ["ring", 454, 33, 56, 34]]}],
     ["Take 2 tall pitchers of the same size. Pour the water from A into one.", {"k": "jug", "jugs": [{"max": 2000, "step": 100, "lab": 500, "lev": 700, "unit": "mL", "t": "water from A"}, {"max": 2000, "step": 100, "lab": 500, "lev": 0, "unit": "mL", "t": "empty"}]}],
@@ -472,7 +472,7 @@
    "Shade up to 800 mL."
   ],
   "answer": "The pitcher is shaded up to the 800 mL mark, the 4th mark.",
-  "pic": {"fp": "wsjus9", "make": [["Take a pitcher. Pour in 200 mL of water. It goes up to the first mark.", {"k": "own", "marks": [["fill", 138, 269.2, 150, 54.8, "b"]]}], ["Pour in 200 mL two more times. Now there are 600 mL.", {"k": "own", "marks": [["fill", 138, 159.6, 150, 164.4, "b"]]}], ["Pour in 200 mL more. Which mark will the water go up to?", {"k": "own", "marks": [["fill", 138, 159.6, 150, 164.4, "b"], ["arrow", 225, 150.2, 225, 113.2, "r"], ["t", 260, 132.2, "+200", "r", 18]]}]], "see": [["Look at the pitcher. The top mark is 1 L. That is 1,000 mL.", {"k": "own", "marks": [["ring", 70, 34, 66, 32]]}], ["There are 5 equal spaces from the bottom to 1 L. Each space is 200 mL.", {"k": "own", "marks": [["t", 238, 296.6, "200", "n", 28], ["t", 238, 241.8, "200", "n", 28], ["t", 238, 187.0, "200", "n", 28], ["t", 238, 132.2, "200", "n", 28], ["t", 238, 77.4, "200", "n", 28]]}], ["Start at the bottom. Count up in 200s: 200, 400, 600.", {"k": "own", "marks": [["arrow", 225, 321.0, 225, 273.2, "r"], ["t", 256, 296.6, "+200", "r", 18], ["arrow", 225, 266.2, 225, 218.4, "r"], ["t", 256, 241.8, "+200", "r", 18], ["arrow", 225, 211.4, 225, 163.6, "r"], ["t", 256, 187.0, "+200", "r", 18]]}], ["So count one more space. Shade the pitcher from the bottom up to that mark.", {"k": "own", "marks": [["arrow", 225, 321.0, 225, 273.2, "r"], ["t", 256, 296.6, "+200", "r", 18], ["arrow", 225, 266.2, 225, 218.4, "r"], ["t", 256, 241.8, "+200", "r", 18], ["arrow", 225, 211.4, 225, 163.6, "r"], ["t", 256, 187.0, "+200", "r", 18], ["t", 240, 132.2, "?", "r", 26]]}]], "write": [{"k": "own", "marks": [["ring", 70, 34, 66, 32], ["t", 238, 296.6, "1", "n", 28], ["t", 238, 241.8, "2", "n", 28], ["t", 238, 187.0, "3", "n", 28], ["t", 238, 132.2, "4", "n", 28], ["t", 238, 77.4, "5", "n", 28]]}, {"k": "own", "marks": [["t", 238, 296.6, "200", "n", 28], ["t", 238, 241.8, "200", "n", 28], ["t", 238, 187.0, "200", "n", 28], ["t", 238, 132.2, "200", "n", 28], ["t", 238, 77.4, "200", "n", 28]]}, {"k": "own", "marks": [["arrow", 225, 321.0, 225, 273.2, "r"], ["t", 256, 296.6, "+200", "r", 18], ["arrow", 225, 266.2, 225, 218.4, "r"], ["t", 256, 241.8, "+200", "r", 18], ["arrow", 225, 211.4, 225, 163.6, "r"], ["t", 256, 187.0, "+200", "r", 18], ["t", 240, 132.2, "?", "r", 26]]}, {"k": "own", "marks": [["fill", 140, 104.8, 146, 219.2, "b"], ["line", 140, 104.8, 286, 104.8, "b"], ["arrow", 225, 321.0, 225, 273.2, "r"], ["t", 256, 296.6, "+200", "r", 18], ["arrow", 225, 266.2, 225, 218.4, "r"], ["t", 256, 241.8, "+200", "r", 18], ["arrow", 225, 211.4, 225, 163.6, "r"], ["t", 256, 187.0, "+200", "r", 18], ["arrow", 225, 156.6, 225, 108.8, "r"], ["t", 256, 132.2, "+200", "r", 18], ["t", 231, 82.8, "800 mL", "b", 28]]}]}
+  "pic": {"fp": "wp282f", "make": [["Take a pitcher. Pour in 200 mL of water. It goes up to the first mark.", {"k": "own", "marks": [["fill", 138, 269.2, 150, 54.8, "b"]]}], ["Pour in 200 mL two more times. Now there are 600 mL.", {"k": "own", "marks": [["fill", 138, 159.6, 150, 164.4, "b"]]}], ["Pour in 200 mL more. Which mark will the water go up to?", {"k": "own", "marks": [["fill", 138, 159.6, 150, 164.4, "b"], ["arrow", 225, 150.2, 225, 113.2, "r"], ["t", 260, 132.2, "+200", "r", 18]]}]], "see": [["Look at the pitcher. The top mark is 1 L. That is 1,000 mL.", {"k": "own", "marks": [["ring", 70, 34, 66, 32]]}], ["There are 5 equal spaces from the bottom to 1 L. Each space is 200 mL.", {"k": "own", "marks": [["t", 238, 296.6, "200", "n", 28], ["t", 238, 241.8, "200", "n", 28], ["t", 238, 187.0, "200", "n", 28], ["t", 238, 132.2, "200", "n", 28], ["t", 238, 77.4, "200", "n", 28]]}], ["Start at the bottom. Count up in 200s: 200, 400, 600.", {"k": "own", "marks": [["arrow", 225, 321.0, 225, 273.2, "r"], ["t", 256, 296.6, "+200", "r", 18], ["arrow", 225, 266.2, 225, 218.4, "r"], ["t", 256, 241.8, "+200", "r", 18], ["arrow", 225, 211.4, 225, 163.6, "r"], ["t", 256, 187.0, "+200", "r", 18]]}], ["So count one more space. Shade the pitcher from the bottom up to that mark.", {"k": "own", "marks": [["arrow", 225, 321.0, 225, 273.2, "r"], ["t", 256, 296.6, "+200", "r", 18], ["arrow", 225, 266.2, 225, 218.4, "r"], ["t", 256, 241.8, "+200", "r", 18], ["arrow", 225, 211.4, 225, 163.6, "r"], ["t", 256, 187.0, "+200", "r", 18], ["t", 240, 132.2, "?", "r", 26]]}]], "write": [{"k": "own", "marks": [["ring", 70, 34, 66, 32], ["t", 238, 296.6, "1", "n", 28], ["t", 238, 241.8, "2", "n", 28], ["t", 238, 187.0, "3", "n", 28], ["t", 238, 132.2, "4", "n", 28], ["t", 238, 77.4, "5", "n", 28]]}, {"k": "own", "marks": [["t", 238, 296.6, "200", "n", 28], ["t", 238, 241.8, "200", "n", 28], ["t", 238, 187.0, "200", "n", 28], ["t", 238, 132.2, "200", "n", 28], ["t", 238, 77.4, "200", "n", 28]]}, {"k": "own", "marks": [["arrow", 225, 321.0, 225, 273.2, "r"], ["t", 256, 296.6, "+200", "r", 18], ["arrow", 225, 266.2, 225, 218.4, "r"], ["t", 256, 241.8, "+200", "r", 18], ["arrow", 225, 211.4, 225, 163.6, "r"], ["t", 256, 187.0, "+200", "r", 18], ["t", 240, 132.2, "?", "r", 26]]}, {"k": "own", "marks": [["fill", 140, 104.8, 146, 219.2, "b"], ["line", 140, 104.8, 286, 104.8, "b"], ["arrow", 225, 321.0, 225, 273.2, "r"], ["t", 256, 296.6, "+200", "r", 18], ["arrow", 225, 266.2, 225, 218.4, "r"], ["t", 256, 241.8, "+200", "r", 18], ["arrow", 225, 211.4, 225, 163.6, "r"], ["t", 256, 187.0, "+200", "r", 18], ["arrow", 225, 156.6, 225, 108.8, "r"], ["t", 256, 132.2, "+200", "r", 18], ["t", 231, 82.8, "800 mL", "b", 28]]}]}
  },
  "youdo-9": {
   "goal": "We decide: is 900 mL more than 2 L?",

@@ -104,7 +104,7 @@
   ],
   "answer": "The capacity of the pitcher is 4 cups.",
   "pic": {
-   "fp": "p3oe3d",
+   "fp": "1xhpny6",
    "make": [
     ["Fill 1 cup to the top. The pitcher is empty.", {"k": "own", "marks": [["fill", 12, 25, 106, 133, "w"], ["fill", 361, -20, 732, 234, "w"], ["fill", 206, -20, 44, 234, "w"], ["line", 257, 98, 339, 98, "r"]]}],
     ["Pour it into the pitcher. Put down 1 cube.", {"k": "own", "marks": [["fill", 12, 25, 106, 99.75, "w"], ["fill", 191, -20, 732, 234, "w"], ["fill", 246, 63.0, 48, 48, "y"], ["fill", 246, 63.0, 48, 48, "y"], ["path", "M246,63.0 h48 v48 h-48 Z", "k"]]}],
@@ -296,7 +296,7 @@
   ],
   "answer": "False. The cups are not full.",
   "pic": {
-   "fp": "1utmabv",
+   "fp": "1y7797o",
    "make": [
     ["Fill 1 cup to the top.", {"k": "own", "crop": [252, 78, 226, 90], "marks": [["fill", 370, 78, 110, 86, "w"], ["fill", 268, 98, 60, 56, "w"], ["fill", 268, 98, 60, 56, "b"], ["fill", 268, 98, 60, 56, "b"], ["line", 257, 98, 339, 98, "r"]]}],
     ["Fill 1 cup only half way.", {"k": "own", "crop": [252, 78, 226, 90], "marks": [["fill", 268, 98, 60, 56, "w"], ["fill", 268, 98, 60, 56, "b"], ["fill", 268, 98, 60, 56, "b"], ["line", 257, 98, 339, 98, "r"], ["line", 375, 98, 457, 98, "r"]]}],
@@ -392,7 +392,7 @@
   ],
   "answer": "8 cups fill 2 pitchers.",
   "pic": {
-   "fp": "cxz49e",
+   "fp": "1ynpxgg",
    "make": [
     ["Put 4 full cups by 1 pitcher.", {"k": "own", "h": 170, "marks": [["t", 58.1, 81.15, "1", "k", 26]]}],
     ["Get pitcher 2. Put 4 more cups by it.", [{"k": "own", "h": 170, "marks": [["t", 58.1, 81.15, "1", "k", 26]]}, {"k": "own", "h": 170, "marks": [["t", 58.1, 81.15, "2", "k", 26]]}]],

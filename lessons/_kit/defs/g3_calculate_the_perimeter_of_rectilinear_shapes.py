@@ -92,7 +92,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1Sr9UsmRT874it1LxwVyDqYK5ouoV0
 L["guide"] = guide(
     one="The perimeter is the total distance all the way around a shape, so we find any missing sides first and then add every side once: “Perimeter is the distance around. I add all the sides.”",
     dnm="every side counts, even when it has no number: find it first (opposite sides, part and whole). Check off each side as you add it, go around in order, and write the unit.",
-    model="A labeled shape: trace the outline with a finger, write each length on its side, check off it as you add.",
+    model="A labeled shape: trace the outline with a finger, write each length on its side, check it off as you add.",
     avoid="Teaching (length + width) × 2 as a rule before students can add all the sides; mixing perimeter with area (squares inside).",
     strands=["multiply (fluency)", "time to the minute (last month)", "add 3-digit numbers (last term)", "place value (last week)"],
     checks=["8 + 5 + 8 + 5 = 26.", "Perimeter is the distance around.", "Finds a missing side (10 − 7)."],

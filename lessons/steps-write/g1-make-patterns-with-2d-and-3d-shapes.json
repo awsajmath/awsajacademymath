@@ -65,7 +65,7 @@
   ],
   "answer": "cone",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own"}, {"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, [{"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, {"k": "gk", "p": [["trk", ["7 ?", "8 ?", "9 ?", "10 ?"], {}]]}], [{"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, {"k": "gk", "p": [["row", ["sol", "cone", "7"], ["sol", "cuboid", "8"], ["sol", "pyramid", "9"], ["trk", ["?"], {}]]]}], [{"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, {"k": "gk", "p": [["row", ["sol", "cone", "7"], ["sol", "cuboid", "8"], ["sol", "pyramid", "9"], ["sol", "cone", "10"]]]}, {"k": "gk", "p": [["opt", [["cone", "now"], "cuboid", "pyramid"], {"per": 4}]]}]]
+  "keep": [{"k": "own"}, {"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, [{"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, {"k": "gk", "p": [["trk", ["7 ?", "8 ?", "9 ?", "10 ?"], {}]]}], [{"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, {"k": "gk", "p": [["row", ["sol", "cone", "7"], ["sol", "cuboid", "8"], ["sol", "pyramid", "9"], ["trk", ["?"], {}]]]}], [{"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, {"k": "gk", "p": [["row", ["sol", "cone", "7"], ["sol", "cuboid", "8"], ["sol", "pyramid", "9"], ["sol", "cone", "10"]]]}, {"k": "gk", "p": [["opt", [["cone", "now"], "rectangular prism", "pyramid"], {"per": 4}]]}]]
  },
  "ido-1": {
   "goal": "We find: the next shape in the pattern.",
@@ -83,7 +83,7 @@
   ],
   "answer": "rectangular prism",
   "note": "The shapes are only in the card's picture; they are taken from the key and guide.",
-  "keep": [0, 1, 2, [{"k": "own", "marks": [["fill", 594, 8, 75, 75, "w"], ["path", "M661.6 65.5L661.6 41.4L647.1 51.6L647.1 75.7Z", "b"], ["path", "M598.4 66.0L647.1 75.7L647.1 51.6L598.4 41.9Z", "b"], ["path", "M612.9 31.7L661.6 41.4L647.1 51.6L598.4 41.9Z", "b"]]}, {"k": "gk", "p": [["opt", [["cone", "dim"], ["cuboid", "now"], ["pyramid", "dim"]]]]}]]
+  "keep": [0, 1, 2, [{"k": "own", "marks": [["fill", 594, 8, 75, 75, "w"], ["path", "M661.6 65.5L661.6 41.4L647.1 51.6L647.1 75.7Z", "b"], ["path", "M598.4 66.0L647.1 75.7L647.1 51.6L598.4 41.9Z", "b"], ["path", "M612.9 31.7L661.6 41.4L647.1 51.6L598.4 41.9Z", "b"]]}, {"k": "gk", "p": [["opt", [["cone", "dim"], ["rectangular prism", "now"], ["pyramid", "dim"]]]]}]]
  },
  "wedo-1": {
   "goal": "We find: the next 2 shapes in the pattern.",

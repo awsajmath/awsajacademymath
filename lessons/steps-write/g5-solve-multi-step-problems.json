@@ -381,18 +381,18 @@
   ],
   "answer": "There are 35 spare seats.",
   "pic": {
-   "fp": "1o14gkz",
+   "fp": "139pf8h",
    "make": [
     ["Put down 6 cards of 55 seats for the 6 buses. 6 × 55 = ?", {"k": "cards", "items": ["55", "55", "55", "55", "55", "55"], "w": 6}],
     ["6 × 55 = 330. Now put down 8 cards of 17 seats for the 8 vans. 8 × 17 = ?", {"k": "cards", "items": ["17", "17", "17", "17", "17", "17", "17", "17"], "w": 8}],
-    ["8 × 17 = 136. Put all the seats in 1 row. 330 + 136 = ?", {"k": "bar", "rows": [{"parts": [[330, "330 bus seats", "o"], [136, "136", "g"]], "top": "? seats", "under": [[1, 1, "minibuses"]]}]}],
+    ["8 × 17 = 136. Put all the seats in 1 row. 330 + 136 = ?", {"k": "bar", "rows": [{"parts": [[330, "330 bus seats", "o"], [136, "136", "g"]], "top": "? seats", "under": [[1, 1, "vans"]]}]}],
     ["330 + 136 = 466. Seat the 431 people. Which seats are spare?", {"k": "bar", "rows": [{"parts": [[431, "431 people", "b"], [35, "?", "w", "d"]], "top": "466 seats"}]}]
    ],
    "see": [
     ["Read the story two times. Circle the 5 numbers. What do we find?", {"k": "story", "nums": ["55 seats", "17 seats", "6 buses", "8 vans", "431 people"], "q": "How many spare seats?"}],
     ["Step 1: bus seats. Draw 6 groups of 55. 55 × 6 = ?", [{"k": "own", "marks": [["t", 116.8, 53, "55 × 6 = ?", "r", 20]], "crop": [0, 18, 412, 68], "h": 100}, {"k": "bar", "rows": [{"lab": "buses", "n": [6, 55, "55", "o"], "top": "? seats"}]}]],
     ["55 × 6 = 330. Step 2: van seats. Draw 8 groups of 17. 17 × 8 = ?", [{"k": "own", "marks": [["t", 116.8, 53, "55 × 6 = 330", "b", 20], ["t", 333.3, 53, "17 × 8 = ?", "r", 20]], "crop": [0, 18, 412, 68], "h": 100}, {"k": "bar", "rows": [{"lab": "buses", "n": [6, 55, "55", "o"], "top": "330 seats"}, {"lab": "vans", "n": [8, 17, "17", "g"], "top": "? seats"}]}]],
-    ["17 × 8 = 136. Step 3: put all the seats together. 330 + 136 = ?", [{"k": "own", "marks": [["t", 116.8, 147, "330 + 136 = ?", "r", 20]], "crop": [0, 112, 412, 68], "h": 100}, {"k": "bar", "rows": [{"parts": [[330, "330", "o"], [136, "136", "g"]], "top": "? seats", "under": [[0, 0, "coaches"], [1, 1, "minibuses"]]}]}]],
+    ["17 × 8 = 136. Step 3: put all the seats together. 330 + 136 = ?", [{"k": "own", "marks": [["t", 116.8, 147, "330 + 136 = ?", "r", 20]], "crop": [0, 112, 412, 68], "h": 100}, {"k": "bar", "rows": [{"parts": [[330, "330", "o"], [136, "136", "g"]], "top": "? seats", "under": [[0, 0, "buses"], [1, 1, "vans"]]}]}]],
     ["330 + 136 = 466. 431 people sit down. The other seats are spare.", [{"k": "own", "marks": [["t", 116.8, 147, "330 + 136 = 466", "b", 20], ["t", 333.3, 147, "466 − 431 = ?", "r", 20]], "crop": [0, 112, 412, 68], "h": 100}, {"k": "bar", "rows": [{"parts": [[431, "431 people", "b"], [35, "?", "w", "d"]], "top": "466 seats"}]}]],
     ["So take 431 from 466. Write how many seats are spare.", [{"k": "own", "marks": [["t", 116.8, 147, "330 + 136 = 466", "b", 20], ["t", 333.3, 147, "466 − 431 = ?", "r", 20]], "crop": [0, 112, 412, 68], "h": 100}, {"k": "bar", "rows": [{"parts": [[431, "431 people", "b", "x"], [35, "?", "w", "d"]], "top": "466 seats"}]}]]
    ]

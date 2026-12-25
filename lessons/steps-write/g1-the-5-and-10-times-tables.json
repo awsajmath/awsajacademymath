@@ -375,7 +375,7 @@
   ],
   "answer": "35: 5s only. 80: both. 65: 5s only. No number is in the 10s only.",
   "pic": {
-   "fp": "1hlq58z",
+   "fp": "1ndh6tq",
    "make": [
     ["Shade the 5s on a hundred square.", {"k": "sq100", "nums": true, "shade": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100]}],
     ["Ring the 10s. Are the rings on shaded squares?", {"k": "sq100", "nums": true, "shade": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100], "ring": [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]}],

@@ -473,7 +473,7 @@
   ],
   "answer": "The next number is 12.",
   "pic": {
-   "fp": "8vsulb",
+   "fp": "dlb9l6",
    "see": [
     ["Point to 15, 14, 13. Say them.", {"k": "own", "crop": [0, -46, 232, 112]}],
     ["Look at 15 and 14. Is 14 more or less?", {"k": "own", "crop": [0, -46, 232, 112], "marks": [["path", "M36,0 Q60.0,-26 83,-2 M74,-3.5 L83,-1.5 L81.5,-11", "g"], ["t", 60.0, -28, "?", "b", 22]]}],

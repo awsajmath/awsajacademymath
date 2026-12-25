@@ -341,7 +341,7 @@
   ],
   "answer": "9:15 + 25 minutes is 9:40.",
   "pic": {
-   "fp": "gcmlyu",
+   "fp": "n4fp6u",
    "see": [
     ["Start at 9:15. The minute hand is on the 3.", {"k": "clock", "times": ["9:15"]}],
     ["25 minutes is 10 + 10 + 5. Jump 10 to 9:25. Jump 10 to 9:35.", {"k": "open", "stops": ["9:15", "9:25", "9:35", "?"], "at": [0, 10, 20, 25], "jumps": [[0, 1, "10 min"], [1, 2, "10 min"]]}],

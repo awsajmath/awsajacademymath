@@ -371,7 +371,7 @@
   ],
   "answer": "False. This counter faces down, so forward is down.",
   "pic": {
-   "fp": "7ji0mv",
+   "fp": "emtyfo",
    "make": [
     ["Put a counter on a grid. Its arrow shows the way it faces.", {"k": "own"}],
     ["Turn it to face up. Forward is the way the arrow points.", {"k": "own", "marks": [["fill", 71, 71, 58, 58, "w"], ["path", "M74.4 100A25.6 25.6 0 1 1 125.6 100A25.6 25.6 0 1 1 74.4 100Z", "n"], ["arrow", 100, 118, 100, 80, "r"], ["t", 100, 36, "forward", "b", 19]]}],
@@ -401,7 +401,7 @@
   ],
   "answer": "b) down",
   "pic": {
-   "fp": "6o8ewd",
+   "fp": "2o8rqt",
    "make": [
     ["Put a counter on a grid. Its arrow shows the way it faces.", {"k": "own"}],
     ["Practice: turn it to face right. Forward is this way.", {"k": "own", "marks": [["fill", 135, 71, 58, 58, "w"], ["path", "M138.4 100A25.6 25.6 0 1 1 189.6 100A25.6 25.6 0 1 1 138.4 100Z", "n"], ["arrow", 146, 100, 184, 100, "r"], ["arrow", 200, 100, 250, 100, "b"]]}],

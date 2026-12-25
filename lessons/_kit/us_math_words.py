@@ -57,9 +57,11 @@ FIRST = [(rx(L + p), n) for p, n in [
     (r'(vertically opposite)(\*?) (angles?)\b', lambda m: case(m[1], 'vertical') + m[2] + ' ' + m[3]),
     (r'(angle) vertically opposite (?=\d)', lambda m: m[1] + ' vertical to '),
     (r'(tick) to tick' + R, lambda m: case(m[1], 'tick mark') + ' to tick mark'),
+    (r'(lift) line' + R, lambda m: case(m[1], 'elevator') + ' line'),
     (r'(square mark: )right-angled', lambda m: m[1] + 'right angle'),
     (r'(partition) tree', lambda m: case(m[1], 'break-apart') + ' tree'),
     (r'(divide) a partition that came', lambda m: m[1] + ' parts that came'),
+    (r'([Uu]se the) partition to work out', lambda m: m[1] + ' parts to work out'),
     (r'(an exchange) partition' + R, lambda m: 'parts from an exchange'),
     (r'((?:we check|correct|the other) )partitions', lambda m: m[1] + 'ways to break apart'),
     (r'(is|are) (\*?)(vertically opposite)(\*?) (?=(?:to )?(?:\d|[a-z]\b|\[))', lambda m: f'{m[1]} {m[2]}vertical to{m[4]} '),
@@ -67,7 +69,7 @@ FIRST = [(rx(L + p), n) for p, n in [
     (r'(a|1|one) dice' + R, lambda m: m[1] + ' die'),
     (r'(an?) imperial' + R, lambda m: ('A' if m[1][0] == 'A' else 'a') + ' customary'),
     (r'(imperial)' + R, lambda m: case(m[1], 'customary')),
-    (r'(a|the) lift(?= (?:starts|goes|is|at|to|from|up|down|in)\b|[.,?”"<])', lambda m: ('an' if m[1].lower() == 'a' else m[1]) + ' elevator'),
+    (r'(a|the) lift(?= (?:starts|goes|is|at|to|from|up|down|in)\b|[.,?”"<])', lambda m: (m[1] + 'n' if m[1] in 'aA' else m[1]) + ' elevator'),
     (r'(a|A) rubber(?! band)' + R, lambda m: m[1] + 'n eraser')]]
 NOUN = rx(L + r'(?<!partner )(?<!student )(?<!child )(?<!person )((?:(?:usual|new|one|both|every|either|exchange|only|flexible|first|last|other|\d-part|standard|non-standard|good|best|different|easy|new|second|equal|complete|decimal|two-part|unbundled|many|two|three|\d+|which|the|a|this|each|\w+[’\']s) )+)(partitions?)' + R + r'(?! (?:into|\d))')
 PRON = rx(L + r'(partition)(s?) (it|them|each|both)' + R)
@@ -81,6 +83,7 @@ TICK = [
     (rx(L + r'(ticking)' + R), lambda m: case(m[1], 'checking off')),
     (rx(L + r'(ticked)' + R), lambda m: case(m[1], 'checked')),
     (rx(L + r'(ticks)' + R), lambda m: case(m[1], 'checks')),
+    (rx(L + r'(tick) (it|them)' + R), lambda m: case(m[1], 'check') + f' {m[2]} off'),
     (rx(L + r'(tick) off' + R), lambda m: case(m[1], 'check off')),
     (rx(L + r'(tick)' + OFF), lambda m: case(m[1], 'check off')),
     (rx(L + r'(tick)' + R + r'(?! marks?\b)'), lambda m: case(m[1], 'check'))]

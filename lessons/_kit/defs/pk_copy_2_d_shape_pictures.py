@@ -224,7 +224,7 @@ def _add26(L, cards):
 def _copy(name, shapes, order, say):
     """copy a shape picture: real shapes on top of the model first, then beside it."""
     return _S([f"Give real shapes: {shapes}.", f"Put each shape on top of the {name} picture: {order}.", "Lift them off. Build the same picture next to it."],
-              ["Point to one shape in the picture. Find the same shape in the copy.", "Same shape, same place, same turn? Check off it."],
+              ["Point to one shape in the picture. Find the same shape in the copy.", "Same shape, same place, same turn? Check it off."],
               say, S(shapes=[s for s in ("rectangle", "square", "circle", "triangle", "trapezoid") if s in shapes]))
 
 

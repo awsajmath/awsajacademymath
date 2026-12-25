@@ -493,7 +493,7 @@
   ],
   "answer": "Talal poured 2 1/4 liters. 1 3/4 liters are left.",
   "pic": {
-   "fp": "fgk1b6",
+   "fp": "wr6l6y",
    "make": [
     ["Fill 4 pitchers with water. Each pitcher has 1 liter. This is Talal's juice.", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}]}],
     ["Take a new pitcher. Pour 3/4 of a liter from the first pitcher into it. How much is left in the first pitcher?", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "?"}, {"max": 1, "step": 0.25, "lev": 0.75, "unit": "L", "lab": 1, "t": "new pitcher: 3/4 L"}]}],

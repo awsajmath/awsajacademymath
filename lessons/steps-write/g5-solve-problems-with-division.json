@@ -262,7 +262,7 @@
   ],
   "answer": "768 ÷ 24 = 32. 32 buses are needed.",
   "pic": {
-   "fp": "1v6p2pb",
+   "fp": "1oajwe3",
    "make": [
     ["Make 24 with counters. This is 1 full bus.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 2, "O": 4}]}],
     ["10 buses seat 10 times as many: 240 people. Make 240.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 4}]}],

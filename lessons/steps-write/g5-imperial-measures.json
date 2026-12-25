@@ -198,7 +198,7 @@
   ],
   "answer": "Circle pound, ounce and inch.",
   "pic": {
-   "fp": "1299mkm",
+   "fp": "19w9k7o",
    "make": [
     ["Fill a 1-liter pitcher. Read the scale. 1 liter is 1,000 milliliters.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 liter"}]}],
     ["Take a 1-foot ruler. Count the inches. 1 foot is 12 inches, not 10.", {"k": "rule", "hi": 12, "unit": "in"}],

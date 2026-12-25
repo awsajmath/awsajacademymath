@@ -293,7 +293,7 @@
   ],
   "answer": "There are 4,500 mL of water.",
   "pic": {
-   "fp": "zrxjm8",
+   "fp": "wu1o6k",
    "make": [
     ["Fill 1 pitcher to 1.5 L. The scale shows 1,500 mL.", {"k": "jug", "jugs": [{"max": 2000, "step": 500, "lab": 500, "lev": 1500, "unit": "mL", "t": "1.5 L"}]}],
     ["Fill 2 more pitchers the same way. Now there are 3 equal pitchers.", {"k": "jug", "jugs": [{"max": 2000, "step": 500, "lab": 1000, "lev": 1500, "unit": "mL", "t": "1.5 L"}, {"max": 2000, "step": 500, "lab": 1000, "lev": 1500, "unit": "mL", "t": "1.5 L"}, {"max": 2000, "step": 500, "lab": 1000, "lev": 1500, "unit": "mL", "t": "1.5 L"}]}],
@@ -487,7 +487,7 @@
   ],
   "answer": "The mass of 4 packages is 1,704 g = 1.704 kg.",
   "pic": {
-   "fp": "1nvw382",
+   "fp": "162vv9y",
    "make": [
     ["Put 1 package on a scale. It shows 426 g.", {"k": "dial", "max": 500, "step": 10, "lab": 100, "val": 426, "unit": "g"}],
     ["Build 426 with counters for each of the 4 packages: 4 hundreds, 2 tens, 6 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 4, "T": 2, "O": 6}, {"H": 4, "T": 2, "O": 6}, {"H": 4, "T": 2, "O": 6}, {"H": 4, "T": 2, "O": 6}]}],

@@ -126,7 +126,7 @@ for p, g in zip(L["ido"], [
         watch="Writing 24. Response: “Is 24 the same as 2 hundreds and 4? Where did the hundreds go?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Jumbled pieces: sort by value first.", say="“Which pieces are hundreds? Check off them.”",
+    _gd(point="Jumbled pieces: sort by value first.", say="“Which pieces are hundreds? Check them off.”",
         ell="Teach “sort”. Partners say: “These are hundreds. These are tens. These are ones.”",
         tier2="Students sort real base 10 into a chart.",
         watch="Missing a rod or cube when counting. Response: “Check off each piece as you count it.”"),

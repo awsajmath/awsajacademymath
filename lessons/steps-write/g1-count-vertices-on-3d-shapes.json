@@ -349,7 +349,7 @@
   ],
   "answer": "Yes. A rectangular prism has 8 vertices, like a cube.",
   "pic": {
-   "fp": "1j6x6ug",
+   "fp": "4y75hp",
    "make": [
     ["Hold a box (a rectangular prism). Put a sticker on each top vertex.", {"k": "own", "marks": [["path", "M16 45L57.2 16L196 43.6L154.8 72.7Z", "b"]], "crop": [-28, -22, 268, 198]}],
     ["Turn the box over. Put a sticker on each bottom vertex.", {"k": "own", "marks": [["path", "M16 113.6L154.8 141.3L196 112.2L57.2 84.6Z", "b"]], "crop": [-28, -22, 268, 198]}],

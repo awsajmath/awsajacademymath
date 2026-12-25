@@ -76,7 +76,7 @@
   ],
   "answer": "3 cups fill the pitcher.",
   "pic": {
-   "fp": "45as35",
+   "fp": "1mhcrjw",
    "see": [
     ["The pitcher is full. Point to it.", {"k": "own", "marks": [["ring", 4, 6, 110, 102]]}],
     ["This water fills the cups. Touch and count them.", {"k": "own", "marks": [["t", 222, 80, "1", "b", 30], ["t", 306, 80, "2", "b", 30], ["t", 390, 80, "?", "b", 30]]}],

@@ -483,7 +483,7 @@
   ],
   "answer": "(35 − 27) ÷ 2 = 4 and (3 + 2) × 4 = 20.",
   "pic": {
-   "fp": "jniwaj",
+   "fp": "t2inpl",
    "make": [
     ["Take 35 cubes. Try − first: take 27 away. How many are left?", {"k": "arr", "r": 5, "c": 7, "as": "cube", "xo": 27}],
     ["35 − 27 = 8. Share the 8 cubes into 2 equal groups. How many are in each group?", [{"k": "arr", "r": 2, "c": 4, "as": "cube"}, {"k": "eq", "rows": ["8 ÷ 2 = ?"]}]],

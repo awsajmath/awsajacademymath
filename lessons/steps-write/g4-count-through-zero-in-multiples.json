@@ -319,7 +319,7 @@
   ],
   "answer": "The next numbers are −28, −30 and −32. We count backward.",
   "pic": {
-   "fp": "13395vt",
+   "fp": "17giwuc",
    "make": [
     ["Lay a number line on the floor. Stand on −22.", {"k": "line", "lo": -34, "hi": -20, "step": 1, "lab": [-34, -26, -24, -22, -20], "pts": [[-22, "start", "r"]]}],
     ["Walk to −24. How many steps is it? Which way do you walk?", {"+": 1, "pts": [[-24, "now", "r"]], "jumps": [[-22, -24, "?"]]}],
@@ -357,7 +357,7 @@
   ],
   "answer": "True. The numbers go up by 3 each time, through 0.",
   "pic": {
-   "fp": "yol7e4",
+   "fp": "1fz01lt",
    "make": [
     ["Lay a number line on the floor. Stand on −7.", {"k": "line", "lo": -8, "hi": 6, "step": 1, "pts": [[-7, "start"]]}],
     ["Walk to −4. Count your steps. Do you walk forward or backward?", {"+": 1, "pts": [[-4, "now"]], "jumps": [[-7, -4, "?"]]}],

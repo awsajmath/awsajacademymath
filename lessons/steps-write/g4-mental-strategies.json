@@ -188,7 +188,7 @@
   ],
   "answer": "502 + 305 = 807.",
   "pic": {
-   "fp": "2lgvb5",
+   "fp": "18tt2zn",
    "make": [
     ["Build 502: 5 hundreds and 2 ones. Build 305 under it: 3 hundreds and 5 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "O": 2}, {"H": 3, "O": 5}]}],
     ["Put the hundreds together: 5 hundreds and 3 hundreds are 8 hundreds, 800.", {"+": 1, "hl": ["H"]}],
@@ -272,7 +272,7 @@
   ],
   "answer": "9,070 − 3,060 = 6,010.",
   "pic": {
-   "fp": "5twd3v",
+   "fp": "1mzn9o4",
    "make": [
     ["Build 9,070: 9 thousands and 7 tens.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 9, "T": 7}]}],
     ["Take away 3 thousands. 6 thousands are left.", {"+": 1, "gone": {"Th": 3}, "hl": ["Th"]}],

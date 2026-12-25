@@ -48,7 +48,7 @@ L = dict(
         dict(wide=True, prompt="Write the multiplication shown.", svg=to_chart(5, 3, 2),
              work=eq("{B} × {B} = {B}"), a="32 × 5 = 160",
              notes="ASK: 'What number is in each row?' (32.) 'How many rows?' (5.) Partners: '5 × 2 = 10, 5 × 30 = 150, 150 + 10 = 160.'"),
-        dict(prompt="Use the way to break apart to work out 14 × 4.", svg=split_tree(14, 10, 4),
+        dict(prompt="Use the parts to work out 14 × 4.", svg=split_tree(14, 10, 4),
              work=eqs("10 × 4 = {B}", "4 × 4 = {B}", "14 × 4 = {B}"), a="40 · 16 · 56",
              notes="SAY: '14 is 10 and 4.' Multiply each part by 4: 40 and 16. ASK: 'How do we join the parts?' (Add: 40 + 16 = 56.)"),
         dict(prompt="Dalal says 25 × 3 = 615. Is Dalal correct?",

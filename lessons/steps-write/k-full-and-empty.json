@@ -371,7 +371,7 @@
   ],
   "answer": "False. The pitcher is empty, so the glass has more water.",
   "pic": {
-   "fp": "142un14",
+   "fp": "622v54",
    "make": [
     ["Take a big pitcher and a small glass.", {"k": "own", "crop": [-6, -6, 370, 222], "marks": [["fill", 256, 20, 86, 128, "w"]]}],
     ["Pour water in the glass only.", {"k": "own", "crop": [-6, -6, 370, 222]}],

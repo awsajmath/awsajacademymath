@@ -161,7 +161,7 @@
   ],
   "answer": "The net makes b) a rectangular prism.",
   "pic": {
-   "fp": "9aq5n7",
+   "fp": "fqvo87",
    "make": [
     ["Cut out 4 rectangles the same size. Tape them side by side in a row.", {"k": "grid", "x": [0, 12], "y": [0, 8], "noax": true, "polys": [{"p": [[2, 2], [4, 2], [4, 6], [2, 6]], "c": "o", "t": "1"}, {"p": [[4, 2], [6, 2], [6, 6], [4, 6]], "c": "o", "t": "2"}, {"p": [[6, 2], [8, 2], [8, 6], [6, 6]], "c": "o", "t": "3"}, {"p": [[8, 2], [10, 2], [10, 6], [8, 6]], "c": "o", "t": "4"}]}],
     ["Cut out 2 squares. Tape 1 square above and 1 square below the row.", {"k": "grid", "x": [0, 12], "y": [0, 8], "noax": true, "polys": [{"p": [[2, 2], [4, 2], [4, 6], [2, 6]], "c": "o", "t": "1"}, {"p": [[4, 2], [6, 2], [6, 6], [4, 6]], "c": "o", "t": "2"}, {"p": [[6, 2], [8, 2], [8, 6], [6, 6]], "c": "o", "t": "3"}, {"p": [[8, 2], [10, 2], [10, 6], [8, 6]], "c": "o", "t": "4"}, {"p": [[4, 6], [6, 6], [6, 8], [4, 8]], "c": "g", "t": "5"}, {"p": [[4, 0], [6, 0], [6, 2], [4, 2]], "c": "g", "t": "6"}]}],
@@ -396,19 +396,19 @@
   ],
   "answer": "The net has 6 faces. It makes a rectangular prism.",
   "pic": {
-   "fp": "1aucjl6",
+   "fp": "fnpaim",
    "make": [
     ["Copy the net on squared paper. Cut it out. Touch and count each face.", {"k": "own", "marks": []}],
     ["Fold up the 4 faces round the big middle face. Then fold the last one over the top.", {"k": "own", "marks": [["fill", 68, 68, 120, 90, "y"], ["arrow", 128, 30, 128, 85, "r"], ["arrow", 128, 196, 128, 141, "r"], ["arrow", 30, 113, 85, 113, "r"], ["arrow", 226, 113, 171, 113, "r"]]}],
-    ["Hold your shape next to these. Are its faces all squares? Which one is it like?", [{"k": "own", "marks": [], "h": 190}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cuboid", "cuboid"]]]}]]
+    ["Hold your shape next to these. Are its faces all squares? Which one is it like?", [{"k": "own", "marks": [], "h": 190}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cuboid", "rectangular prism"]]]}]]
    ],
    "see": [
     ["Look at the net. It is a 3D shape opened out flat.", {"k": "own", "marks": []}],
     ["Point to each dot. Each dot is on one face. Count them.", {"k": "own", "marks": [["dot", 128.0, 38.0, "r"], ["dot", 128.0, 188.0, "r"], ["dot", 38.0, 113.0, "r"], ["dot", 218.0, 113.0, "r"], ["dot", 128.0, 113.0, "r"], ["dot", 308.0, 113.0, "r"]]}],
     ["Look at the face with the red line. Are its 4 sides all the same length?", {"k": "own", "marks": [["path", "M68,68 H188 V158 H68 Z", "r"]]}],
     ["No, 2 sides are longer. It is a rectangle, not a square. Now color the faces that are the same size.", {"k": "own", "marks": [["fill", 68, 8, 120, 60, "y"], ["fill", 68, 158, 120, 60, "y"], ["fill", 8, 68, 60, 90, "g"], ["fill", 188, 68, 60, 90, "g"], ["fill", 68, 68, 120, 90, "p"], ["fill", 248, 68, 120, 90, "p"]]}],
-    ["The same color faces are opposite each other in the 3D shape. Which shape has faces like these?", [{"k": "own", "marks": [["fill", 68, 8, 120, 60, "y"], ["fill", 68, 158, 120, 60, "y"], ["fill", 8, 68, 60, 90, "g"], ["fill", 188, 68, 60, 90, "g"], ["fill", 68, 68, 120, 90, "p"], ["fill", 248, 68, 120, 90, "p"]], "h": 190}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cuboid", "cuboid"]]]}]],
-    ["So write how many faces you counted. Circle the shape.", [{"k": "own", "marks": [["fill", 68, 8, 120, 60, "y"], ["fill", 68, 158, 120, 60, "y"], ["fill", 8, 68, 60, 90, "g"], ["fill", 188, 68, 60, 90, "g"], ["fill", 68, 68, 120, 90, "p"], ["fill", 248, 68, 120, 90, "p"]], "h": 190}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cuboid", "cuboid"]]]}]]
+    ["The same color faces are opposite each other in the 3D shape. Which shape has faces like these?", [{"k": "own", "marks": [["fill", 68, 8, 120, 60, "y"], ["fill", 68, 158, 120, 60, "y"], ["fill", 8, 68, 60, 90, "g"], ["fill", 188, 68, 60, 90, "g"], ["fill", 68, 68, 120, 90, "p"], ["fill", 248, 68, 120, 90, "p"]], "h": 190}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cuboid", "rectangular prism"]]]}]],
+    ["So write how many faces you counted. Circle the shape.", [{"k": "own", "marks": [["fill", 68, 8, 120, 60, "y"], ["fill", 68, 158, 120, 60, "y"], ["fill", 8, 68, 60, 90, "g"], ["fill", 188, 68, 60, 90, "g"], ["fill", 68, 68, 120, 90, "p"], ["fill", 248, 68, 120, 90, "p"]], "h": 190}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cuboid", "rectangular prism"]]]}]]
    ]
   }
  },
@@ -558,7 +558,7 @@
   ],
   "answer": "b) The net makes a rectangular prism.",
   "pic": {
-   "fp": "e9dsdx",
+   "fp": "1lnmmok",
    "make": [
     ["Copy the net on squared paper. Cut it out. Touch and count each face.", {"k": "own", "marks": []}],
     ["Fold up the 4 faces round the big middle face. Then fold the last one over the top.", {"k": "own", "marks": [["fill", 64, 64, 112, 84, "y"], ["arrow", 120, 28, 120, 80, "r"], ["arrow", 120, 184, 120, 132, "r"], ["arrow", 28, 106, 80, 106, "r"], ["arrow", 212, 106, 160, 106, "r"]]}],

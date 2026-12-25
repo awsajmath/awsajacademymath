@@ -2160,17 +2160,17 @@
         "t",
         69,
         172,
-        "cuboid",
+        "rectangular prism",
         "k",
-        24
+        15
        ],
        [
         "t",
         207,
         172,
-        "cuboid",
+        "rectangular prism",
         "k",
-        24
+        15
        ]
       ]
      }
@@ -2204,17 +2204,17 @@
         "t",
         69,
         172,
-        "cuboid",
+        "rectangular prism",
         "k",
-        24
+        15
        ],
        [
         "t",
         207,
         172,
-        "cuboid",
+        "rectangular prism",
         "k",
-        24
+        15
        ],
        [
         "t",
@@ -3224,7 +3224,7 @@
   ],
   "answer": "A, the sphere, and C, the cylinder, roll.",
   "pic": {
-   "fp": "opct9l",
+   "fp": "s0ewdc",
    "make": [
     [
      "Put 4 real shapes on a tray like this.",
@@ -4408,7 +4408,7 @@
   ],
   "answer": "B, the sphere, and D, the cylinder, roll.",
   "pic": {
-   "fp": "opct9l",
+   "fp": "s0ewdc",
    "make": [
     [
      "Put 4 real shapes on a tray like this.",
@@ -5513,7 +5513,7 @@
   ],
   "answer": "A, the cube, and C, the rectangular prism, stack.",
   "pic": {
-   "fp": "c88z7h",
+   "fp": "1dumr8o",
    "make": [
     [
      "Put 4 real shapes on a tray like this.",
@@ -6872,7 +6872,7 @@
    "Check B and D."
   ],
   "answer": "B, the cube, and D, the rectangular prism, stack.",
-  "pic": {"fp": "c88z7h", "make": [["Put 4 real shapes on a tray like this.", {"k": "own"}], ["Put a block on top of A. Does it stay?", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["fill", 43, 0, 30, 30, "w"], ["t", 16, 18, "A", "k", 38], ["fill", 39.0, 8, 34, 34, "w"], ["fill", 49.0, -2, 34, 10, "w"], ["fill", 73.0, 1, 10, 31, "w"], ["fill", 39.0, 8, 34, 34, "o"], ["path", "M39.0,8 h34 v34 h-34 Z M39.0,8 l10,-10 h34 l-10,10 M73.0,42 l10,-10 v-34", "n"], ["t", 104, 17, "?", "b", 30]]}], ["It falls off. A has a curved top.", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["t", 98, 20, "falls", "k", 25], ["path", "M98,46 Q112,60 108,92", "b"], ["fill", 91.0, 102, 30, 30, "w"], ["fill", 101.0, 92, 30, 10, "w"], ["fill", 121.0, 95, 10, 27, "w"], ["fill", 91.0, 102, 30, 30, "o"], ["path", "M91.0,102 h30 v30 h-30 Z M91.0,102 l10,-10 h30 l-10,10 M121.0,132 l10,-10 v-30", "n"]]}], ["Now put the block on B. Does it stay?", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["fill", 159, 0, 30, 30, "w"], ["t", 132, 18, "B", "k", 38], ["fill", 153.0, 18, 34, 34, "w"], ["fill", 163.0, 8, 34, 10, "w"], ["fill", 187.0, 11, 10, 31, "w"], ["fill", 153.0, 18, 34, 34, "o"], ["path", "M153.0,18 h34 v34 h-34 Z M153.0,18 l10,-10 h34 l-10,10 M187.0,52 l10,-10 v-34", "n"], ["t", 220, 17, "?", "b", 30]]}], ["Now try C and D. Does the block stay?", {"k": "own", "crop": [-6, 190, 258, 200], "marks": [["fill", 43, 202, 30, 30, "w"], ["t", 16, 220, "C", "k", 38], ["fill", 39.0, 211, 34, 34, "w"], ["fill", 49.0, 201, 34, 10, "w"], ["fill", 73.0, 204, 10, 31, "w"], ["fill", 39.0, 211, 34, 34, "o"], ["path", "M39.0,211 h34 v34 h-34 Z M39.0,211 l10,-10 h34 l-10,10 M73.0,245 l10,-10 v-34", "n"], ["fill", 159, 202, 30, 30, "w"], ["t", 132, 220, "D", "k", 38], ["fill", 153.0, 241, 34, 34, "w"], ["fill", 163.0, 231, 34, 10, "w"], ["fill", 187.0, 234, 10, 31, "w"], ["fill", 153.0, 241, 34, 34, "o"], ["path", "M153.0,241 h34 v34 h-34 Z M153.0,241 l10,-10 h34 l-10,10 M187.0,275 l10,-10 v-34", "n"], ["t", 104, 219, "?", "b", 30], ["t", 220, 219, "?", "b", 30]]}]], "see": [["Point to each shape. Say its name.", {"k": "own"}], ["Look at the top of A and B. Is it flat?", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["ring", 15, 36, 86, 86], ["ring", 131.5, 35, 84.5, 88], ["t", 89, 20, "?", "k", 30], ["t", 205, 20, "?", "k", 30]]}], ["B has a flat top. A has a curved top.", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["ring", 15, 36, 86, 86], ["ring", 131.5, 35, 84.5, 88], ["t", 98, 20, "curved", "k", 25], ["t", 214, 20, "flat", "k", 25]]}], ["Look at the top of C and D. Is it flat?", {"k": "own", "crop": [-6, 190, 258, 200], "marks": [["ring", 20, 238, 76, 85], ["ring", 130, 260, 88, 66], ["t", 89, 222, "?", "k", 30], ["t", 205, 222, "?", "k", 30]]}], ["So check off each shape with a flat top.", {"k": "own"}]], "w": [2, 2, 3, 3, 4]},
+  "pic": {"fp": "1dumr8o", "make": [["Put 4 real shapes on a tray like this.", {"k": "own"}], ["Put a block on top of A. Does it stay?", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["fill", 43, 0, 30, 30, "w"], ["t", 16, 18, "A", "k", 38], ["fill", 39.0, 8, 34, 34, "w"], ["fill", 49.0, -2, 34, 10, "w"], ["fill", 73.0, 1, 10, 31, "w"], ["fill", 39.0, 8, 34, 34, "o"], ["path", "M39.0,8 h34 v34 h-34 Z M39.0,8 l10,-10 h34 l-10,10 M73.0,42 l10,-10 v-34", "n"], ["t", 104, 17, "?", "b", 30]]}], ["It falls off. A has a curved top.", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["t", 98, 20, "falls", "k", 25], ["path", "M98,46 Q112,60 108,92", "b"], ["fill", 91.0, 102, 30, 30, "w"], ["fill", 101.0, 92, 30, 10, "w"], ["fill", 121.0, 95, 10, 27, "w"], ["fill", 91.0, 102, 30, 30, "o"], ["path", "M91.0,102 h30 v30 h-30 Z M91.0,102 l10,-10 h30 l-10,10 M121.0,132 l10,-10 v-30", "n"]]}], ["Now put the block on B. Does it stay?", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["fill", 159, 0, 30, 30, "w"], ["t", 132, 18, "B", "k", 38], ["fill", 153.0, 18, 34, 34, "w"], ["fill", 163.0, 8, 34, 10, "w"], ["fill", 187.0, 11, 10, 31, "w"], ["fill", 153.0, 18, 34, 34, "o"], ["path", "M153.0,18 h34 v34 h-34 Z M153.0,18 l10,-10 h34 l-10,10 M187.0,52 l10,-10 v-34", "n"], ["t", 220, 17, "?", "b", 30]]}], ["Now try C and D. Does the block stay?", {"k": "own", "crop": [-6, 190, 258, 200], "marks": [["fill", 43, 202, 30, 30, "w"], ["t", 16, 220, "C", "k", 38], ["fill", 39.0, 211, 34, 34, "w"], ["fill", 49.0, 201, 34, 10, "w"], ["fill", 73.0, 204, 10, 31, "w"], ["fill", 39.0, 211, 34, 34, "o"], ["path", "M39.0,211 h34 v34 h-34 Z M39.0,211 l10,-10 h34 l-10,10 M73.0,245 l10,-10 v-34", "n"], ["fill", 159, 202, 30, 30, "w"], ["t", 132, 220, "D", "k", 38], ["fill", 153.0, 241, 34, 34, "w"], ["fill", 163.0, 231, 34, 10, "w"], ["fill", 187.0, 234, 10, 31, "w"], ["fill", 153.0, 241, 34, 34, "o"], ["path", "M153.0,241 h34 v34 h-34 Z M153.0,241 l10,-10 h34 l-10,10 M187.0,275 l10,-10 v-34", "n"], ["t", 104, 219, "?", "b", 30], ["t", 220, 219, "?", "b", 30]]}]], "see": [["Point to each shape. Say its name.", {"k": "own"}], ["Look at the top of A and B. Is it flat?", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["ring", 15, 36, 86, 86], ["ring", 131.5, 35, 84.5, 88], ["t", 89, 20, "?", "k", 30], ["t", 205, 20, "?", "k", 30]]}], ["B has a flat top. A has a curved top.", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["ring", 15, 36, 86, 86], ["ring", 131.5, 35, 84.5, 88], ["t", 98, 20, "curved", "k", 25], ["t", 214, 20, "flat", "k", 25]]}], ["Look at the top of C and D. Is it flat?", {"k": "own", "crop": [-6, 190, 258, 200], "marks": [["ring", 20, 238, 76, 85], ["ring", 130, 260, 88, 66], ["t", 89, 222, "?", "k", 30], ["t", 205, 222, "?", "k", 30]]}], ["So check off each shape with a flat top.", {"k": "own"}]], "w": [2, 2, 3, 3, 4]},
   "box": [null, "✓", null, "✓"]
  },
  "youdo-7": {

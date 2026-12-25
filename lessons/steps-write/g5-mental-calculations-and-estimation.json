@@ -206,7 +206,7 @@
   ],
   "answer": "Round and adjust: 38 + 21 = 59.",
   "pic": {
-   "fp": "1a4heqj",
+   "fp": "aqqp0e",
    "make": [
     ["Build 38: 3 tens and 8 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 8}]}],
     ["Build 21 under it: 2 tens and only 1 one. 21 is very near 20.", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 8}, {"T": 2, "O": 1}]}],
@@ -216,7 +216,7 @@
     ["Look at 21. It is only 1 more than 20. 20 is easy to add.", {"k": "line", "lo": 10, "hi": 30, "step": 1, "lab": 10, "pts": [[21, "21"]], "jumps": [[21, 20, "1", "b"]], "ring": [20]}],
     ["Start at 38. Add 20, the easy number. You land on 58.", {"k": "line", "lo": 36, "hi": 62, "step": 1, "lab": [38, 58], "pts": [[38]], "jumps": [[38, 58, "+ 20"]]}],
     ["21 is 1 more than 20. Jump 1 more.", {"+": 1, "jumps": [[38, 58, "+ 20"], [58, 59, "+ 1"]]}],
-    ["So circle the strategy. Write where you land.", [{"k": "cards", "items": ["Partition", "Round and adjust"]}, {"k": "line", "lo": 36, "hi": 62, "step": 1, "lab": [38], "pts": [[38]], "ask": [59], "jumps": [[38, 58, "+ 20"], [58, 59, "+ 1"]]}]]
+    ["So circle the strategy. Write where you land.", [{"k": "cards", "items": ["Break apart", "Round and adjust"]}, {"k": "line", "lo": 36, "hi": 62, "step": 1, "lab": [38], "pts": [[38]], "ask": [59], "jumps": [[38, 58, "+ 20"], [58, 59, "+ 1"]]}]]
    ]
   },
   "note": "Break apart works too: 30 + 20 = 50, 8 + 1 = 9.",
@@ -299,7 +299,7 @@
   ],
   "answer": "25 + 48 = 73.",
   "pic": {
-   "fp": "1r22nnd",
+   "fp": "rlkr2t",
    "make": [
     ["Build 25: 2 tens and 5 ones. Build 48 under it: 4 tens and 8 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 2, "O": 5}, {"T": 4, "O": 8}]}],
     ["Put the tens together: 2 tens and 4 tens. How many tens?", {"+": 1, "hl": ["T"]}],

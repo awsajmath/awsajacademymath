@@ -165,7 +165,7 @@
   ],
   "answer": "The parts are 3 and 1/4: 3 1/4 = 3 + 1/4.",
   "pic": {
-   "fp": "cn0g7j",
+   "fp": "197bkic",
    "make": [
     ["Build 3 1/4. Put down 3 whole circles and 1 fourth.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 4, "", "g"]], "as": "circle"}],
     ["Break apart means split into parts. Put the wholes together. How many wholes?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 4, "", "g"]], "as": "circle", "ring": [0, 1, 2]}],
@@ -199,7 +199,7 @@
   ],
   "answer": "4 2/5 = 4 + 2/5 and 4 2/5 = 3 + 1 2/5.",
   "pic": {
-   "fp": "zsbbqy",
+   "fp": "186nx4t",
    "make": [
     ["Build 4 2/5. Put down 4 whole circles and 2 fifths.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [2, 5, "", "g"]], "as": "circle"}],
     ["First way: put all 4 wholes in one part. What is left?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [2, 5, "", "g"]], "as": "circle", "ring": [0, 1, 2, 3]}],
@@ -267,7 +267,7 @@
   ],
   "answer": "The parts are 5 and 6/7: 5 6/7 = 5 + 6/7.",
   "pic": {
-   "fp": "cn0g7j",
+   "fp": "197bkic",
    "make": [
     ["Build 5 6/7. Put down 5 whole circles and 6 sevenths.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [6, 7, "", "g"]], "as": "circle"}],
     ["Put the wholes together. How many wholes are there?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [6, 7, "", "g"]], "as": "circle", "ring": [0, 1, 2, 3, 4]}],
@@ -516,7 +516,7 @@
   ],
   "answer": "Both are right: 6 + 4/7 = 6 4/7 and 2 + 4 4/7 = 6 4/7.",
   "pic": {
-   "fp": "lrc0jt",
+   "fp": "1gpflmm",
    "make": [
     ["Build 6 4/7 with 6 whole circles and 4 sevenths.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [4, 7, "", "g"]], "as": "circle"}],
     ["Split it like Jassim: 6 wholes in one part, 4 sevenths in the other. Is any piece left out?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [4, 7, "", "g"]], "as": "circle", "ring": [0, 1, 2, 3, 4, 5]}],
@@ -597,7 +597,7 @@
   ],
   "answer": "For example: 2 + 5/8, 1 + 1 5/8 and 2 1/8 + 4/8.",
   "pic": {
-   "fp": "e4ce2p",
+   "fp": "15ylif3",
    "make": [
     ["Build 2 5/8 with 2 whole circles and 5 eighths.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [5, 8, "", "g"]], "as": "circle"}],
     ["One way: put the 2 wholes in one part. What is left?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [5, 8, "", "g"]], "as": "circle", "ring": [0, 1]}],

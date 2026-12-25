@@ -46,7 +46,7 @@
   ],
   "answer": "The missing numbers are 21, 22, 23. The number after 20 is 21.",
   "pic": {
-   "fp": "1xtvny",
+   "fp": "f2wim8",
    "make": [
     ["Build 18: 1 rod and 8 cubes.", {"k": "gk", "p": [["b10", 0, 1, 8, {"lab": "18"}]]}],
     ["Add 1 cube. Say 19.", {"k": "gk", "p": [["b10", 0, 1, 8, {"a": [0, 0, 1], "lab": "19"}]]}],
@@ -78,7 +78,7 @@
   ],
   "answer": "The missing numbers are 30, 29, 28, 27. The number before 30 is 29.",
   "pic": {
-   "fp": "j2zerg",
+   "fp": "ogigae",
    "make": [
     ["Build 32: 3 rods and 2 cubes.", {"k": "gk", "p": [["b10", 0, 3, 2, {"lab": "32"}]]}],
     ["Take 1 cube away. Say 31.", {"k": "gk", "p": [["b10", 0, 3, 2, {"x": [0, 0, 1], "lab": "31"}]]}],
@@ -110,7 +110,7 @@
   ],
   "answer": "The missing number is 42.",
   "pic": {
-   "fp": "ssjmo2",
+   "fp": "cr08k",
    "make": [
     ["Build 39: 3 rods and 9 cubes.", {"k": "gk", "p": [["b10", 0, 3, 9, {"lab": "39"}]]}],
     ["Add 1. Exchange 10 cubes for 1 rod. Say 40.", [{"k": "gk", "p": [["b10", 0, 3, 10]]}, {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "40"}]]}]],
@@ -273,7 +273,7 @@
   ],
   "answer": "The missing numbers are 26, 25, 24, 23.",
   "pic": {
-   "fp": "6nslq1",
+   "fp": "1wk8auj",
    "make": [
     ["Build 28: 2 rods and 8 cubes.", {"k": "gk", "p": [["b10", 0, 2, 8, {"lab": "28"}]]}],
     ["Take 1 cube away. Say 27.", {"k": "gk", "p": [["b10", 0, 2, 8, {"x": [0, 0, 1], "lab": "27"}]]}],
@@ -342,7 +342,7 @@
   ],
   "answer": "The missing numbers are 37, 33, 32.",
   "pic": {
-   "fp": "6nslq1",
+   "fp": "1wk8auj",
    "make": [
     ["Build 36: 3 rods and 6 cubes.", {"k": "gk", "p": [["b10", 0, 3, 6, {"lab": "36"}]]}],
     ["The first box is 1 more. Add 1 cube.", {"k": "gk", "p": [["b10", 0, 3, 6, {"a": [0, 0, 1], "lab": "?"}]]}],

@@ -162,7 +162,7 @@
   ],
   "answer": "The capacity is 1,000 mL and the volume is 600 mL.",
   "pic": {
-   "fp": "1hapi32",
+   "fp": "o1p1eb",
    "make": [
     ["Take an empty pitcher. Look at the marks on the side.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 0, "unit": "mL", "lab": 200, "t": ""}]}],
     ["Point to the top mark. The pitcher can hold this much. This is the capacity.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 0, "unit": "mL", "lab": 200, "t": ""}]}],
@@ -272,7 +272,7 @@
   "answer": "The capacity is 500 mL.",
   "note": "The numbers are only in the picture; they are taken from the guide and key.",
   "pic": {
-   "fp": "8y6iyn",
+   "fp": "1pnkk5n",
    "make": [
     ["Take an empty pitcher. Look at the marks on the side.", {"k": "jug", "jugs": [{"max": 500, "step": 50, "lev": 0, "unit": "mL", "lab": 100, "t": ""}]}],
     ["Pour water up to 300. This is the volume: the water in the pitcher now.", {"k": "jug", "jugs": [{"max": 500, "step": 50, "lev": 300, "unit": "mL", "lab": 100, "t": ""}]}],

@@ -341,7 +341,7 @@
   ],
   "answer": "The pitcher has 3/4 liter.",
   "pic": {
-   "fp": "zk0xv7",
+   "fp": "1tzwwhn",
    "make": [
     ["Take a paper strip. The whole strip is 1 liter.", {"k": "frac", "items": [[0, 1, "1 liter"]]}],
     ["Fold it into 4 equal parts. Open it.", {"k": "frac", "items": [[0, 4]]}],
@@ -372,7 +372,7 @@
   ],
   "answer": "The pitcher has 2/3 liter.",
   "pic": {
-   "fp": "zk0xv7",
+   "fp": "1tzwwhn",
    "make": [
     ["Take a paper strip. The whole strip is 1 liter.", {"k": "frac", "items": [[0, 1, "1 liter"]]}],
     ["Fold it into 3 equal parts. Open it.", {"k": "frac", "items": [[0, 3]]}],
@@ -531,7 +531,7 @@
   ],
   "answer": "False. Both pitchers have 1/2 liter.",
   "pic": {
-   "fp": "18l0vk8",
+   "fp": "2h8fl9",
    "make": [
     ["Take 2 different pitchers, A and B. Each one holds 1 liter. Fill each to its middle line.", {"k": "own"}],
     ["Take 2 pitchers that are the same. They are empty.", {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from pitcher A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from pitcher B", "lab": 1}]}],
@@ -562,7 +562,7 @@
   ],
   "answer": "The pitchers have the same amount of water: 1/2 liter each.",
   "pic": {
-   "fp": "ak4fax",
+   "fp": "jbwo3t",
    "make": [
     ["Take 2 different pitchers, A and B. Each one holds 1 liter. Fill each to its middle line.", {"k": "own"}],
     ["Take 2 pitchers that are the same. They are empty.", {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from pitcher A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from pitcher B", "lab": 1}]}],

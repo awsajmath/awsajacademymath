@@ -376,7 +376,7 @@
   ],
   "answer": "The pitcher is shaded up to the 3rd mark, 300 mL.",
   "pic": {
-   "fp": "wp0rh0",
+   "fp": "wlj4r6",
    "make": [
     ["Take a pitcher. Put sticky notes on the marks. Each mark is 100 mL more.", {"k": "own", "marks": [["t", 226, 296.6, "100", "r", 19], ["t", 226, 269.2, "200", "r", 19], ["t", 268, 241.8, "?", "r", 19]]}],
     ["Pour in 100 mL of water. It goes up to the first mark.", {"k": "own", "marks": [["fill", 169, 296.6, 147, 27.399999999999977, "b"], ["t", 226, 296.6, "100", "r", 19], ["t", 226, 269.2, "200", "r", 19], ["t", 268, 241.8, "?", "r", 19]]}],

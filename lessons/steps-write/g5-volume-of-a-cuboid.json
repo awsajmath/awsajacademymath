@@ -352,7 +352,7 @@
   ],
   "answer": "2 × 3 × 4, 6 × 2 × 2 and 8 × 3 × 1 have a volume of 24 cm³.",
   "pic": {
-   "fp": "n26jz1",
+   "fp": "1ep6pl2",
    "make": [
     ["Take 24 cubes. Start with 2 × 3 × 4. Build 1 layer: 2 × 3 = 6 cubes.", {"k": "box", "l": 2, "w": 3, "h": 4, "cubes": true, "fill": 1, "labs": ["2", "3", "4"]}],
     ["Build 4 layers. Count in 6s: 6, 12, 18, 24. Did you use all the cubes?", {"k": "box", "l": 2, "w": 3, "h": 4, "cubes": true, "labs": ["2", "3", "4"]}],

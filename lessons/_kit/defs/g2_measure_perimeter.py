@@ -81,14 +81,14 @@ L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 11 · Measure p
 L["guide_url"] = "https://drive.google.com/file/d/1Xwo3lN7o8Wzx4VJY462BXb1hvMRAzwCd/view"
 L["guide"] = guide(
     one="To find a perimeter, measure every side with a ruler and add them all: “I measured each side and added them: 6 + 4 + 6 + 4 = 20 cm.”",
-    dnm="0 lines up with the end of the side; measure every side once (check off it); opposite sides of a rectangle are equal.",
+    dnm="0 lines up with the end of the side; measure every side once (check it off); opposite sides of a rectangle are equal.",
     model="A ruler laid along one side at a time (0 at the corner), the lengths written on the sides, then added.",
     avoid="Guessing lengths. A “× 4” or “2 × (l + w)” rule: that is the next step.",
     strands=[], checks=["A square has 4 sides.", "22 + 22 = 44.", "A ruler starts at 0."],
     gate="ruler use must be secure: 0 at the end of the side. If students start at 1 or at the ruler's edge, reteach 0 first.",
     vocab=[("measure", "find the length with a ruler"), ("side", "one straight edge"), ("total", "all the sides added")],
     words=["“Line up 0 with the corner.”", "“Read the cm at the other end.”", "“Check off each side as you measure it.”", "“Add all the sides.”"],
-    routine="Line up 0 → read the cm → write it on the side → check off it → move around → add all the sides.",
+    routine="Line up 0 → read the cm → write it on the side → check it off → move around → add all the sides.",
     route=["Rectangle with rulers: 6, 4, 6, 4 = 20 cm.", "Square of 6 m: equal sides, 6 + 6 + 6 + 6 = 24 m.", "Then (You Do ★★★): draw a square with a given perimeter."],
     ido_watch=["<b>Starts at 1:</b> “Where is 0? Put 0 on the corner.”", "<b>Adds only 2 sides:</b> “Perimeter is all the sides: 4 of them.”"],
     talk="A measures and says the length. B writes it on the side and checks it. Swap for the next side.",

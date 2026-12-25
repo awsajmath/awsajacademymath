@@ -78,7 +78,7 @@ L = dict(
     ido=[
         dict(prompt="Count each group. Find the total.", svg=MT(mix((A, 3), (C, 2), cols=3), [("apple", None, "apples"), ("car", RED, "cars")]),
              a="apples 3, cars 2, total 5",
-             notes="DO: Touch each apple and check off it: 1, 2, 3. Then the cars: 1, 2. SAY: “There are 3 apples. There are 2 cars. The total is 5.”"),
+             notes="DO: Touch each apple and check it off: 1, 2, 3. Then the cars: 1, 2. SAY: “There are 3 apples. There are 2 cars. The total is 5.”"),
         dict(prompt="Count each group. Find the total.", svg=HT([[("ball", RED)] * 4, [("ball", BLU)] * 3], labels=["red", "blue"], w=200, h=150, s=42), a="red 4, blue 3, total 7",
              notes="SAY: “These are sorted by color.” Count each hoop. Count on for the total: 4, then 5, 6, 7."),
     ],
@@ -131,7 +131,7 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“Is it the same? Put it with its group.”</li><li>“Count one group. Check off each one.”</li><li>“Add the groups. What is the total?”</li></ul>
 <h4>Routine</h4><p>Sort real objects first (hoops on the carpet), then the picture. Choral, partner, alone.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Sort a mat of 2 kinds; check and count each kind; write the total.</li><li>Count sorted hoops (by color).</li></ol>
-<h4>Watch for</h4><ul><li><b>Counts an object twice:</b> “Check off it when you count it.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Counts an object twice:</b> “Check it off when you count it.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A sorts a handful of real objects into hoops. B counts each hoop and says the total. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Writes the last group as the total:</b> “The total is all the groups together.”</li><li><b>Puts a thing in the wrong hoop:</b> “Say its name. Is it the same?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and a hundred square on the tables. Read each question aloud.</p>

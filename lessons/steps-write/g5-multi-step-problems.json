@@ -698,7 +698,7 @@
   ],
   "answer": "There is 2 3/8 L of water in the pitcher now.",
   "pic": {
-   "fp": "1xrbrmu",
+   "fp": "2qgfk2",
    "make": [
     ["Fill a pitcher to 2 1/4 L. Each small mark is 1/8 L.", {"k": "jug", "jugs": [{"max": 3, "step": 0.125, "lab": 1, "lev": 2.25, "unit": "L", "t": "2 1/4 L"}]}],
     ["Pour out 3/8 L. Go down 3 small marks.", {"k": "jug", "jugs": [{"max": 3, "step": 0.125, "lab": 1, "lev": 2.25, "unit": "L", "t": "start"}, {"max": 3, "step": 0.125, "lab": 1, "lev": 1.875, "unit": "L", "t": "after pouring"}]}],

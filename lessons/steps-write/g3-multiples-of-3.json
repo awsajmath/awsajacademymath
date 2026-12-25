@@ -303,7 +303,7 @@
   ],
   "answer": "19 × 3 = 57.",
   "pic": {
-   "fp": "1r09nw7",
+   "fp": "rdimf",
    "make": [
     ["Make 10 towers of 3 cubes. How many cubes is that?", {"k": "arr", "r": 3, "c": 10, "as": "cube", "top": "10 towers", "side": "3"}],
     ["That is 30 cubes. Now make 9 towers of 3. How many cubes is that?", [{"k": "arr", "r": 3, "c": 10, "as": "cube", "top": "30"}, {"k": "arr", "r": 3, "c": 9, "as": "cube", "top": "9 towers", "side": "3"}]],

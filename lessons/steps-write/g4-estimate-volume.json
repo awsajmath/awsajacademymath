@@ -345,7 +345,7 @@
   ],
   "answer": "The volume of the bucket is about 3,000 cm³.",
   "pic": {
-   "fp": "s4fhbb",
+   "fp": "12oep8u",
    "make": [
     ["Take a cup and an empty pitcher. The cup holds about 250 cm³. How many cups fill the pitcher?", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 0, "t": "empty pitcher"}]}],
     ["Pour 1 cup into the pitcher. The water goes up to 250.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 250, "t": "1 cup"}]}],

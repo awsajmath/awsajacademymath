@@ -237,7 +237,7 @@
   ],
   "answer": "The area is 6 square cm.",
   "pic": {
-   "fp": "gkxclt",
+   "fp": "v7990b",
    "see": [
     ["Find the square corner. The base 4 cm and the height 3 cm meet there.", {"k": "own", "marks": [["line", 78, 144, 214, 144, "r"], ["line", 78, 144, 78, 42, "r"], ["ring", 68, 118, 36, 36]]}],
     ["Draw a rectangle around the triangle. 4 × 3 = ?", {"k": "own", "marks": [["path", "M78,144 L214,144 L214,42 L78,42 Z", "b"], ["path", "M78,144 L214,144 L78,42 Z", "r"], ["t", 146, 22, "4 × 3 = ?", "b", 24]]}],

@@ -400,7 +400,7 @@
   ],
   "answer": "There is 2/10 of a liter of juice in each cup.",
   "pic": {
-   "fp": "1umgyep",
+   "fp": "mabk99",
    "make": [
     ["Pour 8/10 of a liter of water into a pitcher. Each mark is 1/10 of a liter.", {"k": "jug", "jugs": [{"max": 1, "step": 0.1, "lev": 0.8, "unit": "L", "lab": 0.5}]}],
     ["Omar drinks 2/10. Pour 2/10 out. How much is left?", {"k": "jug", "jugs": [{"max": 1, "step": 0.1, "lev": 0.6, "unit": "L", "lab": 0.5}]}],

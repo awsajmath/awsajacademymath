@@ -202,11 +202,11 @@
   ],
   "answer": "False, True, True.",
   "pic": {
-   "fp": "633ekn",
+   "fp": "1e1wk91",
    "make": [
     ["Take a pitcher that holds 1,000 mL. Pour in 300 mL. The water inside now is the volume.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 300, "unit": "mL", "t": "now"}]}],
     ["Fill the pitcher to the top. How much it holds when it is full is the capacity.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "full"}]}],
-    ["Fill a 1 L bottle. Pour it into the empty pitcher. Which mark does the water reach?", {"k": "jug", "jugs": [{"max": 1, "step": 1, "lev": 1, "unit": "L", "t": "1 L bottle"}, {"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "jug"}]}]
+    ["Fill a 1 L bottle. Pour it into the empty pitcher. Which mark does the water reach?", {"k": "jug", "jugs": [{"max": 1, "step": 1, "lev": 1, "unit": "L", "t": "1 L bottle"}, {"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "pitcher"}]}]
    ],
    "see": [
     ["Statement 1. The volume now is 300 mL. The full pitcher holds 1,000 mL. Which one is the capacity?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 300, "unit": "mL", "t": "now"}, {"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "full"}]}],
@@ -263,7 +263,7 @@
   ],
   "answer": "200 mL is the volume. The capacity is about 400 mL.",
   "pic": {
-   "fp": "b95prr",
+   "fp": "1q9xwyf",
    "make": [
     ["Take an empty pitcher. Pour in 200 mL. The pitcher is half full.", {"k": "jug", "jugs": [{"max": 400, "step": 200, "lev": 200, "unit": "", "t": "half full", "lab": 1000}]}],
     ["Look at the empty top half. It is the same size as the bottom half.", {"k": "jug", "jugs": [{"max": 400, "step": 200, "lev": 200, "unit": "", "t": "top half: empty", "lab": 1000}]}],
@@ -356,7 +356,7 @@
   ],
   "answer": "The capacity is about 400 mL.",
   "pic": {
-   "fp": "utelg6",
+   "fp": "ufgdor",
    "make": [
     ["Pour 100 mL of water into a clear pitcher. It is a quarter full.", {"k": "own", "marks": [["t", 168, 429.0, "100 mL", "k", 25]], "crop": [-20, 38, 440, 460]}],
     ["Pour 100 mL more. Now the pitcher is 2 quarters full.", {"k": "own", "marks": [["fill", 66, 276.0, 204, 102.0, "b"], ["line", 60, 378.0, 276, 378.0, "n"], ["t", 168, 429.0, "100 mL", "k", 25], ["t", 168, 327.0, "100 mL", "k", 25]], "crop": [-20, 38, 440, 460]}],
@@ -477,7 +477,7 @@
   ],
   "answer": "The volume is 600 mL. The capacity is 1,000 mL.",
   "pic": {
-   "fp": "1nbsrvu",
+   "fp": "1tp84sd",
    "make": [
     ["Take a 1,000 mL pitcher. Pour in water up to 500 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 500}]}],
     ["Pour in 1 more mark of water. Each mark is 100 mL. Count on from 500.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 600}]}],

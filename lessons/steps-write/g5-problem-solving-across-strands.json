@@ -312,7 +312,7 @@
   ],
   "answer": "8 cups can be filled.",
   "pic": {
-   "fp": "fmrgtg",
+   "fp": "1t0klq0",
    "make": [
     ["Fill a pitcher to 2 liters. 2 liters = 2,000 ml.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 2000, "unit": "ml"}]}],
     ["Pour 1 cup of 250 ml. The water goes down 1 mark, to 1,750 ml.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 1750, "unit": "ml"}]}],

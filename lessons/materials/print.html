@@ -90,7 +90,7 @@ h3{font-size:19px;margin:16px 0 4px}
       L.rows.push(row);
       let kit;
       if (pid && !standIn) kit = `<b>${copies > 1 ? `Make ${copies} copies` : '1 is enough'}</b><div class="sub">${esc(P.ITEMS[pid].name)}${variant ? ' ' + esc(variant.replace('-', ' to ')) : ''}${pagesPer > 1 ? ` (${pagesPer} pages)` : ''}</div>`;
-      else if (standIn) kit = `<span class="real">Real object</span><div class="sub">No real one? Check off it and<br>make ${copies} cop${copies > 1 ? 'ies' : 'y'} of ${esc(P.ITEMS[pid].name.toLowerCase())}</div>`;
+      else if (standIn) kit = `<span class="real">Real object</span><div class="sub">No real one? Check it off and<br>make ${copies} cop${copies > 1 ? 'ies' : 'y'} of ${esc(P.ITEMS[pid].name.toLowerCase())}</div>`;
       else if (m.type === 'real') kit = `<span class="real">Real object</span>${m.print_instead ? `<div class="sub">No real one? ${esc(m.print_instead)}</div>` : ''}`;
       else kit = `<span class="soon">Printable coming soon</span>`;
       if (pid) kit += oneCtl(copies);

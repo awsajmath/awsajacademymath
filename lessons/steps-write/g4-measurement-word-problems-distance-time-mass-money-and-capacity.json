@@ -411,12 +411,12 @@
   ],
   "answer": "We can fill 8 cups.",
   "pic": {
-   "fp": "1gc3nts",
+   "fp": "xxzp9n",
    "make": [
-    ["Take a pitcher with 2 L of water. This is 2,000 mL. Take an empty 250 mL cup.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lev": 2000, "unit": "mL", "t": "jug", "lab": 500}, {"max": 250, "step": 250, "lev": 0, "unit": "mL", "t": "empty cup", "lab": 250}]}],
-    ["Fill 1 cup from the pitcher. Look at the water in the pitcher.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lev": 1750, "unit": "mL", "t": "jug", "lab": 500}, {"max": 250, "step": 250, "lev": 250, "unit": "mL", "t": "1 cup", "lab": 250}]}],
-    ["Fill more cups. Stop when the pitcher shows 1,000 mL. How many cups are full?", [{"k": "jug", "jugs": [{"max": 2000, "step": 250, "lev": 1000, "unit": "mL", "t": "jug", "lab": 500}]}, {"k": "grp", "n": 4, "as": "txt", "t": "250 mL", "each": 1, "names": "cup"}]],
-    ["4 cups are full. 1,000 mL is still in the pitcher. How many more cups can you fill?", [{"k": "jug", "jugs": [{"max": 2000, "step": 250, "lev": 1000, "unit": "mL", "t": "jug", "lab": 500}]}, {"k": "eq", "rows": ["4 cups + ? cups"]}]]
+    ["Take a pitcher with 2 L of water. This is 2,000 mL. Take an empty 250 mL cup.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lev": 2000, "unit": "mL", "t": "pitcher", "lab": 500}, {"max": 250, "step": 250, "lev": 0, "unit": "mL", "t": "empty cup", "lab": 250}]}],
+    ["Fill 1 cup from the pitcher. Look at the water in the pitcher.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lev": 1750, "unit": "mL", "t": "pitcher", "lab": 500}, {"max": 250, "step": 250, "lev": 250, "unit": "mL", "t": "1 cup", "lab": 250}]}],
+    ["Fill more cups. Stop when the pitcher shows 1,000 mL. How many cups are full?", [{"k": "jug", "jugs": [{"max": 2000, "step": 250, "lev": 1000, "unit": "mL", "t": "pitcher", "lab": 500}]}, {"k": "grp", "n": 4, "as": "txt", "t": "250 mL", "each": 1, "names": "cup"}]],
+    ["4 cups are full. 1,000 mL is still in the pitcher. How many more cups can you fill?", [{"k": "jug", "jugs": [{"max": 2000, "step": 250, "lev": 1000, "unit": "mL", "t": "pitcher", "lab": 500}]}, {"k": "eq", "rows": ["4 cups + ? cups"]}]]
    ],
    "see": [
     ["Read the story two times. Circle 2 L and 250 mL.", {"k": "own", "marks": []}],

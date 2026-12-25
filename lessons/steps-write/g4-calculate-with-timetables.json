@@ -262,7 +262,7 @@
   ],
   "answer": "c) Train 3 does not stop at the Airport.",
   "pic": {
-   "fp": "17h16pi",
+   "fp": "q8x6jk",
    "make": [
     ["Put the metro schedule on the table. Each column is 1 train.", {"k": "tab", "head": ["", "Train 1", "Train 2", "Train 3"], "rows": [["Al Wakra", "09:50", "10:20", "10:50"], ["Airport", "10:02", "10:32", ""], ["Museum", "10:18", "10:48", "11:16"], ["Stadium", "10:35", "11:05", "11:33"]], "first": true}],
     ["Find the Airport. Put your ruler under its row.", {"+": 1, "hr": [1]}],
@@ -391,7 +391,7 @@
   ],
   "answer": "Bus C does not stop at the Souq.",
   "pic": {
-   "fp": "106b3vg",
+   "fp": "7e1f0m",
    "make": [
     ["Find Souq at the side of the table. Put a green paper strip under this row.", {"k": "own", "marks": [["fill", -4, 177, 596, 9, "g"]], "crop": [-8, -2, 605, 308]}],
     ["Move your finger along the row. Read each time out loud.", {"k": "own", "marks": [["fill", -4, 177, 596, 9, "g"], ["arrow", 130, 171, 440, 171, "r"]], "crop": [-8, -2, 605, 308]}],
@@ -421,7 +421,7 @@
   ],
   "answer": "Bus B gets to the Park at 08:37.",
   "pic": {
-   "fp": "1wnkvaz",
+   "fp": "1a54408",
    "make": [
     ["Find Park at the side of the table. Put a green paper strip under this row.", {"k": "own", "marks": [["fill", -4, 235, 596, 9, "g"]], "crop": [-8, -2, 605, 308]}],
     ["Put your finger on Park. Move it to the right.", {"k": "own", "marks": [["fill", -4, 235, 596, 9, "g"], ["arrow", 150, 229, 299, 229, "r"]], "crop": [-8, -2, 605, 308]}],
@@ -483,7 +483,7 @@
   ],
   "answer": "The duration is 45 minutes.",
   "pic": {
-   "fp": "2btuhw",
+   "fp": "amu9nb",
    "make": [
     ["Train 1 leaves Al Wakra at 09:50. Set a clock to 09:50.", {"k": "gk", "p": [["row", ["clk", 9, 50, {"r": 80, "lab": "09:50"}]]]}],
     ["Turn to the next hour, 10:00. Count the minutes: 10 min.", {"k": "gk", "p": [["row", ["clk", 9, 50, {"r": 80, "lab": "09:50"}], ["clk", 10, 0, {"r": 80, "a": [50, 60], "lab": "10:00"}]]]}],
@@ -514,7 +514,7 @@
   ],
   "answer": "Train 2 gets to the Museum at 10:48.",
   "pic": {
-   "fp": "1kekhz0",
+   "fp": "42vac2",
    "make": [
     ["Find Museum at the side of the table. Put a green paper strip under this row.", {"k": "own", "marks": [["fill", -4, 235, 596, 9, "g"]], "crop": [-8, -2, 605, 308]}],
     ["Put your finger on Museum. Move it to the right.", {"k": "own", "marks": [["fill", -4, 235, 596, 9, "g"], ["arrow", 150, 229, 299, 229, "r"]], "crop": [-8, -2, 605, 308]}],
@@ -545,7 +545,7 @@
   ],
   "answer": "Train 2 is the latest train. It takes 45 minutes, from 10:20 to 11:05.",
   "pic": {
-   "fp": "g97khl",
+   "fp": "26icfa",
    "make": [
     ["Use the metro schedule. Put a green paper strip under the Stadium row.", {"k": "own", "marks": [["fill", -4, 293, 596, 9, "g"]], "crop": [-8, -2, 605, 308]}],
     ["Sara must be there by 11:10. Train 3 comes at 11:33. This is too late. Cover it.", {"k": "own", "marks": [["fill", -4, 293, 596, 9, "g"], ["fill", 453, 4, 132, 290, "w"]], "crop": [-8, -2, 605, 308]}],

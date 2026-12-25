@@ -97,9 +97,9 @@
   "goal": "We find: how many of each length.",
   "steps": [
    "The lengths are 6, 4, 6, 5, 6.",
-   "Find each 4 and check off it. 4 is there 1 time.",
-   "Find each 5 and check off it. 5 is there 1 time.",
-   "Find each 6 and check off it. 6 is there 3 times.",
+   "Find each 4 and check it off. 4 is there 1 time.",
+   "Find each 5 and check it off. 5 is there 1 time.",
+   "Find each 6 and check it off. 6 is there 3 times.",
    "Check: 1 + 1 + 3 = 5 lengths.",
    "So 4 inches: 1, 5 inches: 1 and 6 inches: 3."
   ],
@@ -133,9 +133,9 @@
   "goal": "We find: how many of each length.",
   "steps": [
    "The lengths are 3, 5, 3, 4, 3.",
-   "Find each 3 and check off it. 3 is there 3 times.",
-   "Find each 4 and check off it. 4 is there 1 time.",
-   "Find each 5 and check off it. 5 is there 1 time.",
+   "Find each 3 and check it off. 3 is there 3 times.",
+   "Find each 4 and check it off. 4 is there 1 time.",
+   "Find each 5 and check it off. 5 is there 1 time.",
    "Check: 3 + 1 + 1 = 5 lengths.",
    "So 3 inches: 3, 4 inches: 1 and 5 inches: 1."
   ],
