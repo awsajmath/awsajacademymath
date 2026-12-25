@@ -1055,7 +1055,7 @@
               links: [{ label: "Form A", href: sf.A }, { label: "Form B", href: sf.B }, { label: "Key A", href: sf.AKey }, { label: "Key B", href: sf.BKey }] }); }); }); }
         if (!inc.ccss) return;
         add({ wk: p1.wk, day: p1.day, path: "grade", kind: "exam", type: "Domain assessment · end of the domain · Version A for everyone, Version B to retake", name: nm, order: 5, key: "exam:" + c.grade + ":" + bE, ccss: ex ? ex.ccss : [],
-          links: ex ? [{ label: "Version A", href: ex.pre }, { label: "Key A", href: ex.preKey }, { label: "Version B", href: ex.post }, { label: "Key B", href: ex.postKey }].concat(ex.explain ? [{ label: "Optional: explain page A", href: ex.explain.A }, { label: "Explain key A", href: ex.explain.AKey }, { label: "Explain page B", href: ex.explain.B }, { label: "Explain key B", href: ex.explain.BKey }] : []) : [],
+          links: ex ? [{ label: "Version A", href: ex.pre }, { label: "Key A", href: ex.preKey }, { label: "Version B", href: ex.post }, { label: "Key B", href: ex.postKey }] : [],
           min: ex && ex.min ? [{ label: "Version A", href: ex.min.A }, { label: "Key A", href: ex.min.AKey }, { label: "Version B", href: ex.min.B }, { label: "Key B", href: ex.min.BKey }] : null });
       });
       Object.keys(plan.unitInfo).sort(function (x, y) { var X = plan.unitInfo[x].first, Y = plan.unitInfo[y].first; return X.wk < Y.wk ? -1 : X.wk > Y.wk ? 1 : plan.order.indexOf(X.b) - plan.order.indexOf(Y.b) || X.j - Y.j; }).forEach(function (id) {

@@ -17,7 +17,7 @@
 //   node lessons/_kit/handoff/team/tests/probsteps_test.js PORT [screenshot dir]
 // Serve the repo root first: python3 -m http.server PORT
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
-const { chromium } = require(PW);
+const { chromium } = require('./long_steps');
 const path = require('path');
 const PORT = +(process.argv[2] || 8977), SHOTS = process.argv[3] || '';
 let fails = 0, passes = 0;

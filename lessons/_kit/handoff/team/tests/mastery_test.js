@@ -2,7 +2,7 @@
 // answer, its Steps open and end on the answer, each Best tool opens with a Show me that ends on the answer; the PDF view has its pages.
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/mastery_test.js PORT [slug]
 //   SKILL=1: only the problems of the skill page (SKILL=first: only the first one of each type), without the PDF view
-const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
+const { chromium } = require('./long_steps'), fs = require('fs'), path = require('path');
 const PORT = process.argv[2] || 8123, ONLY = process.argv[3], DIR = path.join(__dirname, '../../../..');
 const SL = fs.readdirSync(DIR).filter(d => fs.existsSync(path.join(DIR, d, 'mastery.js')) && /^(pk|k|g\d)-/.test(d) && (!ONLY || d.startsWith(ONLY)));
 let ok = 0, bad = 0; const no = (t, m) => { bad++; console.log('  ✗', t, m); }, yes = () => { ok++; };
