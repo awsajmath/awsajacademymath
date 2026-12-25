@@ -562,7 +562,7 @@
        ],
        "prompt": "Work out 36.5 ÷ 10².",
        "form_prompt": "Work out 36.5 ÷ 10².",
-       "help": "Work out 36.5 divided by 10 squared. 10 squared is 100.",
+       "help": "Work out 36.5 divided by 10 squared.",
        "kind": "number",
        "choices": [],
        "answer": "0.365",
@@ -570,7 +570,7 @@
         "0.365",
         ".365"
        ],
-       "read_aloud": "Work out 36.5 divided by 10 squared. 10 squared is 100.",
+       "read_aloud": "Work out 36.5 divided by 10 squared.",
        "picture": "A place value chart (Tens, Ones, tenths, hundredths, thousandths) with 36.5 in the top row, an arrow from each digit 2 places to the right, the bottom row empty to write in; the label ÷ 10²",
        "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G5-A3.png",
        "source_lesson": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
@@ -1117,7 +1117,7 @@
        ],
        "prompt": "Work out 82.4 ÷ 10².",
        "form_prompt": "Work out 82.4 ÷ 10².",
-       "help": "Work out 82.4 divided by 10 squared. 10 squared is 100.",
+       "help": "Work out 82.4 divided by 10 squared.",
        "kind": "number",
        "choices": [],
        "answer": "0.824",
@@ -1125,7 +1125,7 @@
         "0.824",
         ".824"
        ],
-       "read_aloud": "Work out 82.4 divided by 10 squared. 10 squared is 100.",
+       "read_aloud": "Work out 82.4 divided by 10 squared.",
        "picture": "A place value chart (Tens, Ones, tenths, hundredths, thousandths) with 82.4 in the top row, an arrow from each digit 2 places to the right, the bottom row empty to write in; the label ÷ 10²",
        "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G5-B3.png",
        "source_lesson": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
