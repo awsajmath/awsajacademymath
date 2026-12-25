@@ -114381,5 +114381,26 @@
 ],
 "why": "Jump to the ten first. It splits 5 into 2 easy jumps."
 }
+},
+"442fff2b4c16": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Compare lengths</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Measure the length and the width of a book in cm. Find the difference.</div><div class=\"frame\">Length __ cm &nbsp; Width __ cm &nbsp; Difference __ cm</div><div class=\"answer\" hidden=\"\">Answer: Answers vary: length − width</div></section>",
+"card": "<h4>Teaching point</h4><p>Measure both sides with the 0 mark at the end. Then subtract.</p><h4>How to do it</h4><ol><li>Put 0 at the end of the book. Read the length in cm.</li><li>Turn the ruler. Read the width in cm.</li><li>Difference = length − width. One way: 28 − 21 = 7. Your numbers can be different.</li></ol><h4>ELL access</h4><p>Students say: “I put *0* at the end. / I read the cm. | Length minus width / is the *difference*.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Give each student a book and a cm ruler.</li><li>Measure the long side. Write it.</li><li>Measure the short side. Write it. Subtract.</li></ol><h5>Visual</h5><ol><li>Draw 1 bar for the length and 1 bar for the width.</li><li>Point to the extra part. That is the difference.</li></ol><h5>Teacher words</h5><p>“Start at 0, not at the end of the ruler. The difference tells how much longer.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;length&quot;, &quot;value&quot;: &quot;?&quot;}, {&quot;label&quot;: &quot;width&quot;, &quot;value&quot;: &quot;?&quot;}], &quot;diff&quot;: &quot;?&quot;}, {&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 30, &quot;start&quot;: 0, &quot;end&quot;: 28, &quot;job&quot;: {&quot;t&quot;: &quot;bars&quot;, &quot;L&quot;: [&quot;28 cm&quot;, &quot;21 cm&quot;], &quot;ask&quot;: &quot;diff&quot;, &quot;one&quot;: 1}}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;cm&quot;], &quot;rows&quot;: [&quot;length&quot;, &quot;width&quot;, &quot;difference&quot;], &quot;data&quot;: [[&quot;28&quot;], [&quot;21&quot;], [&quot;7&quot;]], &quot;corner&quot;: &quot;Measure&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Measure&quot;, &quot;cm&quot;], &quot;rows&quot;: [[&quot;length&quot;, &quot;28@1&quot;], [&quot;width&quot;, &quot;21@2&quot;], [&quot;difference&quot;, &quot;7@3&quot;]], &quot;hl&quot;: [-1, 0, 1, 2], &quot;say&quot;: [&quot;Your numbers can be different. {This is one way}.&quot;, &quot;Put 0 at the end. Read the length: |28 cm|.&quot;, &quot;Turn the ruler. Read the width: ~21 cm~.&quot;, &quot;28 − 21 = 7. The difference is [7 cm]. // Length minus width tells how much longer it is. // The length is *7 cm* longer.&quot;], &quot;eq&quot;: [&quot;Difference:&quot;, &quot;7 cm&quot;]}}]\"></div>",
+"l": "g2-compare-lengths",
+"q": "youdo-0",
+"write": {
+"answer": "Answers vary: length − width.",
+"goal": "We measure a book and find the difference.",
+"say": [
+"Put 0 at the end of the book. Read the length in cm.",
+"Turn the ruler. Read the width in cm.",
+"Difference = length − width. One way: 28 − 21 = 7. Your numbers can be different."
+],
+"steps": [
+"Put 0 at the end of the book. Read the length in cm.",
+"Turn the ruler. Read the width in cm.",
+"Difference = length − width. One way: 28 − 21 = 7. Your numbers can be different."
+],
+"why": "The difference tells how much longer the length is than the width."
+}
 }
 }

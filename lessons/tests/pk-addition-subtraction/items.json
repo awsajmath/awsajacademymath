@@ -491,27 +491,30 @@
        "id": "PK_OA_1-standard-post-3",
        "n": 3,
        "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
+        "K.OA.A.1"
        ],
        "review": false,
-       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "ccss_label": "K.OA.A.1",
        "prompt": "Count the yellow counters. Circle how many were added.",
        "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
+       "kind": "choice",
+       "choices": [
+        "4",
+        "7",
+        "3"
        ],
-       "paper_answer": "2",
-       "answer_full": "2 (in the middle)",
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. Read the choices: \"4\", \"7\", \"3\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. Read the choices: \"4\", \"7\", \"3\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "4 7 3",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-post-3.png",
@@ -523,7 +526,7 @@
         "problem": "You Do 1",
         "helper": "stack"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {
@@ -1118,27 +1121,30 @@
        "id": "PK_OA_1-priority-post-3",
        "n": 3,
        "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
+        "K.OA.A.1"
        ],
        "review": false,
-       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "ccss_label": "K.OA.A.1",
        "prompt": "Count the yellow counters. Circle how many were added.",
        "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
+       "kind": "choice",
+       "choices": [
+        "4",
+        "7",
+        "3"
        ],
-       "paper_answer": "2",
-       "answer_full": "2 (in the middle)",
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. Read the choices: \"4\", \"7\", \"3\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. Read the choices: \"4\", \"7\", \"3\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "4 7 3",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-post-3.png",
@@ -1150,7 +1156,7 @@
         "problem": "You Do 1",
         "helper": "stack"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {
@@ -1731,27 +1737,30 @@
        "id": "PK_OA_1-essential-post-3",
        "n": 3,
        "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
+        "K.OA.A.1"
        ],
        "review": false,
-       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "ccss_label": "K.OA.A.1",
        "prompt": "Count the yellow counters. Circle how many were added.",
        "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
+       "kind": "choice",
+       "choices": [
+        "4",
+        "7",
+        "3"
        ],
-       "paper_answer": "2",
-       "answer_full": "2 (in the middle)",
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. Read the choices: \"4\", \"7\", \"3\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. Read the choices: \"4\", \"7\", \"3\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "4 7 3",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-post-3.png",
@@ -1763,7 +1772,7 @@
         "problem": "You Do 1",
         "helper": "stack"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {
