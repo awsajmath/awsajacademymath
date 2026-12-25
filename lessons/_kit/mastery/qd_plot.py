@@ -133,8 +133,8 @@ class K_:
         summed(p, f'{T} − {q} =', str(n)); p['tools'] = [dict(k='numberline', **{'from': 0}, to=10 if T <= 10 else 20, step=1, jumps=[[q, T, f'+{n}']]), dict(k='partwhole', whole=T, parts=[q, '?'], answer=n)]
         return s.dfig(p, g, k, str(n))
     def all_(s, g, how='table', done=0):
-        t = g['th']; ks = sorted(g['c']); T = sum(g['c'].values()); L = ', '.join(f'{V(g, k)} has {g["c"][k]}' for k in ks)
-        p = P(f'Draw an X for each {t.one}. Use the {how}.', [f'Read the numbers: {V(g, ks[0])} has [[{g["c"][ks[0]]}]]' if how == 'table' else f'Read the numbers: {V(g, ks[0])} is there [[{g["c"][ks[0]]}]] time' + 's' * (g["c"][ks[0]] > 1), 'Draw the X marks: do every number', f'Check: [[{T}]] Xs in all'], f'{L}. {T} Xs in all.', [s.tool(g)], (f'1 X is 1 {t.one}. / I draw it above the number.', f'I check. There are [{T}] X marks.'), s.cv(g), q=True, done=done)
+        t = g['th']; ks = sorted(g['c']); T = sum(g['c'].values()); L = ', '.join(f'{V(g, k)} has {s.XS(g["c"][k])}' for k in ks)
+        p = P(f'Draw an X for each {t.one}. Use the {how}.', [f'Read the numbers: {V(g, ks[0])} has [[{g["c"][ks[0]]}]]', 'Draw the X marks: do every number', f'Check: [[{T}]] Xs in all'], f'{L}. {T} in all.', [s.tool(g)], (f'1 X is 1 {t.one}. / I draw it above the number.', f'I check. There are [{T}] X marks.'), s.cv(g), q=True, done=done)
         L = [g['c'][k] for k in ks]; summed(p, ' + '.join(map(str, L)) + ' =', str(T)); p['tools'] += [dict(k='barmodel', mode='partwhole', whole='?', parts=L, answer=T)]
         A = plot(g, {}, over=how); A = low(A) if g['den'] == 1 else A; Z = plot(g, col={}, lab=tuple(ks), over=how); p['fig'] = [A, Z]; return art(p, A, Z, str(T), True)
     # ---- measure with a ruler (Grade 3)
