@@ -96,6 +96,26 @@
      "tested": true
     },
     {
+     "id": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places",
+     "title": "Order and compare any decimals with up to 3 decimal places",
+     "week": "W07",
+     "codes": [
+      "4.NF.C.7",
+      "5.NBT.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Add_decimals_with_the_same_number_of_decimal_places",
+     "title": "Add decimals with the same number of decimal places",
+     "week": "W07",
+     "codes": [
+      "5.NBT.B.7",
+      "4.NBT.B.4"
+     ],
+     "tested": true
+    },
+    {
      "id": "G5_Add_and_subtract_decimals",
      "title": "Add and subtract decimals",
      "week": "W08",
@@ -130,6 +150,16 @@
       "5.NBT.B.7"
      ],
      "tested": false
+    },
+    {
+     "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
+     "title": "Subtract decimals with the same number of decimal places",
+     "week": "W08",
+     "codes": [
+      "5.NBT.B.7",
+      "4.NBT.B.4"
+     ],
+     "tested": true
     },
     {
      "id": "G5_Divide_decimals_by_integers",
@@ -230,8 +260,8 @@
      "name": "Version A",
      "paper": "g5-decimals/standard-pre.pdf",
      "key": "g5-decimals/standard-pre-key.pdf",
-     "pages": 7,
-     "minutes": 8,
+     "pages": 8,
+     "minutes": 11,
      "items": [
       {
        "id": "G5_NBT_3-standard-pre-1",
@@ -562,17 +592,145 @@
         "6": "5",
         "1.8": "2.5"
        }
+      },
+      {
+       "id": "G5_NBT_3-standard-pre-9",
+       "n": 9,
+       "ccss": [
+        "5.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.3",
+       "prompt": "Order from smallest to greatest: 0.25, 0.674, 0.446, 0.105",
+       "form_prompt": "Order from smallest to greatest: 0.25, 0.674, 0.446, 0.105 (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.105; 0.25; 0.446; 0.674",
+       "accept": [
+        "0.105; 0.25; 0.446; 0.674",
+        "0.105, 0.25, 0.446, 0.674"
+       ],
+       "paper_answer": "0.105, 0.25, 0.446, 0.674",
+       "answer_full": "0.105, 0.25, 0.446, 0.674",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest: 0.25, 0.674, 0.446, 0.105\" Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest: 0.25, 0.674, 0.446, 0.105\" Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places",
+        "title": "Order and compare any decimals with up to 3 decimal places",
+        "url": "/lessons/g4-order-and-compare-any-decimals-with-up-to-3-decimal-places/",
+        "week": "W07",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.405": "0.105",
+        "0.45": "0.25",
+        "0.546": "0.446",
+        "0.654": "0.674"
+       }
+      },
+      {
+       "id": "G5_NBT_3-standard-pre-10",
+       "n": 10,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Add. Use the column method.",
+       "form_prompt": "Add. Use the column method. 4.15 + 1.78 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5.93",
+       "accept": [
+        "5.93"
+       ],
+       "paper_answer": "5.93",
+       "answer_full": "5.93",
+       "points": 1,
+       "help": "Say: \"Add. Use the column method.\" Point to the picture. Read the answer line: \"4.15 + 1.78 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add. Use the column method.\" Point to the picture. Read the answer line: \"4.15 + 1.78 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4.15 + 1.78 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-10.png",
+       "source_lesson": {
+        "id": "G4_Add_decimals_with_the_same_number_of_decimal_places",
+        "title": "Add decimals with the same number of decimal places",
+        "url": "/lessons/g4-add-decimals-with-the-same-number-of-decimal-places/",
+        "week": "W07",
+        "problem": "Exit ticket 1",
+        "helper": "col"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3.78": "1.78",
+        "4.45": "4.15",
+        "8.23": "5.93"
+       }
+      },
+      {
+       "id": "G5_NBT_3-standard-pre-11",
+       "n": 11,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Subtract in columns.",
+       "form_prompt": "Subtract in columns.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3.15",
+       "accept": [
+        "3.15"
+       ],
+       "paper_answer": "3.15",
+       "answer_full": "3.15",
+       "points": 1,
+       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-11.png",
+       "source_lesson": {
+        "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
+        "title": "Subtract decimals with the same number of decimal places",
+        "url": "/lessons/g4-subtract-decimals-with-the-same-number-of-decimal-places/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "colsub"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2.18": "2.28",
+        "7.43": "5.43",
+        "5.25": "3.15"
+       }
       }
      ],
      "part1_items": 11,
-     "paper_numbers": "Part 1: 1 to 11; Part 2 (these items): 12 to 19"
+     "paper_numbers": "Part 1: 1 to 11; Part 2 (these items): 12 to 22"
     },
     "post": {
      "name": "Version B",
      "paper": "g5-decimals/standard-post.pdf",
      "key": "g5-decimals/standard-post-key.pdf",
-     "pages": 3,
-     "minutes": 8,
+     "pages": 4,
+     "minutes": 11,
      "items": [
       {
        "id": "G5_NBT_3-standard-post-1",
@@ -903,6 +1061,134 @@
         "6": "7",
         "1.8": "1.4"
        }
+      },
+      {
+       "id": "G5_NBT_3-standard-post-9",
+       "n": 9,
+       "ccss": [
+        "5.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.3",
+       "prompt": "Order from smallest to greatest: 0.35, 0.664, 0.576, 0.205",
+       "form_prompt": "Order from smallest to greatest: 0.35, 0.664, 0.576, 0.205 (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.205; 0.35; 0.576; 0.664",
+       "accept": [
+        "0.205; 0.35; 0.576; 0.664",
+        "0.205, 0.35, 0.576, 0.664"
+       ],
+       "paper_answer": "0.205, 0.35, 0.576, 0.664",
+       "answer_full": "0.205, 0.35, 0.576, 0.664",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest: 0.35, 0.664, 0.576, 0.205\" Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest: 0.35, 0.664, 0.576, 0.205\" Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places",
+        "title": "Order and compare any decimals with up to 3 decimal places",
+        "url": "/lessons/g4-order-and-compare-any-decimals-with-up-to-3-decimal-places/",
+        "week": "W07",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.405": "0.205",
+        "0.45": "0.35",
+        "0.546": "0.576",
+        "0.654": "0.664"
+       }
+      },
+      {
+       "id": "G5_NBT_3-standard-post-10",
+       "n": 10,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Add. Use the column method.",
+       "form_prompt": "Add. Use the column method. 3.45 + 2.78 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6.23",
+       "accept": [
+        "6.23"
+       ],
+       "paper_answer": "6.23",
+       "answer_full": "6.23",
+       "points": 1,
+       "help": "Say: \"Add. Use the column method.\" Point to the picture. Read the answer line: \"3.45 + 2.78 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add. Use the column method.\" Point to the picture. Read the answer line: \"3.45 + 2.78 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3.45 + 2.78 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-10.png",
+       "source_lesson": {
+        "id": "G4_Add_decimals_with_the_same_number_of_decimal_places",
+        "title": "Add decimals with the same number of decimal places",
+        "url": "/lessons/g4-add-decimals-with-the-same-number-of-decimal-places/",
+        "week": "W07",
+        "problem": "Exit ticket 1",
+        "helper": "col"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3.78": "2.78",
+        "4.45": "3.45",
+        "8.23": "6.23"
+       }
+      },
+      {
+       "id": "G5_NBT_3-standard-post-11",
+       "n": 11,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Subtract in columns.",
+       "form_prompt": "Subtract in columns.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3.95",
+       "accept": [
+        "3.95"
+       ],
+       "paper_answer": "3.95",
+       "answer_full": "3.95",
+       "points": 1,
+       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-11.png",
+       "source_lesson": {
+        "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
+        "title": "Subtract decimals with the same number of decimal places",
+        "url": "/lessons/g4-subtract-decimals-with-the-same-number-of-decimal-places/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "colsub"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2.18": "2.48",
+        "7.43": "6.43",
+        "5.25": "3.95"
+       }
       }
      ]
     }
@@ -952,6 +1238,16 @@
      "tested": true
     },
     {
+     "id": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places",
+     "title": "Order and compare any decimals with up to 3 decimal places",
+     "week": "W07",
+     "codes": [
+      "4.NF.C.7",
+      "5.NBT.A.3"
+     ],
+     "tested": true
+    },
+    {
      "id": "G5_Round_decimals",
      "title": "Round decimals",
      "week": "W08",
@@ -966,6 +1262,26 @@
      "week": "W08",
      "codes": [
       "5.NBT.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Add_decimals_with_the_same_number_of_decimal_places",
+     "title": "Add decimals with the same number of decimal places",
+     "week": "W08",
+     "codes": [
+      "5.NBT.B.7",
+      "4.NBT.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
+     "title": "Subtract decimals with the same number of decimal places",
+     "week": "W08",
+     "codes": [
+      "5.NBT.B.7",
+      "4.NBT.B.4"
      ],
      "tested": true
     },
@@ -1086,8 +1402,8 @@
      "name": "Version A",
      "paper": "g5-decimals/priority-pre.pdf",
      "key": "g5-decimals/priority-pre-key.pdf",
-     "pages": 7,
-     "minutes": 8,
+     "pages": 8,
+     "minutes": 11,
      "items": [
       {
        "id": "G5_NBT_3-priority-pre-1",
@@ -1402,17 +1718,145 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_3-priority-pre-9",
+       "n": 9,
+       "ccss": [
+        "5.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.3",
+       "prompt": "Order from smallest to greatest: 0.25, 0.674, 0.446, 0.105",
+       "form_prompt": "Order from smallest to greatest: 0.25, 0.674, 0.446, 0.105 (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.105; 0.25; 0.446; 0.674",
+       "accept": [
+        "0.105; 0.25; 0.446; 0.674",
+        "0.105, 0.25, 0.446, 0.674"
+       ],
+       "paper_answer": "0.105, 0.25, 0.446, 0.674",
+       "answer_full": "0.105, 0.25, 0.446, 0.674",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest: 0.25, 0.674, 0.446, 0.105\" Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest: 0.25, 0.674, 0.446, 0.105\" Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places",
+        "title": "Order and compare any decimals with up to 3 decimal places",
+        "url": "/lessons/g4-order-and-compare-any-decimals-with-up-to-3-decimal-places/",
+        "week": "W07",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.405": "0.105",
+        "0.45": "0.25",
+        "0.546": "0.446",
+        "0.654": "0.674"
+       }
+      },
+      {
+       "id": "G5_NBT_3-priority-pre-10",
+       "n": 10,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Add. Use the column method.",
+       "form_prompt": "Add. Use the column method. 4.15 + 1.78 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5.93",
+       "accept": [
+        "5.93"
+       ],
+       "paper_answer": "5.93",
+       "answer_full": "5.93",
+       "points": 1,
+       "help": "Say: \"Add. Use the column method.\" Point to the picture. Read the answer line: \"4.15 + 1.78 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add. Use the column method.\" Point to the picture. Read the answer line: \"4.15 + 1.78 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4.15 + 1.78 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-10.png",
+       "source_lesson": {
+        "id": "G4_Add_decimals_with_the_same_number_of_decimal_places",
+        "title": "Add decimals with the same number of decimal places",
+        "url": "/lessons/g4-add-decimals-with-the-same-number-of-decimal-places/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "col"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3.78": "1.78",
+        "4.45": "4.15",
+        "8.23": "5.93"
+       }
+      },
+      {
+       "id": "G5_NBT_3-priority-pre-11",
+       "n": 11,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Subtract in columns.",
+       "form_prompt": "Subtract in columns.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3.15",
+       "accept": [
+        "3.15"
+       ],
+       "paper_answer": "3.15",
+       "answer_full": "3.15",
+       "points": 1,
+       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-11.png",
+       "source_lesson": {
+        "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
+        "title": "Subtract decimals with the same number of decimal places",
+        "url": "/lessons/g4-subtract-decimals-with-the-same-number-of-decimal-places/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "colsub"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2.18": "2.28",
+        "7.43": "5.43",
+        "5.25": "3.15"
+       }
       }
      ],
      "part1_items": 11,
-     "paper_numbers": "Part 1: 1 to 11; Part 2 (these items): 12 to 19"
+     "paper_numbers": "Part 1: 1 to 11; Part 2 (these items): 12 to 22"
     },
     "post": {
      "name": "Version B",
      "paper": "g5-decimals/priority-post.pdf",
      "key": "g5-decimals/priority-post-key.pdf",
-     "pages": 3,
-     "minutes": 8,
+     "pages": 4,
+     "minutes": 11,
      "items": [
       {
        "id": "G5_NBT_3-priority-post-1",
@@ -1729,6 +2173,134 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_3-priority-post-9",
+       "n": 9,
+       "ccss": [
+        "5.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.3",
+       "prompt": "Order from smallest to greatest: 0.35, 0.664, 0.576, 0.205",
+       "form_prompt": "Order from smallest to greatest: 0.35, 0.664, 0.576, 0.205 (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.205; 0.35; 0.576; 0.664",
+       "accept": [
+        "0.205; 0.35; 0.576; 0.664",
+        "0.205, 0.35, 0.576, 0.664"
+       ],
+       "paper_answer": "0.205, 0.35, 0.576, 0.664",
+       "answer_full": "0.205, 0.35, 0.576, 0.664",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest: 0.35, 0.664, 0.576, 0.205\" Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest: 0.35, 0.664, 0.576, 0.205\" Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places",
+        "title": "Order and compare any decimals with up to 3 decimal places",
+        "url": "/lessons/g4-order-and-compare-any-decimals-with-up-to-3-decimal-places/",
+        "week": "W07",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.405": "0.205",
+        "0.45": "0.35",
+        "0.546": "0.576",
+        "0.654": "0.664"
+       }
+      },
+      {
+       "id": "G5_NBT_3-priority-post-10",
+       "n": 10,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Add. Use the column method.",
+       "form_prompt": "Add. Use the column method. 3.45 + 2.78 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6.23",
+       "accept": [
+        "6.23"
+       ],
+       "paper_answer": "6.23",
+       "answer_full": "6.23",
+       "points": 1,
+       "help": "Say: \"Add. Use the column method.\" Point to the picture. Read the answer line: \"3.45 + 2.78 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add. Use the column method.\" Point to the picture. Read the answer line: \"3.45 + 2.78 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3.45 + 2.78 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-10.png",
+       "source_lesson": {
+        "id": "G4_Add_decimals_with_the_same_number_of_decimal_places",
+        "title": "Add decimals with the same number of decimal places",
+        "url": "/lessons/g4-add-decimals-with-the-same-number-of-decimal-places/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "col"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3.78": "2.78",
+        "4.45": "3.45",
+        "8.23": "6.23"
+       }
+      },
+      {
+       "id": "G5_NBT_3-priority-post-11",
+       "n": 11,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Subtract in columns.",
+       "form_prompt": "Subtract in columns.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3.95",
+       "accept": [
+        "3.95"
+       ],
+       "paper_answer": "3.95",
+       "answer_full": "3.95",
+       "points": 1,
+       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-11.png",
+       "source_lesson": {
+        "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
+        "title": "Subtract decimals with the same number of decimal places",
+        "url": "/lessons/g4-subtract-decimals-with-the-same-number-of-decimal-places/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "colsub"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2.18": "2.48",
+        "7.43": "6.43",
+        "5.25": "3.95"
+       }
       }
      ]
     }
@@ -1742,7 +2314,17 @@
     {
      "id": "G5_Place_value_within_1",
      "title": "Place value within 1",
-     "week": "W07",
+     "week": "W06",
+     "codes": [
+      "5.NBT.A.1",
+      "5.NBT.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Place_value_integers_and_decimals",
+     "title": "Place value - integers and decimals",
+     "week": "W06",
      "codes": [
       "5.NBT.A.1",
       "5.NBT.A.3"
@@ -1756,7 +2338,7 @@
      "codes": [
       "5.NBT.A.1"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G5_Read_write_decimals_thousandths",
@@ -1768,11 +2350,11 @@
      "tested": true
     },
     {
-     "id": "G5_Place_value_integers_and_decimals",
-     "title": "Place value - integers and decimals",
+     "id": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places",
+     "title": "Order and compare any decimals with up to 3 decimal places",
      "week": "W07",
      "codes": [
-      "5.NBT.A.1",
+      "4.NF.C.7",
       "5.NBT.A.3"
      ],
      "tested": true
@@ -1787,11 +2369,40 @@
      "tested": true
     },
     {
-     "id": "G5_Powers_of_10_with_exponents",
-     "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
+     "id": "G4_Add_decimals_with_the_same_number_of_decimal_places",
+     "title": "Add decimals with the same number of decimal places",
      "week": "W08",
      "codes": [
+      "5.NBT.B.7",
+      "4.NBT.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
+     "title": "Subtract decimals with the same number of decimal places",
+     "week": "W08",
+     "codes": [
+      "5.NBT.B.7",
+      "4.NBT.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Powers_of_10_with_exponents",
+     "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
+     "week": "W09",
+     "codes": [
       "5.NBT.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Multiply_decimals_by_integers",
+     "title": "Multiply decimals by integers",
+     "week": "W09",
+     "codes": [
+      "5.NBT.B.7"
      ],
      "tested": true
     },
@@ -1803,6 +2414,15 @@
       "5.NBT.B.7"
      ],
      "tested": true
+    },
+    {
+     "id": "G5_Divide_decimals_by_integers",
+     "title": "Divide decimals by integers",
+     "week": "W10",
+     "codes": [
+      "5.NBT.B.7"
+     ],
+     "tested": false
     },
     {
      "id": "G5_Divide_by_a_decimal",
@@ -1822,23 +2442,17 @@
       "level": "WARN",
       "where": "G5.NBT.3 Essential pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Compare_digit_values as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Place_value_integers_and_decimals as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.3 Essential pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Place_value_integers_and_decimals as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.NBT.3 Essential pre 5",
-      "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Round_decimals as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G5.NBT.3 Essential pre 6",
+      "where": "G5.NBT.3 Essential pre 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G5_Powers_of_10_with_exponents as the lesson has it"
      },
@@ -1858,23 +2472,17 @@
       "level": "WARN",
       "where": "G5.NBT.3 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Compare_digit_values as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Place_value_integers_and_decimals as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.3 Essential post 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Place_value_integers_and_decimals as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.NBT.3 Essential post 5",
-      "rule": "numbers",
       "msg": "no number to change: You Do 2 of G5_Round_decimals as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G5.NBT.3 Essential post 6",
+      "where": "G5.NBT.3 Essential post 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G5_Powers_of_10_with_exponents as the lesson has it"
      },
@@ -1889,6 +2497,18 @@
       "where": "G5.NBT.3 Essential post 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G5_Divide_by_a_decimal as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.3 Essential",
+      "rule": "sampled",
+      "msg": "\"Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left\" (G5_Compare_digit_values, W07) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.3 Essential",
+      "rule": "sampled",
+      "msg": "\"Divide decimals by integers\" (G5_Divide_decimals_by_integers, W10) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -1897,8 +2517,8 @@
      "name": "Version A",
      "paper": "g5-decimals/essential-pre.pdf",
      "key": "g5-decimals/essential-pre-key.pdf",
-     "pages": 7,
-     "minutes": 8,
+     "pages": 8,
+     "minutes": 11,
      "items": [
       {
        "id": "G5_NBT_3-essential-pre-1",
@@ -1932,7 +2552,7 @@
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
         "url": "/lessons/g5-place-value-within-1/",
-        "week": "W07",
+        "week": "W06",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -1946,36 +2566,38 @@
        "id": "G5_NBT_3-essential-pre-2",
        "n": 2,
        "ccss": [
-        "5.NBT.A.1"
+        "5.NBT.A.1",
+        "5.NBT.A.3"
        ],
        "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Compare the 4 in the ones place and the 4 in the tenths place.",
-       "form_prompt": "Compare the 4 in the ones place and the 4 in the tenths place. 4 = ___ × 0.4",
-       "form": "as on paper",
-       "kind": "number",
+       "ccss_label": "5.NBT.A.1 · 5.NBT.A.3",
+       "prompt": "Complete the sentences.",
+       "form_prompt": "Complete the sentences. Tens: (a) ___ Ones: (b) ___ Tenths: (c) ___ Hundredths: (d) ___ Thousandths: (e) ___ The number is (f) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "10",
+       "answer": "1; 4; 0; 6; 2; 14.062",
        "accept": [
-        "10"
+        "1; 4; 0; 6; 2; 14.062",
+        "1, 4, 0, 6, 2, 14.062"
        ],
-       "paper_answer": "10",
-       "answer_full": "10 (4 is 10 times 0.4)",
+       "paper_answer": "14.062",
+       "answer_full": "1 ten, 4 ones, 0 tenths, 6 hundredths, 2 thousandths; 14.062",
        "points": 1,
-       "help": "Say: \"Compare the 4 in the ones place and the 4 in the tenths place.\" Point to the picture. Read the answer line: \"4 = blank × 0.4\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Compare the 4 in the ones place and the 4 in the tenths place.\" Point to the picture. Read the answer line: \"4 = blank × 0.4\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"Tens: blank Ones: blank Tenths: blank Hundredths: blank Thousandths: blank The number is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"Tens: blank Ones: blank Tenths: blank Hundredths: blank Thousandths: blank The number is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4 = ___ × 0.4",
+       "answer_line": "Tens: ___ Ones: ___ Tenths: ___ Hundredths: ___ Thousandths: ___ The number is ___ .",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-2.png",
        "source_lesson": {
-        "id": "G5_Compare_digit_values",
-        "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
-        "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
-        "week": "W07",
-        "problem": "Exit ticket 2",
-        "helper": "pv"
+        "id": "G5_Place_value_integers_and_decimals",
+        "title": "Place value - integers and decimals",
+        "url": "/lessons/g5-place-value-integers-and-decimals/",
+        "week": "W06",
+        "problem": "You Do 1",
+        "helper": "ch"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2027,46 +2649,6 @@
        "id": "G5_NBT_3-essential-pre-4",
        "n": 4,
        "ccss": [
-        "5.NBT.A.1",
-        "5.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1 · 5.NBT.A.3",
-       "prompt": "Complete the sentences.",
-       "form_prompt": "Complete the sentences. Tens: (a) ___ Ones: (b) ___ Tenths: (c) ___ Hundredths: (d) ___ Thousandths: (e) ___ The number is (f) ___ . Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "1; 4; 0; 6; 2; 14.062",
-       "accept": [
-        "1; 4; 0; 6; 2; 14.062",
-        "1, 4, 0, 6, 2, 14.062"
-       ],
-       "paper_answer": "14.062",
-       "answer_full": "1 ten, 4 ones, 0 tenths, 6 hundredths, 2 thousandths; 14.062",
-       "points": 1,
-       "help": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"Tens: blank Ones: blank Tenths: blank Hundredths: blank Thousandths: blank The number is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"Tens: blank Ones: blank Tenths: blank Hundredths: blank Thousandths: blank The number is blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Tens: ___ Ones: ___ Tenths: ___ Hundredths: ___ Thousandths: ___ The number is ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-4.png",
-       "source_lesson": {
-        "id": "G5_Place_value_integers_and_decimals",
-        "title": "Place value - integers and decimals",
-        "url": "/lessons/g5-place-value-integers-and-decimals/",
-        "week": "W07",
-        "problem": "You Do 1",
-        "helper": "ch"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_NBT_3-essential-pre-5",
-       "n": 5,
-       "ccss": [
         "5.NBT.A.4"
        ],
        "review": false,
@@ -2089,7 +2671,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-5.png",
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-4.png",
        "source_lesson": {
         "id": "G5_Round_decimals",
         "title": "Round decimals",
@@ -2102,8 +2684,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_3-essential-pre-6",
-       "n": 6,
+       "id": "G5_NBT_3-essential-pre-5",
+       "n": 5,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -2127,17 +2709,59 @@
        "answer_line": "3.4 × 10² = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-6.png",
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-5.png",
        "source_lesson": {
         "id": "G5_Powers_of_10_with_exponents",
         "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
         "url": "/lessons/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 2",
         "helper": "pv_shift"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_3-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Use the column method. Work out 5.3 × 5.",
+       "form_prompt": "Use the column method. Work out 5.3 × 5. 5.3 × 5 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "26.5",
+       "accept": [
+        "26.5"
+       ],
+       "paper_answer": "26.5",
+       "answer_full": "26.5",
+       "points": 1,
+       "help": "Say: \"Use the column method. Work out 5.3 × 5.\" Point to the picture. Read the answer line: \"5.3 × 5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the column method. Work out 5.3 × 5.\" Point to the picture. Read the answer line: \"5.3 × 5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5.3 × 5 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-6.png",
+       "source_lesson": {
+        "id": "G5_Multiply_decimals_by_integers",
+        "title": "Multiply decimals by integers",
+        "url": "/lessons/g5-multiply-decimals-by-integers/",
+        "week": "W09",
+        "problem": "Exit ticket 1",
+        "helper": "colmul"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "5",
+        "4.3": "5.3",
+        "17.2": "26.5"
+       }
       },
       {
        "id": "G5_NBT_3-essential-pre-7",
@@ -2214,17 +2838,145 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_3-essential-pre-9",
+       "n": 9,
+       "ccss": [
+        "5.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.3",
+       "prompt": "Order from smallest to greatest: 0.25, 0.674, 0.446, 0.105",
+       "form_prompt": "Order from smallest to greatest: 0.25, 0.674, 0.446, 0.105 (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.105; 0.25; 0.446; 0.674",
+       "accept": [
+        "0.105; 0.25; 0.446; 0.674",
+        "0.105, 0.25, 0.446, 0.674"
+       ],
+       "paper_answer": "0.105, 0.25, 0.446, 0.674",
+       "answer_full": "0.105, 0.25, 0.446, 0.674",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest: 0.25, 0.674, 0.446, 0.105\" Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest: 0.25, 0.674, 0.446, 0.105\" Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places",
+        "title": "Order and compare any decimals with up to 3 decimal places",
+        "url": "/lessons/g4-order-and-compare-any-decimals-with-up-to-3-decimal-places/",
+        "week": "W07",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.405": "0.105",
+        "0.45": "0.25",
+        "0.546": "0.446",
+        "0.654": "0.674"
+       }
+      },
+      {
+       "id": "G5_NBT_3-essential-pre-10",
+       "n": 10,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Add. Use the column method.",
+       "form_prompt": "Add. Use the column method. 4.15 + 1.78 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5.93",
+       "accept": [
+        "5.93"
+       ],
+       "paper_answer": "5.93",
+       "answer_full": "5.93",
+       "points": 1,
+       "help": "Say: \"Add. Use the column method.\" Point to the picture. Read the answer line: \"4.15 + 1.78 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add. Use the column method.\" Point to the picture. Read the answer line: \"4.15 + 1.78 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4.15 + 1.78 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-10.png",
+       "source_lesson": {
+        "id": "G4_Add_decimals_with_the_same_number_of_decimal_places",
+        "title": "Add decimals with the same number of decimal places",
+        "url": "/lessons/g4-add-decimals-with-the-same-number-of-decimal-places/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "col"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3.78": "1.78",
+        "4.45": "4.15",
+        "8.23": "5.93"
+       }
+      },
+      {
+       "id": "G5_NBT_3-essential-pre-11",
+       "n": 11,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Subtract in columns.",
+       "form_prompt": "Subtract in columns.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3.15",
+       "accept": [
+        "3.15"
+       ],
+       "paper_answer": "3.15",
+       "answer_full": "3.15",
+       "points": 1,
+       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-11.png",
+       "source_lesson": {
+        "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
+        "title": "Subtract decimals with the same number of decimal places",
+        "url": "/lessons/g4-subtract-decimals-with-the-same-number-of-decimal-places/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "colsub"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2.18": "2.28",
+        "7.43": "5.43",
+        "5.25": "3.15"
+       }
       }
      ],
      "part1_items": 11,
-     "paper_numbers": "Part 1: 1 to 11; Part 2 (these items): 12 to 19"
+     "paper_numbers": "Part 1: 1 to 11; Part 2 (these items): 12 to 22"
     },
     "post": {
      "name": "Version B",
      "paper": "g5-decimals/essential-post.pdf",
      "key": "g5-decimals/essential-post-key.pdf",
-     "pages": 3,
-     "minutes": 8,
+     "pages": 4,
+     "minutes": 11,
      "items": [
       {
        "id": "G5_NBT_3-essential-post-1",
@@ -2258,7 +3010,7 @@
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
         "url": "/lessons/g5-place-value-within-1/",
-        "week": "W07",
+        "week": "W06",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -2272,37 +3024,38 @@
        "id": "G5_NBT_3-essential-post-2",
        "n": 2,
        "ccss": [
-        "5.NBT.A.1"
+        "5.NBT.A.1",
+        "5.NBT.A.3"
        ],
        "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Write the value of each 5.",
-       "form_prompt": "Write the value of each 5. tens: (a) ___ ones: (b) ___ Type the answers in order, with a ; between them.",
+       "ccss_label": "5.NBT.A.1 · 5.NBT.A.3",
+       "prompt": "Write the value of the 3 in each number.",
+       "form_prompt": "Write the value of the 3 in each number. 3.041: (a) ___ 70.36: (b) ___ 0.003: (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "50; 5",
+       "answer": "3; 0.3; 0.003",
        "accept": [
-        "50; 5",
-        "50, 5"
+        "3; 0.3; 0.003",
+        "3, 0.3, 0.003"
        ],
-       "paper_answer": "50; 5",
-       "answer_full": "50; 5",
+       "paper_answer": "3; 0.3; 0.003",
+       "answer_full": "3; 0.3; 0.003",
        "points": 1,
-       "help": "Say: \"Write the value of each 5.\" Point to the picture. Read the answer line: \"tens: blank ones: blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the value of each 5.\" Point to the picture. Read the answer line: \"tens: blank ones: blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the value of the 3 in each number.\" Read the answer line: \"3.041: blank 70.36: blank 0.003: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the value of the 3 in each number.\" Read the answer line: \"3.041: blank 70.36: blank 0.003: blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "tens: ___ ones: ___",
+       "answer_line": "3.041: ___ 70.36: ___ 0.003: ___",
        "scoring": "teacher",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-2.png",
        "source_lesson": {
-        "id": "G5_Compare_digit_values",
-        "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
-        "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
-        "week": "W07",
-        "problem": "You Do 1",
-        "helper": "WR"
+        "id": "G5_Place_value_integers_and_decimals",
+        "title": "Place value - integers and decimals",
+        "url": "/lessons/g5-place-value-integers-and-decimals/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2354,46 +3107,6 @@
        "id": "G5_NBT_3-essential-post-4",
        "n": 4,
        "ccss": [
-        "5.NBT.A.1",
-        "5.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1 · 5.NBT.A.3",
-       "prompt": "Write the value of the 3 in each number.",
-       "form_prompt": "Write the value of the 3 in each number. 3.041: (a) ___ 70.36: (b) ___ 0.003: (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3; 0.3; 0.003",
-       "accept": [
-        "3; 0.3; 0.003",
-        "3, 0.3, 0.003"
-       ],
-       "paper_answer": "3; 0.3; 0.003",
-       "answer_full": "3; 0.3; 0.003",
-       "points": 1,
-       "help": "Say: \"Write the value of the 3 in each number.\" Read the answer line: \"3.041: blank 70.36: blank 0.003: blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the value of the 3 in each number.\" Read the answer line: \"3.041: blank 70.36: blank 0.003: blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "3.041: ___ 70.36: ___ 0.003: ___",
-       "scoring": "teacher",
-       "picture": false,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-4.png",
-       "source_lesson": {
-        "id": "G5_Place_value_integers_and_decimals",
-        "title": "Place value - integers and decimals",
-        "url": "/lessons/g5-place-value-integers-and-decimals/",
-        "week": "W07",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_NBT_3-essential-post-5",
-       "n": 5,
-       "ccss": [
         "5.NBT.A.4"
        ],
        "review": false,
@@ -2416,7 +3129,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-5.png",
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-4.png",
        "source_lesson": {
         "id": "G5_Round_decimals",
         "title": "Round decimals",
@@ -2429,8 +3142,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_3-essential-post-6",
-       "n": 6,
+       "id": "G5_NBT_3-essential-post-5",
+       "n": 5,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -2454,17 +3167,59 @@
        "answer_line": "68 ÷ 10¹ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-6.png",
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-5.png",
        "source_lesson": {
         "id": "G5_Powers_of_10_with_exponents",
         "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
         "url": "/lessons/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 3",
         "helper": "pv_shift"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_3-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Use the column method. Work out 6.3 × 6.",
+       "form_prompt": "Use the column method. Work out 6.3 × 6. 6.3 × 6 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "37.8",
+       "accept": [
+        "37.8"
+       ],
+       "paper_answer": "37.8",
+       "answer_full": "37.8",
+       "points": 1,
+       "help": "Say: \"Use the column method. Work out 6.3 × 6.\" Point to the picture. Read the answer line: \"6.3 × 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the column method. Work out 6.3 × 6.\" Point to the picture. Read the answer line: \"6.3 × 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6.3 × 6 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-6.png",
+       "source_lesson": {
+        "id": "G5_Multiply_decimals_by_integers",
+        "title": "Multiply decimals by integers",
+        "url": "/lessons/g5-multiply-decimals-by-integers/",
+        "week": "W09",
+        "problem": "Exit ticket 1",
+        "helper": "colmul"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "6",
+        "4.3": "6.3",
+        "17.2": "37.8"
+       }
       },
       {
        "id": "G5_NBT_3-essential-post-7",
@@ -2542,6 +3297,134 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_3-essential-post-9",
+       "n": 9,
+       "ccss": [
+        "5.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.3",
+       "prompt": "Order from smallest to greatest: 0.35, 0.664, 0.576, 0.205",
+       "form_prompt": "Order from smallest to greatest: 0.35, 0.664, 0.576, 0.205 (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.205; 0.35; 0.576; 0.664",
+       "accept": [
+        "0.205; 0.35; 0.576; 0.664",
+        "0.205, 0.35, 0.576, 0.664"
+       ],
+       "paper_answer": "0.205, 0.35, 0.576, 0.664",
+       "answer_full": "0.205, 0.35, 0.576, 0.664",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest: 0.35, 0.664, 0.576, 0.205\" Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest: 0.35, 0.664, 0.576, 0.205\" Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places",
+        "title": "Order and compare any decimals with up to 3 decimal places",
+        "url": "/lessons/g4-order-and-compare-any-decimals-with-up-to-3-decimal-places/",
+        "week": "W07",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.405": "0.205",
+        "0.45": "0.35",
+        "0.546": "0.576",
+        "0.654": "0.664"
+       }
+      },
+      {
+       "id": "G5_NBT_3-essential-post-10",
+       "n": 10,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Add. Use the column method.",
+       "form_prompt": "Add. Use the column method. 3.45 + 2.78 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6.23",
+       "accept": [
+        "6.23"
+       ],
+       "paper_answer": "6.23",
+       "answer_full": "6.23",
+       "points": 1,
+       "help": "Say: \"Add. Use the column method.\" Point to the picture. Read the answer line: \"3.45 + 2.78 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add. Use the column method.\" Point to the picture. Read the answer line: \"3.45 + 2.78 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3.45 + 2.78 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-10.png",
+       "source_lesson": {
+        "id": "G4_Add_decimals_with_the_same_number_of_decimal_places",
+        "title": "Add decimals with the same number of decimal places",
+        "url": "/lessons/g4-add-decimals-with-the-same-number-of-decimal-places/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "col"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3.78": "2.78",
+        "4.45": "3.45",
+        "8.23": "6.23"
+       }
+      },
+      {
+       "id": "G5_NBT_3-essential-post-11",
+       "n": 11,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Subtract in columns.",
+       "form_prompt": "Subtract in columns.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3.95",
+       "accept": [
+        "3.95"
+       ],
+       "paper_answer": "3.95",
+       "answer_full": "3.95",
+       "points": 1,
+       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-11.png",
+       "source_lesson": {
+        "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
+        "title": "Subtract decimals with the same number of decimal places",
+        "url": "/lessons/g4-subtract-decimals-with-the-same-number-of-decimal-places/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "colsub"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2.18": "2.48",
+        "7.43": "6.43",
+        "5.25": "3.95"
+       }
       }
      ]
     }
