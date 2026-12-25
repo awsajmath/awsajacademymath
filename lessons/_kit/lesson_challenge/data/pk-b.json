@@ -1,0 +1,2177 @@
+{
+ "pk-explore-sharing": {
+  "y": {
+   "mode": "add",
+   "p": "Draw dates on the 2 plates. Make it fair.",
+   "draw": {
+    "boxes": [
+     "You",
+     "Me"
+    ],
+    "fill": [
+     3,
+     3
+    ]
+   },
+   "find": "[(n,n) for n in range(1,7)]",
+   "also": "Any number works if both plates are the same.",
+   "say": "One for you, one for me.",
+   "ask": "Do we have the same?",
+   "mistake": "Draws more on one plate.",
+   "steps": [
+    "Draw 1 date for you. Draw 1 date for me.",
+    "Do it again, and again.",
+    "Count: 3 and 3.",
+    "So it is fair. We have the same."
+   ],
+   "why": "Fair means the same number for each."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Draw 6 apples on 2 plates. Make it not fair.",
+   "draw": {
+    "boxes": [
+     "You",
+     "Me"
+    ],
+    "fill": [
+     4,
+     2
+    ]
+   },
+   "find": "[(a,6-a) for a in range(7) if a!=6-a]",
+   "also": "5 and 1, or 6 and 0, also work.",
+   "say": "Use 6 apples. One plate has more.",
+   "ask": "Which plate has more?",
+   "mistake": "Draws 3 and 3. That is fair.",
+   "steps": [
+    "Draw 4 apples on your plate.",
+    "Draw 2 apples on my plate. That is 6 apples.",
+    "4 and 2 are not the same.",
+    "So it is not fair. You have more than me."
+   ],
+   "why": "Not fair means one plate has more."
+  }
+ },
+ "pk-explore-simple-patterns": {
+  "y": {
+   "mode": "add",
+   "p": "Draw a different pattern on each T-shirt.",
+   "draw": {
+    "pic": "2 big plain T-shirts, side by side. Finished: the first T-shirt has red stripes and the second T-shirt has blue spots."
+   },
+   "open": "Each T-shirt has a pattern the child can name. The 2 patterns are different.",
+   "also": "Check, flower and star patterns also work.",
+   "say": "Pick a pattern. Pick a new one next.",
+   "ask": "Will it have stripes, spots or stars?",
+   "mistake": "Draws the same pattern on both T-shirts.",
+   "steps": [
+    "Pick stripes. Draw stripes on the first T-shirt.",
+    "Pick spots. Draw spots on the second T-shirt.",
+    "So one is striped and one is spotted."
+   ],
+   "why": "There are many kinds of pattern."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Color both striped T-shirts. Use different colors.",
+   "draw": {
+    "pic": "2 T-shirts, side by side. Each has 6 white stripes with thin outlines. Finished: the first T-shirt goes red, white, red, white, red, white. The second goes blue, yellow, blue, yellow, blue, yellow."
+   },
+   "open": "On each T-shirt the colors take turns. The 2 T-shirts do not have the same colors.",
+   "also": "Any colors work if the colors take turns.",
+   "say": "Pick 2 colors. Take turns with them.",
+   "ask": "Which color comes next?",
+   "mistake": "Colors the stripes with no pattern.",
+   "steps": [
+    "Color the first T-shirt red, white, red, white.",
+    "Pick new colors: blue and yellow.",
+    "Color the second T-shirt blue, yellow, blue, yellow.",
+    "So both are striped, but the colors are different."
+   ],
+   "why": "The colors change, but it is still a striped pattern."
+  }
+ },
+ "pk-explore-sorting-techniques": {
+  "y": {
+   "mode": "add",
+   "p": "Circle buttons that go together. Say how you sorted.",
+   "draw": {
+    "pic": "6 buttons, well apart, each with 2 holes: a big red round button, a small red round button, a small red square button, a big blue round button, a big blue square button and a small blue square button. Finished: the 3 red buttons are circled."
+   },
+   "open": "All the circled buttons share one thing (color, size or shape), and no button like that is left out.",
+   "also": "Big, small, round, square or blue also work.",
+   "say": "Look at color, size or shape.",
+   "ask": "What is the same about your buttons?",
+   "mistake": "Mixes 2 rules, like red and big.",
+   "steps": [
+    "Look at the color.",
+    "Circle the red buttons. There are 3.",
+    "The other buttons are not red.",
+    "So I sorted by color."
+   ],
+   "why": "We can sort the same buttons in many ways."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 21,
+   "p": "Draw 2 buttons. Same color, but different sizes.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "Both buttons have one color. One button is clearly bigger.",
+   "also": "Any color and any shape works.",
+   "say": "Pick 1 color. Draw big, then small.",
+   "ask": "Which button is big?",
+   "mistake": "Draws 2 buttons of the same size.",
+   "steps": [
+    "Pick blue.",
+    "Draw a big blue button.",
+    "Draw a small blue button.",
+    "So the color is the same and the sizes are different."
+   ],
+   "why": "Buttons can be the same in one way and different in another."
+  }
+ },
+ "pk-find-0-to-5": {
+  "y": {
+   "mode": "add",
+   "p": "Circle a number. Draw that many dots.",
+   "lines": [
+    "0 · 1 · 2 · 3 · 4 · 5"
+   ],
+   "draw": {
+    "blank": 1
+   },
+   "open": "The number of dots is the same as the circled number. For 0, the space stays empty.",
+   "also": "If you circle 0, draw no dots.",
+   "say": "Pick a number. Count as you draw.",
+   "ask": "How many dots will you draw?",
+   "mistake": "Draws dots and does not stop at the number.",
+   "steps": [
+    "Circle 4.",
+    "Draw dots and count: 1, 2, 3, 4.",
+    "Stop at 4.",
+    "So 4 dots match the number 4."
+   ],
+   "why": "The last number we count tells how many."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 21,
+   "p": "Circle all the cards that show 4.",
+   "draw": {
+    "pic": "6 cards: 4 dots in a line, 4 dots in a square, 4 ducks, 5 dots, 3 fish and an empty card. Finished: the 4 dots in a line, the 4 dots in a square and the 4 ducks are circled."
+   },
+   "find": "['line of 4 dots','square of 4 dots','4 ducks']",
+   "count": 3,
+   "also": "There are 3 cards: 2 dot cards and the ducks.",
+   "say": "Count each card. Look for 4.",
+   "ask": "How many are on this card?",
+   "mistake": "Circles 5 dots without counting.",
+   "steps": [
+    "Count each card.",
+    "4 dots in a line. 4 dots in a square. 4 ducks.",
+    "The other cards have 5, 3 and 0.",
+    "So 3 cards show 4."
+   ],
+   "why": "4 can look different and still be 4."
+  }
+ },
+ "pk-find-1-2-and-3": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 2 different cards. Both cards show 2.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "Each card has exactly 2 things. The cards do not look the same.",
+   "also": "Any 2 things work. Count 2 on each card.",
+   "say": "Each card has 2 things.",
+   "ask": "How many are on this card?",
+   "mistake": "Draws 1 thing on each card.",
+   "steps": [
+    "Draw 2 dots on the first card.",
+    "Draw 2 fish on the second card.",
+    "Count each card: 2 and 2.",
+    "So both cards show 2."
+   ],
+   "why": "2 dots and 2 fish are the same number."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 21,
+   "p": "Circle a group of 2. Color a group of 3.",
+   "draw": {
+    "pic": "4 groups in outline, well apart: 2 balls, 3 cars, 2 ducks and 3 apples. Finished: a ring around the 2 balls, and the 3 apples colored red."
+   },
+   "find": "[(a,b) for a in ('balls','ducks') for b in ('cars','apples')]",
+   "also": "The ducks also show 2. The cars also show 3.",
+   "say": "Count each group first.",
+   "ask": "How many are in this group?",
+   "mistake": "Mixes up the group of 2 and the group of 3.",
+   "steps": [
+    "Count the balls: 1, 2. Circle them.",
+    "Count the apples: 1, 2, 3. Color them.",
+    "So I found 2 and I found 3."
+   ],
+   "why": "The last number we count tells how many."
+  }
+ },
+ "pk-find-2-d-shapes-within-3-d-shapes": {
+  "y": {
+   "mode": "add",
+   "p": "Circle 2 shapes. Draw the print each one makes.",
+   "draw": {
+    "pic": "A row of 3 solid shapes: a cube, a cylinder standing up and a long rectangular prism. Under each shape is an empty box. Finished: the cube and the cylinder are circled. A square is drawn under the cube and a circle is drawn under the cylinder."
+   },
+   "find": "[('cube','cylinder'),('cube','prism'),('cylinder','prism')]",
+   "also": "The rectangular prism prints a rectangle.",
+   "say": "Look at the flat face. Draw it.",
+   "ask": "What shape is the flat face?",
+   "mistake": "Draws the whole 3-D shape, not the flat print.",
+   "steps": [
+    "Pick the cube. Its face is a square. Draw a square.",
+    "Pick the cylinder. Its flat face is a circle.",
+    "Draw a circle.",
+    "So the prints are a square and a circle."
+   ],
+   "why": "A print shows 1 flat face."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Circle all the shapes that make a circle print.",
+   "draw": {
+    "pic": "5 solid shapes, well apart: a cube, a tall thin cylinder standing up, a rectangular prism, a short wide cylinder standing up and a small cube. Finished: the 2 cylinders are circled."
+   },
+   "find": "['tall cylinder','short cylinder']",
+   "count": 2,
+   "also": "There are 2: the tall and the short cylinder.",
+   "say": "Look for a flat face that is round.",
+   "ask": "Which flat faces are circles?",
+   "mistake": "Circles only 1 cylinder and stops.",
+   "steps": [
+    "The cubes make square prints.",
+    "The rectangular prism makes a rectangle print.",
+    "The tall cylinder and the short cylinder make circle prints.",
+    "So I circle the 2 cylinders."
+   ],
+   "why": "Every cylinder has flat circle faces."
+  }
+ },
+ "pk-find-2-d-shapes-within-3-d-shapes-summer": {
+  "y": {
+   "mode": "add",
+   "p": "Draw a face. Circle a shape with that face.",
+   "draw": {
+    "pic": "An empty drawing box. Next to it a row of 4 solid shapes: a cube, a can, a pyramid with triangle sides and a cone. Finished: a triangle is drawn in the box and the pyramid is circled."
+   },
+   "find": "[('triangle','pyramid'),('square','cube'),('circle','can'),('circle','cone')]",
+   "also": "Square: cube. Circle: can or cone.",
+   "say": "Pick a flat face. Which shape has it?",
+   "ask": "What faces does this shape have?",
+   "mistake": "Draws a triangle but circles the cone.",
+   "steps": [
+    "Draw a triangle.",
+    "Look for a shape with triangle faces.",
+    "The pyramid has triangle faces. Circle it.",
+    "So the triangle is a face of the pyramid."
+   ],
+   "why": "The flat faces of 3-D shapes are 2-D shapes."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "It has a circle face. Circle all it could be.",
+   "draw": {
+    "pic": "A feely bag with a ? on it. Next to it 5 solid shapes: a cube, a can, a pyramid, a cone and a rectangular prism. Finished: the can and the cone are circled."
+   },
+   "find": "['can','cone']",
+   "count": 2,
+   "also": "There are 2: the can and the cone.",
+   "say": "Look at every shape. Find circle faces.",
+   "ask": "Is there a flat circle on this shape?",
+   "mistake": "Finds the can and forgets the cone.",
+   "steps": [
+    "The can has circle faces.",
+    "The cone has 1 circle face.",
+    "The other shapes have no circle face.",
+    "So it could be the can or the cone."
+   ],
+   "why": "Different 3-D shapes can have the same face."
+  }
+ },
+ "pk-find-4-and-5": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 5 dots in 2 different ways.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "Exactly 5 dots in each box. The 2 boxes do not look the same.",
+   "also": "Count each box. Both boxes must have 5.",
+   "say": "Draw 5. Then draw 5 another way.",
+   "ask": "Is it still 5?",
+   "mistake": "Counts wrong and draws 4 or 6.",
+   "steps": [
+    "Draw 5 dots in a line.",
+    "Draw 5 dots like a dice.",
+    "Count each box: 5 and 5.",
+    "So both boxes show 5."
+   ],
+   "why": "Moving the dots does not change how many."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Color 4 stars in each box. Color different stars.",
+   "draw": {
+    "pic": "2 boxes. Each box has the same row of 5 white stars. Finished: in the first box the last star is white and the other 4 are yellow. In the second box the first star is white and the other 4 are yellow."
+   },
+   "find": "['white star %d'%i for i in range(1,6)]",
+   "also": "There are 5 stars, so there are 5 ways.",
+   "say": "Count 4. Leave a different star white.",
+   "ask": "Which star will you leave white?",
+   "mistake": "Colors all 5 stars.",
+   "steps": [
+    "Color 4 stars in the first box. Leave the last star white.",
+    "In the second box, leave the first star white.",
+    "Color the other 4 stars.",
+    "So both boxes show 4."
+   ],
+   "why": "It is 4 every time, whichever star stays white."
+  }
+ },
+ "pk-find-6-7-and-8": {
+  "y": {
+   "mode": "add",
+   "p": "Circle a number. Draw that many counters.",
+   "lines": [
+    "6 · 7 · 8"
+   ],
+   "draw": {
+    "tenframe": 1,
+    "fill": [
+     7,
+     0
+    ]
+   },
+   "find": "[6,7,8]",
+   "also": "Count the counters to check: 6, 7 or 8.",
+   "say": "Pick 6, 7 or 8. Count as you draw.",
+   "ask": "How many counters now?",
+   "mistake": "Draws 5 counters and stops.",
+   "steps": [
+    "Circle 7.",
+    "Draw counters and count to 7.",
+    "5 on top and 2 below.",
+    "So 7 counters match the number 7."
+   ],
+   "why": "The last number we count tells how many."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Circle all the cards that show 7.",
+   "draw": {
+    "pic": "6 cards: a ten frame with 7 counters, 2 hands showing 5 and 2 fingers, 7 fish, a ten frame with 6 counters, 8 stars and a dice showing 6. Finished: the ten frame with 7, the hands and the 7 fish are circled."
+   },
+   "find": "['ten frame','hands','fish']",
+   "count": 3,
+   "also": "There are 3 cards: ten frame, hands and fish.",
+   "say": "Count each card. Look for 7.",
+   "ask": "How many are on this card?",
+   "mistake": "Circles 6 or 8 because it looks close.",
+   "steps": [
+    "Count the first ten frame: 7.",
+    "Count the fingers: 7. Count the fish: 7.",
+    "The other cards show 6, 8 and 6.",
+    "So 3 cards show 7."
+   ],
+   "why": "7 can look different and still be 7."
+  }
+ },
+ "pk-find-9-and-10": {
+  "y": {
+   "mode": "add",
+   "p": "Show 9 in 2 ways. Leave a different box empty.",
+   "draw": {
+    "pic": "2 empty ten frames, side by side. Finished: 9 red counters in each ten frame. In the first one the last box (bottom right) is empty. In the second one the first box (top left) is empty."
+   },
+   "find": "['empty box %d'%i for i in range(1,11)]",
+   "also": "Any 1 box can be empty.",
+   "say": "Draw 9 counters. 1 box stays empty.",
+   "ask": "Which box will you leave empty?",
+   "mistake": "Fills all 10 boxes.",
+   "steps": [
+    "In the first ten frame, leave the last box empty.",
+    "In the second ten frame, leave the first box empty.",
+    "Draw counters in all the other boxes.",
+    "So both ten frames show 9."
+   ],
+   "why": "10 boxes with 1 empty box is 9."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Draw 9 or 10 cookies. Circle how many.",
+   "lines": [
+    "9 · 10"
+   ],
+   "draw": {
+    "blank": 1
+   },
+   "find": "[9,10]",
+   "also": "10 cookies also works. Then circle 10.",
+   "say": "Draw your cookies. Then count them all.",
+   "ask": "How many cookies did you draw?",
+   "mistake": "Counts one cookie two times.",
+   "steps": [
+    "Draw a row of 5 cookies.",
+    "Draw 4 more cookies.",
+    "Count them all: 9.",
+    "So I circle 9."
+   ],
+   "why": "The last number we count tells how many."
+  }
+ },
+ "pk-find-a-balance": {
+  "y": {
+   "mode": "swap",
+   "slide": 16,
+   "p": "The cup is heavier than the plum. Draw its cubes.",
+   "draw": {
+    "pic": "2 balanced scales, side by side. On the first scale a plum is on one side and 3 cubes are on the other side. On the second scale a cup is on one side and the other side is empty, with space for 6 cubes. Finished: 5 cubes are drawn on the second scale."
+   },
+   "find": "[4,5,6]",
+   "also": "4 or 6 cubes also work. More than 3.",
+   "say": "Heavier needs more cubes to balance.",
+   "ask": "How many cubes does the plum need?",
+   "mistake": "Draws fewer cubes for the heavier cup.",
+   "steps": [
+    "Count the cubes for the plum: 3.",
+    "The cup is heavier, so it needs more than 3.",
+    "Draw 5 cubes.",
+    "So the mass of the cup is 5 cubes."
+   ],
+   "why": "A heavier thing needs more cubes to balance."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Circle all the things lighter than the teddy.",
+   "draw": {
+    "pic": "4 balanced scales. Each has a thing on one side and cubes on the other side: a teddy with 4 cubes, a ball with 2 cubes, a book with 6 cubes and a cup with 3 cubes. Finished: the ball and the cup are circled."
+   },
+   "find": "[t for t,c in (('ball',2),('book',6),('cup',3)) if c<4]",
+   "count": 2,
+   "also": "There are 2: the ball and the cup.",
+   "say": "Lighter things need fewer cubes.",
+   "ask": "How many cubes does the teddy need?",
+   "mistake": "Circles the book because it has many cubes.",
+   "steps": [
+    "The teddy needs 4 cubes.",
+    "The ball needs 2 and the cup needs 3. That is fewer.",
+    "The book needs 6. That is more.",
+    "So the ball and the cup are lighter."
+   ],
+   "why": "Fewer cubes means a smaller mass."
+  }
+ },
+ "pk-give-instructions-to-build": {
+  "y": {
+   "mode": "add",
+   "p": "Draw a hen in the farm. Say where it is.",
+   "draw": {
+    "pic": "A simple farm: a tree on the left, a big hay block in the middle and a fence on the right, with empty space around each. Finished: a hen is drawn on top of the hay."
+   },
+   "open": "A hen is drawn, and the child's sentence matches the picture (next to, under, on top of, in front of).",
+   "also": "Under the tree or next to the fence also works.",
+   "say": "Say next to, under or on top of.",
+   "ask": "Where did you put the hen?",
+   "mistake": "Says only 'there' and no place word.",
+   "steps": [
+    "Pick a place: the hay.",
+    "Draw the hen on top of the hay.",
+    "Say it: 'The hen is on top of the hay.'",
+    "So everyone knows where the hen is."
+   ],
+   "why": "Place words tell a builder where to put things."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Draw a cow next to the hay. Find 2 places.",
+   "draw": {
+    "pic": "2 pictures, the same: a hay block in the middle with empty grass on the left and on the right. Finished: in the first picture a cow is on the left of the hay. In the second picture a cow is on the right of the hay."
+   },
+   "find": "['left side','right side']",
+   "also": "Check: the cow is at the side, close to it.",
+   "say": "Next to means at the side.",
+   "ask": "Is there another side?",
+   "mistake": "Draws the cow on top of the hay.",
+   "steps": [
+    "Find the hay.",
+    "Draw a cow at one side of the hay.",
+    "In the next picture, draw a cow at the other side.",
+    "So both cows are next to the hay."
+   ],
+   "why": "There can be more than 1 place next to a thing."
+  }
+ },
+ "pk-grouping": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 6 raisins in groups. Make every group the same.",
+   "draw": {
+    "blank": 1
+   },
+   "find": "[(6//n,n) for n in (1,2,3,6)]",
+   "also": "3 groups of 2, or 6 groups of 1.",
+   "say": "Use 6 raisins. Same number in each group.",
+   "ask": "How many are in each group?",
+   "mistake": "Makes groups that are not the same.",
+   "steps": [
+    "Draw a group of 3 raisins.",
+    "Draw another group of 3. That is 6 raisins.",
+    "Each group has 3.",
+    "So there are 2 groups of 3."
+   ],
+   "why": "6 can be put into the same size groups in many ways."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Pick 2, 3 or 4. Circle groups of that many.",
+   "draw": {
+    "pic": "12 red apples in 3 rows of 4, evenly spaced. Finished: a ring around each column of 3 apples, so there are 4 rings."
+   },
+   "find": "[(n,12//n) for n in (2,3,4)]",
+   "also": "6 groups of 2, or 3 groups of 4.",
+   "say": "Pick your number. Every group has that many.",
+   "ask": "How many apples go in each group?",
+   "mistake": "Circles groups of different sizes.",
+   "steps": [
+    "Pick 3.",
+    "Circle 3 apples. Do it again and again.",
+    "No apples are left.",
+    "So there are 4 groups of 3."
+   ],
+   "why": "The same apples can make different groups."
+  }
+ },
+ "pk-how-many-did-i-add": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 3 dots. Draw more. How many did you add?",
+   "lines": [
+    "First 3. {2} were added. Now {5}."
+   ],
+   "draw": {
+    "tenframe": 1,
+    "fill": [
+     3,
+     2
+    ]
+   },
+   "test": "3+v[0]==v[1] and 1<=v[0]<=7",
+   "find": "[(a,3+a) for a in range(1,8)]",
+   "also": "Any number from 1 to 7 works here.",
+   "say": "Use a new color for the dots you add.",
+   "ask": "Which dots are new?",
+   "mistake": "Counts all the dots, not just the new ones.",
+   "steps": [
+    "Draw 3 red dots.",
+    "Draw 2 more dots in yellow.",
+    "Count the yellow dots: 2.",
+    "So 2 were added. Now there are 5."
+   ],
+   "why": "The new dots are the ones we added."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "2 were added. Draw dots for First and Now.",
+   "draw": {
+    "boxes": [
+     "First",
+     "Now"
+    ],
+    "fill": [
+     3,
+     5
+    ]
+   },
+   "find": "[(n,n+2) for n in range(0,7)]",
+   "also": "First 1, Now 3 also works.",
+   "say": "Now has the first dots and 2 more.",
+   "ask": "How many did you start with?",
+   "mistake": "Draws only 2 dots in the Now box.",
+   "steps": [
+    "Draw 3 dots in First.",
+    "In Now, draw 3 dots again. Then add 2 more.",
+    "Count: 5.",
+    "So first there were 3, and now there are 5."
+   ],
+   "why": "Adding 2 makes 2 more."
+  }
+ },
+ "pk-how-many-did-i-take-away": {
+  "y": {
+   "mode": "add",
+   "p": "First 8. Draw X on some. How many taken away?",
+   "lines": [
+    "{3} taken away. Now {5}."
+   ],
+   "draw": {
+    "pic": "A row of 8 red counters. Finished: an X on 3 of the counters."
+   },
+   "test": "v[0]+v[1]==8 and v[0]>=1",
+   "find": "[(n,8-n) for n in range(1,9)]",
+   "also": "Any number from 1 to 8 works.",
+   "say": "Draw an X on the ones that go.",
+   "ask": "How many have an X?",
+   "mistake": "Counts the ones that are left.",
+   "steps": [
+    "There are 8 counters first.",
+    "Draw an X on 3 counters.",
+    "Count the X marks: 3. Count the rest: 5.",
+    "So 3 were taken away. Now there are 5."
+   ],
+   "why": "Each X is 1 taken away."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "3 were taken away. Use 2 cards. Find 2 ways.",
+   "lines": [
+    "First {5}. Now {2}.",
+    "First {10}. Now {7}."
+   ],
+   "draw": {
+    "cards": [
+     "2",
+     "5",
+     "7",
+     "10"
+    ]
+   },
+   "test": "v[0]-v[1]==3 and set(v)<={2,5,7,10}",
+   "find": "[(a,b) for a in (2,5,7,10) for b in (2,5,7,10) if a-b==3]",
+   "count": 2,
+   "also": "There are 2 ways: 5 and 2, 10 and 7.",
+   "say": "First is more. Now is 3 less.",
+   "ask": "If you take 3 from 10, what is left?",
+   "mistake": "Puts the smaller number in First.",
+   "steps": [
+    "Try First 5.",
+    "Take away 3: 2 are left.",
+    "There is a card 2.",
+    "So First 5, Now 2 works."
+   ],
+   "why": "Taking away 3 leaves 3 fewer."
+  }
+ },
+ "pk-identify-a-set": {
+  "y": {
+   "mode": "add",
+   "p": "Draw your own lunch set. Draw 3 things.",
+   "draw": {
+    "pic": "A big empty lunch box, open, with 3 empty spaces inside. Finished: a banana, a sandwich and a juice box, 1 in each space."
+   },
+   "open": "There are 3 things, and each one is food or a drink.",
+   "also": "Any 3 things to eat or drink work.",
+   "say": "Everything in the set goes with lunch.",
+   "ask": "Does it belong in a lunch box?",
+   "mistake": "Draws a toy or a pencil in the lunch box.",
+   "steps": [
+    "Draw a sandwich. We eat it at lunch.",
+    "Draw a banana. We eat it at lunch.",
+    "Draw juice. We drink it at lunch.",
+    "So all 3 things belong. It is a lunch set."
+   ],
+   "why": "The things in a set belong together."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Make 2 sets that match. Use 3 colors.",
+   "draw": {
+    "pic": "2 boxes, side by side. Each box has 3 white counters in a row. Finished: both boxes have 1 red, 1 blue and 1 yellow counter."
+   },
+   "open": "Each box has 3 different colors, and both boxes have the same 3 colors. The order can change.",
+   "also": "Any 3 colors work. Both boxes must match.",
+   "say": "Use the same 3 colors in both boxes.",
+   "ask": "Is every color in both sets?",
+   "mistake": "Uses a new color in the second set.",
+   "steps": [
+    "Color the first set red, blue and yellow.",
+    "Look at the first set.",
+    "Color the second set red, blue and yellow.",
+    "So the 2 sets match."
+   ],
+   "why": "Matching sets have the same things."
+  }
+ },
+ "pk-identify-and-name-circles-and-triangles": {
+  "y": {
+   "mode": "add",
+   "p": "Draw a picture with circles and triangles.",
+   "draw": {
+    "blank": 1
+   },
+   "open": "The picture has at least 1 circle and 1 triangle. The triangles have 3 straight sides.",
+   "also": "Look for at least 1 circle and 1 triangle.",
+   "say": "Round is a circle. 3 corners is a triangle.",
+   "ask": "Which part is a triangle?",
+   "mistake": "Draws only circles, with no triangle.",
+   "steps": [
+    "Draw a circle for the head.",
+    "Draw a triangle for the hat.",
+    "Draw 2 small circles for the eyes.",
+    "So my picture has circles and a triangle."
+   ],
+   "why": "Circles are round. Triangles have 3 straight sides."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Join the dots. Draw 2 different triangles.",
+   "draw": {
+    "dots": [
+     12,
+     6
+    ]
+   },
+   "open": "2 closed shapes, each with 3 straight sides and 3 corners. One is a different size or shape.",
+   "also": "Any size works. Count 3 sides and 3 corners.",
+   "say": "3 straight sides and 3 corners.",
+   "ask": "How many corners does it have?",
+   "mistake": "Joins 4 dots.",
+   "steps": [
+    "Pick 3 dots that are not in a line.",
+    "Join them with 3 straight lines.",
+    "Pick 3 new dots for a bigger triangle.",
+    "So I have 2 different triangles."
+   ],
+   "why": "Every shape with 3 straight sides is a triangle."
+  }
+ },
+ "pk-identify-and-name-shapes-with-4-sides": {
+  "y": {
+   "mode": "add",
+   "p": "Join the dots. Draw 1 square and 2 different rectangles.",
+   "draw": {
+    "dots": [
+     14,
+     7
+    ]
+   },
+   "open": "1 square with equal sides and 2 rectangles that are not the same size or shape. Each has 4 straight sides and square corners.",
+   "also": "Any size works. Count 4 sides on each shape.",
+   "say": "All of these shapes have 4 sides.",
+   "ask": "Are all 4 sides the same length?",
+   "mistake": "Draws 2 rectangles that are the same.",
+   "steps": [
+    "Draw a square. All 4 sides are the same length.",
+    "Draw a long rectangle.",
+    "Draw a tall rectangle.",
+    "So I have 3 shapes. Each one has 4 sides."
+   ],
+   "why": "Squares and rectangles all have 4 straight sides."
+  }
+ },
+ "pk-identify-more-complex-patterns": {
+  "y": {
+   "mode": "add",
+   "p": "Color a pattern. Use 2 colors. 3 beads repeat.",
+   "draw": {
+    "pic": "A string with 9 white beads in a row. Finished: red, red, blue, red, red, blue, red, red, blue."
+   },
+   "open": "Exactly 2 colors. Beads 1 to 3, 4 to 6 and 7 to 9 are colored the same way, in order.",
+   "also": "Red, blue, blue also works.",
+   "say": "Color 3 beads. Then do the same again.",
+   "ask": "Which 3 beads repeat?",
+   "mistake": "Colors red, blue, red, blue. Only 2 repeat.",
+   "steps": [
+    "Pick red and blue.",
+    "Color the first 3 beads red, red, blue.",
+    "Do it again: red, red, blue. And again.",
+    "So red, red, blue repeats."
+   ],
+   "why": "In a pattern the same part comes again and again."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Draw what is missing. Make a pattern. Find 2 ways.",
+   "draw": {
+    "pic": "2 rows, the same. Each row has 6 cards: star, empty, flower, star, empty, flower. Finished: in the first row both empty cards have a star (star, star, flower, star, star, flower). In the second row both empty cards have a flower (star, flower, flower, star, flower, flower)."
+   },
+   "open": "In each row the 2 empty cards have the same picture. The 2 rows are different.",
+   "also": "A moon works too, if both gaps have a moon.",
+   "say": "Draw the same thing in both empty cards.",
+   "ask": "Which 3 cards repeat?",
+   "mistake": "Draws a star in one gap and a flower in the other.",
+   "steps": [
+    "Draw a star in both empty cards.",
+    "Say it: star, star, flower, star, star, flower.",
+    "In the next row, draw a flower in both.",
+    "So both rows are patterns."
+   ],
+   "why": "The part that repeats must be the same each time."
+  }
+ },
+ "pk-identify-units-of-repeating-patterns": {
+  "y": {
+   "mode": "add",
+   "p": "Draw your own repeat. Then draw it again.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "The first box has 2 or 3 things that are not all the same. The second box has the same things in the same order.",
+   "also": "Any things work if both boxes have the same order.",
+   "say": "Use 2 or 3 things. Then copy them.",
+   "ask": "What is your repeat?",
+   "mistake": "Changes the order the second time.",
+   "steps": [
+    "Draw the repeat: stone, shell.",
+    "In the next box, draw stone, shell again.",
+    "Say it: stone, shell, stone, shell.",
+    "So the repeat is stone, shell."
+   ],
+   "why": "The repeat is the part that comes again and again."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "The repeat is 2 red, 1 blue. Color 2 ways.",
+   "draw": {
+    "pic": "2 rows of 6 white counters, with a small gap after the third counter in each row. Finished: the first row is red, red, blue, red, red, blue. The second row is blue, red, red, blue, red, red."
+   },
+   "find": "['red red blue','red blue red','blue red red']",
+   "also": "Red, blue, red also works.",
+   "say": "Put 2 reds and 1 blue in a new order.",
+   "ask": "Where can the blue go?",
+   "mistake": "Colors the second row in the same order.",
+   "steps": [
+    "Color red, red, blue. Do it again.",
+    "In the next row, put blue first.",
+    "Color blue, red, red. Do it again.",
+    "So there are 2 different repeats."
+   ],
+   "why": "A new order makes a new repeat."
+  }
+ },
+ "pk-introduce-zero": {
+  "y": {
+   "mode": "add",
+   "p": "Draw dates on 2 plates. One plate has zero.",
+   "draw": {
+    "pic": "3 empty plates in a row. Finished: 3 dates on the first plate, 0 dates on the second plate and 2 dates on the third plate."
+   },
+   "find": "['plate 1 empty','plate 2 empty','plate 3 empty']",
+   "also": "Any 1 of the 3 plates can be empty.",
+   "say": "Zero means no dates at all.",
+   "ask": "Which plate has zero dates?",
+   "mistake": "Draws 1 date for zero.",
+   "steps": [
+    "Draw 3 dates on the first plate.",
+    "Draw 2 dates on the last plate.",
+    "Leave the middle plate empty.",
+    "So the middle plate has zero dates."
+   ],
+   "why": "Zero means there are none."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 20,
+   "p": "Look. Say 2 things there are zero of.",
+   "lines": [
+    "There are zero {cats}.",
+    "There are zero {cars}."
+   ],
+   "draw": {
+    "pic": "A farm with 2 trees, 1 cow and 3 ducks. Nothing else. The finished picture is the same."
+   },
+   "words": true,
+   "open": "The child names 2 things that are not in the picture (not trees, cows or ducks).",
+   "also": "Anything not in the picture works.",
+   "say": "Zero means you cannot see any.",
+   "ask": "Can you see any cats here?",
+   "mistake": "Says a thing that is in the picture.",
+   "steps": [
+    "Look at the picture.",
+    "I look for cats. I cannot see any.",
+    "I look for cars. I cannot see any.",
+    "So there are zero cats and zero cars."
+   ],
+   "why": "When there are none, the number is zero."
+  }
+ },
+ "pk-make-arrangements-of-10": {
+  "y": {
+   "mode": "add",
+   "p": "Draw dots here and here. Make 10 in all.",
+   "lines": [
+    "{7} here and {3} here. 10 in all."
+   ],
+   "draw": {
+    "boxes": [
+     "Here",
+     "Here"
+    ],
+    "fill": [
+     7,
+     3
+    ]
+   },
+   "test": "v[0]+v[1]==10 and min(v)>=0",
+   "find": "[(a,10-a) for a in range(11)]",
+   "also": "8 and 2, or 9 and 1, also work.",
+   "say": "Count all the dots. Make 10.",
+   "ask": "How many dots now? How many more?",
+   "mistake": "Draws 10 dots in each box.",
+   "steps": [
+    "Draw 7 dots here.",
+    "Count on: 8, 9, 10. Draw 3 dots here.",
+    "Count them all: 10.",
+    "So 7 here and 3 here is 10 in all."
+   ],
+   "why": "10 can be put in 2 places in many ways."
+  }
+ },
+ "pk-make-pairs-odd-and-even": {
+  "y": {
+   "mode": "add",
+   "p": "Draw an odd group. Draw an even group.",
+   "draw": {
+    "boxes": [
+     "odd",
+     "even"
+    ],
+    "fill": [
+     5,
+     4
+    ]
+   },
+   "find": "[(a,b) for a in (1,3,5,7,9) for b in (2,4,6,8,10)]",
+   "also": "Odd: 1, 3, 5, 7, 9. Even: 2, 4, 6, 8, 10.",
+   "say": "Loop the pairs. Odd has 1 left over.",
+   "ask": "Does everyone have a partner?",
+   "mistake": "Mixes up odd and even.",
+   "steps": [
+    "Draw 5 dots. Make pairs.",
+    "There are 2 pairs and 1 left over. 5 is odd.",
+    "Draw 4 dots. There are 2 pairs and none left over.",
+    "So 5 is odd and 4 is even."
+   ],
+   "why": "Even means everyone has a partner."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 22,
+   "p": "Make pairs. Circle all the even groups.",
+   "draw": {
+    "pic": "5 groups of balls, well apart, balls not in lines: 4 red balls, 5 blue balls, 6 green balls, 7 yellow balls and 8 orange balls. Finished: rings around the groups of 4, 6 and 8."
+   },
+   "find": "[n for n in range(4,9) if n%2==0]",
+   "count": 3,
+   "also": "There are 3 even groups: 4, 6 and 8.",
+   "say": "Loop the pairs. Look for one left over.",
+   "ask": "Is one ball left over?",
+   "mistake": "Circles 5 or 7, with 1 left over.",
+   "steps": [
+    "Make pairs in each group.",
+    "4, 6 and 8 have no ball left over.",
+    "5 and 7 have 1 left over. They are odd.",
+    "So the even groups are 4, 6 and 8."
+   ],
+   "why": "Even groups make pairs with none left over."
+  }
+ },
+ "pk-manipulate-shapes": {
+  "y": {
+   "mode": "add",
+   "p": "Draw a picture with 1 square and 2 triangles.",
+   "draw": {
+    "blank": 1
+   },
+   "open": "The picture has 1 square and 2 triangles. The triangles can be turned any way.",
+   "also": "A boat, a fish or a kite also works.",
+   "say": "Slide, turn or flip the shapes.",
+   "ask": "Where can the triangles go?",
+   "mistake": "Uses 1 triangle or adds other shapes.",
+   "steps": [
+    "Draw 1 square.",
+    "Put a triangle on top. It is a house.",
+    "Draw 1 more triangle next to it. It is a tree.",
+    "So I made a house and a tree."
+   ],
+   "why": "The same shapes can make many pictures."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 21,
+   "p": "Turn the pieces. Circle all the pieces that fit.",
+   "draw": {
+    "pic": "A puzzle board with 1 empty triangle space, point up (3 equal sides). Next to it 5 loose pieces: a triangle with its point down, a square, a triangle with its point to the side, a circle and a triangle with its point up. The 3 triangles are the same size as the space. Finished: the 3 triangles are circled."
+   },
+   "find": "['point up','point down','point to the side']",
+   "count": 3,
+   "also": "There are 3 pieces: all the triangles.",
+   "say": "Turn each piece in your head.",
+   "ask": "Can you turn it to fit?",
+   "mistake": "Circles only the triangle with its point up.",
+   "steps": [
+    "The space is a triangle.",
+    "One triangle fits now.",
+    "The other 2 triangles fit when we turn them.",
+    "So 3 pieces fit."
+   ],
+   "why": "A turned triangle is still the same triangle."
+  }
+ },
+ "pk-match-objects": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 2 things that match.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "The 2 drawings show the same thing in the same color.",
+   "also": "Anything works if the 2 pictures are the same.",
+   "say": "Draw 1 thing. Then draw the same thing.",
+   "ask": "What is the same?",
+   "mistake": "Draws the same thing in a different color.",
+   "steps": [
+    "Draw a red ball.",
+    "Draw another red ball.",
+    "Look: same shape and same color.",
+    "So the ball matches the ball."
+   ],
+   "why": "Things match when they are the same."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Color 4 balls. Only 2 balls match.",
+   "draw": {
+    "pic": "4 white balls in a row, all the same size. Finished: red, blue, red, green."
+   },
+   "open": "Exactly 2 balls have the same color. The other 2 balls each have their own color.",
+   "also": "You need 3 colors. Any 3 colors work.",
+   "say": "2 the same. The other 2 are different.",
+   "ask": "Which 2 balls match?",
+   "mistake": "Makes 2 pairs, like red, red, blue, blue.",
+   "steps": [
+    "Pick red. Color 2 balls red.",
+    "Color 1 ball blue.",
+    "Color 1 ball green.",
+    "So only the 2 red balls match."
+   ],
+   "why": "Balls match when the color is the same."
+  }
+ },
+ "pk-match-pictures-and-objects": {
+  "y": {
+   "mode": "add",
+   "p": "Pick a thing in the room. Draw its card.",
+   "draw": {
+    "blank": 1
+   },
+   "open": "A friend can use the card to find the real thing in the room.",
+   "also": "Anything in the room works. A friend can find it.",
+   "say": "Look at the thing. Draw what you see.",
+   "ask": "Does your card look like the thing?",
+   "mistake": "Draws a thing that is not in the room.",
+   "steps": [
+    "Pick my cup.",
+    "Look at the color and the shape.",
+    "Draw the cup on the card.",
+    "So the cup matches the picture."
+   ],
+   "why": "A picture card can stand for a real thing."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Snap! Find 2 pairs of cards that match.",
+   "draw": {
+    "pic": "6 picture cards in 2 rows of 3: ball, car, mug, then car, fish, ball. Finished: red rings around the 2 balls and blue rings around the 2 cars."
+   },
+   "find": "[c for c in ('ball','car','mug','fish') if ['ball','car','mug','car','fish','ball'].count(c)==2]",
+   "count": 2,
+   "also": "There are 2 pairs: the balls and the cars.",
+   "say": "Use 1 color for each pair.",
+   "ask": "Can you see this picture again?",
+   "mistake": "Finds 1 pair and stops.",
+   "steps": [
+    "Look at the ball. Find the other ball.",
+    "Look at the car. Find the other car.",
+    "The mug and the fish have no match.",
+    "So the pairs are ball, ball and car, car."
+   ],
+   "why": "Cards match when the pictures are the same."
+  }
+ },
+ "pk-my-day-and-night": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 1 day thing and 1 night thing you do.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "The first picture shows something the child does in the day. The second shows something at night.",
+   "also": "Day: eat breakfast. Night: put on pajamas.",
+   "say": "First draw day. Then draw night.",
+   "ask": "Is the sun out, or the moon?",
+   "mistake": "Draws 2 things we do in the day.",
+   "steps": [
+    "Think of the day: I go to school. Draw it.",
+    "Think of the night: I sleep. Draw it.",
+    "So I go to school in the day and sleep at night."
+   ],
+   "why": "We do different things in the day and at night."
+  }
+ },
+ "pk-order-and-sequence-time": {
+  "y": {
+   "mode": "add",
+   "p": "Draw your own story: first, then, finally.",
+   "draw": {
+    "blank": 3
+   },
+   "open": "3 pictures in an order that makes sense. The child tells it with first, then, finally.",
+   "also": "Try: wash hands, eat, clean the plate.",
+   "say": "Draw what comes first, then, finally.",
+   "ask": "What happens after that?",
+   "mistake": "Draws 3 things that are not in order.",
+   "steps": [
+    "First I get bread. Draw it.",
+    "Then I put cheese on it. Draw it.",
+    "Finally I eat the sandwich. Draw it.",
+    "So my story is in order."
+   ],
+   "why": "Some things must happen before other things."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Draw 3 towers. Order them from short to tall.",
+   "draw": {
+    "grid": [
+     11,
+     7
+    ]
+   },
+   "find": "[t for t in it.combinations(range(1,8),3)]",
+   "also": "2, 3, 4 also works. All 3 are different.",
+   "say": "Each tower is taller than the one before.",
+   "ask": "Which tower is the shortest?",
+   "mistake": "Draws the tall tower first.",
+   "steps": [
+    "Draw a tower of 1 cube.",
+    "Draw a tower of 3 cubes.",
+    "Draw a tower of 6 cubes.",
+    "So 1, 3, 6 goes from short to tall."
+   ],
+   "why": "In this order each tower is taller than the last."
+  }
+ },
+ "pk-patterns-and-relationships": {
+  "y": {
+   "mode": "add",
+   "p": "Match the purple rod. Find 2 ways.",
+   "draw": {
+    "pic": "2 pictures, the same. Each has a purple rod 4 squares long, and under it an empty row of 4 squares. At the side is a key: a small white rod 1 square long and a red rod 2 squares long. Finished: under the first purple rod are 4 small white rods. Under the second are 2 red rods."
+   },
+   "find": "[(r,4-2*r) for r in range(3)]",
+   "also": "1 red rod and 2 small rods also work.",
+   "say": "Use small rods or red rods.",
+   "ask": "Do they measure the same as purple?",
+   "mistake": "Stops too soon, so the row is too short.",
+   "steps": [
+    "Put small rods under the purple rod: 4 fit.",
+    "Now use red rods.",
+    "2 red rods fit.",
+    "So 4 small rods or 2 red rods match."
+   ],
+   "why": "Different rods can make the same length."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 21,
+   "p": "Draw a rod. Draw another rod double the length.",
+   "draw": {
+    "grid": [
+     12,
+     4
+    ]
+   },
+   "find": "[(n,2*n) for n in range(1,7)]",
+   "also": "1 and 2, 2 and 4, or 4 and 8.",
+   "say": "Double means 2 of the first rod.",
+   "ask": "How long is your first rod?",
+   "mistake": "Adds 1 square, not the same length again.",
+   "steps": [
+    "Draw a rod 3 squares long.",
+    "Double means 3 squares and 3 more squares.",
+    "Draw a rod 6 squares long.",
+    "So the long rod is double the first rod."
+   ],
+   "why": "2 of the short rod measure the same as the long rod."
+  }
+ },
+ "pk-patterns-in-the-environment": {
+  "y": {
+   "mode": "add",
+   "p": "Color the scarf. Make a pattern that repeats.",
+   "draw": {
+    "pic": "A long scarf with 8 white stripes. Finished: red, white, red, white, red, white, red, white."
+   },
+   "open": "The colors repeat in the same order along the scarf. The child can say which color comes next.",
+   "also": "Blue, blue, yellow also repeats.",
+   "say": "Pick your colors. Say them again and again.",
+   "ask": "Which color comes next?",
+   "mistake": "Colors with no part that repeats.",
+   "steps": [
+    "Pick red and white.",
+    "Color red, white.",
+    "Do it again to the end.",
+    "So it is a red, white pattern."
+   ],
+   "why": "A pattern repeats the same part."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Find a pattern in our room. Draw it.",
+   "draw": {
+    "blank": 1
+   },
+   "open": "The drawing repeats at least 2 times, and the child can point to the real pattern.",
+   "also": "Tiles, stripes and dots can be patterns too.",
+   "say": "Look at clothes, bags, books and the floor.",
+   "ask": "Does it repeat?",
+   "mistake": "Draws a picture that does not repeat.",
+   "steps": [
+    "Look at my friend's shirt.",
+    "It goes blue, white, blue, white.",
+    "Draw blue, white, blue, white.",
+    "So it is a blue, white pattern."
+   ],
+   "why": "Patterns are on many things around us."
+  }
+ },
+ "pk-play-with-and-build-doubles": {
+  "y": {
+   "mode": "add",
+   "p": "Draw spots on both wings. Make a double.",
+   "lines": [
+    "Double {4} is {8}."
+   ],
+   "draw": {
+    "pic": "A big butterfly with 2 empty wings. Finished: 4 spots on the left wing and 4 spots on the right wing."
+   },
+   "test": "v[1]==2*v[0] and 1<=v[0]<=5",
+   "find": "[(n,2*n) for n in range(1,6)]",
+   "also": "Double 3 is 6. Double 5 is 10.",
+   "say": "Pick 1 to 5 spots. Copy them.",
+   "ask": "How many spots on the other wing?",
+   "mistake": "Draws different numbers on the 2 wings.",
+   "steps": [
+    "Draw 4 spots on one wing.",
+    "Draw 4 spots on the other wing.",
+    "Count them all: 8.",
+    "So double 4 is 8."
+   ],
+   "why": "A double is the same number 2 times."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Use 2 cards each time. Make 2 doubles.",
+   "lines": [
+    "Double {2} is {4}.",
+    "Double {3} is {6}."
+   ],
+   "draw": {
+    "cards": [
+     "2",
+     "3",
+     "4",
+     "6"
+    ]
+   },
+   "test": "v[1]==2*v[0] and set(v)<={2,3,4,6}",
+   "find": "[(a,b) for a in (2,3,4,6) for b in (2,3,4,6) if b==2*a]",
+   "count": 2,
+   "also": "There are only 2 ways with these cards.",
+   "say": "Pick a card. Is its double here too?",
+   "ask": "What is 3 and 3?",
+   "mistake": "Uses 2 and 3. Double 2 is not 3.",
+   "steps": [
+    "Try 2. 2 and 2 make 4. Card 4 is here.",
+    "Try 3. 3 and 3 make 6. Card 6 is here.",
+    "So double 2 is 4 and double 3 is 6."
+   ],
+   "why": "A double is the same number 2 times."
+  }
+ },
+ "pk-recognise-and-name-3-d-shapes": {
+  "y": {
+   "mode": "add",
+   "p": "Circle a shape. Draw a thing with that shape.",
+   "draw": {
+    "pic": "A row of 5 solid shapes: cube, sphere, cylinder, cone and rectangular prism. Under them is a big empty drawing box. Finished: the sphere is circled and a soccer ball is drawn in the box."
+   },
+   "open": "The thing drawn has the circled shape. The child names both.",
+   "also": "Can: cylinder. Box: rectangular prism. Dice: cube.",
+   "say": "Say the shape name. Think of a thing.",
+   "ask": "What do you know with this shape?",
+   "mistake": "Draws a thing with a different shape.",
+   "steps": [
+    "Pick the sphere.",
+    "A sphere is round all over.",
+    "A ball is round all over. Draw a ball.",
+    "So a ball is a sphere."
+   ],
+   "why": "Things around us have 3-D shapes."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 21,
+   "p": "Draw 1 thing that rolls. Draw 1 that stacks.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "The first thing has a curved surface. The second thing has flat faces, on top and below.",
+   "also": "A can works for both.",
+   "say": "Curved things roll. Flat things stack.",
+   "ask": "Does it have a curved surface?",
+   "mistake": "Draws a ball for the one that stacks.",
+   "steps": [
+    "A ball has a curved surface. It rolls. Draw it.",
+    "A box has flat faces. It stacks. Draw it.",
+    "So the ball rolls and the box stacks."
+   ],
+   "why": "Curved surfaces roll. Flat faces stack."
+  }
+ },
+ "pk-replicate-and-build-scenes-and-constructions": {
+  "y": {
+   "mode": "add",
+   "p": "Draw a ball. Then draw it in the same place.",
+   "draw": {
+    "pic": "2 pictures, the same: a house on the left, a tree on the right and empty grass around them. Finished: in both pictures there is a red ball in front of the tree."
+   },
+   "open": "The ball is in the same place in both pictures (for example in front of the tree or next to the house).",
+   "also": "Any place works if both pictures are the same.",
+   "say": "Look where it is. Copy the same place.",
+   "ask": "What is the ball next to?",
+   "mistake": "Draws the second ball in a new place.",
+   "steps": [
+    "Draw a ball in front of the tree.",
+    "Look at the second picture. Find the tree.",
+    "Draw a ball in front of the tree again.",
+    "So the 2 scenes are the same."
+   ],
+   "why": "A copy has the same things in the same places."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Draw a cat in each picture. Make them different.",
+   "draw": {
+    "pic": "2 pictures, the same: a bench in the middle and a tree on the right, with empty space around them. Finished: a cat on the bench in the first picture, and a cat under the bench in the second picture."
+   },
+   "open": "1 cat in each picture, in 2 different places. The child says where each cat is.",
+   "also": "Next to the tree also works.",
+   "say": "Put the cat in a new place.",
+   "ask": "Where is this cat?",
+   "mistake": "Draws the cat in the same place 2 times.",
+   "steps": [
+    "Draw a cat on the bench.",
+    "Pick a new place: under the bench.",
+    "Draw a cat under the bench.",
+    "So the 2 scenes are different."
+   ],
+   "why": "Moving 1 thing makes a different scene."
+  }
+ },
+ "pk-represent-0-to-5": {
+  "y": {
+   "mode": "add",
+   "p": "Circle a number. Show it in 2 ways.",
+   "lines": [
+    "0 · 1 · 2 · 3 · 4 · 5"
+   ],
+   "draw": {
+    "blank": 2
+   },
+   "open": "Both boxes show the circled number, and the 2 boxes look different.",
+   "also": "For 0, draw a closed hand or an empty plate.",
+   "say": "Try fingers, counters or dots.",
+   "ask": "How else can you show it?",
+   "mistake": "Shows 2 different numbers.",
+   "steps": [
+    "Circle 3.",
+    "Draw 3 dots in the first box.",
+    "Draw a hand with 3 fingers in the next box.",
+    "So both boxes show 3."
+   ],
+   "why": "One number can be shown in many ways."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 22,
+   "p": "Draw 3 counters on each frame. Make them different.",
+   "draw": {
+    "pic": "2 empty five frames, one above the other. Finished: in the first frame the counters are in boxes 1, 2 and 3. In the second frame the counters are in boxes 1, 3 and 5."
+   },
+   "find": "list(it.combinations(range(1,6),3))",
+   "also": "Check: 3 counters and 2 empty boxes.",
+   "say": "3 counters each time. Use different boxes.",
+   "ask": "Which boxes are empty?",
+   "mistake": "Changes the number, not the boxes.",
+   "steps": [
+    "Put 3 counters in the first 3 boxes.",
+    "On the next frame, leave a gap between them.",
+    "Count again: 3.",
+    "So both frames show 3."
+   ],
+   "why": "Moving the counters does not change how many."
+  }
+ },
+ "pk-represent-1-2-and-3": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 1, 2 or 3 cups. Draw 1 spoon for each.",
+   "draw": {
+    "blank": 1
+   },
+   "find": "[(1,1),(2,2),(3,3)]",
+   "also": "1 and 1, or 3 and 3, also work.",
+   "say": "1 spoon for each cup.",
+   "ask": "Does each cup have a spoon?",
+   "mistake": "Draws more spoons than cups.",
+   "steps": [
+    "Pick 2. Draw 2 cups.",
+    "Draw 1 spoon for each cup.",
+    "Count the spoons: 1, 2.",
+    "So there are 2 cups and 2 spoons."
+   ],
+   "why": "1 for each makes the same number."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 22,
+   "p": "Put 1, 2 and 3 candles on the cakes.",
+   "draw": {
+    "pic": "3 cakes in a row, with no candles: a pink cake, a yellow cake and a blue cake. Finished: 2 candles on the pink cake, 3 on the yellow cake and 1 on the blue cake."
+   },
+   "find": "list(it.permutations((1,2,3)))",
+   "also": "There are 6 ways to do it.",
+   "say": "You pick the cake for each number.",
+   "ask": "Which cake gets 3 candles?",
+   "mistake": "Draws the same number on 2 cakes.",
+   "steps": [
+    "Pick a cake for 1 candle.",
+    "Pick a cake for 2 candles.",
+    "Put 3 candles on the last cake.",
+    "So the cakes show 1, 2 and 3."
+   ],
+   "why": "Each number has its own cake."
+  }
+ },
+ "pk-represent-4-and-5": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 5 shells in 2 groups. Say your groups.",
+   "draw": {
+    "boxes": [
+     "Group 1",
+     "Group 2"
+    ],
+    "fill": [
+     2,
+     3
+    ]
+   },
+   "find": "[(a,5-a) for a in range(1,5)]",
+   "also": "4 and 1 also works.",
+   "say": "Use 5 shells in all.",
+   "ask": "How many are in each group?",
+   "mistake": "Draws 5 shells in each group.",
+   "steps": [
+    "Draw 2 shells in one group.",
+    "Count on: 3, 4, 5. Draw 3 in the other group.",
+    "Count them all: 5.",
+    "So 5 is 2 and 3."
+   ],
+   "why": "5 is still 5 when we move the shells."
+  }
+ },
+ "pk-represent-6-7-and-8": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 5. Then draw 1, 2 or 3 more. How many?",
+   "lines": [
+    "5 and {2} more. {7} in all."
+   ],
+   "draw": {
+    "tenframe": 1,
+    "fill": [
+     5,
+     2
+    ]
+   },
+   "test": "5+v[0]==v[1] and v[0] in (1,2,3)",
+   "find": "[(1,6),(2,7),(3,8)]",
+   "also": "5 and 1 is 6. 5 and 3 is 8.",
+   "say": "Fill the top row. Then draw more below.",
+   "ask": "5 and how many more?",
+   "mistake": "Starts again from 1 and gets lost.",
+   "steps": [
+    "Draw 5 counters. The top row is full.",
+    "Draw 2 more in the bottom row.",
+    "Count on from 5: 6, 7.",
+    "So 5 and 2 more is 7."
+   ],
+   "why": "6, 7 and 8 are all 5 and some more."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 22,
+   "p": "Draw 8 dates on each plate. Make them different.",
+   "draw": {
+    "pic": "2 big empty plates, side by side. Finished: on the first plate 8 dates in 2 rows of 4. On the second plate 8 dates in a circle."
+   },
+   "open": "Exactly 8 dates on each plate, in 2 arrangements that look different.",
+   "also": "Count each plate. Both must have 8.",
+   "say": "8 dates each time. Move them around.",
+   "ask": "How many dates are on this plate?",
+   "mistake": "Draws a different number on the second plate.",
+   "steps": [
+    "Draw 8 dates in 2 rows on the first plate.",
+    "Draw 8 dates in a circle on the next plate.",
+    "Count each plate: 8 and 8.",
+    "So both plates show 8."
+   ],
+   "why": "8 can look different and still be 8."
+  }
+ },
+ "pk-represent-9-and-10": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 9 dots in 2 different ways.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "Exactly 9 dots in each box, in 2 arrangements that look different.",
+   "also": "Count each box. Both must have 9.",
+   "say": "9 dots each time.",
+   "ask": "Can you draw 5 dots, then 4 more?",
+   "mistake": "Draws 10 dots, or misses one.",
+   "steps": [
+    "Draw 5 dots in a row, and 4 dots below.",
+    "In the next box, draw 3 rows of 3 dots.",
+    "Count each box: 9 and 9.",
+    "So both boxes show 9."
+   ],
+   "why": "Moving the dots does not change how many."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Color 10 squares. Make your own shape.",
+   "draw": {
+    "grid": [
+     12,
+     6
+    ]
+   },
+   "open": "Exactly 10 squares are colored. Any shape is fine.",
+   "also": "A tower, a snake or a letter also works.",
+   "say": "Count as you color. Stop at 10.",
+   "ask": "How many squares now?",
+   "mistake": "Counts one square two times.",
+   "steps": [
+    "Color a row of 5 squares.",
+    "Color 5 more squares below.",
+    "Count them all: 10.",
+    "So my shape shows 10."
+   ],
+   "why": "10 squares can make many shapes."
+  }
+ },
+ "pk-represent-maps-with-models": {
+  "y": {
+   "mode": "add",
+   "p": "Draw a tree on the map and the model.",
+   "draw": {
+    "pic": "2 pictures, side by side, named map and model. Both have a house at the top left and a pond at the bottom right. The model looks like small toys on a table. Finished: a tree next to the house in both pictures."
+   },
+   "open": "The tree is in the same place on the map and on the model.",
+   "also": "Next to the pond also works.",
+   "say": "Use the same place on both.",
+   "ask": "What is the tree next to?",
+   "mistake": "Draws the 2 trees in different places.",
+   "steps": [
+    "Draw a tree next to the house on the map.",
+    "Find the house on the model.",
+    "Draw a tree next to the house there too.",
+    "So the model matches the map."
+   ],
+   "why": "A map and its model have things in the same places."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Draw your own farm map. Put in 3 things.",
+   "draw": {
+    "blank": 1
+   },
+   "open": "The map has 3 farm things. The child can say where each one is.",
+   "also": "Then build it with toys. Use the same places.",
+   "say": "Draw where each thing goes.",
+   "ask": "What is next to the tree?",
+   "mistake": "Draws one big thing, with no places.",
+   "steps": [
+    "Draw a tree at the top.",
+    "Draw a cow next to the tree.",
+    "Draw a pond at the bottom.",
+    "So my map shows where 3 things are."
+   ],
+   "why": "A map shows where things are."
+  }
+ },
+ "pk-rotate-shapes": {
+  "y": {
+   "mode": "add",
+   "p": "Turn the triangle. Draw it 2 different ways.",
+   "draw": {
+    "pic": "A triangle with its point up on the left. Next to it 2 empty boxes. Finished: in the first box the same triangle has its point down. In the second box it has its point to the side."
+   },
+   "open": "2 triangles, not point up, and turned 2 different ways. Each has 3 straight sides.",
+   "also": "Point down, left or right all work.",
+   "say": "The shape is the same. It only turns.",
+   "ask": "Where does the point go now?",
+   "mistake": "Draws the triangle with its point up again.",
+   "steps": [
+    "Turn the triangle so its point is down. Draw it.",
+    "Turn it again so its point is at the side.",
+    "Draw it.",
+    "So I drew the triangle turned 2 ways."
+   ],
+   "why": "Turning a shape does not change the shape."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Draw a picture with a square that is turned.",
+   "draw": {
+    "blank": 1
+   },
+   "open": "The picture has a square standing on a corner or tilted. Its 4 sides look the same length.",
+   "also": "A road sign or a window also works.",
+   "say": "Turn the square onto its corner.",
+   "ask": "Can it be a kite?",
+   "mistake": "Draws the square flat, not turned.",
+   "steps": [
+    "Draw a square on its corner.",
+    "Draw a line below it for a string.",
+    "Now it is a kite.",
+    "So my kite has a turned square."
+   ],
+   "why": "A turned square is still a square."
+  }
+ },
+ "pk-select-shapes-for-a-purpose": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 3 shapes. 1 shape does not belong.",
+   "draw": {
+    "blank": 1
+   },
+   "open": "The child points to 1 shape and says how it is different (shape, size or color).",
+   "also": "A different size or color also works.",
+   "say": "Make 2 go together. Make 1 different.",
+   "ask": "How is it different?",
+   "mistake": "Draws 3 shapes that are all the same.",
+   "steps": [
+    "Draw 2 blue circles.",
+    "Draw 1 blue triangle.",
+    "The triangle is not a circle.",
+    "So the triangle does not belong."
+   ],
+   "why": "A shape can be different in shape, size or color."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Draw a house. Pick shapes for the door and window.",
+   "draw": {
+    "blank": 1
+   },
+   "open": "There is a door and a window. The door is a tall shape, and the child names both shapes.",
+   "also": "A square window also works.",
+   "say": "Think: which shape is good for a door?",
+   "ask": "Can a person walk through it?",
+   "mistake": "Draws a triangle for the door.",
+   "steps": [
+    "Draw a big square for the house.",
+    "Pick a tall rectangle for the door.",
+    "Pick a circle for the window.",
+    "So each part has a good shape."
+   ],
+   "why": "We pick a shape that is good for the job."
+  }
+ },
+ "pk-shapes-in-the-environment": {
+  "y": {
+   "mode": "add",
+   "p": "Find a circle or triangle in the room. Draw it.",
+   "draw": {
+    "blank": 1
+   },
+   "open": "The drawing shows a real thing in the room that is a circle or a triangle.",
+   "also": "A wheel, a button or a flag also works.",
+   "say": "Look at clocks, cups, signs and toys.",
+   "ask": "Is it round? Does it have 3 corners?",
+   "mistake": "Draws a thing with 4 sides.",
+   "steps": [
+    "Look around the room.",
+    "I see a clock. It is round.",
+    "Draw the clock.",
+    "So the clock is a circle."
+   ],
+   "why": "Shapes are on many things around us."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Draw more. Make each shape into a thing.",
+   "draw": {
+    "pic": "A big circle on the left and a big triangle on the right, in black outline. Finished: the circle has clock hands and dots, so it is a clock. The triangle has a door and a flag, so it is a tent."
+   },
+   "open": "Each shape is now a thing that really has that shape. The child names both.",
+   "also": "Circle: wheel, button. Triangle: hat, sail.",
+   "say": "What has this shape? Draw more on it.",
+   "ask": "What do you know that is round?",
+   "mistake": "Draws next to the shape, not on it.",
+   "steps": [
+    "Look at the circle. A clock is a circle.",
+    "Draw clock hands on it.",
+    "Look at the triangle. A tent is a triangle. Draw a door.",
+    "So I made a clock and a tent."
+   ],
+   "why": "Many things have the same shape."
+  }
+ },
+ "pk-sharing": {
+  "y": {
+   "mode": "add",
+   "p": "Share 6 buttons. Pick 2 or 3 teddies.",
+   "lines": [
+    "{3} teddies. {2} buttons each."
+   ],
+   "draw": {
+    "pic": "3 teddies in a row, each with an empty plate. Finished: 2 buttons on each of the 3 plates."
+   },
+   "test": "v[0]*v[1]==6 and v[0] in (2,3)",
+   "find": "[(2,3),(3,2)]",
+   "also": "2 teddies get 3 buttons each.",
+   "say": "Share one at a time.",
+   "ask": "Does each teddy have the same?",
+   "mistake": "Gives one teddy more buttons.",
+   "steps": [
+    "Pick 3 teddies.",
+    "Give 1 button to each. That is 3.",
+    "Give 1 more to each. That is 6.",
+    "So each teddy has 2 buttons."
+   ],
+   "why": "More teddies means fewer buttons each."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Share cookies between 2 plates. 1 is left over.",
+   "draw": {
+    "boxes": [
+     "Plate 1",
+     "Plate 2",
+     "Left over"
+    ],
+    "fill": [
+     3,
+     3,
+     1
+    ]
+   },
+   "find": "[(n,n,1) for n in range(1,5)]",
+   "also": "You could start with 3, 5, 7 or 9.",
+   "say": "Same on both plates. 1 more is left.",
+   "ask": "Are the 2 plates the same?",
+   "mistake": "Puts the left over cookie on a plate.",
+   "steps": [
+    "Draw 3 cookies on plate 1.",
+    "Draw 3 cookies on plate 2.",
+    "Draw 1 cookie in Left over.",
+    "So 7 cookies make 3 each and 1 left over."
+   ],
+   "why": "The last cookie cannot make the plates the same."
+  }
+ },
+ "pk-sort-objects-to-a-type": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 2 leaves. Draw 2 things that are not leaves.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "The first box has 2 leaves, any color. The second box has 2 things and none is a leaf.",
+   "also": "Anything that is not a leaf works.",
+   "say": "Leaves here. Not leaves there.",
+   "ask": "Is this a leaf?",
+   "mistake": "Draws a leaf in the 'not leaves' box.",
+   "steps": [
+    "Draw a green leaf and a red leaf.",
+    "In the next box, draw a stone.",
+    "Draw a car too. It is not a leaf.",
+    "So one box is leaves and one is not leaves."
+   ],
+   "why": "Things of one type go together."
+  }
+ },
+ "pk-subitise-0-to-5": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 0 to 5 dots. Ask a friend how many.",
+   "draw": {
+    "blank": 1
+   },
+   "find": "list(range(6))",
+   "also": "For zero dots, show the empty box.",
+   "say": "Show it fast. Your friend says how many.",
+   "ask": "Is it easy to see fast?",
+   "mistake": "Draws more than 5 dots.",
+   "steps": [
+    "Pick 4.",
+    "Draw 4 dots like a dice.",
+    "Show it to a friend fast.",
+    "So my friend sees 4 without counting."
+   ],
+   "why": "We can see small numbers without counting."
+  }
+ },
+ "pk-subitise-1-2-and-3": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 3 dots in 2 different ways.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "Exactly 3 dots in each box, in 2 arrangements that look different.",
+   "also": "A line going up also works.",
+   "say": "3 dots each time. Move them.",
+   "ask": "Can you see 3 without counting?",
+   "mistake": "Draws the same line 2 times.",
+   "steps": [
+    "Draw 3 dots in a line.",
+    "In the next box, draw 1 dot on top and 2 below.",
+    "Look: 3 and 3.",
+    "So both boxes show 3."
+   ],
+   "why": "3 dots are 3 in any place."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 22,
+   "p": "Circle 2 plates with the same number of dots.",
+   "draw": {
+    "pic": "5 plates, well apart: 2 dots side by side, 3 dots in a line, 1 dot, 2 dots on a slant and 3 dots in a triangle. Finished: the 2 plates with 2 dots are circled."
+   },
+   "find": "[p for p in it.combinations(range(5),2) if (2,3,1,2,3)[p[0]]==(2,3,1,2,3)[p[1]]]",
+   "also": "The 2 plates with 3 dots also work.",
+   "say": "Look fast. Which plates have the same number?",
+   "ask": "How many dots do you see?",
+   "mistake": "Thinks 3 in a line and 3 in a triangle are different.",
+   "steps": [
+    "Look at each plate: 2, 3, 1, 2, 3.",
+    "2 and 2 are the same.",
+    "Circle the 2 plates with 2 dots.",
+    "So these plates have the same number."
+   ],
+   "why": "The same number can look different."
+  }
+ },
+ "pk-subitise-4-and-5": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 4 dots on each plate. Make them different.",
+   "draw": {
+    "pic": "2 big empty plates, side by side. Finished: on the first plate 4 dots in a square. On the second plate 4 dots in a line."
+   },
+   "open": "Exactly 4 dots on each plate, in 2 arrangements that look different.",
+   "also": "3 dots and 1 more dot also works.",
+   "say": "4 dots each time. Move them.",
+   "ask": "Can you see 4 without counting?",
+   "mistake": "Draws 5 dots on the second plate.",
+   "steps": [
+    "Draw 4 dots in a square, like a dice.",
+    "On the next plate, draw 4 dots in a line.",
+    "Look: 4 and 4.",
+    "So both plates show 4."
+   ],
+   "why": "4 dots are 4 in any place."
+  }
+ },
+ "pk-take-away": {
+  "y": {
+   "mode": "add",
+   "p": "First 10 buns. Take some away. How many are left?",
+   "lines": [
+    "{4} taken away. {6} left."
+   ],
+   "draw": {
+    "pic": "10 buns in 2 rows of 5. Finished: an X on 4 of the buns."
+   },
+   "test": "v[0]+v[1]==10 and v[0]>=1",
+   "find": "[(n,10-n) for n in range(1,11)]",
+   "also": "Any number from 1 to 10 works.",
+   "say": "Draw an X on the ones you take.",
+   "ask": "How many buns have no X?",
+   "mistake": "Counts the buns with an X.",
+   "steps": [
+    "There are 10 buns first.",
+    "Draw an X on 4 buns.",
+    "Count the buns with no X: 6.",
+    "So 10 take away 4 leaves 6."
+   ],
+   "why": "The more we take away, the fewer are left."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Draw some fish. Take some away. Leave 3.",
+   "lines": [
+    "First {5}. Take away {2}. 3 left."
+   ],
+   "draw": {
+    "blank": 1
+   },
+   "test": "v[0]-v[1]==3 and v[1]>=1 and v[0]<=10",
+   "find": "[(n,n-3) for n in range(4,11)]",
+   "also": "First 7, take away 4 also works.",
+   "say": "Draw more than 3. Take away until 3 stay.",
+   "ask": "How many will you take away?",
+   "mistake": "Takes away 3, but 3 must stay.",
+   "steps": [
+    "Draw 5 fish.",
+    "Draw an X on 2 fish.",
+    "Count the fish with no X: 3.",
+    "So first 5, take away 2, and 3 are left."
+   ],
+   "why": "We can start with different numbers and still leave 3."
+  }
+ },
+ "pk-talk-about-time": {
+  "y": {
+   "mode": "add",
+   "p": "Color a day for today. Circle yesterday.",
+   "draw": {
+    "pic": "7 white day cards in a row, in order: Sun, Mon, Tue, Wed, Thu, Fri, Sat. Finished: Tue is colored yellow and Mon is circled."
+   },
+   "find": "[(d,(d-1)%7) for d in range(7)]",
+   "also": "If today is Sunday, yesterday is Saturday.",
+   "say": "Yesterday is the day before today.",
+   "ask": "Which day comes just before?",
+   "mistake": "Circles the day after. That is tomorrow.",
+   "steps": [
+    "Color Tuesday. That is today.",
+    "Go back 1 day.",
+    "It is Monday. Circle it.",
+    "So yesterday was Monday."
+   ],
+   "why": "Yesterday is always 1 day back."
+  }
+ },
+ "pk-use-3-d-shapes-for-tasks": {
+  "y": {
+   "mode": "add",
+   "p": "Pick a shape. Draw a way to use it.",
+   "draw": {
+    "pic": "A row of 4 solid shapes: sphere, cylinder, cube and rectangular prism. Under them is a big empty drawing box. Finished: the sphere is circled. In the box a child kicks a ball."
+   },
+   "open": "The use fits the shape: a shape that rolls is used to roll, a shape with flat faces is used to build or stack.",
+   "also": "Cube: a tower. Cylinder: roll it down a ramp.",
+   "say": "Will it roll? Will it stack?",
+   "ask": "What is this shape good for?",
+   "mistake": "Uses a sphere to build a tower.",
+   "steps": [
+    "Pick the sphere.",
+    "It rolls every way.",
+    "A ball game needs a shape that rolls. Draw it.",
+    "So the sphere is good for a ball game."
+   ],
+   "why": "Curved shapes roll. Flat shapes stack."
+  }
+ },
+ "pk-verbal-counting-beyond-20": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 1 to 5 more fish. Count them all.",
+   "lines": [
+    "{23} fish"
+   ],
+   "draw": {
+    "pic": "20 small fish in 4 rows of 5, with an empty space under them. Finished: 3 more fish are drawn in the space, so there are 23."
+   },
+   "test": "21<=v[0]<=25",
+   "find": "list(range(21,26))",
+   "also": "21, 22, 24 and 25 also work.",
+   "say": "There are 20 fish. Count on.",
+   "ask": "What comes after 20?",
+   "mistake": "Starts from 1 again for the new fish.",
+   "steps": [
+    "There are 20 fish.",
+    "Draw 3 more fish.",
+    "Count on: 21, 22, 23.",
+    "So there are 23 fish."
+   ],
+   "why": "After 20 we count on: 21, 22, 23."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 21,
+   "p": "Use 3 cards. Count on. Find 2 ways.",
+   "lines": [
+    "{22}, {23}, {24}",
+    "{23}, {24}, {25}"
+   ],
+   "draw": {
+    "cards": [
+     "22",
+     "23",
+     "24",
+     "25",
+     "52"
+    ]
+   },
+   "test": "v[1]==v[0]+1 and v[2]==v[1]+1 and set(v)<={22,23,24,25,52}",
+   "find": "[t for t in it.permutations((22,23,24,25,52),3) if t[1]==t[0]+1 and t[2]==t[1]+1]",
+   "count": 2,
+   "also": "There are 2 ways. Card 52 does not fit.",
+   "say": "Pick a card. Say what comes next.",
+   "ask": "What comes after 24?",
+   "mistake": "Uses 52, not 25.",
+   "steps": [
+    "Start on 22.",
+    "After 22 comes 23.",
+    "After 23 comes 24.",
+    "So 22, 23, 24 is in counting order."
+   ],
+   "why": "Each number is 1 more than the last."
+  }
+ },
+ "pk-verbal-counting-patterns": {
+  "y": {
+   "mode": "add",
+   "p": "Pick 8, 18 or 28. Say the next 3 numbers.",
+   "lines": [
+    "{18}, {19}, {20}, {21}"
+   ],
+   "test": "v==[v[0],v[0]+1,v[0]+2,v[0]+3] and v[0] in (8,18,28)",
+   "find": "[(n,n+1,n+2,n+3) for n in (8,18,28)]",
+   "also": "8, 9, 10, 11 and 28, 29, 30, 31.",
+   "say": "Count on. Listen for the new ten.",
+   "ask": "What comes after 19?",
+   "mistake": "Says 'twenty ten' after 29.",
+   "steps": [
+    "Pick 18.",
+    "After 18 comes 19.",
+    "After 19 comes a new ten: 20. Then 21.",
+    "So I say 18, 19, 20, 21."
+   ],
+   "why": "After 9 comes a new ten each time."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 22,
+   "p": "Use 2 cards each time. Find 3 ways.",
+   "lines": [
+    "After {19} comes {20}.",
+    "After {29} comes {30}.",
+    "After {30} comes {31}."
+   ],
+   "draw": {
+    "cards": [
+     "19",
+     "20",
+     "29",
+     "30",
+     "31"
+    ]
+   },
+   "test": "v[1]==v[0]+1 and set(v)<={19,20,29,30,31}",
+   "find": "[p for p in it.permutations((19,20,29,30,31),2) if p[1]==p[0]+1]",
+   "count": 3,
+   "also": "There are only 3 ways with these cards.",
+   "say": "Pick a card. Say the next number.",
+   "ask": "What comes after 29?",
+   "mistake": "Says 20 comes after 29.",
+   "steps": [
+    "Pick 19. After 19 comes 20.",
+    "Pick 29. After 29 comes 30.",
+    "Pick 30. After 30 comes 31.",
+    "So there are 3 ways."
+   ],
+   "why": "After a number with 9 comes a new ten."
+  }
+ },
+ "pk-visualise-from-different-positions": {
+  "y": {
+   "mode": "add",
+   "p": "Draw a ball. Ali sees it. Sara cannot.",
+   "draw": {
+    "pic": "A big tall box in the middle. Ali is on the left of the box and looks at it. Sara is on the right of the box and looks at it. There is empty space on both sides. Finished: a small ball on the floor between Ali and the box."
+   },
+   "open": "The ball is between Ali and the box, low enough for the box to hide it from Sara.",
+   "also": "Any place on Ali's side, near the box, works.",
+   "say": "The box hides things from Sara.",
+   "ask": "Which side of the box is Ali on?",
+   "mistake": "Draws the ball on Sara's side.",
+   "steps": [
+    "Ali is on this side of the box.",
+    "The box is in front of Sara.",
+    "Draw the ball between Ali and the box.",
+    "So Ali sees the ball and Sara cannot."
+   ],
+   "why": "A big thing can hide what is behind it."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Draw a thing. Then draw its top view.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "The second drawing is the outline seen from the top (a box: square or rectangle; a ball, cup or plate: circle).",
+   "also": "A cup or a ball looks like a circle.",
+   "say": "Think: you are a bird looking down.",
+   "ask": "What shape do you see from the top?",
+   "mistake": "Draws the same picture 2 times.",
+   "steps": [
+    "Draw a box from the front.",
+    "Now look down from the top.",
+    "The top is a square. Draw a square.",
+    "So the top view of my box is a square."
+   ],
+   "why": "Things can look different from the top."
+  }
+ }
+}

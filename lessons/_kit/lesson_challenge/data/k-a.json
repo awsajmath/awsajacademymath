@@ -1,0 +1,2602 @@
+{
+ "k-1-less": {
+  "y": {
+   "mode": "add",
+   "p": "Make your own. Find 2 ways.",
+   "lines": [
+    "1 less than {8} is {7}.",
+    "1 less than {5} is {4}."
+   ],
+   "draw": {
+    "line": [
+     0,
+     10,
+     1
+    ]
+   },
+   "test": "v[0]-1==v[1] and 1<=v[0]<=10",
+   "find": "[(n,n-1) for n in range(1,11)]",
+   "also": "Check: the second number is 1 step back.",
+   "say": "Pick a number. Go back 1 on the track.",
+   "ask": "Which number is 1 step back?",
+   "mistake": "Goes forward 1, so writes 1 more.",
+   "steps": [
+    "Pick a number: 8.",
+    "Go back 1 on the track.",
+    "I land on 7.",
+    "So 1 less than 8 is 7."
+   ],
+   "why": "1 less is the number just before."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 28,
+   "p": "Use 2 cards each time. Find 2 ways.",
+   "lines": [
+    "1 less than {4} is {3}.",
+    "1 less than {5} is {4}."
+   ],
+   "draw": {
+    "cards": [
+     "3",
+     "4",
+     "5",
+     "8"
+    ]
+   },
+   "test": "v[0]-1==v[1] and set(v)<={3,4,5,8}",
+   "find": "[(a,b) for a in (3,4,5,8) for b in (3,4,5,8) if a-1==b]",
+   "also": "You can use card 4 two times. Card 8 does not fit.",
+   "say": "Find 2 cards that are next to each other.",
+   "ask": "Which cards are next to each other on the track?",
+   "mistake": "Puts the smaller number first: 1 less than 3 is 4.",
+   "steps": [
+    "Look for numbers next to each other: 3 and 4.",
+    "4 is more, so 4 goes first.",
+    "So 1 less than 4 is 3."
+   ],
+   "why": "Numbers next to each other are 1 apart."
+  }
+ },
+ "k-1-more": {
+  "y": {
+   "mode": "add",
+   "p": "Pick a number. Draw dots. Then draw 1 more.",
+   "lines": [
+    "1 more than {4} is {5}."
+   ],
+   "draw": {
+    "boxes": [
+     "My number",
+     "1 more"
+    ],
+    "fill": [
+     4,
+     1
+    ]
+   },
+   "test": "v[0]+1==v[1] and 0<=v[0]<=9",
+   "find": "[(n,n+1) for n in range(10)]",
+   "also": "Any number from 0 to 9 works.",
+   "say": "Draw your dots. Draw 1 more. Count all.",
+   "ask": "How many dots now?",
+   "mistake": "Draws a new group, not just 1 more dot.",
+   "steps": [
+    "Draw 4 dots.",
+    "Draw 1 more dot.",
+    "Count all the dots: 5.",
+    "So 1 more than 4 is 5."
+   ],
+   "why": "1 more is the next number."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 29,
+   "p": "Circle 2 numbers. One is 1 more. Find 2 ways.",
+   "lines": [
+    "1 more than {6} is {7}.",
+    "1 more than {2} is {3}."
+   ],
+   "draw": {
+    "line": [
+     0,
+     10,
+     1
+    ]
+   },
+   "test": "v[0]+1==v[1] and 0<=v[0]<=9",
+   "find": "[(n,n+1) for n in range(10)]",
+   "also": "Any 2 numbers next to each other work.",
+   "say": "Circle 2 numbers next to each other.",
+   "ask": "Which number comes next?",
+   "mistake": "Writes the greater number first.",
+   "steps": [
+    "Circle 6 on the track.",
+    "Go forward 1. Circle 7.",
+    "So 1 more than 6 is 7."
+   ],
+   "why": "The next number is always 1 more."
+  }
+ },
+ "k-1-more-1-less": {
+  "y": {
+   "mode": "add",
+   "p": "Use 2 cards. Make a number. Write 1 less and 1 more.",
+   "lines": [
+    "1 less: {33} · My number: {34} · 1 more: {35}"
+   ],
+   "draw": {
+    "cards": [
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "test": "v[0]+1==v[1] and v[1]+1==v[2] and v[1] in (23,24,32,34,42,43)",
+   "find": "[(n-1,n,n+1) for n in (23,24,32,34,42,43)]",
+   "also": "There are 6 numbers: 23, 24, 32, 34, 42, 43.",
+   "say": "Put 2 cards together to make your number.",
+   "ask": "What comes just before? What comes just after?",
+   "mistake": "Changes the tens digit, not the ones digit.",
+   "steps": [
+    "Use cards 3 and 4. Make 34.",
+    "Just before 34 is 33.",
+    "Just after 34 is 35.",
+    "So 1 less is 33 and 1 more is 35."
+   ],
+   "why": "1 less is just before. 1 more is just after."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 27,
+   "p": "Make the tens digit change. Find 2 ways.",
+   "lines": [
+    "1 more than {29} is {30}.",
+    "1 more than {39} is {40}."
+   ],
+   "test": "v[1]==v[0]+1 and v[0]//10!=v[1]//10 and v[0]<50",
+   "find": "[(n,n+1) for n in (19,29,39,49)]",
+   "also": "19 and 20, and 49 and 50, also work.",
+   "say": "Find a number where 1 more makes a new ten.",
+   "ask": "Which ones digit comes just before a new ten?",
+   "mistake": "Picks a number like 34. Only the ones digit changes.",
+   "steps": [
+    "Pick a number with 9 ones: 29.",
+    "1 more than 29 is 30.",
+    "2 tens change to 3 tens.",
+    "So 1 more than 29 is 30."
+   ],
+   "why": "9 ones and 1 more make a new ten."
+  }
+ },
+ "k-1-more-and-1-less": {
+  "y": {
+   "mode": "add",
+   "p": "Pick a number from 11 to 19. Find 2 ways.",
+   "lines": [
+    "My number is {13}. 1 less is {12}. 1 more is {14}.",
+    "My number is {18}. 1 less is {17}. 1 more is {19}."
+   ],
+   "draw": {
+    "line": [
+     10,
+     20,
+     1
+    ]
+   },
+   "test": "v[1]==v[0]-1 and v[2]==v[0]+1 and 11<=v[0]<=19",
+   "find": "[(n,n-1,n+1) for n in range(11,20)]",
+   "also": "There are 9 right answers. Check on the track.",
+   "say": "Go back 1. Then go forward 1.",
+   "ask": "Which numbers are next to your number?",
+   "mistake": "Mixes up 1 less and 1 more.",
+   "steps": [
+    "Pick 13 on the track.",
+    "Go back 1: 12.",
+    "Go forward 1 from 13: 14.",
+    "So 1 less is 12 and 1 more is 14."
+   ],
+   "why": "1 less is just before. 1 more is just after."
+  }
+ },
+ "k-20-30-40-and-50": {
+  "y": {
+   "mode": "add",
+   "p": "Pick 2, 3, 4 or 5 tens. Draw them. Write the number.",
+   "lines": [
+    "{3} tens = {30}"
+   ],
+   "draw": {
+    "blank": 1
+   },
+   "test": "v[1]==10*v[0] and 2<=v[0]<=5",
+   "find": "[(t,10*t) for t in range(2,6)]",
+   "also": "2 tens = 20, 4 tens = 40, 5 tens = 50.",
+   "say": "Draw your tens. Count in tens.",
+   "ask": "How many tens did you draw?",
+   "mistake": "Counts 1 for each ten: 3 tens = 3.",
+   "steps": [
+    "Pick 3 tens.",
+    "Draw 3 full ten frames.",
+    "Count in tens: 10, 20, 30.",
+    "So 3 tens = 30."
+   ],
+   "why": "Each full ten frame has 10."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 25,
+   "p": "Ali has 2 tens. Noor has more tens. Find 2 answers.",
+   "lines": [
+    "Noor has {3} tens = {30}.",
+    "Noor has {5} tens = {50}."
+   ],
+   "test": "v[1]==10*v[0] and 3<=v[0]<=5",
+   "find": "[(t,10*t) for t in range(3,6)]",
+   "also": "4 tens = 40 also works.",
+   "say": "Noor needs more than 2 tens.",
+   "ask": "Which numbers of tens are more than 2?",
+   "mistake": "Writes 2 tens, the same as Ali.",
+   "steps": [
+    "Ali has 2 tens.",
+    "3 tens is more than 2 tens.",
+    "Count in tens: 10, 20, 30.",
+    "So Noor could have 3 tens = 30."
+   ],
+   "why": "More tens make a greater number."
+  }
+ },
+ "k-add-and-subtract-within-5-written-vertically-column-form": {
+  "y": {
+   "mode": "add",
+   "p": "Make 5. Find 2 ways.",
+   "draw": {
+    "pic": "2 column additions side by side. Each has an empty box on top, + and an empty box below it, a line, and 5 under the line. Finished: 2 + 3 = 5 in the first column and 4 + 1 = 5 in the second column."
+   },
+   "find": "[(a,5-a) for a in range(6)]",
+   "also": "3 + 2, 1 + 4 and 5 + 0 also work.",
+   "say": "The 2 numbers in the column must make 5.",
+   "ask": "You have 2. How many more make 5?",
+   "mistake": "Writes the 5 again in a box and adds more.",
+   "steps": [
+    "Write 2 on top.",
+    "Count on to 5: 3, 4, 5. That is 3 more.",
+    "Write 3 under the 2.",
+    "So 2 + 3 = 5."
+   ],
+   "why": "Different numbers can make the same total."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Take away. The answer is 2. Find 2 ways.",
+   "draw": {
+    "pic": "2 column subtractions side by side. Each has an empty box on top, − and an empty box below it, a line, and 2 under the line. Finished: 5 − 3 = 2 in the first column and 4 − 2 = 2 in the second column."
+   },
+   "find": "[(a,a-2) for a in range(2,6)]",
+   "also": "3 − 1 and 2 − 0 also work.",
+   "say": "Start with 5 or less. Take some away. Leave 2.",
+   "ask": "You have 5. How many go away to leave 2?",
+   "mistake": "Writes numbers that add to 2, like 1 and 1.",
+   "steps": [
+    "Write 5 on top.",
+    "Take away 3. 2 are left.",
+    "Write 3 under the 5.",
+    "So 5 − 3 = 2."
+   ],
+   "why": "Different take aways can leave the same number."
+  }
+ },
+ "k-add-by-counting-on-within-20": {
+  "y": {
+   "mode": "add",
+   "p": "Count on 1, 2 or 3. Make 9. Find 2 ways.",
+   "lines": [
+    "{8} + {1} = 9",
+    "{7} + {2} = 9"
+   ],
+   "test": "v[0]+v[1]==9 and v[1] in (1,2,3)",
+   "find": "[(9-j,j) for j in (1,2,3)]",
+   "also": "6 + 3 = 9 also works.",
+   "say": "Pick 1, 2 or 3 jumps. End on 9.",
+   "ask": "Which number is just before 9?",
+   "mistake": "Counts the start number as the first jump.",
+   "steps": [
+    "Try 1 jump. End on 9.",
+    "1 before 9 is 8.",
+    "Count on 1 from 8: 9.",
+    "So 8 + 1 = 9."
+   ],
+   "why": "More jumps means we start further back."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Start on 5. Where could you land? Find 3 ways.",
+   "lines": [
+    "5 + {2} = {7}",
+    "5 + {3} = {8}",
+    "5 + {5} = {10}"
+   ],
+   "draw": {
+    "line": [
+     0,
+     10,
+     1
+    ]
+   },
+   "test": "5+v[0]==v[1] and 1<=v[0]<=5",
+   "find": "[(j,5+j) for j in range(1,6)]",
+   "also": "Landing on 6 or 9 also works.",
+   "say": "Pick how many jumps. Count on from 5.",
+   "ask": "How many jumps will you make?",
+   "mistake": "Counts 5 as the first jump.",
+   "steps": [
+    "Start on 5.",
+    "Make 2 jumps: 6, 7.",
+    "I land on 7.",
+    "So 5 + 2 = 7."
+   ],
+   "why": "Each jump adds 1 more."
+  }
+ },
+ "k-add-equal-groups": {
+  "y": {
+   "mode": "add",
+   "p": "Draw dots. Make 3 equal groups. Add the groups.",
+   "lines": [
+    "{2} + {2} + {2} = {6}"
+   ],
+   "draw": {
+    "boxes": [
+     "Group 1",
+     "Group 2",
+     "Group 3"
+    ],
+    "fill": [
+     2,
+     2,
+     2
+    ]
+   },
+   "test": "v[0]==v[1]==v[2] and sum(v[:3])==v[3] and v[0]>0",
+   "find": "[(n,n,n,3*n) for n in (1,2,3,4,5,10)]",
+   "also": "5 + 5 + 5 = 15 also works.",
+   "say": "Put the same number of dots in each box.",
+   "ask": "Does each group have the same number?",
+   "mistake": "Draws groups that are not equal.",
+   "steps": [
+    "Draw 2 dots in each box.",
+    "Count in 2s: 2, 4, 6.",
+    "So 2 + 2 + 2 = 6."
+   ],
+   "why": "Equal groups have the same number in each group."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Draw 10 dots in equal groups. Find 2 ways.",
+   "lines": [
+    "{2} groups of {5}",
+    "{5} groups of {2}"
+   ],
+   "draw": {
+    "blank": 2
+   },
+   "test": "v[0]*v[1]==10",
+   "find": "[(1,10),(2,5),(5,2),(10,1)]",
+   "also": "10 groups of 1 and 1 group of 10 also work.",
+   "say": "Use 10 dots each time. Make the groups equal.",
+   "ask": "Can you make groups of 5? Groups of 2?",
+   "mistake": "Makes 10, but the groups are not equal.",
+   "steps": [
+    "Draw 5 dots.",
+    "Draw 5 more dots. Now there are 10.",
+    "So 10 is 2 groups of 5."
+   ],
+   "why": "The same number can make different equal groups."
+  }
+ },
+ "k-add-ones-using-number-bonds": {
+  "y": {
+   "mode": "add",
+   "p": "Make 19. Find 3 ways.",
+   "lines": [
+    "1{4} + {5} = 19",
+    "1{2} + {7} = 19",
+    "1{8} + {1} = 19"
+   ],
+   "test": "10+v[0]+v[1]==19 and all(0<=x<=9 for x in v)",
+   "find": "[(a,9-a) for a in range(10)]",
+   "also": "The 2 missing numbers make 9. There are 10 ways.",
+   "say": "Use a bond of 9.",
+   "ask": "Which 2 numbers make 9?",
+   "mistake": "Uses ones that do not make 9.",
+   "steps": [
+    "19 is 10 and 9.",
+    "The ones must make 9.",
+    "4 + 5 = 9.",
+    "So 14 + 5 = 19."
+   ],
+   "why": "The ten stays the same. Only the ones are added."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Use 3 cards each time. Find 2 ways.",
+   "lines": [
+    "1{2} + {3} = 1{5}",
+    "1{5} + {2} = 1{7}"
+   ],
+   "draw": {
+    "cards": [
+     "2",
+     "3",
+     "5",
+     "7"
+    ]
+   },
+   "test": "v[0]+v[1]==v[2] and len(set(v))==3 and set(v)<={2,3,5,7}",
+   "find": "[p for p in it.permutations((2,3,5,7),3) if p[0]+p[1]==p[2]]",
+   "also": "13 + 2 and 12 + 5 also work.",
+   "say": "Find 3 cards that make an add fact.",
+   "ask": "Which 2 cards add to another card?",
+   "mistake": "Puts the greatest card first.",
+   "steps": [
+    "Look at the cards. 2 + 3 = 5.",
+    "Put 2 and 3 in the first boxes.",
+    "Put 5 in the last box.",
+    "So 12 + 3 = 15."
+   ],
+   "why": "If 2 + 3 = 5, then 12 + 3 = 15."
+  }
+ },
+ "k-add-or-subtract-1-or-2": {
+  "y": {
+   "mode": "add",
+   "p": "Add or take away 1 or 2. The answer is 5.",
+   "lines": [
+    "{4} + {1} = 5",
+    "{7} − {2} = 5"
+   ],
+   "draw": {
+    "line": [
+     0,
+     10,
+     1
+    ]
+   },
+   "test": "(v[0]+v[1]==5 or v[0]-v[1]==5) and v[1] in (1,2)",
+   "find": "['4+1','3+2','6-1','7-2']",
+   "also": "3 + 2 and 6 − 1 also work.",
+   "say": "Jump 1 or 2. Land on 5.",
+   "ask": "Do you jump forward or back?",
+   "mistake": "Jumps the wrong way for the sign.",
+   "steps": [
+    "Pick 1 to add. 1 before 5 is 4. 4 + 1 = 5.",
+    "Pick 2 to take away.",
+    "Start on 7. Jump back 2: 6, 5.",
+    "So 7 − 2 = 5."
+   ],
+   "why": "We can land on 5 from both sides."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 22,
+   "p": "Sara has apples. Ali has 2 more. Find 2 ways.",
+   "lines": [
+    "Sara {3} · Ali {5}",
+    "Sara {6} · Ali {8}"
+   ],
+   "draw": {
+    "line": [
+     0,
+     10,
+     1
+    ]
+   },
+   "test": "v[1]-v[0]==2 and 0<=v[0]<=8",
+   "find": "[(n,n+2) for n in range(9)]",
+   "also": "Check: jump 2 forward from Sara to Ali.",
+   "say": "Pick a number for Sara. Add 2 for Ali.",
+   "ask": "Who has more apples?",
+   "mistake": "Gives Sara 2 more, not Ali.",
+   "steps": [
+    "Pick 3 apples for Sara.",
+    "Ali has 2 more. Jump 2: 4, 5.",
+    "So Ali has 5 apples."
+   ],
+   "why": "2 more means add 2."
+  }
+ },
+ "k-addition-add-more": {
+  "y": {
+   "mode": "add",
+   "p": "Jump on the line. Land on 9. Find 2 ways.",
+   "lines": [
+    "{5} + {4} = 9",
+    "{7} + {2} = 9"
+   ],
+   "draw": {
+    "line": [
+     0,
+     10,
+     1
+    ]
+   },
+   "test": "v[0]+v[1]==9 and v[0]>=0 and v[1]>=0",
+   "find": "[(a,9-a) for a in range(10)]",
+   "also": "Any start and jumps that make 9 are right.",
+   "say": "Pick a start number. Jump until you land on 9.",
+   "ask": "How many jumps to 9?",
+   "mistake": "Counts the start number as a jump.",
+   "steps": [
+    "Start on 5.",
+    "Jump: 6, 7, 8, 9.",
+    "That is 4 jumps.",
+    "So 5 + 4 = 9."
+   ],
+   "why": "Each jump adds 1 more."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 22,
+   "p": "Draw some frogs. Then draw more. How many now?",
+   "lines": [
+    "{4} + {3} = {7}"
+   ],
+   "draw": {
+    "boxes": [
+     "First",
+     "Then more"
+    ],
+    "fill": [
+     4,
+     3
+    ]
+   },
+   "test": "v[0]+v[1]==v[2] and v[2]<=10 and v[0]>0 and v[1]>0",
+   "find": "[(a,b,a+b) for a in range(1,10) for b in range(1,10) if a+b<=10]",
+   "also": "Dots are fine. The total must match the picture.",
+   "say": "Draw dots for frogs. Make 10 or less.",
+   "ask": "How many first? How many more came?",
+   "mistake": "Writes the total in the second box.",
+   "steps": [
+    "First draw 4 frogs.",
+    "Then draw 3 more.",
+    "Count on from 4: 5, 6, 7.",
+    "So 4 + 3 = 7."
+   ],
+   "why": "When more come, we add."
+  }
+ },
+ "k-addition-add-together": {
+  "y": {
+   "mode": "add",
+   "p": "Pick 2 parts. The whole is 7. Find 2 ways.",
+   "lines": [
+    "{2} + {5} = 7",
+    "{1} + {6} = 7"
+   ],
+   "draw": {
+    "cards": [
+     "1",
+     "2",
+     "5",
+     "6"
+    ]
+   },
+   "test": "v[0]+v[1]==7 and set(v)<={1,2,5,6}",
+   "find": "[(1,6),(2,5),(5,2),(6,1)]",
+   "also": "Turned around, 5 + 2 and 6 + 1, is right too.",
+   "say": "Pick 2 cards. Put the parts together.",
+   "ask": "One part is 2. What is the other part?",
+   "mistake": "Picks 2 cards that do not make 7, like 1 and 5.",
+   "steps": [
+    "Pick card 2.",
+    "Try 5 with it.",
+    "Count all: 7.",
+    "So 2 + 5 = 7."
+   ],
+   "why": "Different parts can make the same whole."
+  }
+ },
+ "k-addition-problems": {
+  "y": {
+   "mode": "add",
+   "p": "Sara and Ali have 8 stickers in total. Find 2 ways.",
+   "lines": [
+    "Sara {5} + Ali {3} = 8 stickers",
+    "Sara {2} + Ali {6} = 8 stickers"
+   ],
+   "test": "v[0]+v[1]==8 and min(v)>=0",
+   "find": "[(a,8-a) for a in range(9)]",
+   "also": "Check: the 2 numbers make 8. 0 also works.",
+   "say": "Pick a number for Sara. Find Ali's number.",
+   "ask": "Sara has 5. How many more make 8?",
+   "mistake": "Gives each child 8 stickers.",
+   "steps": [
+    "Give Sara 5 stickers.",
+    "Count on to 8: 6, 7, 8.",
+    "That is 3 for Ali.",
+    "So 5 + 3 = 8 stickers."
+   ],
+   "why": "In total means both numbers together."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 22,
+   "p": "Draw your own add story. Write the numbers.",
+   "lines": [
+    "{3} + {2} = {5}"
+   ],
+   "draw": {
+    "blank": 1
+   },
+   "test": "v[0]+v[1]==v[2] and v[2]<=10",
+   "find": "[(a,b,a+b) for a in range(11) for b in range(11) if a+b<=10]",
+   "also": "The numbers must match the picture. The total is 10 or less.",
+   "say": "Draw 2 groups. Count how many in total.",
+   "ask": "How many are in each group?",
+   "mistake": "The numbers do not match the picture.",
+   "steps": [
+    "Draw 3 cookies for Mona.",
+    "Draw 2 cookies for Omar.",
+    "Count all: 5.",
+    "So 3 + 2 = 5 cookies."
+   ],
+   "why": "We add to find how many in total."
+  }
+ },
+ "k-before-and-after": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 2 things you do before bed. Write 1 and 2.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "Both things happen before bed. 1 is the first thing and 2 is the next thing.",
+   "also": "Any 2 things before bed. 1 is what happens first.",
+   "say": "Draw 2 things. Then number them in order.",
+   "ask": "Which one do you do first?",
+   "mistake": "Draws something that happens after bed, like waking up.",
+   "steps": [
+    "Think: what do I do before bed?",
+    "Draw: I eat dinner. I brush my teeth.",
+    "Dinner is first. Write 1.",
+    "So brushing teeth is 2."
+   ],
+   "why": "Before means it happens first."
+  }
+ },
+ "k-compare-any-two-numbers": {
+  "y": {
+   "mode": "add",
+   "p": "What could the missing digit be? Find 2 ways.",
+   "lines": [
+    "{7}3 > 65",
+    "{9}3 > 65"
+   ],
+   "test": "10*v[0]+3>65 and 1<=v[0]<=9",
+   "find": "[a for a in range(1,10) if 10*a+3>65]",
+   "also": "8 also works: 83 > 65. 6 does not: 63 < 65.",
+   "say": "Look at the tens first.",
+   "ask": "How many tens are in 65?",
+   "mistake": "Writes 6, but 63 is less than 65.",
+   "steps": [
+    "65 has 6 tens.",
+    "Try 7 tens: 73.",
+    "7 tens is more than 6 tens.",
+    "So 73 > 65."
+   ],
+   "why": "More tens make a greater number."
+  }
+ },
+ "k-compare-capacity": {
+  "y": {
+   "mode": "add",
+   "p": "A holds 5 cups. B holds less. Draw cups for B.",
+   "draw": {
+    "pic": "Container A with 5 small cups in a row under it. Next to it a smaller container B with an empty box under it. Finished: 3 cups drawn in the box under B."
+   },
+   "find": "[1,2,3,4]",
+   "also": "1, 2, 3 or 4 cups are right.",
+   "say": "Draw fewer than 5 cups for B.",
+   "ask": "Is your number less than 5?",
+   "mistake": "Draws 5 cups, or more than 5 cups.",
+   "steps": [
+    "A holds 5 cups.",
+    "B holds less than 5 cups.",
+    "3 is less than 5.",
+    "So B could hold 3 cups."
+   ],
+   "why": "Fewer cups means a smaller capacity."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "How many cups could they hold? Find 2 ways.",
+   "lines": [
+    "{7} cups > {3} cups",
+    "{5} cups > {4} cups"
+   ],
+   "test": "v[0]>v[1]>=0 and v[0]<=10",
+   "find": "[(a,b) for a in range(11) for b in range(a)]",
+   "also": "The first number must be greater than the second number.",
+   "say": "The first one has the greater capacity.",
+   "ask": "Which number is greater?",
+   "mistake": "Writes the smaller number first.",
+   "steps": [
+    "Pick 7 cups for the first one.",
+    "The second one holds less. Pick 3 cups.",
+    "So 7 cups > 3 cups."
+   ],
+   "why": "More cups means a greater capacity."
+  }
+ },
+ "k-compare-groups-by-matching": {
+  "y": {
+   "mode": "add",
+   "p": "Draw cookies. Each bear gets 1. Some cookies are left over.",
+   "draw": {
+    "pic": "3 bears in a row, with an empty space under them. Finished: 5 cookies in the space, 3 lines from the bears to 3 cookies, and 2 cookies with no line."
+   },
+   "open": "There are 4 or more cookies. Each of the 3 bears matches 1 cookie, and 1 or more cookies have no line.",
+   "also": "4 or more cookies are right. Match with lines.",
+   "say": "Draw 1 cookie for each bear. Then draw more.",
+   "ask": "Which cookies have no bear?",
+   "mistake": "Draws only 3 cookies, so none are left over.",
+   "steps": [
+    "Draw 1 cookie for each bear: 3.",
+    "Draw some more cookies: 2.",
+    "Draw lines. 2 cookies are left over.",
+    "So 5 cookies is a right answer."
+   ],
+   "why": "Extra cookies have no bear to match."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Draw some fish. Some cats get no fish. Draw lines.",
+   "draw": {
+    "pic": "5 cats in a row, with an empty space under them. Finished: 3 fish in the space, 3 lines from 3 cats to the 3 fish, and 2 cats with no line."
+   },
+   "find": "[1,2,3,4]",
+   "also": "1, 2, 3 or 4 fish are right.",
+   "say": "Draw fewer fish than cats.",
+   "ask": "Which cats have no fish?",
+   "mistake": "Draws 5 fish, so every cat gets 1.",
+   "steps": [
+    "Count the cats: 5.",
+    "Draw 3 fish.",
+    "Draw lines. 2 cats have no fish.",
+    "So 3 fish is a right answer."
+   ],
+   "why": "With fewer fish, some cats have no match."
+  }
+ },
+ "k-compare-lengths-and-heights": {
+  "y": {
+   "mode": "add",
+   "p": "Draw a flower. It is taller than A and shorter than B.",
+   "draw": {
+    "pic": "A short flower A on the left and a tall flower B on the right, on the same ground line, with an empty space between them. Finished: a flower in the space, on the ground line. Its top is above the top of A and below the top of B."
+   },
+   "open": "The flower starts on the ground line. Its top is above the top of A and below the top of B.",
+   "also": "Any height between A and B is right.",
+   "say": "Start on the ground line. Stop between A and B.",
+   "ask": "Is it taller than A? Is it shorter than B?",
+   "mistake": "Draws a flower taller than A and also taller than B.",
+   "steps": [
+    "Start on the ground line.",
+    "Draw up past the top of A.",
+    "Stop before the top of B.",
+    "So it is taller than A and shorter than B."
+   ],
+   "why": "We compare heights from the same ground line."
+  }
+ },
+ "k-compare-mass": {
+  "y": {
+   "mode": "add",
+   "p": "The book is 3 cubes heavier than the can. Find 2 ways.",
+   "lines": [
+    "Book {7} − can {4} = 3 cubes",
+    "Book {5} − can {2} = 3 cubes"
+   ],
+   "test": "v[0]-v[1]==3 and 1<=v[1] and v[0]<=10",
+   "find": "[(b+3,b) for b in range(1,8)]",
+   "also": "Check: book cubes take away can cubes is 3.",
+   "say": "Pick cubes for the can. The book has 3 more.",
+   "ask": "Which one needs more cubes?",
+   "mistake": "Gives the can more cubes than the book.",
+   "steps": [
+    "Pick 4 cubes for the can.",
+    "3 more than 4 is 7.",
+    "The book is 7 cubes.",
+    "So 7 − 4 = 3 cubes."
+   ],
+   "why": "The heavier one has more cubes."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 25,
+   "p": "Draw 1 thing lighter than a book. Draw 1 thing heavier.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "The first thing is really lighter than a book. The second thing is really heavier than a book.",
+   "also": "Lighter: pencil, leaf, clip. Heavier: car, bed, camel.",
+   "say": "Think of holding a book in your hand.",
+   "ask": "Is it easy to lift, or hard to lift?",
+   "mistake": "Thinks a big thing is always heavier, like a balloon.",
+   "steps": [
+    "Think of a book in my hand.",
+    "A pencil is lighter. Draw it.",
+    "A car is heavier. Draw it.",
+    "So the pencil is lighter and the car is heavier."
+   ],
+   "why": "Lighter means less mass. Heavier means more mass."
+  }
+ },
+ "k-compare-numbers": {
+  "y": {
+   "mode": "add",
+   "p": "Use 2 cards each time. Find 3 ways.",
+   "lines": [
+    "{2} < {5}",
+    "{2} < {8}",
+    "{5} < {8}"
+   ],
+   "draw": {
+    "cards": [
+     "2",
+     "5",
+     "8"
+    ]
+   },
+   "test": "v[0]<v[1] and set(v)<={2,5,8}",
+   "find": "[(2,5),(2,8),(5,8)]",
+   "count": 3,
+   "also": "These are all the ways.",
+   "say": "The smaller number goes first.",
+   "ask": "Which card is less?",
+   "mistake": "Puts the greater number first: 5 < 2.",
+   "steps": [
+    "Pick cards 2 and 5.",
+    "2 is less than 5.",
+    "Write 2 first.",
+    "So 2 < 5."
+   ],
+   "why": "The sign < means is less than."
+  }
+ },
+ "k-compare-numbers-to-20": {
+  "y": {
+   "mode": "add",
+   "p": "What could the missing number be? Find 3 ways.",
+   "lines": [
+    "1 ten and {3} ones is less than 16.",
+    "1 ten and {0} ones is less than 16.",
+    "1 ten and {5} ones is less than 16."
+   ],
+   "test": "10+v[0]<16 and 0<=v[0]<=9",
+   "find": "[n for n in range(10) if 10+n<16]",
+   "also": "0, 1, 2, 3, 4 and 5 are right.",
+   "say": "Look at the ones in 16.",
+   "ask": "How many ones does 16 have?",
+   "mistake": "Writes 6, but 16 is the same as 16.",
+   "steps": [
+    "16 is 1 ten and 6 ones.",
+    "The tens are the same.",
+    "3 ones is less than 6 ones.",
+    "So 1 ten and 3 ones is less than 16."
+   ],
+   "why": "When the tens are the same, compare the ones."
+  }
+ },
+ "k-compare-numbers-with-the-same-number-of-tens": {
+  "y": {
+   "mode": "add",
+   "p": "What could the missing digits be? Find 3 ways.",
+   "lines": [
+    "4{2} < 4{6}",
+    "4{0} < 4{1}",
+    "4{5} < 4{9}"
+   ],
+   "test": "0<=v[0]<v[1]<=9",
+   "find": "[(a,b) for a in range(10) for b in range(a+1,10)]",
+   "also": "Check: the first ones digit is less than the second.",
+   "say": "The tens are the same. Look at the ones.",
+   "ask": "Which ones digit must be less?",
+   "mistake": "Puts the greater ones digit first.",
+   "steps": [
+    "Both numbers have 4 tens.",
+    "Pick 2 ones and 6 ones.",
+    "2 is less than 6.",
+    "So 42 < 46."
+   ],
+   "why": "When the tens are the same, compare the ones."
+  }
+ },
+ "k-compare-volume": {
+  "y": {
+   "mode": "add",
+   "p": "Draw the water. A has the least. C has the most.",
+   "draw": {
+    "pic": "3 empty glasses, A, B and C, all the same size. Finished: a little water in A, water halfway up in B, and C nearly full."
+   },
+   "open": "B has more water than A, and C has more water than B.",
+   "also": "The water must go up from A to B to C.",
+   "say": "Draw a little in A. Draw more in B.",
+   "ask": "Is the water in B between A and C?",
+   "mistake": "Draws the same water in 2 glasses.",
+   "steps": [
+    "Draw a little water in A.",
+    "Draw more water in B.",
+    "Draw even more water in C.",
+    "So A has the least and C has the most."
+   ],
+   "why": "In the same glasses, higher water means more water."
+  }
+ },
+ "k-compose-shapes-from-smaller-shapes": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 1 line in each square. Make different smaller shapes.",
+   "draw": {
+    "pic": "2 big squares, the same size, side by side. Finished: the first square has a line across the middle and makes 2 rectangles. The second square has a line from corner to corner and makes 2 triangles."
+   },
+   "open": "Each square has 1 straight line from side to side or corner to corner. The smaller shapes are not the same in the 2 squares.",
+   "also": "Rectangles in 1 square, triangles in the other, is 1 good answer.",
+   "say": "Draw 1 line in the first square. Try a new line.",
+   "ask": "Which shapes did your line make?",
+   "mistake": "Draws the same line in both squares.",
+   "steps": [
+    "Draw a line across the first square.",
+    "It makes 2 rectangles.",
+    "Draw a line from corner to corner in the second square.",
+    "So the same square can make 2 rectangles or 2 triangles."
+   ],
+   "why": "A big shape can be made from different smaller shapes."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Color 4 squares to make a big shape. Find 2 ways.",
+   "draw": {
+    "grid": [
+     14,
+     5
+    ]
+   },
+   "open": "Each shape has 4 squares that touch along a full side. The 2 shapes are not the same.",
+   "also": "A big square, a long rectangle and an L all work.",
+   "say": "Color 4 squares that touch. Then make a new shape.",
+   "ask": "How can you move 1 square to make a new shape?",
+   "mistake": "Colors 4 squares that do not touch.",
+   "steps": [
+    "Color 2 squares side by side.",
+    "Color 2 squares under them.",
+    "It makes a big square.",
+    "So another way is 4 squares in a row, a rectangle."
+   ],
+   "why": "The same small shapes can make different big shapes."
+  }
+ },
+ "k-count-backwards-within-10": {
+  "y": {
+   "mode": "add",
+   "p": "Pick a start number. Count back. Find 2 ways.",
+   "lines": [
+    "{8}, {7}, {6}, {5}",
+    "{5}, {4}, {3}, {2}"
+   ],
+   "test": "all(v[i]-1==v[i+1] for i in range(3)) and v[3]>=0 and v[0]<=10",
+   "find": "[(n,n-1,n-2,n-3) for n in range(3,11)]",
+   "also": "Start on any number from 3 to 10.",
+   "say": "Pick a number. Say the number before it.",
+   "ask": "What number comes before?",
+   "mistake": "Counts forward, or misses a number.",
+   "steps": [
+    "Start on 8.",
+    "Before 8 is 7.",
+    "Then 6. Then 5.",
+    "So I count 8, 7, 6, 5."
+   ],
+   "why": "Each number back is 1 less."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 27,
+   "p": "Noor counts back to 6. Where could Noor start? Find 2.",
+   "lines": [
+    "Start on {9}.",
+    "Start on {7}."
+   ],
+   "draw": {
+    "line": [
+     0,
+     10,
+     1
+    ]
+   },
+   "test": "7<=v[0]<=10",
+   "find": "[7,8,9,10]",
+   "also": "8 and 10 also work.",
+   "say": "Noor counts back and stops on 6.",
+   "ask": "Which numbers do we say before 6?",
+   "mistake": "Writes 5, but we say 5 after 6.",
+   "steps": [
+    "Put a finger on 6.",
+    "Noor comes back to 6 from a greater number.",
+    "Try 9: 9, 8, 7, 6.",
+    "So Noor could start on 9."
+   ],
+   "why": "When we count back, the numbers get smaller."
+  }
+ },
+ "k-count-by-making-groups-of-tens": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 2 groups of ten and some ones. How many?",
+   "lines": [
+    "2 tens and {4} ones. {24} in all."
+   ],
+   "draw": {
+    "blank": 1
+   },
+   "test": "v[1]==20+v[0] and 1<=v[0]<=9",
+   "find": "[(n,20+n) for n in range(1,10)]",
+   "also": "Any number from 21 to 29 is right.",
+   "say": "Draw 10 and 10. Then draw some more.",
+   "ask": "How many ones did you draw?",
+   "mistake": "Counts each group of ten as 1.",
+   "steps": [
+    "Draw 2 groups of ten: 20.",
+    "Draw 4 more ones.",
+    "Count on: 21, 22, 23, 24.",
+    "So there are 24 in all."
+   ],
+   "why": "2 tens are 20. Then we count the ones."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 28,
+   "p": "Use 2 cards each time. Find 2 ways.",
+   "lines": [
+    "{3} groups of ten and {5} more. {35} in all.",
+    "{2} groups of ten and {3} more. {23} in all."
+   ],
+   "draw": {
+    "cards": [
+     "2",
+     "3",
+     "5"
+    ]
+   },
+   "test": "v[2]==10*v[0]+v[1] and v[0]!=v[1] and {v[0],v[1]}<={2,3,5}",
+   "find": "[(a,b,10*a+b) for a,b in it.permutations((2,3,5),2)]",
+   "also": "25, 32, 52 and 53 also work.",
+   "say": "One card is the tens. One card is the ones.",
+   "ask": "Which card tells how many tens?",
+   "mistake": "Adds the cards: 3 and 5 make 8.",
+   "steps": [
+    "Pick card 3 for the tens: 10, 20, 30.",
+    "Pick card 5 for the ones.",
+    "30 and 5 more is 35.",
+    "So 3 groups of ten and 5 more is 35."
+   ],
+   "why": "The tens and the ones make the number."
+  }
+ },
+ "k-count-from-20-to-50": {
+  "y": {
+   "mode": "add",
+   "p": "Count forward. 30 must be in the track. Find 2 ways.",
+   "lines": [
+    "{28}, {29}, {30}, {31}",
+    "{30}, {31}, {32}, {33}"
+   ],
+   "test": "all(v[i]+1==v[i+1] for i in range(3)) and 30 in v",
+   "find": "[(n,n+1,n+2,n+3) for n in range(27,31)]",
+   "also": "27 to 30, and 29 to 32, also work.",
+   "say": "Put 30 in any box. Then fill the track.",
+   "ask": "What comes just before 30?",
+   "mistake": "Writes 20 after 29, or 40 after 30.",
+   "steps": [
+    "Write 30 in box 3.",
+    "Just before 30 is 29. Before 29 is 28.",
+    "After 30 is 31.",
+    "So the track is 28, 29, 30, 31."
+   ],
+   "why": "Counting forward is 1 more each time."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Use 3 cards. Count backward. Find 2 ways.",
+   "lines": [
+    "{41}, {40}, {39}",
+    "{40}, {39}, {38}"
+   ],
+   "draw": {
+    "cards": [
+     "38",
+     "39",
+     "40",
+     "41",
+     "42"
+    ]
+   },
+   "test": "v[0]-1==v[1] and v[1]-1==v[2] and 38<=v[2] and v[0]<=42",
+   "find": "[(n,n-1,n-2) for n in (40,41,42)]",
+   "also": "42, 41, 40 also works.",
+   "say": "Start with the greatest number.",
+   "ask": "What comes just before 40?",
+   "mistake": "Puts the cards in forward order.",
+   "steps": [
+    "Start with 41.",
+    "Before 41 is 40.",
+    "Before 40 is 39.",
+    "So I count 41, 40, 39."
+   ],
+   "why": "Counting backward is 1 less each time."
+  }
+ },
+ "k-count-from-50-to-100": {
+  "y": {
+   "mode": "add",
+   "p": "Count backward. Put 80 in the track. Find 2 ways.",
+   "lines": [
+    "{82}, {81}, {80}, {79}",
+    "{80}, {79}, {78}, {77}"
+   ],
+   "test": "all(v[i]-1==v[i+1] for i in range(3)) and 80 in v",
+   "find": "[(n,n-1,n-2,n-3) for n in range(80,84)]",
+   "also": "83 to 80, and 81 to 78, also work.",
+   "say": "Put 80 in any box. Then fill the track.",
+   "ask": "What comes just before 80 when we count forward?",
+   "mistake": "Writes 89 or 70 next to 80.",
+   "steps": [
+    "Write 80 in box 3.",
+    "Counting backward, after 80 comes 79.",
+    "Boxes 1 and 2 are 82 and 81.",
+    "So the track is 82, 81, 80, 79."
+   ],
+   "why": "Counting backward is 1 less each time."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 25,
+   "p": "Sara counts from 76 to 84. Write 3 numbers Sara says.",
+   "lines": [
+    "{77}, {80}, {83}"
+   ],
+   "test": "all(76<=x<=84 for x in v) and len(set(v))==3",
+   "find": "list(it.combinations(range(76,85),3))",
+   "also": "Any 3 numbers from 76 to 84. Any order is fine.",
+   "say": "Count from 76. Listen for the numbers.",
+   "ask": "What comes after 79?",
+   "mistake": "Writes 90, because 90 is said after 79.",
+   "steps": [
+    "Count: 76, 77, 78, 79, 80.",
+    "Go on: 81, 82, 83, 84.",
+    "Pick 3 numbers.",
+    "So 77, 80 and 83 are right."
+   ],
+   "why": "She says every number from 76 to 84."
+  }
+ },
+ "k-count-in-10s": {
+  "y": {
+   "mode": "add",
+   "p": "Draw some bags of 10. Count in 10s. How many?",
+   "lines": [
+    "{3} bags of 10. {30} in all."
+   ],
+   "draw": {
+    "blank": 1
+   },
+   "test": "v[1]==10*v[0] and 1<=v[0]<=5",
+   "find": "[(n,10*n) for n in range(1,6)]",
+   "also": "4 bags are 40. 5 bags are 50.",
+   "say": "Draw 5 bags or fewer. Write 10 on each bag.",
+   "ask": "How many bags did you draw?",
+   "mistake": "Counts the bags in 1s: 3 in all.",
+   "steps": [
+    "Draw 3 bags. Write 10 on each bag.",
+    "Count in 10s: 10, 20, 30.",
+    "So 3 bags of 10 are 30."
+   ],
+   "why": "Each bag adds 10 more."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Count in 10s. Fill the boxes. Find 2 ways.",
+   "lines": [
+    "{10}, {20}, {30}",
+    "{30}, {40}, {50}"
+   ],
+   "test": "v[1]-v[0]==v[2]-v[1] and abs(v[1]-v[0])==10 and all(x%10==0 and 0<=x<=50 for x in v)",
+   "find": "[(n,n+10,n+20) for n in (0,10,20,30)]+[(n,n-10,n-20) for n in (20,30,40,50)]",
+   "also": "Counting back is right too: 50, 40, 30.",
+   "say": "Pick a tens number. Count in 10s.",
+   "ask": "What is 10 more?",
+   "mistake": "Counts in 1s: 10, 11, 12.",
+   "steps": [
+    "Start on 10.",
+    "10 more is 20.",
+    "10 more is 30.",
+    "So I count 10, 20, 30."
+   ],
+   "why": "Each number is 10 more than the last."
+  }
+ },
+ "k-count-in-2s": {
+  "y": {
+   "mode": "add",
+   "p": "Count back in 2s. 10 must be in the track.",
+   "lines": [
+    "{14}, {12}, {10}, {8}"
+   ],
+   "test": "all(v[i]-2==v[i+1] for i in range(3)) and 10 in v",
+   "find": "[(n,n-2,n-4,n-6) for n in (10,12,14,16)]",
+   "also": "Start on 10, 12, 14 or 16.",
+   "say": "Put 10 in any box. Then fill the track.",
+   "ask": "What is 2 less than 10?",
+   "mistake": "Counts back in 1s: 10, 9, 8.",
+   "steps": [
+    "Write 10 in box 3.",
+    "Count back 2 from 10: 8.",
+    "Boxes 1 and 2 are 14 and 12.",
+    "So the track is 14, 12, 10, 8."
+   ],
+   "why": "Each number is 2 less."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Draw groups of 2 dots. Count in 2s. How many?",
+   "lines": [
+    "{4} groups of 2. {8} in all."
+   ],
+   "draw": {
+    "blank": 1
+   },
+   "test": "v[1]==2*v[0] and 1<=v[0]<=15",
+   "find": "[(n,2*n) for n in range(1,16)]",
+   "also": "Check: 2 dots in each group. Count in 2s.",
+   "say": "Put 2 dots in each group.",
+   "ask": "How many groups did you draw?",
+   "mistake": "Counts the groups, not the dots.",
+   "steps": [
+    "Draw 4 groups of 2.",
+    "Count in 2s: 2, 4, 6, 8.",
+    "So there are 8 in all."
+   ],
+   "why": "Each group adds 2 more."
+  }
+ },
+ "k-count-in-5s": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 2, 3 or 4 hands. Count the fingers in 5s.",
+   "lines": [
+    "{3} hands. {15} fingers."
+   ],
+   "draw": {
+    "blank": 1
+   },
+   "test": "v[1]==5*v[0] and 2<=v[0]<=4",
+   "find": "[(2,10),(3,15),(4,20)]",
+   "also": "2 hands have 10 fingers. 4 hands have 20 fingers.",
+   "say": "Draw or trace your hand. Count in 5s.",
+   "ask": "How many fingers are on 1 hand?",
+   "mistake": "Counts the hands, not the fingers.",
+   "steps": [
+    "Draw 3 hands.",
+    "Count in 5s: 5, 10, 15.",
+    "So 3 hands have 15 fingers."
+   ],
+   "why": "Each hand has 5 fingers."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Use 3 cards. Count in 5s. Find 2 ways.",
+   "lines": [
+    "{15}, {20}, {25}",
+    "{20}, {25}, {30}"
+   ],
+   "draw": {
+    "cards": [
+     "15",
+     "18",
+     "20",
+     "25",
+     "30"
+    ]
+   },
+   "test": "v[1]-v[0]==v[2]-v[1] and abs(v[1]-v[0])==5 and set(v)<={15,18,20,25,30}",
+   "find": "[(15,20,25),(20,25,30),(25,20,15),(30,25,20)]",
+   "also": "Counting back is right too: 25, 20, 15.",
+   "say": "Find a number we say in 5s. Then find the next.",
+   "ask": "Which card do we not say in 5s?",
+   "mistake": "Uses 18 because it comes after 15.",
+   "steps": [
+    "Start with 15.",
+    "Count on 5: 20.",
+    "Count on 5: 25.",
+    "So I count 15, 20, 25."
+   ],
+   "why": "The 5s end in 5 or 0."
+  }
+ },
+ "k-count-in-coins": {
+  "y": {
+   "mode": "add",
+   "p": "Make 10 dirhams. Use the same kind of coin. Find 2 ways.",
+   "lines": [
+    "{2} coins of {5} dh",
+    "{10} coins of {1} dh"
+   ],
+   "test": "v[0]*v[1]==10 and v[1] in (1,5,10)",
+   "find": "[(10,1),(2,5),(1,10)]",
+   "also": "1 coin of 10 dh also works.",
+   "say": "Pick 1 dh, 5 dh or 10 dh. Count to 10.",
+   "ask": "How many of your coins make 10 dirhams?",
+   "mistake": "Uses 10 coins every time, with any coin.",
+   "steps": [
+    "Pick the 5 dh coin.",
+    "Count in 5s: 5, 10.",
+    "That is 2 coins.",
+    "So 2 coins of 5 dh make 10 dirhams."
+   ],
+   "why": "Bigger coins need fewer coins to make 10 dirhams."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Pick 1 dh, 5 dh or 10 dh. Draw 4 coins. Count.",
+   "lines": [
+    "4 coins of {5} dh. {20} dirhams."
+   ],
+   "draw": {
+    "blank": 1
+   },
+   "test": "v[1]==4*v[0] and v[0] in (1,5,10)",
+   "find": "[(1,4),(5,20),(10,40)]",
+   "also": "1 dh coins make 4. 10 dh coins make 40.",
+   "say": "Draw 4 coins, all the same. Count the money.",
+   "ask": "Do you count in 1s, 5s or 10s?",
+   "mistake": "Counts the coins and says 4 dirhams for 5 dh coins.",
+   "steps": [
+    "Pick 5 dh. Draw 4 coins.",
+    "Count in 5s: 5, 10, 15, 20.",
+    "So 4 coins of 5 dh make 20 dirhams."
+   ],
+   "why": "We count the money, not the coins."
+  }
+ },
+ "k-count-objects": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 7 dots in 2 different ways.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "There are exactly 7 dots in each box, and the 2 boxes look different.",
+   "also": "Both boxes have 7 dots. The dots are in different places.",
+   "say": "Draw 7 dots. Then move them to new places.",
+   "ask": "How many dots are in each box?",
+   "mistake": "Draws more dots when they are spread out.",
+   "steps": [
+    "Draw 7 dots in a row.",
+    "Draw 7 dots in a circle.",
+    "Touch and count each dot.",
+    "So both boxes have 7 dots."
+   ],
+   "why": "Moving the dots does not change how many."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Draw some dots. Leave some spaces empty. How many dots?",
+   "lines": [
+    "There are {8} dots."
+   ],
+   "draw": {
+    "tenframe": 1,
+    "fill": [
+     8,
+     0
+    ]
+   },
+   "test": "1<=v[0]<=9",
+   "find": "list(range(1,10))",
+   "also": "Any number from 1 to 9. It must match the picture.",
+   "say": "Draw 1 dot in a space. Stop before it is full.",
+   "ask": "What is the last number you say?",
+   "mistake": "Writes 10 because the frame has 10 spaces.",
+   "steps": [
+    "Draw 8 dots in the frame.",
+    "2 spaces are empty.",
+    "Touch and count the dots.",
+    "So there are 8 dots."
+   ],
+   "why": "The last number we say is how many."
+  }
+ },
+ "k-count-objects-from-a-larger-group": {
+  "y": {
+   "mode": "add",
+   "p": "Circle some apples. Leave some apples. Write how many.",
+   "lines": [
+    "{5} circled. {3} not circled."
+   ],
+   "draw": {
+    "pic": "A row of 8 apples. Finished: a ring around 5 apples, and 3 apples outside the ring."
+   },
+   "test": "v[0]+v[1]==8 and min(v)>=1",
+   "find": "[(a,8-a) for a in range(1,8)]",
+   "also": "Check: the 2 numbers make 8 apples.",
+   "say": "Circle as many as you want, but not all.",
+   "ask": "How many are in the ring? How many are out?",
+   "mistake": "Counts all the apples for the second number.",
+   "steps": [
+    "Circle 5 apples.",
+    "Count the apples outside: 1, 2, 3.",
+    "So 5 are circled and 3 are not circled."
+   ],
+   "why": "We stop when we have the number we want."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 22,
+   "p": "Circle 3 balls in each box. Make them different.",
+   "draw": {
+    "pic": "2 boxes with the same 6 balls in each: red, blue, green, yellow, orange and purple. Finished: the red, blue and green balls are circled in the first box. The yellow, orange and purple balls are circled in the second box."
+   },
+   "open": "Exactly 3 balls are circled in each box, and the 2 groups are not the same.",
+   "also": "Any 3 balls, but not the same 3 in both boxes.",
+   "say": "Count 3 balls. Then stop.",
+   "ask": "Did you pick a new group of 3?",
+   "mistake": "Does not stop at 3.",
+   "steps": [
+    "Box 1: circle red, blue and green. Count 3.",
+    "Box 2: circle yellow, orange and purple. Count 3.",
+    "So each box has 3 circled balls."
+   ],
+   "why": "We can count out 3 from a group in many ways."
+  }
+ },
+ "k-count-on-from-any-number": {
+  "y": {
+   "mode": "add",
+   "p": "Count on. End at 9. Find 2 ways.",
+   "lines": [
+    "Start at {6}. Count on {3}. End at 9.",
+    "Start at {4}. Count on {5}. End at 9."
+   ],
+   "draw": {
+    "line": [
+     0,
+     10,
+     1
+    ]
+   },
+   "test": "v[0]+v[1]==9 and v[1]>=1 and v[0]>=0",
+   "find": "[(a,9-a) for a in range(9)]",
+   "also": "Any start from 0 to 8. Check the jumps on the track.",
+   "say": "Pick a start number. Count the jumps to 9.",
+   "ask": "How many jumps to 9?",
+   "mistake": "Counts the start number as 1 jump.",
+   "steps": [
+    "Start at 6.",
+    "Count on: 7, 8, 9.",
+    "That is 3 jumps.",
+    "So start at 6 and count on 3."
+   ],
+   "why": "A start closer to 9 needs fewer jumps."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 29,
+   "p": "Count on. Put 8 in the track. Find 2 ways.",
+   "lines": [
+    "{6}, {7}, {8}, {9}",
+    "{5}, {6}, {7}, {8}"
+   ],
+   "test": "all(v[i]+1==v[i+1] for i in range(3)) and 8 in v and v[3]<=10",
+   "find": "[(n,n+1,n+2,n+3) for n in (5,6,7)]",
+   "also": "7, 8, 9, 10 also works.",
+   "say": "Put 8 in any box. Then fill the track.",
+   "ask": "What comes just before 8?",
+   "mistake": "Always puts 8 in the first box, or misses a number.",
+   "steps": [
+    "Write 8 in box 3.",
+    "Before 8 is 7. Before 7 is 6.",
+    "After 8 is 9.",
+    "So the track is 6, 7, 8, 9."
+   ],
+   "why": "Each number is 1 more."
+  }
+ },
+ "k-count-within-20": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 10 dots. Draw some more. How many now?",
+   "lines": [
+    "10 and {3} more is {13}."
+   ],
+   "draw": {
+    "tenframe": 2,
+    "fill": [
+     10,
+     3
+    ]
+   },
+   "test": "v[1]==10+v[0] and 1<=v[0]<=10",
+   "find": "[(n,10+n) for n in range(1,11)]",
+   "also": "Any number from 11 to 20 is right.",
+   "say": "Fill 1 ten frame. Start to count at 10.",
+   "ask": "How many dots are in the second frame?",
+   "mistake": "Starts to count at 1 and loses count.",
+   "steps": [
+    "Fill 1 ten frame: 10.",
+    "Draw 3 more dots.",
+    "Count on: 11, 12, 13.",
+    "So 10 and 3 more is 13."
+   ],
+   "why": "We know the full frame has 10, so we count on."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 21,
+   "p": "Count back. Put 15 in the track. Find 2 ways.",
+   "lines": [
+    "{17}, {16}, {15}, {14}",
+    "{15}, {14}, {13}, {12}"
+   ],
+   "test": "all(v[i]-1==v[i+1] for i in range(3)) and 15 in v",
+   "find": "[(n,n-1,n-2,n-3) for n in range(15,19)]",
+   "also": "18 to 15, and 16 to 13, also work.",
+   "say": "Put 15 in any box. Then fill the track.",
+   "ask": "What comes just before 15?",
+   "mistake": "Counts forward: 15, 16, 17, 18.",
+   "steps": [
+    "Write 15 in box 3.",
+    "Count back: after 15 comes 14.",
+    "Boxes 1 and 2 are 17 and 16.",
+    "So the track is 17, 16, 15, 14."
+   ],
+   "why": "Counting back is 1 less each time."
+  }
+ },
+ "k-days-of-the-week": {
+  "y": {
+   "mode": "add",
+   "p": "Pick a day. Write the day before and after.",
+   "lines": [
+    "Before: {Monday} · My day: {Tuesday} · After: {Wednesday}"
+   ],
+   "find": "[(['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][i-1],['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][i],['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][(i+1)%7]) for i in range(7)]",
+   "words": true,
+   "also": "There are 7 right answers. Check the week.",
+   "say": "Pick 1 day. Say the days in order.",
+   "ask": "Which day comes next?",
+   "mistake": "Mixes up before and after.",
+   "steps": [
+    "Pick Tuesday.",
+    "The day before is Monday.",
+    "The day after is Wednesday.",
+    "So I write Monday, Tuesday, Wednesday."
+   ],
+   "why": "The days always come in the same order."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 26,
+   "p": "Circle 2 school days. One is the day after the other.",
+   "draw": {
+    "pic": "A strip of 7 day cards in order: Sun, Mon, Tue, Wed, Thu, Fri, Sat. The school days Sun to Thu are blue. Fri and Sat are white. Finished: Mon and Tue are circled."
+   },
+   "find": "['Sun Mon','Mon Tue','Tue Wed','Wed Thu']",
+   "also": "Sun and Mon, Tue and Wed, Wed and Thu also work.",
+   "say": "The blue days are school days. Circle 2 together.",
+   "ask": "Which day comes after your day?",
+   "mistake": "Circles Thursday and Friday. Friday is not a school day.",
+   "steps": [
+    "Pick a blue day: Monday.",
+    "The day after Monday is Tuesday.",
+    "Tuesday is blue too.",
+    "So Monday and Tuesday are right."
+   ],
+   "why": "The next day in the week is the day after."
+  }
+ },
+ "k-describe-position-above-and-below": {
+  "y": {
+   "mode": "add",
+   "p": "Draw a star and a circle. One is above the other.",
+   "lines": [
+    "The {star} is above the {circle}."
+   ],
+   "draw": {
+    "blank": 1
+   },
+   "find": "[('star','circle'),('circle','star')]",
+   "words": true,
+   "also": "The circle can be above the star. The words match the picture.",
+   "say": "Draw one shape. Then draw one above it.",
+   "ask": "Which shape is on top?",
+   "mistake": "Draws the shapes side by side.",
+   "steps": [
+    "Draw a circle.",
+    "Draw a star over the circle.",
+    "The star is on top.",
+    "So the star is above the circle."
+   ],
+   "why": "Above means higher up."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Color the tower red, blue and green. Red is above blue.",
+   "draw": {
+    "pic": "A tower of 3 white cubes, one on top of the other. Finished: the top cube is red, the middle cube is blue and the bottom cube is green."
+   },
+   "find": "['red blue green','red green blue','green red blue']",
+   "also": "There are 3 ways. Green can be in any place.",
+   "say": "Pick a place for red. Blue is below red.",
+   "ask": "Is red higher than blue?",
+   "mistake": "Colors blue above red.",
+   "steps": [
+    "Color the top cube red.",
+    "Color the middle cube blue.",
+    "Color the bottom cube green.",
+    "So red is above blue."
+   ],
+   "why": "Above means higher up in the tower."
+  }
+ },
+ "k-describe-position-forwards-and-backwards": {
+  "y": {
+   "mode": "add",
+   "p": "Move the car forward. Draw a dot. Write how many squares.",
+   "lines": [
+    "{3} squares"
+   ],
+   "draw": {
+    "pic": "A row of 8 squares. A car is in the 2nd square from the left. Its front points right. Finished: a dot in the 5th square."
+   },
+   "test": "1<=v[0]<=6",
+   "find": "list(range(1,7))",
+   "also": "From 1 to 6 squares. The dot matches the number.",
+   "say": "Look at the front of the car. Move that way.",
+   "ask": "Which way does the front of the car point?",
+   "mistake": "Counts the square the car starts on.",
+   "steps": [
+    "The front of the car points right.",
+    "Move 1, 2, 3 squares.",
+    "Draw a dot.",
+    "So the car moves forward 3 squares."
+   ],
+   "why": "Forward is the way the front points."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 22,
+   "p": "Go forward, then backward. Stop on the dot. Find 2 ways.",
+   "lines": [
+    "Forward {3}, backward {1}",
+    "Forward {4}, backward {2}"
+   ],
+   "draw": {
+    "pic": "A row of 8 squares. A car is in the 2nd square from the left. Its front points right. A dot is in the 4th square. Finished: a jump of 3 squares forward to the 5th square, then 1 square backward to the dot."
+   },
+   "test": "v[0]-v[1]==2 and v[1]>=1 and v[0]<=6",
+   "find": "[(b+2,b) for b in range(1,5)]",
+   "also": "Forward 5, backward 3 also works.",
+   "say": "Go past the dot. Then come back to it.",
+   "ask": "How many squares back to the dot?",
+   "mistake": "Stops on the dot and does not go backward.",
+   "steps": [
+    "Go forward 3 squares. Now I am past the dot.",
+    "Go backward 1 square.",
+    "I stop on the dot.",
+    "So forward 3, backward 1 is right."
+   ],
+   "why": "If we go past the dot, we must come back."
+  }
+ },
+ "k-describe-position-left-and-right": {
+  "y": {
+   "mode": "add",
+   "p": "Draw a circle right of the heart and left of the star.",
+   "draw": {
+    "pic": "A row of 8 squares with ← left at the start and right → at the end. A heart is in the 2nd square and a star is in the 6th square. Finished: a circle in the 4th square."
+   },
+   "find": "['3rd square','4th square','5th square']",
+   "also": "The 3rd, 4th or 5th square is right.",
+   "say": "Look right of the heart. Stop before the star.",
+   "ask": "Is your circle between the heart and the star?",
+   "mistake": "Draws the circle to the left of the heart.",
+   "steps": [
+    "Find the heart.",
+    "Go to the right: 1, 2 squares.",
+    "The star is still to the right.",
+    "So the circle can go in the 4th square."
+   ],
+   "why": "The squares between them are right of one and left of the other."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Draw ●, ■ and ▲ in a row. ● is left of ■.",
+   "draw": {
+    "pic": "A row of 3 empty squares with ← left at the start and right → at the end. Finished: a circle in the 1st square, a square shape in the 2nd square and a triangle in the 3rd square."
+   },
+   "find": "['●■▲','●▲■','▲●■']",
+   "also": "There are 3 ways. The triangle can be in any place.",
+   "say": "Draw the circle and the square first.",
+   "ask": "Which shape is on the left?",
+   "mistake": "Draws the square to the left of the circle.",
+   "steps": [
+    "Draw the circle in the 1st square.",
+    "Draw the square shape in the 2nd square.",
+    "Draw the triangle in the 3rd square.",
+    "So the circle is left of the square."
+   ],
+   "why": "Left of means on the left side."
+  }
+ },
+ "k-describe-turns": {
+  "y": {
+   "mode": "add",
+   "p": "Pick a turn. Draw the end arrow. Circle the turn.",
+   "draw": {
+    "pic": "Start: an arrow pointing up. End: an empty box. Under them the words quarter turn, half turn, full turn. Finished: an arrow pointing down in the End box, and half turn circled."
+   },
+   "open": "The arrow matches the circled turn. Quarter turn: right or left. Half turn: down. Full turn: up.",
+   "also": "Quarter: right or left. Half: down. Full: up.",
+   "say": "Pick 1 turn. Turn your arrow. Draw the end.",
+   "ask": "Where does the arrow point now?",
+   "mistake": "Draws right for a half turn.",
+   "steps": [
+    "Pick a half turn.",
+    "Start: the arrow points up.",
+    "Turn it halfway around.",
+    "So the end arrow points down."
+   ],
+   "why": "The turn tells us where the arrow points at the end."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Make a full turn with 2 turns. Find 2 ways.",
+   "lines": [
+    "{half} turn, then {half} turn",
+    "{quarter} turn, then {three-quarter} turn"
+   ],
+   "find": "[('half','half'),('quarter','three-quarter'),('three-quarter','quarter')]",
+   "words": true,
+   "also": "Three-quarter, then quarter is right too. Turn the same way.",
+   "say": "Stand up. Turn 2 times the same way.",
+   "ask": "Which way do you look after the first turn?",
+   "mistake": "Uses 2 quarter turns. They make only a half turn.",
+   "steps": [
+    "Make a half turn. I look back.",
+    "Make a half turn again.",
+    "I look to the front again.",
+    "So 2 half turns make a full turn."
+   ],
+   "why": "After a full turn, we are back at the start."
+  }
+ },
+ "k-doubles": {
+  "y": {
+   "mode": "add",
+   "p": "Draw the same number of dots in each box. Write the double.",
+   "lines": [
+    "Double {3} is {6}."
+   ],
+   "draw": {
+    "boxes": [
+     "One",
+     "The same"
+    ],
+    "fill": [
+     3,
+     3
+    ]
+   },
+   "test": "v[1]==2*v[0] and 0<=v[0]<=5",
+   "find": "[(n,2*n) for n in range(6)]",
+   "also": "Pick from 0 to 5. Both boxes must match.",
+   "say": "Draw your dots. Draw the same number again.",
+   "ask": "Do both boxes have the same number?",
+   "mistake": "Adds 1 or 2 more, not the same number.",
+   "steps": [
+    "Draw 3 dots.",
+    "Draw 3 more dots.",
+    "Count all: 6.",
+    "So double 3 is 6."
+   ],
+   "why": "Double means the same number 2 times."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 21,
+   "p": "Use 2 cards each time. Find 3 doubles.",
+   "lines": [
+    "Double {1} is {2}.",
+    "Double {2} is {4}.",
+    "Double {5} is {10}."
+   ],
+   "draw": {
+    "cards": [
+     "1",
+     "2",
+     "4",
+     "5",
+     "10"
+    ]
+   },
+   "test": "v[1]==2*v[0] and set(v)<={1,2,4,5,10}",
+   "find": "[(1,2),(2,4),(5,10)]",
+   "count": 3,
+   "also": "These are all the ways. Use card 2 again.",
+   "say": "Pick a card. Add the same number. Find that card.",
+   "ask": "What is 5 + 5?",
+   "mistake": "Picks 4 and 5 because they are next to each other.",
+   "steps": [
+    "Pick card 5.",
+    "5 + 5 = 10.",
+    "Find card 10.",
+    "So double 5 is 10."
+   ],
+   "why": "Double means add the same number again."
+  }
+ },
+ "k-equal-parts": {
+  "y": {
+   "mode": "add",
+   "p": "Draw dots. Make the 2 groups equal. Write the numbers.",
+   "lines": [
+    "{4} and {4}"
+   ],
+   "draw": {
+    "boxes": [
+     "Sara",
+     "Omar"
+    ],
+    "fill": [
+     4,
+     4
+    ]
+   },
+   "test": "v[0]==v[1] and v[0]>=1",
+   "find": "[(n,n) for n in range(1,11)]",
+   "also": "Any number is right if both groups match.",
+   "say": "Give Sara and Omar the same number of dots.",
+   "ask": "Does each group have the same number?",
+   "mistake": "Fills both boxes but does not count.",
+   "steps": [
+    "Draw 4 dots for Sara.",
+    "Draw 4 dots for Omar.",
+    "Count: 4 and 4.",
+    "So the groups are equal."
+   ],
+   "why": "Equal groups have the same number."
+  }
+ },
+ "k-estimate-on-a-number-line-to-20": {
+  "y": {
+   "mode": "add",
+   "p": "Write 3 numbers that are closer to 20 than to 10.",
+   "lines": [
+    "{16}, {17}, {19}"
+   ],
+   "draw": {
+    "line": [
+     10,
+     20,
+     5
+    ]
+   },
+   "test": "all(15<x<20 for x in v) and len(set(v))==3",
+   "find": "list(it.combinations((16,17,18,19),3))",
+   "also": "Any 3 of 16, 17, 18 and 19.",
+   "say": "15 is halfway. Look after 15.",
+   "ask": "Which numbers come after halfway?",
+   "mistake": "Writes 15, but 15 is halfway.",
+   "steps": [
+    "15 is halfway.",
+    "Numbers after 15 are closer to 20.",
+    "16, 17 and 19 are after 15.",
+    "So 16, 17 and 19 are right."
+   ],
+   "why": "After halfway, we are closer to the end."
+  }
+ },
+ "k-estimate-on-a-number-line-to-50": {
+  "y": {
+   "mode": "add",
+   "p": "What could the missing digit be? Find 3 ways.",
+   "lines": [
+    "4{1} goes left of 45.",
+    "4{3} goes left of 45.",
+    "4{4} goes left of 45."
+   ],
+   "draw": {
+    "line": [
+     40,
+     50,
+     5
+    ]
+   },
+   "test": "0<=v[0]<5",
+   "find": "[0,1,2,3,4]",
+   "also": "0 and 2 also work.",
+   "say": "45 is halfway. Look left of it.",
+   "ask": "Is your number less than 45?",
+   "mistake": "Writes 5, but 45 is halfway.",
+   "steps": [
+    "45 is halfway.",
+    "Numbers left of 45 are less than 45.",
+    "43 is less than 45.",
+    "So 43 goes left of 45."
+   ],
+   "why": "Numbers get smaller to the left."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 26,
+   "p": "Draw 1 arrow near 20 and 1 near 30. Write the numbers.",
+   "lines": [
+    "{21} and {28}"
+   ],
+   "draw": {
+    "line": [
+     20,
+     30,
+     5
+    ]
+   },
+   "test": "20<v[0]<25 and 25<v[1]<30",
+   "find": "[(a,b) for a in (21,22) for b in (28,29)]",
+   "also": "Good answers: 21 or 22, and 28 or 29.",
+   "say": "Use 25, halfway, to help.",
+   "ask": "Is your arrow before or after halfway?",
+   "mistake": "The arrow and the number do not match.",
+   "steps": [
+    "Draw an arrow just after 20. It is about 21.",
+    "Draw an arrow a little before 30.",
+    "It is about 28.",
+    "So the numbers are 21 and 28."
+   ],
+   "why": "The start, halfway and the end help us estimate."
+  }
+ },
+ "k-fact-families-addition-facts": {
+  "y": {
+   "mode": "add",
+   "p": "The whole is 9. Pick 2 parts. Write 2 facts.",
+   "lines": [
+    "{5} + {4} = 9",
+    "{4} + {5} = 9"
+   ],
+   "test": "v[0]+v[1]==9 and min(v)>=0",
+   "find": "[(a,9-a) for a in range(10)]",
+   "also": "Fact 2 has the same parts, turned around.",
+   "say": "Pick 2 parts that make 9. Then change the order.",
+   "ask": "One part is 5. What is the other part?",
+   "mistake": "Writes the same fact 2 times.",
+   "steps": [
+    "Pick 5 for one part.",
+    "5 and 4 make 9.",
+    "Write 5 + 4 = 9.",
+    "So 4 + 5 = 9 too."
+   ],
+   "why": "The parts can change places. The whole is the same."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 20,
+   "p": "Use 3 cards. Put the whole first. Find 2 ways.",
+   "lines": [
+    "{5} = {2} + {3}",
+    "{8} = {3} + {5}"
+   ],
+   "draw": {
+    "cards": [
+     "2",
+     "3",
+     "5",
+     "8"
+    ]
+   },
+   "test": "v[0]==v[1]+v[2] and len(set(v))==3 and set(v)<={2,3,5,8}",
+   "find": "[(5,2,3),(5,3,2),(8,3,5),(8,5,3)]",
+   "also": "The parts can change places: 5 = 3 + 2.",
+   "say": "Find 2 parts and their whole.",
+   "ask": "Which 2 cards make another card?",
+   "mistake": "Puts a part first: 2 = 5 + 3.",
+   "steps": [
+    "2 and 3 make 5.",
+    "5 is the whole.",
+    "Write the whole first.",
+    "So 5 = 2 + 3."
+   ],
+   "why": "The whole is equal to its 2 parts together."
+  }
+ },
+ "k-fact-families-the-eight-facts": {
+  "y": {
+   "mode": "add",
+   "p": "The whole is 10. Pick 2 parts. Write 2 facts.",
+   "lines": [
+    "{6} + {4} = 10 · 10 − {6} = {4}"
+   ],
+   "test": "v[0]+v[1]==10 and {v[0],v[1]}=={v[2],v[3]} and v[2]+v[3]==10 and min(v)>=0",
+   "find": "[(a,10-a) for a in range(11)]",
+   "also": "Use the same 2 parts in both facts.",
+   "say": "Pick 2 parts that make 10. Use them again.",
+   "ask": "One part is 6. What is the other part?",
+   "mistake": "Uses different parts in the second fact.",
+   "steps": [
+    "Pick parts 6 and 4.",
+    "6 + 4 = 10.",
+    "Take away 6 from the whole. 4 is left.",
+    "So 10 − 6 = 4."
+   ],
+   "why": "The same parts and whole make add and subtract facts."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 22,
+   "p": "One part is 3. Pick the whole. Write 2 subtract facts.",
+   "lines": [
+    "{8} − 3 = {5} · {8} − {5} = 3"
+   ],
+   "test": "v[0]-3==v[1] and v[2]==v[0] and v[3]==v[1] and v[1]>=0 and v[0]<=10",
+   "find": "[(w,w-3,w,w-3) for w in range(3,11)]",
+   "also": "Any whole from 3 to 10. Use it in both facts.",
+   "say": "Pick a whole. Take away 3 to find the part.",
+   "ask": "What is the other part?",
+   "mistake": "Puts a part first: 3 − 8 = 5.",
+   "steps": [
+    "Pick 8 for the whole.",
+    "8 − 3 = 5. The other part is 5.",
+    "Take away the other part.",
+    "So 8 − 5 = 3."
+   ],
+   "why": "The whole take away one part leaves the other part."
+  }
+ },
+ "k-fewer-more-same": {
+  "y": {
+   "mode": "add",
+   "p": "Draw dots. Sara has fewer dots than Ali. Write the numbers.",
+   "lines": [
+    "Ali has {6}. Sara has {3}."
+   ],
+   "draw": {
+    "boxes": [
+     "Ali",
+     "Sara"
+    ],
+    "fill": [
+     6,
+     3
+    ]
+   },
+   "test": "v[0]>v[1]>=0 and v[0]<=10",
+   "find": "[(a,s) for a in range(1,11) for s in range(a)]",
+   "also": "Sara's number must be less than Ali's number.",
+   "say": "Draw dots for Ali. Draw fewer for Sara.",
+   "ask": "Who has fewer dots?",
+   "mistake": "Gives Sara more dots than Ali.",
+   "steps": [
+    "Draw 6 dots for Ali.",
+    "Draw 3 dots for Sara.",
+    "Match them. Ali has dots left over.",
+    "So Sara has fewer dots."
+   ],
+   "why": "Fewer means not as many."
+  }
+ },
+ "k-find-a-half-of-a-quantity": {
+  "y": {
+   "mode": "add",
+   "p": "Draw dots. Make 2 equal groups. Find half.",
+   "lines": [
+    "Half of {8} is {4}."
+   ],
+   "draw": {
+    "boxes": [
+     "Group 1",
+     "Group 2"
+    ],
+    "fill": [
+     4,
+     4
+    ]
+   },
+   "test": "v[0]==2*v[1] and 1<=v[1]<=10",
+   "find": "[(2*n,n) for n in range(1,11)]",
+   "also": "Check: 2 groups the same. Write all, then 1 group.",
+   "say": "Put the same number of dots in each box.",
+   "ask": "How many in all? How many in 1 group?",
+   "mistake": "Makes 2 groups that are not equal.",
+   "steps": [
+    "Draw 4 dots in each box.",
+    "Count all the dots: 8.",
+    "1 group has 4.",
+    "So half of 8 is 4."
+   ],
+   "why": "Half is 1 of 2 equal groups."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Color half of the counters. Find 2 different ways.",
+   "draw": {
+    "pic": "2 boxes. Each box has the same 8 white counters in 2 rows of 4. Finished: in the first box the 4 counters in the top row are colored. In the second box the 4 counters on the left side are colored."
+   },
+   "open": "Exactly 4 counters are colored in each box, and the 2 boxes look different.",
+   "also": "Any 4 counters in each box are right.",
+   "say": "Half of 8 is the same number each time.",
+   "ask": "How many counters do you color?",
+   "mistake": "Colors 2 counters, not half.",
+   "steps": [
+    "Count the counters: 8.",
+    "Half of 8 is 4.",
+    "Color the 4 counters in the top row.",
+    "So 4 on the left side is a new way."
+   ],
+   "why": "Half is always 4, but it can be any 4 counters."
+  }
+ },
+ "k-find-a-part": {
+  "y": {
+   "mode": "swap",
+   "slide": 16,
+   "p": "9 coins. Some are under the cup. Find 2 ways.",
+   "lines": [
+    "{6} out + {3} under = 9",
+    "{4} out + {5} under = 9"
+   ],
+   "test": "v[0]+v[1]==9 and min(v)>=0",
+   "find": "[(a,9-a) for a in range(9)]",
+   "also": "The 2 parts must make 9. 1 or more are under.",
+   "say": "Pick how many are out. Find the other part.",
+   "ask": "6 are out. How many more make 9?",
+   "mistake": "Writes 9 for the coins under the cup.",
+   "steps": [
+    "The whole is 9.",
+    "Pick 6 coins out.",
+    "Count on to 9: 7, 8, 9. That is 3.",
+    "So 3 coins are under the cup."
+   ],
+   "why": "The 2 parts make the whole."
+  },
+  "e": {
+   "mode": "add",
+   "p": "One part is 4. Pick the whole. Find the other part.",
+   "lines": [
+    "{9} = 4 + {5}"
+   ],
+   "test": "v[0]==4+v[1] and 4<=v[0]<=10",
+   "find": "[(w,w-4) for w in range(4,11)]",
+   "also": "Any whole from 4 to 10. Check: 4 and the part.",
+   "say": "The whole is more than 4. Pick one.",
+   "ask": "4 and how many more make your whole?",
+   "mistake": "Adds 4 to the whole: 9 = 4 + 13.",
+   "steps": [
+    "Pick 9 for the whole.",
+    "One part is 4.",
+    "Count on to 9: 5, 6, 7, 8, 9. That is 5.",
+    "So the other part is 5."
+   ],
+   "why": "The 2 parts make the whole."
+  }
+ },
+ "k-find-a-quarter-of-a-quantity": {
+  "y": {
+   "mode": "add",
+   "p": "Draw dots. Make 4 equal groups. Find a fourth.",
+   "lines": [
+    "A fourth of {8} is {2}."
+   ],
+   "draw": {
+    "boxes": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "fill": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "test": "v[0]==4*v[1] and 1<=v[1]<=6",
+   "find": "[(4*n,n) for n in range(1,7)]",
+   "also": "A fourth of 4 is 1. A fourth of 12 is 3.",
+   "say": "Put the same number of dots in each box.",
+   "ask": "How many in all? How many in 1 group?",
+   "mistake": "Writes 4 because there are 4 groups.",
+   "steps": [
+    "Draw 2 dots in each box.",
+    "Count all the dots: 8.",
+    "1 group has 2.",
+    "So a fourth of 8 is 2."
+   ],
+   "why": "A fourth is 1 of 4 equal groups."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Circle all the numbers you can share into 4 equal groups.",
+   "draw": {
+    "cards": [
+     "8",
+     "10",
+     "12",
+     "14",
+     "16"
+    ]
+   },
+   "find": "[n for n in (8,10,12,14,16) if n%4==0]",
+   "count": 3,
+   "also": "8, 12 and 16. The other numbers have 2 left over.",
+   "say": "Draw 4 plates. Share the counters.",
+   "ask": "Do all 4 plates have the same number?",
+   "mistake": "Circles 10 because it makes 2 equal groups.",
+   "steps": [
+    "Share 8: 2 on each plate. Yes.",
+    "Share 10: 2 on each plate and 2 left over. No.",
+    "Share 12: 3 on each plate. Yes.",
+    "Share 14: 2 left over. No. Share 16: 4 each. Yes.",
+    "So circle 8, 12 and 16."
+   ],
+   "why": "4 equal groups must use all the counters."
+  }
+ },
+ "k-find-a-quarter-of-an-object-or-a-shape": {
+  "y": {
+   "mode": "add",
+   "p": "Draw your own shape. Make 4 equal parts. Color a fourth.",
+   "draw": {
+    "blank": 1
+   },
+   "open": "The shape has 4 parts of the same size and exactly 1 part is colored.",
+   "also": "4 parts the same size. 1 part is colored.",
+   "say": "Squares, rectangles and circles are good shapes to use.",
+   "ask": "Are all 4 parts the same size?",
+   "mistake": "Makes 4 parts that are not equal.",
+   "steps": [
+    "Draw a rectangle.",
+    "Draw a line down the middle and a line across.",
+    "There are 4 equal parts. Color 1.",
+    "So a fourth is colored."
+   ],
+   "why": "A fourth is 1 of 4 equal parts."
+  }
+ },
+ "k-find-and-make-number-bonds-to-20": {
+  "y": {
+   "mode": "add",
+   "p": "Make 20. Find 3 ways.",
+   "lines": [
+    "1{4} + {6} = 20",
+    "1{1} + {9} = 20",
+    "1{7} + {3} = 20"
+   ],
+   "test": "10+v[0]+v[1]==20 and all(1<=x<=9 for x in v)",
+   "find": "[(a,10-a) for a in range(1,10)]",
+   "also": "Check: the 2 missing digits make 10.",
+   "say": "Use a bond to 10.",
+   "ask": "Which 2 numbers make 10?",
+   "mistake": "Uses digits that do not make 10.",
+   "steps": [
+    "20 is 10 and 10 more.",
+    "The missing digits must make 10.",
+    "4 + 6 = 10.",
+    "So 14 + 6 = 20."
+   ],
+   "why": "If 4 + 6 = 10, then 14 + 6 = 20."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Use 2 cards each time. Find 3 ways to make 20.",
+   "lines": [
+    "{16} + {4} = 20",
+    "{18} + {2} = 20",
+    "{13} + {7} = 20"
+   ],
+   "draw": {
+    "cards": [
+     "2",
+     "4",
+     "7",
+     "13",
+     "16",
+     "18"
+    ]
+   },
+   "test": "v[0]+v[1]==20 and set(v)<={2,4,7,13,16,18}",
+   "find": "[p for p in it.combinations((2,4,7,13,16,18),2) if sum(p)==20]",
+   "count": 3,
+   "also": "These are all the pairs. Turned around is right too.",
+   "say": "Pick a big number. Find the card that makes 20.",
+   "ask": "How many more does 16 need to make 20?",
+   "mistake": "Picks 13 and 4 and does not check the total.",
+   "steps": [
+    "Pick card 16.",
+    "6 + 4 = 10, so 16 + 4 = 20.",
+    "Use cards 16 and 4.",
+    "So 16 + 4 = 20."
+   ],
+   "why": "Bonds to 10 help us make 20."
+  }
+ },
+ "k-full-and-empty": {
+  "y": {
+   "mode": "add",
+   "p": "Pick 2 different words. Draw the water.",
+   "draw": {
+    "pic": "2 empty glasses, side by side. Under each glass is a list of words to circle: empty, nearly empty, nearly full, full. Finished: the first glass has a little water and nearly empty is circled. The second glass has water close to the top and nearly full is circled."
+   },
+   "open": "The water in each glass matches the circled word, and the 2 words are different.",
+   "also": "The water in each glass must match its circled word.",
+   "say": "Circle 1 word for each glass. Draw the water.",
+   "ask": "Is there a little water, or a lot?",
+   "mistake": "Fills to the top for nearly full.",
+   "steps": [
+    "Pick nearly empty. Draw a little water.",
+    "Pick nearly full. Draw water close to the top.",
+    "So each glass matches its word."
+   ],
+   "why": "The words tell how much water is in the glass."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 25,
+   "p": "Draw 2 things. One can hold more water. Circle it.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "Both things can hold water, and the circled one can hold more.",
+   "also": "Cup and bucket, spoon and bath are good answers.",
+   "say": "Think of a small thing and a big thing.",
+   "ask": "Which one needs more water to be full?",
+   "mistake": "Circles the smaller thing.",
+   "steps": [
+    "Draw a cup.",
+    "Draw a bucket.",
+    "The bucket needs more water to be full.",
+    "So circle the bucket."
+   ],
+   "why": "A bigger container can hold more water."
+  }
+ },
+ "k-groups-of-tens-and-ones": {
+  "y": {
+   "mode": "add",
+   "p": "Use 5 blocks. Some are tens. Some are ones. Find 2 ways.",
+   "lines": [
+    "{3} tens and {2} ones = {32}",
+    "{2} tens and {3} ones = {23}"
+   ],
+   "test": "v[0]+v[1]==5 and v[2]==10*v[0]+v[1] and min(v)>=1",
+   "find": "[(t,5-t,10*t+5-t) for t in range(1,5)]",
+   "also": "14 and 41 also work.",
+   "say": "A rod is 1 ten. A cube is 1 one.",
+   "ask": "How many rods do you use? How many cubes?",
+   "mistake": "Counts all 5 blocks as ones.",
+   "steps": [
+    "Use 3 rods and 2 cubes. That is 5 blocks.",
+    "Count the tens: 10, 20, 30.",
+    "Count the ones: 31, 32.",
+    "So 3 tens and 2 ones = 32."
+   ],
+   "why": "A ten is worth more than a one."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "The number has 4 tens. Find 3 numbers.",
+   "lines": [
+    "4 tens and {2} ones = {42}",
+    "4 tens and {7} ones = {47}",
+    "4 tens and {0} ones = {40}"
+   ],
+   "test": "v[1]==40+v[0] and 0<=v[0]<=9",
+   "find": "[(n,40+n) for n in range(10)]",
+   "also": "Any number from 40 to 49 is right.",
+   "say": "The tens stay the same. Pick the ones.",
+   "ask": "How many ones will you use?",
+   "mistake": "Writes the ones first: 24.",
+   "steps": [
+    "4 tens are 40.",
+    "Pick 2 ones.",
+    "Write 4, then 2.",
+    "So 4 tens and 2 ones = 42."
+   ],
+   "why": "The first digit tells the tens."
+  }
+ },
+ "k-heavier-and-lighter": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 2 things. Circle the heavier one.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "The circled thing is really heavier than the other thing.",
+   "also": "Check: is the circled thing really heavier?",
+   "say": "Think of 2 things you can pick up.",
+   "ask": "Which one is hard to lift?",
+   "mistake": "Circles the bigger picture, not the heavier thing.",
+   "steps": [
+    "Draw a chair.",
+    "Draw a pencil.",
+    "The chair is hard to lift.",
+    "So the chair is heavier. Circle it."
+   ],
+   "why": "The heavier thing is harder to lift."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 26,
+   "p": "Side A goes down. Draw 1 thing on each side.",
+   "draw": {
+    "pic": "A balance scale with 2 empty sides. Side A, on the left, is down. Side B, on the right, is up. Finished: a book on side A and a pencil on side B."
+   },
+   "open": "The thing on side A is really heavier than the thing on side B.",
+   "also": "The thing on side A must be heavier.",
+   "say": "The heavier thing goes on side A.",
+   "ask": "Which side goes down, heavier or lighter?",
+   "mistake": "Puts the lighter thing on side A.",
+   "steps": [
+    "Side A is down.",
+    "The heavier thing goes down.",
+    "A book is heavier than a pencil.",
+    "So draw the book on A and the pencil on B."
+   ],
+   "why": "The heavier side of a scale goes down."
+  }
+ },
+ "k-hours-minutes-and-seconds": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 1 thing that takes seconds. Draw 1 that takes minutes.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "The first thing takes a few seconds. The second thing takes minutes, not hours.",
+   "also": "Seconds: clap, blink, jump. Minutes: eat lunch, have a bath.",
+   "say": "First draw something very fast.",
+   "ask": "Is it over very fast?",
+   "mistake": "Draws a long thing, like sleep, for seconds.",
+   "steps": [
+    "A clap is very fast. It takes seconds.",
+    "Lunch is longer. It takes minutes.",
+    "So draw a clap and a lunch."
+   ],
+   "why": "Seconds are very short. Minutes are longer."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Ali takes 10 seconds. Sara is faster. Find 2 times for Sara.",
+   "lines": [
+    "{8} seconds",
+    "{6} seconds"
+   ],
+   "test": "0<v[0]<10",
+   "find": "list(range(1,10))",
+   "also": "Any number from 1 to 9 is right.",
+   "say": "Faster means less time.",
+   "ask": "Is Sara's time more or less than 10 seconds?",
+   "mistake": "Writes 12, because it is a greater number.",
+   "steps": [
+    "Ali takes 10 seconds.",
+    "Faster means less time.",
+    "8 is less than 10.",
+    "So Sara could take 8 seconds."
+   ],
+   "why": "The faster person uses fewer seconds."
+  }
+ },
+ "k-introduce-parts-and-wholes": {
+  "e": {
+   "mode": "swap",
+   "slide": 22,
+   "p": "One part is 2. Draw both parts. Write the whole.",
+   "lines": [
+    "2 is a part. {4} is a part. The whole is {6}."
+   ],
+   "draw": {
+    "boxes": [
+     "Part",
+     "Part"
+    ],
+    "fill": [
+     2,
+     4
+    ]
+   },
+   "test": "v[1]==2+v[0] and 0<=v[0]<=8",
+   "find": "[(n,n+2) for n in range(9)]",
+   "also": "The other part can be 0 to 8.",
+   "say": "Draw 2 dots. Pick the other part.",
+   "ask": "How many dots in all?",
+   "mistake": "Writes the other part for the whole.",
+   "steps": [
+    "Draw 2 dots in one part.",
+    "Draw 4 dots in the other part.",
+    "Count all: 6.",
+    "So the whole is 6."
+   ],
+   "why": "The whole is both parts together."
+  }
+ },
+ "k-less-than-greater-than-equal-to": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 2 towers to make it true. Write the numbers.",
+   "lines": [
+    "{2} < {5}"
+   ],
+   "draw": {
+    "blank": 2
+   },
+   "test": "0<=v[0]<v[1]<=10",
+   "find": "[(a,b) for a in range(10) for b in range(a+1,11)]",
+   "also": "The first tower must have fewer cubes.",
+   "say": "The sign says is less than.",
+   "ask": "Which tower must be shorter?",
+   "mistake": "Draws the taller tower first.",
+   "steps": [
+    "The sign < means is less than.",
+    "Draw a tower of 2.",
+    "Draw a taller tower of 5.",
+    "So 2 < 5."
+   ],
+   "why": "A shorter tower has fewer cubes."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Use the cards. Make all 3 true.",
+   "lines": [
+    "{9} > {3} · {3} < {6} · {6} = {6}"
+   ],
+   "draw": {
+    "cards": [
+     "3",
+     "6",
+     "9"
+    ]
+   },
+   "test": "v[0]>v[1] and v[2]<v[3] and v[4]==v[5] and set(v)<={3,6,9}",
+   "find": "[(a,b,c,e,g,g) for a in (3,6,9) for b in (3,6,9) for c in (3,6,9) for e in (3,6,9) for g in (3,6,9) if a>b and c<e]",
+   "also": "Use a card again. 3 = 3 is right too.",
+   "say": "Read each sign. You can use a card again.",
+   "ask": "Which number is greater?",
+   "mistake": "Reads the signs > and < the wrong way.",
+   "steps": [
+    "= means the same: 6 = 6.",
+    "> means is greater than: 9 > 3.",
+    "< means is less than: 3 < 6.",
+    "So all 3 are true."
+   ],
+   "why": "The sign tells which number is greater, or if they are equal."
+  }
+ }
+}
