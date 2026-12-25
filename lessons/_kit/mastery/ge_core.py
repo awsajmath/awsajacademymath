@@ -198,9 +198,9 @@ class W3(W2):
     def ok(s): return s.m == 10 and s.r < 21 and len(set(s.L)) == 3
     def key(s): return tuple(sorted(s.L))
     def words(s, c): g = s.g; f = lambda m: '{' + g[m[1]][0] + ':' + str(g[m[1]][1]) + '}' if c else str(g[m[1]][1]); return re.sub(r'\{([abc])\}', f, s.t[0]) + ' ' + ('{y:' + s.t[1] + '}' if c else s.t[1])
-    def how(s): return [f'Look for a 10: {s.A} + [[{s.B}]] = 10', f'Add the rest: 10 + {s.C} = [[{s.r}]]', f'Write the unit: [[{s.a}]]']
+    def how(s): return [f'Make 10: {s.A} + [[{s.B}]] = 10', f'Add the rest: 10 + {s.C} = [[{s.r}]]', f'Write the unit: [[{s.a}]]']
     def chart(s):
-        return chart(s.name, s.words(True), [('Look for a 10', f'{{b:{s.A}}} + {{o:{s.B}}} = 10. Add these first.', svg(130, s.road(1))), ('Add the rest', f'10 + {{r:{s.C}}} = {{y:{s.r}}}.', svg(130, s.road(2, 50))), ('Write the unit', f'The question asks for {{y:{s.u}}}. The answer is {s.a}. {{g:✓}}', svg(130, lines((f'{s.L[0]} + {s.L[1]} + {s.L[2]}', '#111'), (f'= {s.a}', '#111', 1), z=26, y=50, g=50)))], 'Add all 3 numbers. Do not stop at 10.', f'“{s.A} and {s.B} make 10. 10 and {s.C} make {s.r}.”')
+        return chart(s.name, s.words(True), [('Make 10', f'{{b:{s.A}}} + {{o:{s.B}}} = 10. Add these first.', svg(130, s.road(1))), ('Add the rest', f'10 + {{r:{s.C}}} = {{y:{s.r}}}.', svg(130, s.road(2, 50))), ('Write the unit', f'The question asks for {{y:{s.u}}}. The answer is {s.a}. {{g:✓}}', svg(130, lines((f'{s.L[0]} + {s.L[1]} + {s.L[2]}', '#111'), (f'= {s.a}', '#111', 1), z=26, y=50, g=50)))], 'Add all 3 numbers. Do not stop at 10.', f'“{s.A} and {s.B} make 10. 10 and {s.C} make {s.r}.”')
 def word2(s, done=0):
     p = P(s.words(bool(done)), s.how(), s.a, s.tools(), (f'I add 3 numbers. / {s.A} and {s.B} make 10, so I add them first.' if isinstance(s, W3) else f'The story has 2 steps. / First I {"add" if s.o1 == "+" else "subtract"}. Then I {"add" if s.o2 == "+" else "subtract"}.', f'{s.e2} = [{s.r}]. / The answer is [{s.a}].'), s.cv(), q=True, done=done)
     if done: p['pic'] = svg(130, s.road(int(isinstance(s, W3))))
