@@ -94,13 +94,13 @@ def slide_body(d, svg):
     return pic
 
 
-def print_work(d, grade=''):
+def print_work(d, grade='', half=False):
     """the printed lines, as the def files write them"""
     def box(x):
         if not x: return '<span class="box" data-aw="3"></span>'
         return f'<span class="box" data-an="{x}"></span>' if NUM.fullmatch(x) and ':' not in x else f'<span class="box" data-aw="{min(14, max(1 if x in "<>=+−×÷" else 3, len(x)))}"></span>'
     out = ''
-    L = d.get('lines') or []; P = [re.split(r' · ', l) if grade in YOUNG and width(l) > 30 and ' · ' in l and not choices(l) else cut(l, 26 if grade in YOUNG else 36) for l in L]
+    L = d.get('lines') or []; P = [re.split(r' · ', l) if grade in YOUNG and width(l) > 30 and ' · ' in l and not choices(l) else cut(l, (26 if half else 32) if grade in YOUNG else 36) for l in L]
     for l in sum(P, []) if sum(map(len, P)) <= (4 if grade in YOUNG and not any('/' in l for l in L) else 3) else L:
         if choices(l): out += '<p class="choices">' + ''.join(f'<span class="ch">{esc(x.strip())}</span>' for x in l.split(' · ')) + '</p>'
         else: out += f'<p class="frame">{boxed(l, box, "")}</p>'
@@ -261,7 +261,7 @@ def item(slug, k, d, grade):
     import render_html as R
     was, R.GRADE = R.GRADE, grade
     svg, marks = pictures(f'{slug}.{k}', d); s = samples(d)
-    p = {'stars': 3, 'prompt': esc(d['p']), 'work': print_work(d, grade), 'a': answer(d), 'guide': d.get('_guide', ''), 'lc': f'{slug}.{k}', 'lc_body': slide_body(d, svg),
+    p = {'stars': 3, 'prompt': esc(d['p']), 'work': print_work(d, grade, k == 'e'), 'a': answer(d), 'guide': d.get('_guide', ''), 'lc': f'{slug}.{k}', 'lc_body': slide_body(d, svg),
          'lc_say': d['also'], 'lc_row': (' · '.join(x.rstrip('.') for x in s) + '. ' if s else '') + ('' if s and len(d['also']) > 45 else d['also'])}
     if svg: p['svg'] = svg
     p['lc_boxes'] = [x.strip() for l in d.get('lines') or [] for x in re.findall(r'\{([^{}]*)\}', l)]

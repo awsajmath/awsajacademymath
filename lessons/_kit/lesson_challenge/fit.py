@@ -7,7 +7,7 @@
   3. sheet.pdf and extra.pdf are printed again, and the lesson's sheetMap (where each problem sits) is measured again
 
     python3 fit.py [slug ...]        python3 fit.py --print [slug ...]   only step 3"""
-import json, os, re, subprocess, sys
+import shutil, json, os, re, subprocess, sys
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__)); B = os.path.dirname(HERE); LES = os.path.dirname(B)
@@ -125,11 +125,16 @@ def prints(job):
 
 
 def main():
-    only = [a for a in sys.argv[1:] if a[0] != '-']; jobs = [j for j in json.load(open('/tmp/lc_fit.json')) if not only or j[0] in only]
+    only = [a for a in sys.argv[1:] if a[0] != '-']; own = '--own' in sys.argv      # --own slug/sheet.html ...: these papers again, with the new problem on a page of its own
+    jobs = [j for j in json.load(open('/tmp/lc_fit.json')) if not only or (f'{j[0]}/{j[1]}' if own else j[0]) in only]
     if '--print' not in sys.argv:
+        keep = lambda j: os.path.join('/tmp/lc_was', j[0], j[1])               # the papers as run.py left them
+        if own:
+            for j in jobs: shutil.copy(keep(j), os.path.join(LES, j[0], j[1]))
         was = {tuple(j[:2]): open(os.path.join(LES, j[0], j[1]), encoding='utf-8').read() for j in jobs}
+        for j in jobs: os.makedirs(os.path.dirname(keep(j)), exist_ok=True); open(keep(j), 'w', encoding='utf-8').write(was[tuple(j[:2])])
         for j in jobs: place(j)
-        over = lines(jobs); over |= balance(jobs); over |= {tuple(j[:3]) for j in jobs if squeezed(j, was[tuple(j[:2])])}; again = [j for j in jobs if tuple(j[:3]) in over ]
+        over = {tuple(j[:3]) for j in jobs} if own else lines(jobs); over |= set() if own else balance(jobs); over |= {tuple(j[:3]) for j in jobs if squeezed(j, was[tuple(j[:2])])}; again = [j for j in jobs if tuple(j[:3]) in over ]
         for j in again:
             p = os.path.join(LES, j[0], j[1]); x = was[tuple(j[:2])]
             open(p, 'w', encoding='utf-8').write(own_page(x, j[2], j[1]))

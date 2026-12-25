@@ -27,7 +27,12 @@ const measure = `((ids, ROOM, scale) => ids.map(q => {
   others.forEach(e => { e.style.setProperty('flex', 'none', 'important'); if (!e.matches('.qh')) e.style.setProperty('min-height', '0', 'important'); });      // their own height, not the share of the row they stretch to
   const total = () => others.reduce((n, e) => n + tall(e), 0);
   // on one line, with room to spare: the PDF printer sets words a little wider than the browser
-  const wraps = () => P.some(p => { const h = p.getBoundingClientRect().height, U = [...p.querySelectorAll('.u, .nw')]; [p, ...U].forEach(x => x.style.setProperty('white-space', 'nowrap', 'important')); const one = p.getBoundingClientRect().height, w = Math.max(...[...p.querySelectorAll('.u')].map(x => { const r = document.createRange(); r.selectNodeContents(x); return r.getBoundingClientRect().width; }), 0); [p, ...U].forEach(x => x.style.whiteSpace = ''); return h > one * 1.3 || w > (cols1() || inner) * .93; });
+  const wraps = () => P.some(p => {
+    const h = p.getBoundingClientRect().height, U = [...p.querySelectorAll('.u, .nw')], row = [...p.children].filter(x => x.matches('.u'));
+    [p, ...U].forEach(x => x.style.setProperty('white-space', 'nowrap', 'important')); p.style.setProperty('flex-wrap', 'nowrap', 'important'); row.forEach(x => x.style.setProperty('flex-shrink', '0', 'important'));
+    const one = p.getBoundingClientRect().height, R = row.map(x => { const r = document.createRange(); r.selectNodeContents(x); return r.getBoundingClientRect(); }).filter(r => r.width), w = R.length ? Math.max(...R.map(r => r.right)) - Math.min(...R.map(r => r.left)) : 0;
+    [p, ...U].forEach(x => x.style.whiteSpace = ''); p.style.flexWrap = ''; row.forEach(x => x.style.flexShrink = '');
+    return h > one * 1.3 || w > (cols1() || inner) * .93; });
   const set = f => E.forEach(([e, t]) => { e.setAttribute('style', scale(t, f)); if (others.includes(e)) { e.style.setProperty('flex', 'none', 'important'); e.style.setProperty('min-height', '0', 'important'); } });
   const pick = (least, flat) => { pic(want * least); for (let f = 1; f > .615; f -= .04) { set(f); if (total() <= avail && !(flat && wraps())) return f; } return 0; };
   // a row that is short of room for lines at 88% takes some from the rows of the page that have room to spare
