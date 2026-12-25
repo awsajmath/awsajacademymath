@@ -35928,9 +35928,17 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   function ghSteps(L) { let prev = null; return (L || []).map(([text, sp]) => { let s = sp; if (s && !Array.isArray(s) && s['+']) { if (!prev || Array.isArray(prev)) ghErr('+ needs one picture before'); s = Object.assign({}, prev, s); delete s['+']; } if (s === '=') s = prev; if (s) prev = s; return { text, pic: s ? () => ghPic(s) : undefined }; }); }
   // Write it keeps these checked pictures too (Tim, 22 Dec: every step's words match its picture): each written step shows the
   // See it picture whose words are nearest to its own, never going back, and the last step the last one
-  function ghNear(W, S) {   // W written steps, S See it steps -> the S number for each W
+  // the words name picture B: a picture whose words are about A is not the one (25 Dec), and one about B is
+  const ghNames = t => new Set(String(t).replace(/(^|[.!?:]\s+)A (?=(?!has|is|shows?|and|or)[a-z])/g, '$1').match(/\b[A-F]\b/g) || []);
+  function ghSame(w, see) { const a = ghNames(w), b = [...ghNames(see)]; return !a.size || !b.length ? 0 : b.every(x => a.has(x)) ? 0.3 * b.length / a.size : b.some(x => a.has(x)) ? 0 : -0.35; }
+  // the nearest picture by its words alone, and then a later one (never the last, it has the answer) when that is the one about B
+  function ghNear(W, S) {
+    const old = ghPath(W, S), now = ghPath(W, S, true), m = S.length; let top = 0;
+    return old.map((o, i) => { const n = now[i]; return (top = Math.max(top, i < W.length - 1 && n > o && n < m - 1 && (top > o || (ghNames(W[i]).size && ghNames(S[n]).size)) ? n : o)); });
+  }
+  function ghPath(W, S, names) {   // W written steps, S See it steps -> the S number for each W
     const bag = x => new Set((String(x).replace(/^([A-Z][a-z]|A (?!has|is)|I )/, s => s.toLowerCase()).replace(/(\d),(?=\d{3})/g, '$1').match(/\d+(?:[.\/]\d+)?|\b[A-Z]\b|[A-Za-z]{3,}/g) || []).map(w => w.length > 1 ? w.toLowerCase() : w).filter(w => !/^(the|and|for|now|look|write|with|its|are|has|have|this|that|then|one|two|can|you|first|next|same|from)$/.test(w))), wt = w => /[\dA-Z]/.test(w) ? 2 : 1;
-    const sb = S.map(bag), n = W.length, m = S.length, sc = W.map((w, i) => { const a = bag(w); return sb.map((b, j) => { let s = 0, u = 0; a.forEach(x => { u += wt(x); if (b.has(x)) s += wt(x); }); b.forEach(x => { if (!a.has(x)) u += wt(x); }); return (u ? s / u : 0) - 0.3 * Math.abs((n > 1 ? i / (n - 1) : 1) - (m > 1 ? j / (m - 1) : 1)); }); });
+    const sb = S.map(bag), n = W.length, m = S.length, sc = W.map((w, i) => { const a = bag(w); return sb.map((b, j) => { let s = 0, u = 0; a.forEach(x => { u += wt(x); if (b.has(x)) s += wt(x); }); b.forEach(x => { if (!a.has(x)) u += wt(x); }); return (u ? s / u : 0) + (names ? ghSame(w, S[j]) : 0) - 0.3 * Math.abs((n > 1 ? i / (n - 1) : 1) - (m > 1 ? j / (m - 1) : 1)); }); });
     const best = [], from = [];
     for (let i = 0; i < n; i++) { best[i] = []; from[i] = []; let top = -1e9, at = 0; for (let j = 0; j < m; j++) { if (i && best[i - 1][j] > top) { top = best[i - 1][j]; at = j; } best[i][j] = (i ? top : 0) + sc[i][j]; from[i][j] = at; } }
     const out = []; let j = m - 1; for (let i = n - 1; i >= 0; i--) { out[i] = j; j = from[i][j]; } return out;
