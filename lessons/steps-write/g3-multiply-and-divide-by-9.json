@@ -364,5 +364,40 @@
   ],
   "answer": "5 × 9 = 45, 9 × 5 = 45, 45 ÷ 5 = 9, 45 ÷ 9 = 5.",
   "keep": [[{"k": "arr", "r": 5, "c": 10, "hc": [9], "h": 200}, {"k": "gk", "p": [["eq", "5 × 10 = 50", 30], ["eq", "50 − 5 = 45", 30]]}], [{"k": "arr", "r": 9, "c": 5, "h": 220}, {"k": "gk", "p": [["eq", "9 × 5 = 45", 36]]}], [{"k": "arr", "r": 5, "c": 9, "h": 180}, {"k": "gk", "p": [["eq", "45 ÷ 5 = 9", 32], ["eq", "45 ÷ 9 = 5", 32]]}], [{"k": "arr", "r": 5, "c": 9, "h": 150}, {"k": "gk", "p": [["eq", "5 × 9 = {b:45}", 28], ["eq", "9 × 5 = {b:45}", 28], ["eq", "45 ÷ 5 = {b:9}", 28], ["eq", "45 ÷ 9 = {b:5}", 28]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: how many chairs are in 3 rows?",
+  "steps": [
+   "9 chairs in each row. There are 3 rows.",
+   "3 rows of 9: 3 × 9.",
+   "9 is 1 less than 10. 3 × 10 = 30.",
+   "Take 1 from each row: 30 − 3 = 27.",
+   "So there are 27 chairs in 3 rows."
+  ],
+  "why": "3 × 10 = 30, and 1 less for each of 3 rows is 27.",
+  "say": [
+   "3 rows of 9.",
+   "3 × 10 = 30.",
+   "30 − 3 = 27."
+  ],
+  "answer": "There are 27 chairs in 3 rows.",
+  "pic": {"first": true, "make": [["Make 3 rows of 10 cubes. How many cubes?", {"k": "arr", "r": 3, "c": 10, "as": "cube", "top": "10 in each row"}], ["Each row needs only 9. Take 1 cube from each row.", {"k": "arr", "r": 3, "c": 10, "as": "cube", "cuts": [9]}], ["Count what is left: 9, 18 ... How many chairs?", {"k": "arr", "r": 3, "c": 9, "as": "cube", "top": "9 in each row"}]], "see": [["Draw 3 rows of 10 dots. That is easy to count.", {"k": "arr", "r": 3, "c": 10, "top": "10 in each row"}], ["Take 1 dot from each row. How many do we take away?", {"k": "arr", "r": 3, "c": 10, "cuts": [9]}], ["So how many are left?", [{"k": "arr", "r": 3, "c": 9, "top": "9 in each row"}, {"k": "eq", "rows": ["30 − 3 = ?"]}]]], "write": [{"k": "arr", "r": 3, "c": 9, "top": "9 chairs in each row"}, {"k": "arr", "r": 3, "c": 9, "top": "3 × 9"}, {"k": "arr", "r": 3, "c": 10, "top": "3 × 10 = 30"}, [{"k": "arr", "r": 3, "c": 10, "cuts": [9]}, {"k": "eq", "rows": ["30 − 3 = 27"]}], [{"k": "arr", "r": 3, "c": 9, "top": "27 chairs"}, {"k": "eq", "rows": ["3 × 9 = 27"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: how many boxes?",
+  "steps": [
+   "54 pens. 9 in each box.",
+   "Make groups of 9: 54 ÷ 9.",
+   "Count up in 9s: 9, 18, 27, 36, 45, 54.",
+   "That is 6 groups.",
+   "So there are 6 boxes."
+  ],
+  "why": "6 × 9 = 54, so 54 pens fill 6 boxes of 9.",
+  "say": [
+   "54 pens, 9 in each box.",
+   "Count up in 9s to 54.",
+   "That is 6 boxes."
+  ],
+  "answer": "There are 6 boxes."
  }
 }

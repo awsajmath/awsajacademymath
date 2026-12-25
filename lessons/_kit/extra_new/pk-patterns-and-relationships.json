@@ -1,0 +1,261 @@
+{
+ "id": "PK_Patterns_and_relationships",
+ "module": "pk_patterns_and_relationships",
+ "more": true,
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(prompt=\"Count the small rods. Circle the number.\", svg=stack(_rods([[2], [1, 1]], u=80), numcards([1, 2, 3], w=64, h=76, fs=50, gap=22, write=False), gap=18, write=True), stars=1, a=\"2\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numrods&quot;, &quot;rods&quot;: [2], &quot;trains&quot;: [[1, 1]], &quot;units&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we count the small rods.</p><h4>Teaching point</h4><p>Count only the small rods. End to end, they match the red rod.</p><h4>How to do it</h4><ol><li>Check the ends match.</li><li>Count the small rods: 2.</li><li>Circle 2.</li></ol><h4>ELL access</h4><p>Students say: “I count / only the *small* rods. | 1, [2]. / [2] small rods.”</p><h4>Tier 2-3 access</h4><p>Touch and count: teacher holds the child's finger on each small rod. Say 1, 2.</p><h4>Watch for</h4><p>Circling 3 (counting the red rod too). Response: “Count the small ones.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;unit&quot;: &quot;cubes&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;red rod&quot;, &quot;len&quot;: 2, &quot;color&quot;: &quot;red&quot;}, {&quot;name&quot;: &quot;small rod&quot;, &quot;len&quot;: 1, &quot;color&quot;: &quot;#efe3c2&quot;}], &quot;units&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a red rod on the table.</li><li>Put small rods under it, no gaps.</li><li>Count: 1, 2.</li></ol><h5>Visual</h5><ol><li>Touch each small rod in the picture.</li><li>Count them: 2. Circle 2.</li></ol><h5>Teacher words</h5><p>“2 small rods measure the same as the red rod.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numrods&quot;, &quot;rods&quot;: [2], &quot;trains&quot;: [[1, 1]], &quot;units&quot;: true}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [2]}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 1, &quot;to&quot;: 3}]\"></div>",
+   "steps": {
+    "goal": "We find: how many small rods match the red rod.",
+    "steps": [
+     "Look at the red rod.",
+     "The ends match. Count the small rods.",
+     "So 2 small rods match. Circle 2."
+    ],
+    "why": "The rods start together and the ends match.",
+    "say": [
+     "1, 2.",
+     "2 small rods match."
+    ],
+    "answer": "2 small rods measure the same as the red rod.",
+    "pic": {
+     "first": true,
+     "see": [],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -60,
+        -8,
+        380,
+        284
+       ],
+       "marks": [
+        [
+         "path",
+         "M58 -3h144a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-144a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -60,
+        -8,
+        380,
+        284
+       ],
+       "marks": [
+        [
+         "line",
+         210,
+         -4,
+         210,
+         172,
+         "g"
+        ],
+        [
+         "t",
+         90,
+         128,
+         "1",
+         "k",
+         34
+        ],
+        [
+         "t",
+         170,
+         128,
+         "?",
+         "k",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -60,
+        -8,
+        380,
+        284
+       ],
+       "marks": [
+        [
+         "line",
+         210,
+         -4,
+         210,
+         172,
+         "g"
+        ],
+        [
+         "t",
+         90,
+         128,
+         "1",
+         "k",
+         34
+        ],
+        [
+         "t",
+         170,
+         128,
+         "2",
+         "b",
+         42
+        ],
+        [
+         "path",
+         "M105 183h50a14 14 0 0 1 14 14v62a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-62a14 14 0 0 1 14 -14Z",
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Count the small rods. Circle the number.",
+    "ask": "Do the ends match?",
+    "right": "2",
+    "mistake": "Counts the red rod too and circles 3."
+   },
+   "materials": "1 red rod, 2 small rods"
+  },
+  {
+   "for": "wedo-0",
+   "k": 1,
+   "item": "dict(prompt=\"Circle the small rods that match the long rod.\", svg=_rods([[3], [1, 1, 1], [1, 1]], u=70, gap=30), stars=2, a=\"the middle row (3 small rods)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numrods&quot;, &quot;rods&quot;: [{&quot;len&quot;: 3}], &quot;trains&quot;: [[1, 1, 1]], &quot;units&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we find the small rods that match the long rod.</p><h4>Teaching point</h4><p>The small rods match when they start and stop where the long rod does. No gaps.</p><h4>How to do it</h4><ol><li>Look at the long rod.</li><li>Look at each row of small rods.</li><li>Find the row with ends that match.</li><li>Circle it.</li></ol><h4>ELL access</h4><p>Students say: “Start and stop / where the long rod does. / The ends *match*. | I circle / the [middle] row.”</p><h4>Tier 2-3 access</h4><p>Choice of 2: cover the long rod and one row at a time. Ask, which ends match?</p><h4>Watch for</h4><p>Circling the row of 2. Response: “Do the ends match? Is there a gap?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numrods&quot;, &quot;rods&quot;: [{&quot;len&quot;: 3}], &quot;trains&quot;: [[1, 1, 1]], &quot;units&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a light green rod on the table.</li><li>Make a row of 3 small rods and a row of 2.</li><li>Check which row matches the ends.</li></ol><h5>Visual</h5><ol><li>Slide a finger along each row.</li><li>The row of 3 stops where the long rod stops.</li></ol><h5>Teacher words</h5><p>“The ends must match, with no gap: 3 small rods.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numrods&quot;, &quot;rods&quot;: [{&quot;len&quot;: 3}], &quot;trains&quot;: [[1, 1, 1]], &quot;units&quot;: true}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [1, 1, 1]}, {&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;unit&quot;: &quot;cubes&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;long rod&quot;, &quot;len&quot;: 3, &quot;color&quot;: &quot;green&quot;}, {&quot;name&quot;: &quot;small rod&quot;, &quot;len&quot;: 1, &quot;color&quot;: &quot;#efe3c2&quot;}], &quot;units&quot;: true}]\"></div>",
+   "steps": {
+    "goal": "We find: the small rods that match the long rod.",
+    "steps": [
+     "Look at the long rod.",
+     "Look at the ends. Which row matches?",
+     "So the 3 small rods match. Circle them."
+    ],
+    "why": "The rods match when both ends are the same.",
+    "say": [
+     "2 rods are too short.",
+     "3 rods match."
+    ],
+    "answer": "The middle row matches. It has 3 small rods.",
+    "pic": {
+     "first": true,
+     "see": [],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -40,
+        -8,
+        298,
+        274
+       ],
+       "marks": [
+        [
+         "path",
+         "M11 -4h196a14 14 0 0 1 14 14v51a14 14 0 0 1 -14 14h-196a14 14 0 0 1 -14 -14v-51a14 14 0 0 1 14 -14Z",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -40,
+        -8,
+        298,
+        274
+       ],
+       "marks": [
+        [
+         "line",
+         214,
+         -5,
+         214,
+         262,
+         "g"
+        ],
+        [
+         "oval",
+         202,
+         90,
+         24,
+         76
+        ],
+        [
+         "oval",
+         132,
+         183,
+         24,
+         76
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -40,
+        -8,
+        298,
+        274
+       ],
+       "marks": [
+        [
+         "line",
+         214,
+         -5,
+         214,
+         262,
+         "g"
+        ],
+        [
+         "t",
+         39,
+         128,
+         "1",
+         "k",
+         32
+        ],
+        [
+         "t",
+         109,
+         128,
+         "2",
+         "k",
+         32
+        ],
+        [
+         "t",
+         179,
+         128,
+         "3",
+         "k",
+         32
+        ],
+        [
+         "path",
+         "M11 89h196a14 14 0 0 1 14 14v51a14 14 0 0 1 -14 14h-196a14 14 0 0 1 -14 -14v-51a14 14 0 0 1 14 -14Z",
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Find the small rods that match the long rod.",
+    "ask": "Which row has ends that match?",
+    "right": "The middle row (3 small rods)",
+    "mistake": "Circles the bottom row: does not check the ends."
+   },
+   "materials": "1 light green rod, 5 small rods"
+  }
+ ]
+}

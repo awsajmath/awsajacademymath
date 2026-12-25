@@ -1,0 +1,173 @@
+{
+ "id": "G3_The_3_6_and_9_times_tables",
+ "module": "g3_the_3_6_and_9_timestables",
+ "more": true,
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(prompt=\"Use 3 × 3 = 9.\", svg=None, stars=1, work=fr(\"3 × 6 = {B}\" + SP + \"3 × 9 = {B}\"), a=\"18; 27\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 3, &quot;showTotal&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we double and triple.</p><h4>Teaching point</h4><p>3 × 3 = 9. Double 9 is 18. Triple 9 is 27.</p><h4>How to do it</h4><ol><li>Double 9: 18.</li><li>Triple 9: 27.</li></ol><h4>ELL access</h4><p>Students say: “3 × 3 = 9. / I *double*, then *triple*. | 3 × 6 = [18]. / 3 × 9 = [27].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: double 9 is 9 + 9. Then triple 9 is 9 + 9 + 9.</p><h4>Watch for</h4><p>Writing 12 for 3 × 6 (9 + 3). Response: “Double 9 is 9 + 9.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 3, &quot;showTotal&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 3 groups of 3 counters: 9.</li><li>Make the same again beside it: 3 groups of 6.</li><li>Make it a third time: 3 groups of 9.</li><li>Count the counters each time.</li></ol><h5>Visual</h5><ol><li>Draw the 3s, 6s and 9s tracks.</li><li>Find column 3.</li><li>Read down the column.</li></ol><h5>Teacher words</h5><p>“6 is 2 threes and 9 is 3 threes. So 3 × 6 is double 3 × 3 and 3 × 9 is triple.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 3, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 6}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 6}]\"></div>",
+   "steps": {
+    "goal": "We find: 3 × 6 = ? and 3 × 9 = ? (use 3 × 3 = 9)",
+    "steps": [
+     "3 × 3 = 9.",
+     "6 is double 3, so double 9: 18.",
+     "9 is 3 threes, so triple 9: 27.",
+     "So 3 × 6 = 18 and 3 × 9 = 27."
+    ],
+    "why": "3 × 6 is double 9, and 3 × 9 is 9 + 9 + 9.",
+    "say": [
+     "3 × 3 = 9.",
+     "Double 9 is 18.",
+     "Triple 9 is 27."
+    ],
+    "answer": "3 × 6 = 18 and 3 × 9 = 27.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Make 3 rows of 3 counters: 9.",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 3
+       }
+      ],
+      [
+       "Make the same again beside it. Now it is 3 rows of 6. How many?",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 6,
+        "cuts": [
+         3
+        ]
+       }
+      ],
+      [
+       "Make it a third time. Now it is 3 rows of 9. How many?",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 9,
+        "cuts": [
+         3,
+         6
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw 3 rows of 3 dots. That is 9.",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 3,
+        "top": "3 × 3 = 9"
+       }
+      ],
+      [
+       "Draw the same again. 3 rows of 6 is double 9. How many?",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 6,
+        "cuts": [
+         3
+        ],
+        "top": "3 × 6 = ?"
+       }
+      ],
+      [
+       "Draw it a third time. 3 rows of 9 is triple 9. How many?",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 9,
+        "cuts": [
+         3,
+         6
+        ],
+        "top": "3 × 9 = ?"
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 3,
+       "top": "3 × 3 = 9"
+      },
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 6,
+       "cuts": [
+        3
+       ],
+       "top": "3 × 6 = 18"
+      },
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 9,
+       "cuts": [
+        3,
+        6
+       ],
+       "top": "3 × 9 = 27"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 6 = 18",
+        "3 × 9 = 27"
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "We know 3 × 3 = 9. Use it to find 3 × 6 and 3 × 9.",
+    "ask": "What is double 9?",
+    "right": "18; 27",
+    "mistake": "Adds 3 to 9 and does not double."
+   },
+   "materials": "27 counters"
+  },
+  {
+   "for": "wedo-1",
+   "k": 1,
+   "item": "dict(prompt=\"Divide.\", svg=None, stars=2, work=frs(\"24 ÷ 6 = {B}\", \"45 ÷ 9 = {B}\"), calc=False, a=\"4; 5\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we divide.</p><h4>Teaching point</h4><p>4 × 6 = 24, so 24 ÷ 6 = 4. 5 × 9 = 45, so 45 ÷ 9 = 5.</p><h4>How to do it</h4><ol><li>How many 6s make 24? 4.</li><li>How many 9s make 45? 5.</li></ol><h4>ELL access</h4><p>Students say: “*Divide undoes multiply*. / [4] × 6 = 24. / [5] × 9 = 45. | 24 ÷ 6 = [4]. / 45 ÷ 9 = [5].”</p><h4>Tier 2-3 access</h4><p>Fewer: do 24 ÷ 6 only. Give the fact 4 × 6 = 24.</p><h4>Watch for</h4><p>Writing 18 (24 − 6). Response: “How many 6s make 24?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take a printed array of 24 dots in rows of 6.</li><li>Count the rows.</li><li>Take a printed array of 45 dots in rows of 9.</li><li>Count the rows.</li></ol><h5>Visual</h5><ol><li>Use a multiplication chart.</li><li>Go down the 6s column to 24.</li><li>Go down the 9s column to 45.</li><li>Read the row number each time.</li></ol><h5>Teacher words</h5><p>“÷ undoes ×. 4 × 6 = 24, so 24 ÷ 6 = 4.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 6}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 6}]\"></div>",
+   "steps": {
+    "goal": "We find: 24 ÷ 6 = ? and 45 ÷ 9 = ?",
+    "steps": [
+     "Count up in 6s to 24: 6, 12, 18, 24.",
+     "That is 4 jumps.",
+     "Count up in 9s to 45: 9, 18, 27, 36, 45.",
+     "That is 5 jumps.",
+     "So 24 ÷ 6 = 4 and 45 ÷ 9 = 5."
+    ],
+    "why": "4 × 6 = 24 and 5 × 9 = 45.",
+    "say": [
+     "Count up in 6s.",
+     "To 24 is 4 jumps.",
+     "Count up in 9s.",
+     "To 45 is 5 jumps."
+    ],
+    "answer": "24 ÷ 6 = 4 and 45 ÷ 9 = 5."
+   },
+   "g3": {
+    "say": "Use a times fact to help you divide.",
+    "ask": "How many 6s make 24?",
+    "right": "4; 5",
+    "mistake": "Subtracts and does not divide."
+   },
+   "materials": "45 counters"
+  }
+ ]
+}
