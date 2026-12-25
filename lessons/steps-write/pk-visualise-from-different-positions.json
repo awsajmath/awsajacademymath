@@ -192,21 +192,11 @@
   ],
   "why": "The tree is in the way, so the bird is hidden. It is still there.",
   "say": [
-   "Ali: bird next to the tree.",
+   "Ali: bird in front of the tree.",
    "Sara: I can't see the bird."
   ],
-  "answer": "Ali sees the bird next to the tree. Sara can't see the bird, because the tree is in the way.",
-  "pic": {
-   "fp": "grtbnt",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [0, 0, 604, 302]},
-    {"k": "own", "crop": [0, 0, 604, 302], "marks": [["ring", 184, 122, 72, 56], ["t", 141, 288, "?", "k", 30]]},
-    {"k": "own", "crop": [0, 0, 604, 302], "marks": [["ring", 385, 8, 143, 196], ["t", 141, 288, "next to the tree", "k", 28], ["t", 463, 288, "?", "k", 30]]},
-    {"k": "own", "crop": [0, 0, 604, 302], "marks": [["t", 141, 288, "next to the tree", "b", 28], ["t", 463, 288, "can't see it", "b", 28]]}
-   ]
-  }
+  "answer": "Ali sees the bird in front of the tree. Sara can't see the bird, because the tree is in the way.",
+  "pic": {"fp": "grtbnt", "first": true, "see": [], "write": [{"k": "own", "crop": [0, 0, 604, 302]}, {"k": "own", "crop": [0, 0, 604, 302], "marks": [["ring", 101, 143, 80, 50], ["t", 141, 288, "?", "k", 30]]}, {"k": "own", "crop": [0, 0, 604, 302], "marks": [["ring", 385, 8, 143, 196], ["t", 141, 288, "in front of the tree", "k", 28], ["t", 463, 288, "?", "k", 30]]}, {"k": "own", "crop": [0, 0, 604, 302], "marks": [["t", 141, 288, "in front of the tree", "b", 28], ["t", 463, 288, "can't see it", "b", 28]]}]}
  },
  "wedo-0": {
   "goal": "We find: where the cow is from each side.",

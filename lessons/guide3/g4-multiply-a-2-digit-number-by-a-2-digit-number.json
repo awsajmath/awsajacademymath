@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Estimate first: 400 × 50 is 20,000.",
-   "ask": "What is 356 × 47?",
+   "say": "Estimate first: 60 × 50 is 3,000.",
+   "ask": "What is 56 × 47?",
    "look_for": {
-    "right": "356 × 7 = 2,492. 356 × 40 = 14,240. 2,492 + 14,240 = 16,732",
-    "mistake": "Writes 3,916: forgets the 0 placeholder."
+    "right": "392 + 2,240 = 2,632",
+    "mistake": "Writes 616: forgets the 0 placeholder."
    }
   },
   {

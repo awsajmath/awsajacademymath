@@ -28,7 +28,7 @@ L = dict(
     prereq=[
         dict(q=f'30 is how many times the size of 5? Circle.{choices(["6", "25", "35"])}', a="6", slide="30 is how many times the size of 5: 6, 25 or 35?"),
         dict(q=f'What is the inverse of × 4? Circle.{choices(["÷ 4", "+ 4", "− 4"])}', a="÷ 4", slide="What is the inverse of × 4?"),
-        dict(q=f'Continue the sequence.{vis(seqrow([4, 8, 12, None]))}', a="16 (+ 4)", slide="4, 8, 12, ___"),
+        dict(q=f'Continue the sequence.{vis(seqrow([4, 8, 12, None]))}', a="16 (+ 4)", slide="Continue the sequence."),
     ],
     intro=dict(
         vocab=[("times the size", "how many of one fit in the other: 8 is 4 times the size of 2"), ("inverse", "the operation that undoes it"),
