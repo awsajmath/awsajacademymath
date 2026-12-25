@@ -111,7 +111,7 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
   await p.goto(BASE + 'lessons/intervention/multiplication-division-operations/'); await p.waitForSelector('[data-pw-count] [data-pw-days]', { timeout: 30000 }); await p.waitForTimeout(500);
   const SP = await p.evaluate(() => ({ days: document.querySelector('[data-pw-days]').textContent, txt: document.querySelector('[data-pw-count] .pwp-big').textContent,
     req: document.querySelectorAll('[data-pw-count] [data-aw-req="1"]').length, where: document.querySelectorAll('[data-pw-count] [data-aw-where]').length,
-    rule: !!document.querySelector('[data-strand-test] [data-aw-req="1"]'), stop: /Stop after the grade where the student gets 0 or 1 right\. Start there\./.test(document.body.innerText),
+    rule: !!document.querySelector('[data-strand-test] [data-aw-req="1"]'), stop: /Stop after 2 missed grades in a row \(0 or 1 right\)\. Start at the first of the two\./.test(document.body.innerText),
     old: /Give it once, before the first lesson of this strand/.test(document.body.innerText) }));
   ok(SP.days === '3' && /before the domain assessment/.test(SP.txt), 'strand page: 3 school days before the domain assessment: ' + SP.days + ' · ' + SP.txt);
   ok(SP.req >= 2 && SP.where >= 2, 'strand page: REQUIRED tags and unit and domain lines on the countdown: ' + SP.req + ' / ' + SP.where);

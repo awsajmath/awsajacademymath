@@ -4,7 +4,7 @@ unit (tests/ladders.py, kept for the pilot place value diagnostic).
     rung      one grade of one strand: PK, K, G1, G2, G3, G4, G5 in that order, 3 items each (strand_items.json)
     start     PK for every student (A2); the paper and the Form show every rung
     pass      2 of 3 right (placement.PASS, the Sheet's Lists!S2)
-    stop      after the first grade with 0 or 1 right; applied by the scorer (score() here, the Router and the Sheet),
+    stop      after 2 missed grades in a row (0 or 1 right); applied by the scorer (score() here, the Router and the Sheet),
               never on the paper
 Forms: A and B (alternated unit by unit; parallel: the same lesson and kind per item, new numbers).
 

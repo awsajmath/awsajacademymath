@@ -4,11 +4,11 @@ The same results as the record Sheet's Strand Tests formulas (S Secure at, T Sta
 tab's Recommended (6.2). Pure functions, no data. Fixtures: tests/test_placement.py (handoff 6.3 SAMPLE A, B, C).
 
     scores   {grade: right out of 3} for the grades given, e.g. {'PK': 3, 'K': 3, 'G1': 2, 'G2': 1}
-    Secure at    the highest grade passed in an unbroken run from the lowest grade given; grades below the lowest
-                 given count as passed (A2: the lowest given is PK for every new test; older rows may start higher);
-                 lowest given not passed and it is PK: "None yet". Like the Sheet, the run stops at the first grade
-                 given with fewer than PASS right; if none fails, it is the highest grade given.
-    Start at     the next level after Secure at ("None yet" -> PK, G5 -> "Beyond G5")
+    Start at     Tim, 25 Dec 2026: the first of the first 2 missed grades in a row (missed = fewer than PASS right). One
+                 missed grade with a pass after it does not count. If the last grade given is the only one missed
+                 (Grade 5, or the student stopped there), start at that grade. None of these: the level after the highest
+                 grade given (G5 -> "Beyond G5").
+    Secure at    the level before Start at ("None yet" when Start at is PK)
     Grades below student grade minus Start at, with PK -1, K 0, G1..G5 1..5, Beyond G5 6
 """
 LEVELS = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']           # Lists!A2:A8 (A9 = Beyond G5)
@@ -26,10 +26,10 @@ def secure_at(scores, pass_mark=PASS):
     """'None yet', a level, or '' when nothing was given (the Sheet's S column)."""
     given = {_norm_grade(g): s for g, s in scores.items() if s is not None and s != ''}
     if not given: return ''
-    idx = [i for i, g in enumerate(LEVELS, 1) if g in given]
-    fails = [i for i in idx if float(given[LEVELS[i - 1]]) < pass_mark]
-    h = (min(fails) - 1) if fails else max(idx)
-    return 'None yet' if h == 0 else LEVELS[h - 1]
+    idx = [i for i, g in enumerate(LEVELS) if g in given]
+    miss = [float(given[LEVELS[i]]) < pass_mark for i in idx]
+    first = next((i for k, i in enumerate(idx) if miss[k] and (k + 1 == len(idx) or miss[k + 1])), max(idx) + 1)
+    return 'None yet' if first == 0 else LEVELS[first - 1]
 
 
 def start_at(scores, pass_mark=PASS):
@@ -46,13 +46,14 @@ def grades_below(student_grade, start):
 
 
 def given_by_stop_rule(scores, pass_mark=PASS):
-    """the grades the scorer keeps: from PK upward, stopping after the first grade with 0 or 1 right (the Form shows
+    """the grades the scorer keeps: from PK upward, stopping after 2 missed grades in a row (0 or 1 right; the Form shows
     every section; the stop rule is applied here and in the Sheet, never on the paper or the Form)."""
-    out = {}
+    out, missed = {}, 0
     for g in LEVELS:
         if g not in scores or scores[g] in (None, ''): break
         out[g] = scores[g]
-        if float(scores[g]) < pass_mark: break
+        missed = missed + 1 if float(scores[g]) < pass_mark else 0
+        if missed == 2: break
     return out
 
 
