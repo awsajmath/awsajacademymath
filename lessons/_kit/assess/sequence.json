@@ -15630,21 +15630,29 @@
 ],
 "essential": [
 {
+"slug": "g4-multiply-by-10-100-and-1000",
+"name": "Multiply by 10, 100 and 1,000",
+"ccss": [
+"4.NBT.A.1",
+"5.NBT.A.2"
+],
+"review": false
+},
+{
+"slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+"name": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 \u00f7 30)",
+"ccss": [
+"4.NBT.A.1",
+"4.NBT.B.5",
+"4.NBT.B.6"
+],
+"review": false
+},
+{
 "event": "Unit post-assessment \u00b7 Place Value"
 },
 {
 "event": "Strand placement assessment \u00b7 Addition and Subtraction"
-},
-{
-"event": "Unit pre-assessment \u00b7 Addition and Subtraction"
-},
-{
-"slug": "g4-add-whole-numbers-with-more-than-four-digits",
-"name": "Add whole numbers with more than four digits",
-"ccss": [
-"4.NBT.B.4"
-],
-"review": false
 }
 ]
 },
@@ -15695,6 +15703,17 @@
 ],
 "essential": [
 {
+"event": "Unit pre-assessment \u00b7 Addition and Subtraction"
+},
+{
+"slug": "g4-add-whole-numbers-with-more-than-four-digits",
+"name": "Add whole numbers with more than four digits",
+"ccss": [
+"4.NBT.B.4"
+],
+"review": false
+},
+{
 "slug": "g4-subtract-whole-numbers-with-more-than-four-digits",
 "name": "Subtract whole numbers with more than four digits",
 "ccss": [
@@ -15710,9 +15729,6 @@
 "4.OA.A.3"
 ],
 "review": false
-},
-{
-"event": "Unit post-assessment \u00b7 Addition and Subtraction"
 }
 ]
 },
@@ -15795,29 +15811,21 @@
 ],
 "essential": [
 {
-"slug": "g4-multiply-by-10-100-and-1000",
-"name": "Multiply by 10, 100 and 1,000",
-"ccss": [
-"4.NBT.A.1",
-"5.NBT.A.2"
-],
-"review": false
-},
-{
-"slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
-"name": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 \u00f7 30)",
-"ccss": [
-"4.NBT.A.1",
-"4.NBT.B.5",
-"4.NBT.B.6"
-],
-"review": false
+"event": "Unit post-assessment \u00b7 Addition and Subtraction"
 },
 {
 "event": "Strand placement assessment \u00b7 Multiplication and Division"
 },
 {
 "event": "Unit pre-assessment \u00b7 Multiplication and Division B"
+},
+{
+"slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+"name": "Multiply a 2-digit number by a 1-digit number",
+"ccss": [
+"4.NBT.B.5"
+],
+"review": false
 }
 ]
 },
@@ -15892,14 +15900,6 @@
 }
 ],
 "essential": [
-{
-"slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
-"name": "Multiply a 2-digit number by a 1-digit number",
-"ccss": [
-"4.NBT.B.5"
-],
-"review": false
-},
 {
 "slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
 "name": "Multiply a 3-digit number by a 1-digit number",
