@@ -96,15 +96,17 @@
   }
   const rx = (id, f) => new RegExp('(?<![\\w-])(?:' + D.words[id].forms.slice().sort((a, b) => b.length - a.length).join('|') + ')(?![\\w-])', f);
   const nums = t => (t.replace(/(\d),(?=\d{3})/g, '$1').match(/\d+(?:\.\d+)?/g) || []).filter(n => +n >= 3);
-  // The words whose cards could give this slide's answer. Held back: a word in the answer or in the choices; a word the student must
-  // spot or draw ("Circle the acute angle"); a card with a number that is in the answer, or in a True or False question; a slide
+  // The words whose cards could give this slide's answer. Held back: a word in the choices; a word in the answer, unless the question
+  // already says it ("How many edges?" "12 edges") with no "or" ("odd or even?"); a word the student must spot or draw ("Circle the acute
+  // angle") or judge ("70 is odd. True or False?"); a card with a number that is in the answer, or in a True or False question; a slide
   // named in skip.json. Let's learn teaches the words, so it holds none back
-  const SPOT = /\b(?:circle|draw|color|shade|trace|which|match|sort|is (?:it|this)|are (?:these|they))\b[^.?!]{0,32}$/i;
+  const SPOT = /\b(?:circle|draw|color|shade|trace|which|match|sort|is (?:it|this)|are (?:these|they))\b[^.?!]{0,32}$/i, JUDGE = /\b(?:is|are)\b[^.?!]{0,24}$/i;
   function heldOn(sec) {
     if (!sec || sec.dataset.sec === 'Learn') return () => false;
-    const say = q => [...sec.querySelectorAll(q)].map(a => flat(a.textContent)).join(' '), txt = flat(sec.textContent), ans = say('.answer') + ' ' + say('.sch,.choice,.opt'), ask = say('.prompt'), tf = /\btrue\b.*\bfalse\b|\byes\b.*\bno\b/i.test(ans + ask), n = new Set(nums(ans + (tf ? ' ' + txt : '')));
+    const say = q => [...sec.querySelectorAll(q)].map(a => flat(a.textContent)).join(' '), txt = flat(sec.textContent), told = say('.answer'), opts = say('.sch,.choice,.opt'), ans = told + ' ' + opts, ask = say('.prompt'), tf = /\btrue\b.*\bfalse\b|\byes\b.*\bno\b/i.test(ans + ask), or = / or /i.test(ask.replace(/\b(?:true or false|yes or no|right or wrong)\b/gi, '')), n = new Set(nums(ans + (tf ? ' ' + txt : '')));
     return id => { const w = D.words[id]; if ((D.skip[id] || []).some(s => txt.includes(s)) || nums(w.m + ' ' + w.say).some(x => n.has(x))) return true;
-      return !!w.forms.length && (rx(id, 'i').test(ans) || [...ask.matchAll(rx(id, 'gi'))].some(m => SPOT.test(ask.slice(0, m.index)))); };
+      if (!w.forms.length) return false; const r = rx(id, 'i'), at = [...ask.matchAll(rx(id, 'gi'))].map(m => ask.slice(0, m.index));
+      return r.test(opts) || (r.test(told) && (or || !at.length)) || at.some(t => SPOT.test(t) || (tf && JUDGE.test(t))); };
   }
   function find(sec) {   // [{id, range}]: the first place of each word
     const out = [], learn = sec.dataset.sec === 'Learn', held = heldOn(sec), walk = document.createTreeWalker(sec, NodeFilter.SHOW_TEXT, { acceptNode: t => t.parentElement.closest(NO_IN) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT }), nodes = [];
