@@ -10357,94 +10357,6 @@
 },
 {
 "dir": "quiz-k-essential",
-"form": "w12",
-"n": "1",
-"was": "a8619cda75aa",
-"q": "07-030",
-"fit": [
-0.7,
-1
-],
-"kfit": [
-0.7,
-1
-],
-"week": "W11",
-"pacings": [
-"S",
-"P",
-"E"
-],
-"old": "05-010"
-},
-{
-"dir": "quiz-k-essential",
-"form": "w13",
-"n": "4",
-"was": "b86d8e514d83",
-"q": "07-021",
-"fit": [
-1,
-1
-],
-"kfit": [
-1,
-1
-],
-"week": "W11",
-"pacings": [
-"S",
-"P",
-"E"
-],
-"old": "05-013"
-},
-{
-"dir": "quiz-k-essential",
-"form": "w14",
-"n": "3",
-"was": "a8619cda75aa",
-"q": "05-118",
-"fit": [
-2.4,
-1
-],
-"kfit": [
-2.4,
-1
-],
-"week": "W13",
-"pacings": [
-"S",
-"P",
-"E"
-],
-"old": "05-010"
-},
-{
-"dir": "quiz-k-essential",
-"form": "w16",
-"n": "4",
-"was": "b86d8e514d83",
-"q": "07-037",
-"fit": [
-0.8,
-1
-],
-"kfit": [
-0.7,
-1
-],
-"week": "W08",
-"pacings": [
-"S",
-"P",
-"E"
-],
-"old": "05-013"
-},
-{
-"dir": "quiz-k-essential",
 "form": "w17",
 "n": "1",
 "was": "92bb7ad9ecd3",
@@ -17289,6 +17201,226 @@
 "E"
 ],
 "old": "Polygons, taught on Standard in W31, after the test"
+},
+{
+"dir": "quiz-k-essential",
+"form": "w07",
+"n": "2",
+"was": "0e2c07cc0236",
+"q": "05-124",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W07",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-k-essential",
+"form": "w11",
+"n": "5",
+"was": "037df0b9114f",
+"q": "04-111",
+"fit": [
+0.6,
+1
+],
+"kfit": [
+0.6,
+1
+],
+"week": "W11",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-k-essential",
+"form": "w12",
+"n": "2",
+"was": "fa77f5296835",
+"q": "07-034",
+"fit": [
+0.9,
+1
+],
+"kfit": [
+0.9,
+1
+],
+"week": "W12",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-k-essential",
+"form": "w16",
+"n": "3",
+"was": "18987721489f",
+"q": "04-086",
+"fit": [
+0.9,
+1
+],
+"kfit": [
+0.9,
+1
+],
+"week": "W16",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-k-essential",
+"form": "w18",
+"n": "3",
+"was": "0602874eaafa",
+"q": "04-084",
+"fit": [
+0.62,
+1
+],
+"kfit": [
+0.62,
+1
+],
+"week": "W18",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-g3-essential",
+"form": "w17",
+"n": "1",
+"was": "486f0c012ef6",
+"q": "NW-S6",
+"fit": [
+0.5,
+1
+],
+"kfit": [
+0.5,
+1
+],
+"week": "W17",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-g4-essential",
+"form": "w04",
+"n": "2",
+"was": "866d1e490fdf",
+"q": "24-023",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W04",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-g4-essential",
+"form": "w28",
+"n": "2",
+"was": "65ed743ca4d4",
+"q": "23-017",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W28",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-k-essential",
+"form": "w13",
+"n": "4",
+"was": "a8619cda75aa",
+"q": "07-021",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W13",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-k-essential",
+"form": "w14",
+"n": "3",
+"was": "b86d8e514d83",
+"q": "07-037",
+"fit": [
+0.8,
+1
+],
+"kfit": [
+0.8,
+1
+],
+"week": "W14",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-k-essential",
+"form": "w16",
+"n": "5",
+"was": "fa77f5296835",
+"q": "07-021",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W16",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
 }
 ]
 }
