@@ -379,7 +379,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Lines and rays; parallel lines; find angles"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -764,7 +765,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Degrees; types of angles; estimate angles"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1123,7 +1125,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Measure and draw angles; missing angles"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1485,7 +1488,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Angles on a line and around a point; polygons"
     },
     "w05": {
      "name": "Week 5 quiz",
@@ -1875,7 +1879,8 @@
        },
        "multi": true
       }
-     ]
+     ],
+     "topic": "Sort shapes; lines of symmetry"
     }
    }
   }

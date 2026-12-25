@@ -394,7 +394,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "More and less; patterns; inverse operations"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -768,7 +769,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Missing numbers; one-step and two-step problems"
     }
    }
   }

@@ -375,7 +375,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Sort and count objects"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -734,7 +735,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Show numbers; number words; count on"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1040,7 +1042,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Compare: fewer, more, same"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1429,7 +1432,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Compare numbers; count to 20"
     },
     "w05": {
      "name": "Week 5 quiz",
@@ -1796,7 +1800,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Numbers 10 to 16"
     },
     "w06": {
      "name": "Week 6 quiz",
@@ -2173,7 +2178,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Numbers 17 to 19; 1 more, 1 less to 20"
     },
     "w07": {
      "name": "Week 7 quiz",
@@ -2665,7 +2671,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Count to 100 and in tens"
     }
    }
   }

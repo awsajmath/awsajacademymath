@@ -452,7 +452,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       const head = `<div class="pc-row pc-lh pc-iv" aria-hidden="true"><span class="pc-w">No.</span><span class="pc-d"></span><span class="pc-t">Lesson</span><div class="pc-b ll-lb"><span class="ll-g ll-g-teach">Teach</span><span class="ll-g ll-g-practice">Practice</span><span class="ll-g ll-g-help">Help</span></div></div>`;
       // the quizzes: after the last lesson each covers, in the Short path's list and in the Full path's (one row when they agree)
       const Lc = lessonsOf(r, true), Lf = lessonsOf(r, false), QC = quizAfter(r, Lc), QF = quizAfter(r, Lf), qAt = (x, crit) => { const L = crit ? Lc : Lf, i = L.findIndex(y => y.id === x.id && y.st === x.st); return i < 0 ? [] : ((crit ? QC : QF)[i] || []).concat(i === 0 ? (crit ? QC : QF)[-1] || [] : []); };
-      const qRow = (q, u, cls) => test(false, 'Weekly check-in quiz', 'week ' + q.week + ' · review day', '', [['PDF', q.paper, q.key]], ` data-u="${u} all" data-review-quiz="${r.grade}:${q.week}"`, cls);
+      const qRow = (q, u, cls) => test(false, 'Weekly check-in quiz' + (q.topic ? ': ' + esc(q.topic) : ''), 'week ' + q.week + ' · review day', '', [['PDF', q.paper, q.key]], ` data-u="${u} all" data-review-quiz="${r.grade}:${q.week}"`, cls);
       const parts = Object.keys(PARTS).filter(k => r.steps.some(x => x.part === k)), two = parts.length > 1, P = two ? parts : [null];
       let nc = 0, nf = 0;
       const body = P.map((part, k) => { const idx = r.steps.map((st, i) => i).filter(i => !part || r.steps[i].part === part), cr = idx.filter(i => isC(r.steps[i])), c = (two ? C[k] : c0) || {}, first = uniq([of[idx[0]], cr.length ? of[cr[0]] : -1]), last = uniq([of[idx[idx.length - 1]], cr.length ? of[cr[cr.length - 1]] : -1]);
@@ -487,7 +487,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const quizAfter = (r, L) => { const at = {}, pos = {}; lessonsOf(r, false).forEach((x, n) => { const k = keyOf(x.id) || x.id; if (!(k in pos)) pos[k] = n; });
       quizzesOf(r).forEach(q => { const qp = Math.max(-1, ...q.lessons.map(l => (l in pos ? pos[l] : -1))); let k = -1;
         L.forEach((x, n) => { const p0 = pos[keyOf(x.id) || x.id]; if (p0 != null && p0 <= qp) k = n; }); if (qp < 0) k = L.length - 1; (at[k] = at[k] || []).push(q); }); return at; };
-    const qCell = (r, q) => { const al = GSHORT(r.grade) + ' weekly quiz, week ' + q.week + ' (review day)';
+    const qCell = (r, q) => { const al = GSHORT(r.grade) + ' weekly quiz, week ' + q.week + (q.topic ? ': ' + q.topic : '') + ' (review day)';
       return `<button type="button" class="pwg-sq gb-c gb-qz" data-glance-pop data-glance-assess="quiz:${r.grade}:${q.week}" data-qal="${esc(al)}" aria-haspopup="dialog" aria-expanded="false" aria-label="${esc(al)}"><i class="gb-qb" aria-hidden="true">Q</i></button>`; };
     const glance = crit => { const cols = (m => (m <= 24 ? m : 20))(Math.max(1, ...s.rungs.map(r => lessonsOf(r, crit).length + quizzesOf(r).length)));
       return `<div class="pwg pwg-${crit ? 'crit' : 'full'}" data-glance-view="${crit ? 'crit' : 'full'}" style="--gb-n:${cols}">` +
@@ -555,7 +555,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         if (r && q.which === 'quiz') { const Q = quizzesOf(r).find(x => String(x.week) === String(q.n));
           return { cls: 'pwl gl-k-quiz pwl-g' + r.grade, label: 'Weekly quiz, week ' + q.n,
             html: head((GNAME[r.grade] || r.grade) + ' · Review day · week ' + q.n, 'Weekly quiz · Week ' + q.n) + `<div class="pwl-pb"><div class="as-strip"><div class="as-step as-quiz"><div class="as-when"><i class="gb-qb" aria-hidden="true">Q</i> Review day</div>` +
-              `<div class="as-what">${Q ? esc(Q.sub || 'Pathway quiz') + (Q.questions ? ' · ' + plural(Q.questions, 'question') : '') : 'Pathway quiz'}</div>` +
+              `<div class="as-what">${Q ? esc(Q.topic || Q.sub || 'Pathway quiz') + (Q.questions ? ' · ' + plural(Q.questions, 'question') : '') : 'Pathway quiz'}</div>` +
               (Q && Q.ccss.length ? `<p class="gl-ccss">CCSS <b>${Q.ccss.map(esc).join(' · ')}</b></p>` : '') + `<div class="as-btns">${paperBtns('Quiz', Q && Q.paper, Q && Q.key)}</div></div></div>` +
               `<div class="gb-mark" data-give-box="${esc(giveKey(s.id, 'quiz:' + r.grade + ':' + q.n))}"></div></div>` }; }
         if (r) { const w = WN[q.which] || WN.pre;

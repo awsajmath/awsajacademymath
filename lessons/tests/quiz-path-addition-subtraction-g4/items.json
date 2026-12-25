@@ -383,7 +383,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add and subtract to 4 digits, no exchange"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -763,7 +764,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Mental math; add and subtract large numbers"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1103,7 +1105,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Check answers; multi-step problems"
     }
    }
   }

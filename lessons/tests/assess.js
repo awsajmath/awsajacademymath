@@ -61,7 +61,7 @@
     const g = normG(grade);
     return ((W && W.quizzes) || []).filter(x => x.kind === 'pathway' && x.strand === strand && normG(x.grade) === g).sort((a, b) => a.week - b.week).map(quizOut);
   }
-  const quizOut = q => ({ week: +q.week, title: q.title || 'Week ' + q.week + ' quiz', sub: q.subtitle || '', paper: sRel((q.files || {}).paper), key: sRel((q.files || {}).key || keyOfPdf((q.files || {}).paper)),
+  const quizOut = q => ({ week: +q.week, title: q.title || 'Week ' + q.week + ' quiz', sub: q.subtitle || '', topic: q.topic || '', paper: sRel((q.files || {}).paper), key: sRel((q.files || {}).key || keyOfPdf((q.files || {}).paper)),
     ccss: (q.ccss || []).filter((c, i, a) => a.findIndex(y => y.toUpperCase() === c.toUpperCase()) === i), lessons: q.lessons || [], questions: q.questions || 0 });
   // the CCSS domain exam of one grade and domain (CC, OA, NBT, NF, MD, G), or null
   function domainExam(D, grade, dom) {

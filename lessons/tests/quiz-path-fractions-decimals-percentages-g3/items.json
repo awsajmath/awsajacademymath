@@ -369,7 +369,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Parts of a fraction; compare unit fractions"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -757,7 +758,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Compare fractions; fractions on a number line"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1154,7 +1156,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Fractions past 1; equivalent fractions"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1469,7 +1472,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Equivalent fractions"
     }
    }
   }

@@ -57,7 +57,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Sort objects; compare amounts"
   },
   {
    "kind": "grade",
@@ -94,7 +95,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare size, mass and capacity"
   },
   {
    "kind": "grade",
@@ -133,7 +135,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Find 1, 2 and 3"
   },
   {
    "kind": "grade",
@@ -171,7 +174,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Show 1, 2 and 3; 1 more, 1 less"
   },
   {
    "kind": "grade",
@@ -211,7 +215,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make 1, 2 and 3; circles and triangles"
   },
   {
    "kind": "grade",
@@ -250,7 +255,8 @@
     "fail": 0,
     "warn": 10,
     "layout_fail": 0
-   }
+   },
+   "topic": "Shapes around us; position words; find 4 and 5"
   },
   {
    "kind": "grade",
@@ -287,7 +293,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "See and show 4 and 5"
   },
   {
    "kind": "grade",
@@ -327,7 +334,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make 4 and 5; shapes with 4 sides"
   },
   {
    "kind": "grade",
@@ -365,7 +373,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Zero; find 0 to 5"
   },
   {
    "kind": "grade",
@@ -402,7 +411,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "See and show 0 to 5"
   },
   {
    "kind": "grade",
@@ -441,7 +451,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make numbers to 5; balance"
   },
   {
    "kind": "grade",
@@ -479,7 +490,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Capacity; find 6, 7 and 8"
   },
   {
    "kind": "grade",
@@ -515,7 +527,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Show 6, 7 and 8"
   },
   {
    "kind": "grade",
@@ -555,7 +568,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make 6, 7 and 8; doubles to 8"
   },
   {
    "kind": "grade",
@@ -597,7 +611,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Combine 2 groups; compare length"
   },
   {
    "kind": "grade",
@@ -638,7 +653,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare height"
   },
   {
    "kind": "grade",
@@ -680,7 +696,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Find, show and compare 9 and 10"
   },
   {
    "kind": "grade",
@@ -719,7 +736,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make 10"
   },
   {
    "kind": "grade",
@@ -757,7 +775,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make 10 with 3 parts; doubles to 10"
   },
   {
    "kind": "grade",
@@ -797,7 +816,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "3-D shapes and their 2-D faces"
   },
   {
    "kind": "grade",
@@ -834,7 +854,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Use 3-D shapes"
   },
   {
    "kind": "grade",
@@ -872,7 +893,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "3-D shapes around us"
   },
   {
    "kind": "grade",
@@ -913,7 +935,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Build numbers 10 to 20"
   },
   {
    "kind": "grade",
@@ -953,7 +976,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count to 20 and beyond"
   },
   {
    "kind": "grade",
@@ -993,7 +1017,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add more and take away"
   },
   {
    "kind": "grade",
@@ -1033,7 +1058,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Choose, turn and move shapes"
   },
   {
    "kind": "grade",
@@ -1070,7 +1096,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Put shapes together and take them apart"
   },
   {
    "kind": "grade",
@@ -1107,7 +1134,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Copy 2-D shape pictures"
   },
   {
    "kind": "grade",
@@ -1144,7 +1172,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Grouping"
   },
   {
    "kind": "grade",
@@ -1181,7 +1210,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Share evenly; doubles"
   },
   {
    "kind": "grade",
@@ -1218,7 +1248,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Copy and build scenes"
   },
   {
    "kind": "grade",
@@ -1255,7 +1286,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Position words; how to build it"
   },
   {
    "kind": "grade",
@@ -1296,7 +1328,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Maps"
   },
   {
    "kind": "grade",
@@ -1338,7 +1371,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Sort objects; compare amounts"
   },
   {
    "kind": "grade",
@@ -1373,7 +1407,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare size and mass"
   },
   {
    "kind": "grade",
@@ -1412,7 +1447,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Find 1, 2 and 3"
   },
   {
    "kind": "grade",
@@ -1449,7 +1485,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Show 1, 2 and 3; 1 more"
   },
   {
    "kind": "grade",
@@ -1488,7 +1525,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "1 less; make 1, 2 and 3; circles and triangles"
   },
   {
    "kind": "grade",
@@ -1527,7 +1565,8 @@
     "fail": 0,
     "warn": 10,
     "layout_fail": 0
-   }
+   },
+   "topic": "Shapes around us; position words; find 4 and 5"
   },
   {
    "kind": "grade",
@@ -1564,7 +1603,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "See and show 4 and 5"
   },
   {
    "kind": "grade",
@@ -1602,7 +1642,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make 4 and 5; shapes with 4 sides"
   },
   {
    "kind": "grade",
@@ -1640,7 +1681,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Zero; find 0 to 5"
   },
   {
    "kind": "grade",
@@ -1677,7 +1719,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "See and show 0 to 5"
   },
   {
    "kind": "grade",
@@ -1714,7 +1757,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make numbers to 5"
   },
   {
    "kind": "grade",
@@ -1754,7 +1798,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Capacity; find and show 6, 7 and 8"
   },
   {
    "kind": "grade",
@@ -1788,7 +1833,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make 6, 7 and 8"
   },
   {
    "kind": "grade",
@@ -1825,7 +1871,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Doubles to 8"
   },
   {
    "kind": "grade",
@@ -1869,7 +1916,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Combine 2 groups; compare length and height"
   },
   {
    "kind": "grade",
@@ -1910,7 +1958,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Find, show and compare 9 and 10"
   },
   {
    "kind": "grade",
@@ -1947,7 +1996,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "See numbers to 10"
   },
   {
    "kind": "grade",
@@ -1985,7 +2035,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make 10"
   },
   {
    "kind": "grade",
@@ -2024,7 +2075,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make 10; find doubles to 10"
   },
   {
    "kind": "grade",
@@ -2064,7 +2116,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make doubles to 10; 3-D shapes"
   },
   {
    "kind": "grade",
@@ -2101,7 +2154,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "2-D shapes in 3-D shapes"
   },
   {
    "kind": "grade",
@@ -2136,7 +2190,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "3-D shapes around us"
   },
   {
    "kind": "grade",
@@ -2178,7 +2233,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Build numbers 10 to 20"
   },
   {
    "kind": "grade",
@@ -2217,7 +2273,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count to 20 and beyond"
   },
   {
    "kind": "grade",
@@ -2258,7 +2315,8 @@
     "fail": 0,
     "warn": 10,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add more and take away"
   },
   {
    "kind": "grade",
@@ -2296,7 +2354,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Choose and turn shapes"
   },
   {
    "kind": "grade",
@@ -2333,7 +2392,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Move and put together shapes"
   },
   {
    "kind": "grade",
@@ -2374,7 +2434,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Take shapes apart"
   },
   {
    "kind": "grade",
@@ -2413,7 +2474,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Grouping"
   },
   {
    "kind": "grade",
@@ -2448,7 +2510,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Copy and build scenes"
   },
   {
    "kind": "grade",
@@ -2483,7 +2546,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Position words"
   },
   {
    "kind": "grade",
@@ -2519,7 +2583,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Maps"
   },
   {
    "kind": "grade",
@@ -2553,7 +2618,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Sort objects"
   },
   {
    "kind": "grade",
@@ -2587,7 +2653,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare amounts"
   },
   {
    "kind": "grade",
@@ -2623,7 +2690,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare size"
   },
   {
    "kind": "grade",
@@ -2661,7 +2729,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Find 1, 2 and 3"
   },
   {
    "kind": "grade",
@@ -2698,7 +2767,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Show 1, 2 and 3; 1 more"
   },
   {
    "kind": "grade",
@@ -2737,7 +2807,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "1 less; make 1, 2 and 3; circles and triangles"
   },
   {
    "kind": "grade",
@@ -2776,7 +2847,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Position words; find 4 and 5"
   },
   {
    "kind": "grade",
@@ -2812,7 +2884,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Show 4 and 5"
   },
   {
    "kind": "grade",
@@ -2851,7 +2924,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make 4 and 5; shapes with 4 sides"
   },
   {
    "kind": "grade",
@@ -2889,7 +2963,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Zero; find 0 to 5"
   },
   {
    "kind": "grade",
@@ -2926,7 +3001,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "See and show 0 to 5"
   },
   {
    "kind": "grade",
@@ -2963,7 +3039,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make numbers to 5"
   },
   {
    "kind": "grade",
@@ -3003,7 +3080,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare mass; capacity; find 6, 7 and 8"
   },
   {
    "kind": "grade",
@@ -3039,7 +3117,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Show 6, 7 and 8"
   },
   {
    "kind": "grade",
@@ -3076,7 +3155,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make 6, 7 and 8"
   },
   {
    "kind": "grade",
@@ -3116,7 +3196,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Doubles to 8; combine 2 groups; compare length"
   },
   {
    "kind": "grade",
@@ -3151,7 +3232,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare height"
   },
   {
    "kind": "grade",
@@ -3191,7 +3273,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Find 9 and 10; compare numbers to 10"
   },
   {
    "kind": "grade",
@@ -3228,7 +3311,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Show 9 and 10; see numbers to 10"
   },
   {
    "kind": "grade",
@@ -3266,7 +3350,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make 10"
   },
   {
    "kind": "grade",
@@ -3308,7 +3393,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make 10; 3-D shapes"
   },
   {
    "kind": "grade",
@@ -3348,7 +3434,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Build numbers 10 to 20"
   },
   {
    "kind": "grade",
@@ -3389,7 +3476,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count to 20 and beyond"
   },
   {
    "kind": "grade",
@@ -3429,7 +3517,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add more; how many did I add or take away?"
   },
   {
    "kind": "grade",
@@ -3466,7 +3555,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Put shapes together"
   },
   {
    "kind": "grade",
@@ -3504,7 +3594,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Take shapes apart"
   },
   {
    "kind": "grade",
@@ -3542,7 +3633,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Grouping"
   },
   {
    "kind": "grade",
@@ -3581,7 +3673,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Position words"
   },
   {
    "kind": "grade",
@@ -3619,7 +3712,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count objects; counting patterns"
   },
   {
    "kind": "grade",
@@ -3658,7 +3752,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Show numbers; number words; count on"
   },
   {
    "kind": "grade",
@@ -3698,7 +3793,8 @@
     "fail": 0,
     "warn": 1,
     "layout_fail": 0
-   }
+   },
+   "topic": "1 less; count back; fewer, more, same"
   },
   {
    "kind": "grade",
@@ -3736,7 +3832,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare and order numbers"
   },
   {
    "kind": "grade",
@@ -3775,7 +3872,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number line; count to 20"
   },
   {
    "kind": "grade",
@@ -3815,7 +3913,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "1 more, 1 less; number line to 20"
   },
   {
    "kind": "grade",
@@ -3856,7 +3955,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Order numbers; all about 20; count to 50"
   },
   {
    "kind": "grade",
@@ -3896,7 +3996,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number line to 50; count in tens"
   },
   {
    "kind": "grade",
@@ -3932,7 +4033,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count to 100; 1 more, 1 less"
   },
   {
    "kind": "grade",
@@ -3968,7 +4070,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tens and number line to 100"
   },
   {
    "kind": "grade",
@@ -4005,7 +4108,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers 10 to 19"
   },
   {
    "kind": "grade",
@@ -4041,7 +4145,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers 17 to 19; tens and ones"
   },
   {
    "kind": "grade",
@@ -4076,7 +4181,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Sort objects"
   },
   {
    "kind": "grade",
@@ -4116,7 +4222,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Sort and count; compare length, height and weight"
   },
   {
    "kind": "grade",
@@ -4153,7 +4260,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare mass; full and empty"
   },
   {
    "kind": "grade",
@@ -4192,7 +4300,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare volume and capacity"
   },
   {
    "kind": "grade",
@@ -4228,7 +4337,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Left and right"
   },
   {
    "kind": "grade",
@@ -4269,7 +4379,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Position words; 3D shapes"
   },
   {
    "kind": "grade",
@@ -4309,7 +4420,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "2D shapes: name, sides, vertices and sort"
   },
   {
    "kind": "grade",
@@ -4348,7 +4460,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Shape patterns; build shapes"
   },
   {
    "kind": "grade",
@@ -4385,7 +4498,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Parts and wholes"
   },
   {
    "kind": "grade",
@@ -4426,7 +4540,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number sentences; number bonds to 10"
   },
   {
    "kind": "grade",
@@ -4465,7 +4580,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add together and add more"
   },
   {
    "kind": "grade",
@@ -4500,7 +4616,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Find a part"
   },
   {
    "kind": "grade",
@@ -4536,7 +4653,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Fact families; take away"
   },
   {
    "kind": "grade",
@@ -4574,7 +4692,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Take away; subtract on a number line"
   },
   {
    "kind": "grade",
@@ -4611,7 +4730,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract within 5; count on; doubles"
   },
   {
    "kind": "grade",
@@ -4647,7 +4767,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract by counting back"
   },
   {
    "kind": "grade",
@@ -4690,7 +4811,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Missing numbers; doubles"
   },
   {
    "kind": "grade",
@@ -4725,7 +4847,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count objects"
   },
   {
    "kind": "grade",
@@ -4763,7 +4886,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Show numbers; number words; count on"
   },
   {
    "kind": "grade",
@@ -4803,7 +4927,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "1 more, 1 less; count back; match groups"
   },
   {
    "kind": "grade",
@@ -4842,7 +4967,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare: fewer, more, same"
   },
   {
    "kind": "grade",
@@ -4879,7 +5005,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Order numbers; the number line"
   },
   {
    "kind": "grade",
@@ -4917,7 +5044,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count to 20; 1 more, 1 less"
   },
   {
    "kind": "grade",
@@ -4957,7 +5085,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number line to 20; order numbers"
   },
   {
    "kind": "grade",
@@ -4995,7 +5124,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "All about 20; count to 50"
   },
   {
    "kind": "grade",
@@ -5034,7 +5164,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count in tens; count to 100"
   },
   {
    "kind": "grade",
@@ -5071,7 +5202,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "1 more, 1 less to 100"
   },
   {
    "kind": "grade",
@@ -5110,7 +5242,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers 10 to 19"
   },
   {
    "kind": "grade",
@@ -5146,7 +5279,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers 17 to 19; tens and ones"
   },
   {
    "kind": "grade",
@@ -5184,7 +5318,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tens and ones; sort and count"
   },
   {
    "kind": "grade",
@@ -5220,7 +5355,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare lengths and heights"
   },
   {
    "kind": "grade",
@@ -5257,7 +5393,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare and measure mass"
   },
   {
    "kind": "grade",
@@ -5294,7 +5431,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure and compare capacity"
   },
   {
    "kind": "grade",
@@ -5331,7 +5469,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Left and right"
   },
   {
    "kind": "grade",
@@ -5367,7 +5506,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Position words"
   },
   {
    "kind": "grade",
@@ -5409,7 +5549,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "2D and 3D shapes; parts and wholes"
   },
   {
    "kind": "grade",
@@ -5449,7 +5590,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Part-whole; build and put together shapes"
   },
   {
    "kind": "grade",
@@ -5484,7 +5626,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Write number sentences"
   },
   {
    "kind": "grade",
@@ -5520,7 +5663,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number bonds to 10"
   },
   {
    "kind": "grade",
@@ -5561,7 +5705,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number bonds to 10; addition"
   },
   {
    "kind": "grade",
@@ -5598,7 +5743,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Find a part; fact families"
   },
   {
    "kind": "grade",
@@ -5638,7 +5784,8 @@
     "fail": 0,
     "warn": 1,
     "layout_fail": 0
-   }
+   },
+   "topic": "Take away; subtract on a number line"
   },
   {
    "kind": "grade",
@@ -5676,7 +5823,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract within 5; count on; doubles"
   },
   {
    "kind": "grade",
@@ -5719,7 +5867,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract by counting back"
   },
   {
    "kind": "grade",
@@ -5753,7 +5902,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count objects"
   },
   {
    "kind": "grade",
@@ -5789,7 +5939,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count and show numbers of objects"
   },
   {
    "kind": "grade",
@@ -5827,7 +5978,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number words; count on; 1 more"
   },
   {
    "kind": "grade",
@@ -5863,7 +6015,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count back; 1 less"
   },
   {
    "kind": "grade",
@@ -5901,7 +6054,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare numbers to 10"
   },
   {
    "kind": "grade",
@@ -5936,7 +6090,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count to 20"
   },
   {
    "kind": "grade",
@@ -5975,7 +6130,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "1 more, 1 less; compare numbers to 20"
   },
   {
    "kind": "grade",
@@ -6011,7 +6167,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "All about 20"
   },
   {
    "kind": "grade",
@@ -6049,7 +6206,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count to 50 and in tens"
   },
   {
    "kind": "grade",
@@ -6087,7 +6245,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count to 100; 1 more, 1 less"
   },
   {
    "kind": "grade",
@@ -6124,7 +6283,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers 11 to 19"
   },
   {
    "kind": "grade",
@@ -6159,7 +6319,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers 17, 18 and 19"
   },
   {
    "kind": "grade",
@@ -6197,7 +6358,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tens and ones; sort and count"
   },
   {
    "kind": "grade",
@@ -6234,7 +6396,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare length, height and weight"
   },
   {
    "kind": "grade",
@@ -6270,7 +6433,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure and compare mass"
   },
   {
    "kind": "grade",
@@ -6307,7 +6471,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure and compare capacity"
   },
   {
    "kind": "grade",
@@ -6342,7 +6507,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare capacity"
   },
   {
    "kind": "grade",
@@ -6379,7 +6545,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Position words"
   },
   {
    "kind": "grade",
@@ -6421,7 +6588,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "2D and 3D shapes; part-whole; number sentences"
   },
   {
    "kind": "grade",
@@ -6459,7 +6627,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Build and put together shapes"
   },
   {
    "kind": "grade",
@@ -6496,7 +6665,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number bonds to 10"
   },
   {
    "kind": "grade",
@@ -6532,7 +6702,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number bonds to 10; add together"
   },
   {
    "kind": "grade",
@@ -6567,7 +6738,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add more"
   },
   {
    "kind": "grade",
@@ -6603,7 +6775,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Addition problems; find a part"
   },
   {
    "kind": "grade",
@@ -6639,7 +6812,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Fact families; find a part"
   },
   {
    "kind": "grade",
@@ -6674,7 +6848,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Take away; add or subtract 1 or 2"
   },
   {
    "kind": "grade",
@@ -6717,7 +6892,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract within 5; count on and back"
   },
   {
    "kind": "grade",
@@ -6753,7 +6929,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers to 20; tens and ones"
   },
   {
    "kind": "grade",
@@ -6791,7 +6968,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Place value: break apart and write numbers to 100"
   },
   {
    "kind": "grade",
@@ -6829,7 +7007,8 @@
     "fail": 0,
     "warn": 1,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number lines to 100; compare objects"
   },
   {
    "kind": "grade",
@@ -6866,7 +7045,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number lines; compare and order to 100"
   },
   {
    "kind": "grade",
@@ -6902,7 +7082,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count to 120"
   },
   {
    "kind": "grade",
@@ -6942,7 +7123,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tens that make 100; add across a 10; 10 more, 10 less"
   },
   {
    "kind": "grade",
@@ -6978,7 +7160,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract tens"
   },
   {
    "kind": "grade",
@@ -7017,7 +7200,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "2D shapes: sides, vertices, draw and sort"
   },
   {
    "kind": "grade",
@@ -7056,7 +7240,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "3D shapes: faces, edges, vertices and sort"
   },
   {
    "kind": "grade",
@@ -7094,7 +7279,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Put shapes together; shape patterns"
   },
   {
    "kind": "grade",
@@ -7131,7 +7317,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equal and unequal parts"
   },
   {
    "kind": "grade",
@@ -7170,7 +7357,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Halves and quarters"
   },
   {
    "kind": "grade",
@@ -7206,7 +7394,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Unit fractions and three quarters"
   },
   {
    "kind": "grade",
@@ -7243,7 +7432,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure length with objects and cubes"
   },
   {
    "kind": "grade",
@@ -7287,7 +7477,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare and order lengths; o'clock and half past"
   },
   {
    "kind": "grade",
@@ -7326,7 +7517,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tally charts, tables and picture graphs"
   },
   {
    "kind": "grade",
@@ -7362,7 +7554,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number bonds to 10"
   },
   {
    "kind": "grade",
@@ -7403,7 +7596,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Fact families to 20; add and subtract 1s"
   },
   {
    "kind": "grade",
@@ -7443,7 +7637,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count on, count back and make 10"
   },
   {
    "kind": "grade",
@@ -7481,7 +7676,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add three numbers; subtract across 10"
   },
   {
    "kind": "grade",
@@ -7526,7 +7722,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare number sentences; word problems to 20"
   },
   {
    "kind": "grade",
@@ -7561,7 +7758,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers to 20; count to 100 by making tens"
   },
   {
    "kind": "grade",
@@ -7598,7 +7796,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tens and ones; numbers to 100"
   },
   {
    "kind": "grade",
@@ -7635,7 +7834,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Break apart numbers and number lines to 100"
   },
   {
    "kind": "grade",
@@ -7673,7 +7873,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number lines; compare and order to 100"
   },
   {
    "kind": "grade",
@@ -7708,7 +7909,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count to 120"
   },
   {
    "kind": "grade",
@@ -7746,7 +7948,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tens that make 100; add across a 10"
   },
   {
    "kind": "grade",
@@ -7784,7 +7987,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "10 more, 10 less; add and subtract tens"
   },
   {
    "kind": "grade",
@@ -7820,7 +8024,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Sides of 2D shapes"
   },
   {
    "kind": "grade",
@@ -7856,7 +8061,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Vertices of 2D shapes; draw and sort"
   },
   {
    "kind": "grade",
@@ -7895,7 +8101,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "3D shapes; put shapes together"
   },
   {
    "kind": "grade",
@@ -7932,7 +8139,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equal parts and halves"
   },
   {
    "kind": "grade",
@@ -7970,7 +8178,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Halves, quarters and unit fractions"
   },
   {
    "kind": "grade",
@@ -8005,7 +8214,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure length with objects"
   },
   {
    "kind": "grade",
@@ -8040,7 +8250,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure length with cubes"
   },
   {
    "kind": "grade",
@@ -8080,7 +8291,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare and order lengths; o'clock and half past"
   },
   {
    "kind": "grade",
@@ -8116,7 +8328,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tally charts"
   },
   {
    "kind": "grade",
@@ -8154,7 +8367,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tables, block diagrams and picture graphs"
   },
   {
    "kind": "grade",
@@ -8190,7 +8404,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number bonds to 10"
   },
   {
    "kind": "grade",
@@ -8231,7 +8446,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Fact families to 20; add and subtract 1s"
   },
   {
    "kind": "grade",
@@ -8271,7 +8487,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count on, count back and make 10"
   },
   {
    "kind": "grade",
@@ -8311,7 +8528,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add three numbers; subtract across 10"
   },
   {
    "kind": "grade",
@@ -8352,7 +8570,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Missing numbers; word problems to 20"
   },
   {
    "kind": "grade",
@@ -8385,7 +8604,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number words to 100"
   },
   {
    "kind": "grade",
@@ -8422,7 +8642,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number lines, compare and order to 100"
   },
   {
    "kind": "grade",
@@ -8455,7 +8676,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count to 120"
   },
   {
    "kind": "grade",
@@ -8491,7 +8713,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tens that make 100"
   },
   {
    "kind": "grade",
@@ -8531,7 +8754,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add across a 10; add and subtract tens"
   },
   {
    "kind": "grade",
@@ -8568,7 +8792,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Sides and vertices of 2D shapes"
   },
   {
    "kind": "grade",
@@ -8604,7 +8829,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Draw 2D shapes"
   },
   {
    "kind": "grade",
@@ -8640,7 +8866,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Sort 2D shapes; faces of 3D shapes"
   },
   {
    "kind": "grade",
@@ -8676,7 +8903,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Put shapes together to make new shapes"
   },
   {
    "kind": "grade",
@@ -8711,7 +8939,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Parts and wholes"
   },
   {
    "kind": "grade",
@@ -8747,7 +8976,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equal parts and halves"
   },
   {
    "kind": "grade",
@@ -8784,7 +9014,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Halves and quarters"
   },
   {
    "kind": "grade",
@@ -8818,7 +9049,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Unit fractions"
   },
   {
    "kind": "grade",
@@ -8852,7 +9084,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure length with objects"
   },
   {
    "kind": "grade",
@@ -8891,7 +9124,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure, compare and order lengths"
   },
   {
    "kind": "grade",
@@ -8928,7 +9162,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Time: o'clock and half past"
   },
   {
    "kind": "grade",
@@ -8963,7 +9198,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tally charts"
   },
   {
    "kind": "grade",
@@ -8999,7 +9235,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Block diagrams and picture graphs"
   },
   {
    "kind": "grade",
@@ -9035,7 +9272,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number bonds to 10"
   },
   {
    "kind": "grade",
@@ -9073,7 +9311,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Fact families to 20; add and subtract 1s"
   },
   {
    "kind": "grade",
@@ -9110,7 +9349,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count on, make 10, subtract across 10"
   },
   {
    "kind": "grade",
@@ -9152,7 +9392,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare number sentences; word problems to 20"
   },
   {
    "kind": "grade",
@@ -9188,7 +9429,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers to 100; hundreds"
   },
   {
    "kind": "grade",
@@ -9227,7 +9469,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Show, break apart and write numbers to 1,000"
   },
   {
    "kind": "grade",
@@ -9268,7 +9511,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare and order to 1,000; count in steps"
   },
   {
    "kind": "grade",
@@ -9306,7 +9550,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract 1s and 10s"
   },
   {
    "kind": "grade",
@@ -9345,7 +9590,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract 100s; add across a 10 or 100"
   },
   {
    "kind": "grade",
@@ -9386,7 +9632,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract across a 10 or 100; add and subtract"
   },
   {
    "kind": "grade",
@@ -9425,7 +9672,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract across a 10 or 100"
   },
   {
    "kind": "grade",
@@ -9463,7 +9711,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract to 1,000; estimate and check"
   },
   {
    "kind": "grade",
@@ -9500,7 +9749,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Choose a method; add up to four numbers"
   },
   {
    "kind": "grade",
@@ -9537,7 +9787,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number lines to 100 and 1,000"
   },
   {
    "kind": "grade",
@@ -9572,7 +9823,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Estimate on a number line to 1,000"
   },
   {
    "kind": "grade",
@@ -9613,7 +9865,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract on a number line; measure in m, cm and mm"
   },
   {
    "kind": "grade",
@@ -9651,7 +9904,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Units of length; compare and add lengths"
   },
   {
    "kind": "grade",
@@ -9688,7 +9942,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract lengths"
   },
   {
    "kind": "grade",
@@ -9729,7 +9984,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Inches and feet; compare units; measure objects"
   },
   {
    "kind": "grade",
@@ -9766,7 +10022,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Line plots; “longer by” and “shorter by” problems"
   },
   {
    "kind": "grade",
@@ -9803,7 +10060,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count and convert riyals and dirhams"
   },
   {
    "kind": "grade",
@@ -9839,7 +10097,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract money; find change"
   },
   {
    "kind": "grade",
@@ -9877,7 +10136,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tell time to 5 minutes; a.m. and p.m.; days and months"
   },
   {
    "kind": "grade",
@@ -9914,7 +10174,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Days and hours; a.m. and p.m.; units of time"
   },
   {
    "kind": "grade",
@@ -9949,7 +10210,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure and draw lines"
   },
   {
    "kind": "grade",
@@ -9987,7 +10249,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Picture graphs and bar charts"
   },
   {
    "kind": "grade",
@@ -10025,7 +10288,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Collect data; two-way tables; rows and columns"
   },
   {
    "kind": "grade",
@@ -10060,7 +10324,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "The whole in fractions"
   },
   {
    "kind": "grade",
@@ -10097,7 +10362,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "2D and 3D shapes"
   },
   {
    "kind": "grade",
@@ -10135,7 +10401,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make 3D shapes; draw polygons"
   },
   {
    "kind": "grade",
@@ -10172,7 +10439,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number bonds to 10; equal groups"
   },
   {
    "kind": "grade",
@@ -10211,7 +10479,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equal groups, arrays, odd and even"
   },
   {
    "kind": "grade",
@@ -10246,7 +10515,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "One-step word problems"
   },
   {
    "kind": "grade",
@@ -10280,7 +10550,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Two-step word problems"
   },
   {
    "kind": "grade",
@@ -10315,7 +10586,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Show and break apart numbers to 100"
   },
   {
    "kind": "grade",
@@ -10354,7 +10626,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Hundreds; break apart and write numbers to 1,000"
   },
   {
    "kind": "grade",
@@ -10394,7 +10667,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare numbers to 1,000; count in 2s, 5s and 10s"
   },
   {
    "kind": "grade",
@@ -10430,7 +10704,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number lines to 1,000"
   },
   {
    "kind": "grade",
@@ -10469,7 +10744,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract 1s and 10s"
   },
   {
    "kind": "grade",
@@ -10509,7 +10785,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract 100s; add and subtract across a 10"
   },
   {
    "kind": "grade",
@@ -10550,7 +10827,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract; add across a 10"
   },
   {
    "kind": "grade",
@@ -10589,7 +10867,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract 2-digit and 3-digit numbers"
   },
   {
    "kind": "grade",
@@ -10627,7 +10906,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Estimate, check, and add up to four numbers"
   },
   {
    "kind": "grade",
@@ -10661,7 +10941,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract on a number line to 100"
   },
   {
    "kind": "grade",
@@ -10700,7 +10981,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Meters, centimeters and millimeters"
   },
   {
    "kind": "grade",
@@ -10737,7 +11019,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare and add lengths"
   },
   {
    "kind": "grade",
@@ -10774,7 +11057,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract lengths; inches and feet"
   },
   {
    "kind": "grade",
@@ -10817,7 +11101,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare units; measure and make a line plot"
   },
   {
    "kind": "grade",
@@ -10854,7 +11139,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "“Longer by” and “shorter by” problems"
   },
   {
    "kind": "grade",
@@ -10890,7 +11176,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count money: riyals and dirhams"
   },
   {
    "kind": "grade",
@@ -10926,7 +11213,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Convert, add and subtract money"
   },
   {
    "kind": "grade",
@@ -10960,7 +11248,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Find change"
   },
   {
    "kind": "grade",
@@ -10998,7 +11287,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tell time to 5 minutes; a.m. and p.m.; days and months"
   },
   {
    "kind": "grade",
@@ -11032,7 +11322,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Years, months and days"
   },
   {
    "kind": "grade",
@@ -11067,7 +11358,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Read picture graphs"
   },
   {
    "kind": "grade",
@@ -11103,7 +11395,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Picture graphs and bar charts"
   },
   {
    "kind": "grade",
@@ -11139,7 +11432,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Draw bar charts; rows and columns"
   },
   {
    "kind": "grade",
@@ -11174,7 +11468,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "The whole in fractions"
   },
   {
    "kind": "grade",
@@ -11213,7 +11508,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "2D and 3D shapes"
   },
   {
    "kind": "grade",
@@ -11250,7 +11546,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number bonds to 10; equal groups"
   },
   {
    "kind": "grade",
@@ -11287,7 +11584,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equal groups and arrays"
   },
   {
    "kind": "grade",
@@ -11324,7 +11622,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Odd and even; one-step word problems"
   },
   {
    "kind": "grade",
@@ -11359,7 +11658,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Two-step word problems"
   },
   {
    "kind": "grade",
@@ -11392,7 +11692,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Show numbers to 100"
   },
   {
    "kind": "grade",
@@ -11430,7 +11731,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Hundreds; read and write numbers to 1,000"
   },
   {
    "kind": "grade",
@@ -11468,7 +11770,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Break apart and compare numbers to 1,000"
   },
   {
    "kind": "grade",
@@ -11507,7 +11810,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count in 2s, 5s and 10s; number lines to 1,000"
   },
   {
    "kind": "grade",
@@ -11546,7 +11850,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract 1s and 10s"
   },
   {
    "kind": "grade",
@@ -11585,7 +11890,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract 100s; add and subtract across a 10"
   },
   {
    "kind": "grade",
@@ -11621,7 +11927,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add across a 10; subtract with no exchange"
   },
   {
    "kind": "grade",
@@ -11660,7 +11967,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add up to four numbers; meters and centimeters"
   },
   {
    "kind": "grade",
@@ -11695,7 +12003,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract on a number line to 100"
   },
   {
    "kind": "grade",
@@ -11732,7 +12041,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure in millimeters"
   },
   {
    "kind": "grade",
@@ -11770,7 +12080,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare and add lengths"
   },
   {
    "kind": "grade",
@@ -11809,7 +12120,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Inches and feet; subtract lengths; compare units"
   },
   {
    "kind": "grade",
@@ -11847,7 +12159,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure objects and fill in a table"
   },
   {
    "kind": "grade",
@@ -11883,7 +12196,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Line plots; “longer by” problems"
   },
   {
    "kind": "grade",
@@ -11918,7 +12232,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "“Shorter by” problems"
   },
   {
    "kind": "grade",
@@ -11954,7 +12269,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count money: riyals and dirhams"
   },
   {
    "kind": "grade",
@@ -11991,7 +12307,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Convert, add and subtract money"
   },
   {
    "kind": "grade",
@@ -12025,7 +12342,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Find change"
   },
   {
    "kind": "grade",
@@ -12060,7 +12378,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tell time to 5 minutes"
   },
   {
    "kind": "grade",
@@ -12096,7 +12415,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Digital clocks, a.m. and p.m., days and months"
   },
   {
    "kind": "grade",
@@ -12130,7 +12450,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Years, months and days"
   },
   {
    "kind": "grade",
@@ -12168,7 +12489,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Picture graphs and bar charts; rows and columns"
   },
   {
    "kind": "grade",
@@ -12203,7 +12525,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "The whole in fractions"
   },
   {
    "kind": "grade",
@@ -12241,7 +12564,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "2D and 3D shapes"
   },
   {
    "kind": "grade",
@@ -12276,7 +12600,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Use number bonds to 10"
   },
   {
    "kind": "grade",
@@ -12311,7 +12636,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equal groups"
   },
   {
    "kind": "grade",
@@ -12347,7 +12673,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equal groups and arrays"
   },
   {
    "kind": "grade",
@@ -12382,7 +12709,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Odd and even numbers"
   },
   {
    "kind": "grade",
@@ -12418,7 +12746,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "One-step and two-step word problems"
   },
   {
    "kind": "grade",
@@ -12453,7 +12782,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Round to the nearest 10 and 100"
   },
   {
    "kind": "grade",
@@ -12488,7 +12818,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add 3-digit numbers with exchanges"
   },
   {
    "kind": "grade",
@@ -12525,7 +12856,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract 3-digit numbers; word problems to 1,000"
   },
   {
    "kind": "grade",
@@ -12562,7 +12894,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Estimate with money; multiply by 10"
   },
   {
    "kind": "grade",
@@ -12597,7 +12930,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equal groups and the × symbol"
   },
   {
    "kind": "grade",
@@ -12638,7 +12972,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Grouping and sharing; 5 and 10 times tables"
   },
   {
    "kind": "grade",
@@ -12681,7 +13016,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide by 5; 2, 4 and 8 times tables"
   },
   {
    "kind": "grade",
@@ -12720,7 +13056,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide by 4 and 8; 3 times table"
   },
   {
    "kind": "grade",
@@ -12762,7 +13099,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "3, 6 and 9 times tables"
   },
   {
    "kind": "grade",
@@ -12799,7 +13137,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "7 times table; multiply three numbers"
   },
   {
    "kind": "grade",
@@ -12838,7 +13177,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply by 1 and 0; multiply and divide problems"
   },
   {
    "kind": "grade",
@@ -12879,7 +13219,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Factor pairs; ways to multiply; matching problems"
   },
   {
    "kind": "grade",
@@ -12915,7 +13256,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide a 2-digit number by a 1-digit number"
   },
   {
    "kind": "grade",
@@ -12953,7 +13295,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Problems with money; multiplication table patterns"
   },
   {
    "kind": "grade",
@@ -12991,7 +13334,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Input-output rules; multiply rules; two-step problems"
   },
   {
    "kind": "grade",
@@ -13026,7 +13370,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Unit fractions and denominators"
   },
   {
    "kind": "grade",
@@ -13065,7 +13410,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Fractions on a number line; compare unit fractions"
   },
   {
    "kind": "grade",
@@ -13108,7 +13454,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare fractions; improper and equivalent fractions"
   },
   {
    "kind": "grade",
@@ -13147,7 +13494,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Area: count squares, make shapes and compare"
   },
   {
    "kind": "grade",
@@ -13188,7 +13536,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Area by multiplying; what is perimeter?"
   },
   {
    "kind": "grade",
@@ -13228,7 +13577,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Perimeter of rectangles and rectilinear shapes"
   },
   {
    "kind": "grade",
@@ -13267,7 +13617,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Perimeter of polygons; mass and capacity"
   },
   {
    "kind": "grade",
@@ -13302,7 +13653,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure and estimate mass and liquid volume"
   },
   {
    "kind": "grade",
@@ -13340,7 +13692,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Problems with mass and volume; inches and line plots"
   },
   {
    "kind": "grade",
@@ -13379,7 +13732,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Years to days; tell time to the minute"
   },
   {
    "kind": "grade",
@@ -13415,7 +13769,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Start and end times; 24-hour clock"
   },
   {
    "kind": "grade",
@@ -13452,7 +13807,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Time problems; draw bar charts"
   },
   {
    "kind": "grade",
@@ -13491,7 +13847,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Picture graphs and scaled bar graphs"
   },
   {
    "kind": "grade",
@@ -13528,7 +13885,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equal areas in shapes; polygons"
   },
   {
    "kind": "grade",
@@ -13564,7 +13922,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Triangles and quadrilaterals"
   },
   {
    "kind": "grade",
@@ -13598,7 +13957,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Round to the nearest 10 and 100"
   },
   {
    "kind": "grade",
@@ -13633,7 +13993,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add 3-digit numbers with one exchange"
   },
   {
    "kind": "grade",
@@ -13671,7 +14032,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply by 10; add and subtract word problems"
   },
   {
    "kind": "grade",
@@ -13706,7 +14068,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equal groups"
   },
   {
    "kind": "grade",
@@ -13743,7 +14106,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "The × symbol; divide by grouping and sharing"
   },
   {
    "kind": "grade",
@@ -13782,7 +14146,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "5, 10 and 8 times tables; divide by 5"
   },
   {
    "kind": "grade",
@@ -13821,7 +14186,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "2, 4 and 8 times tables; multiples of 3"
   },
   {
    "kind": "grade",
@@ -13861,7 +14227,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "3 and 6 times tables; multiply and divide by 9"
   },
   {
    "kind": "grade",
@@ -13900,7 +14267,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "3, 6 and 9 times tables; multiply and divide by 7"
   },
   {
    "kind": "grade",
@@ -13935,7 +14303,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "7 times table"
   },
   {
    "kind": "grade",
@@ -13973,7 +14342,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Factor pairs; multiply and divide word problems"
   },
   {
    "kind": "grade",
@@ -14009,7 +14379,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "How many ways? (matching problems)"
   },
   {
    "kind": "grade",
@@ -14046,7 +14417,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide a 2-digit number; problems with money"
   },
   {
    "kind": "grade",
@@ -14084,7 +14456,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Table patterns; input-output rules"
   },
   {
    "kind": "grade",
@@ -14122,7 +14495,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply rules; two-step word problems"
   },
   {
    "kind": "grade",
@@ -14162,7 +14536,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Parts of a fraction; compare; improper fractions"
   },
   {
    "kind": "grade",
@@ -14202,7 +14577,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equivalent fractions"
   },
   {
    "kind": "grade",
@@ -14241,7 +14617,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Area: count squares and make shapes"
   },
   {
    "kind": "grade",
@@ -14278,7 +14655,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare areas; perimeter on a grid"
   },
   {
    "kind": "grade",
@@ -14319,7 +14697,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Area by multiplying; perimeter of rectangles"
   },
   {
    "kind": "grade",
@@ -14359,7 +14738,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Perimeter; mass and liquid volume"
   },
   {
    "kind": "grade",
@@ -14394,7 +14774,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Liters and milliliters"
   },
   {
    "kind": "grade",
@@ -14432,7 +14813,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure in inches and line plots; years to days"
   },
   {
    "kind": "grade",
@@ -14471,7 +14853,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tell time to the minute; start and end times"
   },
   {
    "kind": "grade",
@@ -14505,7 +14888,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "24-hour clock"
   },
   {
    "kind": "grade",
@@ -14541,7 +14925,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Read and draw scaled graphs"
   },
   {
    "kind": "grade",
@@ -14575,7 +14960,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare, add and subtract with graphs"
   },
   {
    "kind": "grade",
@@ -14611,7 +14997,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Polygons and triangles"
   },
   {
    "kind": "grade",
@@ -14646,7 +15033,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Split shapes into equal areas"
   },
   {
    "kind": "grade",
@@ -14680,7 +15068,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Quadrilaterals"
   },
   {
    "kind": "grade",
@@ -14714,7 +15103,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add 3-digit numbers with one exchange"
   },
   {
    "kind": "grade",
@@ -14748,7 +15138,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply by 10"
   },
   {
    "kind": "grade",
@@ -14784,7 +15175,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply by 10; add and subtract word problems"
   },
   {
    "kind": "grade",
@@ -14819,7 +15211,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equal groups"
   },
   {
    "kind": "grade",
@@ -14854,7 +15247,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide by grouping"
   },
   {
    "kind": "grade",
@@ -14891,7 +15285,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide by sharing; 5 and 10 times tables"
   },
   {
    "kind": "grade",
@@ -14931,7 +15326,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "2, 4 and 8 times tables"
   },
   {
    "kind": "grade",
@@ -14969,7 +15365,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "3 times table; multiply and divide by 6"
   },
   {
    "kind": "grade",
@@ -15006,7 +15403,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "6 and 9 times tables"
   },
   {
    "kind": "grade",
@@ -15044,7 +15442,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "9 and 7 times tables"
   },
   {
    "kind": "grade",
@@ -15079,7 +15478,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply and divide word problems"
   },
   {
    "kind": "grade",
@@ -15116,7 +15516,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Factor pairs; divide a 2-digit number"
   },
   {
    "kind": "grade",
@@ -15152,7 +15553,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Problems with money"
   },
   {
    "kind": "grade",
@@ -15189,7 +15591,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Table patterns; input-output rules"
   },
   {
    "kind": "grade",
@@ -15229,7 +15632,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Parts of a fraction; multiply rules; two-step problems"
   },
   {
    "kind": "grade",
@@ -15273,7 +15677,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare fractions; improper and equivalent fractions"
   },
   {
    "kind": "grade",
@@ -15309,7 +15714,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equivalent fraction families"
   },
   {
    "kind": "grade",
@@ -15347,7 +15753,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Area: count squares"
   },
   {
    "kind": "grade",
@@ -15384,7 +15791,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare areas; what is perimeter?"
   },
   {
    "kind": "grade",
@@ -15424,7 +15832,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Area by multiplying; perimeter on a grid"
   },
   {
    "kind": "grade",
@@ -15463,7 +15872,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Perimeter of rectangles; mass and liquid volume"
   },
   {
    "kind": "grade",
@@ -15498,7 +15908,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure to half and quarter inches"
   },
   {
    "kind": "grade",
@@ -15534,7 +15945,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Line plots in inches; years, months, weeks and days"
   },
   {
    "kind": "grade",
@@ -15573,7 +15985,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tell time to the minute; analog and digital"
   },
   {
    "kind": "grade",
@@ -15609,7 +16022,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Start and end times; 24-hour clock"
   },
   {
    "kind": "grade",
@@ -15645,7 +16059,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Read and draw scaled graphs"
   },
   {
    "kind": "grade",
@@ -15679,7 +16094,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Polygons"
   },
   {
    "kind": "grade",
@@ -15714,7 +16130,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Split shapes into equal areas"
   },
   {
    "kind": "grade",
@@ -15749,7 +16166,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Triangles and quadrilaterals"
   },
   {
    "kind": "grade",
@@ -15785,7 +16203,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers to 100,000"
   },
   {
    "kind": "grade",
@@ -15824,7 +16243,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers to 1,000,000; powers of 10"
   },
   {
    "kind": "grade",
@@ -15862,7 +16282,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare and order to 1,000,000; round to 100,000"
   },
   {
    "kind": "grade",
@@ -15900,7 +16321,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Round to 1,000,000; 10 times and one tenth"
   },
   {
    "kind": "grade",
@@ -15937,7 +16359,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Mental math; add large numbers"
   },
   {
    "kind": "grade",
@@ -15979,7 +16402,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract large numbers; check; multiply by 10, 100, 1,000"
   },
   {
    "kind": "grade",
@@ -16016,7 +16440,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide by 10, 100 and 1,000; compare calculations"
   },
   {
    "kind": "grade",
@@ -16055,7 +16480,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply by 1-digit and 2-digit numbers"
   },
   {
    "kind": "grade",
@@ -16095,7 +16521,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide by a 1-digit number"
   },
   {
    "kind": "grade",
@@ -16131,7 +16558,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide with remainders"
   },
   {
    "kind": "grade",
@@ -16168,7 +16596,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equivalent fractions"
   },
   {
    "kind": "grade",
@@ -16207,7 +16636,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Mixed numbers; compare and order fractions"
   },
   {
    "kind": "grade",
@@ -16247,7 +16677,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare, add and subtract fractions"
   },
   {
    "kind": "grade",
@@ -16286,7 +16717,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract fractions; add mixed numbers"
   },
   {
    "kind": "grade",
@@ -16325,7 +16757,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract mixed numbers; add tenths and hundredths"
   },
   {
    "kind": "grade",
@@ -16361,7 +16794,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply fractions by whole numbers"
   },
   {
    "kind": "grade",
@@ -16398,7 +16832,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Fractions of an amount"
   },
   {
    "kind": "grade",
@@ -16438,7 +16873,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tenths as fractions and decimals"
   },
   {
    "kind": "grade",
@@ -16477,7 +16913,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Hundredths and decimals to 2 places"
   },
   {
    "kind": "grade",
@@ -16516,7 +16953,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Fractions as decimals; compare decimals"
   },
   {
    "kind": "grade",
@@ -16551,7 +16989,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Order decimals"
   },
   {
    "kind": "grade",
@@ -16590,7 +17029,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Lines and rays; types of angles; parallel lines"
   },
   {
    "kind": "grade",
@@ -16628,7 +17068,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Polygons, sorting shapes and symmetry"
   },
   {
    "kind": "grade",
@@ -16665,7 +17106,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Lengths and angles in shapes"
   },
   {
    "kind": "grade",
@@ -16704,7 +17146,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Money as decimals; angles as turns"
   },
   {
    "kind": "grade",
@@ -16745,7 +17188,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure and estimate angles"
   },
   {
    "kind": "grade",
@@ -16780,7 +17224,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Angles on a straight line"
   },
   {
    "kind": "grade",
@@ -16816,7 +17261,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Perimeter and area"
   },
   {
    "kind": "grade",
@@ -16855,7 +17301,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Schedules; missing angles; line plots with fractions"
   },
   {
    "kind": "grade",
@@ -16893,7 +17340,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Convert metric and time units"
   },
   {
    "kind": "grade",
@@ -16932,7 +17380,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Customary units; measurement problems; schedules"
   },
   {
    "kind": "grade",
@@ -16966,7 +17415,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Metric measures"
   },
   {
    "kind": "grade",
@@ -17003,7 +17453,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Factors and prime numbers"
   },
   {
    "kind": "grade",
@@ -17043,7 +17494,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiples; times as many; missing numbers"
   },
   {
    "kind": "grade",
@@ -17084,7 +17536,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply and divide problems; tables"
   },
   {
    "kind": "grade",
@@ -17123,7 +17576,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number and shape patterns; problems with remainders"
   },
   {
    "kind": "grade",
@@ -17158,7 +17612,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Estimate area"
   },
   {
    "kind": "grade",
@@ -17193,7 +17648,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers to 10,000"
   },
   {
    "kind": "grade",
@@ -17232,7 +17688,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers to 1,000,000; powers of 10"
   },
   {
    "kind": "grade",
@@ -17269,7 +17726,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Break apart and compare numbers to 1,000,000"
   },
   {
    "kind": "grade",
@@ -17307,7 +17765,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Round to 1,000,000; 10 times and one tenth"
   },
   {
    "kind": "grade",
@@ -17343,7 +17802,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply and divide tens and hundreds"
   },
   {
    "kind": "grade",
@@ -17380,7 +17840,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Mental math; add and subtract large numbers"
   },
   {
    "kind": "grade",
@@ -17419,7 +17880,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Check answers; multi-step add and subtract problems"
   },
   {
    "kind": "grade",
@@ -17456,7 +17918,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide with an area model; multiply 2-digit numbers"
   },
   {
    "kind": "grade",
@@ -17492,7 +17955,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide with remainders"
   },
   {
    "kind": "grade",
@@ -17529,7 +17993,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equivalent fractions"
   },
   {
    "kind": "grade",
@@ -17565,7 +18030,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Improper fractions and mixed numbers"
   },
   {
    "kind": "grade",
@@ -17602,7 +18068,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare and order fractions"
   },
   {
    "kind": "grade",
@@ -17641,7 +18108,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add, subtract and break apart fractions"
   },
   {
    "kind": "grade",
@@ -17678,7 +18146,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add fractions"
   },
   {
    "kind": "grade",
@@ -17714,7 +18183,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract fractions; add mixed numbers"
   },
   {
    "kind": "grade",
@@ -17750,7 +18220,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract mixed numbers"
   },
   {
    "kind": "grade",
@@ -17787,7 +18258,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply a unit fraction; add tenths and hundredths"
   },
   {
    "kind": "grade",
@@ -17823,7 +18295,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tenths and hundredths"
   },
   {
    "kind": "grade",
@@ -17859,7 +18332,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Decimals to 2 places; fractions as decimals"
   },
   {
    "kind": "grade",
@@ -17895,7 +18369,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Fractions as decimals; compare decimals"
   },
   {
    "kind": "grade",
@@ -17932,7 +18407,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Types of angles; draw lines and angles"
   },
   {
    "kind": "grade",
@@ -17967,7 +18443,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Lines and rays; parallel and perpendicular"
   },
   {
    "kind": "grade",
@@ -18005,7 +18482,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Polygons, sorting shapes and symmetry"
   },
   {
    "kind": "grade",
@@ -18041,7 +18519,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Lengths and angles in shapes"
   },
   {
    "kind": "grade",
@@ -18081,7 +18560,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Money as decimals; angles as turns"
   },
   {
    "kind": "grade",
@@ -18122,7 +18602,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure angles; perimeter of rectangles"
   },
   {
    "kind": "grade",
@@ -18159,7 +18640,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Area of rectangles; angles around a point"
   },
   {
    "kind": "grade",
@@ -18194,7 +18676,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Read schedules"
   },
   {
    "kind": "grade",
@@ -18231,7 +18714,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Missing angles; line plots with fractions"
   },
   {
    "kind": "grade",
@@ -18268,7 +18752,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Convert metric units"
   },
   {
    "kind": "grade",
@@ -18306,7 +18791,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Convert time and customary units"
   },
   {
    "kind": "grade",
@@ -18341,7 +18827,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measurement problems; schedules"
   },
   {
    "kind": "grade",
@@ -18377,7 +18864,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Factors"
   },
   {
    "kind": "grade",
@@ -18417,7 +18905,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Primes and multiples; times as many"
   },
   {
    "kind": "grade",
@@ -18456,7 +18945,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply and divide problems; “how many times as many?”"
   },
   {
    "kind": "grade",
@@ -18492,7 +18982,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Patterns in shapes and digits"
   },
   {
    "kind": "grade",
@@ -18528,7 +19019,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number patterns; problems with remainders"
   },
   {
    "kind": "grade",
@@ -18562,7 +19054,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Thousands"
   },
   {
    "kind": "grade",
@@ -18598,7 +19091,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers to 1,000,000"
   },
   {
    "kind": "grade",
@@ -18634,7 +19128,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Powers of 10; more and less; break apart numbers"
   },
   {
    "kind": "grade",
@@ -18670,7 +19165,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number lines to 1,000,000; compare to 100,000"
   },
   {
    "kind": "grade",
@@ -18705,7 +19201,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare to 1,000,000; 10 times and one tenth"
   },
   {
    "kind": "grade",
@@ -18743,7 +19240,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Round to 1,000,000; multiply and divide tens"
   },
   {
    "kind": "grade",
@@ -18780,7 +19278,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Mental math; add large numbers"
   },
   {
    "kind": "grade",
@@ -18815,7 +19314,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide with an area model"
   },
   {
    "kind": "grade",
@@ -18852,7 +19352,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply 2-digit numbers; divide with remainders"
   },
   {
    "kind": "grade",
@@ -18889,7 +19390,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Find equivalent fractions"
   },
   {
    "kind": "grade",
@@ -18923,7 +19425,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Spot equivalent fractions"
   },
   {
    "kind": "grade",
@@ -18958,7 +19461,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Improper fractions to mixed numbers"
   },
   {
    "kind": "grade",
@@ -18997,7 +19501,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Mixed numbers; compare and break apart fractions"
   },
   {
    "kind": "grade",
@@ -19033,7 +19538,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Order, add and subtract fractions"
   },
   {
    "kind": "grade",
@@ -19070,7 +19576,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract fractions"
   },
   {
    "kind": "grade",
@@ -19107,7 +19614,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply a unit fraction; add tenths and hundredths"
   },
   {
    "kind": "grade",
@@ -19142,7 +19650,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tenths on a number line"
   },
   {
    "kind": "grade",
@@ -19179,7 +19688,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Hundredths and decimals to 2 places"
   },
   {
    "kind": "grade",
@@ -19216,7 +19726,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tenths and hundredths as fractions and decimals"
   },
   {
    "kind": "grade",
@@ -19253,7 +19764,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Fractions as decimals; compare decimals"
   },
   {
    "kind": "grade",
@@ -19287,7 +19799,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Types of angles"
   },
   {
    "kind": "grade",
@@ -19322,7 +19835,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Points, lines, line segments and rays"
   },
   {
    "kind": "grade",
@@ -19361,7 +19875,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Draw angles; parallel and perpendicular; polygons"
   },
   {
    "kind": "grade",
@@ -19396,7 +19911,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Lines of symmetry"
   },
   {
    "kind": "grade",
@@ -19432,7 +19948,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Lengths and angles in shapes"
   },
   {
    "kind": "grade",
@@ -19473,7 +19990,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Money as decimals; angles and degrees"
   },
   {
    "kind": "grade",
@@ -19509,7 +20027,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Perimeter of rectangles"
   },
   {
    "kind": "grade",
@@ -19546,7 +20065,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Line plots with fractions; kilograms and kilometers"
   },
   {
    "kind": "grade",
@@ -19586,7 +20106,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Area of rectangles; convert length and capacity"
   },
   {
    "kind": "grade",
@@ -19624,7 +20145,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Feet, pounds and time units; measurement problems"
   },
   {
    "kind": "grade",
@@ -19659,7 +20181,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add angles to find a missing angle"
   },
   {
    "kind": "grade",
@@ -19695,7 +20218,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Read schedules"
   },
   {
    "kind": "grade",
@@ -19731,7 +20255,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Factors and prime numbers"
   },
   {
    "kind": "grade",
@@ -19770,7 +20295,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply and divide problems; times as many"
   },
   {
    "kind": "grade",
@@ -19807,7 +20333,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Read tables; “how many times as many?”"
   },
   {
    "kind": "grade",
@@ -19845,7 +20372,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number and shape patterns"
   },
   {
    "kind": "grade",
@@ -19880,7 +20408,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multi-step problems with remainders"
   },
   {
    "kind": "grade",
@@ -19916,7 +20445,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers to 10,000,000"
   },
   {
    "kind": "grade",
@@ -19952,7 +20482,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Powers of 10; number lines to 10,000,000"
   },
   {
    "kind": "grade",
@@ -19992,7 +20523,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply by 1-digit and 2-digit numbers; short division"
   },
   {
    "kind": "grade",
@@ -20030,7 +20562,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Long division, and dividing by 2-digit numbers"
   },
   {
    "kind": "grade",
@@ -20071,7 +20604,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Division problems; × and ÷ by 10, 100 and 1,000"
   },
   {
    "kind": "grade",
@@ -20108,7 +20642,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Decimal place value"
   },
   {
    "kind": "grade",
@@ -20150,7 +20685,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Read, compare, round and add decimals"
   },
   {
    "kind": "grade",
@@ -20191,7 +20727,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add, subtract and multiply decimals"
   },
   {
    "kind": "grade",
@@ -20227,7 +20764,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide decimals"
   },
   {
    "kind": "grade",
@@ -20267,7 +20805,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract fractions and mixed numbers"
   },
   {
    "kind": "grade",
@@ -20301,7 +20840,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply fractions by whole numbers"
   },
   {
    "kind": "grade",
@@ -20341,7 +20881,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply fractions; scaling; area"
   },
   {
    "kind": "grade",
@@ -20382,7 +20923,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide a fraction; fraction of an amount"
   },
   {
    "kind": "grade",
@@ -20421,7 +20963,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide by a unit fraction; fractions and decimals"
   },
   {
    "kind": "grade",
@@ -20456,7 +20999,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add or multiply?"
   },
   {
    "kind": "grade",
@@ -20495,7 +21039,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Metric measures"
   },
   {
    "kind": "grade",
@@ -20532,7 +21077,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Convert customary units"
   },
   {
    "kind": "grade",
@@ -20572,7 +21118,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Volume of rectangular prisms"
   },
   {
    "kind": "grade",
@@ -20611,7 +21158,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Volume of joined solids; fraction line plots"
   },
   {
    "kind": "grade",
@@ -20650,7 +21198,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Read and plot coordinates"
   },
   {
    "kind": "grade",
@@ -20687,7 +21236,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Problems with coordinates"
   },
   {
    "kind": "grade",
@@ -20723,7 +21273,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Line graphs"
   },
   {
    "kind": "grade",
@@ -20763,7 +21314,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Sort 2D shapes; mental math and estimating"
   },
   {
    "kind": "grade",
@@ -20806,7 +21358,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Expressions and function machines"
   },
   {
    "kind": "grade",
@@ -20844,7 +21397,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number patterns, ordered pairs and integers"
   },
   {
    "kind": "grade",
@@ -20885,7 +21439,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Round integers"
   },
   {
    "kind": "grade",
@@ -20923,7 +21478,8 @@
     "fail": 0,
     "warn": 1,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract decimals"
   },
   {
    "kind": "grade",
@@ -20961,7 +21517,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract decimals; decimal patterns"
   },
   {
    "kind": "grade",
@@ -20997,7 +21554,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply and divide decimals: missing numbers"
   },
   {
    "kind": "grade",
@@ -21038,7 +21596,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Mixed review and problem solving"
   },
   {
    "kind": "grade",
@@ -21073,7 +21632,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers to 10,000,000"
   },
   {
    "kind": "grade",
@@ -21110,7 +21670,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Read, write and place numbers to 10,000,000"
   },
   {
    "kind": "grade",
@@ -21147,7 +21708,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply by 2-digit numbers"
   },
   {
    "kind": "grade",
@@ -21184,7 +21746,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Short division, and dividing by 2-digit numbers"
   },
   {
    "kind": "grade",
@@ -21221,7 +21784,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Long division"
   },
   {
    "kind": "grade",
@@ -21258,7 +21822,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Use known facts; compare digit values"
   },
   {
    "kind": "grade",
@@ -21297,7 +21862,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Read, write and compare decimals to thousandths"
   },
   {
    "kind": "grade",
@@ -21337,7 +21903,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Round, add and subtract decimals; powers of 10"
   },
   {
    "kind": "grade",
@@ -21372,7 +21939,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add, subtract and multiply decimals"
   },
   {
    "kind": "grade",
@@ -21407,7 +21975,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide by a decimal"
   },
   {
    "kind": "grade",
@@ -21445,7 +22014,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract fractions and mixed numbers"
   },
   {
    "kind": "grade",
@@ -21483,7 +22053,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply fractions by whole numbers; scaling"
   },
   {
    "kind": "grade",
@@ -21524,7 +22095,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply fractions; area; divide a fraction"
   },
   {
    "kind": "grade",
@@ -21566,7 +22138,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Fraction of an amount; fractions, decimals and division"
   },
   {
    "kind": "grade",
@@ -21604,7 +22177,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Metric measures"
   },
   {
    "kind": "grade",
@@ -21640,7 +22214,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Cubic centimeters"
   },
   {
    "kind": "grade",
@@ -21676,7 +22251,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Convert customary units"
   },
   {
    "kind": "grade",
@@ -21719,7 +22295,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Volume of prisms and joined solids"
   },
   {
    "kind": "grade",
@@ -21753,7 +22330,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Fraction line plots"
   },
   {
    "kind": "grade",
@@ -21789,7 +22367,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Read and plot coordinates"
   },
   {
    "kind": "grade",
@@ -21826,7 +22405,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Coordinates in the first quadrant"
   },
   {
    "kind": "grade",
@@ -21861,7 +22441,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Line graphs"
   },
   {
    "kind": "grade",
@@ -21900,7 +22481,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Draw line graphs; order of operations; sort 2D shapes"
   },
   {
    "kind": "grade",
@@ -21936,7 +22518,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "One-step function machines"
   },
   {
    "kind": "grade",
@@ -21975,7 +22558,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Expressions, function machines and integers"
   },
   {
    "kind": "grade",
@@ -22019,7 +22603,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number patterns and ordered pairs; round integers"
   },
   {
    "kind": "grade",
@@ -22054,7 +22639,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract decimals within 1"
   },
   {
    "kind": "grade",
@@ -22088,7 +22674,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Decimals that make 1"
   },
   {
    "kind": "grade",
@@ -22123,7 +22710,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract decimals across 1"
   },
   {
    "kind": "grade",
@@ -22158,7 +22746,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract decimals; quick ways to add and subtract"
   },
   {
    "kind": "grade",
@@ -22192,7 +22781,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Decimal patterns"
   },
   {
    "kind": "grade",
@@ -22227,7 +22817,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers to 10,000,000"
   },
   {
    "kind": "grade",
@@ -22264,7 +22855,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Read, write and place numbers to 10,000,000"
   },
   {
    "kind": "grade",
@@ -22299,7 +22891,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply by 2-digit numbers"
   },
   {
    "kind": "grade",
@@ -22337,7 +22930,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiplication problems and short division"
   },
   {
    "kind": "grade",
@@ -22375,7 +22969,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Long division"
   },
   {
    "kind": "grade",
@@ -22415,7 +23010,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Decimal place value to thousandths"
   },
   {
    "kind": "grade",
@@ -22456,7 +23052,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare, round and add decimals; powers of 10"
   },
   {
    "kind": "grade",
@@ -22493,7 +23090,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply and subtract decimals; add fractions"
   },
   {
    "kind": "grade",
@@ -22528,7 +23126,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide by a decimal"
   },
   {
    "kind": "grade",
@@ -22566,7 +23165,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract fractions and mixed numbers"
   },
   {
    "kind": "grade",
@@ -22607,7 +23207,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply fractions; divide a fraction"
   },
   {
    "kind": "grade",
@@ -22646,7 +23247,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Area with fractions; fraction of an amount; decimals"
   },
   {
    "kind": "grade",
@@ -22684,7 +23286,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide by a unit fraction; fractions as division"
   },
   {
    "kind": "grade",
@@ -22721,7 +23324,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Convert and calculate metric measures"
   },
   {
    "kind": "grade",
@@ -22760,7 +23364,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Convert customary units; cubic centimeters"
   },
   {
    "kind": "grade",
@@ -22799,7 +23404,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Volume of rectangular prisms"
   },
   {
    "kind": "grade",
@@ -22837,7 +23443,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Volume of joined solids; fraction line plots"
   },
   {
    "kind": "grade",
@@ -22874,7 +23481,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Read and plot coordinates"
   },
   {
    "kind": "grade",
@@ -22910,7 +23518,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Coordinates in the first quadrant"
   },
   {
    "kind": "grade",
@@ -22947,7 +23556,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Sort 2D shapes into groups and subgroups"
   },
   {
    "kind": "grade",
@@ -22983,7 +23593,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Order of operations"
   },
   {
    "kind": "grade",
@@ -23019,7 +23630,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "One-step function machines"
   },
   {
    "kind": "grade",
@@ -23059,7 +23671,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Expressions, function machines and integers"
   },
   {
    "kind": "grade",
@@ -23104,7 +23717,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number patterns and ordered pairs; round integers"
   },
   {
    "kind": "grade",
@@ -23139,7 +23753,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract decimals within 1"
   },
   {
    "kind": "pathway",
@@ -23175,7 +23790,8 @@
     "fail": 0,
     "warn": 12,
     "layout_fail": 0
-   }
+   },
+   "topic": "Match, sort and compare"
   },
   {
    "kind": "pathway",
@@ -23212,7 +23828,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers 1 to 5"
   },
   {
    "kind": "pathway",
@@ -23248,7 +23865,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "1 more, 1 less and zero"
   },
   {
    "kind": "pathway",
@@ -23285,7 +23903,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers 0 to 8"
   },
   {
    "kind": "pathway",
@@ -23322,7 +23941,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers 6 to 10"
   },
   {
    "kind": "pathway",
@@ -23360,7 +23980,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare to 10; build numbers 10 to 20"
   },
   {
    "kind": "pathway",
@@ -23396,7 +24017,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Counting patterns to 20 and beyond"
   },
   {
    "kind": "pathway",
@@ -23433,7 +24055,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Sort and count objects"
   },
   {
    "kind": "pathway",
@@ -23470,7 +24093,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Show numbers; number words; count on"
   },
   {
    "kind": "pathway",
@@ -23504,7 +24128,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare: fewer, more, same"
   },
   {
    "kind": "pathway",
@@ -23540,7 +24165,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare numbers; count to 20"
   },
   {
    "kind": "pathway",
@@ -23575,7 +24201,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers 10 to 16"
   },
   {
    "kind": "pathway",
@@ -23612,7 +24239,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers 17 to 19; 1 more, 1 less to 20"
   },
   {
    "kind": "pathway",
@@ -23650,7 +24278,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count to 100 and in tens"
   },
   {
    "kind": "pathway",
@@ -23686,7 +24315,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 1
-   }
+   },
+   "topic": "Numbers to 20; tens and ones"
   },
   {
    "kind": "pathway",
@@ -23722,7 +24352,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tens and ones; count to 100 by making tens"
   },
   {
    "kind": "pathway",
@@ -23757,7 +24388,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Place value: break apart numbers to 100"
   },
   {
    "kind": "pathway",
@@ -23792,7 +24424,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number words and number lines to 100"
   },
   {
    "kind": "pathway",
@@ -23828,7 +24461,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number lines; compare numbers to 100"
   },
   {
    "kind": "pathway",
@@ -23863,7 +24497,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Order numbers; count to 120"
   },
   {
    "kind": "pathway",
@@ -23899,7 +24534,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Hundreds, tens and ones to 1,000"
   },
   {
    "kind": "pathway",
@@ -23935,7 +24571,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Break apart and write numbers to 1,000"
   },
   {
    "kind": "pathway",
@@ -23974,7 +24611,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "1, 10 or 100 more or less; count in steps"
   },
   {
    "kind": "pathway",
@@ -24010,7 +24648,8 @@
     "fail": 0,
     "warn": 1,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number lines and comparing to 1,000"
   },
   {
    "kind": "pathway",
@@ -24047,7 +24686,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Show, break apart and place numbers to 1,000"
   },
   {
    "kind": "pathway",
@@ -24081,7 +24721,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Round to the nearest 10 and 100"
   },
   {
    "kind": "pathway",
@@ -24118,7 +24759,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers to 100,000"
   },
   {
    "kind": "pathway",
@@ -24153,7 +24795,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Read, write and break apart numbers to 1,000,000"
   },
   {
    "kind": "pathway",
@@ -24188,7 +24831,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "10 times and one tenth; powers of 10"
   },
   {
    "kind": "pathway",
@@ -24223,7 +24867,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number lines and comparing to 1,000,000"
   },
   {
    "kind": "pathway",
@@ -24263,7 +24908,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Round to 1,000,000; multiply and divide tens"
   },
   {
    "kind": "pathway",
@@ -24300,7 +24946,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Numbers to 10,000,000; powers of 10"
   },
   {
    "kind": "pathway",
@@ -24336,7 +24983,8 @@
     "fail": 0,
     "warn": 0,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number lines to 10,000,000; compare and round integers"
   },
   {
    "kind": "pathway",
@@ -24373,7 +25021,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make 6, 7 and 8; combine 2 groups"
   },
   {
    "kind": "pathway",
@@ -24414,7 +25063,8 @@
     "fail": 0,
     "warn": 11,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make 10; add more; take away"
   },
   {
    "kind": "pathway",
@@ -24450,7 +25100,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Part-whole; number sentences; number bonds to 10"
   },
   {
    "kind": "pathway",
@@ -24487,7 +25138,8 @@
     "fail": 0,
     "warn": 0,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number bonds to 10; addition"
   },
   {
    "kind": "pathway",
@@ -24524,7 +25176,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Addition problems; find a part"
   },
   {
    "kind": "pathway",
@@ -24560,7 +25213,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Take away; doubles; count on"
   },
   {
    "kind": "pathway",
@@ -24596,7 +25250,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count back; add or subtract 1 or 2"
   },
   {
    "kind": "pathway",
@@ -24634,7 +25289,8 @@
     "fail": 0,
     "warn": 0,
     "layout_fail": 0
-   }
+   },
+   "topic": "Fact families; missing numbers; find the difference"
   },
   {
    "kind": "pathway",
@@ -24671,7 +25327,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number bonds and fact families to 20"
   },
   {
    "kind": "pathway",
@@ -24708,7 +25365,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Make 10; add three numbers; subtract across 10"
   },
   {
    "kind": "pathway",
@@ -24746,7 +25404,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Word problems to 20; related facts; tens to 100"
   },
   {
    "kind": "pathway",
@@ -24783,7 +25442,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract 1s; add across a 10"
   },
   {
    "kind": "pathway",
@@ -24820,7 +25480,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "10 more, 10 less; add 2-digit numbers"
   },
   {
    "kind": "pathway",
@@ -24855,7 +25516,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add 2-digit numbers across a 10; compare"
   },
   {
    "kind": "pathway",
@@ -24893,7 +25555,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number bonds; add and subtract 10s and 100s"
   },
   {
    "kind": "pathway",
@@ -24929,7 +25592,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add across a 10; subtract from a 10"
   },
   {
    "kind": "pathway",
@@ -24965,7 +25629,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract across a 10; make 100; add"
   },
   {
    "kind": "pathway",
@@ -25001,7 +25666,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add across a 10 or 100; add up to four numbers"
   },
   {
    "kind": "pathway",
@@ -25037,7 +25703,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract 2-digit numbers"
   },
   {
    "kind": "pathway",
@@ -25072,7 +25739,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract across a 10 or 100"
   },
   {
    "kind": "pathway",
@@ -25108,7 +25776,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Check with the inverse; choose a method"
   },
   {
    "kind": "pathway",
@@ -25143,7 +25812,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract 3-digit numbers"
   },
   {
    "kind": "pathway",
@@ -25178,7 +25848,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract 3-digit numbers; word problems to 1,000"
   },
   {
    "kind": "pathway",
@@ -25214,7 +25885,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract to 4 digits, no exchange"
   },
   {
    "kind": "pathway",
@@ -25249,7 +25921,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Mental math; add and subtract large numbers"
   },
   {
    "kind": "pathway",
@@ -25285,7 +25958,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Check answers; multi-step problems"
   },
   {
    "kind": "pathway",
@@ -25320,7 +25994,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Sharing and grouping"
   },
   {
    "kind": "pathway",
@@ -25356,7 +26031,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Grouping; sharing evenly; doubles"
   },
   {
    "kind": "pathway",
@@ -25391,7 +26067,8 @@
     "fail": 0,
     "warn": 12,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count in tens; make doubles"
   },
   {
    "kind": "pathway",
@@ -25428,7 +26105,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equal groups; doubles and halves"
   },
   {
    "kind": "pathway",
@@ -25463,7 +26141,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count in 2s, 5s and 10s"
   },
   {
    "kind": "pathway",
@@ -25499,7 +26178,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add equal groups; multiply"
   },
   {
    "kind": "pathway",
@@ -25534,7 +26214,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Arrays; odd and even numbers"
   },
   {
    "kind": "pathway",
@@ -25571,7 +26252,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "The × symbol; arrays; multiples of 2"
   },
   {
    "kind": "pathway",
@@ -25609,7 +26291,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiples of 5 and 10; divide by grouping"
   },
   {
    "kind": "pathway",
@@ -25645,7 +26328,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Sharing and grouping; divide by 5"
   },
   {
    "kind": "pathway",
@@ -25682,7 +26366,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide by 10; 3 times table"
   },
   {
    "kind": "pathway",
@@ -25719,7 +26404,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "4 times table; think about multiplying"
   },
   {
    "kind": "pathway",
@@ -25756,7 +26442,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "6 times table; multiply and divide by 9"
   },
   {
    "kind": "pathway",
@@ -25794,7 +26481,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "9 and 8 times tables"
   },
   {
    "kind": "pathway",
@@ -25831,7 +26519,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "7 times table; multiply by 1 and 0"
   },
   {
    "kind": "pathway",
@@ -25868,7 +26557,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide by 1; word problems; multiply three numbers"
   },
   {
    "kind": "pathway",
@@ -25909,7 +26599,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Factor pairs; multiply by 10; related facts"
   },
   {
    "kind": "pathway",
@@ -25945,7 +26636,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "× and ÷ by 10, 100, 1,000; multiply 2-digit numbers"
   },
   {
    "kind": "pathway",
@@ -25981,7 +26673,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply by a 1-digit number"
   },
   {
    "kind": "pathway",
@@ -26017,7 +26710,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply by 2-digit numbers; multiply and divide tens"
   },
   {
    "kind": "pathway",
@@ -26053,7 +26747,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Times as many"
   },
   {
    "kind": "pathway",
@@ -26088,7 +26783,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide 2-digit and 3-digit numbers"
   },
   {
    "kind": "pathway",
@@ -26123,7 +26819,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Area model and short division"
   },
   {
    "kind": "pathway",
@@ -26158,7 +26855,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide with remainders; factors"
   },
   {
    "kind": "pathway",
@@ -26196,7 +26894,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Prime numbers; multiply and divide problems"
   },
   {
    "kind": "pathway",
@@ -26232,7 +26931,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply by 2-digit numbers"
   },
   {
    "kind": "pathway",
@@ -26267,7 +26967,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide by 2-digit numbers; start long division"
   },
   {
    "kind": "pathway",
@@ -26304,7 +27005,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Long division; multiply by 10, 100 and 1,000"
   },
   {
    "kind": "pathway",
@@ -26342,7 +27044,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide by 10, 100, 1,000; known facts; common factors"
   },
   {
    "kind": "pathway",
@@ -26378,7 +27081,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Common multiples; add or multiply?"
   },
   {
    "kind": "pathway",
@@ -26418,7 +27122,8 @@
     "fail": 0,
     "warn": 11,
     "layout_fail": 0
-   }
+   },
+   "topic": "Share equally; take shapes apart"
   },
   {
    "kind": "pathway",
@@ -26453,7 +27158,8 @@
     "fail": 0,
     "warn": 10,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equal parts; put shapes together"
   },
   {
    "kind": "pathway",
@@ -26488,7 +27194,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equal parts and halves"
   },
   {
    "kind": "pathway",
@@ -26523,7 +27230,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Halves and quarters"
   },
   {
    "kind": "pathway",
@@ -26558,7 +27266,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Find a half and a quarter"
   },
   {
    "kind": "pathway",
@@ -26597,7 +27306,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Unit fractions; the whole; rows and columns"
   },
   {
    "kind": "pathway",
@@ -26633,7 +27343,8 @@
     "fail": 0,
     "warn": 0,
     "layout_fail": 0
-   }
+   },
+   "topic": "Parts of a fraction; compare unit fractions"
   },
   {
    "kind": "pathway",
@@ -26670,7 +27381,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare fractions; fractions on a number line"
   },
   {
    "kind": "pathway",
@@ -26707,7 +27419,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Fractions past 1; equivalent fractions"
   },
   {
    "kind": "pathway",
@@ -26743,7 +27456,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equivalent fractions"
   },
   {
    "kind": "pathway",
@@ -26778,7 +27492,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Equivalent fractions"
   },
   {
    "kind": "pathway",
@@ -26814,7 +27529,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare, add and subtract fractions"
   },
   {
    "kind": "pathway",
@@ -26850,7 +27566,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Improper fractions and mixed numbers; compare"
   },
   {
    "kind": "pathway",
@@ -26887,7 +27604,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Break apart, add and subtract fractions"
   },
   {
    "kind": "pathway",
@@ -26923,7 +27641,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract mixed numbers; multiply a unit fraction"
   },
   {
    "kind": "pathway",
@@ -26960,7 +27679,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply fractions; fractions of an amount"
   },
   {
    "kind": "pathway",
@@ -26997,7 +27717,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tenths and hundredths"
   },
   {
    "kind": "pathway",
@@ -27033,7 +27754,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add tenths and hundredths; decimals to 2 places"
   },
   {
    "kind": "pathway",
@@ -27068,7 +27790,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare decimals; fractions as decimals"
   },
   {
    "kind": "pathway",
@@ -27105,7 +27828,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Simplify, compare, add and subtract fractions"
   },
   {
    "kind": "pathway",
@@ -27141,7 +27865,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract fractions and mixed numbers"
   },
   {
    "kind": "pathway",
@@ -27178,7 +27903,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract mixed numbers; multiply fractions"
   },
   {
    "kind": "pathway",
@@ -27214,7 +27940,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply fractions; fraction of an amount; area"
   },
   {
    "kind": "pathway",
@@ -27252,7 +27979,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Scaling; divide with unit fractions"
   },
   {
    "kind": "pathway",
@@ -27289,7 +28017,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Mixed fraction questions; decimals to thousandths"
   },
   {
    "kind": "pathway",
@@ -27326,7 +28055,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Decimal place value to thousandths"
   },
   {
    "kind": "pathway",
@@ -27362,7 +28092,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Order, compare and round decimals"
   },
   {
    "kind": "pathway",
@@ -27398,7 +28129,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Round, add and subtract decimals"
   },
   {
    "kind": "pathway",
@@ -27434,7 +28166,8 @@
     "fail": 0,
     "warn": 0,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract decimals; × and ÷ by 10, 100, 1,000"
   },
   {
    "kind": "pathway",
@@ -27470,7 +28203,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multiply decimals; powers of 10"
   },
   {
    "kind": "pathway",
@@ -27510,7 +28244,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Divide decimals; fractions, decimals and division"
   },
   {
    "kind": "pathway",
@@ -27545,7 +28280,8 @@
     "fail": 0,
     "warn": 12,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare size, length and height"
   },
   {
    "kind": "pathway",
@@ -27584,7 +28320,8 @@
     "fail": 0,
     "warn": 15,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare mass and capacity"
   },
   {
    "kind": "pathway",
@@ -27622,7 +28359,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Sort and count; compare length, height and weight"
   },
   {
    "kind": "pathway",
@@ -27658,7 +28396,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure and compare mass; full and empty"
   },
   {
    "kind": "pathway",
@@ -27697,7 +28436,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure and compare capacity; months"
   },
   {
    "kind": "pathway",
@@ -27733,7 +28473,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure and order lengths"
   },
   {
    "kind": "pathway",
@@ -27769,7 +28510,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Compare lengths; o'clock and half past"
   },
   {
    "kind": "pathway",
@@ -27807,7 +28549,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure in centimeters and meters; compare"
   },
   {
    "kind": "pathway",
@@ -27845,7 +28588,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Meters and centimeters; add and subtract on a number line"
   },
   {
    "kind": "pathway",
@@ -27880,7 +28624,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract lengths; “longer by” problems"
   },
   {
    "kind": "pathway",
@@ -27918,7 +28663,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Inches and feet; compare units; tables"
   },
   {
    "kind": "pathway",
@@ -27951,7 +28697,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Line plots"
   },
   {
    "kind": "pathway",
@@ -27986,7 +28733,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count and convert riyals and dirhams"
   },
   {
    "kind": "pathway",
@@ -28021,7 +28769,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract money; find change"
   },
   {
    "kind": "pathway",
@@ -28055,7 +28804,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Quarter past, quarter to and past the hour"
   },
   {
    "kind": "pathway",
@@ -28090,7 +28840,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tell time to 5 minutes; a.m. and p.m."
   },
   {
    "kind": "pathway",
@@ -28128,7 +28879,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Area of rectangles"
   },
   {
    "kind": "pathway",
@@ -28163,7 +28915,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Perimeter of rectangles"
   },
   {
    "kind": "pathway",
@@ -28199,7 +28952,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Perimeter of shapes; measure in grams"
   },
   {
    "kind": "pathway",
@@ -28236,7 +28990,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Read scales: mass and milliliters"
   },
   {
    "kind": "pathway",
@@ -28271,7 +29026,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Mass, liters and milliliters"
   },
   {
    "kind": "pathway",
@@ -28307,7 +29063,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract volume; inches and line plots"
   },
   {
    "kind": "pathway",
@@ -28343,7 +29100,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Problems with money; tell time to the minute"
   },
   {
    "kind": "pathway",
@@ -28377,7 +29135,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Start times, end times and how long"
   },
   {
    "kind": "pathway",
@@ -28412,7 +29171,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Perimeter and area"
   },
   {
    "kind": "pathway",
@@ -28448,7 +29208,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Area and perimeter; metric units"
   },
   {
    "kind": "pathway",
@@ -28484,7 +29245,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Convert length; units of time"
   },
   {
    "kind": "pathway",
@@ -28519,7 +29281,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Convert time and customary units"
   },
   {
    "kind": "pathway",
@@ -28559,7 +29322,8 @@
     "fail": 0,
     "warn": 11,
     "layout_fail": 0
-   }
+   },
+   "topic": "Line plots; money problems; measurement problems"
   },
   {
    "kind": "pathway",
@@ -28595,7 +29359,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Convert metric units and customary length"
   },
   {
    "kind": "pathway",
@@ -28632,7 +29397,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Convert weight and capacity; volume with cubes"
   },
   {
    "kind": "pathway",
@@ -28671,7 +29437,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Volume; fraction line plots"
   },
   {
    "kind": "pathway",
@@ -28707,7 +29474,8 @@
     "fail": 0,
     "warn": 11,
     "layout_fail": 0
-   }
+   },
+   "topic": "Circles, triangles and shapes with 4 sides"
   },
   {
    "kind": "pathway",
@@ -28745,7 +29513,8 @@
     "fail": 0,
     "warn": 11,
     "layout_fail": 0
-   }
+   },
+   "topic": "3-D shapes; position words"
   },
   {
    "kind": "pathway",
@@ -28785,7 +29554,8 @@
     "fail": 0,
     "warn": 13,
     "layout_fail": 0
-   }
+   },
+   "topic": "Turn, move and put together shapes; position words"
   },
   {
    "kind": "pathway",
@@ -28822,7 +29592,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "2D and 3D shapes"
   },
   {
    "kind": "pathway",
@@ -28857,7 +29628,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Build and put together shapes"
   },
   {
    "kind": "pathway",
@@ -28892,7 +29664,8 @@
     "fail": 0,
     "warn": 12,
     "layout_fail": 0
-   }
+   },
+   "topic": "Position words"
   },
   {
    "kind": "pathway",
@@ -28927,7 +29700,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Position words; shape patterns"
   },
   {
    "kind": "pathway",
@@ -28962,7 +29736,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "2D shapes: sides, vertices and draw"
   },
   {
    "kind": "pathway",
@@ -28996,7 +29771,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Sort 2D shapes; faces of 3D shapes"
   },
   {
    "kind": "pathway",
@@ -29031,7 +29807,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "3D shapes: edges, vertices and sort"
   },
   {
    "kind": "pathway",
@@ -29067,7 +29844,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Put shapes together; turns and movement"
   },
   {
    "kind": "pathway",
@@ -29104,7 +29882,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "2D shapes, 3D shapes and polygons"
   },
   {
    "kind": "pathway",
@@ -29139,7 +29918,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Polygons, triangles and quadrilaterals"
   },
   {
    "kind": "pathway",
@@ -29174,7 +29954,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Lines and rays; parallel lines; find angles"
   },
   {
    "kind": "pathway",
@@ -29211,7 +29992,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Degrees; types of angles; estimate angles"
   },
   {
    "kind": "pathway",
@@ -29248,7 +30030,8 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Measure and draw angles; missing angles"
   },
   {
    "kind": "pathway",
@@ -29284,7 +30067,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Angles on a line and around a point; polygons"
   },
   {
    "kind": "pathway",
@@ -29320,7 +30104,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Sort shapes; lines of symmetry"
   },
   {
    "kind": "pathway",
@@ -29361,7 +30146,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Sort 2D shapes; coordinates"
   },
   {
    "kind": "pathway",
@@ -29394,7 +30180,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Sort objects"
   },
   {
    "kind": "pathway",
@@ -29428,7 +30215,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Sort, count and find the total"
   },
   {
    "kind": "pathway",
@@ -29463,7 +30251,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tally charts, tables and block diagrams"
   },
   {
    "kind": "pathway",
@@ -29497,7 +30286,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Picture graphs"
   },
   {
    "kind": "pathway",
@@ -29532,7 +30322,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Collect data; bar charts"
   },
   {
    "kind": "pathway",
@@ -29571,7 +30362,8 @@
     "fail": 0,
     "warn": 11,
     "layout_fail": 0
-   }
+   },
+   "topic": "Picture graphs and scaled bar graphs"
   },
   {
    "kind": "pathway",
@@ -29612,7 +30404,8 @@
     "fail": 0,
     "warn": 9,
     "layout_fail": 0
-   }
+   },
+   "topic": "Tables, two-way tables and schedules"
   },
   {
    "kind": "pathway",
@@ -29650,7 +30443,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Double bar charts and line graphs"
   },
   {
    "kind": "pathway",
@@ -29685,7 +30479,8 @@
     "fail": 0,
     "warn": 11,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add more; how many did I add?"
   },
   {
    "kind": "pathway",
@@ -29725,7 +30520,8 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Shape patterns; number sentences; add and take away"
   },
   {
    "kind": "pathway",
@@ -29762,7 +30558,8 @@
     "fail": 0,
     "warn": 0,
     "layout_fail": 0
-   }
+   },
+   "topic": "Missing numbers; compare; word problems to 20"
   },
   {
    "kind": "pathway",
@@ -29800,7 +30597,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "More and less; patterns; inverse operations"
   },
   {
    "kind": "pathway",
@@ -29836,7 +30634,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Missing numbers; one-step and two-step problems"
   },
   {
    "kind": "pathway",
@@ -29877,7 +30676,8 @@
     "fail": 0,
     "warn": 11,
     "layout_fail": 0
-   }
+   },
+   "topic": "Input-output rules; multiply rules; two-step problems"
   },
   {
    "kind": "pathway",
@@ -29912,7 +30712,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number and shape patterns"
   },
   {
    "kind": "pathway",
@@ -29947,7 +30748,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Inverse operations; problems with remainders"
   },
   {
    "kind": "pathway",
@@ -29983,7 +30785,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Order of operations and expressions"
   },
   {
    "kind": "pathway",
@@ -30021,7 +30824,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number patterns, ordered pairs and function machines"
   },
   {
    "kind": "pathway",
@@ -30055,7 +30859,8 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Two-step function machines; substitution"
   },
   {
    "kind": "pathway",
@@ -30088,7 +30893,8 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Multi-step problems"
   }
  ]
 }

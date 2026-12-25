@@ -245,7 +245,8 @@
        },
        "multi": true
       }
-     ]
+     ],
+     "topic": "Numbers to 100,000"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -698,7 +699,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Numbers to 1,000,000; powers of 10"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1122,7 +1124,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Compare and order to 1,000,000; round to 100,000"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1444,7 +1447,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Round to 1,000,000; 10 times and one tenth"
     },
     "w05": {
      "name": "Week 5 quiz",
@@ -1723,7 +1727,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Mental math; add large numbers"
     },
     "w06": {
      "name": "Week 6 quiz",
@@ -2178,7 +2183,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Subtract large numbers; check; multiply by 10, 100, 1,000"
     },
     "w07": {
      "name": "Week 7 quiz",
@@ -2456,7 +2462,8 @@
        },
        "multi": true
       }
-     ]
+     ],
+     "topic": "Divide by 10, 100 and 1,000; compare calculations"
     },
     "w08": {
      "name": "Week 8 quiz",
@@ -2906,7 +2913,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multiply by 1-digit and 2-digit numbers"
     },
     "w09": {
      "name": "Week 9 quiz",
@@ -3359,7 +3367,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Divide by a 1-digit number"
     },
     "w10": {
      "name": "Week 10 quiz",
@@ -3641,7 +3650,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Divide with remainders"
     },
     "w11": {
      "name": "Week 1 quiz",
@@ -3971,7 +3981,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Equivalent fractions"
     },
     "w12": {
      "name": "Week 2 quiz",
@@ -4351,7 +4362,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Mixed numbers; compare and order fractions"
     },
     "w13": {
      "name": "Week 3 quiz",
@@ -4711,7 +4723,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Compare, add and subtract fractions"
     },
     "w14": {
      "name": "Week 4 quiz",
@@ -5077,7 +5090,8 @@
        },
        "multi": true
       }
-     ]
+     ],
+     "topic": "Add and subtract fractions; add mixed numbers"
     },
     "w15": {
      "name": "Week 5 quiz",
@@ -5474,7 +5488,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Subtract mixed numbers; add tenths and hundredths"
     },
     "w16": {
      "name": "Week 6 quiz",
@@ -5811,7 +5826,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multiply fractions by whole numbers"
     },
     "w17": {
      "name": "Week 7 quiz",
@@ -6187,7 +6203,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Fractions of an amount"
     },
     "w18": {
      "name": "Week 8 quiz",
@@ -6564,7 +6581,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Tenths as fractions and decimals"
     },
     "w19": {
      "name": "Week 9 quiz",
@@ -7006,7 +7024,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Hundredths and decimals to 2 places"
     },
     "w20": {
      "name": "Week 10 quiz",
@@ -7402,7 +7421,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Fractions as decimals; compare decimals"
     },
     "w21": {
      "name": "Week 11 quiz",
@@ -7616,7 +7636,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Order decimals"
     },
     "w22": {
      "name": "Week 1 quiz",
@@ -7994,7 +8015,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Lines and rays; types of angles; parallel lines"
     },
     "w23": {
      "name": "Week 2 quiz",
@@ -8327,7 +8349,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Polygons, sorting shapes and symmetry"
     },
     "w24": {
      "name": "Week 3 quiz",
@@ -8555,7 +8578,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Lengths and angles in shapes"
     },
     "w25": {
      "name": "Week 4 quiz",
@@ -8836,7 +8860,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Money as decimals; angles as turns"
     },
     "w26": {
      "name": "Week 1 quiz",
@@ -9274,7 +9299,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Measure and estimate angles"
     },
     "w27": {
      "name": "Week 2 quiz",
@@ -9505,7 +9531,8 @@
        },
        "multi": true
       }
-     ]
+     ],
+     "topic": "Angles on a straight line"
     },
     "w28": {
      "name": "Week 3 quiz",
@@ -9845,7 +9872,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Perimeter and area"
     },
     "w29": {
      "name": "Week 4 quiz",
@@ -10181,7 +10209,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Schedules; missing angles; line plots with fractions"
     },
     "w30": {
      "name": "Week 5 quiz",
@@ -10561,7 +10590,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Convert metric and time units"
     },
     "w31": {
      "name": "Week 6 quiz",
@@ -11006,7 +11036,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Customary units; measurement problems; schedules"
     },
     "w32": {
      "name": "Week 7 quiz",
@@ -11243,7 +11274,8 @@
        },
        "multi": true
       }
-     ]
+     ],
+     "topic": "Metric measures"
     },
     "w33": {
      "name": "Week 1 quiz",
@@ -11539,7 +11571,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Factors and prime numbers"
     },
     "w34": {
      "name": "Week 2 quiz",
@@ -11919,7 +11952,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multiples; times as many; missing numbers"
     },
     "w35": {
      "name": "Week 3 quiz",
@@ -12311,7 +12345,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multiply and divide problems; tables"
     },
     "w36": {
      "name": "Week 4 quiz",
@@ -12758,7 +12793,8 @@
        },
        "multi": true
       }
-     ]
+     ],
+     "topic": "Number and shape patterns; problems with remainders"
     },
     "w37": {
      "name": "Week 5 quiz",
@@ -13056,7 +13092,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Estimate area"
     }
    }
   }

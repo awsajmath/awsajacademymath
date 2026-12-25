@@ -191,7 +191,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Round to the nearest 10 and 100"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -431,7 +432,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add 3-digit numbers with one exchange"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -748,7 +750,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multiply by 10; add and subtract word problems"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -971,7 +974,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Equal groups"
     },
     "w05": {
      "name": "Week 1 quiz",
@@ -1290,7 +1294,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "The × symbol; divide by grouping and sharing"
     },
     "w06": {
      "name": "Week 2 quiz",
@@ -1618,7 +1623,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "5, 10 and 8 times tables; divide by 5"
     },
     "w07": {
      "name": "Week 3 quiz",
@@ -1954,7 +1960,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "2, 4 and 8 times tables; multiples of 3"
     },
     "w08": {
      "name": "Week 4 quiz",
@@ -2343,7 +2350,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "3 and 6 times tables; multiply and divide by 9"
     },
     "w09": {
      "name": "Week 5 quiz",
@@ -2659,7 +2667,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "3, 6 and 9 times tables; multiply and divide by 7"
     },
     "w10": {
      "name": "Week 6 quiz",
@@ -2877,7 +2886,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "7 times table"
     },
     "w11": {
      "name": "Week 7 quiz",
@@ -3168,7 +3178,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Factor pairs; multiply and divide word problems"
     },
     "w12": {
      "name": "Week 8 quiz",
@@ -3385,7 +3396,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "How many ways? (matching problems)"
     },
     "w13": {
      "name": "Week 9 quiz",
@@ -3658,7 +3670,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Divide a 2-digit number; problems with money"
     },
     "w14": {
      "name": "Week 10 quiz",
@@ -3944,7 +3957,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Table patterns; input-output rules"
     },
     "w15": {
      "name": "Week 11 quiz",
@@ -4238,7 +4252,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Multiply rules; two-step word problems"
     },
     "w17": {
      "name": "Week 1 quiz",
@@ -4616,7 +4631,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Parts of a fraction; compare; improper fractions"
     },
     "w18": {
      "name": "Week 2 quiz",
@@ -4951,7 +4967,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Equivalent fractions"
     },
     "w20": {
      "name": "Week 1 quiz",
@@ -5291,7 +5308,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Area: count squares and make shapes"
     },
     "w21": {
      "name": "Week 2 quiz",
@@ -5627,7 +5645,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Compare areas; perimeter on a grid"
     },
     "w22": {
      "name": "Week 3 quiz",
@@ -6027,7 +6046,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Area by multiplying; perimeter of rectangles"
     },
     "w23": {
      "name": "Week 4 quiz",
@@ -6403,7 +6423,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Perimeter; mass and liquid volume"
     },
     "w24": {
      "name": "Week 5 quiz",
@@ -6627,7 +6648,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Liters and milliliters"
     },
     "w25": {
      "name": "Week 6 quiz",
@@ -6957,7 +6979,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Measure in inches and line plots; years to days"
     },
     "w26": {
      "name": "Week 7 quiz",
@@ -7333,7 +7356,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Tell time to the minute; start and end times"
     },
     "w27": {
      "name": "Week 8 quiz",
@@ -7551,7 +7575,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "24-hour clock"
     },
     "w28": {
      "name": "Week 9 quiz",
@@ -7814,7 +7839,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Read and draw scaled graphs"
     },
     "w29": {
      "name": "Week 10 quiz",
@@ -8041,7 +8067,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Compare, add and subtract with graphs"
     },
     "w30": {
      "name": "Week 11 quiz",
@@ -8318,7 +8345,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Polygons and triangles"
     },
     "w31": {
      "name": "Week 12 quiz",
@@ -8542,7 +8570,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Split shapes into equal areas"
     },
     "w32": {
      "name": "Week 1 quiz",
@@ -8775,7 +8804,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Quadrilaterals"
     }
    }
   }

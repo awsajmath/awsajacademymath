@@ -414,7 +414,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Show, break apart and place numbers to 1,000"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -788,7 +789,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Round to the nearest 10 and 100"
     }
    }
   }

@@ -183,7 +183,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Numbers to 20; count to 100 by making tens"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -570,7 +571,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Tens and ones; numbers to 100"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -946,7 +948,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Break apart numbers and number lines to 100"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1327,7 +1330,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Number lines; compare and order to 100"
     },
     "w05": {
      "name": "Week 5 quiz",
@@ -1549,7 +1553,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Count to 120"
     },
     "w06": {
      "name": "Week 6 quiz",
@@ -1892,7 +1897,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Tens that make 100; add across a 10"
     },
     "w07": {
      "name": "Week 7 quiz",
@@ -2185,7 +2191,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "10 more, 10 less; add and subtract tens"
     },
     "w08": {
      "name": "Week 8 quiz",
@@ -2410,7 +2417,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Sides of 2D shapes"
     },
     "w09": {
      "name": "Week 1 quiz",
@@ -2743,7 +2751,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Vertices of 2D shapes; draw and sort"
     },
     "w10": {
      "name": "Week 2 quiz",
@@ -3089,7 +3098,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "3D shapes; put shapes together"
     },
     "w12": {
      "name": "Week 3 quiz",
@@ -3434,7 +3444,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Equal parts and halves"
     },
     "w13": {
      "name": "Week 4 quiz",
@@ -3836,7 +3847,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Halves, quarters and unit fractions"
     },
     "w14": {
      "name": "Week 5 quiz",
@@ -4063,7 +4075,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Measure length with objects"
     },
     "w15": {
      "name": "Week 1 quiz",
@@ -4286,7 +4299,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Measure length with cubes"
     },
     "w16": {
      "name": "Week 2 quiz",
@@ -4683,7 +4697,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Compare and order lengths; o'clock and half past"
     },
     "w17": {
      "name": "Week 3 quiz",
@@ -4922,7 +4937,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Tally charts"
     },
     "w18": {
      "name": "Week 4 quiz",
@@ -5313,7 +5329,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Tables, block diagrams and picture graphs"
     },
     "w19": {
      "name": "Week 5 quiz",
@@ -5535,7 +5552,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Number bonds to 10"
     },
     "w20": {
      "name": "Week 1 quiz",
@@ -5860,7 +5878,8 @@
        },
        "multi": true
       }
-     ]
+     ],
+     "topic": "Fact families to 20; add and subtract 1s"
     },
     "w21": {
      "name": "Week 2 quiz",
@@ -6197,7 +6216,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Count on, count back and make 10"
     },
     "w22": {
      "name": "Week 3 quiz",
@@ -6511,7 +6531,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add three numbers; subtract across 10"
     },
     "w23": {
      "name": "Week 4 quiz",
@@ -6786,7 +6807,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Missing numbers; word problems to 20"
     }
    }
   }

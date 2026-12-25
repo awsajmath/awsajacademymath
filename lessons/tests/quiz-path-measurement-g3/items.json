@@ -411,7 +411,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Area of rectangles"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -801,7 +802,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Perimeter of rectangles"
     },
     "w03": {
      "name": "Week 3 quiz",
@@ -1160,7 +1162,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Perimeter of shapes; measure in grams"
     },
     "w04": {
      "name": "Week 4 quiz",
@@ -1511,7 +1514,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Read scales: mass and milliliters"
     },
     "w05": {
      "name": "Week 5 quiz",
@@ -1859,7 +1863,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Mass, liters and milliliters"
     },
     "w06": {
      "name": "Week 6 quiz",
@@ -2226,7 +2231,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add and subtract volume; inches and line plots"
     },
     "w07": {
      "name": "Week 7 quiz",
@@ -2578,7 +2584,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Problems with money; tell time to the minute"
     },
     "w08": {
      "name": "Week 8 quiz",
@@ -2924,7 +2931,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Start times, end times and how long"
     }
    }
   }

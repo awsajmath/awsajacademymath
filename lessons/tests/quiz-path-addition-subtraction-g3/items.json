@@ -382,7 +382,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Add and subtract 3-digit numbers"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -759,7 +760,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Subtract 3-digit numbers; word problems to 1,000"
     }
    }
   }

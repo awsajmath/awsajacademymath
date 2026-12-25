@@ -407,7 +407,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Sharing and grouping"
     },
     "w02": {
      "name": "Week 2 quiz",
@@ -750,7 +751,8 @@
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
-     ]
+     ],
+     "topic": "Grouping; sharing evenly; doubles"
     }
    }
   }
