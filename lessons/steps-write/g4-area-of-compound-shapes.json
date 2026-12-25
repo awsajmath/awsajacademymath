@@ -298,7 +298,7 @@
    "8 × 8 is for a whole square.",
    "Look: a corner is missing.",
    "Split the shape: 16 cm² and 30 cm². 16 + 30 = 46.",
-   "So it is false. The area is 46 cm²."
+   "So circle False. The area is 46 cm²."
   ],
   "why": "8 × 8 counts the missing corner too.",
   "say": [
