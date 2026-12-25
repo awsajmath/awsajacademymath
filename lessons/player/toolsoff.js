@@ -6,6 +6,7 @@ window.AwsajToolsOff = {
 "g1-tables": {"1csedtj":[2]},
 "g1-the-5-and-10-times-tables": {"dmz59p":[0,1,2]},
 "g2-add-2-digit-and-3-digit-numbers": {"1gxqzw0":[2]},
+"g2-add-within-20-pick-a-fast-way": {"ryt4cx":[0,1,2],"fjxmuk":[2],"1ul9wtq":[0,2]},
 "g2-draw-pictograms": {"k27wwa":[1]},
 "g2-tell-the-time-to-5-minutes": {"gm3g07":[0,1]},
 "g2-two-way-tables": {"1aoxe66":[0]},
