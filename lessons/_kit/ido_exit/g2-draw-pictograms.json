@@ -1,0 +1,248 @@
+{
+ "id": "G2_Draw_pictograms",
+ "module": "g2_draw_pictograms",
+ "gap": "The Exit asks students to write the key from the total. No I Do finds a key.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Laila drew 5 circles for 10 apples. 1. Write the key. 2. Complete the picture graph.\", wide=True, svg=pictogram([\"apple\", \"orange\", \"banana\"], [5, None, None], key_blank=True, key=\"pieces\", head=(\"Fruit\", \"Picture graph\"), given=[10, 6, 11], slots=6), a=\"1 circle = 2 pieces. Orange 3 circles, banana 5 and a half circles.\", notes=\"THINK ALOUD: 5 circles show 10 apples. 10 ÷ 5 = 2, so 1 circle is 2 pieces. Then count in 2s. 6 is 3 circles. 11 is 5 circles and 1 more: half a circle.\")",
+   "g": {
+    "intro": "In this problem we find the key first.",
+    "teach": "5 circles show 10 apples. Share 10 into 5 circles: 2 in each. So 1 circle is 2 pieces.",
+    "how": [
+     "10 ÷ 5 = 2. Write 2 in the key.",
+     "Orange 6: count 2, 4, 6. Draw 3 circles.",
+     "Banana 11: 5 circles is 10. 1 more is half a circle."
+    ],
+    "say": "5 circles show 10. / *1 circle* is [2]. | Orange is [3] circles. / Banana is / [5 and a half] circles.",
+    "tier": "Smaller: 2 circles show 4 apples. What is 1 circle? Then 5 circles for 10.",
+    "watch": "Writing 10 or 5 in the key. Response: “10 is for all 5 circles. How many for 1 circle?”",
+    "concrete": [
+     "Put out 10 cubes and 5 paper circles.",
+     "Share the cubes: 2 on each circle.",
+     "Use the same key: 6 cubes need 3 circles."
+    ],
+    "visual": [
+     "Point to the 5 circles in the apple row.",
+     "Write 2 under each circle: 2, 4, 6, 8, 10.",
+     "Write 2 in the key. Then draw the other rows."
+    ],
+    "words": "5 circles share 10 apples. How many for 1 circle?",
+    "best": [
+     {
+      "k": "pictogram",
+      "mode": "picture",
+      "cats": [
+       "apple",
+       "orange",
+       "banana"
+      ],
+      "vals": [
+       10,
+       0,
+       0
+      ],
+      "key": 2,
+      "unit": "pieces",
+      "icon": "circle",
+      "answers": [
+       10,
+       6,
+       11
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 10,
+      "groups": 5,
+      "each": "?",
+      "answer": 2
+     },
+     {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 12,
+      "label": "Count in 2s"
+     }
+    ]
+   },
+   "g3": {
+    "say": "5 circles show 10 apples, so 1 circle is 10 ÷ 5.",
+    "ask": "How many pieces is 1 circle?",
+    "right": "2 pieces; orange 3, banana 5 and a half circles",
+    "mistake": "Writes 10 in the key: gives the total, not 1 circle."
+   },
+   "steps": {
+    "goal": "We find: the key. Then we draw the circles.",
+    "steps": [
+     "5 circles show 10 apples. Share 10 into 5: 2 for each circle.",
+     "1 circle = 2 pieces. Write 2 in the key.",
+     "Orange 6 is 3 groups of 2. Draw 3 circles.",
+     "Banana 11 is 5 groups of 2 and 1 more.",
+     "So draw 5 and a half circles for banana."
+    ],
+    "why": "Every circle is worth the same. 5 × 2 = 10, so the key is 2.",
+    "say": [
+     "5 circles show 10.",
+     "1 circle is 2.",
+     "Half a circle is 1."
+    ],
+    "answer": "1 circle = 2 pieces. Orange 3 circles, banana 5 and a half circles.",
+    "keep": [
+     [
+      {
+       "k": "grp",
+       "n": 5,
+       "each": 2,
+       "as": "dot"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 ÷ 5 = 2"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "grp",
+       "n": 5,
+       "each": 2,
+       "as": "dot",
+       "names": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1 circle = 2 pieces"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "grp",
+       "n": 3,
+       "each": 2,
+       "as": "dot"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 = 2 + 2 + 2"
+       ]
+      }
+     ],
+     {
+      "k": "grp",
+      "n": 5,
+      "each": 2,
+      "as": "dot",
+      "left": 1
+     },
+     [
+      {
+       "k": "grp",
+       "n": 5,
+       "each": 2,
+       "as": "dot",
+       "left": 1
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "11 is 5 and a half circles"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Take 10 cubes and 5 paper circles. Share the cubes. How many on each circle?",
+       {
+        "k": "grp",
+        "n": 5,
+        "each": 2,
+        "as": "cube",
+        "done": 1
+       }
+      ],
+      [
+       "There are 2 cubes on each circle. 1 circle is 2 pieces.",
+       {
+        "k": "grp",
+        "n": 5,
+        "each": 2,
+        "as": "cube"
+       }
+      ],
+      [
+       "Take 11 cubes for banana. Make groups of 2. 1 cube is left.",
+       {
+        "k": "grp",
+        "n": 5,
+        "each": 2,
+        "as": "cube",
+        "left": 1
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the apple row. 5 circles show 10. Draw the 5 circles.",
+       {
+        "k": "grp",
+        "n": 5,
+        "each": 2,
+        "as": "dot",
+        "done": 0
+       }
+      ],
+      [
+       "Share 10 dots into the 5 circles. Write the number for 1 circle in the key.",
+       {
+        "k": "grp",
+        "n": 5,
+        "each": 2,
+        "as": "dot"
+       }
+      ],
+      [
+       "Orange is 6. Count in 2s: 2, 4, 6. Draw 1 circle for each 2.",
+       {
+        "k": "grp",
+        "n": 3,
+        "each": 2,
+        "as": "dot"
+       }
+      ],
+      [
+       "So do banana: 11. 1 is left after 5 circles. What do you draw for 1?",
+       {
+        "k": "grp",
+        "n": 5,
+        "each": 2,
+        "as": "dot",
+        "left": 1
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "10 cubes, 6 paper circles, 1 crayon",
+   "show": [
+    "2",
+    "",
+    "3 circles",
+    "5 and a half"
+   ]
+  }
+ }
+}

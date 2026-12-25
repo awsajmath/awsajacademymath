@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count the base and the height on the grid.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the area?",
    "look_for": {
-    "right": "4 × 3 = 12 cm²",
-    "mistake": "Counting the slant side as the height."
+    "right": "Amna: 4 × 3 = 12 cm²",
+    "mistake": "Talal: counts the whole width, not the base."
    }
   },
   {

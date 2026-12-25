@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: missing number, part, whole.", "ask": "What does “missing number” mean?", "look_for": {"right": "Missing number means the number in the box.", "mistake": "Thinks the missing number is always the whole."}},
   {"n": 8, "say": "Let's find how many birds flew away.", "ask": "What goes in the box?", "look_for": {"right": "2. 8 − 2 = 6", "mistake": "Writes 14 (adding 8 and 6)."}},
   {"n": 9, "say": "Let's use the number line to find the missing number.", "ask": "What is the missing number?", "look_for": {"right": "6. 3 + 6 = 9", "mistake": "Writes 12: adds 3 + 9."}},
-  {"n": 10, "say": "Let's find how many frogs jumped in.", "ask": "What goes in the box?", "look_for": {"right": "5. 3 + 5 = 8", "mistake": "Writes 11: adds 3 + 8."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What goes in the box?", "look_for": {"right": "Khalid: 5. 3 + 5 = 8", "mistake": "Sara: adds 3 and 8."}},
   {"n": 11, "say": "The whole is 9 and one part is 5.", "ask": "What goes in the box?", "look_for": {"right": "4. 4 + 5 = 9", "mistake": "Writes 14: adds 9 + 5."}},
   {"n": 12, "say": "Majid says the missing number is 14.", "ask": "Is Majid right?", "look_for": {"right": "False. A part cannot be bigger than the whole. 5 + 4 = 9", "mistake": "Circles True: adds 5 + 9."}},
   {"n": 13, "say": "Let's find Esraa's number.", "ask": "What is the number?", "look_for": {"right": "5. 5 + 3 = 8", "mistake": "Writes 11: adds 3 + 8."}},

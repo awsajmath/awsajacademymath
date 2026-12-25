@@ -44,35 +44,21 @@
   "answer": "30/100 = 3/10."
  },
  "ido-1": {
-  "goal": "We find: 32/100 as tenths and hundredths.",
+  "goal": "We find: the fraction that is shaded.",
   "steps": [
-   "32/100 is 32 squares.",
-   "3 full columns are 3 tenths.",
-   "The squares left over are hundredths.",
-   "So 32/100 = 3/10 + 2/100."
+   "Count the full columns: 2. That is 2 tenths, or 20 squares.",
+   "Count the extra squares: 6. That is 6 hundredths.",
+   "20 and 6 more is 26 shaded squares.",
+   "The whole has 100 equal squares.",
+   "So 26/100 is shaded."
   ],
-  "why": "3 columns and 2 squares make 32 hundredths.",
+  "why": "26 of the 100 equal squares are shaded.",
   "say": [
-   "3 columns are 3 tenths.",
-   "2 squares are 2 hundredths."
+   "2 tenths and 6 hundredths.",
+   "26 out of 100 squares.",
+   "26/100 is shaded."
   ],
-  "answer": "32/100 = 3/10 + 2/100.",
-  "pic": {
-   "fp": "1pa52ts",
-   "make": [
-    ["Take a hundred square. Color 1 column. It is 1 of 10 columns: 1/10.", {"k": "sq100", "n": [10], "names": ["1/10"]}],
-    ["Color 3 full columns.", {"k": "sq100", "n": [30], "names": ["3 columns"]}],
-    ["Color 2 small squares more. Each small square is 1/100. Now 32 squares have color.", {"k": "sq100", "n": [30], "names": ["32/100"], "n2": 2}]
-   ],
-   "see": [
-    ["Look at the hundred square. 32 of the 100 small squares have color: 32/100.", {"k": "own", "marks": [["t", 262, 104, "32/100", "b", 28]], "crop": [-4, -4, 320, 216]}],
-    ["Look at the blue part. How many full columns are there?", {"k": "own", "marks": [["path", "M4 4H64V204H4Z", "r"], ["t", 262, 80, "? columns", "r", 22]], "crop": [-4, -4, 320, 216]}],
-    ["There are 3 full columns. Each column is 1/10. How many tenths is this?", {"k": "own", "marks": [["path", "M4 4H64V204H4Z", "r"], ["t", 262, 80, "3 columns", "r", 22], ["t", 262, 130, "?/10", "r", 28]], "crop": [-4, -4, 320, 216]}],
-    ["Now look at the yellow squares. Each small square is 1/100. Count them.", {"k": "own", "marks": [["path", "M64 4H84V44H64Z", "r"], ["t", 262, 80, "?/10", "b", 28], ["t", 262, 140, "?/100", "r", 28]], "crop": [-4, -4, 320, 216]}],
-    ["So write how many tenths. Then write how many hundredths.", {"k": "own", "marks": [["t", 262, 64, "32/100 =", "n", 26], ["t", 262, 124, "?/10 + ?/100", "r", 24]], "crop": [-4, -4, 320, 216]}]
-   ]
-  },
-  "fill": ["3", "2"]
+  "answer": "2 tenths and 6 hundredths. 26/100 is shaded."
  },
  "wedo-0": {
   "goal": "We find: the fractions on the left and the right of the Rekenrek.",

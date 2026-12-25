@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Work it out with your partner.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What did we do to 4 to get 12?",
    "look_for": {
-    "right": "9 erasers (× 3)",
-    "mistake": "Adds 8 to 3: writes 11."
+    "right": "Rashid: 9 erasers (× 3)",
+    "mistake": "Aisha: adds 8 and does not multiply."
    }
   },
   {

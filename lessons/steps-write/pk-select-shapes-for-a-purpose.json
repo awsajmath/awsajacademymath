@@ -174,32 +174,21 @@
   "note": "Other answers are right too: the orange square (the only orange one) or the turned square (the only turned one). Ask for the reason."
  },
  "ido-1": {
-  "goal": "We find: the shapes that do not belong.",
+  "goal": "We find: if the 2 shapes are the same shape.",
   "steps": [
-   "Look at the 3 shapes.",
-   "Look at the colors. Which is different?",
-   "Blue does not belong. Which one has corners?",
-   "So the triangle also does not belong."
+   "Look at the 2 shapes.",
+   "Count the sides of each. How many?",
+   "3 sides and 3 sides. Same shape?",
+   "So both are triangles. Circle yes."
   ],
-  "why": "Each one is different in 1 way.",
+  "why": "A turned triangle is still a triangle.",
   "say": [
-   "This one is blue.",
-   "This one has corners.",
-   "They do not belong."
+   "3 sides and 3 sides.",
+   "Both are triangles.",
+   "Yes, the same shape."
   ],
-  "answer": "The blue circle is the only blue one. The triangle is the only one with corners.",
-  "pic": {
-   "fp": "88sy8b",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10, -8, 440, 208]},
-    {"k": "own", "crop": [-10, -8, 440, 208], "marks": [["paint", "M32 180a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "b"], ["paint", "M188 180a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "g"], ["paint", "M354 180a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "g"]]},
-    {"k": "own", "crop": [-10, -8, 440, 208], "marks": [["oval", 0, 40, 86, 86], ["dot", 365, 44, "r"], ["dot", 320, 122, "r"], ["dot", 410, 122, "r"]]},
-    {"k": "own", "crop": [-10, -8, 440, 208], "marks": [["oval", 0, 40, 86, 86, "b"], ["path", "M323 31h84a14 14 0 0 1 14 14v75a14 14 0 0 1 -14 14h-84a14 14 0 0 1 -14 -14v-75a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  },
-  "note": "The big circle is right too: it is the only big one. Any shape is right with a good reason."
+  "answer": "Yes, both shapes are triangles. One is turned.",
+  "keep": [{"k": "own", "crop": [-40, -34, 730.0, 226]}, {"k": "own", "crop": [-40, -34, 730.0, 226], "marks": [["t", 16.5, 79.0, "1", "k", 28], ["t", 129.5, 79.0, "2", "k", 28], ["t", 73.0, 155.3, "?", "k", 28], ["t", 212.5, 79.0, "1", "k", 28], ["t", 325.5, 79.0, "2", "k", 28], ["t", 269.0, 2.700000000000003, "?", "k", 28]]}, {"k": "own", "crop": [-40, -34, 730.0, 226], "marks": [["t", 16.5, 79.0, "1", "k", 28], ["t", 129.5, 79.0, "2", "k", 28], ["t", 73.0, 155.3, "3", "k", 28], ["t", 212.5, 79.0, "1", "k", 28], ["t", 325.5, 79.0, "2", "k", 28], ["t", 269.0, 2.700000000000003, "3", "k", 28]]}, {"k": "own", "crop": [-40, -34, 730.0, 226], "marks": [["t", 16.5, 79.0, "1", "k", 28], ["t", 129.5, 79.0, "2", "k", 28], ["t", 73.0, 155.3, "3", "k", 28], ["t", 212.5, 79.0, "1", "k", 28], ["t", 325.5, 79.0, "2", "k", 28], ["t", 269.0, 2.700000000000003, "3", "k", 28], ["ring", 396.0, 4.0, 130, 150, "b"]]}]
  },
  "wedo-0": {
   "goal": "We find: the shape that does not belong.",

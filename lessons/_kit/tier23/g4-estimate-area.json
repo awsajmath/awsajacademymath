@@ -24,6 +24,7 @@
   "fe69d4e64b": "Fewer: estimate island A only. Then ask, does B look greater?",
   "0a85d83da0": "Fewer: do sentence 1 only. Then sentence 2.",
   "4ea3996f41": "Prerequisite first: 4 × 100 = 400. Then 14 × 100.",
-  "716eb53466": "Smaller: estimate the area of 5 whole squares first (500 m²), then count the rest."
+  "716eb53466": "Smaller: estimate the area of 5 whole squares first (500 m²), then count the rest.",
+  "2e9eda63ac": "Fewer: count the whole squares only. Then pair the part squares."
  }
 }

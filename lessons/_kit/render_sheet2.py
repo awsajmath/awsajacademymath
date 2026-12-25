@@ -1027,6 +1027,14 @@ def _cell(p, n, cls='', stars=None):
     return gridify(html)
 
 
+def _talk(html, p):
+    """We Do 1 with its Talk first question (talk_first.py)"""
+    t = p.get('talk')
+    if not t: return html
+    import talk_first as TF
+    return TF.cell_talk(html, t['slug'], t, TF.words_of(t['slug']), not re.match(r'pk-|k-', t['slug']))
+
+
 def _tag(html, key):
     """mark a problem cell so the player can find it on the printed page (guide follows the sheet)."""
     return re.sub(r'<div class="((?:hasgrid )?cell)', lambda m: f'<div data-q="{key}" class="{m.group(1)}', html, count=1)
@@ -1258,7 +1266,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
             [_tag(_cell(p, n + 1) if not p.get('big') else plain(p, n + 1), f'ido-{i}')     # sheet=False: an I Do on the slides only (page caps)
              for n, (i, p) in enumerate([(i, p) for i, p in enumerate(L['ido']) if p.get('sheet', True) is not False])])
     if 'wedo' not in skip: section('<div class="bar sec-wedo">We Do<span class="hint">Work with your partner.</span></div>',
-            [_tag(_cell(L['wedo'][i], n + 1) if not L['wedo'][i].get('big') else plain(L['wedo'][i], n + 1), f'wedo-{i}')
+            [_tag(_talk(_cell(L['wedo'][i], n + 1) if not L['wedo'][i].get('big') else plain(L['wedo'][i], n + 1), L['wedo'][i]), f'wedo-{i}')
              for n, i in enumerate(range(len(L['wedo'])) if wedo is None else wedo)])
     ys = L['youdo']
     keep = list(range(len(ys))) if youdo is None else list(youdo)

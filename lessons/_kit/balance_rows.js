@@ -6,6 +6,7 @@
 //   4. a new picture that is small in its box grows until it fills it
 //   node lessons/_kit/balance_rows.js <paper.html>@<problem id>,<problem id> ...      then reprint_text.py
 // --room=8: leave that many px free under each problem (for a page that reprint_text.py says runs over)
+// --grow: rows stay; every picture on those pages grows into the free room of its box (after a run that made pictures smaller)
 // Words, numbers and answers do not change. Pages where every problem fits keep their rows.
 const fs = require('fs'), path = require('path'), http = require('http');
 const { chromium } = require('playwright');
@@ -17,7 +18,7 @@ const F = fs.readFileSync(path.join(__dirname, 'fit_cells.js'), 'utf8'), INSIDE 
 
 const PICK = 'padding:.6mm 4mm;font-size:13pt;line-height:1.2', LINE = 'margin:0;font-size:16pt;line-height:1.35';   // True / False boxes on a page with little room
 
-const balance = `((ids, ROOM) => {
+const balance = `((ids, ROOM, GROW) => {
   const mm = 96 / 25.4, out = { rows: [], svg: {}, vis: {}, lch: {}, grid: [], pick: [], left: [] };
 ${INSIDE}
   const PICK = '${PICK}', LINE = '${LINE}', R = e => e.getBoundingClientRect(), pics = c => [...c.querySelectorAll('svg[data-wp]')].filter(s => !s.parentElement.closest('svg'));
@@ -32,7 +33,8 @@ ${INSIDE}
   };
   const cells = b => [...b.querySelectorAll('.cell[data-q]')], full = b => cells(b).some(bad), STEP = 6;
   document.querySelectorAll('.pbody').forEach(pb => {
-    const mine = cells(pb).filter(c => ids.includes(c.dataset.q)); if (!mine.length) return;
+    let mine = cells(pb).filter(c => ids.includes(c.dataset.q)); if (!mine.length) return;
+    if (GROW) mine = cells(pb);
     const B = [...pb.children].filter(b => b.matches('.blk') && /^height:[\\d.]+px/.test(b.getAttribute('style') || ''));
     const H = B.map(b => parseFloat(b.style.height)), h = H.slice(), set = (i, v) => { h[i] = v; B[i].style.height = v + 'px'; };
     const was = B.map(b => cells(b).filter(bad).length);
@@ -49,7 +51,7 @@ ${INSIDE}
       }
       return false;
     };
-    if (mine.some(bad) || mine.some(c => c.closest('.blk') && full(c.closest('.blk')))) {
+    if (!GROW && (mine.some(bad) || mine.some(c => c.closest('.blk') && full(c.closest('.blk'))))) {
       // lines to write on and squared paper under them: the lines are enough
       for (const c of mine) if (bad(c) && c.querySelector('.wline') && c.querySelector('.gridpad')) { c.querySelector('.gridpad').remove(); out.grid.push(c.dataset.q); }
       let ok = share();
@@ -69,14 +71,20 @@ ${INSIDE}
       if (!ok) B.flatMap(cells).filter(bad).forEach(c => out.left.push(c.dataset.q));
     }
     if (h.some((v, i) => v !== H[i])) out.rows.push({ bi: B.map(b => b.dataset.bi), H, R: h.map(r => +r.toFixed(3)) });
-    for (const c of mine) {                                            // a small picture grows, up to its own size
+    if (GROW) for (const c of mine) {
+      const P = pics(c), v = P.length === 1 && P[0].closest('.vis'); if (!v || bad(c)) continue;
+      const s = P[0], S = R(s), n = parseFloat(s.getAttribute('width')) || s.viewBox.baseVal.width, had = s.style.cssText;
+      const k = Math.min((R(v).height - 8) / S.height, R(c).width * .9 / S.width, n * 1.05 / S.width); if (!(k > 1.15)) continue;
+      size(s, k); if (bad(c) || R(s).bottom > R(v).bottom + 1) { s.style.cssText = had; delete out.svg[s.dataset.wp]; }
+    }
+    if (!GROW) for (const c of mine) {                                            // a small picture grows, up to its own size
       const P = pics(c); if (P.length !== 1 || bad(c)) continue;
       const s = P[0], n = parseFloat(s.getAttribute('width')) || s.viewBox.baseVal.width, W0 = R(s).width, fit0 = out.svg[s.dataset.wp], back = () => { if (fit0) out.svg[s.dataset.wp] = fit0; else delete out.svg[s.dataset.wp]; }; let W = W0;   // fit0 = the size it was made smaller to, above
       while (W * 1.04 <= Math.min(n * 1.05, R(c).width * .92)) { const st = s.style.cssText; size(s, 1.04); if (bad(c)) { s.style.cssText = st; back(); if (W > W0) out.svg[s.dataset.wp] = [R(s).width, R(s).height]; break; } W = R(s).width; }
       if (W < W0 * 1.12 && W > W0) back();
     }
     // the PDF printer does not make a wide picture narrower to fit: every picture says its real size
-    for (const c of mine) for (const s of pics(c)) { const w = R(s); if (!out.svg[s.dataset.wp] && Math.abs((/px$/.test(s.style.width) ? parseFloat(s.style.width) : 0) - w.width) > 2) out.svg[s.dataset.wp] = [w.width, w.height]; }
+    if (!GROW) for (const c of mine) for (const s of pics(c)) { const w = R(s); if (!out.svg[s.dataset.wp] && Math.abs((/px$/.test(s.style.width) ? parseFloat(s.style.width) : 0) - w.width) > 2) out.svg[s.dataset.wp] = [w.width, w.height]; }
   });
   function size(s, k) { const r = R(s), w = r.width * k, t = r.height * k; ['width', 'height', 'min-height', 'max-width', 'max-height'].forEach((p, i) => s.style.setProperty(p, [w + 'px', t + 'px', '0', 'none', 'none'][i], 'important')); if (k < 1 && s.closest('.vis')) { s.closest('.vis').style.minHeight = '0'; out.vis[s.dataset.wp] = 1; } out.svg[s.dataset.wp] = [w, t]; }
   return out;
@@ -99,7 +107,7 @@ function inCell(t, q, fn) {
   for (const a of process.argv.slice(2).filter(a => !a.startsWith('--'))) {
     const [f, ids] = a.split('@');
     await p.goto(`http://127.0.0.1:${srv.address().port}/${path.relative(ROOT, path.resolve(f))}`); await p.evaluate(() => document.fonts.ready);
-    const E = await p.evaluate(`${balance}(${JSON.stringify(ids.split(','))}, ${room})`), t0 = fs.readFileSync(f, 'utf8'); let t = t0;
+    const E = await p.evaluate(`${balance}(${JSON.stringify(ids.split(','))}, ${room}, ${process.argv.includes('--grow')})`), t0 = fs.readFileSync(f, 'utf8'); let t = t0;
     for (const e of E.rows) e.bi.forEach((bi, i) => { t = once(t, `<div style="height:${e.H[i].toFixed(3)}px" data-bi="${bi}"`, `<div style="height:${e.R[i].toFixed(3)}px" data-bi="${bi}"`, f); });
     for (const [wp, [w, h]] of Object.entries(E.svg)) t = t.replace(new RegExp(`<svg\\b[^>]*data-wp="${wp}"[^>]*>`), m => {
       const s = `max-height:none !important;max-width:none !important;width:${w.toFixed(1)}px !important;height:${h.toFixed(1)}px !important;min-height:0 !important;margin-left:auto !important;margin-right:auto !important`;
@@ -109,7 +117,7 @@ function inCell(t, q, fn) {
     for (const [q, s] of Object.entries(E.lch)) t = inCell(t, q, c => c.replace(/<div class="(lch [^"]*)cols1([^"]*)" style="grid-template-rows:repeat\(\d+, auto\)/, (m, x, y) => `<div class="${x}cols2${y}" style="${s}`));
     for (const q of E.grid) t = inCell(t, q, c => c.replace(/<div class="gridpad"[^>]*><\/div>/, ''));
     for (const q of E.pick) t = inCell(t, q, c => c.replace(/class="pick"/g, 'class="pick" style="' + PICK + '"').replace(/<p class="frame">/g, '<p class="frame" style="' + LINE + '">'));
-    if (t !== t0) { n++; fs.writeFileSync(f, t); }
+    if (t !== t0) { n++; fs.writeFileSync(f, t); if (process.argv.includes('--grow')) console.log('GREW', f); }
     if (E.left.length || E.pick.length || Object.keys(E.lch).length) console.log(f, 'two columns:', Object.keys(E.lch).join(' ') || '-', 'smaller boxes:', E.pick.join(' ') || '-', 'STILL OVER:', E.left.join(' ') || '-');
   }
   console.log(n, 'pages changed'); await b.close(); srv.close();

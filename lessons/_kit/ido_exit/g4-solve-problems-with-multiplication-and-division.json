@@ -1,0 +1,319 @@
+{
+ "id": "G4_Solve_problems_mult_and_div",
+ "module": "g4_solve_problems_mult_div",
+ "gap": "The Exit rounds the tables up and asks for the empty seats. The only I Do with a remainder rounds down, and none finds empty seats.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"130 children go on a trip. Each van seats 6 children. How many vans are needed? How many empty seats are in the last van?\", svg=bar_model([\"6\", \"6\", \"6\", \"…\", \"6\", \"?\"], \"130\", None, fills=[BLUE] * 5 + [LORANGE]), work=AN(S(\"130 ÷ 6 = □\", \"Vans: □\", \"Empty seats: □\"), \"21 r 4\", \"22\", \"2\"), a=\"130 ÷ 6 = 21 r 4, so 22 vans. 6 − 4 = 2 empty seats.\", notes=\"21 × 6 = 126. 130 − 126 = 4 children left. They need 1 more van: 22 vans. The last van has 4 children, so 6 − 4 = 2 empty seats.\")",
+   "g": {
+    "intro": "In this problem we find how many vans we need, and the empty seats.",
+    "teach": "130 ÷ 6 = 21 r 4. The 4 children left need a van too, so 22 vans. 6 − 4 = 2 seats are empty.",
+    "how": [
+     "21 × 6 = 126. 130 − 126 = 4 left.",
+     "The 4 children need 1 more van: 22 vans.",
+     "The last van: 6 seats, 4 children. 6 − 4 = 2 empty seats."
+    ],
+    "say": "4 children are left. / They need *1 more van*. | 130 ÷ 6 = [21 r 4]. / [22] vans. / [2] empty seats.",
+    "tier": "Smaller: 14 children, 6 in each van first (3 vans, 4 empty seats). Then 130.",
+    "watch": "Writing 21 vans, or 4 empty seats. Response: “Where do the 4 children sit? How many seats are left in that van?”",
+    "concrete": [
+     "Use 16 cubes and van cards with 6 seats.",
+     "Fill the seats: 2 full vans and 4 cubes left.",
+     "Get 1 more van. Count the empty seats: 2."
+    ],
+    "visual": [
+     "Draw a bar of 130 with parts of 6. The last part is 4.",
+     "Draw the last van: 6 seats, 4 children, 2 empty."
+    ],
+    "words": "Every child needs a seat. What do we do with the 4 children left?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "group",
+      "total": 130,
+      "each": 6,
+      "groups": "?",
+      "unit": "children",
+      "answer": 22
+     },
+     {
+      "k": "column",
+      "op": "÷",
+      "a": 130,
+      "b": 6
+     },
+     {
+      "k": "barbuilder",
+      "story": "130 children. Each van seats 6 children. How many vans are needed? How many empty seats are in the last van?",
+      "target": {
+       "mode": "group",
+       "total": 130,
+       "each": 6,
+       "groups": "?",
+       "unit": "children",
+       "answer": 22
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "The 4 children left need a van too, so we need 1 more van.",
+    "ask": "How many vans, and how many empty seats?",
+    "right": "22 vans and 2 empty seats",
+    "mistake": "Writes 21 vans: leaves 4 children behind."
+   },
+   "steps": {
+    "goal": "We find: the number of vans and the empty seats in the last van.",
+    "steps": [
+     "130 children go in vans of 6. Find 130 ÷ 6.",
+     "21 × 6 = 126. 130 − 126 = 4. There are 21 full vans and 4 children left.",
+     "The 4 children left need 1 more van.",
+     "The last van has 6 seats and 4 children. Find the empty seats: 6 − 4.",
+     "So 130 ÷ 6 = 21 r 4. 22 vans are needed. 2 seats are empty."
+    ],
+    "why": "Every child needs a seat, so the 4 children left need a van too.",
+    "say": [
+     "130 ÷ 6 = 21 r 4.",
+     "4 children need 1 more van.",
+     "22 vans. 2 empty seats."
+    ],
+    "answer": "130 ÷ 6 = 21 r 4. Vans: 22. Empty seats: 2.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Try a small number first: 16 children. Fill vans of 6 seats.",
+       {
+        "k": "grp",
+        "n": 3,
+        "each": 6,
+        "done": 0,
+        "left": 16,
+        "names": [
+         "6 seats",
+         "6 seats",
+         "6 seats"
+        ]
+       }
+      ],
+      [
+       "2 vans are full. 4 children are left. They need a van too.",
+       {
+        "k": "grp",
+        "n": 3,
+        "each": 6,
+        "done": 2,
+        "left": 4,
+        "names": [
+         "full",
+         "full",
+         "1 more van"
+        ]
+       }
+      ],
+      [
+       "Put the 4 children in 1 more van. How many seats are empty?",
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 6,
+        "on": 4,
+        "as": "dot",
+        "top": "6 seats"
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the problem two times. Circle 130 and 6.",
+       {
+        "k": "story",
+        "nums": [
+         "130 children",
+         "6 in each van"
+        ],
+        "q": "How many vans? How many empty seats?"
+       }
+      ],
+      [
+       "Draw a bar of 130. 20 vans seat 120 children. How many are left?",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             120,
+             "20 vans: 120 children",
+             "o"
+            ],
+            [
+             10,
+             "?",
+             "y"
+            ]
+           ],
+           "top": "130 children"
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "20 × 6 = 120",
+          "130 − 120 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "10 are left. 1 more van seats 6. How many are left now?",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             6,
+             "6",
+             "g"
+            ],
+            [
+             4,
+             "?",
+             "y"
+            ]
+           ],
+           "top": "10 children"
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "20 + 1 = 21 full vans",
+          "10 − 6 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "4 children are left. Draw the last van: 6 seats, 4 children.",
+       [
+        {
+         "k": "arr",
+         "r": 1,
+         "c": 6,
+         "on": 4,
+         "as": "dot",
+         "top": "the last van"
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "21 full vans",
+          "4 children left"
+         ]
+        }
+       ]
+      ],
+      [
+       "So count this van too. Then count its empty seats.",
+       [
+        {
+         "k": "arr",
+         "r": 1,
+         "c": 6,
+         "on": 4,
+         "as": "dot",
+         "top": "the last van"
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "130 ÷ 6 = ? r ?",
+          "21 + 1 = ? vans",
+          "6 − 4 = ? empty seats"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "story",
+       "nums": [
+        "130 children",
+        "6 in each van"
+       ],
+       "q": "How many vans? How many empty seats?"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "21 × 6 = 126",
+        "130 − 126 = 4",
+        "130 ÷ 6 = 21 r 4"
+       ]
+      },
+      [
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 6,
+        "on": 4,
+        "h": 210
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "last van: 4 children",
+         "21 vans + 1 van = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 6,
+        "on": 4,
+        "h": 210
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "last van: 6 seats, 4 children",
+         "6 − 4 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 6,
+        "on": 4,
+        "h": 210
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "130 ÷ 6 = 21 r 4",
+         "21 + 1 = 22 vans",
+         "6 − 4 = 2 empty seats"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "16 cubes, 3 six-seat van cards",
+   "show": [
+    "21 r 4"
+   ]
+  }
+ }
+}

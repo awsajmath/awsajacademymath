@@ -29,6 +29,7 @@
   "9c41094342": "Pattern first: round 50, 51, 52, 53, 54, 55 one at a time. Ask, where does it change?",
   "7eec2a915a": "Prerequisite first: 700 is a multiple of 10. Then round 3 to the nearest 10 (0), so 703 rounds to 700.",
   "e8bf97ea47": "Smaller: round 52 first (50). Then put the hundred back: 252.",
-  "9d42b4b04c": "Fewer: check 3 numbers only: 611, 615, 617. Ask, closer to 610 or 620?"
+  "9d42b4b04c": "Fewer: check 3 numbers only: 611, 615, 617. Ask, closer to 610 or 620?",
+  "0704f679e2": "Choice of 2: 80 or 90. Count the jumps: 6 back to 80, 4 on to 90."
  }
 }

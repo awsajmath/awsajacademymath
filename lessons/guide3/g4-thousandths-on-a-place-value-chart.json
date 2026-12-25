@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "The hundredths column is empty, so write 0.",
-   "ask": "What number is on the chart?",
+   "say": "I exchange 1 hundredth for 10 thousandths. 10 + 4 = 14.",
+   "ask": "0.164 = 0.1 + 0.05 + what?",
    "look_for": {
-    "right": "3.102",
-    "mistake": "Writes 3.12: leaves out the 0."
+    "right": "0.014 (way 1: 0.06 + 0.004; part 1: 0.502)",
+    "mistake": "Writes 0.004: forgets the other hundredth."
    }
   },
   {
    "n": 10,
-   "say": "Count the thousandths, then think about the next column.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many hundredths, and what is the number?",
    "look_for": {
-    "right": "1; 0.01",
-    "mistake": "Writes 0.10: moves 2 columns."
+    "right": "Ali: 1; 0.01",
+    "mistake": "Mariam: moves 2 columns, not 1."
    }
   },
   {

@@ -26,6 +26,7 @@
   "aede27cc4c": "Width: 3 − 1 = [2]. / *Area* 18 ÷ [2] = [9]. | 3 + [9] = [12]. / X is [(12, 3)]. / Y is [(12, 1)].",
   "e7dd698b85": "C is *level* with (2, 8), / so y = [8]. | Only one card has y = [8]. / C is [(8, 8)].",
   "1f2217090a": "A square has 4 equal sides. / I add 4 *across* and 4 up. | 2 + 4 = 6. / The vertex is [(6, 6)].",
-  "1690a61c35": "A square has 4 equal sides. / I add 4 *across* and 4 up. | 2 + 4 = [6]. / The vertex is [(6, 6)]."
+  "1690a61c35": "A square has 4 equal sides. / I add 4 *across* and 4 up. | 2 + 4 = [6]. / The vertex is [(6, 6)].",
+  "93ae4bb685": "Each vertex *shares* / 1 coordinate / with each known vertex. | A is [(12, 10)]. / B is [(4, 2)]."
  }
 }

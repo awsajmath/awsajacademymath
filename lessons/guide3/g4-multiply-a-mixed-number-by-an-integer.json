@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Whole times 3, fraction times 3, then add.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 1 2/7 × 3?",
    "look_for": {
-    "right": "3 6/7 (3 + 6/7)",
-    "mistake": "Writes 3 2/7: multiplies only the whole part."
+    "right": "Hessa: 3 6/7 (3 + 6/7)",
+    "mistake": "Majid: multiplies only the whole part."
    }
   },
   {

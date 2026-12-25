@@ -134,20 +134,22 @@
   "answer": "backward (circle backward)"
  },
  "wedo-1": {
-  "goal": "We decide: is a quarter turn clockwise a left turn or a right turn.",
+  "goal": "We find: where the route goes.",
   "steps": [
-   "Clockwise is the way clock hands go.",
-   "Stand up. Make a quarter turn clockwise.",
-   "You turn to the side of your right hand.",
-   "So a quarter turn clockwise is the same as turn right."
+   "The arrow faces right. Move 1 square right.",
+   "Turn left. Now face up.",
+   "Count 2 squares forward.",
+   "So draw 1 square right, then 2 squares up. Stop in the top row."
   ],
-  "why": "Clock hands go to the right from the top, so clockwise is a right turn.",
+  "why": "A turn changes which way is forward.",
   "say": [
-   "Turn the way clock hands go.",
-   "You face right.",
-   "Circle turn right."
+   "Move 1 square forward.",
+   "Turn left.",
+   "Move 2 squares forward."
   ],
-  "answer": "turn right"
+  "answer": "The route goes 1 square right, then 2 squares up. It stops in the top row.",
+  "pic": {"fp": "1wn8ov0", "make": [["Make this grid on the floor. Stand at the start. Face the way the arrow shows.", {"k": "own", "marks": [["path", "M9.0 153.0H75.0V219.0H9.0Z", "g"]]}], ["Move 1 square forward.", {"k": "own", "marks": [["fill", 8.0, 152.0, 68.0, 68.0, "w"], ["fill", 95.8848, 167.88479999999998, 36.2304, 36.2304, "w"], ["path", "M87.36 186.0A26.64 26.64 0 1 1 140.64 186.0A26.64 26.64 0 1 1 87.36 186.0Z", "b"], ["arrow", 96.72, 186.0, 131.28, 186.0, "b"], ["arrow", 20.4, 186.0, 83.8, 186.0, "r"]]}], ["Turn left. Stay in the same square.", {"k": "own", "marks": [["fill", 8.0, 152.0, 68.0, 68.0, "w"], ["fill", 95.8848, 167.88479999999998, 36.2304, 36.2304, "w"], ["path", "M87.36 186.0A26.64 26.64 0 1 1 140.64 186.0A26.64 26.64 0 1 1 87.36 186.0Z", "b"], ["arrow", 114.0, 203.28, 114.0, 168.72, "b"]]}], ["Move 2 squares forward. Count: 1, ... Where do you stop?", {"k": "own", "marks": [["fill", 8.0, 152.0, 68.0, 68.0, "w"], ["fill", 95.8848, 95.8848, 36.2304, 36.2304, "w"], ["path", "M87.36 114.0A26.64 26.64 0 1 1 140.64 114.0A26.64 26.64 0 1 1 87.36 114.0Z", "b"], ["arrow", 114.0, 131.28, 114.0, 96.72, "b"], ["t", 86.6, 88.1, "1", "b", 20]]}]], "see": [["Point to the start. The arrow shows forward.", {"k": "own", "marks": [["path", "M9.0 153.0H75.0V219.0H9.0Z", "g"]]}], ["Step 1: move 1 square forward. Draw an arrow.", {"k": "own", "marks": [["arrow", 70.8, 186.0, 114.0, 186.0, "r"], ["t", 92.4, 164.4, "1", "b", 26]]}], ["Step 2: turn left. Which way is forward now?", {"k": "own", "marks": [["arrow", 70.8, 186.0, 114.0, 186.0, "r"], ["t", 114.0, 114.0, "?", "o", 34], ["t", 186.0, 186.0, "?", "o", 34]]}], ["Step 3: move 2 squares. Draw the first one.", {"k": "own", "marks": [["arrow", 70.8, 186.0, 114.0, 186.0, "r"], ["arrow", 114.0, 186.0, 114.0, 114.0, "b"], ["t", 92.4, 92.4, "1", "b", 26]]}], ["So draw 1 more square. Then stop.", {"k": "own", "marks": [["arrow", 70.8, 186.0, 114.0, 186.0, "r"], ["arrow", 114.0, 186.0, 114.0, 114.0, "b"], ["t", 92.4, 92.4, "1", "b", 26]]}]], "write": [{"k": "own", "marks": [["arrow", 70.8, 186.0, 114.0, 186.0, "r"], ["t", 92.4, 164.4, "1", "b", 26]]}, {"k": "own", "marks": [["arrow", 70.8, 186.0, 114.0, 186.0, "r"], ["t", 114.0, 114.0, "?", "o", 34], ["t", 186.0, 186.0, "?", "o", 34]]}, {"k": "own", "marks": [["arrow", 70.8, 186.0, 114.0, 186.0, "r"], ["arrow", 114.0, 186.0, 114.0, 114.0, "b"], ["t", 92.4, 92.4, "1", "b", 26]]}, {"k": "own", "marks": [["arrow", 70.8, 186, 114, 186, "r"], ["t", 92.4, 164.4, "1", "r", 26], ["arrow", 114, 186, 114, 42, "b"], ["t", 92.4, 92.4, "1", "b", 26], ["t", 92.4, 20.4, "2", "b", 26]]}]},
+  "note": "The route does not end at the tree. The tree is only on the grid."
  },
  "youdo-0": {
   "goal": "We decide: is a quarter turn clockwise the same as a right turn?",
@@ -396,43 +398,20 @@
   "fill": ["3", "1", "3"]
  },
  "ido-1": {
-  "goal": "We find: where the route goes.",
+  "goal": "We decide: is a quarter turn clockwise a left turn or a right turn.",
   "steps": [
-   "The arrow faces right. Move 1 square right.",
-   "Turn left. Now face up.",
-   "Count 2 squares forward.",
-   "So draw 1 square right, then 2 squares up. Stop in the top row."
+   "Clockwise is the way clock hands go.",
+   "Stand up. Make a quarter turn clockwise.",
+   "You turn to the side of your right hand.",
+   "So a quarter turn clockwise is the same as turn right."
   ],
-  "why": "A turn changes which way is forward.",
+  "why": "Clock hands go to the right from the top, so clockwise is a right turn.",
   "say": [
-   "Move 1 square forward.",
-   "Turn left.",
-   "Move 2 squares forward."
+   "Turn the way clock hands go.",
+   "You face right.",
+   "Circle turn right."
   ],
-  "answer": "The route goes 1 square right, then 2 squares up. It stops in the top row.",
-  "pic": {
-   "fp": "1wn8ov0",
-   "make": [
-    ["Make this grid on the floor. Stand at the start. Face the way the arrow shows.", {"k": "own", "marks": [["path", "M9.0 153.0H75.0V219.0H9.0Z", "g"]]}],
-    ["Move 1 square forward.", {"k": "own", "marks": [["fill", 8.0, 152.0, 68.0, 68.0, "w"], ["fill", 95.8848, 167.88479999999998, 36.2304, 36.2304, "w"], ["path", "M87.36 186.0A26.64 26.64 0 1 1 140.64 186.0A26.64 26.64 0 1 1 87.36 186.0Z", "b"], ["arrow", 96.72, 186.0, 131.28, 186.0, "b"], ["arrow", 20.4, 186.0, 83.8, 186.0, "r"]]}],
-    ["Turn left. Stay in the same square.", {"k": "own", "marks": [["fill", 8.0, 152.0, 68.0, 68.0, "w"], ["fill", 95.8848, 167.88479999999998, 36.2304, 36.2304, "w"], ["path", "M87.36 186.0A26.64 26.64 0 1 1 140.64 186.0A26.64 26.64 0 1 1 87.36 186.0Z", "b"], ["arrow", 114.0, 203.28, 114.0, 168.72, "b"]]}],
-    ["Move 2 squares forward. Count: 1, ... Where do you stop?", {"k": "own", "marks": [["fill", 8.0, 152.0, 68.0, 68.0, "w"], ["fill", 95.8848, 95.8848, 36.2304, 36.2304, "w"], ["path", "M87.36 114.0A26.64 26.64 0 1 1 140.64 114.0A26.64 26.64 0 1 1 87.36 114.0Z", "b"], ["arrow", 114.0, 131.28, 114.0, 96.72, "b"], ["t", 86.6, 88.1, "1", "b", 20]]}]
-   ],
-   "see": [
-    ["Point to the start. The arrow shows forward.", {"k": "own", "marks": [["path", "M9.0 153.0H75.0V219.0H9.0Z", "g"]]}],
-    ["Step 1: move 1 square forward. Draw an arrow.", {"k": "own", "marks": [["arrow", 70.8, 186.0, 114.0, 186.0, "r"], ["t", 92.4, 164.4, "1", "b", 26]]}],
-    ["Step 2: turn left. Which way is forward now?", {"k": "own", "marks": [["arrow", 70.8, 186.0, 114.0, 186.0, "r"], ["t", 114.0, 114.0, "?", "o", 34], ["t", 186.0, 186.0, "?", "o", 34]]}],
-    ["Step 3: move 2 squares. Draw the first one.", {"k": "own", "marks": [["arrow", 70.8, 186.0, 114.0, 186.0, "r"], ["arrow", 114.0, 186.0, 114.0, 114.0, "b"], ["t", 92.4, 92.4, "1", "b", 26]]}],
-    ["So draw 1 more square. Then stop.", {"k": "own", "marks": [["arrow", 70.8, 186.0, 114.0, 186.0, "r"], ["arrow", 114.0, 186.0, 114.0, 114.0, "b"], ["t", 92.4, 92.4, "1", "b", 26]]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["arrow", 70.8, 186.0, 114.0, 186.0, "r"], ["t", 92.4, 164.4, "1", "b", 26]]},
-    {"k": "own", "marks": [["arrow", 70.8, 186.0, 114.0, 186.0, "r"], ["t", 114.0, 114.0, "?", "o", 34], ["t", 186.0, 186.0, "?", "o", 34]]},
-    {"k": "own", "marks": [["arrow", 70.8, 186.0, 114.0, 186.0, "r"], ["arrow", 114.0, 186.0, 114.0, 114.0, "b"], ["t", 92.4, 92.4, "1", "b", 26]]},
-    {"k": "own", "marks": [["arrow", 70.8, 186, 114, 186, "r"], ["t", 92.4, 164.4, "1", "r", 26], ["arrow", 114, 186, 114, 42, "b"], ["t", 92.4, 92.4, "1", "b", 26], ["t", 92.4, 20.4, "2", "b", 26]]}
-   ]
-  },
-  "note": "The route does not end at the tree. The tree is only on the grid."
+  "answer": "turn right"
  },
  "youdo-4": {
   "goal": "We find: the route to the star.",

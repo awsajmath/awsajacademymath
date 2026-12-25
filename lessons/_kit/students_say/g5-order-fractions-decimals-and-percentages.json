@@ -24,6 +24,7 @@
   "e5ad251e20": "I write both / as *percents*. | 4 fifths = [80]%. / [80]% [<] 85%.",
   "c1e9350fa2": "I write them all / as *hundredths* first. | [13], [21], [70], [90]. / [13 hundredths], [21%], / [7 tenths], [0.9].",
   "0ad009c21f": "I write each / in the *same form*. / 0.4 = [40]%, 0.09 = [9]%. | The answers are / [true], [true], [false].",
-  "d16e2e10a8": "The whole is *100%*. | [25%], [30%], 20%: [Bea] eats most. / [25] + [30] + 20 = [75]. / [25%] is left."
+  "d16e2e10a8": "The whole is *100%*. | [25%], [30%], 20%: [Bea] eats most. / [25] + [30] + 20 = [75]. / [25%] is left.",
+  "5852b4521e": "Each jump is *1 tenth*. / I change each / to a decimal. | 0.1 = [D]. 0.55 = [A]. / 3 fourths = 0.75 = [C]. / 90% = 0.9 = [B]."
  }
 }

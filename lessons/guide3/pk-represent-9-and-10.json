@@ -9,7 +9,7 @@
   {"n": 7, "say": "Count to check; the last number is how many.", "ask": "How many in a full ten frame?", "look_for": {"right": "There are 10 in all.", "mistake": "Counts a gap as a counter."}},
   {"n": 8, "say": "I count the dots and show my fingers.", "ask": "How many dots?", "look_for": {"right": "9: 5 and 4. Show 5 fingers and 4 fingers.", "mistake": "Shows 10 fingers."}},
   {"n": 9, "say": "I show 10 on the ten frame.", "ask": "Is every box full?", "look_for": {"right": "10 counters: the ten frame is full.", "mistake": "Leaves a gap."}},
-  {"n": 10, "say": "This plate is 5, so start at 6.", "ask": "How many dots?", "look_for": {"right": "10: 5 and 5. Show all 10 fingers.", "mistake": "Counts the first plate again from 1."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many dots?", "look_for": {"right": "Rashid: 10: 5 and 5. Show all 10 fingers.", "mistake": "Dana: counts only one plate."}},
   {"n": 11, "say": "Show 9 on the bead string.", "ask": "How many beads do we push across?", "look_for": {"right": "9 beads across: 5 red and 4 blue.", "mistake": "Pushes all 10 beads."}},
   {"n": 12, "say": "Show 10 on the bead string.", "ask": "How many red and how many blue?", "look_for": {"right": "10 beads: 5 red and 5 blue.", "mistake": "Counts every bead from 1."}},
   {"n": 13, "say": "Count the cubes and find the number card.", "ask": "Which card is it?", "look_for": {"right": "9: 5 and 4. Find the card 9.", "mistake": "Picks the 10 card."}},

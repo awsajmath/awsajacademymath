@@ -60,21 +60,23 @@
   "answer": "2.35 > 1.62."
  },
  "ido-1": {
-  "goal": "We find: < or > for 3.42 and 3.27.",
+  "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
-   "The ones are the same.",
-   "Compare the tenths: 4 and 2.",
-   "4 is greater than 2.",
-   "So write >: 3.42 > 3.27."
+   "Write 0.9 as 0.90. The ones are the same.",
+   "Compare the tenths: 5 and 9. So 0.58 is less.",
+   "Write 0.2 as 0.20. Every digit is the same.",
+   "So 0.58 < 0.9 and 0.2 = 0.20."
   ],
-  "why": "The first different column decides: 4 tenths is more than 2 tenths.",
+  "why": "The first different column decides. A 0 at the end does not change a decimal.",
   "say": [
-   "Start at the left.",
-   "First different column: the tenths.",
-   "3.42 is greater than 3.27."
+   "Write 0.9 as 0.90.",
+   "5 tenths are less than 9 tenths.",
+   "0.2 is equal to 0.20."
   ],
-  "answer": "3.42 > 3.27."
+  "answer": "0.58 < 0.9 and 0.2 = 0.20.",
+  "keep": [{"k": "pv", "cols": "O . t h", "rows": ["0.58", "0.9"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.58", "0.90"], "hl": ["O"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.58", "0.90"], "hl": ["t"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.20", "0.20"]}, {"k": "eq", "rows": ["0.58 < 0.9", "0.2 = 0.20"]}],
+  "pic": {"make": [["Shade 0.58 on a hundred square: 5 columns and 8 squares.", {"k": "sq100", "n": 50, "n2": 8, "names": ["0.58"]}], ["Shade 0.9 on a hundred square: 9 columns. Which has more squares, 0.58 or 0.9?", {"k": "sq100", "n": 90, "names": ["0.9"]}], ["Shade 0.2: 2 columns. Shade 0.20: 20 squares. Are they the same?", {"k": "sq100", "n": 20, "names": ["0.2"]}]], "see": [["Write 0.58 and 0.9 in a place value chart.", {"k": "pv", "cols": "O . t h", "rows": ["0.58", "0.9"]}], ["Write a 0 at the end of 0.9. Look at the tenths. Which is less?", [{"k": "pv", "cols": "O . t h", "rows": ["0.58", "0.90"], "hl": ["t"]}, {"k": "gk", "p": [["eq", "0.58 [?] 0.9", 36]]}]], ["Write 0.2 and 0.20. Look at each digit. Are they the same?", [{"k": "pv", "cols": "O . t h", "rows": ["0.20", "0.20"]}, {"k": "gk", "p": [["eq", "0.2 [?] 0.20", 36]]}]]]}
  },
  "ido-2": {
   "goal": "We find: < or > for 4.56 and 4.52.",

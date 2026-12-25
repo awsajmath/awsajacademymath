@@ -30,21 +30,22 @@
   "answer": "4 hundreds = 400."
  },
  "ido-1": {
-  "goal": "We find: the number shown.",
+  "goal": "We find: the counters Sara still needs to make 563.",
   "steps": [
-   "Count each kind of block. Write each count in its box.",
-   "Hundreds: 2. Tens: 5. Ones: 8.",
-   "Read the digits from the left.",
-   "So the number is 258."
+   "563 needs 5 hundreds, 6 tens and 3 ones.",
+   "Sara has 3 hundreds, 3 tens and 1 one.",
+   "Subtract in each place: 5 − 3, 6 − 3 and 3 − 1.",
+   "So 2 hundreds, 3 tens and 2 ones are missing."
   ],
-  "why": "Each count is the digit in its column: 2 hundreds, 5 tens and 8 ones is 258.",
+  "why": "331 and 232 more makes 563.",
   "say": [
-   "Count each column.",
-   "Read the digits from the left.",
-   "The number is 258."
+   "563 needs 5, 6 and 3.",
+   "Sara has 3, 3 and 1.",
+   "2, 3 and 2 are missing."
   ],
-  "answer": "2 hundreds, 5 tens and 8 ones. The number is 258.",
-  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+  "answer": "2 hundreds, 3 tens and 2 ones are missing.",
+  "keep": [[{"k": "pv", "cols": "H T O", "rows": [["Needs", "563"]]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 6, "O": 3}]}], [{"k": "pv", "cols": "H T O", "rows": [["Needs", "563"], ["Has", "331"]]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 3, "O": 1}]}], {"k": "pv", "cols": "H T O", "rows": [["Needs", "563"], ["Has", "331"], ["Missing", "???"]], "hl": []}, [{"k": "pv", "cols": "H T O", "rows": [["Needs", "563"], ["Has", "331"], ["Missing", "232"]], "hl": []}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 3, "O": 2}]}]],
+  "pic": {"first": true, "make": [["Take Sara's counters. Put them on a mat.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 3, "O": 1}]}], ["Make 563 on a second mat. Put it under the first mat.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 3, "O": 1}]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 6, "O": 3}]}]], ["Compare the 2 mats, one column at a time. How many more counters does Sara need?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 3, "O": 1}]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 6, "O": 3}], "hl": ["H"]}]]], "see": [["Look at Sara's counters. Sara wants to make 563.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 3, "O": 1}]}], ["563 needs 5 hundreds, 6 tens and 3 ones. How many of each does Sara have?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 3, "O": 1}]}, {"k": "pv", "cols": "H T O", "rows": [["Needs", "563"], ["Has", "331"]], "hl": []}]], ["Look at the hundreds. Sara has 3. 563 needs 5. How many more?", {"k": "pv", "cols": "H T O", "rows": [["Needs", "563"], ["Has", "331"], ["Missing", "???"]], "hl": ["H"]}], ["Look at the tens. Sara has 3. 563 needs 6. How many more?", {"k": "pv", "cols": "H T O", "rows": [["Needs", "563"], ["Has", "331"], ["Missing", "2??"]], "hl": ["T"]}], ["So look at the ones too. Write how many of each counter are missing.", {"k": "pv", "cols": "H T O", "rows": [["Needs", "563"], ["Has", "331"], ["Missing", "23?"]], "hl": ["O"]}]]}
  },
  "ido-2": {
   "goal": "We find: the number shown.",

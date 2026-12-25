@@ -28,6 +28,7 @@
   "f096d43e59": "Choice of 2: show only a) 9 + 3 and b) 90 + 3. Ask, what is 9 tens worth?",
   "c3bc987b09": "Smaller: 2 rods and 1 cube first, 20 + 1 = 21. Then 7 rods.",
   "8e1d15e3e0": "Prerequisite first: 90 is 9 tens, 5 is 5 ones. Then ask, is it 59 or 95?",
-  "9fe18cb5a6": "Point: point to each part, 60 and 6. Then say 66 = 60 + 6."
+  "9fe18cb5a6": "Point: point to each part, 60 and 6. Then say 66 = 60 + 6.",
+  "afb14178c3": "Give the first step: 6 tens + 4 ones is written. Student writes 60 + 4."
  }
 }

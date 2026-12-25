@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Take 6 from both sides with me.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 13 − 6?",
    "look_for": {
-    "right": "7",
-    "mistake": "Writing 19: adds 6."
+    "right": "Sara: 7",
+    "mistake": "Nasser: adds 6 and does not take it away."
    }
   },
   {

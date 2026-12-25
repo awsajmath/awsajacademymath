@@ -27,6 +27,7 @@
   "1e3d5ed650": "Fewer: do the first 2 sentences only. Build 3 by 2 by 2 with real cubes.",
   "91db520d4a": "Give the first step: 1 layer of 4 by 3 = 12 is given. Student finds how many layers make 24.",
   "3b18a6858c": "Give the first step: 1 layer = 8 is written. Student counts the layers and multiplies.",
-  "4ee8456a0b": "Give the first step: bottom layer = 9 is written. Student counts the top layer and adds."
+  "4ee8456a0b": "Give the first step: bottom layer = 9 is written. Student counts the top layer and adds.",
+  "8566df513b": "Fewer: count 1 layer only first (10). Then count the layers."
  }
 }

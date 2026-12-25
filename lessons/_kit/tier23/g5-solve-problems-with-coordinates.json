@@ -25,6 +25,7 @@
   "467f2a3c42": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "4563f6682f": "Choice of 2: (0, 4) or (4, 0). Ask, which has y = 4?",
   "2350d6cc16": "Smaller: 0 to 3 first (3 units). Then start at −2.",
-  "08dfff2bee": "Give the first step: x = −5 (same as A) is written. Student finds y from C."
+  "08dfff2bee": "Give the first step: x = −5 (same as A) is written. Student finds y from C.",
+  "823d8a461b": "Give the first step: x = 2 is written. Student writes y = 1."
  }
 }

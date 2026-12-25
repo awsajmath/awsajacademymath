@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Find the 0 on the arm.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the angle?",
    "look_for": {
-    "right": "45°",
-    "mistake": "Writes 135°: reads the wrong scale."
+    "right": "Rashid: 45°",
+    "mistake": "Noor: reads the wrong scale."
    }
   },
   {

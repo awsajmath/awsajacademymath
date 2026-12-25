@@ -31,6 +31,7 @@
   "c0a4570c01": "The arrow is / *halfway* / between 70 and 80. | It is about [75]. / I circle [False].",
   "e3bec0cdf8": "The line starts at 80 / and ends at 90. / Find *halfway*. | It is about [85].",
   "78671b9d9e": "Find the two 10s. / Which 10 / is *closer*? | 82 is just past [80]. / 59 is close to [60]. / 71 is just past [70].",
-  "1d750f3837": "The arrow is before *halfway*. / It is closer to 10. | [Sara] is right."
+  "1d750f3837": "The arrow is before *halfway*. / It is closer to 10. | [Sara] is right.",
+  "d773cca844": "Halfway is 75. / The arrow is before it, / *closer to* 70. | It is about [72]."
  }
 }

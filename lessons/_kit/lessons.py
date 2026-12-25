@@ -1208,6 +1208,8 @@ _load_defs()
 import extra_new as _XN; _XN.add_items(LESSONS, globals())
 # practice that matches the exit ticket: new numbers for repeated exits, You Do problems on the exit skill (exit_match.py, Tim, 24 Dec)
 import exit_match as _EM; _EM.change(LESSONS, globals())
+# the I Do shows what the Exit ticket asks (ido_exit.py), then We Do 1 is a Talk first question (talk_first.py) (Tim, 25 Dec)
+import ido_exit as _IE, talk_first as _TF; _IE.change(LESSONS, globals()); _TF.change(LESSONS)
 # a challenge problem in every lesson, one in You Do and one in Extra Practice (lesson_challenge/build.py, Tim, 25 Dec)
 def _lesson_challenge():
     import importlib.util, os

@@ -1,0 +1,380 @@
+{
+ "id": "G3_Represent_numbers_to_1000",
+ "module": "g3_represent_numbers_to_1000",
+ "gap": "Exit question 2 asks which counters are missing to make a number. No I Do shows this.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Sara wants to make 563. She has these counters. What counters are missing?\", svg=svg.pv_counters(3, 3, 1, r=19), work=HTO, a=\"2 hundreds, 3 tens, 2 ones are missing.\", notes=\"563 needs 5 hundreds, 6 tens and 3 ones. Sara has 3 hundreds, 3 tens and 1 one. Missing: 5 − 3 = 2 hundreds, 6 − 3 = 3 tens, 3 − 1 = 2 ones.\")",
+   "g": {
+    "intro": "In this problem we find the counters Sara still needs for 563.",
+    "teach": "Compare one column at a time. 563 needs 5 hundreds. Sara has 3, so 2 hundreds are missing.",
+    "how": [
+     "563 is 5 hundreds, 6 tens, 3 ones.",
+     "Sara has 3 hundreds, 3 tens, 1 one.",
+     "Subtract: 5 − 3 = 2, 6 − 3 = 3, 3 − 1 = 2."
+    ],
+    "say": "563 is 5 hundreds, / 6 tens, 3 ones. / I *compare* each column. | [2] hundreds, [3] tens / and [2] ones are missing.",
+    "tier": "Hundreds only: 5 needed, 3 there. How many more? Then tens, then ones.",
+    "watch": "Writing 3, 3, 1 (what Sara has). Response: “How many more does Sara need?”",
+    "concrete": [
+     "Build 563 on one mat and 331 on another.",
+     "Compare the hundreds, then the tens, then the ones.",
+     "Add counters until the mats are the same."
+    ],
+    "visual": [
+     "Write 5, 6, 3 under H, T, O.",
+     "Write 3, 3, 1 under them.",
+     "Write what is missing in each column."
+    ],
+    "words": "What does 563 need? What does Sara have? How many more?",
+    "best": [
+     {
+      "k": "base10",
+      "a": 331,
+      "op": "show",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "pvchart",
+      "digits": 331
+     },
+     {
+      "k": "arrowcards",
+      "n": 563,
+      "split": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "I compare one column at a time: what 563 needs and what Sara has.",
+    "ask": "How many more hundreds does Sara need?",
+    "right": "2 hundreds, 3 tens and 2 ones",
+    "mistake": "Writes 3, 3, 1: counts what Sara has, not what is missing."
+   },
+   "steps": {
+    "goal": "We find: the counters Sara still needs to make 563.",
+    "steps": [
+     "563 needs 5 hundreds, 6 tens and 3 ones.",
+     "Sara has 3 hundreds, 3 tens and 1 one.",
+     "Subtract in each place: 5 − 3, 6 − 3 and 3 − 1.",
+     "So 2 hundreds, 3 tens and 2 ones are missing."
+    ],
+    "why": "331 and 232 more makes 563.",
+    "say": [
+     "563 needs 5, 6 and 3.",
+     "Sara has 3, 3 and 1.",
+     "2, 3 and 2 are missing."
+    ],
+    "answer": "2 hundreds, 3 tens and 2 ones are missing.",
+    "keep": [
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        [
+         "Needs",
+         "563"
+        ]
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "cnt": [
+        {
+         "H": 5,
+         "T": 6,
+         "O": 3
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        [
+         "Needs",
+         "563"
+        ],
+        [
+         "Has",
+         "331"
+        ]
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "cnt": [
+        {
+         "H": 3,
+         "T": 3,
+         "O": 1
+        }
+       ]
+      }
+     ],
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       [
+        "Needs",
+        "563"
+       ],
+       [
+        "Has",
+        "331"
+       ],
+       [
+        "Missing",
+        "???"
+       ]
+      ],
+      "hl": []
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        [
+         "Needs",
+         "563"
+        ],
+        [
+         "Has",
+         "331"
+        ],
+        [
+         "Missing",
+         "232"
+        ]
+       ],
+       "hl": []
+      },
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "cnt": [
+        {
+         "H": 2,
+         "T": 3,
+         "O": 2
+        }
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Take Sara's counters. Put them on a mat.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "cnt": [
+         {
+          "H": 3,
+          "T": 3,
+          "O": 1
+         }
+        ]
+       }
+      ],
+      [
+       "Make 563 on a second mat. Put it under the first mat.",
+       [
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "cnt": [
+          {
+           "H": 3,
+           "T": 3,
+           "O": 1
+          }
+         ]
+        },
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "cnt": [
+          {
+           "H": 5,
+           "T": 6,
+           "O": 3
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Compare the 2 mats, one column at a time. How many more counters does Sara need?",
+       [
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "cnt": [
+          {
+           "H": 3,
+           "T": 3,
+           "O": 1
+          }
+         ]
+        },
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "cnt": [
+          {
+           "H": 5,
+           "T": 6,
+           "O": 3
+          }
+         ],
+         "hl": [
+          "H"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at Sara's counters. Sara wants to make 563.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "cnt": [
+         {
+          "H": 3,
+          "T": 3,
+          "O": 1
+         }
+        ]
+       }
+      ],
+      [
+       "563 needs 5 hundreds, 6 tens and 3 ones. How many of each does Sara have?",
+       [
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "cnt": [
+          {
+           "H": 3,
+           "T": 3,
+           "O": 1
+          }
+         ]
+        },
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "rows": [
+          [
+           "Needs",
+           "563"
+          ],
+          [
+           "Has",
+           "331"
+          ]
+         ],
+         "hl": []
+        }
+       ]
+      ],
+      [
+       "Look at the hundreds. Sara has 3. 563 needs 5. How many more?",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "rows": [
+         [
+          "Needs",
+          "563"
+         ],
+         [
+          "Has",
+          "331"
+         ],
+         [
+          "Missing",
+          "???"
+         ]
+        ],
+        "hl": [
+         "H"
+        ]
+       }
+      ],
+      [
+       "Look at the tens. Sara has 3. 563 needs 6. How many more?",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "rows": [
+         [
+          "Needs",
+          "563"
+         ],
+         [
+          "Has",
+          "331"
+         ],
+         [
+          "Missing",
+          "2??"
+         ]
+        ],
+        "hl": [
+         "T"
+        ]
+       }
+      ],
+      [
+       "So look at the ones too. Write how many of each counter are missing.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "rows": [
+         [
+          "Needs",
+          "563"
+         ],
+         [
+          "Has",
+          "331"
+         ],
+         [
+          "Missing",
+          "23?"
+         ]
+        ],
+        "hl": [
+         "O"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "Place value counters (100, 10, 1), 2 place value mats",
+   "show": [
+    "2",
+    "3",
+    "2"
+   ]
+  }
+ }
+}

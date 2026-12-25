@@ -172,29 +172,19 @@
   }
  },
  "ido-1": {
-  "goal": "We find: what Joud does on Thursday.",
+  "goal": "We find: the day after Sunday.",
   "steps": [
-   "Point and say the days.",
-   "Stop at Thursday. What do you see?",
-   "So on Thursday Joud bakes cookies."
+   "Find Sunday. Point to it.",
+   "Step 1 day on. What day is it?",
+   "So after Sunday comes Monday."
   ],
-  "why": "The days always come in the same order.",
+  "why": "After means the next day.",
   "say": [
-   "Sunday, Monday, Tuesday.",
-   "Wednesday, Thursday.",
-   "On Thursday Joud bakes cookies."
+   "Sunday, Monday.",
+   "After Sunday comes Monday."
   ],
-  "answer": "On Thursday Joud bakes cookies.",
-  "pic": {
-   "fp": "1gy12de",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -52, 692, 204]},
-    {"k": "own", "crop": [-6, -52, 692, 204], "marks": [["path", "M52 -2Q96.0 -52 140 -2M138.0 -13.8L140 -2L128.5 -5.5", "o"], ["path", "M156 -2Q196.0 -52 236 -2M234.5 -13.9L236 -2L224.7 -6.1", "o"], ["path", "M252 -2Q292.0 -52 332 -2M330.5 -13.9L332 -2L320.7 -6.1", "o"], ["path", "M348 -2Q392.0 -52 436 -2M434.0 -13.8L436 -2L424.5 -5.5", "o"], ["path", "M399 -1h74a14 14 0 0 1 14 14v119a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-119a14 14 0 0 1 14 -14Z", "y"]]},
-    {"k": "own", "crop": [-6, -52, 692, 204], "marks": [["path", "M399 -1h74a14 14 0 0 1 14 14v119a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-119a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "After Sunday comes Monday.",
+  "keep": [{"k": "own", "crop": [-6, -52, 692, 204], "marks": [["ring", 7, 2, 90, 143]]}, {"k": "own", "crop": [-6, -52, 692, 204], "marks": [["ring", 7, 2, 90, 143], ["path", "M52 -2Q100 -52 148 -2M145.4 -13.7L148 -2L136.4 -5", "o"]]}, {"k": "own", "crop": [-6, -52, 692, 204], "marks": [["path", "M52 -2Q100 -52 148 -2M145.4 -13.7L148 -2L136.4 -5", "o"], ["fill", 106, 52, 84, 84, "w"], ["t", 148, 94, "Mon", "b", 30], ["ring", 103, 2, 90, 143, "b"]]}]
  },
  "wedo-0": {
   "goal": "We find: the day after Friday.",

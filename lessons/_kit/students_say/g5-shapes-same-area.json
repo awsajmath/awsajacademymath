@@ -25,6 +25,7 @@
   "2f6c394827": "For a rectangle, / *area* is length × width. | 7 × 2 = [14] cm².",
   "338b68b7ae": "I *split* the shape / and count row by row. | 3 + 6 + 6 = [15]. / The area is [15] cm².",
   "18b79cac0b": "Each *factor pair* / makes a rectangle. | [1 by 12], [2 by 6] / or [3 by 4].",
-  "fc5265b05d": "I start at 1. / I stop when the *pairs repeat*. | [1 × 24], [2 × 12], / [3 × 8], [4 × 6]."
+  "fc5265b05d": "I start at 1. / I stop when the *pairs repeat*. | [1 × 24], [2 × 12], / [3 × 8], [4 × 6].",
+  "9282a353dd": "It is not a *rectangle*, / so I count rows. | 2 + 2 + 8 = [12]. / It is [false]."
  }
 }

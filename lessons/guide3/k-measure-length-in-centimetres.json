@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: centimeter, ruler and length.", "ask": "What does “centimeter” mean?", "look_for": {"right": "A centimeter is a small unit of length.", "mistake": "Thinks a centimeter can be any size."}},
   {"n": 8, "say": "Let's measure a pencil in cm.", "ask": "How long is the pencil?", "look_for": {"right": "8 cm", "mistake": "Reads 9 (the next number)."}},
   {"n": 9, "say": "Let's check Eman.", "ask": "Is Eman right?", "look_for": {"right": "No. It starts at 2, so it is 4 cm.", "mistake": "Agrees with Eman: reads the end number, not from 0."}},
-  {"n": 10, "say": "Let's measure a crayon.", "ask": "How long is the crayon?", "look_for": {"right": "6 cm", "mistake": "Writes 5 (starts to count at 1, not 0)."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How long is the crayon?", "look_for": {"right": "Noor: 6 cm", "mistake": "Talal: starts to count at 1, not 0."}},
   {"n": 11, "say": "Let's compare 2 lines.", "ask": "Which line is longer?", "look_for": {"right": "B. B is 10 cm. A is 7 cm.", "mistake": "Circles A: guesses by look, does not read the cm."}},
   {"n": 12, "say": "Let's find the nearest cm.", "ask": "How long is it to the nearest cm?", "look_for": {"right": "about 5 cm (nearer to 5 than to 6)", "mistake": "Writes 6 (the next number)."}},
   {"n": 13, "say": "Let's find how long Nasser's line could be.", "ask": "Which length could it be?", "look_for": {"right": "8 cm (8 or 9 cm are both right)", "mistake": "Circles 11: checks longer than 7 cm only."}},

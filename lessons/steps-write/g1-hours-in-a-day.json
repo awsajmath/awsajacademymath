@@ -62,38 +62,22 @@
   }
  },
  "ido-1": {
-  "goal": "We decide: which 2 times this clock shows in 1 day.",
+  "goal": "We decide: when a new day starts.",
   "steps": [
-   "The clock shows 8 o’clock.",
-   "8 o’clock comes in the morning. Yes: circle it.",
-   "8 o’clock comes at night too. Yes: circle it.",
-   "12 noon is not 8 o’clock. No.",
-   "So circle 8 in the morning and 8 at night."
+   "The clock shows 12 o’clock. It comes 2 times in 1 day.",
+   "12 in the day is the middle of the day. We eat lunch. No.",
+   "8 in the morning is after the day starts. No.",
+   "The old day ends at 12 at night, when we sleep. Yes.",
+   "So a new day starts at 12 at night."
   ],
-  "why": "The hour hand goes around 2 times a day, so 8 o’clock comes 2 times.",
+  "why": "The old day ends at 12 at night. Then the next day starts.",
   "say": [
-   "8 o’clock comes 2 times a day.",
-   "8 in the morning.",
-   "8 at night."
+   "12 o’clock comes 2 times a day.",
+   "A new day starts",
+   "at 12 at night."
   ],
-  "answer": "8 in the morning and 8 at night.",
-  "pic": {
-   "fp": "1883z8l",
-   "make": [
-    ["Set a toy clock to 8 o’clock.", {"k": "gk", "p": [["clk", 8, 0, {}]]}],
-    ["Act out 8 in the morning. We go to school.", {"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["em", "☀️", "morning"], {"gap": 40}]]}],
-    ["Turn the hour hand around 1 time. Where does it stop?", {"k": "gk", "p": [["clk", 8, 0, {"a": [40, 99.9]}]]}],
-    ["It stops at 8 again. Act out 8 at night.", {"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["em", "🌙", "night"], {"gap": 40}]]}]
-   ],
-   "see": [
-    ["Look at the clock. The hour hand points to a number. Read it.", {"k": "own"}],
-    ["It is 8 o’clock. Look at the 3 times.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["8 in the morning", "8 at night", "12 noon"]}]],
-    ["8 in the morning. Does the clock show it?", [{"k": "own", "h": 170}, {"k": "cards", "items": ["8 in the morning", "8 at night", "12 noon"], "now": [0]}]],
-    ["8 at night. Does the clock show it?", [{"k": "own", "h": 170}, {"k": "cards", "items": ["8 in the morning", "8 at night", "12 noon"], "now": [1]}]],
-    ["12 noon. Does the hour hand point to 12?", [{"k": "own", "marks": [["ring", 82, 16, 36, 34]], "h": 170}, {"k": "cards", "items": ["8 in the morning", "8 at night", "12 noon"], "now": [2]}]],
-    ["So circle the 2 times this clock shows.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["8 in the morning", "8 at night", "12 noon"]}]]
-   ]
-  }
+  "answer": "A new day starts at 12 at night.",
+  "pic": {"make": [["Set a toy clock to 12. Act out 12 at night. We sleep.", {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "🌙", "night"], {"gap": 40}]]}], ["Turn the hour hand around 1 time. It is 12 again.", {"k": "gk", "p": [["clk", 12, 0, {"a": [0, 59.9]}]]}], ["Act out 12 in the day. We eat lunch.", {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "☀️", "day"], {"gap": 40}]]}], ["Turn the hour hand around 1 more time. It is 12 at night again.", {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "🌙", "night"], {"gap": 40}]]}]], "see": [["Look at the clock. Read the time.", {"k": "gk", "p": [["clk", 12, 0, {}]]}], ["12 comes 2 times. Look at 1 day.", {"k": "gk", "p": [["row", ["em", "🌙", "12 at night"], ["em", "☀️", "12 in the day"], ["em", "🌙", "12 at night"], {"gap": 40}]]}], ["When does the old day end?", {"k": "gk", "p": [["row", ["clk", 12, 0, {"r": 70}], {"gap": 10}], ["opt", ["12 at night", "12 in the day", "8 in the morning"], {}]]}]], "write": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"r": 70}], {"gap": 10}], ["opt", ["12 at night", "12 in the day", "8 in the morning"], {}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "☀️", "lunch"], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "🌅", "8 in the morning"], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "🌙", "we sleep"], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0, {"r": 70}], {"gap": 10}], ["opt", [["12 at night", "now"], "12 in the day", "8 in the morning"], {}]]}]}
  },
  "ido-2": {
   "goal": "We find: the names for 12 at night and 12 in the day.",

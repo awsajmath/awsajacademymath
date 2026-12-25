@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Work out 356 × 7, then 356 × 40.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 356 × 47?",
    "look_for": {
-    "right": "2,492; 14,240; 16,732",
-    "mistake": "Writing 1,424 for 356 × 40 without the 0."
+    "right": "Saad: 2,492; 14,240; 16,732",
+    "mistake": "Reem: finds 356 × 4, not 356 × 40."
    }
   },
   {

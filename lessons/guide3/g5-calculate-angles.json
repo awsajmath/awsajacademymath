@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The angles go all the way around.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which fact do we use?",
    "look_for": {
-    "right": "360°",
-    "mistake": "Circles 180°: uses the straight-line fact, but the angles go all the way around."
+    "right": "Aisha: 360°",
+    "mistake": "Majid: uses the fact for a straight line."
    }
   },
   {

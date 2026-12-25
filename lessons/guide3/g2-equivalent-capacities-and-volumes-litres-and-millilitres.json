@@ -10,7 +10,7 @@
   {"n": 8, "say": "I count 200 five times: 200, 400, 600, 800, 1,000.", "ask": "What is 5 × 200 mL?", "look_for": {"right": "1,000 mL", "mistake": "Writes 205: adds 5 + 200, not 5 groups of 200."}},
   {"n": 9, "say": "I count on from 750 to 1,000.", "ask": "What is 750 mL + ___ = 1 L?", "look_for": {"right": "250", "mistake": "Writes 350: thinks 7 + 3 = 10, so 750 + 350 = 1,000."}},
   {"n": 10, "say": "30 + 70 = 100, so 300 + 700 = 1,000.", "ask": "What is 300 + ___ = 1,000?", "look_for": {"right": "700", "mistake": "Writing 70, not 700."}},
-  {"n": 11, "say": "Count on from what is in the bottle to 1,000 mL.", "ask": "How many more mL make 1 L?", "look_for": {"right": "650 mL", "mistake": "Writing 350: the amount in the bottle."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many more mL make 1 L?", "look_for": {"right": "Sara: 650 mL", "mistake": "Nasser: writes how much is in the bottle now."}},
   {"n": 12, "say": "1 L splits into 4 equal parts of 250 mL.", "ask": "How many mL is 1 fourth of a liter?", "look_for": {"right": "250", "mistake": "Writes 25: splits 100, not 1,000, into 4 parts."}},
   {"n": 13, "say": "Add each pair and check if it makes 1,000 mL.", "ask": "Which pairs make 1 L?", "look_for": {"right": "a) and c)", "mistake": "Circles d): thinks 450 + 450 makes 1,000."}},
   {"n": 14, "say": "1 L is 1,000 mL.", "ask": "Is Tariq right?", "look_for": {"right": "False; 1,000", "mistake": "Circles True: thinks 100 mL makes 1 L."}},

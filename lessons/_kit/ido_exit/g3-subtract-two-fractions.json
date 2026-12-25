@@ -1,0 +1,630 @@
+{
+ "id": "G3_Subtract_two_fractions",
+ "module": "g3_subtract_two_fractions",
+ "gap": "Exit question 1 asks students to write the answer as a whole number. No I Do has an answer that makes 1 whole.",
+ "new": {
+  "ido-2": {
+   "item": "dict(wide=True, prompt=\"Start at the blue dot, 9 fifths. Count back 4 fifths. Then write a whole number.\", svg=side(NL(5, 0, 2, w=440).replace(\"</svg>\", '<circle cx=\"432\" cy=\"26\" r=\"9\" fill=\"#1f6fb5\" stroke=\"#111\" stroke-width=\"1.5\"/></svg>'), EQ((9, 5), MINUS, (4, 5), \"=\", (None, 5), \"=\", None)), work=\"\", a=\"5 fifths = 1\")",
+   "g": {
+    "intro": "In this problem we count back and land on a whole number.",
+    "teach": "Start at 9 fifths. 4 jumps back land on 5 fifths. 5 fifths make 1 whole.",
+    "how": [
+     "Put a finger on 9 fifths.",
+     "Jump back 4 fifths: 5 fifths.",
+     "5 fifths is 1 whole. Write 1."
+    ],
+    "say": "9 fifths − 4 fifths / = [5] fifths. | 5 fifths make / *1 whole*. / 5 fifths = [1].",
+    "tier": "Smaller: 6 fifths − 1 fifth first. Ask, how many fifths make 1 whole?",
+    "watch": "Stopping at 5 fifths. Response: “How many fifths make 1 whole?”",
+    "concrete": [
+     "Color 9 parts on 2 fifths strips.",
+     "Cross out 4 parts.",
+     "Count what is left: 5 fifths. It fills 1 strip: 1 whole."
+    ],
+    "visual": [
+     "Point to the blue dot at 9 fifths.",
+     "Count the 4 jumps back.",
+     "Read where you land: 5 fifths, the same as 1."
+    ],
+    "words": "How many fifths are left? How many fifths make 1 whole?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 2,
+      "den": 5,
+      "marks": [
+       1.8
+      ],
+      "jumps": [
+       [
+        1.8,
+        1,
+        ""
+       ]
+      ]
+     },
+     {
+      "k": "fractionbar",
+      "den": 5,
+      "shaded": 9,
+      "bars": 2
+     },
+     {
+      "k": "fractioncircles",
+      "den": 5,
+      "shaded": 9
+     }
+    ]
+   },
+   "g3": {
+    "say": "I start at 9 fifths and count back 4 fifths.",
+    "ask": "How many fifths make 1 whole?",
+    "right": "5 fifths = 1",
+    "mistake": "Writes 5 fifths = 5: reads the numerator as wholes."
+   },
+   "steps": {
+    "goal": "We find: 9/5 − 4/5 as a whole number.",
+    "steps": [
+     "The blue dot is at 9/5.",
+     "Count back 4 jumps. Each jump is 1/5.",
+     "Subtract the numerators: 9 − 4 = 5. The denominator stays 5.",
+     "So the answer is 5/5. 5 fifths make 1 whole: 5/5 = 1."
+    ],
+    "why": "Each whole has 5 fifths, so 5 fifths is 1 whole.",
+    "say": [
+     "Start at 9 fifths.",
+     "Jump back 4 fifths.",
+     "5 fifths make 1 whole."
+    ],
+    "answer": "9/5 − 4/5 = 5/5 = 1",
+    "keep": [
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2,
+      "step": 0.2,
+      "lab": [
+       0,
+       1,
+       2
+      ],
+      "pts": [
+       [
+        1.8,
+        "9/5",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2,
+      "step": 0.2,
+      "lab": [
+       0,
+       1,
+       2
+      ],
+      "pts": [
+       [
+        1.8,
+        "9/5",
+        "b"
+       ]
+      ],
+      "jumps": [
+       [
+        1.8,
+        1.6,
+        "1"
+       ],
+       [
+        1.6,
+        1.4,
+        "2"
+       ],
+       [
+        1.4,
+        1.2,
+        "3"
+       ],
+       [
+        1.2,
+        1.0,
+        "4"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 2,
+       "step": 0.2,
+       "lab": [
+        0,
+        1,
+        2
+       ],
+       "pts": [
+        [
+         1.8,
+         "9/5",
+         "b"
+        ]
+       ],
+       "jumps": [
+        [
+         1.8,
+         1.6,
+         "1"
+        ],
+        [
+         1.6,
+         1.4,
+         "2"
+        ],
+        [
+         1.4,
+         1.2,
+         "3"
+        ],
+        [
+         1.2,
+         1.0,
+         "4"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9/5 − 4/5 = 5/5"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 2,
+       "step": 0.2,
+       "lab": [
+        0,
+        1,
+        2
+       ],
+       "pts": [
+        [
+         1.8,
+         "9/5",
+         "b"
+        ]
+       ],
+       "jumps": [
+        [
+         1.8,
+         1.6,
+         "1"
+        ],
+        [
+         1.6,
+         1.4,
+         "2"
+        ],
+        [
+         1.4,
+         1.2,
+         "3"
+        ],
+        [
+         1.2,
+         1.0,
+         "4"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9/5 − 4/5 = 5/5 = 1"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Take 2 strips. Each strip has 5 equal parts. Color 9 parts.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Cross out 4 parts, from the end.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Count the parts that are left. Do they fill 1 whole strip?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ],
+          "top": "? fifths"
+         },
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the number line. The blue dot is at 9/5.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 2,
+        "step": 0.2,
+        "lab": [
+         0,
+         1,
+         2
+        ],
+        "pts": [
+         [
+          1.8,
+          "9/5",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Each jump back is 1/5. Count back 4 jumps.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 2,
+        "step": 0.2,
+        "lab": [
+         0,
+         1,
+         2
+        ],
+        "pts": [
+         [
+          1.8,
+          "9/5",
+          "b"
+         ]
+        ],
+        "jumps": [
+         [
+          1.8,
+          1.6,
+          "1"
+         ],
+         [
+          1.6,
+          1.4,
+          "2"
+         ],
+         [
+          1.4,
+          1.2,
+          "3"
+         ],
+         [
+          1.2,
+          1.0,
+          "4"
+         ]
+        ]
+       }
+      ],
+      [
+       "Where do we land? How many fifths make 1 whole?",
+       [
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 2,
+         "step": 0.2,
+         "lab": [
+          0,
+          1,
+          2
+         ],
+         "pts": [
+          [
+           1.8,
+           "9/5",
+           "b"
+          ]
+         ],
+         "jumps": [
+          [
+           1.8,
+           1.6,
+           "1"
+          ],
+          [
+           1.6,
+           1.4,
+           "2"
+          ],
+          [
+           1.4,
+           1.2,
+           "3"
+          ],
+          [
+           1.2,
+           1.0,
+           "4"
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "9/5 − 4/5 = ?/5"
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the fraction. Then write it as a whole number.",
+       [
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 2,
+         "step": 0.2,
+         "lab": [
+          0,
+          1,
+          2
+         ],
+         "pts": [
+          [
+           1.8,
+           "9/5",
+           "b"
+          ]
+         ],
+         "jumps": [
+          [
+           1.8,
+           1.6,
+           "1"
+          ],
+          [
+           1.6,
+           1.4,
+           "2"
+          ],
+          [
+           1.4,
+           1.2,
+           "3"
+          ],
+          [
+           1.2,
+           1.0,
+           "4"
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "9/5 − 4/5 = ?/5 = ?"
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "materials": "2 fraction strips in fifths, 1 number line from 0 to 2",
+   "show": {
+    "v": [
+     ""
+    ],
+    "at": {
+     "1": "5",
+     "2": "1"
+    }
+   }
+  }
+ }
+}

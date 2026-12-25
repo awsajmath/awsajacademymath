@@ -1,0 +1,206 @@
+{
+ "id": "G3_Multiply_and_divide_by_7",
+ "module": "g3_multiply_and_divide_by_7",
+ "gap": "The Exit asks students to divide by 7. No I Do divides by 7.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Split 7 into 5 + 2. Find 7 × 11. Then divide.\", work=vis(__import__(\"svg\").side_by_side(__import__(\"svg\")._svg(96, 238, \"\".join(f'<text x=\"92\" y=\"{y}\" font-family=\"Arial, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"{c}\" text-anchor=\"end\">{t}</text>' for y, t, c in ((93, \"5 rows\", \"#d62828\"), (213, \"2 rows\", \"#2f6fd1\")))), __import__(\"defs._cc_b2\", fromlist=[\"arr\"]).arr(7, 11, split=5, r=13, gap=34, c1=\"#d62828\", c2=\"#2f6fd1\"), gap=14)) + AN(frs(\"5 × 11 = {B}\" + SP + \"2 × 11 = {B}\", \"7 × 11 = {B}\" + SP + \"77 ÷ 7 = {B}\"), \"55\", \"22\", \"77\", \"11\"), a=\"55; 22; 77; 11\", notes=\"Red: 5 rows of 11 = 55. Blue: 2 rows of 11 = 22. 55 + 22 = 77, so 7 × 11 = 77. Use it to divide: 77 in 7 equal rows is 11 in each row.\")",
+   "g": {
+    "intro": "In this problem we split 7 to multiply. Then we divide by 7.",
+    "teach": "5 × 11 = 55 and 2 × 11 = 22, so 7 × 11 = 77. Divide undoes multiply: 77 ÷ 7 = 11.",
+    "how": [
+     "Red: 5 × 11 = 55.",
+     "Blue: 2 × 11 = 22.",
+     "Add: 55 + 22 = 77, so 7 × 11 = 77.",
+     "Divide: 77 in 7 equal rows is 11 in each row."
+    ],
+    "say": "I *split* 7 into 5 and 2. / 5 × 11 = [55]. 2 × 11 = [22]. | 7 × 11 = [77]. / So 77 ÷ 7 = [11].",
+    "tier": "Give the first step: 5 × 11 = 55 is written. Student finds 2 × 11, adds, then divides.",
+    "watch": "Writing 77 ÷ 7 = 7. Response: “7 is the number of rows. How many are in each row?”",
+    "concrete": [
+     "Make 7 rows of 11 counters: 5 red rows and 2 blue rows.",
+     "Count the red: 55. Count the blue: 22. Add: 77.",
+     "Look at the 7 equal rows. Count 1 row: 11."
+    ],
+    "visual": [
+     "Point to the 5 red rows: 5 × 11 = 55.",
+     "Point to the 2 blue rows: 2 × 11 = 22.",
+     "Ring 1 row: 77 ÷ 7 = 11."
+    ],
+    "words": "I know 7 × 11 = 77. So 77 shared into 7 equal rows is 11 in each row.",
+    "best": [
+     {
+      "k": "array",
+      "rows": 7,
+      "cols": 11,
+      "showTotal": true
+     },
+     {
+      "k": "countingstick",
+      "step": 7,
+      "ask": [
+       11
+      ]
+     },
+     {
+      "k": "multchart",
+      "col": 7,
+      "hit": [
+       11,
+       7
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I find 5 × 11 and 2 × 11, then add. Then I use 7 × 11 = 77 to divide.",
+    "ask": "What is 77 ÷ 7?",
+    "right": "55; 22; 77; 11",
+    "mistake": "Writes 77 ÷ 7 = 7: gives back the 7."
+   },
+   "steps": {
+    "goal": "We find: 7 × 11 and 77 ÷ 7.",
+    "steps": [
+     "Split 7 rows into 5 rows and 2 rows.",
+     "Red: 5 × 11 = 55. Blue: 2 × 11 = 22.",
+     "Add: 55 + 22 = 77. 7 × 11 = 77.",
+     "77 ÷ 7: share 77 into 7 equal rows. How many are in each row?",
+     "So 7 × 11 = 77 and 77 ÷ 7 = 11."
+    ],
+    "why": "Divide undoes multiply. 7 rows of 11 make 77, so 77 ÷ 7 = 11.",
+    "say": [
+     "Split 7 into 5 and 2.",
+     "55 + 22 = 77.",
+     "77 ÷ 7 = 11."
+    ],
+    "answer": "5 × 11 = 55, 2 × 11 = 22, 7 × 11 = 77 and 77 ÷ 7 = 11.",
+    "keep": [
+     [
+      {
+       "k": "arr",
+       "r": 7,
+       "c": 11,
+       "rcuts": [
+        5
+       ],
+       "h": 210
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "7 = 5 + 2",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 7,
+       "c": 11,
+       "rcuts": [
+        5
+       ],
+       "h": 210
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "5 × 11 = {b:55}",
+         30
+        ],
+        [
+         "eq",
+         "2 × 11 = {b:22}",
+         30
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 7,
+       "c": 11,
+       "rcuts": [
+        5
+       ],
+       "h": 210
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "55 + 22 = {b:77}",
+         30
+        ],
+        [
+         "eq",
+         "7 × 11 = {b:77}",
+         30
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 7,
+       "c": 11,
+       "rcuts": [
+        5
+       ],
+       "h": 210,
+       "hr": [
+        0
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "77 ÷ 7 = [?]",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 7,
+       "c": 11,
+       "rcuts": [
+        5
+       ],
+       "h": 210
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "7 × 11 = {b:77}",
+         30
+        ],
+        [
+         "eq",
+         "77 ÷ 7 = {b:11}",
+         30
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "55 red counters, 22 blue counters"
+  }
+ }
+}

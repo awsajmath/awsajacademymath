@@ -131,20 +131,22 @@
   "answer": "10 + 6 = 12 + 4. The missing number is 4."
  },
  "ido-1": {
-  "goal": "We find: the missing number in 10 + 7 = 13 + ?.",
+  "goal": "We find: the missing part of 8 and the missing number.",
   "steps": [
-   "Both sides must be the same. The scale is level.",
-   "13 is 3 more than 10.",
-   "Split 7 into 3 and the rest.",
-   "So 10 + 7 = 13 + 4. Check: both sides make 17."
+   "Both sides must be the same: 43 − 8 and 40 − ?.",
+   "40 is 3 less than 43. So 3 of the 8 is gone.",
+   "Take 3 from 8. 5 is left. Write 5 in the model.",
+   "So 43 − 8 = 40 − 5. Both sides make 35."
   ],
-  "why": "One number goes up and the other goes down by the same. The total stays the same.",
+  "why": "Both numbers change by the same. The difference stays the same.",
   "say": [
-   "13 is 3 more than 10.",
-   "Split 7 into 3 and the rest.",
-   "The missing number is 4."
+   "40 is 3 less than 43.",
+   "Split 8 into 3 and the rest.",
+   "The missing number is 5."
   ],
-  "answer": "10 + 7 = 13 + 4. The missing number is 4."
+  "answer": "8 = 3 + 5. 43 − 8 = 40 − 5. The missing number is 5.",
+  "ask": "Complete the part-whole model. Then find the missing number. // 43 − 8 = 40 − [5]",
+  "pic": {"fp": "1hmwp3n", "first": true, "make": [["Put 8 counters down.", {"k": "gk", "p": [["cu", [[8, "r"]]]]}], ["Make a part of 3. Turn the other counters blue.", {"k": "gk", "p": [["cu", [[3, "r"], [5, "b"]]]]}], ["Count the blue counters. Write the number in the model.", [{"k": "gk", "p": [["cu", [[3, "r"], [5, "b"]]]]}, {"k": "own", "marks": [["t", 134, 119.2, "?", "o", 26]], "crop": [-2, -2, 174, 160], "h": 190}]]], "see": [["Look at the model. The whole is 8. One part is 3.", {"k": "own", "crop": [-2, -2, 174, 160]}], ["Start at 43. Take away 3. Where do you land?", {"k": "gk", "p": [["nl", 33, 45, 1, {"j": [[43, 40, "−3"]], "l": [35, 43], "m": {"40": "?"}}]]}], ["8 is 3 and some more. Take away the rest from 40.", {"k": "gk", "p": [["nl", 33, 45, 1, {"j": [[43, 40, "−3"], [40, 35, "−?"]], "l": [35, 40, 43]}]]}], ["So write the missing part. Write it in the number sentence too.", [{"k": "own", "marks": [["t", 134, 119.2, "?", "o", 26]], "crop": [-2, -2, 174, 160], "h": 220}, {"k": "gk", "p": [["eq", "43 − 8 = 40 − [?]", 36]]}]]], "write": [[{"k": "own", "crop": [-2, -2, 174, 160], "h": 220}, {"k": "gk", "p": [["eq", "43 − 8 = 40 − [?]", 36]]}], {"k": "gk", "p": [["nl", 33, 45, 1, {"j": [[43, 40, "−3"]], "l": [35, 40, 43]}]]}, [{"k": "own", "marks": [["t", 134, 119.2, "5", "b", 34]], "crop": [-2, -2, 174, 160], "h": 190}, {"k": "gk", "p": [["cu", [[3, "r"], [5, "b"]], {"x": 0}]]}], [{"k": "own", "marks": [["t", 134, 119.2, "5", "b", 34]], "crop": [-2, -2, 174, 160], "h": 230}, {"k": "gk", "p": [["eq", "43 − 8 = 40 − {b:5}", 36]]}]]}
  },
  "wedo-0": {
   "goal": "We find: the part-whole model for 8 and the missing number in 10 + 8 = 14 + ?.",
@@ -356,22 +358,20 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: the missing part of 8 and the missing number.",
+  "goal": "We find: the missing number in 10 + 7 = 13 + ?.",
   "steps": [
-   "Both sides must be the same: 43 − 8 and 40 − ?.",
-   "40 is 3 less than 43. So 3 of the 8 is gone.",
-   "Take 3 from 8. 5 is left. Write 5 in the model.",
-   "So 43 − 8 = 40 − 5. Both sides make 35."
+   "Both sides must be the same. The scale is level.",
+   "13 is 3 more than 10.",
+   "Split 7 into 3 and the rest.",
+   "So 10 + 7 = 13 + 4. Check: both sides make 17."
   ],
-  "why": "Both numbers change by the same. The difference stays the same.",
+  "why": "One number goes up and the other goes down by the same. The total stays the same.",
   "say": [
-   "40 is 3 less than 43.",
-   "Split 8 into 3 and the rest.",
-   "The missing number is 5."
+   "13 is 3 more than 10.",
+   "Split 7 into 3 and the rest.",
+   "The missing number is 4."
   ],
-  "answer": "8 = 3 + 5. 43 − 8 = 40 − 5. The missing number is 5.",
-  "ask": "Complete the part-whole model. Then find the missing number. // 43 − 8 = 40 − [5]",
-  "pic": {"fp": "1hmwp3n", "first": true, "make": [["Put 8 counters down.", {"k": "gk", "p": [["cu", [[8, "r"]]]]}], ["Make a part of 3. Turn the other counters blue.", {"k": "gk", "p": [["cu", [[3, "r"], [5, "b"]]]]}], ["Count the blue counters. Write the number in the model.", [{"k": "gk", "p": [["cu", [[3, "r"], [5, "b"]]]]}, {"k": "own", "marks": [["t", 134, 119.2, "?", "o", 26]], "crop": [-2, -2, 174, 160], "h": 190}]]], "see": [["Look at the model. The whole is 8. One part is 3.", {"k": "own", "crop": [-2, -2, 174, 160]}], ["Start at 43. Take away 3. Where do you land?", {"k": "gk", "p": [["nl", 33, 45, 1, {"j": [[43, 40, "−3"]], "l": [35, 43], "m": {"40": "?"}}]]}], ["8 is 3 and some more. Take away the rest from 40.", {"k": "gk", "p": [["nl", 33, 45, 1, {"j": [[43, 40, "−3"], [40, 35, "−?"]], "l": [35, 40, 43]}]]}], ["So write the missing part. Write it in the number sentence too.", [{"k": "own", "marks": [["t", 134, 119.2, "?", "o", 26]], "crop": [-2, -2, 174, 160], "h": 220}, {"k": "gk", "p": [["eq", "43 − 8 = 40 − [?]", 36]]}]]], "write": [[{"k": "own", "crop": [-2, -2, 174, 160], "h": 220}, {"k": "gk", "p": [["eq", "43 − 8 = 40 − [?]", 36]]}], {"k": "gk", "p": [["nl", 33, 45, 1, {"j": [[43, 40, "−3"]], "l": [35, 40, 43]}]]}, [{"k": "own", "marks": [["t", 134, 119.2, "5", "b", 34]], "crop": [-2, -2, 174, 160], "h": 190}, {"k": "gk", "p": [["cu", [[3, "r"], [5, "b"]], {"x": 0}]]}], [{"k": "own", "marks": [["t", 134, 119.2, "5", "b", 34]], "crop": [-2, -2, 174, 160], "h": 230}, {"k": "gk", "p": [["eq", "43 − 8 = 40 − {b:5}", 36]]}]]}
+  "answer": "10 + 7 = 13 + 4. The missing number is 4."
  },
  "youdo-6": {
   "goal": "We find: the missing number.",

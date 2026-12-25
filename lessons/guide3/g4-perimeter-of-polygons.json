@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Label the 2 missing sides first.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the perimeter of the rectangle?",
    "look_for": {
-    "right": "22 m",
-    "mistake": "Writes 11: adds only 2 sides."
+    "right": "Ali: 22 m",
+    "mistake": "Reem: adds only 2 sides."
    }
   },
   {

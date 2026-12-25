@@ -76,21 +76,20 @@
   "answer": "For example, a rectangle 6 squares long and 3 squares tall: it has 4 sides and 4 vertices."
  },
  "ido-1": {
-  "goal": "We find: 2 different triangles, and their sides and vertices.",
+  "goal": "We find: 2 shapes with 3 straight sides, and their name.",
   "steps": [
-   "Use a ruler. Draw a small triangle: 3 straight sides.",
-   "Draw a big, tall triangle: 3 straight sides.",
-   "Count the vertices of each: 3.",
-   "So each triangle has 3 sides and 3 vertices."
+   "Use a ruler. Draw 3 straight sides. Count: 1, 2, 3.",
+   "Join back to the start. Check: 3 sides and 3 vertices.",
+   "Draw a bigger one. It has 3 straight sides too: 1, 2, 3.",
+   "So they are triangles."
   ],
-  "why": "Big or small, each shape has 3 straight sides, so each is a triangle.",
+  "why": "Any shape with 3 straight sides is a triangle.",
   "say": [
-   "Big or small,",
-   "a triangle has",
    "3 straight sides.",
-   "Each has 3 sides and 3 vertices."
+   "3 vertices.",
+   "They are triangles."
   ],
-  "answer": "For example, a small triangle and a big tall one: each has 3 sides and 3 vertices."
+  "answer": "They are triangles."
  },
  "pre-0": {
   "goal": "We decide: is it a square?",

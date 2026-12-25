@@ -31,20 +31,22 @@
   "answer": "110,010 > 102,320."
  },
  "ido-1": {
-  "goal": "We find: < or > for 100,001 and 64,032.",
+  "goal": "We find: the numbers in order, greatest first.",
   "steps": [
-   "Count the digits: 100,001 has 6. 64,032 has 5.",
-   "Line up the digits. 64,032 has no hundred thousands.",
-   "1 hundred thousand is more than none.",
-   "So write >: 100,001 > 64,032."
+   "Line up the digits. Start at the left.",
+   "4,923 has no ten thousands.",
+   "The others have the same ten thousands and thousands.",
+   "Compare the hundreds: 9, 0 and 5.",
+   "So 45,985 > 45,590 > 45,006 > 4,923."
   ],
-  "why": "100,001 has hundred thousands and 64,032 has none, so 100,001 is greater.",
+  "why": "Start at the left. When the digits are the same, go to the next column.",
   "say": [
+   "Line up the digits.",
    "Start at the left.",
-   "64,032 has no hundred thousands.",
-   "100,001 is greater than 64,032."
+   "Same digits? Go to the next column."
   ],
-  "answer": "100,001 > 64,032."
+  "answer": "45,985 > 45,590 > 45,006 > 4,923.",
+  "note": "Some numbers are only in the card picture or choice chips."
  },
  "wedo-0": {
   "goal": "We find: <, > or = for 382,145 and 386,145.",
@@ -97,22 +99,20 @@
   "answer": "726,189 > 725,189 and 96,121 < 96,211."
  },
  "wedo-3": {
-  "goal": "We find: the numbers in order, greatest first.",
+  "goal": "We find: < or > for 100,001 and 64,032.",
   "steps": [
-   "Line up the digits. Start at the left.",
-   "4,923 has no ten thousands.",
-   "The others have the same ten thousands and thousands.",
-   "Compare the hundreds: 9, 0 and 5.",
-   "So 45,985 > 45,590 > 45,006 > 4,923."
+   "Count the digits: 100,001 has 6. 64,032 has 5.",
+   "Line up the digits. 64,032 has no hundred thousands.",
+   "1 hundred thousand is more than none.",
+   "So write >: 100,001 > 64,032."
   ],
-  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "why": "100,001 has hundred thousands and 64,032 has none, so 100,001 is greater.",
   "say": [
-   "Line up the digits.",
    "Start at the left.",
-   "Same digits? Go to the next column."
+   "64,032 has no hundred thousands.",
+   "100,001 is greater than 64,032."
   ],
-  "answer": "45,985 > 45,590 > 45,006 > 4,923.",
-  "note": "Some numbers are only in the card picture or choice chips."
+  "answer": "100,001 > 64,032."
  },
  "youdo-0": {
   "goal": "We find: <, > or = for 365,008 and 356,008.",

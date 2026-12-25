@@ -8,7 +8,7 @@
   {"n": 6, "say": "Let's check our answers.", "ask": "What is double 4?", "look_for": {"right": "5: 8 · 6: Yes · 7: 8", "mistake": "Writes 5: adds 1, not 4."}},
   {"n": 7, "say": "Let's share things into equal groups.", "ask": "What does “share” mean?", "look_for": {"right": "Share means give 1 to each group at a time.", "mistake": "Makes groups that are not equal."}},
   {"n": 8, "say": "Let's share 8 candies between 2 plates.", "ask": "How many candies does each plate have?", "look_for": {"right": "4", "mistake": "Puts 5 on one plate and 3 on the other."}},
-  {"n": 9, "say": "Let's share 6 counters into 3 groups.", "ask": "How many in each group?", "look_for": {"right": "2", "mistake": "Writes 3: writes the number of groups."}},
+  {"n": 9, "say": "Talk to your partner about who is right and why.", "ask": "How many in each group?", "look_for": {"right": "Dana: 2", "mistake": "Ali: writes the number of groups."}},
   {"n": 10, "say": "Let's check if it is shared equally.", "ask": "Is it shared equally?", "look_for": {"right": "No. One plate has 2.", "mistake": "Circles Yes: does not count each plate."}},
   {"n": 11, "say": "5 children share 10 apples.", "ask": "How many does each child get?", "look_for": {"right": "2", "mistake": "Writes 10: counts all the apples."}},
   {"n": 12, "say": "Let's share 12 cookies between 2 plates.", "ask": "How many cookies does each plate have?", "look_for": {"right": "6", "mistake": "Puts 7 on one plate and 5 on the other."}},

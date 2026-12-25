@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Times as tall means divide.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many times as tall is the tree?",
    "look_for": {
-    "right": "n = 35 ÷ 5 = 7. 7 times as tall.",
-    "mistake": "Writes 30: subtracts."
+    "right": "Aisha: n = 35 ÷ 5 = 7. 7 times as tall.",
+    "mistake": "Yousef: subtracts, so finds how many more."
    }
   },
   {

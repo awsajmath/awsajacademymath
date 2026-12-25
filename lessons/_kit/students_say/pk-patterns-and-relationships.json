@@ -20,6 +20,7 @@
   "16025b0fbd": "No gaps. / The ends *match*. | 1, 2, 3, [4]. / [4] red rods / match 1 brown rod.",
   "273231e391": "End to end / until the ends *match*. | I draw [2] more. / [3] red rods / match the long rod.",
   "b9c243f14e": "I count / only the *small* rods. | 1, [2]. / [2] small rods.",
-  "0481fe33b3": "Start and stop / where the long rod does. / The ends *match*. | I circle / the [middle] row."
+  "0481fe33b3": "Start and stop / where the long rod does. / The ends *match*. | I circle / the [middle] row.",
+  "fdc605c26b": "No gaps. / The ends *match*. | 1, 2, 3, 4, 5, [6]. / [6] small rods / match 1 green rod."
  }
 }

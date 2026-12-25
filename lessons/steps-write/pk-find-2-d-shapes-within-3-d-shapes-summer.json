@@ -173,28 +173,20 @@
   }
  },
  "ido-1": {
-  "goal": "We find: the shape in the bag.",
+  "goal": "We find: the print for each shape.",
   "steps": [
-   "Listen to the clue: all rectangles.",
-   "Which shape has rectangle faces?",
-   "So it is a box shape, a rectangular prism."
+   "Touch the flat top. What shape is it?",
+   "A circle. Draw a line to the circle.",
+   "Touch a face of the box. What shape?",
+   "So the box goes to the rectangle."
   ],
-  "why": "All the faces of a rectangular prism are rectangles.",
+  "why": "Each print has the same shape as the flat face.",
   "say": [
-   "The faces are rectangles.",
-   "It is a rectangular prism."
+   "Can, circle.",
+   "Box, rectangle."
   ],
-  "answer": "It is a rectangular prism because the faces are rectangles.",
-  "pic": {
-   "fp": "16jsn9a",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "marks": [["fill", 522, 8, 194, 158, "w"], ["t", 617, 83, "?", "k", 70], ["path", "M190 43h268a14 14 0 0 1 14 14v77a14 14 0 0 1 -14 14h-268a14 14 0 0 1 -14 -14v-77a14 14 0 0 1 14 -14Z", "y"]]},
-    [{"k": "own", "marks": [["fill", 522, 8, 194, 158, "w"], ["t", 617, 83, "?", "k", 70]], "h": 130}, {"k": "own", "crop": [0, 3000, 624, 150], "marks": [["paint", "M48 3080a52 52 0 1 0 104 0a52 52 0 1 0 -104 0Z", "r", 1], ["paint", "M230 3044h140v70h-140Z", "o", 1], ["paint", "M230 3044l28 -24h140l-28 24Z", "o", 1], ["paint", "M370 3044l28 -24v70l-28 24Z", "o", 1], ["paint", "M520 3016l-50 105a50 16 0 0 0 100 0Z", "y", 1]]}],
-    {"k": "own", "crop": [0, 0, 718, 166.6], "marks": [["path", "M536 13h162a14 14 0 0 1 14 14v112a14 14 0 0 1 -14 14h-162a14 14 0 0 1 -14 -14v-112a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The can prints a circle. The box prints a rectangle.",
+  "pic": {"fp": "ektvl0", "first": true, "see": [], "write": [{"k": "own", "marks": [["path", "M43.0 28.7a43.2 14.7 0 1 0 86.4 0a43.2 14.7 0 1 0 -86.4 0Z", "y"]]}, {"k": "own", "marks": [["path", "M43.0 28.7a43.2 14.7 0 1 0 86.4 0a43.2 14.7 0 1 0 -86.4 0Z", "y"], ["line", 112, 146, 300, 206, "b"]]}, {"k": "own", "marks": [["line", 112, 146, 300, 206, "b"], ["path", "M237 107.4L352.6 130.4L352.6 73.2L237 50.2Z", "y"]]}, {"k": "own", "marks": [["line", 112, 146, 300, 206, "b"], ["line", 296, 126, 196, 186, "b"], ["path", "M43.0 28.7a43.2 14.7 0 1 0 86.4 0a43.2 14.7 0 1 0 -86.4 0Z", "y"], ["path", "M237 107.4L352.6 130.4L352.6 73.2L237 50.2Z", "y"]]}]}
  },
  "wedo-0": {
   "goal": "We find: the shape in the bag.",
@@ -269,30 +261,19 @@
   }
  },
  "wedo-3": {
-  "goal": "We find: the print for each shape.",
+  "goal": "We find: the shape in the bag.",
   "steps": [
-   "Touch the flat top. What shape is it?",
-   "A circle. Draw a line to the circle.",
-   "Touch a face of the box. What shape?",
-   "So the box goes to the rectangle."
+   "Listen to the clue: all rectangles.",
+   "Which shape has rectangle faces?",
+   "So it is a box shape, a rectangular prism."
   ],
-  "why": "Each print has the same shape as the flat face.",
+  "why": "All the faces of a rectangular prism are rectangles.",
   "say": [
-   "Can, circle.",
-   "Box, rectangle."
+   "The faces are rectangles.",
+   "It is a rectangular prism."
   ],
-  "answer": "The can prints a circle. The box prints a rectangle.",
-  "pic": {
-   "fp": "ektvl0",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "marks": [["path", "M43.0 28.7a43.2 14.7 0 1 0 86.4 0a43.2 14.7 0 1 0 -86.4 0Z", "y"]]},
-    {"k": "own", "marks": [["path", "M43.0 28.7a43.2 14.7 0 1 0 86.4 0a43.2 14.7 0 1 0 -86.4 0Z", "y"], ["line", 112, 146, 300, 206, "b"]]},
-    {"k": "own", "marks": [["line", 112, 146, 300, 206, "b"], ["path", "M237 107.4L352.6 130.4L352.6 73.2L237 50.2Z", "y"]]},
-    {"k": "own", "marks": [["line", 112, 146, 300, 206, "b"], ["line", 296, 126, 196, 186, "b"], ["path", "M43.0 28.7a43.2 14.7 0 1 0 86.4 0a43.2 14.7 0 1 0 -86.4 0Z", "y"], ["path", "M237 107.4L352.6 130.4L352.6 73.2L237 50.2Z", "y"]]}
-   ]
-  }
+  "answer": "It is a rectangular prism because the faces are rectangles.",
+  "pic": {"fp": "16jsn9a", "first": true, "see": [], "write": [{"k": "own", "marks": [["fill", 522, 8, 194, 158, "w"], ["t", 617, 83, "?", "k", 70], ["path", "M190 43h268a14 14 0 0 1 14 14v77a14 14 0 0 1 -14 14h-268a14 14 0 0 1 -14 -14v-77a14 14 0 0 1 14 -14Z", "y"]]}, [{"k": "own", "marks": [["fill", 522, 8, 194, 158, "w"], ["t", 617, 83, "?", "k", 70]], "h": 130}, {"k": "own", "crop": [0, 3000, 624, 150], "marks": [["paint", "M48 3080a52 52 0 1 0 104 0a52 52 0 1 0 -104 0Z", "r", 1], ["paint", "M230 3044h140v70h-140Z", "o", 1], ["paint", "M230 3044l28 -24h140l-28 24Z", "o", 1], ["paint", "M370 3044l28 -24v70l-28 24Z", "o", 1], ["paint", "M520 3016l-50 105a50 16 0 0 0 100 0Z", "y", 1]]}], {"k": "own", "crop": [0, 0, 718, 166.6], "marks": [["path", "M536 13h162a14 14 0 0 1 14 14v112a14 14 0 0 1 -14 14h-162a14 14 0 0 1 -14 -14v-112a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "youdo-0": {
   "goal": "We find: the shape of a cube face.",

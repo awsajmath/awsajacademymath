@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "There are 2 halves in each whole.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many halves are in 4?",
    "look_for": {
-    "right": "8",
-    "mistake": "Writing 2 by halving 4."
+    "right": "Reem: 8",
+    "mistake": "Saad: finds half of 4."
    }
   },
   {

@@ -368,37 +368,21 @@
   "fill": ["60"]
  },
  "ido-1": {
-  "goal": "We find: the fact for the bar.",
+  "goal": "We find: how old is Omar's aunt? Omar is 3. The aunt is 10 times as old.",
   "steps": [
-   "Count the small boxes: 4.",
-   "Each small box is 10.",
-   "The big box is the whole: 4 tens.",
-   "So 4 × 10 = 40."
+   "Omar is 3. 10 times as old means × 10.",
+   "3 × 10 is 3 groups of 10.",
+   "Count in 10s, 3 times: 10, 20, 30.",
+   "So 3 × 10 = 30. Omar's aunt is 30 years old."
   ],
-  "why": "4 groups of 10 make the whole bar.",
+  "why": "3 tens make 30.",
   "say": [
-   "4 boxes of 10.",
-   "4 groups of 10.",
-   "4 × 10 = 40."
+   "10 times as old means × 10.",
+   "3 × 10 = 30.",
+   "The aunt is 30 years old."
   ],
-  "answer": "4 × 10 = 40.",
-  "pic": {
-   "fp": "jb8kq8",
-   "make": [
-    ["Put out rods of 10 for the 4 small boxes.", {"k": "gk", "p": [["b10", 0, 4, 0, {}]]}],
-    ["Count the rods. How many tens?", "="],
-    ["There are 4 tens.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "4 tens"}]]}],
-    ["Count in 10s. Touch each rod. What comes last?", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "20"}], ["b10", 0, 1, 0, {"lab": "30"}], ["b10", 0, 1, 0, {"lab": "?"}]]]}]
-   ],
-   "see": [
-    ["Look at the bar. The small boxes make the big box.", {"k": "own"}],
-    ["Point to one small box. It is 10.", {"k": "own", "marks": [["ring", 6, 50, 52, 46]]}],
-    ["Count the small boxes. How many 10s?", {"k": "own", "marks": [["t", 32, 120, "1", "b", 28], ["t", 88, 120, "2", "b", 28], ["t", 144, 120, "?", "b", 28], ["t", 200, 120, "?", "b", 28]], "crop": [0, 0, 232, 136]}],
-    ["There are 4 boxes. Each box is 10.", {"k": "own", "marks": [["t", 32, 120, "1", "b", 28], ["t", 88, 120, "2", "b", 28], ["t", 144, 120, "3", "b", 28], ["t", 200, 120, "4", "b", 28]], "crop": [0, 0, 232, 136]}],
-    ["Point to the big box. It is the whole.", {"k": "own", "marks": [["ring", 6, 6, 220, 36]]}],
-    ["So write how many boxes, then the whole.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["? × 10 = ?"]}]]
-   ]
-  }
+  "answer": "Omar's aunt is 30 years old.",
+  "keep": [{"k": "bar", "rows": [{"lab": "Omar", "parts": [[3, "3", "r"]]}, {"lab": "Aunt", "n": [10, 3, "3", "b"], "top": "?"}]}, {"k": "gk", "p": [["grp", 3, 10, {"k": "box", "t": "10"}], ["eq", "3 × 10 = ?", 38]]}, {"k": "gk", "p": [["nl", 0, 30, 10, {"j": [[0, 10, "+10", 0], [10, 20, "+10", 0], [20, 30, "+10", 0]], "m": {}, "l": 10}]]}, [{"k": "gk", "p": [["nl", 0, 30, 10, {"j": [[0, 10, "+10", 0], [10, 20, "+10", 0], [20, 30, "+10", 0]], "m": {"30": "b"}, "l": 10}]]}, {"k": "gk", "p": [["eq", "3 × 10 = {b:30} years old", 36]]}]]
  },
  "youdo-6": {
   "goal": "We find: the numbers in the 10 times-table.",

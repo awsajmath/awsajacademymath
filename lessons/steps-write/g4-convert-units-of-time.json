@@ -78,20 +78,21 @@
   "fill": ["24", "12", "52", "365"]
  },
  "ido-1": {
-  "goal": "We find: 3 weeks in days on the double number line.",
+  "goal": "We find: 5 minutes in seconds.",
   "steps": [
-   "1 week is 7 days.",
-   "Count on 7 for each week: 7, 14, 21.",
-   "3 groups of 7: 3 × 7 = 21.",
-   "So 3 weeks = 21 days."
+   "1 minute is 60 seconds.",
+   "Draw 5 bars of 60.",
+   "Count in 60s: 5 groups of 60 is 5 × 60.",
+   "So 5 minutes = 300 seconds."
   ],
-  "why": "Each week adds 7 days: 3 × 7 = 21.",
+  "why": "Each minute is 60 seconds, so 5 minutes is 5 groups of 60.",
   "say": [
-   "1 week is 7 days.",
-   "7, 14, 21.",
-   "3 weeks is 21 days."
+   "1 minute is 60 seconds.",
+   "5 × 60 = 300.",
+   "It is 300 seconds."
   ],
-  "answer": "3 weeks = 21 days."
+  "answer": "5 minutes = 300 seconds.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 minute", "b"]]}, {"parts": [[1, "60 seconds", "g"]]}], "fit": true}, 0, {"k": "open", "stops": ["0", "60", "120", "180", "240", "?"], "jumps": [[0, 1, "+60"], [1, 2, "+60"], [2, 3, "+60"], [3, 4, "+60"], [4, 5, "+60"]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"]], "top": "300 seconds"}]}]
  },
  "ido-2": {
   "goal": "We find: the weeks and days in 52 days.",
@@ -142,21 +143,20 @@
   "box": ["36", "48"]
  },
  "wedo-1": {
-  "goal": "We find: 5 minutes in seconds.",
+  "goal": "We find: 3 weeks in days on the double number line.",
   "steps": [
-   "1 minute is 60 seconds.",
-   "Draw 5 bars of 60.",
-   "Count in 60s: 5 groups of 60 is 5 × 60.",
-   "So 5 minutes = 300 seconds."
+   "1 week is 7 days.",
+   "Count on 7 for each week: 7, 14, 21.",
+   "3 groups of 7: 3 × 7 = 21.",
+   "So 3 weeks = 21 days."
   ],
-  "why": "Each minute is 60 seconds, so 5 minutes is 5 groups of 60.",
+  "why": "Each week adds 7 days: 3 × 7 = 21.",
   "say": [
-   "1 minute is 60 seconds.",
-   "5 × 60 = 300.",
-   "It is 300 seconds."
+   "1 week is 7 days.",
+   "7, 14, 21.",
+   "3 weeks is 21 days."
   ],
-  "answer": "5 minutes = 300 seconds.",
-  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 minute", "b"]]}, {"parts": [[1, "60 seconds", "g"]]}], "fit": true}, 0, {"k": "open", "stops": ["0", "60", "120", "180", "240", "?"], "jumps": [[0, 1, "+60"], [1, 2, "+60"], [2, 3, "+60"], [3, 4, "+60"], [4, 5, "+60"]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"]], "top": "300 seconds"}]}]
+  "answer": "3 weeks = 21 days."
  },
  "wedo-2": {
   "goal": "We find: 180 minutes in hours.",

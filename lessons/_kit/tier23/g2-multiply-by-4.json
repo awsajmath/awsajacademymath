@@ -24,6 +24,8 @@
   "d2b27d7d96": "Give the first step: 7 × 4 = 28 is written. Ask, is 28 greater or less than 30?",
   "a9f3295b91": "Give the first step: double 6 is 12 is written. Student doubles 12.",
   "da7adc8425": "Prerequisite first: 3 tens + 2 tens = 5 tens. Then 36 + 20.",
-  "98d2d4924c": "Prerequisite first: 9 × 4 = 36 is given. Ask, is 36 greater than 34?"
+  "98d2d4924c": "Prerequisite first: 9 × 4 = 36 is given. Ask, is 36 greater than 34?",
+  "849f3ca4ff": "Smaller: 3 jumps of 4 first (12). Then 5 jumps.",
+  "974f738142": "Give the first step: 2 rows is 14 is written. Student doubles 14."
  }
 }

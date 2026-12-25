@@ -27,6 +27,7 @@
   "4bdab6cc40": "Pattern first: 500 and 10 make 510, 500 and 20 make 520. Then 500 and ? make 540.",
   "0e3015feaf": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "4939690084": "Smaller: 400 and 3 first (403). Then 400, 60 and 3.",
-  "e392c31b58": "Fewer: find only the hidden hundreds first (4 − 3 = 1). Then tens, then ones."
+  "e392c31b58": "Fewer: find only the hidden hundreds first (4 − 3 = 1). Then tens, then ones.",
+  "d8289c58c1": "Smaller: 1 hundred, 2 tens, 3 ones (123) first, then 362."
  }
 }

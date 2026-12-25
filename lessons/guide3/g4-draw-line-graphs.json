@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Plot each point, join them, then add the axis titles.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What titles go on the axes?",
    "look_for": {
-    "right": "Points (1, 8) to (5, 5) joined; titles: day and distance in km",
-    "mistake": "Forgets the axis titles."
+    "right": "Aisha: Points (1, 8) to (5, 5) joined; titles: day and distance in km",
+    "mistake": "Talal: mixes up across and up."
    }
   },
   {

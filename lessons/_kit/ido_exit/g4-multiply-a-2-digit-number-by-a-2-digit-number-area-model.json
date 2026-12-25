@@ -1,0 +1,588 @@
+{
+ "id": "G4_Multiply_2digit_by_2digit_area_model",
+ "module": "g4_multiply_2digit_by_2digit_area_model",
+ "gap": "The second Exit question asks which parts are missing when only 2 parts are multiplied. The I Do problems never show missing parts.",
+ "new": {
+  "ido-2": {
+   "item": "dict(multistep=False, prompt=\"Noor finds 24 × 35 with only 20 × 30 and 4 × 5. Find the 2 missing parts.\", svg=agrid(24, 35, show=(\"tt\", \"oo\"), rh=44, fs=28, hw=100, cw=150), work=AN((fr(\"Missing: 4 × 30 and {B} × {B}\") + fr(\"Total: {B}\")).replace(\"<p class=\\\"frame\\\"\", \"<p class=\\\"frame\\\" style=\\\"line-height:10mm;font-size:12pt\\\"\"), \"20\", \"5\", \"840\"), a=\"4 × 30 = 120 and 20 × 5 = 100. 600 + 120 + 100 + 20 = 840\", notes=\"24 × 35 has 4 parts. Noor has 20 × 30 = 600 and 4 × 5 = 20. Missing: 4 × 30 = 120 and 20 × 5 = 100. Total: 840.\")",
+   "g": {
+    "intro": "In this problem we find the parts that are missing.",
+    "teach": "24 × 35 has 4 parts. Noor used only 2 parts. 4 × 30 and 20 × 5 are missing.",
+    "how": [
+     "Look at the 2 empty boxes.",
+     "4 × 30 = 120.",
+     "20 × 5 = 100.",
+     "Add all 4: 600 + 120 + 100 + 20 = 840."
+    ],
+    "say": "24 × 35 has / *4 parts*. / Noor used only 2. | 4 × 30 = [120]. / 20 × 5 = [100]. / The total is [840].",
+    "tier": "Partly done: 120 is in its box. Student finds 20 × 5, then adds the 4 parts.",
+    "watch": "Writing 620. Response: “Count the parts. Are there 4?”",
+    "concrete": [
+     "On squared paper, draw a rectangle 24 across and 35 down.",
+     "Cut it at 20 and at 30: 4 parts.",
+     "Put a counter on Noor's 2 parts. Find the other 2."
+    ],
+    "visual": [
+     "Draw the area model: 20 and 4 on top, 30 and 5 at the side.",
+     "Write 600 and 20. Ring the 2 empty boxes."
+    ],
+    "words": "There are always 4 parts. Which parts did Noor forget?",
+    "best": [
+     {
+      "k": "areamodel",
+      "a": 24,
+      "b": 35,
+      "split": "place"
+     },
+     {
+      "k": "array",
+      "rows": 35,
+      "cols": 24
+     },
+     {
+      "k": "grid",
+      "cols": 24,
+      "rows": 35
+     }
+    ]
+   },
+   "g3": {
+    "say": "There are 4 parts. Noor did only 2, so I look for the empty boxes.",
+    "ask": "Which 2 parts are missing?",
+    "right": "4 × 30 = 120 and 20 × 5 = 100; total 840",
+    "mistake": "Writes 620: adds only Noor's 2 parts."
+   },
+   "steps": {
+    "goal": "We find: the 2 missing parts of 24 × 35, then the total.",
+    "steps": [
+     "Split 24 into 20 and 4. Split 35 into 30 and 5. There are 4 parts.",
+     "Noor has 20 × 30 = 600 and 4 × 5 = 20.",
+     "2 boxes are empty. Read the top and the side: 4 × 30 and 20 × 5.",
+     "4 × 30 = 120. 20 × 5 = 100.",
+     "So 600 + 120 + 100 + 20 = 840. 24 × 35 = 840."
+    ],
+    "why": "24 × 35 is the whole rectangle. All 4 parts make the whole.",
+    "say": [
+     "There are 4 parts.",
+     "4 × 30 and 20 × 5 are missing.",
+     "Add all 4 parts."
+    ],
+    "answer": "Missing: 4 × 30 = 120 and 20 × 5 = 100. 24 × 35 = 840.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Cut a paper rectangle: 24 across and 35 down.",
+       {
+        "k": "area",
+        "w": [
+         30
+        ],
+        "h": [
+         36
+        ],
+        "wl": [
+         "24"
+        ],
+        "hl": [
+         "35"
+        ],
+        "cells": [
+         [
+          "24 × 35"
+         ]
+        ]
+       }
+      ],
+      [
+       "Cut it into tens and ones. How many parts do you have?",
+       {
+        "k": "area",
+        "w": [
+         26,
+         10
+        ],
+        "h": [
+         26,
+         10
+        ],
+        "wl": [
+         "20",
+         "4"
+        ],
+        "hl": [
+         "30",
+         "5"
+        ],
+        "cells": [
+         [
+          "",
+          ""
+         ],
+         [
+          "",
+          ""
+         ]
+        ]
+       }
+      ],
+      [
+       "There are 4 parts. Write Noor's 2 parts: 600 and 20.",
+       {
+        "k": "area",
+        "w": [
+         26,
+         10
+        ],
+        "h": [
+         26,
+         10
+        ],
+        "wl": [
+         "20",
+         "4"
+        ],
+        "hl": [
+         "30",
+         "5"
+        ],
+        "cells": [
+         [
+          "600",
+          ""
+         ],
+         [
+          "",
+          "20"
+         ]
+        ],
+        "hi": [
+         [
+          0,
+          0
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       }
+      ],
+      [
+       "2 parts have no number. How big is each one?",
+       {
+        "k": "area",
+        "w": [
+         26,
+         10
+        ],
+        "h": [
+         26,
+         10
+        ],
+        "wl": [
+         "20",
+         "4"
+        ],
+        "hl": [
+         "30",
+         "5"
+        ],
+        "cells": [
+         [
+          "600",
+          "?"
+         ],
+         [
+          "?",
+          "20"
+         ]
+        ],
+        "hi": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          0
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the grid. Noor filled 2 boxes.",
+       {
+        "k": "area",
+        "w": [
+         26,
+         10
+        ],
+        "h": [
+         26,
+         10
+        ],
+        "wl": [
+         "20",
+         "4"
+        ],
+        "hl": [
+         "30",
+         "5"
+        ],
+        "cells": [
+         [
+          "600",
+          ""
+         ],
+         [
+          "",
+          "20"
+         ]
+        ],
+        "hi": [
+         [
+          0,
+          0
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       }
+      ],
+      [
+       "2 boxes are empty. Read the top and the side of each one.",
+       {
+        "k": "area",
+        "w": [
+         26,
+         10
+        ],
+        "h": [
+         26,
+         10
+        ],
+        "wl": [
+         "20",
+         "4"
+        ],
+        "hl": [
+         "30",
+         "5"
+        ],
+        "cells": [
+         [
+          "600",
+          "?"
+         ],
+         [
+          "?",
+          "20"
+         ]
+        ],
+        "hi": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "The parts are 4 × 30 and 20 × 5. Find each one.",
+       [
+        {
+         "k": "area",
+         "w": [
+          26,
+          10
+         ],
+         "h": [
+          26,
+          10
+         ],
+         "wl": [
+          "20",
+          "4"
+         ],
+         "hl": [
+          "30",
+          "5"
+         ],
+         "cells": [
+          [
+           "600",
+           "4 × 30"
+          ],
+          [
+           "20 × 5",
+           "20"
+          ]
+         ],
+         "hi": [
+          [
+           0,
+           1
+          ],
+          [
+           1,
+           0
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "4 × 30 = ?",
+          "20 × 5 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "4 × 30 = 120 and 20 × 5 = 100. Now add all 4 parts.",
+       [
+        {
+         "k": "area",
+         "w": [
+          26,
+          10
+         ],
+         "h": [
+          26,
+          10
+         ],
+         "wl": [
+          "20",
+          "4"
+         ],
+         "hl": [
+          "30",
+          "5"
+         ],
+         "cells": [
+          [
+           "600",
+           "120"
+          ],
+          [
+           "100",
+           "20"
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "600 + 120 + 100 + 20 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "area",
+       "w": [
+        26,
+        10
+       ],
+       "h": [
+        26,
+        10
+       ],
+       "wl": [
+        "20",
+        "4"
+       ],
+       "hl": [
+        "30",
+        "5"
+       ],
+       "cells": [
+        [
+         "",
+         ""
+        ],
+        [
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "area",
+       "w": [
+        26,
+        10
+       ],
+       "h": [
+        26,
+        10
+       ],
+       "wl": [
+        "20",
+        "4"
+       ],
+       "hl": [
+        "30",
+        "5"
+       ],
+       "cells": [
+        [
+         "600",
+         ""
+        ],
+        [
+         "",
+         "20"
+        ]
+       ],
+       "hi": [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         1
+        ]
+       ]
+      },
+      {
+       "k": "area",
+       "w": [
+        26,
+        10
+       ],
+       "h": [
+        26,
+        10
+       ],
+       "wl": [
+        "20",
+        "4"
+       ],
+       "hl": [
+        "30",
+        "5"
+       ],
+       "cells": [
+        [
+         "600",
+         "4 × 30"
+        ],
+        [
+         "20 × 5",
+         "20"
+        ]
+       ],
+       "hi": [
+        [
+         0,
+         1
+        ],
+        [
+         1,
+         0
+        ]
+       ]
+      },
+      {
+       "k": "area",
+       "w": [
+        26,
+        10
+       ],
+       "h": [
+        26,
+        10
+       ],
+       "wl": [
+        "20",
+        "4"
+       ],
+       "hl": [
+        "30",
+        "5"
+       ],
+       "cells": [
+        [
+         "600",
+         "120"
+        ],
+        [
+         "100",
+         "20"
+        ]
+       ],
+       "hi": [
+        [
+         0,
+         1
+        ],
+        [
+         1,
+         0
+        ]
+       ]
+      },
+      [
+       {
+        "k": "area",
+        "w": [
+         26,
+         10
+        ],
+        "h": [
+         26,
+         10
+        ],
+        "wl": [
+         "20",
+         "4"
+        ],
+        "hl": [
+         "30",
+         "5"
+        ],
+        "cells": [
+         [
+          "600",
+          "120"
+         ],
+         [
+          "100",
+          "20"
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "600 + 120 + 100 + 20 = 840"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "Squared paper, 2 counters",
+   "show": {
+    "v": [],
+    "at": {
+     "6": "120",
+     "9": "100"
+    }
+   }
+  }
+ }
+}

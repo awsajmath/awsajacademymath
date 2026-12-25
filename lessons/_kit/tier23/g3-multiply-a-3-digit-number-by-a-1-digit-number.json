@@ -26,6 +26,7 @@
   "117e94168a": "Give the first step: 6 × 5 = 30, write 0, exchange 3 is written. Student does tens, then hundreds.",
   "5cc22608ea": "Prerequisite first: 0 × 3 = 0. Then check the tens of 301 × 3.",
   "f0318b2b4f": "Fewer: check Rashid only (200 × 5 = 1,000). Then check Talal.",
-  "457bd1a244": "Smaller: 12 × 7 first. Then 112 × 7."
+  "457bd1a244": "Smaller: 12 × 7 first. Then 112 × 7.",
+  "c46d385ebf": "Pattern first: 3 × 3, 10 × 3, 200 × 3. Then 213 × 3."
  }
 }
