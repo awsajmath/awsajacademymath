@@ -111,13 +111,16 @@
     const place = g ? `<small>Start at</small><b>${g[2]}</b>` : early ? '<small>Stopped early</small><b>No grade yet</b>' : '<small>Passed</small><b>Grade 5</b>';
     const why = g ? (s.start === G.length - 1 ? 'Only Grade 5 was missed at the end, so start at Grade 5.' : `${g[2]} and ${G[s.start + 1][2]} were both missed, so start at the first of the two.`)
       : early ? 'The assessment needs 2 missed grades in a row to show a starting grade. Go on with the next question, or finish another day with a new start.' : 'The student did not miss 2 grades in a row. This strand does not need an Intervention starting grade.';
-    el.innerHTML = top(`<a class="gs-btn" href="${strandHref}">✕ Close</a>`) + `<section class="gs-page" data-end><div class="gs-res" style="--t:${g ? g[3] : '#F1EDE4'}"><div class="gs-place" data-place="${g ? g[0] : ''}">${place}</div><div class="gs-why"><p>${esc(why)}</p><div data-lesson></div></div></div>` +
+    el.innerHTML = top(`<a class="gs-btn" href="${strandHref}">✕ Close</a>`) + `<section class="gs-page" data-end><div class="gs-res" style="--t:${g ? g[3] : '#F1EDE4'}"><div class="gs-place" data-place="${g ? g[0] : ''}">${place}</div><div class="gs-why"><p>${esc(why)}</p><div data-lesson></div>${g ? catchUp(g) : ''}</div></div>` +
       tiles(s, true) + `<div class="gs-note">${s.slips.length ? `<p><b>Look again:</b> ${s.slips.map(i => G[i][2]).join(' and ')} ${s.slips.length > 1 ? 'were' : 'was'} missed, but the next grade was passed. It may be a slip.</p>` : ''}<p><b>This is a guide.</b> Ask if the student can access grade level work. Think about class dynamics too.</p>` +
       `<p><b>Nothing is saved.</b> ${g ? 'Write the starting grade on your own list before you go on.' : 'The marks are gone when you close this page.'}</p></div>` +
       `<div class="gs-row">${early ? '<button type="button" class="gs-btn pri" data-go>Go on ›</button>' : ''}<button type="button" class="gs-btn${early ? '' : ' pri'}" data-next>Next student ›</button>${marks.length ? '<button type="button" class="gs-btn" data-back>‹ Change the last answer</button>' : ''}</div></section>`;
     window.scrollTo(0, 0);
     if (g) lessonAt(g).then(h => { const b = el.querySelector('[data-end] [data-lesson]'); if (b) b.innerHTML = h; });
   }
+  // the Catch-up path from the starting grade (../../intervention/catchup.js reads #catch=<grade> and sets the GROUP's start; nothing about the student)
+  const catchUp = g => `<h2>Little time? Use the Catch-up path</h2><div class="gs-row"><a class="gs-btn" data-catch target="_blank" rel="noreferrer" href="${strandHref}#catch=${g[0]}">Catch-up from ${esc(g[2])}</a></div>` +
+    `<p class="gs-sm">Only the most important lessons, about 15 minutes each. It sets your group to start at ${esc(g[2])}.</p>`;
   function lessonAt(g) {
     pathways = pathways || fetch('../../intervention/pathways.json').then(r => r.json());
     return pathways.then(p => {

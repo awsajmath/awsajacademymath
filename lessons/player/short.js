@@ -126,6 +126,7 @@
       check: first(s => s.sec === 'Check' && !/answers/i.test(s.bar)), checkA: first(s => s.sec === 'Check' && /answers/i.test(s.bar)),
       learn: ix(s => s.sec === 'Learn'),
       ido: ix(s => s.sec === 'I Do' && !isXp(s)),
+      exit3: list.filter(s => s.sec === 'I Do' && !isXp(s)).findIndex(s => s.el && s.el.hasAttribute('data-exit-skill')) === 2,
       wedo: ix(s => s.sec === 'We Do' && !isXp(s)),
       youdo: ix(s => s.sec === 'You Do' && !isXp(s) && !/answers/i.test(s.bar) && !s.el.querySelector('.ylist')),
       exit: ix(s => s.sec === 'Exit' && !isXp(s)),
@@ -160,8 +161,10 @@
     if (C.check != null || kk('pre').length) add({ id: 'check', name: 'Check', sub: 'Check slides', keys: kk('pre'), teachOnly: true, min: mm('check'), idx: C.check != null ? [C.check] : [] });
     if (C.learn.length || (M.L.guideProblems || {}).learn) add({ id: 'learn', name: 'Learn', keys: ['learn'], teachOnly: true, min: mm('learn'), idx: C.learn.slice(0, 1) });
     const ik = kk('ido'), ni = Math.max(ik.length, C.ido.length);
-    if (ni) add({ id: 'ido12', name: 'I Do ' + range(1, Math.min(2, ni)), keys: ik.slice(0, 2), teachOnly: true, min: mm('ido12'), idx: C.ido.slice(0, 2) });
-    if (ni > 2) add({ id: 'ido3', name: 'I Do ' + range(3, ni), keys: ik.slice(2), teachOnly: true, min: mm('ido3'), idx: C.ido.slice(2) });
+    // a lesson that teaches the exit skill in I Do 3 (its slide has data-exit-skill): the group lesson shows I Do 1 and 3
+    const in3 = C.exit3 && ni > 2, two = a => a.filter((x, i) => i === 0 || i === (in3 ? 2 : 1)), more = a => a.filter((x, i) => i > 2 || i === (in3 ? 1 : 2));
+    if (ni) add({ id: 'ido12', name: in3 ? 'I Do 1 and 3' : 'I Do ' + range(1, Math.min(2, ni)), keys: two(ik), teachOnly: true, min: mm('ido12'), idx: two(C.ido) });
+    if (ni > 2) add({ id: 'ido3', name: in3 ? 'I Do 2' + (ni > 3 ? ', ' + range(4, ni) : '') : 'I Do ' + range(3, ni), keys: more(ik), teachOnly: true, min: mm('ido3'), idx: more(C.ido) });
     const wk = kk('wedo'), nw = Math.max(wk.length, C.wedo.length);
     if (nw) add({ id: 'wedo13', name: 'We Do ' + range(1, Math.min(3, nw)), keys: wk.slice(0, 3), teachOnly: true, min: mm('wedo13'), idx: C.wedo.slice(0, 3) });
     if (nw > 3) add({ id: 'wedo4', name: 'We Do ' + range(4, nw), keys: wk.slice(3), teachOnly: true, min: mm('wedo4'), idx: C.wedo.slice(3) });

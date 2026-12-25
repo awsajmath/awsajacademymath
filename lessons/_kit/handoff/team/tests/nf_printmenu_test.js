@@ -14,7 +14,7 @@ const turns = a => a.slice(1).every((x, i) => x !== a[i]);   // odd, even, odd, 
   const first = () => p.evaluate(() => { const e = document.querySelector('#navPrintBox .npb').firstElementChild; return e.className; });
   await p.click('#apHdrPrint'); ok(!/pm-nf/.test(await first()), 'in the lesson, Print has the lesson papers only'); await p.keyboard.press('Escape');
   await p.evaluate(() => window.AwsajNF.open('pick')); await p.waitForTimeout(500);
-  await p.evaluate(() => window.AwsajNF.act({ act: 'play', who: 'class' })); await p.waitForTimeout(4500);
+  await p.evaluate(() => window.AwsajNF.act({ act: 'play', who: 'class' })); await p.locator('#nfRoot [data-act=asksec][data-v="20"]').click(); await p.waitForTimeout(4500);
   await p.click('#apHdrPrint'); await p.waitForSelector('[data-nfp]');
   ok(/pm-nf/.test(await first()), 'in Number Fluency, its sheets come first');
   ok(await p.locator('#navPrintBox input[data-k=lesson]').count() === 1, 'the lesson papers are still under them');
