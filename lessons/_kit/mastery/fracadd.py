@@ -100,7 +100,7 @@ def bar_pic(n):
 
 
 def calc(n, done=0, pic=False):
-    return P(n.e + ' =', how(n), n.r, tools(n), (say(n), f'{n.e} = [{n.r}].'), cv(n), done=done, pic=same_pic(n) if done and n.ch else keep_pic(n, 124) if done and n.mix and not (n.o == '-' and n.over) else bar_pic(n) if pic and not n.ch else '')
+    return P(n.e + ' =', how(n), n.r, tools(n), (say(n), f'{n.e} = [{n.r}].'), cv(n), done=done, pic=same_pic(n) if done and n.ch else keep_pic(n, 136) if done and n.mix and not (n.o == '-' and n.over) else bar_pic(n) if pic and not n.ch else '')
 
 
 # ------------------------------------------------------------------ Is it right?

@@ -101,7 +101,7 @@ class Conv:
 
 
 def conv(c, done=0, pic=False):
-    r = summed(P(c.ask(), c.how(), c.a, c.tools(), (c.say(), f'{c.q} = [{c.a}].'), c.cv(), q=True, done=done, pic=(svg(100, show(c.x, 4) if c.p < 3 or c.back else table([(0, 3)], 24, C=('#fff',))) if not c.src else svg(70, parts(10, 20, 200, 38, int(c.src.split('/')[1]), [B5] * int(c.src.split('/')[0])))) if pic else ''), c.ask(), c.a, c.fin()); return r
+    r = summed(P(c.ask(), c.how(), c.a, c.tools(), (c.say(), f'{c.q} = [{c.a}].'), c.cv(), q=True, done=done, pic=(svg(100, show(c.x, 4) if c.p < 3 or c.back else table([(0, 3)], 24, C=('#fff',))) if not c.src else svg(110, change(54, (0, *map(int, c.src.split('/'))), (0, c.n, c.d), BL, LB)) if done else svg(70, parts(10, 20, 200, 38, int(c.src.split('/')[1]), [B5] * int(c.src.split('/')[0])))) if pic else ''), c.ask(), c.a, c.fin()); return r
 
 
 def right(c, who, ok, done=0):
