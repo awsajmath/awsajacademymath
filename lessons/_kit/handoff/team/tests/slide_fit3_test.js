@@ -26,7 +26,7 @@ const LESSONS = ['g3-represent-numbers-to-1000', 'g3-represent-numbers-to-10000'
 const RULE = [['g3-represent-numbers-to-1000', 7, 0.76], ['g1-four-operations-with-mass', 9, 0.655], ['pk-compare-length', 7, 0.85]];
 
 async function open(b, slug, w, h) {
-  const ctx = await b.newContext({ viewport: { width: w, height: h } }); const p = await ctx.newPage(); const errs = [];
+  const ctx = await b.newContext({ viewport: { width: w, height: h } }); const p = await ctx.newPage(); await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); const errs = [];
   p.on('pageerror', e => errs.push(e.message));
   await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?stems=auto`);
   await p.waitForFunction(() => window.AwsajPlayer && window.AwsajPlayer.nav && window.AwsajPlayer.slides, null, { timeout: 30000 });

@@ -45,7 +45,7 @@ async function open(b, base, slug, ap, vp, theme) {
   const ctx = await b.newContext({ viewport: vp });
   await ctx.addInitScript(([ap, theme]) => { try { localStorage.setItem('awsajPlayer:layout', ap ? 'aplus' : 'classic');
     if (theme) localStorage.setItem('awsajPlayer:aplus:theme', JSON.stringify(theme)); } catch (e) { } }, [ap, theme]);
-  const pg = await ctx.newPage(); pg.errs = [];
+  const pg = await ctx.newPage(); await pg.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); pg.errs = [];
   pg.on('pageerror', e => pg.errs.push(String(e))); pg.on('console', m => { if (m.type() === 'error' && !/favicon|Failed to load resource/.test(m.text())) pg.errs.push(m.text()); });
   await pg.goto(`${base}/lessons/${slug}/index.html#slide=1`); await pg.waitForTimeout(1200);
   if (ap) await pg.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready, null, { timeout: 8000 }).catch(() => { });

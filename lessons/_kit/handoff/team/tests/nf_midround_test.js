@@ -14,7 +14,7 @@ let fails = 0, passes = 0; const ok = (c, m) => { if (c) passes++; else { fails+
     await p.addInitScript(([s, k]) => { localStorage.setItem('awsajNF:set', JSON.stringify(Object.assign({ sec: 7, count: 10, round: 'one', who: 'class', answer: 'paper', beeps3: false, scard: false, echoEnd: false, sound: 'off', reveal: 'big', kSay: 1 }, s))); if (k) sessionStorage.setItem('awsajNF:picks:g1-measure-in-centimetres', JSON.stringify(k)); }, [set, picks]);
     await p.goto(`${B}/lessons/g1-measure-in-centimetres/index.html?layout=aplus&bar=simple`); await p.waitForFunction(() => window.AwsajNF && document.getElementById('apNF'), null, { timeout: 30000 });
     await p.evaluate(() => window.AwsajNF.open('pick')); await p.waitForTimeout(500);
-    await p.evaluate(w => window.AwsajNF.act({ act: 'play', who: w }), set.who || 'class'); await p.waitForSelector('#nfRoot .tstrip');
+    await p.evaluate(w => window.AwsajNF.act({ act: 'play', who: w }), set.who || 'class'); await p.locator(`#nfRoot [data-act=asksec][data-v="${set.sec || 7}"]`).click(); await p.waitForSelector('#nfRoot .tstrip');
     p.q = sel => p.locator('#nfRoot ' + sel); p.lv = () => p.q('.lvb b').innerText(); p.at = () => p.evaluate(() => [...document.getElementById('nfRoot').shadowRoot.querySelectorAll('.steps .n')].findIndex(x => x.classList.contains('now')));
     p.secs = () => p.q('#nfLeft').innerText(); p.fact = () => p.q('.bigf').innerText(); return p;
   };
