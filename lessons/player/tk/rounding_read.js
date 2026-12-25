@@ -92,7 +92,7 @@
     const pre = items[0].pre; return { kind: 'est', op, items, ans, ansS: pre + show(ans) }; }
 
   function readEst(t, a) {
-    if (!/estimat|≈|\bround (?:to|each|both|the|your)\b|\bto check\b|\babout\b/i.test(t) || /round and adjust|(?:partition|break apart)|in your head|closer estimate|holds?\b.*\bcups?\b/i.test(t)) return null;
+    if (!/estimat|≈|\bround (?:to|each|both|the|your)\b|\bto check\b|\babout\b/i.test(t) || /round and adjust|(?:partition|break (?:it |them )?apart)|in your head|closer estimate|holds?\b.*\bcups?\b/i.test(t)) return null;
     const Q = exprs(t), A = exprs(a), an = nums(a).map(val), all = Q.concat(A), pm = new RegExp(`nearest\\s+(${PL})\\b`, 'i').exec(t), e = pm ? place(pm[1]) : null;
     const rounded = x => x.list.every(r => /^[1-9]0*$/.test(String(val(r))) || /0$/.test(String(val(r))) || val(r) < 10);
     const claim = est => { const q = Q.find(x => x.op === est.op && x.list.length === est.items.length && x.res != null && x.list.every((r, i) => val(r) === val(est.items[i].raw))); if (q) est.claim = show(q.res); return est; };

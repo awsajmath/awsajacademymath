@@ -79,7 +79,7 @@ module.exports = {
 
     pv_ways(p, H) {
       const lines = p.frame.split('\n'), out = [];
-      H.ok(/^((?:Partition|Break apart) (\d+) in (\d) ways|Find (\d) ways to (?:partition|break apart) (\d+)|Exchange 1 ten for 10 ones\. Complete)\.$/.test(p.prompt), 'pv_ways: the question');
+      H.ok(/^((?:Partition|Break (?:it |them )?apart) (\d+) in (\d) ways|Find (\d) ways to (?:partition|break (?:it |them )?apart) (\d+)|Exchange 1 ten for 10 ones\. Complete)\.$/.test(p.prompt), 'pv_ways: the question');
       let n = null;
       for (const ln of lines) {
         const a = /^(\d+) = (\d+) \+ \[\]$/.exec(ln), b = /^(\d+) = (\d+) tens? and \[\] ones?$/.exec(ln), m = a || b;

@@ -215,7 +215,7 @@
     if (dg && dg[1] != null) { const d = +dg[1]; if (!near(+dg[2], n) || !/worth|value|\?/i.test(W)) return null; const at = t === d && h !== d && w % 10 !== d ? 1 : h === d && t !== d && w % 10 !== d ? 2 : 0; if (!at || !hit(at === 1 ? d / 10 : d / 100) && !(at === 1 ? /tenth/ : /hundredth/).test(An)) return null; return mk('digit', Object.assign({ d, at }, D)); }
     if (/fourth|quarter|interval|thousandth/i.test(W) || /1,?000/.test(An)) return null; if (/true or false|circle true|agree|is \w+ right|says/i.test(W) && !hit(n)) return null; if (/QR|dh\b|\bcm\b|\bm\b|kg/.test(W) || /which decimal|another way|the \d\b.*digit|make |cards/i.test(W)) return null;
     const parts = [n, w, t, h, 1, 10, 100, H, H / 10, t / 10, h / 100, w * 10 + t, Math.floor(w / 10), w % 10]; if (!A.length || !A.every(a => parts.some(p => near(p, a)))) return null;
-    const giv = numsOf(W).some(x => near(x, n)); if (!hit(n) && !giv) return null; if (!hit(n) && !/(?:partition|break apart)|ones|tenths|draw|show|write/i.test(W)) return null;
+    const giv = numsOf(W).some(x => near(x, n)); if (!hit(n) && !giv) return null; if (!hit(n) && !/(?:partition|break (?:it |them )?apart)|ones|tenths|draw|show|write/i.test(W)) return null;
     if (A.filter(a => dpOf(a) > 0 && !near(a, n) && !near(a, t / 10) && !near(a, h / 100)).length) return null;
     const ch = mk('place', Object.assign({ giv: giv && !hit(n) ? 1 : 0 }, D)); if (hit(n)) ch.hideN = true; return ch;
   }

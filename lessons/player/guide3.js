@@ -154,7 +154,7 @@
       if (cs.length === ps.length && cs[k]) out.ans = [...cs[k].querySelectorAll('.aval')].map(a => txt(a).replace(/^=\s*/, '')).join(' · '); }
     return out;
   }
-  const TASK_RE = /^(circle|count|find|write|draw|complete|read|trace|match|colou?r|show|make|order|compare|fill|label|measure|sort|shade|tick|point|tap|use|work|solve|add|subtract|share|put|choose|mark|split|estimate|(?:partition|break apart)|round|calculate|double|halve|take|build|look|name|say|tell|move|cross|join|group|check|fold|cut|roll|spin|hold|place|give)\b/i;
+  const TASK_RE = /^(circle|count|find|write|draw|complete|read|trace|match|colou?r|show|make|order|compare|fill|label|measure|sort|shade|tick|point|tap|use|work|solve|add|subtract|share|put|choose|mark|split|estimate|(?:partition|break (?:it |them )?apart)|round|calculate|double|halve|take|build|look|name|say|tell|move|cross|join|group|check|fold|cut|roll|spin|hold|place|give)\b/i;
   function correctWhen(host) {
     for (const n of host.querySelectorAll('.gnopencil[data-np]')) { try { const o = JSON.parse(n.dataset.np); if (o && o.correct_when) return String(o.correct_when); } catch (e) { } }
     const cw = host.querySelector('.np-cw'); return cw ? txt(cw).replace(/^Correct when:\s*/i, '') : '';

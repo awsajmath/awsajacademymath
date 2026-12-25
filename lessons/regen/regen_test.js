@@ -163,7 +163,7 @@ const solve = {
     return { answer: [fmt(n)], score: [digits(n), innerZero(n) ? 1 : 0, n] };
   },
   partition(p) {
-    const n = num(/^(?:Partition|Break apart) ([\d,]+)\.$/.exec(p.prompt)[1]);
+    const n = num(/^(?:Partition|Break (?:it |them )?apart) ([\d,]+)\.$/.exec(p.prompt)[1]);
     if (p.picture) ok(readBlocks(p.picture) === n, 'break apart: picture shows the number');
     const s = String(n), parts = [];
     for (let i = 0; i < s.length; i++) if (s[i] !== '0') parts.push(fmt(Number(s[i]) * Math.pow(10, s.length - 1 - i)));
@@ -465,7 +465,7 @@ function checkProblem(p, what) {
 // the key's words (audit, 22 Dec): 1 ten, never "1 tens"; the common mistake is a wrong answer, never the right one;
 // Yes / No problems never say "Choosing False"
 // (the place value types; tf_moreless, cb_*, match_* ... still say "1 tens": other groups of the audit)
-const KEYWORDS = /^(compare$|numwords$|tensones$|(?:partition|break apart)$|digitvalue$|pv_|times10$|fl_|tiny_|tf_(?:compare|place|frame)$|sort_|check_(?:compare|pvwords)$|checkall_(?:compare|pvwords)$)/;
+const KEYWORDS = /^(compare$|numwords$|tensones$|(?:partition|break (?:it |them )?apart)$|digitvalue$|pv_|times10$|fl_|tiny_|tf_(?:compare|place|frame)$|sort_|check_(?:compare|pvwords)$|checkall_(?:compare|pvwords)$)/;
 function keyWords(p, visible, what) {
   if (!KEYWORDS.test(p.type)) return;
   ok(!/(?:^|[^\d,.+×÷−]) ?1 (?:tens|ones|hundreds|thousands|digits)\b/.test(visible), what + ': 1 ten, 1 one, 1 digit (no s after 1)');

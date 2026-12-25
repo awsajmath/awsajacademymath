@@ -385,7 +385,7 @@
     if ([10, 20, 100, 1000].includes(W)) return skip('a bond');
     // a place value split (57 = 50 + ?, 522 = 500 + ?, 36 − ? = 30) or a lesson that partitions (53 = 40 + ?): its own steps
     const tp = n => Math.pow(10, String(n).length);
-    if (K % tp(x) === 0 || x % tp(K) === 0 || /\b((?:partition|break apart)|split|break|tens and ones|place value)/i.test(P)) return skip('a tens-and-ones split');
+    if (K % tp(x) === 0 || x % tp(K) === 0 || /\b((?:partition|break (?:it |them )?apart)|split|break|tens and ones|place value)/i.test(P)) return skip('a tens-and-ones split');
     const u = '?', sent = { 'a?c': `${fmt(e.k)} + ${u} = ${fmt(e.r)}`, '?bc': `${u} + ${fmt(e.k)} = ${fmt(e.r)}`, 'c=a?': `${fmt(e.r)} = ${fmt(e.k)} + ${u}`, 'c=?b': `${fmt(e.r)} = ${u} + ${fmt(e.k)}`, 'a-?c': `${fmt(e.k)} − ${u} = ${fmt(e.r)}`, 'c=a-?': `${fmt(e.r)} = ${fmt(e.k)} − ${u}` }[e.form];
     const filled = sent.replace(u, fmt(x)), check = e.op === '+' ? filled : `${fmt(K)} + ${fmt(x)} = ${fmt(W)}`;
     return { W, K, x, op: e.op, form: e.form, sent, filled, check, word: wp };
@@ -856,7 +856,7 @@
     if (/compare|greater|less|smallest|greatest|largest|order|<|>/.test(low) && cmpNums.length >= 2 && cmpNums.length <= 4 && cmpNums.every(x => x >= 10))
       return { kind: 'pv', list: cmpNums, ans: A, sign: signAns ? signAns[0] : null };
     // place value: one number (tens and ones, partition, digit value, write the number)
-    if (/tens|ones|hundreds|thousands|digit|value|(?:partition|break apart)|write the number|place/.test(allLow)) {
+    if (/tens|ones|hundreds|thousands|digit|value|(?:partition|break (?:it |them )?apart)|write the number|place/.test(allLow)) {
       if (src.from === 'write') { const w = pvWrite(src, P, A); if (w && (src.pvType || !w.none)) return w.none ? { kind: 'words', ans: ansCore(A), html: '' } : w; }
       const n = ints(an.length ? an : pn).concat(ints(nums(S))).find(x => x >= 10 && x < 1e6);
       if (n != null) return { kind: 'pv', list: [n], ans: A, blocks: n < 1000, hide: !pn.some(x => near(x, n)) };
@@ -1559,7 +1559,7 @@
     }
     if (N == null || N < 1 || N >= 1000 || !Number.isInteger(N)) return null;
     if (nums(P).some(x => near(x, N))) return null;
-    if (/compare|greater|less|round|(?:partition|break apart)|value of|digit|more than|fewer|order|biggest|smallest|\d\s*[+×÷−-]\s*\d|which number is (not|shown in)|true or false|odd|even/.test(low)) return null;
+    if (/compare|greater|less|round|(?:partition|break (?:it |them )?apart)|value of|digit|more than|fewer|order|biggest|smallest|\d\s*[+×÷−-]\s*\d|which number is (not|shown in)|true or false|odd|even/.test(low)) return null;
     // the places the problem states ("4 hundreds", "3 hundred-counters, 0 ten-counters, 6 one-counters")
     const stated = [...low.matchAll(/(\d+)\s+(hundred|ten|one)s?(?:[- ]counters?)?\b/g)];
     const sum = stated.reduce((a, x) => a + +x[1] * ({ hundred: 100, ten: 10, one: 1 })[x[2]], 0);
@@ -2054,7 +2054,7 @@
     if (BRIDGE != null) return BRIDGE;
     const h1 = document.querySelector('#stage section[data-sec="Title"] h1, h1'), ican = document.querySelector('.ican, .stem-ican');
     const t = [(location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1] || '', document.title, h1 ? h1.textContent : '', ican ? ican.textContent : ''].join(' ').toLowerCase().replace(/-/g, ' ');
-    BRIDGE = /bridg|make (a )?(10|ten)\b|making (a )?(10|ten)\b|(across|through|crossing|cross) (a |the )?(10|ten)\b|(across|through) (tens|10s)\b|number bonds? to 10.*(add|subtract)|(?:partition|break apart)(ing)? to (10|ten)\b/.test(t);
+    BRIDGE = /bridg|make (a )?(10|ten)\b|making (a )?(10|ten)\b|(across|through|crossing|cross) (a |the )?(10|ten)\b|(across|through) (tens|10s)\b|number bonds? to 10.*(add|subtract)|(?:partition|break (?:it |them )?apart)(ing)? to (10|ten)\b/.test(t);
     return BRIDGE;
   }
   // hops for a ± b: the place-value chunks of b, biggest first (45 + 28: +20 then +8); a missing part: from a to the whole
@@ -3874,7 +3874,7 @@
   const mathOnly = x => /\d/.test(x) && /[+−\-×x÷=<>]/.test(x) && (x.match(/[A-Za-z]{2,}/g) || []).filter(w => !/^(mL|L|kg|g|cm|mm|m|km|min|h|s|p|AED|fils|cents?)$/i.test(w)).length === 0;
   const YESNO = /^(is|are|does|do|did|can|will|has|have|was|were|could|should)\b/i;
   // lower case the first word only when it is an ordinary word: a name keeps its capital ("So Eva's number is 11", S16)
-  const LOWOK = /^(what|which|who|whom|whose|when|where|why|how|is|are|does|do|did|can|will|has|have|had|was|were|could|should|would|the|a|an|this|that|these|those|there|it|its|they|we|you|he|she|his|her|their|our|your|my|each|every|all|some|many|much|one|two|three|four|five|six|seven|eight|nine|ten|find|work|count|circle|shade|draw|show|measure|read|tell|match|sort|make|double|halve|halving|colou?r|order|round|estimate|share|split|add|subtract|multiply|divide|write|complete|fill|use|look|compare|choose|pick|put|start|in|on|at|of|to|for|from|by|with|if|then|so|and|or|but|not|no|yes|true|false|more|less|fewer|greater|smaller|larger|half|quarter|fourth|third|tick|label|join|name|list|explain|mark|check|solve|calculate|plot|(?:partition|break apart)|skip|jump|hop|take|give|buy|pay|cut|fold|build|model|convert|rewrite|simplify|describe|sketch|trace|cross|ring|underline|copy|record|say|think|decide|help|total|altogether|now|after|before|here|both|half|then|first|next|last|number|numbers)$/i;
+  const LOWOK = /^(what|which|who|whom|whose|when|where|why|how|is|are|does|do|did|can|will|has|have|had|was|were|could|should|would|the|a|an|this|that|these|those|there|it|its|they|we|you|he|she|his|her|their|our|your|my|each|every|all|some|many|much|one|two|three|four|five|six|seven|eight|nine|ten|find|work|count|circle|shade|draw|show|measure|read|tell|match|sort|make|double|halve|halving|colou?r|order|round|estimate|share|split|add|subtract|multiply|divide|write|complete|fill|use|look|compare|choose|pick|put|start|in|on|at|of|to|for|from|by|with|if|then|so|and|or|but|not|no|yes|true|false|more|less|fewer|greater|smaller|larger|half|quarter|fourth|third|tick|label|join|name|list|explain|mark|check|solve|calculate|plot|(?:partition|break (?:it |them )?apart)|skip|jump|hop|take|give|buy|pay|cut|fold|build|model|convert|rewrite|simplify|describe|sketch|trace|cross|ring|underline|copy|record|say|think|decide|help|total|altogether|now|after|before|here|both|half|then|first|next|last|number|numbers)$/i;
   const lowF = x => { const w = (/^[A-Za-z]+/.exec(x) || [''])[0]; return !w || LOWOK.test(w) || !/^[A-Z]/.test(w) ? x.replace(/^./, c => c.toLowerCase()) : x; };
   // the claim of a true or false problem ("Saad says: “900 g is heavier than 1 kg.”" gives "900 g is heavier than 1 kg")
   function tfStmt(P) {

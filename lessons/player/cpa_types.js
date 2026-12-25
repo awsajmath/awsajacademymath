@@ -51,13 +51,13 @@
     if (ctx && ctx.mode === 'quick') return mtQuick(f, t);
     const r = mtOne(f, mtAsk(t, f)), end = r.see.pop(), fin = r.fin; let q;
     if ((q = /\b([A-Z][a-z]+) works out \d+ − \d+: \d+ − \d+ = \d+, (\d+ \+ \d+) = \d+\./.exec(t)) && /True or False/.test(t)) r.see.push({ text: `Compare with ${q[1]}'s work: ${q[2]}.`, pic: fin }, { text: 'So circle True or False. Write the answer.', pic: fin });
-    else if ((q = /\b([A-Z][a-z]+) (?:partitions|breaks apart) \d+ into (\d+ and \d+)\./.exec(t)) && /True or False/.test(t)) r.see.push({ text: `Compare with ${q[1]}'s parts: ${q[2]}.`, pic: fin }, { text: 'So circle True or False. Write the answer.', pic: fin });
+    else if ((q = /\b([A-Z][a-z]+) (?:partitions|breaks (?:it |them )?apart) \d+ into (\d+ and \d+)\./.exec(t)) && /True or False/.test(t)) r.see.push({ text: `Compare with ${q[1]}'s parts: ${q[2]}.`, pic: fin }, { text: 'So circle True or False. Write the answer.', pic: fin });
     else if ((q = /\band (\d+) \+ (\d+)\. Explain which is easier/.exec(t)) && +q[1] === 10 && f.a + f.b === 10 + +q[2]) {   // 9 + 6 and 10 + 5: one line for each, the same place and scale
       const g = { a: 10, op: '+', b: +q[2] }, R = mtRange([f, g]), rows = k => () => mtRows([f, g], R, k);
       r.see[1].pic = () => mtRows([f, g], R, 0, { first: true }); r.see[2].pic = rows(0); r.see[0].pic = () => mtSplit(f, { W: 660, H: 300 });
       r.see.push({ text: `10 + ${g.b}: start at 10. Jump ${g.b}.`, pic: rows(1) }, { text: 'So write both answers. Say which is easier.', pic: rows(2) }); }
     else r.see.push(end);
-    const w = /True or False/.test(t) && (q = /\b([A-Z][a-z]+) works out \d+ − \d+: \d+ − \d+ = \d+, (\d+ \+ \d+) = \d+\./.exec(t)) ? { w: [`${q[1]}: ${q[2]}`], ok: false } : /True or False/.test(t) && (q = /\b([A-Z][a-z]+) (?:partitions|breaks apart) \d+ into (\d+) and (\d+)\./.exec(t)) ? { w: [`${q[1]}: ${q[2]} and ${q[3]}`], ok: +q[2] === f.a % 10 && +q[2] + +q[3] === f.b } : null;
+    const w = /True or False/.test(t) && (q = /\b([A-Z][a-z]+) works out \d+ − \d+: \d+ − \d+ = \d+, (\d+ \+ \d+) = \d+\./.exec(t)) ? { w: [`${q[1]}: ${q[2]}`], ok: false } : /True or False/.test(t) && (q = /\b([A-Z][a-z]+) (?:partitions|breaks (?:it |them )?apart) \d+ into (\d+) and (\d+)\./.exec(t)) ? { w: [`${q[1]}: ${q[2]} and ${q[3]}`], ok: +q[2] === f.a % 10 && +q[2] + +q[3] === f.b } : null;
     const e = /\band 10 \+ (\d+)\. Explain which is easier/.exec(t);
     return mtwWire({ type: 'make-10-to-add', make: r.make, see: r.see }, { F: e ? [f, { a: 10, op: '+', b: +e[1] }] : [f], o: e ? {} : mtAsk(t, f), claim: w, t, L: mtLay([f]) });
   } });
@@ -382,7 +382,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const T0 = texts(sv), empt = c => { const T1 = texts(c); return rects(c).filter(q => /^(white|#fff(fff)?)$/i.test(q.e.getAttribute('fill') || '') && q.e.getAttribute('stroke') && q.w >= 24 && q.h >= 24 && !q.e.getAttribute('stroke-dasharray') && !T1.some(z => z.x > q.x - 2 && z.x < q.x + q.w + 2 && z.y > q.y && z.y < q.y + q.h + 4)); };
     const E0 = empt(sv), all = T0.map(z => z.s).join('|'), sc = ttaScenes(S, t), ansT = S[L], corr = slug === 'g3-correspondence-problems' && /Shirts|\+|honey/.test(all);
     const kind = /Input/.test(all) && /Output/.test(all) && E0.length === 1 ? 'mach' : corr ? 'corr' : E0.length > 1 && /double|÷/.test(all) && !/\?/.test(all) && sv.querySelectorAll('polygon').length === E0.length ? 'chain'
-      : E0.length && E0.length < 12 && T0.filter(z => /^\d+$/.test(z.s)).length >= 2 && /number line|missing number/i.test(t) && !/(?:partition|break apart)/i.test(t) ? 'line' : /\? times|\? more/.test(all) ? 'times' : E0.length === 1 && /missing value/.test(t) ? 'one' : ttaOwnQ.has(key) ? 'own' : '';
+      : E0.length && E0.length < 12 && T0.filter(z => /^\d+$/.test(z.s)).length >= 2 && /number line|missing number/i.test(t) && !/(?:partition|break (?:it |them )?apart)/i.test(t) ? 'line' : /\? times|\? more/.test(all) ? 'times' : E0.length === 1 && /missing value/.test(t) ? 'one' : ttaOwnQ.has(key) ? 'own' : '';
     if (!kind) return null;
     const vb = (sv.getAttribute('viewBox') || '').trim().split(/[\s,]+/).map(Number); if (vb.length !== 4 || vb.some(isNaN)) return null;
     const put = (c, q, v, col, size) => { const e = document.createElementNS('http://www.w3.org/2000/svg', 'text'); const a = { x: q.x + q.w / 2, y: q.y + q.h / 2 + 1, 'text-anchor': 'middle', 'dominant-baseline': 'middle', 'font-family': 'Lexend,Andika,sans-serif', 'font-weight': 800, 'font-size': size || Math.min(q.h * .62, q.w / Math.max(1.4, String(v).length * .66)), fill: col }; for (const k in a) e.setAttribute(k, a[k]); e.textContent = v; q.e ? q.e.parentNode.appendChild(e) : c.appendChild(e); return e; };
@@ -1359,7 +1359,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (/°|degree|perimeter|\barea\b|\bcm\b|\bmm\b|\bm\b|symmetr|reflect|half|halves|quarter|fraction|equal parts|turn|rotat|clockwise|pattern|\b(cube|(?:cuboid|rectangular prism)|cylinder|cone|sphere|pyramid|prism|face|faces|edge|edges)\b|\d\s*[+−×÷-]\s*\d|=|coordinate|translat|angle [a-z]\b|acute|obtuse|reflex|estimate/i.test(t)) return null;
     const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-').replace(/^(pk|k|g\d)-/, '');   // ids look like G2_Fractions_on_a_number_line
     if (/angle|perimeter|area|symmetr|fraction|half|quarter|turn|coordinat/i.test(lid) && !/shape|polygon|triangle|quadrilateral|parallel|perpendicular|right-angle/i.test(lid)) return null;
-    if (!/^Shapes?/.test(t) && /\b3-?d\b|position|movement|direction|compose|decompos|combine|copy|pattern|(?:partition|break apart)|quarter|half|fraction|(?:pictogram|picture graph)|graph|chart|perimeter|scale|similar|area|angles-in|reflection|symmetr|pie|square-num|cube-num|hundredth|pounds|dollar|quadrant|translat|ordinal|ratio|take-away|taken-away/i.test(lid)) return null;
+    if (!/^Shapes?/.test(t) && /\b3-?d\b|position|movement|direction|compose|decompos|combine|copy|pattern|(?:partition|break (?:it |them )?apart)|quarter|half|fraction|(?:pictogram|picture graph)|graph|chart|perimeter|scale|similar|area|angles-in|reflection|symmetr|pie|square-num|cube-num|hundredth|pounds|dollar|quadrant|translat|ordinal|ratio|take-away|taken-away/i.test(lid)) return null;
     if (/\bparts?\b|shaded|\bfills?\b|no gaps|\b(color|colour) \d+|\b\d+ (circles|squares|triangles|rectangles)\b|\(\d+, ?\d+\)|number of squares|squares? (long|wide|tall|high)|what comes next|\bcount the (triangles|squares|rectangles|circles|shapes)\b|\bin the (hexagon|square|rectangle|shape|circle)|hundred square|square numbers?|small squares?|quadrant|\bsplit\b|\bQR\b|\$|¢|\bchange\b|\bbuys?\b|\bcosts?\b|\bcircles? \d+\b|squares (from|to|between)|\bratio\b|empty circles?|circle how many/i.test(t)) return null;
     const K = /^(K|PK)$/i.test(String(ctx.grade || (window.LESSON || {}).grade || ''));
     if (/\bwhy (this|it|the shape) is not an? /i.test(t)) return null;   // "Explain why this is not a triangle": the answer is about the card's picture
@@ -2162,7 +2162,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         const r = p > 0 && p < b ? { split: { b, p, q: b - p }, pts: [q.a + sg * p, q.a + q.d] } : { pts: Array.from({ length: q.m }, (_, i) => q.a + sg * u * (i + 1)) }; legs.set(q, r); return r; };
       L.forEach((z, i) => { const end = i === all.length - 1; if (end && last) return;
         if (/^Go back to \d/.test(z) && cur + 1 < W.length) { cur++; st(cur); if (!seen.includes(cur)) seen.push(cur); return; }
-        const pt = /^(?:Partition|Break apart) (\d+)/.exec(all[0]), j = pt ? W.findIndex(q => q.a === +pt[1]) : pick(z, W, cur); if (j >= 0) { cur = j; st(cur); if (!seen.includes(cur)) seen.push(cur); } const s = st(cur), q = W[cur]; s.show = false;
+        const pt = /^(?:Partition|Break (?:it |them )?apart) (\d+)/.exec(all[0]), j = pt ? W.findIndex(q => q.a === +pt[1]) : pick(z, W, cur); if (j >= 0) { cur = j; st(cur); if (!seen.includes(cur)) seen.push(cur); } const s = st(cur), q = W[cur]; s.show = false;
         if (kind === 'line') { const g = legOf(q), M = g.pts.length;
           if (g.split) { const n1 = fmt(g.split.p).replace(/,/g, ''), zz = z.replace(/,(?=\d{3})/g, ''), mv = new RegExp(`Jump (?:back to \\d+: )?[+−] ?${n1}(?!\\d)|(?<!\\d)${q.a} [+−] ${n1} =|\\b2 tens\\. Jump − ${n1}\\b`).test(zz), mv2 = new RegExp(`Jump [+−] ?${g.split.q}(?!\\d)|(?<!\\d)${Math.abs(g.pts[0])} [+−] ${g.split.q} =`).test(zz); if (mv && !s.done) s.done = 1; else if (mv2) s.done = 2; if (new RegExp(`\\bSplit\\b|\\b${g.split.b} is ${g.split.p} and`).test(zz)) s.split = true; else if (!s.split && /take away \d tens/.test(z)) s.split = 'top'; if (mv && /then/.test(z)) s.split = true; if (mv && /then/.test(z)) s.done = 2; }
           else if (/\bjump|count on|count back|\bstep|\bgo back 1\b|\bgo up\b|next number|number (?:just )?(?:before|after)|\bmove 1|comes?\b|forward|\bAdd 1\b|\badd (?:one|\d)|take away|^Count on|^1 (?:more|less) than \d+ is \d/i.test(z) && !/^(?:Find|Circle|Say \d|Count: |The number just)[^.]*\d+\.$|^Counting on|takes a long/i.test(z) || /^The number just before/.test(z)) { s.done = /\bagain\b|\b1 more jump\b/.test(z) ? Math.min(M, s.done + 1) : /^(?:Draw 1 jump|Jump (?:forward |back )?1: )/.test(z) ? Math.min(M, s.done + 1) : M; } else { const e = /= (\d+)\.$/.exec(z), at = e ? g.pts.indexOf(+e[1]) : -1; if (at >= 0) s.done = Math.max(s.done, at + 1); } }
@@ -4940,7 +4940,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (/groups? of|\b(on|in) each\b|\bcount (on|back|in|up|down)\b|\brows?\b|ratio|for every|hundreds?|\btens?\b|straws?|packs?|boxes|bundles?|minutes?|hours?|months?|days?|fingers?|hands?|weeks?|fill|(?:jug|pitcher)s?|cups?|empty spaces?|groups are|dirhams?|riyals?|\bdh\b|\bQR\b/i.test(t0)) return null;
     const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
     const plainCount = ctx.mode === 'quick' || /^count(ing)?$/i.test(tag);   // a plain counting Warm-up or Check: the same problem in any lesson
-    if (!plainCount && /money|coin|note|time|clock|minute|tally|(?:pictogram|picture graph)|chart|graph|table|data|measure|length|mass|capacity|fraction|shape|3d|2d|divide|multipl|ratio|recipe|proportion|word-problem|equal|odd|even|count-in|(?:partition|break apart)|represent-numbers|thousand|hundred|place-value|tens|square|cube|array/.test(lid)) return null;
+    if (!plainCount && /money|coin|note|time|clock|minute|tally|(?:pictogram|picture graph)|chart|graph|table|data|measure|length|mass|capacity|fraction|shape|3d|2d|divide|multipl|ratio|recipe|proportion|word-problem|equal|odd|even|count-in|(?:partition|break (?:it |them )?apart)|represent-numbers|thousand|hundred|place-value|tens|square|cube|array/.test(lid)) return null;
     const rd = coRead(ctx.el); if (!rd) return null;
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
     const out = (make, see, qk, W) => cuMark({ type: 'count-objects', make: quick ? [] : make, see: quick ? [qk || see[see.length - 1]] : see, full: /^(PK|K|G?[123])$/.test(G) }, W);
@@ -5395,7 +5395,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const see = [{ text: `Count the rows. Write the number.` }, { text: `Count the counters in 1 row. Write the number.` }, { text: `Rows × counters in each row = ${N}. Both numbers are factors of ${N}.` }];
       return out(make, see, 'array', { text: `Count the rows and the counters in 1 row. Rows × counters in each row = ${N}.` });
     }
-    if (/true|false|\bsays?\b|\bthinks?\b|venn|\bsort\b|circle|which|odd one|always|sometimes|never|agree|mistake|wrong|right\?|correct\?|\bmost\b|more factors|between|could|\bbags?\b|towers?|plays?\b|swims?|\bbus\b|days?\b|\bcm\b|tiles|garden|children|scale|layers?|divisib|digit|tree|sieve|(?:partition|break apart)|\bsplit\b|÷|remainder|[<>]|number track|shaded|ringed|look at/i.test(t)) return null;
+    if (/true|false|\bsays?\b|\bthinks?\b|venn|\bsort\b|circle|which|odd one|always|sometimes|never|agree|mistake|wrong|right\?|correct\?|\bmost\b|more factors|between|could|\bbags?\b|towers?|plays?\b|swims?|\bbus\b|days?\b|\bcm\b|tiles|garden|children|scale|layers?|divisib|digit|tree|sieve|(?:partition|break (?:it |them )?apart)|\bsplit\b|÷|remainder|[<>]|number track|shaded|ringed|look at/i.test(t)) return null;
     const nums = (t.match(/\d[\d,]*/g) || []).map(x => +x.replace(/,/g, '')), only = allowed => nums.every(v => allowed.includes(v));
     const W = s => FM_NUMW[String(s).toLowerCase()] || +s;
     let m;
@@ -7149,8 +7149,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     else if ((m = /^(?:Complete the sentence\. )?(?:The red frame is full: 1 ten\. )?(\d{2}) (?:has|is|is made of) (\d) (?:full )?tens? and ones?\.$/.exec(t)) && +m[2] === Math.floor(+m[1] / 10)) K = kind('decomp', { N: +m[1], ask: 'ones' });
     else if ((m = /^(\d{2}): how many (tens|ones)\?$/.exec(t)) || (m = /^Write how many (tens|ones) are in (\d{2})\.$/.exec(t))) K = kind('decomp', { N: +(/\d/.test(m[1]) ? m[1] : m[2]), ask: /\d/.test(m[1]) ? m[2] : m[1] });
     // partition: "Partition 47 into tens and ones.", "Partition 74. 74 has tens and ones. 74 = +", "45 = 40 +", "46 = 30 +", "Partition 53 in 2 ways. 53 = 50 + 53 = 40 +"
-    else if ((m = /^(?:Partition|Break apart) (\d{2})(?: into tens and ones)?\.(?: Write the parts\.)?(?: (?:\d0 )?is a part and is a part\.| tens and ones| \1 has tens and ones\. \1 = \+| \1 = \+)?$/.exec(t))) K = kind('part', { N: +m[1], given: (/(\d0) is a part/.exec(t) || [])[1] });
-    else if ((m = /^(?:(?:(?:Partition|Break apart) (\d{2}) into tens and ones|1 ten is broken into 10 ones\. Complete|Complete the part-whole model|Count the tens and ones\. Complete|Count\. Complete|Find the missing part|(?:Partition|Break apart) (\d{2}) in 2 ways|(?:Break 1 ten into 10 ones\. )?(?:Partition|Break apart) (\d{2}) a (?:new|different) way)\. )?(\d{2}) = (\d0) \+(?: \4 = (\d0) \+)?$/.exec(t))) {
+    else if ((m = /^(?:Partition|Break (?:it |them )?apart) (\d{2})(?: into tens and ones)?\.(?: Write the parts\.)?(?: (?:\d0 )?is a part and is a part\.| tens and ones| \1 has tens and ones\. \1 = \+| \1 = \+)?$/.exec(t))) K = kind('part', { N: +m[1], given: (/(\d0) is a part/.exec(t) || [])[1] });
+    else if ((m = /^(?:(?:(?:Partition|Break (?:it |them )?apart) (\d{2}) into tens and ones|1 ten is broken into 10 ones\. Complete|Complete the part-whole model|Count the tens and ones\. Complete|Count\. Complete|Find the missing part|(?:Partition|Break (?:it |them )?apart) (\d{2}) in 2 ways|(?:Break 1 ten into 10 ones\. )?(?:Partition|Break (?:it |them )?apart) (\d{2}) a (?:new|different) way)\. )?(\d{2}) = (\d0) \+(?: \4 = (\d0) \+)?$/.exec(t))) {
       const N = +m[4], A = [+m[5]].concat(m[6] ? [+m[6]] : []), pN = m[1] || m[2] || m[3];
       if (pN && +pN !== N) return null;
       if (A.some(a => a >= N || a < 10 || a > Math.floor(N / 10) * 10)) return null;
@@ -7641,7 +7641,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         : { text: ten ? 'Draw a bar of 10 equal parts. It is 1 whole. Each part is 1 tenth. Count the parts.' : 'Take a hundred square. It is 1 whole. Each small square is 1 hundredth. Count the columns in 10s.', pic: ten ? () => fdpBar(0, { lab: '1 tenth' }) : () => fdpSq(0, {}) };
       return fdpDone({ kind: 'unit', ten, fill: !!uw }, { type: 'fraction-decimal-percent', kind: 'unit', make: [], see: ctx.mode === 'quick' ? [st] : [st, { text: uw ? 'So write the number of wholes.' : `So write how many ${ten ? 'tenths' : 'hundredths'} make 1 whole.` }] }); }
     // other types: number lines, ordering and comparing, place value, money, measures, thousandths, mixed numbers, stories, simplifying
-    if (/number line|\bline\b|intervals?|arrow|(?<!not in )order|smallest|greatest|largest|larger|smaller|greater|less than|more than|more or less|[<>]|place value|(?:partition|break apart)|\bQR\b|riyals?|dirhams?|\bdh\b|\bm\b|\bcm\b|\bkm\b|\bkg\b|\bm?l\b|ribbon|string|seats|students|class|cake|scored|spends?|buys?|how many more(?! to fill the ten frame)|who shades|thousandths?|0\.\d{3}|\d\.\d{3}|1,000|\b\d{4}\b|count (in|on|back)|comes next|what number|÷|×(?! number)|\d\s*-\s*\d|−(?= ?\d)(?<!100% −)|tenths of(?! the (?:bar|hundred square|square|strip)\b)|pie|chart|table|division|divide|(?<!out |complement )\bof \d+\b(?! (?:equal |small )?(?:parts|squares))|(?<!because the )denominator is|always|simplif|simplest|mixed number|(?<!\/)\b\d+ \d+\/\d+|each (hundred square|bar) is 1 whole|ways to make|half part|means \d+ out of|thinks of|hundreds\b|thirds?\b|sixths?|sevenths?|eighths?|ninths?|twelfths?|\bof the (?!bar\b|whole\b|square\b|strip\b|hundred\b)[a-z]+ (are|is)\b|straws|pencils|flowers|gives|= ?whole\b|missing part|(?<!says\b.{0,60})because|\bones\b|\b\d+ and \d+ (tenths?|hundredths?)|\b(?!10\b|100\b)\d+ equal parts|make 1 whole\?|\b\d+ (?:out )?of (?!10\b|100\b)\d+\b/i.test(w)) return null;
+    if (/number line|\bline\b|intervals?|arrow|(?<!not in )order|smallest|greatest|largest|larger|smaller|greater|less than|more than|more or less|[<>]|place value|(?:partition|break (?:it |them )?apart)|\bQR\b|riyals?|dirhams?|\bdh\b|\bm\b|\bcm\b|\bkm\b|\bkg\b|\bm?l\b|ribbon|string|seats|students|class|cake|scored|spends?|buys?|how many more(?! to fill the ten frame)|who shades|thousandths?|0\.\d{3}|\d\.\d{3}|1,000|\b\d{4}\b|count (in|on|back)|comes next|what number|÷|×(?! number)|\d\s*-\s*\d|−(?= ?\d)(?<!100% −)|tenths of(?! the (?:bar|hundred square|square|strip)\b)|pie|chart|table|division|divide|(?<!out |complement )\bof \d+\b(?! (?:equal |small )?(?:parts|squares))|(?<!because the )denominator is|always|simplif|simplest|mixed number|(?<!\/)\b\d+ \d+\/\d+|each (hundred square|bar) is 1 whole|ways to make|half part|means \d+ out of|thinks of|hundreds\b|thirds?\b|sixths?|sevenths?|eighths?|ninths?|twelfths?|\bof the (?!bar\b|whole\b|square\b|strip\b|hundred\b)[a-z]+ (are|is)\b|straws|pencils|flowers|gives|= ?whole\b|missing part|(?<!says\b.{0,60})because|\bones\b|\b\d+ and \d+ (tenths?|hundredths?)|\b(?!10\b|100\b)\d+ equal parts|make 1 whole\?|\b\d+ (?:out )?of (?!10\b|100\b)\d+\b/i.test(w)) return null;
     if (/(?<![\d.])[1-9]\.\d/.test(w) && !/\bor\b[^?]*\?$|\b[a-d]\)|circle (all|one|it)/i.test(w)) return null;
     const cm = ((ctx.card || {}).make || []).join(' '), cs = ((ctx.card || {}).see || []).join(' ');
     const pct = /percent|%/i.test(w), quick = ctx.mode === 'quick', who = (/\b([A-Z][a-z]+) says\b/.exec(w) || [])[1];
@@ -8804,7 +8804,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (more) { if (!K || K.k !== 'part' || K.pw) return null; K.more = more; }
     // ---- the card's own picture
     if (!K) {
-      const PICQ = /^(?:(?:The pieces are mixed up|The counters are (?:mixed up|not in a chart|all gray|gray)|There are no (?:hundreds|tens|ones))\. )?(?:What number is shown(?: in the place value chart)?\?|Write the number shown\.|Count the hundreds\.|Write the numeral\.|What is the number\?|Complete\.)(?: (?:hundreds tens ones|thousands hundreds tens ones))?(?: (?:The number is ?\.?|\+ \+ =|\+ \+ \+ =|(?:(?:Partition|Break apart) it|Break it apart)\.|Complete the part-whole model\.|It is \+ \+ \.|It is \+ \+ \+ \.))*$/;
+      const PICQ = /^(?:(?:The pieces are mixed up|The counters are (?:mixed up|not in a chart|all gray|gray)|There are no (?:hundreds|tens|ones))\. )?(?:What number is shown(?: in the place value chart)?\?|Write the number shown\.|Count the hundreds\.|Write the numeral\.|What is the number\?|Complete\.)(?: (?:hundreds tens ones|thousands hundreds tens ones))?(?: (?:The number is ?\.?|\+ \+ =|\+ \+ \+ =|(?:(?:Partition|Break (?:it |them )?apart) it|Break it apart)\.|Complete the part-whole model\.|It is \+ \+ \.|It is \+ \+ \+ \.))*$/;
       const PIC2 = /^1\. Write the numeral\. 2\. Write it in expanded form\.(?: \+)+$/;
       if (PICQ.test(t) || PIC2.test(t)) {
         const r = pic(); if (!r || r.pw) return null;
@@ -8818,7 +8818,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         if (/^Complete\.$/.test(t) || /^Complete\. (?!hundreds|thousands)/.test(t) && !/It is/.test(t)) return null;
         if (/There are no (hundreds|tens|ones)/.test(t)) { const k = { hundreds: 2, tens: 1, ones: 0 }[/There are no (\w+)/.exec(t)[1]]; if (c[k]) return null; }
         K = { k: 'pic', c, hi: Math.max(hi, r.hi || 0, String(v).length - 1), r, v,
-          exp: /\+ \+|expanded|It is/.test(t), part: /(?:(?:Partition|Break apart) it|Break it apart)|part-whole/.test(t), sum: /\+ \+ =|\+ \+ \+ =/.test(t), counts: /hundreds tens ones/.test(t) };
+          exp: /\+ \+|expanded|It is/.test(t), part: /(?:(?:Partition|Break (?:it |them )?apart) it|Break it apart)|part-whole/.test(t), sum: /\+ \+ =|\+ \+ \+ =/.test(t), counts: /hundreds tens ones/.test(t) };
       }
       else if ((m = /^Draw (counters|base 10) to show ((?:\d{1,3}(?:,\d{3})+|\d+))\.(?: tens| [a-z ,-]+)?$/.exec(t)) && pv3N(m[2])) {
         const N = pv3N(m[2]), wt = t.slice(m[0].indexOf(m[2]) + m[2].length + 1).trim();
@@ -9489,7 +9489,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (small && kind === 'part') return null;
     if (small && !r) return null;           // an exact small fact belongs to the times tables
     if (/area model/i.test(t)) kind = 'area';
-    if (!kind && !small && (/part-whole|divide each part|complete the parts|(?:partition|break apart)|into 2 multiples|^complete\. find\b/i.test(t))) kind = 'part';
+    if (!kind && !small && (/part-whole|divide each part|complete the parts|(?:partition|break (?:it |them )?apart)|into 2 multiples|^complete\. find\b/i.test(t))) kind = 'part';
     if (!kind) kind = small ? 'small' : mode;
     // the parts for a part-whole model: the words, else the card's guide lines (57 = 30 + 27, "part-whole: 60 and 8"), else column by column
     if (kind === 'part' && !parts) {
@@ -20441,7 +20441,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   const mbSum = (A, n, whole) => whole ? svg(330, 218, txt(38, 105, n, { size: 34, w: 800, fill: BLUE }) + txt(190, 28, fmt(A), { size: 26, w: 800, fill: RED }) + `<rect x="70" y="50" width="240" height="110" fill="#fff" stroke="${INK}" stroke-width="2.4"/>` + txt(190, 78, `${fmt(A)} × ${n}`, { size: 18, w: 600, fill: MUTE }))
     : svg(330, 130, txt(165, 66, `${fmt(A)} × ${n}`, { size: 38, w: 800, fill: INK }));
   const mbWrite = (A, n, grid) => { const col = csWrite(A, n, '*'); return (said, now, z) => {
-    if (!z.k && !z.last && /^((?:Partition|Break apart)|Write)\b/.test(z.all[1] || '') && !/\b((?:Partition|break apart)|Write|under)\b/i.test(z.all[0])) return mbSum(A, n, grid); const all = z.all.join(' ').replace(/[\u00a0\u202f]/g, ' ').replace(/(\d),(?=\d{3})/g, '$1');
+    if (!z.k && !z.last && /^((?:Partition|Break (?:it |them )?apart)|Write)\b/.test(z.all[1] || '') && !/\b((?:Partition|break (?:it |them )?apart)|Write|under)\b/i.test(z.all[0])) return mbSum(A, n, grid); const all = z.all.join(' ').replace(/[\u00a0\u202f]/g, ' ').replace(/(\d),(?=\d{3})/g, '$1');
     const ok = mbParts(A).every(p => new RegExp(`(?<![\\d.,])(?:${p.v} × ${n}|${n} × ${p.v}) = ${p.v * n}(?!\\d)`).test(all)); return grid && ok ? mbGridW(A, n, said, z.last) : col(said, now, z) || (grid ? mbGrid(A, n, {}) : mbCols(A, n, {})); }; };
   function mbRows(A, n, o) {
     o = o || {}; const d = p10Dig(String(A)), hi = Math.max(...Object.keys(d).map(Number)), cols = []; for (let k = hi; k >= 0; k--) cols.push(k);
@@ -20588,8 +20588,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (said.some(x => x[0] === 'zero') && +D[0] !== 0) return null;
     const all = (ctx.el ? cmdWords(ctx.el) : t) || t;
     blocks = blocks && A < 100 && !/counters/i.test(all);
-    const colW = /column/i.test(all) && !/(?:partition|break apart)|part-whole|chart/i.test(all);
-    const short = /short method/i.test(all) || (colW && A >= 100) || (/^G[45]$/.test(G) && !/(?:partition|break apart)|part-whole|chart|base (10|ten)|builds?|each part/i.test(all));
+    const colW = /column/i.test(all) && !/(?:partition|break (?:it |them )?apart)|part-whole|chart/i.test(all);
+    const short = /short method/i.test(all) || (colW && A >= 100) || (/^G[45]$/.test(G) && !/(?:partition|break (?:it |them )?apart)|part-whole|chart|base (10|ten)|builds?|each part/i.test(all));
     const cols = !short && colW;
     const kind = kindS + (short ? 'short' : cols ? 'columns' : 'grid');
     const As = fmt(A), tool = blocks ? 'base ten' : 'place value counters';
@@ -22097,7 +22097,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (!quick && (m = new RegExp(`^(Find ${T2} ${OP} ${T2}\\.) Circle the answer\\.((?: ${T2}){2,4})$`).exec(w))) { circ = true; w = m[1]; }
     // "<Name> says A − B is impossible. Find A − B." / "... is not possible. Break a whole to show it is.": the task is the sum
     if (!quick && (m = new RegExp(`^[A-Z][a-z]+ says (${T2}) (−) (${T2}) is (?:impossible\\. Find \\1 − \\3|not possible\\. Break a whole to show it is)\\.$`).exec(w))) w = `Find ${m[1]} − ${m[3]}.`;
-    if (/True|False|\bYes\b|\bNo\b|Circle|Explain|\bsays?\b|right\?|correct|agree|wrong|mistake|missing|Which|could|cards?\b|number line|(?:Partition|break apart)|Count on|method|×|÷|%|[<>]|\d\.\d|\beach\b|\btimes\b|half of|recipe|perimeter|impossible|possible/i.test(w)) return null;
+    if (/True|False|\bYes\b|\bNo\b|Circle|Explain|\bsays?\b|right\?|correct|agree|wrong|mistake|missing|Which|could|cards?\b|number line|(?:Partition|break (?:it |them )?apart)|Count on|method|×|÷|%|[<>]|\d\.\d|\beach\b|\btimes\b|half of|recipe|perimeter|impossible|possible/i.test(w)) return null;
     let A, B, op, story = null, unit = '', pre = '', act = '';
     if ((m = new RegExp(`^(?:(?:Find|Work out) )?(${T2}) ${OP} (${T2})(?: =)?\\.?$`).exec(w))) { A = m[1]; op = m[2]; B = m[3]; }
     else if ((m = new RegExp(`^(Take away wholes|Take away a whole|Take away a fraction|Not enough parts): (${T2}) ${OP} (${T2})\\.$`).exec(w))) { pre = m[1]; A = m[2]; op = m[3]; B = m[4]; }
@@ -28553,7 +28553,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   function ftqMixAt(C, all, K, o) { const S = { N: {}, g: 0 }, { W, n } = C;
     for (let j = 0; j <= K; j++) { const N = S.N = {}, t0 = all[j]; if (o.write && j === all.length - 1) { S.g = n; S.cntW = S.tog = S.ans = true; if (C.nd2 >= C.b) S.ring = S.more = true; S.res = ftqRes(Object.assign({ all: '' }, C), t0).slice(-1); S.L = ftqTok(`${W} × ${n} = ${W * n}`); const q = C.nd2, d = C.b; S.R = ftqTok(`${C.a}/${d} × ${n} = ${q}/${d}` + (q > d ? ` = ${Math.floor(q / d)}${q % d ? ` ${q % d}/${d}` : ''}` : '')); S.chain = null; break; }
       for (const t of efwSay(t0)) { let m;
-        if (/^(?:Partition|Break apart)/.test(t)) { if (!S.g) S.g = 1; N.part = true; }
+        if (/^(?:Partition|Break (?:it |them )?apart)/.test(t)) { if (!S.g) S.g = 1; N.part = true; }
         if (/groups of|sets like this|^Multiply each part/.test(t) && S.g < n) { N.from = N.part && !j && S.g === 1 ? 1 : S.g; S.g = n; N.grp = true; }
         if (/^Multiply the wholes|^Wholes:|whole strips together|Count the wholes|^Multiply each part.*add/.test(t)) { S.cntW = true; N.cntW = true; if (o.write && (m = /\d+ × \d+(?: = \d+)?/.exec(t))) S.L = ftqTok(m[0]); }
         if (/^Multiply the fraction|together, bar after bar|pieces together|^(?!Wholes)[A-Z][a-z]+s: \d+\/\d+ ×/.test(t)) { if (!S.tog) N.tog = true; S.tog = true; if (o.write && (m = /\d+\/\d+ × \d+(?: = \d+\/\d+)?/.exec(t))) S.R = ftqTok(m[0]); }
@@ -28690,7 +28690,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const sd = ftwSvgSides(el); if (!sd || sd.unit || sd.fr.some(f => f.k !== 'f')) return null;
       if (ftwSvgExprs(el) === null) return null;
       kind = 'frac-frac'; A = sd.fr[0]; B = sd.fr[1];
-    } else if (/^(?:Partition|Break apart) the mixed number\. Multiply each part\.$/.test(w)) {
+    } else if (/^(?:Partition|Break (?:it |them )?apart) the mixed number\. Multiply each part\.$/.test(w)) {
       const ex = ftwSvgExprs(el); if (!ex || ex.length !== 3) return null;
       const [p, q, r] = ex;
       if (r.a.k !== 'm' || r.b.k !== 'w' || p.a.k !== 'w' || p.a.v !== r.a.w || q.a.k !== 'f' || q.a.n !== r.a.n || q.a.d !== r.a.d || !ftwSame(p.b, r.b) || !ftwSame(q.b, r.b)) return null;
@@ -28718,7 +28718,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       if (!ex.length && !pics.length) return null;
       if (/Each color is (\S+ ?\S*)\./.test(w) && !w.includes(`Each color is ${ftwS(A)}.`)) return null;
       if (/shaded area/.test(w)) { kind = 'area'; story = { lead: '', unit: 'unit', sq: true }; }
-      if (/(?:Partition|Break apart)/.test(w)) flags += 'P';
+      if (/(?:Partition|Break (?:it |them )?apart)/.test(w)) flags += 'P';
     }
     if (!A || !B) return null;
     if (/2 ways|improper fraction and as a mixed/.test(w)) flags += 'B';
@@ -29504,7 +29504,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const sp = said.find(x => x[0] === 'split'), by = said.find(x => x[0] === 'by');
     if (sp && !(sp[1] === B && sp[2] === tB && sp[3] === oB)) return null;
     if (by && !(by[1] === oB && by[2] === tB)) return null;
-    const areaW = /area model|split both|(?:partition|break apart)/i.test(all) || /area-model/.test(L);
+    const areaW = /area model|split both|(?:partition|break (?:it |them )?apart)/i.test(all) || /area-model/.test(L);
     const kind = kindS + (sp ? 'split' : areaW ? 'area' : 'long');
     const As = fmt(A), Bs = String(B);
     // stories: Read + Circle, then a bar of equal parts decides the operation (never "The story is A × B.") (design check, 21 Dec)
@@ -32805,7 +32805,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   function mtAsk(t, f) {
     const n = Math.abs(mtTen(f) - f.a), r = f.b - n, T10 = mtTen(f), op = f.op === '+' ? '\\+' : '−', o = {}; let m;
     if (/ works out \d+ − \d+: /.test(t)) return o;   // a worked line to check: its numbers are given
-    if (/ (?:partitions|breaks apart) \d+ into /.test(t)) { o.firstAsk = o.restAsk = true; return o; }   // "Is Amir right?": the parts are the thing to check
+    if (/ (?:partitions|breaks (?:it |them )?apart) \d+ into /.test(t)) { o.firstAsk = o.restAsk = true; return o; }   // "Is Amir right?": the parts are the thing to check
     if ((m = new RegExp(`(?:^|\\s)${f.a} ${op} (${n} )?= (${T10} )?(${T10} )?(${op} (?==))?`).exec(t))) { o.firstAsk = !m[1]; o.tenAsk = !m[3]; o.restAsk = !!m[4]; }
     else { o.firstAsk = /bond to 10 for \d is/.test(t); o.restAsk = new RegExp(`(?:^|\\s)10 ${op} =`).test(t) || (m = new RegExp(`(?:^|\\s)${f.b} = ${n} \\+(?: (\\d+))?`).exec(t)) && +m[1] !== r || false; }
     return o;

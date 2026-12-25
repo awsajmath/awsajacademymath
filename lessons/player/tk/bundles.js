@@ -485,7 +485,7 @@
     // untie: "1 ten = __ ones" (each ten unties into 10 ones)
     if (o0 === 0 && t0 >= 1 && t0 <= 3 && (new RegExp(`(?<![\\d.])${t0} tens? (?:=|is|makes?) (?:\\d+ )?ones`, 'i').test(text) || new RegExp(`\\bones in ${t0} tens?\\b`, 'i').test(text) || new RegExp(`how many ones (?:make|are in|in) ${t0} tens?\\b`, 'i').test(text))) return lands(n0) ? { kind: 'untie', t: t0 } : null;
     // make: "56 = __ tens __ ones", "Make 34", "How many tens are in 67?"
-    if (new RegExp(`how many (?:tens|ones)(?: are)? in ${n0}(?![\\d.])`, 'i').test(text) || new RegExp(`(?<![\\d.])${n0}\\s*(?:=|is)\\s*(?:\\d+\\s*)?tens?\\b`, 'i').test(text) || new RegExp(`(?<![\\d.])${n0}\\s*=\\s*${t0 * 10}\\s*\\+`).test(text) || new RegExp(`how many tens (?:make|are in|in) ${n0}(?![\\d.])`, 'i').test(text) || new RegExp(`\\b(?:make|build|show|partition|break apart)\\s+${n0}(?!\\d|\\.\\d)`, 'i').test(text)) {
+    if (new RegExp(`how many (?:tens|ones)(?: are)? in ${n0}(?![\\d.])`, 'i').test(text) || new RegExp(`(?<![\\d.])${n0}\\s*(?:=|is)\\s*(?:\\d+\\s*)?tens?\\b`, 'i').test(text) || new RegExp(`(?<![\\d.])${n0}\\s*=\\s*${t0 * 10}\\s*\\+`).test(text) || new RegExp(`how many tens (?:make|are in|in) ${n0}(?![\\d.])`, 'i').test(text) || new RegExp(`\\b(?:make|build|show|partition|break (?:it |them )?apart)\\s+${n0}(?!\\d|\\.\\d)`, 'i').test(text)) {
       return !ans.length || ans.every(v => [t0, o0, n0, t0 * 10].includes(v)) ? { kind: 'make', t: t0, o: o0 } : null;
     }
     // count: "2 tens 6 ones", "Write the number", or nothing else to read (14 ones: the answer can be the 1 ten 4 ones)

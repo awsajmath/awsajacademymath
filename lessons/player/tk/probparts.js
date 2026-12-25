@@ -212,7 +212,7 @@
     // sums written in the picture with the box at the end: "14 8 −" set out as 14 − 8
     Q => { const K = nums(Q.K); if (!/^\W*(?:★* ?)(?:add|subtract)\b/i.test(Q.W)) return null; const L = all(Q.X, '(?<!\\d)(\\d{1,2}) (\\d{1,2}) ([+−])').map(m => `${m[1]} ${m[3]} ${m[2]}`); return L.length && L.length === K.length && L.every((x, i) => same(val(x), K[i])) ? L.map(x => sum(x)) : null; },
     // hundreds, tens and ones in new ways: "234 = 100 + 130 + 4", "400 + 50 + 4 = 300 + 150 + 4"
-    Q => { const F = t => uniq(all(t, '(?<![\\d+] ?)(\\d+) \\+ (\\d+) \\+ (\\d+)(?! ?[\\d+])').map(m => m[0])), T = F(Q.W), key = F(Q.K), t = (Q.W.match(/(?:make|(?:partition|break apart)) (\d{3})\b/i) || Q.K.match(/^(\d{3}) =/) || [])[1]; if (!/make|(?:partition|break apart)|exchange|True/i.test(Q.W)) return null;
+    Q => { const F = t => uniq(all(t, '(?<![\\d+] ?)(\\d+) \\+ (\\d+) \\+ (\\d+)(?! ?[\\d+])').map(m => m[0])), T = F(Q.W), key = F(Q.K), t = (Q.W.match(/(?:make|(?:partition|break (?:it |them )?apart)) (\d{3})\b/i) || Q.K.match(/^(\d{3}) =/) || [])[1]; if (!/make|(?:partition|break (?:it |them )?apart)|exchange|True/i.test(Q.W)) return null;
       const L = T.length ? T : key; if (!L.length || (!t && !(L.length === 2 && /True/.test(Q.W)))) return null; const goal = t ? +t : val(L[0]);
       return L.map((x, i) => { const [p, q, r] = nums(x), v = p + q + r; return sum(`${p} + ${q}`, `Then ${p + q} + ${r} = ${b(v)}. ${T.length ? (t ? (v === goal ? `${b('Yes.')} It makes ${goal}.` : `${b('No.')} It does not make ${goal}.`) : i ? `Both are ${v === goal ? 'the same. ' + b('True.') : 'not the same. ' + b('False.')}` : '') : `So ${goal} = ${x}.`}`.trim()); }); },
     // the multiples of 2 next to 198

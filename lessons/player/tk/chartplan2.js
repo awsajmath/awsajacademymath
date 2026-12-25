@@ -226,7 +226,7 @@
     const t = P.t, a0 = said(P), F = (a, b, o, v) => fact({ a, b, op: o || '×', miss: 'r', v: v == null ? a * b : v, r: v == null ? a * b : v }, P, N, ok); let m;
     if ((m = /(\d+) cm (?:by|×) (\d+) cm (?:by|×) (\d+) cm/i.exec(t)) && /volume/i.test(t)) { const d = m.slice(1).map(Number), pair = [[0, 1, 2], [1, 2, 0], [0, 2, 1]].find(([i, j, l]) => ok(d[i], d[j], d[l]) && d[i] * d[j] <= N); if (!pair || !okAns(P, d[0] * d[1] * d[2])) return null; const p = pair.map(i => d[i]); return chain({ t: `${p[0]} × ${p[1]} × ${p[2]}`, ans: [], at: '' }, N, ok); }
     if ((m = /(?<![\d×] ?)(\d+) × (\d+) × (\d+)(?! ?[×\d])/.exec(t) || /product of 3|(?:cuboid|rectangular prism) with all/i.test(t) && /(\d+) × (\d+) × (\d+)/.exec(P.at))) { const d = m.slice(1).map(Number), V = d[0] * d[1] * d[2], pr = [[0, 1, 2], [1, 2, 0], [0, 2, 1]].find(([i, j, l]) => ok(d[i], d[j], d[l]) && d[i] * d[j] <= N); if (pr && (okAns(P, V) || P.nums.includes(V))) { const q = pr.map(i => d[i]); return chain({ t: `${q[0]} × ${q[1]} × ${q[2]}`, ans: [], at: '' }, N, ok); } }
-    if (/(?:partition|break apart)|fraction/i.test(t)) return null;
+    if (/(?:partition|break (?:it |them )?apart)|fraction/i.test(t)) return null;
     if ((m = /(?<![\d×] ?)(\d+) × (\d+) × 10(?!\d| ×)/.exec(t)) && ok(+m[1], +m[2]) && m[1] * m[2] > N) { const [x, y] = [+m[1], +m[2]], p = x * y; if (!okAns(P, p * 10)) return null; return { kind: 'chain', eq: done => `${E.g(x)}${E.op('*')}${E.g(y)}${E.op('*')}${E.g(10)}${EQL}${E.a(p * 10, done)}`, steps: [
       { say: `Do ${O(`${x} × ${y}`)} first. Read down the ${y}s column ${x} rows.`, run: TS(S => { S.hit = [x, y]; }), anim: readCol(y, 1, x) }, { say: `Row ${x} and column ${y} meet at ${O(p)}.`, run: TS(S => { S.hit = [x, y]; S.rev.p = true; }), anim: land([x, y]) },
       { say: `Now ${O(p)} × 10. That is ${p} tens: ${A(p * 10)}.` + E.end('You can multiply in any order. Times 10 is easy to do last.', `${E.b(p)} tens is ${E.b(p * 10)}.`), run: TS(S => { S.hit = [x, y]; S.rev.p = true; }), anim: find([0, 10]) }] }; }
@@ -330,7 +330,7 @@
     m = /(\d+) × \((\d+) \+ (\d+)\)/.exec(t); if (m) { const [a, b, c] = m.slice(1).map(Number), v = a * (b + c); if (!ok(a, b, c, b + c) || !okAns(P, v)) return null; return { kind: 'split', eq: done => `${E.g(a)}${E.op('*')}${op('(')}${E.g(b)}${E.op('+')}${E.g(c)}${op(')')}${EQL}${E.a(v, done)}`, steps: [
       { say: `Row ${a} and column ${b} meet at ${O(a * b)}. ${a} × ${b} = ${O(a * b)}.`, run: TS(S => { S.hit = [a, b]; S.rev.p = true; }), anim: readRows([a], b) }, { say: `Row ${a} and column ${c} meet at ${PU(a * c)}. ${a} × ${c} = ${PU(a * c)}.`, run: TS(S => { S.hit = [a, c]; S.rev.p = true; }), anim: readRows([a], c) },
       { say: `Add: ${O(a * b)} + ${PU(a * c)} = ${A(v)}. Row ${a} and column ${b + c} is ${A(v)} too.` + E.end(`${b} and ${c} is ${b + c}, so it is the same rows of ${a}.`, `${E.b(a * b)} and ${E.b(a * c)} is ${E.b(v)}.`), run: TS(S => { S.hit = [a, b + c]; S.rev.p = true; }), anim: land([a, b], [a, c], [a, b + c]) }] }; }
-    if ((m = /find (\d+) × (\d+)\. /i.exec(t)) && !/(?:partition|break apart)|factor|array/i.test(t)) { const a = +m[1], b = +m[2]; if (okAns(P, a * b)) return fact({ a, b, op: '×', miss: 'r', v: a * b, r: a * b }, P, N, ok); }
+    if ((m = /find (\d+) × (\d+)\. /i.exec(t)) && !/(?:partition|break (?:it |them )?apart)|factor|array/i.test(t)) { const a = +m[1], b = +m[2]; if (okAns(P, a * b)) return fact({ a, b, op: '×', miss: 'r', v: a * b, r: a * b }, P, N, ok); }
     if (!P.at && (m = /(?<![\d×] ?)(\d+) × = (\d+)$/.exec(t))) { for (let i = 1; i < m[2].length; i++) { const r = +m[2].slice(0, i), q = +m[2].slice(i); if (q * m[1] === r && ok(q, +m[1])) return fact({ a: +m[1], b: q, op: '×', miss: 'b', v: q, r }, P, N, ok); } }
     return null;
   }
@@ -599,7 +599,7 @@
   }
   // which split of 54 works for ÷ 3: both parts have to be in the 3s
   function splitH(X) {
-    const q = /split (\d+) into (\d+) and (\d+) to divide by (\d+)/i.exec(X.t), m = q || /(?:(?:partition|break apart)|find) .*?(\d+) ÷ (\d+)|(?:partition|break apart) (\d+) for ÷ (\d+)/i.exec(X.t), w = q ? [0, q[2], q[3]] : /(\d+) and (\d+)/.exec(X.P.at || ''); if (!m || !w) return null; const T = q ? +q[1] : +(m[1] || m[3]), k = q ? +q[4] : +(m[2] || m[4]), a = +w[1], b = +w[2]; if (a + b !== T || a % k || b % k || !X.on(a)) return null; const M = mults(k, Math.max(a, b)), fit = X.crop([1, a]);
+    const q = /split (\d+) into (\d+) and (\d+) to divide by (\d+)/i.exec(X.t), m = q || /(?:(?:partition|break (?:it |them )?apart)|find) .*?(\d+) ÷ (\d+)|(?:partition|break (?:it |them )?apart) (\d+) for ÷ (\d+)/i.exec(X.t), w = q ? [0, q[2], q[3]] : /(\d+) and (\d+)/.exec(X.P.at || ''); if (!m || !w) return null; const T = q ? +q[1] : +(m[1] || m[3]), k = q ? +q[4] : +(m[2] || m[4]), a = +w[1], b = +w[2]; if (a + b !== T || a % k || b % k || !X.on(a)) return null; const M = mults(k, Math.max(a, b)), fit = X.crop([1, a]);
     return { kind: 'is', eq: done => `${E.g(T)}${EQL}${E.a(`${a} + ${b}`, done)}`, steps: [
       { say: `Both parts must be in the ${Y(k)}s. Count in ${k}s: ${read(M)}.`, run: S => { clean0(X, S); fit(S); M.forEach(v => { S.sh[v] = C.m; }); }, anim: chipsIn(M) },
       { say: `${A(a)} is in the count: ${a} ÷ ${k} = ${a / k}. ${A(b)} is in the count: ${b} ÷ ${k} = ${b / k}.`, run: S => { S.sh[a] = S.sh[b] = C.a; }, anim: chipsIn([b, a]) },
@@ -697,7 +697,7 @@
     [/which fact is double 6 × 3/i, () => [`6 × 3 = 6 × 6 =`, '18, 36', `36 is double 18.`]],
     [/÷ 7 = 10 ÷ 9 = 5/, () => x2(10, 7, `So ${A(70)} ÷ 7 = 10. The same way, 5 × 9 = 45 and ${A(45)} ÷ 9 = 5.`)],
     [/most factor pairs: 14, 16 or 21/i, () => fp(16).concat(`${A(16)} has the most: 3 pairs. 14 and 21 have 2 pairs.`)],
-    [/(?:partition|break apart) 64 for ÷ 4\./i, () => ['64 ÷ 4 =', '16', `40 and 24 work: 10 + 6 = 16. So do 32 and 32: 8 + 8 = 16.`]],
+    [/(?:partition|break (?:it |them )?apart) 64 for ÷ 4\./i, () => ['64 ÷ 4 =', '16', `40 and 24 work: 10 + 6 = 16. So do 32 and 32: 8 + 8 = 16.`]],
     [/volume of 12 cm³\. ?abc/i, () => ['Work out 3 × 2 × 2.', '3 × 2 × 2 = 12', `That is shape ${A('A')}.`]],
     [/find the volume\. × = c/i, (m, P) => { const f = /(\d+) × (\d+) = \d+/.exec(P.at); return f && x2(+f[1], +f[2]); }]);
   // slides space their numbers in different ways ("9 15 17" or "91517"), so the words are matched with no spaces at all
@@ -715,7 +715,7 @@
     if (/between 30 and 40\. it has exactly 2 factors/i.test(t)) return primesTo(40, 30); if (/write 5 prime numbers/i.test(t)) return primesTo(30); if (/cross out the numbers that are not prime\. 3132/i.test(t)) return primesTo(50, 31);
     if ((m = /not a multiple of (\d+)\. (\d+)$/i.exec(t.replace(/(\d) (?=\d)/g, '$1'))) && m[2] === '856616' || /notamultipleof8\.856616/i.test(tight(t))) return ['Circle the multiples of 8: 6, 8, 16, 56', '8, 16, 56'];
     if (/you might miss some/i.test(t) && (m = /(\d+) × (\d+) = \d+/.exec(t))) return [`Find the common multiples of ${m[1]} and ${m[2]} to 40.`, '12, 24, 36'];
-    if ((m = /(?:partition|break apart) \d+ into (\d+) and (\d+) to divide by (\d+)/i.exec(t))) return [`Split ${+m[1] + +m[2]} into ${m[1]} and ${m[2]} to divide by ${m[3]}.`, `${m[1]} and ${m[2]}`];
+    if ((m = /(?:partition|break (?:it |them )?apart) \d+ into (\d+) and (\d+) to divide by (\d+)/i.exec(t))) return [`Split ${+m[1] + +m[2]} into ${m[1]} and ${m[2]} to divide by ${m[3]}.`, `${m[1]} and ${m[2]}`];
     if (/interval/i.test(t) === false && (m = /multiples of (\d+)|numbers in the (\d+) times-table/i.exec(t)) && /circle/i.test(t)) { const k = +(m[1] || m[2]), L = uniq((P.lead.length ? P.lead : numsOf(at.split(/they|\(/i)[0])).filter(v => v % k === 0 && X.on(v))); const all = uniq((P.lead.length ? P.lead : numsOf(at.split(/they|\(/i)[0])).filter(v => v % k === 0)), far = all.filter(v => !X.on(v)); if (L.length && (!far.length || k === 10 || k === 5)) return [`Circle the multiples of ${k}: ${L.join(', ')}`, L.join(', '), far.length ? `${far.map(v => A(v)).join(' ')} ${far.length > 1 ? 'are' : 'is'} past the chart. The ones digit is ${k === 10 ? '0' : '0 or 5'}, so ${far.length > 1 ? 'they fit' : 'it fits'}.` : '']; }
     return null;
   }

@@ -173,7 +173,7 @@
     if (raw.filter(v => !shown(v)).length > 1) { let t = ''; try { t = TK.textOf(TK.probEl()); } catch (e) { t = ''; } if (!SPLIT_W.test(t)) return cfg; }
     return hideIn(cfg, v => !shown(v));
   }
-  const SPLIT_W = /complete|fill|missing|(?:partition|break apart)|split|break|convert|ways?\b|bond|expanded|write the number/i;
+  const SPLIT_W = /complete|fill|missing|(?:partition|break (?:it |them )?apart)|split|break|convert|ways?\b|bond|expanded|write the number/i;
 
   /* ---------------- Show me: the problem's own numbers, 3 steps, one idea a step, the answer blue only on the last
      (tools check 22 Dec). Counters to 20 move for real; bigger numbers are worked out line by line in a box beside the
@@ -273,7 +273,7 @@
     // "Partition numbers to 100: complete the model", 34 = ? + ?: its tens and its ones
     if (S0.parts.length === 2 && S0.parts.every(isQ) && !isQ(S0.whole) && isNum(S0.whole) && !(S0.st && (S0.st.answers || S0.st.answer))) {
       const w = num(S0.whole), u = w >= 11 && w < 100 ? 10 : 0;
-      if (u && w % u && /(?:partition|break apart)|tens and ones|place value/i.test((P.text || '') + ' ' + document.title)) S0.st = { answers: [w - w % u, w % u] };
+      if (u && w % u && /(?:partition|break (?:it |them )?apart)|tens and ones|place value/i.test((P.text || '') + ' ' + document.title)) S0.st = { answers: [w - w % u, w % u] };
     }
     const raw = [S0.whole].concat(S0.parts);
     // words (house: roof, door) or a change of units: no sum to show, so no Show me (the guide's steps instead)
@@ -371,11 +371,11 @@
     if (/[×÷]|\bdivided? by \d/.test(t)) return eachOf(D) ? 'eachop' : false;
     if (D.n === 2 && D.ps[0] > 0 && D.ps[1] > 0 && /\bfacts?\b|\bsubtractions?\b|\binverse\b|check with|to check\b|checks? it\b|\bso \d+ − \d+/i.test(t)) return 'facts';
     const pl2 = D.n === 2 && !D.ctr && D.ps.map(place), tens2 = pl2 && pl2.every(Boolean) && pl2[0][2] !== pl2[1][2];
-    if (tens2 && /complete the part-whole|\b(?:partition|break apart)|that makes \d/i.test(t)) return 'split';
+    if (tens2 && /complete the part-whole|\b(?:partition|break (?:it |them )?apart)|that makes \d/i.test(t)) return 'split';
     const a = (D.P.ans || []).filter(fin), inV = a.every(x => D.V.some(y => near(x, y)));
     if (a.length && a.every(x => near(x, D.W))) return 'whole';
     if (!inV) return false;
-    if (/\bways?\b|\bpairs?\b|\bsplit\b|\bbreak\b|\b(?:partition|break apart)\b|\binto (?:2|3|two|three) (?:parts|groups)|\bbonds?\b|\bparts of\b|models? that show/i.test(t) && new RegExp(`(?<![\\d.,])${F1(D.W)}(?![\\d]|[.,]\\d)`).test(t)) return 'split';
+    if (/\bways?\b|\bpairs?\b|\bsplit\b|\bbreak\b|\b(?:partition|break (?:it |them )?apart)\b|\binto (?:2|3|two|three) (?:parts|groups)|\bbonds?\b|\bparts of\b|models? that show/i.test(t) && new RegExp(`(?<![\\d.,])${F1(D.W)}(?![\\d]|[.,]\\d)`).test(t)) return 'split';
     if (/\bin all\b|altogether|\bin total\b|number sentence|\d+ = \d+ \+ \d+\. is \w+ right|write the sentence|there are\b|I see\b|full ten|first number|make a whole|\badd\b/i.test(t) && !/true or false|how many more|difference|\bleft\b|away/i.test(t)) return 'say';
     // "What do you see?" "Count the legs.": two groups to put together (counters to 20)
     if (D.ctr && /\bcount\b|do you see|\bparts?\b|each child|colou?r/i.test(t) && !/true or false|\bleft\b|away|how many more|difference|[-−<>]/i.test(t) && (!a.length || a.some(x => near(x, D.W)))) return 'say';
