@@ -3516,5 +3516,28 @@
    ],
    "why": "Months can have 28, 29, 30 or 31 days."
   }
+ },
+ "g2-subtract-within-20-think-of-the-add-fact": {
+  "e": {
+   "mode": "add",
+   "p": "The whole is 14. Pick 2 parts. Find 2 ways.",
+   "lines": [
+    "{9} + {5} = 14, so 14 − {9} = {5}",
+    "{8} + {6} = 14, so 14 − {8} = {6}"
+   ],
+   "test": "v[0]+v[1]==14 and v[0]==v[2] and v[1]==v[3]",
+   "find": "[(a,14-a,a,14-a) for a in range(15)]",
+   "also": "Check: the 2 parts add to 14.",
+   "say": "The 2 parts make 14.",
+   "ask": "If one part is 9, what is the other part?",
+   "mistake": "Writes 2 parts that do not add to 14.",
+   "steps": [
+    "The whole is 14. Pick a part: 9.",
+    "9 + 5 = 14, so the other part is 5.",
+    "Take away 9. The part 5 is left.",
+    "So 14 − 9 = 5."
+   ],
+   "why": "The same 2 parts work for add and subtract."
+  }
  }
 }

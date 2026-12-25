@@ -155,6 +155,11 @@ def main():
             last = [j for j in jobs if tuple(j[:2]) in more]
             for j in last: open(os.path.join(LES, j[0], j[1]), 'w', encoding='utf-8').write(own_page(was[tuple(j[:2])], j[2], j[1]))
             lines(last, '--force'); balance(last); bad = [r for r in bad if 'runs over' not in r] + [r for r in ex.map(prints, sorted(more)) if r]
+        if '--print' not in sys.argv and not own:                      # the printer needed more room for a neighbour than the browser: a page of its own
+            from xscan import covered
+            hit = {x for x, c in zip(P, ex.map(covered, *zip(*P), chunksize=4)) if c}; last = [j for j in jobs if tuple(j[:2]) in hit]
+            for j in last: open(os.path.join(LES, j[0], j[1]), 'w', encoding='utf-8').write(own_page(was[tuple(j[:2])], j[2], j[1]))
+            if last: lines(last, '--force'); balance(last); bad += [r for r in ex.map(prints, sorted(hit)) if r]; print(len(last), 'more moved to their own page:', *(f'{a}/{b}' for a, b in sorted(hit))); [print('  LOOK', *x) for x, c in zip(sorted(hit), ex.map(covered, *zip(*sorted(hit)))) if c]
     print(len(P) - len(bad), 'papers printed'); [print('  NOT PRINTED', r) for r in bad]
 
 

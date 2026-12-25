@@ -76,6 +76,17 @@ def cut(l, most=27):
     k = min(P, key=lambda k: max(width(l[:k]), width(l[k:]))); return [l[:k].rstrip(' ·'), l[k:].strip()]
 
 
+def cuts(L, most=27):
+    """the lines of a problem, each cut where it is too wide. Lines that are the same but for their answers are cut at the same place"""
+    P = [cut(l, most) for l in L]; T = [re.sub(r'\{[^{}]*\}', '{}', l) for l in L]
+    if len(L) < 2 or len(set(T)) > 1 or len({(len(p), re.sub(r'\{[^{}]*\}', '{}', p[0])) for p in P}) == 1: return P
+    if any(len(p) == 1 for p in P): return [[l] for l in L]
+    n = len(re.sub(r'\{[^{}]*\}', '{}', P[0][0])); out = []
+    for l in L:
+        k = next(k for k in range(1, len(l) + 1) if l[:k].count('{') == l[:k].count('}') and len(re.sub(r'\{[^{}]*\}', '{}', l[:k])) == n); out.append([l[:k].rstrip(' ·'), l[k:].strip(' ·')])
+    return out
+
+
 def slide_body(d, svg):
     import render_html as R, fix_box_words as FB
     def box(x):
@@ -87,7 +98,7 @@ def slide_body(d, svg):
     if svg and len(L) > 1 and sum(W) + 4 * (len(L) - 1) <= (56 if fr else 40 if tall else 34 if len(L) > 2 else 26) and not any(map(choices, L)):
         body = '&emsp;&emsp;'.join(map(one, L))                      # short lines side by side: they can be larger
     else:
-        P = [cut(l) for l in L]
+        P = cuts(L)
         if sum(map(len, P)) > (3 if svg else 4) or max(W, default=0) < 30: P = [[l] for l in L]      # more rows would only be smaller
         gap = '<br><span style="display:block;height:.4em"></span>' if any(len(p) > 1 for p in P) else '<br>'
         body = gap.join('<br>'.join(map(one, p)) for p in P)
@@ -96,7 +107,8 @@ def slide_body(d, svg):
 
 
 def print_lines(d, grade='', half=False):
-    L = d.get('lines') or []; P = [re.split(r' · ', l) if grade in YOUNG and width(l) > 30 and ' · ' in l and not choices(l) else cut(l, (26 if half else 32) if grade in YOUNG else 36) for l in L]
+    L = d.get('lines') or []; C = cuts(L, (26 if half else 32) if grade in YOUNG else 36)
+    P = [re.split(r' · ', l) if grade in YOUNG and width(l) > 30 and ' · ' in l and not choices(l) else c for l, c in zip(L, C)]
     return sum(P, []) if sum(map(len, P)) <= (4 if grade in YOUNG and not any('/' in l for l in L) else 3) else L
 
 
@@ -388,7 +400,9 @@ def printed(q, p, num, wide, grade, EM, R2, W):
         lh = f'line-height:{max(H + [float(fs[1]) * 1.15 if fs else 0]) + 3:.2f}mm !important'
         p, inside = m[0].split('>', 1); p = p.replace('style="', f'style="{lh};', 1) if 'style="' in p else p + f' style="{lh}"'
         return p + '>' + re.sub(r'<span class="(u|u [^"]*)"( style="([^"]*)")?', lambda u: f'<span class="{u[1]}" style="{lh}{";" + u[3] if u[3] else ""}"', inside)
-    return re.sub(r'<p class="ans[^>]*>.*?</p>', close, c, flags=re.S)
+    c = re.sub(r'<p class="ans[^>]*>.*?</p>', close, c, flags=re.S)
+    big = re.search(r'<p class="ans frame" style="(?:line-height:[^;]*;)?(font-size:[^;"]*)', c)                    # a line with no box is as large as the others
+    return re.sub(r'<p class="frame">', f'<p class="frame" style="{big[1]};line-height:1.5">', c) if big else c
 
 
 
