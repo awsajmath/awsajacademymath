@@ -103,6 +103,9 @@ class Reg(I):
     def given(s): return f'Each side of a {s.nm()} is {s.e} {s.u}.'
     def pgiven(s): return 'All the sides are equal.'
     def ask(s, draw): return f'{s.given()} Sketch it. Label the sides. Find the perimeter.' if draw else 'All the sides are equal. Find the perimeter.'
+    def did(s):      # the sides are counted inside the shape; the length stays outside
+        v = s.v(); cx, cy = (sum(p[i] for p in v) / s.n for i in (0, 1)); C = [((a[0] + b[0]) / 2, (a[1] + b[1]) / 2) for a, b in zip(v, v[1:] + v[:1])]
+        return svg(130, poly(v, [('?' if 'side' == s.noun else f'{s.e} {s.u}') if i == s.low() else None for i in range(s.n)], gap=10, extra=lambda X, Y, k: marks(v)(X, Y, k) + ''.join(tx(round(X(x + (cx - x) * .28), 1), round(Y(y + (cy - y) * .28) + 6, 1), str(i + 1), 17, BL) for i, (x, y) in enumerate(C))))
     def how(s): return [f'Count the sides: [[{s.n}]]', f'Label each side: [[{s.e}]] {s.u}', f'Multiply: {s.n} × {s.e} = [[{s.num} {s.u}]]']
     def solve(s): return f'Solve it yourself: {s.n} × {s.e} = [[{s.num}]] {s.u}'
     def say(s): return f'The shape has {s.n} equal sides. / I multiply {s.n} by {s.e}.'
@@ -186,7 +189,7 @@ class WalkMiss(Walk):
     def pgiven(s): return f'The perimeter is {s.p} {s.u}.'
     def ask(s, draw): return f'{s.given()} Sketch it. Label the sides. Find the last side.' if draw else f'The perimeter is {s.p} {s.u}. Find the missing side.'
     def how(s): return [f'Add the sides we know: {plus(s.kn)} = [[{s.t}]]', f'Take them away: {s.p} {M} {s.t} = [[{s.num}]]', f'Check: {s.t} {s.u} + [[{s.a}]] = {s.p} {s.u}']
-    def did(s): return ''
+    def did(s): return I.did(s)
     def solve(s): return f'Solve it yourself: {s.p} {M} {s.t} = [[{s.num}]] {s.u}'
     def say(s): return f'The sides we know make {s.t}. / I take {s.t} away from {s.p}.'
     def cv(s): return ([f'Use a string for all of the perimeter: {s.p} {s.u}.', 'Fold off the sides we know.', 'What is left is the missing side.'], ['Draw the shape. Write the sides we know.', 'Add them.', f'Take the sum away from {s.p}.'])
@@ -250,7 +253,7 @@ class EllMiss(Ell):
         s.k = ('m', W, H, a, b)
     def lab(s): return [{s.m[0]: 'a', s.m[1]: 'b'}.get(i, f'{e} {s.u}') for i, e in enumerate(s.L)]
     def how(s): return [f'Find a: {s.eqs[0][0]} = [[{s.eqs[0][1]}]]', f'Find b: {s.eqs[1][0]} = [[{s.eqs[1][1]}]]', f'Add all the sides: {s.eq} = [[{s.num}]] {s.u}']
-    def did(s): return ''
+    def did(s): h = hv(s.L, s.v)[0]; return svg(130, poly(s.v, [f'a = {s.L[i]}' if i == s.m[0] else t for i, t in enumerate(s.lab())], z=15, cols=[BL if i in h else None for i in range(s.n)], lit=[s.m[0]]))
     def ask(s, draw): return 'Find a and b. Then find the perimeter.'
     def full(s, draw): return f'{s.a}. a = {s.eqs[0][1]} {s.u}, b = {s.eqs[1][1]} {s.u}.'
     def say(s): return f'a is {s.eqs[0][1]} and b is {s.eqs[1][1]}. / Now I add all {s.n} sides.'
@@ -354,7 +357,7 @@ class Ruled(Rect):
     def plain(s): return svg(150, s.ru())
     def figs(s): return svg(150, s.ru()), super().figs()[1]
     def how(s): return [f'Read the rulers: {s.C} {s.u} and [[{s.R}]] {s.u}', f'Label all 4 sides: {s.C}, {s.R}, {s.C}, [[{s.R}]]', f'Add all 4 sides: {plus([s.C, s.R, s.C, s.R])} = [[{s.num} {s.u}]]']
-    def did(s): return ''
+    def did(s): return I.did(s)
     def cards(s):
         a, b = f'{s.C} {s.u}', f'{s.R} {s.u}'; return [('Read the rulers', f'Start at 0. The sides are {{b:{a}}} and {{o:{b}}}.', s.ru(140, True)), ('Label all 4 sides', 'Opposite sides are the same.', rectp(s.C, s.R, s.u, True, True, box=(6, 6, 208, 128))), ('Add all 4 sides', f'The perimeter is {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.a}'))], 'Do not stop at 2 sides. Add <b>all 4</b> sides.', f'“The sides are {s.C}, {s.R}, {s.C} and {s.R}. The perimeter is {s.a}.”'
 

@@ -80,7 +80,7 @@ class Many(Arr):
     def ask(s, draw): return f'Draw an array of {s.T} dots. Put {s.C} dots in each row. Find how many rows there are.' if draw else f'An array has {s.T} dots in all. This is 1 row. Find how many rows there are.'
     def fin(s, a=None): return f'There are {a or s.a}'
     def how(s): return [f'Look at 1 row: [[{s.C}]] dots', f'Count by {s.C}s: {"".join(str(x) + ", " for x in s.cnt()[:-1])}[[{s.T}]]', f'Count the rows: [[{s.R}]]']
-    def did(s): return ''
+    def did(s): return I.did(s)
     def say(s): return f'1 row has {s.C} dots. There are {s.T} in all. / I count by {s.C}s and stop at {s.T}.'
     def cv(s): return ([f'Take {s.T} counters.', f'Make rows of {s.C}.', 'Count the rows.'], [f'Draw 1 row of {s.C} dots.', f'Draw more rows. Stop at {s.T} dots.', 'Count the rows.'])
     def tools(s): return [dict(k='array', rows=s.R, cols=s.C), dict(k='equalgroups', groups=s.R, each=s.C, total=s.T), tab(s.R, s.C)]

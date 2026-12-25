@@ -115,7 +115,7 @@ class ParaMiss(Para):
     def given(s): return f'A parallelogram has an area of {s.A} {s.un}. The {s.kw} is {s.kn} {s.u}.'
     def ask(s, draw): return f'{s.given()} Draw it. Find the {s.noun}.' if draw else f'The area is {s.A} {s.un}. Find the {s.noun}.'
     def how(s): return [f'Write what we know: {s.kn} × ? = [[{s.A}]]', f'Divide: {s.A} ÷ {s.kn} = [[{s.num}]]', f'Check: {s.kn} × [[{s.num}]] = {s.A}. {s.noun.capitalize()}: [[{s.a}]]']
-    def did(s): return ''
+    def did(s): return I.did(s)
     def say(s): return f'Base times height is {s.A}. / I divide {s.A} by the {s.kw}.'
     def tools(s): return ([tab(s.num, s.kn)] if max(s.num, s.kn) < 13 else []) + [dv(s.A, s.kn, s.num), ex(s.eq)]
     def plain(s): return svg(130, s.pc(q='?'))
@@ -266,6 +266,7 @@ class Sq1(I):
     def pgiven(s): return 'This is 1 square unit.'
     def dgiven(s): return f'This is 1 square unit. Shade a rectangle {s.a_}/{s.b} unit by {s.c}/{s.d} unit.'
     def ask(s, draw): return f'{s.dgiven() if draw else s.pgiven()} Find the shaded area.'
+    def did(s): return ''
     def how(s): return [f'Look at the parts: {s.b} × {s.d} = [[{s.m}]] parts', f'Count the shaded parts: {s.a_} × {s.c} = [[{s.n}]]', f'Multiply: {s.eq} = [[{s.a}]]']
     def solve(s): return f'Solve it yourself: {s.eq} = [[{s.a}]]'
     def say(s): return f'{s.n} parts are shaded. There are {s.m} parts in all. / I multiply the tops and the bottoms.'
@@ -286,7 +287,7 @@ class Sq1(I):
     def show(s): return f'{{b:{s.a_}/{s.b} unit}} by {{o:{s.c}/{s.d} unit}}'
     def cards(s):
         E = eq(66, [(0, s.a_, s.b, BL), '×', (0, s.c, s.d, OR), '=', (0, s.n, s.m, '#111', YE, YE)], 25)
-        return [('Look at the parts', f'The square is cut into {s.b} by {s.d} parts. That is {{r:{s.m} parts}}.', s.pc(140, shade=False)), ('Count the shaded parts', f'{{b:{s.a_}}} by {{o:{s.c}}} parts are shaded. That is {{y:{s.n} parts}}.', s.pc(140, col=True)), ('Multiply', f'Multiply the tops. Multiply the bottoms. {{g:✓}}', E)], 'Do not add the fractions. For area we multiply.', f'“{s.n} out of {s.m} parts are shaded. The area is {s.n} over {s.m} of a square unit.”'
+        return [('Look at the parts', f'The square is cut into {s.b} by {s.d} parts. That is {{r:{s.m} parts}}.', s.pc(140, shade=False)), ('Count the shaded parts', f'{{b:{s.a_}}} by {{o:{s.c}}} parts are shaded. That is {{y:{s.n} parts}}.', s.pc(140).replace('#BDBDBD', YE)), ('Multiply', f'Multiply the tops. Multiply the bottoms. {{g:✓}}', E)], 'Do not add the fractions. For area we multiply.', f'“{s.n} out of {s.m} parts are shaded. The area is {s.n} over {s.m} of a square unit.”'
     def wrong(s): return f'{s.a_ + s.c}/{s.b + s.d}', 'added the fractions'
     def mine(s): return f'{s.eq} = {s.a}.'
     def fix(s): return 'Multiply for the area.'

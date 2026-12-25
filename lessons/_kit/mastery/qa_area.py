@@ -72,6 +72,7 @@ class Same(I):
     def pgiven(s): return 'A and B have the same area.'
     def ask(s, draw): return f'{s.given()} Draw B. Label the sides. Find the width of B.' if draw else 'A and B have the same area. Find the width of B.'
     def full(s, draw): return f'{s.a}. B is {s.C} {s.u} by {s.num} {s.u}.' if draw else s.a
+    def did(s): return svg(160, s.two(H=160).replace('fill="#fff"', f'fill="{LB}"', 1))
     def how(s): return [f'Find the area of A: {s.p} × {s.q} = [[{s.A}]]', f'Use the same area for B: {s.A} ÷ {s.C} = [[{s.num}]]', f'Check: {s.C} × [[{s.num}]] = {s.A}. Width: [[{s.a}]]']
     def solve(s): return f'Solve it yourself: {s.p} × {s.q} = {s.A}, and {s.A} ÷ {s.C} = [[{s.num}]] {s.u}'
     def say(s): return f'The area of A is {s.A}. / B has the same area, so I divide {s.A} by {s.C}.'
@@ -271,6 +272,7 @@ class Unit(I):
     def ask(s, draw): return f'Split the {dict(rect="rectangle", circle="circle", square="square")[s.sh]} into {s.n} equal parts. Shade 1 part. What fraction of the area is shaded?' if draw else 'What fraction of the area is shaded?'
     def fin(s, a=None): return f'{a or s.a} of the area is shaded'
     def claim(s, a): return f'{a} of the area is shaded'
+    def did(s): return ''
     def how(s): return ['Check the parts: are they equal? [[Yes]]', f'Count the parts: [[{s.n}]]', f'Count the shaded part: write [[{s.a}]]']
     def say(s): return f'There are {s.n} equal parts. / 1 part is shaded.'
     def cv(s): return (['Take a sheet of paper.', f'Fold it into {s.n} equal parts.', 'Color 1 part.'], [f'Draw the shape. Split it into {s.n} equal parts.', 'Shade 1 part.', f'Write 1 on top and {s.n} at the bottom.'])
@@ -384,7 +386,7 @@ class Cut(Comp):
     def pgiven(s): return 'A corner is cut out.'
     def blank(s): return ''
     def how(s): return [f'Find the whole: {s.W} × {s.H} = [[{s.wh}]]', f'Find the corner: {s.x} × {s.y} = [[{s.ct}]]', f'Take it away: {s.wh} {M} {s.ct} = [[{s.num}]] {s.u}²']
-    def did(s): return ''
+    def did(s): return svg(130, s.pc(col=True))
     def solve(s): return f'Solve it yourself: {s.wh} {M} {s.ct} = [[{s.num}]] {s.u}²'
     def say(s): return f'The whole is {s.wh}. The corner is {s.ct}. / I take the corner away.'
     def cv(s): return (['Cut a rectangle from square paper.', 'Cut out the corner.', 'Take the corner squares away from the whole.'], ['Draw the whole rectangle.', 'Draw the corner. Shade it.', 'Whole take away corner.'])

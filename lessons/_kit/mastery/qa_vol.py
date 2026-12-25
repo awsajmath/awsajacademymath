@@ -44,7 +44,7 @@ class Lay(Vol):
     def key(s): return svg(130, s.pic(col=True))
     def figs(s): return svg(150, s.pic(148)), svg(150, s.pic(122, True) + cap(f'{s.eq} = {s.num}', 145, z=18, lit=True))
     def show(s): return 'Each cube is {y:1 cm³}.'
-    def one(s, H=140): return boxes(block3(s.l, s.w, 1), (14, 14, 192, H - 28), lambda c, d, l: 'b')
+    def one(s, H=140): return boxes(block3(s.l, s.w, s.h), (4, 4, 212, H - 8), lambda c, d, l: None if l else 'b')
     def cards(s): return [('Count 1 layer', f'The bottom layer has {{b:{s.n} cubes}}.', s.one()), ('Count the layers', f'There are {{o:{s.h} layers}}. Each one is the same.', s.pic(140, True)), ('Multiply', f'{{b:{s.n}}} × {{o:{s.h}}} = {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.num}') + cap(V3, 134, z=17))], 'Some cubes can be <b>hidden</b>. Count them too.', f'“There are {s.n} cubes in each layer. There are {s.h} layers. The volume is {s.a}.”'
     def wrong(s): return f'{s.n + s.h} {V3}', f'added {s.n} and {s.h}'
     def mine(s): return f'{{b:{s.n}}} × {{o:{s.h}}} = {{y:{s.num}}}.'

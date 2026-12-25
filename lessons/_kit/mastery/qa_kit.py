@@ -16,7 +16,7 @@ def under(pic, *t, y=136, z=20, lit=True): return pic + ''.join(cap(x, y + i * 2
 class I:
     """num = the number the tools end on, a = the short answer with its unit, eq = the sum as in 9 + 4 + 9 + 4"""
     like = None      # the kind that is on the chart: a problem uses the same steps
-    def did(s): return ''      # the picture with step 1 done on it (the first Finish it)
+    def did(s): return svg(140, s.cards()[0][0][2])      # the first Finish it: step 1 is done on the picture, as on card 1 of the chart
     long = False; small = True                                            # a picture to draw on is smaller when "Is Ali right?" has many words
     big = False; noun = 'perimeter'; title = ''; u = 'cm'; yes = 'The numbers match.'
     def full(s, draw): return s.a
@@ -42,7 +42,7 @@ def right(s, who, ok, draw=False, done=0):
     q = f'{s.dgiven() if draw else s.pgiven()} {who} says {s.claim(s.a if ok else w)}. Is {who} right?'.strip()
     p = P(q, [s.solve(), s.cmp(ok), f'Say why: [[w|{y}]]'] if not draw else [s.solve().replace('Solve it yourself', 'Solve'), 'The same? [[' + ('Yes' if ok else 'No') + ']]'],
           f'{"Yes" if ok else "No"}. {"It is " + s.a + s.after if draw else s.fin()}. {y}', [t for t in s.tools() if t['k'] != 'geoboard'] if len([t for t in s.tools() if t['k'] != 'geoboard']) > 1 else s.rtools(), ('I solve it myself. / Then I compare.', s.fin(f'[{s.a}]') + f'. / {who} is [{"right" if ok else "not right"}].'), s.cv(), q=True, done=done)
-    p['sum'] = [s.sq(), str(s.num), f'{s.fin()}. {who} is {"right" if ok else "not right"}.']; p['fig'] = list(s.rfig()); return art(p, s.art(draw), s.key(), s.a, s.big and not ((draw or s.long) and s.small))
+    p['sum'] = [s.sq(), str(s.num), f'{s.fin()}. {who} is {"right" if ok else "not right"}.']; p['fig'] = list(s.rfig()); return art(p, done and s.figs()[1] or s.art(draw), s.key(), s.a, s.big and not ((draw or s.long) and s.small))
 def long(t): return re.sub(r'square (cm|m)\b', lambda m: 'square ' + dict(cm='centimeters', m='meters')[m[1]], t).replace('cm²', 'square centimeters').replace('m²', 'square meters').replace('cm³', 'cubic centimeters').replace('m³', 'cubic meters')      # how we say it
 def chA(s): c, bad, sy = s.cards(); sy = long(sy); return chart(s.title, s.show(), [(t, w, svg(140, v)) for t, w, v in c], bad, sy)
 def vs(a, b):
