@@ -114,7 +114,10 @@ def _g1_oa():
         work('1.OA.A.1', f'Omar has {a} red blocks and {b} blue blocks. How many blocks does Omar have?', a + b, 'blocks'),
         work('1.OA.A.1', f'There are {t} children. {y} children are boys. How many children are girls?', t - y, 'girls'),
         work('1.OA.A.1', f'Reem has {n(12, 14)} pens. Sara has {n(7, 9)} pens. How many more pens does Reem have than Sara?', 5, 'more pens'),
-        work('1.OA.A.2', f'Noor picks {p} flowers. Ali picks {q} flowers. Huda picks {r} flowers. How many flowers in all?', p + q + r, 'flowers'))]
+        work('1.OA.A.2', f'Noor picks {p} flowers. Ali picks {q} flowers. Huda picks {r} flowers. How many flowers in all?', p + q + r, 'flowers')),
+        page(
+        work('1.OA.A.1', n('There are 14 dates on a plate. Huda eats 6 dates. How many dates are left?', 'There are 16 cars. 7 cars drive away. How many cars are left?'), n(8, 9), n('dates', 'cars'), full=1),
+        work('1.OA.A.1', n('Khalid has 7 stickers. He gets some more. Now he has 13 stickers. How many stickers did he get?', 'Sara has 8 shells. She finds some more. Now she has 15 shells. How many shells did she find?'), n(6, 7), n('stickers', 'shells'), full=1))]
 
 
 @dom('g1-md')
@@ -148,7 +151,8 @@ def _g1_g():
         box('1.G.A.2', n('Draw lines. Make 4 triangles.', 'Draw 1 line. Make 2 triangles.'), [Q(svg(60, 44, pol([(10, 2), (50, 2), (50, 42), (10, 42)]) + ((ln(10, 2, 50, 42, RED, 1) + (ln(50, 2, 10, 42, RED, 1) if S.v == 0 else '')) if S.key else '')) + note('one way'))]),
         box('1.G.A.2', 'What new shape can they make? Circle.', [Q(n(svg(60, 26, rec(4, 3, 20, 20, SOFT) + rec(34, 3, 20, 20, SOFT)), svg(60, 26, P([(0, 0), (0, 1), (1, 1)], 4, 3, 20) + P([(0, 0), (1, 0), (1, 1)], 34, 3, 20))) + '<br>' + ch(n(['rectangle', 'circle'], ['square', 'circle']), n('rectangle', 'square')))]),
         box('1.G.A.3', 'How much is shaded? Circle.', [Q(pie(*n((1, 2), (1, 4)), 15) + ch(['half', 'quarter'], n('half', 'quarter'), 4)), Q(bar(*n((1, 4), (1, 2)), 60, 14) + ch(['half', 'quarter'], n('quarter', 'half'), 4))]),
-        box('1.G.A.3', n('Make 4 equal parts. Shade 1 part.', 'Make 2 equal parts. Shade 1 part.'), [Q(svg(60, 44, rec(6, 4, 48, 34, '#fff')) if not S.key else svg(60, 44, ''.join(rec(6 + i * 48 / n(4, 2), 4, 48 / n(4, 2), 34, '#F7B4B4' if i == 0 else '#fff', RED) for i in range(n(4, 2)))))]))]
+        box('1.G.A.3', n('Make 4 equal parts. Shade 1 part.', 'Make 2 equal parts. Shade 1 part.'), [Q(svg(60, 44, rec(6, 4, 48, 34, '#fff')) if not S.key else svg(60, 44, ''.join(rec(6 + i * 48 / n(4, 2), 4, 48 / n(4, 2), 34, '#F7B4B4' if i == 0 else '#fff', RED) for i in range(n(4, 2)))))]),
+        box('1.G.A.3', 'The 2 shapes are the same size. Which shaded part is smaller?', [Q('<span class="row" style="gap:5mm">A ' + n(pie(1, 2, 15), bar(1, 4, 42, 22)) + ' &nbsp; B ' + n(pie(1, 4, 15), bar(1, 2, 42, 22)) + ' &nbsp; ' + ch(['A', 'B'], n('B', 'A'), 6) + '</span>')], full=1), rows=[1, 1, .62])]
 
 
 # ------------------------------------------------------------------ Grade 2
@@ -187,7 +191,7 @@ def _g2_oa():
 
 @dom('g2-md')
 def _g2_md():
-    L, w = n(5, 6), n(4, 3); A, B = n(7, 6), n(3, 2); a, b = n(48, 56), n(14, 27); c, d = n(35, 28), n(27, 34); h = n((9, 25), (4, 40)); cnt = n([2, 3, 1, 2], [1, 2, 4, 1]); r = n([('cat', 6), ('dog', 8), ('fish', 3)], [('cat', 7), ('dog', 4), ('fish', 5)])
+    L, w = n(5, 6), n(4, 3); A, B = n(7, 6), n(3, 2); a, b = n(48, 56), n(14, 27); c, d = n(35, 28), n(27, 34); h = n((9, 25), (4, 40)); cnt = n([2, 3, 1, 2], [1, 2, 4, 1]); r = n([('cat', 6), ('dog', 8), ('fish', 3)], [('cat', 7), ('dog', 4), ('fish', 5)]); g = n([('apple', 4), ('banana', 7), ('grape', 3), ('orange', 6)], [('bus', 5), ('car', 7), ('walk', 2), ('bike', 4)])
     two = svg(94, 26, rec(3, 2, A * 11, 7, YE) + rec(3, 13, B * 11, 7, GR) + tx(5, 7.2, f'{A} cm', 4.4, a='start') + tx(5, 18.2, f'{B} cm', 4.4, a='start'), 82)
     return [page(
         box('2.MD.A.1', 'How long is the bar?', [Q(ruler(7, 11, L, w=82) + '<br>' + _(L) + ' inches')]),
@@ -202,7 +206,10 @@ def _g2_md():
         work('2.MD.C.8', n('Noor has a QR 10 note, a QR 5 note and three QR 1 notes. How much money does Noor have?', 'Ali has two QR 10 notes, a QR 5 note and two QR 1 notes. How much money does Ali have?'), n('QR 18', 'QR 27'))),
         page(
         box('2.MD.D.9', 'The crayons are ' + ', '.join(str(z) for z in n([3, 2, 5, 3, 2, 3, 4, 5], [4, 3, 2, 4, 5, 4, 3, 4])) + ' inches long. Draw an X for each crayon.', [Q(lineplot([2, 3, 4, 5], cnt, 120, 'Length in inches', blank=1) if S.key else lineplot([2, 3, 4, 5], [5, 0, 0, 0], 120, 'Length in inches', blank=1))], full=1),
-        box('2.MD.D.10', 'Use the graph.', [T(f'How many children have a dog? {_(r[1][1])}'), T(f'How many {n("more children have a cat than a fish", "more children have a cat than a dog")}? {_(n(r[0][1] - r[2][1], r[0][1] - r[1][1]))}'), T(f'How many children in all? {_(sum(z for k_, z in r))}')], full=1, side=1, art=bars(r, 10, 2, title='Our pets', w=84, h=62)))]
+        box('2.MD.D.10', 'Use the graph.', [T(f'How many children have a dog? {_(r[1][1])}'), T(f'How many {n("more children have a cat than a fish", "more children have a cat than a dog")}? {_(n(r[0][1] - r[2][1], r[0][1] - r[1][1]))}'), T(f'How many children in all? {_(sum(z for k_, z in r))}')], full=1, side=1, art=bars(r, 10, 2, title='Our pets', w=84, h=62))),
+        page(
+        box('2.MD.B.6', 'Use the number line to solve.', [Q(nl(0, 100, 20, {i: i * 5 for i in range(0, 21, 2)}, w=168, ap=[(z // 5, z)]) + eq(f'{x} {o} {y} = _', z, w=18)) for x, o, y, z in n([(40, '+', 25, 65), (80, '−', 35, 45)], [(20, '+', 55, 75), (90, '−', 25, 65)])], full=1),
+        box('2.MD.D.10', 'Use the table. Draw the bars on the graph.', [Q(bars([(k_, z if S.key else 0) for k_, z in g], 8, 1, title=n('Fruit we like', 'How we get to school'), w=112, h=86))], full=1, side=1, art=table([[n('Fruit', 'Way'), 'Children'], *g], w=26, fs=14)))]
 def nlb(lo, hi, k, lab, miss, w=170):          # number line with boxes to fill
     X = lambda i: 7 + i * (w - 14) / k; st = (hi - lo) // k
     s = ln(2, 8, w - 2, 8, INK, .7) + ''.join(ln(X(i), 5.4, X(i), 10.6) + (tx(X(i), 17, lab[i], 5.4) if i in lab else '') for i in range(k + 1))
