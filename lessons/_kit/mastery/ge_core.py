@@ -198,9 +198,9 @@ class W3(W2):
     def ok(s): return s.m == 10 and s.r < 21 and len(set(s.L)) == 3
     def key(s): return tuple(sorted(s.L))
     def words(s, c): g = s.g; f = lambda m: '{' + g[m[1]][0] + ':' + str(g[m[1]][1]) + '}' if c else str(g[m[1]][1]); return re.sub(r'\{([abc])\}', f, s.t[0]) + ' ' + ('{y:' + s.t[1] + '}' if c else s.t[1])
-    def how(s): return [f'Look for a 10: {s.A} + [[{s.B}]] = 10', f'Add the other number: 10 + {s.C} = [[{s.r}]]', f'Write the unit: [[{s.a}]]']
+    def how(s): return [f'Look for a 10: {s.A} + [[{s.B}]] = 10', f'Add the rest: 10 + {s.C} = [[{s.r}]]', f'Write the unit: [[{s.a}]]']
     def chart(s):
-        return chart(s.name, s.words(True), [('Look for a 10', f'{{b:{s.A}}} + {{o:{s.B}}} = 10. Add these first.', svg(130, s.road(1))), ('Add the other number', f'10 + {{r:{s.C}}} = {{y:{s.r}}}.', svg(130, s.road(2, 50))), ('Write the unit', f'The question asks for {{y:{s.u}}}. The answer is {s.a}. {{g:✓}}', svg(130, lines((f'{s.L[0]} + {s.L[1]} + {s.L[2]}', '#111'), (f'= {s.a}', '#111', 1), z=26, y=50, g=50)))], 'Add all 3 numbers. Do not stop at 10.', f'“{s.A} and {s.B} make 10. 10 and {s.C} make {s.r}.”')
+        return chart(s.name, s.words(True), [('Look for a 10', f'{{b:{s.A}}} + {{o:{s.B}}} = 10. Add these first.', svg(130, s.road(1))), ('Add the rest', f'10 + {{r:{s.C}}} = {{y:{s.r}}}.', svg(130, s.road(2, 50))), ('Write the unit', f'The question asks for {{y:{s.u}}}. The answer is {s.a}. {{g:✓}}', svg(130, lines((f'{s.L[0]} + {s.L[1]} + {s.L[2]}', '#111'), (f'= {s.a}', '#111', 1), z=26, y=50, g=50)))], 'Add all 3 numbers. Do not stop at 10.', f'“{s.A} and {s.B} make 10. 10 and {s.C} make {s.r}.”')
 def word2(s, done=0):
     p = P(s.words(bool(done)), s.how(), s.a, s.tools(), (f'I add 3 numbers. / {s.A} and {s.B} make 10, so I add them first.' if isinstance(s, W3) else f'The story has 2 steps. / First I {"add" if s.o1 == "+" else "subtract"}. Then I {"add" if s.o2 == "+" else "subtract"}.', f'{s.e2} = [{s.r}]. / The answer is [{s.a}].'), s.cv(), q=True, done=done)
     if done: p['pic'] = svg(130, s.road(int(isinstance(s, W3))))
@@ -232,9 +232,9 @@ class L:
             s.sums.add(g); s.seen.add((type(x).__name__, x.key())); return x
         raise SystemExit(f'no numbers for {s.slug}')
     def type(s, name, ch, fin, own): return dict(name=name, chart=ch, finish=fin, own=own)
-    def three(s, mk, c=lambda x: True, name=None, f=lambda x: True, sort=True):
-        """a chart, 2 to finish and 4 to do; mk = a maker or a list of 7 makers"""
-        m = mk if isinstance(mk, list) else [mk] * 7; x = [s.pick(m[0], lambda v: f(v) and c(v))] + [s.pick(k, f) for k in m[1:]]; own = x[3:]
+    def three(s, mk, c=lambda x: True, name=None, f=lambda x: True, sort=True, like=None):
+        """a chart, 2 to finish and 4 to do; mk = a maker or a list of 7 makers. like(s) = it goes the same way as the chart: these come first, on the front"""
+        m = mk if isinstance(mk, list) else [mk] * 7; x = [s.pick(m[0], lambda v: f(v) and c(v))] + [s.pick(k, f) for k in m[1:]]; x[1:] = sorted(x[1:], key=lambda v: not like(v)) if like else x[1:]; own = x[3:]
         if sort: own.sort(key=lambda v: v.lv())
         x[0].title = name or x[0].title; return s.type(x[0].title, chA(x[0]), [prob(x[1], 1, True), prob(x[2], 0)], [prob(v) for v in own])
     def rt(s, mk, c=lambda x: True, f=lambda x: True):

@@ -37,7 +37,7 @@ class Eq(G):
              'toA': [f'Read the groups: {one}', f'Write each group: {n}, [[{k}]] times', f'Put + between them: [[{s.p}]]'], 'gA': [f'Read the groups: {one}', f'Write each group: {n}, [[{k}]] times', f'Put + between them: [[{s.p}]]'],
              'desc': [f'Count the groups: [[{k}]]', f'Look in 1 group: [[{n}]]', f'Write the equal groups: [[{s.a}]]'], 'st': [f'Count the groups: [[{k}]] groups of [[{n}]]', f'Write ×: [[{s.x}]]', f'Find the total: {s.x} = [[{t}]]']}[f]; return c
     def say(s):
-        k, n = s.k, s.n; return {'mA': f'{s.t} is how many groups of {n}? / I count in {n}s.', 'mB': f'{s.t} is {k} equal groups. / I find how many are in 1 group.', 'desc': f'I count the groups first. / Then I count how many are in 1 group.'}.get(s.f, f'There are {k} equal {"group" if k == 1 else "groups"} of {n}. / So I count by {n}s.' if s.e else f'× means “groups of”. / {s.x} means {s.g}.' if s.f in ('toM', 'gM', 'st', 'toA') else f'Each group has {n}. / So I write {n} for each group.')
+        k, n = s.k, s.n; return {'mA': f'{s.t} is how many groups of {n}? / I count by {n}s.', 'mB': f'{s.t} is {k} equal groups. / I find how many are in 1 group.', 'desc': f'I count the groups first. / Then I count how many are in 1 group.'}.get(s.f, f'There are {k} equal {"group" if k == 1 else "groups"} of {n}. / So I count by {n}s.' if s.e else f'× means “groups of”. / {s.x} means {s.g}.' if s.f in ('toM', 'gM', 'st', 'toA') else f'Each group has {n}. / So I write {n} for each group.')
     def cv(s):
         k, n = s.k, s.n
         if s.f == 'mA': return ([f'Take {s.t} counters.', f'Make groups of {n}.', 'Count the groups.'], [f'Draw {n} dots in a ring.', f'Draw more rings. Stop at {s.t} dots.', 'Count the rings.'])
@@ -137,7 +137,7 @@ class Dv(G):
         return [eg('?', b, total=A, answer=r), bar(mode='group', total=A, each=b, groups='?', answer=r), dict(k='sharemat', mode='group', total=A, each=b)] if s.g else [eg(b, '?', total=A, answer=r), bar(mode='share', total=A, groups=b, each='?', answer=r), dict(k='sharemat', total=A, groups=b)]
     def loose(s, y=8):
         A = s.A
-        if A > 40: return big(str(A), 66, 44)
+        if A > 50: return big(str(A), 66, 44)
         c = 10; o = ''
         for i in range(A): m = min(c, A - i // c * c); o += f'<circle cx="{110 + (i % c - (m - 1) / 2) * 20:.1f}" cy="{y + 12 + i // c * 22}" r="7.5" fill="{B5}" stroke="#222" stroke-width="1.2"/>'
         return o
