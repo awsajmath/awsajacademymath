@@ -33,7 +33,7 @@
    "say": "Look at our path: today we use degrees to measure turns.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to name an angle as acute, right or obtuse.",
+    "right": "We learned to name angles as acute, right, obtuse or reflex.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },
