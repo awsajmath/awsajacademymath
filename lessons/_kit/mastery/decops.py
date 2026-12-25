@@ -122,6 +122,7 @@ class Ren(K):
     def tools(s): return [dict(k='decimalgrid', shaded=s.t * 10, shaded2=s.h), dict(k='fractionbar', den=100, shaded=s.r), dict(k='fractionstrips', dens=[10, 100], shade={'10': s.t})]
     def sq2(s, x, y, z, b): q = z / 10; return ''.join(f'<rect x="{x + (i // 10) * q:.1f}" y="{y + (i % 10) * q:.1f}" width="{q:.1f}" height="{q:.1f}" fill="{B5 if i < s.t * 10 else O5 if b and i < s.r else "#fff"}" stroke="#444" stroke-width=".8"/>' for i in range(100)) + f'<rect x="{x}" y="{y}" width="{z}" height="{z}" fill="none" stroke="#111" stroke-width="1.8"/>'
     def figs(s): return s.sq2(56, 10, 108, False), s.sq2(14, 12, 104, True) + mx(168, 62, 0, s.r, 100, 28, '#111', YE)
+    def drawn(s): return eq(66, [(0, s.t, 10, BL), '=', (0, s.t * 10, 100, BL, YE, YE)], 32) + tx(110, 16, '× 10', 17, RE) + arr(84, 23, 140, 23) + tx(110, 128, '× 10', 17, RE) + arr(84, 111, 140, 111)
     def cards(s):
         return [('Rename', f'1 tenth is 10 hundredths. {{b:{s.T}}} = {{b:{s.t * 10}/100}}.', eq(70, [(0, s.t, 10, BL), '=', (0, s.t * 10, 100, BL, YE, YE)], 32) + tx(110, 18, '× 10', 17, RE) + arr(84, 26, 140, 26) + tx(110, 134, '× 10', 17, RE) + arr(84, 116, 140, 116)),
                 ('Add', f'{{b:{s.t} columns}} and {{o:{s.h} small square{"s" * (s.h > 1)}}}: {{b:{s.t * 10}}} + {{o:{s.h}}} = {{y:{s.r}}} hundredths.', s.sq2(14, 14, 112, True) + mx(172, 70, 0, s.r, 100, 30, '#111', YE)),
