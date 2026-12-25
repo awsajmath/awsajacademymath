@@ -19,8 +19,9 @@ class Rect(I):
     def what(s): return f'A square has sides of {s.C} {s.u}.' if s.C == s.R else f'A rectangle is {s.C} {s.u} long and {s.R} {s.u} wide.'
     def ask(s, draw): return f'{s.what()} Draw it. Label the sides. Find the perimeter.' if draw else 'Find the perimeter.'
     def given(s): return s.what()
-    def how(s): return [f'Write all 4 sides: {s.C}, {s.R}, {s.C}, [[{s.R}]]', f'Add: {plus([s.C, s.R, s.C, s.R])} = [[{s.num}]]', f'Unit: [[{s.u}]]'] if s.add else [f'Add 2 sides: {s.C} + {s.R} = [[{s.C + s.R}]]', f'Double it: {s.C + s.R} + {s.C + s.R} = [[{s.num}]]', f'Unit: [[{s.u}]]']
-    def solve(s): return f'Solve: {plus([s.C, s.R, s.C, s.R])} = [[{s.num}]] {s.u}'
+    def how(s): return [f'Label all 4 sides: {s.C}, {s.R}, {s.C}, [[{s.R}]]', *(['Go around: [[4]] sides', f'Add all 4 sides: {plus([s.C, s.R, s.C, s.R])} = [[{s.num} {s.u}]]'] if s.add else [f'Add 2 sides: {s.C} + {s.R} = [[{s.C + s.R}]]', f'Double it: {s.C + s.R} + {s.C + s.R} = [[{s.num} {s.u}]]'])]
+    def did(s): return svg(130, rectp(s.C, s.R, s.u, True, True))
+    def solve(s): return f'Solve it yourself: {plus([s.C, s.R, s.C, s.R])} = [[{s.num}]] {s.u}'
     def say(s): return f'The 4 sides are {s.C}, {s.R}, {s.C} and {s.R}. / I add them all.'
     def cv(s): return ([f'Make a rectangle with string: {s.C} long and {s.R} wide.', 'Walk your finger around it. Say each side.', 'Add the 4 sides.'], [f'Draw a rectangle. Write {s.C} on 2 sides.', f'Write {s.R} on the other 2 sides.', 'Add all 4 numbers.'])
     def tools(s): t = [ptool([s.C, s.R, s.C, s.R], s.u)]; return t + [geo(R4(s.C, s.R), 'perimeter', s.u)] * (s.C <= 10) + [ex(s.eq)]
@@ -46,7 +47,7 @@ class Sq(Rect):
     title = 'Perimeter of a square'
     def __init__(s, C, u='cm', add=False): super().__init__(C, C, u, add); s.eq = f'4 × {C}' if not add else plus([C] * 4); s.k = ('s', C)
     def ask(s, draw): return f'{s.what()} Draw it. Label the sides. Find the perimeter.' if draw else 'Find the perimeter of the square.'
-    def how(s): return ['Count the equal sides: [[4]]', (f'Add: {plus([s.C] * 4)}' if s.add else f'Multiply: 4 × {s.C}') + f' = [[{s.num}]]', f'Unit: [[{s.u}]]']
+    def how(s): return [f'Label all 4 sides: each side is [[{s.C} {s.u}]]', (f'Add: {plus([s.C] * 4)}' if s.add else f'Multiply: 4 × {s.C}') + f' = [[{s.num}]]', f'Write the unit: [[{s.num} {s.u}]]']
     def say(s): return 'A square has 4 equal sides. / ' + (f'I add {s.C} four times.' if s.add else f'I multiply 4 by {s.C}.')
     def plain(s): return svg(130, poly(R4(s.C, s.C), [None, None, f'{s.C} {s.u}', None], extra=marks(R4(s.C, s.C))))
     def key(s): return svg(130, rectp(s.C, s.C, s.u, True, True))
@@ -75,8 +76,8 @@ class RectSide(I):
     def given(s): return f'A rectangle is {s.C} {s.u} long. Its perimeter is {s.p} {s.u}.'
     def pgiven(s): return f'The perimeter is {s.p} {s.u}.'
     def full(s, draw): return f'{s.a}. The rectangle is {s.C} {s.u} by {s.R} {s.u}.' if draw else s.a
-    def how(s): return [f'2 long sides: {s.C} + {s.C} = [[{2 * s.C}]]', f'Take away: {s.p} {M} {2 * s.C} = [[{s.d}]]', f'Share: {s.d} ÷ 2 = [[{s.R}]] {s.u}']
-    def solve(s): return f'Solve: ({s.p} {M} {2 * s.C}) ÷ 2 = [[{s.R}]] {s.u}'
+    def how(s): return [f'Add the 2 long sides: {s.C} + {s.C} = [[{2 * s.C}]]', f'Take them away: {s.p} {M} {2 * s.C} = [[{s.d}]]', f'Share by 2: {s.d} ÷ 2 = [[{s.R}]] {s.u}']
+    def solve(s): return f'Solve it yourself: ({s.p} {M} {2 * s.C}) ÷ 2 = [[{s.R}]] {s.u}'
     def say(s): return f'2 long sides make {2 * s.C}. / The 2 short sides share what is left: {s.d}.'
     def cv(s): return ([f'Cut a string {s.p} {s.u} long, or draw it.', f'Use {s.C} for the top and {s.C} for the bottom.', 'Fold what is left in half.'], [f'Draw a rectangle. Write {s.C} on 2 sides.', f'Take 2 × {s.C} away from {s.p}.', 'Share what is left between the other 2 sides.'])
     def tools(s): return [ptool([s.C, s.R, s.C, s.R], s.u, unknown=1), ex(s.eq), dict(k='barmodel', mode='partwhole', whole=s.p // 2, parts=[s.C, '?'], answer=s.R)]
@@ -102,10 +103,10 @@ class Reg(I):
     def given(s): return f'Each side of a {s.nm()} is {s.e} {s.u}.'
     def pgiven(s): return 'All the sides are equal.'
     def ask(s, draw): return f'{s.given()} Sketch it. Label the sides. Find the perimeter.' if draw else 'All the sides are equal. Find the perimeter.'
-    def how(s): return [f'Count the equal sides: [[{s.n}]]', f'Multiply: {s.n} × {s.e} = [[{s.num}]]', f'Unit: [[{s.u}]]']
-    def solve(s): return f'Solve: {s.n} × {s.e} = [[{s.num}]] {s.u}'
+    def how(s): return [f'Count the sides: [[{s.n}]]', f'Label each side: [[{s.e}]] {s.u}', f'Multiply: {s.n} × {s.e} = [[{s.num} {s.u}]]']
+    def solve(s): return f'Solve it yourself: {s.n} × {s.e} = [[{s.num}]] {s.u}'
     def say(s): return f'The shape has {s.n} equal sides. / I multiply {s.n} by {s.e}.'
-    def cv(s): return ([f'Make the shape with {s.n} sticks of the same length.', f'Say {s.e} for each stick.', f'Count in {s.e}s, {s.n} times.'], [f'Draw {s.n} equal sides.', f'Write {s.e} on each side.', f'Multiply {s.n} × {s.e}.'])
+    def cv(s): return ([f'Make the shape with {s.n} sticks of the same length.', f'Say {s.e} for each stick.', f'Count by {s.e}s, {s.n} times.'], [f'Draw {s.n} equal sides.', f'Write {s.e} on each side.', f'Multiply {s.n} × {s.e}.'])
     def tools(s): return [ptool([s.e] * s.n, s.u), dict(k='multchart', hit=[s.n, s.e]) if s.e < 13 else ex(s.eq), dict(k='equalgroups', groups=s.n, each=s.e, total='?') if s.e < 13 else dict(k='barmodel', mode='equal', groups=s.n, each=s.e, total='?', answer=s.num)]
     def v(s): return ngon(s.n)
     def low(s): return max(range(s.n), key=lambda i: s.v()[i][1] + s.v()[(i + 1) % s.n][1])
@@ -129,8 +130,8 @@ class RegSide(Reg):
     def given(s): return f'The perimeter of a {s.nm()} is {s.p} {s.u}.'
     def pgiven(s): return f'All the sides are equal. The perimeter is {s.p} {s.u}.'
     def ask(s, draw): return f'{s.given()} Sketch it. Label the sides. Find the length of 1 side.' if draw else f'All the sides are equal. The perimeter is {s.p} {s.u}. Find the length of 1 side.'
-    def how(s): return [f'Count the equal sides: [[{s.n}]]', f'Divide: {s.p} ÷ {s.n} = [[{s.e}]]', f'Unit: [[{s.u}]]']
-    def solve(s): return f'Solve: {s.p} ÷ {s.n} = [[{s.e}]] {s.u}'
+    def how(s): return [f'Count the sides: [[{s.n}]]', f'Divide: {s.p} ÷ {s.n} = [[{s.e}]]', f'Check: {s.n} × [[{s.a}]] = {s.p} {s.u}']
+    def solve(s): return f'Solve it yourself: {s.p} ÷ {s.n} = [[{s.e}]] {s.u}'
     def say(s): return f'{s.n} equal sides share {s.p} {s.u}. / I divide by {s.n}.'
     def cv(s): return ([f'Take {s.p} cubes or draw {s.p} dots.' if s.p < 41 else f'Make the shape with {s.n} sticks of the same length.', f'Share {s.p} equally between {s.n} sides.', 'Count what 1 side gets.'], [f'Draw {s.n} equal sides.', f'Think: {s.n} × ? = {s.p}.', 'Write the answer on each side.'])
     def tools(s): return ([dict(k='multchart', hit=[s.e, s.n])] if s.e < 13 else [ex(s.eq)]) + [dict(k='barmodel', mode='share', total=s.p, groups=s.n, each='?', answer=s.e)] + [ex(s.eq)] * (s.e < 13)
@@ -162,16 +163,17 @@ class Walk(I):
     def sides(s): return lst([f'{e} {s.u}' for e in s.L])
     def given(s): return f'A triangle has sides of {s.sides()}.' if s.n == 3 else f'A shape has {s.n} sides: {s.sides()}.'
     def ask(s, draw): return f'{s.given()} Sketch it. Label the sides. Find the perimeter.' if draw else 'Find the perimeter.'
-    def how(s): return [f'Count the sides: [[{s.n}]]', f'Add them all: {s.eq} = [[{s.num}]]', f'Unit: [[{s.u}]]']
-    def solve(s): return f'Solve: {s.eq} = [[{s.num}]] {s.u}'
+    def how(s): return [f'Start at a corner: count [[{s.n}]] sides', f'Go all the way around: {", ".join(map(str, s.L[:-1]))}, [[{s.L[-1]}]]', f'Add: {s.eq} = [[{s.num} {s.u}]]']
+    def did(s): return svg(130, poly(s.v, s.lab(), extra=lambda X, Y, k: dot(X(s.v[0][0]), Y(s.v[0][1]), '', GR, 5)))
+    def solve(s): return f'Solve it yourself: {s.eq} = [[{s.num}]] {s.u}'
     def say(s): return f'The shape has {s.n} sides. / I add all {s.n} sides.'
-    def cv(s): return (['Lay a string all the way around the shape.', 'Say each side as you go.', 'Add the numbers.'], ['Draw the shape. Write each side.', 'Tick each side when you add it.', f'Check: {s.n} sides, {s.n} numbers.'])
+    def cv(s): return (['Lay a string all the way around the shape.', 'Say each side as you go.', 'Add the numbers.'], ['Draw the shape. Write each side.', 'Check off each side when you add it.', f'Check: {s.n} sides, {s.n} numbers.'])
     def tools(s): return [ptool(s.L, s.u), dict(k='barmodel', mode='partwhole', whole='?', parts=s.L, answer=s.num)]
     def plain(s): return svg(130, poly(s.v, s.lab()))
     def key(s): return svg(130, poly(s.v, s.lab(), cols=EC))
     def figs(s): return svg(150, poly(s.v, s.lab(), box=(2, 4, 216, 142))), svg(150, poly(s.v, s.lab(), cols=EC, box=(2, 2, 216, 116)) + cap(f'{s.eq} = {s.num}', 142, z=18, lit=True))
     def show(s): return f'sides of {s.sides()}'
-    def cards(s): x = s.L[0] + s.L[1]; return [('Start at a corner', f'Count the sides: this shape has {{b:{s.n} sides}}.', poly(s.v, [str(i + 1) for i in range(s.n)], cols=EC, z=17, extra=lambda X, Y, k: dot(X(s.v[0][0]), Y(s.v[0][1]), '', GR, 6))), ('Go all the way around', f'Write each side as you go. {{y:Stop at the start.}}', poly(s.v, s.lab(), cols=EC)), ('Add', f'Add all {s.n} numbers. The perimeter is {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.a}'))], f'{s.n} sides need {s.n} numbers. Do not miss a side.', f'“I go all the way around. {s.eq} is {s.num}. The perimeter is {s.a}.”'
+    def cards(s): x = s.L[0] + s.L[1]; return [('Start at a corner', f'Put a {{g:green dot}} on 1 corner. Count {{b:{s.n} sides}}.', poly(s.v, [str(i + 1) for i in range(s.n)], cols=EC, z=17, extra=lambda X, Y, k: dot(X(s.v[0][0]), Y(s.v[0][1]), '', GR, 6))), ('Go all the way around', f'Write each side as you go. {{y:Stop at the start.}}', poly(s.v, s.lab(), cols=EC)), ('Add', f'Add all {s.n} numbers. The perimeter is {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.a}'))], f'{s.n} sides need {s.n} numbers. Do not miss a side.', f'“I go all the way around. {s.eq} is {s.num}. The perimeter is {s.a}.”'
     def wrong(s): return f'{s.num - s.L[s.i]} {s.u}', f'missed the side of {s.L[s.i]} {s.u}'
     def mine(s): return f'{s.eq} = {{y:{s.num}}}.'
     def fix(s): return f'Add all {s.n} sides.'
@@ -183,8 +185,9 @@ class WalkMiss(Walk):
     def given(s): return (f'A triangle has a perimeter of {s.p} {s.u}. 2 sides are ' if s.n == 3 else f'A shape with {s.n} sides has a perimeter of {s.p} {s.u}. {s.n - 1} sides are ') + lst([f'{e} {s.u}' for e in s.kn]) + '.'
     def pgiven(s): return f'The perimeter is {s.p} {s.u}.'
     def ask(s, draw): return f'{s.given()} Sketch it. Label the sides. Find the last side.' if draw else f'The perimeter is {s.p} {s.u}. Find the missing side.'
-    def how(s): return [f'Add the sides we know: {plus(s.kn)} = [[{s.t}]]', f'Take away: {s.p} {M} {s.t} = [[{s.num}]]', f'Unit: [[{s.u}]]']
-    def solve(s): return f'Solve: {s.p} {M} {s.t} = [[{s.num}]] {s.u}'
+    def how(s): return [f'Add the sides we know: {plus(s.kn)} = [[{s.t}]]', f'Take them away: {s.p} {M} {s.t} = [[{s.num}]]', f'Check: {s.t} {s.u} + [[{s.a}]] = {s.p} {s.u}']
+    def did(s): return ''
+    def solve(s): return f'Solve it yourself: {s.p} {M} {s.t} = [[{s.num}]] {s.u}'
     def say(s): return f'The sides we know make {s.t}. / I take {s.t} away from {s.p}.'
     def cv(s): return ([f'Use a string for all of the perimeter: {s.p} {s.u}.', 'Fold off the sides we know.', 'What is left is the missing side.'], ['Draw the shape. Write the sides we know.', 'Add them.', f'Take the sum away from {s.p}.'])
     def tools(s): return [ptool(s.L, s.u, unknown=s.n - 1), dict(k='barmodel', mode='partwhole', whole=s.p, parts=[s.t, '?'], answer=s.num), dict(k='column', op='-', a=str(s.p), b=str(s.t), mode='steps')]
@@ -216,8 +219,9 @@ class Ell(I):
     def dr(s): return f'Start at the dot. Go {", ".join(dirs(s.v)[:-1])}, back to the dot.'
     def dgiven(s): return f'{s.dr()} Each square is 1 {s.u}.'
     def ask(s, draw): return f'{s.dr()} Each square is 1 {s.u}. Find the perimeter.' if draw else 'Find the perimeter.'
-    def how(s): return [f'Count the sides: [[{s.n}]]', f'Add: {s.eq} = [[{s.num}]]', f'Unit: [[{s.u}]]']
-    def solve(s): return f'Solve: {s.eq} = [[{s.num}]] {s.u}'
+    def how(s): return [f'Start at a corner: count [[{s.n}]] sides', f'Go all the way around: {", ".join(map(str, s.L[:-1]))}, [[{s.L[-1]}]]', f'Add: {s.eq} = [[{s.num} {s.u}]]']
+    def did(s): return svg(130, poly(s.v, s.lab(), z=15, extra=lambda X, Y, k: dot(X(s.v[0][0]), Y(s.v[0][1]), '', GR, 5)))
+    def solve(s): return f'Solve it yourself: {s.eq} = [[{s.num}]] {s.u}'
     def say(s): return f'The shape has {s.n} sides. / I add all {s.n} sides.'
     def cv(s): return (['Lay a string all the way around the shape.', 'Say each side as you go.', 'Add the numbers.'], ['Draw the shape on square paper.', 'Write the length of each side.', f'Check: {s.n} sides, {s.n} numbers.'])
     def tools(s): return [dict(k='perimeter', sides=s.L, units=s.u), ex(s.eq)]
@@ -228,7 +232,7 @@ class Ell(I):
     def key(s): return svg(130, poly(s.v, s.lab(), z=15, cols=EC))
     def figs(s): return svg(150, poly(s.v, s.lab(), z=15, box=(2, 4, 216, 142))), svg(150, poly(s.v, s.lab(), z=15, cols=EC, box=(2, 2, 216, 116)) + cap(f'{s.eq} = {s.num}', 142, z=17, lit=True))
     def show(s): return f'a shape with {{b:{s.n} sides}}'
-    def cards(s): return [('Start at a corner', f'Count the sides. This shape has {{b:{s.n} sides}}.', poly(s.v, [str(i + 1) for i in range(s.n)], cols=EC, z=16, extra=lambda X, Y, k: dot(X(s.v[0][0]), Y(s.v[0][1]), '', GR, 6))), ('Go all the way around', 'Say each side. {y:Stop at the start.}', poly(s.v, s.lab(), z=15, cols=EC)), ('Add', f'Add all {s.n} numbers. The perimeter is {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.a}'))], 'Do not miss the short sides in the corner.', f'“I go all the way around. {s.n} sides, {s.n} numbers. The perimeter is {s.a}.”'
+    def cards(s): return [('Start at a corner', f'Put a {{g:green dot}} on 1 corner. Count {{b:{s.n} sides}}.', poly(s.v, [str(i + 1) for i in range(s.n)], cols=EC, z=16, extra=lambda X, Y, k: dot(X(s.v[0][0]), Y(s.v[0][1]), '', GR, 6))), ('Go all the way around', 'Say each side. {y:Stop at the start.}', poly(s.v, s.lab(), z=15, cols=EC)), ('Add', f'Add all {s.n} numbers. The perimeter is {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.a}'))], 'Do not miss the short sides in the corner.', f'“I go all the way around. {s.n} sides, {s.n} numbers. The perimeter is {s.a}.”'
     def wrong(s): return f'{s.num - s.L[s.i]} {s.u}', 'missed 1 side'
     def mine(s): return f'{s.eq} = {{y:{s.num}}}.'
     def fix(s): return f'Add all {s.n} sides.'
@@ -245,7 +249,8 @@ class EllMiss(Ell):
             o = [s.L[i] for i in I_ if i != x]; s.eqs.append((f'{o[0]} + {o[1]}' if big_ else f'{max(o)} {M} {min(o)}', s.L[x]))
         s.k = ('m', W, H, a, b)
     def lab(s): return [{s.m[0]: 'a', s.m[1]: 'b'}.get(i, f'{e} {s.u}') for i, e in enumerate(s.L)]
-    def how(s): return [f'Side a: {s.eqs[0][0]} = [[{s.eqs[0][1]}]]', f'Side b: {s.eqs[1][0]} = [[{s.eqs[1][1]}]]', f'Add: {s.eq} = [[{s.num}]] {s.u}']
+    def how(s): return [f'Find a: {s.eqs[0][0]} = [[{s.eqs[0][1]}]]', f'Find b: {s.eqs[1][0]} = [[{s.eqs[1][1]}]]', f'Add all the sides: {s.eq} = [[{s.num}]] {s.u}']
+    def did(s): return ''
     def ask(s, draw): return 'Find a and b. Then find the perimeter.'
     def full(s, draw): return f'{s.a}. a = {s.eqs[0][1]} {s.u}, b = {s.eqs[1][1]} {s.u}.'
     def say(s): return f'a is {s.eqs[0][1]} and b is {s.eqs[1][1]}. / Now I add all {s.n} sides.'
@@ -274,8 +279,9 @@ class EllSide(I):
         return s.dask() if draw else 'Find the missing side.'
     def dask(s):
         return f'Start at the dot. Go {", ".join(dirs(s.v)[:5])}, back to the dot. Each square is 1 {s.u}. Find the last side.'
-    def how(s): return [f'Find the sides that go {s.dw()}: {s.o[0]} and [[{s.o[1]}]]', (f'The long side is 2 parts. Add: ' if s.long else 'Take the part away: ') + f'{s.eq} = [[{s.num}]]', f'Unit: [[{s.u}]]']
-    def solve(s): return f'Solve: {s.eq} = [[{s.num}]] {s.u}'
+    def how(s): return [f'Color the sides: all that go {s.dw()}', f'Match the parts: {s.o[0]} and [[{s.o[1]}]] make the long side' if s.long else f'Match the parts: {s.o[1]} and ? make [[{s.o[0]}]]', ('Add: ' if s.long else 'Subtract: ') + f'{s.eq} = [[{s.num} {s.u}]]']
+    def did(s): return svg(130, poly(s.v, s.lab(), z=15, cols=s.co()))
+    def solve(s): return f'Solve it yourself: {s.eq} = [[{s.num}]] {s.u}'
     def say(s): return f'I look at the sides that go {s.dw()}. / ' + ('The 2 short sides make the long side.' if s.long else 'The long side is the whole.')
     def cv(s): return ([f'Trace the sides that go {s.dw()} in 1 color.', 'Cut strips as long as the sides.', 'Put the 2 short strips on the long strip.'], ['Draw the shape on square paper.', f'Color the sides that go {s.dw()}.', 'Match the 2 short sides to the long side.'])
     def tools(s): x, y = s.o; return [dict(k='barmodel', mode='partwhole', whole='?', parts=[x, y], answer=s.num) if s.long else dict(k='barmodel', mode='partwhole', whole=x, parts=[y, '?'], answer=s.num), dict(k='partwhole', whole='?', parts=[x, y], answer=s.num) if s.long else dict(k='partwhole', whole=x, parts=[y, '?'], answer=s.num)]
@@ -290,7 +296,7 @@ class EllSide(I):
     def cards(s):
         x, y = s.o; q = lambda t: poly(s.v, [t if i == s.m else str(e) if i in s.I else None for i, e in enumerate(s.L)], cols=s.co(), z=18, lit=(s.m,)); f = max(x, y, s.num); W = lambda n: 190 * n / f
         g, p, r_ = (s.num, x, y) if s.long else (x, y, s.num); br = lambda q1, q2, q3: hl(15, 34, W(g), 30, YE if s.long else LB) + tx(15 + W(g) / 2, 56, q1, 20) + f'<rect x="15" y="34" width="{W(g):.1f}" height="30" fill="none" stroke="#222" stroke-width="1.6"/>' + f'<rect x="15" y="70" width="{W(p):.1f}" height="30" fill="{LB if s.long else LO}" stroke="#222" stroke-width="1.6"/><rect x="{15 + W(p):.1f}" y="70" width="{W(r_):.1f}" height="30" fill="{LO if s.long else YE}" stroke="#222" stroke-width="1.6"/>' + tx(15 + W(p) / 2, 92, q2, 20) + tx(15 + W(p) + W(r_) / 2, 92, q3, 20)
-        c = [(f'Look {s.dw()}', f'The missing side goes {s.dw()}. Color all the sides that go {s.dw()}.', q('?')), ('Match the parts', '2 short sides are as long as {y:the long side}.' if s.long else f'The long side is {{b:{x}}}. One part is {{o:{y}}}.', br('?', str(x), str(y)) if s.long else br(str(x), str(y), '?')), ('Add' if s.long else 'Subtract', f'{{b:{x}}} {"+" if s.long else M} {{o:{y}}} = {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.a}'))]
+        c = [('Color the sides', f'The missing side goes {s.dw()}. Color all the sides that go {s.dw()}.', q('?')), ('Match the parts', '2 short sides are as long as {y:the long side}.' if s.long else f'The long side is {{b:{x}}}. One part is {{o:{y}}}.', br('?', str(x), str(y)) if s.long else br(str(x), str(y), '?')), ('Add' if s.long else 'Subtract', f'{{b:{x}}} {"+" if s.long else M} {{o:{y}}} = {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.a}'))]
         return c, f'Use only the sides that go <b>{s.dw()}</b>. Do not use all the numbers.', f'“The sides that go {s.dw()} are {x} and {y}. {x} {"plus" if s.long else "take away"} {y} is {s.num}. The missing side is {s.a}.”'
     def wrong(s): return (f'{s.o[0] + s.o[1]} {s.u}', 'added. We need to take away') if not s.long else (f'{abs(s.o[0] - s.o[1])} {s.u}', 'took away. We need to add the 2 parts')
     def mine(s): return f'{{b:{s.o[0]}}} {"+" if s.long else M} {{o:{s.o[1]}}} = {{y:{s.num}}}.'
@@ -310,8 +316,9 @@ class Grid(I):
         return (f'Draw {s.say_()}.' if s.rec() else Ell.dr(s)) + f' Each square is 1 {s.u}. Find the perimeter.'
     def pgiven(s): return f'Each square is 1 {s.u}.'
     def dgiven(s): return s.ask(True).replace(' Find the perimeter.', '')
-    def how(s): return [f'Count the squares along each side: {", ".join(map(str, s.L[:-1]))}, [[{s.L[-1]}]]', f'Add: {s.eq} = [[{s.num}]]', f'Unit: [[{s.u}]]']
-    def solve(s): return f'Solve: {s.eq} = [[{s.num}]] {s.u}'
+    def how(s): return ['Start at a corner: put a dot', f'Count along each side: {", ".join(map(str, s.L[:-1]))}, [[{s.L[-1]}]]', f'Add: {s.eq} = [[{s.num} {s.u}]]']
+    def did(s): return svg(130, s.pp(start=0, edges=[None] * s.n))
+    def solve(s): return f'Solve it yourself: {s.eq} = [[{s.num}]] {s.u}'
     def say(s): return 'I count along each side. / Then I add all the sides.'
     def cv(s): return (['Walk your finger around the shape.', 'Count each small line as 1.', 'Stop when you are back at the start.'], ['Draw the shape on square paper.', 'Write how long each side is.', 'Add the sides.'])
     def tools(s): return [geo(s.v, 'perimeter', s.u) if s.rec() else dict(k='perimeter', sides=s.L, units=s.u)] + [ptool(s.L, s.u)] * s.rec() + [ex(s.eq)]
@@ -321,7 +328,7 @@ class Grid(I):
     def key(s): return svg(130, s.pp(f='#F4F4F4', edges=EC, labs=list(map(str, s.L))))
     def figs(s): return svg(150, onpaper(s.v, C=max(p[0] for p in s.v) + 2, box=(3, 3, 214, 144))), svg(150, s.pp(120, f='#F4F4F4', edges=EC, labs=list(map(str, s.L))) + cap(f'{s.eq} = {s.num}', 142, z=17, lit=True))
     def show(s): return f'Each square is {{y:1 {s.u}}}.'
-    def cards(s): return [('Start at a corner', 'Put your finger on the {g:green dot}. Go around the {r:outside}.', s.pp(140, f='#F4F4F4', edges=[RE] * s.n, start=0)), ('Count along each side', 'Count the squares next to each side.', s.pp(140, f='#F4F4F4', edges=EC, labs=list(map(str, s.L)))), ('Add', f'Add all {s.n} sides: {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.a}'))], f'Do not count the squares <b>inside</b>. That is the area.', f'“I go around the outside. {s.eq} is {s.num}. The perimeter is {s.a}.”'
+    def cards(s): return [('Start at a corner', 'Put a {g:green dot} on a corner. Go around the {r:outside}.', s.pp(140, f='#F4F4F4', edges=[RE] * s.n, start=0)), ('Count along each side', 'Count the squares next to each side.', s.pp(140, f='#F4F4F4', edges=EC, labs=list(map(str, s.L)))), ('Add', f'Add all {s.n} sides: {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.a}'))], f'Do not count the squares <b>inside</b>. That is the area.', f'“I go around the outside. {s.eq} is {s.num}. The perimeter is {s.a}.”'
     def wrong(s): return f'{s.ar} {s.u}', 'counted the squares inside'
     def mine(s): return f'{s.eq} = {{y:{s.num}}}.'
     def fix(s): return 'Go around the outside.'
@@ -346,7 +353,8 @@ class Ruled(Rect):
         return f'<rect x="{x:.1f}" y="{y - s.R * k:.1f}" width="{s.C * k:.1f}" height="{s.R * k:.1f}" fill="#fff" stroke="#222" stroke-width="2.4"/>' + (f'<path d="M{x:.1f} {y}h{s.C * k:.1f}M{x:.1f} {y - s.R * k:.1f}h{s.C * k:.1f}" stroke="{BL}" stroke-width="4.5"/><path d="M{x:.1f} {y}v{-s.R * k:.1f}M{x + s.C * k:.1f} {y}v{-s.R * k:.1f}" stroke="{OR}" stroke-width="4.5"/>' if col else '') + rule(x, y + 2, s.C, k) + rule(x + s.C * k + 2, y, s.R, k, True)
     def plain(s): return svg(150, s.ru())
     def figs(s): return svg(150, s.ru()), super().figs()[1]
-    def how(s): return [f'Read the rulers: {s.C} {s.u} and [[{s.R}]] {s.u}', f'Add all 4 sides: {plus([s.C, s.R, s.C, s.R])} = [[{s.num}]]', f'Unit: [[{s.u}]]']
+    def how(s): return [f'Read the rulers: {s.C} {s.u} and [[{s.R}]] {s.u}', f'Label all 4 sides: {s.C}, {s.R}, {s.C}, [[{s.R}]]', f'Add all 4 sides: {plus([s.C, s.R, s.C, s.R])} = [[{s.num} {s.u}]]']
+    def did(s): return ''
     def cards(s):
         a, b = f'{s.C} {s.u}', f'{s.R} {s.u}'; return [('Read the rulers', f'Start at 0. The sides are {{b:{a}}} and {{o:{b}}}.', s.ru(140, True)), ('Label all 4 sides', 'Opposite sides are the same.', rectp(s.C, s.R, s.u, True, True, box=(6, 6, 208, 128))), ('Add all 4 sides', f'The perimeter is {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.a}'))], 'Do not stop at 2 sides. Add <b>all 4</b> sides.', f'“The sides are {s.C}, {s.R}, {s.C} and {s.R}. The perimeter is {s.a}.”'
 

@@ -14,7 +14,7 @@ def ways(a, b): return [eqs(b, a, a * b)] + times(a, b)
 def paper(C, R, H=130): return svg(H, Paper(C, R, (3, 3, 214, H - 6)).lines())
 def two3(p, q, H=130, col=None, labs=('A', 'B'), z=17):
     """2 solids side by side, their cubes the same size"""
-    f = lambda t, c: (lambda i, d, l: c) if col else None
+    f = lambda t, c: (lambda i, d, l: c) if col is True or col == dict(b='A', o='B')[c] else None
     ext = lambda t: (len(t[0]) + len(t) * .5, max(max(r) for r in t) + len(t) * .5); (a, b), (c, d) = ext(p), ext(q); w = 206 * a / (a + c); w = min(max(w, 70), 136); k = min((w - 8) / a, (206 - w - 8) / c, (H - 34) / max(b, d), 30)
     return boxes(p, (4, 4, w, H - 30), f(p, 'b'), smax=k) + boxes(q, (12 + w, 4, 206 - w, H - 30), f(q, 'o'), smax=k) + tx(round(4 + w / 2, 1), H - 6, labs[0], z) + tx(round(12 + w + (206 - w) / 2, 1), H - 6, labs[1], z)
 
@@ -31,10 +31,10 @@ class Lay(Vol):
     def dgiven(s): return s.given() + (' Draw 1 layer from above.' if s.w > 1 else ' Draw it from the front.')
     def pgiven(s): return 'Each cube is 1 cm³.'
     def ask(s, draw): return f'{s.dgiven() if draw else s.pgiven()} Find the volume.'
-    def how(s): return [f'Cubes in 1 layer: [[{s.n}]]', f'Layers: [[{s.h}]]', f'Multiply: {s.eq} = [[{s.num}]]', f'Unit: [[{V3}]]']
-    def solve(s): return f'Solve: {s.eq} = [[{s.num}]] {V3}'
+    def how(s): return [f'Count 1 layer: [[{s.n}]] cubes', f'Count the layers: [[{s.h}]]', f'Multiply: {s.eq} = [[{s.num} {V3}]]']
+    def solve(s): return f'Solve it yourself: {s.eq} = [[{s.num}]] {V3}'
     def say(s): return f'There are {s.n} cubes in each layer. There are {s.h} layers. / I multiply.'
-    def cv(s): return ([f'Build 1 layer with cubes: {s.w} by {s.l}.', f'Build {s_(s.h, "layer")} like this.', f'Count in {s.n}s.'], [f'Draw 1 layer from above: {s.w} by {s.l} squares.', f'Write {s.n} on it. Draw it {s.h} times.', f'Add the {s.n}s.'])
+    def cv(s): return ([f'Build 1 layer with cubes: {s.w} by {s.l}.', f'Build {s_(s.h, "layer")} like this.', f'Count by {s.n}s.'], [f'Draw 1 layer from above: {s.w} by {s.l} squares.', f'Write {s.n} on it. Draw it {s.h} times.', f'Add the {s.n}s.'])
     def tools(s): return [dict(k='volume', l=s.l, w=s.w, h=s.h, unit=V3)] + ways(s.n, s.h)[:2]
     def rtools(s): return ways(s.n, s.h)
     def pic(s, H=130, col=False): return boxes(block3(s.l, s.w, s.h), (4, 4, 212, H - 8), LV if col else None)
@@ -45,7 +45,7 @@ class Lay(Vol):
     def figs(s): return svg(150, s.pic(148)), svg(150, s.pic(122, True) + cap(f'{s.eq} = {s.num}', 145, z=18, lit=True))
     def show(s): return 'Each cube is {y:1 cm³}.'
     def one(s, H=140): return boxes(block3(s.l, s.w, 1), (14, 14, 192, H - 28), lambda c, d, l: 'b')
-    def cards(s): return [('Count 1 layer', f'The bottom layer has {{b:{s.n} cubes}}.', s.one()), ('Count the layers', f'There are {{o:{s.h} layers}}. Each one is the same.', s.pic(140, True)), ('Multiply', f'{{b:{s.n}}} × {{o:{s.h}}} = {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.num}') + cap(V3, 134, z=17))], 'Some cubes are <b>hidden</b>. Count them too.', f'“There are {s.n} cubes in each layer. There are {s.h} layers. The volume is {s.a}.”'
+    def cards(s): return [('Count 1 layer', f'The bottom layer has {{b:{s.n} cubes}}.', s.one()), ('Count the layers', f'There are {{o:{s.h} layers}}. Each one is the same.', s.pic(140, True)), ('Multiply', f'{{b:{s.n}}} × {{o:{s.h}}} = {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.num}') + cap(V3, 134, z=17))], 'Some cubes can be <b>hidden</b>. Count them too.', f'“There are {s.n} cubes in each layer. There are {s.h} layers. The volume is {s.a}.”'
     def wrong(s): return f'{s.n + s.h} {V3}', f'added {s.n} and {s.h}'
     def mine(s): return f'{{b:{s.n}}} × {{o:{s.h}}} = {{y:{s.num}}}.'
     def fix(s): return 'Multiply for the layers.'
@@ -63,9 +63,8 @@ class Cub(Vol):
     def pgiven(s): return 'Each cube is 1 cm³.'
     def ask(s, draw): return f'{s.dgiven() if draw else s.pgiven()} Find the volume.'
     def how(s):
-        nm = ['Bottom layer', 'Layer 2']; m = [f'{nm[i]}: [[{x}]]' for i, x in enumerate(s.L[:2])]; e = [f'Add: {s.eq} = [[{s.num}]]', f'Unit: [[{V3}]]']
-        return ([m[0], m[1]] if len(s.L) == 2 else [m[0], f'Layers above it: {", ".join(map(str, s.L[1:-1]))} and [[{s.L[-1]}]]']) + e
-    def solve(s): return f'Solve: {s.eq} = [[{s.num}]] {V3}'
+        return [f'Look at the layers: [[{len(s.L)}]]', f'Count each layer: {", ".join(map(str, s.L[:-1]))}, [[{s.L[-1]}]]', f'Add: {s.eq} = [[{s.num} {V3}]]']
+    def solve(s): return f'Solve it yourself: {s.eq} = [[{s.num}]] {V3}'
     def say(s): return f'I count the cubes in each layer: {lst(s.L)}. / Then I add the layers.'
     def cv(s): return (['Build the solid with cubes.', 'Take off the top layer. Count it.', 'Count each layer. Add.'], ['Draw each layer from above.', 'Write how many cubes are in each layer.', 'Add the layers.'])
     def tools(s): return [dict(k='volume', stack=s.st, unit=V3), bars(s.L, a=s.num), ex(s.eq)]
@@ -76,7 +75,7 @@ class Cub(Vol):
     def key(s): return svg(130, s.pic(col=True))
     def figs(s): return svg(150, s.pic(148)), svg(150, s.pic(122, True) + cap(f'{s.eq} = {s.num}', 145, z=18, lit=True))
     def show(s): return 'Each cube is {y:1 cm³}.'
-    def cards(s): c = 'bogy'; return [('Look at the layers', 'Each layer has its own color. Start at the {b:bottom}.', s.pic(140, True)), ('Count each layer', ' '.join(f'{{{"bogg"[i]}:Layer {i + 1}: {x}.}}' for i, x in enumerate(s.L)), ''.join(tx(110, 118 - i * 34, f'Layer {i + 1}: {x}', 24, (BL, OR, GR, '#333')[i]) for i, x in enumerate(s.L))), ('Add', f'{s.eq} = {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.num}') + cap(V3, 134, z=17))], 'Some cubes are <b>hidden</b>. A cube on top needs a cube under it.', f'“I count each layer: {lst(s.L)}. The volume is {s.a}.”'
+    def cards(s): c = 'bogy'; return [('Look at the layers', f'There are {len(s.L)} layers. Each layer has its own color. Start at the {{b:bottom}}.', s.pic(140, True)), ('Count each layer', ' '.join(f'{{{"bogg"[i]}:Layer {i + 1}: {x}.}}' for i, x in enumerate(s.L)), ''.join(tx(110, 118 - i * 34, f'Layer {i + 1}: {x}', 24, (BL, OR, GR, '#333')[i]) for i, x in enumerate(s.L))), ('Add', f'{s.eq} = {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.num}') + cap(V3, 134, z=17))], 'Some cubes can be <b>hidden</b>. A cube on top needs a cube under it.', f'“I count each layer: {lst(s.L)}. The volume is {s.a}.”'
     def wrong(s):
         n = s.seen(); return (f'{n} {V3}', 'did not count the hidden ones') if n < s.num and not s.lay else (f'{s.L[0]} {V3}', 'counted only the bottom layer')
     def mine(s): return f'{s.eq} = {{y:{s.num}}}.'
@@ -90,7 +89,7 @@ class Front(Vol):
     def ok(s): return 1 < s.num < 9 and s.N > 5
     def ask(s, draw): return f'Draw a solid from the front. Make its volume {s.N} cm³. Each square is 1 cube.' if draw else f'The volume must be {s.N} cm³. Find how many more cubes we need.'
     def full(s, draw): return f'Any shape with {s.N} squares joined side to side.' if draw else s.a
-    def how(s): return [f'Count the cubes: [[{s.n0}]]', f'Subtract: {s.N} − {s.n0} = [[{s.num}]]', f'We need [[{s.num}]] more cubes']
+    def how(s): return [f'Count what is there: [[{s.n0}]]', f'Count on: from {s.n0} to [[{s.N}]]', f'Write how many more: {s.N} − {s.n0} = [[{s.num}]]']
     def fin(s, a=None): return f'We need {a or s.a}'
     def say(s): return f'I have {s.n0} cubes. I need {s.N}. / I subtract to find how many more.'
     def cv(s): return ([f'Build it with {s.n0} cubes.', f'Add cubes. Count on from {s.n0} to {s.N}.', 'Count the new cubes.'], [f'Draw {s.n0} squares.', f'Draw more squares. Stop at {s.N}.', 'Count the new squares.'])
@@ -130,8 +129,8 @@ class CmpV(Vol):
     def claim(s, a): return a
     def full(s, draw): return f'{s.a}. A is {s.x} {V3}. B is {s.y} {V3}.'
     def how(s): return [f'Count A: [[{s.x}]] {V3}', f'Count B: [[{s.y}]] {V3}', f'Compare: [[{s.win}]] has the {s.wd} volume']
-    def solve(s): return f'Count: A has [[{s.x}]] cubes, B has [[{s.y}]]'
-    def cmp(s, ok): return s.how()[2] + ", not [[" + "AB".replace(s.win, "") + "]]"
+    def solve(s): return f'Solve it yourself: A has [[{s.x}]], B has [[{s.y}]]'
+    def cmp(s, ok): return f'Compare: [[{s.win}]] is {s.wd}, not [[{"AB".replace(s.win, "")}]]'
     def say(s): return f'A has {s.x} cubes. B has {s.y} cubes. / I compare {s.x} and {s.y}.'
     def cv(s): return (['Build A and B with cubes.', 'Break them up. Make 2 lines of cubes.', 'Match the cubes 1 to 1.'], ['Write how many cubes are in each layer.', 'Add the layers of A. Add the layers of B.', 'Compare the 2 numbers.'])
     def tools(s): return [dict(k='compare', a=s.x, b=s.y), dict(k='numberline', **{'from': 0}, to=max(s.x, s.y) + 2, step=1, points=[s.x, s.y])]
@@ -139,7 +138,7 @@ class CmpV(Vol):
     def key(s): return svg(130, two3(s.p, s.q, 108, True) + cap(f'A = {s.x}, B = {s.y}', 126, z=17, lit=True))
     def figs(s): return svg(150, two3(s.p, s.q, 148)), svg(150, two3(s.p, s.q, 122, True) + cap(f'{s.x} is {"greater" if s.x > s.y else "less"} than {s.y}', 145, z=17, lit=True))
     def show(s): return f'Which volume is {{y:{s.wd}}}?'
-    def cards(s): return [('Count A', f'A has {{b:{s.x} cubes}}. That is {s.x} cm³.', two3(s.p, s.q, 140, True)), ('Count B', f'B has {{o:{s.y} cubes}}. That is {s.y} cm³.', cap(f'A: {s.x}', 56, BL, 30) + cap(f'B: {s.y}', 104, OR, 30)), ('Compare', f'{s.x} is {"greater" if s.x > s.y else "less"} than {s.y}. {{y:{s.a}}}. {{g:✓}}', tx(110, 74, f'{s.x} {"&gt;" if s.x > s.y else "&lt;"} {s.y}', 34) + cap(s.win, 122, z=30, lit=True))], 'The taller solid is not always greater. Count the cubes.', f'“A has {s.x} cubes. B has {s.y} cubes. {s.a}.”'
+    def cards(s): return [('Count A', f'A has {{b:{s.x} cubes}}. That is {s.x} cm³.', two3(s.p, s.q, 140, 'A')), ('Count B', f'B has {{o:{s.y} cubes}}. That is {s.y} cm³.', two3(s.p, s.q, 140, 'B')), ('Compare', f'{s.x} is {"greater" if s.x > s.y else "less"} than {s.y}. {{y:{s.a}}}. {{g:✓}}', tx(110, 74, f'{s.x} {"&gt;" if s.x > s.y else "&lt;"} {s.y}', 34) + cap(s.win, 122, z=30, lit=True))], 'The taller solid is not always greater. Count the cubes.', f'“A has {s.x} cubes. B has {s.y} cubes. {s.a}.”'
     def wrong(s):
         o = 'AB'.replace(s.win, ''); h = lambda p: max(map(max, p)); t = h(s.p) - h(s.q); return (f'{o} has the {s.wd} volume', 'looked at the height, not the cubes' if t and ((t > 0) == (o == 'A')) == s.up else 'did not count all the cubes')
     def mine(s): return f'A has {{b:{s.x}}}. B has {{o:{s.y}}}. {{y:{s.a}}}.'
@@ -156,7 +155,7 @@ class CmpB(Vol):
     def fin(s, a=None): return f'The volume of B is {a or s.a}'
     def claim(s, a): return f'the volume of B is {a}'
     def how(s): return [f'Count A: [[{s.x}]] cubes', f'{"Add" if s.d > 0 else "Subtract"}: {s.eq} = [[{s.num}]]', f'Draw B with [[{s.num}]] squares']
-    def solve(s): return f'Solve: {s.eq} = [[{s.num}]] {V3}'
+    def solve(s): return f'Solve it yourself: {s.eq} = [[{s.num}]] {V3}'
     def say(s): return f'A has {s.x} cubes. / B has {abs(s.d)} {"more" if s.d > 0 else "less"}. So I {"add" if s.d > 0 else "subtract"} {abs(s.d)}.'
     def cv(s): return ([f'Build A with {s.x} cubes.', f'Build the same again. {"Add" if s.d > 0 else "Take away"} {abs(s.d)}.', 'Count the cubes in B.'], [f'Draw {s.x} squares for A.', f'Draw {s.num} squares for B.', 'Match them 1 to 1 to check.'])
     def tools(s): return ([bars([s.x, s.d], a=s.num)] if s.d > 0 else [bars([-s.d, '?'], s.x, s.num)]) + [ex(s.eq)]
@@ -178,7 +177,7 @@ class Diff(CmpV):
         (a, b), (c, d) = s.sz; return f'Solid A has {b} layers of {a} cubes. Solid B has {d} layers of {c} cubes. Draw 1 layer of each from above. Find the difference between the volumes.'
     def fin(s, a=None): return f'The difference is {a or s.a}'
     def full(s, draw): return f'{s.a}. A is {s.x} {V3}. B is {s.y} {V3}.'
-    def how(s): return [f'Volume of A: [[{s.x}]] {V3}', f'Volume of B: [[{s.y}]] {V3}', f'Subtract: {s.eq} = [[{s.num}]] {V3}']
+    def how(s): return [f'Find each volume: A [[{s.x}]], B [[{s.y}]]', f'Subtract: {s.eq} = [[{s.num}]]', f'Say it: {s.big_} is [[{s.num}]] {V3} greater']
     def say(s): return f'The volume of A is {s.x}. The volume of B is {s.y}. / I subtract to find the difference.'
     def tools(s): return [bars([s.lo, '?'], s.hi, s.num), ex(s.eq)]
     def blank(s): return paper(11, 5)
@@ -200,8 +199,8 @@ class Can(Vol):
     def fin(s, a=None): return f'The volume is about {a or s.a}'
     def claim(s, a): return f'the volume is about {a}'
     def full(s, draw): return f'About {s.a}.'
-    def how(s): return ([f'The bottom covers about [[{s.n}]] squares'] if 0 else [f'1 layer is {s.e.x} + half of {s.e.y} = about [[{s.n}]] cubes']) + [f'The tub is about [[{s.h}]] cubes tall', f'Multiply: {s.eq} = about [[{s.num}]] {V3}']
-    def solve(s): return f'Solve: {s.eq} = [[{s.num}]] {V3}'
+    def how(s): return [f'Count 1 layer: {s.e.x} + half of {s.e.y} = about [[{s.n}]]', f'Count the layers: about [[{s.h}]]', f'Multiply: {s.eq} = about [[{s.num}]] {V3}']
+    def solve(s): return f'Solve it yourself: {s.eq} = [[{s.num}]] {V3}'
     def say(s): return f'1 layer is about {s.n} cubes. There are about {s.h} layers. / I multiply.'
     def cv(s): return (['Put a tub on square paper. Draw around it.', 'Count the squares inside. That is 1 layer.', 'Put a tower of cubes next to the tub. Multiply.'], ['Draw the bottom on square paper.', f'Write about {s.n} for 1 layer.', f'Draw {s.h} layers. Add the {s.n}s.'])
     def tools(s): return ways(s.n, s.h)
@@ -219,7 +218,7 @@ class Can(Vol):
     def key(s): return svg(130, s.pic(col=True))
     def figs(s): return svg(150, s.pic(148)), svg(150, s.pic(122, True) + cap(f'{s.eq} = {s.num}', 146, z=18, lit=True))
     def show(s): return 'Each cube is {y:1 cm³}.'
-    def cards(s): return [('Count 1 layer', f'The bottom has {{b:{s.e.x}}} whole and {{o:{s.e.y}}} part squares. That is {{b:about {s.n}}}.', s.pic(140, True)), ('Count the layers', f'The tub is about {{g:{s.h} cubes}} tall. So there are about {s.h} layers.', big2(f'{s.e.x} + {s.e.y // 2} = {s.n}', f'{s.h} layers')), ('Multiply', f'{{b:{s.n}}} × {{g:{s.h}}} = about {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.num}') + cap('about', 134, z=17))], 'An estimate is not exact. Say “about”.', f'“1 layer is about {s.n} cubes. There are about {s.h} layers. The volume is about {s.a}.”'
+    def cards(s): return [('Count 1 layer', f'The bottom has {{b:{s.e.x}}} whole and {{o:{s.e.y}}} part squares. That is {{b:about {s.n}}}.', s.pic(140, True)), ('Count the layers', f'The tub is about {{g:{s.h} cubes}} tall. So there are about {s.h} layers.', s.pic(140, True)), ('Multiply', f'{{b:{s.n}}} × {{g:{s.h}}} = about {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.num}') + cap('about', 134, z=17))], 'An estimate is not exact. Say “about”.', f'“1 layer is about {s.n} cubes. There are about {s.h} layers. The volume is about {s.a}.”'
     def wrong(s): return f'{s.n + s.h} {V3}', f'added {s.n} and {s.h}'
     def mine(s): return f'{{b:{s.n}}} × {{g:{s.h}}} = {{y:{s.num}}}.'
     def fix(s): return 'Multiply for the layers.'
@@ -235,7 +234,7 @@ class Fill(Lay):
     def fin(s, a=None): return f'The volume is about {a or s.a}'
     def claim(s, a): return f'the volume is about {a}'
     def full(s, draw): return f'About {s.a}.'
-    def how(s): return [f'1 layer: {s.w} rows of {s.l} = [[{s.n}]] cubes', f'About how many layers: [[{s.h}]]', f'Multiply: {s.eq} = about [[{s.num}]] {V3}']
+    def how(s): return [f'Count 1 layer: {s.w} rows of {s.l} = [[{s.n}]]', f'Count the layers: about [[{s.h}]]', f'Multiply: {s.eq} = about [[{s.num}]] {V3}']
     def tools(s): return ways(s.n, s.h)
     def pic(s, H=130, col=False):
         l, w, h = s.l, s.w, s.h; st = [[1] * l for _ in range(w)]; st[-1][0] = h; L, B, T = l + .25, w + .25, h + .25; k = min(200 / (L + B * DX), (H - 14) / (T + B * DY), 34); ox = (220 - k * (L + B * DX)) / 2; oy = H - 6
@@ -243,20 +242,20 @@ class Fill(Lay):
         xs = [0, l + w * DX]; hh = max(h + w * DY, 1 + w * DY); o = ln((0, 0, 0), (0, B, 0), (L, B, 0), c='#777', w=1.5, x=' stroke-dasharray="5 4"') + ln((0, B, 0), (0, B, T), c='#777', w=1.5, x=' stroke-dasharray="5 4"')
         o += boxes(st, (ox + k * .1, oy - k * (hh + .08), k * xs[1], k * hh), (lambda c, d, z: 'g' if z else 'b') if col else None, smax=k)
         return o + ln((0, 0, 0), (L, 0, 0), (L, 0, T), (0, 0, T), (0, 0, 0)) + ln((0, 0, T), (0, B, T), (L, B, T), (L, 0, T)) + ln((L, B, T), (L, B, 0), (L, 0, 0))
-    def cards(s): return [('Count 1 layer', f'{s.w} rows of {s.l} is {{b:{s.n} cubes}}.', s.pic(140, True)), ('Count the layers', f'The tower has {{g:{s.h} cubes}}. So there are about {{g:{s.h} layers}}.', big2(f'{s.n} in 1 layer', f'{s.h} layers')), ('Multiply', f'{{b:{s.n}}} × {{g:{s.h}}} = about {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.num}') + cap('about', 134, z=17))], 'Do not count only the cubes in the picture. Think of the <b>full</b> box.', f'“1 layer is {s.n} cubes. There are about {s.h} layers. The volume is about {s.a}.”'
+    def cards(s): return [('Count 1 layer', f'{s.w} rows of {s.l} is {{b:{s.n} cubes}}.', s.pic(140, True)), ('Count the layers', f'The tower has {{g:{s.h} cubes}}. So there are about {{g:{s.h} layers}}.', s.pic(140, True)), ('Multiply', f'{{b:{s.n}}} × {{g:{s.h}}} = about {{y:{s.a}}}. {{g:✓}}', big2(s.eq, f'= {s.num}') + cap('about', 134, z=17))], 'Do not count only the cubes in the picture. Think of the <b>full</b> box.', f'“1 layer is {s.n} cubes. There are about {s.h} layers. The volume is about {s.a}.”'
 
 # ------------------------------------------------------------------ length × width × height
 class Box(Vol):
     title = 'Length × width × height'
     def __init__(s, l, w, h, u='cm'): s.l, s.w, s.h, s.u1 = l, w, h, u; s.u = f'{u}³'; s.num = l * w * h; s.a = f'{s.num} {s.u}'; s.eq = f'{l} × {w} × {h}'; s.k = ('b', *sorted((l, w, h)))
     def ok(s): return s.l >= s.w and s.l * s.w < 73 and 19 < s.num < 361 and len({s.l, s.w, s.h}) > 1 and s.h < 1.6 * s.l and s.l < 4 * s.h and s.l < 3 * s.w
-    def given(s): return f'A cuboid is {s.l} {s.u1} long, {s.w} {s.u1} wide and {s.h} {s.u1} tall.'
+    def given(s): return f'A rectangular prism is {s.l} {s.u1} long, {s.w} {s.u1} wide and {s.h} {s.u1} tall.'
     def dgiven(s): return s.given() + ' Sketch it. Label the sides.'
-    def ask(s, draw): return f'{s.dgiven()} Find the volume.' if draw else 'Find the volume of the cuboid.'
-    def how(s): return [f'Length × width: {s.l} × {s.w} = [[{s.l * s.w}]]', f'Times the height: {s.l * s.w} × {s.h} = [[{s.num}]]', f'Unit: [[{s.u}]]']
-    def solve(s): return f'Solve: {s.eq} = [[{s.num}]] {s.u}'
+    def ask(s, draw): return f'{s.dgiven()} Find the volume.' if draw else 'Find the volume of the rectangular prism.'
+    def how(s): return [f'Find 1 layer: {s.l} × {s.w} = [[{s.l * s.w}]]', f'Times the height: {s.l * s.w} × {s.h} = [[{s.num}]]', f'Write the unit: [[{s.u}]]']
+    def solve(s): return f'Solve it yourself: {s.eq} = [[{s.num}]] {s.u}'
     def say(s): return f'The length is {s.l}, the width is {s.w} and the height is {s.h}. / I multiply all 3.'
-    def cv(s): return ([f'Build 1 layer with cubes: {s.w} rows of {s.l}.', f'Think of {s.h} layers.', f'Multiply {s.l * s.w} by {s.h}.'], ['Draw the cuboid. Write the 3 lengths.', f'Write {s.l} × {s.w} for 1 layer.', f'Multiply by the height, {s.h}.'])
+    def cv(s): return ([f'Build 1 layer with cubes: {s.w} rows of {s.l}.', f'Think of {s.h} layers.', f'Multiply {s.l * s.w} by {s.h}.'], ['Draw the prism. Write the 3 lengths.', f'Write {s.l} × {s.w} for 1 layer.', f'Multiply by the height, {s.h}.'])
     def tools(s): return [dict(k='volume', l=s.l, w=s.w, h=s.h, unit=s.u)] * (max(s.l, s.w, s.h) < 9) + [ex(s.eq), dict(k='areamodel', a=s.l * s.w, b=s.h, split='place')]
     def rtools(s): return s.tools()[-2:]
     def pic(s, H=130, col=False, **k): return prism(s.l, s.w, s.h, s.u1, (4, 4, 212, H - 8), cols=(BL, OR, GR) if col else None, **k)
@@ -275,11 +274,11 @@ class BoxM(Box):
     def __init__(s, l, w, h, m, u='cm'):
         Box.__init__(s, l, w, h, u); s.V, s.m = s.num, m; t = dict(l=l, w=w, h=h); s.nm = dict(l='length', w='width', h='height')[m]; s.noun = s.nm; s.num = t.pop(m); s.o = list(t.values()); s.on = [dict(l='long', w='wide', h='tall')[q] for q in t]; s.pr = s.o[0] * s.o[1]; s.a = f'{s.num} {u}'; s.eq = f'{s.V} ÷ {s.pr}'; s.k = ('m', *sorted((l, w, h)))
     def ok(s): return s.l >= s.w and s.num > 1 and s.num < 13 and s.pr < 41 and s.V < 241 and len({s.l, s.w, s.h}) > 1 and s.h < 1.6 * s.l and s.l < 4 * s.h and s.l < 3 * s.w
-    def given(s): return f'A cuboid has a volume of {s.V} {s.u}. It is {s.o[0]} {s.u1} {s.on[0]} and {s.o[1]} {s.u1} {s.on[1]}.'
+    def given(s): return f'A rectangular prism has a volume of {s.V} {s.u}. It is {s.o[0]} {s.u1} {s.on[0]} and {s.o[1]} {s.u1} {s.on[1]}.'
     def ask(s, draw): return f'{s.given()} Sketch it. Find the {s.nm}.' if draw else f'The volume is {s.V} {s.u}. Find the {s.nm}.'
-    def how(s): return [f'Multiply the 2 lengths we know: {s.o[0]} × {s.o[1]} = [[{s.pr}]]', f'Divide the volume: {s.V} ÷ {s.pr} = [[{s.num}]]', f'Unit: [[{s.u1}]]']
+    def how(s): return [f'Multiply what we know: {s.o[0]} × {s.o[1]} = [[{s.pr}]]', f'Divide: {s.V} ÷ {s.pr} = [[{s.num}]]', f'Check: {s.pr} × [[{s.num}]] = {s.V}. {s.nm.capitalize()}: [[{s.a}]]']
     def say(s): return f'{s.o[0]} times {s.o[1]} is {s.pr}. / {s.pr} times what makes {s.V}? I divide.'
-    def cv(s): return ([f'Take {s.V} small cubes.', f'Make layers of {s.pr} cubes.', 'Count the layers.'], ['Draw the cuboid. Write the numbers. Put ? on the missing side.', f'Write {s.pr} × ? = {s.V}.', f'Count in {s.pr}s to {s.V}.'])
+    def cv(s): return ([f'Take {s.V} small cubes.', f'Make layers of {s.pr} cubes.', 'Count the layers.'], ['Draw the prism. Write the numbers. Put ? on the missing side.', f'Write {s.pr} × ? = {s.V}.', f'Count by {s.pr}s to {s.V}.'])
     def tools(s): return ([tab(s.num, s.pr)] if s.pr < 13 else []) + [dv(s.V, s.pr, s.num), ex(s.eq)]
     def labs(s, v): return [v if q == s.m else f'{x} {s.u1}' for q, x in (('l', s.l), ('w', s.w), ('h', s.h))]
     def pic(s, H=130, col=False, v='?', **k): return prism(s.l, s.w, s.h, s.u1, (4, 4, 212, H - 8), labs=s.labs(v), cols=tuple(RE if q == s.m else c for q, c in (('l', BL), ('w', OR), ('h', GR))) if col else None, **k)
@@ -312,7 +311,8 @@ class More(K2):
     def ok(s): return len(set(s.F)) == len(s.F) and min(s.F) > 0 and max(s.F) <= s.n
     def ask(s, draw): return f'Circle the glass with {s.w1} water.'
     def full(s, draw): return f'{s.a}.'
-    def how(s): return [f'{s.NM[i]} is at line [[{f}]]' for i, f in enumerate(s.F)] + [f'So [[{s.win}]] has {s.w1} water']
+    def how(s): return ['Look at the water: find the top', 'Count the lines: ' + ', '.join(f'{s.NM[i]} [[{f}]]' for i, f in enumerate(s.F)), f'Compare: [[{s.win}]] has {s.w1} water']
+    def did(s): return svg(130, s.g(s.F, 130, True))
     def solve(s): return f'Count the lines: {", ".join(f"{s.NM[i]} is {f}" for i, f in enumerate(s.F[:-1]))}, {s.NM[len(s.F) - 1]} is [[{s.F[-1]}]]'
     def say(s): return f'I look at the water. {" ".join(f"{s.NM[i]} is at line {f}." for i, f in enumerate(s.F))} / I compare the lines.'
     def cv(s): return (['Fill the glasses with water.', 'Put them side by side.', 'Look at the top of the water.'], ['Put a finger on the top of the water in A.', 'Go across to the next glass.', 'Is the water up or down?'])
@@ -347,7 +347,7 @@ class HalfG(K2):
     def ok(s): return sum(f == s.n // 2 for f in s.F) == 1
     def ask(s, draw): return 'Circle the glass that is half full.'
     def full(s, draw): return f'{s.a}.'
-    def how(s): return [f'Count the spaces: [[{s.n}]]', f'Half of {s.n} is [[{s.n // 2}]]', f'So [[{s.win}]] is half full']
+    def how(s): return [f'Look at the glass: [[{s.n}]] spaces', f'Find the middle: half of {s.n} is [[{s.n // 2}]]', f'Look at the water: [[{s.win}]] is half full']
     def say(s): return f'The glass has {s.n} spaces. Half is {s.n // 2}. / I look for the water at line {s.n // 2}.'
     def cv(s): return (['Fill a glass with water.', 'Pour out half of the water.', 'Now the water is in the middle.'], ['Find the middle of the glass.', 'Draw a line there.', 'Is the water at your line?'])
     def tools(s): return [dict(k='partwhole', whole='?', parts=[s.n // 2, s.n // 2], answer=s.n), ex(f'{s.n // 2} + {s.n // 2}')]

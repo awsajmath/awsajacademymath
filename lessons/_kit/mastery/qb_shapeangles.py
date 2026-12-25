@@ -1,9 +1,9 @@
-"""Mastery Practice: angles where lines cross and inside shapes (6 lessons, Grade 5): vertically opposite angles, triangles, quadrilaterals, polygons.
+"""Mastery Practice: angles where lines cross and inside shapes (6 lessons, Grade 5): vertical angles, triangles, quadrilaterals, polygons.
 Every picture has its true angles. On each back page 2 pictures are given and 2 are drawn with a ruler and a protractor."""
 from qb_base import *
 from qb_angles import D, J, lst
-OP = 'Vertically opposite angles are equal'
-def prob(q, how, short, tools, say, cv, a, key, eq, s, done=0, plain='', ans=''): return mk(q, how, ans or short, short, tools, say, cv, a, key, (plain or a, under(re.sub(r'viewBox="0 0 220 150"', 'viewBox="0 0 220 150"', key), '{y:' + eq + '}')), s, done, True)
+OP = 'Vertical angles are equal'
+def prob(q, how, short, tools, say, cv, a, key, eq, s, done=0, plain='', ans='', did=''): return mk(q, how, ans or short, short, tools, say, cv, a, key, (plain or a, under(re.sub(r'viewBox="0 0 220 150"', 'viewBox="0 0 220 150"', key), '{y:' + eq + '}')), s, done, True, did=did)
 
 # ------------------------------------------------------------------ crossing lines
 class Cross:
@@ -15,17 +15,17 @@ class Cross:
     def one(s, draw=False, done=0):
         k, n = s.k, s.nm; a = s.pic([D(k), '', n, '']); key = s.pic([D(k), '', D(k), ''], [CS[0], None, WY, None])
         q = f'2 straight lines cross. One angle is {D(k)}. Draw the lines. Find the angle across from it,\u00a0{n}.' if draw else f'Find angle {n}.'
-        return prob(q, [f'{n} and {D(k)} are across from [[each other]]', f'They are vertically opposite, so they are [[equal]]', f'{n} = [[{D(k)}]]'], f'{n} = {D(k)}', [dict(k='turns', job='lines', ask='find', deg=k, rot=s.base % 60, name=n), dict(k='turns', job='across', ask='find', deg=k, rot=s.base % 60, name=n)],
-            (f'{n} is across from {D(k)}. / {OP}.', f'[{n} = {D(k)}].'), ([f'Cross 2 straws. Make {D(k)}.', 'Look across the point.', 'Trace the angle. Turn it a half turn. It fits.'], ['Draw 2 lines that cross.', f'Color {D(k)}.', 'Color the angle across the point.']), s.empty() if draw else a, key, f'{n} = {D(k)}', f'Vertically opposite: {D(k)} and {n}.', done, a, f'{n} = {D(k)}')
+        return prob(q, ['Follow the lines: they are [[straight]]', f'Look across: {n} is across from [[{D(k)}]]', f'They are equal: {n} = [[{D(k)}]]'], f'{n} = {D(k)}', [dict(k='turns', job='lines', ask='find', deg=k, rot=s.base % 60, name=n), dict(k='turns', job='across', ask='find', deg=k, rot=s.base % 60, name=n)],
+            (f'{n} is across from {D(k)}. / {OP}.', f'[{n} = {D(k)}].'), ([f'Cross 2 straws. Make {D(k)}.', 'Look across the point.', 'Trace the angle. Turn it a half turn. It fits.'], ['Draw 2 lines that cross.', f'Color {D(k)}.', 'Color the angle across the point.']), s.empty() if draw else a, key, f'{n} = {D(k)}', f'Vertical angles: {D(k)} and {n}.', done, a, f'{n} = {D(k)}')
     def three(s, draw=False, done=0):
         k, f = s.k, s.f; a = s.pic([D(k), 'a', 'b', 'c']); key = s.pic([D(k), D(f), D(k), D(f)], [CS[0], CS[1], WY, CS[1]]); sh = f'a = {D(f)}, b = {D(k)}, c = {D(f)}'
         q = f'2 straight lines cross. One angle is {D(k)}. Draw the lines. Mark the other angles a, b and c, in order. Find them.' if draw else 'Find a, b and c.'
-        return prob(q, [f'a is on a straight line with {D(k)}: 180 − {k} = [[{f}]]', f'b is across from {D(k)}. c is across from a', f'So [[w|{sh}]]'], sh, [dict(k='angle', deg=k), bar(180, [k, '?'])], (f'a is next to {D(k)}. / b is across from {D(k)}.', f'[{sh}].'),
-            ([f'Cross 2 straws. Make {D(k)}.', f'The angle next to it: 180 − {k}.', 'Each angle has a twin across the point.'], ['Draw 2 lines that cross.', 'Color the 2 equal angles blue.', 'Color the other 2 equal angles orange.']), s.empty() if draw else a, key, f'{k} + {f} = 180', f'Vertically opposite angles. Find a, b and c. {D(k)} abc', done, a, sh)
+        return prob(q, [f'Go next to it: a = 180 − {k} = [[{D(f)}]]', f'Go across: b = [[{D(k)}]]', f'Go across again: c = [[{D(f)}]]. So [[w|{sh}]]'], sh, [dict(k='angle', deg=k), bar(180, [k, '?'])], (f'a is next to {D(k)}. / b is across from {D(k)}.', f'[{sh}].'),
+            ([f'Cross 2 straws. Make {D(k)}.', f'The angle next to it: 180 − {k}.', 'Each angle has a twin across the point.'], ['Draw 2 lines that cross.', 'Color the 2 equal angles blue.', 'Color the other 2 equal angles orange.']), s.empty() if draw else a, key, f'{k} + {f} = 180', f'Vertical angles. Find a, b and c. {D(k)} abc', done, a, sh)
     def both(s, draw=False, done=0):
         k, f = s.k, s.f; a = s.pic(['a', 'b', 'a', '']); key = s.pic([D(k), D(f), D(k), ''], [CS[0], WY, CS[0], None]); sh = f'a = {D(k)}, b = {D(f)}'
         q = f'2 straight lines cross. 2 opposite angles add to {D(2 * k)}. Each one is\u00a0a. Draw the lines. Find a. Find the angle next to it,\u00a0b.' if draw else f'The 2 angles marked a add to {D(2 * k)}. Find a and b.'
-        return prob(q, [f'2 equal angles: {2 * k} ÷ 2 = [[{k}]]', f'b is on a straight line with a: 180 − {k} = [[{f}]]', f'So [[w|{sh}]]'], sh, [dict(k='angle', deg=k), share(2 * k, 2)], ('The 2 angles a are equal. / b is next to a.', f'[{sh}].'),
+        return prob(q, [f'Share by 2: a = {2 * k} ÷ 2 = [[{D(k)}]]', f'Go next to it: b = 180 − {k} = [[{D(f)}]]', f'Write both: [[w|{sh}]]'], sh, [dict(k='angle', deg=k), share(2 * k, 2)], ('The 2 angles a are equal. / b is next to a.', f'[{sh}].'),
             ([f'Fold a paper angle of {D(2 * k)} in half.', 'Each half is a.', f'Put a on a straight line. The rest is b.'], ['Color the 2 equal angles.', f'Share {D(2 * k)} in 2 parts.', 'Take 1 part away from 180.']), s.empty() if draw else a, key, f'180 − {k} = {f}', f'The 2 angles marked a add to {D(2 * k)}. Find a and b.', done, a, sh)
 def vertical(slug, r):
     seen = set()
@@ -36,7 +36,7 @@ def vertical(slug, r):
             seen.add(k); return Cross(k, r.randrange(0, 180, 12), n)
     e1, e2, e3 = Cross(50, 0), Cross(65, 0), Cross(70, 0); seen.update([50, 65, 70]); no = [None] * 4; G = [CS[0], None, CS[0], None]
     c1 = chart('Across the point', '{b:50°} and {y:a}. 2 straight lines cross.', [('Follow the lines', 'The 2 lines are {o:straight}. They cross at 1 point.', e1.pic(['', '', '', ''], H=140)), ('Look across', 'Start in {b:50°}. Go across the point. You are in {y:a}.', e1.pic(['50°', '', 'a', ''], [CS[0], None, WY, None], 140)),
-        ('They are equal', 'Vertically opposite angles are equal. {y:a = 50°} {g:✓}', e1.pic(['50°', '', '50°', ''], [CS[0], None, CS[0], None], 140))], 'Look <b>across</b>, not next to it. The angle next to 50° is 130°.', '“a is across from 50 degrees. a is 50 degrees.”')
+        ('They are equal', 'Vertical angles are equal. {y:a = 50°} {g:✓}', e1.pic(['50°', '', '50°', ''], [CS[0], None, CS[0], None], 140))], 'Look <b>across</b>, not next to it. The angle next to 50° is 130°.', '“a is across from 50 degrees. a is 50 degrees.”')
     c2 = chart('Find all 4 angles', '{b:65°} is known. Find {o:a}, {b:b} and {o:c}.', [('Go next to it', '{b:65°} and {o:a} make a straight line. 180 − 65 = {o:115°}.', e2.pic(['65°', 'a', '', ''], [CS[0], CS[1], None, None], 140)), ('Go across', '{b:b} is across from {b:65°}. They are equal.', e2.pic(['65°', '115°', '65°', ''], [CS[0], CS[1], CS[0], None], 140)),
         ('Go across again', '{o:c} is across from {o:a}. {y:c = 115°} {g:✓}', e2.pic(['65°', '115°', '65°', '115°'], [CS[0], CS[1], CS[0], CS[1]], 140))], 'a is <b>not</b> 65°. It is next to 65°, not across from it.', '“Next to it: add to 180. Across: equal.”')
     c3 = chart('2 equal angles', '{b:a} and {b:a} add to 140°. Find {b:a} and {y:b}.', [('Share by 2', 'The 2 angles {b:a} are equal. 140 ÷ 2 = {b:70°}.', e3.pic(['a', '', 'a', ''], [CS[0], None, CS[0], None], 140)), ('Go next to it', '{b:a} and {y:b} make a straight line. Take away from {r:180°}.', e3.pic(['70°', 'b', '', ''], [CS[0], WY, None, None], 140)),
@@ -46,7 +46,7 @@ def vertical(slug, r):
     return t, [new('w').one(), new().three(True)]
 
 # ------------------------------------------------------------------ triangles
-S180 = 'Angles in a triangle add to [[180°]]'
+S180 = 'Know the fact: the 3 angles add to [[180°]]'
 CT = lambda: (['Cut out a paper triangle.', 'Tear off the 3 corners.', 'Put them on a straight line. They make 180°.'], ['Color the known angles.', 'Add them.', 'Take away from 180.'])
 def base(P=((0, 0), (100, 0)), H=150, more=0):
     """1 side to start from, with a dot at each corner (more = the line goes on)"""
@@ -63,7 +63,7 @@ class Tri:
     def third(s, draw=False, done=0):
         k = s.ks; t = sum(k); x, n = s.x, s.nm; rt = 90 in k
         q = (f'A triangle has {"a right angle" if rt else "angles of " + D(k[0])} and {"an angle of " if rt else ""}{D([z for z in k if z != 90][0] if rt else k[1])}. Draw it. Find the last angle,\u00a0{n}.' if draw else f'Find angle {n}.')
-        return prob(q, [S180, (f'Known: 90 + {[z for z in k if z != 90][0]} = [[{t}]]' if rt else f'Known: {J(k)} = [[{t}]]'), f'{n} = 180 − {t} = [[{D(x)}]]'], D(x), [dict(k='angle', deg=x), bar(180, k + ['?'])], (f'I know {lst(map(D, k))}. / I take away from 180.', f'Angle {n} is [{D(x)}].'), CT(), base() if draw else s.pic(), s.pic(True, True), f'180 − {t} = {x}', f'A triangle has angles of {D(k[0])} and {D(k[1])}. Find the 3rd angle.', done, s.pic(), f'{n} = {D(x)}')
+        return prob(q, ['Read the corner: it is [[90°]]' if rt else S180, 'Add the known: ' + (f'90 + {[z for z in k if z != 90][0]}' if rt else J(k)) + f' = [[{t}]]', f'Take it away: {n} = 180 − {t} = [[{D(x)}]]'], D(x), [dict(k='angle', deg=x), bar(180, k + ['?'])], (f'I know {lst(map(D, k))}. / I take away from 180.', f'Angle {n} is [{D(x)}].'), CT(), base() if draw else s.pic(), s.pic(True, True), f'180 − {t} = {x}', f'A triangle has angles of {D(k[0])} and {D(k[1])}. Find the 3rd angle.', done, s.pic(), f'{n} = {D(x)}')
 def torn(a, H=140, cols=None, L=None): return fan(a, L or [D(q) for q in a], 0, H, cols or [CS[0], CS[1], WY], whole='180°')
 def chTri(name, T, ex, bad, say, first=None):
     k = T.ks; t = sum(k); o = [T.a[i] for i in range(3) if i != T.ask]; n = [f'{{b:{D(k[0])}}}', f'{{o:{D(k[1])}}}']
@@ -93,7 +93,7 @@ def times2(k, d, flip, draw=False, done=0, H=150, stage=3):
     sh = f'x = {D(x)}, y = {D(y)}'
     q = f'A triangle has {"an" if 80 <= k < 90 else "a"} {D(k)} angle. The other angles are x and y. y is 2 times x. Find x and y. Then draw the triangle.' if draw else 'y is 2 times x. Find x and y.'
     if stage < 3: return pic(True, stage == 2, H)
-    return prob(q, [f'x + y = 180 − {k} = [[{t}]]', f'3 equal parts: {t} ÷ 3 = [[{x}]]', f'So [[w|{sh}]]'], sh, [strips(k, t, x, y, sh), share(t, 3)], (f'x is 1 part. y is 2 parts. / {t} is 3 equal parts.', f'[{sh}].'), (['Make a train of 3 equal bars.', '1 bar is x. 2 bars are y.', f'Share {t} in 3.'], [f'Color {D(k)}.', f'Draw a bar for {t}. Cut it in 3.', '1 part is x. 2 parts are y.']), base() if draw else pic(), pic(True, True), f'{k} + {x} + {y} = 180', f'{t} ÷ 3 =', done, pic(), sh)
+    return prob(q, [f'Find what is left: 180 − {k} = [[{t}]]', f'Make equal parts: {t} ÷ 3 = [[{x}]]', f'Write both: [[w|{sh}]]'], sh, [strips(k, t, x, y, sh), share(t, 3)], (f'x is 1 part. y is 2 parts. / {t} is 3 equal parts.', f'[{sh}].'), (['Make a train of 3 equal bars.', '1 bar is x. 2 bars are y.', f'Share {t} in 3.'], [f'Color {D(k)}.', f'Draw a bar for {t}. Cut it in 3.', '1 part is x. 2 parts are y.']), base() if draw else pic(), pic(True, True), f'{k} + {x} + {y} = 180', f'{t} ÷ 3 =', done, pic(), sh)
 def triangles(slug, r):
     g, q = newtri(r), newtri(r, True); e, eq = Tri(60, 70, 2, 'a'), Tri(90, 35, 2, 'a')
     c1 = chTri('2 angles are known', e, '{b:60°}, {o:70°} and {y:a}', 'The angles of <b>every</b> triangle add to 180°. The size does not matter.', '“60 and 70 make 130. 180 take away 130 is 50.”')
@@ -106,7 +106,7 @@ def triangles(slug, r):
 
 # ------------------------------------------------------------------ a triangle with a line: 2 facts
 class Out:
-    """angles A (left, known) and B (right), the base goes on past B. way: line = the outside angle next to B is given; cross = the angle vertically opposite B is given"""
+    """angles A (left, known) and B (right), the base goes on past B. way: line = the outside angle next to B is given; cross = the vertical angle of B is given"""
     def __init__(s, A, B, way, flip=False): s.A, s.B, s.C, s.way, s.flip = A, B, 180 - A - B, way, flip
     def pic(s, col=False, ans=False, H=150, only=0, outc=True):
         A, B, C, n1 = s.A, s.B, s.C, 'b' if s.way == 'line' else 'a'; n2 = 'c' if s.way == 'line' else 'b'; o = 180 - B if s.way == 'line' else B; P = tri(A, B); fl = s.flip
@@ -121,8 +121,8 @@ class Out:
         return shape(P, L, H, Cc if col else None, sq=[i for i, q in enumerate([B, A, C] if fl else [A, B, C]) if q == 90 and (i == (1 if fl else 0))], extra=more)
     def prob(s, draw=False, done=0):
         A, B, C = s.A, s.B, s.C; line = s.way == 'line'; o = 180 - B if line else B; n1, n2 = ('b', 'c') if line else ('a', 'b'); sh = f'{n1} = {D(B)}, {n2} = {D(C)}'
-        q = (f'A triangle has angles {"of 90°" if A == 90 else D(A)}, {n1} and {n2}. ' + (f'{n1} is on a straight line with an angle of {D(o)}.' if line else f'{n1} is vertically opposite an angle of {D(o)}.') + f' Draw it. Find {n1} and {n2}.') if draw else f'Find {n1}. Then find {n2}.'
-        how = [f'{n1} is on a straight line: 180 − {o} = [[{B}]]' if line else f'{n1} is vertically opposite {D(o)}: {n1} = [[{D(B)}]]', f'In the triangle: {A} + {B} = [[{A + B}]]', f'{n2} = 180 − {A + B} = [[{D(C)}]]']
+        q = (f'A triangle has angles {"of 90°" if A == 90 else D(A)}, {n1} and {n2}. ' + (f'{n1} is on a straight line with an angle of {D(o)}.' if line else f'{n1} and an angle of {D(o)} are vertical angles.') + f' Draw it. Find {n1} and {n2}.') if draw else f'Find {n1}. Then find {n2}.'
+        how = [f'Use the line: {n1} = 180 − {o} = [[{D(B)}]]' if line else f'Look across: {n1} = [[{D(B)}]]', f'Use the triangle: {A} + {B} = [[{A + B}]]', f'Take it away: {n2} = 180 − {A + B} = [[{D(C)}]]']
         tools = [bar(180, [A, B, '?']), dict(k='angle', deg=C)] if line else [dict(k='angle', deg=o), dict(k='turns', job='lines', ask='find', deg=o, rot=20, name='a')]
         art0 = (lambda R: None) if False else base(more=.3)
         return prob(q, how, sh, tools, ((f'{n1} and {D(o)} make a straight line.' if line else f'{n1} is across from {D(o)}.') + ' / Then I use the triangle.', f'[{sh}].'), (['Draw the triangle on card. Cut it out.', f'Put a ruler on the line at {n1}.', 'Tear off the corners to check.'], [f'Color the angle outside: {D(o)}.', f'Write {n1} in the triangle.', 'Add the 2 angles. Take away from 180.']), art0 if draw else s.pic(), s.pic(True, True), f'{A} + {B} + {C} = 180', f'A triangle has angles of {D(A)} and {D(B)}. Find the 3rd angle.' if line else f'{D(A)} ba{D(o)}. Find {n1}. Then find {n2}.', done, s.pic(), sh)
@@ -136,7 +136,7 @@ def missing(slug, r):
     def ch(name, s, ex, one, two, bad, say): return chart(name, ex, [(one[0], one[1], s.pic(True, H=140)), ('Use the triangle', two, s.pic(True, 1, 140)), ('Take it away', f'180 − {s.A + s.B} = {s.C}. {{y:{"c" if s.way == "line" else "b"} = {D(s.C)}}} {{g:✓}}', s.pic(True, True, 140))], bad, say)
     e1, e2, e3 = Out(50, 65, 'line'), Out(60, 70, 'cross'), Out(90, 55, 'line'); seen.update([(50, 65), (60, 70), (90, 55)])
     t1 = ty('A straight line outside', ch('A straight line outside', e1, '{b:50°} inside, {o:115°} outside. Find {g:b} and {y:c}.', ('Use the line', '{g:b} and {o:115°} make a straight line. 180 − 115 = {g:65°}.'), 'Now we know {b:50°} and {g:65°}. 50 + 65 = 115.', 'The angle outside is <b>not</b> in the triangle. Find b first.', '“The line gives b. The triangle gives c.”'), [new('line').prob(done=1), new('line').prob()], [new('line').prob(), new('line').prob(), new('line', draw=True).prob(True), new('line', draw=True).prob(True)])
-    t2 = ty('Lines that cross', ch('Lines that cross', e2, '{b:60°} inside, {o:70°} outside. Find {g:a} and {y:b}.', ('Look across', '{g:a} is across from {o:70°}. Vertically opposite angles are equal. {g:a = 70°}'), 'Now we know {b:60°} and {g:70°}. 60 + 70 = 130.', 'Across the point: <b>equal</b>. Do not take away from 180 here.', '“a is across from 70, so a is 70. The triangle gives b.”'), [new('cross').prob(done=1), new('cross').prob()], [new('cross').prob(), new('cross').prob(), new('cross', draw=True).prob(True), new('cross', draw=True).prob(True)])
+    t2 = ty('Lines that cross', ch('Lines that cross', e2, '{b:60°} inside, {o:70°} outside. Find {g:a} and {y:b}.', ('Look across', '{g:a} is across from {o:70°}. Vertical angles are equal. {g:a = 70°}'), 'Now we know {b:60°} and {g:70°}. 60 + 70 = 130.', 'Across the point: <b>equal</b>. Do not take away from 180 here.', '“a is across from 70, so a is 70. The triangle gives b.”'), [new('cross').prob(done=1), new('cross').prob()], [new('cross').prob(), new('cross').prob(), new('cross', draw=True).prob(True), new('cross', draw=True).prob(True)])
     t3 = ty('A right triangle and a line', ch('A right triangle and a line', e3, 'a {b:square corner}, {o:125°} outside. Find {g:b} and {y:c}.', ('Use the line', '{g:b} and {o:125°} make a straight line. 180 − 125 = {g:55°}.'), 'The {b:square corner} is {b:90°}. 90 + 55 = 145.', 'The square corner is 90°. Add it, too.', '“The line gives b. The square corner is 90. The triangle gives c.”'), [new('line', 90).prob(done=1), new('line', 90).prob()], [new('line', 90).prob(), new('line', 90).prob(), new('line', 90, True).prob(True), new('line', 90, True).prob(True)])
     return [t1, t2, t3], [new('line').prob(), new('cross').prob()]
 
@@ -157,16 +157,16 @@ class Iso:
         b, t, o = s.b, s.t, s.o
         if s.give == 'top':
             sh = D(b); q = f'An isosceles triangle has a top angle of {D(t)}. Find a base angle,\u00a0a. Then draw the triangle.' if draw else 'The triangle is isosceles. Find angle a.'
-            how = [f'Take away the top: 180 − {t} = [[{180 - t}]]', f'2 equal angles: {180 - t} ÷ 2 = [[{b}]]', f'a = [[{D(b)}]]']; tools = [dict(k='column', op='÷', a=180 - t, b=2, layout='short'), share(180 - t, 2)]; eq = f'{t} + {b} + {b} = 180'; w = f'{180 - t} ÷ 2 ='; say = f'The 2 base angles are equal. / I share {180 - t}.'; ans = f'a = {D(b)}'
+            how = ['See equal angles: color the 2 base angles', f'Take away the top: 180 − {t} = [[{180 - t}]]', f'Share by 2: a = {180 - t} ÷ 2 = [[{D(b)}]]']; tools = [dict(k='column', op='÷', a=180 - t, b=2, layout='short'), share(180 - t, 2)]; eq = f'{t} + {b} + {b} = 180'; w = f'{180 - t} ÷ 2 ='; say = f'The 2 base angles are equal. / I share {180 - t}.'; ans = f'a = {D(b)}'
         elif s.give == 'base':
             sh = D(t); q = f'An isosceles triangle has 2 base angles of {D(b)}. Draw it. Find the top angle,\u00a0a.' if draw else 'The triangle is isosceles. Find angle a.'
-            how = [f'The 2 base angles are equal: {D(b)} and [[{D(b)}]]', f'Add: {b} + {b} = [[{2 * b}]]', f'a = 180 − {2 * b} = [[{D(t)}]]']; tools = [dict(k='angle', deg=b), bar(180, [b, b, '?'])]; eq = f'180 − {2 * b} = {t}'; w = f'Angles in a triangle. Both base angles are {D(b)}. Find the top angle.'; say = f'The other base angle is {D(b)}, too. / I add them.'; ans = f'a = {D(t)}'
+            how = [f'Find its twin: {D(b)} and [[{D(b)}]]', f'Add them: {b} + {b} = [[{2 * b}]]', f'Take it away: a = 180 − {2 * b} = [[{D(t)}]]']; tools = [dict(k='angle', deg=b), bar(180, [b, b, '?'])]; eq = f'180 − {2 * b} = {t}'; w = f'Angles in a triangle. Both base angles are {D(b)}. Find the top angle.'; say = f'The other base angle is {D(b)}, too. / I add them.'; ans = f'a = {D(t)}'
         else:
             sh = f'a = {D(b)}, b = {D(t)}'; q = f'An isosceles triangle has base angles a. One of them is on a straight line with an angle of {D(o)}. The top angle is b. Draw it. Find a and b.' if draw else 'The triangle is isosceles. Find a. Then find b.'
-            how = [f'a is on a straight line: 180 − {o} = [[{b}]]', f'The 2 base angles are equal: {b} + {b} = [[{2 * b}]]', f'180 − {2 * b} = {t}. So [[w|{sh}]]']; tools = [dict(k='angle', deg=b), bar(180, [b, b, '?'])]; eq = f'{b} + {b} + {t} = 180'; w = f'Angles in a triangle. Both base angles are {D(b)}. Find the top angle.'; say = 'The line gives a. / Both base angles are a.'; ans = sh
+            how = [f'Use the line: a = 180 − {o} = [[{D(b)}]]', f'Find its twin: {b} + {b} = [[{2 * b}]]', f'Take it away: b = 180 − {2 * b} = [[{D(t)}]]. So [[w|{sh}]]']; tools = [dict(k='angle', deg=b), bar(180, [b, b, '?'])]; eq = f'{b} + {b} + {t} = 180'; w = f'Angles in a triangle. Both base angles are {D(b)}. Find the top angle.'; say = 'The line gives a. / Both base angles are a.'; ans = sh
         cv = (['Fold a paper triangle in half.', 'The 2 base angles match. They are equal.', 'Tear off the corners. They make 180°.'], ['Mark the 2 equal sides.', 'Color the 2 equal angles.', 'Use 180 for all 3 angles.']); a0 = base(more=.3) if s.give == 'out' else base()
         if draw and s.give == 'out': a0 = svg(150, f'<g transform="translate(220 0) scale(-1 1)">{inner(a0)}</g>')
-        return prob(q, how, sh, tools, (say, f'[{ans}].'), cv, a0 if draw else s.pic(), s.pic(True, True), eq, w, done, s.pic(), ans)
+        return prob(q, how, sh, tools, (say, f'[{ans}].'), cv, a0 if draw else s.pic(), s.pic(True, True), eq, w, done, s.pic(), ans, s.pic(True) if s.give == 'top' else '')
 def special(slug, r):
     B = [b for b in range(36, 77) if b not in (45, 60, 70, 65, 72) and abs(180 - 3 * b) > 3]; r.shuffle(B); T0 = [0, 0, 180, 0, 20]
     N = lambda g, draw=False: Iso(B.pop(), g, 0 if draw or g == 'out' else r.choice(T0))
@@ -198,7 +198,7 @@ class Poly:
         k, x, n = sum(s.ks), s.x, s.nm; sk = s.n > 4; W = {4: 'quadrilateral', 5: 'pentagon', 6: 'hexagon', 7: 'heptagon'}[s.n]; rt = s.ks.count(90) if not sk else 0; o = [a for a in s.ks if a != 90]
         if draw: q = (f'A {W} has {rt} right angle{"s" if rt > 1 else ""} and {"an angle" if len(o) < 2 else "angles"} of {lst(map(D, o))}. Draw it. Find the last angle,\u00a0{n}.' if rt else f'A {W} has angles of {lst(map(D, s.ks))}. ' + ('Sketch it. Label the angles.' if sk else 'Draw it.') + f' Find the last angle,\u00a0{n}.')
         else: q = f'Find angle {n}.'
-        how = [f'Angles in a {W} add to [[{D(s.tot)}]]', f'Known: {J(s.ks)} = [[{k}]]', f'{n} = {s.tot} − {k} = [[{D(x)}]]']
+        how = [f'Find the sum: {s.n - 2} × 180 = [[{D(s.tot)}]]' if sk else 'Read the corners: each square corner is [[90°]]' if rt else f'Know the fact: the 4 angles add to [[{D(s.tot)}]]', f'Add the known: {J(s.ks)} = [[{k}]]', f'Take it away: {n} = {s.tot} − {k} = [[{D(x)}]]']
         tools = [bar(s.tot, s.ks + ['?']), dict(k='angle', deg=360)] if s.n == 4 else [bar(s.tot, [k, '?']), col('−', s.tot, k)]
         if draw and sk: tools = [bar(s.tot, s.ks + ['?']), s.sketch()]
         w = f'The whole angle is {D(s.tot)}. Known: {", ".join(map(D, s.ks))}. Find angle {n}.' if s.n == 4 or draw else f'{s.tot} − {k} ='
@@ -225,7 +225,7 @@ def para(k, d, flip, draw=False, done=0, H=150, stage=9):
     def pic(col=False, ans=0, H=150): return shape(turnP(P, d), [D(k), 'a' if ans < 1 else D(f), 'b' if ans < 2 else D(k), ''], H, [CS[0], CS[1] if ans < 2 else WY, None if ans < 2 else WY, None] if col else None, ticks=None)
     if stage < 3: return pic(True, stage, H)
     sh = f'a = {D(f)}, b = {D(k)}'; q = f'A parallelogram has an angle of {D(k)}. Draw it. Find the angle next to it,\u00a0a. Find the opposite angle,\u00a0b.' if draw else 'This is a parallelogram. Find a and b.'
-    return prob(q, [f'a is next to {D(k)}: 180 − {k} = [[{f}]]', f'b is opposite {D(k)}: b = [[{D(k)}]]', f'So [[w|{sh}]]'], sh, [bar(180, [k, '?']), col('−', 180, k)], ('Angles next to each other add to 180. / Opposite angles are equal.', f'[{sh}].'), (['Cut out 2 of the same paper parallelogram.', 'Turn one a half turn. It fits on the other.', 'So opposite angles are equal.'], [f'Color {D(k)}.', 'Color the opposite angle the same.', 'The angles next to it: take away from 180.']), base() if draw else pic(), pic(True, 2), f'{k} + {f} = 180', f'180 − {k} =', done, pic(), sh)
+    return prob(q, [f'Go next to it: a = 180 − {k} = [[{D(f)}]]', f'Go opposite: b = [[{D(k)}]]', f'Write both: [[w|{sh}]]'], sh, [bar(180, [k, '?']), col('−', 180, k)], ('Angles next to each other add to 180. / Opposite angles are equal.', f'[{sh}].'), (['Cut out 2 of the same paper parallelogram.', 'Turn one a half turn. It fits on the other.', 'So opposite angles are equal.'], [f'Color {D(k)}.', 'Color the opposite angle the same.', 'The angles next to it: take away from 180.']), base() if draw else pic(), pic(True, 2), f'{k} + {f} = 180', f'180 − {k} =', done, pic(), sh)
 def quads(slug, r):
     g, q = makepoly(r, 4), makepoly(r, 4, 2); q1 = makepoly(r, 4, 1)
     P4 = by_angles([80, 95, 115, 70], [100, 78]); e = Poly([80, 95, 115, 70], P4, 2, 'a'); er = Poly([90, 90, 65, 115], [(0, 0), (100, 0), (100, 90), (0, 90 - 100 / math.tan(math.radians(65)) * 1)], 3, 'a')
@@ -265,12 +265,12 @@ def plainpoly(P, H=150, A=True):
 def polysum(r, n, draw=False, done=0):
     P = lump(r, n) if not draw else reg(n); a, m = plainpoly(P); t = n - 2; T = t * 180; W = NAMES[n]
     q = f'Draw {an(W)}. It has {n} sides. Cut it into triangles from 1 corner. Find the sum of its angles.' if draw else f'This is {an(W)}. Draw lines from A to cut it into triangles. Find the sum of its angles.'
-    return prob(q, [f'Triangles: {n} − 2 = [[{t}]]', f'Each triangle has [[180°]]', f'Sum: {t} × 180 = [[{commas(T)}]]'], D(commas(T)), [col('×', 180, t), dict(k='barmodel', mode='equal', groups=t, each=180, total='?', answer=T)], (f'{W[0].upper() + W[1:]}: {n} sides, {t} triangles. / Each triangle is 180.', f'The sum is [{D(commas(T))}].'), ([f'Make {an(W)} with straws.', 'Put strings from 1 corner to the other corners.', 'Count the triangles.'], ['Start at 1 corner.', 'Draw a line to every other corner.', f'Count: {t} triangles.']), '' if draw else a, cutpic(P, start=m), f'{t} × 180 = {commas(T)}', f'180 × {t} =', done, a)
+    return prob(q, ['Cut into triangles: draw lines from 1 corner', f'Count the triangles: {n} − 2 = [[{t}]]', f'Times 180: {t} × 180 = [[{D(commas(T))}]]'], D(commas(T)), [col('×', 180, t), dict(k='barmodel', mode='equal', groups=t, each=180, total='?', answer=T)], (f'{W[0].upper() + W[1:]}: {n} sides, {t} triangles. / Each triangle is 180.', f'The sum is [{D(commas(T))}].'), ([f'Make {an(W)} with straws.', 'Put strings from 1 corner to the other corners.', 'Count the triangles.'], ['Start at 1 corner.', 'Draw a line to every other corner.', f'Count: {t} triangles.']), '' if draw else a, cutpic(P, start=m), f'{t} × 180 = {commas(T)}', f'180 × {t} =', done, a, did=cutpic(P, start=m))
 def polyone(r, n, draw=False, done=0):
     T = (n - 2) * 180; x = T // n; W = NAMES[n]; P = reg(n); a = shape(P, ['x'] + [''] * (n - 1), 150) if n < 11 else shape(P, None, 150); key = shape(P, [D(x)] + [''] * (n - 1), 150, [WY] + [None] * (n - 1), z=14)
     f = lambda R: (''.join(dotv((x_ * R, -y * R), 3) for x_, y in P), (lambda b: (b.add(*[(x_ * R, -y * R) for x_, y in P]), b)[1])(Box())); dots = svg(150, fit(f, 220, 150))
     q = f'Join the dots. Make a regular polygon with {n} sides. Find the size of 1 angle.' if draw else f'This is a regular {W}. Find angle x.'
-    return prob(q, [f'Triangles: {n} − 2 = [[{n - 2}]]', f'Sum: {n - 2} × 180 = [[{commas(T)}]]', f'{n} equal angles: {commas(T)} ÷ {n} = [[{D(x)}]]'], D(x), [share(T, n), col('÷', T, n)], (f'The {n} angles are equal. / I share {commas(T)} by {n}.', f'1 angle is [{D(x)}].'), (['Make the polygon with equal straws.', 'Cut it into triangles from 1 corner.', f'Share the sum by {n}.'], ['Count the sides.', 'Count the triangles.', f'Find the sum. Share it by {n}.']), dots if draw else a, key, f'{commas(T)} ÷ {n} = {x}', f'{commas(T)} ÷ {n} =', done, a if not draw else dots, f'x = {D(x)}' if not draw else D(x))
+    return prob(q, [f'Find the sum: {n - 2} × 180 = [[{D(commas(T))}]]', f'Look at the angles: [[{n}]] equal angles', f'Share the sum: {commas(T)} ÷ {n} = [[{D(x)}]]'], D(x), [share(T, n), col('÷', T, n)], (f'The {n} angles are equal. / I share {commas(T)} by {n}.', f'1 angle is [{D(x)}].'), (['Make the polygon with equal straws.', 'Cut it into triangles from 1 corner.', f'Share the sum by {n}.'], ['Count the sides.', 'Count the triangles.', f'Find the sum. Share it by {n}.']), dots if draw else a, key, f'{commas(T)} ÷ {n} = {x}', f'{commas(T)} ÷ {n} =', done, a if not draw else dots, f'x = {D(x)}' if not draw else D(x))
 def polygons(slug, r):
     c6 = reg(6); g5, g6 = makepoly(r, 5, 0, 5, 80, 140), makepoly(r, 6, 0, 5, 95, 150); E = Poly([110, 95, 120, 100, 115], by_angles([110, 95, 120, 100, 115], [100, 80, 84]), 2, 'a')
     c1 = chart('The sum of the angles', 'a {b:hexagon}: {b:6 sides}', [('Cut into triangles', 'Start at 1 corner. Draw a line to every other corner.', cutpic(c6, 140)), ('Count the triangles', 'There are 2 {r:fewer} triangles than sides. {b:6} − 2 = {o:4}.', boxed(['{b:6} sides − 2', '= {o:4} triangles'], 140, 24)), ('Times 180', 'Each triangle has 180°. {o:4} × 180 = {y:720°} {g:✓}', boxed(['{o:4} × 180', '{y:= 720°}'], 140, 28))], 'Draw every line from the <b>same</b> corner. The lines must not cross.', '“6 sides, 4 triangles. 4 times 180 is 720.”')
