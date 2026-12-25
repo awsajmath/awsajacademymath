@@ -130,7 +130,7 @@
     const isLast = (q, u) => u === q.units[q.units.length - 1];
     const exam = q => (q.exE ? h(Test, { key: 'x', req: true, title: 'Domain assessment: ' + q.name, date: fmt(q.exIso), note: 'Version B is the retake', forms: examF(q), attrs: { 'data-block-stop': q.c } }) : null);
     // after the domain assessment: the strand assessment again, to show growth (optional: Tim, 16 Dec)
-    const again = q => (q.exE ? [...new Set(q.units.map(u => (x.UN[u.id] || {}).strand_slug).filter(Boolean))].map(sl => { const f = strandF(sl).filter(z => z[1]); return f.length ? h(Test, { key: 'ag' + sl, title: 'Strand assessment again: ' + x.strandName(sl), date: 'after the domain assessment', note: 'to show growth', forms: [f[f.length - 1]], attrs: { 'data-strand-again': sl } }) : null; }) : null);
+    const again = q => (q.exE ? [...new Set(q.units.map(u => (x.UN[u.id] || {}).strand_slug).filter(Boolean))].map(sl => { const f = strandF(sl).filter(z => z[1]); return f.length ? h(Test, { key: 'ag' + sl, title: 'Strand assessment again: ' + x.strandName(sl), date: 'after the domain assessment', note: 'to show growth \u00b7 required for Intervention groups, before the domain assessment', forms: [f[f.length - 1]], attrs: { 'data-strand-again': sl } }) : null; }) : null);
     const blockName = c => { const q = B.find(z => z.c === c); return q ? q.code + ' ' + q.name : ''; };
     const inside = (q, id) => { const u = q.units.find(z => z.id === id);
       if (!u) return h('div', { className: 'pc-in' }, h(Head), lessons(q, q.others, 'other'), q.units.length ? null : [exam(q), again(q)]);
