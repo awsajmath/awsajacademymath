@@ -9,7 +9,7 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 | PK | 17 | 102 | 574 | 23 (4%) | 0 |
 | K | 11 | 66 | 424 | 166 (39%) | 0 |
 | G1 | 7 | 42 | 308 | 118 (38%) | 0 |
-| G2 | 10 | 60 | 354 | 164 (46%) | 0 |
+| G2 | 10 | 60 | 354 | 154 (43%) | 0 |
 | G3 | 11 | 66 | 524 | 169 (32%) | 0 |
 | G4 | 13 | 74 | 571 | 168 (29%) | 0 |
 | G5 | 13 | 70 | 438 | 109 (24%) | 0 |
@@ -1718,7 +1718,7 @@ Pre Part 1 (all pacings): grades PK, K; 2 questions; thin; gate 0 FAIL, 3 WARN.
 | Recognize a quarter | `G1_Recognise_a_quarter` | W13 | 1.G.A.3 | 5 (1.G.A.3; You Do 2; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Find a quarter | `G1_Find_a_quarter` | W13 | 1.G.A.3 | 6 (1.G.A.3; You Do 6; as in the lesson, no number to change) | 6 (You Do 7) |
 | Find the whole | `G1_Find_the_whole` | W13 | 1.G.A.3 | sampled | sampled |
-| Unit fractions | `G1_Unit_fractions` | W14 | 1.G.A.3, 3.NF.A.1 | sampled | 7 (You Do 4) |
+| Unit fractions | `G1_Unit_fractions` | W14 | 1.G.A.3, 3.NF.A.1 | sampled | 7 (You Do 1) |
 | Recognize three quarters | `G1_Recognise_three_quarters` | W14 | 1.G.A.3 | 8 (1.G.A.3; Exit ticket 2; as in the lesson, no number to change) | 8 (You Do 1) |
 
 ### Priority pacing
@@ -1731,7 +1731,7 @@ Pre Part 1 (all pacings): grades PK, K; 2 questions; thin; gate 0 FAIL, 3 WARN.
 | Find a half | `G1_Find_a_half` | W13 | 1.G.A.3 | 4 (1.OA.C.6; Exit ticket 2; as in the lesson, no number to change) | 4 (Exit ticket 2) |
 | Recognize a quarter | `G1_Recognise_a_quarter` | W13 | 1.G.A.3 | 5 (1.G.A.3; You Do 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Find a quarter | `G1_Find_a_quarter` | W13 | 1.G.A.3 | 6 (1.G.A.3; You Do 6; as in the lesson, no number to change) | 6 (You Do 7) |
-| Unit fractions | `G1_Unit_fractions` | W13 | 1.G.A.3, 3.NF.A.1 | 7 (1.G.A.3; You Do 4; as in the lesson, no number to change) | 7 (You Do 4) |
+| Unit fractions | `G1_Unit_fractions` | W13 | 1.G.A.3, 3.NF.A.1 | 7 (1.G.A.3; You Do 4; as in the lesson, no number to change) | 7 (You Do 1) |
 
 ### Essential pacing
 
@@ -1743,7 +1743,7 @@ Pre Part 1 (all pacings): grades PK, K; 2 questions; thin; gate 0 FAIL, 3 WARN.
 | Find a half | `G1_Find_a_half` | W13 | 1.G.A.3 | 4 (1.OA.C.6; Exit ticket 2; as in the lesson, no number to change) | 4 (Exit ticket 2) |
 | Recognize a quarter | `G1_Recognise_a_quarter` | W13 | 1.G.A.3 | 5 (1.G.A.3; You Do 6; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Find a quarter | `G1_Find_a_quarter` | W13 | 1.G.A.3 | 6 (1.G.A.3; You Do 6; as in the lesson, no number to change) | 6 (You Do 7) |
-| Unit fractions | `G1_Unit_fractions` | W14 | 1.G.A.3, 3.NF.A.1 | 7 (1.G.A.3; You Do 4; as in the lesson, no number to change) | 7 (You Do 4) |
+| Unit fractions | `G1_Unit_fractions` | W14 | 1.G.A.3, 3.NF.A.1 | 7 (1.G.A.3; You Do 4; as in the lesson, no number to change) | 7 (You Do 1) |
 
 ## G1.MD.2 Length and Height
 
@@ -1949,7 +1949,7 @@ Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 8 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 23 | 10 | 10 / 10 | 16 of 20 | W09 | 0 FAIL, 17 WARN |
+| Standard pacing | 23 | 10 | 10 / 10 | 15 of 20 | W09 | 0 FAIL, 17 WARN |
 | Priority pacing | 17 | 10 | 10 / 10 | 16 of 20 | W09 | 0 FAIL, 11 WARN |
 | Essential pacing | 15 | 10 | 10 / 10 | 16 of 20 | W09 | 0 FAIL, 9 WARN |
 
@@ -2072,9 +2072,9 @@ Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 8 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 15 | 8 | 8 / 8 | 6 of 16 | W16 | 0 FAIL, 17 WARN |
-| Priority pacing | 14 | 8 | 8 / 8 | 6 of 16 | W16 | 0 FAIL, 16 WARN |
-| Essential pacing | 12 | 8 | 8 / 8 | 6 of 16 | W16 | 0 FAIL, 14 WARN |
+| Standard pacing | 15 | 8 | 8 / 8 | 3 of 16 | W16 | 0 FAIL, 17 WARN |
+| Priority pacing | 14 | 8 | 8 / 8 | 3 of 16 | W16 | 0 FAIL, 16 WARN |
+| Essential pacing | 12 | 8 | 8 / 8 | 3 of 16 | W16 | 0 FAIL, 14 WARN |
 
 ### Standard pacing
 
@@ -2085,9 +2085,9 @@ Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 8 WARN.
 | Measure in millimeters | `G2_Measure_in_millimetres` | W12 | 2.MD.A.1 | sampled | sampled |
 | Measure in centimeters and millimeters | `G2_Measure_in_centimetres_and_millimetres` | W12 | 2.MD.A.1, 2.MD.A.2, 4.MD.A.1 | sampled | sampled |
 | Meters, centimeters and millimeters | `G2_Metres_centimetres_and_millimetres` | W13 | 2.MD.A.1, 4.MD.A.1 | sampled | sampled |
-| Compare lengths | `G2_Compare_lengths` | W13 | 2.MD.A.4 | 2 (2.MD.A.4; You Do 6; as in the lesson, no number to change) | 2 (You Do 6) |
+| Compare lengths | `G2_Compare_lengths` | W13 | 2.MD.A.4 | 2 (2.MD.A.4; You Do 6; as in the lesson, no number to change) | 2 (You Do 1) |
 | Add lengths | `G2_Add_lengths` | W13 | 2.MD.B.5 | 3 (2.MD.B.5; You Do 2; numbers changed) | 3 (You Do 2) |
-| Subtract lengths | `G2_Subtract_lengths` | W14 | 2.MD.B.5 | 4 (2.MD.B.5; You Do 2; numbers changed) | 4 (You Do 2) |
+| Subtract lengths | `G2_Subtract_lengths` | W14 | 2.MD.B.5 | 4 (2.MD.B.5; You Do 2; written for this assessment) | 4 (You Do 2) |
 | Measure and estimate in inches and feet | `G2_Measure_estimate_inches_feet` | W15 | 2.MD.A.3 | sampled | sampled |
 | Compare units: inches, feet, yards and centimeters | `G2_Compare_units_inches_feet_yards_cm` | W15 | 2.MD.A.2, 2.MD.A.3 | 5 (2.MD.A.2, 2.MD.A.3; You Do 1; as in the lesson, no number to change) | 5 (You Do 4) |
 | Measure lengths of a set of objects to the nearest whole unit | `G2_Measure_set_of_objects_nearest_unit` | W15 | 2.MD.D.9 | 6 (2.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
@@ -2104,9 +2104,9 @@ Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 8 WARN.
 | Measure in meters and centimeters | `G2_Measure_in_metres_and_centimetres` | W11 | 2.MD.A.1, 2.MD.A.2, 4.MD.A.1 | sampled | sampled |
 | Measure in millimeters | `G2_Measure_in_millimetres` | W11 | 2.MD.A.1 | sampled | sampled |
 | Measure in centimeters and millimeters | `G2_Measure_in_centimetres_and_millimetres` | W11 | 2.MD.A.1, 2.MD.A.2, 4.MD.A.1 | sampled | sampled |
-| Compare lengths | `G2_Compare_lengths` | W12 | 2.MD.A.4 | 2 (2.MD.A.4; You Do 6; as in the lesson, no number to change) | 2 (You Do 6) |
+| Compare lengths | `G2_Compare_lengths` | W12 | 2.MD.A.4 | 2 (2.MD.A.4; You Do 6; as in the lesson, no number to change) | 2 (You Do 1) |
 | Add lengths | `G2_Add_lengths` | W12 | 2.MD.B.5 | 3 (2.MD.B.5; You Do 2; numbers changed) | 3 (You Do 2) |
-| Subtract lengths | `G2_Subtract_lengths` | W13 | 2.MD.B.5 | 4 (2.MD.B.5; You Do 2; numbers changed) | 4 (You Do 2) |
+| Subtract lengths | `G2_Subtract_lengths` | W13 | 2.MD.B.5 | 4 (2.MD.B.5; You Do 2; written for this assessment) | 4 (You Do 2) |
 | Measure and estimate in inches and feet | `G2_Measure_estimate_inches_feet` | W13 | 2.MD.A.3 | sampled | sampled |
 | Compare units: inches, feet, yards and centimeters | `G2_Compare_units_inches_feet_yards_cm` | W14 | 2.MD.A.2, 2.MD.A.3 | 5 (2.MD.A.2, 2.MD.A.3; You Do 1; as in the lesson, no number to change) | 5 (You Do 4) |
 | Measure lengths of a set of objects to the nearest whole unit | `G2_Measure_set_of_objects_nearest_unit` | W14 | 2.MD.D.9 | 6 (2.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
@@ -2121,10 +2121,10 @@ Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 8 WARN.
 |---|---|---|---|---|---|
 | Add and subtract within 100 on a number line (jumps of tens and ones) | `G2_Add_and_subtract_on_a_number_line` | W10 | 2.MD.B.6, 2.NBT.B.5 | 1 (2.MD.B.6, 2.NBT.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2) |
 | Measure in meters and centimeters | `G2_Measure_in_metres_and_centimetres` | W11 | 2.MD.A.1, 2.MD.A.2, 4.MD.A.1 | sampled | sampled |
-| Compare lengths | `G2_Compare_lengths` | W12 | 2.MD.A.4 | 2 (2.MD.A.4; You Do 6; as in the lesson, no number to change) | 2 (You Do 6) |
+| Compare lengths | `G2_Compare_lengths` | W12 | 2.MD.A.4 | 2 (2.MD.A.4; You Do 6; as in the lesson, no number to change) | 2 (You Do 1) |
 | Add lengths | `G2_Add_lengths` | W12 | 2.MD.B.5 | 3 (2.MD.B.5; You Do 2; numbers changed) | 3 (You Do 2) |
 | Measure and estimate in inches and feet | `G2_Measure_estimate_inches_feet` | W13 | 2.MD.A.3 | sampled | sampled |
-| Subtract lengths | `G2_Subtract_lengths` | W13 | 2.MD.B.5 | 4 (2.MD.B.5; You Do 2; numbers changed) | 4 (You Do 2) |
+| Subtract lengths | `G2_Subtract_lengths` | W13 | 2.MD.B.5 | 4 (2.MD.B.5; You Do 2; written for this assessment) | 4 (You Do 2) |
 | Compare units: inches, feet, yards and centimeters | `G2_Compare_units_inches_feet_yards_cm` | W13 | 2.MD.A.2, 2.MD.A.3 | 5 (2.MD.A.2, 2.MD.A.3; You Do 1; as in the lesson, no number to change) | 5 (You Do 4) |
 | Measure lengths of a set of objects to the nearest whole unit | `G2_Measure_set_of_objects_nearest_unit` | W14 | 2.MD.D.9 | 6 (2.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 | Record the measurement data in a table | `G2_Record_measurement_data_in_a_table` | W14 | 2.MD.D.9 | sampled | sampled |

@@ -701,20 +701,20 @@
        ],
        "review": false,
        "ccss_label": "1.OA.C.6",
-       "prompt": "Half of a number is 6. Find the number.",
-       "form_prompt": "Half of a number is 6. Find the number.",
+       "prompt": "Half of a number is 8. Find the number.",
+       "form_prompt": "Half of a number is 8. Find the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "12",
+       "answer": "16",
        "accept": [
-        "12"
+        "16"
        ],
-       "paper_answer": "12",
-       "answer_full": "12",
+       "paper_answer": "16",
+       "answer_full": "16",
        "points": 1,
-       "help": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Half of a number is 8. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Half of a number is 8. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -728,7 +728,7 @@
         "problem": "Exit ticket 2",
         "helper": "numbar"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {
@@ -825,8 +825,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C. B has 1 part shaded, but the parts are not equal.",
+       "paper_answer": "B and C",
+       "answer_full": "B and C. A has 1 part shaded, but its parts are not equal.",
        "points": 1,
        "help": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -840,10 +840,10 @@
         "title": "Unit fractions",
         "url": "/lessons/g1-unit-fractions/",
         "week": "W14",
-        "problem": "You Do 4",
-        "helper": "labeled"
+        "problem": "You Do 1",
+        "helper": "kite2"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {
@@ -1480,20 +1480,20 @@
        ],
        "review": false,
        "ccss_label": "1.OA.C.6",
-       "prompt": "Half of a number is 6. Find the number.",
-       "form_prompt": "Half of a number is 6. Find the number.",
+       "prompt": "Half of a number is 8. Find the number.",
+       "form_prompt": "Half of a number is 8. Find the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "12",
+       "answer": "16",
        "accept": [
-        "12"
+        "16"
        ],
-       "paper_answer": "12",
-       "answer_full": "12",
+       "paper_answer": "16",
+       "answer_full": "16",
        "points": 1,
-       "help": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Half of a number is 8. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Half of a number is 8. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1507,7 +1507,7 @@
         "problem": "Exit ticket 2",
         "helper": "numbar"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {
@@ -1604,8 +1604,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C. B has 1 part shaded, but the parts are not equal.",
+       "paper_answer": "B and C",
+       "answer_full": "B and C. A has 1 part shaded, but its parts are not equal.",
        "points": 1,
        "help": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -1619,10 +1619,10 @@
         "title": "Unit fractions",
         "url": "/lessons/g1-unit-fractions/",
         "week": "W13",
-        "problem": "You Do 4",
-        "helper": "labeled"
+        "problem": "You Do 1",
+        "helper": "kite2"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       }
      ]
@@ -2221,20 +2221,20 @@
        ],
        "review": false,
        "ccss_label": "1.OA.C.6",
-       "prompt": "Half of a number is 6. Find the number.",
-       "form_prompt": "Half of a number is 6. Find the number.",
+       "prompt": "Half of a number is 8. Find the number.",
+       "form_prompt": "Half of a number is 8. Find the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "12",
+       "answer": "16",
        "accept": [
-        "12"
+        "16"
        ],
-       "paper_answer": "12",
-       "answer_full": "12",
+       "paper_answer": "16",
+       "answer_full": "16",
        "points": 1,
-       "help": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Half of a number is 8. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Half of a number is 8. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2248,7 +2248,7 @@
         "problem": "Exit ticket 2",
         "helper": "numbar"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {
@@ -2345,8 +2345,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C. B has 1 part shaded, but the parts are not equal.",
+       "paper_answer": "B and C",
+       "answer_full": "B and C. A has 1 part shaded, but its parts are not equal.",
        "points": 1,
        "help": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -2360,10 +2360,10 @@
         "title": "Unit fractions",
         "url": "/lessons/g1-unit-fractions/",
         "week": "W14",
-        "problem": "You Do 4",
-        "helper": "labeled"
+        "problem": "You Do 1",
+        "helper": "kite2"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       }
      ]

@@ -430,10 +430,10 @@
        "help": "Say: \"Subtract.\" Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "85 cm − 13 cm =",
+       "answer_line": "85 cm − 13 cm = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Subtract_lengths",
         "title": "Subtract lengths",
@@ -442,12 +442,8 @@
         "problem": "You Do 2",
         "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "23": "13",
-        "65": "85",
-        "42": "72"
-       }
+       "how": "written for this assessment",
+       "numbers_changed": {}
       },
       {
        "id": "G2_MD_1-standard-pre-5",
@@ -666,34 +662,35 @@
        ],
        "review": false,
        "ccss_label": "2.MD.A.4",
-       "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
-       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length ___ cm. Width ___ cm. Difference ___ cm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Measure the length and the width of a book in cm. Find the difference.",
+       "form_prompt": "Measure the length and the width of a book in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "Answers vary: length − width",
        "accept": [
-        "1"
+        "Answers vary: length − width",
+        "answers vary: length − width"
        ],
        "paper_answer": "Answers vary: length − width",
        "answer_full": "Answers vary: length − width",
        "points": 1,
-       "help": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Measure the length and the width of a book in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the length and the width of a book in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Length ___ cm Width ___ cm Difference ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
         "url": "/lessons/g2-compare-lengths/",
         "week": "W13",
-        "problem": "You Do 6",
+        "problem": "You Do 1",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {
@@ -705,16 +702,17 @@
        "review": false,
        "ccss_label": "2.MD.B.5",
        "prompt": "Complete the column addition. The lengths are in cm.",
-       "form_prompt": "Complete the column addition. The lengths are in cm. 78 + 15 = ___ Type the total.",
+       "form_prompt": "Complete the column addition. The lengths are in cm. 46 + 27 = ___ Type the total.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "93",
+       "answer": "73",
        "accept": [
-        "93"
+        "73",
+        "73 cm"
        ],
-       "paper_answer": "93 cm",
-       "answer_full": "93 cm",
+       "paper_answer": "73 cm",
+       "answer_full": "73 cm",
        "points": 1,
        "help": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -731,12 +729,8 @@
         "problem": "You Do 2",
         "helper": "colc"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "35": "15",
-        "48": "78",
-        "83": "93"
-       }
+       "how": "written for this assessment",
+       "numbers_changed": {}
       },
       {
        "id": "G2_MD_1-standard-post-4",
@@ -761,10 +755,10 @@
        "help": "Say: \"Subtract.\" Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "75 cm − 13 cm =",
+       "answer_line": "75 cm − 13 cm = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Subtract_lengths",
         "title": "Subtract lengths",
@@ -773,12 +767,8 @@
         "problem": "You Do 2",
         "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "23": "13",
-        "65": "75",
-        "42": "62"
-       }
+       "how": "written for this assessment",
+       "numbers_changed": {}
       },
       {
        "id": "G2_MD_1-standard-post-5",
@@ -1334,10 +1324,10 @@
        "help": "Say: \"Subtract.\" Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "85 cm − 13 cm =",
+       "answer_line": "85 cm − 13 cm = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Subtract_lengths",
         "title": "Subtract lengths",
@@ -1346,12 +1336,8 @@
         "problem": "You Do 2",
         "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "23": "13",
-        "65": "85",
-        "42": "72"
-       }
+       "how": "written for this assessment",
+       "numbers_changed": {}
       },
       {
        "id": "G2_MD_1-priority-pre-5",
@@ -1570,34 +1556,35 @@
        ],
        "review": false,
        "ccss_label": "2.MD.A.4",
-       "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
-       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length ___ cm. Width ___ cm. Difference ___ cm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Measure the length and the width of a book in cm. Find the difference.",
+       "form_prompt": "Measure the length and the width of a book in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "Answers vary: length − width",
        "accept": [
-        "1"
+        "Answers vary: length − width",
+        "answers vary: length − width"
        ],
        "paper_answer": "Answers vary: length − width",
        "answer_full": "Answers vary: length − width",
        "points": 1,
-       "help": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Measure the length and the width of a book in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the length and the width of a book in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Length ___ cm Width ___ cm Difference ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
         "url": "/lessons/g2-compare-lengths/",
         "week": "W12",
-        "problem": "You Do 6",
+        "problem": "You Do 1",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {
@@ -1609,16 +1596,17 @@
        "review": false,
        "ccss_label": "2.MD.B.5",
        "prompt": "Complete the column addition. The lengths are in cm.",
-       "form_prompt": "Complete the column addition. The lengths are in cm. 78 + 15 = ___ Type the total.",
+       "form_prompt": "Complete the column addition. The lengths are in cm. 46 + 27 = ___ Type the total.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "93",
+       "answer": "73",
        "accept": [
-        "93"
+        "73",
+        "73 cm"
        ],
-       "paper_answer": "93 cm",
-       "answer_full": "93 cm",
+       "paper_answer": "73 cm",
+       "answer_full": "73 cm",
        "points": 1,
        "help": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -1635,12 +1623,8 @@
         "problem": "You Do 2",
         "helper": "colc"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "35": "15",
-        "48": "78",
-        "83": "93"
-       }
+       "how": "written for this assessment",
+       "numbers_changed": {}
       },
       {
        "id": "G2_MD_1-priority-post-4",
@@ -1665,10 +1649,10 @@
        "help": "Say: \"Subtract.\" Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "75 cm − 13 cm =",
+       "answer_line": "75 cm − 13 cm = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Subtract_lengths",
         "title": "Subtract lengths",
@@ -1677,12 +1661,8 @@
         "problem": "You Do 2",
         "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "23": "13",
-        "65": "75",
-        "42": "62"
-       }
+       "how": "written for this assessment",
+       "numbers_changed": {}
       },
       {
        "id": "G2_MD_1-priority-post-5",
@@ -2206,10 +2186,10 @@
        "help": "Say: \"Subtract.\" Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "85 cm − 13 cm =",
+       "answer_line": "85 cm − 13 cm = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Subtract_lengths",
         "title": "Subtract lengths",
@@ -2218,12 +2198,8 @@
         "problem": "You Do 2",
         "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "23": "13",
-        "65": "85",
-        "42": "72"
-       }
+       "how": "written for this assessment",
+       "numbers_changed": {}
       },
       {
        "id": "G2_MD_1-essential-pre-5",
@@ -2442,34 +2418,35 @@
        ],
        "review": false,
        "ccss_label": "2.MD.A.4",
-       "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
-       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length ___ cm. Width ___ cm. Difference ___ cm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Measure the length and the width of a book in cm. Find the difference.",
+       "form_prompt": "Measure the length and the width of a book in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "Answers vary: length − width",
        "accept": [
-        "1"
+        "Answers vary: length − width",
+        "answers vary: length − width"
        ],
        "paper_answer": "Answers vary: length − width",
        "answer_full": "Answers vary: length − width",
        "points": 1,
-       "help": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Measure the length and the width of a book in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the length and the width of a book in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Length ___ cm Width ___ cm Difference ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
         "url": "/lessons/g2-compare-lengths/",
         "week": "W12",
-        "problem": "You Do 6",
+        "problem": "You Do 1",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {
@@ -2481,16 +2458,17 @@
        "review": false,
        "ccss_label": "2.MD.B.5",
        "prompt": "Complete the column addition. The lengths are in cm.",
-       "form_prompt": "Complete the column addition. The lengths are in cm. 78 + 15 = ___ Type the total.",
+       "form_prompt": "Complete the column addition. The lengths are in cm. 46 + 27 = ___ Type the total.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "93",
+       "answer": "73",
        "accept": [
-        "93"
+        "73",
+        "73 cm"
        ],
-       "paper_answer": "93 cm",
-       "answer_full": "93 cm",
+       "paper_answer": "73 cm",
+       "answer_full": "73 cm",
        "points": 1,
        "help": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -2507,12 +2485,8 @@
         "problem": "You Do 2",
         "helper": "colc"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "35": "15",
-        "48": "78",
-        "83": "93"
-       }
+       "how": "written for this assessment",
+       "numbers_changed": {}
       },
       {
        "id": "G2_MD_1-essential-post-4",
@@ -2537,10 +2511,10 @@
        "help": "Say: \"Subtract.\" Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "75 cm − 13 cm =",
+       "answer_line": "75 cm − 13 cm = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Subtract_lengths",
         "title": "Subtract lengths",
@@ -2549,12 +2523,8 @@
         "problem": "You Do 2",
         "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "23": "13",
-        "65": "75",
-        "42": "62"
-       }
+       "how": "written for this assessment",
+       "numbers_changed": {}
       },
       {
        "id": "G2_MD_1-essential-post-5",

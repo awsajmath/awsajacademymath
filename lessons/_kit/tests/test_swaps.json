@@ -9523,6 +9523,349 @@
 "how": "written for this assessment",
 "numbers_changed": {}
 }
+},
+"u26-g1-half": {
+"student": "<div data-q=\"youdo-3\" class=\"cell youdo full\"><div class=\"qh\"><span class=\"ccss qc\">1.OA.C.6</span><span class=\"num\">4</span><span class=\"prompt\">Half of a number is 8. Find the number.</span></div><div class=\"vis\"><svg data-wp=\"3\" xmlns=\"http://www.w3.org/2000/svg\" width=\"312\" height=\"126\" viewBox=\"0 -8 312 126\" style=\"max-height:none !important;max-width:none !important;width:397.474px;height:160.518px;margin-left:auto !important;margin-right:auto !important;min-height:32.3mm\"><rect x=\"6.0\" y=\"48\" width=\"150.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><text x=\"81.0\" y=\"90.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">8</text><rect x=\"156.0\" y=\"48\" width=\"150.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><path d=\"M8,42 Q8,28 22,28 L144.0,28 Q156.0,28 156.0,16 Q156.0,28 168.0,28 L290,28 Q304,28 304,42\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"156.0\" y=\"12\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#d62828\">?</text></svg></div><p class=\"ans big\" style=\"font-size:calc(13.33mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"16\" data-nd=\"2\" style=\"height:15.00mm;width:30.00mm;--dsq:15.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span></span></p></div>",
+"key": "<div data-q=\"youdo-3\" class=\"cell youdo full\"><div class=\"qh\"><span class=\"ccss qc\">1.OA.C.6</span><span class=\"num\">4</span><span class=\"prompt\">Half of a number is 8. Find the number.</span></div><div class=\"vis\"><svg data-wp=\"3\" xmlns=\"http://www.w3.org/2000/svg\" width=\"312\" height=\"126\" viewBox=\"0 -8 312 126\" style=\"max-height:none !important;max-width:none !important;width:397.474px;height:160.518px;margin-left:auto !important;margin-right:auto !important;min-height:32.3mm\"><rect x=\"6.0\" y=\"48\" width=\"150.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><text x=\"81.0\" y=\"90.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">8</text><rect x=\"156.0\" y=\"48\" width=\"150.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><path d=\"M8,42 Q8,28 22,28 L144.0,28 Q156.0,28 156.0,16 Q156.0,28 168.0,28 L290,28 Q304,28 304,42\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"156.0\" y=\"12\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#d62828\">?</text></svg></div><p class=\"ans big\" style=\"font-size:calc(13.33mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"16\" data-nd=\"2\" style=\"height:15.00mm;width:30.00mm;--dsq:15.00mm\"><span class=\"dc\"><span class=\"kd\">1</span></span><span class=\"dc\"><span class=\"kd\">6</span></span></span></span></p></div>",
+"item": {
+"id": "G1_G_2-standard-post-4",
+"n": 4,
+"ccss": [
+"1.OA.C.6"
+],
+"review": false,
+"ccss_label": "1.OA.C.6",
+"prompt": "Half of a number is 8. Find the number.",
+"form_prompt": "Half of a number is 8. Find the number.",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "16",
+"accept": [
+"16"
+],
+"paper_answer": "16",
+"answer_full": "16",
+"points": 1,
+"help": "Say: \"Half of a number is 8. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Half of a number is 8. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": null,
+"scoring": "auto",
+"picture": true,
+"image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-post-4.png",
+"source_lesson": {
+"id": "G1_Find_a_half",
+"title": "Find a half",
+"url": "/lessons/g1-find-a-half/",
+"week": "W13",
+"problem": "Exit ticket 2",
+"helper": "numbar"
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"u26-g2-add": {
+"student": "<div data-q=\"youdo-6\" class=\"cell youdo\"><div class=\"qh\"><span class=\"ccss qc\">2.NBT.B.7</span><span class=\"num\">7</span><span class=\"prompt\">Complete the column addition.</span></div><div class=\"vis\"><svg data-wp=\"7\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 229\" width=\"210\" height=\"229\" style=\"max-height:none !important;max-width:none !important;width:145.478px;height:158.640px;margin-left:auto !important;margin-right:auto !important;min-height:38.0mm\"><rect x=\"40\" y=\"3\" width=\"54\" height=\"30\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"67.0\" y=\"24\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">H</text><rect x=\"94\" y=\"3\" width=\"54\" height=\"30\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"121.0\" y=\"24\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">T</text><rect x=\"148\" y=\"3\" width=\"54\" height=\"30\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"175.0\" y=\"24\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">O</text><rect x=\"40\" y=\"33\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"94\" y=\"33\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"148\" y=\"33\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"40\" y=\"87\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"94\" y=\"87\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"148\" y=\"87\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"40\" y=\"141\" width=\"54\" height=\"84\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"94\" y=\"141\" width=\"54\" height=\"84\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"148\" y=\"141\" width=\"54\" height=\"84\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><text x=\"67.0\" y=\"73.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">3</text><text x=\"121.0\" y=\"73.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">5</text><text x=\"175.0\" y=\"73.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">2</text><text x=\"67.0\" y=\"127.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">4</text><text x=\"121.0\" y=\"127.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">6</text><text x=\"175.0\" y=\"127.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">3</text><text x=\"22.0\" y=\"126.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">+</text><line x1=\"34\" y1=\"141\" x2=\"206\" y2=\"141\" stroke=\"#222\" stroke-width=\"3\"/><rect x=\"48\" y=\"148\" width=\"38\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"102\" y=\"148\" width=\"38\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"156\" y=\"148\" width=\"38\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"34\" y1=\"225\" x2=\"206\" y2=\"225\" stroke=\"#222\" stroke-width=\"3\"/></svg></div></div>",
+"key": "<div data-q=\"youdo-6\" class=\"cell youdo kr\"><div class=\"qh\"><span class=\"ccss qc\">2.NBT.B.7</span><span class=\"num\">7</span><span class=\"prompt\">Complete the column addition.</span></div><div class=\"vis\"><svg data-wp=\"7\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 229\" width=\"210\" height=\"229\" style=\"max-height:none !important;max-width:none !important;width:117.669px;height:128.315px;margin-left:auto !important;margin-right:auto !important;min-height:38.0mm\"><rect x=\"40\" y=\"3\" width=\"54\" height=\"30\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"67.0\" y=\"24\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">H</text><rect x=\"94\" y=\"3\" width=\"54\" height=\"30\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"121.0\" y=\"24\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">T</text><rect x=\"148\" y=\"3\" width=\"54\" height=\"30\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"175.0\" y=\"24\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">O</text><rect x=\"40\" y=\"33\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"94\" y=\"33\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"148\" y=\"33\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"40\" y=\"87\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"94\" y=\"87\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"148\" y=\"87\" width=\"54\" height=\"54\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"40\" y=\"141\" width=\"54\" height=\"84\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"94\" y=\"141\" width=\"54\" height=\"84\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"148\" y=\"141\" width=\"54\" height=\"84\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><text x=\"67.0\" y=\"73.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">3</text><text x=\"121.0\" y=\"73.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">5</text><text x=\"175.0\" y=\"73.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">2</text><text x=\"67.0\" y=\"127.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">4</text><text x=\"121.0\" y=\"127.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">6</text><text x=\"175.0\" y=\"127.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">3</text><text x=\"22.0\" y=\"126.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">+</text><line x1=\"34\" y1=\"141\" x2=\"206\" y2=\"141\" stroke=\"#222\" stroke-width=\"3\"/><rect x=\"48\" y=\"148\" width=\"38\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"102\" y=\"148\" width=\"38\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"156\" y=\"148\" width=\"38\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"34\" y1=\"225\" x2=\"206\" y2=\"225\" stroke=\"#222\" stroke-width=\"3\"/></svg></div><div class=\"knote krow\">Answer: 815</div></div>",
+"item": {
+"id": "G2_NBT_2-standard-post-7",
+"n": 7,
+"ccss": [
+"2.NBT.B.7"
+],
+"review": false,
+"ccss_label": "2.NBT.B.7",
+"prompt": "Complete the column addition.",
+"form_prompt": "Complete the column addition. 352 + 463 = ___ Type the total.",
+"form": "rephrased",
+"kind": "number",
+"choices": [],
+"answer": "815",
+"accept": [
+"815"
+],
+"paper_answer": "815",
+"answer_full": "815",
+"points": 1,
+"help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": null,
+"scoring": "auto",
+"picture": true,
+"image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-standard-post-7.png",
+"source_lesson": {
+"id": "G2_Add_two_numbers_across_a_100",
+"title": "Add two numbers (across a 100)",
+"url": "/lessons/g2-add-two-numbers-across-a-100/",
+"week": "W07",
+"problem": "You Do 1",
+"helper": "colm"
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"u26-g2-len": {
+"student": "<div data-q=\"youdo-2\" class=\"cell youdo\"><div class=\"qh\"><span class=\"ccss qc\">2.MD.B.5</span><span class=\"num\">3</span><span class=\"prompt\">Complete the column addition. The lengths are in cm.</span></div><div class=\"vis\"><svg data-wp=\"2\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 236 239\" width=\"236\" height=\"239\" style=\"max-height:none !important;max-width:none !important;width:192.664px;height:195.113px;margin-left:auto !important;margin-right:auto !important;min-height:38.0mm\"><g transform=\"translate(12,0)\"><rect x=\"42\" y=\"3\" width=\"54\" height=\"32\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"69.0\" y=\"26\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">H</text><rect x=\"96\" y=\"3\" width=\"54\" height=\"32\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"123.0\" y=\"26\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">T</text><rect x=\"150\" y=\"3\" width=\"54\" height=\"32\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"177.0\" y=\"26\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">O</text><rect x=\"42\" y=\"35\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"35\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"150\" y=\"35\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"42\" y=\"91\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"91\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"150\" y=\"91\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"42\" y=\"147\" width=\"54\" height=\"88\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"147\" width=\"54\" height=\"88\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"150\" y=\"147\" width=\"54\" height=\"88\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><text x=\"123.0\" y=\"76.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">4</text><text x=\"177.0\" y=\"76.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">6</text><text x=\"123.0\" y=\"132.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">2</text><text x=\"177.0\" y=\"132.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">7</text><text x=\"23.0\" y=\"131.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">+</text><line x1=\"36\" y1=\"147\" x2=\"208\" y2=\"147\" stroke=\"#222\" stroke-width=\"3\"/><rect x=\"49\" y=\"154\" width=\"40\" height=\"42\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"103\" y=\"154\" width=\"40\" height=\"42\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"157\" y=\"154\" width=\"40\" height=\"42\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"36\" y1=\"235\" x2=\"208\" y2=\"235\" stroke=\"#222\" stroke-width=\"3\"/></g></svg></div></div>",
+"key": "<div data-q=\"youdo-2\" class=\"cell youdo\"><div class=\"qh\"><span class=\"ccss qc\">2.MD.B.5</span><span class=\"num\">3</span><span class=\"prompt\">Complete the column addition. The lengths are in cm.</span></div><div class=\"vis\"><svg data-wp=\"2\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 236 239\" width=\"236\" height=\"239\" style=\"max-height:none !important;max-width:none !important;width:182.172px;height:184.488px;margin-left:auto !important;margin-right:auto !important;min-height:38.0mm\"><g transform=\"translate(12,0)\"><rect x=\"42\" y=\"3\" width=\"54\" height=\"32\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"69.0\" y=\"26\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">H</text><rect x=\"96\" y=\"3\" width=\"54\" height=\"32\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"123.0\" y=\"26\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">T</text><rect x=\"150\" y=\"3\" width=\"54\" height=\"32\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"177.0\" y=\"26\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">O</text><rect x=\"42\" y=\"35\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"35\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"150\" y=\"35\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"42\" y=\"91\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"91\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"150\" y=\"91\" width=\"54\" height=\"56\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"42\" y=\"147\" width=\"54\" height=\"88\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"147\" width=\"54\" height=\"88\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><rect x=\"150\" y=\"147\" width=\"54\" height=\"88\" fill=\"#fefefe\" stroke=\"#9aa3ad\" stroke-width=\"1.2\"/><text x=\"123.0\" y=\"76.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">4</text><text x=\"177.0\" y=\"76.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">6</text><text x=\"123.0\" y=\"132.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">2</text><text x=\"177.0\" y=\"132.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">7</text><text x=\"23.0\" y=\"131.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">+</text><line x1=\"36\" y1=\"147\" x2=\"208\" y2=\"147\" stroke=\"#222\" stroke-width=\"3\"/><rect x=\"49\" y=\"154\" width=\"40\" height=\"42\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><rect x=\"103\" y=\"154\" width=\"40\" height=\"42\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><text x=\"123.0\" y=\"185.6\" font-family=\"Andika, sans-serif\" font-size=\"29.4\" font-weight=\"700\" fill=\"#c62828\" text-anchor=\"middle\">7</text><rect x=\"157\" y=\"154\" width=\"40\" height=\"42\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><text x=\"177.0\" y=\"185.6\" font-family=\"Andika, sans-serif\" font-size=\"29.4\" font-weight=\"700\" fill=\"#c62828\" text-anchor=\"middle\">3</text><line x1=\"36\" y1=\"235\" x2=\"208\" y2=\"235\" stroke=\"#222\" stroke-width=\"3\"/></g></svg></div></div>",
+"item": {
+"id": "G2_MD_1-standard-post-3",
+"n": 3,
+"ccss": [
+"2.MD.B.5"
+],
+"review": false,
+"ccss_label": "2.MD.B.5",
+"prompt": "Complete the column addition. The lengths are in cm.",
+"form_prompt": "Complete the column addition. The lengths are in cm. 46 + 27 = ___ Type the total.",
+"form": "rephrased",
+"kind": "number",
+"choices": [],
+"answer": "73",
+"accept": [
+"73",
+"73 cm"
+],
+"paper_answer": "73 cm",
+"answer_full": "73 cm",
+"points": 1,
+"help": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": null,
+"scoring": "auto",
+"picture": true,
+"image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-3.png",
+"source_lesson": {
+"id": "G2_Add_lengths",
+"title": "Add lengths",
+"url": "/lessons/g2-add-lengths/",
+"week": "W13",
+"problem": "You Do 2",
+"helper": "colc"
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"u26-g2-fewest": {
+"student": "<div data-q=\"youdo-1\" class=\"cell youdo\"><div class=\"qh\"><span class=\"ccss qc\">2.MD.D.10</span><span class=\"num\">2</span><span class=\"prompt\">Circle the pet with the fewest children.</span></div><div class=\"vis\"><svg data-wp=\"2\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 529 360\" width=\"529\" height=\"360\" style=\"max-height:none !important;max-width:none !important;width:310.929px;height:211.596px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:38.0mm\"><line x1=\"94\" y1=\"310.0\" x2=\"515\" y2=\"310.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"310.0\" x2=\"94\" y2=\"310.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"318.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">0</text><line x1=\"94\" y1=\"277.0\" x2=\"515\" y2=\"277.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"277.0\" x2=\"94\" y2=\"277.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"285.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">1</text><line x1=\"94\" y1=\"244.0\" x2=\"515\" y2=\"244.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"244.0\" x2=\"94\" y2=\"244.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"252.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">2</text><line x1=\"94\" y1=\"211.0\" x2=\"515\" y2=\"211.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"211.0\" x2=\"94\" y2=\"211.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"219.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">3</text><line x1=\"94\" y1=\"178.0\" x2=\"515\" y2=\"178.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"178.0\" x2=\"94\" y2=\"178.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"186.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">4</text><line x1=\"94\" y1=\"145.0\" x2=\"515\" y2=\"145.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"145.0\" x2=\"94\" y2=\"145.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"153.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">5</text><line x1=\"94\" y1=\"112.0\" x2=\"515\" y2=\"112.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"112.0\" x2=\"94\" y2=\"112.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"120.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">6</text><line x1=\"94\" y1=\"79.0\" x2=\"515\" y2=\"79.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"79.0\" x2=\"94\" y2=\"79.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"87.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">7</text><line x1=\"94\" y1=\"46.0\" x2=\"515\" y2=\"46.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"46.0\" x2=\"94\" y2=\"46.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"54.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">8</text><rect x=\"114.0\" y=\"178.0\" width=\"65.3\" height=\"132.0\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"146.6\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">cat</text><rect x=\"219.2\" y=\"46.0\" width=\"65.3\" height=\"264.0\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"251.9\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">dog</text><rect x=\"324.5\" y=\"277.0\" width=\"65.3\" height=\"33.0\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"357.1\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">fish</text><rect x=\"429.7\" y=\"211.0\" width=\"65.3\" height=\"99.0\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"462.4\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">bird</text><path d=\"M94,40 V310 H515\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.6\"/><text transform=\"translate(22,178) rotate(-90)\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">children</text><text x=\"264.5\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Class B pets</text></svg></div><p class=\"choices\"><span class=\"ch\">a) cat</span><span class=\"ch\">b) fish</span><span class=\"ch\">c) bird</span></p><div class=\"gapb\" style=\"height:12.565px\"></div></div>",
+"key": "<div data-q=\"youdo-1\" class=\"cell youdo\"><div class=\"qh\"><span class=\"ccss qc\">2.MD.D.10</span><span class=\"num\">2</span><span class=\"prompt\">Circle the pet with the fewest children.</span></div><div class=\"vis\"><svg data-wp=\"2\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 529 360\" width=\"529\" height=\"360\" style=\"max-height:none !important;max-width:none !important;width:310.929px;height:211.596px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:38.0mm\"><line x1=\"94\" y1=\"310.0\" x2=\"515\" y2=\"310.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"310.0\" x2=\"94\" y2=\"310.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"318.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">0</text><line x1=\"94\" y1=\"277.0\" x2=\"515\" y2=\"277.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"277.0\" x2=\"94\" y2=\"277.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"285.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">1</text><line x1=\"94\" y1=\"244.0\" x2=\"515\" y2=\"244.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"244.0\" x2=\"94\" y2=\"244.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"252.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">2</text><line x1=\"94\" y1=\"211.0\" x2=\"515\" y2=\"211.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"211.0\" x2=\"94\" y2=\"211.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"219.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">3</text><line x1=\"94\" y1=\"178.0\" x2=\"515\" y2=\"178.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"178.0\" x2=\"94\" y2=\"178.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"186.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">4</text><line x1=\"94\" y1=\"145.0\" x2=\"515\" y2=\"145.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"145.0\" x2=\"94\" y2=\"145.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"153.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">5</text><line x1=\"94\" y1=\"112.0\" x2=\"515\" y2=\"112.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"112.0\" x2=\"94\" y2=\"112.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"120.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">6</text><line x1=\"94\" y1=\"79.0\" x2=\"515\" y2=\"79.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"79.0\" x2=\"94\" y2=\"79.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"87.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">7</text><line x1=\"94\" y1=\"46.0\" x2=\"515\" y2=\"46.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"46.0\" x2=\"94\" y2=\"46.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"54.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">8</text><rect x=\"114.0\" y=\"178.0\" width=\"65.3\" height=\"132.0\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"146.6\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">cat</text><rect x=\"219.2\" y=\"46.0\" width=\"65.3\" height=\"264.0\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"251.9\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">dog</text><rect x=\"324.5\" y=\"277.0\" width=\"65.3\" height=\"33.0\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"357.1\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">fish</text><rect x=\"429.7\" y=\"211.0\" width=\"65.3\" height=\"99.0\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"462.4\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">bird</text><path d=\"M94,40 V310 H515\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.6\"/><text transform=\"translate(22,178) rotate(-90)\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">children</text><text x=\"264.5\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Class B pets</text></svg></div><p class=\"choices\"><span class=\"ch\">a) cat</span><span class=\"ch kc\">b) fish</span><span class=\"ch\">c) bird</span></p><div class=\"gapb\" style=\"height:11.232px\"></div></div>",
+"item": {
+"id": "G2_MD_5-standard-post-2",
+"n": 2,
+"ccss": [
+"2.MD.D.10"
+],
+"review": false,
+"ccss_label": "2.MD.D.10",
+"prompt": "Circle the pet with the fewest children.",
+"form_prompt": "Circle the pet with the fewest children.",
+"form": "as on paper",
+"kind": "choice",
+"choices": [
+"a) cat",
+"b) fish",
+"c) bird"
+],
+"answer": "b) fish",
+"accept": [
+"b) fish",
+"fish",
+"b"
+],
+"paper_answer": "b) fish",
+"answer_full": "b) fish (1)",
+"points": 1,
+"help": "Say: \"Circle the pet with the fewest children.\" Point to the picture. Read the choices: \"a) cat\", \"b) fish\", \"c) bird\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Circle the pet with the fewest children.\" Point to the picture. Read the choices: \"a) cat\", \"b) fish\", \"c) bird\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "a) cat b) fish c) bird",
+"scoring": "auto",
+"picture": true,
+"image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-2.png",
+"source_lesson": {
+"id": "G2_Interpret_bar_charts",
+"title": "Interpret bar charts",
+"url": "/lessons/g2-interpret-bar-charts/",
+"week": "W22",
+"problem": "You Do 2",
+"helper": "C4"
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"u26-g2-row": {
+"student": "<div data-q=\"youdo-6\" class=\"cell youdo full\"><div class=\"qh\"><span class=\"ccss qc\">Review · 1.OA.D.8</span><span class=\"num\">7</span><span class=\"prompt\">A row total is 14. One part is 8. Find the missing part.</span></div><p class=\"ans big\" style=\"font-size:12.59mm\"><span class=\"u nu\">14 − 8 = <span class=\"box dstrip\" data-an=\"6\" data-nd=\"1\" style=\"height:15.00mm;width:15.00mm;--dsq:15.00mm\"><span class=\"dc\"></span></span></span></p><div class=\"gapfill\"></div></div>",
+"key": "<div data-q=\"youdo-6\" class=\"cell youdo full\"><div class=\"qh\"><span class=\"ccss qc\">Review · 1.OA.D.8</span><span class=\"num\">7</span><span class=\"prompt\">A row total is 14. One part is 8. Find the missing part.</span></div><p class=\"ans big\" style=\"font-size:12.59mm\"><span class=\"u nu\">14 − 8 = <span class=\"box dstrip\" data-an=\"6\" data-nd=\"1\" style=\"height:15.00mm;width:15.00mm;--dsq:15.00mm\"><span class=\"dc\"><span class=\"kd\">6</span></span></span></span></p><div class=\"gapfill\"></div></div>",
+"item": {
+"id": "G2_MD_5-standard-post-7",
+"n": 7,
+"ccss": [
+"1.OA.D.8"
+],
+"review": true,
+"ccss_label": "Review · 1.OA.D.8",
+"prompt": "A row total is 14. One part is 8. Find the missing part.",
+"form_prompt": "A row total is 14. One part is 8. Find the missing part. 14 − 8 = ___",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "6",
+"accept": [
+"6"
+],
+"paper_answer": "6",
+"answer_full": "6",
+"points": 1,
+"help": "Say: \"A row total is 14. One part is 8. Find the missing part.\" Read the answer line: \"14 − 8 = blank\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"A row total is 14. One part is 8. Find the missing part.\" Read the answer line: \"14 − 8 = blank\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "14 − 8 = ___",
+"scoring": "auto",
+"picture": false,
+"image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-7.png",
+"source_lesson": {
+"id": "G2_Two_way_tables",
+"title": "Two-way tables",
+"url": "/lessons/g2-two-way-tables/",
+"week": "W23",
+"problem": "Exit ticket 2",
+"helper": ""
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"u26-g2-cats": {
+"student": "<div data-q=\"youdo-0\" class=\"cell youdo\"><div class=\"qh\"><span class=\"ccss qc\">2.MD.D.10</span><span class=\"num\">1</span><span class=\"prompt\">Find how many children have a cat.</span></div><div class=\"vis\"><svg data-wp=\"1\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 527 360\" width=\"527\" height=\"360\" style=\"max-height:none !important;max-width:none !important;width:310.929px;height:212.399px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:38.0mm\"><line x1=\"94\" y1=\"310.0\" x2=\"513\" y2=\"310.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"310.0\" x2=\"94\" y2=\"310.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"318.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">0</text><line x1=\"94\" y1=\"277.0\" x2=\"513\" y2=\"277.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"277.0\" x2=\"94\" y2=\"277.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"285.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">1</text><line x1=\"94\" y1=\"244.0\" x2=\"513\" y2=\"244.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"244.0\" x2=\"94\" y2=\"244.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"252.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">2</text><line x1=\"94\" y1=\"211.0\" x2=\"513\" y2=\"211.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"211.0\" x2=\"94\" y2=\"211.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"219.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">3</text><line x1=\"94\" y1=\"178.0\" x2=\"513\" y2=\"178.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"178.0\" x2=\"94\" y2=\"178.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"186.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">4</text><line x1=\"94\" y1=\"145.0\" x2=\"513\" y2=\"145.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"145.0\" x2=\"94\" y2=\"145.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"153.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">5</text><line x1=\"94\" y1=\"112.0\" x2=\"513\" y2=\"112.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"112.0\" x2=\"94\" y2=\"112.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"120.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">6</text><line x1=\"94\" y1=\"79.0\" x2=\"513\" y2=\"79.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"79.0\" x2=\"94\" y2=\"79.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"87.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">7</text><line x1=\"94\" y1=\"46.0\" x2=\"513\" y2=\"46.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"46.0\" x2=\"94\" y2=\"46.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"54.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">8</text><rect x=\"113.9\" y=\"178.0\" width=\"64.9\" height=\"132.0\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"146.4\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">cat</text><rect x=\"218.7\" y=\"46.0\" width=\"64.9\" height=\"264.0\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"251.1\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">dog</text><rect x=\"323.4\" y=\"277.0\" width=\"64.9\" height=\"33.0\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"355.9\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">fish</text><rect x=\"428.2\" y=\"211.0\" width=\"64.9\" height=\"99.0\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"460.6\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">bird</text><path d=\"M94,40 V310 H513\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.6\"/><text transform=\"translate(22,178) rotate(-90)\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">children</text><text x=\"263.5\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Class B pets</text></svg></div><p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u sw\"><span class=\"box dstrip\" data-an=\"4\" data-nd=\"1\" style=\"height:14.11mm;width:14.11mm;--dsq:14.11mm\"><span class=\"dc\"></span></span> children</span></p><div class=\"gapb\" style=\"height:33.725px\"></div></div>",
+"key": "<div data-q=\"youdo-0\" class=\"cell youdo\"><div class=\"qh\"><span class=\"ccss qc\">2.MD.D.10</span><span class=\"num\">1</span><span class=\"prompt\">Find how many children have a cat.</span></div><div class=\"vis\"><svg data-wp=\"1\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 527 360\" width=\"527\" height=\"360\" style=\"max-height:none !important;max-width:none !important;width:310.929px;height:212.399px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:38.0mm\"><line x1=\"94\" y1=\"310.0\" x2=\"513\" y2=\"310.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"310.0\" x2=\"94\" y2=\"310.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"318.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">0</text><line x1=\"94\" y1=\"277.0\" x2=\"513\" y2=\"277.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"277.0\" x2=\"94\" y2=\"277.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"285.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">1</text><line x1=\"94\" y1=\"244.0\" x2=\"513\" y2=\"244.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"244.0\" x2=\"94\" y2=\"244.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"252.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">2</text><line x1=\"94\" y1=\"211.0\" x2=\"513\" y2=\"211.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"211.0\" x2=\"94\" y2=\"211.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"219.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">3</text><line x1=\"94\" y1=\"178.0\" x2=\"513\" y2=\"178.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"178.0\" x2=\"94\" y2=\"178.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"186.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">4</text><line x1=\"94\" y1=\"145.0\" x2=\"513\" y2=\"145.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"145.0\" x2=\"94\" y2=\"145.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"153.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">5</text><line x1=\"94\" y1=\"112.0\" x2=\"513\" y2=\"112.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"112.0\" x2=\"94\" y2=\"112.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"120.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">6</text><line x1=\"94\" y1=\"79.0\" x2=\"513\" y2=\"79.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"79.0\" x2=\"94\" y2=\"79.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"87.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">7</text><line x1=\"94\" y1=\"46.0\" x2=\"513\" y2=\"46.0\" stroke=\"#c9d1da\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"46.0\" x2=\"94\" y2=\"46.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"82.0\" y=\"54.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">8</text><rect x=\"113.9\" y=\"178.0\" width=\"64.9\" height=\"132.0\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"146.4\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">cat</text><rect x=\"218.7\" y=\"46.0\" width=\"64.9\" height=\"264.0\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"251.1\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">dog</text><rect x=\"323.4\" y=\"277.0\" width=\"64.9\" height=\"33.0\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"355.9\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">fish</text><rect x=\"428.2\" y=\"211.0\" width=\"64.9\" height=\"99.0\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"460.6\" y=\"342.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">bird</text><path d=\"M94,40 V310 H513\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.6\"/><text transform=\"translate(22,178) rotate(-90)\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">children</text><text x=\"263.5\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Class B pets</text></svg></div><p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u sw\"><span class=\"box dstrip\" data-an=\"4\" data-nd=\"1\" style=\"height:14.11mm;width:14.11mm;--dsq:14.11mm\"><span class=\"dc\"><span class=\"kd\">4</span></span></span> children</span></p><div class=\"gapb\" style=\"height:33.725px\"></div></div>",
+"item": {
+"id": "G2_MD_5-priority-post-1",
+"n": 1,
+"ccss": [
+"2.MD.D.10"
+],
+"review": false,
+"ccss_label": "2.MD.D.10",
+"prompt": "Find how many children have a cat.",
+"form_prompt": "Find how many children have a cat. ___ children",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "4",
+"accept": [
+"4"
+],
+"paper_answer": "4",
+"answer_full": "4",
+"points": 1,
+"help": "Say: \"Find how many children have a cat.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Find how many children have a cat.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "___ children",
+"scoring": "auto",
+"picture": true,
+"image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-1.png",
+"source_lesson": {
+"id": "G2_Interpret_bar_charts",
+"title": "Interpret bar charts",
+"url": "/lessons/g2-interpret-bar-charts/",
+"week": "W22",
+"problem": "You Do 1",
+"helper": "C4"
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"u26-g2-cm-box-75": {
+"student": "<div data-q=\"youdo-3\" class=\"cell youdo full\"><div class=\"qh\"><span class=\"ccss qc\">2.MD.B.5</span><span class=\"num\">4</span><span class=\"prompt\">Subtract.</span></div><p class=\"ans big\" style=\"font-size:12.59mm\"><span class=\"u nu\">75 cm − 13 cm = <span class=\"box dstrip\" data-an=\"62\" data-nd=\"2\" style=\"height:15.00mm;width:30.00mm;--dsq:15.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span> cm</span></p><div class=\"gapfill\"></div></div>",
+"key": "<div data-q=\"youdo-3\" class=\"cell youdo full kr\"><div class=\"qh\"><span class=\"ccss qc\">2.MD.B.5</span><span class=\"num\">4</span><span class=\"prompt\">Subtract.</span></div><p class=\"ans big\" style=\"font-size:12.59mm\"><span class=\"u nu\">75 cm − 13 cm = <span class=\"box dstrip\" data-an=\"62\" data-nd=\"2\" style=\"height:15.00mm;width:30.00mm;--dsq:15.00mm\"><span class=\"dc\"><span class=\"kd\">6</span></span><span class=\"dc\"><span class=\"kd\">2</span></span></span> cm</span></p><div class=\"gapfill\"></div></div>",
+"item": {
+"id": "G2_MD_1-standard-post-4",
+"n": 4,
+"ccss": [
+"2.MD.B.5"
+],
+"review": false,
+"ccss_label": "2.MD.B.5",
+"prompt": "Subtract.",
+"form_prompt": "Subtract. 75 cm − 13 cm = ___ cm",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "62",
+"accept": [
+"62"
+],
+"paper_answer": "62 cm",
+"answer_full": "62 cm",
+"points": 1,
+"help": "Say: \"Subtract.\" Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Subtract.\" Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "75 cm − 13 cm = ___ cm",
+"scoring": "auto",
+"picture": false,
+"image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-4.png",
+"source_lesson": {
+"id": "G2_Subtract_lengths",
+"title": "Subtract lengths",
+"url": "/lessons/g2-subtract-lengths/",
+"week": "W14",
+"problem": "You Do 2",
+"helper": ""
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"u26-g2-cm-box-85": {
+"student": "<div data-q=\"youdo-15\" class=\"cell youdo full\"><div class=\"qh\"><span class=\"ccss qc\">2.MD.B.5</span><span class=\"num\">16</span><span class=\"prompt\">Subtract.</span></div><p class=\"ans big\" style=\"font-size:12.59mm\"><span class=\"u nu\">85 cm − 13 cm = <span class=\"box dstrip\" data-an=\"72\" data-nd=\"2\" style=\"height:15.00mm;width:30.00mm;--dsq:15.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span> cm</span></p><div class=\"gapfill\"></div></div>",
+"key": "<div data-q=\"youdo-15\" class=\"cell youdo full kr\"><div class=\"qh\"><span class=\"ccss qc\">2.MD.B.5</span><span class=\"num\">16</span><span class=\"prompt\">Subtract.</span></div><p class=\"ans big\" style=\"font-size:12.59mm\"><span class=\"u nu\">85 cm − 13 cm = <span class=\"box dstrip\" data-an=\"72\" data-nd=\"2\" style=\"height:15.00mm;width:30.00mm;--dsq:15.00mm\"><span class=\"dc\"><span class=\"kd\">7</span></span><span class=\"dc\"><span class=\"kd\">2</span></span></span> cm</span></p><div class=\"gapfill\"></div></div>",
+"item": {
+"id": "G2_MD_1-standard-pre-4",
+"n": 4,
+"ccss": [
+"2.MD.B.5"
+],
+"review": false,
+"ccss_label": "2.MD.B.5",
+"prompt": "Subtract.",
+"form_prompt": "Subtract. 85 cm − 13 cm = ___ cm",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "72",
+"accept": [
+"72"
+],
+"paper_answer": "72 cm",
+"answer_full": "72 cm",
+"points": 1,
+"help": "Say: \"Subtract.\" Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Subtract.\" Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "85 cm − 13 cm = ___ cm",
+"scoring": "auto",
+"picture": false,
+"image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-4.png",
+"source_lesson": {
+"id": "G2_Subtract_lengths",
+"title": "Subtract lengths",
+"url": "/lessons/g2-subtract-lengths/",
+"week": "W14",
+"problem": "You Do 2",
+"helper": ""
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
 }
 },
 "places": [
@@ -20078,6 +20421,490 @@
 "E"
 ],
 "old": "the same question as on Version A (25 Dec)",
+"refit": true
+},
+{
+"dir": "g1-fractions",
+"form": "standard-post",
+"n": "4",
+"was": "69e85e0729e6",
+"q": "u26-g1-half",
+"at": "4",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W13",
+"pacings": [
+"S"
+],
+"old": "the same question as on Version A (26 Dec)",
+"refit": true
+},
+{
+"dir": "g1-fractions",
+"form": "priority-post",
+"n": "4",
+"was": "69e85e0729e6",
+"q": "u26-g1-half",
+"at": "4",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W13",
+"pacings": [
+"P"
+],
+"old": "the same question as on Version A (26 Dec)",
+"refit": true
+},
+{
+"dir": "g1-fractions",
+"form": "essential-post",
+"n": "4",
+"was": "69e85e0729e6",
+"q": "u26-g1-half",
+"at": "4",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W13",
+"pacings": [
+"E"
+],
+"old": "the same question as on Version A (26 Dec)",
+"refit": true
+},
+{
+"dir": "g1-fractions",
+"form": "priority-post",
+"n": "7",
+"was": "d7fb76073a6f",
+"q": "b45-g1-parts",
+"at": "7",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W13",
+"pacings": [
+"P"
+],
+"old": "the same question as on Version A (26 Dec)",
+"refit": true
+},
+{
+"dir": "g1-fractions",
+"form": "essential-post",
+"n": "7",
+"was": "d7fb76073a6f",
+"q": "b45-g1-parts",
+"at": "7",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W14",
+"pacings": [
+"E"
+],
+"old": "the same question as on Version A (26 Dec)",
+"refit": true
+},
+{
+"dir": "g1-fractions",
+"form": "standard-post",
+"n": "7",
+"was": "d7fb76073a6f",
+"q": "b45-g1-parts",
+"at": "7",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W14",
+"pacings": [
+"S"
+],
+"old": "the same question as on Version A (26 Dec)",
+"refit": true
+},
+{
+"dir": "g2-addition-and-subtraction",
+"form": "standard-post",
+"n": "7",
+"was": "586242977ef9",
+"q": "u26-g2-add",
+"at": "7",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W07",
+"pacings": [
+"S"
+],
+"old": "the same question as on Version A (26 Dec)",
+"refit": true
+},
+{
+"dir": "g2-length-and-perimeter",
+"form": "standard-post",
+"n": "2",
+"was": "4254485bd46b",
+"q": "b45-g2-book",
+"at": "2",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W13",
+"pacings": [
+"S"
+],
+"old": "the same question as on Version A (26 Dec)",
+"refit": true
+},
+{
+"dir": "g2-length-and-perimeter",
+"form": "priority-post",
+"n": "2",
+"was": "4254485bd46b",
+"q": "b45-g2-book",
+"at": "2",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W12",
+"pacings": [
+"P"
+],
+"old": "the same question as on Version A (26 Dec)",
+"refit": true
+},
+{
+"dir": "g2-length-and-perimeter",
+"form": "essential-post",
+"n": "2",
+"was": "4254485bd46b",
+"q": "b45-g2-book",
+"at": "2",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W12",
+"pacings": [
+"E"
+],
+"old": "the same question as on Version A (26 Dec)",
+"refit": true
+},
+{
+"dir": "g2-length-and-perimeter",
+"form": "standard-post",
+"n": "3",
+"was": "3293b46343ed",
+"q": "u26-g2-len",
+"at": "3",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W13",
+"pacings": [
+"S"
+],
+"old": "the same question as on Version A (26 Dec)",
+"refit": true
+},
+{
+"dir": "g2-length-and-perimeter",
+"form": "priority-post",
+"n": "3",
+"was": "3293b46343ed",
+"q": "u26-g2-len",
+"at": "3",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W12",
+"pacings": [
+"P"
+],
+"old": "the same question as on Version A (26 Dec)",
+"refit": true
+},
+{
+"dir": "g2-length-and-perimeter",
+"form": "essential-post",
+"n": "3",
+"was": "3293b46343ed",
+"q": "u26-g2-len",
+"at": "3",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W12",
+"pacings": [
+"E"
+],
+"old": "the same question as on Version A (26 Dec)",
+"refit": true
+},
+{
+"dir": "g2-statistics",
+"form": "standard-post",
+"n": "2",
+"was": "3eb1e48d863d",
+"q": "u26-g2-fewest",
+"at": "2",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W22",
+"pacings": [
+"S"
+],
+"old": "the same question as on Version A (26 Dec)",
+"refit": true
+},
+{
+"dir": "g2-statistics",
+"form": "standard-post",
+"n": "7",
+"was": "214304a5f8cb",
+"q": "u26-g2-row",
+"at": "7",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W23",
+"pacings": [
+"S"
+],
+"old": "the same question as on Version A (26 Dec)",
+"refit": true
+},
+{
+"dir": "g2-statistics",
+"form": "priority-post",
+"n": "1",
+"was": "935365d5a092",
+"q": "u26-g2-cats",
+"at": "1",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W22",
+"pacings": [
+"P"
+],
+"old": "the same question as on Version A (26 Dec)",
+"refit": true
+},
+{
+"dir": "g2-length-and-perimeter",
+"form": "standard-post",
+"n": "4",
+"was": "876443ed0e91",
+"q": "u26-g2-cm-box-75",
+"at": "4",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W14",
+"pacings": [
+"S"
+],
+"old": "no answer box (26 Dec)",
+"refit": true
+},
+{
+"dir": "g2-length-and-perimeter",
+"form": "priority-post",
+"n": "4",
+"was": "876443ed0e91",
+"q": "u26-g2-cm-box-75",
+"at": "4",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W13",
+"pacings": [
+"P"
+],
+"old": "no answer box (26 Dec)",
+"refit": true
+},
+{
+"dir": "g2-length-and-perimeter",
+"form": "essential-post",
+"n": "4",
+"was": "876443ed0e91",
+"q": "u26-g2-cm-box-75",
+"at": "4",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W13",
+"pacings": [
+"E"
+],
+"old": "no answer box (26 Dec)",
+"refit": true
+},
+{
+"dir": "g2-length-and-perimeter",
+"form": "standard-pre",
+"n": "16",
+"was": "0cbe2b3980b3",
+"q": "u26-g2-cm-box-85",
+"at": "16",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W14",
+"pacings": [
+"S"
+],
+"old": "no answer box (26 Dec)",
+"refit": true
+},
+{
+"dir": "g2-length-and-perimeter",
+"form": "priority-pre",
+"n": "16",
+"was": "0cbe2b3980b3",
+"q": "u26-g2-cm-box-85",
+"at": "16",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W13",
+"pacings": [
+"P"
+],
+"old": "no answer box (26 Dec)",
+"refit": true
+},
+{
+"dir": "g2-length-and-perimeter",
+"form": "essential-pre",
+"n": "16",
+"was": "0cbe2b3980b3",
+"q": "u26-g2-cm-box-85",
+"at": "16",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W13",
+"pacings": [
+"E"
+],
+"old": "no answer box (26 Dec)",
 "refit": true
 }
 ]
