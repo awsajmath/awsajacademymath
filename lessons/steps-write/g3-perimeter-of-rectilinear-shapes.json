@@ -433,6 +433,7 @@
   }
  },
  "youdo-7": {
+  "mid": {"3": ["16", null], "4": ["16", "14"]},
   "goal": "We decide: which shape has the greater perimeter?",
   "steps": [
    "A: 4 + 4 = 8.",

@@ -35934,7 +35934,11 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   // the nearest picture by its words alone, and then a later one (never the last, it has the answer) when that is the one about B
   function ghNear(W, S) {
     const old = ghPath(W, S), now = ghPath(W, S, true), m = S.length; let top = 0;
-    return old.map((o, i) => { const n = now[i]; return (top = Math.max(top, i < W.length - 1 && n > o && n < m - 1 && (top > o || (ghNames(W[i]).size && ghNames(S[n]).size)) ? n : o)); });
+    return old.map((o, i) => {
+      const n = now[i], w = ghNames(W[i]), last = i === W.length - 1, on = Math.max(top, !last && n > o && n < m - 1 && (top > o || (w.size && ghNames(S[n]).size)) ? n : o);
+      const fits = j => { const at = [...ghNames(S[j])]; return at.some(x => w.has(x)) ? (at.length === w.size && at.every(x => w.has(x)) ? 2 : 1) : 0; };
+      return (top = !last && on > o && w.size && fits(o) > fits(on) ? o : on);   // the words go back to A after B: so does the picture
+    });
   }
   function ghPath(W, S, names) {   // W written steps, S See it steps -> the S number for each W
     const bag = x => new Set((String(x).replace(/^([A-Z][a-z]|A (?!has|is)|I )/, s => s.toLowerCase()).replace(/(\d),(?=\d{3})/g, '$1').match(/\d+(?:[.\/]\d+)?|\b[A-Z]\b|[A-Za-z]{3,}/g) || []).map(w => w.length > 1 ? w.toLowerCase() : w).filter(w => !/^(the|and|for|now|look|write|with|its|are|has|have|this|that|then|one|two|can|you|first|next|same|from)$/.test(w))), wt = w => /[\dA-Z]/.test(w) ? 2 : 1;

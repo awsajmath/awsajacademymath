@@ -203,6 +203,7 @@
   }
  },
  "wedo-3": {
+  "mid": {"1": ["5"], "2": ["50"]},
   "goal": "We decide: are 5 coins always more money than 2 coins?",
   "steps": [
    "A has 5 coins. Add their values: 5 dh.",

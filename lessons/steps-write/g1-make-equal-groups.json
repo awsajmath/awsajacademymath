@@ -239,6 +239,7 @@
   }
  },
  "ido-1": {
+  "mid": {"3": ["5", "3"]},
   "goal": "We decide: which picture shows 5 groups of 3?",
   "steps": [
    "5 groups means 5 plates. Of 3 means 3 on each plate.",

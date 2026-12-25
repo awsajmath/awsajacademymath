@@ -178,6 +178,7 @@
   "answer": "5,147 − 997 = 4,150."
  },
  "youdo-7": {
+  "mid": {"2": ["1"], "3": ["2,562"]},
   "goal": "We decide: why does Eman add 1?",
   "steps": [
    "Eman must take away 1,999.",
@@ -230,6 +231,7 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", [["2,999 − 1,275", "now"], ["3,001 − 1,277", "now"], ["2,999 − 1,276", "dim"], ["3,010 − 1,286", "now"]], {"per": 2}], ["tbl", [["card", "first", "second"], ["2,999 − 1,275", "1 less", "1 less"], ["3,001 − 1,277", "1 more", "1 more"], ["2,999 − 1,276", "1 less", "same"], ["3,010 − 1,286", "10 more", "10 more"]]]]}]
  },
  "youdo-6": {
+  "mid": {"3": ["1", "2", "1", "9", "2", "7"]},
   "goal": "We find: how many lights are not blue.",
   "steps": [
    "Take 3 from both: 3,002 − 3 = 2,999.",

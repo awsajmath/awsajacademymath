@@ -112,6 +112,7 @@
   "answer": "6 are left. 7 − 1 = 6."
  },
  "ido-0": {
+  "mid": {"2": ["5", "5", "5"]},
   "goal": "We find: 2 + 3, 3 + 2, 5 − 2 and 5 − 3.",
   "steps": [
    "The parts are 2 red and 3 green.",
@@ -445,6 +446,7 @@
   "box": ["4", "6", "6", "4"]
  },
  "youdo-7": {
+  "mid": {"2": ["4", "4"]},
   "goal": "We find: all 8 facts for 1, 3 and 4.",
   "steps": [
    "The parts are 1 and 3. The whole is 4.",
