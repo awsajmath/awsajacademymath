@@ -60,7 +60,7 @@ function judge(p, tool) {
   if (/^(?:[+−]\d[\d,]* to \d[\d,]* · )+\d[\d,]*$/.test(core)) core = core.split(' · ').pop();
   // "33. 7 + 6 = 13: write 3 ones ...": the answer is said first, the rest explains it
   const lead = core.match(/^((?:QR )?[\d.,/]*\d(?: ?[a-z%°²]+)?(?:(?:[;,·] ?| and )[\d.,/]*\d(?: ?[a-z%°²]+)?)*)\. (.+)$/i); if (lead && (lead[2].match(/[a-z]{2,}/gi) || []).length > 2) core = lead[1];
-  const open = /\b(?:e\.g\.|for example|any |such as|answers? (?:may|can|will)|sample)/i.test(key0), v = key0.match(VERDICT);
+  const open = /\b(?:e\.g\.|for example|any |such as|answers? (?:may|can|will)|sample|more than one (?:answer|way)|one way:)/i.test(key0), v = key0.match(VERDICT);
   // what each sum of the key comes to
   const sums = [...core.replace(/(\d),(?=\d{3}\b)/g, '$1').matchAll(/[+−×÷*x][^=.;·]*?=\s*(?:QR\s*)?((?:\d+ )?\d+\/\d+|\d+(?:\.\d+)?)(?![\d/]|\s*[+−×÷])/g)].map(m => asked(m[1])[0]);
   const say = L => [...new Set(L)].map(x => String(+x.toFixed(4))).join(', ');
