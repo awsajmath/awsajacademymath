@@ -23,7 +23,9 @@ Arabic: Modern Standard Arabic school math words as used in Gulf (Qatar) classro
 where the word stands alone, no diacritics unless needed. conf="check" marks a word the teacher should confirm is the
 usual Qatari classroom word (these go on the teacher's decisions page). WORDBANK.md is the readable table.
 """
+import json
 import re
+from pathlib import Path
 
 GRADES = ["PK", "K", "G1", "G2", "G3", "G4", "G5"]
 GRADE_NAME = {"PK4": "PK", "Kindergarten": "K", "Grade 1": "G1", "Grade 2": "G2", "Grade 3": "G3", "Grade 4": "G4", "Grade 5": "G5"}
@@ -988,6 +990,7 @@ def resolve(term, meaning="", senses=None):
     if not k: return None
     t = _lookup(k, meaning, senses)
     if t: return t["ar"], t["tr"]
+    if _more(k, meaning): return _more(k, meaning)
     parts = [p for p in re.split(r"\s*[·/]\s*|\s*,\s*", k) if p]
     if len(parts) > 1:
         mparts = [p for p in re.split(r"\s*[·/]\s*", _norm(meaning))] if meaning else []
@@ -1000,6 +1003,16 @@ def resolve(term, meaning="", senses=None):
         got = [t for i, t in enumerate(got) if i == 0 or t["ar"] != got[i - 1]["ar"]]   # "left / spare": one الباقي
         return " · ".join(t["ar"] for t in got), " · ".join(t["tr"] for t in got)
     return None
+
+
+# Key words with their Arabic but no bank entry of their own (wordbank_more.json, 25 Dec 2026): the whole chip, exactly.
+# A word with a cue gets its Arabic only when the chip's meaning has the cue ("net" the folded shape, "past" the hour).
+_MORE = {_norm(r["word"]): r for r in json.loads((Path(__file__).parent / "wordbank_more.json").read_text(encoding="utf-8"))}
+
+
+def _more(k, meaning=""):
+    r = _MORE.get(k)
+    return (r["ar"], r["tr"]) if r and (not r.get("cue") or re.search(r["cue"], str(meaning or ""), re.I)) else None
 
 
 def ar(term, meaning="", senses=None):

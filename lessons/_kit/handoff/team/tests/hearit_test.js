@@ -1,4 +1,4 @@
-/* Hear it: every key word on every "Let's learn" slide has its English sound, and its Arabic sound when the slide has the Arabic, every sound file is used, and the
+/* Hear it: every key word on every "Let's learn" slide has its Arabic and English letters and both sounds, every sound file is used, and the
    buttons play in the player. Run: node lessons/_kit/handoff/team/tests/hearit_test.js */
 const fs = require('fs'), path = require('path'), http = require('http');
 const ROOT = path.resolve(__dirname, '../../../../..'), W = path.join(ROOT, 'lessons/player/wordcards');
@@ -15,7 +15,8 @@ for (const d of fs.readdirSync(path.join(ROOT, 'lessons'))) {
     const w = /^\s*<b>(.*?)<\/b>/.exec(c), ar = /^(?:(?!<\/div>).)*?<div class="arw"><span lang="ar" dir="rtl">(.*?)<\/span> <i>\(.+?\)<\/i>/s.exec(c); if (!w) continue;
     n++; if (!D.en[un(w[1])]) miss.add(d + ' ' + un(w[1])); if (!ar) noAr.add(un(w[1])); else if (!D.ar[un(ar[1])]) miss.add(d + ' ' + un(ar[1])); }
 }
-ok(n > 2000 && !miss.size, `${n} key words on the slides all have their sounds (${noAr.size} words have no Arabic on the slide)` + (miss.size ? ': missing ' + [...miss].slice(0, 8).join('; ') : ''));
+ok(!noAr.size, `every key word has its Arabic and English letters` + (noAr.size ? ": none for " + [...noAr].slice(0, 8).join("; ") : ""));
+ok(n > 2000 && !miss.size, `${n} key words on the slides all have their sounds` + (miss.size ? ': missing ' + [...miss].slice(0, 8).join('; ') : ''));
 (async () => {
   const { chromium } = require('playwright');
   const type = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.mp3': 'audio/mpeg' };
