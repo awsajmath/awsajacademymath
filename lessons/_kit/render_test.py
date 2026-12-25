@@ -599,6 +599,7 @@ def item_cell(it, n, idx, key=False, ktag=''):
     p = {k: v for k, v in it.items() if k in ('prompt', 'svg', 'work', 'a', 'wide', 'calc', 'multistep', 'img', 'h')}
     p['prompt'] = IT.strip_keys(p.get('prompt', ''))
     w = p.get('work', '') or ''
+    if re.search(r'\(\d+, \d+\)', p['prompt']): p.setdefault('multistep', False)     # points on a graph are not numbers to work with: no grid paper, the graph takes the room
     if key: w = w.replace('<span class="ch">⟦c⟧', '<span class="ch kc">')
     p['work'] = IT.strip_keys(w)
     c = R2._cell(p, n, 'youdo')

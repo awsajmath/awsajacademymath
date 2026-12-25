@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (2280)
+## Rephrased (2288)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -642,15 +642,20 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g5-converting-units | essential-post 1 | Convert. | Convert. 6,000 g = (a) ___ kg 80 mm = (b) ___ cm Type the answers in order, with a ; between them. | 6; 8 |
 | g5-converting-units | essential-post 2 | Convert. | Convert. 2.5 kg = (a) ___ g 0.5 L = (b) ___ mL 1.25 m = (c) ___ cm Type the answers in order, with a ; between them. | 2,500; 500; 125 |
 | g5-decimals | standard-pre 3 | Complete the sentences. | Complete the sentences. Tens: (a) ___ Ones: (b) ___ Tenths: (c) ___ Hundredths: (d) ___ Thousandths: (e) ___ The number is (f) ___ . Type the answers in order, with a ; between them. | 1; 4; 0; 6; 2; 14.062 |
+| g5-decimals | standard-pre 9 | Order from smallest to greatest: 0.25, 0.674, 0.446, 0.105 | Order from smallest to greatest: 0.25, 0.674, 0.446, 0.105 (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them. | 0.105; 0.25; 0.446; 0.674 |
 | g5-decimals | standard-post 3 | Write the value of the 3 in each number. | Write the value of the 3 in each number. 3.041: (a) ___ 70.36: (b) ___ 0.003: (c) ___ Type the answers in order, with a ; between them. | 3; 0.3; 0.003 |
+| g5-decimals | standard-post 9 | Order from smallest to greatest: 0.35, 0.664, 0.576, 0.205 | Order from smallest to greatest: 0.35, 0.664, 0.576, 0.205 (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them. | 0.205; 0.35; 0.576; 0.664 |
 | g5-decimals | priority-pre 3 | Complete the sentences. | Complete the sentences. Tens: (a) ___ Ones: (b) ___ Tenths: (c) ___ Hundredths: (d) ___ Thousandths: (e) ___ The number is (f) ___ . Type the answers in order, with a ; between them. | 1; 4; 0; 6; 2; 14.062 |
+| g5-decimals | priority-pre 9 | Order from smallest to greatest: 0.25, 0.674, 0.446, 0.105 | Order from smallest to greatest: 0.25, 0.674, 0.446, 0.105 (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them. | 0.105; 0.25; 0.446; 0.674 |
 | g5-decimals | priority-post 1 | Write the value of each 5. | Write the value of each 5. tens: (a) ___ ones: (b) ___ Type the answers in order, with a ; between them. | 50; 5 |
 | g5-decimals | priority-post 3 | Write the value of the 3 in each number. | Write the value of the 3 in each number. 3.041: (a) ___ 70.36: (b) ___ 0.003: (c) ___ Type the answers in order, with a ; between them. | 3; 0.3; 0.003 |
 | g5-decimals | priority-post 6 | Work out 1.4 × 0.2. | Work out 1.4 × 0.2. 14 × 2 = (a) ___ 1.4 × 0.2 = (b) ___ Type the answers in order, with a ; between them. | 28; 0.28 |
-| g5-decimals | essential-pre 4 | Complete the sentences. | Complete the sentences. Tens: (a) ___ Ones: (b) ___ Tenths: (c) ___ Hundredths: (d) ___ Thousandths: (e) ___ The number is (f) ___ . Type the answers in order, with a ; between them. | 1; 4; 0; 6; 2; 14.062 |
-| g5-decimals | essential-post 2 | Write the value of each 5. | Write the value of each 5. tens: (a) ___ ones: (b) ___ Type the answers in order, with a ; between them. | 50; 5 |
-| g5-decimals | essential-post 4 | Write the value of the 3 in each number. | Write the value of the 3 in each number. 3.041: (a) ___ 70.36: (b) ___ 0.003: (c) ___ Type the answers in order, with a ; between them. | 3; 0.3; 0.003 |
+| g5-decimals | priority-post 9 | Order from smallest to greatest: 0.35, 0.664, 0.576, 0.205 | Order from smallest to greatest: 0.35, 0.664, 0.576, 0.205 (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them. | 0.205; 0.35; 0.576; 0.664 |
+| g5-decimals | essential-pre 2 | Complete the sentences. | Complete the sentences. Tens: (a) ___ Ones: (b) ___ Tenths: (c) ___ Hundredths: (d) ___ Thousandths: (e) ___ The number is (f) ___ . Type the answers in order, with a ; between them. | 1; 4; 0; 6; 2; 14.062 |
+| g5-decimals | essential-pre 9 | Order from smallest to greatest: 0.25, 0.674, 0.446, 0.105 | Order from smallest to greatest: 0.25, 0.674, 0.446, 0.105 (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them. | 0.105; 0.25; 0.446; 0.674 |
+| g5-decimals | essential-post 2 | Write the value of the 3 in each number. | Write the value of the 3 in each number. 3.041: (a) ___ 70.36: (b) ___ 0.003: (c) ___ Type the answers in order, with a ; between them. | 3; 0.3; 0.003 |
 | g5-decimals | essential-post 7 | Work out 1.4 × 0.2. | Work out 1.4 × 0.2. 14 × 2 = (a) ___ 1.4 × 0.2 = (b) ___ Type the answers in order, with a ; between them. | 28; 0.28 |
+| g5-decimals | essential-post 9 | Order from smallest to greatest: 0.35, 0.664, 0.576, 0.205 | Order from smallest to greatest: 0.35, 0.664, 0.576, 0.205 (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them. | 0.205; 0.35; 0.576; 0.664 |
 | g5-four-operations | standard-pre 6 | Use 7 × 6 = 42. | Use 7 × 6 = 42. I know: 7 × 6 = 42 70 × 6 = (a) ___ 7 × 600 = (b) ___ 0.7 × 6 = (c) ___ Type the answers in order, with a ; between them. | 420; 4,200; 4.2 |
 | g5-four-operations | priority-pre 2 | Find 514 × 21. Use the bar model. | Find 514 × 21. Use the bar model. 514 × 10 = (a) ___ (b) ___ + (c) ___ + 514 = (d) ___ Type the answers in order, with a ; between them. | 5,140; 5,140; 5,140; 10,794 |
 | g5-four-operations | priority-pre 7 | Use a part-whole model: 868 ÷ 4. | Use a part-whole model: 868 ÷ 4. 800 ÷ 4 = (a) ___ 68 ÷ 4 = (b) ___ 868 ÷ 4 = (c) ___ Type the answers in order, with a ; between them. | 200; 17; 217 |
@@ -669,19 +674,21 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g5-fractions-and-decimals | priority-pre 3 | Write each division as a fraction. | Write each division as a fraction. 3 ÷ 9 = (a) ___ 6 ÷ 10 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them. | 3/9; 6/10 |
 | g5-fractions-and-decimals | priority-post 1 | Make the denominator 100. Then write the decimal. | Make the denominator 100. Then write the decimal. 3/5 = (a) ___ /100 = (b) ___ 11/25 = (c) ___ /100 = (d) ___ Type the answers in order, with a ; between them. | 60; 0.6; 44; 0.44 |
 | g5-fractions-and-decimals | priority-post 3 | Write each division as a fraction. | Write each division as a fraction. 4 ÷ 9 = (a) ___ 5 ÷ 10 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them. | 4/9; 5/10 |
-| g5-fractions-and-decimals | essential-pre 1 | Write 137/500 as a decimal. | Write 137/500 as a decimal. 137/500 = (a) ___ /1,000 = (b) ___ Type the answers in order, with a ; between them. | 274; 0.274 |
-| g5-fractions-and-decimals | essential-pre 2 | Write each fraction as a decimal. | Write each fraction as a decimal. 3/10 = (a) ___ 9/100 = (b) ___ 41/100 = (c) ___ Type the answers in order, with a ; between them. | 0.3; 0.09; 0.41 |
-| g5-fractions-and-decimals | essential-pre 3 | Write each division as a fraction. | Write each division as a fraction. 3 ÷ 9 = (a) ___ 6 ÷ 10 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them. | 3/9; 6/10 |
-| g5-fractions-and-decimals | essential-post 1 | Make the denominator 100. Then write the decimal. | Make the denominator 100. Then write the decimal. 3/5 = (a) ___ /100 = (b) ___ 11/25 = (c) ___ /100 = (d) ___ Type the answers in order, with a ; between them. | 60; 0.6; 44; 0.44 |
-| g5-fractions-and-decimals | essential-post 3 | Write each division as a fraction. | Write each division as a fraction. 4 ÷ 9 = (a) ___ 5 ÷ 10 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them. | 4/9; 5/10 |
+| g5-fractions-and-decimals | essential-pre 1 | Write each division as a fraction. | Write each division as a fraction. 3 ÷ 9 = (a) ___ 6 ÷ 10 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them. | 3/9; 6/10 |
+| g5-fractions-and-decimals | essential-pre 3 | Write 1/8 as a division. Then find the decimal. | Write 1/8 as a division. Then find the decimal. 1/8 = (a) ___ ÷ (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 1; 8; 0.125 |
+| g5-fractions-and-decimals | essential-post 1 | Write each division as a fraction. | Write each division as a fraction. 4 ÷ 9 = (a) ___ 5 ÷ 10 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them. | 4/9; 5/10 |
+| g5-fractions-and-decimals | essential-post 3 | 3 children share 7 dates equally. How many dates does each child get? | 3 children share 7 dates equally. How many dates does each child get? ___ dates Type a whole number and a fraction, like 5 3/4. | 2 1/3 |
 | g5-fractions-b | standard-pre 4 | Find the answer. | Find the answer. 1/9 ÷ 3 = (a) ___ / Type the answers in order, with a ; between them. | 1/27 |
 | g5-fractions-b | standard-pre 5 | Split every part into 3. | Split every part into 3. 1/2 ÷ 3 = (a) ___ / Type the answers in order, with a ; between them. | 1/6 |
+| g5-fractions-b | standard-pre 6 | Find the perimeter of the rectangle. | Find the perimeter of the rectangle. 1 1/4 + 1/2 = (a) ___ m Perimeter = (b) ___ m Type the answers in order, with a ; between them. | 1; 3 |
 | g5-fractions-b | standard-post 4 | Split every part. Find the answers. | Split every part. Find the answers. 1/5 ÷ 2 = (a) ___ 1/9 ÷ 3 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them. | 1/10; 1/27 |
-| g5-fractions-b | standard-post 5 | Split every part into 3. | Split every part into 3. 1/2 ÷ 3 = ___ Type the fraction, such as 3/4. | 1/6 |
+| g5-fractions-b | standard-post 5 | Find the answers. | Find the answers. 1/6 ÷ 2 = (a) ___ 5/8 ÷ 2 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them. | 1/12; 5/16 |
 | g5-fractions-b | priority-pre 5 | Find the answer. | Find the answer. 1/9 ÷ 3 = (a) ___ / Type the answers in order, with a ; between them. | 1/27 |
+| g5-fractions-b | priority-pre 6 | Find the perimeter of the rectangle. | Find the perimeter of the rectangle. 1 1/4 + 1/2 = (a) ___ m Perimeter = (b) ___ m Type the answers in order, with a ; between them. | 1; 3 |
 | g5-fractions-b | priority-post 5 | Split every part. Find the answers. | Split every part. Find the answers. 1/5 ÷ 2 = (a) ___ 1/9 ÷ 3 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them. | 1/10; 1/27 |
-| g5-fractions-b | essential-pre 4 | Find the answer. | Find the answer. 1/9 ÷ 3 = (a) ___ / Type the answers in order, with a ; between them. | 1/27 |
-| g5-fractions-b | essential-post 4 | Split every part. Find the answers. | Split every part. Find the answers. 1/5 ÷ 2 = (a) ___ 1/9 ÷ 3 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them. | 1/10; 1/27 |
+| g5-fractions-b | essential-pre 6 | Find the answer. | Find the answer. 1/9 ÷ 3 = (a) ___ / Type the answers in order, with a ; between them. | 1/27 |
+| g5-fractions-b | essential-pre 8 | Find the perimeter of the rectangle. | Find the perimeter of the rectangle. 1 1/4 + 1/2 = (a) ___ m Perimeter = (b) ___ m Type the answers in order, with a ; between them. | 1; 3 |
+| g5-fractions-b | essential-post 6 | Split every part. Find the answers. | Split every part. Find the answers. 1/5 ÷ 2 = (a) ___ 1/9 ÷ 3 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them. | 1/10; 1/27 |
 | g5-operations-and-algebra | standard-pre 8 | Solve n + 9 = 20. Use the bar model. | Solve n + 9 = 20. Use the bar model. n = (a) ___ Check: (b) ___ + 9 = 20 Type the answers in order, with a ; between them. | 11; 11 |
 | g5-operations-and-algebra | priority-pre 8 | Solve n + 9 = 20. Use the bar model. | Solve n + 9 = 20. Use the bar model. n = (a) ___ Check: (b) ___ + 9 = 20 Type the answers in order, with a ; between them. | 11; 11 |
 | g5-place-value | standard-post 2 | Complete. | Complete. 6,040,300 = (a) ___ + 40,000 + (b) ___ Type the answers in order, with a ; between them. | 6,000,000; 300 |
@@ -690,9 +697,10 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g5-place-value | priority-post 2 | Complete. | Complete. 6,040,300 = (a) ___ + 40,000 + (b) ___ Type the answers in order, with a ; between them. | 6,000,000; 300 |
 | g5-place-value | priority-post 3 | Write in digits: two million, eighty-three thousand, twelve. Then write half a million. | Write in digits: two million, eighty-three thousand, twelve. Then write half a million. Digits: (a) ___ Half a million: (b) ___ Type the answers in order, with a ; between them. | 2,083,012; 500,000 |
 | g5-place-value | priority-post 5 | Write the number at the arrow. | Write the number at the arrow. Each interval is worth (a) ___ . The arrow points to (b) ___ . Type the answers in order, with a ; between them. | 2,500,000; 7,500,000 |
-| g5-place-value | essential-post 2 | Complete. | Complete. 6,040,300 = (a) ___ + 40,000 + (b) ___ Type the answers in order, with a ; between them. | 6,000,000; 300 |
-| g5-place-value | essential-post 3 | Write in digits: two million, eighty-three thousand, twelve. Then write half a million. | Write in digits: two million, eighty-three thousand, twelve. Then write half a million. Digits: (a) ___ Half a million: (b) ___ Type the answers in order, with a ; between them. | 2,083,012; 500,000 |
-| g5-place-value | essential-post 5 | Write the number at the arrow. | Write the number at the arrow. Each interval is worth (a) ___ . The arrow points to (b) ___ . Type the answers in order, with a ; between them. | 2,500,000; 7,500,000 |
+| g5-place-value | essential-pre 4 | Complete. | Complete. 6,040,300 = (a) ___ + 40,000 + (b) ___ Type the answers in order, with a ; between them. | 6,000,000; 300 |
+| g5-place-value | essential-pre 6 | Write in digits: two million, eighty-three thousand, twelve. Then write half a million. | Write in digits: two million, eighty-three thousand, twelve. Then write half a million. Digits: (a) ___ Half a million: (b) ___ Type the answers in order, with a ; between them. | 2,083,012; 500,000 |
+| g5-place-value | essential-pre 8 | Complete. | Complete. 512 × 10 = (a) ___ 512 × 100 = (b) ___ Type the answers in order, with a ; between them. | 5,120; 51,200 |
+| g5-place-value | essential-post 8 | Complete. | Complete. 712 × 10 = (a) ___ 712 × 100 = (b) ___ Type the answers in order, with a ; between them. | 7,120; 71,200 |
 | g5-position-and-direction | standard-pre 2 | Write the coordinates of A and B. | Write the coordinates of A and B. A ( (a) ___ , (b) ___ ) B ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | (4, 7); (8, 2) |
 | g5-position-and-direction | standard-post 2 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | (0, 7); (5, 0) |
 | g5-position-and-direction | priority-pre 2 | Write the coordinates of A and B. | Write the coordinates of A and B. A ( (a) ___ , (b) ___ ) B ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | (4, 7); (8, 2) |
@@ -2287,7 +2295,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-statistics-data-pk | rung-post 2 | Circle all the acorns. | Circle all the acorns. How many do you circle? Type the number. | 3 |
 | rung-statistics-data-pk | rung-postb 1 | Circle all the star buttons. | Circle all the star buttons. How many do you circle? Type the number. | 3 |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (1579)
+## Paper only: the teacher marks the paper copy and enters right / wrong (1582)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -2605,14 +2613,17 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g5-decimals | essential-post 1 | Circle True or False. | False |
 | g5-place-value | standard-pre 5 | Label the marks. | 2,200,000 and 2,600,000 |
 | g5-place-value | priority-pre 5 | Label the marks. | 2,200,000 and 2,600,000 |
-| g5-place-value | essential-pre 5 | Label the marks. | 2,200,000 and 2,600,000 |
 | g5-position-and-direction | standard-pre 3 | Plot and label P (3, 8), Q (6, 2) and R (5, 5). | P: across 3, up 8 |
+| g5-position-and-direction | standard-pre 4 | Plot (0, 8). Label it B. | B on the y-axis at 8 |
 | g5-position-and-direction | standard-post 3 | (3, 6), (7, 3) and (7, 6) are 3 corners of a rectangle. Plot them. Find the 4th corner. | (3, 3) |
+| g5-position-and-direction | standard-post 4 | Plot (0, 9). Label it B. | B on the y-axis at 9 |
 | g5-position-and-direction | priority-pre 3 | Plot and label P (3, 8), Q (6, 2) and R (5, 5). | P: across 3, up 8 |
 | g5-position-and-direction | priority-post 3 | (3, 6), (7, 3) and (7, 6) are 3 corners of a rectangle. Plot them. Find the 4th corner. | (3, 3) |
 | g5-position-and-direction | essential-pre 3 | Plot and label P (3, 8), Q (6, 2) and R (5, 5). | P: across 3, up 8 |
 | g5-position-and-direction | essential-post 3 | (3, 6), (7, 3) and (7, 6) are 3 corners of a rectangle. Plot them. Find the 4th corner. | (3, 3) |
 | g5-ratio | standard-pre 1 | Complete the double number line. | 24, 36, 48 |
+| g5-shape | standard-pre 5 | Plot the points. Join them with a ruler. | (1, 3); (2, 5); (3, 4); (4, 8) |
+| g5-shape | priority-pre 6 | Plot the points. Join them with a ruler. | (1, 3); (2, 5); (3, 4); (4, 8) |
 | k-addition-and-subtraction-within-10 | standard-pre 6 | Finish the subtract facts. | 7 − 4 = 3, 7 − 3 = 4 |
 | k-addition-and-subtraction-within-10 | standard-post 6 | Finish the subtract facts. | 8 − 5 = 3, 8 − 3 = 5 |
 | k-addition-and-subtraction-within-10 | priority-pre 6 | Finish the subtract facts. | 7 − 4 = 3, 7 − 3 = 4 |

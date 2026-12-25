@@ -738,6 +738,8 @@ def fix_machine(a, full):
         short = [(re.match(r'[−-]?\d[\d.]*(?:/\d+)?', t) or re.fullmatch(r'[A-Za-z]', t)) for t in toks]
         if len(toks) > len(parts) and all(short): parts = [m.group(0) for m in short]
     whole = [m.group(0) for m in NUM_FULL.finditer(full or '')]
+    if len(parts) == len(whole) > 1 and re.fullmatch(r'\d+', parts[-1]) and whole[-1].startswith(parts[-1] + '.'):
+        parts[-1] = whole[-1]                             # "0.205; 0.35; 0.576; 0" from "..., 0.664" (25 Dec)
     big = [w for w in whole if ',' in w]
     frag = lambda x: re.fullmatch(r'\d{1,3}', x) and x not in whole and any(x in w.split(',') for w in big)
     if big and any(frag(x) for x in parts):

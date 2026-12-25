@@ -69,6 +69,16 @@
      "tested": true
     },
     {
+     "id": "G4_Cubic_centimetres",
+     "title": "Cubic centimeters",
+     "week": "W19",
+     "codes": [
+      "5.MD.C.3",
+      "5.MD.C.4"
+     ],
+     "tested": true
+    },
+    {
      "id": "G5_Volume_of_composite_solids",
      "title": "Volume of composite solids",
      "week": "W20",
@@ -99,7 +109,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 13,
+    "warn": 15,
     "findings": [
      {
       "level": "WARN",
@@ -139,6 +149,12 @@
      },
      {
       "level": "WARN",
+      "where": "G5.MD.2 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Cubic_centimetres as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.MD.2 Standard post 1",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Convert_customary_units_of_length as the lesson has it"
@@ -175,6 +191,12 @@
      },
      {
       "level": "WARN",
+      "where": "G5.MD.2 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Cubic_centimetres as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.MD.2 Standard",
       "rule": "sampled",
       "msg": "\"The mean\" (G5_The_mean, W20) has no problem that makes an assessment item"
@@ -187,7 +209,7 @@
      "paper": "g5-area-perimeter-and-volume/standard-pre.pdf",
      "key": "g5-area-perimeter-and-volume/standard-pre-key.pdf",
      "pages": 6,
-     "minutes": 6,
+     "minutes": 7,
      "items": [
       {
        "id": "G5_MD_2-standard-pre-1",
@@ -436,17 +458,56 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_2-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "5.MD.C.3",
+        "5.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
+       "prompt": "Each cube is 1 cm³. Find the volume.",
+       "form_prompt": "Each cube is 1 cm³. Find the volume. ___ cm³",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10 cm³",
+       "answer_full": "10 cm³",
+       "points": 1,
+       "help": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm³",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Cubic_centimetres",
+        "title": "Cubic centimeters",
+        "url": "/lessons/g4-cubic-centimetres/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 12,
-     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 18"
+     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 19"
     },
     "post": {
      "name": "Version B",
      "paper": "g5-area-perimeter-and-volume/standard-post.pdf",
      "key": "g5-area-perimeter-and-volume/standard-post-key.pdf",
      "pages": 2,
-     "minutes": 6,
+     "minutes": 7,
      "items": [
       {
        "id": "G5_MD_2-standard-post-1",
@@ -689,6 +750,45 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_2-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "5.MD.C.3",
+        "5.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
+       "prompt": "Count the cubes. Write the volume.",
+       "form_prompt": "Count the cubes. Write the volume. ___ cm³",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5 cm³",
+       "answer_full": "5 cm³",
+       "points": 1,
+       "help": "Say: \"Count the cubes. Write the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes. Write the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm³",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-7.png",
+       "source_lesson": {
+        "id": "G4_Cubic_centimetres",
+        "title": "Cubic centimeters",
+        "url": "/lessons/g4-cubic-centimetres/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -699,6 +799,16 @@
    "lessons_per_week": 3,
    "test_week": "W20",
    "lessons": [
+    {
+     "id": "G4_Cubic_centimetres",
+     "title": "Cubic centimeters",
+     "week": "W17",
+     "codes": [
+      "5.MD.C.3",
+      "5.MD.C.4"
+     ],
+     "tested": true
+    },
     {
      "id": "G5_Convert_customary_units_of_length",
      "title": "Convert customary units of length (inches, feet, yards, miles)",
@@ -769,7 +879,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 13,
+    "warn": 15,
     "findings": [
      {
       "level": "WARN",
@@ -809,6 +919,12 @@
      },
      {
       "level": "WARN",
+      "where": "G5.MD.2 Priority pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Cubic_centimetres as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.MD.2 Priority post 1",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Convert_customary_units_of_length as the lesson has it"
@@ -845,6 +961,12 @@
      },
      {
       "level": "WARN",
+      "where": "G5.MD.2 Priority post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Cubic_centimetres as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.MD.2 Priority",
       "rule": "sampled",
       "msg": "\"The mean\" (G5_The_mean, W19) has no problem that makes an assessment item"
@@ -857,7 +979,7 @@
      "paper": "g5-area-perimeter-and-volume/priority-pre.pdf",
      "key": "g5-area-perimeter-and-volume/priority-pre-key.pdf",
      "pages": 6,
-     "minutes": 6,
+     "minutes": 7,
      "items": [
       {
        "id": "G5_MD_2-priority-pre-1",
@@ -1106,17 +1228,56 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_2-priority-pre-7",
+       "n": 7,
+       "ccss": [
+        "5.MD.C.3",
+        "5.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
+       "prompt": "Each cube is 1 cm³. Find the volume.",
+       "form_prompt": "Each cube is 1 cm³. Find the volume. ___ cm³",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10 cm³",
+       "answer_full": "10 cm³",
+       "points": 1,
+       "help": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm³",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Cubic_centimetres",
+        "title": "Cubic centimeters",
+        "url": "/lessons/g4-cubic-centimetres/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 12,
-     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 18"
+     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 19"
     },
     "post": {
      "name": "Version B",
      "paper": "g5-area-perimeter-and-volume/priority-post.pdf",
      "key": "g5-area-perimeter-and-volume/priority-post-key.pdf",
      "pages": 2,
-     "minutes": 6,
+     "minutes": 7,
      "items": [
       {
        "id": "G5_MD_2-priority-post-1",
@@ -1359,6 +1520,45 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_2-priority-post-7",
+       "n": 7,
+       "ccss": [
+        "5.MD.C.3",
+        "5.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
+       "prompt": "Count the cubes. Write the volume.",
+       "form_prompt": "Count the cubes. Write the volume. ___ cm³",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5 cm³",
+       "answer_full": "5 cm³",
+       "points": 1,
+       "help": "Say: \"Count the cubes. Write the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes. Write the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm³",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-7.png",
+       "source_lesson": {
+        "id": "G4_Cubic_centimetres",
+        "title": "Cubic centimeters",
+        "url": "/lessons/g4-cubic-centimetres/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -1372,7 +1572,7 @@
     {
      "id": "G5_Convert_customary_units_of_length",
      "title": "Convert customary units of length (inches, feet, yards, miles)",
-     "week": "W18",
+     "week": "W17",
      "codes": [
       "5.MD.A.1"
      ],
@@ -1390,7 +1590,17 @@
     {
      "id": "G5_Volume_counting_cubes",
      "title": "Volume - counting cubes",
-     "week": "W19",
+     "week": "W18",
+     "codes": [
+      "5.MD.C.3",
+      "5.MD.C.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Cubic_centimetres",
+     "title": "Cubic centimeters",
+     "week": "W18",
      "codes": [
       "5.MD.C.3",
       "5.MD.C.4"
@@ -1409,18 +1619,9 @@
      "tested": true
     },
     {
-     "id": "G5_The_mean",
-     "title": "The mean",
-     "week": "W19",
-     "codes": [
-      "5.MD.B.2"
-     ],
-     "tested": false
-    },
-    {
      "id": "G5_Volume_of_composite_solids",
      "title": "Volume of composite solids",
-     "week": "W20",
+     "week": "W19",
      "codes": [
       "5.MD.C.5",
       "5.MD.C.5.C"
@@ -1439,7 +1640,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 13,
+    "warn": 14,
     "findings": [
      {
       "level": "WARN",
@@ -1479,6 +1680,12 @@
      },
      {
       "level": "WARN",
+      "where": "G5.MD.2 Essential pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Cubic_centimetres as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.MD.2 Essential post 1",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Convert_customary_units_of_length as the lesson has it"
@@ -1515,9 +1722,9 @@
      },
      {
       "level": "WARN",
-      "where": "G5.MD.2 Essential",
-      "rule": "sampled",
-      "msg": "\"The mean\" (G5_The_mean, W19) has no problem that makes an assessment item"
+      "where": "G5.MD.2 Essential post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Cubic_centimetres as the lesson has it"
      }
     ]
    },
@@ -1527,7 +1734,7 @@
      "paper": "g5-area-perimeter-and-volume/essential-pre.pdf",
      "key": "g5-area-perimeter-and-volume/essential-pre-key.pdf",
      "pages": 6,
-     "minutes": 6,
+     "minutes": 7,
      "items": [
       {
        "id": "G5_MD_2-essential-pre-1",
@@ -1560,7 +1767,7 @@
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
         "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W18",
+        "week": "W17",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1637,7 +1844,7 @@
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
         "url": "/lessons/g5-volume-counting-cubes/",
-        "week": "W19",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -1727,7 +1934,7 @@
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
         "url": "/lessons/g5-volume-of-composite-solids/",
-        "week": "W20",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "with_col"
        },
@@ -1776,17 +1983,56 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_2-essential-pre-7",
+       "n": 7,
+       "ccss": [
+        "5.MD.C.3",
+        "5.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
+       "prompt": "Each cube is 1 cm³. Find the volume.",
+       "form_prompt": "Each cube is 1 cm³. Find the volume. ___ cm³",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10 cm³",
+       "answer_full": "10 cm³",
+       "points": 1,
+       "help": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm³",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Cubic_centimetres",
+        "title": "Cubic centimeters",
+        "url": "/lessons/g4-cubic-centimetres/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 12,
-     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 18"
+     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 19"
     },
     "post": {
      "name": "Version B",
      "paper": "g5-area-perimeter-and-volume/essential-post.pdf",
      "key": "g5-area-perimeter-and-volume/essential-post-key.pdf",
      "pages": 2,
-     "minutes": 6,
+     "minutes": 7,
      "items": [
       {
        "id": "G5_MD_2-essential-post-1",
@@ -1819,7 +2065,7 @@
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
         "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W18",
+        "week": "W17",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1896,7 +2142,7 @@
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
         "url": "/lessons/g5-volume-counting-cubes/",
-        "week": "W19",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "cuboid"
        },
@@ -1985,7 +2231,7 @@
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
         "url": "/lessons/g5-volume-of-composite-solids/",
-        "week": "W20",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "with_col"
        },
@@ -2026,6 +2272,45 @@
         "week": "W20",
         "problem": "You Do 3",
         "helper": "make"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_2-essential-post-7",
+       "n": 7,
+       "ccss": [
+        "5.MD.C.3",
+        "5.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
+       "prompt": "Count the cubes. Write the volume.",
+       "form_prompt": "Count the cubes. Write the volume. ___ cm³",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5 cm³",
+       "answer_full": "5 cm³",
+       "points": 1,
+       "help": "Say: \"Count the cubes. Write the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes. Write the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm³",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-7.png",
+       "source_lesson": {
+        "id": "G4_Cubic_centimetres",
+        "title": "Cubic centimeters",
+        "url": "/lessons/g4-cubic-centimetres/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
