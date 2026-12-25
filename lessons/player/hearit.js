@@ -47,7 +47,8 @@ body.fill .fillin.fillearn.learntop .chip>b:first-child:has(+.hear-b){display:in
     stage.querySelectorAll('section[data-sec="Learn"] .chip').forEach(c => {
       if (c.querySelector('.hear-b')) return;
       const w = c.querySelector(':scope > b'), ar = c.querySelector('.arw [lang="ar"]');
-      if (w && A.has('en', w.textContent)) { const br = document.createElement('span'); br.className = 'hear-br'; w.after(button('en', w.textContent), br); }
+      if (w && A.has('en', w.textContent)) { const br = document.createElement('span'); br.className = 'hear-br'; w.after(button('en', w.textContent), br);
+        const m = br.nextSibling; if (m && m.nodeType === 3) m.data = m.data.replace(/^(\s*=) /, '$1\u00a0'); }   // the = stays with the meaning, never alone at the end of a line
       if (ar && A.has('ar', ar.textContent)) ar.before(button('ar', ar.textContent));
     });
   }
