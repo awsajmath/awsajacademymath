@@ -1,0 +1,87 @@
+/* Guided strand assessment (guided.js). Student side: white, Lexend, big blue number. Teacher side: the site's cream and ink. */
+@font-face { font-family: Lexend; src: url('../../player/fonts/lexend-400.woff'); font-weight: 400; }
+@font-face { font-family: Lexend; src: url('../../player/fonts/lexend-700.woff'); font-weight: 700; }
+:root { --ink: #1A1614; --ink-2: #3B322A; --line: #D6CDBD; --blue: #1F4E8C; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { background: #FBF7EF; color: var(--ink); font: 400 18px/1.4 Archivo, "Helvetica Neue", Arial, sans-serif; }
+button, a { font: inherit; color: inherit; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.gs { min-height: 100vh; min-height: 100dvh; display: grid; grid-template-rows: auto auto minmax(0, 1fr) auto; grid-template-columns: minmax(0, 1fr); }
+.gs.ask { height: 100vh; height: 100dvh; }
+.gs-load { padding: 40px; }
+.gs-top { background: #fff; border-bottom: 1px solid var(--line); min-height: 60px; display: flex; align-items: center; gap: 6px 16px; flex-wrap: wrap; padding: 6px 24px; }
+.gs-top b { font-size: 19px; }
+.gs-top span { color: var(--ink-2); font-size: 16px; }
+.gs-btn { min-height: 48px; padding: 0 18px; border: 1.5px solid var(--ink); border-radius: 12px; background: #fff; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+.gs-btn:hover { background: #FFF4DC; }
+.gs-btn.pri { background: var(--ink); color: #fff; }
+.gs-btn.pri:hover { background: #3B322A; }
+.gs-top .gs-btn { margin-left: auto; }
+.gs-tiles { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; padding: 12px 24px 0; margin: 0; list-style: none; }
+.gs-tiles li { background: #fff; border: 1.5px solid var(--line); border-radius: 12px; min-height: 58px; display: grid; align-content: center; text-align: center; padding: 4px 2px; }
+.gs-tiles li.seen { background: var(--t); }
+.gs-tiles li.now { background: var(--t); border: 3px solid var(--ink); }
+.gs-tiles b { font: 700 21px/1.15 Lexend, sans-serif; }
+.gs-tiles small { font-size: 15px; line-height: 1.2; min-height: 18px; }
+.gs-card { margin: 12px 24px; background: #fff; border: 3px solid var(--blue); border-radius: 16px; overflow: hidden; position: relative; min-height: 260px; }
+.gs-card iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.gs-bar { display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto; gap: 12px; padding: 0 24px 16px; align-items: stretch; }
+.gs-say { background: #FFF1C9; border-radius: 12px; padding: 10px 16px; font-size: 18px; min-height: 84px; }
+.gs-say p { margin: 0; }
+.gs-ans { all: unset; box-sizing: border-box; cursor: pointer; min-height: 40px; display: inline-flex; align-items: center; gap: 8px; }
+.gs-ans u { text-underline-offset: 3px; }
+.gs-ans:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.gs-ans strong { color: #B3261E; font-size: 21px; }
+.gs-fr { display: inline-flex; flex-direction: column; text-align: center; vertical-align: middle; line-height: 1.05; margin: 0 2px; }
+.gs-fr i { font-style: normal; } .gs-fr i + i { border-top: 2px solid currentColor; }
+.gs-big { border-radius: 14px; border: 3px solid var(--ink); background: #fff; font: 700 25px/1 Lexend, sans-serif; min-width: 168px; cursor: pointer; padding: 0 22px; }
+.gs-big:hover { background: #F3EEE4; }
+.gs-big.yes { background: #2E7D32; border-color: #2E7D32; color: #fff; }
+.gs-big.yes:hover { background: #256628; }
+.gs-back { align-self: center; }
+.gs-back:disabled { opacity: .4; cursor: default; }
+/* the first and the last screen */
+.gs-page { grid-row: 2 / -1; width: min(1060px, 100%); margin: 0 auto; padding: 26px 24px 90px; }
+.gs-page h1 { font: 800 34px/1.15 Archivo, sans-serif; margin: 0 0 18px; }
+.gs-steps { list-style: none; margin: 0 0 20px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.gs-steps li { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
+.gs-steps i, .gs-n { font: 700 22px/44px Lexend, sans-serif; width: 44px; height: 44px; border-radius: 50%; background: var(--blue); color: #fff; display: block; text-align: center; margin-bottom: 10px; }
+.gs-steps b { display: block; font-size: 20px; }
+.gs-forms { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.gs-seg { display: inline-flex; border: 2px solid var(--ink); border-radius: 12px; overflow: hidden; background: #fff; }
+.gs-seg button { all: unset; box-sizing: border-box; min-height: 52px; padding: 0 22px; display: grid; place-items: center; font-weight: 700; cursor: pointer; }
+.gs-seg button[aria-pressed=true] { background: var(--ink); color: #fff; }
+.gs-seg button:focus-visible { outline: 3px solid var(--blue); outline-offset: -5px; }
+.gs-forms .gs-btn { min-height: 56px; padding: 0 34px; font-size: 21px; }
+.gs-fine { color: var(--ink-2); font-size: 17px; }
+.gs-res { display: grid; grid-template-columns: 300px minmax(0, 1fr); border: 3px solid var(--ink); border-radius: 16px; overflow: hidden; background: #fff; }
+.gs-place { background: var(--t); padding: 22px; display: grid; align-content: center; text-align: center; }
+.gs-place small { font-size: 20px; font-weight: 700; }
+.gs-place b { font: 700 46px/1.1 Lexend, sans-serif; }
+.gs-why { padding: 20px 24px; }
+.gs-why p { margin: 0 0 12px; }
+.gs-why h2 { font-size: 18px; margin: 4px 0; }
+.gs-les { font-size: 22px; font-weight: 800; display: block; margin-bottom: 10px; }
+.gs-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.gs-page .gs-tiles { padding: 0; margin: 18px 0; }
+.gs-tiles li.off { background: #F1EDE4; }
+.gs-tiles li.start { border: 4px solid var(--ink); }
+.gs-tiles .ok { color: #1F5F23; font-weight: 700; } .gs-tiles .no { color: #8A1C15; font-weight: 700; }
+.gs-note { background: #FFF4DC; border: 1px solid #E8D2A8; border-radius: 12px; padding: 12px 16px; margin: 0 0 16px; }
+.gs-note p { margin: 0 0 4px; }
+@media (max-width: 860px) {
+  .gs-top, .gs-tiles, .gs-bar { padding-left: 10px; padding-right: 10px; } .gs-card { margin: 8px 10px; } .gs-tiles { gap: 4px; }
+  .gs-tiles small { font-size: 13px; } .gs-tiles b { font-size: 18px; }
+  .gs-bar { grid-template-columns: auto 1fr 1fr; } .gs-say { grid-column: 1 / -1; } .gs-big { min-width: 0; min-height: 60px; font-size: 21px; padding: 0 8px; }
+  .gs-steps, .gs-res { grid-template-columns: 1fr; }
+}
+/* the site's Full screen and Feedback buttons sit in the top bar, away from the yellow box and Not yet */
+@media (min-width: 861px) {
+  #awFullLink { top: 8px !important; bottom: auto !important; left: auto !important; right: 140px !important; }
+  #sfbBtn { top: 13px !important; bottom: auto !important; right: 196px !important; }
+}
+@media (max-width: 860px) { .gs-bar { padding-bottom: 62px; } }
+html body { padding-bottom: 0 !important; }   /* fullscreen-link.js adds room for its button; here it is in the top bar */
+@media (max-width: 560px) { [data-end] .gs-tiles small { font-size: 12px; } [data-end] .gs-tiles small span { display: none; } }
