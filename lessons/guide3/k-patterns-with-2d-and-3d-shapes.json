@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: pattern, repeat, next.", "ask": "What does “pattern” mean?", "look_for": {"right": "Pattern means shapes in an order.", "mistake": "Says a pattern is any group of shapes."}},
   {"n": 8, "say": "Let's say the pattern together.", "ask": "What is the next shape?", "look_for": {"right": "square (square, triangle repeats)", "mistake": "Circles triangle: copies the last shape."}},
   {"n": 9, "say": "3D shapes make a pattern.", "ask": "Which 2 shapes come next?", "look_for": {"right": "A (pyramid, sphere)", "mistake": "Chooses B (cube, pyramid): skips the sphere after the pyramid."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the next shape?", "look_for": {"right": "Amna: cone", "mistake": "Talal: copies the last shape."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is the next shape?", "look_for": {"right": "Amna: cone", "mistake": "Talal: copies the last shape."}},
   {"n": 11, "say": "Let's find the part that repeats.", "ask": "Can you draw the next shape?", "look_for": {"right": "circle (circle, circle, square repeats)", "mistake": "Draws a square: thinks 1 circle comes before each square."}},
   {"n": 12, "say": "Let's check Fatima's pattern.", "ask": "Is Fatima correct?", "look_for": {"right": "No. cube, pyramid, sphere does not repeat in the same order.", "mistake": "Says Yes: sees the same 3 shapes, misses the order."}},
   {"n": 13, "say": "Let's draw a pattern.", "ask": "Can you draw a pattern: rectangle, square, triangle?", "look_for": {"right": "rectangle, square, triangle, rectangle, square, triangle", "mistake": "Draws rectangle, triangle, square: changes the order."}},

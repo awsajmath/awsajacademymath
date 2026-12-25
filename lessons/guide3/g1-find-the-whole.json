@@ -10,7 +10,7 @@
   {"n": 8, "say": "The whole is split into 4 equal parts.", "ask": "How many are in each part?", "look_for": {"right": "Each part is 2. 1/4 of 8 = 2.", "mistake": "Writes 4: counts the parts, not the dots in one part."}},
   {"n": 9, "say": "Rashid eats 1 of 3 equal parts.", "ask": "What is 4 + 4 + 4?", "look_for": {"right": "12 candies. 1/3 of 12 = 4.", "mistake": "Writes 4, giving the part."}},
   {"n": 10, "say": "Count in 5s for 4 parts.", "ask": "What is 5 + 5 + 5 + 5?", "look_for": {"right": "20. 5, 10, 15, 20.", "mistake": "Writes 5, giving the part."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 3 + 3?", "look_for": {"right": "Nasser: 6", "mistake": "Fatima: gives 1 part, not the whole."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 3 + 3?", "look_for": {"right": "Nasser: 6", "mistake": "Fatima: gives 1 part, not the whole."}},
   {"n": 12, "say": "A fourth is 1 of 4 equal parts.", "ask": "What is 2 + 2 + 2 + 2?", "look_for": {"right": "8", "mistake": "Writes 4, using 2 parts."}},
   {"n": 13, "say": "Let's check what Tariq did with the 8.", "ask": "What is 8 + 8?", "look_for": {"right": "No. 1/2 of 16 = 8. The whole is 16.", "mistake": "Agrees with Tariq and halves 8."}},
   {"n": 14, "say": "Write 2 in each part.", "ask": "What is 2 + 2 + 2?", "look_for": {"right": "6", "mistake": "Writes 2, giving the part."}},

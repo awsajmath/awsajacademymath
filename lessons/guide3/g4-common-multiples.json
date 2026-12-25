@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are the common multiples of 3 and 7?",
    "look_for": {
     "right": "Aisha: 3s: 3 to 42. 7s: 7 to 42. Common multiples: 21 and 42",

@@ -26,6 +26,7 @@
   "2e66109cd5": "Count the face / on the *bottom* too. | 1 + 4 = [5] faces. / It is [false].",
   "cde693c29c": "The *curved* part / is not a face. | Cone [C], cylinder [A], / sphere [B].",
   "ca7d73f817": "I look at the *flat* faces / on each shape. | The cube has 6 square faces. / It is [C].",
-  "c5ebe1495c": "A face must be *flat*. / The curved side / is not a face. | A cone has [1] flat face / and [1] curved surface."
+  "c5ebe1495c": "A face must be *flat*. / The curved side / is not a face. | A cone has [1] flat face / and [1] curved surface.",
+  "b3d8edd2a4": "A face is *flat*. / A curved surface / is not a face. | The pyramid has [5] faces. / The cone has [1] face."
  }
 }

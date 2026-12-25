@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are A and B?",
    "look_for": {
     "right": "Amna: A (12, 10), B (4, 2)",

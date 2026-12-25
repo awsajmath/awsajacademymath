@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Add the numerators: 3 + 3 + 7 = 13 eighths.",
-   "ask": "What is 3/8 + 3/8 + 7/8?",
+   "say": "2 is 2 whole bars. I cross out 3 eighths of the second bar.",
+   "ask": "What is 2 − 3/8?",
    "look_for": {
-    "right": "3/8 + 3/8 + 7/8 = 13/8 = 1 5/8",
-    "mistake": "Writes 13/24: adds the denominators."
+    "right": "1 5/8",
+    "mistake": "Writes 2 5/8: does not count the whole that we broke."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 4/7 + 5/7?",
    "look_for": {
     "right": "Majid: 4/7 + 5/7 = 9/7 = 1 2/7",

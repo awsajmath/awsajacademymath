@@ -9,7 +9,7 @@
   {"n": 7, "say": "A story map shows the route in order.", "ask": "What does finally mean?", "look_for": {"right": "Finally is the last part.", "mistake": "Thinks finally means first."}},
   {"n": 8, "say": "I read the story map.", "ask": "Where is Red Riding Hood going?", "look_for": {"right": "To Grandma's house at the end of the path.", "mistake": "Points to the wolf: stops before the end of the path."}},
   {"n": 9, "say": "I tell the route in order.", "ask": "What comes first?", "look_for": {"right": "Trees, ducks, wolf, Grandma's house, in that order.", "mistake": "Says the wolf before the ducks: skips along the path."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What comes after the ducks?", "look_for": {"right": "Jassim: The wolf.", "mistake": "Aisha: goes back on the path."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What comes after the ducks?", "look_for": {"right": "Jassim: The wolf.", "mistake": "Aisha: goes back on the path."}},
   {"n": 11, "say": "Now Red Riding Hood goes to the park.", "ask": "Where do we draw the park?", "look_for": {"right": "At the end of the path, in the dashed box.", "mistake": "Draws the park at the start."}},
   {"n": 12, "say": "Let's follow the bear hunt map.", "ask": "Where does the map lead?", "look_for": {"right": "To the cave.", "mistake": "Stops at the forest."}},
   {"n": 13, "say": "Make a story map with toys.", "ask": "What is your route?", "look_for": {"right": "A path with toys along it; children tell the route.", "mistake": "Puts the toys in a pile with no path."}},

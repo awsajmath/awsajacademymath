@@ -9,7 +9,7 @@
   {"n": 7, "say": "Minute hand on 12 is o'clock, and on 6 is half past.", "ask": "How do we say 2:30 in words?", "look_for": {"right": "Half past 2.", "mistake": "Says half past 3, reading the next number."}},
   {"n": 8, "say": "Read the number the hour hand has passed.", "ask": "Where does the minute hand point?", "look_for": {"right": "half past 2 (the minute hand points at 6)", "mistake": "Says half past 3, reading the next number."}},
   {"n": 9, "say": "The minute hand goes to 6.", "ask": "Where is the hour hand at 4:30?", "look_for": {"right": "minute hand to 6; hour hand halfway between 4 and 5", "mistake": "Puts the hour hand right on 4."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Where is the minute hand at half past?", "look_for": {"right": "Fatima: A", "mistake": "Hamad: picks 7 o’clock."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Where is the minute hand at half past?", "look_for": {"right": "Fatima: A", "mistake": "Hamad: picks 7 o’clock."}},
   {"n": 11, "say": "Read the number the hour hand has passed.", "ask": "What number has the hour hand passed?", "look_for": {"right": "half past 10; 10:30", "mistake": "Writes half past 11, reading the next number."}},
   {"n": 12, "say": "Minute hand on 12 for o'clock.", "ask": "Where does the hour hand point?", "look_for": {"right": "minute hand to 12; hour hand to 11", "mistake": "Draws the minute hand on 11."}},
   {"n": 13, "say": "At half past, the hour hand is between 2 numbers.", "ask": "Where should the hour hand be?", "look_for": {"right": "False. The hour hand must be halfway between 11 and 12.", "mistake": "Says True with the hour hand on 11."}},

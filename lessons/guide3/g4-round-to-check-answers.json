@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is the answer reasonable?",
    "look_for": {
     "right": "Hessa: 5,000 and 4,807: reasonable.",

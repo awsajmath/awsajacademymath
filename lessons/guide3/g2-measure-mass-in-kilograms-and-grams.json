@@ -10,7 +10,7 @@
   {"n": 8, "say": "The arrow points right at 3.", "ask": "What is the mass?", "look_for": {"right": "3 kg", "mistake": "Writes 3 g: reads the number but uses the wrong unit."}},
   {"n": 9, "say": "10 intervals share 1,000 g.", "ask": "What is each interval worth?", "look_for": {"right": "100 g", "mistake": "Writes 10 g: divides 100 by 10, not 1,000."}},
   {"n": 10, "say": "Find the kg first, then count the 100 g intervals.", "ask": "What is the mass?", "look_for": {"right": "2 kg 100 g", "mistake": "Writes 2 kg 1 g: counts the interval as 1 g, not 100 g."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the mass?", "look_for": {"right": "Majid: 1 kg 500 g", "mistake": "Hessa: counts 5 intervals as 5 g."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is the mass?", "look_for": {"right": "Majid: 1 kg 500 g", "mistake": "Hessa: counts 5 intervals as 5 g."}},
   {"n": 12, "say": "Start at 1 kg, then count on in 100 g intervals.", "ask": "What is the mass?", "look_for": {"right": "1 kg 300 g", "mistake": "Writes 1 kg 3 g: counts each interval as 1 g, not 100 g."}},
   {"n": 13, "say": "Start at 1 kg and count 3 marks on.", "ask": "Where do you draw the arrow?", "look_for": {"right": "An arrow on the 3rd mark after 1 kg.", "mistake": "Counting 3 marks from the left end."}},
   {"n": 14, "say": "Change 1 kg to grams, then compare.", "ask": "Which mass is heavier?", "look_for": {"right": "1 kg (1 kg = 1,000 g)", "mistake": "Circles 900 g: thinks 900 is more than 1."}},

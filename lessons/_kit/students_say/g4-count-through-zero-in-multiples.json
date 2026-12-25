@@ -31,6 +31,7 @@
   "bda8a2a6eb": "The step is *6*. / The numbers go down. | 24, 18, 12, / [6], [0], [−6].",
   "bac1874f39": "The jump is *4* every time, / also through 0. | 1 − 4 = [−3]. / −3 − 4 = [−7]. / Tariq jumped only [2].",
   "4c6eccc309": "2 is *2 away* from 0. / 2 back lands on 0, / then 3 more. | 2, [−3], [−8].",
-  "be5249c702": "*Left* of 0 is negative. / Keep the jump of 3. | 6, 3, 0, [−3], / [−6], [−9], [−12]."
+  "be5249c702": "*Left* of 0 is negative. / Keep the jump of 3. | 6, 3, 0, [−3], / [−6], [−9], [−12].",
+  "59d100570d": "The numbers go *up* by 2. / I count on. | −8, −6, −4, / [−2], [0], [2]."
  }
 }

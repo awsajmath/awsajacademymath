@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "We can add 4 sides or double each side.",
-   "ask": "What is the perimeter both ways?",
+   "say": "The 4 equal sides make 32 cm, so I share 32 into 4 parts.",
+   "ask": "How long is 1 side?",
    "look_for": {
-    "right": "30 cm both ways",
-    "mistake": "Writes 2 × 12 + 3 = 27: forgets the second short side."
+    "right": "8 cm",
+    "mistake": "Writes 128: multiplies by 4, does not divide."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the perimeter?",
    "look_for": {
     "right": "Omar: 24 cm",

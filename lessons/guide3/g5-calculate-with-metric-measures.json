@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How much juice is in each glass?",
    "look_for": {
     "right": "Hamad: 2,000 − 200 = 1,800 mL. 1,800 ÷ 6 = 300 mL.",

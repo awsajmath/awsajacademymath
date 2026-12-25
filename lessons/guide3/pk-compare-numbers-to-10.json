@@ -9,7 +9,7 @@
   {"n": 7, "say": "Match one to one to compare.", "ask": "What does fewer mean?", "look_for": {"right": "Fewer is the smaller number: not enough to match.", "mistake": "Mixes up more and fewer."}},
   {"n": 8, "say": "I compare 10 apples and 8 pears.", "ask": "Which group has more?", "look_for": {"right": "The apples: 10 apples is more than 8 pears.", "mistake": "Counts only one row."}},
   {"n": 9, "say": "Mariam and Hamad take buttons.", "ask": "Who has more buttons?", "look_for": {"right": "They have the same: 7 and 7.", "mistake": "Picks Mariam: does not match the frames box to box."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which group has more?", "look_for": {"right": "Rashid: The ducks: 9 ducks is more than 7 fish.", "mistake": "Sara: does not match each duck to a fish."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which group has more?", "look_for": {"right": "Rashid: The ducks: 9 ducks is more than 7 fish.", "mistake": "Sara: does not match each duck to a fish."}},
   {"n": 11, "say": "Count each domino and sort it.", "ask": "Is it fewer or more than 9?", "look_for": {"right": "Fewer: 3 and 3; 9: 4 and 5; more: 5 and 5.", "mistake": "Puts 5 and 5 under 9 spots: does not count each dot."}},
   {"n": 12, "say": "Look at the 2 ten frames.", "ask": "Which ten frame has more?", "look_for": {"right": "The full ten frame: 10 is more than 9.", "mistake": "Says the same: does not see the 1 empty box."}},
   {"n": 13, "say": "Look at the votes for each book.", "ask": "Which book has more votes?", "look_for": {"right": "Book B: 8 votes is more than 6 votes.", "mistake": "Picks a book by its color."}},

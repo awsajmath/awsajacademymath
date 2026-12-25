@@ -9,7 +9,7 @@
   {"n": 7, "say": "Count up from the cost to the money you pay.", "ask": "What is the change from QR 10 for QR 6?", "look_for": {"right": "QR 4", "mistake": "Adding to get QR 16."}},
   {"n": 8, "say": "I count up from QR 6 to QR 10.", "ask": "How much change does Amir get?", "look_for": {"right": "QR 4", "mistake": "Writing QR 16: adding."}},
   {"n": 9, "say": "I count up 40 dh to QR 3, then QR 2 to QR 5.", "ask": "How much change does Hamad get?", "look_for": {"right": "40 dh, QR 2. Change: QR 2 and 40 dh.", "mistake": "Writes QR 3 and 60 dh: takes QR 2 from QR 5, copies the 60 dh."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How much change do you get?", "look_for": {"right": "Amna: QR 8", "mistake": "Nasser: adds the price, not subtracts it."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How much change do you get?", "look_for": {"right": "Amna: QR 8", "mistake": "Nasser: adds the price, not subtracts it."}},
   {"n": 11, "say": "Count up 50 dh to QR 9, then QR 1 to QR 10.", "ask": "How much change do you get?", "look_for": {"right": "QR 1 and 50 dh", "mistake": "Writes QR 2 and 50 dh: takes QR 8 from QR 10, copies the 50 dh."}},
   {"n": 12, "say": "Add the change to the cost and check it makes QR 6.", "ask": "Is it true or false?", "look_for": {"right": "True. QR 5 and 25 dh + 75 dh = QR 6.", "mistake": "Saying false because 75 looks big."}},
   {"n": 13, "say": "The cost is the money paid take away the change.", "ask": "How much does the juice cost?", "look_for": {"right": "QR 1 and 60 dh", "mistake": "Adding to get QR 8 and 40 dh."}},

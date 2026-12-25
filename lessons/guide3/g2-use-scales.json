@@ -10,7 +10,7 @@
   {"n": 8, "say": "Count the gaps from 0 to 100.", "ask": "What is each interval worth?", "look_for": {"right": "10", "mistake": "Does 100 ÷ 11: counts the 11 marks, not the 10 gaps."}},
   {"n": 9, "say": "Find what each interval is worth first.", "ask": "What number does the arrow point to?", "look_for": {"right": "60", "mistake": "Writes 30: counts each gap as 10, not 20."}},
   {"n": 10, "say": "The end number is 200, not 100.", "ask": "What is each interval worth?", "look_for": {"right": "40", "mistake": "Writes 20: does 100 ÷ 5."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is each interval worth?", "look_for": {"right": "Lulwa: 25", "mistake": "Saad: counts the 5 marks, not the spaces."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is each interval worth?", "look_for": {"right": "Lulwa: 25", "mistake": "Saad: counts the 5 marks, not the spaces."}},
   {"n": 12, "say": "Find what each interval is worth first.", "ask": "What numbers do the arrows point to?", "look_for": {"right": "30 and 80", "mistake": "Writes 3 and 8: counts the marks."}},
   {"n": 13, "say": "This scale starts at 100, not 0.", "ask": "What number does the arrow point to?", "look_for": {"right": "150", "mistake": "Writes 50: starts counting at 0."}},
   {"n": 14, "say": "Check the end number: 200 ÷ 10.", "ask": "Is Ebtisam right?", "look_for": {"right": "False. It counts in 20s.", "mistake": "Circles True: does not check the end number."}},

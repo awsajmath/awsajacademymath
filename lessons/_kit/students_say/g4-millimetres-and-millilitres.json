@@ -26,6 +26,7 @@
   "cf4ac5260d": "1 L is a big bottle. / A cup is about / *1 fourth* of 1 L. | A cup holds about / [250 mL]. I circle [b].",
   "a82c1dd705": "2.5 L is 2 L / and *half* a liter. | [2,000] + [500] = [2,500]. / 2.5 L = [2,500] mL.",
   "3e8e18cb0d": "4,500 mm is 4 m / and *half* a meter. | 4,500 ÷ 1,000 = [4.5]. / 4,500 mm = [4.5] m, / not 45 m.",
-  "3f9e9482ed": "m to mm, / I *multiply* by 1,000. / mm to m, I divide. | [2,000] mm, / [6,000] mm, / and [9] m."
+  "3f9e9482ed": "m to mm, / I *multiply* by 1,000. / mm to m, I divide. | [2,000] mm, / [6,000] mm, / and [9] m.",
+  "3fc2fa4120": "Small unit to big unit, / I *divide* by 1,000. | 24,500 ÷ 1,000 = [24.5]. / 24,500 mm = [24.5] m."
  }
 }

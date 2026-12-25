@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is a multiple of 6 always a multiple of 3?",
    "look_for": {
     "right": "Majid: always (6 = 2 × 3, so every multiple of 6 is a multiple of 3)",

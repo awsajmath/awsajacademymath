@@ -64,20 +64,23 @@
   "answer": "2 L"
  },
  "ido-1": {
-  "goal": "We find: what 1 line is worth, then the volume.",
+  "goal": "We decide: liters or milliliters. Then we find the volume.",
   "steps": [
-   "Find 2 labeled marks: 2 L and 4 L. Every mark has a label.",
-   "From 2 L to 4 L is 1 line.",
-   "The top of the water is right on a labeled mark.",
-   "So 1 line is 2 L. The volume is 8 L."
+   "A bucket is big. It holds a lot of water.",
+   "A lot of water: liters. A little water: milliliters.",
+   "From 2 to 4 is 1 line. 1 line is 2 L.",
+   "Count in 2s to the water: 2, 4, 6, 8.",
+   "So circle liters. The volume is 8 L."
   ],
-  "why": "The labels go up by the same jump each time.",
+  "why": "Liters are for a lot of water. The lines go up in 2s.",
   "say": [
-   "1 line is 2 L.",
-   "The water is on a label.",
+   "A bucket holds a lot: liters.",
+   "Each line is 2 L.",
    "The volume is 8 L."
   ],
-  "answer": "1 line = 2 L. The volume is 8 L."
+  "answer": "liters. The volume is 8 L.",
+  "keep": [{"k": "gk", "p": [["em", "🪣", "a bucket: a lot of water", 110]]}, {"k": "gk", "p": [["row", ["em", "🪣", "a lot: liters", 100], ["em", "🥄", "a little: milliliters", 100], {"gap": 60}]]}, {"k": "gk", "p": [["jug", 10, 2, 8, {"u": "L", "l": 2}]]}, {"k": "gk", "p": [["row", ["jug", 10, 2, 8, {"u": "L", "l": 2}], ["trk", ["2", "4", "6", "8"], {}], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["jug", 10, 2, 8, {"u": "L", "l": 2}], ["col", ["opt", [["liters", "now"], "milliliters"], {"per": 4}], ["eq", "Volume = {b:8} L", 36]], {"gap": 40}]]}],
+  "pic": {"first": true, "make": [["Show a bucket. Does it hold a lot or a little?", {"k": "gk", "p": [["em", "🪣", "a bucket", 110]]}], ["Show a spoon. Does it hold a lot or a little?", {"k": "gk", "p": [["em", "🥄", "a spoon", 110]]}], ["Pour water in a bucket up to this line. Count in 2s.", {"k": "gk", "p": [["jug", 10, 2, 8, {"u": "L", "l": 2}]]}]], "see": [["A lot: liters. A little: milliliters. Which one is a bucket?", {"k": "gk", "p": [["row", ["em", "🪣", "a bucket: ?", 100], ["em", "🥄", "a spoon: milliliters", 100], {"gap": 60}]]}], ["Read 2 numbers: 2 and 4. Each line is 2 more.", {"k": "gk", "p": [["jug", 10, 2, 8, {"u": "L", "l": 2}]]}], ["Find the top of the water. Which line is it on?", {"k": "gk", "p": [["jug", 10, 2, 8, {"u": "L", "l": 2}]]}]]}
  },
  "ido-2": {
   "goal": "We find: the volume of water.",

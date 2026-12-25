@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many squares are in each part?",
    "look_for": {
     "right": "Majid: False: the shape is not a rectangle; count: 2 + 2 + 8 = 12 cm²",

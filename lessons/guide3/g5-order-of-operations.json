@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 3 × (2 + 1)?",
    "look_for": {
     "right": "Noor: Step 1: 2 + 1 = 3. Step 2: 3 × 3 = 9.",

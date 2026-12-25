@@ -9,7 +9,7 @@
   {"n": 7, "say": "A flat is one hundred, and it is 10 tens.", "ask": "How many tens are in 100?", "look_for": {"right": "There are 10 tens in 100.", "mistake": "Calling a flat 1, not 100."}},
   {"n": 8, "say": "I touch each flat and count in 100s: 100, 200, 300, 400, 500.", "ask": "What number do 5 flats show?", "look_for": {"right": "500 (5 hundreds)", "mistake": "Writing 5, the number of flats."}},
   {"n": 9, "say": "One flat is 10 tens, so two flats are 20 tens.", "ask": "How many tens are in 200?", "look_for": {"right": "100 = 10 tens, 200 = 20 tens", "mistake": "Saying 2 tens in 200."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What number comes after 300?", "look_for": {"right": "Hessa: 400 (4 hundreds)", "mistake": "Omar: counts the flats, not the hundreds."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What number comes after 300?", "look_for": {"right": "Hessa: 400 (4 hundreds)", "mistake": "Omar: counts the flats, not the hundreds."}},
   {"n": 11, "say": "Count the tens in A and in B.", "ask": "Which picture shows 100?", "look_for": {"right": "A (10 tens = 100). B is 9 tens = 90.", "mistake": "Circling B, which is only 9 tens or 90."}},
   {"n": 12, "say": "We add 100 each time on this track.", "ask": "What comes after 400?", "look_for": {"right": "300, 500, 600", "mistake": "Writing 410 after 400."}},
   {"n": 13, "say": "Each box has 100 pencils, so we count the boxes in 100s.", "ask": "How many pencils are in 4 boxes?", "look_for": {"right": "400 pencils", "mistake": "Writing 4 pencils."}},

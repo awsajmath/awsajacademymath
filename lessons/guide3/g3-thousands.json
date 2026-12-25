@@ -10,7 +10,7 @@
   {"n": 8, "say": "Each jar holds 1,000, so I count in thousands.", "ask": "How many jars are there?", "look_for": {"right": "7,000 candies, seven thousand", "mistake": "Writes 7 candies: counts the jars, not the candies."}},
   {"n": 9, "say": "Let's count back in 1,000s.", "ask": "What comes before 6,000?", "look_for": {"right": "5,000 · 4,000", "mistake": "Writes 5,900: counts back in hundreds."}},
   {"n": 10, "say": "Group the 30 hundreds into tens.", "ask": "How many thousands are 30 hundreds?", "look_for": {"right": "3 thousands · 3,000", "mistake": "Writes 30,000: does not group the hundreds."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What comes after 2,000?", "look_for": {"right": "Omar: 3,000 · 5,000", "mistake": "Amna: counts in hundreds, not thousands."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What comes after 2,000?", "look_for": {"right": "Omar: 3,000 · 5,000", "mistake": "Amna: counts in hundreds, not thousands."}},
   {"n": 12, "say": "Each cube is 1,000.", "ask": "What is the next multiple of 1,000?", "look_for": {"right": "5,000 = five thousand; next is 6,000", "mistake": "Writes 5,001 as the next multiple: adds 1, not 1,000."}},
   {"n": 13, "say": "Let's group the hundreds into tens.", "ask": "How many groups of 10 hundreds?", "look_for": {"right": "40 hundreds = 4 thousands", "mistake": "Writes 40 thousands: does not group the hundreds."}},
   {"n": 14, "say": "Let's check each picture for 4,000.", "ask": "How much is 4 hundreds?", "look_for": {"right": "B and C (A is only 400)", "mistake": "Circles A: sees 4 counters and thinks 4,000."}},

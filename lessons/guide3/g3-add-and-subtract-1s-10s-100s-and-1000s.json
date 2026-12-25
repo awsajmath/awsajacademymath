@@ -10,7 +10,7 @@
   {"n": 8, "say": "I add 2 thousands to 6,347.", "ask": "Which digit goes up by 2?", "look_for": {"right": "8,347", "mistake": "Writes 6,349: adds 2 to the ones."}},
   {"n": 9, "say": "I split the jump of 500 into 300 and 200.", "ask": "What is 4,745 + 300?", "look_for": {"right": "5,245", "mistake": "Writes 4,245: loses the exchanged thousand."}},
   {"n": 10, "say": "Split the jump of 70 into 40 and 30.", "ask": "Do we jump left or right?", "look_for": {"right": "4,675", "mistake": "Writes 4,815: adds 70 instead of subtracting."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 3 hundreds + 2 hundreds?", "look_for": {"right": "Fatima: 5,578", "mistake": "Rashid: reads 200 as 2 thousands."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 3 hundreds + 2 hundreds?", "look_for": {"right": "Fatima: 5,578", "mistake": "Rashid: reads 200 as 2 thousands."}},
   {"n": 12, "say": "Let's add tens to 6,058.", "ask": "What is 5 tens + 5 tens?", "look_for": {"right": "6,088 · 6,108", "mistake": "Writes 6,0108 for 6,058 + 50: does not exchange 10 tens."}},
   {"n": 13, "say": "I take 3 tens from 8,039.", "ask": "How many tens are left?", "look_for": {"right": "8,009", "mistake": "Writes 809: leaves out the 0 that holds the tens."}},
   {"n": 14, "say": "Noor says only the tens digit changes when we take 10s.", "ask": "What is 2,562 − 70?", "look_for": {"right": "No. 2,562 − 70 = 2,492.", "mistake": "Says yes: forgets the hundreds change when we count back past 2,500."}},

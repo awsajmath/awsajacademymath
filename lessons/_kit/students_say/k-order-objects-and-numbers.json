@@ -27,6 +27,7 @@
   "a90edf6be0": "The train is *between* / 3 and 6 cubes. | It has [4] or [5] cubes.",
   "32e03782b3": "The *smallest* / comes first / when we count. | [4] is the smallest.",
   "b1a8635d91": "8 is the *greatest*. / It goes last, / not first. | [2], [6], [8]. / It is [false].",
-  "ac3512faaf": "A has 3. B has 6. / I count C. / The *most* is the greatest. | C has [4]. / The greatest is [B]."
+  "ac3512faaf": "A has 3. B has 6. / I count C. / The *most* is the greatest. | C has [4]. / The greatest is [B].",
+  "13a9feab73": "The shortest train / is the *smallest*. | The longest train / is the greatest. | In order: / [1], [5], [7]."
  }
 }

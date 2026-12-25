@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is an edge a line or a point?",
    "look_for": {
     "right": "Majid: B. The red lines are the edges. A shows the vertices. C shows faces.",

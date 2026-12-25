@@ -8,7 +8,7 @@
   {"n": 6, "say": "Let's check our answers.", "ask": "How many groups are circled?", "look_for": {"right": "5: 5 · 6: No · 7: 2", "mistake": "Writes 4 for C: counts the stars, not the groups."}},
   {"n": 7, "say": "Let's find halves: 2 equal groups.", "ask": "What does “half” mean?", "look_for": {"right": "Half means 1 of 2 equal groups.", "mistake": "Calls any 2 groups halves, equal or not."}},
   {"n": 8, "say": "Let's decide if the groups are halves.", "ask": "Are the groups halves?", "look_for": {"right": "Yes. 3 and 3 are equal. Each group is half of 6.", "mistake": "Writes 3 for the whole: names 1 group, not all 6."}},
-  {"n": 9, "say": "Talk to your partner first. Who is right? Why?", "ask": "Are the groups halves?", "look_for": {"right": "Fatima: No. 2 and 4 are not equal.", "mistake": "Majid: does not check that the groups are equal."}},
+  {"n": 9, "say": "Talk to your partner about who is right and why.", "ask": "Are the groups halves?", "look_for": {"right": "Fatima: No. 2 and 4 are not equal.", "mistake": "Majid: does not check that the groups are equal."}},
   {"n": 10, "say": "Let's find the picture that shows halves.", "ask": "Which shows halves?", "look_for": {"right": "B: 2 equal groups of 3.", "mistake": "Circles C: groups are equal, but there are 3 groups."}},
   {"n": 11, "say": "Let's look at the circled stars.", "ask": "Is half of the stars circled?", "look_for": {"right": "Yes. 4 circled, 4 not circled: equal.", "mistake": "Circles No: sees only 1 ring, so thinks it is not half."}},
   {"n": 12, "say": "Jaber says each group is half.", "ask": "Is Jaber right?", "look_for": {"right": "No. 2 and 3 are not equal groups.", "mistake": "Says Yes: sees 2 groups but does not check equal."}},

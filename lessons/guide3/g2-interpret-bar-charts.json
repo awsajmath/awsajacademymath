@@ -9,7 +9,7 @@
   {"n": 7, "say": "Go to the top of the bar and look across to the scale.", "ask": "What does the scale tell us?", "look_for": {"right": "What each mark is worth.", "mistake": "Reading the gridline below the bar."}},
   {"n": 8, "say": "I go to the top of the bar and look across.", "ask": "How many children chose apple?", "look_for": {"right": "8 children", "mistake": "Reading 7: the gridline below."}},
   {"n": 9, "say": "How many more means find the difference.", "ask": "How many more chose apple than grapes?", "look_for": {"right": "8 − 4 = 4 more", "mistake": "Writes 12: adds 8 + 4, not finds the difference."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which day has the most children?", "look_for": {"right": "Amna: c) Wednesday (50)", "mistake": "Saad: picks the first bar, not the tallest."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which day has the most children?", "look_for": {"right": "Amna: c) Wednesday (50)", "mistake": "Saad: picks the first bar, not the tallest."}},
   {"n": 11, "say": "How many more is the gap between 2 bars.", "ask": "How many more came on Wednesday than Tuesday?", "look_for": {"right": "50 − 30 = 20 more", "mistake": "Writing 80: adding."}},
   {"n": 12, "say": "The scale goes up in 2s, so look between the marks.", "ask": "How many children chose running?", "look_for": {"right": "7 (halfway between 6 and 8)", "mistake": "Says 6: reads the mark below the bar, not halfway to 8."}},
   {"n": 13, "say": "Start at the first star and go as far as you can.", "ask": "How many children have a dog?", "look_for": {"right": "7", "mistake": "Writing 6 for the dog bar."}},

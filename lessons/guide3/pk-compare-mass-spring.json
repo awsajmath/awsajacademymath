@@ -9,7 +9,7 @@
   {"n": 7, "say": "The heavier object is lower.", "ask": "Where is the lighter object?", "look_for": {"right": "The lighter object is higher.", "mistake": "Mixes up heavier and lighter."}},
   {"n": 8, "say": "I look at the balance scale.", "ask": "Which object is heavier?", "look_for": {"right": "The apple is heavier than the strawberry.", "mistake": "Points to the side that is up."}},
   {"n": 9, "say": "I find the lighter object.", "ask": "Which object is lighter?", "look_for": {"right": "The feather is lighter than the brick.", "mistake": "Mixes up heavier and lighter."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which object is heavier?", "look_for": {"right": "Sara: The teddy (its side is lower).", "mistake": "Omar: thinks the high side is heavier."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which object is heavier?", "look_for": {"right": "Sara: The teddy (its side is lower).", "mistake": "Omar: thinks the high side is heavier."}},
   {"n": 11, "say": "Look at the balance scale.", "ask": "Which object is lighter?", "look_for": {"right": "The pencil (its side is higher).", "mistake": "Picks the cubes because they are tall."}},
   {"n": 12, "say": "Here is a big feather and a small shell.", "ask": "Which one is heavier?", "look_for": {"right": "The small shell is heavier than the big feather.", "mistake": "Says the big feather is heavier."}},
   {"n": 13, "say": "Put 2 apples and 1 apple on the scale.", "ask": "Which side is heavier?", "look_for": {"right": "The side with 2 apples.", "mistake": "Thinks both sides are the same."}},

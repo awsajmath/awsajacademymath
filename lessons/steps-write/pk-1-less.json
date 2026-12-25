@@ -169,28 +169,20 @@
   }
  },
  "ido-1": {
-  "goal": "We find: how many buns are left.",
+  "goal": "We find: the number before 4.",
   "steps": [
-   "There were 4 buns. 1 is taken away.",
-   "Count the buns left. How many?",
-   "So 3 buns are left."
+   "Put your finger on 4.",
+   "Step back 1. What number is it?",
+   "So 3 is before 4. Circle 3."
   ],
-  "why": "1 is taken away, and that makes 1 less.",
+  "why": "1 step back is 1 less.",
   "say": [
-   "4 buns. 1 is taken away.",
+   "Start on 4.",
+   "Step back 1.",
    "1 less than 4 is 3."
   ],
-  "answer": "3 buns are left. 1 less than 4 is 3.",
-  "pic": {
-   "fp": "1pf5gjb",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 703, 214], "marks": [["oval", 584, 60, 112, 96]]},
-    {"k": "own", "crop": [-4, -4, 703, 214], "marks": [["t", 59, 184, "1", "k", 30], ["t", 169, 184, "2", "k", 30], ["t", 279, 184, "?", "k", 30]]},
-    {"k": "own", "crop": [-4, -4, 703, 214], "marks": [["t", 59, 184, "1", "k", 30], ["t", 169, 184, "2", "k", 30], ["t", 279, 184, "3", "b", 38]]}
-   ]
-  }
+  "answer": "3 is before 4. 1 less than 4 is 3.",
+  "keep": [{"k": "own", "crop": [-6, -50, 570, 176], "marks": [["ring", 340, 10, 98, 98]]}, {"k": "own", "crop": [-6, -50, 570, 176], "marks": [["ring", 340, 10, 98, 98], ["path", "M389 -4Q334.0 -62 279 -4M292 -9L279 -4L280 -18", "o"], ["fill", 227, 7, 104, 104, "w"], ["t", 279, 59, "?", "k", 30]]}, {"k": "own", "crop": [-6, -50, 570, 176], "marks": [["path", "M389 -4Q334.0 -62 279 -4M292 -9L279 -4L280 -18", "o"], ["ring", 230, 10, 98, 98, "b"]]}]
  },
  "wedo-1": {
   "goal": "We find: how many buns are left.",

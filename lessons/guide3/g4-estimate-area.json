@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "About what is the area?",
    "look_for": {
     "right": "Rashid: Area about 20 cm² (accept 18 to 22).",

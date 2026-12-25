@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: capacity, full and unit.", "ask": "What does “capacity” mean?", "look_for": {"right": "Capacity means how much a container holds when it is full.", "mistake": "Counts cups that are not full."}},
   {"n": 8, "say": "Let's count the full cups that fill the pitcher.", "ask": "How many cups fill the pitcher?", "look_for": {"right": "4", "mistake": "Counts the pitcher too and says 5."}},
   {"n": 9, "say": "Let's fill 2 bottles.", "ask": "How many cups fill 2 bottles?", "look_for": {"right": "6", "mistake": "Writes 3: counts only 1 bottle."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many cups fill the bottle?", "look_for": {"right": "Rashid: 3", "mistake": "Lulwa: counts the bottle too."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many cups fill the bottle?", "look_for": {"right": "Rashid: 3", "mistake": "Lulwa: counts the bottle too."}},
   {"n": 11, "say": "Let's check Rashid.", "ask": "Is Rashid right?", "look_for": {"right": "False. The cups are not full.", "mistake": "Circles True: counts cups that are not full."}},
   {"n": 12, "say": "Let's fill 2 pitchers.", "ask": "How many cups fill 2 pitchers?", "look_for": {"right": "8 (4 and 4 more)", "mistake": "Says 4: counts only 1 pitcher."}},
   {"n": 13, "say": "Let's compare capacity.", "ask": "Which has the greater capacity?", "look_for": {"right": "A (4 cups is more than 2 cups)", "mistake": "Circles B: picks the taller bottle."}},

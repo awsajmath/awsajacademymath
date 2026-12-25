@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many X marks go above each value?",
    "look_for": {
     "right": "Aisha: 1/4: 1 X",

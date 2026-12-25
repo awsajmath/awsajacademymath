@@ -9,7 +9,7 @@
   {"n": 7, "say": "Each tower is 1 more than the one before.", "ask": "What comes before 16?", "look_for": {"right": "15 comes before 16.", "mistake": "Mixes up before and after."}},
   {"n": 8, "say": "The kangaroo takes a tower.", "ask": "Which tower is missing?", "look_for": {"right": "15. 15 comes after 14 and before 16.", "mistake": "Says 16: reads the tower after the gap."}},
   {"n": 9, "say": "The kangaroo takes a different tower.", "ask": "Which tower is missing?", "look_for": {"right": "18. 18 comes after 17 and before 19.", "mistake": "Says 19: the next tower."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which tower is missing?", "look_for": {"right": "Omar: 13. 13 comes after 12 and before 14.", "mistake": "Mariam: reads the tower after the gap."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which tower is missing?", "look_for": {"right": "Omar: 13. 13 comes after 12 and before 14.", "mistake": "Mariam: reads the tower after the gap."}},
   {"n": 11, "say": "Let's find the numbers next to 16.", "ask": "What comes before 16?", "look_for": {"right": "16 comes after 15 and before 17.", "mistake": "Swaps before and after."}},
   {"n": 12, "say": "Let's find the numbers next to 12.", "ask": "What comes before 12?", "look_for": {"right": "12 comes after 11 and before 13.", "mistake": "Says 10 comes before 12: skips 11."}},
   {"n": 13, "say": "Put the towers in order.", "ask": "Which tower is first?", "look_for": {"right": "14, 15, 16, 17 (shortest first).", "mistake": "Puts the tallest first: starts at the wrong end."}},

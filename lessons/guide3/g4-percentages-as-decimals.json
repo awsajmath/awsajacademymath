@@ -75,16 +75,16 @@
   },
   {
    "n": 9,
-   "say": "Count the shaded squares out of 100.",
-   "ask": "What is the shaded part as a percent and a decimal?",
+   "say": "4 squares are 4 hundredths. There are no full columns, so write 0 tenths.",
+   "ask": "What is 4% as a decimal?",
    "look_for": {
-    "right": "45. 45% = 0.45.",
-    "mistake": "Writes 4.5: puts the point in the wrong place."
+    "right": "0.04. And 0.04 < 64%.",
+    "mistake": "Writes 0.4: that is 4 tenths, 40%."
    }
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 0.67 as a percent?",
    "look_for": {
     "right": "Fatima: 67. 67%.",

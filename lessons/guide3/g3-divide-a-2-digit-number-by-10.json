@@ -10,7 +10,7 @@
   {"n": 8, "say": "4 ones become 4 tenths, so I write 0 in the ones.", "ask": "What goes in the ones place?", "look_for": {"right": "0.4", "mistake": "Writes 40: moves the 4 to the left, as if multiplying by 10."}},
   {"n": 9, "say": "Every digit of 32 moves one place to the right.", "ask": "Where do the 2 ones go?", "look_for": {"right": "3.2", "mistake": "Writes 3.02: skips the tenths place."}},
   {"n": 10, "say": "Dhiyab splits 43 into 40 and 3, then divides each part.", "ask": "What is 3 ÷ 10?", "look_for": {"right": "4 + 0.3 = 4.3", "mistake": "Writes 4.03: puts 3 in the hundredths."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Does dividing make the number bigger or smaller?", "look_for": {"right": "Fatima: 3.5", "mistake": "Ali: moves the digits left."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Does dividing make the number bigger or smaller?", "look_for": {"right": "Fatima: 3.5", "mistake": "Ali: moves the digits left."}},
   {"n": 12, "say": "Reem says you cannot divide 13 by 10.", "ask": "Can the digits of 13 move one place right?", "look_for": {"right": "Disagree: 13 ÷ 10 = 1.3", "mistake": "Agrees: thinks only multiples of 10 can be divided by 10."}},
   {"n": 13, "say": "Split 56 into 50 and 6, then divide each part.", "ask": "What is 6 ÷ 10?", "look_for": {"right": "5 + 0.6 = 5.6", "mistake": "Writes 5.06: puts 6 in the hundredths."}},
   {"n": 14, "say": "Ebtisam says 37 ÷ 10 = 370.", "ask": "Does dividing make the number bigger or smaller?", "look_for": {"right": "No, Ebtisam moved the digits left; 37 ÷ 10 = 3.7", "mistake": "Says yes: thinks dividing by 10 adds a 0."}},

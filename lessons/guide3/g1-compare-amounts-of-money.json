@@ -10,7 +10,7 @@
   {"n": 8, "say": "Count each amount before you compare.", "ask": "How much is in B?", "look_for": {"right": "25 dh; 50 dh; B", "mistake": "Circles A because it has more coins."}},
   {"n": 9, "say": "The riyals match, so compare the dirhams.", "ask": "Which is more, 9 dh or 20 dh?", "look_for": {"right": "<", "mistake": "Writes > because 9 is a bigger digit than 2."}},
   {"n": 10, "say": "The dirhams match, so compare the riyals.", "ask": "Which has more riyals?", "look_for": {"right": ">", "mistake": "Writes = because both have 67 dh."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How much is in A?", "look_for": {"right": "Yousef: = (40 dh and 40 dh)", "mistake": "Noor: counts the coins, not their value."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How much is in A?", "look_for": {"right": "Yousef: = (40 dh and 40 dh)", "mistake": "Noor: counts the coins, not their value."}},
   {"n": 12, "say": "The small end of the sign points to the smaller amount.", "ask": "Which is less, QR 6 or QR 10?", "look_for": {"right": "<", "mistake": "Writes >, pointing the sign the wrong way."}},
   {"n": 13, "say": "Both have 23, so look at riyals and dirhams.", "ask": "Which is worth more, 1 riyal or 1 dirham?", "look_for": {"right": "Amal: a riyal is worth more than a dirham", "mistake": "Says they have the same: sees 23 and 23, not QR and dh."}},
   {"n": 14, "say": "More than 1 answer can be right.", "ask": "Is QR 1 more than 50 dh?", "look_for": {"right": "60 dh and QR 1", "mistake": "Misses QR 1 because 1 looks small."}},

@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's look at a full ten frame.", "ask": "Is the ten frame full?", "look_for": {"right": "yes. There are 10.", "mistake": "Counts again from 1."}},
   {"n": 9, "say": "4 red and 6 yellow fill the frame.", "ask": "How many counters are there?", "look_for": {"right": "10", "mistake": "Writes 6 (only yellow)."}},
   {"n": 10, "say": "Let's count counters that are not in a frame.", "ask": "How many counters are there?", "look_for": {"right": "10", "mistake": "Misses one or counts one twice."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many counters in all?", "look_for": {"right": "Majid: 10", "mistake": "Dana: counts only the red counters."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many counters in all?", "look_for": {"right": "Majid: 10", "mistake": "Dana: counts only the red counters."}},
   {"n": 12, "say": "1 space is empty.", "ask": "Is the ten frame full?", "look_for": {"right": "no. 1 more makes 10.", "mistake": "Circles yes: misses the empty space."}},
   {"n": 13, "say": "5 and 5 fill the frame.", "ask": "How many counters are there?", "look_for": {"right": "10", "mistake": "Writes 5: counts only one row."}},
   {"n": 14, "say": "Let's check Amna's idea.", "ask": "Is Amna right?", "look_for": {"right": "False. There are 10 ones in 1 ten.", "mistake": "Circles True: mixes up ones and tens."}},

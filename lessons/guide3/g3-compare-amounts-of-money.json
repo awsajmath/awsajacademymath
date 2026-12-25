@@ -10,7 +10,7 @@
   {"n": 8, "say": "The same digit 3 can have a different value.", "ask": "Is the 3 in riyals or dirhams?", "look_for": {"right": "QR 3. QR 3. 30 dh", "mistake": "Writes QR 3 for all 3: does not check riyals or dirhams."}},
   {"n": 9, "say": "Order the 4 amounts, riyals first.", "ask": "Which amounts have QR 3?", "look_for": {"right": "B, D, C, A", "mistake": "Writes B, C, A, D: orders by the dirhams, not the riyals."}},
   {"n": 10, "say": "I find the value of the notes and the coins.", "ask": "How much are 10 coins of 25 dh?", "look_for": {"right": "A (QR 4 is more than QR 2 and 50 dh)", "mistake": "Circles B because it has more pieces."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Is it 40 dh or 4 dh?", "look_for": {"right": "Dana: >", "mistake": "Hamad: sees 4 in both, not 40 and 4."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Is it 40 dh or 4 dh?", "look_for": {"right": "Dana: >", "mistake": "Hamad: sees 4 in both, not 40 and 4."}},
   {"n": 12, "say": "Find each amount on the number line.", "ask": "Where is QR 1 and 99 dh?", "look_for": {"right": "4 and 50 = B, 9 and 30 = D, 1 and 99 = A, 6 = C", "mistake": "Puts QR 1 and 99 dh near 1, not near 2."}},
   {"n": 13, "say": "I count the value in each box, then compare.", "ask": "How much money is in box A?", "look_for": {"right": "A < B", "mistake": "Says A is more because it has more coins."}},
   {"n": 14, "say": "Class 3A saves QR 24 and 17 dh, and 3B saves QR 27 and 41 dh.", "ask": "Which class has more riyals?", "look_for": {"right": "3B", "mistake": "Says they save the same: sees 2 tens of riyals in both and stops."}},

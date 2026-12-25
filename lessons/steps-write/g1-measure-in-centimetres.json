@@ -80,20 +80,20 @@
   "keep": [{"k": "own", "marks": [["path", "M26 0V114", "r"]]}, {"k": "own", "marks": [["t", 63, 71, "1", "k", 24], ["t", 137, 71, "2", "k", 24], ["t", 211, 71, "3", "k", 24], ["t", 285, 71, "4", "k", 24], ["t", 359, 71, "5", "k", 24], ["t", 433, 71, "6", "k", 24], ["t", 507, 71, "7", "k", 24], ["t", 581, 71, "8", "k", 24], ["t", 655, 71, "?", "k", 24]]}, {"k": "own", "marks": [["t", 63, 71, "1", "k", 24], ["t", 137, 71, "2", "k", 24], ["t", 211, 71, "3", "k", 24], ["t", 285, 71, "4", "k", 24], ["t", 359, 71, "5", "k", 24], ["t", 433, 71, "6", "k", 24], ["t", 507, 71, "7", "k", 24], ["t", 581, 71, "8", "k", 24], ["t", 655, 71, "9", "k", 24], ["t", 310, 147, "9", "b", 26]]}]
  },
  "ido-1": {
-  "goal": "We find: how many cubes long the pencil is.",
+  "goal": "We find: how many cubes long the brush is.",
   "steps": [
-   "The cubes start at one end of the pencil. There are no gaps.",
-   "Touch each cube under the pencil once and count.",
-   "So there are 8 cubes. The pencil is 8 cubes long."
+   "The brush starts over cube 2, not cube 1.",
+   "Cube 1 and cube 12 are not under the brush.",
+   "Count only the green cubes. Touch each one once.",
+   "So the brush is 10 cubes long, not 11."
   ],
-  "why": "The cubes are all the same size with no gaps. The count is the length.",
+  "why": "We count only the cubes under the brush.",
   "say": [
-   "Start at one end.",
-   "No gaps.",
-   "It is 8 cubes long."
+   "Look under the brush.",
+   "Count the green cubes.",
+   "It is 10 cubes long."
   ],
-  "answer": "The pencil is 8 cubes long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "The brush is 10 cubes long."
  },
  "pre-0": {
   "goal": "We find: how many cubes long the pencil is.",

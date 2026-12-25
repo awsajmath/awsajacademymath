@@ -9,7 +9,7 @@
   {"n": 7, "say": "Look from one end to the other end.", "ask": "What is length?", "look_for": {"right": "How long it is, from end to end.", "mistake": "Looks at how fat it is, not end to end."}},
   {"n": 8, "say": "I run a finger along each one.", "ask": "Which object is long?", "look_for": {"right": "The ruler is long.", "mistake": "Picks the feather because it is soft and big."}},
   {"n": 9, "say": "Short is a little from end to end.", "ask": "Which one is short?", "look_for": {"right": "The crayon is short.", "mistake": "Circles the pencil: thinks the thick crayon is long."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which object is short?", "look_for": {"right": "Amna: The ribbon is short. The stick is long.", "mistake": "Khalid: looks at how wide, not how long."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which object is short?", "look_for": {"right": "Amna: The ribbon is short. The stick is long.", "mistake": "Khalid: looks at how wide, not how long."}},
   {"n": 11, "say": "Look at the clip and the pencil.", "ask": "Which object is short?", "look_for": {"right": "The clip is short. The pencil is long.", "mistake": "Circles the pencil: mixes up long and short."}},
   {"n": 12, "say": "Hold the straw.", "ask": "Long or short?", "look_for": {"right": "The straw goes in the long box.", "mistake": "Puts the straw in short because it is thin."}},
   {"n": 13, "say": "Hold the key.", "ask": "Long or short?", "look_for": {"right": "The key goes in the short box.", "mistake": "Puts the key in long: puts every object in one box."}},

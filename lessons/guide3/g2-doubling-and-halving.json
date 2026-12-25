@@ -9,7 +9,7 @@
   {"n": 7, "say": "Double means add the same again; half means 2 equal parts.", "ask": "What is half of 6?", "look_for": {"right": "3", "mistake": "Says 4: takes away 2, not splits 6 into 2 equal parts."}},
   {"n": 8, "say": "Double 4 is 4 and 4 more.", "ask": "What is double 4?", "look_for": {"right": "4 + 4 = 8, 4 × 2 = 8, double 4 = 8", "mistake": "Writes 6: adds 2, not 4 more."}},
   {"n": 9, "say": "I split 8 into 2 equal parts.", "ask": "What is half of 8?", "look_for": {"right": "8 ÷ 2 = 4, half of 8 = 4", "mistake": "Taking away 2 and writing 6."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is double 6?", "look_for": {"right": "Sara: 6 + 6 = 12, 6 × 2 = 12, double 6 = 12", "mistake": "Rashid: adds 2, not 6 more."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is double 6?", "look_for": {"right": "Sara: 6 + 6 = 12, 6 × 2 = 12, double 6 = 12", "mistake": "Rashid: adds 2, not 6 more."}},
   {"n": 11, "say": "Deal the counters one by one into 2 parts.", "ask": "What is half of 12?", "look_for": {"right": "12 ÷ 2 = 6, so double 6 = 12", "mistake": "Making unequal parts: 7 and 5."}},
   {"n": 12, "say": "40 is 4 tens, so let's double 4 tens.", "ask": "What is double 40?", "look_for": {"right": "Double 4 = 8, so double 40 = 80", "mistake": "Writes 44: puts two 4s side by side instead of doubling 4 tens."}},
   {"n": 13, "say": "Doubling means the same amount again.", "ask": "Which picture shows doubling?", "look_for": {"right": "A (3 and 3 more = 6). B only adds 2.", "mistake": "Choosing B because it got bigger."}},

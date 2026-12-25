@@ -440,36 +440,23 @@
   }
  },
  "ido-1": {
-  "goal": "We find: 45 × 6, using 45 × 5 = 225.",
+  "goal": "We find: 560 ÷ 8, 560 ÷ 7 and 35 × 6.",
   "steps": [
-   "45 × 5 = 225. This is 5 groups of 45.",
-   "45 × 6 is 6 groups. That is 1 more group of 45.",
-   "Add 40 first: 225 + 40 = 265.",
-   "So 265 + 5 = 270. 45 × 6 = 225 + 45 = 270."
+   "Start with the fact: 7 × 8 = 56. So 56 ÷ 8 = 7 and 56 ÷ 7 = 8.",
+   "560 is 56 tens. 56 tens ÷ 8 = 7 tens = 70.",
+   "56 tens ÷ 7 = 8 tens = 80.",
+   "35 × 6 is 5 groups of 35 and 1 more group. Add 35 to 175.",
+   "So 560 ÷ 8 = 70, 560 ÷ 7 = 80 and 35 × 6 = 175 + 35 = 210."
   ],
-  "why": "6 groups are 5 groups and 1 more group. We add 1 more 45.",
+  "why": "Division undoes multiplication. 560 is 10 times 56, so each answer is 10 times as big too.",
   "say": [
-   "5 groups are 225.",
-   "Add 1 more group of 45.",
-   "6 groups are 270."
+   "7 × 8 = 56.",
+   "560 is 56 tens.",
+   "1 more group of 35."
   ],
-  "answer": "45 × 6 = 225 + 45 = 270.",
-  "pic": {
-   "fp": "1u4wbjw",
-   "make": [
-    ["Make 1 group of 45 with ten rods and cubes. 5 groups like this make 225.", [{"k": "gk", "p": [["b10", 0, 4, 5, {"lab": "45"}]]}, {"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "45"}]],
-    ["The question is 45 × 6. That is 6 groups. How many more groups do you need?", [{"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "45"}, {"k": "eq", "rows": ["6 − 5 = ?"]}]],
-    ["You need 1 more group. Put 1 more group of 45 with the 225. How much is it now?", [{"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "45", "ring": [5]}, {"k": "eq", "rows": ["225 + 45 = ?"]}]]
-   ],
-   "see": [
-    ["Look at the bar. 5 boxes of 45 make 225.", {"k": "own", "marks": [["path", "M6,58 H436 V122 H6 Z", "r"]]}],
-    ["45 × 6 means 6 boxes of 45. How many more boxes is that than 5?", {"k": "own", "marks": [["path", "M436,58 H522 V122 H436 Z", "r"]]}],
-    ["It is 1 more box of 45. Add 45 to 225. First add 40. 225 + 40 = ?", [{"k": "own", "marks": [["path", "M436,58 H522 V122 H436 Z", "r"]], "h": 150}, {"k": "open", "stops": ["225", "?", " "], "jumps": [[0, 1, "+ 40"]]}]],
-    ["225 + 40 = 265. Now add the 5. Where do you land?", [{"k": "own", "marks": [["path", "M436,58 H522 V122 H436 Z", "r"]], "h": 150}, {"k": "open", "stops": ["225", "265", "?"], "jumps": [[0, 1, "+ 40"], [1, 2, "+ 5"]]}]],
-    ["So write the number you add. Then write the answer to 45 × 6.", [{"k": "own", "marks": [["path", "M436,58 H522 V122 H436 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["45 × 6 = 225 + ?", "45 × 6 = ?"]}]]
-   ]
-  },
-  "fill": ["270", "45", "270"]
+  "answer": "560 ÷ 8 = 70, 560 ÷ 7 = 80 and 35 × 6 = 175 + 35 = 210.",
+  "keep": [[{"k": "arr", "r": 7, "c": 8, "as": "dot", "top": "8", "side": "7", "h": 230}, {"k": "eq", "rows": ["56 ÷ 8 = 7", "56 ÷ 7 = 8"], "size": 36}], {"k": "bar", "rows": [{"n": [8, 7, "7 tens", "b"], "top": "56 tens"}]}, {"k": "bar", "rows": [{"n": [7, 8, "8 tens", "g"], "top": "56 tens"}]}, {"k": "bar", "rows": [{"parts": [[35, "35", "b"], [35, "35", "b"], [35, "35", "b"], [35, "35", "b"], [35, "35", "b"], [35, "35", "y"]], "under": [[0, 4, "175"], [5, 5, "+ 35"]]}]}, {"k": "eq", "rows": ["560 ÷ 8 = 70", "560 ÷ 7 = 80", "35 × 6 = 210"]}],
+  "pic": {"make": [["Put down 7 rows of 8 tens counters. That is 56 tens = 560.", [{"k": "arr", "r": 7, "c": 8, "as": "dot", "top": "8", "side": "7", "h": 230}, {"k": "eq", "rows": ["56 tens = 560"], "size": 30}]], ["Share 56 tens into 8 equal groups. How many tens in 1 group?", [{"k": "arr", "r": 7, "c": 8, "as": "dot", "hc": [0], "top": "8 groups", "h": 230}, {"k": "eq", "rows": ["56 tens ÷ 8 = ? tens"], "size": 30}]], ["Now share 56 tens into 7 equal groups. How many tens in 1 group?", [{"k": "arr", "r": 7, "c": 8, "as": "dot", "hr": [0], "side": "7", "h": 230}, {"k": "eq", "rows": ["56 tens ÷ 7 = ? tens"], "size": 30}]]], "see": [["Use the fact to divide. 56 ÷ 8 = ? and 56 ÷ 7 = ?", [{"k": "arr", "r": 7, "c": 8, "as": "dot", "top": "8", "side": "7", "h": 230}, {"k": "eq", "rows": ["56 ÷ 8 = ?", "56 ÷ 7 = ?"], "size": 30}]], ["Now look at the bar. 5 boxes make 175. How much is 1 more box?", {"k": "bar", "rows": [{"parts": [[35, "35", "b"], [35, "35", "b"], [35, "35", "b"], [35, "35", "b"], [35, "35", "b"], [35, "35", "y"]], "under": [[0, 4, "175"], [5, 5, "+ ?"]]}]}]], "write": [[{"k": "arr", "r": 7, "c": 8, "as": "dot", "top": "8", "side": "7", "h": 230}, {"k": "eq", "rows": ["56 ÷ 8 = 7", "56 ÷ 7 = 8"], "size": 36}], {"k": "bar", "rows": [{"n": [8, 7, "7 tens", "b"], "top": "56 tens"}]}, {"k": "bar", "rows": [{"n": [7, 8, "8 tens", "g"], "top": "56 tens"}]}, {"k": "bar", "rows": [{"parts": [[35, "35", "b"], [35, "35", "b"], [35, "35", "b"], [35, "35", "b"], [35, "35", "b"], [35, "35", "y"]], "under": [[0, 4, "175"], [5, 5, "+ 35"]]}]}, {"k": "eq", "rows": ["560 ÷ 8 = 70", "560 ÷ 7 = 80", "35 × 6 = 210"]}]}
  },
  "wedo-1": {
   "goal": "We find: 64 × 4, using 64 × 5 = 320.",

@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 0.6 + 0.5?",
    "look_for": {
     "right": "Talal: 0.1; 1.1",

@@ -10,7 +10,7 @@
   {"n": 8, "say": "Groups of 5 means 5 in each group.", "ask": "How many groups of 5 make 15?", "look_for": {"right": "3", "mistake": "Writes 5, the size of each group."}},
   {"n": 9, "say": "Share 10 into 5 equal groups.", "ask": "How many are in each group?", "look_for": {"right": "2", "mistake": "Writes 5, the number of groups."}},
   {"n": 10, "say": "Count the jumps of 5.", "ask": "How many jumps of 5 make 30?", "look_for": {"right": "6", "mistake": "Counts the marks and gets 7."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many 5 dh coins make 25 dh?", "look_for": {"right": "Sara: 5", "mistake": "Rashid: counts the dirhams, not the coins."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many 5 dh coins make 25 dh?", "look_for": {"right": "Sara: 5", "mistake": "Rashid: counts the dirhams, not the coins."}},
   {"n": 12, "say": "Use the times fact to help.", "ask": "What is 4 × 5?", "look_for": {"right": "20 · 4", "mistake": "Writes 20 ÷ 5 = 15, taking away 5."}},
   {"n": 13, "say": "Find the 5 times fact that makes 35.", "ask": "What times 5 makes 35?", "look_for": {"right": "False. It is 7.", "mistake": "Agrees with Badr and says 6."}},
   {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "How many groups of 5 make 10?", "look_for": {"right": "2", "mistake": "Writes 5, the size of each group."}},

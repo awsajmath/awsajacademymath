@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What fraction is that?",
    "look_for": {
     "right": "Amna: 1/2 (12 out of 24 is a half)",

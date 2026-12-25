@@ -10,7 +10,7 @@
   {"n": 8, "say": "I hold the right-angle checker on the angle.", "ask": "Is it less than the checker?", "look_for": {"right": "right", "mistake": "Circles acute: does not see the square mark for a right angle."}},
   {"n": 9, "say": "I hold the right-angle checker on this angle.", "ask": "Is it bigger or smaller than the checker?", "look_for": {"right": "acute", "mistake": "Circles obtuse: looks at the length of the lines, not the turn."}},
   {"n": 10, "say": "I check this angle with the right-angle checker too.", "ask": "Do the lines go past the checker?", "look_for": {"right": "obtuse", "mistake": "Circles acute: looks at the length of the lines, not the wide turn."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Is B a turned right angle?", "look_for": {"right": "Nasser: A and C", "mistake": "Amna: does not turn the checker."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Is B a turned right angle?", "look_for": {"right": "Nasser: A and C", "mistake": "Amna: does not turn the checker."}},
   {"n": 12, "say": "Check each angle inside the shape.", "ask": "Which angles fit the checker exactly?", "look_for": {"right": "a and d; c; b", "mistake": "Checks the angles outside the shape."}},
   {"n": 13, "say": "Check this sentence about obtuse angles.", "ask": "Is an obtuse angle wide or small?", "look_for": {"right": "False: it is greater.", "mistake": "Circles True: mixes up obtuse and acute."}},
   {"n": 14, "say": "The clock shows 3 o'clock.", "ask": "How far around is 12 to 3?", "look_for": {"right": "b) right", "mistake": "Circles a) acute: does not see that 12 to 3 is a quarter turn."}},

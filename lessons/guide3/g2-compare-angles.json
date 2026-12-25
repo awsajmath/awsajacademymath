@@ -10,7 +10,7 @@
   {"n": 8, "say": "I hold the right-angle checker on the angle.", "ask": "Is the angle acute or obtuse?", "look_for": {"right": "acute", "mistake": "Circles obtuse: thinks longer arms make a bigger angle."}},
   {"n": 9, "say": "Look at the turn between the two hands.", "ask": "Is the angle acute or obtuse?", "look_for": {"right": "obtuse", "mistake": "Says acute: does not hold the checker; the gap is wider than a right angle."}},
   {"n": 10, "say": "The size of an angle is the turn, not the line length.", "ask": "Which angle is greater?", "look_for": {"right": "c) They are the same. Longer lines do not make a bigger turn.", "mistake": "Choosing A because its lines are longer."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which angles are acute?", "look_for": {"right": "Yousef: A and C", "mistake": "Sara: does not check D with a right angle."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Which angles are acute?", "look_for": {"right": "Yousef: A and C", "mistake": "Sara: does not check D with a right angle."}},
   {"n": 12, "say": "Compare each angle with a right angle.", "ask": "What is the order from smallest to greatest?", "look_for": {"right": "B, C, A (acute, right, obtuse)", "mistake": "Ordering by line length."}},
   {"n": 13, "say": "Look at the turn between the two hands.", "ask": "Is the angle acute or obtuse?", "look_for": {"right": "acute", "mistake": "Says obtuse: looks at the big gap around the other side of the clock."}},
   {"n": 14, "say": "Look at the turn between the two hands.", "ask": "Is the angle acute or obtuse?", "look_for": {"right": "acute", "mistake": "Says obtuse: looks at the big gap around the other side of the clock."}},

@@ -9,7 +9,7 @@
   {"n": 7, "say": "To copy, put each thing in the same place.", "ask": "Where is the car?", "look_for": {"right": "The car is in front of the house.", "mistake": "Names the toy but not where it is."}},
   {"n": 8, "say": "I build a scene and say where things go.", "ask": "Where is the cat?", "look_for": {"right": "The cat is behind the tree; the girl is opposite it.", "mistake": "Names the toys only, not their places."}},
   {"n": 9, "say": "Copy my scene: each thing in the same place.", "ask": "Where does the car go?", "look_for": {"right": "A copy: the car in front of the house.", "mistake": "Puts the car anywhere."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Are the scenes the same?", "look_for": {"right": "Hessa: Different: the car is by the tree, not by the house.", "mistake": "Ali: looks at the toys, not the places."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Are the scenes the same?", "look_for": {"right": "Hessa: Different: the car is by the tree, not by the house.", "mistake": "Ali: looks at the toys, not the places."}},
   {"n": 11, "say": "Copy the scene with the bench.", "ask": "Where does the ball go?", "look_for": {"right": "Under the bench.", "mistake": "Puts the ball on the bench."}},
   {"n": 12, "say": "Build the same tower from the bottom.", "ask": "What color is at the bottom?", "look_for": {"right": "Red at the bottom, then blue, then yellow at the top.", "mistake": "Builds from the top color down."}},
   {"n": 13, "say": "Build the same house with blocks.", "ask": "Where does the roof go?", "look_for": {"right": "Red and blue blocks side by side, the roof on top.", "mistake": "Swaps the red and blue blocks."}},

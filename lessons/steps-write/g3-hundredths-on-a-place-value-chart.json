@@ -100,22 +100,22 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "ido-2": {
-  "goal": "We find: 87 hundredths as tenths and hundredths.",
+  "goal": "We find: 6 tenths and 3 hundredths as hundredths.",
   "steps": [
-   "Put the 87 hundredths in groups of 10.",
-   "Ring each group of 10. Exchange each ring for 1 tenth.",
-   "Count the rings. That is the tenths.",
-   "Count the hundredths not in a ring: 7.",
-   "Write 0 ones, the decimal point, then the tenths and the hundredths.",
-   "So 87 hundredths = 8 tenths and 7 hundredths = 0.87."
+   "Shade 6 tenths and 3 hundredths: 6 columns and 3 small squares.",
+   "Each column is 10 hundredths. Count in 10s: 6 tenths is 60 hundredths.",
+   "Then count on the 3 small squares.",
+   "So 6 tenths and 3 hundredths = 63 hundredths."
   ],
-  "why": "10 hundredths make 1 tenth. 87 hundredths is 8 groups of 10 and 7 more.",
+  "why": "Each tenth is 10 hundredths. 60 hundredths and 3 hundredths is 63 hundredths.",
   "say": [
-   "Ring each 10 hundredths.",
-   "Exchange each ring for 1 tenth.",
-   "8 tenths and 7 hundredths: 0.87."
+   "Each tenth is 10 hundredths.",
+   "Count in 10s, then in 1s.",
+   "It is 63 hundredths."
   ],
-  "answer": "87 hundredths = 8 tenths and 7 hundredths = 0.87."
+  "answer": "6 tenths = 60 hundredths. In all: 63 hundredths.",
+  "keep": [{"k": "sq100", "n": 60, "n2": 3}, [{"k": "sq100", "n": 60, "n2": 3}, {"k": "gk", "p": [["eq", "10, 20, 30, 40, 50, 60", 34]]}], [{"k": "sq100", "n": 60, "n2": 3}, {"k": "gk", "p": [["eq", "60,  61,  62,  [?]", 36]]}], [{"k": "sq100", "n": 60, "n2": 3}, {"k": "gk", "p": [["eq", "60 + 3 = {b:63} hundredths", 36]]}]],
+  "pic": {"first": true, "make": [["Take 6 ten rods and 3 small cubes. A rod is 1 tenth. A cube is 1 hundredth.", {"k": "gk", "p": [["b10", 0, 6, 3, {}]]}], ["Lay 10 cubes on 1 rod. 1 tenth is 10 hundredths.", {"k": "gk", "p": [["b10", 0, 1, 0, {}], ["t", "1 tenth = 10 hundredths", "b", 28]]}], ["Count the rods in 10s. Then count the cubes. How many hundredths?", {"k": "gk", "p": [["b10", 0, 6, 3, {}], ["t", "10, 20, 30 ...", "k", 28]]}]], "see": [["Shade 1 tenth of a hundred square. How many small squares is that?", {"k": "sq100", "n": 10}], ["1 tenth is 10 hundredths. Shade 6 tenths. Count in 10s.", [{"k": "sq100", "n": 60}, {"k": "gk", "p": [["eq", "6 tenths = [?] hundredths", 32]]}]], ["6 tenths is 60 hundredths. Shade 3 more small squares.", [{"k": "sq100", "n": 60, "n2": 3}, {"k": "gk", "p": [["eq", "60 + 3 = [?]", 34]]}]], ["So write how many hundredths in all.", [{"k": "sq100", "n": 60, "n2": 3}, {"k": "gk", "p": [["eq", "In all: [?] hundredths", 32]]}]]]}
  },
  "wedo-1": {
   "goal": "We find: the counters that show 0.24.",

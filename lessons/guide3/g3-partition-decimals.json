@@ -10,7 +10,7 @@
   {"n": 8, "say": "I count the ones, tenths and hundredths.", "ask": "Where does the point go?", "look_for": {"right": "2 ones, 3 tenths, 5 hundredths: 2.35", "mistake": "Writes 235: forgets the decimal point."}},
   {"n": 9, "say": "I count the counters in each column.", "ask": "Which column has the 2 counters?", "look_for": {"right": "4 ones, 2 tenths, 0 hundredths: 4.2", "mistake": "Writes 4.02: puts the 2 in the hundredths."}},
   {"n": 10, "say": "Let's find what each digit of 7.26 is worth.", "ask": "What is the 2 worth?", "look_for": {"right": "7.26 = 7 + 0.2 + 0.06", "mistake": "Writes 7 + 2 + 6: forgets the value of each digit."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Is the 3 before or after the point?", "look_for": {"right": "Fatima: No: the 3 is in the tenths column, 3 tenths (0.3).", "mistake": "Hamad: mixes up tens and tenths."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Is the 3 before or after the point?", "look_for": {"right": "Fatima: No: the 3 is in the tenths column, 3 tenths (0.3).", "mistake": "Hamad: mixes up tens and tenths."}},
   {"n": 12, "say": "Let's count the counters in each column.", "ask": "Which column is empty?", "look_for": {"right": "3.04", "mistake": "Writes 3.4: leaves out the 0."}},
   {"n": 13, "say": "Tenths and hundredths are different columns.", "ask": "What number do the parts make?", "look_for": {"right": "0.29", "mistake": "Writes 0.11: adds 2 + 9."}},
   {"n": 14, "say": "Let's find what each digit of 8.75 is worth.", "ask": "What is the 7 worth?", "look_for": {"right": "8.75 = 8 + 0.7 + 0.05", "mistake": "Writes 8 + 7 + 5: forgets the value of each digit."}},

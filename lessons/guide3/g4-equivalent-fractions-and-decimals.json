@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "4 times 25 makes 100, so do the same to the top.",
-   "ask": "What is 1/4 as a decimal?",
+   "say": "Make the denominator 100. Do the same to the top.",
+   "ask": "What is 11/20 as a decimal?",
    "look_for": {
-    "right": "0.25",
-    "mistake": "Writes 0.4: copies the denominator."
+    "right": "55/100 = 0.55",
+    "mistake": "Writes 0.11: copies the numerator."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 3/4 as a decimal?",
    "look_for": {
     "right": "Sara: 75/100 = 0.75",

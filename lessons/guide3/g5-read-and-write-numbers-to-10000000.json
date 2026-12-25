@@ -75,16 +75,16 @@
   },
   {
    "n": 9,
-   "say": "The thousands group is 046.",
-   "ask": "What is two million, forty-six thousand, one hundred forty-three in digits?",
+   "say": "Each part has 3 digits. Half a million is half of 1,000,000.",
+   "ask": "What is half of 1,000,000?",
    "look_for": {
-    "right": "2,046,143",
-    "mistake": "Writes 2,46,143: leaves out the 0 in the thousands part."
+    "right": "500,000, so one and a half million is 1,500,000.",
+    "mistake": "Writes 3,52,18: leaves out the zeros."
    }
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 3,140,256 in words?",
    "look_for": {
     "right": "Noor: three million, one hundred forty thousand, two hundred fifty-six",

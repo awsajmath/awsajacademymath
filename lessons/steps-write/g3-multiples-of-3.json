@@ -288,37 +288,22 @@
   "seePics": [-1, -1, -1, {"k": "gk", "p": [["cu", [[15, "b"], [1, "r"]], {"per": 3}], ["nl", 0, 21, 1, {"j": [[0, 3, "", 0], [3, 6, "", 0], [6, 9, "", 0], [9, 12, "", 0], [12, 15, "", 0], [15, 18, "", 0], [18, 21, "", 0]], "l": 3, "m": {"16": "r"}}]]}, {"k": "gk", "p": [["eq", "Is 16 a multiple of 3?", 30], ["opt", ["Yes", "No"]]]}]
  },
  "ido-1": {
-  "goal": "We find: 19 × 3.",
+  "goal": "We find: 10 × 3 + 3 × 3. Then we decide: is it a multiple of 3?",
   "steps": [
-   "19 is 10 and 9.",
-   "10 × 3 = 30.",
-   "9 × 3 = 27.",
-   "So 30 + 27 = 57. 19 × 3 = 57."
+   "10 × 3 = 30 and 3 × 3 = 9.",
+   "Add: 30 + 9 = 39.",
+   "Count the groups of 3: 10 and 3 more is 13. None is left over.",
+   "So yes, 39 is a multiple of 3. 39 = 13 × 3."
   ],
-  "why": "19 groups of 3 are 10 groups of 3 and 9 groups of 3.",
+  "why": "A multiple of 3 makes equal groups of 3 with none left over.",
   "say": [
-   "10 groups of 3.",
-   "9 groups of 3.",
-   "Add the 2 parts."
+   "10 groups and 3 more groups.",
+   "30 + 9 = 39.",
+   "39 = 13 × 3."
   ],
-  "answer": "19 × 3 = 57.",
-  "pic": {
-   "fp": "rdimf",
-   "make": [
-    ["Make 10 towers of 3 cubes. How many cubes is that?", {"k": "arr", "r": 3, "c": 10, "as": "cube", "top": "10 towers", "side": "3"}],
-    ["That is 30 cubes. Now make 9 towers of 3. How many cubes is that?", [{"k": "arr", "r": 3, "c": 10, "as": "cube", "top": "30"}, {"k": "arr", "r": 3, "c": 9, "as": "cube", "top": "9 towers", "side": "3"}]],
-    ["That is 27 cubes.", [{"k": "arr", "r": 3, "c": 10, "as": "cube", "top": "30"}, {"k": "arr", "r": 3, "c": 9, "as": "cube", "top": "27"}]],
-    ["Put all the towers together. There are 19 towers of 3. How many cubes in all?", {"k": "arr", "r": 3, "c": 19, "as": "cube", "cuts": [10], "top": "?"}]
-   ],
-   "see": [
-    ["Look at the picture. 19 is split into 10 and 9.", {"k": "own", "marks": [["fill", 143, 222, 56, 42, "w"], ["t", 170, 241, "?", "n", 28], ["fill", 363, 222, 56, 42, "w"], ["t", 390, 241, "?", "n", 28]]}],
-    ["Draw 19 groups of 3. Each column is 1 group of 3.", [{"k": "own", "marks": [["fill", 143, 222, 56, 42, "w"], ["t", 170, 241, "?", "n", 28], ["fill", 363, 222, 56, 42, "w"], ["t", 390, 241, "?", "n", 28]], "h": 170}, {"k": "arr", "r": 3, "c": 19, "as": "dot", "top": "19", "side": "3"}]],
-    ["Cut after 10 groups. How many red dots are in 10 groups of 3?", [{"k": "own", "marks": [["fill", 143, 222, 56, 42, "w"], ["t", 170, 241, "?", "n", 28], ["fill", 363, 222, 56, 42, "w"], ["t", 390, 241, "?", "n", 28]], "h": 170}, {"k": "arr", "r": 3, "c": 19, "as": "dot", "cuts": [10], "side": "3"}]],
-    ["10 × 3 = 30. Now look at 9 groups of 3. How many blue dots?", [{"k": "own", "marks": [["fill", 363, 222, 56, 42, "w"], ["t", 390, 241, "?", "n", 28]], "h": 170}, {"k": "arr", "r": 3, "c": 19, "as": "dot", "cuts": [10], "side": "3"}]],
-    ["9 × 3 = 27. Both parts are ready.", [{"k": "own", "h": 170}, {"k": "arr", "r": 3, "c": 19, "as": "dot", "cuts": [10], "side": "3"}]],
-    ["So add the 2 parts. Write the total.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["30 + 27 = ?"]}]]
-   ]
-  }
+  "answer": "39. Yes, it is a multiple of 3, because 39 = 13 × 3.",
+  "keep": [[{"k": "arr", "r": 3, "c": 13, "as": "dot", "cuts": [10], "side": "3"}, {"k": "gk", "p": [["eq", "10 × 3 = 30     3 × 3 = 9", 34]]}], [{"k": "arr", "r": 3, "c": 13, "as": "dot", "cuts": [10], "side": "3"}, {"k": "gk", "p": [["eq", "30 + 9 = 39", 36]]}], [{"k": "arr", "r": 3, "c": 13, "as": "dot", "cuts": [10], "side": "3", "top": "13 groups"}, {"k": "gk", "p": [["eq", "39 = ? × 3", 36]]}], [{"k": "arr", "r": 3, "c": 13, "as": "dot", "cuts": [10], "side": "3", "top": "13 groups"}, {"k": "gk", "p": [["eq", "39 = {b:13} × 3", 36]]}, {"k": "gk", "p": [["opt", [["Yes", "now"], "No"], {"per": 4}]]}]],
+  "pic": {"first": true, "make": [["Make 10 towers of 3 cubes. How many cubes is that?", {"k": "arr", "r": 3, "c": 10, "as": "cube", "top": "10 towers", "side": "3"}], ["That is 30 cubes. Now make 3 more towers of 3. How many cubes is that?", [{"k": "arr", "r": 3, "c": 10, "as": "cube", "top": "30"}, {"k": "arr", "r": 3, "c": 3, "as": "cube", "top": "3 towers", "side": "3"}]], ["That is 9 cubes. Put all the towers together. How many cubes in all? Is any cube left over?", {"k": "arr", "r": 3, "c": 13, "as": "cube", "cuts": [10], "top": "?"}]], "see": [["Look at 13 groups of 3. The cut is after 10 groups.", {"k": "arr", "r": 3, "c": 13, "as": "dot", "cuts": [10], "side": "3"}], ["10 groups of 3 is 30. 3 groups of 3 is 9. Add them.", [{"k": "arr", "r": 3, "c": 13, "as": "dot", "cuts": [10], "side": "3"}, {"k": "gk", "p": [["eq", "30 + 9 = [?]", 36]]}]], ["Look for dots left over. Every dot is in a group of 3. How many groups?", [{"k": "arr", "r": 3, "c": 13, "as": "dot", "cuts": [10], "side": "3"}, {"k": "gk", "p": [["eq", "39 = [?] × 3", 36]]}]], ["So decide: is 39 a multiple of 3? Circle Yes or No.", [{"k": "arr", "r": 3, "c": 13, "as": "dot", "cuts": [10], "side": "3"}, {"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 4}]]}]]]}
  },
  "wedo-1": {
   "goal": "We find: the multiples of 3 up to 30.",

@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's look at the scale with the apple and candy.", "ask": "Which one is heavier?", "look_for": {"right": "the apple", "mistake": "Circles the candy: thinks the side that goes up is heavier."}},
   {"n": 9, "say": "Let's look at the book and the pencil.", "ask": "Which one is lighter?", "look_for": {"right": "the pencil", "mistake": "Circles the book: thinks the lower side is lighter."}},
   {"n": 10, "say": "The scale is level.", "ask": "Are they the same or not the same?", "look_for": {"right": "the same", "mistake": "Circles not the same: thinks one side must be heavier."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which one is heavier?", "look_for": {"right": "Mariam: the melon", "mistake": "Khalid: thinks the heavier side goes up."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Which one is heavier?", "look_for": {"right": "Mariam: the melon", "mistake": "Khalid: thinks the heavier side goes up."}},
   {"n": 12, "say": "Majid thinks bigger is heavier.", "ask": "Is Majid right?", "look_for": {"right": "False. The can side went down: the can is heavier.", "mistake": "Says true: thinks bigger means heavier."}},
   {"n": 13, "say": "Majid thinks higher is heavier.", "ask": "Is Majid right?", "look_for": {"right": "False. The ball is higher, so it is lighter.", "mistake": "Says true: thinks the higher side is heavier."}},
   {"n": 14, "say": "Let's describe a car.", "ask": "Which words fit the car?", "look_for": {"right": "heavy, large", "mistake": "Circles one word only: misses that 2 words fit."}},

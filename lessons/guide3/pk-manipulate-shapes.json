@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which way must the triangle go?",
    "look_for": {
     "right": "Fatima: Turn it so its square corner is at the bottom right.",

@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: fourth, equal parts, whole.", "ask": "What does “fourth” mean?", "look_for": {"right": "Fourth means 1 of 4 equal parts.", "mistake": "Thinks a fourth means coloring 4 parts."}},
   {"n": 8, "say": "Let's split a circle into 4 equal parts.", "ask": "Where do the 2 lines go?", "look_for": {"right": "2 lines through the middle: up and down, and across", "mistake": "Draws lines off the middle: the parts are not equal."}},
   {"n": 9, "say": "Let's color a fourth of the rectangle.", "ask": "How many parts do you color?", "look_for": {"right": "color any 1 of the 4 parts", "mistake": "Colors 4 parts: thinks a fourth means 4."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Where do the lines go?", "look_for": {"right": "Saad: 2 lines through the middle: 4 equal parts", "mistake": "Amna: makes 3 parts, not 4."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Where do the lines go?", "look_for": {"right": "Saad: 2 lines through the middle: 4 equal parts", "mistake": "Amna: makes 3 parts, not 4."}},
   {"n": 11, "say": "Let's color a fourth of the square.", "ask": "How many triangles do you color?", "look_for": {"right": "color any 1 of the 4 triangles", "mistake": "Says triangles cannot be fourths."}},
   {"n": 12, "say": "Hamad colors all 4 parts.", "ask": "Is Hamad right?", "look_for": {"right": "False. A fourth is 1 part. Hamad colored the whole.", "mistake": "Circles True: thinks 4 colored parts is a fourth."}},
   {"n": 13, "say": "Let's check if a fourth is colored.", "ask": "Is a fourth colored?", "look_for": {"right": "No. The parts are not equal.", "mistake": "Says yes because there are 4 parts."}},

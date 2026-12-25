@@ -8,7 +8,7 @@
   {"n": 6, "say": "Let's check our answers.", "ask": "How many stars are there?", "look_for": {"right": "5: 8 · 6: 3 · 7: 8", "mistake": "Counts a star twice."}},
   {"n": 7, "say": "Let's put things into equal groups and count the groups.", "ask": "What does “grouping” mean?", "look_for": {"right": "Grouping means putting things into equal groups.", "mistake": "Counts the objects, not the groups."}},
   {"n": 8, "say": "Let's circle groups of 2.", "ask": "How many groups of 2 are there?", "look_for": {"right": "4", "mistake": "Says 8: counts the balls, not the groups."}},
-  {"n": 9, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many groups of 3 are there?", "look_for": {"right": "Dana: 2", "mistake": "Rashid: counts the children, not the groups."}},
+  {"n": 9, "say": "Talk to your partner about who is right and why.", "ask": "How many groups of 3 are there?", "look_for": {"right": "Dana: 2", "mistake": "Rashid: counts the children, not the groups."}},
   {"n": 10, "say": "Let's circle groups of 4.", "ask": "How many groups of 4 are there?", "look_for": {"right": "2", "mistake": "Says 8: counts the objects, not the groups."}},
   {"n": 11, "say": "Hamad says 12 counters make 6 groups of 2.", "ask": "Is Hamad right?", "look_for": {"right": "True. Count the rings: 6 groups of 2.", "mistake": "Circles False: thinks 12 counters means 12 groups."}},
   {"n": 12, "say": "Let's circle groups of 5.", "ask": "How many groups of 5 are there?", "look_for": {"right": "4", "mistake": "Rings 10 as 1 group."}},

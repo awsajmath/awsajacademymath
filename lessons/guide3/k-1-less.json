@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's take 1 cube away.", "ask": "What is 1 less than 7?", "look_for": {"right": "6", "mistake": "Writes 8: adds 1 cube, not takes 1 away."}},
   {"n": 9, "say": "Let's use a ten frame.", "ask": "What is 1 less than 9?", "look_for": {"right": "8", "mistake": "Counts the crossed-out counter."}},
   {"n": 10, "say": "Let's use a number track.", "ask": "What is 1 less than 3?", "look_for": {"right": "2", "mistake": "Steps forward to 4."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 1 less than 8?", "look_for": {"right": "Sara: 7", "mistake": "Yousef: adds 1 cube."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 1 less than 8?", "look_for": {"right": "Sara: 7", "mistake": "Yousef: adds 1 cube."}},
   {"n": 12, "say": "Let's roll the dice.", "ask": "What is 1 less than 5?", "look_for": {"right": "4", "mistake": "Writes 6: counts 1 on, not 1 back."}},
   {"n": 13, "say": "Let's count back on the cube stairs.", "ask": "What is 1 less than 4?", "look_for": {"right": "3", "mistake": "Writes 5: goes back up the stairs."}},
   {"n": 14, "say": "Let's fill in the table.", "ask": "What is 1 less than 8?", "look_for": {"right": "7", "mistake": "Writes 9 in the 1 less box."}},

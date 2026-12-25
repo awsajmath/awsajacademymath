@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What times itself makes 9?",
    "look_for": {
     "right": "Dana: Yes. 3 × 3 = 9 makes a full square.",

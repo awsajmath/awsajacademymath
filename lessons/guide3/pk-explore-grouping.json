@@ -9,7 +9,7 @@
   {"n": 7, "say": "Groups of 2 means 2 in each group.", "ask": "How many in each group of 2?", "look_for": {"right": "There are 2 in each group.", "mistake": "Counts the sheep, not the groups."}},
   {"n": 8, "say": "I put 2 sheep in each field.", "ask": "How many fields do we need?", "look_for": {"right": "4 fields: 4 groups of 2, 8 sheep in all.", "mistake": "Says 8: counts the sheep, not the fields."}},
   {"n": 9, "say": "I count the sheep in each field.", "ask": "Are the groups equal?", "look_for": {"right": "Not equal: one field has 3 and one has 1.", "mistake": "Says equal: sees 4 fields, does not count the sheep."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many fields?", "look_for": {"right": "Sara: 2 groups of 4; 8 cows in all.", "mistake": "Yousef: mixes up 4 in each with 4 groups."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many fields?", "look_for": {"right": "Sara: 2 groups of 4; 8 cows in all.", "mistake": "Yousef: mixes up 4 in each with 4 groups."}},
   {"n": 11, "say": "Put the chicks in groups of 3.", "ask": "Is any chick left over?", "look_for": {"right": "3 groups of 3, 1 chick left over.", "mistake": "Puts 4 in the last group to use them all."}},
   {"n": 12, "say": "Put 3 cakes on each plate.", "ask": "How many plates?", "look_for": {"right": "2 plates (2 groups of 3; 6 cakes in all).", "mistake": "Says 3 plates: counts the cakes on one plate."}},
   {"n": 13, "say": "Make groups of 2, then groups of 3.", "ask": "Which makes more groups?", "look_for": {"right": "Groups of 2 make more groups: 3 groups.", "mistake": "Says groups of 3, because 3 is more."}},

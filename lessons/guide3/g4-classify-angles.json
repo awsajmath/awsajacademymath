@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Are angles x and y acute or obtuse?",
    "look_for": {
     "right": "Ali: False. Both angles are 130°, so both are obtuse. The length of the lines does not change the angle.",

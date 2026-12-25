@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which cup is for the small bear?",
    "look_for": {
     "right": "Aisha: The small cup.",

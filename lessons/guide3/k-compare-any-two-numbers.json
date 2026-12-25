@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's compare tens.", "ask": "Which sign: <, > or =?", "look_for": {"right": "40 < 70", "mistake": "Writes > (looks at the first number)."}},
   {"n": 9, "say": "Let's compare bundles.", "ask": "Which sign: <, > or =?", "look_for": {"right": "55 > 44", "mistake": "Writes 55 < 44: points the open side at the smaller number."}},
   {"n": 10, "say": "Let's watch out for traps.", "ask": "Which sign: <, > or =?", "look_for": {"right": "79 < 80 · 100 > 93", "mistake": "Says 79 > 80 because 9 > 0."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which sign: <, > or =?", "look_for": {"right": "Ali: 19 < 41", "mistake": "Noor: compares the ones, not the tens."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Which sign: <, > or =?", "look_for": {"right": "Ali: 19 < 41", "mistake": "Noor: compares the ones, not the tens."}},
   {"n": 12, "say": "Let's compare without a picture.", "ask": "Which sign: <, > or =?", "look_for": {"right": "75 < 86 · 75 > 68", "mistake": "Writes 75 < 68 (8 > 5)."}},
   {"n": 13, "say": "Let's check what Tamim says.", "ask": "Is Tamim right?", "look_for": {"right": "False. Compare the tens first: 1 ten < 4 tens, so 19 < 41.", "mistake": "Thinks 19 > 41 because 9 > 1."}},
   {"n": 14, "say": "Let's choose the true sentence.", "ask": "Which is true?", "look_for": {"right": "b) 51 > 24", "mistake": "Circles a): reads < as greater than."}},

@@ -175,8 +175,6 @@ def apply(slug, d, L):
         if sec.get('Tier 2-3 access'): tiers[k] = sec['Tier 2-3 access']
         put_cell(sheets, was, q, p, None, L['grade'])
         if 'materials' in it: matn.append(((i, bars[i]), it['materials']))
-    if not {'ido-1', 'ido-0'} & (set(d.get('new', {})) | {a for a, _ in d.get('swap', [])}) and 'ido-2' in where:
-        i = where['ido-2']; ss[i] = ss[i].replace('<section data-sec="I Do"', '<section data-sec="I Do" data-exit-skill', 1)   # player/short.js: group lessons show I Do 1 and 3
     it = iter(ss); t = XN.SEC.sub(lambda m: next(it), t)
     for name, v in zip(names, (gp, gs, gi, notes)): t = XN.put(t, name, v)
     open(page, 'w', encoding='utf-8').write(t.rstrip('\n') + f'\n<!--ido-exit {mark}-->\n')
@@ -192,6 +190,18 @@ def apply(slug, d, L):
     return [os.path.join(LES, slug, f) + '@' + ids for f in out]
 
 
+def third(slug, d):
+    """The Exit's skill is on I Do 3: its slide says so (data-exit-skill), and the 2 and 3 group lessons show I Do 1 and 3 (player/short.js)"""
+    if {'ido-1', 'ido-0'} & (set(d.get('new', {})) | {a for a, _ in d.get('swap', [])}): return False
+    page = os.path.join(LES, slug, 'index.html'); t = open(page, encoding='utf-8').read(); n = 0
+    for m in XN.SEC.finditer(t):
+        n += XN.bar(m[0]) == 'I Do'
+        if n == 3:
+            if 'data-exit-skill' not in m[0][:80]: open(page, 'w', encoding='utf-8').write(t[:m.start()] + m[0].replace('<section data-sec="I Do"', '<section data-sec="I Do" data-exit-skill', 1) + t[m.end():])
+            return True
+    return False
+
+
 if __name__ == '__main__':
     from lessons import LESSONS
     byid = {L['id']: L for L in LESSONS}; only = [a for a in sys.argv[1:] if not a.startswith('-')]; pages, done, bad = [], 0, 0
@@ -199,6 +209,7 @@ if __name__ == '__main__':
         if only and slug not in only: continue
         try: r = apply(slug, d, byid[d['id']])
         except Exception as e: bad += 1; print('NOT DONE', slug, type(e).__name__, e, flush=True); continue
+        third(slug, d)
         if r is not None: done += 1; pages += r
     for m in EM.MISS: print('NOT FOUND', *m)
     print(done, 'lessons written,', bad, 'not done,', len(pages), 'sheets changed')

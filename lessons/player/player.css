@@ -583,3 +583,4 @@ section:has(.talkf) .bar span::after{content:"\00a0\00b7\00a0 Talk first"}
 .talkf .tfs{margin:14px 96px 0 0;background:#e3f0e4;border-radius:16px;padding:10px 26px;font-size:40px;line-height:1.25}
 section:has(.answer:not([hidden])) .talkf .tfc.ok{outline:9px solid #c62828;outline-offset:3px}
 section.tfone .frame{display:none!important}
+.talkf .tfl{display:inline-block;width:190px;height:1em;border-bottom:4px solid #1a1a1a;vertical-align:baseline;margin:0 8px}.talkf .tfl.w{width:330px}

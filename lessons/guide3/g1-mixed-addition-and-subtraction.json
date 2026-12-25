@@ -9,7 +9,7 @@
   {"n": 7, "say": "Read the sign first, then add or take away.", "ask": "Which way do we jump when the sign is −?", "look_for": {"right": "Back. The − sign means we jump back.", "mistake": "Jumps on for −: does not read the sign first."}},
   {"n": 8, "say": "+ means jump on, − means jump back.", "ask": "Which way do we jump for 61 − 6?", "look_for": {"right": "63 · 55", "mistake": "Jumps on for 61 − 6 and writes 67."}},
   {"n": 9, "say": "Same numbers, two signs, so check each one.", "ask": "What is 36 − 21?", "look_for": {"right": "57 · 15", "mistake": "Writes 57 for both: adds without reading the sign."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 37 + 6?", "look_for": {"right": "Hamad: 43 · 37", "mistake": "Mariam: jumps back, not on."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is 37 + 6?", "look_for": {"right": "Hamad: 43 · 37", "mistake": "Mariam: jumps back, not on."}},
   {"n": 11, "say": "Same numbers, different signs.", "ask": "What is 45 − 23?", "look_for": {"right": "68 · 22", "mistake": "Writes 68 for both: adds without reading the sign."}},
   {"n": 12, "say": "The whole is 48, so take away.", "ask": "What is 8 − 3?", "look_for": {"right": "35", "mistake": "Writes 61, adding."}},
   {"n": 13, "say": "Look at Omar's bar: it has 2 parts.", "ask": "What is 23 + 14?", "look_for": {"right": "23 + 14 = 37", "mistake": "Writes 9, taking away."}},

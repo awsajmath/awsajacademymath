@@ -28,6 +28,7 @@
   "b17a17b2a4": "Give the first step: 6 + 6 = 12 is written. Student does 12 + 5.",
   "66437f816c": "Choice of 2: show only 9 + 1 + 5 and 9 + 1 + 4. Ask, which makes 15?",
   "590f916ee9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "7a8ffe0657": "Point: point to 7 and 3. Say they make 10. Student adds the 6."
+  "7a8ffe0657": "Point: point to 7 and 3. Say they make 10. Student adds the 6.",
+  "9ad1c5df6a": "Smaller: 7 + ? = 10 first. Then 7 + ? = 11."
  }
 }

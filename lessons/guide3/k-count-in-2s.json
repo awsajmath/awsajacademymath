@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: pair, count in 2s and altogether.", "ask": "What does “pair” mean?", "look_for": {"right": "Pair means 2 things that go together.", "mistake": "Says a pair is 1 thing."}},
   {"n": 8, "say": "Let's fill ten frames 2 at a time.", "ask": "What numbers do you say?", "look_for": {"right": "2, 4, 6, 8, 10", "mistake": "Counts the counters in 1s."}},
   {"n": 9, "say": "Let's count back from 30.", "ask": "What numbers do you say?", "look_for": {"right": "26, 24", "mistake": "Writes 27: counts back 1, not 2."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many socks in all?", "look_for": {"right": "Dana: 12 socks altogether (6 equal groups of 2)", "mistake": "Rashid: counts the pairs, not the socks."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many socks in all?", "look_for": {"right": "Dana: 12 socks altogether (6 equal groups of 2)", "mistake": "Rashid: counts the pairs, not the socks."}},
   {"n": 11, "say": "Let's color the 2s.", "ask": "Can you color the next 3?", "look_for": {"right": "16, 18, 20", "mistake": "Colors 15: counts in 1s, not 2s."}},
   {"n": 12, "say": "Let's count back in 2s.", "ask": "What numbers do you say?", "look_for": {"right": "16, 12", "mistake": "Writes 17: counts back 1, not 2."}},
   {"n": 13, "say": "Let's find Esraa's mistake.", "ask": "Which is Esraa's mistake?", "look_for": {"right": "13. It should be 12.", "mistake": "Agrees with Esraa: does not see 13 is 1 less than 14."}},

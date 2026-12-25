@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's count on with counters.", "ask": "What numbers do you say?", "look_for": {"right": "6, 7", "mistake": "Says 1, 2: counts from 1, not on from 5."}},
   {"n": 9, "say": "Let's count on to 10.", "ask": "What numbers come after 5?", "look_for": {"right": "6, 7, 8, 9, 10", "mistake": "Writes 4, 3, 2: counts back, not on."}},
   {"n": 10, "say": "Let's count on 4.", "ask": "Where do you end?", "look_for": {"right": "7", "mistake": "Ends at 6: counts 3 as the first jump."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What numbers do you say?", "look_for": {"right": "Hessa: 6, 7", "mistake": "Jassim: says 5 again."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What numbers do you say?", "look_for": {"right": "Hessa: 6, 7", "mistake": "Jassim: says 5 again."}},
   {"n": 12, "say": "Let's fill in the number track.", "ask": "What numbers are missing?", "look_for": {"right": "6, 7, 8", "mistake": "Writes 5, 4, 3: counts back, not on."}},
   {"n": 13, "say": "Let's fill the gaps.", "ask": "What numbers are missing?", "look_for": {"right": "4, 5, 6, 8, 9", "mistake": "Writes 3, 4, 5 in the gaps: starts at 3, not 4."}},
   {"n": 14, "say": "Let's start at 6 and count on 3.", "ask": "Where do you end?", "look_for": {"right": "9", "mistake": "Ends at 8: counts 6 as the first jump."}},

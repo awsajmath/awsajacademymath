@@ -9,7 +9,7 @@
   {"n": 7, "say": "The array stays the same, and each counter is worth 10 times as much.", "ask": "What is 15 tens as a number?", "look_for": {"right": "150", "mistake": "Thinks a bigger counter changes the number of counters."}},
   {"n": 8, "say": "I see one array as ones, then tens, then hundreds.", "ask": "What is 3 × 500?", "look_for": {"right": "15 · 150 · 1,500", "mistake": "Writes 150 for 3 × 500: says the wrong unit."}},
   {"n": 9, "say": "I share 18 tens into 3 equal rows.", "ask": "How many tens are in each row?", "look_for": {"right": "6 tens = 60.", "mistake": "Writes 6: forgets that each counter is a ten."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 4 × 60?", "look_for": {"right": "Saad: 24 tens · 240 · 2,400", "mistake": "Sara: writes 2 zeros, not 1."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is 4 × 60?", "look_for": {"right": "Saad: 24 tens · 240 · 2,400", "mistake": "Sara: writes 2 zeros, not 1."}},
   {"n": 11, "say": "We know 36 ÷ 4 = 9.", "ask": "What is 360 ÷ 4?", "look_for": {"right": "9 · 90 · 900", "mistake": "Writes 9 for every answer and forgets the unit."}},
   {"n": 12, "say": "Joud says 12 ÷ 3 = 4, so 12 ÷ 30 = 40.", "ask": "Is Joud right?", "look_for": {"right": "No: 120 ÷ 3 = 40, and 12 ÷ 30 is not 40.", "mistake": "Says yes: thinks division can swap like multiplication."}},
   {"n": 13, "say": "One bus ticket costs QR 30.", "ask": "What fact helps us find 7 × 30?", "look_for": {"right": "QR 210", "mistake": "Writes QR 37: adds 7 and 30."}},

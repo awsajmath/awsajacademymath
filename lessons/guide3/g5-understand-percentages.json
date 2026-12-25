@@ -75,16 +75,16 @@
   },
   {
    "n": 9,
-   "say": "The whole bar is 100%.",
-   "ask": "What is 100 ÷ 4?",
+   "say": "1 part is 25%. I count the 3 shaded parts: 25%, 50%, 75%.",
+   "ask": "What percent is not shaded?",
    "look_for": {
-    "right": "25% in each part (100 ÷ 4 = 25).",
-    "mistake": "Writing 4%: counts the parts."
+    "right": "25%, because 100% − 75% = 25%.",
+    "mistake": "Writes 3% shaded: counts the parts, not the percent."
    }
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How much is each of the 10 parts worth?",
    "look_for": {
     "right": "Amna: No. Each part is 10%: 60%.",

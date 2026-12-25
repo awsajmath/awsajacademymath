@@ -145,36 +145,21 @@
   }
  },
  "ido-1": {
-  "goal": "We find: the number sentence for the 2 boxes",
+  "goal": "We find: the other part. The whole is 7. One part is 2.",
   "steps": [
-   "Count the dots in box 1: 8.",
-   "Box 2 is empty: 0.",
-   "0 adds nothing.",
-   "So 8 + 0 = 8."
+   "The whole is 7. One part is 2.",
+   "Start at 2. Count on to 7.",
+   "Count the jumps: 5 jumps.",
+   "So the other part is 5. 2 + 5 = 7."
   ],
-  "why": "0 is a part that adds nothing. 8 stays 8.",
+  "why": "2 and 5 make 7.",
   "say": [
-   "0 can be a part.",
-   "0 adds nothing.",
-   "8 + 0 = 8."
+   "The whole is 7.",
+   "One part is 2.",
+   "2 + 5 = 7."
   ],
-  "answer": "8 + 0 = 8.",
-  "pic": {
-   "fp": "1ligu3q",
-   "make": [
-    ["Put 8 counters in box 1.", {"k": "own", "crop": [-6, -6, 502, 176]}],
-    ["Put 0 counters in box 2. It stays empty.", {"k": "own", "crop": [-6, -6, 502, 176], "marks": [["path", "M260,4 h226 v118 h-226 Z", "g"]]}],
-    ["Push all the counters together. How many?", [{"k": "own", "crop": [-6, -6, 502, 176], "h": 170}, {"k": "gk", "p": [["eq", "8 + 0 = [?]", 44]]}]]
-   ],
-   "see": [
-    ["Look at the 2 boxes. Each box is a part.", {"k": "own", "crop": [-6, -6, 502, 176]}],
-    ["Count the dots in box 1. How many?", {"k": "own", "crop": [-6, -6, 502, 176], "marks": [["path", "M4,4 h226 v118 h-226 Z", "g"], ["t", 117.0, 146, "?", "k", 30]]}],
-    ["There are 8 dots in box 1.", {"k": "own", "crop": [-6, -6, 502, 176], "marks": [["path", "M4,4 h226 v118 h-226 Z", "g"], ["t", 117.0, 146, "8", "k", 30]]}],
-    ["Look at box 2. How many dots?", {"k": "own", "crop": [-6, -6, 502, 176], "marks": [["path", "M260,4 h226 v118 h-226 Z", "g"], ["t", 117.0, 146, "8", "k", 30], ["t", 373.0, 146, "?", "k", 30]]}],
-    ["Box 2 is empty. We write 0. Did we get more dots?", {"k": "own", "crop": [-6, -6, 502, 176], "marks": [["path", "M260,4 h226 v118 h-226 Z", "g"], ["t", 117.0, 146, "8", "k", 30], ["t", 373.0, 146, "0", "k", 30]]}],
-    ["So write the number sentence.", [{"k": "own", "crop": [-6, -6, 502, 176], "h": 170}, {"k": "gk", "p": [["eq", "8 + 0 = [?]", 44]]}]]
-   ]
-  }
+  "answer": "The other part is 5.",
+  "keep": [{"k": "gk", "p": [["pw", "7", ["2", "?"]]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [2, 7], "jumps": [[2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""], [6, 7, ""]], "lab": 1}, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [2, 7], "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "3"], [5, 6, "4"], [6, 7, "5"]], "lab": 1}, {"k": "gk", "p": [["eq", "2 + [?] = 7", 38]]}], {"k": "gk", "p": [["pw", "7", ["2", "5"]], ["eq", "2 + {b:5} = 7", 38]]}]
  },
  "wedo-0": {
   "goal": "We find: the number sentence for the dots",

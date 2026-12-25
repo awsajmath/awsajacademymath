@@ -10,7 +10,7 @@
   {"n": 8, "say": "I put 8 flowers in each vase and count the vases.", "ask": "How many vases are there?", "look_for": {"right": "2; 16 ÷ 8 = 2", "mistake": "Writing 8: flowers in each vase."}},
   {"n": 9, "say": "I share the cups one at a time onto 8 trays.", "ask": "How many cups are on each tray?", "look_for": {"right": "2; 16 ÷ 8 = 2", "mistake": "Writing 8: the number of trays."}},
   {"n": 10, "say": "Let's count the rows and the counters in each row.", "ask": "What is 40 ÷ 8?", "look_for": {"right": "5. 8.", "mistake": "Writes 8 for 40 ÷ 8: counts the counters in a row, not the rows."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many coins does each person get?", "look_for": {"right": "Nasser: 4 coins; 32 ÷ 8 = 4", "mistake": "Mariam: writes the number of people."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many coins does each person get?", "look_for": {"right": "Nasser: 4 coins; 32 ÷ 8 = 4", "mistake": "Mariam: writes the number of people."}},
   {"n": 12, "say": "Share 24 into 8 equal parts.", "ask": "What is 24 ÷ 8?", "look_for": {"right": "3 (each part is 3)", "mistake": "Writes 8: writes the number of parts, not the size of each part."}},
   {"n": 13, "say": "Each bag holds 8 kg.", "ask": "How many bags are there?", "look_for": {"right": "5 bags; 5 × 8 = 40", "mistake": "Writes 8: writes the kg in each bag, not the number of bags."}},
   {"n": 14, "say": "Count in 8s to find which numbers we land on.", "ask": "Which numbers divide by 8 exactly?", "look_for": {"right": "32 and 64", "mistake": "Circles 28: thinks 28 is in the 8s, but 3 × 8 = 24."}},

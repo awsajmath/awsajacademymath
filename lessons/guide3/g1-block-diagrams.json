@@ -9,7 +9,7 @@
   {"n": 7, "say": "Go to the top of the column and read across to the scale.", "ask": "What does the tallest column show?", "look_for": {"right": "The most. The tallest column has the most children.", "mistake": "Thinks the shortest column is the most."}},
   {"n": 8, "say": "Each block is 1, so read across from the top.", "ask": "How many chose strawberry?", "look_for": {"right": "7 children", "mistake": "Reads the line above the top block and says 8."}},
   {"n": 9, "say": "Look at the gap between the two columns.", "ask": "How many more chose chocolate?", "look_for": {"right": "9 − 7 = 2 more", "mistake": "Writes 16, adding the columns."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which flavor has 0 blocks?", "look_for": {"right": "Reem: lemon", "mistake": "Saad: picks the shortest column with blocks."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which flavor has 0 blocks?", "look_for": {"right": "Reem: lemon", "mistake": "Saad: picks the shortest column with blocks."}},
   {"n": 11, "say": "The tallest column is the most popular.", "ask": "Which color has the most blocks?", "look_for": {"right": "yellow (11)", "mistake": "Circles red: picks the shortest column, not the tallest."}},
   {"n": 12, "say": "Find the gap between yellow and red.", "ask": "What is 11 − 5?", "look_for": {"right": "11 − 5 = 6 more", "mistake": "Writes 16, adding the two columns."}},
   {"n": 13, "say": "Count each number in the table, then shade.", "ask": "How many blocks for football?", "look_for": {"right": "football 8, tennis 5, running 2 blocks", "mistake": "Shades 9 for football: counts the 0 line as a block."}},

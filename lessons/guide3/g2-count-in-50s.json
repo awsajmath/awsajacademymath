@@ -9,7 +9,7 @@
   {"n": 7, "say": "2 fifties make 100, so every second number is a hundred.", "ask": "What is 50 more than 100?", "look_for": {"right": "150", "mistake": "Says 105: adds 5, not 50."}},
   {"n": 8, "say": "I touch each box and count in 50s.", "ask": "How many pencils are there?", "look_for": {"right": "50, 100, 150, 200, 250, 300, 350. There are 350 pencils.", "mistake": "Skipping 150 and saying 50, 100, 200."}},
   {"n": 9, "say": "Count in 5s, then count in 50s and look at the numbers.", "ask": "What is under 15?", "look_for": {"right": "Under 15 is 150. Under 25 is 250.", "mistake": "Writing 105 or 155 under 15."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What comes after 200?", "look_for": {"right": "Nasser: 250 pencils", "mistake": "Reem: counts the last box as 1 pencil."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What comes after 200?", "look_for": {"right": "Nasser: 250 pencils", "mistake": "Reem: counts the last box as 1 pencil."}},
   {"n": 11, "say": "Add 50 each time.", "ask": "What comes after 50?", "look_for": {"right": "100, 200, 250, 350", "mistake": "Writes 55 after 50: adds 5, not 50."}},
   {"n": 12, "say": "Count the money in 50s.", "ask": "How many dirhams are there?", "look_for": {"right": "300 dirhams", "mistake": "Writing 6: counting the coins."}},
   {"n": 13, "say": "Take away 50 each time.", "ask": "What is 50 less than 850?", "look_for": {"right": "800, 700, 650", "mistake": "Writes 900 after 850: counts on, not back."}},

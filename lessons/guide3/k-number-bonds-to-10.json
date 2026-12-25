@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: part, whole and number bond.", "ask": "What does “part” mean?", "look_for": {"right": "Part means some of it.", "mistake": "Calls 6 the whole, not 10."}},
   {"n": 8, "say": "Let's count the 2 colors in a tower of 10.", "ask": "What is the bond?", "look_for": {"right": "4 and 6 make 10. 4 + 6 = 10", "mistake": "Counts the whole tower and says only 10."}},
   {"n": 9, "say": "Let's make 6 cubes into 10.", "ask": "How many more cubes make 10?", "look_for": {"right": "4. 6 + 4 = 10", "mistake": "Writes 16: adds 6 and 10."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the bond to 10?", "look_for": {"right": "Dana: 1 + 9 = 10", "mistake": "Khalid: misses 1 yellow counter."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is the bond to 10?", "look_for": {"right": "Dana: 1 + 9 = 10", "mistake": "Khalid: misses 1 yellow counter."}},
   {"n": 11, "say": "Let's find the missing part of 10.", "ask": "How many more to make 10?", "look_for": {"right": "8. 2 + 8 = 10", "mistake": "Writes 10 in the box: copies the whole."}},
   {"n": 12, "say": "Let's check 10 red and 0 yellow.", "ask": "Is it a bond to 10?", "look_for": {"right": "Yes. 10 + 0 = 10", "mistake": "Says No: thinks 0 is not a part."}},
   {"n": 13, "say": "Let's find the empty swings.", "ask": "How many swings are empty?", "look_for": {"right": "5 swings. 5 + 5 = 10", "mistake": "Writes 10: counts all the swings."}},

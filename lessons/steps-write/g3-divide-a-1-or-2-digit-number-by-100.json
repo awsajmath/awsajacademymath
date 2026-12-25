@@ -51,21 +51,23 @@
   "answer": "8 ÷ 100 = 0.08."
  },
  "ido-1": {
-  "goal": "We find: 32 ÷ 100.",
+  "goal": "We find: 32 ÷ 100 = ? and ? ÷ 100 = 0.7.",
   "steps": [
-   "Write 32 in a place value chart: 3 tens and 2 ones.",
-   "÷ 100: every digit moves 2 places to the right.",
-   "3 tens become 3 tenths. 2 ones become 2 hundredths.",
-   "Write 0 in the ones.",
-   "So 32 ÷ 100 = 0.32."
+   "32 ÷ 100: every digit moves 2 places to the right.",
+   "3 tens become 3 tenths. 2 ones become 2 hundredths. 32 ÷ 100 = 0.32.",
+   "? ÷ 100 = 0.7. Go back: 0.7 × 100.",
+   "× 100: the 7 moves 2 places to the left. 7 tenths become 7 tens.",
+   "So 32 ÷ 100 = 0.32 and 70 ÷ 100 = 0.7."
   ],
-  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 0.32 × 100 = 32.",
+  "why": "× 100 undoes ÷ 100. Check: 70 ÷ 100 = 0.7.",
   "say": [
    "÷ 100: 2 places right.",
-   "Write 0 in the ones.",
-   "32 ÷ 100 = 0.32."
+   "Go back: 2 places left.",
+   "70 ÷ 100 = 0.7."
   ],
-  "answer": "32 ÷ 100 = 0.32."
+  "answer": "32 ÷ 100 = 0.32 and 70 ÷ 100 = 0.7.",
+  "keep": [[{"k": "pv", "cols": "T O . t h", "rows": [["start", "32"], ["÷ 100", ".??"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "32 ÷ 100 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t h", "rows": [["start", "32"], ["÷ 100", "0.32"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "32 ÷ 100 = {b:0.32}", 36]]}], [{"k": "pv", "cols": "T O . t", "rows": [["start", "0.7"], ["× 100", ""]], "same": true}, {"k": "gk", "p": [["eq", "[?] ÷ 100 = 0.7", 36], ["eq", "0.7 × 100 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t", "rows": [["start", "0.7"], ["× 100", "70"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "0.7 × 100 = {b:70}", 36]]}], [{"k": "gk", "p": [["eq", "32 ÷ 100 = {b:0.32}", 36], ["eq", "{b:70} ÷ 100 = 0.7", 36]]}]],
+  "pic": {"make": [["Put 32 on a chart: 3 tens and 2 ones. Move every digit 2 places right.", [{"k": "pv", "cols": "T O . t h", "rows": [["start", "32"], ["÷ 100", ".??"]], "same": true, "move": [0, 1]}]], ["Now put 7 in the tenths: 0.7. Which number did we start with?", [{"k": "pv", "cols": "T O . t", "rows": [["start", "??"], ["÷ 100", "0.7"]], "same": true}]], ["Go back. Move the 7 two places left.", [{"k": "pv", "cols": "T O . t", "rows": [["now", "0.7"], ["go back", "??"]], "same": true, "move": [0, 1]}]]], "see": [["Look at the chart. ÷ 100: each digit jumps 2 places right.", {"k": "pv", "cols": "T O . t h", "rows": [["start", "32"], ["÷ 100", "???"]], "same": true, "move": [0, 1]}], ["Look at ? ÷ 100 = 0.7. The first number is bigger. Jump 2 places left.", [{"k": "gk", "p": [["eq", "[?] ÷ 100 = 0.7", 36], ["eq", "0.7 × 100 = [?]", 36]]}]]]}
  },
  "wedo-0": {
   "goal": "We decide: is 48 ÷ 100 = 40.08?",

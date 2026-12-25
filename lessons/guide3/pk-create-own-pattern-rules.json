@@ -9,7 +9,7 @@
   {"n": 7, "say": "I choose a rule and do it again and again.", "ask": "What does finish mean?", "look_for": {"right": "Make it to the end.", "mistake": "Stops after one go of the rule."}},
   {"n": 8, "say": "Look at the puppet's pattern.", "ask": "What is the rule?", "look_for": {"right": "The rule is green, blue, red.", "mistake": "Says green, blue: misses red."}},
   {"n": 9, "say": "My rule is stick, stone, stone.", "ask": "Is it a pattern?", "look_for": {"right": "Yes: stick, stone, stone, again and again.", "mistake": "Puts stick, stone, stick."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What are the last 3 beads?", "look_for": {"right": "Nasser: Red, red, blue (the last 3 beads).", "mistake": "Sara: puts blue 2 times."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What are the last 3 beads?", "look_for": {"right": "Nasser: Red, red, blue (the last 3 beads).", "mistake": "Sara: puts blue 2 times."}},
   {"n": 11, "say": "The puppet stopped after 1 go.", "ask": "Is it a pattern?", "look_for": {"right": "Not yet. Do the rule again: cup, cup, spoon.", "mistake": "Says yes, it is a pattern."}},
   {"n": 12, "say": "The pattern goes around a plate.", "ask": "What is the rule?", "look_for": {"right": "Red, yellow (or yellow, red: start anywhere).", "mistake": "Thinks it is wrong to start at yellow."}},
   {"n": 13, "say": "Guess my rule.", "ask": "What is my rule?", "look_for": {"right": "Palm, palm, camel.", "mistake": "Says palm, camel: misses a palm."}},

@@ -10,7 +10,7 @@
   {"n": 8, "say": "It is morning, so I write a.m.", "ask": "Where is the short hand?", "look_for": {"right": "6:10 a.m.", "mistake": "Writes 2:30: reads the long hand as the hour."}},
   {"n": 9, "say": "It is evening, and the hour hand is just before 8.", "ask": "Has the hour hand reached 8 yet?", "look_for": {"right": "7:55 p.m.", "mistake": "Writes 8:55: the hour hand is near 8, so reads the hour as 8."}},
   {"n": 10, "say": "I jump to 2:00, then jump the rest.", "ask": "How many minutes from 1:40 to 2:00?", "look_for": {"right": "2:15 p.m.", "mistake": "Writes 1:75: forgets 60 minutes make the next hour."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which hand is the hour hand?", "look_for": {"right": "Sara: 11:40 p.m.", "mistake": "Jassim: swaps the 2 hands."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Which hand is the hour hand?", "look_for": {"right": "Sara: 11:40 p.m.", "mistake": "Jassim: swaps the 2 hands."}},
   {"n": 12, "say": "Amal says the clock shows 5:03.", "ask": "How many minutes is the minute hand on 3?", "look_for": {"right": "False. 5:15.", "mistake": "Circles True: counts in 1s, not 5s."}},
   {"n": 13, "say": "Draw the hands to show 10:40.", "ask": "Where does the hour hand go after 40 minutes?", "look_for": {"right": "Minute hand on 8. Hour hand between 10 and 11.", "mistake": "Puts the hour hand right on 10."}},
   {"n": 14, "say": "Aisha starts at 9:40 a.m. and reads for 70 minutes.", "ask": "How many minutes from 9:40 to 10:00?", "look_for": {"right": "10:50 a.m.", "mistake": "Writes 9:110: adds 70 to the minutes."}},

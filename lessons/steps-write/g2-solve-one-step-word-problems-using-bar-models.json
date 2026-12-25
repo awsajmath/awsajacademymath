@@ -120,23 +120,19 @@
  "ido-1": {
   "goal": "We find: how many balloons are left.",
   "steps": [
-   "Read the story two times.",
-   "Circle 48 and 23.",
-   "Draw a Take away bar. The whole is 48. 23 go away. The part that is left is the ? box.",
-   "Take the part from the whole: 48 − 23.",
-   "Write 48 − 23 in columns. Start with the ones.",
+   "Read the story two times. Circle 48 and 23.",
+   "48 is all the balloons at the start. Write 48 on top.",
+   "23 pop. Write 23 in one part. Write ? in the other part.",
+   "A part is missing, so subtract: 48 − 23 = ?",
    "So 48 − 23 = 25. 25 balloons are left."
   ],
-  "why": "A part is missing. We take the part we know from the whole. Check: 23 + 25 = 48.",
+  "why": "The whole take away one part is the other part. Check: 23 + 25 = 48.",
   "say": [
+   "48 is the whole.",
    "A part is missing.",
-   "48 − 23 = 25.",
-   "25 balloons are left."
+   "48 − 23 = 25."
   ],
-  "answer": "48 − 23 = 25. 25 balloons are left.",
-  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[23, "23", "r"], [25, "25", "g"]], "top": "48"}]}, {"k": "eq", "rows": ["48 − 23 = 25"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many balloons are left.", "k", 26]}, {"k": "story", "nums": ["48", "23"], "q": "Find how many balloons are left."}, {"k": "bar", "rows": [{"parts": [[23, "23", "r"], [25, "?", "o", "d"]], "top": "48"}]}, [{"k": "bar", "rows": [{"parts": [[23, "23", "r"], [25, "?", "o", "d"]], "top": "48"}]}, {"k": "eq", "rows": ["48 − 23 = ?"]}], {"k": "col", "op": "−", "rows": ["48", "23"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[23, "23", "r"], [25, "?", "o", "d"]], "top": "48"}]}, {"k": "eq", "rows": ["48 − 23 = ?"]}]],
-  "makePics": [{"k": "gk", "p": [["b10", 0, 4, 8, {}]]}, {"k": "gk", "p": [["b10", 0, 4, 8, {"x": [0, 2, 3]}]]}, [{"k": "gk", "p": [["b10", 0, 4, 8, {"x": [0, 2, 3]}]]}, {"k": "eq", "rows": ["48 − 23 = ?"]}]]
+  "answer": "48 − 23 = 25. 25 balloons are left."
  },
  "ido-2": {
   "goal": "We find: how many more stickers Asma has than Saad.",

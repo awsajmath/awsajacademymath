@@ -9,7 +9,7 @@
   {"n": 7, "say": "Add the riyals, then add the dirhams.", "ask": "What is QR 2 + QR 2?", "look_for": {"right": "QR 4", "mistake": "Adding riyals and dirhams together as one number."}},
   {"n": 8, "say": "I add the riyals, then I add the dirhams.", "ask": "How much does Dana spend?", "look_for": {"right": "QR 4 and 35 dh", "mistake": "Writes QR 39: adds the riyals and dirhams as one number."}},
   {"n": 9, "say": "50 dh and 50 dh make 100 dh, which is QR 1.", "ask": "What is the total?", "look_for": {"right": "QR 10 and 0 dh (QR 10)", "mistake": "Writes QR 9 and 100 dh: does not exchange 100 dh for QR 1."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the total?", "look_for": {"right": "Hessa: QR 8 and 32 dh", "mistake": "Omar: adds riyals and dirhams as one number."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is the total?", "look_for": {"right": "Hessa: QR 8 and 32 dh", "mistake": "Omar: adds riyals and dirhams as one number."}},
   {"n": 11, "say": "Add the riyals, then add the dirhams.", "ask": "What is QR 6 and 30 dh + QR 1 and 41 dh?", "look_for": {"right": "QR 7 and 71 dh", "mistake": "Writes 71 dh only: forgets to add the riyals."}},
   {"n": 12, "say": "Both parts are known, so we add.", "ask": "How much money do they have altogether?", "look_for": {"right": "QR 8 and 80 dh", "mistake": "Writes QR 4 and 30 dh: takes away, not adds."}},
   {"n": 13, "say": "Add the dirhams first, then exchange 100 dh for QR 1.", "ask": "What is the total?", "look_for": {"right": "QR 10 and 25 dh", "mistake": "Writes QR 9 and 125 dh: does not exchange 100 dh for QR 1."}},

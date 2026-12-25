@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How can you write 5/6 as a sum?",
    "look_for": {
     "right": "Lulwa: For example 5/6 = 2/6 + 3/6 (or 1/6 + 4/6)",

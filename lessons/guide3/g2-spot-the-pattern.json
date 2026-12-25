@@ -10,7 +10,7 @@
   {"n": 8, "say": "Only one digit changes each time.", "ask": "What is 444 + 20?", "look_for": {"right": "446 (ones digit changes) · 464 (tens digit) · 644 (hundreds digit)", "mistake": "Writes 446 for 444 + 20: adds 2 ones, not 2 tens."}},
   {"n": 9, "say": "Work back: take away 50.", "ask": "What number went in?", "look_for": {"right": "845 (895 − 50)", "mistake": "Writes 945: adds 50 instead of working back."}},
   {"n": 10, "say": "The machine adds 50, so the tens change.", "ask": "What comes out of the machine?", "look_for": {"right": "281", "mistake": "Writing 236: adding 5 ones."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which digit changed?", "look_for": {"right": "Aisha: tens", "mistake": "Yousef: thinks adding always changes the ones."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Which digit changed?", "look_for": {"right": "Aisha: tens", "mistake": "Yousef: thinks adding always changes the ones."}},
   {"n": 12, "say": "The machine adds 50, so the tens change.", "ask": "What comes out of the machine?", "look_for": {"right": "367", "mistake": "Writes 322: adds 5 ones, not 5 tens."}},
   {"n": 13, "say": "Only one digit changes each time.", "ask": "What is 666 − 20?", "look_for": {"right": "664 (ones digit changes) · 646 (tens digit) · 466 (hundreds digit)", "mistake": "Writes 664 for 666 − 20: takes away 2 ones, not 2 tens."}},
   {"n": 14, "say": "Subtract the ones, then the tens, then the hundreds.", "ask": "What is the answer?", "look_for": {"right": "728", "mistake": "Writes 746: lines up the 2 under the ones, not the tens."}},

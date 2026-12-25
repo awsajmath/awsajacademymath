@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 1 more and 1 less.", "ask": "What does “1 more” mean?", "look_for": {"right": "1 more means add 1: the next number.", "mistake": "Says 1 more than 15 is 14: steps left."}},
   {"n": 8, "say": "Let's find 1 more than 13.", "ask": "How many balls now?", "look_for": {"right": "1 more than 13 is 14.", "mistake": "Says 13: forgets the new ball."}},
   {"n": 9, "say": "Let's find 1 less than 11.", "ask": "How many apples are left?", "look_for": {"right": "1 less than 11 is 10.", "mistake": "Says 12 (adding)."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many balls now?", "look_for": {"right": "Dana: 1 more than 16 is 17.", "mistake": "Saad: does not add the new ball."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many balls now?", "look_for": {"right": "Dana: 1 more than 16 is 17.", "mistake": "Saad: does not add the new ball."}},
   {"n": 11, "say": "Let's find 1 less than 19.", "ask": "What is 1 less than 19?", "look_for": {"right": "1 less than 19 is 18.", "mistake": "Writes 20 (adding)."}},
   {"n": 12, "say": "Let's find 1 more than 12 on the track.", "ask": "What is 1 more than 12?", "look_for": {"right": "1 more than 12 is 13.", "mistake": "Writes 11 (stepping left)."}},
   {"n": 13, "say": "Let's find 1 less than 20 on the track.", "ask": "What is 1 less than 20?", "look_for": {"right": "1 less than 20 is 19.", "mistake": "Writes 21: steps right, not left."}},

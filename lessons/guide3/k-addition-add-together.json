@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's add together.", "ask": "What does “part” mean?", "look_for": {"right": "Part means one group.", "mistake": "Points to a part as the whole."}},
   {"n": 8, "say": "Let's make a tower with 2 colors.", "ask": "What is the number sentence?", "look_for": {"right": "5 + 2 = 7. The whole is 7.", "mistake": "Says 5: counts one color only."}},
   {"n": 9, "say": "Let's find how many pets.", "ask": "How many pets in all?", "look_for": {"right": "5 pets. 1 + 4 = 5", "mistake": "Writes 4 or 1 in the whole: counts one part."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many candies in all?", "look_for": {"right": "Reem: 2 + 4 = 6. The whole is 6.", "mistake": "Yousef: counts only the green candies."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many candies in all?", "look_for": {"right": "Reem: 2 + 4 = 6. The whole is 6.", "mistake": "Yousef: counts only the green candies."}},
   {"n": 11, "say": "Let's find how many cars in all.", "ask": "How many cars in all?", "look_for": {"right": "9 cars. 3 + 6 = 9", "mistake": "Says 10: sees a nearly full frame as full."}},
   {"n": 12, "say": "Let's draw counters for the candies.", "ask": "How many candies in all?", "look_for": {"right": "7 candies. 6 + 1 = 7", "mistake": "Draws 6 counters and forgets the 1 green candy."}},
   {"n": 13, "say": "Lulwa says the whole is 10, so let's check.", "ask": "What is 2 + 3?", "look_for": {"right": "5. Lulwa is wrong.", "mistake": "Agrees with Lulwa and says 10 without counting."}},

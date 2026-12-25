@@ -9,7 +9,7 @@
   {"n": 7, "say": "After 10 we say 11, 12, 13.", "ask": "What comes after 11?", "look_for": {"right": "12 comes after 11.", "mistake": "Says 21: mixes up 12 and 21."}},
   {"n": 8, "say": "The children count around the circle.", "ask": "What comes after 10?", "look_for": {"right": "11. 11 comes after 10.", "mistake": "Says 12: skips 11."}},
   {"n": 9, "say": "Let's count on from 10.", "ask": "What comes after 12?", "look_for": {"right": "13. 13 comes after 12.", "mistake": "Says thirty, not thirteen."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What comes after 11?", "look_for": {"right": "Lulwa: 12. 12 comes after 11.", "mistake": "Saad: skips 12."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What comes after 11?", "look_for": {"right": "Lulwa: 12. 12 comes after 11.", "mistake": "Saad: skips 12."}},
   {"n": 11, "say": "Let's count: 11, 12.", "ask": "Which number comes next?", "look_for": {"right": "13. 13 is the next number.", "mistake": "Says 14: skips 13."}},
   {"n": 12, "say": "10 and 1, 10 and 2, 10 and 3.", "ask": "What do you notice?", "look_for": {"right": "11, 12, 13: 10 and 1 more each time.", "mistake": "Counts the full frame each time."}},
   {"n": 13, "say": "Roll the dot cube and count on to 13.", "ask": "Where do you land?", "look_for": {"right": "From 10, roll 3: 11, 12, 13. Land on 13.", "mistake": "Lands on 11: counts 10, the square it is on."}},

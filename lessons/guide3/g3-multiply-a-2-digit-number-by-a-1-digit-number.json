@@ -10,7 +10,7 @@
   {"n": 8, "say": "I build 21 four times, then count the ones and tens.", "ask": "What is 20 × 4?", "look_for": {"right": "84: 4 + 80", "mistake": "Writes 8 for the tens: forgets 8 tens is 80."}},
   {"n": 9, "say": "I multiply the ones, then the tens, in columns.", "ask": "What is 30 × 4?", "look_for": {"right": "8 + 120 = 128", "mistake": "Writes 12 for 30 × 4: forgets the 0 in the ones."}},
   {"n": 10, "say": "4 × 4 = 16, so I write 6 and exchange 1 ten.", "ask": "How many tens in all?", "look_for": {"right": "96: 9 tens and 6 ones", "mistake": "Writes 86: forgets to add the exchanged ten."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What do 10 ones make?", "look_for": {"right": "Dana: 16 tens = 160", "mistake": "Saad: does not exchange 10 ones for 1 ten."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What do 10 ones make?", "look_for": {"right": "Dana: 16 tens = 160", "mistake": "Saad: does not exchange 10 ones for 1 ten."}},
   {"n": 12, "say": "Let's multiply 8 by 6, then 20 by 6.", "ask": "What is 20 × 6?", "look_for": {"right": "48, 120, 168", "mistake": "Writes 12 for 20 × 6: forgets it is 12 tens."}},
   {"n": 13, "say": "Amal says 8 × 42 = 326.", "ask": "Do you agree with Amal?", "look_for": {"right": "Disagree: the answer is 336.", "mistake": "Agrees: does not add the exchanged ten from 2 × 8 = 16."}},
   {"n": 14, "say": "56 tickets are sold for QR 5 each.", "ask": "What is 56 × 5?", "look_for": {"right": "30 + 250 = 280, so QR 280.", "mistake": "Writes QR 61: adds 56 + 5 instead of multiplying."}},

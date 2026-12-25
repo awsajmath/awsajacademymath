@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's compare 4 cubes and 7 cubes.", "ask": "Which sign: <, > or =?", "look_for": {"right": "4 is less than 7. 4 < 7", "mistake": "Draws >: points the open side at 4."}},
   {"n": 9, "say": "Let's compare five and two.", "ask": "Which sign: <, > or =?", "look_for": {"right": "Five is greater than two. 5 > 2", "mistake": "Draws <: points the open side at 2."}},
   {"n": 10, "say": "Let's compare 3 cubes and 3 cubes.", "ask": "Which sign: <, > or =?", "look_for": {"right": "3 is equal to 3. 3 = 3", "mistake": "Writes < or >: thinks one side must be bigger."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which sign: <, > or =?", "look_for": {"right": "Hessa: 6 < 9", "mistake": "Ali: points the open side at 6."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Which sign: <, > or =?", "look_for": {"right": "Hessa: 6 < 9", "mistake": "Ali: points the open side at 6."}},
   {"n": 12, "say": "Let's compare 2 ten frames: 8 and 6.", "ask": "Which sign: <, > or =?", "look_for": {"right": "8 > 6", "mistake": "Draws <: points the open side at 6."}},
   {"n": 13, "say": "Let's find the card that is not true.", "ask": "Which one is the false card?", "look_for": {"right": "3 > 6 is false. 3 is less than 6.", "mistake": "Circles 7 < 10 (thinks 7 is greater)."}},
   {"n": 14, "say": "Let's compare 3 cars and 5 cars.", "ask": "Which sign: <, > or =?", "look_for": {"right": "3 < 5", "mistake": "Writes >: points the open side at 3."}},

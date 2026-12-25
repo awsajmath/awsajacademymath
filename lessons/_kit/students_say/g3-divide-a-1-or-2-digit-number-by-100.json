@@ -22,6 +22,7 @@
   "b16948e0cb": "Divide by 100: / every digit moves / *2 places right*. | 86 ÷ 100 = [0.86]. / I circle [b].",
   "d6bddcd738": "Divide by 100: / every digit moves / *2 places right*. | 7 ÷ 100 = 0.07 is [true]. / 45 ÷ 100 = 4.5 is [false]. / 60 ÷ 100 = 0.6 is [true].",
   "db9b0a6914": "First add. / 100 dh is QR 1, / so I *divide by 100*. | 23 + 35 = [58] dh. / [58] ÷ 100 = QR [0.58].",
-  "dfb3ad54fc": "*Every digit* moves, / not only the 8. | 48 ÷ 100 = [0.48]. / Ahmed is [not right]. / I circle [No]."
+  "dfb3ad54fc": "*Every digit* moves, / not only the 8. | 48 ÷ 100 = [0.48]. / Ahmed is [not right]. / I circle [No].",
+  "ef8cd9ad96": "÷ 100: 2 places *right*. / Go back: 2 places *left*. | 32 ÷ 100 = [0.32]. / [70] ÷ 100 = 0.7."
  }
 }

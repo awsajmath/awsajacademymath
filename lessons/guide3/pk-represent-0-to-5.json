@@ -9,7 +9,7 @@
   {"n": 7, "say": "We can show the same number in many ways.", "ask": "How many counters?", "look_for": {"right": "There are 3. I counted 3.", "mistake": "Counts the empty boxes too."}},
   {"n": 8, "say": "I show 4 in 3 ways.", "ask": "Do they all show 4?", "look_for": {"right": "4 fingers, 4 counters on the five frame, the number 4.", "mistake": "Thinks the number card is a different amount."}},
   {"n": 9, "say": "The five frame is empty.", "ask": "How many counters?", "look_for": {"right": "0: an empty five frame, a closed hand, the number 0.", "mistake": "Says 5: counts the boxes, not the counters."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many?", "look_for": {"right": "Lulwa: 3. There are 3. I counted 3.", "mistake": "Majid: counts an empty box."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many?", "look_for": {"right": "Lulwa: 3. There are 3. I counted 3.", "mistake": "Majid: counts an empty box."}},
   {"n": 11, "say": "Take things out of the feely bag.", "ask": "How many cubes?", "look_for": {"right": "2. There are 2 cubes.", "mistake": "Counts the bag too."}},
   {"n": 12, "say": "Let's find 3 shells.", "ask": "How many shells?", "look_for": {"right": "3 shells.", "mistake": "Brings a handful without counting."}},
   {"n": 13, "say": "Show the monkeys on the five frame.", "ask": "How many monkeys now?", "look_for": {"right": "5, then 2, then 0.", "mistake": "Loses count as the monkeys go."}},

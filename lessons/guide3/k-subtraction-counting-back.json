@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's find 9 − 4 by counting back.", "ask": "What is 9 − 4?", "look_for": {"right": "9 − 4 = 5", "mistake": "Counts the start as jump 1 (lands on 6)."}},
   {"n": 9, "say": "Let's find 8 − ___ = 4.", "ask": "What goes in the box?", "look_for": {"right": "6 (6 jumps back from 10 to 4)", "mistake": "Writes 8: copies the start number, not the jumps."}},
   {"n": 10, "say": "Let's find 10 − 6 by counting back.", "ask": "What is 10 − 6?", "look_for": {"right": "10 − 6 = 4", "mistake": "Counts the start as jump 1 (lands on 5)."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 7 − 2?", "look_for": {"right": "Ali: 7 − 2 = 5", "mistake": "Aisha: counts the start as jump 1."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 7 − 2?", "look_for": {"right": "Ali: 7 − 2 = 5", "mistake": "Aisha: counts the start as jump 1."}},
   {"n": 12, "say": "Let's find 10 − 3 by counting back.", "ask": "What is 10 − 3?", "look_for": {"right": "10 − 3 = 7", "mistake": "Counts the start as jump 1 (lands on 8)."}},
   {"n": 13, "say": "Majid finds 8 − 3.", "ask": "Is Majid right?", "look_for": {"right": "False.", "mistake": "Says True: counts the start like Majid."}},
   {"n": 14, "say": "Let's find the missing number: 9 − ___ = 5.", "ask": "What goes in the box?", "look_for": {"right": "4 (4 jumps back from 9 to 5)", "mistake": "Writes 5: copies the end number, not the jumps."}},

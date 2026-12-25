@@ -10,7 +10,7 @@
   {"n": 8, "say": "I share the cakes one at a time onto 4 plates.", "ask": "How many cakes are on each plate?", "look_for": {"right": "3; 12 ÷ 4 = 3", "mistake": "Writing 4: the number of plates."}},
   {"n": 9, "say": "I circle groups of 4 and count the groups.", "ask": "What is 16 ÷ 4?", "look_for": {"right": "4; 16 ÷ 4 = 4", "mistake": "Making rings of different sizes."}},
   {"n": 10, "say": "8 × 4 = 32, so 32 ÷ 4 = 8.", "ask": "What is 32 ÷ 4?", "look_for": {"right": "8", "mistake": "Writes 4: writes the group size, not the number of groups."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many apples are in each bag?", "look_for": {"right": "Saad: 6; 24 ÷ 4 = 6", "mistake": "Mariam: writes the number of bags."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many apples are in each bag?", "look_for": {"right": "Saad: 6; 24 ÷ 4 = 6", "mistake": "Mariam: writes the number of bags."}},
   {"n": 12, "say": "Put 4 muffins in each box and count the boxes.", "ask": "How many boxes are there?", "look_for": {"right": "5 boxes; 20 ÷ 4 = 5", "mistake": "Counting the numbers, not the jumps."}},
   {"n": 13, "say": "Halve, then halve again, to divide by 4.", "ask": "What is 16 ÷ 4?", "look_for": {"right": "8. 4. 4.", "mistake": "Stopping at 8 after one half."}},
   {"n": 14, "say": "Try 10 and see if any are left over.", "ask": "Is Mo right?", "look_for": {"right": "No. 10 makes 2 groups of 4 and 2 are left over.", "mistake": "Says Yes: thinks every even number splits into 4s, like 8 and 12."}},

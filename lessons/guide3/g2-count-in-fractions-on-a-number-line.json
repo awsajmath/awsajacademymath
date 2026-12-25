@@ -10,7 +10,7 @@
   {"n": 8, "say": "I start at 0 and count each jump: 1 fourth, 2 fourths.", "ask": "What fraction comes after 2 fourths?", "look_for": {"right": "1/4, 2/4, 3/4", "mistake": "Writing 1 fourth at 0."}},
   {"n": 9, "say": "I count the equal parts, not the marks.", "ask": "What fraction does the arrow point to?", "look_for": {"right": "3/5", "mistake": "Writing 3 sixths: counting the marks."}},
   {"n": 10, "say": "Halfway is the middle of the line.", "ask": "Is 3 eighths left or right of halfway?", "look_for": {"right": "Left", "mistake": "Choosing Right because 3 looks big."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What comes after 2 sixths?", "look_for": {"right": "Fatima: 3/6, 4/6, 5/6", "mistake": "Yousef: counts the 7 marks, not the parts."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What comes after 2 sixths?", "look_for": {"right": "Fatima: 3/6, 4/6, 5/6", "mistake": "Yousef: counts the 7 marks, not the parts."}},
   {"n": 12, "say": "Count back one seventh each jump.", "ask": "What comes before 5 sevenths?", "look_for": {"right": "4/7, 3/7, 2/7", "mistake": "Writing 6 sevenths: counting on."}},
   {"n": 13, "say": "Count the equal parts from 0.", "ask": "What fraction does the arrow point to?", "look_for": {"right": "7/10", "mistake": "Writing 7 elevenths: counting the marks."}},
   {"n": 14, "say": "Look at the size of each jump on this line.", "ask": "Is each jump 1 fourth?", "look_for": {"right": "True", "mistake": "Circling False because the numbers change."}},

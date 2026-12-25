@@ -10,7 +10,7 @@
   {"n": 8, "say": "Each QR 1 note is 100 dh.", "ask": "How many dirhams are in QR 4?", "look_for": {"right": "400 dh", "mistake": "Writes 40 dh: thinks each note is 10 dh."}},
   {"n": 9, "say": "I change QR 2 to 200 dh, then add the coins.", "ask": "What is 200 dh + 15 dh?", "look_for": {"right": "215 dh", "mistake": "Writes 2015 dh: thinks QR 2 is 2,000 dh."}},
   {"n": 10, "say": "I split 387 dh into hundreds and the rest.", "ask": "How many hundreds are in 387?", "look_for": {"right": "QR 3 and 87 dh", "mistake": "Writes QR 38 and 7 dh: splits at the tens."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many dirhams are in QR 3?", "look_for": {"right": "Jassim: 365 dh", "mistake": "Amna: thinks QR 3 is 3,000 dh."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many dirhams are in QR 3?", "look_for": {"right": "Jassim: 365 dh", "mistake": "Amna: thinks QR 3 is 3,000 dh."}},
   {"n": 12, "say": "Let's split 405 dh into hundreds and the rest.", "ask": "How many hundreds are in 405?", "look_for": {"right": "QR 4 and 5 dh", "mistake": "Writes QR 4 and 50 dh: puts the 5 in the tens."}},
   {"n": 13, "say": "Find the amount that is the same as 250 dh.", "ask": "How many hundreds are in 250?", "look_for": {"right": "b) QR 2 and 50 dh", "mistake": "Circles QR 25: reads 250 dh as 25 riyals."}},
   {"n": 14, "say": "Count the coins, then write it 2 ways.", "ask": "What is 50 + 50 + 25 + 25 + 10?", "look_for": {"right": "160 dh; QR 1 and 60 dh", "mistake": "Writes QR 160: forgets to split off the hundreds."}},

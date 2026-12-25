@@ -26,6 +26,7 @@
   "953b8c97a0": "A *full turn* is 360°. / A quarter turn is 90°. | 2 right angles = 180°: [True]. / Full turn = 300°: [False]. / 3 quarter turns = 270°: [True].",
   "c18453cb5e": "360° is a *full turn*. / 300° [stops short]. | 360 − 300 = [60]. / Amna is [not right].",
   "1b7876b69a": "North to west, clockwise, / is 3 *quarter turns*. | 3 × 90 = [270]. / Sara turns [270]°.",
-  "b1f1e9efd3": "A *half turn* / is 2 quarter turns. / It makes a straight line. | 90 + 90 = [180]. / A half turn is [180]°."
+  "b1f1e9efd3": "A *half turn* / is 2 quarter turns. / It makes a straight line. | 90 + 90 = [180]. / A half turn is [180]°.",
+  "1b14fb8beb": "3 to 6 is a / *quarter turn*. | 360 ÷ 4 = [90]. / It turns [90]°."
  }
 }

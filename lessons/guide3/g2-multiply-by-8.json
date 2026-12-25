@@ -10,7 +10,7 @@
   {"n": 8, "say": "4 bags with 8 in each.", "ask": "How many apples are there?", "look_for": {"right": "4; 4 × 8 = 32", "mistake": "Writes 8 groups: mixes up the groups with the number in each."}},
   {"n": 9, "say": "5 parts of 8.", "ask": "What is 5 × 8?", "look_for": {"right": "40", "mistake": "Writes 13: adds 5 + 8, not 5 groups of 8."}},
   {"n": 10, "say": "3 × 4 is 12, so 3 × 8 is double 12.", "ask": "What is 3 × 8?", "look_for": {"right": "12. 24.", "mistake": "Writes 6: doubles the 3, not the 12."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 2 × 8?", "look_for": {"right": "Aisha: 16", "mistake": "Saad: adds 2 and 8, not 2 eights."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 2 × 8?", "look_for": {"right": "Aisha: 16", "mistake": "Saad: adds 2 and 8, not 2 eights."}},
   {"n": 12, "say": "6 groups of 8.", "ask": "What is 6 × 8?", "look_for": {"right": "48", "mistake": "Writes 24: finds 6 × 4 and forgets to double."}},
   {"n": 13, "say": "Let's try Jassim's way with 6 × 8.", "ask": "Is Jassim right?", "look_for": {"right": "Yes. 6 × 4 = 24. Double 24 is 48. 6 × 8 = 48.", "mistake": "Says no: thinks × 8 needs counting in 8s, not doubling the 4s."}},
   {"n": 14, "say": "Find Rashid's packets first, then his seeds.", "ask": "How many seeds does Rashid have?", "look_for": {"right": "10 − 4 = 6 packets; 6 × 8 = 48 seeds", "mistake": "Writes 80: finds Ali's seeds, not Rashid's 6 packets."}},

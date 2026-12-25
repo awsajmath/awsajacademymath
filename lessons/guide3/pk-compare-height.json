@@ -9,7 +9,7 @@
   {"n": 7, "say": "Stand them on the same ground.", "ask": "Where do we look?", "look_for": {"right": "At the tops: the higher top is taller.", "mistake": "Compares when one stands on a box."}},
   {"n": 8, "say": "A giraffe and a cat stand here.", "ask": "Which one is taller?", "look_for": {"right": "The giraffe is taller than the cat.", "mistake": "Says bigger, not taller."}},
   {"n": 9, "say": "Look at the 3 towers.", "ask": "Which tower is the tallest?", "look_for": {"right": "The green tower is the tallest.", "mistake": "Picks the orange tower: looks at the last one."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Who is taller?", "look_for": {"right": "Rashid: Ms Noor is taller than Omar.", "mistake": "Fatima: mixes up taller and shorter."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Who is taller?", "look_for": {"right": "Rashid: Ms Noor is taller than Omar.", "mistake": "Fatima: mixes up taller and shorter."}},
   {"n": 11, "say": "Look at the palm tree and the building.", "ask": "Which one is shorter?", "look_for": {"right": "The building is shorter than the palm tree.", "mistake": "Thinks the wider one is taller."}},
   {"n": 12, "say": "Look at the 3 children.", "ask": "Who is the tallest?", "look_for": {"right": "Tallest: the child in green; shortest: the child in pink.", "mistake": "Says the child in blue: looks at size, not the tops."}},
   {"n": 13, "say": "Count the cubes in the tower.", "ask": "How many cubes tall?", "look_for": {"right": "4 cubes tall.", "mistake": "Counts a cube twice and says 5."}},

@@ -9,7 +9,7 @@
   {"n": 7, "say": "Tens and ones make the number.", "ask": "How many tens are in 63?", "look_for": {"right": "6 tens. They are worth 60, so 63 = 60 + 3.", "mistake": "Says 3: reads the ones digit, not the tens."}},
   {"n": 8, "say": "Count the tens, then count the ones.", "ask": "What are 2 tens worth?", "look_for": {"right": "20 and 5 (25 = 20 + 5)", "mistake": "Writes 2 and 5: writes the tens digit, not its value 20."}},
   {"n": 9, "say": "Read the tens and the ones in each sentence.", "ask": "What is 80 + 5?", "look_for": {"right": "9 tens and 3 ones · 85", "mistake": "Writes 58 for 8 tens and 5 ones."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many ones are there?", "look_for": {"right": "Jassim: 6 (56 = 50 + 6)", "mistake": "Fatima: copies the whole, not the ones part."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many ones are there?", "look_for": {"right": "Jassim: 6 (56 = 50 + 6)", "mistake": "Fatima: copies the whole, not the ones part."}},
   {"n": 11, "say": "Count the tens and say what they are worth.", "ask": "What are 4 tens worth?", "look_for": {"right": "40 · 8", "mistake": "Writes 4, not 40: writes the digit, not its value."}},
   {"n": 12, "say": "The first digit is the tens.", "ask": "How many tens are in 79?", "look_for": {"right": "7 tens and 9 ones (79 = 70 + 9)", "mistake": "Writes 9 tens and 7 ones: swaps the tens and the ones."}},
   {"n": 13, "say": "Let's check what the 3 in 32 is worth.", "ask": "What are 3 tens worth?", "look_for": {"right": "No. 32 = 30 + 2", "mistake": "Says Yes because 32 has a 3 and a 2."}},

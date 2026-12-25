@@ -10,7 +10,7 @@
   {"n": 8, "say": "Each tower has 3 more.", "ask": "What comes after 15 in 3s?", "look_for": {"right": "18, 21", "mistake": "Writes 16, 17, counting in 1s."}},
   {"n": 9, "say": "Take away 3 each time.", "ask": "What is 3 less than 48?", "look_for": {"right": "45, 42, 39, 36, 33, 30", "mistake": "Counts up instead of back."}},
   {"n": 10, "say": "From 36, count 37, 38, 39.", "ask": "What comes after 36 in 3s?", "look_for": {"right": "39, 42, 45", "mistake": "Writes 40, jumping to the next 10."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 3 more than 15?", "look_for": {"right": "Talal: 18", "mistake": "Mariam: adds 1, not 3."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 3 more than 15?", "look_for": {"right": "Talal: 18", "mistake": "Mariam: adds 1, not 3."}},
   {"n": 12, "say": "Add 3 each time.", "ask": "What comes after 6 in 3s?", "look_for": {"right": "9, 12, 15, 18, 21, 24", "mistake": "Writes 8, adding 2."}},
   {"n": 13, "say": "Take away 3 each time.", "ask": "What is 3 less than 36?", "look_for": {"right": "33, 30, 27, 24, 21, 18", "mistake": "Counts up instead of back."}},
   {"n": 14, "say": "Count in 3s and touch each one.", "ask": "What comes after 15 in 3s?", "look_for": {"right": "18", "mistake": "Picks 17, adding 2."}},

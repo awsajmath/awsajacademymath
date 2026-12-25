@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 2,357 ÷ 3?",
    "look_for": {
     "right": "Reem: 2,357 ÷ 3 = 785 r 2",

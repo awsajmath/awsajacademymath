@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's compare 2 glasses.", "ask": "Does glass A have more or less water?", "look_for": {"right": "more", "mistake": "Circles less: compares glass B to glass A."}},
   {"n": 9, "say": "Let's compare 2 glasses.", "ask": "Does glass A have more or less water?", "look_for": {"right": "less", "mistake": "Circles more: compares glass B to glass A."}},
   {"n": 10, "say": "Let's find half full.", "ask": "Which glass is half full?", "look_for": {"right": "B", "mistake": "Circles C (full)."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Does bottle A have more or less water?", "look_for": {"right": "Ali: less", "mistake": "Aisha: compares B to A, not A to B."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Does bottle A have more or less water?", "look_for": {"right": "Ali: less", "mistake": "Aisha: compares B to A, not A to B."}},
   {"n": 12, "say": "Let's find the most water.", "ask": "Which glass has the most water?", "look_for": {"right": "B", "mistake": "Circles D (empty)."}},
   {"n": 13, "say": "Eman thinks the same height means the same water.", "ask": "Is Eman right?", "look_for": {"right": "False. B is wider, so B has more water.", "mistake": "Thinks they have the same water."}},
   {"n": 14, "say": "Let's draw water in glass B.", "ask": "Is B's water higher or lower than A's?", "look_for": {"right": "any water lower than A's", "mistake": "Draws B's water higher than A's."}},

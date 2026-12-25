@@ -10,7 +10,7 @@
   {"n": 8, "say": "I look at the shaded 9s on the hundred square.", "ask": "What comes after 27?", "look_for": {"right": "36, 45, 54", "mistake": "Writes 35: adds 8, not 9."}},
   {"n": 9, "say": "I find 4 × 10, then take away 4.", "ask": "What is 40 − 4?", "look_for": {"right": "40; 36", "mistake": "Writes 39: takes away 1, not 1 group."}},
   {"n": 10, "say": "I read 4 facts from 2 rows of 9.", "ask": "How many columns are there?", "look_for": {"right": "18; 18; 2; 9", "mistake": "Writes 18 ÷ 9 = 9: copies the divisor."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What comes after 27?", "look_for": {"right": "Mariam: 36; 54", "mistake": "Yousef: adds 10 and forgets to take away 1."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What comes after 27?", "look_for": {"right": "Mariam: 36; 54", "mistake": "Yousef: adds 10 and forgets to take away 1."}},
   {"n": 12, "say": "Find 7 × 10, then take away 7.", "ask": "What is 70 − 7?", "look_for": {"right": "70; 70 − 7 = 63; 7", "mistake": "Writes 69: takes away 1, not 1 group of 7."}},
   {"n": 13, "say": "9 is 3 times 3, so treble the 3s fact.", "ask": "What is 12 + 12 + 12?", "look_for": {"right": "36", "mistake": "Writes 24: adds 12 only twice."}},
   {"n": 14, "say": "Count in 9s to check each number.", "ask": "Is 49 in the 9s count?", "look_for": {"right": "a) 27, b) 36 and d) 72", "mistake": "Circles 49: thinks a number with a 9 in it is a multiple of 9."}},

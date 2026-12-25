@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which sign goes between 41% and 41/100?",
    "look_for": {
     "right": "Omar: 41/100. 41% = 41/100 (=).",

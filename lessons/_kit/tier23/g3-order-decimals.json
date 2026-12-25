@@ -24,6 +24,7 @@
   "c9a8314ee5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "c3aa90ec02": "Prerequisite first: say the tenths: 9, 4, 3. Ask, getting greater or less?",
   "6b3cc72f27": "Choice of 2: 1.3 or 1.5? Check each is between 1.25 and 1.4.",
-  "e4ba57e821": "Fewer: read A and B only. Count in tenths from 0."
+  "e4ba57e821": "Fewer: read A and B only. Count in tenths from 0.",
+  "e4ce824c19": "Fewer: order 4.6 and 4.64 only. Write the 0 first: 4.60."
  }
 }

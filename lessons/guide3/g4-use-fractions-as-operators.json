@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are 1/4 × 12 and 1/4 of 12?",
    "look_for": {
     "right": "Amna: 3. 3.",

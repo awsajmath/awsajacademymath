@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Divide each place and carry the remainder.",
-   "ask": "What is left after 5 thousands ÷ 4?",
+   "say": "143 tables are full. 1 guest is left. This guest needs a table too.",
+   "ask": "How many tables do we need?",
    "look_for": {
-    "right": "1,322 r 3",
-    "mistake": "Writes 1,320 r 1: forgets to carry the 1 ten to the ones."
+    "right": "144 tables (143 r 1, so 1 more)",
+    "mistake": "Says 143 tables: forgets the 1 guest left."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many 3s are in 9 thousands?",
    "look_for": {
     "right": "Saad: 3,123",

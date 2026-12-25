@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are 2 more points on the line?",
    "look_for": {
     "right": "Sara: Any (x, 4), for example (7, 4) and (9, 4).",

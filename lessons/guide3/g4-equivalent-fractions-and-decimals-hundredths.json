@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Count the full columns first, then the single squares.",
-   "ask": "What fraction and decimal are shaded?",
+   "say": "0.08 is 8 hundredths, so I write 8 over 100.",
+   "ask": "What is 0.08 as a fraction?",
    "look_for": {
-    "right": "41/100 = 0.41 (4 tenths and 1 hundredth)",
-    "mistake": "Writes 4.1: reads 4 columns as 4 ones."
+    "right": "8/100",
+    "mistake": "Writes 8/10: reads the hundredths as tenths."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What fraction and decimal are shaded?",
    "look_for": {
     "right": "Amna: 27/100 = 0.27",

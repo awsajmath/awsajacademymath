@@ -9,7 +9,7 @@
   {"n": 7, "say": "The parts make the whole.", "ask": "What is the whole?", "look_for": {"right": "The whole is all of them.", "mistake": "Counts only the ones inside the hoop."}},
   {"n": 8, "say": "I throw 5 beanbags at the hoop.", "ask": "How many inside, how many outside?", "look_for": {"right": "3 inside, 2 outside. The whole is 5.", "mistake": "Says the whole is 3."}},
   {"n": 9, "say": "5 teddies; some hide under the blanket.", "ask": "How many are hiding?", "look_for": {"right": "2 are hiding. 3 and 2: the whole is 5.", "mistake": "Says 5 are hiding."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many are outside?", "look_for": {"right": "Omar: 3 outside. The whole is 5.", "mistake": "Lulwa: counts all the beanbags."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many are outside?", "look_for": {"right": "Omar: 3 outside. The whole is 5.", "mistake": "Lulwa: counts all the beanbags."}},
   {"n": 11, "say": "Now we throw 4 beanbags.", "ask": "How many inside, how many outside?", "look_for": {"right": "2 and 2 are the parts; the whole is 4.", "mistake": "Says 4 outside: counts all the beanbags."}},
   {"n": 12, "say": "Now we throw 3 beanbags.", "ask": "How many inside, how many outside?", "look_for": {"right": "1 and 2 are the parts; the whole is 3.", "mistake": "Says the whole is 2."}},
   {"n": 13, "say": "All 5 beanbags land inside.", "ask": "How many are outside?", "look_for": {"right": "None: 5 is a part and 0 is a part.", "mistake": "Says 5 is the only part: 0 is not a part."}},

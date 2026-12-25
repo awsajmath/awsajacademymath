@@ -22,6 +22,7 @@
   "008ba89b53": "Give the first step: 2 + 5 = 7 is said. Ask, is it 8?",
   "6301243689": "Smaller: whole 3, part 2 first. Then whole 9, part 2.",
   "7d126e1adb": "Fewer: find 1 way only. Give 5 + 1 = 6 as a start.",
-  "c62f82d990": "Give the first step: the whole is 5 is written. Student writes 2 + 3 = 5."
+  "c62f82d990": "Give the first step: the whole is 5 is written. Student writes 2 + 3 = 5.",
+  "e69ff836ca": "Smaller: parts 2 and 2 first. The whole is 4. Write 2 + 2 = 4."
  }
 }

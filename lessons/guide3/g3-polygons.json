@@ -75,16 +75,16 @@
   },
   {
    "n": 9,
-   "say": "All the sides are equal; now I check the angles.",
-   "ask": "Are all the angles equal?",
+   "say": "I count the sides to name the shape. Then I multiply for the perimeter.",
+   "ask": "How many sides of 3 cm?",
    "look_for": {
-    "right": "Irregular: the sides are equal but the angles are not.",
-    "mistake": "Says regular: checks only the sides."
+    "right": "hexagon; 6 × 3 = 18 cm",
+    "mistake": "Writes 9 cm: adds 6 + 3 and does not multiply."
    }
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many sides does it have?",
    "look_for": {
     "right": "Ali: 8 sides: octagon",

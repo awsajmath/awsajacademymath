@@ -9,7 +9,7 @@
   {"n": 7, "say": "11, 12 and 13 are 10 and some more.", "ask": "What does 13 have?", "look_for": {"right": "13 has 10 and 3.", "mistake": "Thinks 13 has 1 and 3."}},
   {"n": 8, "say": "Amir fills a box with 10, then 3 more.", "ask": "How many pom-poms?", "look_for": {"right": "13. 13 has 10 and 3.", "mistake": "Counts from 1 and loses track."}},
   {"n": 9, "say": "Noor fills a box with 10, then 1 more.", "ask": "How many pom-poms?", "look_for": {"right": "11. 11 has 10 and 1.", "mistake": "Says 10 and 1, but not the name 11."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many pom-poms?", "look_for": {"right": "Saad: 13. 13 has 10 and 3.", "mistake": "Mariam: counts only the second box."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many pom-poms?", "look_for": {"right": "Saad: 13. 13 has 10 and 3.", "mistake": "Mariam: counts only the second box."}},
   {"n": 11, "say": "Rami fills a box with 10, then 2 more.", "ask": "How many pom-poms?", "look_for": {"right": "12. 12 has 10 and 2.", "mistake": "Says 2: counts only the second box."}},
   {"n": 12, "say": "Let's build a staircase: 10, 11, 12, 13.", "ask": "How many more is each tower?", "look_for": {"right": "10, 11, 12, 13: each tower is 1 more.", "mistake": "Puts the towers out of order."}},
   {"n": 13, "say": "Let's play the egg-box game.", "ask": "How many pom-poms?", "look_for": {"right": "12 (10 and 2).", "mistake": "Counts the full box one by one and loses track."}},

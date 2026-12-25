@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's find the tens word and the ones word.", "ask": "How do we write 76 in words?", "look_for": {"right": "seventy-six", "mistake": "Writes seven-six, using the ones word for the tens."}},
   {"n": 9, "say": "Count the tens and ones, then write it 2 ways.", "ask": "What is the number in words?", "look_for": {"right": "45; forty-five", "mistake": "Spells forty as fourty."}},
   {"n": 10, "say": "Now we go from words to digits.", "ask": "What is fifty-eight as a numeral?", "look_for": {"right": "58", "mistake": "Writes 508, writing fifty as 50 then 8."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How do we write 54 in words?", "look_for": {"right": "Aisha: fifty-four", "mistake": "Yousef: says the digits, not the tens."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How do we write 54 in words?", "look_for": {"right": "Aisha: fifty-four", "mistake": "Yousef: says the digits, not the tens."}},
   {"n": 12, "say": "83 is 80 and 3.", "ask": "What is the word for 80?", "look_for": {"right": "eighty-three", "mistake": "Writes eight-three: uses the word for 8, not for 8 tens."}},
   {"n": 13, "say": "39 is 30 and 9.", "ask": "How do we write 39 in words?", "look_for": {"right": "thirty-nine", "mistake": "Writes thirteen-nine, mixing up -teen and -ty."}},
   {"n": 14, "say": "Count the rows of 10, then the ones.", "ask": "How many cubes are there?", "look_for": {"right": "48 cubes", "mistake": "Writes 84, swapping the tens and ones."}},

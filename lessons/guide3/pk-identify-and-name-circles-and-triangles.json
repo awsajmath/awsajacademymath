@@ -9,7 +9,7 @@
   {"n": 7, "say": "A circle is round; a triangle has 3 corners.", "ask": "How do you know it is a circle?", "look_for": {"right": "It is round, with no corners.", "mistake": "Names shapes by color, not by sides and corners."}},
   {"n": 8, "say": "This shape is a circle.", "ask": "How do you know?", "look_for": {"right": "This shape is a circle. I know because it is round.", "mistake": "Calls it a ball, but a ball is solid."}},
   {"n": 9, "say": "This shape is a triangle.", "ask": "How many corners?", "look_for": {"right": "A triangle: 3 straight sides and 3 corners.", "mistake": "Touches a corner twice and says 4."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Where is a circle?", "look_for": {"right": "Aisha: The ears and the nose are circles.", "mistake": "Talal: does not see the 3 corners."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Where is a circle?", "look_for": {"right": "Aisha: The ears and the nose are circles.", "mistake": "Talal: does not see the 3 corners."}},
   {"n": 11, "say": "Look at the mouse again.", "ask": "Where is a triangle?", "look_for": {"right": "The face is a triangle, point down.", "mistake": "Says it is not a triangle because it points down."}},
   {"n": 12, "say": "Look at the sun.", "ask": "Where is the circle?", "look_for": {"right": "The middle of the sun is a circle; the rays are triangles.", "mistake": "Calls the rays circles."}},
   {"n": 13, "say": "Feel in the bag for a triangle.", "ask": "How do you know it is a triangle?", "look_for": {"right": "A triangle: I can feel 3 corners.", "mistake": "Guesses without feeling the corners."}},

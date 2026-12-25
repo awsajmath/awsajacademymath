@@ -9,7 +9,7 @@
   {"n": 7, "say": "I see small groups; I do not count.", "ask": "What does in all mean?", "look_for": {"right": "All of them together.", "mistake": "Says one group as the whole."}},
   {"n": 8, "say": "I look at the red and the yellow counters.", "ask": "How many in all?", "look_for": {"right": "I see 2 red and 3 yellow: 5 in all.", "mistake": "Counts 1, 2, 3, 4, 5."}},
   {"n": 9, "say": "I see 2 colors on a plate.", "ask": "How many in all?", "look_for": {"right": "I see 1 red and 3 yellow: 4 in all.", "mistake": "Says only 3: one color."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many in all?", "look_for": {"right": "Dana: I see 3 red and 1 yellow: 4 in all.", "mistake": "Nasser: counts only the red ones."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many in all?", "look_for": {"right": "Dana: I see 3 red and 1 yellow: 4 in all.", "mistake": "Nasser: counts only the red ones."}},
   {"n": 11, "say": "Let's flip the pancakes.", "ask": "How many light, how many dark?", "look_for": {"right": "3 light and 2 dark. There are 5 in all.", "mistake": "Thinks the whole changed."}},
   {"n": 12, "say": "Look at the 2 plates.", "ask": "Is it the same?", "look_for": {"right": "Yes. 2 red and 3 yellow on both plates.", "mistake": "Says different because the dots moved."}},
   {"n": 13, "say": "Find the groups in one color.", "ask": "How many in all?", "look_for": {"right": "I see 4 and 1, or 2 and 3: 5 in all.", "mistake": "Counts each dot."}},

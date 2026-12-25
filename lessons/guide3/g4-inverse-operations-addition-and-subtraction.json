@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 9,895 − 4,410?",
    "look_for": {
     "right": "Hamad: 5,485 (so the addition is correct)",

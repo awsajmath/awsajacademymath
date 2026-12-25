@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "37 × 99 is 37 × 100, take away 1 group of 37.",
-   "ask": "What is 37 × 99?",
+   "say": "17 groups is 16 groups and 1 more group of 1,254.",
+   "ask": "What is 1,254 × 17?",
    "look_for": {
-    "right": "3,663",
-    "mistake": "Takes away 1: writes 3,699."
+    "right": "21,318 (and 34 × 99 = 3,366)",
+    "mistake": "Adds 1 or 17, not 1 group of 1,254."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 23 × 99?",
    "look_for": {
     "right": "Talal: 2,277",

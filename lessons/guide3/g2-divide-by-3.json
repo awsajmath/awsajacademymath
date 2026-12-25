@@ -9,7 +9,7 @@
   {"n": 7, "say": "Share into 3 groups, or make groups of 3: both give the answer.", "ask": "What is 12 ÷ 3?", "look_for": {"right": "4", "mistake": "Writes 9: takes 3 away from 12, not divides."}},
   {"n": 8, "say": "I share 6 children into 3 teams, one at a time.", "ask": "How many are in each team?", "look_for": {"right": "2 in each team. 6 ÷ 3 = 2.", "mistake": "Writing 3: the number of teams."}},
   {"n": 9, "say": "I put 3 cakes on each plate and count the plates.", "ask": "How many plates are there?", "look_for": {"right": "7 groups of 3. 21 ÷ 3 = 7 plates.", "mistake": "Writes 21: counts the cakes, not the plates."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many boxes are there?", "look_for": {"right": "Ali: 8 jumps. 24 ÷ 3 = 8 boxes.", "mistake": "Amna: writes the last number, not the jumps."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many boxes are there?", "look_for": {"right": "Ali: 8 jumps. 24 ÷ 3 = 8 boxes.", "mistake": "Amna: writes the last number, not the jumps."}},
   {"n": 11, "say": "Circle groups of 3 and count the groups.", "ask": "What is 18 ÷ 3?", "look_for": {"right": "6 groups of 3. 18 ÷ 3 = 6.", "mistake": "Writes 3: gives the group size, not the number of groups."}},
   {"n": 12, "say": "Share 30 into 3 equal parts.", "ask": "What is 30 ÷ 3?", "look_for": {"right": "10 in each part. 30 ÷ 3 = 10.", "mistake": "Writing 27: taking away 3."}},
   {"n": 13, "say": "Check each one with groups of 3.", "ask": "Is 27 ÷ 3 = 8 true or false?", "look_for": {"right": "True. False (27 ÷ 3 = 9). True.", "mistake": "Circles True for 27 ÷ 3 = 8: counts in 3s and stops one jump short."}},

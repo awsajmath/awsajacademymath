@@ -27,6 +27,7 @@
   "029a13e12b": "First ÷ 10, / then *÷ 3*. | 360 ÷ 10 = [36]. / [36] ÷ 3 = [12].",
   "a14d4a717d": "*Every digit* moves / 1 place right. | 460 ÷ 10 = [46], / not 406. / Maryam is [not right].",
   "b28b100740": "Boxes of 10: / I count the *tens*. | 180 is [18] tens. / 180 ÷ 10 = [18]. / [18] boxes.",
-  "fa8e9bbaf9": "I count the / *rows of 10*. | There are [7] rows. / 70 ÷ 10 = [7]."
+  "fa8e9bbaf9": "I count the / *rows of 10*. | There are [7] rows. / 70 ÷ 10 = [7].",
+  "6d182c3501": "÷ 10: every digit moves / *1 place right*. / 350 ÷ 10 = [35]. | Go back: every digit moves / *1 place left*. / [240] ÷ 10 = 24."
  }
 }

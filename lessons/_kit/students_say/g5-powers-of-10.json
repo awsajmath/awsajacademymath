@@ -30,6 +30,7 @@
   "937baf8582": "I count the places / the digits *moved*. | 7 × [1,000] = 7,000. / 8,400 ÷ [100] = 84.",
   "122dbb77af": "3 places left, / then 2 places right, / is *1 place left*. | 43 × 1,000 = [43,000]. / [43,000] ÷ 100 = [430]. / Overall it is × [10].",
   "5cc0da220f": "× 10, then × 10 / is *× 100*. | 26 × 10 × 10 = [2,600]. / It is [false].",
-  "14d6a2af93": "× 1,000: every digit / moves *3 places left*. / 0s hold the empty places. | 314 × 1,000 = [314,000]."
+  "14d6a2af93": "× 1,000: every digit / moves *3 places left*. / 0s hold the empty places. | 314 × 1,000 = [314,000].",
+  "c9dd498971": "One-tenth: 1 place right. / One-tenth of 37,480 / is [3,748]. | × 10, then × 10 / is × *100*. / 52 × 10 × 10 = [5,200]."
  }
 }

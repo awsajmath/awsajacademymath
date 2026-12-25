@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 0.384 in word form?",
    "look_for": {
     "right": "Saad: 384 thousandths (three hundred eighty-four thousandths)",

@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Ring 1 blue with its orange.",
-   "ask": "How many orange go with each blue?",
+   "say": "I make groups of 6 orange. Each group needs 1 blue.",
+   "ask": "How many groups of 6 are in 18?",
    "look_for": {
-    "right": "For every 1 blue, there are 2 orange.",
-    "mistake": "Writes 4 and 8: gives the totals, not the count in one ring."
+    "right": "18 ÷ 6 = 3 groups, so 3 blue counters.",
+    "mistake": "Writes 108: multiplies 18 by 6."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many blue go with every 2 red?",
    "look_for": {
     "right": "Noor: For every 2 red, there are 3 blue.",

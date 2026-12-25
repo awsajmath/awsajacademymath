@@ -10,7 +10,7 @@
   {"n": 8, "say": "After half past we say to.", "ask": "How many minutes from 8 to 12?", "look_for": {"right": "20 minutes to 7", "mistake": "Says 40 minutes past 6."}},
   {"n": 9, "say": "Say the hour that the hour hand is going to.", "ask": "How many minutes from 10 to 12?", "look_for": {"right": "10 minutes to 5", "mistake": "Says 10 minutes to 4, using the hour it passed."}},
   {"n": 10, "say": "Minute hand on 9 for quarter to.", "ask": "Where does the hour hand go?", "look_for": {"right": "minute hand on 9; hour hand just before 3", "mistake": "Puts the hour hand on 2 or right on 3."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many minutes from 7 to 12?", "look_for": {"right": "Dana: 25 minutes to 9", "mistake": "Jassim: uses the hour it passed."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many minutes from 7 to 12?", "look_for": {"right": "Dana: 25 minutes to 9", "mistake": "Jassim: uses the hour it passed."}},
   {"n": 12, "say": "Count back in 5s to the 12.", "ask": "How many minutes from 11 to 12?", "look_for": {"right": "5 minutes to 11", "mistake": "Says 55 minutes past 10."}},
   {"n": 13, "say": "Look at both hands.", "ask": "Where is the minute hand at quarter to?", "look_for": {"right": "c) quarter to 2", "mistake": "Circles quarter to 1, using the hour it passed."}},
   {"n": 14, "say": "Say the next hour.", "ask": "Which hour comes next after 5?", "look_for": {"right": "False. 20 minutes to 6.", "mistake": "Agrees with Luay that it is 20 minutes to 5."}},

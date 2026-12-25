@@ -8,7 +8,7 @@
   {"n": 6, "say": "Let's check our answers.", "ask": "Which one is the 5 dh coin?", "look_for": {"right": "5: 40 · 6: 20 · 7: the 5 dh coin", "mistake": "Circles the 10 dh coin: reads the wrong label."}},
   {"n": 7, "say": "Let's learn 3 words: coin, value and total.", "ask": "What does “coin” mean?", "look_for": {"right": "Coin means round money.", "mistake": "Says 6 for six 5 dh coins: counts coins, not dirhams."}},
   {"n": 8, "say": "Let's count 5 dh coins in 5s.", "ask": "What is the total?", "look_for": {"right": "5, 10, 15, 20, 25, 30. 30 dirhams.", "mistake": "Says 6: counts the coins, not in 5s."}},
-  {"n": 9, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the total?", "look_for": {"right": "Sara: 10, 20, 30, 40. 40 dirhams.", "mistake": "Yousef: counts the coins, not the dirhams."}},
+  {"n": 9, "say": "Talk to your partner about who is right and why.", "ask": "What is the total?", "look_for": {"right": "Sara: 10, 20, 30, 40. 40 dirhams.", "mistake": "Yousef: counts the coins, not the dirhams."}},
   {"n": 10, "say": "Let's find which is more money.", "ask": "Which is more?", "look_for": {"right": "5 dirhams. One 5 dh coin is more than three 1 dh.", "mistake": "Chooses 3 coins because there are more coins."}},
   {"n": 11, "say": "Let's pay 20 dirhams with 10 dh coins.", "ask": "How many 10 dh coins do you need?", "look_for": {"right": "2 (10, 20)", "mistake": "Writes 4: counts all the coins, not up to 20."}},
   {"n": 12, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "5 dirhams", "mistake": "Guesses without looking at the picture."}},

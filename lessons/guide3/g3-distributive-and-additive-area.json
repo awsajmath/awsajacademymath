@@ -10,7 +10,7 @@
   {"n": 8, "say": "I split 4 × 7 into 4 × 4 and 4 × 3.", "ask": "What is the area of each part?", "look_for": {"right": "16 + 12 = 28 square units", "mistake": "Writes 4 + 7 = 11: adds the sides."}},
   {"n": 9, "say": "I split 3 × 8 into 3 × 5 and 3 × 3.", "ask": "What are 3 × 5 and 3 × 3?", "look_for": {"right": "15 + 9 = 24 square units", "mistake": "Uses 3 × 8 for B: forgets B is only 3 wide."}},
   {"n": 10, "say": "I cut the L shape into 2 rectangles.", "ask": "How tall is rectangle B?", "look_for": {"right": "A = 12, B = 9, 12 + 9 = 21 square units", "mistake": "Uses 5, the whole side, for the height of B."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What are 6 × 5 and 6 × 4?", "look_for": {"right": "Saad: 30 + 24 = 54, so 6 × 9 = 54", "mistake": "Noor: forgets that part B is 6 × 4."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What are 6 × 5 and 6 × 4?", "look_for": {"right": "Saad: 30 + 24 = 54, so 6 × 9 = 54", "mistake": "Noor: forgets that part B is 6 × 4."}},
   {"n": 12, "say": "Cut the L into 2 rectangles, then add.", "ask": "What is the area of A?", "look_for": {"right": "A = 10, B = 6, 10 + 6 = 16 square units", "mistake": "Counts some squares in both parts."}},
   {"n": 13, "say": "Use the side lengths to find each rectangle.", "ask": "How tall is rectangle A?", "look_for": {"right": "A = 21, B = 8, 21 + 8 = 29 square m", "mistake": "Uses 5 m, the whole left side, for A."}},
   {"n": 14, "say": "Each part is rows times squares in a row.", "ask": "What is the area of each part?", "look_for": {"right": "4 × 4 + 4 × 2 (= 16 + 8 = 24)", "mistake": "Circles 4 + 4 + 2: adds the sides."}},

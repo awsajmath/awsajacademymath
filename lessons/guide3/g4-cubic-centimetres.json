@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Count the cubes in each shape and compare.",
-   "ask": "Is the volume the same or different?",
+   "say": "First I build it with 7 cubes. Then I draw it on the dots.",
+   "ask": "How many cubes must the solid have?",
    "look_for": {
-    "right": "A 4, B 4, C 4 cubes. Same cubes, different shapes: the volume is the same.",
-    "mistake": "Thinks a different shape has a different volume."
+    "right": "7 cubes. Any shape is right.",
+    "mistake": "Draws 7 faces, not 7 cubes."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the volume?",
    "look_for": {
     "right": "Rashid: 5 cm³",

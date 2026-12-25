@@ -9,7 +9,7 @@
   {"n": 7, "say": "One fact gives us 4 facts in a fact family.", "ask": "What are the 4 facts for 7, 8 and 56?", "look_for": {"right": "7 × 8 = 56, 8 × 7 = 56, 56 ÷ 7 = 8, 56 ÷ 8 = 7.", "mistake": "Writes 7 ÷ 56: puts the total second."}},
   {"n": 8, "say": "I read 4 facts from 8 rows of 7.", "ask": "How many rows are there?", "look_for": {"right": "56; 56; 8; 7", "mistake": "Writes 56 ÷ 7 = 7: copies the divisor."}},
   {"n": 9, "say": "Find the missing number in each fact.", "ask": "What times 9 makes 18?", "look_for": {"right": "3; 2", "mistake": "Writes 162 for 18 ÷ ___ = 9: multiplies 18 by 9."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 7 less than 21?", "look_for": {"right": "Hamad: 14; 35; 49", "mistake": "Reem: counts back 8, not 7."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is 7 less than 21?", "look_for": {"right": "Hamad: 14; 35; 49", "mistake": "Reem: counts back 8, not 7."}},
   {"n": 11, "say": "Split 12 into 10 and 2.", "ask": "What is 70 + 14?", "look_for": {"right": "70; 14; 84", "mistake": "Writes 72: adds 2, not 7 × 2."}},
   {"n": 12, "say": "I know 7 × 3 = 21, so 70 × 3 is 10 times bigger.", "ask": "What is 70 × 3?", "look_for": {"right": "210; 30", "mistake": "Writes 21: forgets that 70 is 7 tens."}},
   {"n": 13, "say": "Count in 7s to check each number.", "ask": "Is 27 in the 7s count?", "look_for": {"right": "a) 21, c) 49 and d) 63", "mistake": "Circles 27: it ends in 7, but 7s go 21, 28."}},

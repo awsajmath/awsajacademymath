@@ -9,7 +9,7 @@
   {"n": 7, "say": "If the ones run out, jump back to the 10 first.", "ask": "What is 245 − 8 on the number line?", "look_for": {"right": "245 − 5 = 240, then 240 − 3 = 237.", "mistake": "Says 243: does 8 − 5 = 3 in the ones."}},
   {"n": 8, "say": "Take 2 to get to 30, then 3 more.", "ask": "What is 32 − 5?", "look_for": {"right": "30; 27", "mistake": "Writing 33: doing 5 − 2."}},
   {"n": 9, "say": "Split 8 into 5 and 3: jump to 240 first.", "ask": "What is 245 − 8?", "look_for": {"right": "237", "mistake": "Splits 8 into 4 and 4: misses that 5 gets to 240."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 43 − 7?", "look_for": {"right": "Yousef: 40; 36", "mistake": "Dana: does 7 − 3 in the ones."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is 43 − 7?", "look_for": {"right": "Yousef: 40; 36", "mistake": "Dana: does 7 − 3 in the ones."}},
   {"n": 11, "say": "Jump back to 340 first, then take the rest.", "ask": "What is 341 − 5?", "look_for": {"right": "−1 to 340, −4 to 336. 336.", "mistake": "Writes 346: adds 5, not taking it away."}},
   {"n": 12, "say": "It crosses a 10 when there are not enough ones.", "ask": "Which ones cross a 10?", "look_for": {"right": "a), b) and d). 238 − 7 = 231 stays in the same ten.", "mistake": "Circles c): thinks taking ones always crosses a 10."}},
   {"n": 13, "say": "Jump back to 60 first, then take the rest.", "ask": "What is 63 − 5?", "look_for": {"right": "58", "mistake": "Writes 68: adds 5, not taking it away."}},

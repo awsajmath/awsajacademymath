@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many times as tall is the tree?",
    "look_for": {
     "right": "Aisha: n = 35 ÷ 5 = 7. 7 times as tall.",

@@ -79,20 +79,21 @@
   "fill": ["21"]
  },
  "ido-2": {
-  "goal": "We find: 4,300 ÷ 100.",
+  "goal": "We find: 400 ÷ 10 and 400 ÷ 100.",
   "steps": [
-   "Write 4,300 in a place value chart: 4 thousands and 3 hundreds.",
-   "÷ 100: every digit moves 2 places to the right.",
-   "4 thousands become 4 tens. 3 hundreds become 3 ones.",
-   "So 4,300 ÷ 100 = 43."
+   "Write 400 in a place value chart.",
+   "400 ÷ 10: every digit moves 1 place right. 4 hundreds become 4 tens.",
+   "400 ÷ 100: every digit moves 2 places right. 4 hundreds become 4 ones.",
+   "So 400 ÷ 10 = 40 and 400 ÷ 100 = 4. The digits move 1 more place when we divide by 100."
   ],
-  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 43 × 100 = 4,300.",
+  "why": "100 is 10 × 10, so ÷ 100 is ÷ 10 two times.",
   "say": [
+   "÷ 10: 1 place right.",
    "÷ 100: 2 places right.",
-   "The digits move.",
-   "4,300 ÷ 100 = 43."
+   "40 and 4."
   ],
-  "answer": "4,300 ÷ 100 = 43."
+  "answer": "400 ÷ 10 = 40 and 400 ÷ 100 = 4.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["start", "400"], ["", ""]], "same": true}, [{"k": "pv", "cols": "H T O", "rows": [["start", "400"], ["÷ 10", "40"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "400 ÷ 10 = {b:40}", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "400"], ["÷ 100", "4"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "400 ÷ 100 = {b:4}", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "400"], ["÷ 10", "40"], ["÷ 100", "4"]], "same": true}, {"k": "gk", "p": [["eq", "400 ÷ 10 = {b:40}", 36], ["eq", "400 ÷ 100 = {b:4}", 36]]}]]
  },
  "wedo-0": {
   "goal": "We find: 900 ÷ 100.",

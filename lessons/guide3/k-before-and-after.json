@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: before, after and next.", "ask": "What does “before” mean?", "look_for": {"right": "Before means earlier: it happens first.", "mistake": "Says before means later: swaps before and after."}},
   {"n": 8, "say": "Let's find what happens before school.", "ask": "What happens before school?", "look_for": {"right": "breakfast", "mistake": "Circles school: hears school in the question and picks it."}},
   {"n": 9, "say": "Let's order 3 pictures.", "ask": "What happens first, next and last?", "look_for": {"right": "school 3, wake up 1, breakfast 2", "mistake": "Writes 1, 2, 3 left to right, so school gets 1."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What do you do after breakfast?", "look_for": {"right": "Noor: school", "mistake": "Yousef: mixes up after and before."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What do you do after breakfast?", "look_for": {"right": "Noor: school", "mistake": "Yousef: mixes up after and before."}},
   {"n": 11, "say": "Let's check Rashid.", "ask": "Is Rashid right?", "look_for": {"right": "False. Breakfast, school, then bed.", "mistake": "Circles True: misses that bed comes first, not last."}},
   {"n": 12, "say": "Let's choose the time of day.", "ask": "Is it morning, afternoon or evening?", "look_for": {"right": "evening", "mistake": "Circles morning: thinks of waking up from bed."}},
   {"n": 13, "say": "Let's choose before or after.", "ask": "Is brushing teeth before or after bed?", "look_for": {"right": "before", "mistake": "Circles after: mixes up the words before and after."}},

@@ -75,16 +75,16 @@
   },
   {
    "n": 9,
-   "say": "I hold the shape and feel its faces.",
-   "ask": "What is this shape?",
+   "say": "Curved surfaces roll. Flat faces stack.",
+   "ask": "Does the cylinder roll or stack? Why?",
    "look_for": {
-    "right": "This shape is a rectangular prism. It has flat faces.",
-    "mistake": "Calls it a rectangle, but a rectangle is flat."
+    "right": "It rolls. It has a curved surface.",
+    "mistake": "Says the prism rolls: does not look for a curved surface."
    }
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is this shape?",
    "look_for": {
     "right": "Talal: This shape is a sphere. It has a curved surface.",

@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is 2.8 closer to 2 or 3?",
    "look_for": {
     "right": "Hessa: 3 (2.8 is closer to 3 than 2)",

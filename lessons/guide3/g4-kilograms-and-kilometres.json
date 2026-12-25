@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "Hessa: 3,000 g; 8,000 g; 5 kg",

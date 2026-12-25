@@ -75,16 +75,16 @@
   },
   {
    "n": 9,
-   "say": "÷ 10 moves the digits 1 place to the right.",
-   "ask": "What is 48,310 ÷ 10?",
+   "say": "× 10 moves the digits 1 place left. I do it 2 times. That is × 100.",
+   "ask": "Is × 10 × 10 the same as × 20?",
    "look_for": {
-    "right": "4,831",
-    "mistake": "Writes 483,100: moves the digits left, not right."
+    "right": "No. It is × 100: 5,200, not 1,040.",
+    "mistake": "Circles Yes: adds 10 + 10 = 20."
    }
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 314 × 1,000?",
    "look_for": {
     "right": "Noor: 314,000",

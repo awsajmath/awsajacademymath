@@ -10,7 +10,7 @@
   {"n": 8, "say": "Find the Run row and the Girls column.", "ask": "How many girls chose Run?", "look_for": {"right": "6", "mistake": "Reads 3: the boys column."}},
   {"n": 9, "say": "Add each whole row, then compare.", "ask": "How many more chose Swim than Run?", "look_for": {"right": "15; 6", "mistake": "Compares one box only: 8 − 3 = 5."}},
   {"n": 10, "say": "The total is 10, and one part is 5.", "ask": "What is the missing number?", "look_for": {"right": "5", "mistake": "Adds 10 + 5 = 15."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many boys chose Football?", "look_for": {"right": "Yousef: 12", "mistake": "Sara: reads the Girls column."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many boys chose Football?", "look_for": {"right": "Yousef: 12", "mistake": "Sara: reads the Girls column."}},
   {"n": 12, "say": "Add along each row to find the total.", "ask": "What are the totals for Football and Tennis?", "look_for": {"right": "20; 14", "mistake": "Adds down a column: writes 17."}},
   {"n": 13, "say": "Saturday has adults and children.", "ask": "Is Rashid right?", "look_for": {"right": "False. 42 + 13 = 55.", "mistake": "Circles True: forgets the children."}},
   {"n": 14, "say": "Compare the two totals: 20 and 14.", "ask": "How many more chose Football than Tennis?", "look_for": {"right": "6", "mistake": "Adds: writes 34."}},

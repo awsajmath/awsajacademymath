@@ -84,16 +84,16 @@
   },
   {
    "n": 10,
-   "say": "Multiply both sides by 4.",
-   "ask": "What is 6 × 4?",
+   "say": "We know the new sides. To go back to the original, I divide by 4.",
+   "ask": "What is 32 ÷ 4?",
    "look_for": {
-    "right": "24 cm. 20 cm.",
-    "mistake": "Writing 10 cm and 9 cm: adds 4."
+    "right": "8 cm, and 12 ÷ 4 = 3 cm.",
+    "mistake": "Writes 128 cm: multiplies by 4 again."
    }
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is each side × 2?",
    "look_for": {
     "right": "Ali: An L shape: each side × 2 (2, 4, 4, 2, 2, 2 squares).",

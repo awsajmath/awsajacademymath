@@ -10,7 +10,7 @@
   {"n": 8, "say": "Join the parts to find the whole ribbon.", "ask": "What is 50 + 30?", "look_for": {"right": "80 cm", "mistake": "Writes 20 cm, taking away."}},
   {"n": 9, "say": "How much taller means subtract.", "ask": "What is 7 − 3?", "look_for": {"right": "4 cm", "mistake": "Writes 10 cm, adding."}},
   {"n": 10, "say": "Each cube is 5 cm, so count in 5s.", "ask": "What is 5 + 5 + 5?", "look_for": {"right": "15 cm", "mistake": "Writes 8 cm, adding 3 and 5."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 10 − 6?", "look_for": {"right": "Fatima: 4 cm", "mistake": "Ali: adds the 2 lengths."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 10 − 6?", "look_for": {"right": "Fatima: 4 cm", "mistake": "Ali: adds the 2 lengths."}},
   {"n": 12, "say": "Half as tall means share by 2.", "ask": "What is half of 12?", "look_for": {"right": "6 cm", "mistake": "Writes 24 cm, doubling."}},
   {"n": 13, "say": "Double means 2 times as tall.", "ask": "What is 8 + 8?", "look_for": {"right": "16 cm", "mistake": "Writes 10 cm, adding 2."}},
   {"n": 14, "say": "Share 12 into 6 equal blocks.", "ask": "What is 12 ÷ 6?", "look_for": {"right": "2 cm", "mistake": "Writes 6 cm, giving the number of blocks."}},

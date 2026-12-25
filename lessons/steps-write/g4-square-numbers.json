@@ -16,37 +16,22 @@
   "answer": "3 × 3 = 9 and 3² = 9."
  },
  "ido-1": {
-  "goal": "We decide: is 12 a square number?",
+  "goal": "We decide: which is a square number, 18 or 100?",
   "steps": [
-   "A square number makes a square: the same rows and columns.",
-   "12 makes 1 × 12, 2 × 6 and 3 × 4.",
-   "Each one is a long rectangle, not a square.",
-   "So circle No. 12 is not a square number."
+   "A square has the same number of rows and columns.",
+   "18 makes 3 rows of 6 and 2 rows of 9. They are long rectangles.",
+   "100 makes 10 rows of 10. It is a square.",
+   "The same number 2 times: 100 = 10 × 10.",
+   "So circle 100. 100 = 10 × 10 = 10²."
   ],
-  "why": "3 × 3 = 9 and 4 × 4 = 16. 12 is between them, so no square makes 12.",
+  "why": "A square number is a number times itself. 4 × 4 = 16 and 5 × 5 = 25, so 18 is between them.",
   "say": [
-   "Arrays of 12 are rectangles.",
-   "None is a square.",
-   "12 is not a square number."
+   "18 makes long rectangles.",
+   "100 makes a square.",
+   "100 is 10 times 10."
   ],
-  "answer": "No. 12 is not a square number.",
-  "pic": {
-   "fp": "n2pdv8",
-   "make": [
-    ["Take 12 square tiles. Make 3 rows of 4.", {"k": "arr", "r": 3, "c": 4, "as": "sq"}],
-    ["Move the 12 tiles. Make 2 rows of 6. Is this a square or a long rectangle?", {"k": "arr", "r": 2, "c": 6, "as": "sq"}],
-    ["Try to make a square: 3 rows of 3. How many tiles do you use?", {"k": "grp", "n": 1, "each": 9, "as": "cube", "names": "3 rows of 3", "left": 3}],
-    ["You use 9 tiles. 3 tiles are left over. Try a bigger square: 4 rows of 4. Do you have enough tiles?", {"k": "arr", "r": 4, "c": 4, "as": "sq", "on": 12}]
-   ],
-   "see": [
-    ["Look at the 2 arrays. Each one has 12 squares.", {"k": "own", "marks": []}],
-    ["A square has the same number of rows and columns. Look at 3 × 4. Are the 2 numbers the same?", {"k": "own", "marks": [["path", "M3,3 H137 V105 H3 Z", "r"]]}],
-    ["Now look at 2 × 6. Are the 2 numbers the same?", {"k": "own", "marks": [["path", "M171,35 H369 V105 H171 Z", "r"]]}],
-    ["Now draw squares. 3 × 3 = ? and 4 × 4 = ?", [{"k": "own", "marks": [], "h": 130}, {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "grid": true, "t": "3 × 3 = ?", "c": "b"}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "grid": true, "t": "4 × 4 = ?", "c": "b"}]}]],
-    ["3 × 3 = 9 and 4 × 4 = 16. Look for 12. Is it one of these squares?", [{"k": "own", "marks": [], "h": 130}, {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "grid": true, "t": "3 × 3 = 9", "c": "b"}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "grid": true, "t": "4 × 4 = 16", "c": "b"}]}]],
-    ["So decide: can 12 tiles make a square? Circle Yes or No.", [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "grid": true, "t": "3 × 3 = 9", "c": "b"}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "grid": true, "t": "4 × 4 = 16", "c": "b"}]}, {"k": "cards", "items": ["Yes", "No"]}]]
-   ]
-  }
+  "answer": "100 is a square number. 100 = 10 × 10 = 10².",
+  "pic": {"first": 1, "make": [["Take 18 square tiles. Make 3 rows of 6.", {"k": "arr", "r": 3, "c": 6, "as": "sq"}], ["Move the tiles. Make 2 rows of 9. Is it a square?", {"k": "arr", "r": 2, "c": 9, "as": "sq"}], ["No. Try 4 rows of 4 with 18 tiles. 2 tiles are left over.", {"k": "arr", "r": 4, "c": 4, "as": "sq", "top": "2 tiles left over"}], ["Now take a hundred square. Count the rows and the columns.", {"k": "arr", "r": 10, "c": 10, "as": "sq"}]], "see": [["Look at 3 rows of 6 and 2 rows of 9. Are the 2 numbers the same?", [{"k": "arr", "r": 3, "c": 6, "as": "sq", "top": "6", "side": "3"}, {"k": "arr", "r": 2, "c": 9, "as": "sq", "top": "9", "side": "2"}]], ["No. They are long rectangles. Now look at 100. How many rows?", {"k": "arr", "r": 10, "c": 10, "as": "sq", "side": "?"}], ["10 rows. How many columns?", {"k": "arr", "r": 10, "c": 10, "as": "sq", "side": "10", "top": "?"}]], "write": [[{"k": "arr", "r": 3, "c": 6, "as": "sq"}, {"k": "arr", "r": 10, "c": 10, "as": "sq"}], [{"k": "arr", "r": 3, "c": 6, "as": "sq", "top": "6", "side": "3"}, {"k": "arr", "r": 2, "c": 9, "as": "sq", "top": "9", "side": "2"}], {"k": "arr", "r": 10, "c": 10, "as": "sq", "top": "10", "side": "10"}, [{"k": "arr", "r": 10, "c": 10, "as": "sq", "top": "10", "side": "10", "h": 230}, {"k": "eq", "rows": ["100 = 10 × 10"]}], [{"k": "arr", "r": 10, "c": 10, "as": "sq", "top": "10", "side": "10", "h": 230}, {"k": "eq", "rows": ["100 = 10 × 10 = 10²"]}]]}
  },
  "wedo-0": {
   "goal": "We find: 5².",

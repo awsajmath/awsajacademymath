@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many ribbons are 5/8 inch?",
    "look_for": {
     "right": "Majid: 3 ribbons",

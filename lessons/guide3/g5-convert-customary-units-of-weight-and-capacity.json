@@ -9,7 +9,7 @@
   {"n": 7, "say": "Pounds are bigger, so I multiply by 16.", "ask": "How many ounces in 2 pounds?", "look_for": {"right": "32", "mistake": "Writes 8: divides 16 by 2."}},
   {"n": 8, "say": "Each gallon is 4 quarts.", "ask": "How many quarts in 3 gallons?", "look_for": {"right": "12", "mistake": "Writes 7: adds 3 and 4."}},
   {"n": 9, "say": "Pints are bigger than cups, so I divide.", "ask": "How many groups of 2 cups are in 8 cups?", "look_for": {"right": "4 (8 ÷ 2 = 4)", "mistake": "Writes 16: multiplies to a bigger unit."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many ounces in 3 pounds?", "look_for": {"right": "Saad: 48", "mistake": "Fatima: adds 16 instead of multiplying."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many ounces in 3 pounds?", "look_for": {"right": "Saad: 48", "mistake": "Fatima: adds 16 instead of multiplying."}},
   {"n": 11, "say": "Each quart is 2 pints.", "ask": "How many pints in 5 quarts?", "look_for": {"right": "10", "mistake": "Writes 2 and a half: divides."}},
   {"n": 12, "say": "Ounces are smaller, so I divide by 16.", "ask": "How many 16s make 32?", "look_for": {"right": "2", "mistake": "Writes 512: multiplies 32 by 16."}},
   {"n": 13, "say": "Look at the cups row of the gallon bar.", "ask": "How many cups fill 1 gallon?", "look_for": {"right": "16", "mistake": "Writes 8: reads the pints row."}},

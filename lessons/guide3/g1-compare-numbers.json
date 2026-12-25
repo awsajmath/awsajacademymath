@@ -9,7 +9,7 @@
   {"n": 7, "say": "Compare the tens first, then the ones.", "ask": "Which is greater, 63 or 36?", "look_for": {"right": "63. 6 tens is more than 3 tens.", "mistake": "Compares the ones and says 36."}},
   {"n": 8, "say": "6 tens is more than 2 tens.", "ask": "How many tens are in 65?", "look_for": {"right": "65 > 25", "mistake": "Writes =: sees 5 ones in both and stops."}},
   {"n": 9, "say": "The tens are the same, so look at the ones.", "ask": "Which has more ones?", "look_for": {"right": "83 < 87", "mistake": "Writes = because both have 8 tens."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which has more tens?", "look_for": {"right": "Hamad: 73 > 37", "mistake": "Hessa: compares the ones first."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which has more tens?", "look_for": {"right": "Hamad: 73 > 37", "mistake": "Hessa: compares the ones first."}},
   {"n": 11, "say": "The one further along the line is greater.", "ask": "Which is further along, 41 or 38?", "look_for": {"right": "41 is greater than 38. 41 > 38", "mistake": "Says 38 is greater because 8 is more than 1."}},
   {"n": 12, "say": "Tens first, and if they match, the ones.", "ask": "Which is greater, 47 or 45?", "look_for": {"right": "47 < 91 · 47 > 39 · 47 > 45", "mistake": "Writes 47 > 91 because 7 is more than 1."}},
   {"n": 13, "say": "The tens are the same, so look at the ones.", "ask": "Which has more ones?", "look_for": {"right": "54 > 52", "mistake": "Writes = because both have 5 tens."}},

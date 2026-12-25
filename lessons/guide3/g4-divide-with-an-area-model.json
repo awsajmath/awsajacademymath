@@ -10,7 +10,7 @@
   {"n": 8, "say": "Watch: 4 × 20 = 80, then I take it away.", "ask": "What is left after 80?", "look_for": {"right": "24 (20 + 4)", "mistake": "Starts with 4 × 30 = 120: more than 96."}},
   {"n": 9, "say": "Use the area model and the multiplication chart.", "ask": "How many 3s fit in 135?", "look_for": {"right": "45 (40 + 5)", "mistake": "Starts with 3 × 50 = 150: more than 135."}},
   {"n": 10, "say": "Watch: 2 × 100 = 200, then I take it away.", "ask": "What is left after 200?", "look_for": {"right": "124 (100 + 20 + 4)", "mistake": "Starts with 2 × 200 = 400: more than 248."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is left after 6 × 20?", "look_for": {"right": "Hamad: 26 (20 + 6)", "mistake": "Mariam: adds the 36 and does not divide it."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is left after 6 × 20?", "look_for": {"right": "Hamad: 26 (20 + 6)", "mistake": "Mariam: adds the 36 and does not divide it."}},
   {"n": 12, "say": "Work it out with your partner, one part at a time.", "ask": "What is left after 7 × 10?", "look_for": {"right": "13 (10 + 3)", "mistake": "Starts with 7 × 20 = 140: more than 91."}},
   {"n": 13, "say": "Work it out with your partner, one part at a time.", "ask": "What is left after 3 × 100?", "look_for": {"right": "144 (100 + 40 + 4)", "mistake": "Starts with 3 × 200 = 600: more than 432."}},
   {"n": 14, "say": "Work it out with your partner, one part at a time.", "ask": "What is left after 5 × 10?", "look_for": {"right": "17 (10 + 7)", "mistake": "Starts with 5 × 20 = 100: more than 85."}},

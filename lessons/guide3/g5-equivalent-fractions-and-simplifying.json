@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Divide by 2, then by 2 again.",
-   "ask": "What is 12/16 simplified?",
+   "say": "I list the factors of 3 and of 5. Only 1 is in both, so I stop.",
+   "ask": "Can 3/5 be simplified?",
    "look_for": {
-    "right": "÷ 2: 6/8 , ÷ 2 again: 3/4 (or ÷ 4 in one step)",
-    "mistake": "Writes 6/8: divides by 2 once and stops before the simplest form."
+    "right": "No. The only common factor of 3 and 5 is 1.",
+    "mistake": "Stops at 6/10: 6 and 10 can both be divided by 2."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 4/8 simplified?",
    "look_for": {
     "right": "Dana: 4/8 = 1/2 (÷ 4)",

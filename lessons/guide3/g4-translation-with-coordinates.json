@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Right changes x; up changes y.",
+   "say": "Left makes x smaller. Down makes y smaller. So we subtract.",
    "ask": "What are the new coordinates?",
    "look_for": {
-    "right": "(10, 8)",
-    "mistake": "Writes (11, 7): mixes up which number goes with up."
+    "right": "(7, 3)",
+    "mistake": "Writes (11, 11): adds, as if it moves right and up."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are the new coordinates?",
    "look_for": {
     "right": "Fatima: (8, 4)",

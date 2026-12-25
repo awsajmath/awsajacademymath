@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Use the multiples of 19.",
-   "ask": "What is 589 ÷ 19?",
+   "say": "The missing number times 22 makes 594. So I divide 594 by 22.",
+   "ask": "What number times 22 makes 594?",
    "look_for": {
-    "right": "31",
-    "mistake": "Writing 3 and forgetting the ones digit."
+    "right": "27, because 22 × 27 = 594.",
+    "mistake": "Writes 2: stops before bringing down the 4."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 741 ÷ 13?",
    "look_for": {
     "right": "Saad: 57",

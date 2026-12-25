@@ -25,6 +25,7 @@
   "23801e3b02": "Choice of 2: show only 0.3 + 0.7 and 0.4 + 0.5. Ask, which makes 10 tenths?",
   "9b12c396d6": "Give the first step: 0.2 + 0.2 = 0.4 is written. Student finds the bond to 1.",
   "734787eed7": "Prerequisite first: 9 + 1 = 10, so 9 tenths + 1 tenth = 10 tenths. Then say 1 whole.",
-  "99ebd89435": "Give the first step: 3 rows on the left is written. Student counts the rows on the right."
+  "99ebd89435": "Give the first step: 3 rows on the left is written. Student counts the rows on the right.",
+  "d4fb3da8ae": "Give the first step: 6 tenths are shaded. Student counts the white columns."
  }
 }

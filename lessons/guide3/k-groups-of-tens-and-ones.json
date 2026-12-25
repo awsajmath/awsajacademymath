@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: tens, ones, total.", "ask": "What does “tens” mean?", "look_for": {"right": "Tens means groups of 10.", "mistake": "Counts every counter in 1s."}},
   {"n": 8, "say": "Let's count the packs of 10 and the single pencils.", "ask": "What goes in the boxes?", "look_for": {"right": "2 tens and 8 ones (28)", "mistake": "Says 10: counts each pack as 1."}},
   {"n": 9, "say": "Let's put Aisha's tens and Amir's ones together.", "ask": "What number do they make?", "look_for": {"right": "23 (2 tens and 3 ones)", "mistake": "Writes 5: adds 2 + 3, not tens and ones."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What goes in the box?", "look_for": {"right": "Mariam: 3 tens and 7 ones (37)", "mistake": "Saad: writes the whole number as the ones."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What goes in the box?", "look_for": {"right": "Mariam: 3 tens and 7 ones (37)", "mistake": "Saad: writes the whole number as the ones."}},
   {"n": 11, "say": "Let's count the full ten frames, then the rest.", "ask": "What goes in the boxes?", "look_for": {"right": "3 tens and 5 ones (35)", "mistake": "Writes 8: adds 3 + 5, not tens and ones."}},
   {"n": 12, "say": "Let's count the rods and the cubes.", "ask": "What goes in the boxes?", "look_for": {"right": "4 tens and 7 ones (47)", "mistake": "Writes 74: swaps the tens and ones."}},
   {"n": 13, "say": "Let's count the rod and the cubes.", "ask": "What goes in the boxes?", "look_for": {"right": "1 ten and 8 ones (18)", "mistake": "Writes 9 (the rod as 1)."}},

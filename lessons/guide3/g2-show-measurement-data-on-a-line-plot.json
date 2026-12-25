@@ -10,7 +10,7 @@
   {"n": 8, "say": "Count the Xs above 6.", "ask": "How many pencils are 6 inches long?", "look_for": {"right": "3 pencils", "mistake": "Writing 6: the length."}},
   {"n": 9, "say": "One X for each crayon, stacked up.", "ask": "How many Xs go above 4?", "look_for": {"right": "3: 1 X · 4: 3 Xs · 5: 1 X", "mistake": "Drawing one X for all the 4s."}},
   {"n": 10, "say": "Find the tallest stack of Xs.", "ask": "Which length has the most Xs?", "look_for": {"right": "8 inches (4 ribbons)", "mistake": "Writing 4: the count."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many Xs go above 6?", "look_for": {"right": "Jassim: 5: 1 X · 6: 3 Xs · 7: 1 X", "mistake": "Mariam: draws the Xs in a row, not a stack."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many Xs go above 6?", "look_for": {"right": "Jassim: 5: 1 X · 6: 3 Xs · 7: 1 X", "mistake": "Mariam: draws the Xs in a row, not a stack."}},
   {"n": 12, "say": "Count the Xs above 5.", "ask": "How many ribbons are 5 inches long?", "look_for": {"right": "2 ribbons", "mistake": "Counting the Xs above 4."}},
   {"n": 13, "say": "Count every X on the plot.", "ask": "How many leaves are there?", "look_for": {"right": "7 leaves", "mistake": "Writing 4: the stacks."}},
   {"n": 14, "say": "One X for each pencil in the table.", "ask": "How many Xs go above 6?", "look_for": {"right": "6: 2 Xs · 8: 1 X", "mistake": "Draws only 1 X above 6: misses that Omar and Ali are both 6."}},

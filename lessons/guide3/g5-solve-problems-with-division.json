@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 180 ÷ 6?",
    "look_for": {
     "right": "Saad: 600 ÷ 6 = 100; 180 ÷ 6 = 30; 130",

@@ -84,16 +84,16 @@
   },
   {
    "n": 10,
-   "say": "I exchange 10 hundredths for 1 tenth.",
-   "ask": "How many full tenths are in 87 hundredths?",
+   "say": "Each tenth is 10 hundredths. I count the tenths in 10s.",
+   "ask": "How many hundredths are in 6 tenths?",
    "look_for": {
-    "right": "8 tenths and 7 hundredths = 0.87",
-    "mistake": "Writes 8.7: puts the 8 tenths in the ones place."
+    "right": "60, then 63 hundredths",
+    "mistake": "Writes 9: adds 6 + 3 and does not exchange the tenths."
    }
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What do 0 hundredths add?",
    "look_for": {
     "right": "Khalid: Disagree: 3.50 = 3.5.",

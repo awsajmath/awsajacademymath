@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which numbers are multiples of 4 and 7?",
    "look_for": {
     "right": "Hessa: 4 only: 12, 20. Both: 28, 56. 7 only: 35, 70.",

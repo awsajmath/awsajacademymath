@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which shapes have 4 sides?",
    "look_for": {
     "right": "Khalid: The square, the tall rectangle and the wide rectangle.",

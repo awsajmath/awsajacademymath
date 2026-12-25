@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which numbers are factors of both 15 and 24?",
    "look_for": {
     "right": "Hessa: 15 only: 5, 15. Both: 1, 3. 24 only: 2, 4, 6, 8, 12, 24. Common: 1 and 3.",

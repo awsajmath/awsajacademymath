@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 1 more, 1 less, before and after.", "ask": "What does “1 more” mean?", "look_for": {"right": "1 more means count on 1.", "mistake": "Adds a ten (1 more than 43 is 53)."}},
   {"n": 8, "say": "Let's add 1 counter to 35.", "ask": "What is 1 more than 35?", "look_for": {"right": "1 more than 35 is 36.", "mistake": "Says 34: steps left, not right."}},
   {"n": 9, "say": "Let's take 1 counter from 35.", "ask": "What is 1 less than 35?", "look_for": {"right": "1 less than 35 is 34.", "mistake": "Says 36: adds 1 instead of taking 1 away."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many counters now?", "look_for": {"right": "Reem: 1 more than 26 is 27.", "mistake": "Jassim: forgets the yellow counter."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many counters now?", "look_for": {"right": "Reem: 1 more than 26 is 27.", "mistake": "Jassim: forgets the yellow counter."}},
   {"n": 11, "say": "Let's find 1 more than 46 on a track.", "ask": "What is 1 more than 46?", "look_for": {"right": "47 is 1 more than 46.", "mistake": "Writes 45: steps left, not right."}},
   {"n": 12, "say": "Let's find 1 less than 39 on a track.", "ask": "What is 1 less than 39?", "look_for": {"right": "38 is 1 less than 39.", "mistake": "Writes 40: steps right, not left."}},
   {"n": 13, "say": "Let's find 1 more than 49.", "ask": "What is 1 more than 49?", "look_for": {"right": "1 more than 49 is 50.", "mistake": "Writes 410: writes 4 tens and 10 ones, not 50."}},

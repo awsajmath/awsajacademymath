@@ -9,7 +9,7 @@
   {"n": 7, "say": "Groups first, then how many in each, then the total.", "ask": "How many dots are in 5 groups of 3?", "look_for": {"right": "15. 5 × 3 = 15.", "mistake": "Writes 8, adding 5 and 3."}},
   {"n": 8, "say": "Count the groups, then count the dots in each group.", "ask": "How many groups are there?", "look_for": {"right": "5 groups of 3 = 15 · 5 × 3 = 15", "mistake": "Writes 3 × 5 = 8."}},
   {"n": 9, "say": "Try each group size.", "ask": "What is 3 × 5?", "look_for": {"right": "3 × 5, 5 × 3, 1 × 15 or 15 × 1", "mistake": "Writes 10 × 5: thinks of 10 + 5 = 15."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many eggs are in each box?", "look_for": {"right": "Majid: 2 groups of 6 = 12 · 2 × 6 = 12", "mistake": "Hessa: adds 2 and 6."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many eggs are in each box?", "look_for": {"right": "Majid: 2 groups of 6 = 12 · 2 × 6 = 12", "mistake": "Hessa: adds 2 and 6."}},
   {"n": 11, "say": "Draw the circles first, then the dots.", "ask": "What is 5 + 5 + 5 + 5?", "look_for": {"right": "4 circles with 5 dots · 20", "mistake": "Draws 5 groups of 4."}},
   {"n": 12, "say": "Count the dots in each picture.", "ask": "Is 2 × 5 the same as 5 × 2?", "look_for": {"right": "10 · 10. Same numbers, the other way around. Same total.", "mistake": "Says 5 × 2 is more."}},
   {"n": 13, "say": "Count the groups, then count how many in each.", "ask": "How many are in each group?", "look_for": {"right": "9 × 1 = 9 (3 × 3 = 9 is right too: 3 rows of 3)", "mistake": "Writes 1 × 9 = 9: puts the number in each group first."}},

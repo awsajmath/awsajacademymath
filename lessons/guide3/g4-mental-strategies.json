@@ -84,16 +84,16 @@
   },
   {
    "n": 10,
-   "say": "99 is close to 100, so add 100 and take 1 back.",
-   "ask": "What is 4,368 + 99?",
+   "say": "99 is close to 100. Jump 100, then fix it by 1.",
+   "ask": "What is 4,250 − 99?",
    "look_for": {
-    "right": "4,468. 4,468 − 1 = 4,467.",
-    "mistake": "Writes 4,469: adds 1 instead of taking it back."
+    "right": "4,150 + 1 = 4,151",
+    "mistake": "Writes 4,149: takes 1 more away, not 1 back."
    }
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are 700 − 300 and 70,000 − 30,000?",
    "look_for": {
     "right": "Talal: 400. 40,000.",

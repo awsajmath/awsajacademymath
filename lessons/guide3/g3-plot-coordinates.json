@@ -10,7 +10,7 @@
   {"n": 8, "say": "I start at 0, go across 3, then up 7.", "ask": "Where do I draw the cross?", "look_for": {"right": "3 across, 7 up, labeled A.", "mistake": "Plots 7 across, 3 up."}},
   {"n": 9, "say": "Two of these points are on an axis.", "ask": "Where is a point with 0 across?", "look_for": {"right": "G on the y-axis at 6. H on the x-axis at 7. J (5, 3).", "mistake": "Puts G on the x-axis at 6."}},
   {"n": 10, "say": "I plot (1, 8), (3, 6) and (5, 4), then join them.", "ask": "What point comes next?", "look_for": {"right": "A straight line going down; next is (7, 2).", "mistake": "Plots (8, 1) for D: swaps across and up."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Where is (0, 5)?", "look_for": {"right": "Lulwa: G on the y-axis at 5, H on the x-axis at 5.", "mistake": "Yousef: reads the numbers in the wrong order."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Where is (0, 5)?", "look_for": {"right": "Lulwa: G on the y-axis at 5, H on the x-axis at 5.", "mistake": "Yousef: reads the numbers in the wrong order."}},
   {"n": 12, "say": "Let's plot the 4 points and join them.", "ask": "What stays the same each time?", "look_for": {"right": "A horizontal line: y is 3 every time.", "mistake": "Plots 3 across each time: makes a vertical line."}},
   {"n": 13, "say": "Sara and Omar talk about point P.", "ask": "Who is right?", "look_for": {"right": "Omar: P is (1, 4), 1 across.", "mistake": "Picks Sara: reads up first."}},
   {"n": 14, "say": "Let's plot (3, 4) and (4, 3).", "ask": "Are they the same point?", "look_for": {"right": "No: the order matters, so they are different points.", "mistake": "Says yes: they use the same numbers."}},

@@ -75,16 +75,16 @@
   },
   {
    "n": 9,
-   "say": "Times 10 is 1 place to the left.",
-   "ask": "What is 37 × 10?",
+   "say": "× 10 is 1 place left, × 100 is 2 places, × 1,000 is 3 places.",
+   "ask": "How does the 9 move for × 1,000?",
    "look_for": {
-    "right": "370",
-    "mistake": "Writes 3,700: moves the digits 2 places."
+    "right": "3 places left: 9,000. 0s fill the empty places.",
+    "mistake": "Writes 900: moves the 9 only 2 places."
    }
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 145 × 10?",
    "look_for": {
     "right": "Rashid: 1,450",

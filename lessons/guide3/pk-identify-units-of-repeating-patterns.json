@@ -9,7 +9,7 @@
   {"n": 7, "say": "The repeat is the part that comes again and again.", "ask": "Where does the repeat start again?", "look_for": {"right": "When the first thing comes again.", "mistake": "Stops the repeat too soon."}},
   {"n": 8, "say": "I find the repeat in the buttons.", "ask": "What is the repeat?", "look_for": {"right": "The repeat is pink, yellow, blue.", "mistake": "Takes out only pink, yellow."}},
   {"n": 9, "say": "The acorns change size.", "ask": "What is the repeat?", "look_for": {"right": "The repeat is big acorn, small acorn.", "mistake": "Says there is no pattern: all the same color."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the repeat?", "look_for": {"right": "Aisha: Apple, banana, pear.", "mistake": "Yousef: leaves out the pear."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is the repeat?", "look_for": {"right": "Aisha: Apple, banana, pear.", "mistake": "Yousef: leaves out the pear."}},
   {"n": 11, "say": "Let's do clap, clap, jump.", "ask": "What is the repeat?", "look_for": {"right": "Clap, clap, jump.", "mistake": "Says clap, jump: one clap only."}},
   {"n": 12, "say": "Snap the cube train into repeats.", "ask": "How many repeats?", "look_for": {"right": "3 repeats of red, yellow, yellow.", "mistake": "Snaps off 2 cubes: red, yellow."}},
   {"n": 13, "say": "Listen: drum, bell, bell.", "ask": "Where does it start again?", "look_for": {"right": "After drum, bell, bell: the next drum.", "mistake": "Loops drum, bell: misses the second bell."}},

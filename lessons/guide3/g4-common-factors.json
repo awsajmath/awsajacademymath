@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are the common factors of 10 and 15?",
    "look_for": {
     "right": "Saad: 10: 1, 2, 5, 10. 15: 1, 3, 5, 15. Common factors: 1 and 5",

@@ -10,7 +10,7 @@
   {"n": 8, "say": "Watch: 23 × 40 = 920, then I take it away.", "ask": "What is left after 920?", "look_for": {"right": "45 (40 + 5)", "mistake": "Starts with 23 × 50 = 1,150: more than 1,035."}},
   {"n": 9, "say": "Watch: 14 × 20 = 280, then I take it away.", "ask": "What is left after 280?", "look_for": {"right": "27 (20 + 7)", "mistake": "Starts with 14 × 30 = 420: more than 378."}},
   {"n": 10, "say": "Watch: 24 × 100 = 2,400, then I take it away.", "ask": "What is left after 2,400?", "look_for": {"right": "108 (100 + 8)", "mistake": "Writes 18: forgets the zero tens (100 + 8 = 108)."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is left after 16 × 40?", "look_for": {"right": "Nasser: 42 (40 + 2)", "mistake": "Fatima: adds what is left, not the groups of 16."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is left after 16 × 40?", "look_for": {"right": "Nasser: 42 (40 + 2)", "mistake": "Fatima: adds what is left, not the groups of 16."}},
   {"n": 12, "say": "Work it out with your partner, one part at a time.", "ask": "What is left after 21 × 20?", "look_for": {"right": "25 (20 + 5)", "mistake": "Starts with 21 × 30 = 630: more than 525."}},
   {"n": 13, "say": "Work it out with your partner, one part at a time.", "ask": "What is left after 38 × 40?", "look_for": {"right": "47 (40 + 7)", "mistake": "Starts with 38 × 50 = 1,900: more than 1,786."}},
   {"n": 14, "say": "Work it out with your partner, one part at a time.", "ask": "What is left after 15 × 200?", "look_for": {"right": "240 (200 + 40)", "mistake": "Starts with 15 × 300 = 4,500: more than 3,600."}},

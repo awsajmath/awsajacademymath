@@ -75,16 +75,16 @@
   },
   {
    "n": 9,
-   "say": "The tens place is empty, so write a 0.",
-   "ask": "What are 3,741 + 100 and 3,711 − 10?",
+   "say": "The 6 is in the hundreds place, so it is 6 hundreds.",
+   "ask": "What is the value of the 6?",
    "look_for": {
-    "right": "3,841; 3,701",
-    "mistake": "Writes 371: leaves out the 0."
+    "right": "600; then 3,782 and 3,672",
+    "mistake": "Writes 6: gives the digit, not its value."
    }
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What number is shown?",
    "look_for": {
     "right": "Dana: 3,215",

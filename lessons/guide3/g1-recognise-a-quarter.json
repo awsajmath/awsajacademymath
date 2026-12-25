@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's check the parts are equal, then count them.", "ask": "How many equal parts are there?", "look_for": {"right": "4 equal parts. 1 part shaded. 1 fourth.", "mistake": "Says one half because 1 part is shaded."}},
   {"n": 9, "say": "The parts must be equal.", "ask": "Are the 4 parts equal?", "look_for": {"right": "No. There are 4 parts, but they are not equal.", "mistake": "Says Yes because there are 4 parts."}},
   {"n": 10, "say": "Check the size of each triangle.", "ask": "How many triangles are there?", "look_for": {"right": "Yes. 4 equal triangles. 1 is shaded.", "mistake": "Says No because the parts are triangles."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many parts do you color?", "look_for": {"right": "Dana: Color any 1 of the 4 parts.", "mistake": "Talal: colors 2 of the 4 parts."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many parts do you color?", "look_for": {"right": "Dana: Color any 1 of the 4 parts.", "mistake": "Talal: colors 2 of the 4 parts."}},
   {"n": 12, "say": "Count the parts first.", "ask": "How many equal parts are there?", "look_for": {"right": "No. There are 5 equal parts, not 4.", "mistake": "Says Yes because the parts are equal."}},
   {"n": 13, "say": "Look at the part each child colors.", "ask": "Can a fourth be any of the 4 parts?", "look_for": {"right": "Yes. Any 1 of the 4 equal parts is a fourth.", "mistake": "Says only one of them is right."}},
   {"n": 14, "say": "Count the parts, then the shaded parts.", "ask": "How many parts are shaded?", "look_for": {"right": "A. one fourth", "mistake": "Circles one half: thinks any 1 shaded part is a half."}},

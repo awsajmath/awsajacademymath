@@ -10,7 +10,7 @@
   {"n": 8, "say": "Make groups of 2.", "ask": "Is 1 left over?", "look_for": {"right": "even", "mistake": "Says odd because 12 has a 1."}},
   {"n": 9, "say": "Give every counter a partner.", "ask": "Is 1 left over?", "look_for": {"right": "odd", "mistake": "Says even because 13 has a 3."}},
   {"n": 10, "say": "Look at what the shaded numbers end in.", "ask": "What is the ones digit of 38?", "look_for": {"right": "even", "mistake": "Says odd because 3 is odd."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Is 1 left over?", "look_for": {"right": "Ali: odd", "mistake": "Aisha: forgets the counter left over."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Is 1 left over?", "look_for": {"right": "Ali: odd", "mistake": "Aisha: forgets the counter left over."}},
   {"n": 12, "say": "Make groups of 2.", "ask": "Is any left over?", "look_for": {"right": "even", "mistake": "Says odd because 16 has a 1."}},
   {"n": 13, "say": "Look at the ones digit.", "ask": "What is the ones digit of 13?", "look_for": {"right": "5, 13 and 27", "mistake": "Circles 10 too: thinks the 1 in 10 makes it odd."}},
   {"n": 14, "say": "Think about the rule for even numbers.", "ask": "What is the ones digit of 70?", "look_for": {"right": "False: 70 is even", "mistake": "Agrees with Dalal because 7 is odd."}},

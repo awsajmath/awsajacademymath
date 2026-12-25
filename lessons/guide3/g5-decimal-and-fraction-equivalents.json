@@ -84,16 +84,16 @@
   },
   {
    "n": 10,
-   "say": "Multiply 5 by 20 to make 100.",
-   "ask": "What is 2/5 as a decimal?",
+   "say": "500 × 2 = 1,000. I multiply the top by 2 too. Thousandths need 3 decimal places.",
+   "ask": "What is 123/500 as a decimal?",
    "look_for": {
-    "right": "× 20: 40/100 = 0.40 = 0.4",
-    "mistake": "Writes 0.25: writes the 2 and the 5 of 2/5 as a decimal."
+    "right": "246/1000 = 0.246",
+    "mistake": "Writes 0.123: does not multiply the top by 2."
    }
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 7/20 as a decimal?",
    "look_for": {
     "right": "Fatima: × 5: 35/100 = 0.35",

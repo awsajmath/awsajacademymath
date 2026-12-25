@@ -75,16 +75,16 @@
   },
   {
    "n": 9,
-   "say": "Count 3 digits from the right for each comma.",
-   "ask": "Where do the commas go in 367842?",
+   "say": "I write one group at a time. Seventy-two has no hundreds, so I write 0.",
+   "ask": "What is the 3 worth?",
    "look_for": {
-    "right": "367,842",
-    "mistake": "Keeps 3,678,42: puts the commas from the left, not from the right."
+    "right": "300,000",
+    "mistake": "Writes 6,305,72: leaves out the 0 in the hundreds place."
    }
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the number?",
    "look_for": {
     "right": "Ali: 4,317,052",

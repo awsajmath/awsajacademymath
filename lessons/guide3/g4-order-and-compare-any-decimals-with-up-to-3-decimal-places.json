@@ -75,16 +75,16 @@
   },
   {
    "n": 9,
-   "say": "Compare the tenths first.",
-   "ask": "Which sign goes between 3.41 and 3.063?",
+   "say": "The red 0s do not change the value. Now compare from the left.",
+   "ask": "Which number is smallest?",
    "look_for": {
-    "right": "> (4 tenths are more than 0 tenths)",
-    "mistake": "Writes <: thinks more digits is greater."
+    "right": "0.56: 5 tenths is less than 6 tenths.",
+    "mistake": "Puts 0.6 first: thinks fewer digits is smaller."
    }
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is Rashid right?",
    "look_for": {
     "right": "Hamad: No. 0.2 > 0.13 (2 tenths are more than 1 tenth).",

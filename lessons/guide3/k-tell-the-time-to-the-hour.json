@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: hour hand, minute hand, o’clock.", "ask": "What does “hour hand” mean?", "look_for": {"right": "Hour hand means the short hand.", "mistake": "Thinks the hour hand is the long hand."}},
   {"n": 8, "say": "Let's read 3 o’clock.", "ask": "What time is it?", "look_for": {"right": "3; 3", "mistake": "Says 12 o’clock: reads the long hand."}},
   {"n": 9, "say": "Let's draw 10 o’clock.", "ask": "Can you draw the hands?", "look_for": {"right": "minute hand to 12, hour hand to 10", "mistake": "Swaps the hands: long hand to 10."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which clock shows 9 o’clock?", "look_for": {"right": "Nasser: B", "mistake": "Mariam: does not check the hour hand."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which clock shows 9 o’clock?", "look_for": {"right": "Nasser: B", "mistake": "Mariam: does not check the hour hand."}},
   {"n": 11, "say": "Let's read 8 o’clock.", "ask": "What time is it?", "look_for": {"right": "8", "mistake": "Writes 12: reads the long hand."}},
   {"n": 12, "say": "Let's draw 4 o’clock.", "ask": "Can you draw the hands?", "look_for": {"right": "minute hand to 12, hour hand to 4", "mistake": "Swaps the hands: long hand to 4."}},
   {"n": 13, "say": "Nouf says it is 12 o’clock.", "ask": "Is Nouf right?", "look_for": {"right": "False. It is 5 o’clock.", "mistake": "Circles True: reads the long hand on 12."}},

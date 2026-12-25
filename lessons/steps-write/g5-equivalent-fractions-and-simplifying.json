@@ -122,21 +122,23 @@
   "answer": "6/9 = 2/3."
  },
  "ido-1": {
-  "goal": "We find: 12/16 in simplest form.",
+  "goal": "We find: 12/20 in simplest form. Then we check it.",
   "steps": [
-   "List the factors of 12: 1, 2, 3, 4, 6, 12.",
-   "List the factors of 16: 1, 2, 4, 8, 16.",
-   "The biggest common factor is 4.",
-   "12 ÷ 4 = 3 and 16 ÷ 4 = 4.",
-   "So 12/16 = 3/4."
+   "12 and 20 are both even. Divide both by 2: 12/20 = 6/10.",
+   "6 and 10 are both even. Divide both by 2 again: 6/10 = 3/5.",
+   "Check 3/5. List the factors of 3: 1, 3. List the factors of 5: 1, 5.",
+   "The only common factor is 1. We cannot simplify again.",
+   "So 12/20 = 3/5. Circle No."
   ],
-  "why": "Dividing the top and bottom by the same number keeps the same amount.",
+  "why": "When the only common factor is 1, the fraction is in its simplest form.",
   "say": [
-   "4 goes into 12 and 16.",
-   "Divide top and bottom by 4.",
-   "12/16 = 3/4."
+   "Divide top and bottom.",
+   "Check the factors again.",
+   "Only 1 is common: stop."
   ],
-  "answer": "12/16 = 3/4 (÷ 4 in one step, or ÷ 2 twice)."
+  "answer": "12/20 = 6/10 = 3/5. No, 3/5 cannot be simplified.",
+  "keep": [{"k": "frac", "items": [[12, 20, "12/20"], [6, 10, "6/10", "g"]]}, {"k": "frac", "items": [[6, 10, "6/10"], [3, 5, "3/5", "g"]]}, {"k": "tab", "rows": [["3", "1", "3", ""], ["5", "1", "", "5"]], "first": true, "ring": []}, {"k": "tab", "rows": [["3", "1", "3", ""], ["5", "1", "", "5"]], "first": true, "ring": [[0, 1], [1, 1]]}, [{"k": "eq", "rows": ["12/20 = 6/10 = 3/5"]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4, "z": 34}]]}]],
+  "pic": {"make": [["Lay out 20 squares. Color 12. Make groups of 4.", {"k": "arr", "r": 5, "c": 4, "as": "dot", "hr": [0, 1, 2], "side": "5 groups"}], ["How many groups are there? How many groups are colored?", {"k": "bar", "rows": [{"parts": [[4, "4", "o"], [4, "4", "o"], [4, "4", "o"], [4, "4", "w"], [4, "4", "w"]], "top": "20 squares", "under": [[0, 2, "? groups colored"]]}]}]], "see": [["Draw 12 of 20. Draw tenths under it. How many tenths are the same?", {"k": "frac", "items": [[12, 20, "12/20"], [6, 10, "?/10", "g"]]}], ["Draw fifths under it. How many fifths are the same?", {"k": "frac", "items": [[6, 10, "6/10"], [3, 5, "?/5", "g"]]}], ["Now check 3 and 5. Which factor is in both lists?", {"k": "tab", "rows": [["3", "1", "3", ""], ["5", "1", "", "5"]], "first": true, "ring": []}]], "write": [{"k": "frac", "items": [[12, 20, "12/20"], [6, 10, "6/10", "g"]]}, {"k": "frac", "items": [[6, 10, "6/10"], [3, 5, "3/5", "g"]]}, {"k": "tab", "rows": [["3", "1", "3", ""], ["5", "1", "", "5"]], "first": true, "ring": []}, {"k": "tab", "rows": [["3", "1", "3", ""], ["5", "1", "", "5"]], "first": true, "ring": [[0, 1], [1, 1]]}, [{"k": "eq", "rows": ["12/20 = 6/10 = 3/5"]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4, "z": 34}]]}]]}
  },
  "ido-2": {
   "goal": "We find: 5/10 in simplest form.",

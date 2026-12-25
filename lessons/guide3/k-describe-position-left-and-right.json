@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: left, right and move.", "ask": "What does “to the left” mean?", "look_for": {"right": "To the left means this side ←.", "mistake": "Swaps left and right."}},
   {"n": 8, "say": "Let's say where the triangle is.", "ask": "Is it left or right?", "look_for": {"right": "left", "mistake": "Circles right: mixes up left and right."}},
   {"n": 9, "say": "Let's move the star 3 squares to the right.", "ask": "Where does the star stop?", "look_for": {"right": "a star in the 5th square", "mistake": "Counts the start square (lands 1 short)."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Is it left or right?", "look_for": {"right": "Khalid: right", "mistake": "Aisha: mixes up left and right."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Is it left or right?", "look_for": {"right": "Khalid: right", "mistake": "Aisha: mixes up left and right."}},
   {"n": 11, "say": "Let's draw to the left.", "ask": "Which side is the left?", "look_for": {"right": "a circle in a square to the left of the triangle", "mistake": "Draws on the right."}},
   {"n": 12, "say": "Let's move the square 2 squares to the left.", "ask": "Where does the square stop?", "look_for": {"right": "a square in the 3rd square", "mistake": "Moves it to the right: mixes up left and right."}},
   {"n": 13, "say": "Let's check a sentence.", "ask": "Is it true or false?", "look_for": {"right": "True", "mistake": "Circles False: mixes up left and right."}},

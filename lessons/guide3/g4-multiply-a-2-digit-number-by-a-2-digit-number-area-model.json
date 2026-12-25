@@ -84,16 +84,16 @@
   },
   {
    "n": 10,
-   "say": "Multiply in all 4 parts, then add.",
-   "ask": "What is 14 × 21?",
+   "say": "There are 4 parts. Noor did only 2, so I look for the empty boxes.",
+   "ask": "Which 2 parts are missing?",
    "look_for": {
-    "right": "200 + 80 + 10 + 4 = 294",
-    "mistake": "Writes 214: leaves out 4 × 20 = 80."
+    "right": "4 × 30 = 120 and 20 × 5 = 100; total 840",
+    "mistake": "Writes 620: adds only Noor's 2 parts."
    }
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 42 × 32?",
    "look_for": {
     "right": "Aisha: 1,200 + 60 + 80 + 4 = 1,344",

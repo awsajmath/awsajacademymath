@@ -10,7 +10,7 @@
   {"n": 8, "say": "I write the value of each digit of 2,144.", "ask": "What is the 4 in the tens worth?", "look_for": {"right": "2,144 = 2,000 + 100 + 40 + 4", "mistake": "Writes 2 + 1 + 4 + 4: uses the digits, not their values."}},
   {"n": 9, "say": "The parts can be in any order.", "ask": "Which parts are missing?", "look_for": {"right": "200 and 6,000", "mistake": "Writes 2 and 6: uses the digits, not their values."}},
   {"n": 10, "say": "6,038 has 0 hundreds, so there is no hundreds part.", "ask": "What are the parts of 6,038?", "look_for": {"right": "6,000, 30 and 8", "mistake": "Writes 600, 30 and 8: reads 6,038 as 638."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 1 ten worth?", "look_for": {"right": "Dana: 4,000, 500, 10 and 6", "mistake": "Khalid: uses the digit 1, not its value."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 1 ten worth?", "look_for": {"right": "Dana: 4,000, 500, 10 and 6", "mistake": "Khalid: uses the digit 1, not its value."}},
   {"n": 12, "say": "There are 0 hundreds and 0 ones.", "ask": "Which column is the 5 in?", "look_for": {"right": "3,000 and 50", "mistake": "Writes 300 and 5: puts the digits in the wrong columns."}},
   {"n": 13, "say": "Let's write 3,472 in parts, then in words.", "ask": "How do we say 3,472?", "look_for": {"right": "3,000 + 400 + 70 + 2; three thousand, four hundred seventy-two", "mistake": "Says three four seven two: reads the digits."}},
   {"n": 14, "say": "Let's put one digit in each column.", "ask": "What number is 8,000 + 200 + 60 + 3?", "look_for": {"right": "8,263", "mistake": "Writes 800020063: writes the parts side by side."}},

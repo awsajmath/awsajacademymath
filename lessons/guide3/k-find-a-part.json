@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: whole, part, the other part.", "ask": "What does “whole” mean?", "look_for": {"right": "Whole means all of it.", "mistake": "Says the whole is one part."}},
   {"n": 8, "say": "There are 5 coins.", "ask": "How many coins are under the cup?", "look_for": {"right": "1 coin. 4 + 1 = 5", "mistake": "Says 9 (adding 4 and 5)."}},
   {"n": 9, "say": "The whole is 10 and one part is 6.", "ask": "What is the other part?", "look_for": {"right": "4. 6 + 4 = 10", "mistake": "Writes 16: adds 6 and 10."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the hidden part?", "look_for": {"right": "Nasser: 7. 3 + 7 = 10", "mistake": "Reem: adds 3 and 10."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is the hidden part?", "look_for": {"right": "Nasser: 7. 3 + 7 = 10", "mistake": "Reem: adds 3 and 10."}},
   {"n": 11, "say": "There are 7 children and 2 wear glasses.", "ask": "What goes in the box?", "look_for": {"right": "5 children. 2 + 5 = 7", "mistake": "Writes 9 (adding 7 and 2)."}},
   {"n": 12, "say": "Let's find Luay's number.", "ask": "What is the number?", "look_for": {"right": "2. 2 + 4 = 6", "mistake": "Says 10 (adding 4 and 6)."}},
   {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "3 marbles", "mistake": "Guesses without looking at the picture."}},

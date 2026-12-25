@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Are the outputs the same?",
    "look_for": {
     "right": "Mariam: Top: 2, then 3. Bottom: 2, then 4. No, the order changes the output.",

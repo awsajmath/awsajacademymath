@@ -10,7 +10,7 @@
   {"n": 8, "say": "Read the hour hand first, then count the minutes past.", "ask": "What is the time?", "look_for": {"right": "3:20", "mistake": "Writes 20:3: puts the minutes before the hour."}},
   {"n": 9, "say": "Count the minutes past, then write them with 2 digits.", "ask": "What is the time?", "look_for": {"right": "8:07", "mistake": "Writes 8:70: puts the 7 minutes in the tens place."}},
   {"n": 10, "say": "Check if the hour hand has reached 6 yet.", "ask": "What is the time?", "look_for": {"right": "5:55", "mistake": "Writes 6:05: mixes up 5 minutes to 6 and 5 minutes past 6."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the time?", "look_for": {"right": "Dana: 11:30", "mistake": "Khalid: reads the next hour."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is the time?", "look_for": {"right": "Dana: 11:30", "mistake": "Khalid: reads the next hour."}},
   {"n": 12, "say": "Find the hour, then count the minutes past in 5s.", "ask": "What is the time?", "look_for": {"right": "6:45", "mistake": "Writes 7:45: reads the hour hand as 7, the next hour."}},
   {"n": 13, "say": "Count in 5s to find 40 minutes on the clock.", "ask": "Where does the minute hand go?", "look_for": {"right": "minute hand on 8; hour hand between 10 and 11", "mistake": "Puts the minute hand on 4: reads 40 minutes as 4."}},
   {"n": 14, "say": "Think about which number goes first on a digital clock.", "ask": "Is Khawla right?", "look_for": {"right": "False. 4:20", "mistake": "Circles True: writes the numbers in the order we say them."}},

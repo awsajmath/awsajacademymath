@@ -75,16 +75,16 @@
   },
   {
    "n": 9,
-   "say": "Add 1 more group of 45.",
-   "ask": "What is 45 × 6?",
+   "say": "I know 7 × 8 = 56. So 56 tens ÷ 8 is 7 tens.",
+   "ask": "What is 560 ÷ 8?",
    "look_for": {
-    "right": "45; 270",
-    "mistake": "Writes 226: adds 1, not 1 more group of 45."
+    "right": "70, and 560 ÷ 7 = 80.",
+    "mistake": "Writes 7: forgets that 560 is 56 tens."
    }
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 480 ÷ 8?",
    "look_for": {
     "right": "Reem: 60; 80; 480",

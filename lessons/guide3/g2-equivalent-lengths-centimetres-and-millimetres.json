@@ -10,7 +10,7 @@
   {"n": 8, "say": "I read the line in cm, then in mm.", "ask": "How many mm is 8 cm?", "look_for": {"right": "80 mm", "mistake": "Writes 8 mm: reads the cm number, not the mm."}},
   {"n": 9, "say": "Each cm is 10 mm, so I count in 10s.", "ask": "How many mm is 4 cm?", "look_for": {"right": "40 mm", "mistake": "Writes 4: reads the cm line, not the mm line."}},
   {"n": 10, "say": "52 mm is 50 mm and 2 mm, and 50 mm is 5 cm.", "ask": "What is 52 mm in cm and mm?", "look_for": {"right": "5 cm 2 mm", "mistake": "Writes 50 cm 2 mm: forgets 50 mm is only 5 cm."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many mm is 3 cm?", "look_for": {"right": "Noor: 30 mm", "mistake": "Talal: counts the bars, not 10 mm in each."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many mm is 3 cm?", "look_for": {"right": "Noor: 30 mm", "mistake": "Talal: counts the bars, not 10 mm in each."}},
   {"n": 12, "say": "10 mm make 1 cm, so count the 10s in 20.", "ask": "How many cm is 20 mm?", "look_for": {"right": "2 cm", "mistake": "Writes 200: multiplies by 10 instead of dividing by 10."}},
   {"n": 13, "say": "Change 5 cm into mm, then add the 3 mm.", "ask": "How many mm is 5 cm 3 mm?", "look_for": {"right": "53 mm", "mistake": "Writes 503: puts a 0 between 5 and 3, as if 5 cm is 500 mm."}},
   {"n": 14, "say": "Ahmed says 72 mm = 70 cm 2 mm, so let's check.", "ask": "Is Ahmed right?", "look_for": {"right": "No. 70 mm = 7 cm, so 72 mm = 7 cm 2 mm", "mistake": "Says Yes: thinks 70 mm is 70 cm."}},

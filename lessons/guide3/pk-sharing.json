@@ -9,7 +9,7 @@
   {"n": 7, "say": "Share 1 at a time until none are left.", "ask": "What does left over mean?", "look_for": {"right": "The ones still there at the end.", "mistake": "Gives the left over to one teddy, so it is not fair."}},
   {"n": 8, "say": "I share 6 shells, one at a time.", "ask": "How many shells does each teddy get?", "look_for": {"right": "3 each: 3 in each, 6 in all.", "mistake": "Gives 2 to one teddy at a time and loses track."}},
   {"n": 9, "say": "I share 10 buttons between 2 teddies.", "ask": "How many buttons does each teddy get?", "look_for": {"right": "5 each: 5 in each, 10 in all.", "mistake": "Stops before the pile is empty."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many dates does each teddy get?", "look_for": {"right": "Omar: 2 each: 2 in each, 6 in all.", "mistake": "Noor: shares between only 2 teddies."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many dates does each teddy get?", "look_for": {"right": "Omar: 2 each: 2 in each, 6 in all.", "mistake": "Noor: shares between only 2 teddies."}},
   {"n": 11, "say": "Share 6 dates between 4 teddies.", "ask": "Can each teddy have another?", "look_for": {"right": "1 each, 2 left over.", "mistake": "Gives 2 teddies an extra date, so it is not fair."}},
   {"n": 12, "say": "Share 7 strawberries between 2 teddies.", "ask": "Is any left over?", "look_for": {"right": "3 each, 1 left over.", "mistake": "Says 4 and 3: gives the last one away."}},
   {"n": 13, "say": "Share 9 cookies between 3 teddies, one at a time.", "ask": "How many each?", "look_for": {"right": "3 each: 3 in each, 9 in all.", "mistake": "Counts all 9 and says 9 each."}},

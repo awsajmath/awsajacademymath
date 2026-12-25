@@ -75,16 +75,16 @@
   },
   {
    "n": 9,
-   "say": "Ali buys 3 bags of 200 g each.",
-   "ask": "What is 600 g in kg?",
+   "say": "The units are different. I change meters to centimeters first. Then I compare.",
+   "ask": "How many cm is 4.2 m?",
    "look_for": {
-    "right": "600 g. 600 ÷ 1,000 = 0.6 kg.",
-    "mistake": "Writes 6 kg: divides 600 by 100, not 1,000."
+    "right": "420 cm, so 4.2 m is greater.",
+    "mistake": "Says 45 cm is greater: compares 45 and 4.2, not the units."
    }
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many mL are in 1 L?",
    "look_for": {
     "right": "Ali: 1,000 g. 1,000 mL. 100 cm. 10 mm.",

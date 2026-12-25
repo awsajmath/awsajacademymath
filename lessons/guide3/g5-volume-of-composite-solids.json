@@ -75,16 +75,16 @@
   },
   {
    "n": 9,
-   "say": "Watch me solve this one.",
-   "ask": "What is the answer?",
+   "say": "I cut the solid at the step. Now I have 2 prisms: bottom and top.",
+   "ask": "How wide is the top prism?",
    "look_for": {
-    "right": "A: 3 × 4 × 5 = 60 cm³",
-    "mistake": "Guesses without looking at the picture."
+    "right": "2 m. A = 72, B = 24, total 96 m³.",
+    "mistake": "Uses width 4 m for the top: writes B = 48."
    }
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many cubes are in A?",
    "look_for": {
     "right": "Majid: A: 12 cubes",

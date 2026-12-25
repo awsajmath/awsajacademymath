@@ -10,7 +10,7 @@
   {"n": 8, "say": "I move (2, 4) 4 squares right.", "ask": "Which number changes?", "look_for": {"right": "(6, 4)", "mistake": "Writes (2, 8): adds 4 to the second number."}},
   {"n": 9, "say": "Count the squares from A to B.", "ask": "How many squares left?", "look_for": {"right": "4; 4", "mistake": "Counts the start square and says 5."}},
   {"n": 10, "say": "I move every vertex 2 right and 3 up.", "ask": "Where does each vertex go?", "look_for": {"right": "New vertices (3, 4), (6, 4), (6, 6), (3, 6)", "mistake": "Moves only one vertex and redraws the shape bigger."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What are the new coordinates?", "look_for": {"right": "Talal: (4, 1)", "mistake": "Reem: moves 3 right and 2 down."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What are the new coordinates?", "look_for": {"right": "Talal: (4, 1)", "mistake": "Reem: moves 3 right and 2 down."}},
   {"n": 12, "say": "Let's move every vertex 4 squares right.", "ask": "Does the up number change?", "look_for": {"right": "New vertices (5, 1), (7, 1), (5, 4)", "mistake": "Moves the vertices up as well as right."}},
   {"n": 13, "say": "Let's count the squares from A to B.", "ask": "How many squares right?", "look_for": {"right": "5; 3", "mistake": "Says 6 squares right: counts the start square too."}},
   {"n": 14, "say": "Amal says the square moved 3 squares right.", "ask": "Did every vertex move 3 squares?", "look_for": {"right": "False. The yellow shape is wider, not the same size. Every vertex must move 3 squares.", "mistake": "Says true: checks only one vertex."}},

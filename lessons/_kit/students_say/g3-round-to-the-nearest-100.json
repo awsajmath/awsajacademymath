@@ -32,6 +32,7 @@
   "60764c81ac": "850 is *halfway*. / Halfway goes / to the next hundred. | 850 rounds to [900].",
   "92a4295ad4": "27 is between 0 and 100. / It is *closer* to 0. | 27 rounds to [0].",
   "a0419b9008": "840 does not end in 00. / 842 is *closer* to 800. | 842 rounds to [800]. / Aisha is [not right].",
-  "a5bb8a3437": "460 is between / 400 and 500. / It is *after halfway*. | 460 rounds to [500]."
+  "a5bb8a3437": "460 is between / 400 and 500. / It is *after halfway*. | 460 rounds to [500].",
+  "596540f53c": "36 is before halfway. / 36 rounds to [0]. | *Halfway* goes to the next hundred. / 350 rounds to [400]."
  }
 }

@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which sign goes between 382,145 and 386,145?",
    "look_for": {
     "right": "Aisha: <",

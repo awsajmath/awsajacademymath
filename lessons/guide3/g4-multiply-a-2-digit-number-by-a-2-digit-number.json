@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 35 × 23?",
    "look_for": {
     "right": "Nasser: Estimate 40 × 20 = 800. 35 × 3 = 105, 35 × 20 = 700, 105 + 700 = 805",

@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is 15 the whole or a part?",
    "look_for": {
     "right": "Khalid: 9 (check: 9 + 6 = 15)",

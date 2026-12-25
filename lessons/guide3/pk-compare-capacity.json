@@ -9,7 +9,7 @@
   {"n": 7, "say": "Fill it up to find which holds more.", "ask": "What does empty mean?", "look_for": {"right": "Empty means nothing inside.", "mistake": "Says bigger when it means holds more."}},
   {"n": 8, "say": "Look at the box.", "ask": "What could be inside?", "look_for": {"right": "A frog could be inside; a camel could not.", "mistake": "Says the camel fits."}},
   {"n": 9, "say": "Look at the bucket and the cup.", "ask": "Which holds more?", "look_for": {"right": "The bucket holds more.", "mistake": "Circles the cup: thinks a full cup holds more."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which bottle holds more?", "look_for": {"right": "Jassim: The big bottle holds more.", "mistake": "Hessa: looks at the water, not the size."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which bottle holds more?", "look_for": {"right": "Jassim: The big bottle holds more.", "mistake": "Hessa: looks at the water, not the size."}},
   {"n": 11, "say": "Look at the 3 boxes.", "ask": "What fits in each box?", "look_for": {"right": "Small box: a toy car; long: a pencil; tall: a bottle.", "mistake": "Puts the pencil in the small box."}},
   {"n": 12, "say": "Look at the bottles.", "ask": "Is each one full or empty?", "look_for": {"right": "The first bottle is full; the second is empty.", "mistake": "Calls the empty bottle full: looks at size, not water."}},
   {"n": 13, "say": "Look at the tall bottle and wide cup.", "ask": "How can we find out?", "look_for": {"right": "Fill one and pour it into the other.", "mistake": "Picks the tall one and does not pour."}},

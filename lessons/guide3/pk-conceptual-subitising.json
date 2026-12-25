@@ -9,7 +9,7 @@
   {"n": 7, "say": "See the small groups, then the whole.", "ask": "What is a part?", "look_for": {"right": "A small group you can see.", "mistake": "Counts every dot and does not see groups."}},
   {"n": 8, "say": "I see 4 here and 2 here.", "ask": "What is the whole?", "look_for": {"right": "4 and 2 are the parts; the whole is 6.", "mistake": "Counts all 6 in ones."}},
   {"n": 9, "say": "I see 6 a different way.", "ask": "Is it still 6?", "look_for": {"right": "3 and 3 are the parts; the whole is 6.", "mistake": "Thinks it is a new number."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the other part?", "look_for": {"right": "Noor: 4 and 4 are the parts; the whole is 8.", "mistake": "Ali: says one part, not the whole."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is the other part?", "look_for": {"right": "Noor: 4 and 4 are the parts; the whole is 8.", "mistake": "Ali: says one part, not the whole."}},
   {"n": 11, "say": "Let's find the small groups.", "ask": "What do you see?", "look_for": {"right": "2 and 6 are the parts; the whole is 8.", "mistake": "Counts the 6 in ones."}},
   {"n": 12, "say": "Let's see 8 a different way.", "ask": "What are the parts now?", "look_for": {"right": "5 and 3 are the parts; the whole is 8.", "mistake": "Says 5 as the whole."}},
   {"n": 13, "say": "Let's find the small groups.", "ask": "What do you see?", "look_for": {"right": "5 and 2 are the parts; the whole is 7.", "mistake": "Says 8: counts a dot twice."}},

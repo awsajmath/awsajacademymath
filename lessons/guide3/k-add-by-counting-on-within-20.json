@@ -10,7 +10,7 @@
   {"n": 8, "say": "First 5 cars, then 3 more cars come.", "ask": "How many cars now?", "look_for": {"right": "8", "mistake": "Says 7: counts 5 as the first jump."}},
   {"n": 9, "say": "Sara gets more candies.", "ask": "How many candies now?", "look_for": {"right": "I count on from 4. 4 + 3 = 7.", "mistake": "Says 4 as the first jump (gets 6)."}},
   {"n": 10, "say": "Ali gets more marbles.", "ask": "What is 6 + 3?", "look_for": {"right": "9", "mistake": "Says 8: counts 6 as the first jump."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 6 + 4?", "look_for": {"right": "Hessa: 10", "mistake": "Rashid: counts 6 as the first jump."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 6 + 4?", "look_for": {"right": "Hessa: 10", "mistake": "Rashid: counts 6 as the first jump."}},
   {"n": 12, "say": "Let's draw the jumps.", "ask": "What is 3 + 4?", "look_for": {"right": "7", "mistake": "Gets 6 or 8: draws 3 or 5 jumps."}},
   {"n": 13, "say": "Joud and Khadija start at different numbers.", "ask": "Who makes fewer jumps?", "look_for": {"right": "9. Khadija (2 jumps, not 7).", "mistake": "Thinks the answers are different."}},
   {"n": 14, "say": "Mo and Rashid count on.", "ask": "Who is correct?", "look_for": {"right": "Rashid. 5 + 4 = 9.", "mistake": "Chooses Mo: Mo counts the 5 again."}},

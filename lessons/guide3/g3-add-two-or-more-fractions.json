@@ -10,7 +10,7 @@
   {"n": 8, "say": "I shade 2 sevenths, then 4 more sevenths on one bar.", "ask": "How many sevenths are shaded in all?", "look_for": {"right": "6/7", "mistake": "Writes 6/14: adds the denominators."}},
   {"n": 9, "say": "I add 3 fractions: 4/8, 1/8 and 2/8.", "ask": "How many eighths in all?", "look_for": {"right": "7/8", "mistake": "Adds only the first 2 fractions and writes 5/8."}},
   {"n": 10, "say": "I add 3/5 + 3/5 + 2/5.", "ask": "Is 8 fifths more than 1 whole?", "look_for": {"right": "8/5 = 1 3/5. Yes, it is more than 1.", "mistake": "Stops at 8/5 and does not see 1 whole and 3 fifths."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the missing part?", "look_for": {"right": "Majid: 4/9", "mistake": "Hessa: adds the part to the whole."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is the missing part?", "look_for": {"right": "Majid: 4/9", "mistake": "Hessa: adds the part to the whole."}},
   {"n": 12, "say": "Let's add 2/5 + 4/5.", "ask": "How many fifths make 1 whole?", "look_for": {"right": "6/5 = 1 1/5", "mistake": "Writes 6/10: adds the denominators."}},
   {"n": 13, "say": "Start at 4/9 and count on 8 ninths.", "ask": "Where do we land after 8 jumps?", "look_for": {"right": "12/9 (= 1 3/9)", "mistake": "Says 11/9: counts the start mark as the first jump."}},
   {"n": 14, "say": "Tariq says 4/10 + 5/10 = 9/20.", "ask": "Did the parts get smaller?", "look_for": {"right": "No. 4/10 + 5/10 = 9/10.", "mistake": "Agrees with Tariq because 10 + 10 = 20."}},

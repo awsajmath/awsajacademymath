@@ -9,7 +9,7 @@
   {"n": 7, "say": "More cupfuls means it holds more.", "ask": "Why use the same cup?", "look_for": {"right": "So each cupful is the same amount.", "mistake": "Uses a big cup for one and a small cup next."}},
   {"n": 8, "say": "I guess which glass holds the most.", "ask": "Which glass holds the most?", "look_for": {"right": "The big glass on the right.", "mistake": "Picks the tall glass because it is tall."}},
   {"n": 9, "say": "I fill the small glass with cups.", "ask": "How many cups fill it?", "look_for": {"right": "2 cupfuls.", "mistake": "Pours before the cup is full."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many cups fill it?", "look_for": {"right": "Aisha: 2 cupfuls: the same as the small glass.", "mistake": "Talal: thinks a tall glass always holds more."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many cups fill it?", "look_for": {"right": "Aisha: 2 cupfuls: the same as the small glass.", "mistake": "Talal: thinks a tall glass always holds more."}},
   {"n": 11, "say": "Let's fill the big glass with cups.", "ask": "How many cups fill it?", "look_for": {"right": "3 cupfuls.", "mistake": "Loses count of the cupfuls."}},
   {"n": 12, "say": "Look at the cupfuls for each glass.", "ask": "Which holds the most?", "look_for": {"right": "The big glass: 3 cupfuls is the most.", "mistake": "Picks the tall glass: thinks taller holds more."}},
   {"n": 13, "say": "Put them in order, least to most.", "ask": "Which holds the least?", "look_for": {"right": "Mug (1 cupful), bottle (2), bucket (4).", "mistake": "Puts them in order by height."}},

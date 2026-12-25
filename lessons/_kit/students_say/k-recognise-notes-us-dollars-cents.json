@@ -28,6 +28,7 @@
   "79bf8d7e0c": "I order by *value*. / Least first. | [1], [10], [50].",
   "2fa3f60ef8": "I look at the *tens*. / [2] tens is more / than [1] ten. | [23] is greater / than 19.",
   "5fabf22a8b": "I count *only* / the QR 50 notes. | There are [3] / QR 50 notes.",
-  "6cd82f6096": "I order by *value*: / the number on each note. | [1], [5], [10], [50]."
+  "6cd82f6096": "I order by *value*: / the number on each note. | [1], [5], [10], [50].",
+  "5b1a03f163": "*Value* is the number, / not how many notes. | A is [4] riyals. / B is [5] riyals. | [B] is worth more."
  }
 }

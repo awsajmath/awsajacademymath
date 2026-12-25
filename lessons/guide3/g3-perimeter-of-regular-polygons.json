@@ -10,7 +10,7 @@
   {"n": 8, "say": "The triangle is regular, so all 3 sides are 5 cm.", "ask": "What is 5 + 5 + 5?", "look_for": {"right": "15 cm", "mistake": "Writes 5 cm: gives one side only."}},
   {"n": 9, "say": "Share 35 cm between the 5 sides.", "ask": "What is 35 ÷ 5?", "look_for": {"right": "7 cm", "mistake": "Writes 30 cm: subtracts 5."}},
   {"n": 10, "say": "I count the sides of the hexagon first.", "ask": "How many sides does the hexagon have?", "look_for": {"right": "6 sides; 6 × 4 = 24 cm", "mistake": "Writes 20 cm: counts 5 sides."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 8 × 3?", "look_for": {"right": "Talal: 24 cm", "mistake": "Lulwa: adds 8 and 3."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 8 × 3?", "look_for": {"right": "Talal: 24 cm", "mistake": "Lulwa: adds 8 and 3."}},
   {"n": 12, "say": "Let's check the sides and the angles of each shape.", "ask": "Which shapes are regular?", "look_for": {"right": "A and C", "mistake": "Circles B: all its angles are right angles, but its sides are not equal."}},
   {"n": 13, "say": "Let's share 24 cm between the 6 sides.", "ask": "What is 24 ÷ 6?", "look_for": {"right": "4 cm", "mistake": "Writes 144 cm: multiplies 24 × 6."}},
   {"n": 14, "say": "Jassim says 4 equal sides make a regular polygon.", "ask": "Are the angles equal?", "look_for": {"right": "False: the sides are equal, but the angles are not.", "mistake": "Says true: checks only the sides."}},

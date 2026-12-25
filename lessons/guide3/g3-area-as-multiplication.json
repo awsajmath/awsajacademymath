@@ -10,7 +10,7 @@
   {"n": 8, "say": "I count the rows, then the squares in each row.", "ask": "How many rows are there?", "look_for": {"right": "3 rows of 5 squares. 3 × 5 = 15 square units.", "mistake": "Counts 1 row of 5 and stops."}},
   {"n": 9, "say": "I use the side lengths 6 cm and 4 cm.", "ask": "What is 4 × 6?", "look_for": {"right": "4 × 6 = 24 square cm", "mistake": "Writes 24 cm: forgets area is in square cm."}},
   {"n": 10, "say": "No squares are drawn, so I use the side lengths.", "ask": "What is 3 × 7?", "look_for": {"right": "3 × 7 = 21 square m", "mistake": "Writes 10: adds 3 + 7."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many squares are in each row?", "look_for": {"right": "Majid: 5 rows of 4 squares. 5 × 4 = 20 square units.", "mistake": "Lulwa: adds the 2 sides. It does not multiply."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many squares are in each row?", "look_for": {"right": "Majid: 5 rows of 4 squares. 5 × 4 = 20 square units.", "mistake": "Lulwa: adds the 2 sides. It does not multiply."}},
   {"n": 12, "say": "Let's multiply the side lengths 8 cm and 2 cm.", "ask": "What is 2 × 8?", "look_for": {"right": "2 × 8 = 16 square cm", "mistake": "Writes 10: adds the sides."}},
   {"n": 13, "say": "Bilal says the area is 9 square units.", "ask": "Is Bilal right?", "look_for": {"right": "No. 3 × 6 = 18 square units.", "mistake": "Agrees with Bilal: adds 3 + 6."}},
   {"n": 14, "say": "A rug is 4 m wide and 5 m long.", "ask": "What is the area of the rug?", "look_for": {"right": "4 × 5 = 20 square m", "mistake": "Writes 18: finds the distance around, not the area."}},

@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How much pizza does each person get?",
    "look_for": {
     "right": "Noor: 5 ÷ 2 = 2 r 1. Share the last pizza: 2 1/2 pizzas each.",

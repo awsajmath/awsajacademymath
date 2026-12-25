@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "About how big is the angle?",
    "look_for": {
     "right": "Khalid: 165 (accept 150 to 175)",

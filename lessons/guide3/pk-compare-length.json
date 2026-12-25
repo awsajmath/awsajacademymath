@@ -9,7 +9,7 @@
   {"n": 7, "say": "Line up the ends first.", "ask": "What does same length mean?", "look_for": {"right": "The ends match.", "mistake": "Compares without lining up the ends."}},
   {"n": 8, "say": "Two ribbons start at the same line.", "ask": "Which ribbon is longer?", "look_for": {"right": "The blue ribbon is longer than the green ribbon.", "mistake": "Says bigger, not longer."}},
   {"n": 9, "say": "The pencils start in different places.", "ask": "Which pencil is longer?", "look_for": {"right": "Line up the ends: the blue pencil is longer.", "mistake": "Picks the red pencil: it reaches further right."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which ribbon is shorter?", "look_for": {"right": "Lulwa: The pink ribbon is shorter than the green ribbon.", "mistake": "Nasser: finds the longer ribbon."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which ribbon is shorter?", "look_for": {"right": "Lulwa: The pink ribbon is shorter than the green ribbon.", "mistake": "Nasser: finds the longer ribbon."}},
   {"n": 11, "say": "Look at the 2 pencils.", "ask": "Which pencil is longer?", "look_for": {"right": "The red pencil is longer than the blue pencil.", "mistake": "Circles the blue pencil: picks the one on top."}},
   {"n": 12, "say": "Compare the 2 ribbons.", "ask": "Which one is longer?", "look_for": {"right": "They are the same length: both ends match.", "mistake": "Says one is longer because of its color."}},
   {"n": 13, "say": "Put the ribbons in order, longest first.", "ask": "Which ribbon is the longest?", "look_for": {"right": "Pink (longest), green, blue (shortest).", "mistake": "Orders by color or by where they lie."}},

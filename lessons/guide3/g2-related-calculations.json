@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's count 3 groups of 2.", "ask": "What is 3 × 2?", "look_for": {"right": "6", "mistake": "Writes 5: adds 3 + 2, not 3 groups of 2."}},
   {"n": 9, "say": "Now each group is 2 tens, not 2 ones.", "ask": "What is 3 × 20?", "look_for": {"right": "6. 60.", "mistake": "Writes 6 for 3 × 20: forgets the answer is 6 tens."}},
   {"n": 10, "say": "Use 14 ÷ 2 = 7 to share 14 tens.", "ask": "What is 140 ÷ 2?", "look_for": {"right": "7. 70.", "mistake": "Writes 7 for 140 ÷ 2: forgets the answer is 7 tens."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 4 × 30?", "look_for": {"right": "Reem: 12. 120.", "mistake": "Nasser: forgets that 12 is 12 tens."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 4 × 30?", "look_for": {"right": "Reem: 12. 120.", "mistake": "Nasser: forgets that 12 is 12 tens."}},
   {"n": 12, "say": "Use 5 × 7 = 35 to help with the tens.", "ask": "What is 350 ÷ 5?", "look_for": {"right": "350. 70. 50.", "mistake": "Writes 7 for 350 ÷ 5: uses 35 ÷ 5 and forgets the tens."}},
   {"n": 13, "say": "Let's check Saad's answer with tens.", "ask": "Is Saad right?", "look_for": {"right": "No. 3 × 2 tens = 6 tens = 60.", "mistake": "Says Yes: uses 3 × 2 = 6 and forgets the 2 is 2 tens."}},
   {"n": 14, "say": "Start at the first star and go as far as you can.", "ask": "What is 2 × 40?", "look_for": {"right": "8. 80.", "mistake": "Writes 8 for 2 × 40: forgets 40 is 4 tens."}},

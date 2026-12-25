@@ -9,7 +9,7 @@
   {"n": 7, "say": "1 more is the next number.", "ask": "What does 1 more mean?", "look_for": {"right": "Add one; the next number when we count.", "mistake": "Thinks 1 more means the number before."}},
   {"n": 8, "say": "3 strawberries, and 1 more.", "ask": "How many strawberries now?", "look_for": {"right": "4. 1 more than 3 is 4.", "mistake": "Counts all again from 1 and loses track."}},
   {"n": 9, "say": "1 counter, and 1 more.", "ask": "How many counters now?", "look_for": {"right": "2. 1 more than 1 is 2.", "mistake": "Says 1 again: does not count the new one."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many ducks now?", "look_for": {"right": "Nasser: 4. 1 more than 3 is 4.", "mistake": "Dana: does not count the new duck."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many ducks now?", "look_for": {"right": "Nasser: 4. 1 more than 3 is 4.", "mistake": "Dana: does not count the new duck."}},
   {"n": 11, "say": "2 apples, and 1 more.", "ask": "How many apples now?", "look_for": {"right": "3. 1 more than 2 is 3.", "mistake": "Says 4: adds 2 more, not 1."}},
   {"n": 12, "say": "4 balls, and 1 more.", "ask": "How many balls now?", "look_for": {"right": "5. The five frame is full.", "mistake": "Says 4: does not count the new ball."}},
   {"n": 13, "say": "Each tower is 1 more.", "ask": "Which tower is missing?", "look_for": {"right": "The tower of 3 (1 more than 2).", "mistake": "Builds 4 cubes: skips the tower of 3."}},

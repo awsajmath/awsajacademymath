@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the difference between the numbers?",
    "look_for": {
     "right": "Omar: The other number is 2,100. Difference 1,300.",

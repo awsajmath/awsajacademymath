@@ -10,7 +10,7 @@
   {"n": 8, "say": "241 and 216 both have 2 hundreds, so compare the tens.", "ask": "What is the order, smallest first?", "look_for": {"right": "216, 241, 315", "mistake": "Ordering by the ones."}},
   {"n": 9, "say": "84 has no hundreds, so it is the smallest.", "ask": "What is the order, smallest first?", "look_for": {"right": "84, 348, 435, 438", "mistake": "Putting 84 last."}},
   {"n": 10, "say": "Greatest to smallest means the biggest goes first.", "ask": "What is the order, greatest first?", "look_for": {"right": "762, 726, 627", "mistake": "Writing the smallest first."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is the order, smallest first?", "look_for": {"right": "Sara: 341, 413, 431", "mistake": "Khalid: puts 431 before 413."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is the order, smallest first?", "look_for": {"right": "Sara: 341, 413, 431", "mistake": "Khalid: puts 431 before 413."}},
   {"n": 12, "say": "Check the hundreds digit of each number first.", "ask": "What is the order, smallest first?", "look_for": {"right": "95, 509, 590", "mistake": "Putting 95 last."}},
   {"n": 13, "say": "Heaviest first means the biggest mass first.", "ask": "What is the order, heaviest first?", "look_for": {"right": "540 g, 450 g, 405 g", "mistake": "Putting the lightest first."}},
   {"n": 14, "say": "Compare the hundreds, not the biggest digit.", "ask": "Is Badr right?", "look_for": {"right": "No. 84 has no hundreds. 435 is the greatest.", "mistake": "Circles Yes: looks at the biggest digit, not its place."}},

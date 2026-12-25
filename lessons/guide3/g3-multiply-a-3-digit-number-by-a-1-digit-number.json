@@ -10,7 +10,7 @@
   {"n": 8, "say": "I make 4 groups of 243 with counters.", "ask": "What do 4 groups of 243 make?", "look_for": {"right": "972", "mistake": "Writes 81612: puts each product side by side."}},
   {"n": 9, "say": "3 ones, then 15 tens: I exchange 1 hundred.", "ask": "How many hundreds in all?", "look_for": {"right": "753 (6 + 1 = 7 hundreds)", "mistake": "Writes 653: forgets to add the exchanged hundred."}},
   {"n": 10, "say": "Let's estimate with 250 × 4 first.", "ask": "Is your answer close to 1,000?", "look_for": {"right": "Estimate 1,000; 247 × 4 = 988.", "mistake": "Writes 868: forgets to add the exchanged tens and hundreds."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Do we need to exchange?", "look_for": {"right": "Talal: 639 (no exchange)", "mistake": "Sara: does not multiply the 1 ten by 3."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Do we need to exchange?", "look_for": {"right": "Talal: 639 (no exchange)", "mistake": "Sara: does not multiply the 1 ten by 3."}},
   {"n": 12, "say": "6 × 4 = 24, so we write 4 and exchange 2 tens.", "ask": "How many tens in all?", "look_for": {"right": "864 (4 + 2 = 6 tens)", "mistake": "Writes 8,424: puts 24 in the ones place and does not exchange."}},
   {"n": 13, "say": "Moe says 152 × 5 = 550.", "ask": "Is Moe correct?", "look_for": {"right": "No: Moe did not add the exchanges, so 152 × 5 = 760.", "mistake": "Says yes: does not check the small exchanged digits."}},
   {"n": 14, "say": "Saad says 150 × 3 = 45.", "ask": "Is Saad correct?", "look_for": {"right": "No: 15 tens = 1 hundred and 5 tens, so 450.", "mistake": "Says yes: does not see 150 × 3 must be more than 300."}},

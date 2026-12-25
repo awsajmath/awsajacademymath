@@ -9,7 +9,7 @@
   {"n": 7, "say": "Count the equal parts, then count the parts to the arrow.", "ask": "What is the top number of a fraction called?", "look_for": {"right": "The numerator.", "mistake": "Counting the lines, not the parts."}},
   {"n": 8, "say": "I count 4 equal parts, and the arrow is at the third.", "ask": "What fraction is the arrow pointing to?", "look_for": {"right": "3/4", "mistake": "Writes 3/5: counts the 5 marks, not the 4 parts."}},
   {"n": 9, "say": "The meter is split into 2 equal parts.", "ask": "How long is the ribbon?", "look_for": {"right": "1/2", "mistake": "Writes 1/3: counts the 3 marks, not the 2 parts."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What fraction is the arrow pointing to?", "look_for": {"right": "Lulwa: 1/3", "mistake": "Yousef: counts the marks, not the parts."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What fraction is the arrow pointing to?", "look_for": {"right": "Lulwa: 1/3", "mistake": "Yousef: counts the marks, not the parts."}},
   {"n": 11, "say": "The pitcher is split into 4 equal parts.", "ask": "How much water is in the pitcher?", "look_for": {"right": "3/4", "mistake": "Writes 3 liters: counts the parts but forgets the whole is 1 liter."}},
   {"n": 12, "say": "Count the parts from 0, not from 1 kg.", "ask": "How heavy is the bag?", "look_for": {"right": "1/4", "mistake": "Writes 3/4: counts back from 1 kg, not on from 0."}},
   {"n": 13, "say": "Count on one fourth each mark.", "ask": "What are the missing fractions?", "look_for": {"right": "1/4, 2/4, 3/4", "mistake": "Writes 1/3, 2/3, 3/3: counts the 3 boxes, not the 4 parts."}},

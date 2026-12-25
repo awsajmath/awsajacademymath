@@ -26,6 +26,7 @@
   "d8882ea2ea": "Fewer: do step 1 only, 12,450 + 9,875. Then take away 15,000.",
   "ff8441d84f": "Smaller: 72 + 9 first (72 + 10 − 1). Then 72,000 + 9,999.",
   "530d38fcca": "Smaller: 625 − 199 first (take 200, add 1). Then 625,300 − 199,999.",
-  "baec0bfaaf": "Prerequisite first: 321 + 21, ones under ones. Then 438,321 + 421."
+  "baec0bfaaf": "Prerequisite first: 321 + 21, ones under ones. Then 438,321 + 421.",
+  "7d518d5810": "Smaller: 53 − 19 first. 53 − 20 = 33, then 33 + 1 = 34."
  }
 }

@@ -10,7 +10,7 @@
   {"n": 8, "say": "5 tens is not enough to take 8 tens, so I exchange a hundred.", "ask": "What is 15 tens − 8 tens?", "look_for": {"right": "272", "mistake": "Writes 332: takes 5 from 8 tens."}},
   {"n": 9, "say": "I exchange 1 hundred for 10 tens.", "ask": "What is 12 − 4?", "look_for": {"right": "684 (12 − 4 = 8)", "mistake": "Writes 724: takes 2 from 4."}},
   {"n": 10, "say": "2 ones is not enough to take 8, so I exchange a ten.", "ask": "What is 12 − 8?", "look_for": {"right": "234 (12 − 8 = 4)", "mistake": "Writes 246: takes 2 from 8."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Is each top digit big enough?", "look_for": {"right": "Rashid: No: 221", "mistake": "Fatima: exchanges when it is not needed."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Is each top digit big enough?", "look_for": {"right": "Rashid: No: 221", "mistake": "Fatima: exchanges when it is not needed."}},
   {"n": 12, "say": "3 ones is not enough to take 4, so let's exchange a ten.", "ask": "What is 13 − 4?", "look_for": {"right": "319 (13 − 4 = 9)", "mistake": "Writes 321: takes 3 from 4."}},
   {"n": 13, "say": "Saad says 364 − 82 = 382.", "ask": "Is Saad right?", "look_for": {"right": "False: 364 − 82 = 282.", "mistake": "Says true: takes 6 from 8 in the tens and does not exchange."}},
   {"n": 14, "say": "The school spends QR 280 of QR 450.", "ask": "What is QR 450 − QR 280?", "look_for": {"right": "QR 170", "mistake": "Writes QR 230: takes 5 from 8."}},

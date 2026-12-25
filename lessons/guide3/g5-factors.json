@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are the factors of 20?",
    "look_for": {
     "right": "Lulwa: 2 × 10, 4 × 5. Factors: 1, 2, 4, 5, 10, 20.",

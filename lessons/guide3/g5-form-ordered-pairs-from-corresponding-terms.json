@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What pair does column 2 make?",
    "look_for": {
     "right": "Fatima: (0, 0), (2, 1), (4, 2), (6, 3), (8, 4)",

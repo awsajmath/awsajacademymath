@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "The unknown is a part of the bar, so we subtract.",
-   "ask": "How many players scored 0 points?",
+   "say": "The 4 children left need a van too, so we need 1 more van.",
+   "ask": "How many vans, and how many empty seats?",
    "look_for": {
-    "right": "102 players",
-    "mistake": "Writes 858: adds 480 + 378 instead of subtracting."
+    "right": "22 vans and 2 empty seats",
+    "mistake": "Writes 21 vans: leaves 4 children behind."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many full boxes, and how many left over?",
    "look_for": {
     "right": "Ali: 122 full boxes, 3 pencils left over",

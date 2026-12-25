@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 1 1/4 + 2 2/4?",
    "look_for": {
     "right": "Sara: 1 + 2 = 3; 1/4 + 2/4 = 3/4; 3 3/4",

@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many triangles does a heptagon make?",
    "look_for": {
     "right": "Reem: heptagon: 5, 900°; octagon: 6, 1,080°",

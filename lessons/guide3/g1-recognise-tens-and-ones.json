@@ -9,7 +9,7 @@
   {"n": 7, "say": "Count the tens first, then count on the ones.", "ask": "What number do the 3 rods and 2 cubes show?", "look_for": {"right": "32. 3 tens and 2 ones.", "mistake": "Writes 23, swapping tens and ones."}},
   {"n": 8, "say": "A full ten frame is one ten.", "ask": "How many full ten frames are there?", "look_for": {"right": "3 tens 2 ones · 32", "mistake": "Writes 5, counting the frames and ones as 1s."}},
   {"n": 9, "say": "Tens first, then ones.", "ask": "How many tens are there?", "look_for": {"right": "4 tens 7 ones · 47", "mistake": "Writes 74, swapping tens and ones."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many ones are there?", "look_for": {"right": "Sara: 2 tens 6 ones · 26", "mistake": "Nasser: swaps the tens and the ones."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many ones are there?", "look_for": {"right": "Sara: 2 tens 6 ones · 26", "mistake": "Nasser: swaps the tens and the ones."}},
   {"n": 11, "say": "Count the full ten frames first.", "ask": "How many full ten frames are there?", "look_for": {"right": "3 tens 7 ones · 37", "mistake": "Writes 73, swapping tens and ones."}},
   {"n": 12, "say": "Find each ten first.", "ask": "How many tens are there?", "look_for": {"right": "4 tens 8 ones · 48", "mistake": "Writes 84, swapping tens and ones."}},
   {"n": 13, "say": "A bundle is 10 straws, so count the bundles in 10s.", "ask": "How many bundles are there?", "look_for": {"right": "3 tens 6 ones · 36", "mistake": "Writes 9, counting each bundle as 1."}},

@@ -9,7 +9,7 @@
   {"n": 7, "say": "3 numbers make 4 facts.", "ask": "What is 14 − 6?", "look_for": {"right": "8. Take a part from the whole.", "mistake": "Writes 6 − 14, putting the part first."}},
   {"n": 8, "say": "The same parts make the same whole.", "ask": "What is 14 − 8?", "look_for": {"right": "14 · 14 · 8 · 6", "mistake": "Writes 14 − 6 = 6: copies the part it takes away."}},
   {"n": 9, "say": "In a take away fact, the whole comes first.", "ask": "Do 3 and 9 make 6?", "look_for": {"right": "Cross out 3 + 9 = 6 and 6 − 3 = 9.", "mistake": "Crosses out 9 − 3 = 6 because 3 and 6 are swapped."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 13 + 7?", "look_for": {"right": "Majid: 20 · 13", "mistake": "Noor: copies the part 7 again."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is 13 + 7?", "look_for": {"right": "Majid: 20 · 13", "mistake": "Noor: copies the part 7 again."}},
   {"n": 11, "say": "Use 4 + 6 = 10 to find the missing part.", "ask": "What goes with 4 to make 10?", "look_for": {"right": "6", "mistake": "Writes 34: adds 14 and 20."}},
   {"n": 12, "say": "Find the whole first.", "ask": "Which number is the whole?", "look_for": {"right": "5 · 7 · 5 · 7", "mistake": "Writes 12 − 7 = 7, copying a number."}},
   {"n": 13, "say": "The top bar is the whole.", "ask": "How many children in all?", "look_for": {"right": "15 · 6", "mistake": "Writes 15 − 9 = 9, copying a part."}},

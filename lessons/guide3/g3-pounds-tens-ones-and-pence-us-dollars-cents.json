@@ -10,7 +10,7 @@
   {"n": 8, "say": "Each hundred square is QR 1 and each small square is 1 dirham.", "ask": "How many dirhams in all?", "look_for": {"right": "QR 2 and 34 dh = 234 dh in all", "mistake": "Writes 36 dh: adds 2 + 34."}},
   {"n": 9, "say": "I count the coins: 50, 75, 85, 86, 87.", "ask": "How many dirhams are the coins?", "look_for": {"right": "87 dh; QR 5 and 87 dh", "mistake": "Writes 5 dh: counts the coins, not their value."}},
   {"n": 10, "say": "I write each amount in riyals and dirhams.", "ask": "Is 10 dh the same as 1 dh?", "look_for": {"right": "A: QR 1 and 10 dh. B: QR 1 and 1 dh", "mistake": "Writes the same amount for A and B: thinks 10 dh and 1 dh are the same."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many riyals in all?", "look_for": {"right": "Hamad: Riyals: 1 ten, 3 ones; dirhams: 0 tens, 5 ones; QR 13 and 5 dh", "mistake": "Lulwa: puts the 5 in the tens."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many riyals in all?", "look_for": {"right": "Hamad: Riyals: 1 ten, 3 ones; dirhams: 0 tens, 5 ones; QR 13 and 5 dh", "mistake": "Lulwa: puts the 5 in the tens."}},
   {"n": 12, "say": "Sara has QR 7 and 41 dh.", "ask": "How many tens and ones in 41 dh?", "look_for": {"right": "40 dh + 1 dh", "mistake": "Writes 4 dh + 1 dh: gives the digit, not its value."}},
   {"n": 13, "say": "Each small square is 1 dirham.", "ask": "How many 10s, and how many 1s?", "look_for": {"right": "59 dh", "mistake": "Counts only the full rows and writes 50 dh."}},
   {"n": 14, "say": "Notes first.", "ask": "What is your answer?", "look_for": {"right": "QR 6 and 30 dh", "mistake": "Writing QR 6 and 3 dh."}},

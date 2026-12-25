@@ -10,7 +10,7 @@
   {"n": 8, "say": "I look down the 5 column: 5, 10, 15, 20.", "ask": "What do the numbers go up by?", "look_for": {"right": "They go up by 5 and end in 5 or 0.", "mistake": "Says they go up by 1: reads across a row."}},
   {"n": 9, "say": "I compare the 2 column and the 4 column.", "ask": "What is 4 × 3?", "look_for": {"right": "4 × 3 = 12; each number in the 4 column is double the 2 column.", "mistake": "Says the 4 column is 2 more, not double."}},
   {"n": 10, "say": "The odd products are orange.", "ask": "Is odd × odd odd or even?", "look_for": {"right": "odd × odd = odd; even × odd = even", "mistake": "Says odd × odd = even, like odd + odd."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What comes after 15?", "look_for": {"right": "Noor: 18, 21, 24", "mistake": "Nasser: counts by 1, not by 3."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What comes after 15?", "look_for": {"right": "Noor: 18, 21, 24", "mistake": "Nasser: counts by 1, not by 3."}},
   {"n": 12, "say": "Let's look at the factors in 6 × 7.", "ask": "Is 6 even or odd?", "look_for": {"right": "even (6 × 7 = 42)", "mistake": "Circles odd because 7 is odd."}},
   {"n": 13, "say": "Let's find every 12 on this chart.", "ask": "Which facts make 12?", "look_for": {"right": "3: 6 × 2, 4 × 3, 3 × 4", "mistake": "Finds only one 12 and stops looking."}},
   {"n": 14, "say": "Khawla says the 10 column is double the 5 column.", "ask": "What is 10 × 4?", "look_for": {"right": "Yes: 5 × 4 = 20, 10 × 4 = 40, double.", "mistake": "Says no: thinks the 10 column is 5 more."}},

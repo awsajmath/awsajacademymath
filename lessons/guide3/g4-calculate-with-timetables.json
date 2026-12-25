@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the duration from 11:56 to 12:25?",
    "look_for": {
     "right": "Nasser: 4 + 25 = 29 minutes",

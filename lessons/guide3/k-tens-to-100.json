@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: ten, equal to, multiple of 10.", "ask": "What does “ten” mean?", "look_for": {"right": "Ten means a group of 10 ones.", "mistake": "Counts the bundles 1, 2, 3, not 10, 20, 30."}},
   {"n": 8, "say": "Let's count straws in bundles of 10.", "ask": "How many groups, and how many straws?", "look_for": {"right": "4 groups of 10. 40 straws.", "mistake": "Says 4 straws: counts bundles, not straws."}},
   {"n": 9, "say": "Let's check if 73 is a multiple of 10.", "ask": "Is 73 a multiple of 10?", "look_for": {"right": "No. 7 tens and 3 ones: 73.", "mistake": "Says Yes: sees 7 tens and forgets the 3 ones."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many straws are there?", "look_for": {"right": "Amna: 60 straws", "mistake": "Talal: counts the bundles, not the straws."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many straws are there?", "look_for": {"right": "Amna: 60 straws", "mistake": "Talal: counts the bundles, not the straws."}},
   {"n": 11, "say": "Let's count tens and then 5 more.", "ask": "How many in all?", "look_for": {"right": "5 tens and 5 more is 55.", "mistake": "Writes 10: adds 5 and 5."}},
   {"n": 12, "say": "Let's count 10 tens to 100.", "ask": "What is 10 tens?", "look_for": {"right": "10 tens = 100", "mistake": "Says 10: counts the tens, not 10, 20, 30."}},
   {"n": 13, "say": "Let's fill in the table.", "ask": "What goes in the empty boxes?", "look_for": {"right": "60 · 80 · 9 tens", "mistake": "Writes 6, not 60, for 6 tens."}},

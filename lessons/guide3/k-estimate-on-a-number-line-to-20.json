@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's find halfway on 10 to 20.", "ask": "What number is halfway from 10 to 20?", "look_for": {"right": "15", "mistake": "Writes 5: halves 10, not 10 to 20."}},
   {"n": 9, "say": "Let's use a 0 to 10 line.", "ask": "Where do 13 and 19 go?", "look_for": {"right": "13 goes under the 3. 19 goes under the 9.", "mistake": "Puts 19 in the middle: ignores the 9 on top."}},
   {"n": 10, "say": "Let's draw an arrow for 17.", "ask": "Where does the arrow for 17 go?", "look_for": {"right": "just after 15, between 15 and 20", "mistake": "Draws it before 15: does not find halfway first."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Where does the arrow for 13 go?", "look_for": {"right": "Rashid: before 15, between 10 and 15", "mistake": "Mariam: thinks 13 is more than 15."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Where does the arrow for 13 go?", "look_for": {"right": "Rashid: before 15, between 10 and 15", "mistake": "Mariam: thinks 13 is more than 15."}},
   {"n": 12, "say": "Let's choose the arrow for 12.", "ask": "Which arrow shows 12?", "look_for": {"right": "B", "mistake": "Circles A: does not compare 12 with halfway."}},
   {"n": 13, "say": "Let's write numbers between 10 and 15.", "ask": "What are 2 numbers between 10 and 15?", "look_for": {"right": "any 2 of 11, 12, 13, 14", "mistake": "Writes 10 or 15: uses the end numbers."}},
   {"n": 14, "say": "Let's check Amna.", "ask": "Is Amna right?", "look_for": {"right": "False. 15 is halfway. The arrow is before halfway: about 13.", "mistake": "Circles True: does not see the arrow is before halfway."}},

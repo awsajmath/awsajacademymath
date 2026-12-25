@@ -10,7 +10,7 @@
   {"n": 8, "say": "12 ÷ 4 is 3, and 3 parts of 3 is 9.", "ask": "What is 3/4 of 12?", "look_for": {"right": "12 ÷ 4 = 3, so 1/4 is 3. 3 × 3 = 9. 3/4 of 12 = 9.", "mistake": "Answering 3: one part."}},
   {"n": 9, "say": "15 ÷ 3 is 5, and 2 parts of 5 is 10.", "ask": "What is 2/3 of 15?", "look_for": {"right": "15 ÷ 3 = 5. 2 × 5 = 10. 2/3 of 15 = 10.", "mistake": "Divides 15 by 2, the numerator, not by 3."}},
   {"n": 10, "say": "40 ÷ 5 is 8, and 3 parts of 8 is 24.", "ask": "What is 3/5 of 40?", "look_for": {"right": "40 ÷ 5 = 8. 3 × 8 = 24. 3/5 of 40 = 24.", "mistake": "Keeping 10 in each part and writing 30."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 2/3 of 9?", "look_for": {"right": "Fatima: 9 ÷ 3 = 3. 2 × 3 = 6. 2/3 of 9 = 6.", "mistake": "Hamad: finds 1 part and stops."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 2/3 of 9?", "look_for": {"right": "Fatima: 9 ÷ 3 = 3. 2 × 3 = 6. 2/3 of 9 = 6.", "mistake": "Hamad: finds 1 part and stops."}},
   {"n": 12, "say": "Share 15 into 5 equal parts, then take 3 parts.", "ask": "What is 3/5 of 15?", "look_for": {"right": "15 ÷ 5 = 3. 3 × 3 = 9. 3/5 of 15 = 9.", "mistake": "Writes 5: divides by 3, the numerator, not by 5."}},
   {"n": 13, "say": "Look at which number Jassim divides by.", "ask": "Do you agree with Jassim?", "look_for": {"right": "Disagree. Divide by 4 (the denominator): 3. Multiply by 3 (the numerator): 9.", "mistake": "Agrees: mixes up the numerator and the denominator."}},
   {"n": 14, "say": "Share 16 into 8 equal parts, then take 5 parts.", "ask": "What is 5/8 of 16?", "look_for": {"right": "16 ÷ 8 = 2. 5 × 2 = 10. 5/8 of 16 = 10.", "mistake": "Divides 16 by 5, the numerator, not by 8."}},

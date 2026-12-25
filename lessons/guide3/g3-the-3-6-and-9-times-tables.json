@@ -75,16 +75,16 @@
   },
   {
    "n": 9,
-   "say": "I split 9 into 6 and 3.",
-   "ask": "What is 24 + 12?",
+   "say": "I split 9 into 6 and 3. Then I use 9 × 4 to divide.",
+   "ask": "How many rows of 9 make 36?",
    "look_for": {
-    "right": "24; 12; 36",
-    "mistake": "Writes 24 for 9 × 4: forgets the 3 × 4 part."
+    "right": "24; 12; 36; 4",
+    "mistake": "Writes 9 for 36 ÷ 9: gives the number in each row."
    }
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is double 15?",
    "look_for": {
     "right": "Aisha: 30; 45",

@@ -32,6 +32,7 @@
   "6e0a021597": "Count in *2s*. / The 2s end / in 2, 4, 6, 8 or 0. | [2], [4], [6], [8], [10], / [12], [14], [16], [18], [20], / [22], [24], [26], [28], [30].",
   "9a32b3d7d1": "Count *back* in 2s: / take away 2 each time. | 28, 26, [24], [22], [20], / [18], [16], [14], 12.",
   "2c916a2354": "Count in *5s*: / add 5 each time. | 35, 40, [45], [50], [55], / [60], [65], [70], 75.",
-  "6cc1a7a2eb": "Each tower is *2*. / The last tower / is 2 more. | 2, 4, 6, 8, 10, / [12]."
+  "6cc1a7a2eb": "Each tower is *2*. / The last tower / is 2 more. | 2, 4, 6, 8, 10, / [12].",
+  "3897f0a1f8": "10 more: 46, [56], [66], [76]. / The *ones* stay 6. | 10 less: 46, [36], [26], [16]. / The *ones* stay 6."
  }
 }

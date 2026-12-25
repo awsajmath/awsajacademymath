@@ -170,19 +170,20 @@
   "answer": "Circle 1 kg. It is heavier."
  },
  "ido-1": {
-  "goal": "We find: 10 × 100 g = ? g.",
+  "goal": "We find: 700 g + ? g = 1 kg.",
   "steps": [
-   "10 × 100 g is 10 weights of 100 g.",
-   "Count in 100s, 1 for each weight.",
-   "So 10 × 100 g = 1,000 g."
+   "1 kg = 1,000 g. That is the whole.",
+   "One part is 700 g. The other part is missing.",
+   "Count on in 100s from 700: 800, 900, 1,000. That is 3 hundreds.",
+   "So 700 g + 300 g = 1 kg."
   ],
-  "why": "10 jumps of 100 land on 1,000. That is 1 kg.",
+  "why": "7 hundreds and 3 hundreds make 10 hundreds. 10 hundreds is 1,000.",
   "say": [
-   "10 weights of 100 g.",
-   "Count in 100s.",
-   "It is 1,000 g."
+   "The whole is 1,000 g.",
+   "Count on from 700.",
+   "The missing part is 300 g."
   ],
-  "answer": "10 × 100 g = 1,000 g."
+  "answer": "700 g + 300 g = 1 kg."
  },
  "ido-2": {
   "goal": "We decide: do the weights make 1 kg?",

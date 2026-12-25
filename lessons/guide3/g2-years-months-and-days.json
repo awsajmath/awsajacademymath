@@ -10,7 +10,7 @@
   {"n": 8, "say": "2 weeks is 2 groups of 7 days.", "ask": "How many days are in 2 weeks?", "look_for": {"right": "14 days", "mistake": "Writes 9: adds 2 + 7."}},
   {"n": 9, "say": "Read the number in the April box.", "ask": "How many days does April have?", "look_for": {"right": "30", "mistake": "Writes 31: reads the wrong box."}},
   {"n": 10, "say": "4 weeks is 28 days, and March has 31 days.", "ask": "Is 1 month the same as 4 weeks?", "look_for": {"right": "28; 31; No", "mistake": "Circles Yes: thinks every month has 4 weeks."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many days are in 3 weeks?", "look_for": {"right": "Reem: 21 days", "mistake": "Majid: adds 3 + 7."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many days are in 3 weeks?", "look_for": {"right": "Reem: 21 days", "mistake": "Majid: adds 3 + 7."}},
   {"n": 12, "say": "Look only at the Monday column.", "ask": "How many Mondays are in June?", "look_for": {"right": "4", "mistake": "Says 5: counts the empty first box in the Monday column."}},
   {"n": 13, "say": "Change the weeks to days first.", "ask": "Is 2 weeks more, less or the same as 14 days?", "look_for": {"right": "= (2 weeks is 14 days)", "mistake": "Writes <: compares 2 and 14."}},
   {"n": 14, "say": "Think about February in a leap year.", "ask": "Does a leap year have 366 days?", "look_for": {"right": "True", "mistake": "Circles False: thinks every year has 365 days."}},

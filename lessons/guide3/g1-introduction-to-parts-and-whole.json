@@ -9,7 +9,7 @@
   {"n": 7, "say": "The parts join to make the whole.", "ask": "If the house is the whole, is the door a part?", "look_for": {"right": "Yes. The door is a part of the house.", "mistake": "Says No: thinks a part must be cut off the whole."}},
   {"n": 8, "say": "Ask if it is in the whole.", "ask": "Is the car part of the house?", "look_for": {"right": "door, window, roof", "mistake": "Circles the tree and the car."}},
   {"n": 9, "say": "The whole is on top.", "ask": "What is the whole?", "look_for": {"right": "The whole is 12. The parts are 4 and 8.", "mistake": "Says 4 is the whole: reads the first number in the bottom bar."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Is the bird part of the tree?", "look_for": {"right": "Lulwa: leaf, trunk", "mistake": "Majid: picks a thing near the tree."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Is the bird part of the tree?", "look_for": {"right": "Lulwa: leaf, trunk", "mistake": "Majid: picks a thing near the tree."}},
   {"n": 11, "say": "The parts join to make the whole.", "ask": "What is 9 + 6?", "look_for": {"right": "The whole is 15. The parts are 9 and 6.", "mistake": "Writes 9: picks a part, not the number on top."}},
   {"n": 12, "say": "Look at the top bar, then the bottom bars.", "ask": "Is 4 the whole or a part?", "look_for": {"right": "No. 20 is the whole. 4 is a part.", "mistake": "Agrees with Badr that 4 is the whole."}},
   {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "Is the house part of the car?", "look_for": {"right": "wheel, door, window", "mistake": "Circles the house too: does not ask if it is in the car."}},

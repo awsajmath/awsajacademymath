@@ -10,7 +10,7 @@
   {"n": 8, "say": "Each km mark matches 1,000 more meters.", "ask": "How many meters is 2 km?", "look_for": {"right": "2,000 m; 3,000 m", "mistake": "Writes 200 m: uses 100 m in a km."}},
   {"n": 9, "say": "Find the whole thousands in 3,500 m.", "ask": "How many whole 1,000s are in 3,500?", "look_for": {"right": "3 km 500 m", "mistake": "Writes 35 km: drops the zeros and reads 3,500 as 35."}},
   {"n": 10, "say": "2 km is 2,000 m, then I add the 400 m.", "ask": "What is 2,000 + 400?", "look_for": {"right": "2,400 m", "mistake": "Writes 2,000,400: puts the numbers side by side."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many 1,000s are in 2,000?", "look_for": {"right": "Omar: 6,000 m; 2 km", "mistake": "Fatima: changes the unit but not the number."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many 1,000s are in 2,000?", "look_for": {"right": "Omar: 6,000 m; 2 km", "mistake": "Fatima: changes the unit but not the number."}},
   {"n": 12, "say": "Fill the table in km and m.", "ask": "How many km is 8,000 m?", "look_for": {"right": "4,000 m; 8 km", "mistake": "Writes 4,000 km: uses the wrong unit."}},
   {"n": 13, "say": "5 km is 5 groups of 1,000 m.", "ask": "What is 5 × 1,000?", "look_for": {"right": "5,000 m", "mistake": "Writes 500 m: multiplies by 100, not 1,000."}},
   {"n": 14, "say": "Share 1,000 m into 4 equal parts.", "ask": "What is 1,000 ÷ 4?", "look_for": {"right": "250 m", "mistake": "Writes 25 m: shares 100, not 1,000."}},

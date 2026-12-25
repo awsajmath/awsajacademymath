@@ -10,7 +10,7 @@
   {"n": 8, "say": "Join the straight sides.", "ask": "What shape do the 2 half circles make?", "look_for": {"right": "circle", "mistake": "Circles square because the straight sides touch."}},
   {"n": 9, "say": "Count the bottom row, then go up.", "ask": "How many cubes are there?", "look_for": {"right": "4 cubes", "mistake": "Misses a cube at the back and writes 3."}},
   {"n": 10, "say": "Now join the 2 rectangles.", "ask": "What do the 2 rectangles make?", "look_for": {"right": "a larger square", "mistake": "Says rectangle: thinks 2 rectangles always make a longer rectangle."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What shape do the 2 trapezoids make?", "look_for": {"right": "Rashid: hexagon", "mistake": "Lulwa: looks at one slanted side only."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What shape do the 2 trapezoids make?", "look_for": {"right": "Rashid: hexagon", "mistake": "Lulwa: looks at one slanted side only."}},
   {"n": 12, "say": "2 triangles that share a side make a rhombus.", "ask": "Which 2 triangles make a rhombus?", "look_for": {"right": "Trace 4 dashed lines and leave out 2 that are not next to each other.", "mistake": "Traces all 6 lines and gets 6 triangles."}},
   {"n": 13, "say": "The pieces must cover the hexagon with no gaps.", "ask": "Where does the rhombus go?", "look_for": {"right": "2 lines make the rhombus, then 3 more lines make 4 triangles.", "mistake": "Draws 5 triangles and no rhombus."}},
   {"n": 14, "say": "Count the bottom row, then go up.", "ask": "How many cubes are there?", "look_for": {"right": "5 cubes", "mistake": "Misses a hidden cube and writes 4."}},

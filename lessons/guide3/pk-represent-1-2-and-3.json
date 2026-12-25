@@ -9,7 +9,7 @@
   {"n": 7, "say": "We can show 3 with cups, claps or counters.", "ask": "How many in all?", "look_for": {"right": "There are 3 in all.", "mistake": "Says 1, 2, 3 but not how many."}},
   {"n": 8, "say": "Baby Bear is 3 today.", "ask": "How many bears?", "look_for": {"right": "3. There are 3 bears in all.", "mistake": "Says 1, 2, 3 but not the total."}},
   {"n": 9, "say": "Listen and show the claps on your five frame.", "ask": "How many claps?", "look_for": {"right": "2 counters on the five frame.", "mistake": "Puts 3 counters for 2 claps."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many plates?", "look_for": {"right": "Fatima: 3. There are 3 plates in all.", "mistake": "Rashid: starts again at 1."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many plates?", "look_for": {"right": "Fatima: 3. There are 3 plates in all.", "mistake": "Rashid: starts again at 1."}},
   {"n": 11, "say": "Each bear needs 1 bowl.", "ask": "How many bowls?", "look_for": {"right": "3. There are 3 bowls in all.", "mistake": "Says 4: counts a bowl twice."}},
   {"n": 12, "say": "Each bear needs 1 spoon.", "ask": "How many spoons?", "look_for": {"right": "3. There are 3 spoons in all.", "mistake": "Thinks spoons must be a different number."}},
   {"n": 13, "say": "Baby Bear is 3.", "ask": "How many candles?", "look_for": {"right": "3 candles.", "mistake": "Puts 4 candles: does not stop at 3."}},

@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is 563,180 past 565,000?",
    "look_for": {
     "right": "Dana: No, so it rounds down to 560,000.",

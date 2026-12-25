@@ -55,7 +55,7 @@
    "g3": {
     "say": "7 sevenths fill 1 bar. I count the full bars and look for parts left over.",
     "ask": "Are any parts left over?",
-    "right": "No. Yes, it equals 3.",
+    "right": "Yes. No parts are left, so it equals 3.",
     "mistake": "Circles No: thinks every fraction has a part left over."
    },
    "steps": {

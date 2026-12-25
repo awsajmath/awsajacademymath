@@ -32,22 +32,23 @@
   "answer": "0.441 < 0.463."
  },
  "ido-1": {
-  "goal": "We find: < or > for 3.41 and 3.063.",
+  "goal": "We find: 0.6, 0.56, 0.605 and 0.65 in order, smallest first.",
   "steps": [
-   "Line up the digits. Start at the left.",
-   "Write 0 in the empty places: 3.410. Now both have 3 decimal places.",
-   "The ones are the same.",
-   "Compare the tenths: 4 and 0.",
-   "4 is greater than 0.",
-   "So write >: 3.41 > 3.063."
+   "Line up the digits.",
+   "Write 0 in the empty places. 0.6 = 0.600: the value is the same.",
+   "The ones are the same. Compare the tenths: 0.56 has 5, so it is the smallest.",
+   "The other 3 have 6 tenths. Compare the hundredths: 0, 0 and 5. 0.65 is the greatest.",
+   "Compare the thousandths of 0.600 and 0.605: 0 is less than 5.",
+   "So the order is 0.56, 0.6, 0.605, 0.65."
   ],
-  "why": "A 0 at the end does not change a decimal. The first different column decides: 4 tenths is more than 0 tenths.",
+  "why": "Start at the left. When the digits are the same, go to the next column.",
   "say": [
+   "Write the 0s.",
    "Start at the left.",
-   "First different column: the tenths.",
-   "3.41 is greater than 3.063."
+   "Same digits? Go to the next column."
   ],
-  "answer": "3.41 > 3.063."
+  "answer": "0.6 = 0.600. The order is 0.56, 0.6, 0.605, 0.65.",
+  "pic": {"first": 1, "make": [["Make 0.6 and 0.605 with counters. Which one is greater?", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 6}, {"t": 6, "th": 5}]}], ["Make 0.56 and 0.65 under them. Compare the tenths first.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 6}, {"t": 6, "th": 5}, {"t": 5, "h": 6}, {"t": 6, "h": 5}], "hl": ["t"]}]], "see": [["Write 0 in the empty places. The value stays the same.", {"k": "pv", "cols": "O . t h th", "rows": ["0.600", "0.560", "0.605", "0.650"], "ring": [[0, "h"], [0, "th"], [1, "th"], [3, "th"]]}], ["Compare the tenths. One number has only 5 tenths.", {"k": "pv", "cols": "O . t h th", "rows": ["0.600", "0.560", "0.605", "0.650"], "hl": ["t"]}], ["Compare the hundredths, then the thousandths, of the other 3.", {"k": "pv", "cols": "O . t h th", "rows": ["0.600", "0.605", "0.650"], "hl": ["h", "th"]}], ["So write the 4 numbers in order, smallest first.", {"k": "eq", "rows": ["? < ? < ? < ?"]}]], "write": [{"k": "pv", "cols": "O . t h th", "rows": ["0.6", "0.56", "0.605", "0.65"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.600", "0.560", "0.605", "0.650"], "ring": [[0, "h"], [0, "th"], [1, "th"], [3, "th"]]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.600", "0.560", "0.605", "0.650"], "hl": ["t"], "ring": [[1, "t"]]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.600", "0.605", "0.650"], "hl": ["h"], "ring": [[2, "h"]]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.600", "0.605"], "hl": ["th"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["0.560", "0.600", "0.605", "0.650"]}, {"k": "eq", "rows": ["0.56 < 0.6 < 0.605 < 0.65"], "size": 30}]]}
  },
  "youdo-0": {
   "goal": "We find: <, > or = for each pair.",

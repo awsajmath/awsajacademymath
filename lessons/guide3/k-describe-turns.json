@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: turn, quarter, half.", "ask": "What does “turn” mean?", "look_for": {"right": "Turn means move around.", "mistake": "Says a full turn is “no turn”."}},
   {"n": 8, "say": "Look at where the arrow starts and ends.", "ask": "Which turn is it?", "look_for": {"right": "quarter turn", "mistake": "Circles half turn: mixes up quarter and half."}},
   {"n": 9, "say": "Look at where the arrow starts and ends.", "ask": "Which turn is it?", "look_for": {"right": "half turn", "mistake": "Circles quarter turn: mixes up quarter and half."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which turn is it?", "look_for": {"right": "Saad: three-quarter turn", "mistake": "Reem: looks only at the start and the end."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which turn is it?", "look_for": {"right": "Saad: three-quarter turn", "mistake": "Reem: looks only at the start and the end."}},
   {"n": 11, "say": "Look at where the arrow starts and ends.", "ask": "Which turn is it?", "look_for": {"right": "full turn", "mistake": "Says no turn: the arrow ends where it started."}},
   {"n": 12, "say": "Let's see the start and the end.", "ask": "What turn is it?", "look_for": {"right": "b) half turn", "mistake": "Circles c) full turn: thinks a big turn is full."}},
   {"n": 13, "say": "Let's draw the end arrow.", "ask": "Which way does the end arrow point?", "look_for": {"right": "an arrow pointing right", "mistake": "Draws it pointing left: turns the wrong way."}},

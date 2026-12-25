@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Try each number from 1 up, in order.",
-   "ask": "What are the factor pairs of 28?",
+   "say": "Try each number from 1 up. For 19, only 1 works.",
+   "ask": "What are the factors of 19?",
    "look_for": {
-    "right": "1 × 28, 2 × 14, 4 × 7. Factors: 1, 2, 4, 7, 14, 28",
-    "mistake": "Misses 4 × 7: stops trying after 3 does not work."
+    "right": "1 and 19",
+    "mistake": "Says 19 has no factors: forgets 1 and 19."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are the factors of 22?",
    "look_for": {
     "right": "Reem: 1 × 22, 2 × 11. Factors: 1, 2, 11, 22",

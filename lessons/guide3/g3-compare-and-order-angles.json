@@ -10,7 +10,7 @@
   {"n": 8, "say": "I look at which angle opens wider.", "ask": "Which angle turns more?", "look_for": {"right": "B", "mistake": "Circles A because its lines look longer."}},
   {"n": 9, "say": "Faisal says A is greater because its lines are longer.", "ask": "Which angle turns more?", "look_for": {"right": "False. B is greater.", "mistake": "Agrees with Faisal: looks at the lines, not the turn."}},
   {"n": 10, "say": "I put the angles in order, smallest first.", "ask": "Which angle turns the least?", "look_for": {"right": "B, C, A", "mistake": "Writes A first: starts with the greatest."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Do the 2 angles turn the same amount?", "look_for": {"right": "Majid: False. They are equal.", "mistake": "Aisha: looks at the lines, not the turn."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Do the 2 angles turn the same amount?", "look_for": {"right": "Majid: False. They are equal.", "mistake": "Aisha: looks at the lines, not the turn."}},
   {"n": 12, "say": "Find the angle that turns the most.", "ask": "Which angle opens the widest?", "look_for": {"right": "D", "mistake": "Circles B: it looks big but turns less than D."}},
   {"n": 13, "say": "This time, start with the greatest angle.", "ask": "Which angle turns the most?", "look_for": {"right": "B, C, A, D", "mistake": "Starts with the smallest angle."}},
   {"n": 14, "say": "Read the sentence about acute angles.", "ask": "Do A and B turn the same amount?", "look_for": {"right": "False. B turns more.", "mistake": "Circles True: thinks every acute angle is the same size."}},

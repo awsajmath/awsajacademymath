@@ -32,6 +32,7 @@
   "60764c81ac": "Say it first: halfway goes to the next hundred. Pair it: 85 rounds to 90, so 850 rounds to 900.",
   "92a4295ad4": "Choice of 2: 0 or 100. Prerequisite first: 0 is a multiple of 100.",
   "a0419b9008": "Choice of 2: 800 or 900. Ask first, does 840 end in 00?",
-  "a5bb8a3437": "Choice of 2: 400 or 500. Count jumps of 10: 6 back, 4 on."
+  "a5bb8a3437": "Choice of 2: 400 or 500. Count jumps of 10: 6 back, 4 on.",
+  "596540f53c": "Fewer: do 36 first with a 0 to 100 line. Choose: 0 or 100."
  }
 }

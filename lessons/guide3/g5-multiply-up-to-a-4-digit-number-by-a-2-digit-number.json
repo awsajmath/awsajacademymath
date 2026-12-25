@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 356 × 47?",
    "look_for": {
     "right": "Saad: 2,492; 14,240; 16,732",

@@ -10,7 +10,7 @@
   {"n": 8, "say": "The difference is 10,000, and I count 10 gaps.", "ask": "What is 10,000 ÷ 10?", "look_for": {"right": "10,000 ÷ 10 = 1,000 each: 1,000, 2,000 ... 9,000", "mistake": "Counts 11 marks and divides by 11."}},
   {"n": 9, "say": "The arrow is halfway between 6,000 and 7,000.", "ask": "What number is halfway?", "look_for": {"right": "6,500", "mistake": "Says 7,000: reads the next mark."}},
   {"n": 10, "say": "The difference is 1,000, and there are 5 gaps.", "ask": "What is 1,000 ÷ 5?", "look_for": {"right": "1,000 ÷ 5 = 200 each: 3,200, 3,400, 3,600, 3,800", "mistake": "Writes 3,100, 3,200: thinks every jump is 100."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Is the first arrow on a mark or between?", "look_for": {"right": "Majid: 8,100 and 8,600", "mistake": "Fatima: reads the next mark."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Is the first arrow on a mark or between?", "look_for": {"right": "Majid: 8,100 and 8,600", "mistake": "Fatima: reads the next mark."}},
   {"n": 12, "say": "In this problem we check Khadija.", "ask": "Is Khadija right?", "look_for": {"right": "No. 5 intervals, not 6 marks: 500 ÷ 5 = 100. 5,100, 5,200, 5,300, 5,400", "mistake": "500 ÷ 6."}},
   {"n": 13, "say": "Each jump is 1,000, so we start at 0 and jump.", "ask": "Which mark is 3,000?", "look_for": {"right": "3,000: the 3rd mark after 0 · 7,000: the 7th mark", "mistake": "Puts 3,000 on the 4th mark: counts 0 as one."}},
   {"n": 14, "say": "The midpoint is half of one interval past 3,000.", "ask": "What is 1,000 ÷ 2?", "look_for": {"right": "3,500", "mistake": "Writes 350: drops a zero."}},

@@ -29,6 +29,7 @@
   "86ebe6261e": "Fewer: check 2,400, 2,500 and 2,950 only. Ask, closer to 2,000 or 3,000?",
   "7df52d98fc": "Prerequisite first: QR 1 = 100 dh. Then ask, how many dirhams in 2 of them?",
   "835d1115c1": "Smaller: 3 + 1 first, then 3 hundreds + 1 hundred, then 3 thousands + 1 thousand.",
-  "30818770a5": "Choice of 2: 7,000 or 8,000. Count jumps of 100: 8 back, 2 on."
+  "30818770a5": "Choice of 2: 7,000 or 8,000. Count jumps of 100: 8 back, 2 on.",
+  "08a32175f7": "Nearest 1,000 only: is 5,768 before or after 5,500? Then do 10 and 100."
  }
 }

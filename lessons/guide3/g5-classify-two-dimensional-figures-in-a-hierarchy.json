@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is this rectangle a square?",
    "look_for": {
     "right": "Hessa: quadrilateral, parallelogram, rectangle",

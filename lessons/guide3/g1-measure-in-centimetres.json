@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "The first cube lines up with the start.",
-   "ask": "How many cubes long is the pencil?",
+   "say": "Start where the brush starts. Count only the cubes under it.",
+   "ask": "Is cube 1 under the brush?",
    "look_for": {
-    "right": "8 cubes",
-    "mistake": "Starts counting before the pencil starts."
+    "right": "10 cubes",
+    "mistake": "Writes 11: counts cube 1 too."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many cubes long is the crayon?",
    "look_for": {
     "right": "Nasser: 6 cubes",

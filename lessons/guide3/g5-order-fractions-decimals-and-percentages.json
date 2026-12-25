@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Where does 3 fourths go?",
    "look_for": {
     "right": "Fatima: 0.1 = D, 0.55 = A, 0.75 = C, 0.9 = B",

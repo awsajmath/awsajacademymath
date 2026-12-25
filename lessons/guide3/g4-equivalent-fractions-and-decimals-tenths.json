@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What fraction and decimal are shown?",
    "look_for": {
     "right": "Dana: 3/10. 0.3.",

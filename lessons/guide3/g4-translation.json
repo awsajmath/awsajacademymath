@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Where is the new triangle?",
    "look_for": {
     "right": "Yousef: each vertex 5 squares left",

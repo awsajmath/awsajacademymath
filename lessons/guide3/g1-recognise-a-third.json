@@ -9,7 +9,7 @@
   {"n": 7, "say": "1 of 3 equal parts is a third.", "ask": "Is 1 of 3 unequal parts a third?", "look_for": {"right": "No. The parts must be equal.", "mistake": "Says yes because there are 3 parts."}},
   {"n": 8, "say": "Let's check the parts are equal, then count them.", "ask": "How many equal parts are there?", "look_for": {"right": "3 equal parts. 1 third.", "mistake": "Writes 2 in the box: counts only the parts that are not shaded."}},
   {"n": 9, "say": "Look at the size of each part.", "ask": "Are the 3 parts equal?", "look_for": {"right": "No. There are 3 parts, but they are not equal.", "mistake": "Says Yes because there are 3 parts."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many parts do you color?", "look_for": {"right": "Reem: Color any 1 of the 3 parts.", "mistake": "Talal: colors 2 of the 3 parts."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many parts do you color?", "look_for": {"right": "Reem: Color any 1 of the 3 parts.", "mistake": "Talal: colors 2 of the 3 parts."}},
   {"n": 11, "say": "Count the parts first.", "ask": "How many equal parts are there?", "look_for": {"right": "No. There are 4 equal parts. It is 1 fourth.", "mistake": "Says Yes because the parts are equal."}},
   {"n": 12, "say": "Count the equal parts, then name them.", "ask": "How many equal parts are there?", "look_for": {"right": "thirds (3 equal parts)", "mistake": "Circles fourths: counts 3 parts but mixes up thirds and fourths."}},
   {"n": 13, "say": "Count the parts, then name them.", "ask": "How many equal parts are there?", "look_for": {"right": "B. one third", "mistake": "Circles one fourth."}},

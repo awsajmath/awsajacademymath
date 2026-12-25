@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How do we shade 74%?",
    "look_for": {
     "right": "Dana: 7 columns and 4 squares.",

@@ -27,6 +27,7 @@
   "6a75f9778f": "Fewer: do the up move only and mark it. Then the 3 squares right.",
   "adc33ec9a9": "Choice of 2: up or down only. Point to the tip of the arrow.",
   "11ad871033": "Fewer: do the left move only (4 squares). Then the down move.",
-  "1d31688a6d": "Smaller: 1 square up first. Then 3 squares up."
+  "1d31688a6d": "Smaller: 1 square up first. Then 3 squares up.",
+  "5548ab2e49": "Fewer: do the 3 squares forward only and mark the square. Then do the 2 squares right."
  }
 }

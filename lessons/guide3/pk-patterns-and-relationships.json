@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many small rods?",
    "look_for": {
     "right": "Jassim: 6. 6 small rods measure the same as 1 dark green rod.",

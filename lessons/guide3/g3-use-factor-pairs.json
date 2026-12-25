@@ -10,7 +10,7 @@
   {"n": 8, "say": "I split 6 into 3 × 2.", "ask": "What is 21 × 2?", "look_for": {"right": "7 × 3 × 2 = 21 × 2 = 42", "mistake": "Writes 21: forgets to multiply by 2."}},
   {"n": 9, "say": "In this problem we find missing numbers.", "ask": "What is 45 ÷ 9?", "look_for": {"right": "6; 45", "mistake": "Writes 15 (subtracted) or 4 (divided)."}},
   {"n": 10, "say": "I split 14 into 7 × 2, then change the order.", "ask": "What is 7 × 12?", "look_for": {"right": "14 × 6 = 7 × 12 = 84", "mistake": "Writes 42: forgets the × 2."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 12 × 2?", "look_for": {"right": "Dana: 4 × 6 = 12 × 2 = 24", "mistake": "Saad: stops before × 2."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 12 × 2?", "look_for": {"right": "Dana: 4 × 6 = 12 × 2 = 24", "mistake": "Saad: stops before × 2."}},
   {"n": 12, "say": "Let's use 6 = 3 × 2.", "ask": "What is 39 × 2?", "look_for": {"right": "13 × 6 = 39 × 2 = 78", "mistake": "Writes 39: stops before × 2."}},
   {"n": 13, "say": "Bilal says 18 × 7 = 10 × 8 × 7.", "ask": "Do 10 and 8 multiply to 18?", "look_for": {"right": "False: 10 and 8 add to 18; 18 = 9 × 2, so 18 × 7 = 126.", "mistake": "Says true: splits 18 by adding, not multiplying."}},
   {"n": 14, "say": "Look at the factors before you work anything out.", "ask": "What is 2 × 6 × 4?", "look_for": {"right": "b) 48 (the same factors in a different order)", "mistake": "Circles c) 96: thinks a new order changes the product."}},

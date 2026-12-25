@@ -10,7 +10,7 @@
   {"n": 8, "say": "The 2 vertical parts add to the whole height.", "ask": "What is 4 + 3?", "look_for": {"right": "7 cm", "mistake": "Writes 13 cm: adds 5 + 8, the sides that go across."}},
   {"n": 9, "say": "The bottom is the whole width; the top is a part.", "ask": "Is the missing side a part or the whole?", "look_for": {"right": "4 cm", "mistake": "Writes 12 cm: adds 8 + 4."}},
   {"n": 10, "say": "The bar shows the whole, 12 cm, and one part.", "ask": "Can a part be longer than the whole?", "look_for": {"right": "5 cm", "mistake": "Writes 19 cm: adds instead of subtracts."}},
-  {"n": 11, "say": "Talk to your partner first. Who is right? Why?", "ask": "Is the top longer than the bottom?", "look_for": {"right": "Fatima: 4 cm", "mistake": "Saad: adds, but the side is a part."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Is the top longer than the bottom?", "look_for": {"right": "Fatima: 4 cm", "mistake": "Saad: adds, but the side is a part."}},
   {"n": 12, "say": "The 2 vertical parts on the right make the left side.", "ask": "Which sides go up and down?", "look_for": {"right": "9 cm", "mistake": "Writes 13 cm: adds 4 + 9, the sides that go across."}},
   {"n": 13, "say": "Side a is a part and side b is a whole.", "ask": "Do we add or subtract for a?", "look_for": {"right": "a = 7 cm (12 − 5); b = 8 cm (3 + 5)", "mistake": "Writes a = 17 cm: adds 12 + 5 when a is a part."}},
   {"n": 14, "say": "The top is a part of the 10 cm bottom.", "ask": "Can the top be longer than the bottom?", "look_for": {"right": "b) 10 − 2 = 8", "mistake": "Circles a) 10 + 2 = 12: adds when the top is a part of 10 cm."}},

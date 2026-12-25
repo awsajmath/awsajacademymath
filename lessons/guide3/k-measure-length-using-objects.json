@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: measure, length and unit.", "ask": "What does “measure” mean?", "look_for": {"right": "Measure means find how long it is.", "mistake": "Says “6” without the unit."}},
   {"n": 8, "say": "Let's measure a pencil with cubes.", "ask": "How long is the pencil?", "look_for": {"right": "6. The pencil is 6 cubes long.", "mistake": "Says “6” but not “6 cubes”: leaves out the unit."}},
   {"n": 9, "say": "Let's measure the same pencil with paper clips.", "ask": "How many paper clips long is it?", "look_for": {"right": "3. The pencil is 3 paper clips long.", "mistake": "Thinks the pencil got shorter."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How long is the ribbon?", "look_for": {"right": "Hessa: 4. The ribbon is 4 cubes long.", "mistake": "Nasser: counts the start line as a cube."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How long is the ribbon?", "look_for": {"right": "Hessa: 4. The ribbon is 4 cubes long.", "mistake": "Nasser: counts the start line as a cube."}},
   {"n": 11, "say": "Let's check Amna.", "ask": "Is Amna right?", "look_for": {"right": "No. Amna used different objects. Use the same object every time.", "mistake": "Says Yes: counts 3 things, but they are not the same."}},
   {"n": 12, "say": "Let's check Dhiyab.", "ask": "Is Dhiyab right?", "look_for": {"right": "No.", "mistake": "Says Yes: does not see the gaps between the cubes."}},
   {"n": 13, "say": "Let's check Joud.", "ask": "Is Joud right?", "look_for": {"right": "No.", "mistake": "Says Yes: counts all 7 cubes, not from the pen's start."}},

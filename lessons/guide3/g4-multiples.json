@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What numbers are shown?",
    "look_for": {
     "right": "Mariam: 5, 10, 15, 20. Multiples of 5",

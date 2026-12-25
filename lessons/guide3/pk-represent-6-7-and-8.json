@@ -9,7 +9,7 @@
   {"n": 7, "say": "Fill the top row first; a full row is 5.", "ask": "How many is 5 and 1 more?", "look_for": {"right": "There are 6. 5 and 1 more.", "mistake": "Fills the bottom row first."}},
   {"n": 8, "say": "I show the dots on the ten frame.", "ask": "How many?", "look_for": {"right": "6: a full top row and 1 more.", "mistake": "Fills the bottom row first."}},
   {"n": 9, "say": "The top row is 5, so I count on.", "ask": "How many?", "look_for": {"right": "8: 5 on top and 3 more.", "mistake": "Counts all from 1."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "How many?", "look_for": {"right": "Hamad: 8. There are 8. 5 and 3 more.", "mistake": "Aisha: says 5 again for the next counter."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many?", "look_for": {"right": "Hamad: 8. There are 8. 5 and 3 more.", "mistake": "Aisha: says 5 again for the next counter."}},
   {"n": 11, "say": "Show the dots on the ten frame.", "ask": "How many?", "look_for": {"right": "7: 5 on top and 2 more.", "mistake": "Counts the top row again."}},
   {"n": 12, "say": "These dots look different; show them too.", "ask": "How many?", "look_for": {"right": "7 again: 5 on top and 2 more.", "mistake": "Thinks a new picture is a new number."}},
   {"n": 13, "say": "Mark the first dot in the ring.", "ask": "How many?", "look_for": {"right": "8: 5 on top and 3 more.", "mistake": "Counts around the ring twice."}},

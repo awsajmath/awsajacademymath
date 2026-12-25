@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How much flour is left?",
    "look_for": {
     "right": "Omar: 1,250 g (2 kg = 2,000 g)",

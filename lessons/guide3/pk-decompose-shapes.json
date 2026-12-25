@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What shape with 4 sides can we make?",
    "look_for": {
     "right": "Mariam: A shape with 4 sides that leans, or the rectangle again.",

@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the whole?",
    "look_for": {
     "right": "Hamad: 8, 8. The whole is 24.",

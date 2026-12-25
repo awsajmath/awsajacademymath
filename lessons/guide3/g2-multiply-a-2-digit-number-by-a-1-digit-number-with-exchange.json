@@ -9,7 +9,7 @@
   {"n": 7, "say": "Split into tens and ones, multiply both, then add.", "ask": "What is 60 + 18?", "look_for": {"right": "78", "mistake": "Writing 618: not exchanging."}},
   {"n": 8, "say": "4 × 4 is 16, and 20 × 4 is 80.", "ask": "How many rolls are there?", "look_for": {"right": "4 × 4 = 16, 20 × 4 = 80, 80 + 16 = 96 rolls", "mistake": "Writes 86: adds 80 + 6 and forgets to exchange 10 of the 16 ones."}},
   {"n": 9, "say": "6 × 3 is 18, and 20 × 3 is 60.", "ask": "What is 26 × 3?", "look_for": {"right": "6 × 3 = 18, 20 × 3 = 60, 60 + 18 = 78", "mistake": "Writes 618: puts 6 tens next to 18 ones, not adding 60 + 18."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What is 4 × 15?", "look_for": {"right": "Saad: 4 × 5 = 20, 4 × 10 = 40, 40 + 20 = 60", "mistake": "Sara: writes 4 next to 20, not 40 + 20."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is 4 × 15?", "look_for": {"right": "Saad: 4 × 5 = 20, 4 × 10 = 40, 40 + 20 = 60", "mistake": "Sara: writes 4 next to 20, not 40 + 20."}},
   {"n": 11, "say": "Count the rows, then count the tens and ones in one row.", "ask": "What multiplication does the picture show?", "look_for": {"right": "32 × 5 = 160", "mistake": "Writes 1510: puts 15 tens next to 10 ones, not 150 + 10."}},
   {"n": 12, "say": "Multiply each part by 4, then add the parts.", "ask": "What is 14 × 4?", "look_for": {"right": "40 · 16 · 56", "mistake": "Writes 44: does 10 × 4 = 40, then adds 4, not 4 × 4."}},
   {"n": 13, "say": "Look at how Dalal wrote the 15 ones.", "ask": "Is Dalal right?", "look_for": {"right": "No. 15 ones must be exchanged: 60 + 15 = 75", "mistake": "Says yes: does not see that 615 puts 6 tens next to 15 ones."}},

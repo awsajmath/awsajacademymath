@@ -26,6 +26,7 @@
   "d8882ea2ea": "Money in: I *add*. / Money spent: I *subtract*. | 12,450 + 9,875 = [22,325]. / [22,325] − 15,000 = [7,325]. / QR [7,325] is left.",
   "ff8441d84f": "9,999 is *1 less* / than 10,000. / I add 10,000, take away 1. | 72,000 + 10,000 = [82,000]. / [82,000] − 1 = [81,999].",
   "530d38fcca": "199,999 is *1 less* / than 200,000. / I take 200,000, add 1 back. | 625,300 − 200,000 = [425,300]. / [425,300] + 1 = [425,301]. / I circle [a].",
-  "baec0bfaaf": "*Ones under ones*, / not under the first digit. | 438,321 + 421 = [438,742]. / It is [false]."
+  "baec0bfaaf": "*Ones under ones*, / not under the first digit. | 438,321 + 421 = [438,742]. / It is [false].",
+  "7d518d5810": "19,999 is *1 less* than 20,000. / I take away 20,000. / Then I add 1. | 52,318 − 20,000 = [32,318]. / 32,318 + 1 = [32,319]."
  }
 }

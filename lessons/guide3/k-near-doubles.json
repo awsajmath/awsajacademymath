@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: double, 1 more, near double.", "ask": "What does “double” mean?", "look_for": {"right": "Double means 2 groups the same, added.", "mistake": "Thinks double means add 2."}},
   {"n": 8, "say": "Let's find 3 + 4.", "ask": "What goes in the boxes?", "look_for": {"right": "3 + 3 = 6. 1 more: 3 + 4 = 7.", "mistake": "Writes 6 for 3 + 4: forgets the 1 more."}},
   {"n": 9, "say": "Let's find 5 + 6.", "ask": "What goes in the boxes?", "look_for": {"right": "5 + 5 = 10. 1 more: 5 + 6 = 11.", "mistake": "Writes 10 for 5 + 6: forgets the 1 more."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "What goes in the boxes?", "look_for": {"right": "Talal: 2 + 2 = 4. 1 more: 2 + 3 = 5.", "mistake": "Noor: forgets the 1 more."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What goes in the boxes?", "look_for": {"right": "Talal: 2 + 2 = 4. 1 more: 2 + 3 = 5.", "mistake": "Noor: forgets the 1 more."}},
   {"n": 11, "say": "Let's find 4 + 5.", "ask": "What goes in the boxes?", "look_for": {"right": "4 + 4 = 8. 1 more: 4 + 5 = 9.", "mistake": "Writes 8 for 4 + 5: forgets the 1 more."}},
   {"n": 12, "say": "Joud says 6 + 7 = 12.", "ask": "Is Joud right?", "look_for": {"right": "False. Double 6 is 12. 1 more is 13. 6 + 7 = 13.", "mistake": "Circles True: uses double 6 and forgets the 1 more."}},
   {"n": 13, "say": "Let's find the near double.", "ask": "Which one is the near double?", "look_for": {"right": "3 + 4", "mistake": "Circles 3 + 3: picks the double."}},

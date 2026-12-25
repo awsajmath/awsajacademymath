@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Talk to your partner first. Who is right? Why?",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which sign goes between 651 − 286 and 651 − 283?",
    "look_for": {
     "right": "Majid: <",

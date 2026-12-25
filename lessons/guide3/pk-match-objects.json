@@ -9,7 +9,7 @@
   {"n": 7, "say": "Two things match when they are the same.", "ask": "Do the 2 frogs match?", "look_for": {"right": "Yes: the frogs are the same.", "mistake": "Says the frog and the car match."}},
   {"n": 8, "say": "I find the match for the cow.", "ask": "Which one is the same?", "look_for": {"right": "The cow. The cow matches the cow.", "mistake": "Touches the frog because it is an animal too."}},
   {"n": 9, "say": "I find the match for the frog.", "ask": "Why is it the same?", "look_for": {"right": "The frog matches the frog.", "mistake": "Touches the cow because it is an animal too."}},
-  {"n": 10, "say": "Talk to your partner first. Who is right? Why?", "ask": "Which one is the duck?", "look_for": {"right": "Omar: The duck (third). The duck matches the duck.", "mistake": "Noor: goes past the duck."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which one is the duck?", "look_for": {"right": "Omar: The duck (third). The duck matches the duck.", "mistake": "Noor: goes past the duck."}},
   {"n": 11, "say": "Let's find the match for the button.", "ask": "Which one matches?", "look_for": {"right": "The button (first). The button matches the button.", "mistake": "Touches the frog: it is round like the button."}},
   {"n": 12, "say": "Let's find the match for the pencil.", "ask": "How do you know it matches?", "look_for": {"right": "The pencil (third). The pencil matches the pencil.", "mistake": "Says it matches but cannot say why."}},
   {"n": 13, "say": "Take one thing out of the feely bag.", "ask": "Which one is the same?", "look_for": {"right": "Each object is matched to the same object in the line.", "mistake": "Picks a near match, like a spoon for a fork."}},
