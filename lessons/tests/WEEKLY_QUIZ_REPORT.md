@@ -4,22 +4,22 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 
 ## Totals
 
-- **814 quizzes, 3904 questions** (2704 on the week's lessons, 1200 review).
-- Numbers changed: 880; the lesson problem as printed (no number to change): 3024.
-- Problem source: 3137 use a lesson problem no other assessment uses; 85 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 682 the same question as another assessment (the lesson had nothing else).
-- Gate: 0 FAIL, 4621 WARN. Layout (check_test_layout.py): 1 FAIL, 1339 WARN.
+- **818 quizzes, 3918 questions** (2709 on the week's lessons, 1209 review).
+- Numbers changed: 881; the lesson problem as printed (no number to change): 3037.
+- Problem source: 3146 use a lesson problem no other assessment uses; 89 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 683 the same question as another assessment (the lesson had nothing else).
+- Gate: 0 FAIL, 4639 WARN. Layout (check_test_layout.py): 1 FAIL, 1361 WARN.
 
 ## Grade level (one folder per grade and pacing)
 
 | Grade | Standard | Priority | Essential |
 |---|---|---|---|
 | PK | 33 quizzes, 146 q | 32 quizzes, 131 q | 28 quizzes, 106 q |
-| K | 29 quizzes, 142 q | 27 quizzes, 126 q | 27 quizzes, 109 q |
+| K | 29 quizzes, 142 q | 27 quizzes, 126 q | 29 quizzes, 118 q |
 | G1 | 20 quizzes, 101 q | 24 quizzes, 106 q | 22 quizzes, 87 q |
 | G2 | 30 quizzes, 144 q | 33 quizzes, 138 q | 29 quizzes, 116 q |
 | G3 | 30 quizzes, 156 q | 32 quizzes, 134 q | 31 quizzes, 125 q |
 | G4 | 36 quizzes, 192 q | 38 quizzes, 168 q | 35 quizzes, 144 q |
-| G5 | 30 quizzes, 147 q | 32 quizzes, 136 q | 25 quizzes, 106 q |
+| G5 | 30 quizzes, 147 q | 32 quizzes, 136 q | 27 quizzes, 111 q |
 
 ## Pathway review-day quizzes (one folder per strand and grade step)
 
@@ -55,7 +55,7 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 - `quiz-g1-essential` w23: took in week(s) 32
 - `quiz-g5-standard` w30: took in week(s) 31
 - `quiz-g5-priority` w29: took in week(s) 30, 31
-- `quiz-g5-essential` w29: took in week(s) 30, 33, 36
+- `quiz-g5-essential` w30: took in week(s) 33, 36
 - `quiz-path-counting-place-value-k` w07: took in week(s) 8
 - `quiz-path-counting-place-value-g4` w05: took in week(s) 6
 - `quiz-path-addition-subtraction-pk` w02: took in week(s) 3

@@ -62,8 +62,19 @@ def defs():
         for L in LS.LESSONS:
             g = gid.get(L['grade'], L['grade'].replace('Grade ', 'G'))
             _DEFS.setdefault((g, norm(L['title'])), L)
+        for (g, old), (new, folder) in RENAMED.items():
+            L = _DEFS.get((g, norm(old)))
+            if L: _DEFS.setdefault((g, norm(new)), {**L, 'title': new, 'slug': folder})
     return _DEFS
 
+
+# lessons the calendar calls by a US name that the lesson's own definition does not have: without this row the unit test
+# says "no lesson built" and leaves the lesson out
+RENAMED = {
+    ('G1', 'Draw pictograms (1-1)'): ('Draw picture graphs (1-1)', 'g1-draw-pictograms-1-1'),
+    ('G1', 'Interpret pictograms (1-1)'): ('Interpret picture graphs (1-1)', 'g1-interpret-pictograms-1-1'),
+    ('G5', 'Volume of a cuboid'): ('Volume of a rectangular prism', 'g5-volume-of-a-cuboid'),
+}
 
 # lessons whose name got US words after their folder was made: the folder (and every link to it) kept the old name.
 # Without this row a quiz or test builder says "not published" and leaves the lesson out.
