@@ -42,6 +42,8 @@
 .mg-a.blank{background:rgba(255,255,255,.85);border-radius:4px}
 .mg-circ{position:relative!important}
 #stage .spick.mg-pick,#stage .sch.mg-pick{border-color:${ANS}!important;box-shadow:0 0 0 3px ${ANS}}
+#stage [data-mg-red] .spick.mg-pick,#stage [data-mg-red] .sch.mg-pick{border-color:#c62828!important;box-shadow:0 0 0 4px #c62828}
+#stage .mg-out{text-decoration:line-through;text-decoration-color:#c62828;text-decoration-thickness:.12em}
 #stage svg rect.mg-pick{stroke:${ANS}!important;stroke-width:6!important}
 .mg-circ::after{content:'';position:absolute;left:-12px;top:-10px;right:-12px;bottom:-10px;border:4px solid ${ANS};border-radius:50%;pointer-events:none;z-index:3}
 .mg-blank{display:inline-block;position:relative}
@@ -1349,6 +1351,15 @@
           g.dataset.mg = 'txt'; g.style.pointerEvents = 'none'; slot.after(g); slot._mg = g; return;
         }
       }
+      const tl = like && /^tally (\d+)$/.exec(v);   // "tally 8": a gate of 5 and 3 marks
+      if (tl) {
+        const N = +tl[1], X = i => i % 5 + Math.floor(i / 5) * 5.6, W = X(N - 1) - (N % 5 ? 0 : 1) || 1, z = Math.min(bb.height * 0.62, bb.width * 0.84 / W * 3), st = Math.min(z / 3, bb.width * 0.84 / W), x0 = cx - W * st / 2, y0 = cy - z / 2;
+        let p = ''; for (let i = 0; i < N; i++) p += i % 5 < 4 ? `M${x0 + X(i) * st} ${y0}v${z}` : `M${x0 + (X(i) - 4.5) * st} ${y0 + z * 0.78}L${x0 + (X(i) - 0.5) * st} ${y0 + z * 0.22}`;
+        const e = d.createElementNS('http://www.w3.org/2000/svg', 'path');
+        for (const [k, q] of [['d', p], ['fill', 'none'], ['stroke', '#c62828'], ['stroke-width', z * 0.09], ['stroke-linecap', 'round']]) e.setAttribute(k, q);
+        if (slot.getAttribute('transform')) e.setAttribute('transform', slot.getAttribute('transform'));
+        e.dataset.mg = 'txt'; e.style.pointerEvents = 'none'; slot.after(e); slot._mg = e; return;
+      }
       t.setAttribute('font-size', fs);
       t.textContent = v; t.dataset.mg = 'txt'; t.style.pointerEvents = 'none'; slot.after(t); slot._mg = t;
       const sr = slot.getBoundingClientRect();          // the "?" printed in the space goes while its answer shows
@@ -1665,7 +1676,13 @@
   const shapesIn = sec => [sec, ...[...sec.querySelectorAll('aw-more')].map(m => m.shadowRoot).filter(Boolean)].flatMap(r => [...r.querySelectorAll('rect, circle, ellipse')]).filter(e => !e.closest('.answer, [data-mg]'));
   const SELF = (document.currentScript || {}).src || '';
   if (SELF && L.id) fetch(new URL('show_answers.json', SELF)).then(r => r.ok ? r.json() : {}).then(d => { SHOWN = d[L.id] || {}; }).catch(() => { });
+  // the picture is finished too, and the right choice gets its ring (Tim, 25 Dec): showpic.js
+  if (SELF && L.id && !window.AwsajShowPic) { const sc = document.createElement('script'); sc.src = new URL('showpic.js', SELF).href; document.head.appendChild(sc); }
   function fillLine(S) {
+    fillBoxes(S);
+    if (window.AwsajShowPic && window.AwsajShowPic.draw(S.root, slideKey(S.root))) { S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1'); }
+  }
+  function fillBoxes(S) {
     const d = SHOWN[slideKey(S.root)];
     // boxes that hold their answer (data-an, written by the lesson)
     const own = [...S.root.querySelectorAll('.sbox[data-an]')].filter(b => !b.closest('.answer'));
@@ -1686,6 +1703,7 @@
     [root, ...[...root.querySelectorAll('aw-more')].map(m => m.shadowRoot).filter(Boolean)].forEach(r =>   // the drawings in an aw-more too
       r.querySelectorAll('[data-mg-rev="1"]').forEach(s => { s.removeAttribute('data-mg-rev'); hideSlot(s); }));
     root.querySelectorAll('[data-mg="note"]').forEach(x => x.remove());
+    if (window.AwsajShowPic) window.AwsajShowPic.clear(root);
     root.querySelectorAll('.mg-circ, .mg-pick').forEach(x => x.classList.remove('mg-circ', 'mg-pick'));
     root.querySelectorAll('.mg-tok').forEach(unwrap);
     root.removeAttribute('data-mg-rev'); root.removeAttribute('data-mg-red');
