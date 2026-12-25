@@ -569,18 +569,8 @@ html body section b.gdp{display:inline!important;transform:none!important;font-s
 body.fill .filllist .fillin.filltight .ylist li.ypic,body.fill .filllist .fillin.filltight .ylist li.ypicw{flex-basis:3.4em}
 body.fill .filllist .fillin.filltight .ylist.ans .a{font-size:42px;width:600px;line-height:1.08}
 body.fill .filllist .fillin.filltight .ylist .jbox{--js:86px!important}
-/* Talk first (Tim, 25 Dec): We Do 1 asks which of two students is right (lessons/_kit/talk_first.py) */
+/* Talk first (Tim, 25 Dec): We Do 1 asks which of two students is right (lessons/_kit/talk_first.py); its inside is a shadow root (player.js TALK_CSS) */
 section:has(.talkf) .bar span::after{content:"\00a0\00b7\00a0 Talk first"}
 .talkf{position:absolute;left:60px;right:60px;bottom:22px;font-family:inherit}
-.talkf .tfq{display:flex;align-items:center;justify-content:space-between;gap:30px;font-size:50px;font-weight:700;line-height:1.15;margin:0 0 12px}
-.talkf .tfq small{font-size:30px;font-weight:400;color:#33473a;background:#e3f0e4;border-radius:30px;padding:8px 24px}
-.talkf .tfr{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.talkf .tfc{border:5px solid #1F5FA8;border-radius:22px;background:#fff;padding:10px 26px 14px;text-align:center;min-width:0;box-sizing:border-box}
-.talkf .tfc+.tfc{border-color:#C85A00}
-.talkf .tfc i{display:block;font-style:normal;font-weight:700;font-size:34px;line-height:1.2;color:#1a1a1a}
-.talkf .tfc p{margin:2px 0 0;font-size:46px;font-weight:700;line-height:1.2;color:#0D47A1}
-.talkf .tfc p.s1{font-size:38px}.talkf .tfc p.s2{font-size:31px}
-.talkf .tfs{margin:14px 96px 0 0;background:#e3f0e4;border-radius:16px;padding:10px 26px;font-size:40px;line-height:1.25}
-section:has(.answer:not([hidden])) .talkf .tfc.ok{outline:9px solid #c62828;outline-offset:3px}
+section:has(.answer:not([hidden])) .talkf{--tfok:9px solid #c62828}
 section.tfone .frame{display:none!important}
-.talkf .tfl{display:inline-block;width:190px;height:1em;border-bottom:4px solid #1a1a1a;vertical-align:baseline;margin:0 8px}.talkf .tfl.w{width:330px}

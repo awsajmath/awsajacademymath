@@ -26,11 +26,11 @@ for (const s of slugs) {
         await p.waitForFunction(() => window.AwsajPlayer && AwsajPlayer.slides && AwsajPlayer.nav && window.AwsajMagic, null, { timeout: 20000 });
         const r = await p.evaluate(async () => {
           const S = [...AwsajPlayer.slides], i = S.findIndex(x => x.querySelector('.talkf')), wait = ms => new Promise(f => setTimeout(f, ms)); if (i < 0) return { i };
-          AwsajPlayer.nav.go(i); await wait(900); const x = S[i], sr = x.getBoundingClientRect(), c = [...x.querySelectorAll('.tfc')], look = e => { const q = getComputedStyle(e); return q.borderColor + q.boxShadow + q.outline; };
-          const out = [...x.querySelectorAll('.talkf, .tfc, .tfs')].filter(e => { const q = e.getBoundingClientRect(); return !q.height || q.bottom > sr.bottom + 1 || q.right > sr.right + 1 || e.scrollWidth > e.clientWidth + 1; }).length, was = c.map(look);
-          AwsajMagic.ans.toggle(); await wait(900); const now = c.map(look); return { i, first: S.findIndex(y => /we do/i.test(y.dataset.sec || '')), out, rung: c.map((e, j) => was[j] !== now[j]), good: c.map(e => e.classList.contains('ok')) };
+          AwsajPlayer.nav.go(i); await wait(900); const x = S[i], sr = x.getBoundingClientRect(), T = x.querySelector('.talkf'), I = T.shadowRoot || T, c = [...I.querySelectorAll('.tfc')], look = e => { const q = getComputedStyle(e); return q.borderColor + q.boxShadow + q.outline; };
+          const out = [T, ...I.querySelectorAll('.tfc, .tfs')].filter(e => { const q = e.getBoundingClientRect(); return !q.height || q.bottom > sr.bottom + 1 || q.right > sr.right + 1 || e.scrollWidth > e.clientWidth + 1; }).length, was = c.map(look);
+          AwsajMagic.ans.toggle(); await wait(900); const now = c.map(look); return { i, words: T.textContent, first: S.findIndex(y => /we do/i.test(y.dataset.sec || '')), out, rung: c.map((e, j) => was[j] !== now[j]), good: c.map(e => e.classList.contains('ok')) };
         });
-        ok(r.i >= 0, `${s}: no Talk first slide`); if (r.i >= 0) { ok(r.first < 0 || r.i === r.first, `${s}: Talk first is on slide ${r.i + 1}, not the first We Do`); ok(!r.out, `${s}: ${r.out} parts do not fit the slide`); ok(String(r.rung) === String(r.good), `${s}: Show answer rings ${r.rung}, right is ${r.good}`); }
+        ok(r.i >= 0, `${s}: no Talk first slide`); if (r.i >= 0) { ok(r.first < 0 || r.i === r.first, `${s}: Talk first is on slide ${r.i + 1}, not the first We Do`); ok(!r.words, `${s}: Steps and the tools read the Talk first words as the problem`); ok(!r.out, `${s}: ${r.out} parts do not fit the slide`); ok(String(r.rung) === String(r.good), `${s}: Show answer rings ${r.rung}, right is ${r.good}`); }
       } catch (e) { ok(false, `${s}: ${String(e).slice(0, 120)}`); }
       await p.close();
     }

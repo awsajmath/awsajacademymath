@@ -435,6 +435,10 @@
 </div>`);
 
   const slides = [...document.querySelectorAll('#stage section')];
+  // Talk first (We Do 1): its words are two students' answers, not the problem's. They live in a shadow root, so that Steps, Show me,
+  // Show answer and the tools read the problem alone, as before
+  const TALK_CSS = '.tfq{display:flex;align-items:center;justify-content:space-between;gap:30px;font-size:50px;font-weight:700;line-height:1.15;margin:0 0 12px}.tfq small{font-size:30px;font-weight:400;color:#33473a;background:#e3f0e4;border-radius:30px;padding:8px 24px}.tfr{display:grid;grid-template-columns:1fr 1fr;gap:28px}.tfc{border:5px solid #1F5FA8;border-radius:22px;background:#fff;padding:10px 26px 14px;text-align:center;min-width:0;box-sizing:border-box}.tfc+.tfc{border-color:#C85A00}.tfc i{display:block;font-style:normal;font-weight:700;font-size:34px;line-height:1.2;color:#1a1a1a}.tfc p{margin:2px 0 0;font-size:46px;font-weight:700;line-height:1.2;color:#0D47A1}.tfc p.s1{font-size:38px}.tfc p.s2{font-size:31px}.tfs{margin:14px 96px 0 0;background:#e3f0e4;border-radius:16px;padding:10px 26px;font-size:40px;line-height:1.25}.tfl{display:inline-block;width:190px;height:1em;border-bottom:4px solid #1a1a1a;vertical-align:baseline;margin:0 8px}.tfl.w{width:330px}.tfc.ok{outline:var(--tfok,none);outline-offset:3px}.sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}.sfrac>.fn,.sfrac>.fd{display:block;padding:0 .12em}.sfrac>.fd{border-top:.07em solid currentColor}';
+  slides.forEach(sec => sec.querySelectorAll(':scope > .talkf').forEach(t => { if (t.shadowRoot || !t.attachShadow) return; const h = t.innerHTML; t.textContent = ''; t.attachShadow({ mode: 'open' }).innerHTML = '<style>' + TALK_CSS + '</style>' + h; }));
   // two or more sums side by side in one line ("45 + 16 = [ ]    45 − 16 = [ ]"): each sum is kept whole, so a full line
   // breaks between the sums, never inside one (final audit, 23 Dec: "45 − 16" ended a line and "= [ ]" began the next)
   (function keepSums() {
