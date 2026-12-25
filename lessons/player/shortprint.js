@@ -124,7 +124,7 @@
   function guideLines(M, key) {
     const g = (M.L.guideProblems || {})[key] || {}, h = g.html || '';
     const sec = name => { const m = h.match(new RegExp('<h4>' + name + '</h4>\\s*(<(?:p|ol|ul)>[\\s\\S]*?</(?:p|ol|ul)>)', 'i')); return m ? m[1] : ''; };
-    const steps = (sec('How to do it').match(/<li>([\s\S]*?)<\/li>/g) || []).map(x => strip(x));
+    const steps = (sec('How to do it').match(/<li>([\s\S]*?)<\/li>/g) || []).map((x, i) => strip(x).replace(new RegExp('^' + (i + 1) + '\\.\\s+'), ''));   // the list numbers them already
     const one = n => { const t = strip(sec(n)); return /^[“"][^“"]*[”"]$/.test(t) ? t.slice(1, -1) : t; };
     return { intro: strip(sec('Introduce')) || strip(g.intro || ''), point: one('Teaching point'), steps, ask: one('Teacher words'), say: one('Students say'), watch: one('Watch for'), label: g.label || '' };
   }
@@ -448,8 +448,10 @@ document.querySelectorAll('.fold .its').forEach(function(b){var k=1,over=functio
       const M = r.lesson, pages = X.rowPages ? X.rowPages(r, '') : [];
       const its = pages.flatMap(p => p.items.map(x => Object.assign({ slide: p.items.length > 1 ? null : p.html }, x)));
       const keys = r.keys.length ? r.keys : its.map(x => x.key);
+      // one line on the exit slide holds the answers of all its problems: "5 sevenths | 5"
+      const ex = r.id === 'exit' && its[0] ? String(its[0].answer || '').split(/\s+\|\s+/) : [], split = keys.length > 1 && ex.length === keys.length;
       keys.forEach((k, j) => { const it = its.find(x => x.key === k) || its[j] || { key: k, label: X.labelOf(M, k, k), answer: '', say: '', then: '' };
-        out.push({ M, key: k, row: r, label: X.labelOf(M, k, it.label || r.name), answer: it.answer, say: it.say, then: it.then, ks: it.ks || '', slide: it.slide || (r.idx[j] != null && M.list[r.idx[j]] ? M.list[r.idx[j]].el.outerHTML : null) }); });
+        out.push({ M, key: k, row: r, label: X.labelOf(M, k, it.label || r.name), answer: split ? ex[j] : it.answer, say: it.say, then: it.then, ks: it.ks || '', slide: it.slide || (r.idx[j] != null && M.list[r.idx[j]] ? M.list[r.idx[j]].el.outerHTML : null) }); });
     });
     return out;
   }

@@ -901,17 +901,18 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
     if (k === 'xpPages') S.xpPages = !!v; else if (k === 'xpSheet') S.xpSheet = !!v; else S.print[k] = !!v;
     save();
   }
-  // which: 'stu' (the student packet) or 'adult' (the adult set)
-  async function print(which) {
+  // which: 'stu' (the student packet) or 'adult' (the adult set). to = { win, print } writes it in a window of the caller's, with
+  // the caller's own parts, and saves nothing (home/weekpack.js)
+  async function print(which, to) {
     which = which === 'adult' ? 'adult' : 'stu';
-    const w = window.open('', '_blank');
+    const w = to ? to.win : window.open('', '_blank');
     if (!w) { toast('Allow pop-ups for this site to open the print document.'); return; }
     w.document.write('<!doctype html><title>Preparing…</title><body style="font:20px Lexend,sans-serif;padding:40px;color:#333">Preparing the short lesson to print…</body>');
     await Promise.all([ensurePrint(), ensureFlu(), ensureXps()]);
     const pl = await getPlan();
     if (!pl || !window.AwsajShortPrint) { w.document.body.textContent = 'This lesson could not be read. Check the connection and try again.'; return; }
     return window.AwsajShortPrint.build(w, which, pl, {
-      S, DIR, LESSONS, SITE, SLUG, FIT, esc, keysOf, labelOf, numOf, echo, item, rowPages, homework, paperSrc, paperUrl, loadLesson, xps: XPS, xpsOn, toast, OPTS, COLNAME
+      S: to ? Object.assign({}, S, { print: Object.assign({}, S.print, to.print) }) : S, DIR, LESSONS, SITE, SLUG, FIT, esc, keysOf, labelOf, numOf, echo, item, rowPages, homework, paperSrc, paperUrl, loadLesson, xps: XPS, xpsOn, toast, OPTS, COLNAME
     });
   }
 
