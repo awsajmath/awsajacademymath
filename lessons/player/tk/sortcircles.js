@@ -49,7 +49,7 @@
   function parse(cfg) {
     const rules = (Array.isArray(cfg.rules) ? cfg.rules : []).map(String).filter(Boolean).slice(0, 3);
     const grid = lc(cfg.type) === 'carroll' && rules.length <= 2;
-    const items = (Array.isArray(cfg.items) ? cfg.items : []).slice(0, 16).map(x => String(x).replace(/\bcuboid\b/gi, 'rectangular prism'));
+    const items = (Array.isArray(cfg.items) ? cfg.items : []).slice(0, 16).map(x => String(x).replace(/\b(?:cuboid|rectangular prism)\b/gi, 'rectangular prism'));
     if (!rules.length) rules.push('multiple of 2', 'multiple of 3');
     if (!items.length) [2, 3, 4, 6, 8, 9, 10, 12].forEach(x => items.push(String(x)));
     const s = { rules, items, grid, at: items.map(() => -1), sel: -1, lit: [], fin: false, rev: {} };

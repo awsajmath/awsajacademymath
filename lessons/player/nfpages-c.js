@@ -98,7 +98,7 @@ ${o.fields ? '<div class="flds">Skill: <i class="ln" style="width:62mm"></i><spa
       });
       if (open) body += '</div>';
       return sheet({ title: 'Level map', teacher: true, pg: pi + 1, tags: ['Every skill, every level', `${nSk} skills`, LV], foot: 'Level map · ' + LV,
-        instr: 'Circle the level each group is on. Tick a level at the goal: 90% right.' }, body, 'lm');
+        instr: 'Circle the level each group is on. Check a level at the goal: 90% right.' }, body, 'lm');
     });
   }
 

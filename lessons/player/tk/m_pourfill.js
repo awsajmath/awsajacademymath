@@ -29,7 +29,7 @@
     ['pot', 1.4, 0.85, 'pot'], ['jug', 0.95, 1.15, 'jug'], ['pitcher', 0.95, 1.15, 'jug'], ['mug', 0.85, 0.85, 'mug'], ['cup', 0.85, 0.85, 'mug'],
     ['big', 1.2, 1.15, ''], ['small', 0.75, 0.85, ''], ['glass', 0.8, 1.05, ''], ['bowl', 1.4, 0.7, '']];
   const shp = name => { const n = lc(name); return SHP.find(r => n.includes(r[0])) || ['', 1, 1, '']; };
-  const nm = name => { const n = lc(name) || 'jug'; return /^(tall|wide|small|big)$/.test(n) ? n + ' glass' : n; };
+  const nm = name => { const n = (lc(name) || 'pitcher').replace(/^jug$/, 'pitcher'); return /^(tall|wide|small|big)$/.test(n) ? n + ' glass' : n; };
   // one container: o = { cx, base, w, h, deco, lv, lv0 (the level before: the water rises to lv), st, sw, marks, half, lit }
   function cont(o) {
     const x0 = o.cx - o.w / 2, x1 = o.cx + o.w / 2, y0 = o.base - o.h, y1 = o.base, w = o.w, h = o.h, r = Math.min(18, w * 0.15), cx = o.cx, st = o.st || INK, sw = o.sw || 5;

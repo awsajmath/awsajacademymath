@@ -30,7 +30,7 @@ const solve = {
     const d = (given[1][1] - given[0][1]) / (given[1][0] - given[0][0]);
     H.ok([1, -1, 10, -10].indexOf(d) >= 0 && given.every((g) => g[1] === given[0][1] + (g[0] - given[0][0]) * d), 'fl_track: the numbers go up or down by 1 or 10');
     const val = (i) => given[0][1] + (i - given[0][0]) * d, vals = c.map((x, i) => val(i));
-    const want = { '1 less each time. Write the numbers.': -1, 'Count in tens. Complete the track.': 10, 'This track counts backwards. Complete it.': -1, 'Fill in the track.': 1 }[p.prompt];
+    const want = { '1 less each time. Write the numbers.': -1, 'Count in tens. Complete the track.': 10, 'This track counts backward. Complete it.': -1, 'Fill in the track.': 1 }[p.prompt];
     let m;
     if (want != null) H.ok(d === want, 'fl_track: the question fits the track');
     else if ((m = /^1\. Complete the number track\. 2\. Say: \u201cThe number (after|before) (\d+) is ___\.\u201d$/.exec(p.prompt))) {

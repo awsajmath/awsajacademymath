@@ -214,7 +214,7 @@
         var gap = v.gap, miss = parts[gap], shown = parts.map(function (x, i) { return i === gap ? '[]' : fmt(x); }).join(' + ');
         frame = right ? shown + ' = ' + fmt(n) : fmt(n) + ' = ' + shown;
         ans = [fmt(miss)];
-        steps.push({ text: 'Partition ' + fmt(n) + ' by place.', change: fmt(n) + ' = ' + parts.map(fmt).join(' + '), say: 'Each digit makes one part.' });
+        steps.push({ text: 'Break apart ' + fmt(n) + ' by place.', change: fmt(n) + ' = ' + parts.map(fmt).join(' + '), say: 'Each digit makes one part.' });
         steps.push({ text: 'Find the part that is missing.', change: fmt(miss), say: 'The ' + PLACE[nd(miss) - 1] + ' part is ' + fmt(miss) + '.' });
         var dg = Number(String(miss)[0]);
         mistake = miss >= 10 ? 'Writing ' + dg + ', the digit, not its value ' + fmt(miss) + '.' : 'Writing the whole number, not the part.';
@@ -226,7 +226,7 @@
         var shownP = newP.map(function (x, i) { return i === loIdx ? '[]' : x ? fmt(x) : null; }).filter(function (x) { return x !== null; });
         frame = fmt(n) + ' = ' + shownP.join(' + ');
         ans = [fmt(newP[loIdx])];
-        steps.push({ text: 'Partition by place first.', change: fmt(n) + ' = ' + all.filter(Boolean).map(fmt).join(' + '), say: 'Start with the place value parts.' });
+        steps.push({ text: 'Break apart by place first.', change: fmt(n) + ' = ' + all.filter(Boolean).map(fmt).join(' + '), say: 'Start with the place value parts.' });
         steps.push({ text: fmt(all[hiIdx]) + ' became ' + fmt(newP[hiIdx]) + '.', change: fmt(moved * big) + ' moved', say: moved === 1 ? '1 ' + PLACE1[k + 1] + ' moved to the ' + PLACE[k] + '.' : moved + ' ' + PLACE[k + 1] + ' moved to the ' + PLACE[k] + '.' });
         steps.push({ text: 'Add it to the ' + PLACE[k] + ' part.', change: fmt(all[loIdx]) + ' + ' + fmt(moved * big) + ' = ' + fmt(newP[loIdx]), say: 'The parts still make ' + fmt(n) + '.' });
         mistake = 'Writing ' + fmt(all[loIdx]) + ': the ' + (moved === 1 ? PLACE1[k + 1] + ' that moved was' : PLACE[k + 1] + ' that moved were') + ' not added.';

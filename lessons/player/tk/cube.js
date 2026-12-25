@@ -1460,8 +1460,8 @@
       if (n === 2 && h[0] === h[1] && new RegExp(`write ${h[0]} × 2`).test(hw)) return dbl(h[0], `${h[0]} × 2 = ${sum}`);
       if (n >= 2 && n <= 4 && (m = hw.match(/count each group\. find (\d+)/)) && h.filter(v => v === +m[1]).length === 1) return whichN(+m[1]);
       if (n === 3 && new Set(h).size === 3 && /find the fewest: ([a-c])\. then (\d+), then (\d+)/.test(hw)) { m = hw.match(/find the fewest: ([a-c])\. then (\d+), then (\d+)/); const v = h.slice().sort((a, b) => a - b); return 'abc'[h.indexOf(low)] === m[1] && +m[2] === v[1] && +m[3] === v[2] ? orderP(false, true) : null; }
-      if (n === 2 && /the jug holds (\d+) /.test(hw)) { m = hw.match(/the jug holds (\d+) (\w+ ?\w*)/); const v = +m[1]; return top === v && low < v ? countP(v, m[2].trim()) : null; }
-      if (n === 3 && /the jug holds (\d+) /.test(hw)) { m = hw.match(/the jug holds (\d+) (\w+)/); return h[0] === +m[1] ? countP(h[0], m[2]) : null; }
+      if (n === 2 && /the (?:jug|pitcher) holds (\d+) /.test(hw)) { m = hw.match(/the (?:jug|pitcher) holds (\d+) (\w+ ?\w*)/); const v = +m[1]; return top === v && low < v ? countP(v, m[2].trim()) : null; }
+      if (n === 3 && /the (?:jug|pitcher) holds (\d+) /.test(hw)) { m = hw.match(/the (?:jug|pitcher) holds (\d+) (\w+)/); return h[0] === +m[1] ? countP(h[0], m[2]) : null; }
       return null;
     }
     function countP(v, w) { const D = mk([v]), D0 = plan2(D, x => { x.T[0].b = null; }), D1 = plan2(D, x => { labelUp(x.T, 1, v); }); if (v < 1) return null; return out('count', dn => W('How many ' + w + '?') + E.a(v, dn), [{ say: `Put 1 cube down for each one that goes in.`, D: D0 }, { say: `Count the cubes: ${Bb(runOn(1, v))}. It holds ${A(v + ' ' + w)}.` + fin('Stop when it is full.', `It holds ${Bb(v)}.`), D: D1 }]); }

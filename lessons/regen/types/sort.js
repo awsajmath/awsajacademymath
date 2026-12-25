@@ -358,7 +358,7 @@
         rule = 'count in ' + v.s + 's from 0';
       } else {
         fits = function (x) { return x > v.lo && x < v.hi || (kind === 'from' && x === v.hi); };
-        rule = kind === 'from' ? 'count forwards from ' + v.lo : back ? 'count back from ' + v.hi + ' to ' + v.lo : 'count up from ' + v.lo + ' to ' + v.hi;
+        rule = kind === 'from' ? 'count forward from ' + v.lo : back ? 'count back from ' + v.hi + ' to ' + v.lo : 'count up from ' + v.lo + ' to ' + v.hi;
       }
       var ans = v.shown.filter(fits).sort(up);
       if (back) ans.reverse();

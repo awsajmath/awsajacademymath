@@ -134,7 +134,7 @@
     let mode = null, more = 0;
     const mm = t.match(/\bmore than (\d+|one|two) lines? of symmetry\b/i);
     if (mm) { mode = 'more'; more = /\d/.test(mm[1]) ? +mm[1] : NUMW[mm[1].toLowerCase()]; }
-    else if (/\b(?:circle|color|colour|find|tick|which)\b[^.?]*\b(?:shapes?|ones?)\b[^.?]*\b(?:have|has|with) (?:a|at least one) (vertical )?line of symmetry\b/i.test(t)) mode = /\b(?:have|has|with) a vertical line\b/i.test(t) ? 'vert' : 'has';
+    else if (/\b(?:circle|color|colour|find|(?:tick|check(?: off)?)|which)\b[^.?]*\b(?:shapes?|ones?)\b[^.?]*\b(?:have|has|with) (?:a|at least one) (vertical )?line of symmetry\b/i.test(t)) mode = /\b(?:have|has|with) a vertical line\b/i.test(t) ? 'vert' : 'has';
     if (!mode) return null;
     const pick = info.map((x, i) => mode === 'more' ? x.n > more : mode === 'vert' ? x.v : x.n > 0).map((b, i) => b ? L(i) : null).filter(Boolean);
     if (!pick.length) return null;

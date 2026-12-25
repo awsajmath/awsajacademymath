@@ -279,7 +279,7 @@
       return out({
         prompt: 'Find ' + e + ' when x = ' + v.x + '.', frame: e + ' = []',
         steps: [{ text: 'Put ' + v.x + ' in place of x.', change: sub, say: v.a + 'x means ' + v.a + ' times x.' },
-          { text: 'Brackets and powers first, then multiply, then add.', change: 'order of operations', say: 'Follow the order of operations.' },
+          { text: 'Parentheses and powers first, then multiply, then add.', change: 'order of operations', say: 'Follow the order of operations.' },
           { text: 'Write the value.', change: e + ' = ' + v.val, say: 'The value is ' + v.val + '.' }],
         mistake: v.wrong + ' = ' + why + '.'
       }, num(v.val));

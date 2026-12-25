@@ -187,7 +187,7 @@ const solve = {
       H.ok(X > b && X < a, 'mental: count on through a round number');
       return { answer: [H.fmt(X - b), H.fmt(a - X), H.fmt(a - b)], score: [band(a, [200, 2000])] };
     }
-    if (/^Partition to add\.$/.test(pr)) {
+    if (/^(?:Partition|Break apart) to add\.$/.test(pr)) {
       const q = /^([\d,]+) \+ ([\d,]+)\n/.exec(f), a = N(q[1]), b = N(q[2]);
       return { answer: [H.fmt(a - a % 10 + b - b % 10), String(a % 10 + b % 10), H.fmt(a + b)], score: [Math.max(a, b) >= 100 ? 2 : a % 10 + b % 10 < 10 ? 0 : 1] };
     }

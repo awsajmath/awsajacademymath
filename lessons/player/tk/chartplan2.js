@@ -225,8 +225,8 @@
   function shapeT(P, N, ok, S0) {
     const t = P.t, a0 = said(P), F = (a, b, o, v) => fact({ a, b, op: o || '×', miss: 'r', v: v == null ? a * b : v, r: v == null ? a * b : v }, P, N, ok); let m;
     if ((m = /(\d+) cm (?:by|×) (\d+) cm (?:by|×) (\d+) cm/i.exec(t)) && /volume/i.test(t)) { const d = m.slice(1).map(Number), pair = [[0, 1, 2], [1, 2, 0], [0, 2, 1]].find(([i, j, l]) => ok(d[i], d[j], d[l]) && d[i] * d[j] <= N); if (!pair || !okAns(P, d[0] * d[1] * d[2])) return null; const p = pair.map(i => d[i]); return chain({ t: `${p[0]} × ${p[1]} × ${p[2]}`, ans: [], at: '' }, N, ok); }
-    if ((m = /(?<![\d×] ?)(\d+) × (\d+) × (\d+)(?! ?[×\d])/.exec(t) || /product of 3|cuboid with all/i.test(t) && /(\d+) × (\d+) × (\d+)/.exec(P.at))) { const d = m.slice(1).map(Number), V = d[0] * d[1] * d[2], pr = [[0, 1, 2], [1, 2, 0], [0, 2, 1]].find(([i, j, l]) => ok(d[i], d[j], d[l]) && d[i] * d[j] <= N); if (pr && (okAns(P, V) || P.nums.includes(V))) { const q = pr.map(i => d[i]); return chain({ t: `${q[0]} × ${q[1]} × ${q[2]}`, ans: [], at: '' }, N, ok); } }
-    if (/partition|fraction/i.test(t)) return null;
+    if ((m = /(?<![\d×] ?)(\d+) × (\d+) × (\d+)(?! ?[×\d])/.exec(t) || /product of 3|(?:cuboid|rectangular prism) with all/i.test(t) && /(\d+) × (\d+) × (\d+)/.exec(P.at))) { const d = m.slice(1).map(Number), V = d[0] * d[1] * d[2], pr = [[0, 1, 2], [1, 2, 0], [0, 2, 1]].find(([i, j, l]) => ok(d[i], d[j], d[l]) && d[i] * d[j] <= N); if (pr && (okAns(P, V) || P.nums.includes(V))) { const q = pr.map(i => d[i]); return chain({ t: `${q[0]} × ${q[1]} × ${q[2]}`, ans: [], at: '' }, N, ok); } }
+    if (/(?:partition|break apart)|fraction/i.test(t)) return null;
     if ((m = /(?<![\d×] ?)(\d+) × (\d+) × 10(?!\d| ×)/.exec(t)) && ok(+m[1], +m[2]) && m[1] * m[2] > N) { const [x, y] = [+m[1], +m[2]], p = x * y; if (!okAns(P, p * 10)) return null; return { kind: 'chain', eq: done => `${E.g(x)}${E.op('*')}${E.g(y)}${E.op('*')}${E.g(10)}${EQL}${E.a(p * 10, done)}`, steps: [
       { say: `Do ${O(`${x} × ${y}`)} first. Read down the ${y}s column ${x} rows.`, run: TS(S => { S.hit = [x, y]; }), anim: readCol(y, 1, x) }, { say: `Row ${x} and column ${y} meet at ${O(p)}.`, run: TS(S => { S.hit = [x, y]; S.rev.p = true; }), anim: land([x, y]) },
       { say: `Now ${O(p)} × 10. That is ${p} tens: ${A(p * 10)}.` + E.end('You can multiply in any order. Times 10 is easy to do last.', `${E.b(p)} tens is ${E.b(p * 10)}.`), run: TS(S => { S.hit = [x, y]; S.rev.p = true; }), anim: find([0, 10]) }] }; }
@@ -261,7 +261,7 @@
     const odd1 = P.ans.length ? P.ans : /\bnot a multiple/i.test(t) && /^\s*\d+\s*\.?\s*$/.test(P.at) ? numsOf(P.at) : [];
     if (/not a multiple/i.test(t) && odd1.length) { const x = odd1[0]; if (x % k === 0) return null; const sp = /(?:\b\d{1,3} ){2,}\d{1,3}\b/.exec(t.replace(/^.*?multiple of \d+\W*/i, '')), l1 = sp ? uniq(numsOf(sp[0])) : [];
       if (l1.includes(x) && l1.every(v => v === x || v % k === 0)) return { k, yes: l1.filter(v => v !== x), no: [x], odd: true }; for (const r of runsOf(t)) { const S = splits(r, v => v % k === 0 && v > 0 || v === x).filter(L => L.includes(x) && L.length > 2); if (S.length) return { k, yes: S.sort((a, b) => a.length - b.length)[0].filter(v => v !== x), no: [x], odd: true }; } return null; }
-    if (!/circle|which|sort|write|find|tick|shade|color/i.test(t)) return null;
+    if (!/circle|which|sort|write|find|(?:tick|check(?: off)?)|shade|color/i.test(t)) return null;
     const want = P.at ? (P.lead.length ? P.lead : P.ans).filter(v => v % k === 0) : P.lead.length > 1 && !/: \d+, \d+/.test(t) ? P.lead.filter(v => v % k === 0) : [], L = listed(P, want); if (!L || !L.length) return want.length > 1 ? { k, yes: want, no: [] } : null;
     const yes = L.filter(v => v && v % k === 0), no = L.filter(v => v % k); if (P.at && !sameL(yes, want)) return want.length ? { k, yes: want, no: [] } : null; return { k, yes, no };
   }
@@ -283,7 +283,7 @@
   function twoCounts(P) {
     const t = P.t + ' ', m = /every (\d+) (?:days|minutes|hours|seconds)?.*?every (\d+) (?:days|minutes|hours|seconds)?/i.exec(t) || /one of (\d+) cm bricks, one of (\d+) cm bricks/i.exec(t) || /packs of (\d+)\..*?packs of (\d+)/i.exec(t) || /common multiples? of (\d+) and (\d+)/i.exec(t + P.at) || /count in (\d+)s.*count in (\d+)s.*both/i.exec(t) || /\bthe (\d+) and (?:the )?(\d+) times[- ]table/i.exec(t) || /multiples of (\d+)[^\d]*multiples of (\d+)/i.exec(t) || /(\d+) cm bricks.*?(\d+) cm bricks/i.exec(t) || /\b(\d)s(?: ?\d+)? ?(\d+)s/.exec(t); if (!m) return null; const a = +m[1], b = +m[2]; return a !== b && a > 1 && b > 1 ? [a, b] : null;
   }
-  const vennOf = P0 => { const P = Object.assign({}, P0, { t: P0.t.replace(/(\d+)5s, not 10s ?5s and 10s/i, '$1. 5s and 10s') }), ab = /\. 5s and 10s/.test(P.t) ? [5, 10] : twoCounts(P); if (!ab || !/venn|tick the right box|sort the numbers/i.test(P.t)) return null; const m = /(\d{1,3}(?:, \d{1,3}){3,})/.exec(P.t); let L = m ? uniq(numsOf(m[1])) : null; if (!L) { const w = uniq(numsOf(P.at.replace(/\d+s\b/g, '').replace(/No number.*/, ''))); L = w.length > 2 ? w : null; } if (!L || L.length > 10) return null; const [a, b] = ab; return { a, b, L, A1: L.filter(v => v % a === 0 && v % b), B1: L.filter(v => v % b === 0 && v % a), both: sorted(L.filter(v => v % a === 0 && v % b === 0)), none: L.filter(v => v % a && v % b) }; };
+  const vennOf = P0 => { const P = Object.assign({}, P0, { t: P0.t.replace(/(\d+)5s, not 10s ?5s and 10s/i, '$1. 5s and 10s') }), ab = /\. 5s and 10s/.test(P.t) ? [5, 10] : twoCounts(P); if (!ab || !/venn|(?:tick|check(?: off)?) the right box|sort the numbers/i.test(P.t)) return null; const m = /(\d{1,3}(?:, \d{1,3}){3,})/.exec(P.t); let L = m ? uniq(numsOf(m[1])) : null; if (!L) { const w = uniq(numsOf(P.at.replace(/\d+s\b/g, '').replace(/No number.*/, ''))); L = w.length > 2 ? w : null; } if (!L || L.length > 10) return null; const [a, b] = ab; return { a, b, L, A1: L.filter(v => v % a === 0 && v % b), B1: L.filter(v => v % b === 0 && v % a), both: sorted(L.filter(v => v % a === 0 && v % b === 0)), none: L.filter(v => v % a && v % b) }; };
   const vennEnd = V => `Both: ${V.both.map(x => A(x)).join(' ') || 'none'}.<br>Only ${V.a}s: ${V.A1.join(', ') || 'none'}. Only ${V.b}s: ${V.B1.join(', ') || 'none'}.${V.none.length ? ` In neither: ${V.none.join(', ')}.` : ''}` + E.end(V.both.length ? `${V.both[0]} is ${V.both[0] / V.a} × ${V.a} and ${V.both[0] / V.b} × ${V.b}.` : 'No number is in both.', V.both.length ? `${E.b(V.both[0])} goes in the middle.` : `No number goes in the middle.`);
   function commonWant(P, L) {
     const m = /common multiples?(?: are|:)?:?\s*((?:\d+(?:, | and |, and )?)+)/i.exec(P.at), n = /first (two|three|four|five|\d) common/i.exec(P.t), W = { two: 2, three: 3, four: 4, five: 5 }; let an = n ? mults(L, L * (W[n[1].toLowerCase()] || +n[1])) : m ? numsOf(m[1]) : /both: \d/i.test(P.at) ? numsOf(/both: ([\d, ]+)/i.exec(P.at)[1]) : P.lead.length && P.at && P.lead.every(v => v % L === 0) ? P.lead : P.ans.includes(L) || !P.at ? [L] : P.ans.filter(v => v % L === 0);
@@ -330,7 +330,7 @@
     m = /(\d+) × \((\d+) \+ (\d+)\)/.exec(t); if (m) { const [a, b, c] = m.slice(1).map(Number), v = a * (b + c); if (!ok(a, b, c, b + c) || !okAns(P, v)) return null; return { kind: 'split', eq: done => `${E.g(a)}${E.op('*')}${op('(')}${E.g(b)}${E.op('+')}${E.g(c)}${op(')')}${EQL}${E.a(v, done)}`, steps: [
       { say: `Row ${a} and column ${b} meet at ${O(a * b)}. ${a} × ${b} = ${O(a * b)}.`, run: TS(S => { S.hit = [a, b]; S.rev.p = true; }), anim: readRows([a], b) }, { say: `Row ${a} and column ${c} meet at ${PU(a * c)}. ${a} × ${c} = ${PU(a * c)}.`, run: TS(S => { S.hit = [a, c]; S.rev.p = true; }), anim: readRows([a], c) },
       { say: `Add: ${O(a * b)} + ${PU(a * c)} = ${A(v)}. Row ${a} and column ${b + c} is ${A(v)} too.` + E.end(`${b} and ${c} is ${b + c}, so it is the same rows of ${a}.`, `${E.b(a * b)} and ${E.b(a * c)} is ${E.b(v)}.`), run: TS(S => { S.hit = [a, b + c]; S.rev.p = true; }), anim: land([a, b], [a, c], [a, b + c]) }] }; }
-    if ((m = /find (\d+) × (\d+)\. /i.exec(t)) && !/partition|factor|array/i.test(t)) { const a = +m[1], b = +m[2]; if (okAns(P, a * b)) return fact({ a, b, op: '×', miss: 'r', v: a * b, r: a * b }, P, N, ok); }
+    if ((m = /find (\d+) × (\d+)\. /i.exec(t)) && !/(?:partition|break apart)|factor|array/i.test(t)) { const a = +m[1], b = +m[2]; if (okAns(P, a * b)) return fact({ a, b, op: '×', miss: 'r', v: a * b, r: a * b }, P, N, ok); }
     if (!P.at && (m = /(?<![\d×] ?)(\d+) × = (\d+)$/.exec(t))) { for (let i = 1; i < m[2].length; i++) { const r = +m[2].slice(0, i), q = +m[2].slice(i); if (q * m[1] === r && ok(q, +m[1])) return fact({ a: +m[1], b: q, op: '×', miss: 'b', v: q, r }, P, N, ok); } }
     return null;
   }
@@ -503,7 +503,7 @@
     if (/pattern|table|step/i.test(t) && (m = /\((\d+(?:, \d+){3,})\)/.exec(said(P)))) { const L = numsOf(m[1]), d = L[1] - L[0]; if (d && L.every((v, i) => !i || v - L[i - 1] === d)) return Q(L.slice(1), d); }
     // 86, 87, ?    10, 20, 30: 31 or 40?   Count back in 10s from 82
     const k = (m = /count (?:back |on |up )?(?:down )?in (\d+)s/i.exec(t)) ? +m[1] : 0, back = /count(?:ing)? (?:back|down)/i.test(t);
-    if (/forwards and backwards/i.test(t) && k && (m = /from (\d+)/.exec(t))) { const a = +m[1], g = P.at.split('·').map(numsOf); if (g.length !== 2) return null; const up = Q(g[0], k), dn = Q(g[1], -k); if (!up || !dn || !g[0].every((v, i) => v === a + k * (i + 1)) || !g[1].every((v, i) => v === a - k * (i + 1))) return null;
+    if (/forwards? and backwards?/i.test(t) && k && (m = /from (\d+)/.exec(t))) { const a = +m[1], g = P.at.split('·').map(numsOf); if (g.length !== 2) return null; const up = Q(g[0], k), dn = Q(g[1], -k); if (!up || !dn || !g[0].every((v, i) => v === a + k * (i + 1)) || !g[1].every((v, i) => v === a - k * (i + 1))) return null;
       return two2(X, [[g[0], k], [g[1], -k]], k); }
     if (!/chart|square/i.test(t) && P.at.includes('·') || /^\d+s: /.test(P.at)) { const g = P.at.replace(/\. .*$/, '').split('·').map(s => numsOf(s.replace(/\d+s:/, ''))).filter(l => l.length), T = tracks(X, g); if (T) return T; }
     if (k && back && !P.at && (m = /from (\d+)/.exec(t))) { const a = +m[1], n = Math.max(1, Math.min(5, (t.match(/,/g) || []).length)); return Q(range(1, n).map(i => a - k * i).filter(v => v >= 0), -k); }
@@ -599,7 +599,7 @@
   }
   // which split of 54 works for ÷ 3: both parts have to be in the 3s
   function splitH(X) {
-    const q = /split (\d+) into (\d+) and (\d+) to divide by (\d+)/i.exec(X.t), m = q || /(?:partition|find) .*?(\d+) ÷ (\d+)|partition (\d+) for ÷ (\d+)/i.exec(X.t), w = q ? [0, q[2], q[3]] : /(\d+) and (\d+)/.exec(X.P.at || ''); if (!m || !w) return null; const T = q ? +q[1] : +(m[1] || m[3]), k = q ? +q[4] : +(m[2] || m[4]), a = +w[1], b = +w[2]; if (a + b !== T || a % k || b % k || !X.on(a)) return null; const M = mults(k, Math.max(a, b)), fit = X.crop([1, a]);
+    const q = /split (\d+) into (\d+) and (\d+) to divide by (\d+)/i.exec(X.t), m = q || /(?:(?:partition|break apart)|find) .*?(\d+) ÷ (\d+)|(?:partition|break apart) (\d+) for ÷ (\d+)/i.exec(X.t), w = q ? [0, q[2], q[3]] : /(\d+) and (\d+)/.exec(X.P.at || ''); if (!m || !w) return null; const T = q ? +q[1] : +(m[1] || m[3]), k = q ? +q[4] : +(m[2] || m[4]), a = +w[1], b = +w[2]; if (a + b !== T || a % k || b % k || !X.on(a)) return null; const M = mults(k, Math.max(a, b)), fit = X.crop([1, a]);
     return { kind: 'is', eq: done => `${E.g(T)}${EQL}${E.a(`${a} + ${b}`, done)}`, steps: [
       { say: `Both parts must be in the ${Y(k)}s. Count in ${k}s: ${read(M)}.`, run: S => { clean0(X, S); fit(S); M.forEach(v => { S.sh[v] = C.m; }); }, anim: chipsIn(M) },
       { say: `${A(a)} is in the count: ${a} ÷ ${k} = ${a / k}. ${A(b)} is in the count: ${b} ÷ ${k} = ${b / k}.`, run: S => { S.sh[a] = S.sh[b] = C.a; }, anim: chipsIn([b, a]) },
@@ -688,7 +688,7 @@
   BOTH.push(
     [/count the fingers in 5s/i, () => ['Count in 5s Count the fingers in 5s. 5', '10, 15']],
     [/count the (?:cubes|counters|apples|stars) in (\d+)s/i, (m, P) => { const L = numsOf(P.at); return L.length > 1 && L.every((v, i) => !i || v - L[i - 1] === +m[1]) ? [`Count in ${m[1]}s: ${range(1, Math.min(3, L[0] / m[1])).map(v => v * m[1]).join(', ')}`, L.join(', '), '', { hid: [] }] : null; }],
-    [/number5s only10s onlyboth358065/i, () => ['The 5 and 10 times-tables Tick the right box for each number. Number5s only10s onlyBoth358065', '35: 5s only · 80: both · 65: 5s only. No number is in the 10s only.']],
+    [/number5s only10s onlyboth358065/i, () => ['The 5 and 10 times-tables Check off the right box for each number. Number5s only10s onlyBoth358065', '35: 5s only · 80: both · 65: 5s only. No number is in the 10s only.']],
     [/35, 60, 82, 100, 45, 17 5s, not 10s/i, () => ['★Sort the numbers: 35, 60, 82, 100, 45, 175s, not 10s5s and 10sneither35, 45 · 60, 100 · 82, 17', '']],
     [/not complements to 100\? circle them\. 86 \+ 16/i, () => ['47 + 43 =', '90', `90 is not 100, so 47 + 43 is not a pair. 86 + 16 and 55 + 55 go past 100.`]],
     [/dalal misses one number/i, () => ['Count in 3s Dalal colors the numbers in the 3s count. Dalal misses one number. Which number does Dalal miss? 123456789101112131415161718192021222324252627282930 Dalal misses .', '18']],
@@ -697,7 +697,7 @@
     [/which fact is double 6 × 3/i, () => [`6 × 3 = 6 × 6 =`, '18, 36', `36 is double 18.`]],
     [/÷ 7 = 10 ÷ 9 = 5/, () => x2(10, 7, `So ${A(70)} ÷ 7 = 10. The same way, 5 × 9 = 45 and ${A(45)} ÷ 9 = 5.`)],
     [/most factor pairs: 14, 16 or 21/i, () => fp(16).concat(`${A(16)} has the most: 3 pairs. 14 and 21 have 2 pairs.`)],
-    [/partition 64 for ÷ 4\./i, () => ['64 ÷ 4 =', '16', `40 and 24 work: 10 + 6 = 16. So do 32 and 32: 8 + 8 = 16.`]],
+    [/(?:partition|break apart) 64 for ÷ 4\./i, () => ['64 ÷ 4 =', '16', `40 and 24 work: 10 + 6 = 16. So do 32 and 32: 8 + 8 = 16.`]],
     [/volume of 12 cm³\. ?abc/i, () => ['Work out 3 × 2 × 2.', '3 × 2 × 2 = 12', `That is shape ${A('A')}.`]],
     [/find the volume\. × = c/i, (m, P) => { const f = /(\d+) × (\d+) = \d+/.exec(P.at); return f && x2(+f[1], +f[2]); }]);
   // slides space their numbers in different ways ("9 15 17" or "91517"), so the words are matched with no spaces at all
@@ -715,7 +715,7 @@
     if (/between 30 and 40\. it has exactly 2 factors/i.test(t)) return primesTo(40, 30); if (/write 5 prime numbers/i.test(t)) return primesTo(30); if (/cross out the numbers that are not prime\. 3132/i.test(t)) return primesTo(50, 31);
     if ((m = /not a multiple of (\d+)\. (\d+)$/i.exec(t.replace(/(\d) (?=\d)/g, '$1'))) && m[2] === '856616' || /notamultipleof8\.856616/i.test(tight(t))) return ['Circle the multiples of 8: 6, 8, 16, 56', '8, 16, 56'];
     if (/you might miss some/i.test(t) && (m = /(\d+) × (\d+) = \d+/.exec(t))) return [`Find the common multiples of ${m[1]} and ${m[2]} to 40.`, '12, 24, 36'];
-    if ((m = /partition \d+ into (\d+) and (\d+) to divide by (\d+)/i.exec(t))) return [`Split ${+m[1] + +m[2]} into ${m[1]} and ${m[2]} to divide by ${m[3]}.`, `${m[1]} and ${m[2]}`];
+    if ((m = /(?:partition|break apart) \d+ into (\d+) and (\d+) to divide by (\d+)/i.exec(t))) return [`Split ${+m[1] + +m[2]} into ${m[1]} and ${m[2]} to divide by ${m[3]}.`, `${m[1]} and ${m[2]}`];
     if (/interval/i.test(t) === false && (m = /multiples of (\d+)|numbers in the (\d+) times-table/i.exec(t)) && /circle/i.test(t)) { const k = +(m[1] || m[2]), L = uniq((P.lead.length ? P.lead : numsOf(at.split(/they|\(/i)[0])).filter(v => v % k === 0 && X.on(v))); const all = uniq((P.lead.length ? P.lead : numsOf(at.split(/they|\(/i)[0])).filter(v => v % k === 0)), far = all.filter(v => !X.on(v)); if (L.length && (!far.length || k === 10 || k === 5)) return [`Circle the multiples of ${k}: ${L.join(', ')}`, L.join(', '), far.length ? `${far.map(v => A(v)).join(' ')} ${far.length > 1 ? 'are' : 'is'} past the chart. The ones digit is ${k === 10 ? '0' : '0 or 5'}, so ${far.length > 1 ? 'they fit' : 'it fits'}.` : '']; }
     return null;
   }
@@ -737,7 +737,7 @@
   // two counts of one jump each: 10 more than 27 and 10 less than 27
   function bothWaysH(X) {
     let m = /has QR (\d+)\. .*?QR 10 more .*?QR 10 less/i.exec(X.t); if (m) return two2(X, [[[+m[1] + 10], 10], [[m[1] - 10], -10]], 10);
-    m = /count in 10s from (\d+), forwards and backwards/i.exec(X.t); if (m) { const n = +m[1]; return two2(X, [[[n + 10, n + 20, n + 30], 10], [[n - 10, n - 20, n - 30], -10]], 10); } return null;
+    m = /count in 10s from (\d+), forwards? and backwards?/i.exec(X.t); if (m) { const n = +m[1]; return two2(X, [[[n + 10, n + 20, n + 30], 10], [[n - 10, n - 20, n - 30], -10]], 10); } return null;
   }
   const again = (q, S0, f) => { if (!q) return null; const pl = f(Object.assign({}, S0, q[3]), { text: q[0], answer: q[1], ans: numsOf(q[1]), gives: [] }); if (pl && q[2]) last(pl.steps).say = last(pl.steps).say.replace('<span class="dm-whyl">', '<br>' + q[2].replace(/\$/g, '$$$$') + '$&'); return pl; };
   const lead1 = (f, S0, P0) => P0.again ? null : again(pickOf(FIRST, prob(P0)), S0, (s, q) => f(s, Object.assign(q, { again: 1 })));

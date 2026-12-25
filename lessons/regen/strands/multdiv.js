@@ -669,7 +669,7 @@
     build: function (v) {
       if (v.n) return adBuild(v);
       var ta = v.a - v.a % 10, oa = v.a % 10, cols = [ta, oa], rows = v.b >= 10 ? [v.b - v.b % 10, v.b % 10] : [v.b];
-      var parts = [], steps = [{ text: 'Split ' + v.a + ' into ' + ta + ' + ' + oa + '.', change: ta + ' and ' + oa, say: 'Partition into tens and ones.' }];
+      var parts = [], steps = [{ text: 'Split ' + v.a + ' into ' + ta + ' + ' + oa + '.', change: ta + ' and ' + oa, say: 'Break apart into tens and ones.' }];
       rows.forEach(function (u) { cols.forEach(function (c) { parts.push(u * c); }); });
       if (rows.length === 1) {
         steps.push({ text: 'Multiply each part by ' + v.b + '.', change: ta + ' × ' + v.b + ' = ' + ta * v.b + ', ' + oa + ' × ' + v.b + ' = ' + oa * v.b, say: 'Fill each box: tens first.' });
@@ -877,8 +877,8 @@
       throw new Error('multdiv_orderops');
     },
     build: function (v) {
-      var first = /\(/.test(v.e) ? 'Brackets first, from the inside out.' : '× and ÷ first, from left to right.';
-      var steps = [{ text: first, change: 'step 1: ' + v.s[0][0], say: /\(/.test(v.e) ? 'Work out the brackets before anything else.' : 'Multiply and divide before you add or subtract.' }];
+      var first = /\(/.test(v.e) ? 'Parentheses first, from the inside out.' : '× and ÷ first, from left to right.';
+      var steps = [{ text: first, change: 'step 1: ' + v.s[0][0], say: /\(/.test(v.e) ? 'Work out the parentheses before anything else.' : 'Multiply and divide before you add or subtract.' }];
       v.s.forEach(function (st, i) {
         steps.push({ text: 'Step ' + (i + 1) + ': ' + st[0] + '.', change: st[0] + ' = ' + st[1], say: st[0] + ' is ' + st[1] + '.' });
       });
@@ -897,7 +897,7 @@
       var t = e.replace(/[\[\]()]/g, '').split(' ').map(function (x) { return /^\d+$/.test(x) ? Number(x) : x; });
       for (var i = 1; i < t.length; i += 2) if (t[i] === '×') { t.splice(i - 1, 3, t[i - 1] * t[i + 1]); i -= 2; }
       var x = leftToRight(t.join(' '));
-      return ok(x) ? fmt(x) + ' = did × before the brackets.' : 'Doing × ' + m[1] + ' before the brackets.';
+      return ok(x) ? fmt(x) + ' = did × before the parentheses.' : 'Doing × ' + m[1] + ' before the parentheses.';
     }
     return ok(naive) ? fmt(naive) + ' = worked from left to right only.' : 'Working from left to right only.';
   }
@@ -942,7 +942,7 @@
         steps.unshift({ text: 'Start with the input.', change: 'input ' + v.input, say: 'The input goes in on the left.' });
         steps.push({ text: 'Write the output.', change: 'output ' + v.output, say: 'The output is ' + v.output + '.' });
       } else {
-        steps.push({ text: 'Start with the output. Work backwards.', change: 'output ' + v.output, say: 'Undo the last box first.' });
+        steps.push({ text: 'Start with the output. Work backward.', change: 'output ' + v.output, say: 'Undo the last box first.' });
         var inv = { '×': '÷', '+': '−', '−': '+' };
         for (var i = v.rules.length - 1; i >= 0; i--) {
           var rl = v.rules[i];
@@ -1686,7 +1686,7 @@
   demo('multdiv_orderops', 'G5, 4 + 3 × 5', 'G5', 0, { e: '4 + 3 × 5', s: [['3 × 5', 15], ['4 + 15', 19]], kind: 'mix2' }, 'Grade 5 · Order of operations · You Do 1');
   demo('multdiv_machine', 'G5, input 3, × 5, + 4', 'G5', 1, { input: 3, rules: [['×', 5], ['+', 4]], output: 19, back: false }, 'Grade 5 · 2-step function machines · Exit ticket 1');
 
-  demo('multdiv_orderops', 'G5, three layers', 'G5', 4, { e: '{50 − [4 × (2 + 3)]} ÷ 3', s: [['2 + 3', 5], ['4 × 5', 20], ['50 − 20', 30], ['30 ÷ 3', 10]], kind: 'br4' }, 'Grade 5 · Evaluate expressions with brackets · You Do 5');
+  demo('multdiv_orderops', 'G5, three layers', 'G5', 4, { e: '{50 − [4 × (2 + 3)]} ÷ 3', s: [['2 + 3', 5], ['4 × 5', 20], ['50 − 20', 30], ['30 ÷ 3', 10]], kind: 'br4' }, 'Grade 5 · Evaluate expressions with parentheses · You Do 5');
   demo('multdiv_three', 'G3, 2 × 5 × 7', 'G3', 0, { f: [2, 5, 7], pic: false }, 'Grade 3 · Multiply three numbers · You Do 3');
   demo('multdiv_three', 'G3, 3 × 6 × 10', 'G3', 3, { f: [3, 6, 10], pic: false }, 'Grade 3 · Multiply three numbers · You Do 4');
   demo('multdiv_primefactors', 'G5, 30', 'G5', 1, { n: 30 }, 'Grade 5 · Primes to 100 · Exit ticket 2 (factor tree)');
@@ -1706,7 +1706,7 @@
     ['tray', 'trays', 'cookie', 'cookies'], ['basket', 'baskets', 'mango', 'mangoes'], ['jar', 'jars', 'candy', 'candies'],
     ['shelf', 'shelves', 'book', 'books'], ['crate', 'crates', 'melon', 'melons'], ['net', 'nets', 'ball', 'balls'],
     ['cup', 'cups', 'straw', 'straws'], ['row', 'rows', 'chair', 'chairs'], ['plate', 'plates', 'samosa', 'samosas'],
-    ['carton', 'cartons', 'egg', 'eggs'], ['case', 'cases', 'bottle', 'bottles'], ['tin', 'tins', 'crayon', 'crayons'], ['bag', 'bags', 'marble', 'marbles']];
+    ['carton', 'cartons', 'egg', 'eggs'], ['case', 'cases', 'bottle', 'bottles'], ['can', 'cans', 'crayon', 'crayons'], ['bag', 'bags', 'marble', 'marbles']];
   var PLACE_AT = ['at the souq', 'at school', 'at the park', 'at the Corniche', 'at Katara', 'at the desert camp', 'at the market', 'at the club'];
   function inn(s) { return ['shelf', 'plate', 'tray'].indexOf(s[0]) >= 0 ? 'on' : 'in'; }   // on each shelf, in each box
   // every story starts with the name (the strand checker's rule); 2 frames per kind
@@ -2962,7 +2962,7 @@
   // lesson's signs in its choices ('+×−'). The choices come in a new order each time; exactly one is right.
   // Tiers (c): numbers 2 to 5; 2 to 9; 6 to 12.
   var WO_TIERS = [{ c: 0, lo: 2, hi: 5, simple: 1 }, { c: 1, lo: 2, hi: 9, simple: 1 }, { c: 2, lo: 6, hi: 12, simple: 1 }];
-  var WO_SET = [['bags', 'bag', 'candies'], ['boxes', 'box', 'pens'], ['plates', 'plate', 'dates'], ['packs', 'pack', 'stickers'], ['trays', 'tray', 'cookies'], ['jars', 'jar', 'sweets']];
+  var WO_SET = [['bags', 'bag', 'candies'], ['boxes', 'box', 'pens'], ['plates', 'plate', 'dates'], ['packs', 'pack', 'stickers'], ['trays', 'tray', 'cookies'], ['jars', 'jar', 'candies']];
   function woPair(r, t, need) {
     for (var i = 0; i < 400; i++) {
       var a = ri(r, t.lo, t.hi), b = ri(r, t.lo, t.hi);
@@ -3364,7 +3364,7 @@
     buy: [['notebook', 'notebooks'], ['pen', 'pens'], ['ruler', 'rulers'], ['book', 'books']], school: [['printer', 'printers'], ['laptop', 'laptops'], ['desk', 'desks'], ['camera', 'cameras']],
     raise: [['children', 'raise', 'How much do they raise altogether?'], ['classes', 'collect', 'How much do they collect altogether?']],
     buy2: [['tickets', 'drinks'], ['books', 'pens'], ['shirts', 'caps']], balls: [['football', 'footballs'], ['chair', 'chairs'], ['tablet', 'tablets']], laptops: [['laptop', 'laptops'], ['printer', 'printers'], ['table', 'tables']],
-    car: [['car park', 'spaces', 'cars are parked', 'Find the number of empty spaces.', 'Empty spaces']], cinema: [['cinema', 'seats', 'people sit down', 'Find the number of empty seats.', 'Empty seats']],
+    car: [['parking lot', 'spaces', 'cars are parked', 'Find the number of empty spaces.', 'Empty spaces']], cinema: [['movie theater', 'seats', 'people sit down', 'Find the number of empty seats.', 'Empty seats']],
     packets: [['packets', 'stickers'], ['boxes', 'pens'], ['bags', 'marbles']], combos: [['bands', 'clips'], ['shirts', 'caps'], ['cones', 'flavors']],
     pencils: [['Pencils', 'sets', 'children', 'The teacher', 'Are there enough pencils?']], juice: [['juice', 'bottle', 'liters']],
     cakes: [['cakes', 'box']], balloons: [['Balloons', 'packs', 'pack', 'balloons']]
@@ -4025,7 +4025,7 @@
     cm: { k: 100, big: 'm', small: 'cm', thing: 'A rope', ask: 'length', verb: 'is', adj: 'long' },
     g: { k: 1000, big: 'kg', small: 'g', thing: 'A bag of rice', ask: 'mass', verb: 'has a mass of', adj: '' },
     m: { k: 1000, big: 'km', small: 'm', thing: 'A road', ask: 'length', verb: 'is', adj: 'long' },
-    mL: { k: 1000, big: 'L', small: 'mL', thing: 'A jug of juice', ask: 'capacity', verb: 'holds', adj: '' }
+    mL: { k: 1000, big: 'L', small: 'mL', thing: 'A pitcher of juice', ask: 'capacity', verb: 'holds', adj: '' }
   };
   D.multdiv_convert = {
     label: 'Change the units (× or ÷ 10, 100, 1,000)', grades: ['G3', 'G4'],
@@ -4133,7 +4133,7 @@
   // 10,000s).
   var MN_TIERS = [{ c: 0, simple: 1 }, { c: 1, simple: 1 }, { c: 2, simple: 1 }];
   D.multdiv_mental = {
-    label: 'Mental + and − (partition, round and adjust, same difference)', grades: ['G5'],
+    label: 'Mental + and − (break apart, round and adjust, same difference)', grades: ['G5'],
     defaults: { G5: 1 },
     tiers: function () { return MN_TIERS; },
     pick: function (r, t, P) {
@@ -4178,7 +4178,7 @@
         mistake = fmt(a - b + v.k) + ' = changed only one number.';
       } else if (f === 'part') {
         var ta = a - a % 10, tb = b - b % 10, oa = a % 10, ob = b % 10;
-        prompt = 'Partition to add.'; frame = fmt(a) + ' + ' + fmt(b) + '\n' + fmt(ta) + ' + ' + fmt(tb) + ' = []\n' + oa + ' + ' + ob + ' = []\n' + fmt(a) + ' + ' + fmt(b) + ' = []';
+        prompt = 'Break apart to add.'; frame = fmt(a) + ' + ' + fmt(b) + '\n' + fmt(ta) + ' + ' + fmt(tb) + ' = []\n' + oa + ' + ' + ob + ' = []\n' + fmt(a) + ' + ' + fmt(b) + ' = []';
         ans = [fmt(ta + tb), String(oa + ob), fmt(a + b)];
         steps = [{ text: 'Add the tens.', change: fmt(ta) + ' + ' + fmt(tb) + ' = ' + fmt(ta + tb), say: 'Tens first.' },
           { text: 'Add the ones.', change: oa + ' + ' + ob + ' = ' + (oa + ob), say: 'Then the ones.' },
@@ -4328,7 +4328,7 @@
   demo('multdiv_remq', 'G5, 263 ÷ 3 = 86 r 5', 'G5', 1, { name: 'Saad', n: 263, d: 3, q: 87, rr: 2 }, 'Grade 5 · Short division · You Do 7', { form: 'fix', c: 1 });
   demo('multdiv_convert', 'G4, 13 m in cm', 'G4', 1, { key: 'cm', n: 13 }, 'Grade 4 · Multiply by 10, 100 and 1,000 · You Do 6', { dir: 'mul', fr: 'eq', c: 1 });
   demo('multdiv_multiples', 'G5, multiples of 13', 'G5', 4, { m: 13 }, 'Grade 5 · Introduction to long division · Check 1', { form: 'seq', c: 4 });
-  demo('multdiv_mental', 'G5, partition 25 + 48', 'G5', 1, { a: 25, b: 48 }, 'Grade 5 · Mental calculations and estimation · You Do 0', { form: 'part', c: 1 });
+  demo('multdiv_mental', 'G5, break apart 25 + 48', 'G5', 1, { a: 25, b: 48 }, 'Grade 5 · Mental calculations and estimation · You Do 0', { form: 'part', c: 1 });
   demo('multdiv_usefactors', 'G5, 16 × 6 = 8 × 2 × 6', 'G5', 1, { a: 16, p: 8, q: 2, b: 6 }, 'Grade 5 · Solve problems with multiplication · We Do 0', { form: 'split', c: 1 });
   demo('multdiv_tenstory', 'G3, 7 tickets at QR 30', 'G3', 1, { n: 7, k: 30, name: 'Ali' }, 'Grade 3 · Related facts · We Do 3', { ctx: 'ticket', c: 1 });
   demo('multdiv_adjprice', 'G5, 3 laptops at QR 1,999', 'G5', 1, { R: 2000, k: 3, set: 0 }, 'Grade 5 · Solve problems with multiplication · You Do 6', { form: 'price', c: 1 });

@@ -65,7 +65,7 @@
   const num2 = t => { const m = String(t).replace(/−/g, '-').match(/-?\d[\d,]*(?:\.\d+)?(?: \d+\/\d+)?|\d+\/\d+/); if (!m) return null; const p = m[0].replace(/,/g, '').split(' '); const f = x => { const q = x.split('/'); return q[1] ? q[0] / q[1] : +x; }; return p.reduce((a, x) => a + f(x), 0); };
   // the rule a group's name says, or null (then only the set-up's answers can tell)
   function ruleOf(name, Q) {
-    const g = lc(name).replace(/\bcuboid/g, 'rectangular prism').replace(/^an? /, ''), N = num2(g), W = comma(N == null ? 0 : N); let m;
+    const g = lc(name).replace(/\b(?:cuboid|rectangular prism)/g, 'rectangular prism').replace(/^an? /, ''), N = num2(g), W = comma(N == null ? 0 : N); let m;
     if (/^(even|odd)$/.test(g)) { const p = g === 'even' ? 0 : 1; return { ask: 'Look at the ones digit. Even ends in 0, 2, 4, 6, 8.', key: 'ones', t: c => ends(c) == null ? null : ends(c) % 2 === p, why: c => `ends in ${ends(c)}` }; }
     if ((m = g.match(/^(?:multiple of|divides by|divisible by) (\d+)(?: and (\d+))?$/))) { const A = [+m[1]].concat(m[2] ? [+m[2]] : []); return { ask: A.length > 1 ? `Is it in the ${A[0]}s and in the ${A[1]}s?` : A[0] === 10 ? 'Does it end in 0?' : A[0] === 5 ? 'Does it end in 0 or 5?' : `Can we make it with groups of ${A[0]}, 0 left over?`, key: [5, 10].includes(A[0]) && A.length < 2 ? 'ones' : '',
       t: c => Number.isInteger(c.n) ? A.every(k => c.n % k === 0) : null, why: c => { const k = A.find(q => c.n % q) || A[0]; return A.length < 2 && k === 10 || A.length < 2 && k === 5 ? `ends in ${ends(c)}` : A.length > 1 && !(c.n % A[0]) && !(c.n % A[1]) ? `in the ${A[0]}s and in the ${A[1]}s` : c.n % k ? `${k} × ${Math.floor(c.n / k)} = ${k * Math.floor(c.n / k)}, ${c.n % k} left over` : `${k} × ${c.n / k} = ${comma(c.n)}`; } }; }
@@ -128,7 +128,7 @@
   // boxes only the set-up's own answers can fill: still the question to ask
   const kb = (y, n) => Object.assign(Object.fromEntries(y.split(' ').map(k => [k, 1])), Object.fromEntries(n.split(' ').map(k => [k, 0]))), FLY = kb('bird bee duck plane butterfly', 'cow dog cat fish car horse sheep'), FRUIT = kb('apple banana pear orange strawberry melon', 'car ball pencil book spoon cup teddy'), HUE = { acorn: 'brown', stick: 'brown', 'pine cone': 'brown', stone: 'gray' }, ANIM = kb('cow sheep cat dog bird duck fish horse bee butterfly rabbit', 'car ball cup spoon book pencil truck house'), LUNCH = kb('sandwich apple drink banana', 'ball pencil car book teddy sock');
   const INFO = [[/^(heavy|light)$|^heavier than/, 'Is it hard to lift?'], [/^(kilograms|grams)$/, 'Kilograms are for heavy things. Grams are for light things.'], [/^(centimeters|cm|meters|m|km)$/, 'Is it short, long or very long?'], [/^(long|short)er than 1 m$/, 'Think of a meter stick. Is it longer?'], [/1 l$/, 'Think of a big water bottle. It holds about 1 liter.'],
-    [/^part of /, 'Is it in $? Then it is a part.'], [/^holds (more|less)$/, 'Which one can we put more in?'], [/^(big|small) bear$/, 'Big things are for the big bear. Small things are for the small bear.'], [/^(metric|imperial)$/, 'Metric: meters, grams, liters. Imperial: feet, inches, pounds, ounces.'],
+    [/^part of /, 'Is it in $? Then it is a part.'], [/^holds (more|less)$/, 'Which one can we put more in?'], [/^(big|small) bear$/, 'Big things are for the big bear. Small things are for the small bear.'], [/^(metric|(?:imperial|customary))$/, 'Metric: meters, grams, liters. Customary: feet, inches, pounds, ounces.'],
     [/^fruit/, 'Is it a fruit?'], [/^can fly/, 'Can it fly?'], [/exchange|^both$/, 'Look at the ones, then at the tens. Can we take away?'], [/^(small|long|tall|big) box$|fits in the box|^too big/, 'Try each one. Which box does it fit?'], [/^(full|empty|water inside)$/, 'Is there water in it? How high?'], [/^factor of/, 'Which numbers divide it with 0 left over?']];
   function cnt(c, w) { if (w === 'sides' || w === 'corners') return c.s2 && c.s2 !== 'star' ? S2[c.s2][0] : null; const s = S3[c.s3]; return !s ? null : w === 'faces' ? (s.c ? null : s.f) : c.s3 === 'cone' ? 0 : s.v; }
   const NEG = /^(not\b|no pair|does not|do not|no curved|we do not|other |odd one out|different|expression|none|neither)/;
@@ -233,7 +233,7 @@
      Two things to weigh: they go on a balance first, the low side is heavier. No plan when a card's box is not certain, when the
      cards are not the problem's, or when the answer on the slide does not agree. */
   const SM = window.AwsajSM, KC = ['o', 'g', 'p', 'y'], KF = { o: ['#ffd8b5', '#e07a1f'], g: ['#cdeedb', '#1e8a4c'], p: ['#e6d9fb', '#7b4fd1'], y: ['#fff3c4', '#d4a514'] }, BLUE = '#1857b8', INK = '#1d2733';
-  const gName = g => String(g).replace(/^not can /, 'cannot ').replace(/\bcuboid(s?)\b/gi, 'rectangular prism$1');
+  const gName = g => String(g).replace(/^not can /, 'cannot ').replace(/\b(?:cuboid|rectangular prism)(s?)\b/gi, 'rectangular prism$1');
   const span = (k, t) => `<span class="dm-${KC[k]}">${TK.util.esc(t)}</span>`;
   const and = L => L.length < 2 ? L.join('') : L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1];
   if (!document.getElementById('tk-css-sorter')) { const e = document.createElement('style'); e.id = 'tk-css-sorter';
@@ -243,7 +243,7 @@
       // a narrow panel: the step's words take the full width, the buttons go in the row under them (as on the last step)
       ['sorter', 'matchline', 'patternmaker', 'ruletable', 'functionmachine', 'sortcircles', 'actionpattern', 'ordercards'].concat(MINE).map(k => { const q = `.wyt.narrow.dmstack[data-tool="${k}"] .wy-dm:has(.dm-card:not(.tr-card))`; return `${q} .dm-card { grid-column: 1 / -1; grid-row: 1; } ${q} .dm-nav { grid-column: 1; grid-row: 2; justify-self: start; } ${q} .dm-play { grid-column: 2; grid-row: 2; }`; }).join(' '); document.head.appendChild(e); }
   let KIN = [];
-  const NOUN = /^(cube|sphere|cylinder|cone|rectangular prism|pyramid|triangle|square|circle|rectangle|pentagon|hexagon|quadrilateral|polygon|coin|note|apple|car|ball|pear|dog|cat|star|leaf|cuboid|prime|square number|cube number|formula|expression|unit fraction|non-unit fraction)$/;
+  const NOUN = /^(cube|sphere|cylinder|cone|rectangular prism|pyramid|triangle|square|circle|rectangle|pentagon|hexagon|quadrilateral|polygon|coin|note|apple|car|ball|pear|dog|cat|star|leaf|(?:cuboid|rectangular prism)|prime|square number|cube number|formula|expression|unit fraction|non-unit fraction)$/;
   function pred(g0) {
     let g = gName(g0).replace(/ \((?!has).*\)$/, ''); if (!/\d (L|m)$/.test(g)) g = lc(g).replace(/\b([23])d\b/, '$1D'); g = g.replace(/^(.*than )-(\d)/, '$1−$2'); const b = one(g);
     if (/^not (?!an? (part|pair)|the same)/.test(g) && b !== 'not lunch set') { const p = pred(g.slice(4)), w = p.split(' ')[0]; return w === 'is' ? 'is not' + p.slice(2) : w === 'has' ? 'does not have' + p.slice(3) : 'does not ' + p.replace(/^goes/, 'go').replace(/^(\w+?)s\b/, '$1'); }
@@ -332,7 +332,7 @@
     /* sort the cards one after another, then what the problem asks */
     const uniq = new Set(C.map(c => c.t)).size; let fin = null; const T = pick();
     function pick() {
-      const cQ = Q.replace(/\bcuboid/g, 'rectangular prism').replace(/\bleaves\b/g, 'leaf'), nA = near.replace(/\bcuboid/g, 'rectangular prism'), nameIn = (t, c) => c.n != null && !c.f ? new RegExp('(^|[^-\\d.,]|[^\\d][.,])' + String(c.n).replace('.', '\\.') + '(?!\\d|\\.\\d)').test(t.replace(/−/g, '-').replace(/,(?=\d{3})/g, '')) : has(t, c.t) || !c.adj && has(t, c.base || c.t), pos = G.map((g, k) => ({ k, b: one(lc(g).replace(/ \(.*\)$/, '').replace(/^an? /, '')) }));
+      const cQ = Q.replace(/\b(?:cuboid|rectangular prism)/g, 'rectangular prism').replace(/\bleaves\b/g, 'leaf'), nA = near.replace(/\b(?:cuboid|rectangular prism)/g, 'rectangular prism'), nameIn = (t, c) => c.n != null && !c.f ? new RegExp('(^|[^-\\d.,]|[^\\d][.,])' + String(c.n).replace('.', '\\.') + '(?!\\d|\\.\\d)').test(t.replace(/−/g, '-').replace(/,(?=\d{3})/g, '')) : has(t, c.t) || !c.adj && has(t, c.base || c.t), pos = G.map((g, k) => ({ k, b: one(lc(g).replace(/ \(.*\)$/, '').replace(/^an? /, '')) }));
       let L = pos.filter(p => p.k !== B.neg && inG(p.k).length && has(cQ, p.b)); if (L.length > 1) L = L.filter(p => !L.some(o => o !== p && o.b.includes(p.b)));
       const by = G.map((_, k) => k).filter(k => { const M = inG(k), O = idx.filter(i => at[i] !== k); return M.length && M.every(i => nameIn(nA, C[i])) && !O.some(i => nameIn(I.exact ? A.replace(/\(.*?\)|\. .*/g, '') : A, C[i])); });
       if (!L.length) L = pos.filter(p => /^(even|odd) v/.test(p.b) && has(cQ, p.b.slice(0, 4).trim()) || p.b === 'solid' && /can you hold/.test(cQ) || /^(bigg|small)er$/.test(p.b) && has(cQ, p.b.slice(0, 3) === 'big' ? 'big' : 'small') || p.b.length < 6 && has(cQ, p.b === 'big' ? 'bigger' : p.b + 'er'));
@@ -354,7 +354,7 @@
     } else if (/is (it|this) a (lunch )?set/.test(Q0) && B.neg >= 0) {
       const X = inG(B.neg), ok = !X.length; if (ok === /^no|not a set/.test(near)) return null; fin = { say: `${X.length ? `The ${names(X).join(' and the ')} ${X.length > 1 ? 'do' : 'does'} not belong. It is ${a('not a set')}.` : `They all belong. It is ${a('a set')}.`}`, res: ok ? 'A set' : 'Not a set', ring: X, eq: ['Is it a set?', ok ? 'Yes' : 'No'], echo: ok ? 'They all <b>belong</b>.' : 'Take out what does <b>not</b> belong.' };
     } else if (/odd one out|not an apple|different color|is not (a|an) /.test(Q)) {
-      const k = cnt0.indexOf(1); if (k < 0 || n < 3 || cnt0.filter(x => x === 1).length > 1) return null; const i = inG(k)[0]; if (I.exact && !has(near.replace(/cuboid/g, 'rectangular prism'), C[i].base || C[i].t) && !has(near, C[i].t)) return null;
+      const k = cnt0.indexOf(1); if (k < 0 || n < 3 || cnt0.filter(x => x === 1).length > 1) return null; const i = inG(k)[0]; if (I.exact && !has(near.replace(/(?:cuboid|rectangular prism)/g, 'rectangular prism'), C[i].base || C[i].t) && !has(near, C[i].t)) return null;
       fin = { say: `Only 1 card is ${/^(odd|not)/.test(lc(G[k])) ? 'different' : 'in ' + span(k, G[k])}: the ${a(nm(C[i]))}.`, res: `Odd one out: ${nm(C[i])}`, ring: [i], eq: ['Odd one out', nm(C[i])], echo: `The <b>${nm(C[i])}</b> is different.` };
     } else if (/true or false|true false|yes ?or ?no|yes ?no|is \w+ (right|correct)|always|\b(is|are|can|could) .*\?.*yes/.test(Q)) {
       // a claim about one card or every card: say it only when the boxes prove it
@@ -463,7 +463,7 @@
     init(cfg) {
       const rule = RULES[cfg.sort] ? cfg.sort : (!Array.isArray(cfg.groups) || !cfg.groups.length ? 'ones' : null);
       const groups = Array.isArray(cfg.groups) && cfg.groups.length ? cfg.groups.slice(0, 4).map(String) : RULES[rule][0].slice();
-      const items = (Array.isArray(cfg.items) && cfg.items.length ? cfg.items : [15, 20, 35, 40, 52, 65, 70, 83]).slice(0, 16).map(x => String(x).replace(/\bcuboid\b/gi, 'rectangular prism'));
+      const items = (Array.isArray(cfg.items) && cfg.items.length ? cfg.items : [15, 20, 35, 40, 52, 65, 70, 83]).slice(0, 16).map(x => String(x).replace(/\b(?:cuboid|rectangular prism)\b/gi, 'rectangular prism'));
       const s = { items, groups, answers: Array.isArray(cfg.answers) ? cfg.answers : null };
       if (!rule) s.answers = boxesOf(s, '').at;
       return { items, groups: groups.map(gName), rule, answers: rule ? null : s.answers, where: items.map(() => -1), rev: { n: true } };
