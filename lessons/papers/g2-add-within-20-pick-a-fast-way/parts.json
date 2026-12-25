@@ -3,11 +3,29 @@
  "lesson": "g2-add-within-20-pick-a-fast-way",
  "parts": [
   {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g2-add-within-20-pick-a-fast-way/warmup-core.json",
+    "support": "lessons/papers/g2-add-within-20-pick-a-fast-way/warmup-support.json"
+   }
+  },
+  {
    "key": "exit",
    "name": "Exit ticket",
    "slides": 3,
    "levels": {
     "core": "lessons/papers/g2-add-within-20-pick-a-fast-way/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g2-add-within-20-pick-a-fast-way/homework-core.json",
+    "support": "lessons/papers/g2-add-within-20-pick-a-fast-way/homework-support.json"
    }
   }
  ]

@@ -1581,8 +1581,8 @@
     "W32",
     "W34"
    ],
-   "steps": 19,
-   "built": 17,
+   "steps": 23,
+   "built": 21,
    "step_titles": [
     "Bonds to 10",
     "Add by counting on within 10",
@@ -1596,13 +1596,17 @@
     "Add to the next 10",
     "Add across a 10",
     "Subtract across 10",
+    "Find the missing number within 20",
     "10 more, 10 less",
     "Add and subtract 10s",
     "Add two 2-digit numbers (not across a 10)",
     "Add two 2-digit numbers (across a 10)",
     "Mixed addition and subtraction",
     "Compare number sentences",
-    "Missing number problems"
+    "Missing number problems",
+    "Word problems: join and take away",
+    "Word problems: put together and take apart",
+    "Word problems: how many more, how many fewer"
    ],
    "ccss_grade": [
     "1.NBT.B.2",
@@ -2424,11 +2428,15 @@
    "other_weeks": [
     "W28"
    ],
-   "steps": 22,
-   "built": 21,
+   "steps": 26,
+   "built": 23,
    "step_titles": [
     "Subtract two 2-digit numbers (across a 10)",
     "Apply number bonds within 10",
+    "Find and make number bonds to 20",
+    "Near doubles",
+    "Add within 20: pick a fast way",
+    "Subtract within 20: think of the add fact",
     "Add and subtract 1s",
     "Add and subtract 10s",
     "Add and subtract 100s",
@@ -2458,6 +2466,7 @@
     "2.OA.B.2"
    ],
    "ccss_other": [
+    "1.OA.C.6",
     "3.NBT.A.2"
    ],
    "pacing_unit": "Number & Operations in Base Ten (W01-W10)",
