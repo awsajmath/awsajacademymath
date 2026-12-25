@@ -11,7 +11,7 @@
 //   node lessons/_kit/handoff/team/tests/probsteps2_test.js PORT [screenshot dir]
 // Serve the repo root first: python3 -m http.server PORT
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
-const { chromium } = require(PW);
+const { chromium } = require('./long_steps');
 const path = require('path');
 // layout C (Tim, 6 Dec): in A+ the pens left the bottom bar for the pen rail; this presses the bar's button where it has one,
 // else the same pen's own button (it toggles the same way)

@@ -1,0 +1,4072 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 2 = ?",
+  "steps": [
+   "Start at 8.",
+   "Count on 2: 9, 10.",
+   "So 8 + 2 = 10."
+  ],
+  "why": "8 and 2 fill the ten frame.",
+  "say": [
+   "8 and 2 make 10.",
+   "8 + 2 = 10."
+  ],
+  "answer": "8 + 2 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: 7 tens and 4 ones.",
+  "steps": [
+   "7 tens is 70.",
+   "Count on 4 ones.",
+   "So 7 tens and 4 ones is 74."
+  ],
+  "why": "We write the tens first, then the ones.",
+  "say": [
+   "7 tens is 70.",
+   "7 tens and 4 ones is 74."
+  ],
+  "answer": "7 tens and 4 ones is 74."
+ },
+ "warm-2": {
+  "goal": "We find: the number after 45.",
+  "steps": [
+   "The numbers go up by 5.",
+   "Start at 45. Jump 5 more.",
+   "So 50 comes next."
+  ],
+  "why": "We add 5 each time.",
+  "say": [
+   "Count in 5s.",
+   "45, 50."
+  ],
+  "answer": "50 comes next.",
+  "pic": {
+   "fp": "1kcdl5d",
+   "first": true,
+   "see": [
+    [
+     "How many more each time?",
+     {
+      "k": "line",
+      "lo": 30,
+      "hi": 45,
+      "step": 5,
+      "lab": 5,
+      "jumps": [
+       [
+        35,
+        40,
+        "+5"
+       ],
+       [
+        40,
+        45,
+        "+5"
+       ]
+      ],
+      "ring": [
+       35,
+       40,
+       45
+      ]
+     }
+    ],
+    [
+     "Start at 45. Jump 5 more. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 30,
+      "hi": 55,
+      "step": 5,
+      "lab": 5,
+      "jumps": [
+       [
+        45,
+        50,
+        "+5"
+       ]
+      ],
+      "ring": [
+       35,
+       40,
+       45
+      ],
+      "ask": [
+       50
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   {
+    "k": "eq",
+    "rows": [
+     "35, 40, 45, 50"
+    ]
+   }
+  ]
+ },
+ "warm-3": {
+  "goal": "We decide: <, > or = for 63 and 36.",
+  "steps": [
+   "63 has 6 tens. 36 has 3 tens.",
+   "6 tens is more than 3 tens.",
+   "So 63 > 36."
+  ],
+  "why": "The number with more tens is greater.",
+  "say": [
+   "Compare the tens first.",
+   "63 is greater than 36."
+  ],
+  "answer": "63 > 36."
+ },
+ "pre-0": {
+  "goal": "We find: the missing part of 7.",
+  "steps": [
+   "The whole is 7. One part is 2.",
+   "Start at 2. Count on to 7.",
+   "So the missing part is 5. 2 + 5 = 7."
+  ],
+  "why": "2 and 5 make 7.",
+  "say": [
+   "2 and 5 make 7.",
+   "The missing part is 5."
+  ],
+  "answer": "2 + 5 = 7. The missing part is 5."
+ },
+ "pre-1": {
+  "goal": "We find: 10 + 6 = ?",
+  "steps": [
+   "Start at 10.",
+   "Count on 6: 11, 12, 13, 14, 15, 16.",
+   "So 10 + 6 = 16."
+  ],
+  "why": "10 and 6 ones make 16.",
+  "say": [
+   "10 and 6 is 16."
+  ],
+  "answer": "10 + 6 = 16."
+ },
+ "pre-2": {
+  "goal": "We find: 7 + 7 = ?",
+  "steps": [
+   "7 + 7 is a double.",
+   "7 and 3 make 10. 4 more.",
+   "So 7 + 7 = 14."
+  ],
+  "why": "Both parts are the same.",
+  "say": [
+   "Double 7 is 14."
+  ],
+  "answer": "7 + 7 = 14."
+ },
+ "ido-0": {
+  "goal": "We find: 9 + 5 = ?",
+  "answer": "9 + 5 = 14.",
+  "steps": [
+   "9 is close to 10. 9 needs 1 more.",
+   "5 is 1 and 4. 9 + 1 = 10.",
+   "10 and 4 more.",
+   "So 9 + 5 = 14."
+  ],
+  "why": "We only moved counters, so the total is the same. 10 and 4 is easy to see.",
+  "say": [
+   "9 and 1 make 10.",
+   "5 is 1 and 4.",
+   "10 and 4 is 14."
+  ],
+  "pic": {
+   "fp": "1bap98s",
+   "first": true,
+   "make": [
+    [
+     "Put 9 red counters on a ten frame. Put 5 yellow counters on the next frame.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         5,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Fill the first frame. How many yellow counters do you move?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         5,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Now the first frame is full. 10 and how many more?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         1,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         4,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at 9. How many more to make 10?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         5,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Break 5 into 1 and the rest.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "tf",
+          9,
+          1,
+          {
+           "c2": "y"
+          }
+         ],
+         [
+          "tf",
+          0,
+          4,
+          {
+           "c2": "y"
+          }
+         ],
+         {
+          "gap": 50
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pw",
+         "5",
+         [
+          "1",
+          "?"
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Jump to 10. Then jump 4 more. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 15,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        "+1"
+       ],
+       [
+        10,
+        14,
+        "+4"
+       ]
+      ],
+      "ring": [
+       9
+      ],
+      "ask": [
+       14
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "row",
+       [
+        "tf",
+        9,
+        1,
+        {
+         "c2": "y"
+        }
+       ],
+       [
+        "tf",
+        0,
+        4,
+        {
+         "c2": "y"
+        }
+       ],
+       {
+        "gap": 50
+       }
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + 4 = 14"
+     ]
+    }
+   ]
+  ]
+ },
+ "ido-1": {
+  "goal": "We find: 6 + 7 = ?",
+  "answer": "6 + 7 = 13.",
+  "steps": [
+   "6 and 7 are 1 apart. 6 + 6 can help.",
+   "Double 6: 6 + 6 = 12.",
+   "Count on 1 from 12.",
+   "So 6 + 7 = 13."
+  ],
+  "why": "7 is 1 more than 6, so the total is 1 more than double 6.",
+  "say": [
+   "Double 6 is 12.",
+   "1 more is 13.",
+   "6 + 7 = 13."
+  ],
+  "pic": {
+   "fp": "1xxaxrp",
+   "first": true,
+   "make": [
+    [
+     "Make 2 rows of 6 counters. This is double 6.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           6,
+           "r"
+          ]
+         ],
+         {}
+        ],
+        [
+         "cu",
+         [
+          [
+           6,
+           "y"
+          ]
+         ],
+         {}
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Double 6 is 12. Put 1 more counter. It is green.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           6,
+           "r"
+          ]
+         ],
+         {}
+        ],
+        [
+         "cu",
+         [
+          [
+           6,
+           "y"
+          ],
+          [
+           1,
+           "g"
+          ]
+         ],
+         {}
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Start at 12. Count on 1. How many in all?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           6,
+           "r"
+          ]
+         ],
+         {}
+        ],
+        [
+         "cu",
+         [
+          [
+           6,
+           "y"
+          ],
+          [
+           1,
+           "g"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ]
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the 2 numbers. How far apart are they?",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Find the double. 6 + 6 = ?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "col",
+         [
+          "cu",
+          [
+           [
+            6,
+            "r"
+           ]
+          ],
+          {}
+         ],
+         [
+          "cu",
+          [
+           [
+            6,
+            "y"
+           ]
+          ],
+          {}
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 + 6 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "Double 6 is 12. Count on 1. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 9,
+      "hi": 15,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        12,
+        13,
+        "+1"
+       ]
+      ],
+      "ring": [
+       12
+      ],
+      "ask": [
+       13
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "col",
+       [
+        "cu",
+        [
+         [
+          6,
+          "r"
+         ]
+        ],
+        {}
+       ],
+       [
+        "cu",
+        [
+         [
+          6,
+          "y"
+         ],
+         [
+          1,
+          "g"
+         ]
+        ],
+        {}
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + 7 = 13"
+     ]
+    }
+   ]
+  ]
+ },
+ "ido-2": {
+  "goal": "We find: 2 + 9 = ?",
+  "answer": "2 + 9 = 11.",
+  "steps": [
+   "2 is small. Start at the bigger number, 9.",
+   "Count on 2 from 9.",
+   "So 2 + 9 = 11."
+  ],
+  "why": "We can add in any order. 2 small jumps are faster than 9 jumps.",
+  "say": [
+   "Start at 9.",
+   "Count on 2.",
+   "2 + 9 = 11."
+  ],
+  "pic": {
+   "fp": "19oqx8v",
+   "first": true,
+   "make": [
+    [
+     "Put 9 red counters on a ten frame. This is the bigger number.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        9,
+        0
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 2 yellow counters, 1 at a time. Start at 9. Where do we stop?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         1,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         1,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Which number is bigger, 2 or 9? Start there.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 10,
+      "step": 1,
+      "lab": 1,
+      "ring": [
+       9
+      ]
+     }
+    ],
+    [
+     "Count on 2, 1 jump at a time. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 12,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        "1"
+       ],
+       [
+        10,
+        11,
+        "2"
+       ]
+      ],
+      "ring": [
+       9
+      ],
+      "ask": [
+       11
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   [
+    {
+     "k": "line",
+     "lo": 8,
+     "hi": 12,
+     "step": 1,
+     "lab": 1,
+     "jumps": [
+      [
+       9,
+       10,
+       "1"
+      ],
+      [
+       10,
+       11,
+       "2"
+      ]
+     ],
+     "ring": [
+      9,
+      11
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 + 9 = 11"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-0": {
+  "goal": "We find: 8 + 5 = ?",
+  "answer": "8 + 5 = 13.",
+  "steps": [
+   "8 is close to 10. 8 needs 2 more.",
+   "5 is 2 and 3. 8 + 2 = 10.",
+   "10 and 3 more.",
+   "So 8 + 5 = 13."
+  ],
+  "why": "We only moved counters, so the total is the same. 10 and 3 is easy to see.",
+  "say": [
+   "8 and 2 make 10.",
+   "5 is 2 and 3.",
+   "10 and 3 is 13."
+  ],
+  "pic": {
+   "fp": "1eghxec",
+   "first": true,
+   "make": [
+    [
+     "Put 8 red counters on a ten frame. Put 5 yellow counters on the next frame.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         8,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         5,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Fill the first frame. How many yellow counters do you move?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         8,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         5,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Now the first frame is full. 10 and how many more?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         8,
+         2,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         3,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at 8. How many more to make 10?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         8,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         5,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Break 5 into 2 and the rest.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "tf",
+          8,
+          2,
+          {
+           "c2": "y"
+          }
+         ],
+         [
+          "tf",
+          0,
+          3,
+          {
+           "c2": "y"
+          }
+         ],
+         {
+          "gap": 50
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pw",
+         "5",
+         [
+          "2",
+          "?"
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Jump to 10. Then jump 3 more. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 14,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        8,
+        10,
+        "+2"
+       ],
+       [
+        10,
+        13,
+        "+3"
+       ]
+      ],
+      "ring": [
+       8
+      ],
+      "ask": [
+       13
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "row",
+       [
+        "tf",
+        8,
+        2,
+        {
+         "c2": "y"
+        }
+       ],
+       [
+        "tf",
+        0,
+        3,
+        {
+         "c2": "y"
+        }
+       ],
+       {
+        "gap": 50
+       }
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + 3 = 13"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 8 + 7 = ?",
+  "answer": "8 + 7 = 15.",
+  "steps": [
+   "7 and 8 are 1 apart. 7 + 7 can help.",
+   "Double 7: 7 + 7 = 14.",
+   "Count on 1 from 14.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "8 is 1 more than 7, so the total is 1 more than double 7.",
+  "say": [
+   "Double 7 is 14.",
+   "1 more is 15.",
+   "8 + 7 = 15."
+  ],
+  "pic": {
+   "fp": "k86di2",
+   "first": true,
+   "make": [
+    [
+     "Make 2 rows of 7 counters. This is double 7.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           7,
+           "r"
+          ]
+         ],
+         {}
+        ],
+        [
+         "cu",
+         [
+          [
+           7,
+           "y"
+          ]
+         ],
+         {}
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Double 7 is 14. Put 1 more counter. It is green.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           7,
+           "r"
+          ]
+         ],
+         {}
+        ],
+        [
+         "cu",
+         [
+          [
+           7,
+           "y"
+          ],
+          [
+           1,
+           "g"
+          ]
+         ],
+         {}
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Start at 14. Count on 1. How many in all?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           7,
+           "r"
+          ]
+         ],
+         {}
+        ],
+        [
+         "cu",
+         [
+          [
+           7,
+           "y"
+          ],
+          [
+           1,
+           "g"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ]
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the 2 numbers. How far apart are they?",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Find the double. 7 + 7 = ?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "col",
+         [
+          "cu",
+          [
+           [
+            7,
+            "r"
+           ]
+          ],
+          {}
+         ],
+         [
+          "cu",
+          [
+           [
+            7,
+            "y"
+           ]
+          ],
+          {}
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 + 7 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "Double 7 is 14. Count on 1. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 11,
+      "hi": 17,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        14,
+        15,
+        "+1"
+       ]
+      ],
+      "ring": [
+       14
+      ],
+      "ask": [
+       15
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "col",
+       [
+        "cu",
+        [
+         [
+          7,
+          "r"
+         ]
+        ],
+        {}
+       ],
+       [
+        "cu",
+        [
+         [
+          7,
+          "y"
+         ],
+         [
+          1,
+          "g"
+         ]
+        ],
+        {}
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 + 7 = 15"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: 9 + 7 = ?",
+  "answer": "9 + 7 = 16.",
+  "steps": [
+   "9 is close to 10. 9 needs 1 more.",
+   "7 is 1 and 6. 9 + 1 = 10.",
+   "10 and 6 more.",
+   "So 9 + 7 = 16."
+  ],
+  "why": "We only moved counters, so the total is the same. 10 and 6 is easy to see.",
+  "say": [
+   "9 and 1 make 10.",
+   "7 is 1 and 6.",
+   "10 and 6 is 16."
+  ],
+  "pic": {
+   "fp": "93rh1",
+   "first": true,
+   "make": [
+    [
+     "Put 9 red counters on a ten frame. Put 7 yellow counters on the next frame.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         7,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Fill the first frame. How many yellow counters do you move?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         7,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Now the first frame is full. 10 and how many more?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         1,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         6,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at 9. How many more to make 10?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         7,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Break 7 into 1 and the rest.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "tf",
+          9,
+          1,
+          {
+           "c2": "y"
+          }
+         ],
+         [
+          "tf",
+          0,
+          6,
+          {
+           "c2": "y"
+          }
+         ],
+         {
+          "gap": 50
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pw",
+         "7",
+         [
+          "1",
+          "?"
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Jump to 10. Then jump 6 more. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 17,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        "+1"
+       ],
+       [
+        10,
+        16,
+        "+6"
+       ]
+      ],
+      "ring": [
+       9
+      ],
+      "ask": [
+       16
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "row",
+       [
+        "tf",
+        9,
+        1,
+        {
+         "c2": "y"
+        }
+       ],
+       [
+        "tf",
+        0,
+        6,
+        {
+         "c2": "y"
+        }
+       ],
+       {
+        "gap": 50
+       }
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + 6 = 16"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We decide: is Omar right?",
+  "steps": [
+   "8 + 2 = 10. Omar used 2 of the 6.",
+   "6 is 2 and 4, so 4 are left.",
+   "Add only the 4 that are left: 10 + 4.",
+   "So circle False. 8 + 6 = 14."
+  ],
+  "why": "Omar added all of the 6 again. 2 were used already.",
+  "say": [
+   "8 and 2 make 10.",
+   "4 are left.",
+   "10 + 4 = 14."
+  ],
+  "answer": "False. 8 + 6 = 14.",
+  "pic": {
+   "fp": "1pt3wgf",
+   "first": true,
+   "make": [
+    [
+     "Put 8 red counters on a ten frame. Put 6 yellow counters on the next frame.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         8,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         6,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Fill the first frame. How many yellow counters do you move?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         8,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         6,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Now the first frame is full. 10 and how many more?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         8,
+         2,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         4,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at 8. How many more to make 10?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         8,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         6,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Break 6 into 2 and the rest.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "tf",
+          8,
+          2,
+          {
+           "c2": "y"
+          }
+         ],
+         [
+          "tf",
+          0,
+          4,
+          {
+           "c2": "y"
+          }
+         ],
+         {
+          "gap": 50
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pw",
+         "6",
+         [
+          "2",
+          "?"
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Jump to 10. Then jump 4 more. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 15,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        8,
+        10,
+        "+2"
+       ],
+       [
+        10,
+        14,
+        "+4"
+       ]
+      ],
+      "ring": [
+       8
+      ],
+      "ask": [
+       14
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "row",
+       [
+        "tf",
+        8,
+        2,
+        {
+         "c2": "y"
+        }
+       ],
+       [
+        "tf",
+        0,
+        4,
+        {
+         "c2": "y"
+        }
+       ],
+       {
+        "gap": 50
+       }
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + 4 = 14"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: 9 + 4 = ?",
+  "answer": "9 + 4 = 13.",
+  "steps": [
+   "9 is close to 10. 9 needs 1 more.",
+   "4 is 1 and 3. 9 + 1 = 10.",
+   "10 and 3 more.",
+   "So 9 + 4 = 13."
+  ],
+  "why": "We only moved counters, so the total is the same. 10 and 3 is easy to see.",
+  "say": [
+   "9 and 1 make 10.",
+   "4 is 1 and 3.",
+   "10 and 3 is 13."
+  ],
+  "pic": {
+   "fp": "10mpiel",
+   "first": true,
+   "make": [
+    [
+     "Put 9 red counters on a ten frame. Put 4 yellow counters on the next frame.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         4,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Fill the first frame. How many yellow counters do you move?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         4,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Now the first frame is full. 10 and how many more?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         1,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         3,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at 9. How many more to make 10?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         4,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Break 4 into 1 and the rest.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "tf",
+          9,
+          1,
+          {
+           "c2": "y"
+          }
+         ],
+         [
+          "tf",
+          0,
+          3,
+          {
+           "c2": "y"
+          }
+         ],
+         {
+          "gap": 50
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pw",
+         "4",
+         [
+          "1",
+          "?"
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Jump to 10. Then jump 3 more. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 14,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        "+1"
+       ],
+       [
+        10,
+        13,
+        "+3"
+       ]
+      ],
+      "ring": [
+       9
+      ],
+      "ask": [
+       13
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "row",
+       [
+        "tf",
+        9,
+        1,
+        {
+         "c2": "y"
+        }
+       ],
+       [
+        "tf",
+        0,
+        3,
+        {
+         "c2": "y"
+        }
+       ],
+       {
+        "gap": 50
+       }
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + 3 = 13"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: 5 + 6 = ?",
+  "answer": "5 + 6 = 11.",
+  "steps": [
+   "5 and 6 are 1 apart. 5 + 5 can help.",
+   "Double 5: 5 + 5 = 10.",
+   "Count on 1 from 10.",
+   "So 5 + 6 = 11."
+  ],
+  "why": "6 is 1 more than 5, so the total is 1 more than double 5.",
+  "say": [
+   "Double 5 is 10.",
+   "1 more is 11.",
+   "5 + 6 = 11."
+  ],
+  "pic": {
+   "fp": "54gus2",
+   "first": true,
+   "make": [
+    [
+     "Make 2 rows of 5 counters. This is double 5.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           5,
+           "r"
+          ]
+         ],
+         {}
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ]
+         ],
+         {}
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Double 5 is 10. Put 1 more counter. It is green.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           5,
+           "r"
+          ]
+         ],
+         {}
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ],
+          [
+           1,
+           "g"
+          ]
+         ],
+         {}
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Start at 10. Count on 1. How many in all?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           5,
+           "r"
+          ]
+         ],
+         {}
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ],
+          [
+           1,
+           "g"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ]
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the 2 numbers. How far apart are they?",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Find the double. 5 + 5 = ?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "col",
+         [
+          "cu",
+          [
+           [
+            5,
+            "r"
+           ]
+          ],
+          {}
+         ],
+         [
+          "cu",
+          [
+           [
+            5,
+            "y"
+           ]
+          ],
+          {}
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 + 5 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "Double 5 is 10. Count on 1. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 13,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        10,
+        11,
+        "+1"
+       ]
+      ],
+      "ring": [
+       10
+      ],
+      "ask": [
+       11
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "col",
+       [
+        "cu",
+        [
+         [
+          5,
+          "r"
+         ]
+        ],
+        {}
+       ],
+       [
+        "cu",
+        [
+         [
+          5,
+          "y"
+         ],
+         [
+          1,
+          "g"
+         ]
+        ],
+        {}
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 6 = 11"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: 3 + 9 = ?",
+  "answer": "3 + 9 = 12.",
+  "steps": [
+   "3 is small. Start at the bigger number, 9.",
+   "Count on 3 from 9.",
+   "So 3 + 9 = 12."
+  ],
+  "why": "We can add in any order. 3 small jumps are faster than 9 jumps.",
+  "say": [
+   "Start at 9.",
+   "Count on 3.",
+   "3 + 9 = 12."
+  ],
+  "pic": {
+   "fp": "93rbl",
+   "first": true,
+   "make": [
+    [
+     "Put 9 red counters on a ten frame. This is the bigger number.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        9,
+        0
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 3 yellow counters, 1 at a time. Start at 9. Where do we stop?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         1,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         2,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Which number is bigger, 3 or 9? Start there.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 10,
+      "step": 1,
+      "lab": 1,
+      "ring": [
+       9
+      ]
+     }
+    ],
+    [
+     "Count on 3, 1 jump at a time. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 13,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        "1"
+       ],
+       [
+        10,
+        11,
+        "2"
+       ],
+       [
+        11,
+        12,
+        "3"
+       ]
+      ],
+      "ring": [
+       9
+      ],
+      "ask": [
+       12
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   [
+    {
+     "k": "line",
+     "lo": 8,
+     "hi": 13,
+     "step": 1,
+     "lab": 1,
+     "jumps": [
+      [
+       9,
+       10,
+       "1"
+      ],
+      [
+       10,
+       11,
+       "2"
+      ],
+      [
+       11,
+       12,
+       "3"
+      ]
+     ],
+     "ring": [
+      9,
+      12
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + 9 = 12"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: 2 near doubles.",
+  "steps": [
+   "Pick a number. We pick 4.",
+   "Write the next number: 5.",
+   "Double 4 is 8. Count on 1.",
+   "So one near double is 4 + 5 = 9. Another is 8 + 9 = 17."
+  ],
+  "why": "The 2 numbers are 1 apart, so a double helps.",
+  "say": [
+   "4 and 5 are 1 apart.",
+   "Double 4 is 8.",
+   "1 more is 9."
+  ],
+  "answer": "One way: 4 + 5 = 9 and 8 + 9 = 17.",
+  "pic": {
+   "fp": "3eu0rd",
+   "first": true,
+   "make": [
+    [
+     "Make 2 rows that are the same. You pick how many.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           4,
+           "r"
+          ]
+         ],
+         {}
+        ],
+        [
+         "cu",
+         [
+          [
+           4,
+           "y"
+          ]
+         ],
+         {}
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 1 more in 1 row. Now it is a near double.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           4,
+           "r"
+          ]
+         ],
+         {}
+        ],
+        [
+         "cu",
+         [
+          [
+           4,
+           "y"
+          ],
+          [
+           1,
+           "g"
+          ]
+         ],
+         {}
+        ]
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Pick a number. We pick 4. What number comes next?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 10,
+      "step": 1,
+      "lab": 1,
+      "ring": [
+       4
+      ]
+     }
+    ],
+    [
+     "4 and 5 are 1 apart. Which double helps?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           4,
+           "r"
+          ]
+         ],
+         {}
+        ],
+        [
+         "cu",
+         [
+          [
+           4,
+           "y"
+          ],
+          [
+           1,
+           "g"
+          ]
+         ],
+         {}
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Double 4 is 8. Count on 1. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 5,
+      "hi": 11,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        8,
+        9,
+        "+1"
+       ]
+      ],
+      "ring": [
+       8
+      ],
+      "ask": [
+       9
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   {
+    "k": "eq",
+    "rows": [
+     "4 + 5 = 9",
+     "8 + 9 = 17"
+    ]
+   }
+  ]
+ },
+ "youdo-4": {
+  "goal": "We find: 8 + 3 = ?",
+  "answer": "8 + 3 = 11.",
+  "steps": [
+   "8 is close to 10. 8 needs 2 more.",
+   "3 is 2 and 1. 8 + 2 = 10.",
+   "10 and 1 more.",
+   "So 8 + 3 = 11."
+  ],
+  "why": "We only moved counters, so the total is the same. 10 and 1 is easy to see.",
+  "say": [
+   "8 and 2 make 10.",
+   "3 is 2 and 1.",
+   "10 and 1 is 11."
+  ],
+  "pic": {
+   "fp": "t4ifpy",
+   "first": true,
+   "make": [
+    [
+     "Put 8 red counters on a ten frame. Put 3 yellow counters on the next frame.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         8,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         3,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Fill the first frame. How many yellow counters do you move?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         8,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         3,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Now the first frame is full. 10 and how many more?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         8,
+         2,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         1,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at 8. How many more to make 10?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         8,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         3,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Break 3 into 2 and the rest.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "tf",
+          8,
+          2,
+          {
+           "c2": "y"
+          }
+         ],
+         [
+          "tf",
+          0,
+          1,
+          {
+           "c2": "y"
+          }
+         ],
+         {
+          "gap": 50
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pw",
+         "3",
+         [
+          "2",
+          "?"
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Jump to 10. Then jump 1 more. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 12,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        8,
+        10,
+        "+2"
+       ],
+       [
+        10,
+        11,
+        "+1"
+       ]
+      ],
+      "ring": [
+       8
+      ],
+      "ask": [
+       11
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "row",
+       [
+        "tf",
+        8,
+        2,
+        {
+         "c2": "y"
+        }
+       ],
+       [
+        "tf",
+        0,
+        1,
+        {
+         "c2": "y"
+        }
+       ],
+       {
+        "gap": 50
+       }
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + 1 = 11"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-5": {
+  "goal": "We find: 2 + 7 = ?",
+  "answer": "2 + 7 = 9.",
+  "steps": [
+   "2 is small. Start at the bigger number, 7.",
+   "Count on 2 from 7.",
+   "So 2 + 7 = 9."
+  ],
+  "why": "We can add in any order. 2 small jumps are faster than 7 jumps.",
+  "say": [
+   "Start at 7.",
+   "Count on 2.",
+   "2 + 7 = 9."
+  ],
+  "pic": {
+   "fp": "1dfi3ha",
+   "first": true,
+   "make": [
+    [
+     "Put 7 red counters on a ten frame. This is the bigger number.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        7,
+        0
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 2 yellow counters, 1 at a time. Start at 7. Where do we stop?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        7,
+        2,
+        {
+         "c2": "y"
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Which number is bigger, 2 or 7? Start there.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 10,
+      "step": 1,
+      "lab": 1,
+      "ring": [
+       7
+      ]
+     }
+    ],
+    [
+     "Count on 2, 1 jump at a time. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 6,
+      "hi": 10,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        7,
+        8,
+        "1"
+       ],
+       [
+        8,
+        9,
+        "2"
+       ]
+      ],
+      "ring": [
+       7
+      ],
+      "ask": [
+       9
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   [
+    {
+     "k": "line",
+     "lo": 6,
+     "hi": 10,
+     "step": 1,
+     "lab": 1,
+     "jumps": [
+      [
+       7,
+       8,
+       "1"
+      ],
+      [
+       8,
+       9,
+       "2"
+      ]
+     ],
+     "ring": [
+      7,
+      9
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 + 7 = 9"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-6": {
+  "goal": "We find: 5 + 8 = ?",
+  "answer": "5 + 8 = 13.",
+  "steps": [
+   "8 is close to 10. 8 needs 2 more.",
+   "5 is 2 and 3. 8 + 2 = 10.",
+   "10 and 3 more.",
+   "So 5 + 8 = 13."
+  ],
+  "why": "We only moved counters, so the total is the same. 10 and 3 is easy to see.",
+  "say": [
+   "8 and 2 make 10.",
+   "5 is 2 and 3.",
+   "10 and 3 is 13."
+  ],
+  "pic": {
+   "fp": "93rde",
+   "first": true,
+   "make": [
+    [
+     "Put 8 red counters on a ten frame. Put 5 yellow counters on the next frame.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         8,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         5,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Fill the first frame. How many yellow counters do you move?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         8,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         5,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Now the first frame is full. 10 and how many more?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         8,
+         2,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         3,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at 8. How many more to make 10?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         8,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         5,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Break 5 into 2 and the rest.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "tf",
+          8,
+          2,
+          {
+           "c2": "y"
+          }
+         ],
+         [
+          "tf",
+          0,
+          3,
+          {
+           "c2": "y"
+          }
+         ],
+         {
+          "gap": 50
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pw",
+         "5",
+         [
+          "2",
+          "?"
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Jump to 10. Then jump 3 more. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 14,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        8,
+        10,
+        "+2"
+       ],
+       [
+        10,
+        13,
+        "+3"
+       ]
+      ],
+      "ring": [
+       8
+      ],
+      "ask": [
+       13
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "row",
+       [
+        "tf",
+        8,
+        2,
+        {
+         "c2": "y"
+        }
+       ],
+       [
+        "tf",
+        0,
+        3,
+        {
+         "c2": "y"
+        }
+       ],
+       {
+        "gap": 50
+       }
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + 3 = 13"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-7": {
+  "goal": "We decide: which facts are fast with make 10?",
+  "steps": [
+   "Look for a number close to 10.",
+   "9 needs 1 more. 8 needs 2 more.",
+   "5 + 5 is a double. 2 + 3 is too small to reach 10.",
+   "So circle 9 + 3 and 8 + 4."
+  ],
+  "why": "Make 10 is fast when a number needs only 1 or 2 more.",
+  "say": [
+   "9 is close to 10.",
+   "8 is close to 10."
+  ],
+  "answer": "9 + 3 and 8 + 4.",
+  "pic": {
+   "fp": "8idr5m",
+   "first": true,
+   "see": [
+    [
+     "Which numbers are close to 10?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 10,
+      "step": 1,
+      "lab": 1,
+      "ring": [
+       8,
+       9
+      ]
+     }
+    ],
+    [
+     "Look at 9 + 3. Can we fill the first frame fast?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         3,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at 8 + 4. Can we fill the first frame fast?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         8,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         4,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   {
+    "k": "gk",
+    "p": [
+     [
+      "opt",
+      [
+       [
+        "9 + 3",
+        "now"
+       ],
+       [
+        "5 + 5",
+        "dim"
+       ],
+       [
+        "8 + 4",
+        "now"
+       ],
+       [
+        "2 + 3",
+        "dim"
+       ]
+      ],
+      {
+       "per": 4
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 facts with a 9.",
+  "steps": [
+   "9 needs 1 to make 10.",
+   "Pick a number. We pick 8. 8 is 1 and 7.",
+   "9 + 1 = 10. Then 7 more.",
+   "So one fact is 9 + 8 = 17. Another is 9 + 2 = 11."
+  ],
+  "why": "9 takes 1 from the other number, so the answer is 10 and the rest.",
+  "say": [
+   "9 and 1 make 10.",
+   "8 is 1 and 7.",
+   "10 and 7 is 17."
+  ],
+  "answer": "One way: 9 + 8 = 17 and 9 + 2 = 11.",
+  "pic": {
+   "fp": "p1otvk",
+   "first": true,
+   "make": [
+    [
+     "Put 9 red counters on a ten frame. How many more fill it?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        9,
+        0
+       ]
+      ]
+     }
+    ],
+    [
+     "Pick a number for the next frame. We pick 8.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         8,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Move 1 to fill the first frame. 10 and how many?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         1,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         7,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "9 needs how many to make 10?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        9,
+        0
+       ]
+      ]
+     }
+    ],
+    [
+     "We pick 8. Break 8 into 1 and the rest.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pw",
+        "8",
+        [
+         "1",
+         "?"
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump to 10. Then jump 7 more. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 18,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        "+1"
+       ],
+       [
+        10,
+        17,
+        "+7"
+       ]
+      ],
+      "ring": [
+       9
+      ],
+      "ask": [
+       17
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   {
+    "k": "eq",
+    "rows": [
+     "9 + 8 = 17",
+     "9 + 2 = 11"
+    ]
+   }
+  ]
+ },
+ "exit-0": {
+  "goal": "We find: 9 + 6 = ?",
+  "answer": "9 + 6 = 15.",
+  "steps": [
+   "9 is close to 10. 9 needs 1 more.",
+   "6 is 1 and 5. 9 + 1 = 10.",
+   "10 and 5 more.",
+   "So 9 + 6 = 15."
+  ],
+  "why": "We only moved counters, so the total is the same. 10 and 5 is easy to see.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "pic": {
+   "fp": "1lyp02z",
+   "first": true,
+   "make": [
+    [
+     "Put 9 red counters on a ten frame. Put 6 yellow counters on the next frame.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         6,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Fill the first frame. How many yellow counters do you move?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         6,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Now the first frame is full. 10 and how many more?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         1,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         5,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at 9. How many more to make 10?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "tf",
+         9,
+         0,
+         {
+          "c2": "y"
+         }
+        ],
+        [
+         "tf",
+         0,
+         6,
+         {
+          "c2": "y"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Break 6 into 1 and the rest.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "tf",
+          9,
+          1,
+          {
+           "c2": "y"
+          }
+         ],
+         [
+          "tf",
+          0,
+          5,
+          {
+           "c2": "y"
+          }
+         ],
+         {
+          "gap": 50
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pw",
+         "6",
+         [
+          "1",
+          "?"
+         ]
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Jump to 10. Then jump 5 more. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 16,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        "+1"
+       ],
+       [
+        10,
+        15,
+        "+5"
+       ]
+      ],
+      "ring": [
+       9
+      ],
+      "ask": [
+       15
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "row",
+       [
+        "tf",
+        9,
+        1,
+        {
+         "c2": "y"
+        }
+       ],
+       [
+        "tf",
+        0,
+        5,
+        {
+         "c2": "y"
+        }
+       ],
+       {
+        "gap": 50
+       }
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + 5 = 15"
+     ]
+    }
+   ]
+  ]
+ },
+ "exit-1": {
+  "goal": "We find: 8 + 9 = ?",
+  "answer": "8 + 9 = 17.",
+  "steps": [
+   "8 and 9 are 1 apart. 8 + 8 can help.",
+   "Double 8: 8 + 8 = 16.",
+   "Count on 1 from 16.",
+   "So 8 + 9 = 17."
+  ],
+  "why": "9 is 1 more than 8, so the total is 1 more than double 8.",
+  "say": [
+   "Double 8 is 16.",
+   "1 more is 17.",
+   "8 + 9 = 17."
+  ],
+  "pic": {
+   "fp": "1lgqzt1",
+   "first": true,
+   "make": [
+    [
+     "Make 2 rows of 8 counters. This is double 8.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           8,
+           "r"
+          ]
+         ],
+         {}
+        ],
+        [
+         "cu",
+         [
+          [
+           8,
+           "y"
+          ]
+         ],
+         {}
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Double 8 is 16. Put 1 more counter. It is green.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           8,
+           "r"
+          ]
+         ],
+         {}
+        ],
+        [
+         "cu",
+         [
+          [
+           8,
+           "y"
+          ],
+          [
+           1,
+           "g"
+          ]
+         ],
+         {}
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Start at 16. Count on 1. How many in all?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           8,
+           "r"
+          ]
+         ],
+         {}
+        ],
+        [
+         "cu",
+         [
+          [
+           8,
+           "y"
+          ],
+          [
+           1,
+           "g"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ]
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the 2 numbers. How far apart are they?",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Find the double. 8 + 8 = ?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "col",
+         [
+          "cu",
+          [
+           [
+            8,
+            "r"
+           ]
+          ],
+          {}
+         ],
+         [
+          "cu",
+          [
+           [
+            8,
+            "y"
+           ]
+          ],
+          {}
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 + 8 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "Double 8 is 16. Count on 1. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 13,
+      "hi": 19,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        16,
+        17,
+        "+1"
+       ]
+      ],
+      "ring": [
+       16
+      ],
+      "ask": [
+       17
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "col",
+       [
+        "cu",
+        [
+         [
+          8,
+          "r"
+         ]
+        ],
+        {}
+       ],
+       [
+        "cu",
+        [
+         [
+          8,
+          "y"
+         ],
+         [
+          1,
+          "g"
+         ]
+        ],
+        {}
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 + 9 = 17"
+     ]
+    }
+   ]
+  ]
+ }
+}

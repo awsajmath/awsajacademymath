@@ -68,7 +68,7 @@
     const g = normG(grade), e = ((D && D.exams) || []).find(x => normG(x.grade) === g && String(x.domain).toUpperCase() === String(dom || '').toUpperCase());
     if (!e) return null;
     const f = e.files || {};
-    return { name: e.name, slug: e.slug, pre: sRel(f.pre), preKey: sRel(f.pre_key), post: sRel(f.post), postKey: sRel(f.post_key), ccss: e.standards_covered || e.standards_taught || [], minutes: e.minutes || 0, items: e.items || 0, preWeek: e.pre_week, postWeek: e.post_week };
+    return { name: e.name, slug: e.slug, pre: sRel(f.pre), preKey: sRel(f.pre_key), post: sRel(f.post), postKey: sRel(f.post_key), explain: f.explain ? { A: sRel(f.explain.pre), AKey: sRel(f.explain.pre_key), B: sRel(f.explain.post), BKey: sRel(f.explain.post_key), ask: f.explain.ask || [] } : null, ccss: e.standards_covered || e.standards_taught || [], minutes: e.minutes || 0, items: e.items || 0, preWeek: e.pre_week, postWeek: e.post_week };
   }
   // the placement check of a strand: {A, AKey, B, BKey}
   const placement = (T, slug) => pick(strandTest(T, slug));
@@ -344,6 +344,8 @@
       `<span class="ab3-x">${f[1] ? `<button type="button" class="ab3-xb" data-print-pdf="${esc(url(f[1]))}" title="Print the paper without leaving the page">Print</button>` : ''}` +
       `${ks ? `<a class="ab3-xb ab3-ks" href="${esc(url(ks))}" target="_blank" rel="noreferrer" title="Go over the key one question at a time (Show answer, step by step)">Key on the board</a>` : ''}</span>`;
   }
+  // the two forms of a domain test for block3. Its explain page opens from the Challenge button (home/challenge.js), not here (Tim, 25 Dec)
+  function examForms(e) { return e && (e.pre || e.post) ? [['Version A', e.pre, e.preKey], ['Version B', e.post, e.postKey]] : []; }
   function block3(forms, attrs) {
     forms = (forms || []).filter(f => f && f[1]);
     if (!forms.length) return `<div class="ab3"${attrs || ''}><span class="ab3-sw"></span><span class="as-none">not built yet</span></div>`;
@@ -360,5 +362,5 @@
   });
 
   window.AwsajAssess = { load, weeklyQuiz, pathQuizzes, domainExam, placement, stepChecks, ccssOf, strandTest, unitIds, unitTests, rungTests, siteUnits, links, gname, WHEN,
-    pick, url, strip, unitAbout, NAMES, chip, namesKey, block3, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
+    pick, url, strip, unitAbout, NAMES, chip, namesKey, block3, examForms, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
 })();

@@ -1,0 +1,71 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Word problems: how many more, how many fewer",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Word_problems_how_many_more_how_many_fewer-exit-1",
+   "n": 1,
+   "prompt": "Ali has 13 marbles. Maryam has 6 marbles. Find how many more marbles Ali has than Maryam.",
+   "kind": "number",
+   "answer_line": "? = ___",
+   "read_aloud": "Say: \"Ali has 13 marbles. Maryam has 6 marbles. Find how many more marbles Ali has than Maryam.\" Point to the picture.",
+   "ccss": "1.OA.A.1",
+   "source_lesson": {
+    "title": "Word problems: how many more, how many fewer",
+    "url": "lessons/g1-word-problems-how-many-more-how-many-fewer/",
+    "problem": "Exit 1"
+   },
+   "answer": "13 − 6 = 7 more marbles",
+   "answer_full": "13 − 6 = 7 more marbles",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 456 126\" width=\"456\" height=\"126\"><text x=\"4\" y=\"36.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"20\">Maryam</text><rect x=\"90.0\" y=\"4\" width=\"166.2\" height=\"50\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"173.1\" y=\"37.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"4\" y=\"102.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"20\">Ali</text><rect x=\"90.0\" y=\"70\" width=\"360.0\" height=\"50\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"270.0\" y=\"103.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">13</text><rect x=\"256.2\" y=\"4\" width=\"193.8\" height=\"50\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"353.1\" y=\"37.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg>",
+   "work": "<p class=\"frame\">? = <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find how many more marbles Ali has than Maryam.",
+    "say": "“Who has more? Which bar is longer?”",
+    "ell": "Teach “more” and “fewer” with 2 towers. Frame: “Ali has 7 more marbles than Maryam.”",
+    "tier2": "Read it aloud. Allow cubes. No prompting."
+   }
+  },
+  {
+   "id": "G1_Word_problems_how_many_more_how_many_fewer-exit-2",
+   "n": 2,
+   "prompt": "Dana has 8 beads. Omar has 4 more beads than Dana. Find how many beads Omar has.",
+   "kind": "text",
+   "answer_line": "? = ___",
+   "read_aloud": "Say: \"Dana has 8 beads. Omar has 4 more beads than Dana. Find how many beads Omar has.\" Point to the picture.",
+   "ccss": "1.OA.A.1",
+   "source_lesson": {
+    "title": "Word problems: how many more, how many fewer",
+    "url": "lessons/g1-word-problems-how-many-more-how-many-fewer/",
+    "problem": "Exit 2"
+   },
+   "answer": "8 + 4 = 12 beads",
+   "answer_full": "8 + 4 = 12 beads",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 126\" width=\"450\" height=\"126\"><text x=\"4\" y=\"36.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"20\">Dana</text><rect x=\"84.0\" y=\"4\" width=\"240.0\" height=\"50\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"204.0\" y=\"37.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">8</text><text x=\"4\" y=\"102.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"20\">Omar</text><rect x=\"84.0\" y=\"70\" width=\"360.0\" height=\"50\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"264.0\" y=\"103.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"324.0\" y=\"4\" width=\"120.0\" height=\"50\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"384.0\" y=\"37.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text></svg>",
+   "work": "<p class=\"frame\">? = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find how many beads Omar has.",
+    "say": "“Who has more? Which bar is longer?”",
+    "ell": "Teach “more” and “fewer” with 2 towers. Frame: “Omar has 12 beads.”",
+    "tier2": "Read it aloud. Allow cubes. No prompting."
+   }
+  }
+ ]
+}

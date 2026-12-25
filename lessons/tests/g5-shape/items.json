@@ -39,6 +39,15 @@
      "tested": true
     },
     {
+     "id": "G4_Draw_line_graphs",
+     "title": "Draw line graphs",
+     "week": "W25",
+     "codes": [
+      "5.G.A.2"
+     ],
+     "tested": true
+    },
+    {
      "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
      "title": "Classify two-dimensional figures in a hierarchy",
      "week": "W26",
@@ -51,7 +60,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 10,
     "findings": [
      {
       "level": "WARN",
@@ -79,6 +88,12 @@
      },
      {
       "level": "WARN",
+      "where": "G5.G.1 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Draw_line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.G.1 Standard post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Line_graphs as the lesson has it"
@@ -100,6 +115,12 @@
       "where": "G5.G.1 Standard post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Draw_line_graphs as the lesson has it"
      }
     ]
    },
@@ -109,7 +130,7 @@
      "paper": "g5-shape/standard-pre.pdf",
      "key": "g5-shape/standard-pre-key.pdf",
      "pages": 4,
-     "minutes": 4,
+     "minutes": 5,
      "items": [
       {
        "id": "G5_G_1-standard-pre-1",
@@ -277,17 +298,56 @@
        "mistakes": {
         "False": "thinks a rhombus is not a parallelogram because its sides slant"
        }
+      },
+      {
+       "id": "G5_G_1-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Plot the points. Join them with a ruler.",
+       "form_prompt": "Plot the points. Join them with a ruler. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "(1, 3); (2, 5); (3, 4); (4, 8)",
+       "accept": [
+        "(1, 3); (2, 5); (3, 4); (4, 8)",
+        "(1, 3), (2, 5), (3, 4), (4, 8)"
+       ],
+       "paper_answer": "(1, 3); (2, 5); (3, 4); (4, 8)",
+       "answer_full": "Points (1, 3), (2, 5), (3, 4), (4, 8) joined.",
+       "points": 1,
+       "help": "Say: \"Plot the points. Join them with a ruler.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Plot the points. Join them with a ruler.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Draw_line_graphs",
+        "title": "Draw line graphs",
+        "url": "/lessons/g4-draw-line-graphs/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "G"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 6,
-     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 11"
     },
     "post": {
      "name": "Version B",
      "paper": "g5-shape/standard-post.pdf",
      "key": "g5-shape/standard-post-key.pdf",
      "pages": 2,
-     "minutes": 4,
+     "minutes": 5,
      "items": [
       {
        "id": "G5_G_1-standard-post-1",
@@ -455,6 +515,50 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "multi": true
+      },
+      {
+       "id": "G5_G_1-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "The data is 4, 7, 9 and 12. Circle the best scale.",
+       "form_prompt": "The data is 4, 7, 9 and 12. Circle the best scale.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 1s",
+        "b) 10s",
+        "c) 100s"
+       ],
+       "answer": "a) 1s",
+       "accept": [
+        "a) 1s",
+        "a",
+        "1s"
+       ],
+       "paper_answer": "a) 1s",
+       "answer_full": "a) 1s",
+       "points": 1,
+       "help": "Say: \"The data is 4, 7, 9 and 12. Circle the best scale.\" Read the choices: \"a) 1s\", \"b) 10s\", \"c) 100s\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The data is 4, 7, 9 and 12. Circle the best scale.\" Read the choices: \"a) 1s\", \"b) 10s\", \"c) 100s\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 1s b) 10s c) 100s",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-5.png",
+       "source_lesson": {
+        "id": "G4_Draw_line_graphs",
+        "title": "Draw line graphs",
+        "url": "/lessons/g4-draw-line-graphs/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -465,6 +569,17 @@
    "lessons_per_week": 3,
    "test_week": "W26",
    "lessons": [
+    {
+     "id": "G4_Problem_solving_with_coordinates",
+     "title": "Problem solving with coordinates",
+     "week": "W23",
+     "codes": [
+      "5.G.A.2",
+      "4.G.A.1",
+      "5.G.A.1"
+     ],
+     "tested": true
+    },
     {
      "id": "G5_Line_graphs",
      "title": "Line graphs",
@@ -483,11 +598,20 @@
       "5.G.B.4"
      ],
      "tested": true
+    },
+    {
+     "id": "G4_Draw_line_graphs",
+     "title": "Draw line graphs",
+     "week": "W25",
+     "codes": [
+      "5.G.A.2"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -515,6 +639,18 @@
      },
      {
       "level": "WARN",
+      "where": "G5.G.1 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Problem_solving_with_coordinates as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Draw_line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.G.1 Priority post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Line_graphs as the lesson has it"
@@ -536,6 +672,18 @@
       "where": "G5.G.1 Priority post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Problem_solving_with_coordinates as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Draw_line_graphs as the lesson has it"
      }
     ]
    },
@@ -545,7 +693,7 @@
      "paper": "g5-shape/priority-pre.pdf",
      "key": "g5-shape/priority-pre-key.pdf",
      "pages": 4,
-     "minutes": 4,
+     "minutes": 6,
      "items": [
       {
        "id": "G5_G_1-priority-pre-1",
@@ -713,17 +861,95 @@
        "mistakes": {
         "False": "thinks a rhombus is not a parallelogram because its sides slant"
        }
+      },
+      {
+       "id": "G5_G_1-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "5.G.A.2",
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2 · 5.G.A.1",
+       "prompt": "A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.",
+       "form_prompt": "A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "(1, 5)",
+       "accept": [
+        "(1, 5)"
+       ],
+       "paper_answer": "(1, 5)",
+       "answer_full": "(1, 5)",
+       "points": 1,
+       "help": "Say: \"A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Problem_solving_with_coordinates",
+        "title": "Problem solving with coordinates",
+        "url": "/lessons/g4-problem-solving-with-coordinates/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "hstack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_G_1-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Plot the points. Join them with a ruler.",
+       "form_prompt": "Plot the points. Join them with a ruler. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "(1, 3); (2, 5); (3, 4); (4, 8)",
+       "accept": [
+        "(1, 3); (2, 5); (3, 4); (4, 8)",
+        "(1, 3), (2, 5), (3, 4), (4, 8)"
+       ],
+       "paper_answer": "(1, 3); (2, 5); (3, 4); (4, 8)",
+       "answer_full": "Points (1, 3), (2, 5), (3, 4), (4, 8) joined.",
+       "points": 1,
+       "help": "Say: \"Plot the points. Join them with a ruler.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Plot the points. Join them with a ruler.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Draw_line_graphs",
+        "title": "Draw line graphs",
+        "url": "/lessons/g4-draw-line-graphs/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "G"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 6,
-     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 12"
     },
     "post": {
      "name": "Version B",
      "paper": "g5-shape/priority-post.pdf",
      "key": "g5-shape/priority-post-key.pdf",
      "pages": 2,
-     "minutes": 4,
+     "minutes": 6,
      "items": [
       {
        "id": "G5_G_1-priority-post-1",
@@ -891,6 +1117,89 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "multi": true
+      },
+      {
+       "id": "G5_G_1-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "5.G.A.2",
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2 · 5.G.A.1",
+       "prompt": "A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.",
+       "form_prompt": "A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "(6, 6)",
+       "accept": [
+        "(6, 6)"
+       ],
+       "paper_answer": "(6, 6)",
+       "answer_full": "(6, 6)",
+       "points": 1,
+       "help": "Say: \"A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-5.png",
+       "source_lesson": {
+        "id": "G4_Problem_solving_with_coordinates",
+        "title": "Problem solving with coordinates",
+        "url": "/lessons/g4-problem-solving-with-coordinates/",
+        "week": "W23",
+        "problem": "Exit ticket 2",
+        "helper": "hstack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_G_1-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "The data is 4, 7, 9 and 12. Circle the best scale.",
+       "form_prompt": "The data is 4, 7, 9 and 12. Circle the best scale.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 1s",
+        "b) 10s",
+        "c) 100s"
+       ],
+       "answer": "a) 1s",
+       "accept": [
+        "a) 1s",
+        "a",
+        "1s"
+       ],
+       "paper_answer": "a) 1s",
+       "answer_full": "a) 1s",
+       "points": 1,
+       "help": "Say: \"The data is 4, 7, 9 and 12. Circle the best scale.\" Read the choices: \"a) 1s\", \"b) 10s\", \"c) 100s\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The data is 4, 7, 9 and 12. Circle the best scale.\" Read the choices: \"a) 1s\", \"b) 10s\", \"c) 100s\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 1s b) 10s c) 100s",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-6.png",
+       "source_lesson": {
+        "id": "G4_Draw_line_graphs",
+        "title": "Draw line graphs",
+        "url": "/lessons/g4-draw-line-graphs/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -1320,7 +1629,7 @@
      "level": "WARN",
      "where": "G5.G.1 Part 1 1",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of G2_Interpret_bar_charts as the lesson has it"
+     "msg": "no number to change: Exit ticket 2 of G2_Interpret_bar_charts as the lesson has it"
     },
     {
      "level": "WARN",
@@ -1363,22 +1672,23 @@
     ],
     "review": false,
     "ccss_label": "2.MD.D.10",
-    "prompt": "Find how many points Ali got.",
-    "form_prompt": "Find how many points Ali got. ___ points",
-    "form": "as on paper",
-    "kind": "number",
+    "prompt": "Find how many more points Saad got than Talal.",
+    "form_prompt": "Find how many more points Saad got than Talal. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
     "choices": [],
-    "answer": "45",
+    "answer": "70; 40; 30",
     "accept": [
-     "45"
+     "70; 40; 30",
+     "70, 40, 30"
     ],
-    "paper_answer": "45",
-    "answer_full": "45 (halfway between 40 and 50)",
+    "paper_answer": "70 − 40 = 30 more",
+    "answer_full": "70 − 40 = 30 more",
     "points": 1,
-    "help": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Find how many more points Saad got than Talal.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find how many more points Saad got than Talal.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "___ points",
+    "answer_line": null,
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g5-shape/img/G5_G_1-part1-G2-1.png",
@@ -1387,7 +1697,7 @@
      "title": "Interpret bar charts",
      "url": "/lessons/g2-interpret-bar-charts/",
      "week": "W00",
-     "problem": "Exit ticket 1",
+     "problem": "Exit ticket 2",
      "helper": "C6"
     },
     "how": "as in the lesson, no number to change",
