@@ -245,6 +245,7 @@
   "fill": ["17"]
  },
  "ido-1": {
+  "boxes": ["6", "4", "8"],
   "goal": "We find: the exact area of the triangle.",
   "steps": [
    "Whole squares: 6.",
@@ -533,6 +534,7 @@
   "note": "Many answers are possible. Check the count with the student."
  },
  "youdo-1": {
+  "boxes": ["3", "3", "4 1/2"],
   "goal": "We find: the exact area of the triangle.",
   "steps": [
    "Whole squares: 3.",

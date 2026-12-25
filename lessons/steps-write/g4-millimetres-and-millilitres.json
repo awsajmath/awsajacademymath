@@ -442,6 +442,7 @@
   "answer": "635 − 248 = 387."
  },
  "warm-2": {
+  "boxes": ["="],
   "goal": "We decide: <, > or = for 0.4 and 0.40.",
   "steps": [
    "0.4 is 4 tenths.",

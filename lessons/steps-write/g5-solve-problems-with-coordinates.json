@@ -270,6 +270,7 @@
   }
  },
  "youdo-7": {
+  "boxes": ["A", "−5", "−1"],
   "goal": "We find: why Mo is wrong, and we find D.",
   "steps": [
    "D is straight below A. D has the x-coordinate of A: −5.",

@@ -426,6 +426,7 @@
   }
  },
  "youdo-7": {
+  "boxes": ["3", "5", "B"],
   "goal": "We decide: which box is heavier?",
   "steps": [
    "A full turn on scale A is 4 kg. The arrow is at 3 kg.",

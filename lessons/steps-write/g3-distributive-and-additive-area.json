@@ -16,6 +16,7 @@
   "keep": [[{"k": "arr", "r": 2, "c": 4, "as": "sq", "top": "4", "side": "2"}, {"k": "eq", "rows": ["2 × 4 = ?"], "size": 36}], 0, [{"k": "arr", "r": 2, "c": 4, "as": "sq", "top": "4", "side": "2"}, {"k": "eq", "rows": ["2 × 4 = 8", "Area = 8 square units"], "size": 32}]]
  },
  "ido-0": {
+  "boxes": ["16", "12", "28"],
   "goal": "We find: the area of the shape.",
   "steps": [
    "The red line splits the shape into 2 rectangles, A and B.",
@@ -32,6 +33,7 @@
   "answer": "The area is 28 square units."
  },
  "ido-2": {
+  "boxes": ["12", "9", "21"],
   "goal": "We find: the area of the shape.",
   "steps": [
    "The red line splits the shape into 2 rectangles, A and B.",
@@ -48,6 +50,7 @@
   "answer": "The area is 21 square units."
  },
  "wedo-1": {
+  "boxes": ["10", "6", "16"],
   "goal": "We find: the area of the shape.",
   "steps": [
    "The red line splits the shape into 2 rectangles, A and B.",
@@ -80,6 +83,7 @@
   "answer": "The area is 29 square m."
  },
  "youdo-0": {
+  "boxes": ["12", "6", "18"],
   "goal": "We find: the area of the shape.",
   "steps": [
    "The red line splits the shape into 2 rectangles, A and B.",
@@ -96,6 +100,7 @@
   "answer": "The area is 18 square units."
  },
  "youdo-1": {
+  "boxes": ["8", "4", "12"],
   "goal": "We find: the area of the shape.",
   "steps": [
    "The red line splits the shape into 2 rectangles, A and B.",
@@ -164,6 +169,7 @@
   "keep": [{"k": "own"}, [{"k": "own", "marks": [["ring", 70, 46, 180, 60]], "h": 250}, {"k": "eq", "rows": ["6 × 2 = 12"], "size": 36}], [{"k": "own", "marks": [["ring", 70, 106, 120, 90]], "h": 250}, {"k": "eq", "rows": ["6 × 2 = 12", "4 × 3 = 12"], "size": 36}], [{"k": "own", "h": 250}, {"k": "gk", "p": [["eq", "12 + 12 = {b:24} square cm", 36]]}]]
  },
  "youdo-2": {
+  "boxes": ["10", "8", "18"],
   "goal": "We find: the area of the shape.",
   "steps": [
    "The red line splits the shape into 2 rectangles, A and B.",
@@ -241,6 +247,7 @@
   "answer": "6 × 3 = 18."
  },
  "ido-1": {
+  "boxes": ["15", "9", "24"],
   "goal": "We find: the area of 3 × 8. We split it into 3 × 5 and 3 × 3.",
   "steps": [
    "Split 8 into 5 and 3.",
@@ -258,6 +265,7 @@
   "answer": "A = 15, B = 9. 15 + 9 = 24 square units."
  },
  "wedo-0": {
+  "boxes": ["30", "24", "54"],
   "goal": "We find: 6 × 9 with the split.",
   "steps": [
    "Split 9 into 5 and 4.",
@@ -275,6 +283,7 @@
   "answer": "A = 30, B = 24. 30 + 24 = 54. So 6 × 9 = 54."
  },
  "youdo-4": {
+  "boxes": ["35", "21", "56"],
   "goal": "We find: 7 × 8 with the split.",
   "steps": [
    "Split 8 into 5 and 3.",
@@ -390,6 +399,7 @@
   }
  },
  "youdo-6": {
+  "boxes": ["15", "4", "19"],
   "goal": "We find: the area of the shape.",
   "steps": [
    "Draw a line to make 2 rectangles, A and B.",

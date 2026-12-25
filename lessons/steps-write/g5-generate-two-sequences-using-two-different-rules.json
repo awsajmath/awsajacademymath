@@ -490,6 +490,7 @@
   }
  },
  "exit-1": {
+  "boxes": ["2", "2"],
   "goal": "We find: how many times the Add 4 term each Add 8 term is.",
   "steps": [
    "Look at each column of the table: the Add 4 term and the Add 8 term.",

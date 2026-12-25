@@ -416,6 +416,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["6", "4", "10"],
   "goal": "We find: how many in all, and how many after they move.",
   "steps": [
    "Count each tray. How many?",

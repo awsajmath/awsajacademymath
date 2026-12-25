@@ -472,6 +472,7 @@
   }
  },
  "youdo-7": {
+  "boxes": ["first", "−2", "4"],
   "goal": "We find: why Mo is wrong, and where R is.",
   "steps": [
    "x is the across number. Write it before the up number.",

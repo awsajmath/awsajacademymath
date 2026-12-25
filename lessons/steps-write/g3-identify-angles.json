@@ -300,6 +300,7 @@
   }
  },
  "wedo-1": {
+  "boxes": ["a, d", "c", "b"],
   "goal": "We find: the right, acute and obtuse angles in the shape.",
   "steps": [
    "a and d fit the checker. They are right angles.",

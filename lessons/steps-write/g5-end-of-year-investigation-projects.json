@@ -588,6 +588,7 @@
   "fill": ["3/4"]
  },
  "exit-1": {
+  "boxes": ["1/4"],
   "goal": "We find: the fraction that chose red.",
   "steps": [
    "5 of the 20 students chose red. That is 5/20.",

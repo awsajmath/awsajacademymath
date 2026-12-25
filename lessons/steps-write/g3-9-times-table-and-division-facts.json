@@ -419,6 +419,7 @@
   "answer": "There are 44 eggs left."
  },
  "youdo-7": {
+  "boxes": ["50", "50", "45"],
   "goal": "We decide: why is Reem wrong about 9 × 5?",
   "steps": [
    "10 × 5 = 50.",

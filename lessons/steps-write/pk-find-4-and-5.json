@@ -270,6 +270,7 @@
   }
  },
  "wedo-3": {
+  "boxes": ["5", "pencils"],
   "goal": "We find: the number for \"There are __ pencils.\"",
   "steps": [
    "Look at the pencils.",

@@ -300,6 +300,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["6", "2", "8"],
   "goal": "We find: how many dots in all.",
   "steps": [
    "Look at the 2 groups of dots.",

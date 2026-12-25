@@ -433,6 +433,7 @@
   }
  },
  "youdo-3": {
+  "boxes": ["41", ">", "37"],
   "goal": "We find: how many are in A and B, and the symbol.",
   "steps": [
    "A: 4 bags of 10 and 1 one. That is 41.",
@@ -538,6 +539,7 @@
   }
  },
  "exit-0": {
+  "boxes": [">"],
   "goal": "We find: <, > or = for A and B.",
   "steps": [
    "A has 5 tens 3 ones. B has 4 tens 7 ones.",

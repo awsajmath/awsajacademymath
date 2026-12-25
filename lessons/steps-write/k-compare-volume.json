@@ -275,6 +275,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["more"],
   "goal": "We decide: does A have more or less water than B?",
   "steps": [
    "A is nearly full: close to the top.",

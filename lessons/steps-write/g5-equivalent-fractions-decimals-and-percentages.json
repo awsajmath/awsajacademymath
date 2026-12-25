@@ -61,6 +61,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "ido-1": {
+  "boxes": ["80", "0.8", "80"],
   "goal": "We find: 4 fifths as a decimal and a percent.",
   "steps": [
    "4/5 is 4 fifths.",
@@ -368,6 +369,7 @@
   "answer": "3/4 = 75/100 = 0.75 = 75%."
  },
  "youdo-7": {
+  "boxes": ["0.44", "11", "25"],
   "goal": "We find: 44% as a decimal and as a fraction in simplest form.",
   "steps": [
    "44% is 44 hundredths: 4 tenths and 4 hundredths.",

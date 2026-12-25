@@ -404,6 +404,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["6"],
   "goal": "We find: how many more than 10 is 16.",
   "steps": [
    "Look at the number. It is 16.",

@@ -98,6 +98,7 @@
   "fill": ["47"]
  },
  "wedo-1": {
+  "boxes": ["4", "45"],
   "goal": "We find: how many stars. ? groups of 10, ? in all.",
   "steps": [
    "Each loop is a group of 10.",
@@ -196,6 +197,7 @@
   "fill": ["42"]
  },
  "youdo-0": {
+  "boxes": ["2", "27"],
   "goal": "We find: how many straws.",
   "steps": [
    "Draw 1 rod for each bundle. Count in tens: 10, 20.",
@@ -212,6 +214,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["b10", 0, 2, 0, {"a": [0, 0, 7], "lab": "27"}]]}]
  },
  "youdo-1": {
+  "boxes": ["6", "61"],
   "goal": "We find: how many straws.",
   "steps": [
    "Draw 1 rod for each bundle. Count in tens: 10, 20, 30, 40, 50, 60.",
@@ -228,6 +231,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 0, 1], "lab": "61"}]]}]
  },
  "youdo-2": {
+  "boxes": ["5", "51"],
   "goal": "We find: how many stars.",
   "steps": [
    "Draw 1 rod for each loop. Count in tens: 10, 20, 30, 40, 50.",
@@ -301,6 +305,7 @@
   "fill": ["35"]
  },
  "youdo-4": {
+  "boxes": ["3", "32"],
   "goal": "We find: how many balls. Circle groups of 10.",
   "steps": [
    "Count 10 balls. Circle them.",
@@ -598,6 +603,7 @@
   ]
  },
  "youdo-11": {
+  "boxes": ["5", "58"],
   "goal": "We find: how many stars there are.",
   "steps": [
    "Each loop is a group of 10.",

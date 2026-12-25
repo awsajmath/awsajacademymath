@@ -27,6 +27,7 @@
   "answer": "400 mL < 700 mL."
  },
  "ido-2": {
+  "boxes": ["1,000", ">"],
   "goal": "We find: <, > or = for 3 L and 300 mL.",
   "steps": [
    "1 L = 1,000 mL.",

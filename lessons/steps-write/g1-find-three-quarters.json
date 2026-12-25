@@ -36,6 +36,7 @@
   "answer": "Three fourths of 20 is 15."
  },
  "ido-0": {
+  "boxes": ["2", "6"],
   "goal": "We find: one fourth of 8 and three fourths of 8.",
   "steps": [
    "Share 8 into 4 equal groups.",

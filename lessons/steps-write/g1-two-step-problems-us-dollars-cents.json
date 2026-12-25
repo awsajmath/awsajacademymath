@@ -50,6 +50,7 @@
   "answer": "The total is QR 6."
  },
  "exit-0": {
+  "boxes": ["45", "45", "25"],
   "goal": "We find: QR 30 + QR 15, then take away QR 20.",
   "steps": [
    "Draw a bar model. The parts are QR 30 and QR 15.",
@@ -192,6 +193,7 @@
   "makePics": [{"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {"x": [11, 12, 13, 14, 15, 16, 17, 18]}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1"], {"x": [3, 4]}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}]
  },
  "youdo-1": {
+  "boxes": ["25", "25", "15"],
   "goal": "We find: QR 20 + QR 5, then take away QR 10.",
   "steps": [
    "Draw a bar model. The parts are QR 20 and QR 5.",

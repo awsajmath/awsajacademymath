@@ -302,6 +302,7 @@
   }
  },
  "wedo-1": {
+  "boxes": ["0", "2", "4", "6", "8"],
   "goal": "We find: the multiples of 2 to 30 and their ones digits.",
   "steps": [
    "Count in 2s and shade: 2, 4, 6, 8, 10.",

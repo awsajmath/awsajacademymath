@@ -62,6 +62,7 @@
   "answer": "1,000 − 473 = 527."
  },
  "exit-0": {
+  "boxes": ["271", "271"],
   "goal": "We find: the missing number in 536 + 275 = 540 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
@@ -80,6 +81,7 @@
   "keep": [{"k": "bal", "l": ["536", "275"], "r": ["540", "?"]}, [{"k": "bal", "l": ["536", "275"], "r": ["540", "?"]}, {"k": "gk", "p": [["eq", "536 + 4 = 540", 34]]}], [{"k": "bal", "l": ["536", "275"], "r": ["540", "?"]}, {"k": "gk", "p": [["eq", "536 → 540: + 4", 34], ["eq", "275 → ?: − 4", 34]]}], [{"k": "bal", "l": ["536", "275"], "r": ["540", "271"]}, {"k": "gk", "p": [["eq", "? = {b:271}", 34], ["eq", "811 = 811", 34]]}]]
  },
  "ido-1": {
+  "boxes": ["75", "75"],
   "goal": "We find: the missing number in 47 + 74 = 46 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
@@ -98,6 +100,7 @@
   "makePics": [[{"k": "gk", "p": [["row", ["pvc", [10, 1], [4, 7]], ["pvc", [10, 1], [7, 4]]]]}, {"k": "bal", "l": ["47", "74"], "r": [], "tilt": "l"}], [{"k": "gk", "p": [["pvc", [10, 1], [4, 6]]]}, {"k": "bal", "l": ["47", "74"], "r": ["46"], "tilt": "l"}], {"k": "bal", "l": ["47", "74"], "r": ["46", "?"]}]
  },
  "wedo-0": {
+  "boxes": ["79", "79"],
   "goal": "We find: the missing number in 47 + 74 = 42 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
@@ -116,6 +119,7 @@
   "makePics": [[{"k": "gk", "p": [["row", ["pvc", [10, 1], [4, 7]], ["pvc", [10, 1], [7, 4]]]]}, {"k": "bal", "l": ["47", "74"], "r": [], "tilt": "l"}], [{"k": "gk", "p": [["pvc", [10, 1], [4, 2]]]}, {"k": "bal", "l": ["47", "74"], "r": ["42"], "tilt": "l"}], {"k": "bal", "l": ["47", "74"], "r": ["42", "?"]}]
  },
  "wedo-1": {
+  "boxes": ["70", "70"],
   "goal": "We find: the missing number in 98 + 72 = 100 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
@@ -134,6 +138,7 @@
   "makePics": [[{"k": "gk", "p": [["row", ["pvc", [10, 1], [9, 8]], ["pvc", [10, 1], [7, 2]]]]}, {"k": "bal", "l": ["98", "72"], "r": [], "tilt": "l"}], [{"k": "gk", "p": [["pvc", [100, 10, 1], [1, 0, 0]]]}, {"k": "bal", "l": ["98", "72"], "r": ["100"], "tilt": "l"}], {"k": "bal", "l": ["98", "72"], "r": ["100", "?"]}]
  },
  "youdo-0": {
+  "boxes": ["46", "46"],
   "goal": "We find: the missing number in 36 + 45 = 35 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
@@ -150,6 +155,7 @@
   "answer": "36 + 45 = 35 + 46."
  },
  "youdo-1": {
+  "boxes": ["31", "31"],
   "goal": "We find: the missing number in 53 + 28 = 50 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
@@ -166,6 +172,7 @@
   "answer": "53 + 28 = 50 + 31."
  },
  "youdo-3": {
+  "boxes": ["788", "788"],
   "goal": "We find: the missing number in 105 + 783 = 100 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
@@ -201,6 +208,7 @@
   "keep": [0, 2, 3, {"k": "gk", "p": [["bar", [["", [[23, "23", "r"], [48, "48", "b"]]], ["", [[25, "25", "r"], [46, "46", "g"]]]], {"top": "71"}], ["eq", "23 + 48 = 25 + {b:46}", 38]]}]
  },
  "exit-1": {
+  "boxes": ["512", "512"],
   "goal": "We find: the missing number in 3,000 − 513 = 2,999 − ?.",
   "steps": [
    "Both sides must be the same: 3,000 − 513 and 2,999 − ?.",
@@ -219,6 +227,7 @@
   "keep": [{"k": "gk", "p": [["eq", "3,000 − 513 = 2,999 − [?]", 34]]}, {"k": "gk", "p": [["eq", "3,000 − 1 = 2,999", 34]]}, {"k": "gk", "p": [["eq", "3,000 → 2,999: − 1", 34], ["eq", "513 → ?: − 1", 34]]}, {"k": "gk", "p": [["eq", "3,000 − 513 = 2,999 − {b:512}", 34], ["eq", "2,487 = 2,487", 34]]}]
  },
  "ido-2": {
+  "boxes": ["53", "53"],
   "goal": "We find: the missing number in 68 − 54 = 67 − ?.",
   "steps": [
    "Both sides must be the same: 68 − 54 and 67 − ?.",
@@ -237,6 +246,7 @@
   "makePics": [{"k": "gk", "p": [["b10", 0, 6, 8, {"lab": "68 − 54", "x": [0, 5, 4]}]]}, {"k": "gk", "p": [["row", ["b10", 0, 6, 8, {"lab": "68 − 54", "x": [0, 5, 4]}], ["b10", 0, 6, 7, {"lab": "67"}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 4, {"lab": "14 left"}], ["b10", 0, 6, 7, {"lab": "67 − ?"}], {"gap": 60}]]}]
  },
  "youdo-2": {
+  "boxes": ["40", "40"],
   "goal": "We find: the missing number in 75 − 39 = 76 − ?.",
   "steps": [
    "Both sides must be the same: 75 − 39 and 76 − ?.",
@@ -253,6 +263,7 @@
   "answer": "75 − 39 = 76 − 40."
  },
  "youdo-4": {
+  "boxes": ["876", "876"],
   "goal": "We find: the missing number in 2,342 − 676 = 2,542 − ?.",
   "steps": [
    "Both sides must be the same: 2,342 − 676 and 2,542 − ?.",
@@ -271,6 +282,7 @@
   "makePics": [{"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [2, 3, 4, 2], {"lab": "2,342"}], ["t", "take away 676", "k", 26]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [2, 3, 4, 2], {"lab": "2,342"}], ["t", "2,342 − 676", "k", 26], ["pvc", [1000, 100, 10, 1], [2, 5, 4, 2], {"lab": "2,542"}], ["t", "2,542", "k", 26]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [1, 6, 6, 6], {"lab": "1,666"}], ["t", "1,666 left", "k", 26], ["pvc", [1000, 100, 10, 1], [2, 5, 4, 2], {"lab": "2,542"}], ["t", "2,542 − ?", "k", 26]]}]
  },
  "youdo-5": {
+  "boxes": ["5,020", "5,020"],
   "goal": "We find: the missing number in 9,996 − 5,016 = 10,000 − ?.",
   "steps": [
    "Both sides must be the same: 9,996 − 5,016 and 10,000 − ?.",
@@ -287,6 +299,7 @@
   "answer": "9,996 − 5,016 = 10,000 − 5,020."
  },
  "wedo-2": {
+  "boxes": ["564", "564"],
   "goal": "We find: the missing number in 563 − 99 = ? − 100.",
   "steps": [
    "Both sides must be the same: 563 − 99 and ? − 100.",

@@ -454,6 +454,7 @@
   "note": "Any 2 parts of 10 are right, like 6 and 4 or 9 and 1."
  },
  "exit-1": {
+  "boxes": ["2"],
   "goal": "We find: the part that goes with 8.",
   "steps": [
    "There are 8. Find the empty boxes.",

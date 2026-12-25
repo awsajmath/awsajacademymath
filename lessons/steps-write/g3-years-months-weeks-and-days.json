@@ -349,6 +349,7 @@
   "answer": "15 days > 2 weeks. 20 months < 2 years."
  },
  "youdo-7": {
+  "boxes": ["31", "30"],
   "goal": "We decide: is 2 months always, sometimes or never 61 days?",
   "steps": [
    "Months have different numbers of days.",

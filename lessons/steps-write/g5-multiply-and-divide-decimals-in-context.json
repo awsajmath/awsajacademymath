@@ -337,6 +337,7 @@
   "fill": ["prime", "prime"]
  },
  "youdo-5": {
+  "boxes": ["4.68", "4.67"],
   "goal": "We find: the price of one can.",
   "steps": [
    "Shop A: 23.40 ÷ 5 = 4.68. One can is QR 4.68.",

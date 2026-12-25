@@ -384,6 +384,7 @@
   "fill": ["2,660", "2,660"]
  },
  "youdo-6": {
+  "boxes": ["625", "625", "11,250"],
   "goal": "We find: the cost of all the tiles.",
   "steps": [
    "Tiles: 25 × 25 = 625.",

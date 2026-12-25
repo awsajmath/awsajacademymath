@@ -272,6 +272,7 @@
   "answer": "A paper clip has a mass of about a) 1 g."
  },
  "youdo-7": {
+  "boxes": ["different", "same"],
   "goal": "We find: why grams are better than cubes.",
   "steps": [
    "Some cubes are big and some are small.",

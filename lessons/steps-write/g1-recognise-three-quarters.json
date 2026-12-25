@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "boxes": ["3", "4"],
   "goal": "We find: three fourths of the circle, and we write the fraction.",
   "steps": [
    "Count the equal parts of the circle: 4.",

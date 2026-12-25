@@ -72,6 +72,7 @@
   "answer": "1 m is longer than 90 cm."
  },
  "exit-0": {
+  "boxes": ["126", "126", "1", "26"],
   "goal": "We find: the total length in cm, then in m and cm.",
   "steps": [
    "Draw a bar model. The parts are 54 cm and 72 cm.",
@@ -149,6 +150,7 @@
   "answer": "20 mm = 2 cm. 2 cm + 10 cm = 12 cm."
  },
  "ido-2": {
+  "boxes": ["108", "108", "1", "8"],
   "goal": "We find: the total length in cm, then in m and cm.",
   "steps": [
    "Draw a bar model. The parts are 45 cm and 63 cm.",

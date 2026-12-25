@@ -479,6 +479,7 @@
   }
  },
  "youdo-6": {
+  "boxes": ["A", "3,070"],
   "goal": "We find: which plane flies farther, and how much farther.",
   "steps": [
    "Plane A: 2,345 × 14 = 32,830.",

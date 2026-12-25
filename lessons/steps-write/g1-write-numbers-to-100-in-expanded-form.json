@@ -443,6 +443,7 @@
   "keep": [1, {"k": "gk", "p": [["b10", 0, 5, 0], ["trk", ["10", "20", "30", "40", "50"]]]}, 2, {"k": "gk", "p": [["pw", "52", ["50", "2"]], ["eq", "52 = [50] + [2]", 34]]}]
  },
  "youdo-5": {
+  "boxes": ["40", "7"],
   "goal": "We find: 47 drawn in tens and ones, and 47 = ? + ?",
   "steps": [
    "Say 47. Draw a rod for each ten.",

@@ -88,6 +88,7 @@
   "answer": "48 + 27 = 75."
  },
  "youdo-8": {
+  "boxes": ["3", "6", "18", "18"],
   "goal": "We find: how long the hose is.",
   "steps": [
    "Read the story two times.",
@@ -107,6 +108,7 @@
   "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "rope", "parts": [[6, "6 m", "r"]]}, {"lab": "hose", "n": [3, 6, "6", "b"], "under": [[0, 2, "18 m"]]}]}, {"k": "eq", "rows": ["3 × 6 = 18"]}]]
  },
  "youdo-9": {
+  "boxes": ["4", "8", "32", "32"],
   "goal": "We find: how many marbles Omar has.",
   "steps": [
    "Read the story two times.",
@@ -152,6 +154,7 @@
   "fill": ["15"]
  },
  "ido-0": {
+  "boxes": ["4", "5", "20", "20"],
   "goal": "We find: how many dates Sara has in all.",
   "steps": [
    "There are 4 equal groups. Each group has 5 dates.",
@@ -193,6 +196,7 @@
   }
  },
  "wedo-0": {
+  "boxes": ["24", "4", "6", "6"],
   "goal": "We find: how many stickers are in each book.",
   "steps": [
    "We share 24 stickers into 4 equal groups. We divide.",
@@ -230,6 +234,7 @@
   "fill": ["6", "6", "6", "6"]
  },
  "wedo-1": {
+  "boxes": ["20", "4", "5", "5"],
   "goal": "We find: how many 4 m pieces Ali cuts from 20 m of rope.",
   "steps": [
    "Each group is 1 piece of 4 m.",
@@ -272,6 +277,7 @@
   }
  },
  "youdo-0": {
+  "boxes": ["3", "6", "18", "18"],
   "goal": "We find: how many dates are on 3 plates.",
   "steps": [
    "There are 3 equal groups. Each group has 6.",
@@ -305,6 +311,7 @@
   "fill": ["18"]
  },
  "youdo-3": {
+  "boxes": ["5", "6", "30", "30"],
   "goal": "We find: how many chairs are in the room.",
   "steps": [
    "There are 5 equal groups. Each group has 6.",
@@ -341,6 +348,7 @@
   "fill": ["30", "30"]
  },
  "youdo-4": {
+  "boxes": ["3", "6", "18", "18"],
   "goal": "We find: how many eggs are in the box.",
   "steps": [
    "There are 3 equal groups. Each group has 6.",
@@ -411,6 +419,7 @@
   "fill": ["15"]
  },
  "youdo-1": {
+  "boxes": ["20", "5", "4", "4"],
   "goal": "We find: how many crayons each friend gets.",
   "steps": [
    "We share 20 crayons into 5 equal groups. We divide.",
@@ -448,6 +457,7 @@
   "fill": ["4", "4", "4", "4", "4"]
  },
  "youdo-7": {
+  "boxes": ["30", "5", "6", "6"],
   "goal": "We find: how long each piece of ribbon is.",
   "steps": [
    "We cut 30 cm into 5 equal pieces. We divide.",
@@ -483,6 +493,7 @@
   "fill": ["6", "6", "6", "6", "6"]
  },
  "youdo-2": {
+  "boxes": ["18", "3", "6", "6"],
   "goal": "We find: how many bags 18 cookies fill.",
   "steps": [
    "Each group is 1 bag of 3 cookies.",
@@ -526,6 +537,7 @@
   }
  },
  "youdo-5": {
+  "boxes": ["28", "4", "7", "7"],
   "goal": "We find: how many tables 28 children need.",
   "steps": [
    "Each group is 1 table of 4 children.",

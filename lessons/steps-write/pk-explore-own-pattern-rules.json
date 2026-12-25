@@ -357,6 +357,7 @@
   }
  },
  "exit-0": {
+  "boxes": ["stone, shell, shell"],
   "goal": "We find: the same pattern and its rule.",
   "steps": [
    "Look at the stones and shells.",

@@ -158,6 +158,7 @@
   "answer": "0.8 is the greatest number."
  },
  "exit-0": {
+  "boxes": ["<", "<", "="],
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -345,6 +346,7 @@
   }
  },
  "youdo-6": {
+  "boxes": ["5", "0"],
   "goal": "We find: a digit for 0.34 < 0.3? and a digit for 2.42 > 2.4?.",
   "steps": [
    "0.34 < 0.3?. Ones and tenths are the same. Look at the hundredths.",

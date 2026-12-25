@@ -330,7 +330,7 @@
       `<button type="button" class="g3sb g3sprev" aria-label="Guide: back a step"${prevOff ? ' disabled' : ''}>${ico('chevron-left')}</button>` +
       `<div class="g3dots">${dots}</div>` +
       `<button type="button" class="g3sb g3snext" aria-label="Guide: next step"${nextOff ? ' disabled' : ''}>${ico('chevron-right')}</button>` +
-      `<span class="g3sof">${sg ? `${sg[0]}: ${k + 1} of ${M}` : k >= 0 ? `Step ${k + 1} of ${M}` : `${M} steps`}</span>` +
+      `<span class="g3sof">${sg ? `${sg[0]}: ${k + 1} of ${M}` : k >= 0 ? `Step ${k + 1} of ${M}` : `${M} on screen`}</span>` +
       `<button type="button" class="g3link" aria-pressed="${lk}" aria-label="${lk ? 'Linked: the Guide and the steps on screen move together. Tap to unlink' : 'Unlinked: the Guide moves on its own. Tap to link'}" title="${lk ? 'Linked: the Guide and the steps move together' : 'Unlinked: the Guide moves on its own'}">${ico(lk ? 'link' : 'unlink')}</button><!--opt--></div>`;
     if (!lk && SG.stage >= 0 && SG.k !== SG.stage) h += `<button type="button" class="g3sync">Back to the step on screen <b>(Step ${SG.stage + 1})</b></button>`;
     return h;
@@ -685,6 +685,8 @@
     // Steps: the step bar and the note's steps
     const ss = q('.g3stepsec');
     if (!fill('steps', ss.querySelector(':scope > .g3secb'), C.steps, best)) ss.querySelector(':scope > .g3secb').remove();
+    else if (ss.querySelector('.g3steps')) {   // the dots count the steps on screen, the list is what the teacher does: two counts, so the list has its own name (audit 09-01)
+      const w = document.createElement('small'); w.className = 'g3tsh g3doh'; w.textContent = 'What you do'; ss.querySelector(':scope > .g3secb').before(w); }
     if (!ss.querySelector('.g3steps, .g3secb')) ss.remove();
     // Look for · Watch for
     const look = q('.g3-look'), no = L.no || '';
