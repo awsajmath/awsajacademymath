@@ -310,7 +310,7 @@
     var A = window.AwsajAssess, o = { paper: "", key: "", board: "" }; if (!A || !D || !D.as) return o;
     try {
       if (x.kind === "strand" || x.kind === "strand2") { var f = A.pick(A.strandTest(D.as.T || {}, x.slug)); if (x.kind === "strand") { o.paper = f.A || ""; o.key = f.AKey || ""; } else { o.paper = f.B || f.A || ""; o.key = f.BKey || f.AKey || ""; } }
-      else if (x.kind === "domain") { var e = A.domainExam(D.as.D, x.grade, x.dom); if (e) { o.paper = e.pre || e.post || ""; o.key = (e.pre ? e.preKey : e.postKey) || ""; o.min = e.minPre || ""; o.minKey = e.minPreKey || ""; } }
+      else if (x.kind === "domain") { var e = A.domainExam(D.as.D, x.grade, x.dom); if (e) { o.paper = e.pre || e.post || ""; o.key = (e.pre ? e.preKey : e.postKey) || ""; o.min = (e.min || {}).A || ""; o.minKey = (e.min || {}).AKey || ""; } }
       else if (x.kind === "unit") { var u = A.unitTests(D.as.T || {}, x.unit, x.pace)[0] || A.unitTests(D.as.T || {}, x.unit)[0], p = A.pick(u ? u.links : []); o.paper = p.post || p.one || ""; o.key = p.postKey || p.oneKey || ""; }
       else if (x.kind === "quiz") { o.paper = x.paper || ""; o.key = x.qkey || ""; }
       o.board = o.paper && A.slidesHref ? A.slidesHref(o.paper) || "" : "";

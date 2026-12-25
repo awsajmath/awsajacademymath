@@ -126,7 +126,7 @@
     const quizT = (P, wk) => { const q = quizO(P, wk); return (q && q.topic) || ''; };   // what it tests
     const unitF = (id, P, k) => { const ut = A ? A.unitTests(T, id, P)[0] : null, f = ut ? A.pick(ut.links) : {}; return f[k] ? [['PDF', f[k], f[k + 'Key']]] : []; };
     const strandF = (sl, f) => (f = A && sl ? A.pick(A.strandTest(T, sl)) : {}, [['Form A', f.A, f.AKey], ['Form B', f.B, f.BKey]]);
-    const examF = q => (q.DX ? A.domainForms(q.DX) : []);
+    const examF = q => (A && q.DX && q.DX.pre ? A.examForms(q.DX) : []);
     const quizRow = (q, wk) => { const f = quizF(pace, wk); return f ? h(Test, { key: 'q' + wk, title: 'Weekly check-in quiz' + (quizT(pace, wk) ? ': ' + quizT(pace, wk) : ''), date: wk + ' \u00b7 end of the week', forms: [f], now: wk === wkNow, attrs: { 'data-week-quiz': wk } }) : null; };
     const lessons = (q, L, id) => L.map((r, i) => { const end = !L[i + 1] || L[i + 1].wk !== r.wk; return h(React.Fragment, { key: i }, row(r), end && q.quiz[r.wk] === id ? quizRow(q, r.wk) : null); });
     const isLast = (q, u) => u === q.units[q.units.length - 1];

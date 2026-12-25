@@ -69,10 +69,8 @@
     const g = normG(grade), e = ((D && D.exams) || []).find(x => normG(x.grade) === g && String(x.domain).toUpperCase() === String(dom || '').toUpperCase());
     if (!e) return null;
     const f = e.files || {}, m = (((D.minimal || []).find(x => x.slug === e.slug)) || {}).files || {};   // m: the minimal help one (Tim, 25 Dec)
-    return { minPre: sRel(m.pre), minPreKey: sRel(m.pre_key), minPost: sRel(m.post), minPostKey: sRel(m.post_key), name: e.name, slug: e.slug, pre: sRel(f.pre), preKey: sRel(f.pre_key), post: sRel(f.post), postKey: sRel(f.post_key), ccss: e.standards_covered || e.standards_taught || [], minutes: e.minutes || 0, items: e.items || 0, preWeek: e.pre_week, postWeek: e.post_week };
+    return { min: m.pre ? { A: sRel(m.pre), AKey: sRel(m.pre_key), B: sRel(m.post), BKey: sRel(m.post_key) } : null, name: e.name, slug: e.slug, pre: sRel(f.pre), preKey: sRel(f.pre_key), post: sRel(f.post), postKey: sRel(f.post_key), explain: f.explain ? { A: sRel(f.explain.pre), AKey: sRel(f.explain.pre_key), B: sRel(f.explain.post), BKey: sRel(f.explain.post_key) } : null, ccss: e.standards_covered || e.standards_taught || [], minutes: e.minutes || 0, items: e.items || 0, preWeek: e.pre_week, postWeek: e.post_week };
   }
-  // a domain assessment as block3 forms: Version A and Version B, each with its minimal help paper and key
-  const domainForms = e => (e && e.pre ? [['Version A', e.pre, e.preKey, e.minPre, e.minPreKey], ['Version B', e.post, e.postKey, e.minPost, e.minPostKey]] : []);
   // the placement check of a strand: {A, AKey, B, BKey}
   const placement = (T, slug) => pick(strandTest(T, slug));
   // a rung's step checks: [{part, slug, name, before, beforeKey, afterA, afterAKey, afterB, afterBKey, items}] (one, or two for
@@ -208,10 +206,10 @@
         else if (v && typeof v === 'object') walk(v); }
     })(T);
   }
-  // the player link for one paper PDF, or '' (the first pilot's pre.pdf / post.pdf have no question list; a domain assessment's have)
+  // the player link for one paper PDF, or '' (the first pilot's pre.pdf / post.pdf have no question list; a domain assessment's have, its explain page has not)
   function slidesHref(h) {
     const m = /^lessons\/tests\/(.+\/)([^/]+\.pdf)$/i.exec(h || '');
-    return m && DIRS.has(m[1]) && (/^domain-/.test(m[1]) || !/^(pre|post)(-key)?\.pdf$/i.test(m[2])) ? 'lessons/paper/?pdf=' + encodeURIComponent(h).replace(/%2F/g, '/') : '';
+    return m && DIRS.has(m[1]) && !/^explain-/i.test(m[2]) && (/^domain-/.test(m[1]) || !/^(pre|post)(-key)?\.pdf$/i.test(m[2])) ? 'lessons/paper/?pdf=' + encodeURIComponent(h).replace(/%2F/g, '/') : '';
   }
   const slidesBtn = (h, isKey) => { const s = slidesHref(h); return s ? `<a class="as-b as-sl" href="${esc(url(s))}" target="_blank" rel="noreferrer" title="${isKey ? 'Go over the key one question at a time (Show answer, step by step)' : 'Show the questions one at a time, with no answers'}">${isKey ? 'Key slides' : 'Slides'}</a>` : ''; };
   const btn = (label, h, cls) => h ? `<a class="as-b${cls ? ' ' + cls : ''}" href="${esc(url(h))}" target="_blank" rel="noreferrer">${esc(label)}</a>` + slidesBtn(h, /as-key/.test(cls || '')) : '';
@@ -327,8 +325,8 @@
      ink outline and a hard shadow, in three EQUAL parts: green PRINT Paper, black SHOW On the board, purple CHECK Key. A fixed
      width Form switch (Form A | B, Pre | Post, Version A | B) sits before it, so the three parts line up on every row; a row
      with one form leaves that space empty. Extras after the block: Print (no new tab) and Key on the board (key slides).
-     forms: [[label, paper, key, minimal help paper, minimal help key], ...] (1 or 2; empty papers are dropped; the last two only
-     for a domain assessment: a second choice under the block, and it follows the Version switch). Used by assess-lib.js (Assessments page) and
+     forms: [[label, paper, key, explain page, minimal help], ...] (1 or 2; empty papers are dropped; the last two only
+     for a domain assessment, each {paper, key}: see examForms; they follow the Version switch). Used by assess-lib.js (Assessments page) and
      index.html (assessment rows in the grade page lesson list). */
   const IC3 = {
     paper: '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M6 4l14 8-14 8z"/></svg>',
@@ -346,9 +344,24 @@
     return `<span class="ab3-blk${as ? ' ab3-4' : ''}">${part3('paper', 'Print', 'Paper', f[1], 'The paper (PDF) to print for each student')}` +
       `${part3('board', 'Show', 'On the board', sl, 'The questions on the board, one at a time, no answers')}${part3('key', 'Check', 'Key', f[2], 'The answer key (PDF)')}${as ? `<button type="button" class="ab3-p ab3-assign" data-assign-test="${esc(at)}" title="Assign: send it to Seesaw or Google Classroom"><small>Send</small><b>Assign</b></button>` : ''}</span>` +
       `<span class="ab3-x">${f[1] ? `<button type="button" class="ab3-xb" data-print-pdf="${esc(url(f[1]))}" title="Print the paper without leaving the page">Print</button>` : ''}` +
-      `${ks ? `<a class="ab3-xb ab3-ks" href="${esc(url(ks))}" target="_blank" rel="noreferrer" title="Go over the key one question at a time (Show answer, step by step)">Key on the board</a>` : ''}</span>` +
-      (f[3] ? `<span class="ab3-min" data-ab3-min><b>Minimal help</b><a href="${esc(url(f[3]))}" target="_blank" rel="noreferrer" title="${esc(f[0])} with only the problems and room to work (PDF)" data-min-part="paper">${IC3.paper}Paper</a>` +
-        (f[4] ? `<a class="k" href="${esc(url(f[4]))}" target="_blank" rel="noreferrer" title="The answer key of this minimal help paper (PDF)" data-min-part="key">${IC3.key}Key</a>` : '') + '</span>' : '');
+      `${ks ? `<a class="ab3-xb ab3-ks" href="${esc(url(ks))}" target="_blank" rel="noreferrer" title="Go over the key one question at a time (Show answer, step by step)">Key on the board</a>` : ''}${explainBtns(f[3])}</span>` + minimalBtns(f[0], f[4]);
+  }
+  // a domain test's optional explain page (Tim, 25 Dec): its own page with its own marks, never in the score. x = {paper, key}
+  function explainBtns(x) {
+    if (!x || !x.paper) return '';
+    const b = (href, label, tip) => (href ? `<a class="ab3-xb ab3-ex" href="${esc(url(href))}" target="_blank" rel="noreferrer" title="${tip}">${label}</a>` : '');
+    return b(x.paper, 'Optional: explain page', 'One question to explain, on its own page. It is not part of the score') + b(x.key, 'Explain key', 'The answer and the marking (2, 1, 0)');
+  }
+  // a domain test's minimal help paper (Tim, 25 Dec): only the problems, with room to work; its own line under the block. x = {paper, key}
+  function minimalBtns(name, x) {
+    if (!x || !x.paper) return '';
+    return `<span class="ab3-min" data-ab3-min><b>Minimal help</b><a href="${esc(url(x.paper))}" target="_blank" rel="noreferrer" title="${esc(name)} with only the problems and room to work (PDF)" data-min-part="paper">${IC3.paper}Paper</a>` +
+      (x.key ? `<a class="k" href="${esc(url(x.key))}" target="_blank" rel="noreferrer" title="The answer key of this minimal help paper (PDF)" data-min-part="key">${IC3.key}Key</a>` : '') + '</span>';
+  }
+  // the two forms of a domain test for block3: [name, paper, key, explain page, minimal help]
+  function examForms(e) {
+    const x = (e && e.explain) || {}, m = (e && e.min) || {};
+    return e && (e.pre || e.post) ? [['Version A', e.pre, e.preKey, { paper: x.A, key: x.AKey }, { paper: m.A, key: m.AKey }], ['Version B', e.post, e.postKey, { paper: x.B, key: x.BKey }, { paper: m.B, key: m.BKey }]] : [];
   }
   function block3(forms, attrs) {
     forms = (forms || []).filter(f => f && f[1]);
@@ -365,6 +378,6 @@
     w.querySelector('.ab3-in').innerHTML = block3Inner(f);
   });
 
-  window.AwsajAssess = { load, weeklyQuiz, pathQuizzes, domainExam, domainForms, placement, stepChecks, ccssOf, strandTest, unitIds, unitTests, rungTests, siteUnits, links, gname, WHEN,
-    pick, url, strip, unitAbout, NAMES, chip, namesKey, block3, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
+  window.AwsajAssess = { load, weeklyQuiz, pathQuizzes, domainExam, placement, stepChecks, ccssOf, strandTest, unitIds, unitTests, rungTests, siteUnits, links, gname, WHEN,
+    pick, url, strip, unitAbout, NAMES, chip, namesKey, block3, examForms, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
 })();

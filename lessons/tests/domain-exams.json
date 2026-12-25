@@ -22,7 +22,13 @@
     "post_key": "domain-k-cc/post-key.pdf",
     "pre_html": "domain-k-cc/pre.html",
     "post_html": "domain-k-cc/post.html",
-    "items": "domain-k-cc/items.json"
+    "items": "domain-k-cc/items.json",
+    "explain": {
+     "pre": "domain-k-cc/explain-pre.pdf",
+     "post": "domain-k-cc/explain-post.pdf",
+     "pre_key": "domain-k-cc/explain-pre-key.pdf",
+     "post_key": "domain-k-cc/explain-post-key.pdf"
+    }
    },
    "items": 10,
    "minutes": 15,
@@ -75,7 +81,13 @@
     "post_key": "domain-k-nbt/post-key.pdf",
     "pre_html": "domain-k-nbt/pre.html",
     "post_html": "domain-k-nbt/post.html",
-    "items": "domain-k-nbt/items.json"
+    "items": "domain-k-nbt/items.json",
+    "explain": {
+     "pre": "domain-k-nbt/explain-pre.pdf",
+     "post": "domain-k-nbt/explain-post.pdf",
+     "pre_key": "domain-k-nbt/explain-pre-key.pdf",
+     "post_key": "domain-k-nbt/explain-post-key.pdf"
+    }
    },
    "items": 8,
    "minutes": 12,
@@ -116,7 +128,13 @@
     "post_key": "domain-k-md/post-key.pdf",
     "pre_html": "domain-k-md/pre.html",
     "post_html": "domain-k-md/post.html",
-    "items": "domain-k-md/items.json"
+    "items": "domain-k-md/items.json",
+    "explain": {
+     "pre": "domain-k-md/explain-pre.pdf",
+     "post": "domain-k-md/explain-post.pdf",
+     "pre_key": "domain-k-md/explain-pre-key.pdf",
+     "post_key": "domain-k-md/explain-post-key.pdf"
+    }
    },
    "items": 8,
    "minutes": 12,
@@ -161,7 +179,13 @@
     "post_key": "domain-k-g/post-key.pdf",
     "pre_html": "domain-k-g/pre.html",
     "post_html": "domain-k-g/post.html",
-    "items": "domain-k-g/items.json"
+    "items": "domain-k-g/items.json",
+    "explain": {
+     "pre": "domain-k-g/explain-pre.pdf",
+     "post": "domain-k-g/explain-post.pdf",
+     "pre_key": "domain-k-g/explain-pre-key.pdf",
+     "post_key": "domain-k-g/explain-post-key.pdf"
+    }
    },
    "items": 10,
    "minutes": 15,
@@ -212,7 +236,13 @@
     "post_key": "domain-k-oa/post-key.pdf",
     "pre_html": "domain-k-oa/pre.html",
     "post_html": "domain-k-oa/post.html",
-    "items": "domain-k-oa/items.json"
+    "items": "domain-k-oa/items.json",
+    "explain": {
+     "pre": "domain-k-oa/explain-pre.pdf",
+     "post": "domain-k-oa/explain-post.pdf",
+     "pre_key": "domain-k-oa/explain-pre-key.pdf",
+     "post_key": "domain-k-oa/explain-post-key.pdf"
+    }
    },
    "items": 10,
    "minutes": 15,
@@ -261,7 +291,13 @@
     "post_key": "domain-g1-nbt/post-key.pdf",
     "pre_html": "domain-g1-nbt/pre.html",
     "post_html": "domain-g1-nbt/post.html",
-    "items": "domain-g1-nbt/items.json"
+    "items": "domain-g1-nbt/items.json",
+    "explain": {
+     "pre": "domain-g1-nbt/explain-pre.pdf",
+     "post": "domain-g1-nbt/explain-post.pdf",
+     "pre_key": "domain-g1-nbt/explain-pre-key.pdf",
+     "post_key": "domain-g1-nbt/explain-post-key.pdf"
+    }
    },
    "items": 12,
    "minutes": 20,
@@ -312,7 +348,13 @@
     "post_key": "domain-g1-g/post-key.pdf",
     "pre_html": "domain-g1-g/pre.html",
     "post_html": "domain-g1-g/post.html",
-    "items": "domain-g1-g/items.json"
+    "items": "domain-g1-g/items.json",
+    "explain": {
+     "pre": "domain-g1-g/explain-pre.pdf",
+     "post": "domain-g1-g/explain-post.pdf",
+     "pre_key": "domain-g1-g/explain-pre-key.pdf",
+     "post_key": "domain-g1-g/explain-post-key.pdf"
+    }
    },
    "items": 8,
    "minutes": 14,
@@ -357,7 +399,13 @@
     "post_key": "domain-g1-md/post-key.pdf",
     "pre_html": "domain-g1-md/pre.html",
     "post_html": "domain-g1-md/post.html",
-    "items": "domain-g1-md/items.json"
+    "items": "domain-g1-md/items.json",
+    "explain": {
+     "pre": "domain-g1-md/explain-pre.pdf",
+     "post": "domain-g1-md/explain-post.pdf",
+     "pre_key": "domain-g1-md/explain-pre-key.pdf",
+     "post_key": "domain-g1-md/explain-post-key.pdf"
+    }
    },
    "items": 9,
    "minutes": 15,
@@ -404,7 +452,13 @@
     "post_key": "domain-g1-oa/post-key.pdf",
     "pre_html": "domain-g1-oa/pre.html",
     "post_html": "domain-g1-oa/post.html",
-    "items": "domain-g1-oa/items.json"
+    "items": "domain-g1-oa/items.json",
+    "explain": {
+     "pre": "domain-g1-oa/explain-pre.pdf",
+     "post": "domain-g1-oa/explain-post.pdf",
+     "pre_key": "domain-g1-oa/explain-pre-key.pdf",
+     "post_key": "domain-g1-oa/explain-post-key.pdf"
+    }
    },
    "items": 12,
    "minutes": 20,
@@ -459,7 +513,13 @@
     "post_key": "domain-g2-nbt/post-key.pdf",
     "pre_html": "domain-g2-nbt/pre.html",
     "post_html": "domain-g2-nbt/post.html",
-    "items": "domain-g2-nbt/items.json"
+    "items": "domain-g2-nbt/items.json",
+    "explain": {
+     "pre": "domain-g2-nbt/explain-pre.pdf",
+     "post": "domain-g2-nbt/explain-post.pdf",
+     "pre_key": "domain-g2-nbt/explain-pre-key.pdf",
+     "post_key": "domain-g2-nbt/explain-post-key.pdf"
+    }
    },
    "items": 14,
    "minutes": 25,
@@ -516,7 +576,13 @@
     "post_key": "domain-g2-md/post-key.pdf",
     "pre_html": "domain-g2-md/pre.html",
     "post_html": "domain-g2-md/post.html",
-    "items": "domain-g2-md/items.json"
+    "items": "domain-g2-md/items.json",
+    "explain": {
+     "pre": "domain-g2-md/explain-pre.pdf",
+     "post": "domain-g2-md/explain-post.pdf",
+     "pre_key": "domain-g2-md/explain-pre-key.pdf",
+     "post_key": "domain-g2-md/explain-post-key.pdf"
+    }
    },
    "items": 14,
    "minutes": 25,
@@ -575,7 +641,13 @@
     "post_key": "domain-g2-g/post-key.pdf",
     "pre_html": "domain-g2-g/pre.html",
     "post_html": "domain-g2-g/post.html",
-    "items": "domain-g2-g/items.json"
+    "items": "domain-g2-g/items.json",
+    "explain": {
+     "pre": "domain-g2-g/explain-pre.pdf",
+     "post": "domain-g2-g/explain-post.pdf",
+     "pre_key": "domain-g2-g/explain-pre-key.pdf",
+     "post_key": "domain-g2-g/explain-post-key.pdf"
+    }
    },
    "items": 8,
    "minutes": 14,
@@ -620,7 +692,13 @@
     "post_key": "domain-g2-oa/post-key.pdf",
     "pre_html": "domain-g2-oa/pre.html",
     "post_html": "domain-g2-oa/post.html",
-    "items": "domain-g2-oa/items.json"
+    "items": "domain-g2-oa/items.json",
+    "explain": {
+     "pre": "domain-g2-oa/explain-pre.pdf",
+     "post": "domain-g2-oa/explain-post.pdf",
+     "pre_key": "domain-g2-oa/explain-pre-key.pdf",
+     "post_key": "domain-g2-oa/explain-post-key.pdf"
+    }
    },
    "items": 8,
    "minutes": 14,
@@ -667,7 +745,13 @@
     "post_key": "domain-g3-nbt/post-key.pdf",
     "pre_html": "domain-g3-nbt/pre.html",
     "post_html": "domain-g3-nbt/post.html",
-    "items": "domain-g3-nbt/items.json"
+    "items": "domain-g3-nbt/items.json",
+    "explain": {
+     "pre": "domain-g3-nbt/explain-pre.pdf",
+     "post": "domain-g3-nbt/explain-post.pdf",
+     "pre_key": "domain-g3-nbt/explain-pre-key.pdf",
+     "post_key": "domain-g3-nbt/explain-post-key.pdf"
+    }
    },
    "items": 8,
    "minutes": 15,
@@ -712,7 +796,13 @@
     "post_key": "domain-g3-oa/post-key.pdf",
     "pre_html": "domain-g3-oa/pre.html",
     "post_html": "domain-g3-oa/post.html",
-    "items": "domain-g3-oa/items.json"
+    "items": "domain-g3-oa/items.json",
+    "explain": {
+     "pre": "domain-g3-oa/explain-pre.pdf",
+     "post": "domain-g3-oa/explain-post.pdf",
+     "pre_key": "domain-g3-oa/explain-pre-key.pdf",
+     "post_key": "domain-g3-oa/explain-post-key.pdf"
+    }
    },
    "items": 16,
    "minutes": 30,
@@ -769,7 +859,13 @@
     "post_key": "domain-g3-nf/post-key.pdf",
     "pre_html": "domain-g3-nf/pre.html",
     "post_html": "domain-g3-nf/post.html",
-    "items": "domain-g3-nf/items.json"
+    "items": "domain-g3-nf/items.json",
+    "explain": {
+     "pre": "domain-g3-nf/explain-pre.pdf",
+     "post": "domain-g3-nf/explain-post.pdf",
+     "pre_key": "domain-g3-nf/explain-pre-key.pdf",
+     "post_key": "domain-g3-nf/explain-post-key.pdf"
+    }
    },
    "items": 8,
    "minutes": 15,
@@ -814,7 +910,13 @@
     "post_key": "domain-g3-md/post-key.pdf",
     "pre_html": "domain-g3-md/pre.html",
     "post_html": "domain-g3-md/post.html",
-    "items": "domain-g3-md/items.json"
+    "items": "domain-g3-md/items.json",
+    "explain": {
+     "pre": "domain-g3-md/explain-pre.pdf",
+     "post": "domain-g3-md/explain-post.pdf",
+     "pre_key": "domain-g3-md/explain-pre-key.pdf",
+     "post_key": "domain-g3-md/explain-post-key.pdf"
+    }
    },
    "items": 16,
    "minutes": 30,
@@ -869,7 +971,13 @@
     "post_key": "domain-g3-g/post-key.pdf",
     "pre_html": "domain-g3-g/pre.html",
     "post_html": "domain-g3-g/post.html",
-    "items": "domain-g3-g/items.json"
+    "items": "domain-g3-g/items.json",
+    "explain": {
+     "pre": "domain-g3-g/explain-pre.pdf",
+     "post": "domain-g3-g/explain-post.pdf",
+     "pre_key": "domain-g3-g/explain-pre-key.pdf",
+     "post_key": "domain-g3-g/explain-post-key.pdf"
+    }
    },
    "items": 8,
    "minutes": 15,
@@ -912,7 +1020,13 @@
     "post_key": "domain-g4-nbt/post-key.pdf",
     "pre_html": "domain-g4-nbt/pre.html",
     "post_html": "domain-g4-nbt/post.html",
-    "items": "domain-g4-nbt/items.json"
+    "items": "domain-g4-nbt/items.json",
+    "explain": {
+     "pre": "domain-g4-nbt/explain-pre.pdf",
+     "post": "domain-g4-nbt/explain-post.pdf",
+     "pre_key": "domain-g4-nbt/explain-pre-key.pdf",
+     "post_key": "domain-g4-nbt/explain-post-key.pdf"
+    }
    },
    "items": 12,
    "minutes": 24,
@@ -963,7 +1077,13 @@
     "post_key": "domain-g4-nf/post-key.pdf",
     "pre_html": "domain-g4-nf/pre.html",
     "post_html": "domain-g4-nf/post.html",
-    "items": "domain-g4-nf/items.json"
+    "items": "domain-g4-nf/items.json",
+    "explain": {
+     "pre": "domain-g4-nf/explain-pre.pdf",
+     "post": "domain-g4-nf/explain-post.pdf",
+     "pre_key": "domain-g4-nf/explain-pre-key.pdf",
+     "post_key": "domain-g4-nf/explain-post-key.pdf"
+    }
    },
    "items": 14,
    "minutes": 28,
@@ -1016,7 +1136,13 @@
     "post_key": "domain-g4-g/post-key.pdf",
     "pre_html": "domain-g4-g/pre.html",
     "post_html": "domain-g4-g/post.html",
-    "items": "domain-g4-g/items.json"
+    "items": "domain-g4-g/items.json",
+    "explain": {
+     "pre": "domain-g4-g/explain-pre.pdf",
+     "post": "domain-g4-g/explain-post.pdf",
+     "pre_key": "domain-g4-g/explain-pre-key.pdf",
+     "post_key": "domain-g4-g/explain-post-key.pdf"
+    }
    },
    "items": 9,
    "minutes": 18,
@@ -1061,7 +1187,13 @@
     "post_key": "domain-g4-md/post-key.pdf",
     "pre_html": "domain-g4-md/pre.html",
     "post_html": "domain-g4-md/post.html",
-    "items": "domain-g4-md/items.json"
+    "items": "domain-g4-md/items.json",
+    "explain": {
+     "pre": "domain-g4-md/explain-pre.pdf",
+     "post": "domain-g4-md/explain-post.pdf",
+     "pre_key": "domain-g4-md/explain-pre-key.pdf",
+     "post_key": "domain-g4-md/explain-post-key.pdf"
+    }
    },
    "items": 14,
    "minutes": 28,
@@ -1114,7 +1246,13 @@
     "post_key": "domain-g4-oa/post-key.pdf",
     "pre_html": "domain-g4-oa/pre.html",
     "post_html": "domain-g4-oa/post.html",
-    "items": "domain-g4-oa/items.json"
+    "items": "domain-g4-oa/items.json",
+    "explain": {
+     "pre": "domain-g4-oa/explain-pre.pdf",
+     "post": "domain-g4-oa/explain-post.pdf",
+     "pre_key": "domain-g4-oa/explain-pre-key.pdf",
+     "post_key": "domain-g4-oa/explain-post-key.pdf"
+    }
    },
    "items": 10,
    "minutes": 20,
@@ -1163,7 +1301,13 @@
     "post_key": "domain-g5-nbt/post-key.pdf",
     "pre_html": "domain-g5-nbt/pre.html",
     "post_html": "domain-g5-nbt/post.html",
-    "items": "domain-g5-nbt/items.json"
+    "items": "domain-g5-nbt/items.json",
+    "explain": {
+     "pre": "domain-g5-nbt/explain-pre.pdf",
+     "post": "domain-g5-nbt/explain-post.pdf",
+     "pre_key": "domain-g5-nbt/explain-pre-key.pdf",
+     "post_key": "domain-g5-nbt/explain-post-key.pdf"
+    }
    },
    "items": 14,
    "minutes": 28,
@@ -1216,7 +1360,13 @@
     "post_key": "domain-g5-nf/post-key.pdf",
     "pre_html": "domain-g5-nf/pre.html",
     "post_html": "domain-g5-nf/post.html",
-    "items": "domain-g5-nf/items.json"
+    "items": "domain-g5-nf/items.json",
+    "explain": {
+     "pre": "domain-g5-nf/explain-pre.pdf",
+     "post": "domain-g5-nf/explain-post.pdf",
+     "pre_key": "domain-g5-nf/explain-pre-key.pdf",
+     "post_key": "domain-g5-nf/explain-post-key.pdf"
+    }
    },
    "items": 14,
    "minutes": 28,
@@ -1269,7 +1419,13 @@
     "post_key": "domain-g5-md/post-key.pdf",
     "pre_html": "domain-g5-md/pre.html",
     "post_html": "domain-g5-md/post.html",
-    "items": "domain-g5-md/items.json"
+    "items": "domain-g5-md/items.json",
+    "explain": {
+     "pre": "domain-g5-md/explain-pre.pdf",
+     "post": "domain-g5-md/explain-post.pdf",
+     "pre_key": "domain-g5-md/explain-pre-key.pdf",
+     "post_key": "domain-g5-md/explain-post-key.pdf"
+    }
    },
    "items": 10,
    "minutes": 20,
@@ -1318,7 +1474,13 @@
     "post_key": "domain-g5-g/post-key.pdf",
     "pre_html": "domain-g5-g/pre.html",
     "post_html": "domain-g5-g/post.html",
-    "items": "domain-g5-g/items.json"
+    "items": "domain-g5-g/items.json",
+    "explain": {
+     "pre": "domain-g5-g/explain-pre.pdf",
+     "post": "domain-g5-g/explain-post.pdf",
+     "pre_key": "domain-g5-g/explain-pre-key.pdf",
+     "post_key": "domain-g5-g/explain-post-key.pdf"
+    }
    },
    "items": 8,
    "minutes": 16,
@@ -1365,7 +1527,13 @@
     "post_key": "domain-g5-oa/post-key.pdf",
     "pre_html": "domain-g5-oa/pre.html",
     "post_html": "domain-g5-oa/post.html",
-    "items": "domain-g5-oa/items.json"
+    "items": "domain-g5-oa/items.json",
+    "explain": {
+     "pre": "domain-g5-oa/explain-pre.pdf",
+     "post": "domain-g5-oa/explain-post.pdf",
+     "pre_key": "domain-g5-oa/explain-pre-key.pdf",
+     "post_key": "domain-g5-oa/explain-post-key.pdf"
+    }
    },
    "items": 8,
    "minutes": 16,
