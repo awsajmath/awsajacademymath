@@ -934,7 +934,8 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   // Resources (M20, Tim 11 Dec): a button next to Print with this lesson's paperclip items (resbtn.js)
   if (!window.AwsajRes) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'resbtn.js'; document.body.appendChild(sc); }
   // Number Fluency (M2, Tim 13-17 Dec): a button by Resources with quick facts for the class, one student or paper (numfluency.js)
-  if (!window.AwsajNF) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'numfluency.js'; document.body.appendChild(sc); }
+  // after classgrade.js (tools.js loads it with the homework): the grade that teaches a borrowed lesson
+  if (!window.AwsajNF) (window.AwsajClassGrade ? ['numfluency.js'] : ['classgrade.js', 'numfluency.js']).forEach(f => { const sc = document.createElement('script'); sc.async = false; sc.src = PLAYER_DIR + f; document.body.appendChild(sc); });
   // the class Progress store (progress_store.js, Tim 13 Dec): a Taught button beside Resources; it asks once at the last slide
   if (!(window.AwsajProgress && window.AwsajProgress.real)) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'progress_store.js'; document.body.appendChild(sc); }
   // the Board (M21, Tim 11 Dec): a blank whiteboard on the pen rail (board.js)

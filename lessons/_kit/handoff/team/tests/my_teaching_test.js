@@ -118,6 +118,11 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   ok(await p.locator('[data-mt-dialog]').count() === 0 && await p.locator('[data-mt-page]').count() === 1, 'Escape closes the guidance and stays on the page');
   // the intervention group follows the Grade 3 calendar
   ok(/follows the Grade 3 calendar/i.test(await p.locator(`[data-mt-group="${F}"]`).innerText()) && await p.locator(`[data-mt-group="${F}"] [data-mt-today] .ll-pdf`).count() === 1, 'the intervention group follows its calendar grade and has a lesson today');
+  // both tests at the end of a domain are required for an Intervention group (Tim, 25 Dec): the strand retest (Form B) on the
+  // school day before, then the grade level domain assessment; no lesson on those two days
+  const both = await p.evaluate(async F => { const T = AwsajTeaching, g = T.store.get().groups.find(x => x.id === F), D = await AwsajProgressPage.loadAll(), v = T.view(g, D), A = T.assess(v, D);
+    const e = A.all.filter(x => !x.prev && (x.kind === 'strand2' || x.kind === 'domain')); return { e: e.map(x => x.date + ' ' + x.kind + ' ' + (x.req ? 'req' : 'sug')), form: (e[0].files || {}).paper || '', on: v.seq.filter(q => e.some(x => x.date === q.date)).length }; }, F);
+  ok(both.e.join() === '2027-01-05 strand2 req,2027-01-06 domain req' && /\/B\.pdf$/.test(both.form) && both.on === 0, 'Intervention group: strand retest Tue 5 Jan and domain assessment Wed 6 Jan, both required, no lesson on them ' + JSON.stringify(both));
   // ----- the assessment day (Sun 10 Jan: Grade 3 Operations & Algebraic Thinking's domain assessment on its own day in the
   // pacing, the school day after its last lessons). Its lessons ended on Wed 6, so the stop pop-up opens too: Keep going for now
   await day('2027-01-06');   // S01 B (23 Dec): the domain assessment is on the last school day of its domain

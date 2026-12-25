@@ -106,6 +106,10 @@
           [['After A', p.afterA, p.afterAKey], ['After B', p.afterB, p.afterBKey]]); });
       h += '</section>';
     });
+    // Tim, 25 Dec ("Both tests"): what an Intervention group takes at the end of a domain
+    h += `<section class="al-blk al-place" data-al-end><div class="al-bh"><span class="al-bt">End of the domain: two tests</span><span class="al-bw">Both are required for Intervention groups</span></div>` +
+      `<div class="al-row al-c-violet"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('strand', 'STRAND RETEST')}<span class="al-rt">1. Strand retest: ${esc(s[1])}</span><span class="al-rs">Form B · the school day before the domain assessment</span></div>${AA.block3([['Form B', f.B, f.BKey]])}</div></div>` +
+      `<div class="al-row al-c-red"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('domain')}<span class="al-rt">2. Domain assessment of the grade</span><span class="al-rs">The last school day of the domain · open your grade's page to print it</span></div></div></div></section>`;
     return h + trackerStrand(slug);
   }
 

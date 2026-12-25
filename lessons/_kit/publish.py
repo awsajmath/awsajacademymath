@@ -124,10 +124,15 @@ def bundle_files():
     # the homework's quick facts come from its grade's fluency ladder (0.5 MB). A lesson shows its homework as its last part
     # (lessons/player/homework.js), so its own level of the ladder goes in its file: no lesson downloads the whole ladder.
     # The level is chosen as in lessons/paper/paper.js applyFluency
+    from build_classgrade import borrowed
+    borrow = borrowed()
     ladders = {}
     for k, v in out.items():
         p = (v.get('papers/homework-core') or {}).get('paper') or {}
         g = str(p.get('grade') or '').upper()
+        cg = borrow.get(k[:-2])                          # borrowed by one other grade's calendar: that grade's facts
+        if isinstance(cg, str) and g:
+            g = cg; p = dict(p, fluency=None, fluency_week=0)
         if g not in ladders:
             f = os.path.join(ROOT, 'lessons/papers/fluency', g + '.json')
             ladders[g] = json.load(open(f, encoding='utf-8')) if g and os.path.isfile(f) else None
@@ -284,14 +289,15 @@ def write():
     print('wrote _config.yml and .assetsignore')
     n = share_styles(write=True)
     print(f'moved the style of {len(n)} sheet, extra and assessment pages to {STYLE_DIR}/' if n else f'{STYLE_DIR}/ already up to date')
-    n = bundle(write=True)
-    print(f'wrote {len(n)} changed lesson files in {BUNDLE_DIR}/' if n else f'{BUNDLE_DIR}/ already up to date')
     if calendar_fresh():
         print(f'{CALENDAR} already up to date')
     else:
         r = subprocess.run(['node', os.path.join(ROOT, 'lessons/_kit/build_calendar.js')], cwd=ROOT)
         if r.returncode:
             print(f'{CALENDAR}: could not rebuild it here (needs Node and Playwright): run node lessons/_kit/build_calendar.js')
+    subprocess.run([sys.executable, os.path.join(ROOT, 'lessons/_kit/build_classgrade.py')], cwd=ROOT)   # from the calendar; the bundles use it
+    n = bundle(write=True)
+    print(f'wrote {len(n)} changed lesson files in {BUNDLE_DIR}/' if n else f'{BUNDLE_DIR}/ already up to date')
     import build_xp_index
     print(f'wrote {build_xp_index.OUT}' if build_xp_index.write() else f'{build_xp_index.OUT} already up to date')
 
@@ -331,6 +337,8 @@ def check():
     ok &= r
     r = calendar_fresh()
     print(f"{CALENDAR}: {'up to date' if r else 'OUT OF DATE (the pacing calendar in index.html changed): run node lessons/_kit/build_calendar.js (or publish.py --write) and commit'}")
+    ok &= r
+    r = subprocess.run([sys.executable, os.path.join(ROOT, 'lessons/_kit/build_classgrade.py'), '--check'], cwd=ROOT).returncode == 0
     ok &= r
     import build_xp_index
     r = build_xp_index.fresh()

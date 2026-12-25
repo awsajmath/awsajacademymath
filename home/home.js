@@ -1084,7 +1084,12 @@
       var wEnd = wks[Math.min(wks.length - 1, i0 + nW - 1)], wB = wks[Math.min(wks.length - 1, i0 + nW)];
       if (inc.strand) { var sf2 = A.pick(A.strandTest(T, S.id));
         add({ wk: wks[i0], day: 0, path: "intervention", kind: "placement", type: "Strand assessment · once per strand · Form A or Form B", name: S.name + " (where each student starts)", order: 0, key: "strand:" + S.id,
-          links: [{ label: "Form A", href: sf2.A }, { label: "Form B", href: sf2.B }, { label: "Key A", href: sf2.AKey }, { label: "Key B", href: sf2.BKey }] }); }
+          links: [{ label: "Form A", href: sf2.A }, { label: "Form B", href: sf2.B }, { label: "Key A", href: sf2.AKey }, { label: "Key B", href: sf2.BKey }] });
+        // Tim, 25 Dec ("Both tests"): the strand retest (Form B), on the school day before the grade's domain assessment that ends this work
+        var ex2 = out.filter(function (e) { return e.kind === "exam" && e.wk >= wks[i0]; }).sort(function (a, b) { return a.wk < b.wk ? -1 : a.wk > b.wk ? 1 : a.day - b.day; })[0];
+        if (ex2) { var w2 = ex2.wk, d2 = ex2.day - 1; if (d2 < 0) { var j2 = wks.indexOf(w2) - 1; while (j2 >= 0 && !(weekInfo(wks[j2]).days > 0)) j2--; if (j2 >= 0) { w2 = wks[j2]; d2 = weekInfo(w2).days - 1; } else d2 = 0; }
+          add({ wk: w2, day: d2, path: "intervention", kind: "placement", type: "Strand retest · Form B · the school day before the domain assessment", name: S.name + " (growth)", order: 4.8, key: "strand2:" + S.id + ":" + ex2.key,
+            links: [{ label: "Form B", href: sf2.B }, { label: "Key B", href: sf2.BKey }] }); } }
       if (inc.intervention) {
         var parts = A.stepChecks ? A.stepChecks(T, S.id, R.grade) : [];
         if (!parts.length) parts = [{ slug: S.id, name: S.name }];
@@ -1373,16 +1378,16 @@
       "When a unit ends, this step comes back as \u201cCheck my groups\u201d: a quick look that each group is still on the right pathway."],
     ["The site follows the school calendar: 38 school weeks, one domain at a time. This step shows the week, the domain you are in, its domain assessment day and the domain that comes next.",
       "Schedule by: the grade level pathway is highly recommended when any students are on it, because every strand is assessed at each transition."],
-    ["Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. The rest are suggested. Give the strand assessment to the whole class. How to read the results: stop at the grade where a student gets 0 or 1 right: that is a starting place. 0 or 1 right is a guide, not a rule: use your judgement.",
+    ["Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. Intervention groups also take the strand retest (Form B) at the end of the domain. The rest are suggested. Give the strand assessment to the whole class. How to read the results: stop at the grade where a student gets 0 or 1 right: that is a starting place. 0 or 1 right is a guide, not a rule: use your judgement.",
       "It helps to give it before you make groups, so the groups come from what you see. You can give it later and come back to this step."],
     ["Look for natural groupings: students whose starting places sit close together. Balance scores with how your students work together.",
       "It is recommended to form 1 to 3 groups. Whole-group learning is generally best when possible: it gives the most direct teaching time.",
       "The Intervention pathway is for students who are more than 2 years behind AND cannot access the grade level curriculum. Students who are low but can access it generally stay on grade level.",
       "This is guidance, not a rule. You can change the number of groups and their pathways at any time."],
     ["Teach each group's lessons day by day. My Teaching shows each group's week; mark lessons Taught or Skip there and the site keeps your place.",
-      "Intervention groups: teach the strand's lessons in order until the grade level group finishes its domain, then retake the strand assessment. If every group is on the Intervention pathway, teach until the pathway's schedule for that strand ends.",
+      "Intervention groups: teach the strand's lessons in order until the grade level group finishes its domain, then give the strand retest (Form B) and the domain assessment: both are required. If every group is on the Intervention pathway, teach until the pathway's schedule for that strand ends.",
       "When a group falls behind, My Teaching suggests ways to catch up."],
-    ["Give the unit assessments and, on the domain's last school day, the domain assessment. Mark each one given in My Teaching.",
+    ["Give the unit assessments and, on the domain's last school day, the domain assessment. Intervention groups take the strand retest (Form B) the school day before. Mark each one given in My Teaching.",
       "Then a new domain starts: the path loops back to step 2. Where are we in the year, give the next strand assessment, check your groups."]];
 
   // ---------- one group, as Home shows it: its block, today's lesson, the upcoming assessment and its step on Your path
