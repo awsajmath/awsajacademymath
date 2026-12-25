@@ -2031,7 +2031,7 @@
 },
 {
 "slug": "pk-build-numbers-beyond-10-10-13",
-"name": "Build numbers beyond 10 (10-13)",
+"name": "Build numbers beyond 10 (10 -13)",
 "ccss": [
 "K.CC.B.5",
 "K.NBT.A.1"
@@ -2066,7 +2066,7 @@
 },
 {
 "slug": "pk-build-numbers-beyond-10-10-13",
-"name": "Build numbers beyond 10 (10-13)",
+"name": "Build numbers beyond 10 (10 -13)",
 "ccss": [
 "K.CC.B.5",
 "K.NBT.A.1"
@@ -2095,7 +2095,7 @@
 "essential": [
 {
 "slug": "pk-build-numbers-beyond-10-10-13",
-"name": "Build numbers beyond 10 (10-13)",
+"name": "Build numbers beyond 10 (10 -13)",
 "ccss": [
 "K.CC.B.5",
 "K.NBT.A.1"
@@ -2788,14 +2788,14 @@
 "name": "Measurement & Data",
 "domain": "MD",
 "from": "W13",
-"to": "W17"
+"to": "W16"
 },
 {
 "id": "5",
 "name": "Geometry",
 "domain": "G",
 "from": "W17",
-"to": "W21"
+"to": "W20"
 },
 {
 "id": "2",
@@ -4151,7 +4151,7 @@
 "review": false
 },
 {
-"event": "Unit post-assessment \u00b7 Mass and Volume"
+"event": "Domain exam \u00b7 Measurement & Data"
 }
 ],
 "priority": [
@@ -4173,7 +4173,7 @@
 "review": false
 },
 {
-"event": "Unit post-assessment \u00b7 Mass and Volume"
+"event": "Domain exam \u00b7 Measurement & Data"
 }
 ],
 "essential": [
@@ -4201,11 +4201,8 @@
 },
 {
 "wk": "W17",
-"block": "4",
+"block": "5",
 "standard": [
-{
-"event": "Domain exam \u00b7 Measurement & Data"
-},
 {
 "event": "Strand placement assessment \u00b7 Geometry"
 },
@@ -4230,9 +4227,6 @@
 }
 ],
 "priority": [
-{
-"event": "Domain exam \u00b7 Measurement & Data"
-},
 {
 "event": "Strand placement assessment \u00b7 Geometry"
 },
@@ -4524,7 +4518,7 @@
 "review": false
 },
 {
-"event": "Unit post-assessment \u00b7 Shape"
+"event": "Domain exam \u00b7 Geometry"
 }
 ],
 "priority": [
@@ -4553,7 +4547,7 @@
 "review": false
 },
 {
-"event": "Unit post-assessment \u00b7 Shape"
+"event": "Domain exam \u00b7 Geometry"
 }
 ],
 "essential": [
@@ -4574,17 +4568,14 @@
 "review": false
 },
 {
-"event": "Unit post-assessment \u00b7 Shape"
+"event": "Domain exam \u00b7 Geometry"
 }
 ]
 },
 {
 "wk": "W21",
-"block": "5",
+"block": "2",
 "standard": [
-{
-"event": "Domain exam \u00b7 Geometry"
-},
 {
 "event": "Strand placement assessment \u00b7 Addition and Subtraction"
 },
@@ -4610,9 +4601,6 @@
 ],
 "priority": [
 {
-"event": "Domain exam \u00b7 Geometry"
-},
-{
 "event": "Strand placement assessment \u00b7 Addition and Subtraction"
 },
 {
@@ -4628,9 +4616,6 @@
 }
 ],
 "essential": [
-{
-"event": "Domain exam \u00b7 Geometry"
-},
 {
 "event": "Strand placement assessment \u00b7 Addition and Subtraction"
 },
@@ -5893,11 +5878,18 @@
 "event": "Unit pre-assessment \u00b7 Place Value"
 },
 {
-"slug": "g1-write-numbers-to-100-in-words",
-"name": "Write numbers to 100 in words",
+"slug": "g1-numbers-to-20",
+"name": "Numbers to 20",
 "ccss": [
-"1.NBT.A.1",
-"2.NBT.A.3"
+"1.NBT.B.2"
+],
+"review": false
+},
+{
+"slug": "g1-recognise-tens-and-ones",
+"name": "Recognize tens and ones",
+"ccss": [
+"1.NBT.B.2"
 ],
 "review": false
 }
@@ -5987,36 +5979,27 @@
 ],
 "essential": [
 {
-"slug": "g1-10s-on-the-number-line-to-100",
-"name": "10s on the number line to 100",
+"slug": "g1-use-a-place-value-chart",
+"name": "Use a place value chart",
+"ccss": [
+"1.NBT.B.2"
+],
+"review": false
+},
+{
+"slug": "g1-partition-numbers-to-100",
+"name": "Break apart numbers to 100",
+"ccss": [
+"1.NBT.B.2"
+],
+"review": false
+},
+{
+"slug": "g1-write-numbers-to-100-in-words",
+"name": "Write numbers to 100 in words",
 "ccss": [
 "1.NBT.A.1",
-"2.MD.B.6"
-],
-"review": false
-},
-{
-"slug": "g1-compare-numbers",
-"name": "Compare numbers",
-"ccss": [
-"1.NBT.B.3"
-],
-"review": false
-},
-{
-"slug": "g1-order-objects-and-numbers",
-"name": "Order objects and numbers",
-"ccss": [
-"1.NBT.B.3"
-],
-"review": false
-},
-{
-"slug": "g1-count-in-2s-5s-and-10s",
-"name": "Count in 2s, 5s and 10s",
-"ccss": [
-"1.NBT.A.1",
-"2.NBT.A.2"
+"2.NBT.A.3"
 ],
 "review": false
 }
@@ -6101,18 +6084,29 @@
 ],
 "essential": [
 {
-"slug": "g1-count-on-to-120",
-"name": "Count on to 120",
+"slug": "g1-10s-on-the-number-line-to-100",
+"name": "10s on the number line to 100",
 "ccss": [
-"1.NBT.A.1"
+"1.NBT.A.1",
+"2.MD.B.6"
 ],
 "review": false
 },
 {
-"event": "Unit post-assessment \u00b7 Place Value"
+"slug": "g1-compare-numbers",
+"name": "Compare numbers",
+"ccss": [
+"1.NBT.B.3"
+],
+"review": false
 },
 {
-"event": "Strand placement assessment \u00b7 Addition and Subtraction"
+"slug": "g1-order-objects-and-numbers",
+"name": "Order objects and numbers",
+"ccss": [
+"1.NBT.B.3"
+],
+"review": false
 }
 ]
 },
@@ -6184,17 +6178,27 @@
 ],
 "essential": [
 {
-"event": "Unit pre-assessment \u00b7 Addition and Subtraction"
-},
-{
-"slug": "g1-bonds-to-100-tens",
-"name": "Bonds to 100 (tens)",
+"slug": "g1-count-in-2s-5s-and-10s",
+"name": "Count in 2s, 5s and 10s",
 "ccss": [
-"1.NBT.B.2",
-"1.NBT.C.4",
-"K.OA.A.4"
+"1.NBT.A.1",
+"2.NBT.A.2"
 ],
 "review": false
+},
+{
+"slug": "g1-count-on-to-120",
+"name": "Count on to 120",
+"ccss": [
+"1.NBT.A.1"
+],
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Place Value"
+},
+{
+"event": "Strand placement assessment \u00b7 Addition and Subtraction"
 }
 ]
 },
@@ -6243,28 +6247,24 @@
 ],
 "essential": [
 {
+"event": "Unit pre-assessment \u00b7 Addition and Subtraction"
+},
+{
+"slug": "g1-bonds-to-100-tens",
+"name": "Bonds to 100 (tens)",
+"ccss": [
+"1.NBT.B.2",
+"1.NBT.C.4",
+"K.OA.A.4"
+],
+"review": false
+},
+{
 "slug": "g1-add-across-a-10",
 "name": "Add across a 10",
 "ccss": [
 "1.NBT.C.4",
 "1.OA.C.6"
-],
-"review": false
-},
-{
-"slug": "g1-10-more-10-less",
-"name": "10 more, 10 less",
-"ccss": [
-"1.NBT.C.5"
-],
-"review": false
-},
-{
-"slug": "g1-add-and-subtract-10s",
-"name": "Add and subtract 10s",
-"ccss": [
-"1.NBT.C.4",
-"1.NBT.C.6"
 ],
 "review": false
 }
@@ -6347,7 +6347,25 @@
 "review": false
 }
 ],
-"essential": []
+"essential": [
+{
+"slug": "g1-10-more-10-less",
+"name": "10 more, 10 less",
+"ccss": [
+"1.NBT.C.5"
+],
+"review": false
+},
+{
+"slug": "g1-add-and-subtract-10s",
+"name": "Add and subtract 10s",
+"ccss": [
+"1.NBT.C.4",
+"1.NBT.C.6"
+],
+"review": false
+}
+]
 },
 {
 "wk": "W07",
@@ -8240,7 +8258,7 @@
 "ccss": [
 "1.NBT.A.1"
 ],
-"review": true
+"review": false
 }
 ],
 "essential": [
@@ -8391,7 +8409,7 @@
 "ccss": [
 "1.G.A.3"
 ],
-"review": true
+"review": false
 }
 ],
 "essential": []
@@ -8451,7 +8469,7 @@
 "ccss": [
 "1.G.A.3"
 ],
-"review": true
+"review": false
 }
 ],
 "essential": []
@@ -8562,7 +8580,7 @@
 "ccss": [
 "1.NBT.B.3"
 ],
-"review": true
+"review": false
 }
 ],
 "essential": [
@@ -9502,7 +9520,7 @@
 "review": false
 },
 {
-"event": "Unit post-assessment \u00b7 Addition and Subtraction"
+"event": "Domain exam \u00b7 Number & Operations in Base Ten"
 }
 ],
 "essential": [
@@ -9515,9 +9533,6 @@
 "review": false
 },
 {
-"event": "Unit post-assessment \u00b7 Addition and Subtraction"
-},
-{
 "slug": "g2-measure-in-metres-and-centimetres",
 "name": "Measure in meters and centimeters",
 "ccss": [
@@ -9526,6 +9541,9 @@
 "4.MD.A.1"
 ],
 "review": false
+},
+{
+"event": "Domain exam \u00b7 Number & Operations in Base Ten"
 }
 ]
 },
@@ -9569,9 +9587,6 @@
 ],
 "priority": [
 {
-"event": "Domain exam \u00b7 Number & Operations in Base Ten"
-},
-{
 "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
 "name": "Add and subtract within 100 on a number line (jumps of tens and ones)",
 "ccss": [
@@ -9588,9 +9603,6 @@
 }
 ],
 "essential": [
-{
-"event": "Domain exam \u00b7 Number & Operations in Base Ten"
-},
 {
 "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
 "name": "Add and subtract within 100 on a number line (jumps of tens and ones)",
@@ -10918,9 +10930,6 @@
 ],
 "priority": [
 {
-"event": "Unit post-assessment \u00b7 Shape"
-},
-{
 "slug": "g2-recognise-and-describe-2d-shapes",
 "name": "Recognize and describe 2D shapes",
 "ccss": [
@@ -10928,6 +10937,9 @@
 "K.G.A.2"
 ],
 "review": true
+},
+{
+"event": "Domain exam \u00b7 Geometry"
 }
 ],
 "essential": [
@@ -10976,9 +10988,6 @@
 }
 ],
 "priority": [
-{
-"event": "Domain exam \u00b7 Geometry"
-},
 {
 "slug": "g2-apply-number-bonds-within-10",
 "name": "Apply number bonds within 10",
@@ -11384,7 +11393,7 @@
 "ccss": [
 "2.NBT.B.8"
 ],
-"review": true
+"review": false
 },
 {
 "slug": "g2-flexible-partitioning-of-numbers-to-1000",
@@ -11535,7 +11544,7 @@
 "ccss": [
 "2.G.A.1"
 ],
-"review": true
+"review": false
 },
 {
 "slug": "g2-add-money-us-dollars-cents",
@@ -11624,7 +11633,7 @@
 "ccss": [
 "2.NBT.A.2"
 ],
-"review": true
+"review": false
 }
 ],
 "essential": []
@@ -11771,7 +11780,7 @@
 "ccss": [
 "2.NBT.A.4"
 ],
-"review": true
+"review": false
 }
 ],
 "essential": []
@@ -11866,7 +11875,7 @@
 "name": "Operations & Algebraic Thinking",
 "domain": "OA",
 "from": "W05",
-"to": "W16"
+"to": "W15"
 },
 {
 "id": "2",
@@ -11880,20 +11889,20 @@
 "name": "Measurement & Data",
 "domain": "MD",
 "from": "W20",
-"to": "W31"
+"to": "W30"
 },
 {
 "id": "5",
 "name": "Geometry",
 "domain": "G",
 "from": "W31",
-"to": "W33"
+"to": "W32"
 },
 {
 "id": "E",
 "name": "Enrichment lessons",
 "domain": "E",
-"from": "W34",
+"from": "W33",
 "to": "W38"
 }
 ],
@@ -13100,7 +13109,7 @@
 "review": false
 },
 {
-"event": "Unit post-assessment \u00b7 Operations and Algebra"
+"event": "Domain exam \u00b7 Operations & Algebraic Thinking"
 }
 ],
 "priority": [
@@ -13121,7 +13130,7 @@
 "review": false
 },
 {
-"event": "Unit post-assessment \u00b7 Operations and Algebra"
+"event": "Domain exam \u00b7 Operations & Algebraic Thinking"
 }
 ],
 "essential": [
@@ -13141,16 +13150,16 @@
 "3.OA.D.9"
 ],
 "review": false
+},
+{
+"event": "Domain exam \u00b7 Operations & Algebraic Thinking"
 }
 ]
 },
 {
 "wk": "W16",
-"block": "1",
+"block": "2",
 "standard": [
-{
-"event": "Domain exam \u00b7 Operations & Algebraic Thinking"
-},
 {
 "event": "Domain exam \u00b7 Number & Operations in Base Ten"
 },
@@ -13171,9 +13180,6 @@
 ],
 "priority": [
 {
-"event": "Domain exam \u00b7 Operations & Algebraic Thinking"
-},
-{
 "event": "Strand placement assessment \u00b7 Fractions, Decimals and Percentages"
 },
 {
@@ -13189,9 +13195,6 @@
 },
 {
 "event": "Unit pre-assessment \u00b7 Fractions"
-},
-{
-"event": "Domain exam \u00b7 Operations & Algebraic Thinking"
 },
 {
 "event": "Domain exam \u00b7 Number & Operations in Base Ten"
@@ -14360,9 +14363,6 @@
 "event": "MAP Growth window (spring)"
 },
 {
-"event": "Unit post-assessment \u00b7 Statistics"
-},
-{
 "slug": "g3-count-squares",
 "name": "Count squares",
 "ccss": [
@@ -14379,6 +14379,9 @@
 "3.MD.C.6"
 ],
 "review": true
+},
+{
+"event": "Domain exam \u00b7 Measurement & Data"
 }
 ],
 "priority": [
@@ -14429,16 +14432,16 @@
 "3.G.A.1"
 ],
 "review": false
+},
+{
+"event": "Domain exam \u00b7 Measurement & Data"
 }
 ]
 },
 {
 "wk": "W31",
-"block": "4",
+"block": "5",
 "standard": [
-{
-"event": "Domain exam \u00b7 Measurement & Data"
-},
 {
 "slug": "g3-partition-shapes-into-equal-areas",
 "name": "Partition shapes into equal areas",
@@ -14476,9 +14479,6 @@
 }
 ],
 "essential": [
-{
-"event": "Domain exam \u00b7 Measurement & Data"
-},
 {
 "slug": "g3-partition-shapes-into-equal-areas",
 "name": "Partition shapes into equal areas",
@@ -14517,9 +14517,6 @@
 "review": false
 },
 {
-"event": "Unit post-assessment \u00b7 Shape"
-},
-{
 "slug": "g3-polygons",
 "name": "Polygons",
 "ccss": [
@@ -14534,6 +14531,9 @@
 "3.G.A.1"
 ],
 "review": true
+},
+{
+"event": "Domain exam \u00b7 Geometry"
 }
 ],
 "priority": [
@@ -14553,6 +14553,9 @@
 "3.G.A.1"
 ],
 "review": true
+},
+{
+"event": "Domain exam \u00b7 Geometry"
 }
 ],
 "essential": [
@@ -14574,17 +14577,14 @@
 "review": false
 },
 {
-"event": "Unit post-assessment \u00b7 Shape"
+"event": "Domain exam \u00b7 Geometry"
 }
 ]
 },
 {
 "wk": "W33",
-"block": "5",
+"block": "E",
 "standard": [
-{
-"event": "Domain exam \u00b7 Geometry"
-},
 {
 "slug": "g3-perimeter-on-a-grid",
 "name": "Perimeter on a grid",
@@ -14620,9 +14620,6 @@
 ],
 "priority": [
 {
-"event": "Domain exam \u00b7 Geometry"
-},
-{
 "slug": "g3-what-is-area",
 "name": "What is area?",
 "ccss": [
@@ -14648,9 +14645,6 @@
 }
 ],
 "essential": [
-{
-"event": "Domain exam \u00b7 Geometry"
-},
 {
 "slug": "g3-7-times-table-and-division-facts",
 "name": "7 times-table and division facts",
@@ -14907,7 +14901,7 @@
 "2.MD.B.6",
 "3.NF.A.2"
 ],
-"review": true
+"review": false
 },
 {
 "slug": "g3-equivalent-fractions-on-a-number-line",
@@ -15119,7 +15113,7 @@
 "ccss": [
 "3.MD.D.8"
 ],
-"review": true
+"review": false
 }
 ],
 "essential": [
@@ -15130,7 +15124,7 @@
 "2.MD.B.6",
 "3.NF.A.2"
 ],
-"review": true
+"review": false
 }
 ]
 },
@@ -18529,7 +18523,7 @@
 "ccss": [
 "4.NBT.B.5"
 ],
-"review": true
+"review": false
 },
 {
 "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
@@ -18537,7 +18531,7 @@
 "ccss": [
 "4.NBT.B.5"
 ],
-"review": true
+"review": false
 },
 {
 "slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
@@ -18545,7 +18539,7 @@
 "ccss": [
 "4.NBT.B.6"
 ],
-"review": true
+"review": false
 },
 {
 "slug": "g4-factors",
@@ -18603,7 +18597,7 @@
 "ccss": [
 "4.NBT.B.4"
 ],
-"review": true
+"review": false
 }
 ]
 },
@@ -18637,7 +18631,7 @@
 "name": "Measurement & Data",
 "domain": "MD",
 "from": "W17",
-"to": "W22"
+"to": "W21"
 },
 {
 "id": "5",
@@ -20538,6 +20532,9 @@
 "5.MD.C.5"
 ],
 "review": true
+},
+{
+"event": "Domain exam \u00b7 Measurement & Data"
 }
 ],
 "priority": [
@@ -20556,12 +20553,12 @@
 "5.G.A.1"
 ],
 "review": false
+},
+{
+"event": "Domain exam \u00b7 Measurement & Data"
 }
 ],
 "essential": [
-{
-"event": "Unit post-assessment \u00b7 Area, Perimeter and Volume"
-},
 {
 "slug": "g5-fraction-line-plots",
 "name": "Fraction line plots",
@@ -20569,16 +20566,16 @@
 "5.MD.B.2"
 ],
 "review": true
+},
+{
+"event": "Domain exam \u00b7 Measurement & Data"
 }
 ]
 },
 {
 "wk": "W22",
-"block": "4",
+"block": null,
 "standard": [
-{
-"event": "Domain exam \u00b7 Measurement & Data"
-},
 {
 "event": "Strand placement assessment \u00b7 Geometry"
 },
@@ -20588,9 +20585,6 @@
 ],
 "priority": [
 {
-"event": "Domain exam \u00b7 Measurement & Data"
-},
-{
 "event": "Strand placement assessment \u00b7 Geometry"
 },
 {
@@ -20598,9 +20592,6 @@
 }
 ],
 "essential": [
-{
-"event": "Domain exam \u00b7 Measurement & Data"
-},
 {
 "slug": "g4-read-and-plot-coordinates",
 "name": "Read and plot coordinates",
@@ -21237,7 +21228,7 @@
 "5.OA.A.2",
 "4.NBT.A.3"
 ],
-"review": true
+"review": false
 },
 {
 "slug": "g5-numbers-to-10000000",
