@@ -283,7 +283,7 @@
       const RG = window.AwsajRegen;
       if (RG && RG.list && RG.list.length) h += `<button class="pm-build" data-build="1">${LU('sparkles')}<span><b>Build an Extra Practice sheet</b><small>Pick this lesson's problem types, easier or harder, new numbers</small></span>${LU('chevron-right', 'lu-s')}</button>`;
       // Mastery Practice (mastery.js): its pages open in a new tab, to print there; the answer key is at the foot of the panel
-      if (L.masteryHtml) h += `<a class="pm-build" style="text-decoration:none" href="${esc(L.masteryHtml)}" target="_blank" rel="noopener">${LU('file-text')}<span><b>Mastery Practice</b><small>Charts, practice front and back, exit ticket</small></span>${LU('external-link', 'lu-s')}</a>`;
+      if (L.masteryHtml) h += `<a class="pm-build" style="text-decoration:none" href="${esc(L.masteryHtml)}&amp;print" target="_blank" rel="noopener">${LU('file-text')}<span><b>Mastery Practice</b><small>Charts, practice front and back, exit ticket</small></span>${LU('external-link', 'lu-s')}</a>`;
       // Homework (homework.js): the paper opens in a new tab, to print there
       const HW = window.AwsajHomework, hw = HW && HW.print;
       if (hw) h += `<a class="pm-build" style="text-decoration:none" href="${esc(hw)}" target="_blank" rel="noopener">${LU('house')}<span><b>Homework</b><small>The homework paper, to send home</small></span>${LU('external-link', 'lu-s')}</a>`;

@@ -9,12 +9,12 @@ def G(n): return f'{n} group' + ('' if n == 1 else 's')
 def Mul(n, k, way=None, t=None):
     r = n * k; way = way or ('dbl' if k in (2, 4) and n > 5 else 'skip' if n <= 5 else 'five'); e = f'{n} × {k}'
     d = dict(t=t or f'{e} =', q=bool(t), a=r, fin=f'{e} = {r}', sm=(e, str(r)), T=TO('×', n, k, r), w=(str(n + k), f'added {n} and {k}'), fix=f'It means {G(n)} of {k}.', title='Multiply: equal groups' if way == 'skip' else 'Double to multiply' if way == 'dbl' else 'Use 5 groups', ex=e, key=('Mul', n, k),
-             mk=[f'Make {G(n)}.', f'Put {k} counters in each group.', 'Count all the counters.'], se=[f'Draw {n} rows of {k} dots.', f'Count in {k}s.', f'Write {e}.'])
+             mk=[f'Make {G(n)}.', f'Put {k} counters in each group.', 'Count all the counters.'], se=[f'Draw {n} rows of {k} dots.', f'Count by {k}s.', f'Write {e}.'])
     row = lambda: array(n, k, None, labels=(f'= {r}',))
     if way == 'skip':
         L = [k * i for i in range(1, n + 1)]; h = max(1, n - 2)
-        d.update(st=[f'Say it: [[{n}]] groups of {k}', f'Count in {k}s: {J(L[:h])}, [[{J(L[h:])}]]', f'Write: {e} = [[{r}]]'], sy=f'I have {n} equal groups of {k}. / I count in {k}s.', F=(array(n, k), row()),
-                 C=[('See the groups', f'{{b:{n}}} rows. {{o:{k}}} in each row. {{b:{n}}} groups of {{o:{k}}}.', array(n, k, None, labels=(f'{n} × {k}',))), (f'Count in {k}s', f'Count 1 time for each group: {{o:{J(L)}}}.', line([0] + L, [f'+{k}'] * n, z=16)), ('Write', f'{{b:{n}}} × {{o:{k}}} = {{y:{r}}}. {{g:✓}}', pic_word(f'{e} = {r}', ' + '.join([str(k)] * n)))],
+        d.update(st=[f'See the groups: draw [[{n}]] groups of {k}', f'Count by {k}s: {J(L[:h])}, [[{J(L[h:])}]]', f'Write: {e} = [[{r}]]'], sy=f'I have {n} equal groups of {k}. / I count by {k}s.', F=(rings(n, k), rings(n, k, foot=f'{r} in all')), drawn=rings(n, k),
+                 C=[('See the groups', f'Draw {{b:{n}}} groups. Put {{o:{k}}} in each group.', rings(n, k)), (f'Count by {k}s', f'Count 1 time for each group: {{o:{J(L)}}}.', line([0] + L, [f'+{k}'] * n, z=16)), ('Write', f'{{b:{n}}} × {{o:{k}}} = {{y:{r}}}. {{g:✓}}', pic_word(f'{e} = {r}', ' + '.join([str(k)] * n)))],
                  bad=f'{e} is <b>not</b> {n} + {k}. It means {G(n)} of {k}.' if n + k != r else f'{e} means {G(n)} of {k}. Count every group.', say=f'“{n} groups of {k} make {r}.”')
     elif way == 'five':
         A, m = 5 * k, n - 5; B = m * k
@@ -67,8 +67,8 @@ def Track(k, a, up=True, mid=False):
     x0 = x - s; pt = [n_(v) for v in L]; hid = ['?' if v in (x, y) else n_(v) for v in L]; e2 = f'{y0} {sg} {k}'
     return Q(t=t, q=True, a=A, fin=f'The numbers are {A}', sm=(e2, str(y)), T=[dict(k='numberline', **{'from': min(L)}, to=max(L), step=k, labels='all', jumps=[[y0, y, f'{sg}{k}']]), *TO('+' if up else '-', y0, k, y)][:3], st=[f'Each jump is [[{sg} {k}]]', f'{x0} {sg} {k} = [[{x}]]', f'{y0} {sg} {k} = [[{y}]]'], sy=f'Each number is {k} {"more" if up else "less"}. / I {"add" if up else "take away"} {k} each time.',
              mk=[f'Put number cards in a line: {J(L[:3]) if not mid else J([L[0], L[2], L[4]])}.', f'Count {"on" if up else "back"} {k} each time.', 'Write the numbers on new cards.'], se=['Draw a number line.', f'Draw jumps of {k}.', 'Write the numbers.'], F=(line(hid, [f'{sg}{k}'] * 4, z=16), line(pt, [f'{sg}{k}'] * 4, z=16, ends=[i for i, v in enumerate(L) if v in (x, y)])), key=('Track', k, a, up, mid),
-             title=f'Count in {k}s' if up else f'Count back in {k}s', ex=', '.join(hid), w=(f'{x + 1}, {y + 1}', 'jumped 1 too many'), fix='Check each jump.', lv=0,
-             C=[('Find the jump', f'Each number is {{o:{k} {"more" if up else "less"}}}.', line(hid, [f'{sg}{k}'] * 4, z=16)), ('Jump', f'{x0} {sg} {{o:{k}}} = {{y:{x}}}. {y0} {sg} {{o:{k}}} = {{y:{y}}}.', lines((f'{x0} {sg} {k} = {x}', '#111'), (f'{y0} {sg} {k} = {y}', '#111'), z=28, y=52, g=50)), ('Write and check', f'All the jumps are {{o:{k}}}. {{g:✓}}', line(pt, [f'{sg}{k}'] * 4, z=16, ends=[i for i, v in enumerate(L) if v in (x, y)]))], bad=f'Do not count in 1s. Each jump is {k}.', say='“' + ', '.join(pt) + '.”')
+             title=f'Count by {k}s' if up else f'Count back in {k}s', ex=', '.join(hid), w=(f'{x + 1}, {y + 1}', 'jumped 1 too many'), fix='Check each jump.', lv=0,
+             C=[('Find the jump', f'Each number is {{o:{k} {"more" if up else "less"}}}.', line(hid, [f'{sg}{k}'] * 4, z=16)), ('Jump', f'{x0} {sg} {{o:{k}}} = {{y:{x}}}. {y0} {sg} {{o:{k}}} = {{y:{y}}}.', lines((f'{x0} {sg} {k} = {x}', '#111'), (f'{y0} {sg} {k} = {y}', '#111'), z=28, y=52, g=50)), ('Write and check', f'All the jumps are {{o:{k}}}. {{g:✓}}', line(pt, [f'{sg}{k}'] * 4, z=16, ends=[i for i, v in enumerate(L) if v in (x, y)]))], bad=f'Do not count by 1s. Each jump is {k}.', say='“' + ', '.join(pt) + '.”')
 
 
 # ------------------------------------------------------------------ doubles and halves
@@ -141,7 +141,7 @@ def tracks(r, k, lo=1, hi=7, top_=12):
 def table(k):
     def make(r, pick, calc, check, stories):
         R = r.randrange; c = []; tr = tracks(r, k); mi = lambda: Miss(turn(r, 'xdyw', c), R(2, 11), k); both = lambda t: story(t, '×', R(3, 11), k) if t in MUL else story(t, '÷', R(3, 11) * k, k)
-        ty = [calc(tr, lambda s: s.t[0] == 'W' and s.key[3], f'Count in {k}s'), calc(mi, lambda s: s.K[1] in 'xy' and int(s.a) in range(3, 8) and int(s.a) != k), stories('Solve a word problem', r.sample(MUL[:8], 4) + r.sample(SHARE[:6], 2) + [GROUP[R(3)]], both)]
+        ty = [calc(tr, lambda s: s.t[0] == 'W' and s.key[3], f'Count by {k}s'), calc(mi, lambda s: s.K[1] in 'xy' and int(s.a) in range(3, 8) and int(s.a) != k), stories('Solve a word problem', r.sample(MUL[:8], 4) + r.sample(SHARE[:6], 2) + [GROUP[R(3)]], both)]
         return ty, [pick(lambda: Miss('x', R(3, 11), k)), pick(lambda: story(MUL[8], '×', R(3, 10), k))]
     return make
 
