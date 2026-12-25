@@ -29,6 +29,7 @@
   "aa97ec8813": "Smaller: 3 boxes of 4 pens first (12). Then 30 boxes of 40.",
   "c9465dcd12": "Prerequisite first: 54 ÷ 9 = 6. Then 540 ÷ 9 = 60. Then 5,400 ÷ 90.",
   "3637e94c59": "Prerequisite first: 28 ÷ 4 = 7. Then say 2,800 as 28 hundreds.",
-  "6c2602388e": "Pair it: 8 × 50 = 400 and 80 × 50 = 4,000. Ask, which one is 80 × 50?"
+  "6c2602388e": "Pair it: 8 × 50 = 400 and 80 × 50 = 4,000. Ask, which one is 80 × 50?",
+  "b2416eae35": "Prerequisite first: count in 10s: 10 tens = 100, 15 tens = 150. Then 3 × 50."
  }
 }

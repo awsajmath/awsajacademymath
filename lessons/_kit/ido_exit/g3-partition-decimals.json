@@ -1,0 +1,11 @@
+{
+ "id": "G3_Partition_decimals",
+ "module": "g3_partition_decimals",
+ "gap": "The Exit breaks a number into 3 parts: ones, tenths and hundredths. The I Do part-whole model has only 2 parts.",
+ "swap": [
+  [
+   "ido-2",
+   "youdo-8"
+  ]
+ ]
+}

@@ -10,7 +10,7 @@
   {"n": 8, "say": "I pour pitcher A into pitcher B to find the total.", "ask": "What is the total?", "look_for": {"right": "900 mL", "mistake": "Writing 900 L."}},
   {"n": 9, "say": "I add the liters, then I add the milliliters.", "ask": "What is 3 L 500 mL + 2 L 400 mL?", "look_for": {"right": "5 L 900 mL", "mistake": "Writing 5,900 or 905."}},
   {"n": 10, "say": "1 L is 1,000 mL, so I take 310 from 1,000.", "ask": "How much water is left?", "look_for": {"right": "690 mL", "mistake": "Trying to work out 1 − 310."}},
-  {"n": 11, "say": "Let's pour pitcher A into pitcher B.", "ask": "What is 450 mL + 250 mL?", "look_for": {"right": "700 mL", "mistake": "Writes 600 mL: adds 400 + 200 and drops the two 50s."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 450 mL + 250 mL?", "look_for": {"right": "Sara: 700 mL", "mistake": "Ali: drops the two 50s."}},
   {"n": 12, "say": "Add the liters, then add the milliliters.", "ask": "What is 2 L 300 mL + 4 L 200 mL?", "look_for": {"right": "6 L 500 mL", "mistake": "Writing 6,500."}},
   {"n": 13, "say": "Liters and milliliters are different units, so they stay apart.", "ask": "Is 300 mL + 2 L = 302 mL true or false?", "look_for": {"right": "False. Liters and milliliters stay apart: 2 L 300 mL.", "mistake": "Circles True: adds 300 and 2 as if liters and milliliters are the same."}},
   {"n": 14, "say": "Change 1 L to 1,000 mL first.", "ask": "What is 1 L − 400 mL?", "look_for": {"right": "600 mL", "mistake": "Writing 600 L."}},

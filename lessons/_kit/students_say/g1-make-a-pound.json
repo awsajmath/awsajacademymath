@@ -27,6 +27,7 @@
   "984ce0909c": "2 balls cost [200] dh. / 57 needs [43] to make 100. / Then 100 more. | 57 + [43] = 100. / 43 + 100 = [143]. / He needs [143] dh.",
   "f5372b11ac": "6 and [4] *make 10*. | 6 + [4] = 10.",
   "417716fd74": "I count on / to the *next ten* first, / then in tens. | 74 + 6 = 80. / 80 + 20 = 100. / I need [26] dh.",
-  "86779867e8": "75 dh is *not equal to* / QR 1. | 25 + 25 = [50]. / [50] + 25 = [75]. / It is [false]."
+  "86779867e8": "75 dh is *not equal to* / QR 1. | 25 + 25 = [50]. / [50] + 25 = [75]. / It is [false].",
+  "dcb8678e65": "I count in *25s* / to 100. | 25, 50, 75, 100. / [4] coins make QR 1."
  }
 }

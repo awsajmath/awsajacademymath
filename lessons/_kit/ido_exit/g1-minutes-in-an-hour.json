@@ -1,0 +1,322 @@
+{
+ "id": "G1_Minutes_in_an_hour",
+ "module": "g1_minutes_in_an_hour",
+ "gap": "The Exit asks for the minutes in a quarter of an hour. The I Dos show a full hour, half an hour and 1 hour and 20 minutes.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"How many minutes? Find half an hour, then a quarter.\", svg=(lambda c, r: clock(None, r=r, fives=True).replace(\"<line\", f'<path d=\"M{c},{c} L{c},{c-r} A{r},{r} 0 0 1 {c},{c+r} Z\" fill=\"#dcecfb\" data-cell=\"0\"/><path d=\"M{c},{c} L{c},{c-r} A{r},{r} 0 0 1 {c+r},{c} Z\" fill=\"#8fc3f0\" data-cell=\"0\"/><line x1=\"{c}\" y1=\"{c-r}\" x2=\"{c}\" y2=\"{c+r}\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"{c}\" y1=\"{c}\" x2=\"{c+r}\" y2=\"{c}\" stroke=\"#222\" stroke-width=\"3\"/><line', 1))(152, 110), work=AN(frs(\"Half: {B}\", \"A quarter: {B}\"), \"30\", \"15\"), a=\"30; 15\", notes=\"Count in 5s from 12 to 6: 30 minutes. Count in 5s from 12 to 3: 15 minutes. Half of 30 is 15.\")",
+   "g": {
+    "intro": "In this problem we find half an hour and a quarter of an hour.",
+    "teach": "Half an hour is 12 around to the 6: 30 minutes. A quarter is half of that, 12 around to the 3: 15 minutes.",
+    "how": [
+     "Start at 12. Count in 5s to the 6: 30.",
+     "Start at 12. Count in 5s to the 3: 5, 10, 15.",
+     "Check: 15 + 15 = 30."
+    ],
+    "say": "Half an hour / is [30] minutes. | A *quarter* of an hour / is half of that: / [15] minutes.",
+    "tier": "Fewer: the quarter only. Move the minute hand from 12 to 3. Count 5, 10, 15.",
+    "watch": "Writing 3 for the quarter. Response: “Each number is 5 minutes. Count in 5s to the 3.”",
+    "concrete": [
+     "Fold a paper clock in half. Count in 5s from 12 to 6: 30.",
+     "Fold it in half again: a quarter.",
+     "Count in 5s from 12 to 3: 15."
+    ],
+    "visual": [
+     "Shade a clock from 12 to 6. Write 30.",
+     "Shade darker from 12 to 3. Write 15.",
+     "4 quarters fill the clock: 15, 30, 45, 60."
+    ],
+    "words": "Half an hour is 30 minutes. Half of 30 is 15, so a quarter is 15 minutes.",
+    "best": [
+     {
+      "k": "clock",
+      "time": "12:15",
+      "digital": false,
+      "hands": true
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 60,
+      "step": 5,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        15,
+        "15"
+       ],
+       [
+        15,
+        30,
+        "15"
+       ],
+       [
+        30,
+        45,
+        "15"
+       ],
+       [
+        45,
+        60,
+        "15"
+       ]
+      ]
+     },
+     {
+      "k": "fractioncircles",
+      "den": 4,
+      "shaded": 1
+     }
+    ]
+   },
+   "g3": {
+    "say": "A quarter is half of a half. Count in 5s to the 3.",
+    "ask": "How many minutes from 12 to 3?",
+    "right": "30 minutes; 15 minutes",
+    "mistake": "Writes 3: reads the clock number, not the minutes."
+   },
+   "steps": {
+    "goal": "We find: the minutes in half an hour and in a quarter of an hour.",
+    "steps": [
+     "Half an hour is 12 around to the 6.",
+     "Count in 5s to the 6: 5, 10, 15, 20, 25, 30.",
+     "A quarter of an hour is half of that: 12 around to the 3.",
+     "Count in 5s to the 3: 5, 10, 15.",
+     "So half an hour is 30 minutes. A quarter of an hour is 15 minutes."
+    ],
+    "why": "4 quarters make 1 hour: 15 + 15 + 15 + 15 = 60.",
+    "say": [
+     "Half an hour: 30 minutes.",
+     "A quarter: 12 to the 3.",
+     "It is 15 minutes."
+    ],
+    "answer": "Half an hour is 30 minutes. A quarter of an hour is 15 minutes.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Set a toy clock. Point the long hand to 12.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          12,
+          0,
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Move the long hand halfway around, to the 6. Count in 5s.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          12,
+          30,
+          {
+           "a": [
+            0,
+            30
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Go back to 12. Move it to the 3. Count in 5s.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          12,
+          15,
+          {
+           "a": [
+            0,
+            15
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Half an hour is 12 around to the 6. How many minutes?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          12,
+          30,
+          {
+           "a": [
+            0,
+            30
+           ],
+           "lab": "? minutes"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "A quarter is half of that: 12 around to the 3. How many minutes?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          12,
+          15,
+          {
+           "a": [
+            0,
+            15
+           ],
+           "lab": "? minutes"
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        12,
+        30,
+        {
+         "a": [
+          0,
+          30
+         ],
+         "lab": "half an hour"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        12,
+        30,
+        {
+         "a": [
+          0,
+          30
+         ]
+        }
+       ],
+       [
+        "trk",
+        [
+         "5",
+         "10",
+         "15",
+         "20",
+         "25",
+         "30"
+        ],
+        {}
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        12,
+        15,
+        {
+         "a": [
+          0,
+          15
+         ],
+         "lab": "a quarter of an hour"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        12,
+        15,
+        {
+         "a": [
+          0,
+          15
+         ]
+        }
+       ],
+       [
+        "trk",
+        [
+         "5",
+         "10",
+         "15"
+        ],
+        {}
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "clk",
+         12,
+         30,
+         {
+          "a": [
+           0,
+           30
+          ],
+          "lab": "half: 30 minutes"
+         }
+        ],
+        [
+         "clk",
+         12,
+         15,
+         {
+          "a": [
+           0,
+           15
+          ],
+          "lab": "a quarter: 15 minutes"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   "materials": "1 toy clock, 1 paper clock to fold"
+  }
+ }
+}

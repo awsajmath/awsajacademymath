@@ -1,0 +1,281 @@
+{
+ "id": "G2_Metres_centimetres_and_millimetres",
+ "module": "g2_metres_centimetres_and_millimetres",
+ "gap": "The Exit compares a number of cm with 1 m (50 cm and 1 m), so students must use 1 m = 100 cm. The I Do only compares 1 m with 1 cm.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"1. Write 1 m in cm. 2. Write &lt;, &gt; or =.\", work=f'<p class=\"big\">1 m = {BOX} cm</p><p class=\"big\">1 m {BOX} 80 cm</p>', a=\"100 · 1 m > 80 cm\", calc=False, notes=\"THINK ALOUD: The units are not the same. I change 1 m to 100 cm first. Now I compare 100 cm and 80 cm. 100 is more, so 1 m > 80 cm.\")",
+   "g": {
+    "intro": "In this problem we compare 1 m and 80 cm.",
+    "teach": "The units are different. Change 1 m to 100 cm first, then compare 100 and 80.",
+    "how": [
+     "1 m = 100 cm.",
+     "Compare 100 cm and 80 cm.",
+     "100 is more. Write >."
+    ],
+    "say": "I make the units / *the same*. | 1 m is [100] cm. / 100 is more than 80. / 1 m [>] 80 cm.",
+    "tier": "Give the fact: 1 m = 100 cm is written. Student compares 100 and 80.",
+    "watch": "Writing < (80 is more than 1). Response: “Change 1 m to cm first.”",
+    "concrete": [
+     "Lay down a meter stick: 100 cm.",
+     "Cut a string 80 cm long. Lay it next to the stick.",
+     "The meter stick is longer: 1 m > 80 cm."
+    ],
+    "visual": [
+     "Draw a bar for 1 m. Write 100 cm in it.",
+     "Draw a shorter bar under it. Write 80 cm.",
+     "The longer bar is 1 m."
+    ],
+    "words": "Are the units the same? Change first, then compare.",
+    "best": [
+     {
+      "k": "doublenumberline",
+      "top": {
+       "from": 0,
+       "to": 1,
+       "step": 1,
+       "label": "m"
+      },
+      "bottom": {
+       "from": 0,
+       "to": 100,
+       "step": 100,
+       "label": "cm"
+      },
+      "pairs": [
+       [
+        1,
+        100
+       ]
+      ]
+     },
+     {
+      "k": "compare",
+      "a": 100,
+      "b": 80,
+      "towers": false
+     },
+     {
+      "k": "convert",
+      "pair": "m-cm",
+      "rows": [
+       1
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "The units are different, so I change 1 m to 100 cm first.",
+    "ask": "Which is longer, 1 m or 80 cm?",
+    "right": "100 cm, so 1 m > 80 cm",
+    "mistake": "Writes <: compares 1 and 80, not 100 cm and 80 cm."
+   },
+   "steps": {
+    "goal": "We decide: <, > or = for 1 m and 80 cm.",
+    "steps": [
+     "The units are different: m and cm.",
+     "Change 1 m to cm: 1 m = 100 cm.",
+     "Compare 100 cm and 80 cm. 100 is more.",
+     "So 1 m > 80 cm. Write >."
+    ],
+    "why": "1 m is 100 cm, and 100 is more than 80.",
+    "say": [
+     "1 m = 100 cm.",
+     "100 is more than 80.",
+     "1 m > 80 cm."
+    ],
+    "answer": "1 m = 100 cm, so 1 m > 80 cm.",
+    "keep": [
+     {
+      "k": "cards",
+      "items": [
+       "1 m",
+       "80 cm"
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 m",
+        "parts": [
+         [
+          100,
+          "100 cm",
+          "b"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 m",
+        "parts": [
+         [
+          100,
+          "100 cm",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "80 cm",
+        "parts": [
+         [
+          80,
+          "80 cm",
+          "g"
+         ]
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "1 m",
+         "parts": [
+          [
+           100,
+           "100 cm",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "80 cm",
+         "parts": [
+          [
+           80,
+           "80 cm",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1 m > 80 cm"
+       ]
+      }
+     ]
+    ],
+    "fill": [
+     "100",
+     ">"
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Lay down a meter stick. How many cm is it?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "1 m",
+          "parts": [
+           [
+            100,
+            "? cm",
+            "b"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Lay a string of 80 cm under it. Which one is longer?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "1 m",
+          "parts": [
+           [
+            100,
+            "? cm",
+            "b"
+           ]
+          ]
+         },
+         {
+          "lab": "80 cm",
+          "parts": [
+           [
+            80,
+            "80 cm",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a bar for 1 m. Write it in cm.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "1 m",
+          "parts": [
+           [
+            100,
+            "? cm",
+            "b"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So draw a bar for 80 cm. Compare the 2 bars.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "1 m",
+          "parts": [
+           [
+            100,
+            "? cm",
+            "b"
+           ]
+          ]
+         },
+         {
+          "lab": "80 cm",
+          "parts": [
+           [
+            80,
+            "80 cm",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "1 meter stick, 1 string 80 cm long",
+   "show": [
+    "100",
+    ">"
+   ]
+  }
+ }
+}

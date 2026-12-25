@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Go up from 3 weeks to the line.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How tall is the plant?",
    "look_for": {
-    "right": "9",
-    "mistake": "Writes 8: reads the nearest labeled line, not the point at 9."
+    "right": "Reem: 9",
+    "mistake": "Yousef: reads the line below the point."
    }
   },
   {
@@ -109,7 +109,15 @@
     "mistake": "Circles False: reads the line at 4 minutes, which is 20 liters."
    }
   },
-  {"n": 13, "say": "Read the graph first. Then finish it.", "ask": "What is the distance on day 3?", "look_for": {"right": "Day 3 is 7 km. Points at (4, 9) and (5, 5), joined in order.", "mistake": "Reads another point on the line."}},
+  {
+   "n": 13,
+   "say": "Read the graph first. Then finish it.",
+   "ask": "What is the distance on day 3?",
+   "look_for": {
+    "right": "Day 3 is 7 km. Points at (4, 9) and (5, 5), joined in order.",
+    "mistake": "Reads another point on the line."
+   }
+  },
   {
    "n": 14,
    "say": "Check your answers and fix any mistakes.",
@@ -146,7 +154,15 @@
     "mistake": "Writes 12, the height at week 4."
    }
   },
-  {"n": 18, "say": "Read the graph first. Then finish it.", "ask": "What is the temperature at 10:00?", "look_for": {"right": "10:00 is 24°C. Points at 14:00, 32°C and 16:00, 28°C, joined in order.", "mistake": "Reads another point on the line."}},
+  {
+   "n": 18,
+   "say": "Read the graph first. Then finish it.",
+   "ask": "What is the temperature at 10:00?",
+   "look_for": {
+    "right": "10:00 is 24°C. Points at 14:00, 32°C and 16:00, 28°C, joined in order.",
+    "mistake": "Reads another point on the line."
+   }
+  },
   {
    "n": 19,
    "say": "Check your answers and fix any mistakes.",

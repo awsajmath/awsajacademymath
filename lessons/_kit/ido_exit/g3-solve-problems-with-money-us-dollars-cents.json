@@ -1,0 +1,381 @@
+{
+ "id": "G3_Solve_problems_with_money",
+ "module": "g3_solve_problems_with_money",
+ "gap": "Exit question 2 has 2 steps: multiply for 2 things, then add another price. Each I Do has only 1 step.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Ali buys 2 pens and 1 ruler. How much does he spend?\", svg=shop([(\"pen\", \"QR 1 and 75 dh\"), (\"pen\", \"QR 1 and 75 dh\"), (\"ruler\", \"QR 3 and 20 dh\")], s=90, fs=26), work=AN(fr(\"2 pens: QR {B} and {B} dh\") + fr(\"Total: QR {B} and {B} dh\"), \"3\", \"50\", \"6\", \"70\"), a=\"2 pens: QR 3 and 50 dh. Total: QR 6 and 70 dh\", notes=\"Step 1: 2 × QR 1 and 75 dh = QR 2 and 150 dh = QR 3 and 50 dh. Step 2: QR 3 and 50 dh + QR 3 and 20 dh = QR 6 and 70 dh.\")",
+   "g": {
+    "intro": "In this problem we do 2 steps: first multiply, then add.",
+    "teach": "2 pens cost the same, so multiply. Then add the ruler.",
+    "how": [
+     "Step 1: 2 × QR 1 = QR 2. 2 × 75 dh = 150 dh = QR 1 and 50 dh.",
+     "2 pens cost QR 3 and 50 dh.",
+     "Step 2: add the ruler. QR 3 and 50 dh + QR 3 and 20 dh = QR 6 and 70 dh."
+    ],
+    "say": "*First* I multiply. / 2 pens cost / QR [3] and [50] dh. | *Then* I add the ruler. / Ali spends / QR [6] and [70] dh.",
+    "tier": "Give the first step: 2 pens cost QR 3 and 50 dh is written. Student adds the ruler.",
+    "watch": "Writing QR 4 and 95 dh (only 1 pen). Response: “How many pens does Ali buy?”",
+    "concrete": [
+     "Make QR 1 and 75 dh with play money, 2 times. Put them together.",
+     "Exchange 100 dh for QR 1: QR 3 and 50 dh.",
+     "Add QR 3 and 20 dh. Count it all: QR 6 and 70 dh."
+    ],
+    "visual": [
+     "Draw a bar with 3 parts: pen, pen, ruler.",
+     "Write the price in each part.",
+     "Add the 2 pens first. Then add the ruler."
+    ],
+    "words": "What do we find first? What do we do next?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       175,
+       175,
+       320
+      ],
+      "unit": "dh"
+     },
+     {
+      "k": "barbuilder",
+      "story": "Ali buys 2 pens for QR 1 and 75 dh each and a ruler for QR 3 and 20 dh. How much does he spend?",
+      "target": {
+       "mode": "partwhole",
+       "whole": "?",
+       "parts": [
+        175,
+        175,
+        320
+       ],
+       "unit": "dh"
+      }
+     },
+     {
+      "k": "column",
+      "op": "+",
+      "a": 350,
+      "b": 320,
+      "mode": "steps"
+     }
+    ]
+   },
+   "g3": {
+    "say": "First I multiply for the 2 pens. Then I add the ruler.",
+    "ask": "How much are the 2 pens?",
+    "right": "QR 3 and 50 dh; total QR 6 and 70 dh",
+    "mistake": "Writes QR 4 and 95 dh: counts only 1 pen."
+   },
+   "steps": {
+    "goal": "We find: how much Ali spends.",
+    "steps": [
+     "Draw a bar model: 2 pens and 1 ruler.",
+     "Step 1: 2 pens. 2 × QR 1 = QR 2. 2 × 75 dh = 150 dh.",
+     "150 dh is QR 1 and 50 dh. 2 pens cost QR 3 and 50 dh.",
+     "Step 2: add the ruler. Riyals: 3 + 3. Dirhams: 50 + 20.",
+     "So Ali spends QR 6 and 70 dh."
+    ],
+    "why": "The 2 pens cost the same, so we multiply. Then we add the other price.",
+    "say": [
+     "First multiply: 2 pens.",
+     "Then add the ruler.",
+     "Ali spends QR 6 and 70 dh."
+    ],
+    "answer": "2 pens cost QR 3 and 50 dh. Ali spends QR 6 and 70 dh.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          250,
+          "pen",
+          "b"
+         ],
+         [
+          250,
+          "pen",
+          "b"
+         ],
+         [
+          320,
+          "ruler",
+          "o"
+         ]
+        ],
+        "top": "?"
+       }
+      ],
+      "fit": true
+     },
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "Riyals",
+       "Dirhams"
+      ],
+      "rows": [
+       [
+        "pen",
+        "1",
+        "75"
+       ],
+       [
+        "pen",
+        "1",
+        "75"
+       ],
+       [
+        "2 pens",
+        "2",
+        "150"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           100,
+           "100 dh = QR 1",
+           "g"
+          ],
+          [
+           50,
+           "50 dh",
+           "y"
+          ]
+         ],
+         "top": "150 dh"
+        }
+       ],
+       "fit": true
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "QR 2 + QR 1 and 50 dh",
+         30
+        ],
+        [
+         "eq",
+         "= QR 3 and 50 dh",
+         30
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "Riyals",
+       "Dirhams"
+      ],
+      "rows": [
+       [
+        "2 pens",
+        "3",
+        "50"
+       ],
+       [
+        "ruler",
+        "3",
+        "20"
+       ],
+       [
+        "Total",
+        "?",
+        "?"
+       ]
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          350,
+          "QR 3 and 50 dh",
+          "b"
+         ],
+         [
+          320,
+          "QR 3 and 20 dh",
+          "o"
+         ]
+        ],
+        "top": "QR 6 and 70 dh"
+       }
+      ],
+      "fit": true
+     }
+    ],
+    "pic": {
+     "make": [
+      [
+       "Make QR 1 and 75 dh with play money, 2 times. These are the 2 pens.",
+       {
+        "k": "tab",
+        "head": [
+         "",
+         "Riyals",
+         "Dirhams"
+        ],
+        "rows": [
+         [
+          "pen",
+          "1",
+          "75"
+         ],
+         [
+          "pen",
+          "1",
+          "75"
+         ]
+        ]
+       }
+      ],
+      [
+       "Put the dirhams together: 150 dh. Exchange 100 dh for QR 1.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            100,
+            "100 dh = QR 1",
+            "g"
+           ],
+           [
+            50,
+            "50 dh",
+            "y"
+           ]
+          ],
+          "top": "150 dh"
+         }
+        ],
+        "fit": true
+       }
+      ],
+      [
+       "Now add the ruler: QR 3 and 20 dh. Count all the money.",
+       {
+        "k": "tab",
+        "head": [
+         "",
+         "Riyals",
+         "Dirhams"
+        ],
+        "rows": [
+         [
+          "2 pens",
+          "3",
+          "50"
+         ],
+         [
+          "ruler",
+          "3",
+          "20"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a bar with 3 parts: pen, pen, ruler. The whole is the total.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            250,
+            "pen",
+            "b"
+           ],
+           [
+            250,
+            "pen",
+            "b"
+           ],
+           [
+            320,
+            "ruler",
+            "o"
+           ]
+          ],
+          "top": "?"
+         }
+        ],
+        "fit": true
+       }
+      ],
+      [
+       "The 2 pens cost the same. Write the price in each part. Multiply by 2.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            250,
+            "QR 1 and 75 dh",
+            "b"
+           ],
+           [
+            250,
+            "QR 1 and 75 dh",
+            "b"
+           ]
+          ],
+          "top": "2 pens: ?"
+         }
+        ],
+        "fit": true
+       }
+      ],
+      [
+       "So find the 2 pens first. Then add the ruler. What is the total?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            350,
+            "2 pens: ?",
+            "b"
+           ],
+           [
+            320,
+            "QR 3 and 20 dh",
+            "o"
+           ]
+          ],
+          "top": "?"
+         }
+        ],
+        "fit": true
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "Play money (riyal notes, dirham coins), 2 pens, 1 ruler"
+  }
+ }
+}

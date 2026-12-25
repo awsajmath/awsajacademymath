@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's count forward from 48, past 50.", "ask": "What numbers are missing?", "look_for": {"right": "50, 51, 52, 53, 54. The number after 49 is 50.", "mistake": "Says 49, 40: does not know 50 comes next."}},
   {"n": 9, "say": "Let's count forward from 94 to 100.", "ask": "What numbers are missing?", "look_for": {"right": "96, 97, 98, 99, 100. The number after 99 is 100.", "mistake": "Writes 910 or 200 after 99."}},
   {"n": 10, "say": "Let's count back from 70 and on from 71.", "ask": "What numbers are missing?", "look_for": {"right": "68, 69, 70, 71, 72, 73, 74", "mistake": "Writes 60 before 70: takes away 10, not 1."}},
-  {"n": 11, "say": "Complete the number track.", "ask": "What numbers are missing?", "look_for": {"right": "62, 63, 64. The number after 59 is 60.", "mistake": "Writes 72 or 70 (thinks the tens change again)."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What numbers are missing?", "look_for": {"right": "Khalid: 62, 63, 64. The number after 59 is 60.", "mistake": "Sara: changes the tens too soon."}},
   {"n": 12, "say": "Let's find the number after 69.", "ask": "What should Saad say?", "look_for": {"right": "70, seventy", "mistake": "Circles 17: mixes up seventeen and seventy."}},
   {"n": 13, "say": "Let's count forward from 71.", "ask": "Which numbers does Aisha say?", "look_for": {"right": "99, 80, 85, 76", "mistake": "Circles 70 or 64: forgets they come before 71."}},
   {"n": 14, "say": "Let's find the number Wafa missed.", "ask": "What number is missing?", "look_for": {"right": "90", "mistake": "Says 91: skips 90 like Wafa."}},

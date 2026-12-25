@@ -25,6 +25,7 @@
   "58dcd3288c": "Fewer: do 3 × ? = 18 only. Count in 3s to 18.",
   "33778e830a": "Fewer: do 4 × ? = 32 only. Count in 4s to 32.",
   "fa2f9dd9e1": "Give the first step: 15 × 2 = 30 is written. Student does 30 × 4.",
-  "a4ed75ecf1": "Smaller: 3 × 4 = b × 3 first. Ask, which factor is missing? Then the 3 factors."
+  "a4ed75ecf1": "Smaller: 3 × 4 = b × 3 first. Ask, which factor is missing? Then the 3 factors.",
+  "9f19c0d131": "Give the split: 6 = 3 × 2 is written. Student does 4 × 3, then doubles."
  }
 }

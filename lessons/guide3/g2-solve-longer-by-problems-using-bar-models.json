@@ -10,7 +10,7 @@
   {"n": 8, "say": "Find the gap: 45 − 28.", "ask": "How much longer is the red ribbon?", "look_for": {"right": "45 − 28 = ? · ? = 17 cm", "mistake": "Writing 73: adding."}},
   {"n": 9, "say": "The blue rope is 30 and 15 more.", "ask": "How long is the blue rope?", "look_for": {"right": "30 + 15 = ? · ? = 45 inches", "mistake": "Writes 15: gives how much longer, not the whole blue rope."}},
   {"n": 10, "say": "Find the gap: 9 − 5.", "ask": "How much longer is the pencil?", "look_for": {"right": "9 − 5 = ? · ? = 4 inches", "mistake": "Writing 9: the pencil's length."}},
-  {"n": 11, "say": "Find the gap: 52 − 36.", "ask": "How much longer is Omar's stick?", "look_for": {"right": "52 − 36 = ? · ? = 16 cm", "mistake": "Writing 88: adding."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How much longer is Omar's stick?", "look_for": {"right": "Hessa: 52 − 36 = ? · ? = 16 cm", "mistake": "Saad: adds the 2 lengths."}},
   {"n": 12, "say": "Find the gap: 7 − 2.", "ask": "How much longer is the straw?", "look_for": {"right": "7 − 2 = ? · ? = 5 inches", "mistake": "Writes 7: gives the straw's length, not the difference."}},
   {"n": 13, "say": "The yellow ribbon is 24 and 18 more.", "ask": "How long is the yellow ribbon?", "look_for": {"right": "24 + 18 = ? · ? = 42 cm", "mistake": "Writes 6: subtracts, but the yellow ribbon is the longer one."}},
   {"n": 14, "say": "The longer bar is the table, 60.", "ask": "How much longer is the table?", "look_for": {"right": "Bars: desk 48, table 60 · 60 − 48 = ? · ? = 12 inches", "mistake": "Puts 60 in the short bar: mixes up the table and the desk."}},

@@ -30,6 +30,7 @@
   "40c5794737": "Smaller: round 85 to the nearest 10 first (90). Then 8,500 to the nearest 1,000.",
   "4e5cd353f2": "Fewer: check 831 and 835 only. Say: 835 rounds up to 840.",
   "90307cab73": "Prerequisite first: say multiples of 1,000: 7,000, 8,000, 9,000. Ask, is 8,038 one of them?",
-  "d08360b2a0": "Smaller: round 482 to the nearest 10 and 100 first (480, 500). Then 326,482."
+  "d08360b2a0": "Smaller: round 482 to the nearest 10 and 100 first (480, 500). Then 326,482.",
+  "c9cb32a46f": "Choice of 2: 0 or 100. Ask, is 86 before or after 50?"
  }
 }

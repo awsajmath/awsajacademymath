@@ -113,20 +113,22 @@
   "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 3], [0, 3]], "c": "b", "sides": ["5 cm", "3 cm", "", ""], "t": "original"}, {"p": [[0, 0], [20, 0], [20, 12], [0, 12]], "c": "g", "sides": ["?", "?", "", ""], "t": "new"}]}, {"k": "tab", "head": ["", "original", "new"], "rows": [["length", "5 cm", "?"], ["width", "3 cm", "?"]], "first": true, "top": [[1, 2, "× 4"]]}, [{"k": "tab", "head": ["", "original", "new"], "rows": [["length", "5 cm", "?"], ["width", "3 cm", "?"]], "first": true, "top": [[1, 2, "× 4"]]}, {"k": "eq", "rows": ["5 × 4 = ?", "3 × 4 = ?"], "size": 32}], [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 3], [0, 3]], "c": "b", "sides": ["5 cm", "3 cm", "", ""], "t": "original"}, {"p": [[0, 0], [20, 0], [20, 12], [0, 12]], "c": "g", "sides": ["20 cm", "12 cm", "", ""], "t": "new"}]}, {"k": "gk", "p": [["eq", "5 × 4 = {b:20} cm", 32], ["eq", "3 × 4 = {b:12} cm", 32]]}]]
  },
  "ido-2": {
-  "goal": "We find: the sides of the new rectangle.",
+  "goal": "We find: the sides of the original rectangle.",
   "steps": [
-   "The original is 6 cm by 5 cm. Scale factor 4.",
-   "Table: original and new. Write × 4 on the arrow.",
-   "Multiply each side by 4.",
-   "So the new sides are 6 × 4 = 24 cm and 5 × 4 = 20 cm."
+   "The new rectangle is 32 cm by 12 cm. Scale factor 4.",
+   "Original to new is × 4. Go back from new to original: ÷ 4.",
+   "Divide each new side by 4.",
+   "So the original sides are 32 ÷ 4 = 8 cm and 12 ÷ 4 = 3 cm."
   ],
-  "why": "Scale factor 4: every side is 4 times as long.",
+  "why": "Division undoes multiplication. Check: 8 × 4 = 32 and 3 × 4 = 12.",
   "say": [
-   "Scale factor 4.",
-   "Every side × 4.",
-   "24 cm and 20 cm."
+   "The new sides are × 4.",
+   "Go back: ÷ 4.",
+   "8 cm and 3 cm."
   ],
-  "answer": "24 cm; 20 cm"
+  "answer": "8 cm; 3 cm.",
+  "keep": [{"k": "tab", "head": ["", "length", "width"], "rows": [["original", "?", "?"], ["new", "32 cm", "12 cm"]], "first": true}, [{"k": "tab", "head": ["", "length", "width"], "rows": [["original", "?", "?"], ["new", "32 cm", "12 cm"]], "first": true}, {"k": "eq", "rows": ["new ÷ 4 = original"]}], {"k": "bar", "rows": [{"lab": "length", "n": [4, 8, "?", "b"], "top": "32 cm"}, {"lab": "width", "n": [4, 3, "?", "g"], "top": "12 cm"}]}, [{"k": "tab", "head": ["", "length", "width"], "rows": [["original", "8 cm", "3 cm"], ["new", "32 cm", "12 cm"]], "first": true}, {"k": "eq", "rows": ["32 ÷ 4 = 8 cm", "12 ÷ 4 = 3 cm"]}]],
+  "pic": {"make": [["Cut strips of 32 cm and 12 cm. These are the new sides.", {"k": "bar", "rows": [{"lab": "length", "parts": [[32, "32 cm", "b"]]}, {"lab": "width", "parts": [[12, "12 cm", "g"]]}]}], ["Fold each strip into 4 equal parts. How long is 1 part?", {"k": "bar", "rows": [{"lab": "length", "n": [4, 8, "?", "b"]}, {"lab": "width", "n": [4, 3, "?", "g"]}]}]], "see": [["Look at the table. We know the new sides. Which row is empty?", {"k": "tab", "head": ["", "length", "width"], "rows": [["original", "?", "?"], ["new", "32 cm", "12 cm"]], "first": true}], ["Down is × 4. We go back up. What do we do with 32 and 12?", [{"k": "tab", "head": ["", "length", "width"], "rows": [["original", "?", "?"], ["new", "32 cm", "12 cm"]], "first": true}, {"k": "eq", "rows": ["32 ÷ 4 = ?", "12 ÷ 4 = ?"]}]]], "write": [{"k": "tab", "head": ["", "length", "width"], "rows": [["original", "?", "?"], ["new", "32 cm", "12 cm"]], "first": true}, [{"k": "tab", "head": ["", "length", "width"], "rows": [["original", "?", "?"], ["new", "32 cm", "12 cm"]], "first": true}, {"k": "eq", "rows": ["new ÷ 4 = original"]}], {"k": "bar", "rows": [{"lab": "length", "n": [4, 8, "?", "b"], "top": "32 cm"}, {"lab": "width", "n": [4, 3, "?", "g"], "top": "12 cm"}]}, [{"k": "tab", "head": ["", "length", "width"], "rows": [["original", "8 cm", "3 cm"], ["new", "32 cm", "12 cm"]], "first": true}, {"k": "eq", "rows": ["32 ÷ 4 = 8 cm", "12 ÷ 4 = 3 cm"]}]]}
  },
  "youdo-1": {
   "goal": "We find: the sides of the new rectangle.",

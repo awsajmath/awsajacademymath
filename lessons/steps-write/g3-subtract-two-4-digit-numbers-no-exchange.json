@@ -180,22 +180,22 @@
   "answer": "7,438 − 7,206 = 232."
  },
  "ido-1": {
-  "goal": "We find: 5,647 − 2,406 = .",
+  "goal": "We find: 6,859 − 437.",
   "steps": [
-   "Write 5,647 and 2,406 in a place value chart, ones under ones.",
-   "Ones: 7 − 6 = 1.",
-   "Tens: 4 − 0 = 4.",
-   "Hundreds: 6 − 4 = 2.",
-   "Thousands: 5 − 2 = 3.",
-   "So 5,647 − 2,406 = 3,241."
+   "Write 6,859 and 437 in a place value chart, ones under ones.",
+   "Ones: 9 − 7 = 2.",
+   "Tens: 5 − 3 = 2.",
+   "Hundreds: 8 − 4 = 4.",
+   "Thousands: 437 has none. 6 stays.",
+   "So 6,859 − 437 = 6,422."
   ],
-  "why": "We take each place from the same place, starting with the ones.",
+  "why": "We take each place from the same place. 437 has no thousands, so the thousands do not change.",
   "say": [
    "Ones under ones.",
    "Start with the ones.",
-   "5,647 − 2,406 = 3,241."
+   "6,859 − 437 = 6,422."
   ],
-  "answer": "5,647 − 2,406 = 3,241."
+  "answer": "6,859 − 437 = 6,422."
  },
  "pre-0": {
   "goal": "We find: 753 − 242 = .",

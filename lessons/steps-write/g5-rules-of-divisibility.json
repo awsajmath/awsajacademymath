@@ -380,37 +380,23 @@
   "fill": ["0", "0", "5"]
  },
  "ido-1": {
-  "goal": "We decide: is 513 divisible by 3? Is it divisible by 9?",
+  "goal": "We decide: is 522 divisible by 3 and by 9? Is the rule true?",
   "steps": [
-   "Add the digits: 5 + 1 + 3 = 9.",
-   "9 ÷ 3 = 3. The digit sum is divisible by 3.",
-   "9 ÷ 9 = 1. The digit sum is divisible by 9.",
-   "So 513 is divisible by 3 and by 9."
+   "Add the digits: 5 + 2 + 2 = 9.",
+   "9 is divisible by 3 and by 9. So 522 is too.",
+   "Now test the rule. 22 ends in 2.",
+   "Make groups of 4: 22 ÷ 4 = 5 r 2. 2 are left over.",
+   "So the rule is False. 22 ends in 2, but it is not divisible by 4."
   ],
-  "why": "Take the nines out of 513. The digit sum is what stays. It tells us about ÷ 3 and ÷ 9.",
+  "why": "“Every” means all numbers. 1 number that does not work is enough to show False.",
   "say": [
    "The digit sum is 9.",
-   "9 is divisible by 3.",
-   "9 is divisible by 9."
+   "Test 22 for the rule.",
+   "22 ÷ 4 = 5 r 2: False."
   ],
-  "answer": "513 is divisible by 3 and by 9.",
-  "pic": {
-   "fp": "14mhjv6",
-   "make": [
-    ["Make 513 with counters: 5 hundreds, 1 ten, 3 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 1, "O": 3}]}],
-    ["1 hundred is 99 and 1. 1 ten is 9 and 1. Take the nines away. 1 stays.", {"k": "tab", "head": ["1 counter", "take away", "stays"], "rows": [["100", "99", "1"], ["10", "9", "1"]]}],
-    ["1 stays from each counter. How many stay? 5 + 1 + 3 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 1, "O": 3}]}, {"k": "eq", "rows": ["5 + 1 + 3 = ?"]}]],
-    ["9 counters stay. Can you make groups of 9? Can you make groups of 3?", {"k": "arr", "r": 1, "c": 9, "as": "dot"}]
-   ],
-   "see": [
-    ["Look at the digits of 513. Add them. 5 + 1 + 3 = ?", {"k": "own", "marks": [["t", 267.4, 48.2, "?", "r", 34]]}],
-    ["5 + 1 + 3 = 9. Write 9 in the box. This is the digit sum.", {"k": "own", "marks": [["t", 267.4, 48.2, "9", "b", 34]]}],
-    ["Is 9 divisible by 3? Start jumps of 3. Do they land on 9?", [{"k": "own", "marks": [["t", 267.4, 48.2, "9", "b", 34]], "h": 130}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [9]}]],
-    ["Is 9 divisible by 9? Look at the nines: 0, 9, 18. Is 9 there?", [{"k": "own", "marks": [["t", 267.4, 48.2, "9", "b", 34]], "h": 130}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 9, "pts": [[9, "digit sum", "r"]]}]],
-    ["So write yes or no for ÷ 3 and for ÷ 9.", [{"k": "own", "marks": [["t", 267.4, 48.2, "9", "b", 34]], "h": 130}, {"k": "tab", "head": ["Number", "÷ 3?", "÷ 9?"], "rows": [["513", "?", "?"]], "first": true}]]
-   ]
-  },
-  "fill": [null, null, "Yes", "Yes"]
+  "answer": "522 is divisible by 3 and by 9. The rule is False: 22 ÷ 4 = 5 r 2.",
+  "keep": [{"k": "eq", "rows": ["5 + 2 + 2 = 9"], "size": 36}, {"k": "tab", "head": ["rule", "digit sum", "works?"], "rows": [["÷ 3", "9", "Yes"], ["÷ 9", "9", "Yes"]]}, [{"k": "gk", "p": [["cu", [[22, "r"]], {"per": 11}]]}, {"k": "gk", "p": [["eq", "22 ends in 2", 36]]}], [{"k": "grp", "n": 5, "each": 4, "left": 2, "as": "dot"}, {"k": "eq", "rows": ["22 ÷ 4 = 5 r 2"], "size": 36}], [{"k": "grp", "n": 5, "each": 4, "left": 2, "as": "dot"}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 4}]]}]],
+  "pic": {"make": [["Make 522 with counters. How many counters are there? 5 + 2 + 2 = ?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 2, "O": 2}]}], ["The digit sum is 9. Put 9 counters in groups of 3. Are any left over?", {"k": "grp", "n": 3, "each": 3, "as": "dot"}], ["Now test the rule. Put 22 counters in groups of 4. How many groups? How many are left over?", {"k": "gk", "p": [["cu", [[22, "r"]], {"per": 11}]]}]], "see": [["Is 9 divisible by 3 and by 9? Look at the 3s and the 9s.", [{"k": "eq", "rows": ["5 + 2 + 2 = 9"], "size": 36}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 3, "ring": [9]}]], ["Read the rule again. It says every number. Look for 1 number that does not work.", {"k": "cards", "items": ["2", "12", "22", "32", "42"]}], ["12 works: 12 ÷ 4 = 3. Now test 22.", {"k": "cards", "items": ["2", "12", "22", "32", "42"], "now": [2]}], ["Jump in 4s. Do the jumps land on 22?", {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": 4, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"]], "ring": [22]}]]}
  },
  "ido-2": {
   "goal": "We decide: is 84 divisible by 6?",

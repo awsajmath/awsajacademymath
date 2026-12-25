@@ -170,30 +170,20 @@
   }
  },
  "ido-1": {
-  "goal": "We find: how many dots in all.",
+  "goal": "We find: 2 parts that make 10.",
   "steps": [
-   "Look at the 2 groups of dots.",
-   "Look at each group. How many?",
-   "See 4 and 4. Count on from 4. How many?",
-   "So I see 4 and 4. There are 8 in all."
+   "Look. There are 10 boxes.",
+   "Color 7 boxes red. How many are left?",
+   "So color 3 yellow. 7 and 3 make 10."
   ],
-  "why": "Each group is a part. All the dots are the whole.",
+  "why": "Each color is a part. All 10 boxes are the whole.",
   "say": [
-   "I see 4 and 4.",
-   "There are 8 in all."
+   "I see 7 and 3.",
+   "There are 10 in all."
   ],
-  "answer": "I see 4 and 4. There are 8 in all.",
-  "pic": {
-   "fp": "4p2z27",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [0, 12, 455, 218]},
-    {"k": "own", "crop": [0, 12, 455, 218], "marks": [["path", "M53.400000000000006 46.400000000000006h69.6a20 20 0 0 1 20 20v69.6a20 20 0 0 1 -20 20h-69.6a20 20 0 0 1 -20 -20v-69.6a20 20 0 0 1 20 -20Z", "o"], ["path", "M331.9 46.400000000000006h69.6a20 20 0 0 1 20 20v69.6a20 20 0 0 1 -20 20h-69.6a20 20 0 0 1 -20 -20v-69.6a20 20 0 0 1 20 -20Z", "o"], ["t", 88.2, 206, "?", "k", 30], ["t", 366.7, 206, "?", "k", 30]]},
-    {"k": "own", "crop": [0, 12, 455, 218], "marks": [["path", "M53.400000000000006 46.400000000000006h69.6a20 20 0 0 1 20 20v69.6a20 20 0 0 1 -20 20h-69.6a20 20 0 0 1 -20 -20v-69.6a20 20 0 0 1 20 -20Z", "o"], ["t", 88.2, 206, "4", "k", 30], ["t", 366.7, 206, "4", "k", 30], ["paint", "M320.644 75.2a20.056 20.056 0 1 0 40.112 0a20.056 20.056 0 1 0 -40.112 0Z", "y", 1], ["paint", "M372.644 75.2a20.056 20.056 0 1 0 40.112 0a20.056 20.056 0 1 0 -40.112 0Z", "y", 1], ["paint", "M320.644 127.2a20.056 20.056 0 1 0 40.112 0a20.056 20.056 0 1 0 -40.112 0Z", "y", 1], ["paint", "M372.644 127.2a20.056 20.056 0 1 0 40.112 0a20.056 20.056 0 1 0 -40.112 0Z", "y", 1], ["t", 340.7, 75.2, "5", "k", 26], ["t", 392.7, 75.2, "6", "k", 26], ["t", 340.7, 127.2, "7", "k", 26], ["t", 392.7, 127.2, "?", "k", 18]]},
-    {"k": "own", "crop": [0, 12, 455, 218], "marks": [["path", "M53.400000000000006 46.400000000000006h69.6a20 20 0 0 1 20 20v69.6a20 20 0 0 1 -20 20h-69.6a20 20 0 0 1 -20 -20v-69.6a20 20 0 0 1 20 -20Z", "o"], ["path", "M331.9 46.400000000000006h69.6a20 20 0 0 1 20 20v69.6a20 20 0 0 1 -20 20h-69.6a20 20 0 0 1 -20 -20v-69.6a20 20 0 0 1 20 -20Z", "o"], ["t", 88.2, 206, "4", "k", 30], ["t", 366.7, 206, "4", "k", 30], ["t", 231, 206, "8 in all", "b", 36]]}
-   ]
-  }
+  "answer": "I see 7 and 3. There are 10 in all.",
+  "note": "Any 2 parts of 10 are right.",
+  "keep": [{"k": "own", "crop": [-4, -4, 466, 196]}, {"k": "own", "crop": [-4, -4, 466, 250], "marks": [["paint", "M4 4h90v90h-90Z", "r", 1], ["paint", "M94 4h90v90h-90Z", "r", 1], ["paint", "M184 4h90v90h-90Z", "r", 1], ["paint", "M274 4h90v90h-90Z", "r", 1], ["paint", "M364 4h90v90h-90Z", "r", 1], ["paint", "M4 94h90v90h-90Z", "r", 1], ["paint", "M94 94h90v90h-90Z", "r", 1], ["t", 100, 218, "7 red", "k", 34], ["t", 330, 218, "?", "k", 34]]}, {"k": "own", "crop": [-4, -4, 466, 250], "marks": [["paint", "M4 4h90v90h-90Z", "r", 1], ["paint", "M94 4h90v90h-90Z", "r", 1], ["paint", "M184 4h90v90h-90Z", "r", 1], ["paint", "M274 4h90v90h-90Z", "r", 1], ["paint", "M364 4h90v90h-90Z", "r", 1], ["paint", "M4 94h90v90h-90Z", "r", 1], ["paint", "M94 94h90v90h-90Z", "r", 1], ["paint", "M184 94h90v90h-90Z", "y", 1], ["paint", "M274 94h90v90h-90Z", "y", 1], ["paint", "M364 94h90v90h-90Z", "y", 1], ["t", 100, 218, "7 red", "b", 34], ["t", 330, 218, "3 yellow", "b", 34]]}]
  },
  "wedo-0": {
   "goal": "We find: how many dots in all.",

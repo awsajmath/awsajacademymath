@@ -174,32 +174,20 @@
   "note": "Other small things are right too."
  },
  "ido-1": {
-  "goal": "We find: what fits in each box.",
+  "goal": "We find: if the bucket or the cup holds more.",
   "steps": [
-   "Look at the 3 boxes.",
-   "Which box fits each thing?",
-   "Put the small car in the small box.",
-   "So the pencil and the bottle fit too."
+   "Look at the bucket and the cup.",
+   "Pour 1 cup in. Is the bucket full?",
+   "So the bucket holds more. Circle it."
   ],
-  "why": "A long thing needs a long box. A tall thing needs a tall box.",
+  "why": "Many cups go in before the bucket is full.",
   "say": [
-   "Small car, small box.",
-   "Long pencil, long box.",
-   "Tall bottle, tall box."
+   "Pour 1 cup in.",
+   "There is still room.",
+   "The bucket holds more."
   ],
-  "answer": "The car fits the small box. The pencil fits the long box. The bottle fits the tall box.",
-  "pic": {
-   "fp": "1mci8qe",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -6, 447, 308]},
-    {"k": "own", "crop": [-8, -6, 447, 308], "marks": [["paint", "M32 190h20v16q12 6 12 20v66q0 6 -6 6h-32q-6 0 -6 -6v-66q0 -14 12 -20Z", "b"], ["paint", "M29 182h26v10h-26Z", "g", 1], ["paint", "M140 250v-14h10l7 -13h20l9 13h10v14Z", "r", 1], ["paint", "M148 250a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "n", 1], ["paint", "M176 250a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "n", 1], ["paint", "M270 240h14v16h-14Z", "r", 1], ["paint", "M284 240h84v16h-84Z", "y", 1], ["paint", "M368 240l24 8l-24 8Z", "o"], ["t", 34, 142, "?", "k", 30], ["t", 191, 142, "?", "k", 30], ["t", 365, 95, "?", "k", 30]]},
-    {"k": "own", "crop": [-8, -6, 447, 308], "marks": [["paint", "M6 151v-14h10l7 -13h20l9 13h10v14Z", "r", 1], ["paint", "M14 151a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "n", 1], ["paint", "M42 151a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "n", 1], ["paint", "M32 190h20v16q12 6 12 20v66q0 6 -6 6h-32q-6 0 -6 -6v-66q0 -14 12 -20Z", "b"], ["paint", "M29 182h26v10h-26Z", "g", 1], ["paint", "M270 240h14v16h-14Z", "r", 1], ["paint", "M284 240h84v16h-84Z", "y", 1], ["paint", "M368 240l24 8l-24 8Z", "o"], ["t", 191, 142, "?", "k", 30], ["t", 365, 95, "?", "k", 30]]},
-    {"k": "own", "crop": [-8, -6, 447, 184], "marks": [["paint", "M6 151v-14h10l7 -13h20l9 13h10v14Z", "r", 1], ["paint", "M14 151a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "n", 1], ["paint", "M42 151a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "n", 1], ["paint", "M130 132h14v16h-14Z", "r", 1], ["paint", "M144 132h84v16h-84Z", "y", 1], ["paint", "M228 132l24 8l-24 8Z", "o"], ["paint", "M355 48h20v16q12 6 12 20v66q0 6 -6 6h-32q-6 0 -6 -6v-66q0 -14 12 -20Z", "b"], ["paint", "M352 40h26v10h-26Z", "g", 1]]}
-   ]
-  },
-  "note": "Other things that fit in a box are right too."
+  "answer": "The bucket holds more than the cup.",
+  "pic": {"fp": "zqnkh5", "first": true, "see": [], "write": [{"k": "own", "crop": [-6, -12, 284, 182]}, {"k": "own", "crop": [-6, -12, 284, 182], "marks": [["paint", "M11.7 38.5L116.3 38.5L102.5 153L25.5 153Z", "w"], ["paint", "M22.2459 126L105.754 126L102.5 153L25.5 153Z", "b"], ["paint", "M197 97.6L251 97.6L243 154L205 154Z", "w"], ["path", "M224 90Q145.0 4 66 110M71.6 107.8L66 110L66.5 104.0", "o"]]}, {"k": "own", "crop": [-6, -12, 284, 182], "marks": [["path", "M16 -4h96a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-96a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "wedo-0": {
   "goal": "We find: the bottle that holds more.",
@@ -227,29 +215,22 @@
   }
  },
  "wedo-1": {
-  "goal": "We find: if the bucket or the cup holds more.",
+  "goal": "We find: what fits in each box.",
   "steps": [
-   "Look at the bucket and the cup.",
-   "Pour 1 cup in. Is the bucket full?",
-   "So the bucket holds more. Circle it."
+   "Look at the 3 boxes.",
+   "Which box fits each thing?",
+   "Put the small car in the small box.",
+   "So the pencil and the bottle fit too."
   ],
-  "why": "Many cups go in before the bucket is full.",
+  "why": "A long thing needs a long box. A tall thing needs a tall box.",
   "say": [
-   "Pour 1 cup in.",
-   "There is still room.",
-   "The bucket holds more."
+   "Small car, small box.",
+   "Long pencil, long box.",
+   "Tall bottle, tall box."
   ],
-  "answer": "The bucket holds more than the cup.",
-  "pic": {
-   "fp": "zqnkh5",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -12, 284, 182]},
-    {"k": "own", "crop": [-6, -12, 284, 182], "marks": [["paint", "M11.7 38.5L116.3 38.5L102.5 153L25.5 153Z", "w"], ["paint", "M22.2459 126L105.754 126L102.5 153L25.5 153Z", "b"], ["paint", "M197 97.6L251 97.6L243 154L205 154Z", "w"], ["path", "M224 90Q145.0 4 66 110M71.6 107.8L66 110L66.5 104.0", "o"]]},
-    {"k": "own", "crop": [-6, -12, 284, 182], "marks": [["path", "M16 -4h96a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-96a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The car fits the small box. The pencil fits the long box. The bottle fits the tall box.",
+  "pic": {"fp": "1mci8qe", "first": true, "see": [], "write": [{"k": "own", "crop": [-8, -6, 447, 308]}, {"k": "own", "crop": [-8, -6, 447, 308], "marks": [["paint", "M32 190h20v16q12 6 12 20v66q0 6 -6 6h-32q-6 0 -6 -6v-66q0 -14 12 -20Z", "b"], ["paint", "M29 182h26v10h-26Z", "g", 1], ["paint", "M140 250v-14h10l7 -13h20l9 13h10v14Z", "r", 1], ["paint", "M148 250a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "n", 1], ["paint", "M176 250a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "n", 1], ["paint", "M270 240h14v16h-14Z", "r", 1], ["paint", "M284 240h84v16h-84Z", "y", 1], ["paint", "M368 240l24 8l-24 8Z", "o"], ["t", 34, 142, "?", "k", 30], ["t", 191, 142, "?", "k", 30], ["t", 365, 95, "?", "k", 30]]}, {"k": "own", "crop": [-8, -6, 447, 308], "marks": [["paint", "M6 151v-14h10l7 -13h20l9 13h10v14Z", "r", 1], ["paint", "M14 151a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "n", 1], ["paint", "M42 151a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "n", 1], ["paint", "M32 190h20v16q12 6 12 20v66q0 6 -6 6h-32q-6 0 -6 -6v-66q0 -14 12 -20Z", "b"], ["paint", "M29 182h26v10h-26Z", "g", 1], ["paint", "M270 240h14v16h-14Z", "r", 1], ["paint", "M284 240h84v16h-84Z", "y", 1], ["paint", "M368 240l24 8l-24 8Z", "o"], ["t", 191, 142, "?", "k", 30], ["t", 365, 95, "?", "k", 30]]}, {"k": "own", "crop": [-8, -6, 447, 184], "marks": [["paint", "M6 151v-14h10l7 -13h20l9 13h10v14Z", "r", 1], ["paint", "M14 151a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "n", 1], ["paint", "M42 151a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "n", 1], ["paint", "M130 132h14v16h-14Z", "r", 1], ["paint", "M144 132h84v16h-84Z", "y", 1], ["paint", "M228 132l24 8l-24 8Z", "o"], ["paint", "M355 48h20v16q12 6 12 20v66q0 6 -6 6h-32q-6 0 -6 -6v-66q0 -14 12 -20Z", "b"], ["paint", "M352 40h26v10h-26Z", "g", 1]]}]},
+  "note": "Other things that fit in a box are right too."
  },
  "wedo-2": {
   "goal": "We find: the full bottle and the empty bottle.",

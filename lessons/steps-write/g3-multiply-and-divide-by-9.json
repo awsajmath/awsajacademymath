@@ -127,22 +127,22 @@
   "answer": "There are 4 groups, so 4 × 9 = 36."
  },
  "ido-1": {
-  "goal": "We find: 6 × 9, using 6 × 10.",
+  "goal": "We find: the 4 facts in the fact family for the array.",
   "steps": [
-   "9 is 1 less than 10.",
-   "6 × 10 = 60.",
-   "Each of the 6 rows has 1 extra. Take away 6.",
-   "60 − 6 = 54.",
-   "So 6 × 10 = 60, and 6 × 9 = 60 − 6 = 54."
+   "Count the rows: 3. In each row: 9.",
+   "Count in 9s, 3 times: 9, 18, 27.",
+   "3 × 9 = 27. Turn it: 9 × 3 = 27.",
+   "Divide undoes multiply: 27 ÷ 3 = 9, 27 ÷ 9 = 3.",
+   "So 3 × 9 = 27, 9 × 3 = 27, 27 ÷ 3 = 9, 27 ÷ 9 = 3."
   ],
-  "why": "6 rows of 10, with 1 taken from each row, is 6 rows of 9: 54.",
+  "why": "3 rows of 9 is 27, so 27 splits back into 3 and 9.",
   "say": [
-   "9 is 1 less than 10.",
-   "6 × 10 = 60.",
-   "Take away 6.",
-   "60 − 6 = 54."
+   "3 rows of 9 is 27.",
+   "9 × 3 = 27.",
+   "27 ÷ 3 = 9.",
+   "27 ÷ 9 = 3."
   ],
-  "answer": "6 × 10 = 60, and 6 × 9 = 60 − 6 = 54."
+  "answer": "3 × 9 = 27, 9 × 3 = 27, 27 ÷ 3 = 9, 27 ÷ 9 = 3."
  },
  "wedo-0": {
   "goal": "We find: how many fish in each tank?",
@@ -163,22 +163,22 @@
   "answer": "There are 3 fish in each tank."
  },
  "wedo-1": {
-  "goal": "We find: the 4 facts in the fact family for the array.",
+  "goal": "We find: 6 × 9, using 6 × 10.",
   "steps": [
-   "Count the rows: 3. In each row: 9.",
-   "Count in 9s, 3 times: 9, 18, 27.",
-   "3 × 9 = 27. Turn it: 9 × 3 = 27.",
-   "Divide undoes multiply: 27 ÷ 3 = 9, 27 ÷ 9 = 3.",
-   "So 3 × 9 = 27, 9 × 3 = 27, 27 ÷ 3 = 9, 27 ÷ 9 = 3."
+   "9 is 1 less than 10.",
+   "6 × 10 = 60.",
+   "Each of the 6 rows has 1 extra. Take away 6.",
+   "60 − 6 = 54.",
+   "So 6 × 10 = 60, and 6 × 9 = 60 − 6 = 54."
   ],
-  "why": "3 rows of 9 is 27, so 27 splits back into 3 and 9.",
+  "why": "6 rows of 10, with 1 taken from each row, is 6 rows of 9: 54.",
   "say": [
-   "3 rows of 9 is 27.",
-   "9 × 3 = 27.",
-   "27 ÷ 3 = 9.",
-   "27 ÷ 9 = 3."
+   "9 is 1 less than 10.",
+   "6 × 10 = 60.",
+   "Take away 6.",
+   "60 − 6 = 54."
   ],
-  "answer": "3 × 9 = 27, 9 × 3 = 27, 27 ÷ 3 = 9, 27 ÷ 9 = 3."
+  "answer": "6 × 10 = 60, and 6 × 9 = 60 − 6 = 54."
  },
  "wedo-2": {
   "goal": "We decide: true or false, for each one.",

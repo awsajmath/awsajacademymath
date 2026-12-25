@@ -176,29 +176,20 @@
   }
  },
  "ido-1": {
-  "goal": "We find: how many cups there are.",
+  "goal": "We find: how many counters to put on the five frame.",
   "steps": [
-   "Look at the cups. 1 for each bear.",
-   "Touch each cup. Count. How many?",
-   "So there are 3 cups."
+   "Look at the claps.",
+   "Count the claps. How many?",
+   "So put 2 counters on the frame."
   ],
-  "why": "The last number we say tells how many.",
+  "why": "We put 1 counter for each clap.",
   "say": [
-   "Touch and count.",
-   "1, 2, 3.",
-   "3 cups in all."
+   "Clap, clap.",
+   "2 claps.",
+   "2 counters."
   ],
-  "answer": "There are 3 cups in all.",
-  "pic": {
-   "fp": "lkcdy6",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 430, 144]},
-    {"k": "own", "crop": [-6, -6, 430, 144], "marks": [["t", 55, 122, "1", "k", 34], ["t", 205, 122, "2", "k", 34], ["t", 355, 122, "?", "k", 34]]},
-    {"k": "own", "crop": [-6, -6, 430, 144], "marks": [["t", 55, 122, "1", "k", 34], ["t", 205, 122, "2", "k", 34], ["t", 355, 122, "3", "b", 42]]}
-   ]
-  }
+  "answer": "There are 2 claps, so we put 2 counters on the five frame.",
+  "pic": {"fp": "adyubv", "first": true, "see": [], "write": [{"k": "own", "crop": [-6, -6, 654, 164]}, {"k": "own", "crop": [-6, -6, 654, 164], "marks": [["t", 54, 131, "1", "k", 34], ["t", 170, 131, "? ", "o", 34]]}, {"k": "own", "crop": [-6, -6, 654, 164], "marks": [["t", 54, 131, "1", "k", 34], ["t", 170, 131, "2", "b", 42], ["paint", "M297 54a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "r", 1], ["paint", "M367 54a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "r", 1]]}]}
  },
  "wedo-0": {
   "goal": "We find: how many plates there are.",
@@ -299,29 +290,20 @@
   }
  },
  "wedo-4": {
-  "goal": "We find: how many counters to put on the five frame.",
+  "goal": "We find: how many cups there are.",
   "steps": [
-   "Look at the claps.",
-   "Count the claps. How many?",
-   "So put 2 counters on the frame."
+   "Look at the cups. 1 for each bear.",
+   "Touch each cup. Count. How many?",
+   "So there are 3 cups."
   ],
-  "why": "We put 1 counter for each clap.",
+  "why": "The last number we say tells how many.",
   "say": [
-   "Clap, clap.",
-   "2 claps.",
-   "2 counters."
+   "Touch and count.",
+   "1, 2, 3.",
+   "3 cups in all."
   ],
-  "answer": "There are 2 claps, so we put 2 counters on the five frame.",
-  "pic": {
-   "fp": "adyubv",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 654, 164]},
-    {"k": "own", "crop": [-6, -6, 654, 164], "marks": [["t", 54, 131, "1", "k", 34], ["t", 170, 131, "? ", "o", 34]]},
-    {"k": "own", "crop": [-6, -6, 654, 164], "marks": [["t", 54, 131, "1", "k", 34], ["t", 170, 131, "2", "b", 42], ["paint", "M297 54a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "r", 1], ["paint", "M367 54a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "r", 1]]}
-   ]
-  }
+  "answer": "There are 3 cups in all.",
+  "pic": {"fp": "lkcdy6", "first": true, "see": [], "write": [{"k": "own", "crop": [-6, -6, 430, 144]}, {"k": "own", "crop": [-6, -6, 430, 144], "marks": [["t", 55, 122, "1", "k", 34], ["t", 205, 122, "2", "k", 34], ["t", 355, 122, "?", "k", 34]]}, {"k": "own", "crop": [-6, -6, 430, 144], "marks": [["t", 55, 122, "1", "k", 34], ["t", 205, 122, "2", "k", 34], ["t", 355, 122, "3", "b", 42]]}]}
  },
  "youdo-0": {
   "goal": "We find: how many apples there are.",

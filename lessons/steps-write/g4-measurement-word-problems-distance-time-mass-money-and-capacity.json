@@ -101,21 +101,23 @@
   "answer": "467 rounds to 470."
  },
  "ido-2": {
-  "goal": "We find: QR 4.50 + QR 2.25 = ?",
+  "goal": "We find: how much water is left.",
   "steps": [
-   "Draw a bar model. The parts are QR 4.50 and QR 2.25.",
-   "Add the riyals: QR 4 + QR 2 = QR 6.",
-   "Add the dirhams: 50 dh + 25 dh = 75 dh.",
-   "So the total is QR 6 and 75 dh. With a point, that is QR 6.75."
+   "Change 1 L to mL: 1 L is 1,000 mL.",
+   "Draw a bar model. The whole is 1,000 mL. One part is 400 mL.",
+   "The other part is what is left.",
+   "Think in hundreds: 10 hundreds − 4 hundreds.",
+   "So 1,000 mL − 400 mL = 600 mL."
   ],
-  "why": "Riyals add to riyals. Dirhams add to dirhams. The point sits between them.",
+  "why": "The whole and the part must be in the same unit, so we change L to mL first.",
   "say": [
-   "Add the riyals.",
-   "Add the dirhams.",
-   "QR 6.75."
+   "Make the units the same.",
+   "1 L is 1,000 mL.",
+   "1,000 − 400 = 600.",
+   "600 mL is left."
   ],
-  "answer": "QR 6.75",
-  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[4, "QR 4", "r"], [2, "QR 2", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[50, "50 dh", "r"], [25, "25 dh", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["QR 6 and 75 dh = QR ?"]}]
+  "answer": "1 L = 1,000 mL. 1,000 mL − 400 mL = 600 mL. 600 mL is left.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 L", "b"]]}, {"parts": [[1, "1,000 mL", "g"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[400, "400 mL", "b"], [600, "", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[400, "400 mL", "b"], [600, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[1, "100", "b", "x"], [1, "100", "b", "x"], [1, "100", "b", "x"], [1, "100", "b", "x"], [1, "100", "y"], [1, "100", "y"], [1, "100", "y"], [1, "100", "y"], [1, "100", "y"], [1, "100", "y"]], "top": "10 hundreds"}]}, {"k": "bar", "rows": [{"parts": [[400, "400 mL", "b", "x"], [600, "600 mL", "y"]], "top": "1,000 mL"}]}]
  },
  "wedo-2": {
   "goal": "We find: QR 10 − QR 3.75 = ?",
@@ -232,23 +234,21 @@
   "keep": [0, {"k": "eq", "rows": ["4 × 150 = ?"]}, {"k": "bar", "rows": [{"parts": [[150, "150 g", "b"], [150, "150 g", "b"], [150, "150 g", "b"], [150, "150 g", "b"]], "under": [[0, 1, "300 g"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[150, "150 g", "b"], [150, "150 g", "b"], [150, "150 g", "b"], [150, "150 g", "b"]], "under": [[0, 1, "300 g"], [2, 3, "300 g"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[150, "150 g", "b"], [150, "150 g", "b"], [150, "150 g", "b"], [150, "150 g", "b"]], "under": [[0, 1, "300 g"], [2, 3, "300 g"]], "top": "600 g"}]}]
  },
  "youdo-2": {
-  "goal": "We find: how much water is left.",
+  "goal": "We find: QR 4.50 + QR 2.25 = ?",
   "steps": [
-   "Change 1 L to mL: 1 L is 1,000 mL.",
-   "Draw a bar model. The whole is 1,000 mL. One part is 400 mL.",
-   "The other part is what is left.",
-   "Think in hundreds: 10 hundreds − 4 hundreds.",
-   "So 1,000 mL − 400 mL = 600 mL."
+   "Draw a bar model. The parts are QR 4.50 and QR 2.25.",
+   "Add the riyals: QR 4 + QR 2 = QR 6.",
+   "Add the dirhams: 50 dh + 25 dh = 75 dh.",
+   "So the total is QR 6 and 75 dh. With a point, that is QR 6.75."
   ],
-  "why": "The whole and the part must be in the same unit, so we change L to mL first.",
+  "why": "Riyals add to riyals. Dirhams add to dirhams. The point sits between them.",
   "say": [
-   "Make the units the same.",
-   "1 L is 1,000 mL.",
-   "1,000 − 400 = 600.",
-   "600 mL is left."
+   "Add the riyals.",
+   "Add the dirhams.",
+   "QR 6.75."
   ],
-  "answer": "1 L = 1,000 mL. 1,000 mL − 400 mL = 600 mL. 600 mL is left.",
-  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 L", "b"]]}, {"parts": [[1, "1,000 mL", "g"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[400, "400 mL", "b"], [600, "", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[400, "400 mL", "b"], [600, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[1, "100", "b", "x"], [1, "100", "b", "x"], [1, "100", "b", "x"], [1, "100", "b", "x"], [1, "100", "y"], [1, "100", "y"], [1, "100", "y"], [1, "100", "y"], [1, "100", "y"], [1, "100", "y"]], "top": "10 hundreds"}]}, {"k": "bar", "rows": [{"parts": [[400, "400 mL", "b", "x"], [600, "600 mL", "y"]], "top": "1,000 mL"}]}]
+  "answer": "QR 6.75",
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[4, "QR 4", "r"], [2, "QR 2", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[50, "50 dh", "r"], [25, "25 dh", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["QR 6 and 75 dh = QR ?"]}]
  },
  "wedo-3": {
   "goal": "We find: the total minutes of practice in 4 days.",

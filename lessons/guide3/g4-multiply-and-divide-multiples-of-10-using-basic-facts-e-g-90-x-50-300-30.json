@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The fact is done: 3 × 5 tens = 15 tens.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 3 × 50?",
    "look_for": {
-    "right": "150",
-    "mistake": "Writes 15: forgets the tens."
+    "right": "Lulwa: 150",
+    "mistake": "Saad: forgets the tens."
    }
   },
   {

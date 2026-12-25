@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Compare the angle with a right angle and a straight line.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "About how big is the angle?",
    "look_for": {
-    "right": "165 (accept 150 to 175)",
-    "mistake": "Writes 90: does not compare with 180°."
+    "right": "Khalid: 165 (accept 150 to 175)",
+    "mistake": "Noor: does not compare the angle with 180°."
    }
   },
   {

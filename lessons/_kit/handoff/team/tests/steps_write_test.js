@@ -1,13 +1,13 @@
 // L5 Write it test: every problem listed in lessons/steps-write/<slug>.json opens Steps from that data ("write"), with its
 // goal, its Why and its last ("So ...") step as written. Write it alone (window.AWSAJ_CPA_OFF), like the other Steps tests.
-//   node lessons/_kit/handoff/team/tests/steps_write_test.js PORT
+//   node lessons/_kit/handoff/team/tests/steps_write_test.js PORT [regex of lessons]
 // Serve the repo root first: python3 -m http.server PORT
 const { chromium } = require('playwright'); const fs = require('fs'), path = require('path');
 const PORT = +(process.argv[2] || 8977), ROOT = path.resolve(__dirname, '../../../../..'), DIR = path.join(ROOT, 'lessons/steps-write');
 let pass = 0, fail = 0; const bad = m => { fail++; console.log('FAIL ' + m); };
 (async () => {
   const b = await chromium.launch();
-  for (const f of fs.readdirSync(DIR).filter(x => x.endsWith('.json')).sort()) {
+  for (const f of fs.readdirSync(DIR).filter(x => x.endsWith('.json') && (!process.argv[3] || new RegExp(process.argv[3]).test(x))).sort()) {
     const slug = f.replace(/\.json$/, ''), W = JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8'));
     // the data itself: a goal, 2 or more steps, a So last step and a Why
     for (const [q, w] of Object.entries(W)) {

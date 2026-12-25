@@ -33,36 +33,22 @@
   "answer": "The first 3 multiples of 3 are 3, 6 and 9. 3 × 2 = 6."
  },
  "ido-1": {
-  "goal": "We decide: which numbers are in the 7 times table?",
+  "goal": "We decide: is 47 a multiple of 4?",
   "steps": [
-   "Test each number: 7 × ☐ = ?",
-   "35 = 7 × 5. Yes. 70 = 7 × 10. Yes.",
-   "84: 70, 77, 84. 84 = 7 × 12. Yes.",
-   "5, 15, 43 and 79 have no 7 × fact. No.",
-   "So circle 35, 70 and 84."
+   "4 × 11 = 44. 4 × 12 = 48.",
+   "47 is between them. We do not land on it.",
+   "Multiples of 4 are even. 47 is odd.",
+   "So circle No. 47 is not a multiple of 4."
   ],
-  "why": "35 = 7 × 5, 70 = 7 × 10 and 84 = 7 × 12. The others are not in the 7s.",
+  "why": "Counting in 4s jumps from 44 to 48. It skips 47.",
   "say": [
-   "A multiple of 7",
-   "is in the 7 times table.",
-   "35, 70 and 84."
+   "4 × 11 = 44.",
+   "4 × 12 = 48.",
+   "47 is not a multiple of 4."
   ],
-  "answer": "35, 70 and 84 are in the 7 times table.",
-  "pic": {
-   "fp": "t1hx59",
-   "make": [
-    ["Make rows of 7 cubes. 5 full rows is 35.", {"k": "arr", "r": 5, "c": 7, "as": "cube"}],
-    ["Take 5 cubes. Can you fill a row of 7?", {"k": "arr", "r": 1, "c": 7, "on": 5, "as": "cube"}],
-    ["Take 15 cubes. Fill rows of 7. Is the last row full?", {"k": "arr", "r": 3, "c": 7, "on": 15, "as": "cube"}],
-    ["Try the other numbers. Are all the rows full, or are cubes left over?", {"k": "cards", "items": ["70", "84", "43", "79"]}]
-   ],
-   "see": [
-    ["Count in 7s on the number chart. Color 7, 14, 21, 28, 35.", {"k": "sq100", "nums": true, "upto": 90, "shade": [7, 14, 21, 28, 35]}],
-    ["Count on in 7s. Color every number you land on.", {"k": "sq100", "nums": true, "upto": 90, "shade": [7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84]}],
-    ["Find each number from the question. Look: is its square colored?", {"k": "sq100", "nums": true, "upto": 90, "shade": [7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84], "ring": [35, 84, 5, 70, 15, 43, 79]}],
-    ["So circle every multiple of 7.", {"k": "cards", "items": ["35", "84", "5", "70", "15", "43", "79"], "w": 7}]
-   ]
-  }
+  "answer": "No, 47 is not a multiple of 4.",
+  "keep": [[{"k": "line", "lo": 36, "hi": 48, "step": 4, "lab": [36, 40, 44, 48], "jumps": [[36, 40, "+4"], [40, 44, "+4"], [44, 48, "+4"]]}, {"k": "eq", "rows": ["4 × 11 = 44", "4 × 12 = 48"]}], {"k": "line", "lo": 36, "hi": 48, "step": 4, "lab": [36, 40, 44, 48], "jumps": [[36, 40, "+4"], [40, 44, "+4"], [44, 48, "+4"]], "pts": [[47, "47", "r"]]}, {"k": "cards", "items": [["44", "even"], ["48", "even"], ["47", "odd"]], "now": [2]}, [{"k": "line", "lo": 36, "hi": 48, "step": 4, "lab": [36, 40, 44, 48], "jumps": [[36, 40, "+4"], [40, 44, "+4"], [44, 48, "+4"]], "pts": [[47, "47", "r"]]}, {"k": "eq", "rows": ["47 is not a multiple of 4"]}]],
+  "makePics": [-1, {"k": "gk", "p": [["row", ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "4", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "8", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "12", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "16", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "20", "k", 26]], {"gap": 14}]]}, {"k": "gk", "p": [["row", ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "4", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "8", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "12", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "16", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "20", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "24", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "28", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "32", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "36", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "40", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "44", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "48", "k", 26]], {"gap": 14}]]}]
  },
  "wedo-0": {
   "goal": "We find: the 4 numbers, and what they are multiples of.",
@@ -378,22 +364,22 @@
   }
  },
  "youdo-4": {
-  "goal": "We decide: is 47 a multiple of 4?",
+  "goal": "We decide: which numbers are in the 7 times table?",
   "steps": [
-   "4 × 11 = 44. 4 × 12 = 48.",
-   "47 is between them. We do not land on it.",
-   "Multiples of 4 are even. 47 is odd.",
-   "So circle No. 47 is not a multiple of 4."
+   "Test each number: 7 × ☐ = ?",
+   "35 = 7 × 5. Yes. 70 = 7 × 10. Yes.",
+   "84: 70, 77, 84. 84 = 7 × 12. Yes.",
+   "5, 15, 43 and 79 have no 7 × fact. No.",
+   "So circle 35, 70 and 84."
   ],
-  "why": "Counting in 4s jumps from 44 to 48. It skips 47.",
+  "why": "35 = 7 × 5, 70 = 7 × 10 and 84 = 7 × 12. The others are not in the 7s.",
   "say": [
-   "4 × 11 = 44.",
-   "4 × 12 = 48.",
-   "47 is not a multiple of 4."
+   "A multiple of 7",
+   "is in the 7 times table.",
+   "35, 70 and 84."
   ],
-  "answer": "No, 47 is not a multiple of 4.",
-  "keep": [[{"k": "line", "lo": 36, "hi": 48, "step": 4, "lab": [36, 40, 44, 48], "jumps": [[36, 40, "+4"], [40, 44, "+4"], [44, 48, "+4"]]}, {"k": "eq", "rows": ["4 × 11 = 44", "4 × 12 = 48"]}], {"k": "line", "lo": 36, "hi": 48, "step": 4, "lab": [36, 40, 44, 48], "jumps": [[36, 40, "+4"], [40, 44, "+4"], [44, 48, "+4"]], "pts": [[47, "47", "r"]]}, {"k": "cards", "items": [["44", "even"], ["48", "even"], ["47", "odd"]], "now": [2]}, [{"k": "line", "lo": 36, "hi": 48, "step": 4, "lab": [36, 40, 44, 48], "jumps": [[36, 40, "+4"], [40, 44, "+4"], [44, 48, "+4"]], "pts": [[47, "47", "r"]]}, {"k": "eq", "rows": ["47 is not a multiple of 4"]}]],
-  "makePics": [-1, {"k": "gk", "p": [["row", ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "4", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "8", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "12", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "16", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "20", "k", 26]], {"gap": 14}]]}, {"k": "gk", "p": [["row", ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "4", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "8", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "12", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "16", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "20", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "24", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "28", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "32", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "36", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "40", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "44", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "48", "k", 26]], {"gap": 14}]]}]
+  "answer": "35, 70 and 84 are in the 7 times table.",
+  "pic": {"fp": "t1hx59", "make": [["Make rows of 7 cubes. 5 full rows is 35.", {"k": "arr", "r": 5, "c": 7, "as": "cube"}], ["Take 5 cubes. Can you fill a row of 7?", {"k": "arr", "r": 1, "c": 7, "on": 5, "as": "cube"}], ["Take 15 cubes. Fill rows of 7. Is the last row full?", {"k": "arr", "r": 3, "c": 7, "on": 15, "as": "cube"}], ["Try the other numbers. Are all the rows full, or are cubes left over?", {"k": "cards", "items": ["70", "84", "43", "79"]}]], "see": [["Count in 7s on the number chart. Color 7, 14, 21, 28, 35.", {"k": "sq100", "nums": true, "upto": 90, "shade": [7, 14, 21, 28, 35]}], ["Count on in 7s. Color every number you land on.", {"k": "sq100", "nums": true, "upto": 90, "shade": [7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84]}], ["Find each number from the question. Look: is its square colored?", {"k": "sq100", "nums": true, "upto": 90, "shade": [7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84], "ring": [35, 84, 5, 70, 15, 43, 79]}], ["So circle every multiple of 7.", {"k": "cards", "items": ["35", "84", "5", "70", "15", "43", "79"], "w": 7}]]}
  },
  "youdo-5": {
   "goal": "We decide: which number is not a multiple of 8?",

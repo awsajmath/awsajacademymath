@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Run your finger to the end of the shaded part only.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are the equivalent fractions?",
    "look_for": {
-    "right": "2/3 = 4/6 = 8/12",
-    "mistake": "Reads the whole row, not the shaded part."
+    "right": "Rashid: 2/3 = 4/6 = 8/12",
+    "mistake": "Dana: counts the whole row."
    }
   },
   {

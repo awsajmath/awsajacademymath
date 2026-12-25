@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "10,000 lives in the ten thousands, so we take 1 from that digit.",
-   "ask": "What is 10,000 less than 312,368?",
+   "say": "Each jump is 1,000 less, so watch the thousands: 32, 31, 30.",
+   "ask": "Which number is wrong?",
    "look_for": {
-    "right": "302,368",
-    "mistake": "Writes 32,368: drops the 0."
+    "right": "28,368. It should be 29,368.",
+    "mistake": "Says all are right: does not check the last jump."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Find the tens digit and add 1 to it.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 10 more than 245,163?",
    "look_for": {
-    "right": "245,173",
-    "mistake": "Writes 245,164: adds 1 to the ones."
+    "right": "Lulwa: 245,173",
+    "mistake": "Yousef: adds 1 to the ones."
    }
   },
   {

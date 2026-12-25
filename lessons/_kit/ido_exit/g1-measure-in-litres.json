@@ -1,0 +1,338 @@
+{
+ "id": "G1_Measure_in_litres",
+ "module": "g1_measure_in_litres",
+ "gap": "The Exit's second question asks students to choose liters or milliliters. No I Do chooses a unit.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"1. Circle the unit for a bucket of water. 2. Read the volume.\", svg=jug(8, maxv=10, n=5, labels=\"all\", unit=\"\", fs=34, w=170), work=choices([\"liters\", \"milliliters\"]) + AN(fr(\"Volume = {B}\"), \"8 L\"), a=\"8 L; liters\", notes=\"A bucket holds a lot of water, so we use liters. Each line is worth 2 L. The water is on 8: 8 L.\")",
+   "g": {
+    "intro": "In this problem we choose the unit. Then we read the volume.",
+    "teach": "A bucket holds a lot of water, so we use liters. Milliliters are for a little water, like a spoon.",
+    "how": [
+     "Is it a lot or a little? A lot: circle liters.",
+     "Read 2 numbers: 2 and 4. Each line is 2 L.",
+     "Count 2, 4, 6, 8. The water is on 8.",
+     "Write 8 L."
+    ],
+    "say": "A bucket holds a *lot* of water. / I use [liters]. | Each line is [2] L. / The volume is [8] L.",
+    "tier": "Fewer: sort 2 things first. A spoon: a little. A bucket: a lot. Then circle liters.",
+    "watch": "Circling milliliters. Response: “Is a bucket big or small? Big: liters.”",
+    "concrete": [
+     "Show a bucket, a 1 L bottle and a spoon.",
+     "The bucket holds many bottles: use liters. The spoon holds a little: use milliliters.",
+     "Pour water up to the 8 line. Count in 2s: 2, 4, 6, 8."
+    ],
+    "visual": [
+     "Draw a big bucket and a small spoon.",
+     "Write L by the bucket and mL by the spoon.",
+     "Point to the lines: 2, 4, 6, 8. Stop at the water."
+    ],
+    "words": "A lot of water: liters. A little water: milliliters.",
+    "best": [
+     {
+      "k": "jug",
+      "value": 8,
+      "max": 10,
+      "step": 2,
+      "minor": 1,
+      "unit": "l"
+     },
+     {
+      "k": "jug",
+      "scale": false,
+      "jugs": [
+       0.9,
+       0.2
+      ],
+      "label": "Big or small container"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 10,
+      "step": 2,
+      "labels": "all",
+      "marks": [
+       {
+        "at": 8,
+        "show": "?",
+        "answer": 8
+       }
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "A bucket holds a lot of water, so I use liters.",
+    "ask": "Is a bucket a lot of water or a little?",
+    "right": "liters; 8 L",
+    "mistake": "Circles milliliters: thinks they are for all water."
+   },
+   "steps": {
+    "goal": "We decide: liters or milliliters. Then we find the volume.",
+    "steps": [
+     "A bucket is big. It holds a lot of water.",
+     "A lot of water: liters. A little water: milliliters.",
+     "From 2 to 4 is 1 line. 1 line is 2 L.",
+     "Count in 2s to the water: 2, 4, 6, 8.",
+     "So circle liters. The volume is 8 L."
+    ],
+    "why": "Liters are for a lot of water. The lines go up in 2s.",
+    "say": [
+     "A bucket holds a lot: liters.",
+     "Each line is 2 L.",
+     "The volume is 8 L."
+    ],
+    "answer": "liters. The volume is 8 L.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "em",
+        "🪣",
+        "a bucket: a lot of water",
+        110
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "em",
+         "🪣",
+         "a lot: liters",
+         100
+        ],
+        [
+         "em",
+         "🥄",
+         "a little: milliliters",
+         100
+        ],
+        {
+         "gap": 60
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "jug",
+        10,
+        2,
+        8,
+        {
+         "u": "L",
+         "l": 2
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "jug",
+         10,
+         2,
+         8,
+         {
+          "u": "L",
+          "l": 2
+         }
+        ],
+        [
+         "trk",
+         [
+          "2",
+          "4",
+          "6",
+          "8"
+         ],
+         {}
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "jug",
+         10,
+         2,
+         8,
+         {
+          "u": "L",
+          "l": 2
+         }
+        ],
+        [
+         "col",
+         [
+          "opt",
+          [
+           [
+            "liters",
+            "now"
+           ],
+           "milliliters"
+          ],
+          {
+           "per": 4
+          }
+         ],
+         [
+          "eq",
+          "Volume = {b:8} L",
+          36
+         ]
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Show a bucket. Does it hold a lot or a little?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "em",
+          "🪣",
+          "a bucket",
+          110
+         ]
+        ]
+       }
+      ],
+      [
+       "Show a spoon. Does it hold a lot or a little?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "em",
+          "🥄",
+          "a spoon",
+          110
+         ]
+        ]
+       }
+      ],
+      [
+       "Pour water in a bucket up to this line. Count in 2s.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "jug",
+          10,
+          2,
+          8,
+          {
+           "u": "L",
+           "l": 2
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "A lot: liters. A little: milliliters. Which one is a bucket?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "em",
+           "🪣",
+           "a bucket: ?",
+           100
+          ],
+          [
+           "em",
+           "🥄",
+           "a spoon: milliliters",
+           100
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Read 2 numbers: 2 and 4. Each line is 2 more.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "jug",
+          10,
+          2,
+          8,
+          {
+           "u": "L",
+           "l": 2
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Find the top of the water. Which line is it on?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "jug",
+          10,
+          2,
+          8,
+          {
+           "u": "L",
+           "l": 2
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "1 bucket, 1 L bottles, 1 spoon",
+   "show": {
+    "v": [
+     "8 L"
+    ],
+    "pick": [
+     0
+    ]
+   }
+  }
+ }
+}

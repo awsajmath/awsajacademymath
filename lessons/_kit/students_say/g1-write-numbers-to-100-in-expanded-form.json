@@ -28,6 +28,7 @@
   "f096d43e59": "93 is 9 tens, 3 ones. / 9 tens is *worth* [90]. | 93 = [90] + 3. / I circle [b)].",
   "c3bc987b09": "A rod is *1 ten*. / 7 tens is 70. | [7] tens and [1] one. / 70 + 1 = [71].",
   "8e1d15e3e0": "90 is *9 tens*. / 5 is 5 ones. | 5 + 90 = [95], / not 59. / It is [false].",
-  "9fe18cb5a6": "The *parts* / are 60 and 6. | 66 = [60] + 6."
+  "9fe18cb5a6": "The *parts* / are 60 and 6. | 66 = [60] + 6.",
+  "afb14178c3": "6 tens / is *worth* 60. | 64 is equal to / [60] plus 4."
  }
 }

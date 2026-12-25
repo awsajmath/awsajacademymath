@@ -31,6 +31,7 @@
   "a98ca01bbe": "The *rule* is subtract 4. / I take away 4 / from each input. | 12 − 4 = [8]. / 15 − 4 = [11].",
   "af1accecb9": "A *rule* must work / for every pair. / 4 + 3 is 7, not 8. | 4 [× 2] = 8. / The rule is [multiply by 2]. / 7 [× 2] = [14].",
   "2fb0c96cfe": "The *rule* is add 8. / To go back, / I *take away* 8. | 12 − 8 = [4]. / 19 − 8 = [11].",
-  "bbf1804116": "Each box / adds *6* more eggs. | The rule is [multiply by 6]. / 4 [× 6] = [24] eggs. / 5 [× 6] = [30] eggs."
+  "bbf1804116": "Each box / adds *6* more eggs. | The rule is [multiply by 6]. / 4 [× 6] = [24] eggs. / 5 [× 6] = [30] eggs.",
+  "5495832c7f": "Each output is more / than its *input*, / by the same amount. | 3 [+ 10] = 13. / The rule is [add 10]. / 9 [+ 10] = [19]."
  }
 }

@@ -25,6 +25,8 @@
   "6f7ea5b9f4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "5b499bde18": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "40bc002cc9": "Smaller: how many 50 dh coins make QR 1? Then QR 2, then QR 3.",
-  "183c287121": "Prerequisite first: QR 6 is how many dirhams? Then ask, true or false, 62 dh?"
+  "183c287121": "Prerequisite first: QR 6 is how many dirhams? Then ask, true or false, 62 dh?",
+  "61d6ce5d87": "Fewer: do the notes only (QR 2 = 200 dh). Then count the coins.",
+  "a56a10548a": "Smaller: 200 dh is QR 2 first. Then 273 dh."
  }
 }

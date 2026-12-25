@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Divide by 3, then multiply by 2.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 2/3 of 27?",
    "look_for": {
-    "right": "9. 18.",
-    "mistake": "Writes 9: forgets to multiply by 2."
+    "right": "Reem: 9. 18.",
+    "mistake": "Hamad: finds 1 part and forgets to multiply by 2."
    }
   },
   {

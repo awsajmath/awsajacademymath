@@ -1,0 +1,89 @@
+{
+ "id": "G5_Short_division",
+ "module": "g5_short_division",
+ "gap": "The Exit asks how many tables 349 guests need, so the remainder needs 1 more table. No I Do uses a remainder in a story.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"859 guests come to a wedding. 6 guests sit at each table. How many tables do we need?\", svg=B(859, 6, rbox=True), work=AN(fr(\"859 ÷ 6 = {B} r {B}\") + fr(\"{B} tables\"), \"143\", \"1\", \"144\"), a=\"143 r 1; 144 tables (1 more for the guest left)\", notes=\"8 ÷ 6 = 1 r 2: exchange, 25 tens. 25 ÷ 6 = 4 r 1: exchange, 19 ones. 19 ÷ 6 = 3 r 1. 143 full tables and 1 guest left: 144 tables.\")",
+   "g": {
+    "intro": "In this problem we divide guests into tables. We think about the remainder.",
+    "teach": "859 ÷ 6 = 143 r 1. 143 tables are full. 1 guest is left and needs a table too: 144 tables.",
+    "how": [
+     "8 ÷ 6 = 1 r 2. Write small 2.",
+     "25 ÷ 6 = 4 r 1. Write small 1.",
+     "19 ÷ 6 = 3 r 1.",
+     "1 guest is left: 143 + 1 = 144 tables."
+    ],
+    "say": "859 ÷ 6 / = [143] r [1]. | 1 guest is *left*. / We need 1 more table: / [144] tables.",
+    "tier": "Smaller: 13 guests, 6 at each table. Draw the tables: 2 full tables and 1 guest left, so 3 tables.",
+    "watch": "Answering 143 tables. Response: “Where does the last guest sit?”",
+    "concrete": [
+     "Use 13 counters and hoops for tables. Put 6 at each table.",
+     "2 tables are full. 1 counter is left: get 1 more table.",
+     "Do the same with 859: 143 full tables, 1 more table."
+    ],
+    "visual": [
+     "Draw 1 table with 6 dots. Write “143 full tables”.",
+     "Draw 1 more table with 1 dot."
+    ],
+    "words": "What is left? Read the story again. Does the last guest need a table?",
+    "best": [
+     {
+      "k": "column",
+      "op": "÷",
+      "a": "859",
+      "b": "6",
+      "layout": "short"
+     },
+     {
+      "k": "pvchart",
+      "digits": "859",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "base10",
+      "a": 859,
+      "op": "show"
+     }
+    ]
+   },
+   "g3": {
+    "say": "143 tables are full. 1 guest is left. This guest needs a table too.",
+    "ask": "How many tables do we need?",
+    "right": "144 tables (143 r 1, so 1 more)",
+    "mistake": "Says 143 tables: forgets the 1 guest left."
+   },
+   "steps": {
+    "goal": "We find: how many tables 859 guests need.",
+    "steps": [
+     "Divide the guests into groups of 6: 859 ÷ 6.",
+     "Hundreds: 8 ÷ 6 = 1 r 2. Write 1 above. Exchange: 2 small before the next digit.",
+     "Tens: 25 ÷ 6 = 4 r 1. Write 4 above. Exchange: 1 small before the next digit.",
+     "Ones: 19 ÷ 6 = 3 r 1. Write 3 above. 1 is left: write r 1.",
+     "143 tables are full. 1 guest is left. This guest needs a table too.",
+     "So we need 143 + 1 = 144 tables."
+    ],
+    "why": "143 tables seat 143 × 6 = 858 guests. The last guest needs 1 more table.",
+    "say": [
+     "859 ÷ 6 = 143 r 1.",
+     "1 guest is left.",
+     "1 more table: 144."
+    ],
+    "answer": "859 ÷ 6 = 143 r 1. We need 144 tables."
+   },
+   "materials": "13 counters, 3 hoops or paper plates for tables",
+   "show": [
+    "",
+    "1",
+    "4",
+    "3",
+    "",
+    "1"
+   ]
+  }
+ }
+}

@@ -75,29 +75,29 @@
   },
   {
    "n": 9,
-   "say": "I find 6 × 10, then take away 1 from each of the 6 rows.",
-   "ask": "What is 60 − 6?",
-   "look_for": {
-    "right": "60; 54",
-    "mistake": "Takes away 1: 60 − 1 = 59."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Let's share 27 fish into 9 tanks.",
-   "ask": "How many fish in each tank?",
-   "look_for": {
-    "right": "3",
-    "mistake": "Writes 9: gives the number of tanks."
-   }
-  },
-  {
-   "n": 11,
    "say": "Let's write the fact family for the array.",
    "ask": "Which number goes first in a division fact?",
    "look_for": {
     "right": "27; 27; 9; 3",
     "mistake": "Writes 9 ÷ 27: starts division with the small number."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "How many fish in each tank?",
+   "look_for": {
+    "right": "Hessa: 3",
+    "mistake": "Rashid: gives the number of tanks."
+   }
+  },
+  {
+   "n": 11,
+   "say": "I find 6 × 10, then take away 1 from each of the 6 rows.",
+   "ask": "What is 60 − 6?",
+   "look_for": {
+    "right": "60; 54",
+    "mistake": "Takes away 1: 60 − 1 = 59."
    }
   },
   {

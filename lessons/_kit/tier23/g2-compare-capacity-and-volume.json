@@ -25,6 +25,8 @@
   "88cb4d2b2e": "Point: student points to the top mark, then reads it.",
   "c06d7ece27": "Give the first step: 1 L = 1,000 mL is written. Student compares 1,000 and 900.",
   "a956f6d5a8": "Fewer: compare 2 only: 800 mL and 1 L. Give the fact: 1 L = 1,000 mL.",
-  "c28e622511": "Fewer: do the first one only: 2 L = 2,000 mL."
+  "c28e622511": "Fewer: do the first one only: 2 L = 2,000 mL.",
+  "9c702c6423": "Prerequisite first: what is halfway between 20 and 30? Then 200 and 300.",
+  "14a53f04b7": "Give the fact: half a liter is 500 mL. Student compares 500 and 300."
  }
 }

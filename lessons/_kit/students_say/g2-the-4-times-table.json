@@ -30,6 +30,7 @@
   "f80279cae0": "Both facts use / the *same 3 numbers*. | 4 × 7 = [28]. / [28] ÷ 4 = [7].",
   "6310698a26": "× 4 is *double* × 2. | 8 × 2 = [16]. / Double [16] is [32]. / So 8 × 4 = [32].",
   "e427ac1dba": "× 4 is *double* × 2. | 12 × 2 = [24]. / Double 24 is [48]. / So 12 × 4 = [48].",
-  "b786cb3d2b": "*One array* gives 4 facts. / 4 × 9 = 9 × 4. | 4 × 9 = [36]. / [36] ÷ 4 = [9]. / [36] ÷ 9 = [4]."
+  "b786cb3d2b": "*One array* gives 4 facts. / 4 × 9 = 9 × 4. | 4 × 9 = [36]. / [36] ÷ 4 = [9]. / [36] ÷ 9 = [4].",
+  "1f3ad1012f": "Count in 4s: / *add 4* each time. | The answers are [16], [20], / [28], [36] and [44]."
  }
 }

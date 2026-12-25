@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Find each number on the number line.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which signs go in the 2 boxes?",
    "look_for": {
-    "right": "−2 < 1",
-    "mistake": "Writes −6 < −9: thinks −9 is greater because 9 is greater."
+    "right": "Ali: −2 < 1",
+    "mistake": "Noor: thinks −9 is greater because 9 is."
    }
   },
   {

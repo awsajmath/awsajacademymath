@@ -26,6 +26,7 @@
   "070db6e60b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "86467471c5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "d544e8bb31": "Give the first step: 6 ÷ 2 = 3, so ÷ 2 is written. Student does 8 ÷ 2, then 10 ÷ 2.",
-  "cba88df71c": "Prerequisite first: draw a 1 cm and a 3 cm square. Ask, is every side × 3?"
+  "cba88df71c": "Prerequisite first: draw a 1 cm and a 3 cm square. Ask, is every side × 3?",
+  "1477953d87": "Choice of 2: show only A and B. Ask, are both sides × 2?"
  }
 }

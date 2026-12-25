@@ -26,6 +26,8 @@
   "b774a42148": "Both start at 20. / I *take away* less, / so [more] is left. | 20 − 5 [>] 20 − 6.",
   "a6ba984ceb": "*Equal* means / both sides / are the same amount. | 10 + 5 = [15]. / 16 is [not 15]. / It is [False].",
   "394e8bf168": "*Equal* means / both sides / are the same amount. | 20 − 7 = [13]. / 8 + 5 = [13]. / It is [True].",
-  "695ecee12f": "65 is the same. / So the *other part* / decides. | 17 is [greater] than 16. / 65 + 17 [>] 65 + 16. / [Saad] has more."
+  "695ecee12f": "65 is the same. / So the *other part* / decides. | 17 is [greater] than 16. / 65 + 17 [>] 65 + 16. / [Saad] has more.",
+  "73aaf80c5e": "Different parts / can make / the *same whole*. | 5 + 4 = [9]. / 6 + 3 = [9]. / 5 + 4 [=] 6 + 3.",
+  "2d9e8f2949": "18 − 6 is [12]. / 7 + 5 is [12]. | Both sides are the *same*. / It is [True]."
  }
 }

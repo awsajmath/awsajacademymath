@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Hundredths stay hundredths.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 0.02 + 0.06?",
    "look_for": {
-    "right": "0.08",
-    "mistake": "Writes 0.8: makes them tenths."
+    "right": "Rashid: 0.08",
+    "mistake": "Noor: writes tenths, not hundredths."
    }
   },
   {

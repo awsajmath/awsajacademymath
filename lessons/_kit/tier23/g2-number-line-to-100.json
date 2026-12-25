@@ -30,6 +30,7 @@
   "117cb9a384": "Smaller: draw the arrow for 30 only first. Count 3 jumps of 10.",
   "e3d4ac87e5": "Smaller: draw the arrow for 40 only first. Count 4 jumps of 10.",
   "22f719a5a3": "Prerequisite first: count in 5s to 40. Then count the 8 intervals.",
-  "56eed5690c": "Give the first step: each interval is worth 5 is written. Student counts up."
+  "56eed5690c": "Give the first step: each interval is worth 5 is written. Student counts up.",
+  "d2631d2049": "Say it first: each interval is worth 10. Then count 10, 20, 30."
  }
 }

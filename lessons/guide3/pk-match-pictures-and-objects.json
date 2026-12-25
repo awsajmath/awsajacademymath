@@ -9,7 +9,7 @@
   {"n": 7, "say": "An object can match its picture.", "ask": "What does the pear match?", "look_for": {"right": "The pear matches the picture.", "mistake": "Picks a card with the same color only."}},
   {"n": 8, "say": "I find the picture card for the pear.", "ask": "Which card is the pear?", "look_for": {"right": "The pear card (second). The pear matches the picture.", "mistake": "Picks the acorn: it has a stem on top too."}},
   {"n": 9, "say": "I find the picture card for the sheep.", "ask": "Which card is the sheep?", "look_for": {"right": "The sheep card (third).", "mistake": "Says no match because the card is small."}},
-  {"n": 10, "say": "Let's find the card for the duck.", "ask": "Which card is the duck?", "look_for": {"right": "The duck card (third). The duck matches the picture.", "mistake": "Picks a crossed-out card: does not see the X."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which card is the duck?", "look_for": {"right": "Yousef: The duck card (third). The duck matches the picture.", "mistake": "Fatima: picks a card with an X."}},
   {"n": 11, "say": "Let's find the card for the button.", "ask": "Which card is the button?", "look_for": {"right": "The button card (last).", "mistake": "Picks the acorn: it is round like the button."}},
   {"n": 12, "say": "A shadow is a dark picture with the same shape.", "ask": "Which is the teddy shadow?", "look_for": {"right": "The teddy shadow (middle).", "mistake": "Picks the duck shadow: does not look for the ears."}},
   {"n": 13, "say": "Let's play snap.", "ask": "Do the cards match?", "look_for": {"right": "Yes: both cards show a leaf. Match!", "mistake": "Shouts match for any 2 cards."}},
