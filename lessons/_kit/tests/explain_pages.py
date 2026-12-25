@@ -1,9 +1,10 @@
-"""The optional "explain" page of each domain test: one question a version, with its own marks (2, 1, 0), never part of the score.
+"""The "explain" page of each domain: one question a version, with its own marks (2, 1, 0), never part of the domain test's score.
+It opens from the Challenge button of the domain's last unit (Tim, 25 Dec: "Together with Challenge"; home/challenge.js).
 
   python3 lessons/_kit/tests/explain_pages.py [domain-g3-nf ...]     prints lessons/tests/<domain>/explain-pre.pdf (Version A),
                                                                     explain-post.pdf (Version B) and a -key.pdf for each
 The head of the page comes from the finished domain test (pre.html), so run it again if a test gets a new name,
-and after render_domain_exam.py --page: it adds the four files to lessons/tests/domain-exams.json, which the site's links read.
+and after render_domain_exam.py --page: it adds the four files and the two questions to lessons/tests/domain-exams.json, which the site's links read.
 """
 import html, json, os, re, sys
 
@@ -338,13 +339,13 @@ def cell(r, key):
     start, ans = verdict(q, yes)
     blank = lambda a: f'<b>{words(a)}</b>' if key else '<u></u>'
     said = ''.join(blank(p[1:-1]) if p.startswith('[') else words(p) for p in re.split(r'(\[[^\]]*\])', sent))
-    out = f'<div class="xp"><span class="xchip">{std}</span><p class="opt">Optional page. It is not part of the score.' + (' The teacher reads the question aloud.' if d[0] == 'k' or d[:2] == 'g1' else '') + '</p>'
+    out = f'<div class="xp"><span class="xchip">{std}</span><p class="opt">Challenge: draw it, then say why.' + (' The teacher reads the question aloud.' if d[0] == 'k' or d[:2] == 'g1' else '') + '</p>'
     out += f'<p class="q"><span class="n">1</span>{words(q)}</p><h3>{words(draw)}</h3><div class="draw">{art}</div><h3>Write it, or tell your teacher.</h3>'
     out += f'<p class="w">{start} {blank(ans)}{"." if start.endswith("is") else ""}</p><p class="w">{said}</p>'
     out += f'<p class="w">I know because ' + (f'<b>{words(why)}.</b></p>' if key else '<u class="long"></u></p><p class="w"><u class="all"></u></p>')
     if key:
         good, bad = (f'Says {start} {ans}', f'Says {start} {"not right" if yes else "right"}') if start.endswith('is') else (f'Says {ans.lower()}', f'Says {"no" if yes else "yes"}')
-        out += (f'<div class="mark"><b class="h">Marking (not part of the score)</b><br><b>2</b> &nbsp;{good} AND gives a reason. A correct drawing or a spoken reason counts.<br>'
+        out += (f'<div class="mark"><b class="h">Marking (not part of the domain assessment)</b><br><b>2</b> &nbsp;{good} AND gives a reason. A correct drawing or a spoken reason counts.<br>'
                 f'<b>1</b> &nbsp;{good}. No reason, or the reason is not clear.<br><b>0</b> &nbsp;{bad}, or no answer.<br><b>Listen for:</b> “{words(listen)}”</div>')
     return out + '</div>'
 
@@ -360,7 +361,7 @@ def page(d, rows, key):
     for r in rows:
         ver = 'Version ' + r[1]; t = top.replace('Version A', ver)
         if key: t = t.replace(f'<span class="frm">{ver}</span>', f'<span class="frm">{ver}</span><span class="frm kk">Answer key</span>')
-        out += f'<div class="page">{t}<div class="pbody" style="height:923px;top:149px">{cell(r, key)}</div><div class="pfoot"><span>{foot.replace("Version A", ver).replace("Domain assessment", "Optional explain page")}</span></div></div>'
+        out += f'<div class="page">{t}<div class="pbody" style="height:923px;top:149px">{cell(r, key)}</div><div class="pfoot"><span>{foot.replace("Version A", ver).replace("Domain assessment", "Challenge: explain page")}</span></div></div>'
     return head + body + '<div id="pages" data-level="0">' + out + '</div></body></html>'
 
 
@@ -381,7 +382,7 @@ def main(only):
     p = os.path.join(ROOT, 'lessons', 'tests', 'domain-exams.json'); D = json.load(open(p, encoding='utf-8'))
     for e in D['exams']:
         f = {k: f'{e["slug"]}/explain-{k}.pdf' for k in ('pre', 'post', 'pre-key', 'post-key')}
-        if all(os.path.exists(os.path.join(os.path.dirname(p), x)) for x in f.values()): e['files']['explain'] = {k.replace('-', '_'): v for k, v in f.items()}
+        if all(os.path.exists(os.path.join(os.path.dirname(p), x)) for x in f.values()): e['files']['explain'] = {**{k.replace('-', '_'): v for k, v in f.items()}, 'ask': [r[4] for r in doms[e['slug'][7:]]]}
     json.dump(D, open(p, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 
 
