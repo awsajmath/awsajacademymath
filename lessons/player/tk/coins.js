@@ -342,6 +342,11 @@
       if (n && !asksTF && !/left|change|share/i.test(T) && !(same(cfgIt) && cfgIt[0] === u)) { const it = Array.from({ length: n }, (_, i) => ({ id: 'g' + i, t: M(u), c: 'o' })), R = it.map((x, i) => Object.assign({}, x, { run: u % 100 ? (dec ? ((i + 1) * u / 100).toFixed(2) : String((i + 1) * u)) : 'QR ' + (i + 1) * u / 100, rc: 'o' }));
         return plan('times', d => `${TK.EQ.g(n)}${TK.EQ.op('*')}${TK.EQ.g(M(u))}${EQ1('=')}${TK.EQ.a(M(n * u), d)}`, [{ say: `There are ${y(n)}. Each one is ${o(M(u))}.`, D: { rows: [{ it }] } }, { say: `Count up: ${o(lst(nums(R)))}.`, D: { rows: [{ it: R }] } }, { say: `${n} × ${M(u)} = ${a(M(n * u))}.` + SM.end(`${n} equal amounts are added.`, `The total is <b>${M(n * u)}</b>.`), D: { rows: [{ it: R }], foot: { t: M(n * u), c: 'a' } } }]); } }
 
+    /* count equal coins in steps of the coin: Count the 5 dh coins in 5s */
+    { const m = T.match(/count the (\d+) dh coins in (\d+)s/i), n = cfgIt.length, u = cfgIt[0];
+      if (m && m[1] === m[2] && n > 2 && n <= 10 && same(cfgIt) && u === +m[1]) { const it = mk(cfgIt, 'c'), R = runs(it, 'o'), tot = n * u;
+        return plan('times', d => `${TK.EQ.g(n)}${TK.EQ.op('*')}${TK.EQ.g(u + ' dh')}${EQ1('=')}${TK.EQ.a(tot + ' dh', d)}`, [{ say: `There are ${y(n + ' coins')}. Each one is ${o(u + ' dh')}.`, D: { rows: [{ it }] } }, { say: `Count in ${u}s: ${o(lst(nums(R)))}.`, D: { rows: [{ it: R }] } }, { say: `The last number is the total: ${a(tot + ' dh')}.` + SM.end(`Each coin is ${u} more.`, `${n} coins make <b>${tot} dh</b>.`), D: { rows: [{ it: R }], foot: { t: tot + ' dh', c: 'a' } } }]); } }
+
     /* add: amounts that are not single coins */
     { const ex = T.match(/((?:QR \d[\d,]*(?:\.\d\d)?(?: and \d+ dh)?|\d+ dh)(?: ?\+ ?(?:QR \d[\d,]*(?:\.\d\d)?(?: and \d+ dh)?|\d+ dh)){1,2})/); let V = ex ? amts(ex[1]).map(x => x.v) : null;
       if (!V && /total|altogether|in all|how much money\?|how much does|how much (?:money )?do(?:es)? (?:she|he|they|\w+) (?:spend|pay|have)|cost/i.test(T)) { const D0 = L.map(x => x.v); for (const n of [2, 3]) if (!V && D0.length >= n && ok(sum(D0.slice(0, n)))) V = D0.slice(0, n); }

@@ -29484,5 +29484,136 @@
     }
    ]
   }
+ ],
+ "g4-translation-with-coordinates": [
+  {
+   "q": "pre-1",
+   "pre": "\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;size&quot;: 10, &quot;start&quot;: [2, 2], &quot;coords&quot;: true, &quot;mode&quot;: &quot;arrows&quot;, &quot;route&quot;: &quot;3 right&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we recall a translation.</p><h4>Teaching point</h4><p>A translation slide",
+   "row": [
+    {
+     "k": "gridmap",
+     "job": "grid",
+     "x1": 10,
+     "y1": 6,
+     "nums": false,
+     "steps": [
+      [
+       "Look at the shape. In a translation it moves in a {straight line}.",
+       [
+        "sh",
+        "t",
+        [
+         [
+          1,
+          2
+         ],
+         [
+          3,
+          2
+         ],
+         [
+          1,
+          4
+         ]
+        ],
+        "y"
+       ]
+      ],
+      [
+       "It does |not turn|. It does |not flip|. It looks the same.",
+       [
+        "sh",
+        "s",
+        [
+         [
+          1,
+          2
+         ],
+         [
+          3,
+          2
+         ],
+         [
+          1,
+          4
+         ]
+        ],
+        "w",
+        {
+         "dash": 1
+        }
+       ],
+       [
+        "sh",
+        "t",
+        [
+         [
+          1,
+          2
+         ],
+         [
+          3,
+          2
+         ],
+         [
+          1,
+          4
+         ]
+        ],
+        "y",
+        {
+         "by": [
+          5,
+          1
+         ]
+        }
+       ],
+       [
+        "go",
+        "a",
+        3.4,
+        2.6,
+        5.8,
+        3.1,
+        "o"
+       ]
+      ],
+      [
+       "A translation is [a slide]. // A flip is a reflection. A turn is a rotation. // Translate means *slide*.",
+       [
+        "sh",
+        "t",
+        [
+         [
+          1,
+          2
+         ],
+         [
+          3,
+          2
+         ],
+         [
+          1,
+          4
+         ]
+        ],
+        "b",
+        {
+         "by": [
+          5,
+          1
+         ]
+        }
+       ]
+      ]
+     ],
+     "eq": [
+      "A translation is",
+      "a slide"
+     ]
+    }
+   ]
+  }
  ]
 }
