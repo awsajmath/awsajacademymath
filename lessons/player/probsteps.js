@@ -5216,7 +5216,7 @@
      steps" too. The engine draws each step as before (show, paintPre, paintKnow); shortLook puts the cards on top. */
   const SHORT = /^(tell-time|pictogram-tally|bar-model-word-problem|powers-of-10|add-sub-one-place|(add|subtract)-2-digit-exchange|add-sub-2-digit-no-exchange|column-subtract|make-10-to-add|tens-ones|place-value-3-4-digit|compare-multi-digit)$/;
   // a step that goes on the card of the next one / of the one before
-  const SH_NEXT = [/^Read (it|the (story|problem)) (two|2) times/, /“to” side\.$/, /^10+ times the size means/, /^Each (X|dot|gate|tally|block|square|circle|star|picture) (is|=|means) /, /^Write the hour, then :/, /^\d+ \S+ show \d+ \S+\.$/, /^(Add|Take away|Subtract|Find the difference|Find what is left)[^=]*: \d[\d,]* [+−] \d[\d,]*( [+−] \d[\d,]*)*\.$/, /^Line up the digits/, /^Build \d[\d,]*\.?$/, /^Draw a number line\. Start at/, /^\d+ is \d+ and \d+\.$/, /^Split \d+ into \d+ and \d+\.$/, /^Start at \d+\.$/];
+  const SH_NEXT = [/^Read (it|the (story|problem)) (two|2) times/, /“to” side\.$/, /^10+ times the size means/, /^Each (X|dot|gate|tally|block|square|circle|star|picture) (is|=|means) /, /^Write the hour, then :/, /^\d+ \S+ show \d+ \S+\.$/, /^(Add|Take away|Subtract|Find the difference|Find what is left)[^=]*: \d[\d,]* [+−] \d[\d,]*( [+−] \d[\d,]*)*\.$/, /^Line up the digits/, /^Build \d[\d,]*\.?$/, /^Draw a number line\. Start at/, /^\d+ is \d+ and \d+\.$/, /^Split \d+ into \d+ and \d+\.$/, /^Start at \d+\.$/, /= \?$/];
   const SH_MAX = 6, SH_BARE = /^\d[\d,]*\.?( \d+ (tens?|ones?|hundreds?)\.)?$/, SH_COUNT = /\d[\d,]*\.?$/;
   const SH_PREV = [/^Exchange \d/, /^Write the new /, /^Write 0 in /, /^Then count on /];
   function shortType(it) {
@@ -5229,7 +5229,7 @@
   }
   const shortOn = t => SHORT.test(t) || !!window.AWSAJ_STEPS_SHORT && new RegExp(window.AWSAJ_STEPS_SHORT).test(t);   // AWSAJ_STEPS_SHORT: look at a type before it is on the list
   // the written steps in cards: [[0, 1], [2], [3]] (never more than 3 steps or about 30 words on a card)
-  function shortGroups(steps) {
+  function shortGroups(steps, max) {
     const T = steps.map(x => clean(String(x.text || '')).replace(/[\u00a0\u202f]/g, ' ').trim()), G = [], words = L => L.reduce((n, i) => n + T[i].split(/\s+/).length, 0);
     T.forEach((t, i) => {
       const g = G[G.length - 1], last = i === T.length - 1, prev = i ? T[i - 1] : '';
@@ -5239,17 +5239,18 @@
     // a run of bare counts ("20", "30", "40") is one card
     for (let i = G.length - 2; i > 0; i--) if (G[i].every(k => SH_BARE.test(T[k])) && SH_COUNT.test(T[G[i - 1][G[i - 1].length - 1]])) G.splice(i - 1, 2, G[i - 1].concat(G[i]));
     // more than 6 cards: the shortest neighbors share a card; the answer keeps its own
-    while (G.length > SH_MAX) {
+    while (G.length > (max || SH_MAX)) {
       let b = -1, bw = 29; for (let i = 0; i < G.length - 2; i++) { const J = G[i].concat(G[i + 1]), w = words(J) + (J.length > 3 ? 8 : 0); if (w < bw) { bw = w; b = i; } }
       if (b < 0) break; G.splice(b, 2, G[b].concat(G[b + 1]));
     }
     return G;
   }
   function shortStart(st) {
-    st.short = true; st.grp = shortGroups(st.data.src.steps);
+    st.short = true;
     const p = st.pre;
     if (p) { const make = p.fold.concat(p.lines).filter(x => x.stage === 'make'); p.keep = p.lines.concat(p.fold).filter(x => x.stage === 'see');
       p.lines = p.mode === 'full' && make.length ? [make[0]] : []; p.fold = p.lines.length ? [] : make; }
+    st.grp = shortGroups(st.data.src.steps, p && p.lines.length ? SH_MAX - 1 : SH_MAX);
     st.know = !!(p && !p.hold && window.AwsajCPA && AwsajCPA.paintKnow);
     const box = st.box, head = box.querySelector('.ps-head'), sc = box.querySelector('.ps-scroll'), nav = box.querySelector('.ps-stepnav');
     box.classList.add('ps-short'); st.pop.classList.add('ps-short-pop');
@@ -5298,10 +5299,11 @@
   function shTo(st, at) { const P0 = st.pre ? st.pre.lines.length : 0; if (at < P0) { st.kn = false; st.pi = at; st.first = false; showPre(st); } else shGroup(st, at - P0); }
   // a run of counts on one card reads as one line: 10, 20, 30, 40, 50.
   function shortRun(T) {
-    const out = []; T.forEach(t => { const p = out[out.length - 1]; if (p != null && /^\d[\d,]*\b/.test(t) && SH_BARE.test(t.trim()) && /\d\.?$/.test(p.trim())) out[out.length - 1] = p.trim().replace(/\.$/, '') + ', ' + t.trim(); else out.push(t); }); return out;
+    const out = []; T.forEach(t => { let p = out[out.length - 1]; const q = p != null && /(^|\s)([^\s=?.!]+(?: [+−×÷] [^\s=?.!]+)+ =) \?$/.exec(p.trim()); if (q && t.trim().startsWith(q[2])) out[out.length - 1] = p = p.trim().slice(0, q.index).trim();   // asked and answered on one card: the question mark goes
+      if (p != null && /^\d[\d,]*\b/.test(t) && SH_BARE.test(t.trim()) && /\d\.?$/.test(p.trim())) out[out.length - 1] = p.trim().replace(/\.$/, '') + ', ' + t.trim(); else out.push(t); }); return out.filter(Boolean);
   }
   // the words of a step as the card shows them: short words, then the number sentence large
-  const SH_NB = '\u00a0', shTie = t => t.replace(/(\d) ([+−×÷]) (?=[\d?□])/g, '$1' + SH_NB + '$2' + SH_NB);   // 40 − 3 never breaks over two lines
+  const SH_NB = '\u00a0', shTie = t => t.replace(/(\d) ([+−×÷]) (?=[\d?□])/g, '$1' + SH_NB + '$2' + SH_NB).replace(/\b(QR|[a-f]\)) (?=\d)/g, '$1' + SH_NB).replace(/(\d) (?=(dh|mm|cm|m|km|g|kg|ml|L|°C)\b)/g, '$1' + SH_NB).replace(/ (\d[\d,]*\.?)$/, SH_NB + '$1');   // 40 − 3 never breaks over two lines
   function shortWords(st, texts, last) {
     texts = shortRun(texts.map(t => String(t || '')));
     const an = nums(ansCore(st.data.src.answer)), H = (x, l) => { x = shTie(x); const e = x.lastIndexOf('='), f = (y, a) => stackFr(noteHTML(y, st.given, a, l, true)); return e > 0 ? f(x.slice(0, e + 1), []) + f(x.slice(e + 1), an) : f(x, an); }, out = [];   // blue: only what comes after the =
@@ -5331,7 +5333,7 @@
     box.querySelector('.ps-shof').textContent = `Step ${at + 1} of ${N}`;
     const nav = box.querySelector('.ps-stepnav'), nt = nav.querySelector('.ps-nt'), end = at === N - 1 && !st.ask;
     if (nt) nt.textContent = end ? 'Done' : st.ask ? 'See the answer' : 'Next step'; nav.querySelector('.ps-next').disabled = false; nav.querySelector('.ps-back').disabled = at === 0;
-    shortTies(box.querySelector('.ps-q')); shortCrop(box);
+    shortTies(box.querySelector('.ps-q')); shortTies(K0); shortCrop(box);
     shortFit(st);
   }
   function shortTies(q) { if (!q) return; const w = document.createTreeWalker(q, NodeFilter.SHOW_TEXT); while (w.nextNode()) { const n = w.currentNode, t = shTie(n.data); if (t !== n.data) n.data = t; } }
