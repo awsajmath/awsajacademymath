@@ -146,7 +146,7 @@ G.append(('d', 'Quick guide d - Printing', '🖨️', 'Printing',
 <li>Pick a preset: <b>Lesson only</b>, <b>Everything</b>, or <b>Clear</b> and check your own.</li>
 <li>Teacher wording layout: <b>Cards</b> (2 per row, portrait) or <b>Table</b> (a row per problem, landscape).</li>
 <li><b>Open in new tab</b>, then print or save as a PDF there.</li></ol>
-<h2>2. What each tick mark prints</h2>
+<h2>2. What each check prints</h2>
 <table class="grid"><tr><th>Check</th><th>What you get</th></tr>
 <tr><td><b>Warm-up / prerequisites</b></td><td>The 4 warm-up boxes and the check.</td></tr>
 <tr><td><b>Lesson (student sheet)</b></td><td>I Do, We Do, You Do and the exit ticket.</td></tr>

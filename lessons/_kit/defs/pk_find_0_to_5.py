@@ -249,7 +249,7 @@ _sup26(L, {
            "“No dates on the plate: 0.”", [{"k": "tenframe", "count": 0}, {"k": "numcards", "from": 0, "to": 3}]),
         _S(["Hold up 2 fingers, then a blank card.", "Count each: 2, and nothing: 0.", "Put each by its number card."], ["Count the fingers: 2.", "The blank card has nothing: 0. Draw the lines."],
            "“2 fingers go with 2. Nothing goes with 0.”", [{"k": "fingers", "n": 2}, {"k": "dotcards", "n": 0}]),
-        _S(["Show an empty fish bowl (or a bowl with water and no toy fish).", "Ask: how many fish? None."], ["Look in the bowl: no fish to tick mark.", "Circle 0."],
+        _S(["Show an empty fish bowl (or a bowl with water and no toy fish).", "Ask: how many fish? None."], ["Look in the bowl: no fish to check off.", "Circle 0."],
            "“There are no fish, so the number is 0.”", [{"k": "numbertrack", "from": 0, "to": 5, "marker": 0}, {"k": "numcards", "from": 0, "to": 2}]),
     ],
     "exit": [

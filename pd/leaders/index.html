@@ -265,7 +265,7 @@ body.board #app.folded~#mini{display:block}
       return;
     }
     if (t.dataset.pick) { const p = t.dataset.pick; st.pick = st.pick.includes(p) ? st.pick.filter(x => x !== p) : st.pick.concat(p).slice(-2); save(); render(); return; }
-    if (t.id === 'resetAll') { if (confirm('Start the PD over on this laptop? Your tick marks and badges go.')) { localStorage.removeItem(KEY); location.reload(); } }
+    if (t.id === 'resetAll') { if (confirm('Start the PD over on this laptop? Your check marks and badges go.')) { localStorage.removeItem(KEY); location.reload(); } }
   });
   $('stages').addEventListener('click', e => { const b = e.target.closest('[data-st]'); if (b) go(+b.dataset.st); });
   $('prev').onclick = () => go(st.stage - 1);

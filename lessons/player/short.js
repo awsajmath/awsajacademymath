@@ -648,14 +648,14 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
     const inClass = pl.rows.filter(r => r.lesson === pl.lesson && r.keys.length && ['teach', 'practice', 'review'].includes(pl.grid[r.id]) && r.id !== 'warm' && r.id !== 'check');
     const miss = new Set(S.reached[SLUG] || []);
     if (inClass.length) h += `<div class="shreach" data-reach="1"><b>What did we reach?</b> ${inClass.map(r => `<label><input type="checkbox" data-reach="${esc(r.id)}" ${r.keys.every(k => !miss.has(k)) ? 'checked' : ''}><span>${esc(r.name)}</span></label>`).join('')}` +
-      `<small>After class, optional: untick what you did not reach. It changes only tomorrow's Review suggestion (saved on this device), never today's print.</small></div>`;
+      `<small>After class, optional: uncheck what you did not reach. It changes only tomorrow's Review suggestion (saved on this device), never today's print.</small></div>`;
     return h;
   }
   // My setup: the tick grid
   function gridHtml(pl) {
     const g = pl.groups, cols = COLS.filter(c => c !== 'practice' || g === 3), grid = pl.grid;
     const sum = {}; cols.forEach(c => { sum[c] = 0; });
-    let h = `<h3>My setup · check one group for each part · no tick mark = skip today</h3><table class="shgrid" data-grid="1"><thead><tr><th>Lesson part</th>${cols.map(c => `<th class="c-${c}">${c === 'home' ? LU('house') + ' ' : ''}${COLNAME[c]}</th>`).join('')}<th>Min</th></tr></thead><tbody>`;
+    let h = `<h3>My setup · check one group for each part · no check mark = skip today</h3><table class="shgrid" data-grid="1"><thead><tr><th>Lesson part</th>${cols.map(c => `<th class="c-${c}">${c === 'home' ? LU('house') + ' ' : ''}${COLNAME[c]}</th>`).join('')}<th>Min</th></tr></thead><tbody>`;
     pl.rows.forEach(r => {
       const v = grid[r.id] || '', dis = r.kind === 'xps' && !xpsOn();
       if (v && sum[v] != null) sum[v] += rowMin(r);
