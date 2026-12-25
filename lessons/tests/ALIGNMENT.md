@@ -8,7 +8,7 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 |---|---|---|---|---|---|
 | PK | 17 | 102 | 574 | 23 (4%) | 0 |
 | K | 11 | 66 | 421 | 164 (38%) | 0 |
-| G1 | 7 | 42 | 292 | 106 (36%) | 0 |
+| G1 | 7 | 42 | 296 | 104 (35%) | 0 |
 | G2 | 10 | 60 | 334 | 154 (46%) | 0 |
 | G3 | 11 | 64 | 402 | 99 (24%) | 0 |
 | G4 | 13 | 74 | 479 | 154 (32%) | 0 |
@@ -938,7 +938,7 @@ Pre Part 1 (all pacings): grades PK; 4 questions; thin; gate 0 FAIL, 3 WARN.
 | Recognize numbers as words | `K_Recognise_numbers_as_words` | W02 | K.CC.A.3, 2.NBT.A.3 | sampled | sampled |
 | Count on from any number | `K_Count_on_from_any_number` | W02 | K.CC.A.2 | 3 (K.CC.A.2; You Do 4; numbers changed) | 3 (You Do 4) |
 | 1 more | `K_1_more` | W02 | K.CC.B.4 | 4 (K.CC.B.4; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
-| Count backwards within 10 | `K_Count_backwards_within_10` | W03 | K.CC.A.1 | 5 (K.CC.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 4) |
+| Count backward within 10 | `K_Count_backwards_within_10` | W03 | K.CC.A.1 | 5 (K.CC.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 4) |
 | 1 less | `K_1_less` | W03 | K.CC.B.4 | sampled | sampled |
 | Compare groups by matching | `K_Compare_groups_by_matching` | W03 | K.CC.C.6 (readiness), K.CC.C.6 | sampled | sampled |
 | Fewer, more, same | `K_Fewer_more_same` | W03 | K.CC.C.6 | 6 (K.CC.C.6; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
@@ -957,7 +957,7 @@ Pre Part 1 (all pacings): grades PK; 4 questions; thin; gate 0 FAIL, 3 WARN.
 | Recognize numbers as words | `K_Recognise_numbers_as_words` | W02 | K.CC.A.3, 2.NBT.A.3 | sampled | sampled |
 | Count on from any number | `K_Count_on_from_any_number` | W02 | K.CC.A.2 | 3 (K.CC.A.2; You Do 4; numbers changed) | 3 (You Do 4) |
 | 1 more | `K_1_more` | W03 | K.CC.B.4 | 4 (K.CC.B.4; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
-| Count backwards within 10 | `K_Count_backwards_within_10` | W03 | K.CC.A.1 | 5 (K.CC.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 4) |
+| Count backward within 10 | `K_Count_backwards_within_10` | W03 | K.CC.A.1 | 5 (K.CC.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 4) |
 | 1 less | `K_1_less` | W03 | K.CC.B.4 | sampled | sampled |
 | Compare groups by matching | `K_Compare_groups_by_matching` | W03 | K.CC.C.6 (readiness), K.CC.C.6 | sampled | sampled |
 | Fewer, more, same | `K_Fewer_more_same` | W04 | K.CC.C.6 | 6 (K.CC.C.6; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
@@ -976,7 +976,7 @@ Pre Part 1 (all pacings): grades PK; 4 questions; thin; gate 0 FAIL, 3 WARN.
 | Recognize numbers as words | `K_Recognise_numbers_as_words` | W03 | K.CC.A.3, 2.NBT.A.3 | sampled | sampled |
 | Count on from any number | `K_Count_on_from_any_number` | W03 | K.CC.A.2 | 4 (K.CC.A.2; You Do 4; numbers changed) | 4 (You Do 4) |
 | 1 more | `K_1_more` | W03 | K.CC.B.4 | sampled | sampled |
-| Count backwards within 10 | `K_Count_backwards_within_10` | W04 | K.CC.A.1 | 5 (K.CC.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 4) |
+| Count backward within 10 | `K_Count_backwards_within_10` | W04 | K.CC.A.1 | 5 (K.CC.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 4) |
 | 1 less | `K_1_less` | W04 | K.CC.B.4 | 6 (K.CC.B.4; You Do 1; numbers changed) | 6 (You Do 1) |
 | Less than, greater than, equal to | `K_Less_than_greater_than_equal_to` | W05 | K.CC.C.6, K.CC.C.7 | 7 (K.CC.C.6, K.CC.C.7; You Do 4; numbers changed) | 7 (You Do 4) |
 | Compare numbers | `K_Compare_numbers` | W05 | K.CC.C.7 | 8 (K.CC.C.7; You Do 4; numbers changed) | 8 (You Do 4) |
@@ -1230,7 +1230,7 @@ Pre Part 1 (all pacings): grades PK; 3 questions; thin; gate 0 FAIL, 3 WARN.
 | 1 more, 1 less | `K_1_more_1_less` | W09 | K.CC.B.4 | 5 (K.CC.B.4; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
 | Count by making groups of tens | `K_Count_by_making_groups_of_tens` | W12 | K.NBT.A.1, 1.NBT.A.1 | sampled | sampled |
 | Groups of tens and ones | `K_Groups_of_tens_and_ones` | W12 | K.NBT.A.1, 1.NBT.B.2 | 7 (K.NBT.A.1; You Do 3; as in the lesson, no number to change) | 7 (You Do 3) |
-| Partition into tens and ones | `K_Partition_into_tens_and_ones` | W12 | K.NBT.A.1, 1.NBT.B.2 | 8 (K.NBT.A.1; You Do 4; as in the lesson, no number to change) | 8 (You Do 4) |
+| Break apart into tens and ones | `K_Partition_into_tens_and_ones` | W12 | K.NBT.A.1, 1.NBT.B.2 | 8 (K.NBT.A.1; You Do 4; as in the lesson, no number to change) | 8 (You Do 4) |
 
 ### Priority pacing
 
@@ -1242,7 +1242,7 @@ Pre Part 1 (all pacings): grades PK; 3 questions; thin; gate 0 FAIL, 3 WARN.
 | 1 more, 1 less | `K_1_more_1_less` | W10 | K.CC.B.4 | 4 (K.CC.B.4; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
 | Count by making groups of tens | `K_Count_by_making_groups_of_tens` | W12 | K.NBT.A.1, 1.NBT.A.1 | sampled | sampled |
 | Groups of tens and ones | `K_Groups_of_tens_and_ones` | W12 | K.NBT.A.1, 1.NBT.B.2 | 6 (K.NBT.A.1; You Do 3; as in the lesson, no number to change) | 6 (You Do 3) |
-| Partition into tens and ones | `K_Partition_into_tens_and_ones` | W13 | K.NBT.A.1, 1.NBT.B.2 | 7 (K.NBT.A.1; You Do 4; as in the lesson, no number to change) | 7 (You Do 4) |
+| Break apart into tens and ones | `K_Partition_into_tens_and_ones` | W13 | K.NBT.A.1, 1.NBT.B.2 | 7 (K.NBT.A.1; You Do 4; as in the lesson, no number to change) | 7 (You Do 4) |
 
 ### Essential pacing
 
@@ -1263,7 +1263,7 @@ Pre Part 1 (all pacings): grades PK; 3 questions; thin; gate 0 FAIL, 3 WARN.
 |---|---|
 | 1 more and 1 less (K.CC.B.4) | `pk-1-less` |
 | Count from 50 to 100 (K.CC.A.1) | `pk-verbal-counting-patterns` |
-| Partition into tens and ones (K.NBT.A.1) | `pk-build-numbers-beyond-10-10-13` |
+| Break apart into tens and ones (K.NBT.A.1) | `pk-build-numbers-beyond-10-10-13` |
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
@@ -1280,7 +1280,7 @@ Pre Part 1 (all pacings): grades PK; 3 questions; thin; gate 0 FAIL, 3 WARN.
 | Count from 50 to 100 | `K_Count_from_50_to_100` | W09 | K.CC.A.1, 1.NBT.A.1 | 3 (K.CC.A.1; You Do 4; numbers changed) | 3 (You Do 4) |
 | Tens to 100 | `K_Tens_to_100` | W10 | K.CC.A.1, 1.NBT.B.2 | 4 (K.CC.A.1; Exit ticket 1; numbers changed) | 4 (You Do 7) |
 | The number line to 100 | `K_The_number_line_to_100` | W10 | K.CC.A.2, 1.NBT.A.1 | 5 (K.CC.A.2; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
-| Partition into tens and ones | `K_Partition_into_tens_and_ones` | W12 | K.NBT.A.1, 1.NBT.B.2 | 6 (K.NBT.A.1; You Do 4; as in the lesson, no number to change) | sampled |
+| Break apart into tens and ones | `K_Partition_into_tens_and_ones` | W12 | K.NBT.A.1, 1.NBT.B.2 | 6 (K.NBT.A.1; You Do 4; as in the lesson, no number to change) | sampled |
 
 ### Priority pacing
 
@@ -1290,7 +1290,7 @@ Pre Part 1 (all pacings): grades PK; 3 questions; thin; gate 0 FAIL, 3 WARN.
 | Count from 50 to 100 | `K_Count_from_50_to_100` | W09 | K.CC.A.1, 1.NBT.A.1 | 2 (K.CC.A.1; You Do 4; numbers changed) | 2 (You Do 4) |
 | Tens to 100 | `K_Tens_to_100` | W09 | K.CC.A.1, 1.NBT.B.2 | 3 (K.CC.A.1; Exit ticket 1; numbers changed) | 3 (Exit ticket 2) |
 | 1 more, 1 less | `K_1_more_1_less` | W10 | K.CC.B.4 | 4 (K.CC.B.4; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
-| Partition into tens and ones | `K_Partition_into_tens_and_ones` | W13 | K.NBT.A.1, 1.NBT.B.2 | 5 (K.NBT.A.1; You Do 4; as in the lesson, no number to change) | sampled |
+| Break apart into tens and ones | `K_Partition_into_tens_and_ones` | W13 | K.NBT.A.1, 1.NBT.B.2 | 5 (K.NBT.A.1; You Do 4; as in the lesson, no number to change) | sampled |
 
 ### Essential pacing
 
@@ -1404,7 +1404,7 @@ Pre Part 1 (all pacings): grades PK; 2 questions; thin; gate 0 FAIL, 2 WARN.
 |---|---|---|---|---|---|
 | Describe turns | `K_Describe_turns` | W17 | K.G.A.1 | sampled | sampled |
 | Describe position - left and right | `K_Describe_position_left_and_right` | W17 | K.G.A.1 | 3 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change); 4 (K.G.A.1; You Do 3; as in the lesson, no number to change) | 2 (You Do 6); 3 (You Do 4); 4 (You Do 5) |
-| Describe position - forwards and backwards | `K_Describe_position_forwards_and_backwards` | W18 | K.G.A.1 | 2 (K.G.A.1; You Do 3; as in the lesson, no number to change); 5 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 5); 5 (You Do 1); 6 (You Do 2) |
+| Describe position - forward and backward | `K_Describe_position_forwards_and_backwards` | W18 | K.G.A.1 | 2 (K.G.A.1; You Do 3; as in the lesson, no number to change); 5 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 5); 5 (You Do 1); 6 (You Do 2) |
 | Describe position - above and below | `K_Describe_position_above_and_below` | W18 | K.G.A.1 | 1 (K.G.A.1; You Do 3; as in the lesson, no number to change); 7 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 8 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 2) |
 
 ### Priority pacing
@@ -1413,7 +1413,7 @@ Pre Part 1 (all pacings): grades PK; 2 questions; thin; gate 0 FAIL, 2 WARN.
 |---|---|---|---|---|---|
 | Describe turns | `K_Describe_turns` | W17 | K.G.A.1 | sampled | sampled |
 | Describe position - left and right | `K_Describe_position_left_and_right` | W17 | K.G.A.1 | 3 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change); 4 (K.G.A.1; You Do 3; as in the lesson, no number to change) | 3 (You Do 4); 4 (You Do 5) |
-| Describe position - forwards and backwards | `K_Describe_position_forwards_and_backwards` | W18 | K.G.A.1 | 2 (K.G.A.1; You Do 6; as in the lesson, no number to change); 5 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 2 (You Do 4); 5 (You Do 1); 6 (You Do 2) |
+| Describe position - forward and backward | `K_Describe_position_forwards_and_backwards` | W18 | K.G.A.1 | 2 (K.G.A.1; You Do 6; as in the lesson, no number to change); 5 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 2 (You Do 4); 5 (You Do 1); 6 (You Do 2) |
 | Describe position - above and below | `K_Describe_position_above_and_below` | W18 | K.G.A.1 | 1 (K.G.A.1; You Do 4; as in the lesson, no number to change); 7 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 8 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 6); 7 (You Do 1); 8 (You Do 2) |
 
 ### Essential pacing
@@ -1422,7 +1422,7 @@ Pre Part 1 (all pacings): grades PK; 2 questions; thin; gate 0 FAIL, 2 WARN.
 |---|---|---|---|---|---|
 | Describe turns | `K_Describe_turns` | W17 | K.G.A.1 | sampled | sampled |
 | Describe position - left and right | `K_Describe_position_left_and_right` | W18 | K.G.A.1 | 3 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change); 4 (K.G.A.1; You Do 3; as in the lesson, no number to change) | 2 (You Do 6); 3 (You Do 4); 4 (You Do 5) |
-| Describe position - forwards and backwards | `K_Describe_position_forwards_and_backwards` | W18 | K.G.A.1 | 2 (K.G.A.1; You Do 3; as in the lesson, no number to change); 5 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 5); 5 (You Do 1); 6 (You Do 2) |
+| Describe position - forward and backward | `K_Describe_position_forwards_and_backwards` | W18 | K.G.A.1 | 2 (K.G.A.1; You Do 3; as in the lesson, no number to change); 5 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 5); 5 (You Do 1); 6 (You Do 2) |
 | Describe position - above and below | `K_Describe_position_above_and_below` | W18 | K.G.A.1 | 1 (K.G.A.1; You Do 3; as in the lesson, no number to change); 7 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 8 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 2) |
 
 ## K.G.1 Shape
@@ -1557,23 +1557,21 @@ Pre Part 1 (all pacings): grades PK, K; 6 questions; thin; gate 0 FAIL, 5 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 17 | 8 | 8 / 8 | 16 of 16 | W05 | 0 FAIL, 9 WARN |
-| Priority pacing | 15 | 8 | 8 / 8 | 14 of 16 | W05 | 0 FAIL, 9 WARN |
-| Essential pacing | 6 | 6 | 6 / 6 | 8 of 12 | W05 | 0 FAIL, 2 WARN |
+| Standard pacing | 15 | 8 | 8 / 8 | 14 of 16 | W05 | 0 FAIL, 9 WARN |
+| Priority pacing | 13 | 8 | 8 / 8 | 14 of 16 | W05 | 0 FAIL, 7 WARN |
+| Essential pacing | 9 | 8 | 8 / 8 | 8 of 16 | W05 | 0 FAIL, 7 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Numbers to 20 | `G1_Numbers_to_20` | W01 | 1.NBT.B.2 | sampled | sampled |
-| Count objects to 100 by making 10s | `G1_Count_objects_to_100_by_making_10s` | W01 | 1.NBT.A.1, 1.NBT.B.2 | 1 (1.NBT.A.1, 1.NBT.B.2; Exit ticket 2; numbers changed); 8 (1.NBT.A.1, 1.NBT.B.2; You Do 4; numbers changed) | 1 (Exit ticket 2) |
+| Numbers to 20 | `G1_Numbers_to_20` | W01 | 1.NBT.B.2 | 1 (1.NBT.B.2; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Count objects to 100 by making 10s | `G1_Count_objects_to_100_by_making_10s` | W01 | 1.NBT.A.1, 1.NBT.B.2 | 2 (1.NBT.A.1, 1.NBT.B.2; Exit ticket 2; numbers changed); 8 (1.NBT.A.1, 1.NBT.B.2; You Do 4; numbers changed) | 2 (Exit ticket 2) |
 | Recognize tens and ones | `G1_Recognise_tens_and_ones` | W01 | 1.NBT.B.2 | sampled | sampled |
-| Use a place value chart | `G1_Use_a_place_value_chart` | W02 | 1.NBT.B.2 | 2 (1.NBT.B.2; You Do 5; numbers changed) | 2 (You Do 5) |
-| Partition numbers to 100 | `G1_Partition_numbers_to_100` | W02 | 1.NBT.B.2 | sampled | sampled |
+| Use a place value chart | `G1_Use_a_place_value_chart` | W02 | 1.NBT.B.2 | sampled | sampled |
 | Write numbers to 100 in words | `G1_Write_numbers_to_100_in_words` | W02 | 1.NBT.A.1, 2.NBT.A.3 | 3 (1.NBT.A.1; You Do 5; numbers changed) | 3 (You Do 5); 8 (You Do 5) |
-| Flexibly partition numbers to 100 | `G1_Flexibly_partition_numbers_to_100` | W02 | 1.NBT.B.2, 2.NBT.A.1 | sampled | sampled |
-| Write numbers to 100 in expanded form | `G1_Write_numbers_to_100_in_expanded_form` | W02 | 1.NBT.B.2, 2.NBT.A.3 | 4 (1.NBT.B.2; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
-| 10s on the number line to 100 | `G1_10s_on_the_number_line_to_100` | W03 | 1.NBT.A.1, 2.MD.B.6 | sampled | sampled |
+| Write numbers to 100 in expanded form | `G1_Write_numbers_to_100_in_expanded_form` | W02 | 1.NBT.B.2, 2.NBT.A.3 | sampled | sampled |
+| 10s on the number line to 100 | `G1_10s_on_the_number_line_to_100` | W03 | 1.NBT.A.1, 2.MD.B.6 | 4 (1.NBT.A.1; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
 | 10s and 1s on the number line to 100 | `G1_10s_and_1s_on_the_number_line_to_100` | W03 | 1.NBT.A.1, 2.MD.B.6 | 5 (1.NBT.A.1; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
 | Estimate numbers on a number line | `G1_Estimate_numbers_on_a_number_line` | W03 | 1.NBT.A.1, 2.MD.B.6 | sampled | sampled |
 | Compare objects | `G1_Compare_objects` | W03 | 1.NBT.B.3 | 6 (1.NBT.B.3; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
@@ -1591,12 +1589,10 @@ Pre Part 1 (all pacings): grades PK, K; 6 questions; thin; gate 0 FAIL, 5 WARN.
 | Count objects to 100 by making 10s | `G1_Count_objects_to_100_by_making_10s` | W01 | 1.NBT.A.1, 1.NBT.B.2 | 2 (1.NBT.A.1, 1.NBT.B.2; Exit ticket 2; numbers changed); 8 (1.NBT.A.1, 1.NBT.B.2; Exit ticket 2; numbers changed) | 2 (Exit ticket 2) |
 | Recognize tens and ones | `G1_Recognise_tens_and_ones` | W02 | 1.NBT.B.2 | sampled | sampled |
 | Use a place value chart | `G1_Use_a_place_value_chart` | W02 | 1.NBT.B.2 | sampled | sampled |
-| Partition numbers to 100 | `G1_Partition_numbers_to_100` | W02 | 1.NBT.B.2 | 3 (1.NBT.B.2; You Do 7; numbers changed) | 3 (You Do 7) |
-| Write numbers to 100 in words | `G1_Write_numbers_to_100_in_words` | W02 | 1.NBT.A.1, 2.NBT.A.3 | sampled | 8 (You Do 5) |
-| Flexibly partition numbers to 100 | `G1_Flexibly_partition_numbers_to_100` | W03 | 1.NBT.B.2, 2.NBT.A.1 | 4 (1.NBT.B.2; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
-| Write numbers to 100 in expanded form | `G1_Write_numbers_to_100_in_expanded_form` | W03 | 1.NBT.B.2, 2.NBT.A.3 | sampled | sampled |
-| 10s on the number line to 100 | `G1_10s_on_the_number_line_to_100` | W03 | 1.NBT.A.1, 2.MD.B.6 | 5 (1.NBT.A.1; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
-| 10s and 1s on the number line to 100 | `G1_10s_and_1s_on_the_number_line_to_100` | W03 | 1.NBT.A.1, 2.MD.B.6 | sampled | sampled |
+| Write numbers to 100 in words | `G1_Write_numbers_to_100_in_words` | W02 | 1.NBT.A.1, 2.NBT.A.3 | 3 (1.NBT.A.1; You Do 5; numbers changed) | 3 (You Do 5); 8 (You Do 5) |
+| Write numbers to 100 in expanded form | `G1_Write_numbers_to_100_in_expanded_form` | W03 | 1.NBT.B.2, 2.NBT.A.3 | 4 (1.NBT.B.2; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
+| 10s on the number line to 100 | `G1_10s_on_the_number_line_to_100` | W03 | 1.NBT.A.1, 2.MD.B.6 | sampled | sampled |
+| 10s and 1s on the number line to 100 | `G1_10s_and_1s_on_the_number_line_to_100` | W03 | 1.NBT.A.1, 2.MD.B.6 | 5 (1.NBT.A.1; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
 | Estimate numbers on a number line | `G1_Estimate_numbers_on_a_number_line` | W04 | 1.NBT.A.1, 2.MD.B.6 | 6 (1.NBT.A.1; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
 | Compare numbers | `G1_Compare_numbers` | W04 | 1.NBT.B.3 | 7 (1.NBT.B.3; Exit ticket 1; numbers changed) | 7 (Exit ticket 1) |
 | Order objects and numbers | `G1_Order_objects_and_numbers` | W04 | 1.NBT.B.3 | sampled | sampled |
@@ -1607,12 +1603,15 @@ Pre Part 1 (all pacings): grades PK, K; 6 questions; thin; gate 0 FAIL, 5 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Write numbers to 100 in words | `G1_Write_numbers_to_100_in_words` | W01 | 1.NBT.A.1, 2.NBT.A.3 | 1 (1.NBT.A.1; You Do 5; numbers changed) | 1 (You Do 5) |
-| 10s on the number line to 100 | `G1_10s_on_the_number_line_to_100` | W02 | 1.NBT.A.1, 2.MD.B.6 | 2 (1.NBT.A.1; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
-| Compare numbers | `G1_Compare_numbers` | W02 | 1.NBT.B.3 | 3 (1.NBT.B.3; Exit ticket 1; numbers changed) | 3 (Exit ticket 1) |
-| Order objects and numbers | `G1_Order_objects_and_numbers` | W02 | 1.NBT.B.3 | 4 (1.NBT.B.3; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
-| Count in 2s, 5s and 10s | `G1_Count_in_2s_5s_and_10s` | W02 | 1.NBT.A.1, 2.NBT.A.2 | sampled | sampled |
-| Count on to 120 | `G1_Count_on_to_120` | W03 | 1.NBT.A.1 | 5 (1.NBT.A.1; You Do 5; as in the lesson, no number to change); 6 (1.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (Exit ticket 2) |
+| Numbers to 20 | `G1_Numbers_to_20` | W01 | 1.NBT.B.2 | 1 (1.NBT.B.2; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Recognize tens and ones | `G1_Recognise_tens_and_ones` | W01 | 1.NBT.B.2 | 2 (1.NBT.B.2; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
+| Use a place value chart | `G1_Use_a_place_value_chart` | W02 | 1.NBT.B.2 | 3 (1.NBT.B.2; You Do 5; numbers changed) | 3 (You Do 5) |
+| Write numbers to 100 in words | `G1_Write_numbers_to_100_in_words` | W02 | 1.NBT.A.1, 2.NBT.A.3 | sampled | sampled |
+| 10s on the number line to 100 | `G1_10s_on_the_number_line_to_100` | W03 | 1.NBT.A.1, 2.MD.B.6 | 4 (1.NBT.A.1; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
+| Compare numbers | `G1_Compare_numbers` | W03 | 1.NBT.B.3 | 5 (1.NBT.B.3; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
+| Order objects and numbers | `G1_Order_objects_and_numbers` | W03 | 1.NBT.B.3 | 6 (1.NBT.B.3; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
+| Count in 2s, 5s and 10s | `G1_Count_in_2s_5s_and_10s` | W04 | 1.NBT.A.1, 2.NBT.A.2 | sampled | sampled |
+| Count on to 120 | `G1_Count_on_to_120` | W04 | 1.NBT.A.1 | 7 (1.NBT.A.1; You Do 5; as in the lesson, no number to change); 8 (1.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 7 (You Do 2); 8 (Exit ticket 2) |
 
 ## G1.G.1 Shape
 
@@ -1821,8 +1820,8 @@ Pre Part 1 (all pacings): grades PK, K; 2 questions; thin; gate 0 FAIL, 2 WARN.
 | Make tally charts | `G1_Make_tally_charts` | W18 | 1.MD.C.4 | 1 (1.MD.C.4; You Do 1; numbers changed) | 1 (You Do 1) |
 | Tables | `G1_Tables` | W18 | 1.MD.C.4 | 2 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
 | Block diagrams | `G1_Block_diagrams` | W18 | 1.MD.C.4, 2.MD.D.10 | 3 (1.MD.C.4; You Do 3; numbers changed) | 3 (You Do 3) |
-| Draw pictograms (1-1) | `G1_Draw_pictograms_1_1` | W18 | 1.MD.C.4, 2.MD.D.10 | 4 (1.MD.C.4; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
-| Interpret pictograms (1-1) | `G1_Interpret_pictograms_1_1` | W18 | 1.MD.C.4, 2.MD.D.10 | 5 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 5 (Exit ticket 2) |
+| Draw picture graphs (1-1) | `G1_Draw_pictograms_1_1` | W18 | 1.MD.C.4, 2.MD.D.10 | 4 (1.MD.C.4; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
+| Interpret picture graphs (1-1) | `G1_Interpret_pictograms_1_1` | W18 | 1.MD.C.4, 2.MD.D.10 | 5 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 5 (Exit ticket 2) |
 
 ### Priority pacing
 
@@ -1831,8 +1830,8 @@ Pre Part 1 (all pacings): grades PK, K; 2 questions; thin; gate 0 FAIL, 2 WARN.
 | Make tally charts | `G1_Make_tally_charts` | W17 | 1.MD.C.4 | 1 (1.MD.C.4; You Do 1; numbers changed) | 1 (You Do 1) |
 | Tables | `G1_Tables` | W18 | 1.MD.C.4 | 2 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
 | Block diagrams | `G1_Block_diagrams` | W18 | 1.MD.C.4, 2.MD.D.10 | 3 (1.MD.C.4; You Do 3; numbers changed) | 3 (You Do 3) |
-| Draw pictograms (1-1) | `G1_Draw_pictograms_1_1` | W18 | 1.MD.C.4, 2.MD.D.10 | 4 (1.MD.C.4; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
-| Interpret pictograms (1-1) | `G1_Interpret_pictograms_1_1` | W18 | 1.MD.C.4, 2.MD.D.10 | 5 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 5 (Exit ticket 2) |
+| Draw picture graphs (1-1) | `G1_Draw_pictograms_1_1` | W18 | 1.MD.C.4, 2.MD.D.10 | 4 (1.MD.C.4; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
+| Interpret picture graphs (1-1) | `G1_Interpret_pictograms_1_1` | W18 | 1.MD.C.4, 2.MD.D.10 | 5 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 5 (Exit ticket 2) |
 
 ### Essential pacing
 
@@ -1840,8 +1839,8 @@ Pre Part 1 (all pacings): grades PK, K; 2 questions; thin; gate 0 FAIL, 2 WARN.
 |---|---|---|---|---|---|
 | Make tally charts | `G1_Make_tally_charts` | W18 | 1.MD.C.4 | 1 (1.MD.C.4; You Do 1; numbers changed); 2 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1); 2 (Exit ticket 2) |
 | Block diagrams | `G1_Block_diagrams` | W19 | 1.MD.C.4, 2.MD.D.10 | 3 (1.MD.C.4; You Do 3; numbers changed); 4 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 3); 4 (Exit ticket 2) |
-| Draw pictograms (1-1) | `G1_Draw_pictograms_1_1` | W19 | 1.MD.C.4, 2.MD.D.10 | 5 (1.MD.C.4; Exit ticket 1; numbers changed); 6 (1.MD.C.4; You Do 1; numbers changed) | 5 (Exit ticket 1); 6 (You Do 1) |
-| Interpret pictograms (1-1) | `G1_Interpret_pictograms_1_1` | W19 | 1.MD.C.4, 2.MD.D.10 | 7 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 8 (1.MD.C.4; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 2) |
+| Draw picture graphs (1-1) | `G1_Draw_pictograms_1_1` | W19 | 1.MD.C.4, 2.MD.D.10 | 5 (1.MD.C.4; Exit ticket 1; numbers changed); 6 (1.MD.C.4; You Do 1; numbers changed) | 5 (Exit ticket 1); 6 (You Do 1) |
+| Interpret picture graphs (1-1) | `G1_Interpret_pictograms_1_1` | W19 | 1.MD.C.4, 2.MD.D.10 | 7 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 8 (1.MD.C.4; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 2) |
 
 ## G2.NBT.1 Place Value
 
@@ -1865,11 +1864,11 @@ Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 6 WARN.
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Represent numbers to 100 | `G2_Represent_numbers_to_100` | W01 | 2.NBT.A.1 | sampled | sampled |
-| Partition numbers to 100 | `G2_Partition_numbers_to_100` | W01 | 2.NBT.A.1, 2.NBT.A.3, 1.NBT.B.2 | sampled | sampled |
+| Break apart numbers to 100 | `G2_Partition_numbers_to_100` | W01 | 2.NBT.A.1, 2.NBT.A.3, 1.NBT.B.2 | sampled | sampled |
 | Hundreds | `G2_Hundreds` | W01 | 2.NBT.A.1 | 1 (2.NBT.A.1; You Do 1; numbers changed) | 1 (You Do 1) |
 | Represent numbers to 1,000 | `G2_Represent_numbers_to_1000` | W02 | 2.NBT.A.1, 2.NBT.A.3 | sampled | sampled |
-| Partition numbers to 1,000 | `G2_Partition_numbers_to_1000` | W02 | 2.NBT.A.1, 2.NBT.A.3 | 2 (2.NBT.A.1, 2.NBT.A.3; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
-| Flexible partitioning of numbers to 1,000 | `G2_Flexible_partitioning_of_numbers_to_1000` | W02 | 2.NBT.A.3 | sampled | sampled |
+| Break apart numbers to 1,000 | `G2_Partition_numbers_to_1000` | W02 | 2.NBT.A.1, 2.NBT.A.3 | 2 (2.NBT.A.1, 2.NBT.A.3; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Break apart numbers to 1,000 in different ways | `G2_Flexible_partitioning_of_numbers_to_1000` | W02 | 2.NBT.A.3 | sampled | sampled |
 | Read and write numbers to 1,000 in words, numerals and expanded form | `G2_Read_write_numbers_to_1000` | W02 | 2.NBT.A.3 | 3 (2.NBT.A.3; You Do 7; numbers changed) | 3 (You Do 7) |
 | Hundreds, tens and ones | `G2_Hundreds_tens_and_ones` | W02 | 2.NBT.A.1 | sampled | sampled |
 | Find 1, 10 or 100 more or less | `G2_Find_1_10_or_100_more_or_less` | W03 | 2.NBT.B.8 | 4 (2.NBT.A.2; You Do 4; numbers changed) | 4 (You Do 4) |
@@ -1887,12 +1886,12 @@ Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 6 WARN.
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Represent numbers to 100 | `G2_Represent_numbers_to_100` | W01 | 2.NBT.A.1 | sampled | sampled |
-| Partition numbers to 100 | `G2_Partition_numbers_to_100` | W01 | 2.NBT.A.1, 2.NBT.A.3, 1.NBT.B.2 | sampled | sampled |
+| Break apart numbers to 100 | `G2_Partition_numbers_to_100` | W01 | 2.NBT.A.1, 2.NBT.A.3, 1.NBT.B.2 | sampled | sampled |
 | Hundreds | `G2_Hundreds` | W02 | 2.NBT.A.1 | 1 (2.NBT.A.1; You Do 1; numbers changed) | 1 (You Do 1) |
 | Represent numbers to 1,000 | `G2_Represent_numbers_to_1000` | W02 | 2.NBT.A.1, 2.NBT.A.3 | 2 (2.NBT.A.1, 2.NBT.A.3; You Do 4; numbers changed) | 2 (You Do 4) |
-| Partition numbers to 1,000 | `G2_Partition_numbers_to_1000` | W02 | 2.NBT.A.1, 2.NBT.A.3 | 3 (2.NBT.A.1, 2.NBT.A.3; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Break apart numbers to 1,000 | `G2_Partition_numbers_to_1000` | W02 | 2.NBT.A.1, 2.NBT.A.3 | 3 (2.NBT.A.1, 2.NBT.A.3; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
 | Read and write numbers to 1,000 in words, numerals and expanded form | `G2_Read_write_numbers_to_1000` | W02 | 2.NBT.A.3 | 4 (2.NBT.A.3; You Do 7; numbers changed) | 4 (You Do 7) |
-| Flexible partitioning of numbers to 1,000 | `G2_Flexible_partitioning_of_numbers_to_1000` | W02 | 2.NBT.A.3 | sampled | sampled |
+| Break apart numbers to 1,000 in different ways | `G2_Flexible_partitioning_of_numbers_to_1000` | W02 | 2.NBT.A.3 | sampled | sampled |
 | Hundreds, tens and ones | `G2_Hundreds_tens_and_ones` | W03 | 2.NBT.A.1 | sampled | sampled |
 | Compare numbers to 1,000 | `G2_Compare_numbers_to_1000` | W03 | 2.NBT.A.4 | 5 (2.NBT.A.4; You Do 1; numbers changed) | 5 (You Do 1) |
 | Number line to 100 | `G2_Number_line_to_100` | W03 | 2.MD.B.6, 2.NBT.A.1 | 6 (2.MD.B.6, 2.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
@@ -1904,11 +1903,11 @@ Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 6 WARN.
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Represent numbers to 100 | `G2_Represent_numbers_to_100` | W01 | 2.NBT.A.1 | 1 (2.NBT.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 5) |
-| Partition numbers to 100 | `G2_Partition_numbers_to_100` | W02 | 2.NBT.A.1, 2.NBT.A.3, 1.NBT.B.2 | sampled | sampled |
+| Break apart numbers to 100 | `G2_Partition_numbers_to_100` | W02 | 2.NBT.A.1, 2.NBT.A.3, 1.NBT.B.2 | sampled | sampled |
 | Hundreds | `G2_Hundreds` | W02 | 2.NBT.A.1 | 2 (2.NBT.A.1; You Do 1; numbers changed) | 2 (You Do 1) |
 | Represent numbers to 1,000 | `G2_Represent_numbers_to_1000` | W02 | 2.NBT.A.1, 2.NBT.A.3 | 3 (2.NBT.A.1, 2.NBT.A.3; You Do 4; numbers changed) | 3 (You Do 4) |
 | Read and write numbers to 1,000 in words, numerals and expanded form | `G2_Read_write_numbers_to_1000` | W02 | 2.NBT.A.3 | 4 (2.NBT.A.3; You Do 7; numbers changed) | 4 (You Do 7) |
-| Partition numbers to 1,000 | `G2_Partition_numbers_to_1000` | W03 | 2.NBT.A.1, 2.NBT.A.3 | 5 (2.NBT.A.1, 2.NBT.A.3; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Break apart numbers to 1,000 | `G2_Partition_numbers_to_1000` | W03 | 2.NBT.A.1, 2.NBT.A.3 | 5 (2.NBT.A.1, 2.NBT.A.3; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
 | Hundreds, tens and ones | `G2_Hundreds_tens_and_ones` | W03 | 2.NBT.A.1 | sampled | sampled |
 | Compare numbers to 1,000 | `G2_Compare_numbers_to_1000` | W03 | 2.NBT.A.4 | 6 (2.NBT.A.4; You Do 1; numbers changed) | 6 (You Do 1) |
 | Number line to 1,000 | `G2_Number_line_to_1000` | W04 | 2.MD.B.6, 2.NBT.A.1 | 7 (2.MD.B.6, 2.NBT.A.1; You Do 4; numbers changed) | 7 (You Do 4) |
@@ -2848,7 +2847,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 8 questions; thin; gate 0 FAIL, 2 W
 | Key skill | G1 | G2 | G3 |
 |---|---|---|---|
 | Powers of 10 (4.NBT.A.1) | `g1-count-objects-to-100-by-making-10s` | `g2-hundreds` | `g3-multiply-by-10` |
-| Partition numbers to 1,000,000 (4.NBT.A.2) | `g1-partition-numbers-to-100` | `g2-partition-numbers-to-1000` | none |
+| Break apart numbers to 1,000,000 (4.NBT.A.2) | `g1-partition-numbers-to-100` | `g2-partition-numbers-to-1000` | none |
 | Round to the nearest 10, 100 or 1,000 (4.NBT.A.3) | `g1-estimate-numbers-on-a-number-line` | `g2-estimate-on-a-number-line-to-1000` | `g3-round-to-the-nearest-100` |
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
@@ -2867,7 +2866,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 8 questions; thin; gate 0 FAIL, 2 W
 | Read and write numbers to 1,000,000 | `G4_Read_and_write_numbers_to_1000000` | W02 | 4.NBT.A.2 | sampled | sampled |
 | Powers of 10 | `G4_Powers_of_10` | W02 | 4.NBT.A.1, 5.NBT.A.2 | sampled | sampled |
 | 10 / 100 / 1,000 / 10,000 / 100,000 more or less | `G4_10_100_1000_10000_100000_more_or_less` | W02 | 4.NBT.A.1 | 2 (4.NBT.A.1; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
-| Partition numbers to 1,000,000 | `G4_Partition_numbers_to_1000000` | W02 | 4.NBT.A.2 | sampled | sampled |
+| Break apart numbers to 1,000,000 | `G4_Partition_numbers_to_1000000` | W02 | 4.NBT.A.2 | sampled | sampled |
 | Number line to 1,000,000 | `G4_Number_line_to_1000000` | W03 | 4.NBT.A.2 | 3 (4.NBT.A.2; Exit ticket 2; numbers changed) | 3 (Exit ticket 2) |
 | Compare and order numbers to 100,000 | `G4_Compare_and_order_numbers_to_100000` | W03 | 4.NBT.A.2 | 4 (4.NBT.A.2; You Do 5; numbers changed) | 4 (You Do 5) |
 | Compare and order numbers to 1,000,000 | `G4_Compare_and_order_numbers_to_1000000` | W03 | 4.NBT.A.2 | 5 (4.NBT.A.2; Exit ticket 2; numbers changed) | 5 (Exit ticket 2) |
@@ -2887,7 +2886,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 8 questions; thin; gate 0 FAIL, 2 W
 | Read and write numbers to 1,000,000 | `G4_Read_and_write_numbers_to_1000000` | W02 | 4.NBT.A.2 | sampled | sampled |
 | Powers of 10 | `G4_Powers_of_10` | W02 | 4.NBT.A.1, 5.NBT.A.2 | sampled | sampled |
 | 10 / 100 / 1,000 / 10,000 / 100,000 more or less | `G4_10_100_1000_10000_100000_more_or_less` | W02 | 4.NBT.A.1 | 2 (4.NBT.A.1; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
-| Partition numbers to 1,000,000 | `G4_Partition_numbers_to_1000000` | W03 | 4.NBT.A.2 | sampled | sampled |
+| Break apart numbers to 1,000,000 | `G4_Partition_numbers_to_1000000` | W03 | 4.NBT.A.2 | sampled | sampled |
 | Number line to 1,000,000 | `G4_Number_line_to_1000000` | W03 | 4.NBT.A.2 | 3 (4.NBT.A.2; Exit ticket 2; numbers changed) | 3 (Exit ticket 2) |
 | Compare and order numbers to 100,000 | `G4_Compare_and_order_numbers_to_100000` | W03 | 4.NBT.A.2 | 4 (4.NBT.A.2; You Do 5; numbers changed) | 4 (You Do 5) |
 | Compare and order numbers to 1,000,000 | `G4_Compare_and_order_numbers_to_1000000` | W03 | 4.NBT.A.2 | 5 (4.NBT.A.2; Exit ticket 2; numbers changed) | 5 (Exit ticket 2) |
@@ -2906,7 +2905,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 8 questions; thin; gate 0 FAIL, 2 W
 | Numbers to 1,000,000 | `G4_Numbers_to_1000000` | W02 | 4.NBT.A.2 | sampled | sampled |
 | Powers of 10 | `G4_Powers_of_10` | W03 | 4.NBT.A.1, 5.NBT.A.2 | sampled | sampled |
 | 10 / 100 / 1,000 / 10,000 / 100,000 more or less | `G4_10_100_1000_10000_100000_more_or_less` | W03 | 4.NBT.A.1 | 2 (4.NBT.A.1; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
-| Partition numbers to 1,000,000 | `G4_Partition_numbers_to_1000000` | W03 | 4.NBT.A.2 | 3 (4.NBT.A.2; Exit ticket 2; numbers changed) | 3 (Exit ticket 2) |
+| Break apart numbers to 1,000,000 | `G4_Partition_numbers_to_1000000` | W03 | 4.NBT.A.2 | 3 (4.NBT.A.2; Exit ticket 2; numbers changed) | 3 (Exit ticket 2) |
 | Number line to 1,000,000 | `G4_Number_line_to_1000000` | W04 | 4.NBT.A.2 | 4 (4.NBT.A.2; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
 | Compare and order numbers to 100,000 | `G4_Compare_and_order_numbers_to_100000` | W04 | 4.NBT.A.2 | 5 (4.NBT.A.2; You Do 5; numbers changed) | 5 (You Do 5) |
 | Compare and order numbers to 1,000,000 | `G4_Compare_and_order_numbers_to_1000000` | W05 | 4.NBT.A.2 | sampled | sampled |
@@ -3356,7 +3355,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 6 questions; gate 0 FAIL, 6 WARN.
 
 | Key skill | G1 | G2 | G3 |
 |---|---|---|---|
-| Read and interpret timetables (4.MD.A.2) | `g1-tables` | `g2-hours-and-minutes-use-start-and-end-times` | `g3-convert-from-the-24-hour-clock` |
+| Read and interpret schedules (4.MD.A.2) | `g1-tables` | `g2-hours-and-minutes-use-start-and-end-times` | `g3-convert-from-the-24-hour-clock` |
 | Angles are additive: find an unknown angle in a decomposed angle (4.MD.C.7) | `g1-count-sides-on-2d-shapes` | `g2-recognise-and-describe-2d-shapes` | `g3-quadrilaterals` |
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
@@ -3369,14 +3368,14 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 6 questions; gate 0 FAIL, 6 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Read and interpret timetables | `G4_Read_and_interpret_timetables` | W29 | 4.MD.A.2 | 1 (4.MD.A.2; Exit ticket 2; as in the lesson, no number to change); 2 (4.MD.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Read and interpret schedules | `G4_Read_and_interpret_timetables` | W29 | 4.MD.A.2 | 1 (4.MD.A.2; Exit ticket 2; as in the lesson, no number to change); 2 (4.MD.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
 | Angles are additive: find an unknown angle in a decomposed angle | `G4_Angles_are_additive` | W29 | 4.MD.C.7 | 3 (4.MD.C.7; You Do 2; numbers changed); 4 (4.MD.C.7; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 1) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Read and interpret timetables | `G4_Read_and_interpret_timetables` | W28 | 4.MD.A.2 | 1 (4.MD.A.2; Exit ticket 2; as in the lesson, no number to change); 2 (4.MD.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Read and interpret schedules | `G4_Read_and_interpret_timetables` | W28 | 4.MD.A.2 | 1 (4.MD.A.2; Exit ticket 2; as in the lesson, no number to change); 2 (4.MD.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
 | Angles are additive: find an unknown angle in a decomposed angle | `G4_Angles_are_additive` | W29 | 4.MD.C.7 | 3 (4.MD.C.7; You Do 2; numbers changed); 4 (4.MD.C.7; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 1) |
 
 ### Essential pacing
@@ -3384,7 +3383,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 6 questions; gate 0 FAIL, 6 WARN.
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Angles are additive: find an unknown angle in a decomposed angle | `G4_Angles_are_additive` | W31 | 4.MD.C.7 | 1 (4.MD.C.7; You Do 2; numbers changed); 2 (4.MD.C.7; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 1) |
-| Read and interpret timetables | `G4_Read_and_interpret_timetables` | W32 | 4.MD.A.2 | 3 (4.MD.A.2; Exit ticket 2; as in the lesson, no number to change); 4 (4.MD.A.2; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+| Read and interpret schedules | `G4_Read_and_interpret_timetables` | W32 | 4.MD.A.2 | 3 (4.MD.A.2; Exit ticket 2; as in the lesson, no number to change); 4 (4.MD.A.2; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
 
 ## G4.MD.3 Converting Units
 
@@ -3409,8 +3408,8 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 5 questions; thin; gate 0 FAIL, 3 W
 | Millimeters and milliliters | `G4_Millimetres_and_millilitres` | W30 | 4.MD.A.1 | 2 (4.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Convert units of length | `G4_Convert_units_of_length` | W30 | 4.MD.A.1, 5.MD.A.1 | 3 (4.MD.A.1; You Do 3; as in the lesson, no number to change) | 3 (You Do 1) |
 | Convert units of time | `G4_Convert_units_of_time` | W30 | 4.MD.A.1 | 4 (4.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 6) |
-| Convert between metric and imperial units | `G4_Convert_between_metric_and_imperial_units` | W31 | 4.MD.A.1, 4.MD.A.2 | 5 (4.MD.A.1, 4.MD.A.2; You Do 3; as in the lesson, no number to change) | 5 (You Do 3) |
-| Calculate with timetables | `G4_Calculate_with_timetables` | W31 | 4.MD.A.2 | 6 (4.MD.A.2; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+| Convert between metric and customary units | `G4_Convert_between_metric_and_imperial_units` | W31 | 4.MD.A.1, 4.MD.A.2 | 5 (4.MD.A.1, 4.MD.A.2; You Do 3; as in the lesson, no number to change) | 5 (You Do 3) |
+| Calculate with schedules | `G4_Calculate_with_timetables` | W31 | 4.MD.A.2 | 6 (4.MD.A.2; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 
 ### Priority pacing
 
@@ -3420,8 +3419,8 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 5 questions; thin; gate 0 FAIL, 3 W
 | Millimeters and milliliters | `G4_Millimetres_and_millilitres` | W30 | 4.MD.A.1 | 2 (4.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Convert units of length | `G4_Convert_units_of_length` | W30 | 4.MD.A.1, 5.MD.A.1 | 3 (4.MD.A.1; You Do 3; as in the lesson, no number to change) | 3 (You Do 1) |
 | Convert units of time | `G4_Convert_units_of_time` | W31 | 4.MD.A.1 | 4 (4.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
-| Convert between metric and imperial units | `G4_Convert_between_metric_and_imperial_units` | W31 | 4.MD.A.1, 4.MD.A.2 | 5 (4.MD.A.1, 4.MD.A.2; You Do 3; as in the lesson, no number to change) | 5 (You Do 3) |
-| Calculate with timetables | `G4_Calculate_with_timetables` | W32 | 4.MD.A.2 | 6 (4.MD.A.2; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+| Convert between metric and customary units | `G4_Convert_between_metric_and_imperial_units` | W31 | 4.MD.A.1, 4.MD.A.2 | 5 (4.MD.A.1, 4.MD.A.2; You Do 3; as in the lesson, no number to change) | 5 (You Do 3) |
+| Calculate with schedules | `G4_Calculate_with_timetables` | W32 | 4.MD.A.2 | 6 (4.MD.A.2; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 
 ### Essential pacing
 
@@ -3924,7 +3923,7 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 12 questions; gate 0 FAIL, 7 WARN.
 | Convert customary units of length (inches, feet, yards, miles) | `G5_Convert_customary_units_of_length` | W18 | 5.MD.A.1 | 1 (5.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2) |
 | Convert customary units of weight and capacity | `G5_Convert_customary_units_of_weight_and_capacity` | W18 | 5.MD.A.1 | 2 (5.MD.A.1; You Do 1; as in the lesson, no number to change) | 2 (You Do 3) |
 | Volume - counting cubes | `G5_Volume_counting_cubes` | W19 | 5.MD.C.3, 5.MD.C.4 | 3 (5.MD.C.3, 5.MD.C.4; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1) |
-| Volume of a cuboid | `G5_Volume_of_a_cuboid` | W19 | 5.MD.C.5, 5.MD.C.5.A, 5.MD.C.5.B | 4 (5.MD.C.5, 5.MD.C.5.A; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| Volume of a rectangular prism | `G5_Volume_of_a_cuboid` | W19 | 5.MD.C.5, 5.MD.C.5.A, 5.MD.C.5.B | 4 (5.MD.C.5, 5.MD.C.5.A; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
 | Volume of composite solids | `G5_Volume_of_composite_solids` | W20 | 5.MD.C.5, 5.MD.C.5.C | 5 (5.MD.C.5, 5.MD.C.5.C; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | The mean | `G5_The_mean` | W20 | 5.MD.B.2 | sampled | sampled |
 | Fraction line plots | `G5_Fraction_line_plots` | W20 | 5.MD.B.2 | 6 (5.MD.B.2; Exit ticket 2; as in the lesson, no number to change) | 6 (You Do 3) |
@@ -3936,7 +3935,7 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 12 questions; gate 0 FAIL, 7 WARN.
 | Convert customary units of length (inches, feet, yards, miles) | `G5_Convert_customary_units_of_length` | W18 | 5.MD.A.1 | 1 (5.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2) |
 | Convert customary units of weight and capacity | `G5_Convert_customary_units_of_weight_and_capacity` | W18 | 5.MD.A.1 | 2 (5.MD.A.1; You Do 1; as in the lesson, no number to change) | 2 (You Do 3) |
 | Volume - counting cubes | `G5_Volume_counting_cubes` | W19 | 5.MD.C.3, 5.MD.C.4 | 3 (5.MD.C.3, 5.MD.C.4; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1) |
-| Volume of a cuboid | `G5_Volume_of_a_cuboid` | W19 | 5.MD.C.5, 5.MD.C.5.A, 5.MD.C.5.B | 4 (5.MD.C.5, 5.MD.C.5.A; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| Volume of a rectangular prism | `G5_Volume_of_a_cuboid` | W19 | 5.MD.C.5, 5.MD.C.5.A, 5.MD.C.5.B | 4 (5.MD.C.5, 5.MD.C.5.A; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
 | Volume of composite solids | `G5_Volume_of_composite_solids` | W19 | 5.MD.C.5, 5.MD.C.5.C | 5 (5.MD.C.5, 5.MD.C.5.C; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | The mean | `G5_The_mean` | W19 | 5.MD.B.2 | sampled | sampled |
 | Fraction line plots | `G5_Fraction_line_plots` | W20 | 5.MD.B.2 | 6 (5.MD.B.2; Exit ticket 2; as in the lesson, no number to change) | 6 (You Do 3) |
@@ -3948,7 +3947,7 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 12 questions; gate 0 FAIL, 7 WARN.
 | Convert customary units of length (inches, feet, yards, miles) | `G5_Convert_customary_units_of_length` | W18 | 5.MD.A.1 | 1 (5.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2) |
 | Convert customary units of weight and capacity | `G5_Convert_customary_units_of_weight_and_capacity` | W18 | 5.MD.A.1 | 2 (5.MD.A.1; You Do 1; as in the lesson, no number to change) | 2 (You Do 3) |
 | Volume - counting cubes | `G5_Volume_counting_cubes` | W19 | 5.MD.C.3, 5.MD.C.4 | 3 (5.MD.C.3, 5.MD.C.4; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1) |
-| Volume of a cuboid | `G5_Volume_of_a_cuboid` | W19 | 5.MD.C.5, 5.MD.C.5.A, 5.MD.C.5.B | 4 (5.MD.C.5, 5.MD.C.5.A; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| Volume of a rectangular prism | `G5_Volume_of_a_cuboid` | W19 | 5.MD.C.5, 5.MD.C.5.A, 5.MD.C.5.B | 4 (5.MD.C.5, 5.MD.C.5.A; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
 | The mean | `G5_The_mean` | W19 | 5.MD.B.2 | sampled | sampled |
 | Volume of composite solids | `G5_Volume_of_composite_solids` | W20 | 5.MD.C.5, 5.MD.C.5.C | 5 (5.MD.C.5, 5.MD.C.5.C; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Fraction line plots | `G5_Fraction_line_plots` | W20 | 5.MD.B.2 | 6 (5.MD.B.2; Exit ticket 2; as in the lesson, no number to change) | 6 (You Do 3) |
@@ -4097,7 +4096,7 @@ Built by `lessons/_kit/render_test.py` (Alignment rule, UNIT_TEST_DESIGN.md; Tim
 | K.CC.A.2 | yes | `K_The_number_line_to_50` (W08), `K_Estimate_on_a_number_line_to_50` (W08) | pre 2, pre 6, post 5 |
 | K.CC.B.4 | yes | `K_1_more_1_less` (W09), `K_1_more_and_1_less` (W06) | pre 7, post 3 |
 | K.CC.B.5 | yes | - | pre 1 |
-| K.NBT.A.1 | yes | `K_Count_by_making_groups_of_tens` (W12), `K_Groups_of_tens_and_ones` (W12), `K_Partition_into_tens_and_ones` (W12) | pre 4, pre 5, post 4, post 6, post 7, post 8, diag 3 |
+| K.NBT.A.1 | yes | `K_Count_by_making_groups_of_tens` (W12), `K_Groups_of_tens_and_ones` (W12) | pre 4, pre 5, post 4, post 6, post 7, post 8, diag 3 |
 
 - Taught but not tested: none
 - Tested but not taught (no unit of the grade teaches it by the assessment week): none
@@ -4110,18 +4109,18 @@ Built by `lessons/_kit/render_test.py` (Alignment rule, UNIT_TEST_DESIGN.md; Tim
 | K.CC.A.1 | yes | `K_Count_from_50_to_100` (W09), `K_Tens_to_100` (W10) | pre 1, pre 3, pre 4, post 1, post 2, diag 1, diag 2 |
 | K.CC.A.2 | yes | `K_The_number_line_to_100` (W10) | pre 5, post 3, post 4, diag 3 |
 | K.CC.B.4 | yes | `K_1_more_1_less` (W09), `K_1_more_and_1_less` (W06) | pre 7, post 6 |
-| K.NBT.A.1 | yes | `K_Partition_into_tens_and_ones` (W12) | pre 2, pre 6, post 5, post 7, post 8 |
+| K.NBT.A.1 | yes | - | pre 2, pre 6, post 5, post 7, post 8 |
 
 - Taught but not tested: none
 - Tested but not taught (no unit of the grade teaches it by the assessment week): none
-- Not tested on purpose: Compare numbers with the same number of tens; compare any two numbers (1.NBT.B.3 (Grade 1)); Partition 2-digit numbers above 20 into tens and ones (1.NBT.B.2 (Grade 1))
+- Not tested on purpose: Compare numbers with the same number of tens; compare any two numbers (1.NBT.B.3 (Grade 1)); Break apart 2-digit numbers above 20 into tens and ones (1.NBT.B.2 (Grade 1))
 
 ## G1.NBT.1 Place Value (W01-W05)
 
 | Standard | In school list | Teaching lessons (week) | Items |
 |---|---|---|---|
 | 1.NBT.A.1 | yes | `G1_Write_numbers_to_100_in_words` (W02), `G1_Count_objects_to_100_by_making_10s` (W01), `G1_10s_on_the_number_line_to_100` (W03), `G1_10s_and_1s_on_the_number_line_to_100` (W03), `G1_Estimate_numbers_on_a_number_line` (W03), `G1_Count_in_3s` (W05), `G1_Count_in_2s_5s_and_10s` (W04), `G1_Count_on_to_120` (W05) | pre 7, pre 8, pre 9, post 4, post 5, post 6, post 8, diag 2 |
-| 1.NBT.B.2 | yes | `G1_Numbers_to_20` (W01), `G1_Recognise_tens_and_ones` (W01), `G1_Use_a_place_value_chart` (W02), `G1_Partition_numbers_to_100` (W02), `G1_Flexibly_partition_numbers_to_100` (W02), `G1_Write_numbers_to_100_in_expanded_form` (W02), `G1_Count_objects_to_100_by_making_10s` (W01) | pre 4, pre 5, pre 6, post 1, post 2, post 3, post 9, diag 1 |
+| 1.NBT.B.2 | yes | `G1_Numbers_to_20` (W01), `G1_Recognise_tens_and_ones` (W01), `G1_Use_a_place_value_chart` (W02), `G1_Write_numbers_to_100_in_expanded_form` (W02), `G1_Count_objects_to_100_by_making_10s` (W01) | pre 4, pre 5, pre 6, post 1, post 2, post 3, post 9, diag 1 |
 | 1.NBT.B.3 | yes | `G1_Compare_objects` (W03), `G1_Compare_numbers` (W04), `G1_Order_objects_and_numbers` (W04) | pre 10, post 7, post 10, diag 3 |
 
 - Taught but not tested: none
@@ -4133,9 +4132,9 @@ Built by `lessons/_kit/render_test.py` (Alignment rule, UNIT_TEST_DESIGN.md; Tim
 | Standard | In school list | Teaching lessons (week) | Items |
 |---|---|---|---|
 | 2.MD.B.6 | yes | `G2_Number_line_to_100` (W10), `G2_Number_line_to_1000` (W10), `G2_Estimate_on_a_number_line_to_1000` (W11) | - |
-| 2.NBT.A.1 | yes | `G2_Represent_numbers_to_100` (W01), `G2_Partition_numbers_to_100` (W01), `G2_Number_line_to_100` (W10), `G2_Hundreds` (W01), `G2_Represent_numbers_to_1000` (W02), `G2_Partition_numbers_to_1000` (W02), `G2_Hundreds_tens_and_ones` (W02), `G2_Number_line_to_1000` (W10), `G2_Estimate_on_a_number_line_to_1000` (W11) | pre 4, pre 5, pre 10, post 1, post 2, post 9, post 10, diag 1, diag 3 |
+| 2.NBT.A.1 | yes | `G2_Represent_numbers_to_100` (W01), `G2_Number_line_to_100` (W10), `G2_Hundreds` (W01), `G2_Represent_numbers_to_1000` (W02), `G2_Hundreds_tens_and_ones` (W02), `G2_Number_line_to_1000` (W10), `G2_Estimate_on_a_number_line_to_1000` (W11) | pre 4, pre 5, pre 10, post 1, post 2, post 9, post 10, diag 1, diag 3 |
 | 2.NBT.A.2 | yes | `G2_Count_in_50s` (W03) | pre 8, post 4 |
-| 2.NBT.A.3 | yes | `G2_Represent_numbers_to_1000` (W02), `G2_Partition_numbers_to_1000` (W02), `G2_Flexible_partitioning_of_numbers_to_1000` (W02), `G2_Read_write_numbers_to_1000` (W02) | pre 7, post 3, post 7 |
+| 2.NBT.A.3 | yes | `G2_Represent_numbers_to_1000` (W02), `G2_Read_write_numbers_to_1000` (W02) | pre 7, post 3, post 7 |
 | 2.NBT.A.4 | yes | `G2_Compare_numbers_to_1000` (W03), `G2_Order_numbers_to_1000` (W03) | pre 6, post 6, post 8, diag 2 |
 | 2.NBT.B.8 | yes | `G2_Find_1_10_or_100_more_or_less` (W03) | pre 9, post 5 |
 
@@ -4150,14 +4149,14 @@ Built by `lessons/_kit/render_test.py` (Alignment rule, UNIT_TEST_DESIGN.md; Tim
 
 - Taught but not tested: none
 - Tested but not taught (no unit of the grade teaches it by the assessment week): none
-- Not tested on purpose: Thousands; represent, partition, compare and order numbers to 10,000; 1,000 more or less (4.NBT.A.2 (Grade 4)); Round to the nearest 1,000 (4.NBT.A.3 (Grade 4)); Roman numerals (not in CCSS); Negative numbers (6.NS.C.5-7 (Grade 6)); Represent, partition and number line to 1,000 (2.NBT (Grade 2): in the Ready part)
+- Not tested on purpose: Thousands; represent, break apart, compare and order numbers to 10,000; 1,000 more or less (4.NBT.A.2 (Grade 4)); Round to the nearest 1,000 (4.NBT.A.3 (Grade 4)); Roman numerals (not in CCSS); Negative numbers (6.NS.C.5-7 (Grade 6)); Represent, break apart and number line to 1,000 (2.NBT (Grade 2): in the Ready part)
 
 ## G4.NBT.1 Place Value (W01-W04)
 
 | Standard | In school list | Teaching lessons (week) | Items |
 |---|---|---|---|
 | 4.NBT.A.1 | yes | `G4_Powers_of_10` (W02), `G4_10_100_1000_10000_100000_more_or_less` (W02), `G4_Place_value_10_times_and_one_tenth` (W04), `G4_Multiply_divide_multiples_of_10_basic_facts` (W04) | pre 5, post 2, post 10, diag 1 |
-| 4.NBT.A.2 | yes | `G4_Numbers_to_10000` (W01), `G4_Numbers_to_100000` (W01), `G4_Numbers_to_1000000` (W02), `G4_Read_and_write_numbers_to_1000000` (W02), `G4_Partition_numbers_to_1000000` (W02), `G4_Number_line_to_1000000` (W03), `G4_Compare_and_order_numbers_to_100000` (W03), `G4_Compare_and_order_numbers_to_1000000` (W03) | pre 4, pre 6, pre 7, pre 8, pre 10, pre 11, post 1, post 3, post 4, post 5, post 7, post 8, post 12, diag 3 |
+| 4.NBT.A.2 | yes | `G4_Numbers_to_10000` (W01), `G4_Numbers_to_100000` (W01), `G4_Numbers_to_1000000` (W02), `G4_Read_and_write_numbers_to_1000000` (W02), `G4_Number_line_to_1000000` (W03), `G4_Compare_and_order_numbers_to_100000` (W03), `G4_Compare_and_order_numbers_to_1000000` (W03) | pre 4, pre 6, pre 7, pre 8, pre 10, pre 11, post 1, post 3, post 4, post 5, post 7, post 8, post 12, diag 3 |
 | 4.NBT.A.3 | yes | `G4_Round_to_nearest_10_100_or_1000` (W03), `G4_Round_within_100000` (W03), `G4_Round_within_1000000` (W04) | pre 9, post 6, post 9, diag 2 |
 | 4.NBT.B.5 | yes | `G4_Multiply_divide_multiples_of_10_basic_facts` (W04) | post 11 |
 | 4.NBT.B.6 | yes | `G4_Multiply_divide_multiples_of_10_basic_facts` (W04) | post 11 |
