@@ -63,6 +63,8 @@ button, a { font: inherit; color: inherit; }
 .gs-why { padding: 20px 24px; }
 .gs-why p { margin: 0 0 12px; }
 .gs-why h2 { font-size: 18px; margin: 4px 0; }
+.gs-why .gs-row + h2, .gs-why [data-lesson] + h2 { margin-top: 18px; }
+.gs-why .gs-sm { margin: 10px 0 0; font-size: 16px; line-height: 1.4; }
 .gs-les { font-size: 22px; font-weight: 800; display: block; margin-bottom: 10px; }
 .gs-row { display: flex; gap: 10px; flex-wrap: wrap; }
 .gs-page .gs-tiles { padding: 0; margin: 18px 0; }
