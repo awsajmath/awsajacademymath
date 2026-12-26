@@ -649,7 +649,7 @@
      "paper": "domain-k-cc/domain-pre.pdf",
      "key": "domain-k-cc/domain-pre-key.pdf",
      "pages": 4,
-     "minutes": 15,
+     "minutes": 16,
      "items": [
       {
        "id": "DOMAIN_K_CC-domain-pre-1",
@@ -1186,6 +1186,58 @@
          "weeks": "W01-W10"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_K_CC-domain-pre-11",
+       "n": 11,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
+       "prompt": "Count by tens. Write the missing numbers.",
+       "form_prompt": "Count by tens. Write the missing numbers. 10, 20, 30, (a) ___ , (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "40; 50",
+       "accept": [
+        "40; 50",
+        "40, 50"
+       ],
+       "paper_answer": "50",
+       "answer_full": "40; 50",
+       "points": 1,
+       "help": "Say: \"Count by tens. Write the missing numbers.\" Read the answer line: \"10, 20, 30, blank , blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count by tens. Write the missing numbers.\" Read the answer line: \"10, 20, 30, blank , blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "10, 20, 30, ___ , ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_in_10s",
+        "title": "Count in 10s",
+        "url": "/lessons/k-count-in-10s/",
+        "week": "W08",
+        "problem": "New question",
+        "helper": "trays",
+        "slug": "k-count-in-10s"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
       }
      ],
      "week": "W10"
@@ -1195,7 +1247,7 @@
      "paper": "domain-k-cc/domain-post.pdf",
      "key": "domain-k-cc/domain-post-key.pdf",
      "pages": 4,
-     "minutes": 15,
+     "minutes": 16,
      "items": [
       {
        "id": "DOMAIN_K_CC-domain-post-1",
@@ -1724,6 +1776,58 @@
         "81": "71",
         "85": "75"
        },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_CC-domain-post-11",
+       "n": 11,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
+       "prompt": "Count by tens. Write the missing numbers.",
+       "form_prompt": "Count by tens. Write the missing numbers. 30, 40, (a) ___ , (b) ___ , 70 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "50; 60",
+       "accept": [
+        "50; 60",
+        "50, 60"
+       ],
+       "paper_answer": "60",
+       "answer_full": "50; 60",
+       "points": 1,
+       "help": "Say: \"Count by tens. Write the missing numbers.\" Read the answer line: \"30, 40, blank , blank , 70\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count by tens. Write the missing numbers.\" Read the answer line: \"30, 40, blank , blank , 70\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "30, 40, ___ , ___ , 70",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_in_10s",
+        "title": "Count in 10s",
+        "url": "/lessons/k-count-in-10s/",
+        "week": "W08",
+        "problem": "New question",
+        "helper": "trays",
+        "slug": "k-count-in-10s"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
        "pacings": [
         "S",
         "P",
